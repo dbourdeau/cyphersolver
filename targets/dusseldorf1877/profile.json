@@ -1,0 +1,358 @@
+{
+ "schema_version": 1,
+ "target": "dusseldorf1877",
+ "title": "Isabella: four enciphered love notices in Düsseldorfer Volksblatt, 2 to 11 November 1877",
+ "documents": [
+  {
+   "id": "1877-11-02",
+   "read": "read",
+   "shelfmark": "Düsseldorfer Volksblatt, Friday 2 November 1877, p. 4, column 3, foot",
+   "year": 1877,
+   "date": "2 November 1877",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notices or found elsewhere."
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1877-11-02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Universitäts- und Landesbibliothek Düsseldorf via zeitpunkt.nrw (IIIF page 8913931) and Deutsches Zeitungsportal (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second completely blind (no key, no plaintext, no first copy), from the native 3959 x 5589 px scan crop. Antiqua (roman) type; lower case throughout."
+   }
+  },
+  {
+   "id": "1877-11-04",
+   "read": "read in part",
+   "shelfmark": "Düsseldorfer Volksblatt, Sunday 4 November 1877, p. 4, column 4, foot",
+   "year": 1877,
+   "date": "4 November 1877",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notices or found elsewhere."
+   },
+   "length": {
+    "tokens": 122,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1877-11-04.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Universitäts- und Landesbibliothek Düsseldorf via zeitpunkt.nrw (IIIF page 8913939) and Deutsches Zeitungsportal (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second completely blind (no key, no plaintext, no first copy), from the native 3959 x 5589 px scan crop. Antiqua (roman) type; lower case throughout."
+   }
+  },
+  {
+   "id": "1877-11-05",
+   "read": "read in part",
+   "shelfmark": "Düsseldorfer Volksblatt, Monday 5 November 1877, p. 4, column 4, foot",
+   "year": 1877,
+   "date": "5 November 1877",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notices or found elsewhere."
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1877-11-05.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Universitäts- und Landesbibliothek Düsseldorf via zeitpunkt.nrw (IIIF page 8913943) and Deutsches Zeitungsportal (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second completely blind (no key, no plaintext, no first copy), from the native 3959 x 5589 px scan crop. Antiqua (roman) type; lower case throughout."
+   }
+  },
+  {
+   "id": "1877-11-11",
+   "read": "read",
+   "shelfmark": "Düsseldorfer Volksblatt, Sunday 11 November 1877, p. 4, column 4, foot",
+   "year": 1877,
+   "date": "11 November 1877",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notices or found elsewhere."
+   },
+   "length": {
+    "tokens": 112,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1877-11-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Universitäts- und Landesbibliothek Düsseldorf via zeitpunkt.nrw (IIIF page 8913967) and Deutsches Zeitungsportal (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second completely blind (no key, no plaintext, no first copy), from the native 3959 x 5589 px scan crop. Antiqua (roman) type; lower case throughout."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift of +6 (decode -6) over the 26-letter alphabet a-z, with German ü shifting identically to ä (u+6=a, so ü+6=ä). Set entirely in lower case; word division and punctuation are kept; ß is written sz.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "Plain ü maps to cipher ä, preserving the umlaut on the shifted vowel."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, issues and pull requests, and the web on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (blind second transcription, counts, doubtful signs). AI agents searched Deutsches Zeitungsportal, fetched native scan crops, transcribed, solved, checked and packaged. No person has compared the letters with the scans yet.",
+  "tools": [
+   "Deutsches Zeitungsportal public Solr API (Deutsche Digitale Bibliothek)",
+   "zeitpunkt.nrw IIIF image service (ULB Düsseldorf)",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcriptions, blind second transcriptions, ciphertext-only key recovery, readings and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Deutsches Zeitungsportal (DDB public Solr API) found the 4 November 1877 notice; a trigram-difference scan of 162 pages of Düsseldorfer Volksblatt (15 September 1877 to 31 January 1878) recovered all four notices of the series.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Exhaustive shift search (derive_key.py) recovered Caesar +6 over a-z (with ä -> ü) uniquely from the ciphertext alone.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two transcriptions from native 3959 x 5589 px scan crops (ULB Düsseldorf via zeitpunkt.nrw), the second completely blind; gutter cut-offs and print slips listed in slips.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 56 of 67 cipher words (83.6%) exact from the scan alone, 58 of 67 (86.6%) with two gutter-edge doubtful letters in context, and 9 remaining print-slip or gutter-clip holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 333 tokens, 23 types, de-modern order 4: reading -2.558 per letter; random keys -7.283 (z 8.3); key annealed onto shuffled ciphertext best -4.543 (mean -4.646, z 23.6); annealer on the real text -4.103. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 333,
+   "types": 23,
+   "tokens_per_type": 14.48,
+   "score": -2.558,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.283,
+     "sd": 0.569,
+     "max": -5.886,
+     "z": 8.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.646,
+     "sd": 0.089,
+     "max": -4.543,
+     "z": 23.6,
+     "p": 0.1429
+    }
+   },
+   "power": -4.103,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.558; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.103"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Uniform cyclic shift -6 over a-z (with ä -> ü), recovered directly from the ciphertext with no key sheet or crib.",
+  "key_evidence": "One parameterless cyclic rule over a-z yields connected 1877 German across all four notices: 56 of 67 cipher words (83.6%) exact from the scan alone, 58 of 67 (86.6%) with two gutter-edge letters in context.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8358,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "56 of 67 cipher words (0.836) exact from the native scan alone (decode.py --check); 58 of 67 (0.866) with two gutter-edge doubtful letters read in context; 5 print slips and 4 gutter cut-offs.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery of all four notices in Deutsches Zeitungsportal / zeitpunkt.nrw, blind-checked transcriptions, ciphertext-only key recovery, readings and translations."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "r[#], kr[#], de[#], w[#], lie[b] (4 November) and fleiszi[g] (5 November): 6 words",
+    "blocker": "needs-physical-access",
+    "detail": "clipped or curved into the right binding gutter on the ULB Düsseldorf bound-volume scan; an unbound physical copy of the 4 and 5 November 1877 issues would recover the missing line-end letters"
+   },
+   {
+    "item": "herzlic[h]en (2 November), [k]irche (4 November), [k]usz, spazir[e]n (5 November), her[z]lichen (11 November): 5 words",
+    "blocker": "needs-physical-access",
+    "detail": "clear print slips on the scan; only the original advertisement slips submitted to the newspaper office (not known to survive) could show what was written"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1877-11-02",
+    "label": "Isabella series, 2 November 1877",
+    "transcription": "transcription_1877-11-02.txt",
+    "decryption": "decryption_1877-11-02.txt",
+    "reading": "reading_1877-11-02.md",
+    "translation": "translation_1877-11-02.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.8571,
+    "cipher_words": 7,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Greeting to Isabella in the newly adopted cipher: 'nice, isn't it?'",
+    "note": "6 of 7 cipher words (0.857) exact from the scan alone; 1 hole(s)."
+   },
+   {
+    "doc": "1877-11-04",
+    "label": "Isabella series, 4 November 1877",
+    "transcription": "transcription_1877-11-04.txt",
+    "decryption": "decryption_1877-11-04.txt",
+    "reading": "reading_1877-11-04.md",
+    "translation": "translation_1877-11-04.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.7931,
+    "cipher_words": 29,
+    "holes": 6,
+    "floor_used": false,
+    "summary": "Arranges an afternoon meeting at church and afterwards with mother; five line-end words clipped in the binding gutter.",
+    "note": "23 of 29 cipher words (0.793) exact from the scan alone; 6 hole(s)."
+   },
+   {
+    "doc": "1877-11-05",
+    "label": "Isabella series, 5 November 1877",
+    "transcription": "transcription_1877-11-05.txt",
+    "decryption": "decryption_1877-11-05.txt",
+    "reading": "reading_1877-11-05.md",
+    "translation": "translation_1877-11-05.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.7273,
+    "cipher_words": 11,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "Sends a heartfelt kiss and urges the recipient to go walking often and be sweet.",
+    "note": "8 of 11 cipher words (0.727) exact from the scan alone; 3 hole(s)."
+   },
+   {
+    "doc": "1877-11-11",
+    "label": "Isabella series, 11 November 1877",
+    "transcription": "transcription_1877-11-11.txt",
+    "decryption": "decryption_1877-11-11.txt",
+    "reading": "reading_1877-11-11.md",
+    "translation": "translation_1877-11-11.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 20,
+    "holes": 1,
+    "floor_used": false,
+    "summary": "One week has passed; the goal of their longing draws ever closer; 'until tomorrow'.",
+    "note": "19 of 20 cipher words (0.950) exact from the scan alone; 1 hole(s)."
+   }
+  ]
+ }
+}
