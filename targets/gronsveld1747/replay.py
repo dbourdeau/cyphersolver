@@ -1,11 +1,13 @@
 """Adapter for docs/_replay.py for gronsveld1747 (NL-HaNA 1.10.29 inv. 3940).
 
 The cipher does not mark word division (DIVIDED = False). Plain numbers 1-200
-encode letters and digraphs (en, ij); caret numbers ^2-^733 encode an
-alphabetical word/syllable list; ^735-^970 encode numerals and proper names;
-unmarked 3-digit numbers 367-974 encode Western/Republic political and military
-entities. One unvalued manuscript code (291 on 41R.15) is emitted as an open
-unit (value None) and matched to a [...] hole in reading().
+encode letters and digraphs (en, ij); caret numbers ^2-^733 (plus underlined
+_262) encode an alphabetical word/syllable list; ^735-^978 encode Zee-Mogentheden,
+numerals (^737-^773), ^778 (geenen), and Imperial/German courts, armies, and
+places (^791-^978); unmarked 3-digit numbers 367-974 encode non-German powers
+(Dutch Republic, France, Great Britain, Sweden/Finland, Russia). Unvalued codes
+and omitted-caret tokens are emitted as open units (value None) and matched to
+bracketed emendations or [...] holes in reading().
 """
 import csv
 import pathlib
@@ -64,8 +66,9 @@ def mechanical():
     return out
 
 
-# Word supplied solely for the single open code (291 on 41R.15) is marked as a [...] hole for replay alignment
+# Multi-word or whole-word open-code supplies mapped to [...] for replay alignment
 OPEN_SUPPLIED = {
+    "1747dec12": ("[als voor]",),
     "1747dec28": ("[Weenen]",),
 }
 

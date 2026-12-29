@@ -10,4 +10,4 @@ Berlin le 23. Dec: 1747.
 
 ⟦Het gelaat van Majesteit toont nog gedurig aan dat hoezeer hij alle divertissementen bijwoont, dezelve nogtans niet in staat zijn de grillen uit zijn hooft te verdreijven.⟧
 
-⟦Andrie, die zeer wel geintentioneert is, heeft mij nogtans verseekert dat de Koning niet ligtelijk het oor aan de suggestien van de franche partij zoude verleenen, [en heeft] mij zeer ernstig vermaant het daar heen te willen brengen dat men in Groot Brittannien en de Vereenigde Nederlanden den moet niet laten sakken, en hoe eerder hoe liver sig met Sijne Koninglijke Majesteit over de tijdsomstandigheden moge expliceren.⟧
+⟦Andrie, die zeer wel geintenti[o]neert is, heeft mij nogtans verseekert dat de Koning niet ligtelijk het oor aan de suggestien van de franche partij zoude verleenen, [en heeft] mij zeer ernstig vermaant het daar heen te willen brengen dat men in Groot Brittannien en de Vereenigde Nederlanden den moet niet laten sakken, en hoe eerder hoe liver sig met Sijne Koninglijke Majesteit over de tijdsomstandigheden moge expliceren.⟧
