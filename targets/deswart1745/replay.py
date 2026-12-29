@@ -22,7 +22,11 @@ def mechanical():
         k, line = _d.key(x), []
         for w, g in _c.words(x):
             if _c.read(w, g, k):
-                line.append([(n if t == '*' else t + n, _c.norm(k[t, n] + e)) for t, n, e in g])
+                units = [(n if t == '*' else t + n, _c.norm(k[t, n] + e)) for t, n, e in g]
+                joined = _c.norm(''.join(k[t, n] + e for t, n, e in g))
+                if ''.join(v for _, v in units) != joined:
+                    units = [('-'.join(u for u, _ in units), joined)]
+                line.append(units)
             else:
                 line.append([('-'.join(n for _, n, _ in g), None)])
         out.append((x, line))
