@@ -33,3 +33,13 @@ Status: no write-up (solved by others first: Tomáš Pavuk's reading in JOPPA5/h
 ## Prior work & what this PR adds
 - **Tomáš Pavuk** (`JOPPA5/hcsolve`, `ciphers/hcp-1448/NOTES.md`, 30 Oct 2026) found the key, read most of the upper lines, and already corrected the addressee surname to *Mlle A. Calvet*.
 - **This contribution (`agp1p7`):** full sign-by-sign transcription, mechanical replay, and reading of the faint lower roadway lines (**lines 6–8 and the closing line 9**).
+
+## Independent verification (29 December 2026)
+
+Jakub Frąckiewicz with Gemini (Antigravity) performed an independent blind transcription and verification of `pc_hcp_129` from the unresized 1785×1175 master scan (`pc_hcp_129_pic.JPG`) and address face (`pc_hcp_129_adr-large.jpg`) before opening `transcription.txt` or `reading.md`, and re-ran `python replay.py`.
+
+- **Key and overall reading confirmed:** The alphabetical nine-digit vowel-and-sonorant cipher (`1..5 = a, e, i, o, u`; `6..9 = l, m, n, r`; remaining consonants clear) and all nine lines of the French message are confirmed directly on the master scan, including the faint lower roadway lines `L05`–`L08` (*yeux..!*, *J'ai mis là un bon baiser pour vous.*, *Lettre suit. J'ai*, *reçu votre lettre - Merci!*, plus a small `.S.` beneath the front wheel) and the verso address *Mlle A. Calvet, Institutrice, Lévaré (Mayenne)*. `python replay.py` reproduces all nine decoded lines verbatim.
+- **Proposed palaeographic refinements (existing files left intact for maintainer review):**
+  1. **`L01` group 9 (`p9` → `p19` = *par*):** At full 1785×1175 resolution right of the church spire and comma after `38t292ss2,` (*intéressé,*), the group clearly consists of **three** characters **`p 1 9`** (the vertical `1` matches `1` in `61` = *la* immediately to its right), decoding verbatim to **`par`** (*"bien intéressé, par la lutte"*, idiomatic French with no epistolary abbreviation needed and 0 holes).
+  2. **`L08` final word (`M29c3!`):** On the contrast-enhanced master crop, the initial character shows a crossed-stem European `7` (`m`) or `M` written over `7`, reading *Merci!* in either case.
+
