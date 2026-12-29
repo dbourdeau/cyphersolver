@@ -77,13 +77,14 @@
     "attack": "published key",
     "human_role": "Andrew Beling directed the research. Sol agents transcribed the photograph, applied the alphabet and checked the replay. A separate Sol reader recorded the numerals before seeing the first transcript or reading. No human collation is claimed.",
     "models": [
-      "OpenAI Sol"
+      "OpenAI Sol",
+      "Google Gemini in Antigravity (independent blind verification against museum JPEG and replay audit, 29 Dec 2026)"
     ],
     "tools": [
       "replay.py"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -100,6 +101,16 @@
       "kind": "verification",
       "what": "Replayed the complete cipher transcription against the literal reading and the presentation reading.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "key matching"
+      ],
+      "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against a fresh download of the Museum für Kommunikation Nürnberg JPEG (1697 x 1099 px, with zoomed bottom and 90-degree rotated right-margin crops): confirmed all 82/82 numerals, all 16 word boundaries, punctuation, wavy underline under ARTIG, printed verse, and SERIE LXVI No 1062 imprint; reproduced replay.py cleanly.",
+      "result": "worked"
     }
   ],
   "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "known letter-value alphabet applied; no key was recovered by the project"}, 
@@ -110,7 +121,8 @@
     "key_evidence": "Eugen Antal's Historic Ciphers Portal item 1199 report, pp. 4–5, documents the same 25-value alphabet on the separate 1903 postcard.",
     "key_file": "key.json",
     "verification": [
-      "key confirms"
+      "key confirms",
+      "independent verification"
     ],
     "contribution": [
       "transcription"
@@ -135,6 +147,12 @@
         "role": "transcription",
         "date": "2026-12-12",
         "note": "Two independent AI readings of the picture face agree on all 82 numeral positions in 16 words."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-29",
+        "note": "independent blind verification of all 82 numerals across all five lines against the Museum für Kommunikation Nürnberg photograph and reproduction of replay.py (with Gemini in Antigravity)"
       }
     ],
     "fraction_read": 1.0,
