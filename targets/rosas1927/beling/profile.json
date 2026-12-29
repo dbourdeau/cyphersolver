@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "rosas1927/beling",
+ "title": "L. Mario Río to Félix Díaz, 11 April 1928 (CEHM-Carso DCXXI.16.1616.2): shortwave radio schedule and reciprocal digit table (addition to rosas1927)",
+ "documents": [
+  {
+   "id": "DCXXI.16.1616.2",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.16.1616.2",
+   "date": "11 April 1928",
+   "year": 1928,
+   "country": "Mexico",
+   "route": "L. Mario Río -> Pedro Rodríguez [Félix Díaz]",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Contemporary typed glosses under 11 of 22 words (plus initial 6 on callsign and misread Aq6i on L-4-0-d); 10 words including the shortwave schedule (25 metros, 21-23 horas, mi aparato) are bare."
+   },
+   "length": {
+    "tokens": 126,
+    "distinct": 28,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/16/1616/2/DCXXI.16.1616.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from a zoomed JPEG crop of DCXXI.16.1616.2.0001.jpg."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Self-reciprocal substitution of rosas1927 (a..l <-> l..a, m..u <-> 9..0, v..z <-> z..v), extended here with the reciprocal letter-to-digit direction (M=9..U=0) for numbers.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Letter half published in targets/rosas1927 (Brice Dudout, 25 Dec 2026), and letter runs of DCXXI.16.1616.2 already transcribed and decoded in targets/rosas1927/DCXXI.16.1616.2 (PR #4888, 28 Dec 2026), which explicitly left unread the capital-letter number pairs TM, SP, ST, SR and oydk2o; contemporary typed glosses stand under 11 of 22 words. Reciprocal digit half (M=9..U=0: TM=19, SP=25, ST=21, SR=23, o=6), full reading, translation, replay, and statistical validation added here. Narváez 2019 and HCPortal not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents transcribed the scan, extended rosas1927/key.tsv with the reciprocal digit table, and ran replay and validation. No person has checked the scan or reading.",
+  "tools": [
+   "targets/rosas1927/beling/decode.py",
+   "docs/_validate.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 22 cipher words (126 tokens) of DCXXI.16.1616.2 from a zoomed JPEG crop.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Applied rosas1927/key.tsv and recovered the missing reciprocal digit mapping (M=9..U=0), decoding the bare shortwave schedule (19 to 25 metros, 21 to 23 horas, mi aparato aqui).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applies rosas1927/key.tsv and extends it with the reciprocal digit table (M=9..U=0) confirmed by glossed TM=19, o=6 and bare SP=25, ST=21, SR=23.",
+  "key_file": "key.tsv",
+  "key_evidence": "docs/_validate.py pass on the 104 letter-cipher tokens; reciprocal digit rule confirmed on TM=19, SP=25, ST=21, SR=23, o=6.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.909,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 20 of 22 cipher words clean (90.9%); 1 typist slip (estaci6n), 1 unconfirmed callsign (oydk2o).",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 104,
+   "types": 20,
+   "tokens_per_type": 5.2,
+   "score": -2.26,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.451,
+     "sd": 0.753,
+     "max": -5.76,
+     "z": 6.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.606,
+     "sd": 0.257,
+     "max": -3.388,
+     "z": 5.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.801,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.260; polyphony 0.0; 0 unread tokens left out; annealer on real text reached -2.801"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-10-28",
+    "source": "research/latam_mexico/cehm_hits.json",
+    "note": "Catalogued DCXXI.16.1616.2 (Archivo No. 93,502)."
+   },
+   {
+    "who": "dudout",
+    "role": "prior solution",
+    "date": "2026-12-28",
+    "source": "targets/rosas1927; targets/rosas1927/DCXXI.16.1616.2 (PR #4888)",
+    "note": "Published the letter substitution of L. Mario Río in targets/rosas1927 and transcribed/read the letter runs of DCXXI.16.1616.2 (jefe, metros, horas, mi aparato, aquí), leaving TM, SP, ST, SR and oydk2o unread."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1928",
+    "note": "Contemporary typed glosses under 11 of 22 cipher words on DCXXI.16.1616.2."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: recovered the missing reciprocal digit half (M=9..U=0) decoding Dudout's unread number pairs (SP=25, ST=21, SR=23, TM=19, o=6), plus full Spanish reading, English translation, replay, and statistical validation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Typist slip o for 6 in h2-1Ljdo8 (estación)",
+    "blocker": "no-key-material",
+    "detail": "Clear on the enlarged scan; typist struck o instead of 6."
+   },
+   {
+    "item": "Unconfirmed amateur radio callsign oydk2o (6wibs6)",
+    "blocker": "no-key-material",
+    "detail": "Initial o=6 is glossed, but the callsign body cannot be independently confirmed from the scan."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.16.1616.2",
+    "label": "DCXXI.16.1616.2, 11 April 1928",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.909,
+    "cipher_words": 22,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "L. Mario Río proposes shortwave radio communication on 19 to 25 meters between 21:00 and 23:00 daily using their existing cipher."
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scan is linked in sources.tsv."
+ }
+}

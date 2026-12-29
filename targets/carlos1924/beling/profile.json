@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "target": "carlos1924/beling",
+ "title": "Carlos [Charles Moneglia] to Félix Díaz, 4 December 1924 (CEHM-Carso DCXXI.11.1070.1): closes open key gap 46=y and adds 59=c, 98=h (addition to carlos1924)",
+ "documents": [
+  {
+   "id": "DCXXI.11.1070.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.11.1070.1",
+   "date": "4 December 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "Carlos [Charles Moneglia] -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": false,
+    "source": "Contemporary 1924 pencil notes in the left margin beside all cipher blocks on pages 2 and 3 (a la Casa / Pearson, aquiescencia / a las proposiciones que le ... hecho, Lord Caudry, Crnl. Galvez / del Sur)."
+   },
+   "length": {
+    "tokens": 86,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1070/1/DCXXI.11.1070.1.0002.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from compact JPEG crops of pages 2 and 3; page 1 verified clear text only."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic two-digit number table of carlos1924, extended here with 46=y (closing an open gap), 59=c, and 98=h.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "distinct_symbols": 40,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Base table published in targets/carlos1924 (Brice Dudout, 25 Dec 2026); contemporary 1924 pencil margin notes stand beside all cipher passages on pages 2 and 3 of DCXXI.11.1070.1. Narváez 2019 and HCPortal not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents transcribed pages 2-3 from scan crops, applied carlos1924/key.tsv, resolved 46=y, 59=c, 98=h, and ran replay checks. No person has checked the scans or reading.",
+  "tools": [
+   "targets/carlos1924/beling/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 7 cipher runs (86 tokens, 40 distinct signs) on pages 2 and 3 of DCXXI.11.1070.1 from compact JPEG crops.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied carlos1924/key.tsv and settled 46=y (lord coudray), 59=c (a la casa pearson, lord coudray), and 98=h (ha hecho): 19/20 words clean (95.0%), agreeing with the 1924 margin notes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 86 tokens, 40 types, es-modern order 4: reading -2.511 per letter; random keys -6.601 (z 8.2); key annealed onto shuffled ciphertext best -2.6 (mean -2.74, z 1.3); annealer on real text -2.634. Verdict: weak.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applies carlos1924/key.tsv to a newly located 3-page letter (missed by page-1 sweeps), confirming 46=y (an open gap in carlos1924) and adding 59=c and 98=h against 1924 margin notes.",
+  "key_file": "key.tsv",
+  "key_evidence": "All three new signs follow carlos1924's last-digit homophone columns (*6=y with 16; *9=c with 39,99; *8=h with 38,58) and match the 1924 margin glosses.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.95,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 19 of 20 cipher words clean (95.0%); 1 typist slip (heho for hecho); image-only count 19/20.",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "prior solution",
+    "date": "2026-12-25",
+    "source": "targets/carlos1924",
+    "note": "Recovered and validated the carlos1924 homophonic number table across eight letters."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1924",
+    "note": "Left-margin pencil notes of 1924 beside all cipher blocks on pages 2 and 3 of DCXXI.11.1070.1."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located DCXXI.11.1070.1 (cipher on pages 2-3, missed by page-1 sweeps)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located DCXXI.11.1070.1 (cipher on pages 2-3), transcribed 86 tokens, confirmed 46=y (closing open carlos1924 gap) and added 59=c and 98=h, with replay."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Typist slip heho (R03) for hecho",
+    "blocker": "no-key-material",
+    "detail": "Clear on the scan; typist omitted c in hecho."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.11.1070.1",
+    "label": "DCXXI.11.1070.1, 4 December 1924",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 20,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Carlos reports approaching Casa Pearson and British arms depots in Belize awaiting Félix Díaz's acquiescence to Lord Cowdray's proposals, and notes that Colonel Gálvez left to brief the Generals of the South."
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scans are linked in sources.tsv.",
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 86,
+   "types": 40,
+   "tokens_per_type": 2.15,
+   "score": -2.511,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.601,
+     "sd": 0.496,
+     "max": -5.137,
+     "z": 8.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.74,
+     "sd": 0.175,
+     "max": -2.6,
+     "z": 1.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.634,
+   "verdict": "weak",
+   "notes": "claimed per-occurrence score -2.511; polyphony 0.0; 0 unread tokens left out; annealer on real text reached -2.634"
+  }
+ }
+}
