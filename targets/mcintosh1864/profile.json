@@ -182,8 +182,14 @@
   },
   {
    "date": "2026-12-29",
+   "kind": "verification",
+   "what": "The 16 doubtful places looked at enlarged by an AI agent (Claude) who knew the key, against clear signs of the same hand: 12 settled, 4 left as holes (NOTES.md, \"Transcription doubts\").",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
    "kind": "statistics",
-   "what": "Strict reading count (scripts/count_strict.py), written after the reading and with no effect on the criterion: 53 of 69 places read with sure signs (0.768), 16 holes.",
+   "what": "Reading count per letter (scripts/count_strict.py), with no effect on the criterion: p. 29 17 of 18, p. 38 33 of 36, p. 42 15 of 15, total 65 of 69 (0.942). With every single-reader doubt as a hole: 53 of 69 (0.768).",
    "result": "worked"
   }
  ],
@@ -195,9 +201,9 @@
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/count_strict.py over transcription_mcintosh1864.tsv: 53 of 69 places (67 coded groups and 2 struck or blotted places). Holes: the 2 [#], the open group nt/it, and the 13 other groups in which either reader marked a sign doubtful (among them \"and\", p. 29). Misspelt words with sure signs count as read. Not to be confused with 58 of 67, the share of groups that are dictionary words.",
+  "fraction_read_source": "scripts/count_strict.py over transcription_mcintosh1864.tsv: 65 of 69 places (67 coded groups and 2 struck or blotted places). Holes: the 2 [#] and the open group nt/it (p. 38), and \"and\" (p. 29). 12 other doubts were settled (NOTES.md, \"Transcription doubts\"); with every single-reader doubt as a hole the count is 53 of 69 (0.768). Not to be confused with 58 of 67, the share of groups that are dictionary words.",
   "fraction_read_unit": "words",
-  "fraction_read": 0.768,
+  "fraction_read": 0.942,
   "verification": [
    "matched control"
   ],
@@ -241,27 +247,63 @@
    {
     "item": "p. 38 l. 3, after 62t29",
     "blocker": "workable",
-    "detail": "a 1 (which would give \"a\") or a smudge"
+    "detail": "a 1 (which would give \"a\") or a smudge; a person could look at the scan or the original"
+   },
+   {
+    "item": "p. 38 l. 3, after w1t38g",
+    "blocker": "workable",
+    "detail": "a stain and a blot; a person could look at the scan or the original"
    },
    {
     "item": "p. 38 l. 4, sixth group",
     "blocker": "workable",
-    "detail": "8 or 3: \"nt\" or \"it\""
+    "detail": "8 or 3: \"nt\" or \"it\"; a person could look at the scan or the original"
+   },
+   {
+    "item": "p. 29 l. 2, third group",
+    "blocker": "workable",
+    "detail": "\"and\", two clogged signs, mainly from the context; a person could look at the scan or the original"
    }
   ],
   "texts": [
    {
-    "doc": "all",
-    "label": "The coded endings of the three letters",
+    "doc": "mcintosh1864-p29",
+    "label": "23 May 1864, coded ending (p. 29)",
     "transcription": "transcription_mcintosh1864.tsv",
     "decryption": "decryption_mcintosh1864.txt",
     "state": "read in part",
     "language": "en",
-    "summary": "At the end of three letters of 1864 to his niece, a soldier in Virginia sends word to \"miss mag\": he has answered her letter and wants her to write; he has had no answer to his last one; he will enclose a letter for her to be handed on.",
-    "note": "The writer's spelling is kept. [#] = struck or blotted; [nt/it] = open. No review of the reading is recorded. cipher_words, holes and read_share from scripts/count_strict.py (p. 29: 9 of 18; p. 38: 31 of 36; p. 42: 13 of 15).",
-    "read_share": 0.768,
-    "cipher_words": 69,
-    "holes": 16
+    "cipher_words": 18,
+    "holes": 1,
+    "read_share": 0.944,
+    "summary": "Isaac McIntosh, a soldier in Virginia, asks his niece to tell \"miss mag\" that he has answered her letter and wants her to write to him.",
+    "note": "Lines p29 of both files. Counted by scripts/count_strict.py. The writer's spelling is kept; [#] = struck or blotted, [nt/it] = open. No review of the reading is recorded."
+   },
+   {
+    "doc": "mcintosh1864-p38",
+    "label": "28 Aug 1864, coded ending (p. 38)",
+    "transcription": "transcription_mcintosh1864.tsv",
+    "decryption": "decryption_mcintosh1864.txt",
+    "state": "read in part",
+    "language": "en",
+    "cipher_words": 36,
+    "holes": 3,
+    "read_share": 0.917,
+    "summary": "He asks his niece to tell \"miss mag\" that he would like to hear from her once more: he wrote the last letter and has had no answer yet.",
+    "note": "Lines p38 of both files. Counted by scripts/count_strict.py. The writer's spelling is kept; [#] = struck or blotted, [nt/it] = open. No review of the reading is recorded."
+   },
+   {
+    "doc": "mcintosh1864-p42",
+    "label": "18 Sept [1864], coded ending (p. 42)",
+    "transcription": "transcription_mcintosh1864.tsv",
+    "decryption": "decryption_mcintosh1864.txt",
+    "state": "read in part",
+    "language": "en",
+    "cipher_words": 15,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "He will enclose a letter in his niece's, to be handed to \"miss mag\".",
+    "note": "Lines p42 of both files. Counted by scripts/count_strict.py. The writer's spelling is kept; [#] = struck or blotted, [nt/it] = open. No review of the reading is recorded."
    }
   ],
   "key_file": "key.tsv",
