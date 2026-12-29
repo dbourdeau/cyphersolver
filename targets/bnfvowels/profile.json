@@ -320,7 +320,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "In print for three of the nine: Latin 5294 (Archiv der Gesellschaft für ältere deutsche Geschichtkunde 7, 1839), Latin 17868 (Thorndike, History of Magic I, 1923, p. 715), the address in Latin 14167 (Levison 1946, Behrends 1976). In Latin 7299A, 12711, 13360 and 5294 some or all of the words also stand in clear on the page. Juste 2007 and Cinato 2015 not opened.",
+   "where": "Known for five of the nine: Latin 5294 (Archiv der Gesellschaft für ältere deutsche Geschichtkunde 7, 1839), Latin 17868 (Thorndike, History of Magic I, 1923, p. 715), the address in Latin 14167 (Levison 1946, Behrends 1976), Latin 17848 (Marco Ponzi, Medium, 15 Dec 2023), Latin 12711 (coded words printed in Tessier, Recueil des actes de Charles II le Chauve II, p. 310). In Latin 7299A, 12711, 13360 and 5294 some or all of the words also stand in clear on the page. Juste 2007 searched by word only; Cinato 2015 not seen.",
    "found": "after reading",
    "used": false
   },
@@ -392,6 +392,12 @@
    "kind": "literature search",
    "what": "Full-text search of archive.org for the coded words themselves: Latin 5294, 17868 and 14167 deciphered in print; nothing for the words tried from 17848, 12711, 7299A, 13090 and 13360; errors for several words and all of 7497.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Wider search (Google Books, HathiTrust, web, Persee) for earlier readings: Latin 17848 solved by M. Ponzi in 2023, coded words of Latin 12711 printed in Tessier's edition; nothing for 7299A, 7497, 13090, 13360; Cinato 2015 not seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -450,6 +456,20 @@
     "covers": "the address in Latin 14167",
     "note": "edition of 1976 prints the cryptogram from several manuscripts; found after the reading here",
     "source": "https://archive.org/details/letterspoemsoffu0000fulb"
+   },
+   {
+    "who": "ponzi-m",
+    "role": "prior solution",
+    "covers": "Latin 17848",
+    "note": "printed the recipe with the coded words and their solution in 2023; found after the reading here",
+    "source": "https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488"
+   },
+   {
+    "who": "tessier-g",
+    "role": "prior solution",
+    "covers": "Latin 12711",
+    "note": "his edition of the charter prints the text in clear and the coded words in the notes, p. 310; seen in a search extract; found after the reading here",
+    "source": "https://catalog.hathitrust.org/Search/Home?lookfor=Recueil+des+actes+de+Charles+II+le+Chauve"
    }
   ],
   "gaps": [
