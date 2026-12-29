@@ -29,3 +29,12 @@ Both the Paris postmark on `CDLIV.2a.1910.19.90.0001.jpg` (`PARIS 75 R. LAPEROUS
 - [x] key-rebuild: verified mechanical replay (`docs/_replay.py --check`) and statistical controls (`control.py`).
 - [x] retry: re-checked ambiguous glyphs/characters against enlarged scan crops.
 - [x] physical: none (read in full).
+
+## Independent verification (29 December 2026)
+
+Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Antigravity) against fresh downloads of all three CEHM-Carso viewer JPEGs (`CDLIV.2a.1910.19.90.0001.jpg`, `19.90.0002.jpg`, and contemporary translation `CDLIV.2a.1910.19.89.0001.jpg`), read before opening `transcription.txt` or `reading.md`:
+
+- **Western Union tape (`19.90.0002.jpg`) & Paris envelope (`19.90.0001.jpg`).** All 78 tokens across clauses `C01`–`C07` (including every tape spelling variant `DILUCOON`, `GNISANTE`, `LLOVISENA`, `MOLLETTE`, `DISRTIDO`, inked-over `CUDORICO`, `CONSUNO`, `PONDA`) match `transcription.txt` exactly. Zoomed crop of `C07` confirms `OBXOCDY WKNOBY +` (the fourth letter is a full oval `O`, lighter on the right stroke, clearly distinct from the adjacent open `C`), decoding 13/13 to `ERNESTO MADERO` under Caesar +10. Zoomed postmark crop confirms `PARIS 75 R. LAPÉROUSE 13.35 1 8bre 11` (1 October 1911) and address tape `LIMANTOUR 16 CLARE DES ETATS UNIS PARIS`.
+- **Contemporary translation (`19.89.0001.jpg`).** Matches `reading.md` word for word, including `dirijido á Limantour`, superscript `(?)` above `pretensiones`, the blank `deplorando ( ? )`, signature `Ernesto Madero.`, and docket `Recibido, París 1º 8bre 1911`.
+- **Script & control reproduction (`python -B`).** `control.py` reproduced identically (`real=13/13 vs null=0.4972±0.9279 (max=7), z=13.47, exceedances=0/5000`); `replay.py` reproduced identically (`7 tape clauses & Caesar +10 signature replayed cleanly. Checksums match.`). Existing transcription, key, and reading files are left untouched.
+
