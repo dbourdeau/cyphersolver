@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "eveline1872",
+ "title": "Eveline and Allan: transposed and reversed personal notice in Berliner Gerichts-Zeitung, 6 April 1872",
+ "documents": [
+  {
+   "id": "1872-04-06",
+   "read": "read in part",
+   "shelfmark": "Berliner Gerichts-Zeitung (Berlin), Saturday 6 April 1872, p. 4, column 1 (headed Eveline., signed Allan.)",
+   "year": 1872,
+   "date": "6 April 1872",
+   "country": "Germany",
+   "route": "Allan (Berlin) -> Eveline",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Clear heading Eveline. and signature Allan. only; no decipherment printed or found elsewhere."
+   },
+   "length": {
+    "tokens": 195,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1872-04-06.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Bayerische Staatsbibliothek Munich (MDZ IIIF bsb10941735_00242) and Deutsches Zeitungsportal (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Three AI transcriptions from the native BSB scan crop (the second and third completely blind); the third blind audit at 6x zoom caught the Fraktur ck ligature in chilckülg (line 4, word 4), resolving all 38 words. Fraktur body type with bold Fraktur heading and bold Antiqua signature."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "5-column vertical word transposition (column heights 8, 8, 7, 8, 7; written down columns, read across rows) combined with digraph-preserving word reversal (Fraktur ligatures ch, ck, ſt, ſſ kept intact; vowel digraphs ei/ie kept intact in 7 of 12 words and reversed in 5). Word division is kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": true,
+   "note": "Ordinary German umlaut ü retained inside reversed words (eſüs, eſſük, chilckülg)."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, issues and pull requests, and the web on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (blind second transcription, counts). AI agents searched Deutsches Zeitungsportal, fetched the native BSB scan crop, transcribed, solved, ran the statistical control, checked and packaged. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Deutsches Zeitungsportal public Solr API (Deutsche Digitale Bibliothek)",
+   "Bayerische Staatsbibliothek MDZ IIIF image service",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only recovery, statistical control, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Deutsches Zeitungsportal (DDB public Solr API) for reversed German personal-column words located this 6 April 1872 notice in Berliner Gerichts-Zeitung.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular sweep (derive_key.py) using the repository's general de-modern order-4 character language model recovered word reversal (gain +2.16 nats/letter) and column width W=5 automatically (all 10 W=5 height partitions rank above every other width W=2..8); German clause grammar uniquely selects [8,8,7,8,7] among those 10 placements.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Three transcriptions from the native BSB Munich IIIF scan crop (bsb10941735_00242), the second and third completely blind; 6x zoom inspection caught the Fraktur ck ligature in chilckülg, giving full agreement across all 38 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 31 of 38 cipher words (81.6%) exact under the fixed mechanical rule (36 of 38, 94.7%, allowing optional ei/ie reversal), with all 7 departures listed in slips.tsv.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "5-column vertical word transposition (heights 8, 8, 7, 8, 7) with digraph-preserving word reversal (ch, ck, ſt, ſſ, ei, ie), recovered directly from the ciphertext without any key sheet or crib (width W=5 and reversal via de-modern LM; bottom-row 3-word slots via German clause grammar).",
+  "key_evidence": "One parameterless 5-column vertical word transposition plus word reversal yields connected, grammatical 1872 German prose across all 38 words (31 of 38 exact under the fixed digraph rule; 36 of 38 allowing optional ei/ie reversal).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8158,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "31 of 38 cipher words (0.816) exact from the native scan under the fixed 5-column transposition + digraph-preserving reversal rule (decode.py --check, docs/_replay.py --check); 5 ei/ie reversal variants and 2 letter slips.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery in Deutsches Zeitungsportal / BSB Munich, blind-checked transcription, ciphertext-only recovery, statistical control, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "l[ie]be, bl[ei]be, h[ie]r, v[ie]r, d[ei]nen, fahr[e], [uh]r: 7 words",
+    "blocker": "needs-physical-access",
+    "detail": "five words where the writer reversed ei/ie letter by letter instead of keeping the digraph intact, plus two single-word slips (arhaf for fahre, ruh for uhr); only the original manuscript notice submitted to the Berliner Gerichts-Zeitung office (not known to survive) could distinguish writer from compositor error"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1872-04-06",
+    "label": "Berliner Gerichts-Zeitung, 6 April 1872",
+    "transcription": "transcription_1872-04-06.txt",
+    "decryption": "decryption_1872-04-06.txt",
+    "reading": "reading_1872-04-06.md",
+    "translation": "translation_1872-04-06.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.8158,
+    "cipher_words": 38,
+    "holes": 7,
+    "floor_used": false,
+    "summary": "Allan writes to Eveline ('my dear sweet wife'), relieved she received his letter, vowing to stay firm, staying four more days, driving past at 4 a.m., and promising the next letter Tuesday.",
+    "note": "31 of 38 cipher words (0.816) exact under the fixed mechanical rule; 5 ei/ie reversal variants and 2 slips."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "de-modern order-4 character LM (control.py)",
+   "file": "decryption_1872-04-06.txt",
+   "tokens": 195,
+   "types": 23,
+   "tokens_per_type": 8.48,
+   "score": -2.02062,
+   "nulls": {
+    "random_perm_orient": {
+     "n": 5000,
+     "mean": -3.77213,
+     "sd": 0.23385,
+     "z": 7.49,
+     "p": 0.0
+    },
+    "random_word_order": {
+     "n": 5000,
+     "mean": -2.12743,
+     "sd": 0.04545,
+     "z": 2.35,
+     "p": 0.0102
+    }
+   },
+   "verdict": "pass",
+   "notes": "5-column vertical word transposition with digraph-preserving word reversal (docs/_validate.py is for monoalphabetic substitution). Validated by 5,000-trial non-circular de-modern order-4 character LM control (control.py): obs=-2.02062 vs random permutation+orientation null=-3.77213+/-0.23385 (z=+7.49, 0/5000 ties); pure word-order null z=+2.35 (p=0.0102)."
+  }
+ }
+}
