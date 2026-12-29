@@ -1,0 +1,252 @@
+{
+ "conditions": {
+  "attack": "key from archive",
+  "first_date": "2026-12-29",
+  "human_role": "Mikael Hammarlind directed the work: he supplied a draft solution for f. 399r prepared with an external Claude, set the counting rules (corrections counted as holes, the 95% read bar), directed the verification and the f. 399v attack, reconciled the one-group count difference, and decided to submit below the bar as read in part / decoded, not read.",
+  "inputs": [
+   "images"
+  ],
+  "last_date": "2026-12-29",
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "tools": [
+   "Python scripts (word counts, Italian lexicon check against lang/lexicons/it.json.gz, tetragram language-model scoring with shuffled controls)"
+  ]
+ },
+ "documents": [
+  {
+   "cleartext_in_document": "none",
+   "country": "Italy",
+   "id": "399r",
+   "language": "Italian",
+   "length": {
+    "distinct": 128,
+    "file": "transcription_399r.txt",
+    "measured": false,
+    "tokens": 175,
+    "unit": "code groups"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "read": "read in part",
+   "shelfmark": "Philadelphia, University of Pennsylvania, Oversize Ms. Codex 326, f. 399r",
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Not blind: the key row stands on the same page and the sense was followed while transcribing. Afterwards spot-checked against the image (lines 1, 8, 14, 18) and the 25 unresolved words re-read at master resolution; counts reproduced by script.",
+    "source": "OPenn master image 2446_0706 (4442x5874), https://openn.library.upenn.edu/Data/0002/mscodex326/"
+   },
+   "year": "unknown"
+  },
+  {
+   "cleartext_in_document": "none",
+   "country": "Italy",
+   "id": "399v",
+   "language": "unknown",
+   "length": {
+    "distinct": 40,
+    "file": "transcription_399v.txt",
+    "measured": false,
+    "tokens": 50,
+    "unit": "code groups"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "read": "not read",
+   "shelfmark": "Philadelphia, University of Pennsylvania, Oversize Ms. Codex 326, f. 399v (lower half)",
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "A struck two-line draft above a four-line fair copy; the fair copy is the frozen stream (50 groups, 48 numbered, sha256 4775c3dca143b5066a6120ae3ac55e71ca7545d653f09525e54d4cfd4a8d746c). Sign labels are shape labels, not values.",
+    "source": "OPenn master image 2446_0707 (4442x5874), https://openn.library.upenn.edu/Data/0002/mscodex326/"
+   },
+   "year": "unknown"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "credits": [
+   {
+    "date": "2026-12-29",
+    "note": "Reading of f. 399r in part and the f. 399v transcription and tests, with Claude",
+    "role": "solution",
+    "who": "hammarlind"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the key row written under the text on f. 399r itself",
+    "date": "2026-12-29"
+   }
+  ],
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "transcription_399r.txt and decryption_399r.txt: cipher words of f. 399r, 150 of 175 read as sense (85.7%); f. 399v is unread and is counted in gaps, not in this fraction.",
+  "fraction_read_unit": "words",
+  "gaps": [
+   {
+    "blocker": "open-codes",
+    "detail": "At every disputed position the master image shows the sign transcribed, a different sign from the one the key requires; the holes are the scribe's and no image or reader can close them by the key. Listed word by word in NOTES.md.",
+    "item": "23 words of f. 399r corrected from the sense (scribal slips, blots, abbreviations)"
+   },
+   {
+    "blocker": "open-codes",
+    "detail": "The key gives 'permo rdolo', not Italian words; the signs are confirmed sign-for-sign at master resolution.",
+    "item": "2 words of f. 399r still open (line 18, ua47i 4ripi)"
+   },
+   {
+    "blocker": "no-key-material",
+    "detail": "The (sign, number) pairs point to a numbered list of at least 82 entries that is not on ff. 398v-399v and was not found in a sweep of all 717 OPenn images of the codex. No value is assigned to any pair.",
+    "item": "f. 399v second cipher unread (50 groups)"
+   }
+  ],
+  "key": "partial",
+  "key_evidence": "The key row on f. 399r itself, verified letter-for-letter against the OPenn master image (4442x5874); the lexicon check separates the true key from 2,000 shuffled keys (64.0% against a maximum of about 8-9%).",
+  "key_file": "key_399r.tsv",
+  "method": "read with known key",
+  "method_basis": "f. 399r was read with the key row written under the text on the same page, verified letter-for-letter against the OPenn master image.",
+  "parts": [
+   {
+    "basis": "Read with the key row written on the page itself; 150 of 175 words read (85.7%), under the 95% bar.",
+    "extent": "partial",
+    "label": "f. 399r, the love letter",
+    "method": "read with known key"
+   },
+   {
+    "basis": "Transcribed and frozen and its structure characterised; its numbered list does not survive on ff. 398v-399v or anywhere in the codex.",
+    "extent": "none",
+    "label": "f. 399v, the second cipher",
+    "method": "not solved"
+   }
+  ],
+  "provenance": "contributed",
+  "texts": [
+   {
+    "decryption": "decryption_399r.txt",
+    "doc": "399r",
+    "reading": "reading_399r.md",
+    "state": "read in part",
+    "transcription": "transcription_399r.txt",
+    "translation": "translation_399r.md"
+   },
+   {
+    "doc": "399v",
+    "state": "decoded, not read",
+    "transcription": "transcription_399v.txt"
+   }
+  ],
+  "verification": [
+   "key confirms"
+  ]
+ },
+ "schema_version": 1,
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "result": "worked",
+   "what": "Prior publication check for the shelfmark: this project's issues, Zenodo and the web; the library record says only 'a cipher (f. 398v-399v)'. DECODE not independently queried."
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "result": "partial",
+   "what": "f. 399r transcribed from the OPenn image (draft solution supplied by the contributor, prepared with an external Claude): 175 cipher words in 18 lines; the key row under the text read off the page."
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "result": "worked",
+   "what": "The key row written under the f. 399r text applied unchanged; two text-derived points added: an r-like second form of the sign 2 (d), and the sign 2 also standing for e in 10 words."
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "result": "partial",
+   "what": "Decryption split into an Italian reading with translation: 140 of 175 words exact under the key row, 150 with the 2=e rule (85.7%); 23 words corrected from the sense and counted as holes; 2 words open (line 18)."
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "result": "worked",
+   "what": "Counts reproduced by script from the transcription; key row verified letter-for-letter against the OPenn master image; transcription spot-checked (lines 1, 8, 14, 18); the 25 unresolved words re-read at master resolution (4442x5874): none flipped - all 23 corrections are the scribe's own wrong signs on the image. Lexicon check: 55/86 words of 4+ signs in the Italian lexicon for the true key against a shuffled-key maximum of about 8-9%."
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "result": "worked",
+   "what": "f. 399v second cipher and the tables on ff. 398v-399v transcribed from the master images and frozen: fair copy 50 groups (48 numbered), sha256 4775c3dca143b5066a6120ae3ac55e71ca7545d653f09525e54d4cfd4a8d746c; a one-group count difference against the draft (50 vs 49) reconciled on the image - F3's c32 is the writer's unstruck replacement for the struck L59."
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "result": "ruled out",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Table B (the complete alphabet table on the page) tested as the f. 399v cipher's letter key in five shape-bridge variants, scored against a period Italian tetragram model with 2,000 shuffled controls each."
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "statistics",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis",
+    "statistical test"
+   ],
+   "what": "Structure of the f. 399v stream: 39 distinct (sign, number) pairs over 49 sign-bearing groups; no sign takes a fixed number; the two word-table signs that occur do not keep a fixed number either. The pair is the unit. A sweep of all 717 OPenn images of Ms. Codex 326 found no numbered list and no second text in this system anywhere in the codex."
+  }
+ ],
+ "system": {
+  "diacritics": {
+   "note": "f. 399v groups carry small raised numbers (1-82) as part of the group; f. 399r has a clear abbreviation stroke (p~) that is not cipher.",
+   "used": true
+  },
+  "distinct_symbols": 33,
+  "homophones": {
+   "used": false
+  },
+  "key_order": "alphabetical",
+  "nomenclator": {
+   "entries": 11,
+   "kinds": [
+    "common words",
+    "syllables"
+   ],
+   "present": true,
+   "unread_groups": 49
+  },
+  "notes": "distinct_symbols counts the 21 signs of the f. 399r key row plus the 12 sign shapes of f. 399v (11 signs and the blot). The 11 nomenclator entries are the word signs of the table on ff. 398v-399v; the f. 399v code's own list (at least 82 entries) does not survive on these pages.",
+  "nulls": {
+   "present": false
+  },
+  "summary": "Two different systems on one opening: f. 399r is a monoalphabetic substitution on 21 signs with its key row written on the page (one sign polyphonic, 2 = d and e); f. 399v is a code of (base sign, raised number) pairs, plausibly sign = category and number = entry in a numbered list of at least 82 entries, the list itself missing.",
+  "symbol_kind": "letters and symbols",
+  "types": [
+   "monoalphabetic",
+   "polyphonic",
+   "nomenclator",
+   "code"
+  ],
+  "word_division": "kept"
+ },
+ "target": "codex326",
+ "title": "Penn Ms. Codex 326, ff. 398v-399v (catalogue 13097): an Italian love letter read in part with the key on the page, and a second cipher not read"
+}
