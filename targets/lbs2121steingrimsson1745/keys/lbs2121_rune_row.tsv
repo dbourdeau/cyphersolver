@@ -1,0 +1,29 @@
+# The rune row of Lbs 2121 4to (65r line A and 115v), with the source of each value. Labels are the shape names of transcription.tsv.
+# std = the value of the shape in the standard later Icelandic rune row (keys/runes_standard.md): counts.
+# ana = a shape analogy with a standard rune; rec = recovered from the words of these two leaves (the scribe's name, Jón Steingrímsson, in clear
+#       elsewhere in the manuscript, was the crib). ana and rec count when at least two different words fix the value (maintainer's review of
+#       #4594, 28 Dec 2026); fixed by one word only, the sign is a hole. scripts/recount.py works this out from words.tsv and prints the words.
+label	shape	value	source	different words that fix it	counted
+STAFF / ᛁ	plain staff	i, j	std	byrjuð, fimtanda, Jón, Steingrímsson, rjettu, sjálfur, skrifað	yes
+STAFF_BAR2L	staff with two short bars on the left (ᚮ)	o	std	nóvember, Steingrímsson, og	yes
+LAMBDA	staff with a stroke down-right (ᚿ)	n	std	þann, fimtanda, Jón, Steingrímsson, hana	yes
+T	T (ᛏ)	t	std	fimtanda, Steingrímsson, rjettu	yes
+R	R (ᚱ)	r	std	byrjuð, Steingrímsson, rjettu, hefur, sjálfur, skrifað	yes
+B	B (ᛒ)	b	std	byrjuð, nóvember, sögubók	yes
+PSI	Ψ (ᛘ)	m	std	fimtanda, nóvember, Steingrímsson, með	yes
+FEOH	staff with two branches rising right (ᚠ)	f	std	fimtanda, hefur, sjálfur, skrifað	yes
+STAR6	six-armed star (ᚼ)	h	std	hefur	yes
+K	K	k	std	sögubók, skrifað	yes
+STAFF_BAR1L	staff with one short bar on the left	ó	ana (one-branch ᚮ)	Jón, sögubók	yes
+RING_MID / RING_LOW	staff through a ring	e	ana (dotted i ᛂ, a ring for the dot)	nóvember, Steingrímsson, þessa, með, rjettu, hefur	yes
+SEVEN_BAR	7 with a cross-bar	ð	ana (dotted t ᛑ)	fimtanda, skrifað	yes
+THORN_M	mirrored P with a top bar	þ	ana (mirrored ᚦ)	þann, þessa	yes
+SEVEN	7	ð	rec	byrjuð, með	yes
+PI_A	Л: an S-curve and a staff	a	rec	þann, fimtanda, á, þessa, hana, sjálfur, skrifað	yes
+ARCH_FOOT	staff standing in an arch	u, v	rec	byrjuð, nóvember, sögubók, rjettu, hefur, sjálfur	yes
+RING_FOOT	staff ending in a round loop	s	rec	þessa, sjálfur, skrifað	yes (the same shape is s in Lbs 526 8vo, lbs526rune1781)
+P_DOT	P with a dot in the bowl	g	rec	Steingrímsson, og	yes
+LAMBDA_M	Λ (symmetric)	n	rec	nóvember	no: one word
+L_FOOT	staff with an up-left stroke and a foot bar	l	rec	sjálfur	no: one word
+DIAMOND_FOOT	staff ending in a diamond	s	rec	Steingrímsson	no: one word
+RING_FOOT_DOT	ring-foot staff with a dot above	(none)	-	(sögubók, proposed)	no value

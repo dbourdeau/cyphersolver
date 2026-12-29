@@ -1,0 +1,49 @@
+# JS 61 4to f. 42r: blind copy of the three cipher lines and the signature below the verse line. COPY ONLY.
+# Notation: · = the dot between tokens; overline written as ̄ on each digit (1̄3̄); = is the line-end hyphen; , is a comma.
+# Full strings (preferred readings):
+#  L1: 7·4·1·17· Sg·1̄3̄·9· U1·6·9·1̄3̄, Sú c4̶17· k21·9·1̄3̄=
+#  L2: 1· u1̄2̄· k21·1·4·1·17· m1418, K1·12·2·1· S10·9·13=
+#  L3: 9· U1·6·9·13·1̄3̄· —
+#  Sig: 2· D·18·
+line	n	token	alternatives / notes	confidence
+L1	1	7	the first glyph has the same shape as the last glyph of token 4 ("17"): a hooked top and a long down-stroke; alt 4 (open-top 4)	medium
+L1	2	4	closed/crossed 4, a different shape from token 1	high
+L1	3	1		high
+L1	4	17	second digit as in token 1: 7, alt 4	medium
+L1	5	Sg	capital S + g (g with a looped descender); alt S9	medium-high
+L1	6	1̄3̄	13 with an overline	high
+L1	7	9	alt g	medium
+L1	8	U1	capital U (C-like curve with an up-stroke) + 1; alt C1, V1	medium
+L1	9	6	alt b	medium
+L1	10	9	alt g	medium
+L1	11	1̄3̄,	13 with an overline, then a comma	high
+L1	12	Sú	S + u with an acute or dot over the second minim; alt Si̇u, Sü	medium
+L1	13	c4̶17·	c, then a glyph like the crossed 4 of token 2 (alt ʒ/ƶ, a z with a bar), then 1 (alt r), then 7 (alt y); dots between them not visible	low
+L1	14	k21	k + 21	high
+L1	15	9	alt g	medium
+L1	16	1̄3̄=	13 with an overline + line-end hyphen	high
+L2	1	1		high
+L2	2	u1̄2̄	u + 12 with a stroke over it (overline or flourish)	medium
+L2	3	k21	k + 21	high
+L2	4	1		high
+L2	5	4	crossed 4	high
+L2	6	1		high
+L2	7	17	7 with a hooked top; followed by a dash-like dot	high
+L2	8	m1418,	m + 14 + 18 (the 8 has a long tail, ß-like) + comma; no dot visible between 14 and 18	medium-high
+L2	9	K1	cursive capital K (alt Fk / R) + 1	medium-high
+L2	10	12		high
+L2	11	2	cursive 2 (alt Q / looped 2)	high
+L2	12	1		high
+L2	13	S10	S (alt 8) + 10	medium-high
+L2	14	9	alt g	medium
+L2	15	13=	13, overline not visible + line-end hyphen	high
+L3	1	9	alt g	medium
+L3	2	U1	as L1 token 8; alt C1	medium
+L3	3	6	alt b	medium
+L3	4	9	alt g	medium
+L3	5	13		high
+L3	6	1̄3̄	larger, heavier 13 (1 and 3 run together, B-like); a stroke on top (overline?)	medium
+L3	7	—	long dash after the line	high
+SIG	1	2·	large cursive 2 (alt Q / L) + dot	medium
+SIG	2	D·	loop-bodied D (alt 9 / looped 2 / ∂) + dot	medium
+SIG	3	18·	18 + dot	high
