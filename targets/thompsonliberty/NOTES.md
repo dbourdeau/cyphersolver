@@ -56,7 +56,8 @@ In the 11 cells of p. 55 that differ, one reading gave a letter and the other ma
 - No person has checked the readings against the images.
 - The two readings are only partly independent. A regular table can be guessed from its rule; the earlier reading was generated from the rule and then compared by eye. The second reader had been told of cell Y/R and of the 17th letter of the example.
 - The date and the hand of both tables are unknown. The "1861-1865" of the title is not the date of the copy.
-- The key has not been tied to any message. A trial on Confederate Vigenère messages that have not been deciphered is under way and is not reported here.
+- The key has not been tied to any message. We tried it once on 58 lines of Confederate cipher text (2 tables, 14 starting offsets, 200 control keys, criterion fixed and hashed before the computation): no success. On the 19 lines not yet read or only partly read, 13 failed and 6 were too short; the best rank was 36 of 201. The bar of 10 consecutive English words was too hard: with the true key it is not reached in any of the 38 repaired control pieces, because copying errors cut the word runs, although the true key ranks first of 201 in 37 of them. The main unread passage (taylor1865 fr. 0046, top) is not informative, since the transcriptions disagree. Not tried: reversed table, Beaufort, a key that also advances over plain words, a key restarted at each word, a key jump.
+- Prior art: one standard web search (29 December 2026) found nothing on "Liberty or death", Jeff Thompson or "Official Cipher of the Confederate States Army"; we did not search printed works. The keys usually cited in the literature are Manchester Bluff, Complete Victory and Come Retribution: this one is none of them.
 
 ## Transcription doubts
 
