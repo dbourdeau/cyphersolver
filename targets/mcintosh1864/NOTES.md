@@ -2,7 +2,7 @@
 
 Proposed class: read in part; the maintainers set it. Catalogue 1290, archive request ar-762.
 Three letters from Isaac McIntosh to Harriet (Hattie) McIntosh end with a few lines in a mixture of figures and
-letters. We read them here from the scans of the Wilson Library, with the table 1-9 = a e i o u l m n r, every other
+letters. By the strict count, 53 of 69 places are read with sure signs (0.768). We read them here from the scans of the Wilson Library, with the table 1-9 = a e i o u l m n r, every other
 letter written plain. The same table is documented in `targets/musty1864`. Two places stay open, and no person has
 checked the transcription or the text.
 
@@ -50,21 +50,38 @@ agreement; that is a hypothesis we have not tested. `key.tsv` is a copy of the m
    in /usr/share/dict/words ("web2"); of single letters only "a" and "i" count. No spelling was corrected.
 5. Places where A and B differed were shown to a third AI reader who judged the form only, without readings or key.
 
-## Counts
+## Dictionary share (the criterion)
+
+This measures whether the table fits. It is not the reading count: "leter" and "answerd" are read, only misspelt.
 
 | measure | value |
 |---|---|
 | signs in transcription B | 233 (146 figures, 87 letters), and 2 [#]; 14 doubtful |
-| valid groups | 58 of 67 = 0.8657 |
+| groups that are dictionary words | 58 of 67 = 0.8657 |
 | best of 200 random assignments | 0.4776 (mean 0.2160) |
 | margin | 0.3881 (threshold 0.30) |
-| longest run of valid groups | 18 |
+| longest run of such groups | 18 |
 | agreement of A and B | 232 of 236 positions = 0.9831 |
 
 The criterion is met. The groups not in web2 are tel (2), leter (3), answerd, wating, plese and nt. "tel", "leter" and
 "bin" also occur in the plain text of these letters, in the same hand. Computed after the freeze, and without effect
 on the verdict: transcription A gives 0.8696 against 0.4928; B with 3 for the open 8 gives 0.8806 against 0.4925; B
 without its 12 doubtful groups gives 0.8909 against 0.4727.
+
+## Strict reading count
+
+`scripts/count_strict.py`, by the rule of the README Conventions ("Only sure words count as read"). It was written after
+the reading and has no effect on the criterion.
+
+- **Denominator: 69** = the 67 coded groups and the 2 struck or blotted places.
+- **Read: 53 of 69 = 0.768.** The key gives the word and neither reader marked a sign doubtful. Misspelt words count as
+  read when their signs are sure.
+- **Holes: 16.** The 2 [#] of p. 38 l. 3; the open group nt/it of p. 38 l. 4; and 13 groups with a sign that at least one
+  reader marked doubtful: you, may, miss, that, answerd (p. 29 l. 1), her, and, want, to (p. 29 l. 2), but, received
+  (p. 38 l. 4), a (p. 42 l. 1), plese (p. 42 l. 2). "and" also rests mainly on the context.
+- **By page:** p. 29, 9 of 18; p. 38, 31 of 36; p. 42, 13 of 15.
+- **For comparison, not used:** 55 of 69 (0.797) with only the doubts of the frozen transcription B; 65 of 69 (0.942) with
+  only the 2 [#], nt/it and "and" as holes. All three are under the 0.95 bar.
 
 ## The text
 
@@ -87,7 +104,7 @@ The writer's spelling is kept. `[#]` = struck or blotted; `[nt/it]` = open.
 - 18d (p. 29 l. 2, third group) - read: and; checked: image, decode, both transcriptions; the judge sees a blot, a clogged 8, then a rather than d (low confidence). "and" rests mainly on the context.
 - s (p. 42 l. 2, second group, fourth sign) - read: plese; checked: image, decode, both transcriptions; s for all three, with low confidence from the judge.
 
-The other doubt marks `[x?]` are in the reader columns of the transcription. They do not change the main reading.
+The other doubt marks `[x?]` are in the reader columns of the transcription. They do not change the words proposed, but each such group is a hole in the strict count, which lists them.
 
 ## Limits
 
@@ -119,17 +136,22 @@ and its vetting of 3 November 2026 note no decipherment.
 - [x] clear-pages: no decipherment, key, alphabet or word list seen in the two folders.
 - [x] known-keys: the musty1864 table was applied unchanged.
 - [x] print: one web search and the finding aid (above).
-- [ ] key-rebuild: not done; the key was not recovered from the ciphertext.
-- [ ] retry: the two open places have not been looked at by a person.
+- [ ] key-rebuild: not done; the key comes from musty1864 and was not rebuilt from these passages.
+- [ ] retry: not done; no new attempt was made at the open and doubtful places after the form-only judgement.
 
 ## Credits
 
-The same table is documented in musty1864 (Andrew Beling) and, for seven values, by Jakob Dopp (Clements Library).
-Images: Wilson Special Collections Library, UNC-Chapel Hill. Scans obtained by Brice Dudout; work done with Claude agents.
+- Reading and transcription of the three passages from the scans: Brice Dudout, with Claude agents. The key was taken
+  from musty1864, not rediscovered.
+- The same table is documented in musty1864 (Andrew Beling) and, for seven values, by Jakob Dopp (Clements Library).
+- The collection was already in the ledger as catalogue 1290 (Daniel Bourdeau's sweep of finding aids, October 2026).
+- Images: Wilson Special Collections Library, UNC-Chapel Hill.
 
 ## Files
 
 - `key.tsv`: the nine values, copied from `targets/musty1864/key.tsv`; the third column concerns Musty's letters.
 - `transcription_mcintosh1864.tsv`: every group, with both transcriptions; `settled` is the frozen transcription B, doubt marks kept. `[x?]` doubtful, `[a|b]` two forms possible, `[#]` struck or blotted. `reading` gives the usual spelling in square brackets. `basis`: agreed, form (settled on form) or open. `checked_on_image` "yes": also shown to the form-only judge.
 - `decryption_mcintosh1864.txt`: `key.tsv` applied to `settled`, doubt marks dropped, the open group shown as `[nt/it]`.
+- `scripts/count_strict.py`: the strict reading count, run from this folder with `python scripts/count_strict.py`.
+- `CRITERE.md`, `CRITERE.hash.txt`, `GEL.hash.txt`, `TRANSCRIPTION-B.txt`, `mesure.py`: the criterion fixed and hashed before the measurement, the hash of the frozen second transcription, that transcription, and the script that gives the dictionary-word share (58 of 67); a reviewer can rerun the measurement from them.
 - `profile.json`: the cipher profile.
