@@ -247,7 +247,9 @@ Cryptiana: the site's article index (https://cryptiana.web.fc2.com/code/crypto.h
 
 ## Transcription doubts
 
-For 1865-67 see the DOUBTS lines in `verification/1866/`. For 1863-64:
+- 2868 (1866_332, telegram of 18 July 1866, last group) - read: 2868 (*grec s* in the book); checked: image, second reader; two blind copies have 2968 (*conjecture*), and Brice Dudout, who compared the second figure with sample figures on 29 December 2026 without seeing the reading, also took it for 9 (his one control figure on this image, a 4, was right). The clear text wants 2468, *militaire s*, and nobody reads a 4. The transcription is not changed, the word stays a hole and the count stays 83 of 88.
+
+For the other groups of 1865-67 see the DOUBTS lines in `verification/1866/`. For 1863-64:
 
 - 2311 (v477, third line, twelfth group) - read: 2311; checked: image, second reader; second reader has 1311?; the first figure is between 1 and 2, undecided.
 - 1646 (v602, second line) - read: 1646; checked: image, second reader; second reader has 2646?; undecided.
