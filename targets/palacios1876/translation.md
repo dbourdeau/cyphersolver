@@ -20,11 +20,11 @@ It is said that Rocha left at three o'clock this morning for Zacatecas; I do not
 *(Ministry endorsement, 21 February 1876:)* Noted your ciphered dispatch. — Mejía.
 
 ## Telegram 6 (22 February 1876, 8:20 pm, San Luis Potosí — XI/481.4/11632, PDF p. 7)
-Citizen A. M. Jáuregui reports from El Maguey under yesterday's date: "Today there have passed through this point several chiefs and officers, numbering forty, heading toward La [..]; among said chiefs goes Sr. Orellana." I inform you for your knowledge. — M. Palacios. *(Margin: Answered.)*
+Citizen A. M. Jáuregui reports from El Maguey under yesterday's date: "Today there have passed through this point several chiefs and officers, numbering forty, heading for La[g]os; among said chiefs goes Sr. Orellana." I inform you for your knowledge. — M. Palacios. *(Margin: Answered.)*
 
 ## Telegram 7 (17 March 1876, 9:50 pm, San Luis Potosí — XI/481.4/11632, PDF p. 10)
 Lieutenant Colonel Ramírez tells me: "There is no doubt that tomorrow Martínez's bands are assembling at Hacienda Buenavista; I am marching out tonight to prevent it; I answer for a good outcome." I report this to you for your knowledge. — Citizen General M. Palacios.
 *(Ministry endorsement, 18 March 1876:)* Noted what Lt. Col. Ramírez communicates to you. — Mejía.
 
-## Telegram 8 (2 April 1876, received 5 April, 9:00 pm, San Luis Potosí — XI/481.4/11632, PDF p. 23)
-General Fuero tells me that yesterday or today the cipher key of the Governor of this State should arrive [...] Juan, called a commissioner for Porfirio to obtain funds. — Escobedo.
+## Telegram 8 (2 April 1876, received 6 April, 9:00 pm, San Luis Potosí — XI/481.4/11632, PDF p. 23)
+General Fuero tells me that yesterday or today there should arrive (key of the Governor of this State) [in that city] one Juan, called a commissioner of Porfirio, to obtain [funds]. — Escobedo.

@@ -3469,6 +3469,11 @@ PAGES = [
          blurb='Six telegrams warn the Minister of War of a rising: one Canales who helps the rebels in secret, Doctor Mart&iacute;nez near Jaumave, and arms on the road. A note and an answer of the time confirm the sense. Contributed by Tarruck Wheeler.',
          quote='I leave tonight to prevent it. I answer for the success',
          rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Tarruck Wheeler, with Claude (issue #4766, CC BY 4.0)'),
+    dict(slug='palacios1876', footer_date='December 2026', label='Palacios at San Luis Potos&iacute; 1876', year='January to April 1876', y=1876.06, place='San Luis Potos&iacute; &rarr; Mexico City', st='partial', stt='key recovered from the ciphertext, partial',
+         title='General Palacios at San Luis Potos&iacute;, 1876',
+         blurb='Eight telegrams to the Minister of War on rebel officers who pass through the district: General Rocha at Gogorr&oacute;n, forty officers at El Maguey, the bands of Mart&iacute;nez. 114 of 137 cipher words in seven telegrams; the eighth is decoded, not read. An officer sent the same news in another cipher. Contributed by Feng-Yi (Hamilton) Wang.',
+         quote='It is said that Rocha left for Zacatecas. I do not believe it',
+         rights='Text only: the scans (AHSEDENA, on Mem&oacute;rica M&eacute;xico, educational and non-commercial use) are linked, not reproduced; transcription, key, reading and translation by Feng-Yi (Hamilton) Wang, with Gemini (PR #4722)'),
     dict(slug='hernandez1876', footer_date='December 2026', label='Hern&aacute;ndez and Ortega 1876', year='August to October 1876', y=1876.66, place='San Luis Potos&iacute; and Saltillo &rarr; Mexico City', st='partial', stt='keys recovered from adjacent plaintext, partial',
          title='San Luis Potos&iacute; and Saltillo to the Minister of War, 1876',
          blurb='Governor Hern&aacute;ndez fears for his city, and Colonel Ortega has no money for his garrison. Each has a cipher of his own, in which letters change places in pairs. The keys come from clear texts in the ministry&rsquo;s files and give 132 of 161 and 63 of 71 cipher words. Most of the rest have a wrong or missing letter on the form. Contributed by Andrew Beling.',
@@ -6114,10 +6119,10 @@ PAGES = [
          quote='&ldquo;Poor prisoners, press for the exchange.&rdquo;',
          rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653/2, public PDF, linked in Sources (no scan shown); transcription, column order and reading by Craig Vander Galien with AI tools (PR #2005)'),
     dict(slug='rossia1920', label='Chicherin to Litvinov, ROSSIA 1920', year='1920', y=1920.12, place='Moscow &rarr; Copenhagen', st='partial', stt='key recovered, partial',
-         title='Thirty-two ROSSIA telegrams to Litvinov, Moscow to Copenhagen, 1920',
-         blurb='Thirty-two Soviet radio telegrams of February to May 1920 (and a related fragment), copied by Polish intercept stations and filed unread: a single columnar transposition of Russian in Latin letters, with column orders recovered from the ciphertext alone or matched across telegrams. The Daily Herald, Lansbury and Kropotkin; Niessel&rsquo;s recruiting in Germany and the Kleinmichel circle; a ship from Murmansk; whether John Reed can be exchanged. 2,095 of 4,031 cipher words are deciphered (52.0%); the rest needs another witness of the same telegrams.',
+         title='Thirty-three ROSSIA telegrams to Litvinov, Moscow to Copenhagen, 1920',
+         blurb='Thirty-three Soviet radio telegrams of February to May 1920 (and a related fragment), copied by Polish intercept stations and filed unread: a single columnar transposition of Russian in Latin letters, with column orders recovered from the ciphertext alone or matched across telegrams. The Daily Herald, Lansbury and Kropotkin; Niessel&rsquo;s recruiting in Germany and the Kleinmichel circle; a ship from Murmansk; whether John Reed can be exchanged; a new peace offer to Japan. 2,173 of 4,177 cipher words are deciphered (52.0%); the rest needs another witness of the same telegrams.',
          quote='&ldquo;Lansbury presses especially for paper.&rdquo;',
-         rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653, public PDFs; transcriptions, column orders and readings by Craig Vander Galien with AI tools (PR #1890)'),
+         rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653, public PDFs; transcriptions, column orders and readings by Craig Vander Galien with AI tools (PR #1890), and of 6281 by Lance Skarada with Antigravity (Gemini) (issue #4755)'),
     dict(slug='trud1920', footer_date='December 2026', label='Soviet TRUD radiograms 1920', year='Jun&ndash;Jul 1920', y=1920.5, place='Soviet field staffs, as copied in Poland', st='partial', stt='external key matched, partial',
          title='Soviet TRUD radiograms, June&ndash;July 1920 (12th Army and 1st Cavalry Army)',
          blurb='Two Soviet field radiograms of the summer of 1920, copied by Polish radio intelligence and written in digit pairs for Russian letters (the TRUD cipher). The table comes from the Polish cipher office&rsquo;s pencil decipherment of another TRUD message; these older messages write every number one higher. 60 of 84 cipher words are deciphered (71.4%) in three dispatches, and two further sheets are decoded but not read: an order from the 12th Army staff to report trophy returns by noon on 1 July, and a report of the 1st Cavalry Army staff that a unit has occupied Gorodishche, Andruseev and Sinev. Nowik quoted the order and passages of the report in Polish in 2004.',
@@ -9238,6 +9243,7 @@ IMAGES['zenea1871'] = None
 IMAGES['cabanas1869'] = None
 IMAGES['revueltas1876'] = None
 IMAGES['escobedo1869div3'] = None
+IMAGES['palacios1876'] = None
 IMAGES['ramirez1876'] = None
 IMAGES['gonzalez1919_states'] = None
 IMAGES['guerra1932'] = None
