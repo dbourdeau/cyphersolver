@@ -182,13 +182,13 @@ def audit(write=False):
         project(folder(n) + "reading.txt", text, write)
         en = read(folder(n) + "en.txt")
         assert en.strip() and en.count("[") == en.count("]") > 0
-    counted = [c for n, c in counts.items() if n != "347"]  # 347: decoded, not read
+    counted = [c for n, c in counts.items() if n not in ("347", "742")]  # decoded, not read
     total = sum(c["cipher_words"] for c in counted)
     holes = sum(c["holes"] for c in counted)
-    assert (total - holes, total) == (622, 848)
+    assert (total - holes, total) == (689, 948)
     if not write:
         out = json.loads(read("profile.json"))["outcome"]
-        assert len(out["texts"]) == len(counts) == 15
+        assert len(out["texts"]) == len(counts) == 17
         assert {t["doc"] for t in out["texts"]} == set(counts)
         for t in out["texts"]:
             assert all(t[k] == v for k, v in counts[t["doc"]].items())

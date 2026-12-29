@@ -12,6 +12,10 @@ Priority is unknown. The German table was recovered by working across the radiog
 
 The reference to Reich’s letter of 2 June in [*Deutschland, Russland, Komintern*](https://www.degruyterbrill.com/document/doi/10.1515/9783110339789.i/html) was visible during development. Search snippets touch Zetkin and the political dispute. The De Gruyter edition has **not been checked** dispatch by dispatch or collated with these texts.
 
+## Nos. 742 and 753 (checked 28 December 2026)
+
+[David Oranchak’s list of SWET intercepts](https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/) marks catalogue 11239 and 11240 as not read. No issue, pull request or target in this repository names either message. Searches for the August 1921 meeting with *Friesland*, *Maslow*, *Zetkin* and *Malzahn* found accounts of the party dispute and no text of these telegrams. The document editions named above remain unchecked, so no first-reading claim is made. The [list of SWET telegrams from CAW I.301.8.660](https://www.ww1ciphers.com/messages/soviet-swet/x-soviet-diplomatic-radiograms-i-301-8-660) on the WWI Cipher Repository, checked on 28 December 2026, has neither telegram.
+
 ## Systems and coverage of searches
 
 * [Catalogue 669](https://cyphersolver.com/solve/669.html) covers many systems. [Kopp](https://cyphersolver.com/kopp1921.html) records the indicator. The [Krassin and Lutowinoff messages](https://cyphersolver.com/krassin1921.html) read by Harumi-Matsuba use a different table and square. The [Russian SWET contribution](../swet1921/NOTES.md) supplies the related decimal classes, transposition method and many orders. Its Russian prefixes of 604 and 684 are the only overlap in dispatches. It cannot read the German endings. SOLNZE uses other keys.
@@ -22,3 +26,5 @@ The reference to Reich’s letter of 2 June in [*Deutschland, Russland, Kominter
 * Phrase and correspondent searches included `"Paul Frölich" "Zweiundzwanzigsten" Parteitag Thomas Moskau`, `"griechische Delegation" "Rückreise" Komintern 1921`, `"Angelica" "Chester" Riga Jukov`, `"Moussia" "Riga" "Moscou" "Joukov"`, `"Haufen Zeitungen" Radek Kuriere`, `"Leunawerk" "Koenen" "Otto Unger"`, `"Lifschitz" "Platten" "Welti" Finanzierung`, `"Tomsky" "Seemannsbund" Etat` and `"Kongressberichte" "unklar" "Rote Fahne"`. No further corresponding wire identified from these results.
 
 British GC&CS [HW 12/18–29](https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.references=HW%2012&sps.dateFrom=1921-01-01&sps.dateTo=1921-12-31), US RG 457 (including NR 1894, “BOLSHEVIKI CIPHER TYPE - SWET”, and 6707N), AVP RF office copies and RGASPI files remain unchecked at document level. No first-reading claim follows from these searches.
+
+**SWET lists of the WWI Cipher Repository, 28 December 2026 (after the readings were finished).** The list for [CAW-WBH I.301.8.660](https://www.ww1ciphers.com/messages/soviet-swet/x-soviet-diplomatic-radiograms-i-301-8-660) (both pages) has no entry for `660/1` p. 122 (no. 742) or pp. 123–124 (no. 753).
