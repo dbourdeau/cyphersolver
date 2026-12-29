@@ -1,0 +1,211 @@
+{
+ "schema_version": 1,
+ "target": "quiroga1916",
+ "title": "Lt. Col. A. López Manzano (Veracruz) to Lt. Col. A. Quiroga (La Antigua), 21 January 1916: two-row shifted numerical alphabet",
+ "documents": [
+  {
+   "id": "317_1 p. 119",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/317 t. 1, PDF p. 119 (stamped 114, penciled 106)",
+   "date": "1916-01-21",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Lt. Col. A. López Manzano, H. Veracruz -> Lt. Col. A. Quiroga, Chief of Staff, La Antigua, Veracruz",
+   "places": {
+    "from": "Veracruz",
+    "to": "La Antigua, Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Single typed military telegram with 23 two-digit hyphenated cipher numbers embedded in clear Spanish; no contemporary decipherment."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_317_1.pdf#page=119",
+    "image_quality": "fair",
+    "notes": "Typed faint violet carbon copy read from 2x contrast-enhanced enlargement; 23 two-digit numbers (3217 at the end of line 1 typed without an intervening hyphen)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Multi-row 26-letter (no Ñ) shifted numerical alphabet: Row 1 (01-26) starts at 01 = m (13 tokens, 9 distinct attested) and Row 2 (27-52) starts at 27 = i (9 tokens, 6 distinct attested). One isolated token (95, position 6) lies outside rows 1-2 and is left open (probable typist slip for 45 = a, or uncheckable Row 4 with 79 = k).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogued as unread ('sin lectura') in Bernardo Montalvo's Zenodo AHSEDENA index v5 (entry N1987); no prior reading found in this repository or in print."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules. AI agents transcribed the telegram from a 2x enlargement, recovered the two-row shifted alphabet (01=m, 27=i) ciphertext-only by exhaustive search over all 676 (Row 1, Row 2) shift pairs, and ran mechanical replay and random-key controls. No person has checked the scan or the reading.",
+  "tools": [
+   "targets/quiroga1916/decode.py",
+   "targets/quiroga1916/control.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "gemini"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Visually transcribed the 23 two-digit cipher numbers and clear framing text from a 2x contrast-enhanced crop of AHSEDENA XI/481.5/317 t. 1, PDF p. 119.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tested existing Mexican numeric keys in targets/ (including lopezmanzano1916 Clave 43); none matched.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Observed all but one code fall in two 26-number bands (01-26 and 27-52), the Mexican multi-row shifted numerical alphabet. Exhaustive search over all 26 x 26 = 676 (Row 1 start, Row 2 start) shift pairs on Spanish character n-grams ranked (01=m, 27=i) #1 of 676 on both the 22 mapped tokens (z = 4.13 on es-modern 4-gram; margin +0.983 over #2) and the 17-letter tail 'estarasnfrancisco' alone (z = 4.23; margin +0.739 over #2), decoding 22/23 tokens cleanly to 'mañan[a] estará Sn. Francisco'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "5,000-trial random 2-row key null in control.py (es-modern 4-gram): 22 mapped tokens real -2.133 vs null -5.828 +/- 0.897 (z = 4.12, 0/5,000 exceedances, p = 0.0002); 17-letter tail alone real -2.516 vs null -6.589 +/- 1.018 (z = 4.00, 0/5,000 exceedances, p = 0.0002).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mechanical replay (docs/_replay.py quiroga1916 --check) reproduces reading.md with 0.0% unmarked differences (3/4 cipher words exact, 22/22 mapped units exact, 1 open code 95 marked in mañan[a]).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Exhaustive 26 x 26 = 676 search over two-row shifted 26-letter numerical alphabets confirmed by random 2-row key controls (0/5,000 exceedances), local geography (San Francisco de las Peñas / Cardel, 7 km from La Antigua), and clear context ('Cnel. Sánchez ... Gral. Palacios').",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "15 distinct numbers (22/23 tokens = 95.7%) fit the two-parameter rule (Row 1: 01=m; Row 2: 27=i) with zero exceptions; 37 remaining cells of rows 1-2 follow from alphabetical order; singleton 95 (pos. 6) is left unmapped.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 3 of 4 cipher words exact from key.tsv (75.0%; estará, Sn., Francisco), 1 hole (mañan[a] at unmapped 95); 22 of 23 cipher groups (95.7%) exact. Five faint carbon digits (#12, #14, #15, #16, #23) are settled by the key (01=m, 27=i), which ranks #1/676 (z=3.54) on the 16 unambiguously clear tokens alone (0/4 complete words strictly without settling those 5 faint digits).",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 22,
+   "types": 15,
+   "tokens_per_type": 1.47,
+   "score": -2.933,
+   "verdict": "too short",
+   "notes": "22 mapped tokens (16 scored 4-gram letters across 2 runs, below the 80-letter floor of _validate.py); separate exhaustive 676-key search and 5,000-trial random 2-row key controls in control.py rank (01=m, 27=i) #1 of 676 (z = 4.13 on 22 tokens, z = 4.23 on the 17-letter tail alone) with 0/5,000 random-key exceedances (p = 0.0002)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: first break of Montalvo v5 N1987 (XI/481.5/317 t. 1, p. 119), transcription, two-row shifted-alphabet key recovery (01=m, 27=i), replay, controls, reading, and English translation."
+   },
+   {
+    "who": "montalvo",
+    "role": "pointer",
+    "date": "2026-12-29",
+    "note": "Zenodo AHSEDENA cipher index v5, entry N1987 (catalogued as 'sin lectura').",
+    "source": "https://zenodo.org/records/18253214"
+   }
+  ],
+  "notes": "No image in the repository; scan linked to Memórica México.",
+  "texts": [
+   {
+    "doc": "317_1 p. 119",
+    "label": "21 January 1916: Lt. Col. A. López Manzano (Veracruz) to Lt. Col. A. Quiroga (La Antigua)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "López Manzano replies to Quiroga's telegrams of the day, noting that what was requested will be sent tomorrow, Col. Sánchez was due to leave that afternoon, Gen. Palacios will be in San Francisco [de las Peñas, today Cardel] tomorrow, and nothing is to report.",
+    "cipher_words": 4,
+    "holes": 1,
+    "read_share": 0.75,
+    "floor_used": false,
+    "note": "3 of 4 cipher words exact (estará, Sn., Francisco); 1 hole (mañan[a]) from singleton code 95 outside rows 1-2."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "mañan[a] (position 6, code 95)",
+    "blocker": "no-key-material",
+    "detail": "Single code outside rows 1-2 (01-52): either a one-digit typist slip for Row 2 45 (= a, which occurs at positions 4 and 12) or a singleton Row-4 code (which would imply 79 = k, uncheckable without a second Row-4 witness)."
+   }
+  ]
+ }
+}

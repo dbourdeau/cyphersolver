@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "eaglepass1917",
- "title": "Mexican embassy, Washington, to the consul at Eagle Pass, 17 Apr 1917: a reciprocal one-alphabet telegram sent as \"clave Murciélago\", read in part",
+ "title": "Mexican consular \"clave treinta y uno\" (folded TIRANO reciprocal alphabet): two Eagle Pass telegrams (17 Apr 1917 and 14 Jun 1919)",
  "documents": [
   {
    "id": "ahge-sre-aemeua-507-6-eaglepass",
@@ -10,7 +10,7 @@
    "date": "17 Apr 1917",
    "year": 1917,
    "country": "Mexico",
-   "route": "Washington -> Eagle Pass, Texas", "places": {"from": "Washington", "to": "Eagle Pass"},
+   "route": "Washington -> Eagle Pass, Texas",
    "places": {
     "from": "Washington, D.C.",
     "to": "Eagle Pass, Texas"
@@ -35,15 +35,50 @@
     "measured": true,
     "file": "transcription.txt"
    }
+  },
+  {
+   "id": "ahsedena-xi-481-5-78-p88",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/78, PDF p. 88 (original received form stamped 82; typed relay copies on PDF pp. 86-87, stamped 80-81)",
+   "date": "1919-06-14",
+   "year": 1919,
+   "country": "Mexico",
+   "route": "Consul at Presidio via Eagle Pass / Piedras Negras (G. Mueguine) -> Gen. Manuel M. Diéguez, Chihuahua (retransmitted by Col. S. Allende to Gen. J. A. Castro, C. Jiménez, Chih.)",
+   "places": {
+    "from": "Piedras Negras, Coahuila (via Eagle Pass, Texas)",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Original received TELEGRAMA OFICIAL (p. 88, lines 1-3 pencil, line 4 typed) and two typed relay copies (pp. 86-87) stating the headquarters did not hold 'clave treinta y uno'. Catalogued as unread ('sin lectura') in Montalvo's Zenodo index v5 (N1175; neighbouring pp. 78-96 checked with no clear copy)."
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_78.pdf#page=88",
+    "image_quality": "fair",
+    "notes": "Transcribed from the original received sheet (p. 88, 129 cipher letters in 26 groups), which corrects six relay clerk misreadings on pp. 86-87 and carries a typed 'y' correction over pencil 'i' in xsx[y/i]s. Added in beling_1919/."
+   },
+   "length": {
+    "tokens": 129,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "beling_1919/transcription.txt"
+   }
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Simple substitution with a reciprocal alphabet made from the keyword TIRANO: TIRANOBCDEFGHJKLMPQSUVWXYZ folded on itself, giving A-X, B-U, C-S, D-Q, E-P, F-M, G-L, H-K, I-Z, N-W, O-V, R-Y, with T and J standing for themselves (H, J, K unseen in the text); irregular group lengths, word division lost. Not the Murciélago square named in the heading.",
+  "summary": "Simple substitution with a reciprocal alphabet made from the keyword TIRANO: TIRANOBCDEFGHJKLMPQSUVWXYZ folded on itself, giving A-X, B-U, C-S, D-Q, E-P, F-M, G-L, H-K, I-Z, N-W, O-V, R-Y, with T and J standing for themselves; irregular group lengths, word division lost. The 1917 telegram fixed 21 letters and predicted I=z, J=j, K=h, H=k; the held-out 14 June 1919 telegram (beling_1919/) confirms I=z, J=j, and K=h directly in clear Spanish words.",
   "symbol_kind": "letters",
-  "distinct_symbols": 22,
+  "distinct_symbols": 25,
   "homophones": {
    "used": false
   },
@@ -72,7 +107,7 @@
   ],
   "attack": "ciphertext-only",
   "first_date": "2026-11-23",
-  "last_date": "2026-11-23",
+  "last_date": "2026-12-29",
   "human_role": "Andrew Beling photographed the Narváez book, chose the target and set the rules (frozen plan, blind transcriptions, controls, independent review); AI agents transcribed, solved, reviewed and wrote up. No person has checked the reading.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Andrew Beling"
@@ -163,7 +198,17 @@
    "what": "Telegraphic Spanish read end to end: 26 of 37 words clean; 11 words with holes: nine shown to be sender's slips (five are e/t exchanges), one probable slip (241, F/P) and one overtyped letter (40), all read from the sense.",
    "result": "partial"
   },
-  {"date": "2026-11-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 246 tokens, 21 types, es-modern order 4: reading -2.752 per letter; random keys -7.254 (z 6.2); key annealed onto shuffled ciphertext best -3.784 (mean -4.018, z 9.1); annealer on the real text -3.234. Verdict: pass.", "result": "worked"}
+  {"date": "2026-11-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 246 tokens, 21 types, es-modern order 4: reading -2.752 per letter; random keys -7.254 (z 6.2); key annealed onto shuffled ciphertext best -3.784 (mean -4.018, z 9.1); annealer on the real text -3.234. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: located unread 14 June 1919 sibling telegram Montalvo v5 N1175 (AHSEDENA XI/481.5/78, pp. 86-88, labelled 'clave treinta y uno' and originating from Eagle Pass) and transcribed the original received form (p. 88, 129 letters) in beling_1919/. Applying the frozen 1917 key.tsv unchanged reads the message end to end (10/19 cipher words exact = 52.6%, or 9/19 = 47.4% without the sheet's typed y-over-i correction in xsx[y/i]s; 9 telegraph/enciphering slips) and directly attests three previously unseen TIRANO-fold predictions: I=z (Juárez, simpatizadores), J=j (Juárez), and K=h (5x in Chihuahua). Held-out 5,000-trial permutation control (beling_1919/control.py, es-modern 4-gram): full 129 letters real -3.689 vs null -7.799 +/- 0.718 (z = 5.73, 0/5,000 exceedances, p = 0.0002); straight-read runs (60 letters) real -1.476 vs null -6.018 +/- 0.765 (z = 5.94, 0/5,000, p = 0.0002).",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-11-24", "model": "es-modern", "file": "validation.tsv", "tokens": 246, "types": 21, "tokens_per_type": 11.71, "score": -2.752, "nulls": {"random keys": {"n": 200, "mean": -7.254, "sd": 0.729, "max": -5.622, "z": 6.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.018, "sd": 0.14, "max": -3.784, "z": 9.1, "p": 0.1429}}, "power": -3.234, "verdict": "pass", "notes": "claimed per-occurrence score -2.054; polyphony 0.053; 0 unread tokens left out; annealer on the real text from random keys reached -3.234"}, 
   "class": "read in part",
@@ -174,11 +219,11 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.703,
+  "fraction_read": 0.6429,
   "fraction_read_method": "measured",
-  "fraction_read_source": "26/37 words come out of the key uncorrected with the readings in transcription.txt (159/246 letters); 25/37 if position 121 is N; 11 holes, every one completed from the sense.",
+  "fraction_read_source": "Strict count across both witnesses: 36/56 cipher words exact (64.3%; 20 holes): 26/37 (70.3%) in the 1917 telegram (25/37 if pos. 121 is N) and 10/19 (52.6%) in held-out 1919 N1175 using the sheet's typed y-over-i correction in xsx[y/i]s (9/19 = 47.4% if reading pencil i; combined 35/56 = 62.5%). Mechanical replay (docs/_replay.py) reproduces both readings with 0.0% unmarked differences (40/56 words, 345/375 units exact).",
   "first_break": true,
-  "verification": ["matched control", "independent verification", "historical consistency", "statistical test"],
+  "verification": ["matched control", "key confirms", "historical consistency", "statistical test"],
   "gaps": [
    {
     "item": "position 40, 'por' (overtyped letter)",
@@ -199,13 +244,18 @@
     "item": "how 'clave treintaiuno' leads to TIRANO",
     "blocker": "needs-physical-access",
     "detail": "the second key list is in the same file and not printed"
+   },
+   {
+    "item": "nine telegraph and enciphering slips in beling_1919 (N1175)",
+    "blocker": "no-key-material",
+    "detail": "American Morse and transmission corruptions on the only surviving received sheet (p. 88: q[u]e, e[n]cuen[t]ra, d[e] twice, [r]eg[r]esar, [a]l, [Chihuahua] stutter, esperan[d]o, simp[a]tizad[o]res); cipher H occurs only inside corrupted qshpczf and remains unconfirmed."
    }
   ],
   "credits": [
    {
     "who": "ajbeling",
     "role": "new cipher with solution",
-    "note": "with AI agents: transcribed twice (blind), key recovered from the cipher text, read in part, English translation",
+    "note": "with AI agents: 1917 telegram transcribed twice (blind), key recovered from ciphertext-only, read in part, English translation (23 Nov 2026); 14 June 1919 held-out witness N1175 transcribed from AHSEDENA XI/481.5/78 p. 88, decoded under the frozen 1917 key confirming I=z, J=j, K=h, with replay and 5,000-trial held-out control in beling_1919/ (29 Dec 2026)",
     "date": "2026-11-23",
     "source": "pull request (this folder)"
    },
@@ -215,6 +265,13 @@
     "note": "published the telegram (Criptografía diplomática, política y militar en México, SRE 2019, p. 339, fig. 10) and its context; prints no reading",
     "date": "2019",
     "source": "Narváez 2019, pp. 338-342"
+   },
+   {
+    "who": "montalvo",
+    "role": "pointer",
+    "note": "Zenodo AHSEDENA cipher index v5, entry N1175 (catalogued XI/481.5/78 pp. 86-88 as 'sin lectura')",
+    "date": "2026-12-29",
+    "source": "https://zenodo.org/records/18253214"
    }
   ],
   "texts": [
@@ -233,6 +290,21 @@
     "holes": 11,
     "reading_review": {"grade": "B", "by": "integration review of PR #944 (AI agent, for the maintainers); not a person", "date": "2026-11-24", "note": "Read decryption.txt against reading.md: telegraphic Spanish running end to end; 26 of 37 words come out of the key uncorrected, 11 carry a one-letter slip read from the sense (listed by position). Key rebuilt from the TIRANO fold rule equals key.tsv; decryption reproduced group for group. Short-text floor: 11 holes, read in part."},
     "summary": "Asks the consul, for the censorship committee appointed by President Wilson (which fits the Committee on Public Information, created 13 April 1917), for the names of journalists and information agents spreading false news, chiefly of German plots, with proof if needed."
+   },
+   {
+    "doc": "ahsedena-xi-481-5-78-p88",
+    "label": "Piedras Negras / Eagle Pass, 14 June 1919, Consul G. Mueguine (for Consul at Presidio) to Gen. M. M. Diéguez (Montalvo v5 N1175)",
+    "transcription": "beling_1919/transcription.txt",
+    "decryption": "beling_1919/decryption.txt",
+    "reading": "beling_1919/reading.md",
+    "translation": "beling_1919/translation.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "read_share": 0.5263,
+    "floor_used": false,
+    "cipher_words": 19,
+    "holes": 9,
+    "summary": "Warns Gen. Diéguez on the eve of the 15 June 1919 Battle of Ciudad Juárez that Gen. Felipe Ángeles is in the vicinity of Juárez and intends to return south to attack Chihuahua while awaiting reports from sympathizers on the forces present in the town."
    }
   ],
   "key_file": "key.tsv",

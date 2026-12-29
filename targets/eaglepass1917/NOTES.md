@@ -127,6 +127,18 @@ The repository's key replay (`python docs/_replay.py eaglepass1917`, through `re
 - [/] (between positions 131 and 132, SZVWDV/PEYV) - read: not a letter, dropped; checked: image, decode, transcription; a thin slanted stroke, lighter than the type, in all four readings; typed or pen, and whether it marks a correction, not settled.
 
 
+## Held-out 1919 witness (AHSEDENA XI/481.5/78, pp. 86-88; Montalvo v5 N1175)
+
+Added 29 December 2026 (Andrew Beling, with AI agents) in `beling_1919/`. No person has checked the scan or the reading.
+
+- **Archive & pointer:** AHSEDENA, Fondo Operaciones Militares, exp. `XI/481.5/78`, PDF p. 88 (original received `TELEGRAMA OFICIAL` stamped `82`, Piedras Negras, 14 June 1919, 3:30 p.m., `Nota: Procedente Eagle Pass.`, signed `G Mueguine`), with two typed relay copies by Col. S. Allende to Gen. J. A. Castro (C. Jiménez, Chih.) on PDF pp. 86-87 (stamped `80-81`) explaining that headquarters did not hold `"clave treinta y uno"`. Catalogued as unread (`sin lectura`; neighbouring pp. 78-96 checked with no clear copy) in Bernardo Montalvo's Zenodo AHSEDENA index v5, entry `N1175`. Memórica links in `beling_1919/sources.tsv`; no image is committed.
+- **Same key, two years later:** Applying the frozen 23 November 2026 `key.tsv` unchanged to the 129 cipher letters of `beling_1919/transcription.txt` reads the message end to end right into the clear continuation on the sheet:
+  > *Cónsul Presidio encárgame dígale:* Ángeles {que} se {encuentra} a inmediaciones {de} Juárez intenta {regresar} {al} sur para atacar {Chihuahua} {esperando} informaciones {de} {simpatizadores} *fue[rzas] existen[tes] en la plaza. Clave treinta y uno.*
+- **Confirmation of unseen `TIRANO`-fold predictions:** Three letters absent from the 1917 telegram (`occurrences: 0` in `key.tsv`, predicted solely from the `TIRANO` fold in November 2026) appear in clear Spanish words here and match unchanged: **`I = z`** (`Juárez`, `simpatizadores`), **`J = j`** (`Juárez`), and **`K = h`** (five times in `Chihuahua`). Cipher `H` (`k`) appears only inside the corrupted group `qshpczf` and remains unconfirmed.
+- **Original vs. relay copies:** Reading directly from the received form on p. 88 corrects six transcription errors introduced by Col. Allende's clerk on pp. 86-87 (`XWLJSG` for `xwlpg`, `ASPJB` for `qspjb`, `KBXPE` for `kbxpc`, `ZVWPE` for `zvwpc`, `QSHPEZF` for `qshpczf`, `XQSVYPE` for `xqsvypc`) and captures the typist's `y` stamped directly over pencil `i` in `xsx[y/i]s` (`atacar`).
+- **Counts & held-out control:** Strictly **10 of 19 cipher words exact (52.6%)**, 9 holes (all transparent American Morse / transmission slips — e.g., `Y` `.. ..` received twice as `Z` `... .` in `[r]eg[r]esar`, `B` `-...` as `D` `-..` in `q[u]e`, and the triple stutter `kzkbx kxkbx kbx` on `Chihuahua`); **9 of 19 (47.4%)** if reading pencil `i` instead of typed `y` in `xsx[y/i]s`. Combined strict count across 1917 + 1919: **36 of 56 cipher words (64.3%)** (mechanical replay via `docs/_replay.py eaglepass1917 --check`: 40/56 words, 345/375 units exact, 0.0% unmarked). Held-out 5,000-trial permutation control (`beling_1919/control.py`, `es-modern` 4-gram): full 129 letters real `-3.689` vs null `-7.799 ± 0.718` (**z = 5.73**, 0/5,000 exceedances, p = 0.0002); straight-read runs (60 letters) real `-1.476` vs null `-6.018 ± 0.765` (**z = 5.94**, 0/5,000, p = 0.0002).
+- **Historical context:** Sent 14 June 1919, the eve of the Battle of Ciudad Juárez (15 June 1919), when Gen. Felipe Ángeles and Francisco Villa attacked Juárez before withdrawing southward into Chihuahua.
+
 ## Related
 
 - **Lobo to Bonillas** (F. J. Lobo, Clifton, 25 Nov 1916 or 1917, same file, Narváez fig. 14, in our lead sweep, pull request 902) uses a different system. Its index of coincidence is 0.047-0.048, and this key applied unchanged gives no Spanish.
@@ -139,8 +151,9 @@ One line per piece that is not read letter for letter from the key, with its blo
 - Positions 121, 129 and 241 and the other doubtful letters listed under Transcription doubts - blocker: needs-physical-access; F/P, M/N and W/F are at the limit of the book's halftone, so a sharper photograph of the book cannot settle them; only the archive's image can.
 - The nine sender's slips (presentar, presidente, necesito, periodistas, que, falsas, noticias, alemanes, comprobarlo) - blocker: needs-physical-access; they read from the sense and are clear on all four readings of the photograph; only the original can confirm that the sender typed them so, rather than the halftone misleading us.
 - How "clave treintaiuno" leads to the keyword TIRANO - blocker: needs-physical-access; the second key list, which may hold TIRANO as no. 31, is in the same file and is not printed.
+- Nine telegraph and enciphering slips in `beling_1919/` (`N1175`, 14 June 1919: `q[u]e`, `e[n]cuen[t]ra`, `d[e]` twice, `[r]eg[r]esar`, `[a]l`, `[Chihuahua]` stutter, `esperan[d]o`, `simp[a]tizad[o]res`) - blocker: no-key-material; corruptions on the only surviving received form (AHSEDENA `XI/481.5/78`, p. 88), read from the sense.
 
-Not gaps in the reading, but open: cipher H, J and K never occur, so their values (k, j, h) are predictions from the TIRANO construction only.
+Not gaps in the reading, but open: cipher `I = z`, `J = j`, and `K = h` are now confirmed by held-out `N1175` (`beling_1919/`); cipher `H = k` occurs only inside corrupted `qshpczf` and remains an unconfirmed prediction of the `TIRANO` fold (and cipher `A = x` remains attested only through its reciprocal partner `X = a`).
 
 ## Escalation
 
@@ -174,4 +187,5 @@ No photograph, figure or table from the book is in the repository.
 - `work/PLAN.md`, `work/PLAN.sha256`, `work/scripts/` (solver, controls, keyword test), `work/runs/` (every seed and score; `keyword_test.json`)
 - `review/` (the independent reviewer's blind transcription, solution and solver; `blind_reading_doubtful_letters.md`, the fourth blind reading)
 - `work/scripts/fold_check.py`, `work/runs/fold_test.json` (the key construction)
+- `beling_1919/` (held-out 14 June 1919 witness `N1175`: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `control.py`, `sources.tsv`)
 - `SHA256SUMS` (paths relative to this folder)
