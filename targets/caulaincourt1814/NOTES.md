@@ -17,7 +17,7 @@ images are not committed and are held by the contributor. The screen's moiré ma
 
 | no. | date | folios | what it is | state here |
 |---|---|---|---|---|
-| **131** | 25 Feb 1814 | 890-892 | Opening in clear (f. 890r), then 465 groups, clear closing and autograph signature. Inventory: *en grande partie chiffrée (et sans le déchiffrement)*. No decipherment on or with it. | **the target**; transcribed twice, not read |
+| **131** | 25 Feb 1814 | 890-892 | Opening in clear (f. 890r), then 465 groups, clear closing and autograph signature. Inventory: *en grande partie chiffrée (et sans le déchiffrement)*. No decipherment on or with it. | **the target**; transcribed twice, read in part (29 Dec 2026) |
 | 130 | 25 Feb 1814 | 884r-v (continues f. 885) | Cipher with the **contemporary decipherment written under each line**. The inventory does not say it is ciphered. | 273 groups transcribed with the interlinear text and word positions: an existing decipherment, incomplete (it breaks off at the foot of f. 884v) |
 | 170 | 6 Mar 1814 | 969-973 | Cipher, 1,346 groups, with a **pale pencil decipherment word by word under most lines** (not in the inventory). Report of Floret's visit with Metternich's letter. Clear closing, cipher postscript. | transcribed twice; glosses read in part |
 | 171 | 6 Mar 1814 | 974-976 | Contemporary decipherment of no. 170, complete through signature and postscript (949 words on 110 text lines; first given here as 970), headed *Déchiffrement*. | transcribed: an existing decipherment, not a reading made here |
@@ -64,8 +64,8 @@ no. 170), 264 = que (2 and 16), 669 = que (2 and 6), 744 = il (4 and 5), 84 = en
 the six examples first given here do not have this support: 800 (à in no. 130; its one gloss in no. 170 reads "ont")
 and 910 (lettre in no. 130; no gloss in no. 170) rest in no. 170 on the gloss-anchored alignment only. The first wording,
 "found independently by aligning no. 170 with no. 171", was too strong: without the glosses that alignment gives
-798 = attendre, 800 = ce, 910 = que. No. 131, written the same day as no. 130, is presumed to be in the same key; the
-trial decode does not contradict that and does not prove it.
+798 = attendre, 800 = ce, 910 = que. No. 131, written the same day as no. 130, was first presumed to be in the same key; the
+trial decode neither contradicted nor proved it. The reading of 29 Dec 2026 bears it out.
 
 ## Transcriptions (`transcriptions/`)
 
@@ -260,6 +260,10 @@ minimumnz, with Claude (issue #4898, CC BY 4.0), aligned nos. 170 and 130 with t
 What it says: the allied envoys seem to believe that an army, probably theirs, is to halt; baggage and artillery on the Dijon road were ordered back and passed through the town towards Langres; a man sent to Langres reports infantry and a regiment of cuirassiers moving on Chaumont, redoubts [?being built] round the town, and that the Emperor of Austria was expected there.
 
 This replaces the statement in the older sections that nothing of no. 131 is read. Three limits: every number rests on Jean-Loko's phone photographs, which nobody else has seen; 62 groups take their value from no. 131 alone (988 *cha*, 28 *u* and 555 *nt* make Chaumont four times); and about twenty values disagree with a place in nos. 130 or 170 (the contributor lists them in the issue). No. 132, the continuation, is the best test.
+
+## English translations of nos. 130 and 171 (28 Dec 2026)
+
+`translations/n130_en.md` and `translations/n171_en.md`: AI translations (Claude) of the two decipherments of the time. The first also gives the French of no. 130 run together; it breaks off at the foot of f. 884v. No. 130 has a reading review, grade B, by an AI agent. No person has checked the French or the English.
 
 ## FranceArchives inventory of plaquette 4/III, read 13 Dec 2026
 

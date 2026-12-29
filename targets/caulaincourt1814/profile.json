@@ -104,7 +104,7 @@
    "nomenclator",
    "syllabic"
   ],
-  "summary": "Numeric nomenclator to about 1200, groups separated by dots, some underlined. Whole words (paix, que, les, pour, dans), syllables (Bassano = 952 959/663 395) and some letters; homophones for frequent words (que = 264, 669, 1191); nulls likely. The same key serves no. 130 (25 Feb) and no. 170 (6 Mar): about 33 of 48 numbers that carry a decipherer's word in both documents give the same word or stem. That no. 131 is in it too is presumed from its date.",
+  "summary": "Numeric nomenclator to about 1200, groups separated by dots, some underlined. Whole words (paix, que, les, pour, dans), syllables (Bassano = 952 959/663 395) and some letters; homophones for frequent words (que = 264, 669, 1191); nulls likely. The same key serves no. 130 (25 Feb) and no. 170 (6 Mar): about 33 of 48 numbers that carry a decipherer's word in both documents give the same word or stem. That no. 131 is in it too was first presumed from its date; the reading of 29 Dec 2026 bears it out.",
   "symbol_kind": "digits",
   "distinct_symbols": 581,
   "diacritics": {
@@ -383,7 +383,8 @@
     "state": "read",
     "read_share": 0.99,
     "summary": "Caulaincourt reports to Napoleon that Floret has read him a letter from Metternich: complaints about Napoleon's letter to the Emperor of Austria, a warning that if the negotiation breaks no one in England will treat with him, regret that no counter-project was handed over after Blücher's defeat, and that Paris will be placed as Dresden was; Antwerp is an absolute condition for England. Postscript: the armistice talks are said to be broken off.",
-    "note": "An existing decipherment transcribed, not a reading made here: no. 171 is the contemporary plaintext of no. 170, complete through signature and postscript (949 words; 7 doubtful marks and 1 illegible word, hence about 0.99). Transcribed by the contributor's AI agents from phone photographs of the microfilm screen; no image was available to check it. No English translation yet.",
+    "note": "An existing decipherment transcribed, not a reading made here: no. 171 is the contemporary plaintext of no. 170, complete through signature and postscript (949 words; 7 doubtful marks and 1 illegible word, hence about 0.99). Transcribed by the contributor's AI agents from phone photographs of the microfilm screen; no image was available to check it. The English translation is by an AI model (Claude).",
+    "translation": "translations/n171_en.md",
     "reading_review": {
      "grade": "A",
      "by": "project (integration check of PR #411)",
@@ -399,7 +400,15 @@
     "language": "fr",
     "state": "read in part",
     "summary": "Caulaincourt to Napoleon: Bassano, answering on the 23rd a private letter of the 19th, quoted it inexactly, turning 'peace would always be honourable if it were truly reasonable' into an assurance that a truly reasonable peace depends only on the French, and asks by what overtures Caulaincourt knows which allied conditions are firm. The text breaks off mid-sentence at the foot of f. 884v.",
-    "note": "An existing decipherment transcribed, not a reading made here: the interlinear text written under each cipher line (the T lines of the file). Incomplete: f. 885 was not photographed; about 15 doubtful places. No image was available to check it. No English translation yet."
+    "note": "An existing decipherment transcribed, not a reading made here: the interlinear text written under each cipher line (the T lines of the file). Incomplete: f. 885 was not photographed; about 15 doubtful places. No image was available to check it. The English translation is by an AI model (Claude).",
+    "translation": "translations/n130_en.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4898 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "The lines join into six complete, connected French sentences on Bassano's misquotation; the seventh breaks off where the photographs end. Weak places: 'y[?] réponda' and 'sou[s][?] les yeux de qui il l'a mise' in the first sentence. The transcription is unverified (no images)."
+    }
    },
    {
     "doc": "n131",

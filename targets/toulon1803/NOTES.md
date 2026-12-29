@@ -366,7 +366,7 @@ minimumnz, with Claude, showed that `763~` (group 69) is not the end of the lett
 - `727"_` (`ciphertext.txt` line 6, group 4) - read: `727"_`; checked: image, decode; double stroke above `727` and trailing inflectional dash after the figure confirmed on the image (`[?Ministers]` after `tusschen eenige`)
 
 ## Remaining gaps
-- 3 open groups (`459`, `411^`, `31+`) and 29 proposed ones (23 P and 6 G in `r2034_groups_2026-12-29.tsv`) - workable: align Buys No. 10 of 1 April 1803 (inv. 318, scans 0313-0314); after that only the booklet `NA 2.21.045 inv. 34313` (or `NA 2.21.227 inv. 335` / Museum voor Communicatie `B1 392`) can settle the rest
+- 3 open groups (`459`, `411^`, `31+`) and 29 proposed ones (23 P and 6 G in `r2034_groups_2026-12-29.tsv`) - blocker: workable; align Buys No. 10 of 1 April 1803 (inv. 318, scans 0313-0314); after that only the booklet `NA 2.21.045 inv. 34313` (or `NA 2.21.227 inv. 335` / Museum voor Communicatie `B1 392`) can settle the rest
 
 ## Escalation
 - [x] siblings: swept all digitized Batavian diplomatic files of the `34313` network (`NA 2.01.08` inv. `214` Paris, `317–318` St Petersburg, `328` Madrid, `347` Constantinople, plus Berlin `R1944–R1946`); aligned 7 St Petersburg training dispatches (`3,340` groups) and tested on held-out 8th dispatch (`373` groups)
