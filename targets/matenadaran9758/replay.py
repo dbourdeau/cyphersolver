@@ -2,7 +2,10 @@
 
 Both mechanical decryption and reading are transliterated letter-for-letter into Latin ASCII
 without using 'v' or 'j' (which docs/_replay.py folds to 'u'/'i').
-Nine line-wrapped words across L01-L27 are joined so word counts reflect the 216 whole cipher words.
+Unenciphered clear-text tokens in braces ({Rx}, {առ}, and the 24 standalone plain Armenian {և} "and"
+words) are excluded from cipher counts; standalone clear-text {և} tokens also delimit replay clauses
+so adjacent cipher words never align across a clear-text word. Nine line-wrapped words across
+L01-L27 are joined onto the line where they begin so word counts reflect the 192 whole cipher words.
 """
 import importlib.util
 import pathlib
@@ -43,44 +46,87 @@ def rom(s):
 
 
 def mechanical():
-    all_words = []
+    # Build per-line lists of tokens (either cipher word list or clear marker None)
+    line_items = []
     pending_wrap = False
     for ref, toks in D.lines():
-        line_words = []
+        raw_words = []
         cur = []
         for t in toks:
             if t == "/":
                 if cur:
-                    line_words.append(cur)
+                    raw_words.append(cur)
                     cur = []
-            elif t.startswith("[") and t.endswith("]"):
-                continue
             else:
-                v = D.value(t)
-                if v == "?":
-                    cur.append((t, None))
-                else:
-                    cur.append((t, rom(v)))
+                cur.append(t)
         if cur:
-            line_words.append(cur)
-        if pending_wrap and line_words:
-            all_words[-1].extend(line_words[0])
-            line_words = line_words[1:]
-        all_words.extend(line_words)
+            raw_words.append(cur)
+
+        items = []
+        for w in raw_words:
+            if len(w) == 1 and D.is_clear(w[0]):
+                items.append(None)  # clear-text boundary
+            else:
+                units = []
+                for t in w:
+                    v = D.value(t)
+                    units.append((t, None if v == "?" else rom(v)))
+                items.append(units)
+
+        if pending_wrap and items:
+            # Attach the first cipher word of this line onto the last cipher word of the previous line
+            prev_items = line_items[-1][1]
+            first_c = next(i for i, x in enumerate(items) if x is not None)
+            last_c = max(i for i, x in enumerate(prev_items) if x is not None)
+            prev_items[last_c].extend(items[first_c])
+            items.pop(first_c)
+
+        line_items.append((ref, items))
         pending_wrap = ref in WRAP_LINES
-    return [("f12b", all_words)]
+
+    out = []
+    for ref, items in line_items:
+        clauses = []
+        cur_clause = []
+        for it in items:
+            if it is None:
+                if cur_clause:
+                    clauses.append(cur_clause)
+                    cur_clause = []
+            else:
+                cur_clause.append(it)
+        if cur_clause:
+            clauses.append(cur_clause)
+        if len(clauses) == 1:
+            out.append((ref, clauses[0]))
+        else:
+            for idx, cl in enumerate(clauses, 1):
+                out.append((f"{ref}.{idx}", cl))
+    return out
 
 
 def reading():
-    words = []
+    out = {}
     for l in D.rows("reading.txt"):
-        # Strip line label (L01..L27) and parenthesized plaintext (Rx առ)
         parts = l.split(None, 1)
+        ref = parts[0]
         body = parts[1] if len(parts) > 1 else ""
-        body = re.sub(r"\([^)]*\)", "", body)
+        clauses = []
+        cur_clause = []
         for tok in body.split():
-            if tok == "[..]":
-                words.append("[..]")
+            if tok.startswith("{") and tok.endswith("}"):
+                if cur_clause:
+                    clauses.append(cur_clause)
+                    cur_clause = []
+            elif tok == "[..]":
+                cur_clause.append("[..]")
             else:
-                words.append(rom(tok))
-    return {"f12b": " ".join(words)}
+                cur_clause.append(rom(tok))
+        if cur_clause:
+            clauses.append(cur_clause)
+        if len(clauses) == 1:
+            out[ref] = " ".join(clauses[0])
+        else:
+            for idx, cl in enumerate(clauses, 1):
+                out[f"{ref}.{idx}"] = " ".join(cl)
+    return out
