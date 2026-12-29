@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "ledon1925",
+ "title": "Ignacio Ledón to Félix Díaz, 17 April 1925 (CEHM-Carso DCXXI.11.1113.2): 3-block homophonic number grid",
+ "documents": [
+  {
+   "id": "DCXXI.11.1113.2",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.11.1113.2",
+   "date": "17 April 1925",
+   "year": 1925,
+   "country": "Mexico",
+   "route": "Ignacio Ledón -> P. H. Rodríguez [Félix Díaz]",
+   "places": {
+    "from": "Mexico City",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "None. All three pages carry no period glosses or decipherment."
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/11/1113/2/DCXXI.11.1113.2.0002.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from compact JPEG crops of pages 2 and 3 after Apple Vision OCR; page 1 verified wholly clear text."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "3-block homophonic number grid ({1,2,3} = block 1, {4,5,6} = block 2, {7,8,9} = block 3; units digit 0..9 = column), collapsing 29 observed two-digit signs into 18 distinct (block, unit) plaintext letters.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No prior reading or key found in upstream targets/, catalogue.json, research/, or on the scans (29 Dec 2026). Shelfmark listed in research/latam_mexico/cehm_hits.json (Daniel Bourdeau, 28 Oct 2026). Narváez 2019 and HCPortal not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and rules; AI agents transcribed the scan, recovered the 3-block homophonic grid from bare ciphertext and context, and ran replay and permutation tests. No person has checked the scan or reading.",
+  "tools": [
+   "targets/ledon1925/decode.py",
+   "targets/ledon1925/verify_key.py",
+   "docs/_validate.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 6 cipher runs (59 tokens) on pages 2 and 3 of DCXXI.11.1113.2 directly from compact JPEG crops and verified page 1 contains clear text only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Identified the 3-block tens-digit homophonic structure ({1,2,3}, {4,5,6}, {7,8,9} x units 0..9) and recovered all 18 observed grid cells from bare ciphertext and surrounding Spanish prose (Lord Cowdray en Londres, el clero, el Gral. de los Misioneros, públicamente).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "verify_key.py 1,000-trial random permutation test over the 18 (block, unit) classes under es-modern 4-grams: score -2.281 vs null mean -6.264 (sd 0.709, max -4.234, z=5.62, beats 1000/1000). docs/_validate.py returns too short (59 tokens / 56 letters < 80-letter floor).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "first_break": true,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "3-block homophonic grid ({1,2,3}/{4,5,6}/{7,8,9} x 0..9) recovered from bare ciphertext and surrounding clear prose; beats 1,000/1,000 random 18-class permutations (z=5.62, es-modern 4-grams); docs/_validate.py returns too short (59 tokens).",
+  "key_file": "key.tsv",
+  "key_evidence": "Every homophonic cluster (l, n, d, s, e, r, o) falls strictly within its 3-digit tens block; verify_key.py z=5.62 (1000/1000); 11/12 cipher words clean.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.917,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 11 of 12 cipher words clean (91.7%); 1 typist slip (misoneros for misioneros); image-only count 11/12.",
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 59,
+   "types": 29,
+   "tokens_per_type": 2.03,
+   "score": -2.281,
+   "verdict": "too short",
+   "notes": "59 tokens (56 scored letters) is below docs/_validate.py's 80-letter floor; verify_key.py 1000-trial permutation test over the 18 (block, unit) classes yields z=5.62 (1000/1000)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-10-28",
+    "source": "research/latam_mexico/cehm_hits.json",
+    "note": "Catalogued DCXXI.11.1113.2 (Archivo No. 92,640) in the CEHM-Carso sweep."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: first transcription and ciphertext-only recovery of Ignacio Ledón's 3-block homophonic number grid, reading, translation, replay, and permutation control."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Typist slip misoneros (R05) for misioneros",
+    "blocker": "no-key-material",
+    "detail": "All 9 two-digit groups are crisp on the scan; typist omitted 17=i."
+   },
+   {
+    "item": "12 unobserved cells of the 3x10 grid and 59-token length below docs/_validate.py 80-letter floor",
+    "blocker": "no-key-material",
+    "detail": "DCXXI.11.1113.2 is the only known letter in this key; no second letter found in CEHM DCXXI."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.11.1113.2",
+    "label": "DCXXI.11.1113.2, 17 April 1925",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.917,
+    "cipher_words": 12,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Ignacio Ledón urges Félix Díaz to approach Lord Cowdray in London directly on commercial terms and reports a conference with the General of the Missionaries as the Mexican clergy prepares to defend itself publicly."
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scans are linked in sources.tsv."
+ }
+}

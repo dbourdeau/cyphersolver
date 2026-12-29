@@ -1,0 +1,292 @@
+{
+ "schema_version": 1,
+ "target": "seavell1923/beling",
+ "title": "Luis Lorona [Corona] (23 Feb 1922) and M. Seavell (4 Dec 1923) to Félix Díaz (CEHM-Carso DCXXI) (addition to seavell1923)",
+ "documents": [
+  {
+   "id": "DCXXI.4.380.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.380.1",
+   "date": "23 February 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "Luis Lorona [Corona], Mexico City -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Page 1 is a handwritten 1922 decipherment slip listing 37 of the 42 cipher words on pages 2-3 (omitting General Palma, General twice, and de; reading Coronel for Capitan). Pages 2-3 carry no glosses."
+   },
+   "length": {
+    "tokens": 275,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/380/1/DCXXI.4.380.1.0002.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from compact JPEG crops of pages 2 and 3 after draft Apple Vision OCR."
+   }
+  },
+  {
+   "id": "DCXXI.10.969.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.10.969.1",
+   "date": "4 December 1923",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "M. Seavell (Luis Liceaga), Mexico City -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Faint pencil Fernando above R02 and Pimentel below R04; R01 (Fernando Pimentel y Fagoaga) and R03 (Orozco) are bare."
+   },
+   "length": {
+    "tokens": 46,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/969/1/DCXXI.10.969.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from compact JPEG crops of page 1 after draft Apple Vision OCR."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "27-letter Spanish numbered alphabet (with k, ñ, w) from a=04 to z=30 (seavell1923), extended with reversed-7 single-digit homophones (6=a, 5=b, 3=d, 2=e, 1=f observed here) and four reversed-letter homophones (H=z, Q=p, R=o, Y=i) in Arzobispo.",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "distinct_symbols": 32,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "Base table published in targets/seavell1923 (Brice Dudout, 23 Dec 2026) and validated in targets/seavell1923/letters_1924-1926 (25 Dec 2026); reversed-letter homophone analysed in targets/seavell1923/letters_1922 (28 Dec 2026); DCXXI.4.380.1 read in research/hunt_2026-12-23/mexico5/held.json (Daniel Bourdeau, 23 Dec 2026) and carries a 1922 period slip on p. 1. Narváez 2019 and HCPortal not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents transcribed the scans, applied the extended seavell1923 table, verified counts, and ran statistical validation. No person has checked the scans or reading.",
+  "tools": [
+   "targets/seavell1923/beling/decode.py",
+   "docs/_validate.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 33 cipher runs (321 tokens) of DCXXI.4.380.1 (pp. 2-3) and DCXXI.10.969.1 (p. 1) directly from compact JPEG crops of the CEHM-Carso scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the published seavell1923 table extended with reversed-7 homophones (1=f, 2=e, 3=d, 5=b, 6=a) and reversed-letter homophones (H=z, Q=p, R=o, Y=i): 47 of 49 cipher words clean (95.9%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 321 tokens, 32 types, es-modern order 4: reading -2.515 per letter; random keys -6.964 (z 5.6); key annealed onto shuffled ciphertext best -3.488 (mean -3.593, z 11.0); annealer on real text -3.27. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applies the published seavell1923 table (04..30) extended with reversed-7 homophones (confirming 1=f and 3=d directly inside a signed Seavell letter, DCXXI.10.969.1) and reversed-letter homophones (H, Q, R, Y in Arzobispo); validated by docs/_validate.py and cross-checked against the 1922 period slip of DCXXI.4.380.1.",
+  "key_file": "key.tsv",
+  "key_evidence": "docs/_validate.py pass; 47/49 cipher words clean (95.9%); agrees with the 1922 period slip and extends seavell1923/key.tsv.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.959,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 47 of 49 cipher words clean (95.9%: 41/42 on DCXXI.4.380.1, 6/7 on DCXXI.10.969.1); image-only count 47/49.",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 321,
+   "types": 32,
+   "tokens_per_type": 10.03,
+   "score": -2.515,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.964,
+     "sd": 0.788,
+     "max": -4.52,
+     "z": 5.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.593,
+     "sd": 0.098,
+     "max": -3.488,
+     "z": 11.0,
+     "p": 0.1429
+    }
+   },
+   "power": -3.27,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.515; polyphony 0.0; 0 unread tokens left out; annealer on real text reached -3.27"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-10-28",
+    "source": "research/latam_mexico/cehm_hits.json",
+    "note": "Identified the CEHM-Carso DCXXI fonds and read DCXXI.4.380.1 in research/hunt_2026-12-23/mexico5/held.json (23 Dec 2026)."
+   },
+   {
+    "who": "dudout",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "targets/seavell1923",
+    "note": "Proposed and validated the seavell1923 numbered alphabet (targets/seavell1923, letters_1924-1926) and analysed the reversed-letter homophone in letters_1922."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1922",
+    "note": "Handwritten 1922 decipherment slip on page 1 of DCXXI.4.380.1 and faint pencil notes on two runs of DCXXI.10.969.1."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: transcription of DCXXI.4.380.1 and DCXXI.10.969.1 from CEHM-Carso scans, confirmation of 1=f and 3=d inside a signed Seavell letter, replay, readings, translations, and statistical validation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Typist slip moviminto in DCXXI.4.380.1 R01",
+    "blocker": "no-key-material",
+    "detail": "Clear on the scan; typist omitted 08=e in movimiento."
+   },
+   {
+    "item": "Typist slip fernandg in DCXXI.10.969.1 R01",
+    "blocker": "no-key-material",
+    "detail": "Clear on the scan; typist struck 10 for 19 in Fernando (R02 types 19 cleanly)."
+   },
+   {
+    "item": "Unobserved signs 14 (k), 18 (ñ), 21 (q), 27 (w), 4 (c), 0 (g)",
+    "blocker": "no-key-material",
+    "detail": "Do not occur in these two letters."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.4.380.1",
+    "label": "DCXXI.4.380.1, 23 February 1922",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.4.380.1_decryption.txt",
+    "reading": "texts/DCXXI.4.380.1_reading.md",
+    "translation": "texts/DCXXI.4.380.1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.976,
+    "cipher_words": 42,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Luis Lorona reports on the Archbishop, Lic. de la Hoz, rival appointments by Ariza and Escobar, First Reserve action in Ojitlán under Captain Domínguez and General Palma, General Mario Ferrer in Oaxaca, and General Felipe Chacón acting as a spy."
+   },
+   {
+    "doc": "DCXXI.10.969.1",
+    "label": "DCXXI.10.969.1, 4 December 1923",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.10.969.1_decryption.txt",
+    "reading": "texts/DCXXI.10.969.1_reading.md",
+    "translation": "texts/DCXXI.10.969.1_translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.857,
+    "cipher_words": 7,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "M. Seavell reports that Fernando Pimentel y Fagoaga will travel to meet Félix Díaz in another US city to arrange funding, and Lic. Orozco asks whether Pimentel enjoys Díaz's full confidence."
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scans are linked in sources.tsv."
+ }
+}
