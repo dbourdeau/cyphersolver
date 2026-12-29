@@ -123,6 +123,12 @@ Brice Dudout answered "plain 8" for the sign in *leffort* (25 May, scan 57), whe
 *leffort* is lost: 25 May 58/61, combined 68/72 = 94.4%. A second human reader on this one sign would settle it.
 The figures above are kept.
 
+## 29 Dec 2026: the letter to Valcke of 11 May 1601 (catalogue 11924, issue #5184, chikchikchak)
+
+A different key, built the same way, for a different letter. Partial reading, key table, scripts and results are in
+`valcke_11may1601/`. Nothing in the key or the readings on this page changes. The parallel *pour avoir pension a Naples*
+(11 May, passage M11u) supports the reading *à Naples* there.
+
 ## Measurement and validation
 
 `scripts/attest.py` rebuilds support from 11 May ALIGN and 28 May SEG records plus the three explicit list-A
