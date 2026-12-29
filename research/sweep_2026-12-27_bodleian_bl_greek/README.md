@@ -16,7 +16,7 @@ No new cipher was read. Two rows go to `candidates.json`, both short and probabl
 | MS. Barocci 122, every leaf | a search for a sister note of `targets/barocci122` (f. 22v) | None: f. 22v is the only writing in turned letters in the volume |
 | MS. Barocci 27, top margin of every page (ff. 1-335, recto and verso) | a search for a third copy of the 8-sign group of ff. 58r and 85r (lead already in `research/leads.json`) | None |
 
-The maintainers' sweep `research/sweep_2026-12-27_bodleian_munich_greek/` ran on the same day and covers part of the same ground: Barocci 27 ff. 58r/85r, the Barocci 118 alphabet, Barocci 20 (named as read in the notice) and `targets/barocci233`. `research/sweep_2026-12-27_bl_catalogue/` has Egerton MS 2785 and Add MS 4951. Their candidate rows are not repeated here; `key_leads.json` keeps a Barocci 118 row, citing their sweep, because it carries our sign table. Every leaf opened is listed in `leaves_opened.tsv`: 128 rows, 1,828 images.
+The maintainers' sweep `research/sweep_2026-12-27_bodleian_munich_greek/` ran on the same day and covers part of the same ground: Barocci 27 ff. 58r/85r, the Barocci 118 alphabet, Barocci 20 (named as read in the notice) and `targets/barocci233`. `research/sweep_2026-12-27_bl_catalogue/` has Egerton MS 2785 and Add MS 4951. Their candidate rows are not repeated here; `key_leads.json` keeps a Barocci 118 row, citing their sweep, because it carries our sign table. Every leaf opened is listed in `leaves_opened.tsv`: 128 rows (1,828 images) from the 27 Dec pass, plus 49 rows (100 reading/native images across 37 volumes, 44 blank-skipping probes, and 12 partial-digitisation manifest checks) from the 29 Dec closeout addendum below.
 
 ## Read in print, checked on the images
 
@@ -136,6 +136,34 @@ It does not change the barocci122 count. Every leaf of Barocci 122 was then page
 - The last text leaves of Barocci 52, 53, 54, 61, 62, 64, 67, 68, 70, 72, 78, 81, 85, 86 and 87; the leaves taken were binder's blanks.
 - Barocci 115: the rest of the volume, for the same hand.
 - The four BL rows (now in `research/sweep_2026-12-27_bl_catalogue/`), once BL images return.
+
+## Closeout addendum (29 Dec 2026)
+
+A final closeout pass on 29 Dec 2026 checked the remaining Bodleian Greek inventory against both this folder and `research/sweep_2026-12-27_bodleian_munich_greek/` before closing notice `#4424`. No new unread Greek cipher or key match for `barocci122`, `barocci27`, or `barocci115` was found.
+
+### Corpus audit (2,674 TEI records)
+
+Across the 897 Greek TEI records carrying a Digital Bodleian object UUID:
+- 552 are ancient Greek papyrus fragments (`(P)` / material papyrus), not medieval codices.
+- 175 digitised codices had already been examined across this sweep and `research/sweep_2026-12-27_bodleian_munich_greek/`.
+- 170 digitised codices remained unseen (91 `MS. Barocci` and 79 across `Canon. Gr.`, `Holkham Gr.`, `Laud Gr.`, `Auct. T/E/D/F`, `E. D. Clarke`, `D'Orville`, `Selden Supra`, `Cromwell`, `Roe`, `Gr. misc./class./liturg./th.`, `Savile`). Full `<msDesc>` text search across all 170 unseen codices (excluding `<teiHeader>` taxonomy boilerplate) turned up no new cryptographic notes beyond items already read in the catalogue (`Holkham Gr. 14`, 1 unrelated slide online), ordinary monokondyla (`Holkham Gr. 30`, `76`, `80`), Psellus's literary riddles (`Barocci 108`), and the short Hebrew note on `Barocci 177` f. 7r confirmed below.
+
+### Targeted image closeout (49 shelfmarks; 100 reading/native images, 44 probes, 33 manifests)
+
+Every shelfmark opened in this pass is appended to `leaves_opened.tsv` (37 volumes viewed on images, 12 confirmed partial digitisations with 1–16 canvases only):
+
+1. **Previously flagged items settled (3 volumes):**
+   - **MS. Barocci 126** (`ff. iii r, 216v`, left unread at low resolution in `research/sweep_2026-12-27_bodleian_munich_greek/`): checked at native resolution; `f. iii r` bottom is a faded cursive Greek/abbreviated pen trial under an ornamental cross, and `f. 216v` bottom beneath the `θωμᾶς` monokondylon is two lines of plain Greek penitential prose (`ποταμοὶ τεθολωμ(έ)ν(οι) βορβορώδεις ... κατέκλυσ(αν) τὴν διάνοιαν ...`). Not a cipher.
+   - **MS. Barocci 177** (`ff. iii v, 1r, 7r, 167v, 168r`, c. 1283): `f. 7r` top-margin note checked at 1400 px and confirmed to be a 6-letter Hebrew word in Byzantine/Sephardi semi-cursive, not Greek cryptography; end leaves are plain Greek and blank flyleaves.
+   - **MS. Barocci 115** (`ff. 1r–1v`, front leaves): plain Greek table of contents, pen trials (`Λ Λ Λ`, `α α α`), and plain ownership line (`+ ἐγὼ ... τοῦτο τὸ βιβλίον`); `f. 1v` blank. No second passage in the `f. 181v` hand.
+2. **Previously unreached Barocci end leaves (14 volumes checked; `Barocci 86` already reached text end in `research/sweep_2026-12-27_bodleian_munich_greek/`):**
+   - Reached text end (all plain Greek, no cipher): **Barocci 54** (`ff. 257v–258r`), **62** (`ff. 212v–213r`), **64** (`ff. 100v–101r`), **68** front (`f. 7r`), **72** (`ff. 333v–334r`), **78** (`ff. 143v–144r`).
+   - Still inside thick binder's blank blocks at probed depth (no Coxe or TEI cryptography hints): **Barocci 52** (`pp. 296–297`), **53** (`ff. 241r–241v`), **61** (`ff. 232v–233r`), **67** (`ff. 151v–152r`), **68** back (`ff. 167v, 167a r`), **70** (`ff. 399v–400r`), **81** (`ff. 195v–196r`), **85** (`ff. 214v–215r`), **87** (`ff. 355v–356r`).
+3. **Unseen Barocci codices (13 volumes, opening and closing leaves; all plain Greek or blank, no cipher):** **Barocci 88** (`ff. 1v, 175r–v`), **89** (`ff. 71v, 99v–100r`), **101** (`ff. 89r, 103r–v`), **120** (`ff. 1v, 115r–v`), **135** (`ff. 1r, 251r–v`), **136** (`ff. iii r–v, 246v`), **139** (`ff. iv r, 232r–v`), **142** (`ff. 1r, 295r–v`), **188** (`ff. 1r, 327r–v`), **214** (`ff. ii r, 329r–v`), **219** (`ff. 1r, 269r–v`), **224** (`ff. 1r, 69r–v`), **227** (`ff. 1r, 74r–v`).
+4. **Unseen non-Barocci digitised Greek codices (19 volumes screened):**
+   - **7 full codices viewed (all plain Greek, no cipher):** **Canon. Gr. 11** (`ff. 1r, 127r, 130r–v`; `f. 130v` verified at 2x zoom as a standard elementary Greek alphabet and Latin-glossed diphthong table, not a cipher), **D'Orville 115** (`ff. 1r, 93v–94r`), **Holkham Gr. 28** (`ff. 1r, 312v`, inside lower board), **Holkham Gr. 30** (`ff. 1r, 296r`, lower board; ornamental `τέλος βυβλίου` monokondylon), **Holkham Gr. 76** (`ff. 1r, 23v–24r`), **Holkham Gr. 80** (`ff. 1r, 49v`, inside lower board), **Roe 9** (`f. 1r`, lower board).
+   - **12 confirmed partial digitisations (1–16 canvases only; manifest-checked, no full-codex images):** **Auct. T. 5. 34** (4 canvases), **Canon. Gr. 36** (4), **Canon. Gr. 38** (4), **Canon. Gr. 48** (1), **Canon. Gr. 108** (3), **Holkham Gr. 88** (2), **Holkham Gr. 114** (13), **Laud Gr. 11** (1), **Laud Gr. 18** (1), **Laud Gr. 21** (1), **Laud Gr. 30a** (3), **Selden Supra 6** (16).
+5. **External blockers re-confirmed on 29 Dec 2026:** One check of `searcharchives.bl.uk` for `Egerton MS 2785` confirmed British Library digitised images remain unavailable (`bl.digirati.io` was not probed). Expert access at INTF NTVMR for GA 715 (`Egerton MS 2785`) has been requested and is awaiting reply. Roughly 75 remaining digitised 15th–16th c. Barocci volumes carry no Coxe (1853) or TEI cryptography hints.
 
 ## Practical
 
