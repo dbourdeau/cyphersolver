@@ -688,3 +688,8 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Done:** 80 entries promoted (13018-13097) and three leads reopened (1253, 10645, 11371). A key at hand no longer rules a message out; a known decipherment does.
 - **WWI Cipher Repository:** the General Staff entries 12028-12033, 12195-12199 were compared with its deciphered lists. Seven more were already read there and no longer count as open. The other World War I entries whose vetting used only the site’s undeciphered list still need this check.
 - **Left:** BnF fr. 3837 no. 15 (lead 2739) needs a reader in Paris.
+
+## CoMMA machine-read medieval manuscripts (28 Dec 2026, `comma_pilot_2026-12-28`)
+
+- **Done:** all 7 files searched by script for vowel, shift, mirror and backwards ciphers; every ranked odd line read, all odd runs before 1200, the best 11,200 from 1200 on. Cipher in 21 manuscripts, 5 more possible; 0 leads. Written up: latin3719, latin6943, bnfvowels.
+- **Left:** 41,137 lower-ranked odd runs from 1200 on; text the machine reader skipped; IRHT-hosted images; several printed editions.

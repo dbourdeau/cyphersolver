@@ -1,6 +1,8 @@
 {
  "keys": [
   {"id": "k-arabe44", "label": "Key to the prayer in BnF Arabe 44 (key.tsv)", "kind": "rebuilt here", "by": "Claude (AI model) for Daniel Bourdeau", "year": 1635, "note": "22 signs, one for each letter; one sign serves for d and dh. targets/arabe44/key.tsv."},
+  {"id": "k-latin3719-second-letter", "label": "Vowels two letters on: a e i o u written c g l q y (BnF Latin 3719)", "kind": "contemporary key", "by": "Unknown scribe; rule stated in the BnF catalogue, found again here", "year": 1205, "note": "Each vowel is written as the second letter after it; the other letters stand for themselves. Not among the vowel ciphers of Bischoff 1954, no. 11. targets/latin3719/key.tsv."},
+  {"id": "k-medieval-next-letter-alphabet", "label": "Medieval next-letter alphabet: every letter written as the one after it (Bischoff no. 13)", "kind": "contemporary key", "by": "Medieval scribal convention, described by Bischoff (1954)", "year": null, "note": "23-letter Latin alphabet without j, v and w. targets/latin6943/key.tsv."},
   {"id": "k-gretlpostcard1905", "label": "Gretl’s postcard numbers: vowels 1 to 5, consonants 6 to 25", "kind": "rebuilt here", "by": "Daniel Bourdeau (with Claude), 21 December 2026", "year": 1905, "note": "a e i o u, then b to z in order without j. targets/gretlpostcard1905/key.tsv."},
   {"id": "k-liesepostcard1905", "label": "Liese’s postcard numbers, a = 2 to z = 26", "kind": "rebuilt here", "by": "Daniel Bourdeau (with Claude), 21 December 2026", "year": 1905, "note": "The alphabet in its order from 2, one number for i and j; two strokes for an umlaut. targets/liesepostcard1905/key.tsv."},
   {"id": "k-bl244journal1902", "label": "B. L. 244: order of 17 places, 1902", "kind": "rebuilt here", "by": "Daniel Bourdeau (project review, 13 December 2026); separately Bryce Adams (with Antigravity, Gemini)", "year": 1902, "note": "Blocks of 17 letters. targets/bl244journal1902/key.json."},
@@ -10802,6 +10804,9 @@
   {"key": "k-sanderson1648", "target": "sanderson1648", "how": "read unchanged", "note": "14 of 17 cipher words; three need another printed letter."},
   {"key": "k-ors1964", "target": "ors1964", "how": "read unchanged", "note": "the key printed with the scroll; the sign for gh also has to stand for dh once"},
   {"key": "k-abjad-eastern", "target": "azal1885", "how": "adapted", "note": "the same values with the zeros left out, so each digit stands for three or four letters; written in digits from right to left"},
+  {"key": "k-latin3719-second-letter", "target": "latin3719", "how": "rebuilt from", "note": "All 147 letters; c g l q stand for themselves in 13 places."},
+  {"key": "k-medieval-next-letter-alphabet", "target": "latin6943", "how": "read unchanged", "note": "All 87 letters."},
+  {"key": "k-medieval-next-letter-vowels", "target": "bnfvowels", "how": "read unchanged", "note": "427 of 432 words in nine manuscripts."},
   {"key": "k-medieval-next-letter-vowels", "target": "latin2335", "how": "read unchanged", "note": "All 33 letters; one f stands for itself."},
   {"key": "k-uiyeoldan1926", "target": "uiyeoldan1926", "how": "rebuilt from", "note": "One message, with the Japanese translation of 1926 in the file; 18 of 19 cipher words."},
   {"key": "k-parkyeonghyo1900", "target": "parkyeonghyo1900", "how": "read unchanged", "note": "Table in the same volume as the letters; 21 of 23 cipher words in two letters."},
