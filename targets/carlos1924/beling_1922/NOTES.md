@@ -74,7 +74,7 @@ All historical facts above come directly from the four letters in CEHM-Carso Fon
 - [x] clear-pages: all 7 pages across the four letters read to the final signature (`Charles.-`, `CH.-`, `£.-`, `£.-`); period glosses and `4.382.1` p. 1 slip inspected.
 - [x] known-keys: matches `targets/carlos1924/key.tsv` (3×9 homophonic table + `$=rr`), adds `£=ch`, settles `46=y`, and corrects `65=v`.
 - [x] print: checked upstream `targets/`, `catalogue.json`, `research/leads.json`, and open PRs on 29 Dec 2026; none of these four shelfmarks was published in `targets/carlos1924` (HCPortal and Narváez 2019 not checked).
-- [x] key-rebuild: zero-crib `derive_key.py` recovers all 78 two-digit codes from ciphertext alone (`+3.0100` margin; 5,000-perm `z = 15.10`; `docs/_validate.py` pass).
+- [x] key-rebuild: zero-crib `derive_key.py` recovers all 78 two-digit codes from ciphertext alone (`+3.0461` margin; 5,000-perm `z = 15.06`; `docs/_validate.py` pass).
 - [x] retry: every digit and digraph sign (`$`, `£`) including all six typist slips verified verbatim on full-resolution zoomed crops.
 - [n/a] physical: public CEHM-Carso scans are sharp and complete.
 

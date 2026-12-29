@@ -232,14 +232,13 @@
  "outcome": {
   "class": "read in part",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
+  "method": "read with known key",
   "first_break": false,
-  "method_basis": "Zero-crib exhaustive shift/modulus search (derive_key.py) independently recovers the date-rule key on each of the four letters without using the period slips or marginal glosses, confirming the date rule across targets/mariscal1922 and newly reading Lead #12918 letter DCXXI.6.539.2.",
+  "method_basis": "The key was already in the repository (see prior work); the solver is an independent check. Zero-crib exhaustive shift/modulus search (derive_key.py) independently recovers the date-rule key on each of the four letters without using the period slips or marginal glosses, confirming the date rule across targets/mariscal1922 and newly reading Lead #12918 letter DCXXI.6.539.2.",
   "key_file": "key.tsv",
   "key_evidence": "derive_key.py ranks the exact date-rule shift #1 on all four letters; per-letter 5,000-perm controls give z = 5.75 to 8.34; docs/_validate.py passes (z = 8.4 vs random keys, z = 10.4 vs shuffled refits); plaintexts match period slips and signatures.",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "fraction_read": 0.853,
   "fraction_read_method": "measured",
@@ -310,23 +309,25 @@
   "texts": [
    {
     "doc": "DCXXI.5.452.2",
+    "reading_review": {"grade": "A", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Names that fit; 1 slip."},
     "label": "José Mariscal to Félix Díaz, 15 April 1922 (A=15, wrap 23)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.941,
     "cipher_words": 17,
     "holes": 1,
-    "floor_used": false,
+    "floor_used": true,
     "clear_markup": "⟦⟧",
     "summary": "Reports on Luis Felipe Domínguez, Orizaba, the rivalry with Green, Torruco pursuing Green after breaking with Cástulo Pérez, and greetings to Guillermo, Don Víctor, Willy, and Levy.",
     "note": "16 of 17 cipher words exact (94.1%); 1 omitted digit in vict[o]r."
    },
    {
     "doc": "DCXXI.5.466.2",
+    "reading_review": {"grade": "B", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Fits; 10 slips of the typist."},
     "label": "José Mariscal to Félix Díaz, 29 April 1922 (A=11, wrap 29)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -344,6 +345,7 @@
    },
    {
     "doc": "DCXXI.5.488.2",
+    "reading_review": {"grade": "B", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Mostly names and initials; 5 slips."},
     "label": "José Mariscal to Félix Díaz, 21 May 1922 (A=21, wrap 24)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -361,17 +363,18 @@
    },
    {
     "doc": "DCXXI.6.539.2",
+    "reading_review": {"grade": "A", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Fits, and the margin notes agree."},
     "label": "José Mariscal to Félix Díaz, 17 July 1922 (A=17, wrap 24; Lead #12918)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.909,
     "cipher_words": 11,
     "holes": 1,
-    "floor_used": false,
+    "floor_used": true,
     "clear_markup": "⟦⟧",
     "summary": "Notes William's absence, accounts for 1,000 pesos raised in Orizaba (General Raúl Ruiz absconding with $800 and six Mausers; $200 delivered to the late Feliciano Carrere), and mentions Lic. Amaya.",
     "note": "10 of 11 cipher words exact (90.9%); 1 single-digit slip (a[m]aya)."

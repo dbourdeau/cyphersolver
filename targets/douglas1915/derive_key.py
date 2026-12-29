@@ -19,7 +19,6 @@ def find_repo_root():
     for p in [HERE, *HERE.parents]:
         if (p / "lang" / "lm.py").exists():
             return p
-        return alt
     raise FileNotFoundError("Cannot locate repo lang/lm.py")
 
 
@@ -81,7 +80,7 @@ def main():
     lines = [
         "# Reciprocal English monoalphabetic substitution key for douglas1915 (XXI.152.17415.1-4 & .3-4)",
         "# Recovered ciphertext-only by derive_key.py (English 4-gram simulated annealing, zero cribs).",
-        "# Reciprocal English monoalphabetic involution recovered by simulated annealing
+        "# Reciprocal English monoalphabetic involution recovered by simulated annealing",
         "cipher\tplain\tcount\tinverse_pair",
     ]
     for c in used:

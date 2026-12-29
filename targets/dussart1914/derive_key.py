@@ -19,7 +19,6 @@ def find_repo_root():
     for p in [HERE, *HERE.parents]:
         if (p / "lang" / "lm.py").exists():
             return p
-        return alt
     raise FileNotFoundError("Cannot locate repo lang/lm.py")
 
 
@@ -108,8 +107,8 @@ def main():
     lines = [
         "# 3x10 homophonic coordinate grid for dussart1914 (CEHM-Carso XXI.9.962.2-2)",
         "# Recovered ciphertext-only by derive_key.py (exhaustive 3x10 search, zero cribs).",
-        "# 3x10 homophonic coordinate grid recovered by exhaustive Spanish 4-gram search
-        "# Unattested tens digits remain open
+        "# 3x10 homophonic coordinate grid recovered by exhaustive Spanish 4-gram search",
+        "# Unattested tens digits remain open",
         "code\tletter\tcount\trow\tcol",
     ]
     recovered = {}

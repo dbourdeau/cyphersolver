@@ -4,7 +4,7 @@ The two telegrams carry nearly the same message; the one to Mastache adds a last
 
 ## ob — to General Álvaro Obregón, no. 3
 
-**Todo distrito de acuerdo [y] tranquilidad inalterable. Esperamos sus órdenes para todo aquello que se ofresca.**
+**Todo di[s]trito de acuerdo [y] tranquilidad inalterable. Esperamos sus órdenes para todo aquello que se ofresca.**
 
 ## ma — to Lic. Trinidad Mastache, no. 2
 

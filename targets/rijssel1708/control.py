@@ -9,7 +9,7 @@ Runs three reproducible, seeded (500-trial) controls using only files in this fo
      500 random permutations of the training word-code values.
   2. Blind held-out letter-table accuracy: evaluates every key_train.tsv letter
      token (1-200) falling inside the 12 words of 1708nov10 independently
-     attested in 1708nov10_clear_copy.txt (exact character accuracy across 47
+     attested in 1708nov10_clear_copy.txt (exact character accuracy across 48
      held-out letter positions), compared against 500 random permutations of
      the training letter values.
   3. Reverse-alphabetical monotonicity test: measures pairwise reverse-alphabetical
@@ -160,7 +160,7 @@ def main():
     attested_spans = [
         ("goedgevonden", ["2", "4", "31", "76", "36", "42", "26", "32", "27", "29", "57", "50"]),
         ("sacken",       ["6", "11", "1", "28", "74", "50"]),
-        ("voeren",       ["26", "61", "77", "45", "81", "63"]),
+        ("voeren",       ["26", "61", "74", "45", "81", "63"]),
         ("cas",          ["38", "37", "25"]),
         ("bedienen",     ["80", "42", "98", "72", "81", "86", "94", "90"]),
         ("versoecken",   ["26", "101", "55", "71", "95", "74", "108", "70", "166", "106"]),

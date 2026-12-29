@@ -127,10 +127,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.923,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "13 of 13 cipher words (1.000; 12 of 13, 0.923, and 41 of 42 letters, 0.976, from the image alone; 1 doubtful glyph in cskfq/cskfg settled by blind shortlist q/g/a + independently established key).",
+    "fraction_read_source": "12 of 13 cipher words (0.923) and 41 of 42 letters (0.976) from the image, 1 hole; 1 doubtful glyph in cskfq/cskfg settled by blind shortlist q/g/a + independently established key).",
     "verification": [
       "key confirms"
     ],
@@ -153,6 +153,7 @@
     "texts": [
       {
         "doc": "1885-09-13",
+        "reading_review": {"grade": "B", "by": "PR review of #5137 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "A greeting with several bare initials and one doubtful letter."},
         "label": "Berliner Tageblatt, 13 September 1885 (p. 12)",
         "transcription": "transcription_1885-09-13.txt",
         "decryption": "decryption_1885-09-13.txt",
@@ -160,10 +161,10 @@
         "translation": "translation_1885-09-13.md",
         "language": "de",
         "state": "read",
-        "read_share": 1.0,
+        "read_share": 0.923,
         "cipher_words": 13,
-        "holes": 0,
-        "floor_used": false,
+        "holes": 1,
+        "floor_used": true,
         "summary": "A. sends A. E. ('my dear heart') a thousand greetings and kisses, promising everything in person and asking for a letter.",
         "note": "12/13 cipher words (0.923) and 41/42 letters (0.976) exact from scan alone; 13/13 (1.000) with blind-shortlist context on cskfg -> brief."
       }

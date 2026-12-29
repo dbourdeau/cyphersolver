@@ -1,6 +1,6 @@
 # Berliner Tageblatt personal notice, 13 September 1885 (A. E.)
 
-Status: read (29 Dec 2026). One two-line personal-column cipher notice, 13 cipher words and 42 cipher letters (plus clear bold Antiqua addressee `A. E.` and numeral `1000`). Under a **25-letter German Caesar cipher (`i = j`, shift +1, decode −1)**, **12 of 13 cipher words (92.3%) and 41 of 42 cipher letters (97.6%)** come out exact from the scan alone; the single remaining glyph at the end of `cskfq`/`cskfq` was shortlisted blind before decoding as `q`/`g`/`a`, and under the independently established key only `g -> f` yields a German word (`brief`), giving **13 of 13 cipher words (100.0%) and 42 of 42 cipher letters (100.0%)** with context. Key state: recovered from the ciphertext alone. No earlier reading was found.
+Status: read (29 Dec 2026). One two-line personal-column cipher notice, 13 cipher words and 42 cipher letters (plus clear bold Antiqua addressee `A. E.` and numeral `1000`). Under a **25-letter German Caesar cipher (`i = j`, shift +1, decode −1)**, **12 of 13 cipher words (92.3%) and 41 of 42 cipher letters (97.6%)** come out exact from the scan alone; the single remaining glyph at the end of `cskfq`/`cskfg` was shortlisted blind before decoding as `q`/`g`/`a`, and under the independently established key only `g -> f` yields a German word (`brief`), so that word is counted as one hole: **12 of 13 words**, read under the short-text floor. Key state: recovered from the ciphertext alone. No earlier reading was found.
 
 ## The notice
 
@@ -30,14 +30,14 @@ The 25-letter alphabet (`i = j`) is proved directly by `k -> i` in both `nvfomkd
 
 ## Slips and doubtful glyphs
 
-- `cskfq` / `cskfq` (line 2, word 4) — blind shortlist frozen before decoding: `cskfq (or cskfg, cskfa)`. At 1400 DPI, the final descender lacks a clearly inked lower-left loop (resembling Fraktur `q`, though the Fraktur `g` in `hocheleganter` directly below also has a very narrow, faint lower hook). Under the independently established `de25 +1` key, `q -> p` (`briep`) and `a -> z` (`briez`) are non-words while `g -> f` yields `brief` (*Brief*, "letter"). Listed in `slips.tsv` and marked `brie[f]` in `reading_1885-09-13.md`.
+- `cskfq` / `cskfg` (line 2, word 4) — blind shortlist frozen before decoding: `cskfq (or cskfg, cskfa)`. At 1400 DPI, the final descender lacks a clearly inked lower-left loop (resembling Fraktur `q`, though the Fraktur `g` in `hocheleganter` directly below also has a very narrow, faint lower hook). Under the independently established `de25 +1` key, `q -> p` (`briep`) and `a -> z` (`briez`) are non-words while `g -> f` yields `brief` (*Brief*, "letter"). Listed in `slips.tsv` and marked `brie[f]` in `reading_1885-09-13.md`.
 - `bmft` (`ales` = *alles*) and `nvfomkdi` (`muenlich` = *mündlich*) are left as literal plaintext spellings in the reading and glossed in the translation.
 
 ## How it was found
 
 1. Automated search of Deutsches Zeitungsportal (DDB public Solr API) for 25-letter German Caesar +1 personal-column words located this 13 September 1885 notice in *Berliner Tageblatt*.
 2. A full-year 1885 search of *Berliner Tageblatt* in Deutsches Zeitungsportal for Caesar +1 personal-column terms returned no further notices in this key.
-3. The notice was transcribed independently by two AI readers (the second blind) from 700-DPI renders of Andrew Beling's hand-saved SBB ZEFYS PDF, with 1400-DPI glyph comparison on `cskfq`/`cskfq`.
+3. The notice was transcribed independently by two AI readers (the second blind) from 700-DPI renders of Andrew Beling's hand-saved SBB ZEFYS PDF, with 1400-DPI glyph comparison on `cskfq`/`cskfg`.
 
 ## Checks
 
@@ -48,11 +48,11 @@ The 25-letter alphabet (`i = j`) is proved directly by `k -> i` in both `nvfomkd
 
 ## Transcription doubts
 
-- `cskfq` / `cskfq` (line 2, word 4) — read: `cskfq` (image alone), `brie[f]` (settled by blind shortlist `q`/`g`/`a` + key); checked: enlarged image (1400-DPI comparison against Fraktur `g` in `hocheleganter` directly below, blind transcription, key. All other 41 cipher letters are crisp and unambiguous, decode (key).
+- `cskfq` / `cskfg` (line 2, word 4) — read: `cskfq` (image alone), `brie[f]` (settled by blind shortlist `q`/`g`/`a` + key); checked: enlarged image (1400-DPI comparison against Fraktur `g` in `hocheleganter` directly below, blind transcription, key. All other 41 cipher letters are crisp and unambiguous, decode (key).
 
 ## Remaining gaps
 
-- `brie[f]` (1 glyph in `cskfq`/`cskfq`), blocker `needs-physical-access`: the microfilm/scan of the tiny Petit Fraktur sort is borderline between a clipped `g` and a compositor's `q` sort; only inspection of an original paper copy of *Berliner Tageblatt* Nr. 463 (13 Sep 1885) could decide whether the metal sort was `g` or `q`.
+- `brie[f]` (1 glyph in `cskfq`/`cskfg`), blocker `needs-physical-access`: the microfilm/scan of the tiny Petit Fraktur sort is borderline between a clipped `g` and a compositor's `q` sort; only inspection of an original paper copy of *Berliner Tageblatt* Nr. 463 (13 Sep 1885) could decide whether the metal sort was `g` or `q`.
 
 ## Escalation
 

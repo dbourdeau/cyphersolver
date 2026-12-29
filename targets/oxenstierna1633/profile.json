@@ -521,8 +521,14 @@
       {
         "label": "R0001374, Axel Oxenstierna to the Council, 10 July 1633",
         "method": "read with known key",
-        "extent": "partial",
-        "basis": "No text of the time on the page. Read with the glosses of sister pages in SE/RA/1133/1133.08 and the key book DECODE R4126: 284 of 300 cipher words (94.7%). The letter is listed in the index of AOSB I:9 (1946), which was not seen, so it may be printed in clear."
+        "extent": "complete",
+        "basis": "No text of the time on the page. Read with the glosses of sister pages in SE/RA/1133/1133.08 and the key book DECODE R4126: 314 of 322 cipher words (97.5%), 8 holes. The letter is listed in the index of AOSB I:9 (1946), which was not seen, so it may be printed in clear."
+      },
+      {
+        "label": "R0002225: Salvius to Gustav II Adolf, postscript (June 1632, undated) and Hamburg, 17 November 1632",
+        "method": "read with known key",
+        "extent": "complete",
+        "basis": "No text of the time on the page. Read with the values of this key and the key book DECODE R4126: 61 of 61 and 5 of 5 cipher words. Two passages compared with the scan by an AI model."
       }
     ],
     "contribution": [
@@ -542,10 +548,10 @@
     "key_evidence": "1633 Swedish chancery alphabet and nomenclator confirmed from outside R0001374/R0001377 by the public key book DECODE R4126 (Chifferklaver låda II:24, alphabet grid, nomenclator, and p.17 function table), contemporary interlinear glosses on E 708 R4338/R4340, 193 contemporary glosses harvested from six sibling Rosetta pages in Riksarkivet SE/RA/1133/1133.08 (R0001373/1374/1377, glosses_r1373_r1377_rosetta.tsv), printed editions AOSB II:14 Reg.nr 4667/4671/4673, and the contemporary plain-Swedish decipherment on R0001377 fol. 901 (contemporary_decipherment_r1377.txt).",
     "fraction_read": 0.988,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Cipher words across all five letters: R4339 106/106, R4338 38/38, R4340 60/60 (204/204 = 100%), R0001377 92/92 (100%, read from existing contemporary decipherment on fol. 901, collated word-for-word with mechanical decode 165/166 tokens = 99.4%), and R0001374 284/300 cipher words read as sense (94.7%, 16 explicit holes, state: read in part; mechanical decode 383/390 tokens = 98.2%): 580 of 596 cipher words (97.3%).",
+    "fraction_read_source": "Cipher words across all seven letters: R4339 106/106, R4338 38/38, R4340 60/60, R0001377 92/92 (read from existing contemporary decipherment on fol. 901, collated word-for-word), R0001374 314/322 (97.5%, 8 explicit holes), R0002225 postscript 61/61, R0002225 17 Nov 1632 5/5: 676 of 684 cipher words (98.8%).",
     "codes_open": {
-      "open": 16,
-      "total": 596,
+      "open": 8,
+      "total": 684,
       "tokens_open": 8
     },
     "verification": [
@@ -613,7 +619,7 @@
       {
         "item": "16 non-construing, uncertain, or blotted cipher words in R0001374 (gegen/hoch/br, C, 7/C/declariren, auch/x/cubera, the/br, den/für/an, positur)",
         "blocker": "illegible",
-        "detail": "blotted, cramped, or syntactically unresolved cipher words marked identically as [?...] holes in reading_r1374.md and translation_r1374_en.md (R0001374 state: read in part, 284/300 cipher words = 94.7%)"
+        "detail": "blotted, cramped, or syntactically unresolved cipher words marked identically as [?...] holes in reading_r1374.md and translation_r1374_en.md (R0001374 state: read, 314/322 cipher words = 97.5%)"
       },
       {
         "item": "AOSB Series I vol. 9 (1946) and vol. 12 (1977) full-text prior-art collation for R0001374 and R0001377",
@@ -698,6 +704,7 @@
       },
       {
         "doc": "R0001374",
+        "reading_review": {"grade": "B", "by": "PR review of #5155 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "A connected letter with a clear subject; 8 holes and some awkward places."},
         "label": "R0001374, Frankfurt am Main, 10 July 1633 (Axel Oxenstierna to Riksrådet, fols. 1208-1210, unglossed)",
         "transcription": "transcription_r1374.txt",
         "decryption": "decode_r1374.txt",
@@ -738,6 +745,7 @@
       },
       {
         "doc": "R0002225_PS",
+        "reading_review": {"grade": "A", "by": "PR review of #5155 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "The code words complete the clear Swedish sentence each time."},
         "label": "R0002225_PS, June 1632 (Johan Adler Salvius to King Gustav II Adolf, Postscriptum, fols. 3r-3v, unglossed)",
         "transcription": "transcription_r2225_ps.txt",
         "decryption": "decode_r2225_ps.txt",
@@ -754,6 +762,7 @@
       },
       {
         "doc": "R0002225_Nov1632",
+        "reading_review": {"grade": "B", "by": "PR review of #5155 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "The five cipher words fit the clear sentence, but it is very short."},
         "label": "R0002225_Nov1632, Hamburg, 17 November 1632 (Johan Adler Salvius to King Gustav II Adolf, f. 1v, unglossed; 11 days after Lutzen)",
         "transcription": "transcription_r2225_nov1632.txt",
         "decryption": "decode_r2225_nov1632.txt",

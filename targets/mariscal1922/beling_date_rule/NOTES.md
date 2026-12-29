@@ -1,6 +1,6 @@
 # mariscal1922/beling_date_rule: Four additional date-rule letters of José Mariscal to Félix Díaz, April–July 1922 (CEHM-Carso Fondo DCXXI)
 
-Status: **read in part** (`99` of `116` cipher words exact = **`85.3%`** across all four complete letters, `589` tokens, `90` runs; `0` transcription doubts; image-alone count equals main count `99/116`).
+Status: **read in part** (`99` of `116` cipher words exact = **`85.3%`** across all four complete letters, `589` tokens, `90` runs; `0` transcription doubts; image-alone count equals main count `99/116`). Two short letters, `5.452.2` and `6.539.2`, have one hole each and are read under the short-text floor.
 
 - **Archive:** Centro de Estudios de Historia de México Carso (CEHM-Carso), Mexico City, Fondo DCXXI (Archivo de Félix Díaz). An addition to `targets/mariscal1922`.
 - **Documents (all read to their ink signature `José Mariscal`):**

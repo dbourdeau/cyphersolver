@@ -65,7 +65,7 @@ All 32 departures across the three notices are listed in `slips.tsv` and marked 
 ## Transcription doubts
 
 - `1872-04-06`, `chilckülg` (line 4, word 4) - read: `chilckülg`; checked: image (6x zoom), decode, transcription (blind audit); confirmed Fraktur `ck` ligature (`chilckülg` -> `glücklich`).
-- `1872-04-09`, ten `u`-for-`n` words (`uiem`, `unew`, `duebannos`, `dueſuat`, `ued`, `ui`, `duuerf`, `uieb`, `ſtunak`, `unam`) - read: verbatim from ink (see `slips.tsv`); checked: enlarged image (1000–1200 DPI), decode, blind transcription; printed as genuine Fraktur `u` (open top, connected base, contrasting with adjacent `n` in `nieb`, `niem`, `nib`, `nefrew`).
+- `1872-04-09`, ten `u`-for-`n` words (`uiem`, `unew`, `duebannos`, `dueſuat`, `ued`, `ui`, `duuerf`, `uieb`, `ſtunak`, `unam`) - read: verbatim from ink (see `slips.tsv`); checked: enlarged image (1000–1200 DPI), decode, blind transcription; read as Fraktur `u`; the public scan does not separate `n` from `u` with certainty, so all ten count as slips.
 - `1872-04-13`, `enreſ` (line 7, word 4), `uiretchäw` (line 8, word 8), `pſoklechſub.` (line 10, word 2), and `ehän` (line 3, word 7) - read: verbatim from ink (see `slips.tsv`); checked: enlarged image (1200 DPI), decode, blind transcription; confirmed `ſ` (no right crossbar), `u`, `pſ`, and `e` + `h` (not `ch` ligature).
 
 ## Remaining gaps

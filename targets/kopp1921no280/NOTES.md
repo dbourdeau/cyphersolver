@@ -35,7 +35,7 @@ Deciphered via newly recovered 23-column SWET Order 073: Boris Stomonyakov write
 
 ## Remaining gaps
 
-- 11 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 4-6 with no parallel NARA M316 or Moscow outgoing copy staged
+- 7 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 4-6 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

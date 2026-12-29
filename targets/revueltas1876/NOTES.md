@@ -9,12 +9,12 @@ Status: **read** (62 of 65 cipher words = **95.4%** exact/polyphonic; 294 of 296
 - **Image conditions:** Very crisp cursive ink on lined letterhead (*Correspondencia particular del General en Gefe de la Zona Libre en la Línea del Bravo*). Every dot-separated cipher letter is legible. Scans are linked by URL and SHA-256 in `sources.tsv`, not copied into this repository.
 
 ## Cipher System & Key Recovery
-- **System:** Letter-for-letter monoalphabetic substitution with `w` as a word divider (54 occurrences) and one intentional polyphonic collision: cipher `t` represents both plaintext `t` (19 times) and plaintext `l` (6 times: *el* ×2, *mil*, *la*, *los*, *proyectiles*). Notably, this is a distinct key from General M. Palacios's 1876 `w`-divided letter cipher (`#13025`), though it shares the same `w`-divider convention.
+- **System:** Letter-for-letter monoalphabetic substitution with `w` as a word divider (52 occurrences) and one intentional polyphonic collision: cipher `t` represents both plaintext `t` (19 times) and plaintext `l` (6 times: *el* ×2, *mil*, *la*, *los*, *proyectiles*). Notably, this is a distinct key from General M. Palacios's 1876 `w`-divided letter cipher (`#13025`), though it shares the same `w`-divider convention.
 - **Historical context:** Written on 22 November 1876—the very week President Sebastián Lerdo de Tejada's government collapsed after the Battle of Tecoac (16 November 1876)—General Jesús Revueltas, besieged for four months in Matamoros by Juan Nepomuceno Cortina's Tuxtepec forces, pleads with Escobedo for reinforcements, artillery projectiles, and a warship off Brazos/Bagdad, warning that Cortina has bought cannons from Americans with stolen cattle.
 
 ## Scribe Slips & Paleographic Notes
 - **L1 (`p. 191`):** `p.i.v.` decodes `pue` (slip for `f.i.v.` = `[q]ue`, correctly written `f.i.v.` on p. 192); `r.a.t.s.` (`[anto]`) is an uncancelled false start immediately before `r.a.t.v.h.` (`antes`).
-- **Omitted `w` dividers:** On nine occasions the scribe omitted `w` between adjacent words (`perocuento`, `dosmil`, `yesta`, `yla`, `porel`, `desitiadoy`, `aamericanos`, `yestan`), leaving exactly 52 `w` dividers and 296 letter signs (348 signs total). Blind 300 dpi letter-by-letter re-check (2026-12-29) removed two phantom `w` dividers (`dos mil` on p. 191 line 4 and `de sitiado` on p. 191 line 13) and restored the 2-arch `n.` slip at the start of p. 192 line 5 (`r.r.n.v.g.l.e.r.a.s.h.` = `a a[m]ericanos`); all other 295 letter signs match the ink verbatim.
+- **Omitted `w` dividers:** On eight occasions the scribe omitted `w` between adjacent words (`perocuento`, `dosmil`, `yesta`, `yla`, `porel`, `desitiadoy`, `aamericanos`, `yestan`), leaving exactly 52 `w` dividers and 296 letter signs (348 signs total). Blind 300 dpi letter-by-letter re-check (2026-12-29) removed two phantom `w` dividers (`dos mil` on p. 191 line 4 and `de sitiado` on p. 191 line 13) and restored the 2-arch `n.` slip at the start of p. 192 line 5 (`r.r.n.v.g.l.e.r.a.s.h.` = `a a[m]ericanos`); all other 295 letter signs match the ink verbatim.
 - **19th-century orthography:** `organisado` (`s` for `z`).
 
 ## Statistical Control (`control.py`)
@@ -30,5 +30,5 @@ Status: **read** (62 of 65 cipher words = **95.4%** exact/polyphonic; 294 of 296
 
 ## Escalation
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13039` open; hunt draft noted in `PRIOR_ART.md`).
-- [x] Transcribed all 348 signs (296 letters + 54 `w` dividers) from 220 DPI renders of `exp. XI/481.4/14609` vol. 14 pp. 190–193.
+- [x] Transcribed all 348 signs (296 letters + 52 `w` dividers) from 220 DPI renders of `exp. XI/481.4/14609` vol. 14 pp. 190–193.
 - [x] Verified mechanical replay with declared polyphony `t -> {t, l}` (`0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +16.67`, `0/5000`).

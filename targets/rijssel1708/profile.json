@@ -90,7 +90,7 @@
    "width": "1-3",
    "separation": "mixed"
   },
-  "distinct_symbols": 208,
+  "distinct_symbols": 207,
   "diacritics": {
    "used": true,
    "note": "A single overbar (_NNN) marks geographical and entity codes on 16 October 1708 (_358 Hulst, _427/_554 Vlaenderen, _543 Antwerpen); the Lille clerk omitted overbars on 10 November 1708 (371 Vlissingen, 447 U Ho:Mo:, 543 Antwerpen, 985 duijsent)."
@@ -116,7 +116,7 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "notes": "key.tsv contains 208 valued code groups (plus 3 legible open codes 59, 794, 831 = 211 distinct legible code groups across both documents; 4 right-margin gutter cuts ?1-?4 are truncated). The 68 word-list entries (231-992) follow strict reverse alphabetical order in 18th-century Dutch with 0.9960 pairwise concordance (2,257 of 2,266 pairs; null mean 0.4996, z = +11.98, p < 0.002)."
+  "notes": "key.tsv contains 207 valued code groups (plus 3 legible open codes 59, 794, 831 = 210 distinct legible code groups across both documents; 4 right-margin gutter cuts ?1-?4 are truncated). The 68 word-list entries (231-992) follow strict reverse alphabetical order in 18th-century Dutch with 0.9960 pairwise concordance (2,257 of 2,266 pairs; null mean 0.4996, z = +11.98, p < 0.002)."
  },
  "conditions": {
   "prior_solution": {
@@ -130,7 +130,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Andrew Beling directed the archival search. AI agents located the supporting States General clear records, transcribed the scans, reconstructed the 208-entry key from a training split, ran blind held-out predictions and permutation controls, and checked doubtful digits on enlarged crops. No person has checked the transcriptions against the scans.",
+  "human_role": "Andrew Beling directed the archival search. AI agents located the supporting States General clear records, transcribed the scans, reconstructed the 207-entry key from a training split, ran blind held-out predictions and permutation controls, and checked doubtful digits on enlarged crops. No person has checked the transcriptions against the scans.",
   "tools": [
    "decode.py",
    "count.py",
@@ -173,7 +173,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: applied frozen key_train.tsv blind to the unseen 10 November 1708 dispatch before consulting inv. 4172 scan 0050, matching 22 of 28 word units in order and 44 of 47 held-out letter positions (93.6%), and recovering the unrecorded opening clause on grain subsistence.",
+   "what": "Andrew Beling, with AI agents: applied frozen key_train.tsv blind to the unseen 10 November 1708 dispatch before consulting inv. 4172 scan 0050, matching 22 of 28 word units in order and 45 of 48 held-out letter positions (93.8%), and recovering the unrecorded opening clause on grain subsistence.",
    "result": "worked"
   },
   {
@@ -182,7 +182,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Andrew Beling, with AI agents: ran seeded 500-trial permutation controls (control.py) on blind word-code LCS (z = +9.73), blind letter accuracy (z = +14.23), and reverse-alphabetical concordance on both key_train.tsv (0.9971, z = +10.75) and full key.tsv (0.9960, z = +11.98); all p < 0.0020.",
+   "what": "Andrew Beling, with AI agents: ran seeded 500-trial permutation controls (control.py) on blind word-code LCS (z = +9.73), blind letter accuracy (z = +13.58), and reverse-alphabetical concordance on both key_train.tsv (0.9971, z = +10.75) and full key.tsv (0.9960, z = +11.98); all p < 0.0020.",
    "result": "worked"
   },
   {
@@ -191,7 +191,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: verified doubtful digits, overbars, five 1708 worksheet errors, and four right-margin binding-gutter cuts on enlarged crops; assembled the 208-entry key (key.tsv, zero unused entries) and verified decode.py --check, count.py --check (148 of 160 cipher words = 0.925), and docs/_replay.py --check.",
+   "what": "Andrew Beling, with AI agents: verified doubtful digits, overbars, five 1708 worksheet errors, and four right-margin binding-gutter cuts on enlarged crops; assembled the 207-entry key (key.tsv, zero unused entries) and verified decode.py --check, count.py --check (148 of 160 cipher words = 0.925), and docs/_replay.py --check.",
    "result": "worked"
   }
  ],
@@ -199,7 +199,7 @@
   "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "208-entry reverse-alphabetical nomenclator key (key.tsv) reconstructed from the 16 October 1708 decipherment worksheet (inv. 9190), clear draft minute (inv. 683), and 17 November secret-resolution summary (inv. 4172), validated blind across dispatches (p < 0.002) and by 0.9960 reverse-alphabetical concordance.",
+  "method_basis": "207-entry reverse-alphabetical nomenclator key (key.tsv) reconstructed from the 16 October 1708 decipherment worksheet (inv. 9190), clear draft minute (inv. 683), and 17 November secret-resolution summary (inv. 4172), validated blind across dispatches (p < 0.002) and by 0.9960 reverse-alphabetical concordance.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -211,7 +211,7 @@
   "fraction_read_source": "count.py: 148 of 160 cipher words across both documents decoded mechanically from key.tsv with zero silent departures (81/85 = 0.953 key-alone on 1708oct16, 85/85 with clear draft inv. 683; 67/75 = 0.893 on 1708nov10; 5 slip-affected words, 3 open-code tokens 831 x2 and 794, and 4 gutter-cut words including open code 59 inside g[...] counted as holes). Excluding the 3 unattested opening-clause values (330, 8, 21) gives 64/75 = 0.853 on 1708nov10 and 145/160 = 0.906 combined.",
   "codes_open": {
    "open": 3,
-   "total": 211,
+   "total": 210,
    "tokens_open": 4
   },
   "verification": [
@@ -219,7 +219,7 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "key_evidence": "Frozen training key (key_train.tsv) from 16 October 1708 predicts the unseen 10 November 1708 dispatch at 22/28 ordered word-code LCS (z = +9.73) and 44/47 held-out letter positions (93.6%, z = +14.23), p < 0.002 (500 trials; control.py); all 68 word-list entries (231-992) show 0.9960 reverse-alphabetical concordance (z = +11.98, p < 0.002).",
+  "key_evidence": "Frozen training key (key_train.tsv) from 16 October 1708 predicts the unseen 10 November 1708 dispatch at 22/28 ordered word-code LCS (z = +9.73) and 45/48 held-out letter positions (93.8%, z = +13.58), p < 0.002 (500 trials; control.py); all 68 word-list entries (231-992) show 0.9960 reverse-alphabetical concordance (z = +11.98, p < 0.002).",
   "key_file": [
    "key.tsv"
   ],
@@ -246,7 +246,7 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-29",
-    "note": "Andrew Beling, with AI agents: reconstructed the 208-entry reverse-alphabetical key (key.tsv), recovered the unrecorded opening clause of 10 November 1708, and ran blind held-out permutation controls (control.py)"
+    "note": "Andrew Beling, with AI agents: reconstructed the 207-entry reverse-alphabetical key (key.tsv), recovered the unrecorded opening clause of 10 November 1708, and ran blind held-out permutation controls (control.py)"
    }
   ],
   "gaps": [
@@ -269,6 +269,7 @@
   "texts": [
    {
     "doc": "rijssel-1708oct16",
+    "reading_review": {"grade": "A", "by": "PR review of #5174 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Full Dutch sentences; four words with a clerk's slip; a clear draft of the time agrees."},
     "label": "States General Extract Resolution (No. 243), 16 October 1708",
     "transcription": "1708oct16_transcription.txt",
     "decryption": "1708oct16_decryption.txt",
@@ -286,6 +287,7 @@
    },
    {
     "doc": "rijssel-1708nov10",
+    "reading_review": {"grade": "B", "by": "PR review of #5174 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "The sense is clear, but eight words are open, four of them at the binding."},
     "label": "Dutch Field Deputies at Lille (Rijssel, No. 268), 10 November 1708",
     "transcription": "1708nov10_transcription.txt",
     "decryption": "1708nov10_decryption.txt",

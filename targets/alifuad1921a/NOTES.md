@@ -49,6 +49,7 @@ On 28 December 2026, after blind scan collation against yrasool's transcription,
 
 ## Remaining gaps
 
+- 678: no value yet (counts in `checks/keya_counts.json`) - blocker: open-codes
 - Radio reception errors and non-key groups throughout `6915`, `A-2582`, `A-0412`, `A-0411a`, `A-0411b` and the tail of `A-2244` (11%-20% of full groups are garbled in transmission, predominantly one-digit Morse slips) - blocker: needs-physical-access; only one or two noisy Polish radio copies survive in CAW 658/1, and uncorrupted text exists only in offline Turkish editions or archives (Aslan & Toker 2015, TİTE/ATASE, TNA HW 12).
 - Interference outages (`GAP` / `przeszkoda` / `niemożliwy`) and truncated openings/endings across `6915`, `A-2582`, `A-0411a/b`, `A-0412`, `A-2244`, and `A-0325x` - blocker: illegible; never received on the Polish sheets.
 - Unresolved rare groups and singletons (`657`, `673`, `826`, `356`, `569`, `954`, `412`) and the 24-slot fragment `A-0325x` - blocker: too-short; too few independent occurrences across distinct telegrams to assign without overfitting.
@@ -74,14 +75,14 @@ On 28 December 2026, after blind scan collation against yrasool's transcription,
 - `key_A.tsv`: the 52 settled Key A groups with counts, grades, evidence, and mechanically verified examples; `validation.tsv`: every group mapped to its folded Arabic value.
 - `replay.py`: adapter for `docs/_replay.py`; run alone it recounts the readings against `profile.json`.
 - `checks/`: frozen decision table, reserved-sheet LM/replacement results, diagnostic counts, and edition files.
-- `SHA256SUMS`: SHA-256 hashes of the 48 data files (LF endings; `profile.json`, `NOTES.md`, `PRIOR_ART.md`, `replay.py`, `replay.tsv`, `replay.json` excluded).
+- `SHA256SUMS`: SHA-256 hashes of the data files and scripts (LF endings; `profile.json` and `NOTES.md` excluded).
 
 ## Credits
 
 - **Taken from Craig Vander Galien's branch** (`CraigVG/cyphersolver`, branch `alifuad1921a`, CC BY 4.0), unchanged except for the first line of each `transcription/<doc>.txt` (PDF pages) and this NOTES.md: `key_A.tsv`, `replay.py`, `replay.json`, `replay.tsv`, `validation.tsv`, `PRIOR_ART.md`, `profile.json`, `ciphertext/`, `transcription/<doc>.txt`, `decryption/`, `reading/`, `checks/`, and the four `collation_*.tsv` files. Added by yrasool: `transcription/yrasool/` and the edits to NOTES.md (Status, credits, this list, the two doubts above). `SHA256SUMS` regenerated.
 - **Key A table** (`key_A.tsv`): Craig Vander Galien, licensed **CC BY 4.0** (PR #1978, 29 Dec 2026).
 
-- **yrasool** (GitHub `yrasool`, PR #1978, 28 Dec 2026): independent transcription of `6915` (pp. 54, 56, 58) and pp. 18, 20, 22, 61, 63 under **CC BY 4.0**. (Not yet listed in root `contributors.json`; noted for maintainer addition.) The same day yrasool compared a blind fit of Key A, made before our table was posted, with the table (74% to 85% of the compared groups have the same letter on the telegram left out of the fit; shuffled letters average 6-7%), and found `348=ظ` independently. The fit used the same telegrams and a similar method, so it supports the table but is not a test on new text (see `PRIOR_ART.md`). Later that day yrasool also posted a blind transcription of pp. 74, 123 and 124, made without the key table: 292 of its 294 groups are identical to ours, and the other two have one digit left open and fit ours.
+- **yrasool** (GitHub `yrasool`, PR #1978, 28 Dec 2026): independent transcription of `6915` (pp. 54, 56, 58) and pp. 18, 20, 22, 61, 63 under **CC BY 4.0**. The same day yrasool compared a blind fit of Key A, made before our table was posted, with the table (74% to 85% of the compared groups have the same letter on the telegram left out of the fit; shuffled letters average 6-7%), and found `348=ظ` independently. The fit used the same telegrams and a similar method, so it supports the table but is not a test on new text (see `PRIOR_ART.md`). Later that day yrasool also posted a blind transcription of pp. 74, 123 and 124, made without the key table: 292 of its 294 groups are identical to ours, and the other two have one digit left open and fit ours.
 - Craig Vander Galien (`vandergalien`): Key A recovery, independent transcription, blind scan collation, second-reception alignments, questioned-value verification, readings, and translations (AI-assisted).
 - Daniel Bourdeau (`bourdeau`): new cipher, catalogue `6915` (sweep of CAW-WBH I.301.8.658, 8 Dec 2026).
 - Language data: UD Ottoman Turkish BOUN treebank (Özateş et al., CC BY-SA 4.0); OpenITI corpus.

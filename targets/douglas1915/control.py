@@ -15,7 +15,6 @@ def find_repo_root():
     for p in [HERE, *HERE.parents]:
         if (p / "lang" / "lm.py").exists():
             return p
-        return alt
     raise FileNotFoundError("Cannot locate repo lang/lm.py")
 
 

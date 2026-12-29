@@ -149,15 +149,11 @@
    "key confirms",
    "historical consistency"
   ],
-  "provenance": "project",
+  "provenance": "contributed",
   "key_file": "key.tsv",
   "key_evidence": "Every one of the 7 signs is independently attested in the 51-sign colophon of Laurentios's pupil Gregorios Mavrothalassites (Jerusalem, St. Saba cod. 587, 1635; P-K II pp. 602, 750) and Laurentios's own colophon in St. Saba cod. 583 (1638; P-K II pp. 599, 750).",
   "gaps": [
-   {
-    "item": "review by a person",
-    "blocker": "workable",
-    "detail": "Transcribed and blind-checked by two separate AI model sessions from the full-resolution LoC microfilm; not yet checked by a person."
-   }
+   
   ],
   "method": "read after matching with key from external sources",
   "method_basis": "Laurentios of Cyprus's invented-sign alphabet established from sister Jerusalem codices Saba 587 (1635, 51 signs) and Saba 583 (1638) applied unchanged to the 7 signs on Saba 203 frame 0315; confirmed by the clear monogram Λ(αυρέντιος) Κύπρ(ιος) on f. 335r.",
@@ -177,6 +173,7 @@
   "texts": [
    {
     "doc": "saba203",
+    "reading_review": {"grade": "A", "by": "PR review of #5183 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "One word, \"Κύπρεος\", which fits the scribe's name before it."},
     "label": "Colophon end of quire 36, seven invented signs (frame 0315)",
     "transcription": "cipher.txt",
     "decryption": "decrypt.txt",

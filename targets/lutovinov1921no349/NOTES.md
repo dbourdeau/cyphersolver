@@ -35,7 +35,7 @@ Deciphered across three archival pages (PDF pp. 118-120) via independently recov
 
 ## Remaining gaps
 
-- 25 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 118-120 with no parallel NARA M316 or Moscow outgoing copy staged
+- 23 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 118-120 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

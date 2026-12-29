@@ -1,5 +1,7 @@
 # Brigham Young, St George, cipher telegram of 14 December 1871 (`young1871`)
 
+Status: read in part, open avenues (72 of 82 words, 87.8%). The key was known to the project on 21 Dec 2026, and the full reading was posted first by Soorena (issue #4647, 28 Dec 2026).
+
 ## Document and scans
 
 - **Repository & shelfmark:** Church History Library, Salt Lake City, `CR 1234 1` (Brigham Young office files, President's Office Files, Communications, folder *Letters and telegrams, 1871 October–December*), box 73, folder 34.
@@ -14,7 +16,7 @@
 
 The body uses **82 cipher words (341 letters)** plus two enciphered initial blocks (`N. R. G.` → `D. H. W.`, `U. P.` → `B. Y.`, 5 additional letters). The **23 distinct ciphertext letters** are `a, b, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, u, w, x, y, z` (`c, t, v` do not appear). The index of coincidence over the 341 body letters is **0.0636** (close to English ~0.0667; random ≈ 0.0385), consistent with a **monoalphabetic substitution** keeping word division and punctuation.
 
-- **Independent key recovery (no crib required):** Although the catalogue vetting note quoted the opening clause, the key is uniquely determined from the ciphertext alone. Against `lang/lexicons/en.json.gz` (29,657 words), exact word-pattern matching on `qiidoroflkhf` (12 letters) returns only *apprehension* (and long-*s* `apprehenfion`), and `nklxdkumxon` (11 letters) returns only *distributed*. A joint constraint-satisfaction search over four uncorrupted words (`qiidoroflkhf`, `nklxdkumxon`, `mfnodlxqfn`, `eqxodkqwl`) yields **1 unique English bijection** (`apprehension | distributed | understand | materials`), recovering 15 of the 22 mapped letters and covering **300 of 341 body letters (88.0%)**. Under **1,000 shuffled-ciphertext controls** preserving word lengths, **0 / 1,000** admit any solution.
+- **Key found again from the ciphertext alone (not a first break):** Although the catalogue vetting note quoted the opening clause, the key is uniquely determined from the ciphertext alone. Against `lang/lexicons/en.json.gz` (29,657 words), exact word-pattern matching on `qiidoroflkhf` (12 letters) returns only *apprehension* (and long-*s* `apprehenfion`), and `nklxdkumxon` (11 letters) returns only *distributed*. A joint constraint-satisfaction search over four uncorrupted words (`qiidoroflkhf`, `nklxdkumxon`, `mfnodlxqfn`, `eqxodkqwl`) yields **1 unique English bijection** (`apprehension | distributed | understand | materials`), recovering 15 of the 22 mapped letters and covering **300 of 341 body letters (88.0%)**. Under **1,000 shuffled-ciphertext controls** preserving word lengths, **0 / 1,000** admit any solution.
 - The remaining 7 mapped letters (`a=f, b=k, g=w, j=c, p=y, y=g, z=v`) follow immediately from single-word completions of words already mostly decoded (`ha`→*of*, `bkfn`→*kind*, `grh`→*who*, `jheo`→*come*, `xrop`→*they*, `yox`→*get*, `rqzo`→*have*).
 - **Header and signature confirmation:** Applying the recovered key directly to the addressee initials `N. R. G.` produces `D. H. W.` (**Daniel H. Wells**, presiding in Salt Lake City in Young's absence), and the signature `U. P.` produces `B. Y.` (**Brigham Young**).
 - **Partial shift runs in the key:** Three groups of letters share constant Caesar shifts (`CT − PT mod 26`): `+10` (`D→n, E→o, H→r, W→g`), `+18` (`G→y, M→e, N→f, U→m`), and `+19` (`B→u, O→h, P→i, S→l`), alongside `+17` (`K→b, Y→p`) and `+4` (`T→x, V→z`), while `A→q, C→j, F→a, I→k, L→w, R→d` differ. This partial regularity may reflect how the underlying 1871–1872 cipher table (described in the vetting note as having three series of substitutes) was constructed; confirming the exact rule requires the full sibling key table.
@@ -57,9 +59,21 @@ Four additional words carry harmless spelling or word-division slips and are not
 
 ## Remaining gaps
 
-- **Word-level strict hole count:** All 82 body words are understood in full context, with 10 words carrying the single-letter telegraph/encipherment slips tabulated above (leaving strict word-level `read_share = 72 / 82 = 0.878`, below the 0.95 bar for `class: "read"` unless telegraph slips are exempted by maintainers).
-- **15 September 1872 sibling key:** Not inspected online in this session; needed only to confirm the full 26-letter table (including unused `c, t, v` and whether `s` is a telegraph slip or a secondary substitute for `h`).
+- **Ten words with a slip** - blocker: workable; compare the letters again on the sheet. All 82 body words are understood in full context, with 10 words carrying the single-letter telegraph/encipherment slips tabulated above (leaving strict word-level `read_share = 72 / 82 = 0.878`, below the 0.95 bar for `class: "read"` unless telegraph slips are exempted by maintainers).
+- **15 September 1872 sibling key** - blocker: workable; read online on 21 Dec 2026 for the key, its full table is not copied here; needed only to confirm the full 26-letter table (including unused `c, t, v` and whether `s` is a telegraph slip or a secondary substitute for `h`).
 - **Second reader:** As noted in the catalogue, this transcription is a single AI-assisted pass from the scans and awaits independent human/second-reader review (`reading_review` is intentionally omitted in `profile.json`).
+
+## Escalation
+
+- [x] siblings: the telegram of 15 September 1872 has the same key.
+- [x] known-keys: `wells1871` uses another alphabet.
+- [ ] print: *Mormonism and American Politics* (Columbia University Press) is said in issue #4647 to print part of the text; not checked.
+- [ ] retry: the ten words, from the sheet.
+
+## Open avenues
+
+- Copy the full table of the 1872 telegram and test whether *s* is a second sign for *h*.
+- Look up the print named in issue #4647.
 
 ## Historical context
 
@@ -71,4 +85,4 @@ Sources consulted:
 
 ## Disclosure
 
-Prepared by `@KubaFracek` with Gemini (Antigravity) assistance: scan retrieval, visual transcription from zoomed crops, independent zero-crib CSP solver and statistical controls, decoder script, historical context check, and write-up.
+Prepared by `@KubaFracek` with Gemini (Antigravity) assistance: scan retrieval, visual transcription from zoomed crops, independent word-pattern solver and statistical controls, decoder script, historical context check, and write-up.

@@ -139,7 +139,7 @@
   "fraction_read": 0.889,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check and docs/_replay.py: 16 of 18 cipher words exact (88.9%), 2 single-letter telegraph slips (esp[e]rando, con[t]esta), 0 transcription doubts; read under the short-text floor (<= 2 holes in < 40 cipher words).",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 16 of 18 cipher words exact (88.9%), 2 single-letter telegraph slips (esp[e]rando, con[t]esta), 1 transcription doubt (group 28, last letter in a fold); read under the short-text floor (<= 2 holes in < 40 cipher words).",
   "verification": [
    "historical consistency",
    "statistical test"
@@ -211,6 +211,7 @@
   "texts": [
    {
     "doc": "X-1.3.226.1",
+    "reading_review": {"grade": "B", "by": "PR review of #5138 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected Spanish telegram; two slips and one letter in a fold."},
     "label": "Mexico to Luis León de la Barra (Paris), 7 March 1912",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

@@ -135,8 +135,9 @@
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Zero-crib exact-CSP over four uncorrupted words yields a unique 15-letter English bijection covering 88.0% of body letters (0/1,000 shuffled nulls); the remaining 7 letters follow from single-word completions, confirmed by header D. H. W. and signature B. Y.",
+    "method_basis": "Independent re-solution: exact word-pattern search over four words without slips yields a unique 15-letter English bijection covering 88.0% of body letters (0/1,000 shuffled nulls); the remaining 7 letters follow from single-word completions, confirmed by header D. H. W. and signature B. Y.",
     "key_file": "key.tsv",
+  "key_evidence": "The same 22 letters were taken on 21 Dec 2026 from the glossed telegram of 15 September 1872 (research/hunt_2026-12-21/north_america/held.json) and posted in issue #4647.",
     "contribution": ["transcription", "key recovered"],
     "fraction_read_method": "measured",
     "fraction_read_source": "transcription.txt + key.tsv via decode.py (338/341 body letters mapped; 3 unmapped 's' occurrences)",
@@ -179,13 +180,19 @@
       {
         "who": "bourdeau",
         "role": "new cipher",
-        "note": "catalogue #13059",
-        "date": "2026-12-27"
+        "note": "catalogue 13059; key taken on 21 Dec 2026 from the glossed telegram of 15 Sept 1872",
+        "date": "2026-12-21"
+      },
+      {
+        "who": "soorena",
+        "role": "solution",
+        "note": "first complete reading by a contributor, issue #4647",
+        "date": "2026-12-28"
       },
       {
         "who": "kubafracek",
         "role": "solution",
-        "note": "with Gemini (Antigravity); independent scan transcription, zero-crib key recovery, controls, and write-up",
+        "note": "with Gemini (Antigravity); scan transcription, the key found again from the ciphertext alone one day after issue #4647, controls and notes",
         "date": "2026-12-29"
       }
     ],
@@ -197,13 +204,14 @@
       },
       {
         "item": "15 September 1872 sibling key table (unused c, t, v)",
-        "blocker": "needs-physical-access",
-        "detail": "Not in folder 000006848 (Oct-Dec 1871) and not inspected online in this session."
+        "blocker": "workable",
+        "detail": "Read online on 21 Dec 2026 for the key; its full table (c, t, v, and s) is not copied here."
       }
     ],
     "texts": [
       {
         "doc": "young1871-tel",
+        "reading_review": {"grade": "A", "by": "PR review of #5082 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected English from start to end; ten words have one wrong or missing letter and each repair is certain from the sentence."},
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",

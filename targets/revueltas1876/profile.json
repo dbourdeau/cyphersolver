@@ -24,7 +24,7 @@
         ]
       },
       "length": {
-        "tokens": 350,
+        "tokens": 348,
         "distinct": 23,
         "unit": "symbols",
         "measured": true,
@@ -114,7 +114,7 @@
     "key": "recovered",
     "first_break": false,
     "method": "key recovered from ciphertext-only",
-    "method_basis": "All 350 signs across 4 cipher passages decode to fluent Spanish (63/65 words exact/polyphonic, 1 slip, 1 dittography); 5,000-trial permutation control yields Z = +16.67 (0/5000).",
+    "method_basis": "All 348 signs across 4 cipher passages decode to fluent Spanish (62/65 words exact/polyphonic, 2 slips, 1 dittography); 5,000-trial permutation control yields Z = +16.67 (0/5000).",
     "key_file": "key.tsv",
     "contribution": [
       "transcription",
@@ -170,7 +170,7 @@
       "verdict": "pass",
       "notes": "5,000 random permutations of the 21 letter values in key.tsv on 295 mapped letter tokens (es.json.gz): Z = +8.19, 0/5000."
     },
-    "key_evidence": "Letter substitution with w word dividers decodes all 350 signs to coherent military Spanish reporting Cortina's 4-month siege of Matamoros and purchase of American cannons.",
+    "key_evidence": "Letter substitution with w word dividers decodes all 348 signs to coherent military Spanish reporting Cortina's 4-month siege of Matamoros and purchase of American cannons.",
     "provenance": "contributed",
     "texts": [
       {

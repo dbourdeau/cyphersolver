@@ -17,6 +17,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 
 
 def find_repo_root():
+    for p in [HERE, *HERE.parents]:
         if (p / "lang" / "lm.py").exists():
             return p
     raise RuntimeError("Could not locate repo root containing lang/lm.py")

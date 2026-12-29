@@ -66,7 +66,7 @@
     "source": "Academy of Athens Digital Library open PDF (digitallibrary.academyofathens.gr/archive/item/180532), rendered locally for study",
     "corrections": 24,
     "image_quality": "good",
-    "notes": "Key: key_s9.tsv (Shift 9, indicator '2r : a' on p. 1). Audited sign-by-sign across all 8 cipher page faces against zoomed crops; 204 of 228 cipher words decode verbatim, 24 holes (1 off-table g4, 23 verbatim writer slips)."
+    "notes": "Key: key_s9.tsv (Shift 9, indicator '2r : a' on p. 1). Audited sign-by-sign across all 8 cipher page faces against zoomed crops; 207 of 228 cipher words decode verbatim, 21 holes (1 off-table g4, 20 verbatim writer slips)."
    }
   },
   {
@@ -226,9 +226,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9107,
+  "fraction_read": 0.9158,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict verbatim key output (i/j folded), every mended word counted as a hole: 180517 205/222 (key_s16.tsv), 180532 204/228 (key_s9.tsv), 180548 93/99 (key_s16.tsv), 180569 28/33 (key_s19.tsv); combined 530/582 cipher words (3367 tokens).",
+  "fraction_read_source": "Strict verbatim key output (i/j folded), every mended word counted as a hole: 180517 205/222 (key_s16.tsv), 180532 207/228 (key_s9.tsv), 180548 93/99 (key_s16.tsv), 180569 28/33 (key_s19.tsv); combined 533/582 cipher words (3367 tokens).",
   "fraction_read_unit": "words",
   "key_evidence": "Same 24-symbol French key phrase LEXICOGRAPHIE STRATEGIQUE verified independently across three cyclic shifts (16, 9, 19) on four letters, with Shift 9 explicitly announced by the manuscript indicator '2r : a' below Grozca on 180532 p. 1.",
   "verification": ["key confirms", "historical consistency", "matched control", "statistical test"],
@@ -268,6 +268,7 @@
   "texts": [
    {
     "doc": "180517",
+    "reading_review": {"grade": "A", "by": "PR review of #4967 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected French report; slips only spoil single letters."},
     "label": "Letter No. 1 (Grocka, 9/21 April 1876; key_s16.tsv, Shift 16)",
     "transcription": "transcription_180517.txt",
     "decryption": "decryption_180517.txt",
@@ -282,6 +283,7 @@
    },
    {
     "doc": "180532",
+    "reading_review": {"grade": "A", "by": "PR review of #4967 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected French throughout; 90.8% of the cipher words are exact."},
     "label": "Letter No. 2 (Grocka, 16/28 April 1876; key_s9.tsv, Shift 9, indicator 2r : a)",
     "transcription": "transcription_180532.txt",
     "decryption": "decryption_180532.txt",
@@ -290,12 +292,13 @@
     "state": "read in part",
     "language": "French",
     "cipher_words": 228,
-    "holes": 24,
-    "read_share": 0.8947,
+    "holes": 21,
+    "read_share": 0.9079,
     "summary": "Garašanin warns Athens against premature action, recalls the 1866-69 Candia precedent, reports Serbian artillery/loan readiness (4-6 weeks), promises funding for border uprisings, and warns of possible Austrian occupation authorized at Berlin."
    },
    {
     "doc": "180548",
+    "reading_review": {"grade": "A", "by": "PR review of #4967 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected French; 6 slips in 99 words."},
     "label": "Letter No. 3 (Grocka, 24 April / 9 May 1876; key_s16.tsv, Shift 16)",
     "transcription": "transcription_180548.txt",
     "decryption": "decryption_180548.txt",
@@ -310,6 +313,7 @@
    },
    {
     "doc": "180569",
+    "reading_review": {"grade": "B", "by": "PR review of #4967 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Short and coherent; 5 of 33 words are corrected."},
     "label": "Letter No. 4 (Grocka, 6/18 May 1876; key_s19.tsv, Shift 19)",
     "transcription": "transcription_180569.txt",
     "decryption": "decryption_180569.txt",
@@ -323,6 +327,6 @@
     "summary": "Garašanin ('Gabriel') reports forwarding letters to the colonel and Nasco (in Pesth), nearing completion of Serbian military preparations and provisioning, and the weight of the Berlin Conference."
    }
   ],
-  "notes": "Unified folder for all four letters in the LEXICOGRAPHIE STRATEGIQUE key phrase across three cyclic shifts (key_s16.tsv, key_s9.tsv, key_s19.tsv). Strict verbatim read share is 530/582 (91.1%), with all 52 mended slips, off-table symbols, and ink blot counted as holes."
+  "notes": "Unified folder for all four letters in the LEXICOGRAPHIE STRATEGIQUE key phrase across three cyclic shifts (key_s16.tsv, key_s9.tsv, key_s19.tsv). Strict verbatim read share is 533/582 (91.6%), with all 49 mended slips, off-table symbols, and ink blot counted as holes."
  }
 }

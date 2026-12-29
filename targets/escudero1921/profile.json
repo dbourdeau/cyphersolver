@@ -66,8 +66,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "unpublished",
+   "where": "both alphabets of M. Escudero and their mixed use on four other letters: research/hunt_2026-12-23/mexico5 (felicista_keys.py, held.json)",
+   "found": "before attempt",
    "used": false
   },
   "inputs": [
@@ -128,14 +129,13 @@
  "outcome": {
   "class": "read in part",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
-  "first_break": true,
-  "method_basis": "Zero-crib exhaustive search over all 270 composite (direction, letter_shift, numeric_A) pairs (derive_key.py) uniquely recovers Escudero's interleaved reversed-letter and A=14 numbered alphabets on bare letter DCXXI.3.247.2 (Catalogue Lead #12918).",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "The key was already in the repository (see prior work); the solver is an independent check. Zero-crib exhaustive search over all 270 composite (direction, letter_shift, numeric_A) pairs (derive_key.py) uniquely recovers Escudero's interleaved reversed-letter and A=14 numbered alphabets on bare letter DCXXI.3.247.2 (Catalogue Lead #12918).",
   "key_file": "key.tsv",
   "key_evidence": "Zero-crib derive_key.py uniquely recovers (rev, 0, A=14) by +2.3642 over runner-up; 5,000-permutation control reaches z = 6.96 (0/5,000 exceed); corroborated independently by targets/escudero1923 reversed-letter alphabet.",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "fraction_read": 0.818,
   "fraction_read_method": "measured",
@@ -160,6 +160,12 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "Both alphabets and their mixed use, research/hunt_2026-12-23/mexico5."
+   },
+   {
     "who": "dudout",
     "role": "pointer",
     "date": "2026-12-27",
@@ -182,6 +188,7 @@
   "texts": [
    {
     "doc": "DCXXI.3.247.2",
+    "reading_review": {"grade": "B", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Fits the clear text well; 3 letters wrong in 11 words."},
     "label": "M. Escudero to P. H. Suárez (Félix Díaz), 13 October 1921",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

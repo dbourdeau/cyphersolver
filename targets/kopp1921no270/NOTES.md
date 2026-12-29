@@ -36,7 +36,7 @@ Relayed by Viktor Kopp (Radiogram Nr 270; internal Nr 192 signed by Soviet techn
 
 ## Remaining gaps
 
-- 24 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 17-19 with no parallel NARA M316 or Moscow outgoing copy staged
+- 20 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 17-19 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

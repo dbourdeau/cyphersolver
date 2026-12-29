@@ -235,14 +235,13 @@
  "outcome": {
   "class": "read in part",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
+  "method": "read with known key",
   "first_break": false,
-  "method_basis": "Zero-crib tens clustering and 3x9 coordinate-grid hill climbing (derive_key.py) recover all 78 two-digit codes identically; digraph signs $ (rr) and £ (ch) are established by four and one contextual occurrences respectively. Period slips/glosses exist on the scans and were not used by the solver.",
+  "method_basis": "The key was already in the repository (see prior work); the solver is an independent check. Zero-crib tens clustering and 3x9 coordinate-grid hill climbing (derive_key.py) recover all 78 two-digit codes identically; digraph signs $ (rr) and £ (ch) are established by four and one contextual occurrences respectively. Period slips/glosses exist on the scans and were not used by the solver.",
   "key_file": "key.tsv",
   "key_evidence": "Zero-crib derive_key.py recovers 78/78 numeric codes (+3.0461 margin); 5,000-permutation control z = 15.06; docs/_validate.py passes (z = 11.8 vs random keys, z = 13.9 vs shuffled refits); plaintexts agree with period glosses and targets/carlos1924.",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "fraction_read": 0.936,
   "fraction_read_method": "measured",
@@ -314,6 +313,7 @@
   "texts": [
    {
     "doc": "DCXXI.4.382.1",
+    "reading_review": {"grade": "B", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Names and phrases that fit the clear sentences; 4 slips."},
     "label": "Charles to Félix Díaz, 27 February 1922 (pp. 2–3)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -331,6 +331,7 @@
    },
    {
     "doc": "DCXXI.4.402.2",
+    "reading_review": {"grade": "A", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Every word fits its sentence."},
     "label": "CH. (Charles) to Félix Díaz, 10 March 1922",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -348,6 +349,7 @@
    },
    {
     "doc": "DCXXI.5.528.2",
+    "reading_review": {"grade": "A", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Every word fits, and the pencil notes agree."},
     "label": "'£.-' ('Ch.-', Charles) to Félix Díaz, 3 July 1922 (pp. 1–2)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -365,6 +367,7 @@
    },
    {
     "doc": "DCXXI.6.539.1",
+    "reading_review": {"grade": "A", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Names and address agree with letter 5.528.2."},
     "label": "'£.-' ('Ch.-', Charles) to Guillermo Rosas Jr., 16 July 1922",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

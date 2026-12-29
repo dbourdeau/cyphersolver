@@ -13,7 +13,7 @@ Status: **read in part, open avenues** (48 of 56 cipher words = 85.7% exact; in 
 - **Historical context:** Written from Mexico City in August–September 1871 during the fierce struggle over Benito Juárez's re-election and congressional credentials (Juaristas vs. Lerdistas and Porfiristas). Pascual M. Hernández warns Escobedo that Minister of War Ignacio **Mejía** is poisoning General Sóstenes **Rocha** against Escobedo by claiming Escobedo opposed Rocha's promotion to General of **Division** (since the Battle of **Loera**, 1870), while Sebastián **Lerdo** de Tejada condemns Mejía's intrigue.
 
 ## Statistical Control (`control.py`)
-- 5,000 random permutations of the 21 plaintext values in `key.tsv` evaluated on all 353 tokens under Spanish character-trigram log-likelihood (`es.json.gz`): real = `-8.2582`, null = `-11.9897 ± 0.4671` (max `-9.9797`), **`Z = +7.99`**, **`0/5000`** hits (`p < 0.00020`).
+- 5,000 random permutations of the 21 plaintext values in `key.tsv` evaluated on all 355 tokens under Spanish character-trigram log-likelihood (`es.json.gz`): real = `-8.2582`, null = `-11.9897 ± 0.4671` (max `-9.9797`), **`Z = +7.99`**, **`0/5000`** hits (`p < 0.00020`).
 
 ## Transcription doubts
 - **Vol. 10 p. 65, first four cipher lines** - read: `dgfq1`, `thzbyg`, `hqgqlfq6qylfkg`, `6y7qz`, `zjhkq[r]y2z1k`; checked: image, decode; the sheet has `q` or `y` where the key has `r` = *e* (*usted, graves, resentimientos, Mejía*) and `q` for `b` = *v* (*aprovechado*). From the next line on the writer makes the sign for *e* large and overwrites one. `transcription.txt` gives the expected signs. Noted in the review of PR #4707.
@@ -21,6 +21,7 @@ Status: **read in part, open avenues** (48 of 56 cipher words = 85.7% exact; in 
 
 ## Remaining gaps
 - 5 words on vol. 10 p. 65 - blocker: workable; the sign on the sheet is not the one the key needs
+- 3 words on vol. 11 p. 23 (car[r]act[e]r, impr[e]s[i]onable, [hal]agado) - blocker: workable; the signs as copied need a repair; compare again with a larger scan
 
 ## Escalation
 - [x] siblings: no other text in this key was found among the project's Mexican folders (review, 28 December 2026).
@@ -29,7 +30,7 @@ Status: **read in part, open avenues** (48 of 56 cipher words = 85.7% exact; in 
 - [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
 - [ ] retry: the bracketed words, from the scan.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json` (`#13037` open; hunt draft noted in `PRIOR_ART.md`).
-- [x] Transcribed 43 cipher runs (297 tokens) across all 7 catalogue pages in vols. 10 and 11.
+- [x] Transcribed 51 cipher runs (355 tokens) across all 7 catalogue pages in vols. 10 and 11.
 - [x] Verified mechanical replay (`0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +7.99`, `0/5000`).
 
 ## Open avenues

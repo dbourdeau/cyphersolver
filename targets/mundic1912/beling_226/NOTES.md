@@ -1,6 +1,6 @@
 # mundic1912/beling_226: Mexico to Luis León de la Barra (Paris), 7 March 1912 (CEHM-Carso X-1.3.226.1)
 
-Status: **read** (16 of 18 cipher words exact literal = **88.9%**, 2 single-letter telegraph slips, passes the short-text floor of `<= 2` holes in `< 40` cipher words; 0 transcription doubts).
+Status: **read** (16 of 18 cipher words exact literal = **88.9%**, 2 single-letter telegraph slips, passes the short-text floor of `<= 2` holes in `< 40` cipher words; 1 transcription doubt).
 
 - **Document:** CEHM-Carso, Fondo X-1 (*Manuscritos de Francisco León de la Barra*), `X-1.3.226.1` (Archivo No. 58,654), Paris Bourse stamp `7 MARS 12`, printed French telegraph tape `PARIS DE MEXICO 221 32 = VIAANGLO =` carrying **30 five-letter groups (149 cipher letters)** addressed to `Luis de la Barra / BARRADELA PARIS / 9 Alfred de Vigny` (reverse `.0002`). Although the CEHM catalogue card states *"En clave y descifrado. Todo está dispuesto para volver a México"*, both scans (`.0001` and `.0002`) are completely bare — the card summary evidently came from a different leaf.
 - **Key & new attestations:** Decoded mechanically using the existing validated key of `targets/mundic1912` as confirmed by period key sheet `CEHM X-1.24.2918.1` sheet 3 (`targets/mundic1912/dudout/key_sheet3.tsv`, headed for Ing. Ignacio L. de la Barra). This telegram directly attests **three sheet-3 cipher letters that never appeared in `X-1.3.207.1` or `X-1.3.239.1`**: **`g = q`** (`ataques`), **`i = x`** (`exponiéndote`), and **`j = f`** (`enfrentarte`).
@@ -32,7 +32,7 @@ Sent from Mexico City on 7 March 1912 — between `X-1.3.207.1` (13 February 191
 
 ## Transcription doubts
 
-- Group 28 (`HNXHX` -> `acertarás`): a vertical paper fold crease crosses the left edge of the fifth letter `X`, which explains why an earlier note read `HNXHK` (`acertar gs`), whereas full-resolution inspection shows both crossing diagonals of `X`.
+- Group 28 (`HNXHX` -> `acertarás`): a vertical paper fold crease crosses the left edge of the fifth letter `X`, which explains why an earlier note read `HNXHK` (`acertar gs`), while the crossing point of the arms fits `X` better than `K`, and the sense agrees; not certain.
 
 None. All 30 five-letter groups (149 letters) are mechanically printed on the French telegraph tape and verified at full resolution (`1956x1430` px). Two single-letter telegraph transmission errors are unambiguously printed on the tape:
 - Group 23 `CEHXW` (`p d r a n` -> `esp[e]rando`): `E` (`d`) is plainly printed in place of `F` (`e`).

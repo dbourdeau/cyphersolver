@@ -1,4 +1,4 @@
-# kopp1921no176: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 176 (Moscow Nr 2098/s) from Mikhail Kobetsky to Comrade Thomas conveying the Comintern Small Bureau's decision to convene the Communist Youth International Congress alongside the Third Comintern Congress (CAW-WBH I.301.8.660/4 pp. 71-72, catalogue 9089)
+# kopp1921no176: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 5 May 1921: SWET Radiogram Nr 176 (Moscow Nr 2098/4) from Mikhail Kobetsky to Comrade Thomas conveying the Comintern Small Bureau's decision to convene the Communist Youth International Congress alongside the Third Comintern Congress (CAW-WBH I.301.8.660/4 pp. 71-72, catalogue 9089)
 
 Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 25 Dec 2026: read in part (220 DPI scan check completed 25 Dec 2026; strict cipher-word share `40 / 52 = 76.92%` on `docs/_replay.py --check` with `0.0%` unmarked differences; `220 / 238 = 92.4%` exact scored digit pairs).
 
@@ -7,9 +7,9 @@ Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 2
 Recorded in `Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 4, PDF pp. 71-72` (`I_301_8_660_4.pdf`, PDF pp. `71-72`):
 
 - **Clear heading:** `de moscou nr 54 w 118 - berlin massenstrasse 9 - kopp nr 176 swet`
-- **Clear closing:** `5 maj 1921 nr 2098/s tschitscherin ar -`
+- **Clear closing:** `5 maj 1921 nr 2098/4 tschitscherin ar -`
 
-Relayed via Georgy Chicherin and Viktor Kopp (Nr 176 / 2098-s), Mikhail Kobetsky instructs Comrade Thomas (Jacob Reich) in Berlin to inform the Berlin-based Executive Committee of the Communist Youth International (KIM, led by Willi Münzenberg) that the Comintern Small Bureau regrets their dispute over moving the Youth Congress from Germany to Moscow and advises convening the Second KIM Congress in Moscow concurrently with the Third Comintern Congress.
+Relayed via Georgy Chicherin and Viktor Kopp (Nr 176 / 2098/4), Mikhail Kobetsky instructs Comrade Thomas (Jacob Reich) in Berlin to inform the Berlin-based Executive Committee of the Communist Youth International (KIM, led by Willi Münzenberg) that the Comintern Small Bureau regrets their dispute over moving the Youth Congress from Germany to Moscow and advises convening the Second KIM Congress in Moscow concurrently with the Third Comintern Congress.
 
 ### Deciphered Russian Text (`reading.md`)
 
@@ -35,7 +35,7 @@ Relayed via Georgy Chicherin and Viktor Kopp (Nr 176 / 2098-s), Mikhail Kobetsky
 
 ## Remaining gaps
 
-- 14 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 71-72 with no parallel NARA M316 or Moscow outgoing copy staged
+- 12 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 71-72 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 

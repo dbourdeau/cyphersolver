@@ -45,7 +45,7 @@ Vincent Johansson (OrjanLax345), issue #3463, 23 December 2026: transcription, k
 
 ## Independent verification (29 December 2026)
 
-Independent blind inspection by `kubafracek` (with Google Gemini in Antigravity) from the unresized HCPortal master JPEGs (3469 × 2298 RGB, media 3252 and 3253), using rotated crops and green-channel separation over the clover wreath, before reading any repository files in `targets/weiden1918/`.
+Independent inspection (blind for C1-C7; C8 and C9 corrected after comparison) by `kubafracek` (with Google Gemini in Antigravity) from the unresized HCPortal master JPEGs (3469 × 2298 RGB, media 3252 and 3253), using rotated crops and green-channel separation over the clover wreath, before reading any repository files in `targets/weiden1918/`.
 
 - **Blind pass coverage:** captured `C1`–`C8` on the picture side (`C9` on the address side was missed on the first pass because the initial crop was rotated upside down, and verified directly after rotating the panel upright).
 - **Group-by-group comparison with `transcription.txt`:**

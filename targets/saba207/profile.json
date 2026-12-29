@@ -152,7 +152,7 @@
    "key confirms",
    "statistical test"
   ],
-  "provenance": "project",
+  "provenance": "contributed",
   "key_file": "key.tsv",
   "key_evidence": "All 24 Greek letter glosses stand directly above the signs on the same margin (f. 142r); the unprinted cipher word Δέσποτα independently confirms four of the twelve corrected values (σ, π, ο, τ) against P-K's inverted 1894 print.",
   "gaps": [
@@ -160,11 +160,6 @@
     "item": "signs 6-7 (τ, α) of Δέσποτα",
     "blocker": "illegible",
     "detail": "Cramped right foot on ⊥ (τ) and dark ink on pointed A (α) on the 1950 black-and-white microfilm; a colour photograph from the Jerusalem Patriarchate would sharpen both signs."
-   },
-   {
-    "item": "review by a person",
-    "blocker": "workable",
-    "detail": "Transcribed and blind-checked by two separate AI model sessions from the full-resolution LoC microfilm; not yet checked by a person."
    }
   ],
   "method": "read with known key",
@@ -185,6 +180,7 @@
   "texts": [
    {
     "doc": "saba207",
+    "reading_review": {"grade": "A", "by": "PR review of #5183 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "One common Greek word, \"Δέσποτα\"; five of seven signs clear on the scan, the other two fit."},
     "label": "f. 142r top margin, unprinted seven-sign cipher word beside the 13th-c. alphabet",
     "transcription": "cipher.txt",
     "decryption": "decrypt.txt",
