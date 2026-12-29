@@ -1,0 +1,251 @@
+{
+ "schema_version": 1,
+ "target": "cgm399",
+ "title": "Ashkenazi Hebrew-script secret writing across eight folios of Hans Sänftl's Munich recipe miscellany (Munich, BSB, Cgm 399)",
+ "documents": [
+  {
+   "id": "cgm399",
+   "read": "read in part",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Cgm 399, ff. 13r, 13v, 125r, 128r, 129v, 132r, 133r, and inserted slip after f. 134",
+   "year": 1495,
+   "date": "late 15th century to early 16th century",
+   "country": "Germany",
+   "route": "none (recipe miscellany)",
+   "language": "German",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment found; clear 'Her Michel von Sant Petersperg' on f. 52v confirms f. 133r L5, and clear 'marcury', 'pley', and 'daz 7 ist salarmoniack' on f. 128r corroborate the alchemical and invisible-ink recipes."
+   },
+   "length": {
+    "tokens": 502,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB MDZ open IIIF scans bsb00122140_00027, _00028, _00433, _00448, _00451, _00462, _00464, and _00470 (native full resolution 1813-2200 px wide).",
+    "image_quality": "good",
+    "notes": "Two blind AI-agent readings reconciled on enlarged full-resolution crops; all 502 glyphs in 92 cipher words read cleanly from ink (1 scribe-cancelled mem on f. 133r L2 omitted)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Twenty-one late-medieval Ashkenazi semi-cursive Hebrew signs with their standard Western Yiddish phonetic values (including dotted vav for o and barred pe for f), written left-to-right on seven folios and right-to-left on f. 13r top-left. The library catalogue calls it secret writing in Hebrew and Greek letters.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found. Schneider (1973, pp. 157-160) notes that the second hand uses secret writing with Hebrew and Greek letters without naming the folios or publishing any transcription or reading.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling (ajbeling) directed the research with AI agents. No person has compared the signs with the images.",
+  "tools": [
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "replay.py (this folder)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two blind AI-agent readings of full-resolution BSB IIIF scans across all eight folios transcribed all 502 Ashkenazi Hebrew-script glyphs in 92 cipher words with zero unreadable signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "what": "Identified all 21 signs across all eight folios as a single Ashkenazi semi-cursive Hebrew alphabet with standard Western Yiddish phonetic values (written LTR on seven folios and RTL on f. 13r top-left), reading 80 of 92 cipher words exact with zero slips (89/92 transparent in context).",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 502 tokens, 21 types, de-1500s order 4: reading -3.013 per letter; random keys -6.216 (sd 0.511, z 6.3, p 0.005); key annealed onto shuffled ciphertext best -4.103 (mean -4.152, sd 0.043, z 26.3); annealer on the real text -3.012. Verdict: pass. Permutation control (control.py, n = 2000): real=0.7901, null_mean=0.3882, null_sd=0.0771, z=5.21, 0/2000 exceedances.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "All 21 signs across all eight folios belong to the late-medieval Ashkenazi semi-cursive Hebrew alphabet with its standard Western Yiddish phonetic values, written left-to-right on seven folios and right-to-left on f. 13r top-left; no separate Greek alphabet is used.",
+  "key_evidence": "All 21 signs repeat 4 to 63 times across 92 Bavarian German and Latin recipe terms, attested Munich personal names (Hans Hartlieb, Hanns Preu Kamerschreiber, Maister Hanns Kindler, Her Michel [von Sant Petersperg] matching clear f. 52v), a seven-item invisible-ink list ending in clear salarmoniack, and the Good Friday ring charm on John 19:36 with Ananizapta.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.87,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 80 of 92 cipher words exact (87.0%; 502 of 502 glyphs read from ink; 12 strict holes across the unique witness, 9 of which are minor scribal or diacritic slips transparent in context)",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling (ajbeling), with AI agents: complete 8-folio transcription, paleographic identification, reading, and translation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "W06 [albeprost?] (f. 13r top L2)",
+    "blocker": "too-short",
+    "detail": "Nine crisp RTL glyphs decode albeprost (possibly Alberpross = poplar buds, or an unattested pyrotechnic term); unique witness."
+   },
+   {
+    "item": "W10 [spisglas] (f. 13r top L4)",
+    "blocker": "too-short",
+    "detail": "Superfluous horizontal rafe bar above pe yields sfisglas for spisglas (cf. unbarred spisglas on f. 13r mid-right); unique witness."
+   },
+   {
+    "item": "W14 [feiler?] (f. 13r mid-left L1)",
+    "blocker": "too-short",
+    "detail": "Six crisp glyphs after holz decode peiler (unbarred pe; possibly Holzfeiler = wood-filings/sawdust); unique witness."
+   },
+   {
+    "item": "W41 [me?] (f. 128r para 6)",
+    "blocker": "illegible",
+    "detail": "First glyph mem is overwritten and crossed by a descender from the line above before geslzenne (possibly MHG me = more or false start for mer = sea); unique witness."
+   },
+   {
+    "item": "W42 [gesalzenne] (f. 128r para 6)",
+    "blocker": "too-short",
+    "detail": "Omitted alef (=a) across line break yields geslzenne for gesalzene; unique witness."
+   },
+   {
+    "item": "W52 [apodeger] (f. 129v mid)",
+    "blocker": "too-short",
+    "detail": "Plain vav without holam dot yields apudeger (omitted dot or Bavarian u for o in Apotheker); unique witness."
+   },
+   {
+    "item": "W74 [und] (f. 133r L3)",
+    "blocker": "too-short",
+    "detail": "Clear floating holam dot above vav yields ond (scribal dot or Upper German dialectal ond for und); unique witness."
+   },
+   {
+    "item": "W76 [in den] (f. 133r L4)",
+    "blocker": "too-short",
+    "detail": "Scribe wrote mem (=m) before den (reads mden), likely minim confusion of cursive in as m; unique witness."
+   },
+   {
+    "item": "W79 [finger] (f. 133r L4)",
+    "blocker": "too-short",
+    "detail": "Unbarred pe (=p) missing rafe bar yields pinger; unique witness."
+   },
+   {
+    "item": "W86 [painschrot] (f. 133r L5)",
+    "blocker": "too-short",
+    "detail": "Barred pe (=f) yields fainschrot for Bavarian painschrot/bainschrot (bone-breaking wound); unique witness."
+   },
+   {
+    "item": "W89 [ananizapta] (f. 133r bot L1)",
+    "blocker": "too-short",
+    "detail": "Conflated tsadi + zayin yields ananizsapta for Ananizapta/Ananisapta; unique witness."
+   },
+   {
+    "item": "W92 [etenhofer] (slip after f. 134)",
+    "blocker": "too-short",
+    "detail": "G1 is cursive ayin (=e) and G7 omits rafe bar on pe, yielding etenhoper for the attested Munich surname Ettenhofer; unique witness."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "cgm399",
+    "label": "Munich, BSB, Cgm 399, ff. 13r, 13v, 125r, 128r, 129v, 132r, 133r, and inserted slip after f. 134",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "cipher_markup": "CAPS",
+    "state": "read in part",
+    "read_share": 0.87,
+    "cipher_words": 92,
+    "holes": 12,
+    "floor_used": false,
+    "summary": "Ninety-two Bavarian German and Latin words across eight folios of Hans Sänftl's Munich handbook — pyrotechnic mixtures, mosaic gold, bismuth solder casting, gilding, steel etching, seven heat-developed invisible inks, six named recipe attributions, and a Good Friday silver-ring wound-charm with Ananizapta — written in 21-sign Ashkenazi semi-cursive Hebrew (LTR on seven folios, RTL on f. 13r top-left).",
+    "note": "Strict mechanical count: 80 of 92 cipher words exact (87.0%; 12 strict holes in the unique witness, 9 of which are minor scribal/diacritic slips transparent in context); 502 of 502 glyphs read cleanly from ink."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "de-1500s",
+   "file": "validation.tsv",
+   "tokens": 502,
+   "types": 21,
+   "tokens_per_type": 23.9,
+   "score": -3.013,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.216,
+     "sd": 0.511,
+     "max": -5.006,
+     "z": 6.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.152,
+     "sd": 0.043,
+     "max": -4.103,
+     "z": 26.3,
+     "p": 0.1429
+    }
+   },
+   "power": -3.012,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.013; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.012"
+  }
+ }
+}
