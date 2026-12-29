@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "montenegro1828",
+ "title": "Feliciano Montenegro, New Orleans, to War and Navy Minister Manuel Gómez Pedraza, Reservado No. 29, 15 August 1828 (CEHM-Carso CCXVIII.3.208)",
+ "documents": [
+  {
+   "id": "CCXVIII.3.208",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo CCXVIII (Precursores de la Independencia de Cuba), CCXVIII.3.208",
+   "date": "15 August 1828",
+   "year": 1828,
+   "country": "Mexico",
+   "route": "Feliciano Montenegro, New Orleans -> Manuel Gómez Pedraza, Minister of War and Navy, Mexico City",
+   "places": {
+    "from": "New Orleans",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on either leaf of CCXVIII.3.208. All 26 distinct number tokens used in CCXVIII.3.208 (21 letters and 5 nulls) are attested by contemporary interlinear decipherments in the glossed sibling file CCXVIII.3.198 (13 August 1828, pp. 1-2, 6-7, 10-12)."
+   },
+   "length": {
+    "tokens": 144,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CCXVIII/3/208/CCXVIII.3.208.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from the public high-resolution CEHM-Carso scans (pp. 1-2) and checked digit by digit on zoomed crops; zero doubtful digits."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Monoalphabetic numeric letter substitution (comma-separated 1- and 2-digit numbers for letters, including ll=4, ñ=48, y=00) with 2- and 3-digit nulls (36, 61, 94, 141, 180, 193) placed at the start or end of ciphered words, terminated by dashes.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 22 December 2026 (research/hunt_2026-12-22/cehm/held.json): recovered the letter-and-null table from glossed sibling correspondence (including CCXVIII.3.198) and read the ciphered passage of CCXVIII.3.208. No printed decipherment is known.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and rules; AI agents downloaded the public CEHM-Carso scans of CCXVIII.3.208 and CCXVIII.3.198, transcribed both directly from the images, derived key.tsv programmatically from CCXVIII.3.198 alone (derive_key.py), applied it unchanged to CCXVIII.3.208, ran controls and replay, and assembled the folder. No person has checked the scans or the reading.",
+  "tools": [
+   "targets/montenegro1828/derive_key.py",
+   "targets/montenegro1828/decode.py",
+   "targets/montenegro1828/replay.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Downloaded the public CEHM-Carso scans of CCXVIII.3.208 (pp. 1-2) and glossed sibling CCXVIII.3.198 (pp. 1-12) at single-threaded archival pace; recorded URLs and SHA-256 hashes in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Transcribed 51 glossed cipher-plaintext word pairs (297 token occurrences, 31 distinct symbols) from CCXVIII.3.198 (pp. 1, 2, 6, 7, 10, 11, 12) into key_source_3198.tsv and derived key.tsv by script (derive_key.py, 0 conflicts). Every single one of the 26 distinct tokens in CCXVIII.3.208 — including 60=q (pequeñas, que) and null 36 (Pedro, Art. 14) — is attested in CCXVIII.3.198.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 144 number tokens (26 dashed groups) and clear Spanish of CCXVIII.3.208 (pp. 1-2) directly from the scans and verified tight spots on zoomed crops; zero doubtful digits. Caught one scribal omission on G06 (80,14,60,14,73 = buqus for buqu[e]s, missing 93=e).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Applied key.tsv unchanged to CCXVIII.3.208 (decode.py --check: 29/30 cipher words exact = 96.7%, 1 hole buqu[e]s; 5,000-trial letter-permutation null z = +14.31, 0/5000) and verified mechanical replay (docs/_replay.py --check: 29/30 words exact, 1 marked, 0 unmarked).",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 144 tokens, 26 types, es-modern order 4: reading -2.226 per letter; random keys -7.516 (z 6.3); key annealed onto shuffled ciphertext best -3.484 (mean -3.721, z 11.3); annealer on the real text -2.825. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 144, "types": 26, "tokens_per_type": 5.54, "score": -2.226, "nulls": {"random keys": {"n": 200, "mean": -7.516, "sd": 0.835, "max": -5.333, "z": 6.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.721, "sd": 0.132, "max": -3.484, "z": 11.3, "p": 0.1429}}, "power": -2.825, "verdict": "pass", "notes": "claimed per-occurrence score -2.226; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.825"}, 
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "All 26 distinct number tokens in bare CCXVIII.3.208 (21 letters and 5 nulls) are derived programmatically from the contemporary interlinear decipherments of the glossed sibling file CCXVIII.3.198 (13 August 1828) via derive_key.py without consulting CCXVIII.3.208. First recovered and read by Daniel Bourdeau on 22 December 2026 (research/hunt_2026-12-22/cehm/held.json).",
+  "key_file": "key.tsv",
+  "key_evidence": "key.tsv is derived with zero conflicts from 297 glossed token occurrences across 51 words in CCXVIII.3.198 (pp. 1, 2, 6, 7, 10, 11, 12), including 60=q (pequeñas, que) and null 36 (Pedro, Art. 14). Applied unchanged to bare CCXVIII.3.208 (144 tokens, 30 cipher words), it yields 29 of 30 cipher words verbatim (96.7%, 1 scribal omission buqu[e]s) and scores z = +14.31 (0/5000) against random letter permutations.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 29 of 30 cipher words (96.7%) follow verbatim from key.tsv (derived from CCXVIII.3.198) and transcription.txt; the single hole is buqu[e]s (G06: 80,14,60,14,73 -> buqus, where Montenegro omitted 93=e). Zero doubtful digits on the scan, so the image-only count is also 29 of 30 (96.7%). Above the 95% read bar without using the short-text floor.",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1828",
+    "note": "Contemporary Mexican Ministry of War and Navy interlinear decipherments on CCXVIII.3.198 (13 August 1828, pp. 1-2, 6-7, 10-12), from which derive_key.py rebuilds key.tsv.",
+    "published": false
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-22",
+    "source": "research/hunt_2026-12-22/cehm/held.json",
+    "note": "First break: recovered the letter-and-null table from glossed siblings (including CCXVIII.3.198) and read the ciphered passage of CCXVIII.3.208."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: direct scan transcription of CCXVIII.3.208 (pp. 1-2) and glossed CCXVIII.3.198, programmatic key derivation (derive_key.py, attesting 60=q and null 36 in 3.198), scribal-slip audit (buqu[e]s), complete reading and translation, replay, and statistical validation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "G06, word buqu[e]s (80, 14, 60, 14, 73 -> buqus, missing 93=e)",
+    "blocker": "needs-physical-access",
+    "detail": "Montenegro omitted 93 (e) cleanly on the original dispatch leaf CCXVIII.3.208 p. 1; only a duplicate copy or Montenegro's New Orleans draft could confirm whether the omission was made in fair-copying."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "CCXVIII.3.208",
+    "label": "Reservado No. 29 · 15 August 1828 · Feliciano Montenegro (New Orleans) -> Minister of War and Navy",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 30,
+    "holes": 1,
+    "read_share": 0.9667,
+    "floor_used": false,
+    "summary": "Montenegro forwards an offer to seize a Spanish mail ship inside Havana bay with its mail and cargo and bring it to Veracruz or Tampico for privateering or purchase by the Mexican navy, plus 4,000 pesos, and reports on Cuba-Africa slavers and the Spanish mail-packet fleet."
+   }
+  ]
+ }
+}

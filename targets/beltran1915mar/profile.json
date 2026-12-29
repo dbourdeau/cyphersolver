@@ -1,0 +1,296 @@
+{
+ "schema_version": 1,
+ "target": "beltran1915mar",
+ "title": "Teódulo R. Beltrán, San Antonio, to Venustiano Carranza, Veracruz: three telegram confirmations in one reciprocal letter cipher, 24 March – 14 April 1915 (catalogue #10744)",
+ "documents": [
+  {
+   "id": "XXI.33.3465.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo XXI (Archivo de Venustiano Carranza), XXI.33.3465.1",
+   "date": "24 March 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Teódulo R. Beltrán, San Antonio -> Venustiano Carranza, Veracruz",
+   "places": {
+    "from": "San Antonio",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/33/3465/1/XXI.33.3465.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from the public high-resolution CEHM-Carso scan and re-checked letter by letter on a zoomed crop; zero doubtful letters."
+   }
+  },
+  {
+   "id": "XXI.34.3629.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo XXI (Archivo de Venustiano Carranza), XXI.34.3629.1",
+   "date": "3 April 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Teódulo R. Beltrán, San Antonio -> Venustiano Carranza, Veracruz",
+   "places": {
+    "from": "San Antonio",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet (catalogue #10744)."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/34/3629/1/XXI.34.3629.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from the public high-resolution CEHM-Carso scan and re-checked letter by letter on a zoomed crop; zero doubtful letters."
+   }
+  },
+  {
+   "id": "XXI.39.4186.1-2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo XXI (Archivo de Venustiano Carranza), XXI.39.4186.1-2",
+   "date": "14 April 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Teódulo R. Beltrán, San Antonio -> Venustiano Carranza, Veracruz",
+   "places": {
+    "from": "San Antonio",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 26,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/39/4186/1-2/XXI.39.4186.1-2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from the public high-resolution CEHM-Carso scan and re-checked letter by letter on a zoomed crop; zero doubtful letters."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal letter-pair substitution in 5-letter groups (a-w, b-r, c-q, d-v, e-z, f-p, h-n, i-m, j-l, o-u, s-y, t-x; g and k unattested), distinct from the later Beltrán tables in targets/beltran1915apr19 and targets/beltran1915aug12.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/cehm4/held.json and research/hunt_2026-12-23/cehm5/held.json): recovered the reciprocal alphabet ciphertext-only from XXI.34.3629.1 (catalogue #10744) and XXI.39.4186.1-2, then completed c-q from XXI.33.3465.1 and noted draft readings of all three telegrams. No printed decipherment is known; Roberto Narváez's book of 2019 was not checked.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and rules; AI agents downloaded the public CEHM-Carso scans, transcribed all three sheets directly from the images, ran independent ciphertext-only involution recovery and null controls, verified mechanical replay, and assembled the folder. No person has checked the images or the reading.",
+  "tools": [
+   "targets/beltran1915mar/derive_key.py",
+   "targets/beltran1915mar/decode.py",
+   "targets/beltran1915mar/replay.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Downloaded the three public CEHM-Carso scans (XXI.33.3465.1, XXI.34.3629.1, XXI.39.4186.1-2) and their catalogue cards at single-threaded archival pace; recorded URLs and SHA-256 hashes in sources.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 92 cipher letters across the five cipher runs directly from the scans and re-checked every letter on zoomed crops; zero doubtful letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Verified the 12 reciprocal letter pairs (a-w, b-r, c-q, d-v, e-z, f-p, h-n, i-m, j-l, o-u, s-y, t-x) via derive_key.py: 91 of 92 letters and 16 of 17 cipher words decode cleanly, with one typing slip (N for M in viruelas on XXI.34.3629.1). 5,000-trial random-involution null control gives z = +18.64, 0/5000 (p = 0.0002).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Verified mechanical replay (docs/_replay.py --check: 16/17 words exact, 1 marked, 0 unmarked) and ran decode.py --check.",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 92 tokens, 18 types, es-modern order 4: reading -2.439 per letter; random keys -6.406 (z 6.0); key annealed onto shuffled ciphertext best -2.935 (mean -3.212, z 4.9); annealer on the real text -2.173. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 92, "types": 18, "tokens_per_type": 5.11, "score": -2.439, "nulls": {"random keys": {"n": 200, "mean": -6.406, "sd": 0.66, "max": -4.684, "z": 6.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.212, "sd": 0.157, "max": -2.935, "z": 4.9, "p": 0.1429}}, "power": -2.173, "verdict": "pass", "notes": "claimed per-occurrence score -2.439; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.173"}, 
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Reciprocal letter-pair substitution recovered ciphertext-only from the three telegram confirmations (first recovered by Daniel Bourdeau on 23 December 2026 in research/hunt_2026-12-23/cehm4/held.json and cehm5/held.json; re-transcribed from the CEHM-Carso scans and verified by script here). Five pairs (b-r, d-v, f-p, i-m, o-u) are attested in both directions across the 92 letters.",
+  "key_file": "key.tsv",
+  "key_evidence": "All 92 cipher letters across three telegrams of 24 March to 14 April 1915 follow one fixed-point-free involution, with 91 of 92 letters exact (16 of 17 cipher words) and one single-letter typing slip (N for M in viruelas). 5,000 random involutions in derive_key.py reach at most -14.5637 against -11.0347 for key.tsv (z = +18.64, 0/5000). Outside historical corroboration: Atilano Barrera was shot on 12 April 1915 at Villa de Acuña across from Del Rio, one day before the 13 April telegram confirmed on 14 April.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9412,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 16 of 17 cipher words (94.1%) and 91 of 92 cipher letters (98.9%) follow directly from key.tsv and transcription.txt; the single hole is v[i]ruelas in XXI.34.3629.1 (typed N for M). Zero doubtful signs on the scans, so the image-only count is also 16 of 17 (94.1%). Class 'read' under the short-text floor (fewer than 40 cipher words, at most 2 holes: 1 hole in 17 cipher words).",
+  "verification": ["historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-13",
+    "note": "Catalogue entry #10744 (XXI.34.3629.1)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/cehm4/held.json",
+    "note": "First break: recovered the reciprocal alphabet ciphertext-only from XXI.34.3629.1 and XXI.39.4186.1-2 (cehm4/held.json), completed c-q from XXI.33.3465.1 (cehm5/held.json), and noted draft readings of all three telegrams."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: direct scan transcription, script verification (derive_key.py, decode.py), readings, translations, historical context, replay, and statistical validation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "XXI.34.3629.1, word v[i]ruelas (cipher VZDNB -> devhruelas, N typed for M)",
+    "blocker": "needs-physical-access",
+    "detail": "The letter N is cleanly typed on the San Antonio consulate's confirmation copy (XXI.34.3629.1); only the original sending form or receiving telegraph slip in Veracruz could show whether the slip occurred at encipherment or typing."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "XXI.33.3465.1",
+    "label": "T1 · 24 March 1915 · Beltrán (San Antonio) -> Carranza (Veracruz), Reg. 290",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "### T1 — XXI.33.3465.1 ",
+    "translation": "translation.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Consul General Beltrán reports that Colonel Fernando Cuen has left San Antonio for Veracruz and that, obeying Carranza's instructions, he gave him one hundred dollars."
+   },
+   {
+    "doc": "XXI.34.3629.1",
+    "label": "T2 · 3 April 1915 · Beltrán (San Antonio) -> Carranza (Veracruz), Reg. 304 (cat. #10744)",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "### T2 — XXI.34.3629.1 ",
+    "translation": "translation.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 4,
+    "holes": 1,
+    "read_share": 0.75,
+    "floor_used": true,
+    "summary": "Beltrán reports the departure of Lic. Samuel Belden, Martiniano Espinosa, and others for Veracruz, and passes on Ernesto Fernández Arteaga's report that Alfonso Madero was struck with smallpox and is paralyzed."
+   },
+   {
+    "doc": "XXI.39.4186.1-2",
+    "label": "T3 · 14 April 1915 · Beltrán (San Antonio) -> Carranza (Veracruz), Reg. 330",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "### T3 — XXI.39.4186.1-2 ",
+    "translation": "translation.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Beltrán confirms his 13 April telegram relaying the Del Rio consul's report that Atilano Barrera was assassinated."
+   }
+  ]
+ }
+}
