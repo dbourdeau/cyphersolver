@@ -1,0 +1,3 @@
+# English. J. J. Méndez, Guadalajara, to General J. J. Ríos, Oficial Mayor of the Ministry of War, 10 August 1918 (no. 7141). The cipher words are in italics.
+
+I have the honour to report the news: on the 8th inst. Second Captain José Duarte with troops of the 70th Battalion caught up at the rancho Las Peñitas with a band of 50 bandits, fought them for two hours, took from them spare horses, saddles and 3 weapons and killed four of them; *one hundred and seventy-five* 7 mm cartridges were spent in that action. The rest of the forces without news worth mentioning. Very respectfully, General J. O. [Jefe de Operaciones] J. J. Méndez.

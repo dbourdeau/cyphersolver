@@ -1,0 +1,235 @@
+{
+ "schema_version": 1,
+ "target": "calles1915",
+ "title": "Plutarco Elías Calles, Douglas, Arizona, to Venustiano Carranza, Veracruz: cipher telegrams of 30 January and 17 March 1915 in one four-row table, with the clear copies of the time",
+ "documents": [
+  {
+   "id": "97 p. 178",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.5/97, vol. 1, PDF p. 178 (stamped 173)",
+   "date": "1915-01-30",
+   "year": 1915,
+   "country": "United States",
+   "route": "Gen. P. Elías Calles, Douglas, Arizona -> V. Carranza, First Chief, Veracruz",
+   "places": {
+    "from": "Douglas, Arizona",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed clear copy on the letterhead of the First Chief's staff, filed on the leaf before the cipher (97 vol. 1, PDF p. 177)."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_97_1.pdf#page=178",
+    "image_quality": "good",
+    "notes": "Typed numbers, all plain; copied on 26 Dec 2026 before any decoding and checked again on an enlargement on 29 Dec 2026. The clear copy (p. 177) is faint and was read on an enhanced enlargement."
+   }
+  },
+  {
+   "id": "97-2 p. 49",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.5/97, vol. 2, PDF p. 49 (numbered 299 and 294)",
+   "date": "1915-03-17",
+   "year": 1915,
+   "country": "United States",
+   "route": "Gen. P. Elías Calles, Douglas, Arizona -> V. Carranza, First Chief, Veracruz",
+   "places": {
+    "from": "Douglas, Arizona",
+    "to": "Veracruz"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Typed clear copy filed on the leaf before the cipher (97 vol. 2, PDF p. 48)."
+   },
+   "length": {
+    "tokens": 200,
+    "distinct": 48,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_97_2.pdf#page=49",
+    "image_quality": "good",
+    "notes": "Typed numbers, all plain; the typed lines slope, and were taken line by line from three enlarged strips (29 Dec 2026). Two pencil marks over numbers, not part of the text."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Four rows of numbers, 1-26, 27-52, 53-78 and 79-104, each counting forward through a-z from its own first letter (C, I, I, G), so every letter has four numbers. The table family of the Carranza traffic of 1915-1916 first shown by Prabal Gupta.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 58,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "The clear copies of the time are filed on the leaf before each telegram (97 vol. 1, PDF p. 177 for 30 January; vol. 2, PDF p. 48 for 17 March). The repository's Mexico hunt of 23 Dec 2026 (research/hunt_2026-12-23/mexico/held.json) lists 30 January as not worked out (missing the faint clear copy on p. 177) and notes 17 March with its clear copy; nothing else on either telegram in the repository, its catalogue or its open pull requests (29 Dec 2026)."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling set the task and the rules. AI agents copied the two telegrams and their clear copies, set the cipher words against the clear copies and found the four-row table (C, I, I, G). No person has checked the images or the reading.",
+  "tools": [
+   "targets/calles1915/derive_key.py",
+   "targets/calles1915/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "gemini (Antigravity)"
+  ],
+  "first_date": "2026-12-26",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-26",
+   "kind": "transcription",
+   "what": "The telegram copied (35 numbers) and its clear copy on the previous leaf noticed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "what": "The four-row tables of targets/carranza1915 (rows Y U A Q, Q G Q K, W G E M) and the keys of targets/ahsedena1914 applied to 30 January: none gives Spanish.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The cipher words of each telegram set against its clear copy (derive_key.py). 30 January alone: 28 numbers, 20 distinct, all on rows starting C, I, I. 17 March alone (156 numbers in the words the cipher and the copy share, 44 distinct): the same three rows, and G for row 4. Combined: 184 tokens, 53 distinct. Each telegram's rows read the other in full.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Every cipher word compared with the clear copies: 33 of 35 straight from the key; Trujillo (one i left out) and abastecimiento (61 for i) are given by the copies. The copy of 17 March differs in wording in places (la marcha for campaña, no Fuente).",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 213 tokens, 54 types, es-modern order 4: reading -2.21 per letter; random keys -6.635 (z 7.8); key annealed onto shuffled ciphertext best -2.799 (mean -2.86, z 12.2); annealer on the real text -2.514. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 213, "types": 54, "tokens_per_type": 3.94, "score": -2.21, "nulls": {"random keys": {"n": 200, "mean": -6.635, "sd": 0.567, "max": -4.866, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.86, "sd": 0.053, "max": -2.799, "z": 12.2, "p": 0.1429}}, "power": -2.514, "verdict": "pass", "notes": "claimed per-occurrence score -2.21; polyphony 0.0; 22 unread tokens left out; annealer on the real text from random keys reached -2.514"},
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read from existing decipherment",
+  "method_basis": "The typed clear copies of the time (97 vol. 1 p. 177; vol. 2 p. 48) give the text; the row table is rebuilt from them (derive_key.py), each telegram giving the same rows on its own.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "Rows C (1-26), I (27-52), I (53-78) from each telegram separately; G (79-104) from 17 March. 53 distinct numbers (184 tokens) attested in words shared with the clear copies.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 35 of 35 cipher words read, 33 straight from the key; Trujillo (30 Jan) and abastecimiento (17 Mar), each one letter off in the numbers, are given by the clear copies. Counting those two as holes: 33 of 35 (94.3%).",
+  "verification": ["contemporary decipherment", "key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: the two telegrams and their clear copies transcribed, the row table rebuilt from the clear copies and every word compared. Not 'with solution': both were read at the time."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: the two telegrams (235 numbers) and the clear copies."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1915",
+    "note": "Typed clear copies of the First Chief's office, AHSEDENA 97 vol. 1 p. 177 and vol. 2 p. 48.",
+    "published": false
+   },
+   {
+    "who": "prabal",
+    "role": "pointer",
+    "date": "2026-12-29",
+    "note": "Prabal Gupta first showed the four-row table family on the 1915 FAPECFT telegrams (see targets/calles1916); this table (C, I, I, G) was found here from the two clear copies."
+   }
+  ],
+  "notes": "No first reading is claimed. The folder adds the transcriptions, the row table rebuilt from the clear copies (each telegram giving it on its own) and the word-by-word comparison.",
+  "texts": [
+   {
+    "doc": "97 p. 178",
+    "label": "30 January 1915: Calles to Carranza",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_1915-01-30.txt",
+    "reading": "reading_1915-01-30.md",
+    "translation": "translation_1915-01-30.md",
+    "summary": "Eight hundred Villistas under Trujillo have arrived at Colonia Morelos; Calles has taken measures.",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Short text (5 cipher words). Trujillo, one i short in the numbers, is given by the clear copy of the time."
+   },
+   {
+    "doc": "97-2 p. 49",
+    "label": "17 March 1915: Calles to Carranza",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_1915-03-17.txt",
+    "reading": "reading_1915-03-17.md",
+    "translation": "translation_1915-03-17.md",
+    "summary": "The situation is desperate: thirty thousand dollars are owed; supplies and credit are cut off; Calles is in touch with Iturbe for a combined campaign.",
+    "cipher_words": 30,
+    "holes": 0,
+    "read_share": 1.0
+   }
+  ]
+ }
+}
