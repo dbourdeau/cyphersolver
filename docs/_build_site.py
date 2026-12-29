@@ -1461,7 +1461,7 @@ def mirror_findings(s, n=RECENT_VISIBLE):
             f'<p class="allws"><a href="writeups.html">All {N_WRITEUPS:,} write-ups &rarr;</a></p>')
     return s[:m.start(2)] + head + s[m.end(2):]
 
-FEATURED = ['coislin126', 'tegernsee1512', 'medici733', 'bagno1652', 'mcclellan1862', 'chenmi1916', 'ludendorff1918']   # one project finding and six contributed
+FEATURED = ['ljs51-tree-script', 'coislin126', 'tegernsee1512', 'medici733', 'bagno1652', 'mcclellan1862', 'chenmi1916', 'ludendorff1918']   # two project findings and six contributed
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():
