@@ -1393,6 +1393,15 @@
    ],
    "what": "The passages of transcription.txt decoded again with the letter values that have a direct gloss of the time in supplement_2026-12-25/key_1653_1654.tsv: alliancie, ouverture, waertoe, wil, schaersheyt and alliancie (16 January 1654) no longer rest on a proposed value. 16 to 22 of 22 words; folder 398 to 404 of 428. The glosses were not looked at again.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Recount of the letter of 22 February 1653: zeeofficiren counted, 25 of 27 (24 before). Its 65 = z has no gloss, but the folder already counts the same value in oost zee (Van Beuningen, 26 October 1652) and 66 = z in zont (4 January 1653). haee and ken stay open. No key value, transcription or reading changed; no image opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1407,8 +1416,8 @@
   "first_break": true,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Existing 4 letters (22 of 22 cipher words: the six words with values once marked proposed are now covered by glosses of the time, recount_2026-12-27/), 13 supplement letters in supplement_2026-12-25/ (133 of 156), 19 letters of 1652-1653 in keyser_1652_1653/ (249 of 250) and 3 passages in states_holland_1653_1654/ (33 of 36, strict count): combined 437 of 464 (94.2%); 95% needs 441. 98 of the 249 have a gloss of the time.",
-  "fraction_read": 0.9418,
+  "fraction_read_source": "Existing 4 letters (22 of 22 cipher words: the six words with values once marked proposed are now covered by glosses of the time, recount_2026-12-27/), 13 supplement letters in supplement_2026-12-25/ (133 of 156), 19 letters of 1652-1653 in keyser_1652_1653/ (249 of 250) and 3 passages in states_holland_1653_1654/ (34 of 36, with zeeofficiren since 30 Dec 2026; 33 when only values with a gloss of the time are admitted): combined 438 of 464 (94.4%); 95% needs 441. 98 of the 249 have a gloss of the time.",
+  "fraction_read": 0.944,
   "verification": ["statistical test"],
   "provenance": "contributed",
   "credits": [
@@ -2183,7 +2192,7 @@
     "summary": "The Queen of Sweden would move against the States General but not yet against Denmark, and lacks money.",
     "note": "11 of 11 cipher words from the key. 11 of them have a gloss of the time in one of the copies, so this is a confirmed transcription, not a first reading."
    },
-   {"doc": "1653-02-22", "label": "Van Beuningen, Stockholm, 22 February 1653, to 'Mijn Heer' (inv. 2007, view 23 right)", "reading_review": {"grade": "A", "by": "PR review of #4644 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "24 of 27 cipher words sure. Connected Dutch that joins the clear text line by line; the three other words are clear in sense. The scan was not opened."}, "transcription": "states_holland_1653_1654/transcription.txt", "decryption": "states_holland_1653_1654/decryption.txt", "reading": "states_holland_1653_1654/reading.md", "translation": "states_holland_1653_1654/reading.md", "language": "nl", "state": "read in part", "cipher_words": 27, "holes": 3, "read_share": 0.8889, "summary": "The Queen says nothing in the Dutch state is secret, that she could show him a copy of his most secret letters, and that he suborns her admirals and naval officers; he denies it.", "note": "24 of 27 words sure; zeeofficiren, haee (for haer) and ken (for kent) are probable only."},
+   {"doc": "1653-02-22", "label": "Van Beuningen, Stockholm, 22 February 1653, to 'Mijn Heer' (inv. 2007, view 23 right)", "reading_review": {"grade": "A", "by": "PR review of #4644 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "24 of 27 cipher words sure. Connected Dutch that joins the clear text line by line; the three other words are clear in sense. The scan was not opened."}, "transcription": "states_holland_1653_1654/transcription.txt", "decryption": "states_holland_1653_1654/decryption.txt", "reading": "states_holland_1653_1654/reading.md", "translation": "states_holland_1653_1654/reading.md", "language": "nl", "state": "read in part", "cipher_words": 27, "holes": 2, "read_share": 0.9259, "summary": "The Queen says nothing in the Dutch state is secret, that she could show him a copy of his most secret letters, and that he suborns her admirals and naval officers; he denies it.", "note": "25 of 27: 24 words whose values all have a gloss of the time, and zeeofficiren. Its 65 = z has no gloss; it stands in the table by its place in the alphabet, and the folder already counts it in Van Beuningen's oost zee of 26 October 1652 (keyser_1652_1653/). Open: haee (for haer) and ken (for kent)."},
    {"doc": "1654-01-09", "label": "Van Beuningen, Uppsala, 9 January 1654, to the States of Holland (inv. 2008, view 13 left)", "reading_review": {"grade": "A", "by": "PR review of #4644 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "5 of 5 cipher words sure. One clause, om de croon te resigneren, that completes the clear sentence. The scan was not opened."}, "transcription": "states_holland_1653_1654/transcription.txt", "decryption": "states_holland_1653_1654/decryption.txt", "reading": "states_holland_1653_1654/reading.md", "translation": "states_holland_1653_1654/reading.md", "language": "nl", "state": "read", "cipher_words": 5, "holes": 0, "read_share": 1.0, "summary": "The Queen means to convoke the estates of the realm or their chief members to resign the crown.", "note": "5 of 5 words sure."},
    {"doc": "1654-02-11", "label": "Van Beuningen, received 11 February 1654, to the States of Holland (inv. 2008, view 28 right)", "reading_review": {"grade": "A", "by": "PR review of #4644 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "4 of 4 cipher words sure. One phrase, resignatie van haer croon, that completes the clear sentence. The scan was not opened."}, "transcription": "states_holland_1653_1654/transcription.txt", "decryption": "states_holland_1653_1654/decryption.txt", "reading": "states_holland_1653_1654/reading.md", "translation": "states_holland_1653_1654/reading.md", "language": "nl", "state": "read", "cipher_words": 4, "holes": 0, "read_share": 1.0, "summary": "The councillors are summoned about the resignation of her crown.", "note": "4 of 4 words sure."}
   ],
