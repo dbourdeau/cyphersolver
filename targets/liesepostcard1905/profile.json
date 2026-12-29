@@ -95,6 +95,11 @@
   "verification": [
    "historical consistency"
   ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "49 numbers. The key is the alphabet in its order from a = 2: 8 of 10 words are in the German lexicon, no other start gives more than 1 (decode.py --test)."
+  },
   "provenance": "mixed",
   "contribution": [
    "key recovered"

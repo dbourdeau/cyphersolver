@@ -13,7 +13,7 @@ Letters are exchanged in pairs: A and Y, B and L, C and K, D and J, E and U, F a
 
 ## Why the key is right
 
-- 6 of the 11 pairs are seen in both directions in the 72 letters, with no contradiction.
+- 5 of the 11 pairs (b-l, d-j, e-u, i-o, r-s) are seen in both directions in the 11 words that are read, with no contradiction. The pair q-t has its second direction only in the misprinted *t*.
 - The text gives two Paris addresses that belong together: the post office in the rue Bleue and the passage de l'Opéra, both in the 9th arrondissement (said by the contributor, not looked up here).
 
 ## Checked in the review (29 December 2026)

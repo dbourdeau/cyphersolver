@@ -49,7 +49,7 @@ The finder took the rule from an army telegram of 2 June 1926 in the same museum
 
 ## Transcription doubts
 
-- 83730, 24331, 81641 and the clear word *mas* after 43346 - read: as copied; checked: image (looked at again by the finder on 29 December 2026; every figure is clear). The slips are on the page, not in our copy.
+- 83730, 24331, 81641 and the clear word *mas* after 43346 - read: as copied; checked: image (looked at again by the finder on 29 December 2026, every figure is clear), decode (*fol*, *lido*, no page, and *espera* before *mas*). The slips are on the page, not in our copy.
 
 ## Prior work
 

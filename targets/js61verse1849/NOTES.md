@@ -2,7 +2,7 @@
 
 Status: read. **From the image alone 14 of 23 cipher words (60.9%); with doubtful signs settled by context (26 Dec 2026 rule), 22 of 23 (95.7%).** The one hole is the last letter of *mót*.
 
-Reykjavík, Landsbókasafn Íslands, JS 61 4to, a verse manuscript dated 1849. On f. 42r (handrit.is image 84) a quatrain begins in clear and ends in numbers; the scribe's initials stand in the same numbers after it and on three other leaves. Seen on handrit.is only.
+Reykjavík, Landsbókasafn Íslands, JS 61 4to, a verse manuscript dated 1849. On f. 42r (handrit.is image 84) a quatrain begins in clear and ends in numbers; the scribe's initials stand in the same numbers after it and on three other pages (one of them f. 42v). Seen on handrit.is only.
 
 [Transcription](transcription.tsv) · [key](keys/number_alphabet.tsv) · [decryption](texts/decryption.txt) · [reading](texts/js61_42r_reading.md) · [translation](texts/js61_42r_translation.md) · [doubtful signs](doubts.tsv) · [words](words.tsv) · [checks](verification/README.md)
 
@@ -69,13 +69,25 @@ Every place with its alternatives is in `doubts.tsv`, with where each alternativ
 
 Each but 18/19 has one shape that makes sense.
 
+## Transcription doubts
+
+All places are in `doubts.tsv`; the "transcription" below is the blind copy or the checking agent's copy.
+- 7 or 4 (first number) - read: 7; checked: image, decode, transcription; the sign has the shape of the 7 that ends the group, and 4 gives *ddar*.
+- 9 or g (7 places) - read: 9; checked: image, decode, transcription; this hand's 9 is g-like, and g gives no word.
+- 6 or b (2 places) - read: 6; checked: image, decode, transcription; b gives *vabinn*.
+- U or C (3 clear initials) - read: U; checked: image, decode, transcription; C gives *cafinn*.
+- 1 or a struck 4 in *var* - read: 1; checked: image, decode, transcription; 4 gives *vdr*.
+- 14.18, 1.4.18 or 14.1.8 (*mó[t]*) - read: 14.18; checked: image, decode, transcription; no dot is seen between 14 and 18.
+- 18 or 19 (the last sign of *mó[t]*) - read: 18; checked: image, decode, transcription; not settled, so the word stays a hole.
+- 2 or D (the 42r signature) - read: 2; checked: image, decode, transcription; the looped 2 of the signature on image 79.
+
 ## Remaining gaps
 - The last letter of "mót" (42r line 2, the sign read 18) - blocker: needs-physical-access; the key gives mós and the rhyme needs mót; on the display image the sign looks like this hand's 8, and a full-resolution scan of the leaf would show whether it is a 9 or the writer's slip.
 
 Not a reading gap: the sense of "um kvaðar mót / kamba skini" (every word decodes; a reader of Icelandic verse could settle it).
 
 ## Escalation
-- [x] siblings: the other leaves with cipher initials named in the record were opened (images 79, 85, 117).
+- [x] siblings: the other pages with cipher initials named in the record were opened (images 79, 85, 117).
 - [x] clear-pages: image 79 has "Endað 18/3 1849 B.Bjarnason" in clear; no clear copy of the verse was found.
 - [x] known-keys: the standard number-alphabet variants were compared (`scripts/decode.py --variants`).
 - [x] print: Hash 2017 (*Dark Letters, Illuminated*, University of Iceland MA thesis) lists Icelandic cipher tables but not this text; no printed reading was found.

@@ -161,14 +161,17 @@ Against it: Gábor Kármán, "II. Gusztáv Adolf és Erdély fejedelmei" (*Száz
 
 ## Escalation
 
-- Every cipher dispatch of Haga in inv. 6902 (1633-1636) was placed and checked for a clear leaf or glosses of the time; the four passages here are those with neither.
-- The codes 253 and 12 were settled from the clerks' translaet of 1 February 1633; 205 and 206 from that of 8 March 1633; 213 from a gloss of 15 March 1634.
-- Heeringa's printed extracts of 1634-1636 were read; the Kronijk edition covers 1631-1633 only; the 1635 resolutions of the States General (inv. 3194) record these letters as received "houdende advertentie", with no decipherment.
+- [x] siblings: every cipher dispatch of Haga in inv. 6902 (1633-1636) was placed and checked; the four passages of 1635 are those with neither a clear leaf nor glosses of the time. For the Memoriale, the letters next to it in inv. 6901 (scans 511 and 519) and the Munich copy (`targets/rakoczi1632`, `targets/rakoczi1632b`) were opened.
+- [x] clear-pages: the clerks' leaves gave the codes: 253 and 12 from the translaet of 1 February 1633, 205 and 206 from that of 8 March 1633, 213 from a gloss of 15 March 1634. No clear leaf of the Memoriale is known in inv. 6901.
+- [x] known-keys: Haga's key of 1620 (DECODE R2118) is the key.
+- [x] print: Heeringa's printed extracts of 1634-1636 were read; the Kronijk edition covers 1631-1633 only; the 1635 resolutions of the States General (inv. 3194) record these letters as received "houdende advertentie", with no decipherment. The print of the articles in *Történelmi Tár* 1883 was not seen.
+- [x] key-rebuild: homophones and codes added from letters deciphered at the time; four values added from the Memoriale itself.
+- [x] retry: the doubtful places of 1633-1635 were looked at again on the image (`doubts.tsv`); every sign of the Memoriale was compared with the scan and the leaf decoded again (29 Dec 2026).
 - Not done: the papers of the Swedish ambassador Camerarius, who was given Haga's letter of 1 June 1635 and its enclosure, might hold a clear copy or the translation of the Pasha of Buda's letter.
 
 ## Transcription doubts
 
-- Memoriale (January 1632): the seven signs changed after the comparison with the scan are listed above, under "The Memoriale of January 1632" - read: as listed; checked: image.
+- Memoriale (January 1632), seven signs in "nobis", "substantiaeque", "iacturam", "auxilio", "possimus", "aequaliter" and "est" - read: as changed in the section on the Memoriale; checked: image, decode, transcription; the posted copy had other signs, and the leaf was decoded again with the new ones.
 
 Every word read with a doubtful sign, not read, or corrected has its own row in `doubts.tsv`. The groups, from `signs.md`:
 

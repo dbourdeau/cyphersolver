@@ -10,7 +10,7 @@ Not in the catalogue. National Institute of Korean History (NIKH), records of th
 ## Read at the time
 
 - The key was seized and sent to the legation by the consul at Busan, Nose Tatsugorō, on 24 September 1900. The covering letter says that the cipher letters were then understood: Park was to raise an insurrection in Korea at the request of the Japanese General Staff.
-- Pencil glosses of the time stand beside the cipher on leaf 111 and on leaf 113.
+- Pencil glosses of the time stand beside the cipher on leaf 111 and on leaf 113. On leaf 112 a very faint pencil gloss stands beside サヌスウ サチホワフ: タ and イ can be made out and fit the key (タイチニ), the rest is too faint to read (looked at on the NIKH image by an AI agent, 29 December 2026).
 - NIKH's modern Korean edition says that the meaning of the cipher is not clear, and takes タモゲケモギセ for a name.
 
 So the sense was known in 1900. What the contributor adds is the text of the passages without a gloss (leaves 109 and 112), which the modern edition leaves unread.

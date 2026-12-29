@@ -41,7 +41,7 @@ The fractions were not compared with the scans in the review (on 28 December 202
 
 - L55, sixth fraction, 5/13 or 5/17 - read: 5/17; checked: image (by the finder, 29 December 2026), decode (*Лахтисало*)
 - L56, second fraction, 4/9 or 9/9 - read: 9/9; checked: image (by the finder), decode (*лин*); the fourth fraction, 9/11, stands on the page and gives *л* for *и*
-- L42, ninth fraction, 2/1 or 6/1 - read: 2/1; checked: image (by the finder), open
+- L42, ninth fraction, 2/1 or 6/1 - read: 2/1; checked: image (by the finder), decode (2/1 gives *Аландарола*, 6/1 *Аландарова*); open
 
 ## Prior work
 

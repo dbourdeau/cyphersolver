@@ -1150,9 +1150,9 @@ PAGES = [
          rights='Nationaal Archief, The Hague, 1.05.01.02, inv. 484 (CC0); transcription and key by Brice Dudout (PR #3735); paragraph of 1704 by Andrew Beling (PR #4223)'),
     dict(slug='lotti1485', footer_date='December 2026', label='Lotti to Lorenzo de&rsquo; Medici 1485', year='31 July 1485', y=1485.58, place='Rome &rarr; Florence', st='partial', stt='read in part',
          title='Luigi Lotti to Lorenzo de&rsquo; Medici, 31 July 1485: the Romagna passes and a fleet off Livorno',
-         blurb='A letter in invented signs from Luigi Lotti, Lorenzo&rsquo;s informant in Rome, with the slip written after it was sealed (ASF, Mediceo avanti il Principato LII no. 11). The key was rebuilt from the decipherment written at the time on Lotti&rsquo;s letter of 22 August, and 126 of 142 words come out as the key gives them: guard the passes of Romagna, the exiles will be let in before their feast, a fleet is feared off Livorno, Elba and Porto Ercole, take care of Pisa. Lotti&rsquo;s own clear repeat of the letter agrees in nine passages; two code signs for persons stay unread. Contributed by William L. L. Williams V.',
+         blurb='A letter in invented signs from Luigi Lotti, Lorenzo&rsquo;s informant in Rome, with the slip written after it was sealed (ASF, Mediceo avanti il Principato LII no. 11). The key was rebuilt from the decipherment written at the time on Lotti&rsquo;s letter of 22 August, and 126 of 142 words come out as the key gives them: guard the passes of Romagna, the exiles will be let in before their feast, a fleet is feared off Livorno, Elba and Porto Ercole, take care of Pisa. Lotti&rsquo;s own clear repeat of the letter agrees in nine passages; two code signs for persons stay unread. Contributed by William L. L. Williams V. The same key opens five letters to Niccol&ograve; Michelozzi, deciphered at the time; matched and copied by Tarruck Wheeler.',
          quote='Habiate bene cura a&rsquo; passi di Romagna.',
-         rights='Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, no. 11 and slip; key, transcription and reading contributed by William L. L. Williams V (PR #2738)'),
+         rights='Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, no. 11 and slip; key, transcription and reading contributed by William L. L. Williams V (PR #2738); letters to Michelozzi: Biblioteca Nazionale Centrale, Florence, Ginori Conti 29.83, copy and reading by Tarruck Wheeler (issue #4782), CC BY 4.0'),
     dict(slug='beatrice1486', label='Beatrice d&rsquo;Aragona, March 1486', year='1486', y=1486.19, place='Buda &rarr; Ferrara', st='found', stt='earlier readings found',
          title='Beatrice d&rsquo;Aragona to Eleonora, Buda, 8 March 1486',
          blurb='A letter of the Queen of Hungary to her sister (DECODE R1142) whose cipher passages, on bringing Andriolo to Hungary, were printed deciphered in 1878, its closing and plain body separately. It is written in the sisters&rsquo; old cipher and encloses a new one.',
@@ -2214,6 +2214,11 @@ PAGES = [
          rights='NARA, RG 59 despatches on microfilm (T20, M31, T31, M76) and The Cipher of the Department of State (1876), T1171 roll 1, public domain; groups, checks and test by Andrew Beling (ajbeling) with AI agents, PRs #1930 and #3233'),
     dict(slug='lejournal1899vb', label='V. B. to S. O. R. in Le Journal 1899', year='25 November 1899', footer_date='December 2026', y=1899.9, place='Paris', st='partial', stt='key recovered, in part', title='V. B. to S. O. R. in Le Journal, 1899', blurb='A personal notice that switches from French into numbers. A key rebuilt from the surrounding words gives a question about a published request for an address, a warning about friends and a plea for secrecy; seven of thirteen cipher words stand without supplying anything.', quote='&ldquo;Attention, m&eacute;fi[ez] v. bonn. amies.&rdquo;', rights='Le Journal, Paris, November 1899, via Gallica (BnF); contributed by Craig Vander Galien'),
     dict(slug='figaro1900carta', label='Portuguese notices in Le Figaro 1900', year='25 June and 15 July 1900', footer_date='December 2026', y=1900.48, place='Paris', st='solved', stt='existing decipherment', title='Two Portuguese notices in Le Figaro, 1900', blurb='Two unsigned personal notices of numbers in Le Figaro, one letter to a number, in Portuguese. Daniel Navarro Leiva published the 14-sign key and both readings on 10 December 2026; David Oranchak recovered the same key independently and later. All 10 cipher words are given by the key.', quote='&ldquo;Nada encontrei, estou immensamente triste.&rdquo;', rights='Le Figaro, Paris, 1900, via Gallica (BnF); crops and index by Didier M&uuml;ller; key and readings by Daniel Navarro Leiva'),
+    dict(slug='parkyeonghyo1900', footer_date='December 2026', label='Park Yeong-hyo&rsquo;s letters 1900', year='31 August &ndash; 5 September 1900', y=1900.67, place='Korea', st='partial', stt='known key applied, partial',
+         title='Cipher letters of Park Yeong-hyo and his men, Korea, 1900',
+         blurb='Three letters in Korean with some words in Japanese cipher: the General Staff has asked for a rebellion, and dynamite must be put into a hard place. The key and the general sense were known in 1900; the modern edition leaves the cipher unread. 21 of 23 cipher words in two letters. Found and matched with the key by Bryce Adams.',
+         quote='It does not work unless it is put into a hard place',
+         rights='Text only: the scans of the National Institute of Korean History are linked, not reproduced; transcription, reading and translation by Bryce Adams, with Antigravity (Gemini), CC BY 4.0'),
     dict(slug='alzey1900', label='Two family cipher postcards, 1900 and c. 1902', year='September 1900 and April 1902 (probably)', footer_date='December 2026', y=1900.67, place='Germany', st='partial', stt='key from ciphertext only &middot; partial', title='Two family cipher postcards with a view of Alzey and a rose, 1900 and probably 1902', blurb='Two German picture postcards from one family collection, a rose card dated 1 September 1900 and signed Johannes and a view card of Alzey dated 2 April, probably 1902, are written in one substitution of digits and letter-like signs. The key was inferred from the rose card alone and gives connected German on the Alzey card. 80 of 106 cipher words are sure: a greeting on arrival, news of a visit to &ldquo;Nagel&rdquo;, and a request to write back. Contributed by Andrew Beling with AI agents; scans from the collection of Jens (Sellighsphire).', quote='&ldquo;Angekommen hier soeben&rdquo;', rights='Family collection of Jens (Sellighsphire), scans posted on Philaforum (linked, not reproduced); transcriptions, key and reading by Andrew Beling with AI agents'),
     dict(slug='huerta1901', footer_date='December 2026', label='Reyes to Huerta 1901', year='11 May 1901', y=1901.36, place='Mexico City', st='partial', stt='key recovered from the ciphertext alone &middot; partial',
          title='Bernardo Reyes to Victoriano Huerta, with a cipher telegram, 11 May 1901',
@@ -4258,6 +4263,11 @@ PAGES = [
          blurb='Twenty-four cables of the Mexican Treasury during the debt talks with Lamont&rsquo;s bankers, from Mancera, Valladares and Montes de Oca, with the sensitive words moved by one Caesar shift per cable, named by an indicator word typed twice in clear. The shifts were found by trying all twenty-six; fifteen contemporary clear copies agree. The scans are smeared carbons: 633 of 719 cipher words in 21 of the cables come out of the key letter for letter.',
          quote='&ldquo;de todo coraz&oacute;n felic&iacute;tolo por triunfos ha obtenido en arreglos con banqueros&rdquo;',
          rights='Images linked, not reproduced: CEHM-Carso, Fundaci&oacute;n Carlos Slim (Fondo CMLXXV, Luis Montes de Oca); transcription, key and texts by cyphersolver with Claude Opus 5.5 agents'),
+    dict(slug='uiyeoldan1926', footer_date='December 2026', label='On the Heroic Corps 1926', year='30 May 1926', y=1926.41, place='Korea', st='solved', stt='key from adjacent plaintext',
+         title='A cipher message on the Heroic Corps (Uiyeoldan), 30 May 1926',
+         blurb='A page of sums and fractions is a message in Korean: the leader of the Heroic Corps and his men have bombs and will enter Korea about 2 June. It was deciphered in 1926, and the Japanese translation is in the file. The key was rebuilt with its help. 18 of 19 cipher words. Found and deciphered by Bryce Adams.',
+         quote='They enter Korea about 2 June',
+         rights='Text only: the scan of the National Institute of Korean History is linked, not reproduced; key, transcription, reading and translation by Bryce Adams, with Antigravity (Gemini), CC BY 4.0'),
     dict(slug='laredo1926', footer_date='December 2026', label='Laredo letters 1926', year='June&ndash;November 1926', y=1926.7, place='Laredo, Texas', st='partial', stt='key from adjacent plaintext, partial',
          title='The Laredo letters of &ldquo;Chema&rdquo; and &ldquo;Dr. Martines&rdquo;, 1926',
          blurb='Four typed letters from Laredo to the F&eacute;lix D&iacute;az circle encipher names and news by exchanging letters in pairs: five hundred mounted men offered by Carlos Palacios, Robles Dom&iacute;nguez and the Knights of Columbus, and in November risings for &ldquo;Don Fernando&rdquo; in Oaxaca and Chihuahua. Pencil glosses and one letter&rsquo;s own clear version give the key; 58 of 78 cipher words come out letter for letter, and most of the rest are slips of the writer.',
@@ -4567,9 +4577,9 @@ PAGES = [
          rights='National Archives (NARA), RG 64, M1486 roll 83 (public domain); tables by Andrei Aleksandrov and Brice Dudout'),
     dict(slug='figaro1892geo', footer_date='December 2026', label='G&eacute;o in Le Figaro 1892&ndash;1894', year='27 November 1892 to 19 July 1894', y=1892.91, place='Paris', st='partial', stt='key from the ciphertext, partial',
          title='The notices of G&eacute;o in Le Figaro, 1892&ndash;1894',
-         blurb='Fifty-one love notices by one writer, in page and word numbers of a small French dictionary that is not identified: a father who refuses, three visits to the archbishop, a farewell that did not last. 373 of 441 code words; many of them stand only once and were chosen by the sense. Read before by Peter Nutter; this key contributed by Tarruck Wheeler.',
+         blurb='Fifty-one love notices by one writer, in page and word numbers of a small French dictionary that is not identified: a father who refuses, three visits to the archbishop or his office, a farewell that did not last. 373 of 441 code words; many of them stand only once and were chosen by the sense. Read before by Peter Nutter; this key contributed by Tarruck Wheeler.',
          quote='&ldquo;Nos c&oelig;urs se martyrisent l&rsquo;un l&rsquo;autre sans motif.&rdquo;',
-         rights='Text only: Le Figaro, Paris, 1892&ndash;1894, in Didier M&uuml;ller&rsquo;s crops, linked, not reproduced; system and first words by Daniel Navarro Leiva; key, reading and translation by Tarruck Wheeler with Claude, CC BY 4.0 (issue #4792)'),
+         rights='Text only: Le Figaro, Paris, 1892&ndash;1894, in Didier M&uuml;ller&rsquo;s crops, linked, not reproduced; earlier reading by Peter Nutter with Claude; system and first words by Daniel Navarro Leiva; key, reading and translation given here by Tarruck Wheeler with Claude, CC BY 4.0 (issue #4792)'),
     dict(slug='figaro1893rmay', label='R. and May in Le Figaro 1893', year='11&ndash;15 May 1893', footer_date='December 2026', y=1893.36, place='Paris', st='partial', stt='printed code matched, in part',
          title='R. and May in Le Figaro, 11&ndash;15 May 1893',
          blurb='Five numbered personal notices in four-figure groups, written in F.-J. Sittler&rsquo;s printed <em>Dictionnaire abr&eacute;viatif chiffr&eacute;</em> (1879) with the first table numbered 26 and two of Sittler&rsquo;s own digit orders. R. sends May four love notes and explains how to answer in the paper; M. answers in English and French. 137 of 144 cipher words read as sense; seven stay doubtful, among them a twice-used <em>Vive l&rsquo;Empereur</em>.',
@@ -5362,7 +5372,7 @@ PAGES = [
          rights='Manuscript rights: Biblioth&egrave;que nationale de France'),
     dict(slug='rudenschold1792', footer_date='December 2026', label='Rudensch&ouml;ld to Armfelt 1792', year='21 December 1792', y=1792.97, place='Stockholm &rarr; Armfelt', st='partial', stt='key from adjacent plaintext, partial',
          title='Magdalena Rudensch&ouml;ld to Armfelt, Stockholm, 21 December 1792',
-         blurb='Spies all around, papers buried, and a plan of revolution: a letter from the circle around Armfelt. The key comes from sibling letters deciphered at the time; 427 of 473 cipher words. Contributed by Viktor Kvant.',
+         blurb='Spies all around, papers buried, and a plan of revolution: a letter from the circle around Armfelt. The key comes from sibling letters deciphered at the time; 417 of 473 cipher words. Contributed by Viktor Kvant.',
          quote='all the letters that could compromise you',
          rights='Kansallisarkisto, Helsinki, 1430075620, pp. 347&ndash;349 (not reproduced); transcription and reading by Viktor Kvant (PR #3959)'),
     dict(slug='revol1593', label='Nevers to Revol 1593', year='1593', y=1593.51, place='Nevers &rarr; Revol', st='stuck', stt='key applied, not read',
@@ -5924,11 +5934,11 @@ PAGES = [
          blurb='A four-page letter listed on DECODE with no decryption. The 6&times;6 digit-pair key recovered from the ciphertext alone for R1892 was found to fit and applied unchanged; the contemporary clear Dutch under page 1 confirms it and fixes a dozen word signs. Pages 3&ndash;4, written in late May or June 1795, are deciphered except twenty word signs seen once each (95.9% of tokens read as sense under a strict measure): the scattered &eacute;migr&eacute; troops, the ratification of the treaty with France, and the envoys De Sitter and Van Grasveld, identified in Colenbrander&rsquo;s <em>Gedenkstukken</em>.',
          quote='&ldquo;dan zoo zij geen Robespierismus durven te introduceeren&rdquo;',
          rights='Koninklijk Huisarchief, The Hague, via DECODE'),
-    dict(slug='haga1635', footer_date='December 2026', label='Haga at Constantinople 1635', year='1635', y=1635.11, place='Constantinople &rarr; The Hague', st='read', stt='read with known key',
+    dict(slug='haga1635', footer_date='December 2026', label='Haga at Constantinople 1635', year='1635; a leaf, probably January 1632', y=1635.11, place='Constantinople &rarr; The Hague', st='partial', stt='known key applied, partial',
          title='Cornelis Haga in Constantinople, 1635',
-         blurb='The Dutch ambassador wants the Pasha of Buda to raise a false alarm in Hungary, so that its soldiers stay at home and the Emperor cannot use them. Haga&rsquo;s key of 1620, with signs added, gives 406 of 412 cipher words. Contributed by Andrew Beling.',
+         blurb='The Dutch ambassador wants the Pasha of Buda to raise a false alarm in Hungary, so that its soldiers stay at home and the Emperor cannot use them. Haga&rsquo;s key of 1620, with signs added, gives 406 of 412 cipher words. Contributed by Andrew Beling. A leaf in the same cipher, probably of January 1632, has the terms of the Prince of Transylvania for joining the war: 295 of 324 cipher words, contributed by minimumnz.',
          quote='to raise a false alarm in Hungary',
-         rights='Nationaal Archief, The Hague, 1.01.02, inv. 6902 (public domain); transcription, reading and translation by Andrew Beling (PR #4220)'),
+         rights='Nationaal Archief, The Hague, 1.01.02, inv. 6902 (public domain); transcription, reading and translation by Andrew Beling (PR #4220), and of the leaf of 1632 (inv. 6901) by minimumnz (issue #4929), CC BY 4.0'),
     dict(slug='hereditary1796', label='Hereditary Prince 1796', year='1796', y=1796.2, place='Berlin &rarr; Prince Frederik', st='solved', stt='solved',
          title='The Hereditary Prince of Orange from Berlin, 12 March 1796',
          blurb='DECODE R2239, a despatch in a numbered word-list code: each group takes a whole entry, chosen letters of it, or the entry cut at the front or back. The list was recovered by aligning the adjacent record R2237 with its contemporary decipherment, and completed from Colenbrander&rsquo;s 1906 print of the letter&rsquo;s body used as a crib. The opening paragraph, which the print leaves out, is decrypted here.',
@@ -6120,9 +6130,9 @@ PAGES = [
          rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653/2, public PDF, linked in Sources (no scan shown); transcription, column order and reading by Craig Vander Galien with AI tools (PR #2005)'),
     dict(slug='rossia1920', label='Chicherin to Litvinov, ROSSIA 1920', year='1920', y=1920.12, place='Moscow &rarr; Copenhagen', st='partial', stt='key recovered, partial',
          title='Thirty-three ROSSIA telegrams to Litvinov, Moscow to Copenhagen, 1920',
-         blurb='Thirty-three Soviet radio telegrams of February to May 1920 (and a related fragment), copied by Polish intercept stations and filed unread: a single columnar transposition of Russian in Latin letters, with column orders recovered from the ciphertext alone or matched across telegrams. The Daily Herald, Lansbury and Kropotkin; Niessel&rsquo;s recruiting in Germany and the Kleinmichel circle; a ship from Murmansk; whether John Reed can be exchanged; a new peace offer to Japan. 2,173 of 4,177 cipher words are deciphered (52.0%); the rest needs another witness of the same telegrams.',
+         blurb='Thirty-three Soviet radio telegrams of February to May 1920 (and two more that are decoded, not read), copied by Polish intercept stations and filed unread: a single columnar transposition of Russian in Latin letters, with column orders recovered from the ciphertext alone or matched across telegrams. The Daily Herald, Lansbury and Kropotkin; Niessel&rsquo;s recruiting in Germany and the Kleinmichel circle; a ship from Murmansk; whether John Reed can be exchanged; a new peace offer to Japan. 2,173 of 4,177 cipher words are deciphered (52.0%); the rest needs another witness of the same telegrams.',
          quote='&ldquo;Lansbury presses especially for paper.&rdquo;',
-         rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653, public PDFs; transcriptions, column orders and readings by Craig Vander Galien with AI tools (PR #1890), and of 6281 by Lance Skarada with Antigravity (Gemini) (issue #4755)'),
+         rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653, public PDFs; transcriptions, column orders and readings by Craig Vander Galien with AI tools (PR #1890), and of 6281 and 6278 by Lance Skarada with Antigravity (Gemini) (issues #4755 and #4757)'),
     dict(slug='trud1920', footer_date='December 2026', label='Soviet TRUD radiograms 1920', year='Jun&ndash;Jul 1920', y=1920.5, place='Soviet field staffs, as copied in Poland', st='partial', stt='external key matched, partial',
          title='Soviet TRUD radiograms, June&ndash;July 1920 (12th Army and 1st Cavalry Army)',
          blurb='Two Soviet field radiograms of the summer of 1920, copied by Polish radio intelligence and written in digit pairs for Russian letters (the TRUD cipher). The table comes from the Polish cipher office&rsquo;s pencil decipherment of another TRUD message; these older messages write every number one higher. 60 of 84 cipher words are deciphered (71.4%) in three dispatches, and two further sheets are decoded but not read: an order from the 12th Army staff to report trophy returns by noon on 1 July, and a report of the 1st Cavalry Army staff that a unit has occupied Gorodishche, Andruseev and Sinev. Nowik quoted the order and passages of the report in Polish in 2004.',
@@ -6643,6 +6653,26 @@ PAGES = [
          blurb='Two telegrams from the papers of the Mexican finance minister Limantour, in a private code of dictionary words. Vincent Johansson found the decode sheet of the time for the one to Paris: all 14 code words, asking about talks on a railway merger and fearing that the Speyer bank is hiding something. In the one to Marienbad, on selling Mexican dollars to Russia for its coinage, 6 of 15 code words have a value, and it is not read.',
          quote='&ldquo;Mexican Government are willing to protect them and will give subvention&rdquo;',
          rights='Text only: the CEHM-Carso images (CDLIV.2a.1905.9.44, visor.cehm.org.mx) are linked, not reproduced; key table and alignment by Vincent Johansson (issue #2975)'),
+    dict(slug='js61verse1849', footer_date='December 2026', label='Icelandic scribes&rsquo; notes 1781&ndash;1850', year='1781, 1849 and about 1850', y=1849.0, place='Iceland', st='solved', stt='known alphabets matched and applied',
+         title='A verse and two names in cipher: three Icelandic scribes&rsquo; notes, 1781 to about 1850',
+         blurb='An Icelandic scribe ends a verse about a maiden in numbers. Two others sign in runes and in Greek letters. 22 of 23, 3 of 3 and 6 of 6 cipher words; many signs have look-alikes, and the sense decides between them. Contributed by Andrew Beling, with AI agents.',
+         quote='Mark&uacute;s finna f&yacute;sti sn&oacute;t',
+         rights='Landsb&oacute;kasafn &Iacute;slands, Reykjav&iacute;k, on handrit.is (images linked, not reproduced); transcriptions, readings and translations by Andrew Beling with AI agents (PR #4922)'),
+    dict(slug='bl244journal1902', footer_date='December 2026', label='Five Paris newspaper notices 1892&ndash;1902', year='22 July 1892 to 4 October 1902', y=1892.55, place='Paris', st='solved', stt='five keys recovered from the ciphertext alone',
+         title='Five secret notices in Le Journal and Gil Blas, Paris, 1892 to 1902',
+         blurb='Five unconnected private messages in newspaper columns, each in its own cipher: thanks for a gift, a name-day, a meeting at the post office in the rue Bleue, two cases of measles, a month in Caluire. Three are complete; Kibuqqu (11 of 14 words) and K. L. (5 of 7) are deciphered in part. Contributed by Bryce Adams; this project had deciphered one of them before.',
+         quote='Colette [attend] H&eacute;l&egrave;ne jeudi 3 heures',
+         rights='Le Journal and Gil Blas, Biblioth&egrave;que nationale de France, on Gallica (linked, not reproduced); transcriptions, keys, readings and translations by Bryce Adams with Antigravity (Gemini) (issue #4918, CC BY 4.0)'),
+    dict(slug='liesepostcard1905', footer_date='December 2026', label='Liese&rsquo;s postcard to Hans 1905', year='about 1905 (undated)', y=1905.0, place='Germany', st='solved', stt='key recovered from the ciphertext alone',
+         title='Liese&rsquo;s postcard to Hans in numbers, about 1905',
+         blurb='On a German picture postcard Liese writes in numbers that they must have a sweet little boy like that one day, and goes on in plain words: but not soon. The alphabet starts at 2. 9 of 10 words; the name Fritz is likely but not sure. Key by this project; full copy and a correction by Tarruck Wheeler.',
+         quote='Einen solchen s&uuml;szen Buben m&uuml;ssen wir mal haben',
+         rights='Tobias Schr&ouml;del collection, HCPortal cryptogram 1013 (scan linked, not reproduced); transcription by Tarruck Wheeler with Claude (issue #4925, CC BY 4.0)'),
+    dict(slug='gretlpostcard1905', footer_date='December 2026', label='Gretl&rsquo;s postcard to Hans 1905', year='about 1905 (undated)', y=1905.0, place='Germany', st='solved', stt='key recovered from the ciphertext alone',
+         title='Gretl&rsquo;s postcard &ldquo;Sehnsucht&rdquo; to Hans in numbers, about 1905',
+         blurb='Gretl opens with &ldquo;Dear Hans&rdquo; and closes with &ldquo;many greetings and kisses&rdquo; in numbers, on a German picture postcard called Longing. The vowels are 1 to 5 and the consonants follow. All 9 words. Key by this project; full copy by Tarruck Wheeler.',
+         quote='Viele Gruse u. Kuse, deine Gretl',
+         rights='Tobias Schr&ouml;del collection, HCPortal cryptogram 1053 (scan linked, not reproduced); transcription by Tarruck Wheeler with Claude (issue #4925, CC BY 4.0)'),
     dict(slug='turel7269', label='Cl&eacute;ment to Aim&eacute;e Turel', year='undated', footer_date='December 2026', y=1905.0, place='? &rarr; Le Versoud', st='solved', stt='key from the ciphertext',
          title='Postcard from Cl&eacute;ment to Aim&eacute;e Turel at Le Versoud, undated',
          blurb='An undated French postcard, printed in 2007 in the Belgian magazine Cartafana Canard as a puzzle, with ten digits and letters standing for ten letters and the rest in clear. A guessed opening gave a first key, and a search on the last lines alone with a French letter model recovered all ten values; 66 of 68 words read: Cl&eacute;ment will soon speak to Aim&eacute;e in person and sends her a wagonful of kisses.',
@@ -8427,6 +8457,10 @@ IMAGES['puebla1506'] = None
 IMAGES['comenius1655'] = ('comenius1655_lead.jpg', 'The cipher sentence of 4 August 1655 as printed by Patera', 'A. Patera, Jana Amosa Komensk&eacute;ho korrespondence (Praha 1892), p. 182, via the Internet Archive (bub_gb_xnVMAAAAYAAJ)')
 IMAGES['lopehurtado1520'] = None
 IMAGES['loud1880'] = None
+IMAGES['gretlpostcard1905'] = None
+IMAGES['liesepostcard1905'] = None
+IMAGES['bl244journal1902'] = None
+IMAGES['js61verse1849'] = None
 IMAGES['ferducci1532'] = None
 IMAGES['fouad1912'] = None
 IMAGES['huyson1547'] = None
@@ -8908,6 +8942,8 @@ IMAGES['gobernacion1873dec10'] = None
 IMAGES['leon1922'] = None
 IMAGES['servin1923'] = None
 IMAGES['hacienda1930'] = None
+IMAGES['uiyeoldan1926'] = None
+IMAGES['parkyeonghyo1900'] = None
 IMAGES['laredo1926'] = None
 IMAGES['hacienda1928'] = None
 IMAGES['mendez1926'] = None

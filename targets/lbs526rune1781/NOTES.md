@@ -42,6 +42,16 @@ Each place, with its alternatives and where they were seen, is in `doubts.tsv`. 
 
 In each case only one shape gives the name.
 
+## Transcription doubts
+
+All places are in `doubts.tsv`; the "transcription" below is the blind copy.
+- ᚮ or ᛂ (2 places) - read: ᚮ; checked: image, decode, transcription; ᛂ gives *jen*.
+- ᚿ or ᛚ (3 places) - read: ᚿ; checked: image, decode, transcription; ᛚ gives *jól*.
+- ᛑ or ᛐ (2 places) - read: ᛑ; checked: image, decode, transcription; ᛐ gives *Gutmund*.
+- ᛁ or ᛏ (1.1) - read: ᛁ; checked: image, decode, transcription; ᛏ gives *tón*.
+- ᚵ, ᚴ, ᚠ or ᚦ (2.1) - read: ᚵ; checked: image, decode, transcription; only ᚵ gives the name.
+- the loop-foot staff or ᛒ (2.8) - read: s; checked: image, decode, transcription; the value comes from Lbs 2121 4to, and ᛒ gives *Guðmundb*.
+
 ## Remaining gaps
 - None in the reading. If the Lbs 2121 value is not accepted for the loop-foot staff, sign 2.8 is a hole (blocker: no-key-material; no rune row printed or in this manuscript lists the shape).
 

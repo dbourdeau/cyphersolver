@@ -40,6 +40,14 @@ Each place, with its alternatives and where they were seen, is in `doubts.tsv`. 
 - the first sign of word 1, Ι or l (2 places);
 - the runes ᚮ or ᛂ, and ᚿ or ᛚ (2 places each): ᛂ and ᛚ give "jens" and "jóls".
 
+## Transcription doubts
+
+All places are in `doubts.tsv`; the "transcription" below is the blind copy.
+- ν or r (4 places) - read: ν; checked: image, decode, transcription; a Latin r gives no word.
+- ω, ο or a (2 places, word 3) - read: ω on 2v, ο on 4v; checked: image, decode, transcription; a gives *san*.
+- Ι or l (2 places) - read: Ι; checked: image, decode, transcription; l gives *lón*.
+- ᚮ or ᛂ, and ᚿ or ᛚ (2 places each) - read: ᚮ and ᚿ; checked: image, decode, transcription; the others give *jens* and *jóls*.
+
 ## Remaining gaps
 - None in the reading. Whether the writer is Jón Jónsson Borgfirðingur, as the record guesses, is not settled by the note.
 

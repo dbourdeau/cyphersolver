@@ -1,6 +1,6 @@
 # ramirez1876: Lt. Col. Francisco M. Ramírez, Tula de Tamaulipas, to the Minister of War, January to April 1876
 
-Status: **read in part, open avenues** (232 of 279 cipher words = 83.2% exact; the sense of all six telegrams is clear except for one passage of 19 letters).
+Status: **read in part, open avenues** (232 of 279 cipher words = 83.2% exact; the sense of all six telegrams is clear except for one passage of 17 letters).
 Key state: recovered.
 
 Catalogue 13026. Transcription, key and reading by Tarruck Wheeler with Claude (issue #4766, 28 December 2026, CC BY 4.0).

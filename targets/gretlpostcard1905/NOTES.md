@@ -16,9 +16,15 @@ The key and the first reading come from this project's hunt of 21 December 2026 
 
 ## Checks
 
-`python targets/gretlpostcard1905/decode.py --test` (from the repository root) writes decryption.txt and tries the other keys of the same kind: 2,400 keys, every order of the vowels with every start of the consonants. The order of the consonants is settled: the best key with another start scores -159, the ones with b = 6 score -78 to -88. The order of the vowels is not settled by the score: a e i o u (-87.5) is fifth, behind four other orders. It rests on the plain alphabetical order and on the words (only this order gives lieber, Hans, deine, viele).
+`python targets/gretlpostcard1905/decode.py --test` (from the repository root) writes decryption.txt and tries the other keys of the same kind: 2,400 keys, every order of the vowels with every start of the consonants. The order of the consonants is settled: the best key with another start scores -159, and the five best keys all have b = 6 and score -78 to -88. The order of the vowels is not settled by the score: a e i o u (-87.5) is fifth, behind four other orders. It rests on the plain alphabetical order and on the words: lieber, Hans, deine and viele need a = 1, e = 2, i = 3, and u, gruse and kuse need u = 5; no o occurs on the card, so o = 4 is what is left.
 
-An AI agent of the review compared every number with the [scan](https://api.hcportal.eu/media/3219/cpc_--_____empty-02_pic.jpg). The contributor gives the first number of the second line as 21.2.2.13.2 (*veele*). The scan has 21.3.2.13.2, *viele*: the second number has the form of the other 3s of that line, not of the 2 beside it. The mark over the single 5 is the bow that German handwriting puts over u. No person has checked the numbers. The card is in a private collection; no image is copied here.
+An AI agent of the review compared every number with the [scan](https://api.hcportal.eu/media/3219/cpc_--_____empty-02_pic.jpg). The contributor gives the first word of the second line as 21.2.2.13.2 (*veele*). The scan has 21.3.2.13.2, *viele*: the second number has the form of the other 3s of that line, not of the 2 beside it. The mark over the single 5 is the bow that German handwriting puts over u. No person has checked the numbers. The card is in a private collection; no image is copied here.
+
+## Transcription doubts
+
+- second number of line 2 - read: 3 (*viele*); checked: image, decode, transcription; the contributor has 2 (*veele*). The sign has the form of the other 3s of the line, not of the 2 beside it.
+- mark over the single 5 (line 2) - read: 5, u; checked: image, decode; it is the bow that German handwriting puts over u.
+- 1 in *Hans* (line 1) - read: 1; checked: image, decode, transcription; faint on a raised curl of the border, says the contributor.
 
 ## Remaining gaps
 

@@ -88,7 +88,7 @@ All 36 notices: 392 code words, 309 sure, 54 doubtful, 29 open. A notice is call
 
 - 48309, 28 August 1886 - read: 3 as the third figure; checked: image, decode; the figure is damaged on the scan, and the 3 was chosen for the sense (pardonner), so the word counts as a hole.
 - 66115, 13 July 1886 - read: 66115; checked: image, decode (tendresse), transcription; the second 6 is worn. The earlier copy has 65115. The same number stands clearly on 28 August 1886.
-- 1342, 23 October 1881 - read: 1342; checked: image; page 342, word 1. The other years have *hôtel* as word 2 on that page (34202), so one of the two numbers is a slip, or the word stands there twice; *hôtel* counts as doubtful in 1881.
+- 1342, 23 October 1881 - read: 1342; checked: image, decode; page 342, word 1. The other years have *hôtel* as word 2 on that page (34202), so one of the two numbers is a slip, or the word stands there twice; *hôtel* counts as doubtful in 1881.
 
 ## Remaining gaps
 

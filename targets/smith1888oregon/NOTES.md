@@ -1,4 +1,4 @@
-# Joseph F. Smith ("Mack") and the First Presidency: three code telegrams on money for Oregon, May 1888 (catalogue 13063)
+# Joseph F. Smith ("Mack") and the church leaders in Salt Lake City: three code telegrams on money for Oregon, May 1888 (catalogue 13063)
 
 Status: already solved (29 Dec 2026). Each telegram has a translation of the time in the same collection. 105 of 106 code words read. **No person has checked this work.**
 

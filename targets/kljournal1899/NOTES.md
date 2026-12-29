@@ -13,7 +13,7 @@ Letters 1, 3, 5 ... give the first half of the text; letters 2, 4, 6 ..., read f
 
 ## Why the rule is right
 
-The rule has nothing to choose. It gives *deux rougeoles* at the start and *ne pouvoir venir* at the end, 26 of the 35 letters. The middle gives *ccsdniar*. Read as *crains de* it needs one letter changed (c for e) and another order, so these two words are not counted.
+The rule has nothing to choose. It gives *deux rougeoles* at the start and *ne pouvoir venir* at the end, 27 of the 35 letters. The middle gives *ccsdniar*. Read as *crains de* it needs one letter changed (c for e) and another order, so these two words are not counted.
 
 ## Checked in the review (29 December 2026)
 
