@@ -1,22 +1,24 @@
 #!/usr/bin/env python3
-"""Apply key.tsv to transcription.txt and check counts against words.tsv and reading.md.
+"""Apply key.tsv to transcription.txt and check counts against words.tsv and key.tsv.
 
     python3 decode.py           writes decryption.txt (mechanical key output, unedited)
-    python3 decode.py --check   verifies decryption.txt, words.tsv, and reading.md
+    python3 decode.py --check   verifies decryption.txt, words.tsv, and key.tsv sign counts
 """
-import pathlib, re, sys
+import collections, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 
 
 def load_key():
     key = {}
+    counts = {}
     for line in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines()[1:]:
         if not line.strip():
             continue
         cols = line.split("\t")
         key[cols[0]] = cols[1]
-    return key
+        counts[cols[0]] = int(cols[3])
+    return key, counts
 
 
 def decode_token(tok, key):
@@ -62,7 +64,7 @@ def norm(s):
 
 
 def main():
-    key = load_key()
+    key, key_counts = load_key()
     entries = load_transcription()
     out_lines = ["# Mechanical output of key.tsv on transcription.txt (geometric cipher signs in CAPITALS; plain letters/expansions in lowercase)."]
     cur = None
@@ -94,7 +96,7 @@ def main():
 
     total_words = 0
     total_holes = 0
-    cipher_signs = 0
+    sign_obs = collections.Counter()
     for (loc, toks, dec), r in zip(decoded, rows):
         wid, r_loc, r_toks, r_dec, r_read, r_n, r_h = r[:7]
         if (loc, toks, dec) != (r_loc, r_toks, r_dec):
@@ -104,11 +106,19 @@ def main():
         h = int(r_h)
         total_words += n
         total_holes += h
-        cipher_signs += sum(1 for ch in toks if ch in key)
+        for ch in toks:
+            if ch in key:
+                sign_obs[ch] += 1
         if h == 0 and norm(dec) != norm(r_read):
             print(f"unmarked difference at {wid}: dec={dec} vs read={r_read}")
             bad = True
 
+    for sign, expected in key_counts.items():
+        if sign_obs[sign] != expected:
+            print(f"key.tsv count mismatch for {sign}: observed={sign_obs[sign]} vs key.tsv={expected}")
+            bad = True
+
+    cipher_signs = sum(sign_obs.values())
     frac = (total_words - total_holes) / total_words
     print(f"all: {total_words} cipher words, {cipher_signs} geometric cipher signs, {total_holes} strict holes, {total_words - total_holes}/{total_words} ({frac:.3f})")
     sys.exit(1 if bad else 0)

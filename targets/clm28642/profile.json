@@ -20,7 +20,7 @@
     "source": "No contemporary decipherment found; the BSB catalogue (Hauke 1986) prints only the opening and closing lines."
    },
    "length": {
-    "tokens": 111,
+    "tokens": 108,
     "distinct": 10,
     "unit": "symbols",
     "measured": true,
@@ -29,8 +29,9 @@
    "transcription": {
     "by": "llm from images",
     "source": "BSB MDZ open IIIF scan bsb00138536_00025 (1315 x 1733 px native).",
+    "corrections": 3,
     "image_quality": "good",
-    "notes": "Two blind model readings of f. Xr agree on all 33 active cipher words and all 10 geometric signs; one scribe-expuncted sign on line 16 is excluded."
+    "notes": "33 active cipher words (108 geometric signs; one scribe-expuncted sign on L16 excluded). Zoomed side-by-side crops corrected two early misreadings of plain gothic forms (W25 st ligature = ista; W29 plain a-macron = caream) and recoded the doubtful initial glyph of W15 (L09) as '?'. Remaining doubtful signs: W05 (L01) blotted initial ⊤ (28/33 = 84.8% image-only beside 29/33 = 87.9% strict key-alone), W04 (L01) slashed glyph, W11 (L06) omitted '+', W15 (L09) initial glyph with upper-left diagonal stroke open between uncial d (domini) and h (homini), and W27 (L16) two-legged arch before T."
    }
   }
  ],
@@ -68,10 +69,11 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Andrew Beling (ajbeling) directed the research with AI agents. No person has compared the signs with the image.",
+  "human_role": "Andrew Beling (ajbeling) directed the research with AI agents. Reviewer feedback pointed to the plain st ligature in W25, plain a-macron in W29, and the upper-left stroke on W15, which were then verified on zoomed crops.",
   "tools": [
    "decode.py (this folder)",
-   "replay.py (this folder)"
+   "replay.py (this folder)",
+   "control.py (this folder)"
   ],
   "models": [
    "AI agents"
@@ -83,13 +85,13 @@
   {
    "date": "2026-12-29",
    "kind": "transcription",
-   "what": "Two blind AI readings of BSB scan bsb00138536_00025 agreed on all 33 active cipher words and all six scribal anomalies.",
+   "what": "Transcribed all 33 active cipher words from BSB scan bsb00138536_00025; two early AI passes missed plain gothic st in W25 (ista) and plain a-macron in W29 (caream) and read W15's initial glyph as plain Δ, which zoomed 3x comparison crops subsequently corrected (3 token corrections; 108 geometric signs + 3 '?' glyphs).",
    "result": "worked"
   },
   {
    "date": "2026-12-29",
    "kind": "reading",
-   "what": "Recovered all 10 geometric sign values from repeated words and Latin sermon syntax (each sign attested 2 to 21 times across distinct words); 27 of 33 cipher words match mechanically (26/33 excluding blotted duplex).",
+   "what": "Recovered all 10 geometric sign values from repeated words and Latin sermon syntax (each sign attested 2 to 22 times across distinct words); 29 of 33 cipher words (87.9%) match mechanically (28 of 33, 84.8%, image-only excluding blotted duplex; 4 strict holes: W04, W11, W15, W27).",
    "result": "partial",
    "technique": [
     "repeat/pattern analysis",
@@ -103,7 +105,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 183 read tokens, 28 types, la-letters: reading -2.143; random keys -6.088 (z 7.7, p 0.005); shuffled refit -3.207 (z 10.3); annealer power -3.005. Verdict: pass. Fixed-plain 10-sign permutation control (n = 2000, clear letters held fixed): z = 6.33, 0/2000 exceedances.",
+   "what": "Statistical validation (docs/_validate.py): 193 read tokens, 28 types, la-letters: reading -2.153; random keys -6.093 (z 7.8, p 0.005); shuffled refit -3.190 (z 15.4); annealer power -2.792. Verdict: pass. Fixed-plain 10-sign permutation control (control.py, n = 2000, clear letters held fixed): real -2.1526, null mean -4.7985, sd 0.5044, max -3.0521, z = 5.25, 0/2000 exceedances.",
    "result": "worked"
   }
  ],
@@ -112,16 +114,16 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "All 10 geometric signs were derived directly from the 33 enciphered words on f. Xr without any key sheet or contemporary decipherment; every sign is confirmed by at least two distinct Latin words.",
-  "key_evidence": "All 10 signs repeat 2 to 21 times across distinct words (e.g. claui/clauus/clauis, stimuli, sapientum/sapientes/sapientiam, uerba/uerbi/uerbum, comodum, possem, predicationis, haberem, indiget, ieremiam) and yield continuous grammatical Latin matching Ecclesiastes 12:11, James 1:5, and Jeremiah 1:6-7.",
+  "key_evidence": "All 10 signs repeat 2 to 22 times across distinct words (e.g. claui/clauus/clauis, stimuli, sapientum/sapientes/sapientiam, uerba/uerbi/uerbum, comodum, ista, caream, possem, predicationis, haberem, indiget, ieremiam) and yield continuous grammatical Latin matching Ecclesiastes 12:11, James 1:5, and Jeremiah 1:6-7.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.818,
+  "fraction_read": 0.879,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 27 of 33 cipher words exact (6 strict holes for scribal slips/corruption; 26 of 33 if blotted duplex is also excluded)",
+  "fraction_read_source": "decode.py --check: 29 of 33 cipher words exact (87.9%; 4 strict holes: W04, W11, W15, W27); 28 of 33 (84.8%) image-only excluding blotted initial ⊤ of W05 duplex",
   "verification": [
    "key confirms",
    "statistical test"
@@ -148,23 +150,13 @@
    },
    {
     "item": "W15 [homini] (L09)",
-    "blocker": "too-short",
-    "detail": "Initial Δ (=i) written for h in hōi (cf. hōies L11)."
-   },
-   {
-    "item": "W25 [###] (L15)",
-    "blocker": "too-short",
-    "detail": "Crisp ink reads Δ A V (=iua), corrupt for expected ista or Tuscan medieval Latin dua."
+    "blocker": "illegible",
+    "detail": "Doubtful initial glyph: triangular base with an upper-left diagonal stroke not present on Δ, resembling plain uncial d (domini uerba), whereas syntax (tanto fortius ea retinet) and hōies (L11) favour h (homini)."
    },
    {
     "item": "W27 [predicare] (L16)",
     "blocker": "too-short",
     "detail": "Two-legged arch resembling n before final T instead of plain r."
-   },
-   {
-    "item": "W29 [caream] (L16)",
-    "blocker": "too-short",
-    "detail": "Final Δ̄/Ā (=im/um) written instead of V̄ (=am)."
    }
   ],
   "texts": [
@@ -177,43 +169,44 @@
     "translation": "translation.md",
     "language": "la",
     "state": "read in part",
-    "read_share": 0.818,
+    "read_share": 0.879,
     "cipher_words": 33,
-    "holes": 6,
+    "holes": 4,
+    "cipher_markup": "CAPS",
     "floor_used": false,
     "summary": "A 14th-century Northern Italian Dominican sermon preface (prothema) on Ecclesiastes 12:11 comparing the words of the wise to goads and nails, with 33 key words partially enciphered in a 10-sign geometric alphabet.",
-    "note": "Strict key-alone count: 27 of 33 cipher words exact (6 strict holes); 26 of 33 if blotted initial ⊤ of duplex is excluded; 32 of 33 transparent in context."
+    "note": "Strict key-alone count: 29 of 33 cipher words exact (87.9%; 4 strict holes: W04, W11, W15, W27); image-only count: 28 of 33 (84.8%) excluding blotted initial ⊤ of W05 duplex. Doubtful signs listed in NOTES.md include W05 (blotted ⊤) and W15 (initial glyph with upper-left stroke open between uncial d for domini and h for homini)."
    }
   ],
   "validation": {
    "date": "2026-12-29",
    "model": "la-letters",
    "file": "validation.tsv",
-   "tokens": 183,
+   "tokens": 193,
    "types": 28,
-   "tokens_per_type": 6.54,
-   "score": -2.143,
+   "tokens_per_type": 6.89,
+   "score": -2.153,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -6.088,
-     "sd": 0.511,
-     "max": -4.599,
-     "z": 7.7,
+     "mean": -6.093,
+     "sd": 0.508,
+     "max": -4.607,
+     "z": 7.8,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.207,
-     "sd": 0.103,
-     "max": -3.053,
-     "z": 10.3,
+     "mean": -3.19,
+     "sd": 0.068,
+     "max": -3.121,
+     "z": 15.4,
      "p": 0.1429
     }
    },
-   "power": -3.005,
+   "power": -2.792,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.143; polyphony 0.0; 0 unread tokens left out; annealer on real text from random start reached -3.005"
+   "notes": "claimed per-occurrence score -2.153; polyphony 0.0; 0 unread tokens left out; annealer on real text from random start reached -2.792; fixed-plain 10-sign control (control.py, n=2000): z=5.25, 0/2000 exceedances"
   }
  }
 }
