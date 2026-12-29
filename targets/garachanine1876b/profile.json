@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "target": "garachanine1876b",
+ "title": "Milutin Garašanin's secret letter No. 2 on Serbian military preparations and the Berlin meeting (16/28 April 1876, Academy of Athens 180532)",
+ "documents": [
+  {
+   "id": "180532",
+   "read": "read",
+   "shelfmark": "Academy of Athens (KEINE), Rizos Rangavis Family Archive (2. 27 ΑΡ/Αλ1), Folder 32-02, 0058-0065 (item 180532)",
+   "date": "1876-04-16 (Old Style; 1876-04-28 New Style)",
+   "year": 1876,
+   "country": "Serbia",
+   "route": "Milutin Garašanin (Grocka, Serbia) -> Athens contact (filed in A. R. Rangavis papers)",
+   "language": "French",
+   "pages": 8,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment or clear copy found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1377,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_180532.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academy of Athens Digital Library open PDF (digitallibrary.academyofathens.gr/archive/item/180532), rendered locally for study",
+    "corrections": 14,
+    "image_quality": "good",
+    "notes": "Transcribed diplomatically and audited against an independent blind pass on pp. 5L, 6, and 7 (82.8% adjusted word / 93.2% adjusted token agreement before correcting first-pass errors)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": true,
+   "note": "Subscript occurrence indices 2, 3, 4 distinguish repeated letters of LEXICOGRAPHIE STRATEGIQUE; p. 1 carries the explicit shift indicator '2r : a'."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "garachanine1876a",
+  "summary": "24-token monoalphabetic substitution on 24-letter French (omitting k, w) built from LEXICOGRAPHIE STRATEGIQUE at Shift 9 (a -> r2, l -> j), announced by the manuscript indicator '2r : a'."
+ },
+ "conditions": {
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the Academy of Athens screen and verification workflow; AI agents recovered the key phrase and shift ciphertext-only, transcribed, and verified the text.",
+  "tools": [
+   "decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "gemini"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched Academy of Athens digital repository, DECODE, and web literature; no prior reading located.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Downloaded public 8-page PDF of item 180532 from digitallibrary.academyofathens.gr.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Recovered Shift 9 (a -> r2) of the 24-token LEXICOGRAPHIE STRATEGIQUE phrase from bare ciphertext; confirmed by the tiny manuscript indicator '2r : a' under Grozca on p. 1.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Blind second transcription of pp. 5L, 6, and 7 by a separate AI agent confirmed the key and corrected three first-pass word misreadings plus writer-slip normalizations.",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1377 tokens, 24 types, fr-modern order 4: reading -2.092 per letter; random keys -7.929 (z 8.6); key annealed onto shuffled ciphertext best -4.492 (mean -4.579, z 34.4); annealer on the real text -2.092. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "fr-modern", "file": "validation.tsv", "tokens": 1377, "types": 24, "tokens_per_type": 57.38, "score": -2.092, "nulls": {"random keys": {"n": 200, "mean": -7.929, "sd": 0.675, "max": -6.316, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.579, "sd": 0.072, "max": -4.492, "z": 34.4, "p": 0.1429}}, "power": -2.092, "verdict": "pass", "notes": "claimed per-occurrence score -2.092; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.092"}, 
+  "class": "read",
+  "key": "recovered",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "transcription_180532.txt with key.tsv: 228 of 228 cipher words (1377 tokens), 0 holes",
+  "fraction_read_unit": "words",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [],
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Recovered the 24-token LEXICOGRAPHIE STRATEGIQUE substitution table at Shift 9 (a -> r2) from the bare ciphertext; corroborated by the manuscript shift indicator '2r : a'.",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "found item 180532 in the Academy of Athens digital repository, recovered Shift 9 of LEXICOGRAPHIE STRATEGIQUE ciphertext-only, transcribed and verified with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "180532",
+    "label": "Letter No. 2 (Grocka, 16/28 April 1876)",
+    "transcription": "transcription_180532.txt",
+    "decryption": "decryption_180532.txt",
+    "reading": "reading_180532.md",
+    "translation": "translation_180532.md",
+    "state": "read",
+    "language": "French",
+    "cipher_words": 228,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Garašanin warns Athens against premature action, recalls the 1866-69 Candia precedent, reports Serbian artillery/loan readiness (4-6 weeks), promises funding for border uprisings, and warns of possible Austrian occupation authorized at Berlin."
+   }
+  ],
+  "notes": "All 227 cipher words read (0 holes). Sibling shifts of the same key phrase are in garachanine1876a (Shift 16) and garachanine1876c (Shift 19)."
+ }
+}

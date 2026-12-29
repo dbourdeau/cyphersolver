@@ -1,0 +1,211 @@
+{
+ "schema_version": 1,
+ "target": "garachanine1876a",
+ "title": "Milutin Garašanin's secret letters No. 1 and No. 3 on Serbian–Greek war coordination (April–May 1876, Academy of Athens 180517 and 180548)",
+ "documents": [
+  {
+   "id": "180517",
+   "read": "read",
+   "shelfmark": "Academy of Athens (KEINE), Rizos Rangavis Family Archive (2. 27 ΑΡ/Αλ1), Folder 32-02, 0051-0055 (item 180517)",
+   "date": "1876-04-09 (Old Style; 1876-04-21 New Style)",
+   "year": 1876,
+   "country": "Serbia",
+   "route": "Milutin Garašanin (Grocka, Serbia) -> Athens contact (filed in A. R. Rangavis papers)",
+   "language": "French",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment or clear copy found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1237,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_180517.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academy of Athens Digital Library open PDF (digitallibrary.academyofathens.gr/archive/item/180517), rendered locally for study",
+    "corrections": 13,
+    "image_quality": "good",
+    "notes": "Transcribed diplomatically and audited against an independent blind pass on pp. 1 and 5 (89.2% raw word / 97.4% token agreement before resolving slips); 1 ink blot obscures the final sign of elle[s] on p. 1."
+   }
+  },
+  {
+   "id": "180548",
+   "read": "read",
+   "shelfmark": "Academy of Athens (KEINE), Rizos Rangavis Family Archive (2. 27 ΑΡ/Αλ1), Folder 32-02, 0072-0074 (item 180548)",
+   "date": "1876-04-24 / 1876-05-09",
+   "year": 1876,
+   "country": "Serbia",
+   "route": "Milutin Garašanin (Grocka, Serbia) -> Athens contact (filed in A. R. Rangavis papers)",
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment or clear copy found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 532,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_180548.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academy of Athens Digital Library open PDF (digitallibrary.academyofathens.gr/archive/item/180548), rendered locally for study",
+    "corrections": 4,
+    "image_quality": "good",
+    "notes": "Transcribed diplomatically with inline occurrence digits 2/3 and audited against an independent blind pass on pp. 1, 2R, and 3 (95.1% adjusted word / 99.1% adjusted token agreement)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": true,
+   "note": "Occurrence indices 2, 3, 4 (subscript in 180517, inline in 180548) distinguish repeated letters of the 24-letter key phrase LEXICOGRAPHIE STRATEGIQUE."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "garachanine1876b",
+  "summary": "24-token monoalphabetic substitution on 24-letter French (omitting k, w) built from the key phrase LEXICOGRAPHIE STRATEGIQUE with occurrence digits 2, 3, 4, set at Shift 16 (a -> a, l -> r)."
+ },
+ "conditions": {
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the Academy of Athens screen and verification workflow; AI agents recovered the key phrase ciphertext-only, transcribed, and verified the texts.",
+  "tools": [
+   "decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "gemini"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched Academy of Athens digital repository, DECODE, and web literature; no prior reading located.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Downloaded public PDFs of items 180517 (5 pp.) and 180548 (3 pp.) from digitallibrary.academyofathens.gr.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Recovered the 24-token cipher alphabet from the phrase LEXICOGRAPHIE STRATEGIQUE (with occurrence digits 2, 3, 4) rotated to Shift 16 (a -> a) directly from the bare ciphertexts.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Blind second transcription of 180517 pp. 1 & 5 and 180548 pp. 1, 2R & 3 by a separate AI agent confirmed the key and corrected first-pass misreadings and silent normalizations.",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1768 tokens, 24 types, fr-modern order 4: reading -2.198 per letter; random keys -7.856 (z 7.7); key annealed onto shuffled ciphertext best -4.65 (mean -4.677, z 108.4); annealer on the real text -2.198. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "fr-modern", "file": "validation.tsv", "tokens": 1768, "types": 24, "tokens_per_type": 73.67, "score": -2.198, "nulls": {"random keys": {"n": 200, "mean": -7.856, "sd": 0.732, "max": -4.984, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.677, "sd": 0.023, "max": -4.65, "z": 108.4, "p": 0.1429}}, "power": -2.198, "verdict": "pass", "notes": "claimed per-occurrence score -2.198; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.198"}, 
+  "class": "read",
+  "key": "recovered",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9969,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "180517: 222/223 cipher words (1 ink-blot hole); 180548: 99/99 cipher words; combined 321/322",
+  "fraction_read_unit": "words",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "180517 p. 1 L21 final sign of elle[s]",
+    "blocker": "illegible",
+    "detail": "Dark ink blot / paper loss obscures the final cipher letter (e = s)."
+   }
+  ],
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Recovered the 24-token LEXICOGRAPHIE STRATEGIQUE substitution table at Shift 16 (a -> a) from the bare ciphertexts; no contemporary decipherment exists.",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "found items 180517 and 180548 in the Academy of Athens digital repository, recovered the key phrase ciphertext-only, transcribed and verified with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "180517",
+    "label": "Letter No. 1 (Grocka, 9/21 April 1876)",
+    "transcription": "transcription_180517.txt",
+    "decryption": "decryption_180517.txt",
+    "reading": "reading_180517.md",
+    "translation": "translation_180517.md",
+    "state": "read",
+    "language": "French",
+    "cipher_words": 223,
+    "holes": 1,
+    "read_share": 0.9955,
+    "summary": "Garašanin reports his return to Belgrade, his briefing to Prince Milan, Serbian mobilization, distrust of the Greek consul in Belgrade, and the need to await Belgrade's signal."
+   },
+   {
+    "doc": "180548",
+    "label": "Letter No. 3 (Grocka, 24 April / 9 May 1876)",
+    "transcription": "transcription_180548.txt",
+    "decryption": "decryption_180548.txt",
+    "reading": "reading_180548.md",
+    "translation": "translation_180548.md",
+    "state": "read",
+    "language": "French",
+    "cipher_words": 99,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Garašanin reports the Serbian change of ministry, explains his resignation from official cooperation with the new government, and asks that future letters go directly to Grocka."
+   }
+  ],
+  "notes": "Two letters sharing the exact Shift 16 (a -> a) table of LEXICOGRAPHIE STRATEGIQUE. Sibling shifts are in garachanine1876b (Shift 9) and garachanine1876c (Shift 19)."
+ }
+}

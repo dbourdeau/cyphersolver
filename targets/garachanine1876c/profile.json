@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "garachanine1876c",
+ "title": "Milutin Garašanin's secret letter No. 4 on military preparations and the Berlin Conference (6/18 May 1876, Academy of Athens 180569)",
+ "documents": [
+  {
+   "id": "180569",
+   "read": "read",
+   "shelfmark": "Academy of Athens (KEINE), Rizos Rangavis Family Archive (2. 27 ΑΡ/Αλ1), Folder 32-02, 0080-0082 (item 180569)",
+   "date": "1876-05-06 (Old Style; 1876-05-18 New Style)",
+   "year": 1876,
+   "country": "Serbia",
+   "route": "Milutin Garašanin ('Gabriel', Grocka, Serbia) -> Athens contact (filed in A. R. Rangavis papers)",
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment or clear copy found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 221,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_180569.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academy of Athens Digital Library open PDF (digitallibrary.academyofathens.gr/archive/item/180569), rendered locally for study",
+    "corrections": 12,
+    "image_quality": "good",
+    "notes": "Transcribed diplomatically and audited in full against an independent blind pass covering all 33 cipher words across all 3 pages; retains the writer's systematic t (= j) for i on pp. 1-2R and off-table slip o3 in E3r2sepqo3."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": true,
+   "note": "Inline occurrence indices 2, 3, 4 distinguish repeated letters of LEXICOGRAPHIE STRATEGIQUE; writer uses t (= j) for i on pp. 1-2R."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "garachanine1876a",
+  "summary": "24-token monoalphabetic substitution on 24-letter French (omitting k, w) built from LEXICOGRAPHIE STRATEGIQUE at Shift 19 (a -> o, l -> u), with inline digits 2, 3, 4."
+ },
+ "conditions": {
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the Academy of Athens screen and verification workflow; AI agents recovered Shift 19 ciphertext-only, transcribed, and verified all 33 cipher words.",
+  "tools": [
+   "decode.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "gemini"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched Academy of Athens digital repository, DECODE, and web literature; no prior reading located.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Downloaded public 3-page PDF of item 180569 from digitallibrary.academyofathens.gr.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Tested all 24 shifts of the recovered LEXICOGRAPHIE STRATEGIQUE key phrase; Shift 19 (a -> o) resolved the bare cipher words cleanly.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Blind second transcription of all 33 cipher words by a separate AI agent confirmed Shift 19, uncovered the writer's systematic t (= j) for i on pp. 1-2R, and confirmed the off-table slip E3r2sepqo3.",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 220 tokens, 21 types, fr-modern order 4: reading -2.597 per letter; random keys -6.726 (z 6.1); key annealed onto shuffled ciphertext best -3.567 (mean -3.688, z 7.0); annealer on the real text -3.356. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "fr-modern", "file": "validation.tsv", "tokens": 220, "types": 21, "tokens_per_type": 10.48, "score": -2.597, "nulls": {"random keys": {"n": 200, "mean": -6.726, "sd": 0.679, "max": -4.913, "z": 6.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.688, "sd": 0.156, "max": -3.567, "z": 7.0, "p": 0.1429}}, "power": -3.356, "verdict": "pass", "notes": "claimed per-occurrence score -2.597; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.356"}, 
+  "class": "read",
+  "key": "recovered",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9697,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "transcription_180569.txt with key.tsv: 32 of 33 cipher words (1 off-table writer slip E3r2sepqo3)",
+  "fraction_read_unit": "words",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "180569 p. 3 L16 final proper name E3r2sepqo3",
+    "blocker": "illegible",
+    "detail": "Writer penned off-table token o3 (slip for e3=o) and omitted second i in expected Olivier (cf. Letters No. 1 and No. 2); counted as 1 hole."
+   }
+  ],
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Recovered Shift 19 (a -> o) of the 24-token LEXICOGRAPHIE STRATEGIQUE substitution table from the bare ciphertext; no contemporary decipherment exists.",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "found item 180569 in the Academy of Athens digital repository, recovered Shift 19 of LEXICOGRAPHIE STRATEGIQUE ciphertext-only, transcribed and verified with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "180569",
+    "label": "Letter No. 4 (Grocka, 6/18 May 1876)",
+    "transcription": "transcription_180569.txt",
+    "decryption": "decryption_180569.txt",
+    "reading": "reading_180569.md",
+    "translation": "translation_180569.md",
+    "state": "read",
+    "language": "French",
+    "cipher_words": 33,
+    "holes": 1,
+    "read_share": 0.9697,
+    "summary": "Garašanin ('Gabriel') reports forwarding letters to the colonel and Nasco (in Pest), nearing completion of Serbian military preparations and provisioning, and the weight of the Berlin Conference."
+   }
+  ],
+  "notes": "32 of 33 cipher words read (97.0%, 1 hole on writer-garbled proper name E3r2sepqo3). Sibling shifts in garachanine1876a (Shift 16) and garachanine1876b (Shift 9)."
+ }
+}
