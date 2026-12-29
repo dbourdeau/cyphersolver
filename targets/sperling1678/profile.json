@@ -470,6 +470,15 @@
    ],
    "what": "Five cipher lines of 00008L (61 numbers) compared with transcription_5519.txt and key.tsv: numbers and key output reproduced here (equal to decryption_5519.txt); his shape alternatives (144/147, 157/159, 10/16, 132/137) not checked against the scan; no change (issue #2349, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount of the letters of 8 and 10 July 1678 after Daniel Bourdeau's decision in PR #4889: a word that the chancery wrote over the cipher counts as read. 40 of 40 (37 by the key alone) and 39 of 41 (35). No key value, transcription or reading changed; no image opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -664,11 +673,12 @@
     "translation": "translation_16780708.txt",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.925,
+    "read_share": 1.0,
     "cipher_words": 40,
-    "holes": 3, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 37 of 40 cipher words come whole from the key (36 before 27 = st, issue #4268); letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 0, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 37 of 40 cipher words come whole from the key (36 before 27 = st, issue #4268); letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
     "floor_used": false,
     "summary": "The enemy means to hinder the haymaking and take cattle; he takes every horse in the country to mount his foot, and will march for Kristianstad as soon as his party is back. Sperling asks for iron and lead.",
+    "note": "40 of 40 (rule of PR #4889): 37 by the key alone (0.925) and three words that the chancery wrote on this letter (hindra, boskap, fotfolcket). recount_2026-12-30.py; no image opened for the recount.",
     "clear_markup": "⟨⟩"
    },
    {
@@ -680,11 +690,12 @@
     "translation": "translation_16780710.txt",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.854,
+    "read_share": 0.951,
     "cipher_words": 41,
-    "holes": 6, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 35 of 41 cipher words come whole from the key (34 before 121 = p, issue #4268); letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 2, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 35 of 41 cipher words come whole from the key (34 before 121 = p, issue #4268); letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
     "floor_used": false,
     "summary": "Sperling forbids the country people to carry their hay and corn to Landskrona as the Danes demand; Malmö has food for six months but ready money for hardly three.",
+    "note": "39 of 41 (rule of PR #4889): 35 by the key alone (0.854) and four words that the chancery wrote above the numbers of 00011L (utgå, sådane, och, att). Open: een (only in the writer's correction of 17 July) and präst (by the sense only). recount_2026-12-30.py; no image opened for the recount.",
     "clear_markup": "⟨⟩"
    },
    {
