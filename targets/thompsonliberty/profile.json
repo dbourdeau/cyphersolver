@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "target": "thompsonliberty",
+ "title": "\"Official Cipher of the Confederate States Army 1861-1865\": typed copy of a Vigenère table with the key \"Liberty or death\", attributed by the copy itself to M. Jeff Thompson; key only",
+ "documents": [
+  {
+   "id": "unc-01566-f1-p52-56",
+   "shelfmark": "Wilson Special Collections Library, UNC-Chapel Hill, Meriwether Jeff Thompson Papers #01566, folder 1, pages 52 to 56 of the scan",
+   "date": "undated copy; its title says 1861-1865",
+   "year": "unknown",
+   "country": "Confederate States",
+   "language": "English",
+   "pages": 5,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The sheet gives the clear text of its own worked example, \"Send more ammunition\".",
+    "partial": false
+   },
+   "length": {
+    "tokens": 18,
+    "distinct": 11,
+    "unit": "letters",
+    "measured": false,
+    "file": "example.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans supplied free of charge by the Wilson Special Collections Library; not reproduced",
+    "notes": "The 18 letters are the worked example of the sheet, not a message. Two AI-agent readings of each table: p. 53, 676 of 676 cells the same; p. 55, 665 of 676. 14 cells of p. 55 are marked doubtful or lost."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Ordinary Vigenère table with a repeating key phrase, and a second table shifted by one place with no key. A key only; no message in it is known.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "notes": "Row Y, column R of the p. 53 table is written o where the rule gives p."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The sheet itself gives the key, the directions and the clear text of its example.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout obtained the scans from the library and directed the work. AI agents did the rest. No person has checked the readings against the images.",
+  "tools": [],
+  "models": [
+   "Claude agents (version not recorded)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "The table, key phrase, directions and example of p. 53, the provenance note of p. 54 and the second table of p. 55 copied from the scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Second AI-agent reading of both tables, made without opening the earlier one: p. 53 the same in 676 of 676 cells, p. 55 in 665 of 676. The 11 other cells differ only by a doubt mark.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "The typed example compared with both tables: 17 of 18 letters follow p. 53 (the 17th is typed h, the table gives p), none follows p. 55.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "recovered",
+  "method": "not applicable",
+  "method_basis": "A key sheet that gives its own key, directions and worked example. There is no message in it to read.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the key sheet itself, an undated typed copy that attributes the cipher to M. Jeff Thompson; its maker is unknown"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Brice Dudout, with Claude agents: the key sheet found in scans supplied by the Wilson Special Collections Library, UNC-Chapel Hill"
+   }
+  ],
+  "key_file": [
+   "key.txt",
+   "table_p53.tsv",
+   "table_p55.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "unc-01566-f1-p52-56",
+    "label": "Key sheet, undated copy",
+    "transcription": [
+     "key.txt",
+     "table_p53.tsv",
+     "table_p55.tsv",
+     "example.tsv"
+    ],
+    "language": "en",
+    "state": "not prose",
+    "summary": "A Vigenère table with the key \"Liberty or death\", directions and one worked example, and a second table shifted by one place. The copy attributes the cipher to M. Jeff Thompson.",
+    "note": "A key sheet, not a message."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 cells of the p. 55 table",
+    "blocker": "illegible",
+    "detail": "Eight cells u or n, one o, one w, one m and one y doubtful; two cells lost at the torn corner."
+   }
+  ]
+ }
+}
