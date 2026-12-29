@@ -1,6 +1,6 @@
-# The Amgueddfa Cymru Peithynen ("Caniad y Gog i Meirionydd")
+# The Amgueddfa Cymru Meirionnydd Peithynen (People's Collection Wales item 24328)
 
-Amgueddfa Cymru – Museum Wales (*People's Collection Wales*, item 24328). Nine four-sided wooden staves carved in a variant of Iolo Morganwg's *Coelbren y Beirdd* and read bottom to top, holding Lewis Morris's 18th-century poem *Caniad y Gog i Feirionydd* (*Morwynion Glan Meirionydd*). Ten fully legible faces across the nine staves are transcribed here; bracketed letters mark every departure from the literal key output.
+Amgueddfa Cymru – Museum Wales (*People's Collection Wales*, item 24328). Plain Welsh carved in a 19th-century variant of Iolo Morganwg's published *Coelbren y Beirdd* alphabet (Davies 1804; Taliesin Williams 1840), not a cipher. Nine four-sided wooden staves ordered bottom to top carry Lewis Morris's 18th-century song *Caniad y Gog i Feirionydd* (*Morwynion Glan Meirionydd*). Ten fully legible faces across the nine staves are transcribed here; bracketed letters mark the four departures from a clean image-alone transliteration (49 of 53 words = 92.5% exact from the image alone).
 
 ## Reading
 
