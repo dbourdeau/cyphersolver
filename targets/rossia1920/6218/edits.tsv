@@ -1,0 +1,9 @@
+copy	page	raw_token	action	grid_result	reason
+s9	p042	doqusk (raw 22), scogeo (raw 24)	mask_len6	?????	Malformed 6-letter groups strictly masked to ?????.
+s9	p042	????? (raw 35, L5c2 .....)	expand_gap2	????? ?????	Dotted dropout on p. 42 L5c2 spans 2 five-letter groups (10 cells, ct 170..179; global #1 of 160 positions on exact cells: 708/761).
+s9	p042	(before raw 58 ondne, L7c7)	insert_gap1	?????	One unmarked 5-letter group skipped before ondne (ct 290..294; global #1 of 160 positions on both lp4 and exact cells).
+s9	p043	ieecoe (raw 70, L1c1)	mask_len6	?????	Malformed 6-letter group strictly masked to ?????.
+s9	p043-p044	????? etetq (raw 86-87, p. 44 L1c1-2)	midpoint_rejoin	?????	Sheet III repeats anchor group etetq (raw 85) after dashes; 1 five-letter group was lost between etetq and oatli across the 100-word break (ct 435..439; global #1 of 160 on lp4 and exact cells).
+s9	p044	tnaoef (raw 116, L4c4)	mask_len6	?????	Malformed 6-letter group strictly masked to ?????.
+s9	p044	????? (raw 120, L4c8 .....)	keep_gap1	?????	Single 5-letter dotted dropout before cqpii (ct 600..604; global #1 of 160 on lp4 and exact cells).
+s9	p044	????? ????? (raw 156-157, L8c8-9 ----- ---)	expand_outage23	????? x 23	Late-wire radio outage drawn across L8c8-9 spans 23 five-letter groups = 115 cells before rmtio (ct 780..894, blanking cols 7, 17, 18), plus 1 trailing '?' cell after oienl (ct 935) to reach indicator 5936 = 936 cells (39 x 24).

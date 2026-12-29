@@ -1,0 +1,9 @@
+# 406 · Chicherin → Litvinov (25 February 1920)
+
+> msk = nr 1481 gr 188 25-2 1350 = litvinowi ff representant russe copenhagen = numero deux cent soixante-huit rossia tri shest vosem tri vosem
+
+удовлетворения [?интересов] обоих. [?Абзац]. Думаем, что Финляндия напрашивается на [предложение], чтобы [связаться] с Польшей. Лучше подождём; [если] [?Финляндия] этого хочет, пусть полезет сама. [?Абзац]. Болгария не [член] Антанты. […] тоже […] предлагать. Абзац. [?Польша], видимо, [выступит] как протектор [других] национальностей. Надо широко разглашать [выступление] [?Советской] [?Украины] и её мирные предложения [?Польше]. Абзац. [?Сообщите] Коппу для извещения […] комиссия [скоро] поедет в [?Германию]; во [главе] её Сокольников. Абзац. Переговоры с Макеевым и [?Шмелевым] [ведут] Лежава и Розовский. От всех остальных они изолированы. [?Сегодня] правление [?Центросоюза] постановило [послать] [?делегатами] Красина, Ногина, [?Хинчука] и [?Розовского] в [дополнение] к вам. [?Огласите] это. Абзац. Мисс [?Гаррисон] [пробралась] нелегально, и две [недели] шаталась по местным [советам] и [красноармейским] частям. Её наблюдения [самые] [благоприятные] и интересные. [?Получилось] [очень] […] Она видела [действительность] без [?официозного] сопровождения.
+
+> = [tri] shest vosem tri vosem 25 fevrier 1920 numero 406 = tchitcherine stop St 11. stop 25/II stop 17,45 stop sierz. Podlacha
+
+> Square brackets mark every word not standing whole and exact on the single Station 11 manuscript (44 of 128 cipher words: 40 repaired words plus 4 unread `[…]` spans totaling 18 cells; 84 of 128 cipher words exact under `replay.py` `measure()`). `[?]` marks every capitalized repaired word, repaired proper name, and multi-letter repair; `[…]` marks unread spans (`ct` at 191:193, `oi` at 197:199, `gcrmpra` at 374:381, and `horcstv` at 779:786). The telegram opens mid-sentence, continuing a preceding dispatch (series 267).

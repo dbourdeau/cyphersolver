@@ -1,0 +1,10 @@
+copy	page	raw_token	action	grid_result	reason
+s10	p084	svlyt..ekise (raw 41-77)	drop	(omitted)	37 groups superseded by Station 10 retransmission on p. 85 filling p. 84's three '1 gr. br.' blanks.
+s10	p085	ikxdk..rkkhi (raw 78-81)	drop	(omitted)	4-group aborted false start of groups 79-82 on p. 85 row 1.
+s10	p085	gkios kssek moa.. (raw 82-84)	drop	(omitted)	3-group overlap with p. 84 groups 29-31 before continuing from sulya.
+s10	p085	(after aohus, active g127)	pad_groups	?????x4	20-cell radio dropout at group boundary 635:20 (4 groups, slots 15-16); strictly pinned at +-1 group.
+s10	p086	(after patpm, active g165)	pad_group	?????	5-cell radio dropout at group boundary 825:5 (1 group, slot 21); pinned by col 7 words.
+s10	p086	(after aitne, active g181)	pad_groups	?????x5	25-cell radio dropout at group boundary 905:25 (5 groups, slot 23); pinned to the single cell by final group ikrox.
+s22	p130	etta / fk / loti / edho (raw 10,28,61,62)	mask	?????	Four malformed 2- or 4-letter groups masked to ????? (Station 10 supplies full 5-letter groups).
+s22	p130	(after rbobs, raw 71)	pad_groups	?????x2	Two omitted groups (hoeix hooey on Station 10) padded so ktnlk aligns at slot 74.
+s22	p130-131	(after emrus, raw 76)	pad_groups	?????x114	Station 22 broke off at group 76 (02:05, 'przeszkody'); padded with 114 ????? groups to 192.
