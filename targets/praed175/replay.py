@@ -73,7 +73,5 @@ def reading():
             read_w = "[######]"
         elif wid == "W35":
             read_w = "[######]"
-        elif wid == "W59":
-            read_w = "[####]"
         by_fol.setdefault(fol, []).append(read_w)
     return {k: " ".join(v) for k, v in by_fol.items()}

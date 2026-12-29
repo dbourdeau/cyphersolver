@@ -1,6 +1,6 @@
 # Translation
 
-English summary translation of the Latin pharmacological passages containing all 96 enciphered drug and ingredient names on Frankfurt am Main, UB, Ms. Praed. 175, ff. 22r–30v. Bracketed words mark the eleven strict holes.
+English summary translation of the Latin pharmacological passages containing all 96 enciphered drug and ingredient names on Frankfurt am Main, UB, Ms. Praed. 175, ff. 22r–30v. Bracketed words mark the eight strict holes.
 
 ## f. 22r
 - Oil of **sweet almonds** (*amigdalis dulcibus*) soothes roughness of the throat and lungs.
@@ -9,12 +9,12 @@ English summary translation of the Latin pharmacological passages containing all
 - Confection of **quinces** (*citonys*) made with its juice arouses appetite.
 - Julep of **jujubes** (*juiubarum*) helps roughness of the chest and cough. Take 100 large, plump **jujubes**.
 - Syrup of the juice of **sorrel** (*acetose*) helps bilious fevers and inflammation of the stomach.
-- Method for sour syrup of plums: take juice of **[sour]** (*[acetosorum]*) pomegranates, 1 pound each; give with **cold** (*frigida*) water or **snow** (*niuis*) water.
+- Method for sour syrup of plums: take juice of **sour** (*acetosorum*) pomegranates, 1 pound each; give with **cold** (*frigida*) water or **snow** (*niuis*) water.
 
 ## f. 22v
 - Oil of **hazelnuts** (*auilanis*) helps arthritic pain and nerve pain; prepared like oil of **almonds** (*amigdalarum*).
 - Oil of **flaxseed** (*lini*) helps spasm and softens stiffness of the nerves.
-- Oil of **gourd** (*cucurbite*) seed, **watermelon** (*citrulorum*) seed, and **melon** (*melonum*) seed helps inflamed fevers.
+- Oil of **gourd** (*cucurbite*) seed, **watermelon** (*citrullorum*) seed, and **melon** (*melonum*) seed helps inflamed fevers.
 
 ## f. 23r
 - Confection of **camphor** (*camphora*) lozenges for fevers with intense inflammation and violent thirst.
@@ -31,13 +31,13 @@ English summary translation of the Latin pharmacological passages containing all
 ## f. 24v
 - Good lohoch for consumptive patients: take white **poppy** (*papaueris*), spodium, toasted flaxseed.
 - Confection of **Chinese rhubarb** (*raued* seni), helpful for chronic **[###]** and **[###]** obstruction, ruined complexion, and jaundice: take **rhubarb** (*raued*) seni, eupatorium juice, wormwood juice, 1 dram each.
-- Confection of **asafoetida** (*asa*), helpful for chronic and periodic fevers: take **asafoetida** (*ase*), pepper, myrrh, dried rue leaves, 4 drams each.
+- Confection of **asafoetida** (*assa*), helpful for chronic and periodic fevers: take **asafoetida** (*asse*), pepper, myrrh, dried rue leaves, 4 drams each.
 
 ## f. 25r
 - Confection of **diarhodon** (*diarodon*) lozenges, of great benefit for chronic fevers.
 - Pills of **rhubarb** (*reubarbara*) for chronic fevers: take **Chinese rhubarb** (*raued seni*) 3 drams, licorice juice, wormwood juice, mastic, 1 dram each.
 - Confection of **anise** (*aniso*) lozenges, good for chronic fever and regulating the liver.
-- Method for a julep for burning fevers: take 4 pounds of **water** (*aque*) of **[infusion]** of **roses** (*rosarum*) and 4 pounds of sugar.
+- Method for a julep for burning fevers: take 4 pounds of **water** (*aque*) of **infusion** (*infusionis*) of **roses** (*rosarum*) and 4 pounds of sugar.
 
 ## f. 25v
 - Syrup of **poppy** (*papauere*) for dry cough and consumption: take white and black **poppy** (*papaueris*), 60 drams each.
@@ -52,7 +52,7 @@ English summary translation of the Latin pharmacological passages containing all
 - Decoction of **[sticados]** for phlegmatic fevers and joint pain.
 - Confection of **[spodium]** lozenges for acute inflamed fevers.
 - Confection of **sandalwood** (*sandalis*) lozenges for inflamed fevers and thirst.
-- Pills of **sarcocolla** (*sarcocolla*), which are **[###]** laxative pills drawing out phlegm: take 3 drams of **sarcocolla**; dissolve the **sarcocolla** in rose water.
+- Pills of **sarcocolla** (*sarcocolla*), which are **other** (*alie*) laxative pills drawing out phlegm: take 3 drams of **sarcocolla** (*sarcocolle*); dissolve the **sarcocolla** (*sarcocolla*) in rose water.
 
 ## f. 27r
 - Sagapenum pills for **paralysis** (*paralisim*), softening, spasm, and joint pain.

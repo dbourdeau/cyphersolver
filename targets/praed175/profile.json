@@ -20,7 +20,7 @@
     "source": "A contemporary rubricator wrote red interlinear glosses over 32 of the 96 enciphered headings/words; the other 64 words are unglossed."
    },
    "length": {
-    "tokens": 257,
+    "tokens": 256,
     "distinct": 5,
     "unit": "symbols",
     "measured": true,
@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "UB Frankfurt open IIIF scans (manifest 4540766, ff. 14r and 22r-30v, 1500 px wide).",
     "image_quality": "good",
-    "notes": "Two blind model readings of all 18 folios reconciled on full-page scans and zoomed crops; 96 cipher words (32 glossed, 64 unglossed)."
+    "notes": "Fresh blind sign-by-sign re-copy of f. 14r and all 18 recipe pages (ff. 22r-30v) reconciled on 3x grayscale and red-channel zooms; 96 cipher words (32 glossed, 64 unglossed; 256 vowel cipher signs). Five read words carry doubtful signs listed in NOTES.md (W06, W10, W15, W17, W32), giving 83/96 (86.5%) from the image alone beside 88/96 (91.7%) exact."
    }
   }
  ],
@@ -69,7 +69,7 @@
    "key from archive"
   ],
   "attack": "published key",
-  "human_role": "Andrew Beling (ajbeling) directed the research with AI agents. No person has compared the signs with the images.",
+  "human_role": "Andrew Beling (ajbeling) directed the research with AI agents. Maintainer review checked ff. 24v and 26v against the scans.",
   "tools": [
    "decode.py (this folder)",
    "replay.py (this folder)"
@@ -93,7 +93,7 @@
   {
    "date": "2026-12-29",
    "kind": "transcription",
-   "what": "Two blind AI readings of all 18 folios (ff. 22r-30v) identified 96 cipher words (32 glossed, 64 unglossed) and applied the f. 14r key mechanically.",
+   "what": "Fresh blind sign-by-sign re-copy of all 18 folios (ff. 22r-30v) identified 96 cipher words (32 glossed, 64 unglossed; 256 vowel cipher signs) and applied the f. 14r key mechanically, closing W09, W45, and W59.",
    "result": "partial"
   },
   {
@@ -103,7 +103,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 630 read tokens, 27 types, la-letters: reading -2.996; random keys -5.681 (z 5.0, p 0.005); shuffled refit -3.234 (z 4.5); annealer power -2.730. Verdict: pass.",
+   "what": "Statistical validation (docs/_validate.py): 657 read tokens, 27 types, la-letters: reading -2.962; random keys -5.679 (z 5.2, p 0.005); shuffled refit -3.280 (z 6.3); annealer power -2.783. Verdict: pass.",
    "result": "worked"
   }
  ],
@@ -112,15 +112,15 @@
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Applied the manuscript's own f. 14r five-vowel apothecary-weight key sheet mechanically to all 96 enciphered words on ff. 22r-30v (64 unglossed, 32 with period red rubricator glosses).",
-  "key_evidence": "The f. 14r key sheet reproduces all 32 red rubricator glosses (except three scribal slips and two paint-obliterated headings) and yields 58 of 64 unglossed Latin pharmacological terms matching Pseudo-Mesue's Antidotarium.",
+  "key_evidence": "The f. 14r key sheet reproduces all 32 red rubricator glosses (except three scribal slips and two paint-obliterated headings) and yields 61 of 64 unglossed Latin pharmacological terms matching Pseudo-Mesue's Antidotarium.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.885,
+  "fraction_read": 0.917,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 85 of 96 cipher words exact from the f. 14r key (82 of 96 image-only; 93 of 96 identified including glossed/minor-slip words)",
+  "fraction_read_source": "decode.py --check: 88 of 96 cipher words exact from the f. 14r key (83 of 96, 86.5%, image-only excluding 5 doubtful-sign words W06, W10, W15, W17, W32; 93/96 confirmed with glosses; 94/96 identified)",
   "verification": [
    "key confirms",
    "contemporary decipherment",
@@ -130,31 +130,31 @@
    "date": "2026-12-29",
    "model": "la-letters",
    "file": "validation.tsv",
-   "tokens": 630,
+   "tokens": 657,
    "types": 27,
-   "tokens_per_type": 23.33,
-   "score": -2.996,
+   "tokens_per_type": 24.33,
+   "score": -2.962,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -5.681,
-     "sd": 0.536,
-     "max": -4.289,
-     "z": 5.0,
+     "mean": -5.679,
+     "sd": 0.524,
+     "max": -4.335,
+     "z": 5.2,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.234,
-     "sd": 0.053,
-     "max": -3.181,
-     "z": 4.5,
+     "mean": -3.28,
+     "sd": 0.051,
+     "max": -3.224,
+     "z": 6.3,
      "p": 0.1429
     }
    },
-   "power": -2.73,
+   "power": -2.783,
    "verdict": "pass",
-   "notes": "Known period key sheet on f. 14r; claimed per-occurrence score -2.996; polyphony 0.0; 0 unread tokens left out; annealer on real text from random start reached -2.730"
+   "notes": "Known period key sheet on f. 14r; claimed per-occurrence score -2.962; polyphony 0.0; 0 unread tokens left out; annealer on real text from random start reached -2.783"
   },
   "provenance": "contributed",
   "credits": [
@@ -178,11 +178,6 @@
     "detail": "Scribal slip omitting -c-/-co (reads persis); glossed persico in red."
    },
    {
-    "item": "W09 [acetosorum] (f. 22r)",
-    "blocker": "too-short",
-    "detail": "Scribal slip omitting consonant c at line break (reads aetosorum)."
-   },
-   {
     "item": "W34 [###] (f. 24v)",
     "blocker": "illegible",
     "detail": "Corrupt/opaque string eEirEs before antiquas (Mesue expects febres)."
@@ -190,27 +185,17 @@
    {
     "item": "W35 [###] (f. 24v)",
     "blocker": "illegible",
-    "detail": "Corrupt/opaque string eEirOs before opilationem (Mesue expects epatis/iecoris)."
-   },
-   {
-    "item": "W45 [infusionis] (f. 25r)",
-    "blocker": "too-short",
-    "detail": "Scribal slip omitting/fusing s in -si- (reads infuionis)."
+    "detail": "Corrupt/opaque string eEirEs before opilationem (matches W34; Mesue expects epatis/iecoris)."
    },
    {
     "item": "W55 [sticados] (f. 26v)",
     "blocker": "illegible",
-    "detail": "Cipher signs buried under heavy opaque red paint smear; glossed sticados."
+    "detail": "Heavy red paint smear covers heading (s, I, A, and ascender of d visible through paint/red channel; rest obscured); glossed sticados."
    },
    {
     "item": "W56 [spodio] (f. 26v)",
     "blocker": "illegible",
-    "detail": "Cipher signs buried under heavy opaque red paint smear; glossed spodio."
-   },
-   {
-    "item": "W59 [###] (f. 26v)",
-    "blocker": "illegible",
-    "detail": "Corrupt/opaque string IriO between pille and solutiue."
+    "detail": "Heavy red paint smear covers heading (s, p, O, d, and I/i stroke visible through paint/red channel; final sign obscured); glossed spodio."
    },
    {
     "item": "W67 [ranis] (f. 27r)",
@@ -238,12 +223,12 @@
     "translation": "translation.md",
     "language": "la",
     "state": "read in part",
-    "read_share": 0.885,
+    "read_share": 0.917,
     "cipher_words": 96,
-    "holes": 11,
+    "holes": 8,
     "floor_used": false,
     "summary": "Ninety-six enciphered Latin pharmacological and botanical terms (64 unglossed, 32 glossed in red) across 18 pages of Pseudo-Mesue antidotary recipes, using the five-vowel apothecary-weight key sheet on f. 14r.",
-    "note": "Strict mechanical key-alone count: 85 of 96 cipher words exact (88.5%; 82/96 = 85.4% image-only before settling three flattened ℥ signs); 93 of 96 (96.9%) identified including glossed slips, red-smeared titles, and three transparent single-letter slips."
+    "note": "Strict mechanical key-alone count: 88 of 96 cipher words exact (91.7%; 83/96 = 86.5% image-only excluding five doubtful-sign words W06, W10, W15, W17, W32); 93 of 96 (96.9%) confirmed with glosses; 94 of 96 (97.9%) identified including unglossed single-letter slip W67."
    }
   ]
  }

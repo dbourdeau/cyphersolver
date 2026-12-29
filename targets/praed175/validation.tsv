@@ -1,5 +1,5 @@
 # model: la-letters
-# source: transcription.txt with key.tsv (f. 14r key); 85 exact cipher words (clear letters + 5 apothecary vowel signs)
+# source: transcription.txt with key.tsv (f. 14r key); 88 exact cipher words (clear letters + 5 apothecary vowel signs)
 A	a
 plain_m	m
 I	i
@@ -19,7 +19,7 @@ plain_u	u
 plain_s	s
 A	a
 plain_m	m
-I	i
+plain_i	i
 plain_g	g
 plain_d	d
 A	a
@@ -60,6 +60,16 @@ plain_t	t
 O	o
 plain_s	s
 E	e
+A	a
+plain_c	c
+E	e
+plain_t	t
+O	o
+plain_s	s
+O	o
+plain_r	r
+plain_u	u
+plain_m	m
 plain_f	f
 plain_r	r
 I	i
@@ -82,7 +92,7 @@ I	i
 plain_s	s
 A	a
 plain_m	m
-I	i
+plain_i	i
 plain_g	g
 plain_d	d
 A	a
@@ -108,7 +118,8 @@ plain_c	c
 plain_i	i
 plain_t	t
 plain_r	r
-plain_u	u
+U	u
+plain_l	l
 plain_l	l
 O	o
 plain_r	r
@@ -248,8 +259,10 @@ E	e
 plain_d	d
 A	a
 plain_s	s
+plain_s	s
 A	a
 A	a
+plain_s	s
 plain_s	s
 E	e
 plain_d	d
@@ -288,6 +301,16 @@ A	a
 plain_q	q
 U	u
 E	e
+plain_i	i
+plain_n	n
+plain_f	f
+U	u
+plain_s	s
+I	i
+plain_o	o
+plain_n	n
+plain_i	i
+plain_s	s
 plain_r	r
 O	o
 plain_s	s
@@ -382,6 +405,10 @@ O	o
 plain_l	l
 plain_l	l
 A	a
+A	a
+plain_l	l
+plain_i	i
+E	e
 plain_s	s
 A	a
 plain_r	r
@@ -391,7 +418,7 @@ plain_c	c
 O	o
 plain_l	l
 plain_l	l
-A	a
+E	e
 plain_s	s
 A	a
 plain_r	r
@@ -507,7 +534,7 @@ plain_b	b
 U	u
 plain_s	s
 A	a
-U	u
+plain_u	u
 E	e
 plain_l	l
 plain_a	a
@@ -623,7 +650,7 @@ plain_r	r
 U	u
 plain_m	m
 plain_j	j
-plain_u	u
+U	u
 plain_n	n
 plain_i	i
 plain_p	p

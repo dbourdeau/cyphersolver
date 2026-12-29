@@ -1,6 +1,6 @@
 # Reading
 
-Latin sentences containing all 96 enciphered pharmacological words across Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Praed. 175, ff. 22r–30v (excerpts from Pseudo-Mesue's *Antidotarium*). Enciphered words are printed in CAPITALS; the eleven words with scribal slips, red-paint obliteration, or corrupt sequences are bracketed (`[WORD]` or `[###]`) and counted as holes on the strict mechanical measure. Standard medieval Latin abbreviations in the clear prose are expanded silently; `(...)` marks clear recipe instructions omitted between cipher words.
+Latin sentences containing all 96 enciphered pharmacological words across Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Praed. 175, ff. 22r–30v (excerpts from Pseudo-Mesue's *Antidotarium*). Enciphered words are printed in CAPITALS; the eight words with scribal slips, red-paint obliteration, or corrupt sequences are bracketed (`[WORD]` or `[###]`) and counted as holes on the strict mechanical measure. Standard medieval Latin abbreviations in the clear prose are expanded silently; `(...)` marks clear recipe instructions omitted between cipher words.
 
 ## f. 22r
 
@@ -16,7 +16,7 @@ Julep JUIUBARUM ualet asperitate pectoris et tussi (...) Recipe JUIUBARUM magnar
 
 Syropus de succo ACETOSE confert febribus colericis et inflammationi stomachi.
 
-Modus syrupi acetosi de prunis (...) et succi granatorum [acetosorum] ana libram unam (...) et da cum aqua FRIGIDA uel aqua NIUIS.
+Modus syrupi acetosi de prunis (...) et succi granatorum ACETOSORUM ana libram unam (...) et da cum aqua FRIGIDA uel aqua NIUIS.
 
 ## f. 22v
 
@@ -24,7 +24,7 @@ Oleum de AUILANIS confert dolori artetico et dolori neruorum, et eius modus oper
 
 Oleum LINI confert ad spasmum et lenit duritiem neruorum.
 
-Oleum de semine CUCURBITE et de semine CITRULORUM et MELONUM conferunt febribus inflammatis.
+Oleum de semine CUCURBITE et de semine CITRULLORUM et MELONUM conferunt febribus inflammatis.
 
 ## f. 23r
 
@@ -50,7 +50,7 @@ Loch bonum conferens ethicis et consumptis (...) Recipe PAPAUERIS albi, spodii, 
 
 Confectio de RAUED seni conferens ad [###] antiquas et ad [###] opilationem et ad corruptionem forme et ictericiam (...) cuius permixtio: Recipe RAUED seni, succi eupatorii, succi absinthii ana drachmam unam.
 
-Confectio de ASA que confert febribus antiquis et periodicis (...) Recipe ASE, piperis, mirre, foliorum rute siccorum ana drachmas quattuor.
+Confectio de ASSA que confert febribus antiquis et periodicis (...) Recipe ASSE, piperis, mirre, foliorum rute siccorum ana drachmas quattuor.
 
 ## f. 25r
 
@@ -60,7 +60,7 @@ Pille de REUBARBARA conferunt ad febres antiquas (...) Recipe RAUED SENI drachma
 
 Confectio trociscorum de ANISO que ualet ad emian antiquam et rectificat epar.
 
-Modus julep conferentis ad ustionem febrium (...) Recipe AQUE [infusionis] ROSARUM libras quattuor, zuccari libras quattuor.
+Modus julep conferentis ad ustionem febrium (...) Recipe AQUE INFUSIONIS ROSARUM libras quattuor, zuccari libras quattuor.
 
 ## f. 25v
 
@@ -84,7 +84,7 @@ Confectio trociscorum de [spodio] que sunt ualde ad febres acutas et inflammatas
 
 Confectio trociscorum de SANDALIS ad febres inflammatas et sitim.
 
-Pille de SARCOCOLLA que sunt pille [###] solutiue educentes flegma (...) Recipe SARCOCOLLA drachmas tres (...) dissoluatur SARCOCOLLA in aqua rosarum.
+Pille de SARCOCOLLA que sunt pille ALIE solutiue educentes flegma (...) Recipe SARCOCOLLE drachmas tres (...) dissoluatur SARCOCOLLA in aqua rosarum.
 
 ## f. 27r
 
