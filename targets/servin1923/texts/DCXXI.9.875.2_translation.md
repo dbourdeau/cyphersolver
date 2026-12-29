@@ -14,4 +14,4 @@
 | p1.08 | the Ca(ñada) |
 | p1.09 | (Cañ)ada |
 | p1.10 | the coast |
-| p2.01 | with [Flores] |
+| p2.01 | with Flores |
