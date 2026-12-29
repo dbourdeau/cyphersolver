@@ -16,9 +16,9 @@ Será cumplida órden [so]bre **relevo° se° da a to batallon°**. Suplico se s
 
 ## 14 October 1882, Cuéllar: rebels at El Mesquite
 
-**Mayor regino ramon desde camargo me dice hoy**: "**Antenoche los pronunciados en el mesquite distante doce leguas**. **Mando hoy mismo exploradores sobre ese rumbo**." Disponga y ordene lo que guste. Ya ordeno salga **el mayor° regino° con [fuerza] rurales en persecu[cion] aquello[s]** [sent again:] **[pe]rsecu[cion] aquellos**.
+**Mayor regino ramon desde camargo me dice hoy**: "**Antenoche los pronunciados en el mesquite distante doce leguas**. **Mando hoy mismo exploradores sobre ese rumbo**." Disponga y ordene lo que guste. Ya ordeno salga **el mayor° regino° con [fuerza] rurales en persecucion° aquellos°** [sent again:] **[pe]rsecu[cion] aquellos**.
 
-The end was sent twice. In both, *persecu* is followed by 82 (*c*) and 46, which occurs nowhere else; the clear copy has *persecucion de aquellos*. For *fuerza* the numbers give *?uer?a*: 99 and 17 occur only here, and the copy has *con sus Rurales*, so the word is not settled. The copy also has *hoy mas exploradores* and *sobre el rumbo* where the cipher gives *hoy mismo exploradores* and *sobre ese rumbo*.
+The end was sent twice. In both, *persecu* is followed by 82 (*c*) and 46, which occurs nowhere else; the clear copy has *persecucion de aquellos*, once. The first *persecucion aquellos* is therefore taken from the copy (recount of 30 December 2026, issue #4889); the repeat stays as the numbers give it. For *fuerza* the numbers give *?uer?a*: 99 and 17 occur only here, and the copy has *con sus Rurales*, so the word is not settled. The copy also has *hoy mas exploradores* and *sobre el rumbo* where the cipher gives *hoy mismo exploradores* and *sobre ese rumbo*.
 
 ## 18 December 1882, Cuéllar: does the company at Laredo march too?
 

@@ -14,14 +14,17 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | [11686 p. 172](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=172) | Gen. J. A. Flores | Tampico, 1879-07-29 | on the telegram | 53 | 8 | 6 | 2 | 0 |
 | [11689 p. 14](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=14) | Gen. J. A. Flores | Tampico, 1882-01-15 | 11689 p. 16 | 50 | 12 | 9 | 3 | 0 |
 | [11689 pp. 14-15](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=14) | the ministry (Naranjo) | Mexico City, 1882-01-19 | 11689 p. 16 | 64 | 14 | 14 | 0 | 0 |
-| [11689 p. 311](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=311) | Gen. R. Cuéllar | Matamoros, 1882-10-14 | 11689 p. 313 | 189 | 35 | 29 | 2 | 4 |
+| [11689 p. 311](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=311) | Gen. R. Cuéllar | Matamoros, 1882-10-14 | 11689 p. 313 | 189 | 35 | 29 | 4 | 2 |
 | [11689 p. 340](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11689.pdf#page=340) | Gen. R. Cuéllar | Laredo, 1882-12-18 | 11689 p. 341 | 63 | 10 | 6 | 4 | 0 |
 | [11690 pp. 119-120](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11690.pdf#page=119) | Gen. Ascensión Gómez | Matamoros, 1884-08-26 | 11690 p. 121 | 145 | 32 | 20 | 12 | 0 |
 | [11690 p. 122](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11690.pdf#page=122) | Gen. Ascensión Gómez | Matamoros, 1884-08-26 | 11690 p. 124 | 103 | 21 | 19 | 2 | 0 |
 | [11693 pp. 193-195](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11693.pdf#page=193) | Gen. Ascensión Gómez | Tampico, 1886-12-14 | 11693 p. 196 | 217 | 42 | 40 | 2 | 0 |
-| all | | | | 884 | 174 | 143 | 27 | 4 |
+| all | | | | 884 | 174 | 143 | 29 | 2 |
 
-The clear copies settle 27 words with a slip in the numbers. 4 words, all in the telegram of 14 October 1882, are not settled. None of the telegrams was in the catalogue.
+The clear copies settle 29 words with a slip in the numbers. 2 words, both in the telegram of 14 October 1882, are not settled.
+
+**Recount of 30 December 2026.** A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). For the end of the telegram of 14 October the copy on p. 313 has *persecucion de aquellos*, after *Rurales en*, where the cipher has *persecuc?aquello*. These two words now count: 33 of 35, 29 of them by the key alone. *fuerza* stays open, because the copy has *sus* there. The repeat, *rsecuc?*, stays open too, because the copy has the end once. The copy was not opened again; its words are those given by the contributor and seen in the review (below).
+ None of the telegrams was in the catalogue.
 
 An eighth telegram of the issue, Cuéllar at Tula on 15 May 1882, is in the key of General Canales: [canales1879](../canales1879/NOTES.md). So Cuéllar wrote in three keys within eight months of 1882.
 
@@ -91,8 +94,8 @@ The word, and in brackets what the numbers give:
 
 - 11686 p. 172: *muertos* (msertos), *cabecillas* (ccabacillas)
 - 11689 p. 14: *relevo* (rebevo), *se* (c), *batallon* (baoallon)
-- 11689 p. 311: *mayor* (xayror), *regino* (yegino)
-- 11689 p. 311, not settled: *fuerza* (?uer?a), *persecu[cion]* (persecuc?), *aquello[s]* (aquello), *[pe]rsecu[cion]* (rsecuc?)
+- 11689 p. 311: *mayor* (xayror), *regino* (yegino), *persecucion* (persecuc?), *aquellos* (aquello)
+- 11689 p. 311, not settled: *fuerza* (?uer?a), *[pe]rsecu[cion]* (rsecuc?)
 - 11689 p. 340: *cuarto* (cuarlo), *guarnece* (guarnebe), *esta* (esya), *tambien* (tanbien)
 - 11690 pp. 119-120: *El* (al), *coronel* (corrnel), *robles* (rbles), *desde* (dede), *el* (et), *de* (dh), *calabacillas* (cabacillas), *reducir* (redllcir), *orden* (ordem), *revoltosos* (revoootosos?), *ordene* (oldene), *comunique* (comunrquen)
 - 11690 p. 122: *rectificacion* (reftificacion), *gente* (qente)
@@ -120,7 +123,7 @@ The word, and in brackets what the numbers give:
 
 ## Remaining gaps
 
-- *persecucion*, *aquellos*, first and second time (11689 p. 311) - blocker: no-key-material; 46 occurs only here, and letters have no number.
+- *persecucion*, the second time (11689 p. 311) - blocker: no-key-material; 46 occurs only here, and the first letters have no number.
 - *fuerza* (11689 p. 311) - blocker: no-key-material; 99 and 17 occur only here, and the copy has another word (*sus*). By the contributor the note of the ministry under the copy says "Que mande fuerza a perseguirlos", which speaks for *fuerza*.
 
 ## Escalation
