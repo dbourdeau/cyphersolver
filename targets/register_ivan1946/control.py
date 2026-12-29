@@ -1,7 +1,7 @@
 """Statistical null control for register_ivan1946 (Catalogue #13065).
 
 Evaluates the period-6 Gronsfeld key [2, 3, 4, 1, 2, 3] over the 33-letter
-Ukrainian alphabet across all 118 ciphered birthplace entries on complete pages 1-6 (909 cipher letters)
+Ukrainian alphabet across all 609 typed ciphered birthplace entries on complete pages 1-21 (4297 cipher letters)
 using a Ukrainian character bigram LM trained on disjoint Ukrainian text, against:
   1. 5,000 random period-6 digit keys (shifts 0..9)
   2. 5,000 random period-6 full-alphabet keys (shifts 0..32)
