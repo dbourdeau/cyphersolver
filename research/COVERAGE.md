@@ -105,7 +105,8 @@ Corpo Cronológico, Gavetas and Cartas Missivas (`torre_do_tombo`).
 - **Logins:** MIA (`medici_bia`), Abhilekh images (`asia_india`), Sejarah Nusantara (`asia_anri`), AGATHA DiVa and ANLux
   eAccess (`belgium_lux`). CEHM images, SIAN and Chile ClaveÚnica come from the 2 Nov review of the Latin American sweeps;
   check the sweep before asking. CEHM scans have since opened in Chrome with no login (`vetting_2026-10/BRIEF.md`).
-- **API key:** Trove (`oceania_naa`).
+- **API key:** Trove (`oceania_naa`). Its newspapers were searched by hand-made web queries for reversed and shifted alphabets, 1840-1945
+  (`sweep_2026-12-29_australia_bryceadams`); other ciphers in the personal columns are still unsearched.
 
 ## Sweeps of 4 Nov 2026 (A half-done runs, B unswept south, D east and north)
 

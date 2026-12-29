@@ -1,6 +1,6 @@
 # Reading of DCXXI.10.969.1 (M. Seavell [Luis Liceaga] to Félix Díaz, 4 December 1923)
 
-Cipher words stand in `⟦...⟧`. `[?fernando]` marks the single typist slip in R01 (`fernandg`, typed `10` for `19`; R02 spells `fernando` cleanly).
+Cipher words stand in `⟦...⟧`. `[?fernando]` marks the single typist slip in R01 (`fernandg`, typed `10` for `19`; R02 spells `fernando` cleanly). The clear text after the last cipher run is shortened without a mark. The cipher passages are complete.
 
 ## Reading
 

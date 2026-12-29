@@ -1,0 +1,9 @@
+# English translation
+
+7 April 1902. I reach Saint-Étienne after a long but not too hard journey. The train did not run off the rails, nor did my brain. You will have a letter from Paris on Tuesday afternoon. See you soon, my naughty little sulker.
+
+2 May 1902. (Opening not clear.) Time is a fool who should know that at bottom he changes nothing, and that the passing troubles he wants to bring into our life only make the return to old habits a thousand times better, above all when these have left only good memories. Thank you for answering so quickly, but why the useless care of writing in cipher? What is the last sign, a little blurred? Is it your sign? Did you mean to put it? It would soften a little the violent emotion I had yesterday when I finally moved out of our old home. Now it is over, I need to suffer no more and want to be cheerful again as before. I am sure a moment will come when memory will break up the quite artificial rock of your heart, and when you will ask me again for my kiss, which you will always find as good and as sincere. I shall wait patiently and live on this hope.
+
+19 July 1902. I came back this morning from Auvergne and leave on Monday evening for Brittany, where I shall stay a week. You will perhaps be gone when I return. I should be happy to see you before. If you wish it as I do you will find me on Sunday morning at the Faubourg. If not, I should at least like to know whether you read this note. It seems you are unwell; why did you not come to see me? I am not very dangerous any more.
+
+10 August 1902. Forgive me, beloved, that I could not master my nerves yesterday; I had held in my sadness for so long that the release was too strong. I left with a little happiness, but while the train took me away my thoughts and my heart stayed with you.

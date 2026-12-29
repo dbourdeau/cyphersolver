@@ -26,7 +26,7 @@
    "id": "399r",
    "language": "Italian",
    "length": {
-    "distinct": 128,
+    "distinct": 127,
     "file": "transcription_399r.txt",
     "measured": false,
     "tokens": 175,
@@ -53,10 +53,10 @@
    "id": "399v",
    "language": "unknown",
    "length": {
-    "distinct": 40,
+    "distinct": 39,
     "file": "transcription_399v.txt",
     "measured": false,
-    "tokens": 50,
+    "tokens": 49,
     "unit": "code groups"
    },
    "plaintext": {
@@ -69,7 +69,7 @@
    "transcription": {
     "by": "llm from images",
     "image_quality": "good",
-    "notes": "A struck two-line draft above a four-line fair copy; the fair copy is the frozen stream (50 groups, 48 numbered, sha256 4775c3dca143b5066a6120ae3ac55e71ca7545d653f09525e54d4cfd4a8d746c). Sign labels are shape labels, not values.",
+    "notes": "A struck two-line draft above a four-line fair copy (49 groups, 47 numbered). Five places corrected in the review of PR #4996 against the image and the transcription of issue #4956. Sign labels are shape labels, not values.",
     "source": "OPenn master image 2446_0707 (4442x5874), https://openn.library.upenn.edu/Data/0002/mscodex326/"
    },
    "year": "unknown"
@@ -83,10 +83,18 @@
   ],
   "credits": [
    {
-    "date": "2026-12-29",
-    "note": "Reading of f. 399r in part and the f. 399v transcription and tests, with Claude",
+    "who": "bryceadams",
     "role": "solution",
-    "who": "hammarlind"
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4956",
+    "note": "First posted reading of f. 399r (07:31 UTC) with the key on the page, and a transcription of f. 399v, with Amp (Anthropic Claude); CC BY 4.0."
+   },
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/4996",
+    "note": "Separate reading of f. 399r (first commit 11:41 UTC), the transcription used here, the tables and the tests on f. 399v, with Claude."
    },
    {
     "who": "contemporary",
@@ -95,35 +103,30 @@
     "date": "2026-12-29"
    }
   ],
-  "fraction_read": 0.857,
+  "fraction_read": 0.851,
   "fraction_read_method": "measured",
-  "fraction_read_source": "transcription_399r.txt and decryption_399r.txt: cipher words of f. 399r, 150 of 175 read as sense (85.7%); f. 399v is unread and is counted in gaps, not in this fraction.",
+  "fraction_read_source": "word_ledger_399r.tsv: 149 of 175 cipher words of f. 399r stand whole (138 under the key row, 11 more with 2 = e); f. 399v is unread and is counted in gaps, not in this fraction.",
   "fraction_read_unit": "words",
   "gaps": [
    {
-    "blocker": "open-codes",
-    "detail": "At every disputed position the master image shows the sign transcribed, a different sign from the one the key requires; the holes are the scribe's and no image or reader can close them by the key. Listed word by word in NOTES.md.",
-    "item": "23 words of f. 399r corrected from the sense (scribal slips, blots, abbreviations)"
-   },
-   {
-    "blocker": "open-codes",
-    "detail": "The key gives 'permo rdolo', not Italian words; the signs are confirmed sign-for-sign at master resolution.",
-    "item": "2 words of f. 399r still open (line 18, ua47i 4ripi)"
+    "blocker": "illegible",
+    "item": "26 words of f. 399r (slips, blots and cut forms of the writer)",
+    "detail": "The master image shows another sign than the key requires, or no sign. Listed in NOTES.md and word_ledger_399r.tsv."
    },
    {
     "blocker": "no-key-material",
-    "detail": "The (sign, number) pairs point to a numbered list of at least 82 entries that is not on ff. 398v-399v and was not found in a sweep of all 717 OPenn images of the codex. No value is assigned to any pair.",
-    "item": "f. 399v second cipher unread (50 groups)"
+    "item": "f. 399v, second cipher, unread (47 numbered groups)",
+    "detail": "The (sign, number) pairs point to a numbered list that is not on ff. 398v-399v and was not found in all 717 OPenn images of the codex."
    }
   ],
-  "key": "partial",
-  "key_evidence": "The key row on f. 399r itself, verified letter-for-letter against the OPenn master image (4442x5874); the lexicon check separates the true key from 2,000 shuffled keys (64.0% against a maximum of about 8-9%).",
+  "key": "recovered",
+  "key_evidence": "The key row stands on f. 399r itself and was checked against the OPenn master image.",
   "key_file": "key_399r.tsv",
   "method": "read with known key",
   "method_basis": "f. 399r was read with the key row written under the text on the same page, verified letter-for-letter against the OPenn master image.",
   "parts": [
    {
-    "basis": "Read with the key row written on the page itself; 150 of 175 words read (85.7%), under the 95% bar.",
+    "basis": "Read with the key row written on the page itself; 149 of 175 words (85.1%).",
     "extent": "partial",
     "label": "f. 399r, the love letter",
     "method": "read with known key"
@@ -143,17 +146,32 @@
     "reading": "reading_399r.md",
     "state": "read in part",
     "transcription": "transcription_399r.txt",
-    "translation": "translation_399r.md"
+    "translation": "translation_399r.md",
+    "label": "Love letter, f. 399r",
+    "language": "it",
+    "cipher_words": 175,
+    "holes": 26,
+    "read_share": 0.851,
+    "summary": "An Italian love letter: the writer has not sent the goose but sends half of one, asks for a little cake for a guest from Brescia, and promises to pass by.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4996 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected Italian prose from beginning to end; the 26 holes are slips of one or two signs and the sense is clear in each. Compared with the OPenn master image."
+    }
    },
    {
     "doc": "399v",
     "state": "decoded, not read",
-    "transcription": "transcription_399v.txt"
+    "transcription": "transcription_399v.txt",
+    "label": "Numbered groups, f. 399v"
    }
   ],
   "verification": [
    "key confirms"
-  ]
+  ],
+  "first_break": false
  },
  "schema_version": 1,
  "solution": [
@@ -212,6 +230,12 @@
     "statistical test"
    ],
    "what": "Structure of the f. 399v stream: 39 distinct (sign, number) pairs over 49 sign-bearing groups; no sign takes a fixed number; the two word-table signs that occur do not keep a fixed number either. The pair is the unit. A sweep of all 717 OPenn images of Ms. Codex 326 found no numbered list and no second text in this system anywhere in the codex."
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "result": "worked",
+   "what": "Review of PR #4996 and issue #4956 (AI agent): the two separate transcriptions of f. 399r compared sign by sign (about 700 signs, 25 places differ) and each place settled on the OPenn master image; word ledger made; count 149 of 175 (was 150 of 175). f. 399v: five places corrected, 49 groups, 47 numbered."
   }
  ],
  "system": {
@@ -219,7 +243,7 @@
    "note": "f. 399v groups carry small raised numbers (1-82) as part of the group; f. 399r has a clear abbreviation stroke (p~) that is not cipher.",
    "used": true
   },
-  "distinct_symbols": 33,
+  "distinct_symbols": 31,
   "homophones": {
    "used": false
   },
@@ -231,13 +255,13 @@
     "syllables"
    ],
    "present": true,
-   "unread_groups": 49
+   "unread_groups": 47
   },
-  "notes": "distinct_symbols counts the 21 signs of the f. 399r key row plus the 12 sign shapes of f. 399v (11 signs and the blot). The 11 nomenclator entries are the word signs of the table on ff. 398v-399v; the f. 399v code's own list (at least 82 entries) does not survive on these pages.",
+  "notes": "distinct_symbols counts the 20 signs of the f. 399r key row plus the 11 sign shapes of f. 399v (10 signs and the blot). The 11 nomenclator entries are the word signs of the table on ff. 398v-399v; the f. 399v code's own list (at least 82 entries) does not survive on these pages.",
   "nulls": {
    "present": false
   },
-  "summary": "Two different systems on one opening: f. 399r is a monoalphabetic substitution on 21 signs with its key row written on the page (one sign polyphonic, 2 = d and e); f. 399v is a code of (base sign, raised number) pairs, plausibly sign = category and number = entry in a numbered list of at least 82 entries, the list itself missing.",
+  "summary": "Two different systems on one opening: f. 399r is a monoalphabetic substitution on 20 signs with its key row written on the page (one sign polyphonic, 2 = d and e); f. 399v is a code of (base sign, raised number) pairs, plausibly sign = category and number = entry in a numbered list of at least 82 entries, the list itself missing.",
   "symbol_kind": "letters and symbols",
   "types": [
    "monoalphabetic",

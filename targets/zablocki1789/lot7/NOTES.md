@@ -11,12 +11,14 @@ Not ours: key B v4, `../lot4/key/key_B_v4.tsv` (Malcolm McBratney's key B, compl
 
 `added-values-no1-66.tsv` holds 407 values added from context (217 A, 165 B, 25 C), punctuation included. A = two or more contexts or a place in a number or weekday sequence, B = one context, C = guess. It replaces the two value files of lot 6 for Nos 1–66. `../lot6/decode.py` marks added values with `*`.
 
+Four of the added values stand in place of an S or P value of the key: 86 (key: ier) janvier, 475 (rompu) rom, 609 (u) venu, 1096 (devoir) de. In `decryptions/` the added value is printed: 475 five times, 609 24 times, 1096 four times. The test below uses the key's own values. (Maintainers' note, 29 December 2026.)
+
 ## A period decipherment on scan 76
 On scan 76, left page, an old hand wrote the clear text between the lines of four lines of cipher of No 29 (4 June 1782; `s76L01`–`s76L04`):
 
 > dans le tems que le Roi de Prusse est serieusement occupé avec ses manoeuvres, ses Freres s'amusent à recevoir des visites dans les Chateaux de Plaisance où ils resident
 
-All 55 text groups in these lines agree with key B plus the added values (one more group is a comma). It also gives 3758 = (Roi de) Prusse, where the key has "eprusse". We found no other interlinear text in the volume. This checks four lines, not the rest.
+Of the 55 text groups in these lines 54 agree with key B plus the added values (one more group is a comma); 5 of the 54 rest on an added value. The 55th gives 3758 = (Roi de) Prusse, where the key has "eprusse". We found no other interlinear text in the volume. This checks four lines, not the rest.
 
 ## Test
 Same test as lot 6: French letter 4-grams across group junctions, S and P values of key B v4 only (no added value), against 1,000 shuffled keys. Not pre-registered, not in the `tools/holdout` format. "Scans" are those with cipher lines.
@@ -86,7 +88,7 @@ The codes run in sequences:
 The third column gives what was tested; the rest follows from the order. Codes 86–88, 94, 95, 97 and 145 were not met in these meanings.
 
 ## Corrections to lot 6
-Lot 6 is not edited here.
+The author did not edit lot 6. The maintainers applied the transcription corrections there on 29 December 2026, after a look at scans 9 and 22.
 
 * Transcription: `s09L08` (No 3) should have `1094_d` and `1082_d`, not `1094` and `1082`; `s22R03` (No 8) `1094_d`, not `1094`. The small letter was missed. The reading "de" does not change. The added value 1094 = de is therefore withdrawn (the key has 1094 = destin, 1094_d = de).
 * Added values changed: 1214 gou → gouvern, 1214_c gout → gou, 1089_c de → dep.
@@ -140,6 +142,9 @@ The shot at King Stanislas Augustus (No 1, reported as a rumour); the abbé du V
 * `s120L13` (No 52): 1134 stands where "et" (1143) is expected; the image has 1134, probably a slip of the writer.
 * The small letters under groups (`_a`, `_b`, `_d`) are the likeliest errors: they are faint, and lot 6 had three missed ones.
 * A few letters fit neither the count of cut endings nor the context and may be misread or slips: 1084_c (No 20), 612_b (No 12).
+
+## Checked by the maintainers
+An AI agent that knew the text, 29 December 2026: all 46 decryptions and all counts of the test table were made again from the files and agree; the test was run again for Nos 12, 29, 55 and 63 with the same result. On scan 76 the 56 groups of the four lines and the clear text above them agree with the files. No other page of this lot was compared with the scans.
 
 ## Remaining gaps
 * About a fifth of the groups have no S or P value in key B.

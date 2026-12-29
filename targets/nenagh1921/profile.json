@@ -134,6 +134,12 @@
    ],
    "what": "After the solve: G.H.Q. Intelligence to O/C Louth Brigade, 15 Apr 1921 (Collins Papers IE-MA-CP-05-02-25, PDF p. 13), para. 5: 'For the keywords, it would be worth while trying REMOVAL and PASTURE.' A period record of PASTURE as a police keyword a month before the telegram; not used in the solve.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Bryce Adams with Antigravity / Gemini (issue #4964): 108 of 108 letters copied from IE_MA_CP_05_02_18.pdf p. 33, blind by their account, no difference; 24 of 24 words. Distinct letters in the body corrected from 21 to 20 (recounted by the maintainers).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -183,7 +189,8 @@
    "matched control",
    "key confirms",
    "historical consistency",
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "gaps": [],
   "credits": [
@@ -200,6 +207,13 @@
     "note": "the Tipperary No. 1 Brigade intelligence officer copied the intercepted telegram (17 May 1921); G.H.Q. Intelligence's letters of 22 Jan and 9 Mar 1921 give the dummy-letter rule and the alphabet layout used to identify PASTURE",
     "date": "1921",
     "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_18.pdf"
+   },
+   {
+    "who": "bryceadams",
+    "role": "verification",
+    "note": "With Gemini: all 108 cipher letters copied from the scan before the files here were opened, no difference; key table and 24 words made again; the count of distinct body letters corrected.",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4964"
    }
   ],
   "texts": [

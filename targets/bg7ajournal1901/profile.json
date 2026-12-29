@@ -1,0 +1,277 @@
+{
+ "schema_version": 1,
+ "target": "bg7ajournal1901",
+ "title": "B. G. 7 in Le Journal, August to October 1901 (repeating shift of three places)",
+ "documents": [
+  {
+   "id": "1901-08-29",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 29 August 1901, personal column (bpt6k76241749)",
+   "date": "29 August 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 33,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76241749",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notice of 14 October 1901 was compared with the BnF scan by an AI agent: no difference. The other two were not. No person has checked it."
+   }
+  },
+  {
+   "id": "1901-09-17",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 17 September 1901, personal column (bpt6k7624193n)",
+   "date": "17 September 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 33,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624193n",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notice of 14 October 1901 was compared with the BnF scan by an AI agent: no difference. The other two were not. No person has checked it."
+   }
+  },
+  {
+   "id": "1901-10-14",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 14 October 1901, p. 6, personal column (bpt6k76242203)",
+   "date": "14 October 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 66,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76242203/f6.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notice of 14 October 1901 was compared with the BnF scan by an AI agent: no difference. The other two were not. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "A repeating shift: the letters are moved by three steps in turn.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "after reading",
+   "used": false,
+   "where": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) found both keys of this correspondence (bg7.md). The contributor did not know it."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "what": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) found both keys of this correspondence (bg7.md). The contributor did not know it.",
+   "result": "partial",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): A repeating shift: the letters are moved by three steps in turn.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 34 of 36 cipher words. The notice of 14 October 1901 was compared with the BnF scan by an AI agent: no difference. The other two were not.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A repeating shift: the letters are moved by three steps in turn. The three steps read three notices here and eleven in the project's earlier list (8 July to 14 October 1901).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9444,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "34 of 36 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The three steps read three notices here and eleven in the project's earlier list (8 July to 14 October 1901)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices."
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4971",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*lkdre*, *besokn*",
+    "blocker": "illegible",
+    "detail": "wrong letters on the sheet; each notice is printed once"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1901-08-29",
+    "label": "29 August 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 6,
+    "holes": 1,
+    "read_share": 0.8333,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "5 of 6 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "The manoeuvres are cancelled."
+   },
+   {
+    "doc": "1901-09-17",
+    "label": "17 September 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 9,
+    "holes": 1,
+    "read_share": 0.8889,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "8 of 9 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "He asks for a long meeting."
+   },
+   {
+    "doc": "1901-10-14",
+    "label": "14 October 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 21,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "21 of 21 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "He begs for a long letter."
+   }
+  ],
+  "first_break": false
+ }
+}

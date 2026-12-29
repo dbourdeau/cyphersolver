@@ -108,6 +108,13 @@ Two AI readers transcribed the page, the second without seeing the first or know
 - m (R18, "simpelijck") - read: m?; checked: image, decode; the same shape as at L03. A hole.
 - x (R08, "Ex.") - read: x; checked: image, decode, transcription; with a curl above it, an abbreviation for *Excellentie*; the second reader has n.
 
+## Clear text of July and August 1672 (issue #4951)
+minimumnz read the clear letters to De Witt of 21 July to 15 August 1672 in the same file (29 December 2026, CC BY 4.0): `clear_letters_1672.md`. No cipher word and no count changes.
+- **The warning about Wicquefort.** On 24 July Brasser names Abraham de Wicquefort, his son and two others in Amsterdam as the source of damaging reports. On 9 August he writes that the son went to see the country's fortifications and wrote of them, and that such reports go on to the French armies. This is his allegation. By 15 August Wicquefort had complained at Celle, and Brasser had almost the words of his own letter put to him.
+- **How it may have come out.** The register of the States General has the letter of 24 July, received on 4 August (inv. 11670, scan 0425 left). The minutes of that day send letters of Brasser of 21 and 24 July to a committee (inv. 3286, scan 0187 right). Who told Wicquefort is not known. Kraemer (1894) already knew of the complaint; the fortifications and the disclosure are not in the passage of his book that the contributor cites.
+- **La Mothe's complaint.** With the letter of 21 July goes a complaint by a gentleman of the Duke of Hanover, stopped by the Dutch fleet in 1672 and insulted by "le Sieur de Witt" on De Ruyter's ship. This is probably Cornelis de Witt; the text gives no first name.
+- Seven pages were compared with the scans in the review (AI agent). Whether these texts are in print was not settled: Fruin and Japikse was not seen. The letters of 2, 5 and 12 August are not transcribed.
+
 ## Remaining gaps
 - "saecken" (L02), one letter in the fold - blocker: needs-physical-access; the leaf or a new photograph of it would show the letter.
 - "geven" (R02), a letter that may be t or b - blocker: illegible; the image is sharp, but the form itself is ambiguous in this hand. Only another writing of the same word by Brasser in this cipher could show his habit; the second copy shows what was meant.

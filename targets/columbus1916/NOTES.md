@@ -14,6 +14,8 @@ pattern of the sibling files, e.g. `SEDENA_AH_XI_481_5_118.pdf`, and was not ope
 
 The file was catalogued as a partly read target on pp. 10-14 in clave 43. Pp. 12-13 are not in that key: they say again, in another system, the message of pp. 5-7.
 
+A short telegram of López Manzano to Quiroga, 21 January 1916, uses the first two rows of the T2 disk, and its number 95 fits the fourth: [quiroga_1916-01-21/](quiroga_1916-01-21/NOTES.md) (Andrew Beling, with AI agents, PR #4975). It is not in the counts here.
+
 ## What they say
 
 T1: the American consul showed General Jara a telegram in which President Wilson said he had ordered forces across the border to help capture Villa; the writer protests against it. T2 passes

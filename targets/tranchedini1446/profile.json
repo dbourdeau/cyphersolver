@@ -465,18 +465,18 @@
  "outcome": {
   "method": "read after matching with key from external sources",
   "method_basis": "Key sheet DECODE R5318 (\"Nicodemus\", ASMi Carteggio Sforzesco cart. 1597 no. 18), identified by Brice Dudout (PR #630), applied directly from its native scan to f. 139 (DECODE R7908) with f. 134 (R7905) gloss calibration; 272 of 280 cipher words sure (97.14%), leakage-free shuffle Z = +10.14 sigma.",
+  "key_evidence": "The key sheet DECODE R5318 comes from outside the letter, and five of its word signs agree with the period glosses on f. 134. The clear words of f. 139 stand between the cipher runs and join them into sentences.",
   "contribution": [
    "catalogue correction",
    "transcription",
    "decipherment with ambiguous key",
    "key extended or corrected"
   ],
-  "class": "read",
+  "class": "read in part",
   "fraction_read": 0.971,
   "verification": [
    "statistical test",
    "historical consistency",
-   "independent verification",
    "key confirms"
   ],
   "credits": [
@@ -519,12 +519,12 @@
    },
    {
     "item": "ff. 28 and 30 (Feb 1448): 191 signs of f. 30 without a 1448 value and the word signs the copyist left as dashes",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "17 shape matches with R5318 made from descriptions (r5318/f30_check.py) need the image of the sheet"
    },
    {
     "item": "held-out measurement of R5318 on lead 1317 letters",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "the other letters of lead 1317 (ital. 1584 f. 353; ital. 1585 ff. 35, 71) remain partial in dudout/lead1317/"
    }
   ],
@@ -543,6 +543,13 @@
     "translation": "f139/translation_en.md",
     "cipher_words": 280,
     "holes": 8,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5000 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected Italian through the whole letter: the cipher runs join the clear words on both sides. Eight holes, four of them paper damage. The scans need a DECODE login and were not compared."
+    },
     "summary": "Florence, 29 Nov 1446: Boccaccino Alamanni and Nicodemo Tranchedini report Cosimo de Medici and Florence leading statesmen three-tier strategy for Francesco Sforza (100,000 florins from the Duke of Milan for 4,000 horse and 2,000 foot; fallback peace and re-arming under the League; pressing Venice and Florence for the campaign while offering Parma south of the Po), plus Florentine rumours (Malatesta truce, Urbino passage) and Venetian raids toward Cassano, Melzo, and Marignano."
    }
   ],

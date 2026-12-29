@@ -10,7 +10,7 @@ DOCS = ["DCXXI.18.1827.2"]
 # Token-length word boundaries for each run
 SEGMENTS = {
     "R01": (
-        [1, 5, 6, 1, 2, 4, 1, 1, 6, 7, 1, 8, 1, 5, 7, 3, 2, 8, 1, 5, 1, 1, 6, 1, 2, 10, 1, 4, 1, 7, 5, 7, 8, 1, 3, 5, 1, 6, 9, 2, 1],
+        [1, 5, 6, 1, 2, 4, 1, 1, 6, 7, 1, 8, 1, 5, 7, 2, 2, 8, 1, 5, 1, 1, 6, 1, 2, 10, 1, 4, 1, 7, 5, 7, 8, 1, 3, 5, 1, 6, 9, 2, 1],
         [
             "la", "ultima", "noticia", "que", "nos", "trae", "no", "la", "prensa", "vendida",
             "y", "obligada", "a", "decir", "mentiras", "sino", "las", "personas", "que", "llegan",

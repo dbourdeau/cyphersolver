@@ -1,6 +1,6 @@
 # Clm 10399 no. 3 (12/22 October 1632): a letter in George Lasry's known table, with period glosses
 
-Status: the words in cipher are given by a decipherment of the time on the page. The key is known: it is the letter table George Lasry published for `rusdorff1625`. The text is not counted as read by this project.
+Status: no write-up. The words in cipher are given by a decipherment of the time on the page. The key is known: it is the letter table George Lasry published for `rusdorff1625`. The text is not counted as read by this project.
 
 Source: Munich, Bayerische Staatsbibliothek, Clm 10399, no. 3 (old f. 44), MDZ bsb00116448, scan 23. A short Latin letter dated 12/22 October 1632 (received 20/30 October). Clear Latin around 15 runs of two-digit numbers, 87 groups in all. A period hand wrote the Latin meaning over every run.
 

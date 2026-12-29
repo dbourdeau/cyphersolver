@@ -1,6 +1,6 @@
 # Reading of DCXXI.18.1827.2 (Unsigned Clave E note, CEHM-Carso Box 18, undated)
 
-Cipher words stand in `⟦ ⟧`. All 56 cipher segments (214 tokens; 55 full words plus `fe` + clear `de` + `rales` = *federales*) decode cleanly letter for letter with zero holes.
+Cipher words stand in `⟦ ⟧`. All 56 cipher segments (213 tokens; 55 full words plus `fe` + clear `de` + `rales` = *federales*) decode cleanly letter for letter with zero holes.
 
 ## Reading
 

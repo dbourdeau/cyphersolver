@@ -39,7 +39,7 @@ A worked line (22 July, opening words, sign by sign):
   - *20 July*: "Unexpectedly it will be possible next week; 3 and 5 yes. Write what suits!!! Burning longing! Why still no letter? Most heartfelt kiss!"
   - *22 July*: Thanks for Wednesday and Friday letters; hurt that the other doubted his respect ("I respect you; otherwise I would not strive to win you. Stay fond of me! My all. Forever yours!").
   - *23 July*: "So 3, because the other is uncertain. Long letter ready, but bearer prevented. Sweet love. Forever yours!"
-  - *26 July*: "Am completely prevented on 3 from doing it suddenly. If this arrives too late, you will find a letter at Paradis and poste restante. Will come Thursday [or: then] for an hour."
+  - *26 July*: "At 3 I am completely prevented, suddenly have things to do. If this arrives too late, you will find a letter at Paradis and poste restante. Will come Thursday [or: then] for an hour."
   - *28 July*: "Is 7 possible? Would not go riding. Otherwise 3 yes. Sweet love!"
   - *30 July*: "Regarding 7, I await an answer. Otherwise 4 yes; I have leave for this. 3 impossible. Most heartfelt kiss, my all!"
   - *11 August*: "Letter 3; everything went well. My best one! Many sweet kisses!!!"

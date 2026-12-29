@@ -328,7 +328,7 @@
     "manual reconstruction",
     "statistical test"
    ],
-   "what": "Unified full-solve of both pages (113R L01-L33 + 114L L01-L32) at 3600px Riksarkivet IIIF resolution by Viktor Kvant (AI-assisted): merged shifted KEY_v10 (+10/+9) with System 2 doubled-letter codes (212-246), corrected the 3x3 Swedish vowel block (161-169 = å,ä,ö × 3) and 5 cells (30=t, 37=z, 56=z, 143=f, 248=sk), resolved the systematic G-ligature 61 (t) vs detached 67 (g) confusion across 15+ occurrences, and reconciled 114L via two independent blind passes (602/606 = 99.34% agreement). Deterministic replay (verify_replay.py) maps 1,285/1,285 (100.0%) visible cipher tokens with 0 mismatches (Swedish anchor match 66/68 = 0.9706 vs 0.0001 across 200 random-key permutations, 0/200, z = +933.31), yielding 247/258 (95.7%) words strictly read from the visible cipher alone (11 holes: 1 cipher anomaly dyflon on 113R L13-L14 + 10 binding-gutter edge clips on 114L, all 10 confirmed by the contemporary interlinear gloss).",
+   "what": "Unified full-solve of both pages (113R L01-L33 + 114L L01-L32) at 3600px Riksarkivet IIIF resolution by Viktor Kvant (AI-assisted): merged shifted KEY_v10 (+10/+9) with System 2 doubled-letter codes (212-246), corrected the 3x3 Swedish vowel block (161-169 = å,ä,ö × 3) and 5 cells (30=t, 37=z, 56=z, 143=f, 248=sk), resolved the systematic G-ligature 61 (t) vs detached 67 (g) confusion across 15+ occurrences, and reconciled 114L via two independent blind passes (602/606 = 99.34% agreement). Deterministic replay (verify_replay.py) maps 1,285/1,285 (100.0%) visible cipher tokens with 0 mismatches (Swedish anchor match 66/68 = 0.9706 vs 0.0001 across 200 random-key permutations, 0/200, z = +933.31), yielding 247/258 (95.7%) words strictly read from the visible cipher alone (11 holes: 1 cipher anomaly dyflon on 113R L13-L14 + 10 binding-gutter edge clips on 114L, all 10 confirmed by the contemporary interlinear gloss). Corrected on 29 December 2026: the strict count, one row per word, is 227 of 276 (82.2%).",
    "result": "worked"
   }
  ],
@@ -336,14 +336,21 @@
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Unified 165-value table (key/key_unified.tsv) combining the +10/+9 shifted KEY_v10 grid (bonde1676, McBratney / Dudout) with Viktor Kvant's System 2 doubled-letter codes (212-246), the 3x3 Swedish vowel block (161-169 = å,ä,ö × 3), and 5 image-verified cell corrections (30=t, 37=z, 56=z, 143=f, 248=sk), verified deterministically across all 65 cipher lines of 113R-114L (1,285/1,285 visible tokens mapped, 0 replay mismatches) and confirmed word-for-word against the continuous 1675 Swedish chancery interlinear gloss.",
+  "method_basis": "Unified 162-value table (key/key_unified.tsv) combining the +10/+9 shifted KEY_v10 grid (bonde1676, McBratney / Dudout) with Viktor Kvant's System 2 doubled-letter codes (212-246), the 3x3 Swedish vowel block (161-169 = å,ä,ö × 3), and 5 image-verified cell corrections (30=t, 37=z, 56=z, 143=f, 248=sk), verified deterministically across all 65 cipher lines of 113R-114L (1,285/1,285 visible tokens mapped, 0 replay mismatches) and confirmed word-for-word against the continuous 1675 Swedish chancery interlinear gloss.",
   "parts": [
    {
     "label": "full cipher letter (113R L01-L33 and 114L L01-L32)",
     "records": "113R-114L",
     "method": "key recovered based on adjacent plaintext",
-    "extent": "complete",
-    "basis": "Unified key (key/key_unified.tsv, 165 entries) replays 1,285/1,285 (100.0%) visible cipher tokens across all 65 lines with 0 mismatches; 247/258 (95.7%) words strictly read from the visible cipher alone (257/258 = 99.6% including the 10 gutter-clipped edge words confirmed by the contemporary interlinear gloss)."
+    "extent": "partial",
+    "basis": "The unified key (key/key_unified.tsv, 162 entries) maps all 1,285 visible numbers of the 65 lines; 227 of 276 cipher words (82.2%) are whole from the cipher alone (word_ledger.tsv). The gloss between the lines gives the other 49."
+   },
+   {
+    "label": "the period gloss of the letter",
+    "records": "113R-114L",
+    "method": "read from existing decipherment",
+    "extent": "partial",
+    "basis": "gloss lines G01-G20 read as sentences (read share 0.906); the rest of the gloss read only in part"
    }
   ],
   "first_break": false,
@@ -437,7 +444,7 @@
    {
     "who": "kvant",
     "role": "solution",
-    "note": "unified full-solve of both 113R (L01-L33) and 114L (L01-L32) at 3600px IIIF resolution (AI-assisted): merged shifted KEY_v10 with System 2 doubled-letter codes (212-246), resolved the 3x3 å/ä/ö vowel block (161-169) and the G-ligature 61 (t) vs detached 67 (g) distinction, and verified 1,285/1,285 visible tokens (247/258 = 95.7% strict cipher words, 257/258 = 99.6% with contemporary gloss at the binding gutter)",
+    "note": "unified full-solve of both 113R (L01-L33) and 114L (L01-L32) at 3600px IIIF resolution (AI-assisted): merged shifted KEY_v10 with System 2 doubled-letter codes (212-246), resolved the 3x3 å/ä/ö vowel block (161-169) and the G-ligature 61 (t) vs detached 67 (g) distinction, and verified 1,285/1,285 visible tokens (count of 29 Dec 2026: 227 of 276 cipher words whole)",
     "date": "2026-12-26"
    }
   ],
@@ -569,14 +576,21 @@
     "holes": 49,
     "read_share": 0.822,
     "summary": "Unified cipher reading of the full 65-line letter (113R-114L): Bonde asks the Chancery Councillor to lay before Charles XI his request to draw his 4,000 riksdaler maintenance from the January subsidies, vows to spare nothing of his own in the King's service, expresses confidence of aid by year's end, and closes with gratitude and readiness to serve (Carolus Bonde, Paris, 18/28 Novembris 1675).",
-    "note": "Counted directly from word_ledger.tsv (100% character-for-character match against decryptions/*_unified.txt): 227/276 (82.2%) whole words strictly from the visible cipher (49 non-whole: 24 binding-gutter clips on 114L, 11 blind-ink-verified 34-for-a homographs, 3 blank-margin line-wrap omissions, and 11 other scribal/cipher divergences). External lang/lexicons/sv.json.gz matched control: real=0.3331 vs 0.0344 (0/200, z=+23.47)."
+    "note": "Counted directly from word_ledger.tsv (100% character-for-character match against decryptions/*_unified.txt): 227/276 (82.2%) whole words strictly from the visible cipher (49 non-whole: 24 binding-gutter clips on 114L, 11 blind-ink-verified 34-for-a homographs, 3 blank-margin line-wrap omissions, and 11 other scribal/cipher divergences). External lang/lexicons/sv.json.gz matched control: real=0.3331 vs 0.0344 (0/200, z=+23.47).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4320 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "One connected Swedish letter of request; 49 of 276 words are not whole from the cipher, and the gloss between the lines gives them."
+    }
    }
   ],
   "key_file": [
    "key/key.tsv",
    "key/key_unified.tsv"
   ],
-  "notes": "Upgraded from read in part to complete read (26 Dec 2026) by unifying the shifted KEY_v10 table with System 2 doubled-letter codes (212-248), fixing the 3x3 å/ä/ö vowel block (161-169) and five cells, and resolving the G-ligature 61 (t) vs detached 67 (g) confusion on 3600px scans. All prior verification and protocol files are preserved untouched.",
+  "notes": "Read in part, open avenues. On 26 December 2026 this was entered as a complete reading (247 of 258 words); the strict count of 29 December, one row per word, is 227 of 276 (82.2%). The key joins the shifted KEY_v10 table with the doubled-letter codes of System 2 (212-246), the vowel block 161-169 and five corrected cells. Earlier files are kept.",
   "fraction_read": 0.822,
   "fraction_read_method": "measured",
   "fraction_read_source": "word_ledger.tsv (unified 113R-114L cipher reading): 227 of 276 cipher words stand strictly whole as mechanically decoded (82.2%; 113R 125/139 = 89.9%, 114L 102/137 = 74.5%; 49 non-whole words: 24 binding-gutter-clipped words on 114L, 11 ink-verified 34-for-a scribal homographs, 3 blank-margin line-wrap omissions, and 11 scribal/cipher divergences). All 49 non-whole words are independently confirmed in sense by the contemporary interlinear chancery gloss."

@@ -6,7 +6,7 @@
   {
    "id": "DCXXI.15.1466.1",
    "read": "read in part",
-   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1466.1, page 1",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1466.1, pages 1 to 3",
    "date": "25 August 1927",
    "year": 1927,
    "country": "Mexico",
@@ -16,7 +16,7 @@
     "to": "unknown"
    },
    "language": "Spanish",
-   "pages": 1,
+   "pages": 3,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -26,8 +26,8 @@
     "source": "Notes of the time on the page (glosses.tsv)."
    },
    "length": {
-    "tokens": 313,
-    "distinct": 23,
+    "tokens": 1014,
+    "distinct": 27,
     "unit": "symbols",
     "measured": false,
     "file": "transcription.txt"
@@ -42,7 +42,7 @@
   {
    "id": "DCXXI.15.1471.1",
    "read": "read in part",
-   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1471.1, page 1",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1471.1, pages 1 and 2",
    "date": "30 August 1927",
    "year": 1927,
    "country": "Mexico",
@@ -52,7 +52,7 @@
     "to": "unknown"
    },
    "language": "Spanish",
-   "pages": 1,
+   "pages": 2,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -62,7 +62,7 @@
     "source": "Notes of the time on the page (glosses.tsv)."
    },
    "length": {
-    "tokens": 300,
+    "tokens": 591,
     "distinct": 25,
     "unit": "symbols",
     "measured": false,
@@ -155,6 +155,12 @@
    ],
    "what": "The seven holes, listed and hashed first, reread on the scans with a second copy by a reader without key or reading: one word (correligionarios) is given by the key once its end on page 2 is read; the other six are slips or a lost sign, and stay holes though the clear of the time stands over them (‡). 74 -> 75 of 81.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "The later pages of both letters transcribed twice by AI agents for Brice Dudout and decoded with the unchanged key: 124 of 131 more cipher words letter for letter; whole letters 128 of 136 and 71 of 76 (PR #4993, pages2/). Letters agreeing with the clear of the time: 0.951 and 0.950, best of 200 shuffled keys 0.356.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -166,10 +172,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.925,
+  "fraction_read": 0.938,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "75 of 81 cipher words of the first pages given by the key letter for letter (texts/*_reading_v2.md; {key output/reading} is a hole). Version 1: 74 of 81 (scripts/decrypt.py)",
+  "fraction_read_source": "199 of 212 cipher words of the two whole letters given by the key letter for letter: later pages 124 of 131 more (pages2/result.txt), first pages 75 of 81 (texts/*_reading_v2.md; {key output/reading} is a hole). Version 1: 74 of 81 (scripts/decrypt.py)",
   "verification": [
    "matched control",
    "statistical test",
@@ -215,9 +221,9 @@
   ],
   "gaps": [
    {
-    "item": "Later pages of both letters",
-    "blocker": "workable",
-    "detail": "Opened on 26 Dec 2026, not transcribed; the clear of the time stands with nearly every cipher word."
+    "item": "Thirteen words typed otherwise than the clear of the time (6 on the first pages, 7 on the later pages, pages2/holes.tsv)",
+    "blocker": "no-key-material",
+    "detail": "The signs are legible; the clear of the time gives each word."
    },
    {
     "item": "The last sign of p1.41 of DCXXI.15.1471.1",
@@ -230,48 +236,48 @@
    {
     "doc": "DCXXI.15.1466.1",
     "label": "DCXXI.15.1466.1, 25 August 1927",
-    "transcription": "transcription.txt",
-    "decryption": "texts/DCXXI.15.1466.1_decryption.txt",
+    "transcription": ["transcription.txt", "pages2/transcription.txt"],
+    "decryption": ["texts/DCXXI.15.1466.1_decryption.txt", "pages2/key_output.tsv"],
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4015 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Cipher words read in their clear sentences: connected Spanish that agrees with the English. 35 of 39 words exact; the holes are slips. The words were already known from the notes of the time. Scan not opened in the review."
+     "note": "Cipher words read in their clear sentences: connected Spanish that agrees with the English. 35 of 39 words exact; the holes are slips. The words were already known from the notes of the time. Scan not opened in the review. On 29 December 2026 the later pages were read too (review of #4993): connected Spanish in clear sentences, 52 words compared with the scans, no difference."
     },
-    "reading": "texts/DCXXI.15.1466.1_reading_v2.md",
-    "translation": "texts/DCXXI.15.1466.1_translation.md",
+    "reading": ["texts/DCXXI.15.1466.1_reading_v2.md", "pages2/reading.md"],
+    "translation": ["texts/DCXXI.15.1466.1_translation.md", "pages2/reading.md"],
     "language": "es",
     "state": "read in part",
-    "read_share": 0.897,
-    "cipher_words": 39,
-    "holes": 4,
+    "read_share": 0.941,
+    "cipher_words": 136,
+    "holes": 8,
     "cipher_markup": "⟦⟧",
     "summary": "The writer would like to pass on to \"the Chief\" how general politics stand since Guillermo Rosas, \"private secretary\", was there; politics in Yucatán; an official effort to impose the candidacy of Obregón; hostility to it; the word \"reactionary\" now a point of pride.",
-    "note": "35 of 39 cipher words by the key. Not the share read: with the four words written in pencil over their cipher at the time, marked ‡, 39 of 39. Page 1 only."
+    "note": "128 of 136 cipher words of the whole letter by the key (page 1: 35 of 39; page 2: 76 of 80; page 3: 17 of 17). With the clear written at the word at the time, 136 of 136. pages2/ holds the later pages of both letters."
    },
    {
     "doc": "DCXXI.15.1471.1",
     "label": "DCXXI.15.1471.1, 30 August 1927",
-    "transcription": "transcription.txt",
-    "decryption": "texts/DCXXI.15.1471.1_decryption_v2.txt",
+    "transcription": ["transcription.txt", "pages2/transcription.txt"],
+    "decryption": ["texts/DCXXI.15.1471.1_decryption_v2.txt", "pages2/key_output.tsv"],
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4015 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Cipher words read in their clear sentences: connected Spanish that agrees with the English. 39 of 42 words exact. The words were already known from the notes of the time. Scan not opened in the review. Since 28 December 2026 40 of 42 on page 1 (PR #4888); that review opened both scans. Page 2 is not transcribed."
+     "note": "Cipher words read in their clear sentences: connected Spanish that agrees with the English. 39 of 42 words exact. The words were already known from the notes of the time. Scan not opened in the review. Since 28 December 2026 40 of 42 on page 1 (PR #4888); that review opened both scans. On 29 December 2026 the later pages were read too (review of #4993): connected Spanish in clear sentences, 52 words compared with the scans, no difference."
     },
-    "reading": "texts/DCXXI.15.1471.1_reading_v2.md",
-    "translation": "texts/DCXXI.15.1471.1_translation_v2.md",
+    "reading": ["texts/DCXXI.15.1471.1_reading_v2.md", "pages2/reading.md"],
+    "translation": ["texts/DCXXI.15.1471.1_translation_v2.md", "pages2/reading.md"],
     "language": "es",
     "state": "read in part",
-    "read_share": 0.952,
-    "cipher_words": 42,
-    "holes": 2,
+    "read_share": 0.934,
+    "cipher_words": 76,
+    "holes": 5,
     "cipher_markup": "⟦⟧",
     "summary": "Thanks for a letter and newspaper cuttings about the seizure; praise for the frank declarations to the press; \"our democratic principles\"; the writer is in touch with the Chief about things in the state of Campeche.",
-    "note": "40 of 42 cipher words by the key; the last word is completed on page 2. Not the share read: with the two words typed over their cipher at the time, marked ‡, 42 of 42. Page 1 only."
+    "note": "71 of 76 cipher words of the whole letter by the key (page 1: 40 of 42; page 2: 32 of 35, whose first word is the last of page 1 and is counted once). With the clear typed at the word at the time, 76 of 76. pages2/ holds the later pages of both letters."
    }
   ],
   "notes": "No image in the repository; the scans are linked. No reading_review: it is for the reviewer.",

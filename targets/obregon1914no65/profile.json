@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "obregon1914no65",
-  "title": "General Álvaro Obregón, Mexico City, to Venustiano Carranza, Córdoba, Veracruz, no. 65, a plan to give up the capital to Villa, 16 November 1914",
+  "title": "General Álvaro Obregón, Mexico City, to Venustiano Carranza, Córdoba, Veracruz, no. 65, a plan to give up the capital to Villa, 16 November 1914; with two telegrams of General Calles of 1915 in the same table",
   "documents": [
     {
       "id": "ahsedena-481-5-315-3-p155-157",
@@ -35,15 +35,85 @@
         "measured": true,
         "file": "ciphertext.txt"
       }
+    },
+    {
+      "id": "97 p. 178",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.5/97, vol. 1, PDF p. 178 (stamped 173)",
+      "date": "1915-01-30",
+      "year": 1915,
+      "country": "United States",
+      "route": "Gen. P. Elías Calles, Douglas, Arizona -> V. Carranza, First Chief, Veracruz",
+      "places": {
+        "from": "Douglas, Arizona",
+        "to": "Veracruz"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Typed clear copy on the letterhead of the First Chief's staff, filed on the leaf before the cipher (97 vol. 1, PDF p. 177)."
+      },
+      "length": {
+        "tokens": 35,
+        "distinct": 22,
+        "unit": "code groups",
+        "measured": true,
+        "file": "beling_1915/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_97_1.pdf#page=178",
+        "image_quality": "good",
+        "notes": "Typed numbers, all plain; copied on 26 Dec 2026 before any decoding and checked again on an enlargement on 29 Dec 2026. The clear copy (p. 177) is faint and was read on an enhanced enlargement."
+      }
+    },
+    {
+      "id": "97-2 p. 49",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Operaciones Militares, exp. XI/481.5/97, vol. 2, PDF p. 49 (numbered 299 and 294)",
+      "date": "1915-03-17",
+      "year": 1915,
+      "country": "United States",
+      "route": "Gen. P. Elías Calles, Douglas, Arizona -> V. Carranza, First Chief, Veracruz",
+      "places": {
+        "from": "Douglas, Arizona",
+        "to": "Veracruz"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Typed clear copy filed on the leaf before the cipher (97 vol. 2, PDF p. 48)."
+      },
+      "length": {
+        "tokens": 200,
+        "distinct": 48,
+        "unit": "code groups",
+        "measured": true,
+        "file": "beling_1915/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_97_2.pdf#page=49",
+        "image_quality": "good",
+        "notes": "Typed numbers, all plain; the typed lines slope, and were taken line by line from three enlarged strips (29 Dec 2026). Two pencil marks over numbers, not part of the text."
+      }
     }
   ],
   "system": {
     "types": [
       "homophonic"
     ],
-    "summary": "Four-alphabet homophonic two-digit numerical substitution (01-99; 74 distinct codes in use; four shifted a-z runs over 1-26, 27-52, 53-78, 79-100 starting at c, i, i, g), interleaved with clear Spanish",
+    "summary": "Four-alphabet homophonic two-digit numerical substitution (01-99; 82 distinct codes in use, 74 of them in no. 65; four shifted a-z runs over 1-26, 27-52, 53-78, 79-100 starting at c, i, i, g), interleaved with clear Spanish",
     "symbol_kind": "digits",
-    "distinct_symbols": 74,
+    "distinct_symbols": 82,
     "homophones": {
       "used": true
     },
@@ -63,7 +133,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Contemporary 1914 decipherment in the same volume (AHSEDENA exp. XI/481.5/315, vol. 3, PDF pp. 153-154, stamped 632-633), and Daniel Bourdeau's ciphertext-only key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json). Obregón's Ocho mil kilómetros en campaña (1917), Barragán, and Fabela were not checked.",
+      "where": "Contemporary 1914 decipherment in the same volume (AHSEDENA exp. XI/481.5/315, vol. 3, PDF pp. 153-154, stamped 632-633), and Daniel Bourdeau's ciphertext-only key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/mexico/held.json). Obregón's Ocho mil kilómetros en campaña (1917), Barragán, and Fabela were not checked. The two Calles telegrams of 1915: typed clear copies on the leaf before each (exp. XI/481.5/97, vol. 1, PDF p. 177; vol. 2, PDF p. 48), known before the work on them and used.",
       "found": "after reading",
       "used": false
     },
@@ -71,11 +141,19 @@
       "images"
     ],
     "attack": "ciphertext-only",
-    "first_date": "2026-12-28",
+    "first_date": "2026-12-26",
     "last_date": "2026-12-29",
-    "human_role": "Target selection and quality standards; AI agent visually transcribed all 3 pages, recovered all 74 two-digit homophonic codes, and ran statistical and mechanical replay controls.",
+    "human_role": "Target selection and quality standards; AI agent visually transcribed all 3 pages, recovered all 74 two-digit homophonic codes, and ran statistical and mechanical replay controls. The two Calles telegrams: Andrew Beling set the task and the rules; AI agents copied them and their clear copies and compared every word.",
     "models": [
-      "Gemini (Antigravity)"
+      "Gemini (Antigravity)",
+      "claude-opus-5-5"
+    ],
+    "tools": [
+      "targets/obregon1914no65/control.py",
+      "targets/obregon1914no65/beling_1915/derive_key.py",
+      "targets/obregon1914no65/beling_1915/decode.py",
+      "docs/_replay.py",
+      "docs/_validate.py"
     ]
   },
   "solution": [
@@ -128,20 +206,58 @@
       "kind": "verification",
       "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. Three independent copies of the 976 numbers (this one, Brice Dudout, Tarruck Wheeler) agree.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "transcription",
+      "what": "Andrew Beling, with AI agents: the Calles telegram of 30 January 1915 copied (35 numbers); that of 17 March 1915 (200 numbers) on 29 December. The clear copies on the leaves before them were noticed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "sibling key",
+      "what": "The tables of targets/carranza1915 and the keys of targets/ahsedena1914 applied to the Calles telegram of 30 January: none gives Spanish. The key of this folder was not tried.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "The cipher words of the two Calles telegrams set against their clear copies (beling_1915/derive_key.py): each telegram on its own gives the rows C, I, I, and 17 March also G; 184 tokens, 53 distinct numbers.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "Review of PR #4952: that table is the key of no. 65 (50 of 58 numbers shared, all with the same value). The two telegrams were moved into this folder (beling_1915) and eight numbers added to key.tsv (28, 35, 54, 60, 61, 78, 87, 88). Every Calles cipher word compared with the clear copies: 33 of 35 straight from the key, 2 given by the copies. The 35 numbers of 30 January compared with the scan: no difference.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "The two Calles telegrams alone. Statistical validation (docs/_validate.py): 213 tokens, 54 types, es-modern order 4: reading -2.21 per letter; random keys -6.635 (z 7.8); key annealed onto shuffled ciphertext best -2.799 (mean -2.86, z 12.2); annealer on the real text -2.514. Verdict: pass. Data: beling_1915/validation.tsv.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "All 74/74 distinct two-digit codes (976/976 tokens = 100%) recovered from ciphertext patterns and clear-Spanish context.",
+    "method_basis": "All 74/74 distinct two-digit codes (976/976 tokens = 100%) recovered from ciphertext patterns and clear-Spanish context. Eight more codes come from the two Calles telegrams of 1915, which were read at the time and whose clear copies confirm the four runs.",
     "contribution": [
       "transcription",
-      "key recovered"
+      "key recovered",
+      "key extended or corrected"
     ],
-    "fraction_read": 0.9639,
+    "fraction_read": 0.9701,
     "fraction_read_method": "measured",
-    "fraction_read_source": "160 of 166 cipher words. 6 have a slip, confirmed by the clear copy of the time.",
+    "fraction_read_source": "195 of 201 cipher words in three telegrams. No. 65: 160 of 166; 6 have a slip, confirmed by the clear copy of the time. The two Calles telegrams of 1915: 35 of 35, 33 straight from the key and 2 with a slip, given by the clear copies (beling_1915/decode.py --check). Straight from the key: 193 of 201 (96.0%).",
     "first_break": false,
     "verification": [
       "statistical test",
@@ -187,6 +303,31 @@
         "date": "2026-12-28",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/4745",
         "note": "Independent key and transcription (976 of 976 numbers agree); found the clear text of the time and the November date independently. CC BY 4.0."
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher",
+        "date": "2026-12-29",
+        "note": "Andrew Beling, with AI agents (PR #4952): the two Calles telegrams of 30 January and 17 March 1915 found, their table worked out from the clear copies of the time and every word compared; eight numbers added to the key. Not 'with solution': both were read at the time."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-29",
+        "note": "Andrew Beling, with AI agents: the two Calles telegrams (235 numbers) and their clear copies."
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "date": "1915",
+        "note": "The two Calles telegrams: typed clear copies of the First Chief's office, AHSEDENA XI/481.5/97, vol. 1 p. 177 and vol. 2 p. 48.",
+        "published": false
+      },
+      {
+        "who": "prabal",
+        "role": "pointer",
+        "date": "2026-12-29",
+        "note": "Prabal Gupta first showed the four-row table family on the 1915 FAPECFT telegrams (see targets/calles1916); named by Andrew Beling for the two Calles telegrams."
       }
     ],
     "texts": [
@@ -209,6 +350,49 @@
           "reader_kind": "model",
           "date": "2026-12-28",
           "note": "Read in Spanish: clear and cipher together. 160 of 166 cipher words come straight from the key; the clear copy of the time (PDF pp. 153-154) confirms the other six. No person has checked the reading or the images."
+        }
+      },
+      {
+        "doc": "97 p. 178",
+        "label": "30 January 1915: Calles to Carranza (exp. XI/481.5/97)",
+        "state": "read",
+        "language": "es",
+        "transcription": "beling_1915/transcription.txt",
+        "decryption": "beling_1915/decryption_1915-01-30.txt",
+        "reading": "beling_1915/reading_1915-01-30.md",
+        "translation": "beling_1915/translation_1915-01-30.md",
+        "summary": "Eight hundred Villistas under Trujillo have arrived at Colonia Morelos; Calles has taken measures.",
+        "cipher_words": 5,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "Short text (5 cipher words). Trujillo, one i short in the numbers, is given by the clear copy of the time.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4952 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read in Spanish, clear and cipher together: 'Colonia Morelos ochocientos villistas'. 4 of 5 cipher words from the key; the clear copy gives Trujillo. The 35 numbers compared with the scan (vol. 1, p. 178): no difference. No person has checked the reading or the images."
+        }
+      },
+      {
+        "doc": "97-2 p. 49",
+        "label": "17 March 1915: Calles to Carranza (exp. XI/481.5/97)",
+        "state": "read",
+        "language": "es",
+        "transcription": "beling_1915/transcription.txt",
+        "decryption": "beling_1915/decryption_1915-03-17.txt",
+        "reading": "beling_1915/reading_1915-03-17.md",
+        "translation": "beling_1915/translation_1915-03-17.md",
+        "summary": "The situation is desperate: thirty thousand dollars are owed; supplies and credit are cut off; Calles is in touch with Iturbe for a combined campaign.",
+        "cipher_words": 30,
+        "holes": 0,
+        "read_share": 1.0,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #4952 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read in Spanish, whole sentences throughout. 29 of 30 cipher words from the key; the clear copy gives abastecimiento. Image not opened in this review. No person has checked the reading or the images."
         }
       }
     ],

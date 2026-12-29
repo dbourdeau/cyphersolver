@@ -1,6 +1,6 @@
 # Reading of DCXXI.11.1113.2 (Ignacio Ledón to Félix Díaz, 17 April 1925)
 
-Cipher words stand in `⟦...⟧`. `[?misioneros]` marks the single typist slip (`misoneros`, omitted `17 = i`).
+Cipher words stand in `⟦...⟧`. `[?misioneros]` marks the single typist slip (`misoneros`, omitted `17 = i`). The clear text is shortened: parts of all three pages are left out without a mark, and the sentence on the war on Catholicism stands before the paragraph on Lord Cowdray in the letter. The cipher passages are complete.
 
 ## Reading
 

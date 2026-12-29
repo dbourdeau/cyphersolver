@@ -1,6 +1,6 @@
 # servin1923/box18_beling: bare two-page Clave E cipher report (DCXXI.18.1827.2)
 
-Status: **read** (55 of 55 cipher words / 56 of 56 cipher segments clean, **100.0%**; 214 tokens; `docs/_validate.py` verdict: **pass**, z = 8.5 random keys, z = 17.6 shuffled refit; **bare ciphertext** with zero period glosses on either page). Image-only count matches the main count: 100.0% (0 doubtful signs). An addition to [servin1923](../NOTES.md) placed in its own subfolder without modifying earlier files.
+Status: **read** (55 of 55 cipher words / 56 of 56 cipher segments clean, **100.0%**; 213 tokens; `docs/_validate.py` verdict: **pass**, z = 7.7 random keys, z = 11.5 shuffled refit; **bare ciphertext** with zero period glosses on either page). Image-only count matches the main count: 100.0% (0 doubtful signs). An addition to [servin1923](../NOTES.md) placed in its own subfolder without modifying earlier files.
 
 Mexico City, Centro de Estudios de Historia de México Carso (CEHM-Carso), Fondo DCXXI (Archivo de Félix Díaz), [DCXXI.18.1827.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/18/1827/2/DCXXI.18.1827.2.0001.jpg) (2 handwritten pencil pages numbered `1.-` and `2.-`, filed in the undated section of Box 18).
 
@@ -8,7 +8,7 @@ Mexico City, Centro de Estudios de Historia de México Carso (CEHM-Carso), Fondo
 
 | Document | Date | From, to | Tokens | Clean cipher words | State |
 |---|---|---|---|---|---|
-| [DCXXI.18.1827.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/18/1827/2/DCXXI.18.1827.2.0001.jpg) | undated [1926] | unsigned -> Félix Díaz circle | 214 | 56 of 56 segments (100.0%) | read |
+| [DCXXI.18.1827.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/18/1827/2/DCXXI.18.1827.2.0001.jpg) | undated [1926] | unsigned -> Félix Díaz circle | 213 | 56 of 56 segments (100.0%) | read |
 
 ## How the cipher works
 
@@ -34,11 +34,12 @@ In late 1926 (compare [laredo1926](../../laredo1926/NOTES.md), November 1926, wh
 
 ## What was checked
 
-All 214 two-digit groups across both pencil pages (including the top-right groups beneath the CEHM watermark stamp, checked on zoomed corner crops) were transcribed directly from the CEHM-Carso scans. `decode.py --check`, `docs/_replay.py servin1923/box18_beling --check`, and `docs/_validate.py servin1923/box18_beling` all pass cleanly. No person has checked the scans or reading.
+All 213 two-digit groups across both pencil pages (including the top-right groups beneath the CEHM watermark stamp, checked on zoomed corner crops) were transcribed directly from the CEHM-Carso scans. `decode.py --check`, `docs/_replay.py servin1923/box18_beling --check`, and `docs/_validate.py servin1923/box18_beling` all pass cleanly. No person has checked the scans or reading.
 
 ## Transcription doubts
 
-- None: every digit across both pages, including the lines under the top-right watermark stamps, is legible on zoomed crops. Note that in p. 2 line 7 the writer left the middle syllable `de` of *federales* in clear script between `42-41` (`fe`) and `49-44-38-41-76` (`rales`), and in p. 1 line 1 inserted `55` above the line between `28` and `90` (*última*). Image-only count matches main count: 100.0%.
+- Page 1, end of line 5, under the watermark: the sheet has `14` (*si*), with `15` (*no*) at the start of line 6: *sino*. The first copy had `26 55` (*s*, *i*) there. Corrected on 29 December 2026 in the review of PR #4977 (AI agent); the word does not change. Page 1 was compared with the scan in that review, page 2 was not.
+- The other digits are legible on zoomed crops. Note that in p. 2 line 7 the writer left the middle syllable `de` of *federales* in clear script between `42-41` (`fe`) and `49-44-38-41-76` (`rales`), and in p. 1 line 1 inserted `55` above the line between `28` and `90` (*última*). Image-only count matches main count: 100.0%.
 
 ## Remaining gaps
 

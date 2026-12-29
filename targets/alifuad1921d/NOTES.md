@@ -119,7 +119,7 @@ Of the 27 holes in `reading/6913.md`, **4** stem solely from unsettled rare lett
 
 ## Credits
 
-- **yrasool** (GitHub `yrasool`, PR #1978, comment of 28 Dec 2026 17:43Z): made an independent blind fit of Key D before our Key D table was posted; **12 of 18** compared groups agree with our settled 28-group Key D table (vs 20,000 shuffles: mean 1.443, max 7, `0/20,000` reaching 12). Because that fit used the same telegrams and a similar Ottoman LM method, it corroborates solver convergence independently of our code rather than testing new ciphertext. (`yrasool` is not yet in root `contributors.json`; noted for maintainer addition.)
+- **yrasool** (GitHub `yrasool`, PR #1978, comment of 28 Dec 2026 17:43Z): made an independent blind fit of Key D before our Key D table was posted; **12 of 18** compared groups agree with our settled 28-group Key D table (vs 20,000 shuffles: mean 1.443, max 7, `0/20,000` reaching 12). Because that fit used the same telegrams and a similar Ottoman LM method, it corroborates solver convergence independently of our code rather than testing new ciphertext.
 - Craig Vander Galien (`vandergalien`): Key D recovery, blind scan transcriptions and collation, matched-effort controls, readings, and translations (AI-assisted).
 - Daniel Bourdeau (`bourdeau`): new cipher, catalogue `6913` and `6912` (sweep of CAW-WBH I.301.8.658/1, Dec 2026).
 - Language data: UD Ottoman Turkish BOUN treebank (Özateş et al., CC BY-SA 4.0); OpenITI corpus.

@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "mendez1882",
+ "title": "Governor Juan N. Méndez, Puebla, to the Minister of War, 26 August 1882, a telegram partly in number cipher (AHSEDENA XI/481.4/11852)",
+ "documents": [
+  {
+   "id": "11852 p. 159",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11852, PDF p. 159",
+   "date": "1882-08-26",
+   "year": 1882,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11852 p. 160.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 81,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11852.pdf#page=159",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters; each letter has three numbers with the same units figure.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 39,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same file. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (version not stated)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Contributor: the telegram set against its clear copy (11852 p. 160).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 13 of 14 cipher words straight from the key, 1 with a slip in the numbers from the clear copy. Compared with 1996 key files of the repository, none fits. 11852 p. 159: Compared with the scan in the review by an AI agent: no difference in the numbers.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same file.",
+  "key_file": "key.tsv",
+  "key_evidence": "All but two of the 81 numbers have the letter that the clear copy asks for (contributor): 13 of 14 cipher words come out whole. Held out by halves (review): 18 right, 0 wrong, 23 not known, and 24, 0, 16.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "The statistical test of the repository (`_validate.py`) says \"too short\": fewer than 80 letters. So the clear copy is the evidence for this key, not the numbers alone."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 14 of 14 cipher words; 13 straight from the key, 1 with a slip from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "The telegram, the key and the readings. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4986"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Copies of the telegrams. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4986"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time: 11852 p. 160.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11852.pdf#page=160"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11852 p. 159",
+    "label": "26 August 1882, Méndez: the wounded of Coyotepec",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 26 August 1882, Méndez: the wounded of Coyotepec",
+    "translation": "translation.md",
+    "summary": "José María González and Vicente Rivera are wounded prisoners; Guadalupe Orea and Tomás Solís are said to have died.",
+    "cipher_words": 14,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "13 of 14 cipher words straight from the key, 1 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4986 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish, clear and cipher words together. 13 of 14 cipher words straight from the key, 1 with a slip in the numbers from the clear copy. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

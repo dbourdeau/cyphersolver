@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "trivulzio1558",
+ "title": "Cardinal Antonio Trivulzio to Cardinal Carlo Carafa, Poissy, 20 November 1558",
+ "documents": [
+  {
+   "id": "text",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 5713, f. 134r",
+   "year": 1558,
+   "date": "1558-11-20",
+   "country": "France",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy in the volume."
+   },
+   "length": {
+    "tokens": 113,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DigiVatLib MSS_Barb.lat.5713/0155",
+    "image_quality": "poor",
+    "notes": "Copy by Bryce Adams's agent; compared with the image in the review. Blotted places are marked. Signs counted from transcription.txt by script."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Digits for letters and syllables, many with two values; dotted pairs for names; 1 and 2 also as nulls.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 30,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. Lestocquoy, Acta Nuntiaturae Gallicae 14 (1977), which covers the legation, was not opened.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Bryce Adams directed the work. No person of this project has checked the digits.",
+  "models": [
+   "AI agent of Bryce Adams (model not named in the issue)",
+   "PR review (AI agent, for the maintainers)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The review of issue #4887 found the key in Meister (1906) and tested it against 500 shuffled keys.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Bryce Adams read the clear parts of the three lines (issue #4970).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Copy compared with the image: 27 of about 43 words read; the end of line 1 and the Constable stay open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "pass",
+   "notes": "research/issue_leads_2026-12-29_barblat5713/test_key.py: 46 letters in long Italian words with the printed key, at most 14 in 500 shuffled keys."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Meister printed the key of this legation in 1906; it had not been connected with this leaf.",
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "The printed key gives connected Italian in the clear parts; shuffled keys do not.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "fraction_read": 0.6279,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv: 27 words read, 16 holes; the number of words lost in the blots is an estimate.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4970",
+    "note": "Found the leaf (issue #4887), copied it and read the clear parts; CC BY 4.0, code MIT."
+   },
+   {
+    "who": "meister",
+    "role": "key or decipherment used",
+    "date": "1906",
+    "note": "Die Geheimschrift im Dienste der päpstlichen Kurie, pp. 196-197 and 285-286.",
+    "published": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Blotted line ends and one name",
+    "blocker": "illegible",
+    "detail": "Black-and-white film; a colour photograph could help."
+   },
+   {
+    "item": "Lestocquoy 1977 at 20 November 1558",
+    "blocker": "workable",
+    "detail": "The edition may print the passage in clear."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "text",
+    "label": "Trivulzio to Carafa, 20 November 1558, f. 134r",
+    "state": "read in part",
+    "language": "it",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 43,
+    "holes": 16,
+    "read_share": 0.6279,
+    "floor_used": false,
+    "summary": "Little understanding between the Cardinal of Lorraine and, probably, the Constable; both send men and letters in secret.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4970 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Two connected clauses in good Italian; line ends blotted, so the sentences are not complete."
+    }
+   }
+  ]
+ }
+}

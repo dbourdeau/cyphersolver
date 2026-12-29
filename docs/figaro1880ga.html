@@ -73,7 +73,7 @@
   <dt>The notice</dt><dd>A personal notice in the classified columns of Le Figaro, Paris, 16 October 1880, signed G. A. in clear and written in Roman numerals and Arabic figures. Catalogue number 5575.</dd>
   <dt>Where</dt><dd>Bibliothèque nationale de France, Gallica, Le Figaro of 16 October 1880. The crop used here was made and indexed by Didier M&uuml;ller, who lists it as not deciphered.</dd>
   <dt>The cipher</dt><dd>Arabic figures 1 to 10 stand for a to j, Roman numerals I to XVI for k to z. A full stop ends each word, and figures written together (45, 39, 53) are taken one at a time.</dd>
-  <dt>How it was deciphered</dt><dd>The key was recovered from the notice alone: two kinds of numeral suggested two alphabets. A second model&rsquo;s review tried all 2,704 combinations of starting letter and direction for the two alphabets, and no other gave anything near French (that test is not in the folder).</dd>
+  <dt>How it was deciphered</dt><dd>The key was recovered from the notice alone: two kinds of numeral suggested two alphabets. A second model&rsquo;s review tried all 2,704 combinations of starting letter and direction for the two alphabets, and no other gave anything near French; Bryce Adams later repeated the test with the same result.</dd>
   <dt>What it says</dt><dd><em>Rue de Monceau 67. Merci. O&ugrave; &eacute;crire ?</em> An address, a thank-you, and a question: where should I write?</dd>
   <dt>Still open</dt><dd>Nothing in the notice. The letters it does not use follow only from the rule, and the notice is too short for a statistical test.</dd>
   <dt>Credit</dt><dd>Craig Vander Galien directed the AI-assisted reading (pull request #1964). Didier M&uuml;ller cropped and indexed the facsimile and is credited as a pointer.</dd>
@@ -86,7 +86,7 @@
 
 <h2 id="the-cipher"><span class="num">02</span> The cipher and the key</h2>
 <p>Arabic figures stand for the first ten letters, 1 = a to 10 = j, and Roman numerals for the other sixteen, I = k to XVI = z. The notice uses ten of the 26 values: 1 a, 3 c, 4 d, 5 e, 9 i, III m, IV n, V o, VIII r, XI u. The full rule is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1880ga/key.tsv">key.tsv</a>.</p>
-<p>The two kinds of numeral suggested two alphabets, and the rule that the Arabic figures run from a and the Roman numerals continue from k gives French at once. A second model&rsquo;s review decoded all 2,704 combinations of starting letter and direction for the two alphabets; no other pair gives an output near this one. The key replay, <code translate="no">python docs/_replay.py figaro1880ga --check</code>, gives every cipher word as the key&rsquo;s output, with nothing differing. The site&rsquo;s French statistical test reports &ldquo;too short&rdquo; for 25 signs.</p>
+<p>The two kinds of numeral suggested two alphabets, and the rule that the Arabic figures run from a and the Roman numerals continue from k gives French at once. A second model&rsquo;s review decoded all 2,704 combinations of starting letter and direction for the two alphabets; no other pair gives an output near this one. Bryce Adams wrote the test again (<a href="https://github.com/dbourdeau/cyphersolver/issues/4965" rel="noopener">issue #4965</a>), and we ran it: this rule gives 6 of 6 French words, and no other pair gives more than 2. The key replay, <code translate="no">python docs/_replay.py figaro1880ga --check</code>, gives every cipher word as the key&rsquo;s output, with nothing differing. The site&rsquo;s French statistical test reports &ldquo;too short&rdquo; for 25 signs.</p>
 
 <h2 id="reading"><span class="num">03</span> The reading</h2>
 <figure class="creveal" data-src="reveal/figaro1880ga.json"></figure>
@@ -96,9 +96,10 @@
 <h2 id="uncertain"><span class="num">04</span> What remains uncertain</h2>
 <ul>
 <li>In the first word a short stroke joins VIII and XI in the print, a broken rule or a hyphen; it is taken as a separator, giving <i>rue</i>.</li>
-<li>The first stroke of III at the start of the third word is damaged, and a blind reading of the crop gave II1. II (l) would give <i>lonceau</i>; III (m) gives <i>Monceau</i>.</li>
+<li>The third stroke of III at the start of the third word is damaged at its upper left, and a blind reading of the crop gave II1. II (l) would give <i>lonceau</i>; III (m) gives <i>Monceau</i>.</li>
 <li>The X of XI in <i>V XI.</i> carries a stray mark; the word is <i>ou</i>.</li>
 <li>Letters whose numerals do not occur in the notice are filled in from the rule only.</li>
+<li>Bryce Adams, with Gemini, copied all 25 signs from the crop without looking at our copy first and found no difference (29 December 2026).</li>
 <li>No person has compared the reading with the image without AI help; the reading review recorded with the full text is by an AI agent reviewing the pull request.</li>
 </ul>
 

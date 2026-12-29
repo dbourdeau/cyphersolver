@@ -65,7 +65,7 @@ None. All 147 two-digit tokens are clearly typed. The three off-key digits are u
 ## Remaining gaps
 
 - `condadq` (P1_R01), `terreños` (P1_R06), and `deckdido` (P1_R11) — blocker: `no-key-material` (three single-digit typist slips in the original cipher on page 1: `36` for `34`, `33` for `32`, `29` for `27`; the intended Spanish words *condado*, *terrenos*, and *decidido* are clear in context, and *condado* is typed correctly as `21-34-32-22-19-22-34` in P1_R04).
-- Cancelled third line on page 2 — blocker: `illegible` (overtyped completely with capital `X`s by the writer).
+- Cancelled third line on page 2 — blocker: `illegible` (overtyped with capital `X`s by the writer). Under the `X`s the scan seems to show `19-31-19-22-34--21-19-04-19-08-34-01--Fortunato Garcia, P.O.B. 456`, that is *amado cavazos* with the cover name of the next entry but one, retyped below with the right one (review of PR #4959, 29 December 2026, AI agent; not counted).
 - `05` (`w`), `06` (`x`), and digit slots `09`–`18` — blocker: `no-key-material` (they do not occur in `DCXXI.5.485.1`).
 - No check by a person — blocker: `workable`.
 

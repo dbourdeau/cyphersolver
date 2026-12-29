@@ -219,11 +219,11 @@
   {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 685 tokens, 29 types, es-modern order 4: reading -2.473 per letter; random keys -7.359 (z 9.1); key annealed onto shuffled ciphertext best -4.213 (mean -4.331, z 22.8); annealer on the real text -2.473. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 685, "types": 29, "tokens_per_type": 23.62, "score": -2.473, "nulls": {"random keys": {"n": 200, "mean": -7.359, "sd": 0.539, "max": -6.035, "z": 9.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.331, "sd": 0.082, "max": -4.213, "z": 22.8, "p": 0.1429}}, "power": -2.473, "verdict": "pass", "notes": "claimed per-occurrence score -2.473; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.473"}, 
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "first_break": false,
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Automated ciphertext-only block-orientation and homophone search on transcription.txt (derive_key.py), confirmed by docs/_validate.py across 685 tokens and by the partial 1922-1924 margin notes; extends mexico5/held.json with 13=q, 20=x, and clear ñ.",
+  "method": "read with known key",
+  "method_basis": "The key was already in this repository (research/hunt_2026-12-23/mexico5, Daniel Bourdeau, 23 December 2026). derive_key.py finds it again from the cipher signs alone, which is a check, not a first recovery. Automated ciphertext-only block-orientation and homophone search on transcription.txt (derive_key.py), confirmed by docs/_validate.py across 685 tokens and by the partial 1922-1924 margin notes; extends mexico5/held.json with 13=q, 20=x, and clear ñ.",
   "key_file": "key.tsv",
   "key_evidence": "Unique global maximum in derive_key.py; docs/_validate.py pass across 685 tokens; agrees with 1922-1924 margin notes and historical actors.",
   "contribution": [
@@ -300,7 +300,14 @@
     "cipher_words": 40,
     "holes": 1,
     "cipher_markup": "⟦⟧",
-    "summary": "Police trap for Mina and arrest of Amos González; Isthmus contacts (Cástulo Pérez, Torruco); José María Guízar's offer of 8,000 men in Michoacán; Mexico City fundraising circle (Pous, Bárcena, Castillo, Graham Pons, Carral, Raf. Alcérreca); Juan Barrios in Orizaba."
+    "summary": "Police trap for Mina and arrest of Amos González; Isthmus contacts (Cástulo Pérez, Torruco); José María Guízar's offer of 8,000 men in Michoacán; Mexico City fundraising circle (Pous, Bárcena, Castillo, Graham Pons, Carral, Raf. Alcérreca); Juan Barrios in Orizaba.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4959 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain Spanish with the clear text around it; one hole in 40 words, a name (picavila). Page 3 (image 3) was compared with the public scan: every cipher sign agrees. Pages 1 and 2 were not compared."
+    }
    },
    {
     "doc": "DCXXI.9.848.1",
@@ -315,7 +322,14 @@
     "cipher_words": 27,
     "holes": 0,
     "cipher_markup": "⟦⟧",
-    "summary": "Meeting with the Archbishop; profile of Guillermo Pous as President of the Mexican Fascist Party; Veracruz coalition of Guadalupe Sánchez, Carlos Arellano, Lagunes, and Eduardo Loyo preparing to rise."
+    "summary": "Meeting with the Archbishop; profile of Guillermo Pous as President of the Mexican Fascist Party; Veracruz coalition of Guadalupe Sánchez, Carlos Arellano, Lagunes, and Eduardo Loyo preparing to rise.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4959 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain Spanish, no hole in 27 words; the notes of the time agree. Page 2 was compared with the public scan, no difference where the signs are not covered by ink; page 1 was not."
+    }
    },
    {
     "doc": "DCXXI.9.920.1",
@@ -330,7 +344,14 @@
     "cipher_words": 4,
     "holes": 0,
     "cipher_markup": "⟦⟧",
-    "summary": "Demoralization after U.S. recognition of Obregón; encloses a manuscript from the superior of the Fathers of Santa Clara."
+    "summary": "Demoralization after U.S. recognition of Obregón; encloses a manuscript from the superior of the Fathers of Santa Clara.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4959 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "One run of four words, padres de santa clara, in a clear Spanish letter. The scan was not compared in the review."
+    }
    },
    {
     "doc": "DCXXI.10.1001.1",
@@ -345,7 +366,14 @@
     "cipher_words": 38,
     "holes": 3,
     "cipher_markup": "⟦⟧",
-    "summary": "Efforts with Caraveo and Federico Córdoba; State of Mexico uprising under Fernando Martínez and Dr. Arturo de la Fuente; Gen. Roberto Martínez y Martínez in Hidalgo; Gen. Albino Cerrillo and Col. Miranda wounded attempting to defect in Veracruz."
+    "summary": "Efforts with Caraveo and Federico Córdoba; State of Mexico uprising under Fernando Martínez and Dr. Arturo de la Fuente; Gen. Roberto Martínez y Martínez in Hidalgo; Gen. Albino Cerrillo and Col. Miranda wounded attempting to defect in Veracruz.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4959 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain Spanish; three typing slips in 38 words by the key alone. The whole letter was compared with the public scan, no difference. The margin gives the words of the slips: Fndo Mtz, hombres, Roberto Mtz y Mtz."
+    }
    }
   ],
   "notes": "No image in the repository; the CEHM-Carso scans are linked in sources.tsv."

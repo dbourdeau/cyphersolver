@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "target": "llgjournal1901",
+ "title": "L. L. G. in Le Journal, 7 December 1901 (digits and a reversed half alphabet)",
+ "documents": [
+  {
+   "id": "1901-12-07",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 7 December 1901, p. 8, personal column (bpt6k7624274n)",
+   "date": "7 December 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 68,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624274n/f8.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notice was compared with the BnF scan by an AI agent: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A to H are digits, I is 1, T is 0, and the second half of the alphabet runs backwards.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading found in this repository, on Müller's list (Le Figaro only) or on the web."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): A to H are digits, I is 1, T is 0, and the second half of the alphabet runs backwards.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 15 of 15 cipher words. The notice was compared with the BnF scan by an AI agent: no difference.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A to H are digits, I is 1, T is 0, and the second half of the alphabet runs backwards. The rule leaves little free, and the places prove it: *Dussac, Lanouaille, Dordogne* are neighbours.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "15 of 15 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The rule leaves little free, and the places prove it: *Dussac, Lanouaille, Dordogne* are neighbours."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4971",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1901-12-07",
+    "label": "7 December 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 15,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "15 of 15 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "A new address in the Dordogne."
+   }
+  ],
+  "first_break": true
+ }
+}

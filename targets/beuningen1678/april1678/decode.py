@@ -62,7 +62,7 @@ def fold(s):
     return re.sub(r"[^a-z]", "", s.lower()).replace("v", "u").replace("j", "i").replace("é", "e")
 
 DOCS = [
-    ("1678-04-16", "1678-04-16_transcription.txt", "1678-04-16_reading.md", "1678-04-16_decryption.txt", 51, 49),
+    ("1678-04-16", "1678-04-16_transcription.txt", "1678-04-16_reading.md", "1678-04-16_decryption.txt", 51, 48),
     ("1678-04-19", "1678-04-19_transcription.txt", "1678-04-19_reading.md", "1678-04-19_decryption.txt", 39, 36),
 ]
 

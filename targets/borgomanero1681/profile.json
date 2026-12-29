@@ -317,6 +317,12 @@
    ],
    "what": "Applied the unchanged table to B1, B4, four Carpio and two Medinaceli dispatches, with a recurring-only comparison. Also compared three negative controls from other systems.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "An original key sheet (AGR Brussels, SEG 2560; private images) transcribed twice by AI agents for Brice Dudout and compared with table_vienna.tsv: 124 of 161 shared signs agree (77.0%), 126 of 159 in the first reading; the bar of 80% fixed in advance was not met, the best other sheet of the bundle has 5 of 78 (PR #5015). Not applied to the dispatches.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -426,6 +432,7 @@
   "notes": "The scorer uses train/canon.tsv. Complete codebook identity, the date each post changed and the official issue number remain open.",
   "provenance": "contributed",
   "credits": [
+   {"who": "dudout", "role": "transcription", "note": "original key sheet of AGR Brussels, SEG 2560, with Claude agents, and its comparison with the table, PR #5015", "date": "2026-12-29"},
    {
     "who": "contemporary",
     "role": "key or decipherment used",

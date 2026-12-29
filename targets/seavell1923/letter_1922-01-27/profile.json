@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "seavell1923/letter_1922-01-27",
+ "title": "Luis Corona, Mexico City, to Félix Díaz, 27 January 1922 (CEHM-Carso DCXXI.4.345.2): reversed-7 and A=04 numbered alphabet with reversed-letter homophones",
+ "documents": [
+  {
+   "id": "DCXXI.4.345.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.345.2",
+   "date": "27 January 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "Luis Corona, Mexico City -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "Brief pencil keyword notes in the left margin beside paragraphs (T. Cor Blanco, Filiberto Grijalva, Gral. Arellano, hablar con G. S., Gral. Loyo, quitarle las fuerzas - rebelarse, Arzobispo, Papa); not used by derive_key.py."
+   },
+   "length": {
+    "tokens": 138,
+    "distinct": 33,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/345/2/DCXXI.4.345.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed from compact JPEG crops of DCXXI.4.345.2.0001.jpg (draft Apple Vision OCR checked sign by sign on image crops)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "27-letter Spanish numbered alphabet (with k, ñ, w) from a=04 to z=30, paired with a reversed second alphabet (a-g = 6..0 and h-z = Z..H with Ñ counted; H=z, Q=p, R=o, Y=i appear in Arzobispo).",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "found": "before attempt",
+   "used": false,
+   "where": "Daniel Bourdeau, 23 December 2026 (research/hunt_2026-12-23/mexico5/held.json) recovered the reversed-7 numeric alphabet on DCXXI.4.345.2; targets/seavell1923/letters_1922/README.md (PR #4795, 28 December 2026) already proposed the reversed-letter Arzobispo alphabet (6..0 + Z..H with Ñ) and confirmed 29=y (Loyo) on two later letters by the same correspondent. Brief 1922 pencil topic notes also stand in the left margin. None of these were used by derive_key.py. No published reading found; Narváez 2019 and HCPortal were not checked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and rules; AI agents transcribed the scan, ran automated key recovery, validated the key, and wrote the folder. No person has checked the scan or reading.",
+  "tools": [
+   "targets/seavell1923/letter_1922-01-27/derive_key.py",
+   "targets/seavell1923/letter_1922-01-27/decode.py",
+   "docs/_validate.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 9 cipher runs (138 tokens) directly from compact JPEG crops of DCXXI.4.345.2.0001.jpg.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "derive_key.py searched all 40 forward starts x 11 reversed single-digit prefix lengths on transcription.txt using es-modern 4-grams, uniquely recovering A=04 with reversed-7 single digits (-2.0290 vs runner-up -5.7934), and searched all 27 reversed Spanish capital shifts (with Ñ) on R08 to recover H=z, Q=p, R=o, Y=i (arzobispo, -1.2439 vs -5.4447).",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 138 tokens, 33 types, es-modern order 4: reading -2.257 per letter; random keys -7.258 (z 7.0); key annealed onto shuffled ciphertext best -2.99 (mean -3.26, z 5.9); annealer on the real text -2.663. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 138, "types": 33, "tokens_per_type": 4.18, "score": -2.257, "nulls": {"random keys": {"n": 200, "mean": -7.258, "sd": 0.715, "max": -5.647, "z": 7.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.26, "sd": 0.169, "max": -2.99, "z": 5.9, "p": 0.1429}}, "power": -2.663, "verdict": "pass", "notes": "claimed per-occurrence score -2.257; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.663"}, 
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "The key was already in this repository (research/hunt_2026-12-23/mexico5, Daniel Bourdeau, 23 December 2026). derive_key.py finds it again from the cipher signs alone, which is a check, not a first recovery. Automated ciphertext-only search over shifted numbered alphabets with reversed single-digit prefix and reversed capital homophones (derive_key.py); confirmed by docs/_validate.py and by the 1922 left-margin keyword notes.",
+  "key_file": "key.tsv",
+  "key_evidence": "Unique global maximum in derive_key.py across 440 numeric tables (-2.0290 vs -5.7934); docs/_validate.py pass; agrees with 1922 margin notes, targets/seavell1923, and targets/seavell1923/letters_1922 (PR #4795).",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 22 of 22 cipher words clean (100.0%), 21 of 22 (95.5%) from the numeric table alone; image-only count 22 of 22.",
+  "verification": ["contemporary decipherment", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico5/held.json",
+    "note": "Identified DCXXI.4.345.2 in the CEHM-Carso DCXXI hunt."
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/mexico5/held.json; targets/seavell1923/letters_1922/README.md",
+    "note": "Recovered the reversed-7 numbered alphabet from DCXXI.4.345.2 (23 Dec) and proposed the reversed 6..0 + Z..H (with Ñ) Arzobispo alphabet and 29=y (Loyo) on two later letters in seavell1923/letters_1922 (PR #4795, 28 Dec)."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1922",
+    "note": "Unknown hand of the brief pencil keyword notes in the left margin of DCXXI.4.345.2; not used for key recovery."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: full transcription from scan crops, ciphertext-only key recovery script on DCXXI.4.345.2 (documenting all seven reversed digits 6..0 alongside 04..10, 29=y, 30=z, and H/Q/R/Y in Arzobispo), reading, translation, replay, and statistical validation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Unobserved signs 09 (f), 14 (k), 18 (ñ), 27 (w), 28 (x) and 16 unused reversed-letter homophones (Z..H with Ñ)",
+    "blocker": "no-key-material",
+    "detail": "They do not occur in DCXXI.4.345.2 (O=r and Ñ=s occur in targets/seavell1923/letters_1922)."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.4.345.2",
+    "label": "DCXXI.4.345.2, 27 January 1922",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 22,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Luis Corona reports on Lieutenant Colonel Blanco, Filiberto Grijalva, General Arellano's plan to approach Guadalupe Sánchez, General Loyo's threat to rebel if stripped of his command, and a delay seeing the Archbishop after Pope Benedict XV's death.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4959 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain Spanish, no hole in 22 words. The whole page was compared with the public scan: 138 signs, no difference; the notes in the margin agree."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scan is linked in sources.tsv."
+ }
+}

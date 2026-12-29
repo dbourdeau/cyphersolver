@@ -1,4 +1,4 @@
-# taphos415: Jerusalem, Taphos cod. 415 (1625/1626): three Atbash words in the colophon of Laurentios of Cyprus
+# taphos415: Jerusalem, Taphos cod. 415 (1625/1626): the three words left unread in the cipher colophon of Laurentios of Cyprus
 
 Status: finished (24-letter Greek Atbash applied unchanged to the printed catalogue text; 23/23 letters, 3/3 words).
 
@@ -14,11 +14,11 @@ Jerusalem, Library of the Greek Orthodox Patriarchate, Taphos (Panagios Taphos) 
 
 ## What was happening
 
-In December 1625/1626, the Cypriot monk Laurentios copied a *Life of St. John the Almsgiver* (Patriarch of Alexandria, himself a Cypriot from Amathus) in a manuscript now preserved in the Taphos collection of the Greek Orthodox Patriarchate of Jerusalem. In his closing colophon he signed his name in clear Greek and appended three enciphered words (`ξωθυμζ´πκε· νκμωγκέ· οειθύκε`) repeating his name, monastic rank, and homeland in 24-letter Atbash.
+In December 1625/1626, the Cypriot monk Laurentios copied a *Life of St. John the Almsgiver* (Patriarch of Alexandria, himself a Cypriot from Amathus) in a manuscript now preserved in the Taphos collection of the Greek Orthodox Patriarchate of Jerusalem. At the end stands a note which Papadopoulos-Kerameus calls cryptographic. He read it ("which I read thus"): the Life was written by Laurentios, hieromonk, of Cyprus, on 28 December 1625, and "you who read, pray also for me". There he printed three words as they stand (`ξωθυμζ´πκε· νκμωγκέ· οειθύκε`). In 24-letter Atbash they give the name, the rank and the homeland: "pray also for me, Laurentios, monk, of Cyprus". He does not say which cipher the rest of the note uses, and he does not print its cipher letters.
 
 ## Earlier work
 
-Papadopoulos-Kerameus (1891, p. 415) printed the three cipher words verbatim at the end of the colophon without decoding them. Upstream project sweep `research/sweep_2026-12-27_unread_in_print_2` noted the entry briefly under "After 1500" ("Saba [sic: Taphos] 415, a few words left"). No earlier decipherment was found in Papadopoulos-Kerameus, Gardthausen, DECODE, or web searches.
+Papadopoulos-Kerameus (1891, p. 415) read the cipher note and printed his reading. Only these three words he printed in cipher, without a word on them. The reading of the rest of the note is his. Upstream project sweep `research/sweep_2026-12-27_unread_in_print_2` noted the entry briefly under "After 1500" ("Saba [sic: Taphos] 415, a few words left"). No earlier decipherment was found in Papadopoulos-Kerameus, Gardthausen, DECODE, or web searches.
 
 ## Verification
 
@@ -37,7 +37,7 @@ Papadopoulos-Kerameus (1891, p. 415) printed the three cipher words verbatim at 
 ## Escalation
 
 - [x] siblings: all five volumes of Papadopoulos-Kerameus (*Hierosolymitike Bibliotheke* I–V) checked via printed index images and text layers; sibling Greek Atbash note in `mpt562b` (linked).
-- [x] clear-pages: the immediately preceding clear Greek colophon in P-K I, p. 415 names Laurentios of Cyprus, independently confirming the decoded name and demonym.
+- [x] clear-pages: the rest of the note, in the reading of Papadopoulos-Kerameus, names Laurentios, hieromonk, of Cyprus. This agrees with the decoded name, rank and homeland.
 - [x] known-keys: 24-letter Greek Atbash fits 23/23 letters unchanged.
 - [x] print: checked Papadopoulos-Kerameus I (1891) p. 415 page image; no prior reading found.
 - [n/a] key-rebuild: standard published system.

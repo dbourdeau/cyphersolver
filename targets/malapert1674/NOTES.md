@@ -10,7 +10,7 @@ Nationaal Archief, The Hague, Staten-Generaal (**NL-HaNA 1.01.02**), **inv. 1114
 
 ## How the cipher works
 
-A reversed numbered monoalphabetic substitution over the 20-letter sequence `a`–`u` (without `j`), running downwards from **`31 = a`** to **`12 = u`**, with numbers above `31` (`36`) acting as a null:
+A reversed numbered monoalphabetic substitution over the 20-letter sequence `a`–`u` (without `j`), running downwards from **`31 = a`** to **`12 = u`**, with `36` before the first word without a value (Brasser's report of 1672, in the same table, opens with `39`, also without a value):
 
 | cipher | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 | 15 | 14 | 13 | 12 | 36 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -41,13 +41,13 @@ In June 1674, during the Franco-Dutch War, French forces had just taken Besanço
 ## Remaining gaps
 
 - Line 530L.17, initial `23` (*ieembarqueert* for *geembarqueert*) - blocker: `needs-physical-access`; the register (`inv. 11148`) is a fair copy, and only Malapert's original letter could confirm `25` in the original.
-- Letters `c, d, g, h, k, p` and `w..z` do not appear in the three-word passage - blocker: `too-short`; interpolated from the regular descending sequence `31 = a .. 12 = u` (only 27 cipher numbers appear in the letter).
+- Letters `c, d, g, h, k, p` and `w..z` do not appear in the three-word passage - blocker: `too-short`; interpolated from the regular descending sequence `31 = a .. 12 = u` (only 27 cipher numbers appear in the letter). The register copy of Brasser's report of 1672 has the same values for them, and 11 = w, 10 = x, 9 = y.
 
 ## Escalation
 
 - [x] siblings: searched the register volume (`inv. 11148`) and Malapert's correspondence in the archive index for further passages in this numbered cipher; none found.
 - [x] clear-pages: checked adjacent scans (`0529`, `0530`) for any clear copy or gloss; none present.
-- [x] known-keys: checked existing targets in the repository; no matching reversed `31=a..12=u` key found.
+- [x] known-keys: the same table is in `targets/brasser1672/parallel/key_register.tsv`: the number cipher of Theodore Brasser's report to the States General of 3 July 1672 (inv. 11670), 31 = a down to 9 = y, with a clerk's decipherment of the time beside it. All 20 letters agree. Found in the review of PR #4980, after this reading was made.
 - [x] print: checked repository catalogue and indices; no prior edition or reading found.
 - [x] key-rebuild: recovered directly from ciphertext via exhaustive shifted/reversed alphabet search (`derive_key.py`).
 - [x] retry: re-examined every digit on a high-resolution crop of scan 0530L.

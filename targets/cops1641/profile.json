@@ -117,10 +117,10 @@
  ],
  "outcome": {
   "class": "already solved",
-  "fraction_read": 0.9655,
+  "fraction_read": 1.0,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "decode.py: 84 of 87 cipher words (425 of 428 cipher letters) decoded mechanically by the 4-shift rule and 5 codes; 3 shared encipherer slips.",
+  "fraction_read_source": "decode.py: 84 of 87 cipher words (425 of 428 cipher letters) decoded mechanically by the 4-shift rule and 5 codes; the other 3 have a slip of one letter and are given by the clear minute of the same letter, so all 87 count as read.",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered based on adjacent plaintext",
@@ -154,8 +154,15 @@
     "cipher_markup": "*",
     "state": "read",
     "cipher_words": 87,
-    "holes": 3,
-    "read_share": 0.9655,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4980 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "The text agrees word for word in sense with the clear minute on the page before it. The key alone gives 84 of 87 words. The other three have a slip of one letter, and the clear minute gives each of them, so they count as read. Part of the first cipher page was compared with scan 564."
+    },
     "note": "Contemporary clear minute faces the cipher on 4563 scan 0564L; no first reading is claimed. Mechanical decode recovers 84 of 87 cipher words (3 shared single-letter slips).",
     "summary": "The States General instruct Secretary Cops in Constantinople to encourage Prince George I Rákóczi of Transylvania in his proposed anti-Habsburg alliance without committing Dutch subsidies or troops."
    }

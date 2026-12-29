@@ -41,7 +41,7 @@
   },
   {
    "id": "1678-04-16",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 8590, scans 0023 (right) and 0024 (left and right), pp. 1270-1271",
    "date": "1678-04-16",
    "year": 1678,
@@ -78,7 +78,7 @@
   {
    "id": "1678-04-19",
    "read": "read in part",
-   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 8590, scans 0037 (right) and 0038 (left and right), pp. 1265 and 1286",
+   "shelfmark": "Nationaal Archief (The Hague), Staten-Generaal, NL-HaNA 1.01.02 inv. 8590, scans 0037 (right) and 0038 (left and right), pp. 1285 and 1286",
    "date": "1678-04-19",
    "year": 1678,
    "country": "Netherlands",
@@ -198,11 +198,11 @@
   }
  ],
  "outcome": {
-  "class": "read",
-  "fraction_read": 0.9595,
+  "class": "read in part",
+  "fraction_read": 0.9538,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "decode.py and april1678/decode.py: 166 of 173 cipher groups given whole by the code book (81/83 Feb 15, 49/51 Apr 16, 36/39 Apr 19).",
+  "fraction_read_source": "decode.py and april1678/decode.py: 165 of 173 cipher groups given whole by the code book (81/83 Feb 15, 48/51 Apr 16, 36/39 Apr 19).",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "read after matching with key from external sources",
@@ -223,9 +223,9 @@
     "detail": "Slips of the writer; the book gives other values. The sense gives d 861, the King of France, and konde."
    },
    {
-    "item": "April 1678 register slips (194:, b251, 143, 114:, d344)",
+    "item": "April 1678 slips in the register copy (b670, 194:, b251, 143, 114:, d344)",
     "blocker": "needs-physical-access",
-    "detail": "Five single-digit slips in the States General register copy (inv. 8590); three reflect 4/9 confusion in Van Beuningen's hand."
+    "detail": "Six numbers in the States General register copy (inv. 8590) give another word than the sense asks for; each differs in one digit from the number of the right word, three of them 4 for 9."
    }
   ],
   "texts": [
@@ -259,11 +259,18 @@
     "translation": "april1678/1678-04-16_translation.md",
     "language": "nl",
     "cipher_markup": "*",
-    "state": "read",
+    "state": "read in part",
     "cipher_words": 51,
-    "holes": 2,
-    "read_share": 0.9608,
-    "note": "Two copyist slips: 194: (op) for 199: (syn), and b251 (illuderen) for b851 (Natie).",
+    "holes": 3,
+    "read_share": 0.9412,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4980 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "The sentences are whole and fit the clear text around them: powers sent with orders not to conclude, only a project instead of a treaty, and the King, Parliament and the allies displeased. All number groups were compared with scans 23 and 24; one was corrected (b670, not b620)."
+    },
+    "note": "Three slips: b670 (marsch) for b620 (Maken), 194: (op) for 199: (syn), and b251 (illuderen) for b851 (Natie).",
     "summary": "Van Beuningen warns Fagel that restrictive orders on peace, war, and the French trade ban will prevent concluding an offensive alliance before Parliament meets and jeopardize subsidies."
    },
    {
@@ -278,6 +285,13 @@
     "cipher_words": 39,
     "holes": 3,
     "read_share": 0.9231,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4980 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "The sentences are whole and fit the clear text around them: a peace below the terms of the treaty, and Spain giving up the towns on the Scheldt, Valenciennes, Tournai and Conde. All number groups were compared with scans 37 and 38, without a difference."
+    },
     "note": "Three copyist slips: 143 (geen) for 193 (ontrent), 114: (buyten) for 119: (Coning), and d344 (tractabel) for d343 (tractaat).",
     "summary": "Van Beuningen tells Wallenstein and Borgomanero that the Governor of the Spanish Netherlands has consented to peace below treaty terms, while the French ambassador claims Spain will yield Valenciennes, Tournai, and Condé."
    }
@@ -315,9 +329,9 @@
     "who": "ajbeling",
     "role": "transcription",
     "date": "2026-12-29",
-    "note": "Andrew Beling, with AI agents: added the two bare April 1678 dispatches (NL-HaNA 1.01.02 inv. 8590, scans 0023-0024 and 0037-0038) and 49 code-book entries from 1.10.29 inv. 1208."
+    "note": "Andrew Beling, with AI agents: added the two bare April 1678 dispatches (NL-HaNA 1.01.02 inv. 8590, scans 0023-0024 and 0037-0038) and 49 code-book entries from 1.10.29 inv. 1208; b670 was added in the review."
    }
   ],
-  "notes": "Reads the three Westminster dispatches (5/15 Feb, 6/16-8/18 Apr, and 9/19 Apr 1678) with the surviving code book (1.10.29 inv. 1208); key.tsv holds the letters and 50 word codes of the February sheet, and april1678/key_additions.tsv adds 49 further code-book entries for the April dispatches."
+  "notes": "Reads the three Westminster dispatches (5/15 Feb, 6/16-8/18 Apr, and 9/19 Apr 1678) with the surviving code book (1.10.29 inv. 1208); key.tsv holds the letters and 50 word codes of the February sheet, and april1678/key_additions.tsv adds 50 further code-book entries for the April dispatches."
  }
 }

@@ -201,7 +201,7 @@
   "class": "not read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Key D (29 settled groups) was recovered from the July 1921 Polish intercepts alone via Ottoman Turkish 4-gram annealing and confirmed by matched-effort 6913-only controls and blind transfer to unseen 6912; the texts remain classed 'not read' ('decoded, not read') because noise and unsettled rare letters leave holes in half of 6913 and most of 6912.",
+  "method_basis": "Key D (28 settled groups) was recovered from the July 1921 Polish intercepts alone via Ottoman Turkish 4-gram annealing and confirmed by matched-effort 6913-only controls and blind transfer to unseen 6912; the texts remain classed 'not read' ('decoded, not read') because noise and unsettled rare letters leave holes in half of 6913 and most of 6912.",
   "key_evidence": "Matched-effort C++ homsolve on 6913 alone (40 restarts x 1.5M iters, clean open LM, zero 6912) beats 10/10 matched shuffles (-2.5988 vs max -2.8310), recovers 18/27 core groups blind, and transfers to unseen 6912 (44/62 groups covered) beating 1,996/2,000 random-label and 1,986/2,000 fixed-space permutations (2,000/2,000 and 1,996/2,000 under the in-domain Key A+B LM fit); frozen split confirms 923=ا at rank 2/32 in both directions; yrasool's independent blind fit (PR #1978, 28 Dec 2026) agrees on 12/18 compared groups (0/20,000 shuffles); historical records independently corroborate Dr. Raik, 3rd Caucasian Division, Tuapse, and Col. Şevket Seyfi in July 1921.",
   "contribution": [
    "transcription",
@@ -220,7 +220,15 @@
     "who": "vandergalien",
     "role": "solution",
     "date": "2026-12-28",
-    "note": "Key D recovered from ciphertext-only, two-pass blind native-scan transcription and collation, frozen-split testing, matched-effort controls, readings and translations (AI-assisted; AI disclosure in NOTES.md; yrasool credited in NOTES.md and PRIOR_ART.md for independent 28 Dec 2026 PR #1978 blind Key D fit with 12/18 agreement pending addition to contributors.json)."
+    "note": "Key D recovered from ciphertext-only, two-pass blind native-scan transcription and collation, frozen-split testing, matched-effort controls, readings and translations (AI-assisted; AI disclosure in NOTES.md)."
+   },
+   {
+    "who": "yrasool",
+    "role": "verification",
+    "covers": "18 groups of the key",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1978",
+    "note": "A blind machine fit of 18 values on the same two telegrams, posted before the table was shown; 12 of 18 agree. It checks the key, not the reading (AI-assisted)."
    },
    {
     "who": "bourdeau",

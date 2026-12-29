@@ -9,7 +9,7 @@ Contributed by **Andrew Beling (ajbeling)** with AI agents, 29 December 2026.
 - **Witness A (secret military register):** Nationaal Archief, The Hague, Staten-Generaal (**NL-HaNA 1.01.02**), **inv. 4573**, scans **0627–0628** (p. 538).
 - **Witness B (secret resolution minutes):** **NL-HaNA 1.01.02**, **inv. 3920**, scan **0339** (left and right).
 
-Witness B corrects two single-digit copyist slips present in Witness A (`83` for `88` in *trecken*, and `27` for `25` in *regimenten*).
+Two numbers that are less clear in Witness A (`83` in *trecken*, written over another figure, and `27` in *regimenten*) are plain in Witness B.
 
 ## How the cipher works
 
@@ -35,13 +35,13 @@ Dated at Zutphen on 9/19 May 1672 — at the outbreak of the *Rampjaar* (Disaste
 ## Checks and reproduction
 
 - `python3 targets/maastricht1672/derive_key.py` fits the wheel on the final `T`-setting phrase (*op de securiteyt*, 14 letters) and tests zero-parameter generalization across all 15 earlier disk settings: **143 of 145 letters (98.6%)** match the marginal clear text, versus a mean of **9.5%** (maximum **17.2%**) across 500 shuffled wheels.
-- `python3 targets/maastricht1672/decode.py --check` decodes `transcription.txt` with `key.tsv` and verifies **59 of 64 cipher words (92.2%)**.
+- `python3 targets/maastricht1672/decode.py --check` decodes `transcription.txt` with `key.tsv` and verifies **59 of 64 cipher words (92.2%)**. The clear text in the margin gives the other five (*veertig*, *off*, *zuylesteyn*, *by*, *wanneer*), so all 64 count as read.
 - `python3 docs/_replay.py maastricht1672 --check` confirms mechanical replay with 0.0% unmarked.
 - AI agents transcribed both witnesses from Nationaal Archief scans. No person has checked the images.
 
 ## Transcription doubts
 
-- `83` in *trecken* (627R.29) and `27` in *regimenten* (627R.33) - read: `83` and `27` from Witness B (`inv. 3920`, scan 0339), where both are clearly written and yield exact letters (`e` and `t`); Witness A (`inv. 4573`, scan 0627R) writes `88` and `25`.
+- `83` in *trecken* (627R.29) and `27` in *regimenten* (627R.33) - read: `83` and `27` from Witness B (`inv. 3920`, scan 0339), where both are clearly written and yield exact letters (`e` and `t`); in Witness A (`inv. 4573`, scan 0627R) the `83` is written over another figure, and the `27` has the same form as the other 27s of the page. Both can be read there too (review of PR #4980).
 - Five shared slips present in both witnesses are left as holes in the strict count: `V,34,58,46,48,38` (*ueerti* for *veertig*, final `g` omitted), `61` (*o* for *off*), `41,37,64,28,94,35,36,46,89,30` (*zuylestezn*, `30=z` for `29=y`), `24,71` (`24` outside `25`–`96` for `26=b` in *by*), and `31,83,71,96,39,63,27` (*wanoeer*, `96=o` for `95=n`).
 
 ## Remaining gaps
@@ -51,7 +51,7 @@ Dated at Zutphen on 9/19 May 1672 — at the outbreak of the *Rampjaar* (Disaste
 
 ## Escalation
 
-- [x] siblings: compared both contemporary witnesses (`inv. 4573` scans 0627–0628 and `inv. 3920` scan 0339); Witness B resolves two copyist errors in Witness A.
+- [x] siblings: compared both contemporary witnesses (`inv. 4573` scans 0627–0628 and `inv. 3920` scan 0339); Witness B makes two numbers plain that are less clear in Witness A.
 - [x] clear-pages: contemporary marginal clear text accompanies the cipher on both witnesses.
 - [x] known-keys: compared with the later 24-letter 3-ring wheel in `heemskerck1694` (`26`–`97`, shifted +1); this 1672 disk uses `25`–`96` with the setting letter itself as `25` and as the word's initial letter.
 - [x] print: checked repository targets and catalogue; no prior publication of this key found.

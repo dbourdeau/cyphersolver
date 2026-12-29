@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "romano1884",
+ "title": "General Leopoldo Romano, Tepic, to the Minister of War, 17 November 1884, a telegram partly in number cipher (AHSEDENA XI/481.4/11828)",
+ "documents": [
+  {
+   "id": "11828 p. 184",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11828, PDF p. 184",
+   "date": "1884-11-17",
+   "year": 1884,
+   "country": "Mexico",
+   "route": "Tepic -> Mexico City",
+   "places": {
+    "from": "Tepic",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11828 p. 185.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11828.pdf#page=184",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters; each letter has three numbers with the same units figure.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 40,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same file. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Contributor: the telegram set against its clear copy (11828 p. 185).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 11 of 14 cipher words straight from the key, 3 with a slip in the numbers from the clear copy. Compared with 1996 key files of the repository, none fits. 11828 p. 184: Compared with the scan in the review by an AI agent: no difference in the numbers.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same file.",
+  "key_file": "key.tsv",
+  "key_evidence": "72 of 76 numbers have the letter that the clear copy asks for (contributor). Held out by halves (review): 14 right, 1 wrong, 21 not known, and 18, 1, 16: a weak test, the text is short.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "The statistical test of the repository (`_validate.py`) says \"too short\": fewer than 80 letters. So the clear copy is the evidence for this key, not the numbers alone."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 14 of 14 cipher words; 11 straight from the key, 3 with a slip from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "The telegram, the key and the readings. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Copies of the telegrams. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time: 11828 p. 185.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11828.pdf#page=185"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11828 p. 184",
+    "label": "17 November 1884, Romano: Rentería and the rebels leave Jesús María",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 17 November 1884, Romano: Rentería and the rebels leave Jesús María",
+    "translation": "translation.md",
+    "summary": "Rentería and all the rebels left Jesús María on the 12th by the sierra of Bolaños towards Huajimic.",
+    "cipher_words": 14,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "11 of 14 cipher words straight from the key, 3 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4954 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish, clear and cipher words together. 11 of 14 cipher words straight from the key, 3 with a slip in the numbers from the clear copy. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

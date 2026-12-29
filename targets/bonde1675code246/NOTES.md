@@ -7,7 +7,7 @@ Stockholm, Riksarkivet, Diplomatica Gallica, SE/RA/2105/I/A/24/54 (Envoyén Carl
 (<https://sok.riksarkivet.se/bildvisning/R0003797_00113>, <https://sok.riksarkivet.se/bildvisning/R0003797_00114>).
 Same volume as `bonde1676` (catalogue 2317). No images or crops are published here: link the Riksarkivet viewer.
 
-**State: read in part, from the period decipherment.** The chancery's ink gloss deciphers the whole letter. Its first
+**State before 26 December 2026 (the unified reading is in the last section): read in part, from the period decipherment.** The chancery's ink gloss deciphers the whole letter. Its first
 half (gloss lines G01-G20 of 113 right) is read here as sentences with scattered holes (about 90% of words). The rest
 of the gloss (G21-G33 and 114 left lines 1-4) is read only in part, with many holes, and stays "decoded, not read".
 The draft key built from the gloss is **not validated** (0.66 resubstitution after pass 4, see below).

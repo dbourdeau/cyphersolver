@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "target": "alreves1908",
+ "title": "F. F. in El Liberal, 10 January 1908: Spanish read backwards",
+ "documents": [
+  {
+   "id": "1908-01-10",
+   "read": "read",
+   "shelfmark": "El Liberal (Madrid), 10 January 1908, p. 4 (Biblioteca Nacional de España, Hemeroteca Digital)",
+   "year": 1908,
+   "date": "1908-01-10",
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text printed for the cipher words."
+   },
+   "length": {
+    "tokens": 153,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_1908-01-10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=7e788643-6ad5-4916-9f6f-101296755e71&page=4",
+    "image_quality": "fair",
+    "notes": "Copied by Carlos Ortega's agent from the enlarged page. Not compared with the scan by this project: the library's server refused our request."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "The whole message is written backwards: the letters of each word and the order of the words. No substitution.",
+  "symbol_kind": "letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": ""
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Carlos Ortega found no earlier publication in three web searches; nothing in this repository.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Carlos Ortega directed the work. No expert has reviewed the readings and no person of this project has checked the letters.",
+  "models": [
+   "a Claude model (Anthropic), with Carlos Ortega",
+   "PR review (AI agent, for the maintainers)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "The notices copied line by line from the enlarged newspaper pages (Carlos Ortega, issue #4994).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "By eye: Spanish read backwards.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "decode.py applies the key to every copy: 39 of 39 cipher words, 0 holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The key has at most nine figures with a fixed order; a permuted letter key is not the right test."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "method_basis": "The rule was seen from the printed words themselves; no key or clear copy was used.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "The rule has no free choice and gives 39 Spanish words in a row.",
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 39 of 39 cipher words; misprints, doubtful and unread words are holes; clear text is not counted.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4994",
+    "note": "Carlos Ortega, with Claude (Anthropic): found the notices in the Hemeroteca Digital, copied, read and translated them; github.com/coforfe/anuncios-en-clave, text CC BY 4.0, code MIT."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1908-01-10",
+    "label": "El Liberal, 10 January 1908",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_1908-01-10.txt",
+    "decryption": "decryption_1908-01-10.txt",
+    "reading": "reading_1908-01-10.md",
+    "translation": "translation_1908-01-10.md",
+    "cipher_words": 39,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Takes leave of someone who seems indifferent.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4994 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected Spanish; the key gives the words. Not compared with the scan."
+    }
+   }
+  ]
+ }
+}

@@ -124,9 +124,9 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.8333,
   "fraction_read_method": "measured",
-  "fraction_read_source": "cipher.txt with key.tsv: 12 of 12 letters (3 of 3 words)",
+  "fraction_read_source": "printed text with key.tsv: 10 of 12 letters (1 of 3 words); the sign printed as sampi is read as koppa in the other two words",
   "fraction_read_unit": "tokens",
   "verification": [
    "key confirms",
@@ -143,12 +143,12 @@
    }
   ],
   "method": "read after matching with key from external sources",
-  "method_basis": "Standard Byzantine 9+9+9 numeral cipher applied unchanged after identifying the 1915 curved-pi punch as koppa (ϙ = ι); paired with part 2 in mpt562b.",
+  "method_basis": "Standard Byzantine 9+9+9 numeral cipher applied to the printed letters; the sign printed twice as sampi is read as koppa (ϙ = ι), a correction by us; paired with part 2 in mpt562b.",
   "credits": [
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "standard Byzantine 9+9+9 Greek numeral cipher; printed unread by Athanasios Papadopoulos-Kerameus, Hierosolymitike Bibliotheke V (1915), p. 119"
+    "note": "standard Byzantine 9+9+9 Greek numeral cipher; the two cryptograms were printed without a reading by Athanasios Papadopoulos-Kerameus, Hierosolymitike Bibliotheke V (1915), p. 119"
    },
    {
     "who": "ajbeling",
@@ -168,12 +168,19 @@
     "state": "read",
     "language": "Greek",
     "cipher_words": 3,
-    "holes": 0,
+    "holes": 2,
     "floor_used": true,
-    "read_share": 1.0,
+    "read_share": 0.3333,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4968 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "A short note of ownership. Only one word of three comes whole from the printed letters; in the other two the sign printed as sampi is taken as koppa. The same change is needed in both places and the note continues in mpt562b (and now of Athanasios), which supports it. Compared with the printed page; the manuscript was not seen."
+    },
     "summary": "Ownership note in Byzantine numeral reversal: 'And this [book] too belongs to Elias'."
    }
   ],
-  "notes": "Three words (12 letters): read under the rule for texts of fewer than 40 words, with 0 holes. Paired with mpt562b (part 2 on the same board in 24-letter Atbash)."
+  "notes": "Three words (12 letters): read under the rule for texts of fewer than 40 words, with 2 holes (the sign printed as sampi, read as koppa). Paired with mpt562b (part 2 on the same board in 24-letter Atbash)."
  }
 }

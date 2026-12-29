@@ -8,13 +8,15 @@
 que, persistiendo el Papa y sus ministros en no dar satisfacion, aguardo el parecer que sobre esta materia he
 pedido al señor governador de Milan, para con el y el de estos señores cardenales de nuestro partido tomar la ultima
 resolucion que fuere del mayor servicio de Su Majestad. La armada y galeras de Francia, despues de haverse mantenido
-algun tiempo sobre Catania y su costa, dicen que bolvio [?la] buelta de [?Tolon] y [?Vieres], y las galeras muy
+algun tiempo sobre Catania y su costa, dicen que bolvio [?falta] de [?gente] y viveres, y las galeras muy
 maltratadas.
 
 ## Notes
 
 - The margin is very faint; where legible it agrees with the key decode (ran = gobernador; "pa [55]" = Papa;
   ten = Francia).
-- The two places in the last sentence are the code word "rin" and the spelled "vi ve re s"; the margin there is
-  illegible on the scan. Tolón (Toulon) fits the fleet's return in autumn 1677 and the margin's capital T; "Vieres"
-  read as Hyères (the anchorage off Toulon) is a guess; the reading keeps the writer's spelling [?Vieres] (sr, 23 Oct 2026).
+- Last sentence, changed 29 Dec 2026 (proposed by Brice Dudout from the original key sheet, PR #5009; until then "[?la]
+  buelta de [?Tolon] y [?Vieres]"). DECODE's groups after "bolvio" are 80+ . l . ta . de . rin . y . vi . ve . re . s. The
+  last word is spelled in full with the key as it stands: viveres. "falta" needs 80+ to be 20+ (fa; DECODE marks the 8
+  as doubtful and the sheet has no 80), and "gente" needs rin to be xin (the sheet has no rin). Both are marked [?]
+  until they are seen on the image. The margin is illegible there.

@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "figaro1879paris",
+ "title": "Le Figaro, notice headed PARIS, 8 April 1879 (dictionary code of N.-C. Louis)",
+ "documents": [
+  {
+   "id": "1879-04-08",
+   "read": "read",
+   "shelfmark": "Le Figaro (Paris), 8 April 1879, personal notices, headed PARIS (catalogue 5827)",
+   "year": 1879,
+   "date": "1879-04-08",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text printed with the notice."
+   },
+   "length": {
+    "tokens": 53,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790408-PARIS.jpg",
+    "image_quality": "good",
+    "notes": "Copied by Tarruck Wheeler's agent (issue #4995); compared with the crop by the project's review (AI), all 53 groups, no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Groups of five figures give page, line and column of N.-C. Louis, Le dictionnaire français chiffré (Paris, Jouaust, 1871), with 1 added to the page and 4 taken from the column (without carrying). Words not taken from the book are spelled in pairs of figures from a 5 x 5 alphabet square without w: first figure the column (order 4 3 5 2 1), second figure the row.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/preuves/louis-1871.md: the book, the rule and the 45 dictionary words. The two spelled words were open there.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Tarruck Wheeler directed the work. No person has checked the numbers.",
+  "models": [
+   "Claude (Anthropic), with Tarruck Wheeler",
+   "PR review (AI agent, for the maintainers)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "literature search",
+   "what": "Reinhard's reading of the 45 five-figure groups found and used.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Tarruck Wheeler tried 86,400 letter squares (all row and column orders, both readings of a pair, alphabets without w, j or k) against about 280,000 French word forms: one square gives a word in either place, and it gives both, voulant and oublions. The third figure of 1345 is a worn 4; the published copy has 1315, with which no square gives a word in the second place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "The project's review ran the 86,400 squares again with another, smaller French word list (lang/lexicons/fr.json.gz, 43,518 forms; voulant is not in it and was added by hand): the same single square, found by oublions alone. With 1315 no square gives a word.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "A dictionary code; a permuted key proves nothing. The letter square is tested by exhaustive search."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "Book, rule and 45 of 47 words were published by Reinhard. The letter square and the two spelled words were recovered by Tarruck Wheeler from the ciphertext.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "The rule gives the page, line and column of every cell in Reinhard's table; the words make connected French. One square of 86,400 gives French words in the two spelled places. The pages of the 1871 dictionary were not opened by this project.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 47 of 47 cipher words (45 from the dictionary, 2 spelled).",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "aureleindicia",
+    "role": "prior solution",
+    "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/main/dechiffrements/preuves/louis-1871.md",
+    "note": "Reinhard found the dictionary (N.-C. Louis, 1871) and its numbering rule and read the 45 five-figure groups; suggested oublions from the sense.",
+    "published": true
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4995",
+    "note": "The letter square and the two spelled words (voulant, oublions), with Claude (Anthropic); CC BY 4.0."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimile."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1879-04-08",
+    "label": "8 April 1879",
+    "state": "read",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 47,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "A farewell signed Louis: forget the past, no more letters.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4995 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected French, a complete farewell. 'Ne voulant de votre amitié' lacks pas or plus and does not say who refuses. All 53 groups were compared with Müller's crop."
+    }
+   }
+  ]
+ }
+}

@@ -43,6 +43,8 @@ One uniform shift (-6 to decode) over `a..z`, with umlauted `u` (`ü`) shifting 
 
 Every departure from the key is listed in `slips.tsv` and marked `[ ]` in the readings. Several slips are easy visual confusions in handwriting (`g` for `q` twice: `gayf` for `qayf` = *kusz* and `goxink` for `qoxink` = *kirche*; `l` for `n` in `nkxfroilkt`; `t` for `f` in `nkxtroinkt`; `g` for `k` in `yvgfoxgt`). On 4 November and 5 November the column sits against the right edge of the bound volume, clipping five line-end words on 4 November (`rok#`, `x#`, `qx#`, `jk#`, `c#`) and one final letter on 5 November.
 
+One more departure is in the print of 11 November: `yayfky` stands without the dots of `ä` (4 November has `yäyfky`), so the key gives *suszes* for *süszes*. It is counted as read, as a missing pair of dots. Counted as a hole, 11 November has 18 of 20 words, still read by the floor for short texts, and the series 55 of 67 (82.1%).
+
 ## How it was found
 
 1. An automated search of Deutsches Zeitungsportal (DDB public Solr API) for shifted common German words across 1840-1918 newspapers flagged the 4 November 1877 notice via Caesar +6 tokens (`skot`, `toinz`, `tginsozzgm`) on 29 December 2026.

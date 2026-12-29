@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "lnumericjournal1899",
+ "title": "L. in Le Journal, 15 April 1899 (alphabet counted from 13)",
+ "documents": [
+  {
+   "id": "1899-04-15",
+   "read": "read in part",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 15 April 1899, p. 8, personal column (bpt6k7619158g)",
+   "date": "15 April 1899",
+   "year": 1899,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 131,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7619158g/f8.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notice was compared with the BnF scan by an AI agent: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The letters are numbered through, with A as 13.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "after reading",
+   "used": false,
+   "where": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) (records 10578 and 10579) had read this notice with the same numbering. The contributor did not know it."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "what": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) (records 10578 and 10579) had read this notice with the same numbering. The contributor did not know it.",
+   "result": "partial",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): The letters are numbered through, with A as 13.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 31 of 35 cipher words. The notice was compared with the BnF scan by an AI agent: no difference.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letters are numbered through, with A as 13. The rule has no free part and reads the whole notice.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8857,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "31 of 35 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The rule has no free part and reads the whole notice."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices."
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4971",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*e* for *ou* (twice), *o* for *au*, *bpn* for *bon*",
+    "blocker": "illegible",
+    "detail": "the numbers on the sheet give other letters; printed once"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1899-04-15",
+    "label": "15 April 1899",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_words": 35,
+    "holes": 4,
+    "read_share": 0.8857,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "31 of 35 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "An arrangement for secret answers."
+   }
+  ],
+  "first_break": false
+ }
+}

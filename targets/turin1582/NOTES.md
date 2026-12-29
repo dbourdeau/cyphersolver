@@ -53,10 +53,15 @@ The two solutions agree on nearly every sign, also on the ring with a stem as bo
 
 The printed letters of Mandelot and Villeroy were not searched. Catalogue 11373 is another letter of the volume (f. 74, 5 May 1584).
 
+## Verification, 29 December 2026
+Brice Dudout, with a Claude agent, copied cipher lines 6 to 11 blind from the image and then applied `key.tsv` ([issue #4988](https://github.com/dbourdeau/cyphersolver/issues/4988)): 155 of 156 signs agree with `transcription.txt`, and 34 of 34 words with *q* as the second value of S05 (31 with *a* only). Lines 1 to 5 and 12 to 14 were not checked. The published work also used Claude models. No key value and no count changes.
+
 ## Transcription doubts
 
 - *ESERA* (line 13) - read: S01 S04 S01 S06 S05; checked: image, decode; clear signs, not understood
-- *PRENSE* (line 6) - read: as transcribed; checked: image, decode; clear signs, meaning not sure
+- *PRENSE* (line 6) - read: as transcribed; checked: image, decode, blind copy (#4988); clear signs. Brice Dudout proposes another word division, *grant esprense* (*grant espérance*, "great hope of what is owed to you"); it changes no sign and fits the sentence, but the word stays a hole until a reader of sixteenth-century French agrees
+- line 9, sign 35 (S18) - read: null; checked: image, blind copy (#4988); its bar is at the top, while the other seven S18 have it at the foot. It may be a sign of its own, perhaps *h* (*chifre*); one occurrence, open
+- line 11, sign 7 (S32) - read: null; checked: image, blind copy (#4988); a blotted or cancelled sign rather than a sign of its own; open
 
 ## Remaining gaps
 

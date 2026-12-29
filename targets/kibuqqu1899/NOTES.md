@@ -9,7 +9,7 @@ Not in the catalogue. Le Journal (Paris), 28 October 1899, p. 4, Petite correspo
 
 ## The key
 
-Letters are exchanged in pairs: A and Y, B and L, C and K, D and J, E and U, F and H, I and O, N and X, P and V, Q and T, R and S; G stays G. The figures 3 and 27 are in clear.
+Letters are exchanged in pairs: A and Y, B and L, C and K, D and J, E and U, F and H, I and O, N and X, P and V, Q and T, R and S; G stays G. The table follows a rule (seen by the contributor): the vowels, the consonants B to L and the consonants M to Z, without W, are each written backwards in their own group (A and Y, E and U, I and O; B and L, C and K, D and J, F and H; N and X, P and V, Q and T, R and S). By the rule M would go with Z; neither occurs in the notice. The figures 3 and 27 are in clear.
 
 ## Why the key is right
 

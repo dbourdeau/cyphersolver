@@ -95,7 +95,7 @@ readings are in `read/R*.raw.txt`. They inherit DECODE's transcription slips: a 
 > con la llegada del Cardenal de Estrées a Turín se teme alguna gran novedad en Italia; y las cosas de [Flandes] se
 > hallan en el estado que V.S. sabe. Si bien en las materias del Congreso parece debemos suspender el juicio hasta ver
 > lo que resulte del abocamiento del Príncipe de Orange con el Rey de Inglaterra. En los embarazos de esta corte no se
-> me ofrece qué añadir a lo que diré a V.S. en mis antecedentes, sino que, si bien aguardaba este correo las órdenes
+> me ofrece qué añadir a lo que diré a V.S. en mis antecedentes, porque, si bien aguardaba este correo las órdenes
 > de S.M., no las he recibido; pero no dudo las traerá el siguiente, pues de Madrid me avisan que habían llegado allá
 > las cartas en que di los primeros avisos sobre estas dependencias.
 
@@ -117,8 +117,8 @@ readings are in `read/R*.raw.txt`. They inherit DECODE's transcription slips: a 
 - **R1009, 25 Sept.** The false rumours spread against the Spaniards. Carpio pressed the Pope for remedy and got
   neither remedy nor an inquiry. He has referred the matter to the viceroy of Naples and the governor of Milan.
 - **R1006, 2 Oct.** The offences to the Spanish nation continue. He has asked the governor of Milan and the cardinals
-  of the Spanish party for advice. The French fleet and galleys kept station off Catania and turned back towards
-  [?Toulon] and [?Hyères], the galleys much battered.
+  of the Spanish party for advice. The French fleet and galleys kept station off Catania and came back short
+  of [?men] and provisions, the galleys much battered.
 - **R1007, 9 Oct.** Still no satisfaction. He stays away from papal audiences on the cardinals' advice, awaiting the
   viceroy of Naples' answer.
 - **R1008, 16 Oct.** No news at this court. He stands firm and awaits orders on how to proceed.
@@ -153,9 +153,19 @@ holes 0.889 unchanged, hole rate 0.03. The sentences hold; keeps read on the exp
 
 **23 Oct 2026, v6 spelling check (research/reading_audit/v6_spelling_files.txt; REREAD_BRIEF step 3-4: no modern spelling in a reading)**: read/R1002, R1003, R1007-R1011_reading.md said 'Spelling modernised'. Each was put back into the writer's spelling word by word from its margin transcription (read/R*_margin.txt; research/reading_audit/v6_align.py): haviendo, deve, aora, executar, quando, assi, provada, Napoles, editorial accents off; words the margin abbreviates or does not carry are written out or spelt as the key decode gives them, without accents. Holes and brackets kept, no word changed; headers say what the spelling follows. R1006 was left to the agent working on it. Explicit-hole shares unchanged (0.909-1.0); all keep read. Modern spelling stays in the _en.md files.
 
+## 29 Dec 2026: the original key sheet (PR #5009, Brice Dudout)
+
+An original key sheet (AGR Brussels, SEG 2560) was transcribed and compared with the key rebuilt here
+(`original_key_agr2560/`): 105 of 128 shared signs agree, 118 without differences of spelling, 10 differ. Four places in
+the readings follow it: R1003 "dexo" (was "[dejo]", supplied), R1004 "porque, si bien" (was "sino que, si bien"; the
+margin has "porque"), R1011 "logrado que" (was "logrado [con] [ella] que"), R1006 "[?falta] de [?gente] y viveres" (was
+"[?la] buelta de [?Tolon] y [?Vieres]"). `texts/key_decode.json` and `read/*.raw.txt` are unchanged, so they still show
+struck 49 as ur, "ro" as ro and "is" as is. The read shares are not raised. The images of the sheet and of the letters
+were not looked at again for this change.
+
 ## Remaining gaps
-- R1006 last sentence: two place names, code "rin" and spelled "vi ve re s", read [?Tolon] and [?Vieres] (= Hyères) - blocker: illegible (the margin is unreadable there on the DECODE scan; a better image of AGR SEG inv. 2559 would settle it)
-- R1002 one misread group after "que Dios guarde" ({7}); R1003 one verb not written in cipher or margin - blocker: illegible (DECODE slip; margin runs on without it)
+- R1006 last sentence: struck 80 (read as struck 20, fa) and "rin" (read as xin, gente) - blocker: illegible (the margin is unreadable there on the DECODE scan; the two cipher groups must be seen on the image of AGR SEG inv. 2559)
+- R1002 one misread group after "que Dios guarde" ({7}) - blocker: illegible (DECODE slip; margin runs on without it)
 - key: struck 55 and a few struck numbers ([25], [80]) not fixed in the table - blocker: no-key-material (each read from context in its letter)
 
 ## Escalation

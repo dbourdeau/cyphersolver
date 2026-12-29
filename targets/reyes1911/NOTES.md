@@ -34,7 +34,7 @@ Status: read in part. 83 of 88 cipher words fit the key (94.3%). One figure stan
 
 ## Escalation
 
-- [x] siblings: no other telegram in this key is known.
+- [x] siblings: one, the telegram of 12 January 1911 below (added 29 December 2026).
 - [x] clear-pages: the author names no clear copy; the neighbouring pages were not searched page by page in the review.
 - [x] known-keys: the type (last figure of the place in the alphabet) is known from other Mexican telegrams; compared by script with the key files of the repository, none is the same.
 - [x] print: the notes of the author and one repository search; no printed text was found.

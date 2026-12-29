@@ -1155,7 +1155,14 @@
         "cipher_words": 100,
         "holes": 38,
         "read_share": 0.62,
-        "note": "Estimated word boundaries. Uncertain and restored words count as holes."
+        "note": "Estimated word boundaries. Uncertain and restored words count as holes.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4940 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Clear German telegram prose on the motions and votes of the second day; replay.py gives 62 of 100 words with the table unchanged. Both sheets were compared with the scan: 25632 is 29632 on the sheet and 14357 is 14351; neither changes the count. The meaning of the damaged sentences rests on the brackets."
+        }
       },
       {
         "doc": "742",

@@ -118,7 +118,7 @@
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Ciphertext-only exhaustive reversed-alphabet search (derive_key.py), matching the clear Swiss-Grisons military context.",
-  "key_evidence": "All 14 observed letter numbers fit the single descending progression 31=a..12=u, yielding Milanois, Final, and [i/g]eembarqueert.",
+  "key_evidence": "All 14 observed letter numbers fit the single descending progression 31=a..12=u, yielding Milanois, Final, and [i/g]eembarqueert. The same table, 31=a down to 9=y, is that of Brasser's report to the States General of 3 July 1672 (brasser1672/parallel), which has a clerk's decipherment of the time; found after the reading.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -153,6 +153,13 @@
     "cipher_words": 3,
     "holes": 1,
     "read_share": 0.6667,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4980 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Troops to go through the Milanese to Finale, a port, to be embarked there: the three words fit the clear sentence. The third has 23 for 25 at the start and is a hole. All 27 numbers were compared with scan 530; the eighth is read as 18."
+    },
     "note": "2 of 3 words exact (Milanois, Final); 26 of 27 cipher numbers exact, with one copyist slip (23 for 25) in geembarqueert.",
     "summary": "Malapert proposes sending Grisons levies through the Milanese territory to Finale Ligure to be embarked for Dutch service."
    }

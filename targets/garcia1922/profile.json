@@ -113,13 +113,12 @@
   "class": "read in part",
   "key": "recovered",
   "first_break": false,
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Automated 37-shift ciphertext-only recovery on bare page 1 (derive_key.py), applied unchanged to page 2 and confirmed by docs/_validate.py and historical identification of Sheriff A. Y. Baker of Hidalgo County, Texas.",
+  "method": "read with known key",
+  "method_basis": "The key was already in this repository (research/hunt_2026-12-23/mexico5, Daniel Bourdeau, 23 December 2026). derive_key.py finds it again from the cipher signs alone, which is a check, not a first recovery. Automated 37-shift ciphertext-only recovery on bare page 1 (derive_key.py), applied unchanged to page 2 and confirmed by docs/_validate.py and historical identification of Sheriff A. Y. Baker of Hidalgo County, Texas.",
   "key_file": "key.tsv",
   "key_evidence": "Unique global maximum in derive_key.py on bare page 1 (-2.4940 vs -5.8736); decodes page 2 cleanly including A. Y. Baker and José R. Alamía; docs/_validate.py pass.",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "fraction_read": 0.88,
   "fraction_read_method": "measured",
@@ -191,7 +190,14 @@
     "cipher_words": 25,
     "holes": 3,
     "cipher_markup": "⟦⟧",
-    "summary": "Pablo García reports that Hidalgo County Sheriff A. Y. Baker offered his own lands and guarantees for organizing felicista bands, and encloses true-name/cover-name mailing aliases for Baker, José R. Alamía, Amado Cavazos, and Eusebio Flores."
+    "summary": "Pablo García reports that Hidalgo County Sheriff A. Y. Baker offered his own lands and guarantees for organizing felicista bands, and encloses true-name/cover-name mailing aliases for Baker, José R. Alamía, Amado Cavazos, and Eusebio Flores.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4959 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain Spanish; three typing slips in 25 words. Both pages were compared with the public scan: 147 signs, no difference. The pencil names on page 2 agree."
+    }
    }
   ],
   "notes": "No image in the repository; the CEHM-Carso scans are linked in sources.tsv."

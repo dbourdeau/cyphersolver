@@ -165,6 +165,13 @@ Exact agreement is one minus Levenshtein distance divided by the longer
 normalized length. Case, punctuation, spacing and accents drop out. Ortho also
 folds ç/z, v/u, j/y/i, ss/s and ph/f.
 
+## An original key sheet compared, 29 December 2026
+
+An original key sheet (AGR Brussels, SEG 2560; private images) was transcribed twice by AI agents and compared with
+`table_vienna.tsv` (`original_key_agr2560/`, PR #5015, Brice Dudout): 124 of 161 shared signs have the same value (77.0%;
+126 of 159 in the first reading). The bar fixed in advance (80%) is not met; the best other sheet of the same bundle has
+5 of 78. A common origin is probable, not shown. Nothing was applied to the dispatches; the table is unchanged.
+
 ## Remaining gaps
 
 - **Open codes.** The eight transfer cases have 414 unassigned groups and 74

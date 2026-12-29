@@ -14,7 +14,7 @@ Two. Regarding deployment, I request a report in the daily situation report. Chi
 
 ## E72 (G.P.D. 665/4, SRS2 Brest → SRS3 Proskurov via SRS1; parts a and b)
 
-Relay by telephone to District Commissar [Gebietskommissar] Kamenez-Podolsk. The SS and Police Leader informs that it is intended to provide [?each] two auxiliary policemen [Schutzmänner] from there for worker transports as far as Nikolajew. Transports are to be forwarded from District Co{+m}missar to District Commissar. Esco{+r}t by own auxiliary policemen only as far as the next District Commissar. Notify General Commissar [Generalkommissar] Brest in good time.
+Relay by telephone to District Commissar [Gebietskommissar] Kamenez-Podolsk. The SS and Police Leader informs that it is intended to provide two auxiliary policemen [Schutzmänner] each from there for worker transports as far as Nikolajew. Transports are to be forwarded from District Co{+m}missar to District Commissar. Esco{+r}t by own auxiliary policemen only as far as the next District Commissar. Notify General Commissar [Generalkommissar] Brest in good time.
 
 ## D67 (G.P.D. 665/5, SRS2 Brest → SRS3 Proskurov via SRS1; parts a and b)
 

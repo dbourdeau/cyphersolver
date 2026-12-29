@@ -1,19 +1,19 @@
 # Mother is satisfied: enciphered personal notice in Bonner Zeitung, 17 August 1885
 
-Status: read in part (29 Dec 2026). One notice, 31 cipher words, 167 cipher letters. From the native scan alone, 27 of 31 cipher words (87.1%) — and 163 of 167 cipher letters (97.6%) — are exactly what the key gives; the remaining four words each contain a single clear hot-metal Fraktur typesetting slip (`slips.tsv`). Key state: recovered from the ciphertext alone. No earlier reading was found.
+Status: read in part (29 Dec 2026). One notice, 31 cipher words, 167 cipher letters. From the native scan alone, 28 of 31 cipher words (90.3%) — and 164 of 167 cipher letters (98.2%) — are exactly what the key gives; the remaining three words each contain a single clear hot-metal Fraktur typesetting slip (`slips.tsv`). Key state: recovered from the ciphertext alone. No earlier reading was found.
 
 ## The notice
 
 | Issue | Place | Type | Words | Exact from the scan alone | Holes | Read before us |
 |---|---|---|---|---|---|---|
-| Monday 17 August 1885 | p. 4, column 2 (below *Ad. Kaeuffer Kaffee*) | Fraktur, 7 lines | 31 | 27 (87.1%) | 4 | no |
+| Monday 17 August 1885 | p. 4, column 2 (below *Ad. Kaeuffer Kaffee*) | Fraktur, 7 lines | 31 | 28 (90.3%) | 3 | no |
 
 ## How the cipher works
 
 The notice uses a **25-letter German Atbash (reversed alphabet)** omitting `j` (`a b c d e f g h i k l m n o p q r s t u v w x y z` paired with `z y x w v u t s r q p o n m l k i h g f e d c b a`, leaving `n` fixed as the central letter: `a <-> z`, ..., `p <-> l`, `o <-> m`, `n <-> n`). Word division, punctuation, sentence-initial capitals, and line-end hyphens are kept. Two German typographic conventions carry directly into the ciphertext:
 
 - **Umlaut preservation:** plain `u` maps to cipher `f`, so plain `ü` is printed as cipher `f` with two umlaut ticks (`f̈`) in `tpf̈xq-prxs` (*glücklich*) and `tif̈hav` (*grüsze*).
-- **Fraktur long-s (`ſ`) and round-s (`s`):** the typesetter used standard Fraktur positional rules for cipher `s` (which represents plain `h`), printing long-s `ſ` initially and medially (`tpvrxſdmſp`, `hxſivryvn`, `yvavrxſnfnt`, `hgvſg`, `ſviozun`) and round-s `s` finally (`prxs.`, `Rxs`). Plain `ß` is written `sz` (`ofha` = *musz*, `tif̈hav` = *grüsze*).
+- **Fraktur long-s (`ſ`) and round-s (`s`):** the typesetter used standard Fraktur positional rules for cipher `s` (which represents plain `h`), printing long-s `ſ` initially and medially (`tpvrxſdmſp`, `hxſivryvn`, `yvavrxſnfnt`, `hgvſg`, `ſvioznn`) and round-s `s` finally (`prxs.`, `Rxs`). Plain `ß` is written `sz` (`ofha` = *musz*, `tif̈hav` = *grüsze*).
 
 A worked line (opening five words, sign by sign):
 
@@ -34,11 +34,10 @@ One reciprocal reversed-alphabet rule over the 25-letter German alphabet without
 
 ## Slips of the print
 
-Four single-letter Fraktur typesetting slips are recorded in `slips.tsv` and marked with `[ ]` in `reading_1885-08-17.md`:
+Three single-letter Fraktur typesetting slips are recorded in `slips.tsv` and marked with `[ ]` in `reading_1885-08-17.md`:
 
 - `bmumig` -> `[s]ofort` (line 3) and `lmbgpztvinw` -> `po[s]tlagernd` (line 4): Fraktur `b` set in place of `h` (plain `s`). In 19th-century Kurrent handwriting, rapid `h` and `b` are easily confused by a compositor setting unfamiliar cipher strings. The same compositor set `h` correctly in `rhg`, `ofha`, `hxſivryvn`, `Zppvh`, `hgvſg`, `Gzfhvnw`, and `tif̈hav`.
 - `avrgviv` -> `[w]eitere` (line 5): initial Fraktur `a` set in place of `d` (plain `w`, which is set correctly in `tpvrxſdmſp`).
-- `ſviozun` -> `herma[n]n` (line 7): Fraktur `u` set in place of `n` (a classic turned-sort slip in hot-metal typesetting, since an inverted `n` sort prints as `u`).
 
 ## How it was found
 
@@ -49,7 +48,7 @@ Four single-letter Fraktur typesetting slips are recorded in `slips.tsv` and mar
 ## Checks
 
 - `derive_key.py --check`: recovers 25-letter Atbash (`i=j`, `n=n`) uniquely from the ciphertext alone and reproduces `key.tsv`.
-- `decode.py --check`: reproduces `decryption_1885-08-17.txt` and `validation.tsv` and confirms 27 of 31 words (87.1%) exact from the scan alone, with all 4 slips matched in `slips.tsv`.
+- `decode.py --check`: reproduces `decryption_1885-08-17.txt` and `validation.tsv` and confirms 28 of 31 words (90.3%) exact from the scan alone, with all 3 slips matched in `slips.tsv`.
 - `docs/_replay.py bonn1885 --check`: reproduces with 0 silent differences.
 - `docs/_validate.py bonn1885` (model `de-modern`, 167 cipher letters): see `profile.json` `outcome.validation` (verdict `pass`).
 - `docs/_check_reading.py bonn1885`: checked locally.
@@ -59,11 +58,11 @@ Four single-letter Fraktur typesetting slips are recorded in `slips.tsv` and mar
 - `Ofggvi` (line 1) - read: `Ofggvi`; checked: 5x-6x scan zoom, blind copies, key; compared directly with capital `O` in `(Ozon)` and capital `D` in `Der` on the same *Bonner Zeitung* scan, char 1 is Fraktur capital `O` (oval bow without the protruding lower foot of `D`) and char 2 shows the worn right crossbar of `f`, giving `Mutter`.
 - `yirvu` (line 3) - read: `yirvu`; checked: 5x scan zoom, blind copies, key; char 3 `r` is lightly inked (faintly struck vertical stem with faint top-right shoulder, no dot, no lower-left tail); `r` is the image-alone call, confirmed by key (`brief`).
 - `hxſivryvn.` (line 3) - read: `hxſivryvn.`; checked: 5x scan zoom, blind copies, key; char 7 sits at x-height with no ascender and the leftward descender tail of Fraktur `y` (matching `yirvu` beside it), giving `schreiben.`.
-- `ſviozun.` (line 7) - read: `ſviozun.`; checked: 5x scan zoom, blind copies; char 6 unmistakably shows an open top and closed horizontal base (identical to `u` in `afuirvwvn`, `bmumig`, and `yirvu`, and opposite to the adjacent `n`), confirming a turned `n` sort printing as `u`; recorded honestly in `slips.tsv` as a print slip (`herma[n]n`).
+- `ſvioznn.` (line 7) - read: `ſvioznn.`; checked: image, key; the first version of this folder read char 6 as `u` (a turned sort). The project review of 29 December 2026 (AI, PR #4984) looked at the pixels of the same scan crop: the two stems of char 6 are joined at the top and open at the foot, as in the `n` beside it and in `wvrn`, while the `u` of `bmumig` is open at the top and joined at the foot. It is `n`, and the word is `hermann` as the key gives it.
 
 ## Remaining gaps
 
-- `bmumig` (`[s]ofort`), `lmbgpztvinw` (`po[s]tlagernd`), `avrgviv` (`[w]eitere`), `ſviozun` (`herma[n]n`): 4 words, blocker `needs-physical-access`. All four are clear single-letter hot-metal typesetting slips on the printed newspaper page; only the original advertisement slip submitted to the *Bonner Zeitung* office (not known to survive) could confirm the author's handwritten letters.
+- `bmumig` (`[s]ofort`), `lmbgpztvinw` (`po[s]tlagernd`), `avrgviv` (`[w]eitere`): 3 words, blocker `needs-physical-access`. All three are clear single-letter hot-metal typesetting slips on the printed newspaper page; only the original advertisement slip submitted to the *Bonner Zeitung* office (not known to survive) could confirm the author's handwritten letters.
 
 ## Escalation
 

@@ -185,7 +185,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The CENTAURO column order [2, 3, 4, 7, 1, 8, 6, 5] was published on 8 December 2026 in research/sweep_2026-12-08_clave_enrique_replay/replay.mjs and is applied here to image-corrected copies of 5824 p. 9 and 5825 p. 1 and to the previously unread Gaxiola no. 382 (5824 pp. 47–48).",
@@ -195,10 +195,10 @@
    "transcription",
    "catalogue correction"
   ],
-  "fraction_read": 0.976,
+  "fraction_read": 0.8845,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check and docs/_replay.py: 245 of 251 cipher words read (97.6%, 6 holes in block 8 of no. 382) with minor transmission slips marked in brackets; 222 of 251 (88.4%) letter-exact without slip repair (220 of 251 = 87.6% strictly image-only excluding two overstruck letters NTAAS and NCEIL).",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 222 of 251 cipher words read (88.4%), counting every word with a letter mended by us as a hole: 23 words with one- or two-letter slips and 6 words lost in block 8 of no. 382. With the 23 slips mended by sense, 245 of 251 (97.6%) are understood (220 of 251 = 87.6% strictly image-only excluding two overstruck letters NTAAS and NCEIL).",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -239,50 +239,53 @@
    {
     "doc": "vargas_1921-03-14",
     "label": "Manuel Vargas (New York) to Álvaro Obregón, 14 March 1921 (silver dispatch)",
+    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish. 38 of 40 cipher words from the key. The 48 groups compared with the UNM scan: no difference; N is struck over E in NTAAS as the notes say. No person has checked the reading or the images."},
     "transcription": "transcription/vargas_1921-03-14.txt",
     "decryption": "decryption/vargas_1921-03-14.txt",
     "reading": "reading/vargas_1921-03-14.md",
     "translation": "translation/vargas_1921-03-14.md",
     "language": "es",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.95,
     "cipher_words": 40,
-    "holes": 0,
+    "holes": 2,
     "clear_markup": "{}",
     "summary": "Vargas warns Obregón that the U.S. government will soon stop guaranteeing the domestic silver price and suggests Mexican export restrictions to spark a market rebound.",
-    "note": "All 40 cipher words read (38 of 40 = 0.950 letter-exact from the image; 37 of 40 = 0.925 strictly excluding the N/E overstrike in NTAAS); the two single-letter slips ([hará], [mexicana]) are marked in brackets."
+    "note": "38 of 40 cipher words read; the two words with a slip are holes, as no clear text of this message exists (38 of 40 = 0.950 letter-exact from the image; 37 of 40 = 0.925 strictly excluding the N/E overstrike in NTAAS); the two single-letter slips ([hará], [mexicana]) are marked in brackets."
    },
    {
     "doc": "gaxiola_no382_1921-03-21",
     "label": "Ignacio P. Gaxiola (Washington) to Álvaro Obregón, no. 382, 21 March 1921",
+    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish: coherent sentences with scattered one- and two-letter slips and one damaged clause. 166 of 190 cipher words from the key. Lines 1 to 7 of p. 47 (77 groups) compared with the UNM scan: no difference seen. No person has checked the reading or the images."},
     "transcription": "transcription/gaxiola_no382_1921-03-21.txt",
     "decryption": "decryption/gaxiola_no382_1921-03-21.txt",
     "reading": "reading/gaxiola_no382_1921-03-21.md",
     "translation": "translation/gaxiola_no382_1921-03-21.md",
     "language": "es",
-    "state": "read",
-    "read_share": 0.968,
+    "state": "read in part",
+    "read_share": 0.8737,
     "cipher_words": 190,
-    "holes": 6,
+    "holes": 24,
     "clear_markup": "{}",
     "summary": "Gaxiola reports John H. Rosseter's lunch with the Senator and Attorney General Daugherty, suspects State Department obstruction, relays Rosseter's view that U.S. recognition must come first, and mentions consulting Elmer Dover on an embassy legal adviser.",
-    "note": "184 of 190 words read (0.968) with 1–2 letter relay slips marked; 166 of 190 (0.874) letter-exact without slip repair. The 6 holes are the block 8 words damaged by the three-group line repeat CROUE IAJAN TPUNA."
+    "note": "166 of 190 cipher words read (0.874). 24 holes: 18 words with 1–2 letter relay slips, for which no clear text of this message exists, and the 6 block 8 words damaged by the three-group line repeat CROUE IAJAN TPUNA."
    },
    {
     "doc": "gaxiola_no1_1921-04-02",
     "label": "Ignacio P. Gaxiola (New York) to Fernando Torreblanca, no. 1, 2 April 1921",
+    "reading_review": {"grade": "A", "by": "PR review of #4957 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read in Spanish: the notice of the new key. 18 of 21 cipher words from the key. The 24 groups compared with the UNM scan: no difference; L is struck over in NCEIL as the notes say. No person has checked the reading or the images."},
     "transcription": "transcription/gaxiola_no1_1921-04-02.txt",
     "decryption": "decryption/gaxiola_no1_1921-04-02.txt",
     "reading": "reading/gaxiola_no1_1921-04-02.md",
     "translation": "translation/gaxiola_no1_1921-04-02.md",
     "language": "es",
-    "state": "read",
-    "read_share": 1.0,
+    "state": "read in part",
+    "read_share": 0.8571,
     "cipher_words": 21,
-    "holes": 0,
+    "holes": 3,
     "clear_markup": "{}",
     "summary": "Gaxiola informs Torreblanca that his following messages will use the key SON OF PROSTITUTE (Spanish HIJODEPUTA) with the same transposition procedure.",
-    "note": "All 21 cipher words read (18 of 21 = 0.857 letter-exact with heavy L overstrike in NCEIL yielding exact CLAVE; 17 of 21 strictly excluding the overstrike; 3 single-letter typing/relay slips including missing R in four-letter group EGME, all marked in brackets)."
+    "note": "18 of 21 cipher words read; the three words with a slip are holes, as no clear text of this message exists (18 of 21 = 0.857 letter-exact with heavy L overstrike in NCEIL yielding exact CLAVE; 17 of 21 strictly excluding the overstrike; 3 single-letter typing/relay slips including missing R in four-letter group EGME, all marked in brackets)."
    }
   ]
  }

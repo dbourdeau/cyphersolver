@@ -1,6 +1,6 @@
 # Coenraad van Beuningen to Gaspar Fagel, Westminster, 5/15 February 1678
 
-Status: read (25 December 2026). 81 of 83 cipher words (97.6%); read after matching with key from external sources: the code book survives in the Fagel family archive.
+Status: read in part (29 December 2026, with two letters of April added; the letter of February was read on 25 December 2026). 165 of 173 cipher words over three letters (95.4%): 81 of 83 in the letter of February, 48 of 51 and 36 of 39 in the two of April, each of those two read in part; read after matching with key from external sources: the code book survives in the Fagel family archive.
 
 Nationaal Archief, The Hague, NL-HaNA 3.01.18 (Fagel) inv. 251, scan 0048, right side: a small sheet laid on a letter of 25 February; its back, with the docket, is on scan 0050, left. In the writer's own hand, Dutch, half in clear and half in code: 129 numbers. Contributed by Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, issue #3900, 25 December 2026, CC BY 4.0.
 
@@ -61,16 +61,16 @@ No image is copied here.
 
 Nationaal Archief **NL-HaNA 1.01.02 (Staten-Generaal) inv. 8590** holds two further bare, unglossed dispatches of Coenraad van Beuningen from Westminster to Grand Pensionary Gaspar Fagel in this same code book (**1.10.29 inv. 1208**), copied into the States General's England correspondence register without interlinear decipherments or accompanying clear copies:
 
-- **Westminster, 6/16 and 8/18 April 1678** (`inv. 8590`, scans 0023R–0024R, pp. 1270–1271): **49 of 51 cipher groups read (96.1%)** strictly from the code book (`april1678/1678-04-16_reading.md`, `april1678/1678-04-16_translation.md`).
-- **Westminster, 9/19 April 1678** (`inv. 8590`, scans 0037R–0038R, pp. 1265 and 1286): **36 of 39 cipher groups read (92.3%)** strictly from the code book (`april1678/1678-04-19_reading.md`, `april1678/1678-04-19_translation.md`).
+- **Westminster, 6/16 and 8/18 April 1678** (`inv. 8590`, scans 0023R–0024R, pp. 1270–1271): **48 of 51 cipher groups read (94.1%)** strictly from the code book (`april1678/1678-04-16_reading.md`, `april1678/1678-04-16_translation.md`).
+- **Westminster, 9/19 April 1678** (`inv. 8590`, scans 0037R–0038R, pp. 1285 and 1286): **36 of 39 cipher groups read (92.3%)** strictly from the code book (`april1678/1678-04-19_reading.md`, `april1678/1678-04-19_translation.md`).
 
-Together the two April dispatches add **85 of 90 cipher groups (94.4%)** read directly from `1.10.29 inv. 1208` (bringing the folder total across all three 1678 dispatches to **166 of 173 cipher groups, 96.0%**). No earlier reading or contemporary decipherment of either letter was found.
+Together the two April dispatches add **84 of 90 cipher groups (93.3%)** read directly from `1.10.29 inv. 1208` (bringing the folder total across all three 1678 dispatches to **165 of 173 cipher groups, 95.4%**). No earlier reading or contemporary decipherment of either letter was found.
 
 ### How the cipher works
 
 The April dispatches use the same code book as the February sheet (`1.10.29 inv. 1208`): homophonic two-digit letters `2`–`99`, common words `100`–`236` on the loose sheet (scan 5R), and the alphabetical word list from `237` through `f236` (with prefixes `a`, `b`, `c`, `d`, `f`), plus superscript grammatical endings (`c145^n` = *ordren*, `d866^e` = *fransche*, `184^s` = *niets*, `d109^e` = *specifieqe*, `d205^n` = *subsidien*, `450^e` = *geallieerde*, `a101^n` = *conditien*). Example from scan 0038R: `d93` (*Spaigne*) wilde afstaen van `d128` (*steden*) op de `42,38,96,26,88,73,27` (*s-c-h-e-l-d-e*), dat is `f224` (*Valenciennes*), `f151` (*Doornik*) ende `f144` (*Condé*).
 
-`april1678/key_additions.tsv` records the 49 additional code-book entries looked up directly on scans 5R, 8L, 9L, 11L, 13L, 14R, 15L–R, 17L–R, 18R, 19R, 20L, 21L, 22L–R, 23L–R, 24L–R, 26R, 27L, 28R, and 29L of `1.10.29 inv. 1208`.
+`april1678/key_additions.tsv` records the 50 additional code-book entries looked up directly on scans 5R, 8L, 9L, 11L, 13L, 14R, 15L–R, 17L–R, 18R, 19R, 20L, 21L, 22L–R, 23L–R, 24L–R, 26R, 27L, 28R, and 29L of `1.10.29 inv. 1208`.
 
 ### What was happening
 
@@ -78,7 +78,9 @@ In April 1678, two months after the Anglo-Dutch treaty of January 1678, the Impe
 
 ### Transcription doubts and remaining gaps (April 1678)
 
-All five holes across the two April letters are single-digit register-copyist slips where the code book assigns a different word to the written number; three reflect the 4/9 ambiguity in Van Beuningen's hand already noted for the February letter:
+In all six holes of the two April letters the code book gives another word for the written number, and a number that differs in one digit gives the word the sense asks for. Three have 4 for 9, two figures that are much alike in Van Beuningen's hand in the letter of February. Whether the writer or the copyist of the register made the slips cannot be seen from the copy:
+
+- **1678-04-16, 24L.02 `b670`** (*marsch* in the book; sense asks for `b620` *Maken*, "te helpen maken") — blocker: `needs-physical-access`; the register has a clear 7, like the 7 of `72` in the line above (scan 24 and code-book scan 17 compared in the review of PR #4980).
 
 - **1678-04-16, 24L.15 `194:`** (*op* in the book; sense asks for `199:` *syn*, "geslooten syn") — blocker: `needs-physical-access`; copyist slip (`4` for `9`) in the register copy; only the original autograph would settle it.
 - **1678-04-16, 24L.19 `b251`** (*illuderen* in the book; sense asks for `b851` *Natie*, "aende geheele Natie") — blocker: `needs-physical-access`; copyist slip (`2` for `8`) in the register copy.
@@ -88,6 +90,6 @@ All five holes across the two April letters are single-digit register-copyist sl
 
 ### Checks (April 1678)
 
-- `python3 targets/beuningen1678/april1678/decode.py --check` reproduces `1678-04-16_decryption.txt` (49 of 51) and `1678-04-19_decryption.txt` (36 of 39).
+- `python3 targets/beuningen1678/april1678/decode.py --check` reproduces `1678-04-16_decryption.txt` (48 of 51) and `1678-04-19_decryption.txt` (36 of 39).
 - `python3 docs/_replay.py beuningen1678 --check` verifies mechanical replay across all three 1678 dispatches.
 - AI agents transcribed the cipher passages from Nationaal Archief scans and looked up every added code on the corresponding `1.10.29 inv. 1208` scans; doubtful digits (`194:`, `b251`, `143`, `114:`, `d344`, and superscript endings) were re-checked on tight crops. No person has checked the images.

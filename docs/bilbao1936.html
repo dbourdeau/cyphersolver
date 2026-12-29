@@ -70,12 +70,12 @@
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
 <dl>
-  <dt>The document</dt><dd>One telegram of 71 groups of four figures, three weeks after the start of the Spanish Civil War. The strip reads &ldquo;BILBAO MADRID 136. 137. 7 16/19&rdquo;, and the round stamp reads Tel&eacute;grafos Bilbao, 7 August 1936.</dd>
+  <dt>The document</dt><dd>One telegram of 71 groups of four figures, three weeks after the start of the Spanish Civil War. The strip reads &ldquo;BILBAO MADRID 136. 137 7 16/10&rdquo;, and the round stamp reads Tel&eacute;grafos Bilbao, 7 August 1936.</dd>
   <dt>Where</dt><dd>Fundaci&oacute;n Sabino Arana, Archivo del Nacionalismo, by the stamp on the image; we saw no shelfmark. Published by Klaus Schmeh on <a href="https://scienceblogs.de/klausis-krypto-kolumne/2015/05/23/wer-knackt-dieses-telegramm-aus-dem-spanischen-buergerkrieg/" rel="noopener">Cipherbrain</a> on 23 May 2015.</dd>
   <dt>The cipher</dt><dd>Two-figure numbers, one to four for each letter. It is the kind known as the Spanish strip cipher.</dd>
   <dt>How it was deciphered</dt><dd>From the numbers alone, with a computer search for the best Spanish text. Twelve numbers were then corrected by the sense.</dd>
   <dt>What it says</dt><dd>Twenty million pesetas in small notes go by air to Llanes, for the Bank of Spain in Bilbao and San Sebasti&aacute;n.</dd>
-  <dt>How sure</dt><dd>The text is one connected Spanish sentence. The project&rsquo;s statistical test gives only a weak result, and no person has checked the reading.</dd>
+  <dt>How sure</dt><dd>The text is one connected Spanish sentence. The project&rsquo;s statistical test gives only a weak result, but the spacing of the numbers fits a strip cipher. No person has checked the reading.</dd>
   <dt>Credit</dt><dd>Andrew Sabo, with Anthropic Claude: key and reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/4202" rel="noopener">issue #4202</a>). Klaus Schmeh published the telegram. Luis Alberto Benthin Sanguino set the challenge and proposed the system.</dd>
 </dl>
 </div>
@@ -112,8 +112,9 @@
 <h2 id="check"><span class="num">03</span> How sure it is</h2>
 <ul>
 <li><b>One letter for each number.</b> 36 of the 55 numbers come more than once, and they keep their letter everywhere.</li>
-<li><b>The numbers are right.</b> An AI agent compared all 142 with the image on Cipherbrain, and they agree.</li>
+<li><b>The numbers are right.</b> An AI agent compared all 142 with the image on Cipherbrain, and they agree. On 29 December 2026 Bryce Adams, with Gemini, copied them again from a larger image without looking at our copy first, and found no difference (<a href="https://github.com/dbourdeau/cyphersolver/issues/4990" rel="noopener">issue #4990</a>).</li>
 <li><b>The statistical test is only weak.</b> The reading scores &minus;2.26 per letter in a model of modern Spanish. Random keys score &minus;6.21 on average. But keys fitted to shuffled numbers reach &minus;2.69 on average and &minus;2.46 at best. The reading is 2.7 standard deviations above that average, and we ask for 3. The text is short for so many numbers.</li>
+<li><b>The numbers are spaced as in a strip cipher.</b> In this system the numbers of one letter stand in rows that rise from low to high, so they seldom lie close together. The search did not use this. Only 3 pairs of numbers of one letter fall in the same quarter of 00&ndash;99. With the numbers dealt out at random the mean is 13.9, and none of our 20,000 trials had 3 or fewer. The idea is by Bryce Adams. It supports the key as a whole, not each single letter, and it was measured after the key was known.</li>
 <li><b>Nineteen numbers come only once.</b> For eight of them other words are possible by the letters alone: in <i>cuatro</i>, <i>sale</i>, the second <i>para</i>, <i>Espa&ntilde;a</i> and <i>la</i>. The sentence chooses.</li>
 <li><b>A second AI agent</b> of the contributor, with its own solver, agreed on 126 of 142 letters. It had been told parts of the reading, so it is not an independent check.</li>
 <li><b>No person and no native speaker</b> has checked the reading. The contributor calls it a proposed reading.</li>

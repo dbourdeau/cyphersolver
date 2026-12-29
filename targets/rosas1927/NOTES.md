@@ -1,6 +1,6 @@
 # rosas1927: two typed letters of August 1927, one of them to Guillermo Rosas
 
-Status: read in part, open avenues. On the first pages 75 of 81 cipher words come out of the key letter for letter (reread on the scans, 28 December 2026; before it, 74). The later pages were opened on 26 December 2026 and are not transcribed.
+Status: read in part, open avenues. 199 of 212 cipher words of the two whole letters come out of the key letter for letter (93.9%): 75 of 81 on the first pages, 124 of 131 more on the later pages, transcribed on 29 December 2026 ([pages2/](pages2/README.md), PR #4993). The clear of the time gives the other 13.
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Letters in clear with some words in cipher.
 
@@ -8,8 +8,8 @@ CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Letters in clear with some wo
 
 | Letter | Date | From, to | Cipher words read | State |
 |---|---|---|---|---|
-| [DCXXI.15.1466.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0001.jpg) | 25 August 1927 | L. Mario Rio (signature on page 3) -> Pedro Rodriguez, "Mi Querido Chgh" (Jefe) | 35 of 39 | read in part |
-| [DCXXI.15.1471.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1471/1/DCXXI.15.1471.1.0001.jpg) | 30 August 1927 | L. Mario Rio (signature on page 2) -> Guillermo Rosas, New Orleans (address in cipher) | 40 of 42 | read in part |
+| [DCXXI.15.1466.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0001.jpg) | 25 August 1927 | L. Mario Rio (signature on page 3) -> Pedro Rodriguez, "Mi Querido Chgh" (Jefe) | 128 of 136 (page 1: 35 of 39) | read in part |
+| [DCXXI.15.1471.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1471/1/DCXXI.15.1471.1.0001.jpg) | 30 August 1927 | L. Mario Rio (signature on page 2) -> Guillermo Rosas, New Orleans (address in cipher) | 71 of 76 (page 1: 40 of 42) | read in part |
 
 "Read" needs 0.95 clean words and a passed test, "read in part" 0.80. A word is clean when the key gives it letter for letter; every slip of the typist is a hole, also where the clear of the time is written over it (‡ in version 2 of the readings). Where a letter gave the key and so has no test, its state rests on the notes of the time.
 
@@ -35,7 +35,8 @@ These are short accounts of the cipher words and the clear words next to them. T
 
 ## Later pages (opened 26 December 2026 by the maintainers' write-up agent, AI)
 - DCXXI.15.1466.1 has [page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0002.jpg) and [page 3](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1466/1/DCXXI.15.1466.1.0003.jpg), DCXXI.15.1471.1 has [page 2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1471/1/DCXXI.15.1471.1.0002.jpg). All have many cipher words, nearly all with the clear typed below or above them. Both letters are signed "L. Mario Rio".
-- Tried with the key, not counted: *nombrado chgh del partido felicista* (the writer says he was named chief of the Felicista party in Yucatán and Campeche), *mi conducto*, *subordinado*. In 1466.1 the typed clear is not always the cipher word: *circulan* and *vigilancia* stand in cipher where the clear has *entran* and *sensura*.
+- Transcribed in full on 29 December 2026 by Brice Dudout, with Claude agents: [pages2/](pages2/README.md). The maintainers' review (an AI agent) compared page 2 of 1471.1 and page 3 of 1466.1, 52 words, with the scans and found no difference; page 2 of 1466.1 was not compared.
+- Tried with the key on 26 December, before the transcription: *nombrado chgh del partido felicista* (the writer says he was named chief of the Felicista party in Yucatán and Campeche), *mi conducto*, *subordinado*. In 1466.1 the typed clear is not always the cipher word: *circulan* and *vigilancia* stand in cipher where the clear has *entran* and *sensura*.
 
 ## Limits
 - Both letters were already known in clear at the time: the words are written over or under the cipher. What is given here is the key and the transcription, not a first reading.
@@ -46,8 +47,11 @@ These are short accounts of the cipher words and the clear words next to them. T
 - Only the cipher runs are given, with a few clear words around them.
 - No person has checked the transcription or the reading. All readers are the same model.
 
+## Added on 29 December 2026
+- [beling/](beling/NOTES.md): DCXXI.16.1616.2 again, with the capital letters M to U as the figures 9 to 0: TM 19, SP 25, ST 21, SR 23. The gloss "19" under TM and the clear words *metros* and *horas* support it. By Andrew Beling, with AI agents (PR #4977). [DCXXI.16.1616.2/](DCXXI.16.1616.2/README.md) had left these pairs open.
+
 ## Remaining gaps
-- Later pages of both letters - blocker: workable; opened, not transcribed; the clear of the time stands with nearly every cipher word.
+- Thirteen words that the typist spelled wrongly or otherwise than the clear (6 on the first pages, 7 on the later pages: `pages2/holes.tsv`) - blocker: no-key-material; the signs are legible, and the clear of the time gives each word.
 - The last sign of p1.41 of DCXXI.15.1471.1 - blocker: illegible; the word is known from the clear typed over it (*nuestros*).
 
 ## Transcription doubts

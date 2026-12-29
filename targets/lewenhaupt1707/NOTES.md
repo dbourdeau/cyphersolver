@@ -219,7 +219,7 @@ Full-resolution crops of the original unglossed pages and glossed duplicate reso
 - `00183L` L16: `108 -> 100` (*ganz*, clear oval `0` on original `00183L`).
 - `00183L` L18: `28 290 608 -> 281 290 600` (*zwanzig tausend Mann*, confirming section 6.4 directly on original `00183L`).
 - `00183R` L24: `412 -> 472` (*Feld*) and `22 -> 92` (*die*, confirming `die Feld-Regimenter und die Stadt Riga` on original `00183R` and duplicate `00188R`).
-- `00183R` L28–29: `33 9 18 79` (*Schiz*, duplicate `00189L` gloss *Schyttet*) identifies **Major-General Carl Gustaf Skytte** (1647–1717, vice-governor of Dorpat/Riga), and `213 10 12 24 33` (*Sackens*) is closed.
+- `00183R` L28–29: `33 9 18 79` (*Schiz*, duplicate `00189L` gloss *Schyttet*) is probably **Major-General Carl Gustaf Skytte**, from the name in the gloss (1647–1717, vice-governor of Dorpat/Riga), and `213 10 12 24 33` (*Sackens*) is closed.
 - `00185L–R`: all six masked `?` slots verified on original ink (`L13: 101`, `L16: 27`, `L18: 216`, `L23: 101` [not `135`], `L29: 323`, `L39: 517`) plus `L19: 607 -> 601` (*March*) and `L24: 107 -> 101` (*wegen*, confirmed on `00185R` and `00190R`). On `00185R` L23, `101 175 24 135 67 57` is confirmed in ink on both original and duplicate (`geringerm`, a writer's slip `57` for `74` under the gloss *geringert*) and stays counted as a hole.
 - `00182L` L05: duplicate `00187R` preserves crisp `151=ko` in *Polozko* (just as `00188` preserves `91=de` in *Pferde* on `00183L` L05); both original blots are conservatively kept as holes in `word_ledger.tsv`.
 

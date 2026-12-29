@@ -883,6 +883,40 @@
   "malbran1741": {
    "skip": "Not a DECODE record: CADN, 1AE/164, views 5–6; the text is the decipherment of the time. Key and transcription by Brice Dudout (PR #4186)."
   },
+  "despuig1460": {
+   "writeup": null,
+   "key": {
+    "file": "targets/despuig1460/key.tsv",
+    "decode": "R2853, image P106, left page",
+    "lang": "IT",
+    "how": "letter values recovered from the ciphertext alone by Mikael Hammarlind, then replaced by the period key sheet (Cremona, Albertoni 97, October 1459, Lluís Despuig); T with one stroke = n is not on the sheet"
+   },
+   "cite": "Mikael Hammarlind, issue #5002 of dbourdeau/cyphersolver (29 Dec 2026), CC BY 4.0.",
+   "consent": "Mikael Hammarlind agreed on issue #5002 (29 Dec 2026): the reading and the key table may go to DECODE for R5582 and R2853, with the contributor's name.",
+   "fields": {},
+   "records": {
+    "R5582": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Lower slip only (stamp 164): Lluís Despuig, master of Montesa, to Francesco Sforza, on Genoa and King Ferrante; undated, after October 1459, probably 1460 (inferred). 169 of 186 cipher words. Writer and reader from the heading of the key sheet R2853, image P106, left page. The upper slip is another cipher (targets/genova1458).",
+     "reading": [
+      {
+       "file": "targets/despuig1460/reading.md"
+      },
+      {
+       "file": "targets/despuig1460/translation.md"
+      }
+     ],
+     "sent": false
+    },
+    "R2853": {
+     "proposed": "(no change)",
+     "note": "Image P106, left page: key 'Zifra cum R.do d. Ludovico de ampuig magistro Montesie', Cremona, October 1459, reads the lower slip of R5582. Table: targets/despuig1460/key_sheet_montesa_1459.tsv.",
+     "sent": false
+    }
+   },
+   "note": "Consent covers the reading and the key table; ask before sending the sign list."
+  },
   "r5457": {
    "writeup": "https://cyphersolver.com/r5457.html",
    "key": {

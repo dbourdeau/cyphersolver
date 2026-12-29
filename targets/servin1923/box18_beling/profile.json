@@ -26,8 +26,8 @@
     "source": "None. Both pages are completely bare of period glosses or decipherments."
    },
    "length": {
-    "tokens": 214,
-    "distinct": 48,
+    "tokens": 213,
+    "distinct": 49,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -94,7 +94,7 @@
   {
    "date": "2026-12-29",
    "kind": "transcription",
-   "what": "Located DCXXI.18.1827.2 and transcribed all 214 two-digit groups across both pencil pages from compact and zoomed corner crops.",
+   "what": "Located DCXXI.18.1827.2 and transcribed all 213 two-digit groups across both pencil pages from compact and zoomed corner crops.",
    "result": "worked"
   },
   {
@@ -114,43 +114,43 @@
   "method": "read with known key",
   "method_basis": "Applies targets/servin1923/key.tsv (Clave E) unchanged to a newly located bare two-page Box 18 ciphertext; validated by docs/_validate.py and docs/_replay.py.",
   "key_file": "key.tsv",
-  "key_evidence": "100.0% exact replay (214/214 tokens, 56/56 segments) and docs/_validate.py pass (z=8.5 random keys, z=17.6 shuffled refit).",
+  "key_evidence": "100.0% exact replay (213/213 tokens, 56/56 segments) and docs/_validate.py pass (z=7.7 random keys, z=11.5 shuffled refit).",
   "contribution": [
    "transcription"
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 56 of 56 cipher segments (55 full words + split federales) clean (100.0%); 214 tokens; image-only count 100.0%.",
+  "fraction_read_source": "decode.py --check: 56 of 56 cipher segments (55 full words + split federales) clean (100.0%); 213 tokens; image-only count 100.0%.",
   "validation": {
    "date": "2026-12-29",
    "model": "es-modern",
    "file": "validation.tsv",
-   "tokens": 214,
-   "types": 48,
-   "tokens_per_type": 4.46,
+   "tokens": 213,
+   "types": 49,
+   "tokens_per_type": 4.35,
    "score": -1.934,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -5.893,
-     "sd": 0.464,
-     "max": -4.883,
-     "z": 8.5,
+     "mean": -5.796,
+     "sd": 0.501,
+     "max": -4.691,
+     "z": 7.7,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.966,
-     "sd": 0.059,
-     "max": -2.852,
-     "z": 17.6,
+     "mean": -2.975,
+     "sd": 0.09,
+     "max": -2.876,
+     "z": 11.5,
      "p": 0.1429
     }
    },
-   "power": -2.267,
+   "power": -2.566,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -1.934; polyphony 0.0; 0 unread tokens left out; annealer on real text reached -2.267"
+   "notes": "claimed per-occurrence score -1.934; polyphony 0.0; 0 unread tokens left out; annealer on real text reached -2.566"
   },
   "verification": [
    "historical consistency",
@@ -176,7 +176,7 @@
     "who": "ajbeling",
     "role": "new cipher with solution",
     "date": "2026-12-29",
-    "note": "Andrew Beling, with AI agents: discovered bare two-page Clave E ciphertext DCXXI.18.1827.2, transcribed all 214 groups, applied Clave E unchanged (100.0%), and ran replay and validation."
+    "note": "Andrew Beling, with AI agents: discovered bare two-page Clave E ciphertext DCXXI.18.1827.2, transcribed all 213 groups, applied Clave E unchanged (100.0%), and ran replay and validation."
    }
   ],
   "gaps": [
@@ -200,7 +200,14 @@
     "cipher_words": 56,
     "holes": 0,
     "cipher_markup": "⟦⟧",
-    "summary": "Unsigned bare two-page Clave E report that rebel forces under General Gallegos entered San Miguel de Allende, seizing over 300 cattle and 80 horses and inflicting over 80 casualties on federal troops."
+    "summary": "Unsigned bare two-page Clave E report that rebel forces under General Gallegos entered San Miguel de Allende, seizing over 300 cattle and 80 horses and inflicting over 80 casualties on federal troops.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4977 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Continuous Spanish; no hole. Page 1 was compared with the public scan: one difference, 14 for 26 55 in sino, corrected. Page 2 was not compared."
+    }
    }
   ],
   "notes": "No image in the repository; the CEHM-Carso scans are linked in sources.tsv."

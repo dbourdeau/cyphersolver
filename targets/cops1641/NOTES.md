@@ -1,6 +1,6 @@
 # States General to Secretary Henrico Cops at Constantinople, 11 November 1641
 
-**Status: already solved (contemporary clear minute faces the cipher); key recovered and verified.** 84 of 87 cipher words (96.6%) — and 425 of 428 cipher letters (99.3%) — decode mechanically under the recovered 4-shift polyalphabetic rule and 5 nomenclator codes; three words carry shared single-letter encipherer slips across both manuscript witnesses. **No first reading is claimed:** this folder recovers the previously undocumented 1641 four-shift cyclic cipher key and provides the ink-faithful transcription collated across both archival witnesses.
+**Status: already solved (contemporary clear minute faces the cipher); key recovered and verified.** 84 of 87 cipher words (96.6%) — and 425 of 428 cipher letters (99.3%) — decode mechanically under the recovered 4-shift polyalphabetic rule and 5 nomenclator codes; the clear minute of the same letter gives the other three, so all 87 count as read; these three carry shared single-letter encipherer slips across both manuscript witnesses. **No first reading is claimed:** this folder recovers the previously undocumented 1641 four-shift cyclic cipher key and provides the ink-faithful transcription collated across both archival witnesses.
 
 Contributed by **Andrew Beling (ajbeling)** with AI agents, 29 December 2026.
 

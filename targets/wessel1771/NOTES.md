@@ -78,7 +78,7 @@ Protocol written and hashed before the work (`prereg/PROTOCOL-2026-12-23.md`, SH
 ## 29 Dec 2026: the clear draft of the letter, 195 -> 199 of 252 words certain (issue #4820)
 
 Krzysztof Atlasiewicz, with Claude (Opus 5.6), compared the letter with its clear draft: the same archive, 39/592/0/1.4/157, scans 44-46, headed "D. 23 Martii 1771.
-Do JP. Gomolińskiego". Our sweep of 7 Dec 2026 had listed the unit; nobody had compared the text. The report and the full draft are in the issue; the draft is not copied here (no licence stated).
+Do JP. Gomolińskiego". Our sweep of 7 Dec 2026 had listed the unit; nobody had compared the text. The full draft, in the author's transcription (CC BY 4.0, licence given on 29 Dec 2026), is in `draft-1771-03-23.md`.
 So a clear text of this letter exists in the archive. It was not used for the key or the first reading.
 
 - **Addressee:** Gomoliński, from the heading of the draft. The signature "T. W. P. W. K." fits Teodor Wessel, Podskarbi Wielki Koronny.
@@ -90,4 +90,6 @@ So a clear text of this letter exists in the archive. It was not used for the ke
 - **Rule of the count:** a word that only the draft confirms stays a hole when a sign has to be corrected. The draft confirms the sense, not the signs.
 - **U\*\* = h removed from the key.** The sign occurs once in this column (s29-g11), in "proiektami", where r is needed. This settles the U** question of issue #2536.
 - **A missing verb:** "w których mocno [...] się będzie trzeba" (s28-g19 / s29-g01); the draft has "opierać" (to resist).
-- **Not checked here:** the scans of unit 157, Konopczyński 1928 pp. 106-109 (the Korczyn act), and the author's corrections to four glosses of the reply (`crib-pairs/`).
+- **Scan 44 of unit 157** (the first of the three pages of the draft) was compared on 29 Dec 2026 by an AI agent that knew the text: heading, addressee, articles 1 and 2 and the start of the struck article 3 agree with the transcription.
+- **trzeba, kłaniam:** the author now also leaves "trzeba" open; still reads one dot in "kłaniam". Both stay holes.
+- **Not checked here:** scans 45 and 46 of unit 157, Konopczyński 1928 pp. 106-109 (the Korczyn act), and the author's corrections to four glosses of the reply (`crib-pairs/`).

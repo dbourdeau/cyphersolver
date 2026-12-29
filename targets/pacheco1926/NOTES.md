@@ -21,6 +21,9 @@ Above all 1,000 shuffled keys, but 9 of 13 words clean, under the bar of 0.80. F
 - No person has checked the transcription or the reading. All readers are the same model.
 - Hashes were made on our own machine; there is no outside timestamp.
 
+## Added on 29 December 2026
+- [box18_beling/](box18_beling/NOTES.md): DCXXI.18.1832.2, undated, to B. Flowers, 6 of 9 cipher words; decoded, not read. By Andrew Beling, with AI agents (PR #4977). Not in the counts above.
+
 ## Remaining gaps
 - last word of p2.10 (key output eotaohefftel) - blocker: workable; not recognised
 - 11 other words - blocker: no-key-material; they look like the typist's slips

@@ -1,24 +1,21 @@
-"""Adapter for docs/_replay.py: key.json on transcription.txt, word by word, against reading.md."""
-import json, re
+"""Adapter for docs/_replay.py: key.json applied by check.py to transcription.txt, against reading.md."""
+import importlib.util, re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-DIVIDED = True
+_s = importlib.util.spec_from_file_location('check_' + HERE.name, HERE / 'check.py')
+check = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(check)
+DIVIDED = False
 POLYPHONY = {}
 SOURCES = {'key': 'key.json', 'transcription': 'transcription.txt', 'reading': 'reading.md'}
-
-
-def rows(name):
-    return [l for l in (HERE / name).read_text(encoding='utf-8').splitlines() if l.strip() and l[0] != '#']
+clear = lambda t: re.sub(r'\{[^}]*\}|\([^)]*\)', ' ', t)
 
 
 def mechanical():
-    key = json.loads((HERE / 'key.json').read_text(encoding='utf-8'))['map']
-    label, text = rows('transcription.txt')[0].split('\t')
-    return [(label, [[(c, key.get(c.lower(), c)) for c in w] for w in re.findall(r'[A-Za-z]+', text)])]
+    return [(a, [[(c.lower(), c.lower()) for c in w if c.isalnum()] for w in clear(b).split() if any(c.isalnum() for c in w)]) for a, b in check.run()]
 
 
 def reading():
     # {clear words} and (completions of cut words) are left out: they are not output of the key
-    text = rows('reading.md')[-1].replace('œ', 'oe').replace(' A. T. 2.', '')
-    return {rows('transcription.txt')[0].split('\t')[0]: re.sub(r'\{[^}]*\}|\([^)]*\)', '', text)}
+    return {a: clear(b).replace('œ', 'oe') for a, b in check.rows('reading.md') }

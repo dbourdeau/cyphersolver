@@ -71,7 +71,7 @@ Seven words depart from the fixed mechanical digraph rule (`slips.tsv`) and are 
 - [x] known-keys: no prior key needed; recovered from ciphertext alone.
 - [x] print: web searches and repository checks found no prior mention or reading of this notice.
 - [x] key-rebuild: complete (`derive_key.py`).
-- [x] retry: verified by two transcriptions (the second blind) with 100% letter-for-letter agreement.
+- [x] retry: two transcriptions (the second blind) agreed on 37 of 38 words; a third check at 6x zoom corrected the last word (`chilckülg`).
 
 ## Prior art
 

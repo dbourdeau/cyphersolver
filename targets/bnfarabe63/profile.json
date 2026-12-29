@@ -124,7 +124,8 @@
    "what": "BnF notice and web searches: no earlier reading.",
    "result": "worked"
   },
-  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 418 tokens, 28 types, ar-mamluk order 4: reading -2.498 per letter; random keys -4.448 (z 5.7); key annealed onto shuffled ciphertext best -2.884 (mean -2.954, z 10.1); annealer on the real text -2.464. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 418 tokens, 28 types, ar-mamluk order 4: reading -2.498 per letter; random keys -4.448 (z 5.7); key annealed onto shuffled ciphertext best -2.884 (mean -2.954, z 10.1); annealer on the real text -2.464. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-29", "kind": "verification", "what": "Blind copy of six of the seventeen signatures by a Claude agent for Brice Dudout (issue #4988): 174 of 178 signs, 37 of 42 words agree. Folio note for f. 136r corrected (signs 8-11). No key value or count changed.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-28", "model": "ar-mamluk", "file": "validation.tsv", "tokens": 418, "types": 28, "tokens_per_type": 14.93, "score": -2.498, "nulls": {"random keys": {"n": 200, "mean": -4.448, "sd": 0.343, "max": -3.424, "z": 5.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.954, "sd": 0.045, "max": -2.884, "z": 10.1, "p": 0.1429}}, "power": -2.464, "verdict": "pass", "notes": "claimed per-occurrence score -2.36; polyphony 0.031; 13 unread tokens left out; annealer on the real text from random keys reached -2.464"}, 
   "class": "read",
@@ -140,7 +141,9 @@
    "transcription"
   ],
   "verification": ["key confirms", "historical consistency", "statistical test"],
-  "credits": [],
+  "credits": [
+   {"who": "dudout", "role": "verification", "note": "passage copied blind from the public image with a Claude agent and compared, issue #4988: six of seventeen signatures, 174 of 178 signs", "date": "2026-12-29"}
+  ],
   "key_file": "key.tsv",
   "texts": [
    {

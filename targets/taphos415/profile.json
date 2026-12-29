@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "taphos415",
- "title": "Jerusalem, Taphos cod. 415 (1625/1626): three Atbash words in the colophon of Laurentios of Cyprus",
+ "title": "Jerusalem, Taphos cod. 415 (1625/1626): the three words left unread in the cipher colophon of Laurentios of Cyprus",
  "documents": [
   {
    "id": "taphos415",
@@ -18,7 +18,7 @@
     "location": [
      "separate paragraph"
     ],
-    "source": "Clear Greek colophon immediately preceding the three cipher words in P-K I, p. 415 names Laurentios of Cyprus.",
+    "source": "The rest of the cipher note, printed only in the reading of Papadopoulos-Kerameus (I, p. 415), names Laurentios, hieromonk, of Cyprus.",
     "partial": true
    },
    "length": {
@@ -76,8 +76,8 @@
   ],
   "sessions": 1,
   "prior_solution": {
-   "exists": "no",
-   "where": "Papadopoulos-Kerameus I (1891), p. 415 printed the three words unread; noted as unread in upstream sweep_2026-12-27_unread_in_print_2.",
+   "exists": "partial",
+   "where": "Papadopoulos-Kerameus I (1891), p. 415 read the rest of the cipher note and printed these three words unread; noted as unread in upstream sweep_2026-12-27_unread_in_print_2.",
    "found": "not found",
    "used": false
   },
@@ -144,12 +144,12 @@
    }
   ],
   "method": "read after matching with key from external sources",
-  "method_basis": "Standard 24-letter Greek Atbash applied unchanged to the 1891 printed catalogue text; the decoded name matches the adjacent clear colophon.",
+  "method_basis": "Standard 24-letter Greek Atbash applied unchanged to the 1891 printed catalogue text; the decoded name agrees with the rest of the note as read by Papadopoulos-Kerameus.",
   "credits": [
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "standard 24-letter Greek Atbash alphabet; printed unread by Athanasios Papadopoulos-Kerameus, Hierosolymitike Bibliotheke I (1891), p. 415"
+    "note": "standard 24-letter Greek Atbash alphabet"
    },
    {
     "who": "ajbeling",
@@ -172,6 +172,13 @@
     "holes": 0,
     "floor_used": true,
     "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4968 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Name, rank and homeland in the genitive. They complete the sentence before them, pray also for me, and agree with the name in the rest of the note. Λαρεντίου and Κυπρέου are the spelling of the writer. The three words were compared with the printed page; the manuscript was not seen."
+    },
     "summary": "Three enciphered signature words in 24-letter Greek Atbash: 'Of Laurentios, Cypriot monk'."
    }
   ],

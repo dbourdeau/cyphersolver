@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "6886",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 6, ff. 705-706, PDF pp. 5-6; Toruń 2301, Moscow radio 296",
    "date": "2 November 1920",
    "year": 1920,
@@ -160,10 +160,16 @@
    "kind": "verification",
    "what": "Review of #4804: our own script gives the issue's two outputs letter for letter; the order is in no key file of the repository; p. 5 and p. 14 compared with the scan (one letter changed, noytk to neytk); word ledgers counted.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Contributor's re-reading of 6886 at 300 DPI with the key known (issue #4933): ten letters on the line and five upper variants proposed. The review saw the ten on the scan of pp. 5-6 and took them (67 to 74 of 116 words); the five upper variants are not taken, because the upper letter is wrong elsewhere on the sheet.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing over column orders at widths 18-30 on the 6886 transcription made without the key, scored with a Russian four-gram model; no crib. The order was then applied unchanged to 6716.",
@@ -174,10 +180,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.509934,
+  "fraction_read": 0.637931,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_6886.tsv and reading_6716.tsv: 67 of 116 and 10 of 35 words as received; corrected and unread words are holes; the name markers x are not counted.",
+  "fraction_read_source": "reading_6886.tsv: 74 of 116 words as received. 6716 (decoded, not read, 10 of 35) is left out; both together 84 of 151 (55.6%). Corrected and unread words are holes; the name markers x are not counted.",
   "verification": [
    "matched control",
    "statistical test"
@@ -194,7 +200,7 @@
     "role": "solution",
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4804",
-    "note": "Transcription, key 02, reading and translation of both radiograms, with Antigravity (Gemini); CC BY 4.0 (issue #4804)."
+    "note": "Transcription, key 02, reading and translation of both radiograms, with Antigravity (Gemini); CC BY 4.0 (issue #4804); re-reading of 6886 (issue #4933)."
    },
    {
     "who": "bourdeau",
@@ -230,17 +236,17 @@
     "decryption": "decryption_6886.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "ru",
     "summary": "Eiduk reports that the German government asks for an icebreaker for the winter evacuation of prisoners of war across the Baltic, to sail under the German flag; Chicherin doubts it because of the Entente's control of German tonnage under the Treaty of Versailles, and asks Kopp to discuss it with the German government.",
     "cipher_words": 116,
-    "holes": 49,
-    "read_share": 0.578,
+    "holes": 42,
+    "read_share": 0.638,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #4804 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #4933 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "note": "Connected Russian in four sentences with stops; Eiduk, the Baltic evacuation of prisoners and the Versailles control of German tonnage fit autumn 1920. Many words carry one Morse or hand slip (s/h, u/v)."
     }
    },

@@ -1,6 +1,6 @@
 # Reading of DCXXI.4.380.1 (Luis Lorona [Corona] to Félix Díaz, 23 February 1922)
 
-Cipher words stand in `⟦...⟧`. `[?movimiento]` marks the single typist slip (`moviminto`, missing `08 = e`).
+Cipher words stand in `⟦...⟧`. `[?movimiento]` marks the single typist slip (`moviminto`, missing `08 = e`). At least one clear sentence of page 3 is left out without a mark. The cipher passages are complete.
 
 ## Reading
 

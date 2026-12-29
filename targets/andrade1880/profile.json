@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "andrade1880",
+ "title": "General J. Antonio Andrade, Puebla, to the Minister of War, 25 June 1880, a telegram partly in number cipher (AHSEDENA XI/481.4/11772)",
+ "documents": [
+  {
+   "id": "11772 pp. 55-56",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11772, PDF pp. 55-56",
+   "date": "1880-06-25",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Puebla -> Mexico City",
+   "places": {
+    "from": "Puebla",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11772 p. 57.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 108,
+    "distinct": 36,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11772.pdf#page=55",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters; each letter has three numbers with the same units figure, 30 apart.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The War Ministry's clear copies are in the same file. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work; Claude found the telegrams, copied and read them. No person has checked the images or the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Contributor: the telegram set against its clear copy (11772 p. 57).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 12 of 18 cipher words straight from the key, 6 with a slip in the numbers from the clear copy. Compared with 1996 key files of the repository, none fits. 11772 pp. 55-56: Compared with the scan in the review by an AI agent: no difference in the numbers.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same file.",
+  "key_file": "key.tsv",
+  "key_evidence": "102 of 108 numbers have the letter that the clear copy asks for (contributor). Held out by halves, with a value taken from one half only: 40 right, 1 wrong, 13 not known, and 43, 1, 10 (repeated in the review).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "pass",
+   "notes": "The statistical test of the repository (`_validate.py`, run in the review on what the key gives, slips included) passes: the reading scores -2.054 per letter, the best key fitted to the shuffled numbers -2.427, the best of 200 random keys -4.238."
+  },
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 18 of 18 cipher words; 12 straight from the key, 6 with a slip from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "The telegram, the key and the readings. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Copies of the telegrams. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time: 11772 p. 57.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11772.pdf#page=57"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11772 pp. 55-56",
+    "label": "25 June 1880, Andrade: four hundred infantry in Puebla",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 25 June 1880, Andrade: four hundred infantry in Puebla",
+    "translation": "translation.md",
+    "summary": "Andrade has carried out the order of the night before, and sees no need to bring in one of the regiments.",
+    "cipher_words": 18,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "12 of 18 cipher words straight from the key, 6 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4954 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish, clear and cipher words together. 12 of 18 cipher words straight from the key, 6 with a slip in the numbers from the clear copy. Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

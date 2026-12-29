@@ -12,11 +12,11 @@ National Library of Greece (ΕΒΕ), Athens, Metochion of the Holy Sepulchre cod
 - `φ υ` -> `δ ε` (**δέ**, "and / but")
 - `ω ρ ω μ ω η π κ ε` -> `α θ α ν α σ ι ο υ` (**Ἀθανασίου**, "of Athanasios")
 
-This continues the immediately preceding ownership note of Elias (`mpt562a`, in Byzantine numeral reversal: *καὶ τόδε Ἠλίου*, "And this too [was] Elias's") to form the classic Greek ex-libris couplet *"καὶ τόδε Ἠλίου — νῦν δὲ Ἀθανασίου"*.
+This continues the immediately preceding ownership note of Elias (`mpt562a`, in Byzantine numeral reversal: *καὶ τόδε Ἠλίου*, "And this too [was] Elias's") to form one note of ownership, *"καὶ τόδε Ἠλίου — νῦν δὲ Ἀθανασίου"*.
 
 ## What was happening
 
-A second 17th-century owner, Athanasios, acquired the manuscript of Korydaleus's *Logic* from Elias and appended his own enciphered ownership continuation after Elias's numeral-cipher note (`mpt562a`), switching from the 27-character numeral reversal to 24-letter Atbash (the same alphabet used in `taphos415`).
+The book passed from Elias to Athanasios. Probably Athanasios added this part after the note of Elias (`mpt562a`); the hands have not been seen. The cipher changes from the 27-character numeral reversal to 24-letter Atbash (the same alphabet used in `taphos415`).
 
 ## Earlier work
 

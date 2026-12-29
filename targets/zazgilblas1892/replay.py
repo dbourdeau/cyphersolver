@@ -14,12 +14,18 @@ def rows(name):
 
 def mechanical():
     key = json.loads((HERE / 'key.json').read_text(encoding='utf-8'))['map']
-    label, text = rows('transcription.txt')[0].split('\t')
-    text = text.replace('Xzneqhujh', 'Xzneqhu jh')      # Caluire and pr are printed as one group, two words of the reading
-    return [(label, [[(c, key.get(c.lower(), c)) for c in w] for w in re.findall(r'[A-Za-z]+', text)])]
+    out = []
+    for row in rows('transcription.txt'):
+        label, text = row.split('\t')
+        text = text.replace('Xzneqhujh', 'Xzneqhu jh').replace('mzxruh', 'mz xruh').replace('kl-lung', 'kllung')
+        # Caluire / pr and ma / cher are printed as one group each; two words of the reading
+        text = re.sub(r'\{[^}]*\}', '', text)          # printed in clear
+        out.append((label, [[(c, key.get(c.lower(), c)) for c in w] for w in re.findall(r'[A-Za-z]+', text)]))
+    return out
 
 
 def reading():
     # {clear words} and (completions of cut words) are left out: they are not output of the key
-    text = rows('reading.md')[-1].replace('œ', 'oe')
-    return {rows('transcription.txt')[0].split('\t')[0]: re.sub(r'\{[^}]*\}|\([^)]*\)', '', text)}
+    lines = [l for l in rows('reading.md') if not l.startswith('By ')]
+    labels = [l.split('\t')[0] for l in rows('transcription.txt')]
+    return {a: re.sub(r'\{[^}]*\}|\([^)]*\)', '', t.replace('œ', 'oe')) for a, t in zip(labels, lines)}

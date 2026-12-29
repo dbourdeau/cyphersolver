@@ -365,8 +365,8 @@
     "class": "read",
     "key": "recovered",
     "method": "read after matching with key from external sources",
-    "method_basis": "Extended and corrected the 286-code key of targets/lewenhaupt1706 to 319 German entries (6 structural fixes + 33 new codes) on 00182-00183 (+ 00187R), then validated one-shot on unopened unglossed holdout spread 00185L-R.",
-    "key_evidence": "Pre-registered DigiCert RFC 3161 holdout on virgin blind double-read 00185L-R (509 groups, 98.82% A/B consensus, 94.5% coverage, lex = 0.6369 vs best control 0.2935, z = +11.43, 0/200 controls, VALIDATED; tools/holdout/check.py valid) and exact mechanical replay across 1,569 numeric groups.",
+    "method_basis": "Extended and corrected the 286-code key of targets/lewenhaupt1706 to 319 German entries (6 structural fixes + 33 new codes) on 00182-00183 (+ 00187R), then validated one-shot on unopened unglossed holdout spread 00185L-R. On 29 December 2026 key_v2.tsv added 26 values and changed 8, from the gloss of the duplicate, the syllable grid and the context; the reading uses key_v2.tsv (345 entries).",
+    "key_evidence": "Pre-registered DigiCert RFC 3161 holdout on virgin blind double-read 00185L-R (509 groups, 98.82% A/B consensus, 94.5% coverage, lex = 0.6369 vs best control 0.2935, z = +11.43, 0/200 controls, VALIDATED; tools/holdout/check.py valid) and exact mechanical replay across 1,569 numeric groups. The test was made with the frozen key.tsv (319 entries), not with key_v2.tsv.",
     "contribution": [
       "transcription",
       "key extended or corrected"
@@ -374,7 +374,7 @@
     "fraction_read": 0.9663,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "29 December 2026: 717 of 742 cipher words across all six spreads (2,429 tokens, verified token-for-token in word_ledger.tsv under key_v2.tsv and the single strict whole-word rule of NOTES.md section 7.1): 00182 156/163 (95.7%), 00183 175/182 (96.2%), 00185 140/145 (96.6%), 00184 154/157 (98.1%), 00186 62/64 (96.9%, with original slips 84/49 resolved by unanimous 3/3 blind duplicate readings 81=be bedrängte and 59=n in on 00191), 00187L 30/31 (96.8%). All 25 remaining holes are confirmed in-ink scribal slips, stem-plural drops, or the two original ink blots (Polozko, Pferde); zero unattested codes remain. Frozen key.tsv (= verification/key_v1.tsv) and all pre-registered holdout files remain unchanged.",
+    "fraction_read_source": "29 December 2026: 717 of 742 cipher words across all six spreads (2,429 tokens, verified token-for-token in word_ledger.tsv under key_v2.tsv and the whole-word rule of NOTES.md section 7.1): 00182 156/163 (95.7%), 00183 175/182 (96.2%), 00185 140/145 (96.6%), 00184 154/157 (98.1%), 00186 62/64 (96.9%, with original slips 84/49 resolved by unanimous 3/3 blind duplicate readings 81=be bedrängte and 59=n in on 00191), 00187L 30/31 (96.8%). All 25 remaining holes are confirmed in-ink scribal slips, stem-plural drops, or the two original ink blots (Polozko, Pferde); zero unattested codes remain. Frozen key.tsv (= verification/key_v1.tsv) and all pre-registered holdout files remain unchanged.",
     "gaps": [
       {
         "item": "25 strict holes across the six spreads (19 in-ink scribal slips, 4 uninflected 642 stem forms, 2 original ink blots)",
@@ -429,7 +429,13 @@
         "role": "verification",
         "note": "strict recount of 00182, 00183 and 00185, and 12 words of 00184 and 00186 confirmed by the blind gloss readings of 17 December 2026 (with Claude agents); key.tsv and all readings unchanged",
         "date": "2026-12-27"
-      }
+      },
+       {
+        "who": "kvant",
+        "role": "solution",
+        "note": "key_v2.tsv (26 new and 8 changed values, most of them proposed by KubaFracek on 24 December or given by the blind gloss readings of Brice Dudout of 17 December), corrected transcriptions, and the word ledger of all six spreads: 717 of 742 words",
+        "date": "2026-12-29"
+       }
     ],
     "texts": [
       {

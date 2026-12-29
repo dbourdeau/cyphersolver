@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "target": "lilydale1895",
+ "title": "A personal notice in The Lilydale Express, 1895",
+ "documents": [
+  {
+   "id": "1895-06-28",
+   "read": "read",
+   "shelfmark": "The Lilydale Express (Victoria), 28 June 1895, p. 3 (Trove 252185053)",
+   "year": 1895,
+   "date": "1895-06-28",
+   "country": "Australia",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear text printed with the notice."
+   },
+   "length": {
+    "tokens": 56,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1895-06-28.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://trove.nla.gov.au/newspaper/article/252185053",
+    "image_quality": "good",
+    "notes": "Copied by Bryce Adams's agent from the Trove scan. Not compared with the scan by this project: Trove refuses our requests."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter is moved one place forward (A to B, Z to A). To read, go one place back.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading found by Bryce Adams or by a web search on 29 December 2026.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Bryce Adams directed the work. No person of this project has checked the letters.",
+  "models": [
+   "Antigravity (Gemini), with Bryce Adams",
+   "PR review (AI agent, for the maintainers)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Bryce Adams searched Trove for shifted and reversed English words, found the notices and scored the fixed-alphabet readings (issue #4973).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "decode.py applies the rule to every copy: 12 of 12 cipher words, 0 holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The key is a fixed rule with one of 26 shifts, or the reversed alphabet; nothing else to choose."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A fixed alphabet found from the notices alone.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.json",
+  "key_evidence": "One rule without free choice gives 12 of 12 English words.",
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 12 of 12 cipher words exact from the key; misprinted words are holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4973",
+    "note": "Found the notices on Trove; transcription, key and reading, with Antigravity (Gemini); CC BY 4.0, code MIT."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1895-06-28",
+    "label": "The Lilydale Express (Victoria), 28 June 1895",
+    "state": "read",
+    "language": "en",
+    "transcription": "transcription_1895-06-28.txt",
+    "decryption": "decryption_1895-06-28.txt",
+    "reading": "reading_1895-06-28.md",
+    "translation": "translation_1895-06-28.md",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "A letter has come; the answer will wait at the post office after 1 July.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4973 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Plain English, every word as the key gives it. Not compared with the scan."
+    }
+   }
+  ]
+ }
+}

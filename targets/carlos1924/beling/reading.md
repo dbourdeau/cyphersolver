@@ -1,6 +1,6 @@
 # Reading of DCXXI.11.1070.1 (Carlos [Charles Moneglia] to Félix Díaz, 4 December 1924)
 
-Cipher words stand in `⟦...⟧`. `[?hecho]` marks the single typist slip (`heho`, omitted `c`).
+Cipher words stand in `⟦...⟧`. `[?hecho]` marks the single typist slip (`heho`, omitted `c`). The clear text is shortened: passages are left out without a mark. The cipher passages are complete.
 
 ## Reading
 

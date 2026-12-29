@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "avery1700",
+ "title": "Letter of \"Avery the Pirate\", December 1700, with figures for names",
+ "documents": [
+  {
+   "id": "text",
+   "read": "not read",
+   "shelfmark": "National Records of Scotland, GD152/160",
+   "year": 1700,
+   "date": "1700-12",
+   "country": "England",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None."
+   },
+   "length": {
+    "tokens": 37,
+    "distinct": 22,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://allthatsinteresting.com/wordpress/wp-content/uploads/2024/08/every-1700-letter.jpeg",
+    "image_quality": "fair",
+    "notes": "Copy by Andrew Sabo's agent; page 1 compared with the published photograph. The leaf is itself a copy of about 1806. Signs counted from transcription.txt by script."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "code"
+  ],
+  "summary": "Figures 1-9 for a e i o u l m n r inside two words; numbers that stand alone for people and places.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Kingsley and Cowan 2024 print the letter and leave the figures open (author's search, book not read through).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Sabo directed the work. No person has checked the reading.",
+  "models": [
+   "Claude (Anthropic), for Andrew Sabo",
+   "PR review (AI agent, for the maintainers)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Sabo tried the figure alphabet of issue #4234 on the two words that mix letters and figures: Tankerf[i]elds and Trea[s]ur[y] (issue #5005).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The author's 4,000 random keys: 3.3% come as near to some word in T for the second word.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Page 1 compared with the published photograph; the key gives neither word whole.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "Two words with 11 figures."
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "An old figure alphabet, known from other manuscripts, was tried on the two words. The numbers for names have no key.",
+  "contribution": [
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Tankerfields and Treasury stand in one clause and fit the events of December 1700; three signs need a copyist's slip.",
+  "verification": [
+   "historical consistency"
+  ],
+  "fraction_read": 0.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 0 of 19 cipher places come out whole; two words are understood with corrections.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5005",
+    "note": "Copy of the letter and the reading of the two words in figures, with Claude (Anthropic); CC BY 4.0, code MIT."
+   },
+   {
+    "who": "warrofua",
+    "role": "key or decipherment used",
+    "date": "2026-12-26",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4234",
+    "note": "The same figure alphabet, described for Trinity College Cambridge O.1.46."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The numbers 2, 3, 4, 5, 6, 14, 23, 27",
+    "blocker": "no-key-material",
+    "detail": "Names of people and places."
+   },
+   {
+    "item": "B, 1 and 7 in the two words",
+    "blocker": "needs-physical-access",
+    "detail": "The original letter is not known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "text",
+    "label": "Letter to the Reverend James Richardson",
+    "state": "decoded, not read",
+    "language": "en",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "cipher_words": 19,
+    "holes": 19,
+    "read_share": 0.0,
+    "floor_used": false,
+    "summary": "A letter in clear with two words in figures (Tankerfields, Treasury) and numbers for names."
+   }
+  ]
+ }
+}

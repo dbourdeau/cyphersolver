@@ -71,14 +71,14 @@
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; complete</span></p>
 <dl>
-  <dt>The document</dt><dd>Four telegrams of General Carlos Pacheco to the Minister of War, 22 and 31 January, 30 June and 1 July 1879. Some words are in cipher, the rest is open.</dd>
-  <dt>Where</dt><dd>Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Mexico City, exp. XI/481.4/11800, on Mem&oacute;rica M&eacute;xico.</dd>
+  <dt>The document</dt><dd>Five telegrams of General Carlos Pacheco to the Minister of War, 22 and 31 January, 3 April, 30 June and 1 July 1879. Some words are in cipher, the rest is open.</dd>
+  <dt>Where</dt><dd>Archivo Hist&oacute;rico de la Secretar&iacute;a de la Defensa Nacional, Mexico City, exp. XI/481.4/11800, and exp. 11869 for that of 3 April, on Mem&oacute;rica M&eacute;xico.</dd>
   <dt>The cipher</dt><dd>Two-figure numbers, one for each letter. Each letter has three numbers, 30 apart.</dd>
-  <dt>Read before</dt><dd>Yes. The clear texts of 1879 are in the same file.</dd>
+  <dt>Read before</dt><dd>Yes. The clear texts of 1879 are in the same files.</dd>
   <dt>What is new</dt><dd>The key, which is not in the file, and a test of it.</dd>
   <dt>What they say</dt><dd>Pacheco asks what to do with a man who was sent there by order, reports on a colonel among the Indians, and hunts two men, Carre&oacute;n and Rubio.</dd>
   <dt>Still open</dt><dd>Seven words with a wrong or doubtful number. The clear texts give them.</dd>
-  <dt>Credit</dt><dd>Brice Dudout, with Claude: transcription, key and test (<a href="https://github.com/dbourdeau/cyphersolver/pull/3914" rel="noopener">PR #3914</a>).</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with Claude: transcription, key and test (<a href="https://github.com/dbourdeau/cyphersolver/pull/3914" rel="noopener">PR #3914</a>). The telegram of 3 April: tox5tox5, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/4986" rel="noopener">issue #4986</a>, CC BY 4.0).</dd>
 </dl>
 </div>
 
@@ -92,6 +92,7 @@
 <blockquote><p>I am surprised to receive Vicente Llemas, sent by order of yourself. There is no liability to [?enforce] against him. What do I do with him?</p></blockquote>
 <p>On 31 January Colonel Donaciano Gonz&aacute;lez is living in the villages of Jonacatepec. There is &ldquo;nothing serious&rdquo;, but there are &ldquo;gossip and alarms because of his relations [?with] the Indians&rdquo;.</p>
 
+<p>On 3 April Pacheco asks the Minister whether General Carb&oacute; is dead, in a rising of the Eighth Battalion or after a duel (<a href="https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=36" rel="noopener">exp. 11869, p. 36</a>). The key, unchanged, gives four of its five cipher words; the clear copy of the time gives the fifth, <i>pronunciamiento</i>. This telegram was not compared with the scan in the review.</p>
 <h2 id="key"><span class="num">03</span> The key</h2>
 <p>The table has three rows of ten letters. Every row starts at the figure 3:</p>
 <table>
@@ -108,14 +109,14 @@
 <ul>
 <li>The key was taken by a program from three telegrams and applied once to the fourth, of 30 June. 134 of its 151 numbers give the letter of the clear text (88.7%); 85% was required. The best of 2,000 shuffled keys gives 25.8%. Our review ran the test again with the same result.</li>
 <li>Whoever set up the test had already seen the picture of that clear text.</li>
-<li>The numbers alone give 66 of 73 cipher words without a slip. As the key comes from the clear texts, this measures the key and is not a new reading.</li>
+<li>In the four telegrams of exp. 11800 the numbers alone give 66 of 73 cipher words without a slip. As the key comes from the clear texts, this measures the key and is not a new reading.</li>
 <li>The copies were made by AI agents from small images. No person has checked them, and our review did not open the scans.</li>
 </ul>
 <p>The clear texts are not exact. On 30 June the clerk shortens one sentence and writes <i>Carrion</i>, where the numbers give <i>Carreon</i>.</p>
 
 <h2 id="open"><span class="num">05</span> What is open</h2>
 <p>Seven words have one wrong or doubtful number: <i>valer, con, esto, fuerzas, ma&ntilde;ana, hombres, infanter&iacute;a</i>. The full scan may settle some. The key was tried on 2,119 other number texts in this project and fitted none of them.</p>
-<p>A fifth telegram, of 2 September 1879, uses the same table: the key, unchanged, gives 36 of its 38 numbers as in the clear copy of the time (Brice Dudout, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/pull/4639" rel="noopener">PR #4639</a>; <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mierteran1879b">targets/mierteran1879b</a>). It is not counted in the figures on this page.</p>
+<p>Another telegram, of 2 September 1879, uses the same table: the key, unchanged, gives 36 of its 38 numbers as in the clear copy of the time (Brice Dudout, with Claude, <a href="https://github.com/dbourdeau/cyphersolver/pull/4639" rel="noopener">PR #4639</a>; <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/mierteran1879b">targets/mierteran1879b</a>). It is not counted in the figures on this page.</p>
 
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>

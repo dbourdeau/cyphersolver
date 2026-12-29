@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "bad22journal1899",
+ "title": "Ba. and D. 22 in Le Journal, 8 July 1899 (two rails)",
+ "documents": [
+  {
+   "id": "1899-07-08",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 8 July 1899, p. 4, personal column (bpt6k76225490)",
+   "date": "8 July 1899",
+   "year": 1899,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 141,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76225490/f4.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent. The notice was compared with the BnF scan by an AI agent: no difference. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "The odd letters run forward and the even letters run back.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "after reading",
+   "used": false,
+   "where": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) found the alternate letters in this series (transpositions.md: notices of 27 May and 21 June 1899). It did not have the notice of 8 July. The contributor did not know it."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "what": "This project's own review of French newspaper notices (13 December 2026, PR #2206, research/audit_2026-12-13_french_shifts) found the alternate letters in this series (transpositions.md: notices of 27 May and 21 June 1899). It did not have the notice of 8 July. The contributor did not know it.",
+   "result": "partial",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor with Antigravity (Gemini): The odd letters run forward and the even letters run back.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script: 34 of 35 cipher words. The notice was compared with the BnF scan by an AI agent: no difference.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The odd letters run forward and the even letters run back. The rule has no free part, and it gives 141 letters of connected French with one wrong letter.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9714,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "34 of 35 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The rule has no free part, and it gives 141 letters of connected French with one wrong letter."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "The project's review of French newspaper notices."
+   },
+   {
+    "who": "bryceadams",
+    "role": "solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4971",
+    "note": "Copy of the notices, key, readings and translations, with Antigravity (Gemini); CC BY 4.0."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*combcen* (combien)",
+    "blocker": "illegible",
+    "detail": "a wrong letter on the sheet"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1899-07-08",
+    "label": "8 July 1899",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 35,
+    "holes": 1,
+    "read_share": 0.9714,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4971 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "34 of 35 cipher words from the key; the notice makes connected French sentences. No person has checked it."
+    },
+    "summary": "He will be back in three days."
+   }
+  ],
+  "first_break": false
+ }
+}

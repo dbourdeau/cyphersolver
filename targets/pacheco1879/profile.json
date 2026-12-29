@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "pacheco1879",
- "title": "General Carlos Pacheco, Cuernavaca, to the Minister of War, January to July 1879 (AHSEDENA XI/481.4/11800): four telegrams already known in clear; key rebuilt and tested",
+ "title": "General Carlos Pacheco, Cuernavaca, to the Minister of War, January to July 1879 (AHSEDENA XI/481.4/11800 and 11869): five telegrams already known in clear; key rebuilt and tested",
  "documents": [
   {
    "id": "t1",
@@ -142,6 +142,42 @@
     "image_quality": "fair",
     "notes": "Two copies by two Claude agents (Opus 5.6 and Sonnet) who saw neither the clear texts nor each other. Made from small screen captures of the page (about 400 to 490 pixels wide), not from the full scan. No person has checked it."
    }
+  },
+  {
+   "id": "11869 p. 36",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11869, PDF p. 36",
+   "date": "1879-04-03",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Cuernavaca -> Mexico City",
+   "places": {
+    "from": "Cuernavaca",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11869 p. 37.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 38,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_pairs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=36",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -186,7 +222,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -218,6 +254,12 @@
    "date": "2026-12-25",
    "kind": "reading",
    "what": "After the test: 97 (x) and 79 (g) added, 25 made ll and 28 made ñ from the pattern of the table.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Issue #4986: a fifth telegram, 3 April 1879 (exp. 11869), with its clear copy. The key, unchanged: 4 of 5 cipher words straight from the key, 1 with a slip in the numbers from the clear copy.",
    "result": "worked"
   }
  ],
@@ -260,6 +302,26 @@
     "role": "transcription",
     "date": "2026-12-25",
     "note": "Transcription, key and test, with Claude agents (Opus 5.6, Sonnet)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "The telegram of 3 April 1879. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4986"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Copies of the telegrams. With Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4986"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time: 11869 p. 37.",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=37"
    }
   ],
   "gaps": [
@@ -270,10 +332,10 @@
    }
   ],
   "notes": "Texts already known in clear. No image in the repository; the scans are linked.",
-  "fraction_read": 0.904,
+  "fraction_read": 0.91,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "66 of 73 cipher words are given by the numbers without a slip. The values come from the clear texts of the time, so this measures the key, not a new reading.",
+  "fraction_read_source": "66 of 73 cipher words of the four telegrams of exp. 11800 are given by the numbers without a slip; in the fifth 4 of 5, and the other by its clear copy: 71 of 78. The values come from the clear texts of the time, so this measures the key, not a new reading.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -371,6 +433,29 @@
     },
     "summary": "Fifty infantry and twenty cavalry have been sent against Carreón and Rubio, acting separately in combination; he reports it to avoid confusion between forces. Already known in clear in 1879.",
     "note": "The clear text of 1879 is in the same file."
+   },
+   {
+    "doc": "11869 p. 36",
+    "label": "3 April 1879, Pacheco: is General Carbó dead?",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_pairs.txt",
+    "decryption": "decryption_pairs.txt",
+    "reading": "reading_pairs.md",
+    "reading_section": "## 3 April 1879, Pacheco: is General Carbó dead?",
+    "translation": "translation_pairs.md",
+    "summary": "Pacheco asks whether General Carbó has died, in a rising of the Eighth or after the duel.",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 5 cipher words straight from the key, 1 with a slip in the numbers from the clear copy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4986 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Read in Spanish, clear and cipher words together. 4 of 5 cipher words straight from the key, 1 with a slip in the numbers from the clear copy. Not compared with the scan in the review. No person has checked it."
+    }
    }
   ]
  }

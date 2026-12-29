@@ -14,6 +14,16 @@ record: « Uso educativo no comercial ». The scans are linked, not copied.
 | [30 June](texts/reading_t3.md) ([English](texts/translation_t3.md)) | p. 65-66 (f. 56-57) | p. 67 (f. 58) | 151 | 29 | 26 |
 | [1 July](texts/reading_t4.md) ([English](texts/translation_t4.md)) | p. 71 (f. 62) | p. 73 (f. 63) | 112 | 16 | 14 |
 
+## A fifth telegram, 3 April 1879
+
+From issue #4986 (tox5tox5 with Claude, CC BY 4.0, 29 December 2026), another file. [Reading](reading_pairs.md) · [English](translation_pairs.md) · [numbers](transcription_pairs.txt) · [word by word](words_pairs.tsv) · [check](decode_pairs.py)
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11869 p. 36](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=36) | Gen. C. Pacheco | Cuernavaca, 1879-04-03 | 11869 p. 37 | 38 | 5 | 4 | 1 | 0 |
+
+Pacheco asks whether General Carbó is dead, "by a rising of the Eighth or in consequence of the duel". The key, unchanged, gives four of the five words whole. In *pronunciamiento* it gives *pronuncia?iento*; the clear copy settles it. Not compared with the scan in the review.
+
 ## Key
 
 Each letter has three numbers, 30 apart. The table is three rows of ten, and each row starts at the figure 3:
