@@ -1,6 +1,6 @@
 # Notes — `escontria1902` (Catalogue 11347)
 
-Status: read in part (24 of 27 cipher words, 88.9%; three holes, each with an outside blocker; read from the contemporary typed copy DLI.34.6728.1)
+Status: read in part. 27 of 27 cipher words: 24 from the key alone (88.9%), 3 with a slip or a doubtful group given by the contemporary typed copy of the same telegram, DLI.34.6728.1 (rule of issue #4889, recount of 30 December 2026)
 
 ## Document & Source
 - **Cipher telegram**: CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), `DLI.34.6727.1` (`https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6727/1/DLI.34.6727.1.0001.jpg`, 1,769 x 2,857 px). Telégrafos Federales *Mensaje Oficial* form, Potosí to Mexico City, 28 January 1902, to `C. Ministro Guerra` (Gen. Bernardo Reyes), signed `Blas Escontría` (Governor of San Luis Potosí).
@@ -34,7 +34,9 @@ Extracting the cipher-to-plaintext alignment from `DLI.34.6728.1` recovers **44 
 The unused gaps (`2–4`, `7–8`, `11`, `21–22`, `24`, `29`, `31–34`, `40–42`, `47–48`, `58–59`) correspond to unattested Spanish letters (`b`, `h`, `k`, `ñ`, `w`) and additional homophones or nomenclature slots.
 
 ## Mechanical Replay & Discrepancies
-**Count.** 27 cipher words, 24 with nothing supplied (0.889): read in part. The short-text floor allows two holes and there are three. The one-digit slip rule is not used, because the key is rebuilt here from the clear copy.
+**Count.** 27 cipher words, 24 from the key with nothing supplied (0.889). The one-digit slip rule is not used, because the key is rebuilt here from the clear copy.
+
+**Recount of 30 December 2026.** A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). DLI.34.6728.1 is such a copy: same date, addressee and signature, and the same words from *Contesté* to *Juez*. It was opened again; it has *mostrarle*, *Distrito* and *dispuesto*, each between the same neighbours as in the cipher ([table](clear_words_2026-12-30.tsv)). So 27 of 27 words are read, 24 of them by the key alone. The marks in the reading stay: they show what the key does not give. The key was taken from this same copy, so the count says that the text is known, not that the key is proved by it.
 
 `docs/_replay.py escontria1902 --check` reproduces the reading with **0 unmarked differences**:
 - **Words**: 24/27 exact (88.9%), 3 marked.
@@ -56,7 +58,9 @@ Per the one-key rule, the recovered 1902 table was tested mechanically on the th
 - 57 or 51 (L15, group 2) - read: 57; checked: image, decode, transcription; not settled: the clear copy wants d (51), the blind transcription and `agp1p7` both have 57, and W. L. L. Williams V, shown the sign beside a clear 7 and a clear 1 from the same form, could not tell (21 Dec 2026); left as 57, marked [d]ispuesto
 
 ## Remaining gaps
-- [d]ispuesto (L15, group 2: 57 or 51) - blocker: illegible; the last digit cannot be told on the largest image served
+No word is open. Two points about the form itself stay open:
+
+- [d]ispuesto (L15, group 2: 57 or 51) - blocker: illegible; the last digit cannot be told on the largest image served; the word is in the clear copy
 - mos[t]rarle (L02) and Distr[i]to (L03-L04) - blocker: needs-physical-access; slips on the received form; only the sender's draft, not known to survive, could show what was meant to be sent
 
 ## Escalation
