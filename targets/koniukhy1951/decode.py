@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Mechanical decoder for koniukhy1951 (HDA SBU f. 13, spr. 372, t. 26, ff. 154-156; avr.org.ua 22227).
+
+Applies key.tsv (homophonic line/character fractions) and the -748 additive offset
+(for '#NNNN' numerals) verbatim to transcription.txt without editorial emendation.
+Run with --check to verify that decryption.txt matches mechanical output verbatim.
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+NUM_OFFSET = 748
+
+
+def load_key():
+    key = {}
+    with open(os.path.join(HERE, "key.tsv"), encoding="utf-8") as fh:
+        for line in fh:
+            s = line.strip()
+            if not s or s.startswith("#") or s.startswith("sign\t"):
+                continue
+            parts = s.split("\t")
+            key[parts[0]] = None if parts[1] == "?" else parts[1]
+    return key
+
+
+def render(key):
+    out = [
+        "# Mechanical decryption of koniukhy1951 — avr.org.ua record 22227 (HDA SBU f. 13, spr. 372, t. 26, ff. 154-156)",
+        "# Produced verbatim by decode.py from transcription.txt + key.tsv (open signs shown as [line/col]; numerals shifted by -748).",
+        "",
+    ]
+    total_frac = 0
+    valued_frac = 0
+    total_num = 0
+    with open(os.path.join(HERE, "transcription.txt"), encoding="utf-8") as fh:
+        for line in fh:
+            s = line.strip()
+            if not s or s.startswith("#"):
+                continue
+            sid, fol, eref, raw = s.split("\t")
+            words_out = []
+            for grp in raw.split("|"):
+                toks = grp.strip().split()
+                w = []
+                for t in toks:
+                    if t.startswith("#"):
+                        total_num += 1
+                        w.append(str(int(t[1:]) - NUM_OFFSET))
+                    elif t.startswith("@"):
+                        w.append(t[1:])
+                    else:
+                        total_frac += 1
+                        v = key.get(t)
+                        if v is None:
+                            w.append(f"[{t}]")
+                        else:
+                            valued_frac += 1
+                            w.append(v)
+                words_out.append("".join(w))
+            out.append(f"{sid}\t{fol}\t{eref}\t{'  '.join(words_out)}")
+    out.append("")
+    out.append(
+        f"# Total: {total_frac} fraction tokens ({valued_frac} valued = {valued_frac/total_frac:.2%}, "
+        f"{total_frac - valued_frac} open) + {total_num} shifted numerals (-748)."
+    )
+    return "\n".join(out) + "\n"
+
+
+def main():
+    key = load_key()
+    rendered = render(key)
+    dec_path = os.path.join(HERE, "decryption.txt")
+    if "--check" in sys.argv:
+        with open(dec_path, encoding="utf-8") as fh:
+            if fh.read() != rendered:
+                sys.exit("MISMATCH: decryption.txt differs from decode.py output")
+        print("OK: decryption.txt matches decode.py verbatim.")
+    else:
+        with open(dec_path, "w", encoding="utf-8") as fh:
+            fh.write(rendered)
+        print(f"Wrote {dec_path}")
+
+
+if __name__ == "__main__":
+    main()

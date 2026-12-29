@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "koniukhy1951",
+  "title": "Novyi Yarychiv OUN Youth-Recruit Roll Seized in the Koniukhy Tract, September 1951 (HDA SBU f. 13, spr. 372, t. 26, ff. 154-156)",
+  "documents": [
+    {
+      "id": "avr-22227-hdasbu-13-0-372-26-027",
+      "read": "read",
+      "shelfmark": "HDA SBU (Kyiv), f. 13, spr. 372, t. 26, ff. 154-156 (hdasbu-13-0-372-26-027.pdf; avr.org.ua record 22227)",
+      "date": "1951 (seized 7 Sep 1951)",
+      "year": 1951,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "Zhovkva nadraion OUN leadership (Novyi Yarychiv raion) -> internal OUN youth-recruit register (seized by MGB in Koniukhy tract, 7 Sep 1951)",
+      "language": "Ukrainian",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "partial": true,
+        "source": "Period MGB Russian translation/decipherment of all seven Novyi Yarychiv raion entries by Sr. Lt. Malanchuk (12 Sep 1951) survives on adjacent ff. 157-158 (avr.org.ua record 22228), accompanied by cover note f. 153 (record 22226) naming the key booklet 'Чорноморець — Збірка поезій'. The Russian translation leaves Entry 2's pigeon-breed reply blank, omits Entry 6's village qualifier and school type and Entry 7's grade/village epithet, and differs on several birth years, education figures, and trades."
+      },
+      "length": {
+        "tokens": 1044,
+        "distinct": 98,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/22227",
+        "image_quality": "good",
+        "notes": "Transcribed visually from 280-DPI grayscale renders and zoomed verification crops of all three handwritten pages (ff. 154-156): 1,044 vertical line/column fraction tokens across 98 distinct signs, plus 17 numerals shifted by +748."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "other"
+    ],
+    "summary": "Homophonic line/character fraction substitution (lines 1-24, columns 1-49) drawn from the underground OUN poetry brochure 'Чорноморець — Збірка поезій', combined with an additive constant (+748) disguising all 17 numerals (birth years, school grades, and numeric passwords).",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 98,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Adjacent archival folios ff. 157-158 (HDA SBU f. 13, spr. 372, t. 26; avr.org.ua/viewDoc/22228), period MGB Russian translation by Sr. Lt. Malanchuk dated 12 September 1951.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Andrew Beling (ajbeling): directed archival search, review, and packaging",
+    "models": [
+      "AI agents"
+    ],
+    "tools": [
+      "Python mechanical decoder (decode.py), key-replay adapter (replay.py), and 5,000-trial disjoint Ukrainian bigram permutation and cross-folio controls (control.py)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Located untitled 3-page fraction ciphertext avr.org.ua/viewDoc/22227 (HDA SBU f. 13, spr. 372, t. 26, ff. 154-156, SHA-256 99725af566067128f369bff83337375f72ecc7dd013dcd99bc2f20097fd5b45e) and its archival companion folios f. 153 (22226, seizure cover note naming the key booklet) and ff. 157-158 (22228, 12 Sep 1951 MGB Russian translation by Sr. Lt. Malanchuk).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Rendered 280-DPI grayscale strips and zoomed verification crops for all 3 pages, transcribing all 1,044 fraction tokens (98 distinct signs), 17 shifted numerals, and the 1951 scribe's Ukrainian erratum note at the bottom of f. 155, establishing the true paleographic distinction between 9/9 ('й') and 3/9 ('.').",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Aligned the seven enciphered Ukrainian profiles against the adjacent 1951 Russian translation (22228), recovering 92 of 98 homophonic fraction signs (71 repeat-confirmed >=2 occurrences covering 1,017/1,044 tokens = 97.41%; 21 context/gloss singletons; 6 singletons left open) and the exact +748 additive offset across all 17 numerals, while resolving Malanchuk's blank in Entry 2 ('шекій'), trade in Entry 4 ('столяр'), original Ukrainian wording in Entry 6 ('к[о]жух', 'Білка Верхня', '10 класу с ш'), and omitted grade/village/erratum note in Entry 7.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random homophonic key permutation controls (control.py) on a strictly disjoint external Ukrainian character bigram LM: all 89 valued letter signs z = 10.29 (0/5,000), repeat-only >=2 signs z = 10.03 (0/5,000), >=3-occ signs z = 9.91 (0/5,000), cross-folio ff. 154-155 -> f. 156 z = 8.73 (0/5,000), f. 156 -> ff. 154-155 z = 8.56 (0/5,000), plus 17/17 exact -748 numeral check.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "key_evidence": "Placing the 92 recovered (line, col) coordinates back onto the key page of 'Чорноморець — Збірка поезій' recovers consecutive Ukrainian verse runs including L02 c06-12 'миверхо' (7 consecutive homophones) and L03 c01-09 'пор[я]дком.' (8 of 9 consecutive positions ending in period 3/9), independently corroborated by cross-folio blind scoring (z = 8.73 and z = 8.56, 0/5,000) and the adjacent 1951 MGB translation (22228).",
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "Disjoint external Ukrainian bigram LM (control.py): all_valued (89 letter signs, 1,002 toks) z = 10.29 (0/5,000); repeat_only_ge2 (68 signs, 968 toks) z = 10.03 (0/5,000); repeat_only_ge3 (59 signs, 945 toks) z = 9.91 (0/5,000); cross-folio ff. 154-155 -> f. 156 (51 shared signs, 449 toks) z = 8.73 (0/5,000); f. 156 -> ff. 154-155 (51 shared signs, 450 toks) z = 8.56 (0/5,000); num_offset_748 17/17 exact."
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "92 of 98 homophonic line/column fraction signs (71 repeat-confirmed >=2 occurrences covering 97.41% of 1,044 tokens, 21 singletons supported by Ukrainian context and the 12 Sep 1951 MGB Russian translation on adjacent ff. 157-158, avr.org.ua/viewDoc/22228; 6 singletons left open) plus the +748 numeral offset (17/17 exact), confirmed by consecutive key-page runs ('миверхо', 'пор.дком.'), 5,000-trial disjoint bigram permutation controls (z = 10.29 all, z = 10.03 repeat-only, z = 8.73/8.56 cross-folio), and zero-unmarked key replay (docs/_replay.py).",
+    "first_break": false,
+    "provenance": "contributed",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.json & decryption.txt: 1,013 of 1,032 letter units exact (98.2%), 1,038 of 1,044 fraction tokens valued (99.43%), 17 of 17 shifted numerals exact (100.0%); at word level 188 of 206 non-open fraction words exact (91.3%; 188/210 = 89.5% incl. 5 open-sign words, 205/227 = 90.3% exact incl. numerals, 222/227 = 97.8% read incl. 18 bracket-marked 1951 ink slips and 5 open-sign holes; 0 silent, 0 dropped, 0.0% unmarked)",
+    "fraction_read_unit": "tokens",
+    "fraction_read": 0.9816,
+    "verification": [
+      "matched control",
+      "contemporary decipherment",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "avr-22227-hdasbu-13-0-372-26-027",
+        "label": "Novyi Yarychiv raion OUN youth-recruit roll (7 profiles, ff. 154-156, seized 7 Sep 1951)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.978,
+        "cipher_words": 227,
+        "holes": 5,
+        "summary": "Three-page handwritten homophonic fraction ciphertext (1,044 fraction tokens + 17 numerals shifted by +748) containing seven Novyi Yarychiv raion OUN youth-recruit profiles (Osyp Vytynskyi, Yaroslav Lys, Mykolai Berko, Vasyl Matviiv, Ivan Voznyi, Roman Ivanukh, Teofil Matsybora) seized on 7 September 1951 in the Koniukhy tract bunker of the Zhovkva nadraion OUN leadership and enciphered via the underground poetry brochure 'Чорноморець — Збірка поезій'; recovers 92 of 98 signs (1,038/1,044 = 99.43% tokens valued, 1,013/1,032 = 98.2% letter units exact, 17/17 numerals exact, 222/227 = 97.8% words+numerals read incl. 18 marked ink slips and 5 open-sign holes, 0.0% unmarked replay differences) and resolves blanks, omissions, and date/trade discrepancies in the adjacent 12 September 1951 MGB Russian translation (avr.org.ua/viewDoc/22228)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-29",
+        "note": "Identified untitled avr.org.ua record 22227 alongside cover note 22226 and MGB translation 22228, transcribed all 1,044 fraction tokens and 17 shifted numerals from 280-DPI scans, rebuilt the 92-sign homophonic key table and +748 numeric offset, recovered partial verse runs of the lost key brochure 'Чорноморець — Збірка поезій', resolved blanks and discrepancies in 22228, and built replay and 5,000-trial controls (with AI agents)."
+      }
+    ]
+  }
+}
