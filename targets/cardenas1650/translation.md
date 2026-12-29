@@ -1,6 +1,6 @@
 # English: Alonso de Cárdenas, London, to the Duke of the Infantado, 1650 and 1653
 
-Made in the review (an AI agent) from the decipherments of the time, as copied in `period_text.txt`. No person has checked it. [?] = doubtful in the copy; [...] = not legible; words in round brackets are notes. Only the letters whose copy has at least 95% of its words without a doubt are translated (22 of 36). For the other 14 see `reading.md` and the contributor's summaries.
+Made in the review (an AI agent) from the decipherments of the time, as copied in `period_text.txt`. No person has checked it. [?] = doubtful in the copy; [...] = not legible; words in round brackets are notes. Only the 22 letters whose first copy had at least 95% of its words without a doubt are translated. The other 14 were corrected on 29 December 2026 and are not translated yet; for them see `reading.md` and the contributor's summaries.
 
 ## Letter 1, October 1650 (?)
 

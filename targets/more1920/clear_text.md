@@ -1,6 +1,6 @@
 # The sheet, line by line
 
-Copied by the contributor. The Polish operator wrote Russian Morse in Latin letters.
+Copied by the contributor. The Polish operator wrote Russian Morse in Latin letters. Two places of p. 105 were corrected on 29 December 2026, after the review and with the contributor’s agreement (issue #4771): 988634 in line 1 (was 988684; the figure is overwritten) and *sajti- / rowskiji* in lines 5-6 (was *sajtič / morskih*).
 
 ```
 p.104 (f.103, 722/I) HDR1: [Stamp] 2. Sekcja 1. Pluton / Kompanji Radjotelegraficznej Nr ... / (Stacja Nr 5.)
@@ -17,12 +17,12 @@ p.104 (f.103, 722/I) L08: 421060, 479341, 359360, 388536, 180750, zpt, do sih
 p.104 (f.103, 722/I) L09: por nepoddaŭqicsă učtu tčk imieŭtsa
 p.104 (f.103, 722/I) L10: točnăă svedenija čto v nekotoryh skladah
 p.104 (f.103, 722/I) L11: 411461, 470645, 150755, 320636, 200237, 440623
-p.105 (f.104, 722/II) L01: 418959, 428035, 149652, 988684, 380161, 259623, 220737
+p.105 (f.104, 722/II) L01: 418959, 428035, 149652, 988634, 380161, 259623, 220737
 p.105 (f.104, 722/II) L02: 257937, 410359, 379450, 151345, 387954, tčk nemedlă
 p.105 (f.104, 722/II) L03: ni minuty dajte sŭda maksimalxnoe
 p.105 (f.104, 722/II) L04: količestvo nadležnyh 250061, 399836, 191355- [marginal 45 above L05 left]
-p.105 (f.104, 722/II) L05: 279449, 259345, 299125, 291565, dlă učetaj sajtič
-p.105 (f.104, 722/II) L06: morskih 411461, 470649, 279447, 289849,
+p.105 (f.104, 722/II) L05: 279449, 259345, 299125, 291565, dlă učetaj sajti-
+p.105 (f.104, 722/II) L06: rowskiji 411461, 470649, 279447, 289849,
 p.105 (f.104, 722/II) L07: i art specialistov na administrativ
 p.105 (f.104, 722/II) L08: noe dolžnosti tčk neobhodimo
 p.105 (f.104, 722/II) L09: takže sročno datx trofkomu opredelennye

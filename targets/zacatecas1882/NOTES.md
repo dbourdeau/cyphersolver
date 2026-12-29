@@ -14,7 +14,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 |---|---|---|---|---|---|---|---|---|---|
 | [11738 pp. 57-58](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=57) | Gen. Jesús Altamirano | San Luis Potosí, 1882-02-11 | 11738 p. 59 | B | 183 | 36 | 31 | 4 | 1 |
 | [11738 pp. 61-62](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=61) | Gen. Jesús Altamirano | San Luis Potosí, 1882-03-09 | 11738 p. 63 | B | 112 | 23 | 22 | 1 | 0 |
-| [11738 p. 97](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=97) | Gen. Francisco Tolentino | Guadalajara, 1882-08-26 | 11738 p. 98 | T | 27 | 14 | 11 | 1 | 2 |
+| [11738 p. 97](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=97) | Gen. Francisco Tolentino | Guadalajara, 1882-08-26 | 11738 p. 98 | T | 27 | 12 | 11 | 1 | 0 |
 | [11738 pp. 99-100](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=99) | Gov. Jesús Aréchiga | Zacatecas, 1882-08-26 | 11738 p. 101 | C | 149 | 23 | 15 | 7 | 1 |
 | [11738 p. 110](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=110) | Col. J. M. Flores | Durango, 1882-08-31 | 11738 p. 111 | D | 31 | 4 | 3 | 1 | 0 |
 | [11738 p. 114](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=114) | Col. J. M. Flores | Durango, 1882-09-01 | 11738 p. 115 | D | 53 | 10 | 9 | 1 | 0 |
@@ -22,7 +22,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | [11738 pp. 171-173](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=171) | Gen. Bernardo Reyes | San Luis Potosí, 1884-01-04 | 11738 pp. 174-175 | E | 179 | 30 | 27 | 3 | 0 |
 | [11739 p. 144](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11739.pdf#page=144) | Gen. Carlos Fuero | Zacatecas, 1886-10-26 | 11739 p. 145 | F | 55 | 9 | 8 | 1 | 0 |
 
-In the telegram of Tolentino (key T) two of 14 places are open; it counts as read only by the floor for short texts. The words of T are each fitted to one use.
+In the telegram of Tolentino (key T) 11 of 12 words come from the key and one from the clear copy; it counts as read by the floor for short texts. The words of T are each fitted to one use.
 
 By the contributor, the five telegrams of August and September 1882 belong to the conflict between Governor Jesús Aréchiga and the deputies around General Trinidad García de la Cadena. Tolentino and Colonel Flores answer two orders of 24 August (pp. 87 and 91). The *Diario Oficial* of 28 August (p. 102) tells of shots in the night of 26 to 27 August and of the arrest of García de la Cadena. The telegram of October 1886 is from the hunt for him.
 
@@ -70,7 +70,7 @@ Each letter has a units figure and three tens figures. A dash is a cell that doe
 | **2, 4, 6** | g | b* | i | - | l | d | s | h* | - | ll* |
 | **3, 7, 8** | c | e | - | a | z* | u | - | - | r | - |
 
-**T, Tolentino, 1882.** Words stand for words with the same first letter (*Eligio* = *enterado*, *taberna* = *Teocaltiche*), and numbers for letters: 132 *d*, 133 *e*, 138 *l*, 141 *n*, 143 *o*, 147 *s*, 148 *t*, 149 *u*, 155 *a*, 157 *c*. By the contributor these ten are the same as in his telegrams of May 1880 (issue #4376, [plata1879](../plata1879/NOTES.md)). *Rombo* is entered as *regimien*, because the letters *to* follow it.
+**T, Tolentino, 1882.** Words stand for words with the same first letter (*Eligio* = *enterado*, *taberna* = *Teocaltiche*), and numbers for letters: 132 *d*, 133 *e*, 138 *l*, 141 *n*, 143 *o*, 147 *s*, 148 *t*, 149 *u*, 155 *a*, 157 *c*. By the contributor these ten are the same as in his telegrams of May 1880 (issue #4376, [plata1879](../plata1879/NOTES.md)). *Rombo* is entered as *regimien*, because the letters *to* follow it. *85 centavos* and *1 centavos* are verb marks, not words (by the contributor, 28 December 2026): `85 cs` is the participle, as in [diaz1886](../diaz1886/NOTES.md) (*764. 85cs* = *averiguado*, *2335. 85cs* = *enterado* and more), and `1 centavos` the first person singular of the present, as in Tolentino's telegrams of 1880 ([plata1879](../plata1879/NOTES.md)). So *ramonear* is *recibir* (entered as *recib*, with 85 = *ido*) and *hiel* is *hacer* (entered as *hag*, with 1 = *o*); *centavos* itself has no letters. The 85 rests on another general's code of 1886-90, the 1 on Tolentino's own code.
 
 The keys are in one folder because all the telegrams are about Zacatecas and come from two files of the ministry. E is not the key of [reyes1884](../reyes1884/NOTES.md), by the contributor.
 
@@ -107,13 +107,13 @@ The word, and in brackets what the numbers give:
 By the contributor:
 
 - 11738 pp. 57-58: the sender wrote *cuarenta y cua* and began again with *y cuatro*; the copy has 44.
-- 11738 p. 97: the copy adds *de su telégrama en cifra*.
-- 11738 pp. 99-100: after *Estamos en* the cipher has 57 44 47 20, *coms*. The copy first had *con que*, changed in pencil to *frente de*. *Paz* is not in the cipher.
+- 11738 p. 97: the copy adds *de su telégrama en cifra*. The cipher has *hago* (1 centavos, present), the copy *hice marchar*.
+- 11738 pp. 99-100: after *Estamos en* the cipher has 57 44 47 20, *coms*. The copy first had *con que*, changed in pencil to *frente de*. *Paz* is not in the cipher. The contributor (28 December 2026) confirms 57.44.47.20 on the scan, reads *alterar la* as *alterarla*, and proposes that part of the text was lost in sending: *Estamos en com[pleta paz. S]i enemigos mios pretendieran alterarla*. The added letters are a guess; the place stays open.
 - 11738 p. 131: the copy has *necesaria la fuerza* and *expresivas* for *sinceras*.
 
 ## What was checked
 
-- The keys were run over all 822 cipher groups by script: 130 of 153 cipher words come whole from the key, 19 have a slip that the clear copy settles, 4 are not settled.
+- The keys were run over all 822 cipher groups by script: 130 of 151 cipher words come whole from the key, 19 have a slip that the clear copy settles, 2 are not settled (*coms*, *cua*).
 - The copies were not compared with the scans in the review. By the contributor, every number was compared with the image a second time by the same reader. No person has checked the images or the texts.
 - Not searched: the printed literature, DECODE.
 
@@ -124,9 +124,8 @@ By the contributor:
 
 ## Remaining gaps
 
-- *coms* (11738 pp. 99-100) - blocker: no-key-material; the clear copy was changed at this place and does not settle the word.
-- *85 centavos* and *1 centavos* (11738 p. 97) - blocker: no-key-material; the clear copy has nothing for them.
-- *cua* (11738 pp. 57-58) - blocker: no-key-material; a false start of the sender, nothing is missing.
+- *coms* (11738 pp. 99-100) - blocker: no-key-material; the clear copy was changed at this place and does not settle the word; the numbers are sure on the scan (the contributor); a gap in sending is proposed, not shown.
+- *cua* (11738 pp. 57-58) - blocker: no-key-material; a false start of the sender, nothing is missing; the contributor read the numbers again on the scan (31.89.37.94.11.89.37.84.39.14.51, none damaged).
 
 ## Escalation
 

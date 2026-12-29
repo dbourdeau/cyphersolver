@@ -153,7 +153,7 @@ Model translation, same order as the reading. `[?]` as there.
 **View 150R**
 
 - the chimney of ('write these names and hang them in ...')
-- [?] an oven (one or two dots under the 2: not certain)
+- an oven
 
 **View 151**
 

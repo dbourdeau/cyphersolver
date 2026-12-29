@@ -27,6 +27,7 @@ with that key, and AI working readings; the text itself was deciphered at Warsaw
 * Lot 3 (24 December 2026): five test passages of 1787-1789 from the scans before 377. See `lot3/NOTES.md`.
 * Lot 4 (24 December 2026): Malcolm McBratney's key B completed from Zabłocki's despatches of 1788-1789 and their Warsaw clear copies; tested on four passages of 1787-1788 and on 28 February 1789 (78.0 % of the groups match the clear copy). Decoded, not read. See `lot4/NOTES.md`.
 * Lot 5 (25 December 2026): eight whole despatches never copied before, same two keys unchanged. Nos 34, 40, 41 and 42 of 1789 (**already known in clear**) match their Warsaw clear copies at 75.7 to 81.8 % of the groups; for four of 1787-1788 no clear copy was found. Two blind readers; decoded, not read. See `lot5/NOTES.md`.
+* Lot 6 (28 December 2026, Krzysztof Atlasiewicz, issue #4493): Nos 3 to 11 of January and February 1782, from ZbPop 19 (catalogue 423), with key B v4 unchanged. So key B was in use about six years before the despatches it was built from. 6,273 groups, 80.3 % with a value of status S or P; one AI reader; decoded, not read. See `lot6/NOTES.md`.
 * Searches of 24 December 2026, by a colleague of this project: DECODE has no record for "Zablocki", "Popiel" or "AGAD"; two web searches found no edition of these despatches. Łojek (*Przegląd Historyczny*, 1962) names him Bernard (Bernhard) Zabłocki, minister resident at Berlin in 1789, as reported to us; not checked in the article.
 
 ## Results

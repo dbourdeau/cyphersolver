@@ -12,7 +12,7 @@ Habiendo **en zacatecas cincuenta dragones del** undécimo regimiento ya **orden
 
 ## 26 August 1882, Tolentino: a squadron to Teocaltiche
 
-**enterado del** 24. **recibido [not known] hasta hoy**: inmediatamente **hice [not known]** marchar **un escuadron°** del **quinto regimiento para teocaltiche**, conforme a sus instrucciones
+**enterado del** 24. **recibido hasta hoy**: inmediatamente **hago** marchar **un escuadron°** del **quinto regimiento para teocaltiche**, conforme a sus instrucciones
 
 ## 26 August 1882, Aréchiga: he answers for the quiet of the state
 

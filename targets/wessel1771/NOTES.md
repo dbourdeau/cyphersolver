@@ -1,8 +1,8 @@
 # wessel1771: Teodor Wessel, cipher letter of 24 March 1771 (six articles), AP Łódź 39/592/0/1.4/142, catalogue 4981
 
-Status: in progress (read in part, under the write-up bar: 77.4 % of words certain since the 23 Dec 2026 pass, 68.7 % before; below the 80 % of the "open avenues" tier, maintainer review round 32, 9 Dec 2026).
+Status: in progress (read in part, under the write-up bar: 79.0 % of words certain since 29 Dec 2026, 77.4 % after the 23 Dec 2026 pass, 68.7 % before; below the 80 % of the "open avenues" tier, maintainer review round 32, 9 Dec 2026).
 
-Contributor's summary: **read in part.** 195 of 252 words are certain (77.4 %; 173 before 23 Dec 2026); 47 are probable (a sign has to be corrected), 10 restored. The 95 % bar is not met. The key was learned from clear text written next to the cipher (key recovered based on adjacent plaintext).
+Contributor's summary: **read in part.** 199 of 252 words are certain (79.0 %; 195 before 29 Dec 2026, 173 before 23 Dec 2026); 47 are probable (a sign has to be corrected), 6 restored. The 95 % bar is not met. The key was learned from clear text written next to the cipher (key recovered based on adjacent plaintext).
 
 **The transcriptions, the key, the decoding and the reading were made by AI agents (Claude Opus 5.5, Sonnet 5.5 and, on 23 Dec 2026, Opus 5.6) run by Brice Dudout. No person has checked them.** Contributed by Brice Dudout (L'Europe chiffrée), 9 Dec 2026.
 
@@ -16,7 +16,7 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 1. Key from the glossed right column (`crib-pairs/`, `scripts/build_key.py`): word pairs with as many signs as letters, majority vote. 24 signs (`prereg/key-frozen.tsv`).
 2. Two independent transcription passes of the left column (24 March), per half; a third targeted pass on the 84 diverging places and on the signs r, D**, U**; arbitration by majority (`scripts/arbitre.py`, `transcriptions/`).
 3. Reading by a model reader on the arbitrated decoding, strict rule: certain = the raw decoding gives the word (z/ż, s/ś, c/ć, o/ó, n/ń and nasals taken as equivalent); any sign correction makes it probable.
-4. After the first reading three signs were added: bare r = p (25+ occurrences), D** = f, U** = h (in "ch"). `key.tsv` is the key as used; `prereg/key-frozen.tsv` is the frozen one.
+4. After the first reading three signs were added: bare r = p (25+ occurrences), D** = f, U** = h (removed on 29 Dec 2026, see the end). `key.tsv` is the key as used; `prereg/key-frozen.tsv` is the frozen one.
 
 ## Pre-registration and candour
 `prereg/` holds PREREG.md, the frozen key and the first-round transcriptions, with DigiCert RFC 3161 tokens (`.tsr`), made before the reading. **Twenty lines of the first decoding were seen before the freeze** (the Polish was plain at once); the key was not changed after that. **No formal measure S was run**: there is no Polish lexicon offline and no 200 permuted-key controls were computed. The evidence is the reading itself: a key learned on the 10 April column gives Polish on the 24 March column.
@@ -26,13 +26,13 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 
 ## Remaining gaps
 - 47 probable words - blocker: workable; on most of them the two transcriptions agree and the sign itself is not the one the word needs (z for w or d, b for s): probably slips of the cipher clerk. A person's look at the scans (public, szukajwarchiwach.gov.pl) would tell a slip from a misread sign.
-- 10 restored words, each with a sign left undecided (often one dot or two) - blocker: workable; same check. For "korczyńskiemi" (article 6) the printed act cited in issue #2693 was not opened here.
+- 6 restored words (trzeba, trudnościami, powiedzieć, kłaniam, Proszę, pewny), each with a sign left undecided - blocker: workable; same check.
 - The reply of 10 April (right column, with its own clear text) and the French letter on scans 35-37 - blocker: not-attempted; same key, not read here.
 - Catalogue 4937-4939 and 4980 (Piasecki, same file) - blocker: not-attempted; not pigpen (syllables of a word dispersed along the line, probable transposition), another system with its own catalogue entries, outside this target.
 
 ## Escalation
 - [x] siblings: the reply of 10 April on the same scans gave the key; the Piasecki letters of the file are another system.
-- [x] clear-pages: the reply's clear Polish is a different letter's text, not a decipherment of 24 March.
+- [x] clear-pages: the reply's clear Polish is a different letter's text, not a decipherment of 24 March. The clear draft of the letter itself (23 March 1771) is in unit 157, scans 44-46 (issue #4820).
 - [n/a] known-keys: lasocki1771 (same archive series) uses numerical systems; no other pigpen key known.
 - [ ] print: Konopczyński and Pułaski (Teki Teodora Wessla) not consulted.
 - [x] key-rebuild: blind transcription of the whole column and a look at the scan at every disagreement, 23 Dec 2026 (model, not a person). A second AI transcription of the left column exists since 16 Dec 2026 (see "16 Dec 2026" below); it is not a check on the scan.
@@ -42,9 +42,9 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 - signs of the 47 probable words (listed in reading.md, raw decoding -> expected) - read: as the sense requires, counted as
   holes; checked: decode, transcription (blind fourth pass, look at the scan at the disagreements, 23 Dec 2026); not checked
   on the image by a person.
-- 10 signs read "?" in the consensus transcription - read: restored from the sense, counted as holes; checked: decode,
+- signs read "?" in the consensus transcription (10 before 29 Dec 2026, 6 now) - read: restored from the sense, counted as holes; checked: decode,
   transcription; not checked on the image by a person.
-- three signs outside the frozen key (bare r = p, D** = f, U** = h) were valued after the first reading - read: p, f, h;
+- three signs outside the frozen key (bare r = p, D** = f, U** = h; the last one removed on 29 Dec 2026) were valued after the first reading - read: p, f, h;
   checked: decode (bare r: 42 occurrences in the column, 25+ of them read as p), transcription (all 42 bare in the blind pass too).
 
 Key licence CC BY 4.0.
@@ -74,3 +74,20 @@ Protocol written and hashed before the work (`prereg/PROTOCOL-2026-12-23.md`, SH
 - **Key relearned from the right column alone** (`scripts/build_key_right_column.py`, 347 word pairs): it gives the same letter as `key.tsv` on 23 signs (l for ł counted as the same). It gives no value to bare r (one occurrence) or D** (none), no majority to J** (h 9 of 19, against u), and s, not h, to U** (4 of 4). So p, f and h in this column rest on the letter itself, not on the glossed column. The protocol said that a sign without a value there stays a hole: under that stricter rule the count is 154/252 (61.1 %; 139/252 = 55.2 % for the reading of 9 Dec). The headline count keeps the published key so that before and after compare.
 - **U\*\*** (h or r, #2536): not settled by the right column, where it is s four times.
 - **korczyńskiemi** (article 6): proposed by Jakub Frąckiewicz (issue #2693, 18 Dec 2026), from the two dots of the third sign, and checked on the scan by the maintainer. The blind pass agrees on that sign (it was made without knowledge of the issue). The credit for the word is theirs.
+
+## 29 Dec 2026: the clear draft of the letter, 195 -> 199 of 252 words certain (issue #4820)
+
+Krzysztof Atlasiewicz, with Claude (Opus 5.6), compared the letter with its clear draft: the same archive, 39/592/0/1.4/157, scans 44-46, headed "D. 23 Martii 1771.
+Do JP. Gomolińskiego". Our sweep of 7 Dec 2026 had listed the unit; nobody had compared the text. The report and the full draft are in the issue; the draft is not copied here (no licence stated).
+So a clear text of this letter exists in the archive. It was not used for the key or the first reading.
+
+- **Addressee:** Gomoliński, from the heading of the draft. The signature "T. W. P. W. K." fits Teodor Wessel, Podskarbi Wielki Koronny.
+- **By the author's count** the draft confirms 51 of the 57 words that were probable or restored. It is not a letter-for-letter text: it has other word forms in places (naydokładniey, powiedz, zgromadził), one article
+  that was struck out (on Prince Radziwiłł), and draft articles 5 to 8 are articles 3 to 6 of the cipher.
+- **Checked by the review on the public scans 26 to 29 (an AI agent that knew the reading):** in s26-g12 the signs c, i, e are struck through, so "w Senatu interesie"; "mu" (s27-g11), "naród" (s29-g02),
+  m in "korczyńskiemi" (s29-g12) and i in "miał" (s29-g17) are as the author says. These four words now count as certain. The fourth sign of "ręce" (s27-g17) has no dot, so it is a c without its dot.
+  "trzeba" (s26-g09) and "kłaniam" (s28-g14) stay open: the mark in the box can be one dot or two that touch.
+- **Rule of the count:** a word that only the draft confirms stays a hole when a sign has to be corrected. The draft confirms the sense, not the signs.
+- **U\*\* = h removed from the key.** The sign occurs once in this column (s29-g11), in "proiektami", where r is needed. This settles the U** question of issue #2536.
+- **A missing verb:** "w których mocno [...] się będzie trzeba" (s28-g19 / s29-g01); the draft has "opierać" (to resist).
+- **Not checked here:** the scans of unit 157, Konopczyński 1928 pp. 106-109 (the Korczyn act), and the author's corrections to four glosses of the reply (`crib-pairs/`).

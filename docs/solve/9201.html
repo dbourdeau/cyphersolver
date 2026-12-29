@@ -52,14 +52,14 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9201 · class C · priority 3.1 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9201 · class C · priority 3.1 · attempted, open</p>
   <h1>SALAMBO radiogram 355, Lev Karakhan to Viktor Kopp, 19 November 1920</h1>
   <p class="sub">Separate from the Pohl traffic above and from 356 on the preceding scan by count, indicator and letter groups.</p>
   <dl class="facts">
     <dt>Date</dt><dd>19 November 1920</dd>
     <dt>Correspondents</dt><dd>Lev Karakhan to Viktor Kopp</dd>
     <dt>Place</dt><dd>Moscow (inferred) → Berlin</dd>
-    <dt>Language</dt><dd>Russian (expected)</dd>
+    <dt>Language</dt><dd>Russian</dd>
     <dt>Held at</dt><dd>Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 5, PDF 124, relay 322 · Polish intercept, PDF 124, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Lower message on the form. Relay 322 count 54 to Kopp. SALAMBO 36171 precedes five-letter groups including oenlg xuvai and yapds adste. The number repeats above 19 November 1920 and the Karahan close, reference 9018.</dd>
     <dt>Images</dt><dd><a href="https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=124" rel="noopener">WBH scan, p. 124</a> · <a href="https://ru.djvu.online/file/fJQFbdonIJglH" rel="noopener">Documents of Soviet Foreign Policy III, docs. 181–182</a> · <a href="https://djvu.online/file/pnoXnV8OgRe8D" rel="noopener">Soviet–German Relations II, docs. 154–155</a></dd>
   </dl>
@@ -83,7 +83,7 @@ THE CIPHER
   Date:           19 November 1920
   Correspondents: Lev Karakhan to Viktor Kopp
   Place:          Moscow (inferred) → Berlin
-  Language:       Russian (expected) (expected)
+  Language:       Russian (expected)
   Held at:        Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 5, PDF 124, relay 322; Polish intercept, PDF 124, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Lower message on the form. Relay 322 count 54 to Kopp. SALAMBO 36171 precedes five-letter groups including oenlg xuvai and yapds adste. The number repeats above 19 November 1920 and the Karahan close, reference 9018.
   Images/records:
     - WBH scan, p. 124: https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=124
@@ -91,19 +91,21 @@ THE CIPHER
     - Soviet–German Relations II, docs. 154–155: https://djvu.online/file/pnoXnV8OgRe8D
 
 WHAT IS KNOWN
-  Status: Lower message on the form. Relay 322 count 54 to Kopp. SALAMBO 36171 precedes five-letter groups including oenlg xuvai and yapds adste. The number repeats above 19 November 1920 and the Karahan close, reference 9018. No reading for Berlin wire 355 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Oct 2026): SALAMBO key 36; first read by Andrew Beling (13 Dec 2026); better copy by Bryce Adams (issue #4817); read in part, 21 of 26 words (targets/kopp1920no409, 29 Dec 2026).
+  History and prior art: Lower message on the form. Relay 322 count 54 to Kopp. SALAMBO 36171 precedes five-letter groups including oenlg xuvai and yapds adste. The number repeats above 19 November 1920 and the Karahan close, reference 9018. No reading for Berlin wire 355 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.
+  Outcome so far: attempted, open: read in part (targets/kopp1920no409)
   Check first: Consult I.301.8.660, part 5, PDF 124, relay 322. Check for attached readings. Compare other reception copies against the letter groups and verify handwritten indicator digits.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1920no409/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kopp1920no409/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kopp1920no409/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -122,7 +124,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (Russian (expected)). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (Russian). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -143,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kopp1920no409/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+9201&amp;target=catalogue+9201
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Lower message on the form. Relay 322 count 54 to Kopp. SALAMBO 36171 precedes five-letter groups including oenlg xuvai and yapds adste. The number repeats above 19 November 1920 and the Karahan close, reference 9018. (https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=124; checked 2026-12-12 by dbourdeau with Codex (GPT-6)) <a href="https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=124" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> SALAMBO key 36; first read by Andrew Beling (13 Dec 2026); better copy by Bryce Adams (issue #4817); read in part, 21 of 26 words (targets/kopp1920no409, 29 Dec 2026).</p>
 
-
-<p><b>Status and prior art.</b> Lower message on the form. Relay 322 count 54 to Kopp. SALAMBO 36171 precedes five-letter groups including oenlg xuvai and yapds adste. The number repeats above 19 November 1920 and the Karahan close, reference 9018. No reading for Berlin wire 355 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Lower message on the form. Relay 322 count 54 to Kopp. SALAMBO 36171 precedes five-letter groups including oenlg xuvai and yapds adste. The number repeats above 19 November 1920 and the Karahan close, reference 9018. No reading for Berlin wire 355 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.</p>
+<p><b>Outcome so far.</b> attempted, open: read in part (targets/kopp1920no409)</p>
 <p><b>Check first.</b> Consult I.301.8.660, part 5, PDF 124, relay 322. Check for attached readings. Compare other reception copies against the letter groups and verify handwritten indicator digits.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1920no409/NOTES.md" rel="noopener">targets/kopp1920no409/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kopp1920no409" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=bc347154"></script>
+<script src="catalogue-data.js?v=cf445785"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

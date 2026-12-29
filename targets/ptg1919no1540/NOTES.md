@@ -2,7 +2,7 @@
 
 Status: attempted, open. Decoded, not read: the 22-column order of chicherin1919no1499 gives the text, but only 20 of 64 words stand as received (31.2%); 44 carry restored letters. Submitted by Lance Skarada with Antigravity (Gemini), issue #4633; no person has checked the reading.
 
-[Transcription notes](transcription.md) · [aligned tape](ciphertext.txt) · [key](key.json) · [script](decode.py) · [output of the key](decryption.txt) · [words](reading.tsv) · [Russian](reading.md) · [English](translation.md)
+[Transcription notes](transcription.md) · [groups as received](received.txt) · [aligned tape](ciphertext.txt) · [key](key.json) · [script](decode.py) · [output of the key](decryption.txt) · [words](reading.tsv) · [Russian](reading.md) · [English](translation.md)
 
 ## The document
 
@@ -14,7 +14,7 @@ Catalogue 8528. Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.
 
 ## How it was found, and controls
 
-Contributor: earlier tests had failed on an unaligned prefix; after the alignment listed in `transcription.md`, the known order puts all 22 columns in register. 0 of 2,000 random orders, 0 of 500 shuffled tapes and 0 of 231 swaps score as high (z about +9.8). Brice Dudout applied the alignment and the order with an independent script and got the issue's 19 rows. Not repeated by the review on the received groups (they are not in the issue).
+Contributor: earlier tests had failed on an unaligned prefix; after the alignment listed in `transcription.md`, the known order puts all 22 columns in register. 0 of 2,000 random orders, 0 of 500 shuffled tapes and 0 of 231 swaps score as high (z about +9.8). Brice Dudout applied the alignment and the order with an independent script and got the issue's 19 rows. The received groups are in the folder since 29 December 2026; `align.py` gives the same tape. No earlier decipherment was found in this project or in OpenAlex. The contributor's searches in Crossref and Zenodo timed out, and the press of December 1919 was not searched.
 
 ## Reading
 

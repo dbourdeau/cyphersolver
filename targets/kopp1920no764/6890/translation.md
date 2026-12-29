@@ -1,0 +1,5 @@
+# English translation of catalogue 6890
+
+It follows the full reading, corrected words included; `reading.md` marks them. After Bryce Adams (issue #4812, CC BY 4.0), changed by the review where the reading changed.
+
+> Continuation of number seven five one, from Łapiński. On the instructions of the Foreign Minister the envoy in Riga, Kamieniecki, asked the Latvian Foreign Minister to inform the Polish government, on the basis of the reports of the Latvian envoy in Moscow, about the state of affairs in Russia, in particular about the position of the Soviet war party. Stop. Kamieniecki […] with this […] in this way […] essentially the position […] of the Russo-Polish peace. Stop. Paragraph. I add what was left out at the end of no. seven five nought: […] of Ionescu is for the present not given great importance by the Foreign Minister, but it would gain importance if German emigrants were admitted to the plebiscite. Stop. The fact is confirmed of English proposals to join to Poland the districts of Pless and Rybnik at the price of giving up the plebiscite. Stop.

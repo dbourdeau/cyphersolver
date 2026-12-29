@@ -1,6 +1,6 @@
 # Limantour's code telegrams of 1894 to 1899 (catalogue 11423-11440)
 
-Seventeen telegrams from Limantour to Luis Camacho, London, and one from Roberto Núñez to Limantour (11440). All are in the Hacienda word code of this folder. Fifteen are read, two are read in part, one is decoded but not read. Transcription, values and first readings by tox5tox5 (issues #3915, #3925 and #3926, 25-26 December 2026, CC BY 4.0). Fuller readings of 11423-11439 by Charlie Dalton (issue #4128, 26 December 2026, CC BY 4.0).
+Seventeen telegrams from Limantour to Luis Camacho, London, and one from Roberto Núñez to Limantour (11440). All are in the Hacienda word code of this folder. Seventeen are read, one is decoded but not read. Transcription, values and first readings by tox5tox5 (issues #3915, #3925 and #3926, 25-26 December 2026, CC BY 4.0). Fuller readings of 11423-11439 by Charlie Dalton (issue #4128, 26 December 2026, CC BY 4.0), with sources for four more words (issue #4905, 29 December 2026, CC BY 4.0).
 
 - [telegrams.tsv](telegrams.tsv): the text of the eighteen telegrams
 - [words.tsv](words.tsv): every code word with its value and where the value comes from
@@ -17,9 +17,9 @@ T: in the tables of 1899, 1900 or 1910. N: in the values of May-June 1899 or of 
 | 11424 | 3 | 0 | 2 | 2 | 0 | 0 | 7 | read |
 | 11425 | 5 | 3 | 3 | 2 | 0 | 0 | 13 | read |
 | 11426 | 3 | 1 | 2 | 0 | 0 | 1 | 7 | read |
-| 11427 | 5 | 2 | 1 | 5 | 0 | 3 | 16 | read in part |
+| 11427 | 5 | 2 | 1 | 6 | 0 | 2 | 16 | read |
 | 11428 | 8 | 0 | 4 | 3 | 3 | 1 | 19 | read |
-| 11429 | 1 | 0 | 2 | 0 | 1 | 1 | 5 | read |
+| 11429 | 1 | 0 | 2 | 1 | 1 | 0 | 5 | read |
 | 11430 | 4 | 0 | 1 | 0 | 0 | 0 | 5 | read |
 | 11431 | 1 | 0 | 4 | 1 | 0 | 1 | 7 | read |
 | 11432 | 9 | 2 | 4 | 5 | 0 | 0 | 20 | read |
@@ -28,14 +28,16 @@ T: in the tables of 1899, 1900 or 1910. N: in the values of May-June 1899 or of 
 | 11435 | 21 | 2 | 5 | 8 | 3 | 1 | 40 | read |
 | 11436 | 11 | 0 | 0 | 2 | 0 | 0 | 13 | read |
 | 11437 | 6 | 0 | 0 | 2 | 2 | 0 | 10 | read |
-| 11438 | 3 | 0 | 1 | 4 | 0 | 1 | 9 | read |
-| 11439 | 12 | 2 | 4 | 12 | 0 | 3 | 33 | read in part |
+| 11438 | 3 | 0 | 2 | 4 | 0 | 0 | 9 | read |
+| 11439 | 12 | 2 | 5 | 12 | 0 | 2 | 33 | read |
 | 11440 | 5 | 0 | 2 | 0 | 0 | 6 | 13 | decoded, not read |
-| all | 110 | 13 | 37 | 51 | 18 | 19 | 248 |  |
+| all | 110 | 13 | 39 | 53 | 18 | 15 | 248 |  |
 
-A telegram of fewer than 40 code words may have two open words and still be read (the floor for short texts). It was used for 11423, 11426, 11428, 11429, 11431 and 11438, with one open word each. 11435 has 40 code words and one open.
+A telegram of fewer than 40 code words may have two open words and still be read (the floor for short texts). It is used for 11423, 11426, 11428 and 11431, with one open word each, and for 11427 and 11439, with two each. 11435 has 40 code words and one open.
 
 On 26 December 2026 Charlie Dalton named the scans for 13 words that had been left open (*descendant, horambre, entupo, faultless, ganadero, diptongos, acacia, excavan, discurso, hablados, empajados, copaiba, sonroseo*). All were opened in the review and say what is reported. *Excavan* and *hablados* rest on another ending (*excaven* disfruten, *hablan* favorecen).
+
+On 29 December 2026 Charlie Dalton gave sources for four more (issue #4905). The review opened one pair of scans for each: *solido* registro and *humbleness* por correo remito stand there in the same form; *faldeado* rests on *faldeadas* efectuadas, *proceres* on *procer* pena, which in that cable is "trouble" (valer la pena) and here a penalty. *Dwarf*, 30 December, stays open: it has good reasons but no translation.
 
 ## Plain texts of the time
 Charlie Dalton found them in the same archive (issue #4128). Opened in the review:

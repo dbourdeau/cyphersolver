@@ -338,10 +338,10 @@
    "transcription"
   ],
   "first_break": true,
-  "fraction_read": 0.784,
+  "fraction_read": 0.789,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Words written in cipher: Wellcome leaf 20 of 25 (reading.md), Arabe 2728 72 of 76, Arabe 2718 65 of 94, Arabe 2702 14 of 23 (paris/count_words.py); together 171 of 218. By signs the Wellcome leaf has 106 of 110 numeral tokens with a value (0.964).",
+  "fraction_read_source": "Words written in cipher: Wellcome leaf 20 of 25 (reading.md), Arabe 2728 73 of 76, Arabe 2718 65 of 94, Arabe 2702 14 of 23 (paris/count_words.py); together 172 of 218. By signs the Wellcome leaf has 106 of 110 numeral tokens with a value (0.964).",
   "verification": [
    "historical consistency"
   ],
@@ -373,6 +373,13 @@
     "covers": "Wellcome MS Arabic 449",
     "note": "Issue #4192: blind second copy of the ten-line block by an AI agent; two signs corrected, five marked open.",
     "date": "2026-12-26"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Arabe 2728 view 150: the dots of 'oven' settled on the enlarged scan, with Claude agents.",
+    "date": "2026-12-29",
+    "covers": "BnF Arabe 2728"
    }
   ],
   "gaps": [
@@ -387,9 +394,9 @@
     "detail": "The key is certain, but some signs of lines 2 to 4 are not (issue #4192): the last sign of line 3 is s, not w, and the first of line 4 may be a dot. The words are not identified. 25x check (PR #1513, confirmed on the image in review): U_L01 is 5. 4.. = نت, not a plain number ٤٥٠; whether it is the abjad number 450 or a scribal abbreviation is open. Contributor's search of OpenITI, Arabic, Persian and Ottoman lexica and Decknamen lists for رزيقم, كوزوت and [*]كوزوت found nothing. Left: a specialist reader of Arabic alchemical cover names, and the printed lexica not online."
    },
    {
-    "item": "Arabe 2728: two groups 5 1 1 5 (view 151); the word for 'oven' (view 150) and 'egg' (view 69) not certain",
+    "item": "Arabe 2728: two groups 5 1 1 5 (view 151); the word for 'egg' (view 69) not certain",
     "blocker": "open-codes",
-    "detail": "The first occurs only there, perhaps in place of names; 'oven' depends on one or two dots; 'egg' has one digit too many."
+    "detail": "The first occurs only there, perhaps in place of names; 'egg' has one digit too many."
    },
    {
     "item": "Arabe 2718: twelve signs around a blot (view 93 right)",
@@ -437,13 +444,13 @@
     "decryption": "paris/decode_2728.txt",
     "reading": "paris/reading_2728.md",
     "translation": "paris/translation_2728.md",
-    "state": "read in part",
+    "state": "read",
     "language": "ar",
-    "read_share": 0.947,
+    "read_share": 0.961,
     "summary": "A book of charms that writes the subject of many of its chapters in digits: love, binding the tongue, sleep, separation, bleeding, Saturn. A few words inside the recipes are coded too.",
     "cipher_markup": "⟦⟧",
     "cipher_words": 76,
-    "holes": 4,
+    "holes": 3,
     "reading_review": {
      "reader_kind": "model",
      "independent": true,

@@ -118,21 +118,30 @@
       "kind": "verification",
       "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. Seven lines of PDF p. 270 and 14 lines (700 letters) of p. 271 compared with the scan: two letters corrected (r to b, c to d); one more on p. 270 is in doubt (c or e).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainers, from Brice Dudout's review of PR #4742: replay.py now reads reading.md (its typed copy differed in 16 words, which are now marked); K5:s = h (8 words, the sheet has s at two places checked on p. 270); Mendes kept as the writer's spelling (3 words). docs/_replay.py --check: 875 of 949 words of the reading (92.2%), 74 marked, 1 supplied, 0 unmarked. control.py not run again.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "All 5 mixed alphabets of key 'ONCE' independently recovered from ciphertext alone across all 5 cipher pages (4,735 cipher letters; prior 27 Dec 2026 five-alphabet solution and draft opening on p. 270 recorded in research/sweep_2026-12-27_ahsedena_4815/make.py and catalogue #12996). 881/957 cipher words (92.1%) match the key mechanically (784 exact + 1 i/y + 96 declared polyphony); 76 words with clerk/transcription slips are bracketed.",
+    "method_basis": "All 5 mixed alphabets of key 'ONCE' independently recovered from ciphertext alone across all 5 cipher pages (4,735 cipher letters; prior 27 Dec 2026 five-alphabet solution and draft opening on p. 270 recorded in research/sweep_2026-12-27_ahsedena_4815/make.py and catalogue #12996). 875/949 words of the reading (92.2%) match the key mechanically (778 exact + 1 i/y + 96 declared polyphony); 74 words with clerk/transcription slips are bracketed and one word is supplied.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.9206,
+    "fraction_read": 0.922,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "881 of 957 cipher words (92.1%: 784 exact + 1 i/y + 96 declared polyphony) match key.tsv mechanically; 76 words (83 letters) are bracket-marked in reading.md and replay.tsv; 0.0% unmarked differences in replay.json.",
+    "fraction_read_source": "docs/_replay.py over reading.md: 875 of 949 words of the reading (92.2%: 778 exact + 1 i/y + 96 declared polyphony) match key.tsv mechanically; 74 words (81 letters) are bracket-marked in reading.md and replay.tsv, one word is supplied; 0.0% unmarked differences in replay.json.",
     "first_break": false,
     "verification": [
       "statistical test",
@@ -169,20 +178,20 @@
         "translation": "translation.md",
         "language": "es",
         "state": "read in part",
-        "cipher_words": 957,
-        "holes": 76,
-        "read_share": 0.9206,
+        "cipher_words": 949,
+        "holes": 74,
+        "read_share": 0.922,
         "summary": "In two confidential dispatches from Tokyo, Mexican Minister M. Pérez Romero warns President Carranza that interpreter Nawashima falsely claimed to have delivered Méndez's cipher to the Japanese Navy Minister, notes that the 1917 Ishii-Lansing understanding cooled Japan's stance toward Mexico and that Japan lacks a wireless station able to reach Mexico, and reports that the Japanese Embassy in Washington cleared Lt. Col. Cirlos's machinery export with the US government while Cirlos keeps the Legation in the dark.",
         "reading_review": {
           "grade": "A",
           "by": "PR review of #4742 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
           "date": "2026-12-28",
-          "note": "Read in Spanish: two long letters in full, coherent sentences. 881 of 957 cipher words come from the key; 76 have a slip of one letter. No person has checked the reading or the images."
+          "note": "Read in Spanish: two long letters in full, coherent sentences. 875 of 949 cipher words come from the key; 74 have a slip of one letter, and one word is supplied. No person has checked the reading or the images."
         }
       }
     ],
-    "key_evidence": "The five alphabets solved from letter 1 alone (2,561 letters) and applied unchanged to letter 2 give the same letter as key.tsv in 2,151 of 2,174 places (letter2_test.py; not announced beforehand).",
+    "key_evidence": "The five alphabets solved from letter 1 alone (2,561 letters) and applied unchanged to letter 2 give the same letter as key.tsv in 2,134 of 2,174 places (letter2_test.py; not announced beforehand).",
     "key_file": [
       "key.tsv"
     ],
@@ -210,9 +219,9 @@
     },
     "gaps": [
       {
-        "item": "76 words with a wrong letter (listed in replay.tsv, class \"marked\")",
+        "item": "74 words with a wrong letter (listed in replay.tsv, class \"marked\")",
         "blocker": "workable",
-        "detail": "700 letters of PDF p. 271 were compared with the scan: two were copied wrong, and both had made a bracketed word (now corrected). So a part of these 76 are slips of the copy and not of the cipher clerk. The words should be looked at one by one on the scan."
+        "detail": "700 letters of PDF p. 271 were compared with the scan: two were copied wrong, and both had made a bracketed word (now corrected). So a part of these 74 are slips of the copy and not of the cipher clerk. The words should be looked at one by one on the scan."
       }
     ]
   }

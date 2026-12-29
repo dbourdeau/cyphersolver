@@ -1,0 +1,7 @@
+# Transcription of catalogue 9211
+
+Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 7, f. 911, PDF p. 71; Toruń 2896: SALAMBO 97251, 24 November 1920, no. 9416. [Scan](https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=71). By Bryce Adams with Antigravity (Gemini) (issue #4810, CC BY 4.0). `ciphertext.txt` has the letters used here; ? is a lost letter.
+
+245 letters stand on the sheet and 6 places are lost (251 in all, as the indicator 97251 says): five at the three dots of line 5 (*xei ... zx*) and one at the dot in *il?xr*. A clear text stands before the cipher: *vashi 527 ot 20 noiabra i esse drugaia ot 20 noiabria nomer propuscen ni raschifrovyvaietsia stop* (your 527 of 20 November and one more of 20 November, number left out, cannot be deciphered).
+
+Review, 28 Dec 2026: the whole sheet compared with the scan. The posted copy had 5 letters changed with the key known. 14 letters in 13 groups are changed here: *oarno* to *oaxno*, *spkeh* to *shkeh*, *tqpeu* to *tqpou*, *mvrnl* to *mvanl*, *siokv* to *siohv*, *koghv* to *koglv*, *stoye* to *stsye*, *evaka* to *evaha*, *neeoc* to *necoe*, *eseke* to *esehe*, *isost* to *esost*, *uubik* to *rubik*, *osnoi x* to *osno cx*. In this hand o and a, and g and q, cannot be told apart by their shape (the spoken *piat* looks like *peot*); the o or a and the q of the posted copy were kept, and an o was put in *tqpou*.

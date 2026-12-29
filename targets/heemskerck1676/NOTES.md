@@ -6,6 +6,8 @@ It says that the Dutch cannot pay the subsidies of the allies. If the King canno
 
 **This text was not lost, and no first reading is claimed.** A clear copy of the memoir is in Heemskerck's report to the States General (NL-HaNA 1.01.02 inv. 8585, scan 98, no. 51). We found it after the decode was frozen, and it agrees (`verification/clear_copy_8585.md`). This folder adds the key and the transcription.
 
+State of the text `1677-05-05`: read since 29 December 2026 (56 of 58 cipher words, 96.6%). No person has checked it.
+
 ## System
 
 One number per letter, several numbers for each letter, a stop after most words. No nulls and no code words in this passage. The numbers run in blocks:
@@ -61,11 +63,11 @@ Chièze says that the 40,000 florins a month cover only the bread wagons and tha
 
 **Not lost either.** The next leaf has a Dutch translation of the time, and Heemskerck's report has the Spanish text in clear (1.01.02 inv. 8585, no. 103). We saw the nature of the Dutch leaf before the decode, and read it only afterwards. The Spanish copy was found after the freeze.
 
-The key above was used unchanged. 100 of 108 cipher words come straight from it. The other eight are listed in `1676-04-06/uncertain_words.md`: slips of the pen, two numbers on which the two transcriptions differ, and one code outside the key, 76. The clear copy settles all eight. By our 95% rule the state is "read in part" (92.6%).
+The key above was used unchanged. 100 of 108 cipher words come straight from it. One more, *hazar*, follows since 29 December 2026 from 76 = z, which another letter of Chièze has under a period gloss (*alliez*, `targets/chieze1676_1678`, 0014R 17): 101 of 108. The other seven are listed in `1676-04-06/uncertain_words.md`: slips of the pen and two numbers on which the two transcriptions differ. The clear copy settles all seven. By our 95% rule the state is "read in part" (93.5%). On 29 December we looked at the doubtful numbers again on the full-size image, and a third AI agent copied them without the key or the reading; none of the seven could be closed.
 
 True key -7.563 per letter on Spanish trigrams, best of 200 shuffled keys -9.877. A second agent transcribed the numbers blind: 476 of 478 the same.
 
-What it adds to the key: 76 = z ("hazer"), one group only, so not put in `key.tsv`. 47 = x is now confirmed by the clear copy ("inextricable", "perplexidad"). 62 = y ("veinte y dos mil") still rests on sense, since the clear copy has "22.^m".
+What it adds to the key: 76 = z ("hazer"), one group here and one in `targets/chieze1676_1678`; `key.tsv` is left as it is, and `1676-04-06/decode.py` takes the value from that folder. 47 = x is now confirmed by the clear copy ("inextricable", "perplexidad"). 62 = y ("veinte y dos mil") still rests on sense, since the clear copy has "22.^m".
 
 ## Third piece: the States General's instruction for Heemskerck, 25 November 1675
 
@@ -99,9 +101,10 @@ NL-HaNA 1.01.02 inv. 3965 (minutes of the secret resolutions of the States Gener
 |---|---|---|
 | `key.tsv` alone, unchanged | 53 | 91.4% |
 | with 169, already in `1675-11-25_instruction/codes.tsv` | 54 | 93.1% |
-| with 186, 135 and 227 from the clear copies | 57 | 98.3% |
+| with 186 and 135, glossed in other letters (`targets/chieze1676_1678`) | 56 | 96.6% |
+| with 227 from the clear copies | 57 | 98.3% |
 
-By the rule used for the other documents (what only a clear copy settles is a hole) the state is "read in part", 93.1%. The last word is a slip: the numbers give "sona", with 13 where "sont" needs a t; both clear copies have "sont". Nothing in the sense is open.
+By the rule used for the other documents (what only a clear copy settles is a hole) 56 of 58 words are read, 96.6% (29 December 2026; 93.1% before). 186 and 135 no longer rest on the clear copies: nithinnagarajan's work on Chièze's letters found both under period glosses. Two holes stay, 227 (Italie) and one slip: the numbers give "sona", with 13 where "sont" needs a t; both clear copies have "sont". Nothing in the sense is open.
 
 Of the 53 words from the key, 49 are the same word in the clear, small spelling differences aside (tapis/tapit, etendue/estendue). The other four are the change to the third person: courroit/court, qu'il/que j', avoit/ay, ses/mes. In exact form and order 45 of 54 spelled words match, against 3 for the best of 1,000 shuffled keys (`test_clear.py`).
 
