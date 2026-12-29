@@ -58,8 +58,10 @@ However, because introducing a single-step slip after inspecting the output adds
    - **Fair best-of-85 single-slip (`курєрапомстуввв`, score `-2.3325` vs each random key's best of all 85 readings):**
      - `digit_0_9`: `z = 2.23`, `97.80%`, `110/5,000 >= true`, `p = 0.0222`
      - `full_0_31`: `z = 3.37`, `99.82%`, `9/5,000 >= true`, `p = 0.0020`
-2. **Independent pre-registered 20,000-trial controls by `@yrasool` (PR #4694):**
-   - Across both Scorer A and an independent Ukrainian Wikipedia 4-gram language model (Scorer B) under the fair 85-reading single-slip protocol, the real key achieved `4/20,000` (`p = 0.0002`) in `0..9` and `6/20,000` (`p = 0.0003`) in `0..31`.
+2. **Independent pre-registered 20,000-key controls by `@yrasool` (PR #4694), each random key also allowed its best of 85 readings:**
+   - **Scorer A** (the `kuk_fedun_1950` scorer): `463/20,000` (`p = 0.023`) with key digits `0–9`; `41/20,000` (`p = 0.002`) with `0–31`.
+   - **Scorer B** (a Ukrainian Wikipedia 4-gram model): `4/20,000` (`p = 0.0002`) with `0–9`; `6/20,000` (`p = 0.0003`) with `0–31`.
+   - Without any slip, Scorer A gives `563/20,000` (`p = 0.028`) with `0–9`, so the slip adds little; most of the signal is *кур'єра помсту*.
 
 ## Verification
 
@@ -69,7 +71,7 @@ However, because introducing a single-step slip after inspecting the output adds
 
 ## Remaining gaps
 
-- **Final 3 valid groups (`#23=21, #25=28, #27=24`, mechanical phase-0 output `юия`):** Kept open as `[...]` (`read_share = 0.667`, 2/3 cipher words read). The `+1` key-step slip to `ввв` (`///`) is plausible and passes fair single-slip controls, but remains an unconfirmed slip hypothesis on a very short 15-letter passage.
+- **Final 3 valid groups (`#23=21, #25=28, #27=24`, mechanical phase-0 output `юия`):** Kept open as `[...]` (`read_share = 0.667`, 2/3 cipher words read). The `+1` slip to `ввв` is possible, but it adds little over the no-slip reading in the fair control, so the ending stays open.
 
 ## Escalation
 
