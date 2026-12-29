@@ -412,6 +412,15 @@
       "kind": "sibling key",
       "what": "The key applied to Van Beuningen's unglossed letter of October 1676 (letter_1676-10-30/), 35 cipher words: 29 from the key as published, 2 more with C.349 continueren and E.169 het Parlement, added from period glosses in sibling letters; one word with a wrong figure; V.495 (twice) and R.517 have no value. voorspoedigh is proposed for V.495 and not counted.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Recount of the letters of 1674 after Daniel Bourdeau's decision in PR #4889: a word written over the cipher, or standing in a clear copy of the same message, counts as read. 545 of 547 groups, 517 by the key alone (letters1674/recount.py).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -493,7 +502,7 @@
         "detail": "Inventoried and still workable with the rebuilt key; no complete reading claimed."
       }
     ],
-    "notes": "PARTIAL: counted on the key alone, two letters of 1674 are read (17/27 November 56 of 58, December 10 of 10) and three are marked read in part (June 77 of 86, September 97 of 103, 27 November 277 of 290); the period words give the full text of the first four. The letter of October 1676 is read in part, 31 of 35. The letter of June 1676 is read in part. June 1676 letter: strict fractions are 94.96%, 94.60% and conditional 95.32%; same-code direct gloss support 241/278 (86.7%). Twelve residual I tokens and one unread s439 remain under selve; gemelte adds a thirteenth I token. Historical H/C/M/I bands are not repository-grade totals. Coverage does not establish coherent sense; mede remains awkward and v274 conflicts. No contemporary decipherment of this letter; controls were not rerun for this addition.",
+    "notes": "PARTIAL: counted on the key alone, two letters of 1674 are read (17/27 November 56 of 58, December 10 of 10) and three are marked read in part (June 77 of 86, September 97 of 103, 27 November 277 of 290), 517 of 547 in all. With the words of the time 545 of 547 count as read (86 of 86, 103 of 103, 58 of 58, 288 of 290, 10 of 10); the states are left as they were. The letter of October 1676 is read in part, 31 of 35. The letter of June 1676 is read in part. June 1676 letter: strict fractions are 94.96%, 94.60% and conditional 95.32%; same-code direct gloss support 241/278 (86.7%). Twelve residual I tokens and one unread s439 remain under selve; gemelte adds a thirteenth I token. Historical H/C/M/I bands are not repository-grade totals. Coverage does not establish coherent sense; mede remains awkward and v274 conflicts. No contemporary decipherment of this letter; controls were not rerun for this addition.",
     "provenance": "contributed",
     "credits": [
       {
@@ -569,7 +578,7 @@
         "doc": "1674-06-19",
     "reading_review": {"grade": "A", "by": "PR review of #3952 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected. 77 of 86 cipher groups come whole from the key alone; the words of the time give the others."},
         "state": "read in part",
-        "read_share": 0.8953,
+        "read_share": 1.0,
         "label": "Windsor, 9/19 June 1674, NA 3.01.18 inv. 247 scans 27R, 28L",
         "transcription": "letters1674/transcription/june1674_tx.txt",
         "decryption": "letters1674/decryption/june1674.txt",
@@ -577,7 +586,8 @@
         "translation": "letters1674/reading/june1674_en.md",
         "language": "nl",
         "cipher_words": 86,
-        "holes": 9,
+        "holes": 0,
+        "note": "86 of 86: 77 by the key alone (0.895), 9 by the clerk's clear copy of this letter, inv. 247 scans 26R and 27L (letters1674/clear_words.tsv).",
         "summary": "Van Beuningen reports that Arlington and Williamson admit the danger from France but will only press for a quick peace; for the present nothing more can be hoped from England than that it stays at peace. Many expect Parliament to ask for a league against France.",
         "contemporary": "letters1674/period_readings.tsv"
       },
@@ -585,7 +595,7 @@
         "doc": "1674-09-11",
     "reading_review": {"grade": "A", "by": "PR review of #3952 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected. 97 of 103 cipher groups come whole from the key alone; the words of the time give the others."},
         "state": "read in part",
-        "read_share": 0.9417,
+        "read_share": 1.0,
         "label": "England, 11 September 1674 New Style, NA 3.01.18 inv. 247 scans 55R, 58R",
         "transcription": "letters1674/transcription/sept1674_tx.txt",
         "decryption": "letters1674/decryption/sept1674.txt",
@@ -593,7 +603,8 @@
         "translation": "letters1674/reading/sept1674_en.md",
         "language": "nl",
         "cipher_words": 103,
-        "holes": 6,
+        "holes": 0,
+        "note": "103 of 103: 97 by the key alone (0.942), 6 by the clerk's clear copy of this letter, inv. 247 scans 56R-57L (letters1674/clear_words.tsv).",
         "summary": "Will Parliament meet, and what may be hoped from it? The nation hates the French but enjoys the trade the war brings. Van Beuningen proposes that Spain get Parliament to address the King for the Spanish Netherlands.",
         "contemporary": "letters1674/period_readings.tsv"
       },
@@ -601,7 +612,7 @@
         "doc": "1674-11-27a",
     "reading_review": {"grade": "A", "by": "PR review of #3952 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected. 56 of 58 cipher groups come whole from the key alone; the words of the time give the others."},
         "state": "read",
-        "read_share": 0.9655,
+        "read_share": 1.0,
         "label": "Westminster, 17/27 November 1674, NA 3.01.18 inv. 247 scans 83R, 84L",
         "transcription": "letters1674/transcription/nov17_1674_tx.txt",
         "decryption": "letters1674/decryption/nov17_1674.txt",
@@ -609,7 +620,8 @@
         "translation": "letters1674/reading/nov17_1674_en.md",
         "language": "nl",
         "cipher_words": 58,
-        "holes": 2,
+        "holes": 0,
+        "note": "58 of 58: 56 by the key alone (0.966), 2 by the words written above the groups (letters1674/clear_words.tsv).",
         "summary": "Why the English Court will not step beyond mediation: the Duke of York's aim, a peace plan with Lorraine, Maastricht and Burgundy, the Court's weak standing with the people; Parliament and the nation like the war for its trade.",
         "contemporary": "letters1674/period_readings.tsv"
       },
@@ -617,7 +629,7 @@
         "doc": "1674-11-27b",
     "reading_review": {"grade": "B", "by": "PR review of #3952 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected. 275 of 290 cipher groups come whole from the key alone; the words of the time give the others. Since 29 December 2026 277 of 290 (PR #4880)."},
         "state": "read in part",
-        "read_share": 0.9552,
+        "read_share": 0.9931,
         "label": "England, 27 November 1674, NA 3.01.18 inv. 247 scans 78L-80L",
         "transcription": "letters1674/transcription/nov27_1674_tx.txt",
         "decryption": "letters1674/decryption/nov27_1674.txt",
@@ -625,7 +637,8 @@
         "translation": "letters1674/reading/nov27_1674_en.md",
         "language": "nl",
         "cipher_words": 290,
-        "holes": 13,
+        "holes": 2,
+        "note": "288 of 290: 277 by the key alone (0.955), 11 by the words written above the groups (letters1674/clear_words.tsv). The holes: the group glossed met, and T.171 glossed favoriseren.",
         "summary": "Audiences with Charles II about Sweden and Brandenburg: the King says his honour and word bind him to France and that as mediator he cannot favour one side; Van Beuningen answers him.",
         "contemporary": "letters1674/period_readings.tsv"
       },
