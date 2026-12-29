@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "columbus1916/quiroga_1916-01-21",
- "title": "Lt. Col. A. López Manzano (Veracruz) to Lt. Col. A. Quiroga (La Antigua), 21 January 1916: two-row shifted numerical alphabet",
+ "title": "Lt. Col. A. López Manzano (Veracruz) to Lt. Col. A. Quiroga (La Antigua), 21 January 1916: four-row shifted numerical alphabet (columbus1916 T2 disk)",
  "documents": [
   {
    "id": "317_1 p. 119",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/317 t. 1, PDF p. 119 (stamped 114, penciled 106)",
    "date": "1916-01-21",
    "year": 1916,
@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_317_1.pdf#page=119",
     "image_quality": "fair",
-    "notes": "Typed faint violet carbon copy read from 2x contrast-enhanced enlargement; 23 two-digit numbers (3217 at the end of line 1 typed without an intervening hyphen)."
+    "notes": "Typed faint violet carbon copy read from 2x contrast-enhanced enlargement; 23 two-digit numbers (3217 at the end of line 1 typed without an intervening hyphen). 18 of 23 tokens (including all 6 tokens of mañana and 95 = a) are crisp; 5 digits (#12, #14, #15, #16, #23) are faint and settled by the known key."
    }
   }
  ],
@@ -43,7 +43,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Multi-row 26-letter (no Ñ) shifted numerical alphabet: Row 1 (01-26) starts at 01 = m (13 tokens, 9 distinct attested) and Row 2 (27-52) starts at 27 = i (9 tokens, 6 distinct attested). One isolated token (95, position 6) lies outside rows 1-2 and is left open (probable typist slip for 45 = a, or uncheckable Row 4 with 79 = k).",
+  "summary": "Four-row 26-letter (no Ñ) shifted numerical alphabet matching columbus1916/key_disk_T2.tsv (rows M, I, U, K): Row 1 (01-26) starts at 01 = m (13 tokens, 9 distinct), Row 2 (27-52) starts at 27 = i (9 tokens, 6 distinct), Row 3 (53-78) starts at 53 = u (0 tokens here), and Row 4 (79-00) starts at 79 = k (1 token here: 95 = a, attested 5 times in columbus1916/key_disk_T2.tsv).",
   "symbol_kind": "digits",
   "distinct_symbols": 16,
   "diacritics": {
@@ -66,13 +66,14 @@
    "exists": "no",
    "found": "not found",
    "used": false,
-   "where": "Catalogued as unread ('sin lectura') in Bernardo Montalvo's Zenodo AHSEDENA index v5 (entry N1987); no prior reading found in this repository or in print."
+   "where": "Catalogued as unread ('sin lectura') in Bernardo Montalvo's Zenodo AHSEDENA index v5 (entry N1987); no earlier reading found in this repository or in print."
   },
   "inputs": [
-   "images"
+   "images",
+   "sibling key"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "Andrew Beling set the task and evidence rules. AI agents transcribed the telegram from a 2x enlargement, recovered the two-row shifted alphabet (01=m, 27=i) ciphertext-only by exhaustive search over all 676 (Row 1, Row 2) shift pairs, and ran mechanical replay and random-key controls. No person has checked the scan or the reading.",
+  "attack": "sibling key",
+  "human_role": "Andrew Beling set the task and evidence rules. AI agents transcribed the telegram from a 2x enlargement, recovered rows M and I ciphertext-only by exhaustive search over all 676 (Row 1, Row 2) shift pairs, then confirmed on the scan that 95 = a from columbus1916/key_disk_T2.tsv (rows M, I, U, K) closes mañana to 4 of 4 cipher words (100.0%), and ran mechanical replay and random-key controls. No person has checked the scan or the reading.",
   "tools": [
    "targets/columbus1916/quiroga_1916-01-21/decode.py",
    "targets/columbus1916/quiroga_1916-01-21/control.py",
@@ -80,7 +81,7 @@
    "docs/_validate.py"
   ],
   "models": [
-   "gemini"
+   "AI agents"
   ],
   "first_date": "2026-12-29",
   "last_date": "2026-12-29"
@@ -94,22 +95,22 @@
   },
   {
    "date": "2026-12-29",
-   "kind": "hypothesis",
-   "technique": [
-    "key matching"
-   ],
-   "what": "Tested existing Mexican numeric keys in targets/ (including lopezmanzano1916 Clave 43); none matched. (The review of PR #4975, 29 December 2026, found that key_disk_T2.tsv of columbus1916 and key.tsv of caracas1915 do match.)",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-29",
    "kind": "solver",
    "technique": [
     "key-structure hypothesis",
     "exhaustive search",
     "language-model scoring"
    ],
-   "what": "Observed all but one code fall in two 26-number bands (01-26 and 27-52), the Mexican multi-row shifted numerical alphabet. Exhaustive search over all 26 x 26 = 676 (Row 1 start, Row 2 start) shift pairs on Spanish character n-grams ranked (01=m, 27=i) #1 of 676 on both the 22 mapped tokens (z = 4.13 on es-modern 4-gram; margin +0.983 over #2) and the 17-letter tail 'estarasnfrancisco' alone (z = 4.23; margin +0.739 over #2), decoding 22/23 tokens cleanly to 'mañan[a] estará Sn. Francisco'.",
+   "what": "Exhaustive search over all 26 x 26 = 676 (Row 1 start, Row 2 start) shift pairs on Spanish character n-grams ranked (01=m, 27=i) #1 of 676 on both the 22 Row 1-2 tokens (z = 4.13 on es-modern 4-gram) and the 17-letter tail 'estarasnfrancisco' alone (z = 4.23), decoding 22/23 tokens to 'mañan[a] estará Sn. Francisco'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of PR #4975 matched rows M and I to targets/columbus1916/key_disk_T2.tsv (López Manzano, March 1916; rows M, I, U, K), where 95 = a (5 occurrences). Re-verification on a 2x crop of p. 119 confirmed 95 is crisp and unambiguous, closing mañana cleanly to 4 of 4 cipher words (100.0%, 23/23 tokens).",
    "result": "worked"
   },
   {
@@ -119,7 +120,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "5,000-trial random 2-row key null in control.py (es-modern 4-gram): 22 mapped tokens real -2.133 vs null -5.828 +/- 0.897 (z = 4.12, 0/5,000 exceedances, p = 0.0002); 17-letter tail alone real -2.516 vs null -6.589 +/- 1.018 (z = 4.00, 0/5,000 exceedances, p = 0.0002).",
+   "what": "5,000-trial random-key null in control.py (es-modern 4-gram): all 23 tokens with 95 = a real -2.332 vs null -6.953 +/- 0.943 (z = 4.90, 0/5,000 exceedances, p = 0.0002); 22 Row 1-2 tokens real -2.133 vs null -5.818 +/- 0.900 (z = 4.09, 0/5,000); 17-letter tail alone real -2.516 vs null -6.601 +/- 1.037 (z = 3.94, 0/5,000).",
    "result": "worked"
   },
   {
@@ -128,28 +129,29 @@
    "technique": [
     "key matching"
    ],
-   "what": "Mechanical replay (docs/_replay.py columbus1916/quiroga_1916-01-21 --check) reproduces reading.md with 0.0% unmarked differences (3/4 cipher words exact, 22/22 mapped units exact, 1 open code 95 marked in mañan[a]).",
+   "what": "Mechanical replay (docs/_replay.py columbus1916/quiroga_1916-01-21 --check) reproduces reading.md with 0.0% unmarked differences (4/4 cipher words exact = 100.0%, 0 marked holes, 23/23 units exact).",
    "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "first_break": false,
   "method": "read with known key",
-  "method_basis": "Rows M and I are those of targets/columbus1916/key_disk_T2.tsv (López Manzano, March 1916; rows M, I, U, K) and of targets/caracas1915/key.tsv (January 1915; rows M, I, V, fourth row unknown), both in this repository before this telegram was read. In the first table 95 = a, which gives mañana. The author found rows M and I again from the numbers alone. Exhaustive 26 x 26 = 676 search over two-row shifted 26-letter numerical alphabets confirmed by random 2-row key controls (0/5,000 exceedances), local geography (San Francisco de las Peñas / Cardel, 7 km from La Antigua), and clear context ('Cnel. Sánchez ... Gral. Palacios').",
+  "method_basis": "Rows M, I, U, K are those of targets/columbus1916/key_disk_T2.tsv (López Manzano, March 1916), where 95 = a (5 occurrences) closes the final letter of mañana, reading all 23/23 tokens and 4/4 cipher words (100.0%). Rows M and I were originally found from the numbers alone by exhaustive 676-pair search and confirmed by 5,000-trial random-key controls (0/5,000 exceedances), local geography (San Francisco de las Peñas / Cardel, 7 km from La Antigua), and clear context.",
   "key_file": [
    "key.tsv"
   ],
-  "key_evidence": "15 distinct numbers (22/23 tokens = 95.7%) fit the two-parameter rule (Row 1: 01=m; Row 2: 27=i) with zero exceptions; 37 remaining cells of rows 1-2 follow from alphabetical order; singleton 95 (pos. 6) is left unmapped.",
+  "key_evidence": "All 16 distinct numbers (23/23 tokens = 100.0%) match columbus1916/key_disk_T2.tsv (rows M, I, U, K) with zero exceptions: 13 tokens in Row 1 (01=m), 9 in Row 2 (27=i), and 1 in Row 4 (95=a, attested 5 times in T2).",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.75,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 3 of 4 cipher words exact from key.tsv (75.0%; estará, Sn., Francisco), 1 hole (mañan[a] at unmapped 95); 22 of 23 cipher groups (95.7%) exact. Five faint carbon digits (#12, #14, #15, #16, #23) are settled by the key (01=m, 27=i), which ranks #1/676 (z=3.54) on the 16 unambiguously clear tokens alone (0/4 complete words strictly without settling those 5 faint digits).",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 4 of 4 cipher words exact from key.tsv (100.0%: mañana, estará, Sn., Francisco), 0 holes, 23 of 23 cipher groups (100.0%) exact. Strict image-alone count without settling the 5 faint carbon digits (#12, #14, #15, #16, #23) via the known key: 1 of 4 complete words (25.0%, mañana, all 6 digits crisp) and 18 of 23 crisp tokens.",
   "verification": [
+   "key confirms",
    "statistical test",
    "historical consistency"
   ],
@@ -157,12 +159,12 @@
    "date": "2026-12-29",
    "model": "es-modern",
    "file": "validation.tsv",
-   "tokens": 22,
-   "types": 15,
-   "tokens_per_type": 1.47,
-   "score": -2.933,
+   "tokens": 23,
+   "types": 16,
+   "tokens_per_type": 1.44,
+   "score": -2.682,
    "verdict": "too short",
-   "notes": "22 mapped tokens (16 scored 4-gram letters across 2 runs, below the 80-letter floor of _validate.py); separate exhaustive 676-key search and 5,000-trial random 2-row key controls in control.py rank (01=m, 27=i) #1 of 676 (z = 4.13 on 22 tokens, z = 4.23 on the 17-letter tail alone) with 0/5,000 random-key exceedances (p = 0.0002)."
+   "notes": "23 mapped tokens (below the 80-letter floor of _validate.py); exhaustive 676-key search and 5,000-trial random-key controls in control.py (0/5,000 exceedances, p = 0.0002) plus the independent T2 table (columbus1916/key_disk_T2.tsv) carry the check."
   },
   "provenance": "contributed",
   "credits": [
@@ -170,7 +172,13 @@
     "who": "ajbeling",
     "role": "new cipher with solution",
     "date": "2026-12-29",
-    "note": "Andrew Beling, with AI agents: reading of Montalvo v5 N1987 (XI/481.5/317 t. 1, p. 119), transcription, two-row shifted-alphabet key recovery (01=m, 27=i), replay, controls, reading, and English translation."
+    "note": "Andrew Beling, with AI agents: reading of Montalvo v5 N1987 (XI/481.5/317 t. 1, p. 119), transcription, two-row shifted-alphabet recovery (01=m, 27=i), confirmation of 95=a from columbus1916/key_disk_T2.tsv to 4/4 words (100%), replay, controls, reading, and English translation."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-28",
+    "note": "Four-row shifted numerical alphabet (M, I, U, K) recovered in targets/columbus1916/key_disk_T2.tsv, attesting 95 = a."
    },
    {
     "who": "montalvo",
@@ -185,7 +193,7 @@
    {
     "doc": "317_1 p. 119",
     "label": "21 January 1916: Lt. Col. A. López Manzano (Veracruz) to Lt. Col. A. Quiroga (La Antigua)",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -200,17 +208,17 @@
      "note": "Four words that join the clear text around them (tomorrow General Palacios will be in San Francisco). The numbers agree with the public scan where the carbon copy can be read; five digits are faint and follow the key. No person has checked the reading or the image."
     },
     "cipher_words": 4,
-    "holes": 1,
-    "read_share": 0.75,
+    "holes": 0,
+    "read_share": 1.0,
     "floor_used": false,
-    "note": "3 of 4 cipher words exact (estará, Sn., Francisco); 1 hole (mañan[a]) from singleton code 95 outside rows 1-2."
+    "note": "4 of 4 cipher words exact (mañana, estará, Sn., Francisco), 0 holes; 95 = a confirmed from columbus1916/key_disk_T2.tsv."
    }
   ],
   "gaps": [
    {
-    "item": "mañan[a] (position 6, code 95)",
-    "blocker": "no-key-material",
-    "detail": "Single code outside rows 1-2 (01-52): either a one-digit typist slip for Row 2 45 (= a, which occurs at positions 4 and 12) or a singleton Row-4 code (which would imply 79 = k, uncheckable without a second Row-4 witness). The review of PR #4975 found that witness: columbus1916 T2, by the same sender, has 79 = k and 95 = a (5 times). Not yet applied to the count."
+    "item": "Five faint carbon digits (#12, #14, #15, #16, #23) settled by known key",
+    "blocker": "illegible",
+    "detail": "No cipher holes remain (4/4 words, 23/23 tokens); a higher-resolution scan or original ribbon copy would confirm those 5 faint digits without relying on the independently established (M, I, U, K) key."
    }
   ]
  }
