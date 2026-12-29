@@ -1,4 +1,4 @@
-# alcanices1580: the Marquis of Alcañices, Rome, to Philip II, autumn 1580
+# alcanices1580: the Marquis of Alcañices, Rome, to Philip II, 3 October 1580
 
 Status: already solved. The decipherment of the time lies beside the letter; new here are the key and the system.
 Found by Carlos Ortega (coforfe), with Claude (issue #4779, 28 December 2026), CC BY 4.0. Method: key recovered based on adjacent plaintext.
@@ -8,15 +8,17 @@ Catalogue: none.
 
 ## The letter
 
-Madrid, Biblioteca Nacional de España, MSS/18181 (letters of several people to Philip II, 1579-1583), ff. 36-39. Signed by Álvaro de Borja, Marquis of Alcañices. The endorsement has Rome, 3 October 1580, received at Badajoz on 6 November; the day in the letter itself is hard to read (3 or 23).
+Madrid, Biblioteca Nacional de España, MSS/18181 (letters of several people to Philip II, 1579-1583), ff. 36-39. Signed by Álvaro de Borja, Marquis of Alcañices. The date is Rome, 3 October 1580, in the letter itself (a single figure 3 with a long top stroke) and in the endorsement, which adds: received at Badajoz on 6 November. The contributor looked at the date again on 29 December 2026; the review did not see the scan.
 
 | leaf | what | image |
 |---|---|---|
+| f. 36r | clear text only | [40, right](https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=40) |
 | f. 36v | 25 lines of cipher | [41, left](https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=41) |
-| f. 38r | 22 lines of cipher, closed with a mark; then clear text | [42, right](https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=42) |
+| f. 38r | 22 lines of cipher, closed with a mark | [42, right](https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=42) |
 | ff. 37r-37v | a loose sheet with the decipherment of the time of both blocks, closed with the same mark | 41, right, and 42, left |
+| f. 38v | clear text, date and signature | [43, left](https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=43) |
 
-The clear parts of the letter were not transcribed.
+The clear parts of the letter were not transcribed in full. By the contributor’s report (issue #4779, 29 December 2026), f. 36r thanks the king for his letter of 30 August with the news of the victory of Lisbon and ends "...como cosa hecha de su mano,". The cipher begins at the top of f. 36v, so *Acerca ... del sentimiento* is the first thing in cipher. After it f. 38v goes on in clear: "y a darle la obediencia y cuenta del estado de los negocios que estavan a su cargo...". The figures seen at the top of f. 36r and under the date on f. 38v are ink from the other side of the leaf, not more cipher; so are the marks between the lines on images 41 to 43.
 
 ## What it says
 

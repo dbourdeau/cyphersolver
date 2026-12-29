@@ -1,0 +1,11 @@
+# Reading of catalogue 6707 (VIOLET key 16, width 23)
+
+Reading by Bryce Adams with Antigravity (Gemini) (issue #4809, CC BY 4.0), re-marked in the review. A word in [ ] has at least one letter the key does not give for the groups as transcribed (the normalised form is shown); […] is unread. The name markers x are left out. The ledger has every word with its received letters.
+
+## 6707 (no. 937, 6 January 1921): 20 of 87 words as received (23.0%), 64 corrected, 3 unread
+
+> [kominternu] tomskomu [bwro] [okonchatelqno] [oformleno] [v] [sostave] [rusaka] [brandlera] [gekerta] [krome] [togo] obrazovana [pri] [ck] [partiinaia] [komissiia] [dlia] [raboty] [v] [profsoiuzah] [stop] [pristupaem] [k] [izdaniw] [oficialqnogo] [bwlletenia] i partiino [professionalqnoi] [gazety] [stop] [otkryvaem] [kampaniw] [za] […] [mejdunarodnyi] kongress [stop] [smetu] [vysylaw] sredstv net [polojenie] [kriticheskoe] [predlagaw] nemedlenno avansom [vyslatq] denqgi [neposredstvenno] kurqerom [mne] [ostawsq] [v] berline [v] ojidanii [dalqneishih] [ukazanii] i [oformleniia] raboty [bwro] [predsedatelq] […] [trofimov] [vyezjaet] [v] [rossiw] daragona aktivno [uchastvoval] [v] [londonskom] kongresse [imenem] [italiianskoi] [organizacii] [stop] [reguliarno] vysylaite […] [pressu] [osobenno] [professionalqnuw] belenqkii
+
+The contributor's transliteration, with their brackets:
+
+> KOMINTE[R]N[U] TOMSKOMU X B[W]RO OKON[CH]ATELQNO OFORMLE[N]O [V] S[O]STA[V]E X [R]US[A]K[A] BRANDLERA X GEK[E]RTA X K[R]OME TO[G]O OBRAZOVANA PRI [C]K PARTIINAIA KOMIS[S]IIA D[L]IA RABOT[Y] [V] [PROFSOIUZAH] ST[O]P [PRI]STU[P]AEM [K] IZDA[N]I[W] O[F]I[C]IAL[Q]NOGO B[W]LL[E]TENIA I PARTIINO PROFES[S]IONALQNOI G[A]ZETY ST[O]P OTKRYVAE[M] K[A]MPANI[W] [Z]A [...] [MEJDUNARODNYI] KONGRESS ST[O]P S[M]ETU VYSYLA[W] SREDSTV NET P[O]L[O]JENIE KRITI[CH]ESKOE PREDLAGA[W] NEMEDLENNO AVANSOM [V]YSLATQ DENQGI NEPOS[R]EDST[V]ENNO KURQEROM X [M]N[E] X OSTA[W]SQ [V] BERLINE [V] OJIDANII D[A]LQNEIS[H]I[H] UKA[Z]ANII I OFO[RM]LENIIA RABOTY B[W]RO X [P]R[E]D[S]E[DATELQ] [...] X TRO[F]IMO[V] X [V]YEZJA[E]T [V] ROSSI[W] X X DARAGONA X AKTIVNO U[CH]ASTVOVAL [V] LONDONSK[O]M KONGRESSE IMEN[E]M ITALI[I]ANSKOI ORGA[N]IZA[C]II ST[O]P REGU[L]IAR[N]O VYSYLAITE [...] P[R]ESSU O[S]OBENNO PRO[F]ESSIONALQNU[W] X BELENQKII X

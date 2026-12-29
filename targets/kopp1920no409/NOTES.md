@@ -1,6 +1,6 @@
 # Kopp’s SALAMBO dispatch 409
 
-Status: in progress
+Status: in progress. Dispatch 409 and folio 838 are decoded, not read. SALAMBO 36171 (catalogue 9201, dispatch 9018) is read in part: 21 of 26 words as received (80.8%), the rest one letter away.
 
 The provisional reading reports a notice from Solomon about a transfer of ten million German marks in Kopp’s name, then asks for a weekly transfer of ten million, probably marks. The last clause probably refers to forty million previously requested for purchases already made. It appears to exclude the earlier request from the proposed weekly amount. Some letters underlying that distinction remain uncertain. [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
@@ -18,16 +18,24 @@ Width 23 scored 1.051361582 with the 284-position stream. The highest of 39 fixe
 
 ## Two further intercepts under the 409 order
 
-The unchanged order has also been proposed for [6953](https://github.com/dbourdeau/cyphersolver/pull/2128). On two additional Warsaw leaves it gives the following provisional readings. Neither enters a reading count. The 409 transcription, key and recovery evidence are unchanged.
+The unchanged order has also been proposed for [6953](https://github.com/dbourdeau/cyphersolver/pull/2128). On two additional Warsaw leaves it gives the following provisional readings. On 13 December neither entered a reading count; 36171 does since 28 December (next section). The 409 transcription, key and recovery evidence are unchanged.
 
 - [SALAMBO 36171](related/READING.md), 19 November 1920, probably no. 9018. A request for assistance for Vasilyev. The 170 grouped positions failed and remain in the evidence. An independent transcription included the detached H, giving the length 171 indicated by the service number. A mask in place of H also works. The language score alone prefers T by a narrow margin.
 - [Folio 838](related/cold-reading.md), second sheet. The sender seems to request money for internees. Each transcription favors a 273-cell layout with an inferred opening gap of 20. The gap and apparent amount remain conjectural. There is no basis to identify it with the payment in 409.
 
 [Sources, ink and sensitivity tests](related/README.md) · Run `python3 -IB related/replay.py` from this folder. The Polish radio staff copied the messages. Andrew Beling with AI agents compared the witnesses. These are related applications of one order.
 
+## SALAMBO 36171 read again (Bryce Adams, 28 December 2026)
+
+Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 5, f. 684, PDF p. 124 (lower), Karakhan to Kopp, 19 November 1920, number 9018, catalogue 9201. Bryce Adams with Antigravity (Gemini) sent a third transcription (issue #4817, CC BY 4.0) and the order of 6953, which is the order of 409. The issue does not name the reading of 13 December in [related/READING.md](related/READING.md), which is the first one and is Andrew Beling's. The two agree sentence by sentence.
+
+The new copy differs from the earlier ones in six places, and the scan supports it in all six (review, 28 December): r, not z, in *sdret, xarlt, vrole, orixt* (the same small r stands in the clear words *praes* and *november* on the sheet), and the two overwritten letters t in *iiity* and e in *vrole*, which were left open. So the surname at the beginning is *Verhovskogo*, Verkhovsky, not Vezhovsky, and *telegrammu, oktiabria, proshu* and *iavliaetsia* are whole. The detached *h* belongs to the cipher: with it the length is 171, as in the indicator.
+
+[Transcription](9201/transcription.md) · [ciphertext](9201/ciphertext.txt) · [output of the key](9201/decryption.txt) · [words](9201/reading.tsv) · [reading](9201/reading.md) · [English](9201/translation.md) · `python 9201/decode.py --check`
+
 ## Remaining gaps
 
-- SALAMBO 36171, number and final letter - blocker: workable. The closing number appears to be 9018. Retain 9013 as an alternative. The detached H may belong to the service matter. A mask in this position still gives a partial reading.
+- SALAMBO 36171, five words with one corrected letter - blocker: workable. ta (na), dvadyatq, soobscaa, naoi, sodeisivie: one wrong or lost letter each, clear on the sheet, so they are slips of the sending or the reception.
 - Folio 838, missing opening and amount - blocker: workable. No opening sheet was located. The 20 leading slots are fitted. The proposed sum and unit require repairs and do not identify a payment in 409.
 
 - **Ink.** SDIS in the blind first pass gives a failing 283-slot projection. Enlarged examination supports SSDIS. The M/N conflict and all ink masks are still visible in the alternate transcriptions, and the fitted wire retains three masks.

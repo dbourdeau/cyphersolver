@@ -52,14 +52,14 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11182 · class B · priority 5.9 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11182 · class B · priority 5.9 · attempted, open</p>
   <h1>Berlin via Nauen to Moscow, Viktor Kopp dispatch 594 for Chicherin (1920-11-27)</h1>
   <p class="sub">The disagreement between the opening and closing numbers is worth comparing against a second intercept.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1920-11-27</dd>
     <dt>Correspondents</dt><dd>Viktor Kopp → Georgy Chicherin</dd>
     <dt>Place</dt><dd>Berlin via Nauen → Moscow</dd>
-    <dt>Language</dt><dd>Latin letters, likely Russian in transliteration</dd>
+    <dt>Language</dt><dd>Russian</dd>
     <dt>Held at</dt><dd>CAW-WBH I.301.8.660 part 1, PDF p. 22 lower, no. 594 · Berlin 255, w.44. Four lines including the marker and signature. Spelled digits imply 86118 while the typed end looks like 66118.</dd>
     <dt>Images</dt><dd><a href="https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=22" rel="noopener">WBH intercept p. 22 lower</a></dd>
   </dl>
@@ -83,25 +83,27 @@ THE CIPHER
   Date:           1920-11-27
   Correspondents: Viktor Kopp → Georgy Chicherin
   Place:          Berlin via Nauen → Moscow
-  Language:       Latin letters, likely Russian in transliteration (expected)
+  Language:       Russian (expected)
   Held at:        CAW-WBH I.301.8.660 part 1, PDF p. 22 lower, no. 594; Berlin 255, w.44. Four lines including the marker and signature. Spelled digits imply 86118 while the typed end looks like 66118.
   Images/records:
     - WBH intercept p. 22 lower: https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=22
 
 WHAT IS KNOWN
-  Status: No matching reading for Viktor Kopp no. 594 found in the comparisons below.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Oct 2026): SALAMBO key 86 applied unchanged by Bryce Adams (issue #4807); the same Russian text as the first part of no. 686; decoded, not read, 10 of 18 words (targets/kopp1920no594, 29 Dec 2026).
+  History and prior art: No matching reading for Viktor Kopp no. 594 found in the comparisons below.
+  Outcome so far: attempted, open: decoded, not read (targets/kopp1920no594)
   Check first: Also checked 66118. No. 590 in the same reception ends 99872 and has a much longer body. Ledger and prior sweep checks yielded no matching eurou eaebk with 86118.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1920no594/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kopp1920no594/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kopp1920no594/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -120,7 +122,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (Latin letters, likely Russian in transliteration). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (Russian). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -141,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kopp1920no594/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11182&amp;target=catalogue+11182
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -157,12 +159,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> SALAMBO. Five-letter traffic with early groups eurou eaebk, indicator 86118. (https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=22; checked 2026-12-16 by Codex) <a href="https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=22" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> SALAMBO key 86 applied unchanged by Bryce Adams (issue #4807); the same Russian text as the first part of no. 686; decoded, not read, 10 of 18 words (targets/kopp1920no594, 29 Dec 2026).</p>
 
-
-<p><b>Status and prior art.</b> No matching reading for Viktor Kopp no. 594 found in the comparisons below.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> No matching reading for Viktor Kopp no. 594 found in the comparisons below.</p>
+<p><b>Outcome so far.</b> attempted, open: decoded, not read (targets/kopp1920no594)</p>
 <p><b>Check first.</b> Also checked 66118. No. 590 in the same reception ends 99872 and has a much longer body. Ledger and prior sweep checks yielded no matching eurou eaebk with 86118.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1920no594/NOTES.md" rel="noopener">targets/kopp1920no594/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kopp1920no594" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -185,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=bc347154"></script>
+<script src="catalogue-data.js?v=438f3d09"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

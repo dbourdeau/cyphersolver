@@ -6,8 +6,10 @@ Contributed by impossiblebearclaw (PR #1495, 8 Dec 2026): transcription, decode,
 
 **Extended 24 Dec 2026** with three Paris manuscripts in the same key (decision of the repository owner: one key, one entry). Two parts, counted apart:
 1. Wellcome MS Arabic 449, f. 1a: solution and transcription by impossiblebearclaw. 20 of 25 cipher words. Unchanged (`translation.md` still glosses the unidentified *rziqm* as "alchemical amalgam" and runs the blot together with *kuzut*; the page and `reading.md` give both as unread). `SHA256SUMS.txt` lists the current files of this part (NOTES, profile and replay refreshed 24 Dec 2026).
-2. BnF Arabe 2728, 2718 and 2702: read here with the known key. 151 of 193 cipher words. Section "Paris volumes" below; files in `paris/`.
-Together 171 of 218 cipher words (0.784).
+2. BnF Arabe 2728, 2718 and 2702: read here with the known key. 152 of 193 cipher words. Section "Paris volumes" below; files in `paris/`.
+Together 172 of 218 cipher words (0.789).
+
+State of BnF Arabe 2728: read since 29 December 2026 (73 of 76 cipher words, 96.1%). No reader of Arabic has checked it. The folder stays read in part.
 
 ## Manuscript & Provenance
 - **Repository:** London, Wellcome Collection, `MS Arabic 449` (`WMS Arabic 449`), f. 1a (IIIF manifest `b20297191`, image `0002`, left-hand page).
@@ -90,7 +92,7 @@ Brice Dudout had the ten-line block copied again by an AI agent that had not see
 ## Remaining gaps
 - `U_L03` pos 10 (`1` smudged ink blot `?`) and `L_ING1` glyphs `g1, g4, g6` (`3` low-contrast looped top strokes in `?مر?ي?ه`) (`blocker: illegible`): `4` of `110` full-page tokens cannot be read reliably from the native `6640 x 4586 px` scan.
 - `U_L01` (`نت`), `U_L02` (`رزيقم`), and `U_L03` to `U_L04` (`كوزوت`) - blocker: open-codes; the key is certain, but some signs of lines 2 to 4 are not (issue #4192), and the words are not identified (cover name, dialect spelling or a sign misread are all open; a post-#1505 25x check ruled out plain LTR `450` and confirmed `5. 4..` = `نت`, plausible scribal siglum such as *nuqilat* `نقلت`, and OpenITI/Arabic/Persian/Ottoman lexical checks returned `0` confirmed matches, keeping all three open at `20/25 = 0.80`). Left: a specialist reader of Arabic alchemical cover names and the printed lexica not online; the online lexica, OpenITI and the sign check are done. Reclassed from no-key-material in the round-23 review; closed as open-codes in the round-24 review.
-- Arabe 2728: two groups 5 1 1 5 (view 151; they stand where names are expected, "N ... from N"), and the words for "oven" (view 150) and "egg" (view 69) - blocker: open-codes; one place each, the dots of "oven" unclear, one digit too many in "egg"
+- Arabe 2728: two groups 5 1 1 5 (view 151; they stand where names are expected, "N ... from N"), and the word for "egg" (view 69) - blocker: open-codes; one place each, one digit too many in "egg"
 - Arabe 2718: twelve signs around a blot (view 93 right, `4. 5 6 4 1 1. 2. ? 6 3.. 1 2`) - blocker: illegible; the first seven are perhaps "with your favours" (bi-na'maik) with two digits wrong, the blot and the four after it give no word
 - Arabe 2702: coded titles of views 60, 73 right and 129, and a phrase on view 36 - blocker: open-codes; no dots (view 60: dots that do not follow the key), one occurrence each. View 73 (3 3 1 4 3) would spell "for lice" or "for killing", but the charm below is for protection and for freeing a "bound" man; nothing in the text supports either
 
@@ -114,7 +116,7 @@ Brice Dudout had the ten-line block copied again by an AI agent that had not see
 - `U_L07` pos 6 (`8`): single N-shaped `8` matching `L_ING2` pos 1; read: `ح` (`وحد`); checked: image, decode, transcription (`U_L07_vs_L_ING2_ha_20x.jpg`).
 - `L_ING1` glyphs `g1, g4, g6` (`?`): low-contrast/faint top strokes above bottom loops; read: `?` (unread); checked: image, decode, transcription (`L_ING1_7glyphs_20x.jpg`).
 - Arabe 2728 view 69 (`2 1 1. 8.. 5`); read: "egg", one digit too many; checked: image, decode; the same words stand in clear on views 102-103. Counted as a hole.
-- Arabe 2728 view 150 (`8. 2.. 5.`); read: "oven"; checked: image, decode; one or two dots under the 2. Counted as a hole.
+- Arabe 2728 view 150 (`8. 2.. 5.`); read: "oven"; checked: image, decode; two dots under the 2 on the enlarged native scan, set at a slant, the lower one beside the foot of the digit. A second reader (AI agent, 29 Dec 2026) who saw the row without key or word also counted two ("sure"). Counted as read since then: 73 of 76. A mark high above the 2 belongs to the line above or is stray (undecided); it does not change the count below. Work by Brice Dudout with Claude agents.
 - Arabe 2718 (19 of 359 signs) - read: the known formula or verse; checked: image, decode, the Quran text where it is a verse; the digit written differs, is missing or is extra. `paris/words_2718.tsv` lists the faults; the 18 words, and 8 more with a wrong dot, are marked in the reading.
 - Arabe 2718 view 93 left, "anything" (shay) - read: likely; checked: image, decode; all digits fit, the wording is not certain. Counted as a hole.
 - Arabe 2702 view 23, third 3 of line 6 and of line 9 - read: jim, for "intercourse"; checked: image, decode; the digit carries the dot of jim.

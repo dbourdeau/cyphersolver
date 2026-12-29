@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "target": "register_ivan1946",
+  "title": "Register of the Fallen Signed \"Іван\" (952 Names with Birthplaces in Cipher), 15 May 1945 – 15 July 1946 (ЦДВР acdvr-31-14-005, catalogue #13065)",
+  "documents": [
+    {
+      "id": "avr-28346-cat13065",
+      "read": "not read",
+      "shelfmark": "Centre for Research of the Liberation Movement (ЦДВР), Lviv, acdvr-31-14-005",
+      "date": "1 Aug 1946 (covering 15 May 1945 – 15 Jul 1946)",
+      "year": 1946,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "UPA/OUN (signed \"Іван\") -> UPA command",
+      "language": "Ukrainian",
+      "pages": 21,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Names/pseudonyms, birth years, education, ranks, and circumstances of death are in clear Ukrainian; the birthplace column ('Місце нар.') is enciphered."
+      },
+      "length": {
+        "tokens": 909,
+        "distinct": 33,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/28346",
+        "image_quality": "fair",
+        "notes": "Transcribed complete pages 1-6 (entries 001-172: all 118 rows with ciphered birthplaces, 135 cipher words, 909 letters) from enlarged crops of ЦДВР acdvr-31-14-005 (avr.org.ua record 28346); corrected in the PR review of 29 Dec 2026; pages 7-21 (entries 173-952) remain open."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Word-resetting period-8 Gronsfeld shift [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь, with ґ at index 4 and ь at index 32).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 33,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "found": "after reading",
+      "used": false,
+      "where": "D. Bourdeau noted the period-8 key [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet on 22 December 2026 in research/hunt_2026-12-22/ukraine_russia/held.json (catalogue #13065); this submission is an independent re-solution and partial transcription of complete pages 1-6."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026: inspected avr.org.ua record 28346, recovered the 33-letter Ukrainian alphabet (with ґ at index 4) and word-resetting period-8 key [2, 3, 4, 1, 2, 3, 2, 3], transcribed complete pages 1-6 (118 cipher rows / 135 words / 909 letters) letter by letter with clerical slips preserved, and built replay and 5,000-trial null controls."
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Cropped 2x left-column panels of complete pages 1-6 of avr.org.ua record 28346 (entries 001-172) and transcribed all 118 rows containing ciphered birthplaces (135 words, 909 letters) strictly letter by letter with clerical slips preserved.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "crib testing"
+      ],
+      "what": "Recovered the exact 33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь) and word-resetting period-8 shift [2, 3, 4, 1, 2, 3, 2, 3], decoding 40+ Galician villages across pages 1-6.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial period-8 digit key (0..9, z = 10.49, 0/5000) and 5,000-trial full-alphabet (0..32, z = 12.72, 0/5000) controls over all 118 rows on a disjoint Ukrainian character bigram LM.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "PR review of #4726 (AI agent): pages 1-6 compared with the scan; 62 rows corrected (Сілець, Кудрявці, Дальнич, Куликів and Кукизів now exact), words that are no known place put in brackets. 53 of 135 words exact.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Exact 33-letter Ukrainian alphabet (with ґ) and word-resetting period-8 shift [2, 3, 4, 1, 2, 3, 2, 3] recovered and applied to complete pages 1-6 (118 cipher rows, 135 cipher words, 909 letters: 53/135 = 39.3% exact words, 82 with a bracket); pages 7-21 (780 rows) remain open.",
+    "key_evidence": "Single period-8 shift over the 33-letter Ukrainian alphabet independently decrypts 40+ Galician villages across complete pages 1-6 matching the clear-text death/burial localities on the same sheets and passes two 5,000-trial null controls (z = 10.49 and z = 12.72, 0/5000).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md: 53 exact cipher words and 82 words with a bracket across 135 cipher words on complete pages 1-6 (pages 7-21 open)",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.3926,
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Pages 7-21 of the 952-entry register (entries 173-952, 780 rows)",
+        "blocker": "workable",
+        "detail": "The key [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet is known; row-by-row transcription of pages 7-21 remains to be completed."
+      },
+      {
+        "item": "Entries 933-936 on page 21",
+        "blocker": "illegible",
+        "detail": "Physical paper tear on the left margin of page 21 removes the birthplace column for 4 rows."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "avr-28346-cat13065",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "decoded, not read",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 135,
+        "holes": 82,
+        "summary": "Key recovery and complete pages 1-6 transcription (118 cipher rows / 135 cipher words / 909 letters) of the 952-entry UPA/OUN casualty register signed \"Іван\" (1945-1946), recovering 40+ Galician birthplaces under the 33-letter Ukrainian alphabet + period-8 shift [2, 3, 4, 1, 2, 3, 2, 3]; pages 7-21 remain open.",
+        "note": "Complete pages 1-6 (entries 001-172) transcribed letter by letter with clerical slips preserved (53/135 exact words, 82 bracketed); pages 7-21 remain open, so the 952-entry document is filed as 'not read' / 'decoded, not read'.",
+        "read_share": 0.3926
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13065 (avr.org.ua record 28346)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-22",
+        "source": "research/hunt_2026-12-22/ukraine_russia/held.json",
+        "published": false,
+        "note": "Noted the period-8 key [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet on 22 December 2026"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Independent re-solution and partial transcription: recovered the 33-letter Ukrainian alphabet (with ґ) and period-8 shift [2, 3, 4, 1, 2, 3, 2, 3], transcribed complete pages 1-6 (118 cipher rows, 135 words, 909 letters) letter by letter, and built replay and 5,000-trial null controls (with AI assistance (Gemini))"
+      }
+    ],
+    "first_break": false
+  }
+}

@@ -1,6 +1,6 @@
 # Coenraad van Beuningen to Gaspar Fagel, 23 May/2 June 1676
 
-Status: read in part. The full text of the letters of June, September and November 1674 is known from their period decipherments; the key alone gives 515 of the 547 cipher groups of 1674 (count below). The letter of June 1676 is read in part; **key recovered based on adjacent plaintext**. No earlier reading of
+Status: read in part. The full text of the letters of June, September and November 1674 is known from their period decipherments; the key alone gives 517 of the 547 cipher groups of 1674 (count below). The letter of June 1676 is read in part; **key recovered based on adjacent plaintext**. No earlier reading of
 this letter was found in the sources checked, and it has no contemporary decipherment. The extent is **PARTIAL**: the
 reading does not meet the repository's bar unconditionally.
 Decipherment by **Feyseel Nur (with Claude and Codex)**; added 5 October 2026.
@@ -166,7 +166,7 @@ without their letter are not. The values were partly taken from these same lette
 | June | 77 of 86 (0.895) | *Arlinton*, *invlgers*, *Whllhamson*, *taem*, G.120 (*generael*), 511 twice, 116, 130 |
 | 11 September | 97 of 103 (0.942) | 338, 511 twice, *afterblyven*, *ttil*, A.271 |
 | 17/27 November | 56 of 58 (0.966) | *trotestbnsche*, E.162 (*Co: van Engelants*) |
-| 27 November | 275 of 290 (0.948) | *desidereede*, *laer*, *Lociart*, *ol* twice, G.120 (*querelle*), *teie_s*, *ee_*, *ee_noghde*, S.338 (*strydende*), *geschiede*, *schrifse_yck*, *a_s*, T.171 (*favoriseren*; the key has *traverseren*), 86: (*t'*) |
+| 27 November | 277 of 290 (0.955), 275 before 29 December | *desidereede*, *laer*, *Lociart*, *ol* twice, G.120 (*querelle*), *teiels*, *eel*, *eelnoghde*, S.338 (*strydende*), *geschiede*, *schrifselyck*, T.171 (*favoriseren*; the key has *traverseren*) |
 | December | 10 of 10 | |
 
 O.123 in the December letter is **offensie**: inv. 248 scan 160L has "V.511. O.123.
@@ -187,8 +187,8 @@ nothing for 48. A thousand keys with the values shuffled inside each table give 
 limit: the agent that ran the test had already seen the clerk's copies at page size, but built neither the key nor its glosses.
 
 **What the letters add to the key.** `letters1674/key_1674.tsv` lists 216 codes and colon words with their witnesses, 104 of
-them without a value here before. `letters1674/letters_1674.tsv` gives eleven letter numbers that the table lacks:
-8 e, 11 y, 13 i, 16 and 17 o, 39 d, 43 f, 52 i, 54 k, 91 y, 93 w. The number 52 is **i**, not h as proposed in the
+them without a value here before. `letters1674/letters_1674.tsv` gives twelve letter numbers that the table lacks:
+8 e, 11 y, 13 i, 16 and 17 o, 39 d, 43 f, 52 i, 54 k, 91 y, 93 w, and since 29 December 60 l. The number 52 is **i**, not h as proposed in the
 WAINUT table: *die, hier, niet, is* (June), *is* (inv. 250 scan 103R). 51 stays **h**; the one place
 that wants i (*Williamson*, 27R) is the writer's slip. The 1676 letter does not use 52 and nothing in it changes.
 `letters1674/glosses_1675_77.tsv` adds 90 further values from glosses in inv. 248–250, found while looking for the codes the
@@ -236,8 +236,25 @@ python3 targets/beuningen1676/letters1674/check.py --before
 **Where the figures and the word differ.** The readings give the word; the decodes in `letters1674/decryption/` keep what
 the figures spell. June: *Arlinton*, *invlgers*, *h* (Heer), *Whllhamson*, *taem* (tael), *spreekt*, *dvs*. September: *ttil*
 (stil), *wt putten*, *afterblyven*. 17/27 November: *maestright*, *afbreck*, *trotestbnsche* (Protestantsche). 27 November:
-*desidereede*, *laer* (daer), *Lociart* (Lockhart), *ol* (om), *schrifse_yck*, and 60 for n in *een* and *d'een noch de andere*.
+*desidereede*, *laer* (daer), *Lociart* (Lockhart), *ol* (om), *schrifselyck*, and 60 for n in *een* and *d'een noch de andere*.
 In September 338 stands where the clerk first wrote *Religie*, then *propositie*, struck both and put *Staet* in the margin.
+
+**Two more groups of 27 November (29 Dec 2026, dudout with AI agents).** This completes Andrew Beling's work above; the
+transcription, the key and the reading are his. We looked again at the fifteen groups that the key did not give, on the
+archive's full-size images of scans 78 to 80. Two close, thirteen stay.
+
+- **60 is l.** The figure had no value. The words of the time show it twice in this letter, *als* {27,60,83} (79R.07) and
+  *schriftelycke* (79R.01), and the clerk's *Hellevoet* on inv. 249 scan 121R has it too (there read "60 or 58"). It is the last number of the l slot, 56 to 60;
+  m begins at 61. This gives *als*. In *een*, *d'een noch* and the group glossed *met* the 60 is just as clear on the page and
+  the word wants another letter, so these stay slips of the writer.
+- **80L.04 has 86', not 86:** (*van*). A raised apostrophe follows the figure, as after 87 on 79L.23 and 79R.15, where the word is
+  *t'*. So it is the letter 86, t, and the group gives *t'* ("t' geen daer tegens"), the word written above it.
+
+The other thirteen are written as they were transcribed. The letter of G.120 (*querelle*) on 79L.06 looks more like a q than the g's of the
+same page, but Q.120 would rest on this one gloss, so it stays open. The letter of 11 September was gone through in the same way:
+all six groups are written as transcribed, and its count does not change. A second AI agent copied the lines with these two signs, and
+others, from the image, without the key, the glosses or our reading. It read every 60 as 60, and after the 86 a raised apostrophe, with a colon or a
+comma below it that it could not tell apart. No person has checked the images.
 
 ## The 1676 letter, looked at again (25 Dec 2026)
 
@@ -278,7 +295,7 @@ Two of the words read have a figure that is doubtful on the image: G.270 (the la
 - A.271 (247 58R) - read: a271; checked: image, clerk's copy, decode (no value for A.271 before); evidence: an open a or o with a tail; the clerk writes *opiniatreren*, which is O.271 on 55R, so O is meant; not used for the key
 - 511, 116, 130, 338 without their letter (247 28L, 55R) - read: V.511, P.116, N.130, S.338; checked: image, clerk's copy, decode (the full codes give the clerk's words); evidence: the same words stand beside the full codes elsewhere
 - G.120 glossed *querelle* (247 79L.06) - read: q120; checked: image, gloss, decode (G.120 gives *geen*); evidence: this secretary writes G and Q alike, G.120 is *geen* elsewhere
-- 87,41,52,40,60,83 glossed *met* (247 79L) - read: as written; checked: image, gloss, decode (*teie_s*); evidence: the figures give t, e, i, e, no value for 60, s with the key, the gloss says *met*; read *tegens* (60 for 66 is this secretary's slip in *een* on the same page; 52 for a g is open); not used for the key
+- 87,41,52,40,60,83 glossed *met* (247 79L) - read: as written; checked: image, gloss, decode (*teiels*); evidence: the figures give t, e, i, e, l, s with the key, the gloss says *met*; read *tegens* (60 for 66 is this secretary's slip in *een* on the same page; 52 for a g is open); not used for the key
 - P.169, glossed *parlement* (247 83R) - read: p169; checked: image, gloss, decode; evidence: P.169 is glossed *parlement* on inv. 250 scan 305R too, although the word is usually P.116
 
 - M.161 (1676 letter, 131R.19) - read: *mede*, as published; checked: image, decode, blind reading; evidence: one agent read the glosses as *meer* on inv. 248 scans 214R (twice), 311R (three times), 312R and inv. 250 scan 105R, which would give "meer proeven ... als woorden ende parolen"; the blind reader read neither word (*midelen* on five crops, *vreeden* and *vreden* on 214R), low confidence throughout; open

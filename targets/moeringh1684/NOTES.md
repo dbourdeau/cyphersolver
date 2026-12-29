@@ -26,7 +26,7 @@ The key is rebuilt; no key sheet survives. This project built it on 23 December 
 
 - [geen], [geweten] and [heeft] rest on the sense and stay in brackets.
 - *Alefelt* is Count Frederik Ahlefeldt (contributor).
-- **Clear text.** The clear Dutch is the contributor’s copy. The review doubts three places: *beter faveur te wacken* on scan 355_0002 looks like other words (left open here), the date *11* on scan 355_0102 looks like 18, and *vergaende* on scan 358_0064 may be a longer word.
+- **Clear text.** The clear Dutch is the contributor’s copy. Three places were read again on 2026-12-29 by the contributor (issue #4770) and by the review on the scans, with the same result: *beter slaecks te raecken* on scan 355_0002 (was *beter faveur te wacken*), *den 18 deser* on scan 355_0102 (was *11*), and *vertgaende* on scan 358_0064 (was *vergaende*), which has one letter more than *vergaende* between *r* and *g*, probably a *t*; the sense is “far-going”. The letters of *slaecks* are clear. Its sense here, “to get on a better footing”, is the contributor’s proposal and was not checked in a dictionary. The cipher words and their count do not change.
 
 `python decode.py` writes `decryption.txt` and counts the words.
 

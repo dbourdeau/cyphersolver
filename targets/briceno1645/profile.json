@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "target": "briceno1645",
+ "title": "Philip IV to Antonio Briceño Ronquillo, Madrid, 31 December 1645 (AHNOB OSUNA,CT.7,D.17)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "AHNOB, OSUNA,CT.7,D.17(1-3), PARES 3939447, view 2",
+   "date": "31 December 1645",
+   "year": 1645,
+   "country": "Spain",
+   "route": "Philip IV -> Antonio Briceño Ronquillo",
+   "places": {
+    "from": "Madrid",
+    "to": "Rome"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 329,
+    "distinct": 76,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939447",
+    "image_quality": "good",
+    "notes": "Reader A of two blind model readers. Lines 1-3 compared with a published crop in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Written syllables stand for syllables with the same vowel and another consonant; two-figure numbers in rows of five for consonant and vowel; low numbers and single letters for letters; a few signs for words.",
+  "symbol_kind": "digits and letters",
+  "word_division": "none",
+  "distinct_symbols": 76,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "A decipherment of the time, view 3 of the same unit.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Carlos Ortega directed the work and posted it (issue #4892); no person has checked the signs.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two blind copies of the cipher (329 and 357 signs), one copy of the decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: the two tables of cardenas1650, unchanged: 0.19 and 0.14 of the lettering, shuffled up to 0.32.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: a table drawn from the first half gives 0.545 of the second half; threshold 0.465 saved first, shuffled at most 0.365.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: table by hand from the whole letter and its decipherment, 0.941.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: K1 and K2 of the Rome embassy and other key files of the same years: none over 0.24.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Review: the syllables the contributor thought skipped are in reader A's copy (lo = do, le = de, li = di); 0.972.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The table was rebuilt from the decipherment of the time in the same unit.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "A table from the first half gives 0.545 of the lettering of the second half, shuffled at most 0.365 (contributor). The full table has no held-out test.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "fraction_read": 0.966,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 115 of 119 words come from the signs with key.tsv; the 4 others are in square brackets.",
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The text is known from the time; the held-out test is in NOTES.md."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "The letter, the transcriptions, the table and the tests, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4892"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The decipherment of the time.",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939447"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "one sign each in desconfianza, remitiros, intencion and the last word",
+    "blocker": "workable",
+    "detail": "look at lines 5, 9, 12 and 17 on the scan"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Philip IV to Briceño Ronquillo, 31 December 1645",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "period_text.txt",
+    "state": "read",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 119,
+    "holes": 4,
+    "read_share": 0.966,
+    "floor_used": false,
+    "summary": "The king sends a paper found on a French minister captured in Flanders, so that Briceño may show the Pope that the French refuse peace.",
+    "note": "The whole text is known from the decipherment of the time.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4892 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected Spanish from beginning to end. Only lines 1-3 were compared with an image."
+    }
+   }
+  ]
+ }
+}

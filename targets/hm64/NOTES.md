@@ -55,6 +55,16 @@ The first list (9 Dec 2026, `transcription.txt` and `dudout/`) is kept as it was
 
 Pages 50r, 111r, 143r and 163r were compared with the Huntington images. The signs of the new sure words are as given. On f. 111r the first 6 is joined to the S and the i of "-ing" is not written. The 4 of "maris" is not clear.
 
+## The four open words read again (29 Dec 2026)
+
+Brice Dudout, with Claude, looked at the four open words on the full-size images, about 5,800 x 7,200 px (issue #4881). No word changes: 20 of 24 sure, 4 holes. With *swewenge* accepted it would be 21 of 24 and 3 holes, still over the short-text floor.
+
+- f. 50r b: the sign in *maris* is a spiral without a tail or foot. It does not look like the scribe's 4, so the word rests on its sense.
+- f. 111r b: the 4 of *swiv[i]ng* is the same as a plain 4 two lines below, and both 6 are clear. There is no sign for the second i.
+- f. 143r a: t or l; a stroke from the line above touches the sign.
+
+One model reader, who knew the proposed words. The volume was not searched again for other words.
+
 ## Prior art
 
 The Huntington's Verso commentary says that f. 163r swaps vowels for numbers; it has no table and no reading. The catalogue lists folios only. Not seen: Hanna's handlist, eTK/eVK, the printed Dutschke catalogue.
@@ -64,13 +74,13 @@ The Huntington's Verso commentary says that f. 163r swaps vowels for numbers; it
 - f. 143r a, `B 2 ? d r y` - blocker: illegible; one crossed stroke, t or l
 - f. 111r b, swiv[i]ng - blocker: too-short; one i is not written
 - f. 50r a, swewenge - blocker: too-short; every sign has a value, but the spelling with e is not found elsewhere
-- f. 50r b, maris - blocker: workable; the 4 needs a larger image
+- f. 50r b, maris - blocker: illegible; on the full-size image the sign is a spiral without a tail or foot and does not look like the scribe's 4 (Brice Dudout, 29 Dec 2026)
 - words with only a 4 may have been missed in the page sweep, because the 4 looks like an e - blocker: workable
 
 ## Open avenues
 
 - A second sweep of the volume for words with the looped 4.
-- The largest image of f. 50r column b, line 1, and of f. 143r column a, line 2.
+- *swewenge* or *sweving* in other Middle English texts, and a clear parallel of the urine list for *maris*.
 
 ## Escalation
 
@@ -83,8 +93,8 @@ The Huntington's Verso commentary says that f. 163r swaps vowels for numbers; it
 
 ## Transcription doubts
 
-- f. 50r b, `M ɲ R 4 S` - read: maris {probable}; checked: image, decode; small loop without a clear tail
-- f. 111r b, `S 6 6 4 6 N g` - read: swiv[i]ng {probable}; checked: image, decode; first 6 partly hidden, no sign for the second i
+- f. 50r b, `M ɲ R 4 S` - read: maris {probable}; checked: image, decode; a spiral without a tail or foot on the full-size image (29 Dec 2026)
+- f. 111r b, `S 6 6 4 6 N g` - read: swiv[i]ng {probable}; checked: image, decode; both 6 clear on the full-size image (29 Dec 2026), no sign for the second i
 - f. 143r a, `B 2 ? d r y` - read: open; checked: image, decode; crossed stroke, t or l
 
 ## Credit
