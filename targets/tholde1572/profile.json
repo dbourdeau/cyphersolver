@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "tholde1572",
+ "title": "Konrad Thölde's 1572 alchemical and medical cipher recipes (Universitätsbibliothek Marburg, Mscr. 25)",
+ "documents": [
+  {
+   "id": "Marburg_Mscr25_1572",
+   "read": "read",
+   "shelfmark": "Marburg, Universitätsbibliothek Marburg, Mscr. 25, ff. 1r, 4r, 4v, 18v, 19r, 19v, 63v, 64r, 64v, 120v",
+   "date": "1572",
+   "year": 1572,
+   "country": "Holy Roman Empire (Germany)",
+   "route": "Private alchemical and medical recipe notebook (from C. Tholde, 1572)",
+   "places": {
+    "from": "Germany (Hesse / Thuringia)",
+    "to": "Germany (Marburg)"
+   },
+   "language": "Latin",
+   "pages": 10,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No contemporary decipherment of the 42 cipher words; an 18th-century hand pasted a 19-sign key slip ('Chiffre dieses Ms.') onto the inside front cover (ubmr_Ms_25_0004)."
+   },
+   "length": {
+    "tokens": 251,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiv.ub.uni-marburg.de/eb/2022/0015/manifest.json",
+    "image_quality": "good",
+    "notes": "Ink-first transcription of all 42 cipher words (251 tokens, 18 distinct signs + 3 obscured interior signs in W41) from 1400 px public UB Marburg IIIF scans and 2x-3x zoom crops."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "19-sign monoalphabetic substitution alphabet concealing key Latin and Early New High German alchemical, metallurgical, and medical ingredients across ten folios, accompanied by an 18th-century pasted key slip on the inside front cover.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading of the 42 enciphered notebook words was found in print or in Sirka Heyne's 2002 Marburg catalogue (pp. 113-116, which prints '[folgt chiffriertes Wort]' and '[Ingredienz in Geheimschrift]'). An 18th-century pasted cover slip ('Chiffre dieses Ms.', ubmr_Ms_25_0004) gives all 19 signs accurately (leaving Q. blank above it and placing S15-S19 directly above R., S, T., U., V.)."
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling set the task and rules; AI agents located Mscr. 25 via Handschriftenportal, transcribed the 18th-century pasted cover slip ('Chiffre dieses Ms.') and all 42 cipher words from UB Marburg IIIF scans, applied the archival key to decode 41/42 words, and ran decode, control, replay, and statistical checks. No person has checked the scans or reading.",
+  "tools": [
+   "targets/tholde1572/decode.py",
+   "targets/tholde1572/control.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Transcribed the 19-sign key ('Chiffre dieses Ms.') from the 18th-century paper slip pasted onto the inside front cover (ubmr_Ms_25_0004): upper row A-P (14 signs) and lower row leaving Q. blank above it and placing S15-S19 directly above R., S, T., U., V.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 42 substitution-cipher words (251 tokens, 18 distinct signs) across 10 folios of UB Marburg Mscr. 25 from public UB Marburg IIIF scans and zoom crops; verified f. 118v carries magical karacteres rather than substitution cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the 18th-century cover-slip key directly to all 42 cipher words across 10 folios, reading 41/42 words exact (97.6%) with 1 hole (W41 on f. 64v, obscured by a descender), verified by permutation control and statistical validation.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "not applicable",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "An 18th-century paper slip ('Chiffre dieses Ms.', ubmr_Ms_25_0004) pasted onto the inside front cover gives all 19 signs accurately (leaving Q. blank above it and placing S15-S19 directly above R., S, T., U., V.); applied directly to all 42 enciphered notebook words (no earlier reading found in print or in Heyne 2002).",
+  "key_file": "key.tsv",
+  "key_evidence": "All 19 signs are attested on the 18th-century pasted cover slip (ubmr_Ms_25_0004). Of the 18 signs used in the 42 cipher words, 15 appear across multiple words and 3 occur in one word each -- S02 (b, W21 elabores), S06 (f, W08 fer[rum]), and S08 (h, W42 meratich) -- all attested on the cover slip and fitting their Latin/German recipe words; S04 (d) appears on the slip only.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.976,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 41 of 42 cipher words exact (97.6%), 1 hole (W41 on f. 64v, informant name sta[###]t obscured by descender from line above).",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "18th-century pasted cover slip ('Chiffre dieses Ms.', ubmr_Ms_25_0004) on the inside front cover of UB Marburg Mscr. 25 giving all 19 signs."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located UB Marburg Mscr. 25 (1572, Konrad Thölde) via Handschriftenportal."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: transcribed the 18th-century cover slip and all 42 cipher words (251 tokens) across 10 folios and applied the archival key to read 41/42 words (97.6%), with replay and control checks."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "W41 (f. 64v informant name sta[###]t)",
+    "blocker": "illegible",
+    "detail": "Three interior signs after 'hab ich vom' are crossed by a descender from 'geschrib[en]' on the line above."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "Marburg_Mscr25_1572",
+    "label": "UB Marburg Mscr. 25 cipher passages (1572, 10 folios)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.976,
+    "cipher_words": 42,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "42 enciphered ingredients and one informant note across ten folios of Konrad Thölde's 1572 alchemical, metallurgical, and medical recipe book (vitriol, saltpeter, silver, copper, lead, quicksilver, blood, pig's blood, tile powder, saliva, white and black hellebore, egg white, vinegar, nutmeg, galangal, glowing iron, live coals, glass, salt, and horseradish for kidney stones)."
+   }
+  ],
+  "notes": "No image in the repository; public UB Marburg IIIF scans (CC0 / Public Domain) are linked in sources.tsv.",
+  "validation": {
+   "date": "2026-12-29",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 248,
+   "types": 18,
+   "tokens_per_type": 13.78,
+   "score": -2.744,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.057,
+     "sd": 0.596,
+     "max": -4.577,
+     "z": 5.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.563,
+     "sd": 0.137,
+     "max": -3.335,
+     "z": 6.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.924,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.744; polyphony 0.0; 3 unread tokens left out; annealer on real text reached -2.924"
+  }
+ }
+}
