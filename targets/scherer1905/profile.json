@@ -116,10 +116,11 @@
    "scripts/replay.py"
   ],
   "models": [
-   "unknown"
+   "unknown",
+   "Google Gemini in Antigravity (independent blind verification of all eight CEHM images and replay audit, 29 Dec 2026)"
   ],
   "first_date": "2026-12-16",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -178,6 +179,16 @@
    "kind": "verification",
    "what": "10826 compared again with the two CEHM images (AI agent): no difference. scripts/decrypt.py writes the unedited decryptions of both telegrams.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against fresh downloads of all eight CEHM viewer JPEGs (CDLIV.2a.1905.9.44 pp. 1-3, CDLIV.2a.1906.8.150 pp. 1-2, CDLIV.2a.1906.8.149 pp. 1-3): confirmed transcription.txt word for word, all 42 key.tsv entries across both translation sheets and the Spanish draft (noting schubkever and Seisillo with e-crossbar on T149), and reproduced scripts/replay.py cleanly (6/15 + 14/14 = 20/29 = 0.690).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -211,7 +222,8 @@
   "fraction_read_source": "scripts/replay.py on codewords_10826.txt and codewords_10827.txt: code words with a value, 6/15 and 14/14 = 20/29. Pooled on purpose, as the lower figure: 10826 is decoded, not read, and would otherwise drop out and leave 1.0.",
   "verification": [
    "contemporary decipherment",
-   "independent clear copy"
+   "independent clear copy",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -241,6 +253,12 @@
     "role": "new cipher",
     "note": "catalogue 10826 and 10827, with the pointer to record 232610 and two of its values (vetting with Codex)",
     "date": "2026-12-16"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "independent blind verification of all eight CEHM scans (10826, 10827, T150, Spanish draft, T149) and reproduction of scripts/replay.py (with Gemini in Antigravity)",
+    "date": "2026-12-29"
    }
   ],
   "texts": [
