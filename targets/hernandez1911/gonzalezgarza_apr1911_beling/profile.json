@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "hernandez1911/gonzalezgarza_apr1911_beling",
+ "title": "Federico González Garza (El Paso) to Braulio Hernández (Ojinaga), 9 April 1911 (CEHM-Carso CMXV.15.1493.1): bare letter read with the Hernández swap card (addition to hernandez1911)",
+ "documents": [
+  {
+   "id": "CMXV.15.1493.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo CMXV (Archivo Federico González Garza), CMXV.15.1493.1 (record 9020)",
+   "date": "9 April 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Federico González Garza -> Braulio Hernández",
+   "places": {
+    "from": "El Paso, Texas",
+    "to": "Ojinaga, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "Bare ciphertext on page 1 of the typed letter; no pencil gloss or contemporary decipherment on either page. The CEHM online catalogue synopsis for record 9020 supplies bracketed names ([Venustiano Carranza], [Coahuila], [Ojinaga, Chihuahua]) without identifying the cipher or key."
+   },
+   "length": {
+    "tokens": 41,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/15/1493/1/CMXV.15.1493.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from a high-resolution cropped JPEG of page 1 of the CEHM-Carso public scan; all 41 cipher letters across 5 words are sharp."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Hernández five-pair reciprocal vowel-consonant swap card (a<->l, e<->n, i<->r, o<->s, u<->t; all other letters unchanged) from targets/hernandez1911/key.tsv, applied unchanged to a bare letter of 9 April 1911.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "The Hernández swap card (CMXV.16.1557.1, scan 16) was applied in targets/hernandez1911 by William Echols (9 November 2026). The CEHM catalogue card 9020 synopsis bracket-identifies [Venustiano Carranza], [Coahuila], and [Ojinaga, Chihuahua] without naming the cipher or key; CMXV.15.1493.1 itself was not previously transcribed or read in the repository."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents located CMXV.15.1493.1, transcribed all 41 cipher letters from the scan, applied targets/hernandez1911/key.tsv unchanged, and verified replay. No person has checked the scan or reading.",
+  "tools": [
+   "targets/hernandez1911/gonzalezgarza_apr1911_beling/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 41 bare cipher letters (5 words) on page 1 of CMXV.15.1493.1 directly from a zoomed crop of the CEHM-Carso public scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the archive Hernández swap card (targets/hernandez1911/key.tsv) unchanged: 41/41 letters and 5/5 cipher words decode exact (Venustiano, Carransa, Coahuila, Ojinaga, Carransa).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "not applicable",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applies the archive Hernández swap card (CMXV.16.1557.1, scan 16; targets/hernandez1911/key.tsv) unchanged to five bare cipher words in a typed letter of 9 April 1911 (41/41 letters exact). The CEHM catalogue synopsis for record 9020 already inferred the names in brackets without citing the cipher or key.",
+  "key_file": "key.tsv",
+  "key_evidence": "All 41 cipher letters decode verbatim under the archive Hernández swap card with zero repairs and fit the surrounding Spanish text.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 5 of 5 cipher words (41 of 41 letters, 100.0%) exact from key.tsv; image-only count 5/5.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 41,
+   "types": 15,
+   "tokens_per_type": 2.73,
+   "score": -2.802,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "41 cipher letters (38 scored letters, proper names), below the 80-letter standalone language-model validation threshold; the key is the archive's own card in targets/hernandez1911."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "echols",
+    "role": "key or decipherment used",
+    "date": "2026-11-09",
+    "source": "targets/hernandez1911",
+    "note": "Applied the archive Hernández swap card (CMXV.16.1557.1, scan 16) in targets/hernandez1911."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located bare letter CMXV.15.1493.1 (9 April 1911), transcribed all 41 cipher letters from the scan, applied the Hernández swap card, and verified replay."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Text length 41 cipher letters (below 80-letter standalone validation threshold)",
+    "blocker": "too-short",
+    "detail": "The key is the archive's own Hernández card (CMXV.16.1557.1, scan 16)."
+   },
+   {
+    "item": "Printed editions (Narváez 2011/2019, Madero/Carranza papers) not checked",
+    "blocker": "needs-physical-access",
+    "detail": "Could establish whether the letter appeared in print."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "CMXV.15.1493.1",
+    "reading_review": {"grade": "A", "by": "PR review of #5152 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Every word completes its clear sentence."},
+    "label": "CMXV.15.1493.1, 9 April 1911 (Hernández swap card)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Federico González Garza writes from El Paso to Braulio Hernández at Ojinaga relaying word from Gustavo A. Madero that Venustiano Carranza plans to enter Coahuila via Ojinaga and needs a 30-man escort from Colonel Sánchez."
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scans are linked in sources.tsv."
+ }
+}

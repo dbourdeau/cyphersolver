@@ -1,6 +1,6 @@
 # martinez1876: General Pedro Martínez, Tamaulipas, to the Minister of War, 23–28 October 1876 (Catalogue #13041)
 
-Status: **in progress** (read in part: 71 of 100 cipher words = 71.0% exact, 29 words with a corrected or supplied letter; the start and the end of telegram 5 do not read; 5,000-trial Spanish trigram permutation control: `Z = +13.91`, `0/5000`).
+Status: **in progress** (read in part: 71 of 100 cipher words = 71.0% exact, 29 words with a corrected or supplied letter; the start and the end of telegram 5 do not read; 5,000-trial Spanish trigram permutation control: `Z = +7.32`, `0/5000`).
 
 **Not a first break (`first_break: false`).** Daniel Bourdeau (23 December 2026) recovered this key from the ciphertext and noted a draft reading in `research/hunt_2026-12-23/mexico3/held.json`. The work in this folder was done without it.
 
@@ -19,10 +19,10 @@ Status: **in progress** (read in part: 71 of 100 cipher words = 71.0% exact, 29 
 - Telegram 5 (`pp. 200–201`, L10–L17) contains heavier telegraph transmission garbles at the beginning (`L10`) and end (`L15–L17`), all explicitly bracketed in `reading.md`, while the central operational clauses (*"interesante que era a operar al ataque de Tula y contestó que no tenía orden del Gobernador; le manifesté que volviera a ir a operar al Valle"*) decode verbatim.
 
 ## Statistical Control (`control.py`)
-- 5,000 random permutations of the 23 plaintext values in `key.tsv` evaluated on the 399 mapped tokens of `#13041`: real = `-9.2012`, null = `-9.7888 ± 0.0422` (max `-9.5909`), **`Z = +13.91`**, **`0/5000`** (`p < 0.00020`).
+- 5,000 random permutations of the 23 plaintext values in `key.tsv` evaluated on the 398 mapped tokens of `#13041` (`es.json.gz`): real = `-8.4553`, null = `-12.0441 ± 0.4905` (max `-10.1739`), **`Z = +7.32`**, **`0/5000`** (`p < 0.00020`).
 
 ## Remaining gaps
-- start and end of telegram 5 (L10-L12, L15-L17) - blocker: workable; garbled by the telegraph; four signs on p. 200 differ from the transcription (line 4 `z t z v f`, line 11 `f x p c á p x á v`, line 12 `v z v 2`, line 13 end `r v d`)
+- start and end of telegram 5 (L10-L12, L15-L17) - blocker: workable; garbled by the telegraph (the four p. 200 signs flagged in PR #4708 review were re-checked at 300 dpi and corrected to match the ink verbatim: line 4 `z t z v f`, line 11 `f x p c a p x a v` [written `á`], line 12 `v z v 2`, line 13 end `r v d`)
 - 29 words with a corrected letter - blocker: workable; compare each with the scan, without the key
 
 ## Escalation

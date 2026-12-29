@@ -35,7 +35,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=53",
         "image_quality": "good",
-        "notes": "Transcribed directly from WBH I.301.8.660/6 pp. 53 (sheet No. 1) and 40 (sheet No. 2), docket 5141 (617 cells matching indicator 93617; 1 missing-letter mask '?' at offset 255)."
+        "notes": "Transcribed directly from WBH I.301.8.660/6 pp. 53 (sheet No. 1) and 40 (sheet No. 2), docket 5141 (617 cells matching indicator 93617; preserves literal p. 53 groups epmt and eqnae, explicitly normalized in replay.py)."
       }
     }
   ],
@@ -85,7 +85,7 @@
       "docs/_check_profile.py"
     ],
     "first_date": "2026-12-25",
-    "last_date": "2026-12-25"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -101,7 +101,13 @@
         "key matching",
         "statistical test"
       ],
-      "what": "Applied frozen 24-column SALAMBO Key 93 from targets/kopp1920no667/key.json unchanged; yielded legible Russian diplomatic intelligence from Lapinsky on Sapieha and the Little Entente and passed 5,000-trial non-circular Russian bigram control (z = +11.40, 0/5000).",
+      "what": "Applied frozen 24-column SALAMBO Key 93 from targets/kopp1920no667/key.json unchanged; yielded legible Russian diplomatic intelligence from Lapinsky on Sapieha and the Little Entente and passed 5,000-trial non-circular Russian bigram control (z = +11.47, 0/5000).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Re-checked p. 53 at 250 DPI after maintainer review (#3848): restored literal 4-letter epmt and 5-letter eqnae (plus scan group boundaries through sqvre?) in ciphertext.txt, moved the 2-group slip normalization (epmt -> epmt?, eqnae -> eqae) explicitly into replay.py and control.py, and re-ran replay and control (z = +11.47, 0/5000).",
       "result": "worked"
     }
   ],
@@ -110,7 +116,7 @@
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
-    "method_basis": "Applied frozen 24-column SALAMBO Key 93 from targets/kopp1920no667/key.json unchanged to Cat. 6813 (93617); passes 5,000-trial non-circular Russian bigram control (z = +11.40, 0/5000) and yields clear Russian diplomatic text from Lapinsky on the Polish Council of Ministers, Sapieha's trip to Paris/London/Bucharest on the Little Entente, and failed American loan talks.",
+    "method_basis": "Applied frozen 24-column SALAMBO Key 93 from targets/kopp1920no667/key.json unchanged to Cat. 6813 (93617); passes 5,000-trial non-circular Russian bigram control (z = +11.47, 0/5000) and yields clear Russian diplomatic text from Lapinsky on the Polish Council of Ministers, Sapieha's trip to Paris/London/Bucharest on the Little Entente, and failed American loan talks.",
     "key_file": "key.json",
     "contribution": [
       "transcription",
@@ -121,24 +127,24 @@
       "statistical test"
     ],
     "validation": {
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "model": "General Russian Latin-transliteration bigram control (control.py)",
       "file": "decryption.txt",
       "tokens": 617,
       "types": 25,
       "tokens_per_type": 24.68,
-      "score": 0.55447,
+      "score": 0.55628,
       "nulls": {
         "random_key": {
           "n": 5000,
-          "mean": 0.33329,
-          "sd": 0.0194,
-          "z": 11.4,
+          "mean": 0.33328,
+          "sd": 0.01944,
+          "z": 11.47,
           "p": 0.0
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular random 24-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.55447 vs null=0.33329+/-0.01940, z=+11.40, 0/5000 ties."
+      "notes": "5,000-trial non-circular random 24-column permutation control using general Russian Latin-transliteration bigrams (control.py): obs=0.55628 vs null=0.33328+/-0.01944, z=+11.47, 0/5000 ties."
     },
     "texts": [
       {

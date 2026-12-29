@@ -4,4 +4,4 @@
 
 **Deciphered Russian text (in English translation):**
 
-> [... to Yudin.] ... [concerning ...] [I leave] to the Prisoners-of-War Commission, in view of the influx of [such prisoners]. [Jointly with] the Executive Committee (*ispolkom*), a [commission] [is being organized for] the registration of [prisoners] and refugees of [Crimea], [under] the direction of the [department]. I await [instructions]. *(No. 10. 19 November 1920.)*
+> [... to Yudin.] ... [concerning ...] [I leave] to the Prisoners-of-War Commission, in view of the influx of [such prisoners]. [Jointly with] the Executive Committee (*ispolkom*), a [commission] [is being organized for] the registration of [prisoners] and [refugees] of [Crimea], [under the direction] of the [department]. I await instructions. *(No. 10. 19 November 1920.)*

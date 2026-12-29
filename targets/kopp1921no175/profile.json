@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 103 groups from I_301_8_660_4.pdf pp. 70-71, aligned 25-group counters and dual SWET decimal indicators, applied refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090) with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-25"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -134,7 +134,7 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090); 53 of 64 cipher words are exact (82.81%, 216/236 scored pairs exact = 91.5%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with refined 22-column SWET Order 090r (the 090b order of no. 590 in issue #3005) permutation [20, 16, 9, 11, 5, 13, 2, 21, 12, 17, 8, 1, 10, 15, 19, 0, 14, 4, 6, 7, 3, 18] (exchanging columns 3 and 7 from Order 090); 54 of 64 cipher words are exact (84.38%, 217/236 scored pairs exact = 91.9%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered",
@@ -148,9 +148,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (53/64 exact words = 82.8%, 216/236 exact pairs = 91.5%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (54/64 exact words = 84.4%, 217/236 exact pairs = 91.9%, 0.0% unmarked, reproduces), after 250 DPI scan re-verification (29 Dec 2026)."
     },
     "credits": [
       {
@@ -184,15 +184,15 @@
     ],
     "gaps": [
       {
-        "item": "11 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "item": "10 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 70-71 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.8281,
+    "fraction_read": 0.8438,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 53 of 64 cipher words exact (82.81%), 10 marked, 1 unread, 0 unmarked (216/236 scored pairs exact = 91.5%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 250 DPI scan re-verification (29 Dec 2026): 54 of 64 cipher words exact (84.38%), 9 marked, 1 unread, 0 unmarked (217/236 scored pairs exact = 91.9%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -214,11 +214,11 @@
           "by": "PR review of #3095 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
           "date": "2026-12-25",
-          "note": "Connected text on Zinoviev's advice on Rákosi and Alpári. 53 of 64 words exact, the rest repaired in brackets."
+          "note": "Connected text on Zinoviev's advice on Rákosi and Alpári. 54 of 64 words exact, the rest repaired in brackets."
         },
-        "read_share": 0.828125,
+        "read_share": 0.84375,
         "cipher_words": 64,
-        "holes": 11,
+        "holes": 10,
         "summary": "Confirmed signed by Lev Karakhan (Nr 2092, resolving the catalogue's tentative attribution), this Moscow-to-Berlin SWET wire relays an urgent Comintern directive from Chairman Grigory Zinoviev to Comrade Thomas (Jacob Reich) ahead of the May 14–16, 1921 Founding Congress of the Communist Party of Czechoslovakia: because Comintern emissaries Mátyás Rákosi and Gyula Alpári had alienated Czech leaders Alois Muna, Břetislav Hula, and Antonín Zápotocký, the Small Bureau proposes keeping Rákosi and Alpári away from Czechoslovakia and sending the Spanish delegate or Paul Werner (Paul Frölich) instead so as to win a congress majority even at the cost of major personal concessions."
       }
     ]

@@ -38,7 +38,7 @@ The outcome tells you what evidence made the reading possible. An existing decip
 can yield a complete reading without anyone recovering a new key.
 
 - [Browse all results](RESULTS.md) or [download the underlying records](results.json).
-- [Explore twenty highlights](https://cyphersolver.com/highlights.html) or [compare results by difficulty](SOLVED_RANKING.md).
+- [Explore forty highlights](https://cyphersolver.com/highlights.html) or [compare results by difficulty](SOLVED_RANKING.md).
 - [See what the AI contributed](SOLVED_CATALOGUE.md) and check the sources for each finding.
 
 ## Reproduce a reading

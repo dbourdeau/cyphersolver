@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "target": "papadopoulos1867",
+ "title": "Macedonian Committee Greek nomenclator and Cardan grille key sheet (Academy of Athens, Grigorios Papadopoulos Archive, item 170696)",
+ "documents": [
+  {
+   "id": "170696",
+   "read": "not applicable",
+   "shelfmark": "Academy of Athens, Archive of Grigorios Papadopoulos, Macedonian Committee, A05.F06.049 (item 170696)",
+   "date": "undated (c. 1866-1868, from dated Macedonian Committee letters in folder A05.F06)",
+   "year": 1867,
+   "country": "Greece",
+   "route": "Macedonian Committee key sheet and Cardan grille template (no individual message)",
+   "language": "Greek",
+   "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Period key sheet with its own Cardan grille worked transmission example of rows 1-15.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 51,
+    "unit": "code groups",
+    "measured": true,
+    "file": "key.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academy of Athens Digital Library open PDF (digitallibrary.academyofathens.gr/archive/item/170696), rendered locally for study",
+    "corrections": 5,
+    "image_quality": "good",
+    "notes": "51-row table transcribed and independently audited by a second AI agent; 50 of 51 rows read cleanly, 1 unassigned reserve row (row 46) unclear."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "transposition"
+  ],
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 51,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "doubled_letters": "unknown",
+  "sibling_key": "none",
+  "summary": "51-row Greek nomenclator (20 fifty-step numeric ranges from 1-50 to 950-1000 sharing their endpoint multiples of 50, 13 assigned semantic cover-word categories, 18 reserve categories) paired with a 10-row Cardan grille stencil concealing rows 1-15 inside a cover letter."
+ },
+ "conditions": {
+  "attack": "key from archive",
+  "human_role": "Andrew Beling directed the Academy of Athens screen and verification workflow; AI agents transcribed and audited the 51-row table and Cardan grille.",
+  "tools": [
+   "docs/_check_profile.py",
+   "docs/_check_terms.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "gemini"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period key sheet and Cardan grille template in Academy of Athens item 170696; no prior published edition found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Downloaded public 5-page PDF of item 170696 from digitallibrary.academyofathens.gr.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 51 rows of the nomenclator (pp. 1-2) and inspected the 10-row Cardan grille stencil and transmission sheets (pp. 3-5).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Independent audit of all 51 rows by a separate AI agent confirmed all 20 numeric ranges (1-50 through 950-1000, sharing endpoint multiples of 50), settled rows 9, 14, 24, 38, 47, 50, and marked row 46 as unresolved.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Searched Academy of Athens repository and all upstream targets for Macedonian Committee ciphertexts matching this codebook; none located.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "recovered",
+  "method": "not applicable",
+  "method_basis": "Period key sheet (51-row nomenclator) with its own 10-row Cardan grille transmission example; no unknown ciphertext read.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Period key sheet and worked Cardan grille template; no unknown ciphertext message is read."
+  },
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Row 46 reserve semantic category",
+    "blocker": "illegible",
+    "detail": "A ~6-letter word beginning with σ between ἰατρικά and πετηνῶν could not be read securely on the available scan."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Macedonian Committee period codebook and Cardan grille template (Archive of Grigorios Papadopoulos, A05.F06.049, c. 1866-1868)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "found item 170696 in the Academy of Athens digital repository, transcribed the 51-row table and verified the Cardan grille with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "170696",
+    "label": "A05.F06.049: 51-row nomenclator key sheet and 10-row Cardan grille template",
+    "transcription": "transcription.txt",
+    "decryption": "key.tsv",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "Greek",
+    "state": "not prose",
+    "summary": "Period key sheet covering 1-1000 in 20 fifty-step numeric ranges (sharing endpoint multiples of 50) plus 31 semantic cover-word categories, with a 10-row Cardan grille concealing rows 1-15 inside a Thessalian harvest cover letter."
+   }
+  ],
+  "notes": "Explained system / period key sheet (50 of 51 rows transcribed cleanly; row 46 unclear). No matching enciphered letters found online or upstream."
+ }
+}

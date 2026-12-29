@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "madero1911/gustavomadero_oct1911_beling",
+ "title": "Gustavo A. Madero (Monterrey) to Federico González Garza (Mexico City), 26 October 1911 (CEHM-Carso CMXV.22.2160.3-3): period-glossed key_v19 witness confirming column 9 = e (addition to madero1911)",
+ "documents": [
+  {
+   "id": "CMXV.22.2160.3-3",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo CMXV (Archivo Federico González Garza), CMXV.22.2160.3-3 (record 12978)",
+   "date": "26 October 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Gustavo A. Madero -> Federico González Garza",
+   "places": {
+    "from": "Monterrey, Nuevo León",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": false,
+    "source": "Contemporary 1911 interlinear pencil decipherment written over every cipher run on the Telégrafos Federales copy; also summarized in CEHM catalogue record 12978."
+   },
+   "length": {
+    "tokens": 62,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/22/2160/3-3/CMXV.22.2160.3-3.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from split autocontrast cropped JPEGs of the handwritten Telégrafos Federales copy (62 digraphic pairs = 124 cipher letters across 6 runs)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Bonilla Gobernadores 3x9 homophonic digraphic table (CMXV.16.1557.1, scan 19; key_v19_bonilla_gobernadores.tsv): three row letters per row followed by one of nine column letters (m a r b o n i l e).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Contemporary 1911 interlinear pencil decipherment on CMXV.22.2160.3-3 (CEHM record 12978). Sheet v19 was identified by Brice Dudout (PR #1654) and reconstructed by Youngwoo Yoon (issue #2196, targets/madero1911/contributor_yoon_7104_7107_7108/key_v19_bonilla_gobernadores.tsv)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key",
+   "known plaintext"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents located CMXV.22.2160.3-3, transcribed all 62 digraphic pairs and contemporary pencil glosses from split crops, applied key_v19_bonilla_gobernadores.tsv unchanged, and verified replay. No person has checked the scan or reading.",
+  "tools": [
+   "targets/madero1911/gustavomadero_oct1911_beling/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 62 digraphic pairs (124 cipher letters) and contemporary 1911 interlinear pencil glosses on CMXV.22.2160.3-3 from split autocontrast crops.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied key_v19_bonilla_gobernadores.tsv unchanged: 61 of 62 pairs (98.4%) decode verbatim (including R04 nos faltaran, 11/11 exact, correcting an 8-letter clerk misreading on the 1911 pencil gloss), directly confirming Yoon's reconstructed column 9 = e via period-glossed ke=i (gobierno) and pe=i (particulares).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "not applicable",
+  "first_break": false,
+  "method": "read from existing decipherment",
+  "method_basis": "Replayed mechanically with key_v19_bonilla_gobernadores.tsv (61/62 pairs = 98.4% exact; 6/8 words = 75.0% exact by key alone, including verbatim nos faltaran) and corroborated by the contemporary 1911 interlinear pencil decipherment on CMXV.22.2160.3-3, directly confirming Youngwoo Yoon's reconstructed ninth column heading (e) via ke=i and pe=i.",
+  "key_file": "key.tsv",
+  "key_evidence": "61 of 62 pairs (27 distinct pairs) decode verbatim under key_v19 and agree with the contemporary 1911 interlinear pencil gloss, including two column-9 pairs (ke=i, pe=i).",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 8 cipher words (100.0%) read with key_v19 and the contemporary 1911 pencil gloss; decode.py --check: 61 of 62 pairs (98.4%) and 6 of 8 cipher words (75.0%) exact from key.tsv alone.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 62,
+   "types": 27,
+   "tokens_per_type": 2.3,
+   "score": -2.007,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "62 digraphic pairs (59 scored letters, below the 80-letter standalone language-model validation threshold); key_v19 and contemporary 1911 gloss confirm 61/62 pairs verbatim."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1911-10-26",
+    "published": false,
+    "note": "Contemporary 1911 interlinear pencil decipherment written over all six cipher runs of CMXV.22.2160.3-3."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-09",
+    "source": "targets/madero1911",
+    "note": "Identified sheet v19 (CMXV.16.1557.1, scan 19) in PR #1654."
+   },
+   {
+    "who": "yoon",
+    "role": "key or decipherment used",
+    "date": "2026-12-13",
+    "source": "targets/madero1911/contributor_yoon_7104_7107_7108",
+    "note": "Reconstructed key_v19_bonilla_gobernadores.tsv including column 9 = e (issue #2196), confirmed here by period-glossed ke=i and pe=i."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located CMXV.22.2160.3-3 (26 October 1911), transcribed all 62 pairs and period glosses, replayed key_v19, and documented the contemporary confirmation of column 9 = e."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two encoding/telegraph slips (hm for ha in defenderno[s], omitted e in gobi[e]rno)",
+    "blocker": "needs-physical-access",
+    "detail": "Only the outgoing sending form in Monterrey would distinguish an encoding slip from a telegraph transmission slip."
+   },
+   {
+    "item": "Printed editions (Narváez 2011/2019) not checked",
+    "blocker": "needs-physical-access",
+    "detail": "Could show whether this telegram appeared in print."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "CMXV.22.2160.3-3",
+    "reading_review": {"grade": "A", "by": "PR review of #5152 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected Spanish, confirmed by the pencil decipherment."},
+    "label": "CMXV.22.2160.3-3, 26 October 1911 (key_v19, period-glossed)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 8,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Gustavo A. Madero wires Undersecretary of the Interior Federico González Garza from Monterrey that they must defend themselves with government forces and bring in private elements only if government forces should fail them."
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scan is linked in sources.tsv."
+ }
+}

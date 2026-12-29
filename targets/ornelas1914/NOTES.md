@@ -285,3 +285,13 @@ ALLEN_JSON=<path to decode-result.json> python3 -I scripts/run_plan.py
 - Ashton Allen, for his 1914 key and his villa1914 readings (issue #845, pull request #865), which the frozen run tested
   on this telegram.
 - The CEHM-Carso, which holds the telegram and the card.
+
+## Independent verification (29 December 2026)
+
+Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Antigravity) against fresh downloads of both CEHM-Carso viewer JPEGs (`CMXV.35.3492.2-3.0001.jpg` and the 10 x 10 syllabary card `CMXV.16.1557.1.0003.jpg`), transcribed before opening `transcription_CMXV.35.3492.2-3.txt` or `key.tsv`:
+
+- **Telegram (`CMXV.35.3492.2-3`, `61 / 61` exact group matches).** All five pencil lines (L1 13, L2 14, L3 15, L4 14, L5 5 = 61 two-digit groups), header details (`Núm. 16`, `C. Gral Juárez`, `24 de Agosto 1914`, `Chihuahua`, `H.D. 11 15`, `H.R. 12 16`, `Lic F González Garza Pal de Gobno`), clear closing (`Saludolo afecte / Gral J de A / T Ornelas`), and check marks over the groups match `transcription_CMXV.35.3492.2-3.txt` exactly, including `46` (L4 group 1, `ra` in `Sir{va}se`) and separator strokes after `02`, `76`, and `52`.
+- **Foot ink line (independent blind pass).** Read blind before opening `NOTES.md` as `¿Es cierto que viene ésta mi general Ávila?`, independently supporting `Avila` rather than `Villa` (with `Es`/`Ez` open).
+- **Syllabary card (`CMXV.16.1557.1` image `0003`, `100 / 100` cells).** Confirmed all 100 cells, row labels (`1 3 5 7 9 0 2 4 6 8`), column labels (`1-0`), red single letters, and violet syllables/short words against `key.tsv`.
+- **Replay reproduction (`python -IB scripts/decrypt.py --check`).** Reproduced identically (`decryption file matches the key's output: True`, `groups 61; cipher words 24; read 23; holes 1; share 0.958`, hole `sirrase`). Existing transcription, key, and reading files are left untouched.
+

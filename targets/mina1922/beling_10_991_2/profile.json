@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "target": "mina1922/beling_10_991_2",
+ "title": "J. Espinosa to Richard Williams, 4 January 1924: bare ciphertext letter in the mina1922 key (CEHM-Carso DCXXI.10.991.2, Lead #12922)",
+ "documents": [
+  {
+   "id": "DCXXI.10.991.2",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.10.991.2, pp. 1–2",
+   "date": "4 January 1924",
+   "year": 1924,
+   "country": "Mexico",
+   "route": "J. Espinosa, Mexico City -> Mr. Richard Williams (Félix Díaz), New Orleans",
+   "places": {
+    "from": "Mexico City",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 167,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/991/2/DCXXI.10.991.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "19 bare hyphen-separated mixed letter/number runs (167 tokens) across pp. 1–2 verified on full CEHM scans and zoomed crops; zero marginal glosses."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mixed capital-letter and numeric homophonic alphabet of targets/mina1922 (E..A / 33..37 = a..e; 9..1 = f..n; 11..22 and W=r = o..z).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Published key from targets/mina1922/espinosa_letters_1924-1925/key.tsv applied unchanged."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the project. AI agents transcribed both pages of DCXXI.10.991.2 from CEHM scans, applied the published mina1922 key unchanged, verified typist slips at zoom, ran permutation and validation controls, and translated the passages. No person has checked the transcription or reading.",
+  "tools": [
+   "targets/mina1922/beling_10_991_2/decode.py",
+   "targets/mina1922/beling_10_991_2/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Downloaded both pages of CEHM-Carso DCXXI.10.991.2 (Lead #12922); transcribed all 19 bare cipher runs (167 tokens) and confirmed all five typist slips on zoomed crops.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "what": "Applied the published targets/mina1922 key unchanged via decode.py, recovering 23 of 28 cipher words verbatim (82.1%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "control.py scored 18 deduplicated runs at -3.7127 vs 5,000 random symbol permutations (mean -8.9104, sd 0.6499, max -6.1951, z = 8.00, p <= 0.00020).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "docs/_validate.py (es-modern order 4, 166 read tokens, 1 unread '0', 26 types): score -2.854; 200 random keys mean -6.706 (z = 7.2); 6 shuffled refits mean -3.728 (z = 8.1); verdict pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read with known key",
+  "first_break": true,
+  "method_basis": "Published targets/mina1922 key applied unchanged to bare two-page letter DCXXI.10.991.2 (Catalogue Lead #12922, zero period glosses).",
+  "key_file": "key.tsv",
+  "key_evidence": "Published targets/mina1922 key applied unchanged; 5,000-permutation control reaches z = 8.00; docs/_validate.py passes (z = 7.2 vs random keys, z = 8.1 vs shuffled refits).",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.821,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 23 of 28 cipher words exact (82.1%), 5 marked single-character typist slips, 0 unmarked, 0 transcription doubts (image-alone = 23/28).",
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 166,
+   "types": 26,
+   "tokens_per_type": 6.38,
+   "score": -2.854,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.706,
+     "sd": 0.536,
+     "max": -5.063,
+     "z": 7.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.728,
+     "sd": 0.108,
+     "max": -3.638,
+     "z": 8.1,
+     "p": 0.1429
+    }
+   },
+   "verdict": "pass",
+   "notes": "166 read tokens, 1 unread ('0' from split 2-0), 26 types, polyphony 0.0.",
+   "power": -2.787
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "date": "2026-12-27",
+    "note": "Catalogued DCXXI.10.991.2 as open Lead #12922."
+   },
+   {
+    "who": "agp1p7",
+    "role": "key or decipherment used",
+    "date": "2026-12-22",
+    "note": "Recovered the parent targets/mina1922 key (PR #2860)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: first transcription and bare-ciphertext reading of DCXXI.10.991.2 (Lead #12922), permutation and validation controls, and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Five single-character typist slips ([e]n, mex[o], cerri[ll]os, [f]ernando, me[x]ico)",
+    "blocker": "no-key-material",
+    "detail": "Verified verbatim on zoomed crops of the unique surviving typescript."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.10.991.2",
+    "reading_review": {"grade": "B", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Mostly names; 5 slips."},
+    "label": "J. Espinosa to Richard Williams, 4 January 1924 (pp. 1–2)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.821,
+    "cipher_words": 28,
+    "holes": 5,
+    "floor_used": false,
+    "clear_markup": "⟦⟧",
+    "summary": "Reports Felicista contacts with Caraveo, Federico Córdoba, Arellano, Hevia, Gálvez, Cerrillos, Félix López, Fernando Martínez, Liceaga, and Gabay across Mexico City, Morelos, Veracruz, Michoacán, and the State of Mexico during the De la Huerta rebellion.",
+    "note": "23 of 28 cipher words exact (82.1%); 5 single-character typist slips; 100% bare on scan."
+   }
+  ]
+ }
+}

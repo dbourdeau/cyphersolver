@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "target": "kuk_fedun_1950/addendum_letter_1_51",
+  "title": "Addendum: Vasyl Kuk to Petro Fedun, Letter 1/51, April 1951 (HDA SBU f. 13, spr. 376, vol. 87; avr.org.ua 3316 & 3314)",
+  "documents": [
+    {
+      "id": "avr-3316-3314-letter-1-51",
+      "read": "not read",
+      "shelfmark": "Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 376, vol. 87 (Letter 1/51, avr.org.ua records 3316 p. 3 and 3314 pp. 4–5)",
+      "date": "c. Apr 1951 (intercepted 16 Apr 1951; MGB memo 17 Apr 1951)",
+      "year": 1951,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "Vasyl Kuk (\"Lemish\") -> Petro Fedun (\"Sever\")",
+      "language": "Ukrainian",
+      "pages": 8,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "MGB archival memo (3314 p. 5, 17 April 1951) explicitly notes that the 27-group numeric entry could not be deciphered ('Текст цифровых записей расшифровке не поддается.')."
+      },
+      "length": {
+        "tokens": 27,
+        "distinct": 21,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "https://avr.org.ua/viewDoc/3316 and https://avr.org.ua/viewDoc/3314",
+        "image_quality": "good",
+        "notes": "27 two-digit groups verified blind across 300-DPI renders and 5x crops of both handwritten Ukrainian original (3316 p. 3) and MGB typewritten copy (3314 p. 4) with 27/27 agreement; follows initial 22 Dec 2026 transcription by Daniel Bourdeau."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Two-digit numeric polyalphabetic substitution over the pre-1990 32-letter Ukrainian alphabet (19..50) with period-7 additive key [7, 3, 8, 4, 2, 5, 0], mod-32 wrapping, and nulls outside 19..50 (15 valid groups, 12 nulls).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 32,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 12
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "sibling_key": "kuk_fedun_1950 (Catalogue #13066, period-7 key [7, 3, 8, 4, 2, 5, 0] with mod-32 wrapping as in Letter 2/50); applied here."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked MGB memo (3314 p. 5, unread), research/hunt_2026-12-22 (transcribed but unread), and dbourdeau/cyphersolver on 2026-12-29; no prior decipherment found."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Joint work by yrasool and Feng-Yi (Hamilton) Wang (agp1p7) on PR #4694, following Daniel Bourdeau's 22 Dec 2026 transcription.",
+    "models": [
+      "Gemini (Google), 29 Dec 2026: blind dual-copy transcription verification across avr.org.ua 3316 and 3314, strict phase-0 decoding, +1 phase-slip ввв hypothesis analysis, replay adapter, and fair 5,000-trial single-slip control (alongside yrasool's independent 20,000-trial controls)."
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Initial transcription of the 27-group P.S. cipher in Letter 1/51 (avr.org.ua 3316 / 3314) by Daniel Bourdeau in research/hunt_2026-12-22 (left unread).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Applied Kuk's mod-32 sibling key [7, 3, 8, 4, 2, 5, 0] from kuk_fedun_1950 (Letter 2/50) to Letter 1/51; strict phase-0 decoding yields курєрапомстуюия (15 valid groups, 12 nulls), reading the first 12 letters as кур'єра Помсту ('courier Pomsta') in the P.S. context while leaving the final 3 letters (юия) open as [...].",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Completed blind dual-copy transcription from fresh 300-DPI renders and 5x crops of avr.org.ua 3316 (handwritten original, p. 3) and 3314 (MGB typewritten copy, p. 4), confirming 27/27 group agreement.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Tested a +1 key-step slip across the two intervening nulls (#21=82, #22=12) before #23=21, which decodes [21, 28, 24] to ввв (///), Kuk's documented item terminator; retained as an unconfirmed hypothesis rather than confirmed reading.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random-key controls in control.py for both strict no-slip (p=0.0264 in 0..9, p=0.0048 in 0..31) and fair best-of-85 single-slip (p=0.0222 in 0..9, p=0.0020 in 0..31), complementing yrasool's pre-registered 20,000-trial Scorer A and Ukrainian Wikipedia 4-gram Scorer B controls (4/20,000 p=0.0002 in 0..9; 6/20,000 p=0.0003 in 0..31).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Kuk's mod-32 period-7 sibling key [7, 3, 8, 4, 2, 5, 0] from kuk_fedun_1950 decodes the first 12/15 valid letters (2/3 words) to 'кур'єра Помсту' ('courier Pomsta'), while the final 3 valid letters (mechanical phase-0 'юия', candidate +1 slip 'ввв') remain open, so the target stays 'not read' / in progress.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md / replay.json: 2/3 cipher words exact (12/15 valid tokens exact, 3/15 valid tokens open as [...])",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.667,
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Final 3 valid groups (#23=21, #25=28, #27=24; strict phase-0 mechanical output юия)",
+        "blocker": "workable",
+        "detail": "Kept open as [...]; a +1 key-step slip across the intervening null pair (#21=82, #22=12) yields ввв (///), the Kuk-Fedun section terminator, but remains an unconfirmed hypothesis on a 15-letter passage."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "avr-3316-3314-letter-1-51",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "decoded, not read",
+        "language": "uk",
+        "read_share": 0.667,
+        "cipher_words": 3,
+        "holes": 1,
+        "summary": "27-group postscript cipher in Vasyl Kuk's Letter 1/51 to Petro Fedun (intercepted 16 April 1951): first 12/15 valid letters decode under Kuk's mod-32 key 7384250 to 'кур'єра Помсту' ('courier Pomsta'), while the final 3 valid letters (mechanical 'юия', possible +1 slip 'ввв') remain open as [...].",
+        "note": "No reading_review assigned because state is 'decoded, not read' (2/3 cipher words exact, 1 open hole at the ending)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "transcription",
+        "date": "2026-12-22",
+        "note": "Initial transcription of Letter 1/51 (avr.org.ua 3316 / 3314) in research/hunt_2026-12-22"
+      },
+      {
+        "who": "yrasool",
+        "role": "solution",
+        "date": "2026-12-29",
+        "source": "PR #4694",
+        "note": "Applied Kuk's mod-32 rule (7384250) to Letter 1/51, initial transcription check, and pre-registered 20,000-trial fair single-slip controls (Scorer A and Ukrainian Wikipedia 4-gram Scorer B)"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-29",
+        "source": "PR #4694",
+        "note": "Blind dual-copy transcription verification across avr.org.ua 3316 and 3314 (27/27 agreement), +1 phase-slip ввв (///) hypothesis analysis, fair 5,000-trial single-slip control, and addendum package (with AI assistance (Gemini))"
+      }
+    ],
+    "notes": "Joint addendum by yrasool and agp1p7 (PR #4694) extending kuk_fedun_1950 to Letter 1/51. Honest 'not read' / 'decoded, not read' status kept pending corroboration of the final 3 valid groups."
+  }
+}

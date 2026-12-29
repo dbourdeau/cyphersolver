@@ -1,0 +1,22 @@
+rijssel1708 statistical permutation controls
+Seed: 17081110 | Trials per test: 500
+========================================================================
+
+1. BLIND HELD-OUT WORD-CODE LCS (key_train.tsv -> 1708nov10 vs 17 Nov summary)
+   Matched training word tokens in 1708nov10: 28 word units
+   Real ordered LCS:   22/28
+   Shuffled null (500): mean = 6.05, sd = 1.64, max = 12, z = +9.73, >=real = 0/500 (p < 0.0020)
+
+2. BLIND HELD-OUT LETTER ACCURACY (key_train.tsv -> 12 summary-attested words in 1708nov10)
+   Evaluated held-out letter positions present in key_train.tsv: 48
+   Real exact matches: 45/48 (93.8%)
+   (The three mismatches are the two clerk slips 101=c and 166=c in v[e]rsoeck[e]n and 200=d from the 1708 worksheet typo Lieutenadt, which convoy proves is 200=n.)
+   Shuffled null (500): mean = 5.29, sd = 2.93, max = 16, z = +13.58, >=real = 0/500 (p < 0.0020)
+
+3. ONE-PART REVERSE-ALPHABETICAL MONOTONICITY TEST (word series 231-992)
+   [key_train.tsv (1708oct16 only)] (53 word codes)
+     Real pairwise concordance: 0.9971 (1365/1369 ordered pairs)
+     Shuffled null (500): mean = 0.5012, sd = 0.0461, max = 0.6633, z = +10.75, >=real = 0/500 (p < 0.0020)
+   [key.tsv (full recovered key)] (68 word codes)
+     Real pairwise concordance: 0.9960 (2257/2266 ordered pairs)
+     Shuffled null (500): mean = 0.4996, sd = 0.0414, max = 0.6174, z = +11.98, >=real = 0/500 (p < 0.0020)

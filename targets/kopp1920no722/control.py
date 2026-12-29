@@ -42,6 +42,8 @@ def score_text(txt):
 def main():
     with open(os.path.join(HERE, "ciphertext.txt"), "r", encoding="utf-8") as f:
         ct = "".join(c for c in f.read().lower() if c.isalpha() or c == "?")
+    assert "aplexepmttoxeoeqnaeokbil" in ct
+    ct = ct.replace("aplexepmttoxeoeqnaeokbil", "aplexepmt?toxeoeqaeokbil", 1)
     with open(os.path.join(HERE, "key.json"), "r", encoding="utf-8") as f:
         key = json.load(f)
     W = key["width"]

@@ -1,0 +1,682 @@
+{
+  "primary_heldout_sheets": [
+    "A-0412:p22",
+    "A-0411:p123",
+    "A-285:p56"
+  ],
+  "secondary_heldout_sheets": [
+    "A-0411:p124",
+    "A-285h:p18"
+  ],
+  "full_key_controls": {
+    "sure43_mean": -2.8172,
+    "sure43_nchar": 435,
+    "sure43_q11_mean": -2.8063,
+    "sure43_q11_nchar": 454,
+    "perm_all_ge_2000": 0,
+    "perm_all_best": -3.9731,
+    "perm_all_mean": -4.8105,
+    "perm_fix_ge_2000": 0,
+    "perm_fix_best": -3.7509,
+    "perm_fix_mean": -4.6416
+  },
+  "joint_q11_tests": {
+    "q11_present_all": {
+      "groups": [
+        "136",
+        "314",
+        "571",
+        "671",
+        "687",
+        "724",
+        "793",
+        "832",
+        "835"
+      ],
+      "real_total_logp": -1274.0726,
+      "real_mean_logp": -2.8063,
+      "unif_ge_of_2000": 0,
+      "unif_mean_total": -1362.0797,
+      "freq_ge_of_2000": 5,
+      "freq_mean_total": -1325.9106
+    },
+    "q11_present_no_835": {
+      "groups": [
+        "136",
+        "314",
+        "571",
+        "671",
+        "687",
+        "724",
+        "793",
+        "832"
+      ],
+      "real_total_logp": -1261.0066,
+      "real_mean_logp": -2.7898,
+      "unif_ge_of_2000": 0,
+      "unif_mean_total": -1349.12,
+      "freq_ge_of_2000": 0,
+      "freq_mean_total": -1318.2172
+    }
+  },
+  "per_group": {
+    "793": {
+      "tier": "Q11",
+      "proposed": "_",
+      "decision_n": 2,
+      "heldout_primary_n": 2,
+      "heldout_second_n": 0,
+      "rank_sure43": 1,
+      "rank_with_other_q11": 1,
+      "top_lm_sym": " ",
+      "delta_vs_mean": 11.797209410645564,
+      "contexts": [
+        {
+          "sheet": "A-0412:p22",
+          "pos": 5,
+          "ctx": "چرینه[793:_]لازمكلانجو"
+        },
+        {
+          "sheet": "A-0412:p22",
+          "pos": 111,
+          "ctx": "ا وفلی·ه[793:_]·كم·دناو"
+        }
+      ]
+    },
+    "136": {
+      "tier": "Q11",
+      "proposed": "ب",
+      "decision_n": 2,
+      "heldout_primary_n": 3,
+      "heldout_second_n": 0,
+      "rank_sure43": 2,
+      "rank_with_other_q11": 2,
+      "top_lm_sym": " ",
+      "delta_vs_mean": 9.563294733578232,
+      "contexts": [
+        {
+          "sheet": "A-0411:p123",
+          "pos": 0,
+          "ctx": "[136:ب]·بی·الم·"
+        },
+        {
+          "sheet": "A-0411:p123",
+          "pos": 2,
+          "ctx": "ب·[136:ب]ی·الم·لی"
+        },
+        {
+          "sheet": "A-0411:p123",
+          "pos": 51,
+          "ctx": " و ·ستان[136:ب]ووله كون"
+        }
+      ]
+    },
+    "314": {
+      "tier": "Q11",
+      "proposed": "پ",
+      "decision_n": 2,
+      "heldout_primary_n": 1,
+      "heldout_second_n": 0,
+      "rank_sure43": 18,
+      "rank_with_other_q11": 18,
+      "top_lm_sym": "ی",
+      "delta_vs_mean": -0.44738688894449297,
+      "contexts": [
+        {
+          "sheet": "A-0412:p22",
+          "pos": 97,
+          "ctx": "هلری ت·ا[314:پ]سه ویا و"
+        }
+      ]
+    },
+    "724": {
+      "tier": "Q11",
+      "proposed": "چ",
+      "decision_n": 5,
+      "heldout_primary_n": 1,
+      "heldout_second_n": 0,
+      "rank_sure43": 29,
+      "rank_with_other_q11": 29,
+      "top_lm_sym": "ل",
+      "delta_vs_mean": -1.731948062391666,
+      "contexts": [
+        {
+          "sheet": "A-0412:p22",
+          "pos": 0,
+          "ctx": "[724:چ]رینه لازم"
+        }
+      ]
+    },
+    "657": {
+      "tier": "Q11",
+      "proposed": "ح",
+      "decision_n": 1,
+      "heldout_primary_n": 0,
+      "heldout_second_n": 0,
+      "rank_sure43": null,
+      "rank_with_other_q11": null,
+      "top_lm_sym": null,
+      "delta_vs_mean": null,
+      "contexts": []
+    },
+    "687": {
+      "tier": "Q11",
+      "proposed": "ش",
+      "decision_n": 1,
+      "heldout_primary_n": 1,
+      "heldout_second_n": 0,
+      "rank_sure43": 2,
+      "rank_with_other_q11": 2,
+      "top_lm_sym": " ",
+      "delta_vs_mean": 6.3173891771618855,
+      "contexts": [
+        {
+          "sheet": "A-0412:p22",
+          "pos": 22,
+          "ctx": "اب ویرلم[687:ش]ایسمده م"
+        }
+      ]
+    },
+    "571": {
+      "tier": "Q11",
+      "proposed": "ك",
+      "decision_n": 3,
+      "heldout_primary_n": 2,
+      "heldout_second_n": 1,
+      "rank_sure43": 1,
+      "rank_with_other_q11": 1,
+      "top_lm_sym": "ك",
+      "delta_vs_mean": 9.290384617841937,
+      "contexts": [
+        {
+          "sheet": "A-0411:p123",
+          "pos": 34,
+          "ctx": "اع اید·ج[571:ك]درتوركیا"
+        },
+        {
+          "sheet": "A-0411:p123",
+          "pos": 57,
+          "ctx": "انبووله [571:ك]وندریلا· "
+        },
+        {
+          "sheet": "A-285h:p18",
+          "pos": 155,
+          "ctx": "/···نیهی[571:ك]··نو····"
+        }
+      ]
+    },
+    "832": {
+      "tier": "Q11",
+      "proposed": "ه",
+      "decision_n": 6,
+      "heldout_primary_n": 6,
+      "heldout_second_n": 2,
+      "rank_sure43": 1,
+      "rank_with_other_q11": 1,
+      "top_lm_sym": "ه",
+      "delta_vs_mean": 38.60654638062442,
+      "contexts": [
+        {
+          "sheet": "A-0412:p22",
+          "pos": 4,
+          "ctx": "چرین[832:ه] لازمكلانج"
+        },
+        {
+          "sheet": "A-0411:p123",
+          "pos": 20,
+          "ctx": "مو·ق·واد[832:ه] ·جتماع "
+        },
+        {
+          "sheet": "A-0411:p123",
+          "pos": 55,
+          "ctx": "ستانبوول[832:ه] كوندریلا"
+        },
+        {
+          "sheet": "A-0411:p123",
+          "pos": 101,
+          "ctx": "واجتم·عد[832:ه] اورالء·"
+        },
+        {
+          "sheet": "A-0411:p123",
+          "pos": 113,
+          "ctx": "رالء·ون·[832:ه] اعضا اش"
+        },
+        {
+          "sheet": "A-0411:p123",
+          "pos": 137,
+          "ctx": " ا·تم···[832:ه] ·وركیاد"
+        },
+        {
+          "sheet": "A-0411:p124",
+          "pos": 14,
+          "ctx": "واجتم·عد[832:ه] اورالرو"
+        },
+        {
+          "sheet": "A-0411:p124",
+          "pos": 25,
+          "ctx": "ورالرون·[832:ه] اعضی اش"
+        }
+      ]
+    },
+    "835": {
+      "tier": "Q11",
+      "proposed": "ه",
+      "decision_n": 2,
+      "heldout_primary_n": 2,
+      "heldout_second_n": 1,
+      "rank_sure43": 19,
+      "rank_with_other_q11": 19,
+      "top_lm_sym": "ر",
+      "delta_vs_mean": -0.6933292121668728,
+      "contexts": [
+        {
+          "sheet": "A-285:p56",
+          "pos": 129,
+          "ctx": "ه ··لمق·[835:ه]·ر·/·· ·"
+        },
+        {
+          "sheet": "A-285:p56",
+          "pos": 140,
+          "ctx": "·/·· ·او[835:ه]ت اداره·"
+        },
+        {
+          "sheet": "A-285h:p18",
+          "pos": 94,
+          "ctx": "و ·كو··د[835:ه]·و·لر···"
+        }
+      ]
+    },
+    "671": {
+      "tier": "Q11",
+      "proposed": "ع",
+      "decision_n": 1,
+      "heldout_primary_n": 1,
+      "heldout_second_n": 0,
+      "rank_sure43": 3,
+      "rank_with_other_q11": 3,
+      "top_lm_sym": "ی",
+      "delta_vs_mean": 9.25806528845419,
+      "contexts": [
+        {
+          "sheet": "A-0411:p123",
+          "pos": 149,
+          "ctx": "ركیادن ا[671:ع]ضا ·جووی"
+        }
+      ]
+    },
+    "673": {
+      "tier": "Q11",
+      "proposed": null,
+      "decision_n": 0,
+      "heldout_primary_n": 1,
+      "heldout_second_n": 0,
+      "rank_sure43": null,
+      "rank_with_other_q11": null,
+      "top_lm_sym": null,
+      "delta_vs_mean": null,
+      "contexts": [
+        {
+          "sheet": "A-0411:p123",
+          "pos": 8,
+          "ctx": "ب·بی·الم[673:?]لی·مو·ق·"
+        }
+      ]
+    },
+    "348": {
+      "tier": "EXTRA",
+      "proposed": "ظ",
+      "decision_n": 3,
+      "heldout_primary_n": 0,
+      "heldout_second_n": 1,
+      "rank_sure43": null,
+      "rank_with_other_q11": null,
+      "top_lm_sym": null,
+      "delta_vs_mean": null,
+      "contexts": [
+        {
+          "sheet": "A-285h:p18",
+          "pos": 165,
+          "ctx": "·نو·····[348:ظ]·مه·ویام"
+        }
+      ]
+    },
+    "569": {
+      "tier": "EXTRA",
+      "proposed": "ل",
+      "decision_n": 5,
+      "heldout_primary_n": 0,
+      "heldout_second_n": 0,
+      "rank_sure43": null,
+      "rank_with_other_q11": null,
+      "top_lm_sym": null,
+      "delta_vs_mean": null,
+      "contexts": []
+    },
+    "356": {
+      "tier": "EXTRA",
+      "proposed": "ج",
+      "decision_n": 2,
+      "heldout_primary_n": 0,
+      "heldout_second_n": 0,
+      "rank_sure43": null,
+      "rank_with_other_q11": null,
+      "top_lm_sym": null,
+      "delta_vs_mean": null,
+      "contexts": []
+    },
+    "954": {
+      "tier": "EXTRA",
+      "proposed": "_",
+      "decision_n": 3,
+      "heldout_primary_n": 0,
+      "heldout_second_n": 0,
+      "rank_sure43": null,
+      "rank_with_other_q11": null,
+      "top_lm_sym": null,
+      "delta_vs_mean": null,
+      "contexts": []
+    },
+    "412": {
+      "tier": "EXTRA",
+      "proposed": "ك",
+      "decision_n": 3,
+      "heldout_primary_n": 0,
+      "heldout_second_n": 0,
+      "rank_sure43": null,
+      "rank_with_other_q11": null,
+      "top_lm_sym": null,
+      "delta_vs_mean": null,
+      "contexts": []
+    },
+    "826": {
+      "tier": "EXTRA",
+      "proposed": "چ",
+      "decision_n": 1,
+      "heldout_primary_n": 1,
+      "heldout_second_n": 0,
+      "rank_sure43": 11,
+      "rank_with_other_q11": 4,
+      "top_lm_sym": " ",
+      "delta_vs_mean": 1.9564493884952299,
+      "contexts": [
+        {
+          "sheet": "A-0412:p22",
+          "pos": 112,
+          "ctx": " وفلی·ه [826:چ]كم·دناول"
+        }
+      ]
+    }
+  },
+  "slip_audit_primary_corpus": {
+    "735": {
+      "parent_count": 73,
+      "non_sure_1digit_neighbors": [
+        {
+          "group": "734",
+          "count": 4,
+          "morse_dist": 1
+        },
+        {
+          "group": "835",
+          "count": 4,
+          "morse_dist": 1
+        },
+        {
+          "group": "235",
+          "count": 2,
+          "morse_dist": 5
+        },
+        {
+          "group": "725",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "755",
+          "count": 1,
+          "morse_dist": 2
+        },
+        {
+          "group": "733",
+          "count": 1,
+          "morse_dist": 2
+        },
+        {
+          "group": "935",
+          "count": 1,
+          "morse_dist": 2
+        },
+        {
+          "group": "765",
+          "count": 1,
+          "morse_dist": 3
+        },
+        {
+          "group": "738",
+          "count": 1,
+          "morse_dist": 3
+        },
+        {
+          "group": "135",
+          "count": 1,
+          "morse_dist": 4
+        }
+      ]
+    },
+    "579": {
+      "parent_count": 54,
+      "non_sure_1digit_neighbors": [
+        {
+          "group": "569",
+          "count": 5,
+          "morse_dist": 1
+        },
+        {
+          "group": "571",
+          "count": 5,
+          "morse_dist": 2
+        },
+        {
+          "group": "577",
+          "count": 2,
+          "morse_dist": 2
+        },
+        {
+          "group": "573",
+          "count": 2,
+          "morse_dist": 4
+        },
+        {
+          "group": "679",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "578",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "779",
+          "count": 1,
+          "morse_dist": 2
+        },
+        {
+          "group": "599",
+          "count": 1,
+          "morse_dist": 2
+        },
+        {
+          "group": "549",
+          "count": 1,
+          "morse_dist": 3
+        },
+        {
+          "group": "879",
+          "count": 1,
+          "morse_dist": 3
+        }
+      ]
+    },
+    "739": {
+      "parent_count": 12,
+      "non_sure_1digit_neighbors": [
+        {
+          "group": "734",
+          "count": 4,
+          "morse_dist": 5
+        },
+        {
+          "group": "439",
+          "count": 2,
+          "morse_dist": 3
+        },
+        {
+          "group": "799",
+          "count": 2,
+          "morse_dist": 4
+        },
+        {
+          "group": "639",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "749",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "738",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "939",
+          "count": 1,
+          "morse_dist": 2
+        },
+        {
+          "group": "779",
+          "count": 1,
+          "morse_dist": 4
+        },
+        {
+          "group": "733",
+          "count": 1,
+          "morse_dist": 4
+        }
+      ]
+    },
+    "354": {
+      "parent_count": 114,
+      "non_sure_1digit_neighbors": [
+        {
+          "group": "353",
+          "count": 3,
+          "morse_dist": 1
+        },
+        {
+          "group": "254",
+          "count": 3,
+          "morse_dist": 1
+        },
+        {
+          "group": "954",
+          "count": 3,
+          "morse_dist": 4
+        },
+        {
+          "group": "314",
+          "count": 3,
+          "morse_dist": 4
+        },
+        {
+          "group": "854",
+          "count": 3,
+          "morse_dist": 5
+        },
+        {
+          "group": "356",
+          "count": 2,
+          "morse_dist": 2
+        },
+        {
+          "group": "359",
+          "count": 2,
+          "morse_dist": 5
+        },
+        {
+          "group": "364",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "454",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "154",
+          "count": 1,
+          "morse_dist": 2
+        }
+      ]
+    },
+    "864": {
+      "parent_count": 52,
+      "non_sure_1digit_neighbors": [
+        {
+          "group": "164",
+          "count": 5,
+          "morse_dist": 3
+        },
+        {
+          "group": "854",
+          "count": 3,
+          "morse_dist": 1
+        },
+        {
+          "group": "874",
+          "count": 2,
+          "morse_dist": 1
+        },
+        {
+          "group": "824",
+          "count": 2,
+          "morse_dist": 4
+        },
+        {
+          "group": "764",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "865",
+          "count": 1,
+          "morse_dist": 1
+        },
+        {
+          "group": "844",
+          "count": 1,
+          "morse_dist": 2
+        },
+        {
+          "group": "862",
+          "count": 1,
+          "morse_dist": 2
+        },
+        {
+          "group": "834",
+          "count": 1,
+          "morse_dist": 3
+        },
+        {
+          "group": "564",
+          "count": 1,
+          "morse_dist": 3
+        }
+      ]
+    }
+  }
+}

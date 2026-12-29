@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "saba207",
+ "title": "Jerusalem, Hagios Sabas cod. 207, f. 142r (13th century): corrected Byzantine cipher alphabet and unprinted marginal cipher word",
+ "documents": [
+  {
+   "id": "saba207",
+   "read": "read",
+   "shelfmark": "Jerusalem, Library of the Greek Orthodox Patriarchate, Hagios Sabas cod. 207, f. 142r, top margin (LoC microfilm 00279394136-jo, frame 0158)",
+   "date": "13th century (added paper leaves ff. 138-142 in an 11th/12th-century parchment Menaion)",
+   "year": 1250,
+   "country": "Byzantine Empire",
+   "route": "marginal cipher alphabet and test word",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The 24-sign cipher alphabet on the same top margin carries Greek letter glosses directly above each sign; the 7-sign cipher word to its right has no plaintext gloss.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 7,
+    "unit": "symbols",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Library of Congress Jerusalem Patriarchate microfilm 00279394136-jo, frame 0158, full-resolution IIIF image (5802x4147)",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "All 24 glossed alphabet signs and the unprinted 7-sign marginal word were transcribed from the full-resolution LoC microfilm and checked blindly by a separate AI agent. In the 7-sign word, 5/7 signs (δ ε σ π ο) are unambiguous on the image alone; positions 6-7 (cramped ⊥ = τ and dark pointed A = α) are constrained on the image and uniquely settled in context."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "symbols",
+  "distinct_symbols": 7,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "unknown",
+  "sibling_key": "none",
+  "summary": "13th-century 24-letter Greek invented-sign monoalphabetic substitution written out with Greek glosses across the top margin of f. 142r (correcting 12 letters ν-ω inverted 180 degrees in Papadopoulos-Kerameus II, 1894, p. 319)."
+ },
+ "conditions": {
+  "attack": "key from archive",
+  "human_role": "Andrew Beling directed the Jerusalem Patriarchate microfilm audit and verification; AI agents retrieved the LoC leaf, verified all 24 glosses against the 1894 print, read the unprinted marginal word, ran the blind check, and executed the replay and control.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found. Papadopoulos-Kerameus II (1894), p. 319 printed only the 24-sign alphabet—with the entire second row (ν-ω, 12 signs) inserted upside-down (rotated 180 degrees)—and omitted the 7-sign cipher word beside ω. Upstream sweep_2026-12-27_unread_in_print_2 noted the printed alphabet in key_leads.json without confirming the codex number.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Identified the codex as Jerusalem, Hagios Sabas cod. 207 (P-K II pp. 316-319) and retrieved full-resolution LoC microfilm frame 0158 (f. 142r) of 00279394136-jo.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Verified all 24 Greek glosses above the signs on f. 142r, establishing that Papadopoulos-Kerameus II (1894), p. 319 inverted the entire 12-sign ν-ω block by 180 degrees (reversing ν↔ω, ξ↔ψ, ο↔χ, π↔φ, ρ↔υ, σ↔τ and flipping every glyph).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Located and transcribed an unprinted 7-sign cipher word to the right of ω (⊙) on Row 2 (S04 S05 S18 S16 S15 S19 S01), which decodes under the corrected manuscript key to Δέσποτα ('O Master / Lord'), confirming corrected values σ, π, ο, τ.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "A separate blind AI agent given only the zoomed crops of f. 142r and P-K II p. 319 diagnosed the 180-degree plate inversion of all 12 letters ν-ω and read the unprinted marginal word as δέσποτα (5/7 unambiguous on image alone; 7/7 with constrained shapes at pos 6-7 settled in context).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic: key -1.410/letter vs 20,000 random 7-letter injections (median -8.640, best -0.865, 8/20,000 at or above, p = 0.00045).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Period glossed 24-sign alphabet from the same margin applied unchanged; 7 signs, too short for key-test validation; control.py tests random 7-letter injections instead."
+  },
+  "class": "read",
+  "key": "recovered",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher.txt with key.tsv: 7 of 7 signs (1 of 1 word) with constrained shapes at pos 6-7 settled by the key above; 5 of 7 signs (71.4%) unambiguous on the image alone",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "All 24 Greek letter glosses stand directly above the signs on the same margin (f. 142r); the unprinted cipher word Δέσποτα independently confirms four of the twelve corrected values (σ, π, ο, τ) against P-K's inverted 1894 print.",
+  "gaps": [
+   {
+    "item": "signs 6-7 (τ, α) of Δέσποτα",
+    "blocker": "illegible",
+    "detail": "Cramped right foot on ⊥ (τ) and dark ink on pointed A (α) on the 1950 black-and-white microfilm; a colour photograph from the Jerusalem Patriarchate would sharpen both signs."
+   }
+  ],
+  "method": "read with known key",
+  "method_basis": "The 24-sign glossed alphabet sits directly beside the 7-sign cipher word on f. 142r; correcting the 180-degree plate inversion of ν-ω in Papadopoulos-Kerameus II (1894), p. 319 yields Δέσποτα (5/7 unambiguous on image alone; 7/7 with constrained shapes at pos 6-7 settled by the key).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "13th-century glossed 24-letter cipher alphabet written directly on f. 142r (first catalogued by Papadopoulos-Kerameus 1894, II pp. 316-319 with Row 2 ν-ω inverted 180 degrees)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "corrected all 12 inverted letters ν-ω on the LoC microfilm leaf and read the unprinted marginal word Δέσποτα with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "saba207",
+    "reading_review": {"grade": "A", "by": "PR review of #5183 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "One common Greek word, \"Δέσποτα\"; five of seven signs clear on the scan, the other two fit."},
+    "label": "f. 142r top margin, unprinted seven-sign cipher word beside the 13th-c. alphabet",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 1,
+    "holes": 0,
+    "floor_used": true,
+    "read_share": 1.0,
+    "summary": "Unprinted 13th-century Byzantine cipher word immediately beside its 24-letter key table: 'Δέσποτα' ('O Master / O Lord'), confirming the correction of P-K's 180-degree plate inversion of ν-ω."
+   }
+  ],
+  "notes": "One word (7 signs): read under the rule for texts of fewer than 40 words. Image-only unambiguous count: 5/7 signs (71.4%: δ ε σ π ο); with constrained-shape resolution of cramped ⊥ (τ) and dark pointed A (α) at positions 6-7: 7/7 signs (100.0%, 1/1 word, 0 holes)."
+ }
+}

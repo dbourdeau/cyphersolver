@@ -36,7 +36,7 @@ Relayed by Viktor Kopp (Radiogram Nr 270; internal Nr 192 signed by Soviet techn
 
 ## Remaining gaps
 
-- 24 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 17-19 with no parallel NARA M316 or Moscow outgoing copy staged
+- 20 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 17-19 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
@@ -58,3 +58,13 @@ The other groups have to be compared too, above all those with a 2, a 9, or a 7 
 
 ### 220 DPI scan verification (25 Dec 2026)
 One visually confirmed handwriting correction applied after 220 DPI inspection: grp[36] 54422 -> 54427 (barred 7 on p. 17; restores благоприятном). All remaining marked words and single dropped group were verified at 220 DPI on pp. 17-19 (blocker set to illegible).
+
+## 250 DPI Scan Re-Verification (29 December 2026)
+
+- Re-checked every remaining bracketed/mismatched group against 250 DPI archival renders of CAW-WBH I.301.8.660 part 4, PDF pp. 17–19.
+- Confirmed 4 additional scan fixes:
+  - group 43 (`50012` -> `50017`, p. 17 bottom-right: crossbar `7`): pair `42` (`ия`) -> `47` (`в`) -> **в** (exact)
+  - group 73 (`06206` -> `06706`, p. 18 row 4 col 6: crossbar `7`): pair `42` (`ия`) -> `47` (`в`) -> **в** (exact)
+  - group 67 (`41112` -> `41117`, p. 18 row 3 col 8: crossbar `7`): pair `26` (`за`) -> `76` (`ю`) -> `выез[ж]ают` (tightened from `выез[ж]а[ю]т`)
+  - group 115 (`18211` -> `18291`, p. 18 row 10 col 2: clear `9`): pair `11` (`у`) -> `91` (`д`) -> `двадц?ть` (resolving initial `д`)
+- Updated replay counts: **53/73 exact words (72.6%)**, 343/380 exact pairs (90.3%), 0.0% unmarked.

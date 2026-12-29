@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "mccarty1911/gonzalezgarza_mar1911_beling",
+ "title": "Federico González Garza (El Paso) to Gustavo A. Madero (New York), 12 March 1911 (CEHM-Carso CMXV.14.1348.2-5): earliest documented Clave G.A. telegram (addition to mccarty1911)",
+ "documents": [
+  {
+   "id": "CMXV.14.1348.2-5",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo CMXV (Archivo Federico González Garza), CMXV.14.1348.2-5 (record 12696)",
+   "date": "12 March 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Federico González Garza -> Gustavo A. Madero",
+   "places": {
+    "from": "El Paso, Texas",
+    "to": "New York"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "Bare ciphertext on the typed sending copy; no contemporary decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 14,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/14/1348/2-5/CMXV.14.1348.2-5.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from a compact cropped JPEG of the CEHM-Carso public scan; all 28 cipher letters (14 digraphic pairs) are sharp."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Clave G.A. 2x15 digraphic table from targets/mccarty1911/key.tsv (five homophonic row letters per row followed by column letter), applied unchanged to an earlier bare sending copy of 12 March 1911.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 13,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "The Clave G.A. card was transcribed and validated by Brice Dudout in targets/mccarty1911 (12 November 2026). CMXV.14.1348.2-5 itself was not read or listed in targets/mccarty1911 or earlier hunts."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents located CMXV.14.1348.2-5, transcribed the 28 cipher letters from the scan, applied targets/mccarty1911/key.tsv unchanged, and ran replay checks. No person has checked the scan or reading.",
+  "tools": [
+   "targets/mccarty1911/gonzalezgarza_mar1911_beling/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 28 cipher letters (14 digraphic pairs across two runs) of CMXV.14.1348.2-5 directly from a compact crop of the CEHM-Carso public scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the validated Clave G.A. table (targets/mccarty1911/key.tsv) unchanged: 14/14 pairs and 2/2 cipher words decode exact (ESCRÍBALE, CARTA).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applies the validated Clave G.A. digraphic table (targets/mccarty1911/key.tsv) unchanged to a previously unread bare sending copy of 12 March 1911 (14/14 pairs exact), extending the documented earliest use of Clave G.A. by twelve days.",
+  "key_file": "key.tsv",
+  "key_evidence": "All 14 digraphic pairs decode verbatim under the validated Clave G.A. card with zero repairs and fit the surrounding Spanish context.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 2 of 2 cipher words (14 of 14 digraphic pairs = 28 letters, 100.0%) exact from key.tsv; image-only count 2/2.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 14,
+   "types": 13,
+   "tokens_per_type": 1.08,
+   "score": -2.173,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "14 digraphic pairs (11 scored letters), below the 40-token / 80-letter standalone validation floor; Clave G.A. is validated in targets/mccarty1911/VALIDATION.md."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-11-12",
+    "source": "targets/mccarty1911",
+    "note": "Transcribed and validated the Clave G.A. key card (CMXV.16.1557.1, scans 12-13)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located bare telegram CMXV.14.1348.2-5 (12 March 1911), transcribed all 14 digraphic pairs from the scan, applied Clave G.A., and verified replay."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Text length 14 pairs (below 40-token standalone validation floor)",
+    "blocker": "too-short",
+    "detail": "The Clave G.A. card is already validated in targets/mccarty1911/VALIDATION.md."
+   },
+   {
+    "item": "CMXV.18.1795.1 typed decipherment register and Narváez 2019 not checked",
+    "blocker": "needs-physical-access",
+    "detail": "Could confirm whether a period decipherment copy exists in 1795.1."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "CMXV.14.1348.2-5",
+    "reading_review": {"grade": "A", "by": "PR review of #5045 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Two cipher words that complete a clear Spanish sentence (short)."},
+    "label": "CMXV.14.1348.2-5, 12 March 1911 (Clave G.A.)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Federico González Garza wires Gustavo A. Madero in New York six days after the Battle of Casas Grandes, reporting losses, Madero's strength at San Diego, the start of the Agua Prieta attack, and urging him to write immediately."
+   }
+  ],
+  "notes": "No image in the repository; the CEHM-Carso scan is linked in sources.tsv."
+ }
+}

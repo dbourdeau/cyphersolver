@@ -1,7 +1,7 @@
 # martinez1920: A. Martínez, Teloloapan, to Álvaro Obregón and to Trinidad Mastache, two cipher telegrams of 22 April 1920
 
 Status: in progress. The write-up was held back on 22 Dec 2026: two steps are untried, a separate key table for the copy to Mastache (the review of PR #3164 counts 16 of 19 words with one, against 12) and a same-key search in item 5842 beyond PDF pages 45-50.
-State so far: read in part. By the strict count of the read bar 26 of 35 words (74.3%) are exactly what the key gives: 14 of 16 in the copy to Obregón (2 holes, read under the short-text floor) and 12 of 19 in the copy to Mastache (63%). 6 more words follow from two declared double values and 3 need a one-letter correction. No code numbers, and the sense is complete in both.
+State so far: read in part. By the strict count of the read bar 25 of 35 words (71.4%) are exactly what the key gives: 13 of 16 in the copy to Obregón (3 holes, one more than the short-text floor allows, so read in part) and 12 of 19 in the copy to Mastache (63%). 6 more words follow from two declared double values and 4 need a one-letter correction. No code numbers, and the sense is complete in both.
 Method: key recovered from ciphertext-only (simulated annealing on the two copies, nothing else given).
 Catalogue: 11826.
 
@@ -59,3 +59,18 @@ Transcription by Anthropic Claude from the PDF at 300 dpi. One reader, not blind
 ## Credit
 
 William L. L. Williams V directed the work; Anthropic Claude transcribed, read and wrote it up. The entry was found and vetted by the project's own sweep.
+
+## Independent verification (29 December 2026)
+
+Blind transcription by `kubafracek` (with Google Gemini in Antigravity) from the UNM item 5842 scan, PDF pp. 47-48 rendered at 300 dpi with zoomed line and cell crops, completed before reading any repository files in `targets/martinez1920/`.
+
+- **Agreement with `transcription.txt`:** 190 of 191 cipher groups match exactly (`ob.p47`: 90/91; `ma.p48`: 100/100); total counts match (91 + 100 = 191).
+- **One palaeographic discrepancy (`ob.p47`, pos 7):** the form clearly reads **`77`** (not `17`) in `27-35-12-41-12-33-77-27-36-33-27`. Both digits have the same looped top-right corner, flared top-left serif and horizontal mid-crossbar as the `7`s in `27` (pos 1, 8, 11), whereas every `1` on the form (`12`, `41`, `12`) is a plain vertical stroke without crossbar or loop. This matches the catalogue `#11826` vetting read (`77`) independently. Context confirms *distrito* (`17` = *s*), so it is a clerk's slip (echoing the second `7` or the following `27`) rather than a new cipher value. Seen on the form in the review of PR #5128; `transcription.txt` now has 77 (29 Dec 2026).
+- **Confirmed doubts and notable digit forms:**
+  - `ob.p47`, pos 24 (`36`, *r* in *tranquilidad*): the first digit is heavily overwritten (a `3`- or `7`-like stroke over an earlier rounded figure such as `0` or `6`) before a clear `6`; `36` is sound.
+  - `ob.p47`, pos 4 (`41`), pos 22 (`36`, for *y* in *acuerdo y*): both clear on the form.
+  - `ma.p48`, pos 22 (`38`, *y* in *acuerdo y*), pos 26 (`17`, for *n* in *tranquilidad*), pos 54 (`14`, *s* in *esperamos*), pos 98 (`36`, for *q* in *parque*): all confirmed as written on the form.
+  - `ma.p48` header `Núm.`: a single cursive `2` with a tall upturned terminal flourish (not `21`), confirming "no. 2".
+  - Header service lines: `ob.p47` has `94/3, 76 of=` (H.D. `9.45`, H.R. `12.10`); `ma.p48` has `101/4, 04 of=` (H.D. `9.45`, H.R. `11.14`). Both carry `Atte`, `A Martínez` and `Pase / El Cap 1º / E Corella =`.
+- **Key pattern confirmed:** `ob.p47` uses `15` for *m* (pos 52) and `25` for *n* (pos 26, 36, 62); `ma.p48` reverses them (`15` for *n* at pos 36, 62, 87; `25` for *m* at pos 52). Both write `35` for *q* in *que* (`ob.p47` pos 80, `ma.p48` pos 75).
+- **Scripts re-run:** `python -B docs/_replay.py martinez1920` reproduces (35 words: 25 exact, 71.4%; 88.6% with declared polyphony; 4 marked, 0 unmarked); `python -B targets/martinez1920/control.py lang/lexicons/es.json.gz` reproduces (`-2.423`; 5,000 shuffled mean `-4.388`, best `-3.204`, sd `0.420`, `z = 4.7`, 0 as good).

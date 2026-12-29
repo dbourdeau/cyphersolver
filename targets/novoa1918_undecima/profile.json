@@ -30,7 +30,7 @@
         "image_quality": "fair"
       },
       "length": {
-        "tokens": 1197,
+        "tokens": 1203,
         "unit": "code groups",
         "measured": true,
         "file": "ciphertext.txt"
@@ -44,7 +44,7 @@
     ],
     "summary": "Structured three-band +10 twin-row alphabetical homophonic substitution shifted by +5 (35/45=a..34/44=i, 55/65=j..54/64=r, 75/85=s..74/84=es) plus syllable codes in 0x/1x/2x/9x, named 'undécima'",
     "symbol_kind": "digits",
-    "distinct_symbols": 74,
+    "distinct_symbols": 76,
     "homophones": {
       "used": true
     },
@@ -128,20 +128,26 @@
       "kind": "verification",
       "what": "Review by an AI agent for the maintainers: the key was run over the transcription by a separate script. PDF pp. 23-26 compared in parts with the scan (on p. 25 five lines, about 115 numbers): the numbers inside the lines agree; numbers cut at the line ends are missing without a mark.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Blind 400 DPI scan audit of all line ends and punch holes on PDF pp. 23-29 (#4747 follow-up): added 8 previously omitted cut/punched numbers (6 on p. 25 right edge, 2 on p. 26 line-1 punch holes), marked all 18 half-seen cut/punched positions (4?, 5?, 6?, 8?, ?2, ?4, ?5, ?9), fixed 2 legible pencil misreadings on p. 27 (41 fue, 75 subscrito), and recovered 96=pre and 97=pro on p. 29 (196/267 exact cipher words = 73.4%, 0.0% unmarked).",
+      "result": "partial"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "All 74/74 distinct codes (1197/1197 tokens = 100%) mapped via +10 twin-row collapse, SA, and the +5-shifted alphabetical grid structure; 198/266 cipher words (74.4%) replay exact, with 68 holes pending scan re-check.",
+    "method_basis": "All 76/76 distinct complete codes (1185/1185 complete tokens = 100%, plus 18 half-seen cut/punched positions) mapped via +10 twin-row collapse, SA, and the +5-shifted alphabetical grid structure; 196/267 cipher words (73.4%) replay exact with 0.0% unmarked differences.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.7444,
+    "fraction_read": 0.7341,
     "fraction_read_method": "measured",
-    "fraction_read_source": "198 of 266 cipher words. 67 have a corrected or supplied letter, 1 is not read.",
+    "fraction_read_source": "196 of 267 cipher words. 70 have a corrected or supplied letter (including words spanning 18 half-seen cut/punched positions), 1 is not read.",
     "first_break": true,
     "verification": [
       "statistical test",
@@ -163,19 +169,19 @@
     ],
     "gaps": [
       {
-        "item": "the ends of the lines (PDF pp. 23-29)",
-        "blocker": "workable",
-        "detail": "numbers that are cut at the ends of the lines, lie in the binding or are under a punch hole are left out of the copy without a mark. On p. 25, line 2 ends in 24, 6[?] and line 3 in 61, 8[?]; the copy has neither. Read the ends of all lines on PDF pp. 23-29 from the scan alone and write ?? for a lost number."
+        "item": "18 half-seen numbers at cut line ends and punch holes (PDF pp. 23-29)",
+        "blocker": "needs-physical-access",
+        "detail": "Blind 400 DPI audit marked all 18 half-seen cut or punched numbers (4?, 5?, 6?, 8?, ?2, ?4, ?5, ?9) in ciphertext.txt, including 6 previously omitted right-edge tokens on p. 25 and 2 punch-hole tokens on p. 26; a less-cropped scan would be needed to recover the cut digits."
       },
       {
-        "item": "67 words with a corrected or supplied letter (replay.tsv, class \"marked\")",
+        "item": "70 words with a corrected or supplied letter (replay.tsv, class \"marked\")",
         "blocker": "workable",
-        "detail": "many stand at the ends of the lines; others may be misreadings of the pencil (42/62, 44/64, 49/69, 41/51) or slips of the clerk."
+        "detail": "Includes words spanning the 18 half-seen cut/punched positions plus clerk slips in the pencil copy (e.g., 44/64, 42/62, 49/69, 58/68)."
       },
       {
         "item": "33 alone before \"lograr\" (PDF p. 24)",
         "blocker": "workable",
-        "detail": "33 is h (habian, p. 27); the word is not read. Look for lost numbers beside it."
+        "detail": "400 DPI scan confirms clear 63. 40. 33. 66. 61. with no missing or obscured digits beside it; 33 is h (habian, p. 27), and the word remains unread ([...])."
       },
       {
         "item": "13 = sej, 27 = s",
@@ -193,9 +199,9 @@
         "translation": "translation.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.7444,
-        "cipher_words": 266,
-        "holes": 68,
+        "read_share": 0.7341,
+        "cipher_words": 267,
+        "holes": 71,
         "summary": "Gen. G. Novoa reports from Toluca to Gen. Pablo González on arresting officers and civilians involved in a planned barracks uprising in Toluca and Jajalpa (including Gen. Leocadio Parra, Col. Hermógenes Vázquez, and Tenth Brigade officers) and initiating court-martial proceedings.",
         "reading_review": {
           "grade": "B",
@@ -212,25 +218,25 @@
     "provenance": "contributed",
     "fraction_read_unit": "words",
     "validation": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "model": "Spanish 4-gram LM (es-modern)",
       "file": "decryption.txt",
-      "tokens": 1197,
-      "types": 74,
-      "tokens_per_type": 16.176,
-      "score": -2.550376,
+      "tokens": 1185,
+      "types": 76,
+      "tokens_per_type": 15.592,
+      "score": -2.548175,
       "nulls": {
         "shuffled_codes_length_preserving": {
           "n": 5000,
-          "mean": -6.338968,
-          "sd": 0.415486,
-          "max": -4.809443,
-          "z": 9.12,
+          "mean": -6.31078,
+          "sd": 0.407053,
+          "max": -4.710976,
+          "z": 9.24,
           "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial length-preserving random permutation of the 74 mapped codes in key.tsv (control.py): z = +9.12, 0/5000 exceedances, p = 0.000200."
+      "notes": "5,000-trial length-preserving random permutation of the 76 mapped codes in key.tsv (control.py): z = +9.24, 0/5000 exceedances, p = 0.000200."
     }
   }
 }

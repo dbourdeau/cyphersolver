@@ -1,17 +1,18 @@
-"""Build the key used for the 31 Aug 1515 letter (key/KEY_carpi1515.tsv) from our own evidence only.
+"""Build the key used for the 31 Aug 1515 letter (key/KEY_carpi1515.tsv).
 
 Step 1. Rebuild the gloss key of 28 Nov 2026 with the frozen builder, from the contemporary interlinear glosses of
 Carpi's letters 33-2-3, 29-2-57 and 29-3-9 (verification/r2_2026-11-28/KEY_SOURCE.tsv), and check that it is
 byte-identical to the frozen, FreeTSA-stamped KEY_R2.tsv. Writes key/gloss_key_r2.tsv.
 
 Step 2. Write the working key in the shape codes of transcription/SIGN_CHART.md. Every value has one basis:
-  gloss   - the value of the rebuilt gloss key (step 1) for the same shape code;
-  gloss&  - the sign stands under the gloss word '&' in 33-2-3 (the builder gives one letter per sign, so it gave t);
-  pencil  - given by a legible word of the later pencil decipherment over fol. 106r lines 9-11 (checked below);
-  letter  - inferred inside this letter, from the places listed.
-Where the working value differs from the gloss key, the row says so. The values were compared with Anton Walder's
-published table (Geheime Post, 2015, Abb. 1) after they had been set; that table is cited in NOTES.md and is not
-copied here.
+  gloss        - the value of the rebuilt gloss key (step 1) for the same shape code;
+  gloss&       - the sign stands under the gloss word '&' in 33-2-3 (the builder gives one letter per sign, so it gave t);
+  pencil       - given by a legible word of the later pencil decipherment over fol. 106r lines 9-11 (checked below);
+  letter       - inferred inside this letter, from the places listed;
+  walder+gloss - identified in Anton Walder, Kryptographie unter Kaiser Maximilian I. (2015, pp. 100-102, 131-133, 169,
+                 174 Anhang C) from 29-2-57 and verified directly on the full-resolution AIS scans of the contemporary
+                 interlinear glosses in 29-2-57 (1 June 1513) and 29-2-50 (1513).
+Where the working value differs from the gloss key, the row says so.
 
 Step 3. Check the pencil basis: decode the groups under the pencil words with the working key and print them side
 by side with the pencil words.
@@ -70,6 +71,12 @@ ROWS = [
  ('7', 'et', 'gloss&', '7', 'stands under the gloss "&" in 33-2-3; the gloss key, one letter per sign, gave t'),
  ('8', 'con', 'pencil', '8', '"con" written over 106r 11.7; contra 106v 12.3; the gloss key has 8 = m'),
  ('F', 'a', 'gloss', 'F', 'phi; one place in this letter (106v 2.10), where the sense needs f'),
+ ('5', 'NULL', 'walder+gloss', '', 'null (Blendzeichen): Walder 2015 pp. 100-101, 169, 174; verified on 29-2-57 fol. 1r l. 4 (esse), l. 6 (Aragon + 5 2), fol. 2r l. 13 (renuerent 5 2 m), l. 19 (gallorum 2 5), l. 22 (nunc = oo d 5 oo r), l. 24 (M.V. 5 2 m) and 29-2-50'),
+ ('2', 'NULL', 'walder+gloss', '', 'null (Blendzeichen): Walder 2015 pp. 100-101, 169, 174; verified on 29-2-57 fol. 1r l. 6 (Aragon + 5 2), fol. 2r l. 13 (renuerent 5 2 m; est 2), l. 19 (gallorum 2 5), l. 22 (nunc = oo d 2 oo r), l. 24 (M.V. 5 2 m) and 29-2-50'),
+ ('M1', 'NULL', 'walder+gloss', '', 'null (Blendzeichen, three-legged m): Walder 2015 pp. 100-101, 169, 174; verified on 29-2-57 fol. 2r l. 13 (renuerent 5 2 m), l. 23 (esse = +o 4 m 4 +o), l. 24 (M.V. 5 2 m) and 29-2-50'),
+ ('AR', '<Papa>', 'walder+gloss', '', 'nomenclator sign (Sagittarius arrow) = Pope Leo X: Walder 2015 pp. 101, 132, 174; verified on 29-2-57 fol. 1r l. 4 (glossed papam), l. 5 (papa), l. 28 (ponti), fol. 2r l. 12 (ponti) and 33-2-3 img 07 l. 17 (Pont.)'),
+ ('ZZ', '<Veneti>', 'walder+gloss', '', 'nomenclator sign (Aquarius two wavy lines) = Republic of Venice: Walder 2015 pp. 101-102, 174; verified on 29-2-57 fol. 2r l. 13 (glossed Venetos) and l. 24 (Venetos)'),
+ ('M2', '<Rex_Arragoniae>', 'walder+gloss', '', 'nomenclator sign (Virgo) = King Ferdinand II of Aragon: Walder 2015 pp. 131 fn. 314, 174; verified on 29-2-57 fol. 1r l. 4 (glossed Re: Arrago:), l. 6 (M2 5 2 glossed Re: Arra:), l. 19 (Re: Arrago:), l. 25 (Re: Arra:)'),
 ]
 seen = set()
 with open(T / 'key' / 'KEY_carpi1515.tsv', 'w', encoding='utf8', newline='\n') as f:
@@ -80,7 +87,8 @@ with open(T / 'key' / 'KEY_carpi1515.tsv', 'w', encoding='utf8', newline='\n') a
         if basis == 'gloss': assert gv == val, (code, gv, val)
         f.write(f"{code}\t{val}\t{basis}\t{gk}\t{gv}\t{'yes' if gv == val else ('no' if gv else '-')}\t{note}\n")
 print('key/KEY_carpi1515.tsv:', len(ROWS), 'codes;', sum(1 for r in ROWS if r[2] in ('gloss', 'gloss&')), 'from the gloss key,',
-      sum(1 for r in ROWS if r[2] == 'pencil'), 'from the pencil,', sum(1 for r in ROWS if r[2] == 'letter'), 'from this letter')
+      sum(1 for r in ROWS if r[2] == 'pencil'), 'from the pencil,', sum(1 for r in ROWS if r[2] == 'letter'), 'from this letter,',
+      sum(1 for r in ROWS if r[2] == 'walder+gloss'), 'from Walder 2015 + direct 29-2-57/29-2-50 gloss verification')
 
 # step 3
 sys.path.insert(0, str(T / 'scripts'))

@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "mundic1912/beling_226",
+ "title": "Mexico to Luis León de la Barra (Paris), cipher telegram of 7 March 1912 (CEHM-Carso X-1.3.226.1, mundic1912 key sheet 3)",
+ "documents": [
+  {
+   "id": "X-1.3.226.1",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo X-1, X-1.3.226.1 (Archivo No. 58,654)",
+   "date": "7 March 1912",
+   "year": 1912,
+   "country": "Mexico",
+   "route": "Mexico City -> Luis León de la Barra, Paris",
+   "places": {
+    "from": "Mexico City",
+    "to": "Paris"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 149,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/X-1/3/226/1/X-1.3.226.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "30 five-letter groups (149 letters) printed on French telegraph tape; reverse (.0002) carries only the Paris address."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Monoalphabetic simple substitution over Spanish from targets/mundic1912 (confirmed by period key sheet CEHM X-1.24.2918.1 sheet 3), with polyphonic n=t|u from telegraph transmission of ñ as n.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "Directly attests three sheet-3 letters absent from X-1.3.207.1 and X-1.3.239.1: g=q, i=x, j=f."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "research/hunt_2026-12-23/cehm4/held.json (Daniel Bourdeau's search lane spotted X-1.3.226.1 and drafted a reading with targets/mundic1912/key.tsv, leaving 'acertar gs' unread).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling directed the project. AI agents transcribed the CEHM telegraph tape at full resolution, decoded it mechanically under targets/mundic1912/dudout/key_sheet3.tsv, ran statistical controls, and resolved the closing word acertarás. No person has checked the transcription or reading.",
+  "tools": [
+   "targets/mundic1912/beling_226/decode.py",
+   "targets/mundic1912/beling_226/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Downloaded CEHM-Carso X-1.3.226.1 (.0001 and .0002), confirmed the telegram is bare despite the misfiled CEHM card summary, and transcribed all 30 five-letter groups (149 letters) from the printed telegraph tape.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied targets/mundic1912 period key sheet 3 (X-1.24.2918.1, dudout/key_sheet3.tsv), directly attesting g=q, i=x, j=f and reading 16 of 18 words verbatim (resolving acertarás).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "control.py scored the single-valued key projection (n=t) at -4.3256 vs 5,000 random permutations (mean -9.7951, sd 0.6605, max -7.2453, z = 8.28, p <= 0.00020).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "docs/_validate.py (es-modern order 4, 149 tokens, 19 types): reading -2.535; 200 random keys mean -7.795 (z = 5.7); 6 shuffled refits mean -4.067 (z = 10.9); verdict pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied the existing validated key of targets/mundic1912 (confirmed by period key sheet CEHM X-1.24.2918.1 sheet 3) mechanically to the bare printed telegraph tape X-1.3.226.1.",
+  "key_file": "key.tsv",
+  "key_evidence": "Matches targets/mundic1912/key.tsv and period sheet 3 (dudout/key_sheet3.tsv), newly attesting g=q, i=x, j=f; 5,000-permutation control reaches z = 8.28; docs/_validate.py passes (z = 5.7 vs random keys, z = 10.9 vs shuffled refits).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.889,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 16 of 18 cipher words exact (88.9%), 2 single-letter telegraph slips (esp[e]rando, con[t]esta), 1 transcription doubt (group 28, last letter in a fold); read under the short-text floor (<= 2 holes in < 40 cipher words).",
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 149,
+   "types": 19,
+   "tokens_per_type": 7.84,
+   "score": -2.535,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.795,
+     "sd": 0.92,
+     "max": -5.114,
+     "z": 5.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.067,
+     "sd": 0.141,
+     "max": -3.895,
+     "z": 10.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.796,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.535; polyphony 0.0 (single-valued n=t projection); 0 unread tokens"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "lccompany",
+    "role": "key or decipherment used",
+    "date": "2026-11-12",
+    "note": "Original ciphertext-only recovery of the mundic1912 substitution alphabet (PR #466)."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-01",
+    "note": "Period key sheet CEHM X-1.24.2918.1 sheet 3 (PR #1139, dudout/key_sheet3.tsv)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "note": "First noticed X-1.3.226.1 and drafted a reading with targets/mundic1912/key.tsv in research/hunt_2026-12-23/cehm4/held.json."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: verified tape transcription, resolution of acertarás, attestation of sheet-3 letters g=q, i=x, j=f, controls, and packaging."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two single-letter telegraph slips (E for F in esp[e]rando; T for N in con[t]esta)",
+    "blocker": "needs-physical-access",
+    "detail": "Both letters are crisply printed on the Paris receiving tape X-1.3.226.1; the Mexico City outgoing draft would show whether the slips occurred at encipherment or in transmission."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "X-1.3.226.1",
+    "reading_review": {"grade": "B", "by": "PR review of #5138 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected Spanish telegram; two slips and one letter in a fold."},
+    "label": "Mexico to Luis León de la Barra (Paris), 7 March 1912",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.889,
+    "cipher_words": 18,
+    "holes": 2,
+    "floor_used": true,
+    "clear_markup": "⟦⟧",
+    "summary": "Warns against grave commitments to confront the government that would expose León de la Barra to attacks and persecutions, advising him to wait for the opportune moment to succeed.",
+    "note": "16 of 18 cipher words exact (88.9%); 2 single-letter telegraph slips (esp[e]rando, con[t]esta); passes short-text floor."
+   }
+  ]
+ }
+}

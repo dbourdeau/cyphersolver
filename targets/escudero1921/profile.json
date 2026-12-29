@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "target": "escudero1921",
+ "title": "M. Escudero to P. H. Suárez (Félix Díaz), 13 October 1921: bare composite reversed-letter and A=14 cipher (CEHM-Carso DCXXI.3.247.2, Lead #12918)",
+ "documents": [
+  {
+   "id": "DCXXI.3.247.2",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.3.247.2, p. 1",
+   "date": "13 October 1921",
+   "year": 1921,
+   "country": "Mexico",
+   "route": "M. Escudero -> Señor P. H. Suárez (Félix Díaz)",
+   "places": {
+    "from": "Mexico",
+    "to": "United States"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 72,
+    "distinct": 31,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/247/2/DCXXI.3.247.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "11 bare cipher words (72 signs across reversed-letter and A=14 numbered layers) verified on zoomed crop; typewriter capital I denotes digit 1."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Composite two-layer homophonic substitution interleaving Escudero's reversed 27-letter alphabet (W=a..A=w, 9=x, 8=y, 7=z) with his ascending A=14 numbered alphabet (14=a..40=z) within single words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 31,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "Distinct composite key folder (links to targets/escudero1923 which covers the reversed-letter layer alone)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "both alphabets of M. Escudero and their mixed use on four other letters: research/hunt_2026-12-23/mexico5 (felicista_keys.py, held.json)",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the project. AI agents transcribed DCXXI.3.247.2 from the CEHM scan, recovered the composite reversed-letter + A=14 key via exhaustive zero-crib search, ran permutation controls, and translated the passages. No person has checked the transcription or reading.",
+  "tools": [
+   "targets/escudero1921/derive_key.py",
+   "targets/escudero1921/decode.py",
+   "targets/escudero1921/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Downloaded CEHM-Carso DCXXI.3.247.2 (Lead #12918) and verified all 11 bare cipher words (72 tokens) on a full-resolution zoomed crop.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "derive_key.py exhaustively scored all 270 composite (direction, letter_shift, numeric_A) hypotheses with es-modern 4-grams (zero cribs), uniquely recovering (rev, shift=0, A=14) at -2.4456 vs runner-up -4.8097 (margin +2.3642).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "control.py scored the composite key at -2.4456 vs 5,000 random symbol permutations (mean -8.6249, sd 0.8882, max -5.6744, z = 6.96, p <= 0.00020).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "docs/_validate.py scored 72 tokens (31 types, 2.32 tok/type) at -2.526 (verdict too short due to two interleaved alphabets in one short letter).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "The key was already in the repository (see prior work); the solver is an independent check. Zero-crib exhaustive search over all 270 composite (direction, letter_shift, numeric_A) pairs (derive_key.py) uniquely recovers Escudero's interleaved reversed-letter and A=14 numbered alphabets on bare letter DCXXI.3.247.2 (Catalogue Lead #12918).",
+  "key_file": "key.tsv",
+  "key_evidence": "Zero-crib derive_key.py uniquely recovers (rev, 0, A=14) by +2.3642 over runner-up; 5,000-permutation control reaches z = 6.96 (0/5,000 exceed); corroborated independently by targets/escudero1923 reversed-letter alphabet.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.818,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 9 of 11 cipher words exact under replay ñ/n folding (81.8%; 8/11 = 72.7% strictly separating J=ñ from K=n), 2 marked typist omissions (cast[u]lo, instru[c]tor), 0 unmarked, 0 doubts.",
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 72,
+   "types": 31,
+   "tokens_per_type": 2.32,
+   "score": -2.526,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "72 tokens across 31 types (two interleaved alphabets); too short for free-annealer verdict in _validate.py, confirmed by constrained derive_key.py (+2.3642) and 5,000-perm control (z = 6.96)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "Both alphabets and their mixed use, research/hunt_2026-12-23/mexico5."
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "date": "2026-12-27",
+    "note": "Catalogued DCXXI.3.247.2 in open Lead #12918 (and published the reversed-letter layer alone in targets/escudero1923)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: first transcription and bare-ciphertext reading of DCXXI.3.247.2 (Lead #12918), composite two-layer solver and permutation control, and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two single-letter typist omissions (cast[u]lo, instru[c]tor) and J=ñ typed for K=n in maqui[n]as",
+    "blocker": "no-key-material",
+    "detail": "Verified verbatim on zoomed crop of the unique surviving typescript."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.3.247.2",
+    "reading_review": {"grade": "B", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Fits the clear text well; 3 letters wrong in 11 words."},
+    "label": "M. Escudero to P. H. Suárez (Félix Díaz), 13 October 1921",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.818,
+    "cipher_words": 11,
+    "holes": 2,
+    "floor_used": false,
+    "clear_markup": "⟦⟧",
+    "summary": "Reports awaiting instructions on Alberto Pineda and Cástulo Pérez, and announces that the Aviation Corps (28 cadets and flying machines) has aligned with Félix Díaz through instructor José Orta.",
+    "note": "9 of 11 cipher words exact under replay folding (81.8%; 8/11 = 72.7% without ñ/n folding); 100% bare on scan."
+   }
+  ]
+ }
+}
