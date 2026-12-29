@@ -12,12 +12,12 @@ SOURCES = {
 
 READINGS = {
     "P023": "al ll[e]gar a esta plaza proced[e]nte de esa capital tuve conocimiento que dur[a]nte la noche se llevaban [a] efecto juntas de conspiracion contra el gobiern[o] constitucional segun pormen[o]",
-    "P024": "res de los cuales t[i]ene conocimiento la secretaria de gue[rr]a y ma[r]ina asi co[m]o este cuart[el] de que [...] lograr [s]or[pr]ende[r] [a] l[o]s conspi[r]ad[o]res dicte las medidas del caso habiendo sid[o] [com]isionados p[a]ra la captura de estos al c gral fernando vizcayno y c",
-    "P025": "oronel j natividad sanch[e]z quienes log[rar]on en el tran[s]curso de [l]a [no]che y de [l]a [m]adrugada de ho[y] a[pr]ehender en esta plaza a los que [c]a[p]itaneaban las e[x]pr[e]sad[a]s juntas y que son los sigu[i]entes [g]eneral leocadio pa[rr]a cap prime[r]o arnul[fo]",
-    "P026": "[g]alleg[o]s cap pri[m]ero martiniano ruiz subtenientes rigo[b]erto garc[ia] [e]duardo martinez ramo[n] del toro y paisanos al[fo]n[s]o villasenor carlos hernandez asi co[m]o el [c]oronel hermogenes vazquez que fue apre[h]endido en lerma a donde se",
-    "P027": "[f]ue despues de te[r]mina[d]a la j[u]nta [i]gualm[e]nte fue[r]on a[pre]hendi[d]os [p]or el sub[s]crito hoy [en] la manana en jajalpa los sigu[ien]tes ofici[a]les que pert[en]eciero[n] al e[j]e[rcito] j[ef]es y [o]ficiales de la decima [bri]g[a]da los cuales habian sido puestos a disposicion de ese cuartel gral de ope[r]acion[es] en los dias pasados y s",
-    "P028": "on los siguientes ttes [e]ustogio leonides buitron manuel uribe jose nunez y subte secu[n]dino moya adv[i]ert[o] a ud que estos of[ic]iales venian con el fin de incorporarse a los conspira[d]ores para dar un cuarte[l]azo en esta plaza e[l] que tendria verificativo",
-    "P029": "la mad[r]ugada de ma[n]an[a] procedo con toda energia a hacer la averiguacion previa c[or]respo[n]di[e]nte pa[r]a que en su op[o]rtunidad se [celebre] en consej[o] de gue[rr]a e[x]traordinario el proceso [respectivo]"
+    "P024": "[r]es de l[o]s cuales t[i]ene conocimiento la secretaria de gue[rr]a y ma[r]ina asi co[m]o este cuart[el] de que [...] lograr [s]or[pr]ende[r] [a] l[o]s conspi[r]ad[o]res dicte las medidas del caso habiendo sid[o] [com]isionados p[a]ra la captura de estos al c gral fernando vizcayno y c",
+    "P025": "oronel j n[a]tivida[d] sanch[e]z quienes log[rar]on en el tran[s]curso de [l]a [no]che y de [l]a [m]adrugada de ho[y] a[pr]ehender en esta plaza a los que [c]a[p]itaneaban las e[x]pr[e]sad[a]s juntas y que son los sigu[i]entes [g]eneral leocadio pa[rr]a cap prime[r]o arnul[f]",
+    "P026": "o galleg[o]s cap pri[m]ero martiniano ruiz subtenientes rigo[b]erto garc[ia] [e]duardo martinez ramo[n] del toro y paisanos al[fo]n[s]o villasenor carlos hernandez asi co[m]o el [c]oronel hermogenes vazquez que fue apre[h]endido en lerma a donde se",
+    "P027": "fue despues de te[r]mina[d]a la j[u]nta [i]gualm[e]nte fue[r]on a[pre]hendi[d]os [p]or el subscrito hoy [en] la manana en jajalpa los sigu[ien]tes ofici[a]les que pert[en]eciero[n] al e[j]e[rcito] j[ef]es y [o]ficiales de la decima [bri]g[a]da los cuales habian sido puestos a disposicion de ese cuartel gral de ope[r]acion[es] en los dias pasados y s",
+    "P028": "on los si[g]uientes tt[es] [e]ustogio leonides buitron manuel uribe jose nunez y subte secu[n]dino moya adv[i]ert[o] a ud que estos of[ic]iales venian con el fin de incorporarse a los conspira[d]ores para dar un cuarte[l]azo en esta plaza e[l] que tendria verificativo",
+    "P029": "la mad[r]ugada de ma[nan]a procedo con toda energia a hacer la averiguacion previa c[or]respo[n]di[e]nte pa[r]a que en su op[o]rtunidad se [celebre] en consej[o] de gue[rr]a e[x]traordinario el proceso [respectivo]"
 }
 
 
