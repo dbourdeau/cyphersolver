@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "target": "pereyaslavy1945",
+  "title": "UPA Company \"Pereyaslavy I\" Operational and Casualty Reports, November 1945 – April 1946 (ЦДВР acdvr-31-10-004 to -043)",
+  "documents": [
+    {
+      "id": "avr-28243-28282",
+      "read": "read in part",
+      "shelfmark": "ЦДВР, Lviv, acdvr-31-10-004, -008, -009, -015, -023, -030, -034, -043 (avr.org.ua records 28243, 28247, 28248, 28254, 28262, 28269, 28273, 28282)",
+      "date": "25 Nov 1945 – 11 Apr 1946",
+      "year": 1945,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "UPA Company \"Pereyaslavy I\" (TV-13 \"Roztochchia\", VO-2 \"Buh\") -> sector command",
+      "language": "Ukrainian",
+      "pages": 8,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear handwritten Ukrainian operational and casualty reports surround 52 enciphered names, places, and figures; no contemporary decipherment appears on the sheets (record 28269 mentions the village of Rohizno in clear text in col. 6 beside its enciphered form in col. 5)."
+      },
+      "length": {
+        "tokens": 295,
+        "distinct": 32,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/28243 (and 28247, 28248, 28254, 28262, 28269, 28273, 28282)",
+        "image_quality": "fair",
+        "notes": "Transcribed directly from archival PDF renders and zoomed crops of all eight 1-page manuscripts (291 cipher letters across 48 enciphered words using 32 distinct Cyrillic letters, plus 4 disguised numeric figures = 295 replay units)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Period-7 Gronsfeld additive shift [1, 2, 8, 1, 9, 4, 5] (date 12.8.1945) over the 33-letter Galician Ukrainian alphabet with ґ and ь at index 32 (Nov 1945 – Feb 1946) and 32-letter alphabet without ґ (Mar – Apr 1946, continuous across surname+given name), plus numeric disguise stripping 2 leading and 3 trailing dummy digits in doc. 28248.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 33,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 5
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not listed in catalogue.json, existing targets, or open PRs; no prior decipherment found in published Litopys UPA historiography.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling (ajbeling): directed archival search, review, and packaging",
+    "models": [
+      "AI agents"
+    ],
+    "tools": [
+      "Python ciphertext-only key recovery (derive_key.py), mechanical decoder (decode.py), replay adapter (replay.py), and 5,000-trial null control (control.py)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Located and downloaded all eight enciphered 1-page reports of UPA Company \"Pereyaslavy I\" (acdvr-31-10-004..-043) from avr.org.ua and verified zero overlap with existing targets or catalogue entries.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Rendered all eight pages and zoomed word crops, transcribing all 52 enciphered tokens (48 letter words totaling 291 letters, plus 4 disguised numeric figures in doc. 28248).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ],
+      "what": "Recovered period-7 Gronsfeld date key [1, 2, 8, 1, 9, 4, 5] (12.8.1945) ciphertext-only via derive_key.py on a disjoint clear-text Ukrainian bigram model, identified the 33-letter (Nov 1945 – Feb 1946) to 32-letter (Mar – Apr 1946) clerk switch, and recovered the 2-leading/3-trailing digit disguise rule in doc. 28248.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random 0..9 and 0..32 period-7 key null controls (control.py) across all 48 letter words (291 letters) under two-era (z = 7.17 and 9.24, 0/5000) and single-alphabet A33/A32 sensitivity models (z = 6.42–8.01, 0/5000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "Bigram score -3.2615 on 48 letter words (291 letters) using disjoint clear-text Ukrainian LM (3,454 letters); 5,000 random 0..9 period-7 keys: mean -4.2096, sd 0.1323, z = 7.17, 0/5000; 5,000 random 0..32 period-7 keys: mean -4.2560, sd 0.1077, z = 9.24, 0/5000 (control.py; single-alphabet A33 and A32 controls also pass with z = 6.42–8.01, 0/5000)."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Period-7 Gronsfeld date key [1, 2, 8, 1, 9, 4, 5] (12.8.1945) recovered ciphertext-only by derive_key.py and confirmed by 5,000-trial null controls (z = 7.17 and 9.24, 0/5000), reproducing 32 of 52 cipher tokens exact (61.5%; image-alone exact 29/52 = 55.8%; 211/295 units = 71.5%) plus 7 bracket-marked place names, with 13 unread tokens.",
+    "first_break": true,
+    "provenance": "contributed",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.json: 32 of 52 cipher tokens exact (61.5%; 28/48 letter words + 4/4 disguised numbers; image-alone exact 29/52 = 55.8%), 7 bracket-marked place names, 13 unread [...] tokens (20 holes total, 0.0% unmarked)",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.615,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "avr-28243-28282",
+        "label": "Eight enciphered operational and casualty reports of UPA Company \"Pereyaslavy I\" (Nov 1945 – Apr 1946)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.615,
+        "cipher_words": 52,
+        "holes": 20,
+        "summary": "Eight handwritten UPA Company \"Pereyaslavy I\" reports (Yavoriv/Roztochchia area, Nov 1945 – Apr 1946) documenting sabotage raids, anti-informer actions, and nine fallen fighters; 32 of 52 enciphered tokens match the recovered 12.8.1945 Gronsfeld key and numeric disguise rule exactly, 7 local place names carry one bracket-marked slip/variant, and 13 tokens stand as [...]."
+      }
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-29",
+        "note": "Located the eight enciphered reports in avr.org.ua, transcribed all 52 enciphered tokens from archival scans, recovered the period-7 date key [1, 2, 8, 1, 9, 4, 5] and numeric disguise rule ciphertext-only, and produced the reading, English translation, replay adapter, and 5,000-trial null controls (Andrew Beling (ajbeling), with AI agents)"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "13 unread cipher tokens ([...]) across six reports (docs 28243, 28248, 28254, 28262, 28269, 28273, 28282)",
+        "blocker": "needs-physical-access",
+        "detail": "Eleven garbled names/villages resist all tested single-key variants, offsets, alphabets, date keys, keywords, and sibling VO-2/TV-13 keys (even though S50 on doc. 28282 is immediately followed by exact S51 Степан at offset 6); S30 is a single-letter-slipped personal surname left unemended; S39 has an ambiguous cursive capital. Archival duplicates or published regional casualty registers are needed to resolve them."
+      },
+      {
+        "item": "7 bracket-marked local place names (S03, S10, S14, S22, S26, S40, S43)",
+        "blocker": "illegible",
+        "detail": "Recurring local villages (Мельники, Яворів, Завадів, Шурова) each contain one clerk slip or handwritten г/ґ or е/є substitution; marked in brackets and excluded from the exact read count."
+      }
+    ]
+  }
+}
