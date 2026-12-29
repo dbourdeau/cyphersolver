@@ -20,7 +20,7 @@ and answers. The letter of spring 1794 has no date; April or May is inferred fro
 | 7. 7 June 1794 | 0077 | 41 | 0078 | sound out Marshal Potocki; the rising cannot resist Russia and Prussia together |
 | 8. 21 June 1794 | 0073 | 39 | 0074 | stop carrying Polish government letters in the Dutch packet |
 
-`letters.md` is the contributor's text, unchanged: all numbers, the French line by line with doubtful places marked,
+`letters.md` is the contributor's text, unchanged but for two lines of scan 0251 right (below): all numbers, the French line by line with doubtful places marked,
 and English translations. `numbers_1.txt` to `numbers_8.txt` have the 431 numbers alone.
 
 ## Why the numbers are taken as filler
@@ -35,9 +35,12 @@ and English translations. `numbers_1.txt` to `numbers_8.txt` have the 431 number
 5. Review: the French code that Van Reede used from 1782 (DECODE R1024; `vanreede1787`, `vanreede1792`) gives no
    sentence in any of the eight letters.
 6. Contributor: five real letters in the Dutch code of the time share many groups with each other, and the five letters here
-   that are mainly numbers (3, 4, 5, 7 and 8) do not. Review: together their ten pairs share 20 groups where 12.9 are
+   that are mainly numbers (3, 4, 5, 7 and 8) share far fewer. Review: together their ten pairs share 20 groups where 12.9 are
    expected by chance. Most of the excess is one pair, letters 3 and 4: 10 against 3.9, in about 4 of 1,000 random
-   runs. A writer who invents numbers may repeat favourites, so this does not show a code, but the overlap is not nil.
+   runs. The contributor repeated the test (29 December 2026): 10 shared numbers, 4.2 on average with each number moved
+   at random by up to 60, 10 or more in about 0.4% of 4,000 runs; one of the ten pairs shares more than chance, far less
+   than letters in the real code do. A writer who invents numbers may repeat favourites, so this does not show a code, but
+   the overlap is not nil.
 
 Not proved: a real code changed for every letter would also share few groups. For letters 2 to 8 "filler" is an
 inference.
@@ -48,18 +51,33 @@ inference.
   strokes above or below them (for example 167, 190, 450, 7006, 2360, 2400) that are not in the transcription. Van
   Reede's real code uses such marks, so here they would be part of the show, or a point against filler.
 - Hidden text on scans 0265 right, 0279 right, 0078 left and 0251 right: agrees.
-- Two gaps on scan 0251 right can be filled. Line 1 begins "verrés que je me borne à faire sousentendre"; line 9 reads
+- Two gaps on scan 0251 right can be filled (the contributor agrees, 29 December 2026; now in `letters.md`). Line 1 begins "verrés que je me borne à faire sousentendre"; line 9 reads
   "pour déjouer les differentes vues de ceux qui voudroient par des".
 - Not checked: the other scans, and De Leeuw's thesis on Dutch cryptology.
 
+## Marks on the numbers (contributor, issue #4108, 29 December 2026; not checked in the review beyond scan 0264)
+
+The contributor looked at all nine number pages again. Marks stand only in two letters, both with the numbers in Van
+Reede's own hand:
+
+- letter 2, 27 November 1791, scan 0264 right, last two rows: 167 (strokes below), 190 (two bars over the 0), 450 (a
+  small hook above), 7006 (a bar and a caret above, a stroke below), 2370 (a stroke through the end), 15 (a bar above),
+  11 (bars above and below), 01 (a stroke below), 2360 (bars above and below the 0), the second 2400 (bars above).
+- letter 6, 1794, scan 0092 left, last two rows: 231 and 1112 in the second row (bars above and below), more in the
+  third row, which ends with a double bar; on scan 0092 right a crossed sign after 777.
+
+None on the five number pages in the clerk's hand (scans 0262, 0249, 0216, 0077, 0073), nor in Van Reede's short lines
+of 20 August 1791 (0278 right, 0279 left), apart from ruled lines under the date and the first row. The marks fit the
+reading as filler (he may have copied the look of his real code), but do not show it by themselves.
+
 ## Transcription doubts
 
-- 167, 190, 450, 7006, 2360, 2400 (letter 2, scan 0264 right) - read: as given, each with a bar or stroke; checked: image, transcription (marks not given); what the marks mean is open.
+- 167, 190, 450, 7006, 2370, 15, 11, 01, 2360, 2400 (letter 2, scan 0264 right) and 231, 1112 and the third row (letter 6, scan 0092 left) - read: as given, with bars, strokes or hooks (listed above); checked: image, transcription (marks not in the number files); what the marks mean is open.
 
 ## Remaining gaps
 
 - Uncertain and unread places in the French text, marked in `letters.md` - blocker: workable, on the scans.
-- Bars and strokes on the numbers of letter 2, and whether other letters have them - blocker: workable.
+- What the bars and strokes on the numbers of letters 2 and 6 mean - blocker: no-key-material; no key of these numbers is known, and they may be part of the show.
 
 ## Credit
 
