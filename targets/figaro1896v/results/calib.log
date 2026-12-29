@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  15%|█▍        | 30/202 [00:00<00:00, 278.06it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1110.35it/s]
+60 test words
+lam 0 top1 45% top3 68% top10 87% top50 97% | margin>=1: 43 words, 53% right; margin>=2: 30 words, 57% right; margin>=4: 17 words, 82% right; margin>=8: 9 words, 78% right; 
+lam 0.3 top1 48% top3 75% top10 85% top50 98% | margin>=1: 41 words, 56% right; margin>=2: 26 words, 69% right; margin>=4: 17 words, 82% right; margin>=8: 8 words, 75% right; 
+lam 0.5 top1 50% top3 77% top10 87% top50 98% | margin>=1: 43 words, 56% right; margin>=2: 25 words, 76% right; margin>=4: 16 words, 88% right; margin>=8: 5 words, 100% right; 
+lam 0.7 top1 50% top3 78% top10 85% top50 98% | margin>=1: 37 words, 65% right; margin>=2: 25 words, 76% right; margin>=4: 15 words, 80% right; margin>=8: 3 words, 100% right; 
+lam 0.9 top1 48% top3 63% top10 82% top50 95% | margin>=1: 35 words, 66% right; margin>=2: 26 words, 77% right; margin>=4: 11 words, 91% right; margin>=8: 3 words, 100% right; 
+lam 1 top1 47% top3 57% top10 75% top50 92% | margin>=1: 35 words, 66% right; margin>=2: 20 words, 80% right; margin>=4: 8 words, 75% right; margin>=8: 2 words, 100% right; 
