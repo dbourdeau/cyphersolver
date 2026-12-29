@@ -10,12 +10,12 @@
 # @L8: son tres [m]il h[o]m[b]res
 # @L9: [m]añana [s]igo sobre Tula
 # @L10: [senisoideso] [c]upo al Valle por [hacer]
-# @L11: más y le manif[esté] y le manif[esté] [entlulos]
+# @L11: más y le manif[esté] y le manif[esté] [entlyloi]
 # @L12: [int]eresante que [e]ra [a] operar [a] al ataq-
 # @L13: ue de Tula y conte[s]tó que no tenía orden
 # @L14: del Gobernador l[e] manifesté que [v]olv-
-# @L15: iera [a ir a] operar al Valle que solo [bv h bg b re]
-# @L16: [sentra y ona] ver si p[or]
+# @L15: iera [a ir a] operar al Valle que solo [?vhbgbre]
+# @L16: [sentra y ona] ver si p[od]
 # @L17: [saben ir] a Tula
 
 ## Telegram 1 — 23 October 1876, 12:36 a.m., Tula (PDF p. 171)

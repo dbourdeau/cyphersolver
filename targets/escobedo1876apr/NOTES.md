@@ -29,7 +29,7 @@ Status: **in progress** (read in part: 10 of 14 cipher words = 71.4% exact, 4 wo
 - [x] clear-pages: the clear words on the same sheets fit the reading; no decipherment seen there.
 - [x] known-keys: compared by script with every key.tsv of the project's Mexican folders (review, 28 December 2026).
 - [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
-- [ ] retry: the bracketed words, from the scan.
+- [x] retry: 300 dpi blind re-check of all four bracketed words on `10833 p. 631` (2026-12-29) confirmed every sign matches the ink verbatim: L1 `[fue]` is clearly `v, o,`; L1 `o[c]upado` is clearly cursive `z,` with lower loop (distinct from crossed `x,`); L3 `[q]ue` is clearly `j,` (downstroke + left descender loop, identical to `j,` in *por*/*Porfirio*/*Juchipila*, lacking the closed oval of `q` in clear *que* on the same line); L3 `Juc[h]ipila` is clearly `g,` (closed oval + straight descender loop, identical to `g,` in `e, g,` four tokens earlier). Zero transcription errors.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, PRs, and issues (no prior write-up).
 - [x] Downloaded `SEDENA_AH_XI_481_4_10833.pdf` and recorded URL and SHA-256 in `sources.tsv`.
 - [x] Verified mechanical replay (`0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +4.95`, `1/5000`).
