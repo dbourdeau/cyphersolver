@@ -231,6 +231,11 @@ PAGES = [
          blurb='A whole Gospel lectionary from the Cistercian abbey of Villers-la-Ville written in a scribe&rsquo;s own alphabet, letter for letter, with Old French fever charms, Latin and Picard recipes and Marian prayers added at the end, mostly by a second hand. Denis printed the alphabet in 1795, after Kollar; corrected here against the Vulgate (653 of 658 letters on two checked pages), it fits the Gospels on every page checked. The charm leaves are deciphered in part, 1,254 of 3,567 words: Adam of St Victor&rsquo;s <i>Salve mater salvatoris</i>, Isidore&rsquo;s names of God with Agla for Aquila, &ldquo;Totes fevres garir&rdquo;; in the rest the charm hand&rsquo;s e, d and o cannot be told apart on the only images.',
          quote='&ldquo;Totes fevres garir&rdquo; &middot; to cure all fevers',
          rights='Image: &Ouml;sterreichische Nationalbibliothek, Cod. 1134, via the &Ouml;NB viewer (DTL_8053086)'),
+    dict(slug='bnfvowels', footer_date='December 2026', label='One cipher in nine books, BnF Latin', year='9th&ndash;15th century', y=1150, place='Paris (BnF)', st='solved', stt='read',
+         title='One cipher in nine medieval books: hidden words in BnF Latin manuscripts',
+         blurb='A search of machine-read manuscripts found nine Latin books that hide words in the common cipher of medieval scribes, each vowel written as the next letter. They hold horoscopes, a recipe for a quarrel, the monks&rsquo; Christmas poultry, a rule for Advent, two owners&rsquo; marks, a bishop&rsquo;s address and notes on grammar. 427 of 432 words are read; three of the nine books had been deciphered in print.',
+         quote='&ldquo;Trouble between two people&rdquo;: the hidden words of a recipe',
+         rights='Biblioth&egrave;que nationale de France, Latin 5294, 7299A, 7497, 12711, 13090, 13360, 14167, 17848, 17868 (Gallica)'),
     dict(slug='alphen1200', footer_date='December 2026', label='Alphen sword inscription', year='12th-13th c.', y=1200, place='Alphen aan den Rijn', st='stuck', stt='not solved',
          title='The Alphen aan den Rijn sword inscription',
          blurb='A sword blade found in the Rhine bed at Alphen aan den Rijn in 2002, with silver-inlaid letters on both faces. Re-read on the museum depot&rsquo;s photographs, it is a Latin invocation with marked abbreviations. It may hold a garbled copy of Psalm 143:1, which other blades carry, but the evidence for that is weak and there is no connected reading.',
@@ -281,6 +286,11 @@ PAGES = [
          blurb='The scribe Petros finished a Coptic Apocalypse in 1381 or 1382; the book is now in Cairo. Under his name and the date stands a small line in secret letters: God have mercy on him, amen.',
          quote='&ldquo;God have mercy on him, amen.&rdquo;',
          rights='Drawing: Cyphersolver; manuscript: Coptic Orthodox Patriarchate, Cairo (film linked, not reproduced)'),
+    dict(slug='latin3719', footer_date='December 2026', label='Coded verses, BnF Latin 3719', year='beginning of the 13th century', y=1205, place='Limoges', st='found', stt='rule in the catalogue; whole page read',
+         title='O black monks: coded verses in a book from Limoges (BnF Latin 3719)',
+         blurb='Among pen trials in a book from the abbey of Saint-Martial stand five coded lines, each vowel moved two letters on. They hold two Bible openings, a couplet on a flower and an old love, and a line mocking the Benedictines, whose house owned the book. The library&rsquo;s catalogue already explains the rule and quotes two of the verses.',
+         quote='&ldquo;O black monks, you are not slow when it comes to rich food.&rdquo;',
+         rights='Biblioth&egrave;que nationale de France, Latin 3719 (Gallica btv1b52502489w)'),
     dict(slug='latin2819', footer_date='December 2026', label='Red letters in a chant book, BnF Latin 2819', year='13th century?', y=1250, place='Saint-Maurin (Agenais)', st='found', stt='not a cipher',
          title='Sing, lords, for it is a feast: thirty red letters in a margin (BnF Latin 2819)',
          blurb='Thirty red letters run down a margin in a medieval book in Paris, beside chants for a procession. The library&rsquo;s catalogue guesses a magic formula in code. They read as plain Old Occitan, the language of the troubadours: go at a walking pace, sing, it is a feast.',
@@ -351,6 +361,11 @@ PAGES = [
          blurb='A Coptic book for Holy Week in Paris ends with two lines of odd signs. A catalogue of 1890 says that some of the letters seem secret and others cannot be deciphered. They are Coptic in the usual cipher of the scribes, with many letters bent out of shape: a man named Raphael, probably the scribe, asks to be remembered.',
          quote='&ldquo;For God&rsquo;s sake, remember me, the sinner Raphael. May God give you a reward.&rdquo;',
          rights='Images: Biblioth&egrave;que nationale de France, via Gallica'),
+    dict(slug='latin6943', footer_date='December 2026', label='A date in cipher, BnF Latin 6943', year='1326', y=1326.6, place='Bellano?', st='found', stt='already in print',
+         title='A date in cipher: Saturday 30 August 1326 (BnF Latin 6943)',
+         blurb='At the end of a medical book master Petrus &Ccedil;ucha of Bellano dated and signed his work. Three coded lines below repeat the date, with every letter written as the next one in the alphabet: Saturday, the last day but one of August 1326. A catalogue of scribes&rsquo; notes had printed the solution in 1979, which we found after our own reading.',
+         quote='&ldquo;And this was in the current year 1326, on Saturday, the last day but one of the month of August.&rdquo;',
+         rights='Biblioth&egrave;que nationale de France, Latin 6943 (Gallica btv1b10029524w)'),
     dict(slug='stgall1334', footer_date='December 2026', label='St Gall saying in two vowel ciphers 1334', year='1334', y=1334, place='St Gall manuscript, now Wolfenb&uuml;ttel', st='solved', stt='key from adjacent plaintext',
          title='A saying in two vowel ciphers, St Gall manuscript, 1334',
          blurb='Under the year 1334, a reader of a tenth-century St Gall manuscript wrote one Latin saying twice, once with each vowel as the next letter of the alphabet and once with each vowel as one to five dots. The clear words <i>omnia dat</i> below the lines give the opening. Both lines give the same proverb, 14 of 14 cipher words; one line above them is not read.',
@@ -9302,3 +9317,6 @@ IMAGES['delaware95recipes'] = ('delaware95recipes_lead.jpg', 'A red heading and 
 IMAGES['martinez1918'] = None
 IMAGES['reims1269'] = ('reims1269_catalogue.jpg', 'The cipher lines as printed in 1904', 'Catalogue g&eacute;n&eacute;ral des manuscrits des biblioth&egrave;ques publiques de France XXXIX (1904), p. 367, via the Internet Archive')
 IMAGES['moermann1726c'] = None
+IMAGES['latin3719'] = ('latin3719_lines.jpg', 'The five coded lines of f. 109r', 'Biblioth&egrave;que nationale de France, Latin 3719 f. 109r, via Gallica')
+IMAGES['latin6943'] = ('latin6943_colophon.jpg', 'The closing notes of f. 107v, the last three lines in cipher', 'Biblioth&egrave;que nationale de France, Latin 6943 f. 107v, via Gallica')
+IMAGES['bnfvowels'] = ('bnfvowels_17848.jpg', 'The recipe with four coded words, Latin 17848', 'Biblioth&egrave;que nationale de France, Latin 17848, Gallica view 37')
