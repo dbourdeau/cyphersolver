@@ -1,0 +1,135 @@
+# mcintosh1864: three coded letter endings of Isaac McIntosh, 1864 (catalogue 1290)
+
+Proposed class: read in part; the maintainers set it. Catalogue 1290, archive request ar-762.
+Three letters from Isaac McIntosh to Harriet (Hattie) McIntosh end with a few lines in a mixture of figures and
+letters. We read them here from the scans of the Wilson Library, with the table 1-9 = a e i o u l m n r, every other
+letter written plain. The same table is documented in `targets/musty1864`. Two places stay open, and no person has
+checked the transcription or the text.
+
+## The documents
+
+- **Holder.** Wilson Special Collections Library, UNC-Chapel Hill, Harriet R. McIntosh Papers, 1861-1874 (#04794),
+  folder 4. Finding aid: https://finding-aids.lib.unc.edu/catalog/04794
+- **Writer.** The finding aid names Isaac McIntosh, soldier of the 28th North Carolina and uncle of Hattie; the
+  catalogue has "Isaac L. McIntosh". The identification is theirs.
+- **Images.** Scans of folders 3 and 4 supplied by the library for research. They are not republished, and no image is
+  in this folder. Page numbers are those of the PDF of folder 4.
+
+| page | letter | coded lines | coded groups |
+|---|---|---|---|
+| 29 | 23 May 1864, Lynchburg | 3, after the signature | 18 |
+| 38 | 28 August 1864, near Petersburg | 4, after the signature | 34, and 2 struck or blotted places |
+| 42 | 18 September [1864], Petersburg | 2, after the postscript | 15 |
+
+The year of the third letter is deduced from the neighbouring leaf and from the contents.
+
+## The system
+
+| figure | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| letter | a | e | i | o | u | l | m | n | r |
+
+The five vowels in order, then l m n r. Every other letter is plain and word division is kept.
+
+The same table is documented in `targets/musty1864` (Andrew Beling, PR #1200), for the diary of Peter H. Musty of Ohio,
+and in Jakob Dopp's post on the Clements Library blog (14 February 2018), which gives seven of the nine values from
+Musty's letters. That post concerns Musty only; it says nothing about McIntosh. We know of no link between the two
+writers, who were on opposite sides. A schoolbook table, or one in common use at the time, could explain the
+agreement; that is a hypothesis we have not tested. `key.tsv` is a copy of the musty1864 table, with its source.
+
+## Method
+
+1. One AI reader viewed the 102 PDF pages of folders 3 and 4 and transcribed the coded lines (transcription A). This
+   reader recognised the probable system while reading.
+2. A second AI reader transcribed the three passages (transcription B). This reader had been given the assignment of
+   the figures. The rule was to write the form seen, with a doubt mark, even where it gave a worse word.
+3. The criterion was written and hashed before the measurement (SHA-256 `c909414a...`), and transcription B was frozen
+   by hash (`309f1471...`) in the same minute. The working transcription came before the criterion.
+4. Criterion: plausible English over at least 10 consecutive words, and a share of valid words more than 0.30 above
+   the best of 200 random assignments of the same nine letters to the nine figures. A valid word is a group listed
+   in /usr/share/dict/words ("web2"); of single letters only "a" and "i" count. No spelling was corrected.
+5. Places where A and B differed were shown to a third AI reader who judged the form only, without readings or key.
+
+## Counts
+
+| measure | value |
+|---|---|
+| signs in transcription B | 233 (146 figures, 87 letters), and 2 [#]; 14 doubtful |
+| valid groups | 58 of 67 = 0.8657 |
+| best of 200 random assignments | 0.4776 (mean 0.2160) |
+| margin | 0.3881 (threshold 0.30) |
+| longest run of valid groups | 18 |
+| agreement of A and B | 232 of 236 positions = 0.9831 |
+
+The criterion is met. The groups not in web2 are tel (2), leter (3), answerd, wating, plese and nt. "tel", "leter" and
+"bin" also occur in the plain text of these letters, in the same hand. Computed after the freeze, and without effect
+on the verdict: transcription A gives 0.8696 against 0.4928; B with 3 for the open 8 gives 0.8806 against 0.4925; B
+without its 12 doubtful groups gives 0.8909 against 0.4727.
+
+## The text
+
+The writer's spelling is kept. `[#]` = struck or blotted; `[nt/it]` = open.
+
+- p. 29: you may tel miss mag that i answerd her leter and i want her to write to me
+- p. 38: tel miss mag that i should like to hear from her one time more i wrote her the last leter [#] and bin wating [#]
+  for an answer from her but have not received [nt/it] yet
+- p. 42: i will send a leter in yours which you will plese hand to miss mag
+
+"Mag" is also named in plain writing in the letter of 31 March 1864 (p. 22), and a plain postscript of October 1864
+(p. 48) has a message for "Miss Mag".
+
+## Transcription doubts
+
+- 1 or a smudge (p. 38 l. 3, after 62t29) - read: [#]; checked: image, decode, both transcriptions; **open**. Reader A has a doubtful 1, reader B a smudge, the form-only judge a 7 (low confidence, blot not excluded). A 1 would give "a".
+- 8 or 3 (p. 38 l. 4, sixth group, first sign) - read: [nt/it]; checked: image, decode, both transcriptions; **open**. Reader A has 3, reader B a doubtful 8, the form-only judge 8 (medium confidence, 3 not excluded). 8 gives "nt", 3 gives "it"; the sense favours "it".
+- y (p. 29 l. 1, second group, third sign) - read: may; checked: image, decode, both transcriptions; reader A hesitated between y and g, the judge has y (medium confidence).
+- [#] (p. 38 l. 3, after w1t38g) - read: [#]; checked: image, decode, both transcriptions; reader A saw a doubtful o, then a struck sign; the judge a stain, then a blot.
+- 18d (p. 29 l. 2, third group) - read: and; checked: image, decode, both transcriptions; the judge sees a blot, a clogged 8, then a rather than d (low confidence). "and" rests mainly on the context.
+- s (p. 42 l. 2, second group, fourth sign) - read: plese; checked: image, decode, both transcriptions; s for all three, with low confidence from the judge.
+
+The other doubt marks `[x?]` are in the reader columns of the transcription. They do not change the main reading.
+
+## Limits
+
+- **Not blind to the key.** Both readings knew the system: reader A recognised it while reading, reader B was given the
+  assignment. The agreement of 232 of 236 is therefore not the agreement of two readers independent of the system.
+- Both transcriptions, the form judgements and this folder are the work of AI agents. No person has checked them.
+- The random assignments use the same nine letters: they test the assignment, not other systems.
+- The text is short, 67 groups in all.
+
+## Outside the measurement
+
+An isolated "3,6,7" stands at the foot of p. 22 (31 March 1864). With the same table it gives i, l, m, which would fit
+initials with a middle name in L. This is a hint from three signs, seen after the key was open; we draw no conclusion.
+
+## Prior work
+
+The finding aid says that several of his letters end in code; we found no published reading (one web search and the
+finding aid, 29 December 2026). The finding aid does not say which code, or whether anyone had read it. Catalogue 1290
+and its vetting of 3 November 2026 note no decipherment.
+
+## Remaining gaps
+
+- p. 38 l. 3, after 62t29: 1 or a smudge - blocker: workable; a person could look at the scan or the original.
+- p. 38 l. 4, sixth group: "nt" or "it" - blocker: workable; a person could look at the scan or the original.
+
+## Escalation
+
+- [x] siblings: folders 3 and 4 viewed by one AI reader (102 PDF pages); coded lines on pages 29, 38 and 42 of folder 4 only, besides the "3,6,7" of p. 22. The hospital letters of October and November 1864 in folder 4 show no code. The other folders were not seen.
+- [x] clear-pages: no decipherment, key, alphabet or word list seen in the two folders.
+- [x] known-keys: the musty1864 table was applied unchanged.
+- [x] print: one web search and the finding aid (above).
+- [ ] key-rebuild: not done; the key was not recovered from the ciphertext.
+- [ ] retry: the two open places have not been looked at by a person.
+
+## Credits
+
+The same table is documented in musty1864 (Andrew Beling) and, for seven values, by Jakob Dopp (Clements Library).
+Images: Wilson Special Collections Library, UNC-Chapel Hill. Scans obtained by Brice Dudout; work done with Claude agents.
+
+## Files
+
+- `key.tsv`: the nine values, copied from `targets/musty1864/key.tsv`; the third column concerns Musty's letters.
+- `transcription_mcintosh1864.tsv`: every group, with both transcriptions; `settled` is the frozen transcription B, doubt marks kept. `[x?]` doubtful, `[a|b]` two forms possible, `[#]` struck or blotted. `reading` gives the usual spelling in square brackets. `basis`: agreed, form (settled on form) or open. `checked_on_image` "yes": also shown to the form-only judge.
+- `decryption_mcintosh1864.txt`: `key.tsv` applied to `settled`, doubt marks dropped, the open group shown as `[nt/it]`.
+- `profile.json`: the cipher profile.
