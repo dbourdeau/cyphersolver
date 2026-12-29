@@ -493,7 +493,7 @@
         "detail": "Inventoried and still workable with the rebuilt key; no complete reading claimed."
       }
     ],
-    "notes": "PARTIAL: counted on the key alone, two letters of 1674 are read (17/27 November 56 of 58, December 10 of 10) and three are read in part (June 77 of 86, September 97 of 103, 27 November 275 of 290); the period words give the full text of the first four. The letter of October 1676 is read in part, 31 of 35. The letter of June 1676 is read in part. June 1676 letter: strict fractions are 94.96%, 94.60% and conditional 95.32%; same-code direct gloss support 241/278 (86.7%). Twelve residual I tokens and one unread s439 remain under selve; gemelte adds a thirteenth I token. Historical H/C/M/I bands are not repository-grade totals. Coverage does not establish coherent sense; mede remains awkward and v274 conflicts. No contemporary decipherment of this letter; controls were not rerun for this addition.",
+    "notes": "PARTIAL: counted on the key alone, two letters of 1674 are read (17/27 November 56 of 58, December 10 of 10) and three are marked read in part (June 77 of 86, September 97 of 103, 27 November 277 of 290); the period words give the full text of the first four. The letter of October 1676 is read in part, 31 of 35. The letter of June 1676 is read in part. June 1676 letter: strict fractions are 94.96%, 94.60% and conditional 95.32%; same-code direct gloss support 241/278 (86.7%). Twelve residual I tokens and one unread s439 remain under selve; gemelte adds a thirteenth I token. Historical H/C/M/I bands are not repository-grade totals. Coverage does not establish coherent sense; mede remains awkward and v274 conflicts. No contemporary decipherment of this letter; controls were not rerun for this addition.",
     "provenance": "contributed",
     "credits": [
       {
@@ -537,6 +537,12 @@
         "role": "transcription",
         "date": "2026-12-26",
         "note": "With AI agents: the letter of October 1676 (letter_1676-10-30/) transcribed, read in part with this folder's key and translated; two codes added from glosses"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-29",
+        "note": "With AI agents: the open groups of 11 September and 27 November 1674 compared again with the images; 60 = l added and one apostrophe corrected in Andrew Beling's transcription (27 November 277 of 290). No person checked the images."
       }
     ],
     "texts": [
@@ -611,7 +617,7 @@
         "doc": "1674-11-27b",
     "reading_review": {"grade": "B", "by": "PR review of #3952 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected. 275 of 290 cipher groups come whole from the key alone; the words of the time give the others."},
         "state": "read in part",
-        "read_share": 0.9483,
+        "read_share": 0.9552,
         "label": "England, 27 November 1674, NA 3.01.18 inv. 247 scans 78L-80L",
         "transcription": "letters1674/transcription/nov27_1674_tx.txt",
         "decryption": "letters1674/decryption/nov27_1674.txt",
@@ -619,7 +625,7 @@
         "translation": "letters1674/reading/nov27_1674_en.md",
         "language": "nl",
         "cipher_words": 290,
-        "holes": 15,
+        "holes": 13,
         "summary": "Audiences with Charles II about Sweden and Brandenburg: the King says his honour and word bind him to France and that as mediator he cannot favour one side; Van Beuningen answers him.",
         "contemporary": "letters1674/period_readings.tsv"
       },
