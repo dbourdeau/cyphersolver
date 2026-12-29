@@ -260,3 +260,13 @@ Page images of 11 more identified manuscripts: Millet Ae Manzum 470, 695, 752; A
 With the 22 of `targets/ljs51corpus/tree_script_elsewhere.md` that is 33. One more is unplaced (*Mafatih asrar al-huruf*, library not stated), and one is on a building (Bastam).
 Trees used in running words or answers in six of the 11: Manzum 470, 695, 06 Hk 3655, McGill 0389/37, Pers. 93 (not read), Persan 219. That makes 17 of 33.
 Manzum 470, 695, 752 and 06 Hk 3655 were already cited in Turkish studies (Eguz 2010, Tas 2019).
+
+## Two Istanbul University manuscripts, and Çelebioğlu and Kasā'ī read (29 Dec 2026)
+**Istanbul University Library TY 4091**, ff. 6b-28a (27 images). Riddles with answers in red trees and in digits with strokes. 41 groups of trees: 27 give whole words or letters that make sense, 11 need a check, 3 are not read (`counts_nekty04091.tsv`). A second agent counted the strokes from crops without decoding; it corrected two first readings (*kemer*, *kanbur*). Nine answers have the word, or its Turkish equivalent, written beside the trees. The riddles themselves were not all read, so most words have not been tested against their riddle.
+**Istanbul University Library TY 3698**, f. 87a: heading *hatt-ı şecerî* and five trees, 1-1 5-2 4-3 1-4 and a fifth with 4 right and 5 left, which the rule does not allow. Not read; perhaps a sample of the script.
+
+**Çelebioğlu** (paper given in 1986; reprinted 1998, pp. 505-518), now read. P. 510 gives the riddle and answer *sünger*, "sponge", from Manzum 470 f. 76b, before Egüz (2010). Note 3 there lists tree riddles in Manzum 470, 695 and 752 (before Taş 2019), TY 3698 and TY 4091, and these not seen by us: Bursa, Orhan 348 ff. 21a-22b and 1265 f. 50b; Süleymaniye, Hüsrev Paşa 626 f. 2b and Zühdü Bey 615 f. 49b; Ankara, Milli Ktp. Cönk 29; DTCF, M. Ozak 384; TTK, Cönk 198 f. 24a. P. 509 n. 4: a poem by Kadrî with words in trees, DTCF Saip 2345. P. 509 n. 3: a friend who worked in the Eminönü produce market in 1956-57 remembered growers marking crates with signs like the tree script, to tell the broker the quality.
+
+**Kasā'ī** (*Āyina-yi Mīrāth* 42, autumn 1387/2008, pp. 186-199), now read. Prints pages of four manuscripts in the National Library of Iran: 18589 f. 90b (a prayer for the scribe's parents in trees, with the letters), 18588 f. 75b ("this book, the gloss of Mullā...", 22 letters given, end not understood by Kasā'ī), 15802 p. 21 (alphabet, *qalam-i mushajjar*, rule stated), 12359 f. 7a (*Mafātīḥ al-rumūz*, alphabet, *qalam-i sarv*). The reproductions are small; no trees counted.
+
+Scans on the library's site: https://nek.istanbul.edu.tr/ekos/TY/nekty04091.pdf and https://nek.istanbul.edu.tr/ekos/TY/nekty03698.pdf . No picture from them is used here: permission not asked.
