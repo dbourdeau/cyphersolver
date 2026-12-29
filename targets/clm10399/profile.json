@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "clm10399",
+ "title": "Clm 10399 no. 3 (12/22 October 1632): a letter in George Lasry's known table, with period glosses, Munich, BSB",
+ "documents": [
+  {
+   "id": "clm10399-n3",
+   "read": "not read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10399, no. 3 (old f. 44), scan 23, bsb00116448",
+   "date": "12/22 Oct 1632",
+   "year": 1632,
+   "country": "unknown",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Period hand glosses over each of the 15 runs.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 87,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription-clm10399-v23.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB scan 23 of bsb00116448, full resolution.",
+    "image_quality": "fair",
+    "notes": "One reading by one model, not independent of the glosses; 5 groups carry a doubtful digit and one is illegible."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters, with homophones spaced 24 apart (e = 32, 56, 80); 87 groups in 15 runs among clear Latin.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period glosses written over each run on the page itself. The letter table is George Lasry's, published with rusdorff1625 and also used in rakoczi1632, rakoczi1632b, spens1626 and haga1632 (recognised in review, 28 December 2026).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout supplied the images and directed the work.",
+  "tools": [
+   "check_known_table.py",
+   "mesure.py",
+   "mkkey.py (this folder)"
+  ],
+  "models": [
+   "Claude Sonnet 5.5 (claude-sonnet-5-5)"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "The 87 groups of 15 runs and the period glosses read from the full-resolution scan by one model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "Numbers seen in this letter listed with the letter the gloss gives (mkkey.py, values_seen.tsv); 38 numbers with a value, two open. Not a separate key.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "Criterion hashed before calculation; each run held out in turn, 200 shuffled tables. Direct table 62/84 = 0.738 (bar 0.85: not met); mod 24 table 75/84 = 0.893 (met, not blind).",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "Table of DECODE R4126 applied once unchanged: 1 of 84 letters, no word read.",
+   "result": "ruled out",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "George Lasry's table (rusdorff1625), as it stands in haga1632/key.tsv, applied unchanged (check_known_table.py): right letter for 83 of 87 groups, 11 of 15 words whole. The match was pointed out by Daniel Bourdeau in review of PR #4788.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "method_basis": "The words come from the period glosses over the runs. The key was already known (George Lasry, rusdorff1625); applied unchanged it is the check.",
+  "key_evidence": "Known table unchanged: 83 of 87 groups, 11 of 15 words whole. Earlier test from the page alone: direct table 62/84 (bar not met), mod 24 table 75/84 (not blind).",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "contemporary decipherment"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "key or decipherment used",
+    "note": "the letter table, published with rusdorff1625"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "decipherment of the time written over the runs",
+    "date": "1632"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Brice Dudout, with Claude agents: the runs and glosses of scan 23; the known table applied",
+    "date": "2026-12-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "27 in Suabachij (no value in the table), 46 in magna, 71 in imprudentissima",
+    "blocker": "not-attempted",
+    "detail": "A slip of the writer or a misread digit; a second reading of the scan would tell the digits."
+   }
+  ]
+ }
+}

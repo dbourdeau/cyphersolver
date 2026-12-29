@@ -17,3 +17,23 @@ The squadron of the 3rd Cavalry, stationed at Perote, withdrew from that place b
 ## 5 August 1879, from Orizaba: where to lodge the First Regiment
 
 General Zertuche claims that the First Regiment will be better lodged at Tehuacán. I do not think it advisable that it go to that place, and I am only waiting for the paymaster to provide two or three days' pay for it to march to Chalchicomula, leaving here fifty horses with their complement of officers.
+
+Made in the review of issue #4954 (AI agent). [ ] = not settled in the cipher, or added for the sense.
+
+## 8 July 1880, Enríquez: the electors of Veracruz
+
+The electors of Veracruz, friends of ours, are in danger of being murdered today in Alvarado by the people, stirred up by agents of Terán, who exploit the hatred of Tlacotalpam, where I am from. Do me the favour of seeing the President, so that by his influence he may prevent misfortunes.
+
+Made in the review of issue #4986 (AI agent). [ ] = not settled in the cipher, or added for the sense.
+
+## 8 October 1880, Enríquez: Colonel Agustín Ynzunza detained
+
+Colonel Agustín Ynzunza presented himself today at these headquarters, coming from that capital, with a passport dated yesterday. Among the documents taken from the so-called general Antonio Martínez there was found a general's commission in favour of the said Ynzunza. For this reason I have detained him until you are pleased to decide what I am to do with him.
+
+## 13 October 1881, Cerda: the force for Jalapa has no money
+
+The force that is to leave for Jalapa is ready, but the Treasury office says that it has not received an order to supply money.
+
+## 25 August 1882, Méndez: Tobón and Castillo are back
+
+Key of General Cerda. I received your two telegrams of yesterday. Forces of the State are actively pursuing rebels, who have disbanded completely. The kidnapped Tobón, Castillo and companions returned to their homes, although badly wounded. I shall send a detailed official report to that Ministry.

@@ -121,6 +121,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 68 tokens, 18 types, en-modern order 4: reading -2.689 per letter; Verdict: too short.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Bryce Adams with Antigravity / Gemini (issue #4989): 68 of 68 letters copied from IE_MA_CP_05_02_01.pdf p. 70, blind by their account, no difference; 14 of 14 words. Their dictionary search (MICHAEL first) was not run by the maintainers.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -151,7 +157,8 @@
   "verification": [
    "matched control",
    "key confirms",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "gaps": [
    {
@@ -179,6 +186,13 @@
     "note": "the 2nd Southern Division intelligence officer's typed copy of the intercepted telegram (despatch No. 132, 29 Oct 1921, Collins Papers IE-MA-CP-05-02-01 p. 70)",
     "date": "1921",
     "source": "https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_01.pdf#page=70"
+   },
+   {
+    "who": "bryceadams",
+    "role": "verification",
+    "note": "With Gemini: all 68 cipher letters copied from the scan before the files here were opened, no difference; dictionary search repeated with another model (reported); the day on the stamp.",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4989"
    }
   ],
   "texts": [

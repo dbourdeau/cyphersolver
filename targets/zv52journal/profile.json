@@ -1,0 +1,275 @@
+{
+ "schema_version": 1,
+ "target": "zv52journal",
+ "title": "Z. V. 52. in Le Journal, August 1900 to September 1901",
+ "documents": [
+  {
+   "id": "1900-08-04",
+   "read": "read in part",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 4 August 1900, Z. V. 52., p. 8 (bpt6k7623224f)",
+   "date": "4 August 1900",
+   "year": 1900,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 213,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7623224f/f8.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
+   }
+  },
+  {
+   "id": "1901-05-07",
+   "read": "read in part",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 7 May 1901, Z. V. 52., p. 6 (bpt6k76287966)",
+   "date": "7 May 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 74,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k76287966/f6.item",
+    "image_quality": "fair",
+    "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
+   }
+  },
+  {
+   "id": "1901-09-22",
+   "read": "read in part",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 22 September 1901, Z. V. 52., p. 6 (bpt6k7624198q)",
+   "date": "22 September 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 79,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624198q/f6.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reversed alphabet of 26 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "after reading",
+   "used": false,
+   "where": "This repository, research/audit_2026-12-13_french_shifts, records 9688 and 9946 of review.tsv: the machine output of the reversed alphabet from the machine-read text of two of the three notices; not transcribed, corrected or translated."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Key found by the contributor: reversed alphabet of 26 letters.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script, signs compared with the scan; 65 of 79 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8228,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "65 of 79 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "The key is a rule with almost nothing to choose."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+    "note": "Machine output of the same key from the machine-read text; not transcribed or translated."
+   },
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5004",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5004)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "4 August 1900: ulm, Ffvivg, zrnzgv, ovgggiv, ulrmh, Xvmg.zov, selfgvi, hlfuuuvig",
+    "blocker": "too-short",
+    "detail": "wrong, missing or worn signs in a notice printed once"
+   },
+   {
+    "item": "7 May 1901: evrmh, xsznyiv, kziglft",
+    "blocker": "too-short",
+    "detail": "wrong, missing or worn signs in a notice printed once"
+   },
+   {
+    "item": "22 September 1901: Tlv, vxirv, gzr",
+    "blocker": "too-short",
+    "detail": "wrong, missing or worn signs in a notice printed once"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1900-08-04",
+    "label": "4 August 1900",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_words": 43,
+    "holes": 8,
+    "read_share": 0.814,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5004 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected French with scattered holes."
+    },
+    "summary": "A traveller at Limoges; the death of the agent there nearly cost the writer the post."
+   },
+   {
+    "doc": "1901-05-07",
+    "label": "7 May 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_words": 13,
+    "holes": 3,
+    "read_share": 0.7692,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5004 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected French with scattered holes."
+    },
+    "summary": "Come to the Central Hotel at Limoges, room 74."
+   },
+   {
+    "doc": "1901-09-22",
+    "label": "22 September 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_words": 23,
+    "holes": 3,
+    "read_share": 0.8696,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5004 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Connected French with scattered holes."
+    },
+    "summary": "Travel dates: Bourges, Limoges, Guéret, Dun."
+   }
+  ],
+  "first_break": false
+ }
+}

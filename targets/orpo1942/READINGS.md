@@ -29,13 +29,13 @@ A [historical account (p. 11, note 71)](https://www.fv-zentrale-stelle.de/files/
 ## E72 · Brest to Proskurov · G.P.D. 665/4 (Weierud 2020, p. 12)
 
 > Weitergabe durch Fernspruch an Gebietskomm. Kamenez-Podolsk.
-> SSuPF teilt mit, dass von dort Mitgabe von [je] zwo Schutzmännern
+> SSuPF teilt mit, dass von dort Mitgabe von je zwo Schutzmännern
 > für Arbeitertransporte bis nach Nikolajew beabsichtigt ist. Transporte
 > sind von Gebietskomm. zu Gebietskomm. weiterzuleiten. Begleitung
 > durch eigene Schutzmänner nur bis nächsten Gebietskomm. Rechtzeitig
 > Gen. Komm. Brest benachrichtigen.
 
-The recipient is to relay the message by telephone. Plans to send two policemen with the worker transports all the way to Nikolajew are discussed. The instruction calls for a handover from one district authority to the next, with each escort accompanying the transport only to the next district. Brest is to be notified in good time. The raw `IIE` before `ZWO` is tentatively read as *je*. The abbreviated office titles remain abbreviated.
+The recipient is to relay the message by telephone. Plans to send two policemen with the worker transports all the way to Nikolajew are discussed. The instruction calls for a handover from one district authority to the next, with each escort accompanying the transport only to the next district. Brest is to be notified in good time. The raw `IIE` before `ZWO` is read as *je*: the same sheet writes *Nikolajew* with `II` for *j*. The abbreviated office titles remain abbreviated.
 
 **The two missing ciphertext characters can be inferred from context.** With zero-based offsets, `E72b` has `T.` at 32 and `.M` at 34. The interrupted passages suggest `GEBIETSKOMM`, `WEITERZULEITEN`, and `BEGLEITUNG`. Plaintext pairs `MW` and `EL` at (16, 33) and (34, 51) encrypt to `TX` and `IM`. Both surviving ciphertext letters agree. The missing letters would be `X` and `I`. The original gaps remain unmarked (`?`) in the raw files.
 

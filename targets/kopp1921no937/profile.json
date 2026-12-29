@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "6707",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Central Military Archive, Warsaw (CAW-WBH), NDWP Division II, I.301.8.660, part 7, ff. 843-844, PDF pp. 3-4; Toruń 074, Berlin relay 49 W145",
    "date": "6 January 1921",
    "year": 1921,
@@ -33,7 +33,7 @@
     "by": "llm from images",
     "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=3",
     "image_quality": "poor",
-    "notes": "Fair copy by Zynarski (przepisał) of a reception by Olejniczak, 7 January 1921. By the contributor's agent, first without the key (635 letters, no gap), then re-checked at 300 DPI with the key known (11 letters). The review compared rows 1-4 of the body with the scan: the fourth group of row 2 reads vaeim on the sheet, vaein in the copy."
+    "notes": "Fair copy by Zynarski (przepisał) of a reception by Olejniczak, 7 January 1921. By the contributor's agent, first without the key (635 letters, no gap), then re-checked at 300 DPI with the key known (11 letters). 29 Dec 2026: 47 of the 49 groups changed in issue #4950 were seen on the scan by the review and taken, with seven letters of the review; all with the key known."
    }
   }
  ],
@@ -118,10 +118,16 @@
    "kind": "verification",
    "what": "Review of #4809: our own script gives the posted output letter for letter; the order is in no key file of the repository; rows 1-4 of p. 3 compared with the scan (vaeim on the sheet); reading.tsv counted.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Contributor's re-reading of both sheets at 300 DPI with the key known (issue #4950), 49 groups. The review compared all 49 with the scan: 47 taken, two refused (vxmrn, mssep), seven more letters read by the review. 58 of 91 words stand as received (20 of 87 before).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Annealing over column orders at widths 14-30 on the transcription made without the key, scored with a Russian four-gram model; no crib.",
@@ -132,10 +138,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.229885,
+  "fraction_read": 0.637363,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.tsv: 20 of 87 words as received; corrected and unread words are holes; the name markers x are not counted.",
+  "fraction_read_source": "reading.tsv: 58 of 91 words as received, the four transmitted stops (stp) included; corrected words are holes; the name markers x are not counted.",
   "verification": [
    "matched control",
    "statistical test"
@@ -152,7 +158,7 @@
     "role": "solution",
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4809",
-    "note": "Transcription, VIOLET key 16, width 23, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4809)."
+    "note": "Transcription, VIOLET key 16, width 23, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #4809); re-reading on the scan (issue #4950)."
    },
    {
     "who": "bourdeau",
@@ -162,17 +168,12 @@
   ],
   "gaps": [
    {
-    "item": "Corrected words",
+    "item": "33 corrected words",
     "blocker": "workable",
-    "detail": "Most are this hand's r/v and n/u; a blind re-reading on the scan."
+    "detail": "Most are one letter of the operator or the copyist; a blind re-reading on the scan."
    },
    {
-    "item": "The congress clause",
-    "blocker": "workable",
-    "detail": "The sheet's vaeim (copy: vaein) would make the key give moskonskom for noskonskom: perhaps 'Moskovskii kongress' where the contributor reads 'mejdunarodnyi'; not settled."
-   },
-   {
-    "item": "Rusak, Trofimov, Belenky",
+    "item": "Rusch, Grebelskaya, Trofimov, Belenky",
     "blocker": "workable",
     "detail": "Identifications not checked in the Profintern literature."
    }
@@ -188,18 +189,18 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "ru",
-    "summary": "Belenky to the Comintern, for Tomsky: the Bureau is formed (Rusak?, Brandler, Heckert); a party commission for trade-union work; an official bulletin and a party trade-union paper; a campaign for a congress; the budget sent, no funds, money asked by courier; Trofimov leaves for Russia; D'Aragona took part in the London congress for the Italian organisation; please send the press.",
-    "cipher_words": 87,
-    "holes": 67,
-    "read_share": 0.23,
+    "summary": "Belenky to the Comintern, for Tomsky: the Bureau is formed (Rusch, Brandler, Heckert); a party commission for work in the unions; an official bulletin and a party trade-union paper; a campaign for taking part in the Moscow congress; the budget sent, no funds, money asked by courier; Grebelskaya and Trofimov leave for Russia; D'Aragona took part in the London congress for the Italian organisation; please send the press.",
+    "cipher_words": 91,
+    "holes": 33,
+    "read_share": 0.637,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #4809 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #4950 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-28",
-     "note": "Connected Russian in short sentences with stops and a signature; names (Tomsky, Brandler, Heckert, D'Aragona) and the trade-union matters fit January 1921. The copy is heavily garbled (v for r, x for v), so most words carry a hole."
+     "date": "2026-12-29",
+     "note": "Connected Russian in short sentences with stops and a signature; no unread stretch. The names and the trade-union matters fit January 1921. The letters were re-read with the key known, but 47 of the 49 changes and seven more are on the scan."
     }
    }
   ]

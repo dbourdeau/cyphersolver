@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "target": "solnze1921c5",
+  "title": "SOLNZE C5 · Berlin–Moscow four-figure traffic, February–March 1921 (9219, 663/2 p. 15)",
+  "documents": [
+    {
+      "id": "9219",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.663/2 pp. 135–136 (cat #9219)",
+      "date": "1921-03-08",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 331,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/9219/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=135",
+        "notes": "Count all printed fields including damaged and five-digit groups. Clear service text is separate. See NOTES for doubts and post-key ink checks."
+      }
+    },
+    {
+      "id": "663-2-p15",
+      "read": "not read",
+      "shelfmark": "CAW-WBH I.301.8.663/2 p. 15 middle",
+      "date": "1921-02-19 (sheet date)",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 47,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/663-2-p15/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=15",
+        "notes": "Uncatalogued headless tail between a PALLADA wire and catalogue 6858 on Toruń sheet 1178. Clear service text is separate."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "The last two digits index a ten-row table over a circular 28-letter Russian alphabet omitting ь, ъ, й, ё and э. The function of the first two digits is unknown.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "attack": "ciphertext-only",
+    "prior_solution": {
+      "exists": "online",
+      "where": "George Lasry published modern decryptions of 9219 (https://www.ww1ciphers.com/m/2883) and 663-2-p15 (https://www.ww1ciphers.com/m/2821) under 'SOLNZE table no. 5' on the WWI Cipher Repository, dated December 2026, already online when checked on 28 December 2026 after our independent recovery. TNA HW 12/20–25 and NARA RG 457 6707N remain offline.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "human_role": "No person has checked these readings yet.",
+    "models": [
+      "Claude Code",
+      "Google Gemini"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Transcribed catalogue 9219 and the uncatalogued headless tail on 663/2 p. 15 middle blind from native scans twice before decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "solver",
+      "what": "Recovered all ten cyclic row starts (пшибосутов) over the 28-letter no-ь Russian alphabet from unmodified Blind Pass 1 of 9219 alone by Russian four-letter log score (controls.py, seed 19210308). Confirmed on blind holdout 663-2-p15, which played no part in the search.",
+      "result": "worked",
+      "technique": [
+        "language-model scoring",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "what": "Blind holdout 663-2-p15 beat all 1,999 restricted shuffles, 1,999 redeals and 1,999 alphabet permutations on full clean windows (scores.py / transfer.json). On 9219 unmodified Blind Pass 1, 200 full matched-effort solver shuffles gave zero ties or wins.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "reading",
+      "what": "17 strict occurrences in 50 estimated words on 9219 (29 selected literal; 15/50 strict on unchanged Blind Pass 1) and 0 of 7 strict on headless 663-2-p15 (2 selected literal, plus telegraphic военопленых and short с).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "verification",
+      "what": "The Russian four-gram validation passed on all 374 assigned suffixes (-2.938, best of six shuffled refits -3.767). The artificial control scored -3.91 (underdetermined).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "first_break": false,
+    "method_basis": "George Lasry's December 2026 decryptions on ww1ciphers.com (/m/2883, /m/2821) were already online when checked on 28 December 2026. All ten cyclic row starts over a circular 28-letter alphabet without ь were recovered here independently from unmodified Blind Pass 1 of 9219 alone (controls.py) and confirmed on blind holdout 663-2-p15.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.34,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv gives 17 strict occurrences in 50 estimated cipher words in 9219 (read in part). With 663-2-p15 (0 of 6, marked decoded, not read): 17 of 56. No clear heading, punctuation group or duplicate.",
+    "key_file": "key.json",
+    "key_evidence": "Ciphertext-only 10-row recovery on unmodified Blind Pass 1 of 9219 alone (controls.py) and fixed-table transfer to blind holdout 663-2-p15 (scores.py, transfer.json).",
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "lasry",
+        "role": "prior solution",
+        "date": "2026-12",
+        "source": "https://www.ww1ciphers.com/m/2883",
+        "note": "Published modern decryptions of 9219 (/m/2883) and 663-2-p15 (/m/2821) under 'SOLNZE table no. 5', dated December 2026, on ww1ciphers.com (checked 28 December 2026)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Independent AI-assisted ciphertext-only recovery, transcription and partial reading; human review pending."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "source": "https://cyphersolver.com/kopp1921.html",
+        "note": "Catalogue entry 9219 and earlier study of the Berlin–Moscow four-figure traffic."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "9219",
+        "reading_review": {"grade": "B", "by": "PR review of #4945 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: a naval report in connected sentences (destroyers and cruisers from Copenhagen to Reval and Kronstadt, more ships expected, support from Finland), with prepositions left out as in telegrams; 17 strict of 50 words, 40 of 52 outside the fillers without a changed letter, 12 of them with a once-seen cell. George Lasry published a decryption of the same telegram."},
+        "label": "9219 · CAW I.301.8.663/2 pp. 135–136 (cat #9219) · 1921-03-08",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/9219/tape.txt",
+        "decryption": "texts/9219/decode.tsv",
+        "reading": "texts/9219/ru.txt",
+        "translation": "texts/9219/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Kopp reports to Chicherin that in the first days of March about eight destroyers and several cruisers of the [?Allies] sailed [?out of] Copenhagen toward Reval and [?Kronstadt], that some more large ships from other ports are expected to [?reinforce] the Allied fleet in the [?Baltic] Sea, and—through single-digit restorations—that material and [?provisions] [?support] for [?Kronstadt] from [?Finland] [?is confirmed].",
+        "cipher_words": 50,
+        "holes": 33,
+        "read_share": 0.34,
+        "note": "17 strict words, 29 selected literal (36 of 48 content words exact; 15 strict and 25 selected literal on unchanged Blind Pass 1). Estimated word boundaries. Every restoration, dotted group and end filler block is a hole."
+      },
+      {
+        "doc": "663-2-p15",
+        "label": "663-2-p15 · CAW I.301.8.663/2 p. 15 middle · 1921-02-19 (sheet date)",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "texts/663-2-p15/tape.txt",
+        "decryption": "texts/663-2-p15/decode.tsv",
+        "reading": "texts/663-2-p15/ru.txt",
+        "translation": "texts/663-2-p15/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Headless closing fragment signed Stepanov (relayed by Brodowski) mentioning a transport of [?prisoners of war]; sits immediately above catalogue 6858 (also Stepanov, 18 February 1921) on Toruń sheet 1178.",
+        "cipher_words": 6,
+        "holes": 6,
+        "read_share": 0.0,
+        "note": "0 strict words under min_train_N >= 2 (2 selected literal: транспортом, Степанов; plus telegraphic single-н военопленых marked [?военнопленных], short с, and two exact тчк stops). Blind holdout never used in key recovery."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-28",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 374,
+      "types": 78,
+      "tokens_per_type": 4.79,
+      "score": -2.938,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.261,
+          "sd": 0.217,
+          "max": -5.569,
+          "z": 15.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.833,
+          "sd": 0.057,
+          "max": -3.767,
+          "z": 15.8,
+          "p": 0.1429
+        }
+      },
+      "power": -3.806,
+      "verdict": "pass",
+      "notes": "The Russian four-gram validation passed on all 374 assigned suffixes (-2.938, best of six shuffled refits -3.767). The artificial control scored -3.91 (underdetermined)."
+    },
+    "gaps": [
+      {
+        "item": "9219",
+        "blocker": "illegible",
+        "detail": "Three groups carry ink reception dots (801?, 18?1, 52?1), one group has five digits (11131), and eight content words carry single-copy transmission slips on the sole surviving Toruń copy; no second copy was found in CAW 663/1, 663/2 or NARA M316 rolls 40–42 records."
+      },
+      {
+        "item": "663-2-p15",
+        "blocker": "illegible",
+        "detail": "The intercept begins mid-word after '(pocz. brk) ......', losing the opening of the telegram; военопленых uses single-н telegraphic spelling."
+      },
+      {
+        "item": "First digit pair and end fillers",
+        "blocker": "no-key-material",
+        "detail": "No operating instructions explain the first two digits of each group or the four-letter opening and closing fillers."
+      },
+      {
+        "item": "Period readings",
+        "blocker": "needs-physical-access",
+        "detail": "TNA HW 12/20–25, NARA RG 457 6707N and Russian foreign-ministry archives (AVPRF) remain offline."
+      }
+    ]
+  }
+}

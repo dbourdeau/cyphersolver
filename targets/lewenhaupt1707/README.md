@@ -26,6 +26,7 @@ Lewenhaupt opens in German plaintext (`00181R`–`00182L`) by explaining that he
 ## Files
 
 - `key.tsv` — Exact 319-entry pre-registered German table (`verification/key_v1.tsv`).
+- `key_v2.tsv` — the key used for the reading since 29 December 2026: `key.tsv` with 26 added and 8 changed values (345 entries); `word_ledger.tsv` — one row per cipher word (717 of 742 read).
 - `transcription_{00182,00183,00185}.txt`, `decryption_*.txt`, `reading_*.md`, `translation_*.md` — Full texts for spreads `00182` (511 groups), `00183` (555 groups), and virgin holdout `00185` (509 groups).
 - `verify_replay.py` — Verifies `key.tsv == verification/key_v1.tsv` and replays all 3 spreads (`0` mismatches).
 - `verification/` — Two-stage DigiCert RFC 3161 pre-registration (`KEY_FREEZE_v1.sha256` + `.tsr`, `MANIFEST_v1.sha256` + `.tsr`, `PROTOCOL_v1.json`, `holdout_00185.txt`, `lexicon_de_v1.txt`, `RESULT_v1.json`).

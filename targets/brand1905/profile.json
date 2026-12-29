@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "brand1905",
+ "title": "Cipher postcard to Hulda Brand, Hamburg to Dülken, May 1905 (HCPortal 1099, catalogue 5312)",
+ "documents": [
+  {
+   "id": "card",
+   "read": "read",
+   "shelfmark": "Tobias Schrödel collection, HCPortal cryptogram 1099, cpc_1905-05-21_DE_Hamburg_DE_Dulken_; DECODE 3285",
+   "date": "posted 19 May 1905, arrived 21 May 1905 (postmarks)",
+   "year": 1905,
+   "country": "Germany",
+   "route": "Hamburg -> Hulda Brand, Dülken",
+   "places": {
+    "from": "Hamburg",
+    "to": "Dülken"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://api.hcportal.eu/media/3357/conversions/cpc_1905-05-21_DE_Hamburg_DE_Dulken__pic-large.jpg",
+    "image_quality": "good",
+    "notes": "All 32 signs compared with the scan in the review (AI agent that knew the text)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for one letter; a dot above the sign for u makes ü.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": true,
+   "note": "dot for the umlaut"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "HCPortal lists the card as not solved and DECODE 3285 has no plaintext (contributor's check, 29 Dec 2026); web search; Schrödel's books not checked."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind directed the work. No person has checked the signs.",
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Mikael Hammarlind, with Claude: 32 signs in three lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Contributor: the pattern of equal and different signs against 170,276 German word forms; only unterwegs und ziemlich müde fits.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Review: the same test with lang/lexicons/de.json.gz (129,075 words, müde added): one combination fits the four words; the first word is then bin, fin, kin, pin or ain.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Word patterns of the signs alone.",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "verification": [
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "32 signs. The word-pattern test leaves one combination for four words."
+  },
+  "provenance": "contributed",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4962",
+    "note": "Transcription, key, reading and translation, with Claude; CC BY 4.0; also Zenodo 25746166."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-08",
+    "note": "Catalogue entry 5312, with Codex."
+   }
+  ],
+  "fraction_read": 0.875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py: 7 of 8 words; short-text floor.",
+  "gaps": [
+   {
+    "item": "the first sign of line 3",
+    "blocker": "too-short",
+    "detail": "it stands once; v (viele Grüße) fits the greeting"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "card",
+    "label": "Postcard to Hulda Brand, Dülken, May 1905",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "cipher_markup": "**",
+    "state": "read",
+    "read_share": 0.875,
+    "cipher_words": 8,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "The sender left Hamburg at 10.50, is on the way and rather tired.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4962 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Every sign compared with the scan; plain German that goes on from the clear words; the four words are the only ones that fit the signs. No person has checked it."
+    }
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
-# Berlin to Moscow, VIOLET radiogram 928, 4 January 1921: Kopp on a police order and his note to the cabinet (catalogue 6715)
+# Berlin to Moscow, VIOLET radiogram 928, 4 January 1921: Kopp on an order about the use of arms and his note to the cabinet (catalogue 6715)
 
-Status: in progress. Key recovered (VIOLET key 50, width 21); 6715: decoded, not read, 21 of 46 words as received (45.7%), 20 corrected, 5 unread. Submitted by Bryce Adams with Antigravity (Gemini), issue #4808; no person has checked the reading.
+Status: in progress. Key recovered (VIOLET key 50, width 21); 6715: decoded, not read, 31 of 52 words as received (59.6%), 20 corrected, 1 unread. Submitted by Bryce Adams with Antigravity (Gemini), issues #4808 and #4935; no person has checked the reading.
 
 [Transcription notes](transcription.md) · ciphertext [6715](ciphertext.txt) · [key](key.json) · [script](decode.py) · output of the key [6715](decryption.txt) · words [6715](reading.tsv) · [reading](reading.md) · [English](translation.md)
 
@@ -18,29 +18,30 @@ Contributor: a width sweep of 14-29 on the copy made without the key gave width 
 
 ## Reading
 
-In addition to his radiograms 914 and 915, Kopp reports a declaration about a police order on the one-sided use of arms; his categorical demand that the order be cancelled; his note will be discussed at the next cabinet meeting. Signed Kopp.
+In addition to his radio messages 914 and 915, Kopp reports that yesterday Maltzan (the name comes out as *malqcau* and is not checked) announced an order already given to the camps on a more careful use of arms; Kopp's categorical demand that the order be cancelled remains in force; his note will be discussed at the next cabinet meeting. Signed Kopp.
 
-Counting rule as in kopp1920no745: 21 of 46 words as received (45.7%), 20 corrected, 5 unread.
+Counting rule as in kopp1920no745: 31 of 52 words as received (59.6%), 20 corrected, 1 unread. This is under 60%, so the text is "decoded, not read".
 
 ## Transcription doubts
 
-- The copy is in a hard hand (r and v, c and e look alike). The re-check with the key known changed 18 letters in 17 groups (listed in transcription.md).
-- Review, rows 1-4 of the body against the scan: `altoe` and `rutl-` stand so on the sheet; they were changed to `altoa` and `rntlo` with the key known. `sresa`/`sxesa` and `pbbaz`/`pbbas` are ambiguous on the sheet.
+- The copy is in a hard hand (r and v, c and e look alike). All re-readings were made with the key known: 18 letters in #4808 and 21 groups on 29 Dec 2026 (issue #4935 and its review). The changes of 29 Dec were compared with the scan; two of them take away words that stood before (transcription.md).
+- The middle was first read as a police order on the one-sided use of arms. The letters on the sheet give *po lageriam* and *ostoropuom* (*ostorojnom*), so the order goes to the camps and asks for care. This reading is the review's; no person has checked it.
+- The first letter of `liedo` (l or e) decides *kabineta* and with it whether the count is 31 or 32 of 52.
 
 ## Remaining gaps
 
-- Four unread stretches in the middle - blocker: workable; kleroo, ktoviheoaxmelgiaux, oueosootoiensbemsia, otalpzurv: a blind re-reading on the scan; radiograms 914 and 915 (if found) would give the subject.
-- Letters changed with the key in view - blocker: workable; 18 letters; altoe and rutlo read so on the sheet.
-- Radiograms 914 and 915 - blocker: workable; not searched in parts 6-7 of I.301.8.660.
+- One unread stretch and 20 corrected words - blocker: workable; kleroo, after *takje odnogo*; a blind re-reading on the scan by someone who does not know the text.
+- Radiograms 914 and 915 - blocker: workable; not searched in parts 6-7 of I.301.8.660; they would give the subject.
+- Maltzan and the order to the camps - blocker: workable; not checked in German files or in print.
 
 ## Escalation
 
 - [x] known-keys: compared with the repository's key files (VIOLET folders included); no match.
 - [x] key-rebuild: ciphertext-only fit at width 21 (contributor).
 - [ ] siblings: radiograms 914 and 915, to which this one is an addition, not searched.
-- [ ] retry: blind re-reading of the four unread stretches and the changed letters on the scan.
+- [ ] retry: blind re-reading of the unread stretch and the changed letters on the scan (the re-readings so far were made with the key known).
 - [ ] print: German cabinet and police orders of early January 1921 not searched.
 
 ## Credit
 
-Bryce Adams with Antigravity (Gemini): transcription, VIOLET key 50, width 21, reading and translation (issue #4808, CC BY 4.0). Daniel Bourdeau: catalogue 6715.
+Bryce Adams with Antigravity (Gemini): transcription, VIOLET key 50, width 21, reading and translation (issue #4808, CC BY 4.0); re-reading on the scan (issue #4935, CC BY 4.0). Review of #4935 (AI agent, for the maintainers): fourteen more groups and the reading of the middle. Daniel Bourdeau: catalogue 6715.

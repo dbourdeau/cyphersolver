@@ -3,6 +3,7 @@
 Decodes all three part-cipher telegrams sent by Gen. Ramon Corona to the Minister of War
 (Dec 1871 - Jan 1872, AHSEDENA exp. 10846 pp. 31-32, 36 and exp. 9288 p. 22) using key.tsv,
 and verifies consistency between ciphertext.txt and texts/T{1,2,3}_transcription.txt.
+62, 80, 142 and 143 have a value since 29 Dec 2026, from the clear copies of three other telegrams (beling_1872).
 """
 import pathlib
 import re
@@ -10,18 +11,18 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 
 EXPECTED = [
-    'aesiliara[80]',
-    'seiscientos[143]',
+    'aesiliaraneri',
+    'seiscientosinfanteria',
     'esteno',
     '[184]',
     '[193]',
     'personalmentemarcho',
     'fortificar[173]',
-    'ausiliara[80]',
-    'mil[143]',
+    'ausiliaraneri',
+    'milinfanteria',
     'cuerpostres',
     'once',
-    '[142]',
+    'caballeria',
     'rifles',
     'adarmes',
     'templar',
@@ -30,8 +31,8 @@ EXPECTED = [
     'cibre',
     'disparar',
     'isauta',
-    '[184]medicenhoy[80]',
-    'eoentranaquidispersos[62]ochoacontramachaa[184]guerrasufriomuchadispersiin',
+    '[184]medicenhoyneri',
+    'eoentranaquidispersosbrigadaochoacontramachaa[184]guerrasufriomuchadispersiin',
 ]
 
 
@@ -73,9 +74,9 @@ def main():
         decoded.append(dec)
         print(f"{tag} ({len(r):2d}): {dec}")
 
-    print(f"\nTotal: {len(all_runs)} runs, {total} numeric groups, {distinct} distinct; letter-key mapped {mapped}/{total} ({mapped/total*100:.2f}%)")
+    print(f"\nTotal: {len(all_runs)} runs, {total} numeric groups, {distinct} distinct; mapped {mapped}/{total} ({mapped/total*100:.2f}%)")
     assert decoded == EXPECTED, f"Decoded mismatch:\n got: {decoded}\n exp: {EXPECTED}"
-    print("CHECK OK: all 22 runs (204/216 letter groups mapped; 12 tokens are 7 open nomenclator codewords; written 'y' in T2 R04 preserved).")
+    print("CHECK OK: all 22 runs (211/216 groups mapped; 5 tokens are 3 open nomenclator codewords, 173, 184, 193; written 'y' in T2 R04 preserved).")
 
 
 if __name__ == '__main__':

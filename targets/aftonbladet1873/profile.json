@@ -100,6 +100,12 @@
    "kind": "verification",
    "what": "Maintainers: key applied again by script (decode.py --check). The key was applied again and gives the posted text. The library's page answered \"410 Gone\" on 23 December 2026, so the notice was not compared with the scan.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Bryce Adams with Antigravity / Gemini (issue #4991): the page is on the image server of Kungliga biblioteket; all 23 words agree, blind by their account. The maintainers (AI model) compared all 23 words with the same crop: no difference.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -118,7 +124,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "decode.py --check: 23 of 23 words; a word that needs a mended letter, or is doubtful or open, is a hole",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-24",
@@ -132,6 +139,13 @@
     "role": "new cipher with solution",
     "date": "2026-12-24",
     "note": "Luca Di Santo with Claude (Claude Code): finding, transcription, key, reading and translation (issue #3491)"
+   },
+   {
+    "who": "bryceadams",
+    "role": "verification",
+    "note": "With Gemini: found the page on the library's image server and copied the notice before the files here were opened; all 23 words agree.",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4991"
    }
   ],
   "gaps": [],

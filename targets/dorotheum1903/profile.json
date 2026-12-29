@@ -151,6 +151,12 @@
       "kind": "access",
       "what": "Write-up: opened the Wien Museum online images of the card (3500x2572 px, CC0, images 3342001 and 3342002), cropped Margin 1 and the recto for the page, and looked at the clear closing at that size: Mit Gruss and a short name, still not certain. The opening group of Margin 1 matches the transcription (3x 9 10x - 4 9 5 9x 5 8x).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "Independent blind transcription of all 125 cipher tokens across all three margins from the 3500x2572 Wien Museum CC0 scan (3342001_full.jpg) by Jakub Frąckiewicz with Gemini: 125/125 exact agreement, both writer slips (unmarked 9 in Freund[s]chaft, omitted 3xx in entz[w]ein) physically confirmed, and verify_7159.py passed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -170,7 +176,8 @@
     "verification": [
       "matched control",
       "historical consistency",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "validation": {
       "date": "2026-12-16",
@@ -212,6 +219,12 @@
         "role": "transcription",
         "note": "First full dual-pass visual transcription of all three recto margins (125 cipher tokens) from Bonartes scans.",
         "date": "2026-12-16"
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "note": "Independent blind transcription and sign-by-sign verification of all 125 cipher tokens across all three margins against the 3500x2572 Wien Museum CC0 scan (3342001_full.jpg), with Gemini.",
+        "date": "2026-12-29"
       }
     ],
     "texts": [

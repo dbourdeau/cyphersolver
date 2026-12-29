@@ -1,0 +1,320 @@
+{
+ "schema_version": 1,
+ "target": "legros1802",
+ "title": "Secret notes on priests in the Limoges clergy register, after 1802",
+ "documents": [
+  {
+   "id": "charel",
+   "read": "read",
+   "shelfmark": "Archives départementales de la Haute-Vienne, 2 JJ, clergy register, entry Charel, p. 168",
+   "year": 1802,
+   "date": "after 1802",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The clear career notes do not repeat the text."
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 37,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.arcsi.fr/doc/Tant/EvequeCryptographe.pdf",
+    "image_quality": "good",
+    "notes": "Copy by the AI agent of chikchikchak; compared with the facsimile in the review. Signs counted from transcription_charel.txt by script."
+   }
+  },
+  {
+   "id": "charles",
+   "read": "read",
+   "shelfmark": "Archives départementales de la Haute-Vienne, 2 JJ, clergy register, entry Charles, p. 168",
+   "year": 1802,
+   "date": "after 1802",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The clear career notes do not repeat the text."
+   },
+   "length": {
+    "tokens": 6,
+    "distinct": 6,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.arcsi.fr/doc/Tant/EvequeCryptographe.pdf",
+    "image_quality": "good",
+    "notes": "Copy by the AI agent of chikchikchak; compared with the facsimile in the review. Signs counted from transcription_charles.txt by script."
+   }
+  },
+  {
+   "id": "charraing",
+   "read": "read",
+   "shelfmark": "Archives départementales de la Haute-Vienne, 2 JJ, clergy register, entry Charraing, p. 169",
+   "year": 1802,
+   "date": "after 1802",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The clear career notes do not repeat the text."
+   },
+   "length": {
+    "tokens": 10,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.arcsi.fr/doc/Tant/EvequeCryptographe.pdf",
+    "image_quality": "good",
+    "notes": "Copy by the AI agent of chikchikchak; compared with the facsimile in the review. Signs counted from transcription_charraing.txt by script."
+   }
+  },
+  {
+   "id": "letters",
+   "read": "not read",
+   "shelfmark": "Archives départementales de la Haute-Vienne, 2 JJ, clergy register, pp. 168-169, groups of accented letters",
+   "year": 1802,
+   "date": "after 1802",
+   "country": "France",
+   "language": "unknown",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The clear career notes do not repeat the text."
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": "unknown",
+    "unit": "letters",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.arcsi.fr/doc/Tant/EvequeCryptographe.pdf",
+    "image_quality": "good",
+    "notes": "Not transcribed: five short groups in another system."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic"
+  ],
+  "summary": "One sign for one spoken syllable, built from a consonant part, a vowel part and a closing arm. A second system of accented letters is not read.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 50,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Tant (ARCSI) prints the pages and says that the meaning is not known.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "chikchikchak directed the work. No person of this project has checked the signs.",
+  "models": [
+   "Claude Opus 5.6 (Claude Code), for chikchikchak",
+   "PR review (AI agent, for the maintainers)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "chikchikchak split the signs into parts and found the syllables; the year 1802 in clear and the career notes guided the first guesses (issue #4987).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "automated search (unspecified)",
+    "language-model scoring"
+   ],
+   "what": "Search from random keys by the author: same text, 25 of 27 values; the names of the two dioceses were in its word list. Not rerun in the review.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "All 59 signs compared with the facsimile; 32 of 35 words by the strict count.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "59 signs. The parts of the signs are used again and again with one value each."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key and no parallel text; the clear notes on the page gave only the subject.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "27 values, 24 of them used more than once, give three French notes that fit the careers in clear.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "fraction_read": 0.9143,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 32 of 35 words of the notes in signs. The accented letters are not in this figure.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4987",
+    "note": "Key, reading and translation of the notes in signs, with Claude Code; CC BY 4.0, code MIT."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Five groups of accented letters, pp. 168-169",
+    "blocker": "too-short",
+    "detail": "Another system; more pages would help."
+   },
+   {
+    "item": "Rest of the register",
+    "blocker": "needs-physical-access",
+    "detail": "Only two pages are published."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "charel",
+    "label": "Entry Charel (François)",
+    "state": "read",
+    "language": "fr",
+    "transcription": "transcription_charel.txt",
+    "decryption": "decryption_charel.txt",
+    "reading": "reading_charel.md",
+    "translation": "translation_charel.md",
+    "cipher_words": 26,
+    "holes": 2,
+    "read_share": 0.9231,
+    "floor_used": true,
+    "summary": "An intruder in two dioceses, known for misconduct.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4987 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "One long French sentence that fits the career in clear. Signs compared with the facsimile."
+    }
+   },
+   {
+    "doc": "charles",
+    "label": "Entry Charles (Jean-Baptiste)",
+    "state": "read",
+    "language": "fr",
+    "transcription": "transcription_charles.txt",
+    "decryption": "decryption_charles.txt",
+    "reading": "reading_charles.md",
+    "translation": "translation_charles.md",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8,
+    "floor_used": true,
+    "summary": "Not too good a character.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4987 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "A short complete French sentence."
+    }
+   },
+   {
+    "doc": "charraing",
+    "label": "Entry Charraing (Jean)",
+    "state": "read",
+    "language": "fr",
+    "transcription": "transcription_charraing.txt",
+    "decryption": "decryption_charraing.txt",
+    "reading": "reading_charraing.md",
+    "translation": "translation_charraing.md",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Apostate during the Revolution.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4987 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "A short complete French note."
+    }
+   },
+   {
+    "doc": "letters",
+    "label": "Groups of accented letters under Charles, Charraing and Charreyron",
+    "state": "not prose",
+    "transcription_missing": "Five short groups in another system; not transcribed.",
+    "decryption": "decryption_letters.txt",
+    "note": "Not deciphered.",
+    "summary": "Five short groups in another system, not deciphered."
+   }
+  ]
+ }
+}

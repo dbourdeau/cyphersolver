@@ -64,7 +64,7 @@
     "source": "NARA master scans, by the finder",
     "corrections": 0,
     "image_quality": "fair",
-    "notes": "Read again after the key was known."
+    "notes": "Read again after the key was known. Corrected on 29 December 2026 (last 11 groups)."
    }
   },
   {
@@ -82,7 +82,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "War diary of the Schleswig-Holstein, Anlage 48 (NARA T1022 roll 2946, frames 72-73), by the finder: the situation report of 2 September, 2100. Not seen in the review."
+    "source": "War diary of the Schleswig-Holstein, Anlage 48 (NARA T1022 roll 2946, frames 72-73): the situation report of 2 September, 2100, with small differences of wording. Found by the finder, seen in the review."
    },
    "length": {
     "tokens": 212,
@@ -96,28 +96,28 @@
     "source": "NARA master scans, by the finder",
     "corrections": 0,
     "image_quality": "fair",
-    "notes": "Read again after the key was known."
+    "notes": "Read again after the key was known. Corrected on 29 December 2026 by the finder, and one group in the review from the repeats in the log."
    }
   },
   {
-   "id": "F.T. 1153/63 (first 21 groups)",
-   "read": "not read",
-   "shelfmark": "NARA, RG 242, T1022, roll 2947, frame 268 (W/T log of the Linienschiff Schleswig-Holstein), F.T. 1153/63",
+   "id": "F.T. 1138/61",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 242, T1022, roll 2947, frames 264-265 (W/T log of the Linienschiff Schleswig-Holstein), F.T. 1138/61",
    "date": "3 September 1939",
    "year": 1939,
    "country": "Germany",
-   "route": "Schleswig-Holstein -> Gruppe Ost (probable)",
+   "route": "Schleswig-Holstein -> Gruppe Ost",
    "language": "German",
    "pages": 1,
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No clear text known for this message."
+    "source": "War diary of the Schleswig-Holstein, Anlage 48 (NARA T1022 roll 2946, frames 72-73): the situation report of 2 September, 2100, with small differences of wording. Found by the finder, seen in the review."
    },
    "length": {
-    "tokens": 84,
+    "tokens": 124,
     "distinct": 25,
     "unit": "letters",
     "measured": true,
@@ -128,39 +128,39 @@
     "source": "NARA master scans, by the finder",
     "corrections": 0,
     "image_quality": "fair",
-    "notes": "Only the first 21 of 68 groups transcribed."
+    "notes": "From the finder; two letters changed in the review on the master scan."
    }
   },
   {
-   "id": "F.T. 1138 (first 10 groups)",
-   "read": "not read",
-   "shelfmark": "NARA, RG 242, T1022, roll 2947, frame 264 (W/T log of the Linienschiff Schleswig-Holstein), F.T. 1138",
+   "id": "F.T. 1153/63",
+   "read": "read in part",
+   "shelfmark": "NARA, RG 242, T1022, roll 2947, frames 267-268 (W/T log of the Linienschiff Schleswig-Holstein), F.T. 1153/63",
    "date": "3 September 1939",
    "year": 1939,
    "country": "Germany",
-   "route": "Schleswig-Holstein -> Gruppe Ost (probable)",
+   "route": "Schleswig-Holstein -> Gruppe Ost",
    "language": "German",
    "pages": 1,
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No clear text known for this message."
+    "source": "War diary of the Schleswig-Holstein, Anlage 48 (NARA T1022 roll 2946, frames 72-73): the situation report of 2 September, 2100, with small differences of wording. Found by the finder, seen in the review."
    },
    "length": {
-    "tokens": 40,
-    "distinct": 21,
+    "tokens": 256,
+    "distinct": 26,
     "unit": "letters",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "NARA master scans, by the finder",
+    "source": "NARA master scans, by the finder and again in the review",
     "corrections": 0,
     "image_quality": "fair",
-    "notes": "Only the first 10 of 35 groups transcribed."
+    "notes": "Copy made in the review from the master scans; 30 letters differ from the finder's copy. The key was known."
    }
   },
   {
@@ -182,7 +182,7 @@
    },
    "length": {
     "tokens": 76,
-    "distinct": 24,
+    "distinct": 23,
     "unit": "letters",
     "measured": true,
     "file": "transcription.txt"
@@ -263,7 +263,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "The finder: F.T. 1045/60 and the heads of 1138 and 1153/63 agree with Anlage 48 of the war diary (roll 2946, frames 72-73). Not seen in the review.",
+   "what": "The finder: F.T. 1045/60 and the heads of 1138 and 1153/63 agree with Anlage 48 of the war diary (roll 2946, frames 72-73). Seen in the review on the same day (see the last steps).",
    "result": "worked"
   },
   {
@@ -274,6 +274,27 @@
    ],
    "what": "Review: own simulator gives the finder's output for all six texts. Frame 261 compared with the master TIFF at reduced size (14 groups): 5 letters read otherwise, each one the key needs. Frame 268 read roughly in the review: F.T. 1153/63 gives German beyond the 21 groups posted. Word count by decode.py --check: 111 of 135.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "The finder corrected F.T. 0714/54 and 1045/60 on the master scans, reverted letters changed with the key in view, and posted F.T. 1138/61 and 1153/63 in full (start TWG).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Review: frames 261, 263-265, 267 and 268 at full size. F.T. 1153/63 copied again from the shapes of the letters (30 letters differ from the finder's copy): words straight from the key rise from 14 of 32 to 29 of 37. F.T. 1045/60 group 3 taken from the repeats in the log. The key was known, so the copy is not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review: Anlage 48 of the war diary (roll 2946, frames 72-73) read on the master scans; it carries the text of F.T. 1045/60, 1138/61 and 1153/63 with small differences of wording. Word count by decode.py --check: 160 of 187.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -282,7 +303,7 @@
   "method": "key recovered from ciphertext-only",
   "method_basis": "Wheels, rings, plugs and the start of F.T. 0647/53 found by a blind search on its first 276 letters, transcribed before the key was known.",
   "key_file": "key.tsv",
-  "key_evidence": "One key gives German in six messages of the morning; two steps of the middle wheel fall where the key predicts; the finder matched a clear text in the war diary.",
+  "key_evidence": "One key gives German in five messages of the morning; the middle wheel steps where the key predicts; three of the messages match a clear text in the war diary (Anlage 48), seen in the review.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -292,10 +313,10 @@
    "matched control",
    "historical consistency"
   ],
-  "fraction_read": 0.8222,
+  "fraction_read": 0.8556,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 111 of 135 words of F.T. 0647/53, 0714/54 and 1045/60. The partly transcribed and unread messages are not counted.",
+  "fraction_read_source": "decode.py --check: 160 of 187 words of F.T. 0647/53, 0714/54, 1045/60, 1138/61 and 1153/63. The unread F.T. 0614/52 is not counted.",
   "validation": {
    "date": "2026-12-29",
    "verdict": "not applicable",
@@ -313,14 +334,14 @@
   ],
   "gaps": [
    {
-    "item": "24 words of the three counted messages",
+    "item": "27 words of the five counted messages",
     "blocker": "no-key-material",
-    "detail": "Wrong letters in the log; no second copy known."
+    "detail": "Wrong letters in the log."
    },
    {
-    "item": "F.T. 1153/63 groups 22-68, F.T. 1138 groups 11-35",
+    "item": "F.T. 1115/62 (80 groups, to frame 267)",
     "blocker": "workable",
-    "detail": "The key reads them; not transcribed."
+    "detail": "Second part of the same report; not transcribed."
    },
    {
     "item": "F.T. 0614/52 and 1103/59",
@@ -339,18 +360,18 @@
     "reading": "reading.md",
     "reading_section": "## F.T. 0647/53",
     "translation": "translation.md",
-    "cipher_words": 45,
-    "holes": 8,
-    "read_share": 0.8222,
+    "cipher_words": 44,
+    "holes": 7,
+    "read_share": 0.8409,
     "floor_used": false,
     "summary": "Morning reconnaissance of the Bay of Danzig: a destroyer in the Putzig Wiek, four vessels at Heisternest, Gryf at Hela, Gdingen empty.",
-    "note": "37 of 45 words straight from the key; 3 mended, 5 holes.",
+    "note": "37 of 44 words straight from the key; 3 mended, 4 holes.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4919 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "Clear naval German in four numbered points; checked with a second simulator. 37 of 45 words whole. No person has checked it."
+     "note": "Clear naval German in four numbered points; checked with a second simulator. 37 of 44 words whole. No person has checked it."
     }
    },
    {
@@ -363,18 +384,18 @@
     "reading": "reading.md",
     "reading_section": "## F.T. 0714/54",
     "translation": "translation.md",
-    "cipher_words": 47,
-    "holes": 4,
-    "read_share": 0.9149,
+    "cipher_words": 46,
+    "holes": 3,
+    "read_share": 0.9348,
     "floor_used": false,
     "summary": "Positions of Gryf and Wicher in Hela harbour at 0515.",
-    "note": "43 of 47 words straight from the key; 1 mended, 3 holes.",
+    "note": "43 of 46 words straight from the key; 2 mended, 1 hole.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4919 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "Spelled-out coordinates that make sense as positions in Hela harbour; 43 of 47 words whole. No person has checked it."
+     "note": "Spelled-out coordinates that make sense as positions in Hela harbour; 43 of 46 words whole. No person has checked it."
     }
    },
    {
@@ -387,18 +408,66 @@
     "reading": "reading.md",
     "reading_section": "## F.T. 1045/60",
     "translation": "translation.md",
-    "cipher_words": 43,
-    "holes": 12,
-    "read_share": 0.7209,
+    "cipher_words": 41,
+    "holes": 3,
+    "read_share": 0.9268,
     "floor_used": false,
-    "summary": "The ship sends its situation report of 2 September, 2100, on the Westerplatte.",
-    "note": "31 of 43 words straight from the key; 5 mended, 7 holes.",
+    "summary": "The ship corrects an earlier signal and sends its situation report of 2 September, 2100, on the Westerplatte.",
+    "note": "38 of 41 words straight from the key; 1 mended, 2 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4919 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "German sentences throughout after the corrections; the report matches Anlage 48 of the war diary. 38 of 41 words whole. No person has checked it."
+    }
+   },
+   {
+    "doc": "F.T. 1138/61",
+    "label": "F.T. 1138/61, frames 264-265",
+    "state": "read in part",
+    "language": "de",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## F.T. 1138/61",
+    "translation": "translation.md",
+    "cipher_words": 19,
+    "holes": 6,
+    "read_share": 0.6842,
+    "floor_used": false,
+    "summary": "Shelling of Polish positions near Hochredlau and Wittomin with heavy and medium guns.",
+    "note": "13 of 19 words straight from the key; 6 mended.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4919 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "German at the start and the end; the middle does not read. No person has checked it."
+     "note": "German; six words have a wrong letter. The text matches Anlage 48, item 3. No person has checked it."
+    }
+   },
+   {
+    "doc": "F.T. 1153/63",
+    "label": "F.T. 1153/63, frames 267-268",
+    "state": "read in part",
+    "language": "de",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## F.T. 1153/63",
+    "translation": "translation.md",
+    "cipher_words": 37,
+    "holes": 8,
+    "read_share": 0.7838,
+    "floor_used": false,
+    "summary": "Effect of the shelling of Hochredlau and Wittomin; the radio station of the landing party destroyed, one dead, one wounded.",
+    "note": "29 of 37 words straight from the key; 8 mended.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4919 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "Clear naval German that matches Anlage 48, items 3 and 4. 29 of 37 words whole. No person has checked it."
     }
    }
   ]

@@ -54,8 +54,8 @@ Note: All 29 signs read. The verb is cut off at the end of line 15 (toll-, 'to t
 **L17** {agli inbasciadori di Milano [... 2] [?mi]} [?apuntasino] [...]  
 Note: A P ? N T A S ? N ?: the third and eighth signs are faint (u, i by sense) and the last is lost at the tear.
 
-**L18** [...]sto d'un modo {che} Sua M[aestà] [... 1] rimangha [... 1] [...]  
-Note: 'sto' ends a word begun before the tear of line 17. First hole A P, as in line 14. Second hole R E between nulls ('re', king, or the start of a word).
+**L18** [...]sto d'un modo {che} Sua M[aestà] [... 1] rimangha Re [...]  
+Note: 'sto' ends a word begun before the tear of line 17. The hole is A P, as in line 14. 'Re' (king) stands between two nulls, so it is a whole word.
 
 **L19** gli siano ob[s]equuenti {et} ubidienti [...]  
 Note: The third sign of 'obsequuenti' is a closed ring, which is p elsewhere; s by sense. The other ten signs of the word are exact. The q is a sign found only here.

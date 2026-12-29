@@ -10,7 +10,7 @@ No reading is in the file. The Intelligence Officer of the 2nd Southern Division
 
 - **Archive:** Military Archives (Óglaigh na hÉireann), Dublin, Collins Papers, IE-MA-CP-05-02-01: communications between 2nd Southern Division (Ernie O'Malley's division) and the Director of Intelligence, G.H.Q., 5 Jul 1921 to 16 Jan 1922. The cipher is on PDF p. 70 (archive number LXX): https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_01.pdf#page=70
 - **Images:** the archive's free online PDF. No image or crop is copied here.
-- **The sheet:** typed purple carbon on 2nd Southern Division letter paper, "Oct. 29th", No. 132, to "D. I/O, G.H.Q.", stamped NOV 1921. Para. 3 lists intercepted police messages of 24-28 Oct 1921 (concentration orders for Co. Clare stations, Carrick-on-Suir, courthouses at Gowran and Gorey, and on Oct. 26th a "wireless message picked up in Ennis" on the truce); the last item is "Oct. 28th." and this cipher, with no sender or addressee.
+- **The sheet:** typed purple carbon on 2nd Southern Division letter paper, "Oct. 29th", No. 132, to "D. I/O, G.H.Q.", stamped 2 NOV 1921. Para. 3 lists intercepted police messages of 24-28 Oct 1921 (concentration orders for Co. Clare stations, Carrick-on-Suir, courthouses at Gowran and Gorey, and on Oct. 26th a "wireless message picked up in Ennis" on the truce); the last item is "Oct. 28th." and this cipher, with no sender or addressee.
 - **Date:** 28 Oct 1921, during the truce (from 11 Jul 1921) and the treaty talks in London.
 
 ## System and key
@@ -42,6 +42,10 @@ All work was done on 14 Dec 2026 by AI agents (Claude Opus 5.5) run by Andrew Be
 - Short groups IIVD and PSDP (line 2, groups 4 and 7) - read: four letters each; checked: image, decode, transcription; both readers counted four letters. IIVD decodes 'yyar' (the end of 'fity', the start of 'yards') and PSDP is the closing dummies brg, so the decode does not need a fifth letter; a letter dropped in typing cannot be excluded for IIVD (see Spelling).
 - Struck-out group after KKZVL (line 1) - read: none, left out; checked: image, decode, transcription; seven or eight characters under x's, not legible to either reader. The decode runs on without it (oomat | yours reads 'room at your'), so it is a typing slip, not text.
 - '%' typed after PSDP (end of line 2) - read: none, left out; checked: image, decode, transcription; not a cipher letter (cipher letters are A-Z only) and the decode ends cleanly in the dummy brg without it; its meaning was not checked.
+
+## Outside check, 29 December 2026
+
+Bryce Adams, with Antigravity / Gemini, copied all 68 cipher letters from PDF p. 70 before opening the files here, by their account, and found no difference (issue #4989). They report a new search of all 235,974 dictionary words with another English model: MICHAEL first, far above ten shuffled controls; the maintainers did not run it. They also saw the day on the stamp (2 NOV 1921; seen on the scan here) and read the start of the struck-out group as `IKED`, the group typed again after it; this was not confirmed here. The check was made by an AI model under a person's direction.
 
 ## Remaining gaps
 

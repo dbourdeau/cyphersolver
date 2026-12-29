@@ -42,9 +42,12 @@ The nisba al-Shatturi (or al-Shaturi: ط is once doubled, in the Coptic note) ma
 
 On f. 134v another person wrote in Coptic letters, in clear: "the least, Gabriel, son of the priest Simeon".
 
+## Verification, 29 December 2026
+Brice Dudout, with a Claude agent, copied six of the seventeen signatures blind from the images (ff. 29r, 119v, 128r, 132v, 133v, 136r) and then applied `key.tsv` ([issue #4988](https://github.com/dbourdeau/cyphersolver/issues/4988)): 174 of the 178 signs read here agree, and 37 of 42 words. Two differences are errors of the blind copy. On f. 133v no clear dot is seen on the ف of عفا, which rests on the phrase; on f. 136r sign 6 shows no bar, but the letter is the same (ا). They also note one dot, not two, on the ت of f. 132v (sign 5), and a dot above the ل on ff. 119v, 128r, 132v and 133v. No key value and no count changes; the older sign forms of ff. 48-60 were not checked.
+
 ## Transcription doubts
 
-- f. 29r, signs 1-2; f. 60v, signs 1-7; f. 136r, signs 7-10 - read: no letters (rubbed or lost); checked: image at full size, decode (no value given), independent transcription; rubbed out or lost in the gutter; the other signatures show what stood there
+- f. 29r, signs 1-2; f. 60v, signs 1-7; f. 136r, signs 8-11 - read: no letters (rubbed or lost); checked: image at full size, decode (no value given), independent transcription; rubbed out or lost in the gutter; the other signatures show what stood there
 - f. 85v, six signs after "ibn Abu" - read: الفتوح, probable; checked: image at full size, rotated, decode, independent transcription. ا ل ف stand above the line, ف without a visible dot; ت has the shape of the second م with two dots, and is known only from them (elsewhere ت is another sign); و and ح are clear
 - f. 87v, start - read: وهو; checked: image at full size, decode, independent transcription. An earlier transcription had two signs before it (specks) and took it for خ, ل and a ring
 - f. 87v, ring in "Nasr" - read: ص; checked: image, decode; the only one in the book, from the word

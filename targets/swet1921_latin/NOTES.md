@@ -2,7 +2,7 @@
 
 **Read in part.** On 14 July Thomas gave 22 August as the date of the German party congress. He asked for the delegates to return immediately after the congress, except for Paul Froelich. On 2 August he asked whether the Greek delegation would pass through Berlin or could still be reached in Moscow. These two messages, 649b and 731, were withheld when assigning the letters and syllables.
 
-The same [80 cell values](key.tsv) give German and French passages in 15 dispatches. Thirteen are represented by their complete bodies. The other two are the German endings of 604 and 684. The [Russian SWET reading](../swet1921/NOTES.md) covers their opening passages. The two tables share the decimal indicators and the transposition procedure. No assignment agrees at the same address across the two tables. Even the stop moves from 90 to 97. An even opening group occurs on two German messages, 202 and 407.
+The same [80 cell values](key.tsv) give German and French passages in 17 dispatches. Fifteen are represented by their complete bodies. The other two are the German endings of 604 and 684. The [Russian SWET reading](../swet1921/NOTES.md) covers their opening passages. The two tables share the decimal indicators and the transposition procedure. No assignment agrees at the same address across the two tables. Even the stop moves from 90 to 97. An even opening group occurs on two German messages, 202 and 407.
 
 ## Documents
 
@@ -20,13 +20,15 @@ The Polish Cipher Bureau copies are in CAW-WBH, Warsaw, NDWP Division II, I.301.
 | [604](texts/604/reading.txt) · [EN](texts/604/en.txt) · [digits](texts/604/cipher.txt) | 669 | 031 | 17/20 | German ending only. Josef has arrived. The writer asks whether the delegation for Vienna has left. |
 | [605](texts/605/reading.txt) · [EN](texts/605/en.txt) · [digits](texts/605/cipher.txt) | 669, 9178 | 031 | 75/93 | Instructions about Unger precede news for Koenen about dismissal by the Leuna works and staying at the congress. |
 | [655](texts/655/reading.txt) · [EN](texts/655/en.txt) · [digits](texts/655/cipher.txt) | 6330 | 049 | 43/52 | The writer complains of unclear congress reports, asks about two delegates and requests manuscripts sooner. |
-| [684](texts/684/reading.txt) · [EN](texts/684/en.txt) · [digits](texts/684/cipher.txt) | 669 | 048 | 25/43 | German ending only. The writer requests Youth Day material, congress news and two people for Berlin. |
+| [684](texts/684/reading.txt) · [EN](texts/684/en.txt) · [digits](texts/684/cipher.txt) | 669 | 048 | 30/43 | German ending only. The writer requests Youth Day material, congress news and two people for Berlin. |
 | [723](texts/723/reading.txt) · [EN](texts/723/en.txt) · [digits](texts/723/cipher.txt) | 669, 9185 | 099 | 90/111 | Mail, film business, operating funds and a Swiss visitor. The sum in francs and the proposed journey are uncertain. |
 | [202](texts/202/reading.txt) · [EN](texts/202/en.txt) · [digits](texts/202/cipher.txt) | 6275 | 091 | 29/59 | Brandler gives a report on the last action. A minority alleges that orders came from Moscow. The place and several names need repair. |
 | [407](texts/407/reading.txt) · [EN](texts/407/en.txt) · [digits](texts/407/cipher.txt) | 6534 | 095 | 10/21 | A budget goes to Tomski. A payment decision is requested. The amount, currency and organization are uncertain. |
 | [475](texts/475/reading.txt) · [EN](texts/475/en.txt) · [digits](texts/475/cipher.txt) | 669 | 003r | 33/74 | A French request to send a woman on without delay mentions Riga. A damaged German passage follows. |
+| [753](texts/753/reading.txt) · [EN](texts/753/en.txt) · [digits](texts/753/cipher.txt) | 11240 | 049 | 62/100 | Second day of the KPD Zentralausschuss. Friesland’s motion to elect Zetkin and Malzahn to the Zentrale is rejected by 22 to 23. |
+| [742](texts/742/reading.txt) · [EN](texts/742/en.txt) · [digits](texts/742/cipher.txt) | 11239 | 015 | 18/82 (decoded, not read) | First day of the same meeting. A motion of the Right is taken as covering up the Moscow decisions. The Left asks for the expulsion of the opposition. |
 
-[376](parallel/376/cipher.txt), a published Zetkin radiogram to Lenin, is supplied only as a check on the table. It is excluded from the 15 readings, word totals and whole-text validation. [Earlier work](PRIOR_ART.md) also describes a press parallel to 289–290, the unresolved May dates and the limits of the archive search.
+[376](parallel/376/cipher.txt), a published Zetkin radiogram to Lenin, is supplied only as a check on the table. It is excluded from the 17 readings, word totals and whole-text validation. [Earlier work](PRIOR_ART.md) also describes a press parallel to 289–290, the unresolved May dates and the limits of the archive search.
 
 ## From the intercepted groups to the text
 
@@ -38,7 +40,7 @@ The Polish Cipher Bureau copies are in CAW-WBH, Warsaw, NDWP Division II, I.301.
 
 In the readings ⟨ ⟩ mark the clear envelope or the extent assigned to the other table. The headings normalize dates, direction and serials. The cipher body is unspaced. Word division, case and punctuation are editorial. German retains AE, OE and UE. French retains the unaccented spelling. Russian forwarding instructions in 291, 347 and 475 and continuation numbers appear in Latin script. The English gives their sense. The reports contain spelling slips and telegram conventions such as *zpt* for a comma and *Absatz* for a paragraph.
 
-The source of each word is in its division file. A tilde separates the literal span from an editorial replacement. A leading question mark in the replacement gives [?guess], otherwise [repair]. An empty replacement gives […] and a bare gap counts as one word, extent unknown. A vertical bar consumes a transmitted stop omitted in the reading. A replacement can consume an empty span, as in the possible preposition before Welti in 723. English brackets may cover a phrase. Neither editorial guesses nor words depending on disputed readings of the handwriting count as literal. With the frozen 80-cell table (`key.tsv`, unchanged), these estimates give **622 of 848 words** (73.3%) with **226 holes** in the 14 counted dispatches (649b: 21/24). With the separate 90-cell extended table (`extended_key.tsv`, adding 10 cells each supported by at least two distinct words in `extended_evidence.tsv`), the count is **643 of 848 words** (75.8%, 205 holes; 649b: 23/24). No. 347 (8/27 frozen, 16/27 extended) remains decoded, not read, and is not counted. The denominator includes all other Latin passages, even the last fragment of 475. It excludes duplicate receptions, clear matter and Russian prefixes. The two endings are partial readings of the same dispatches as in the Russian contribution.
+The source of each word is in its division file. A tilde separates the literal span from an editorial replacement. A leading question mark in the replacement gives [?guess], otherwise [repair]. An empty replacement gives […] and a bare gap counts as one word, extent unknown. A vertical bar consumes a transmitted stop omitted in the reading. A replacement can consume an empty span, as in the possible preposition before Welti in 723. English brackets may cover a phrase. Neither editorial guesses nor words depending on disputed readings of the handwriting count as literal. With the frozen 80-cell table (`key.tsv`, unchanged), these estimates give **689 of 948 words** (72.7%) with **259 holes** in the 15 counted dispatches (649b: 21/24; 684: 30/43; 753: 62/100). With the separate 90-cell extended table (`extended_key.tsv`, adding 10 cells each supported by at least two distinct words in `extended_evidence.tsv`), the count is **712 of 948 words** (75.1%, 236 holes; 649b: 23/24; 753: 64/100). Nos. 347 (8/27 frozen, 16/27 extended) and 742 (18/82 frozen, 19/82 extended) remain decoded, not read, and are not counted. The denominator includes all other Latin passages, even the last fragment of 475. It excludes duplicate receptions, clear matter and Russian prefixes. The two endings are partial readings of the same dispatches as in the Russian contribution.
 
 ## Key recovery and checks
 
@@ -63,7 +65,15 @@ The [footer-trimmed results](controls-trim.tsv) and [replication of the review s
 
 The German books are from 1916–1922 and the French sample follows the 1917–1920 review collection. The original development reference included an English book under a German filename and supplies no scores here. The review’s original extraction retained short portions of Gutenberg footers because it took two consecutive slices using offsets from the uncut file. [Stream counts and hashes](streams.txt) show both versions. The main test uses the fully trimmed version. Only counts are distributed. [Rebuild](period.py) from the listed UTF-8 Gutenberg texts, named pg followed by ID, underscore and de or fr, with a .txt extension. The script checks file hashes and language headers.
 
-The [whole-text validation](validate.py) uses the repository validator with combined German and French counts on all 3,970 Latin pairs under the frozen 80-cell table. It scores 3,710 alphabetic pairs, treating 260 unknowns/stops and dispatch boundaries as breaks. The score is −2.354 against a best of −4.418 for 200 shuffled keys and −3.622 for six shuffled refits. This tests the shared table conditional on the recorded routes. Word coverage is lower because any doubtful word counts in full against the reading.
+The [whole-text validation](validate.py) uses the repository validator with combined German and French counts on all 4,835 Latin pairs under the frozen 80-cell table. It scores 4,425 alphabetic pairs, treating 427 unknowns, stops and dispatch boundaries as breaks. The score is −2.328 against a best of −4.394 for 200 shuffled keys and −3.624 for six shuffled refits. This tests the shared table conditional on the recorded routes. Word coverage is lower because any doubtful word counts in full against the reading.
+
+### Nos. 742 and 753, added on 28 December 2026
+
+Both are in pencil on CAW I.301.8.660/1 and no second copy is known. The table was fixed before either was tried. No. 753 names order 049 in both indicators. This order is published here with 655 and in [brodowski1921no585](../brodowski1921no585/key.json). No. 742 names order 015, which has no printed columns in this repository before now. Its columns come from the ciphertext of the Russian no. 276 (catalogue 9074), worked out in December 2026 for a contribution that was not sent. [David Oranchak’s page](https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/) of 21 December 2026 reported an order from the same message first, under the label 013, without printing the columns. The same order also opens the Russian no. 263 (catalogue 6459).
+
+The places of the missing groups follow the running counters and were then chosen by score. Random orders were given the same freedom. None of 200 reaches the true order on either message: 753 scores 0.688 against a best of −0.594 (z 16.8), and 742 scores 0.506 (z 11.8). A second model transcribed both sheets without seeing the first transcription or the text. Nine figures where it differed were settled on the sheet, and they completed *Antraege*, *Friesland*, *beantragt* and *Antrag* in 753.
+
+The two messages report one meeting. Friesland was the party name of Ernst Reuter. The table does not supply the identity of any other person, and the count of votes is written as *zwei zwei* against *zwei drei*.
 
 ## Transcription doubts
 
@@ -76,9 +86,12 @@ Field numbers include the opener. Each transcription retains its uncertain figur
 - 347 and 353 (M316-044-0493) - read: the repeated 347 is dated 16 July and 353 the 17th. Checked the film and two distinct decodes. 291 on the next frame has service 4746/S and date 29 July. Identities in the French texts remain uncertain. Checked: image, decode.
 - 605 (M316-043-1094 and 660/1 p. 31) - read: US 601, dated 4 July, Polish 605 with reception 7 July. Fields 29 (`58246`), 58 (`00515`) and 117 (`69645`) resolve M316 interlinear corrections/blots from CAW I.301.8.660/1 p. 31; two-copy tie `f39` (`46695` vs `41669`) stays on M316. Field 139 prints four digits `9128` on M316-043-1094 and is marked `9128?` with the fifth digit missing (note: CAW I.301.8.660/1 p. 31 line 12 prints five-digit `91285`). D88 and D137 omit 10011 and 150??. Checked: image, decode, transcription.
 - 655 (660/2 p. 8) - read: 13957, against catalogue 13997. Native image and decode support separating fields 76 and 77, but 107–108 are overstruck. The two omissions D97 D111 account for surplus fields. The first ties with D96 in 57632 57630. At the line break 62169 precedes 61269. The placement is uncertain. Checked: image, decode, transcription.
-- 604 and 684 (M316-043-1095 and 044-0191) - read: switch after pairs 405 and 289 respectively. Checked against the Russian text and the film. In 684 one group before counter 25 is missing. Its position after field 22 was fitted. The partial groups 260?? and 70?44 and three missing groups after 45562 remain marked. Checked: image, decode.
+- 604 and 684 (M316-043-1095 and 044-0191) - read: switch after pairs 405 and 289 respectively. Checked against the Russian text and the film. In 684 twenty-four groups precede counter 00025; placing the missing group after field 21 (I21) and reading the three interlinear digits on M316-044-0191 (`f43: 05226 -> 05326`, `f94: 81324 -> 81224`, `f109: 23850 -> 23851`) make *Artikel*, *Nummer*, *Sofort*, *ueber* and *gross* literal (`25/43 -> 30/43`) and remove false letters in *Schatzkin*, *Aufruf*, *Propagandaparolen* and *Uebersetzung*. The partial groups 260?? and 70?44 and three missing groups after 45562 remain marked. Checked: image, decode, transcription.
 - 723 (M316-044-0499 and 660/2 pp. 74–76) - read: Polish relay 26 has a short serial resembling 73. The Polish copy (`CAW I.301.8.660/2 pp. 74–75`) supplies `I11=15369`, `I34=63806,?9403,84373,46782,92669,11488`, and the four groups after field 83 (`I83=96591,11863,36215,95621`, where p. 75 writes `96591` twice on lines 7–8; M316 prints `97........` before the dotted gap). A six-group echo starts at field 140. Checked: image, decode, transcription.
 - 475 (M316-042-1271) - read: remove the second 71499 41746 06047 34039 and allow four missing groups near the end. Both indicators give 003 and 650. The gap after original field 132 was selected by fitting. An initial order from Russian 528 gave French fragments. Exchanging column labels 17 and 23, then 1 and 0 gives 003r in both. A further 25/24 exchange improves the French score but harms 528. This was a joint choice. The name, location of the gap and German close remain uncertain. Checked: image, decode.
+
+- 753 (660/1 pp. 123–124) - read: 31917, relay 96, 217 words, received 8 August. The page breaks after the 100 counter. The third digit is overwritten in 65?06 and in 27?99 and stays open. The sheet has a six-digit group 718824, read as 71824, and a group with only the two digits 29. Five groups are masked where the counters show a loss, and four written groups are left out as repeats or corrections by the operator (fields 13, 84, 85 and 142; only the two digits of field 85 are kept). Checked: image, decode, transcription.
+- 742 (660/1 p. 122) - read: 55735, 185/184 words. Seventeen groups are missing: two between counters 25 and 75, fourteen between 75 and 125 and one after that. Thirteen of them are placed together. Four groups have only four digits, and one late indicator field is absent. The first digit of 00912 is under a red crayon mark. A clear Russian postscript asks Moscow to repeat no. 409. Checked: image, decode, transcription.
 
 ### Changed signs and archival sources (24 December 2026)
 
@@ -120,6 +133,7 @@ Field numbers include the opener (field 1). Checked: image, decode, transcriptio
 | 649b | f29 | `56162` | `66162` | M316-043-1199 faint curved 6, confirmed by CAW I.301.8.660/3 p. 14 |
 | 649b | f32 | `?1235` | `01235` | CAW I.301.8.660/3 p. 14 (resolves M316-043-1199 overstruck d1) |
 | 723 | I83 (wires.json) | `I83+4` | `I83=96591,11863,36215,95621` | CAW I.301.8.660/2 p. 75 lines 7–8 (exact Polish copy groups; M316 prints `97........`) |
+| 684 | f43, f94, f109 & I21 (28 Dec 2026) | `05226, 81324, 23850`; `I22` | `05326, 81224, 23851`; `I21` | M316-044-0191 interlinear `3`, `2`, `I` over exact digit columns and 24 groups before `00025` (`25/43 -> 30/43`) |
 
 ### Separate extended 90-cell table (`extended_key.tsv`)
 
@@ -137,18 +151,21 @@ The frozen 80-cell table (`key.tsv`, `alphabet.txt`) is unchanged. [extended_key
 | 604 | 17/20 (85.0%) | 17/20 (85.0%) | +0 |
 | 605 | 75/93 (80.6%) | 76/93 (81.7%) | +1 |
 | 655 | 43/52 (82.7%) | 43/52 (82.7%) | +0 |
-| 684 | 25/43 (58.1%) | 25/43 (58.1%) | +0 |
+| 684 | 30/43 (69.8%) | 30/43 (69.8%) | +0 |
 | 723 | 90/111 (81.1%) | 90/111 (81.1%) | +0 |
 | 202 | 29/59 (49.2%) | 31/59 (52.5%) | +2 |
 | 407 | 10/21 (47.6%) | 10/21 (47.6%) | +0 |
 | 475 | 33/74 (44.6%) | 41/74 (55.4%) | +8 |
-| **14 counted total** | **622/848 (73.3%)** | **643/848 (75.8%)** | **+21** |
+| 753 | 62/100 (62.0%) | 64/100 (64.0%) | +2 |
+| 742 (uncounted) | 18/82 (22.0%) | 19/82 (23.2%) | +1 |
+| **15 counted total** | **689/948 (72.7%)** | **712/948 (75.1%)** | **+23** |
 
 ## Remaining gaps
 
 - Unassigned pairs across the Latin table - blocker: no-key-material; Twenty values lack a secure assignment. The French endings and proper names are especially sensitive to short groups.
 - Damaged groups and names - blocker: illegible; Missing strokes, overstrikes and inconsistent copies obscure 202, 407, 655 and 649b. The amounts in 407 and 723 are provisional.
 - 475, 605, 684 and 723 - blocker: illegible; Missing or surplus fields leave competing placements. No parallel fixes the four-group gap in 475 or its last words.
+- 742 and 753 - blocker: illegible; Every open word touches a lost or garbled figure or an unassigned pair. A second copy of either message would settle most of them.
 
 ## Escalation
 
@@ -173,8 +190,8 @@ python targets/swet1921_latin/validate.py
 
 The replay verifies every divided source span, reading, pair trace, count and checksum. The shared comparer masks the exact span of a restoration. It groups some gaps and separates open codes. Its word denominator differs from the profile. Checksums protect the English files but cannot test an interpretation.
 
-Credit Craig Vander Galien for the decipherment. Daniel Bourdeau and the catalogue contributors identified the intercepts. Thanks to the Polish intercept staff, CAW-WBH, the Internet Archive and NARA for the sources and to Project Gutenberg and the [authors and editors](books.json) of the reference texts.
+Credit Craig Vander Galien for the decipherment. David Oranchak first reported an order from no. 276 in public. Daniel Bourdeau and the catalogue contributors identified the intercepts. Thanks to the Polish intercept staff, CAW-WBH, the Internet Archive and NARA for the sources and to Project Gutenberg and the [authors and editors](books.json) of the reference texts.
 
 AI disclosure. OpenAI Codex recovered the key, transcribed and read the messages, prepared the translations and packaged the tests. Google Gemini independently re-decoded the messages and reviewed the sources, method and controls. These model reviews were internal. The final editorial readings of 202 and 407 postdate that review.
 
-Human review: Craig Vander Galien reviewed the earlier edition. The 24 December 2026 scan/second-copy updates and the separate extended table (`extended_key.tsv`, prepared with Google Gemini and Anthropic Claude) have had internal model review only; human review of the December 2026 updates is pending.
+Human review: Craig Vander Galien reviewed the earlier edition. The 24 December 2026 scan/second-copy updates, the separate extended table (`extended_key.tsv`, prepared with Google Gemini and Anthropic Claude), and the 28 December 2026 scan check of no. 684 (prepared with Google Gemini 4 Neon; internal adversarial review by Google Gemini 4 Carbon) and nos. 742 and 753 (transcribed and read with Google Gemini 4 Neon, reviewed internally by Google Gemini 4 Carbon, assembled with Anthropic Claude) have had internal model review only; no human review of the December 2026 updates has taken place yet.

@@ -1,0 +1,11 @@
+symbol	kind	value	note
+ALPHABET	alphabet	abcdefghiklmnopqrstuwxyz	24-letter Dutch/Latin alphabet (i=j, u=v)
+[S11]	indicator	+11	crossed stroke: plaintext a -> cipher m (shift +11 mod 24)
+[S12]	indicator	+12	barred W: plaintext a -> cipher n (shift +12 mod 24)
+[S13]	indicator	+13	barred o: plaintext a -> cipher o (shift +13 mod 24)
+[S14]	indicator	+14	crossed m: plaintext a -> cipher p (shift +14 mod 24)
+(12)	code	den Duijtschen Keijser	matches Constantinople embassy nomenclator (haga1635)
+(86)	code	Sweeden	from facing clear minute on 4563 scan 0564L
+(106)	code	van	from facing clear minute on 4563 scan 0564L
+(120)	code	Vranckrijck	from facing clear minute on 4563 scan 0564L
+(206)	code	den Heere Prince	matches Constantinople embassy nomenclator (haga1635)

@@ -1,6 +1,6 @@
 # Berlin to Moscow, VIOLET radiogram 937, 6 January 1921: Belenky to the Comintern for Tomsky (catalogue 6707)
 
-Status: in progress. Key recovered (VIOLET key 16, width 23); 6707: decoded, not read, 20 of 87 words as received (23.0%), 64 corrected, 3 unread. Submitted by Bryce Adams with Antigravity (Gemini), issue #4809; no person has checked the reading.
+Status: in progress. Key recovered (VIOLET key 16, width 23); 6707: read in part, 58 of 91 words as received (63.7%), 33 corrected, 0 unread. Submitted by Bryce Adams with Antigravity (Gemini), issues #4809 and #4950; no person has checked the reading.
 
 [Transcription notes](transcription.md) · ciphertext [6707](ciphertext.txt) · [key](key.json) · [script](decode.py) · output of the key [6707](decryption.txt) · words [6707](reading.tsv) · [reading](reading.md) · [English](translation.md)
 
@@ -18,29 +18,29 @@ Contributor: a width sweep of 14-30 on the copy made without the key gave width 
 
 ## Reading
 
-To the Comintern, for Tomsky: the Bureau is formed (Rusak?, Brandler, Heckert); a party commission for trade-union work is set up under the Central Committee; an official bulletin and a party trade-union paper are to appear; a campaign for a congress is opened; the budget is sent, there are no funds, money is asked at once by courier; the writer stays in Berlin; Trofimov leaves for Russia; D'Aragona took part in the London congress for the Italian organisation; please send the press, the trade-union press above all. Signed Belenky.
+To the Comintern, for Tomsky: the Bureau is formed (Rusch, Brandler, Heckert); a party commission for work in the unions is set up under the Central Committee; an official bulletin and a party trade-union paper are to appear; a campaign is opened among the unions for taking part in the Moscow congress; the budget is sent, there are no funds, money is asked at once by the NKI (NKID?) courier; the writer stays in Berlin and waits for orders; Grebelskaya and Trofimov leave for Russia; D'Aragona took part in the London congress for the Italian organisation; please send the Bureau the whole press, the trade-union press above all. Signed Belenky.
 
-Counting rule as in kopp1920no745: 20 of 87 words as received (23.0%), 64 corrected, 3 unread.
+Counting rule as in kopp1920no745, with transmitted stops (`stp`) counted as received as in kopp1920no764: 58 of 91 words as received (63.7%), 33 corrected, 0 unread. Eight of the 33 are one-letter prepositions that are missing or stand as x.
 
 ## Transcription doubts
 
-- The copy is in a hard hand (r and v look alike). The re-check with the key known changed 11 letters (listed in transcription.md).
-- Review, rows 1-4 of the body against the scan: the fourth group of row 2 is `vaeim` on the sheet, `vaein` in the copy. With m the key gives *moskonskom* where the copy gives *noskonskom* (perhaps *Moskovskom kongresse*; the contributor reads *mejdunarodnyi kongress*). Not changed in ciphertext.txt; a person should look.
+- The copy is in a hard hand. All re-readings were made with the key known. On 29 Dec 2026 the 49 groups of issue #4950 were compared with the scan: 47 stand on the sheet, two do not (vxmrn, mssep) and are not used. Seven more letters were read on the sheet by the review (transcription.md).
+- The congress clause is settled: the sheet has `vaaim`, and the key gives *sredi sowzov za uchaotie moskovskom kongresse*.
+- The count depends on how `stp` is counted: 54 of 91 (59.3%) if the four stops were taken as corrected words.
 
 ## Remaining gaps
 
-- Corrected words - blocker: workable; most are this hand's r/v and n/u; a blind re-reading on the scan.
-- The congress clause - blocker: workable; the sheet's vaeim (copy: vaein) would make the key give moskonskom for noskonskom: perhaps 'Moskovskii kongress' where the contributor reads 'mejdunarodnyi'; not settled.
-- Rusak, Trofimov, Belenky - blocker: workable; identifications not checked in the Profintern literature.
+- 33 corrected words - blocker: workable; most are one letter of the operator or the copyist; a blind re-reading on the scan by someone who does not know the text.
+- Rusch, Grebelskaya, Trofimov, Belenky - blocker: workable; identifications not checked in the Profintern literature.
 
 ## Escalation
 
 - [x] known-keys: compared with the repository's key files (VIOLET folders included); no match.
 - [x] key-rebuild: ciphertext-only fit at width 23 (contributor).
 - [ ] siblings: other Berlin messages for Tomsky or signed Belenky in parts 6-7 not searched.
-- [ ] retry: blind re-reading of the corrected words on the scan; the vaeim/vaein group.
+- [ ] retry: blind re-reading of the corrected words on the scan (the re-reading of issue #4950 was made with the key known).
 - [ ] print: Profintern history of the Berlin bureau (January 1921) not searched.
 
 ## Credit
 
-Bryce Adams with Antigravity (Gemini): transcription, VIOLET key 16, width 23, reading and translation (issue #4809, CC BY 4.0). Daniel Bourdeau: catalogue 6707.
+Bryce Adams with Antigravity (Gemini): transcription, VIOLET key 16, width 23, reading and translation (issue #4809, CC BY 4.0); re-reading on the scan (issue #4950, CC BY 4.0). Review of #4950 (AI agent, for the maintainers): seven letters. Daniel Bourdeau: catalogue 6707.

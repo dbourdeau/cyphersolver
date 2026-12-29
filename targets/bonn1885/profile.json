@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "bonn1885",
+ "title": "Mother is satisfied: enciphered personal notice in Bonner Zeitung, 17 August 1885",
+ "documents": [
+  {
+   "id": "1885-08-17",
+   "read": "read in part",
+   "shelfmark": "Bonner Zeitung (Bonn), Monday 17 August 1885, p. 4, column 2 (below Ad. Kaeuffer Kaffee)",
+   "year": 1885,
+   "date": "17 August 1885",
+   "country": "Germany",
+   "route": "Hermann (Bonn) -> unnamed recipient",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 167,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1885-08-17.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Universitäts- und Landesbibliothek Bonn via zeitpunkt.nrw (IIIF page 2771618) and Deutsches Zeitungsportal (sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions, the second completely blind (no key, no plaintext, no first copy), plus 3x crop verification of Fraktur glyphs. Fraktur type with long-s (ſ) and umlauted cipher f (f̈ -> ü)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "25-letter German Atbash (reversed alphabet without j: a<->z, ..., p<->l, o<->m, n=n), with umlaut preservation (plain ü -> cipher f̈) and standard Fraktur long-s/round-s (ſ, s -> plain h). Word division, punctuation, sentence-initial capitals and line-end hyphens are kept; ß is written sz.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "25-letter reciprocal reversed alphabet omitting j (leaving n fixed). Fraktur ſ and s are positional variants of the same cipher letter (plain h); f̈ preserves the umlaut of plain ü."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, issues and pull requests, and the web on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (blind second transcription, counts). AI agents searched Deutsches Zeitungsportal, fetched the native scan crop, transcribed, solved, checked and packaged. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Deutsches Zeitungsportal public Solr API (Deutsche Digitale Bibliothek)",
+   "zeitpunkt.nrw IIIF image service (ULB Bonn)",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Deutsches Zeitungsportal (DDB public Solr API) for 25-letter Atbash German personal-column words located this 17 August 1885 notice in Bonner Zeitung.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over 25- and 26-letter shifts and reversed-alphabet slides using the repository's general de-modern order-4 character language model recovered 25-letter Atbash (i=j, n=n) uniquely from the ciphertext alone (-2.2852 vs runner-up -3.9404).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two transcriptions from the native 2783 x 4000 px scan crop (ULB Bonn via zeitpunkt.nrw), the second completely blind, followed by 3x magnification verification of borderline Fraktur letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 28 of 31 cipher words (90.3%) and 164 of 167 cipher letters (98.2%) exact from the scan alone, with 3 clear typesetter slips listed in slips.tsv.",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 167 tokens, 25 types, de-modern order 4: reading -2.285 per letter; random keys -7.400 (z 10.3); key annealed onto shuffled ciphertext best -4.017 (mean -4.275, z 10.4); annealer on the real text -2.287. Verdict: pass (rerun in the review of 29 December 2026 after one letter was corrected).", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "de-modern", "file": "validation.tsv", "tokens": 167, "types": 25, "tokens_per_type": 6.68, "score": -2.285, "nulls": {"random keys": {"n": 200, "mean": -7.4, "sd": 0.497, "max": -5.866, "z": 10.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.275, "sd": 0.191, "max": -4.017, "z": 10.4, "p": 0.1429}}, "power": -2.287, "verdict": "pass", "notes": "claimed per-occurrence score -2.285; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.287"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Reciprocal 25-letter German Atbash (no j, n=n, with f̈ -> ü and Fraktur ſ/s -> h), recovered directly from the ciphertext without any key sheet or crib.",
+  "key_evidence": "One parameterless reciprocal rule yields connected 1885 German across the whole notice: 28 of 31 words (90.3%) and 164 of 167 letters (98.2%) exact from the native scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9032,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "28 of 31 cipher words (0.903) and 164 of 167 cipher letters (0.982) exact from the native scan alone (decode.py --check, docs/_replay.py --check); 3 single-letter Fraktur typesetting slips.",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery in Deutsches Zeitungsportal / zeitpunkt.nrw, blind-checked transcription, ciphertext-only key recovery, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "[s]ofort, po[s]tlagernd, [w]eitere: 3 words",
+    "blocker": "needs-physical-access",
+    "detail": "clear single-letter hot-metal Fraktur typesetting slips on the scan (b for h twice, a for d once); only the original manuscript advertisement slip submitted to the Bonner Zeitung office (not known to survive) could show the handwritten letters"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1885-08-17",
+    "label": "Bonner Zeitung, 17 August 1885",
+    "reading_review": {"grade": "A", "by": "PR review of #4984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected German throughout. All seven lines were compared with the ULB Bonn scan crop: one letter was corrected (ſvioznn, not ſviozun), and the three print slips are on the sheet."},
+    "transcription": "transcription_1885-08-17.txt",
+    "decryption": "decryption_1885-08-17.txt",
+    "reading": "reading_1885-08-17.md",
+    "translation": "translation_1885-08-17.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.9032,
+    "cipher_words": 31,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "Hermann tells his correspondent that Mother is satisfied and happy, promises to write immediately, and gives poste restante instructions under the mark Z. A.",
+    "note": "28 of 31 cipher words (0.903) and 164 of 167 letters exact from the scan alone; 3 clear print slips."
+   }
+  ]
+ }
+}

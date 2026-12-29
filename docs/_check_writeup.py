@@ -177,10 +177,14 @@ def read_bar(folder):
     why = []
     if not isinstance(frac, (int, float)): why.append('no numeric fraction_read')
     elif frac < READ_BAR:
-        # a target whose every text is "read" under the short-text floor (README Conventions, 19 Nov 2026) meets the bar
+        # the bar is per text: a target meets it when every text is "read" on its own count, at 95% of its words or
+        # under the short-text floor (README Conventions, 19 Nov 2026). At least one text must use the floor, and a
+        # text that does not declare it needs a measured read_share of 95% or more.
         import _texts
         ts = out.get('texts') or []
-        if not (ts and all((t.get('state') or 'read') == 'read' and _texts.floor_problem(t) is None for t in ts)):
+        own = lambda t: isinstance(t.get('read_share'), (int, float)) and t['read_share'] >= READ_BAR
+        if not (ts and any(t.get('floor_used') for t in ts)
+                and all((t.get('state') or 'read') == 'read' and (_texts.floor_problem(t) is None or own(t)) for t in ts)):
             why.append(f'{frac:.2f} < {READ_BAR} of text reads')
     if any((g.get('blocker') == 'not-attempted') for g in out.get('gaps') or []): why.append('a gap is not-attempted')
     docs_open = [d.get('id') for d in prof.get('documents') or [] if d.get('read') in ('read in part', 'not read')]
