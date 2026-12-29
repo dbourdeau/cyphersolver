@@ -39,6 +39,7 @@ On 28 December 2026, after blind scan collation against yrasool's transcription,
 
 ## Transcription doubts
 
+- 3?4 / 374 (A-2244, p. 74, row 4 group 7) and 5?3 / 563 (A-0411a, p. 123, tape 5 group 6): yrasool's consensus keeps `3?4` and `5?3` (the two passes differed; see `transcription/yrasool/`). Craig Vander Galien reads 374 and 563. The collated files in `transcription/` follow Craig's readings.
 - 471/971 (A-0412, p. 22 L13 slot 138) - read: 471; checked: image, decode, transcription; open V-top and horizontal bar into stem match adjacent 465 on the native scan, though narrow enough that cramped 971 (ف in `س[ف]ا[...]`) cannot be wholly excluded; stays marked in the reading.
 - 891/89? (6915, p. 54 L4 slot 37) - read: 891; checked: image, decode, transcription; dot at i-dot height above short vertical tick matches the hand's dotted 1; non-key group (probably slip of 895=ا in unread context).
 - 1?3/??3 (6915, p. 54 L6 slot 57) - read: ??3; checked: image, decode, transcription; two operator uncertainty dots before 3 with no i-dot above the first mark; left unread in `با[لخاص]ه`.
@@ -77,6 +78,7 @@ On 28 December 2026, after blind scan collation against yrasool's transcription,
 
 ## Credits
 
+- **Taken from Craig Vander Galien's branch** (`CraigVG/cyphersolver`, branch `alifuad1921a`, CC BY 4.0), unchanged except for the first line of each `transcription/<doc>.txt` (PDF pages) and this NOTES.md: `key_A.tsv`, `replay.py`, `replay.json`, `replay.tsv`, `validation.tsv`, `PRIOR_ART.md`, `profile.json`, `ciphertext/`, `transcription/<doc>.txt`, `decryption/`, `reading/`, `checks/`, and the four `collation_*.tsv` files. Added by yrasool: `transcription/yrasool/` and the edits to NOTES.md (Status, credits, this list, the two doubts above). `SHA256SUMS` regenerated.
 - **Key A table** (`key_A.tsv`): Craig Vander Galien, licensed **CC BY 4.0** (PR #1978, 29 Dec 2026).
 
 - **yrasool** (GitHub `yrasool`, PR #1978, 28 Dec 2026): independent transcription of `6915` (pp. 54, 56, 58) and pp. 18, 20, 22, 61, 63 under **CC BY 4.0**. (Not yet listed in root `contributors.json`; noted for maintainer addition.) The same day yrasool compared a blind fit of Key A, made before our table was posted, with the table (74% to 85% of the compared groups have the same letter on the telegram left out of the fit; shuffled letters average 6-7%), and found `348=ظ` independently. The fit used the same telegrams and a similar method, so it supports the table but is not a test on new text (see `PRIOR_ART.md`). Later that day yrasool also posted a blind transcription of pp. 74, 123 and 124, made without the key table: 292 of its 294 groups are identical to ours, and the other two have one digit left open and fit ours.
