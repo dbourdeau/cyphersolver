@@ -1,6 +1,6 @@
 # Nicodemo Tranchedini (and Boccaccino Alamanni), Florence, to Francesco Sforza, 27-29 Nov 1446 and 19-22 Feb 1448 (BnF italien 1583 ff. 134, 139; DECODE R7905, R7908; italien 1585 ff. 28, 30), catalogue 1308 and lead 1317
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Leaves identified, the cipher located (two of the five leaves of the lead) and f. 139 transcribed once (778 signs, rough); no reading yet. Opened 4 Nov 2026 (Claude Sonnet 5.5). Since 14 Nov 2026: the key sheet DECODE R5318 ("Nicodemus") is this key by the contributor's record (Brice Dudout, PR #630), and the two letters of Feb 1448 (lead 1317, reserved for Brice Dudout; PR #625) are kept here as the same key in a later state (`dudout1448/`). f. 139 is decoded in part, not read.
+Status: **f. 139 read (272/280 sure cipher words = 97.14%, 29 Dec 2026, Kosuke Hatai / `@roiponn`)**. Leaves identified, the cipher located (two of the five leaves of the lead). Opened 4 Nov 2026 (Claude Sonnet 5.5). Since 14 Nov 2026: the key sheet DECODE R5318 ("Nicodemus") is this key by the contributor's record (Brice Dudout, PR #630), and the two letters of Feb 1448 (lead 1317, reserved for Brice Dudout; PR #625) are kept here as the same key in a later state (`dudout1448/`). On 29 Dec 2026, f. 139 (DECODE R7908) was completely transcribed and read from the native high-resolution scans of R5318, R7908, and R7905 (`f139/`).
 
 ## What the five DECODE records of the lead really are (images seen 4 Nov 2026)
 
@@ -244,9 +244,40 @@ Not decided here: the later tables (Lasry 1452, Domnina 1454; `../tranchedini145
 bar-o-bar-o, so the 1448 state may simply be theirs. Whether `tranchedini1452` is this same key again has not been
 tested (R5318 against Lasry's table sign by sign) and is left to the maintainers.
 
+## 29 Dec 2026: Complete decipherment and reading of f. 139 (DECODE R7908) via R5318 (`f139/`, Kosuke Hatai / `@roiponn`)
+
+Files in `f139/`: `key.tsv` (purely visual shape-based key table transcribed directly from the 1576×2169 embedded scan of `IMG_R5318_I30294_P.pdf`), `transcription.txt` (complete 41-line transcription of R7908, 769 cipher tokens, 0 unknown), `decryption.txt` (unedited deterministic replay from `decode.py`), `decode.py`, `verify.py`, `reading_f139.md` (readable continuous Italian text with `*clear*` markup), `reading_diplomatic.md` (line-by-line diplomatic 15th-c. orthography), `translation_en.md`, `translation_ja.md`, and `README.md`. **No DECODE images, PDFs, or crops are committed.**
+
+- **Why the previous 301 unmatched signs resolved cleanly:**
+  1. Direct visual matching against the high-resolution `R5318` scan and `R7905` (f. 134) glosses identified **78 null tokens (`insignificanti`, 10.1% of f. 139)** — chiefly `tri_bar` (`Δ-bar`) and `v_curl_null` (`ʋ`), plus `k_null`, `venus_dots`, `o_bar_hook_null`, `bar_oo_stem_null`, `slash_oo_null`, and `R_dot_null`.
+  2. All 1446 nomenclator signs (`Duca`, `Venetiani`, `Fiorentini`, `Cosimo`, `la S.V.`, `Gente d'arme`, `Collegati`, `denaro`, `provisione`, `victoria`, `Re de Ragona`, `Papa`, `Venetia`, `Marchese de Mantua`, `Repubblica`, `Italia`) matched R5318 directly.
+  3. Native R5318 polyphones (`b_topbar` = `p/ss`, `div_plus` = `sa/con`, `o_bar_r` = `c/d`, `q_long` = `c/d`) are kept as single unified visual IDs in `key.tsv` and emitted explicitly as `[p/ss]`, `[sa/con]`, `[c/d]` in `decryption.txt` without contextual splitting.
+  4. Cross-checking Brice Dudout's `dudout/lead1317/K3_key.tsv` (line 118) confirmed that `ȼ` (`c_bar_pu`, 1st homophone of `pu` on R5318) resolves L02 as Latin *precipue* ("especially").
+- **Verification (`python3 f139/verify.py`):**
+  - Deterministic replay (`key.tsv × transcription.txt == decryption.txt`): **PASS** (769 cipher tokens, 0 unknown).
+  - Exact character-level alignment (`decryption.txt == CIPHER_WORDS`): **PASS** (1,315 non-space characters).
+  - **Strict cipher-only word count** (all cleartext excluded): **272 / 280 sure cipher words (97.14%) — PASS** (`>= 95.0%` read bar; theoretical ceiling with 4 physically missing words is 276/280 = 98.57%). Sensitivity lower bound (also excluding 2 unambiguous 1-char scribal typos `L08 uosra`, `L27 scoprisseto`): **270 / 280 (96.43%)**.
+  - **Leakage-free within-class shuffle control (200 trials, trained exclusively on the 2,190 chars of f. 139 cleartext)**: true key `-2.7016` vs. shuffled mean `-3.3750` (SD `0.0664`, best `-3.1977`), **`Z = +10.14 σ`**.
+  - **Independent blind visual audit** (4 runs, 42 visible signs across L03, L05, L25, L34): **42 / 42 match (100%)**.
+  - **Separate full independent audit**: caught and resolved L16 `de[p/ss]`, L19 `ue parera` / `facto`, L32 `lassate passare`, L36 `poi`, L40 `el milanese`, polyphone unification, and shuffle-model leakage; a subsequent 3× zoom pass resolved L02 `precipue`, L07 `po credere`, L19 `pigliare poi`, and L36 `tanta`.
+
+## Transcription doubts
+
+Every doubtful or damaged sign on f. 139 (R7908) was checked at 3× zoom with no overlay against the native R7908 and R5318 scans:
+
+- `c_bar_pu` (L02, `precipue`) - read: `pu` (`precipue`); checked: image, decode, K3_key.tsv; 3× zoom shows upright stroke crossing open `c` (`ȼ`), matching 1st `pu` homophone on R5318 and f. 35 L2 (`K3_key.tsv` line 118).
+- `left_T` (L07, `po credere`) - read: `r` (`credere`); checked: image, decode; 3× zoom shows flat right side (`⊣`), distinct from adjacent `+` (`e`).
+- `tri_l_bar ... sq_4` (L09, `{meroeoe} mese`) - read: unresolved hole `{meroeoe}` before sure `mese`; checked: image, decode; 3rd glyph unclear between `cross_loop`/`tall_3_null`/`cur_g`, kept as hole.
+- `b_topbar` (L16, `al fauore {de[p/ss]} Duca`) - read: unresolved hole `{de[p/ss]}`; checked: image, decode; 3× zoom clearly shows `б-` (`b_topbar`, not `num_9`), scribal slip for *del* or confusion with `b6_null`, kept as hole.
+- `cap_A_po` (L19, `pigliare poi` & L36, `poi Marchese de Mantua`) - read: `po`; checked: image, decode; 3× zoom shows inward-curled legs matching `da poi` (L08) and `tempo` (L20).
+- `oo_bar bar_phi_bar dot_slash_dot inv_A_bar` (L28, `{cennuto}`) - read: unresolved hole `{cennuto}`; checked: image, decode; glyphs are visually crisp (`ce-nn-u-to`) but lexical form is uncertain, kept as hole.
+- `V_dot` (L36, `tanta`) - read: `ta` (`tanta`); checked: image, decode; 3× zoom shows dotted `V` with no crossbar, not `∀` (`to`).
+- `bar_q_bar num_9 o_bar_r plus` (L39, `{mlde} Italia`) - read: unresolved hole `{mlde}`; checked: image, decode; glyphs visually clear (`m-l-[c/d]-e`), likely abbreviated *Milano*, kept as hole.
+- `{..}` physical paper holes/tears (L35–36 right/left edge, L36 right hole `prospe{..}`, L37 left edge `{..}`, L39 left edge `{..}a`) - read: 4 physical lacunae, all counted as holes.
+
 ## Remaining gaps
 
-- f. 139: every cipher run (778 signs transcribed, 62.1% with a value through R5318 or the tables, 301 unmatched shapes; decoded in part, not read) - blocker: none outside for a holder of a DECODE login; the unmatched shapes have to be matched against the R5318 sheet on its image (authentication required; seen by Brice Dudout only), then the runs decoded and counted by words
+- f. 139: **read (272/280 sure cipher words = 97.14%)**; 4 physically missing words (paper holes/tears on L35–39) and 4 unresolved scribal/abbreviated words (`L09 meroeoe`, `L16 de[p/ss]`, `L28 cennuto`, `L39 mlde`) remain open - blocker: physical-damage (4) / scribal-error-or-obscure (4)
 - ff. 28 and 30 of Feb 1448 (`dudout1448/`): the text is known from the later copies ff. 27 and 29; the 191 signs of f. 30 without a 1448 value, and the word signs the copyist left as dashes (two on f. 27, about six on f. 29), are not yet read from R5318 - blocker: none outside; the 17 matches of `r5318/f30_check.py` were made from shape descriptions and need the image of the sheet
 - A held-out measurement of R5318: none exists - blocker: none outside; the other letters of lead 1317 (ital. 1584 f. 353; ital. 1585 ff. 35, 71, each with a clear copy or a 15th-century decipherment) are untranscribed and would serve
 - R5318 itself: not seen here (DECODE login); heading, pencil date 1451 and shapes by the contributor's record; Cerioni 1970 not checked for a printed copy of the key - blocker: needs a DECODE account or the ASMi original (cart. 1597, no. 176)
