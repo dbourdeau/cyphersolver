@@ -84,3 +84,12 @@ and are not counted.
 
 22 Dec 2026: page `docs/scherer1905.html`. No image is shown: CEHM gives no licence. `scripts/decrypt.py` writes the two decryption
 files.
+
+## Independent verification (29 December 2026)
+
+Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Antigravity) against fresh downloads of all eight CEHM-Carso viewer JPEGs (`CDLIV.2a.1905.9.44` pp. 1-3, `CDLIV.2a.1906.8.150` pp. 1-2, and `CDLIV.2a.1906.8.149` pp. 1-3) read before opening `transcription.txt` or `key.tsv`:
+
+- **Telegrams (`10826` pp. 1-2; `10827` p. 3).** Every typed word, punctuation mark, and annotation in `transcription.txt` matches the three Mexican Telegraph Company forms word for word, including the overtyped 2-3 letter cancellation between `TERRONTERA` and `RING` on p. 1, the pencil instruction `Poner en limpio en papel del cable` and `Ring.` signature on p. 3, and the caret insertion `SINGLENESS` above the line between `STEINBLUME` and `VERY`.
+- **Contemporary decode sheets (`T150` p. 1, `T149` pp. 1-3) and Spanish draft (`T150` p. 2).** All 42 code-word entries in `key.tsv` match the four typed translation sheets (13 distinct code words / 14 tokens on `T150` 30 Oct 1905; 30 distinct code words on `T149` 27 Nov 1905; `alma` shared). Confirmed the three sheet typing slips (`Spultad`, `Steimblume`, `Taranbana`) and the Spanish pencil draft on `T150` p. 2 (`salió hace cuatro dias`, struck `con`, struck `Empresa sobre irrigacion`, struck `Ring`, spelling slip `Sepeyer`). Two minor typographic confirmations on `T149`: p. 2 `schubkever` is legible as typed (matching Dutch *schubkever*), and p. 3 `Seisillo` shows a horizontal crossbar in the second letter (`e`, matching Spanish *seisillo* in the 1894 Berne vocabulary, noted in `key.tsv` as `Scisillo or Seisillo`); on p. 2 `sauertopf` stands against `above. Stop.` on the sheet.
+- **Replay reproduction (`python -B scripts/replay.py`).** Reproduced identically: 42 code words in `key.tsv`; `10826` 6/15 (4 exact + 2 stem `kneading` -> `kneaded`, 9 open); `10827` 14/14 (1.000); pooled 20/29 = 0.690. Existing transcription, key, and reading files are left untouched.
+
