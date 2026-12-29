@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "ib25sign1850",
+ "title": "ÍB 25 8vo ff. 2v and 4v ([1850?]): a scribe's signature in Greek letters and runes, \"ritaði Jón, Jóns son\"",
+ "documents": [
+  {
+   "id": "ib25-2v-4v",
+   "read": "read",
+   "shelfmark": "Reykjavík, Landsbókasafn Íslands, ÍB 25 8vo, ff. 2v and 4v",
+   "date": "[1850?]",
+   "year": 1850,
+   "country": "Iceland",
+   "language": "Icelandic",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 20,
+    "distinct": 8,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://myndir.handrit.is/file/Handrit.is/%C3%8DB%2025%208vo/3/SECONDARY_DISPLAY",
+    "image_quality": "fair",
+    "notes": "Two witnesses of one signature; main copy and a blind copy."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters and symbols",
+  "word_division": "kept",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "distinct_symbols": 8,
+  "summary": "Two systems inside one signature: Greek letter values for words 1 and 3, the standard Icelandic rune row for word 2."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "The handrit.is record of JS 61 4to reads the signature 2.2.18 as 'B.B.s. (Björn Björnsson?)'. The Lbs 2121 4to record names the scribe Jón Steingrímsson in clear (not from the cipher). The ÍB 25 8vo record guesses the scribe as Jón Jónsson Borgfirðingur. No earlier reading of the cipher text of any note was found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling chose the lane and viewed the records. No person has checked the transcriptions or the readings.",
+  "tools": [
+   "Python scripts in scripts/"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-27",
+  "last_date": "2026-12-28"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "access",
+   "what": "handrit.is display images viewed one at a time in a browser and captured at their own resolution; folios mapped with the viewer's page names.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Two witnesses of one note; main copy frozen before decoding and a blind copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "key matching"
+   ],
+   "what": "The record's guess at the scribe, Jón Jónsson, tested against Greek letter values and the standard rune row.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "An agent that built none of it recounted the words from the files (verification/README.md).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Ordinary Greek letter values (as Icelandic scribes used them for Icelandic words) and the standard Icelandic rune row; the record's guess at the scribe was the crib.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/recount.py: 6 of 6 cipher words (two witnesses of three words) with doubtful signs settled by context (26 Dec 2026 rule); 0 of 6 from the image alone.",
+  "key_evidence": "Greek letter values and the standard rune row, both from outside the text (keys/).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Transcription, reading and package, with AI agents.",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "handrit-catalogue",
+    "role": "identification",
+    "note": "The ÍB 25 8vo record guesses the scribe as \"[Jón Jónsson Borgfirðingur?]\"; the reading fits the name but does not prove the person."
+   }
+  ],
+  "key_file": "keys/greek_values.tsv",
+  "texts": [
+   {
+    "doc": "ib25-2v-4v",
+    "label": "ÍB 25 8vo ff. 2v and 4v, c. 1850",
+    "transcription": "transcription.tsv",
+    "decryption": "texts/decryption.txt",
+    "reading": "texts/ib25_2v_4v_reading.md",
+    "translation": "texts/ib25_2v_4v_translation.md",
+    "language": "is",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 6,
+    "holes": 0,
+    "summary": "\"ritaði Jón, Jóns son\": written by Jón Jónsson.",
+    "note": "Cipher words, a word with any letter not counted being a hole (scripts/recount.py). From the image alone 0 of 6; with doubtful signs settled by context (26 Dec 2026 rule) 6 of 6. The two witnesses (2v, 4v) are counted as written. The blind copy, not told of Greek letters, read words 1 and 3 as Latin cursive."
+   }
+  ]
+ }
+}
