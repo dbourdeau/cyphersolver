@@ -41,7 +41,7 @@ were not run again. The control text of the blind test comes from the same colle
 
 - `weather.txt`, `weather_slide.txt`: the weather check.
 - `calib.log`: hidden words of writers the model never saw: 45 to 50% found at first rank.
-- `cal2.txt`: how the model ranks right and wrong hand readings of such writers. A rank below 100 is mostly a wrong reading.
+- `cal2.txt`: how the model ranks right and wrong hand readings of such writers. When the reading ranks worse than 100th, it is mostly wrong.
 - `hyp.txt`: the model's best words for each code word of V beside an earlier version of the hand reading.
 
 ## Limits
