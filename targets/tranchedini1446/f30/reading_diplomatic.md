@@ -20,7 +20,7 @@ Diplomatic rendering preserving 15th-century chancery orthography directly from 
 
 ---
 
-## Notable corrections to the 16th-century clear copy (`f. 29`)
+## Notable corrections to the later (18th- or 19th-century) clear copy (`f. 29`)
 1. **R5 L18**: `f. 30` reads `aduisassi` (*advise / notify*), whereas `f. 29` misread it as `adrizassi`.
 2. **R6 L21 & R8 L25**: Of the five dashes/blanks noted in `f29_reference.txt`, three (`fiorini — da Fiorenza`, `Re de Ragona — persevera`, `facto — de Milano`) have **no missing cipher sign** on `f. 30` (they are line-end dashes or scratch-outs in `f. 29`), and `Fiorentini, — Milanesi` directly decodes `V_2circ` (`Fiorentini`) + `venus_2circ plus v_curl_null cap_I` (`Milano`+`e`+`si` = `Milanesi`). Only **two** signs in all 848 signs of `f. 30` are genuinely unread: `H_2loops` (`φ—φ`, R6 L21: `mandandossi per [?]`) and `L_dot` (`L·`, R8 L25: `finche [?] vivesse`). Both signs appear unlabelled side by side in the spare/reserve pool at the bottom of `R5318`, and both were copied identically by the `f. 29` copyist into the left margin. Notably, on the verso of `f. 30` (line 9, in cleartext), Nicodemo writes *"li più dicono che se mandi per lo Re Renato"*, strongly suggesting `H_2loops` was a 1448 nomenclator sign for **King René of Anjou** (or France).
 3. **R9 L29**: Where `f. 29` was clipped at the gutter (`emuli in.. gilare`), `f. 30` decodes cleanly to **`emuli soi grilare`** ("seeing his rivals exulting/crowing").

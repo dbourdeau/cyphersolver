@@ -100,7 +100,7 @@ def main() -> None:
         return 1 - tot_d / tot_n, per
 
     real_score, per = score_key(key)
-    print(f"[AGREEMENT vs f. 27 copy (strict first-branch, zero peeking)] Overall: {real_score:.4f}")
+    print(f"[AGREEMENT vs f. 27 copy (strict first-branch; not a blind test)] Overall: {real_score:.4f}")
     for r, sc in per.items():
         print(f"   {r}: {sc:.4f} ({len(runs[r])} signs)")
 

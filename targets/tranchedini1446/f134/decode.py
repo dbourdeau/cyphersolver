@@ -79,8 +79,12 @@ def main() -> None:
     out = decode_file(HERE / "transcription.txt", key)
     if "--stdout" in sys.argv:
         sys.stdout.write(out)
+    elif "--check" in sys.argv:
+        ok = (HERE / "decryption.txt").read_text(encoding="utf-8") == out
+        print("OK" if ok else "MISMATCH")
+        sys.exit(0 if ok else 1)
     else:
-        (HERE / "decryption.txt").write_text(out, encoding="utf-8")
+        (HERE / "decryption.txt").write_text(out, encoding="utf-8", newline="\n")
         print(f"Wrote {HERE / 'decryption.txt'} ({len(out.splitlines())} lines)")
 
 

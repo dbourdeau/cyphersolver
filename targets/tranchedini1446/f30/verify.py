@@ -115,7 +115,7 @@ def main() -> None:
             return 1 - tot_d / tot_n, per_run
 
         real_score, per_run = score_key(key)
-        print(f"[AGREEMENT vs f29_reference.txt (strict first-branch, zero peeking)] Overall: {real_score:.4f}")
+        print(f"[AGREEMENT vs f29_reference.txt (strict first-branch; not a blind test)] Overall: {real_score:.4f}")
         for r, sc in per_run.items():
             print(f"   {r}: {sc:.4f} ({len(runs[r])} signs)")
 
