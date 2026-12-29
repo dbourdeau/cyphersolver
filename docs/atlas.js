@@ -36,9 +36,15 @@
   routes.forEach(r=>{ r.far=beyond(r.from)||beyond(r.to); });
 
   // ---------------------------------------------------------------- the state
-  const S={T:null,W:10,range:null,who:[],city:null,route:null,slugs:null,slugPage:null,story:null,hide:new Set(),unread:true,view:'europe',tab:'stories',cover:true};
+  const S={T:null,W:10,range:null,who:[],city:null,route:null,slugs:null,slugPage:null,story:null,step:0,hide:new Set(),unread:true,view:'europe',tab:'stories',cover:true};
   const stack=[];        // the panel's sheet: {k:'list'}, {k:'letter',l,ctx}, {k:'story',s}, {k:'unread',at}
   let playing=false;
+  // a chapter with steps shows one card at a time: 0 the opening, 1..n its letters, n+1 the ending
+  const stepping=()=>{ const v=stack.at(-1); return v&&v.k==='story'&&v.s.steps?v.s:null; };
+  const stepNow=()=>{ const s=stepping(); return s&&s.steps[S.step-1]||null; };
+  const stepLetter=x=>x?letterOf(x.slug+'~'+x.doc):null;
+  const storyLetters=s=>(s.steps||s.letters||[]).map(stepLetter).filter(Boolean);
+  const marksNow=()=>{ const s=stepping(); return !s?[]:(S.step===0?s.marks:(s.steps[S.step-1]||{}).marks)||[]; };
   const hiNow=()=>playing?S.T:Math.floor(S.T)+1;
   const range=()=>{
     if(S.range) return [S.range[0],S.range[1]+1];
@@ -63,7 +69,7 @@
   const sea=svg.append('rect').attr('class','sea');
   const g=svg.append('g');
   const pGrat=g.append('path').attr('class','grat'), pLand=g.append('path').attr('class','land');
-  const gRoutes=g.append('g'), gFlow=g.append('g'), gHits=g.append('g'), gRings=g.append('g'), gCities=g.append('g'), gPulse=g.append('g'), gPins=g.append('g');
+  const gRoutes=g.append('g'), gFlow=g.append('g'), gHits=g.append('g'), gRings=g.append('g'), gCities=g.append('g'), gPulse=g.append('g'), gPins=g.append('g'), gMarks=g.append('g');
   let landNow=topojson.feature(land50,land50.objects.land), landEurope=landNow, landWorld=null;
   const EUROPE=[[-10,35.5],[36,36],[30,61],[-8,58]], CORE=[[-7,37],[21,37],[21,58],[-6,56]], WORLD=[[-125,-36],[150,-36],[150,68],[-125,68]];
   const P=name=>{ const c=atlas.places[name]||open.places[name]; return c?proj([c[1],c[0]]):null; };
@@ -102,7 +108,14 @@
     rings.forEach(d=>{ d.p=P(d.n); d.el.setAttribute('cx',d.p[0]); d.el.setAttribute('cy',d.p[1]); });
     placeMarks();
   }
-  const placeMarks=()=>{ for(const d of cities) d.el.setAttribute('transform',`translate(${d.p}) scale(${1/K})`); placePins(); };
+  const placeMarks=()=>{ for(const d of cities) d.el.setAttribute('transform',`translate(${d.p}) scale(${1/K})`); placePins(); placeStepMarks(); };
+  // the places a card names that are not the ends of its route, such as where a message was overheard
+  const placeStepMarks=()=>gMarks.selectAll('g.mark').attr('transform',n=>`translate(${P(n)}) scale(${1/K})`);
+  function stepMarks(){
+    gMarks.selectAll('g.mark').data(marksNow().filter(P),n=>n).join(en=>{ const e=en.append('g').attr('class','mark');
+      e.append('circle').attr('r',9); e.append('circle').attr('r',2.6).attr('class','core'); e.append('text').attr('x',13).attr('dy','.35em').text(n=>n); return e; });
+    placeStepMarks();
+  }
 
   // zoom and pan: one finger on a phone scrolls the page, two move the map. Past Europe's limit the map becomes the world
   // map: this projection pulls anything far from Europe out of place
@@ -115,11 +128,11 @@
   svg.call(zoom).on('dblclick.zoom',null);
   const toFrame=t=>{ (still?svg:svg.transition().duration(800)).call(zoom.transform,t); };
   const resetZoom=()=>toFrame(d3.zoomIdentity);
-  const seenH=()=>phone.matches&&stack.length?Math.max(200,H-.12*innerHeight):H;   // on a phone the sheet covers the foot of the map
-  function focus(ls){
+  const seenH=()=>!phone.matches||!stack.length?H:stepping()?Math.max(150,Math.min(H,sheet.getBoundingClientRect().top-root.getBoundingClientRect().top)):Math.max(200,H-.12*innerHeight);   // on a phone the sheet covers the foot of the map
+  function focus(ls,more=[]){
     if(!ls.length) return resetZoom();
     const H=seenH();
-    const pts=ls.flatMap(l=>[l.r.a,l.r.b]), xs=pts.map(p=>p[0]), ys=pts.map(p=>p[1]);
+    const pts=[...ls.flatMap(l=>[l.r.a,l.r.b]),...more], xs=pts.map(p=>p[0]), ys=pts.map(p=>p[1]);
     const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
     const k=Math.max(1,Math.min(5,.72*W/(x1-x0||1),.68*H/(y1-y0||1)));
     toFrame(d3.zoomIdentity.translate(W/2-k*(x0+x1)/2,H/2-k*(y0+y1)/2+10).scale(k));
@@ -160,9 +173,10 @@
       if(l.year<lo&&matches(l)&&!S.hide.has(l.fam)){ c0.was=c1.was=true; }
       if(l.year>=lo&&l.year<hi&&!S.hide.has(l.fam)&&matches(l)){ l.r.v.push(l); c0.v++; if(c1!==c0) c1.v++; n++; }
     }
-    const live=routes.filter(r=>r.v.length).sort((a,b)=>b.v.length-a.v.length), flow=new Set(still?[]:live.slice(0,28));
-    const open1=stack.at(-1), hot=open1&&open1.k==='letter'?open1.l.r:null;
-    if(hot&&!still) flow.add(hot);
+    const live=routes.filter(r=>r.v.length).sort((a,b)=>b.v.length-a.v.length), told=stepping(), flow=new Set(still||told?[]:live.slice(0,28));
+    const open1=stack.at(-1), card=stepNow(), cardL=stepLetter(card), hot=open1&&open1.k==='letter'?open1.l.r:cardL?cardL.r:null;
+    const lit=new Set(hot?[hot]:told?storyLetters(told).map(l=>l.r):[]);   // a chapter in steps lights only its own routes
+    if(!still) lit.forEach(r=>flow.add(r));
     for(const r of routes){
       const c=r.v.length;
       if(c!==r.pc){ const w=c?(r.loop?Math.min(2.4,1+Math.sqrt(c)*.12):Math.min(9,1+Math.sqrt(c)*.85)):0;
@@ -171,9 +185,9 @@
         const f=Object.keys(tally).sort((a,b)=>tally[b]-tally[a])[0];
         if(f!==r.pf){ r.el.setAttribute('class',`rt ${f}${r.top?' top':''}${r.loop?' loop':''}${c?'':' off'}`); r.fl.setAttribute('class','flow '+f); r.pf=f; } }
       r.fl.style.display=c&&flow.has(r)?'':'none';
-      r.el.classList.toggle('hot',r===hot);
+      r.el.classList.toggle('hot',lit.has(r));
     }
-    svg.classed('cover',S.cover).classed('held',!!hot);
+    svg.classed('cover',S.cover).classed('held',lit.size>0);
     // cities and rings
     for(const d of cities){
       const on=d.v>0, here=S.city===d.n, shown=on||d.was||here;
@@ -187,11 +201,14 @@
     $('aunreadn').textContent=`still unread${un?' ('+un+')':''}`;
     // the labels above the timeline
     const rs=live.length, far=S.view==='europe'?live.reduce((a,r)=>a+(r.far?r.v.length:0),0):0;
-    if(S.range) yearEl.textContent=span(S.range[0],S.range[1]);
+    if(card) yearEl.textContent=card.date;
+    else if(S.range) yearEl.textContent=span(S.range[0],S.range[1]);
     else if(S.T==null) yearEl.textContent=`${y0All}–${y1All}`;
     else yearEl.textContent=Math.floor(S.T);
     const within=S.T!=null&&!S.range&&S.W?` · ${Math.floor(lo)}–${Math.ceil(hi)-1}`:'';
     countEl.textContent=`${plural(n,'letter')} on ${plural(rs,'route')}${within}`+(S.cover?' · the 12 busiest stand out':'');
+    if(cardL) countEl.textContent=rt(cardL); else if(told) countEl.textContent=`${plural(told.steps.length,'letter')} in this chapter`;
+    root.classList.toggle('stepped',!!card);
     worldBtn.hidden=S.view==='europe'&&!far;
     worldBtn.textContent=S.view==='world'?'Back to Europe':`World map: ${plural(far,'letter')} beyond this one`;
     // timeline
@@ -199,13 +216,14 @@
     bars.attr('class',b=>b.y+10>lo&&b.y<hi?'on':null);
     document.querySelectorAll('#awin button').forEach(b=>b.setAttribute('aria-pressed',S.T!=null&&!S.range&&+b.dataset.w===S.W));
     $('aall').setAttribute('aria-pressed',S.T==null&&!S.range);
-    pins();
+    pins(); stepMarks();
   }
 
   // labels: the busiest cities first, skipping any that would overlap one already placed
   function labels(){
-    const t=d3.zoomTransform(svg.node()), placed=[], list=cities.filter(d=>d.v>0||S.city===d.n).sort((a,b)=>(S.city===b.n)-(S.city===a.n)||b.v-a.v);
-    const key=list.map(d=>d.n).join()+t.k.toFixed(2)+t.x.toFixed(0)+t.y.toFixed(0);
+    const t=d3.zoomTransform(svg.node()), placed=[], told=stepping(), cl=stepLetter(stepNow()), ends=(cl?[cl]:told?storyLetters(told):[]).flatMap(l=>[l.from,l.to]), marked=new Set(marksNow());
+    const list=cities.filter(d=>(d.v>0||S.city===d.n)&&!marked.has(d.n)).sort((a,b)=>(S.city===b.n)-(S.city===a.n)||ends.includes(b.n)-ends.includes(a.n)||b.v-a.v);
+    const key=ends.join('>')+[...marked].join('+')+list.map(d=>d.n).join()+t.k.toFixed(2)+t.x.toFixed(0)+t.y.toFixed(0);
     if(key===labelKey) return; labelKey=key;
     cities.forEach(d=>{ d.el.children[2].style.display='none'; });
     const fh=phone.matches?15:14, least=t.k<1.6&&list.length>45?3:0;   // the full map labels only the cities that carry something
@@ -260,7 +278,8 @@
     sheet.hidden=!v; panel.classList.toggle('open',!!v); document.body.classList.toggle('a-sheet-open',!!v&&phone.matches);
     if(!v){ sheet.innerHTML=''; return; }
     const head=`<header class="a-sh">${stack.length>1?'<button type="button" data-act="back">‹ Back</button>':'<span></span>'}<button type="button" data-act="close" aria-label="Close and go back to the whole map">Close ×</button></header>`;
-    sheet.innerHTML=head+`<div class="a-sc">${({list:listView,letter:letterView,story:storyView,unread:unreadView})[v.k](v)}</div>`;
+    sheet.innerHTML=head+`<div class="a-sc">${({list:listView,letter:letterView,story:storyView,unread:unreadView})[v.k](v)}</div>`+(stepping()?stepNav(v.s):'');
+    sheet.classList.toggle('steps',!!stepping());
     sheet.scrollTop=0; const sc=sheet.querySelector('.a-sc'); if(sc) sc.scrollTop=0;
     if(v.k==='letter') fillLetter(v);
     if(v.k==='story') fillStory(v);
@@ -329,7 +348,61 @@
     box.innerHTML=h;
   }
   const chapterIdx=s=>stories.indexOf(s);
+  const revealed=new Set();
+  // the ending offers only the leads that are still open when the page loads
+  const openById=new Map(open.letters.map(o=>[o.id,o]));
+  function stepView(s){
+    const n=s.steps.length, k=S.step, i=chapterIdx(s);
+    const top=t=>`<p class="a-kick">Chapter ${i+1} of ${stories.length} · ${esc(t)}</p>`;
+    if(k===0) return `<div class="a-story">${top(span(s.y0,s.y1))}<h3 tabindex="-1">${esc(s.title)}</h3>${s.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`;
+    if(k>n){ const e=s.end||{}, leads=(e.open||[]).map(id=>openById.get(id)).filter(Boolean), pgs=[...new Set(s.steps.map(x=>x.slug))];
+      return `<div class="a-story">${top(s.title)}<h3 tabindex="-1">How they were read</h3><p>${esc(e.how)}</p>
+        ${leads.length?`<h4>Still unread</h4><ul class="a-un">${leads.map(o=>`<li><a href="solve/${esc(o.id)}.html"><small>${o.y}</small> ${esc(o.t)}</a></li>`).join('')}</ul>`:''}
+        <h4>The full write-ups</h4><ul class="a-un">${pgs.map(p=>`<li><a href="${esc(p)}.html">${esc(page[p]?page[p].title:p)}</a></li>`).join('')}</ul></div>`; }
+    const x=s.steps[k-1], l=stepLetter(x), seen=revealed.has(s.id+k), c=x.img||x.cipher;
+    const pic=x.img?`<div class="a-strip" id="astrip" tabindex="0" role="group" aria-label="The cipher; scroll sideways to see all of it"><img src="${esc(x.img.src)}" alt="${esc(x.img.alt)}"></div>`:x.cipher?`<p class="a-code">${esc(x.cipher.text)}</p>`:'';
+    return `<div class="a-story">${top(s.title)}<h3 tabindex="-1">${esc(x.head)}</h3>
+      <p class="a-sub">${esc(x.date)} · ${esc(rt(l))}</p>${x.who?`<div class="a-pty">${parties(l)}</div>`:''}
+      <p>${esc(x.text)}</p>
+      ${c?`<figure class="a-snip">${pic}<figcaption>${esc(c.cap)}. <span>${esc(c.credit)}</span></figcaption></figure>`:`<p class="a-hint">${esc(x.none)}</p>`}
+      <button type="button" class="a-reveal" data-act="reveal" aria-controls="aread" aria-expanded="${seen}"${seen?' hidden':''}>What does it say?</button>
+      <div id="aread" class="a-read" tabindex="-1"${seen?'':' hidden'}><blockquote class="a-en">${esc(x.quote)}</blockquote><p>${esc(x.after)}</p>
+      <p class="a-go">${x.whole===false?'':`<button type="button" class="linky" data-l="${l.i}" data-ctx="story">Open this letter</button>`}<a href="${esc(x.slug)}.html">Full write-up &rarr;</a></p></div></div>`;
+  }
+  function stepNav(s){
+    const n=s.steps.length, k=S.step, next=stories[chapterIdx(s)+1];
+    const dots=Array.from({length:n+2},(_,j)=>`<button type="button" data-step="${j}"${j===k?' aria-current="step"':''} aria-label="${j===0?'The opening':j>n?'How they were read':`Letter ${j} of ${n}: ${esc(s.steps[j-1].head)}`}"></button>`).join('');
+    const on=k<=n?`<button type="button" class="pri" data-step="${k+1}">${k===0?'Begin':'Next'} ›</button>`
+      :next?`<button type="button" class="pri" data-story="${esc(next.id)}" title="${esc(next.title)}">Next chapter ›</button>`:'<button type="button" class="pri" data-act="close">Explore the map</button>';
+    return `<nav class="a-pn a-steps" aria-label="Steps of this chapter"><button type="button" ${k?`data-step="${k-1}"`:'disabled'}>‹ Back</button><span class="a-dots">${dots}</span>${on}</nav>`;
+  }
+  // bring the card's letter on: frame its route, then send one light along it from the writer to the reader
+  function showStep(){
+    const s=stepping(); if(!s) return;
+    const l=stepLetter(stepNow()), more=marksNow().map(P).filter(Boolean);
+    gPulse.selectAll('.courier').interrupt().remove();
+    if(!l) return focus(storyLetters(s),more);
+    focus([l],more);
+    if(still||l.r.loop) return;
+    const el=l.r.el, len=el.getTotalLength(); if(!len) return;
+    gPulse.append('circle').attr('class','courier').attr('vector-effect','non-scaling-stroke').style('opacity',0)
+      .transition().delay(650).duration(1500).ease(d3.easeCubicInOut)
+      .attrTween('cx',()=>t=>el.getPointAtLength(t*len).x).attrTween('cy',()=>t=>el.getPointAtLength(t*len).y)
+      .attrTween('r',()=>()=>6/K).styleTween('opacity',()=>t=>t<.02?0:1).on('end',()=>pulse(l)).remove();
+  }
+  // on a phone the page is still scrolling to the map when a chapter opens, so frame it once that has settled
+  function firstStep(){
+    if(!phone.matches) return showStep();
+    setTimeout(()=>{ if(!stepping()) return;
+      scrollTo(0,root.getBoundingClientRect().top+scrollY-(document.querySelector('.nav')?.offsetHeight||56)-4); showStep(); },600);
+  }
+  function goStep(k){
+    const s=stepping(); if(!s) return;
+    S.step=Math.max(0,Math.min(s.steps.length+1,k)); renderSheet(); update(); writeHash(); showStep();
+    sheet.querySelector('h3')?.focus({preventScroll:true});
+  }
   function storyView(v){
+    if(v.s.steps) return stepView(v.s);
     const s=v.s, i=chapterIdx(s), prev=stories[i-1], next=stories[i+1];
     const ls=(s.letters||[]).map(x=>letterOf(x.slug+'~'+x.doc)).filter(Boolean);
     return `<div class="a-story"><p class="a-kick">Chapter ${i+1} of ${stories.length} · ${span(s.y0,s.y1)}</p><h3 tabindex="-1">${esc(s.title)}</h3>${s.text.map(t=>`<p>${esc(t)}</p>`).join('')}
@@ -337,6 +410,9 @@
       <nav class="a-pn ch" aria-label="Chapters">${prev?`<button type="button" data-story="${esc(prev.id)}">‹ ${esc(prev.title)}</button>`:'<span></span>'}${next?`<button type="button" class="pri" data-story="${esc(next.id)}">${esc(next.title)} ›</button>`:'<button type="button" class="pri" data-act="close">Explore the whole map</button>'}</nav></div>`;
   }
   async function fillStory(v){
+    if(v.s.steps){ const st=$('astrip'), im=st&&st.firstChild; if(!im) return;   // start the strip where the passage is
+      const at=()=>{ st.scrollLeft=(stepNow()?.img?.at||0)*(st.scrollWidth-st.clientWidth); };
+      if(im.complete) at(); else im.addEventListener('load',at,{once:true}); return; }
     for(const x of v.s.letters||[]){ const l=letterOf(x.slug+'~'+x.doc); if(!l) continue;
       const rec=await load(l.slug); if(stack.at(-1)!==v) return;
       const e=entryOf(rec,l), el=sheet.querySelector(`[data-sum="${CSS.escape(l.key)}"]`);
@@ -359,9 +435,10 @@
     if(out(l.r.a)||out(l.r.b)) focus([l]);
   }
   async function openStory(s){
-    Object.assign(S,{who:[],city:null,route:null,slugPage:null,story:s,range:[s.y0,s.y1],slugs:s.slugs?new Set(s.slugs):null,cover:false});
+    Object.assign(S,{who:[],city:null,route:null,slugPage:null,story:s,step:0,range:[s.y0,s.y1],slugs:s.slugs?new Set(s.slugs):null,cover:false});
     stopPlay(); await setView(s.view||'europe');
     openSheet({k:'story',s},{push:false}); renderTab();
+    if(s.steps) return firstStep();
     const [lo,hi]=range(); focus(letters.filter(l=>l.year>=lo&&l.year<hi&&matches(l)));
   }
   function selectRoute(id){ pick(()=>{ S.route=S.route===id?null:id; S.city=null; }); openList(); changed(); }
@@ -385,7 +462,8 @@
 
   // the panel's clicks
   panel.addEventListener('click',e=>{
-    const t=e.target.closest('[data-l],[data-act],[data-story],[data-tab],[data-who],[data-route],[data-start]'); if(!t) return;
+    const t=e.target.closest('[data-l],[data-act],[data-story],[data-step],[data-tab],[data-who],[data-route],[data-start]'); if(!t) return;
+    if(t.dataset.step) return goStep(+t.dataset.step);
     if(t.dataset.tab){ S.tab=t.dataset.tab; renderTab(); writeHash(); return; }
     if(t.dataset.start!==undefined) return openStory(stories[0]);
     if(t.dataset.story) return openStory(stories.find(s=>s.id===t.dataset.story));
@@ -393,23 +471,34 @@
     if(t.dataset.route) return selectRoute(t.dataset.route);
     if(t.dataset.l){ const l=byIdx.get(+t.dataset.l), cur=stack.at(-1);
       if(t.dataset.keep) return openLetter(l,cur.ctx);
-      if(t.dataset.ctx==='story') return openLetter(l,(cur.s.letters||[]).map(x=>letterOf(x.slug+'~'+x.doc)).filter(Boolean));
+      if(t.dataset.ctx==='story') return openLetter(l,storyLetters(cur.s));
       if(cur&&cur.k==='list'){ const [lo,hi]=range(); return openLetter(l,letters.filter(x=>x.year>=lo&&x.year<hi&&!S.hide.has(x.fam)&&matches(x))); }
       return openLetter(l); }
     const a=t.dataset.act;
     if(a==='back') return back();
     if(a==='close') return closeAll();
+    if(a==='reveal'){ const s=stepping(), box=$('aread'); if(!s||!box) return;
+      revealed.add(s.id+S.step); t.setAttribute('aria-expanded','true'); t.hidden=true; box.hidden=false; box.classList.add('in'); box.focus({preventScroll:true});
+      box.scrollIntoView({block:'nearest',behavior:still?'auto':'smooth'}); return; }
     if(a==='allyears'){ S.T=null; S.range=null; return changed(); }
     if(a==='copy'){ try{ navigator.clipboard.writeText(location.href); t.textContent='Link copied'; }catch(err){ t.textContent=location.href; } }
   });
+  // a swipe or an arrow key turns the card
+  let sw=null;
+  sheet.addEventListener('touchstart',e=>{ sw=stepping()&&e.touches.length===1&&!e.target.closest('.a-strip')?[e.touches[0].clientX,e.touches[0].clientY]:null; },{passive:true});
+  sheet.addEventListener('touchend',e=>{ if(!sw) return; const q=e.changedTouches[0], dx=q.clientX-sw[0], dy=q.clientY-sw[1]; sw=null;
+    if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy)) goStep(S.step+(dx<0?1:-1)); },{passive:true});
+  addEventListener('keydown',e=>{ if((e.key!=='ArrowRight'&&e.key!=='ArrowLeft')||e.altKey||e.ctrlKey||e.metaKey||!stepping()) return;
+    if(/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName||'')||document.activeElement?.id==='astrip'||document.querySelector('.search:not([hidden])')) return;
+    e.preventDefault(); goStep(S.step+(e.key==='ArrowRight'?1:-1)); });
   feed.addEventListener('click',e=>{ const t=e.target.closest('[data-l]'); if(t){ stopPlay(); openLetter(byIdx.get(+t.dataset.l)); } });
 
   // ---------------------------------------------------------------- the tabs
   const body=$('abody'); let pq='';
   const tabHtml={
-    stories(){ return `<p class="a-intro">Nine moments when the lines on this map carried something that mattered. Each opens the letters themselves.</p>
+    stories(){ return `<p class="a-intro">${['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve'][stories.length]||stories.length} moments when the lines on this map carried something that mattered. Each opens the letters themselves.</p>
       <button type="button" class="a-start" data-start>Start the story &rarr;</button>
-      <ol class="a-chapters">${stories.map(s=>`<li><button type="button" data-story="${esc(s.id)}"${S.story===s?' aria-current="true"':''}><small>${span(s.y0,s.y1)}</small><b>${esc(s.title)}</b></button></li>`).join('')}</ol>`; },
+      <ol class="a-chapters">${stories.map(s=>`<li><button type="button" data-story="${esc(s.id)}"${S.story===s?' aria-current="true"':''}><small>${span(s.y0,s.y1)}${s.steps?` · <i>${s.steps.length} letters, one by one</i>`:''}</small><b>${esc(s.title)}</b></button></li>`).join('')}</ol>`; },
     people(){ const ql=pq.trim().toLowerCase(), rows=plist.filter(q=>!ql||q.name.toLowerCase().includes(ql));
       return `<div class="a-find"><input id="apq" type="search" placeholder="Find a correspondent" aria-label="Find a correspondent" value="${esc(pq)}"><span>${rows.length}</span></div>
       <p class="a-hint">Pick one to see their letters, two to see the letters between them.</p>
@@ -429,8 +518,8 @@
 
   // ---------------------------------------------------------------- time
   const btn=$('aplay'); let raf=0, last=0;
-  function pulse(l){ if(still||!l.r.b) return; gPulse.append('circle').attr('class','pulse').attr('cx',l.r.b[0]).attr('cy',l.r.b[1]).attr('r',2)
-    .attr('vector-effect','non-scaling-stroke').transition().duration(900).attr('r',16).style('opacity',0).remove(); }
+  function pulse(l){ if(still||!l.r.b) return; gPulse.append('circle').attr('class','pulse').attr('cx',l.r.b[0]).attr('cy',l.r.b[1]).attr('r',2/K)
+    .attr('vector-effect','non-scaling-stroke').transition().duration(900).attr('r',16/K).style('opacity',0).remove(); }
   function stopPlay(){ if(!playing&&!raf) return; cancelAnimationFrame(raf); raf=0; playing=false; root.classList.remove('playing'); S.T=Math.floor(S.T);
     btn.innerHTML='&#9654; Play'; btn.setAttribute('aria-label','Play through time'); update(); renderTab(); writeHash(); }
   function step(now){
@@ -462,7 +551,7 @@
   let written=location.hash;
   function hashNow(){
     const a=[]; const add=(k,v)=>a.push(k+'='+encodeURIComponent(v));
-    if(S.story) add('story',S.story.id);
+    if(S.story){ add('story',S.story.id); if(S.story.steps&&S.step) add('step',S.step); }
     else {
       if(S.range) add('r',S.range.join('-'));
       else if(S.T!=null){ add('y',Math.floor(S.T)); add('w',S.W); }
@@ -493,7 +582,7 @@
     S.hide=new Set((q.hide||'').split(',').filter(f=>FAMS[f])); S.unread=q.unread!=='0';
     document.querySelectorAll('#alegend [data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==='unread'?S.unread:!S.hide.has(b.dataset.f)));
     const story=q.story&&stories.find(s=>s.id===q.story);
-    if(story){ S.story=story; S.range=[story.y0,story.y1]; S.slugs=story.slugs?new Set(story.slugs):null; stack.push({k:'story',s:story}); }
+    if(story){ S.story=story; S.range=[story.y0,story.y1]; S.slugs=story.slugs?new Set(story.slugs):null; S.step=story.steps?Math.max(0,Math.min(story.steps.length+1,Math.floor(+q.step)||0)):0; stack.push({k:'story',s:story}); }
     else {
       if(q.r){ const m=q.r.split('-').map(Number); if(m.length===2&&m.every(isFinite)) S.range=m; }
       if(q.y&&isFinite(+q.y)){ S.T=+q.y; S.W=isFinite(+q.w)?+q.w:10; }
@@ -505,13 +594,14 @@
     }
     const l=q.letter&&letterOf(q.letter);
     if(l){ const v=stack.at(-1), [lo,hi]=range(); let ctx=l.r.all;
-      if(v&&v.k==='story') ctx=(story.letters||[]).map(x=>letterOf(x.slug+'~'+x.doc)).filter(Boolean);
+      if(v&&v.k==='story') ctx=storyLetters(story);
       else if(v&&v.k==='list') ctx=letters.filter(x=>x.year>=lo&&x.year<hi&&!S.hide.has(x.fam)&&matches(x));
       stack.push({k:'letter',l,ctx}); }
     if(q.at&&openBy.has(q.at)&&!stack.length) stack.push({k:'unread',at:q.at});
     await setView(story?(story.view||'europe'):(q.view==='world'||(l&&l.r.far)?'world':'europe'));
     renderSheet(); update(); renderTab();
-    if(story||filtered()){ const [lo,hi]=range(), ls=letters.filter(x=>x.year>=lo&&x.year<hi&&matches(x)); if(ls.length&&!l) focus(ls); }
+    if(stepping()) firstStep();
+    else if(story||filtered()){ const [lo,hi]=range(), ls=letters.filter(x=>x.year>=lo&&x.year<hi&&matches(x)); if(ls.length&&!l) focus(ls); }
     if(l) focus([l]);
     if(phone.matches&&stack.length) scrollTo(0,root.getBoundingClientRect().top+scrollY-(document.querySelector('.nav')?.offsetHeight||56)-4);
     return true;
