@@ -1,5 +1,5 @@
-# Reading of item 180569 (Letter No. 4, 6/18 May 1876)
-# Clear text is plain; cipher passages are decoded; writer slips are bracketed [...];
+# Reading of item 180569 (Letter No. 4, 6/18 May 1876; Shift 19, key_s19.tsv)
+# Clear text is plain; cipher passages are decoded; every corrected/supplied writer slip or off-table symbol is bracketed [...] and counted as a hole;
 # i/j folding covers the writer's systematic use of cipher 't' (= j) for 'i' on pp. 1-2R.
 
 N 4   Grozca 6 Mai 76.
@@ -18,7 +18,7 @@ Utilisera-t-on bientôt ces militaires? Voilà une question à laquelle je ne sa
 
 Je regrette infiniment, de vous avoir fait faire un travail pénible, en vous faisant déchiffrer mes lettres précédentes, mais comme il y était question des vues et des intentions, qui ne m'étaient pas personnelles, j'ai cru devoir prendre un peu plus de précautions, que quand il s'agit de correspondre avec tout à fait en mon nom, — comme je le fais actuellement.
 
-Je crois que le resultat de la conférence de Berlin pèsera beaucoup sur la direction que prendra le navire. D'après ce qu'on en a déjà appris il est permis d'espérer qu'il ne s'écartera pas de la voie, dans laquelle on s'est engagé.
+Je crois que le resultat de la conférence de Ber[l]in pèsera beaucoup sur la direction que prendra le navire. D'après ce qu'on en a déjà appris il est permis d'espérer qu'il ne s'écartera pas de la voie, dans laquelle on s'est engagé.
 
 Je n'ai pas eu connaissance de la lettre que vous aviez adressée au colonel; mais devinant à peu près la réponse que vous en reclamez de lui, je crois pouvoir vous affirmer qu'elle se trouve dans ma lettre N 2. Les semences seront envoyées en temps utile — ceci m'a été dit par Emile.
 

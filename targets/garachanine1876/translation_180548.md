@@ -10,7 +10,7 @@ I could not explain to you right now the meaning of this change with respect to 
 
 What is certain is that the men who will henceforth direct the affairs of state do not enjoy my sympathies — I will even say more, that personally I have every reason to distrust them. Fearing to see them undertake something that might compromise me in your eyes — fearing above all that out of animosity against me they might lead you onto a dangerous and compromising path — I judged it altogether necessary to break off my solidarity of action with the government.
 
-I entered into this work — as I had told you — without being forced to do so by my social position; I entered of my own free will and solely because I believed this work would be useful to our two countries. I found with you an eager courtesy and boundless sincerity, and I believe it is my duty to ward off anything that could give rise to suspicion or reproach against my frankness and my loyalty.
+I entered into this work — as I had told you — without being forced to do so by my social position; I entered of my own free will and solely because I believed this work would be useful to our two countries. I found with you an eager courtesy and boundless sincerity, and I believe it is my duty to ward off anything that could give rise to suspicions or reproaches against my frankness and my loyalty.
 
 That is the sole reason that guided me when I refused to lend my cooperation to a government of whose views I am not sure.
 
