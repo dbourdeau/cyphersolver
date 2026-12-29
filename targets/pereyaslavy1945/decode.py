@@ -2,8 +2,10 @@
 # -*- coding: utf-8 -*-
 """Mechanical decoder for pereyaslavy1945.
 
-Reads key.tsv and transcription.txt, decrypts all 52 enciphered tokens, and
-writes (or with --check verifies) decryption.txt.
+Reads key.tsv and transcription.txt, decrypts all 48 enciphered letter words
+mechanically using the period-7 Gronsfeld date key [1, 2, 8, 1, 9, 4, 5],
+marks the 4 disguised numbers in doc 28248 as proposed (not covered by the
+letter key), and writes (or with --check verifies) decryption.txt.
 """
 import os
 import sys
@@ -29,20 +31,24 @@ def load_key():
 
 def decode_token(ct, off, mode, shifts, alph33, alph32):
     if mode == "num":
-        return ct[2:-3]
+        return f"[proposed:{ct[2:-3]}]"
     alph = alph33 if mode == "33" else alph32
     n = len(alph)
     out = []
     for i, ch in enumerate(ct.lower()):
-        idx = alph.index(ch)
-        out.append(alph[(idx - shifts[(i + off) % len(shifts)]) % n])
+        if ch == "?":
+            out.append("?")
+        else:
+            idx = alph.index(ch)
+            out.append(alph[(idx - shifts[(i + off) % len(shifts)]) % n])
     return "".join(out)
 
 
 def render_decryption():
     shifts, alph33, alph32 = load_key()
     lines = [
-        "# Mechanical decryption of all 52 tokens in transcription.txt using key.tsv",
+        "# Mechanical decryption of all 48 letter words in transcription.txt using key.tsv",
+        "# (4 disguised numbers in doc 28248 are marked as proposed raw[2:-3] readings, not an established key rule)",
         "# Columns: span_id\tdoc_loc\tmode\tciphertext\tmechanical_plaintext",
     ]
     with open(os.path.join(HERE, "transcription.txt"), encoding="utf-8") as fh:
@@ -64,7 +70,7 @@ def main():
             existing = fh.read()
         if existing != text:
             sys.exit("MISMATCH: decryption.txt differs from decode.py output")
-        print("OK: decryption.txt matches mechanical key.tsv decode (52 tokens).")
+        print("OK: decryption.txt matches mechanical key.tsv decode (48 letter words + 4 proposed numbers).")
     else:
         with open(out_path, "w", encoding="utf-8") as fh:
             fh.write(text)

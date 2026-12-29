@@ -3,10 +3,13 @@
 
 Applies the period-7 date key [1, 2, 8, 1, 9, 4, 5] (12.8.1945) from key.tsv
 over the 33-letter Ukrainian alphabet (Nov 1945 - Feb 1946) and 32-letter
-alphabet without ґ (Mar - Apr 1946), plus the 2-leading/3-trailing digit strip
-rule for the four disguised figures in doc 28248, and compares against
-reading.md. Both mechanical() and reading() apply the same 1-to-1 Cyrillic and
-digit -> ASCII encoding because docs/_replay.py folds ASCII letters only.
+alphabet without ґ (Mar - Apr 1946), and compares against reading.md.
+The four disguised numbers in doc 28248 (S15, S17, S18, S19) are emitted with
+value None (open / no-value in the established letter key), because stripping
+two leading and three trailing digits is presented as a proposal only.
+The single ambiguous margin glyph '?' in S29 is likewise emitted with value None.
+Both mechanical() and reading() apply the same 1-to-1 Cyrillic and digit -> ASCII
+encoding because docs/_replay.py folds ASCII letters only.
 """
 import os
 import re
@@ -88,16 +91,19 @@ def mechanical():
     out = []
     for sid, _, off, mode, ct in spans:
         if mode == "num":
-            val = ct[2:-3]
-            out.append((sid, [[(ct, encode_ascii(val))]]))
+            # Disguised numbers are a proposal, not part of the established letter key
+            out.append((sid, [[(ct, None)]]))
         else:
             alph = alph33 if mode == "33" else alph32
             n = len(alph)
             units = []
             for i, ch in enumerate(ct.lower()):
                 k = shifts[(i + off) % len(shifts)]
-                pt = alph[(alph.index(ch) - k) % n]
-                units.append((f"{ch}@{k}", encode_ascii(pt)))
+                if ch == "?":
+                    units.append((f"?@{k}", None))
+                else:
+                    pt = alph[(alph.index(ch) - k) % n]
+                    units.append((f"{ch}@{k}", encode_ascii(pt)))
             out.append((sid, [units]))
     return out
 

@@ -3,10 +3,10 @@
 """Statistical null control for pereyaslavy1945.
 
 Scores the period-7 date key [1, 2, 8, 1, 9, 4, 5] (12.8.1945) across all 48
-enciphered letter words (291 cipher letters) from the 8 reports of UPA Company
-"Pereyaslavy I", using a Ukrainian character bigram log-likelihood model
-trained strictly on the disjoint clear-text Ukrainian prose of reading.md
-(outside ⟦...⟧).
+enciphered letter words (290 unambiguous cipher letters, skipping '?' at S29
+pos 6) from the 8 reports of UPA Company "Pereyaslavy I", using a Ukrainian
+character bigram log-likelihood model trained strictly on the disjoint
+clear-text Ukrainian prose of reading.md (outside ⟦...⟧).
 
 Compares against:
   1. 5,000 random 7-digit Gronsfeld keys (each shift in 0..9)
@@ -69,10 +69,14 @@ def score_key(spans, key, lm33, lm32, single_alph=None):
         idx = idx33 if use33 else idx32
         lm = lm33 if use33 else lm32
         n = 33 if use33 else 32
-        pt = [(idx[c] - key[(i + off) % len(key)]) % n for i, c in enumerate(ct)]
+        pt = [
+            None if c == "?" else (idx[c] - key[(i + off) % len(key)]) % n
+            for i, c in enumerate(ct)
+        ]
         for a, b in zip(pt, pt[1:]):
-            tot += lm[a][b]
-            n_bg += 1
+            if a is not None and b is not None:
+                tot += lm[a][b]
+                n_bg += 1
     return tot / n_bg
 
 
@@ -107,8 +111,9 @@ def main():
     lm33 = build_bigram_lm(corpus, ALPH33)
     lm32 = build_bigram_lm(corpus, ALPH32)
     spans = load_letter_spans()
+    known_letters = sum(sum(1 for c in ct if c != "?") for _, _, _, ct in spans)
     print(f"Disjoint clear-text Ukrainian corpus: {len(corpus)} letters")
-    print(f"Enciphered letter spans: {len(spans)} words, {sum(len(ct) for _, _, _, ct in spans)} letters")
+    print(f"Enciphered letter spans: {len(spans)} words, {known_letters} unambiguous letters (291 total incl. 1 '?' in S29)")
     run_control(spans, lm33, lm32, single_alph=None, label="two-era (A33/A32)")
     run_control(spans, lm33, lm32, single_alph="33", label="single-alphabet A33")
     run_control(spans, lm33, lm32, single_alph="32", label="single-alphabet A32")

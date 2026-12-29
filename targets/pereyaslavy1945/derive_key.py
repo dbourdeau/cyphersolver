@@ -6,7 +6,8 @@ Trains a Ukrainian character bigram model strictly on the disjoint clear-text
 Ukrainian prose of the same eight reports (reading.md outside ⟦...⟧), then
 searches candidate 7-digit Gronsfeld date keys (all dates 1944-1946 in
 DMYYYY/DDMMYYYY formats, plus unconstrained 0..9 period-7 coordinate ascent)
-over the 48 enciphered words in transcription.txt.
+over the 48 enciphered letter words in transcription.txt (skipping the single
+ambiguous '?' glyph at S29 pos 6).
 
 Recovers [1, 2, 8, 1, 9, 4, 5] (date 12.8.1945) as the unique #1 key across
 both the 33-letter (Nov 1945 - Feb 1946) and 32-letter (Mar - Apr 1946) eras.
@@ -67,11 +68,15 @@ def score_key(spans, key, lm33, lm32, single_alph=None):
         idx = idx33 if use33 else idx32
         lm = lm33 if use33 else lm32
         n = 33 if use33 else 32
-        pt = [(idx[c] - key[(i + off) % len(key)]) % n for i, c in enumerate(ct)]
+        pt = [
+            None if c == "?" else (idx[c] - key[(i + off) % len(key)]) % n
+            for i, c in enumerate(ct)
+        ]
         seq = [n] + pt + [n + 1]  # ^ + word + $
         for a, b in zip(seq, seq[1:]):
-            tot += lm[a][b]
-            n_bg += 1
+            if a is not None and b is not None:
+                tot += lm[a][b]
+                n_bg += 1
     return tot / n_bg
 
 
@@ -124,7 +129,7 @@ def recover_key():
 def main():
     top5, best_ca = recover_key()
     best_date_sc, best_date_str, best_date_key = top5[0]
-    print(f"Top 5 7-digit calendar dates (1944-1946):")
+    print("Top 5 7-digit calendar dates (1944-1946):")
     for sc, ds, dk in top5:
         print(f"  {ds} {dk}: {sc:.4f}")
     print(f"Best unconstrained 0..9 period-7 coordinate ascent: {best_ca[1]} ({best_ca[0]:.4f})")
