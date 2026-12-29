@@ -22,3 +22,11 @@ One OpenAI Sol agent transcribed the photograph and applied the familiar alphabe
 
 - Metadata - blocker: needs-physical-access; The accession number, address-side postmarks and any exact reading presented in the museum gallery remain unverified. The count covers the photographed cipher face.
 - Later signature - blocker: too-short; The proposed link to the 1903 card is probable. In that reading, the writer signs “Franz,” and the catalogue names the recipient Ida Hesse. The writer's surname in 1903 remains unverified. The same numbering system was used by other correspondents.
+
+## Independent verification (29 December 2026)
+
+Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Antigravity) against a fresh download of the Museum für Kommunikation Nürnberg photograph (`1697 x 1099` px JPEG), including zoomed crops of the bottom lines and a 90-degree clockwise rotation of the right margin, transcribed before opening `transcription.tsv` or `key.json`:
+
+- **Numeral transcription (`82 / 82` exact matches, `16 / 16` words).** Every numeral, dot separator, word dash, exclamation mark (top edge), period-and-dash ending after `4.9.17` (`DIR`) and `9.4.1` (`IDA`), and wavy-underline emphasis beneath `1.17.19.9.7` (`ARTIG`) matches `transcription.tsv` exactly, including literal `GRUESZE` (`18.25.5`) and the narrow first `18` in `KUESSE` (`10.20.5.18.18.5`). Also confirmed the printed verse (`Täubchen, Rosen, Vergiss nicht mein, / O glaube, stets gedenk' ich Dein!`) and right-edge series imprint (`SERIE LXVI - Nº 1062`).
+- **Replay reproduction (`python -IB replay.py`).** Reproduced identically: `MEIN LIEBER FRANZ / TAUSEND HERZLICHE / GRUESZE UND KUESSE SENDET DIR / DEINE IDA / SEI BITTE RECHT ARTIG` (`82 numerals, 18 distinct values, 16 words`). Existing transcription, key, and reading files are left untouched.
+
