@@ -47,11 +47,16 @@ def mechanical():
             else:
                 w.append((None, tok))
         # Separate the two consecutive red-smeared '?' headings on f. 26v (W55, W56)
-        # so each aligns 1-to-1 with its own glossed reading without an 'added' artifact.
+        # so each aligns 1-to-1 and counts in the 96-word denominator as 'unread'
+        # (using the visible initial 's' + '?' obscured signs rather than all-None).
+        if cur_label == "f_26v" and len(cur_words) == 0 and w == [("?", None)]:
+            w = [(None, "s"), ("?", None)]
         if cur_label == "f_26v" and len(cur_words) == 1:
             blocks.append(("f_26v_1", cur_words))
             cur_label = "f_26v_2"
             cur_words = []
+            if w == [("?", None)]:
+                w = [(None, "s"), (None, "p"), ("?", None)]
         cur_words.append(w)
     if cur_label is not None:
         blocks.append((cur_label, cur_words))
@@ -72,6 +77,10 @@ def reading():
         if wid == "W34":
             read_w = "[######]"
         elif wid == "W35":
+            read_w = "[######]"
+        elif wid == "W55":
+            read_w = "[########]"
+        elif wid == "W56":
             read_w = "[######]"
         by_fol.setdefault(fol, []).append(read_w)
     return {k: " ".join(v) for k, v in by_fol.items()}
