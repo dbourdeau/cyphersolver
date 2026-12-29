@@ -52,14 +52,14 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6717 · class B · priority 3.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6717 · class B · priority 3.5 · attempted, open</p>
   <h1>Georgy Chicherin to Viktor Kopp, cipher radiogram 11116, 18 December 1920</h1>
   <p class="sub">Signed and dated dispatch with an identifiable cipher body and documented relay or original serial.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1920-12-18</dd>
     <dt>Correspondents</dt><dd>Georgy Chicherin → Viktor Kopp</dd>
     <dt>Place</dt><dd>Moscow → Berlin</dd>
-    <dt>Language</dt><dd>Russian expected, with multilingual radio headings</dd>
+    <dt>Language</dt><dd>Russian</dd>
     <dt>Held at</dt><dd>CAW-WBH I.301.8.660, part 6, PDF p. 18, Moscow dispatch 11116 · PDF pp. 18–19, upper. Moscow radio serial 497, station 5319, for Kopp at Lützowufer 1. The signed Chicherin footer on p. 19 carries 35572 and dated dispatch no. 11116.</dd>
     <dt>Images</dt><dd><a href="https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=18" rel="noopener">CAW-WBH scan, exact dispatch page</a> · <a href="https://docs.historyrussia.org/ru/indexes/values/427617" rel="noopener">Soviet–German diplomatic documents</a> · <a href="https://rcin.org.pl/ihpan/Content/248163/WA303_284923_A453-SzDR-60-3-SI_Nowak.pdf" rel="noopener">Kopp’s reports to Chicherin, Nowak</a> · <a href="https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf#page=4" rel="noopener">Historical description of SALAMBO</a></dd>
   </dl>
@@ -83,7 +83,7 @@ THE CIPHER
   Date:           1920-12-18
   Correspondents: Georgy Chicherin → Viktor Kopp
   Place:          Moscow → Berlin
-  Language:       Russian expected, with multilingual radio headings (expected)
+  Language:       Russian (expected)
   Held at:        CAW-WBH I.301.8.660, part 6, PDF p. 18, Moscow dispatch 11116; PDF pp. 18–19, upper. Moscow radio serial 497, station 5319, for Kopp at Lützowufer 1. The signed Chicherin footer on p. 19 carries 35572 and dated dispatch no. 11116.
   Images/records:
     - CAW-WBH scan, exact dispatch page: https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=18
@@ -92,19 +92,21 @@ THE CIPHER
     - Historical description of SALAMBO: https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf#page=4
 
 WHAT IS KNOWN
-  Status: Cipher body and routing details visually verified. No exact reading located in the sources checked.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Oct 2026): SALAMBO key 35, matched by Bryce Adams (issue #4814); the indicator is 35512; decoded, not read, 35 of 78 words (targets/kopp1920no764, 29 Dec 2026).
+  History and prior art: Cipher body and routing details visually verified. No exact reading located in the sources checked.
+  Outcome so far: attempted, open: decoded, not read (targets/kopp1920no764)
   Check first: PDF pp. 18–19, upper. Moscow radio serial 497, station 5319, for Kopp at Lützowufer 1. The signed Chicherin footer on p. 19 carries 35572 and dated dispatch no. 11116. Locate SALAMBO and the groups 35572.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1920no764/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kopp1920no764/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kopp1920no764/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -123,7 +125,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (Russian expected, with multilingual radio headings). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (Russian). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -144,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kopp1920no764/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+6717&amp;target=catalogue+6717
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +162,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> SALAMBO. Identifying groups 35572. (https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=18; checked 2026-12-08 by Codex) <a href="https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=18" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> SALAMBO key 35, matched by Bryce Adams (issue #4814); the indicator is 35512; decoded, not read, 35 of 78 words (targets/kopp1920no764, 29 Dec 2026).</p>
 
-
-<p><b>Status and prior art.</b> Cipher body and routing details visually verified. No exact reading located in the sources checked.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Cipher body and routing details visually verified. No exact reading located in the sources checked.</p>
+<p><b>Outcome so far.</b> attempted, open: decoded, not read (targets/kopp1920no764)</p>
 <p><b>Check first.</b> PDF pp. 18–19, upper. Moscow radio serial 497, station 5319, for Kopp at Lützowufer 1. The signed Chicherin footer on p. 19 carries 35572 and dated dispatch no. 11116. Locate SALAMBO and the groups 35572.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1920no764/NOTES.md" rel="noopener">targets/kopp1920no764/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kopp1920no764" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=bc347154"></script>
+<script src="catalogue-data.js?v=cf445785"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>
