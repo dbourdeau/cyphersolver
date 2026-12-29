@@ -35,7 +35,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703133914id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_3.pdf#page=104",
         "image_quality": "good",
-        "notes": "Transcribed from 2.0x high-resolution archival PDF render of CAW-WBH I.301.8.655 part 3, PDF p. 104 (folio 343, operator Corporal Andrzejewski, 22/XI 11:30, 307 groups total for the full reception). Verifies row 8 group 1 as 080600 and preserves operator '?' in ?93200; three top-clipped groups to the right of 'tok' on row 1 (??22?? ??30?? ?23226) are sliced by the top scan border and noted."
+        "notes": "Transcribed from high-resolution archival PDF renders of CAW-WBH I.301.8.655 part 3, PDF p. 104 (folio 343, operator Corporal Andrzejewski, 22/XI 11:30, 307 groups total for the full reception). Verified at 300 dpi (29 Dec 2026): fixes row 4 273202, row 5 270108, row 9 071608; preserves verbatim operator slips 683005 (row 7), ?93200 (row 8), and 7-digit 0060329 (row 9); confirms row 8 group 1 as 080600 and notes three top-clipped groups to the right of 'tok' on row 1 (??22?? ??30?? ?23226)."
       }
     }
   ],
@@ -96,6 +96,12 @@
       "kind": "transcription",
       "what": "Maintainers' scan check by an AI agent (PDF p. 104 at 200 dpi): row 4 has 273202, not 283202; row 5 has 270108, not 260108; row 9 071602 looks like 071608; two silent corrections (683005, 0060329). Not yet applied to the files.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Verified all five scan-check items against 300-dpi enlargements of p. 104: corrected row 4 to 273202 ('таквых', eliminating open code 28), row 5 to 270108 ('организуетсе'), and row 9 to 071608 ('распоряжений' letter for letter); restored verbatim operator slips 683005 and 0060329 in transcription.txt and bracketed [беженцев] and [руководством] in reading.md; reported strict exact count 8/22 (36.4%) excluding bracketed [Юдину] (9/22 = 40.9% on docs/_replay.py --check, 146/153 = 95.4% exact units, 0.0% unmarked).",
+      "result": "worked"
     }
   ],
   "conditions": {
@@ -115,7 +121,7 @@
       "Gemini (Google), 23 Dec 2026: visual transcription of 59 surviving six-digit groups on folio 343, identification of '00' word-end group padding, ciphertext-only recovery of the 25-pair monoalphabetic Russian key (01-32), historical contextualization to post-Wrangel Crimea (19 Nov 1920), and two 5,000-trial controls."
     ],
     "first_date": "2026-12-23",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-29"
   },
   "outcome": {
     "class": "read in part",
@@ -125,7 +131,7 @@
       "key.json"
     ],
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Ciphertext-only recovery of 25 monoalphabetic 2-digit codes in 01-32 (with '00' as word-end group filler) directly from the 59 surviving six-digit groups, reproducing 10 of 22 cipher words literally (45.5%, 0.0% unmarked differences).",
+    "method_basis": "Ciphertext-only recovery of 25 monoalphabetic 2-digit codes in 01-32 (with '00' as word-end group filler) directly from the 59 surviving cipher groups, reproducing 8 of 22 cipher words literally under strict counting (36.4%; 9/22 = 40.9% on docs/_replay.py --check, 146/153 = 95.4% exact units, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "key recovered"
@@ -138,14 +144,14 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
+      "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (10/22 exact words = 45.5%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 11.14 key permutation, z = 8.78 digit shuffle, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (reproduces, 0.0% unmarked; 9/22 = 40.9% words, 146/153 = 95.4% exact units; strict count excluding bracketed [Юдину] is 8/22 = 36.4%), and two 5,000-trial controls in control.py (z = 11.85 key permutation, z = 8.70 digit shuffle, 0/5000 exceedances)."
     },
-    "fraction_read": 0.4545,
+    "fraction_read": 0.3636,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 10 of 22 cipher words exact (45.5%), 12 marked, 0 unread, 0 unmarked.",
+    "fraction_read_source": "Strict count over reading.md against key.tsv: 8 of 22 cipher words exact (36.4%), 14 marked, 0 unread, 0 unmarked (docs/_replay.py --check reports 9/22 = 40.9% exact words and 146/153 = 95.4% exact units with 0.0% unmarked because its undivided aligner does not attach the trailing deleted 24='д' of 'юдинуд' to bracketed '[Юдину]', though it counts 24 as a marked unit).",
     "texts": [
       {
         "doc": "cat11172",
@@ -159,20 +165,15 @@
         "language": "Russian",
         "state": "read in part",
         "reading_review": {"grade": "B", "by": "PR review of #3367 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read as Russian against the decode: '... комиссии военнопленных ввиду наплыва таковых организуется совместно с исполкомом комиссия регистрации пленных и беженцев Крыма ... руководством отдела жду распоряжений'. Connected sentences of the closing of a longer message; the 12 bracketed words are single-letter reception slips or dropped letters corrected from the sense, and the opening is lost."},
-        "read_share": 0.4545,
+        "read_share": 0.3636,
         "cipher_words": 22,
-        "holes": 12,
+        "holes": 14,
         "summary": "Surviving closing fragment of Soviet radiogram no. 10 dated 19 November 1920 (three days after the Red Army completed the conquest of Wrangel's Crimea), reporting that matters are left to the Prisoners-of-War Commission in view of the influx of prisoners, that jointly with the Executive Committee (ispolkom) a commission for the registration of prisoners and refugees of Crimea is being organized under the leadership of the department, and closing 'I await instructions'."
       }
     ],
     "gaps": [
       {
-        "item": "Transcription errors found on the scan and the words marked because of them",
-        "blocker": "workable",
-        "detail": "Correct transcription.txt from the scan, decode again and recount (NOTES, Scan check)."
-      },
-      {
-        "item": "Lost opening (~245 groups on preceding unpreserved sheets), three top-clipped groups on row 1, singletons 18 and 28, and operator '?' in ?93200",
+        "item": "Lost opening (~245 groups on preceding unpreserved sheets), three top-clipped groups on row 1, singleton 18, and operator slips (68 in 683005, ?9 in ?93200, 006 in 0060329)",
         "blocker": "illegible",
         "detail": "Only the closing sheet (folio 343, 59 legible groups of 307 announced in Corporal Andrzejewski's reception log) survives in CAW-WBH I.301.8.655/3; row 1 right edge is clipped by the scan border and single-digit wireless reception slips occur in several words."
       }
