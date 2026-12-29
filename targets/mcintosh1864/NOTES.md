@@ -3,8 +3,8 @@
 Proposed class: read in part; the maintainers set it. Catalogue 1290, archive request ar-762.
 Three letters from Isaac McIntosh to Harriet (Hattie) McIntosh end with a few lines in a mixture of figures and
 letters. We read them here from the scans of the Wilson Library, with the table 1-9 = a e i o u l m n r, every other
-letter written plain: 65 of 69 places are read (0.942). The same table is documented in `targets/musty1864`. Four places
-are not settled, and no person has checked the transcription or the text.
+letter written plain: 64 of 69 places are read (0.928). The same table is documented in `targets/musty1864`. Five places
+are not settled. One person checked seven signs on a plate; no person has checked the whole transcription or the text.
 
 ## The documents
 
@@ -77,15 +77,16 @@ no effect on the criterion.
 
 | letter | places | holes | read |
 |---|---|---|---|
-| p. 29, 23 May 1864 | 18 | 1 ("and") | 17 of 18 = 0.944 |
+| p. 29, 23 May 1864 | 18 | 2 ("miss", "and") | 16 of 18 = 0.889 |
 | p. 38, 28 August 1864 | 36 | 3 (two [#], nt/it) | 33 of 36 = 0.917 |
 | p. 42, 18 September [1864] | 15 | 0 | 15 of 15 |
-| total | 69 | 4 | **65 of 69 = 0.942** |
+| total | 69 | 5 | **64 of 69 = 0.928** |
 
 The places are the 67 coded groups and the 2 struck or blotted ones. Misspelt words count as read.
 
 **Severe count, for comparison:** 53 of 69 (0.768) when every doubt of a single reader is a hole, settled or not (p. 29,
-9 of 18; p. 38, 31 of 36; p. 42, 13 of 15). The difference is the 12 doubts settled below, by an AI agent who knew the key.
+9 of 18; p. 38, 31 of 36; p. 42, 13 of 15). The difference is the 11 doubts
+settled below, by an AI agent who knew the key; two of them (you, to) were also confirmed on the plate.
 
 ## The text
 
@@ -103,22 +104,28 @@ The writer's spelling is kept. `[#]` = struck or blotted; `[nt/it]` = open.
 
 The 16 doubtful places, one line each. SETTLED: both transcriptions give the same principal sign, and the sign enlarged
 does not contradict it. HOLE: not settled. The enlarged signs were looked at by an AI agent who knew the key and the
-proposed text, against clear signs of the same hand; no person has looked at them. "Judge" is the earlier form-only reader.
+proposed text, against clear signs of the same hand. "Judge" is the earlier form-only reader.
 
-- 4 (p. 29 l. 1, group 1, y45) - read: you; checked: image, decode, both transcriptions; SETTLED, one of the three weakest. A small closed shape with two upper prongs and a bar to the left; the foot is not distinct. The prongs fit the open 4 of "t4" (p. 29 l. 3). "y45" stands clearly on p. 42.
+Plate: seven signs in six of these places were then shown on a plate of one-sign questions, cut from the scans, with
+six control signs, all answered right. It was answered by one person, not Brice Dudout, who had not seen the reading. The
+frozen value was confirmed for five signs (you, and, to, nt/it); "miss" (p. 29) was contradicted and became a hole; after
+"62t29" the reader saw a 1 where we have [#]. The count goes from 65 to 64 of 69. A single reader is not a two-reader
+control: the places left as SETTLED carry that reservation, and those not on the plate rest on the AI check alone.
+
+- 4 (p. 29 l. 1, group 1, y45) - read: you; checked: image, decode, both transcriptions; SETTLED, one of the three weakest. A small closed shape with two upper prongs and a bar to the left; the foot is not distinct. The prongs fit the open 4 of "t4" (p. 29 l. 3). "y45" stands clearly on p. 42. Plate: 4, confirmed.
 - y (p. 29 l. 1, group 2, 71y) - read: may; checked: image, decode, both transcriptions; SETTLED. Same form as the y of "y45" beside it, unlike the g of "71g" on the same line; the judge has y (medium confidence).
-- 7 (p. 29 l. 1, group 4, 73ss) - read: miss; checked: image, decode, both transcriptions; SETTLED, one of the three weakest. Written over and clogged; the entry stroke, the spike at the upper left, the right shoulder and the stem fit the clear 7 of "71g". "73ss 71g" stands clearly on p. 42.
+- 7 (p. 29 l. 1, group 4, 73ss) - read: miss [?]; checked: image, decode, both transcriptions; HOLE. First settled by the AI agent as one of the three weakest, before the plate: written over and clogged; the entry stroke, the spike at the upper left, the right shoulder and the stem fit the clear 7 of "71g". "73ss 71g" stands clearly on p. 42. Plate: the reader saw 8, not 7: contradicted, so the place is a hole. With the table 8 = n and 7 = m, so 8 would give "niss" and not "miss".
 - 1 (p. 29 l. 1, group 6, th1t) - read: that; checked: image, decode, both transcriptions; SETTLED. One thick slanted stroke, with no loop.
 - 8 and 2 (p. 29 l. 1, group 8, 18sw29d) - read: answerd; checked: image, decode, both transcriptions; SETTLED. The 8 has the exit stroke to the upper right that the 9 of the same word lacks; the 2 is clogged but keeps its base stroke.
 - 2 (p. 29 l. 2, group 1, h29) - read: her; checked: image, decode, both transcriptions; SETTLED. Upper loop and base stroke of a 2, with a blot at the lower left.
-- 1 and 8 (p. 29 l. 2, group 3, 18d) - read: and; checked: image, decode, both transcriptions; HOLE. The 1 is a two-lobed blot and the 8 is clogged; the judge has a rather than d for the last sign (low confidence). The word rests mainly on the context.
+- 1 and 8 (p. 29 l. 2, group 3, 18d) - read: and; checked: image, decode, both transcriptions; HOLE. The 1 is a two-lobed blot and the 8 is clogged; the judge has a rather than d for the last sign (low confidence). The word rests mainly on the context. Plate: 1, then 8, both confirmed; the place stays a hole by our default, because the word rests on the context.
 - 8 (p. 29 l. 2, group 5, w18t) - read: want; checked: image, decode, both transcriptions; SETTLED. Upper loop, foot and exit stroke to the upper right, as in the 8 of "18sw29d".
-- 4 (p. 29 l. 2, group 7, t4) - read: to; checked: image, decode, both transcriptions; SETTLED, one of the three weakest. Clogged at the left; the crossing strokes at the right and the foot below fit the 4 of "t4" on the next line.
-- 1 or a smudge (p. 38 l. 3, after 62t29) - read: [#]; checked: image, decode, both transcriptions; HOLE. Reader A has a doubtful 1, reader B a smudge, the judge a 7 (low confidence). A 1 would give "a".
+- 4 (p. 29 l. 2, group 7, t4) - read: to; checked: image, decode, both transcriptions; SETTLED, one of the three weakest. Clogged at the left; the crossing strokes at the right and the foot below fit the 4 of "t4" on the next line. Plate: 4, confirmed.
+- 1 or a smudge (p. 38 l. 3, after 62t29) - read: [#]; checked: image, decode, both transcriptions; HOLE. Reader A has a doubtful 1, reader B a smudge, the judge a 7 (low confidence). A 1 would give "a". Plate: the reader saw a 1, where the frozen transcription has [#]; the place stays a hole.
 - [#] (p. 38 l. 3, after w1t38g) - read: [#]; checked: image, decode, both transcriptions; HOLE. A pale stain, then a heavy blot; reader A saw a doubtful o before the blot.
 - 5 (p. 38 l. 4, group 2, b5t) - read: but; checked: image, decode, both transcriptions; SETTLED. A flag at the upper right and a short bowl open to the left; the g of this hand has a long slanted tail.
 - 2 (p. 38 l. 4, group 5, 92c23v2d) - read: received; checked: image, decode, both transcriptions; SETTLED. Written over, with the upper loop and the base stroke of a 2.
-- 8 or 3 (p. 38 l. 4, group 6, first sign) - read: [nt/it]; checked: image, decode, both transcriptions; HOLE. The upper loop is closed as in an 8, the lower one is open to the left as in a 3. Reader A has 3, reader B a doubtful 8, the judge 8 (medium confidence, 3 not excluded). 8 gives "nt", 3 gives "it"; the sense favours "it".
+- 8 or 3 (p. 38 l. 4, group 6, first sign) - read: [nt/it]; checked: image, decode, both transcriptions; HOLE. The upper loop is closed as in an 8, the lower one is open to the left as in a 3. Reader A has 3, reader B a doubtful 8, the judge 8 (medium confidence, 3 not excluded). 8 gives "nt", 3 gives "it"; the sense favours "it". Plate: 8, the frozen value, confirmed; the place was a hole before and stays one by our default.
 - 1 (p. 42 l. 1, group 4) - read: a; checked: image, decode, both transcriptions; SETTLED. A slanted stroke with a double foot, as in the 1 of "71g" on p. 29; the points beside it are ink dots.
 - s (p. 42 l. 2, group 2, p62s2) - read: plese; checked: image, decode, both transcriptions; SETTLED. Entry stroke, long slanted stem and thick lower part, as in the s of "73ss" on the same line; the judge has s (low confidence).
 
@@ -126,7 +133,8 @@ proposed text, against clear signs of the same hand; no person has looked at the
 
 - **Not blind to the key.** Both readings knew the system: reader A recognised it while reading, reader B was given the
   assignment. The agreement of 232 of 236 is therefore not the agreement of two readers independent of the system.
-- Both transcriptions, the form judgements and this folder are the work of AI agents. No person has checked them.
+- Both transcriptions, the form judgements and this folder are the work of AI agents. One person
+  checked seven signs on a plate (see "Transcription doubts"); no person has checked the rest.
 - The random assignments use the same nine letters: they test the assignment, not other systems.
 - The text is short, 67 groups in all.
 
@@ -146,6 +154,7 @@ and its vetting of 3 November 2026 note no decipherment.
 - p. 38 l. 3, after 62t29: 1 or a smudge - blocker: workable; a person could look at the scan or the original.
 - p. 38 l. 4, sixth group: "nt" or "it" - blocker: workable; a person could look at the scan or the original.
 - p. 38 l. 3, after w1t38g: a stain and a blot - blocker: workable; a person could look at the scan or the original.
+- p. 29 l. 1, fourth group: "miss", first sign 7 or 8 - blocker: workable; a second reader could look at the scan or the original.
 - p. 29 l. 2, third group: "and", two clogged signs - blocker: workable; a person could look at the scan or the original.
 
 ## Escalation
@@ -155,7 +164,7 @@ and its vetting of 3 November 2026 note no decipherment.
 - [x] known-keys: the musty1864 table was applied unchanged.
 - [x] print: one web search and the finding aid (above).
 - [ ] key-rebuild: not done; the key comes from musty1864 and was not rebuilt from these passages.
-- [ ] retry: not done as a new attempt at the text; the doubtful places were re-examined once against the images (see Transcription doubts), which is a check, not a new reading; the four open places stay open.
+- [ ] retry: not done as a new attempt at the text; the doubtful places were re-examined once against the images (see Transcription doubts), which is a check, not a new reading; the five open places stay open.
 
 ## Credits
 

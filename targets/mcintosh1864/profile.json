@@ -122,7 +122,7 @@
    "published key"
   ],
   "attack": "published key",
-  "human_role": "Brice Dudout obtained the scans from the library. AI agents transcribed, measured and wrote this folder. No person has checked the transcription or the text.",
+  "human_role": "Brice Dudout obtained the scans from the library. AI agents transcribed, measured and wrote this folder. One person checked seven signs on a plate; no person has checked the whole transcription or the text.",
   "tools": [
    "Python (word count and 200 random assignments)",
    "/usr/share/dict/words (web2)"
@@ -191,6 +191,11 @@
    "kind": "statistics",
    "what": "Reading count per letter (scripts/count_strict.py), with no effect on the criterion: p. 29 17 of 18, p. 38 33 of 36, p. 42 15 of 15, total 65 of 69 (0.942). With every single-reader doubt as a hole: 53 of 69 (0.768).",
    "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "what": "Plate of one-sign questions cut from the scans: seven signs in six doubtful places and six control signs (all right), answered by one person, not Brice Dudout, who had not seen the reading. Five signs confirmed; the first sign of \"73ss\" (p. 29) seen as 8, not 7, so \"miss\" became a hole; a 1 seen after 62t29 (p. 38), which stays a hole. Count from 65 to 64 of 69 (p. 29 from 17 to 16 of 18). Fewer than 8 target signs and a single reader: no sign_check is recorded.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -201,9 +206,9 @@
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/count_strict.py over transcription_mcintosh1864.tsv: 65 of 69 places (67 coded groups and 2 struck or blotted places). Holes: the 2 [#] and the open group nt/it (p. 38), and \"and\" (p. 29). 12 other doubts were settled (NOTES.md, \"Transcription doubts\"); with every single-reader doubt as a hole the count is 53 of 69 (0.768). Not to be confused with 58 of 67, the share of groups that are dictionary words.",
+  "fraction_read_source": "scripts/count_strict.py over transcription_mcintosh1864.tsv: 64 of 69 places (67 coded groups and 2 struck or blotted places). Holes: the 2 [#] and the open group nt/it (p. 38), and \"miss\" and \"and\" (p. 29). 11 other doubts were settled (NOTES.md, \"Transcription doubts\"); with every single-reader doubt as a hole the count is 53 of 69 (0.768). Not to be confused with 58 of 67, the share of groups that are dictionary words.",
   "fraction_read_unit": "words",
-  "fraction_read": 0.942,
+  "fraction_read": 0.928,
   "verification": [
    "matched control"
   ],
@@ -263,6 +268,11 @@
     "item": "p. 29 l. 2, third group",
     "blocker": "workable",
     "detail": "\"and\", two clogged signs, mainly from the context; a person could look at the scan or the original"
+   },
+   {
+    "item": "p. 29 l. 1, fourth group",
+    "blocker": "workable",
+    "detail": "\"miss\": first sign 7 in both transcriptions, 8 for the plate reader (\"niss\"); a second reader could look at the scan or the original"
    }
   ],
   "texts": [
@@ -274,8 +284,8 @@
     "state": "read in part",
     "language": "en",
     "cipher_words": 18,
-    "holes": 1,
-    "read_share": 0.944,
+    "holes": 2,
+    "read_share": 0.889,
     "summary": "Isaac McIntosh, a soldier in Virginia, asks his niece to tell \"miss mag\" that he has answered her letter and wants her to write to him.",
     "note": "Lines p29 of both files. Counted by scripts/count_strict.py. The writer's spelling is kept; [#] = struck or blotted, [nt/it] = open. No review of the reading is recorded."
    },
@@ -307,7 +317,7 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "The class and state are the contributor's proposal, for the maintainers to set. No person has checked the transcription or the text. Scans: Wilson Special Collections Library, UNC-Chapel Hill. Escalation steps: key-rebuild not done (the key comes from musty1864 and was not rebuilt from these passages); retry not done (no new attempt at the open and doubtful places).",
+  "notes": "The class and state are the contributor's proposal, for the maintainers to set. One person checked seven signs on a plate; no person has checked the whole transcription or the text. Scans: Wilson Special Collections Library, UNC-Chapel Hill. Escalation steps: key-rebuild not done (the key comes from musty1864 and was not rebuilt from these passages); retry not done (no new attempt at the open and doubtful places).",
   "key": "recovered"
  }
 }
