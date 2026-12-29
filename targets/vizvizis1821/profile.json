@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "vizvizis1821",
+ "title": "Philiki Etaireia Iereus initiation diploma of Chatzis Antonios Vizvizis, 15 March 1821 (Academy of Athens, Α03-154-03-010)",
+ "documents": [
+  {
+   "id": "aoa149614",
+   "read": "read in part",
+   "shelfmark": "Academy of Athens Digital Repository, Thrakika collection, Α03-154-03-010 (item 149614, 0091.jpeg)",
+   "date": "15 March 1821",
+   "year": 1821,
+   "country": "Ottoman Empire (Thessaly, Milies on Mount Pelion; recipient from Ainos, Thrace)",
+   "route": "Philiki Etaireia initiation diploma (Anthimos Gazis 'Z.' to Chatzis Antonios Vizvizis)",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin",
+     "separate paragraph"
+    ],
+    "source": "Emblem flags ΗΕΑ / ΗΘΣ, line sigla Κ:, Μ:, Ζ:, date digits 21. (?) and 15:, top-left marginal code 13931., and a later pencil archive caption at the foot identifying 'Δίπλωμα Φιλ. Εταιρείας Αντων. Βιζβίζη'.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 311,
+    "distinct": 23,
+    "unit": "mixed",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academy of Athens Digital Repository open scan (https://digitallibrary.academyofathens.gr/archive/item/149614, 0091.jpeg, 1080 x 1507 px, CC BY-NC-ND 4.0); not committed",
+    "corrections": 3,
+    "image_quality": "good",
+    "notes": "Two independent blind readings from 2x/3x zoomed grayscale crops of the public scan. 39 of 56 cipher words (69.6%) are unambiguous from the image alone; 14 more settle uniquely under the independent 1818 key and sentence context (including 2 instances of the scribe's closed tall looped-6 allograph for μ in L09 and L10); 2 contain genuine scribal slips (L05 '8' for '3' in συμπολίτην, L06 final '8' for '7' in χρόνων) and 1 has a blotted final letter (L05 πατρίδο[ς])."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "simplified",
+  "sibling_key": "none",
+  "summary": "Classic 1818 Philiki Etaireia Iereus ('Priest') phonetic monoalphabetic cipher (Ioannis Philemon 1834): Greek letters α-ε map to cursive η/ξ/υ/ψ/ω (π,9,ν,f,ω plus homophone υ for ε/αι), ζ-π map to digits 1-9 (skipping η, which merges with ι=3; ζ appears as dotted ί), ρ-χ and digraph ου map to ο,α,β,γ,δ,ε. Phonetic spelling merges η/ι/υ/ει/οι -> 3, ο/ω -> 8, ε/αι -> ω/υ, and splits ευ into εφ (γ) before voiceless consonants and εβ (9) before voiced consonants."
+ },
+ "conditions": {
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the Academy of Athens manuscript and archive sweep; AI agents retrieved the public scan, performed primary and blind transcriptions, verified the 1818 Philiki Etaireia key, and ran replay and statistical controls.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "in print",
+   "where": "The 1818 Philiki Etaireia Iereus cipher alphabet was published by Ioannis Philemon, Dokimion istorikon peri tes Philikes Etairias (Nauplion, 1834); a modern Greek reading of Chatzis Antonios Vizvizis's initiation diploma circulates in Greek historical literature on Thrace and Ainos (Thrakika / Democritus University of Thrace historical records).",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Downloaded the public CC BY-NC-ND scan of Academy of Athens item 149614 (Α03-154-03-010, 0091.jpeg) and created 2x/3x zoomed crops of all ten cipher lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Recovered and matched the 23 attested cipher signs (21 core values plus capitals W, A) to the 1818 Philiki Etaireia Iereus alphabet (Philemon 1834) and verified every word on the image; caught 4 corrections against the circulated printed excerpt.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two independent blind readers checked all four image crops with only the 1818 key, confirming all 56 cipher words, establishing 39/56 clean from the image alone, documenting the scribe's closed tall looped-6 allograph for μ (L09 and L10), and flagging two scribal slips (L05 συμπολίτην, L06 χρόνων) and the blotted final sign on L05 πατρίδο[ς].",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic: key -2.014/letter vs 20,000 random permutations (median -7.566, best -4.622, 0 of 20,000 at or above).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Published 1818 Philiki Etaireia Iereus key applied unchanged; control.py tests 20,000 random permutations with el-phonetic (-2.014 vs median -7.566, 0/20,000)."
+  },
+  "class": "already solved",
+  "key": "recovered",
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.946,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Image-alone unambiguous count: 39 of 56 cipher words (69.6%); strict mechanical replay (cipher.txt with key.tsv, counting all 3 marked words as holes): 53 of 56 exact (94.6%, 308/310 exact units); with context settling doubtful strokes and the 3 marked holes: 56 of 56 (100.0%).",
+  "fraction_read_unit": "words",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Top-left marginal 5-character group beside the emblem (13931. or 13531.)",
+    "blocker": "needs-physical-access",
+    "detail": "Five slanted digits/signs with two dots above characters 3-4 sit left of the 16-column emblem; unglossed in the diploma and requires a matching Philiki Etaireia register or sibling Gazis diploma to determine whether it is a serial code or enciphered tag."
+   },
+   {
+    "item": "Parenthesized numeral in L09 date ('21. (?)')",
+    "blocker": "illegible",
+    "detail": "A heavily blotted single glyph inside parentheses follows '21.' on L09 (visually compatible with Greek stigma ς = 6, digit 9, or a blotted 5); a higher-resolution color scan of the original sheet is needed to separate the strokes."
+   },
+   {
+    "item": "Blotted final sign on L05 W6 (gπβο3f8• = πατρίδο[ς])",
+    "blocker": "illegible",
+    "detail": "A solid ink dot stands after '8' where final 'α' (σ) belongs (cf. complete gπβο3f8α on L08); supplied from grammar and context."
+   }
+  ],
+  "method": "read with known key",
+  "method_basis": "Published 1818 Philiki Etaireia Iereus alphabet (Philemon 1834) applied unchanged to a fresh blind transcription of the Academy of Athens scan; prior Greek historical reading credited, with four scan-verified corrections documented.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1834",
+    "note": "1818 Philiki Etaireia Iereus cipher alphabet published by Ioannis Philemon, Dokimion istorikon peri tes Philikes Etairias (Nauplion, 1834); a modern Greek reading of Chatzis Antonios Vizvizis's initiation diploma was also previously published in Greek historical literature on Thrace and Ainos (Thrakika / Democritus University of Thrace records)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-29",
+    "note": "transcribed and blind-verified all 10 cipher lines from the Academy of Athens scan (item 149614), replayed the 1818 key mechanically, ran statistical controls, and corrected four discrepancies in the circulated printed text, with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "aoa149614",
+    "label": "Initiation diploma of Chatzis Antonios Vizvizis (L01-L10)",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read in part",
+    "language": "Greek",
+    "cipher_words": 56,
+    "holes": 3,
+    "floor_used": false,
+    "read_share": 0.946,
+    "summary": "Complete 56-word Greek initiation diploma conferring the Philiki Etaireia grade of Iereus ('Priest') on sea-captain Chatzis Antonios Vizvizis of Ainos, age 45, dated 15 March [18]21 and signed 'Z.' (Anthimos Gazis) at Milies."
+   }
+  ],
+  "notes": "Image-alone unambiguous count: 39/56 words (69.6%); strict mechanical replay: 53/56 exact (94.6%, 3 marked holes: 2 scribal slips + 1 blotted final letter, 0 unmarked, 308/310 exact units); with context settling doubtful strokes and the 3 marked holes: 56/56 words (100.0%). First witness of the classic 1818 Philiki Etaireia Iereus cipher alphabet in the repository.",
+  "first_break": false
+ }
+}
