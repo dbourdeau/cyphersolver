@@ -26,14 +26,14 @@ The first stanza of the song in Adam Mickiewicz's *Konrad Wallenrod* (1828). A n
 
 ## Checked in the review (29 December 2026)
 
-The stanza was typed into a separate script. It gives the contributor's letters for all eleven strings. The strings of items 64 and 117 agree with the figures taken from the page images for the catalogue on 7 December 2026. The journal's site was closed for maintenance on 29 December, so items 74, 81, 96, 105 and 177 were not compared with the print. The manuscript was not seen by anyone. No person has checked the reading.
+The stanza was typed into a separate script. It gives the contributor's letters for all eleven strings. The strings of items 64 and 117 agree with the figures taken from the page images for the catalogue on 7 December 2026. The strings of all seven items were compared with the text of the printed edition on 29 December 2026 (copy in the digital library of UMCS, bc.umcs.pl, publication 54233); every number agrees. The manuscript was not seen by anyone. No person has checked the reading.
 
 ## Transcription doubts
 
 - 746 (item 64) - read: 7.46; checked: image, decode; the print has no point, and 746 is more than the 118 letters of the key
-- 4 (item 74, seventh number) - read: 4; checked: decode, transcription; not compared with the print; ń needs 6
-- b (item 96) - read: b; checked: decode, transcription; not compared with the print; n needs 6
-- 21 and 11 (item 177, last string) - read: 21, 11; checked: decode, transcription; not compared with the print
+- 4 (item 74, seventh number) - read: 4; checked: image, decode, transcription; the printed edition has the same; ń needs 6
+- b (item 96) - read: b; checked: image, decode, transcription; the printed edition has the same; n needs 6
+- 21 and 11 (item 177, last string) - read: 21, 11; checked: image, decode, transcription; the printed edition has the same
 
 ## Remaining gaps
 
