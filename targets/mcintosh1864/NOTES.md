@@ -155,7 +155,7 @@ and its vetting of 3 November 2026 note no decipherment.
 - [x] known-keys: the musty1864 table was applied unchanged.
 - [x] print: one web search and the finding aid (above).
 - [ ] key-rebuild: not done; the key comes from musty1864 and was not rebuilt from these passages.
-- [ ] retry: not done; no new attempt was made at the open and doubtful places after the form-only judgement.
+- [ ] retry: not done as a new attempt at the text; the doubtful places were re-examined once against the images (see Transcription doubts), which is a check, not a new reading; the four open places stay open.
 
 ## Credits
 
