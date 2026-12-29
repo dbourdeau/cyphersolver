@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>An agent at Veracruz to Carranza (1914)</title><meta name="description" content="A five-page report of 25 June 1914 from an agent in Veracruz to Venustiano Carranza, with names and phrases in a cipher of two-digit numbers.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<!-- site:nav -->
+<section class="hero"><div class="cipherstrip" translate="no">14.31.79.49.21.48.70 &middot; 40.31.34.46.21.44<br>Dussart &middot; Tuxpan<br>21 = a &middot; 48 = r &middot; 40 = t &middot; 70 = t</div><p class="kicker">Veracruz &rarr; Saltillo &middot; two-digit numbers for letters &middot; 25 June 1914 &middot; key recovered from the ciphertext alone</p>
+<h1>An agent at Veracruz to Venustiano Carranza, 25 June 1914</h1>
+<p class="sub">An agent reports a trap for a false commander and explains why General &Aacute;ngeles was dismissed.</p>
+<p class="meta">Daniel Bourdeau</p></section><main>
+<div class="callout glance"><p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 27 of 32 words</span></p><dl>
+<dt>The letter</dt><dd>A typed report of five pages in Spanish. Names and short phrases on pages 2 to 4 are in cipher: 18 passages, 32 words, 189 numbers. The archive does not name the writer.</dd>
+<dt>Where</dt><dd>Centro de Estudios de Historia de M&eacute;xico (CEHM-Carso), Mexico City, Fondo XXI, <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/9/962/2-2/XXI.9.962.2-2.0002.jpg" rel="noopener">XXI.9.962.2-2</a>.</dd>
+<dt>The cipher</dt><dd>Two-digit numbers in a table of three rows and ten columns. The last digit gives the column and the first digit the row. Common letters have two numbers.</dd>
+<dt>How it was deciphered</dt><dd>A program tried every table of this shape and kept the one that gives the best Spanish.</dd>
+<dt>What it says</dt><dd>Felipe Dussart is walking into a trap at Tuxpan. General &Aacute;ngeles was dismissed because he drafted the telegram that several Villista generals signed.</dd>
+<dt>Still open</dt><dd>The number 64, which stands after &ldquo;Gral.&rdquo; three times and names a general. The writer&rsquo;s name.</dd>
+<dt>Credit</dt><dd>Daniel Bourdeau: the find and an earlier unpublished decipherment (21 December 2026). Andrew Beling, with AI agents: transcription, the table, tests, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/5138" rel="noopener">PR #5138</a>).</dd>
+</dl></div>
+
+<h2 id="reading"><span class="num">01</span> What the report says</h2>
+<p>Words that were in cipher are in capitals. Square brackets mark a corrected letter or an open number.</p>
+<h3>Dussart</h3>
+<blockquote translate="no"><p>El GRAL. [64] me escribi&oacute; las instrucciones que &aacute; &eacute;ste respecto ha dado Ud., las cuales est&aacute;n por dar el mejor resultado posible puesto que DUSSART v&aacute; &aacute; ca&eacute;r en la ratonera que le he puesto llendo &aacute; TUXPAN en compa&ntilde;&iacute;a del CORONEL JARA.</p></blockquote>
+<p>&ldquo;General [64] wrote to me the instructions you have given on this matter. They are about to give the best possible result, since Dussart is going to fall into the trap I have set for him, by going to Tuxpan with Colonel Jara.&rdquo;</p>
+<p>The agent encloses Dussart&rsquo;s visiting card, which calls him military commander of the Isthmus of Tehuantepec, to show how false the title is.</p>
+<h3>A confidential agent</h3>
+<p>Colonel Jara brought a letter signed by General [64] for Francisco Malpica Silva, who is to be confidential agent of the government of Veracruz. The writer had been thought of for the post and approves the choice.</p>
+<h3>General &Aacute;ngeles</h3>
+<blockquote translate="no"><p>He sabido que la fricci&oacute;n Y DESTITUCI&Oacute;N del hasta hace poco tiempo leal amigo de Ud., obedeci&oacute; &aacute; haber sido &eacute;l quien REDACT&Oacute; TELEGRA[M]a dirijido &aacute; Ud. y firmado por VARIOS GENERALES VILLISTAS.</p></blockquote>
+<p>&ldquo;I have learned that the friction and dismissal of your until recently loyal friend came from his having been the one who drafted the telegram addressed to you and signed by various Villista generals.&rdquo; The writer calls the opponents a small group of <i>desleales</i>, disloyal men.</p>
+
+<h2 id="key"><span class="num">02</span> How the cipher works</h2>
+<figure class="creveal" data-src="reveal/dussart1914.json"></figure>
+<p>The alphabet has 26 letters, without &ntilde;. It runs along the columns 1 to 9 and 0:</p>
+<table><thead><tr><th>First digit</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>0</th></tr></thead><tbody>
+<tr><th>1 or 2</th><td>a</td><td>b</td><td>c</td><td>d</td><td>e</td><td>f</td><td>g</td><td>h</td><td>i</td><td>j</td></tr>
+<tr><th>4 or 7</th><td>k</td><td>l</td><td>m</td><td>n</td><td>o</td><td>p</td><td>q</td><td>r</td><td>s</td><td>t</td></tr>
+<tr><th>3</th><td>u</td><td>v</td><td>w</td><td>x</td><td>y</td><td>z</td><td></td><td></td><td></td><td></td></tr></tbody></table>
+<p>So 21 and 11 are both a, and 40 and 70 are both t. The project&rsquo;s first notes of 21 December 2026 found the key from the name Felipe Dussart on the enclosed card and described it as three shifted alphabets; the table explains every number.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>The words count strictly: 27 of 32 come out exactly (84.4%). Three are the open number 64, and two have one wrong number each: 18 for 48 in <i>Veracruz</i>, and 42 for 43 in <i>telegrama</i>.</li>
+<li>The best table scores &minus;47.4 against &minus;53.0 for the next one. None of 5,000 random keys comes near it, and the project&rsquo;s statistical test is passed.</li>
+<li>The numbers were transcribed by the contributor&rsquo;s AI agents. Nobody else has compared them with the scan.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><b>The number 64.</b> The first digit 6 occurs nowhere else. If 6 goes with 3, as 7 goes with 4, the number is x, and &ldquo;Gral. X&rdquo; would be a cover name. The contributor suggests General C&aacute;ndido Aguilar, who was at Tuxpan. The letter does not prove it. A second document in this cipher would.</li>
+<li>The signature on page 5 is not identified in the archive&rsquo;s catalogue, and the writer is not known.</li>
+<li>Web searches found no earlier decipherment in print.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>CEHM-Carso, Fondo XXI, <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/9/962/2-2/XXI.9.962.2-2.0002.jpg" rel="noopener">XXI.9.962.2-2</a>, pages 1 to 5, and the visiting card <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/9/962/1-2/XXI.9.962.1-2.0001.jpg" rel="noopener">XXI.9.962.1-2</a>. The scans are linked, not shown: the site of the archive says &ldquo;Todos los derechos reservados&rdquo;.</li>
+</ul>
+<p class="muted">Transcription, key, programs and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dussart1914">targets/dussart1914</a>.</p>
+</main>
+<!-- site:footer -->
+</body></html>

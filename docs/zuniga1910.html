@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Porfirio D&iacute;az to Colonel Z&uacute;&ntilde;iga (1910)</title><meta name="description" content="A telegram partly in cipher from President Porfirio D&iacute;az to Colonel Ismael G. Z&uacute;&ntilde;iga, sent on 21 November 1910, the day after the Mexican Revolution began.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<!-- site:nav -->
+<section class="hero"><div class="cipherstrip" translate="no">24 80 71 10 11 85 73 66 17 73 15 99 22 28<br>ya van refuerzos<br>80 = a &middot; 10 = a &middot; 85 = r &middot; 15 = r</div><p class="kicker">Mexico City &rarr; Ciudad Lerdo &middot; two-digit numbers for letters &middot; 21 November 1910 &middot; key rebuilt from two telegrams deciphered at the time</p>
+<h1>Porfirio D&iacute;az to Colonel Z&uacute;&ntilde;iga, 21 November 1910</h1>
+<p class="sub">One day into the Mexican Revolution, the President promises reinforcements to an officer in the north.</p>
+<p class="meta">Daniel Bourdeau</p></section><main>
+<div class="callout glance"><p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from external plaintext &middot; 24 of 24 words</span></p><dl>
+<dt>The telegram</dt><dd>The handwritten form of a telegram in Spanish from President Porfirio D&iacute;az to Colonel Ismael G. Z&uacute;&ntilde;iga at Ciudad Lerdo, Durango. It mixes clear words with 109 two-digit numbers, which make 24 words.</dd>
+<dt>Where</dt><dd>Universidad de las Am&eacute;ricas Puebla (UDLAP), Archivo Porfirio D&iacute;az, Telegramas 1910, <a href="https://catarina.udlap.mx/ximg/db/xmlibris/sala_de_archivos_y_colecciones_especiales/fondo_historico/telegramas_1910/img/udlap_sace_telegrama_004786.jpg" rel="noopener">folio 4786</a>.</dd>
+<dt>The cipher</dt><dd>A table of three rows and ten columns. The last digit gives the column, and each row has three first digits, so every letter has three numbers.</dd>
+<dt>How it was deciphered</dt><dd>Two telegrams from Z&uacute;&ntilde;iga of the same week have the plain letters written in pencil under the numbers. They give the key.</dd>
+<dt>What it says</dt><dd>Reinforcements are on the way from General Trevi&ntilde;o, and fifty men are leaving La Flor de Jimulco.</dd>
+<dt>Still open</dt><dd>Nothing in the text. The value 99 = z occurs only once.</dd>
+<dt>Credit</dt><dd>The President&rsquo;s office, 1910: the pencil decipherments. UDLAP: the scans. Andrew Beling, with AI agents: find, transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/5173" rel="noopener">PR #5173</a>).</dd>
+</dl></div>
+
+<h2 id="reading"><span class="num">01</span> The telegram</h2>
+<p>Words that were in cipher are in capitals.</p>
+<blockquote translate="no"><p>Enterado su telegrama, YA VAN REFUERZOS que enviar&aacute; GENERAL TREVI&Ntilde;O, as&iacute; como CINCUENTA HOMBRES que SALEN DE LA FLOR JIMULCO A LAS &oacute;rdenes JOAQU&Iacute;N FAVILA para ponerSE A LAS del CORONEL CASTRO. Comun&iacute;queselo as&iacute; A ESTE JEFE. Porfirio D&iacute;az.</p></blockquote>
+<p>In English: &ldquo;Your telegram noted. Reinforcements are already on the way, which General Trevi&ntilde;o will send, as well as fifty men who are leaving La Flor de Jimulco under the orders of Joaqu&iacute;n Favila, to place themselves under those of Colonel Castro. Tell that officer so. Porfirio D&iacute;az.&rdquo;</p>
+<p>It answers Z&uacute;&ntilde;iga&rsquo;s telegram from Torre&oacute;n of the day before (folios 4660 and 4661). Armed groups had cut the telegraph wires along the Saltillo railway, and a station chief was asking for help. On 25 November (folio 5080) Z&uacute;&ntilde;iga reported that he was back from dispersing rebels.</p>
+<p>The rising that began the Mexican Revolution had been called for 20 November 1910. (This background is not from the telegrams and was not checked here.)</p>
+
+<h2 id="key"><span class="num">02</span> How the cipher works</h2>
+<figure class="creveal" data-src="reveal/zuniga1910.json"></figure>
+<table><thead><tr><th>First digit</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tbody>
+<tr><th>1, 8, 9</th><td>a</td><td>n</td><td>m</td><td>h</td><td></td><td>r</td><td>x</td><td>u</td><td>l</td><td>z</td></tr>
+<tr><th>2, 3, 5</th><td></td><td></td><td>o</td><td>q</td><td>y</td><td>i</td><td>b</td><td>g</td><td>s</td><td>j</td></tr>
+<tr><th>4, 6, 7</th><td>c</td><td>v</td><td></td><td>e</td><td>ll</td><td>d</td><td>f</td><td>t</td><td>&ntilde;</td><td>p</td></tr></tbody></table>
+<p>So 10, 80 and 90 are all a. The two telegrams with pencil letters give 23 letters. With those alone, 101 of the 109 numbers here can be deciphered. The words <i>refuerzos, Flor, Favila, jefe, Joaqu&iacute;n</i> and <i>Jimulco</i> then add f, j and z. Four places of the table never occur.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>All 24 words come out exactly. If the single z is not counted, because this text itself supplies it, the figure is 23 of 24.</li>
+<li>The table agrees with 181 of the 182 numbers that have pencil letters. The other one is a slip in the original.</li>
+<li>With only the pencil letters as key, none of 5,000 random keys scores as well on this telegram.</li>
+<li>An AI reviewer for this project compared all 109 numbers with the scan, and they agree. The reviewer also saw the pencil letters on folio 5080, but did not check folios 4660 and 4661. No person has checked the telegram.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>The text is complete. The archive&rsquo;s record for this folio has no transcription, and web searches found none in print. The microfilms of the D&iacute;az papers and Roberto Narv&aacute;ez&rsquo;s book of 2019 on Mexican cryptography were not checked.</p>
+<p>Other ciphers of the D&iacute;az government: <a href="diaz1911.html">D&iacute;az, 1911</a> and <a href="luque1911.html">Luque at Ojinaga, 1911</a>. Their keys are different.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>UDLAP, Sala de Archivos y Colecciones Especiales, Archivo Porfirio D&iacute;az, Telegramas 1910, <a href="https://catarina.udlap.mx/ximg/db/xmlibris/sala_de_archivos_y_colecciones_especiales/fondo_historico/telegramas_1910/img/udlap_sace_telegrama_004786.jpg" rel="noopener">folio 4786</a>. The scans are linked, not shown.</li>
+<li>The telegrams deciphered at the time: <a href="https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=4660&amp;period=1910-11" rel="noopener">folios 4660 and 4661</a> (20 November 1910) and <a href="https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=5080&amp;period=1910-11" rel="noopener">folio 5080</a> (25 November 1910).</li>
+</ul>
+<p class="muted">Transcription, key, programs and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/zuniga1910">targets/zuniga1910</a>.</p>
+</main>
+<!-- site:footer -->
+</body></html>

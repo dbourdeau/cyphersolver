@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Greek secret alphabet at Mar Saba (13th century)</title><meta name="description" content="A secret alphabet of 24 invented signs in the margin of a Greek manuscript from Mar Saba near Jerusalem, with one word written in it: Despota, O Lord.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<!-- site:nav -->
+<section class="hero"><p class="kicker">Mar Saba, near Jerusalem &middot; 24 invented signs &middot; 13th century &middot; the key stands on the same page</p>
+<h1>A Greek secret alphabet at Mar Saba</h1>
+<p class="sub">Someone wrote a secret alphabet in the top margin of a church book, and tried it on one word.</p>
+<p class="meta">Daniel Bourdeau</p></section><main>
+<div class="callout glance"><p class="gl-top"><strong>At a glance</strong><span class="gl-res">Read with the key on the page &middot; 1 word of 1</span></p><dl>
+<dt>The page</dt><dd>Folio 142 recto of a <i>menaion</i>, a book of church services, for December to February. The book is of the 11th or 12th century; this leaf is a paper addition of the 13th.</dd>
+<dt>Where</dt><dd>Library of the Greek Orthodox Patriarchate, Jerusalem, Hagios Sabas 207. Microfilm of the <a href="https://www.loc.gov/item/00279394136-jo/" rel="noopener">Library of Congress</a>, frame 158.</dd>
+<dt>The cipher</dt><dd>One invented sign for each of the 24 Greek letters.</dd>
+<dt>How it was deciphered</dt><dd>The Greek letters stand above the signs.</dd>
+<dt>What it says</dt><dd><span lang="el" translate="no">&Delta;&#941;&sigma;&pi;&omicron;&tau;&alpha;</span>, <i>Despota</i>: &ldquo;O Lord&rdquo; or &ldquo;O Master&rdquo;.</dd>
+<dt>Read before</dt><dd>The alphabet was printed in 1894. The word beside it was not, as far as Andrew Beling found.</dd>
+<dt>How sure</dt><dd>Five of the seven signs are clear on the film. The last two are cramped, but they fit.</dd>
+<dt>Credit</dt><dd>Athanasios Papadopoulos-Kerameus: catalogue and print of the alphabet, 1894. Andrew Beling, with AI agents: the alphabet from the film, and the word (<a href="https://github.com/dbourdeau/cyphersolver/pull/5183" rel="noopener">PR #5183</a>).</dd>
+</dl></div>
+
+<h2 id="alphabet"><span class="num">01</span> The alphabet</h2>
+<figure data-credit="Library of Congress Collection of Manuscripts in the Greek Orthodox Patriarchate of Jerusalem, Hagios Sabas 207, f. 142r, microfilm frame 158 (crop). Public domain"><img src="saba207_lead.jpg" width="1100" height="156" alt="Two rows of invented signs with small Greek letters above them; at the right of the second row a short word in the same signs" loading="lazy"><figcaption>The top margin of folio 142 recto. Alpha to tau are in the first row, upsilon to omega in the second. The secret word follows, smaller, at the right.</figcaption></figure>
+<p>Some of the signs are Greek letters turned or changed: pi and tau stand on their heads, and epsilon is open to the left. Others are new, such as the crossed bars for zeta and xi, or the two circles for omega.</p>
+<p>Papadopoulos-Kerameus printed the alphabet in his catalogue of the Jerusalem manuscripts (volume II, 1894, p. 319). Andrew Beling reports that the printer set the second half, nu to omega, upside down. That would give twelve letters the wrong sign: the sign of omega stands under nu, and so on. An AI reviewer for this project compared the signs and letters with the film, and they stand as described here. The reviewer did not open the printed book, so the fault in the print is Andrew Beling&rsquo;s finding alone.</p>
+
+<h2 id="word"><span class="num">02</span> The word</h2>
+<figure class="creveal" data-src="reveal/saba207.json"></figure>
+<blockquote lang="el" translate="no">&Delta;&#941;&sigma;&pi;&omicron;&tau;&alpha;</blockquote>
+<p>&ldquo;O Lord&rdquo;, or &ldquo;O Master&rdquo;. It is a common address in Greek prayers. The writer probably tried out the alphabet on it.</p>
+<p>The word also tests the alphabet. Four of its letters, sigma, pi, omicron and tau, are in the second half. With the order of 1894, as Andrew Beling describes it, the same signs would give no Greek word.</p>
+
+<h2 id="sure"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>Delta, epsilon, sigma, pi and omicron are clear on the film. Tau is cramped, and alpha is dark and lies on a crease.</li>
+<li>With those two taken from the key and the sense, all seven signs fit, and the word counts as read. On the image alone it is five of seven.</li>
+<li>One word of seven signs is too short for a statistical test of the key. It does not need one: the key is written beside it.</li>
+<li>No person has checked the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li>A colour photograph would show the last two signs better. The film is black and white.</li>
+<li>Who wrote the alphabet, and where, is not known. The book belonged to the library of Mar Saba.</li>
+<li>Andrew Beling tried the alphabet on a page of cipher in Paris, Biblioth&egrave;que nationale de France, Grec 2558, f. 42r. Its signs are of another family.</li>
+</ul>
+<p>A second secret alphabet from the same library: <a href="saba203.html">Laurentios of Cyprus, 1634</a>.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Jerusalem, Greek Orthodox Patriarchate, Hagios Sabas 207, f. 142r. Library of Congress, <a href="https://www.loc.gov/item/00279394136-jo/" rel="noopener">Manuscripts in the libraries of the Greek and Armenian Patriarchates in Jerusalem</a>, frame 158.</li>
+<li>A. Papadopoulos-Kerameus, <i>Hierosolymitike Bibliotheke</i>, vol. II (St Petersburg, 1894), pp. 316&ndash;319. Not opened for this page.</li>
+</ul>
+<p class="muted">Transcription, key, programs and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/saba207">targets/saba207</a>.</p>
+</main>
+<!-- site:footer -->
+</body></html>

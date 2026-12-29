@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Notice to A. E., Berliner Tageblatt (1885)</title><meta name="description" content="A two-line greeting in cipher in the Berliner Tageblatt of 13 September 1885, from A. to A. E. Every letter stands one place after the plain one.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<!-- site:nav -->
+<section class="hero"><div class="cipherstrip" translate="no">Hsvfttf v. Lvfttf bmft nvfomkdi<br>Gruesse u. Kuesse ales muenlich<br>H = G &middot; s = r &middot; v = u &middot; f = e</div><p class="kicker">Berlin &middot; shift of one letter &middot; 13 September 1885 &middot; key recovered from the ciphertext alone</p>
+<h1>To A. E., Berliner Tageblatt, 13 September 1885</h1>
+<p class="sub">Two lines among the advertisements send a thousand greetings and kisses, and leave the rest for a meeting.</p>
+<p class="meta">Daniel Bourdeau</p></section><main>
+<div class="callout glance"><p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 12 of 13 words</span></p><dl>
+<dt>The notice</dt><dd>Two lines on page 12 of the <i>Berliner Tageblatt</i>, Sunday 13 September 1885, no. 463. The initials A. E. and the number 1000 are in clear. The rest is cipher: 13 words, 42 letters.</dd>
+<dt>Where</dt><dd>Staatsbibliothek zu Berlin (ZEFYS), and the <a href="https://www.deutsche-digitale-bibliothek.de/newspaper/item/MEATGEPCIQ55HUBZPZAFGBHHDJ5WFXYR" rel="noopener">Deutsches Zeitungsportal</a>.</dd>
+<dt>The cipher</dt><dd>Each letter is replaced by the next one, in an alphabet of 25 letters where i and j are one.</dd>
+<dt>How it was deciphered</dt><dd>A program tried all 51 shifts of two alphabets and kept the one that gives the best German.</dd>
+<dt>What it says</dt><dd>&ldquo;My dear heart. 1000 greetings and kisses, everything in person, please [send a] letter, your faithful A.&rdquo;</dd>
+<dt>Still open</dt><dd>The last letter of <i>brief</i>, which is unclear in print. Who the two were.</dd>
+<dt>Credit</dt><dd>Andrew Beling, with AI agents: find, transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/5137" rel="noopener">PR #5137</a>).</dd>
+</dl></div>
+
+<h2 id="notice"><span class="num">01</span> The notice</h2>
+<figure data-credit="Berliner Tageblatt, 13 September 1885, no. 463, p. 12, Staatsbibliothek zu Berlin, via ZEFYS. Public domain"><img src="berlinertageblatt1885_lead.jpg" width="1100" height="187" alt="Two printed lines of cipher in a newspaper column, beginning with A. E." loading="lazy"><figcaption>The two lines as printed, in small Fraktur type.</figcaption></figure>
+<blockquote translate="no"><p>A. E. M. l Herz. 1000 Gruesse u. Kuesse ales muenlich b brie[f] d tr. A.</p></blockquote>
+<p>The abbreviations are put into cipher letter by letter. Written out, the text is probably <i>Mein liebes Herz. 1000 Gr&uuml;&szlig;e und K&uuml;sse, alles m&uuml;ndlich, bitte Brief, dein treuer A.</i> The spellings <i>ales</i> and <i>muenlich</i> are in the notice. The single b could also stand for <i>bald</i> (soon).</p>
+<p>In English: &ldquo;A. E. My dear heart. 1000 greetings and kisses, everything in person, please [send a] letter, your faithful A.&rdquo;</p>
+<figure class="creveal" data-src="reveal/berlinertageblatt1885.json"></figure>
+
+<h2 id="key"><span class="num">02</span> How the cipher works</h2>
+<p>To decipher, go back one letter: <i>Lvfttf</i> gives <i>Kuesse</i>. The letter k gives i, which shows that the alphabet has no separate j.</p>
+<p>The program scored every shift against a model of modern German. The shift of one place in 25 letters scores &minus;4.65 per letter; the next best scores &minus;5.60. The text is too short for the project&rsquo;s usual statistical test.</p>
+<p><a href="koelnische1854.html">A notice of 1854 in the K&ouml;lnische Zeitung</a> follows the same simple rule. No link between them is known.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>Twelve of the 13 words come out exactly.</li>
+<li>In the word printed <i>cskf?</i> the last letter looks like q, g or a. Only g gives a German word, <i>brief</i> (letter). It is counted as not read, because the sense and not the print decides it.</li>
+<li>Two AI readers transcribed the notice, the second without seeing the first result. An AI reviewer for this project compared it with the scan and agrees, also that the last letter is unclear. No person has checked it.</li>
+<li>No earlier decipherment was found in web searches.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>A paper copy of the issue could show whether the unclear letter is a g. The people are known only by the initials A. E. and A. A search of the paper for 1885 found no other notice in this key.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li><i>Berliner Tageblatt und Handels-Zeitung</i>, 13 September 1885, morning edition no. 463, p. 12: <a href="https://www.deutsche-digitale-bibliothek.de/newspaper/item/MEATGEPCIQ55HUBZPZAFGBHHDJ5WFXYR" rel="noopener">Deutsches Zeitungsportal</a>; scan by the Staatsbibliothek zu Berlin (ZEFYS), public domain.</li>
+</ul>
+<p class="muted">Transcription, key, programs and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/berlinertageblatt1885">targets/berlinertageblatt1885</a>.</p>
+</main>
+<!-- site:footer -->
+</body></html>

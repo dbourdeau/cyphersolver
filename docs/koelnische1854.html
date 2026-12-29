@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Notice to G., K&ouml;lnische Zeitung (1854)</title><meta name="description" content="A five-line love plea in cipher in the K&ouml;lnische Zeitung of 6 November 1854, addressed to G. Every letter stands one place after the plain one.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<!-- site:nav -->
+<section class="hero"><div class="cipherstrip" translate="no">hfmkfcuft xfkc xkf lbootu ev<br>geliebtes weib wie kannst du<br>h = g &middot; f = e &middot; m = l &middot; k = i</div><p class="kicker">Cologne &middot; shift of one letter &middot; 6 November 1854 &middot; key recovered from the ciphertext alone</p>
+<h1>To G., K&ouml;lnische Zeitung, 6 November 1854</h1>
+<p class="sub">Five lines of cipher above the theatre bill beg a beloved wife for five minutes.</p>
+<p class="meta">Daniel Bourdeau</p></section><main>
+<div class="callout glance"><p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 39 of 39 words</span></p><dl>
+<dt>The notice</dt><dd>Five lines at the foot of page 4 of the <i>K&ouml;lnische Zeitung</i>, Monday 6 November 1854. The letter G. at the head is in clear. The rest is cipher: 39 words, 167 letters.</dd>
+<dt>Where</dt><dd>Universit&auml;ts- und Landesbibliothek Bonn, through zeitpunkt.nrw and the <a href="https://www.deutsche-digitale-bibliothek.de/newspaper/item/JSZHI3BKRYKYQA3FOOBK65CPA664ENIH" rel="noopener">Deutsches Zeitungsportal</a>.</dd>
+<dt>The cipher</dt><dd>Each letter is replaced by the next one, in an alphabet of 25 letters where i and j are one. Word spaces and commas are kept.</dd>
+<dt>How it was deciphered</dt><dd>A program tried all 51 shifts of two alphabets and kept the one that gives the best German.</dd>
+<dt>What it says</dt><dd>&ldquo;Beloved wife, how can you be so cruel? I live only for you.&rdquo;</dd>
+<dt>Still open</dt><dd>Who the writer and G. were.</dd>
+<dt>Credit</dt><dd>Andrew Beling, with AI agents: find, transcription, key and reading (<a href="https://github.com/dbourdeau/cyphersolver/pull/5137" rel="noopener">PR #5137</a>).</dd>
+</dl></div>
+
+<h2 id="notice"><span class="num">01</span> The notice</h2>
+<figure data-credit="K&ouml;lnische Zeitung, 6 November 1854, p. 4, Universit&auml;ts- und Landesbibliothek Bonn, via zeitpunkt.nrw. Public domain"><img src="koelnische1854_lead.jpg" width="1100" height="310" alt="Five printed lines of cipher in a newspaper column, beginning with G." loading="lazy"><figcaption>The notice as printed. Below it on the page is the theatre bill.</figcaption></figure>
+<p>The writer spells out the umlauts: <i>fuer</i>, <i>fuenf</i>, <i>moeglich</i>.</p>
+<blockquote translate="no"><p>G. Geliebtes Weib, wie kannst du so grausam sein, ich lebe nur fuer dich, dein Auge ist meine Sonne, ich aber bin dir nichts, nicht fuenf Minuten schenkst du mir, und doch ist es moeglich, wenn du willst, bitte, bitte.</p></blockquote>
+<p>In English: &ldquo;G. Beloved wife, how can you be so cruel? I live only for you; your eye is my sun, yet I am nothing to you. You do not grant me even five minutes, and yet it is possible if you want, please, please.&rdquo;</p>
+<p><i>Weib</i> can mean wife or woman, so the word does not prove a marriage.</p>
+<figure class="creveal" data-src="reveal/koelnische1854.json"></figure>
+
+<h2 id="key"><span class="num">02</span> How the cipher works</h2>
+<p>To decipher, go back one letter: <i>hfmkfcuft</i> gives <i>geliebtes</i>. The letter k always gives i, which shows that the alphabet has no separate j.</p>
+<p>The program scored every shift against a model of modern German. The shift of one place in 25 letters scores &minus;1.75 per letter; the next best scores &minus;4.96.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>All 39 words come out exactly, with no letter changed.</li>
+<li>Two AI readers transcribed the notice apart from each other and agreed on every letter. An AI reviewer for this project then compared the whole notice with the scan and found no difference. No person has checked it.</li>
+<li>No earlier decipherment was found in web searches.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>Only the initial G. names anyone. A search of the paper for 1853 to 1857 found no other notice in this key. <a href="koelnische1887.html">Notices of 1887 in the same paper</a> use a shift of four places; no link between them is known.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li><i>K&ouml;lnische Zeitung</i>, 6 November 1854, p. 4: <a href="https://www.deutsche-digitale-bibliothek.de/newspaper/item/JSZHI3BKRYKYQA3FOOBK65CPA664ENIH" rel="noopener">Deutsches Zeitungsportal</a>; scan by the Universit&auml;ts- und Landesbibliothek Bonn (zeitpunkt.nrw), public domain.</li>
+</ul>
+<p class="muted">Transcription, key, programs and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/koelnische1854">targets/koelnische1854</a>.</p>
+</main>
+<!-- site:footer -->
+</body></html>
