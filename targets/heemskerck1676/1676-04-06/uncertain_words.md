@@ -1,14 +1,15 @@
-# The eight words not counted as read
+# The seven words not counted as read
 
 | word | number in the list | key gives | why |
 |---|---|---|---|
 | quarenta | 1 | iuarenta | 3 written for 31-33 |
-| hazar | 30 | ha?ar | 76 is not in the key; z by its place (73-75 t, 79 i) and by "hazer" in the clear copy |
 | possibilidad | 38 | possibildad | one number missing |
-| nuevamente | 65 | nueuamente | last number of the line, 74 or 79: the two transcriptions differ |
-| instancia | 67 | instoncia | 85 for 83 or 84 |
+| nuevamente | 65 | nueuamente | last number of the line, at the edge of the leaf, 74 or 79: the two transcriptions differ, and a third copy (29 December) cannot decide (4 before 9) |
+| instancia | 67 | instoncia | 85 for 83 or 84; a third copy, made without the key, has 85 too |
 | perdida | 89 | peldida | 42 for 43 |
-| los | 93 | los | 16 written over another number; the blind transcription has 56 |
+| los | 93 | los | 16 written over another number; the blind transcription has 56; a third copy has 16, with 56 as its second choice |
 | aprietos | 94 | apriesos | 59 for a t |
 
-The clear copy of 1676 has all eight ("40.^m" for the first, "hazer" for the second); see `../verification/1676-04-06/clear_copy_comparison.md`.
+*hazar* (30) was on this list until 29 December 2026: 76 = z was not in the key. It is now attested in another letter of Chièze, *alliez*, glossed at the time (`targets/chieze1676_1678`, 0014R 17).
+
+The clear copy of 1676 has all seven ("40.^m" for the first), and "hazer" for word 30; see `../verification/1676-04-06/clear_copy_comparison.md`.
