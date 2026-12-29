@@ -86,7 +86,7 @@
       "docs/_check_profile.py"
     ],
     "first_date": "2026-12-25",
-    "last_date": "2026-12-25"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -102,7 +102,13 @@
         "key matching",
         "statistical test"
       ],
-      "what": "Decoded early indicator 8006122160 via frozen swet1921/decimal.txt to Order 011 (width 26) and length 480; independently confirmed Order 011 on the 76 surviving complete dinomes via 5,000-trial non-circular Russian dinome-frequency control (z = +4.868, 0/5,000, p = 0.0002; #1 of 44 orders in pool.tsv).",
+      "what": "Decoded early indicator 8006122160 via frozen swet1921/decimal.txt to Order 011 (width 26) and length 480; independently confirmed Order 011 on the 76 surviving complete dinomes via 5,000-trial non-circular Russian dinome-frequency control (z = +4.964, 0/5,000, p = 0.0002; #1 of 44 orders in pool.tsv).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Re-checked p. 82 at 250 DPI after maintainer review (#3835): corrected group after 87929 from 57995 to 51995 (uncrossed 1 vs crossed 7s throughout the sheet) and re-ran replay and control (z = +4.964, 0/5,000).",
       "result": "worked"
     }
   ],
@@ -111,7 +117,7 @@
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
-    "method_basis": "Early indicator 8006122160 predicts frozen SWET Order 011 (width 26, length 480) from targets/swet1921/pool.tsv; 5,000-trial non-circular dinome-frequency control confirms Order 011 independently (z = +4.868, 0/5,000, #1/44 in pool.tsv), while the missing continuation sheet leaves the dispatch decoded, not read.",
+    "method_basis": "Early indicator 8006122160 predicts frozen SWET Order 011 (width 26, length 480) from targets/swet1921/pool.tsv; 5,000-trial non-circular dinome-frequency control confirms Order 011 independently (z = +4.964, 0/5,000, #1/44 in pool.tsv), while the missing continuation sheet leaves the dispatch decoded, not read.",
     "key_file": "key.json",
     "contribution": [
       "transcription"
@@ -121,31 +127,31 @@
       "statistical test"
     ],
     "validation": {
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "model": "5,000-trial random 26-column order Russian dinome-frequency control using frozen swet1921/key.tsv train_N weights (control.py)",
       "file": "decryption.txt",
       "tokens": 480,
       "types": 10,
       "tokens_per_type": 48.0,
-      "score": -4.33393,
+      "score": -4.31483,
       "nulls": {
         "random_key": {
           "n": 5000,
-          "mean": -4.98005,
-          "sd": 0.13274,
-          "z": 4.868,
+          "mean": -4.97781,
+          "sd": 0.13356,
+          "z": 4.964,
           "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "5,000-trial non-circular random 26-column order control (seed=19210520, 76 complete dinomes): real=-4.33393 vs null=-4.98005+/-0.13274, z=+4.868, 0/5,000 exceedances, p=0.0002."
+      "notes": "5,000-trial non-circular random 26-column order control (seed=19210520, 76 complete dinomes): real=-4.31483 vs null=-4.97781+/-0.13356, z=+4.964, 0/5,000 exceedances, p=0.0002."
     },
     "texts": [
       {
         "doc": "11203",
         "label": "Berlin mission to Chicherin, SWET dispatch nr 408 (20 May 1921)",
         "state": "decoded, not read",
-        "summary": "Truncated single-sheet SWET intercept (280 of 480 declared payload digits); early indicator and non-circular dinome-frequency control independently confirm frozen Order 011 (width 26, z=+4.868, 0/5,000), awaiting the missing continuation sheet for continuous Russian words."
+        "summary": "Truncated single-sheet SWET intercept (280 of 480 declared payload digits); early indicator and non-circular dinome-frequency control independently confirm frozen Order 011 (width 26, z=+4.964, 0/5,000), awaiting the missing continuation sheet for continuous Russian words."
       }
     ],
     "credits": [

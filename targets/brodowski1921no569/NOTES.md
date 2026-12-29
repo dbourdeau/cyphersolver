@@ -55,7 +55,7 @@ An AI agent opened the page in the public PDF and compared part of the groups wi
 
 The other groups have to be compared too, above all those with a 2, a 9, or a 7 after a 5.
 
-### 220 DPI scan verification (25 Dec 2026)
-Review note (25 Dec 2026): on p. 88 group 82 looks like `16580`, as first transcribed, not `16570`. The word count is 50 of 63 either way.
+### 220/250 DPI scan verification (25 & 29 Dec 2026)
+- Follow-up scan check (29 Dec 2026, #3850): re-checked p. 88 at 250 DPI and confirmed that grp[82] is indeed `16580` (closed figure-8 beneath the detached top flag of `5`, matching the `8`s in `08855` and `51418`), reverting the earlier `16580 -> 16570` change. The strict cipher-word share remains `50 / 63` (`79.37%`, `236 / 251 = 94.0%` exact scored pairs, `0.0%` unmarked differences; `Кр[оли]ка` stays marked).
 
-Five visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Kowalski's pencil sheet: grp[18] 44887 -> 44888 (closed lower loop 8; restores телеграфировали), grp[56] 34834 -> 34854 (flat top-bar 5; restores телеграфировали), grp[65] 01530 -> 01550 (matching double 5; restores мне выехать), grp[82] 16580 -> 16570 (barred 7; Кр[оли]ка remains marked), and grp[106] 43483 -> 43485 (flat top-bar 5; restores адресата). All remaining 13 marked words were checked at 220 DPI and confirmed as ink/pencil reception slips on this single-witness sheet (blocker set to illegible).
+Four visually confirmed handwriting corrections remain applied from the 25 Dec 2026 inspection of clerk Kowalski's pencil sheet: grp[18] 44887 -> 44888 (closed lower loop 8; restores телеграфировали), grp[56] 34834 -> 34854 (flat top-bar 5; restores телеграфировали), grp[65] 01530 -> 01550 (matching double 5; restores мне выехать), and grp[106] 43483 -> 43485 (flat top-bar 5; restores адресата). All remaining 13 marked words were checked at 220–250 DPI and confirmed as ink/pencil reception slips on this single-witness sheet (blocker set to illegible).

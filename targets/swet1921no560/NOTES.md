@@ -23,6 +23,7 @@ Status: no write-up (one of the SWET radiograms; see targets/swet1921). Before 2
 - 20 of 80 words with a wrong, missing or restored letter - blocker: illegible; the digits are absent or wrong on the only copy, as listed here:
 - **3 single-digit lacunae** (`-5354`, `-5077`, `8819.`) and **1 blank 5-digit group** (`13600 [blank] 91147`) are physically absent from the Polish intercept typescript; all are transparently marked `?` in `ciphertext.txt` and `decryption.txt` and restored only in brackets in `reading.md`.
 - **Minor 1921 source telegraph garbles** (most notably `67054` for `06764` on line 12, affecting 4 dinomes, plus ~8 single-digit corruptions in personal names/numerals) are preserved literally in `ciphertext.txt` without silent alteration.
+- **`буманои` -> `бума[ги]` ("monotype [paper]") is an editorial guess**: the ciphertext decodes literally as `монотипнои буманои` (`71 53 25 01`, where `25 = но`), which is not a Russian word. Restoring *бумаги* (`71 53 45 01`, where `45 = г`) requires a single-digit slip (`2` for `4` in `25` vs `45`) and fits the standard printing collocation *катушек монотипной бумаги* ("spools of monotype paper" — perforated paper ribbons for Monotype typesetting machines, though possibly also a cover designation here). Because `45` does not appear on the intercept sheet, *бумаги* remains a contextual guess rather than a direct reading.
 - Delegate surname `"[П/Г]реису"` (`148.4` blank) could be either **Preis** (`Прейс`) or **Greis** (`Грейс`).
 
 ## Escalation
