@@ -1,49 +1,1176 @@
 [
- {"id": "schism", "title": "A pope under siege", "y0": 1398, "y1": 1403,
-  "text": ["The oldest letters on this map run from Avignon to Barcelona, in the years when two rival popes claimed the Church.",
-           "Benedict XIII, besieged in Avignon, writes in cipher to his agent Francesc Climent about the embassy of Aragon, Castile and Navarre, the submission he refused, and a demand for 3,000 francs."],
-  "letters": [{"slug": "benedict1399", "doc": "Puig 1920 app. XXXV"}]},
-
- {"id": "sforza", "title": "A duke begs his son-in-law", "y0": 1446, "y1": 1447,
-  "text": ["In the last months of his life Filippo Maria Visconti, Duke of Milan, writes again and again to Francesco Sforza, the captain who had married his daughter and whom he had fought.",
-           "After the rout of his army he drops his grudge and begs Sforza to come. He even asks Sforza to plant a trusted man at his own court, posing as a deserter. From Rome, envoys report a dead pope, a conclave and what King Alfonso will pay."],
-  "letters": [{"slug": "visconti1446", "doc": "f110"}, {"slug": "visconti1446", "doc": "f8"}, {"slug": "barbavara1447", "doc": "f49"}, {"slug": "barbavara1447", "doc": "f56"}]},
-
- {"id": "ferrara", "title": "Hungary and the War of Ferrara", "y0": 1482, "y1": 1482,
-  "text": ["Venice opens a war on Ferrara in 1482, and the routes swing to Hungary.",
-           "Queen Beatrice tells her sister, the Duchess of Ferrara, that for 100,000 ducats King Matthias would raise 16,000 men against Venice. The Ferrarese envoy learns in great secrecy that Venice is bidding for the same king."],
-  "letters": [{"slug": "beatrice1482", "doc": "R1140"}, {"slug": "beatrice1482", "doc": "R1156"}, {"slug": "sadoleto1482", "doc": "R1102"}]},
-
- {"id": "clement", "title": "Rome in the Italian Wars", "y0": 1524, "y1": 1529,
-  "text": ["Clement VII is caught between Charles V and Francis I, and every court wants to know what he will do next.",
-           "After the Colonna raid on the Vatican in 1526 he sighs to the French agent that he has thought of fleeing Rome. In December 1527 the Marquis del Vasto tells Charles V how he means to march the army out of the city, and that it cannot be kept without money. In London in 1529, du Bellay goes to see Wolsey after his fall."],
-  "letters": [{"slug": "raince", "doc": "residue1526"}, {"slug": "vasto1527", "doc": "no6"}, {"slug": "dubellay", "doc": "17oct1529"}]},
-
- {"id": "armada", "title": "The Armada years", "y0": 1586, "y1": 1589,
-  "text": ["The lines to London thicken as England and Spain move towards war, and France tears itself apart.",
-           "In Paris, Sir Edward Stafford's cipher runs name the plan to kill the King of Navarre. At Ostend in March 1588, Lord Cobham warns that the garrison is short of money and that Parma's new ditch to Sluys is nearly navigable for his boats. In August 1589 a letter from Rome carries the news that Henri III has been killed."],
-  "letters": [{"slug": "stafford1586", "doc": "R8503"}, {"slug": "harley287", "doc": "22mar"}, {"slug": "orbais", "doc": "no62"}]},
-
- {"id": "wallenstein", "title": "A nuncio at the Emperor's court", "y0": 1628, "y1": 1630,
-  "text": ["One route takes over the map around 1629: Vienna to Rome, in the middle of the Thirty Years' War.",
-           "The nuncio Giovanni Battista Pallotta reports on the Emperor's ministers, the dispute over Mantua and the Edict of Restitution. He also watches Wallenstein, who has gout and is holding back from Italy."],
-  "letters": [{"slug": "pallotto1629", "doc": "R290"}, {"slug": "pallotto1629", "doc": "R297"}]},
-
- {"id": "atlantic", "title": "Across the Atlantic", "y0": 1760, "y1": 1808, "view": "world",
-  "slugs": ["vaudreuil1760", "mercier1761", "mountflorence1801", "erving1807", "erving1807aug", "armstrong"],
-  "text": ["Here the map has to widen. In August 1760 the Governor of New France reports from Montréal on the eve of the capitulation: no powder, no food, and the British closing in.",
-           "A year later Martinique is ordering flour and beef for a siege. By 1801 the secrets run to Washington, with word from Paris that Spain has ceded Louisiana to France."],
-  "letters": [{"slug": "vaudreuil1760", "doc": "A"}, {"slug": "mercier1761", "doc": "C8A64-f1"}, {"slug": "mountflorence1801", "doc": "mountflorence1801"}, {"slug": "erving1807", "doc": "no21-24mar1807"}]},
-
- {"id": "tokyo", "title": "Telegrams to and from Tokyo", "y0": 1915, "y1": 1916, "view": "world",
-  "slugs": ["rosamonde1915", "sunyatsen", "huangxing", "chenmi1916", "gongmi1916", "rongmi1916"],
-  "text": ["Chinese revolutionaries in exile work the telegraph from Japan. Sun Yat-sen wires Soong Ching-ling in Shanghai, and even the love telegrams go into cipher.",
-           "The Japanese Foreign Ministry intercepts a telegram from Swatow to Sun's household and cannot read it. It reports that Sun's men recovered Swatow, and that Mo Qingyu then arrived with a large force and ordered them out."],
-  "letters": [{"slug": "rosamonde1915", "doc": "1915-B03050087600"}, {"slug": "sunyatsen", "doc": "swatow"}, {"slug": "huangxing", "doc": "reply"}]},
-
- {"id": "radio", "title": "The last arcs", "y0": 1917, "y1": 1942, "view": "world",
-  "slugs": ["bernstorff1917", "lejava1921", "voikov1921", "moscowmeteo1940", "orpo1942", "orpo1942jun"],
-  "text": ["In January 1917 Bernstorff warns Berlin from Washington that its memorandum on armed merchant ships could bring a break with the United States. In 1921 Moscow is wiring gold rubles to Berlin to pay for its orders.",
-           "The last arcs on the map are police radio. In June 1942 a message from Mogilev tells Himmler that the village of Borki was razed and its inhabitants killed. It survives in Bletchley Park's decrypt."],
-  "letters": [{"slug": "bernstorff1917", "doc": "tel205"}, {"slug": "lejava1921", "doc": "nr1196"}, {"slug": "orpo1942jun", "doc": "A115"}]}
+ {
+  "id": "schism",
+  "title": "A pope and a captain",
+  "y0": 1400,
+  "y1": 1413,
+  "text": [
+   "At the start of the fifteenth century two rival popes claim the Church, and princes and hired captains pick sides.",
+   "Follow three letters: one from a pope shut up in Avignon, one that brings a king’s offer to a captain, and one from a captain to that king."
+  ],
+  "steps": [
+   {
+    "slug": "benedict1399",
+    "doc": "Puig 1920 app. XXXV",
+    "date": "22 June 1400",
+    "head": "Kept here without leave",
+    "text": "Benedict XIII is besieged in Avignon. He writes to Francesc Climent, his agent in Barcelona, in Latin that keeps slipping into invented signs.",
+    "img": {
+     "src": "benedict1399_lead.jpg",
+     "alt": "Five lines of a letter in which Latin words alternate with strings of small invented signs",
+     "cap": "Lines from the last page. The signs begin at the end of the first line",
+     "credit": "S. Puig y Puig, Pedro de Luna (1920), p. 475, via Google Books"
+    },
+    "quote": "because, as you know our need, unless some other regard is had in future, we fear we shall fail altogether",
+    "src": "texts/plate475_en.md",
+    "after": "The pope wants the King of Aragon to share the cost of his embassies. The last cipher passage speaks of “these adversaries of ours, who keep us here without leave”.",
+    "whole": false
+   },
+   {
+    "slug": "siena12",
+    "doc": "R4790",
+    "date": "10 March 1413",
+    "head": "Pick a bride",
+    "text": "A man in Naples writes to the captain Sforza Attendolo. King Ladislaus has an offer for him, and it is not money.",
+    "img": {
+     "src": "siena12_letter.jpg",
+     "alt": "A sheet of small invented signs: fourteen full lines, with two short lines of signature below",
+     "cap": "The whole letter; the two short lines at the foot are the signature",
+     "credit": "Archivio di Stato di Siena, Concistoro 2308 fasc. 2 no. 12, via DECODE R4790"
+    },
+    "quote": "The lord King wants to give you whichever of the two you like",
+    "src": "translation_no12.txt",
+    "after": "Both are young women of the king’s house. One is described as “very beautiful and legitimate, eighteen years old”. The writer says he has already sent this offer three times."
+   },
+   {
+    "slug": "siena2023",
+    "doc": "R4808",
+    "date": "30 March 1413",
+    "head": "Even if it costs my head",
+    "text": "Three weeks later a captain in the king’s pay, most probably the same Sforza, writes to Ladislaus from Perugia. He has lost two hundred horses to a rival and has complained many times.",
+    "img": {
+     "src": "siena1421_no20.jpg",
+     "alt": "The top of a letter: one line in clear Latin, then lines of close-set cipher signs",
+     "cap": "The opening: a clear greeting to the king, then cipher",
+     "credit": "Archivio di Stato di Siena, Concistoro 2308 fasc. 2 no. 20, via DECODE R4808"
+    },
+    "quote": "I have resolved—even if I were certain that Your Royal Majesty would have my head cut off—to do to him, to the extent of my power, what he has wanted to do to me",
+    "src": "R4808_translation.txt",
+    "after": "He means to set out the next day. The enemy’s name is written as a single sign, probably Paolo Orsini, another captain."
+   }
+  ],
+  "end": {
+   "how": "Sebastián Puig y Puig, a canon of Barcelona, broke the pope’s cipher and printed the letters in 1920. He did not print the key, so it was rebuilt here from the one page he reproduced. George Lasry, working with the AI model Claude, read the two Italian letters in 2026 from the ciphertext alone.",
+   "open": [
+    11399,
+    8718
+   ]
+  }
+ },
+ {
+  "id": "sforza",
+  "title": "A duke begs his son-in-law",
+  "y0": 1446,
+  "y1": 1447,
+  "text": [
+   "Filippo Maria Visconti, Duke of Milan, has lost his army to Venice. The one captain who could save him is Francesco Sforza, who married his daughter and then fought against him.",
+   "Seven letters reach Sforza at Pesaro: three from the duke, one from Venice and three from Rome."
+  ],
+  "steps": [
+   {
+    "slug": "visconti1446",
+    "doc": "f110",
+    "date": "1 November 1446",
+    "head": "Not one crumb",
+    "text": "A kind letter from Sforza has changed the duke’s mind. First he admits what he had wanted until it came.",
+    "none": "We have no picture of this page here. It is a parchment slip written in cipher signs, like the next one.",
+    "quote": "we would rather suffer the Venetians to have our whole state than that you should have even one crumb of it",
+    "src": "texts/f110_en.md",
+    "after": "Now, he says, he has as much need of Sforza “as could be said”, and will never act against him again."
+   },
+   {
+    "slug": "visconti1446",
+    "doc": "f136",
+    "date": "29 November 1446",
+    "head": "Where are you?",
+    "text": "Four weeks later nothing has happened, except that Sforza’s men at Cremona have gone over to the enemy camp.",
+    "img": {
+     "src": "visconti1446_f136.jpg",
+     "alt": "A parchment slip with eleven lines of cipher signs",
+     "cap": "The whole slip",
+     "credit": "Bibliothèque nationale de France, italien 1583 f. 136, via DECODE R7907"
+    },
+    "quote": "it would be better and more honourable to win as one ought, than to keep us waiting and feed us hopes",
+    "src": "texts/f136_en.md",
+    "after": "Two days later he writes that he cannot hold out even until Christmas."
+   },
+   {
+    "slug": "contucio1446",
+    "doc": "R7911",
+    "date": "7 December 1446",
+    "head": "The other side",
+    "text": "Venice is Sforza’s ally and paymaster, and has plans for him. His envoy there, Contucio, puts part of what he hears into cipher.",
+    "img": {
+     "src": "contucio1446_lead.jpg",
+     "alt": "Three lines of a letter, mixing Italian words and cipher signs",
+     "cap": "The first cipher lines",
+     "credit": "Bibliothèque nationale de France, italien 1583 f. 148r, via DECODE R7911"
+    },
+    "quote": "And then they would want Your Lordship to be present in person at the destruction of the Duke of Milan.",
+    "src": "en.md",
+    "after": "“They” are the Venetians and Florentines, as Contucio understands them. They would also discuss making good Sforza’s losses. One code word in the letter is still unidentified."
+   },
+   {
+    "slug": "visconti1446",
+    "doc": "f8",
+    "date": "11 January 1447",
+    "head": "Send me a spy",
+    "text": "The duke now asks Sforza to plant a man at the ducal court. The man should pretend he has left Sforza’s service.",
+    "img": {
+     "src": "visconti1446_f8.jpg",
+     "alt": "A parchment slip filled edge to edge with cipher signs",
+     "cap": "The whole slip",
+     "credit": "Bibliothèque nationale de France, italien 1584 f. 8, via Gallica"
+    },
+    "quote": "Through him you will learn everything done here, since it is our intention that nothing be done without your consent.",
+    "src": "texts/f8_en.md",
+    "after": "Anyone will do, he adds, “even our greatest enemy”, so long as Sforza trusts him."
+   },
+   {
+    "slug": "barbavara1447",
+    "doc": "f49",
+    "date": "27 February 1447",
+    "head": "A pope dies out of spite",
+    "text": "Marcolino Barbavara has gone to Rome to find money for Sforza. He arrives to find Pope Eugenius IV dead.",
+    "none": "We have no picture of this page here. The next card shows a slip in the same cipher.",
+    "quote": "he has indeed wished to do as Your Lordship used to say: to die so as to do harm not only living but also dying",
+    "src": "texts/decipherments_18c_en.md",
+    "after": "Barbavara suggests that Sforza make a show of marching. It would “warm the minds of these priests” and make them readier to pay."
+   },
+   {
+    "slug": "barbavara1447",
+    "doc": "f69",
+    "date": "6 March 1447",
+    "head": "Habemus papam",
+    "text": "A week later he sends the shortest letter of the story.",
+    "img": {
+     "src": "barbavara1447_lead.jpg",
+     "alt": "A short slip: a greeting in clear Latin, then lines of cipher signs",
+     "cap": "The slip announcing the new pope",
+     "credit": "Bibliothèque nationale de France, italien 1584 f. 69, via Gallica"
+    },
+    "quote": "I firmly believe he will be a friend, and I shall soon strive to see proof of it in the matters entrusted to me.",
+    "src": "texts/decipherments_18c_en.md",
+    "after": "The new pope is Tommaso Parentucelli, Nicholas V. The letter says he was proclaimed “at this seventeenth hour or about”."
+   },
+   {
+    "slug": "barbavara1447",
+    "doc": "f75",
+    "date": "8 March 1447",
+    "head": "Beaten, not begged",
+    "text": "The new pope wants to make peace in Italy. King Alfonso of Aragon wants the Church to pay for Sforza’s troops first.",
+    "none": "We have no picture of this page here. It is in the same cipher as the slip before it.",
+    "quote": "priests are men to be beaten, not begged",
+    "src": "texts/decipherments_18c_en.md",
+    "after": "The words are King Alfonso’s, as Barbavara reports them. The duke died that August, on the 13th."
+   }
+  ],
+  "end": {
+   "how": "The duke’s slips and Contucio’s letter were each read with its own key; old copies of both keys survive among the Sforza papers in Milan. Most of the duke’s slips also have an old decipherment or copy to check against. Barbavara’s letters are read from clear copies, probably made in the eighteenth century, that are filed beside them.",
+   "open": [
+    1308
+   ]
+  }
+ },
+ {
+  "id": "ferrara",
+  "title": "Hungary and the War of Ferrara",
+  "y0": 1482,
+  "y1": 1482,
+  "text": [
+   "In 1482 Venice goes to war with Ferrara. The Duchess of Ferrara has a sister who is Queen of Hungary.",
+   "Follow five letters from Pozsony, today’s Bratislava, as the two sides bid for King Matthias."
+  ],
+  "steps": [
+   {
+    "slug": "beatrice1482",
+    "doc": "R1140",
+    "date": "31 May 1482",
+    "head": "Ten thousand Swiss",
+    "text": "Queen Beatrice writes to her sister Eleonora in Ferrara. The road is dangerous, she says, so she will come straight to the point.",
+    "img": {
+     "src": "beatrice1482_print.jpg",
+     "alt": "A printed page of Italian with many passages in italics",
+     "cap": "The letter as printed in 1877, not the original; the words that were in cipher are in italics",
+     "credit": "Magyar Diplomácziai Emlékek III (1877), p. 13, via MTAK REAL-EOD"
+    },
+    "quote": "he will bring it about that by the end of the month of August there will be sixteen thousand fighting men in the territories of Brescia and Verona against the Venetians: ten thousand Swiss and six thousand horse",
+    "src": "readings/R1140_en.md",
+    "after": "The price is a hundred thousand ducats, sent to Milan. The king will not openly declare himself an enemy of Venice until he is let into the league."
+   },
+   {
+    "slug": "beatrice1482",
+    "doc": "R1156",
+    "date": "1 June 1482",
+    "head": "A hundred hussars",
+    "text": "The next day the king himself writes to the Duke of Ferrara. He wants to send help at once, and has a practical problem.",
+    "img": {
+     "src": "matthias1482_statuimus_lines.jpg",
+     "alt": "Lines of Latin handwriting with runs of invented signs between the words",
+     "cap": "The lines about the five hundred horse: clear Latin with cipher between",
+     "credit": "Archivio di Stato di Modena, Carteggio principi esteri 1622, via DECODE R1156"
+    },
+    "quote": "five hundred picked horse, among whom there would be a hundred hussars, that is, men of light armour, who are worth more than the others",
+    "src": "matthias1482/texts/R1156_en.md",
+    "after": "There is no safe road. The horsemen would have to cross the lands of the Emperor, with whom Matthias is in conflict, and those of Venice.",
+    "who": true
+   },
+   {
+    "slug": "beatrice1482",
+    "doc": "R1141",
+    "date": "8 June 1482",
+    "head": "To save a groat",
+    "text": "A week later the queen has had a letter from Ferrara that upset her. She has told her husband, who puts part of the blame on the league.",
+    "none": "We have no picture of this page here. It is in the same cipher as the king’s letter.",
+    "quote": "he rightly says that so it usually happens to misers, who to save a groat lose the ducat",
+    "src": "readings/R1141_en.md",
+    "after": "Matthias wants deeds, not talks. Otherwise, he says, it is a game “that always returns to the beginning”."
+   },
+   {
+    "slug": "sadoleto1482",
+    "doc": "R1101",
+    "date": "15 July 1482",
+    "head": "Never another chance",
+    "text": "The money is still lacking. Ferrara’s envoy, Nicolò Sadoleto, reports how the king was begged to join the war.",
+    "none": "We have no picture of this page here. The next card shows the envoy’s cipher.",
+    "quote": "not let this opportunity pass, which never was, nor perhaps will be, again",
+    "src": "R1101_en.md",
+    "after": "The aim was to humble Venice “once and for all”.",
+    "whole": false
+   },
+   {
+    "slug": "sadoleto1482",
+    "doc": "R1102",
+    "date": "16 July 1482",
+    "head": "The Venetian offer",
+    "text": "The next day Sadoleto passes on something he learned “in great secrecy”. Venice has made the king an offer of its own.",
+    "img": {
+     "src": "sadoleto1482_lead.jpg",
+     "alt": "Seven lines of invented cipher signs on stained paper",
+     "cap": "The seven lines that begin the report of the offer",
+     "credit": "Archivio di Stato di Modena, via DECODE R1102"
+    },
+    "quote": "wanted his son (he is a bastard) as their captain of the fleet at sea, and wished to give him a hundred thousand ducats every year",
+    "src": "R1102_en.md",
+    "after": "Venice also offers its friendship and the island of Veglia, now Krk. The sum is the one Beatrice had asked of the league, but paid every year.",
+    "whole": false
+   }
+  ],
+  "end": {
+   "how": "The queen’s and king’s letters were deciphered at the time and printed in the nineteenth century; their key was rebuilt from those texts. Sadoleto’s cipher was worked out from clear copies of two of his letters, and is still only partly read.",
+   "open": [
+    4454,
+    2562,
+    11371
+   ]
+  }
+ },
+ {
+  "id": "clement",
+  "title": "Rome in the Italian Wars",
+  "y0": 1522,
+  "y1": 1529,
+  "text": [
+   "Giulio de’ Medici becomes Pope Clement VII in 1523, caught between the Emperor Charles V and King Francis I of France.",
+   "Seven letters, by seven writers in seven ciphers, follow his story from Florence to Rome, Genoa and Spain, and end in London."
+  ],
+  "steps": [
+   {
+    "slug": "medici733",
+    "doc": "MAP137-733",
+    "date": "14 May 1522",
+    "head": "Nothing in writing",
+    "text": "Giulio is still a cardinal in Florence. An envoy of Ascanio Colonna has offered him help against one enemy, then a turn against the Duke of Urbino.",
+    "img": {
+     "src": "medici733_cipher.jpg",
+     "alt": "Three lines of heavy cipher signs on dark, worn paper",
+     "cap": "Three lines from the back of the sheet",
+     "credit": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 733"
+    },
+    "quote": "The man in question wanted us to give him the whole thing in writing. We did not think it right to do so.",
+    "src": "prinz_2026-12-17/Reading.md",
+    "after": "He will not betray the duke, he says. His answer to Ascanio will go “by another route”."
+   },
+   {
+    "slug": "raince",
+    "doc": "residue1526",
+    "date": "20 November 1526",
+    "head": "Sighing so deeply",
+    "text": "Giulio is now Pope Clement VII. Two months after the Colonna raided the Vatican, he sends for the French agent, Nicolas Raince.",
+    "img": {
+     "src": "raince_p30_lines.jpg",
+     "alt": "Three lines of small, evenly spaced cipher signs",
+     "cap": "Lines from Raince’s letter of 13 May 1526, in the same cipher",
+     "credit": "Bibliothèque nationale de France, fr. 2984 p. 30, via Gallica"
+    },
+    "quote": "He wished for death, and spoke in such a way, sighing so deeply, that there is no heart so hard that it would not have felt the greatest compassion in the world.",
+    "src": "dudout/reading.md",
+    "after": "He fears he may have to abandon Rome and flee. By the time France thinks of answering, he says, he may no longer be there."
+   },
+   {
+    "slug": "lannoy1527",
+    "doc": "Estense Campori Soria cc. 9-12",
+    "date": "7 March 1527",
+    "head": "Do not wake them",
+    "text": "Lope de Soria, the Emperor’s man in Genoa, warns the viceroy of Naples. A few citizens are talking of making the city neutral.",
+    "img": {
+     "src": "lannoy1527_10r.jpg",
+     "alt": "One line of Spanish followed by five lines of figures, angles, boxes and three-letter groups",
+     "cap": "Lines from the second leaf: Spanish, then cipher",
+     "credit": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, via Lodovico Media Library (CC BY-NC-SA)"
+    },
+    "quote": "it is not necessary to talk about it, so as not to wake anyone who might be asleep",
+    "src": "reading_en.md",
+    "after": "He will hinder the plan, but doubts he can stop it “if our affairs do not prosper”."
+   },
+   {
+    "slug": "ghinucci1527",
+    "doc": "worcester-R8613",
+    "date": "22 July 1527",
+    "head": "Three millions",
+    "text": "In May 1527 the Emperor’s troops sacked Rome, and the pope is now a prisoner. Girolamo Ghinucci, an Italian who is Bishop of Worcester, writes to Cardinal Wolsey from the Emperor’s court.",
+    "img": {
+     "src": "ghinucci1527_lead.jpg",
+     "alt": "The head of a letter with a date in Latin and one line of cipher signs",
+     "cap": "The top of the page, marked as a duplicate of 22 July 1527, and the first line of cipher. The large “1529” is a binder’s mistake",
+     "credit": "British Library, Cotton MS Vespasian C IV f. 363r, via DECODE R8613"
+    },
+    "quote": "they may draw the King’s Majesty to themselves, so that at least they may separate him from the King of the French",
+    "src": "R8613_en.md",
+    "after": "The king is Henry VIII, and “they” are the Emperor’s side: this is what they hope. Ghinucci has also been told that the French offered three millions; he doubts it at first."
+   },
+   {
+    "slug": "vasto1527",
+    "doc": "no6",
+    "date": "Early December 1527",
+    "head": "An army with no pay",
+    "text": "Terms have been agreed for the pope’s release. The Marquis del Vasto tells Charles V where he would march the army next.",
+    "img": {
+     "src": "vasto1527_f16v_cipher.jpg",
+     "alt": "A page with two lines of Spanish at the top and then lines of cipher in letter-like groups",
+     "cap": "Clear Spanish at the top, then the first cipher lines",
+     "credit": "Bibliothèque nationale de France, fr. 3022 f. 16v, via Gallica"
+    },
+    "quote": "the army cannot in future be sustained in this way",
+    "src": "texts/no6_en.md",
+    "after": "He writes of “so many wants” and “so many miseries” in the army. His plan would secure Siena, threaten Florence and take Perugia, “a very rich and very populous land”."
+   },
+   {
+    "slug": "gramont1529",
+    "doc": "gramont1529",
+    "date": "11 October 1529",
+    "head": "The pope plays sick",
+    "text": "The French ambassador, Gabriel de Gramont, reports that Clement is secretly on France’s side. The pope is ready to stall, and to put on an act.",
+    "img": {
+     "src": "gramont1529_f45r_head.jpg",
+     "alt": "The first page of a letter: two lines of French and then line after line of cipher signs",
+     "cap": "The opening in French, then cipher that runs over six pages",
+     "credit": "Bibliothèque nationale de France, fr. 3091 f. 45r, via Gallica"
+    },
+    "quote": "he had begun to play the sick man while waiting for news of Monsieur the Admiral",
+    "src": "fr3091_no23_gramont_en.md",
+    "after": "The pope has also had a dream that frightens him. Gramont encloses it, and asks that only the king, his mother and those they choose should know."
+   },
+   {
+    "slug": "dubellay",
+    "doc": "17oct1529",
+    "date": "17 October 1529",
+    "head": "Wolsey in his troubles",
+    "text": "In London, the French ambassador Jean du Bellay visits Cardinal Wolsey, who is falling from power.",
+    "img": {
+     "src": "dubellay_lead.jpg",
+     "alt": "Eight lines of drawn cipher signs in a French letter",
+     "cap": "Cipher lines from du Bellay’s letter of 16 June 1529",
+     "credit": "Bibliothèque nationale de France, fr. 3078 p. 21, via DECODE R3688"
+    },
+    "quote": "he wept much and begged that the King and Madame would be pleased to have pity on him",
+    "src": "texts/17oct1529_en.md",
+    "after": "The king here is Francis I, and Madame his mother. Wolsey, du Bellay writes, “is ready to give up everything down to his shirt”."
+   }
+  ],
+  "end": {
+   "how": "The Medici cipher and Soria’s were broken from the ciphertext alone, the first by a contributor who signs as prinz, working with an AI model. Brice Dudout read Raince’s letter with a key rebuilt by Satoshi Tomokiyo. Gramont’s and del Vasto’s were read with keys rebuilt by George Lasry. Ghinucci’s key came from letters of his that were deciphered at the time. Du Bellay’s letter has been in print since 1688.",
+   "open": [
+    1107,
+    614,
+    4688
+   ]
+  }
+ },
+ {
+  "id": "armada",
+  "title": "The Armada years",
+  "y0": 1586,
+  "y1": 1589,
+  "text": [
+   "Between 1586 and 1589 England and Spain are at war, and France loses first a duke and then its king.",
+   "Follow six letters through it. Each was written partly or wholly in cipher."
+  ],
+  "steps": [
+   {
+    "slug": "stafford1586",
+    "doc": "R8503",
+    "date": "19 September 1586",
+    "head": "A plot against two princes",
+    "who": true,
+    "text": "Sir Edward Stafford, Elizabeth’s ambassador in Paris, writes to Walsingham in plain English, with four short runs in cipher. This one says what a band of men has been sent to do.",
+    "img": {
+     "src": "stafford1586_f74v_lines.jpg",
+     "at": 0.75,
+     "alt": "Lines of a letter in ink, with short runs of cipher signs and the meaning written above them",
+     "cap": "The answers are written above the signs",
+     "credit": "British Library, Harley MS 1582 f. 74v, via DECODE R8503"
+    },
+    "quote": "kill him and the Prince of Condé",
+    "src": "NOTES.md",
+    "after": "“Him” is number 47 in the cipher: the King of Navarre. Some of the men, Stafford writes, belong to the guard of number 74, the Duke of Guise. The words above the signs were added when the letter was deciphered at the time."
+   },
+   {
+    "slug": "needham1587",
+    "doc": "f39",
+    "date": "28 July 1587",
+    "head": "Blind before Sluys",
+    "text": "Francis Needham is with the Earl of Leicester, who came to relieve the besieged town of Sluys. His signs are boxes and corners, with dots to tell the letters apart. He uses them to admit how little the English knew.",
+    "img": {
+     "src": "needham1587_lead.jpg",
+     "at": 0.6,
+     "alt": "Lines of handwriting broken by rows of box and corner shaped signs with dots",
+     "cap": "The long run of signs is the passage below",
+     "credit": "British Library, Harley MS 287 f. 39v, via DECODE R8479"
+    },
+    "quote": "knewe not whether there was any bridge or not, or whether there were any at the chanel",
+    "src": "NOTES.md",
+    "after": "The channel, he goes on, was blocked in some way with hoys and flyboats fastened with chains; the verb itself is not fully read."
+   },
+   {
+    "slug": "harley287",
+    "doc": "22mar",
+    "date": "22 March 1588",
+    "head": "Not one spy",
+    "who": true,
+    "text": "Lord Cobham is at Ostend, one of the commissioners Elizabeth has sent to treat for peace. Around him the Duke of Parma is strengthening his garrisons. Cobham puts his fears in cipher.",
+    "img": {
+     "src": "harley287_lead.jpg",
+     "alt": "The top of a letter dated Ostend, 22 March 1587/8, half in English words and half in cipher signs",
+     "cap": "The opening of the page; the passage below comes further down it",
+     "credit": "British Library, Harley MS 287 f. 70v, via DECODE R8483"
+    },
+    "quote": "My greatest grief is that in all this town I am not furnished of any one spy to employ abroad for the more certainty of the enemy’s proceedings",
+    "src": "READING.md",
+    "after": "The same letter warns that Parma’s new ditch from Ghent to Sluys will be ready for his boats within fifteen days."
+   },
+   {
+    "slug": "morosini1588",
+    "doc": "meister40-set",
+    "date": "23 December 1588",
+    "head": "Murder at Blois",
+    "who": true,
+    "whole": false,
+    "text": "The papal legate, Cardinal Morosini, reports to Rome on the day it happens. The page is nothing but figures, run together without a break.",
+    "img": {
+     "src": "morosini1588_lead.jpg",
+     "alt": "A page of unbroken lines of figures, headed 23 December",
+     "cap": "The first page of the despatch",
+     "credit": "Archivio Apostolico Vaticano, Francia 22 f. 308r, via DECODE R43"
+    },
+    "quote": "as soon as he entered the chamber he was seized by two men from the side and thrown down by others with many dagger blows, after making a great defence in vain with his hands and his teeth, without ever being able to put his hand to his sword",
+    "src": "texts/R43_en.md",
+    "after": "The dead man is the Duke of Guise, killed on the order of King Henri III. “I did not know what to answer,” the legate writes, “being left half dead by this news.”"
+   },
+   {
+    "slug": "orbais",
+    "doc": "no62",
+    "date": "23 August 1589",
+    "head": "The news reaches Rome",
+    "text": "A secretary who signs himself Baron writes from Rome to the abbé d’Orbais, an envoy of the Catholic League. His great news is in plain French: a letter from Paris says that “the King has been killed”. The cipher hides something smaller.",
+    "img": {
+     "src": "orbais_f126v_depeschera.jpg",
+     "alt": "Two lines of French handwriting ending in short groups of cipher signs",
+     "cap": "French words, then a run of signs",
+     "credit": "Bibliothèque nationale de France, fr. 3413 f. 126v, via Gallica"
+    },
+    "quote": "The judgements of God are very deep and inscrutable. [Ƃ] will dispatch [ʃ] the dean within two days.",
+    "src": "texts/no62_en.md",
+    "after": "The two signs in brackets are still unexplained. The Paris letter blames the King of Navarre for the killing. That is what Rome was told, and it was wrong: the killer was a friar, Jacques Clément."
+   },
+   {
+    "slug": "mendoza1589",
+    "doc": "A_f10",
+    "date": "7 September 1589",
+    "head": "A castle for the taking?",
+    "who": true,
+    "text": "Philip II writes in cipher to Mendoza, his ambassador in France. Smuggled papers, probably from England, name the governor of a castle at the mouth of a harbour.",
+    "img": {
+     "src": "mendoza1589_f10.jpg",
+     "alt": "Seven lines of figures mixed with short code words such as tum, san, bor and pur",
+     "cap": "Part of the letter as sent",
+     "credit": "Bibliothèque nationale de France, fr. 3641 f. 10, via Gallica"
+    },
+    "quote": "would be [fru] that he would like to do me some service by handing over to me what he has in his charge, if I conducted some negotiation with him",
+    "src": "texts/A_en.md",
+    "after": "The code word “fru” is still unread; it may mean “possible”. The harbour is spelled “Premua”, perhaps Plymouth. Philip asks Mendoza to report whatever he has learned."
+   }
+  ],
+  "end": {
+   "how": "Stafford’s and Philip’s letters were deciphered at the time, though a few of Philip’s code words are still unread. Needham’s signs were worked out here from a few glossed words, and Cobham’s from the plain text around them. Morosini’s despatch was read with a published key. Baron’s was read with a partial table by S. Tomokiyo, filled out here from a deciphered letter of 1586.",
+   "open": [
+    959,
+    4014,
+    949
+   ]
+  }
+ },
+ {
+  "id": "wallenstein",
+  "title": "The general who trusted the stars",
+  "y0": 1629,
+  "y1": 1630,
+  "marks": [
+   "Mantua"
+  ],
+  "text": [
+   "In 1629, in the middle of the Thirty Years’ War, France and the Emperor quarrel over who shall inherit Mantua. Wallenstein, the Emperor’s general, is expected to march into Italy.",
+   "Four of these six letters are from Giovanni Battista Pallotto, the pope’s nuncio in Vienna, who is trying to find out whether he will."
+  ],
+  "steps": [
+   {
+    "slug": "pallotto1629",
+    "doc": "R290",
+    "date": "10 August 1629",
+    "head": "France must leave first",
+    "text": "Pallotto presses the Emperor’s chief minister, Prince Eggenberg, to negotiate over Mantua.",
+    "img": {
+     "src": "pallotto1629_lead.jpg",
+     "alt": "A page headed Vienna, 4 August, followed by unbroken lines of figures",
+     "cap": "The first page of Pallotto’s despatch of 4 August, in the same cipher",
+     "credit": "Biblioteca Apostolica Vaticana, Barb.lat. 6960 p. 5"
+    },
+    "quote": "His Majesty is utterly resolved not to admit negotiation of any kind unless the King of France first leaves the posts he occupies in Italy",
+    "src": "texts/R290_en.md",
+    "after": "The French envoy has left “very ill satisfied”. Wallenstein is being urged to hurry, but is said to be held up by a touch of gout.",
+    "marks": [
+     "Mantua"
+    ]
+   },
+   {
+    "slug": "pallotto1629",
+    "doc": "R297",
+    "date": "25 August 1629",
+    "head": "Not without money",
+    "text": "The latest news puts Wallenstein at Halberstadt, waiting. Pallotto has heard why.",
+    "cipher": {
+     "text": "7 4 8 0 6 6 6 2 5 5 0 7 7 9 0 8 4 9 7 1 1 5 6 1 4 6 3 1 1 3 3 9 0 1 3 5 3 6 9 0 6 9 3 2",
+     "src": "decode/R297.txt",
+     "cap": "Figures from the start of the despatch",
+     "credit": "Biblioteca Apostolica Vaticana, Barb.lat. 6960, figures from DECODE"
+    },
+    "quote": "he is holding back, resolved not to march into that province with the bulk of the army, and much less in person, unless he has a provision of money, victuals and munitions of war",
+    "src": "texts/R297_en.md",
+    "after": "The Spanish, Pallotto adds, do not want to see him or any other great commander enter Italy with a large army."
+   },
+   {
+    "slug": "pallotto1629",
+    "doc": "R305",
+    "date": "1 September 1629",
+    "head": "With the sword",
+    "text": "Pallotto tries Eggenberg again, in a long conversation. The prince will not move until the French do.",
+    "cipher": {
+     "text": "6 7 8 0 6 2 9 8 6 6 0 6 2 9 9 9 7 0 8 6 9 2 3 3 2 7 0 3 6 4 3 0 7 8 4 7 1 6 0 9 2 4 5 0",
+     "src": "decode/R305.txt",
+     "cap": "Figures from the start of the despatch",
+     "credit": "Biblioteca Apostolica Vaticana, Barb.lat. 6960, figures from DECODE"
+    },
+    "quote": "when His Majesty gives the sentence, it will be seen that he does not give it for fear of the King, and if there is difficulty in carrying it out, it will be carried out with the sword",
+    "src": "texts/R305_en.md",
+    "after": "If France stays, he says, Wallenstein will be sent in. Yet Wallenstein “seems to be in no great hurry now”."
+   },
+   {
+    "slug": "zobel1629",
+    "doc": "tkua-frankrig-b31-241",
+    "date": "20 September 1629",
+    "head": "The view from Paris",
+    "text": "Johan Zobel looks after Danish business in Paris. Wallenstein has been given Mecklenburg, on Denmark’s doorstep, and Zobel hides the word in numbers.",
+    "img": {
+     "src": "zobel1629_lead.jpg",
+     "alt": "A page of German handwriting with short runs of numbers in place of some words",
+     "cap": "German with numbers for the secret words",
+     "credit": "Rigsarkivet, Copenhagen, TKUA Frankrig B.31, image 241, via Arkivalieronline"
+    },
+    "quote": "the INVESTITURE of WALLENSTEIN with MECKLENBURG cannot be pleasing to His Majesty",
+    "src": "translation.md",
+    "after": "Capitals mark the words that were in cipher. “His Majesty” is Christian IV of Denmark."
+   },
+   {
+    "slug": "pallotto1629",
+    "doc": "R310",
+    "date": "22 September 1629",
+    "head": "Like one who goes to execution",
+    "text": "A vicar general of the imperial army, whom Wallenstein takes for a great astrologer, has written to Pallotto. From other sources Pallotto hears how the general feels about Italy.",
+    "cipher": {
+     "text": "5 5 7 0 8 3 6 5 0 3 2 9 0 0 6 2 5 2 0 8 9 7 1 7 7 5 1 1 6 4 3 5 5 0 6 2 2 9 2 0 8 5 4 8",
+     "src": "decode/R310.txt",
+     "cap": "Figures from the start of the despatch",
+     "credit": "Biblioteca Apostolica Vaticana, Barb.lat. 6960, figures from DECODE"
+    },
+    "quote": "he will not go unless forced, and like one who goes to execution",
+    "src": "texts/R310_en.md",
+    "after": "Wallenstein believes, by astrology, that Italy would turn out badly for him. He also fears that the King of Sweden will come into the Empire."
+   },
+   {
+    "slug": "santacruz1630",
+    "doc": "santa-cruz-c50-d213",
+    "date": "6 December 1630",
+    "head": "A young man called Mazarini",
+    "text": "A year later armies stand face to face at Casale, west of Mantua. A papal envoy steps out from the French side with a proposal. In Madrid, Philip IV answers his governor of Milan.",
+    "none": "We have no picture of this page here. The letter fills seven pages and is listed as “not deciphered”.",
+    "quote": "Giulio Mazarini then came out of the French army to propose the means of peace you report",
+    "src": "translation.md",
+    "after": "The king approves the agreement, and orders a secret inquiry into why his own army was so badly supplied. Mazarini later governed France as Cardinal Mazarin.",
+    "marks": [
+     "Mantua"
+    ]
+   }
+  ],
+  "end": {
+   "how": "Part of Pallotto’s correspondence was printed in 1897 from the decipherments made in Rome. The rest is read here with a key that Norbert Biermann and Thomas Bosbach recovered from a sister volume; George Lasry saw that it fits this one too. Malcolm McBratney worked out Zobel’s numbers from the letter itself. Brice Dudout read Philip IV’s letter with a key rebuilt from other texts.",
+   "open": [
+    2291,
+    2293,
+    2294
+   ]
+  }
+ },
+ {
+  "id": "atlantic",
+  "title": "Across the Atlantic",
+  "y0": 1760,
+  "y1": 1807,
+  "view": "world",
+  "text": [
+   "Here the map has to widen. Between 1760 and 1807 France loses Canada, America becomes independent, and Louisiana changes hands.",
+   "Seven letters carry the secrets of those years across the ocean."
+  ],
+  "steps": [
+   {
+    "slug": "vaudreuil1760",
+    "doc": "A",
+    "date": "13 August 1760",
+    "head": "Outnumbered on every side",
+    "text": "The Governor of New France, the Marquis de Vaudreuil, keeps for cipher “the particulars which it would be dangerous for the enemy to learn”.",
+    "img": {
+     "src": "vaudreuil1760_lead.jpg",
+     "alt": "Five lines of numbers separated by dots",
+     "cap": "Numbers from the letter, with an added line squeezed in above the third",
+     "credit": "Archives nationales d’outre-mer, COL C11A 105 f. 150v, via Library and Archives Canada"
+    },
+    "quote": "The smallest of the enemy’s armies will vastly outweigh all our forces combined.",
+    "src": "reading_en.md",
+    "after": "Montréal surrendered less than four weeks later, on 8 September 1760."
+   },
+   {
+    "slug": "mercier1761",
+    "doc": "C8A64-f1",
+    "date": "12 June 1761",
+    "head": "Flour for a siege",
+    "text": "A year later it is Martinique’s turn to wait. The governor and the intendant have asked neutral Saint Eustatius for flour and beef.",
+    "img": {
+     "src": "mercier1761_cipher.jpg",
+     "alt": "Five lines of numbers with the name Choiseul left in clear",
+     "cap": "The first coded lines, with Choiseul’s name in clear",
+     "credit": "Archives nationales d’outre-mer, COL C8A 64 f. 1, via ANOM"
+    },
+    "quote": "we must believe that we shall be attacked, and vigorously; we must calculate the consumption carefully",
+    "src": "translation.txt",
+    "after": "They reckon on at least ten thousand to feed, “whites as well as blacks”. About half the words in cipher can be read so far."
+   },
+   {
+    "slug": "dumas1777",
+    "doc": "1776-05-14",
+    "date": "14 May to 6 June 1776",
+    "head": "What France will not say aloud",
+    "text": "Charles Dumas is the secret agent of the American Congress in the Netherlands. He has asked a French minister for the King’s mediation or, failing that, an alliance. The minister answers for the King.",
+    "cipher": {
+     "text": "198 210 165 95 183 213 23 199 173 164 289",
+     "src": "transcriptions/reconciled/1776-05-14.txt",
+     "cap": "The first line of numbers",
+     "credit": "US National Archives, RG 360, Papers of the Continental Congress, item 93 vol. 1"
+    },
+    "quote": "So as long as France is not at war with the English, he will not ally himself against them with the colonies",
+    "src": "letters/1776-05-14_B_en.txt",
+    "after": "But Americans are as free as any other Englishman to buy arms in France “as merchandise”, the minister adds. The colonies declared independence a month later."
+   },
+   {
+    "slug": "dumas1777",
+    "doc": "1777-09-25",
+    "date": "25 September 1777",
+    "head": "Packet L",
+    "text": "Dumas marks his packets to Congress with letters of the alphabet. This one is R.",
+    "img": {
+     "src": "dumas1777_bare.jpg",
+     "alt": "The end of a letter, and below it three lines of numbers",
+     "cap": "The numbers after the end of the letter, with no decipherment written over them",
+     "credit": "US National Archives, RG 360, Papers of the Continental Congress, item 93 vol. 1, image 108"
+    },
+    "quote": "Packet L is in the captured ship.",
+    "src": "letters/1777-09-25_R_and_1777-10-14_S_en.txt",
+    "after": "He repeats the sentence three weeks later. That time it follows the story of a Dutch ship taken by the English in the Channel."
+   },
+   {
+    "slug": "mountflorence1801",
+    "doc": "mountflorence1801",
+    "date": "18 March 1801",
+    "head": "Not Florida",
+    "text": "James Mountflorence, an American in Paris, has news for the Secretary of State. He puts only the vital words into code.",
+    "img": {
+     "src": "mountflorence1801_lead.jpg",
+     "alt": "A letter in English with groups of numbers in the first paragraph",
+     "cap": "The letter, with the coded words in its first paragraph",
+     "credit": "US National Archives, RG 59, Despatches from US Consuls in Paris, T1 roll 1, frame 0097"
+    },
+    "quote": "Spain has ceded to France, not Florida, but[?] the[?] Mississippi[?], with all its Dependencies.",
+    "src": "reading.txt",
+    "after": "That means Louisiana. The United States bought it from France in 1803. The words marked [?] are the least sure. The letter was addressed to John Marshall; by the time it arrived, James Madison had his post."
+   },
+   {
+    "slug": "erving1807",
+    "doc": "no21-24mar1807",
+    "date": "24 March 1807",
+    "head": "Hanover for Gibraltar",
+    "text": "George Erving, the American chargé in Madrid, hears of a secret talk at a private house. Spain’s chief minister, Godoy, came to it wrapped in his cloak. Napoleon has offered Godoy a German state of his own.",
+    "img": {
+     "src": "erving1807_hanover.jpg",
+     "alt": "Lines of numbers with words such as Hanover and Gibraltar written between them",
+     "cap": "The code, with Madison’s own decoding between the lines",
+     "credit": "US National Archives, RG 59, M31 reel 12, frame 0285"
+    },
+    "quote": "to be able to make a separate peace with England & to exchange Hanover for Giblartar",
+    "src": "founders_marked.txt",
+    "after": "That is what Godoy hopes to do with it. Erving calls the project a “manifest absurdity”, and thinks Napoleon’s offer “is not one of friendship”."
+   },
+   {
+    "slug": "erving1807aug",
+    "doc": "no24-10aug1807",
+    "date": "10 August 1807",
+    "head": "Deceived and furious",
+    "text": "Napoleon has made peace in the north and no longer needs Spain’s troops. Godoy has paid for Hanover, and Hanover is going to someone else.",
+    "img": {
+     "src": "erving1807aug_lead.jpg",
+     "alt": "The first page of a letter marked Duplicate, with some groups of numbers",
+     "cap": "The first page, marked as written in “Mr Pinkneys Cypher”",
+     "credit": "US National Archives, RG 59, M31 reel 12, frame 0362"
+    },
+    "quote": "THE PRINCE does NOT THINK so; he believes that he has been DECEIVED AND is FURIOUS",
+    "src": "reading.txt",
+    "after": "Capitals mark the words that were in code. Erving also reports that the plan “of invading Portugal” is now seriously renewed. French troops entered Lisbon that November."
+   }
+  ],
+  "end": {
+   "how": "Vaudreuil’s letter was read with a code table of 1757, and Martinique’s from words deciphered at the time in letters like it. Dumas’s method is known: he numbered the letters of a printed text. Mountflorence’s code was recovered here from the two sentences alone. Madison himself decoded Erving’s letter of March. The August duplicate has no decoding on it, but the letter is in print decoded, and Feyseel Nur rebuilt the code by matching the two.",
+   "open": [
+    829,
+    830,
+    11548
+   ]
+  },
+  "slugs": [
+   "vaudreuil1760",
+   "mercier1761",
+   "dumas1777",
+   "mountflorence1801",
+   "erving1807",
+   "erving1807aug"
+  ]
+ },
+ {
+  "id": "tokyo",
+  "title": "Telegrams to and from Tokyo",
+  "y0": 1915,
+  "y1": 1916,
+  "view": "world",
+  "text": [
+   "Sun Yat-sen and other Chinese revolutionaries are in exile in Japan. They work by telegraph, and the Japanese authorities keep copies.",
+   "Six telegrams run from a love affair to the fall of a would-be emperor."
+  ],
+  "steps": [
+   {
+    "slug": "rosamonde1915",
+    "doc": "1915-B03050087600",
+    "date": "26 February 1915",
+    "head": "Our souls are mingled",
+    "text": "A telegram from Tokyo goes to “Laisaosang” in Shanghai. The sender appears to be Sun Yat-sen, and the reader Soong Ching-ling. She has another suitor, called Yung.",
+    "img": {
+     "src": "rosamonde1915_lead.jpg",
+     "alt": "A Japanese telegraph form in English, filled in with ten-letter nonsense words",
+     "cap": "The telegram form: twelve cipher words",
+     "credit": "Diplomatic Archives of the Ministry of Foreign Affairs of Japan, JACAR B03050087600, via Brice Dudout’s Wenmi"
+    },
+    "quote": "Whenever ye see Yung you inflict torture upon me",
+    "src": "texts/readings_dudout.md",
+    "after": "The telegram is in English under the cipher. It goes on: “our souls are mingled into one. You can’t escape.”"
+   },
+   {
+    "slug": "rosamonde1915",
+    "doc": "1915-B03050087600",
+    "date": "11 March 1915",
+    "head": "They can guess",
+    "text": "Two weeks later he is worried about something else.",
+    "none": "We have no picture of this telegram here. It is in the same cipher as the one before.",
+    "quote": "Reply by cipher. Must write it at home, never do it in office, for they see. You don’t use code book, so they can get our secrets by guessing.",
+    "src": "texts/readings_dudout.md",
+    "after": "He was right that it could be guessed: with no key, it was broken from the telegrams themselves. Sun and Soong Ching-ling married that October."
+   },
+   {
+    "slug": "sunyatsen",
+    "doc": "swatow",
+    "date": "3 April 1916",
+    "head": "Ordered out",
+    "text": "Yuan Shikai has tried to make himself emperor, and the south is in revolt. A telegram signed Tanaka reaches Sun’s household from Swatow. Japan’s Foreign Ministry gets a copy and cannot read it.",
+    "img": {
+     "src": "sunyatsen_telegram.png",
+     "alt": "A telegraph form addressed to Rosamonde, Tokio, filled in with ten-letter invented words",
+     "cap": "The first sheet of the telegram, addressed to “Rosamonde Tokio”",
+     "credit": "Diplomatic Archives of the Ministry of Foreign Affairs of Japan, JACAR B03050738800"
+    },
+    "quote": "Our army too has recovered Swatow. Afterwards Mo came with a large body of troops and ordered us out of the garrison headquarters.",
+    "src": "texts/swatow_en.md",
+    "after": "Mo Qingyu had just declared the nearby city of Chaozhou independent. Sun’s men are weak, the telegram says, but are holding on for the time being."
+   },
+   {
+    "slug": "huangxing",
+    "doc": "reply",
+    "date": "25 May 1916",
+    "head": "Wire me first",
+    "text": "Huang Xing, another leader of the revolution, has arrived in Japan. Six men in the south have wired him their plans, and he answers.",
+    "img": {
+     "src": "huangxing_telegram.png",
+     "alt": "A telegraph form filled with typed groups of Latin letters",
+     "cap": "The telegram as handed in",
+     "credit": "Diplomatic Archives of the Ministry of Foreign Affairs of Japan, JACAR B03050731500"
+    },
+    "quote": "On what day does Xingyan cross east? I hope he sets out soon; wire me first.",
+    "src": "texts/reply_en.md",
+    "after": "Xingyan is Zhang Shizhao, who was to bring a report in person. Huang calls all six men “brothers”.",
+    "who": true
+   },
+   {
+    "slug": "rongmi1916",
+    "doc": "rongmi-1916",
+    "date": "9 June 1916",
+    "head": "Yuan is dead",
+    "text": "Yuan Shikai dies on 6 June. Three days later Huang Xing wires the governor of Zhejiang through friends in Shanghai.",
+    "img": {
+     "src": "rongmi1916_n14_lead.jpg",
+     "alt": "A Japanese telegram form with columns of digits in Japanese numerals",
+     "cap": "The first sheet of the telegram",
+     "credit": "Diplomatic Archives of the Ministry of Foreign Affairs of Japan, JACAR B03050089300, via Brice Dudout’s Wenmi"
+    },
+    "quote": "Yuan is dead and the general situation is harder.",
+    "src": "translation.md",
+    "after": "He is not laying down his arms: “The arms will be shipped first; the one-million loan can also be concluded at once.”"
+   },
+   {
+    "slug": "gongmi1916",
+    "doc": "gongmi-1916",
+    "date": "10 June 1916",
+    "head": "Five conditions",
+    "text": "The next day Huang Xing turns to politics. He sends Shanghai a list of five things to ask of the new president, Li Yuanhong.",
+    "img": {
+     "src": "gongmi1916_n17_lead.jpg",
+     "alt": "A Japanese telegram form with columns of digits in Japanese numerals",
+     "cap": "The first sheet of the telegram",
+     "credit": "Diplomatic Archives of the Ministry of Foreign Affairs of Japan, JACAR B03050089300, via Brice Dudout’s Wenmi"
+    },
+    "quote": "restore the old Provisional Constitution and the Parliament",
+    "src": "translation.md",
+    "after": "That is the first of the five. He adds that Japan will not lend money to Beijing until north and south are united."
+   }
+  ],
+  "end": {
+   "how": "Most of these ciphers were broken from the telegrams alone: the love telegrams and the number codes by Brice Dudout, and the Swatow telegram here. Satoshi Tomokiyo then showed that the number codes come from one renumbered code book. Huang Xing’s reply was read with a formula Tomokiyo had published. The names behind “Laisaosang” and some others rest on cross-checks between telegrams.",
+   "open": []
+  },
+  "slugs": [
+   "rosamonde1915",
+   "sunyatsen",
+   "huangxing",
+   "rongmi1916",
+   "gongmi1916"
+  ]
+ },
+ {
+  "id": "swet",
+  "title": "Moscow, please repeat",
+  "y0": 1921,
+  "y1": 1921,
+  "slugs": [
+   "swet1921"
+  ],
+  "text": [
+   "In the spring and summer of 1921 the Soviet representatives in Berlin and Moscow talk by cipher radio, in messages marked “Swet”, the Russian for light.",
+   "Others are listening. These messages survive because Polish and American stations took them down, and the copies are in the files of the Polish Cipher Bureau in Warsaw and of the American High Commission at Constantinople."
+  ],
+  "marks": [
+   "Warsaw",
+   "Constantinople"
+  ],
+  "steps": [
+   {
+    "slug": "swet1921",
+    "doc": "326",
+    "date": "2 May 1921",
+    "head": "On leave, officially",
+    "text": "Viktor Kopp represents Soviet Russia in Berlin. He radios Moscow about his own job.",
+    "cipher": {
+     "text": "16228 41743 10600 04986 69372 19272 58507 51952 15192 21652",
+     "src": "texts/326/cipher.txt",
+     "cap": "The first groups of the message",
+     "credit": "US National Archives, RG 59, 861.00, M316 roll 42, frame 0615"
+    },
+    "quote": "From the same day I am officially on leave as far as the Germans are concerned.",
+    "src": "texts/326/en.txt",
+    "after": "He has been recalled, and expects to leave at the end of the week. In July, messages signed Kopp are still going out to Moscow."
+   },
+   {
+    "slug": "swet1921",
+    "doc": "207",
+    "date": "16 May 1921",
+    "head": "Please repeat",
+    "text": "A message from Moscow, signed by the foreign minister, Chicherin. The Americans typed it out as they received it, figures and all.",
+    "img": {
+     "src": "swet1921_207.jpg",
+     "alt": "A typed sheet: SWET Nr 207, three lines of five-figure groups, signed Tchicherin 16 Mai 1921",
+     "cap": "The whole message",
+     "credit": "US National Archives, RG 59, 861.00, M316 roll 42, frame 0627"
+    },
+    "quote": "Your 365 and the repetition of no. 257 cannot be deciphered. Repeat.",
+    "src": "texts/207/en.txt",
+    "after": "The cipher gave its own users trouble. This message is read here without a single gap."
+   },
+   {
+    "slug": "swet1921",
+    "doc": "424",
+    "date": "27 May 1921",
+    "head": "Thirteen cases by steamer",
+    "text": "Berlin reports to Moscow’s Special Department for Urgent Orders. Four steamers have carried the goods, the first in February.",
+    "cipher": {
+     "text": "56130 43918 40035 11945 85799 11634 86461 23258 54201 10251",
+     "src": "texts/424/cipher.txt",
+     "cap": "The first groups of the message",
+     "credit": "US National Archives, RG 59, 861.00, M316 roll 42, frame 0958"
+    },
+    "quote": "by steamer Thorsten on 25 February, 500 pieces in 13 cases",
+    "src": "texts/424/en.txt",
+    "after": "The goods are binoculars: 1,750 over the four voyages, if one doubtful figure is right."
+   },
+   {
+    "slug": "swet1921",
+    "doc": "528",
+    "date": "16 June 1921",
+    "head": "An American senator",
+    "text": "Berlin passes on a request from Joseph France, a United States senator. He wants to visit Russia with his secretary, see the work there, and take what he learns home.",
+    "cipher": {
+     "text": "40612 84520 07801 36340 33343 05100 15777 19568 56365 21418",
+     "src": "texts/528/cipher.txt",
+     "cap": "The first groups of the message",
+     "credit": "US National Archives, RG 59, 861.00, M316 roll 43, frame 0437"
+    },
+    "quote": "to use it to campaign in the United States for the renewal of trade and friendly relations with Russia",
+    "src": "texts/528/en.txt",
+    "after": "On 5 July Berlin reports that he left for Moscow by way of Riga on 28 June, and passes on a request that he be received by the Soviet leaders, above all, it seems, Lenin."
+   },
+   {
+    "slug": "swet1921",
+    "doc": "638",
+    "date": "12 July 1921",
+    "head": "The ship in the Baltic",
+    "text": "Moscow has been warned that a ship, the Transbalt, could be seized. Kopp has spoken to a captain in the German Admiralty.",
+    "cipher": {
+     "text": "91126 38503 91033 21004 75162 49173 54313 07214 36557 15286",
+     "src": "texts/638/cipher.txt",
+     "cap": "The first groups of the message",
+     "credit": "US National Archives, RG 59, 861.00, M316 roll 43, frame 1193"
+    },
+    "quote": "Since there is currently no French cruiser or destroyer in the Baltic, I consider the danger of seizure [entirely] illusory.",
+    "src": "texts/638/en.txt",
+    "after": "He leans to another explanation: German shipping firms want to be rid of a competitor."
+   },
+   {
+    "slug": "swet1921",
+    "doc": "684",
+    "date": "21 July 1921",
+    "head": "Copy to Lenin",
+    "text": "Russia is starving. Berlin reports what it has been told the German government will do, and marks the message for Lenin.",
+    "cipher": {
+     "text": "73113 82922 06270 56980 93810 06456 12795 85150 26648 93014",
+     "src": "texts/684/cipher.txt",
+     "cap": "The first groups of the message",
+     "credit": "US National Archives, RG 59, 861.00, M316 roll 44, frame 0191"
+    },
+    "quote": "it would give the most [active] assistance to [public] and Red Cross [organizations] in helping the [starving]",
+    "src": "texts/684/en.txt",
+    "after": "A German committee, the message adds, will be formed within days in connection with an appeal by the writer Gorky."
+   },
+   {
+    "slug": "swet1921",
+    "doc": "387",
+    "date": "28 July 1921",
+    "head": "Stop using these",
+    "text": "Chicherin to Kopp. The Soviet Ukrainian government is ready to negotiate with its opponent Petliura’s representatives, and yet another message must be repeated because it would not decipher. Then comes a last line.",
+    "cipher": {
+     "text": "11659 67567 17498 27621 16157 20156 23529 28121 88639 29242",
+     "src": "texts/387/cipher.txt",
+     "cap": "The first groups of the message",
+     "credit": "US National Archives, RG 59, 861.00, M316 roll 44, frame 0494"
+    },
+    "quote": "Do not [use] the [passwords] of “Svet” numbered 23, 2[4], 25 and 74.",
+    "src": "texts/387/en.txt",
+    "after": "The message does not say why. Others had the figures too: the copy read here is the American one. Nothing found so far shows that they could read it.",
+    "marks": [
+     "Constantinople"
+    ]
+   }
+  ],
+  "end": {
+   "how": "No key and no matching plain text were used. One message sent twice in two different layouts gave away how the columns were shuffled. Repeats and letter counts then gave the table that turns pairs of figures into Russian. Craig Vander Galien made the break, and others have added messages since. About four words in five are certain; square brackets mark the repairs.",
+   "open": [
+    6325,
+    6338,
+    6340
+   ]
+  }
+ },
+ {
+  "id": "radio",
+  "title": "The last wires",
+  "y0": 1917,
+  "y1": 1955,
+  "view": "world",
+  "text": [
+   "In the twentieth century secrets go by cable, radio and telex, and somebody is nearly always listening.",
+   "Six messages, from the First World War to the Cold War. The last is the latest letter on this map."
+  ],
+  "steps": [
+   {
+    "slug": "bernstorff1917",
+    "doc": "tel205",
+    "date": "10 January 1917",
+    "head": "This will mean a break",
+    "text": "Count Bernstorff, the German ambassador in Washington, has just handed over Berlin’s memorandum on armed merchant ships. He warns Berlin what will follow if it is acted on.",
+    "img": {
+     "src": "bernstorff1917_tel205.jpg",
+     "alt": "A typed sheet with thirteen rows of number groups",
+     "cap": "The first rows of the telegram",
+     "credit": "US National Archives, RG 59, M367 roll 166, frame 0785"
+    },
+    "quote": "action along the lines of this memorandum will wreck Wilson’s peace mediation and instead bring about a break with the United States",
+    "src": "translation_tel205.md",
+    "after": "That is, unless Berlin waits for an agreement with Washington. Three weeks later Germany announced unrestricted submarine warfare. The United States broke off relations on 3 February."
+   },
+   {
+    "slug": "stockholm1918",
+    "doc": "w752",
+    "date": "26 July 1918",
+    "head": "How to speak of the Tsar",
+    "text": "Nicholas II was shot nine days ago. Berlin tells its legation in Stockholm what line to take.",
+    "img": {
+     "src": "stockholm1918_lead.jpg",
+     "alt": "A typed telegram of number groups addressed to the German legation in Stockholm",
+     "cap": "Another telegram of the same day to the same legation",
+     "credit": "US National Archives, RG 59, M367 roll 141, frame 1263"
+    },
+    "quote": "it should be pointed out to what extent the Entente, and England in particular, left the Tsar in the lurch",
+    "src": "read/w752_en.md",
+    "after": "The wish comes from “the highest level”. The surviving copies were made by the American legation in Stockholm."
+   },
+   {
+    "slug": "aziz1922",
+    "doc": "929",
+    "date": "28 November 1922",
+    "head": "The arms will come",
+    "text": "The Turkish embassy in Moscow radios Ankara. Weapons promised by Russia had been stopped in a quarrel over trade offices.",
+    "img": {
+     "src": "aziz1922_lead.jpg",
+     "alt": "A typed radiogram of number groups",
+     "cap": "The radiogram as typed by American listeners",
+     "credit": "US National Archives, RG 59, 861.9111, M316 roll 171, frame 0840"
+    },
+    "quote": "leave will again be given for the transport to Turkey of the arms and ammunition promised",
+    "src": "translation/929_en.md",
+    "after": "The promise is Lev Karakhan’s, the deputy commissar for foreign affairs. Under the cipher the language is Ottoman Turkish."
+   },
+   {
+    "slug": "nanking1930",
+    "doc": "p14-chiang",
+    "date": "September 1930",
+    "head": "To the Dalai Lama",
+    "text": "Chiang Kai-shek wires the Dalai Lama from Nanjing to Lhasa. The Government of India intercepts it on the way.",
+    "cipher": {
+     "text": "2760 1030 1580 0171 7240 6677 1920",
+     "src": "transcription.txt",
+     "cap": "Groups from the telegram, in the standard Chinese telegraph code",
+     "credit": "National Archives of India, Sikkim (Political), 1930, File 5-P"
+    },
+    "quote": "From now on China and Tibet are one family and unification is completed, to my great satisfaction.",
+    "src": "translation.md",
+    "after": "He also admits that earlier rulers did not deal with the Dalai Lama “in sincerity”. The Government of India made an English summary that same year."
+   },
+   {
+    "slug": "orpo1942jun",
+    "doc": "A115",
+    "date": "16 June 1942",
+    "head": "Borki",
+    "text": "A German police radio in occupied Belarus reports to Himmler and the chief of the Order Police. British listeners write down the letters.",
+    "img": {
+     "src": "orpo1942jun_redform.jpg",
+     "alt": "A British wireless intercept form filled in by hand with five-letter groups",
+     "cap": "The British intercept form",
+     "credit": "US National Archives, RG 457, via F. Weierud, CryptoCellar"
+    },
+    "quote": "The village of Borki, in which arms and ammunition were found, was razed to the ground. The inhabitants liquidated.",
+    "src": "texts/A115_en.md",
+    "after": "That is all it says of them. The text survives because Bletchley Park deciphered it."
+   },
+   {
+    "slug": "fec1955",
+    "doc": "NYC-128",
+    "date": "27 July 1955",
+    "head": "170 dollars and 22 cents",
+    "text": "The Free Europe Committee ran Radio Free Europe. Its New York office sends Munich a telex, with only the sums of money in code.",
+    "img": {
+     "src": "fec1955_telex.jpg",
+     "alt": "A telex in English with code words in place of the amounts",
+     "cap": "The telex, with the amounts in code words",
+     "credit": "Vera and Donald Blinken Open Society Archives, HU OSA 298-1-2, NYC-128"
+    },
+    "quote": "leaving a difference between our offices of $170.22 we cannot account for",
+    "src": "nyc128_reading.md",
+    "after": "The accounts run to almost six million dollars. “Please verify again and advise.”"
+   }
+  ],
+  "end": {
+   "how": "George Lasry rebuilt Bernstorff’s code from the German text Bernstorff later printed, Berlin’s own decipherments and other messages. He also rebuilt the codes of the Stockholm telegram. João Costa broke the Turkish cipher from the radiograms alone. The telegram to Lhasa is in a published telegraph code, read by Brice Dudout. Bletchley Park read the police message during the war. Viktor Kvant worked out the telex from similar ones that had been decoded by hand, and from the sums themselves.",
+   "open": [
+    655,
+    7371
+   ]
+  },
+  "slugs": [
+   "bernstorff1917",
+   "stockholm1918",
+   "aziz1922",
+   "nanking1930",
+   "orpo1942jun",
+   "fec1955"
+  ]
+ }
 ]
