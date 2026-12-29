@@ -1,0 +1,28 @@
+# Reciprocal English monoalphabetic substitution key for douglas1915 (XXI.152.17415.1-4 & .3-4)
+# Recovered ciphertext-only by derive_key.py (English 4-gram simulated annealing, zero cribs).
+# Attested pairs form an exact involution: a<->s b<->t c<->u d=d e<->v f<->w g=g h<->l i<->m j=j k=k n<->z o<->y p=p r=r (q, x unattested).
+cipher	plain	count	inverse_pair
+a	s	13	a<->s
+b	t	22	b<->t
+c	u	5	c<->u
+d	d	4	d=d
+e	v	2	e<->v
+f	w	3	f<->w
+g	g	6	g=g
+h	l	12	h<->l
+i	m	8	i<->m
+j	j	1	j=j
+k	k	1	k=k
+l	h	3	h<->l
+m	i	25	i<->m
+n	z	1	n<->z
+o	y	5	o<->y
+p	p	13	p=p
+r	r	19	r=r
+s	a	21	a<->s
+t	b	1	b<->t
+u	c	13	c<->u
+v	e	24	e<->v
+w	f	5	f<->w
+y	o	24	o<->y
+z	n	26	n<->z
