@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "clm28642",
+ "title": "Geometric sign cipher in a 14th-century Dominican sermon preface (Munich, BSB, Clm 28642, f. Xr)",
+ "documents": [
+  {
+   "id": "clm28642",
+   "read": "read in part",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 28642, f. Xr (lines 1-19)",
+   "year": 1350,
+   "date": "14th century",
+   "country": "Italy",
+   "route": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment found; the BSB catalogue (Hauke 1986) prints only the opening and closing lines."
+   },
+   "length": {
+    "tokens": 111,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BSB MDZ open IIIF scan bsb00138536_00025 (1315 x 1733 px native).",
+    "image_quality": "good",
+    "notes": "Two blind model readings of f. Xr agree on all 33 active cipher words and all 10 geometric signs; one scribe-expuncted sign on line 16 is excluded."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Ten geometric cipher signs substitute for all five Latin vowels (V=a, T=e, Δ=i, +=o, A=u) and five consonants (χ=b, ⊤=d, 3=l, †=p, Λ=s), mixed freely with plain gothic letters and standard medieval Latin abbreviations inside 33 words of a 19-line sermon preface (Bischoff 1954 no. 61).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier reading found. Bischoff (1954, no. 61) noted only an incomplete sign list from Ernst Schulz's notes without printing any text; Hauke (1986) printed only the opening and closing lines.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling (ajbeling) directed the research with AI agents. No person has compared the signs with the image.",
+  "tools": [
+   "decode.py (this folder)",
+   "replay.py (this folder)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two blind AI readings of BSB scan bsb00138536_00025 agreed on all 33 active cipher words and all six scribal anomalies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "what": "Recovered all 10 geometric sign values from repeated words and Latin sermon syntax (each sign attested 2 to 21 times across distinct words); 27 of 33 cipher words match mechanically (26/33 excluding blotted duplex).",
+   "result": "partial",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 183 read tokens, 28 types, la-letters: reading -2.143; random keys -6.088 (z 7.7, p 0.005); shuffled refit -3.207 (z 10.3); annealer power -3.005. Verdict: pass. Fixed-plain 10-sign permutation control (n = 2000, clear letters held fixed): z = 6.33, 0/2000 exceedances.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "All 10 geometric signs were derived directly from the 33 enciphered words on f. Xr without any key sheet or contemporary decipherment; every sign is confirmed by at least two distinct Latin words.",
+  "key_evidence": "All 10 signs repeat 2 to 21 times across distinct words (e.g. claui/clauus/clauis, stimuli, sapientum/sapientes/sapientiam, uerba/uerbi/uerbum, comodum, possem, predicationis, haberem, indiget, ieremiam) and yield continuous grammatical Latin matching Ecclesiastes 12:11, James 1:5, and Jeremiah 1:6-7.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.818,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 27 of 33 cipher words exact (6 strict holes for scribal slips/corruption; 26 of 33 if blotted duplex is also excluded)",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling (ajbeling), with AI agents: transcription, ciphertext-only key recovery, reading, and translation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "W04 [ultimo] (L01)",
+    "blocker": "illegible",
+    "detail": "A 3 (=ul) followed by a slashed/suspended third glyph; BSB catalogue printed Illud."
+   },
+   {
+    "item": "W11 [predicationis] (L06)",
+    "blocker": "too-short",
+    "detail": "Scribe wrote Δ with macron instead of i + (=io), omitting + (o); cf. clean spelling on L09."
+   },
+   {
+    "item": "W15 [homini] (L09)",
+    "blocker": "too-short",
+    "detail": "Initial Δ (=i) written for h in hōi (cf. hōies L11)."
+   },
+   {
+    "item": "W25 [###] (L15)",
+    "blocker": "too-short",
+    "detail": "Crisp ink reads Δ A V (=iua), corrupt for expected ista or Tuscan medieval Latin dua."
+   },
+   {
+    "item": "W27 [predicare] (L16)",
+    "blocker": "too-short",
+    "detail": "Two-legged arch resembling n before final T instead of plain r."
+   },
+   {
+    "item": "W29 [caream] (L16)",
+    "blocker": "too-short",
+    "detail": "Final Δ̄/Ā (=im/um) written instead of V̄ (=am)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "clm28642",
+    "label": "Munich, BSB, Clm 28642, f. Xr (lines 1-19)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.818,
+    "cipher_words": 33,
+    "holes": 6,
+    "floor_used": false,
+    "summary": "A 14th-century Northern Italian Dominican sermon preface (prothema) on Ecclesiastes 12:11 comparing the words of the wise to goads and nails, with 33 key words partially enciphered in a 10-sign geometric alphabet.",
+    "note": "Strict key-alone count: 27 of 33 cipher words exact (6 strict holes); 26 of 33 if blotted initial ⊤ of duplex is excluded; 32 of 33 transparent in context."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 183,
+   "types": 28,
+   "tokens_per_type": 6.54,
+   "score": -2.143,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.088,
+     "sd": 0.511,
+     "max": -4.599,
+     "z": 7.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.207,
+     "sd": 0.103,
+     "max": -3.053,
+     "z": 10.3,
+     "p": 0.1429
+    }
+   },
+   "power": -3.005,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.143; polyphony 0.0; 0 unread tokens left out; annealer on real text from random start reached -3.005"
+  }
+ }
+}
