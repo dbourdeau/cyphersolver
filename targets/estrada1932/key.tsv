@@ -1,0 +1,28 @@
+# Homophonic monoalphabetic letter substitution recovered ciphertext-only from UNM 8336 PDF p. 27 (catalogue 11829).
+# Prefix-free tokenization: match two-letter homophones IE, II, IN before single-letter I (which occurs alone only as V in FKIMW and KISKB).
+# Note: cipher O gives B in ABRIL (MOFKP) and appears once where P is expected in SUPLICALE (DCVOP; W=P twice elsewhere), counted as a 1-letter slip.
+cipher	plain	occurrences	notes
+A	F	1	KBADF (INFORMARLE)
+B	N	4	KBADF, INDSBZ, BIIDSP, KISKB
+C	S	4	DCVOP, CKWVS, CMPKS, EKLDC
+D	O	6	DCVOP, KBADF, INDSBZ, SGKRD, BIIDSP, EKLDC
+E	T	1	EKLDC (VEINTIDOS)
+F	R	5	FKIMW, KBADF, ZMFINS, MNHMF, MOFKP
+G	X	1	SGKRD (MEXICO)
+H	Z	1	MNHMF (ALCANZARLO)
+I	V	2	FKIMW (RIVA), KISKB (VEINTIDOS)
+IE	C	1	MPMIEK (PALACIO); two-letter homophone of R
+II	D	1	BIIDSP (SALIENDO); two-letter homophone of L
+IN	L	3	ZMFINS (INFORMARLE), LSMINR, INDSBZ (ALCANZARLO); two-letter homophone of P
+K	I	11	FKIMW, MPMIEK, KRMPS, KBADF, CKWVS, SGKRD, CMPKS, KISKB (2x), EKLDC, MOFKP
+L	D	3	LSMINR (PUEDE), LSMTV (DE), EKLDC (VEINTIDOS)
+M	A	11	FKIMW, MPMIEK (2x), KRMPS, ZMFINS, LSMINR, MNHMF (2x), CMPKS, LSMTV, MOFKP
+N	N	1	MNHMF (ALCANZARLO); single-letter homophone of B
+O	B	2	MOFKP (ABRIL); also appears once in DCVOP where W=P is expected (SUPLICALE)
+P	L	6	MPMIEK, DCVOP, KRMPS, CMPKS, BIIDSP, MOFKP
+R	C	3	KRMPS (SUPLICALE), LSMINR (ALCANZARLO), SGKRD (MEXICO)
+S	E	10	KRMPS, ZMFINS, CKWVS, LSMINR, INDSBZ, SGKRD, CMPKS, BIIDSP, LSMTV, KISKB
+T	Q	1	LSMTV (AQUI)
+V	U	3	DCVOP (SUPLICALE), CKWVS (PUEDE), LSMTV (AQUI)
+W	P	2	FKIMW (PALACIO), CKWVS (PUEDE)
+Z	M	2	ZMFINS (INFORMARLE), INDSBZ (MEXICO)
