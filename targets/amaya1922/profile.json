@@ -227,7 +227,7 @@
    {
     "item": "a reader's grade",
     "blocker": "workable",
-    "detail": "No reader outside this work has seen the text."
+    "detail": "The letter of 11 January 1922 was compared with the scan in the review of PR #4795 (AI agent); no person has seen the texts."
    }
   ],
   "texts": [
@@ -239,13 +239,21 @@
     "reading": "texts/DCXXI.3.322.1_reading.md",
     "translation": "texts/DCXXI.3.322.1_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read",
     "read_share": 0.875,
     "cipher_words": 8,
     "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "Garza Aldape says he has the backing of the United States government and is named provisional president; a union of Pedro del Villar with Murguía is urged.",
-    "note": "Glossed at the time."
+    "note": "Glossed at the time. Read by the floor for short texts (1 hole in 8 cipher words).",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4795 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Page 1 was compared with the scan: the numbers and the notes of the time agree with the copy. With the typed clear words the deciphered words make Spanish sentences. The hole is Murguía, where the numbers give murgia and an ink correction stands over them. Garza Aldape has a note at the first of its three places only."
+    }
    },
    {
     "doc": "DCXXI.5.529.2",

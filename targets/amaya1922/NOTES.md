@@ -1,6 +1,6 @@
 # amaya1922: three letters of Arturo A. Amaya, Havana, 1922
 
-Status: **already solved** (deciphered in 1922, on the page). The published table gives 14 of 20 cipher words cleanly. Nearly all of them were already written on the letters at the time, so the content was known in 1922. No reader outside this work has graded the texts, and no person has checked them.
+Status: **already solved** (deciphered in 1922, on the page). The published table gives 14 of 20 cipher words cleanly. Nearly all of them were already written on the letters at the time, so the content was known in 1922. The letter of 11 January was compared with the scan in the review of PR #4795 (an AI agent, grade B); the other two have no grade. No person has checked them.
 
 CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in clear; names and key words are in two-figure numbers. From lead 12919.
 
@@ -8,7 +8,7 @@ CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in
 
 | Letter | Date | To | Clean cipher words | State |
 |---|---|---|---|---|
-| [DCXXI.3.322.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/322/1/DCXXI.3.322.1.0001.jpg) | 11 January 1922 | Félix Díaz | 7 of 8 | decoded, not read |
+| [DCXXI.3.322.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/322/1/DCXXI.3.322.1.0001.jpg) | 11 January 1922 | Félix Díaz | 7 of 8 | read, by the floor for short texts (1 hole) |
 | [DCXXI.5.529.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/529/2/DCXXI.5.529.2.0001.jpg) | 5 July 1922 | Guillermo Rosas jr. | 2 of 5 | decoded, not read |
 | [DCXXI.6.559.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/559/1/DCXXI.6.559.1.0001.jpg) | 5 August 1922 | Guillermo Rosas jr. | 5 of 7 | decoded, not read |
 
