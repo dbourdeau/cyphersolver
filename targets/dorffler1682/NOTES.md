@@ -4,6 +4,32 @@
 
 **Merged 10 Dec 2026 (the maintainer's decision):** `targets/dorffler1689/` (catalogue 1773: the despatches of 17 May 1689, 22 July 1689 and 14 February 1690) was merged into this folder, because both folders were deciphered with the same key, and one key gives one folder, one profile, one results record and one page. The folder name and the page slug stay `dorffler1682` (the earlier and larger set); `docs/dorffler1689.html` is now a moved-page stub pointing here. What moved: the 17 May 1689 transcription, decryption, reading and translation (under their dated names, alongside the 1682 ones), `p540/` and `v103p17/` unchanged, the blind verification (now part 2 of `VERIFY.md`), and the NOTES and profile, merged below. `key.tsv` and `key_corrections.tsv` were byte for byte the same in both folders and are kept once. The two `decode.py` differed only in the handling of gutter-clipped groups (`~`) and the file names; one `decode.py` now decodes both top-level despatches and reproduces both stored decryptions byte for byte (checked at the merge, as were the five subfolder decoders and `work/verify.py` scripts). Before the merge, this folder was classed read (373 of 385, 0.969) and `dorffler1689` read in part (290 of 311, 0.932).
 
+## Recount of three passages with the clerk's line (30 Dec 2026)
+
+Proposed by Brice Dudout, with Claude agents. The maintainers' answer in issue #4889: a word counts as read when it is written over the cipher at the time. The tables and counts elsewhere in these notes are by the key and are left as they were. No image was opened for this recount. The clerk's words are taken from the records already in this repository: the folder's own notes, and Mike German's transcription of the clerk's line (`research/dudout_dorffler1773/german2026/transcription/p5_lines.jsonl`, lines tagged G).
+
+| Passage | Cipher words | By the key | With the clerk's words | Holes left |
+|---|---|---|---|---|
+| 14 Jan 1689 (`p418/`) | 38 | 35 (34 without the one-digit slip) | **37 (0.974)** | *leydet* |
+| 22 July 1689 (`p540/`) | 121 | 113 (105 without the one-digit slips) | **120 (0.992)** | *selbst* |
+| 25 May / 4 June 1697, D1 (`storren1697/`) | 41 | 38 | **39 (0.951)** | *gezweifelt*, *besten* |
+
+| Passage | Hole | The clerk's word over it | Where it is recorded |
+|---|---|---|---|
+| p418 | `35.8.18.2.3`, opening | *allhiesigen* | `p418/reading_1689-01-14.md`; German: "allhiesigen ChurBrandenburgischen Ministri" |
+| p418 | `9~`, *Span[he]im* | *Spanheim* | German: "hingegen seinen Abgesandten den Spanheim nicht" |
+| p418 | `10~`, *[le]ydet* | the two records differ: *leydet* in `p418/reading_1689-01-14.md`, *logiret* in German; kept as a hole | |
+| p540 | `123`, `117` | *wie*, *König* | German: "wie auch der König" |
+| p540 | *letxrn* | *letzten* | German: "gegen die beyden letzten ReichsTage" |
+| p540 | *minirte* | *Minister* | `p540/README.md` only (a word at seven of the eight holes); German has only "der Kayser:" there |
+| p540 | `31?` in the fold | *Hollsteinschen* | German: "conduite in der Hollsteinschen Sache" |
+| p540 | *tgctaten*, *gehodan* | *tractaten*, *gehoben* | German: "glucklich vollzogene tractaten ist gehoben worden" |
+| p540 | *zwischenst* | none | |
+| D1 | `233` | *gemelte drey* | `storren1697/README.md` |
+
+- **D1 hangs on one word.** 233 is *zwey* in the key and the clerk wrote *gemelte drey*; *drey* is 234, one digit away. If the clerk's word is not taken there, D1 stays at 38 of 41. Whether the clerk has words over *gezweifelt* and *besten* is not recorded here (images `R0003658_00030` and `00031`).
+- D5 has the clerk's *zur neuen* over `165.112.35.44.28`. That would give 33 of 37, still short, and it is not entered.
+
 ## The count (measured at the merge, 10 Dec 2026)
 
 Cipher words read, by the read-bar rules (strict count; clear words left out; one-digit slips inside a word against the surviving period key counted as read; a whole-word group one digit off counted as a hole). Each row was measured when its passage was reviewed, and rechecked at the merge: the cipher words of the subfolders from `work/words.txt` (holes are the words marked `?`, plus the whole-word groups that `verify.py` takes as slips: one on p386, two on p540), those of the two top-level passages from the reading files (words by whitespace less the clear bridges; holes are the bracketed words, less *n[a]hmens*, a one-digit slip). Groups: the transcriptions with the `{}` bridges removed and split on the dots (`docs/_check_profile.py --measure` on that form).
