@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "mainz1330",
+ "title": "Colophon cipher of Frater C. de Niwnburch: Mainz, Wissenschaftliche Stadtbibliothek, Hs I 280, f. 51vb (23 April 1330)",
+ "documents": [
+  {
+   "id": "f51vb",
+   "read": "read",
+   "shelfmark": "Mainz, Wissenschaftliche Stadtbibliothek, Hs I 280, f. 51vb",
+   "year": 1330,
+   "date": "23 April 1330 (Anno domini m. ccc. xxx. in die Georii martiris)",
+   "country": "Germany",
+   "route": "Scribal colophon of Carmelite friar C. de Niwnburch (Mainz, 1330)",
+   "language": "Latin",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment on the page; the plaintext colophon directly above repeats the explicit phrase 'Explicit peregrinus de tempore', while the enciphered hexameter and triple echo stand only in cipher."
+   },
+   "length": {
+    "tokens": 80,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "UB Heidelberg / Wissenschaftliche Stadtbibliothek Mainz open IIIF3 viewer (mzstb_hs_i_280_051v.jpg).",
+    "image_quality": "good",
+    "notes": "Enlarged crop of f. 51vb column b; corrects the 2006 catalogue misprint 'Ikbkcps' to manuscript 'Lkbkcps'."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Medieval next-consonant vowel substitution (notae sancti Bonifatii, Bischoff Type 11a): a > b, e > f, i > k, o > p, u > x; consonants unchanged.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Gerhard List, Die Handschriften der Stadtbibliothek Mainz, Bd. III (Wiesbaden, 2006), citing Bernhard Bischoff (1954, p. 4), prints the Latin decipherment of the explicit and hexameter (printing 'Ikbkcps' for manuscript 'Lkbkcps' and leaving 'phps phps phps' unglossed).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the work; AI agents inspected the open facsimile, verified the transcription against the parchment, built the scripts and control, and prepared the package.",
+  "tools": [
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "replay.py (this folder)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed directly from enlarged grayscale crop of UB Heidelberg open IIIF3 scan mzstb_hs_i_280_051v.jpg; corrected printed catalogue 'Ikbkcps' to manuscript 'Lkbkcps' and noted line break 'kbrtb / gp' and unenciphered initial 'E' in 'Explkckt'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Applied the medieval next-consonant vowel substitution rule (a>b, e>f, i>k, o>p, u>x) via decode.py and explained the three trailing 'phps' groups as echoes of the final syllable '-phos' of 'trkxmphps' (triumphos).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Verified mechanical replay with decode.py --check, docs/_replay.py --check, and 120-permutation / 1,000-random-key statistical control in control.py.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Standard medieval next-consonant vowel substitution (Bischoff 1954 Type 11a) verified directly against the 1330 parchment image and exhaustive 120-permutation / 1,000-random-key control.",
+  "key_evidence": "All 14 words (80 letters) follow a single five-vowel shift rule attested across medieval Latin manuscripts; corroborated by the plaintext explicit directly above on f. 51vb and the known medieval hexameter Walther I 7128.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 14 of 14 words (100.0%) exact key match in the scribe's own orthography (13 of 14 = 92.9% if scribal omission Pereginus for Peregrinus is counted as a hole)",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Fixed five-vowel rule (80 letters); control.py with repo lang/lm (la) scores -5.6378 (120 vowel-slot permutations: rank 13/120, mean -6.0725, sd 0.3213, z = 1.35; 1,000 random 5-letter keys: mean -7.2225, sd 0.5203, z = 3.05, p = 0.0020)."
+  },
+  "provenance": "contributed",
+  "first_break": false,
+  "credits": [
+   {
+    "who": "bischoff",
+    "role": "key or decipherment used",
+    "note": "Bernhard Bischoff (1954, p. 4) established the medieval next-consonant vowel substitution typology cited by Gerhard List (2006) in the Mainz catalogue decipherment of Hs I 280."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: located open UB Heidelberg IIIF3 scan of Mainz Hs I 280 f. 51vb, explained the trailing 'phps' refrain, and built formal key, deterministic decoder, statistical control, and English translation."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: image-verified diplomatic transcription correcting List (2006) 'Ikbkcps' to manuscript 'Lkbkcps'."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "f51vb",
+    "label": "Mainz, Wissenschaftliche Stadtbibliothek, Hs I 280, f. 51vb (23 April 1330)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 14,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Dated 23 April 1330 colophon of Carmelite friar C. de Niwnburch repeating the explicit of Peregrinus of Opole's Sermones de tempore, followed by the medieval vowel-verse 'Et Gaza frequens Libicos duxit Kartago triumphos' and a triple echo of its final syllable '-phos'."
+   }
+  ]
+ }
+}
