@@ -72,7 +72,7 @@
       "known plaintext"
     ],
     "attack": "archive decipherment",
-    "human_role": "Andrew Beling (ajbeling): directed archival search, review, and packaging",
+    "human_role": "No person has compared this reading against the source images. Andrew Beling (ajbeling) directed the archival search and packaging.",
     "models": [
       "AI agents"
     ],
@@ -112,21 +112,21 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Ran 5,000-trial random value-permutation controls (control.py) on a strictly disjoint external 40,391-letter Ukrainian character bigram LM: all_valued z = 7.47 (0/5,000), repeat_only_ge2 z = 6.34 (0/5,000), split_L1_L4_to_L5_L7 z = 4.28 (0/5,000), split_L5_L7_to_L1_L4 z = 4.15 (0/5,000).",
+      "what": "Ran 5,000-trial random value-permutation controls (control.py) on a strictly disjoint external 40,391-letter Ukrainian character bigram LM: all_valued z = 7.47 (0/5,000), repeat_only_ge2 z = 6.34 (0/5,000), plus true held-out split-half controls learning each half's key strictly from that half's period glosses alone (split_L1_L4_to_L5_L7: 46/49 = 93.9% exact on covered tokens, z = 4.19, 0/5,000; split_L5_L7_to_L1_L4: 44/48 = 91.7% exact on covered tokens, z = 4.15, 0/5,000).",
       "result": "worked"
     }
   ],
   "outcome": {
-    "key_evidence": "Placing the 15 recovered Line-1 coordinates back into column order reconstructs the Ukrainian phrase '...не визволення Українського [народу]' (1/1=н, 1/2=е, 1/3=в, 1/4=и, 1/5=з, 1/7=о, 1/8=л, 1/12=я, 1/13=у, 1/14=к, 1/15=р, 1/16=а, 1/19=с, 1/20=ь, 1/23=г), further corroborated by split-half blind bigram controls (z = 4.28 and z = 4.15, 0/5,000) and the period interlinear decipherment on 8460.",
+    "key_evidence": "Placing the 15 recovered Line-1 coordinates back into column order reconstructs the Ukrainian phrase '...не визволення Українського [народу]' (1/1=н, 1/2=е, 1/3=в, 1/4=и, 1/5=з, 1/7=о, 1/8=л, 1/12=я, 1/13=у, 1/14=к, 1/15=р, 1/16=а, 1/19=с, 1/20=ь, 1/23=г), further corroborated by true held-out split-half bigram controls learning each half's key strictly from that half's gloss alone (z = 4.19 and z = 4.15, 0/5,000) and the period interlinear decipherment on 8460.",
     "validation": {
       "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Disjoint 40,391-letter external Ukrainian bigram LM (control.py, 5,000 trials each): all_valued (27 signs, 109 toks) z = 7.47 (0/5,000); repeat_only_ge2 (20 signs, 100 toks) z = 6.34 (0/5,000); split_L1_L4_to_L5_L7 (16 shared signs, 47 toks) z = 4.28 (0/5,000); split_L5_L7_to_L1_L4 (16 shared signs, 33 toks) z = 4.15 (0/5,000)."
+      "notes": "Disjoint 40,391-letter external Ukrainian bigram LM (control.py, 5,000 trials each): all_valued (27 signs, 109 toks) z = 7.47 (0/5,000); repeat_only_ge2 (20 signs, 100 toks) z = 6.34 (0/5,000); true held-out split_L1_L4_to_L5_L7 (23 signs learned from L1-L4 glosses alone, 16 shared signs / 47 toks on L5-L7, 46/49 = 93.9% exact on covered tokens) z = 4.19 (0/5,000); true held-out split_L5_L7_to_L1_L4 (20 signs learned from L5-L7 glosses alone, 16 shared signs / 33 toks on L1-L4, 44/48 = 91.7% exact on covered tokens) z = 4.15 (0/5,000)."
     },
     "class": "already solved",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "All 27 line/column fraction signs (20 signs occurring >=2 times across 8459 covering 109/116 tokens = 94.0%, 7 gloss-attested singletons; 19 signs with >=2 exact non-slip hits) recovered by aligning bare ciphertext 8459 against companion interlinear decipherment 8460, corroborated by the reconstructed Line-1 key phrase '...не визволення Українського...' and 5,000-trial disjoint Ukrainian bigram controls (z = 7.47 all, z = 6.34 repeat-only, z = 4.28/4.15 split-half, 0/5,000). Under strict exact-word counting without repairing the 1948 clerk's six wrong fraction tokens across four words, 24 of 28 cipher words (85.7%) and 110 of 116 units (94.8%) match mechanically; all 28 words (100.0%) are read once those four slip-bearing words are bracket-marked.",
+    "method_basis": "All 27 line/column fraction signs (20 signs occurring >=2 times across 8459 covering 109/116 tokens = 94.0%, 7 gloss-attested singletons; 19 signs with >=2 exact non-slip hits) recovered by aligning bare ciphertext 8459 against companion interlinear decipherment 8460, corroborated by the reconstructed Line-1 key phrase '...не визволення Українського...' and 5,000-trial disjoint Ukrainian bigram controls (z = 7.47 all, z = 6.34 repeat-only, true held-out split-half z = 4.19/4.15, 0/5,000). Under strict exact-word counting without repairing the 1948 clerk's six wrong fraction tokens across four words, 24 of 28 cipher words (85.7%) and 110 of 116 units (94.8%) match mechanically; all 28 words (100.0%) are read once those four slip-bearing words are bracket-marked.",
     "first_break": false,
     "provenance": "contributed",
     "contribution": [

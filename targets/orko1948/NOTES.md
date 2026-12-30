@@ -56,10 +56,10 @@ The note records basic biographical vetting data collected by the post-war OUN u
 - **Mechanical decode (`decode.py --check`):** Reproduces `decryption.txt` identically (`28` words, `116` tokens).
 - **Key replay (`docs/_replay.py orko1948 --check`):** `24 / 28` exact words (`85.7%`), `110 / 116` exact units (`94.8%`), `4` bracket-marked words (`28 / 28 = 100.0%` read incl. marked slips), `0` silent, `0` dropped, `0.0%` unmarked.
 - **Null controls (`control.py`, 5,000 random value permutations each on a strictly disjoint 40,391-letter external Ukrainian character bigram LM):**
-  - `all_valued` (`27` signs, `109` bigram-eligible tokens): `true = -2.6903`, `null = -4.3811 ± 0.2264`, **`z = 7.47`**, **`0 / 5,000`**.
-  - `repeat_only_ge2` (`20` signs, `100` tokens): `true = -2.7062`, `null = -4.1869 ± 0.2335`, **`z = 6.34`**, **`0 / 5,000`**.
-  - `split_L1_L4_to_L5_L7` (`16` shared signs, `47` tokens): `true = -2.7418`, `null = -4.0989 ± 0.3172`, **`z = 4.28`**, **`0 / 5,000`**.
-  - `split_L5_L7_to_L1_L4` (`16` shared signs, `33` tokens): `true = -2.6940`, `null = -4.0991 ± 0.3388`, **`z = 4.15`**, **`0 / 5,000`**.
+  - `all_valued` (`27` signs from `key.tsv`, `109` bigram-eligible tokens): `true = -2.6903`, `null = -4.3811 ± 0.2264`, **`z = 7.47`**, **`0 / 5,000`**.
+  - `repeat_only_ge2` (`20` signs from `key.tsv`, `100` tokens): `true = -2.7062`, `null = -4.1869 ± 0.2335`, **`z = 6.34`**, **`0 / 5,000`**.
+  - `split_L1_L4_to_L5_L7` (true held-out split: `23` signs learned strictly by majority vote from the `L1–L4` period glosses alone, with no access to `key.tsv` or `L5–L7` — note that `3/3` is honestly mislearned as `з` from the `L4W4` clerk slip; covers `49/54 = 90.7%` of `L5–L7` tokens with `46/49 = 93.9%` exact match against the `L5–L7` gloss; `16` shared signs, `47` bigram-eligible tokens): `true = -2.7794`, `null = -4.0614 ± 0.3057`, **`z = 4.19`**, **`0 / 5,000`**.
+  - `split_L5_L7_to_L1_L4` (true held-out split: `20` signs learned strictly by majority vote from the `L5–L7` period glosses alone, with no access to `key.tsv` or `L1–L4`; covers `48/62 = 77.4%` of `L1–L4` tokens with `44/48 = 91.7%` exact match against the `L1–L4` gloss; `16` shared signs, `33` bigram-eligible tokens): `true = -2.6940`, `null = -4.0991 ± 0.3388`, **`z = 4.15`**, **`0 / 5,000`**.
 - **AI verification note:** All transcriptions, key recovery, replay, and controls were produced and checked by AI agents; no human reader outside the project has audited this transcription.
 
 ## Transcription doubts

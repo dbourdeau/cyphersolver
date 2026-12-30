@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
-"""Statistical null controls and split-half validation for orko1948 (avr.org.ua 8459).
+"""Statistical null controls and true held-out split-half validation for orko1948 (avr.org.ua 8459).
 
 Uses a strictly disjoint Ukrainian character bigram log-probability matrix (32x32,
 quantized x100) trained on external 1945-1949 UPA/OUN clear Ukrainian prose
 (6,358 words, 40,391 letters, zero overlap with avr.org.ua 8459/8460).
 
 Runs 5,000 random permutations of the key's value multiset across:
-  1. all_valued: all 27 valued fraction signs (116 tokens across 28 words),
-  2. repeat_only_ge2: signs with >=2 occurrences (20 signs, 109/116 tokens = 94.0%, 7 singletons; 19 signs with >=2 exact non-slip hits),
-  3. split_L1_L4_to_L5_L7: shared signs seen in Lines 1-4 scored strictly on Lines 5-7,
-  4. split_L5_L7_to_L1_L4: shared signs seen in Lines 5-7 scored strictly on Lines 1-4.
+  1. all_valued: all 27 valued fraction signs from key.tsv (116 tokens across 28 words),
+  2. repeat_only_ge2: signs with >=2 occurrences in key.tsv (20 signs, 109/116 tokens = 94.0%, 7 singletons; 19 signs with >=2 exact non-slip hits),
+  3. split_L1_L4_to_L5_L7: true held-out split — learns sign values strictly by majority vote from the period glosses of Lines 1-4 alone (no access to key.tsv or Lines 5-7), then evaluates strictly on Lines 5-7,
+  4. split_L5_L7_to_L1_L4: true held-out split — learns sign values strictly by majority vote from the period glosses of Lines 5-7 alone (no access to key.tsv or Lines 1-4), then evaluates strictly on Lines 1-4.
 
 Exits 0 on pass.
 """
 import os
 import random
+import re
 import statistics
-from collections import Counter
+from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ALPH = "абвгдеєжзиіїйклмнопрстуфхцчшщюяь"
@@ -98,23 +99,77 @@ def run_test(name, seqs, key, seed):
     return z, exceed
 
 
+def load_gloss_words():
+    """Extract the 28 period-gloss words (bracketed by double brackets) from reading.md."""
+    with open(os.path.join(HERE, "reading.md"), encoding="utf-8") as fh:
+        txt = fh.read()
+    gloss_words = []
+    for m in re.finditer(r"⟦([^⟧]+)⟧", txt):
+        for w in m.group(1).split():
+            gloss_words.append(re.sub(r"[\[\]]", "", w).lower())
+    return gloss_words
+
+
+def learn_half_key(paired_words):
+    """Learn sign -> letter strictly by majority vote from one half's period glosses only."""
+    counts = defaultdict(Counter)
+    for _, _, toks, gw in paired_words:
+        for t, c in zip(toks, gw):
+            if c in IDX:
+                counts[t][c] += 1
+    learned = {}
+    for t, ctr in sorted(counts.items()):
+        mc = ctr.most_common()
+        if len(mc) == 1 or mc[0][1] > mc[1][1]:
+            learned[t] = mc[0][0]
+    return learned
+
+
+def eval_heldout_accuracy(train_key, test_paired):
+    cov = exact = tot = 0
+    for _, _, toks, gw in test_paired:
+        for t, c in zip(toks, gw):
+            tot += 1
+            if t in train_key:
+                cov += 1
+                if train_key[t] == c:
+                    exact += 1
+    return exact, cov, tot
+
+
 def main():
     key = load_key()
     words = load_words()
+    gloss_words = load_gloss_words()
+    assert len(gloss_words) == len(words), (len(gloss_words), len(words))
+    paired = []
+    for (lid, wid, toks), gw in zip(words, gloss_words):
+        assert len(toks) == len(gw), (wid, toks, gw)
+        paired.append((lid, wid, toks, gw))
+
     cnt = Counter(t for _, _, toks in words for t in toks)
 
     s_all = set(key.keys())
     s_ge2 = {t for t in s_all if cnt[t] >= 2}
 
-    w_top = [w for w in words if w[0] in ("L1", "L2", "L3", "L4")]
-    w_bot = [w for w in words if w[0] in ("L5", "L6", "L7")]
-    shared = {t for _, _, ts in w_top for t in ts if t in key} & {t for _, _, ts in w_bot for t in ts if t in key}
+    p_top = [p for p in paired if p[0] in ("L1", "L2", "L3", "L4")]
+    p_bot = [p for p in paired if p[0] in ("L5", "L6", "L7")]
+    w_top = [(l, w, t) for l, w, t, _ in p_top]
+    w_bot = [(l, w, t) for l, w, t, _ in p_bot]
+
+    key_top = learn_half_key(p_top)
+    key_bot = learn_half_key(p_bot)
+
+    ex3, cov3, tot3 = eval_heldout_accuracy(key_top, p_bot)
+    ex4, cov4, tot4 = eval_heldout_accuracy(key_bot, p_top)
 
     print("orko1948 disjoint Ukrainian bigram permutation controls (5,000 trials each):")
     z1, e1 = run_test("all_valued", extract_seqs(words, s_all), key, 202612291)
     z2, e2 = run_test("repeat_only_ge2", extract_seqs(words, s_ge2), key, 202612292)
-    z3, e3 = run_test("split_L1_L4_to_L5_L7", extract_seqs(w_bot, shared), key, 202612293)
-    z4, e4 = run_test("split_L5_L7_to_L1_L4", extract_seqs(w_top, shared), key, 202612294)
+    print(f"  heldout L1-L4 -> L5-L7  : train_signs={len(key_top)} cov={cov3}/{tot3} ({cov3/tot3:.1%}) exact_vs_gloss={ex3}/{cov3} ({ex3/cov3:.1%})")
+    z3, e3 = run_test("split_L1_L4_to_L5_L7", extract_seqs(w_bot, set(key_top.keys())), key_top, 202612293)
+    print(f"  heldout L5-L7 -> L1-L4  : train_signs={len(key_bot)} cov={cov4}/{tot4} ({cov4/tot4:.1%}) exact_vs_gloss={ex4}/{cov4} ({ex4/cov4:.1%})")
+    z4, e4 = run_test("split_L5_L7_to_L1_L4", extract_seqs(w_top, set(key_bot.keys())), key_bot, 202612294)
 
     assert z1 >= 5.0 and e1 == 0
     assert z2 >= 5.0 and e2 == 0
