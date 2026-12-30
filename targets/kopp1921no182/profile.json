@@ -121,6 +121,12 @@
    "kind": "reading",
    "what": "Two agents divided and read the decode separately; disagreements are holes. 70 of 99 words are sure for both.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): he completed the reading of this message on ww1ciphers.com on 27 December 2026 (190 groups of 190 on his estimate, with transposition order 006 in its primed form), after Daniel Bourdeau's partial reading of 22 December and before our decode of 30 December. Compared after our measure, which stays as it stood: 154 of 190 groups identical (the 36 differences are mostly a 3/5 confusion of the typewriter, plus groups we leave open); 78 of 100 of his words are the same as in our reading. None of his words is used in our reading or in the counts.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -168,6 +174,13 @@
     "who": "vandergalien",
     "role": "key or decipherment used",
     "note": "SWET table, targets/swet1921/key.tsv, and order 006p, targets/swet1921/pool.tsv, unchanged."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://www.ww1ciphers.com/m/9344",
+    "note": "Completed the reading of this message on ww1ciphers.com, 27 December 2026 (site commit f17e5c9eb), with the SWET table of Craig Vander Galien and transposition order 006 (primed form), after Daniel Bourdeau's partial reading of 22 December 2026 and before our decode. His text keeps words in square brackets and question marks. Not used in our reading or in the counts. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    },
    {
     "who": "dudout",
