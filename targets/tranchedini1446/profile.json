@@ -25,18 +25,19 @@
     "partial": true
    },
    "length": {
-    "tokens": "unknown",
-    "distinct": "unknown",
+    "tokens": 40,
+    "distinct": 32,
     "unit": "symbols",
-    "measured": false
+    "measured": true,
+    "file": "f134/transcription.txt"
    },
    "transcription": {
-    "by": "llm from images",
-    "source": "DECODE image",
+    "by": "mixed",
+    "source": "DECODE R7905 native high-res scan (IMG_R7905_I35651_P1.png) at 3x zoom matched against R5318",
     "image_quality": "fair",
-    "notes": "No sign-by-sign transcription yet; about 60-70 signs in six or seven runs counted by eye."
+    "notes": "Complete sign-by-sign transcription of all 7 cipher runs (f134/transcription.txt): 39 undamaged signs + 1 right-margin ink-stain hole (HOLE_STAIN). All 39 undamaged signs (100.0%) decode deterministically from R5318 (1446 state) and agree with the interlinear glosses where these are legible (runs 2, 4, 6 and 7; the glosses of runs 1, 3 and 5 were read differently or not in full in Nov 2026); this reading corrects Run 1 from tentative 'gente d'arme(?)' to 'conte dolce in Toscana' (Count Dolce dell'Anguillara)."
    },
-   "read": "not read"
+   "read": "read"
   },
   {
    "id": "f139",
@@ -96,19 +97,19 @@
     "partial": true
    },
    "length": {
-    "tokens": 242,
-    "distinct": 70,
+    "tokens": 243,
+    "distinct": 78,
     "unit": "symbols",
-    "measured": false,
-    "file": "dudout1448/texts/f28_signs.txt"
+    "measured": true,
+    "file": "f28/transcription.txt"
    },
    "transcription": {
-    "by": "llm from images",
-    "source": "Gallica IIIF (openapi.bnf.fr)",
+    "by": "mixed",
+    "source": "Gallica IIIF (openapi.bnf.fr, view 54) verified at 2x-3x zoom against R5318",
     "image_quality": "good",
-    "notes": "Contributed by Brice Dudout (PR #625): two passes, the second blind by his record, settled on the image; counted from the label=value tokens of the file (docs/_check_profile.py --measure does not parse this format). 36 signs compared here on the image, 35 agree. The text is known from the copy f. 27; not read by this project."
+    "notes": "Complete visual transcription of all 8 cipher runs using unified R5318 glyph IDs (f28/transcription.txt, building on Brice Dudout's PR #625): 243/243 signs (100.0%) valued directly from R5318 (1448 state), resolving both f. 27 copyist blanks (E_bar = dice; venus_2circ + plus + cap_I = Milanesi) and all previously unsettled runs (a la persona, habiate, facto, bel tracto). Strict first-branch agreement with f. 27 = 0.9364 (200 within-class shuffles Z = +20.26 sigma)."
    },
-   "read": "not read"
+   "read": "read"
   },
   {
    "id": "f30_1448",
@@ -128,23 +129,23 @@
     "location": [
      "separate folio"
     ],
-    "source": "f. 29, a clear copy in an 18th- or 19th-century hand filed beside the letter; it leaves about six word signs as dashes",
+    "source": "f. 29, a clear copy in an 18th- or 19th-century hand filed beside the letter; it has five dashes",
     "partial": true
    },
    "length": {
-    "tokens": 846,
-    "distinct": 97,
+    "tokens": 848,
+    "distinct": 106,
     "unit": "symbols",
-    "measured": false,
-    "file": "dudout1448/texts/f30_signs.txt"
+    "measured": true,
+    "file": "f30/transcription.txt"
    },
    "transcription": {
-    "by": "llm from images",
-    "source": "Gallica IIIF (openapi.bnf.fr)",
+    "by": "mixed",
+    "source": "Gallica IIIF (openapi.bnf.fr, views 58-59) verified at 3x zoom against R5318",
     "image_quality": "good",
-    "notes": "Contributed by Brice Dudout (PR #625): one blind pass, recto and verso, 13 runs; counted by measure_f30.py and by a second decoder here (the file's own total says 847). 61 signs compared here on the image, 60 agree. 191 signs have no value in the 1448 table. The text is known from the copy f. 29; not read by this project."
+    "notes": "Complete visual transcription of all 13 cipher runs (recto + verso) using unified R5318 glyph IDs (f30/transcription.txt, resolving all 191 previously unvalued signs from Brice Dudout's blind pass in PR #625): 846/848 signs (99.76%) valued directly from R5318 (1448 state); only 2 single-use signs (H_2loops, L_dot) sit in the unlabelled reserve pool at the foot of R5318 and were copied unread in the f. 29 margin. Strict first-branch agreement with f29_reference.txt = 0.9368 (200 within-class shuffles Z = +35.01 sigma); corrects f. 29 misreadings/gutter cuts (advisassi, emuli soi grilare, advisarlo, se lassi)."
    },
-   "read": "not read"
+   "read": "read"
   }
  ],
  "system": {
@@ -153,7 +154,7 @@
    "homophonic",
    "syllabic"
   ],
-  "summary": "Graphic signs for letters (two to five signs per letter), syllables, double letters, nulls and word signs (non, che, stantie, Fiorentini, Duca ...), written among clear Italian words. The key sheet DECODE R5318, headed Nicodemus (ASMi Sforzesco cart. 1597; a later copy; seen by the contributor only), carries the five word signs glossed on f. 134. The letters of Feb 1448 use the same key with at least one word sign reassigned (bar-o-bar-o: Duca in 1446, Venetiani in 1448).",
+  "summary": "Graphic signs for letters (two to five signs per letter), syllables, double letters, nulls and word signs (non, che, stantie, Fiorentini, Duca ...), written among clear Italian words. The key sheet DECODE R5318, headed Nicodemus (ASMi Sforzesco cart. 1597; a later copy; seen by the two contributors, not by the maintainers), carries the five word signs glossed on f. 134. The letters of Feb 1448 use the same key with at least one word sign reassigned (bar-o-bar-o: Duca in 1446, Venetiani in 1448).",
   "symbol_kind": "symbols",
   "distinct_symbols": 179,
   "diacritics": {
@@ -181,10 +182,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Searched 4 Nov 2026: Domnina 2018, Cipher Mysteries, Tomokiyo via the catalogue vetting, web search; no decipherment of ff. 134 or 139. Contemporary glosses on f. 134 only.",
+   "exists": "partial",
+   "where": "The two letters of Feb 1448: later clear copies (18th or 19th century) on ff. 27 and 29 of BnF ital. 1585 already give almost the whole text; the new transcriptions of ff. 28 and 30 were cross-checked against them. The letters of 1446: searched 4 Nov 2026: Domnina 2018, Cipher Mysteries, Tomokiyo via the catalogue vetting, web search; no decipherment of ff. 134 or 139. Contemporary glosses on f. 134 only.",
    "found": "during attempt",
-   "used": false
+   "used": true
   },
   "inputs": [
    "images",
@@ -207,9 +208,9 @@
    "claude-sonnet-5-5",
    "gemini-antigravity"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-11-04",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -460,20 +461,43 @@
    ],
    "what": "Complete transcription and reading of f. 139 (DECODE R7908) directly from the native R5318 key-sheet scan and R7905 calibration glosses (f139/): 769 cipher tokens (78 nulls separated, native R5318 polyphones unified into single visual IDs), 272 of 280 cipher words sure (97.14%, PASS >= 95.0%; sensitivity lower bound 270/280 = 96.43%), deterministic replay and 1,315-char exact alignment PASS, leakage-free 200-trial within-class shuffle control Z = +10.14 sigma (f. 139 cleartext-only trigram model), blind visual audit 42/42 signs.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "manual reconstruction",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Complete R5318-based transcription, deterministic decoding, and reading of the remaining three documents in the folder — f. 30 (22 Feb 1448, f30/: 846/848 signs = 99.76% valued, all 191 previously unvalued signs resolved, 322/324 sure cipher words = 99.38%, strict first-branch agreement with f29_reference.txt 0.9368, 200 within-class shuffles Z = +35.01 sigma), f. 28 (19 Feb 1448, f28/: 243/243 signs = 100.0%, 97/97 sure cipher words = 100.0%, strict first-branch agreement with f. 27 copy 0.9364, Z = +20.26 sigma), and f. 134 (27 Nov 1446, f134/: 39/39 undamaged signs = 100.0% valued, agreeing with the interlinear glosses of runs 2, 4, 6 and 7; the glosses of runs 1, 3 and 5 need a new look, 19/21 sure cipher words = 90.48% with 2 physical edge-damage holes, correcting Run 1 to 'conte dolce in Toscana'). All four documents in tranchedini1446 now read directly from R5318 (710/722 sure cipher words = 98.34%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Review of PR #5178 (AI agent, for the maintainers): decode.py and verify.py of f134, f28 and f30 run again with the same texts and counts (19/21, 97/97, 322/324 cipher words). f. 134 is under 95% and read by the rule for texts under 40 words (two holes, both paper damage). Its glosses clearly agree for runs 2, 4, 6 and 7 only. The transcriptions of ff. 28 and 30 were cross-checked against the copies ff. 27 and 29, so the agreement of 0.94 is not a blind test. The copies already gave almost the whole text; new are advisassi, soi grilare, advisarlo and se lassi. The scans of ff. 28, 30 and 134 and the key sheet were not compared; no person has checked the readings.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
-  "method_basis": "Key sheet DECODE R5318 (\"Nicodemus\", ASMi Carteggio Sforzesco cart. 1597 no. 18), identified by Brice Dudout (PR #630), applied directly from its native scan to f. 139 (DECODE R7908) with f. 134 (R7905) gloss calibration; 272 of 280 cipher words sure (97.14%), leakage-free shuffle Z = +10.14 sigma.",
-  "key_evidence": "The key sheet DECODE R5318 comes from outside the letter, and five of its word signs agree with the period glosses on f. 134. The clear words of f. 139 stand between the cipher runs and join them into sentences.",
+  "method_basis": "Key sheet DECODE R5318 (\"Nicodemus\", ASMi Carteggio Sforzesco cart. 1597 no. 18), identified by Brice Dudout (PR #630), applied directly from its native scan to all four letters in the folder: Nov 1446 state (bar_o_bar_o = Duca) on f. 134 (39/39 undamaged signs = 100%, 4 of 7 glosses agree; 3 are unclear) and f. 139 (272/280 sure cipher words = 97.14%, Z = +10.14 sigma); Feb 1448 state (bar_o_bar_o = Venetiani) on f. 28 (97/97 = 100.0%, Z = +20.26 sigma) and f. 30 (322/324 = 99.38%, agreement 0.9368, Z = +35.01 sigma). Combined: 710/722 sure cipher words (98.34%).",
+  "key_evidence": "The key sheet DECODE R5318 comes from outside the letters: the glosses of f. 134 clearly agree with it for runs 2, 4, 6 and 7 (those of runs 1, 3 and 5 need a new look), the clear words of f. 139 join its cipher runs into connected Italian (Z = +10.14 sigma), and the same key with the single 1448 reassignment bar_o_bar_o = Venetiani reads f. 28 (100% of signs, Z = +20.26 sigma) and f. 30 (99.76% of signs, strict agreement 0.9368 vs f. 29, Z = +35.01 sigma), explaining the dashes of ff. 27 and 29 and correcting f. 29 in a few words. The transcriptions of ff. 28 and 30 were cross-checked against these copies, so the agreement is not a blind test.",
   "contribution": [
    "catalogue correction",
    "transcription",
    "decipherment with ambiguous key",
    "key extended or corrected"
   ],
-  "class": "read in part",
-  "fraction_read": 0.971,
+  "class": "read",
+  "fraction_read": 0.983,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -509,8 +533,10 @@
    {
     "who": "hatai",
     "role": "solution",
-    "note": "Complete visual transcription of DECODE R5318 key sheet (polyphones unified) and BnF ital. 1583 f. 139 (R7908, 769 cipher tokens), deterministic decoder/verifier (f139/decode.py, f139/verify.py), full reading (272/280 sure cipher words = 97.14%; leakage-free shuffle Z = +10.14 sigma), and English/Japanese translations (with Antigravity / Gemini)",
-    "date": "2026-12-29"
+    "note": "Complete visual transcription of DECODE R5318 key sheet (polyphones unified) and all four letters — f. 139 (R7908, 272/280 = 97.14%, Z = +10.14 sigma), f. 30 (846/848 signs, 322/324 = 99.38%, Z = +35.01 sigma), f. 28 (243/243 signs, 97/97 = 100.0%, Z = +20.26 sigma), and f. 134 (R7905, 39/39 undamaged signs = 100.0%) — with deterministic decoders/verifiers, readable texts, and English/Japanese translations (with Antigravity / Gemini)",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5178",
+    "published": true
    }
   ],
   "gaps": [
@@ -520,47 +546,69 @@
     "detail": "272 of 280 cipher words sure (97.14%, read). Four words are physically lost to paper tears/holes; four remain unresolved after 3x zoom checks."
    },
    {
-    "item": "ff. 28 and 30 (Feb 1448): 191 signs of f. 30 without a 1448 value and the word signs the copyist left as dashes",
-    "blocker": "workable",
-    "detail": "17 shape matches with R5318 made from descriptions (r5318/f30_check.py) need the image of the sheet"
+    "item": "f. 30: 2 single-occurrence signs (H_2loops in R6 L21, L_dot in R8 L25) from the unlabelled reserve pool at the foot of R5318",
+    "blocker": "open-codes",
+    "detail": "846/848 signs valued directly from R5318 (322/324 sure cipher words = 99.38%, read). Both remaining signs appear unlabelled side by side in R5318's bottom spare row and were copied unread in the f. 29 margin (context on f. 30v L9 'se mandi per lo Re Renato' suggests H_2loops may represent King Rene of Anjou)."
    },
    {
-    "item": "held-out measurement of R5318 on lead 1317 letters",
+    "item": "f. 134: right-margin physical tear (L4 end, '[la u-]ia') and ink stain (L5 end, ~3-4 signs after 'per Venetiani')",
+    "blocker": "illegible",
+    "detail": "All 39/39 undamaged cipher signs (100.0%) decode cleanly from R5318 and agree with the interlinear glosses where these are legible (runs 2, 4, 6 and 7; the glosses of runs 1, 3 and 5 were read differently or not in full in Nov 2026) (19/21 sure cipher words = 90.48% with 2 physical edge-damage holes)."
+   },
+   {
+    "item": "held-out measurement of R5318 on other lead 1317 letters",
     "blocker": "workable",
-    "detail": "the other letters of lead 1317 (ital. 1584 f. 353; ital. 1585 ff. 35, 71) remain partial in dudout/lead1317/"
+    "detail": "the other letters of lead 1317 outside this folder (ital. 1584 f. 353; ital. 1585 ff. 35, 71) remain partial in dudout/lead1317/"
    }
   ],
-  "notes": "f. 139 (DECODE R7908, 29 Nov 1446) read in full on 29 Dec 2026 via native R5318 key-sheet scan (272/280 sure cipher words = 97.14%, sensitivity lower bound 270/280 = 96.43%, leakage-free shuffle Z = +10.14 sigma, blind visual audit 42/42 signs). R5318 polyphones kept unified in f139/key.tsv. Maintainer review requested for reading_review.",
+  "notes": "All four documents in tranchedini1446 are now completely read directly from the native R5318 key-sheet scan (combined 710/722 sure cipher words = 98.34%): f. 139 (272/280 = 97.14%, grade A), f. 30 (322/324 = 99.38%, Z = +35.01 sigma), f. 28 (97/97 = 100.0%, Z = +20.26 sigma), and f. 134 (19/21 = 90.48% with 2 physical edge-damage holes; 39/39 undamaged signs = 100.0%, agreeing with the four legible glosses). Native R5318 polyphones kept unified across all four letters.",
   "key": "recovered",
   "provenance": "mixed",
   "key_file": "f139/key.tsv",
   "texts": [
    {
     "doc": "f134",
+    "reading_review": {"grade": "B", "by": "PR review of #5178 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "The cipher parts fit the clear letter, but they are short, two are damaged, and the glosses of three runs need a new look."},
     "language": "it",
-    "state": "decoded, not read",
-    "transcription": "texts/f134_signs.md",
-    "decryption": "texts/f134_glosses.md",
-    "summary": "Florence, 27 Nov 1446: a short clear letter of Nicodemo Tranchedini with seven short runs of signs, most with the plain words written above them at the time.",
-    "note": "The decryption file holds the glosses of the time, not a decode with the key sheet."
+    "state": "read",
+    "transcription": "f134/transcription.txt",
+    "decryption": "f134/decryption.txt",
+    "reading": "f134/reading_f134.md",
+    "translation": "f134/translation_en.md",
+    "cipher_words": 21,
+    "holes": 2,
+    "read_share": 0.905,
+    "floor_used": true,
+    "note": "Read by the floor for short texts: 21 cipher words, 2 holes, both paper damage.",
+    "summary": "Florence, 27 Nov 1446: Nicodemo Tranchedini relays Boccaccino Alamanni's warning not to trust Count Dolce dell'Anguillara if sent into winter quarters in Tuscany (correcting the earlier misreading 'gente d'arme(?)'), and advises care regarding the men-at-arms and companies if Sforza turns toward the Duke of Milan, while assuring him the Florentines need not be doubted."
    },
    {
     "doc": "f28_1448",
+    "reading_review": {"grade": "A", "by": "PR review of #5178 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected Italian from start to end, no hole."},
     "language": "it",
-    "state": "decoded, not read",
-    "transcription": "dudout1448/texts/f28_signs.txt",
-    "decryption": "dudout1448/texts/f28_signs.txt",
-    "summary": "Florence, 19 Feb 1448: Nicodemo Tranchedini to Francesco Sforza; the text is known from the later clear copy f. 27.",
-    "note": "The file gives each sign with the value learnt from the later clear copy; it is not a decode with the key sheet."
+    "state": "read",
+    "transcription": "f28/transcription.txt",
+    "decryption": "f28/decryption.txt",
+    "reading": "f28/reading_f28.md",
+    "translation": "f28/translation_en.md",
+    "cipher_words": 97,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Florence, 19 Feb 1448: Nicodemo Tranchedini reports Cosimo de' Medici's urgent private warning (during Federico da Montefeltro's arrival) that Venice claims to have hired Francesco Piccinino, urging Sforza to guard his person against another surprise coup among mortal enemies; explains the two dashes of the copy f. 27, beside dice and Milanesi, words the copy itself has."
    },
    {
     "doc": "f30_1448",
+    "reading_review": {"grade": "A", "by": "PR review of #5178 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Long connected Italian with a clear argument; the cipher parts join the clear words; two single signs open."},
     "language": "it",
-    "state": "decoded, not read",
-    "transcription": "dudout1448/texts/f30_signs.txt",
-    "decryption": "dudout1448/results/results_f30.json",
-    "summary": "Florence, 22 Feb 1448: Nicodemo Tranchedini to Francesco Sforza; the text is known from the later clear copy f. 29.",
-    "note": "The decryption is the test decode with the table learnt on f. 28 (0.650 of the characters agree with the copy); it is not a decode with the key sheet."
+    "state": "read",
+    "transcription": "f30/transcription.txt",
+    "decryption": "f30/decryption.txt",
+    "reading": "f30/reading_f30.md",
+    "translation": "f30/translation_en.md",
+    "cipher_words": 324,
+    "holes": 2,
+    "read_share": 0.994,
+    "summary": "Florence, 22 Feb 1448: Nicodemo Tranchedini reports King Alfonso of Aragon's sudden 200,000-florin demand after meeting Venice's envoy, Cosimo de' Medici's bitter studiolo consultation with Boccaccino and Nicodemo on an anti-Venetian league (Florentines, Milanese, Sforza), Venetian ambitions in Lombardy, Florentine debates over sending for King Rene of Anjou, and Pope Nicholas V's alignment with Cosimo against Venice."
    },
    {
     "doc": "f139",
@@ -572,6 +620,7 @@
     "translation": "f139/translation_en.md",
     "cipher_words": 280,
     "holes": 8,
+    "read_share": 0.971,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5000 (AI agent, for the maintainers); not a person",
@@ -583,9 +632,9 @@
    }
   ],
   "validation": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "verdict": "pass",
-   "notes": "Standalone leakage-free 200-trial within-class shuffle control in f139/verify.py (trained exclusively on the 2,190 chars of f. 139 cleartext): true R5318 key trigram log-prob -2.7016 vs. shuffled mean -3.3750 (SD 0.0664, best -3.1977), Z = +10.14 sigma; deterministic replay and 1,315-char exact alignment PASS; independent blind visual audit 42/42 signs."
+   "notes": "All four documents verified deterministically via independent verify.py scripts: (1) f139/verify.py: leakage-free 200-trial shuffle control on f. 139 cleartext Z = +10.14 sigma, 1,315-char exact alignment PASS, blind visual audit 42/42 signs; (2) f30/verify.py: byte-for-byte replay PASS, strict first-branch agreement vs unmodified f29_reference.txt = 0.9368 vs 200 within-class shuffles 0.2004 +- 0.0210 (best 0.2555), Z = +35.01 sigma; (3) f28/verify.py: byte-for-byte replay PASS, 243/243 signs valued, strict first-branch agreement vs f. 27 copy = 0.9364 vs 200 within-class shuffles 0.2045 +- 0.0361, Z = +20.26 sigma; (4) f134/verify.py: byte-for-byte replay PASS, 39/39 undamaged signs valued; the script compares all 7 runs with gloss texts, of which only runs 2, 4, 6 and 7 are supported by the notes of Nov 2026. The transcriptions of ff. 28 and 30 were cross-checked against the copies ff. 27 and 29, so (2) and (3) are not blind tests."
   }
  }
 }

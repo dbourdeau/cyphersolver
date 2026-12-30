@@ -1,37 +1,7 @@
-# No. 19 · Pera, 3 October 1771 · English translation of the cipher
+# No. 19, Pera, 3 October 1771: English translation
 
-<!-- The headings match the Polish edition. Square brackets mark supplied or uncertain wording and gaps. An ellipsis may cover adjacent unread groups or uninterpreted key output. Diplomatic titles and geographical names are translated where their sense is clear. -->
+By Krzysztof Atlasiewicz, with an AI model (issue #5157, CC BY 4.0). [?] = doubtful, [...] = not understood, [99] = an unread figure. The review did not check it line by line.
 
-### s98.01–07
+The reply of the Court of Vienna has already arrived in Petersburg. Prince Kaunitz did not communicate it to the Muscovite envoy, Prince [99], who is in Vienna, which [gives?] [...] the ministers residing [there] to believe that this reply was not to the taste of the Empress and her minister. The minister [?], on the pretext of keeping company with the heir to the throne, who is recovering from an illness, avoids conversation with minister [794], forming [...] a plan for supporting his proposals, in which it was found out that on the Dnieper and [452] and [90] small [167], that the envoy means to use them for his army and land it at once [...] on the coast of Romania [Rumelia], so as by this means to force the Turk to accept those proposals, which might at once seem even the best, yet without enlarging those which the Court of Vienna declared.
 
-The Viennese court’s reply has already arrived in [...], [?which] Prince Kaunitz did not communicate [?to the Muscovite envoy] [...] in Vienna. [...] him [...] those [residing] there to believe that the reply [?was] not to the taste [...] and her [...].
-
-### s98.08–18
-
-The minister [...] on the pretext of spending time with the heir [?to the throne], who is recovering from an illness, [avoids] conversation [with the minister] [...], framing [...] a plan to press his proposals.
-
-[...] it was discovered that [on] the Dnieper [719][90] small [...], that the envoy intends [to make use] of them for his own [...] to land [...].
-
-### s98.19–24
-
-[...] Rumelia, so that by this [means] they would [?themselves] compel [the Turks] to accept [those] [proposals] [that] [...] [seemed] best, [?without extending] [those] [...] that the Viennese court [...].
-
-### s99.01–07
-
-[See], [...] Your Excellency my Benefactor, how Moscow [uses] every [means] to carry its [plan] through, [...] while Prince Kaunitz and [...] [avoid] every occasion for [...].
-
-### s99.08–10
-
-[...] do not [get on] with France, which is [our] misfortune. The French envoy excused himself to me,
-
-### s99.11–15
-
-when I [?made] representations to him [...] about the conduct of the [Viennese] court, that [...] winter [...] something new [will happen], which [...] this whole machinery of negotiation. I confess, as to the negotiation, when
-
-### s99.16–20
-
-[...] I can write of it, that I see nothing encouraging even in the [time] to come. [?Promises] are always [?fine], but [...] the power [avoids] [...], and so as long as [...].
-
-### s99.21–25
-
-With France [?and Berlin] [?there will be] [...] for us [...], one should [?expect] nothing [633] [these] two powers, and [?only then], for the [best] catch of fish is to be had in [?troubled water].
+See now, Sir, how Moscow uses every means to finish its plan, which seems to me [...], when Prince Kaunitz and the Queen of Hungary avoid every occasion for war; they do not communicate with France; all of which is our misfortune. The French envoy, when I made representations to him about the inaction of the Court of Vienna, let slip to me that this winter something new will surely happen that will change the whole machine of the negotiation. I confess that, when I can write [726] of the negotiation, I see nothing comforting in the time to come either. The promises are always fine, but [399] power avoids war; and so, as long as the friendship of Vienna with [France?] [...] is [116] to us [107], one need not expect a war of these two powers, and only this, that in troubled water the fishing is best.

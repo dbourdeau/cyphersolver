@@ -1,6 +1,6 @@
 # garachanine1876: Milutin Garašanin's four secret diplomatic letters from Grocka to Athens (April–May 1876, Academy of Athens 180517, 180532, 180548, 180569)
 
-Status: finished (read in part; full 24-symbol `LEXICOGRAPHIE STRATÉGIQUE` key phrase recovered from ciphertext alone across three cyclic shifts; 533 of 582 cipher words = 91.6% decoded verbatim with `i`/`j` folded; 49 holes from 1 ink blot, 3 off-table symbols, and 45 manuscript writer slips where no surviving key sheet or contemporary decipherment confirms the mended letter externally).
+Status: read in part (full 24-symbol `LEXICOGRAPHIE STRATÉGIQUE` key phrase recovered from ciphertext alone across three cyclic shifts; 533 of 582 cipher words = 91.6% decoded verbatim with `i`/`j` folded; 49 holes from 1 ink blot, 3 off-table symbols, and 45 manuscript writer slips where no surviving key sheet or contemporary decipherment confirms the mended letter externally).
 
 ## Provenance and image rights
 
@@ -77,7 +77,7 @@ No earlier reading was found in the Academy of Athens digital repository, DECODE
 ## Remaining gaps
 
 - `180517` p. 1 L21 (`e2e3e3e2?` → `elle[s]`, 1 of 222 cipher words) — blocker: illegible; a dark ink blot / paper loss obscures the final cipher symbol (`e` = `s`).
-- `180517` (16 mended manuscript writer slips), `180532` (24: 1 off-table `g4` + 23 writer slips), `180548` (6 writer slips), and `180569` (5: 2 off-table `r3`, `o3` + 3 writer slips) = 51 words across the four letters — blocker: no-key-material; every sign is legible on the scans and transcribed verbatim, but no surviving key sheet, clear copy, or contemporary decipherment exists to confirm the intended letters externally, so every corrected word is counted as a hole.
+- `180517` (16 mended manuscript writer slips), `180532` (21: 1 off-table `g4` + 20 writer slips), `180548` (6 writer slips), and `180569` (5: 2 off-table `r3`, `o3` + 3 writer slips) = 48 words across the four letters — blocker: no-key-material; every sign is legible on the scans and transcribed verbatim, but no surviving key sheet, clear copy, or contemporary decipherment exists to confirm the intended letters externally, so every corrected word is counted as a hole.
 - Prior-work check of Kliment Džambazovski's 1982 chapter (*Greek-Serbian Cooperation 1830–1908*, Belgrade, pp. 137–147) — blocker: needs-physical-access; full text is not available online to check whether any of these four letters was summarized or printed there.
 
 ## Transcription doubts

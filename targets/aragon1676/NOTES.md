@@ -1,6 +1,6 @@
 # aragon1676: Cardinal Pascual de Aragón to his brother Pedro de Aragón (BNE Mss/2043), system S1, p. 0496
 
-Status: read in part, open avenues (1298 of 1426 words, 91.0%; four rounds. 27 Dec 2026, second copy of the signs of Carlos Ortega's papers 5 and 6: ff. 72-73, 289 of 330 words, and f. 660r, 91 of 100; see "Papers 5 and 6, a second copy". 27 Dec 2026, Carlos Ortega: these two papers read, 277 of 330 and about 82 of 101; see "Two more papers". 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
+Status: read in part, open avenues (2410 of 2695 words, 89.4%; five rounds. 29 Dec 2026, Carlos Ortega: twelve letters of 1675-1677, 1112 of 1269 words in eleven of them, two over 95%; letter 11 is decoded, not read, and not counted; see "Twelve letters". 27 Dec 2026, second copy of the signs of Carlos Ortega's papers 5 and 6: ff. 72-73, 289 of 330 words, and f. 660r, 91 of 100; see "Papers 5 and 6, a second copy". 27 Dec 2026, Carlos Ortega: these two papers read, 277 of 330 and about 82 of 101; see "Two more papers". 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Not in the catalogue; first reported in issue #254
 (new lead "BNE Mss/2043"). No DECODE record found, nothing at Cryptiana (Tomokiyo), no edition found.
@@ -139,6 +139,53 @@ The stricter rule also turns some words of the first count into holes (*generica
 
 Files: `medellin_transcription_3.txt`, `medellin_copy_B_3.txt` (the blind copy as handed in), `medellin_sign_changes_3.tsv`, `medellin_decryption_3.txt`, `medellin_reading_3.md`, `medellin_translation_3.md`, `medellin_clear_copy_f75v.txt`, `medellin_criterion_3.md` and `medellin_criterion_3.sha256`, `medellin_count_3.py`.
 
+## Twelve letters of 1675-1677 (29 Dec 2026, issue #5195)
+
+Sent by Carlos Ortega (coforfe), made with Claude Code, CC BY 4.0. Carlos Ortega went through the whole volume in the BNE viewer (images 1-687) and
+counts 135 pieces with cipher: 33 with a decipherment of the time in the margin, 83 with a clear copy on another leaf, 6 in other ciphers,
+and 13 with neither. These are the thirteen: f. 660r, which we had (paper 6), and the twelve letters below. The clear copies were matched by
+their opening or their subject, not letter by letter. We did not check the survey.
+
+| letter | folios | place and date | words | share |
+|---|---|---|---|---|
+| 7 | ff. 79r-81r | Toledo, 28 December 1675 | 156 of 179 | 87.2% |
+| 8 | ff. 169r-170v | Ventosilla, 1 February 1676 | 139 of 160 | 86.9% |
+| 9 | ff. 171r-172r | Ventosilla, 5 (?) February 1676 | 138 of 157 | 87.9% |
+| 10 | ff. 179r-180r | Toledo, 10 February 1676 | 53 of 65 | 81.5% |
+| 11 | ff. 182r-183r | Toledo, 16 February 1676 | 122 of 158 | 77.2% |
+| 12 | ff. 185r-186r | La Puente, 22 March 1676 | 62 of 76 | 81.6% |
+| 13 | f. 587r-v | Aranjuez, March 1677 (day lost in the fold) | 40 of 44 | 90.9% |
+| 14 | ff. 588r-589r | Aranjuez, 5 (?) March 1677 | 124 of 139 | 89.2% |
+| 15 | ff. 614r-615r | Aranjuez, 22 (?) March 1677 | 112 of 131 | 85.5% |
+| 16 | ff. 656r-657r | Villasequilla, 25 March 1677 | 138 of 163 | 84.7% |
+| 17 | f. 675r-v | Toledo, 27 (?) March 1677 | 73 of 75 | 97.3% |
+| 18 | f. 658r | undated; March 1677 (from its place in the volume) | 77 of 80 | 96.2% |
+| all but letter 11 | | | 1112 of 1269 | 87.6% |
+
+Letter 11 is **decoded, not read**: several of its clauses do not join, and the author too calls it the least certain. It is left out of the total. With it the twelve letters have 1234 of 1427 words (86.5%), and the folder 2532 of 2853 (88.7%).
+
+All go from the cardinal to Don Pedro, but for letter 18, to the Duke of Segorbe. Files: `medellin_transcription_4.txt`, `medellin_decode_4.py`
+(writes `medellin_decryption_4.txt`), `medellin_reading_4.md`, `medellin_translation_4.md` (the author's English), `medellin_words_4.tsv` (what the key
+gives beside each word that is a hole). `replay.py` replays these twelve letters.
+
+**What was checked.** All thirteen sign tables were decoded with our `medellin_key.tsv` by a new script. The output is the author's in every line, except
+`do` = *fo*, which our table did not have. `do` (*favorecerle*, *forma*) and `ge~` = *ñe* are now in the table, with the nulls of the first key (291, 296, 361, 396, 616, 621, 916).
+The author marks the `xe`-like sign at the end of a sentence as a stop (`p.`); elsewhere `xe` cancels the sign before it.
+
+**The count.** The author gives the reading in modern Spanish. Each word was set against the key output by script and printed in the letters of the key.
+A word is a hole when a letter is lost in the fold, rests on a doubtful sign, is corrected, or is marked (?) by the author. Old spellings that the
+key gives (*mesmo*, *dende*, *quando*, *coreo* for *correo*) are not holes. `cu` for *bu* is one, as in papers 1-6. The script now and then takes a short sound
+word for a hole, so the figures are lower limits.
+
+**F. 660r, a third copy.** The author copied its signs before seeing ours. 266 of the 270 signs are the same; the others are the stop sign (three
+times) and one 45 where we had 44?. The new value `do` gives *forma*, and the stop sign accounts for *ella*, *criados* and *dias*. The signs give *publica*, where
+we supposed *publicada*. We keep our count of 91 of 100 for this paper.
+
+**Not checked.** No page image was opened in this review. There is one copy of the signs of the twelve letters, by a reader who knew the key: this is not a blind
+test. The control in the issue (Spanish trigrams: -2.16, best of 1,000 shuffled keys -3.44) was not repeated. No person has checked the readings for us.
+
+**A lead.** F. 558r-v is in a second cipher, and its text seems to stand in clear on ff. 556r-557v (the author compared only the opening). Not worked.
+
 ## Transcription doubts (ff. 28-52)
 
 - three lines of f. 50v - read: after the clear copy was seen (a bad crop had left them out); checked: image, decode (by the contributor)
@@ -170,6 +217,8 @@ Files: `medellin_transcription_3.txt`, `medellin_copy_B_3.txt` (the blind copy a
 - no held-out page with a clear is left to test the key again (every margined page chosen has been used once) - blocker: no-key-material; a new test needs another page with a contemporary decipherment
 - ff. 28-52: 65 of 901 words with letters in the fold or slips - blocker: needs-physical-access; the clear copies give the words, the signs need a photograph with the volume opened wider
 - *ferrión* (f. 51v) - blocker: open-codes; clear in cipher and copy, meaning not known
+- ff. 79-186, 587-675: letters lost in the fold (line ends and starts) - blocker: needs-physical-access; the likely words stand in braces, the signs need a photograph with the volume opened wider
+- ff. 79-186, 587-675: doubtful signs, slips and the places the author marks with (?) - blocker: workable; letter 11 (ff. 182r-183r) first, whose sentences do not join; one copy of the signs, a second separate copy has not been made
 
 Not gaps of this reading (scope): the interlinear clear on the right page was not read and was not used, so that the held-out
 test stayed clean (declared deviation above); it is not part of this reading. The other S1 pieces of the volume (about 90-110,
@@ -178,7 +227,7 @@ Oropesa and Valencia/Valenzuela are not established here; the content points to 
 
 ## Open avenues
 
-F. 75v and the second copy of ff. 72-73 and f. 660r were done on 27 Dec 2026. A second copy of ff. 30-31 and 50-52, and p. 0496 with the fuller key by the strict count, are still to do.
+F. 75v and the second copy of ff. 72-73 and f. 660r were done on 27 Dec 2026. A second copy of ff. 30-31 and 50-52, and p. 0496 with the fuller key by the strict count, are still to do. So is a second copy of the signs of letters 7-18 (issue #5195), first of letter 11 (ff. 182r-183r), the least certain.
 
 ## Escalation
 
@@ -190,3 +239,4 @@ F. 75v and the second copy of ff. 72-73 and f. 660r were done on 27 Dec 2026. A 
 - [x] key-rebuild, 26 Dec 2026: fuller key from ff. 135v-136r (0.989 on ff. 136v-137r); p. 0496 transcribed again with it on 27 Dec 2026
 - [x] retry, 27 Dec 2026: ff. 72r-74v and f. 660r copied a second time by a separate reader and decoded with the same key (289 of 330 and 91 of 100 words)
 - [x] retry, 27 Dec 2026: p. 0496 transcribed again and decoded with the fuller key (63 of 99 words whole, against 45)
+- [x] siblings, 29 Dec 2026: Carlos Ortega went through images 1-687 and counts 13 cipher pieces with no decipherment of the time; all thirteen are now in this folder

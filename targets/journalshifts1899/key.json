@@ -1,6 +1,6 @@
 {
  "kind": "shifts",
- "explanation": "The step is given for each notice in key.json: 1 for A. R. L., Bébé, D. 11, K. 7, A. B. R. and B. J. M.; 2 for H. X.; 3 for 29; 7 for Salve 21; 19 for A. E. F. T. Q. M.",
+ "explanation": "The step is given for each notice in key.json: 1 for A. R. L., Bébé, D. 11, K. 7, A. B. R. and B. J. M.; 2 for H. X.; 3 for 29; 7 for Salve 21; 19 for A. E. F. T. Q. M; 7 the other way for 12, whose cipher alphabet has W and leaves out K.",
  "key": {},
  "notices": {
   "1900-05-02": {
@@ -67,6 +67,12 @@
    "shift": 7,
    "alpha": "25",
    "heading": "Salve 21"
+  },
+  "1900-07-14": {
+   "shift": -7,
+   "alpha": "25",
+   "cipher_alphabet": "tuvwxyzabcdefghijlmnopqrs",
+   "heading": "12"
   }
  }
 }

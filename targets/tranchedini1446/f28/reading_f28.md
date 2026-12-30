@@ -1,0 +1,8 @@
+<!-- measure: clear_markup=* -->
+# tranchedini1446: reading of BnF italien 1585, f. 28 (19 Feb 1448)
+
+## Reading
+
+*Signore, in questa ora circa 23 essendo io andato col magnifico Cosimo, Boccaccino, et gli altri al riscontro del signor messer Federico, quale è giunto qui con una grande acqua, et nondimeno è stato ricevuto onorevolmente, et alloggia alla Corona. Essendo* Cosimo et gli altri *in camera con esso signor Federico, mi tirò da canto* Cosimo et disse che i Veneziani *in quella ora avevano scritto certificatamente, che* Francesco Piccinino è loro soldato, et che in pochissimi dì i Fiorentini sentiranno *le più felici novelle per* i Collegati che mai sentissero, et dice Cosimo che scrivono in modo che gliene pare essere certo, et forte si doleva, *dubitando non gli crediate questo, come mai non gli avete voluto credere di molti altri, massime* del signor Sigismondo et di Troilo. *Concludendo che questa era la maggior* botta che mai avesse avuta la S.V., se già non lo faccia contro voglia dei Milanesi. *Et che loro non pigliassero questa ingiuria a petto, preghiamo* Cosimo et noi tutti vi abbiate *sollecita et diligentissima cura, massime* alla persona, essendo in tutto situato fra cordiali o capitali nemici come siete, a tanto almanco che alla S.V. venga fatto qualche altro bel tratto.
+
+*Il signor messer Federico è venuto qui perché questa Signoria l'accordi col signor Sigismondo et facciali rendere il suo, et per provare di avere ducento altre lance per pareggiare il signor Sigismondo. Se guerra andasse avanti, forse gli verrebbe fatto di cento tanto più. Da Firenze, 19 Febbraio 1448. Servitore Nicodemo.*
