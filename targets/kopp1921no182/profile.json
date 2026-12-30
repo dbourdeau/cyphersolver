@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "target": "kopp1921no182",
+ "title": "Soviet SWET cipher radiogram no. 182, Kopp (Berlin) to Chicherin (Moscow), 4 April 1921 (Catalogue 669)",
+ "documents": [
+  {
+   "id": "669",
+   "read": "not read",
+   "date": "1921-04-04",
+   "year": 1921,
+   "shelfmark": "NARA RG 59, CDF 861.00, M316 roll 41, frame 0794; last 33 groups again at the foot of frame 1066",
+   "country": "Soviet Russia",
+   "route": "Viktor Kopp (Berlin) -> Georgy Chicherin (Moscow)",
+   "places": {
+    "from": "Berlin",
+    "to": "Moscow"
+   },
+   "language": "Russian",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 445,
+    "distinct": 95,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0794.jpg",
+    "image_quality": "fair",
+    "notes": "190 groups. Two agent copies agree on 187 of 190 fields; 3 and 5 are hard to tell apart on this typewriter. 5 digits filled after the measurement by two blind readers; 14 pairs have no value. Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "transposition"
+  ],
+  "summary": "SWET 1921 two-digit substitution table followed by a width-26 columnar transposition (order 006p; the printed indicators say 007).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 100,
+  "digit_groups": {
+   "width": "2",
+   "separation": "contiguous"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "sibling_key": "Table and order 006p of targets/swet1921, both used unchanged."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Yes: research/hunt_2026-12-22/nara_other/held.json in this repository (Daniel Bourdeau, 22 December 2026), a draft reading. Its text was not opened before the measurement, but the order 006p was taken as a candidate from messages.json of the same hunt. Printed editions: not verified."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. Claude agents transcribed, decoded and read the message; no person has checked the transcription or the reading.",
+  "models": [
+   "Claude"
+  ],
+  "tools": [
+   "replay.py",
+   "measure.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two agents copied the image separately; 187 of 190 fields agree. Differences in 3 and 5 were settled by the shape of the ink or left open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the published table and order 006p to the 890 digits. The printed indicators give length 890 but order 007. Order 006p gives running Russian and 007 none (four-letter score -2.49 against -4.22). The indicator is not explained.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement on the last 60% of the pairs, criterion hashed before the decode: Q 0.915 against 0.612 for the best of 200 random orders. The lead of 0.303 just meets the required 0.30.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Two agents divided and read the decode separately; disagreements are holes. 70 of 99 words are sure for both.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Published SWET table and order 006p (targets/swet1921), both unchanged. The text is decoded, not read: only 70.7% of the words are sure for both readers.",
+  "key_evidence": "The printed indicators give length 890 but order 007. Order 006p gives running Russian and 007 none (four-letter score -2.49 against -4.22). The indicator is not explained.",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "mixed",
+  "fraction_read": 0.7071,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "two_readers.tsv: 70 of 99 words sure for both readers; probable, restored and disagreed words counted unread.",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "Russian four-gram counts targets/swet1921/dvp.u32.gz",
+   "file": "transcription.txt",
+   "tokens": 445,
+   "types": 95,
+   "nulls": {
+    "random_order": {
+     "n": 200,
+     "mean": 0.5025,
+     "max": 0.6121
+    }
+   },
+   "verdict": "pass",
+   "notes": "measure.py. Q = share of four-letter runs known to the model on the last 60% of the pairs: 0.9151. Required: Q >= 0.85 and a lead of 0.30 over the best random order; the lead is 0.3030. The threshold inside Q was set on published texts before the hash."
+  },
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "solution",
+    "date": "2026-12-22",
+    "source": "research/hunt_2026-12-22/nara_other/held.json",
+    "note": "First read by Daniel Bourdeau, 22 December 2026 (held.json)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "SWET table, targets/swet1921/key.tsv, and order 006p, targets/swet1921/pool.tsv, unchanged."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Brice Dudout, with Claude agents: transcription, replayable decode and contribution to the reading."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "words 5, 12, 34, 92 and 99 (измюлл, инзадел, говева, ви??и, 00)",
+    "blocker": "workable",
+    "detail": "Open, or the two readers do not agree; left as holes."
+   },
+   {
+    "item": "21 restored and 3 probable words",
+    "blocker": "workable",
+    "detail": "A check of the image by a person, or a second reception, could settle them."
+   }
+  ],
+  "key_file": [
+   "key.json",
+   "../swet1921/key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "669",
+    "label": "Kopp to Chicherin, SWET radiogram no. 182 (4 April 1921)",
+    "state": "decoded, not read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "Russian",
+    "read_share": 0.7071,
+    "cipher_words": 99,
+    "holes": 29,
+    "summary": "Polish politics: ratification of the Riga treaty, the plans of Karl, a coming conflict over a rural bank and the agrarian reform. Many words are restored. 70 of 99 words sure."
+   }
+  ]
+ }
+}
