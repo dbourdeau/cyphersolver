@@ -43,6 +43,7 @@ The cataloguer: "for the most part composed of numbers possibly representing enc
 - EAP 823-1-1-11 and 823-1-1-13 (19th c. scrolls): "magic cryptographic words". No transcription.
 - IHA0858 and IHA1146 (Arabic, 20th c.): spectacle-letter alphabets.
 - Paris, d'Abbadie 96: "écriture secrète, dite des Liqawnt" (d'Abbadie 1859) is, in the modern record, a short text of abbreviations called *nagara liqāwǝnt*, hardly intelligible. Not a letter cipher as far as the record shows; leaf not seen.
+  **Corrected 28-29 Dec 2026:** it is a letter cipher, ten pairs of letters that change places; see `targets/abbadie96`. The rule itself was already in print (Kebede 2017, table 14).
 - Also met on the way: Vat. et. 118, three squares with undeciphered symbols and Greek text; not followed up.
 
 No unread row. `candidates.json` is empty.

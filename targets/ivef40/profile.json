@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "ivef40",
+ "title": "A prayer written backwards in an Organon of Mary, St Petersburg, IOM RAS, IV Ef. 40",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "St Petersburg, Institute of Oriental Manuscripts, IV Ef. 40, ff. 185v-186",
+   "date": "probably 17th century (written for the owner of a book of the 17th century by its hand); before 1894",
+   "year": 1650,
+   "country": "Ethiopia",
+   "route": "none (prayer added to a book)",
+   "language": "Ge'ez",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": ""
+   },
+   "length": {
+    "tokens": 121,
+    "distinct": 44,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "B. A. Turaev, ZVORAO 13 (1901), p. 06",
+    "image_quality": "good",
+    "notes": "From the print; no photograph of the manuscript was seen."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 44,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "summary": "Ge'ez words written backwards one by one, the words in their normal order except two pairs; the rest of the prayer is in ordinary writing."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Turaev 1901 prints the words as meaningless combinations of sounds; Platonov 1996 and the Beta maṣāḥǝft record do not explain them.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for a heavier sweep for Ethiopian ciphers; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "tools": [
+   "Beta maṣāḥǝft corpus",
+   "Python"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Found by a program that read every word of the open Beta maṣāḥǝft corpus backwards and looked for known names and formulas.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Taken from Turaev's print of 1901, which has one line more than the online record.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "what": "Turned round, the words give the five nails of the Cross, \"is named Theos\" and three names of the Trinity; the first two words stayed open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "The same names and the nails stand in ordinary writing in a prayer of EMIP 510; only 2.2% of ordinary words of three signs or more give another word when reversed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "what": "The first two words read as \"with the Cross\" (or \"the crucifixion\"), a word found in a hymn and in a homily on the Cross.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "A second reader (a separate agent) compared the print sign by sign: one word corrected (ክሩቡ, 'blessed', not a name), and the last two names found in clear in Vat. et. 13, f. 27v.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Dated: the prayer was written for the owner named in the book's main text (Turaev 1901), a book of the 17th century by its hand; given to Alexander III (d. 1894).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "A plain reversal has no key to fit; 2.2% of ordinary words of three signs or more give another word when reversed (9.4% with two-sign words), here all 36 do."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "method_basis": "The backward writing was found from the words themselves; clear copies in other books confirmed the names afterwards.",
+  "key_evidence": "All 36 words give Ge'ez words or names that stand in clear in other texts (EMIP 510, Vat. et. 13).",
+  "contribution": [
+   "key recovered"
+  ],
+  "verification": [
+   "independent clear copy"
+  ],
+  "credits": [
+   {
+    "who": "turaev-b",
+    "role": "transcription",
+    "note": "printed the text in 1901"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "a",
+    "label": "the prayer",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "gez",
+    "state": "read",
+    "cipher_words": 36,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "A prayer for a traveller by the nails of the Cross and the names of the Trinity.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6, the session that made the reading; not a person",
+     "date": "2026-12-29",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The sentences are complete and the names stand in clear in other prayers."
+    }
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "36 of 36 backward words; decode.py.",
+  "gaps": [],
+  "key_file": "key.txt"
+ }
+}

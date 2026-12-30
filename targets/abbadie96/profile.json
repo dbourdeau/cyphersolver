@@ -6,8 +6,8 @@
   {
    "id": "a",
    "shelfmark": "Paris, BnF, Éthiopien d'Abbadie 96, f. 2r",
-   "date": "undated; in a 16th-century book, before 1859",
-   "year": 1859,
+   "date": "undated; in a 16th-century book, before 1848",
+   "year": 1848,
    "country": "Ethiopia",
    "route": "none (note in a book)",
    "language": "Ge'ez",
@@ -56,12 +56,12 @@
   "key_order": "alphabetical",
   "word_division": "kept",
   "summary": "Consonants change places in pairs (h-ʾ, l-m, s-ṣ, r-n, q-g, t-d, k-w, y-z, ṭ-p̣, f-b); the vowel of each Ethiopic letter is kept.",
-  "notes": "The key is written above the words. The pair k-w is blotted there."
+  "notes": "The key is written above the words. The pair k-w is blotted there; a table in another manuscript has it (Kebede 2017)."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "d'Abbadie 1859 and Chaîne 1912 mention a secret writing and do not explain it; four clear words stand on the page itself.",
+   "where": "d'Abbadie 1859 and Chaîne 1912 mention a secret writing and do not explain it; four clear words stand on the page itself. The system is in print from another manuscript (Kebede 2017, pp. 229-231), found after the reading; it does not mention this leaf.",
    "found": "during attempt",
    "used": false
   },
@@ -75,7 +75,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "tools": [
    "Gallica images",
    "Python"
@@ -111,6 +111,12 @@
    "kind": "literature search",
    "what": "Five printed catalogues, ten EMML volumes, two inventories and three web searches: no explanation of the rule found.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Kebede's Hamburg dissertation (2017) prints the same ten pairs from a private notebook, with k-w and y-z clear, and calls the method täwlaṭ.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -119,7 +125,7 @@
   "method": "read with known key",
   "first_break": true,
   "method_basis": "The rule is written on the same page, above the words.",
-  "key_evidence": "The program gives the clear word written on the page for four of four words.",
+  "key_evidence": "The program gives the clear word written on the page for four of four words. The same ten pairs are printed from another manuscript (Kebede 2017, table 14).",
   "contribution": [
    "transcription"
   ],
@@ -132,6 +138,11 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "the key and four clear words on the page"
+   },
+   {
+    "who": "kebede-gm",
+    "role": "historical research",
+    "note": "printed the same table from another manuscript in 2017"
    }
   ],
   "key_file": "key.tsv",
