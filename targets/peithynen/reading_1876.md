@@ -1,6 +1,6 @@
 # The 1876 Wrexham Eisteddfod Peithynen (People's Collection Wales item 1862)
 
-Carmarthenshire County Museum (*People's Collection Wales*, item 1862). Plain Welsh carved in Iolo Morganwg's published *Coelbren y Beirdd* alphabet (Davies 1804; Taliesin Williams 1840), not a cipher. Seventeen four-sided oak staves ordered bottom to top (Stick 1 = lowest stave in the photograph, Stick 17 = highest stave) carry Lewis Glyn Cothi's 15th-century *Cywydd i Hywel ab Dafydd ab Goronwy, o Wernan* (*Gwaith Lewis Glyn Cothi*, Dosparth III, Poem XV, Oxford 1837, pp. 214–217). Bracketed letters mark the four departures from a clean image-alone transliteration (87 of 91 words = 95.6% exact from the image alone).
+Carmarthenshire County Museum (*People's Collection Wales*, item 1862). Plain Welsh carved in Iolo Morganwg's published *Coelbren y Beirdd* alphabet (Davies 1804; Taliesin Williams 1840), not a cipher. Seventeen four-sided oak staves ordered bottom to top (Stick 1 = lowest stave in the photograph, Stick 17 = highest stave) carry Lewis Glyn Cothi's 15th-century *Cywydd i Hywel ab Dafydd ab Goronwy, o Wernan* (*Gwaith Lewis Glyn Cothi*, Dosparth III, Poem XV, Oxford 1837, pp. 214–217). Bracketed letters mark the four departures from a clean transliteration in the reconciled transcription `transcription_1876.tsv` (87 of 91 words = 95.6%; not the initial blind pass `frozen/blind_1876.txt`).
 
 ## Reading
 

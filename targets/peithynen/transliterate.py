@@ -22,7 +22,7 @@ OBJECTS = [
         "literal": "literal_1876.txt",
         "unit_col": "stick",
         "fmt": lambda u, r: f"Stick {u:02d} ({r['photo_stave']}, L{int(r['poem_line']):02d}): ",
-        "image_alone_holes": 4,
+        "reconciled_holes": 4,
     },
     {
         "slug": "meirionnydd",
@@ -32,7 +32,7 @@ OBJECTS = [
         "literal": "literal_meirionnydd.txt",
         "unit_col": "face",
         "fmt": lambda u, r: f"Face {u:02d} ({r['photo_stave']}, {r['poem_ref']}): ",
-        "image_alone_holes": 4,
+        "reconciled_holes": 4,
     },
     {
         "slug": "talhaiarn",
@@ -42,7 +42,7 @@ OBJECTS = [
         "literal": "literal_talhaiarn.txt",
         "unit_col": "face_idx",
         "fmt": lambda u, r: f"Face {u:02d} ({r['photo_stave']}, pips={r['pip_mark']}): ",
-        "image_alone_holes": 1,
+        "reconciled_holes": 1,
     },
 ]
 
@@ -79,12 +79,12 @@ def check():
             raise SystemExit(f"FAIL [{spec['slug']}]: transliterated output differs from {spec['literal']}")
         words = sum(len(ln.split(": ", 1)[1].split()) for ln in lines)
         distinct = len({r["glyph"] for r in rows})
-        sure = words - spec["image_alone_holes"]
+        sure = words - spec["reconciled_holes"]
         pct = 100.0 * sure / words
         sha_t = hashlib.sha256((HERE / spec["transcription"]).read_bytes()).hexdigest()[:16]
         sha_l = hashlib.sha256(lit_path.read_bytes()).hexdigest()[:16]
         print(
-            f"PASS [{spec['slug']}]: {len(lines)} faces, {sure}/{words} ({pct:.1f}%) from the image alone, "
+            f"PASS [{spec['slug']}]: {len(lines)} faces, {sure}/{words} ({pct:.1f}%) in reconciled transcription, "
             f"{len(rows)} glyphs ({distinct} distinct) | SHA256(tsv)={sha_t}... SHA256(lit)={sha_l}..."
         )
 

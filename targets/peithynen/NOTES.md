@@ -4,9 +4,9 @@
 
 ## Summary of the three objects
 
-Each count below is the single count from the photograph alone (every carver slip and every doubtful glyph on a tilted, worn, or shadowed face counts as a hole):
+Each count below is the single count of the **reconciled later transcription** (`transcription_*.tsv`, re-checked against enlarged crops after poem identification — not of the initial pre-identification blind passes in `frozen/blind_*.txt`). Every remaining carver slip and unresolved glyph doubt counts as a hole:
 
-| Object | Museum & *People's Collection Wales* item | Alphabet variant | Texts identified | Image-alone count |
+| Object | Museum & *People's Collection Wales* item | Alphabet variant | Texts identified | Reconciled transcription count |
 |---|---|---|---|---|
 | **1876 Wrexham Eisteddfod peithynen** (`peithynen-1876`) | Carmarthenshire County Museum, item `1862` (17 oak staves) | Published *Dosparth Iolo Morganwg* (`coelbren_1876.tsv`) | Lewis Glyn Cothi, *Cywydd i Hywel ab Dafydd ab Goronwy, o Wernan* (*Gwaith*, Oxford 1837, Dosparth III, Poem XV, lines 1–65), bottom to top | **87 of 91 words (95.6%)** across 17 front-facing staves (343 of 347 glyphs; 4 holes) |
 | **Meirionnydd peithynen** (`peithynen-meirionnydd`) | Amgueddfa Cymru – Museum Wales, item `24328` (9 wooden staves) | 19th-century variant with forward `N`, two-prong `Y`, hooked `g` (`coelbren_meirionnydd.tsv`) | Lewis Morris, *Caniad y Gog i Feirionydd* (*Morwynion Glan Meirionydd*), title plus 8 stanza staves, bottom to top | **49 of 53 words (92.5%)** across 10 legible faces (179 of 184 glyphs; 4 holes) |
@@ -53,13 +53,21 @@ Photographed around the 1900s by Frederic Evans (Amgueddfa Cymru – Museum Wale
 - **S09, S10A, S10B:** *Gweddi Talhaiarn* ("Talhaiarn's Prayer", printed in *Iolo Manuscripts*, Llandovery 1848, p. 79): title on S09 and consecutive lines 2–3 (`Ac o nerth pwyll` / `Ac o bwyll gwybo[d]`) on adjacent faces of S10.
 - **S12 (5 pips):** On-wood *Coelbren* alphabet specimen ending `t th u w y ·`.
 
-## Blind transcription workflow
+## Blind transcription workflow and reconciliation
 
-For each object, geometric glyph codes were recorded strictly from zoomed crops of the museum photograph (`frozen/blind_1876.txt`, `frozen/blind_meirionnydd.txt`, `frozen/blind_talhaiarn.txt`) before consulting any printed Welsh verse. On S05 of item 576972, 4x raw-pixel crops resolved the wood nick in `distewi` (`YRIGHT UPARR LHOOK`) and distinguished full-height `FWDN` (`n`) from mid-left `LL_MIDN` (`ll`). No person has checked the photographs or the Welsh texts; all transcription, transliteration, and identification steps were carried out by AI agents.
+For each object, initial pre-identification geometric glyph drafts were recorded from crops of the museum photograph (`frozen/blind_1876.txt`, `frozen/blind_meirionnydd.txt`, `frozen/blind_talhaiarn.txt`) before consulting printed Welsh verse, and were then reconciled and re-checked on enlarged crops into the final `transcription_*.tsv` tables.
+
+The headline counts above (**87/91**, **49/53**, **30/31**) are counts of the **reconciled later transcription (`transcription_*.tsv`)**, not of the initial frozen blind passes (`frozen/blind_*.txt`), which contained omitted faces, unresolved `X|Y` shape shortlists, and first-pass misreads settled during reconciliation:
+
+- **`peithynen-1876` (`frozen/blind_1876.txt`):** contained 6 words with `X|Y` shortlists (only 1 of which, `[h]ael`, remained a hole after reconciliation) plus 10 first-pass words revised on zoomed re-inspection, giving **73 of 91 (80.2%)** strictly unchanged and unshortlisted in the blind pass (excluding the 2 carver slips among the unchanged words; 82 of 91 = 90.1% if only the 5 extra shortlisted words are penalized alongside the 4 final holes).
+- **`peithynen-meirionnydd` (`frozen/blind_meirionnydd.txt`):** omitted face `S02A` (*heb son am bwrs y cybydd*, 6 words), had 7 words with `X|Y` shortlists (3 of which remained holes), and had 2 first-pass words revised, giving **38 of 53 (71.7%)** strictly unchanged and unshortlisted in the blind pass (45 of 53 = 84.9% if only shortlists are penalized).
+- **`peithynen-talhaiarn` (`frozen/blind_talhaiarn.txt`):** omitted face `S10B` (*ac o bwyll gwybod*, 4 words), had 3 words with shortlists on `S10A`, and had 3 words revised/shortlisted on `S05` (where 4x raw-pixel crops later resolved the wood nick in `distewi` and distinguished full-height `FWDN` `n` from mid-left `LL_MIDN` `ll`), giving **21 of 31 (67.7%)** strictly unchanged and unshortlisted in the blind pass.
+
+No person has checked the photographs or the Welsh texts; all transcription, transliteration, and identification steps were carried out by AI agents.
 
 ## Transcription doubts and carver slips
 
-All nine words counted as holes in the image-alone counts are preserved literally in `transcription_*.tsv` and `literal_*.txt` and marked in brackets in `reading_*.md`:
+All nine words counted as holes in the reconciled transcription counts (`transcription_*.tsv`) are preserved literally in `transcription_*.tsv` and `literal_*.txt` and marked in brackets in `reading_*.md`:
 
 - **1876 frame (4 holes in 91 words -> 87 of 91 = 95.6%):**
   - Stick 2 / S16, word 4 (`HBAR`): carved `hal` where the 1837 edition prints `val` (*fal*, "like"); carver slip on the oak, bracketed `[v]al`.

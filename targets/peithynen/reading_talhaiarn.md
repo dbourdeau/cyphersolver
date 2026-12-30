@@ -1,6 +1,6 @@
 # The Amgueddfa Cymru Twelve-Stave Peithynen (People's Collection Wales item 576972)
 
-Amgueddfa Cymru – Museum Wales (*People's Collection Wales*, item 576972; Frederic Evans Photographic Collection, accession `67.304.86`). Plain Welsh carved in a 19th-century hybrid of the published *Dosparth Iolo Morganwg* and *Dosparth Llawdden* *Coelbren y Beirdd* tables (Davies 1804; Taliesin Williams 1840), not a cipher. Eight clearly legible faces across seven staves (S05, S07, S08, S09, S10 upper and lower faces, S11, and the alphabet specimen face S12) are transcribed here from top to bottom as photographed. Brackets mark the one shadowed-edge doubt (30 of 31 carved entries = 96.8% exact from the image alone).
+Amgueddfa Cymru – Museum Wales (*People's Collection Wales*, item 576972; Frederic Evans Photographic Collection, accession `67.304.86`). Plain Welsh carved in a 19th-century hybrid of the published *Dosparth Iolo Morganwg* and *Dosparth Llawdden* *Coelbren y Beirdd* tables (Davies 1804; Taliesin Williams 1840), not a cipher. Eight clearly legible faces across seven staves (S05, S07, S08, S09, S10 upper and lower faces, S11, and the alphabet specimen face S12) are transcribed here from top to bottom as photographed. Brackets mark the one shadowed-edge doubt in the reconciled transcription `transcription_talhaiarn.tsv` (30 of 31 carved entries = 96.8%; not the initial blind pass `frozen/blind_talhaiarn.txt`).
 
 ## Reading
 

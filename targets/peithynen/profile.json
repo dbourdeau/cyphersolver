@@ -36,7 +36,7 @@
         "by": "llm from images",
         "source": "People's Collection Wales item 1862 open-viewer photograph (750 x 729 px JPEG, Carmarthenshire County Museum, not redistributed).",
         "image_quality": "good",
-        "notes": "Seventeen front-facing oak staves (91 words, 347 Coelbren glyphs; 87 of 91 words = 95.6% exact from the image alone) transcribed blind before consulting printed Welsh verse (frozen/blind_1876.txt)."
+        "notes": "Seventeen front-facing oak staves (91 words, 347 Coelbren glyphs; 87 of 91 words = 95.6% exact in the reconciled transcription transcription_1876.tsv). The initial pre-identification blind draft (frozen/blind_1876.txt) had 6 words with X|Y shortlists and 10 words revised during zoomed reconciliation (73 of 91 = 80.2% unchanged and unshortlisted in the blind pass)."
       }
     },
     {
@@ -72,7 +72,7 @@
         "by": "llm from images",
         "source": "People's Collection Wales item 24328 open-viewer photograph (500 x 402 px JPEG, Amgueddfa Cymru - Museum Wales, not redistributed).",
         "image_quality": "fair",
-        "notes": "Ten legible faces across nine wooden staves (53 words, 184 Coelbren glyphs; 49 of 53 words = 92.5% exact from the image alone) transcribed blind before consulting printed Welsh verse (frozen/blind_meirionnydd.txt)."
+        "notes": "Ten legible faces across nine wooden staves (53 words, 184 Coelbren glyphs; 49 of 53 words = 92.5% exact in the reconciled transcription transcription_meirionnydd.tsv). The initial pre-identification blind draft (frozen/blind_meirionnydd.txt) omitted face S02A (6 words), had 7 words with X|Y shortlists, and had 2 words revised during reconciliation (38 of 53 = 71.7% unchanged and unshortlisted in the blind pass)."
       }
     },
     {
@@ -108,7 +108,7 @@
         "by": "llm from images",
         "source": "People's Collection Wales item 576972 open-viewer photograph (1920 x 1903 px JPEG, Frederic Evans Photographic Collection, Amgueddfa Cymru - Museum Wales, not redistributed).",
         "image_quality": "good",
-        "notes": "Eight clearly legible faces across seven staves (31 carved entries, 103 Coelbren glyphs; 30 of 31 entries = 96.8% exact from the image alone) transcribed blind before consulting printed Welsh verse (frozen/blind_talhaiarn.txt). Five darkened or oblique staves (S01-S04, S06) remain unread."
+        "notes": "Eight clearly legible faces across seven staves (31 carved entries, 103 Coelbren glyphs; 30 of 31 entries = 96.8% exact in the reconciled transcription transcription_talhaiarn.tsv). The initial pre-identification blind draft (frozen/blind_talhaiarn.txt) omitted face S10B (4 words), had 3 shortlisted words on S10A, and had 3 revised/shortlisted words on S05 (21 of 31 = 67.7% unchanged and unshortlisted in the blind pass). Five darkened or oblique staves (S01-S04, S06) remain unread."
       }
     }
   ],
@@ -168,13 +168,13 @@
     {
       "date": "2026-12-29",
       "kind": "transcription",
-      "what": "Recorded frozen blind geometric glyph transcriptions of the visible faces on all three frames (frozen/blind_1876.txt, frozen/blind_meirionnydd.txt, frozen/blind_talhaiarn.txt) before consulting printed Welsh verse, then compiled transcription_1876.tsv (347 glyphs), transcription_meirionnydd.tsv (184 glyphs), and transcription_talhaiarn.tsv (103 glyphs).",
+      "what": "Recorded initial pre-identification blind geometric glyph drafts (frozen/blind_1876.txt, frozen/blind_meirionnydd.txt, frozen/blind_talhaiarn.txt; S02A and S10B omitted and several words carrying X|Y shortlists), then reconciled and re-checked enlarged crops after poem identification to produce transcription_1876.tsv (347 glyphs), transcription_meirionnydd.tsv (184 glyphs), and transcription_talhaiarn.tsv (103 glyphs).",
       "result": "worked"
     },
     {
       "date": "2026-12-29",
       "kind": "reading",
-      "what": "Transliterated all three objects using the published 1804/1840 Coelbren y Beirdd tables (and the on-wood alphabet specimen S12 on item 576972) and identified the Welsh texts: Lewis Glyn Cothi's Poem XV (1837 edition) on item 1862 (87/91 words from the image alone), Lewis Morris's Caniad y Gog i Feirionydd on item 24328 (49/53 words from the image alone), and Walter Davies's Cyfnos line 1, Gweddi Talhaiarn, three bardic mottos, and a Coelbren alphabet tail on item 576972 (30/31 entries from the image alone).",
+      "what": "Transliterated all three objects using the published 1804/1840 Coelbren y Beirdd tables (and the on-wood alphabet specimen S12 on item 576972) and identified the Welsh texts: Lewis Glyn Cothi's Poem XV (1837 edition) on item 1862 (87/91 words in the reconciled transcription; 73/91 unchanged/unshortlisted in frozen/blind_1876.txt), Lewis Morris's Caniad y Gog i Feirionydd on item 24328 (49/53 words in the reconciled transcription; 38/53 unchanged/unshortlisted in frozen/blind_meirionnydd.txt, which omitted S02A), and Walter Davies's Cyfnos line 1, Gweddi Talhaiarn, three bardic mottos, and a Coelbren alphabet tail on item 576972 (30/31 entries in the reconciled transcription; 21/31 unchanged/unshortlisted in frozen/blind_talhaiarn.txt, which omitted S10B).",
       "result": "worked"
     }
   ],
@@ -246,7 +246,7 @@
         "cipher_words": 91,
         "holes": 4,
         "summary": "Seventeen lines from Lewis Glyn Cothi's 15th-century praise poem to Hywel ab Dafydd ab Goronwy of Gwernant (Gwaith Lewis Glyn Cothi, 1837, Dosparth III, Poem XV, lines 1-65), carved bottom to top in Iolo Morganwg's published Coelbren y Beirdd alphabet.",
-        "note": "Carved Welsh verse lines in a published alphabet (not a cipher). Image-alone count: 87 of 91 words (95.6%); 4 holes (3 carver slips hal, meistroir, penacur and 1 tilted-face doubt [h]ael on Stick 17)."
+        "note": "Carved Welsh verse lines in a published alphabet (not a cipher). Reconciled transcription count (transcription_1876.tsv, not the initial blind pass frozen/blind_1876.txt): 87 of 91 words (95.6%); 4 holes (3 carver slips hal, meistroir, penacur and 1 tilted-face doubt [h]ael on Stick 17). Initial blind draft frozen/blind_1876.txt had 6 shortlisted words and 10 revised words (73/91 = 80.2% unchanged and unshortlisted)."
       },
       {
         "doc": "peithynen-meirionnydd",
@@ -261,7 +261,7 @@
         "cipher_words": 53,
         "holes": 4,
         "summary": "Title and nine stanza lines from Lewis Morris's 18th-century song Caniad y Gog i Feirionydd (Morwynion Glan Meirionydd), carved bottom to top in a 19th-century variant of the published Coelbren y Beirdd alphabet.",
-        "note": "Carved Welsh song title and stanza lines in a published alphabet variant (not a cipher). Image-alone count: 49 of 53 words (92.5%); 4 holes (3 carver slips/variants gory, tanwyl, acre and 1 worn-ridge doubt [y] on Face 9)."
+        "note": "Carved Welsh song title and stanza lines in a published alphabet variant (not a cipher). Reconciled transcription count (transcription_meirionnydd.tsv, not the initial blind pass frozen/blind_meirionnydd.txt): 49 of 53 words (92.5%); 4 holes (3 carver slips/variants gory, tanwyl, acre and 1 worn-ridge doubt [y] on Face 9). Initial blind draft frozen/blind_meirionnydd.txt omitted face S02A (6 words), had 7 shortlisted words, and had 2 revised words (38/53 = 71.7% unchanged and unshortlisted)."
       },
       {
         "doc": "peithynen-talhaiarn",
@@ -276,7 +276,7 @@
         "cipher_words": 31,
         "holes": 1,
         "summary": "Eight carved faces holding line 1 of Walter Davies's Cyfnos, three Welsh bardic mottos (Awen telyn a chân; Calon wrth galon; Heb Dduw heb ddim), Gweddi Talhaiarn (title and lines 2-3), and the final five letters of the Welsh Coelbren alphabet (t th u w y).",
-        "note": "Carved Welsh verse, prayer, bardic mottos, and alphabet specimen in a published alphabet hybrid (not a cipher). Image-alone count: 30 of 31 carved entries (96.8%); 1 hole (shadowed final letter in gwybo[d] on S10B). Five darkened or oblique staves (S01-S04, S06) remain unread."
+        "note": "Carved Welsh verse, prayer, bardic mottos, and alphabet specimen in a published alphabet hybrid (not a cipher). Reconciled transcription count (transcription_talhaiarn.tsv, not the initial blind pass frozen/blind_talhaiarn.txt): 30 of 31 carved entries (96.8%); 1 hole (shadowed final letter in gwybo[d] on S10B). Initial blind draft frozen/blind_talhaiarn.txt omitted face S10B (4 words), had 3 shortlisted words on S10A, and had 3 revised/shortlisted words on S05 (21/31 = 67.7% unchanged and unshortlisted). Five darkened or oblique staves (S01-S04, S06) remain unread."
       }
     ],
     "notes": "Not a cipher: plain Welsh texts carved in the published 1804/1840 Coelbren y Beirdd alphabet. No person has checked the photographs or the Welsh readings."
