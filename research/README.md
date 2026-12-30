@@ -1896,6 +1896,7 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`hunt_2026-12-22/`](hunt_2026-12-22/) | &mdash; | Archive hunt, 22 Dec 2026 |
 | [`sweep_2026-12-22_medieval_six/`](sweep_2026-12-22_medieval_six/) | 4 | Six medieval leads (22 Dec 2026) |
 | [`hunt_2026-12-23/`](hunt_2026-12-23/) | &mdash; | Archive hunt, 23 Dec 2026 |
+| [`hunt_2026-12-24/`](hunt_2026-12-24/) | &mdash; | Archive hunt, 24 Dec 2026 |
 | [`sweep_2026-12-24_hua215_portroyal/`](sweep_2026-12-24_hua215_portroyal/) | 1 | Het Utrechts Archief sweep (2026-12-24): HUA 215 (Port-Royal) inv. 3051 |
 | [`sweep_2026-12-24_ww1ciphers/`](sweep_2026-12-24_ww1ciphers/) | 62 | WWI Cipher Repository rescan, 24-25 December 2026 |
 | [`sweep_2026-12-25_bnf_coptic/`](sweep_2026-12-25_bnf_coptic/) | 0 | BnF Coptic manuscripts sweep (25 Dec 2026) |

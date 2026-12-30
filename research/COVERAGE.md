@@ -578,6 +578,10 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`; inv. 269, 271 and 272 were paged in full and 249, 250 in part by Team CIARA, 24 Dec 2026, issue #3636; still open: 245-247, 268, 302-305, 314, 316, 327-331, 344, 356, 363A, 395, 417, 221-225, 306-308, 330-332 and 88-91; minimumnz, issue #4122, 26 Dec 2026, by small images: inv. 318 all scans, inv. 395 the pages with numbers, inv. 348 and 330 every 3rd to 6th scan with no pages of numbers seen, inv. 50, 52, 119 and 124 in part); DCXXI boxes 11-17 (`mexico5`).
 - **Not done:** US newspapers (Library of Congress refusals); the Italian state archives (closed to scripts).
 
+## Hunt of 24 Dec 2026 (`hunt_2026-12-24`)
+
+18 promoted (10 scan, 8 not online), one entry per key. The hunt was stopped before it was finished; each lane's README lists what it searched and what is left.
+
 ## BnF Greek manuscripts, 25 Dec 2026 (`sweep_2026-12-25_bnf_greek`)
 
 Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément grec 223 and 636), each with its own target; one row left open (Grec 2558 f. 42r, 22 signs).

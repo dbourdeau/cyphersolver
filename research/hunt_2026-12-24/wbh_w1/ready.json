@@ -1,0 +1,348 @@
+[
+ {
+  "counted": true,
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio-intelligence files; official WBH PDF scans as captured by the Wayback Machine.",
+  "cls": "C",
+  "title": "Soviet KORKIN radiogram 2567 from Petrograd to the Nizhny Novgorod radio commissar Synkov, 22 October 1920",
+  "year": 1920,
+  "date": "22 October 1920 (sent); Hughes copy to the Polish cipher section 23 October 1920",
+  "correspondents": "Petrograd station 'ptg' to station 'asa' (Nizhny Novgorod, so identified on the typed strip p. 61), addressed to the commissar of the radio station, Synkov; signed no. 2004/ch, 'nachshifrot' (head of the cipher section) 'shtamora' Yakovlev",
+  "place": "Petrograd → Nizhny Novgorod; Polish intercepts by Pluton IV (Hughes to Warsaw), via the Second Army and via the Lwów station",
+  "language": "Russian expected (five-figure code or cipher)",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664, part 5, PDF pp. 58-65 (folder 'Korkin', radiogram 2567, w 33, 22/10)",
+  "folio_note": "p. 58 folder cover 'Korkin'. p. 59 handwritten Hughes copy of Pluton IV, L.dz. 2231, Warsaw 23/X 1920: 'asa v ptg - sledite asa iz ptg nr 2567 w 33 le 22/10 1835 - w srochno - nizhnij nowgorod komissaru radiostancii synkovu - korkin', then 20 five-figure groups 10921 22013 85185 73185 20089 92444 23358 61589 42863 10381 56317 98418 41618 41377 73104 94816 30235 22261 75687 57610, 'vsego dvadcat grupp - nr 2004/ch nachshifrot shtamora Jakovlev', Polish receipt 22/10 19:18. p. 60 second cover 'asa - ptg korkin'. p. 61 typed strip of a different message 'de ASA à PTG (Nijni-Novgorod à Petrograd)', 5/10, beginning missing, clear words then 19 five-figure groups 74172 ... 31177, '152/CH komissar ... synkow' (not labelled korkin; not part of this record). Copies of 2567: p. 62 telegraphic copy (radio no. 638, 22/10), p. 63 Second Army relay 1939 of 23/10, pp. 64-65 Lwów relay no. 1460 (manuscript and typed), which read 85195 and 73188 for groups 3-4. p. 62 has circled repeats and pencil letters 'e n e n' under groups 12-13: working marks, not a reading.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No translation or interlinear reading on pp. 57-65; p. 62 carries only circles and four pencil letters under two groups (analysis marks).",
+  "why": "A named Soviet system (KORKIN) on the internal Caspian–Volga radio net in October 1920, kept in its own Polish folder with several copies.",
+  "score_note": "Short (20 groups) but in five copies (pp. 59, 62, 63, 64, 65) with variants; the system name is on the sheet. No Korkin key is held in targets/ or docs/keys.html.",
+  "verify": "Collate the five copies group by group (pp. 64-65 differ at groups 3-4); check whether the p. 61 message to Synkov belongs to the same system; look for further Korkin traffic in I.301.8.664-665.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.664 part 5, PDF p. 59 (Hughes copy)",
+    "href": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=59"
+   },
+   {
+    "label": "CAW-WBH I.301.8.664 part 5, PDF p. 62 (telegraphic copy)",
+    "href": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=62"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-25",
+   "by": "Claude Opus 5.5 swarm, lane wbh_w1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=59",
+    "extent": "664/5 all 109 pages on contact sheets; pp. 58-65 at 1,600-1,800 px. Second reader (25 Dec 2026): pages re-rendered from the same Wayback capture at 1,500-1,800 px. pp. 57-65 seen at 1,500 px by the second reader.",
+    "cipher": "korkin 10921 22013 85185 73185 20089 92444 23358 61589 42863 10381 56317 98418 41618 41377 73104 94816 30235 22261 75687 57610"
+   },
+   "prior_art": {
+    "decode": "Earlier lanes found no I.301 records in the local DECODE dump (research/catalogue_harvest/decode/); not re-checked by this lane beyond a grep for the names.",
+    "tomokiyo": "Not checked by this lane (Cryptiana has no CAW-WBH radio-intercept index known to the hunt).",
+    "lasry": "Not checked against GL.htm by this lane; no Lasry work on I.301.8 is known to the hunt notes.",
+    "edition": "No printed decipherment located; the WBH 2020 publication gives scans only.",
+    "literature": "WebSearch for Korkin with Soviet cipher 1920 found no study; Polish Cipher Bureau histories do not name it."
+   },
+   "key_check": "No Korkin key or table in targets/, docs/keys.html or the 664/5 folders; none applied.",
+   "duplicates": "No catalogue or leads record cites 664/5 pp. 58-65 (catalogue cites 664/5 only for p. 40, cat. 7002); pair lookup negative. Second reader: research/hunt_2026-12-23/wbh_x2/held.json lists pp. 59-82 as 'ara-ptg and Konsul folders' with pp. 59, 62-65 as 'Konsul-style typed copies'; the sheets are the Korkin folder (cover p. 58), not Konsul (targets/konsul1921 covers pp. 66-82, a 1921 Crimea system). Not a repeat.",
+   "searches": [
+    {
+     "query": "research/archive_sweep_2026-10/known.py \"I.301.8.664\" \"Korkin\" \"Synkov\"",
+     "result": "No hit in catalogue.json, leads.json, CATALOGUE.md or research notes for the names; date hits were unrelated messages."
+    },
+    {
+     "query": "adjacent-pair lookup of 10921 22013 85185 73185 over catalogue, leads, research and targets (191,303 indexed 4-6-digit tokens)",
+     "result": "0 pair hits."
+    },
+    {
+     "query": "\"Korkin\" OR \"Kommunist\" Soviet cipher 1920 Polish Biuro Szyfrów radiogram key",
+     "result": "WebSearch 25 Dec 2026: no source names these systems; Grajek's HistoCrypt paper on the 1919-20 documents is the nearest, not opened."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio-intelligence files; official WBH PDF scans as captured by the Wayback Machine.",
+  "cls": "C",
+  "title": "Soviet radiogram no. 15 in the 'Kommunist' system, 275 groups, part 1, 25 October (year not on the sheet)",
+  "year": 1920,
+  "date": "25 October; the year is not on the sheet (printed form '192_'); 1920 or 1921: the only other message in the folder is of April 1921",
+  "correspondents": "Soviet stations 2oi and 2um/10z (the form gives 2oi as sending station, the text heading reads '2um, 10z à 2oi'); intercepted by Polish radio station no. 3, Fourth Army Second Department no. 447/II",
+  "place": "Polish intercept, Fourth Army sector",
+  "language": "Russian expected (five-figure code)",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664, part 5, PDF p. 97 (no. 15, 275 gr, 'kommunist', Fourth Army 447/II)",
+  "folio_note": "Folder cover p. 93 'Kommunist'. p. 97: stamp Dowództwo 4. Armji Oddział II no. 447/II, Pol. Rdt. no. 3, 'prejeto 25/10 19:35', heading '2um, 10z à 2oi = 94 nr 15 275 gr 25/10', '1 čast = kommunist tok', 69 five-figure groups on the sheet (of 275), first five 29303 51770 28196 21325 42971, last three 08414 50750 88263, close 'stop nr 3 stop 25/10 stop 1935'. p. 98 blank verso with a docket. Parts 2-4 not found in the part. The same folder holds telegram 3981 (2nd Army, 27/28 April 1921, 'sekret tochka komunist tochka', Omsk/Obdorsk/Berezov) on pp. 96 and 99-102, with a full Cyrillic interlinear decipherment on pp. 99-102 and a Polish translation on pp. 94-95.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked for no. 15 itself: no gloss on p. 97. But the 'Kommunist' system was read in its day for another message: telegram 3981 on pp. 96, 99-102 of the same folder is deciphered interlinearly in Cyrillic and translated into Polish on pp. 94-95. No. 15 shares no five-figure group with 3981 and its digit-pair profile differs, so the 3981 readings do not visibly read it; applying the 3981 values to no. 15 was not attempted (it would amount to key reconstruction).",
+  "why": "Part 1 of a long Soviet radiogram under the system name 'Kommunist', with its Polish intercept and Fourth Army docket; the same system name was read by the Polish bureau for an April 1921 telegram in the same folder.",
+  "score_note": "69 of 275 groups survive here. No Kommunist key held in targets/; the bureau's interlinear values for telegram 3981 (pp. 99-102) are in the file.",
+  "verify": "Test whether the interlinear values of telegram 3981 (pp. 99-102) apply to no. 15 (a held-gloss check); look for parts 2-4 of no. 15 in 664/4 and 664/6; settle the year.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.664 part 5, PDF p. 97",
+    "href": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=97"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-25",
+   "by": "Claude Opus 5.5 swarm, lane wbh_w1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=97",
+    "extent": "p. 97 at 1,800 px, pp. 96-102 on contact sheets. Second reader (25 Dec 2026): pages re-rendered from the same Wayback capture at 1,500-1,800 px. pp. 93-102 seen by the second reader: pp. 94-95 translation, pp. 96 and 99-102 telegram 3981 deciphered interlinearly.",
+    "cipher": "kommunist 29303 51770 28196 21325 42971 75106 26807 01191 ... 08414 50750 88263"
+   },
+   "prior_art": {
+    "decode": "Earlier lanes found no I.301 records in the local DECODE dump (research/catalogue_harvest/decode/); not re-checked by this lane beyond a grep for the names.",
+    "tomokiyo": "Not checked by this lane (Cryptiana has no CAW-WBH radio-intercept index known to the hunt).",
+    "lasry": "Not checked against GL.htm by this lane; no Lasry work on I.301.8 is known to the hunt notes.",
+    "edition": "No printed decipherment located; the WBH 2020 publication gives scans only.",
+    "literature": "WebSearch for Kommunist with Soviet cipher 1920 found no study naming the system."
+   },
+   "key_check": "No Kommunist key in targets/ or docs/keys.html. The folder's own interlinear decipherment of telegram 3981 (pp. 99-102) is a partial key of the system as used in April 1921; no. 15 shares no group with 3981; not applied further.",
+   "duplicates": "No catalogue or leads record cites 664/5 p. 97; pair lookup negative. Second reader: telegram 3981 (pp. 96, 99-102), the folder's read message, is not in the catalogue either; it is read, so it is not a candidate.",
+   "searches": [
+    {
+     "query": "research/archive_sweep_2026-10/known.py \"I.301.8.664\" \"Kommunist\" \"2oi\"",
+     "result": "No hit in catalogue.json, leads.json, CATALOGUE.md or research notes for the names; date hits were unrelated messages."
+    },
+    {
+     "query": "adjacent-pair lookup of 29303 51770 28196 21325 over catalogue, leads, research and targets (191,303 indexed 4-6-digit tokens)",
+     "result": "0 pair hits."
+    },
+    {
+     "query": "\"Korkin\" OR \"Kommunist\" Soviet cipher 1920 Polish Biuro Szyfrów radiogram key",
+     "result": "WebSearch 25 Dec 2026: no source names these systems; Grajek's HistoCrypt paper on the 1919-20 documents is the nearest, not opened."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio-intelligence files; official WBH PDF scans as captured by the Wayback Machine.",
+  "cls": "C",
+  "title": "Red Army four-figure radiograms 1047 and 981, 28-30 September 1920 (Koza folder, one system by ten shared groups)",
+  "year": 1920,
+  "date": "28 and 30 September 1920",
+  "correspondents": "Red Army station 5gr to 6sa (no. 1047); no. 981 has lost its beginning and heading. The Polish copies were sent to the High Command radio section and the Polish Sixth Army Second Department.",
+  "place": "Ukraine front, Polish intercept",
+  "language": "Russian expected",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664, part 5, PDF pp. 22 and 28 (Koza folder, nos. 1047 and 981)",
+  "folio_note": "Filed in the Koza folder (targets/koza1920 NOTES: 'K2, K9 and K10 are other traffic'). p. 22: Polish form, 28/9 18:30, '5gr à 6sa', 'brak poczatku', 33 four-figure groups 6798 0818 1814 9589 0817 ... 6587 9453 9552, then four six-figure groups 157280 212087 640322 246161, 'grm 995700 nr 1047 = sck =', then a second run 5759 = op. 0817 9380 1846 8625 0171 3846 6249 1586 grm 2792 6626 8846 5790 4813 8242 9389 3453 7810; Polish station 22, 28/9 15:40. p. 28: typed copy, gr. 81, Nr. 981, 'poczatku brak', 0456 9588 7179 0384 2846 ... 2848 4380 0171, taken 30 September 11:50 by Wróblewski, Polish station 5. They share the groups 9818 1818 9552 3585 2243 6555 3245 5848 5790 2848 (checked by the second reader); neither shares a group with nos. 156/967/969.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No gloss or translation on pp. 22 and 28 or the Koza folder pages seen (pp. 16-40).",
+  "why": "Two late-September 1920 Red Army messages that share ten code groups, one system distinct from Koza.",
+  "score_note": "Four-figure groups; two messages with ten shared groups. The second reader applied the Koza A and B keys (targets/koza1920/key.json, targets/koza1920b/key.json): 30-39% of digit pairs assigned, no Russian words; not read.",
+  "verify": "Transcribe both in full; compare with the other non-Koza record from this folder (nos. 156, 967, 969).",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.664 part 5, PDF p. 22",
+    "href": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=22"
+   },
+   {
+    "label": "CAW-WBH I.301.8.664 part 5, PDF p. 28",
+    "href": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=28"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-25",
+   "by": "Claude Opus 5.5 swarm, lane wbh_w1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=22",
+    "extent": "pp. 16-40 on contact sheets, pp. 22 and 28 at 1,600 px. Second reader (25 Dec 2026): pages re-rendered from the same Wayback capture at 1,500-1,800 px. pp. 22 and 28 checked at 1,500 px.",
+    "cipher": "p. 22 6798 0818 1814 9589 0817 ... 3453 7810; p. 28 0456 9588 7179 0384 2846 ... 2848 4380 0171"
+   },
+   "prior_art": {
+    "decode": "Earlier lanes found no I.301 records in the local DECODE dump (research/catalogue_harvest/decode/); not re-checked by this lane beyond a grep for the names.",
+    "tomokiyo": "Not checked by this lane (Cryptiana has no CAW-WBH radio-intercept index known to the hunt).",
+    "lasry": "Not checked against GL.htm by this lane; no Lasry work on I.301.8 is known to the hunt notes.",
+    "edition": "No printed decipherment located; the WBH 2020 publication gives scans only.",
+    "literature": "targets/koza1920/PRIOR_ART.md searched Russian front directives and cryptology histories for this folder; none prints this traffic."
+   },
+   "key_check": "Second reader applied the Koza A and B pair keys (targets/koza1920, koza1920b): coverage 0.30-0.39 of pairs, output not Russian. No other key held for this family.",
+   "duplicates": "Not in catalogue or leads (catalogue cites 664/5 only p. 40); not among the koza1920 texts K1, K4, K5, K11 or koza1920b K7.",
+   "searches": [
+    {
+     "query": "research/archive_sweep_2026-10/known.py \"I.301.8.664\" \"Koza\" \"6798\"",
+     "result": "No hit in catalogue.json, leads.json, CATALOGUE.md or research notes for the names; date hits were unrelated messages."
+    },
+    {
+     "query": "adjacent-pair lookup of 6798 0818 1814 9589 0456 9588 7179 over catalogue, leads, research and targets (191,303 indexed 4-6-digit tokens)",
+     "result": "0 pair hits."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio-intelligence files; official WBH PDF scans as captured by the Wayback Machine.",
+  "cls": "C",
+  "title": "Red Army four-figure radiograms 156, 967 and 969 of station 7ua, 26-28 September 1920 (Koza folder)",
+  "year": 1920,
+  "date": "26 and 28 September 1920",
+  "correspondents": "Red Army station 7ua to 2chp (no. 156); 7ua to 2op (p. 38) or ?chp (p. 32, damaged type) for no. 967 (Soviet no. 152); no. 969 heading lost; Polish intercepts",
+  "place": "Ukraine front, Polish intercept",
+  "language": "Russian expected",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664, part 5, PDF pp. 19, 23, 30, 32 and 38 (Koza folder, nos. 156, 967, 969)",
+  "folio_note": "p. 19 (Polowa Radjostacja no. 2, 28/9 20:00) with copy p. 23: '7ua à 2chp = 23 gr 0928 1550 nr 156 nr 4/28', 23 groups 2103 3837 7762 6337 0006 ... 1944 9795 8092 (p. 23 differs at several groups, e.g. 3763 8613 for 2762 6612). No. 156 follows the Koza message K1 (targets/koza1920: '7üa a 2chp = 47 gr 0928 1545 nr 155 ... = koza') on the same circuit five minutes later, without the koza indicator. p. 30: gr56 Nr. 969, beginning missing, 9567 4943 9703 4753 9516 ... 5943 8777 6933 1507, taken 26 September 20:16. p. 32 (typed, gr. 44 Nr. 967) with copy p. 38 (26/9 19:45): '7ua à 2op = nr 152 22 gr 2609 1945', 21 groups on the sheet, 7493 6337 6944 0708 6968 ... 1614 6337 7772 (p. 38 differs at several groups). Shared groups: 6337 in all three; 3837 in 156/967; 6338 in 156/969; 3738 in 967/969.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No gloss or translation on pp. 19, 23, 30, 32, 38.",
+  "why": "Three short Red Army messages bound by repeated groups (6337 in all three). No. 156 travels on the Koza circuit (7ua to 2chp) right after Koza message K1, so it may be the Koza family under another setting; the Koza A and B settings do not read any of the three.",
+  "score_note": "About 100 groups in three messages. The grouping rests on four shared groups only (weak); no group is shared with nos. 981/1047, which supports keeping that record separate. Koza A and B applied by the second reader: 31-57% of pairs assigned, no Russian words.",
+  "verify": "Collate the copies (pp. 19/23, 32/38); test whether these belong to the Koza family under another row setting (that would be key work, not vetting).",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.664 part 5, PDF p. 19",
+    "href": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=19"
+   },
+   {
+    "label": "CAW-WBH I.301.8.664 part 5, PDF p. 30",
+    "href": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=30"
+   },
+   {
+    "label": "CAW-WBH I.301.8.664 part 5, PDF p. 32",
+    "href": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=32"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-25",
+   "by": "Claude Opus 5.5 swarm, lane wbh_w1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=19",
+    "extent": "pp. 16-40 on contact sheets; pp. 19, 23, 30, 32, 38 at 1,600 px. Second reader (25 Dec 2026): pages re-rendered from the same Wayback capture at 1,500-1,800 px. pp. 19, 23, 30, 32, 38 checked at 1,500 px.",
+    "cipher": "2103 3837 7762 6337 0006 ... 1944 9795 8092; 7493 6337 6944 0708 6968 ... 1614 6337 7772"
+   },
+   "prior_art": {
+    "decode": "Earlier lanes found no I.301 records in the local DECODE dump (research/catalogue_harvest/decode/); not re-checked by this lane beyond a grep for the names.",
+    "tomokiyo": "Not checked by this lane (Cryptiana has no CAW-WBH radio-intercept index known to the hunt).",
+    "lasry": "Not checked against GL.htm by this lane; no Lasry work on I.301.8 is known to the hunt notes.",
+    "edition": "No printed decipherment located; the WBH 2020 publication gives scans only.",
+    "literature": "targets/koza1920/PRIOR_ART.md covers this folder; nothing printed on these messages."
+   },
+   "key_check": "Second reader applied the Koza A and B pair keys (targets/koza1920, koza1920b): coverage 0.31-0.57 of pairs, output not Russian. Not read by any held key.",
+   "duplicates": "Not in catalogue or leads; not among the koza1920/koza1920b texts.",
+   "searches": [
+    {
+     "query": "research/archive_sweep_2026-10/known.py \"I.301.8.664\" \"Koza\" \"6337\"",
+     "result": "No hit in catalogue.json, leads.json, CATALOGUE.md or research notes for the names; date hits were unrelated messages."
+    },
+    {
+     "query": "adjacent-pair lookup of 2103 3837 7762 6337 7493 6944 0708 over catalogue, leads, research and targets (191,303 indexed 4-6-digit tokens)",
+     "result": "0 pair hits."
+    }
+   ]
+  }
+ },
+ {
+  "counted": true,
+  "region": "Asia",
+  "period": "1901-1950",
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "source": "Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), fonds I.301.8, Second Department of the Polish High Command, radio-intelligence files; official WBH PDF scans as captured by the Wayback Machine.",
+  "cls": "C",
+  "title": "Soviet five-figure radiograms in the 'Kabul – Raskolnikov' folder, 9-12 February 1921 (one addressed to Raskolnikov at Kabul)",
+  "year": 1921,
+  "date": "9 and 12 February 1921 (Polish log sheets; year from the folder)",
+  "correspondents": "p. 24: addressed 'kabul raskolnikovu' (F. F. Raskolnikov, Soviet plenipotentiary at Kabul), call heading 'Kbl v Rak'; pp. 23 and 25: log sheets of the Polish station 'W.M.' with no address, filed in the same folder",
+  "place": "Kabul circuit (sender not stated), Polish intercept",
+  "language": "Russian expected (five-figure code)",
+  "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.663, part 1, PDF pp. 22-25 (folder 'Kabul – Raskolnikowa', 'A. Piat')",
+  "folio_note": "p. 22 folder cover only: 'Kabul – Raskolnikowa', 'A Piat'. p. 24 log strip: 'Kbl v Rak', 'wl? w? le 9/2 15:30 = kabul raskolnikovu w 13', a boxed indicator word (read 'pätix'?), then 19 five-figure groups 51744 36125 36227 32129 37233 ... 34234 82291 38345 42260. p. 23 log sheet 21, W.M. 12/2 23:?, about 115 groups in four columns, opening 27235 78856 17993 92207 40342, with a break '01327 / grm Rcb / 92301' (end of one message and start of another), ending 73029 00655 73948 58428. p. 25 log sheet 22, W.M. 12/2, 74 groups, opening 42124 27228 40776, ending 82335 33374 'grm Ief', note on strong atmospherics. p. 26 is the cover of the Perun file that follows.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No gloss or translation on pp. 22-26.",
+  "why": "Soviet diplomatic traffic with the Kabul mission during the 1921 Afghan treaty, picked up by Polish radio intelligence; no Kabul–Raskolnikov material is in the catalogue.",
+  "score_note": "About 210 groups in at least three messages. Only p. 24 names Kabul and Raskolnikov; pp. 23 and 25 belong by the folder alone and may be two messages (break 'grm Rcb' on p. 23).",
+  "verify": "Read the p. 24 indicator word closely; establish whether pp. 23 and 25 are Kabul traffic; compare with Moscow diplomatic systems of Feb. 1921 (Perun, Pallada) in 663/1-2.",
+  "links": [
+   {
+    "label": "CAW-WBH I.301.8.663 part 1, PDF p. 24",
+    "href": "https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=24"
+   },
+   {
+    "label": "CAW-WBH I.301.8.663 part 1, PDF p. 23",
+    "href": "https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=23"
+   },
+   {
+    "label": "CAW-WBH I.301.8.663 part 1, PDF p. 25",
+    "href": "https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=25"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-25",
+   "by": "Claude Opus 5.5 swarm, lane wbh_w1",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=24",
+    "extent": "663/1 pp. 1-140 on contact sheets; pp. 22-25 at 1,700 px. Second reader (25 Dec 2026): pages re-rendered from the same Wayback capture at 1,500-1,800 px. pp. 19-28 seen, pp. 22-25 at 1,500 px.",
+    "cipher": "51744 36125 36227 32129 37233 ... 82291 38345 42260; 27235 78856 17993 92207 40342 ...; 42124 27228 40776 ... 82335 33374"
+   },
+   "prior_art": {
+    "decode": "Earlier lanes found no I.301 records in the local DECODE dump (research/catalogue_harvest/decode/); not re-checked by this lane beyond a grep for the names.",
+    "tomokiyo": "Not checked by this lane (Cryptiana has no CAW-WBH radio-intercept index known to the hunt).",
+    "lasry": "Not checked against GL.htm by this lane; no Lasry work on I.301.8 is known to the hunt notes.",
+    "edition": "No printed decipherment located; the WBH 2020 publication gives scans only.",
+    "literature": "WebSearch on Raskolnikov, Kabul 1921 and Polish radio intelligence found general histories only."
+   },
+   "key_check": "No Kabul or 'Piat' key in targets/ or docs/keys.html; none applied.",
+   "duplicates": "No catalogue or leads record names Kabul or Raskolnikov; known.py 'Kabul' hits are 1809-1891 Indian material.",
+   "searches": [
+    {
+     "query": "research/archive_sweep_2026-10/known.py \"I.301.8.663\" \"Raskolnikov\" \"Kabul\"",
+     "result": "No hit in catalogue.json, leads.json, CATALOGUE.md or research notes for the names; date hits were unrelated messages."
+    },
+    {
+     "query": "adjacent-pair lookup of 51744 36125 27235 78856 42124 27228 over catalogue, leads, research and targets (191,303 indexed 4-6-digit tokens)",
+     "result": "0 pair hits."
+    },
+    {
+     "query": "Raskolnikov Kabul 1921 radiogram intercepted Polish radio intelligence cipher deciphered",
+     "result": "WebSearch 25 Dec 2026: general Polish Cipher Bureau histories only; nothing on this traffic."
+    }
+   ]
+  }
+ }
+]
