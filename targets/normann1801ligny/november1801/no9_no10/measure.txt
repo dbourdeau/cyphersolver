@@ -1,0 +1,17 @@
+# measure3.py, key.tsv of commit 1807623a unchanged, first run and only run, 1000 shuffled keys. The verdict is on 'all' (PREREG.md).
+== all
+clear 2079 letters; numbers 507, with a value 505; codes 289, with a value 209
+A. numbers: 281 of 296 letters agree = 0.949; 1000 controls: mean 0.472, best 0.537; score 260
+B. words: 595 of 628 letters agree = 0.947; 1000 controls: mean 0.463, best 0.525; score 812
+== no9
+clear 323 letters; numbers 172, with a value 171; codes 42, with a value 35
+A. numbers: 105 of 108 letters agree = 0.972; 1000 controls: mean 0.374, best 0.481; score 101
+B. words: 121 of 135 letters agree = 0.896; 1000 controls: mean 0.379, best 0.490; score 206
+== piece40
+clear 72 letters; numbers 53, with a value 53; codes 16, with a value 13
+A. numbers: 27 of 30 letters agree = 0.900; 1000 controls: mean 0.394, best 0.533; score 24
+B. words: no figure. This piece has no code word with a value in the key (the 13 codes with a value are nulls), so the script stops on a division by zero.
+== no10
+clear 1684 letters; numbers 282, with a value 281; codes 231, with a value 161
+A. numbers: 149 of 158 letters agree = 0.943; 1000 controls: mean 0.510, best 0.582; score 135
+B. words: 474 of 493 letters agree = 0.961; 1000 controls: mean 0.485, best 0.556; score 582

@@ -1,0 +1,47 @@
+Earlier key, frozen/key_9307f2ae.tsv, made before the clears of November were seen: key alone
+no3: ciphered words 231; key alone 63 (27.3%)
+no4: ciphered words 210; key alone 35 (16.7%)
+no7: ciphered words 311; key alone 47 (15.1%)
+
+Present key.tsv, unchanged (completed on the clears of Nos 3 to 7 and 11: a fit, not a test)
+no3: ciphered words 231; key alone 200 (86.6%); with the clear, place and letters 219 (94.8%); place alone 224 (97.0%); wide 231 (100.0%); holes left 0
+   wide 07D.8 das {lk}  | the clear has one word more: "das Franz. Gouv:"
+   wide 07D.18 der {ls}  | the clear has "der Geistlichkeit" where the cipher has "der geistlichen Churfürst(en)"
+   place 07D.23 interets {50 75 94 194 135 201 94 121} key: inturets | the cipher has u (194) for e, a slip or a misread number
+   wide 08G.5 Einverständniß {nb}  | the clear has one word more after it: "zwischen Franz. Gouvernement"
+   wide 08G.5 zwischen {azr}  | the same
+   place 08G.14 geistlichkeit {160 42 85 82 136 128 54 50 174 102 85 75 10} key: geistlichene | the cipher has the letters "geistlichene"
+   place 08G.15 Kalitschefs {we 112 136} key: gs | 112 is g in the key; the word has no g there. 112 looks like a null
+   wide 08G.17 Oestreichs {adr 107 49 112 48} key: sg | 112 is g in the key; the word has no g there. 112 looks like a null
+   place 08D.5 hatte {th 107 51 128 195} key: hatrte | 51 is r in the key; the word has no r there. 51 looks like a null (see no3_no4_no7/test_of_numbers.tsv)
+   place 08D.19 teutsch {amv} key: tractat | the copy has amv, Tractat in the key; amo would be teutsch, and v and o are hard to tell apart in this hand
+   wide 09G.5 für {qg}  | the clear has "für daßelbe", the cipher "für die"
+   wide 09G.5 Zukunft {ayq}  | the clear has "Zukünftig"
+no4: ciphered words 210; key alone 175 (83.3%); with the clear, place and letters 206 (98.1%); place alone 209 (99.5%); wide 209 (99.5%); holes left 1
+   hole 11D.7 <sc> {sc}  
+   place 12G.9 des {142 96 149 20 121} key: gdes | 142 is g in the key; the word has no g. 142 looks like a null here
+   place 12G.14 geschadet {142 147 202 26 195 ahq} key: gcgeschaden | 142 and 147 are g and c in the key; the word has no room for them. Both look like nulls
+   place 12G.17 aber {147 132 f 2 7} key: c | 147 is c in the key; the word has no c
+no7: ciphered words 311; key alone 218 (70.1%); with the clear, place and letters 294 (94.5%); place alone 304 (97.7%); wide 306 (98.4%); holes left 5
+   hole 30D.6 <yb> {yb 19 111} key: er 
+   hole 30D.6 <afd> {afd}  
+   hole 30D.16 während {aum 5 41 70} key: end 
+   place 30D.17 vertraute {asr 32} key: d | one letter group, 32 (d), does not belong to the word
+   place 31G.17 solidere {136 51 140 54 12 96 90 149 188 203 51} key: sroliderer | 51 is r in the key; the word has no r there. 51 looks like a null (see no3_no4_no7/test_of_numbers.tsv)
+   place 31G.19 Landen {xt 162 195 122 51 2} key: enr | 51 is r in the key; the word has no r there. 51 looks like a null (see no3_no4_no7/test_of_numbers.tsv)
+   place 31G.22 geistlichen {162 109 62 170 30 136 128 43 105 174 28 201 112 161 7 2} key: geistlichegn | 112 is g in the key; the word has no g there. 112 looks like a null
+   place 31D.6 erzbischof {19 51 184 200 191 146 82 49 174 176 164 95 67} key: errzbischof | 51 is r in the key; the word has no second r. 51 looks like a null (see no3_no4_no7/test_of_numbers.tsv)
+   hole 31D.8 zwei {104 200 9 27 62 56 51} key: zueir 
+   wide 31D.14 von {53 47 190 191 51} key: uonr | 51 is r in the key; the word has no r there. 51 looks like a null (see no3_no4_no7/test_of_numbers.tsv)
+   place 31D.21 Besitzungen {fp aoi cam 103 109 85 41 51} key: ungeuissgenr | 51 is r in the key; the word has no r there. 51 looks like a null (see no3_no4_no7/test_of_numbers.tsv); aoi is ungewiß in the key
+   hole 31D.22 Ansicht {cb}  
+   place 31D.26 complets {97 108 38 152 54 157 128 112 151} key: completgs | 112 is g in the key; the word has no g there. 112 looks like a null
+   place 31D.27 et {149 94 51} key: etr | 51 is r in the key; the word has no r there. 51 looks like a null (see no3_no4_no7/test_of_numbers.tsv)
+   place 32G.1 gleichlautende {sk 76 54 53 23 60 185 166 157 75 171 149 39} key: gleichluutende | the cipher has v (53) for a
+   place 32G.22 bestehe {15 62 151 94 60 62 28 85 51} key: besteher | 51 is r in the key; the word has no r there. 51 looks like a null (see no3_no4_no7/test_of_numbers.tsv)
+   wide 32G.23 darauf {199 ct} key: dauf | the clear has "dar" struck out, then "auf"; the cipher has d and the code auf
+
+The same with --loose (a code inside a compound may count without its ending)
+no3: ciphered words 231; key alone 201 (87.0%); with the clear, place and letters 219 (94.8%); place alone 224 (97.0%); wide 231 (100.0%); holes left 0
+no4: ciphered words 210; key alone 175 (83.3%); with the clear, place and letters 206 (98.1%); place alone 209 (99.5%); wide 209 (99.5%); holes left 1
+no7: ciphered words 311; key alone 221 (71.1%); with the clear, place and letters 294 (94.5%); place alone 304 (97.7%); wide 306 (98.4%); holes left 5
