@@ -110,9 +110,9 @@ By the contributor, unless marked; the review opened only p. 149 and p. 153.
 
 ## Recount of p. 227-228, 30 December 2026
 
-A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). By the contributor (issue #4419), the copy on p. 229 has *á revoltosos* after *unirse* and *envíe parque* after *suplico*, the places where the cipher has *a revol?* (clear *si*) *s?s* and (clear *en*) *pdd parque*.
+A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). The copy on pp. 229-230 has *á revoltosos* after *unirse* and *envíe parque* after *suplico*, the places where the cipher has *a revol?* (clear *si*) *s?s* and (clear *en*) *pdd parque*.
 So *revoltosos*, two entries in [words.tsv](words.tsv), and *envie* now count: 37 of 38 entries, 21 of them by the key alone. *sabese* stays open, because the copy has *Parece*.
-The second half of *revoltosos* fits the numbers badly, as the contributor says; if it is left open the count is 36 of 38. The numbers give nothing of *vie* (*pdd*), so that word rests on the copy alone. The copy was not opened for this recount.
+The second half of *revoltosos* fits the numbers badly, as the contributor says; if it is left open the count is 36 of 38. The numbers give nothing of *vie* (*pdd*), so that word rests on the copy alone. The copy was opened on 30 December 2026 by an AI agent: p. 229 has *Parece que ha venido gente de Jalisco á unirse á revoltosos = Esta sociedad, desmoralizada*, and p. 230 *Suplico envíe parque y fuerza, que pedí*. This agrees with the words the contributor quoted. No person has checked it.
 
 ## Words not settled
 
