@@ -1,0 +1,220 @@
+{
+ "schema_version": 1,
+ "target": "standard1889hindostan",
+ "title": "Personal notice headed HINDOSTAN in The Standard (London), 5 October 1889",
+ "documents": [
+  {
+   "id": "1889-10-05",
+   "read": "read",
+   "shelfmark": "The Standard (London), Saturday 5 October 1889, no. 20,356, p. 1, col. 2 (personal column) (Newspapers.com image 409705945)",
+   "year": 1889,
+   "date": "5 October 1889",
+   "country": "United Kingdom",
+   "route": "personal notice (HINDOSTAN / Tinribs)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1889-10-05.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409705945 (3788 x 4520 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop plus 8x pixel zoom, the second completely blind (87/90 = 96.7% raw letter agreement; blind pass caught hbhg for Pass 1 bbhg, and 3 soft-ink letters rxw/ehg/zklvnhb are recorded in work/readers.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Forward Caesar shift by 3 (a -> d, ..., z -> c; decode -3 / +23 mod 26). Word division, hyphens, capitalization, and punctuation are kept; heading HINDOSTAN.— is clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, F. E. Hulme (Cryptography, 1898), and the web on 29-30 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scans, double-transcribed them (including a blind second pass and enlarged pixel checks), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for Caesar-shifted English personal-column words located this 5 October 1889 notice headed HINDOSTAN in The Standard (London).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a 2x crop of the native 3788 x 4520 px scan, the second completely blind (87/90 letters agreed; blind pass fixed bbhg -> hbhg), followed by 8x zoom of all four doubtful letters (work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 non-trivial shifts and 26 reversed slides using the repository's general en-modern order-4 LM uniquely recovered shift_+23 (-2.0527 vs runner-up revslide_24 -6.2074).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=7.76, p=0.0002), and docs/_replay.py --check confirm 21 of 21 cipher words (100.0%) and 90 of 90 letters exact (18/21 crisp image-only without key assistance) with 0 print slips and 0 unmarked differences.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 90 tokens, 19 types, en-modern order 4: reading -2.053 per letter; random keys -6.916 (z 8.4); key annealed onto shuffled ciphertext best -3.227 (mean -3.595, z 6.2); annealer on the real text -3.445. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Exhaustive ciphertext-only search over all 51 simple Caesar shifts and reversed-alphabet slides scored with the repository's general en-modern order-4 character language model uniquely recovers forward shift +3 (decode shift_+23).",
+  "key_evidence": "21 of 21 cipher words (100.0%) and 90 of 90 letters decode verbatim to idiomatic 1889 English prose with zero print slips (18/21 words and 87/90 letters unambiguous from the image alone).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "21 of 21 cipher words (100.0%) exact under the recovered key (18 of 21 = 85.7% crisp image-only without key-assisted settlement of three soft-ink glyphs; decode.py --check, docs/_replay.py --check).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Seven unattested cipher letters (a, c, i, j, m, s, t) in this 90-letter notice",
+    "blocker": "no-key-material",
+    "detail": "All 26 mappings follow from the uniform shift rule (-3 mod 26); no sibling notices by this sender were found."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1889-10-05",
+    "label": "The Standard, 5 October 1889 (HINDOSTAN)",
+    "transcription": "transcription_1889-10-05.txt",
+    "decryption": "decryption_1889-10-05.txt",
+    "reading": "reading_1889-10-05.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 21,
+    "holes": 0,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "A playful personal-column jibe announcing the discovery that 'the tartan-eyed man who wears out the bed-clothes and drinks all the whiskey is Tinribs.'",
+    "note": "21 of 21 cipher words (100.0%) exact under the recovered key (18 of 21 = 85.7% from the image alone without key-assisted settlement of three soft-ink letters)."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 90,
+   "types": 19,
+   "tokens_per_type": 4.74,
+   "score": -2.053,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.916,
+     "sd": 0.58,
+     "max": -5.283,
+     "z": 8.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.595,
+     "sd": 0.249,
+     "max": -3.227,
+     "z": 6.2,
+     "p": 0.1429
+    }
+   },
+   "power": -3.445,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.053; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.445"
+  }
+ }
+}
