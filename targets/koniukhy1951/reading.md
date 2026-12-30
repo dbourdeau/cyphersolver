@@ -1,6 +1,6 @@
 # Ukrainian Reading of `koniukhy1951` (HDA SBU f. 13, spr. 372, t. 26, ff. 154–156; `avr.org.ua` 22227)
 
-Every enciphered line is enclosed in double brackets (`U+27E6`…`U+27E7`, one span per line of `transcription.txt`, in archival folio order `f. 154` → `f. 155` → `f. 156`). Numerals shifted by `+748` are decoded by subtracting `748`. Every original 1951 scribe encoding slip where the ink holds a valued sign differing from the intended Ukrainian letter is bracket-marked `[...]`; every unvalued open sign (`21` signs across `22` tokens in `key.tsv`) appears as `[...]`. Because the key was rebuilt from the document rather than taken from a surviving archival key sheet, every word containing a bracket-marked slip or an open sign is counted as a hole in `profile.json` and tabulated in `slips.tsv`. Standard Galician Ukrainian forms preserved verbatim by the key (such as `Вітиньский`, `Новояричівского`, `Львівска`, `осьвіта`, `осібник`, `копаний мяч`, `відбиванки`, `шекій`) are kept in the cipher's own spelling.
+Every enciphered line is enclosed in double brackets (`U+27E6`…`U+27E7`, one span per line of `transcription.txt`, in archival folio order `f. 154` → `f. 155` → `f. 156`). Numerals shifted by `+748` are decoded by subtracting `748`. Every original 1951 scribe encoding slip where the ink holds a valued sign differing from the intended Ukrainian letter is bracket-marked `[...]`; every unvalued open sign (`22` signs across `23` tokens in `key.tsv`) appears as `[...]`. Because the key was rebuilt from the document rather than taken from a surviving archival key sheet, every word containing a bracket-marked slip or an open sign is counted as a hole in `profile.json` and tabulated in `slips.tsv`. Standard Galician Ukrainian forms preserved verbatim by the key (such as `Вітиньский`, `Новояричівского`, `Львівска`, `осьвіта`, `осібник`, `копаний мяч`, `відбиванки`, `шекій`) are kept in the cipher's own spelling.
 
 ## Folio 154 (PDF p. 1)
 
@@ -46,7 +46,7 @@ Every enciphered line is enclosed in double brackets (`U+27E6`…`U+27E7`, one s
 - `F155_E7_L4`: ⟦Ново[я]ричівского обл. Львівс-⟧
 - `F155_E7_L5`: ⟦ка освіта 7 кл. н ш⟧
 - `F155_E7_L6`: ⟦забрали в армію⟧
-- `F155_E7_NOTE` (clear Ukrainian erratum note by the 1951 scribe at bottom of f. 155): трету букву в ⟦прізв[и]щ[...]⟧ читати ц
+- `F155_E7_NOTE` (clear Ukrainian erratum note by the 1951 scribe at bottom of f. 155): трету букву в ⟦прізвищ[...]⟧ читати ц
 
 ## Folio 156 (PDF p. 3)
 
@@ -73,9 +73,9 @@ Every enciphered line is enclosed in double brackets (`U+27E6`…`U+27E7`, one s
 
 - `F156_E3_L1`: ⟦Берко Миколай Михайла псевдо⟧
 - `F156_E3_L2`: ⟦Чумак ур[о]д[...]. 1932 року в с. Дрогоїв⟧
-- `F156_E3_L3`: ⟦повіт [П]ере[м]ишль замешк[а]в в с. Біл[...]а⟧
+- `F156_E3_L3`: ⟦повіт Перемишль замешк[а]в в с. Біл[...]а⟧
 - `F156_E3_L4`: ⟦Верхня район[...] Новояричівс[...]ог[о]⟧
-- `F156_E3_L5`: ⟦обл. Льв[і]вска осьв[і]та 7 клас н ш⟧
+- `F156_E3_L5`: ⟦о[...]л. Льв[і]вска осьв[і]та 7 клас н ш⟧
 - `F156_E3_L6`: ⟦робітник⟧
 - `F156_E3_L7`: ⟦кличка: чи ви д[о][...]чились [...]а⟧
 - `F156_E3_L8`: ⟦шофера я [...]а шофера [...]е в[...]ився⟧

@@ -23,7 +23,7 @@
       },
       "length": {
         "tokens": 1044,
-        "distinct": 114,
+        "distinct": 115,
         "unit": "code groups",
         "measured": true,
         "file": "transcription.txt"
@@ -32,7 +32,7 @@
         "by": "llm from images",
         "source": "https://avr.org.ua/viewDoc/22227",
         "image_quality": "good",
-        "notes": "Transcribed verbatim sign by sign from 280-DPI grayscale renders and zoomed verification crops of all three handwritten pages (ff. 154-156): 1,044 vertical line/column fraction tokens across 114 distinct ink signs, plus 17 numerals shifted by +748."
+        "notes": "Transcribed verbatim sign by sign from 280-DPI grayscale renders and zoomed verification crops of all three handwritten pages (ff. 154-156): 1,044 vertical line/column fraction tokens across 115 distinct ink signs, plus 17 numerals shifted by +748."
       }
     }
   ],
@@ -43,7 +43,7 @@
     ],
     "summary": "Homophonic line/character fraction substitution (lines 1-24, columns 1-46) drawn from the underground OUN poetry brochure 'Чорноморець — Збірка поезій', combined with an additive constant (+748) disguising all 17 numerals (birth years, school grades, and numeric passwords).",
     "symbol_kind": "digits and symbols",
-    "distinct_symbols": 114,
+    "distinct_symbols": 115,
     "diacritics": {
       "used": false
     },
@@ -80,7 +80,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-29",
-    "last_date": "2026-12-29"
+    "last_date": "2026-12-30"
   },
   "solution": [
     {
@@ -92,7 +92,7 @@
     {
       "date": "2026-12-29",
       "kind": "transcription",
-      "what": "Rendered 280-DPI grayscale strips and zoomed verification crops for all 3 pages and completed a full sign-by-sign verbatim ink audit across ff. 154-156 (correcting 53 tokens so every clerk slip stands verbatim as written, confirming 2/21 on F154_E4_L7, and recovering repeat-confirmed 1/11 = 'о' [3x] and 4/9 = '.' [2x]), yielding 1,044 fraction tokens across 114 distinct signs, 17 shifted numerals, and the 1951 scribe's Ukrainian erratum note on f. 155.",
+      "what": "Rendered 280-DPI grayscale strips and zoomed verification crops for all 3 pages and completed a full sign-by-sign verbatim ink audit across ff. 154-156 (including shadow-normalized checks of f. 155 Entry 6, f. 155 note, and f. 156 Entries 2-3), yielding 1,044 fraction tokens across 115 distinct signs, 17 shifted numerals, and the 1951 scribe's Ukrainian erratum note on f. 155.",
       "result": "worked"
     },
     {
@@ -103,7 +103,7 @@
         "contextual inference",
         "manual reconstruction"
       ],
-      "what": "Aligned the seven enciphered Ukrainian profiles against the adjacent 1951 Russian translation (22228), recovering 93 of 114 homophonic fraction signs (73 repeat-confirmed >=2 occurrences covering 1,002/1,044 tokens = 95.98%; 20 context/gloss singletons; 21 open signs covering 22 tokens left unvalued) and the exact +748 additive offset across all 17 numerals, while counting all 43 words containing clerk slips or open signs as holes (174/217 = 80.2% exact; 157/200 = 78.5% excl. numerals; tabulated in slips.tsv).",
+      "what": "Aligned the seven enciphered Ukrainian profiles against the adjacent 1951 Russian translation (22228), recovering 93 of 115 homophonic fraction signs (74 repeat-confirmed >=2 occurrences covering 1,002/1,044 tokens = 95.98%; 19 context/gloss singletons; 22 open signs covering 23 tokens left unvalued) and the exact +748 additive offset across all 17 numerals, while counting all 43 words containing clerk slips or open signs as holes (174/217 = 80.2% exact; 157/200 = 78.5% excl. numerals; tabulated in slips.tsv).",
       "result": "partial"
     },
     {
@@ -112,21 +112,21 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Ran 5,000-trial random homophonic key permutation controls (control.py) on a strictly disjoint external Ukrainian character bigram LM: all 89 valued letter signs z = 10.49 (0/5,000), repeat-only >=2 signs z = 10.02 (0/5,000), >=3-occ signs z = 9.97 (0/5,000), cross-folio ff. 154-155 -> f. 156 z = 8.73 (0/5,000), f. 156 -> ff. 154-155 z = 8.67 (0/5,000), plus 17/17 exact -748 numeral check.",
+      "what": "Ran 5,000-trial random homophonic key permutation controls (control.py) on a strictly disjoint external Ukrainian character bigram LM: all 89 valued letter signs z = 10.55 (0/5,000), repeat-only >=2 signs z = 10.11 (0/5,000), >=3-occ signs z = 10.00 (0/5,000), cross-folio ff. 154-155 -> f. 156 z = 8.70 (0/5,000), f. 156 -> ff. 154-155 z = 8.78 (0/5,000), plus 17/17 exact -748 numeral check.",
       "result": "worked"
     }
   ],
   "outcome": {
-    "key_evidence": "Placing the 93 recovered (line, col) coordinates back onto the key page of 'Чорноморець — Збірка поезій' recovers consecutive Ukrainian verse runs including L01 c10-14 'голкв' (5 consecutive), L02 c06-12 'миверхо' (7 consecutive), L03 c01-09 'пор[я]дком.' (8 of 9 consecutive), and L04 c06-12 'яив.вер' (7 consecutive incl. 4/9 = '.'), independently corroborated by cross-folio blind scoring (z = 8.73 and z = 8.67, 0/5,000) and the adjacent 1951 MGB translation (22228).",
+    "key_evidence": "Placing the 93 recovered (line, col) coordinates back onto the key page of 'Чорноморець — Збірка поезій' recovers consecutive Ukrainian verse runs including L01 c10-14 'голкв' (5 consecutive), L02 c06-12 'миверхо' (7 consecutive), L03 c01-09 'пор[я]дком.' (8 of 9 consecutive), and L04 c06-12 'яив.вер' (7 consecutive incl. 4/9 = '.'), independently corroborated by cross-folio blind scoring (z = 8.70 and z = 8.78, 0/5,000) and the adjacent 1951 MGB translation (22228).",
     "validation": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "verdict": "pass",
-      "notes": "Disjoint external Ukrainian bigram LM (control.py): all_valued (89 letter signs, 984 toks) z = 10.49 (0/5,000); repeat_only_ge2 (69 signs, 953 toks) z = 10.02 (0/5,000); repeat_only_ge3 (61 signs, 933 toks) z = 9.97 (0/5,000); cross-folio ff. 154-155 -> f. 156 (51 shared signs, 432 toks) z = 8.73 (0/5,000); f. 156 -> ff. 154-155 (51 shared signs, 450 toks) z = 8.67 (0/5,000); num_offset_748 17/17 exact."
+      "notes": "Disjoint external Ukrainian bigram LM (control.py): all_valued (89 letter signs, 981 toks) z = 10.55 (0/5,000); repeat_only_ge2 (70 signs, 951 toks) z = 10.11 (0/5,000); repeat_only_ge3 (61 signs, 928 toks) z = 10.00 (0/5,000); cross-folio ff. 154-155 -> f. 156 (51 shared signs, 427 toks) z = 8.70 (0/5,000); f. 156 -> ff. 154-155 (51 shared signs, 450 toks) z = 8.78 (0/5,000); num_offset_748 17/17 exact."
     },
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "93 of 114 homophonic line/column fraction signs (73 repeat-confirmed >=2 occurrences covering 95.98% of 1,044 tokens, 20 singletons supported by Ukrainian context and the 12 Sep 1951 MGB Russian translation on adjacent ff. 157-158, avr.org.ua/viewDoc/22228; 21 open signs covering 22 tokens left unvalued) plus the +748 numeral offset (17/17 exact), confirmed by consecutive key-page runs ('голкв', 'миверхо', 'пор.дком.', 'яив.вер'), 5,000-trial disjoint bigram permutation controls (z = 10.49 all, z = 10.02 repeat-only, z = 8.73/8.67 cross-folio), and zero-unmarked key replay (docs/_replay.py); classified 'read in part' because counting all 43 words with clerk slips or open signs as holes gives 174/217 = 80.2% exact words.",
+    "method_basis": "93 of 115 homophonic line/column fraction signs (74 repeat-confirmed >=2 occurrences covering 95.98% of 1,044 tokens, 19 singletons supported by Ukrainian context and the 12 Sep 1951 MGB Russian translation on adjacent ff. 157-158, avr.org.ua/viewDoc/22228; 22 open signs covering 23 tokens left unvalued) plus the +748 numeral offset (17/17 exact), confirmed by consecutive key-page runs ('голкв', 'миверхо', 'пор.дком.', 'яив.вер'), 5,000-trial disjoint bigram permutation controls (z = 10.55 all, z = 10.11 repeat-only, z = 8.70/8.78 cross-folio), and zero-unmarked key replay (docs/_replay.py); classified 'read in part' because counting all 43 words with clerk slips or open signs as holes gives 174/217 = 80.2% exact words.",
     "first_break": false,
     "provenance": "contributed",
     "contribution": [
@@ -135,17 +135,17 @@
       "catalogue correction"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md & slips.tsv: strict lexical word count (joining 5 line-wrapped words, every clerk slip and open sign counted as a hole): 174 of 217 cipher words+numerals exact (80.2%, 43 holes); 157 of 200 fraction words exact excluding 17 shifted numerals (78.5%); 179 of 222 unjoined per-line tokens exact (80.6%). Token/replay level: 1,022 of 1,044 fraction tokens valued (97.89%), 985 of 1,017 letter units exact in replay.json (96.9%), 17 of 17 shifted numerals exact (100.0%), 0 silent, 0 dropped, 0.0% unmarked.",
+    "fraction_read_source": "reading.md & slips.tsv: strict lexical word count (joining 5 line-wrapped words, every clerk slip and open sign counted as a hole): 174 of 217 cipher words+numerals exact (80.2%, 43 holes); 157 of 200 fraction words exact excluding 17 shifted numerals (78.5%); 179 of 222 unjoined per-line tokens exact (80.6%). Token/replay level: 1,021 of 1,044 fraction tokens valued (97.80%), 987 of 1,016 letter units exact in replay.json (97.1%), 17 of 17 shifted numerals exact (100.0%), 0 silent, 0 dropped, 0.0% unmarked.",
     "fraction_read_unit": "words",
     "fraction_read": 0.8018,
     "gaps": [
       {
-        "item": "21 unvalued open fraction signs (22/1,044 tokens = 2.11%, affecting 20 words in slips.tsv)",
+        "item": "22 unvalued open fraction signs (23/1,044 tokens = 2.20%, affecting 21 words in slips.tsv)",
         "blocker": "no-key-material",
         "detail": "Singletons or conflicting clerk slips (e.g. 6/4 on F156_E3_L8); requires a surviving copy of the underground OUN poetry brochure 'Чорноморець — Збірка поезій' (named in avr.org.ua/viewDoc/22226) or additional enciphered raion rolls from the 7 Sep 1951 Koniukhy seizure."
       },
       {
-        "item": "23 additional words with 1951 clerk slips on valued signs (43 hole words total in slips.tsv)",
+        "item": "22 additional words with 1951 clerk slips on valued signs (43 hole words total in slips.tsv)",
         "blocker": "no-key-material",
         "detail": "Verified verbatim in ink on the unique surviving witness (avr.org.ua/viewDoc/22227); without the archival key sheet or a second copy, every word containing a corrected slip counts as a hole."
       }
@@ -171,7 +171,7 @@
         "read_share": 0.8018,
         "cipher_words": 217,
         "holes": 43,
-        "summary": "Three-page handwritten homophonic fraction ciphertext (1,044 fraction tokens across 114 distinct ink signs + 17 numerals shifted by +748) containing seven Novyi Yarychiv raion OUN youth-recruit profiles (Osyp Vytynskyi, Yaroslav Lys, Mykolai Berko, Vasyl Matviiv, Ivan Voznyi, Roman Ivanukh, Teofil Matsybora) seized on 7 September 1951 in the Koniukhy tract bunker of the Zhovkva nadraion OUN leadership and enciphered via the underground poetry brochure 'Чорноморець — Збірка поезій'; recovers 93 of 114 signs (1,022/1,044 = 97.89% tokens valued, 985/1,017 = 96.9% exact letter units, 17/17 numerals exact, 174/217 = 80.2% strict lexical words exact with 43 clerk-slip/open-sign holes tabulated in slips.tsv, 0.0% unmarked replay differences) and resolves blanks, omissions, and date/trade discrepancies in the adjacent 12 September 1951 MGB Russian translation (avr.org.ua/viewDoc/22228)."
+        "summary": "Three-page handwritten homophonic fraction ciphertext (1,044 fraction tokens across 115 distinct ink signs + 17 numerals shifted by +748) containing seven Novyi Yarychiv raion OUN youth-recruit profiles (Osyp Vytynskyi, Yaroslav Lys, Mykolai Berko, Vasyl Matviiv, Ivan Voznyi, Roman Ivanukh, Teofil Matsybora) seized on 7 September 1951 in the Koniukhy tract bunker of the Zhovkva nadraion OUN leadership and enciphered via the underground poetry brochure 'Чорноморець — Збірка поезій'; recovers 93 of 115 signs (1,021/1,044 = 97.80% tokens valued, 987/1,016 = 97.1% exact letter units, 17/17 numerals exact, 174/217 = 80.2% strict lexical words exact with 43 clerk-slip/open-sign holes tabulated in slips.tsv, 0.0% unmarked replay differences) and resolves blanks, omissions, and date/trade discrepancies in the adjacent 12 September 1951 MGB Russian translation (avr.org.ua/viewDoc/22228)."
       }
     ],
     "credits": [

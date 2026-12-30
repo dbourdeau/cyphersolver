@@ -1,6 +1,6 @@
 # Novyi Yarychiv OUN Youth-Recruit Roll Seized in the Koniukhy Tract (September 1951)
 
-- **Status:** read in part (`174 / 217 = 80.2%` strict lexical cipher words+numerals exact with `43` holes tabulated in `slips.tsv`; `157 / 200 = 78.5%` fraction words alone excluding `17` exact `-748` numerals; `1,022 / 1,044 = 97.89%` fraction tokens valued; `0.0%` unmarked replay differences)
+- **Status:** read in part (`174 / 217 = 80.2%` strict lexical cipher words+numerals exact with `43` holes tabulated in `slips.tsv`; `157 / 200 = 78.5%` fraction words alone excluding `17` exact `-748` numerals; `1,021 / 1,044 = 97.80%` fraction tokens valued; `0.0%` unmarked replay differences)
 - **Archive / Shelfmark:** Sectoral State Archive of the Security Service of Ukraine (HDA SBU), Kyiv, f. 13, spr. 372, t. 26, ff. 154–156 (`hdasbu-13-0-372-26-027.pdf`)
 - **Online scan:** Electronic Archive of the Ukrainian Liberation Movement (`avr.org.ua`), record [22227](https://avr.org.ua/viewDoc/22227) (3 handwritten pages, open public viewer; SHA-256 `99725af566067128f369bff83337375f72ecc7dd013dcd99bc2f20097fd5b45e`)
 - **Companion archival folios in the same file:**
@@ -49,7 +49,7 @@ Folios 154–156 (`avr.org.ua/viewDoc/22227`) preserve the **Novyi Yarychiv raio
 | **4 (`F154_E4`)** | `рабочий, каменщик (муляр)` (stonemason) | Explicitly reads `столяр` (carpenter) and `осібн[и]к` (independent farmer). |
 | **5 (`F154_E5`)** | `Конституцию СССР` | Encodes `конститусію` using `1/1 = с` for `ц` (no `ц` coordinate in key lines 1–6). |
 | **6 (`F155_E6`)** | `с. Белка`, `ученик 10 кл.`, `"Имеете ли Вы шубу? — Имею только шинель"` | Preserves the Ukrainian original `к[о]жух` (sheepskin coat, single inversion slip `2/3` for `3/2`, rendered generically as Russian `шубу`), full village name `Білка Верхня`, `10 класу с ш`, and `маю шинель` (without `только`). |
-| **7 (`F155_E7`)** | `1929`, `с. Ярычив`, education omitted, `"Без пароля. В 1950 г. взят в Советскую Армию?"` | Reads `2678 - 748 = 1930`, `с. Яричів Старий`, `освіта 7 кл. н ш`, `забрали в армію`, plus the 1951 scribe's clear Ukrainian erratum note at the bottom of f. 155: *"трету букву в прізв[и]щ[...] читати ц"* ("read the third letter in the surname as `ц`", correcting his `1/1 = с` substitution in `Ма[ци...]ра`). |
+| **7 (`F155_E7`)** | `1929`, `с. Ярычив`, education omitted, `"Без пароля. В 1950 г. взят в Советскую Армию?"` | Reads `2678 - 748 = 1930`, `с. Яричів Старий`, `освіта 7 кл. н ш`, `забрали в армію`, plus the 1951 scribe's clear Ukrainian erratum note at the bottom of f. 155: *"трету букву в прізвищ[...] читати ц"* ("read the third letter in the surname as `ц`", correcting his `1/1 = с` substitution in `Ма[ци...]ра`). |
 
 ---
 
@@ -81,7 +81,7 @@ In particular, `L01 c10–14` (**`голкв`**), `L02 c06–12` (**`мивер�
 
 ## Transcription doubts
 
-All three pages (`ff. 154–156`) were re-audited sign by sign on zoomed grayscale crops (`<= 132 KB` JPEGs) to ensure `transcription.txt` reproduces the exact ink digits without smoothing clerk slips (`53` tokens updated across all three pages, including confirming `2/21` rather than `2/41` on `F154_E4_L7`, `1/11 = о` three times on `f. 156`, and `4/9 = .` twice on `f. 154` and `f. 156`). Twenty-one unvalued open signs (`22` tokens affecting `20` words) are left strictly as `?` in `key.tsv` and `[...]` in `reading.md`:
+All three pages (`ff. 154–156`) were re-audited sign by sign on zoomed grayscale crops to ensure `transcription.txt` reproduces the exact ink digits without smoothing clerk slips (including confirming `7/4 = п` [2×] and `2/6 = м` in `Перемишль` on `F156_E3_L3`, `12/4` in `о[...]л.` on `F156_E3_L5`, `1/29` in `район[...]` on `F156_E3_L4`, `2/7 = и` in `прізвищ[...]` on `F155_E7_NOTE`, `2/3` on `F155_E6_L1`, `4/3` on `F155_E6_L2` and `F156_E2_L7`, `2/21` on `F154_E4_L7`, `1/11 = о` three times on `f. 156`, and `4/9 = .` twice on `f. 154` and `f. 156`). Twenty-two unvalued open signs (`23` tokens affecting `21` words) are left strictly as `?` in `key.tsv` and `[...]` in `reading.md`:
 
 - `4/16` (`F154_E4_L4`, `ос[...]іта`): clear `4/16` in ink (likely clerk slip for `4/10 = в`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `3/12` (`F154_E4_L5`, `колг[...]спі`): clear `3/12` in ink immediately after `1/12 1/10` (likely slip for `3/2 = о`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
@@ -89,15 +89,16 @@ All three pages (`ff. 154–156`) were re-audited sign by sign on zoomed graysca
 - `2/23` and `2/44` (`F154_E5_L7`, `СС[...]`): final two tokens at right margin (corresponding to `СССР` in `22228`, occur once each); read: open `[...]`; checked: zoomed image crop, decode.
 - `12/45` (`F155_E6_L2`, `п[о]в[...]т`): cramped/overwritten fourth token (`12/45` vs `2/45` vs `2/25`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `23/12` (`F155_E7_L1`, `Ма[ци...]ра`): fifth token of cramped 7-token rendering of `Мацибора` (occurs once); read: open `[...]`; checked: zoomed image crop, decode.
-- `4/29` (`F155_E7_NOTE`, `прізв[и]щ[...]`): clear cursive `2` in `29` (corrected from `4/49`; ambiguous case ending `-у`/`-і`/`-е`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
+- `4/29` (`F155_E7_NOTE`, `прізвищ[...]`): clear cursive `2` in `29` (corrected from `4/49`; ambiguous case ending `-у`/`-і`/`-е`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `8/2` (`F156_E1_L5`, `грає[...]е`): clear figure-8 numerator `8/2` in ink (expected `т`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `8/46` and `1/25` (`F156_E2_L5`, `кл[и][...]ка[...]`): closed-loop `8/46` (for `6/46 = ч`) and clear `1/25` (for `5/25 = :`), occur once each; read: open `[...]`; checked: zoomed image crop, decode.
 - `2/5` (`F156_E2_L5`, `голуб[...]в`): clear single-digit denominator `2/5` (likely omitted `2` from `2/25 = і`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `4/33` (`F156_E2_L7`, `са[...]`): open-top `4/33` across horizontal fold (likely slip for `1/33 = к`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `6/3` (`F156_E3_L2`, `ур[о]д[...].`): clear `3/5 6/3` in ink (transposed/garbled `од`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `12/33` (`F156_E3_L3`, `Біл[...]а`): clear `12/33` in ink (blending `12/18` and `1/33` for `к`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
-- `1/23` (`F156_E3_L4`, `район[...]`): clear `1/23` in ink (expected `у`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
+- `1/29` (`F156_E3_L4`, `район[...]`): clear `1/29` in ink (expected `у`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `5/20` (`F156_E3_L4`, `Новояричівс[...]ог[о]`): clear `5/20` in ink (expected `к`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
+- `12/4` (`F156_E3_L5`, `о[...]л.`): clear `12/4` in ink (clerk slip for `12/1 = б`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `7/10` (`F156_E3_L7`, `д[о][...]чились`): European crossed `7/10` in ink (likely slip for `4/10 = в`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `6/14` (`F156_E3_L7`, `[...]а`): clear `6/14` before `1/3 = а` (expected `н` in `на`, occurs once); read: open `[...]`; checked: zoomed image crop, decode.
 - `6/4` (`F156_E3_L8`, `[...]а` and `в[...]ився`): clear `6/4` twice on line 8 for two different expected letters (`н` and `ч`), proving a clerk slip; read: open `[...]`; checked: zoomed image crop, decode.
@@ -105,35 +106,35 @@ All three pages (`ff. 154–156`) were re-audited sign by sign on zoomed graysca
 
 ## Verified 1951 Scribe Slips
 
-All `43` hole words across the three pages (`23` valued clerk slips, `13` open-sign words, and `7` words containing both) are listed one per row in **`slips.tsv`** with exact ink tokens and mechanical key output. Frequent slip patterns by the 1951 scribe include writing `1/10` (`г`) for `4/10` (`в`) (five times in Entry 5), inverting `2/3` (`н`) for `3/2` (`о`) (five times across Entries 4, 6, 3), writing `1/6` (`т`) for `и`/`я`/`м` (three times), substituting `1/1` (`с`) for `ц` (explicitly documented by the scribe's own erratum note at the bottom of f. 155), and substituting `2/2` (`а`) for `и`/`о`. Because the key was rebuilt from this document without the surviving key booklet, every word containing any slip or open sign is counted strictly as a hole (`174 / 217 = 80.2%` exact).
+All `43` hole words across the three pages (`22` valued clerk slips, `15` open-sign words, and `6` words containing both) are listed one per row in **`slips.tsv`** with exact ink tokens and mechanical key output. Frequent slip patterns by the 1951 scribe include writing `1/10` (`г`) for `4/10` (`в`) (five times in Entry 5), inverting `2/3` (`н`) for `3/2` (`о`) (five times across Entries 4, 6, 3), writing `1/6` (`т`) for `и`/`я`/`м` (three times), substituting `1/1` (`с`) for `ц` (explicitly documented by the scribe's own erratum note at the bottom of f. 155), and substituting `2/2` (`а`) for `и`. Because the key was rebuilt from this document without the surviving key booklet, every word containing any slip or open sign is counted strictly as a hole (`174 / 217 = 80.2%` exact).
 
 ---
 
 ## Verification
 
 - **Mechanical reproduction (`python3 decode.py --check`):** exits 0 (`decryption.txt` matches `transcription.txt` + `key.tsv` + `-748` verbatim across all `1,044` fraction tokens and `17` shifted numerals).
-- **Key coverage:** `93 / 114` distinct fraction signs valued covering **`1,022 / 1,044` tokens (`97.89%`)**; **`73` repeat-confirmed signs (`>= 2` occurrences)** alone cover **`1,002 / 1,044` tokens (`95.98%`)**; `20` context/gloss singletons (`1.92%`); `21` open signs covering `22` tokens (`2.11%`) left unvalued (`?`).
+- **Key coverage:** `93 / 115` distinct fraction signs valued covering **`1,021 / 1,044` tokens (`97.80%`)**; **`74` repeat-confirmed signs (`>= 2` occurrences)** alone cover **`1,002 / 1,044` tokens (`95.98%`)**; `19` context/gloss singletons (`1.82%`); `22` open signs covering `23` tokens (`2.20%`) left unvalued (`?`).
 - **Strict word-level count (every slip or open-sign word counted as a hole):**
   - Joined lexical cipher words + `17` exact `-748` shifted numerals (`217` total, joining the 5 line-wrapped words `Микл-ашів`, `Но[в]оя-ричі[в]ско-го`, `лісоте[...]нічно-го`, `м-аєте`, `Львівс-ка`): **`174 / 217` exact (`80.2%`)**, **`43` holes** (`slips.tsv`).
   - Fraction words alone (excluding the `17` shifted numerals): **`157 / 200` exact (`78.5%`)**, `43` holes.
   - Per-line whitespace tokens inside `⟦...⟧` before joining the 5 line-wrapped words: **`179 / 222` exact (`80.6%`)**, `43` holes (`162 / 205 = 79.0%` excl. numerals).
 - **Key replay (`docs/_replay.py koniukhy1951 --check`):** exits 0 (`reproduces (every difference marked)`):
-  - Letter units (`replay.json`): **`985 / 1,017` exact (`96.9%`; `97.0%` with `i/y`)**, `31` marked, `22` open (`no-value`), **`0` silent**, **`0` dropped**, **`0.0%` unmarked**.
-  - Replay word units (where `[...]` splits open-sign words inside `_replay.py`): `186 / 216` exact (`86.1%`), `1` `i/y` (`Льв[і]вска`), `29` marked, `20` `no-value`, `0` silent, `0` dropped, `0.0%` unmarked.
+  - Letter units (`replay.json`): **`987 / 1,016` exact (`97.1%`; `97.2%` with `i/y`)**, `28` marked, `23` open (`no-value`), **`0` silent**, **`0` dropped**, **`0.0%` unmarked**.
+  - Replay word units (where `[...]` splits open-sign words inside `_replay.py`): `189 / 217` exact (`87.1%`), `1` `i/y` (`Льв[і]вска`), `27` marked, `21` `no-value`, `0` silent, `0` dropped, `0.0%` unmarked.
 - **Statistical null controls (`python3 control.py`):** 5,000 random homophonic value-multiset permutations per test scored on a strictly disjoint Ukrainian character bigram LM trained on external 1945–1949 UPA/OUN clear Ukrainian prose (`6,358` words, `40,391` letters, zero overlap with `22227`):
-  - `all_valued` (`89` letter signs, `984` bigram-eligible tokens): `true = -2.8863`, `null = -4.3229 ± 0.1370`, **`z = 10.49`**, `p = 0.000200`, `0/5,000`.
-  - `repeat_only_ge2` (`69` letter signs, `953` tokens): `true = -2.8679`, `null = -4.2430 ± 0.1372`, **`z = 10.02`**, `p = 0.000200`, `0/5,000`.
-  - `repeat_only_ge3` (`61` letter signs, `933` tokens): `true = -2.8492`, `null = -4.1920 ± 0.1346`, **`z = 9.97`**, `p = 0.000200`, `0/5,000`.
-  - `split_f154_155_to_f156` (`51` shared signs from ff. 154–155 scored strictly on f. 156, `432` tokens): `true = -2.8024`, `null = -4.1754 ± 0.1573`, **`z = 8.73`**, `p = 0.000200`, `0/5,000`.
-  - `split_f156_to_f154_155` (`51` shared signs from f. 156 scored strictly on ff. 154–155, `450` tokens): `true = -2.8725`, `null = -4.1741 ± 0.1501`, **`z = 8.67`**, `p = 0.000200`, `0/5,000`.
+  - `all_valued` (`89` letter signs, `981` bigram-eligible tokens): `true = -2.8780`, `null = -4.3229 ± 0.1370`, **`z = 10.55`**, `p = 0.000200`, `0/5,000`.
+  - `repeat_only_ge2` (`70` letter signs, `951` tokens): `true = -2.8586`, `null = -4.2393 ± 0.1365`, **`z = 10.11`**, `p = 0.000200`, `0/5,000`.
+  - `repeat_only_ge3` (`61` letter signs, `928` tokens): `true = -2.8408`, `null = -4.1921 ± 0.1351`, **`z = 10.00`**, `p = 0.000200`, `0/5,000`.
+  - `split_f154_155_to_f156` (`51` shared signs from ff. 154–155 scored strictly on f. 156, `427` tokens): `true = -2.8042`, `null = -4.1757 ± 0.1577`, **`z = 8.70`**, `p = 0.000200`, `0/5,000`.
+  - `split_f156_to_f154_155` (`51` shared signs from f. 156 scored strictly on ff. 154–155, `450` tokens): `true = -2.8529`, `null = -4.1743 ± 0.1506`, **`z = 8.78`**, `p = 0.000200`, `0/5,000`.
   - `num_offset_748`: `17 / 17` exact (`7` birth years in `1930..1932`, `6` school grades in `4..10`, `4` password numerals `15-51` and `7-70`).
 
 ---
 
 ## Remaining gaps
 
-- **21 unvalued open fraction signs (`22 / 1,044 = 2.11%` of fraction tokens, affecting 20 words listed in `slips.tsv`)** — blocker: no-key-material; each occurs once (or conflicts across two letters, `6/4` on `F156_E3_L8`), and settling whether any is a rare key coordinate vs. a 1951 clerk slip requires a surviving copy of the underground OUN poetry brochure *Чорноморець — «Збірка поезій»* (named in `avr.org.ua/viewDoc/22226`) or additional enciphered raion rolls from the same 7 September 1951 Koniukhy seizure.
-- **23 additional words containing 1951 clerk slips on valued signs (`43` hole words total in `slips.tsv`)** — blocker: no-key-material; verified verbatim on zoomed grayscale crops of the unique surviving manuscript witness (`avr.org.ua/viewDoc/22227`), and without a surviving key sheet or second enciphered copy of the Novyi Yarychiv roll, every corrected slip remains a hole under the strict rebuilt-key counting rule.
+- **22 unvalued open fraction signs (`23 / 1,044 = 2.20%` of fraction tokens, affecting 21 words listed in `slips.tsv`)** — blocker: no-key-material; each occurs once (or conflicts across two letters, `6/4` on `F156_E3_L8`), and settling whether any is a rare key coordinate vs. a 1951 clerk slip requires a surviving copy of the underground OUN poetry brochure *Чорноморець — «Збірка поезій»* (named in `avr.org.ua/viewDoc/22226`) or additional enciphered raion rolls from the same 7 September 1951 Koniukhy seizure.
+- **22 additional words containing 1951 clerk slips on valued signs (`43` hole words total in `slips.tsv`)** — blocker: no-key-material; verified verbatim on zoomed grayscale crops of the unique surviving manuscript witness (`avr.org.ua/viewDoc/22227`), and without a surviving key sheet or second enciphered copy of the Novyi Yarychiv roll, every corrected slip remains a hole under the strict rebuilt-key counting rule.
 
 ## Escalation
 
@@ -141,5 +142,5 @@ All `43` hole words across the three pages (`23` valued clerk slips, `13` open-s
 - [x] clear-pages: checked adjacent folios (`22226` f. 153 and `22228` ff. 157–158) and the 1951 scribe's own clear-text Ukrainian erratum note at the bottom of f. 155; used `22228` to verify names, dates, and glosses.
 - [x] known-keys: checked other digitized OUN/UPA fraction ciphers in `avr.org.ua` (including `ivan1946` and nearby HDA SBU f. 13 folders); each uses a distinct key brochure and none reproduces *Чорноморець — «Збірка поезій»*.
 - [x] print: searched archival catalogues and online Ukrainian liberation-movement editions (`avr.org.ua`) for the underground poetry brochure *Чорноморець — «Збірка поезій»*; no digitized copy of the booklet was found.
-- [x] key-rebuild: aligned all 7 entries against `22228`, extended the key to `93 / 114` signs (`73` repeat-confirmed covering `95.98%` of tokens, including newly discovered `1/11 = о` [3×] and `4/9 = .` [2×]), reconstructed four consecutive key-page runs (`голкв`, `миверхо`, `пор[я]дком.`, `яив.вер`), and verified via 5,000-trial disjoint bigram and cross-folio controls (`z = 8.67–10.49`, `0/5,000`).
-- [x] retry: re-audited every single fraction token across all three pages (`ff. 154–156`) on zoomed grayscale crops (`53` tokens corrected to verbatim ink), retried every open sign and slip against the extended key, tabulated all `43` hole words in `slips.tsv`, and re-ran `decode.py --check`, `control.py`, and `docs/_replay.py --check`.
+- [x] key-rebuild: aligned all 7 entries against `22228`, extended the key to `93 / 115` signs (`74` repeat-confirmed covering `95.98%` of tokens, including `1/11 = о` [3×], `4/9 = .` [2×], and `7/4 = п` [2×]), reconstructed four consecutive key-page runs (`голкв`, `миверхо`, `пор[я]дком.`, `яив.вер`), and verified via 5,000-trial disjoint bigram and cross-folio controls (`z = 8.70–10.55`, `0/5,000`).
+- [x] retry: re-audited every single fraction token across all three pages (`ff. 154–156`) on zoomed grayscale crops (including shadow-normalized checks of f. 155 Entry 6, f. 155 note, and f. 156 Entries 2–3), retried every open sign and slip against the extended key, tabulated all `43` hole words in `slips.tsv`, and re-ran `decode.py --check`, `control.py`, and `docs/_replay.py --check`.

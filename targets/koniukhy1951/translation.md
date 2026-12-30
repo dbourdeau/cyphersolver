@@ -38,7 +38,7 @@ Faithful English translation of the decoded Ukrainian text in `reading.md`, pres
 
 > Ma[tsy...]ra [Matsybora], Teofil, [son of] Mykhailo, pseudonym Vasylko, born 1930 in the village of Yarychiv Staryi, Novyi Yarychiv raion, Lviv oblast; education: 7 grades of incomplete [secondary] school; taken into the army.
 >
-> *Scribe's clear-text erratum note at the bottom of f. 155:* "Read the third letter in the [surname] (`прізв[и]щ[...]`) as `ц`."
+> *Scribe's clear-text erratum note at the bottom of f. 155:* "Read the third letter in the [surname] (`прізвищ[...]`) as `ц`."
 
 *(Archival note: The 1951 MGB Russian translation in `22228` f. 158 records his birth year as `1929` rather than `1930` [`2678 - 748`], omits the village qualifier "Staryi", omits his 7-grade education altogether, and writes "In 1950 taken into the Soviet Army?" with a query mark. The cipher original also explains why the scribe appended the erratum note: lacking a `ц` coordinate in the key text, he encoded `Мацибора` with `1/1 = с` as its third letter and explicitly instructed the reader to read it as `ц`.)*
 
@@ -64,7 +64,7 @@ Faithful English translation of the decoded Ukrainian text in `reading.md`, pres
 
 ### Entry 3 (in `22228`, f. 157): Mykolai Berko ("Chumak")
 
-> Berko, Mykolai, [son of] Mykhailo, pseudonym Chumak, [born] 1932 in the village of Drohoiv, Peremyshl county (*povit*), residing in the village of [Bilka] Verkhnia, Novyi Yarychiv [raion], Lviv oblast; education: 7th grade of incomplete [secondary] school; worker.
+> Berko, Mykolai, [son of] Mykhailo, pseudonym Chumak, [born] 1932 in the village of Drohoiv, Peremyshl county (*povit*), residing in the village of [Bilka] Verkhnia, Novyi Yarychiv [raion], Lviv [oblast]; education: 7th grade of incomplete [secondary] school; worker.
 > Password: "Did you [finish training] [as] a driver?" — "I [did not] [train] as a driver."
 > Recognition pair: "Shist — shostykh" (Six — of the sixth).
 
