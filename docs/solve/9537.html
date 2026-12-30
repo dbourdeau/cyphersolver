@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9537 · class C · priority 3.1 · read elsewhere</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 9537 · class C · priority 3.1 · read in part (targets/rezkij1920, issue #5429)</p>
   <h1>Bieniakonie relay, no. 351, 19 November 1920</h1>
   <p class="sub">Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No matching text for Bieniakonie relay. ID 6954 is alphabetic traffic on 4 December. The same II/351 on the continuation sheets and a single closing receipt support one message.</p>
   <dl class="facts">
@@ -93,18 +93,19 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: Modern decryption by George Lasry, December 2026 (186 of 229 groups), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/15681; George Lasry's list of 30 Dec 2026, research/ww1ciphers_lasry_2026-12-30). Earlier: Numeric groups, first visible run 15052 04675 … 189426. Six-digit traffic with damaged first groups. The heading gives 17/11 1420, the relay and receipt 19/11. The continuation includes 278435 159488 402349 and ends 298697 093333 before kwit and a count of 220. No decipherment of Bieniakonie relay no. 351 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.
-  Outcome so far: read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)
+  Outcome so far: read in part (targets/rezkij1920, issue #5429)
   Check first: Consult I.301.8.665, part 1, PDF 40,41,42, no. 351. Check for attached readings. Confirm call signs and relay numbers against the station register. Compare other numeric traffic for a parallel decipherment.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/rezkij1920/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/rezkij1920/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/rezkij1920/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/rezkij1920/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+9537&amp;target=catalogue+9537
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -163,9 +164,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> Modern decryption by George Lasry, December 2026 (186 of 229 groups), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/15681; George Lasry's list of 30 Dec 2026, research/ww1ciphers_lasry_2026-12-30). Earlier: Numeric groups, first visible run 15052 04675 … 189426. Six-digit traffic with damaged first groups. The heading gives 17/11 1420, the relay and receipt 19/11. The continuation includes 278435 159488 402349 and ends 298697 093333 before kwit and a count of 220. No decipherment of Bieniakonie relay no. 351 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.</p>
-<p><b>Outcome so far.</b> read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)</p>
+<p><b>Outcome so far.</b> read in part (targets/rezkij1920, issue #5429)</p>
 <p><b>Check first.</b> Consult I.301.8.665, part 1, PDF 40,41,42, no. 351. Check for attached readings. Confirm call signs and relay numbers against the station register. Compare other numeric traffic for a parallel decipherment.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rezkij1920/NOTES.md" rel="noopener">targets/rezkij1920/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rezkij1920" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=8cf2daf4"></script>
+<script src="catalogue-data.js?v=05b9f3ac"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>
