@@ -119,6 +119,12 @@
    "kind": "reading",
    "what": "One agent divided and read the decode. 0 of 30 words are sure.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): he had read this message in part on ww1ciphers.com on 28 December 2026, before our decode. His text and ours agree on обследовании (inspection, not pursuit), the railway line Lvov, Galich, Stanislavov and Zalishchyky, and Berzin; those words, which we had presented as our disagreements with Daniel Bourdeau's draft, were read by him first. Compared after our measure, which stays as it stood. None of his words is used in our reading or in the counts.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -165,6 +171,13 @@
     "who": "vandergalien",
     "role": "key or decipherment used",
     "note": "SOLNZE table C4, targets/solnze1921c4/key.json, unchanged."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-28",
+    "source": "https://www.ww1ciphers.com/m/9369",
+    "note": "Read in part on ww1ciphers.com, 28 December 2026 (site commit e1906e78d; 137 groups of 209 on his estimate), with the SOLNZE table no. 4 (C4) of Craig Vander Galien, extending Daniel Bourdeau's partial reading of 22 December 2026 and before our decode of 30 December. His text has обследовании, Львов, Галич, Станиславов and Залещики, as ours does. Not used in our reading or in the counts. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    },
    {
     "who": "dudout",
