@@ -34,7 +34,9 @@ One worked word (f. 28r, Q6, `rubicundissimum`, with superscript `l` inserted ov
 
 ## Prior work
 
-Bernhard Bischoff, "Übersicht über die nichtdiplomatischen Geheimschriften des Mittelalters," *Mitteilungen des Instituts für Österreichische Geschichtsforschung* 62 (1954), p. 6, no. 18, notes `Vatic. Lat. 3102 (saec. XIV) fol. 27r, 27v` in the alchemical *Quaestiones Bernardi* ("außer alchimistischen Symbolen chiffrierte Wörter, mit Zeichen für c, d, r") and cites William Romaine Newbold, *The Cipher of Roger Bacon* (Philadelphia, 1928), Ch. XVI ("The Vatican Document"), Plates XXVII–XXVIII, and John Matthews Manly, "Roger Bacon and the Voynich MS," *Speculum* 6 (1931), pp. 345–391. Neither Newbold (1928) nor Manly (1931) was opened in full here to verify whether they printed a complete reading of the substitution words, so prior publication of a full decipherment is recorded as `unknown` in `profile.json` and no first-break claim is made.
+Bernhard Bischoff, "Übersicht über die nichtdiplomatischen Geheimschriften des Mittelalters," *Mitteilungen des Instituts für Österreichische Geschichtsforschung* 62 (1954), p. 6, no. 18, notes `Vatic. Lat. 3102 (saec. XIV) fol. 27r, 27v` in the alchemical *Quaestiones Bernardi* ("außer alchimistischen Symbolen chiffrierte Wörter, mit Zeichen für c, d, r") and cites William Romaine Newbold, *The Cipher of Roger Bacon* (Philadelphia, 1928, ed. R. G. Kent), Chapter XVI ("The Vatican Document", pp. 144–165, Plates XXVII–XXVIII), and John Matthews Manly, "Roger Bacon and the Voynich MS," *Speculum* 6 (1931), pp. 345–391.
+
+We verified Newbold (1928), Ch. XVI directly from the open copy on Internet Archive (`bwb_P8-BYE-831`, pp. 144–165): Newbold reproduces ff. 28r–28v (old foliation ff. 27r–27v) as Plates XXVII–XXVIII, explicitly calls the enciphered words **"meaningless letter-groups"** (pp. 144, 148, e.g. reading `galine` as `gtzlnd`), and does **not** recognize or solve the 18-sign substitution cipher (instead feeding the Latin of f. 28r into his discredited anagrammatic Bacon-cipher method to read a purported treatise on Ramon Lull). Manly (*Speculum* 6, 1931, pp. 345–391) dismantled Newbold's Bacon-cipher method; because *Speculum* 6 (1931) is paywalled on JSTOR and not open on archive.org, we could not inspect Manly's full text to check whether he gave the substitution key for Vat. lat. 3102. Accordingly, prior publication of the substitution key remains recorded as `unknown` in `profile.json` and no first-break claim is made.
 
 ## Checks
 
@@ -56,25 +58,26 @@ Bernhard Bischoff, "Übersicht über die nichtdiplomatischen Geheimschriften des
 - 28v-10 (distillato) - read: sign 5 as l (crossed by t-bar, giving an f-like appearance; key and Latin uniquely fix l) and signs 6-7 as tightly paired 3 3 (resembling a single wide 3 for distilato at low zoom, but 5x zoom resolves two parallel upper hooks and two descending tails matching 28v-11 allembicum and 28r-06 distillat); checked: image, decode, second blind AI transcription
 - 28v-12 (y l d y) - read: sies (initial sign is looped y, not flat-top z; probable medieval s[c]ies or archaic sies; counted as hole); checked: image, decode, second blind AI transcription
 - 28v-14 (y d R d n l y y) - read: sereniss (suspended medieval abbreviation for sereniss[ima]; counted as hole); checked: image, decode, second blind AI transcription
+- f. 28v clear prose after *si male* (`Hoc`) and after *quasi mortuum* (`ut conseruet d[iutius]`) - read: after `si male` stands an ornate double-barred initial + `oc`/`or` (`Hoc`, possibly `{signum} or[...]`) before the virgule `/` and `aqua`; after `quasi mortuum` stands `u3` (`ut`/`uidelicet`) `conseruet` followed by a heavily abbreviated word beginning with uncial `d-` before `Explicit prima` (read tentatively as `d[iutius]`); checked: image (2.8× adaptive-threshold zoom)
 
 ## Remaining gaps
 
-All eight holes are blocked from outside (`no-key-material`) because only this single 14th-century copy has been consulted and no parallel clear text of the *Quaestiones Bernardi* was located.
+All eight holes occur on this unique consulted 14th-century witness, and no parallel clear copy of the *Quaestiones Bernardi* has been located:
 
-- `28r-12` `a[l]bugo` (`c b 8 g r` -> `abugo`) - blocker: no-key-material; scribal omission of `3` (`l`) on the only consulted witness.
-- `28r-14` `arb[o]ris` (`c R b R l y` -> `arbris`) - blocker: no-key-material; scribal slip writing descending `R` (`r`) for short `r` (`o`).
-- `28r-21` and `28r-24` `genera[t]ur` (`g d n d R c 8 R` -> `generaur`) - blocker: no-key-material; scribal omission of `t` in both occurrences.
-- `28r-23` `[a]lbus` (`3 b 8 y` -> `lbus`) - blocker: no-key-material; scribal omission of initial `c` (`a`).
-- `28v-09` `[?]` (`g 3 t ? d l` -> `glt?ei`) - blocker: no-key-material; 6-sign cipher word after `#` does not decode to a recognizable Latin word; a second manuscript witness of the *Quaestiones Bernardi* is needed.
-- `28v-12` `s[c]ies` (`y l d y` -> `sies`) - blocker: no-key-material; uncertain four-sign word (`sies` for *scies* or subjunctive *sies*); a second witness would settle the intended form.
-- `28v-14` `sereniss[ima]` (`y d R d n l y y` -> `sereniss`) - blocker: no-key-material; truncated medieval suspension on the manuscript.
+- `28r-12` `a[l]bugo` (`c b 8 g r` -> `abugo`) - blocker: needs-physical-access; scribal omission of `3` (`l`) on the only consulted witness.
+- `28r-14` `arb[o]ris` (`c R b R l y` -> `arbris`) - blocker: needs-physical-access; scribal slip writing descending `R` (`r`) for short `r` (`o`).
+- `28r-21` and `28r-24` `genera[t]ur` (`g d n d R c 8 R` -> `generaur`) - blocker: needs-physical-access; scribal omission of `t` in both occurrences.
+- `28r-23` `[a]lbus` (`3 b 8 y` -> `lbus`) - blocker: needs-physical-access; scribal omission of initial `c` (`a`).
+- `28v-09` `[?]` (`g 3 t ? d l` -> `glt?ei`) - blocker: illegible; 6-sign cipher word after `#` has an ambiguous 4th sign (`f`/`l`) and does not decode to a recognizable Latin word; a second manuscript witness of the *Quaestiones Bernardi* is needed.
+- `28v-12` `s[c]ies` (`y l d y` -> `sies`) - blocker: needs-physical-access; uncertain four-sign word (`sies` for *scies* or subjunctive *sies*); a second witness would settle the intended form.
+- `28v-14` `sereniss[ima]` (`y d R d n l y y` -> `sereniss`) - blocker: needs-physical-access; truncated medieval suspension on the manuscript.
 
 ## Escalation
 
 - [x] siblings: inspected surrounding folios of Vat. lat. 3102 (ff. 27r–29r); the cipher occurs only in the *Quaestiones Bernardi* addition on ff. 28r–28v.
 - [x] clear-pages: no clear copy or interlinear gloss survives on ff. 28r–28v.
 - [n/a] known-keys: the 18-sign vowel-displacement key is specific to this passage and recovered in full from the text.
-- [x] print: checked Bischoff 1954 no. 18 (citing Newbold 1928 and Manly 1931) and searched online for other witnesses of *Quaestiones Bernardi*; no online clear edition was found.
+- [x] print: checked Bischoff 1954 no. 18 and verified Newbold 1928 Ch. XVI (archive.org `bwb_P8-BYE-831`, pp. 144–165), who calls the cipher words "meaningless letter-groups" and does not read them; Manly (*Speculum* 6, 1931, pp. 345–391) is paywalled on JSTOR and not open on archive.org. No online clear edition of *Quaestiones Bernardi* was found.
 - [x] key-rebuild: all 18 signs are fixed across multiple words (minimum 2 occurrences for `f`, 4–36 for all others).
 - [x] retry: every doubtful sign and scribal slip was re-checked on native-resolution crops and against a second blind AI pass.
 

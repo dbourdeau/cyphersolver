@@ -47,6 +47,6 @@ Ad nonam: ut dictum est in quarta questione, et non aliter conseruatur.
 
 Ad decimam dicit quod ⟦aqua⟧ fit ex {signo} ⟦[?]⟧ cum {sagitta} ⟦distillato⟧ per ⟦allembicum⟧.
 
-Ad undecimam et duodecimam dicit quod ista questio ⟦s[c]ies⟧ si bene rexit si male, ⟦aqua⟧ ⟦sereniss[ima]⟧ de qua prius locuti sumus fit ex {signo} et {sagitta}, et uocatur {corona} uiuatus, in quo {opus} conseruatur et excitatur per {coronam} ⟦carbonum⟧ cum ⟦cineribus⟧ ⟦ianiperi⟧ adeo coopertum quod neque frigidum neque calidum sed quasi mortuum.
+Ad undecimam et duodecimam dicit quod ista questio ⟦s[c]ies⟧ si bene rexit, si male Hoc; ⟦aqua⟧ ⟦sereniss[ima]⟧ de qua prius locuti sumus fit ex {signo} et {sagitta}, et uocatur {corona} uiuatus, in quo {opus} conseruatur et excitari debet per {coronam} ⟦carbonum⟧ cum ⟦cineribus⟧ ⟦ianiperi⟧ adeo coopertum quod neque frigidum neque calidum sed quasi mortuum, ut conseruet d[iutius].
 
 Explicit prima; Deo gratias, amen.

@@ -17,7 +17,7 @@
     "location": [
      "none"
     ],
-    "source": "No contemporary clear copy on the manuscript. Bischoff 1954 no. 18 cites Newbold 1928 Ch. XVI and Manly 1931 (not opened in full here)."
+    "source": "No contemporary clear copy on the manuscript. W. R. Newbold, The Cipher of Roger Bacon (1928, archive.org bwb_P8-BYE-831), Ch. XVI, pp. 144-165 reproduces ff. 28r-28v (old 27r-27v), calls the cipher words 'meaningless letter-groups', and does not read them; J. M. Manly, Speculum 6 (1931), pp. 345-391 is paywalled on JSTOR and could not be checked in full."
    },
    "length": {
     "tokens": 296,
@@ -59,7 +59,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "Bischoff, MIÖG 62 (1954), p. 6, no. 18 notes the cipher ('mit Zeichen für c, d, r') and cites W. R. Newbold, The Cipher of Roger Bacon (1928), Ch. XVI, Plates XXVII-XXVIII, and J. M. Manly, Speculum 6 (1931), pp. 345-391; neither full text was opened here.",
+   "where": "Bischoff, MIÖG 62 (1954), p. 6, no. 18 notes the cipher ('mit Zeichen für c, d, r') and cites W. R. Newbold, The Cipher of Roger Bacon (1928, archive.org bwb_P8-BYE-831), Ch. XVI, pp. 144-165, Plates XXVII-XXVIII, and J. M. Manly, Speculum 6 (1931), pp. 345-391. Verified on archive.org that Newbold calls the cipher words 'meaningless letter-groups' and does not read them; Manly (1931) is paywalled on JSTOR and could not be opened in full to check whether he gave the substitution key.",
    "found": "before attempt",
    "used": false
   },
@@ -79,7 +79,7 @@
    "AI agents"
   ],
   "first_date": "2026-12-29",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -183,18 +183,18 @@
   "gaps": [
    {
     "item": "a[l]bugo (28r-12), arb[o]ris (28r-14), genera[t]ur (28r-21, 28r-24), [a]lbus (28r-23)",
-    "blocker": "no-key-material",
-    "detail": "five scribal omissions or single-sign slips on the only consulted witness."
+    "blocker": "needs-physical-access",
+    "detail": "five scribal omissions or single-sign slips on the only consulted witness; a second manuscript witness of Quaestiones Bernardi is needed."
    },
    {
     "item": "[?] (28v-09, g 3 t ? d l)",
-    "blocker": "no-key-material",
-    "detail": "unresolved 6-sign word after alchemical symbol #; needs a second manuscript witness."
+    "blocker": "illegible",
+    "detail": "unresolved 6-sign word after alchemical symbol # with ambiguous 4th sign (f/l); needs a second manuscript witness."
    },
    {
     "item": "s[c]ies (28v-12, y l d y) and sereniss[ima] (28v-14, y d R d n l y y)",
-    "blocker": "no-key-material",
-    "detail": "uncertain 4-sign form (sies for scies or subjunctive sies) and suspended medieval abbreviation."
+    "blocker": "needs-physical-access",
+    "detail": "uncertain 4-sign form (sies for scies or subjunctive sies) and suspended medieval abbreviation on the only consulted witness."
    }
   ],
   "texts": [

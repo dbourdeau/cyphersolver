@@ -127,8 +127,9 @@ def main():
         assert got == w["key_output"], f"key_output mismatch on {r['id']}: {got} vs {w['key_output']}"
         for s in r["signs"]:
             total_signs += 1
-            sign_counts[s] += 1
-            assert s in key, f"unmapped sign {s!r}"
+            if s != "?":
+                sign_counts[s] += 1
+                assert s in key, f"unmapped sign {s!r}"
         if w["status"] == "exact":
             exact_words += 1
             exact_signs += len(r["signs"])

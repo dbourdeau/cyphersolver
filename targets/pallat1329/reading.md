@@ -7,8 +7,8 @@
 
 Ad ⟦album⟧.
 
-Recipe ⟦arsenicum⟧ ⟦sublimatum⟧ unam libram ad quatuor partes uel ad quinque libras ⟦ueneris⟧ crudi, immergendo de sero super corpus quousque transit.
+Recipe ⟦arsenicum⟧ ⟦sublimatum⟧ unam libram ad quatuor partes uel ad quinque libras ⟦ueneris⟧ crudi, immergendo in forno fusus, cum ⟦[uenere]⟧ transit.
 
-Postea ad tincturam fiat una libra ⟦sal[i]s⟧ ⟦armuniati⟧, et sit de mente ut prius scriptum est.
+Postea hoc cum tinctura fiat una libra ⟦sal[i]s⟧ ⟦armuniati⟧, et sic immerge ut prius scriptum est.
 
 Et ⟦arsenicu[m]⟧, et permittas ⟦uenerem⟧ stare in igne per duas horas uel tres; postea effunde et erit album.

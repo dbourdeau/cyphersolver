@@ -46,6 +46,6 @@ To these questions blessed Bernard answers, and below at such a reference mark.
 
 **To the tenth** he says that the *water* is made from {symbol `#`} `[?]` with {arrow symbol} *distilled* through an *alembic*.
 
-**To the eleventh and twelfth** he says that by this question *you will know* whether he has governed well or badly; the *most clear* *water* of which we spoke earlier is made from {symbol `#`} and {arrow symbol}, and is called {crown symbol} vivified, in which {the work} is preserved and awakened through a {crown/hearth} of *coals* with *ashes* of *juniper*, so covered that it is neither cold nor hot, but as if dead.
+**To the eleventh and twelfth** he says that by this question *you will know* whether he has governed well or badly; this *most clear* *water* of which we spoke earlier is made from {symbol `#`} and {arrow symbol}, and is called {crown symbol} vivified, in which {the work} is preserved and must be awakened through a {crown/hearth} of *coals* with *ashes* of *juniper*, so covered that it is neither cold nor hot, but as if dead, so that it may preserve [it] longer.
 
 Here ends the first part; thanks be to God, amen.
