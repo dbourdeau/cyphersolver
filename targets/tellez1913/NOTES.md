@@ -176,3 +176,11 @@ Rubio Navarrete. It prints the Carranza-Madero train telegrams of 3–4 Feb 1913
 - [x] print: Narváez 2015, 2025, and 2019 (chapters VII–XI and index) checked; no reading.
 - [x] key-rebuild: frozen holdout tests (`rerun_tests.py`: 999/1,000 on 14 Oct, 1,000/1,000 on 15 Oct) plus 5,000-trial value-permutation test on the 99-entry outside-sourced table (`control.py`: `z = +5.21` primary, `z = +2.73` siblings).
 - [x] retry: verified mechanical replay (`docs/_replay.py --check`, `0.0%` unmarked) and preserved Andrew Beling's November 2026 files verbatim.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- CEHM, DLXXIII.1.29.12-30, 1913 (file): https://www.ww1ciphers.com/m/3444 (Groups read: site 35 of 35; Cyphersolver 0 read (decoding runs used as key evidence)). Credit asked: Modern decryption by George Lasry, December 2026, with the list of Andrew Beling (Cyphersolver, November 2026), Vincent Johansson and Feng-Yi Wang (Cyphersolver, December 2026)
+- CEHM, DLXXIII.1.32.3-41, 8 October 1913: https://www.ww1ciphers.com/m/3449 (Groups read: site 114 of 118; Cyphersolver 0 read (decoding runs used as key evidence)). Credit asked: Modern decryption by George Lasry, December 2026, with the list of Andrew Beling (Cyphersolver, November 2026), Vincent Johansson and Feng-Yi Wang (Cyphersolver, December 2026)
+- CEHM, DLXXIII.1.30.17-49, 19 July 1913: https://www.ww1ciphers.com/m/3446 (Groups read: site 86 of 88; Cyphersolver 0 read (contemporary glosses only)). Credit asked: Modern decryption by George Lasry, December 2026, with the list of Andrew Beling (Cyphersolver, November 2026), Vincent Johansson and Feng-Yi Wang (Cyphersolver, December 2026)

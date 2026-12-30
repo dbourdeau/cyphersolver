@@ -34,3 +34,9 @@ Only Grade A and Grade B entries from published `targets/kodst1920/key.tsv` (exc
 - [x] key-rebuild: Kept `targets/kodst1920/key.tsv` unchanged without promoting single-context Grade-C values to confirmed.
 - [x] retry: Re-verified all 113 dispatches on `docs/_replay.py kodst1920b --check` (`0.0%` unmarked) and `targets/kodst1920b/replay.py` self-check.
 - [ ] physical: Outgoing Polish General Staff Oddział II clear draft volumes (`I.301.8.629`, `630`, `647`) and any surviving `Kod St I` codebook in CAW-WBH Warsaw remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- Warsaw to Vienna, 8 January 1920 (No. 434/II) — catalogue 6735: https://www.ww1ciphers.com/m/2145 (Code groups read: ww1ciphers 72, Cyphersolver 54, total 82). Credit asked: Feng-Yi Wang — first reading, Cyphersolver targets/kodst1920b (commit 530dccb68, 23 Dec 2026); George Lasry — fuller reading on ww1ciphers (18 further code units), first published 2026-12-27 (site commit edbb98973); Craig Vander Galien — Kod St I code table (targets/kodst1920/key.tsv, 11-12 Dec 2026): 54 of the read units; George Lasry — further table values (ww1ciphers Kod St I page): 18 of the read units

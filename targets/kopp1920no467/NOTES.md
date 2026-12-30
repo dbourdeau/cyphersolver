@@ -56,3 +56,10 @@ Daniel Bourdeau catalogued 11115 and 313. Andrew Beling with AI agents contribut
 ## Attribution
 
 Polish intercept personnel preserved the sheet. Daniel Bourdeau’s catalogue identified and vetted the item. **GPT-6.3 Astra (high)** coordinated the work and ran the key searches and original controls. **GPT-6.2 Sol (high)** produced the independent cold transcription and adjudication, interpreted the assigned projection, reviewed the associated source evidence, and packaged and replayed the work. Claude Opus 5.5 split the joint folder on 13 December 2026 and reran the checks. Andrew Beling directed the project with AI agents. [Earlier related readings and method sources](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- ww1ciphers m/15316: https://www.ww1ciphers.com/m/15316 (Groups read: site 199 of 199 (first reading in site commit 19d05abf4 2026-12-29 04:04:16 ); Cyphersolver: CS not read). Credit asked: Andrew Beling (column order, 12 Dec 2026); George Lasry (reading, 29 Dec 2026)
+- ww1ciphers m/15315: https://www.ww1ciphers.com/m/15315 (Groups read: site 201 of 201 (first reading in site commit 19d05abf4 2026-12-29 04:04:16 ); Cyphersolver: CS not read). Credit asked: Andrew Beling (column order and layout-dependent partial reading, Dec 2026); George Lasry (reading, 29 Dec 2026)

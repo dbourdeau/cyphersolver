@@ -52,3 +52,12 @@ Polish radio-intelligence personnel supplied the intercepts and the gloss on no.
 ## Key replay (11 Dec 2026)
 
 `replay.py` also holds the adapter for `python docs/_replay.py seriesg1922` (Cyrillic transliterated; the divider sign passed over). Of 669 words of the four readings, 394 are exactly the key's output and 163 are marked; 78 differ without a mark: telegraphic punctuation words (зпт, тчк, скб) that the readings leave out, and slips corrected without brackets, mostly in 6962 (`replay.tsv`). The readings were not changed. Until they mark these places, the checker's key-replay item stays open.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- Document 6959 = ww1ciphers m/2448: https://www.ww1ciphers.com/m/2448 (Read: ww1ciphers 363 of 374 code groups with a value (reading with 2 gaps); Cyphersolver 119 of 252 words (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 11 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-26)
+- Document 6960 = ww1ciphers m/2449: https://www.ww1ciphers.com/m/2449 (Read: ww1ciphers 217 of 231 code groups with a value (reading with 2 gaps); Cyphersolver 38 of 117 words (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 11 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-26)
+- Document 6962 = ww1ciphers m/2450: https://www.ww1ciphers.com/m/2450 (Read: ww1ciphers 591 of 653 code groups with a value (reading with 7 gaps); Cyphersolver 165 of 391 words (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 11 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-26)
+- Document 6963 = ww1ciphers m/2451: https://www.ww1ciphers.com/m/2451 (Read: ww1ciphers 69 of 73 code groups with a value (reading with 6 gaps); Cyphersolver 15 of 54 words (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 11 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-26)

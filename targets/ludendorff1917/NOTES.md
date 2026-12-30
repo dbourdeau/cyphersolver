@@ -53,3 +53,9 @@ The known entries are George Lasry's values, as quoted in [kz2208](../kz2208/NOT
 ## Provenance and licence
 
 Solution: Gustav Fagerlind with Claude, issue #3343, CC BY 4.0 (stated on 25 December 2026). VB values: George Lasry.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 242, T1022, roll 948, frame 0788, December 17, 1917: https://www.ww1ciphers.com/m/8296 (Groups read: ww1ciphers 94, Cyphersolver 59 of 95 (K, total 95). Credit asked: Modern decryption by Gustav Fagerlind and George Lasry, December 2026 (54 groups from the VB values of this site, 40 from proposals of Gustav Fagerlind)

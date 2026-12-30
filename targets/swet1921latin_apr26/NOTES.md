@@ -93,3 +93,7 @@ The published `ww1ciphers.com` transcription is kept **verbatim** in `transcript
 - [x] known keys: Russian SWET Order `059` (`targets/swet1921/pool.tsv`) matched and applied for the first time to `SWET-Latin` (`targets/swet1921_latin/key.tsv` and `extended_key.tsv`).
 - [x] prior art: listed as undeciphered in the WWI Cipher Repository (`catalogue 12679`), zero GitHub issues/PRs.
 - [x] film check: inspected NARA `M316-042-0247.jpg` (confirming header `FUNKSPRUCH NUMMER 291 VOM 23 APRIL 1921`, clear closing, Block 3 duplicates, and flat-top `3`/`5` glyphs).
+
+## Earlier reading on ww1ciphers.com (credit, 30 December 2026)
+
+George Lasry's German reading of no. 291 was on the WWI Cipher Repository, https://www.ww1ciphers.com/m/9413, on 27 December 2026 (site commit f17e5c9eb, 27 Dec 2026 09:30 UTC, as he gives it), before our pull request 4485, opened 27 Dec 2026 19:47 UTC. It was not used here; he is credited as prior solution and this is not a first break. Source: George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md).

@@ -139,3 +139,9 @@ Key recovery, transcriptions, decryptions, readings and translations: akmathes (
 #1885, 10–12 December 2026, made with Anthropic Claude and OpenAI ChatGPT/Codex under his direction. The split into this
 folder and the reading review: an AI agent (Claude) for the maintainers, 17 December 2026. No person has checked the
 readings against the images. Facsimiles: FAPECFT via the University of New Mexico.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- https://www.ww1ciphers.com/m/15279 (5 May 1916): https://www.ww1ciphers.com/m/15279 (Counts: ww1ciphers reads about 95 of 96 words; Cyphersolver 59 of 96)
