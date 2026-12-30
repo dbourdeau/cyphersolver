@@ -1,10 +1,10 @@
-"""Apply key.tsv to the two transcriptions, write the decryptions, check the word lists against them and count. Run in this folder."""
+"""Apply key.tsv to the four transcriptions, write the decryptions, check the word lists against them and count. Run in this folder."""
 import csv,pathlib
 H=pathlib.Path(__file__).resolve().parent
 rd=lambda n:list(csv.DictReader(open(H/n,encoding='utf8'),delimiter='\t',quoting=csv.QUOTE_NONE))
 K=rd('key.tsv')
-for d,col in (('f151','value_f151'),('f24','value_f24')):
-    k={r['sign']:r[col] for r in K if r[col]}; k['[BLOT]']='[BLOT]'
+for d,col in (('f151','value_f151'),('f24','value_f24'),('f54','value_f54'),('f85','value_f85')):
+    k={r['sign']:r[col] for r in K if r.get(col)}; k['[BLOT]']='[BLOT]'
     lines=[]
     for r in rd(f'transcription_{d}.tsv'):
         lines.append((r['folio'],r['line'],''.join('' if k[s]=='[NULL]' else k[s].replace(' ','') for s in r['signs'].split())))

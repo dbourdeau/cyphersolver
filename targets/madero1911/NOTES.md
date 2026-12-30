@@ -159,6 +159,10 @@ Brice Dudout, with Claude agents, had both pieces transcribed again by a model r
 - **7103, sheet 1**: eight pencil letters stand under `ARPSTEHBPDYOTDPS`. Read with the key they are *congreso*, which is what v22 gives. This is not a blind test: without the key they were read "con que se" (catalogue entry 7103, 8 Dec 2026), `t e n o ? ? s` and `t o n q u e s o`. The writer and the date are not known.
 - The images were not opened at review.
 
+## Added on 29 December 2026
+
+- [gustavomadero_oct1911_beling/](gustavomadero_oct1911_beling/NOTES.md): CMXV.22.2160.3-3 (Gustavo A. Madero to Federico González Garza, 26 October 1911): deciphered at the time in pencil over the cipher; sheet v19 gives 6 of its 8 cipher words. Not in the counts above. It confirms the ninth column of the sheet, headed e. By Andrew Beling, with AI agents (PR #5152).
+
 ## Remaining gaps
 
 - 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another

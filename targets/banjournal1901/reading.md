@@ -13,3 +13,7 @@ Avez dû recevoir ma lettre jeu[di]. Espèr[e] réponse pour mardi. Il [f]aut bi
 ## 1 November 1901
 
 Passé rue Lafayette, rien de bien. Donnerai détail par lettre sous peu. Patience et espoir, ayez confiance en moi comme je l'ai en vous. Je vous ad[o]re pour la vie.
+
+## 22 November 1901
+
+Suis rassuré, merci. N'oubliez jamais celui qui vous adore. Un million de baisers sur vos si jol[i]s yeux.

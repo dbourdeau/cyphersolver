@@ -177,6 +177,10 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 - **1.33.1, fourteenth group on line 2**: the digit is overtyped; he had `84?` in his first pass and keeps the edition's `88?` (T in *HERMATOS*; an N would need a repair). On our crop the overtyped digit is an 8 struck over another figure; we cannot tell which. Left as `88?`.
 - Overlapping type, recorded and not decided: the last digits of `62?`, `81?` and `06?` on 1.42.1 (he cannot tell the order of strikes); the fourth letter of 1.32.1, which looks like ñ (the partial key leaves it open, and *pertrechos* needs t; the existing gap "a sign like ñ where t is needed").
 
+## Added on 29 December 2026
+
+- [elias_dec1915_beling/](elias_dec1915_beling/NOTES.md): CEHM-Carso XXI.63.7007.1 (20 December 1915): 5 of 5 cipher words in the "lunes" table, read, not in the counts above. First read in research/hunt_2026-12-23/cehm5/held.json (Daniel Bourdeau). By Andrew Beling, with AI agents (PR #5045).
+
 ## Remaining gaps
 
 - The name of the general in 1.42.1, "[Cosío Rovelo?]", the contributor's guess from the letters ICLNEO GENERAL CIOCIOROVEOO - blocker: illegible; the sheet carries no other occurrence and the typed letters do not fix it

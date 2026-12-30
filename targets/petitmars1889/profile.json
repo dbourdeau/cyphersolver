@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "petitmars1889",
- "title": "C. Désesp. to an unnamed correspondent in Le Petit Marseillais, 14 January 1889",
+ "title": "C. Désesp. to an unnamed correspondent in Le Petit Marseillais, January to June 1889",
  "documents": [
   {
    "id": "1889-01-14",
@@ -29,6 +29,60 @@
     "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4902406f/f4.item",
     "image_quality": "good",
     "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
+   }
+  },
+  {
+   "id": "1889-02-02",
+   "read": "read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 2 February 1889, O., p. 4 (bpt6k4902425s)",
+   "date": "2 February 1889",
+   "year": 1889,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 40,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4902425s/f4.item",
+    "notes": "Contributor's agent; not compared with the scan in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1889-06-18",
+   "read": "read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 18 June 1889, O., p. 4 (bpt6k4902560k)",
+   "date": "18 June 1889",
+   "year": 1889,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 39,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4902560k/f4.item",
+    "notes": "Contributor's agent; not compared with the scan in the review. No person has checked it."
    }
   }
  ],
@@ -88,6 +142,12 @@
    "kind": "verification",
    "what": "Key run by script, signs compared with the scan; 9 of 10 words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Two more notices with the same key (issue #5003): key run by script, 18 of 20 words; together 27 of 30. Not compared with the scans.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -105,7 +165,7 @@
   "fraction_read": 0.9,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "9 of 10 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "fraction_read_source": "27 of 30 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
   "verification": [
    "historical consistency"
   ],
@@ -129,6 +189,11 @@
     "item": "14 January 1889: hqgidyuqasqbcikpqzqofufq",
     "blocker": "too-short",
     "detail": "wrong, missing or worn signs in a notice printed once"
+   },
+   {
+    "item": "2 February and 18 June 1889: soufre",
+    "blocker": "too-short",
+    "detail": "one f too few in both notices; it may be the writer's own spelling"
    }
   ],
   "texts": [
@@ -153,6 +218,50 @@
      "note": "Connected French with scattered holes."
     },
     "summary": "A lover signing H. begs for a letter."
+   },
+   {
+    "doc": "1889-02-02",
+    "label": "2 February 1889",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 9,
+    "holes": 1,
+    "read_share": 0.8889,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5003 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "8 of 9 cipher words from the key; connected French. No person has checked it."
+    },
+    "summary": "A cry of despair at the silence."
+   },
+   {
+    "doc": "1889-06-18",
+    "label": "18 June 1889",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 11,
+    "holes": 1,
+    "read_share": 0.9091,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5003 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "10 of 11 cipher words from the key; connected French. No person has checked it."
+    },
+    "summary": "A declaration of love."
    }
   ]
  }

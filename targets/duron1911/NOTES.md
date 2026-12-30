@@ -107,7 +107,7 @@ telegrams belong with `../hernandez1911/` and the Clave G.A. ones with `../mccar
   "José Pineda"; the typed list 1795.1 has the whole telegram (scan 21, entry 113). What is added: the gloss covers all
   four coded groups, and the card gives the same ("José Pin{e}da", one slip). 1695.2-2 gives only fragments ("aton",
   "oucsenn?s"), where the period gloss also stops; in 1795.1 entry 114, right after it, is blank.
-- **Not read:** 1648.2-3 (Gabriel, perhaps Gabriel Madero: in 1795.1 entry 103 is signed "Gabriel Madero" and entry 98
+- **Not read:** 1648.2-3 (read since, on 29 December 2026, with another key: folder gabriel1911; Gabriel, perhaps Gabriel Madero: in 1795.1 entry 103 is signed "Gabriel Madero" and entry 98
   "Adrían Gabriel"; the form carries the pencil note "No se entiende"); 34.3344.1 (Villa, 1914), where the two-digit syllabary card of 1557.1
   scan 3 does not read it as is or with any additive digit offset. 16.1561.10-13 is not cipher: 1795.1 types it in clear
   (scan 12, entry 66).

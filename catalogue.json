@@ -39870,94 +39870,6 @@
    "repository": "print"
   },
   {
-   "id": 1308,
-   "counted": false,
-   "year": 1446,
-   "date": "27-30 Nov 1446 (+ reply 3 Dec)",
-   "title": "Nicodemo Tranchedini and Boccaccino Alamanni, Florence → Francesco Sforza, cipher letters, Nov 1446",
-   "correspondents": "Nicodemo Tranchedini da Pontremoli (and Boccaccino Alamanni) → Francesco Sforza; Sforza → both (3 Dec)",
-   "place": "Florence; Sforza's camp in the valle Fagnani near Pesaro",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "BnF italien 1583, ff. 134, 135, 139, 143, 147",
-   "folio_note": "Gallica link in the lead is italien 1587, wrong; ital. 1583 is not on Gallica. Worked 4 Nov 2026 (targets/tranchedini1446/): of R7905-R7910 only f.134 (R7905, glossed runs) and f.139 (R7908, the long cipher page) are Tranchedini cipher; f.135 (R7906) and f.147 (R7910) are clear letters; R7909 is the Duke's slip f.145 of 1 Dec 1446 (key R5323, see visconti1446), not f.143.",
-   "cls": "B",
-   "status": "Read in part: f. 139 (R7908), 272 of 280 cipher words, with the key sheet R5318 (Kosuke Hatai, PR #5000, 29 Dec 2026; targets/tranchedini1446).",
-   "why": "Sforza's resident in Florence reporting during the 1446 war, by the man who later ran Milan's cipher office (the Tranchedino ledger).",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the DECODE metadata, Mazzatinti's 1883 folio inventory of BnF ital. 1583 (targets/it1583/asl1883.txt) and the it1583 sibling-sweep notes during the Oct 2026 DECODE Venice/Milan sweep (research/venice_milan_decode/); not viewed here",
-   "verify": "Read BnF ital. 1585 f. 30 (22 Feb 1448) from the key sheet R5318 and compare it with the clear copy f. 29; match the runs of f. 134 with the sheet.",
-   "links": [
-    {
-     "label": "DECODE R7905",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/7905"
-    },
-    {
-     "label": "DECODE R7906",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/7906"
-    },
-    {
-     "label": "DECODE R7908",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/7908"
-    },
-    {
-     "label": "DECODE R7909",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/7909"
-    },
-    {
-     "label": "DECODE R7910",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/7910"
-    },
-    {
-     "label": "Gallica, BnF italien 1583 (ark from targets/it1583/bnf.htm, not re-checked)",
-     "href": "https://gallica.bnf.fr/ark:/12148/btv1b10033686w"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 28 Oct 2026: repo tranchedini1452 and it1583 notes, Cipher Mysteries; no reading of the 1446 letters found)",
-   "decode_ids": [
-    7905,
-    7906,
-    7908,
-    7909,
-    7910
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "scored": "vetted",
-   "access": "online",
-   "vetting_note": "Blocked: DECODE needs login and the lead's Gallica link is italien 1587, not 1583 (see 1307); correct ital. 1583 ark not found, Gallica search behind a bot check. ff. 134-147 not seen.",
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch r01",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R7905-R7913 images (cookie, 2 Nov 2026): R7905, R7906, R7908, R7909, R7910 (BnF italien 1583 ff. 134, 135, 139, 143, 147)",
-     "extent": "f.139 (R7908, Alamanni and Nicodemo, 29 Nov 1446) a full page in graphic-sign cipher with clear lines; f.143 (R7909) a slip in dense sign cipher; ff.134/135 (R7905/R7906) letters with cipher lines (partly encrypted); f.147 (R7910) letter with a short ciphered passage near the foot.",
-     "cipher": "Graphic-sign substitution (Sforza chancery cipher style), signs mixed with clear Latin words; no gloss or interlinear decipherment visible on the leaves viewed."
-    },
-    "prior_art": {
-     "decode": "R7905-R7913 N/A/partly encrypted; images opened, no decipherment on the leaves.",
-     "tomokiyo": "Not found: web search on Sforza 1446 / Tranchedini / Alamanni cipher gave only the Tranchedino codex (Vienna Cod. 2398) and ciphermysteries notes, nothing on these letters.",
-     "lasry": "No Lasry item for these Sforza 1446 letters found.",
-     "edition": "Mazzatinti's inventory of the fonds italien (BnF italien 1583, 'In cifre') describes them; no edition with decipherments found.",
-     "literature": "Covini and Tranchedino literature mention Milanese ciphers generally; no reading of these folios found."
-    },
-    "key_check": "Sforza chancery keys sit in ASMi cart. 1597 (DECODE R5380, R5391, R5415-R5468; see lead 1310); none was matched to these signs. Not applied as no transcription was made.",
-    "duplicates": "known.py 'italien 1583','Tranchedini','Alamanni' (2 Nov 2026): the lead, siblings 1307/1309, and the closed-unread Sforza/Maino 1446 R7898 record in repo notes; no repo target for ff.134-147.",
-    "verdict": "open"
-   },
-   "outcome": "attempted, open: read in part, open avenues (targets/tranchedini1446)",
-   "known": "f. 139 (R7908) read on 29 Dec 2026 with the key sheet R5318: 272 of 280 cipher words (Kosuke Hatai, PR #5000). The sheet was identified by Brice Dudout (PR #630). f. 134 has glosses of the time over most runs; ff. 135 and 147 are clear; R7909 is f. 145, the Duke’s slip, in another key (visconti1446).",
-   "open": "f. 134 not aligned sign by sign; ff. 28 and 30 of 1448 (BnF ital. 1585) not read from R5318. On f. 139 four words are lost with the paper and four are unsure.",
-   "repository": "bnf"
-  },
-  {
    "id": 1320,
    "counted": true,
    "year": 1464,
@@ -42664,7 +42576,7 @@
    "language": "Spanish",
    "region": "Americas",
    "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, Fondo CMXV (Archivo Federico González Garza), undeciphered: CMXV.14.1354.1, 1420.5-6, 1420.6-6, 15.1430.3-3, 1432.3-4, 15.1447.1-3, 1561.10-13, 17.1648.2-3; partly read: 16.1561.12-13, 17.1695.1-2, 1695.2-2, 18.1770.1-4; 1914 partly read: 31.3092.3-6, 33.3231.2-2 and 34.3344.1 (Villa; targets/villa1914) and 35.3464.1 (to Carvajal; targets/carbajal1914); other 1914 records: 35.3433.1-2 (to Fidel Ávila, \"Plan Irapuato\")",
+   "shelfmark": "CEHM-Carso, Fondo CMXV (Archivo Federico González Garza), undeciphered: CMXV.14.1354.1, 1420.5-6, 1420.6-6, 15.1430.3-3, 1432.3-4, 15.1447.1-3, 1561.10-13; read: 17.1648.2-3 (targets/gabriel1911); partly read: 16.1561.12-13, 17.1695.1-2, 1695.2-2, 18.1770.1-4; 1914 partly read: 31.3092.3-6, 33.3231.2-2 and 34.3344.1 (Villa; targets/villa1914) and 35.3464.1 (to Carvajal; targets/carbajal1914); other 1914 records: 35.3433.1-2 (to Fidel Ávila, \"Plan Irapuato\")",
    "folio_note": "CMXV.14.1354.1 (44 groups, sent by the federal General Gonzalo Luque) attempted Dec 2026, not read: 903 known key tables tried, none fits (targets/duron1911/siblings/luque1354); The original survey listed 24 further records as unviewed. The March and June 1914 telegrams CMXV.31.3092.3-6 and CMXV.34.3344.1 have since been examined and read in part (issue #845). Read in part here: 15.1432.1-4, 16.1561.7-13, 16.1551.3-4, 16.1561.3-13, 16.1561.5-13, 16.1569.3-10, 18.1777.1-6 (Durón, 20 May 1911). 16.1561.4-13 was deciphered at the time (pencil decodes on the form).",
    "cls": "A",
    "status": "CEHM: \"TEXTO EN CLAVE\" with no decipherment, against dozens of sibling records \"TEXTO EN CLAVE Y DESCIFRADO\" in the same legajos; CMXV.15.1420.3-6 (27 Mar 1911, Villarreal and the cannon) is read with the Hernández key card (issue #351, targets/hernandez1911/); CMXV.18.1770.2-4 (19 May 1911, the Huerta warning) is read in part with the signer's key card (issue #330, targets/mexico1911/); CMXV.18.1795.1 is a typed transcription of the decipherments of 66 coded telegrams (Jan-May 1911) and CMXV.16.1557.1 holds 21 manuscript keys (\"clave Madero, letras más frecuentes\", \"clave G.A.\", \"clave de los reyistas\", División del Norte alfabeto). Narrowed 12 Nov 2026 (PR #442, Brice Dudout): CMXV.15.1432.1-4 and 16.1561.7-13 read in part with the Clave G.A. card (targets/mccarty1911); CMXV.16.1551.3-4, 16.1561.5-13 and 16.1569.3-10 read in part with a turning grille whose preregistered measure failed (targets/nuevaclave1911). Narrowed 13 Nov 2026 (issue #502, SeldomPhooey): 16.1561.3-13 (the held-out telegram of that test) read in part with the same grille; the grille checked against a typed period copy of 1569.3-10 (BNM, AMA Ms.M/T.2260 c.21, 174 of 176 letters); 16.1561.4-13 is deciphered at the time and comes off the undeciphered list (the CEHM records 12803 and 12804 look swapped, so the catalogue's \"16.1561.4-13\" was very probably the telegram at 1561/3-13; confirmed on both images, not by the CEHM). The other undeciphered records stay open. Narrowed 12 Nov 2026 (PR #488, Brice Dudout): CMXV.18.1777.1-6 (Manuel Durón, 20 May 1911) read in part with a shift of +22 on a 29-sign alphabet recovered from the ciphertext, not validated (107 signs; targets/duron1911). It is not the key of the sister telegram 1777.2-6 (28 signs, +10). CMXV.31.3092.3-6, CMXV.33.3231.2-2 and CMXV.34.3344.1 (1914) are read in part (28 of 32 cipher words; Ashton Allen, issue #845, and Seth McIntyre, issue #2813; targets/villa1914). The remaining records stay open. The Ornelas telegram CMXV.35.3492.2-3 is now filed separately (targets/ornelas1914, 23 of 24 cipher words). The other listed items remain open.",
@@ -42727,8 +42639,8 @@
    },
    "repository": "cehm",
    "outcome": "attempted, open",
-   "known": "Read: CMXV.15.1420.3-6 and 15.1430.3-3 with the Hernández key card (targets/hernandez1911, written up; class read, 14 of 14 cipher words; 1430.3-3 also carries a pencil decipherment of the time). Read in part: 18.1770.2-4 with the signer's key card (targets/mexico1911, written up; 59 of 65 letters, 90.8%); 15.1432.1-4 and 16.1561.7-13 with the Clave G.A. card (targets/mccarty1911, written up; 39 of 41 words, 95.1%), with 17.1695.1-2 read from the decipherment of the time and 1695.2-2 decoded, not read; 16.1551.3-4, 16.1561.3-13, 16.1561.5-13 and 16.1569.3-10 with a turning grille (targets/nuevaclave1911, written up; 64 of 77 words sure, 83%); 18.1777.1-6 (targets/duron1911, written up; 15 of 19 words, 78.9%, key not validated); 31.3092.3-6, 33.3231.2-2 and 34.3344.1 (targets/villa1914, written up 25 Dec 2026; read in part, 28 of 32 cipher words: 17 of 18, 4 of 4 and 7 of 10; key by Ashton Allen, issue #845, full 3 x 10 grid and the telegram of 16 May 1914 by Seth McIntyre, issue #2813; the four open words are slips on the forms). 35.3464.1 (2 Aug 1914, Consul Hernández's relay of Villa's offer to President Carbajal, a word code in alphabetical order): read in part by Seth McIntyre (issue #2813, targets/carbajal1914, status in progress, no page): 24 of 46 code words sure, 18 doubtful, 4 without a value; the transcription agrees with the CEHM image. In targets/duron1911/siblings, not filed as targets: 15.1420.5-6 read in part with the Hernández card (10 of 19 words); 15.1420.6-6, 15.1432.3-4 and 15.1447.1-3 decoded, not read. 16.1561.4-13 was deciphered at the time and 16.1561.10-13 is clear text (typed in CMXV.18.1795.1, entry 66).",
-   "open": "14.1354.1 (44 groups): attempted, not read (targets/duron1911/siblings/luque1354). 18.1770.1-4 (numeric code groups): not read. 17.1648.2-3 (pencil note 'No se entiende'): not read; the page of 1795.1 that would cover 27 April is missing from the scans. 15.1420.6-6, 15.1432.3-4, 15.1447.1-3 and 17.1695.2-2: decoded, not read. 16.1561.12-13 (listed by the CEHM as partly read): three words and \"armisticio\" decoded with the Clave G.A. card from the groups Craig Vander Galien gives (issue #2215; the sender's version, Vazquez Gomez, Memorias politicas, part I, ch. XI; targets/mccarty1911, not counted); the rest of the wire not worked here. 1914: 35.3464.1 (targets/carbajal1914, in progress): 24 of 46 code words sure, 18 doubtful, 4 without a value (custodia, sobreverterse, contender, durable); cerodos = civil reads badly in two places, and ciudadano keeps the alphabetical order and is untried; the plain original that the secret-service report 35.3468.1 says was attached is to be looked for in legajo 35. 35.3433.1-2 is done, in another key (targets/dieguez1914). The unread words of the read-in-part telegrams above. The CEHM images are online; no outside blocker is recorded for these.",
+   "known": "Read: CMXV.15.1420.3-6 and 15.1430.3-3 with the Hernández key card (targets/hernandez1911, written up; class read, 14 of 14 cipher words; 1430.3-3 also carries a pencil decipherment of the time). Read in part: 18.1770.2-4 with the signer's key card (targets/mexico1911, written up; 59 of 65 letters, 90.8%); 15.1432.1-4 and 16.1561.7-13 with the Clave G.A. card (targets/mccarty1911, written up; 39 of 41 words, 95.1%), with 17.1695.1-2 read from the decipherment of the time and 1695.2-2 decoded, not read; 16.1551.3-4, 16.1561.3-13, 16.1561.5-13 and 16.1569.3-10 with a turning grille (targets/nuevaclave1911, written up; 64 of 77 words sure, 83%); 18.1777.1-6 (targets/duron1911, written up; 15 of 19 words, 78.9%, key not validated); 31.3092.3-6, 33.3231.2-2 and 34.3344.1 (targets/villa1914, written up 25 Dec 2026; read in part, 28 of 32 cipher words: 17 of 18, 4 of 4 and 7 of 10; key by Ashton Allen, issue #845, full 3 x 10 grid and the telegram of 16 May 1914 by Seth McIntyre, issue #2813; the four open words are slips on the forms). 35.3464.1 (2 Aug 1914, Consul Hernández's relay of Villa's offer to President Carbajal, a word code in alphabetical order): read in part by Seth McIntyre (issue #2813, targets/carbajal1914, status in progress, no page): 24 of 46 code words sure, 18 doubtful, 4 without a value; the transcription agrees with the CEHM image. In targets/duron1911/siblings, not filed as targets: 15.1420.5-6 read in part with the Hernández card (10 of 19 words); 15.1420.6-6, 15.1432.3-4 and 15.1447.1-3 decoded, not read. 16.1561.4-13 was deciphered at the time and 16.1561.10-13 is clear text (typed in CMXV.18.1795.1, entry 66). 17.1648.2-3: 5 of 7 cipher words deciphered (targets/gabriel1911, issue #5200, 29 Dec 2026).",
+   "open": "14.1354.1 (44 groups): attempted, not read (targets/duron1911/siblings/luque1354). 18.1770.1-4 (numeric code groups): not read. 15.1420.6-6, 15.1432.3-4, 15.1447.1-3 and 17.1695.2-2: decoded, not read. 16.1561.12-13 (listed by the CEHM as partly read): three words and \"armisticio\" decoded with the Clave G.A. card from the groups Craig Vander Galien gives (issue #2215; the sender's version, Vazquez Gomez, Memorias politicas, part I, ch. XI; targets/mccarty1911, not counted); the rest of the wire not worked here. 1914: 35.3464.1 (targets/carbajal1914, in progress): 24 of 46 code words sure, 18 doubtful, 4 without a value (custodia, sobreverterse, contender, durable); cerodos = civil reads badly in two places, and ciudadano keeps the alphabetical order and is untried; the plain original that the secret-service report 35.3468.1 says was attached is to be looked for in legajo 35. 35.3433.1-2 is done, in another key (targets/dieguez1914). The unread words of the read-in-part telegrams above. The CEHM images are online; no outside blocker is recorded for these.",
    "as_of": "2026-12-20"
   },
   {
@@ -42797,7 +42709,7 @@
    },
    "repository": "cehm",
    "outcome": "attempted, open",
-   "known": "The three letter-substitution telegrams are deciphered in part: X-1.4.310.1 (1913) in targets/delabarra1913/ (delabarra1913.html, key recovered from ciphertext-only, 24 of 27 cipher words verbatim, 88.9%), and X-1.3.207.1 and X-1.3.239.1 (1912, another key) in targets/mundic1912/ (mundic1912.html, key recovered from ciphertext-only, 7 of 10 and 11 of 12 cipher words verbatim). The Nov 1913 telegram X-1.4.380.1 is clear text. The fondo's key sheet X-1.5.466.1 fits neither key.",
+   "known": "The three letter-substitution telegrams are deciphered in part: X-1.4.310.1 (1913) in targets/delabarra1913/ (delabarra1913.html, key recovered from ciphertext-only, 24 of 27 cipher words verbatim, 88.9%), and X-1.3.207.1 and X-1.3.239.1 (1912, another key) in targets/mundic1912/ (mundic1912.html, key recovered from ciphertext-only, 7 of 10 and 11 of 12 cipher words verbatim). The Nov 1913 telegram X-1.4.380.1 is clear text. The fondo's key sheet X-1.5.466.1 fits neither key. X-1.3.226.1 (7 March 1912): 16 of 18 cipher words with the mundic1912 key (targets/mundic1912/beling_226, PR #5138, 29 Dec 2026).",
    "open": "X-1.1.94.1 (1911): a clear letter with person numbers, a name-number nomenclator whose key is not in the file (no key material); not attempted from context.",
    "as_of": "2026-11-27"
   },
@@ -82396,130 +82308,6 @@
    "as_of": "2026-12-20"
   },
   {
-   "id": 2838,
-   "outcome": "read (targets/matignon1584c1, issue #4912)",
-   "counted": false,
-   "year": 1584,
-   "period": "1560-1589",
-   "language": "French",
-   "region": "France",
-   "cls": "A",
-   "source": "Gallica SRU in Chrome (arks), openapi.bnf.fr IIIF images viewed, 15 Nov 2026 (research/sweep_2026-11-15_gallica_omont_wave6/)",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "access": "online",
-   "ark": "",
-   "prior_art": "Tomokiyo \"French ciphers during the Reigns of Charles IX and Henry III\" (henryiii.htm) names this folio under a reconstructed cipher but gives no reading of this text; not in GL.htm, the DECODE dumps or the repo (known.py)",
-   "score_note": "Scored on the Gallica images (openapi.bnf.fr IIIF), 15 Nov 2026",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "date": "received 15 January 1584 (endorsement f. 24v)",
-   "title": "Letter to Bellievre, cipher block of about ten lines with clear closing, BnF fr. 15567 f. 24",
-   "correspondents": "Marshal Jacques de Matignon -> the court (recipient not named)",
-   "place": "Guyenne (Mayenne named in the clear)",
-   "shelfmark": "BnF, Manuscrits, Francais 15567 f. 24 (Gallica ark btv1b90639282, view 29)",
-   "folio_note": "f. 24r: twelve lines of cipher, then the decipherment of the time (ten lines)",
-   "status": "Read: 124 of 128 cipher words (96.9%); the decipherment of the time stands under the cipher (Vincent Johansson, issue #4912, 29 Dec 2026; targets/matignon1584c1).",
-   "why": "Short homophonic block with a clear paragraph as crib; a reconstructed table exists on Tomokiyo's page.",
-   "verify": "Read the signature and date on the image; compare the signs with Tomokiyo's Cipher-1 table.",
-   "links": [
-    {
-     "label": "Gallica fr. 15567",
-     "href": "https://gallica.bnf.fr/ark:/12148/btv1b90639282"
-    },
-    {
-     "label": "Tomokiyo, French ciphers (Henry III)",
-     "href": "https://cryptiana.web.fc2.com/code/henryiii.htm"
-    }
-   ],
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Sonnet 5.5), Omont wave 6 Chrome/Gallica pass",
-    "seen": {
-     "kind": "scan",
-     "where": "Gallica fr. 15567, ark btv1b90639282, IIIF view 29 (openapi.bnf.fr), viewed at 1400 px on 15 Nov 2026",
-     "extent": "f. 24: ten lines of cipher signs at the top, then about seven lines of clear text",
-     "cipher": "Sign cipher (homophonic, signs with dots and bars) seen on the leaf; clear paragraph below. A few words are written between the first cipher lines; they are not a decipherment of the block (partial at most)."
-    },
-    "prior_art": {
-     "decode": "known.py plus the DECODE dumps (views.jsonl, views_b, views_c) and the Cryptoole snapshot, 15 Nov 2026: no record for fr. 15566-15572 outside the Matignon/Mayenne 1586 leaves of fr. 15571-15572 (other folios); the dumps are partial, so \"not on DECODE\" is as far as they go.",
-     "tomokiyo": "Tomokiyo, \"French ciphers during the Reigns of Charles IX and Henry III\" (cryptiana.web.fc2.com/code/henryiii.htm, fetched 15 Nov 2026): reconstructs the cipher tables named below from this volume but prints no reading of this text.",
-     "lasry": "Lasry's list GL.htm (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Nov 2026, grepped for 15567, 15568, 15571, Bellievre, Hautefort): no entry. His one entry in this run of volumes is fr. 15566 f. 50, a different leaf.",
-     "edition": "No edition of the Bellievre papers for 1584-85 is known; Omont (Catalogue des manuscrits francais, Ancien Saint-Germain I, 1898) only lists the folios.",
-     "literature": "Web searches 15 Nov 2026 (Bellievre, Hautefort, Matignon cipher 1584, fr. 15567/15568): only Tomokiyo and the Lasry-Tomokiyo-Biermann Mary Stuart papers, unrelated."
-    },
-    "key_check": "Only the Tomokiyo table (key_held); no key in the volume was seen. Not tested.",
-    "key_held": "Tomokiyo's reconstructed \"Matignon's Cipher-1\" (from f. 24 and f. 54 of this volume), an image on his page; not copied or tested here.",
-    "duplicates": "known.py \"15566\", \"15567\", \"15568\", \"15571\", \"Bellievre\", \"Hautefort\" (15 Nov 2026): the folios are in no ledger; fr. 15571/15572 hits are other leaves (Matignon Cipher-3 f. 179, Mayenne-Forget, Camus etc., catalogue item 12), and the 1580 Bellievre items are fr. 15906. f. 54 of the same volume uses the same cipher per Tomokiyo; not a lead here (not viewed).",
-    "verdict": "open"
-   },
-   "repository": "bnf"
-  },
-  {
-   "id": 2840,
-   "outcome": "read (targets/matignon1584c1, issue #4911)",
-   "counted": false,
-   "year": 1584,
-   "period": "1560-1589",
-   "language": "French",
-   "region": "France",
-   "cls": "A",
-   "source": "Gallica SRU in Chrome (arks), openapi.bnf.fr IIIF images viewed, 15 Nov 2026 (research/sweep_2026-11-15_gallica_omont_wave6/)",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "access": "online",
-   "ark": "",
-   "prior_art": "Tomokiyo \"French ciphers during the Reigns of Charles IX and Henry III\" (henryiii.htm) names this folio under a reconstructed cipher but gives no reading of this text; not in GL.htm, the DECODE dumps or the repo (known.py)",
-   "score_note": "Scored on the Gallica images (openapi.bnf.fr IIIF), 15 Nov 2026",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "date": "June 1584 (endorsement f. 152v)",
-   "title": "Letter in Matignon's Cipher-1 (per Tomokiyo), mostly cipher, BnF fr. 15568 ff. 151-152",
-   "correspondents": "Marshal Jacques de Matignon -> the court (recipient not named)",
-   "place": "Guyenne",
-   "shelfmark": "BnF, Manuscrits, Francais 15568 ff. 151-152 (Gallica ark btv1b9063927n, views 159-160)",
-   "folio_note": "ff. 151r-152r, 70 cipher lines, no plain opening lines; a few period glosses on f. 151r",
-   "status": "Read: 741 of 777 cipher words (95.4%), Vincent Johansson's transcription with Tomokiyo's table, extended (issue #4911, 29 Dec 2026; targets/matignon1584c1); read earlier in part by Brice Dudout and Viktor Kvant.",
-   "why": "Two dense pages in a cipher whose table Tomokiyo has already reconstructed.",
-   "verify": "Read writer and date on the leaf; try the Cipher-1 table from fr. 15567 f. 24.",
-   "links": [
-    {
-     "label": "Gallica fr. 15568",
-     "href": "https://gallica.bnf.fr/ark:/12148/btv1b9063927n"
-    },
-    {
-     "label": "Tomokiyo, French ciphers (Henry III)",
-     "href": "https://cryptiana.web.fc2.com/code/henryiii.htm"
-    }
-   ],
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Sonnet 5.5), Omont wave 6 Chrome/Gallica pass",
-    "seen": {
-     "kind": "scan",
-     "where": "Gallica fr. 15568, ark btv1b9063927n, IIIF views 159-160 (f. 151-152), viewed 15 Nov 2026 (700-px sheet)",
-     "extent": "ff. 151-152: two pages, dense cipher after plain opening lines",
-     "cipher": "Sign cipher seen over two pages; plain heading lines only. No decipherment on the leaves or in the next folios viewed (views 158-162)."
-    },
-    "prior_art": {
-     "decode": "known.py plus the DECODE dumps (views.jsonl, views_b, views_c) and the Cryptoole snapshot, 15 Nov 2026: no record for fr. 15566-15572 outside the Matignon/Mayenne 1586 leaves of fr. 15571-15572 (other folios); the dumps are partial, so \"not on DECODE\" is as far as they go.",
-     "tomokiyo": "Tomokiyo, \"French ciphers during the Reigns of Charles IX and Henry III\" (cryptiana.web.fc2.com/code/henryiii.htm, fetched 15 Nov 2026): reconstructs the cipher tables named below from this volume but prints no reading of this text.",
-     "lasry": "Lasry's list GL.htm (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Nov 2026, grepped for 15567, 15568, 15571, Bellievre, Hautefort): no entry. His one entry in this run of volumes is fr. 15566 f. 50, a different leaf.",
-     "edition": "No edition of the Bellievre papers for 1584-85 is known; Omont (Catalogue des manuscrits francais, Ancien Saint-Germain I, 1898) only lists the folios.",
-     "literature": "Web searches 15 Nov 2026 (Bellievre, Hautefort, Matignon cipher 1584, fr. 15567/15568): only Tomokiyo and the Lasry-Tomokiyo-Biermann Mary Stuart papers, unrelated."
-    },
-    "key_check": "Only the Tomokiyo table (key_held). Not tested.",
-    "key_held": "Tomokiyo's reconstructed \"Matignon's Cipher-1\" (image on his page; from fr. 15567 ff. 24, 54); not tested here.",
-    "duplicates": "known.py \"15566\", \"15567\", \"15568\", \"15571\", \"Bellievre\", \"Hautefort\" (15 Nov 2026): the folios are in no ledger; fr. 15571/15572 hits are other leaves (Matignon Cipher-3 f. 179, Mayenne-Forget, Camus etc., catalogue item 12), and the 1580 Bellievre items are fr. 15906. Tomokiyo lists f. 151 of fr. 15568 under Matignon's Cipher-1; distinct from lead 2838 (fr. 15567 f. 24).",
-    "verdict": "open"
-   },
-   "repository": "bnf"
-  },
-  {
    "id": 2843,
    "counted": true,
    "language": "Spanish",
@@ -83135,61 +82923,6 @@
    "repository": "unidentified",
    "reserved": null,
    "outcome": "read (targets/naples1575, issue #2952)"
-  },
-  {
-   "id": 2864,
-   "counted": false,
-   "year": 1600,
-   "date": "not dated, about 1685-1689 from the content",
-   "period": "unknown",
-   "language": "Italian",
-   "region": "Spain",
-   "cls": "B",
-   "title": "Single leaf wholly in cipher, Alcort papers (Benasque), 17th century ('Documento cifrado')",
-   "correspondents": "unknown",
-   "place": "unknown",
-   "shelfmark": "Fundacion Hospital de Benasque, Fundacion Alcort, ES/FHB - CD/ALCORT/D/0086 ('Documentos cifrados')",
-   "folio_note": "1 leaf, folio, paper",
-   "status": "Online on DARA (images, CC BY-NC-SA 4.0). DARA: 'Documento cifrado', 1 hoja, language/script 'Escritura cifrada', subject 'Encriptacion'. The thumbnail shows about 28 lines of cipher signs edge to edge (viewed 15 Nov 2026); no clear text on the leaf and none filed beside it in the series. The letter and syllable table of issue #2953 (Lance Skarada) agrees with D/0040-0041 and D/0043-0045 of the same papers, which were deciphered at the time (targets/guastalla1683, PR #3266).",
-   "why": "A full page of a single cipher in the same 'Documentos cifrados' series as D/0055 (6 leaves, wave 8), uncatalogued as to writer or date; found by the retry of the DARA 'cifrado' search.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the DARA record and the thumbnail (15 Nov 2026, wave 9); the PDF viewer did not load a larger image",
-   "verify": "Open the record's PDF on DARA; compare with the other 'Documentos cifrados' sheets (D/0042 is a key sheet of another system, mid-16th century, and is not the key to this sheet: checked by sign overlap on 18 Nov 2026, issue #779).",
-   "links": [
-    {
-     "href": "https://dara.aragon.es/opac/app/item?i=764907",
-     "label": "DARA record ES/FHB - CD/ALCORT/D/0086"
-    }
-   ],
-   "source": "DARA (dara.aragon.es) results and item pages, fetched same-origin in Chrome, wave 9, 15 Nov 2026",
-   "ark": "",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "vetting": {
-    "date": "2026-11-15",
-    "by": "claude session 15 Nov 2026 (Claude Sonnet 5.5), Chrome wave 9 vetting",
-    "seen": {
-     "kind": "scan",
-     "where": "DARA record i=764907 (ES/FHB - CD/ALCORT/D/0086), thumbnail of the leaf viewed in Chrome 15 Nov 2026 (zoomed).",
-     "extent": "1 leaf, about 28 lines of cipher signs",
-     "cipher": "Viewed 15 Nov 2026 at thumbnail size: the leaf is covered by evenly spaced lines of cipher signs of one hand; no interlinear decipherment and no clear copy; the record gives only 'Escritura cifrada' and no notes."
-    },
-    "prior_art": {
-     "decode": "known.py plus the DECODE dumps (research/catalogue_harvest/decode views.jsonl, views_b, views_c) and the Cryptoole snapshot, 15 Nov 2026: no record for this shelfmark, fonds or these writers; the dumps are partial, so 'not on DECODE' is as far as they go.",
-     "tomokiyo": "Tomokiyo's Cryptiana: no entry for the Benasque Alcort papers found by web search 15 Nov 2026 (same result as the wave 8 check of D/0055).",
-     "lasry": "GL.htm (Lasry's list) and Lasry's papers: not searched item by item on 15 Nov 2026; known.py over the repo's copies of the list found nothing for this shelfmark.",
-     "edition": "None known: the Alcort papers are described item by item in DARA only; no edition of the cipher sheets found (wave 8 and wave 9 searches).",
-     "literature": "Web search 15 Nov 2026 (Fundacion Alcort Benasque cartas cifradas): nothing on a decipherment."
-    },
-    "key_check": "No key held. D/0042 in the same series ('Claves para interpretar un lenguaje cifrado', 1 leaf, DARA i=764904) is a key sheet of another system, not this one: a homophonic alphabet with syllabic code words (Bam, Bem ...) and names of Charles V's circle of c. 1547-1553, so it is not 17th century. Checked by sign overlap on the DARA images by Brice Dudout (with Claude), 18 Nov 2026, issue #779: this sheet is numbers 1-228 separated by commas, so it is not its key. The D/0042 key itself is not validated (two failed tests, research/dudout_2026-11-19_benasque_d0042/).",
-    "duplicates": "known.py 'ALCORT/D/0086', 'D/0086', 'Alcort' (15 Nov 2026): the only Alcort entries are the wave 8 ones (D/0055, 0056, Gonzaga sheets); D/0086 is not among them.",
-    "verdict": "open"
-   },
-   "scored": "vetted",
-   "repository": "unidentified",
-   "outcome": "read in part (targets/mantua1685, issue #2953)"
   },
   {
    "id": 2867,
@@ -153410,87 +153143,6 @@
    "repository": "ags"
   },
   {
-   "id": 4646,
-   "counted": true,
-   "year": 1864,
-   "date": "20 February 1864 and 10 December [1863?]",
-   "title": "Two residual cipher passages in Michał Mrozowicki’s Danubian copybook",
-   "correspondents": "Michał Mrozowicki → Extraordinary Commissioner in Bucharest [probably Mieczysław Löweinstein]; Eastern General Agency, Istanbul [‘Panna Tekla’]",
-   "place": "Galați, Bucharest and Istanbul",
-   "language": "Polish and French surrounding text",
-   "region": "Poland-Lithuania",
-   "period": "1801-1900",
-   "shelfmark": "Zakład Narodowy im. Ossolińskich, Rkps 17909/II, items 64 and 117 (‘Do Panny Tekli’, manuscript p. 94)",
-   "folio_note": "One grouped case covering two precisely identified copybook items. Item 64 spans printed pp. 1648–1650, with figures on p. 1649. Item 117 ‘Do Panny Tekli’ is on manuscript p. 94 and printed p. 1685. The manuscript page of item 64 is not specified in the edition.",
-   "cls": "B",
-   "status": "The 2024 diplomatic transcription prints the numerical strings without readings. The editors used a privately held rough copy to identify several aliases and report only marginal decipherment of the correspondence generally. The scope is the surviving figures in the two identified items.",
-   "why": "The commissioner’s National Government dispatches provide two related cipher specimens from his activity in the Danubian Principalities during the January Uprising.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The visible stretches are short. The copybook supplies contextual names, multiple numeral formats and a period key target, while the full key and autograph cipher punctuation remain unverified.",
-   "verify": "Request manuscript p. 94 and locate item 64 by its 20 February 1864 heading. Compare the printed figures, punctuation, aliases and any annotations with the exact copybook leaves. Collate the family rough copy’s second notebook, item 123/117, and any traceable recipient counterparts. Test Kraków Rkps 6485 IV and undated 6486 IV for correspondence with these numeric forms.",
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "Małgorzata J. Willaume and Małgorzata Nossowska, Kopiariusz akt komisarza pełnomocnego Rządu Narodowego w księstwach naddunajskich Michała Mrozowickiego, part II, Res Historica 57 (2024), pp. 1647–1650, 1685",
-   "links": [
-    {
-     "label": "Printed item 64, p. 1649",
-     "href": "https://journals.umcs.pl/rh/article/download/16915/11920#page=13"
-    },
-    {
-     "label": "Printed item 117, p. 1685",
-     "href": "https://journals.umcs.pl/rh/article/download/16915/11920#page=49"
-    },
-    {
-     "label": "Ossolineum inventory, pp. 178–179",
-     "href": "https://repozytorium.ossolineum.pl/Content/3006/Inw-R-MF-17--17709-17945.pdf#page=188"
-    },
-    {
-     "label": "Hôtel Lambert period keys, Rkps 6485 IV",
-     "href": "https://opac-bcz.mnk.pl/index.php?001=KMN18006943&KatID=0&typ=record"
-    },
-    {
-     "label": "Krawczyk comparison cipher specimens",
-     "href": "https://ipsec.pl/files/ipsec/Szyfry_Misji_Agencji_Wschodniej.pdf"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://journals.umcs.pl/rh/article/download/16915/11920#page=13",
-     "extent": "Item 64 has 18 dot-delimited printed groups across three hyphen-delimited words, counting 746 as printed. Item 117 has two strings spanning 17 Arabic groups with intervening Roman markers. The modern typography of both passages was visually compared with the PDF text.",
-     "cipher": "Item 64 prints ‘9.746.2.11-24.1.23.27.12- 8.9.5.57.11.19. 116.31.83’. Item 117 prints ‘9.5.6(II)1.5.(IV)13.9(II)3.(I)1’ and ‘(I)8.25.(III)1.2.3(IV)30.31(III)10’. Notes 78–80 identify the addressee cover, explain Adolf, and translate the intervening French. No note reads either numerical group. The two headings and dating qualifications come from the edition itself."
-    },
-    "prior_art": {
-     "decode": "No exact Mrozowicki, 17909/II, Tekla, or Bucharest commissioner ciphertext in indexed DECODE queries and local project checks.",
-     "tomokiyo": "No exact Cryptiana reading surfaced in searches for sender, shelfmark and numeric fragments.",
-     "lasry": "No exact sender, recipient, shelfmark or number sequence surfaced in indexed Lasry checks.",
-     "edition": "The complete 2024 edition prints the target figures without readings. Its introduction says the editors used the rough copy to read only a small proportion of the covert correspondence. The 2023 companion edition covers earlier sequence items 1–63. The Ossolineum inventory says the 1894 edition pp. 243–251 prints a report from manuscript pp. 15–20, not item 117 on p. 94. The 1963 diplomatic collection was traced in its bibliography and contemporaneous review, but not collated in full.",
-     "literature": "Checked the relevant cryptographic sections of Krawczyk and Zlatanov (2026), the Polish Biographical Dictionary’s entry on Mrozowicki, and searches by item headings, aliases, date, copybook and exact number strings. These identify neighbouring routes, earlier codebooks, and the published 2024 residues. No independent reading of these exact figures was located."
-    },
-    "key_check": "Visually compared Krawczyk pp. 3, 6 and 7. His reproduced circa-1850 plus-pair codebook, alphabetic word code and graphic homophones do not parse the two printed target strings. Polański’s Roman-and-Arabic example has positions within short prayer lines and cannot account for item 117’s 25, 30 and 31. The 1863–1864 key packet Rkps 6485 IV and undated Rkps 6486 IV are catalogued. No public key images were located and no match to either packet is claimed. Printed alias glosses are carried as known context.",
-    "duplicates": "No exact copybook shelfmark, source, writers or text found in local catalogue, leads, or sweep notes. The repository’s other 1863 Czartoryski case concerns incoming family correspondence, with a related institutional key packet and distinct sender and shelfmark.",
-    "searches": [
-     {
-      "query": "Mrozowicki 17909/II Do Panny Tekli 10 December 1863 Gałacz 20 February 1864 9.746.2.11",
-      "result": "Located the exact 2024 transcription, notes and archival copybook inventory."
-     },
-     {
-      "query": "Hôtel Lambert Agencja Wschodnia szyfry 1863–1864 6485 IV Krawczyk Łątka",
-      "result": "Located the contemporaneous catalogue-only key packet and visually ruled out differently structured earlier specimens as direct fits."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "ossolineum"
-  },
-  {
    "id": 4647,
    "counted": true,
    "year": 1585,
@@ -155817,241 +155469,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 4679,
-   "counted": true,
-   "title": "Chomentowski to Teodor Wessel, cipher letter of 5 February 1771",
-   "year": 1771,
-   "date": "5 February 1771",
-   "correspondents": "Chomentowski, Kraków confederation councillor → Teodor Wessel (archive attribution)",
-   "place": "Unspecified (Biała correspondence packet)",
-   "language": "Polish",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/144, scans 11–12",
-   "folio_note": "Scans 11–12, pencil pp. 10–11. The 5ta Februarii 1771 date is visible at the top of scan 11. The clean closing and blank lower portion on scan 12 mark the end.",
-   "cls": "C",
-   "status": "Public originals visually checked page by page. The letter body is written as noncontinuous syllable-like groups, without a running decipherment. No reading of this witness surfaced in the source checks.",
-   "why": "A whole Bar Confederation communication to Crown Treasurer Teodor Wessel, with enough material for transposition analysis across related letters.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Long and mostly legible. Sister messages in the same visible format support joint analysis. No matching decipherment or working permutation was established.",
-   "source": "Łódź State Archives, Bartoszewicz family archive, Teki Wessla, unit 144; public original scans 11–12.",
-   "verify": "Transcribe the syllable positions with exact row and column alignment, including any above-baseline signs. Test the hypothesis of a positional transcription or page transposition against the published 8 February Chomentowski extract and compare the other messages.",
-   "links": [
-    {
-     "label": "Official archive unit",
-     "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537291"
-    },
-    {
-     "label": "Full-size scan 11",
-     "href": "https://photos.szukajwarchiwach.gov.pl/1e35bf6d7e3e6324d97c56a3e77aed6938ca0cf1f2af01a7ef8529ce3b22ea0f_max"
-    },
-    {
-     "label": "Full-size scan 12",
-     "href": "https://photos.szukajwarchiwach.gov.pl/475c8f5fb35f36a8d6c8b64200ecb536709627630cb05b34e838cba446de79d0_max"
-    },
-    {
-     "label": "Pułaski 1909, adjacent excerpts",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf#page=297"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/1e35bf6d7e3e6324d97c56a3e77aed6938ca0cf1f2af01a7ef8529ce3b22ea0f_max",
-     "extent": "Scans 11–12, pencil pp. 10–11. The 5ta Februarii 1771 date is visible at the top of scan 11. The clean closing and blank lower portion on scan 12 mark the end.",
-     "cipher": "A full page and seven further lines of irregularly staggered syllable-like groups, with ink beginning 'go … zni cze bi …' on scan 11. A few marks above tokens on scan 12 have no running plaintext. A short ordinary Polish valediction follows the cipher."
-    },
-    "prior_art": {
-     "decode": "Exact archive item ID and shelfmark were compared with locally indexed DECODE and archive/project sources. No same witness located. Earlier Ottoman correspondence under Stanisław Chomentowski uses three-digit groups and was checked as a distinct series.",
-     "tomokiyo": "Indexed searches with correspondent names, Wessel, 1771 and cipher reached no exact reading.",
-     "lasry": "Indexed searches with correspondent names, Wessel, 1771 and cipher reached no exact reading.",
-     "edition": "Pułaski printed p. 291 extracts Chomentowski’s letter of 8 February 1771, and pp. 296–297 print an extract dated 17 April 1771. The earlier named 9 and 31 January correspondence is in the 1770 discussion. No reading of the present distinct letter appears under the checked dates, shelfmark or route. Unit 145 contains outgoing instructions and replies, including a 3 February letter that explicitly discusses earlier January mail. Unit 144 has a 9 April outgoing letter and a separate in-clear April incoming letter after this group's boundary.",
-     "literature": "Pułaski’s digitized Teki Teodora Wessla study was screened in full, including name variants and its OCR line breaks. The neighboring published items and their precise dates are recorded in the sweep README. General historical accounts of the Confederation surfaced no exact reading in targeted searches."
-    },
-    "key_check": "The extant numerical Chomentowski key from the 1713–1714 Porte correspondence has a different notation, date and route. The sibling unit 145 was reviewed in full, including outgoing instructions and letters; no key there. Pułaski p. 291 supplies a neighboring 8 February 1771 excerpt. On the possibly matching scan 8, isolated 'for' and 'Dre' could be pieces of fortecy and Drewitz, but reuniting adjacent tokens or reading alternate horizontal streams and simple vertical columns did not align a continuous published phrase. No mapping from the published excerpt was established or transferred to this witness.",
-    "duplicates": "The exact archive ID 6537291 and shelfmark have no prior main-catalogue, lead or solved entry. Chomentowski’s published 8 February witness and earlier Ottoman materials are distinct. The other cipher runs in this archive unit have their own openings and dates.",
-    "searches": [
-     {
-      "query": "Chomentowski Wessel 1771 szyfr cyfra cipher, precise date, shelfmark and archive unit",
-      "result": "Primary witness isolated. Earlier similar route or family name records were compared by date and reference."
-     },
-     {
-      "query": "Pułaski 1909 Teki Teodora Wessla, original manuscripts, printed p. 291 and pp. 296–301",
-      "result": "Published neighboring extracts by exact correspondent and date were checked. No matching reading found for the specific candidate."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo"
-  },
-  {
-   "id": 4680,
-   "counted": true,
-   "title": "Chomentowski to Teodor Wessel, cipher letter from Biała in early April 1771",
-   "year": 1771,
-   "date": "Early April 1771 (probably 2 April)",
-   "correspondents": "Chomentowski, Kraków confederation councillor → Teodor Wessel (archive attribution)",
-   "place": "Biała",
-   "language": "Polish",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/144, scans 18–19",
-   "folio_note": "Scans 18–19, pencil pp. 17–18. The heading reads 'z Biały d […] Apri 1771mo Ao'; the numeral appears to be 2 with an ordinal ending. The day remains qualified.",
-   "cls": "C",
-   "status": "Public originals visually checked page by page. The letter body is written as noncontinuous syllable-like groups, without a running decipherment. No reading of this witness surfaced in the source checks.",
-   "why": "A second dated and materially independent message in the confederation's syllable-format cipher, with a clear geographic origin.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Long and mostly legible. Sister messages in the same visible format support joint analysis. No matching decipherment or working permutation was established.",
-   "source": "Łódź State Archives, Bartoszewicz family archive, Teki Wessla, unit 144; public original scans 18–19.",
-   "verify": "Transcribe the syllable positions with exact row and column alignment, including any above-baseline signs. Test the hypothesis of a positional transcription or page transposition against the published 8 February Chomentowski extract and compare the other messages.",
-   "links": [
-    {
-     "label": "Official archive unit",
-     "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537291"
-    },
-    {
-     "label": "Full-size scan 18",
-     "href": "https://photos.szukajwarchiwach.gov.pl/b3cabe485197264b6203c7eec54e4be0dd92266f3f6a928c77ec54a1b76ea666_max"
-    },
-    {
-     "label": "Full-size scan 19",
-     "href": "https://photos.szukajwarchiwach.gov.pl/b6b74a85c67f05dea9e9bcfb195bafa2d61cd14f8f80a75ce972dadbd0cda5a1_max"
-    },
-    {
-     "label": "Pułaski 1909, adjacent excerpts",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf#page=297"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/b3cabe485197264b6203c7eec54e4be0dd92266f3f6a928c77ec54a1b76ea666_max",
-     "extent": "Scans 18–19, pencil pp. 17–18. The heading reads 'z Biały d […] Apri 1771mo Ao'; the numeral appears to be 2 with an ordinal ending. The day remains qualified.",
-     "cipher": "Two full pages with rows of separated syllable-like Latin-script units and edge alignment marks. The reverse ends with the clear Polish valediction 'Łasce mnie Pańskiej oddaię.' No continuous gloss is visible."
-    },
-    "prior_art": {
-     "decode": "Exact archive item ID and shelfmark were compared with locally indexed DECODE and archive/project sources. No same witness located. Earlier Ottoman correspondence under Stanisław Chomentowski uses three-digit groups and was checked as a distinct series.",
-     "tomokiyo": "Indexed searches with correspondent names, Wessel, 1771 and cipher reached no exact reading.",
-     "lasry": "Indexed searches with correspondent names, Wessel, 1771 and cipher reached no exact reading.",
-     "edition": "Pułaski printed p. 291 extracts Chomentowski’s letter of 8 February 1771, and pp. 296–297 print an extract dated 17 April 1771. The earlier named 9 and 31 January correspondence is in the 1770 discussion. No reading of the present distinct letter appears under the checked dates, shelfmark or route. Unit 145 contains outgoing instructions and replies, including a 3 February letter that explicitly discusses earlier January mail. Unit 144 has a 9 April outgoing letter and a separate in-clear April incoming letter after this group's boundary.",
-     "literature": "Pułaski’s digitized Teki Teodora Wessla study was screened in full, including name variants and its OCR line breaks. The neighboring published items and their precise dates are recorded in the sweep README. General historical accounts of the Confederation surfaced no exact reading in targeted searches."
-    },
-    "key_check": "The extant numerical Chomentowski key from the 1713–1714 Porte correspondence has a different notation, date and route. The sibling unit 145 was reviewed in full, including outgoing instructions and letters; no key there. Pułaski p. 291 supplies a neighboring 8 February 1771 excerpt. On the possibly matching scan 8, isolated 'for' and 'Dre' could be pieces of fortecy and Drewitz, but reuniting adjacent tokens or reading alternate horizontal streams and simple vertical columns did not align a continuous published phrase. No mapping from the published excerpt was established or transferred to this witness.",
-    "duplicates": "The exact archive ID 6537291 and shelfmark have no prior main-catalogue, lead or solved entry. This witness has an independent April heading and closing. Pułaski’s published April witness bears 17 April, distinct from the early-April reading of the standalone ordinal here.",
-    "searches": [
-     {
-      "query": "Chomentowski Wessel 1771 szyfr cyfra cipher, precise date, shelfmark and archive unit",
-      "result": "Primary witness isolated. Earlier similar route or family name records were compared by date and reference."
-     },
-     {
-      "query": "Pułaski 1909 Teki Teodora Wessla, original manuscripts, printed p. 291 and pp. 296–301",
-      "result": "Published neighboring extracts by exact correspondent and date were checked. No matching reading found for the specific candidate."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo"
-  },
-  {
-   "id": 4681,
-   "counted": true,
-   "title": "Wieluń marshal’s cipher letter from Preszów, 27 March 1771",
-   "year": 1771,
-   "date": "27 March 1771",
-   "correspondents": "Wieluński, probably Antoni Morzkowski, confederation marshal of Wieluń → probably Teodor Wessel",
-   "place": "Preszów (now Prešov)",
-   "language": "Polish",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/162, scans 2–4",
-   "folio_note": "Scans 2–3, numbered pp. 1–2, contain the cipher and clear heading ‘d 27. Marty 1771. z Preszowa’. Scan 4, numbered 3, is the wrapper. The sender and recipient are inferred from archival filing, the reciprocal same-date correspondence, and Pułaski’s attribution of the title Wieluński.",
-   "cls": "C",
-   "status": "Public originals visually checked page by page. The letter body is written as noncontinuous syllable-like groups, without a running decipherment. No reading of this witness surfaced in the source checks. The address on the wrapper (scan 4) is read: targets/wesselwrapper1771 (Vincent Johansson, issue #4074, 26 Dec 2026); it is in another cipher than the letter, which stays open.",
-   "why": "Two full coded pages of Bar Confederation reporting from Preszów, with a distinct wrapper and a closely related cipher format in Chomentowski’s correspondence.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Long and mostly legible. Sister messages in the same visible format support joint analysis. No matching decipherment or working permutation was established.",
-   "source": "Łódź State Archives, Bartoszewicz family archive, Teki Wessla, unit 162; public original scans 2–4.",
-   "verify": "Transcribe the syllable positions with exact row and column alignment, including any above-baseline signs. Test the hypothesis of a positional transcription or page transposition against the published 8 February Chomentowski extract and compare the other messages.",
-   "links": [
-    {
-     "label": "Official archive unit",
-     "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537311"
-    },
-    {
-     "label": "Full-size scan 2",
-     "href": "https://photos.szukajwarchiwach.gov.pl/f2e0f22e6c244599e1c7830ce6cd4074983e13c3779c9afbb9d9de0c6d97c16d_max"
-    },
-    {
-     "label": "Full-size scan 3",
-     "href": "https://photos.szukajwarchiwach.gov.pl/26d6eecb3819d6f8ec095b7e44bf3af12cc9cd818e20ca105717cba6b310bb47_max"
-    },
-    {
-     "label": "Full-size scan 4",
-     "href": "https://photos.szukajwarchiwach.gov.pl/07d1cf7ea1c62ec0289a5fba5237cab2fe71a2e854eb881e826b54b4b0357f63_max"
-    },
-    {
-     "label": "Pułaski 1909, adjacent excerpts",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf#page=297"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/f2e0f22e6c244599e1c7830ce6cd4074983e13c3779c9afbb9d9de0c6d97c16d_max",
-     "extent": "Scans 2–3, numbered pp. 1–2, contain the cipher and clear heading ‘d 27. Marty 1771. z Preszowa’. Scan 4, numbered 3, is the wrapper. The sender and recipient are inferred from archival filing, the reciprocal same-date correspondence, and Pułaski’s attribution of the title Wieluński.",
-     "cipher": "The dated sheet and its numbered continuation carry two full pages of separated Polish syllable-like groups, without a continuous interlinear or marginal reading. The paper wrapper on scan 4 has a wax seal and a short external address in letters that also appears enciphered."
-    },
-    "prior_art": {
-     "decode": "Exact archive item ID and shelfmark were compared with locally indexed DECODE and archive/project sources. No same witness located. Earlier Ottoman correspondence under Stanisław Chomentowski uses three-digit groups and was checked as a distinct series.",
-     "tomokiyo": "Indexed searches with correspondent names, Wessel, 1771 and cipher reached no exact reading.",
-     "lasry": "Indexed searches with correspondent names, Wessel, 1771 and cipher reached no exact reading.",
-     "edition": "Pułaski associates 'Wieluński' in this correspondence with Antoni Morzkowski, especially pp. 52 and 417. Printed pp. 298–299 publish Morzkowski’s different 17 April 1771 dispatch, and p. 302 quotes one dated 27 April. Unit 162’s next two scans are a same-date but opposite-direction open letter from Wessel addressing 'Pana Wieluńskiego' and acknowledging his letter of 16 March, which is twelve days earlier than the dated cipher. The later outgoing replies concern other earlier incoming letters. No exact reading for the Preszów 27 March cipher was located.",
-     "literature": "Pułaski’s digitized Teki Teodora Wessla study was screened in full, including name variants and its OCR line breaks. The neighboring published items and their precise dates are recorded in the sweep README. General historical accounts of the Confederation surfaced no exact reading in targeted searches."
-    },
-    "key_check": "The extant numerical Chomentowski key from the 1713–1714 Porte correspondence has a different notation, date and route. The sibling unit 145 was reviewed in full, including outgoing instructions and letters; no key there. Pułaski p. 291 supplies a neighboring 8 February 1771 excerpt. On the possibly matching scan 8, isolated 'for' and 'Dre' could be pieces of fortecy and Drewitz, but reuniting adjacent tokens or reading alternate horizontal streams and simple vertical columns did not align a continuous published phrase. No mapping from the published excerpt was established or transferred to this witness. There is no established key connecting this letter with the February crib or with the letterform address on its wrapper.",
-    "duplicates": "The 6 December Polish cipher-notice sweep flagged this exact unit based on catalogue metadata but could not view the scans. No catalogue or leads ID or known solved equivalent appears. The present entry verifies and dates the cipher in that previous coverage prospect.",
-    "searches": [
-     {
-      "query": "Morzkowski / Wieluński Wessel 1771 szyfr cyfra cipher, precise date, shelfmark and archive unit",
-      "result": "Primary witness isolated. Earlier similar route or family name records were compared by date and reference."
-     },
-     {
-      "query": "Pułaski 1909 Teki Teodora Wessla, original manuscripts, printed p. 291 and pp. 296–301",
-      "result": "Published neighboring extracts by exact correspondent and date were checked. No matching reading found for the specific candidate."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo"
-  },
-  {
    "id": 4682,
    "counted": true,
    "year": 1805,
@@ -156522,184 +155939,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "asve"
-  },
-  {
-   "id": 4690,
-   "counted": true,
-   "title": "Roch Lasocki to Teodor Wessel, partly ciphered Pera dispatch of 3 October 1771",
-   "year": 1771,
-   "date": "3 October 1771",
-   "correspondents": "Roch Lasocki → Teodor Wessel",
-   "place": "Pera (Istanbul), Ottoman Empire",
-   "language": "Unspecified",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/138, no. 19, scans 96–100",
-   "folio_note": "Letter scans 96–100 (pencil pp. 95–99), cipher scans 98–99. Scan 96 reads '3. Października 1771. Z Pery z pod Stambułu' and No. 19. A substantial numerical insertion begins after six written lines of clear Polish on scan 98, occupies the rest of that page and continues through scan 99. Clear Polish resumes on scan 100 and the signed Lasocki closing marks the boundary.",
-   "cls": "C",
-   "status": "Original manuscript scan examined; a substantial unglossed numerical passage survives. No continuous published or manuscript reading was located in the checked sources.",
-   "why": "Dispatch from the Bar Confederation's agent in Pera to Crown Treasurer Teodor Wessel. The legible numbered groups can be compared with independently dated letters from the same correspondence.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "The substantial numbered text is well enough preserved for transcription. Clear diplomatic context and same-route comparative material survive. No matching key has been established.",
-   "source": "Łódź State Archives, Bartoszewicz family archive, Teki Wessla, unit 138, dispatch no. 19.",
-   "verify": "Transcribe the full numeric block in scan order and compare repeated numbers with the late-1771 Lasocki letters under a shared nomenclator hypothesis. Collate the separate 17 and 24 October clear versions for a potential crib.",
-   "links": [
-    {
-     "label": "Official archive unit",
-     "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537284"
-    },
-    {
-     "label": "Dated opening leaf",
-     "href": "https://photos.szukajwarchiwach.gov.pl/a2a8b254604b4ddbd394b896d9845004187b49cacf3f9cd04cdbb078b8284770_mid"
-    },
-    {
-     "label": "First cipher page",
-     "href": "https://photos.szukajwarchiwach.gov.pl/b08a86bc21f0a88d6f433da3956f8a2ebb428fdef5b7357a30aed0c33d4bd0fd_mid"
-    },
-    {
-     "label": "Last cipher page",
-     "href": "https://photos.szukajwarchiwach.gov.pl/80e228ebdcf00f9e408bc85f5f81cd691ba08ad64df5314d62e7576d53456762_mid"
-    },
-    {
-     "label": "Pułaski, Teki Teodora Wessla",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf"
-    },
-    {
-     "label": "Comparative Ogiński keys",
-     "href": "https://cyphersolver.com/oginski1772.html#05-the-polish-series-and-the-crib"
-    },
-    {
-     "label": "Polski Słownik Biograficzny, Roch Lasocki (in Pera 1771-74; KubaFracek, issue #2786)",
-     "href": "https://www.ipsb.nina.gov.pl/a/biografia/roch-lasocki-1741-1791-podkomorzy-sochaczewski-konfederat-barski"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/b08a86bc21f0a88d6f433da3956f8a2ebb428fdef5b7357a30aed0c33d4bd0fd_mid",
-     "extent": "Letter scans 96–100 (pencil pp. 95–99), cipher scans 98–99. Scan 96 reads '3. Października 1771. Z Pery z pod Stambułu' and No. 19. A substantial numerical insertion begins after six written lines of clear Polish on scan 98, occupies the rest of that page and continues through scan 99. Clear Polish resumes on scan 100 and the signed Lasocki closing marks the boundary.",
-     "cipher": "Multi-line, visibly unglossed integer groups, mostly three-digit, with a few shorter values. Among the first-line groups on scan 98 are 98, 762, 796, 226, 51, 709, 2, 314, 786, 357 and 452. The surrounding Polish has no interlinear numerical alignment. Cipher language remains uncertain."
-    },
-    "prior_art": {
-     "decode": "Exact date, name, unit ID 6537284 and current plus older archive references searched against the local catalogue, leads, solution notes and DECODE index. No same witness found.",
-     "tomokiyo": "Searches for Lasocki with precise date, Wessel, cipher and Pera found no exact reading.",
-     "lasry": "Searches for Lasocki with precise date, Wessel, cipher and Pera found no exact reading.",
-     "edition": "Pułaski, Teki Teodora Wessla (1909), was screened by Lasocki and specific dates using selective OCR and the relevant pages. Printed pp. 148–181 include earlier 1769–1770 letters; pp. 337–338 cite use of letters in other date contexts including 3 June 1772 and August–September 1771. The apparent 18 November p. 151 reference is 1769. No reading of this witness located. Independently dated contemporary clear insertions in the archive are catalogued separately.",
-     "literature": "Roch Lasocki's Polish Biographical Dictionary entry and historical study citations identify his Pera work. The Czartoryski Library catalogue includes Lasocki to Jacek Ogrodzki in 1774, a later route. Specific date and sender/recipient searches in Polish and French found no decipherment of this witness."
-    },
-    "key_check": "Actual tentative representative groups were substituted through the 1772–1774 Ogiński Polish and French tables, a different Vienna/court route. The contemporary Ogiński Polish table mapped 12 of 28 trial groups and the recovered French table mapped 10 of 28. The Polish values for the first 15 include the disjoint fragments cę, ą, ky, na, we, Hertzberg, zi and Tyniec; the French includes s-, 6, aise, mai, avantageux, appeller. Neither produces continuity. Six legible opening groups of the earlier same-route interlined French system on scan 67 (204, 34, 35, 11, 32, 404, reading 'la Porte') occurred zero times in the selected window; the earlier sample primarily uses two-digit letter groups. The available comparison did not recover a key for this witness. 17 and 24 October clear-path comparators remain to be tested systematically.",
-    "duplicates": "Separate locally clear September pages and October 17/24 clear insertions have different dates and manuscript numbers. No clear No. 19 counterpart found elsewhere on scans 1–154.",
-    "searches": [
-     {
-      "query": "\"Roch Lasocki\" Wessel 3 October 1771; corresponding date in Polish and French; 6537284; 39/592/0/1.4/138",
-      "result": "Distinct item confirmed in official scan and no matching reading found in known indexes or checked literature."
-     },
-     {
-      "query": "Pułaski 1909 correspondence, Lasocki dates and recipient; Czartoryski Lasocki catalogue",
-      "result": "Earlier Wessel excerpts and later Ogrodzki correspondence were not exact-item parallels."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo"
-  },
-  {
-   "id": 4691,
-   "counted": true,
-   "title": "Roch Lasocki to Teodor Wessel, partly ciphered Pera dispatch of 18 November 1771",
-   "year": 1771,
-   "date": "18 November 1771",
-   "correspondents": "Roch Lasocki → Teodor Wessel",
-   "place": "Pera (Istanbul), Ottoman Empire",
-   "language": "Unspecified",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/138, no. 23, scans 123–130",
-   "folio_note": "Letter scans 123–130 (pencil pp. 122–129), cipher scans 126–130. Scan 123 gives No. 23 and '18. Listopada 1771. Z Pery z pod Stambułu'. Unglossed numerical text begins below the open Polish writing on scan 126, occupies scans 127–129, and ends on scan 130 before the signed clear Polish closing.",
-   "cls": "C",
-   "status": "Original manuscript scan examined; a substantial unglossed numerical passage survives. No continuous published or manuscript reading was located in the checked sources.",
-   "why": "Dispatch from the Bar Confederation's agent in Pera to Crown Treasurer Teodor Wessel. The legible numbered groups can be compared with independently dated letters from the same correspondence.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "The substantial numbered text is well enough preserved for transcription. Clear diplomatic context and same-route comparative material survive. No matching key has been established.",
-   "source": "Łódź State Archives, Bartoszewicz family archive, Teki Wessla, unit 138, dispatch no. 23.",
-   "verify": "Transcribe the full numeric block in scan order and compare repeated numbers with the late-1771 Lasocki letters under a shared nomenclator hypothesis. Collate the separate 17 and 24 October clear versions for a potential crib.",
-   "links": [
-    {
-     "label": "Official archive unit",
-     "href": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537284"
-    },
-    {
-     "label": "Dated opening leaf",
-     "href": "https://photos.szukajwarchiwach.gov.pl/cdd20d12be803ea5f523260b888c17891e987019835ba03c49cb639494dd7207_mid"
-    },
-    {
-     "label": "First cipher page",
-     "href": "https://photos.szukajwarchiwach.gov.pl/a82c12b99f06ed455f866247ac9532a394504ec2827abdb432f3c1ad209b286b_mid"
-    },
-    {
-     "label": "Last cipher page",
-     "href": "https://photos.szukajwarchiwach.gov.pl/e0161bbb99fcf626bdfd99b56d3865350716dad9deee96cae887ec4c469042b9_mid"
-    },
-    {
-     "label": "Pułaski, Teki Teodora Wessla",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf"
-    },
-    {
-     "label": "Comparative Ogiński keys",
-     "href": "https://cyphersolver.com/oginski1772.html#05-the-polish-series-and-the-crib"
-    },
-    {
-     "label": "Polski Słownik Biograficzny, Roch Lasocki (in Pera 1771-74; KubaFracek, issue #2786)",
-     "href": "https://www.ipsb.nina.gov.pl/a/biografia/roch-lasocki-1741-1791-podkomorzy-sochaczewski-konfederat-barski"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/a82c12b99f06ed455f866247ac9532a394504ec2827abdb432f3c1ad209b286b_mid",
-     "extent": "Letter scans 123–130 (pencil pp. 122–129), cipher scans 126–130. Scan 123 gives No. 23 and '18. Listopada 1771. Z Pery z pod Stambułu'. Unglossed numerical text begins below the open Polish writing on scan 126, occupies scans 127–129, and ends on scan 130 before the signed clear Polish closing.",
-     "cipher": "An extended, visibly unglossed block of mostly two- and three-digit groups, mostly three digits, with roughly four written pages of ciphertext. The first line on scan 126 begins 453, 351, 62, 580, 198, 772, 156, 448, 555, 762, 51. The open Polish narrative earlier in the dispatch is physically separate; cipher language remains uncertain."
-    },
-    "prior_art": {
-     "decode": "Exact date, name, unit ID 6537284 and current plus older archive references searched against the local catalogue, leads, solution notes and DECODE index. No same witness found.",
-     "tomokiyo": "Searches for Lasocki with precise date, Wessel, cipher and Pera found no exact reading.",
-     "lasry": "Searches for Lasocki with precise date, Wessel, cipher and Pera found no exact reading.",
-     "edition": "Pułaski, Teki Teodora Wessla (1909), was screened by Lasocki and specific dates using selective OCR and the relevant pages. Printed pp. 148–181 include earlier 1769–1770 letters; pp. 337–338 cite use of letters in other date contexts including 3 June 1772 and August–September 1771. The apparent 18 November p. 151 reference is 1769. No reading of this witness located. Independently dated contemporary clear insertions in the archive are catalogued separately.",
-     "literature": "Roch Lasocki's Polish Biographical Dictionary entry and historical study citations identify his Pera work. The Czartoryski Library catalogue includes Lasocki to Jacek Ogrodzki in 1774, a later route. Specific date and sender/recipient searches in Polish and French found no decipherment of this witness."
-    },
-    "key_check": "Actual tentative representative groups were substituted through the 1772–1774 Ogiński Polish and French tables, a different Vienna/court route. The contemporary Ogiński Polish table mapped 15 of 31 trial groups and the recovered French table mapped 13 of 31. The Polish row begins wę, me, e, then gaps, Lanckorona, ą and syllables; the French yields e.g. 7, u-, vu, mu-, 3, s-, quatorze, vingt and appui. Neither produces continuity. Six legible opening groups of the earlier same-route interlined French system on scan 67 (204, 34, 35, 11, 32, 404, reading 'la Porte') occurred zero times in the selected window; the earlier sample primarily uses two-digit letter groups. The available comparison did not recover a key for this witness. 17 and 24 October clear-path comparators remain to be tested systematically.",
-    "duplicates": "No. 22 of 4 November closes on scan 122 and No. 24 of 3 December starts on scan 131. No clear No. 23 counterpart found elsewhere on scans 1–154. Pułaski's printed 18 November letter is from 1769.",
-    "searches": [
-     {
-      "query": "\"Roch Lasocki\" Wessel 18 November 1771; corresponding date in Polish and French; 6537284; 39/592/0/1.4/138",
-      "result": "Distinct item confirmed in official scan and no matching reading found in known indexes or checked literature."
-     },
-     {
-      "query": "Pułaski 1909 correspondence, Lasocki dates and recipient; Czartoryski Lasocki catalogue",
-      "result": "Earlier Wessel excerpts and later Ogrodzki correspondence were not exact-item parallels."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo"
   },
   {
    "id": 4692,
@@ -173122,278 +172361,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 4937,
-   "counted": true,
-   "year": 1771,
-   "date": "1771-02-27",
-   "title": "Antoni Piasecki to Teodor Wessel, grouped-letter cipher of 27 February 1771",
-   "correspondents": "Antoni Pierzchała Piasecki to Teodor Wessel",
-   "place": "Eperies (Preszów, now Prešov, Slovakia)",
-   "language": "Polish, from surrounding clear text and recognizable fragments within the cipher",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/154, p. 4",
-   "folio_note": "20 rows of disjoint letter groups on the whole body of one sheet, headed Nº 12 and separately dated 27 February 1771 in Eperies. It comes after a signed clear letter, and the next sheet opens a newly dated plain letter with a salutation.",
-   "cls": "B",
-   "status": "The archive notes encoded letters in this file. Official scans show this discrete dated cipher body. No matching cleartext is visible in the volume and no exact published reading was identified.",
-   "why": "A substantially enciphered letter in the Bar Confederation’s internal correspondence, with two close cipher comparators from the same sender and clear signed letters for language and attribution.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Substantial readable groups and comparative dated material survive. The route-specific cipher rule has yet to be confirmed.",
-   "verify": "Transcribe the groups by physical baseline and honor interlinear corrections or additions. Compare the February and March examples and the similar-format Wessel letters of Chomentowski, catalogue nos. 4679–4680. Check for parallel copies in the Piasecki materials at Ossolineum and match any published excerpt by date and phrase.",
-   "source": "Archiwum Państwowe w Łodzi, archival item 6537302, with dated digitized Piasecki letters and a catalogue note identifying cipher content.",
-   "links": [
-    {
-     "label": "Official finding aid and scan viewer",
-     "href": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/6537302"
-    },
-    {
-     "label": "Official cipher scan 5",
-     "href": "https://photos.szukajwarchiwach.gov.pl/18405ee59b3e5558bc2e42f88754aee44e702dba41ff107d2145b90e21a32619_max"
-    },
-    {
-     "label": "Official neighboring, separately dated clear witness",
-     "href": "https://photos.szukajwarchiwach.gov.pl/4f7628d75dcc1023a8bdf59e567121fb3cf005818d14612c45d75fe59a7828ee_max"
-    },
-    {
-     "label": "Polski Słownik Biograficzny, Antoni Piasecki",
-     "href": "https://www.ipsb.nina.gov.pl/a/biografia/antoni-piasecki-ur-ok-1730-konsyliarz-krakowski-konfederacji-barskiej"
-    },
-    {
-     "label": "Pułaski, Teki Teodora Wessla",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf"
-    },
-    {
-     "label": "Konopczyński, Kazimierz Pułaski",
-     "href": "https://bc.radom.pl/Content/46307/PU-758.pdf#page=98"
-    }
-   ],
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/18405ee59b3e5558bc2e42f88754aee44e702dba41ff107d2145b90e21a32619_max",
-     "extent": "20 rows of disjoint letter groups on the whole body of one sheet, headed Nº 12 and separately dated 27 February 1771 in Eperies. It comes after a signed clear letter, and the next sheet opens a newly dated plain letter with a salutation.",
-     "cipher": "Roughly 20 rows of short, irregular alphabetic clusters. The unspaced pieces of recognizably Polish words alternate with apparent nulls or disconnected fragments. The margin has what appears to be the writer's abbreviated autograph. Full-resolution official image derivatives were inspected. No continuous plaintext gloss accompanies the passage."
-    },
-    "prior_art": {
-     "decode": "The project duplicate checker and indexed DECODE name and shelfmark searches returned no record for the exact call number, Piasecki or the digitized item identifier. Searches on the live Cyphersolver site did not identify the sender or shelfmark.",
-     "tomokiyo": "Targeted Cryptiana searches did not identify a published reading or table for the Piasecki–Wessel route.",
-     "lasry": "Lasry, HistoCrypt and Cryptologia searches by both correspondents or exact archive code yielded no exact reading.",
-     "edition": "The full searchable texts of Pułaski's 1909 Teki Teodora Wessla (430 PDF pages) and Konopczyński's Kazimierz Pułaski (470 PDF pages) were searched and Piasecki hits read in context. Pułaski quotes Piasecki on 17 April. Konopczyński cites Piasecki and Morzkowski of 13 March, and quotes or references April and November letters. No matching quotation, transcription or date was found for this cipher witness.",
-     "literature": "Szczygielski identifies Piasecki as a close correspondent of Wessel and names both Łódź and Ossolineum holdings. The Ossolineum manuscript comparators cited in his bibliography were not inspected directly."
-    },
-    "key_check": "No key or readable copy is attached to the surveyed witness. The groups suggest a rearrangement of variable-length Polish fragments, but the method remains unproven. A partly similar Chomentowski group format occurs in separate Wessel letters, whose original key is likewise unverified.",
-    "duplicates": "The exact archive number, shelfmark, sender and sender variant yielded no project hit. Its distinct date and physical boundaries distinguish it from the other Piasecki ciphertexts and from previously catalogued Chomentowski or Lasocki letters.",
-    "searches": [
-     {
-      "query": "\"Piasecki\" \"Wessla\" \"27 February 1771\" OR \"39/592/0/1.4/154\"",
-      "result": "Official item located. No exact prior publication located in indexed searches."
-     },
-     {
-      "query": "Antoni Pierzchała Piasecki 'Teki Wessla' 268 cipher Pułaski Konopczyński",
-      "result": "Biography cites old shelfmark 268. Scholarly books include nearby Piasecki correspondence; exact witness checked separately."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo"
-  },
-  {
-   "id": 4938,
-   "counted": true,
-   "year": 1771,
-   "date": "1771-03-13",
-   "title": "Antoni Piasecki to Teodor Wessel, grouped-letter cipher of 13 March 1771",
-   "correspondents": "Antoni Pierzchała Piasecki to Teodor Wessel",
-   "place": "Eperies (Preszów, now Prešov, Slovakia)",
-   "language": "Polish, from surrounding clear text and recognizable fragments within the cipher",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/154, pp. 9–10",
-   "folio_note": "A dated new header marked Nº 15 precedes some 20 cipher rows on scan 10. The next numbered page continues for nine rows and closes with an apparent subscription. A new salutation and different date follow on scan 12.",
-   "cls": "B",
-   "status": "Official scans show the dated ciphertext. Konopczyński possibly cites the same dispatch in a footnote and supplies political context, but no running plaintext of this passage was found. Update 22 Dec 2026 (PR #2988): the current transcription is v27 in targets/piasecki1771 (19 cells changed from v26d); decoded, not read.",
-   "why": "A substantially enciphered letter in the Bar Confederation’s internal correspondence, with two close cipher comparators from the same sender and clear signed letters for language and attribution.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Substantial readable groups and comparative dated material survive. The route-specific cipher rule has yet to be confirmed.",
-   "verify": "Transcribe the groups by physical baseline and honor interlinear corrections or additions. Compare the February and March examples and the similar-format Wessel letters of Chomentowski, catalogue nos. 4679–4680. Check for parallel copies in the Piasecki materials at Ossolineum and match any published excerpt by date and phrase. Test the possible subject context in Konopczyński p. 229 n. 4 without assuming the note derives from this exact witness.",
-   "source": "Archiwum Państwowe w Łodzi, archival item 6537302, with dated digitized Piasecki letters and a catalogue note identifying cipher content.",
-   "links": [
-    {
-     "label": "Official finding aid and scan viewer",
-     "href": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/6537302"
-    },
-    {
-     "label": "Official cipher scan 10",
-     "href": "https://photos.szukajwarchiwach.gov.pl/aef531c2afec83239495f76bce12f3842c3a016a34ff3d765c2c4d4fa01b50d4_max"
-    },
-    {
-     "label": "Official cipher scan 11",
-     "href": "https://photos.szukajwarchiwach.gov.pl/537c47eeb4d05c238dd22f0d3bd54da99325323d5d3980b5b7a03f210efd3036_max"
-    },
-    {
-     "label": "Official neighboring, separately dated clear witness",
-     "href": "https://photos.szukajwarchiwach.gov.pl/58c58bf075ae97bba4018dbea70e9fcb760770daa5ea972b3a2954cdce22517d_max"
-    },
-    {
-     "label": "Polski Słownik Biograficzny, Antoni Piasecki",
-     "href": "https://www.ipsb.nina.gov.pl/a/biografia/antoni-piasecki-ur-ok-1730-konsyliarz-krakowski-konfederacji-barskiej"
-    },
-    {
-     "label": "Pułaski, Teki Teodora Wessla",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf"
-    },
-    {
-     "label": "Konopczyński, Kazimierz Pułaski",
-     "href": "https://bc.radom.pl/Content/46307/PU-758.pdf#page=98"
-    },
-    {
-     "label": "Konopczyński, p. 229 n. 4, possible citation of this dispatch",
-     "href": "https://bc.radom.pl/Content/46307/PU-758.pdf#page=263"
-    }
-   ],
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/aef531c2afec83239495f76bce12f3842c3a016a34ff3d765c2c4d4fa01b50d4_max and https://photos.szukajwarchiwach.gov.pl/537c47eeb4d05c238dd22f0d3bd54da99325323d5d3980b5b7a03f210efd3036_max",
-     "extent": "A dated new header marked Nº 15 precedes some 20 cipher rows on scan 10. The next numbered page continues for nine rows and closes with an apparent subscription. A new salutation and different date follow on scan 12.",
-     "cipher": "Almost 30 lines across two manuscript pages in the same short alphabetic group format. Some Polish fragments are intact within the apparent mix, and the title/address and partial closing are distinct from the cipher body. Full-resolution official image derivatives were inspected. No continuous plaintext gloss accompanies the passage."
-    },
-    "prior_art": {
-     "decode": "The project duplicate checker and indexed DECODE name and shelfmark searches returned no record for the exact call number, Piasecki or the digitized item identifier. Searches on the live Cyphersolver site did not identify the sender or shelfmark.",
-     "tomokiyo": "Targeted Cryptiana searches did not identify a published reading or table for the Piasecki–Wessel route.",
-     "lasry": "Lasry, HistoCrypt and Cryptologia searches by both correspondents or exact archive code yielded no exact reading.",
-     "edition": "The full searchable texts of Pułaski's 1909 Teki Teodora Wessla (430 PDF pages) and Konopczyński's Kazimierz Pułaski (470 PDF pages) were searched and Piasecki hits read in context. Konopczyński p. 229 n. 4 specifically cites Piasecki and Morzkowski to Wessel on 13 March from Bartoszewicz, and paraphrases the surrounding political dispute. The publication supplies neither continuous plaintext nor a folio match, so it may be a secondary notice of this exact dispatch. Pułaski quotes Piasecki of 17 April, a different date.",
-     "literature": "Szczygielski identifies Piasecki as a close correspondent of Wessel and names both Łódź and Ossolineum holdings. The Ossolineum manuscript comparators cited in his bibliography were not inspected directly."
-    },
-    "key_check": "No key or readable copy is attached to the surveyed witness. The groups suggest a rearrangement of variable-length Polish fragments, but the method remains unproven. A partly similar Chomentowski group format occurs in separate Wessel letters, whose original key is likewise unverified.",
-    "duplicates": "The exact archive number, shelfmark, sender and sender variant yielded no project hit. Its distinct date and physical boundaries distinguish it from the other Piasecki ciphertexts and from previously catalogued Chomentowski or Lasocki letters.",
-    "searches": [
-     {
-      "query": "\"Piasecki\" \"Wessla\" \"13 March 1771\" OR \"39/592/0/1.4/154\"",
-      "result": "Official item located. No exact prior publication located in indexed searches."
-     },
-     {
-      "query": "Antoni Pierzchała Piasecki 'Teki Wessla' 268 cipher Pułaski Konopczyński",
-      "result": "Biography cites old shelfmark 268. Scholarly books include nearby Piasecki correspondence; exact witness checked separately."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo",
-   "reserved": {
-    "by": "KubaFracek",
-    "since": "2026-12-18",
-    "until": "2027-01-01",
-    "kind": "claim"
-   }
-  },
-  {
-   "id": 4939,
-   "counted": true,
-   "year": 1771,
-   "date": "1771-03-19",
-   "title": "Antoni Piasecki to Teodor Wessel, grouped-letter cipher of 19 March 1771",
-   "correspondents": "Antoni Pierzchała Piasecki to Teodor Wessel",
-   "place": "Eperies (Preszów, now Prešov, Slovakia)",
-   "language": "Polish, from surrounding clear text and recognizable fragments within the cipher",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/154, p. 15",
-   "folio_note": "A one-page separately dated cipher witness, extending about 20 rows on numbered p. 15. Scan 15 ends the preceding plain item with a signature, and scan 17 begins a clear letter on 28 March.",
-   "cls": "B",
-   "status": "The archive notes encoded letters in this file. Official scans show this discrete dated cipher body. No matching cleartext is visible in the volume and no exact published reading was identified.",
-   "why": "A substantially enciphered letter in the Bar Confederation’s internal correspondence, with two close cipher comparators from the same sender and clear signed letters for language and attribution.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Substantial readable groups and comparative dated material survive. The route-specific cipher rule has yet to be confirmed.",
-   "verify": "Transcribe the groups by physical baseline and honor interlinear corrections or additions. Compare the February and March examples and the similar-format Wessel letters of Chomentowski, catalogue nos. 4679–4680. Check for parallel copies in the Piasecki materials at Ossolineum and match any published excerpt by date and phrase.",
-   "source": "Archiwum Państwowe w Łodzi, archival item 6537302, with dated digitized Piasecki letters and a catalogue note identifying cipher content.",
-   "links": [
-    {
-     "label": "Official finding aid and scan viewer",
-     "href": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/6537302"
-    },
-    {
-     "label": "Official cipher scan 16",
-     "href": "https://photos.szukajwarchiwach.gov.pl/db9a9b06d054baa781eced38c38fb24209f92496664558e7b30a59721b5f091e_max"
-    },
-    {
-     "label": "Official neighboring, separately dated clear witness",
-     "href": "https://photos.szukajwarchiwach.gov.pl/30e07fcebe2cd694a0faad710c32d4ba677660a2b7a0dc4d90929712df262663_max"
-    },
-    {
-     "label": "Polski Słownik Biograficzny, Antoni Piasecki",
-     "href": "https://www.ipsb.nina.gov.pl/a/biografia/antoni-piasecki-ur-ok-1730-konsyliarz-krakowski-konfederacji-barskiej"
-    },
-    {
-     "label": "Pułaski, Teki Teodora Wessla",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf"
-    },
-    {
-     "label": "Konopczyński, Kazimierz Pułaski",
-     "href": "https://bc.radom.pl/Content/46307/PU-758.pdf#page=98"
-    }
-   ],
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/db9a9b06d054baa781eced38c38fb24209f92496664558e7b30a59721b5f091e_max",
-     "extent": "A one-page separately dated cipher witness, extending about 20 rows on numbered p. 15. Scan 15 ends the preceding plain item with a signature, and scan 17 begins a clear letter on 28 March.",
-     "cipher": "The entire main text is broken into scattered, sometimes overwritten or interlineated letter groups, matching the general graphic convention of the February and 13 March Piasecki sheets. Full-resolution official image derivatives were inspected. No continuous plaintext gloss accompanies the passage."
-    },
-    "prior_art": {
-     "decode": "The project duplicate checker and indexed DECODE name and shelfmark searches returned no record for the exact call number, Piasecki or the digitized item identifier. Searches on the live Cyphersolver site did not identify the sender or shelfmark.",
-     "tomokiyo": "Targeted Cryptiana searches did not identify a published reading or table for the Piasecki–Wessel route.",
-     "lasry": "Lasry, HistoCrypt and Cryptologia searches by both correspondents or exact archive code yielded no exact reading.",
-     "edition": "The full searchable texts of Pułaski's 1909 Teki Teodora Wessla (430 PDF pages) and Konopczyński's Kazimierz Pułaski (470 PDF pages) were searched and Piasecki hits read in context. Pułaski quotes Piasecki on 17 April. Konopczyński cites Piasecki and Morzkowski of 13 March, and quotes or references April and November letters. No matching quotation, transcription or date was found for this cipher witness.",
-     "literature": "Szczygielski identifies Piasecki as a close correspondent of Wessel and names both Łódź and Ossolineum holdings. The Ossolineum manuscript comparators cited in his bibliography were not inspected directly."
-    },
-    "key_check": "No key or readable copy is attached to the surveyed witness. The groups suggest a rearrangement of variable-length Polish fragments, but the method remains unproven. A partly similar Chomentowski group format occurs in separate Wessel letters, whose original key is likewise unverified.",
-    "duplicates": "The exact archive number, shelfmark, sender and sender variant yielded no project hit. Its distinct date and physical boundaries distinguish it from the other Piasecki ciphertexts and from previously catalogued Chomentowski or Lasocki letters.",
-    "searches": [
-     {
-      "query": "\"Piasecki\" \"Wessla\" \"19 March 1771\" OR \"39/592/0/1.4/154\"",
-      "result": "Official item located. No exact prior publication located in indexed searches."
-     },
-     {
-      "query": "Antoni Pierzchała Piasecki 'Teki Wessla' 268 cipher Pułaski Konopczyński",
-      "result": "Biography cites old shelfmark 268. Scholarly books include nearby Piasecki correspondence; exact witness checked separately."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo"
-  },
-  {
    "id": 4940,
    "counted": true,
    "year": 1942,
@@ -176180,205 +175147,6 @@
    },
    "ark": "",
    "scored": "vetted"
-  },
-  {
-   "id": 4980,
-   "counted": true,
-   "year": 1771,
-   "date": "1771-04-27",
-   "title": "Antoni Pierzchała Piasecki to Teodor Wessel, 27 April 1771 cipher dispatch",
-   "correspondents": "Antoni Pierzchała Piasecki to Teodor Wessel",
-   "place": "Preszów (now Prešov, Slovakia), from the first dated header",
-   "language": "Polish",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/163, pp. 1–5",
-   "folio_note": "Cipher fills numbered pp. 1–2 and most of p. 3 before a Polish closing signed Pierzchała. A separately headed same-date page numbered 4 continues with a similar cipher body. Page 5 contains a short clear note and p. 6 a sealed address to Wessel. Counted as one dispatch pending identification of the same-date enclosure.",
-   "cls": "B",
-   "status": "A dated and signed dispatch with a possible same-date enclosure survives in official scans. No continuous published decipherment was located. A nearby published excerpt is dated 28 April. Update 22 Dec 2026 (PR #2988): the current transcription is v27 in targets/piasecki1771 (19 cells changed from v26d); decoded, not read.",
-   "why": "A long signed dispatch with sealed address, a second same-date cipher body, and three February and March comparators from the sender.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "The official scans provide many discrete groups and neighboring comparative material. The specific cipher key remains unverified.",
-   "verify": "Transcribe the dated body separately from the possible enclosure and compare with the February and March cases in unit 154. Test the short printed excerpt from the nominally different date as a potential crib.",
-   "source": "Digitized archival unit 6537312, Archiwum Państwowe w Łodzi.",
-   "links": [
-    {
-     "label": "Official archive unit and viewer",
-     "href": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/6537312?refererPlid=20136"
-    },
-    {
-     "label": "Official archive scan 2",
-     "href": "https://photos.szukajwarchiwach.gov.pl/0c584118aac7c9210a355be0d0a89bd932d94e61fad9561c616b10cd198cf6dc_max"
-    },
-    {
-     "label": "Official archive scan 3",
-     "href": "https://photos.szukajwarchiwach.gov.pl/d3a66bff3e9cc9aeab26d9a394a10e2e34193912e651d946a4426f67bc786a37_max"
-    },
-    {
-     "label": "Official archive scan 4",
-     "href": "https://photos.szukajwarchiwach.gov.pl/2889bf03c4953ec1d8c1da09a2630c7a68b30e191a0e1f122b160368ad1c3f78_max"
-    },
-    {
-     "label": "Official archive scan 5",
-     "href": "https://photos.szukajwarchiwach.gov.pl/3331b3658a450c56afc12a7277cd0d8431e887e4f6c5ed9c2c35d3f8fb9e5f2e_max"
-    },
-    {
-     "label": "Official archive scan 7",
-     "href": "https://photos.szukajwarchiwach.gov.pl/318b6da065ec7e86d6b1d24c2a39fc2827bef6d8dd03012253c231f02948989f_max"
-    },
-    {
-     "label": "Konopczyński, nearby Piasecki excerpt dated 28 April",
-     "href": "https://bc.radom.pl/Content/46307/PU-758.pdf#page=102"
-    },
-    {
-     "label": "Polski Słownik Biograficzny, Antoni Piasecki (also cited in 4937-4939; KubaFracek, issue #2786)",
-     "href": "https://www.ipsb.nina.gov.pl/a/biografia/antoni-piasecki-ur-ok-1730-konsyliarz-krakowski-konfederacji-barskiej"
-    }
-   ],
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/0c584118aac7c9210a355be0d0a89bd932d94e61fad9561c616b10cd198cf6dc_max and https://photos.szukajwarchiwach.gov.pl/d3a66bff3e9cc9aeab26d9a394a10e2e34193912e651d946a4426f67bc786a37_max and https://photos.szukajwarchiwach.gov.pl/2889bf03c4953ec1d8c1da09a2630c7a68b30e191a0e1f122b160368ad1c3f78_max and https://photos.szukajwarchiwach.gov.pl/3331b3658a450c56afc12a7277cd0d8431e887e4f6c5ed9c2c35d3f8fb9e5f2e_max and https://photos.szukajwarchiwach.gov.pl/318b6da065ec7e86d6b1d24c2a39fc2827bef6d8dd03012253c231f02948989f_max",
-     "extent": "Cipher fills numbered pp. 1–2 and most of p. 3 before a Polish closing signed Pierzchała. A separately headed same-date page numbered 4 continues with a similar cipher body. Page 5 contains a short clear note and p. 6 a sealed address to Wessel. Counted as one dispatch pending identification of the same-date enclosure.",
-     "cipher": "About 50 lines of variable-length alphabetic groups on pp. 1–3 before a normal Polish closing, and about 20 more cipher lines on p. 4. Both headers appear to read 27 April 1771. No running gloss is visible."
-    },
-    "prior_art": {
-     "decode": "Exact archive call number and identifier yielded no duplicate in the local checker or indexed DECODE searches. Exact and name-based searches of the live site did not surface this witness.",
-     "tomokiyo": "Indexed Cryptiana searches by Wessel, cipher and date returned no corresponding text.",
-     "lasry": "Indexed historical cryptanalysis searches on Wessel cipher and the specific attribution yielded no related solution.",
-     "edition": "Complete searchable Pułaski and Konopczyński texts were screened and hits checked in context. Konopczyński prints an excerpt from a Piasecki–Wessel letter he dates 28 April from BOK (PDF p. 102). Both original headings here appear to read 27 April. A date variant remains possible, and the quoted excerpt is limited. Pułaski quotes Piasecki from 17 April, a different date.",
-     "literature": "Konopczyński's cited letter is dated one day later, and the letter from 17 April in Pułaski is also in this correspondence. The author also used Pierzchała and is identified under this surname by the Polish biographical dictionary."
-    },
-    "key_check": "The other Piasecki–Wessel alphabetic groups and roughly similar Chomentowski–Wessel comparison have no independently verified key. No table or continuous plaintext accompanies the dispatch.",
-    "duplicates": "Exact archive unit and identifier currently had no project entry. Three same-sender cases in unit 154 have distinct dates. The two cipher runs here have the same stated date and are treated as one dispatch. 20 Dec 2026: same writer as catalogue 4937-4939 (Antoni Piasecki; the iPSB biography indexes Piasecki and Pierzchała Piasecki together and names his correspondence in the Bartoszewicz collection; KubaFracek, issue #2786); kept as separate dispatches, the name as written in each source.",
-    "searches": [
-     {
-      "query": "\"Piasecki\" \"27 kwietnia 1771\" \"Wessla\" OR \"39/592/0/1.4/163\"",
-      "result": "No exact published reading surfaced. A printed excerpt belongs to the named writer and is published with a date one day later."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo",
-   "reserved": {
-    "by": "KubaFracek",
-    "since": "2026-12-18",
-    "until": "2027-01-01",
-    "kind": "claim"
-   }
-  },
-  {
-   "id": 4981,
-   "counted": true,
-   "year": 1771,
-   "date": "1771-03-24",
-   "title": "Probably Teodor Wessel, six geometric cipher articles of 24 March 1771",
-   "correspondents": "Probably Teodor Wessel to an unidentified correspondent. The neighboring April reply addresses the Lord Treasurer.",
-   "place": "Bar Confederation correspondence, place of dispatch unconfirmed",
-   "language": "Polish probable",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/142, scans 26–29 left columns",
-   "folio_note": "The left column of four contiguous scans contains six numbered articles with a clear header dated 24 March 1771, and signature initials resembling T. W. P. W. K. The independently dated 10 April reply at right repeats the numbers with Ad headings and contains interlinear deciphering of its own sign lines.",
-   "cls": "B",
-   "status": "29 Dec 2026 (issue #4820, Krzysztof Atlasiewicz): read in part, 199 of 252 words (targets/wessel1771); a clear draft of 23 March 1771 is in unit 157, scans 44-46 (draft-1771-03-23.md). Six cipher sections survive without a continuous gloss. The archive preserves a separately dated April reply with a continuous decipherment of its own different text. No published reading of the March message was located.",
-   "why": "Extensive geometric ciphertext with aligned adjacent ciphertext and plaintext for the other correspondent’s closely related reply, permitting symbol-by-symbol comparison.",
-   "importance": 3,
-   "solvability": 5,
-   "difficulty": 2,
-   "score_note": "The official scans provide many discrete groups and neighboring comparative material. The specific cipher key remains unverified.",
-   "verify": "Align the separately dated April glosses with their signs and compare the glossed Dresden letter of 13 May. Test the resulting symbol inventory against the six left-column questions without assuming that the two correspondents used an identical alphabet.",
-   "source": "Digitized archival unit 6537289, Archiwum Państwowe w Łodzi.",
-   "links": [
-    {
-     "label": "Official archive unit and viewer",
-     "href": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/6537289?refererPlid=20136"
-    },
-    {
-     "label": "Official archive scan 26",
-     "href": "https://photos.szukajwarchiwach.gov.pl/e4a9a8f92d61d1bec9cdafe87f7d064c4a89927b98d562fd00f0470ee329be94_max"
-    },
-    {
-     "label": "Official archive scan 27",
-     "href": "https://photos.szukajwarchiwach.gov.pl/6ef9f3b77dbdfa14b4c7042dcc7128634b5553e6ce46dea1370ba5a3e86fccca_max"
-    },
-    {
-     "label": "Official archive scan 28",
-     "href": "https://photos.szukajwarchiwach.gov.pl/f76ed07cb22438486ec4bac5be5802d3b7ff9418c7aa3f678fb1b1ca95adca2f_max"
-    },
-    {
-     "label": "Official archive scan 29",
-     "href": "https://photos.szukajwarchiwach.gov.pl/acf38bb9b20a502996d836fa8e5630f4992bd3cf25cb62c1bbef39d094c9b33c_max"
-    },
-    {
-     "label": "Official archive scan 35",
-     "href": "https://photos.szukajwarchiwach.gov.pl/fa633ba434c0dcb51b16a50499681570087a33f3f2a6edfe27b187819473fb45_max"
-    },
-    {
-     "label": "Official archive scan 36",
-     "href": "https://photos.szukajwarchiwach.gov.pl/47eeb4e4dd2c6aca30f1b11ee0fe34c9ec7cdc1a7329aaca891d99e90a617703_max"
-    },
-    {
-     "label": "Official archive scan 37",
-     "href": "https://photos.szukajwarchiwach.gov.pl/83c1f38491d588d98b4f67ff716ab250a0cd2a4e4ee8da3eb7e7bda88b1d4bc8_max"
-    },
-    {
-     "label": "Pułaski, other Wessel correspondence",
-     "href": "https://bc.radom.pl/Content/44376/PU-352.pdf#page=303"
-    }
-   ],
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://photos.szukajwarchiwach.gov.pl/e4a9a8f92d61d1bec9cdafe87f7d064c4a89927b98d562fd00f0470ee329be94_max and https://photos.szukajwarchiwach.gov.pl/6ef9f3b77dbdfa14b4c7042dcc7128634b5553e6ce46dea1370ba5a3e86fccca_max and https://photos.szukajwarchiwach.gov.pl/f76ed07cb22438486ec4bac5be5802d3b7ff9418c7aa3f678fb1b1ca95adca2f_max and https://photos.szukajwarchiwach.gov.pl/acf38bb9b20a502996d836fa8e5630f4992bd3cf25cb62c1bbef39d094c9b33c_max and https://photos.szukajwarchiwach.gov.pl/fa633ba434c0dcb51b16a50499681570087a33f3f2a6edfe27b187819473fb45_max and https://photos.szukajwarchiwach.gov.pl/47eeb4e4dd2c6aca30f1b11ee0fe34c9ec7cdc1a7329aaca891d99e90a617703_max and https://photos.szukajwarchiwach.gov.pl/83c1f38491d588d98b4f67ff716ab250a0cd2a4e4ee8da3eb7e7bda88b1d4bc8_max",
-     "extent": "The left column of four contiguous scans contains six numbered articles with a clear header dated 24 March 1771, and signature initials resembling T. W. P. W. K. The independently dated 10 April reply at right repeats the numbers with Ad headings and contains interlinear deciphering of its own sign lines.",
-     "cipher": "Angular signs with rotations, dots and regular spacing across approximately 60 lines. The left questions lack running glosses, though a handful of faint local marks may be reading notes. Closely resembling geometric signs in the separate right answers have legible running glosses."
-    },
-    "prior_art": {
-     "decode": "Exact archive call number and identifier yielded no duplicate in the local checker or indexed DECODE searches. Exact and name-based searches of the live site did not surface this witness.",
-     "tomokiyo": "Indexed Cryptiana searches by Wessel, cipher and date returned no corresponding text.",
-     "lasry": "Indexed historical cryptanalysis searches on Wessel cipher and the specific attribution yielded no related solution.",
-     "edition": "Pułaski’s Teki Teodora Wessla and Konopczyński’s Kazimierz Pułaski discuss the network around Wessel, including Dumouriez and the relevant early-1771 debates. No edition of the 24 March cipher articles identified by date or opening was found.",
-     "literature": "The April responder mentions Chreptowicz and Dumouriez. The signature initials at left fit Teodor Wessel’s name and office of Grand Crown Treasurer. Attribution is provisional."
-    },
-    "key_check": "No written key found. The same presentation and similar angular symbols in the 10 April reply provide an extensive potential crib. Another independent interlinearly deciphered sample from Dresden, 13 May, is on scans 35–37. The reply is a separate text, and its alphabet has not been verified against the March text.",
-    "duplicates": "Exact archive unit and identifier currently had no project entry. Six numbered sections from 24 March form one message. The separately dated and glossed April reply and May letter were excluded.",
-    "searches": [
-     {
-      "query": "\"6537289\" \"39/592/0/1.4/142\" OR \"24 marca 1771\" Wessla szyfr",
-      "result": "No exact reading of the left column surfaced. Distinct right-column answers already have continuous contemporary glosses."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "aplo",
-   "reserved": {
-    "by": "Brice Dudout",
-    "since": "2026-12-09",
-    "until": "2026-12-23",
-    "kind": "claim"
-   },
-   "outcome": "attempted, open: deciphered in part (targets/wessel1771, in progress)",
-   "known": "195 of 252 words certain (77.4%) with a key recovered from adjacent plaintext (Brice Dudout, PR #3287, 23 Dec 2026); the word korczyńskiemi in article 6 is Jakub Frąckiewicz's (issue #2693) and is marked restored.",
-   "open": "47 probable and 10 restored words."
   },
   {
    "id": 4982,
@@ -297804,72 +296572,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified"
-  },
-  {
-   "id": 7190,
-   "counted": true,
-   "year": 1906,
-   "date": "1906-06-26",
-   "title": "Cipher postcard to A. Galvet, 1906-06-26",
-   "region": "France",
-   "period": "1901-1950",
-   "language": "Unknown",
-   "correspondents": "Unidentified writer → A. Galvet",
-   "place": "France",
-   "shelfmark": "Historical Cryptology Portal 1448, pc_hcp_129",
-   "source": "Historical Cryptology Portal, photographed original",
-   "folio_note": "Several lines of variable-length numeric groups cross the sky and road on a Circuit de la Sarthe picture card. A clear time and date sit above the groups.",
-   "cls": "C",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Exact cipher face visually inspected. HCPortal lists it as Not solved and no exact running reading was found.",
-   "why": "A dated postcard with discrete surviving ciphertext and a separate identifying address face.",
-   "score_note": "Several lines of variable-length numeric groups cross the sky and road on a Circuit de la Sarthe picture card. A clear time and date sit above the groups.",
-   "verify": "Transcribe in the orientation of the handwritten message, preserving spacing and uncertain marks.",
-   "links": [
-    {
-     "label": "HCPortal record",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1448"
-    },
-    {
-     "label": "Cipher-bearing face",
-     "href": "https://api.hcportal.eu/media/4404/conversions/pc_hcp_129_pic-large.jpg"
-    },
-    {
-     "label": "Other face",
-     "href": "https://api.hcportal.eu/media/4405/conversions/pc_hcp_129_adr-large.jpg"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "Codex archival research",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/4404/conversions/pc_hcp_129_pic-large.jpg",
-     "extent": "Several lines of variable-length numeric groups cross the sky and road on a Circuit de la Sarthe picture card. A clear time and date sit above the groups.",
-     "cipher": "Several lines of variable-length numeric groups cross the sky and road on a Circuit de la Sarthe picture card. A clear time and date sit above the groups."
-    },
-    "prior_art": {
-     "edition": "The current exact HCPortal record contains photographs and no published solution text.",
-     "literature": "Indexed searches by recipient, date and catalogue identifiers yielded no exact running decipherment.",
-     "decode": "The exact portal identifier and card identifier were absent from the local catalogue and no full reading was located.",
-     "tomokiyo": "No exact corresponding Cryptiana reading surfaced in the checked sources.",
-     "lasry": "No applicable published Lasry reading surfaced from the checked identifiers."
-    },
-    "key_check": "No key was identified in the archive information for this postcard.",
-    "duplicates": "The exact portal accession and card identifier are distinct. Both faces belong to this one card."
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "known": "Key and partial reading by Tomáš Pavuk, JOPPA5/hcsolve ciphers/hcp-1448/NOTES.md (30 Oct 2026): key and most of lines 1-5 and 9. targets/calvet1906 (class read, 58 of 59 cipher words, Hamilton (agp1p7), PR #2850): full sign-by-sign transcription, replay, and the faint lines 6-8 read with Pavuk's key (method read with known key); addressee Mlle A. Calvet, Lévaré, Écorpain 26 June 1906.",
-   "open": "Nothing in the message (p[ou]r is the writer's abbreviation, counted as a hole); the 9-glyph private emblem on the recto and verso is not part of the message and is not read.",
-   "as_of": "2026-12-21"
   },
   {
    "id": 7192,
@@ -429928,7 +428630,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 2, PDF 36–37, Funkspruch 597",
    "folio_note": "Polish intercept, PDF 36–37, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Handwritten relay 33, Berlin w 208. Two sheets of five-digit groups start 28064 11220 41744 and close 65677 80390 over Kopp.",
    "cls": "C",
-   "status": "Handwritten relay 33, Berlin w 208. Two sheets of five-digit groups start 28064 11220 41744 and close 65677 80390 over Kopp. No reading for Berlin wire 597 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3146): decoded in part, not read, 45 of 104 cipher words, 43.3% stand exactly as received (targets/zarkh1921no597).",
+   "status": "Handwritten relay 33, Berlin w 208. Two sheets of five-digit groups start 28064 11220 41744 and close 65677 80390 over Kopp. No reading for Berlin wire 597 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3146): decoded in part, not read, 51 of 105 cipher words, 48.6% stand exactly as received (targets/zarkh1921no597). Count of 29 Dec 2026, after the scan was read again (PR #5160).",
    "why": "The next sheet begins relay 35 with a different word count and original number.",
    "importance": 2,
    "solvability": 2,
@@ -434186,7 +432888,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 3, PDF 88–89, Funkspruch 569",
    "folio_note": "Polish intercept, PDF 88–89, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin relay 284, count 121. Short opening group 6428, then a run including 99285 53251 91257. Ends 00274 68550 before Lutowinoff.",
    "cls": "C",
-   "status": "Berlin relay 284, count 121. Short opening group 6428, then a run including 99285 53251 91257. Ends 00274 68550 before Lutowinoff. No reading for Berlin wire 569 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3143): deciphered in part, 47 of 63 cipher words, 74.6% stand exactly as received (targets/brodowski1921no569).",
+   "status": "Berlin relay 284, count 121. Short opening group 6428, then a run including 99285 53251 91257. Ends 00274 68550 before Lutowinoff. No reading for Berlin wire 569 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3143): deciphered in part, 50 of 63 cipher words, 79.4% stand exactly as received (targets/brodowski1921no569). Count of 29 Dec 2026, after the scan was read again (PR #5160).",
    "why": "Signature and operator entry on 89 delimit this from 570, with a separate count of 105.",
    "importance": 2,
    "solvability": 2,
@@ -435093,7 +433795,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 4, PDF 17–19, Funkspruch 270",
    "folio_note": "Polish intercept, PDF 17–19, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Toruń 3172. Starts 28460, with 52230 19622 later in that row. Page 18 begins 67562 20526. On 19 a cancelled group precedes 54102 45013 and the wire ends 50000 before Kopp.",
    "cls": "C",
-   "status": "Toruń 3172. Starts 28460, with 52230 19622 later in that row. Page 18 begins 67562 20526. On 19 a cancelled group precedes 54102 45013 and the wire ends 50000 before Kopp. No reading for Berlin wire 270 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3095): deciphered in part, 50 of 74 cipher words, 67.6% stand exactly as received (targets/kopp1921no270).",
+   "status": "Toruń 3172. Starts 28460, with 52230 19622 later in that row. Page 18 begins 67562 20526. On 19 a cancelled group precedes 54102 45013 and the wire ends 50000 before Kopp. No reading for Berlin wire 270 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3095): deciphered in part, 53 of 73 cipher words, 72.6% stand exactly as received (targets/kopp1921no270). Count of 29 Dec 2026, after the scan was read again (PR #5161).",
    "why": "Bracketed by the end of 271 and the beginning of 262. Count the three sheets together despite the change of form.",
    "importance": 2,
    "solvability": 2,
@@ -436198,7 +434900,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 4, PDF 70–71, Funkspruch 175",
    "folio_note": "Polish intercept, PDF 70–71, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Moscow relay 53, count 116, addressed to Kopp. Starts SWET 86420 49102 12591. Final row includes 73114 39120, followed by 5 May and a signature apparently reading Karachanie. Attribution uncertain.",
    "cls": "C",
-   "status": "Moscow relay 53, count 116, addressed to Kopp. Starts SWET 86420 49102 12591. Final row includes 73114 39120, followed by 5 May and a signature apparently reading Karachanie. Attribution uncertain. No reading for Moscow wire 175 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3095): deciphered in part, 52 of 64 cipher words, 81.2% stand exactly as received (targets/kopp1921no175).",
+   "status": "Moscow relay 53, count 116, addressed to Kopp. Starts SWET 86420 49102 12591. Final row includes 73114 39120, followed by 5 May and a signature apparently reading Karachanie. Attribution uncertain. No reading for Moscow wire 175 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3095): deciphered in part, 54 of 64 cipher words, 84.4% stand exactly as received (targets/kopp1921no175). Count of 29 Dec 2026, after the scan was read again (PR #5161).",
    "why": "The short ending on 71 precedes relay 54. The common first group with 172 is followed by different numbers.",
    "importance": 2,
    "solvability": 2,
@@ -436816,7 +435518,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 4, PDF 118–120, Funkspruch 349",
    "folio_note": "Polish intercept, PDF 118–120, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin relay 102, count 183. Starts 04962 18269 82720. Page 119 includes 13021 60240. The last row ends 16550 65817 70026 before the signature.",
    "cls": "C",
-   "status": "Berlin relay 102, count 183. Starts 04962 18269 82720. Page 119 includes 13021 60240. The last row ends 16550 65817 70026 before the signature. No reading for Berlin wire 349 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3097): deciphered in part, 62 of 87 cipher words, 71.3% stand exactly as received (targets/lutovinov1921no349).",
+   "status": "Berlin relay 102, count 183. Starts 04962 18269 82720. Page 119 includes 13021 60240. The last row ends 16550 65817 70026 before the signature. No reading for Berlin wire 349 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3097): deciphered in part, 64 of 87 cipher words, 73.6% stand exactly as received (targets/lutovinov1921no349). Count of 29 Dec 2026, after the scan was read again (PR #5162).",
    "why": "Begins below the 346 signature on 118. The intervening page of groups is part of this wire.",
    "importance": 2,
    "solvability": 2,
@@ -507355,7 +506057,7 @@
    "scored": "vetted",
    "repository": "unidentified",
    "source": "Polish Military Historical Bureau, Central Military Archive",
-   "status": "Open as far as checked. No matching reading identified. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3097): deciphered in part, 48 of 70 cipher words, 68.6% stand exactly as received (targets/kopp1921no277).",
+   "status": "Open as far as checked. No matching reading identified. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3097): deciphered in part, 51 of 70 cipher words, 72.9% stand exactly as received (targets/kopp1921no277). Count of 29 Dec 2026, after the scan was read again (PR #5162).",
    "why": "Handwritten five-digit groups following the SWET indicator. Sample read as 78813 53310 84264 23962. Group readings provisional.",
    "verify": "Compare SWET radiogram 277 (probable), Berlin 338 W141 and the run 78813 53310 with other stations’ copies and any surviving diplomatic register before claiming a new solution.",
    "score_note": "The intercept preserves a distinctive group sequence and service markings for locating other copies.",
@@ -507452,7 +506154,7 @@
    "scored": "vetted",
    "repository": "unidentified",
    "source": "Polish Military Historical Bureau, Central Military Archive",
-   "status": "Open as far as checked. No matching reading identified. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3097): deciphered in part, 36 of 47 cipher words, 76.6% stand exactly as received (targets/kopp1921no280).",
+   "status": "Open as far as checked. No matching reading identified. 25 Dec 2026 (Feng-Yi (Hamilton) Wang, PR #3097): deciphered in part, 42 of 49 cipher words, 85.7% stand exactly as received (targets/kopp1921no280). Count of 29 Dec 2026, after the scan was read again (PR #5162).",
    "why": "Handwritten five-digit groups following the SWET indicator. Sample read as 86042 42242 13290 29344. Group readings provisional.",
    "verify": "Compare SWET radiogram 280, Berlin 340 W122 and the run 86042 42242 with other stations’ copies and any surviving diplomatic register before claiming a new solution.",
    "score_note": "The intercept preserves a distinctive group sequence and service markings for locating other copies.",
@@ -531385,7 +530087,7 @@
    "importance": 2,
    "solvability": 5,
    "difficulty": 2,
-   "status": "No decipherment on the slips. One faint pencil note on image 93 mentions a key. Two names were read here as a test; the rest is unread. Worked 22 Dec 2026 (PR #3176): targets/srslips1907. Decoded, not read; no share is claimed, as a second reading agrees on only 0.520.",
+   "status": "No decipherment on the slips. One faint pencil note on image 93 mentions a key. Two names were read here as a test; the rest is unread. Worked 22 Dec 2026 (PR #3176): targets/srslips1907. Decoded, not read; no share is claimed, as a second reading agrees on only 0.520. The figures are swapped in pairs too, 1=7, 2=9, 3=5, 0=6, 4 and 8 unchanged (Tarruck Wheeler, issue #5175, 29 Dec 2026). 29 Dec 2026 (issue #5175, Tarruck Wheeler): the figures are swapped in pairs too, 1=7, 2=9, 3=5, 0=6, 4 and 8 unchanged.",
    "why": "Names and addresses of party contacts at the end of 1907 in what looks like a simple substitution.",
    "score_note": "Simple substitution: \"Ясдыбыкдив\" gives Активистъ and \"Сяфм Рыддафу\" Карл(у) Риттеру on a first test.",
    "verify": "Complete the alphabet from the two tested names, then check that every slip uses it.",
@@ -539959,7 +538661,7 @@
    "importance": 4,
    "solvability": 4,
    "difficulty": 3,
-   "status": "Unread in the file. The meaning column is blank. The Breslau diary (roll 380, ff. 21-27) was read and gives none of the four.",
+   "status": "Unread in the file. The meaning column is blank. The Breslau diary (roll 380, ff. 21-27) was read and gives none of the four. Clear texts for two of them stand in the diary of the Mittelmeer-Division, T1022 roll 185, frames 215-216 (Tarruck Wheeler, issue #5179, 29 Dec 2026): message 34 strong, 32 possible; a match for 31 was withdrawn on 30 Dec 2026. No group value is proven (targets/breslau1916). 29 Dec 2026 (issue #5179, Tarruck Wheeler): clear texts found in the diary of the Mittelmeer-Division (T1022 roll 185, frames 215-216) for messages 34 (strong) and 32 (possible); 31 (withdrawn) and 33 have none. No group value proven. targets/breslau1916.",
    "why": "Messages between the stations on the day the Russian fleet chased Breslau. Many messages in the same code have their clear text in the diary.",
    "score_note": "4 messages, 46 groups. Repeated groups or parallel clear texts are at hand.",
    "verify": "Compare with the deciphered lists of the WWI Cipher Repository, which were not consulted. Reread the doubtful groups on the scans.",
@@ -540154,7 +538856,7 @@
    "importance": 2,
    "solvability": 2,
    "difficulty": 5,
-   "status": "Unread in the file. The meaning column is blank. The Breslau diary (roll 379, ff. 691-696; roll 380, ff. 21-27) was read and gives none of the three.",
+   "status": "Unread in the file. The meaning column is blank. The Breslau diary (roll 379, ff. 691-696; roll 380, ff. 21-27) was read and gives none of the three. A likely clear text for message 29 stands in the diary of the Mittelmeer-Division, T1022 roll 185, frame 214 (Tarruck Wheeler, issue #5179, 29 Dec 2026); message 28 is a rival (targets/breslau1916). 29 Dec 2026 (issue #5179, Tarruck Wheeler): a likely clear text for message 29 in the diary of the Mittelmeer-Division (T1022 roll 185, frame 214); message 28 is a rival. targets/breslau1916.",
    "why": "Single messages between the systems of March and April 1916 in the same log.",
    "score_note": "3 messages, 39 groups. Little related material is at hand.",
    "verify": "Compare with the deciphered lists of the WWI Cipher Repository, which were not consulted. Reread the doubtful groups on the scans.",
@@ -576950,146 +575652,6 @@
      }
     ],
     "key_held": "Key recovered here from the ciphertext and its clear words, 23 Dec 2026; no earlier reading is known to us. Draft reading, not written up: “antes de que el enemigo emprendiera sus operaciones”, “el Gral. Olvera abandonó la Sierra”. Word numbers 127 and 29 are probable only."
-   },
-   "ark": "",
-   "scored": "vetted"
-  },
-  {
-   "id": 13059,
-   "counted": true,
-   "year": 1871,
-   "date": "14 December 1871",
-   "title": "Brigham Young, St George, cipher telegram on bail and two thousand men, 14 December 1871",
-   "correspondents": "Brigham Young → Salt Lake City",
-   "place": "St George, Utah",
-   "language": "English",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "Church History Library, Salt Lake City, CR 1234 1, box 73, folder 34",
-   "folio_note": "One telegram; length not counted. Letters, one for each letter, in three series of substitutes.",
-   "cls": "A",
-   "importance": 4,
-   "solvability": 5,
-   "difficulty": 1,
-   "status": "No earlier decipherment of these passages is known to us. A key is at hand (see the vetting note), but the text has not been read and written up.",
-   "why": "Under indictment, Brigham Young asks whether he will get bail if he comes home, and wants two thousand men spread through the city.",
-   "score_note": "One telegram; length not counted.",
-   "verify": "The draft and any transcription are single machine-assisted passes and need a second reader.",
-   "links": [
-    {
-     "label": "Scan",
-     "href": "https://catalog.churchofjesuschrist.org/assets/f9cfbec2-f355-4ac4-9d8c-d52676d1517c/0/0?lang=eng"
-    }
-   ],
-   "source": "Church History Library, digital catalogue",
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "",
-   "vetting": {
-    "date": "2026-12-27",
-    "by": "dbourdeau with Claude (Opus 5.6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://catalog.churchofjesuschrist.org/assets/f9cfbec2-f355-4ac4-9d8c-d52676d1517c/0/0?lang=eng",
-     "extent": "One telegram; length not counted. Seen by the hunt lane 21/north_america, 21 Dec 2026.",
-     "cipher": "Letters, one for each letter, in three series of substitutes."
-    },
-    "prior_art": {
-     "decode": "Searched in the lists of DECODE records this project stored, 27 Dec 2026, by names and shelfmark: no record. The live site was not searched.",
-     "tomokiyo": "Cryptiana’s list of unsolved ciphers (read 27 Dec 2026) does not have it; its other pages were not read for it.",
-     "lasry": "George Lasry’s list on Cryptiana (GL.htm, read 27 Dec 2026) does not have it.",
-     "edition": "No printed edition of this message is known to us.",
-     "literature": "Web search of 27 Dec 2026: nothing. John A. Peterson’s Juanita Brooks lecture of 2016 on Pipe Spring cites this telegram; whether he gives a reading was not checked."
-    },
-    "key_check": "Opened with a key from a sibling telegram, not that of targets/wells1871 as far as compared.",
-    "duplicates": "Not in catalogue.json, leads.json or the target folders (searched 27 Dec 2026 by shelfmark, page and names), and no open issue or pull request of the repository claims it.",
-    "searches": [
-     {
-      "query": "catalogue.json, leads.json, targets/*/NOTES.md: shelfmark, page, sender, receiver",
-      "result": "No matching entry."
-     },
-     {
-      "query": "repository issues and pull requests, open and closed: sender or shelfmark",
-      "result": "No reading of this item."
-     },
-     {
-      "query": "web and literature",
-      "result": "Web search of 27 Dec 2026: nothing. John A. Peterson’s Juanita Brooks lecture of 2016 on Pipe Spring cites this telegram; whether he gives a reading was not checked."
-     }
-    ],
-    "key_held": "The key was taken on 21 Dec 2026 from a telegram of 15 September 1872 in the same series that has its reading written on it. Draft reading, not written up: it opens “Can I be assured of getting bail if I come home”. One word is unsure."
-   },
-   "ark": "",
-   "scored": "vetted"
-  },
-  {
-   "id": 13065,
-   "counted": true,
-   "year": 1946,
-   "date": "15 May 1945 to 15 July 1946",
-   "title": "Register of the fallen, 952 names with birthplaces in cipher, signed \"Іван\", 1945-1946",
-   "correspondents": "UPA/OUN, signed \"Іван\"",
-   "place": "Western Ukraine",
-   "language": "Ukrainian",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Centre for Research of the Liberation Movement (ЦДВР), Lviv, acdvr-31-14-005",
-   "folio_note": "21 pages; one cipher word for most of 952 persons. Letters moved through the Ukrainian alphabet by the steps 2-3-4-1-2-3, begun again at each word.",
-   "cls": "A",
-   "importance": 4,
-   "solvability": 5,
-   "difficulty": 1,
-   "status": "Decoded, not read: the key is known (six steps, 2-3-4-1-2-3, begun again at each word). Pages 1-6 by Feng-Yi (Hamilton) Wang (PR #4726), 70 of 135 cipher words exact; pages 7-21 by Tarruck Wheeler (issue #4927), 399 of 707 entries exact (targets/register_ivan1946). The other words need a second look at the scan.",
-   "why": "A long register that could give the birthplaces of nearly a thousand dead.",
-   "score_note": "21 pages; one cipher word for most of 952 persons.",
-   "verify": "The draft and any transcription are single machine-assisted passes and need a second reader.",
-   "links": [
-    {
-     "label": "Scan, record 28346",
-     "href": "https://avr.org.ua/viewDoc/28346"
-    }
-   ],
-   "source": "Electronic Archive of the Ukrainian Liberation Movement (avr.org.ua)",
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "",
-   "vetting": {
-    "date": "2026-12-27",
-    "by": "dbourdeau with Claude (Opus 5.6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://avr.org.ua/viewDoc/28346",
-     "extent": "21 pages; one cipher word for most of 952 persons. Seen by the hunt lane 22/ukraine_russia, 22 Dec 2026.",
-     "cipher": "Letters moved through the Ukrainian alphabet by the steps 2-3-4-1-2-3-2-3, begun again at each word."
-    },
-    "prior_art": {
-     "decode": "Searched in the lists of DECODE records this project stored, 27 Dec 2026, by names and shelfmark: no record. The live site was not searched.",
-     "tomokiyo": "Cryptiana’s list of unsolved ciphers (read 27 Dec 2026) does not have it; its other pages were not read for it.",
-     "lasry": "George Lasry’s list on Cryptiana (GL.htm, read 27 Dec 2026) does not have it.",
-     "edition": "The volumes of Litopys UPA were not checked for this document.",
-     "literature": "Web search of 27 Dec 2026 in Ukrainian: nothing on this document. Ukraine’s Foreign Intelligence Service reports having read other ciphered papers of the movement (szru.gov.ua, \"Deciphered wedding\")."
-    },
-    "key_check": "Solved from the ciphertext.",
-    "duplicates": "Not in catalogue.json, leads.json or the target folders (searched 27 Dec 2026 by shelfmark, page and names), and no open issue or pull request of the repository claims it.",
-    "searches": [
-     {
-      "query": "catalogue.json, leads.json, targets/*/NOTES.md: shelfmark, page, sender, receiver",
-      "result": "No matching entry."
-     },
-     {
-      "query": "repository issues and pull requests, open and closed: sender or shelfmark",
-      "result": "No reading of this item."
-     },
-     {
-      "query": "web and literature",
-      "result": "Web search of 27 Dec 2026 in Ukrainian: nothing on this document. Ukraine’s Foreign Intelligence Service reports having read other ciphered papers of the movement (szru.gov.ua, \"Deciphered wedding\")."
-     }
-    ],
-    "key_held": "Key recovered here from the ciphertext and its clear words, 22 Dec 2026; no earlier reading is known to us. Draft reading, not written up: thirteen words tried, at least seven give village names: Ременів, Соколів, Батятичі, Холоїв, Зубків, Топорів. The column as a whole has not been read."
    },
    "ark": "",
    "scored": "vetted"
