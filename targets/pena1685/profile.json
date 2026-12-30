@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "target": "pena1685",
+ "title": "Antonio de la Peña y Zúñiga, Brussels, three letters of August and September 1685 (AHNOB, OSUNA,CT.80,D.10-12; catalogue 2705), key recovered from the signs",
+ "documents": [
+  {
+   "id": "d10",
+   "read": "read",
+   "shelfmark": "Toledo, Archivo Histórico de la Nobleza, OSUNA,CT.80,D.10 (PARES 3920970), images 1, 2, 4, 5",
+   "date": "22 August 1685",
+   "year": 1685,
+   "country": "Belgium",
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 281,
+    "distinct": 88,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970",
+    "image_quality": "fair",
+    "notes": "Two AI copies by the contributor agree on 874 of 883 signs (contributor’s figure). Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Brussels → Spain"
+  },
+  {
+   "id": "d11",
+   "read": "read",
+   "shelfmark": "Toledo, Archivo Histórico de la Nobleza, OSUNA,CT.80,D.11 (PARES 3920971), images 4, 5",
+   "date": "5 September 1685",
+   "year": 1685,
+   "country": "Belgium",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 370,
+    "distinct": 105,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920971",
+    "image_quality": "fair",
+    "notes": "Two AI copies by the contributor agree on 874 of 883 signs (contributor’s figure). Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Brussels → Spain"
+  },
+  {
+   "id": "d12",
+   "read": "read in part",
+   "shelfmark": "Toledo, Archivo Histórico de la Nobleza, OSUNA,CT.80,D.12 (PARES 3920972), images 1-3",
+   "date": "19 September 1685",
+   "year": 1685,
+   "country": "Belgium",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 250,
+    "distinct": 95,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920972",
+    "image_quality": "fair",
+    "notes": "Two AI copies by the contributor agree on 874 of 883 signs (contributor’s figure). Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Brussels → Spain"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Numbers in rows of five, one consonant with a, e, i, o, u; a stroke through the number, a stroke above or a dot after it changes the consonant. Single letters are the alphabet moved, with a second row under a circumflex. Some written syllables stand for others. A few numbers above 100 are words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 143,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "diacritics": {
+   "used": true
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The contributor found no earlier reading, and one web search in the review found none. The writer says that the cipher is in the secretariat of the addressee, so a key or a decipherment may survive in the Osuna papers. The 2017 life of the Duke of Béjar by E. Zarza Sánchez was not seen."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Carlos Ortega directed the work. No person has checked the readings.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "The signs were copied without a key; a second AI reader copied them again: 874 of 883 agree (contributor’s record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "One letter per sign was ruled out with a control. Then rows of five numbers with a, e, i, o, u were tried: -3,154 in that order, -3,546 with the numbers shuffled, -3,419 with the vowels in another order (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Letters and code words were completed from the sense.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Closed table on a passage set aside (12.1.1 to 12.1.11): -2.05 per letter against -4.22 for the best of 1,000 shuffled tables (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: the table was typed again from the issue and run by our own script over the signs. 319 of 337 cipher words come out exactly (94.7%).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key, no decipherment and no crib. The rows of five numbers were found from the signs; the clear sentences around the cipher helped with the code words.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9466,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "319 of 337 cipher words (words.tsv, written by decode.py count).",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "key_evidence": "The table is regular: rows of five in the order a, e, i, o, u, and the alphabet in order for single letters. Values that were deduced from the order fit where they occur.",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "pass",
+   "notes": "Contributor’s sealed test on a passage set aside; read in the review, not run again."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5515",
+    "note": "Transcription, key, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "13 words with a slip of the writer or of the copy",
+    "blocker": "workable",
+    "detail": "the sentences show the word; the places can be looked at again on the scans, which are online"
+   },
+   {
+    "item": "the signs 206 and x-",
+    "blocker": "open-codes",
+    "detail": "each stands once"
+   },
+   {
+    "item": "172 general, 215 Rey and 214 respuesta",
+    "blocker": "needs-physical-access",
+    "detail": "each stands once and rests on the sense; the key may be in the Osuna papers, as the writer says"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "d10",
+    "label": "22 August 1685",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 101,
+    "holes": 5,
+    "read_share": 0.9505,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences that join the clear text. No person has checked it."
+    },
+    "summary": "Agurto hopes to stay as governor and trusts in the lady who made him maestre de campo general. Two officials win his confidence."
+   },
+   {
+    "doc": "d11",
+    "label": "5 September 1685",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 141,
+    "holes": 6,
+    "read_share": 0.9574,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout. No person has checked it."
+    },
+    "summary": "The Queen writes in favour of Agurto and defends La Cantina. Agurto meets Señora Piña in the church of the Ursulines and gives her a coach."
+   },
+   {
+    "doc": "d12",
+    "label": "19 September 1685",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "es",
+    "cipher_words": 95,
+    "holes": 7,
+    "read_share": 0.9263,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5515 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences; two signs without a value. No person has checked it."
+    },
+    "summary": "Agurto expects a long term, may move into the palace, and has won over the deans of the burghers."
+   }
+  ],
+  "first_break": true
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "target": "ferrara1886",
+ "title": "A letter for Ferrara: a cipher notice in the Gazzetta Ferrarese, 30 to 31 July 1886",
+ "documents": [
+  {
+   "id": "1886-07-30",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Nazionale Centrale di Roma, on the Internet Archive (IEI0104322_1886_00175), Gazzetta Ferrarese (Ferrara), 30 July 1886, p. 4",
+   "date": "30 July 1886",
+   "year": 1886,
+   "country": "Italy",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 112,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/IEI0104322_1886_00175",
+    "image_quality": "good",
+    "notes": "Contributor's agent; compared with the page image by an AI agent. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter is replaced by the next one of the Italian alphabet, without J, K, W and Y.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository and none in it for these headings; a short web search on 30 December 2026 found none."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Key found by the contributor: Each letter is replaced by the next one of the Italian alphabet, without J, K, W and Y.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 19 of 22 words. 1 of 1 notice(s) compared with the page image.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone. One step through the whole alphabet gives a complete Italian sentence, with fermo in posta Ferrara in the town’s own newspaper.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8636,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "19 of 22 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "One step through the whole alphabet gives a complete Italian sentence, with fermo in posta Ferrara in the town’s own newspaper."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5539",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5539)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "30 July 1886: imme[n]so, [p]otrò, [p]ietà",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1886-07-30",
+    "label": "30 July 1886",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "it",
+    "cipher_words": 22,
+    "holes": 3,
+    "read_share": 0.8636,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5539 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "19 of 22 cipher words from the key; connected Italian sentences. No person has checked it."
+    },
+    "summary": "How can a letter reach you?"
+   }
+  ]
+ }
+}

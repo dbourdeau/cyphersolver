@@ -1,0 +1,7 @@
+# Reading (Italian)
+
+By Bryce Adams with Antigravity (Gemini), issue #5534, CC BY 4.0; changed in the review where NOTES.md says so. {Braces} = in clear on the page. [Square brackets] = a letter or word put right by us, or an open number. (Round brackets) = the word we propose for a number. A raised dot joins the words of one code.
+
+## f. 24r and v <!-- f24 -->
+
+essendo uscito piu uolte meco queste settimane in molte doglienze il Sig·r Card·l·di·Richelieu sopra il particolare del generalato de cisterciensi per le dificolta che [incu] [ns] incontrauano costi [del] [ee] gli scriueua anco [162] il Sig·r Maresciallo [d’]estre ho procurato con tutte le maniere che ho giudicate oportune e con le ragioni contenute nele due scritture trasmessemi di costa con una cifera de uinti di otobre di renderne capace S·Em·za et rimostrarle che queste escludeuano di poterla in cio satisfare accio deponesse affatto questo pensiero ma [l] S·Em·za non si uuol quietare et sta tuttauia fissa nella medesima pretensione e che le dificolta si fanno siano piu in riguardo della persona propria del S·Em·za che del negotio e onde esso Sig·r Card·le poco fa mi ha mandato una scrittura di ragioni che pretende hauer nel’isteso affare quale intendo inuii a detto Sig·r Maresciallo ho stimato ad ogni buon fine trasmeterla a V·Em·za mentre non tralasciaro continuare quegli uffitij e diligenze che stimaro frutuosi accio S·Em·za si quieti [che]

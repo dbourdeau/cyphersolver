@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "griffoli1555",
- "title": "Marcello Griffoli to Cosimo I, Siena, January-February 1555 [1556] (catalogue 2346): key rebuilt from the contemporary decipherment of the 2 Feb letter and tested on held-out cipher; 443 c. 315 and 451 c. 25r read in part, c. 25v not transcribed",
+ "title": "Marcello Griffoli to Cosimo I, Siena, January and February 1555 [1556] (catalogue 2346): key rebuilt from the decipherment of the letter of 2 February, then matched with DECODE R6094; 443 c. 315 read, 451 c. 25 read in part",
  "documents": [
   {
    "id": "c315",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 443, c. 315r-v",
-   "date": "1 February 1555 as written (Florentine year; very likely 1556 modern)",
+   "date": "February 1555 as written, after the 2nd (Florentine year; very likely 1556 modern)",
    "year": 1555,
    "country": "Italy",
    "route": "Marcello Griffoli, Siena -> Cosimo I",
@@ -25,24 +25,24 @@
     "source": "Bare cipher: no decipherment on or beside the leaf or on the neighbouring carte (catalogue vetting, 6 Nov 2026). The key of Griffoli's cipher is named by the ASF inventory (Cifrari II serie F. III); it is not online and was not used."
    },
    "length": {
-    "tokens": 658,
-    "distinct": 41,
+    "tokens": 1111,
+    "distinct": 40,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription_c315.txt"
+    "file": "r6094/transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF PAD IIIF images at 2000 px (the largest size served)",
     "image_quality": "fair",
-    "notes": "Two passes from strips of different crops, without the key; c. 315v has heavy bleed-through. Independent blind check of three lines of c. 315r: after settling on crops the solver was wrong at most at one sign (a line-end flourish read as 4), since corrected. Length: two-digit units after splitting each line on the null 0 (scripts/decrypt.py), 14 odd digit groups not counted."
+    "notes": "cc. 315 and 25r: WAINUT’s transcription, corrected by Yassin En Naimi on the image in 25 places, which he lists; the table decided between look-alike figures in some of them. c. 25v: copied by him. Not compared with the images in the review."
    }
   },
   {
    "id": "c25",
    "read": "read in part",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 451, c. 25r (cipher continues on c. 25v; clear close on c. 26r)",
-   "date": "3 January 1555 as written (Florentine year; very likely 1556 modern)",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 451, c. 25r-v (clear close on c. 26r)",
+   "date": "January 1555 as written (Florentine year; very likely 1556 modern); the report in clear on c. 26r has 3 January",
    "year": 1555,
    "country": "Italy",
    "route": "Marcello Griffoli, Siena -> Cosimo I",
@@ -60,17 +60,17 @@
     "source": "Bare cipher: no decipherment filed with the letter; cc. 24 and 27 are other writers' letters (catalogue vetting, 6 Nov 2026)."
    },
    "length": {
-    "tokens": 453,
-    "distinct": 35,
+    "tokens": 1218,
+    "distinct": 44,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription_c25.txt"
+    "file": "r6094/transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ASF PAD IIIF images at 2000 px (the largest size served)",
     "image_quality": "fair",
-    "notes": "c. 25r only (23 lines); c. 25v, about 19 more lines, is not transcribed. Two passes (r22-r23 one pass only); several blotted or overwritten digits kept as the top ink. Independent blind check of three lines: one overwritten sign in r02 was then settled on a 9x crop as one sign (0 over the tail of a 2), not two digits. Length counts c. 25r only: two-digit units, 8 odd digit groups not counted."
+    "notes": "cc. 315 and 25r: WAINUT’s transcription, corrected by Yassin En Naimi on the image in 25 places, which he lists; the table decided between look-alike figures in some of them. c. 25v: copied by him. Not compared with the images in the review."
    }
   },
   {
@@ -166,7 +166,7 @@
    "AI language-model agents (WAINUT), viewing the images"
   ],
   "first_date": "2026-11-06",
-  "last_date": "2026-11-06"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -262,20 +262,51 @@
    ],
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026: Brice Dudout's six readings of 443 c. 315 (issue #613) applied with WAINUT's agreement. transcription_c315.txt corrected by one digit in three groups (r09 74533 -> 7433, r20 65345 -> 5345, v02 72423 -> 7423); transcription_c315_pass1.txt keeps the old digits. The ASF image was not re-checked (archiviodistatofirenze.cultura.gov.it refused by the session's network proxy, 403): image not re-checked; applied on key fit and the owners' agreement. decryption_c315.txt regenerated (scripts/decrypt.py); reading_c315.md marked: r09 si so fermi (verbatim; 'del orladino' stays not read), r20 fi{[?47222]/}{+da}no and v01 riesen{[?477]/}{+d}o (the extra joined digit dropped as a marked repair), v02 fugirà (verbatim after the correction), v03 sc{[?722]/}{+o}pri{[?74222]/}{+rà} (marked repairs), v04 sta{[?3]/n} (context fill, probable). Running text and translation now have the two futures (si fuggirà, si scoprirà). Recount (scripts/check_marks.py): before 159 of 187 verbatim (85.0%), 2 repairs, 11 guesses, 1 with a hole, 14 not read, 10 holes; after 165 of 189 (87.3%), 4 repairs, 11 guesses, 0 with a hole, 9 not read, 4 holes. Both pieces: 251/316 -> 257/318 verbatim. Class unchanged (read in part; under the read bar).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "what": "DECODE R6094, a table headed “Griffolo Marcello” in the volume of keys put together by P. D. Gabbrielli in 1865, matched to the letters (Yassin En Naimi, issue #5508). It agrees with WAINUT’s key except for 13 (perché, not per) and 28, 49, 92 and 93, which that key took from one to three places each and which the present text does not need; it gives 78, 84, 86, 88 and 97, which were open.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "c. 25v copied; 25 places of cc. 315 and 25r corrected on the image (contributor’s list).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "On the held-out block of c. 318r the table gives 97 of 103 letters of the decipherment of the time (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: our own script over the posted pairs: c. 315 184 of 189 words, c. 25r 111 of 124, c. 25v 67 of 92.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "key": "partial",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key built from the cipher of the 2 Feb letter (443 c. 316v) against its contemporary decipherment (c. 317r), frozen, tested on the held-out cipher of c. 318r, then applied to the bare letters of 1 Feb (443 c. 315) and 3 Jan (451 c. 25r).",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Key built from the cipher of the 2 Feb letter (443 c. 316v) against its contemporary decipherment (c. 317r), frozen, tested on the held-out cipher of c. 318r, then applied to the bare letters of 1 Feb (443 c. 315) and 3 Jan (451 c. 25r). On 30 Dec 2026 the table of DECODE R6094, headed “Griffolo Marcello”, was matched to the letters; the present readings use it. The readings of November 2026 had the key recovered from the adjacent decipherment.",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "key recovered",
+   "sender or date identified",
+   "transcription"
   ],
-  "fraction_read": 0.61,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "scripts/check_marks.py, 1 Dec 2026: 257 of 318 words verbatim from the signs in 443 c. 315 (165 of 189) and 451 c. 25r (92 of 129); 451 c. 25v (about 19 lines, roughly 100 more words) is not transcribed and counted as not read (257 of about 418). Before the decision of 1 Dec 2026: 251 of 316 (159 of 187 and 92 of 129).",
+  "fraction_read": 0.8938,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "362 of 405 cipher words (r6094/words.tsv, written by decode.py count). Before 30 Dec 2026: 257 of about 418 with the rebuilt key.",
   "verification": [
    "independent verification",
    "contemporary decipherment",
@@ -323,46 +354,59 @@
     "note": "three one-digit corrections (74533, 72423, 65345) and six readings of 443 c. 315 (fermi, fidano, riesendo, fugira, scoprira, stan), applied 1 Dec 2026 by decision of Daniel Bourdeau with WAINUT's agreement",
     "date": "2026-11-14",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/613"
+   },
+   {
+    "who": "ennaimi",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5508",
+    "note": "DECODE R6094 matched to the letters; c. 25v copied, cc. 315 and 25r corrected, all three read and translated, with Claude; the dates put right"
    }
   ],
   "texts": [
    {
     "doc": "c315",
-    "label": "1 Feb 1555 [1556], 443 c. 315r-v",
-    "transcription": "transcription_c315.txt",
-    "decryption": "decryption_c315.txt",
-    "reading": "reading_c315.md",
-    "translation": "translation_c315.md",
+    "label": "443 c. 315r-v, Siena, February 1555 [1556]",
+    "transcription": "r6094/transcription.txt",
+    "decryption": "r6094/decryption.txt",
+    "reading": "r6094/reading.md",
+    "translation": "r6094/translation.md",
+    "state": "read",
     "language": "it",
-    "state": "read in part",
-    "read_share": 0.873,
-    "summary": "Griffoli recalls his request that ladders and fire-trumpets be sent to Poggio Imperiale. No news from Montalcino; his note to 'il medico' went well. Milandrone, promised pardon and a pension by the French, has accepted; he is to draw out the French confidants in Siena by feigning a plot there and to bring their witnesses to look at an unwatched stretch of wall. Someone fled to Montalcino for fear of the plot; the ten men who are 'there for us in Montalcino' are gathered. Siena had surrendered to Cosimo in 1555; Montalcino held the Sienese republic in exile.",
-    "note": "Words 189: 165 verbatim from the signs (87.3%), 4 with a marked repair, 11 context fills of holes (counted as guesses), 0 with a hole inside, 9 decoded but not parsed; 4 holes (scripts/check_marks.py, 1 Dec 2026, after Brice Dudout's six readings were applied by decision of Daniel Bourdeau; before: 159 of 187, 85.0%).",
+    "cipher_words": 189,
+    "holes": 5,
+    "read_share": 0.9735,
+    "floor_used": false,
     "reading_review": {
-     "grade": "B",
-     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
-     "date": "2026-11-06",
-     "note": "Given before the fixes of 6 Nov 2026 (VERIFY.md section 5). Coherent over most lines: Poggio Imperiale, the ladders and fire-trumpets, Milandrone, the feigned trattato, the ten men in Montalcino. Unparsed stretches honestly bracketed. The reviewer warned that about half the marked repairs were context fills; they are now counted as guesses."
-    }
+     "grade": "A",
+     "by": "PR review of #5508 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences; one place without sense. No person has checked it."
+    },
+    "summary": "Griffoli reports a plot in Siena: Milandrone, promised pardon by the French, is to draw out the men they trust, and a doctor carries messages to Montalcino."
    },
    {
     "doc": "c25",
-    "label": "3 Jan 1555 [1556], 451 c. 25r",
-    "transcription": "transcription_c25.txt",
-    "decryption": "decryption_c25.txt",
-    "reading": "reading_c25.md",
-    "translation": "translation_c25.md",
-    "language": "it",
+    "label": "451 c. 25r-v, Siena, January 1555 [1556]",
+    "transcription": "r6094/transcription.txt",
+    "decryption": "r6094/decryption.txt",
+    "reading": "r6094/reading.md",
+    "translation": "r6094/translation.md",
     "state": "read in part",
-    "read_share": 0.713,
-    "summary": "Griffoli has waited for the return of 'il medico di Montalcino': three leading citizens of Montalcino, with the following of the whole town, are won over and wait only for a messer Lelio and an Alessandro, their kinsmen, to take charge of the arms; they were heads of the faction and have declared for them. The order will come with the capitulations. The plan is to bring Montalcino over to Cosimo.",
-    "note": "c. 25r only. Words 129: 92 verbatim (71.3%), 1 marked repair, 5 context fills, 1 with a hole, 30 decoded but not parsed (r04-r05, r17-r21); 7 holes. c. 25v (about 19 lines) not transcribed.",
+    "language": "it",
+    "cipher_words": 216,
+    "holes": 38,
+    "read_share": 0.8241,
+    "floor_used": false,
     "reading_review": {
      "grade": "B",
-     "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
-     "date": "2026-11-06",
-     "note": "Given before the fixes of 6 Nov 2026 (VERIFY.md section 5). Coherent from r06 to r16 and r22 to r23; r17-r21 bracketed as not read. r02 rested on two context fills; after the overwritten sign was settled as 0 it rests on one."
-    }
+     "by": "PR review of #5508 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences on c. 25r; two lines of c. 25v give no sense. No person has checked it."
+    },
+    "summary": "Three leading citizens of Montalcino are won over. The people there would come under Cosimo, not under the republic, but want the name of free men."
    },
    {
     "doc": "k316",
@@ -376,38 +420,34 @@
     "note": "A transcription job: the decryption follows the contemporary decipherment on c. 317r line by line. Only the held-out lines of c. 317r are transcribed here; no reading of our own is claimed."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key_frozen.tsv",
+   "key.tsv",
+   "r6094/key.tsv"
+  ],
   "gaps": [
    {
-    "item": "451 c. 25v, about 19 lines of figures",
-    "blocker": "not-attempted",
-    "detail": "Not transcribed. Same key; should read on the same terms."
-   },
-   {
-    "item": "Decoded stretches that do not parse (443 c. 315 r05-r06 and 'del orladino' in r09; 451 c. 25r r04-r05, r17-r21)",
-    "blocker": "not-attempted",
-    "detail": "Decoded letter by letter but no sense established; marked «...» in the readings. Brice Dudout's readings of r09, r20 and v01-v04 (issue #613) were applied on 1 Dec 2026 (image not re-checked)."
-   },
-   {
-    "item": "Units 29, 71, 86, 97 and the single-place values 36, 78, 79, 83, 84, 88",
-    "blocker": "open-codes",
-    "detail": "Probably words or names; the ASF key (Cifrari II serie F. III) would settle them."
-   },
-   {
-    "item": "Odd digit groups, many with the joined '2_2' form; blotted digits on 451 c. 25r",
+    "item": "c. 315: 5 words (71 without a value, a run of odd length, two slips, one lost digit)",
     "blocker": "illegible",
-    "detail": "27 odd groups in all; the value of the joined form is not settled. The overwritten sign in 451 r02 is read as 0, not certainly."
+    "detail": "listed in r6094/words.tsv"
    },
    {
-    "item": "Held-out test",
-    "blocker": "too-short",
-    "detail": "24 words, 77 units, on the same page as the training pairs; graded by hand at word level, by script at letter level."
+    "item": "c. 25: 38 words with a slip, a digit hidden in the gutter, or figures that make no sense (v02-v03)",
+    "blocker": "workable",
+    "detail": "a second copy of c. 25 without the key would show which slips are the writer’s"
    },
    {
-    "item": "Prior art and names",
-    "blocker": "not-attempted",
-    "detail": "Cantagalli, La guerra di Siena (1962), not seen. Milandrone, 'il medico' of Montalcino, Lelio and Alessandro not identified."
+    "item": "Cantagalli, La guerra di Siena (1962)",
+    "blocker": "needs-physical-access",
+    "detail": "not seen; it may quote these letters"
+   },
+   {
+    "item": "Filza 615, which the heading of R6094 also names",
+    "blocker": "workable",
+    "detail": "not searched for more letters in this cipher"
    }
-  ]
+  ],
+  "fraction_read_unit": "words",
+  "key_evidence": "The key was rebuilt from the decipherment of the time of another letter and tested on a block kept aside; an independent table, DECODE R6094, agrees with it."
  }
 }

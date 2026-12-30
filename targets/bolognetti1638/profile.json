@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "bolognetti1638",
+ "title": "Giorgio Bolognetti, nuncio in France, to Cardinal Francesco Barberini, Saint-Germain, 14 January 1638",
+ "documents": [
+  {
+   "id": "f24",
+   "read": "read",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 8175, f. 24r-v",
+   "date": "1638-01-14",
+   "year": 1638,
+   "country": "France",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 691,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.vatlib.it/view/MSS_Barb.lat.8175/0028",
+    "image_quality": "good",
+    "notes": "Contributor's agent; lines 9 to 18 of the front and all of the back compared with the scans; the upper eight lines of the front are partly hidden by ink from the other side and could only be followed in part (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Numbers written without a break. Two figures stand for a letter (most letters have two or three numbers) or for a small word such as che, non or per; three figures stand for longer words and names, 952 for Sua Eminenza, 258 for the Cardinal de Richelieu. The figure 3 alone and the numbers 70 to 79 mean nothing. One number serves for questo and queste, one for scrittura and scritture; the sense decides.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 91,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment was found: the project’s own files, and a web search (30 December 2026). Above the cipher stands Manca il decifrato (the decipherment is missing). We know of no edition of the letters of Bolognetti. The contributor looked through the whole volume and found no decipherment of this letter."
+  },
+  "attack": "known plaintext",
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Key built by the contributor from other letters of the nuncio in Barb. lat. 8175 and 8178 that have a decipherment of the time.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 160 of 168 words. Page images: lines 9 to 18 of the front and all of the back compared with the scans; the upper eight lines of the front are partly hidden by ink from the other side and could only be followed in part. ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key built by the contributor from other letters of the nuncio in Barb. lat. 8175 and 8178 that have a decipherment of the time.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9524,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "160 of 168 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The key was built by the contributor from pairs of cipher and decipherment in the same volume; the review did not open these pairs. The text confirms itself: the first words are those written in clear above the cipher (Essendo uscito più volte), and the generalship of Cîteaux, Marshal d’Estrées in Rome and Richelieu fit the date."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5534",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5534)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1637-1638",
+    "published": false,
+    "note": "Decipherments made in Rome at the time, bound in the same series of volumes; the key was built from them."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "two places under ink blots in lines 4 and 5",
+    "blocker": "illegible",
+    "detail": "ink from the other side of the leaf covers the figures"
+   },
+   {
+    "item": "162, before the name of Marshal d’Estrées",
+    "blocker": "open-codes",
+    "detail": "it does not occur in the letters with a decipherment (by the contributor)"
+   },
+   {
+    "item": "d’ before Estre, a single l before Sua Eminenza, and a last che",
+    "blocker": "illegible",
+    "detail": "a faint figure and two slips of the clerk"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f24",
+    "label": "f. 24r and v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "it",
+    "cipher_words": 168,
+    "holes": 8,
+    "read_share": 0.9524,
+    "summary": "Richelieu insists on becoming head of the Cistercian order and sends the nuncio a paper with his arguments.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5534 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "160 of 168 cipher words from the key; one connected letter; a few numbers under the blots stay open. No person has checked it."
+    }
+   }
+  ]
+ }
+}

@@ -5,10 +5,9 @@ available resolution (2000 px, the IIIF maximum) and checked by script as descri
 checked the text. An independent AI language-model agent checked the work (`VERIFY.md`); the fixes made after that
 check are listed at the end of this file.
 
-Status: in progress (not yet written up). Next step (24 Nov 2026 review): transcribe 451 c. 25v (about 19 lines, ASF PAD online), parse the decoded runs, then recount (Dudout's six readings of c. 315 were applied on 1 Dec 2026). Read in part, 6 Nov 2026: 443 c. 315 and 451 c. 25r are read in part; the
-2 Feb letter (443 cc. 316v, 318r) is a transcription job covered by its contemporary decipherment and served as key
-source and held-out test; 451 c. 25v is not transcribed. No site page or README row; escalation steps remain open
-(see Remaining gaps and Escalation).
+Status: **read in part, open avenues** (30 Dec 2026: 362 of 405 cipher words, 89.4%, with DECODE R6094, `r6094/`, Yassin En Naimi, issue #5508). 443 c. 315 is read (184 of 189);
+451 c. 25r-v is read in part (178 of 216). The 2 Feb letter (443 cc. 316v, 318r) is a transcription job covered by its contemporary decipherment and served as
+key source and held-out test. The sections below up to "14 Nov 2026" describe the work of November 2026 with the rebuilt key.
 
 ## Result in one paragraph
 
@@ -247,29 +246,43 @@ network proxy (403), so the second pass was not made; the readings are applied o
   about 100 unread words). Class unchanged: read in part, under the read bar.
 - Credit: Brice Dudout (the six readings and the three corrections, issue #613); the reading stays WAINUT's.
 
+## 30 Dec 2026: DECODE R6094 (`r6094/`, Yassin En Naimi, issue #5508)
+
+[DECODE R6094](https://de-crypt.org/decrypt-web/RecordsView/6094) (ASFi_SIVol3_99, headed "Griffolo Marcello", 1555-1556, filze 443, 451, 615) is a table in the volume that Pietro Domenico Gabbrielli put together in 1865.
+It is not the original key sheet. Yassin En Naimi, with Claude, matched it to the letters. It agrees with WAINUT's key in all the letters and words that both have, except 13 (perché, not per).
+WAINUT's key also has 28, 49, 92 and 93, each from a few places; the present text does not need them (by the contributor's table 28 is cavalli). The table gives 78, 84, 86, 88 and 97, which were open here; by the contributor's statement also 29, 79 and 83, whose values he does not post.
+key.tsv has only the values used in these letters. DECODE allows single key values and short extracts to be published, by the contributor's statement.
+
+| Page | Cipher words, strict count | With the writer's slips allowed (contributor) | State |
+|---|---|---|---|
+| 443 c. 315r-v | 184 of 189 (97.4%) | 183 of 186 | read |
+| 451 c. 25r | 111 of 124 (89.5%) | 117 of 121 | |
+| 451 c. 25v | 67 of 92 (72.8%) | 78 of 92 | |
+| 451 c. 25, whole letter | 178 of 216 (82.4%) | 195 of 213 | read in part |
+
+- c. 25v is copied here for the first time. cc. 315 and 25r start from WAINUT's transcription, with 25 places corrected on the image; the issue lists each of them. In some of them the table decided between look-alike figures.
+- **Dates.** c. 315 is not of 1 February: it recalls what Griffoli wrote on "the 2nd of this month", which is the letter of 2 February (ladders and fire-trumpets for Poggio Imperiale). So it is of February 1555 [1556], after the 2nd.
+  c. 25 is of January: the report in clear on the facing page is signed and dated Siena, 3 January 1555.
+- Checked in the review: our own script gives the posted text; `docs/_replay.py` reproduces the three pages. Not checked: the images (we do not fetch from the Archivio di Stato by script); DECODE itself, which needs a login; the contributor's tests. No person has checked the reading.
+- The older files (`reading_c315.md`, `reading_c25.md` and the rest) stay as they were.
+
+## Transcription doubts
+
+- the 25 places where Yassin En Naimi's copy differs from WAINUT's (issue #5508), such as 315 r12 437876 or 437576 and 25 r16 0396022 or 0334376022 - read: his; checked: image (contributor, with the key), decode, transcription
+- 25 r13, r16 and v11-v16, blots and digits hidden in the gutter - read: as in r6094/transcription.txt, words counted as holes; checked: image (contributor), decode
+
 ## Remaining gaps
 
-- 451 c. 25v (about 19 lines) not transcribed; same key, should read on the same terms. (not attempted)
-- 451 c. 25r r04-r05, r17-r21 and the «...» stretches of 443 c. 315 (r05-r06, *del orladino* in r09): decoded, not
-  parsed. (not attempted)
-- Units 29, 71, 86, 97 and the single-place values 36, 78, 79, 83, 84, 88. (open codes)
-- 443 c. 315 r09, r20, v02: the three one-digit corrections (applied 1 Dec 2026) and the extra joined digits of r20,
-  v01 and v03 have not had a second pass on the image; the ASF server was refused by the session's proxy on 1 Dec 2026.
-  (externally blocked: network)
-- The joined "2_2" groups and the blotted digits on 451 c. 25r; the overwritten sign in r02 is read as 0, not
-  certainly. (illegible in part)
-- The held-out test is small (24 words, 77 units). (too short)
-- Names: Milandrone, "il medico" of Montalcino, Lelio, Alessandro. Check against Cantagalli and the ASF key
-  (Cifrari II serie F. III) if anyone sees it. (not attempted)
+- c. 315: 5 words (71 has no value; a run of odd length; two slips; one digit lost in the gutter) - blocker: illegible; listed in r6094/words.tsv
+- c. 25: 38 words with a slip, a digit hidden in the gutter, or figures that make no sense (v02-v03) - blocker: workable; a second copy without the key would show which slips are the writer's
+- Cantagalli, La guerra di Siena (1962) - blocker: needs-physical-access; it may quote these letters, and would help with Milandrone, "il medico" of Montalcino, Lelio and Alessandro
+- Filza 615, which the heading of R6094 also names - blocker: workable; not searched for more letters in this cipher
 
 ## Escalation
 
-- [x] siblings: the 2 Feb letter (443 cc. 316v-318r) in the same filza gave the key; 451 c. 25r is read with it
-- [x] clear-pages: c. 317r (contemporary decipherment) used for the key (blocks a, b) and the held-out test (block c)
-- [ ] known-keys: the ASF key (Cifrari II serie F. III) is named by the inventory but not online; not seen
-- [ ] print: web search only; Cantagalli, La guerra di Siena (1962), not seen
-- [ ] key-rebuild: units 29, 71, 86, 97 and the single-place values not rebuilt; 451 c. 25v would give more places
-- [ ] retry: blotted digits on 451 c. 25r and the odd groups not retried beyond the two places in the table above.
-  14 Nov 2026: six places of 443 c. 315 retried with Brice Dudout's readings (issue #613), all six supported by the key
-  and the image (section above); applied to the files and recounted on 1 Dec 2026; the second pass on r09, r20 and
-  v02 is still to do (ASF server not reachable from the session)
+- [x] siblings: the 2 Feb letter (443 cc. 316v-318r) gave the first key; 451 c. 25 is read with the same system.
+- [x] clear-pages: c. 317r (contemporary decipherment) used for the first key and the held-out test.
+- [x] known-keys: DECODE R6094 fits (30 Dec 2026).
+- [x] print: web searches of 6 Nov and 30 Dec 2026 found no edition; Cantagalli (1962) not seen.
+- [x] key-rebuild: r6094/key.tsv.
+- [ ] retry: a second copy of c. 25 without the key; filza 615.

@@ -41,7 +41,7 @@
    "id": "asf-mdp384-c78r",
    "read": "read in part",
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 384, c. 78r-v (catalogue 2339)",
-   "date": "undated copy (underlying letter late Jul 1547; cites 22 Jul 1547)",
+   "date": "July 1547 (the cipher itself says Rome, July; the day, 22, is in a doubtful sign)",
    "year": 1547,
    "country": "Italy",
    "route": "[Cardinal Alessandro Farnese] -> [Pier Luigi Farnese], copied in Cosimo I's chancery",
@@ -141,7 +141,7 @@
    "Gemini 4 Carbon (Google DeepMind), orchestrating Gemini 4 Neon and Hydrogen worker agents, with pre-PR adversarial verification via OpenAI Codex (gpt-6.2-astra) and GPT Pro 6; compute and PRs via @tttzqw (c. 78r)"
   ],
   "first_date": "2026-11-08",
-  "last_date": "2026-11-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -237,13 +237,40 @@
    "kind": "reading",
    "what": "Unedited witness decryption of c. 78r (decryption_78r.txt: 1,288/1,337 = 96.3% tokens mapped) and strict cipher-words-only reading audit bracketing model-settled L10 [ferrara] (word_audit_78r.py & v10_relabel.py, clear_markup=⟨⟩): 251/358 sure cipher words (0.701, 107 holes) -> read in part.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "what": "DECODE R6047, a table headed “Vescovo di Forlì” in the volume of keys put together by P. D. Gabbrielli in 1865, matched to c. 78r and to cc. 76r, 77r and 147r (Yassin En Naimi, issue #5507).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "R6047 applied without correction to our transcriptions of cc. 76r, 77r and 147r gives 85%, 91% and 91% of the letters of their decipherments of the time; with the letters shuffled 200 times, at most 12% on c. 76r (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: R6047 on the contributor’s copy of c. 78r gives 347 of 364 cipher words. On the independent copy transcription_78r.txt it gives 260 of 366 of the same words. With the letters of the key shuffled 20 times, 67 at most. The two copies agree on 1,213 of 1,341 groups and differ in about 100 places, mostly look-alike figures.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The prefix-code key of c. 76r was learned from c. 79r (L01-L13) and extended across sibling bilingual witnesses c. 77r and c. 147r/148r in the same filza (witness_alignment.tsv) to decipher c. 78r (catalogue 2339) in part.",
+  "method_basis": "The prefix-code key of c. 76r was learned from c. 79r (L01-L13) and extended across sibling bilingual witnesses c. 77r and c. 147r/148r in the same filza (witness_alignment.tsv) to decipher c. 78r (catalogue 2339) in part. On 30 Dec 2026 the table of DECODE R6047 was matched to c. 78r and gives nearly all of it.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -282,9 +309,9 @@
    },
    "notes": "Witness-key validation on c. 78r with dynamic PASS/FAIL exit gate (validate_c78r.py -> validation_78r.txt, 20 Nov 2026; verified FAIL exit=1 on all-'e' and all-'a' constant keys; farnese1547 excluded from 5-gram Italian LM, no target lexicon boosts; note Brice Dudout had reserved c. 78r L12-L18 as held-out lines and this pass examined all 27 lines, so it is not reported as an untouched out-of-sample split): full page 1,337 tokens (1,288 mapped = 96.3%) LM/char -2.4114 (z=+6.38 vs 200 class-preserving shuffled keys, z=+37.19 vs 200 shuffled streams; Cov>=5 0.5357, z=+8.87 / +31.46, p=0.0050); revisited L12-L18 subset (368 tokens) LM/char -2.4484 (z=+5.81 / +21.15). Independent blind SA (mcmc_solver.py) also recovered real Italian (-2.254 vs -3.186 best of 10 shuffled streams). Brice Dudout's c. 76r held-out L14-L18 validation remains untouched in validation.txt (0.695 vs best of 200 shuffled keys 0.218, partial)."
   },
-  "fraction_read": 0.701,
+  "fraction_read": 0.888,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_78r.md (word_audit_78r.py & v10_relabel.py, clear_markup=⟨⟩): 251 of 358 cipher words sure under witness key alone (0.701, 107 holes; 1,288/1,337 = 96.3% cipher tokens mapped); reading_76r.md: 192 of 243 words certain or probable under frozen key_76r.tsv (0.790).",
+  "fraction_read_source": "c. 76r: 192 of 243 words (reading_76r.md). c. 78r with DECODE R6047: 347 of 364 cipher words (c78r_r6047/words.tsv, written by decode.py count). Together 539 of 607. Before 30 Dec 2026 c. 78r stood at 251 of 358 (reading_78r.md).",
   "codes_open": {
    "open": 14,
    "total": 43,
@@ -315,12 +342,20 @@
     "role": "solution",
     "note": "c. 78r blind transcription, sibling transcriptions and alignment of c. 77r and c. 147r/148r (key_mdp384_witness.tsv, witness_alignment.tsv), unedited witness decryption, reading, hole audit, and statistical validation (Gemini 4 Carbon via @tttzqw; pre-PR adversarial checks via OpenAI Codex gpt-6.2-astra and GPT Pro 6)",
     "date": "2026-11-26"
+   },
+   {
+    "who": "ennaimi",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5507",
+    "note": "DECODE R6047 matched to c. 78r and its neighbours; c. 78r copied again, read and translated, with Claude"
    }
   ],
   "key_file": [
    "key_76r.tsv",
    "key_mdp384_witness.tsv",
-   "key_78r_extensions.tsv"
+   "key_78r_extensions.tsv",
+   "c78r_r6047/key.tsv"
   ],
   "gaps": [
    {
@@ -329,14 +364,14 @@
     "detail": "key_76r.tsv kept frozen; key_mdp384_witness.tsv resolves the previously missing L14-L18 nomenclators (Francia, Italia, Inghilterra, Ambasciatore, piu, detto)"
    },
    {
-    "item": "c. 78r (catalogue 2339): 37 unresolved hapax codes and contextual hypotheses ([76], [47], [84], [65], [61], [18], [87], [55], [80], [?Svizzeri], [?principe], [?ancora], [?Ambasciatore], [?il])",
-    "blocker": "open-codes",
-    "detail": "unattested in the three online bilingual witnesses; archival key sheets (ASF Cifrari II serie, 1536-1573) are not digitised online"
+    "item": "c. 78r: the figures of about 100 groups",
+    "blocker": "workable",
+    "detail": "the copy used for the reading and the independent copy in transcription_78r.txt differ there; the contributor took the figure that the text asks for where the shape did not decide. A reader without the key should settle them on the image"
    },
    {
-    "item": "c. 78r (catalogue 2339): 70 words affected by target-only homophones (20=i, 55=p, 36=pe), model-settled L10 [ferrara], L13 extra 6=e, scribal slips, and disputed L15-L17 figures",
-    "blocker": "no-key-material",
-    "detail": "all marked as holes in reading_78r.md and listed in holes_78r.md; needs additional MdP 384 bilingual witnesses or a human paleographer's full check on the scan"
+    "item": "c. 78r: 17 words: slips, a smeared place, two day numbers with a sign that the table gives as a title, and the words ne, hone, ofitiu",
+    "blocker": "illegible",
+    "detail": "listed in c78r_r6047/words.tsv"
    }
   ],
   "texts": [
@@ -350,35 +385,41 @@
     "translation": "translation_76r.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.79,
+    "read_share": 0.7901,
     "summary": "The writer reports that the French ambassador at Rome advised his young King (taken to be Henri II) to keep what his father left him rather than seek glory in a war; but the King's ardour, encouraged by great men of France, cannot be held back, and the ambassador is urged to work for union with England.",
     "reading_review": {
      "grade": "B",
      "by": "Brice Dudout (with Claude)",
      "date": "2026-11-09",
      "note": "read as sentences against c. 79r: 79% of words by the key, the rest restored from the decipherment of the time; coherent but raw (divergences of wording listed)"
-    }
+    },
+    "cipher_words": 243,
+    "holes": 51
    },
    {
     "doc": "asf-mdp384-c78r",
-    "label": "c. 78r (catalogue 2339, Cardinal Alessandro Farnese to Pier Luigi Farnese), undated copy (underlying letter late Jul 1547)",
-    "transcription": "transcription_78r.txt",
-    "reading_review": {
-     "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "The petition for promotion and the dispatch of the Bishop of Ceneda to France are intelligible in the normalized Italian. The cipher leaves numbered groups open, including [87] before Reims, and the substitute for Dandino is uncertain. The supplied identities in the English commentary do not resolve those groups. Compared the filed decryption, reading and translation; no manuscript image check."
-    },
-    "decryption": "decryption_78r.txt",
-    "reading": "reading_78r.md",
-    "translation": "translation_78r.md",
-    "language": "it",
+    "label": "c. 78r (catalogue 2339), copy of a letter of Cardinal Alessandro Farnese to the Duke of Piacenza, Rome, July 1547",
+    "transcription": "c78r_r6047/transcription.txt",
+    "decryption": "c78r_r6047/decryption.txt",
+    "reading": "c78r_r6047/reading.md",
+    "translation": "c78r_r6047/translation.md",
     "state": "read in part",
-    "read_share": 0.701,
-    "clear_markup": "⟨⟩",
-    "summary": "Cardinal Alessandro Farnese reports that the French envoy Lancelot de Carle (il Protonotario Carlo) is departing Venice after failing to draw the Signoria into an anti-Imperial defensive league with France and the Swiss, and will travel via [Ferrara] to Rome to press Pope Paul III on the league, the cardinalate for Charles de Guise (Reims), and French benefice rights; Pier Luigi is instructed how to receive him while Paul III recovers from catarrh and the Bishop of Ceneda is dispatched to France."
+    "language": "it",
+    "cipher_words": 364,
+    "holes": 17,
+    "read_share": 0.9533,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5507 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout. The share is above our bar, but the state stays in part until about 100 doubtful figures are settled on the image without the key. No person has checked it."
+    },
+    "summary": "The Pope’s side tells the Duke of Piacenza how to receive a French envoy who seeks a league against the Emperor: with friendly words, while finding out what he brings."
    }
   ],
-  "notes": "c. 76r's text is known from c. 79r; Brice Dudout's frozen key_76r.tsv is preserved untouched. Extending the key across two further bilingual witnesses in the same filza (c. 77r, c. 147r/148r; witness_alignment.tsv) deciphers c. 78r (catalogue 2339) in part (96.3% of cipher tokens mapped by witness key alone; 251/358 = 0.701 sure cipher words under the strict cipher-words-only bar, so classed read in part)."
+  "notes": "c. 76r's text is known from c. 79r; Brice Dudout's frozen key_76r.tsv is preserved untouched. Extending the key across two further bilingual witnesses in the same filza (c. 77r, c. 147r/148r; witness_alignment.tsv) deciphers c. 78r (catalogue 2339) in part (96.3% of cipher tokens mapped by witness key alone; 251/358 = 0.701 sure cipher words under the strict cipher-words-only bar, so classed read in part).",
+  "key_evidence": "c. 76r: a held-out passage against the decipherment of the time (0.695 against 0.218). c. 78r: a table in DECODE (R6047) that the letter had no part in; by the contributor’s count it also gives 85 to 91% of the letters of three decipherments of the time in the same volume."
  }
 }

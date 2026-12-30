@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Louis de Marteville to Elbert de Hochepied, Stockholm, 1754 &mdash; cipher, matched with its code volume</title>
+<meta name="description" content="The Dutch envoy in Stockholm tells his colleague in Constantinople, in numbers, who had the Danish minister recalled in 1754. The embassy&rsquo;s own code volume gives every word.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">b326 770 b68 15 18 29 12 58 22 19 813<br>het is de fransche [table 15] c a b a l e die</div>
+  <p class="kicker">Stockholm to Constantinople &middot; code numbers &middot; 8 October 1754 &middot; matched with the original code volume</p>
+  <h1>The French cabal in Stockholm, 1754</h1>
+  <p class="sub">A Dutch envoy writes politely in French. Then come eleven lines of numbers, in Dutch.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">External key matched &middot; complete (64 of 64 cipher words)</span></p>
+<dl>
+  <dt>The letter</dt><dd>Louis de Marteville, envoy of the States General in Stockholm, to Baron Elbert de Hochepied, their ambassador in Constantinople.</dd>
+  <dt>Where</dt><dd>Nationaal Archief, The Hague, 1.02.20 inv. 227, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/227/file/NL-HaNA_1.02.20_227_0067" rel="noopener">scan 0067</a>.</dd>
+  <dt>The cipher</dt><dd>119 numbers for words and letters.</dd>
+  <dt>How it was deciphered</dt><dd>With the original code volume, inv. 164 of the same archive.</dd>
+  <dt>How sure</dt><dd>64 of 64 cipher words. Most of the numbers were compared with the scan. No person has checked the text.</dd>
+  <dt>Still open</dt><dd>Nothing in this letter.</dd>
+  <dt>Credit</dt><dd>Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/issues/5524" rel="noopener">issue #5524</a>).</dd>
+</dl>
+</div>
+
+<h2 id="key"><span class="num">01</span> The key</h2>
+<p>Jacob Houtrouw found the key in the same archive. The embassy&rsquo;s own code volume survives there, in a cover marked &ldquo;Cyffer met Swart&rdquo;.</p>
+<p>It has two parts. The first is a book of words in alphabetical order, each with a number: 770 is <i>de</i>, 2&prime;414 is <i>Rusland</i>. A bar or a tick over the number tells which run of the book it is from.</p>
+<p>The second part is for spelling. There are 24 tables of letters, and each one starts the alphabet one letter later than the one before. A number such as 15 in the text means: from here on, use table 15.</p>
+<figure class="creveal" data-src="reveal/marteville1754.json"></figure>
+<p>The match was tried first on a letter of 20 September 1753, which has its decipherment of the time beside it. By the contributor&rsquo;s count, 113 of its 114 words agree.</p>
+
+<h2 id="text"><span class="num">02</span> What it says</h2>
+<p>In French, Marteville reports that Count Wedel-Fries, the minister of Denmark, is to go to the court of France. The numbers tell the reason:</p>
+<blockquote lang="nl"><p>Het is de fransche cabale die het rappel van gemelde Graef geeffectueert heeft, als synde niet na hun smaak. De saken tuschen de Coning van Sweeden ende de Senaat uerwarren zig hoe langer hoe meer, hetwelke een tumultueusen ryxdagh voorspelt. Rusland geeft weynich of niet om het geprojecteert nieuw transport na Finland, soowel als om al het geen men alhier aan die kant voorneemt.</p></blockquote>
+<blockquote><p>It is the French cabal that has brought about the recall of the said Count, as he was not to their taste. Matters between the King of Sweden and the Senate grow more and more entangled, which foretells a tumultuous Diet. Russia cares little or nothing about the newly planned transport to Finland, nor about anything else that they undertake here on that side.</p></blockquote>
+<p>The Diet met in 1755 and <a href="https://runeberg.org/hisweden/0279.html" rel="noopener">took the side of the Council against the King</a>, as the contributor notes.</p>
+
+<h2 id="sure"><span class="num">03</span> How sure is it?</h2>
+<ul>
+<li>All 64 words come straight from the volume. Nothing had to be guessed.</li>
+<li>We compared the ten lines of the right page and one letter table with the scans, and they agree. One figure was corrected by the writer; its shape is clear.</li>
+<li>We did not compare the last line of the left page or the entries of the word book.</li>
+<li>No person has checked the text.</li>
+<li>The contributor looked through the whole volume and found decipherments of the time for seven other letters, but none for this one.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Nationaal Archief, The Hague, 1.02.20, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/227/file/NL-HaNA_1.02.20_227_0067" rel="noopener">inv. 227, scan 0067</a> (the letter) and <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/164/file/NL-HaNA_1.02.20_164_0022" rel="noopener">inv. 164, scan 0022</a> (first page of the word book).</li>
+<li>Jacob Houtrouw, <a href="https://github.com/dbourdeau/cyphersolver/issues/5524" rel="noopener">issue #5524</a> (text CC BY 4.0).</li>
+</ul>
+<p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/marteville1754">targets/marteville1754</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "target": "voigt1667",
+ "title": "Voigt’s false balance: a cipher answer in *Nova Arithmetica Juridica*, Hamburg 1667",
+ "documents": [
+  {
+   "id": "ex45",
+   "read": "read",
+   "shelfmark": "Bayerische Staatsbibliothek, Munich, 4 Math.p. 383 (bsb10053926), scan 66; second copy 4 J.austr. 17#Beibd.1 (bsb10506454), scan 62",
+   "date": "1667",
+   "year": 1667,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1062,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.digitale-sammlungen.de/en/view/bsb10053926?page=66",
+    "image_quality": "good",
+    "notes": "Contributor's agent; every cipher line compared letter by letter with the second Munich copy (4 Math.p. 383, scan 66), and the upper half of the page also with the first copy (4 J.austr. 17, scan 62) (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "The alphabet has 24 letters (i and j are one letter, so are u and v). In the first line of cipher each letter is moved one place on, in the second line two places, in the third three, and so on to 23. In the second passage the count starts again with one. In addition a few signs stand for whole words: a bar for Arm, the sign of Libra for Wage, a triangle for Gewicht, a circle for Schale, two strokes for multiplicirt, a row of points for Theile. The meaning of the signs is taken from the sense and from the lines in clear, where Voigt uses the same signs.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment was found: the project’s own files, and a web search (30 December 2026). By the contributor’s look at the preface, the neighbouring problems and the end of the book, no key and no solution is printed there. The review opened the page with the cipher in both copies, not the rest of the book."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Every printed line is a simple shift, and the shift grows by one from line to line, so the key can be found from the passage alone.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 217 of 221 words. Page images: every cipher line compared letter by letter with the second Munich copy (4 Math.p. 383, scan 66), and the upper half of the page also with the first copy (4 J.austr. 17, scan 62). ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Every printed line is a simple shift, and the shift grows by one from line to line, so the key can be found from the passage alone.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9819,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "217 of 221 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The shift follows the lines without a break through 26 lines, and the words give connected German. The two arms of 13 and 12 parts agree with the sum in clear on the same page: 312 to 288."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5485",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5485)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "four misprinted words: st[eh]et, l[ie]gen, gl[e]ich, schw[e]r",
+    "blocker": "illegible",
+    "detail": "both copies have the same setting of type"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ex45",
+    "label": "Exemplum 45, leaf G iij verso",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 221,
+    "holes": 4,
+    "read_share": 0.9819,
+    "summary": "How a balance with unequal arms cheats the buyer, and how much he loses in the case at hand.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5485 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "217 of 221 cipher words from the key; a connected and correct explanation of the lever. No person has checked it."
+    }
+   }
+  ]
+ }
+}

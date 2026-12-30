@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "target": "briefwechsel1746",
+ "title": "“How anyone may attain the Cabala”: a passage in cipher, Frankfurt 1746",
+ "documents": [
+  {
+   "id": "p543",
+   "read": "read in part",
+   "shelfmark": "Bayerische Staatsbibliothek, Munich, Epist. 124-1/6 (bsb10402359), scan 77",
+   "date": "1746",
+   "year": 1746,
+   "country": "Germany",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 219,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.digitale-sammlungen.de/en/view/bsb10402359?page=77",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all seven lines compared with scan 77 (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter stands one place further on in an alphabet of 25 letters, in which i and j are one letter: a is b, i is k, u is v, z is a. To read, go one place back.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment was found: the project’s own files, and a web search (30 December 2026). By the contributor’s look at all 98 scans the volume gives no key and no solution; the review opened only scan 77."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Every letter is moved one place, so the shift can be found from the passage alone.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 34 of 37 words. Page images: all seven lines compared with scan 77. ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Every letter is moved one place, so the shift can be found from the passage alone.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9189,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "34 of 37 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "Thirty-four of 37 words give correct German of the time in one connected sentence, and the word ermanglen stands in clear two lines further down."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5495",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5495)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "three words printed with a wrong letter: acad[e]mien, [s]ollen, [er]manglen",
+    "blocker": "illegible",
+    "detail": "the print itself is wrong; no second edition is known to us"
+   },
+   {
+    "item": "the end: the cipher stops after bis an das",
+    "blocker": "illegible",
+    "detail": "one word, perhaps Ende, is not printed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "p543",
+    "label": "Letter 33, page 543",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "de",
+    "cipher_words": 37,
+    "holes": 3,
+    "read_share": 0.9189,
+    "summary": "A proposal to found a learned society for the Cabala, like the academies of the sciences.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5495 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "34 of 37 cipher words from the key; one connected German sentence. No person has checked it."
+    }
+   }
+  ]
+ }
+}

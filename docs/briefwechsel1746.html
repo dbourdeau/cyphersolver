@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How anyone may attain the Cabala: a proposal in cipher, Frankfurt 1746</title>
+<meta name="description" content="A Frankfurt periodical of 1746 promises a way to the Cabala for everyone, but prints it in cipher. The secret is a plan for a learned society.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Hmfkdixkf bmmf Tdkfoafo<br>Gleichwie alle Scienzen<br>b = a &middot; c = b &middot; k = i &middot; a = z</div>
+  <p class="kicker">Frankfurt am Main &middot; 1746 &middot; key recovered from the ciphertext alone</p>
+  <h1>How anyone may attain the Cabala: a proposal in cipher, Frankfurt 1746</h1>
+  <p class="sub">The title page promises a way for everyone to reach the art. On page 543 it comes at last, &ldquo;in a steganographic script&rdquo;.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial (34 of 37 cipher words)</span></p>
+<dl>
+  <dt>The book</dt><dd><i>Literalischer Briefwechsel</i>, sixth part, Frankfurt 1746: invented letters on learned matters, here on the Cabala. The author signs M. V. D. de E.</dd>
+  <dt>Where</dt><dd><i>Bayerische Staatsbibliothek</i>, Munich, Epist. 124-1/6, page 543.</dd>
+  <dt>The cipher</dt><dd>Each letter is replaced by the next one. It is a printed puzzle: the author wants the reader to solve it.</dd>
+  <dt>How the key was found</dt><dd>From the seven lines alone.</dd>
+  <dt>How sure</dt><dd>34 of 37 cipher words come out exactly (91.9%). An AI agent compared all seven lines with the scan. No person has checked the reading.</dd>
+  <dt>Still open</dt><dd>Three misprinted words, and the last word, which the printer left out.</dd>
+  <dt>Credit</dt><dd>Bryce Adams, with Antigravity (Gemini).</dd>
+</dl>
+</div>
+
+<h2 id="text"><span class="num">01</span> The proposal</h2>
+<figure data-credit="Bayerische Staatsbibliothek, Munich, Epist. 124-1/6, scan 77, via the Munich Digitization Center"><img src="briefwechsel1746_p543.jpg" width="946" height="590" alt="Seven lines of cipher in roman type under a German heading in black letter" loading="lazy">
+<figcaption>&ldquo;Proposal how anyone may attain the Cabala, laid before the world in a steganographic script.&rdquo; After <i>ebt</i> the text goes on in clear German. <span class="credit">Image: Bayerische Staatsbibliothek, Munich, Epist. 124-1/6, scan 77, via the Munich Digitization Center.</span></figcaption></figure>
+<figure class="creveal" data-src="reveal/briefwechsel1746.json"></figure>
+<p>The three letters before this page explain the Cabala and list books on it, among them the <i>Steganographia</i> of Trithemius.</p>
+<p>What the cipher hides is not a spell. The author wants a society that studies the Cabala together, as the academies do for the sciences.</p>
+<p>Bayerische Staatsbibliothek, Munich, Epist. 124-1/6 (bsb10402359), scan 77. <a href="https://www.digitale-sammlungen.de/en/view/bsb10402359?page=77" rel="noopener">Page online</a>. 34 of 37 words.</p>
+<p class="ct" translate="no">Hmfkdixkf bmmf Tdkfoafo efofo bdbebnkfo / kisfo gmps voe bvgobin av ebodlfo, bmtp / spmmfo bvdi fkokhf fkof dbcbmktuktdif / hftfmmtdibggu bvgskdiufo, bmmft xpim / efmkcfsksfo, fovdmfksfo, voe bvttuvekfsfo, / tp xkse efs ovafo okdiu benbohmfo, xkse bvdi / cmfkcfo ckt bo ebt</p>
+<blockquote lang="de" translate="no"><p>Gleichwie alle Scienzen denen acad[e]mien / ihren flor und aufnahm zu dancken, also / [s]ollen auch einige eine cabalistische / gesellschafft aufrichten, alles wohl / deliberiren, enucleiren, und ausstudieren, / so wird der nuzen nicht [er]manglen, wird auch / bleiben bis an das</p></blockquote>
+<blockquote><p>As all sciences owe their bloom and rise to the academies, so should some people found a cabalistic society, weigh everything well, open it up and study it out. Then the profit will not be wanting, and will also remain until the …</p></blockquote>
+<p class="muted">Words in {braces} are in clear on the page. [Square brackets] mark what the key does not give: a letter put right, or an open number.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Each letter stands one place further on in an alphabet of 25 letters, in which i and j are one letter: a is b, i is k, u is v, z is a. To read, go one place back.</p>
+<p>Thirty-four of 37 words give correct German of the time in one connected sentence, and the word <i>ermanglen</i> stands in clear two lines further down.</p>
+
+<h2 id="open"><span class="num">03</span> What is open</h2>
+<ul>
+<li>three words printed with a wrong letter: <i>acad[e]mien</i>, <i>[s]ollen</i>, <i>[er]manglen</i>: the print itself is wrong; no second edition is known to us.</li>
+<li>the end: the cipher stops after <i>bis an das</i>: one word, perhaps <i>Ende</i>, is not printed.</li>
+</ul>
+
+<h2 id="check"><span class="num">04</span> What was checked</h2>
+<ul>
+<li><b>The count.</b> The key was run by script. A word counts only if the key gives it exactly; one wrong, missing or supplied letter makes it a gap, also when the sense is clear.</li>
+<li>Three words have a wrong letter in the print: <i>bdbebnkfo</i> (acadamien), <i>spmmfo</i> (rollen for <i>sollen</i>, the s was not moved) and <i>benbohmfo</i> (admanglen for <i>ermanglen</i>). The sense is clear, but by our rule they are holes: 34 of 37 words are 91.9%, and the rule for short texts allows two holes, not three.</li>
+<li><b>The images.</b> All seven lines compared with scan 77. </li>
+<li><b>Earlier readings.</b> No earlier decipherment was found: the project’s own files, and a web search (30 December 2026). By the contributor’s look at all 98 scans the volume gives no key and no solution; the review opened only scan 77.</li>
+
+<li><b>Limits.</b> The comparison was made by an AI agent. No person has checked the signs or the reading.</li>
+</ul>
+
+<h2 id="credit"><span class="num">05</span> Who did what</h2>
+<ul>
+<li><b>Bryce Adams</b>, with Antigravity (Gemini): transcription, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/5495" rel="noopener">issue #5495</a>, CC BY 4.0).</li>
+
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Bayerische Staatsbibliothek, Munich, <a href="https://www.digitale-sammlungen.de/en/view/bsb10402359?page=77" rel="noopener">Epist. 124-1/6, scan 77</a>.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes are in the folder <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/briefwechsel1746">briefwechsel1746</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
