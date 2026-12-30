@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Passaic is not seaworthy: two Confederate messages in cipher, 1862 and 1863</title>
+<meta name="description" content="General Beauregard reports on a Union ironclad from Charleston, and the signal officer in Savannah confirms a new alphabet after a deserter went over to the enemy. Two Confederate ciphers.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">jpzgsvzp gqldjfsagdq osmo tsoosgh go qda &hellip;<br>reliable information says passaic is not &hellip;<br>j = r &middot; p = e &middot; z = l &middot; g = i &middot; s = a</div>
+  <p class="kicker">Charleston and Savannah &middot; two messages, two keys &middot; 1862 and 1863</p>
+  <h1>The Passaic is not seaworthy: two Confederate messages in cipher, 1862 and 1863</h1>
+  <p class="sub">Two lines from the letter-books of the Confederate army: one about a broken ironclad, one about a key that had to be changed.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Charleston: ciphertext-only break, in full (13 of 14 cipher words) &middot; Savannah: known keyword, in part (11 of 20)</span></p>
+<dl>
+  <dt>The messages</dt><dd>General Beauregard to General Cooper in Richmond, Charleston, 10 December 1862. Captain Joseph Manigault to Lieutenant James Cary in Richmond, Savannah, 7 September 1863.</dd>
+  <dt>Where</dt><dd>National Archives of the United States, Record Group 109, in two letter-books of the Confederate army.</dd>
+  <dt>The ciphers</dt><dd>Two different ones. Charleston: each letter always has the same substitute. Savannah: a Vigen&egrave;re cipher with the keyword OUR DESTINY IS ONE.</dd>
+  <dt>How the keys were found</dt><dd>Charleston: from the 75 cipher letters alone. Savannah: the keyword was known from other Confederate messages, and it fits.</dd>
+  <dt>How sure</dt><dd>13 of 14 and 11 of 20 words come out exactly. The sense of both is clear. AI agents copied each message twice. No person has compared the copies with the scans.</dd>
+  <dt>Read before us</dt><dd>We found no earlier reading of either message.</dd>
+  <dt>Still open</dt><dd>One letter in the Charleston text; nine words of the Savannah copy with a clerk&rsquo;s slips.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents.</dd>
+</dl>
+</div>
+
+<h2 id="list"><span class="num">01</span> The two messages</h2>
+<p>&ldquo;Words&rdquo; are the words that the key gives exactly as they were written. A text of fewer than 40 cipher words with at most two gaps counts as deciphered in full.</p>
+<table>
+<tr><th>Message</th><th>Date</th><th>Cipher</th><th>Words</th><th>Result</th><th>Contributor</th></tr>
+<tr><td><a href="#beauregard1862">Beauregard, Charleston, to Cooper</a><br><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/beauregard1862"><code translate="no">beauregard1862</code></a></td><td>10 December 1862</td><td>one substitute for each letter</td><td>13 of 14</td><td>deciphered in full (short text)</td><td>Andrew Beling</td></tr>
+<tr><td><a href="#manigault1863">Manigault, Savannah, to Cary</a><br><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/manigault1863"><code translate="no">manigault1863</code></a></td><td>7 September 1863</td><td>Vigen&egrave;re, keyword OURDESTINYISONE</td><td>11 of 20</td><td>deciphered in part</td><td>Andrew Beling</td></tr>
+</table>
+<p class="muted">In the readings, [square brackets] mark words in which the key gives a wrong or missing letter that we put right.</p>
+
+<h2 id="beauregard1862"><span class="num">02</span> Charleston, 1862: the <i>Passaic</i> is not seaworthy</h2>
+<figure class="creveal" data-src="reveal/beauregard1862.json"></figure>
+<p>The telegram begins in clear with foreign warships off Charleston: the French steamer <i>Milan</i>, the English steamers <i>Petrel</i> and <i>Cadmus</i>. Then come two lines in cipher:</p>
+<p class="ct" translate="no" data-term-ok>jpzgsvzp gqldjfsagdq osmo tsoosgh go qda opsrdjaim iso udqp ut ad rsoigquadq ldj jptsgjo</p>
+<blockquote><p>10 December 1862 (13 of 14): Reliable information says Passaic is not seaworthy, has gone [up] to Washington for repairs.</p></blockquote>
+<p>The <i>Passaic</i> was a new ironclad of the Union navy. In early December 1862 she sailed south, was found unfit for sea, and went to the Washington Navy Yard. So the news was right.</p>
+<p><b>The key.</b> Word breaks are kept, and each letter always has the same substitute: <i>j</i> is r, <i>p</i> is e, <i>o</i> is s. A script changed the table step by step until the text looked most like English. No words were guessed. A test with 2,000 random keys gave none as good. 18 of the 26 letters occur; the other eight are unknown.</p>
+<p><b>The gap.</b> The clerk wrote <i>ut</i>, which gives <i>gp</i>. The sense asks for <i>up</i>, so the first letter is probably an <i>n</i> that looks like a <i>u</i>.</p>
+<p><b>Beauregard&rsquo;s own cipher?</b> Four days later he wrote to General Whiting and sent &ldquo;a telegraphic cipher for use between us in cases of importance&rdquo; (quoted on Satoshi Tomokiyo&rsquo;s site <i>Cryptiana</i>, from the <i>Official Records</i>). It may be this one. No proof is known.</p>
+
+<h2 id="manigault1863"><span class="num">03</span> Savannah, 1863: a new alphabet and a key word</h2>
+<p>A man of the Signal Corps in East Florida had deserted to the enemy. Richmond therefore sent out a new signal alphabet and a new key word. Manigault, signal officer in Savannah, answered in cipher:</p>
+<p class="ct" translate="no" data-term-ok>W lryi lam mvgf gs owbgoemgem lvr vswvetl hn lmcj zrxwyi gelxl fcx xwervh wfgxsbvvh fsj ezjyafwm iab svm jsfx</p>
+<blockquote><p>7 September 1863 (11 of 20): I [have] the [honor] to [acknowledge] the [receipt] of your [letter] dated Sep [first] [containing] new [alphabet] and [key] word.</p></blockquote>
+<p>Two days before, on the same page of the letter-book, he explains the matter in clear to Lieutenant Markoe in Charleston. The next page lists the stations that got the new alphabet, with the note &ldquo;returned and destroyed&rdquo;.</p>
+<p><b>The key.</b> The fifteen letters of <i>Our destiny is one</i> give fifteen shifts in turn. Tomokiyo&rsquo;s survey of Confederate keywords has this one from messages of early 1864. The Savannah letter is four to six months older than those.</p>
+<p><b>Open.</b> Nine words have slips. The clerk wrote <i>g</i> for <i>q</i> three times, and in four places letters are lost, split or run together. The original that went to Richmond was not found.</p>
+
+<h2 id="check"><span class="num">04</span> What was checked, and what was not</h2>
+<ul>
+<li><b>The keys.</b> A second AI agent ran the scripts again and got the same counts.</li>
+<li><b>The scans.</b> The contributor&rsquo;s agents copied each message twice, the second time without the key. Our own check did not open the scans.</li>
+<li><b>Earlier readings.</b> The contributor searched the <i>Official Records</i> of the army (series I, volume 14, and volume 28, part 2) and of the navy (series I, volume 13), both pages of <i>Cryptiana</i>, and the web. Nothing was found.</li>
+</ul>
+
+<h2 id="credit"><span class="num">05</span> Who did what</h2>
+<ul>
+<li><b>Andrew Beling</b>, with AI agents, found the two messages, copied them, recovered the Charleston key, matched the Savannah keyword and made the readings (pull request <a href="https://github.com/dbourdeau/cyphersolver/pull/5352" rel="noopener">#5352</a>, CC BY 4.0).</li>
+<li><b>Satoshi Tomokiyo</b> collected the Confederate keywords on <i>Cryptiana</i>, <i>Our destiny is one</i> among them.</li>
+<li>Other Confederate keywords on this site: <a href="johnston1863.html">Johnston to Seddon, June 1863</a>, and <a href="maury1864b.html">Maury to Taylor, November 1864</a>.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Charleston: US National Archives, Record Group 109, chapter II, volume 48, <a href="https://catalog.archives.gov/id/18255161" rel="noopener">NAID 18255161</a>, frame 34, manuscript page 41.</li>
+<li>Savannah: Record Group 109, chapter VIII, volume 32 misc., <a href="https://catalog.archives.gov/id/7557411" rel="noopener">NAID 7557411</a>, frame 25, manuscript page 38.</li>
+<li>S. Tomokiyo, <i>Cryptiana</i>: <a href="https://cryptiana.web.fc2.com/code/civilwar4.htm" rel="noopener">Confederate ciphers: Vigen&egrave;re keywords</a>, and <a href="https://cryptiana.web.fc2.com/code/civilwar5.htm" rel="noopener">other than Vigen&egrave;re</a>.</li>
+</ul>
+<p class="muted">Transcriptions, keys, readings and notes are in the folders <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/beauregard1862"><code translate="no">beauregard1862</code></a> and <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/manigault1863"><code translate="no">manigault1863</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

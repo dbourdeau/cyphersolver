@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unable to decipher: three American messages in cipher, 1862, 1875 and 1877</title>
+<meta name="description" content="An admiral in Bangkok, a diplomat in Berlin and a general in Santa Fe write in three ciphers. The Navy Department could not decipher the telegram from Bangkok; one lost letter was enough.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Gjbby Ggjen Grhn Bibce Nibvi &hellip;<br>Consul says Siamese Government &hellip;<br>keyword EVOJ: go back 4, 21, 14, 9 places</div>
+  <p class="kicker">Bangkok, Berlin, Santa Fe &middot; three messages, three keys &middot; 1862 to 1877</p>
+  <h1>Unable to decipher: three American messages in cipher, 1862, 1875 and 1877</h1>
+  <p class="sub">&ldquo;Write to Reynolds that the Dept was unable to decipher his telegram from Bangkok.&rdquo;</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (75 of 101 cipher words)</span></p>
+<dl>
+  <dt>The messages</dt><dd>General Carleton in Santa Fe, December 1862; Nicholas Fish in Berlin, December 1875; Admiral Reynolds in Bangkok, January 1877. Three different ciphers.</dd>
+  <dt>Where</dt><dd>National Archives of the United States, Record Groups 107, 59 and 45, on microfilm.</dd>
+  <dt>The ciphers</dt><dd>Santa Fe: each letter moved one place. Berlin: a mixed alphabet with five shifts in turn. Bangkok: four shifts in turn, with the keyword EVOJ.</dd>
+  <dt>How the keys were found</dt><dd>From the cipher letters alone. For Berlin the mixed alphabet was already known from a code book in the archive.</dd>
+  <dt>How sure</dt><dd>19 of 22, 41 of 53 and 15 of 26 words come out exactly. The sense of all three is clear; the other words have wrong or lost letters. AI agents copied each message twice. No person has compared the copies with the scans.</dd>
+  <dt>Read before us</dt><dd>We found no earlier reading. In February 1877 the Navy Department wrote that it could not decipher the message from Bangkok.</dd>
+  <dt>Still open</dt><dd>The damaged words, and who &ldquo;old Rhotan&rdquo; was.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents.</dd>
+</dl>
+</div>
+
+<h2 id="list"><span class="num">01</span> The three messages</h2>
+<p>&ldquo;Words&rdquo; are the words that the key gives exactly as they were written. One wrong or missing letter makes a word a gap, also when the sense is clear.</p>
+<table>
+<tr><th>Message</th><th>Date</th><th>Cipher</th><th>Words</th><th>Result</th><th>Contributor</th></tr>
+<tr><td><a href="#reynolds1877">Reynolds, Bangkok, to the Navy</a><br><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/reynolds1877"><code translate="no">reynolds1877</code></a></td><td>31 January 1877</td><td>four shifts in turn (Vigen&egrave;re), key EVOJ</td><td>15 of 26</td><td>deciphered in part</td><td>Andrew Beling</td></tr>
+<tr><td><a href="#nfish1875">Nicholas Fish, Berlin, to Hamilton Fish</a><br><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nfish1875"><code translate="no">nfish1875</code></a></td><td>7 December 1875</td><td>mixed alphabet, five shifts in turn, key JASMIN</td><td>41 of 53</td><td>deciphered in part</td><td>Andrew Beling</td></tr>
+<tr><td><a href="#carleton1862">Carleton, Santa Fe, to West</a><br><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/carleton1862"><code translate="no">carleton1862</code></a></td><td>16 December 1862</td><td>each letter one place on</td><td>19 of 22</td><td>deciphered in part</td><td>Andrew Beling</td></tr>
+</table>
+<p class="muted">In the readings, [square brackets] mark letters that the key does not give: a wrong letter that we put right, or a lost one.</p>
+
+<h2 id="reynolds1877"><span class="num">02</span> Bangkok, 1877: the Navy could not decipher it</h2>
+<figure class="creveal" data-src="reveal/reynolds1877.json"></figure>
+<p>Rear Admiral William Reynolds commanded the American ships in Asia. In January 1877 he was in Bangkok. Siam had sent a large collection to the Centennial Exhibition in Philadelphia in 1876 and wanted to give it to the United States. The American consul told him that no answer had come. Reynolds telegraphed to the Secretary of the Navy:</p>
+<p class="ct" translate="no" data-term-ok>Gjbby Ggjen Grhn Bibce Nibvi Ihgen Bxxms Lidjn Hafry Bceim Bviih Drdhn Hnhjx Zgjgf Bxags Mkhsw Xjtjg Xsyxv ?lijt Lsgzn Gowxr Vtem Sgldp ?xdew Ejlgun Oswrd Ourjf Jgfbx Agsmk Hswxj Tjgks Yxvbl Iacai Svrfd Hrsi</p>
+<blockquote><p>31 January 1877 (15 of 26): Consul sa[y]s Si[ame]se Gov[er]nment [h]as not received fr[om] Government United States acknowledgment of accepta[n]ce of collection af[ter] exhib[i]ti[o]n a[t Cen]tennial nor acknowledgment of ac[c]eptance for exhibition.</p></blockquote>
+<p><b>What went wrong.</b> A note on the telegram says: &ldquo;Write to Reynolds that the Dept was unable to decipher his telegram from Bangkok / DONE 27 Feb 77&rdquo;. In April Reynolds acknowledged this letter. The telegram shows a likely reason. The key repeats every four letters, so each letter must stand in its right place. On the way from Singapore to Washington one letter was lost in the third group, another was lost in the twenty-second, and one was added in the twenty-fifth. From the third group on, a clerk who counted straight through got nonsense.</p>
+<p><b>The key.</b> The message was written in groups of five letters. If every group is started at its own place, the damage stays inside the group. A script then tried the four shifts and found E, V, O, J: 4, 21, 14 and 9 places. EVOJ is JOVE backwards. A test with 1,000 random keys gave none as good.</p>
+<p><b>What the damage costs.</b> Nine groups have wrong, missing or extra letters, and two first letters are lost in the binding. So 11 of 26 words are gaps, but the sentence is whole. A letter that Reynolds sent by mail on 5 February 1877 tells the same story in other words.</p>
+
+<h2 id="nfish1875"><span class="num">03</span> Berlin, 1875: a question about Cuba</h2>
+<p>Nicholas Fish was in charge of the American legation in Berlin. He reports to his father, Secretary of State Hamilton Fish. Spain was at war with rebels in Cuba, and Washington warned that it might have to step in. Fish read an American paper on this to Bernhard Ernst von B&uuml;low, who led the German Foreign Office.</p>
+<p class="ct" translate="no" data-term-ok>Dkkjr szilu zmyws skgja ekxjx quume skurp okvlk dxocr mggjo igupk eyzuc bynxp dqfat nhvlk vwvlk fzbcp oefcj mknlc bhkvi vgfwo okfag chfuh nauhb njcjk gvfaj rvpav ntpmz lvgsq mzbcx dqacx dkgjw dyvgb lpsvx ipupz nvgjr nvivx chsma skxde nebcp oeswq bkxnc dqotp tuxlx bxbvt ngdjz lgbjx lhgju nusaj tj</p>
+<blockquote><p>7 December 1875 (41 of 53): Telegram of sixth received. [Enclosure] of one forty [eight] [read] to Mr von [Bulow]. [He] thanked for information, said he would lay it at an [early] day before Emperor and Prince Bismarck; that in [the] [interest] of peace and commerce Germany desired [question] settled, but [he] could only take the [matter] ad [referendum].</p></blockquote>
+<p><i>Ad referendum</i> means that B&uuml;low could only pass the matter on.</p>
+<p><b>The key.</b> In 1875 the State Department used a stopgap cipher by its chief clerk, Sevellon A. Brown. It replaced <a href="statecode1867.html">the code of 1867</a>. It has one mixed alphabet, <span translate="no" data-term-ok>WKFMHGONEVIDTUZSRPXBLAJQCY</span>, and slides it to five positions in turn. The alphabet is not our find: it stands in the archive volume of the code book of 1876. The five positions were found from the cipher letters. They fit the word JASMIN: J is the letter that the others are set against, and A, S, M, I, N are the five positions.</p>
+<p><b>Open.</b> The surviving text is a copy made in Berlin. It has 13 wrong letters in 12 words. The list of papers sent with it promises a translation, but none is on the film.</p>
+
+<h2 id="carleton1862"><span class="num">04</span> Santa Fe, 1862: spies in San Antonio</h2>
+<p>Brigadier General James H. Carleton commanded the Union troops in New Mexico. He wrote to Brigadier General Joseph R. West about secret news from Texas. Most of the letter is in clear. Two passages are in cipher:</p>
+<p class="ct" translate="no" data-term-ok>Uif tqjft jo Tbo Boupojp xjmm of b efmjdbuf ovtjoftt up iboemf: Uifz nbz qmbz pgg bu pvs fyqfotf. &hellip; pme Sipubo &hellip; Bucvsh</p>
+<blockquote><p>16 December 1862 (19 of 22): The spies in San Antonio will [be] a delicate [business] to handle: They may play off at our expense.</p>
+<p>Be on your guard against old Rhotan; also against [Amburg].</p></blockquote>
+<p>The words &ldquo;Be on your guard against&rdquo; and &ldquo;also against&rdquo; are in clear.</p>
+<p><b>The key.</b> Each letter is replaced by the next one: <i>uif</i> is <i>the</i>. The surviving text is a copy by a clerk in Washington, who made three slips in the cipher words. In two more words a letter can be g or q, and the key decided. With the shapes the eye prefers, the count is 17 of 22.</p>
+<p><b>The people.</b> <i>Amburg</i> is probably the merchant Jacob Amberg of Santa Fe. A letter of West of 3 January 1863, printed in the <i>Official Records</i>, speaks of a suspicion of fraud against &ldquo;Elsberg and Amberg&rdquo;. &ldquo;Old Rhotan&rdquo; was not found.</p>
+
+<h2 id="check"><span class="num">05</span> What was checked, and what was not</h2>
+<ul>
+<li><b>The keys.</b> A second AI agent ran the scripts for the three folders again and got the same counts.</li>
+<li><b>The scans.</b> The contributor&rsquo;s agents copied every message twice, the second time without the key. Our own check did not compare the scans.</li>
+<li><b>Earlier readings.</b> The contributor searched the web and printed records; for Bangkok we searched the web too. Nothing was found. Not seen: the letter-books of the Department of New Mexico, and the papers of the squadron.</li>
+</ul>
+
+<h2 id="credit"><span class="num">06</span> Who did what</h2>
+<p><b>Andrew Beling</b>, with AI agents, found the three messages, copied them, recovered the keys and made the readings (pull requests <a href="https://github.com/dbourdeau/cyphersolver/pull/5500" rel="noopener">#5500</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5392" rel="noopener">#5392</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/5280" rel="noopener">#5280</a>, CC BY 4.0).</p>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Bangkok: US National Archives, Record Group 45, M89, roll 263, <a href="https://catalog.archives.gov/id/312053890" rel="noopener">NAID 312053890</a>, frames 60 and 61; frames 96, 97 and 149 for the later letters.</li>
+<li>Berlin: Record Group 59, M44, roll 28, <a href="https://catalog.archives.gov/id/188823121" rel="noopener">NAID 188823121</a>, frame 247. The mixed alphabet: T1171, roll 1, <a href="https://catalog.archives.gov/id/417267710" rel="noopener">NAID 417267710</a>, frames 576 and 577.</li>
+<li>Santa Fe: Record Group 107, M492, roll 24, <a href="https://catalog.archives.gov/id/450684326" rel="noopener">NAID 450684326</a>, frames 94 and 95.</li>
+<li><i>The War of the Rebellion: Official Records</i>, series I, volume 15, pp. 634&ndash;635 (West&rsquo;s letters of 3 January 1863).</li>
+</ul>
+<p class="muted">Transcriptions, keys, readings and notes are in the folders <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/reynolds1877"><code translate="no">reynolds1877</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/nfish1875"><code translate="no">nfish1875</code></a> and <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/carleton1862"><code translate="no">carleton1862</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
