@@ -255,6 +255,7 @@ There are more words because of the missing line and the words that stood hidden
 - **Values.** 735 = *möglich* (*omöjelig* 178V, *möjeligit* 204H) gives *unmöglich* twice and *Unmöglichheit*. 717 is *min*, not *minder*. 900 is *Senat*: the 906 of the first transcription is a misreading, and so is 450 for 430. The entries 450 and 906 of `key.tsv` rest on those two misreadings and should be looked at again; `key.tsv` is not changed here.
 - **Left as holes.** Codes without a proved value: 214, 385, 412, 430, 444, 498, 787, 823 (twice), 837. The others are slips or incomplete words; `word_ledger.tsv` gives the reason for each.
 - **What changes in the sense.** On fol. 79v the Senate asks for a transport of the three national regiments, not of cavalry; the sum of the loan is open (787 hundred thousand Reichsdaler, not five hundred thousand); the plague is not named there (385 has no value).
-- **Not done.** The new transcription was made by AI agents and has no second independent reading; no person has checked it. The clear text is a working reading, shortened in places.
+- **Blind check of fol. 79v.** A second AI agent, which saw only the image of that page, read 542 groups; 540 are the same as in version 2, and 483 agree with the first transcription (`gyllenstierna_king_v2/blind_reading_79v.txt`). The two that differ are blotted (179 or 172 in *wenig*, 128 or 120 in *thun*); without these two words the count is 721 of 748.
+- **Not done.** The other pages of version 2 have no second independent reading, and no person has checked any of it. The clear text is a working reading, shortened in places.
 
 Check: `python3 targets/stade1710/gyllenstierna_king_v2/check_v2.py`.
