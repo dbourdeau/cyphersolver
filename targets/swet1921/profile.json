@@ -4512,6 +4512,15 @@
       "kind": "reading",
       "what": "Added nos. 666 (catalogue 6340, 50/71, order 071 of David Oranchak and joaocpst-code, with truncated copy p. 16 in copies.json and alternatives.tsv), 641 (catalogue 9007, 67/105, order 041 of David Oranchak and joaocpst-code), and 288 (catalogue 6451, 10/41, order 077 of David Oranchak and agp1p7, decoded, not read); upgraded no. 184 from damaged 660/4 p. 63 (moved to copies.json) to complete reception 660/1 pp. 57–58 (33/55 -> 53/53 = 100%, read, identifying Gutmacher); added second copy 660/3 p. 58 lower for no. 592 in copies.json and blank-only fills in alternatives.tsv (primary kept at 66/92; parallel 84/91 outside counts); and reclassified eight published texts under 60% (170, 264, 352, 375, 379, 402, 661, 672) to decoded, not read outside the total. New counted total: 6293/7618 (82.61%) across 110 counted dispatches (127 total, 17 decoded, not read). Orders 041, 071 and 077 kept out of pool.tsv, pool_added.tsv and bare catalogue.tsv cells. Prepared with Google Gemini 4 Neon; internal review by Google Gemini 4 Carbon; no human review.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "George Lasry's ww1ciphers reading of no. 269 (catalogue 6461; order 086, Russian table) checked against texts/269/literal.txt from replay.py (our transcription, key.tsv, pool.tsv 086). His groups equal ours. 2 words key-verified: Это (literal ето; our edition had the emendation Эта) and у (divided from подро?нос?у). His other values fill pairs that are illegible digits in our transcription: restorations, not counted. 269 stays decoded, not read (12/55 words); fraction_read unchanged.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -4650,7 +4659,7 @@
         "date": "2026-12",
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/15301",
-        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): ww1ciphers m/15301 (https://www.ww1ciphers.com/m/15301); NARA, RG 59, M316, roll 41, frame 0873, April 16, 1921 (https://www.ww1ciphers.com/m/9349). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): ww1ciphers m/15301 (https://www.ww1ciphers.com/m/15301); NARA, RG 59, M316, roll 41, frame 0873, April 16, 1921 (https://www.ww1ciphers.com/m/9349). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verification of 30 Dec 2026 (lasry_verification.tsv), no. 269 only: of the units he reads and we did not, 2 are key-verified (Это, у) and counted in no. 269, which stays decoded, not read; his other values fill digits illegible in our transcription and are not counted."
       },
       {
         "who": "oranchak",
@@ -5576,10 +5585,10 @@
         "translation": "texts/269/en.txt",
         "clear_markup": "⟨⟩",
         "summary": "Damaged instructions about a meeting and cancellation of documents.",
-        "cipher_words": 54,
-        "holes": 44,
-        "read_share": 0.185185,
-        "note": "Order 086. Estimated divisions. Bracketed repairs and doubtful words count as holes. Fragmentary. Proposed sense only. Bare gaps have unknown extent."
+        "cipher_words": 55,
+        "holes": 43,
+        "read_share": 0.218182,
+        "note": "Order 086. Estimated divisions. Bracketed repairs and doubtful words count as holes. Fragmentary. Proposed sense only. Bare gaps have unknown extent. From 30 Dec 2026 Это (literal ето) and у (split from подро?нос?у) are literal after George Lasry's reading (lasry_verification.tsv)."
       },
       {
         "doc": "294",
@@ -8047,7 +8056,7 @@
     "fraction_read": 0.82607,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "6293/7618 estimated cipher words over the 110 bodies read or read in part. The seventeen decoded, not read (170, 181, 240, 241, 264, 269, 278 of 21 April, 288, 352, 375, 379, 402, 446, 526, 661, 672, 0120; all under 60% literal words) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
+    "fraction_read_source": "6293/7618 estimated cipher words over the 110 bodies read or read in part. The seventeen decoded, not read (170, 181, 240, 241, 264, 269, 278 of 21 April, 288, 352, 375, 379, 402, 446, 526, 661, 672, 0120; all under 60% literal words) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included: two words of no. 269, a text not counted, so the figure is unchanged.",
     "validation": {
       "date": "2026-12-29",
       "model": "ru-caw",

@@ -14,6 +14,9 @@ DOCS = ('s14', 's11')
 SOURCES = dict(key='key.tsv', transcription='s14.txt, s11.txt', reading='s14-ru.txt, s11-ru.txt')
 DIVIDED = False
 POLYPHONY = {}
+# Pair values of George Lasry (ww1ciphers m/15216) verified on 30 Dec 2026, see lasry_verification.tsv. They fill
+# letters only: the pair alignment (unpaired) and the raw files still use key.tsv alone.
+LASRY = {'08': 'ч', '48': 'ш', '65': 'ь', '69': 'е'}
 # Reversible ASCII for docs/_replay.py, as in targets/kaspij1920.
 LATIN = dict(zip('абвгдежзийклмнопрстуфхцчшщъыьэюя',
                  'a b w g d e qa z i qi k l m n o p r s t u f h c qc qs qt qb qe qr qd qu qk'.split()))
@@ -87,7 +90,7 @@ def segments(doc):
         span = us[pos:pos + len(rawword)]
         assert rawword == ''.join(v or '·' for _, v in span), (doc, pos, rawword, span)
         if word != '-' and '[' not in word:
-            assert word.lower() == rawword, (doc, word)
+            assert word.lower() == ''.join(v or LASRY.get(p, '·') for p, v in span), (doc, word)
         pos += len(rawword)
         yield span, word
     assert pos == len(us), (doc, pos, len(us))
@@ -103,7 +106,7 @@ def mechanical():
     for doc in DOCS:
         for i, (span, word) in enumerate(segments(doc), 1):
             if word != '-':
-                yield f'{doc}.{i}', [[(p, LATIN.get(v)) for p, v in span]]
+                yield f'{doc}.{i}', [[(p, LATIN.get(v or LASRY.get(p))) for p, v in span]]
 
 
 def reading():

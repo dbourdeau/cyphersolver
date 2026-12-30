@@ -40,7 +40,7 @@ Daniel Bourdeau catalogued 11115 and 313. Andrew Beling with AI agents contribut
 
 - 11115: a blind reading of the eight changed groups of the second layer - blocker: workable. A reader who has not seen the output should copy them from the scan.
 - The exact earlier wire 466 remains unidentified - blocker: workable. Page 106 repeats 41999 on an independently headed and dated October wire with a different body.
-- Restorations in the political argument, personal names, continuation formulas and several group joins remain uncertain - blocker: workable. Stronger fixed-rank placements do not settle the ink.
+- Restorations in the political argument, personal names, continuation formulas and several group joins remain uncertain - blocker: workable. Stronger fixed-rank placements do not settle the ink. Measured 30 Dec 2026: 58 of about 163 words of 467 and 80 of about 164 of 313 are exact in the key output; the rest depend on letter repairs, ours or George Lasry's (lasry_verification.md).
 - No period key sheet has been identified - blocker: workable. The 11115 reading is partial and the 313 reading depends on a retrospectively selected layout. The 467 layout and wording remain provisional.
 
 ## Escalation
@@ -63,3 +63,19 @@ George Lasry reads these messages further than this target does, or where it had
 
 - ww1ciphers m/15316: https://www.ww1ciphers.com/m/15316 (Groups read: site 199 of 199 (first reading in site commit 19d05abf4 2026-12-29 04:04:16 ); Cyphersolver: CS not read). Credit asked: Andrew Beling (column order, 12 Dec 2026); George Lasry (reading, 29 Dec 2026)
 - ww1ciphers m/15315: https://www.ww1ciphers.com/m/15315 (Groups read: site 201 of 201 (first reading in site commit 19d05abf4 2026-12-29 04:04:16 ); Cyphersolver: CS not read). Credit asked: Andrew Beling (column order and layout-dependent partial reading, Dec 2026); George Lasry (reading, 29 Dec 2026)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His ww1ciphers readings of 467 (m/15316) and 313 (m/15315) were checked word by word against our own key output.
+For that check our order was applied to our transcription with our framing, and the projection's letter edits were
+set back to the ink. His transcription is identical to ours (467 ink; 313 first tape), and his read-out order is our
+467 key. Results, in words:
+
+- 467 (6695): 45 of his 97 words are exact in our output (5 of them not in our provisional reading); 52 are letter repairs or supplied letters, held as plausible; none is contradicted.
+- 313 (6818): 63 of his 109 words are exact (1 not in ours); 46 are plausible; none is contradicted.
+
+With the exact words of our provisional readings, 58 of an estimated 163 words of 467 (0.356) and 80 of an estimated
+164 of 313 (0.488) are read letter for letter. Both entries stay **decoded, not read**: the exact words do not read as
+sentences throughout. profile.json records the counts; the class is unchanged. His reading, made independently on a
+1,000-cell frame for 467 and a 993-cell frame for 313, agrees with ours wherever both are exact. That supports the
+order but not the 990-cell layout of 313. [Verification](lasry_verification.md) · [Rows](lasry_verification.tsv)

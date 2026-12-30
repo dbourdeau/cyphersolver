@@ -6,12 +6,12 @@ The number n from 001 through 900 represents the two letters at the row and colu
 
 | Catalogue | Date | Correspondents | Cipher words read | Contents |
 |---|---|---|---:|---|
-| 6959 | 4 Feb 1922 | Mark Shklyar → Revolutionary Military Council member Degtyarev | 119 of 252 | Shklyar asks Degtyarev to replace Dybenko and the divisional chief of staff. He asks for an urgent reply by radio. |
-| 6960 | 26–28 Jan 1922 | Kyiv report, UKR → RAK, signatories uncertain | 38 of 117 | The military and civil departments’ losses are valued in rubles. The report says equipment and clothing were valued at the latest Kyiv market prices. |
-| 6962 | Feb 1922, probably before 20 Feb | Red Cossack corps, Primakov in signature block → station and divisional officials, via Lwów | 165 of 391 | Seed-grain and food trains bound for the RSFSR are being robbed in transit. The order calls for guards, three-person commissions at junctions and a report by 20 February. |
-| 6963 | Early 1922, relay on day 10 | RAT station → recipient unidentified, Division 15 commander mentioned | 15 of 54 | The writer complains of unfit replacements, uniforms and the absence of free rations. He asks the commander of Division 15 to issue instructions. |
+| 6959 | 4 Feb 1922 | Mark Shklyar → Revolutionary Military Council member Degtyarev | 153 of 243 | Shklyar asks Degtyarev to replace Dybenko and the divisional chief of staff. He asks for an urgent reply by radio. |
+| 6960 | 26–28 Jan 1922 | Kyiv report, UKR → RAK, signatories uncertain | 45 of 117 | The military and civil departments’ losses are valued in rubles. The report says equipment and clothing were valued at the latest Kyiv market prices. |
+| 6962 | Feb 1922, probably before 20 Feb | Red Cossack corps, Primakov in signature block → station and divisional officials, via Lwów | 226 of 412 | Seed-grain and food trains bound for the RSFSR are being robbed in transit. The order calls for guards, three-person commissions at junctions and a report by 20 February. |
+| 6963 | Early 1922, relay on day 10 | RAT station → recipient unidentified, Division 15 commander mentioned | 20 of 54 | The writer complains of unfit replacements, uniforms and the absence of free rations. He asks the commander of Division 15 to issue instructions. |
 
-In all, 337 of 814 cipher words are read (41.4%). Each exact word is one read word; the other deciphered letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words (the divider э is not counted). `replay.py` measures these figures and checks them against profile.json.
+In all, 444 of 826 cipher words are read (53.8%), with the 107 verified words of George Lasry's readings (30 Dec 2026, see below; before them 337 of 814, 41.4%). Each exact word is one read word; the other deciphered letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words (the divider э is not counted). `replay.py` measures these figures and checks them against profile.json.
 
 ## Verification
 
@@ -32,6 +32,7 @@ The 119 words for 6959 include one disputed segmentation (столь). The stric
 
 - Digits under pencil strokes, ink dots and typescript damage, and the signatures of the 6960 losses report - blocker: illegible; checked on the scans with the independent transcriptions; the digits cannot be told apart.
 - The missing opening of 6963 - blocker: needs-physical-access; the sheet with the opening is not in the scanned file; only the archive could hold it or another copy.
+- George Lasry's words where our deciphered letters differ from his (218 in lasry_verification.tsv) - blocker: illegible; mostly digits where his transcription differs from ours (e.g. 6963 783691/793691, 084326/094326, 133801/133901); his readings make sense there, which suggests some of our digits are misread, but they were not re-collated against the scans in this pass, so they are not counted.
 - Letter pairs at the extreme end of the alphabet (inferred on 6959) - blocker: too-short; these pairs occur neither in the gloss on no. 32/ch nor often enough in four telegrams to fix them; where the sense suggests a value it is supplied in brackets and counted as a hole.
 
 ## Escalation
@@ -55,9 +56,29 @@ Polish radio-intelligence personnel supplied the intercepts and the gloss on no.
 
 ## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
 
-George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our counts are raised only by the words of his that we verified (next section).
 
 - Document 6959 = ww1ciphers m/2448: https://www.ww1ciphers.com/m/2448 (Read: ww1ciphers 363 of 374 code groups with a value (reading with 2 gaps); Cyphersolver 119 of 252 words (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 11 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-26)
 - Document 6960 = ww1ciphers m/2449: https://www.ww1ciphers.com/m/2449 (Read: ww1ciphers 217 of 231 code groups with a value (reading with 2 gaps); Cyphersolver 38 of 117 words (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 11 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-26)
 - Document 6962 = ww1ciphers m/2450: https://www.ww1ciphers.com/m/2450 (Read: ww1ciphers 591 of 653 code groups with a value (reading with 7 gaps); Cyphersolver 165 of 391 words (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 11 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-26)
 - Document 6963 = ww1ciphers m/2451: https://www.ww1ciphers.com/m/2451 (Read: ww1ciphers 69 of 73 code groups with a value (reading with 6 gaps); Cyphersolver 15 of 54 words (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 11 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-26)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His readings of the four telegrams (ww1ciphers m/2448-2451, copied in ww1ciphers_lasry.md) were aligned letter by
+letter with our deciphered streams: our transcription (frozen/) through the square (frozen/key.json), nothing taken
+from his digits. A word of his counts when every letter of it is our letter at that place, inside one counted stream,
+with no divider or unreadable group inside and no overlap with our own exact words; a word of one or two letters also
+needs a read neighbour joined to it. Rows: lasry_verification.tsv; summary: lasry_verification.md; merged readings:
+telegrams/<doc>/reading_lasry.md (with translation_lasry.md).
+
+| Telegram | Ours before | His words | Verified (key) | Plausible | Not counted | Ours after |
+|---|---:|---:|---:|---:|---:|---:|
+| 6959 | 119 of 252 | 209 | 34 | 0 | 64 | 153 of 243 |
+| 6960 | 38 of 117 | 158 | 7 | 2 | 116 | 45 of 117 |
+| 6962 | 165 of 391 | 319 | 61 | 8 | 92 | 226 of 412 |
+| 6963 | 15 of 54 | 28 | 5 | 1 | 14 | 20 of 54 |
+
+fraction_read 0.414 -> 0.538; class stays "read in part" (no telegram reaches 95%). The verified words are counted
+through telegrams/<doc>/lasry_words.tsv, which replay.py now reads beside strict_words.tsv. Most of what he reads and
+we do not rests on digits where his transcription differs from ours; those words were not counted (Remaining gaps).

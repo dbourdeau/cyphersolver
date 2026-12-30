@@ -25,6 +25,7 @@ Viktor Kopp's Berlin-to-Moscow radiogram no. 798 of 20 December 1920 (`SALAMBO 9
 
 - **Missing Sheet III (83 cells)**: Sheet III of Toruń reception `5367` is absent from CAW-WBH I.301.8.660 part 6 between pp. 28 and 29, leaving **columns `2`, `10`, and rows 19–33 of column `21` (1-based column `22`)** completely lost (`83` `?` cells).
 - **1-character reception drop**: 1 `?` cell at wire offset `365` (row 31 of column `0`), bringing total missing/gap cells to `84 / 809`.
+- **Garbled words of Sheets I-II** (`workable`): George Lasry's fuller reading (m/15310) was checked on 30 Dec 2026. It restores the same words as ours and some others, such as Грабским, польско-французских and безнадежно, but none of them is given by the key, so they stay holes. Re-reading those groups on the scan could turn some into exact words.
 
 ## Escalation
 
@@ -35,3 +36,14 @@ Viktor Kopp's Berlin-to-Moscow radiogram no. 798 of 20 December 1920 (`SALAMBO 9
 George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
 
 - ww1ciphers m/15310: https://www.ww1ciphers.com/m/15310 (Groups read: site 0 of 145 (first reading in site commit c8e38eb19 2026-12-30 12:56:47 ); Cyphersolver: CS 17.1% of words). Credit asked: Feng-Yi Wang (first partial reading, 25 Dec 2026); George Lasry (extended reading, 30 Dec 2026)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His reading of 6721 (m/15310) was checked word by word against the Key 93 output of our transcription. His groups are ours, but his read-out order is ours shifted by one and gives broken rows, so our grid was used.
+
+- **Verified.** None of his units. The words he reads exactly were already exact in our count.
+- **Plausible, not counted.** 34 words: our own restorations and his alternatives (Грабским, иностранных дел,
+  польско-французских, продолжает, Франция, безнадежно, оказывать материальную помощь, американского ...). Each needs
+  letters the key does not give or crosses lost cells.
+- **Counts.** Unchanged at 12/70 (0.171429). The state stays "decoded, not read" and the class "not read".
+- **Files.** [lasry_verification.tsv](lasry_verification.tsv) and [lasry_verification.md](lasry_verification.md).

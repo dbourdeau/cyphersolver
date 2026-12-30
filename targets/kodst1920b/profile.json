@@ -2589,7 +2589,7 @@
     },
     {
       "id": "6735",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 1, PDF p. 54 (Ew/3 No. 434/II, disp. 434/II)",
       "date": "1920-01-08",
       "year": 1920,
@@ -3902,6 +3902,15 @@
       "kind": "literature search",
       "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Checked George Lasry's ww1ciphers reading of catalogue 6735 (m/2145) unit by unit against our transcription and sheet key 1386954072: 23 further code units; 5 match grade-C values of key.tsv (en x2, ch, j, go), 15 new values each fit at least two places of the kodst1920/kodst1920b corpus (e.g. 7252 naby in 6507 'celem nabycia', 7790 18 in 6574 'od 18 do 50 lat', 7029 rok in 6507 'pyroksylin'), 3 one-off values plausible only. 6735 read share 0.333 -> 0.644; fraction_read 0.533 -> 0.535.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -3912,7 +3921,7 @@
       "sheet_keys.tsv"
     ],
     "method": "read with known key",
-    "method_basis": "Applied published targets/kodst1920/key.tsv (Grade A/B entries only) with per-sheet 10-digit substitutions in sheet_keys.tsv across 113 dispatches from CAW-WBH I.301.8.640/1-7 and I.301.8.652/1-2, yielding 3684 of 6912 exact words (0.533) under the targets/kodst1920 space-separated word-count rule.",
+    "method_basis": "Applied published targets/kodst1920/key.tsv (Grade A/B entries only) with per-sheet 10-digit substitutions in sheet_keys.tsv across 113 dispatches from CAW-WBH I.301.8.640/1-7 and I.301.8.652/1-2, yielding 3696 of 6906 exact words (0.535), with 20 verified values of George Lasry in catalogue 6735 (lasry_verification.tsv) under the targets/kodst1920 space-separated word-count rule.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -3929,10 +3938,10 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (0.0% unmarked across all 113 dispatches), targets/kodst1920b/replay.py self-check, and per-dispatch dual 5,000-trial disjoint Polish lexicon controls (0/5,000 exceedances)."
     },
-    "fraction_read": 0.533,
+    "fraction_read": 0.535,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by targets/kodst1920b/replay.py count() (same space-separated rule as targets/kodst1920/replay.py): 3684 of 6912 words exact (53.3%), 3228 holes across 113 dispatches; 0.0% unmarked on docs/_replay.py --check.",
+    "fraction_read_source": "Measured by targets/kodst1920b/replay.py count() (same space-separated rule as targets/kodst1920/replay.py): 3696 of 6906 words exact (53.5%), 3210 holes across 113 dispatches; 0.0% unmarked on docs/_replay.py --check. Includes the values of George Lasry (ww1ciphers m/2145) verified in lasry_verification.tsv for catalogue 6735 (20 of his 23 further code units: 5 by key.tsv grade-C values, 15 by consistency in our corpus), applied to that dispatch only by replay.py's overlay.",
     "texts": [
       {
         "doc": "6256",
@@ -5538,6 +5547,13 @@
       },
       {
         "doc": "6735",
+        "reading_review": {
+          "grade": "B",
+          "by": "verification agent (Claude), reading of 30 Dec 2026; not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Read as Polish sentences after merging George Lasry's verified values (lasry_verification.tsv): a request to acquire General Staff regulations and publications on field, semi-permanent and permanent fortification built on World War experience, and the whole 1918 series of a named publication. Holes remain in the object of the first clause, the issuing armies and the publication title."
+        },
         "label": "NDWP Division II to Polish Military Attaché in Vienna, 8 January 1920: 4-digit Kod St I cipher telegram Ew/3 No. 434/II requesting General Staff regulations and military series publications (CAW-WBH I.301.8.652/1 p. 54, catalogue 6735)",
         "transcription": [
           "texts/6735_sheet.txt"
@@ -5546,10 +5562,10 @@
         "reading": "texts/6735_reading.md",
         "translation": "texts/6735_translation.md",
         "language": "Polish",
-        "state": "decoded, not read",
-        "read_share": 0.333,
-        "cipher_words": 51,
-        "holes": 34
+        "state": "read in part",
+        "read_share": 0.644,
+        "cipher_words": 45,
+        "holes": 16
       },
       {
         "doc": "6737",
@@ -6269,7 +6285,7 @@
     ],
     "gaps": [
       {
-        "item": "3228 words with unvalued 4-digit Kod St I codebook units, Grade-C/disputed entries, or supplied Polish inflections across 113 dispatches",
+        "item": "3210 words with unvalued 4-digit Kod St I codebook units, Grade-C/disputed entries, or supplied Polish inflections across 113 dispatches",
         "blocker": "no-key-material",
         "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; only Grade A and Grade B entries of targets/kodst1920/key.tsv are treated as confirmed."
       }
@@ -6310,7 +6326,7 @@
         "date": "2026-12",
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/2145",
-        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): Warsaw to Vienna, 8 January 1920 (No. 434/II) — catalogue 6735 (https://www.ww1ciphers.com/m/2145). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): Warsaw to Vienna, 8 January 1920 (No. 434/II) — catalogue 6735 (https://www.ww1ciphers.com/m/2145). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 (lasry_verification.tsv): of 23 further code units he reads in 6735, 20 are verified (5 by grade-C values already in key.tsv, 15 by the same value fitting at least two places of our corpus) and are now counted in 6735's reading and in fraction_read; 3 one-off values (publik, polow, świat) are plausible, not counted."
       }
     ]
   }

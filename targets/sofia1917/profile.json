@@ -395,6 +395,15 @@
    "kind": "literature search",
    "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 3 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Checked George Lasry's readings of nos. 572, 560 and 565 (ww1ciphers_lasry.md, list of 30 Dec 2026) against our transcription (groups agree), key.tsv, the nine telegrams and the file index: of 31 open groups he reads, 1 verified (52903 beschossen, file index f. 267), 30 plausible (one telegram only); 55963 nach against our probable Motorboot left open. lasry_verification.tsv.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -440,7 +449,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/8081",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 3 message(s): NARA, RG 242, T1022, roll 278, frame 0278, May 20, 1917 (https://www.ww1ciphers.com/m/8081); NARA, RG 242, T1022, roll 278, frame 0285, May 19, 1917 (https://www.ww1ciphers.com/m/8083); NARA, RG 242, T1022, roll 278, frame 0300, May 16, 1917 (https://www.ww1ciphers.com/m/8090). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 3 message(s): NARA, RG 242, T1022, roll 278, frame 0278, May 20, 1917 (https://www.ww1ciphers.com/m/8081); NARA, RG 242, T1022, roll 278, frame 0285, May 19, 1917 (https://www.ww1ciphers.com/m/8083); NARA, RG 242, T1022, roll 278, frame 0300, May 16, 1917 (https://www.ww1ciphers.com/m/8090). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings were not changed by them before the verification of 30 Dec 2026. Verification of 30 Dec 2026: of the 31 groups we leave open that he reads in nos. 572, 560 and 565, one is verified (52903 beschossen in no. 572, by the file index) and is now counted; the rest stand in one telegram only and are plausible; his 55963 nach conflicts with our Motorboot (probable) and is left to the maintainer (lasry_verification.tsv). This target keeps no fraction_read."
    },
    {
     "who": "lasry",
@@ -461,7 +470,7 @@
    {
     "item": "No. 572, 35 groups",
     "blocker": "workable",
-    "detail": "The subject is known (shelling of Kavalla, 20 May 1917); the diary for the second half of May would give the clear. Not on the frames seen. Nine values proposed by Tarruck Wheeler and George Lasry are entered as proposed, not checked by us (issue #5283); the rest of George Lasry's reading, from the Admiralty Staff's clear copy, is not entered here."
+    "detail": "The subject is known (shelling of Kavalla, 20 May 1917); the diary for the second half of May would give the clear. Not on the frames seen. 52903 beschossen is George Lasry's value, verified on 30 Dec 2026 by the file index (Beschiessung Kavallas); he proposes words for 22 more, each in this telegram only (lasry_verification.tsv). Nine values proposed by Tarruck Wheeler and George Lasry are entered as proposed, not checked by us (issue #5283); the rest of George Lasry's reading, from the Admiralty Staff's clear copy, is not entered here."
    },
    {
     "item": "No. 565, second sentence, and four groups in nos. 559 and 560",

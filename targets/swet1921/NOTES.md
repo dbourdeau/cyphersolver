@@ -25,7 +25,7 @@ The table below links to each Russian text, English translation and transcriptio
 | [241](texts/241/ru.txt) · [EN](texts/241/en.txt) · [digits](texts/241/cipher.txt) | 16 April | 669 | 067 · 17 | Michalski’s inability to travel. | P | 7/17 |
 | [247](texts/247/ru.txt) · [EN](texts/247/en.txt) · [digits](texts/247/cipher.txt) | 18 April | 669, 9093 | 083 · 19 | A warning to Marchlewski and Walecki about a contact with the Polish Defensywa; which dispatches go to Davydov and Berzin. | C | 57/63 |
 | [264](texts/264/ru.txt) · [EN](texts/264/en.txt) · [digits](texts/264/cipher.txt) | 19 April | 6460 | 033 · 29 | Michalski on the German response to the Entente before 1 May. | P | 43/77 |
-| [269](texts/269/ru.txt) · [EN](texts/269/en.txt) · [digits](texts/269/cipher.txt) | 19 April | 6461 | 086 · 19 | Damaged instructions about a meeting and cancellation of documents. | P | 10/54 |
+| [269](texts/269/ru.txt) · [EN](texts/269/en.txt) · [digits](texts/269/cipher.txt) | 19 April | 6461 | 086 · 19 | Damaged instructions about a meeting and cancellation of documents. | P | 12/55 |
 | [278](texts/278/ru.txt) · [EN](texts/278/en.txt) · [digits](texts/278/cipher.txt) | 21 April | 6458 | 006p · 26 | A traveller bound for Kyiv and a question about permission to leave. | P | 27/52 |
 | [130](texts/130/ru.txt) · [EN](texts/130/en.txt) · [digits](texts/130/cipher.txt) | 22 April | 669, 9225 | 049 · 26 | Negotiations over an electric lamp factory in Moscow. | C | 64/77 |
 | [285](texts/285/ru.txt) · [EN](texts/285/en.txt) · [digits](texts/285/cipher.txt) | 22 April | 6210 | 031 · 27 | France and Belgium recognize the Riga treaty; Britain states its greeting on the Riga peace is not equivalent to unconditional recognition. | C | 47/56 |
@@ -562,3 +562,14 @@ George Lasry reads these messages further than this target does, or where it had
 
 - ww1ciphers m/15301: https://www.ww1ciphers.com/m/15301 (Groups read: site 97 of 97 (first reading in site commit 19d05abf4 2026-12-29 04:04:16 ); Cyphersolver: CS not read). Credit asked: Craig Vander Galien (table and order 086, tentative word lookups, 14 Dec 2026); George Lasry (reading, 29 Dec 2026)
 - NARA, RG 59, M316, roll 41, frame 0873, April 16, 1921: https://www.ww1ciphers.com/m/9349 (Groups read: ww1ciphers 203, Cyphersolver -, total 204). Credit asked: Modern decryption by Daniel Bourdeau, 22 December 2026 (in part, with the SWET table of Craig Vander Galien and transposition order 034); completed by George Lasry, 27 December 2026
+
+## Verification of George Lasry's readings (30 December 2026)
+
+Only no. 269 (catalogue 6461) was checked. His other entries for this folder in the list of 30 December are changes
+to the order of credits, not readings. His groups are the same as ours. Our literal text (`texts/269/literal.txt`,
+from replay.py with key.tsv and order 086) was compared with his reading word by word
+([lasry_verification.md](lasry_verification.md), [lasry_verification.tsv](lasry_verification.tsv)). Two words are
+key-verified and now literal: *Это* (literal ето; our edition had emended it to Эта) and *у* (divided from
+*подро?нос?у*). Almost everything else he adds fills pairs that are illegible digits in our transcription: they are
+restorations and are not counted. No. 269 goes from 10/54 to 12/55 and stays decoded, not read. fraction_read is
+unchanged (6420/7991 = 0.803404), and the class stays read in part.

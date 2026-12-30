@@ -110,3 +110,10 @@ The transcriptions are not copied here. Each telegram is linked above.
 George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
 
 - PAAA RZ 201/18444, image 66, May 29, 1901 (received in Berlin) — paaa-rz201-18444-img066: https://www.ww1ciphers.com/m/11002 (Code groups read: ww1ciphers 18, Cyphersolver same, total 21). Credit asked: George Lasry, prior partial reading (11 of 21 groups), 22-23 Dec 2026; Andrew Sabo, key and reading, 25 Dec 2026; Brice Dudout, verification
+
+## Verification of George Lasry's readings (30 December 2026)
+
+Image 66, his only telegram in the list: his 18 code groups against our 17 (`lasry_verification.tsv`,
+`lasry_verification.md`). Seventeen agree group for group. The 18th, 06[?]5 = 共, is only in his transcription, with one
+figure unread; it is not counted (if the figure is 3, key.tsv has 0635 共). Ours before / his claim / verified:
+17 / 18 / 0. Nothing changes: fraction_read stays 0.9684.

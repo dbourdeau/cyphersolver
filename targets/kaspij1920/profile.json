@@ -624,6 +624,15 @@
       "kind": "control",
       "what": "Re-ran validate_ru.py and 1,000-trial shuffled-text, shuffled-key and 5!-refit controls. Radio 126 (22/31 = 71.0%) and 9546 (10/14 = 71.4%) reach read in part; 9562 passes standalone shuffled refit.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Checked George Lasry's reading of radio 9546 (I.301.8.665/2 p. 88, ww1ciphers m/15411) against our only copy, the station-5 witness 9546-5.txt, decoded with key.tsv: главраду and установлена are key-verified on our groups; Копия, штаб, С 13, связь с Севастополем lie on groups our witness lost; прочная falls on 30950 99437, where our transcription differs from his 30850 99478; his values 48 ш, 08 ч and 65 are not in key.tsv. 9546 has no outcome.texts entry and fraction_read (9559 clause only) is unchanged at 0.75.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -706,13 +715,13 @@
         "date": "2026-12",
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/15411",
-        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): CAW-WBH, I.301.8.665/2, p. 88, 13 December 1920 (year inferred) (https://www.ww1ciphers.com/m/15411). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): CAW-WBH, I.301.8.665/2, p. 88, 13 December 1920 (year inferred) (https://www.ww1ciphers.com/m/15411). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 (lasry_verification.tsv): of the 11 words of his reading, 2 (главраду, установлена) come out of our key applied to our station-5 witness 9546-5.txt; the rest lie on groups our witness lost or reads differently (30950 99437 for his 30850 99478), or need values not in key.tsv (48 ш, 08 ч, 65). 9546 is not a counted text, so none is counted in fraction_read."
       }
     ],
     "fraction_read": 0.711111,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by replay.py under the strict letter-only exactness rule (no и/й/ы or у/ю folding; 66-XX figure tokens counted as holes). Across the two documents classed 'read in part' (126: 22/31 = 71.0%; 9546: 10/14 = 71.4%), 32 of 45 cipher words are exact (71.11%). Across all 15 scored documents (including the 13 'decoded, not read' drafts), 318 of 787 cipher words are strict letter-only exact (40.41%).",
+    "fraction_read_source": "Measured by replay.py under the strict letter-only exactness rule (no и/й/ы or у/ю folding; 66-XX figure tokens counted as holes). Across the two documents classed 'read in part' (126: 22/31 = 71.0%; 9546: 10/14 = 71.4%), 32 of 45 cipher words are exact (71.11%). Across all 15 scored documents (including the 13 'decoded, not read' drafts), 318 of 787 cipher words are strict letter-only exact (40.41%). George Lasry's reading of 9546 (ww1ciphers m/15411) was checked on 30 Dec 2026 (lasry_verification.tsv): 2 of its words are key-verified on our station-5 witness.",
     "texts": [
       {
         "doc": "61-II",

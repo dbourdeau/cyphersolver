@@ -1,6 +1,6 @@
 # Minensonderkommando Bulgarien — Six Mixed Telegrams (January–April 1917, Catalogue #12025)
 
-Status: in progress. 93 of 124 groups (75.0%) are read: they have a published value for the digits as first transcribed. Nos. 383, 319 and 60 are read (two, one and two groups open, under the floor for short texts); Nos. 315, T. 1102 and T. 949 are read in part. T. 1102 also survives in clear on frame 362.
+Status: in progress. 101 of 124 groups (81.5%) are read: they have a published value for the digits as first transcribed (93), or a value of George Lasry confirmed by a clear text (8, verified 30 December 2026). Nos. 383, 319 and 60 are read (two, one and two groups open, under the floor for short texts); Nos. 315, T. 1102 and T. 949 are read in part. T. 1102 also survives in clear on frame 362.
 Method: read after matching with key from external sources (Code 2500, published by George Lasry on ww1ciphers.com).
 Catalogue: 12025.
 
@@ -290,12 +290,11 @@ From the contributor's second version (PR #3568, commit 4fcc62a4, 24 Dec 2026). 
 
 ## Remaining gaps
 
-- 04263 and 11453 (frame 377) - blocker: open-codes; no published value; the clear report on frame 364 has *angetrieben* here
+- 04263 and 11453 (frame 377) - blocker: open-codes; no published value; the clear report on frame 364 has *angetrieben* here; George Lasry reads 42642 11453 *angespült* (other digits for the first group)
 - 03172 and 39296 (frame 377) - blocker: open-codes; no published value
 - 09470 (frame 399) - blocker: open-codes; the value *wunderlich* makes no sense where a number of mines is needed
-- 14 groups with a proposed word (42025, 15881, 16005, 43608, 19451, 31530, 01351, 03433, 35006 twice, 36202, 29054, 26696, 02776) - blocker: open-codes; the words come from the alphabet, the clear copy or the file index
+- 7 groups with a proposed word (42025, 15881, 16005, 36202, 29054, 26696, 02776) - blocker: open-codes; the words come from the alphabet, the clear copy or the file index (43608, 19451, 31530, 01351, 03433 and 35006 twice are now read: George Lasry's values, confirmed by the clear texts, lasry_verification.tsv)
 - 5805, 1507? (frame 377, lines 4 and 7), 10436?, 36713?, 35423, 21842, 26721 (frame 384, lines 3, 5 and 7) - blocker: workable; digits changed to fit the expected text; they need a reading on the frames by someone who does not have that text in view
-- 37435 (frame 377, line 4) - blocker: workable; faint; *Porto* is proposed through Code 18470 group 01815, with no message page cited; the contributor compares *Porto Lagos* in the file index, frame 266, no. 69
 - 14178, 41919, 37292 and 38694 - blocker: open-codes; garbled in the telegram
 
 ## Escalation
@@ -321,8 +320,19 @@ Kosuke Hatai (roiponn), with Gemini models: identification of the code, second l
 
 ## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
 
-George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his, except by the values verified in the last section.
 
 - NARA, RG 242, T1022, roll 278, frame 0377, March 29, 1917: https://www.ww1ciphers.com/m/8104 (Groups read: ww1ciphers 22, Cyphersolver 13 of 22, total 22). Credit asked: Modern decryption by George Lasry and Kosuke Hatai ([Cyphersolver pull request 3568](https://github.com/dbourdeau/cyphersolver/pull/3568)), December 2026
 - NARA, RG 242, T1022, roll 278, frame 0384, March 24, 1917: https://www.ww1ciphers.com/m/8105 (Groups read: ww1ciphers 32, Cyphersolver 14 of 27, total 32). Credit asked: Modern decryption by George Lasry and Kosuke Hatai ([Cyphersolver pull request 3568](https://github.com/dbourdeau/cyphersolver/pull/3568)), December 2026
 - NARA, RG 242, T1022, roll 278, frame 0399, March 11, 1917: https://www.ww1ciphers.com/m/8106 (Groups read: ww1ciphers 18, Cyphersolver 14 of 18, total 18). Credit asked: Modern decryption by George Lasry and Kosuke Hatai ([Cyphersolver pull request 3568](https://github.com/dbourdeau/cyphersolver/pull/3568)), December 2026
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His readings of No. 315, T. 1102 and T. 949 were aligned on our transcription (`lasry_verification.tsv`,
+`lasry_verification.md`). Where his digits differ from ours (the seven re-read groups, 4263?, 3172, and four groups of
+T. 1102 that are not in our transcription) they are not counted. Eight of his values are confirmed by the clear texts and
+are now counted: 37435 *Porto* and 43608 *Lagos* (file index, *Porto Lagos*), 19451 *Trümmer* (the quoted report),
+31530 *stol*, 1351 *rock -s*, 3433 *parallel*, 35006 *Minuten* twice (clear copy of T. 1102). 11453, 39296, 36202 and
+29054 are plausible; his values for the four garbles are rejected. Ours before / his claim / verified: No. 315 13/22/3,
+T. 1102 14/32/5, T. 949 14/18/0. fraction_read 0.75 -> 0.815 (101 of 124). Merged readings: `reading_lasry.md`.
+The transcription of T. 1102 (four groups only in his) should be compared with the film again.
