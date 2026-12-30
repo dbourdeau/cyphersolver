@@ -247,3 +247,12 @@ Decisions were delegated to the session by Daniel Bourdeau on 20 Dec 2026, with 
   signs of "domit ich ... entschuldigt sein" (it showed L06 "er manuten..."); the lines 1-7 summary no longer asserts
   the construction; "dcshall uer rur" attributed to R4536's signs (R4500 differs); the lines 8-14 transcription files
   listed in full; the Escalation count of closed holes in lines 1-7 corrected.
+
+## Count with the period decipherment, 30 Dec 2026 (dudout, with Claude agents)
+
+Under the answer of 29 Dec 2026 in #4889 (a word written over the cipher at the time counts as read), five of the 13 holes are
+given by the decipherment over R4536 or by the gloss of R4500: *zeit*, *kan*, *zumahl*, *Maiestet*, *fal*. That makes 83 of 91
+cipher words (91.2%): lines 1-7 39 of 44, lines 8-14 44 of 47. The count by the key alone stays 78 of 91 (85.7%). No part
+reaches the bar. *Schall*, *der* and *uberbrachten* are also written above by the decipherer but are kept apart as a question;
+with them lines 1-7 would be 42 of 44. Landtstand stays a hole, as decided on 24 Dec. Rule, word table and control:
+`dudout/count-3012/`. No scan was opened, and no person has checked this. `profile.json` is unchanged.

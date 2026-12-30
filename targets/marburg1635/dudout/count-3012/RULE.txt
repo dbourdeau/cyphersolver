@@ -1,0 +1,32 @@
+marburg1635: rule for the recount with the period decipherment. Written 30 Dec 2026, before the word table was
+filled in and before any scan was opened.
+
+Not blind. The files of the folder had been read first (NOTES.md, profile.json, the two word tables, r4536/gloss_reading.txt,
+r4536/blind/*), and NOTES.md already quotes the decipherer at most holes. The rule is fixed here so that it is the same for
+every hole.
+
+Base: origin/main 42efac12a96546e3260b0ae6153ffde31607ea74. 91 cipher words, 78 read by the key alone, 13 holes.
+Holes, lines 1-7 (44 words): 2 Landtstand, 6 zeit, 8 deschall, 9 der, 10 uberbrachten, 13 kan, 25 zumahl, 30 dessen.
+Holes, lines 8-14 (47 words): 3 nicht, 12 allerhöchstg., 15 Maiestet, 22 Baiern, 33 fal.
+
+The witness: the decipherment written over the signs of the second copy, R4536, as copied by the two blind readers
+(blind/gloss_R1.txt, gloss_R2.txt). A letter that the decipherer struck out does not count; a letter that he wrote above his
+own line replaces the one below (his margin note: "quelques fautes ... que j'ay corrigé par les lettres qui so[n]t [mis?] au
+dessus des autres"). The gloss of the time over R4500, lines 1-4, is a second witness where the folder has it copied.
+
+A hole counts as read with the decipherment when ALL hold:
+ A. the decipherer's word, so corrected, stands over the signs of the hole, and both blind readers have it;
+ B. it is a correct German word whole (spelling of the time allowed); a slip copied from the cipher is not a word read;
+ C. the nearest cipher word on each side is read by the key, or is itself a hole filled under this rule;
+ D. it fits the signs that have a value: against what the key gives for the signs, null d apart, at most one departure (one
+    letter changed, missing or extra, or two neighbours exchanged);
+ E. no other witness of the time gives another word there.
+In doubt it stays a hole. Words that meet A and B but not C, D or E are listed apart, not counted.
+A word that the decipherer has wrong but the gloss of R4500 has whole may count, if B, C, D and E hold.
+
+No word read by the key is taken away on the decipherer's word alone; differences are listed.
+Control: 20 of the 78 words read by the key, random.Random(20261230).sample over the list in order (lines 1-7, then 8-14),
+compared with the decipherment letter by letter. Reported whatever it gives; the full comparison of the 78 is given beside it.
+Bars: 95 percent: 42 of 44, 45 of 47, 87 of 91.
+
+If the scan of image 0248 can be opened (public server, robots.txt allows), it is used only to check A for the 13 holes.
