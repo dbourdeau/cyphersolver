@@ -4,7 +4,7 @@
 - **Digital source:** Gallica open IIIF viewer, `ark:/12148/btv1b525047581` (canvases 101–103 for ff. 49r–50r; canvases 107–109 for ff. 52r–53r; canvas 20 for the contemporarily glossed sibling witness f. 8v). No sign-in or order required; images are not reproduced in this repository.
 - **Correspondents:** Claude Dodieu, sieur de Velly (Vély), French royal ambassador at Florence and *maître des requêtes*, to Anne de Montmorency, Grand Master of France.
 - **Language:** Early Modern (16th-century) diplomatic French.
-- **Status:** Both bare undeciphered dispatches are **read** (523 of 539 cipher words verbatim from `key.tsv`, 97.0%; 2,471 of 2,474 cipher units exact, 99.9%; 16 single-letter scribal slips/omissions explicitly marked in `[...]`, 0 unread words, 0 doubtful signs on the scans).
+- **Status:** Both bare undeciphered dispatches are **read** (522 of 539 cipher words verbatim from `key.tsv`, 96.8% — 257/262 = 98.1% in 26 July 1528 and 265/277 = 95.7% in 15 June 1529; 2,470 of 2,474 cipher units exact, 99.8%; 17 single-letter scribal slips, omissions, or dittography explicitly marked in `[...]`, 0 unread words, 0 doubtful signs on the scans).
 
 ---
 
@@ -36,15 +36,15 @@ Homophonic substitution cipher with dedicated double-consonant digraphs, nulls, 
 
 ## Scribal slips and verification
 
-Every sign in both dispatches is legible on the 1500px Gallica scans (zero doubtful signs on the image). Sixteen single-letter scribal slips or omissions occur in the manuscript ciphertext and are bracketed in `reading_1528jul26.md` and `reading_1529jun15.md`:
+Every sign in both dispatches is legible on the 1500px Gallica scans (zero doubtful signs on the image). Seventeen single-letter scribal slips, omissions, or dittographic letters occur in the manuscript ciphertext and are bracketed in `reading_1528jul26.md` and `reading_1529jun15.md` (confirmed nomenclator codewords `Empereur`, `Pape`, `Roy`, `Lautrec`, `Naples` are plain `key.tsv` entries rendered without braces):
 
 - **26 July 1528 (5 marked words of 262; 257/262 = 98.1% verbatim):** `pa[r]tie` (twice on f. 49r-19, `r` omitted), `ent[e]nd` (f. 49v-01, `e` omitted), `difficult[e]` (f. 49v-02/03, `e` omitted at line break), `venan[t]` (f. 49v-12, `t` omitted before `de`).
-- **15 June 1529 (11 marked words of 277; 266/277 = 96.0% verbatim):** `desp[l]aist` (f. 52r-02, `M`=`d` written for `DL`=`l`), `s[o]n` (f. 52r-10, `A`=`u` written for `S`=`o`), `l'ambit[i]on` (f. 52r-16b/17a, `i` omitted), `peup[l]e` (f. 52v-06, `M`=`d` written for `DL`=`l`), `ces[t]e` (f. 52v-09, `t` omitted), `q[u]e` (f. 53r-07, `u` omitted after `CM`), `l'eus[t]` (f. 53r-07, `t` omitted), `opini[o]n` (f. 53r-07, `o` omitted), `[p]lus` (f. 53r-09a, `p` omitted after null `NF`), `son[t]` (f. 53r-16, `t` omitted), `le[u]r` (f. 53r-16, `u` omitted). On f. 52v-04, an extra `X` (`a`) follows a cancelled stroke at the start of the line (`on m'a [a]dict`).
+- **15 June 1529 (12 marked words of 277; 265/277 = 95.7% verbatim):** `desp[l]aist` (f. 52r-02, `M`=`d` written for `DL`=`l`), `s[o]n` (f. 52r-10, `A`=`u` written for `S`=`o`), `l'ambit[i]on` (f. 52r-16b/17a, `i` omitted), `m'[a]` (f. 52v-03/04, dittographic `X`=`a` across the line break yielding `onmaadict` for `on m'a dict`), `peup[l]e` (f. 52v-06, `M`=`d` written for `DL`=`l`), `ces[t]e` (f. 52v-09, `t` omitted), `q[u]e` (f. 53r-07, `u` omitted after `CM`), `l'eus[t]` (f. 53r-07, `t` omitted), `opini[o]n` (f. 53r-07, `o` omitted), `[p]lus` (f. 53r-09a, `p` omitted after null `NF`), `son[t]` (f. 53r-16, `t` omitted), `le[u]r` (f. 53r-16, `u` omitted).
 
 ### Automated checks
 
 - **Mechanical decode (`decode.py --check`):** reproduces `decryption_1528jul26.txt`, `decryption_1529jun15.txt`, and `validation.tsv` byte-for-byte from `key.tsv` and the two transcription files.
-- **Key replay (`docs/_replay.py dodieu1528 --check`):** **523 / 539 words exact (97.0%)**, 16 marked, **0 unmarked (0.0%)**, 0 unread, 0 open codes; **2,471 / 2,474 units exact (99.9%)**.
+- **Key replay (`docs/_replay.py dodieu1528 --check`):** reproduces with **0 unmarked differences (0.0%)**, 0 unread, 0 open codes; **2,470 / 2,474 units exact (99.8%)** with 4 marked units (including the dittographic `a` in `m'[a]`). Note: in undivided mode `_replay.py` absorbs a marked deleted cipher unit into `units.marked` rather than adding a word row, so `replay.json` prints 523/539 words exact + 16 marked, whereas our headline count counts all **17** bracketed words (`522 / 539 = 96.8%`; `265 / 277 = 95.7%` on 15 June 1529).
 - **Permutation control (`control.py 2000`):** scored with `fr-1530-despatches` (order 4, no spaces) across 2,000 length-matched random key permutations: real `-2.1109`, null mean `-6.1042` (sd `0.6494`, max `-4.2397`), **z = +6.15**, 0 / 2,000 exceed.
 - **Statistical validation (`docs/_validate.py dodieu1528`):** model `fr-1530-despatches`, 2,474 read tokens (0 unread), 55 types, 2,521 letters: reading `-2.113` (polyphony `0.0`), random keys `-6.148` (sd `0.626`, **z = +6.4**), shuffled refit `-3.357` (sd `0.029`, **z = +43.1**), **verdict: pass**.
 
@@ -54,11 +54,11 @@ Every sign in both dispatches is legible on the 1500px Gallica scans (zero doubt
 
 ## Transcription doubts
 
-- none: every cipher sign in ff. 49r–50r (1,213 signs) and ff. 52r–53r (1,261 signs) is clearly legible on the 1500px Gallica scans; the 16 single-letter scribal omissions or slips listed above are unambiguous in the ink and explicitly bracketed in `reading_1528jul26.md` and `reading_1529jun15.md`.
+- none: every cipher sign in ff. 49r–50r (1,213 signs) and ff. 52r–53r (1,261 signs) is clearly legible on the 1500px Gallica scans; the 17 single-letter scribal omissions, slips, or dittography listed above are unambiguous in the ink and explicitly bracketed in `reading_1528jul26.md` and `reading_1529jun15.md`.
 
 ## Remaining gaps
 
-All 539 cipher words across both bare dispatches are read (0 unread words, 0 doubtful signs on the scans). The only discrepancies between mechanical key output and the reading are the 16 single-letter scribal omissions/slips listed above:
+All 539 cipher words across both bare dispatches are read (0 unread words, 0 doubtful signs on the scans). The only discrepancies between mechanical key output and the reading are the 17 single-letter scribal omissions/slips/dittography listed above:
 
-- **16 single-letter scribal slips in the manuscript ciphertext** (`blocker: needs-physical-access`): all 16 are clear in the 1500px Gallica images (`patie` x2, `entnd`, `difficult`, `venan`, `despdaist`, `sun`, `lambiton`, `peupde`, `cese`, `qe`, `leus`, `opinin`, `lus`, `son`, `ler`); only Dodieu's retained office drafts or a contemporary fair copy could confirm whether they originated in encipherment or fair-copying.
+- **17 single-letter scribal slips in the manuscript ciphertext** (`blocker: needs-physical-access`): all 17 are clear in the 1500px Gallica images (`patie` x2, `entnd`, `difficult`, `venan`, `despdaist`, `sun`, `lambiton`, `maadict`, `peupde`, `cese`, `qe`, `leus`, `opinin`, `lus`, `son`, `ler`); only Dodieu's retained office drafts or a contemporary fair copy could confirm whether they originated in encipherment or fair-copying.
 - **Single-occurrence sign `Y` (`y` in `qu'il y alloit`, f. 52v-04)** (`blocker: needs-physical-access`): attested once in the two bare dispatches; another Dodieu Cipher 1 letter or the original key sheet (such as Paul Friedmann's reconstruction in BnF NAF 4206) would provide a second attestation.
