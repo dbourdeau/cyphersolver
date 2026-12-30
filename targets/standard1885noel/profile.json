@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "target": "standard1885noel",
+ "title": "Two personal notices naming Noel in The Standard (London), February-March 1885",
+ "documents": [
+  {
+   "id": "1885-02-24",
+   "read": "read",
+   "shelfmark": "The Standard (London), Tuesday 24 February 1885, no. 18,912, p. 1, col. 2 (Newspapers.com image 409507831)",
+   "year": 1885,
+   "date": "24 February 1885",
+   "country": "United Kingdom",
+   "route": "personal notice (Noel)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 28,
+    "distinct": 14,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1885-02-24.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409507831 (4364 x 5099 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop plus 4x pixel zoom of the native 4364 x 5099 px scan, the second completely blind (28/28 = 100.0% exact letter agreement, including print slip ikhutner verified at 4x zoom in work/readers.tsv)."
+   }
+  },
+  {
+   "id": "1885-03-02",
+   "read": "read",
+   "shelfmark": "The Standard (London), Monday 2 March 1885, no. 18,917, p. 1, col. 2 (Newspapers.com image 409509104)",
+   "year": 1885,
+   "date": "2 March 1885",
+   "country": "United Kingdom",
+   "route": "personal notice (E M D. / Noel)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 72,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1885-03-02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409509104 (3722 x 4994 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop plus 4x pixel zoom of the native 3722 x 4994 px scan, the second completely blind (72/72 = 100.0% exact letter agreement, including print slip ltmnkwtv verified at 4x zoom in work/readers.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Backward Caesar shift by 7 (forward +19 mod 26: a -> t, b -> u, ..., g -> z, h -> a, ..., z -> s; decode +7 mod 26) used for the closing sentence of two connected personal notices naming Noel in February-March 1885. Each cipher word is separated by a comma or semicolon, and each notice opens with clear-text date/code cues.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com issues of The Standard (1883-1888), and the web on 30 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scans, double-transcribed them (including a blind second pass and enlarged pixel checks), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for Caesar -7 (+19) shifted English words (exmmxk, kxvxboxw, uxehoxw, wtkebgz) located both connected Noel notices in The Standard (London) on 24 February and 2 March 1885.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI transcriptions of both native scans (images 409507831 and 409509104), the second completely blind (100/100 = 100.0% exact letter agreement across both notices; both print slips ikhutner and ltmnkwtv verified at 4x zoom in work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 forward shifts and 26 reversed slides using the repository's general en-modern order-4 LM uniquely recovered shift_+7 (encrypt -7 / +19 mod 26) at -2.3847 vs runner-up revslide_14 at -6.3646.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "derive_key.py --check, decode.py --check, control.py (5,000 random-key trials, z=8.05, p=0.0002), and docs/_replay.py --check confirm 15 of 17 cipher words (88.2%, meeting the short-text floor of <40 words with 1 print slip per notice and 2 total) and 98 of 100 cipher units (98.0%) exact from the scan alone with 0 unmarked differences.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 100 tokens, 22 types, en-modern order 4: reading -2.385 per letter; random keys -7.233 (z 7.9); key annealed onto shuffled ciphertext best -3.350 (mean -3.685, z 4.5); annealer on the real text -3.499. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Uniform backward Caesar shift by 7 (encrypt +19 / -7 mod 26; decode +7 mod 26) recovered from ciphertext alone via exhaustive search over all 25 forward shifts and 26 reversed-alphabet slides scored by the repository's general en-modern order-4 LM.",
+  "key_evidence": "15 of 17 cipher words (98 of 100 cipher units = 98.0%, 22 attested letter types) across two dated notices decode verbatim to coherent English sentences, with one clear compositor slip per notice (n for u in ikhutner -> proba[b]ly; v for r in ltmnkwtv -> saturda[y]).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8824,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 15 of 17 cipher words (88.2%, meeting the short-text floor on both 5-word and 12-word notices with 1 print slip each) and 98 of 100 cipher units (98.0%) exact from the scan alone (identical to the crisp image-only count, as blind double-transcription agreed on 100 of 100 cipher letters).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two compositor letter slips (1885-02-24 ikhutner -> proba[b]ly, n for u; 1885-03-02 ltmnkwtv -> saturda[y], v for r; slips.tsv)",
+    "blocker": "needs-physical-access",
+    "detail": "Both printed glyphs are crisp on the native scans at 4x zoom; the original handwritten advertisement slips submitted to The Standard do not survive."
+   },
+   {
+    "item": "Four unattested cipher letters (c = plain j, j = plain q, q = plain x, s = plain z) across the 100-letter series",
+    "blocker": "no-key-material",
+    "detail": "These four mappings follow directly from the uniform shift rule (+7 mod 26)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1885-02-24",
+    "label": "The Standard, 24 February 1885 (Noel)",
+    "transcription": "transcription_1885-02-24.txt",
+    "decryption": "decryption_1885-02-24.txt",
+    "reading": "reading_1885-02-24.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.8,
+    "cipher_words": 5,
+    "holes": 1,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Following a clear-text code preamble ending in Noel, the enciphered sentence warns that the letter is probably destroyed.",
+    "note": "4 of 5 cipher words (80.0%, short-text floor: <40 words with 1 hole) and 27 of 28 cipher units (96.4%) exact from the scan alone; 1 print slip (ikhutner -> proba[b]ly)."
+   },
+   {
+    "doc": "1885-03-02",
+    "label": "The Standard, 2 March 1885 (E M D. / Noel)",
+    "transcription": "transcription_1885-03-02.txt",
+    "decryption": "decryption_1885-03-02.txt",
+    "reading": "reading_1885-03-02.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9167,
+    "cipher_words": 12,
+    "holes": 1,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Six days later, following a similar clear-text date preamble naming Noel, the enciphered message acknowledges receiving flowers, a penwiper, and a diary on Saturday morning with affectionate thanks.",
+    "note": "11 of 12 cipher words (91.7%, short-text floor: <40 words with 1 hole) and 71 of 72 cipher units (98.6%) exact from the scan alone; 1 print slip (ltmnkwtv -> saturda[y])."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 100,
+   "types": 22,
+   "tokens_per_type": 4.55,
+   "score": -2.385,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.233,
+     "sd": 0.614,
+     "max": -5.412,
+     "z": 7.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.685,
+     "sd": 0.291,
+     "max": -3.35,
+     "z": 4.5,
+     "p": 0.1429
+    }
+   },
+   "power": -3.499,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.385; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.499"
+  }
+ }
+}
