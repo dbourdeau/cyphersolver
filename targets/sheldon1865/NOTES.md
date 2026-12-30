@@ -8,7 +8,7 @@ National Archives (US), Record Group 107, Microfilm Publication M504 (*Telegrams
 
 | Id | Date | From and to | Frames | Indicator (grid) | Cipher words | Code words | Clear text in print |
 |---|---|---|---|---|---:|---:|---|
-| 415-0403 | 1865-01-16 | Capt. H. C. Robinett (A.D.C.) to Lt. Col. T. S. Bowers (A.A.G., City Point) | 0403-0404 | `Native` (10x8) | 90 | 23 | not found |
+| 415-0403 | 1865-01-16 | Capt. H. C. Robinett (A.D.C.) to Lt. Col. T. S. Bowers (A.A.G., City Point) | 0403-0404 | `Native` (10x8) | 90 | 23 | already in `targets/eckert1862/decoded/mssEC25.txt` (p. 329 #3; NARA M504 route-cipher witness only, no new reading claimed) |
 | 415-0363 | 1865-04-06/07 | Bvt. Brig. Gen. D. C. McCallum to Lt. Gen. U. S. Grant (HQ in field) | 0363 | `Local` (9x7) | 72 | 18 | not found |
 | 415-0362 | 1865-05-15 | Col. Henry Brewerton (Corps of Engineers) to Maj. Gen. H. W. Halleck | 0362 | `Kind` (9x3) | 36 | 9 | not found |
 
@@ -39,12 +39,13 @@ Two separate visual transcriptions were made from tight grayscale crops of all f
 
 ## Remaining gaps
 
-- **Clipped top margin of frame 0403 (`Jan 16`) and overwritten tens digit on frame 0362 (`May 15`)** (blocker: illegible). Neither affects the cipher body (198 of 198 cipher words decoded); inspection of the original NARA RG 107 paper sheets or a corresponding War Department received ledger would confirm the header dates directly.
-- **Telegraphic initial slip `H V` for `H. C.` Robinett (415-0403) and clerk code-word spellings `banden`/`pesant` (415-0363)** (blocker: needs-physical-access). The receiving office's deciphered fair copies (not filed beside these frames on M504 roll 415) would verify how the clerk rendered them in clear.
+- **Clipped top margin of frame 0403 (`Jan 16`) and overwritten tens digit on frame 0362 (`May 15`)** (blocker: illegible). Neither affects the cipher body (198 of 198 cipher words decoded); Huntington Library `mssEC 25` p. 329 #3 (`targets/eckert1862/decoded/mssEC25.txt`) confirms `Ft Monroe Jan 16 / 65` for `415-0403`, while inspection of the original NARA RG 107 paper sheet or a received ledger would confirm the overwritten date on `415-0362`.
+- **Clerk code-word spellings `banden`/`pesant` (415-0363)** (blocker: needs-physical-access). The receiving office's deciphered fair copy (not filed beside frame 0363 on M504 roll 415) would verify how the clerk rendered them in clear. (For `415-0403`, `mssEC 25` p. 329 #3 confirms that `H V. Robinett` was transmitted identically to the Huntington ledger copy.)
 
 ## Prior art
 
-The receiving War Department offices deciphered these telegrams in 1865 (`Deciphered` is stamped on frames 0403 and 0363), but no clear copy is filed adjacent to any of the three on M504 roll 415. No printed clear text was found for any of the three in targeted searches of *Official Records*, the Huntington Eckert ledgers (`targets/eckert1862/` and `targets/eckertsent1865/`), or web searches for exact phrases from each message. Not checked: full printed volumes of *The Papers of Ulysses S. Grant* (vols. 13-15), unpublished War Department received telegraph ledgers in NARA RG 107 M473 for Jan-May 1865, or Fort Monroe engineer correspondence in NARA RG 77.
+- **`415-0403` (16 Jan 1865, Robinett to Bowers) — existing target witness, no new reading claimed:** Already transcribed (in already-untransposed ledger order) and decoded on `main` in `targets/eckert1862/decoded/mssEC25.txt` (`== Page 329 #3`, lines 9367-9378, `Ft Monroe Jan 16 / 65`, `S. H. Beckwith City Point`, signed `Geo D. Sheldon`, matching verbatim down to `H V. Robinett`). Found in a post-submission audit (`after reading`, not used during transcription or decoding); `415-0403` is retained here explicitly as the NARA M504 transmitted/received route-cipher witness (`Native` 10x8 grid + 10 blind words) of that existing `eckert1862` telegram, without claiming a new reading on it.
+- **`415-0363` (6-7 Apr 1865, McCallum to Grant) and `415-0362` (15 May 1865, Brewerton to Halleck) — newly read:** The receiving War Department offices deciphered them in 1865 (`Deciphered--S.` is stamped on frame 0363), but no clear copy is filed adjacent to either on M504 roll 415, and neither appears in `targets/eckert1862/`, `targets/eckertsent1865/`, *Official Records*, or web searches for exact phrases from each message. Not checked: full printed volumes of *The Papers of Ulysses S. Grant* (vols. 13-15), unpublished War Department received telegraph ledgers in NARA RG 107 M473 for Apr-May 1865, or Fort Monroe engineer correspondence in NARA RG 77. We welcome corrections if an earlier reading is known.
 
 ## Provenance and licence
 

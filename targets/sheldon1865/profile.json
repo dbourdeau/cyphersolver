@@ -16,9 +16,9 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "Stamped 'Deciphered' in 1865, but no clear copy is filed on M504 roll 415 and no printed text was found in web searches or the Huntington Eckert ledgers."
+    "source": "NARA M504 roll 415 frames 0403-0404 preserve the transmitted/received route-cipher witness (Native 10x8 grid + 10 blind words) of the already-untransposed and already-decoded ledger telegram in Huntington Library mssEC 25, Page 329 #3 (targets/eckert1862/decoded/mssEC25.txt, lines 9367-9378). Retained here explicitly as the NARA M504 received witness of that existing target, without claiming a new reading on 415-0403."
    },
    "length": {
     "tokens": 90,
@@ -134,9 +134,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "The receiving War Department offices deciphered these telegrams in 1865 ('Deciphered' stamped on 415-0403 and 415-0363), but no clear copy is filed on M504 roll 415 and no printed text was found in web searches or the Huntington Eckert ledgers.",
-   "found": "not found",
+   "exists": "partial",
+   "where": "Doc 415-0403 (16 Jan 1865, Robinett to Bowers) is already transcribed (in untransposed ledger order) and decoded on main in targets/eckert1862/decoded/mssEC25.txt (Huntington Library mssEC 25, Page 329 #3, lines 9367-9378); it is retained here explicitly as the NARA M504 transmitted/received route-cipher witness without claiming a new reading. Docs 415-0363 (6-7 Apr 1865, McCallum to Grant) and 415-0362 (15 May 1865, Brewerton to Halleck) are not in targets/eckert1862/, targets/eckertsent1865/, Official Records, or web searches (1865 offices deciphered them, as stamped on 415-0363, but no clear copy is filed on M504 roll 415).",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -182,9 +182,9 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "kind": "literature search",
-   "what": "Searched targets/eckert1862/, targets/eckertsent1865/, and web sources for exact phrases from all three telegrams; no printed clear texts found, while historical records corroborate the Fort Fisher landing (13 Jan), Seaboard & Roanoke R.R. operations (Apr 1865), and Brewerton's preparation of Fort Monroe casemates (May 1865).",
+   "what": "Full-text audit of targets/eckert1862/decoded/*.txt, targets/eckertsent1865/, Official Records, and web sources found that 415-0403 (16 Jan 1865, Robinett to Bowers) is already present in untransposed ledger form in targets/eckert1862/decoded/mssEC25.txt (Page 329 #3, lines 9367-9378); 415-0403 is therefore documented strictly as the NARA M504 received route-cipher witness without claiming a new reading, while 415-0363 (McCallum to Grant, 6-7 Apr 1865) and 415-0362 (Brewerton to Halleck, 15 May 1865) are absent from all Eckert ledgers and printed searches.",
    "result": "worked"
   }
  ],
@@ -220,14 +220,14 @@
   },
   "gaps": [
    {
-    "item": "Header date digits on frame 0403 (top clipped on 'Jan 16') and frame 0362 (overwritten tens digit in 'May 15')",
+    "item": "Header date digits on frame 0403 (top clipped on 'Jan 16', confirmed as 'Jan 16 / 65' by Huntington mssEC 25 p. 329 #3) and frame 0362 (overwritten tens digit in 'May 15')",
     "blocker": "illegible",
-    "detail": "Neither affects the cipher body (198 of 198 cipher words read); original NARA RG 107 paper sheets or a received ledger would confirm the header dates."
+    "detail": "Neither affects the cipher body (198 of 198 cipher words read); original NARA RG 107 paper sheet or a received ledger would confirm the overwritten header date on frame 0362."
    },
    {
-    "item": "Minor clerk/telegraphic slips (H V for H. C. Robinett in 415-0403; banden for Baden and pesant for Peasant in 415-0363)",
+    "item": "Minor clerk spellings (banden for Baden and pesant for Peasant in 415-0363)",
     "blocker": "needs-physical-access",
-    "detail": "The receiving office's deciphered fair copies (not filed on M504 roll 415) would verify how the clear text rendered them."
+    "detail": "The receiving office's deciphered fair copy (not filed on M504 roll 415) would verify how the clerk rendered them. (For 415-0403, Huntington mssEC 25 p. 329 #3 confirms H V. Robinett was transmitted identically.)"
    }
   ],
   "credits": [
@@ -240,7 +240,7 @@
    {
     "who": "ajbeling",
     "role": "new cipher with solution",
-    "note": "Andrew Beling, with AI agents: located the three unglossed Fort Monroe telegrams on NARA M504 roll 415, transcribed them twice (second blind), matched Book No. 1, and verified the decodes",
+    "note": "Andrew Beling, with AI agents: located the three unglossed Fort Monroe route-cipher telegrams on NARA M504 roll 415, transcribed them twice (second blind), matched Book No. 1, and verified the decodes (415-0363 and 415-0362 are new readings; 415-0403 is documented explicitly as the NARA M504 received route-cipher witness of existing targets/eckert1862/decoded/mssEC25.txt p. 329 #3 without claiming a new reading)",
     "date": "2026-12-29"
    }
   ],
@@ -256,7 +256,7 @@
     "read_share": 1.0,
     "cipher_words": 90,
     "holes": 0,
-    "summary": "Capt. H. C. Robinett reports from Fort Monroe that the steamer Elizabeth City leaves at 12 o'clock and that transport captains returning from the Wilmington expedition report all forces safely landed on Friday (13 Jan) with skirmishing about Fort Fisher, supposing it already in Union possession."
+    "summary": "NARA M504 received route-cipher witness (Native 10x8 grid) of existing targets/eckert1862/decoded/mssEC25.txt (Page 329 #3; no new reading claimed): Capt. H. C. Robinett reports from Fort Monroe that the steamer Elizabeth City leaves at 12 o'clock and that transport captains returning from the Wilmington expedition report all forces safely landed on Friday (13 Jan) with skirmishing about Fort Fisher, supposing it already in Union possession."
    },
    {
     "doc": "415-0363",
