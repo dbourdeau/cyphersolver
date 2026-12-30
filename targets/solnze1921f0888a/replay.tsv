@@ -1,0 +1,8 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+text	…	{…}	#	no-value
+text	[35][53]83 2[80]81	acaa	[aeacaa]	marked
+text	26[028][08] 1512 8925 5578 1223 5412	{26[028][08]}afbbbmaraf	[bgafbbbmaraf]	marked
+text	4425 1460 1189	bbbbak	[bbarak]	marked
+text	7011 2583 8181 8[028]85 5[53][208]9 8181 4[02][082]8 6090	aeacaaae{5[53][208]9}aa{4[02][082]8}bl	[aeacaaaebfaabbbl]	marked
+text	[35]049	ap	#########	unread
