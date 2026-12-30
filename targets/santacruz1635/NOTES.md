@@ -1,12 +1,12 @@
 # Santa Cruz 1635: Philip IV → II marqués de Santa Cruz, the 1635 general cipher (catalogue 725–727, 5440, 5441, 5442, 5443, 5444, 5445, 5447, 5448)
 
-Status: in progress (24 Dec 2026). D.156 (catalogue 5440) is read in part and D.164 (5444) is read, from Brice
+Status: in progress (30 Dec 2026). D.156 (catalogue 5440) has 573 of 598 words read (95.8%, `review/signs-3012/`) and D.164 (5444) is read, from Brice
 Dudout's two blind passes (PR #1689), rewritten in the `key1635/` labels and decoded with the sheet, and from a blind
-re-reading of all their cipher lines on the images (24 Dec 2026, `review/blind-2412/`): 560 read of 600 total cipher
-words (93.3%; 548 before) and 474 read of 495 (95.8%; 455 of 496 before). The counted letters stand at 3365/3505 words
-(96.0%). D.179 is checked on the images on all seven pages by Craig Vander Galien (PR #1669): 1476
+re-reading of all their cipher lines on the images (24 Dec 2026, `review/blind-2412/`): D.156 560 of 600
+at that date (548 before), D.164 474 read of 495 (95.8%; 455 of 496 before). The counted letters stand at 3378/3503 words
+(96.4%). D.179 is checked on the images on all seven pages by Craig Vander Galien (PR #1669): 1476
 read of 1532 total cipher words (96.3%), and a contemporary clear copy of it, D.181, exists. The target is not
-finished: D.156 is under the read bar, D.212 is not seen, and the further letters of the same cipher that Brice Dudout's notes name
+finished: D.212 is not seen, and the further letters of the same cipher that Brice Dudout's notes name
 (D.202, D.205, D.208, D.213, two with clear copies) are not in this folder. See Remaining gaps.
 Earlier: five letters of July-December 1635 contributed by Craig Vander Galien (issues #1603-#1607), D.194 and D.179
 (issue #183, Michael Brackx) redone with the sheet (round 29), and D.201 of the Cardinal-Infante (issue #1624, round 31).
@@ -286,6 +286,20 @@ The rule was written and hashed before the strips were cut. The key is unchanged
   separate them). Counted against pass 1, reader B falls to 93.5% on D.156, is not valid, and D.156 stays at 548. D.164
   has no such pair. Both readers are the same model; the preparer knew the reading, the key and the score.
 
+## D.156: fourteen signs read by a person (30 Dec 2026)
+
+Folder `review/signs-3012/` (README.md, answers.tsv). Fourteen holes each hung on one sign that the copies gave
+differently. Brice Dudout judged these signs by shape on PARES frames 3-6, without being told a word, a value or a
+place. The rule was written and hashed before the answers. Controls 6 of 6; the 14 signs came out as the word needs.
+
+- The count before the signs is corrected: at 3.22 five signs (`nbar g? o Z g`) make one word, *viene*, still a hole; the
+  reading had three (*[viene]*, *en*, *[?]*). 560/600 becomes 559/598.
+- **D.156: 573 read of 598 (95.8%)**; by page 180/188, 166/171, 157/167, 70/72. Bar 569.
+- Closed: designio (3.07), ha (3.09-3.10), Villafranca (3.17-3.18, 5.02), intentar (3.19), conuiniere (4.03), importantes
+  (4.05), pudieren (4.06), el (4.14), uendran (4.17), estuuiese (5.06), atacar (5.09), ni and en (6.02).
+- Not counted: two words with one digit off the sheet in all four copies, *intentaran* (3.05-3.06, 55 for 54) and *para*
+  (3.14, 46 for 48). They may fall under the README rule of 14 Nov 2026; that is for the maintainers. With them 575/598.
+
 ## Remaining gaps
 - D.179, 56 holes (`vandergalien/D179/holes.md`): 24 where the two readers differ on a sign, 15 clerk's slips, 15 signs not settled by the image (ink, tears, a repair flap), 2 other - blocker: open-codes / illegible, scattered; six are one digit from the sheet and could be ruled on the images.
 - D.194: *al* before *todavia*, *embiado* (`L g lo Zi g no`) - blocker: open-codes; scattered.
@@ -295,7 +309,7 @@ The rule was written and hashed before the strips were cut. The key is unchanged
 - D.170: *prevenir*, *salen*, *guarnicion*, *las*, *juzgar* - blocker: open-codes; ambiguous glyphs (n/m, ç/z).
 - D.215: *ofrece*, written `y 12 49 29` = oprece - blocker: open-codes; a slip in the cipher, not repaired.
 - D.201 (catalogue 5447): the names Uitenholts and Mucc (Musch), *provincias*, *etc*, *despidió*, *todo* - blocker: open-codes; names spelled as written, not identified in the cipher; damaged or clipped groups.
-- D.156 (catalogue 5440): 40 holes of 600 words; D.164 (5444): 21 of 495 (`d156_d164/`) - blocker: open-codes / workable; at least twelve D.156 words and six D.164 words hang on one sign that the two blind copies read differently (listed at the end of each reading); the others are labels without a sheet value and clerk's spellings.
+- D.156 (catalogue 5440): 25 holes of 598 words; D.164 (5444): 21 of 495 (`d156_d164/`) - blocker: open-codes / workable; at least six D.164 words hang on one sign that the two blind copies read differently (listed at the end of the reading); the D.156 holes are labels without a sheet value and clerk's spellings.
 - D.212 (lead 4409): not seen - blocker: workable.
 - D.202 (clear copy D.203), D.205, D.208 (clear copy D.209), D.213: letters of the same cipher in Brice Dudout's working files (PREREG-C14, PR #1669 comment), not filed here - blocker: workable; ask for the transcriptions.
 
