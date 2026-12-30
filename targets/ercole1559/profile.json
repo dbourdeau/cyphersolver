@@ -82,7 +82,7 @@
    "AI language-model agents (WAINUT), viewing the images"
   ],
   "first_date": "2026-11-02",
-  "last_date": "2026-11-03"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -144,6 +144,12 @@
    "kind": "literature search",
    "what": "Web searches only; the Modena State Archive series were not opened.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Count under issue #4889: 9 of the 16 marked words stand in the interlinear decipherment at the same place and fit the signs; 181 -> 190 of 197 cipher words, 181 by the key alone. The gloss was copied a second time from photographs by an AI agent that had not seen the reading or the first copy. No person has checked it.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -156,9 +162,9 @@
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.919,
+  "fraction_read": 0.964,
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/check_marks.py 50: 181 of 197 words carry no restored, changed or doubtful letter; 195 of 197 read as sense. Bar 188. Ariosto c. 1 is not a document of this entry.",
+  "fraction_read_source": "190 of 197 cipher words: 181 by the key alone (scripts/check_marks.py 50: no restored, changed or doubtful letter) and 9 from the interlinear decipherment at the same place (issue #4889; dudout/count-3012/). 195 of 197 read as sense. Bar 188. Ariosto c. 1 is not a document of this entry.",
   "verification": [
    "contemporary decipherment",
    "matched control"
@@ -228,9 +234,9 @@
     "contemporary": "gloss_c50r_firstread.txt",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.919,
+    "read_share": 0.964,
     "summary": "The Pope will not receive the ambassadors of those lords. Ercole, weaker than the Pope, must take care, and has heard that the two Kings' capitulation leaves the Sienese unable to give themselves to whom they wish. He asks Bentivoglio for his opinion.",
-    "note": "Words 197: as sense 195, no restored or changed letter 181. A transcription job. English stands in the reading file, sentence by sentence."
+    "note": "Words 197: as sense 195, by the key alone 181 (no restored or changed letter), by the key or the interlinear decipherment 190 (issue #4889; second copy of the gloss made blind). A transcription job. English stands in the reading file, sentence by sentence."
    }
   ],
   "key_file": "key_1559.tsv",
