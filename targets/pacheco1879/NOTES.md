@@ -7,12 +7,16 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 ([PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11800.pdf), 101 pages). Licence on the
 record: « Uso educativo no comercial ». The scans are linked, not copied.
 
-| Text | Cipher | Clear text of 1879 | Numbers | Cipher words | Given without a slip |
-|---|---|---|---|---|---|
-| [22 January](texts/reading_t1.md) ([English](texts/translation_t1.md)) | p. 43 (f. 36) | p. 44 (f. 37) | 83 | 16 | 15 |
-| [31 January](texts/reading_t2.md) ([English](texts/translation_t2.md)) | p. 51 (f. 43) | p. 52 (f. 44) | 76 | 12 | 11 |
-| [30 June](texts/reading_t3.md) ([English](texts/translation_t3.md)) | p. 65-66 (f. 56-57) | p. 67 (f. 58) | 151 | 29 | 26 |
-| [1 July](texts/reading_t4.md) ([English](texts/translation_t4.md)) | p. 71 (f. 62) | p. 73 (f. 63) | 112 | 16 | 14 |
+| Text | Cipher | Clear text of 1879 | Numbers | Cipher words | Given without a slip | With the clear text |
+|---|---|---|---|---|---|---|
+| [22 January](texts/reading_t1.md) ([English](texts/translation_t1.md)) | p. 43 (f. 36) | p. 44 (f. 37) | 83 | 16 | 15 | 16 |
+| [31 January](texts/reading_t2.md) ([English](texts/translation_t2.md)) | p. 51 (f. 43) | p. 52 (f. 44) | 76 | 12 | 11 | 12 |
+| [30 June](texts/reading_t3.md) ([English](texts/translation_t3.md)) | p. 65-66 (f. 56-57) | p. 67 (f. 58) | 151 | 29 | 26 | 27 |
+| [1 July](texts/reading_t4.md) ([English](texts/translation_t4.md)) | p. 71 (f. 62) | p. 73 (f. 63) | 112 | 16 | 14 | 16 |
+
+**Recount of 30 December 2026.** A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). The four clear texts were opened again and the seven open words looked up in them ([table](clear_words_2026-12-30.tsv)).
+Five stand there between the same neighbours: *valer*, *con*, *mañana*, *hombres*, *infantería*. Two stay holes, both on 30 June: for *fuerzas* the clear text has *fuerza*, and for *cierto esto* it has *sea esto cierto*.
+So 71 of 73 cipher words are read, 66 of them by the numbers alone. With the fifth telegram, below, it is 76 of 78, and 70 by the numbers alone. The key was taken from these clear texts, so the higher count says that the text is known; it does not test the key.
 
 ## A fifth telegram, 3 April 1879
 
@@ -71,7 +75,7 @@ None gives Spanish. DLI.34.6603.1, sent by Porfirio Díaz from Cuernavaca on 17 
 
 ## Remaining gaps
 
-- *valer, con, esto, fuerzas, mañana, hombres, infantería* - blocker: illegible; one wrong or doubtful number each, plain from the clear text. The full scan may settle some of them
+- *esto, fuerzas* (30 June) - blocker: illegible; one wrong or doubtful number each, and the clear text has another wording there. The full scan may settle *fuerzas* (19 or 18)
 
 ## Escalation
 
