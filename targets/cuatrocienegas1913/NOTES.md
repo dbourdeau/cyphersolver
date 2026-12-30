@@ -69,3 +69,18 @@ The word, and in brackets what the key gives:
 ## Credit
 
 Oakly Herrington, with Claude (Anthropic) (issue #5201): the copies, the table, both readings and the translation. Counts and checks: the review (AI agent). The project's own hunt of 23 December 2026 had read both letters first, in a research note.
+
+## Later reading on The WWI Cipher Repository (George Lasry)
+
+George Lasry reads both letters on The WWI Cipher Repository: LXVIII-1.2.56.1 at https://www.ww1ciphers.com/m/3458 and
+LXVIII-1.2.75.1 at https://www.ww1ciphers.com/m/3459 (December 2026; credit line "Modern decryption by George Lasry,
+December 2026"). They are later readings: the hunt of 23 December 2026 came first (attach.json, commit 55e3c6cb2 of
+24 Dec 2026 03:07 -0600), and his own site credits it (his email answering the credit list). His list of 30 December
+2026 had filed the two letters under gonzalez1913, so his readings and credit lines were first copied there; they were
+moved here on 30 December 2026 ([ww1ciphers_lasry.md](ww1ciphers_lasry.md);
+research/ww1ciphers_lasry_2026-12-30/credit_order.md). profile.json credits him as verification.
+
+Compared with ours ([lasry_verification.md](lasry_verification.md)): every cipher word he reads is ours. Three numbers
+are copied differently (56.1: his 56 and 57 for our 58 and 59; 75.1: his 77 for our 27 in puedo), and in each case our
+number gives the letter he restores in brackets; he spells exijir where our key gives 21 = g. 84, 45 and 61 stay holes:
+he reads 84 as con and 45 as a, as we do, on the same single occurrence. fraction_read is unchanged (0.933).
