@@ -41,6 +41,21 @@ K.8668 (Neo-Assyrian, copied from a Nippur original) is an ancient two-column li
 Its 13 usable left-hand spellings were searched by sign (`scripts/k8668_glossary_search.py`) in the 23,289 tablets of the October 2023 export, and eight of them in the live database. **No use as a bird name was found.** Five spellings occur only on K.8668: DU₃ GIR₂ GID₂, UD HUM TU, HUR GIŠ GI, TI TAG ŠE₃, KIR KU₆ GI; so does the opening of a sixth, LU₂ DILI ŠU₂ UGU. The other hits looked at are ordinary text: GIR₂ PA in liver omens ("the Path has a branch"), BA.NA₂ as the Sumerian verb "lay down", and accidental sign sequences. Not opened: AMM 119.1.9 and Tarsus 8 (live hits for HUL AB₂). Only the first 14 hits of the three commonest pairs were read.
 K.14974+ and BM 92685 share no whole entry with it.
 
+**How the spellings work (30 Dec 2026): not one rule, and mostly unexplained.** Proposals, best first; the Akkadian side is broken in most rows.
+
+| Row | Spelling | Bird | Proposal | Strength |
+|---|---|---|---|---|
+| 10' | BA NA₂ | *harbaqānu* | By meaning. The usual Sumerian name is ŠEN.ŠEN.NA.BA.UG₇ "killed in battle" (CAD H; Hg. B IV 259a); BA.NA₂ is "he lay down". | good |
+| 12' | IR URAŠ | *e-*[...] | By sound. URAŠ is the sign IB, so *er-ib*, for *ēribu* (crow or locust). The word after *e-* is restored. | fair |
+| 8' | HUR GIŠ GI | *uršānu* | By sound. HUR reads *ur₅*; GIŠ GI is not explained. | weak |
+| 11' | LU₂ DILI ŠU₂ UGU | *ha-a*[*h-*...] | If *hahhuru* "raven": UGU sounds like UGA, its Sumerian name (Hg. D 350). The first three signs are not explained. | weak |
+| 5' | HUL AB₂ | *ab-*[...] | AB₂ gives *ab*. HUL is not explained. | weak |
+| r. 1 | KIR KU₆ GI | *kir-*[...] | Same first sign on both sides, damaged on both. | weak |
+
+No proposal: 3', 4', 6' (*qa-...*), 7' (*kupītu*; CAD K also doubts this pair), 9' (*tukurru*, a word not found in the text of CAD T), 13', 14'.
+
+A test of sound alone (`scripts/k8668_sound_test.py`: does any sign on the left have a reading that begins the word on the right?) fits 5 of 11 rows. Shuffling the words among the rows gives 3.5 on average and does as well 21% of the time, so sound is not shown to be the rule. The sign readings are learnt from eBL's own lines and contain some noise. The proposals were made with the answers in view. Not opened: Langdon, *RA* 28, 140; Landsberger, *MSL* 8/2, 136; Weidner, *BE* D 1.
+
 ## Looked at and left out
 
 | Item | Reason |
