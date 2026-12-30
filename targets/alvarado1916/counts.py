@@ -13,7 +13,7 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-GAP_WORDS = {"5661": 25}   # PR #1893 NOTES: 96 estimated words, of which 71 are printed in the reading
+GAP_WORDS = {}   # 5661: 25 estimated gap words until 30 Dec 2026; the merged reading (reading_5661_lasry.md) has no unmeasured gap
 
 
 def measure(text):

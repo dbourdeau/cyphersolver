@@ -61,3 +61,9 @@ All 42 five-digit groups were visually verified directly on `M316-042-0611.jpg` 
 ## Earlier reading on ww1ciphers.com (credit, 30 December 2026)
 
 George Lasry's reading of no. 184, fuller than the partial reading of 22 Dec was on the WWI Cipher Repository, https://www.ww1ciphers.com/m/9460, on 27 December 2026 (site commit f17e5c9eb, 27 Dec 2026 09:30 UTC, as he gives it), before our pull request 4484, opened 27 Dec 2026 19:47 UTC. It was not used here; he is credited as prior solution and this is not a first break. Source: George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md).
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His literal text of no. 184 is the same as our key output letter for letter (replay.py, order 059). The three words
+we leave open he also restores in brackets ([lasry_verification.md](lasry_verification.md)). 0 units are added, and
+fraction_read is unchanged (17/20).

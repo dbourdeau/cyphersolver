@@ -38,6 +38,7 @@ Counting rule as in kopp1920no745: a word counts only when the key output gives 
 ## Remaining gaps
 
 - 42 corrected and 0 unread words of 6886, 24 and 1 of 6716 - blocker: workable; a blind re-reading of the places on the scan and a reader of period Russian.
+  George Lasry's readings (m/15628, m/15629; checked 30 Dec 2026) make the same corrections for 6886 and do not close the gap. For 6716 they rest partly on a different transcription (nstdp kept twice), so a blind re-reading of lines 3-5 of 6716 on the scan is still owed.
 - Line 2 of 6716 (40 cells) - blocker: illegible; interference, only a few strokes.
 - The ten letters of the clerk's marked gap in 6886 - blocker: illegible; no second copy known.
 
@@ -59,3 +60,17 @@ George Lasry reads these messages further than this target does, or where it had
 
 - ww1ciphers m/15628: https://www.ww1ciphers.com/m/15628 (Groups read: site 150 of 171 (first reading in site commit 2ddd194d3 2026-12-29 15:31:11 ); Cyphersolver: CS 74/116 words (64%)). Credit asked: Bryce Adams (key 02 and first reading, 28 Dec 2026); George Lasry (extended reading, 29 Dec 2026)
 - ww1ciphers m/15629: https://www.ww1ciphers.com/m/15629 (Groups read: site 0 of 78 (first reading in site commit ); Cyphersolver: CS 10/35 words, "decoded, not read"). Credit asked: Bryce Adams (key 02, 28 Dec 2026); George Lasry (first reading, Dec 2026)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+Both readings were checked word by word against the output of key 02 on our transcriptions (`decode.py --check`).
+
+- **6886 (m/15628).** His 116 words are our ledger's readings word for word. The 42 words we count as holes carry
+  the same corrections in his reading (s/h, u/v, lost cells), and the key does not give them, so 0 are verified. His
+  "none unread" counts corrected words as read; this target's rule does not.
+- **6716 (m/15629).** His transcription differs from ours: `nstdp` is kept twice and lines 3-5 have other letters.
+  - Rejected: отсутствует, наверно остался, его … бегство and Германии, which conflict with our key output.
+  - Plausible: 14 other words, our own corrections or words that need lost cells.
+  - Verified: 0.
+- **Counts.** Unchanged: fraction_read 0.637931, class "read in part", 6886 "read in part", 6716 "decoded, not read".
+- **Files.** [lasry_verification.tsv](lasry_verification.tsv) and [lasry_verification.md](lasry_verification.md).

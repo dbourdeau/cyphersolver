@@ -34,7 +34,7 @@ On U222 the automatic table gives орган, рабочие, протест and
 
 ## Remaining gaps
 
-- 10643 regrouping, general’s name and reproach - blocker: illegible; short groups and no intact parallel. The incomplete line across the test boundary is charged once.
+- 10643 regrouping, general’s name and reproach - blocker: illegible; short groups and no intact parallel. The incomplete line across the test boundary is charged once. George Lasry's ww1ciphers reading (30 Dec 2026) proposes the same restorations and closes none of them (see `lasry_verification.md`).
 - U247 name, regiment and capture site - blocker: too-short; the only copy gives inconsistent lengths and isolated forms.
 - U136 verb and U222 newspaper and geographical details - blocker: no-key-material; no matching period table or parallel copy identifies the remaining letters beyond conjecture.
 
@@ -68,3 +68,12 @@ Craig Vander Galien reviewed this reading. OpenAI Codex recovered the key and pr
 George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
 
 - Document 10643 = ww1ciphers m/15046: https://www.ww1ciphers.com/m/15046 (Read: ww1ciphers 0 of 129 code groups with a value (reading with 1 gaps); Cyphersolver part of 42 of 78 words with U222 (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 14 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-28)
+
+## Verification of George Lasry's reading (30 December 2026)
+
+His reading of 10643 (ww1ciphers m/15046) was checked against our transcription and the curated key
+([lasry_verification.md](lasry_verification.md), [lasry_verification.tsv](lasry_verification.tsv)). His 129 groups are
+ours, and his Russian is our `ru.txt` word for word with the same `[?…]` restorations; his "1 gap in 74 words" counts
+those as read. The one word he leaves unbracketed, `происходящую`, needs pair 24 = щ, which is not in the key and
+recurs only in U136 where т is expected. Verified: 0 of 24 units. Nothing changes: 10643 stays read in part at 29/54,
+`fraction_read` stays 42/78.

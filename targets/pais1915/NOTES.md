@@ -5,6 +5,7 @@
 - **Correspondents:** Sidónio Pais (Portuguese Minister in Berlin) ↔ Ministry of Foreign Affairs (Lisbon), routed via Bern and The Hague
 - **Source of target ciphertexts:** Politisches Archiv des Auswärtigen Amts (PAAA Berlin) / George Lasry WWI Cipher Repository (intercepted Jan–Jun 1915 cables previously listed as unidentified)
 - **Measured verbatim coverage:** **464 of 951 groups (48.8%)** — `456` direct from `codes_816.tsv`, `3` from `bridged_ahpr1918.tsv`, and `5` clear numerals (`2`, `2`, `42`, `52`, `91`); `487` groups remain unread (`51.2%`)
+- **Verified values of George Lasry (30 Dec 2026):** `84` more groups (`548 of 951`, `57.6%`) — values of his that recur in two or more cables and fit the page order (`lasry_verification.tsv`)
 - **Extent:** Decoded in part (not yet read; all 10 entries remain open)
 - **Method:** External key matched / key partly recovered from surviving decoded controls of the same legation (`PT/MPR/ASP`, Museu da Presidência da República)
 - **Credit:** `joaocpst-code` (https://github.com/joaocpst-code)
@@ -73,7 +74,7 @@ Kept strictly separate from `codes_816.tsv` because it rests on cross-edition st
 
 ## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
 
-George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his, except by the values verified in the last section.
 
 - PAAA RZ 201/20567, image 229, January 21, 1915 — paaa-rz201-20567-img229-unidentified: https://www.ww1ciphers.com/m/12177 (Code groups read: ww1ciphers 109, Cyphersolver 56, total 109). Credit asked: João Costa (code table and first partial decoding, 24 Dec 2026); Prilep and George Lasry (full reading, ww1ciphers, 26 Dec 2026)
 - PAAA RZ 201/20567, image 238, February 2, 1915 — paaa-rz201-20567-img238-unidentified: https://www.ww1ciphers.com/m/12178 (Code groups read: ww1ciphers 15, Cyphersolver 7, total 15). Credit asked: João Costa (code table and first partial decoding, 24 Dec 2026); Prilep and George Lasry (full reading, ww1ciphers, 26 Dec 2026)
@@ -84,3 +85,12 @@ George Lasry reads these messages further than this target does, or where it had
 - PAAA RZ 201/20570, image 159, June 11, 1915 — paaa-rz201-20570-img159-unidentified: https://www.ww1ciphers.com/m/12180 (Code groups read: ww1ciphers 244, Cyphersolver 127, total 244). Credit asked: João Costa (code table and first partial decoding, 24 Dec 2026); Prilep and George Lasry (full reading, ww1ciphers, 26 Dec 2026)
 - PAAA RZ 201/20570, images 163–164, June 12, 1915 — paaa-rz201-20570-img163-unidentified: https://www.ww1ciphers.com/m/12181 (Code groups read: ww1ciphers 179, Cyphersolver 38, total 179). Credit asked: João Costa (code table and first partial decoding, 24 Dec 2026); Prilep and George Lasry (full reading, ww1ciphers, 26 Dec 2026)
 - PAAA RZ 201/20570, image 173, June 12, 1915 — paaa-rz201-20570-img173-unidentified: https://www.ww1ciphers.com/m/12185 (Code groups read: ww1ciphers 39, Cyphersolver 20, total 39). Credit asked: João Costa (code table and first partial decoding, 24 Dec 2026); Prilep and George Lasry (full reading, ww1ciphers, 26 Dec 2026)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His readings of nine cables (all but 7443) were aligned on our ciphertexts and checked against codes_816.tsv
+(`lasry_verification.tsv`, `lasry_verification.md`). 84 of his values for groups without a value here stand in two or
+more cables with the same value and fit the alphabetical order of their page: verified, now counted. 399 are plausible
+(most stand in one cable only), 11 differ from a value of codes_816.tsv and are not taken. Ours before / his claim /
+verified, all cables: 464 / about 945 / 84. fraction_read 0.488 -> 0.576 (548 of 951). The 403 open groups remain the
+gap; his values for them are leads.

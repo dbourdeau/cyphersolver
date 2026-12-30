@@ -228,6 +228,22 @@ Google Gemini located the additional copies, proposed the first readings and app
 
 ## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
 
-George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading; the verification below found nothing of his in a counted text.
 
 - CAW-WBH, I.301.8.665/2, p. 88, 13 December 1920 (year inferred): https://www.ww1ciphers.com/m/15411 (Groups read: site 32 of 32; Cyphersolver 0). Credit asked: Modern decryption by George Lasry, December 2026
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His reading of radio 9546 (I.301.8.665/2 p. 88, ww1ciphers m/15411, "Копия: штаб, главраду. С 13 декабря установлена
+прочная связь с Севастополем. № 125/оп.") was checked word by word against our only copy of that radio, the
+station-5 witness [9546-5.txt](9546-5.txt), decoded with `key.tsv` (`lasry_verification.tsv`,
+`lasry_verification.md`). We hold no transcription of p. 88 itself.
+
+- Key-verified on our groups: главраду and установлена (2 of 11 words).
+- Not verified: Копия, штаб, С, 13, связь, с, Севастополем lie on groups the station-5 copy lost ("kilka gr. brak",
+  interference) or need pair values not in `key.tsv` (48 ш, 08 ч, 65); декабря loses д to the gap and р to our unread
+  digit (`9911?`, his `991?7`); прочная falls on our `30950 99437`, which differs from his `30850 99478`.
+- Counts: ours before 0 words of 9546; his claim 32 of 32 groups; verified 2 words. 9546 is a witness, not a counted
+  text, so fraction_read (0.75, the 9559 clause) and the class (not read) are unchanged. A transcription of p. 88 would
+  let his values 48 ш, 08 ч be tested for the key (they recur in his reading of baku1921no3).
+

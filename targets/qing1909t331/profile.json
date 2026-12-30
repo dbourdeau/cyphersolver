@@ -436,6 +436,16 @@
    "kind": "literature search",
    "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Checked George Lasry's ww1ciphers readings of wires 7143 and 7157 on our transcriptions against every Hong key of the repository (t331, 7150 H1, luzhengxiang1907 key and parallels, Dudout's printed clears, cclodty, Johansson pairs) and the Paris quotation; consistency rule: two places or an outside source. 7143: 26 verified (44 -> 70 of 90); 7157: 29 verified (25 -> 54 of 71); 3 rejected by the quotation; 8 plausible (single place or transcription differs).",
+   "result": "partial",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ]
   }
  ],
  "outcome": {
@@ -456,7 +466,7 @@
   "fraction_read": 0.763,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt and reading.md (20 Dec 2026): 90 of 118 body groups read (grade C: 77 fixed by a parallel text, since 20 Dec 2026 including 接 2102 from item 123's quotation of telegram 134; 10 probable values confirmed by the independent 7150 key, 3 values taken from it); 23 probable groups (grade P, context and code position) and 5 open groups are holes. The 10 Dec count was 89 of 118 (75.4%); the 9 Dec count, 113 of 118, counted the probable groups as read.",
+  "fraction_read_source": "decryption.txt and reading.md (20 Dec 2026): 90 of 118 body groups read (grade C: 77 fixed by a parallel text, since 20 Dec 2026 including 接 2102 from item 123's quotation of telegram 134; 10 probable values confirmed by the independent 7150 key, 3 values taken from it); 23 probable groups (grade P, context and code position) and 5 open groups are holes. The 10 Dec count was 89 of 118 (75.4%); the 9 Dec count, 113 of 118, counted the probable groups as read. Counted over telegram 331 only, as before; the wires 7143, 7156 and 7157 are outside this count. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included in the read shares of wires 7143 and 7157 (outcome.texts) and leave this count unchanged: his list reads no group of telegram 331.",
   "codes_open": {
    "open": 5,
    "total": 103,
@@ -527,7 +537,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/6986",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): https://www.ww1ciphers.com/m/6986 (1 February 1909) (https://www.ww1ciphers.com/m/6986); https://www.ww1ciphers.com/m/6997 (1 June 1909) (https://www.ww1ciphers.com/m/6997). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): https://www.ww1ciphers.com/m/6986 (1 February 1909) (https://www.ww1ciphers.com/m/6986); https://www.ww1ciphers.com/m/6997 (1 June 1909) (https://www.ww1ciphers.com/m/6997). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)). Verified on 30 Dec 2026 (lasry_verification.tsv): of the units he reads that we did not, 26 of 7143 (16 by the Hong keys of the repository, 10 by consistency) and 29 of 7157 (24 by key, 5 by the contemporary quotation) are verified and now counted in the read shares of those wires; 8 are plausible only, 3 rejected."
    }
   ],
   "texts": [
@@ -554,14 +564,25 @@
    },
    {
     "doc": "wire-7143",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "zh",
-    "summary": "An American delegate serves as chairman. Another session is mentioned for tomorrow. The name of the chairman is absent from the strict text.",
+    "summary": "The commissioners report the opening of the Opium Commission: the proposals were submitted beforehand to Viceroy Duanfang (午帥), the American delegate chairs and English is the working language, against the usual French of international conferences; the next session is tomorrow.",
     "transcription": "wires1909/7143/transcription.tsv",
     "decryption": "wires1909/7143/decryption.tsv",
-    "reading": "wires1909/7143/reading_zh.md",
-    "translation": "wires1909/7143/translation_en.md",
-    "label": "Chinese commissioners to the Foreign Ministry, Shanghai 129, received 1 Feb 1909 (catalogue 7143)"
+    "reading": "wires1909/7143/reading_lasry.md",
+    "translation": "wires1909/7143/translation_lasry_en.md",
+    "label": "Chinese commissioners to the Foreign Ministry, Shanghai 129, received 1 Feb 1909 (catalogue 7143)",
+    "cipher_words": 90,
+    "holes": 20,
+    "read_share": 0.778,
+    "note": "70 of 90 body groups: 44 from the strict table, 26 values of George Lasry verified on 30 Dec 2026 (lasry_verification.tsv: 16 by the repository's Hong keys, 10 by consistency). The strict files (decryption.tsv, reading_zh.md) are kept.",
+    "reading_review": {
+     "grade": "B",
+     "by": "verification agent (Claude), reading of 30 Dec 2026; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the merged decryption as sentences: the opening, the submission to 午帥, the chairman and language clauses, the French-language remark and the next session all form; holes sit in the first clause (□禮□□英議□□□) and the tail (□午帥□奏□麟□□□□□). Grade B: 20 of 90 groups are holes."
+    }
    },
    {
     "doc": "wire-7156",
@@ -586,16 +607,26 @@
    },
    {
     "doc": "wire-7157",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "zh",
-    "summary": "A Qing Agriculture Ministry quotation preserves the Paris wording. Reblocking the incoming wire reproduces 22 of the 24 keyed positions covered by that witness.",
+    "summary": "Liu Shixun reports that the French Foreign Ministry announces the international agricultural congress for next year, with a preparatory meeting in Paris in June, and asks whether China should send delegates.",
     "transcription": "wires1909/7157/transcription.tsv",
     "decryption": "wires1909/7157/decryption.tsv",
-    "reading": "wires1909/7157/reading_zh.md",
-    "translation": "wires1909/7157/translation_en.md",
+    "reading": "wires1909/7157/reading_lasry.md",
+    "translation": "wires1909/7157/translation_lasry_en.md",
     "contemporary": "wires1909/paris_quotation.txt",
-    "note": "Only the key and transmission format are claimed. Wording of the quoted passage belongs to the Qing Agriculture Ministry witness.",
-    "label": "Minister Liu Shixun to the Foreign Ministry, Paris 1058, received 2 Jun 1909 (catalogue 7157)"
+    "note": "54 of 71 body groups: 25 from the strict table, 29 values of George Lasry verified on 30 Dec 2026 (lasry_verification.tsv: 24 by the repository's Hong keys, 5 by the Agriculture Ministry's quotation, paris_quotation.txt). Three of his values are rejected by the quotation (寄, 進, 關). The strict files are kept.",
+    "label": "Minister Liu Shixun to the Foreign Ministry, Paris 1058, received 2 Jun 1909 (catalogue 7157)",
+    "cipher_words": 71,
+    "holes": 17,
+    "read_share": 0.761,
+    "reading_review": {
+     "grade": "B",
+     "by": "verification agent (Claude), reading of 30 Dec 2026; not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read the merged decryption as sentences against the quotation of p. 5221: every clause forms and agrees with it in order; 止 at 2731 stands where the quotation has 比 (Brussels). Grade B: 17 of 71 groups are holes, several of which the quotation fills."
+    }
    }
   ],
   "key_file": "key.tsv",
@@ -627,7 +658,7 @@
    {
     "item": "Wires 1909: body groups with no value in the applied Hong table",
     "blocker": "open-codes",
-    "detail": "The table was rebuilt from decodes and clear letters filed next to Hong telegrams in this edition; the same volumes hold more. Checked here: each telegram's docket and ministry reply, Duanfang's account (vol. 7, item 121), the Agriculture Ministry's quotation and follow-up (vol. 9, pp. 5221-5222), the Commission minutes. Next step: align the other decodes and clear letters filed with Hong telegrams in vols. 7 and 9 and apply the extended table."
+    "detail": "The table was rebuilt from decodes and clear letters filed next to Hong telegrams in this edition; the same volumes hold more. Checked here: each telegram's docket and ministry reply, Duanfang's account (vol. 7, item 121), the Agriculture Ministry's quotation and follow-up (vol. 9, pp. 5221-5222), the Commission minutes. Next step: align the other decodes and clear letters filed with Hong telegrams in vols. 7 and 9 and apply the extended table. 30 Dec 2026: with George Lasry's verified values (lasry_verification.tsv), 7143 has 20 of 90 groups open and 7157 17 of 71; his values not verified are listed there (plausible: one place only or a different transcription; rejected: against the quotation)."
    },
    {
     "item": "Wires 1909: shanghai 7143, body row 4, first group (00??)",
