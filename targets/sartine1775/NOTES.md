@@ -1,6 +1,11 @@
 # sartine1775: Sartine to consul de La Vallée at Algiers, 26 June 1775 (catalogue 7111)
 
-Status: in progress. The [27 December supplement](supplement_2026-12-27/README.md) gives 1,740 of 1,830 cipher words (95.1%),
+Status: in progress. The [30 December supplement](supplement_2026-12-30/README.md) gives 1,761 of 1,828 cipher words (96.3%),
+67 holes: 16 values fixed by different words, or by three places, in two letters of the code (Joshua Farrow, issues #5517 and
+#5523). It is over the 95% bar; the class stays read in part until the maintainers decide, because many counted words keep a
+short or odd form of the code. Some figures should be looked at again (list in the supplement).
+
+**27 December.** The [27 December supplement](supplement_2026-12-27/README.md) gives 1,740 of 1,830 cipher words (95.1%),
 90 holes: three groups (355 *vaisseaux*, 8 *vant*, 626 *faut*) taken from a decipherment of the time on Vallière's letters
 of January 1765 in the same code (Archives nationales, AE/B/I/132) close five holes. It is over the 95% bar by two words. The class stays
 read in part: the margin is too small for a text in which many counted words keep a short or odd form of the code.
@@ -317,8 +322,8 @@ earlier choices of 361 and 2x7 at those two positions only.
 
 ## Remaining gaps
 
-- After the 27 December supplement 53 groups have no value (63 places). Blocker: open-codes. Its README lists five
-  proposals that are not counted (377, 80, 677, 437, 288); for 437 the June image of f. 141v line 1 (361 or 341) would decide.
+- After the 30 December supplement 41 groups have no value (47 places). Blocker: open-codes. The README of 27 December
+  lists proposals that are still not counted (80, 677, 437, 288); for 437 the June image of f. 141v line 1 (361 or 341) would decide.
 - All 101 occurrences of the 72 groups without values appear with locators in
   [contexts.tsv](beling_2026-12-20/contexts.tsv). Editorial supply, uncertain forms and probable
   values remain marked in [the French](beling_2026-12-20/reading_fr_diplomatic.md). Blocker: open-codes.
@@ -337,6 +342,7 @@ earlier choices of 361 and 2x7 at those two positions only.
   passed a pre-registered held-out test on them; 16 values added after it. 22PO/A/5 ff. 139r-141v (Choiseul, 4 Oct
   1762, cipher with its period decipherment): transcribed by Craig Vander Galien (PR #1889) and a second time blind by
   us; used for key_v3 (12 Dec 2026)
+- [x] siblings (30 Dec 2026): values compared across June 1775, May and June 1758 and Vallière's letter of 1767 (`supplement_2026-12-30/`)
 - [x] siblings (27 Dec 2026): Vallière to Praslin, 11 and 25 January 1765, AN AE/B/I/132 ff. 36r, 36v, 42r, 45v, 46r, with the
   decipherment of the time over the groups (`supplement_2026-12-27/witness_1765.txt`)
 - [x] siblings (round-18 review, 20 Dec 2026): catalogue 540 (issue #2819, Vallière to Praslin, Algiers 1767) is in the same

@@ -1,9 +1,13 @@
 # valliere1767 — Vallière to Praslin, Algiers, 30 Dec 1767 (AN AE/B/I/133 ff. 119r-135r, catalogue 540)
 
-Status: decoded, not read (as asked in #2819). Cipher words counted: 1,629; **sure 1,302 (79.9%)**, probable 252 (15.5%), restored
-33 (2.0%), unresolved 36 (2.2%), "Q" 5 (0.3%), the four-digit group 2529 not resolved 1 (0.1%); sure + probable 1,554 (95.4%).
-Not solved; no person has read it as sentences. Recount of 21 Dec 2026 after review (PR #2927): the earlier 1,624 words and
-80.2% left out the 5 Q words and counted 2529 as sure.
+Status: in progress. Read in part: **1,439 of 1,627 cipher words (88.4%)**, 188 holes, by the strict
+[recount of 30 December 2026](supplement_2026-12-30/README.md), made after Joshua Farrow's issue #5523: full code values with the letter
+cuts of the transcription, a word counted only if its groups give it letter for letter. An AI reviewer read the French as
+sentences (grade B); no person has. The class is for the maintainers to confirm. No page yet: workable gaps are left.
+
+**Count of 21 December 2026** (words.tsv, not changed): 1,629 cipher words; sure 1,302 (79.9%), probable 252 (15.5%), restored
+33 (2.0%), unresolved 36 (2.2%), "Q" 5 (0.3%), the four-digit group 2529 not resolved 1 (0.1%). Recount after review
+(PR #2927): the earlier 1,624 words and 80.2% left out the 5 Q words and counted 2529 as sure.
 
 **Q** = a word whose code group is marked "?" in the transcription (group on review plate 53-alger, still doubtful after the
 plate: f121r.02 quelque, f124v.16 rien, f129v.05 pût, f130v.01 d'oublier, f131v.09 intérêt). The decode is shown in
@@ -29,6 +33,7 @@ conflict was never counted sure unless confirmed as below. 170 = mon (7 of 7 pla
 - key.tsv — code, value, source and decision.
 - texts/words.tsv — every cipher word: block, line, folio, reading, groups, decode, status (S sure, P probable, R
   restored, I unresolved), reason. This is the count above.
+- supplement_2026-12-30/ — the current count, French text, English translation and value table.
 - texts/reading_fr.md — the French text with word marks (v6 text; 117 words marked probable there are sure in words.tsv).
 
 ## 21 Dec 2026: second model reading (Claude Fable 5.2 through the API)
@@ -43,10 +48,10 @@ alternative "354|355" taken from our review list. Fable's proposals for codes ab
 
 ## Remaining gaps
 
-- 36 unresolved words (codes 97, 630, 300, 555, 116, 561, 120, 442, 452, 392, 534, 579, 453, 391, 354, 92, 115, 485) - blocker: open-codes; absent from both keys, one or two occurrences each
+- 16 words with a group without a value (92, 97, 116, 120, 300, 354, 391, 452, 453, 534, 555, 561, 630) - blocker: open-codes; one to three places each
 - 5 Q words and the group 2529 (6 places) - blocker: illegible; groups still marked "?" after review plate 53-alger (2529: a four-digit number, no key value)
-- 252 probable words - blocker: workable; 154 differ from the decode only by spelling, the rest rest on one-occurrence values or decided conflicts
-- reading_review - blocker: workable; read by its author and re-read in part by a second model, no person has read it as sentences
+- 118 words whose groups differ from the word by some letters, 48 on a probable value and *mandat* - blocker: workable; the marks under the groups can be read again on the private images
+- reading_review by a person - blocker: workable; an AI reviewer read the French as sentences on 30 Dec 2026
 
 ## Escalation
 
@@ -55,8 +60,10 @@ alternative "354|355" taken from our review list. Fable's proposals for codes ab
 - [x] known-keys: sartine1775 key_v3 merged with the key built on this letter; 243 of 286 shared codes agree, 27 conflicts decided one by one
 - [ ] print: no printed edition or calendar searched for this letter (only the AN inventory note: "Document non décrypté pour la partie chiffrée")
 - [x] key-rebuild: key built from the sense alone (key_v5b, frozen before key_v3 was seen), then merged; no annealing or EM run
+- [x] retry (30 Dec 2026): recount with full values and cuts, `supplement_2026-12-30/` (issue #5523): 190 words added, 53 taken out; 542 = *nos*, not *chaque*
 - [x] retry: 169 doubtful lines re-transcribed and re-read blind by Claude Fable 5.2 (21 Dec 2026), 115+2 words moved to sure
 
 ## Credits
 Andrew Beling (ajbeling) and Craig Vander Galien for key_v3; Brice Dudout with Claude Opus 5.5 agents (transcription,
 key, merge, reading); Claude Fable 5.2 through the API (blind re-transcription and re-reading of the doubtful lines).
+Joshua Farrow (warrofua, issue #5523, CC BY 4.0), with Claude: the use of the letter cuts and most of the values added on 30 Dec 2026.
