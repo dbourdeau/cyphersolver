@@ -1,8 +1,17 @@
-# George Lasry's readings on the WWI Cipher Repository: gonzalez1913
+# George Lasry's readings on the WWI Cipher Repository: cuatrocienegas1913
 
-Copied on 30 December 2026 at George Lasry's request, from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md). Each reading is his, on
-ww1ciphers.com, unless the credit line names someone else; the page link is the authority. Our own
-readings, where we have one, stay in their files; this file does not replace them. Counts are his.
+Copied on 30 December 2026 at George Lasry's request, from George Lasry's credit list of 30 December 2026
+(research/ww1ciphers_lasry_2026-12-30/requests.md). Moved here on 30 December 2026 from targets/gonzalez1913, where
+they had been put by mistake: these two letters are the texts of this target, not of gonzalez1913
+(research/ww1ciphers_lasry_2026-12-30/credit_order.md).
+
+**Credit order.** Both letters were read first by this project's hunt of 23 December 2026
+(research/hunt_2026-12-23/mexico3/attach.json, commit 55e3c6cb2, 24 Dec 2026 03:07 -0600), and again from the numbers
+by Oakly Herrington (issue #5201, 30 Dec 2026). George Lasry's readings are later readings on The WWI Cipher
+Repository (December 2026); his own site credits the reading of 23 December (his email answering the credit list). The
+lines below are his record as he sent it: the "Cyphersolver file" and "Cyphersolver state" lines describe
+gonzalez1913 as he saw it, before this target existed on main. Counts are his. Our comparison with his readings is in
+[lasry_verification.md](lasry_verification.md).
 
 ## CEHM, LXVIII-1.2.56.1, 27 January 1913
 

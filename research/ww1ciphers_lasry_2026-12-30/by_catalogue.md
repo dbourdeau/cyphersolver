@@ -97,8 +97,8 @@
 
 ## 1465: Gen. Pablo González's Constitutionalist correspondence: messages wholly "en clave" (Carranza, Rábago, Fuentes Dávila, Murguía)
 
-- [CEHM, LXVIII-1.2.56.1, 27 January 1913](https://www.ww1ciphers.com/m/3458). Modern decryption by George Lasry, December 2026
-- [CEHM, LXVIII-1.2.75.1, 28 February 1913](https://www.ww1ciphers.com/m/3459). Modern decryption by George Lasry, December 2026
+- [CEHM, LXVIII-1.2.56.1, 27 January 1913](https://www.ww1ciphers.com/m/3458). Modern decryption by George Lasry, December 2026. Later reading: read first by the hunt of 23 Dec 2026, targets/cuatrocienegas1913 (credit_order.md)
+- [CEHM, LXVIII-1.2.75.1, 28 February 1913](https://www.ww1ciphers.com/m/3459). Modern decryption by George Lasry, December 2026. Later reading: read first by the hunt of 23 Dec 2026, targets/cuatrocienegas1913 (credit_order.md)
 
 ## 1468: Federal (Huertista) army telegrams "en clave" in Gen. Guillermo Rubio Navarrete's papers: Lampazos, Monterrey, Laredo, Zacatecas
 

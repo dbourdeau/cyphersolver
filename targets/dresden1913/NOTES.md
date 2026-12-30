@@ -90,9 +90,9 @@ Catalogue 3145; WWI Cipher Repository, [nara-rg242-t1022-r1126-0041-vb](https://
 `reading.tsv` (group by group, with the bracketing entries), `decryption.txt`, `reading.md`, `translation.md`.
 Run `python decode.py` to decode with key 720 and check against `reading.tsv`.
 
-Counted: [...] [...] Dresden Mittelländisches Meer [...] Mittelmeer- Division [...]. 4 of 8 groups read (0.5).
+Counted: [...] 1 Dresden Mittelländisches Meer [...] Mittelmeer- Division [...]. 5 of 8 groups read (0.625; group 2 added 31 Dec 2026, see the verification section).
 
-Conjectured: *Habe Telegramm erhalten. [ab-?] Dresden Mittelländisches Meer. Schiff [...] Mittelmeer-Division
+Conjectured: *Habe Telegramm erhalten. 1 Dresden Mittelländisches Meer. Schiff [...] Mittelmeer-Division
 unterstellt.* ("Have received telegram ... Dresden Mediterranean Sea. Ship ... placed under the Mediterranean
 Division.") A report from a cruiser four days out of Kiel that she is now under the Mediterranean
 Division fits the dispatch of 6 April.
@@ -109,7 +109,6 @@ The other 79 letters are clear on the TIFF, agree with the ww1ciphers transcript
 
 - group 1 (63406), a Telegramm phrase, probably *habe Telegramm erhalten* - blocker: needs-physical-access; the VB
   third edition (TNA ADM 137/4374) is not online and the group occurs in no decrypted message available
-- group 2 (28355), page 283 entry 55, perhaps *abgelöst* - blocker: needs-physical-access; same codebook
 - group 5 (59323), a phrase under *Schiff* - blocker: needs-physical-access; same codebook
 - group 8 (65882), probably *unterstellt* - blocker: needs-physical-access; same codebook
 
@@ -145,6 +144,8 @@ George Lasry reads these messages further than this target does, or where it had
 
 His four values for the open groups fit our brackets but none stands in a second telegram of ours or a clear copy, so
 none is counted (`lasry_verification.tsv`, `lasry_verification.md`; ours before / his claim / verified: 4 / 8 / 0;
-fraction_read stays 0.5). A harvest of his VB message pages found 28355 = *1* in 17 other messages there; it is not
-counted, because his robots.txt asks AI agents not to use the site (`ai-input=no`), seen only after the harvest.
-Accepted by the maintainer, it would give 5 of 8.
+fraction_read stayed 0.5). A harvest of his VB message pages found 28355 = *1* in other messages there; it was not
+counted at first, because his robots.txt asked AI agents not to use the site (`ai-input=no`), seen only after the
+harvest. On 31 Dec 2026 George Lasry gave written leave to retrieve his pages to compare readings and allowed the match:
+fetched again, 28355 = *1* stands in 18 other decrypted VB messages, 12 of them contemporary decryptions. It is counted
+(consistency): 5 of 8 groups (0.625). Our guess of an *ab-* word there was wrong.

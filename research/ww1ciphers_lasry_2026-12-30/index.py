@@ -43,7 +43,11 @@ md = ['# George Lasry\'s credit and reading requests, 30 December 2026', '',
       '  their outcome and get a status sentence (`by_catalogue.md` lists their messages).',
       '- research/hunt_2026-12-22/nara_242/held.json: entries 11, 44 and 52 carry `pairing_corrected` (his pairing with the',
       '  diary text).',
-      '- Nothing went to decode_updates/queue.json: no message of the list is a DECODE record.', '',
+      '- Nothing went to decode_updates/queue.json: no message of the list is a DECODE record.',
+      '- [credit_order.md](credit_order.md) (30 Dec 2026, after his note that earlier solutions must be credited as such): the messages of',
+      '  the list that one of our targets read first, matched by archive reference and groups. His two 1913 letters',
+      '  (CEHM LXVIII-1.2.56.1, 2.75.1) moved from gonzalez1913 to cuatrocienegas1913, where they are read, and his credit',
+      '  there, on solnze1921c3 (S13) and on five NARA M316 targets of Brice Dudout is now verification (a later reading).', '',
       '## Count', '', '| Where | Messages |', '| --- | --- |'] + [f'| {k} | {v} |' for k, v in c.most_common()] + [
       '', '## Every message', '', '| Message | ww1ciphers | Recorded |', '| --- | --- | --- |']
 md += [f'| {x["title"].replace("|", "/")} | {x["ww1"]} | {where(x)} |' for x in a]
