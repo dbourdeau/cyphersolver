@@ -3,6 +3,8 @@
 Status: read. **All twelve could be read in The Hague at the time.** The office of the griffier (secretary) of the States General left a clear copy, a clear draft or the words
 written above the numbers for every one of them. The code book survives too, and the readings here are made from it.
 
+30 December 2026: the letter of 20 March 1747 set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 77 of 78 words.
+
 **Result.** Tjeerd van Aylva travelled to the courts of western and southern Germany for the Dutch Republic. These are the passages he put in cipher for the griffier, Fagel, and one that Fagel had put in cipher, probably for Van Aylva:
 
 | document | numbers | words read | what it says |
@@ -17,9 +19,9 @@ written above the numbers for every one of them. The code book survives too, and
 | Munich, 2 Feb 1747 | 66 | 37 of 37 (1.000) | France and Prussia are behind it, and Count Brühl favours it |
 | Munich, 9 Feb 1747 | 30 | 23 of 25 (0.920, short text) | Saxony is discontented with Prussia and could be won back |
 | Munich, 23 Feb 1747 | 94 | 43 of 44 (0.977) | How the British envoy tries to get himself sent round the German courts; a quarrel between Cologne and Liège |
-| Munich, 20 Mar 1747 | 142 | 70 of 78 (0.897, read in part) | Which powers would take which bishoprics if the peace secularised them |
+| Munich, 20 Mar 1747 | 142 | 77 of 78 (0.987) with the clear copy; 70 by the numbers alone | Which powers would take which bishoprics if the peace secularised them |
 | Munich, 11 June 1747 | 931 | 511 of 522 (0.979) | The Empress's secret advice to Maria Antonia of Bavaria before she leaves for Dresden |
-| **all twelve** | **3658** | **1951 of 1994 (0.978)** | |
+| **all twelve** | **3658** | **1958 of 1994 (0.982)**; 1951 (0.978) by the numbers alone | |
 
 Seven of these words have one wrong figure, corrected by the README's rule for one-digit slips. **From the book alone it is 1944 words (0.975)**; the letter of 21 July 1745 is then 92 of 97 (0.948), just under the bar.
 146 of the words given by the book hold a sign that is not plain on the image (see The count).

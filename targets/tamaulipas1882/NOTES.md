@@ -3,6 +3,8 @@
 Status: already solved. The War Ministry deciphered the telegrams, and its clear copies are in the same files. This folder adds the four keys and the copies.
 Found by tox5tox5 (issue #4428, 27 December 2026; the telegram of 1879 issue #4505, 28 December 2026). Method: key recovered based on adjacent plaintext.
 
+30 December 2026: `11689 p. 311` set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 33 of 35 words, so it needs the short-text floor (2 holes under 40 words).
+
 [Reading](reading.md) · [English](translation.md) · [keys](key.tsv) · [word by word](words.tsv)
 
 ## The telegrams

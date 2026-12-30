@@ -1,6 +1,8 @@
 # AHNOB Toreno 1897 Cuba War of Independence Clave A-Z Cipher Telegrams (`toreno1897`)
 
-Status: read in part (19 of 51 documents read >=95%, 32 read in part; 898/1,039 = 86.4% unbracketed exact cipher words in readings/*.md, with 103 `{+...}` 1-digit/phase-shift slip words and 38 `[...]` words counted as holes = 141 holes; 903/1,039 = 86.9% exact in docs/_replay.py; 3 documents under 60%: #5322 58.3%, #5325 55.6%, #5396 53.7%; 5,855/6,059 = 96.6% mechanical units exact with 3 i/y and 201 marked, 0 unmarked, 0 dropped in replay.py; 21 unrelated January 1897 Toreno entries excluded after 26-shift negative screening).
+Status: read in part (since 30 December 2026 31 of 51 documents read, 19 at >=95% and 12 by the short-text floor, and 20 read in part; 898/1,039 = 86.4% unbracketed exact cipher words in readings/*.md, with 103 `{+...}` 1-digit/phase-shift slip words and 38 `[...]` words counted as holes = 141 holes; 903/1,039 = 86.9% exact in docs/_replay.py; 3 documents under 60%: #5322 58.3%, #5325 55.6%, #5396 53.7%; 5,855/6,059 = 96.6% mechanical units exact with 3 i/y and 201 marked, 0 unmarked, 0 dropped in replay.py; 21 unrelated January 1897 Toreno entries excluded after 26-shift negative screening).
+
+30 December 2026: twelve telegrams set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). They are 5321, 5323, 5324, 5334, 5341, 5343, 5394, 5405, 5416, 5419, 5428 and 5429. No count changes. The measurements below use the 95% bar without this floor.
 
 ## Provenance & Image Conditions
 - **Archive:** Archivo Historico de la Nobleza (AHNOB, Toledo), Archivo de los Condes de Toreno, `TORENO,C.7,D.1` (PARES `4036120`) and `TORENO,C.7,D.2` (PARES `4036122`).

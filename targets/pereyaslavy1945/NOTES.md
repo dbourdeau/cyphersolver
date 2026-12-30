@@ -6,6 +6,8 @@
 - **Date:** 25 November 1945 – 11 April 1946
 - **Plaintext language:** Ukrainian (Yavoriv / Roztochchia area, Lviv Oblast)
 
+30 December 2026: report 28282 (11 April 1946, 8 of 9 words) set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). 28247, 28262 and 28269 stay read in part, the other four decoded, not read. The counts do not change.
+
 ## Prior work
 
 No prior decipherment or catalogue entry was found in this repository, in open pull requests, or in published Ukrainian Liberation Movement editions. Contemporary Warsaw duplicates of the two operational reports (`28248` and `28254`), preserved from Commander Myroslav Onyshkevych's archive, were printed in *Litopys UPA*, Vol. 31 (*УПА на Львівщині і Ярославщині. Спогади і документи вояків УПА ТВ «Розточчя», 1943–1947*, ed. Ivan Lyko, Toronto–Lviv, 2000, pp. 229–232; English summary p. 239; online at `diasporiana.org.ua/?p=12830`), where every enciphered place name, tactical noun, and numeric figure was left undeciphered with footnotes (`Зашифрована назва села`, etc., footnotes 30–45). The six casualty sheets (`28243`, `28247`, `28262`, `28269`, `28273`, `28282`) are not printed there.

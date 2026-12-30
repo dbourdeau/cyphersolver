@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1680-04-27",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BNE MSS/7942, 555v, 558r–v, 559r (cipher), 556r–557v (decipherment)",
    "date": "1680-04-27",
    "year": 1680,
@@ -34,7 +34,7 @@
   },
   {
    "id": "1680-08-10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BNE MSS/7942, 599r–v, 602r (cipher), 600r–601r (decipherment)",
    "date": "1680-08-10",
    "year": 1680,
@@ -63,7 +63,7 @@
   },
   {
    "id": "1681-08-10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BNE MSS/7942, 757v, 760r–v (cipher), 758r–759v (decipherment)",
    "date": "1681-08-10",
    "year": 1681,
@@ -221,7 +221,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The Spanish office inserts supply the plaintexts of all three letters (BNE MSS/7942, ff. 556r–557v, 600r–601r, 758r–759v), so their content was already known. The table was rebuilt from the April 1680 pair by fauxnatty and extended from August 1680 and f. 757v of the 1681 letter.",
@@ -241,7 +241,7 @@
     "transcription": "texts/1680-04-27/cipher.txt",
     "decryption": "texts/1680-04-27/extended.txt",
     "contemporary": "texts/1680-04-27/period.txt",
-    "state": "read in part",
+    "state": "read",
     "language": "Spanish",
     "summary": "Subject from the period decipherment. The Duke of Mantua and communications with Count della Torre.",
     "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert. 448 of 452: 425 by the key alone, 23 by the office insert of the same letter (dudout/count-3012). No person has checked it.",
@@ -264,7 +264,7 @@
     "transcription": "texts/1680-08-10/cipher.txt",
     "decryption": "texts/1680-08-10/extended.txt",
     "contemporary": "texts/1680-08-10/period.txt",
-    "state": "read in part",
+    "state": "read",
     "language": "Spanish",
     "summary": "Subject from the period decipherment. Empress Leonor, the Duke of Mantua and a postscript on affairs at court.",
     "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert. 242 of 246: 236 by the key alone, 6 by the office insert of the same letter (dudout/count-3012). No person has checked it.",
@@ -298,7 +298,7 @@
      "date": "2026-12-25",
      "note": "Read in full: connected Spanish, 281 of 308 words by extended.py; most holes are signs lost in the binding. English follows. Images not opened."
     },
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 308,
     "holes": 3,
     "read_share": 0.99,
@@ -371,10 +371,10 @@
     "detail": "Only signs that broke a word were checked on the images."
    }
   ],
-  "fraction_read": 0.936,
+  "fraction_read": 0.989,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*/reading.txt, counted by extended.py: a word with any bracket is a hole",
+  "fraction_read_source": "995 of 1,006 cipher words with the office inserts of the same letters (issue #4889; dudout/count-3012/): 448 of 452, 242 of 246, 305 of 308. By the key alone 943 (0.937): texts/*/reading.txt, counted by extended.py: a word with any bracket is a hole",
   "codes_open": {
    "open": 5,
    "total": 190,

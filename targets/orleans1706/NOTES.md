@@ -2,6 +2,8 @@
 
 Status: read from existing decipherment (the clear text of the time written between the lines); key partial, not validated. The numbers (two blind model readers, consensus) and the clear text written between the lines by the period hand are transcribed. One alignment test was run on four held-out lines. Its initial criterion was not reached; a corrected criterion, declared before the run, was reached (see "The criterion was corrected" below). A hand alignment across the line breaks was made afterwards (post hoc, not validated). No decipherment by this project is claimed: the letter carries its own clear text and is read from it (117 of the 119 words of the clear text of the time (L1-L16) are made out without doubt, 98.3%; about 111 before the new look of 30 Dec 2026). The two numbers of L17 have no clear text.
 
+30 December 2026: the text set to read: 117 of the 119 words of the clear text of the time are made out (98.3%). The class stays already solved, and the key stays partial.
+
 ## Source and credit
 
 Archives départementales de l'Isère (AD Isère), shelfmark **1 J 1300**: one sheet, recto written, verso blank (the ink of the recto shows through). French. Dated at the head "a Grenoble le 30e Octobre 1706", signed "Philippe d'Orleans"; no addressee named. Two later pencil notes by other hands ("475 / Tulh?" top left, "le Regent" bottom right) and a pencil note on the verso.

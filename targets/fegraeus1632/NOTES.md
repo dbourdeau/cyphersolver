@@ -3,6 +3,8 @@
 ## Overview
 Two diplomatic dispatches from Johan Fegraeus (ennobled three days later as Strömfelt, 24 July 1632), Swedish resident at Helsingör, to Ludwig Camerarius in The Hague, dated 11 July 1632 (`Clm 10406`, n. 74, MDZ `bsb00116454` scans 283–284) and 21 July 1632 (`Clm 10406`, n. 77, scan 289; scan 290 is blank).
 
+30 December 2026: `1632_07_21` set to read (120 of 125 cipher words, 0.960) by the rule of issue #4889 (words written over the cipher at the time count). `1632_07_11` (40 of 46) stays read in part.
+
 Recipient Ludwig Camerarius wrote contemporary interlinear German glosses above `203` of the `404` active cipher tokens (`50.2%`), leaving **`201` tokens (`49.8%`) completely bare (unglossed)**. Although the host letters and Camerarius's glosses are written in German (with Latin phrases), Fegraeus systematically enciphered spelled-out words in **17th-century Swedish** (e.g. *erbodig wåga*, *delibererat och slutit*, *tager sig sådant oråd*, *blef diit skickat*, *en rätt och fast förhopningh*, *för sine sönner*, *Gudh ... segeren*, *meckta*).
 
 ## Shared 1632–1633 Swedish Chancery Cipher System

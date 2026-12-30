@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "hpbk-483",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Koc University HPBK 483 (pooled System B 2/3-digit sheet of catalogue 2577; contemporary fair copy HPBK 1282)",
       "date": "23 Apr 1901 (10 Nisan 1317)",
       "year": 1901,
@@ -43,7 +43,7 @@
     },
     {
       "id": "hpbk-599",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Koc University HPBK 599 (pooled System B 2/3-digit sheet of catalogue 2577; contemporary fair copies HPBK 725 & 748)",
       "date": "28 Apr 1901 (15 Nisan 1317)",
       "year": 1901,
@@ -207,7 +207,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read from existing decipherment",
     "method_basis": "Both telegrams have complete contemporary decipherments, HPBK 1282 (fair copy of 483) and HPBK 725/748 (fair copies of 599), and both carry the clerk's interlinear glosses; the work was transcribing the groups, aligning them with those decipherments (which extended the System B table) and checking the key output against them.",
@@ -216,9 +216,9 @@
       "key extended or corrected"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Counted on reading.md by cipher words inside the brackets (round-28 rule, kept in round 31): 483 73/77 (holes: 711 twice, 765, 69, تن[ق>ك]ه), 599 62/66 (holes: [?778], two supplied ن, ك[و>ن]د): 135/143 = 0.9441. Words broken at a line end count as two words; joined, the shares fall slightly (483 about 67/71).",
+    "fraction_read_source": "141 of 143 cipher words with the glosses and fair copies of the time (issue #4889): 483 76 of 77, 599 65 of 66. By the key alone (0.944): Counted on reading.md by cipher words inside the brackets (round-28 rule, kept in round 31): 483 73/77 (holes: 711 twice, 765, 69, تن[ق>ك]ه), 599 62/66 (holes: [?778], two supplied ن, ك[و>ن]د): 135/143 = 0.9441. Words broken at a line end count as two words; joined, the shares fall slightly (483 about 67/71).",
     "fraction_read_unit": "words",
-    "fraction_read": 0.9441,
+    "fraction_read": 0.986,
     "verification": [
       "contemporary decipherment",
       "key confirms"
@@ -271,12 +271,13 @@
         "reading_section": "HPBK 483",
         "contemporary": "adjacent_plaintext_1282_725_748.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
+        "note": "Recount of 30 Dec 2026, words of the time counted (issue #4889): 76 of 77, 1 hole(s); the figures before it are by the key alone.",
         "language": "ota",
         "cipher_markup": "⟦⟧",
         "cipher_words": 77,
-        "holes": 4,
-        "read_share": 0.9481,
+        "holes": 1,
+        "read_share": 0.987,
         "summary": "Yildiz Palace cipher telegram of 23 April 1901 ordering five to six large gazevi baskets of first-grade new-harvest Hayma coffee packed in patiska cotton bags, oilcloth, gazevi, sacks, and sealed round postal tins to protect against steamer bilge odor.",
         "reading_review": {
           "grade": "B",
@@ -296,12 +297,13 @@
         "reading_section": "HPBK 599",
         "contemporary": "adjacent_plaintext_1282_725_748.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
+        "note": "Recount of 30 Dec 2026, words of the time counted (issue #4889): 65 of 66, 1 hole(s); the figures before it are by the key alone.",
         "language": "ota",
         "cipher_markup": "⟦⟧",
         "cipher_words": 66,
-        "holes": 4,
-        "read_share": 0.9394,
+        "holes": 1,
+        "read_share": 0.9848,
         "summary": "Yildiz Palace cipher telegram of 28 April 1901 proposing to send a delegation of ulema to persuade the notorious Yemeni rebel to leave Yemen without harm to his properties in exchange for a 40,000-50,000 kurus stipend and residence in Istanbul or another chosen city.",
         "reading_review": {
           "grade": "B",

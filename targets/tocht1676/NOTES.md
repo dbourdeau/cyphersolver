@@ -1,12 +1,14 @@
 # Jacob van der Tocht to Gaspar Fagel, headquarters near Anklam, 21/31 August 1676 (catalogue 4424)
 
-Status: read in part, open avenues (21 Dec 2026, review round 19, when the second letter, catalogue 7274, was folded in:
-53 of 57 cipher words over both letters). The 0108 letter itself: finished, read from existing decipherment (10 Dec 2026). The contemporary interlinear gloss over the cipher was
+Status: read (since 30 December 2026: 54 of 57 cipher words over both letters; read in part from 21 Dec 2026, review round 19, when the second
+letter, catalogue 7274, was folded in, with 53 of 57). The 0108 letter itself: finished, read from existing decipherment (10 Dec 2026). The contemporary interlinear gloss over the cipher was
 confirmed on the contributor's crops of scan 0108 left and 0087 right on 10 Dec 2026 (see "Checked here"). 25 read of 26
 total cipher words (0.962); the hole is *duysent*, whose first group is blotted. The catalogue vetting of 6 Dec 2026 missed
 the gloss: it is small and written close above the numbers.
-A second letter under the same key, Wittstock 19/29 June 1676 (catalogue 7274), was added on 21 Dec 2026: read in part,
-28 of 31 cipher words (0.903); see its section below.
+A second letter under the same key, Wittstock 19/29 June 1676 (catalogue 7274), was added on 21 Dec 2026: read,
+29 of 31 cipher words (0.935; 28 before 30 December 2026); see its section below.
+
+30 December 2026: the letter of 19/29 June 1676 (catalogue 7274) set to read: 309 = *Furst* has a gloss of the time on another leaf, so 29 of 31 words, 2 holes under 40 words (the short-text floor).
 
 Nationaal Archief, The Hague, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270, scans 0107-0108 (letter begins 0107 right;
 cipher near the top of 0108 left; signature and dual date on 0108 right; docket on 0109 left, 31 August 1676). Jacob van der

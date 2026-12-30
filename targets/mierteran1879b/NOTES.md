@@ -2,6 +2,8 @@
 
 Status: already known in clear; the clear texts of the time are in the same file. New here: the letter table of the Mier y Terán telegram of 19 July 1879, which is not in the file, with a held-out test. The other two telegrams use tables already in this repository. No person has checked the images or the transcriptions; a blind second copy of T1 was made by another Claude reader (see Limits).
 
+30 December 2026: all three telegrams set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 98 of 99, 64 of 67 and 10 of 10; by the key alone 84, 49 and 7. T2 has no word to spare. The class stays already solved.
+
 Archivo Histórico de la Secretaría de la Defensa Nacional, exp. XI/481.4/9926, on Memórica México ([PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9926.pdf), 28 pages). The scans are linked, not copied.
 
 | Telegram | Cipher | Clear copy | Numbers | Aligned and sure | Table |

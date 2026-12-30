@@ -1,6 +1,8 @@
 # Coenraad van Beuningen to Gaspar Fagel, Westminster, February and April 1678
 
-Status: read in part (29 December 2026, with two letters of April added; the letter of February was read on 25 December 2026). 165 of 173 cipher words over three letters (95.4%): 81 of 83 in the letter of February, 48 of 51 and 36 of 39 in the two of April, each of those two read in part; read after matching with key from external sources: the code book survives in the Fagel family archive.
+Status: read (since 30 December 2026; the letter of February was read on 25 December 2026). 171 of 173 cipher words with the clerk's words over the numbers (98.8%). By the code book alone 165 of 173 cipher words over three letters (95.4%): 81 of 83 in the letter of February, 48 of 51 and 36 of 39 in the two of April; read after matching with key from external sources: the code book survives in the Fagel family archive.
+
+30 December 2026: the letters of 16 and 19 April set to read by the rule of issue #4889 (words written over the cipher at the time count).
 
 Nationaal Archief, The Hague, NL-HaNA 3.01.18 (Fagel) inv. 251, scan 0048, right side: a small sheet laid on a letter of 25 February; its back, with the docket, is on scan 0050, left. In the writer's own hand, Dutch, half in clear and half in code: 129 numbers. Contributed by Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6, issue #3900, 25 December 2026, CC BY 4.0.
 
