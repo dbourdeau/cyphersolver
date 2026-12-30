@@ -19,7 +19,7 @@ done, and search with `research/archive_sweep_2026-10/known.py` before starting.
 
 | Area | Archives | Found in the repo |
 |---|---|---|
-| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Reserved by Andrew Beling (issue #4424) from 27 Dec 2026 to 26 Jan 2027. First part done (`sweep_2026-12-27_bodleian_bl_greek`): Barocci 1-87, end leaves; two leads. Left: Barocci 88-244, Laud Gr., Canon. Gr., Roe, Cromwell, Auct. T. and the few digitised Holkham books. British Library images are offline |
+| Bodleian and British Library | Greek manuscripts: end leaves and flyleaves | Not reserved (Andrew Beling released it on 29 Dec 2026, issue #4424). First part done (`sweep_2026-12-27_bodleian_bl_greek`): Barocci 1-87, end leaves; two leads. Left: Barocci 88-244, Laud Gr., Canon. Gr., Roe, Cromwell, Auct. T. and the few digitised Holkham books. British Library images are offline |
 | Malta | The Order's archive (AOM), National Library; Inquisition archive at Mdina: AIM Corr. 65-72 and 94-104 and the other Mem. volumes, page by page | First pass 28 Dec 2026 (`sweep_2026-12-28_malta_vhmml`): Mem. 24 paged in full (one cipher passage, glossed at the time: key source), Corr. 64 at small size only, 30 frames of Corr. 101; no lead |
 | Balkans | Dubrovnik/Ragusa, Croatia, Slovenia, Serbia, Bulgaria, Greece | No entries |
 | Russia | RGADA, AVPRI | No sweep notes or shelfmarks match |
@@ -698,5 +698,5 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 
 ## Ancient Mesopotamia (29-30 Dec 2026, `sweep_2026-12-29_mesopotamia`)
 
-- **Done:** the October 2023 dump of eBL (23,289 records) searched by script for cipher words, number runs and repeated signs; CDLI by keyword; Bezold's Kuyunjik catalogue with its supplements and OIP 99 by full text. Five leads: K.14974+ kept open and unread (lead 13141), four closed with reasons (`closed.json`).
+- **Done:** the October 2023 dump of eBL (23,289 records) searched by script for cipher words, number runs and repeated signs; CDLI by keyword; Bezold's Kuyunjik catalogue with its supplements and OIP 99 by full text. Five leads: K.14974+ kept open and unread (lead 13146), four closed with reasons (`closed.json`).
 - **Left:** about 17,000 eBL transliterations newer than October 2023 (the bulk export did not answer); ORACC (incomplete certificate chain); the British Museum collection search (bot check, needs Chrome); most eBL records under "Fake" and "Uncertain". Print not opened: Pearce 1982 and 1996, Zand 2009, Rutz 2013, Ambos 2004.

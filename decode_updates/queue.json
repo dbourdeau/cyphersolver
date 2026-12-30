@@ -1,6 +1,63 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE. Brice Dudout agreed on 23 Dec 2026 (issue #3450) that his own transcriptions, keys and readings may go (no images; not geheimschrift1932; breves1610 waits for George Lasry). In shared folders a HOLD that names other people stays until they agree too.",
  "targets": {
+  "adagoteborg1874": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "almarseille1889": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "ammarseille1882": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "anamarseille1889": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "antoniegraz1864": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "avenirtonkin1896": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "berlinertageblatt1885": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/berlinertageblatt1885.html"},
+  "bezirksbote1902": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "breslau1916": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "caemarseille1895": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "carmenteplitz1883": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/carmenteplitz1883.html"},
+  "chic86marseille1897": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "chomentowski1771": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/chomentowski1771.html"},
+  "cocarde1892": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/cocarde1892.html"},
+  "cymmarseille1895": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "deagoteborg1876a": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/deagoteborg1876a.html"},
+  "deagoteborg1876b": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "douglas1915": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/douglas1915.html"},
+  "dunderland1903": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "dussart1914": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/dussart1914.html"},
+  "emiliaprag1909": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "escudero1921": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/escudero1921.html"},
+  "eud24marseille1894": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "gabriel1911": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/gabriel1911.html"},
+  "garachanine1876": {"skip": "DECODE was searched by the contributor and no record was found.", "writeup": "https://cyphersolver.com/garachanine1876.html"},
+  "graziellamarseille1888": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "koelnische1854": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/koelnische1854.html"},
+  "koelnische1887": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/koelnische1887.html"},
+  "lasocki1771_b": {"skip": "Not on DECODE: searched by Lasocki, Wessel, Bartoszewicz and shelfmark, no record (targets/lasocki1771_b/NOTES.md).", "writeup": "https://cyphersolver.com/lasocki1771_b.html"},
+  "matignon1584c1": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/matignon1584c1.html"},
+  "mrozowicki1864": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/mrozowicki1864.html"},
+  "nemomarseille1889": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "no22marseille1897": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "no2613marseille1895": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "no32marseille1895": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "no8jmarseille1897": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "nuevomundo1907": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "nuevomundo1908": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/nuevomundo1908.html"},
+  "nyo63marseille1896": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "pereyaslavy1945": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/pereyaslavy1945.html"},
+  "pesterlloyd1890": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "piasecki1771": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/piasecki1771.html"},
+  "pragertagblatt1904": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "rech1913": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/rech1913.html"},
+  "rijssel1708": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/rijssel1708.html"},
+  "saba203": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/saba203.html"},
+  "saba207": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/saba207.html"},
+  "sobaldgraz1875": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "srslips1907": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "stavanger1878": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "t7tmarseille1889": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "toujoursmarseille1893": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "tpmarseille1889": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "vdpjournal1901": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "willygilblas1894": {"skip": "No DECODE record is named in the notes, and DECODE was not searched."},
+  "young1871": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/young1871.html"},
+  "zuniga1910": {"skip": "No DECODE record is named in the notes, and DECODE was not searched.", "writeup": "https://cyphersolver.com/zuniga1910.html"},
   "bonde1675code246": {"skip": "Not a DECODE target: no DECODE record exists for Bonde or the Riksarkivet volume R0003797 (local copy of the DECODE records searched 12 Nov 2026 for bonde1676, 0 hits)."},
   "najera1525": {"skip": "No DECODE record is named in the notes; DECODE was not searched for these letters. HOLD: do not send until the contributor agrees (Carlos Ortega, issue #4985).", "writeup": "https://cyphersolver.com/najera1525.html"},
   "codex326": {"skip": "No DECODE record is named in the notes; the stored lists of DECODE records were searched on 27 Dec 2026, no record; the live site was not searched. HOLD: do not send until the contributors agree (Bryce Adams, issue #4956; Mikael Hammarlind, PR #4996).", "writeup": "https://cyphersolver.com/codex326.html"},
@@ -22026,18 +22083,24 @@
    "key": {
     "decode": "R5318 (key sheet headed 'Nicodemus', Milan State Archives, Carteggio Sforzesco cart. 1597; pencil note 'Chiave della cifra di Nicodemo del gennaio ... 1451'; identified as this key by Brice Dudout, PR #630; its image needs a DECODE login and was not seen by the maintainers)"
    },
-   "cite": "Brice Dudout (with Claude agents), issue #616, PRs #625 (1448 table and held-out test on f. 30) and #630 (key sheet R5318 compared with the 1448 labels), and the lead-1317 tests (K2/K3 keys; ital. 1584 f. 353 0.650, ital. 1585 f. 71 0.709, f. 35 0.550); checked in targets/tranchedini1446/NOTES.md (14 Nov 2026). Checked on Gallica (openapi.bnf.fr) 12 Dec 2026: BnF italien 1585 f. 28 (19 Feb 1448, cipher) with f. 27 (later clear copy), f. 30 (22 Feb 1448) with f. 29.",
+   "cite": "Kosuke Hatai, PRs #5000 (f. 139) and #5178 (f. 134; BnF ital. 1585 ff. 28 and 30): readings with the key sheet R5318. Brice Dudout (with Claude agents), issue #616, PRs #625 (1448 table and held-out test on f. 30) and #630 (key sheet R5318 compared with the 1448 labels), and the lead-1317 tests (K2/K3 keys; ital. 1584 f. 353 0.650, ital. 1585 f. 71 0.709, f. 35 0.550); checked in targets/tranchedini1446/NOTES.md (14 Nov 2026). Checked on Gallica (openapi.bnf.fr) 12 Dec 2026: BnF italien 1585 f. 28 (19 Feb 1448, cipher) with f. 27 (later clear copy), f. 30 (22 Feb 1448) with f. 29.",
    "fields": {},
    "records": {
     "R7905": {
      "decode_status": "Non-decrypted",
-     "proposed": "Partially decrypted",
-     "note": "BnF italien 1583 f. 134 (Nicodemo Tranchedini to Francesco Sforza, Florence, 27 Nov 1446): a short clear letter with six or seven runs of cipher signs; over most runs a small contemporary hand wrote the plain words between the lines, so a contemporary decipherment exists on the image. Not a new reading: the runs are transcribed sign by sign (targets/tranchedini1446/texts/f134_signs.md) and the glossed word signs (stantie, duca, gente d'arme, Toscana, Fiorentini) are entries of the key sheet DECODE R5318 'Nicodemus' by the contributor's record. Same key as R7908 and, in a later state with at least one nomenclator sign reassigned (bar-o-bar-o: Duca in 1446, Venetiani in 1448), as the Feb 1448 letters BnF ital. 1585 ff. 28 and 30 (lead 1317, which have later clear copies ff. 27 and 29). Proposed status to be confirmed by the maintainers: the gloss does not cover every run.",
-     "reading": null,
+     "proposed": "Decrypted",
+     "note": "HOLD: do not send until the contributor agrees (Kosuke Hatai, PR #5178). BnF italien 1583 f. 134 (Nicodemo Tranchedini to Francesco Sforza, Florence, 27 Nov 1446): a short clear letter with seven runs of cipher signs; over most runs a small contemporary hand wrote the plain words between the lines, so a contemporary decipherment exists on the image. Read with the key sheet DECODE R5318 'Nicodemus' by Kosuke Hatai (PR #5178, 29 Dec 2026): 39 of 39 undamaged signs, 19 of 21 cipher words, two holes from paper damage. The glosses clearly agree for runs 2, 4, 6 and 7; those of runs 1, 3 and 5 need a new look. Same key as R7908 and, in a later state with at least one nomenclator sign reassigned (bar-o-bar-o: Duca in 1446, Venetiani in 1448), as the Feb 1448 letters BnF ital. 1585 ff. 28 and 30 (lead 1317, which have later clear copies ff. 27 and 29).",
+     "reading": [
+      {
+       "file": "targets/tranchedini1446/f134/reading_f134.md"
+      },
+      {
+       "file": "targets/tranchedini1446/f134/translation_en.md"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true,
      "transcription": [
-      "targets/tranchedini1446/texts/f134_signs.md"
+      "targets/tranchedini1446/f134/transcription.txt"
      ]
     },
     "R7908": {

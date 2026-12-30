@@ -96,11 +96,20 @@ Pointed out by Andrew Beling (comment on PR #3173, 22 Dec 2026) and Tarruck Whee
 - Card 06: "Litz" is more likely than "Ritz" (the first sign is as tall as an l); counted as read since 27 Dec 2026.
 - Tarruck Wheeler reads the postmark of card 02 as 4 March 1916, a month after the written date, and that of card 06 as October 1915. The review could see the 4 and the year 15, not the months.
 
+## Added from issue #5176 (29 Dec 2026)
+
+Sent by Tarruck Wheeler; most of it stood in the comment of 24 December 2026 on issue #3274.
+
+- The heading of the page's "Watch it decipher" and the headers of card 04 said 1915. They now say 1913, with Spittel and Kätche; card 10 now says Erdesbach.
+- Hermann Rech was born on 26 September 1891 at Etschberg. He wrote it himself in the diary inv. 1984-1048, image 14 (seen in the review). The museum gives 15 January 1886 for the Hermann Rech of photograph 1984-1370, as the contributor reports (not checked here); that is probably the other man of the name. The diary inv. 1984-1049 calls its owner Hermann Rech II.
+- Two more secret alphabets stand in the diary inv. 1984-1049, image 140: `diary_alphabets.md` (seen in the review).
+- The notes in the margins: `margin_notes.md`. The corner of card 06 reads "Grus an", not "nun auch" as first sent.
+
 ## Remaining gaps
 
 - Card 06, words under the glue scars - blocker: illegible
 - Card 08, Hermann in the first line - blocker: illegible; the ink is gone at the a
-- Margins of cards 02-12 in clear, not transcribed - blocker: workable
+- Margins of the cards in clear: copied by Tarruck Wheeler (`margin_notes.md`), with doubtful and hidden words; not compared with the photographs here - blocker: workable
 - Card of 8 December 1913, words lost at the damaged edge - blocker: illegible; a second, separate reading (issue #3274) gives the same text except "[me]in" for our "[d]ein"
 
 ## Transcription doubts

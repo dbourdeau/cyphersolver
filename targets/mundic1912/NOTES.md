@@ -82,6 +82,10 @@ external timestamp); both telegrams had been solved together first, as the held-
 the README rule (a word with a marked repair or not read counts as not read): 207 7/10 = 70%, 239 11/12 = 91.7%,
 together 18/22 = 81.8%. The profile's earlier fraction_read of 1.0 was key coverage and is replaced by 0.818.
 
+## Added on 29 December 2026
+
+- [beling_226/](beling_226/NOTES.md): X-1.3.226.1 (7 March 1912): 16 of 18 cipher words, read by the short-text floor with this key, not in the counts above. First noticed and drafted in research/hunt_2026-12-23/cehm4/held.json (Daniel Bourdeau). By Andrew Beling, with AI agents (PR #5138).
+
 ## Remaining gaps
 
 - 239: the first letter (h) is not read; it may be the remnant of a word such as "Hechas". - blocker: too-short; one

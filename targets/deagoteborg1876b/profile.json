@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "target": "deagoteborg1876b",
+ "title": "Hjalmar, Dea and Barken's cat in Göteborgsposten, second key, September to November 1876",
+ "documents": [
+  {
+   "id": "1876-09-30",
+   "read": "read in part",
+   "shelfmark": "Kungliga biblioteket, data.kb.se, Göteborgsposten (Gothenburg), 30 September 1876, p. 3 (data.kb.se dark-7060804)",
+   "date": "30 September 1876",
+   "year": 1876,
+   "country": "Sweden",
+   "language": "Swedish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 107,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://data.kb.se/dark-7060804/part/1/page/3",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1876-11-24",
+   "read": "read",
+   "shelfmark": "Kungliga biblioteket, data.kb.se, Göteborgsposten (Gothenburg), 24 November 1876, p. 4 (data.kb.se dark-7064806)",
+   "date": "24 November 1876",
+   "year": 1876,
+   "country": "Sweden",
+   "language": "Swedish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 221,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://data.kb.se/dark-7064806/part/1/page/4",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1876-11-30",
+   "read": "read",
+   "shelfmark": "Kungliga biblioteket, data.kb.se, Göteborgsposten (Gothenburg), 30 November 1876, p. 3 (data.kb.se dark-7064786)",
+   "date": "30 November 1876",
+   "year": 1876,
+   "country": "Sweden",
+   "language": "Swedish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 85,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://data.kb.se/dark-7064786/part/1/page/3",
+    "image_quality": "good",
+    "notes": "Contributor's agent; compared with the page image by an AI agent. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-digit numbers from 32 to 60 for letters, in mixed order.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 31,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "found": "during attempt",
+   "used": false,
+   "where": "A reader who signs Barkens katt answered in the same cipher in the same newspaper on 30 November 1876, so that reader had the key. No printed solution is known."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "what": "Key found by the contributor: Two-digit numbers from 32 to 60 for letters, in mixed order.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 86 of 93 words. 1 of 3 notice(s) compared with the page image.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone. One table gives connected Swedish in three notices, and one of them was written by another person who had found the same key.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9247,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "86 of 93 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "One table gives connected Swedish in three notices, and one of them was written by another person who had found the same key."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5122",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5122)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "30 September 1876: emottagn[a], [k]ysses, s[t]jerna",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   },
+   {
+    "item": "24 November 1876: julkla[p]p",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   },
+   {
+    "item": "the code numbers 78, 80 and 93",
+    "blocker": "open-codes",
+    "detail": "persons or places; no list or letter is known that explains them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1876-09-30",
+    "label": "30 September 1876",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "sv",
+    "cipher_words": 26,
+    "holes": 5,
+    "read_share": 0.8077,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5122 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "21 of 26 cipher words from the key; the sense is clear, with cut or damaged words. No person has checked it."
+    },
+    "summary": "The first notice known here in the new alphabet."
+   },
+   {
+    "doc": "1876-11-24",
+    "label": "24 November 1876",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "sv",
+    "cipher_words": 49,
+    "holes": 2,
+    "read_share": 0.9592,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5122 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "47 of 49 cipher words from the key; connected Swedish sentences. No person has checked it."
+    },
+    "summary": "A lost ring and money for Christmas presents."
+   },
+   {
+    "doc": "1876-11-30",
+    "label": "30 November 1876",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "sv",
+    "cipher_words": 18,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5122 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "18 of 18 cipher words from the key; connected Swedish sentences. No person has checked it."
+    },
+    "summary": "A reader has broken the cipher and mocks him in it."
+   }
+  ],
+  "first_break": "unpublished prior"
+ }
+}

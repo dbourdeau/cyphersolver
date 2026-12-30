@@ -35,6 +35,10 @@ Pablo Ariza, as "Juan Espinosa", to Félix Díaz, 16 November 1922 to 2 June 192
 - `ca[t]olicos` (L12, zoomed crop p2_spans_L11_L15.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `ca[t]olicos`; checked: image, decode; mechanical output is `cauolicos` (`17 = u` for adjacent `16 = t`), marked explicitly as a 1-digit enciphering slip.
 - `Crisoforo [O]campo` (L13, zoomed crop p2_spans_L11_L15.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `Crisoforo [O]campo`; checked: image, decode; mechanical output is `crisoforonocampo` with one stray `1` (`n`) token before `Ocampo`, marked explicitly.
 
+## Added on 29 December 2026
+
+- [beling_10_991_2/](beling_10_991_2/NOTES.md): DCXXI.10.991.2 (4 January 1924, lead 12922): 23 of 28 cipher words, read in part with this key unchanged, not in the counts above. No decipherment of the time is on it. By Andrew Beling, with AI agents (PR #5151).
+
 ## Remaining gaps
 - L12 ca[t]olicos and L13 Crisoforo [O]campo (DCXXI.3.328.1) - blocker: illegible; one enciphering slip each
 - Silva, Antonio, Panuncio, Agustín, Gral twice (six letters) - blocker: no-key-material; the typist's slips, a sign missing or wrong in the cipher itself

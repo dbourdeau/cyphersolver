@@ -23,7 +23,7 @@ Worked line (groups `01–04`):
 
 ## What was happening
 
-Sent from Mexico City on 7 March 1912 — between `X-1.3.207.1` (13 February 1912) and `X-1.3.239.1` (15 March 1912) — to **Luis León de la Barra** in Paris (residence of former interim president **Francisco León de la Barra**, 9 rue Alfred de Vigny), just four days after Pascual Orozco's rebellion broke out in Chihuahua (3 March 1912) against President Francisco I. Madero. The sender warns León de la Barra against taking on *"grave commitments to confront the government"* that would expose him to *"attacks [and] persecutions"*, advising instead that *"waiting [for the] opportune moment you will succeed"* (`acertarás`) and asking for a reply (`con[t]esta`).
+Sent from Mexico City on 7 March 1912 — between `X-1.3.207.1` (13 February 1912) and `X-1.3.239.1` (15 March 1912) — to **Luis León de la Barra** in Paris (residence of former interim president **Francisco León de la Barra**, 9 rue Alfred de Vigny), just four days after Pascual Orozco's rebellion broke out in Chihuahua (3 March 1912) against President Francisco I. Madero. The sender gives León de la Barra his reasons: siding with the government would bring loss of prestige; if not (*sino* read as *si no*), there would be *"serious commitments to confront the government"*, exposing him to *"attacks and persecutions"*. *"Waiting for the opportune moment, you will succeed"* (`acertarás`), and the sender asks for a reply (`con[t]esta`).
 
 ## Statistical controls
 

@@ -33,7 +33,7 @@ def decode(s,ct,o):
         def f(t): 
             w=re.split(r'(\s+—\s+|\s*—\s*|, | {3,})',t)
             return ' '.join(''.join(kk.get(x,x) for x in re.findall(r'\d+|[A-Za-z]+',a)) for a in w)
-    elif kind=='shifts': f=shift(o['shift'],A26 if o['alpha']=='26' else A25)
+    elif kind=='shifts': f=sub(dict(zip(o['cipher_alphabet'],A25))) if 'cipher_alphabet' in o else shift(o['shift'],A26 if o['alpha']=='26' else A25)
     elif kind=='rails':
         def f(t): a=''.join(c.lower() for c in t if c.isalpha());return a[0::2]+a[1::2][::-1]
     elif kind=='block':

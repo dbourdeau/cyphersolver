@@ -41,19 +41,19 @@ Written from US-occupied Veracruz on 25 June 1914 to First Chief Venustiano Carr
 
 ## Transcription doubts
 
-None. Every digit was checked on high-resolution crops (`1921x2487` to `1964x2514` px). Two typist-cancelled mistakes on page 3 were verified at zoom and excluded from the cipher token sequence:
-- `p3`, `R15` (`y destitución`): a two-digit mistype between `15.` and `49.` is struck through with `xx` by the typist.
-- `p3`, `R17` (`varios generales villistas`): a mistyped `21` between `44.` and `15.` is struck through with `xx` by the typist.
-- `p2`, `R09` (`Gobierno Ve[r]acruz`): `18` is clearly typed on the scan (single-digit row slip for `48 = r`).
-- `p3`, `R16` (`redactó telegra[m]`): `42` (`l`) is clearly typed before the clear letter `a` (`...17.48.11.42. a dirijido`, single-digit slip for `43 = m`).
+No doubt is left open. Every digit was checked on high-resolution crops (`1921x2487` to `1964x2514` px). Two typist-cancelled mistakes on page 3 were verified at zoom and excluded from the cipher token sequence:
+- `p3`, `R15` - read: `y destitución`; checked: enlarged image, decode; a two-digit mistype between `15.` and `49.` is struck through with `xx` by the typist.
+- `p3`, `R17` - read: `varios generales villistas`; checked: enlarged image, decode; a mistyped `21` between `44.` and `15.` is struck through with `xx` by the typist.
+- `p2`, `R09` - read: `Gobierno Ve[r]acruz`; checked: enlarged image, decode; `18` is clearly typed on the scan (single-digit row slip for `48 = r`).
+- `p3`, `R16` - read: `redactó telegra[m]`; checked: enlarged image, decode; `42` (`l`) is clearly typed before the clear letter `a` (`...17.48.11.42. a dirijido`, single-digit slip for `43 = m`).
 
 
 Note on replay count: `docs/_replay.py` reports 27/29 (93.1%) exact alphabetic words in `replay.json` because it excludes the three open-code `[64]` tokens from the word denominator and tracks them separately under `units.no-value = 3`; counting all 32 enciphered word tokens gives our strict 27/32 (84.4%) figure.
 
 ## Remaining gaps
 
-- `64` in `17.78.21.72.64` (`Gral. [64]`, three occurrences: `R02`, `R07`, `R11`) — blocker: `no-key-material`; tens digit `6` occurs nowhere else in the letter. Under row-step `+3` symmetry (`4, 7` and `3, 6`), `64` would decode as `x` (`Gral. X`, a cover initial for General Cándido Aguilar at Tuxpan), while row-0 or row-1 assignment would give `d` or `n`; left open until another document in this grid or its key sheet is located.
-- Two single-digit typist slips (`18` for `48` in `Ve[r]acruz`, `R09`; `42` for `43` in `telegra[m]`, `R16`) — blocker: `no-key-material`; both digits are plainly typed on the unique surviving sheet.
+- `64` in `17.78.21.72.64` (`Gral. [64]`, three occurrences: `R02`, `R07`, `R11`) — blocker: no-key-material; tens digit `6` occurs nowhere else in the letter. Under row-step `+3` symmetry (`4, 7` and `3, 6`), `64` would decode as `x` (`Gral. X`, a cover initial for General Cándido Aguilar at Tuxpan), while row-0 or row-1 assignment would give `d` or `n`; left open until another document in this grid or its key sheet is located.
+- Two single-digit typist slips (`18` for `48` in `Ve[r]acruz`, `R09`; `42` for `43` in `telegra[m]`, `R16`) — blocker: no-key-material; both digits are plainly typed on the unique surviving sheet.
 
 ## Escalation
 

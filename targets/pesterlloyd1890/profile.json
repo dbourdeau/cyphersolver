@@ -1,0 +1,260 @@
+{
+ "schema_version": 1,
+ "target": "pesterlloyd1890",
+ "title": "F.edi and T. in the Pester Lloyd, June 1890",
+ "documents": [
+  {
+   "id": "1890-06-17",
+   "read": "read",
+   "shelfmark": "Österreichische Nationalbibliothek, ANNO, Pester Lloyd (Budapest), 17 June 1890, p. 4 (ANNO pel18900617)",
+   "date": "17 June 1890",
+   "year": 1890,
+   "country": "Hungary, Austria-Hungary",
+   "language": "German and Hungarian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 144,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://data.onb.ac.at/ANNO/pel18900617?seite=4",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1890-06-20",
+   "read": "read",
+   "shelfmark": "Österreichische Nationalbibliothek, ANNO, Pester Lloyd (Budapest), 20 June 1890, p. 4 (ANNO pel18900620)",
+   "date": "20 June 1890",
+   "year": 1890,
+   "country": "Hungary, Austria-Hungary",
+   "language": "German and Hungarian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 84,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://data.onb.ac.at/ANNO/pel18900620?seite=4",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1890-06-25",
+   "read": "read in part",
+   "shelfmark": "Österreichische Nationalbibliothek, ANNO, Pester Lloyd (Budapest), 25 June 1890, p. 4 (ANNO pel18900625)",
+   "date": "25 June 1890",
+   "year": 1890,
+   "country": "Hungary, Austria-Hungary",
+   "language": "German and Hungarian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 293,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://data.onb.ac.at/ANNO/pel18900625?seite=4",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Nine letters are written as figures: 1 to 5 are the vowels, 6 to 9 are K L M N.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository or in the literature known to the project."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "what": "Key found by the contributor: Nine letters are written as figures: 1 to 5 are the vowels, 6 to 9 are K L M N.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 86 of 90 words. 0 of 3 notice(s) compared with the page image.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone. Most letters are in clear, and the nine figures follow the order of the alphabet.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9556,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "86 of 90 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Most letters are in clear, and the nine figures follow the order of the alphabet."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5188",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5188)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "20 June 1890: Zu[f]all",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   },
+   {
+    "item": "25 June 1890: [Q]ualen, Familiene[r]eigniss, [k]omme",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1890-06-17",
+    "label": "17 June 1890",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 25,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5188 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "25 of 25 cipher words from the key; connected German sentences. No person has checked it."
+    },
+    "summary": "A meeting in the Imperial Baths of Budapest."
+   },
+   {
+    "doc": "1890-06-20",
+    "label": "20 June 1890",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 16,
+    "holes": 1,
+    "read_share": 0.9375,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5188 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "15 of 16 cipher words from the key; connected German sentences. No person has checked it."
+    },
+    "summary": "The same place again."
+   },
+   {
+    "doc": "1890-06-25",
+    "label": "25 June 1890",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "de",
+    "cipher_words": 49,
+    "holes": 3,
+    "read_share": 0.9388,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5188 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "46 of 49 cipher words from the key; connected German sentences. No person has checked it."
+    },
+    "summary": "Two letters came at last. The next meeting is tomorrow."
+   }
+  ]
+ }
+}
