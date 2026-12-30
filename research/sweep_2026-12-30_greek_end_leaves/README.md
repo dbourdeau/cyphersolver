@@ -6,7 +6,7 @@ Lane: the first and last written pages of early Greek books, looking for notes i
 | Part | Books planned | Books seen | Sheets | Result |
 |---|---|---|---|---|
 | BnF Coislin and Supplément grec, 10th c. | 30 | 30 | 74 | none |
-| Vatican, Vat. gr. 1810-1959 | 138 | 36 downloaded by 30 Dec, 01:00 UTC (sheets of the last few not yet viewed) | 40, of which 37 viewed | none; unfinished |
+| Vatican, Vat. gr. 1810-1959 | 138 | 47 downloaded; seen up to Vat. gr. 1859 | 47 viewed | none; unfinished |
 
 `books_seen.tsv` lists the books. Vat. gr. 1842 has no manifest.
 
@@ -21,12 +21,14 @@ Lane: the first and last written pages of early Greek books, looking for notes i
 - **BnF.** Coislin 319 f. 170r (misspelt Greek, "ἄξιος εἶ ..."); Coislin 387 front leaf (reversed letters, probably an offset); Coislin 25 board (large letters, not read, likely a pen trial); Coislin 310 ff. 1r-v
   (Italian moon and zodiac text in Greek letters); Suppl. gr. 920 f. 1r (a number riddle on letter values); Coislin 303 f. 364r (a line of Arabic).
 - **Vatican.** Vat. gr. 1820 f. IIr and 1815 f. 298v (Romance dialect, 1820 in Greek letters); 1830 f. 90r (one upside-down line, pen trial, not read); 1838 ff. 275v-276r (abbreviated notes, pen trials, one line not read);
-  1841 f. 146r-v (grain accounts; the seven sacraments); 1840 f. 90r-v (flourishes); 1845 ff. 2v, 197v (abbreviated notes); 1847 (neumes).
+  1841 f. 146r-v (grain accounts; the seven sacraments); 1840 f. 90r-v (flourishes); 1845 ff. 2v, 197v (abbreviated notes); 1847 (neumes); 1849 f. 67v, 1852 f. 1v, 1855 f. 101v, 1856 f. 102r, 1858 f. 1r (ordinary Greek, abbreviated); 1854 f. 2r (one line of spaced letters,
+  a pen trial, not read); 1858 ff. 243v-245v (weights and measures).
 
 ## Too poor to judge
 
 - BnF, by view: Coislin 370 (282, 286-287), 371 (2, 3, 6), 345 (14, 557), 27 (2-6, 253-258), 276 (2-3, 301-302), 303 (381-382), 319 (3-5), 44 (3), 252 (3), 8 (3-4), 57 (243); Suppl. gr. 79 (bleached), 1257 (175).
-- Vatican: Vat. gr. 1826 (view 486), 1835 (2-3, and 211: about nine faint lines under the end of the text), 1827 and 1832 f. 1r, 1836 f. 145, 1837 (270), 1838 f. 276v, 1844 (2, 173), 1847 f. 72v top.
+- Vatican: Vat. gr. 1826 (view 486), 1835 (2-3, and 211: about nine faint lines under the end of the text), 1827 and 1832 f. 1r, 1836 f. 145, 1837 (270), 1838 f. 276v, 1844 (2, 173), 1847 f. 72v top, 1849 f. 69v, 1850 (all),
+  1853 f. 1r, 1854 f. 2, 1855 f. 100v.
 - Faint notes cannot be ruled out on images of this size: "none" means none seen.
 
 ## What is left
