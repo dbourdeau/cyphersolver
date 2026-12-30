@@ -28,7 +28,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "PAAA RZ 201/18497, images 618-709 (archive's own viewer)",
-    "image_quality": "unknown",
+    "image_quality": "good",
     "notes": "Tarruck Wheeler with Claude (issue #4460); five telegrams compared with George Lasry's transcription in the review."
    }
   }
@@ -117,6 +117,15 @@
    "date": "2026-12-30",
    "kind": "crib",
    "what": "Print searched for the plaintexts: Krasny Arkhiv 1926 no. 1 (14), 'Boksérskoe vosstanie' (A. L. Popov), full text on DrevLit, prints Giers's secret telegrams to St Petersburg of 7 and 9 June 1900 and none to Vogak; web searches found no edition of the Giers-Vogak telegrams.",
+   "result": "failed",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Images checked for German decodes or glosses (PAAA Invenio viewer, file id f5a285cc-4cda-4f7a-9d2a-85386b7f073c): the 18 sheets of the thirteen telegrams, the wrapper (001, 721), the envelope 'Englische Gesandtschaft' (002) and images 696-720. Bare telegraph forms only, no pencil, no decode; the 12621 form (695) agrees with transcription.txt. Lasry's code page reports that Willisch of the German cipher bureau judged the telegrams solvable only from published texts, so no German decode is expected in the main file A 2743/1901 either.",
    "result": "failed",
    "technique": [
     "crib testing"

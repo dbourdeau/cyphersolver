@@ -16,6 +16,14 @@ Letter frequencies by place in the group (30 Dec 2026): the first letter has an 
 
 Words sent in clear: soobschu (12614), beretsia and telegrafiruite chto sdelaete (12616), vozstanolenii (12619), ostavim (12622).
 
+## The images
+
+Politisches Archiv, Invenio viewer: [RZ 201/18497](https://politisches-archiv.diplo.de/invenio/invenio-viewer/lixe/view/f5a285cc-4cda-4f7a-9d2a-85386b7f073c#item=0&page=694) (page = image - 1). Single images load by curl from `https://politisches-archiv.diplo.de/invenio/invenio-viewer/lixe/files/f5/a2/f5a285cc-4cda-4f7a-9d2a-85386b7f073c/RZ_201_18497_NNN.jpg`. The file is the Beiband ("Aufgefundene Original-Telegramme fremder Vertretungen in Peking aus der Zeit des Boxeraufstandes, ad A 2743 de 1901"): forms only.
+
+Checked 30 Dec 2026: the 18 sheets of the thirteen telegrams, the wrapper (images 001 and 721), the envelope "Englische Gesandtschaft" (002) and images 696 to 720 carry no German pencil, gloss or decode. The form of 12621 (image 695, No. 794, 27 words, taken in 11.30 a.m. on 8 June) agrees with transcription.txt. George Lasry's [code page](https://www.ww1ciphers.com/code/russian-legation-1900) reports that Willisch, of the Foreign Office cipher bureau, thought the telegrams could be solved only if their exact texts were published, so the Germans did not read them; the covering file A 2743/1901 was not opened.
+
+Lasry also shows that the code is one-part: groups that are neighbours in the alphabet stand in the same telegrams (tok/tol, uxk/uxl, zkr/zks, jpu to jpz), 27 such pairs among 247 groups against about 12 by chance. If the plaintext of any telegram turns up, its values will give positions in the book for the rest.
+
 ## Transcription doubts
 
 - Five letters - read: (l or e)ih, o(v or r)x, (e or l)ye, (l or e)dd as in transcription.txt; checked: the review of #4460 compared five telegrams (images 618, 631, 643, 654, 693) with Lasry's transcription: the groups agree, and Lasry has lih, ovx, lye and ldd.
@@ -27,9 +35,9 @@ Words sent in clear: soobschu (12614), beretsia and telegrafiruite chto sdelaete
 ## Escalation
 
 - [x] siblings: telegram 415 of 2 June (image 650, read in targets/giers1900) tells the admiral that Giers is telegraphing Vogak to send Cossacks for the Europeans who fled Paotingfu; 12616 (No. 412, taken in about 3:25 pm) is very likely that order (contributor's crib, not tested against the groups). The Belgian minister's telegram of 3 June (targets/joostens1900) names Ossent, Madame Astier and two Italians as missing.
-- [x] clear-pages: the clear words above; no gloss on the sheets.
+- [x] clear-pages: the clear words above; no gloss on the sheets (all 18 sheets seen 30 Dec 2026, see The images).
 - [x] known-keys: the giers1900 key fails (no c, q, w).
-- [x] print (30 Dec 2026, in part): *Krasny Arkhiv* 1926, no. 1 (14), "Bokserskoe vosstanie" (A. L. Popov; full text on [DrevLit](https://drevlit.ru/docs/kitay/XIX/1880-1900/Boxer_vosst/text.php)) prints Giers's secret telegrams to St Petersburg of 7 and 9 June 1900 and none to Vogak. Web searches found no edition of the Giers-Vogak telegrams. Not searched: the Russian General Staff's *Sbornik materialov* on China 1900 and AVPRI/RGVIA inventories, which are not online.
+- [x] print (30 Dec 2026, in part): *Krasny Arkhiv* 1926, no. 1 (14), "Bokserskoe vosstanie" (A. L. Popov; full text on [DrevLit](https://drevlit.ru/docs/kitay/XIX/1880-1900/Boxer_vosst/text.php)) prints Giers's secret telegrams to St Petersburg of 7 and 9 June 1900 and none to Vogak. Web searches found no edition of the Giers-Vogak telegrams. Not searched: Myshlayevsky's General Staff history (1904), which prints the telegram of 4 June to St Petersburg (Lasry) and may print others; the Russian General Staff's *Sbornik materialov* on China 1900 and AVPRI/RGVIA inventories, which are not online.
 - [ ] key-rebuild: the contributor's guesses (jpv a stop or "and"; groups in r mostly endings or small words; uxk the Cossacks or the missing people) are not confirmed.
 
 ## Credit
