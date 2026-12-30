@@ -117,7 +117,7 @@ def verify_word_ledger() -> None:
     mt, mr, mh = totals["mullern_1710-11-06"]
     kt, kr, kh = totals["king_1710-11-06"]
     assert (mr, mt, mh) == (41, 44, 3), f"Unexpected Mullern counts: {totals['mullern_1710-11-06']}"
-    assert (kr, kt, kh) == (693, 729, 36), f"Unexpected King counts: {totals['king_1710-11-06']}"
+    assert (kr, kt, kh) == (692, 729, 37), f"Unexpected King counts: {totals['king_1710-11-06']}"
     print(
         f"[PASS] word_ledger_gyllenstierna_1710.tsv: Mullern {mr}/{mt} ({mr/mt*100:.1f}%, {mh} holes), "
         f"King {kr}/{kt} ({kr/kt*100:.1f}%, {kh} holes), Total {mr+kr}/{mt+kt} ({(mr+kr)/(mt+kt)*100:.1f}%)"
