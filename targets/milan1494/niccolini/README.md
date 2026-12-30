@@ -1,5 +1,7 @@
 # Niccolini's bare cipher passages, MAP LXXIV docs 42, 49, 81, 90 (catalogue 2380): attempted, not read
 
+**Read in part on 30 December 2026** by Bryce Adams (issue #5389) with a key from Niccolini's glossed letter doc. 72: see `targets/niccolini1492/`. The text below is the record of the attempts of November 2026.
+
 Siblings of the Milan embassy cipher, added here as agreed on issue #589 (16 and 18 Nov 2026). Malcolm McBratney (Brisbane), working with Claude (Anthropic): Claude Fable as blind reader, Claude Opus as decoder and as a separate judge.
 
 **No person has checked the transcriptions.** They were made by an AI model from the ASF images listed below.

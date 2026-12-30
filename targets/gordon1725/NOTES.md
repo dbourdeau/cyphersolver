@@ -22,7 +22,7 @@ John Hay of Cromlix, later Earl of Inverness, signs *J. Edwards*; James signs *W
 
 ## The key
 
-Numbers up to 134 are letters, two or three for each; there is no order in them. Higher numbers are names and words. Letters stand for figures: {g l q t w} is 10,000. All values are in [key.tsv](key.tsv). The letters also use cover names in clear (Bond is the King, Mrs. Kent the Empress, Milton Petersburg): [cover_names.tsv](cover_names.tsv).
+Numbers up to 134 are letters, one to three for each; there is no order in them. Higher numbers are names and words. Letters stand for figures: {g l q t w} is 10,000. All values are in [key.tsv](key.tsv). The letters also use cover names in clear (Bond is the King, Mrs. Kent the Empress, Milton Petersburg): [cover_names.tsv](cover_names.tsv).
 
 ## Evidence
 
@@ -40,7 +40,7 @@ The code numbers stand for *the King*, *the English ministry* and so on; the rea
 
 ## What was checked
 
-- All 337 numbers were compared with the images of pp. 442 and 476 to 481 by an AI agent: they agree. P. 443 has one number, 176; it was not opened.
+- All but one of the 337 numbers were compared with the images of pp. 442 and 476 to 481 by an AI agent: they agree. P. 443 has one number, 176; it was not opened.
 - Nos. 257 to 259 of the report of 1885 were compared with the letters.
 - The key was run over all numbers by script (decode.py --check).
 - A web search by the contributor found no reading but the short versions of 1885. DECODE was not searched.

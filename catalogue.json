@@ -16031,7 +16031,8 @@
     "date": "2026-10-30",
     "by": "claude frame check 11"
    },
-   "repository": "rochester"
+   "repository": "rochester",
+   "outcome": "attempted, open: decoded, not read (targets/bazaine1866, PR #5405)"
   },
   {
    "id": 634,
@@ -20198,7 +20199,7 @@
    "shelfmark": "AGS, EST,LEG,1402-1420: EST,LEG,1402,259; EST,LEG,1410,134; EST,LEG,1410,138; EST,LEG,1414,101; EST,LEG,1415,43; EST,LEG,1415,44; EST,LEG,1415,58; EST,LEG,1415,59; EST,LEG,1415,61; EST,LEG,1415,62; EST,LEG,1415,65; EST,LEG,1415,77; EST,LEG,1415,83; EST,LEG,1415,87; EST,LEG,1415,113; EST,LEG,1416,183; EST,LEG,1416,190; EST,LEG,1416,191; EST,LEG,1416,218; EST,LEG,1416,219; EST,LEG,1416,220; EST,LEG,1416,221; EST,LEG,1416,225; EST,LEG,1418,46; EST,LEG,1418,77; EST,LEG,1418,79; EST,LEG,1418,80; EST,LEG,1418,83; EST,LEG,1418,145; EST,LEG,1420,213",
    "folio_note": "30 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593). Update 24 Dec 2026 (Brice Dudout, PR #3477, targets/sfondrato1582): four of the 30 items, EST,LEG,1416,218 to 221, are worked with known keys and are at 59 to 76% of their words, in progress; the other 26 stay open.",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593). Update 24 Dec 2026 (Brice Dudout, PR #3477, targets/sfondrato1582): four of the 30 items, EST,LEG,1416,218 to 221, are worked with known keys and are at 59 to 76% of their words, in progress; the other 26 stay open. 30 Dec 2026: EST,LEG,1416,225 (Farnese to Philip II, 7 June 1580) read with Cp.30 (targets/farnese1580, issue #5445, 860 of 898 words); EST,LEG,1402,259 (Doria, 3 January 1572) read in part (targets/doria1572, issue #5458). Cp.30 is the first key to try on the items of about 1577 to 1583. The other items stay open.",
    "why": "Admiral Doria's galley and Mediterranean reports and Sfondrato's Milanese letters in cipher; a different set of cipher users from the ambassadors.",
    "importance": 3,
    "solvability": 3,
@@ -20363,7 +20364,8 @@
     "duplicates": "known.py 'Sfondrato', 'Juan Andrea Doria', 'EST,LEG,1415': only this entry and the 1578 minute row; no duplicate. Olivares 1592-93 (targets/sessa1593) is a different cipher.",
     "verdict": "open"
    },
-   "repository": "ags"
+   "repository": "ags",
+   "outcome": "attempted, open: read in part (targets/farnese1580)"
   },
   {
    "id": 749,
@@ -20484,7 +20486,7 @@
    "shelfmark": "AGS, EST,LEG,1401-1432 (Génova): EST,LEG,1401,41; EST,LEG,1401,53; EST,LEG,1401,54; EST,LEG,1401,225; EST,LEG,1405,119; EST,LEG,1408,159; EST,LEG,1410,115; EST,LEG,1413,172; EST,LEG,1413,173; EST,LEG,1413,235; EST,LEG,1413,239; EST,LEG,1414,4; EST,LEG,1414,8; EST,LEG,1414,15; EST,LEG,1414,16; EST,LEG,1414,22; EST,LEG,1414,26; EST,LEG,1414,32; EST,LEG,1414,38; EST,LEG,1414,39; EST,LEG,1414,40; EST,LEG,1414,46; EST,LEG,1414,49; EST,LEG,1414,54; EST,LEG,1414,67; EST,LEG,1414,85; EST,LEG,1414,93; EST,LEG,1414,98; EST,LEG,1414,99; EST,LEG,1414,100; EST,LEG,1414,107; EST,LEG,1414,153; EST,LEG,1414,161; EST,LEG,1414,163; EST,LEG,1414,242; EST,LEG,1416,11; EST,LEG,1416,17; EST,LEG,1416,18; EST,LEG,1416,20; EST,LEG,1416,22; EST,LEG,1416,58; EST,LEG,1416,62; EST,LEG,1416,79; EST,LEG,1416,80; EST,LEG,1416,81; EST,LEG,1416,171; EST,LEG,1416,172; EST,LEG,1418,2; EST,LEG,1418,6; EST,LEG,1418,9; EST,LEG,1418,10; EST,LEG,1418,124; EST,LEG,1418,125; EST,LEG,1419,5; EST,LEG,1419,7; EST,LEG,1430,169; EST,LEG,1430,170",
    "folio_note": "58 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"; EST,LEG,1401,54, 1416,11 and 1416,79 also \"no descifrada\"). Pairs of \"Carta cifrada\" and \"Duplicado de carta cifrada\" of the same letter are common (e.g. 1414, 1416). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Sibling of the Binasco 1592 row already here (EST,LEG,1424,79). EST,LEG,1394,247 (PARES 3576569, García de Toledo to Philip II, 16 July 1565), found in the sweep, is targets/toledo1565/, already solved, and was taken out of this row at the merge review (27 Oct 2026); its key (two-digit homophonic, 12-43) is the first to try on the García de Toledo items here. known.py missed it because the repo writes \"AGS Estado leg. 1394 no. 247\", not \"EST,LEG,1394,247\"; re-run with \"leg. 1401/1405/1408/1410/1413/1414/1416/1418/1419/1430/1432\": no other hits for the remaining legajos (checked 27 Oct 2026). EST,LEG,1410,115 (Idiáquez and Mendoza, 24 Nov 1577) is deciphered in part: 640 of 703 words, 91.0%, with the 1577 Genoa key (targets/idiaquez1577/, 23 Dec 2026); the other items stay open. EST,LEG,1432,169 (Vivas, 8 November 1603) was taken out on 23 Dec 2026: its clear copy of the time is EST,LEG,1432,61 (targets/vivas1603). That table (Tomokiyo's Cp.39) is a held key to try on the Genoa items of about 1595 to 1604; 1430,169 and 1430,170 are deciphered in part with it (395 of 523 words; targets/vivas1603, PR #3297, in progress). 26 Dec 2026: EST,LEG,1413,183 read with Cp.30 (targets/genova1580); its duplicate is 1413,184. EST,LEG,1418,9, 1418,10 and 1418,14 deciphered in part with Cg.12 (targets/genova1418). EST,LEG,1418,15 (other dispatch of 1418,14) deciphered in part with Cg.12 (targets/genova1418). The other items stay open.",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"; EST,LEG,1401,54, 1416,11 and 1416,79 also \"no descifrada\"). Pairs of \"Carta cifrada\" and \"Duplicado de carta cifrada\" of the same letter are common (e.g. 1414, 1416). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Sibling of the Binasco 1592 row already here (EST,LEG,1424,79). EST,LEG,1394,247 (PARES 3576569, García de Toledo to Philip II, 16 July 1565), found in the sweep, is targets/toledo1565/, already solved, and was taken out of this row at the merge review (27 Oct 2026); its key (two-digit homophonic, 12-43) is the first to try on the García de Toledo items here. known.py missed it because the repo writes \"AGS Estado leg. 1394 no. 247\", not \"EST,LEG,1394,247\"; re-run with \"leg. 1401/1405/1408/1410/1413/1414/1416/1418/1419/1430/1432\": no other hits for the remaining legajos (checked 27 Oct 2026). EST,LEG,1410,115 (Idiáquez and Mendoza, 24 Nov 1577) is deciphered in part: 640 of 703 words, 91.0%, with the 1577 Genoa key (targets/idiaquez1577/, 23 Dec 2026); the other items stay open. EST,LEG,1432,169 (Vivas, 8 November 1603) was taken out on 23 Dec 2026: its clear copy of the time is EST,LEG,1432,61 (targets/vivas1603). That table (Tomokiyo's Cp.39) is a held key to try on the Genoa items of about 1595 to 1604; 1430,169 and 1430,170 are deciphered in part with it (395 of 523 words; targets/vivas1603, PR #3297, in progress). 26 Dec 2026: EST,LEG,1413,183 read with Cp.30 (targets/genova1580); its duplicate is 1413,184. EST,LEG,1418,9, 1418,10 and 1418,14 deciphered in part with Cg.12 (targets/genova1418). EST,LEG,1418,15 (other dispatch of 1418,14) deciphered in part with Cg.12 (targets/genova1418). The other items stay open. 30 Dec 2026: EST,LEG,1401,225 (Oviedo, 2 June 1571) read, key recovered from the ciphertext (targets/oviedo1571, issue #5468, 158 of 161 words); its decipherment of 1571 is EST,LEG,1401,137. Letters of Oviedo of 13 May, 1 July and 6 July 1571 (EST,LEG,1401,121, 142 and 154) are in the same cipher with the decipherment in the margin. The table is a key to try on 1401,41, 1401,53 and 1401,54. The other items stay open.",
    "why": "The densest cipher run in the sweep (about 80 items, 1571-1587 mostly): duplicates of the same letter give depth, and the series spans the 1570s-80s Italian cipher changes (see the key leads).",
    "importance": 3,
    "solvability": 3,
@@ -20741,7 +20743,8 @@
     "date": "2026-11-02",
     "by": "claude frame check p02"
    },
-   "repository": "ags"
+   "repository": "ags",
+   "outcome": "attempted, open: read in part (targets/oviedo1571)"
   },
   {
    "id": 756,
@@ -39653,7 +39656,8 @@
     "duplicates": "known.py on McIntosh and Isaac L. McIntosh: no catalogue entry or target. Correction: the Oct 1864 date on the lead is only the Richmond hospital letter; the code letters are not dated beyond 1861-65",
     "verdict": "open"
    },
-   "repository": "unc"
+   "repository": "unc",
+   "outcome": "attempted, open: deciphered in part (targets/mcintosh1864, PR #5246)"
   },
   {
    "id": 1291,
@@ -39674,7 +39678,7 @@
    "region": "Americas",
    "period": "1801-1900",
    "shelfmark": "UNC Southern Historical Collection, George W. Gift Papers, 1862-1876 (#1152)",
-   "status": "UNC finding aid: 'a letter containing a substitution cipher, evidently devised by Gift'; no reading noted; not viewed. Also four letters from Canada signed O. P. Fannin.",
+   "status": "UNC finding aid: 'a letter containing a substitution cipher, evidently devised by Gift'; no reading noted; not viewed. Also four letters from Canada signed O. P. Fannin. 30 Dec 2026: the key page was seen and copied (targets/gift1863, PR #5241, Brice Dudout); no message in this cipher was found in folder 3.",
    "why": "A named officer's own substitution cipher, probably short.",
    "importance": 1,
    "solvability": 3,
@@ -42727,7 +42731,7 @@
    "shelfmark": "CEHM-Carso, Fondo LXVIII-1 (Manuscritos del General Manuel Willars González [Pablo González]), LXVIII-1.2.56.1 (27 Jan 1913), 2.75.1 (Cuatro Ciénegas, Feb 1913), 8.957.1-2 (Matamoros, Dec 1913)",
    "folio_note": "About 7 messages \"en clave\", no translation recorded. Narrowed 13 Nov 2026: 17.2435.1 is read in part on fuentes1914 (Clave Extra 3). 23.3165.1 is read in part on carranza1914 (Clave Extra 3). 7.890.1 is read on gonzalez1913 (a simple substitution, key recovered from the ciphertext). 14.1943.1 (Murguía, 16 Mar 1914) is read on murguia1914 (Clave Extra 3, with a contemporary pencil decipherment on the typed copy); the others are not read here. Hunt of 23 Dec 2026, related pieces found (research/hunt_2026-12-23/mexico3/attach.json): Pablo González papers, two messages of January and February 1913: read here (CEHM-Carso, LXVIII-1.2.56.1 and LXVIII-1.2.75.1).",
    "cls": "B",
-   "status": "CEHM: \"La comunicación está en clave\" / \"El documento está en clave\" with names only; the fondo also holds \"clave alpha-32\" (LXVIII-1.23.3148.1) and records of keys sent and received. Fuentes Dávila's note of 13 Jun 1914 (17.2435.1) is read in part with Clave Extra 3 (fuentes1914). Carranza's message on Villa and Saltillo (23.3165.1) is read in part with Clave Extra 3 (carranza1914). The order of Dec 1913 to Saucedo (7.890.1) is read with a key recovered from its ciphertext (gonzalez1913). Murguía's message of 16 Mar 1914 (14.1943.1) is read on murguia1914 (Clave Extra 3, with a contemporary pencil decipherment on the typed copy). 2 message(s) of this entry are read, in whole or in part, on The WWI Cipher Repository (George Lasry's list of 30 Dec 2026; list and credits in research/ww1ciphers_lasry_2026-12-30/by_catalogue.md): https://www.ww1ciphers.com/m/3458, https://www.ww1ciphers.com/m/3459.",
+   "status": "CEHM: \"La comunicación está en clave\" / \"El documento está en clave\" with names only; the fondo also holds \"clave alpha-32\" (LXVIII-1.23.3148.1) and records of keys sent and received. Fuentes Dávila's note of 13 Jun 1914 (17.2435.1) is read in part with Clave Extra 3 (fuentes1914). Carranza's message on Villa and Saltillo (23.3165.1) is read in part with Clave Extra 3 (carranza1914). The order of Dec 1913 to Saucedo (7.890.1) is read with a key recovered from its ciphertext (gonzalez1913). Murguía's message of 16 Mar 1914 (14.1943.1) is read on murguia1914 (Clave Extra 3, with a contemporary pencil decipherment on the typed copy). The letters of 27 Jan and 28 Feb 1913 (2.56.1, 2.75.1) are read with one table recovered from the ciphertext (Oakly Herrington, issue #5201, and the hunt of 23 Dec 2026; targets/cuatrocienegas1913). 2 message(s) of this entry are read, in whole or in part, on The WWI Cipher Repository (George Lasry's list of 30 Dec 2026; list and credits in research/ww1ciphers_lasry_2026-12-30/by_catalogue.md): https://www.ww1ciphers.com/m/3458, https://www.ww1ciphers.com/m/3459.",
    "why": "Command of the Constitutionalist Army of the Northeast (Monterrey, Tampico) in 1913-14 and a Carranza message about Villa.",
    "importance": 3,
    "solvability": 3,
@@ -42789,7 +42793,7 @@
    "shelfmark": "CEHM-Carso, Fondo DLXXIII (Manuscritos del General Guillermo Rubio Navarrete), DLXXIII.1.29.11-30, 1.29.12-30, 1.30.15-49 (clave núm. 10, Lampazos 10 Jul 1913), 1.30.17-49 (transcribes in cipher an order of President Huerta, 19 Jul 1913), 1.31.29-30, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.17-41, 2.41.18-41, 2.41.22-41; 2.41.39-41 (Jan 1918)",
    "folio_note": "About 20 telegrams and letters recorded only as \"EN CLAVE\" (some incomplete); the same legajos hold the keys: DLXXIII.1.28.8-23 (alphabet and syllables), 1.28.14-23 (\"Clave núm. 109, Secretaría de Guerra y Marina\", military vocabulary), 1.29.15-30 (alphabets, syllables and numbers, Zacatecas) Hunt of 23 Dec 2026, related pieces found (research/hunt_2026-12-23/cehm4/attach.json): Téllez to Rubio Navarrete, clear copy of the cipher telegram of 8 October 1913 (DLXXIII.1.32.2-41); Pencil decipherment of Fernando González's cipher telegram 1.29.12-30 (DLXXIII.1.28.2-23); Rubio Navarrete, draft with Bravo syllabary groups under the words (DLXXIII.1.28.4-23); Téllez to Rubio Navarrete, 12 August 1913, Bravo syllabary with the reading between the lines (DLXXIII.1.30.10-49); Colonel Jacinto Guerra to the General commanding the division, Monterrey, 17 November 1913, relaying Colonel Domínguez's report from Villaldama ... (DLXXIII.1.32.10-41).",
    "cls": "A",
-   "status": "CEHM: \"EN CLAVE\", no translation; a few siblings carry summaries (1.29.9-30, 2.41.18-41: railway repaired to Gutiérrez north of Fresnillo). Key sheets of the Secretaría de Guerra filed with them. Narrowed 30 Oct 2026: three telegrams in Clave núm. 109 (1.30.16-49, 2.41.9-41, 2.41.13-41) were read by Brice Dudout (write-up rubio1913); the other pieces use other tables and are unread. Narrowed 14 Dec 2026: the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41 and 2.41.41-41) were read with a key recovered from the ciphertext alone (write-up atoyac1918). Narrowed 17 Dec 2026: the two telegrams in a four-row two-figure table (1.30.5-49, José Posada; 1.30.27-49, Rubio to the President, 8 Aug 1913) were read with keys recovered from the ciphertext alone (write-up rubionavarrete1913). Narrowed 17 Dec 2026: the two telegrams of 28 Apr 1914 carrying one report from the Veracruz front (2.41.1-41 in Clave nº 99, 2.41.19-41 in a presidential table) were read in part, 42 of 51 cipher words, each table recovered from the other telegram's clear words (Hamilton, agp1p7, PR #2592; write-up veracruz1914). Narrowed 21 Dec 2026: DLXXIII.1.32.21-41 (Lampazos, 22 Nov 1913, Coronel J. Guerra to Lt. Col. Ernesto Robert), a two-figure alphabetical 3x9 grid, was read in part, 35 of 38 cipher words, with a key recovered from the ciphertext alone (Hamilton, agp1p7, PR #2792; targets/guerra1913). The key sheets 1.28.8-23 (Clave No. 10, a 3x9 grid in another order), 1.28.14-23 (Clave 109) and 1.29.15-30 (Zacatecas syllabary) are not its key; 1.32.3-41 and 1.32.6-41 use a 1-255 syllabary. Hunt of 23 Dec 2026: 2.41.23-41 uses its own table and is now a separate entry. 3 message(s) of this entry are read, in whole or in part, on The WWI Cipher Repository (George Lasry's list of 30 Dec 2026; list and credits in research/ww1ciphers_lasry_2026-12-30/by_catalogue.md): https://www.ww1ciphers.com/m/3444, https://www.ww1ciphers.com/m/3449, https://www.ww1ciphers.com/m/3446.",
+   "status": "CEHM: \"EN CLAVE\", no translation; a few siblings carry summaries (1.29.9-30, 2.41.18-41: railway repaired to Gutiérrez north of Fresnillo). Key sheets of the Secretaría de Guerra filed with them. Narrowed 30 Oct 2026: three telegrams in Clave núm. 109 (1.30.16-49, 2.41.9-41, 2.41.13-41) were read by Brice Dudout (write-up rubio1913); the other pieces use other tables and are unread. Narrowed 14 Dec 2026: the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41 and 2.41.41-41) were read with a key recovered from the ciphertext alone (write-up atoyac1918). Narrowed 17 Dec 2026: the two telegrams in a four-row two-figure table (1.30.5-49, José Posada; 1.30.27-49, Rubio to the President, 8 Aug 1913) were read with keys recovered from the ciphertext alone (write-up rubionavarrete1913). Narrowed 17 Dec 2026: the two telegrams of 28 Apr 1914 carrying one report from the Veracruz front (2.41.1-41 in Clave nº 99, 2.41.19-41 in a presidential table) were read in part, 42 of 51 cipher words, each table recovered from the other telegram's clear words (Hamilton, agp1p7, PR #2592; write-up veracruz1914). Narrowed 21 Dec 2026: DLXXIII.1.32.21-41 (Lampazos, 22 Nov 1913, Coronel J. Guerra to Lt. Col. Ernesto Robert), a two-figure alphabetical 3x9 grid, was read in part, 35 of 38 cipher words, with a key recovered from the ciphertext alone (Hamilton, agp1p7, PR #2792; targets/guerra1913). The key sheets 1.28.8-23 (Clave No. 10, a 3x9 grid in another order), 1.28.14-23 (Clave 109) and 1.29.15-30 (Zacatecas syllabary) are not its key; 1.32.3-41 and 1.32.6-41 use a 1-255 syllabary. Hunt of 23 Dec 2026: 2.41.23-41 uses its own table and is now a separate entry. Narrowed 30 Dec 2026: 1.32.5-41 and 1.32.6-41 (14 and 15 Oct 1913) are read (targets/tellez1913, issue #5250). Narrowed 30 Dec 2026: 2.41.17-41 (25 Mar 1914) is read with its draft 1.30.3-49 (Tarruck Wheeler, issue #5413; targets/rubionavarrete1914). 3 message(s) of this entry are read, in whole or in part, on The WWI Cipher Repository (George Lasry's list of 30 Dec 2026; list and credits in research/ww1ciphers_lasry_2026-12-30/by_catalogue.md): https://www.ww1ciphers.com/m/3444, https://www.ww1ciphers.com/m/3449, https://www.ww1ciphers.com/m/3446.",
    "why": "Federal army operations against Pablo González and Carranza in the Northeast (Lampazos, Candela, Cañón de Sabinas, Nov 1913) and the defence of Zacatecas before June 1914; Huerta-side cipher is rarely seen.",
    "importance": 3,
    "solvability": 5,
@@ -69447,7 +69451,7 @@
    "solvability": 5,
    "difficulty": 2,
    "verify": "Build the table from the glossed Niccolini pages; read the four passages.",
-   "outcome": "attempted, open",
+   "outcome": "read in part (30 Dec 2026, issue #5389, Bryce Adams): key from the glossed letter doc. 72; 39 of 45 cipher words; docs. 49, 81 and 90 read, doc. 42 in part (26 of 30). targets/niccolini1492. Open: persons 9 and 20.",
    "known": "Attempted twice, not read. 19 Nov 2026 (Malcolm McBratney, PR #797, targets/milan1494/niccolini/): the four passages transcribed blind and decoded once with the 1494 key of targets/milan1494; strict word count doc 42 16/26 (61.5%), doc 49 0/5, doc 81 4/8, doc 90 2/6, all below the 65% line. 20 Nov 2026 (Brice Dudout, PR #830, niccolini/gabbrielli25/): Gabbrielli's key no. 25 (Piero Alamanni, 1492; K_G25) tested on Niccolini's glossed letters, 0.4987 against a bar of 0.85, not validated; it was not applied to the bare passages.",
    "open": "All four passages. Not tried: a key built from Niccolini's own glossed letters of 1492-93 in this filza; a value-by-value comparison of K_G25 with the 1494 key.",
    "links": [
@@ -71274,7 +71278,7 @@
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 122, 136, 140, 142, 146, 151, 152, 161, 172, 173, 174 (DECODE R5422, R5436, R5440, R5442, R5446, R5451, R5452, R5461, R5472, R5473, R5474)",
    "folio_note": "Sign hand: letters in clear Italian with cipher passages in several sign hands (letters-and-numerals in R5440, R5442; geometric signs in R5451, R5461; letters-and-numerals in R5472-R5474); clear text around the signs gives running cribs, and R5436 carries a clear text marked \"da cifra\". R5436 is a clear leaf headed as a decipherment; R5472-R5474 are multi-page (3-4 pp.), the last two bound as register openings.",
    "cls": "A",
-   "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
+   "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves. 30 Dec 2026: R5451 (no. 151), formerly in this entry, is read in targets/gazo1461 with the key of Antonio Gazo, 13 January 1461 (Albertoni 97, DECODE R2853 P125 right; issue #5439). Try this key on R5461 first.",
    "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
    "importance": 4,
    "solvability": 4,
@@ -71345,7 +71349,8 @@
    "scored": "vetted",
    "known": "R5422 (cart. 1597 no. 122) page 1: partial reading reported by prabal-rje (issue #2103, filed 12-13 Dec 2026; commit 94f37ad of 12 Dec 2026 07:27 UTC in prabal-rje/branicki-1757, folder sforza-160-records): 933 active signs in 18 cipher rows split into six stretches by six inline clear phrases; a key of 52 sign shapes recovered from the ciphertext alone (his statement; solver and logs held for a preprint); readable Italian runs of a 15th-century military dispatch to the Duke of Milan (circa quaranta a cavalli, pigliare bon partito ne asperare la risposta, piu uolte, ueniciani, cinquecento o seicento paghe, trecento paghe). We applied his key-r5422-page1.tsv to his transcription on 13 Dec and these runs are there, so the cipher is real; unverified: the key file gives several values for some signs and his printed decode uses per-position choices that are not in the file, and the share of the page read is not counted. His opening lines C01-C02, C07, C15-C18 and the names are open. Not credited as a solved record; no DECODE transcription of his is used.",
    "open": "The other ten records of the family; for R5422 the exact sign-to-letter table with the rule for alternates, the share of the page read, and the solver log (asked of the contributor on 13 Dec; issue #2103 closed under the four-day rule on 20 Dec 2026 with these still owed; his result stays recorded here as unverified and nothing of his goes to DECODE); a second reader.",
-   "as_of": "2026-12-20"
+   "as_of": "2026-12-20",
+   "outcome": "attempted, open: read in part (targets/gazo1461)"
   },
   {
    "id": 2407,
@@ -71881,7 +71886,7 @@
    "shelfmark": "Madrid, AHN, DIVERSOS-COLECCIONES,161,N.1 (PARES 3735700)",
    "folio_note": "61 images (about 12 letters and covers); clear letters nos. 726, 727, 744, 745 on images 3-8, 14-18; cipher on images 11-12 (no. 728, 2 pages), 20-24 (no. 746) and 25-36 and later (no. 747, 'cuatro pliegos' of cipher, over 12 pages seen), more beyond image 40 not opened",
    "cls": "A",
-   "status": "9 Nov 2026 (Brice Dudout, issue #367, not checked by the project): partial, not validated: the keys of nos. 728 (29 May 1837) and 746 (2 Sep 1837) recovered; one held-out measurement 0.787 against 0.419 (margin 0.368, under the 0.85 threshold); a Vigenere-type table of two alphabets with a riddle keyword. Earlier: PARES: 'Varias cartas estan cifradas' (nine letters to Arias Teijeiro, 2-15 Sep 1837, three to Sierra, 29 May 1837). Images seen (1-40 of 61): each cipher letter is a run of single letters (about 18-20 distinct, x, g, y, b, l, p, t, m frequent) with no word spaces, written over whole pages, interleaved with letters in clear that carry the same news (Don Carlos's expedition, the Estella court, correspondence routes). No decipherment, interlinear or marginal, on any leaf seen. Same fonds, same year and same hand type of cipher as N.2 (Azuares) and N.5 (Villafranca) from the first batch (merged as leads 2421-2424).",
+   "status": "9 Nov 2026 (Brice Dudout, issue #367, not checked by the project): partial, not validated: the keys of nos. 728 (29 May 1837) and 746 (2 Sep 1837) recovered; one held-out measurement 0.787 against 0.419 (margin 0.368, under the 0.85 threshold); a Vigenere-type table of two alphabets with a riddle keyword. Earlier: PARES: 'Varias cartas estan cifradas' (nine letters to Arias Teijeiro, 2-15 Sep 1837, three to Sierra, 29 May 1837). Images seen (1-40 of 61): each cipher letter is a run of single letters (about 18-20 distinct, x, g, y, b, l, p, t, m frequent) with no word spaces, written over whole pages, interleaved with letters in clear that carry the same news (Don Carlos's expedition, the Estella court, correspondence routes). No decipherment, interlinear or marginal, on any leaf seen. Same fonds, same year and same hand type of cipher as N.2 (Azuares) and N.5 (Villafranca) from the first batch (merged as leads 2421-2424). 30 Dec 2026: read in part, open avenues: nos. 728, 746, 747, 750, 751 and 752 whole, 1,702 of 1,924 cipher words (88.5%), targets/alcudia1837/ (Dudout #367, Kvant #1713, Ortega #5213). The entry stays while the target is open.",
    "why": "By far the largest ciphertext in the Carlist-war volumes of the Deposito de la Guerra: several thousand letters in one or two related monoalphabetic or nomenclator-light systems, with plain letters of the same date as cribs and the matching Carlist court context. A joint attack with N.2 and N.5 (same correspondents' office) could give one key for a whole file.",
    "importance": 4,
    "solvability": 4,
@@ -71923,7 +71928,8 @@
     "cribs": "Clear letters no. 726 (image 3: acknowledges Arias's despatches of 11-12 of the month from the Real de Estella, the king's health, Sebastian's headquarters) and the clear opening of no. 728 (image 11: thanks for the king's favour, answers despatch of 11th from the Real de Estella, replying to Alcudia's no. 727) show the same correspondence thread and dates, so the cipher passages sit among the same news. Whether the cipher text repeats the news of the clear letters 726/727/744/745 was not checked (cipher not read); 744/745 text not examined beyond image 45's closing page. This is crib context, not a tested crib.",
     "verdict": "open"
    },
-   "repository": "ahn"
+   "repository": "ahn",
+   "outcome": "attempted, open: read in part (targets/alcudia1837)"
   },
   {
    "id": 2427,
@@ -78292,7 +78298,8 @@
    "scored": "vetted",
    "known": "Nothing read in R5490. Its former sibling R5493 is in targets/capituli1520/.",
    "open": "R5490: transcription and key; test the R5493 key (key sheet R5311, cart. 1597 no. 11) on it first.",
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-17",
+   "outcome": "read (targets/sforza1496_r5490, PR #5357)"
   },
   {
    "id": 2638,
@@ -104931,7 +104938,8 @@
    "solvability": 1,
    "difficulty": 5,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: the system is unconfirmed in this score and the series offers little material for comparison."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: the system is unconfirmed in this score and the series offers little material for comparison.",
+   "outcome": "Key recovered from ciphertext-only (Vigenère, BDEDE), read in part, 21 of 27 words: Andrew Sabo, issue #5456, 30 Dec 2026. targets/devonport1915."
   },
   {
    "id": 3517,
@@ -147375,7 +147383,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "read (targets/lizaso1937/vandergalien_2026-12, issue #5428)"
   },
   {
    "id": 4570,
@@ -203418,7 +203427,7 @@
    "counted": true,
    "year": 1914,
    "date": "9 June 1914",
-   "title": "Munich to Bern postcard to Vera Dosch, unread cipher lines",
+   "title": "Munich to Bern postcard to Vera Dosch",
    "correspondents": "Unidentified sender → Vera Dosch",
    "place": "Munich → Bern",
    "region": "Central Europe",
@@ -203481,7 +203490,8 @@
    "language": "German (expected)",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "Solved in public on 20 May 2022 (comments on Klaus Schmeh's blog: Armin Krauss, Norbert, Thomas); full text, key and translation in targets/munichpostcard1914."
   },
   {
    "id": 5476,
@@ -210687,7 +210697,8 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read (targets/figaro1876lili, PR #5425)"
   },
   {
    "id": 5619,
@@ -210757,7 +210768,8 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read (targets/figaro1876lili, PR #5425)"
   },
   {
    "id": 5620,
@@ -210901,7 +210913,8 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read (targets/figaro1876lili, PR #5425)"
   },
   {
    "id": 5623,
@@ -227067,7 +227080,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: decoded, not read (targets/figaro1896v, PR #5166)"
   },
   {
    "id": 6016,
@@ -238258,7 +238272,7 @@
    "region": "Germany",
    "period": "1901-1950",
    "shelfmark": "German Army message collection, 1941 traffic, Spruch Nr. 53 incoming, RXPSB",
-   "folio_note": "The original and challenge header give 114 letters including the Kenngruppe. The December status pages differ in their legacy figure. Some pencil groups are damaged or incomplete. The form records reception at 11:26 and header time 10:20.",
+   "folio_note": "The original and challenge header give 114 letters including the Kenngruppe. The December status pages differ in their legacy figure. Some pencil groups are damaged or incomplete. The form records reception at 11:26 and header time 10:20. Bryce Adams (issue #5215, 30 Dec 2026; not checked by us) reads the third letter of group 16 as d (XHDRQ, not XHXRQ), counts 107 body boxes with two dots against the 114 of the header, and finds no German in his searches with the published 1941 keys, a bombe and blind sweeps; see research/enigma_attempts_2026-12/.",
    "cls": "A",
    "status": "Original scan visually verified. Published status and targeted searches found no exact decipherment.",
    "why": "An original radio form preserves a distinct wartime cipher payload from the Eastern Front.",
@@ -256858,7 +256872,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: deciphered in part (targets/lutovinov1921no406, issue #5205)"
   },
   {
    "id": 6539,
@@ -256931,7 +256946,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: deciphered in part (targets/lutovinov1921no370, issue #5206)"
   },
   {
    "id": 6545,
@@ -284393,7 +284409,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: deciphered in part (targets/sevastopol1922no173, PR #5371)"
   },
   {
    "id": 6964,
@@ -285074,18 +285091,18 @@
    "id": 6974,
    "counted": true,
    "year": 1920,
-   "date": "13–14 December 1920 (year inferred)",
+   "date": "13–14 November 1920 (year inferred)",
    "title": "Lwów relay 2495, station intercept 1416",
    "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.664 part 1, PDF pp. 88–90, Lwów relay 2495",
-   "correspondents": "Intercept labelled ACH, NAK and RUES; Lwów monitoring station → Polish Cipher Section",
+   "correspondents": "Intercept labelled ACH, BAK and RUES; Lwów monitoring station → Polish Cipher Section",
    "place": "Lwów relay, Poland",
    "language": "Unknown, probably Russian",
    "region": "Central Europe",
    "period": "1901-1950",
    "source": "Wojskowe Biuro Historyczne / Centralne Archiwum Wojskowe, original station copy",
-   "folio_note": "Three numbered strips-on-forms sheets, PDF pp. 88–90, ink folios 87–89. Lwów handoff 2495 on 14 December, station intercept 1416 on day 13 at 19:00.",
+   "folio_note": "Three numbered strips-on-forms sheets, PDF pp. 88–90, ink folios 87–89. Lwów handoff 2495 on 14 November, station intercept 1416 on day 13 at 19:00.",
    "cls": "C",
-   "status": "No continuous reading was found in the reviewed first two parts or in searches by relay and exact group anchors. Nearby worked Kawalerja messages have other numbers and bodies. The filing sequence suggests December 1920; the year is inferred.",
+   "status": "No continuous reading was found in the reviewed first two parts or in searches by relay and exact group anchors. Nearby worked Kawalerja messages have other numbers and bodies. The strip has 14/11 and a pencil note 14/XI, and the operator Winiarski also signs catalogue 12096 of 12 November (Tarruck Wheeler, issue #5252, 30 Dec 2026; his reading, not seen again on the scan). The year is inferred.",
    "why": "A distinct three-sheet intercepted transmission with intact service identifiers.",
    "importance": 2,
    "solvability": 3,
@@ -285113,7 +285130,7 @@
     "seen": {
      "kind": "scan",
      "where": "https://web.archive.org/web/20200703173143id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_1.pdf#page=88",
-     "extent": "Three numbered strips-on-forms sheets, PDF pp. 88–90, ink folios 87–89. Lwów handoff 2495 on 14 December, station intercept 1416 on day 13 at 19:00.",
+     "extent": "Three numbered strips-on-forms sheets, PDF pp. 88–90, ink folios 87–89. Lwów handoff 2495 on 14 November, station intercept 1416 on day 13 at 19:00.",
      "cipher": "Typed numeric body, generally six digits per group. Opening includes 019145 097079 031112 052009. Closing includes 096098 036115 027068 146000 before the radio service footer."
     },
     "prior_art": {
@@ -290976,7 +290993,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "read elsewhere: the Polish Cipher Bureau read it on 28 June 1920 (targets/glaz1920, PR #5427)"
   },
   {
    "id": 7069,
@@ -293180,7 +293198,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "Read (5 of 5 cipher words) with the archive key sheet R. Domínguez (CEHM CMXV.16.1557.1); targets/madero1911 (Brice Dudout, PR #1654)."
   },
   {
    "id": 7103,
@@ -293249,7 +293268,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "Read in part (27 of 38 cipher words) with the archive key sheet R. Domínguez (CEHM CMXV.16.1557.1); targets/madero1911 (Brice Dudout, PR #1654; the same table found again without the sheet by Bryce Adams, issue #5261)."
   },
   {
    "id": 7104,
@@ -293396,7 +293416,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "Decoded, not read, with the archive card Clave G.A.; targets/mccarty1911/dudout_7105 (Brice Dudout, PR #1654)."
   },
   {
    "id": 7106,
@@ -294355,7 +294376,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: not read (targets/goto1918, PR #5194)"
   },
   {
    "id": 7142,
@@ -300499,9 +300521,9 @@
    "id": 7266,
    "counted": true,
    "year": 1903,
-   "date": "1903-10-16",
+   "date": "1903-09-16",
    "period": "1901-1950",
-   "title": "Alphanumeric code on Le Train de Plaisir postcard to Marguerite at Chabeuil, 16 October 1903",
+   "title": "Alphanumeric code on Le Train de Plaisir postcard to Marguerite at Chabeuil, 16 September 1903",
    "correspondents": "Unidentified sender → Mlle Marguerite, transcribed as Duquennoy by the seller",
    "place": "Die → Château de Chabeuil, Drôme, France",
    "language": "German for clear portions; ciphertext language uncertain",
@@ -300509,7 +300531,7 @@
    "shelfmark": "Private original, Willhaben listing 2092137883; A. Bergeret, Le Train de Plaisir no. 3, Beware of Pickpockets",
    "source": "Original Bergeret picture postcard publicly photographed in a private sale",
    "folio_note": "One mailed postcard. The cipher clusters are at the top and bottom of the picture side.",
-   "why": "The picture face has handwritten groups of letters and numbers divided by periods or gaps, in separate clusters above and below the picture. The lower-left block includes a run visually resembling X.2.8.D.2, followed by D.3.9. Nearby writing is in clear German Kurrent. The back shows Die and Chabeuil postmarks with 16 and 17 day marks and the 03 year indication.",
+   "why": "The picture face has handwritten groups of letters and numbers divided by periods or gaps, in separate clusters above and below the picture. The lower-left block includes a run visually resembling X.2.8.D.2, followed by D.3.9. Nearby writing is in clear German Kurrent. The back shows postmarks of Die (16 September 1903) and Chabeuil (17 September 1903); the month reads SEP on the photograph (corrected on 30 December 2026, issue #5253, Tarruck Wheeler).",
    "verify": "Transcribe the dot-separated groups and compare their structure with contemporary private number ciphers. Distinguish the running Kurrent from the encrypted groups before testing a key.",
    "links": [
     {
@@ -301029,7 +301051,8 @@
    },
    "hunt_lane": "backlog_b",
    "repository": "print",
-   "repository_fixed": true
+   "repository_fixed": true,
+   "outcome": "attempted, open: decoded, not read, in the clave de Dallas (targets/dallas1911/wheeler_2026-12, issue #5407)"
   },
   {
    "id": 7282,
@@ -392234,7 +392257,8 @@
    "repository": "print",
    "scored": "vetted",
    "known": "A contemporary Russian interlinear reading of the same message is reported on relay 2378, CAW, Division II NDWP, I.301.8.664 part 1 PDF p. 52 (it shares 3270, 046356 168274 136671 147247, 1801/op and Station 14 at 20:15); the Polish translation on p. 51 renders 1801/op on ratifications with Finland. Pointer from issue #2328, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the pages were not opened here. Not transcribed or read here.",
-   "open": "The Russian lines are not transcribed; reading them against the groups of 665/1 p. 73, or recovering the key from them, is open. No blocker recorded: the PDFs are online."
+   "open": "The Russian lines are not transcribed; reading them against the groups of 665/1 p. 73, or recovering the key from them, is open. No blocker recorded: the PDFs are online.",
+   "outcome": "read (targets/kawalerja1920, issue #5420)"
   },
   {
    "id": 8533,
@@ -454922,7 +454946,7 @@
    },
    "repository": "print",
    "scored": "vetted",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
+   "outcome": "read in part (targets/rezkij1920, issue #5429)",
    "note": "Read on George Lasry's WWI Cipher Repository (his list of 30 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
   },
   {
@@ -457541,12 +457565,12 @@
    },
    "repository": "print",
    "scored": "vetted",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
+   "outcome": "read elsewhere: a contemporary decryption on record, Polish Cipher Bureau translation no. 1369 of 24 January 1921 (CAW-WBH I.301.8.632/8 p. 53); a modern reading by George Lasry (ww1ciphers.com/m/15687); decoded in part here (targets/kaspij1921no20)",
    "note": "Read on George Lasry's WWI Cipher Repository (his list of 30 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
   },
   {
    "id": 9565,
-   "outcome": "attempted, open: deciphered in part (targets/dubinushka1920)",
+   "outcome": "read elsewhere: a contemporary decryption on record, CAW-WBH I.301.8.632/9 p. 26 (targets/dubinushka1920, issues #3617 and #5400)",
    "counted": true,
    "year": 1920,
    "date": "28 December 1920 (year inferred)",
@@ -463166,7 +463190,7 @@
    "shelfmark": "The Standard (London), 16 July 1879, p. 1, £10,000 series, Initial appeal",
    "folio_note": "Dated notice 1 in the Cipherbrain transcription, 16 July 1879. Locator APCWMBJGBJHKRCRCWRA.",
    "cls": "C",
-   "status": "The four separated runs precede references to two June announcements. Group the July and August rearrangements and September corrections here. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for APCWMBJGBJHKRCRCWRA on 16 July 1879 turned up in the checked indexes or searches. The print issue was compared by Andrew Sabo (issue #4204, 26 Dec 2026): the letters agree with the transcription; the book was not compared. Structure found by Andrew Sabo with Claude (same issue), counted again here on Schmeh's transcription; not a reading: most long strings of the series are lists in one of two fixed frames. Frame 1 is head + WMB + list (19 strings). Frame 2 is list + RTTPEF or RFTPEF + M + tail (45 strings, 4 more with one letter missing or changed); the tail is mostly APC or GSPWC, and APC and MF stand also as heads of frame 1. The items change places between printings (GHHHRRRWWPPBB, WGWPPBBHHHRRR), as in a list and not in running text. This covers entries 10596 to 10603, not 10604 to 10606. The meaning of the letters is open. Newspaper title from Andrew Sabo's notes of the page in Gale's British Library Newspapers (issue #4204); the masthead is not on the saved crop.",
+   "status": "The four separated runs precede references to two June announcements. Group the July and August rearrangements and September corrections here. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for APCWMBJGBJHKRCRCWRA on 16 July 1879 turned up in the checked indexes or searches. The print issue was compared by Andrew Sabo (issue #4204, 26 Dec 2026): the letters agree with the transcription; the book was not compared. Structure found by Andrew Sabo with Claude (same issue), counted again here on Schmeh's transcription; not a reading: most long strings of the series are lists in one of two fixed frames. Frame 1 is head + WMB + list (19 strings). Frame 2 is list + RTTPEF or RFTPEF + M + tail (45 strings, 4 more with one letter missing or changed); the tail is mostly APC or GSPWC, and APC and MF stand also as heads of frame 1. The items change places between printings (GHHHRRRWWPPBB, WGWPPBBHHHRRR), as in a list and not in running text. This covers entries 10596 to 10603, not 10604 to 10606. The meaning of the letters is open. Newspaper title from Andrew Sabo's notes of the page in Gale's British Library Newspapers (issue #4204); the masthead is not on the saved crop. More notices and a proposal (Tarruck Wheeler with an AI model, issue #5360, 30 Dec 2026): 22 more notices of October 1879 to January 1880 with their letters, dates of 40 more, and corrections to six strings; the scans are behind a subscription and were not seen by us. The 22 main strings all have one pattern: JGB, then JHKRCRC or JRCHKRC, then WRAWGETFHESBJHB, a changing part (JDC, HL, HMC, AAC or nothing), then RTTPEFMAPC (checked here by script). Proposal: RTTPEFM and RFTPEFM are the first letters of Received Ten (Five) Thousand Pounds Each For Murdering, WMB is Was Murdered By, and APC is Albert, Prince Consort. Counted here on Schmeh's transcription alone, the letters follow the printed sum in all 30 main strings that have them: TT with 10,000 and 20,000 pounds, FT with 5,000 and 50,000, FHT with 500,000. So Thousand Pounds is well supported; the other words and the names are a guess, and the lists of initials are unread. These are claims of the advertiser, not facts.",
    "why": "Checked APCWMBJGBJHKRCRCWRA in project records and issues without finding another entry. The four separated runs precede references to two June announcements. Group the July and August rearrangements and September corrections here.",
    "importance": 2,
    "solvability": 2,
@@ -463245,23 +463269,23 @@
    "counted": true,
    "year": 1879,
    "date": "1879-10-22",
-   "title": "Evening Standard, attempt on life notice, 1879-10-22",
+   "title": "The Standard, attempt on life notice, 1879-10-22",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 22 October 1879, £10,000 series, Attempt on life",
+   "shelfmark": "The Standard (London), 22 October 1879, £10,000 series, Attempt on life",
    "folio_note": "Dated notice 6 in the Cipherbrain transcription, 22 October 1879. Locator LCWMBMEMBMEM.",
    "cls": "C",
-   "status": "A new question dominated by alternating M and E follows the recurring head. Hold the short November replacement with this entry. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for LCWMBMEMBMEM on 22 October 1879 turned up in the checked indexes or searches. The book and print issue need comparison.",
+   "status": "A new question dominated by alternating M and E follows the recurring head. Hold the short November replacement with this entry. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for LCWMBMEMBMEM on 22 October 1879 turned up in the checked indexes or searches. The book and print issue need comparison. The print of 22 October has JGBJHKRCRCWRAWGETFHESBJHBJDCRTTPEFMAPC as its main string, not the ...BFJRRTT... of the transcription (Tarruck Wheeler, issue #5360, read by an AI model; not seen by us).",
    "why": "Checked LCWMBMEMBMEM in project records and issues without finding another entry. A new question dominated by alternating M and E follows the recurring head. Hold the short November replacement with this entry.",
    "importance": 2,
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 22 October 1879, £10,000 series, Attempt on life, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 22 October 1879, £10,000 series, Attempt on life, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463292,7 +463316,7 @@
     "duplicates": "Checked LCWMBMEMBMEM in project records and issues without finding another entry. A new question dominated by alternating M and E follows the recurring head. Hold the short November replacement with this entry.",
     "searches": [
      {
-      "query": "Evening Standard (London), 22 October 1879, £10,000 series, Attempt on life",
+      "query": "The Standard (London), 22 October 1879, £10,000 series, Attempt on life",
       "result": "A new question dominated by alternating M and E follows the recurring head. Hold the short November replacement with this entry. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -463333,23 +463357,23 @@
    "counted": true,
    "year": 1880,
    "date": "1880-01-09",
-   "title": "Evening Standard, cellar and porter notice, 1880-01-09",
+   "title": "The Standard, cellar and porter notice, 1880-01-09",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 9 January 1880, £10,000 series, Cellar and porter",
+   "shelfmark": "The Standard (London), 9 January 1880, £10,000 series, Cellar and porter",
    "folio_note": "Dated notice 9 in the Cipherbrain transcription, 9 January 1880. Locator GKRRTSJHMARTRFTPEFMGSP.",
    "cls": "C",
-   "status": "The added question between the July reference and the porter number introduces the MARTR sequence. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for GKRRTSJHMARTRFTPEFMGSP on 9 January 1880 turned up in the checked indexes or searches. The book and print issue need comparison.",
+   "status": "The added question between the July reference and the porter number introduces the MARTR sequence. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for GKRRTSJHMARTRFTPEFMGSP on 9 January 1880 turned up in the checked indexes or searches. The book and print issue need comparison. The print of 9 January 1880 has ...HBJDCRTTPEFMAPC, not ...HBJDCKTT... as in the transcription (Tarruck Wheeler, issue #5360, read by an AI model; not seen by us).",
    "why": "Checked GKRRTSJHMARTRFTPEFMGSP in project records and issues without finding another entry. The added question between the July reference and the porter number introduces the MARTR sequence.",
    "importance": 2,
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 9 January 1880, £10,000 series, Cellar and porter, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 9 January 1880, £10,000 series, Cellar and porter, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463380,7 +463404,7 @@
     "duplicates": "Checked GKRRTSJHMARTRFTPEFMGSP in project records and issues without finding another entry. The added question between the July reference and the porter number introduces the MARTR sequence.",
     "searches": [
      {
-      "query": "Evening Standard (London), 9 January 1880, £10,000 series, Cellar and porter",
+      "query": "The Standard (London), 9 January 1880, £10,000 series, Cellar and porter",
       "result": "The added question between the July reference and the porter number introduces the MARTR sequence. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -463421,13 +463445,13 @@
    "counted": true,
    "year": 1880,
    "date": "1880-01-22",
-   "title": "Evening Standard, second question notice, 1880-01-22",
+   "title": "The Standard, second question notice, 1880-01-22",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 22 January 1880, £10,000 series, Second question",
+   "shelfmark": "The Standard (London), 22 January 1880, £10,000 series, Second question",
    "folio_note": "Dated notice 10 in the Cipherbrain transcription, 22 January 1880. Locator JGHKDCRRCWRGETASTGJPAHEJMRAH.",
    "cls": "C",
    "status": "The long second sequence contains GETAST and a changed middle. Group the later isolated porter versions here, including the repeated March date. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for JGHKDCRRCWRGETASTGJPAHEJMRAH on 22 January 1880 turned up in the checked indexes or searches. The book and print issue need comparison.",
@@ -463436,8 +463460,8 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 22 January 1880, £10,000 series, Second question, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 22 January 1880, £10,000 series, Second question, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463468,7 +463492,7 @@
     "duplicates": "Checked JGHKDCRRCWRGETASTGJPAHEJMRAH in project records and issues without finding another entry. The long second sequence contains GETAST and a changed middle. Group the later isolated porter versions here, including the repeated March date.",
     "searches": [
      {
-      "query": "Evening Standard (London), 22 January 1880, £10,000 series, Second question",
+      "query": "The Standard (London), 22 January 1880, £10,000 series, Second question",
       "result": "The long second sequence contains GETAST and a changed middle. Group the later isolated porter versions here, including the repeated March date. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -463509,13 +463533,13 @@
    "counted": true,
    "year": 1880,
    "date": "1880-02-16",
-   "title": "Evening Standard, multiple questions notice, 1880-02-16",
+   "title": "The Standard, multiple questions notice, 1880-02-16",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 16 February 1880, £10,000 series, Multiple questions",
+   "shelfmark": "The Standard (London), 16 February 1880, £10,000 series, Multiple questions",
    "folio_note": "Dated notice 13 in the Cipherbrain transcription, 16 February 1880. Locator JMRTWIKBWMBGJK.",
    "cls": "C",
    "status": "Several questions share a WMBGJK ending and alternate with short responses. Treat the February 18 rearrangement as a variant. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for JMRTWIKBWMBGJK on 16 February 1880 turned up in the checked indexes or searches. The book and print issue need comparison.",
@@ -463524,8 +463548,8 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 16 February 1880, £10,000 series, Multiple questions, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 16 February 1880, £10,000 series, Multiple questions, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463556,7 +463580,7 @@
     "duplicates": "Checked JMRTWIKBWMBGJK in project records and issues without finding another entry. Several questions share a WMBGJK ending and alternate with short responses. Treat the February 18 rearrangement as a variant.",
     "searches": [
      {
-      "query": "Evening Standard (London), 16 February 1880, £10,000 series, Multiple questions",
+      "query": "The Standard (London), 16 February 1880, £10,000 series, Multiple questions",
       "result": "Several questions share a WMBGJK ending and alternate with short responses. Treat the February 18 rearrangement as a variant. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -463597,13 +463621,13 @@
    "counted": true,
    "year": 1880,
    "date": "1880-02-23",
-   "title": "Evening Standard, short interrogatives notice, 1880-02-23",
+   "title": "The Standard, short interrogatives notice, 1880-02-23",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 23 February 1880, £10,000 series, Short interrogatives",
+   "shelfmark": "The Standard (London), 23 February 1880, £10,000 series, Short interrogatives",
    "folio_note": "Dated notice 17 in the Cipherbrain transcription, 23 February 1880. Locator JGWMBGBWPCYL.",
    "cls": "C",
    "status": "New short groups after the cellar reference include a distinctive CYL ending. The final porter passage already occurs in the series. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for JGWMBGBWPCYL on 23 February 1880 turned up in the checked indexes or searches. The book and print issue need comparison.",
@@ -463612,8 +463636,8 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 23 February 1880, £10,000 series, Short interrogatives, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 23 February 1880, £10,000 series, Short interrogatives, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463644,7 +463668,7 @@
     "duplicates": "Checked JGWMBGBWPCYL in project records and issues without finding another entry. New short groups after the cellar reference include a distinctive CYL ending. The final porter passage already occurs in the series.",
     "searches": [
      {
-      "query": "Evening Standard (London), 23 February 1880, £10,000 series, Short interrogatives",
+      "query": "The Standard (London), 23 February 1880, £10,000 series, Short interrogatives",
       "result": "New short groups after the cellar reference include a distinctive CYL ending. The final porter passage already occurs in the series. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -463685,13 +463709,13 @@
    "counted": true,
    "year": 1880,
    "date": "1880-05-19",
-   "title": "Evening Standard, twenty thousand notice, 1880-05-19",
+   "title": "The Standard, twenty thousand notice, 1880-05-19",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 19 May 1880, £10,000 series, Twenty thousand",
+   "shelfmark": "The Standard (London), 19 May 1880, £10,000 series, Twenty thousand",
    "folio_note": "Dated notice 28 in the Cipherbrain transcription, 19 May 1880. Locator GDCLWWPPRRHHBBRTTPEFMAPC.",
    "cls": "C",
    "status": "Five doubled letters in succession distinguish the new head. Group May 21 with it. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for GDCLWWPPRRHHBBRTTPEFMAPC on 19 May 1880 turned up in the checked indexes or searches. The book and print issue need comparison.",
@@ -463700,8 +463724,8 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 19 May 1880, £10,000 series, Twenty thousand, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 19 May 1880, £10,000 series, Twenty thousand, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463732,7 +463756,7 @@
     "duplicates": "Checked GDCLWWPPRRHHBBRTTPEFMAPC in project records and issues without finding another entry. Five doubled letters in succession distinguish the new head. Group May 21 with it.",
     "searches": [
      {
-      "query": "Evening Standard (London), 19 May 1880, £10,000 series, Twenty thousand",
+      "query": "The Standard (London), 19 May 1880, £10,000 series, Twenty thousand",
       "result": "Five doubled letters in succession distinguish the new head. Group May 21 with it. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -463773,13 +463797,13 @@
    "counted": true,
    "year": 1880,
    "date": "1880-05-24",
-   "title": "Evening Standard, fifty thousand notice, 1880-05-24",
+   "title": "The Standard, fifty thousand notice, 1880-05-24",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 24 May 1880, £10,000 series, Fifty thousand",
+   "shelfmark": "The Standard (London), 24 May 1880, £10,000 series, Fifty thousand",
    "folio_note": "Dated notice 30 in the Cipherbrain transcription, 24 May 1880. Locator GCLRRRHHHWWPPBBRFTPEFMAPC.",
    "cls": "C",
    "status": "Two triple runs precede doubled groups. Keep later permutations through June 22 together. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for GCLRRRHHHWWPPBBRFTPEFMAPC on 24 May 1880 turned up in the checked indexes or searches. The book and print issue need comparison.",
@@ -463788,8 +463812,8 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 24 May 1880, £10,000 series, Fifty thousand, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 24 May 1880, £10,000 series, Fifty thousand, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463820,7 +463844,7 @@
     "duplicates": "Checked GCLRRRHHHWWPPBBRFTPEFMAPC in project records and issues without finding another entry. Two triple runs precede doubled groups. Keep later permutations through June 22 together.",
     "searches": [
      {
-      "query": "Evening Standard (London), 24 May 1880, £10,000 series, Fifty thousand",
+      "query": "The Standard (London), 24 May 1880, £10,000 series, Fifty thousand",
       "result": "Two triple runs precede doubled groups. Keep later permutations through June 22 together. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -463861,13 +463885,13 @@
    "counted": true,
    "year": 1880,
    "date": "1880-12-27",
-   "title": "Evening Standard, december return notice, 1880-12-27",
+   "title": "The Standard, december return notice, 1880-12-27",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 27 December 1880, £10,000 series, December return",
+   "shelfmark": "The Standard (London), 27 December 1880, £10,000 series, December return",
    "folio_note": "Dated notice 35 in the Cipherbrain transcription, 27 December 1880. Locator LFEECEHLEHLTEEEFJRCSRWHUDCUWW.",
    "cls": "C",
    "status": "An extended passage after the familiar header contains a triple E and a long final run with previously unseen material. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for LFEECEHLEHLTEEEFJRCSRWHUDCUWW on 27 December 1880 turned up in the checked indexes or searches. The book and print issue need comparison.",
@@ -463876,8 +463900,8 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 27 December 1880, £10,000 series, December return, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 27 December 1880, £10,000 series, December return, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463908,7 +463932,7 @@
     "duplicates": "Checked LFEECEHLEHLTEEEFJRCSRWHUDCUWW in project records and issues without finding another entry. An extended passage after the familiar header contains a triple E and a long final run with previously unseen material.",
     "searches": [
      {
-      "query": "Evening Standard (London), 27 December 1880, £10,000 series, December return",
+      "query": "The Standard (London), 27 December 1880, £10,000 series, December return",
       "result": "An extended passage after the familiar header contains a triple E and a long final run with previously unseen material. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -463949,13 +463973,13 @@
    "counted": true,
    "year": 1881,
    "date": "1881-01-01",
-   "title": "Evening Standard, half million notice, 1881-01-01",
+   "title": "The Standard, half million notice, 1881-01-01",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 1 January 1881, £10,000 series, Half million",
+   "shelfmark": "The Standard (London), 1 January 1881, £10,000 series, Half million",
    "folio_note": "Dated notice 36 in the Cipherbrain transcription, 1 January 1881. Locator ASELIRFHTPFMFDM.",
    "cls": "C",
    "status": "A sequence of related ASEL openings replaces the previous header. A short tail echoes the December ending. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for ASELIRFHTPFMFDM on 1 January 1881 turned up in the checked indexes or searches. The book and print issue need comparison.",
@@ -463964,8 +463988,8 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 1 January 1881, £10,000 series, Half million, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 1 January 1881, £10,000 series, Half million, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -463996,7 +464020,7 @@
     "duplicates": "Checked ASELIRFHTPFMFDM in project records and issues without finding another entry. A sequence of related ASEL openings replaces the previous header. A short tail echoes the December ending.",
     "searches": [
      {
-      "query": "Evening Standard (London), 1 January 1881, £10,000 series, Half million",
+      "query": "The Standard (London), 1 January 1881, £10,000 series, Half million",
       "result": "A sequence of related ASEL openings replaces the previous header. A short tail echoes the December ending. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -464037,13 +464061,13 @@
    "counted": true,
    "year": 1881,
    "date": "1881-04-09",
-   "title": "Evening Standard, ten million notice, 1881-04-09",
+   "title": "The Standard, ten million notice, 1881-04-09",
    "correspondents": "Anonymous advertiser and unknown recipient",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "Evening Standard (London), 9 April 1881, £10,000 series, Ten million",
+   "shelfmark": "The Standard (London), 9 April 1881, £10,000 series, Ten million",
    "folio_note": "Dated notice 39 in the Cipherbrain transcription, 9 April 1881. Locator REFRAISJAMOLLACQINTMHISWAMA.",
    "cls": "C",
    "status": "A single long question follows a much larger amount. It lacks the masks used in the two April notices with a published joint reading. The reading of the encoded portion remains uncertain. The source is a secondary transcription. Schmeh cites Jean Palmer, The Agony Column Codes & Ciphers. No published reading for REFRAISJAMOLLACQINTMHISWAMA on 9 April 1881 turned up in the checked indexes or searches. The book and print issue need comparison.",
@@ -464052,8 +464076,8 @@
    "solvability": 2,
    "difficulty": 3,
    "score_note": "Repeated groups allow comparison. Private initials and transcription errors may obscure the system.",
-   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. Check the title at the head of the page: 10596 of the same series is in The Standard, not the Evening Standard.",
-   "source": "Evening Standard (London), 9 April 1881, £10,000 series, Ten million, transcribed by Klaus Schmeh after Jean Palmer",
+   "verify": "Check the printed date, line divisions and letter groups against Palmer and the newspaper. Compare the shared passages before testing a reading. The masthead of the page has The Standard (read by Tarruck Wheeler with an AI model on the Findmypast scans, issue #5360; not seen by us).",
+   "source": "The Standard (London), 9 April 1881, £10,000 series, Ten million, transcribed by Klaus Schmeh after Jean Palmer",
    "links": [
     {
      "label": "Cipherbrain transcription and discussion",
@@ -464084,7 +464108,7 @@
     "duplicates": "Checked REFRAISJAMOLLACQINTMHISWAMA in project records and issues without finding another entry. A single long question follows a much larger amount. It lacks the masks used in the two April notices with a published joint reading.",
     "searches": [
      {
-      "query": "Evening Standard (London), 9 April 1881, £10,000 series, Ten million",
+      "query": "The Standard (London), 9 April 1881, £10,000 series, Ten million",
       "result": "A single long question follows a much larger amount. It lacks the masks used in the two April notices with a published joint reading. The reading of the encoded portion remains uncertain. The source is a secondary transcription."
      },
      {
@@ -501298,7 +501322,8 @@
       "result": "The 1920-10-19 search in Soviet Foreign Policy Documents III and Soviet–German Relations II did not identify a published text for 243 with 58466."
      }
     ]
-   }
+   },
+   "outcome": "attempted, open: decoded, not read (targets/chicherin1920no243, PR #5204)"
   },
   {
    "id": 11185,
@@ -512627,7 +512652,7 @@
     ]
    },
    "hunt_lane": "cehm",
-   "outcome": "attempted, open: decoded, not read (targets/ibarra1922, PR #3239)",
+   "outcome": "read (targets/ibarra1922, issue #5410)",
    "known": "All 37 numbers transcribed and compared with the scan; a proposed table gives 3 of 6 words sure (Brice Dudout, 22 Dec 2026). Not the key of leon1922, felicista1922, servin1923 or mina1922.",
    "open": "A second text in the same key; the table has more values than the text can prove."
   },
@@ -512776,7 +512801,8 @@
      }
     ]
    },
-   "hunt_lane": "cehm"
+   "hunt_lane": "cehm",
+   "outcome": "read (targets/dominguez1915, issue #5472)"
   },
   {
    "id": 11453,
@@ -529613,7 +529639,8 @@
     ]
    },
    "hunt_lane": "latam_spain2",
-   "repository": "fapecft"
+   "repository": "fapecft",
+   "outcome": "attempted, open: read in part (targets/martinez1920, PR #3164)"
   },
   {
    "id": 11829,
@@ -534206,7 +534233,8 @@
    },
    "hunt_lane": "print",
    "repository": "print",
-   "repository_fixed": true
+   "repository_fixed": true,
+   "outcome": "attempted, open: deciphered in part (targets/valcke1601, PR #5185)"
   },
   {
    "id": 11925,
@@ -538001,7 +538029,7 @@
    "importance": 5,
    "solvability": 5,
    "difficulty": 3,
-   "status": "Images on the Biblioteca Digital Hispánica (images 238-240). Read in part (287 of 363 words): first key by Carlos Ortega (issue #3963); Andrew Sabo found that it is Philip IV's royal cipher of 1624-25, Brice Dudout's K8 (issue #4449); targets/coloma1624. The printed description says: \"33. Carta del embajador de España en Inglaterra al Conde Duque de Olivares, cifrada en gran parte. Londres, 2 julio 1624 (ff. 235-236v).\". No decipherment is mentioned there.",
+   "status": "Images on the Biblioteca Digital Hispánica (images 238-240). Read in part (290 of 363 words): first key by Carlos Ortega (issue #3963); Andrew Sabo found that it is Philip IV's royal cipher of 1624-25, Brice Dudout's K8 (issue #4449); two more values by Stuart Hind (issue #5314); targets/coloma1624. The printed description says: \"33. Carta del embajador de España en Inglaterra al Conde Duque de Olivares, cifrada en gran parte. Londres, 2 julio 1624 (ff. 235-236v).\". No decipherment is mentioned there.",
    "why": "The Spanish match had just collapsed and Mansfeld was raising men in England.",
    "score_note": "Scored from the printed description; the length of the cipher is not known unless stated.",
    "verify": "Order fols. 235-236v. If it is Coloma's, compare the 1622 cipher read in this project.",
@@ -539129,7 +539157,7 @@
    "importance": 4,
    "solvability": 4,
    "difficulty": 3,
-   "status": "Unread in the file. The meaning column is blank. The Breslau diary (roll 380, ff. 21-27) was read and gives none of the four. Clear texts for two of them stand in the diary of the Mittelmeer-Division, T1022 roll 185, frames 215-216 (Tarruck Wheeler, issue #5179, 29 Dec 2026): message 34 strong, 32 possible; a match for 31 was withdrawn on 30 Dec 2026. No group value is proven (targets/breslau1916). 29 Dec 2026 (issue #5179, Tarruck Wheeler): clear texts found in the diary of the Mittelmeer-Division (T1022 roll 185, frames 215-216) for messages 34 (strong) and 32 (possible); 31 (withdrawn) and 33 have none. No group value proven. targets/breslau1916. 2 message(s) of this entry are read, in whole or in part, on The WWI Cipher Repository (George Lasry's list of 30 Dec 2026; list and credits in research/ww1ciphers_lasry_2026-12-30/by_catalogue.md): https://www.ww1ciphers.com/m/8161, https://www.ww1ciphers.com/m/8165.",
+   "status": "Unread in the file. The meaning column is blank. The Breslau diary (roll 380, ff. 21-27) was read and gives none of the four. Clear texts for two of them stand in the diary of the Mittelmeer-Division, T1022 roll 185, frames 215-216 (Tarruck Wheeler, issue #5179, 29 Dec 2026): message 34 strong, 32 possible; a match for 31 was withdrawn on 30 Dec 2026. No group value is proven (targets/breslau1916). 29 Dec 2026 (issue #5179, Tarruck Wheeler): clear texts found in the diary of the Mittelmeer-Division (T1022 roll 185, frames 215-216) for messages 34 (strong), 32 (possible) and 31 (open); 33 has none. A list of 38 words and the letter order of the code book are in targets/breslau1916 (30 Dec 2026); no message is deciphered. 2 message(s) of this entry are read, in whole or in part, on The WWI Cipher Repository (George Lasry's list of 30 Dec 2026; list and credits in research/ww1ciphers_lasry_2026-12-30/by_catalogue.md): https://www.ww1ciphers.com/m/8161, https://www.ww1ciphers.com/m/8165.",
    "why": "Messages between the stations on the day the Russian fleet chased Breslau. Many messages in the same code have their clear text in the diary.",
    "score_note": "4 messages, 46 groups. Repeated groups or parallel clear texts are at hand.",
    "verify": "Compare with the deciphered lists of the WWI Cipher Repository, which were not consulted. Reread the doubtful groups on the scans.",
@@ -542702,7 +542730,7 @@
    "region": "Germany",
    "period": "1901-1950",
    "shelfmark": "NARA, RG 242, T1022, roll 3844, frames 342 and 345 (PG 32150, telegrams to and from the naval attaché Tokyo and the Etappe Japan-China, 1941)",
-   "folio_note": "f. 342: '9. Mai 1635 bis 1641 MGZ 24 m viertstell. F.T. verstümmelt gehört', 99 groups with gaps. f. 345: 17 May, 23 groups, with the note of the signals office in Berlin: 'Es handelt sich um einen Funkspruch der auch hier gehört wurde, jedoch nicht gelöst werden konnte.' ff. 348 and 350 (Berlin, 21 May): the Tokyo reception of 365, 369 and 377 was 'zu Entstümmelung hiesiger Aufnahme benutzt'; of 399 'Aufnahme gut, hier schlechter gehört'. Texts in messages.json (nara242c-017, 018). f. 342 also has 'Vermerk MNO. Gleicher Funkspr. wurde zur selben Zeit auch von Norddeich aufgenommen und übermittelt.' f. 350 is the second copy of the 21 May answer (f. 348), with points on 351, 410.",
+   "folio_note": "f. 342: '9. Mai 1635 bis 1641 MGZ 24 m viertstell. F.T. verstümmelt gehört', 99 groups with gaps. f. 345: 17 May, 23 groups, with the note of the signals office in Berlin: 'Es handelt sich um einen Funkspruch der auch hier gehört wurde, jedoch nicht gelöst werden konnte.' ff. 348 and 350 (Berlin, 21 May): the Tokyo reception of 365, 369 and 377 was 'zu Entstümmelung hiesiger Aufnahme benutzt'; of 399 'Aufnahme gut, hier schlechter gehört'. Texts in messages.json (nara242c-017, 018). f. 342 also has 'Vermerk MNO. Gleicher Funkspr. wurde zur selben Zeit auch von Norddeich aufgenommen und übermittelt.' f. 350 is the second copy of the 21 May answer (f. 348), with points on 351, 410. Bryce Adams (issue #5215, 30 Dec 2026; not checked by us) takes the network to be the key for ships in distant waters (cruiser Orion), notes that group 6 of f. 345 has five letters (XNEIT), and found nothing in searches of all 336 wheel orders; see research/enigma_attempts_2026-12/.",
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
@@ -543868,7 +543896,8 @@
     "key_held": "SOLNZE four-figure tables C1-C4 (targets/solnze1921c1-c4); they do not read these"
    },
    "hunt_lane": "nara_other",
-   "repository": "nara"
+   "repository": "nara",
+   "outcome": "attempted, open: deciphered in part (targets/berzin1921, PR #5435)"
   },
   {
    "id": 12057,
@@ -543968,7 +543997,8 @@
    ],
    "message_count_us": 4,
    "hunt_lane": "nara_other",
-   "repository": "nara"
+   "repository": "nara",
+   "outcome": "attempted, open: deciphered in part (targets/odessa1921, PR #5366)"
   },
   {
    "id": 12058,
@@ -547122,7 +547152,8 @@
     }
    ],
    "hunt_lane": "wbh_a",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: deciphered in part (targets/sobol1921, PR #5370)"
   },
   {
    "id": 12098,
@@ -552597,7 +552628,7 @@
    },
    "hunt_lane": "wbh_c",
    "repository": "unidentified",
-   "outcome": "attempted, open: read in part (targets/moscow1920tchk)"
+   "outcome": "read elsewhere: a contemporary decryption on record, CAW-WBH I.301.8.649/6 pp. 56-57 (targets/moscow1920tchk, issues #4288 and #5398)"
   },
   {
    "id": 12167,
@@ -556189,7 +556220,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
-   "status": "Keyword МОСКВА, additives 128732/237821 (Tarruck Wheeler, issue #3606, 24 Dec 2026). Read in part, 279 of 403 words (Feng-Yi (Hamilton) Wang, PR #4140, 26 Dec 2026; targets/moskva1920). Next step: the pencil copy in 664/1 pp. 127-136.",
+   "status": "Keyword МОСКВА, additives 128732/237821 (Tarruck Wheeler, issue #3606, 24 Dec 2026). Read in part, 287 of 403 words (Feng-Yi (Hamilton) Wang, PR #4140, 26 Dec 2026; the pencil copy in 664/1 pp. 127-136 added from Tarruck Wheeler, 30 Dec 2026; targets/moskva1920).",
    "why": "Over 300 groups in one message sent in at least seven parts (the 664/1 text of about 300 groups, and parts 4-7 in 664/2), in the same network and week as the Kawalerja key that the bureau broke; the toczka markers and the part breaks give restart points for an additive attack.",
    "score_note": "Judged a separate key: the digit spread by position (first digit 1-5, third mostly 8-0-1, second and fourth almost every value) fits a pair table with a different second-digit range, and no tested additive gave a reading with the Kawalerja table. A misreading of the pencil digits could also explain part of the misfit.",
    "verify": "Transcribe all ten half-sheets, split at tok and '=', and solve the per-position additive and the pair table jointly.",
@@ -574567,8 +574598,8 @@
    "shelfmark": "Paris, Louvre, N 2406 (four fragments, A-D)",
    "folio_note": "Fragments A-D, CRAI 15 (1871), pl. II (drawn facsimile). 179 signs, 29 kinds.",
    "cls": "B",
-   "status": "Transcribed twice (178 of 183 places agree) and tested as a letter cipher in Sahidic, Bohairic and Greek without result: targets/louvre2406.",
-   "why": "Seventh-century writing in unknown signs, unread since 1871",
+   "status": "Key found by Tarruck Wheeler (issue #5354, 30 Dec 2026): the plate of 1871 is upside down, the text is Sahidic. Decoded, not read: about 12 of 49 words exact. Needs a Coptologist and a photograph: targets/louvre2406.",
+   "why": "Seventh-century Coptic in secret signs; the key is found, the reading needs a Coptologist",
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
@@ -574734,7 +574765,8 @@
     ]
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "read (targets/aduana1917, issue #5471)"
   },
   {
    "id": 12991,
@@ -575864,7 +575896,8 @@
     "key_held": "Key recovered here from the ciphertext and its clear words, 23 Dec 2026; no earlier reading is known to us. Draft reading, not written up: Cortina, 1 March 1869: “no haciéndolo mismo con toda [la c]olumna porque me queda descubierto el ca[ñ]ón del diablo …”; López, 15 May: “porque recibió noticia de que en el Cojo estaban cuatrocientos de los sublevados”. About eight pages are decoded; the rest use the same values."
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: deciphered in part (targets/escobedo1869div3b, PR #5276)"
   },
   {
    "id": 13040,
@@ -577071,7 +577104,8 @@
     "key_held": "Key recovered here from the ciphertext and its clear words, 23 Dec 2026; no earlier reading is known to us. Draft reading, not written up: “колосальное количество огнеприпасов и взрывчатых веществ”; “взрывчатые вещества разлагаются и угрожают самовозгоранием”; “чрезвычайные полномочия”."
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "read elsewhere: a contemporary decryption on record, CAW-WBH I.301.8.632/9 p. 34 (targets/more1920, issues #4771 and #5399)"
   },
   {
    "id": 13096,

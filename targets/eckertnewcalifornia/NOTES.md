@@ -24,7 +24,7 @@ Huntington Library, San Marino, Thomas T. Eckert Papers, ledgers of telegrams se
 ## The key
 
 The name stands in Anson Stager's register of code books (mssEC 36): James Gamble at San Francisco held "New California" (contributor).
-111 code words with a meaning: [key.tsv](key.tsv); the evidence for each word is in [key_evidence.tsv](key_evidence.tsv). By the contributor's comparison, 107 of them stand in the printed blank of Cipher Book No. 1 (mssEC 43), and words of one meaning stand side by side there. The meanings are others: the blank was filled in by hand for each issue.
+111 code words with a meaning: [key.tsv](key.tsv); the evidence for each word is in [key_evidence.tsv](key_evidence.tsv). 108 of them stand in the printed blank of Cipher Book No. 1 (mssEC 43), all but Dredge, Plato and Tankard (the blank has Tankark, by the contributor's table), and words of one meaning stand side by side there. The meanings are others: the blank was filled in by hand for each issue.
 Some code words also stand for their sound: *whelp* (4) = for, *wedge* (2) = to, *wedlock* (1) = won, *mint* (stop) = -ment. They are marked ~ in the transcription.
 
 ## A date corrected in the review
