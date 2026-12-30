@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "target": "orko1948",
+  "title": "OUN/UPA 'Orko' Youth Biographical Report in Key-Text Fraction Cipher, post-1947 (CDVR Lviv acdvr-7-1-022 & -023; avr.org.ua 8459 & 8460)",
+  "documents": [
+    {
+      "id": "avr-8459-acdvr-7-1-022",
+      "read": "read in part",
+      "shelfmark": "CDVR (Lviv), Fond 7, Opys 1, acdvr-7-1-022.pdf (avr.org.ua/viewDoc/8459, bare ciphertext; companion glossed copy acdvr-7-1-023.pdf, avr.org.ua/viewDoc/8460)",
+      "date": "post-1947 (ca. 1948-1950)",
+      "year": 1948,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "Local OUN/UPA underground reporter ('Orko', Yaniv/Yavoriv region, Lviv oblast) -> internal biographical intelligence note on 7th-grade pupil Bohdan Koliasa",
+      "language": "Ukrainian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "separate folio"
+        ],
+        "partial": false,
+        "source": "Companion archival copy CDVR acdvr-7-1-023.pdf (avr.org.ua/viewDoc/8460) carries the full period interlinear Ukrainian decipherment above every fraction word plus a clear closing sentence ('В школі найбільш цікавиться такими предметами як фізика і хімія.'); record 8459 (acdvr-7-1-022.pdf) is the bare ciphertext ('без розчитки')."
+      },
+      "length": {
+        "tokens": 116,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/8459",
+        "image_quality": "good",
+        "notes": "Transcribed ink-first from 260-DPI and 400-DPI zoomed renders of both bare copy avr.org.ua/viewDoc/8459 (116 vertical line/column fraction tokens across 28 words, 27 distinct signs) and companion copy avr.org.ua/viewDoc/8460, documenting the copyist's +1 column drift on 'д' (2/28 in 7/7 places of 8459 vs 2/29 in 6/7 places of 8460) and six ink-confirmed 1948 clerk-slip tokens across four words present in both copies."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "homophonic"
+    ],
+    "summary": "Fixed first-occurrence key-text coordinate (line/column) fraction substitution drawn from a Ukrainian nationalist text whose Line 1 begins '...не визволення Українського [народу]' (1/1=н, 1/2=е, 1/3=в, 1/4=и, 1/5=з, 1/7=о, 1/8=л, 1/12=я, 1/13=у, 1/14=к, 1/15=р, 1/16=а, 1/19=с, 1/20=ь, 1/23=г), assigning each letter almost exclusively to its earliest occurrence on lines 1-9 (with a single possible second coordinate 2/3 alongside 2/5 for 'і').",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 27,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Companion archival leaf CDVR Lviv Fond 7 Opys 1 acdvr-7-1-023.pdf (avr.org.ua/viewDoc/8460), period interlinear Ukrainian decipherment written above the fraction ciphertext.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "No person has compared this reading against the source images. Andrew Beling (ajbeling) directed the archival search and packaging.",
+    "models": [
+      "AI agents"
+    ],
+    "tools": [
+      "Python mechanical decoder (decode.py), key-replay adapter (replay.py), and 5,000-trial disjoint Ukrainian bigram permutation and split-half controls (control.py)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Located paired OUN/UPA 'Orko' cipher leaves CDVR Lviv acdvr-7-1-022.pdf (avr.org.ua/viewDoc/8459, bare ciphertext) and acdvr-7-1-023.pdf (avr.org.ua/viewDoc/8460, period interlinear decipherment).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Rendered 260-DPI and 400-DPI zoomed crops of both 8459 and 8460, transcribing all 116 fraction tokens (28 enciphered words, 27 distinct signs) ink-first and verifying all six 1948 clerk-slip tokens across four words and the 8460 copyist's 2/28 -> 2/29 drift.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching",
+        "manual reconstruction"
+      ],
+      "what": "Aligned 8459 against 8460's period interlinear plaintext, recovering all 27 fraction coordinates (20 signs with >=2 occurrences covering 109/116 = 94.0% of tokens, 7 gloss-attested singletons; 19 signs have >=2 exact non-slip hits since 3/3 has 1 exact hit plus 1 slip) and reconstructing Line 1 of the underlying Ukrainian key text ('...не визволення Українського [народу]').",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random value-permutation controls (control.py) on a strictly disjoint external 40,391-letter Ukrainian character bigram LM: all_valued z = 7.47 (0/5,000), repeat_only_ge2 z = 6.34 (0/5,000), plus true held-out split-half controls learning each half's key strictly from that half's period glosses alone (split_L1_L4_to_L5_L7: 46/49 = 93.9% exact on covered tokens, z = 4.19, 0/5,000; split_L5_L7_to_L1_L4: 44/48 = 91.7% exact on covered tokens, z = 4.15, 0/5,000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "key_evidence": "Placing the 15 recovered Line-1 coordinates back into column order reconstructs the Ukrainian phrase '...не визволення Українського [народу]' (1/1=н, 1/2=е, 1/3=в, 1/4=и, 1/5=з, 1/7=о, 1/8=л, 1/12=я, 1/13=у, 1/14=к, 1/15=р, 1/16=а, 1/19=с, 1/20=ь, 1/23=г), further corroborated by true held-out split-half bigram controls learning each half's key strictly from that half's gloss alone (z = 4.19 and z = 4.15, 0/5,000) and the period interlinear decipherment on 8460.",
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "Disjoint 40,391-letter external Ukrainian bigram LM (control.py, 5,000 trials each): all_valued (27 signs, 109 toks) z = 7.47 (0/5,000); repeat_only_ge2 (20 signs, 100 toks) z = 6.34 (0/5,000); true held-out split_L1_L4_to_L5_L7 (23 signs learned from L1-L4 glosses alone, 16 shared signs / 47 toks on L5-L7, 46/49 = 93.9% exact on covered tokens) z = 4.19 (0/5,000); true held-out split_L5_L7_to_L1_L4 (20 signs learned from L5-L7 glosses alone, 16 shared signs / 33 toks on L1-L4, 44/48 = 91.7% exact on covered tokens) z = 4.15 (0/5,000)."
+    },
+    "class": "already solved",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "All 27 line/column fraction signs (20 signs occurring >=2 times across 8459 covering 109/116 tokens = 94.0%, 7 gloss-attested singletons; 19 signs with >=2 exact non-slip hits) recovered by aligning bare ciphertext 8459 against companion interlinear decipherment 8460, corroborated by the reconstructed Line-1 key phrase '...не визволення Українського...' and 5,000-trial disjoint Ukrainian bigram controls (z = 7.47 all, z = 6.34 repeat-only, true held-out split-half z = 4.19/4.15, 0/5,000). Under strict exact-word counting without repairing the 1948 clerk's six wrong fraction tokens across four words, 24 of 28 cipher words (85.7%) and 110 of 116 units (94.8%) match mechanically; all 28 words (100.0%) are read once those four slip-bearing words are bracket-marked.",
+    "first_break": false,
+    "provenance": "contributed",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.json & decryption.txt: 24 of 28 cipher words exact mechanically (85.7%), 110 of 116 fraction units exact (94.8%), 4 words containing 6 ink-confirmed 1948 clerk-slip tokens bracket-marked (28/28 = 100.0% read incl. marked slips; 0 silent, 0 dropped, 0.0% unmarked)",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.8571,
+    "verification": [
+      "matched control",
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Four words containing six 1948 clerk-slip tokens (L3W3 1/4 for 1/1 in р-[н]; L4W2 1/14 for 1/4 in род[и]ною; L4W4 1/14 and 3/3 for 1/4 and 1/5 in в[и]ве[з]ений; L5W3 1/7 1/4 for 1/1 1/13 in повер[ну]в)",
+        "blocker": "no-key-material",
+        "detail": "Verified on 400-DPI zooms of both archival copies (8459 and 8460): the slips are in the original 1948 ink itself rather than transcription errors, and the original printed Ukrainian key booklet starting '...не визволення Українського...' has not yet been located to check whether 2/3 ('і') is a valid homophone or a slip for 2/5."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "avr-8459-acdvr-7-1-022",
+        "label": "OUN/UPA 'Orko' biographical report on pupil Bohdan Koliasa (bare ciphertext 8459, paired with glossed copy 8460)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.8571,
+        "cipher_words": 28,
+        "holes": 4,
+        "summary": "One-page handwritten OUN/UPA key-text fraction ciphertext (116 tokens, 28 cipher words, 27 distinct signs) reporting the biography of 7th-grade pupil Bohdan Koliasa (b. 1935, Stavky, Yaniv raion; deported to Siberia 1939; returned 1947 to Rokytno). Aligning bare copy 8459 against companion glossed copy 8460 recovers all 27 coordinates, reconstructs Line 1 of the underlying Ukrainian key page ('...не визволення Українського...'), documents copy 8460's +1 column drift on 'д' (2/28 -> 2/29), and reproduces 24/28 words (85.7%) and 110/116 units (94.8%) mechanically with all 4 slip-bearing words bracket-marked (0.0% unmarked)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "date": "1948",
+        "note": "Period OUN/UPA decipherer on CDVR acdvr-7-1-023 (avr.org.ua 8460) wrote the interlinear Ukrainian plaintext above every cipher word."
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher",
+        "date": "2026-12-29",
+        "note": "Located paired OUN/UPA 'Orko' cipher leaves CDVR acdvr-7-1-022 (avr.org.ua 8459) and acdvr-7-1-023 (8460), recovered the 27-sign first-occurrence key-text coordinate table, reconstructed Line 1 of the Ukrainian key text ('...не визволення Українського...'), and built mechanical decode, replay, and 5,000-trial disjoint bigram controls (with AI agents)."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-29",
+        "note": "Transcribed bare copy avr.org.ua 8459 and companion glossed copy 8460 from 400-DPI zooms, documenting the six 1948 clerk slips and copy 8460's 2/28 -> 2/29 column drift (with AI agents)."
+      }
+    ]
+  }
+}
