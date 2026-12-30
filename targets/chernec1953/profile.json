@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "target": "chernec1953",
+  "title": "Letter in the Name of \"Chernets\" (Yevhen Pryshliak) to ZCh OUN Leader Stepan Bandera, June 1953 (АЦДВР f. 10, acdvr-10-0-004)",
+  "documents": [
+    {
+      "id": "avr-11128-acdvr-10-0-004",
+      "read": "read in part",
+      "shelfmark": "АЦДВР (ЦДВР), Lviv, f. 10, acdvr-10-0-004.pdf (avr.org.ua record 11128)",
+      "date": "June 1953",
+      "year": 1953,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "MGB Operation \"Zveno\" in the name of captured Lviv Krai OUN leader Yevhen Pryshliak (\"Chernets\") -> Stepan Bandera (\"Providnyk\", ZCh OUN)",
+      "language": "Ukrainian",
+      "pages": 11,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear typewritten Ukrainian prose surrounds 219 enciphered segments across 218 period-numbered passages (2,345 line/letter fraction tokens); no contemporary decipherment appears on the eleven pages."
+      },
+      "length": {
+        "tokens": 2345,
+        "distinct": 148,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/11128",
+        "image_quality": "good",
+        "notes": "Transcribed visually from compact grayscale crops of all 11 pages of avr_11128.pdf with 190 DPI zoomed verification of all 42 rare, faded, fold-crossed, or anomalous fractions (219 cipher segments, 2,345 fraction tokens, 148 distinct signs)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Homophonic line/character fraction substitution (lines 1–47, columns 1–52) from an unidentified 47-line Ukrainian prose key text without word division; 148 distinct signs across 2,345 tokens in 219 segments (133 repeat-confirmed >=2-occurrence signs valued covering 2,329 tokens = 99.32%; 15 signs left open).",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 148,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not listed in catalogue.json, existing targets, or open PRs; no prior decipherment found in published historiography (the archive catalogue misattributes the letter to Vasyl Kuk).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling (ajbeling): directed archival search, review, and packaging",
+    "models": [
+      "AI agents"
+    ],
+    "tools": [
+      "Python mechanical decoder (decode.py), key-replay adapter (replay.py), and 5,000-trial disjoint clear-text bigram permutation and split-half blind cross-validation controls (control.py)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Verified open archival scan of avr.org.ua record 11128 (АЦДВР f. 10, acdvr-10-0-004.pdf, 11 pp., SHA-256 e2e56f6b77c6f9fcb0f4583f3431068f64bd061899dc19010ced64533da12c94) and confirmed zero overlap with existing targets, catalogue entries, or open pull requests.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Rendered compact grayscale crops of all 11 pages and 190 DPI zoomed verification strips for all 42 rare, faint, fold-crossed, or anomalous fractions, transcribing all 219 cipher segments (2,345 fraction tokens, 148 distinct signs).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Recovered 133 of 148 homophonic line/character fraction signs ciphertext-only (100% repeat-confirmed >=2 occurrences covering 2,329 of 2,345 tokens = 99.32%), leaving all 14 singletons and 1 conflicting 2-occurrence sign (8/3) open, and proved the letter was staged in June 1953 in the name of captured Lviv Krai OUN leader Yevhen Pryshliak (\"Chernets\", captured by the MGB on 22 January 1952) as a companion to Myron Matvieiko's June 1953 letter (usmikh1953).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random homophonic key permutation controls (control.py) on a strictly disjoint clear-text Ukrainian bigram LM (4,051 words, 24,220 letters): all 133 valued signs z = 23.52 (0/5,000), repeat-only >=2 signs z = 23.39 (0/5,000), >=3-occ signs z = 23.27 (0/5,000), split-half blind cross-validation pp. 1–7 -> pp. 8–11 z = 18.23 (0/5,000), and pp. 8–11 -> pp. 1–7 z = 20.34 (0/5,000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "key_evidence": "Placing the 133 repeat-confirmed values back at their (line, column) coordinates yields natural Ukrainian words and runs in the underlying 47-line key page, including L05 c01–08 без...вн (spelling the preposition без from 5/1=б, 5/2=е, 5/3=з), L10 c08–10 ста (10/8=с, 10/9=т, 10/10=а), L17 c24–27 їп.а, L02 c03–04 мо, L02 c35–36 га, L05 c17–18 дк, L10 c02–03 ол, L11 c26–27 вя, L12 c02–03 кр, L14 c04–05 ой, L19 c06–07 им, L20 c05–06 му, L22 c25–26 уг, and L23 c17–18 нт.",
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "Disjoint clear-text Ukrainian bigram LM (4,051 words, 24,220 letters outside ⟦...⟧, control.py): all 133 valued signs (2,327 tokens) z = 23.52 (0/5,000); repeat-only >=2 (133 signs, 2,327 tokens) z = 23.39 (0/5,000); >=3-occ (126 signs, 2,312 tokens) z = 23.27 (0/5,000); split-half blind cross-validation pp. 1–7 -> pp. 8–11 (124 shared signs, 1,100 tokens) z = 18.23 (0/5,000) and pp. 8–11 -> pp. 1–7 (124 shared signs, 1,201 tokens) z = 20.34 (0/5,000)."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "133 of 148 distinct homophonic line/character fraction signs recovered ciphertext-only (all 133 repeat-confirmed >=2 occurrences covering 2,329 of 2,345 tokens = 99.32%), confirmed by 5,000-trial disjoint clear-text bigram permutation controls (z = 23.52 all, z = 23.39 repeat-only >=2), bidirectional split-half blind cross-validation (z = 18.23 and z = 20.34), and zero-unmarked key replay across all 219 segments (docs/_replay.py).",
+    "first_break": true,
+    "provenance": "contributed",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md & replay.json: 457 of 484 cipher words exact on image alone (94.4%), 11 bracket-marked 1953 typist slips (468/484 = 96.7% read incl. marked slips), 16 open-sign [...] words (27 holes total); replay.json reports 457/468 (97.6%) exact over non-open-code words, 2,318/2,329 (99.5%) exact letter units, 0.0% unmarked",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.9442,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "avr-11128-acdvr-10-0-004",
+        "label": "Enciphered letter in the name of \"Chernets\" (Yevhen Pryshliak) to Stepan Bandera, June 1953 (11 pp.)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.9442,
+        "cipher_words": 484,
+        "holes": 27,
+        "summary": "Eleven-page June 1953 Ukrainian letter, misattributed in the archive catalogue to Vasyl Kuk but addressed to Stepan Bandera and signed twice \"Chernets\" (Lviv Krai OUN leader Yevhen Pryshliak, who had already been captured by the MGB on 22 January 1952) as part of MGB Operation \"Zveno\" alongside Myron Matvieiko's June 1953 letter (usmikh1953): indicts Vasyl Kuk (Lemish) for conspiring against Bandera and Roman Shukhevych (Tur), details heavy underground losses in the Lviv Region (Mykolaiv, Brody, Zolochiv, Zhovkva, Rohatyn, Horodok), surveys collectivization, wages, the underground Greek Catholic Church, and post-Stalin moods, solicits weapons, medicines, money, and printing equipment, recounts Kuk's order to isolate friend Usmikh, and appends a postscript asking Bandera to forward a short note to Pryshliak's brother Yaroslav in Belgium; 457 of 484 cipher words exact (94.4%), 11 bracket-marked typist slips, 16 open-sign [...] words."
+      }
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-29",
+        "note": "Located avr.org.ua record 11128 (АЦДВР f. 10, acdvr-10-0-004.pdf, 11 pp.), transcribed all 219 cipher segments (2,345 fraction tokens) from grayscale archival crops with 190 DPI zoom verification, recovered 133 of 148 homophonic line/character fraction signs ciphertext-only (100% repeat-confirmed >=2 occurrences), corrected the archival attribution from Vasyl Kuk to an MGB Operation \"Zveno\" letter staged in the name of captured Lviv Krai OUN leader Yevhen Pryshliak (\"Chernets\"), and produced the Ukrainian reading, English translation, mechanical decoder, replay adapter, and 5,000-trial controls with split-half blind cross-validation (Andrew Beling (ajbeling), with AI agents)"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "15 open fraction signs (2/12, 5/31, 7/24, 8/3, 15/20, 18/28, 20/4, 20/16, 20/36, 22/19, 23/25, 26/18, 27/20, 37/11, 39/17; 16 tokens of 2,345)",
+        "blocker": "no-key-material",
+        "detail": "Nine singletons appear to be 1953 single-digit typist slips off known homophones, five (15/20, 23/25, 26/18, 37/11, 39/17) are unconfirmed rare-letter singletons, and one (8/3) has a 1-vs-1 conflict across two occurrences; settling them requires locating the underlying 47-line Ukrainian key page or original clerk draft."
+      },
+      {
+        "item": "11 words with bracket-marked 1953 typist slips",
+        "blocker": "no-key-material",
+        "detail": "Single-digit substitutions (including 15/17 typed three times for 15/7=м on pp. 1–2) and one omitted letter in C048, verified visually on 190 DPI zoom crops, transcribed verbatim in transcription.txt, and excluded from exact word counts."
+      }
+    ]
+  }
+}
