@@ -24,7 +24,7 @@ unaufgelöst, notis arcanis; English and Irish catalogue words as well in the se
 - **Lead 2 (Siena 1433): open, needs scans from the archive.** Not on DECODE, not in Tomokiyo's list, no decipherment found. The August and September letters should be in Concistoro, Carteggio 1930 (Kovács cites that
   volume for June to 28 Sept 1433); November probably in 1931. Proske's *Der Romzug Kaiser Sigismunds* could not be opened (amad.org: certificate error).
 - **Lead 3 (Bologna 1413): held back** until the archive confirms that the cipher text itself survives.
-- **Lead 1 (John XXII)**: in its own session.
+- **Lead 1 (John XXII): not settled.** Checked in its own session (draft PR #5300, `vetting_2026-12-30_john_xxii`): probably the old bundle Arm. C fasc. 78, mostly keys and already in print. Bock 1934 is still needed.
 
 ## Key leads (`key_leads.json`)
 
