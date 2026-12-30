@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "germqu8",
+ "title": "Five-vowel Arabic-numeral cipher in a 1482 alchemical and medical miscellany (Frankfurt am Main, UB, Ms. germ. qu. 8, ff. 125r, 125v, 126r, 130v, 224r)",
+ "documents": [
+  {
+   "id": "germqu8",
+   "read": "read in part",
+   "shelfmark": "Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. germ. qu. 8, ff. 125r, 125v, 126r, 130v, 224r",
+   "year": 1482,
+   "date": "1482",
+   "country": "Germany",
+   "route": "none (alchemical and medical miscellany)",
+   "language": "Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment or printed reading found."
+   },
+   "length": {
+    "tokens": 92,
+    "distinct": 5,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "UB Frankfurt open IIIF scans (manifest 3650177, canvases 3650431, 3650432, 3650433, 3650442, and 3650629; 2200 px wide).",
+    "image_quality": "good",
+    "notes": "Two blind model readings plus a full blind re-copy of all five folios on 2200-px crops after review; 36 cipher words containing 92 vowel-digit tokens."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Late-15th-century Arabic numerals 1-5 substitute alphabetically for the five Latin vowels (1=a, 2=e, 3=i, 4=o, 5=u/v) inside 36 Latin alchemical and medical recipe terms across five folios, while consonants and standard Latin abbreviations remain in plain Gothic cursive.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 5,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No earlier transcription or full reading of the 36 vowel-digit words across ff. 125r, 125v, 126r, 130v, and 224r was found. Weimann (1980, pp. 21-24) notes digits as vowel substitutes without printing any transcription or decoded text. In GitHub issue #3486 (24 Dec 2026), Luca Di Santo (Zelozzzz) read a separate two-word pigpen heading ('ad podagram') on f. 224r and noted in passing the opening of the f. 224r plague heading ('Contra p2st3l2ncz31 vera medicina et pres...') without transcribing it fully or reading ff. 125r-130v.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling (ajbeling) directed the research with AI agents. No person has compared the signs with the image.",
+  "tools": [
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "replay.py (this folder)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two blind AI-agent readings plus a full blind re-copy of all five folios (ff. 125r, 125v, 126r, 130v, 224r) at 2200-px resolution recovered all 36 vowel-digit cipher words (92 vowel digits), confirming four joined/looped readings (preparacio, faciliter, calce, solis) as complete on the page and isolating 8 remaining scribal/blotting holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Recovered the five-vowel Arabic-numeral mapping (1=a, 2=e, 3=i, 4=o, 5=u/v) directly from ciphertext alone; 28 of 36 cipher words decode strictly with zero slips (36/36 transparent in context).",
+   "result": "partial",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ]
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 168 tokens, 22 types, la-letters order 4: reading -2.457 per letter; random keys -5.863 (z 5.5); key annealed onto shuffled ciphertext best -2.907 (mean -3.049, z 5.7); annealer on the real text -2.690. Verdict: pass. Exact 5! = 120 control.py: real=28/36, perm_mean=5.86, z=6.18, rank 1/120.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "la-letters", "file": "validation.tsv", "tokens": 168, "types": 22, "tokens_per_type": 7.64, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -5.863, "sd": 0.616, "max": -4.316, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.049, "sd": 0.105, "max": -2.907, "z": 5.7, "p": 0.1429}}, "power": -2.69, "verdict": "pass", "notes": "claimed per-occurrence score -2.457; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.690"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The five vowel-digit values (1=a, 2=e, 3=i, 4=o, 5=u/v) were derived directly from the 36 enciphered Latin words across ff. 125r, 125v, 126r, 130v, and 224r without any key sheet or contemporary decipherment; every digit repeats 12 to 25 times across distinct words.",
+  "key_evidence": "All five late-15th-century Arabic numerals repeat 12 to 25 times across distinct Latin alchemical and medical terms (recipe, magnam, ferro, nitri, uiride eris, lune, sulfuris, cinobrio, preparacio, sale, quomodo, faciliter, fiat, uerum aurum, calce, solis, conbusti, salis armoniaci, calcem, pestilenciam) matching the surrounding clear recipes.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.778,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 28 of 36 cipher words exact (77.8%; 8 strict holes for scribal slips/blotting in the unique 1482 witness; 33/36 = 91.7% if the 5 descending 1/j strokes in i-slots are read as unenciphered homographic j)",
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling (ajbeling), with AI agents: transcription, ciphertext-only key recovery, reading, and translation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "W02 [laminam] (f. 125r)",
+    "blocker": "needs-physical-access",
+    "detail": "Descending 1/j stroke at char 4 (with faint dot above) instead of 3 (=i); unique 1482 witness."
+   },
+   {
+    "item": "W06 [laminam] (f. 125r)",
+    "blocker": "needs-physical-access",
+    "detail": "Descending 1/j stroke at char 4 instead of 3 (=i); unique 1482 witness."
+   },
+   {
+    "item": "W09 [fixacione] (f. 125r)",
+    "blocker": "needs-physical-access",
+    "detail": "Garbled scribal form faxaen2 (missing -cio-, plain a/e); unique 1482 witness."
+   },
+   {
+    "item": "W10 [salis] (f. 125r)",
+    "blocker": "needs-physical-access",
+    "detail": "Descending 1/j stroke at char 4 instead of 3 (=i); unique 1482 witness."
+   },
+   {
+    "item": "W15 [uitrioli] (f. 125v)",
+    "blocker": "illegible",
+    "detail": "Final vowel heavily blotted/overwritten (not a clean 3); unique 1482 witness."
+   },
+   {
+    "item": "W20 [salis] (f. 126r)",
+    "blocker": "needs-physical-access",
+    "detail": "Descending 1/j stroke at char 4 instead of 3 (=i); unique 1482 witness."
+   },
+   {
+    "item": "W21 [communis] (f. 126r)",
+    "blocker": "needs-physical-access",
+    "detail": "Descending 1/j stroke at char 6 instead of 3 (=i); unique 1482 witness."
+   },
+   {
+    "item": "W36 [preseruatiuum] (f. 224r)",
+    "blocker": "needs-physical-access",
+    "detail": "Single 2/rotunda-r stroke between p and ser-ligature (omits r or e of pre-); unique 1482 witness."
+   }
+  ],
+  "notes": "Single-key folder for the five-vowel Arabic-numeral system (ff. 125r, 125v, 126r, 130v, 224r). A separate two-word pigpen (Kreuzalphabet) heading on f. 224r ('ad podagram', over a juniper-oil recipe) belongs to a second cipher system noted and read by Luca Di Santo (Zelozzzz) in issue #3486 (https://github.com/dbourdeau/cyphersolver/issues/3486) and is excluded under the one-folder-per-key rule.",
+  "texts": [
+   {
+    "doc": "germqu8",
+    "label": "Frankfurt am Main, UB, Ms. germ. qu. 8, ff. 125r, 125v, 126r, 130v, 224r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.778,
+    "cipher_words": 36,
+    "holes": 8,
+    "floor_used": false,
+    "summary": "Thirty-six Latin alchemical and medical terms (iron water, saltpeter fixing, verdigris, silver-vitriol-sulfur amalgams, cinnabar, salt purification, gold-making, and Georg Swiczer's plague remedy) across five folios of a 1482 miscellany, enciphered with late-15th-century Arabic numerals 1-5 for the five vowels.",
+    "note": "Strict mechanical key-alone count: 28 of 36 cipher words exact (77.8%; 8 strict holes for unique-witness scribal slips and one blotted vowel; 33/36 = 91.7% if the five 1/j strokes in i-slots are read as unenciphered long j); 36 of 36 transparent in context."
+   }
+  ]
+ }
+}
