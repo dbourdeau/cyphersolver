@@ -79,6 +79,7 @@ An agent then looked again at 103 doubtful digits at high magnification: 13 clea
 ## Prior work (checked 30 December 2026)
 
 - `held.json` (Daniel Bourdeau, 22 December 2026): the draft compared above.
+- **George Lasry read part of this message on 28 December 2026** (credit list of 30 December 2026, `research/ww1ciphers_lasry_2026-12-30/requests.md`; https://www.ww1ciphers.com/m/9369; site commit e1906e78d; 137 groups of 209 on his estimate), with table C4, extending Daniel Bourdeau's reading of 22 December and before our decode of 30 December. His text has обследовании, the line Lvov, Galich, Stanislavov, Zalishchyky, and Berzin, as ours does: the words we give above as our disagreements with the draft were read by him before us. We had not opened his page on 30 December. Compared after our measure, which stays as it stood; none of his words is used in our reading, our counts or our fraction read.
 - No folder or open pull request for this message was found.
 - The WWI Cipher Repository lists this sheet (nara-rg59-m316-r41-0885-2-unidentified); state in the list of 24 December 2026: "Not deciphered". We did not open it. A page by Oranchak of 21 December 2026 also exists; we did not open it.
 - Printed editions (Документы внешней политики СССР, vols. III and IV, and others): **not verified**. We make no claim about them.

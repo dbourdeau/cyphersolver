@@ -119,6 +119,12 @@
    "kind": "reading",
    "what": "One agent divided and read the decode. 3 of 9 words are sure.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): he read the closing words of this message on ww1ciphers.com on 27 December 2026 (42 groups of 42 on his estimate, his list beginning 3383 2281 2600 1512), after Daniel Bourdeau's reading of the same words and before our decode of 30 December. Our groups begin with the same four. His text and ours give the same closing (the number, 26 March, Berzin). Compared after our measure, which stays as it stood. None of his words is used in our reading or in the counts.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -165,6 +171,13 @@
     "who": "vandergalien",
     "role": "key or decipherment used",
     "note": "SOLNZE table C2, targets/solnze1921c2/key.json, unchanged."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://www.ww1ciphers.com/m/9375",
+    "note": "Also read by George Lasry on ww1ciphers.com, 27 December 2026 (site commit 545fb9430; 42 groups of 42 on his estimate), with the SOLNZE table C2 of Craig Vander Galien, after Daniel Bourdeau's reading of the closing words (22 December 2026) and before our decode of 30 December. His text and ours give the same closing words (number 43, 26 March, Berzin). Not used in our reading or in the counts. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    },
    {
     "who": "dudout",
