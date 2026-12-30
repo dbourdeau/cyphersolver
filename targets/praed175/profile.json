@@ -1,0 +1,235 @@
+{
+ "schema_version": 1,
+ "target": "praed175",
+ "title": "Apothecary-weight vowel cipher in a late-15th-century Dominican pharmacopoeia (Frankfurt am Main, UB, Ms. Praed. 175, ff. 14r, 22r-30v)",
+ "documents": [
+  {
+   "id": "praed175",
+   "read": "read in part",
+   "shelfmark": "Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Praed. 175, ff. 14r and 22r-30v",
+   "year": 1490,
+   "date": "late 15th century",
+   "country": "Germany",
+   "route": "unknown",
+   "language": "Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A contemporary rubricator wrote red interlinear glosses over 32 of the 96 enciphered headings/words; the other 64 words are unglossed."
+   },
+   "length": {
+    "tokens": 256,
+    "distinct": 5,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "UB Frankfurt open IIIF scans (manifest 4540766, ff. 14r and 22r-30v, 1500 px wide).",
+    "image_quality": "good",
+    "notes": "Fresh blind sign-by-sign re-copy of f. 14r and all 18 recipe pages (ff. 22r-30v) reconciled on 3x grayscale and red-channel zooms; 96 cipher words (32 glossed, 64 unglossed; 256 vowel cipher signs). Five read words carry doubtful signs listed in NOTES.md (W06, W10, W15, W17, W32), giving 83/96 (86.5%) from the image alone beside 88/96 (91.7%) exact."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Five apothecary weight signs on f. 14r substitute for the five Latin vowels (℥1=a, ℥s=e, ʒ1=i, ʒs=o, ℈=u/v), while consonants and standard Latin abbreviations remain in plain script inside 96 pharmacological terms across ff. 22r-30v.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 5,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "A period key sheet stands on f. 14r and a rubricator glossed 32 of the 96 words in red; Powitz (1968) describes the system without printing the 96 words. No earlier modern reading found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "key from archive"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling (ajbeling) directed the research with AI agents. No person has compared the signs with the images (the maintainer review checking ff. 24v and 26v against the scans was AI-drafted).",
+  "tools": [
+   "decode.py (this folder)",
+   "replay.py (this folder)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Read the five-sign apothecary-weight vowel key directly from the manuscript's own f. 14r key sheet (Nota: a, e, i, o, u).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Fresh blind sign-by-sign re-copy of all 18 folios (ff. 22r-30v) identified 96 cipher words (32 glossed, 64 unglossed; 256 vowel cipher signs) and applied the f. 14r key mechanically, closing W09, W45, and W59.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 657 read tokens, 27 types, la-letters: reading -2.962; random keys -5.679 (z 5.2, p 0.005); shuffled refit -3.280 (z 6.3); annealer power -2.783. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Applied the manuscript's own f. 14r five-vowel apothecary-weight key sheet mechanically to all 96 enciphered words on ff. 22r-30v (64 unglossed, 32 with period red rubricator glosses).",
+  "key_evidence": "The f. 14r key sheet reproduces all 32 red rubricator glosses (except three scribal slips and two paint-obliterated headings) and yields 61 of 64 unglossed Latin pharmacological terms matching Pseudo-Mesue's Antidotarium.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.917,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 88 of 96 cipher words exact from the f. 14r key (83 of 96, 86.5%, image-only excluding 5 doubtful-sign words W06, W10, W15, W17, W32; 93/96 confirmed with glosses; 94/96 identified)",
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 657,
+   "types": 27,
+   "tokens_per_type": 24.33,
+   "score": -2.962,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.679,
+     "sd": 0.524,
+     "max": -4.335,
+     "z": 5.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.28,
+     "sd": 0.051,
+     "max": -3.224,
+     "z": 6.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.783,
+   "verdict": "pass",
+   "notes": "Known period key sheet on f. 14r; claimed per-occurrence score -2.962; polyphony 0.0; 0 unread tokens left out; annealer on real text from random start reached -2.783"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "late 15th century",
+    "note": "Five-vowel apothecary-weight key sheet on f. 14r and red interlinear glosses on 32 of the 96 words"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling (ajbeling), with AI agents: complete transcription of ff. 22r-30v, mechanical decoding of 64 unglossed and 32 glossed words, reading, and translation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "W04 [persico] (f. 22r)",
+    "blocker": "too-short",
+    "detail": "Scribal slip omitting -c-/-co (reads persis); glossed persico in red."
+   },
+   {
+    "item": "W34 [###] (f. 24v)",
+    "blocker": "illegible",
+    "detail": "Corrupt/opaque string eEirEs before antiquas (Mesue expects febres)."
+   },
+   {
+    "item": "W35 [###] (f. 24v)",
+    "blocker": "illegible",
+    "detail": "Corrupt/opaque string eEirEs before opilationem (matches W34; Mesue expects epatis/iecoris)."
+   },
+   {
+    "item": "W55 [sticados] (f. 26v)",
+    "blocker": "illegible",
+    "detail": "Heavy red paint smear covers heading (s, I, A, and ascender of d visible through paint/red channel; rest obscured); glossed sticados."
+   },
+   {
+    "item": "W56 [spodio] (f. 26v)",
+    "blocker": "illegible",
+    "detail": "Heavy red paint smear covers heading (s, p, O, d, and I/i stroke visible through paint/red channel; final sign obscured); glossed spodio."
+   },
+   {
+    "item": "W67 [ranis] (f. 27r)",
+    "blocker": "too-short",
+    "detail": "Scribal slip writing flat dram sign I for ounce sign A (reads rinis; cf. rAnIs on f. 30r)."
+   },
+   {
+    "item": "W81 [papauere] (f. 29v)",
+    "blocker": "too-short",
+    "detail": "Scribal truncation stopping at E without -r(e); glossed papaue(r)."
+   },
+   {
+    "item": "W84 [nardinum] (f. 29v)",
+    "blocker": "too-short",
+    "detail": "Garbled consonant d resembling ʒ before I; glossed nardinū."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "praed175",
+    "label": "Frankfurt am Main, UB, Ms. Praed. 175, ff. 22r-30v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.917,
+    "cipher_words": 96,
+    "holes": 8,
+    "floor_used": false,
+    "summary": "Ninety-six enciphered Latin pharmacological and botanical terms (64 unglossed, 32 glossed in red) across 18 pages of Pseudo-Mesue antidotary recipes, using the five-vowel apothecary-weight key sheet on f. 14r.",
+    "note": "Strict mechanical key-alone count: 88 of 96 cipher words exact (91.7%; 83/96 = 86.5% image-only excluding five doubtful-sign words W06, W10, W15, W17, W32); 93 of 96 (96.9%) confirmed with glosses; 94 of 96 (97.9%) identified including unglossed single-letter slip W67."
+   }
+  ]
+ }
+}
