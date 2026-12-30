@@ -396,6 +396,8 @@ if __name__ == '__main__':
         read_in_part_sure = read_in_part_tot = 0
         for d, t in zip(prof['documents'], out['texts'], strict=True):
             doc = d['id']
+            if doc.startswith('no. '):  # the messages of more_2026-12 have their own replay
+                continue
             gs = [g for part in groups(doc) for g in part]
             m = measure(doc)
             assert d['length']['tokens'] == len(gs) and d['length']['distinct'] == len(set(gs)), doc
