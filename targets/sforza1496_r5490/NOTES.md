@@ -112,7 +112,6 @@ The discovery of **`DECODE R2663`** (*1496 M[edio]l[an]i 17 January | Cum D. Pet
 - `p` (L15 `p q- b- n v r yr2`, *Duberto*) - read: d; checked: image, decode, audit; crisp uncrossed lowercase `p` beside crossed `q-`, literally `Duberto` (contextually very likely scribal slip for *il prefato Ruberto*, L10–11)
 - `[hole]` (L24 `Z ph n v d [hole] p- n ij`, *spere[..]rei*) - read: `[..]`; checked: image, decode, audit; iron-gall burn ~0.5–1 narrow glyph wide biting into left edge of `p-`; contextually *spererei* with 0 letters missing, though physical loss of 1 narrow stroke cannot be excluded visually
 
----
 
 ## 8. Remaining gaps
 - Open code sign `b-s.` (1×, L14) - blocker: `open-codes`; not unambiguously listed on `R2663` (differs visually from `b#` = *Re de Ingilterra* and `Bf` = *Armata*)
