@@ -1,10 +1,10 @@
 Checks made by the contributor for this folder, 27 Dec 2026. The readings were known before the check.
 Model: Spanish letter sequences of order 4 from Don Quijote (Project Gutenberg #2000), no spaces, k and w folded (log score per letter). Each run in cipher is scored by itself. A key is the starting letters of the rows in use.
 
-1. Each telegram alone, all 676 keys for rows 1 and 2: S, Z is the best in both (t1 -2.670, t2 -2.228).
-2. Both with S, Z: -2.494. Second best key: S, T, -5.242.
-3. Best of 2000 keys with the 52 values shuffled: -6.565.
-4. A third telegram, PDF pp. 141 and 142, not in the folder (814 groups), copied again from the scan, by the same model: S, Z is the best of the 676 keys, -2.209.
+1. Each telegram alone, all 676 keys for rows 1 and 2: S, Z is the best in all three (t1 -2.670, t2 -2.228, t3 -2.207).
+2. The three with S, Z: -2.262. Second best key: S, D, -4.536.
+3. Best of 2000 keys with the 52 values shuffled: -6.881.
+4. t3 (PDF pp. 141 and 142, 814 groups) was added on 29 Dec 2026. A second copy from the scan, by a model of the same family, scored -2.209; it agrees in 813 of the 814 groups and leaves the other open.
 5. Second reading. An AI model read the groups from the scans for the Zenodo record. On 27 Dec 2026 a model of the same family copied the 200 groups again from the scans without opening that transcription. It differed in none; two groups struck out by the typist, which it had noted, are left out.
 
 Figures 1 to 3 come from key_test.py in this folder:

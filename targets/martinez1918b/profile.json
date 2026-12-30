@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "martinez1918b",
- "title": "Gen. Eugenio Martínez to Col. J. Gonzalo Escobar, two telegrams, June 1918 (AHSEDENA, exp. XI/481.5/77): shifted alphabets starting at S and Z, read",
+ "title": "Gen. Eugenio Martínez to Col. J. Gonzalo Escobar, three telegrams, June 1918 (AHSEDENA, exp. XI/481.5/77): shifted alphabets starting at S and Z, read (one telegram in part)",
  "documents": [
   {
    "id": "t1",
@@ -72,6 +72,41 @@
     "image_quality": "good",
     "notes": "Typed, with a typed signature; office notes and strokes in pencil. The sheet does not name the key. Marked \"MUY URGENTE\". A group struck out by the typist in the last run is not counted. No letters over or under the numbers."
    }
+  },
+  {
+   "id": "t3",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/77, part 1, PDF pp. 141-142",
+   "date": "5 June 1918",
+   "year": 1918,
+   "country": "Mexico",
+   "route": "Chihuahua -> Parral, Chihuahua",
+   "places": {
+    "from": "Chihuahua",
+    "to": "Parral, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 814,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/t3.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_77_1.pdf#page=141",
+    "image_quality": "good",
+    "notes": "Typed, two sheets, with a typed signature; office notes and strokes in pencil. The sheet does not name the key. Groups struck out by the typist are not counted. No letters over or under the numbers."
+   }
   }
  ],
  "system": {
@@ -81,7 +116,7 @@
   "summary": "Runs of the alphabet a to z over 1-26 and 27-52, starting at s and z. The numbers above 52 do not occur in these telegrams.",
   "symbol_kind": "digits",
   "word_division": "none",
-  "distinct_symbols": 36,
+  "distinct_symbols": 42,
   "diacritics": {
    "used": false
   },
@@ -115,7 +150,7 @@
    "Claude Fable 5.2 and Claude Opus 5.6, run by Bernardo Montalvo"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -136,7 +171,17 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Exhaustive search over the two rows in use gives S, Z on each telegram alone; the two score -2.494; best of 2000 shuffled keys -6.565. A third telegram, not in the folder, scores -2.209 with nothing changed.",
+   "what": "Exhaustive search over the two rows in use gives S, Z on each telegram alone; the two score -2.494; best of 2000 shuffled keys -6.565.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "t3 added, 814 groups. S, Z is also the best of the 676 keys on it alone; the three score -2.262; best of 2000 shuffled keys -6.881.",
    "result": "worked"
   }
  ],
@@ -148,10 +193,10 @@
   "contribution": [
    "none"
   ],
-  "fraction_read": 1,
+  "fraction_read": 0.951,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "40 of 40 cipher words in two telegrams with every letter from the key as written.",
+  "fraction_read_source": "195 of 205 cipher words in three telegrams with every letter from the key as written: 40 of 40 in t1 and t2, 155 of 165 in t3.",
   "verification": [
    "statistical test"
   ],
@@ -165,7 +210,7 @@
    {
     "who": "montalvo",
     "role": "new cipher with solution",
-    "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0.",
+    "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0. t3: 10.5281/zenodo.25734115.",
     "date": "2026-12-23"
    }
   ],
@@ -173,7 +218,12 @@
    {
     "item": "the rows 53-78 and 79-00",
     "blocker": "no-key-material",
-    "detail": "no number of these rows in the two telegrams"
+    "detail": "no number of these rows in the three telegrams"
+   },
+   {
+    "item": "ten words of t3 with a letter wrong, missing or not explained",
+    "blocker": "workable",
+    "detail": "The slips are on the sheet, the sender's copy; both copies of the numbers agree on them."
    }
   ],
   "texts": [
@@ -224,6 +274,23 @@
      "date": "2026-12-28",
      "note": "The Spanish is whole and agrees with the clear words around it. 16 of 16 cipher words come straight from the key. Not compared with the scan in the review. No person has checked the reading or the images."
     }
+   },
+   {
+    "doc": "t3",
+    "label": "Telegram, 5 June 1918, XI/481.5/77, part 1, PDF pp. 141-142",
+    "transcription": "transcriptions/t3.txt",
+    "decryption": "texts/t3_decryption.txt",
+    "reading": "texts/t3_reading.md",
+    "translation": "texts/t3_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.939,
+    "cipher_words": 165,
+    "holes": 10,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "Martínez orders General Ernesto García, through Escobar, to attack Zaragoza at four in the morning of 8 June 1918, with columns from Camargo and under General Rueda Quijano.",
+    "note": "155 of 165 cipher words with every letter from the key. 9 of them hold a number that is typed over, blotted, cut or beside a hole; 146 of 165 without them."
    }
   ],
   "key_file": "key.tsv",
