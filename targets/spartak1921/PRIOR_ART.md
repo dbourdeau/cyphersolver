@@ -1,0 +1,30 @@
+# Prior-Art Search: `spartak1921` (CAW-WBH I.301.8.660/8, pp. 55–78, January–March 1921)
+
+**Dates checked:** 29 December 2026
+**Result:** **Partial contemporary archival solution (`prior_solution.exists: "partial"`).** The Polish Cipher Bureau solved the 87-cell `10×10` alphabetical Russian syllabary in 1921 ([CAW-WBH I.301.8.660/8 p. 60](https://web.archive.org/web/20200705014909id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_8.pdf#page=60) and [p. 72](https://web.archive.org/web/20200705014909id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_8.pdf#page=72)), deciphered **no. 1244** ([p. 74](https://web.archive.org/web/20200705014909id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_8.pdf#page=74), excluded from our seven wires) in full, and wrote partial opening glosses on **no. 1238** ([p. 61](https://web.archive.org/web/20200705014909id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_8.pdf#page=61): opening 15 body groups / 6 words) and **no. 447** ([p. 69](https://web.archive.org/web/20200705014909id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_8.pdf#page=69): opening 14 body groups / 8 words plus marginal `военком`), while leaving nos. **586**, **716**, **717**, **828**, and **1243** unread. No modern publication, Cyphersolver reading, or additional contemporary translation was found for any of the seven wires.
+
+---
+
+## 1. Cyphersolver repository, catalogue, and research sweeps
+
+- **Cyphersolver repository (29 December 2026):** No `targets/spartak1921` folder exists. The existing folder `targets/spartak1920` (Lance Skarada, issue `#4758`, 28–29 December 2026, Catalogue `12231`) covers three January–February 1920 Station `ATH` wires in `CAW-WBH I.301.8.654/4` pp. 36 & 63 using the completely separate two-table non-alphabetical system `"Spartak" no. 20` (`I.301.8.631/5` p. 16, Lt. Kowalewski, 1 January 1920). Both Lance Skarada and the `spartak1920` documentation inspected `I.301.8.660/8` pp. 55–78 and pp. 60 & 72, explicitly noting it was a later 1921 Baku–Persia alphabetical table, and published no readings from `660/8`.
+- **Cyphersolver open catalogue (28–29 December 2026):** None of `I.301.8.660/8` pp. 55–78 carries a catalogue number (catalogue entries in `660/8` jump directly from p. 54 to p. 83).
+- **CAW-WBH archive survey (22 December 2026):** Held `CAW-WBH I.301.8.660/8` pp. 55–78 out of the open catalogue as *"Spartak traffic, about 20 sheets with Polish solutions — The Polish cipher section worked this traffic; key tables stand on PDF pages 60 and 72 and decipherments on the sheets. Not open."* Full inspection of all 24 pages shows that only p. 74 (no. 1244) has a full decipherment, pp. 61 and 69 have short opening glosses, and five wires have none.
+- **David Oranchak's SWET study:** Zero mentions of 1921 SPARTAK or `660/8` pp. 55–78.
+
+---
+
+## 2. Local CAW-WBH archival search (second copies, p. 70 sheets, and translations)
+
+- **Existing local OCR, transcriptions, and indices:** Searched `98,218` local files (including full-page OCR of all `1,877` pages of `CAW I.301.8.653/1–6` and `I.301.8.660/1–8`, `808` reads in `653`/`660`/`663`, and local CAW/Soviet research folders) for five-figure groups shared with all seven wires, the three unmatched `p. 70` `Początki:` openings, and `p. 72` Key D. Zero copies or full `p. 70` sheets were found outside `660/8` pp. 55–78.
+- **One-pass OCR scan of 16 additional CAW PDF volumes:**
+  - **`CAW-WBH I.301.8.632/7`** (`130` pages, Polish Cipher Bureau February 1921 translations): checked every Baku/Persia/Enzeli hit visually (including p. 35 no. 1533 Baku→Enzeli of 9 Feb 1921, which is a separate naval wire signed Djakow/Panikow, and p. 94 of 3 Feb 1921); zero translations of our seven SPARTAK wires.
+  - **`15` further CAW PDFs** (`632_2, 654_1, 654_4, 654_5, 654_6, 658_1, 658_2, 658_3, 663_1, 663_2, 664_2, 665_1, 665_2, 665_3, 665_4`, `2,063` pages total): scanned in one pass for shared five-figure groups and SPARTAK/Persarmia keywords; returned zero keyword hits and two chance two-group collisions (`664_2` p. 97, a 6-digit `KLUB` wire of 17 November 1920; `665_3` p. 129, a `Kaspij` wire of 15 December 1920), both visually inspected on the native scans and ruled out. Zero second copies, zero `p. 73` page-2 continuation sheets, and zero `p. 70` full sheets were found.
+
+---
+
+## 3. External databases, printed collections, and phrase searches
+
+- **DECODE (`de-crypt.org`), Cryptiana (Satoshi Tomokiyo), Zenodo, GitHub, and Cyphersolver:** Web searches for `"spartak1921"`, `"I_301_8_660_8" "spartak"`, `"de-crypt.org" OR "cryptiana" "Spartak" Soviet cipher 1921`, and exact five-figure openings (`"78129 34056"`, `"29401 83756"`, `"45698 73201"`, `"13298 40746"`, `"64214 87098"`) returned only Lance Skarada's 1920 `spartak1920` entry and zero readings of the 1921 `660/8` wires.
+- **Russian and Polish print and phrase checks:** Checked published Soviet diplomatic collections (*Dokumenty vneshnei politiki SSSR* vols. II–VI, 0 matches to these dispatches) and web searches in Russian and Polish (`"склады Внешторга" "риса" OR "Эхсанулла" "Орджоникидзе" "Гикало" 1921`, `"Срочно выезжайте" "Баку" "Беляев" "Энзели" 1921`, `"Бирюков" "Селихов" "комсостава" 1921`, `"Майоров" "шифротделения" "11 армии" 1921`, `"Оперодарм" "Кузнецов" "11 армии" 1921`, `"szyfr Spartak" OR "klucz Spartak" Nowik OR Pepłoński 1921`). Searches corroborated historical personnel (Boris Innokentyevich Kuznetsov as 11th Army Chief of Operations; Ordzhonikidze, Gikalo, and Ehsanullah Khan in early-1921 Gilan; S. S. Selikhov in the 11th Army) and returned zero published decipherments or printed texts of any of the seven radiograms.
+- **Unchecked offline/restricted sources:** Russian military archives (RGVA 11th Army / Caucasian Front / Persarmia fonds), undigitized Polish Biuro Szyfrów translation volumes outside `632/2` and `632/7` (e.g., March 1921 volumes for nos. 1238 and 1243), George Lasry's `ww1ciphers.com` (not accessed), and unmerged open GitHub PRs.
