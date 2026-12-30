@@ -694,3 +694,9 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 
 - **Done:** all 7 files searched by script for vowel, shift, mirror and backwards ciphers; every ranked odd line read, all odd runs before 1200, the best 11,200 from 1200 on. Cipher in 21 manuscripts, 5 more possible; 0 leads. Written up: latin3719, latin6943, bnfvowels.
 - **Left:** 41,137 lower-ranked odd runs from 1200 on; text the machine reader skipped; IRHT-hosted images; several printed editions.
+
+
+## Ancient Mesopotamia (29-30 Dec 2026, `sweep_2026-12-29_mesopotamia`)
+
+- **Done:** the October 2023 dump of eBL (23,289 records) searched by script for cipher words, number runs and repeated signs; CDLI by keyword; Bezold's Kuyunjik catalogue with its supplements and OIP 99 by full text. Five leads: K.14974+ kept open and unread (lead 13146), four closed with reasons (`closed.json`). A second pass added LB 891 and LB 892 (lead 13147, unidentified script, attempted, not read).
+- **Left:** about 17,000 eBL transliterations newer than October 2023 (the bulk export did not answer); ORACC (incomplete certificate chain); the British Museum collection search (bot check, needs Chrome); about 85,000 eBL records whose notes the list would not serve (58,500 with no period, 13,100 Neo-Babylonian and 11,600 Ur III administrative); 417 "Fake" or "Uncertain" tablets with no photograph. Print not opened: Pearce 1982 and 1996, Zand 2009, Rutz 2013, Ambos 2004.

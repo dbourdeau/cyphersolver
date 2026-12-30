@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "target": "lb892",
+ "title": "LB 892 (Leiden): a clay tablet in an unidentified letter-like script",
+ "documents": [
+  {
+   "id": "lb892",
+   "read": "not read",
+   "shelfmark": "Leiden, Netherlands Institute for the Near East, LB 892 (CDLI P389356)",
+   "year": "unknown",
+   "date": "unknown; bought in Istanbul in 1897",
+   "country": "unknown",
+   "language": "unknown",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy known.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 193,
+    "distinct": 32,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Böhl's hand copy (AfO 8, 1932-33) on the institute's page; side A compared with the photograph",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Damaged signs marked ? and not counted. Mirror forms merged. A second copy from the photograph agrees on 46% of compared signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "symbol_kind": "symbols",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "none",
+  "summary": "Unidentified script, perhaps invented; not shown to be a cipher.",
+  "distinct_symbols": 32
+ },
+ "conditions": {
+  "attack": "ciphertext-only",
+  "human_role": "Asked for a sweep of unread secret writing from Mesopotamia, then for an attempt on this tablet. No hint on the content.",
+  "tools": [
+   "stats.py",
+   "controls.py",
+   "run_solver.py"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30",
+  "models": [
+   "unknown"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None on the institute's page or eBL. Peiser 1900 mentions unpublished 'preliminary results' with Brinkmann. Böhl 1932-33 and Friedrich 1964 not opened.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "LB 892 and side A of the Munich tablet transcribed from the hand copies into 35 sign codes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "statistics",
+   "what": "Repeats of two to four signs against shuffled signs: pairs no more frequent than chance; one four-sign repeat (p = 0.03).",
+   "result": "failed",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Real Greek and Latin cut to the same line lengths: clean text stands 6-7 standard deviations above chance, the tablets 1.0; with 20% misread signs 5-10% of samples fall as low.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Many-to-one substitution solver, eight models in seven languages, three directions: tablets score like shuffled signs. A first Latin run put every sign on i and was corrected by a cap on signs per letter.",
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Peiser, OLZ 3 (1900) col. 201-202 read: thought genuine by the buyer, publication promised and not found in the next ten issues.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Second copy by a separate AI reader: 67 of 146 compared signs agree (46%; 19% for mispaired lines). The earlier negative tests are therefore inconclusive.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.0,
+  "fraction_read_method": "measured",
+  "verification": [
+   "none"
+  ],
+  "provenance": "project",
+  "gaps": [
+   {
+    "item": "whole text",
+    "blocker": "no-key-material"
+   }
+  ],
+  "method": "not solved",
+  "method_basis": "No reading. The copies are too uncertain for the tests to say anything."
+ }
+}

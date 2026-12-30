@@ -1944,3 +1944,4 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`issue_leads_2026-12-29_round48/`](issue_leads_2026-12-29_round48/) | 5 | Leads from issues #5123, #5146, #5195 and #5199 (29 Dec 2026) |
 | [`sweep_2026-12-29_australia_bryceadams/`](sweep_2026-12-29_australia_bryceadams/) | 3 | Australian newspapers and libraries, sweep by Bryce Adams (29 Dec 2026) |
 | [`sweep_2026-12-29_korea_bryceadams/`](sweep_2026-12-29_korea_bryceadams/) | 3 | Korean archives and Korean material abroad, sweep by Bryce Adams (29 Dec 2026) |
+| [`sweep_2026-12-29_mesopotamia/`](sweep_2026-12-29_mesopotamia/) | 2 | Mesopotamia sweep (29-30 Dec 2026) |
