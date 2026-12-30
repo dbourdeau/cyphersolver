@@ -1,0 +1,128 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+D1P03	57 47 31 42 52 14 42 84	bemucoup	be[a]ucoup	marked
+D1P04	42 71	us	[a]us	marked
+D1P05	35 18	ar	[p]ar	marked
+D1P06	14 54 71	ois	[v]ois	marked
+D1P08	18 47 31 54 47 18	remier	rem[ed]ier	marked
+D1P09	84 18 47 66 21 18	prendr	prendr[a]	marked
+D1P09	85	l	l[ui]	marked
+D1P10	52 14 66 44 54 66	confin	confin[s]	marked
+D1P10	71 54	si	[au]si	marked
+D1P10	63 42	qu	qu[i]	marked
+D1P10	35 42 54 52 91 47	auiche	Au[tr]iche	marked
+D1P10	47 66 66 47 31 54	ennemi	ennemi[s],	marked
+D1P10	66 47 26 85 54 26 47 66 52	negligenc	negligenc[e]	marked
+D1P16	52 35 42 71	caus	caus[e]	marked
+D1P16	47 14 54 59	eoit	e[st]oit	marked
+D1P16	85	l	l[a]	marked
+D1P17	85 35 52 91 54 21 42 63 42 47	lachiduque	l'a[r]chiduque	marked
+D1P17	47 18 66 47 71	ernes	Ernes[t],	marked
+D1P17	85 54 47 42 59 47 66 66 59	lieutennt	lieuten[a]nt,	marked
+D1P17	31 35 66 21 47 31 66 71	mandemns	mandem[e]ns	marked
+D1P17	85 54 59	lit	l'[a]it	marked
+D1P17	85 47 42 47	leue	leve[r]	marked
+D1P18	84 85 14 66 14 54 71	plonois	P[o]lonois	marked
+D1P18	21 47 31 47 42 18 18 35	demeurra	demeur[e]ra	marked
+D1P18	84 35 54 71 54 57 85	paisibl	paisibl[e]	marked
+D1P19	21	d	d[e]	marked
+D1P20	84 18 14 52 54 66 47	procine	proc[ha]ine	marked
+D1P20	26 42 18 47	gure	gu[e]re	marked
+D1P21	44 14 18	for	for[te]	marked
+D1P21			[et]	added
+D1P21	42 14 71 71 35 66 59 47	uossante	[p]uossante	marked
+D1P21	21 84 35 54 26 66 47	dpaigne	d'[Es]paigne	marked
+D1P23	59 18 35 52 59 47 18	tracter	tra[i]cter	marked
+D3P01			[et]	added
+D3P02	57 35 71 71 35 21 47 42 18	bassadeur	[Am]bassadeur	marked
+D3P02	21 47 71 84 35 54 66 47	despaine	d'Espai[g]ne	marked
+D3P03	84 35 54 26 66 47	paigne	[Es]paigne	marked
+D3P04	85 35 42 21 66 52 47	laudnce	l'aud[ie]nce	marked
+D3P08	31 35 54 47	maie	mai[est]e	marked
+D3P11	42 47 18	uer	Ver[dun]	marked
+D3P12	52 14	co	co[ntre]	marked
+D3P12			[et]	added
+D3P14	14 42 18	our	[p]our	marked
+D3P14			[du]	added
+D3P14	44 54 85	fil	fil[z],	marked
+D3P14	71 47 14 26 66 47 42 18	seogneur	[mon]se[i]gneur,	marked
+D3P14	47 66 66 47	enne	[vi]enne	marked
+D3P14	63 42 63 42 47	quque	qu[el]que	marked
+D3P15	52 14 66 18 47 21 54 52 59	conredict	con[t]redict	marked
+D3P16	18 47 66 14 66 52 54 35 54 14 66	renonciaion	renoncia[t]ion	marked
+D3P17	63 42	qu	qu[e]	marked
+D3P17	47 66 59 47 66 21	entend	[J']entend	marked
+D3P17	52 47 18 59 35 54	certai	certai[n]	marked
+D3P18	42 47 52	uec	[a]vec	marked
+D3P18	14 31	om	[n]om	marked
+D3P20	18 47 71 85 42	reslu	res[o]lu	marked
+D3P20	47 35 66	ean	[J]ean	marked
+D3P21	84 14 42	pou	pou[r]	marked
+D3P23	84 35 18 54 59	parit	par[t]it	marked
+D3P24	84 18 59 47 31 47 66 59	prtement	p[a]rtement.	marked
+D3P24	18 47 66	ren	r[i]en	marked
+D3P25	47 71	es	[L]es	marked
+D3P25	44 85 14 18 47 59 54 66 71	floretins	Flore[n]tins	marked
+D3P25	54 52	ic	ic[i]	marked
+D3P25	18 47 18 54 66 71 47	rerinse	re[p]rinse	marked
+D3P26	21	d	d[e]	marked
+D3P27	18	r	[pou]r	marked
+D3P29	54 47 66	ien	####	unread
+D4P01	47	e	[J]e	marked
+D4P01	35 18	ar	[p]ar	marked
+D4P01	84 47 42 85	peul	peul[t]	marked
+D4P01	85 47 47 52 59 47 42 18	leecteur	l'e[l]ecteur	marked
+D4P01	35 59	at	a[i]t	marked
+D4P01	57 35 54 85 85	baill	baill[e]	marked
+D4P01	35 59 54 35 71	atias	[M]atias.	marked
+D4P01	85 42 71	lus	[p]lus	marked
+D4P01	63 47	qe	q[u]e	marked
+D4P01	18 42 47 47 18	rueer	Rue[b]er,	marked
+D4P01	85 71	ls	[i]ls	marked
+D4P01	31 71	ms	m[ai]s	marked
+D4P01	47 31 84 47 18 47 42 18	empereur	[l']empereur	marked
+D4P01	47 71 14 18 59	esort	esort[e]	marked
+D4P01	47 84 35 26 66 47	epagne	E[s]pa[i]gne,	marked
+D4P01	18 47 31 14 66 71 59 35 66 59	remonstant	remonst[r]ant	marked
+D4P01	31 35 71 14 66	mason	ma[i]son	marked
+D4P01	35 14 59	aot	a[i]t	marked
+D4P01b	47	e	[este]	marked
+D4P02	47 85	el	[elle]	marked
+D4P02	52 14 66 59 47	conte	cont[r]e	marked
+D4P02	84 47 85 59	pelt	pe[u]lt	marked
+D4P02	52 47 18 59 54 66	certin	cert[a]in	marked
+D4P02	84 18 14 54 66 71	proins	pro[m]ins	marked
+D4P02	59 18 14 42 85 47 71	troules	trou[b]les	marked
+D4P02	35 18 47 66 59	arent	ar[g]ent	marked
+D4P02	35 85 85 47 31 35 54 26 47	allemaige	Allemaig[n]e;	marked
+D4P02	52 14 66 54 21 47 18 47	conidere	con[s]idere	marked
+D4P02	31 35 54 47 71 47	maiese	maies[t]e,	marked
+D4P02	18 47 71 14 85 47	resole	resol[u]e	marked
+D4P02	18 54 47	rie	rie[n]	marked
+D4P02	71 35 66	san	san[s]	marked
+D4P02	47 85 47 59 47 42 71	eleteus	ele[c]teu[r]s.	marked
+D4P03	71 47 54 26 66 42 18	seignur	seign[e]ur	marked
+D4P03	52	c	#	unread
+D4P03			[de]	added
+D4P03	31 47 59	met	[Maho]met	marked
+D4P03	35 42 47 71	aues	au[pr]es	marked
+D4P03	35 26	ag	ag[ent]	marked
+D4P04	57 14 42 71 47 18	bouser	[de]bou[r]ser	marked
+D4P04	42 18	ur	[po]ur	marked
+D4P04	47 71 84 31 54 26 66 47	espmigne	Esp[a]igne	marked
+D4P06	21 47 59 47	dete	de[pu]te	marked
+D4P06	14 42 85 14 54 59	ouloit	[v]ouloit	marked
+D4P06	71	s	[au]s	marked
+D4P06	21 71	ds	d[ict]s	marked
+D4P07	84 35 31 47 66 59	pament	pa[rte]ment	marked
+D4P07	85 35 31 57 35 71 71 35 42 18	lambassaur	l'ambassa[de]ur	marked
+D4P08	21	d	d[e	marked
+D4P08	85 35 66 21 18 47	landre	F]landre	marked
+D4P08	18 47 31 47 52 59 18 59	remectrt	remectr[oi]t	marked
+D4P08	85 47 31 18 47	lemre	l'em[pi]re	marked
+D4P10	42 42 47 66 21 54	uuendi	[Sc]uuendi	marked
+D4P10	35 35 54 18 47 71	aaires	a[ff]aires	marked
+D4P10			[de]	added
+D4P10	35 42 14 54	auoi	avoi[ent]	marked
+D4P10	18	r	[pou]r	marked
+D4P10	35 44 44 18 47	affre	aff[ai]re[s]	marked
