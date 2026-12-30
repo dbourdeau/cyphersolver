@@ -119,7 +119,7 @@
   "outcome": {
     "class": "read in part",
     "key": "partial",
-    "method": "read after matching with key from external sources",
+    "method": "read with known key",
     "method_basis": "Applied the Polish Cipher Bureau's solved Głaz dinome table (CAW-WBH I.301.8.631/2 p. 32 and I.301.8.631/5 p. 47, por. Jan Kowalewski) to the blind transcription of CAW-WBH I.301.8.628/4 pp. 91–92; the Polish Cipher Bureau already deciphered and translated the full message on 28 June 1920 (CAW-WBH I.301.8.639/4 p. 81, Rupniewski).",
     "key_evidence": "Polish Cipher Bureau solved key sheets CAW-WBH I.301.8.631/2 p. 32 and I.301.8.631/5 p. 47, independently confirmed by the Bureau's 28 June 1920 Polish translation on CAW-WBH I.301.8.639/4 p. 81 and by 0/200 shuffle and random-key controls.",
     "first_break": false,
@@ -192,7 +192,7 @@
     ],
     "texts": [
       {
-        "doc": "7068",
+        "doc": "7068", "reading_review": {"grade": "B", "by": "PR review of #5427 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The surviving part was read: the fights of the cavalry divisions near Novograd-Volynsk, clause by clause as in the Polish translation of 28 June 1920. 24 of 35 words exact when 48 counts as the three letters the sender used it for (16 if only as in the table)."},
         "label": "7068 · CAW-WBH I.301.8.628/4 pp. 91–92 (folios 389–390) · 1920-06-23 (relayed 1920-06-27; Bureau read 1920-06-28)",
         "language": "ru",
         "state": "read in part",

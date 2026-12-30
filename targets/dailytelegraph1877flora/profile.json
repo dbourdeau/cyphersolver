@@ -210,7 +210,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found.",
+   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
    "found": "not found",
    "used": false
   },
@@ -308,7 +308,6 @@
    "notes": "claimed per-occurrence score -2.279; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.803"
   },
   "class": "read in part",
-  "first_break": true,
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Forward Caesar shift by 3 (cipher - 3 mod 26), recovered directly from the pooled ciphertext of all six notices without any key sheet or crib.",
@@ -346,7 +345,7 @@
   ],
   "texts": [
    {
-    "doc": "1877-02-02",
+    "doc": "1877-02-02", "reading_review": {"grade": "A", "by": "PR review of #5339 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 24 of 27 cipher words exact. The text makes whole sentences."},
     "label": "The Daily Telegraph, 2 February 1877 (George to Flora)",
     "transcription": "transcription_1877-02-02.txt",
     "decryption": "decryption_1877-02-02.txt",
@@ -361,7 +360,7 @@
     "note": "24 of 27 cipher words (0.889) exact from the scan alone; 3 slip(s) marked in slips.tsv."
    },
    {
-    "doc": "1877-02-05",
+    "doc": "1877-02-05", "reading_review": {"grade": "B", "by": "PR review of #5339 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 20 of 23 cipher words exact. The sense is clear, but several words are corrected."},
     "label": "The Daily Telegraph, 5 February 1877 (George to Flora)",
     "transcription": "transcription_1877-02-05.txt",
     "decryption": "decryption_1877-02-05.txt",
@@ -376,7 +375,7 @@
     "note": "20 of 23 cipher words (0.870) exact from the scan alone; 3 slip(s) marked in slips.tsv."
    },
    {
-    "doc": "1877-02-14",
+    "doc": "1877-02-14", "reading_review": {"grade": "A", "by": "PR review of #5339 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 17 of 18 cipher words exact. The text makes whole sentences."},
     "label": "The Daily Telegraph, 14 February 1877 (George to Flora)",
     "transcription": "transcription_1877-02-14.txt",
     "decryption": "decryption_1877-02-14.txt",
@@ -391,7 +390,7 @@
     "note": "17 of 18 cipher words (0.944) exact from the scan alone; 1 slip(s) marked in slips.tsv."
    },
    {
-    "doc": "1877-03-05",
+    "doc": "1877-03-05", "reading_review": {"grade": "A", "by": "PR review of #5339 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 36 of 37 cipher words exact. The text makes whole sentences."},
     "label": "The Daily Telegraph, 5 March 1877 (George to Flora)",
     "transcription": "transcription_1877-03-05.txt",
     "decryption": "decryption_1877-03-05.txt",
@@ -406,7 +405,7 @@
     "note": "36 of 37 cipher words (0.973) exact from the scan alone; 1 slip(s) marked in slips.tsv."
    },
    {
-    "doc": "1877-04-05",
+    "doc": "1877-04-05", "reading_review": {"grade": "A", "by": "PR review of #5339 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 27 of 27 cipher words exact. The text makes whole sentences."},
     "label": "The Daily Telegraph, 5 April 1877 (George to Flora)",
     "transcription": "transcription_1877-04-05.txt",
     "decryption": "decryption_1877-04-05.txt",
@@ -421,7 +420,7 @@
     "note": "27 of 27 cipher words (1.000) exact from the scan alone; 0 slip(s) marked in slips.tsv."
    },
    {
-    "doc": "1877-05-07",
+    "doc": "1877-05-07", "reading_review": {"grade": "B", "by": "PR review of #5339 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 20 of 24 cipher words exact. The sense is clear, but several words are corrected."},
     "label": "The Daily Telegraph, 7 May 1877 (George to Flora)",
     "transcription": "transcription_1877-05-07.txt",
     "decryption": "decryption_1877-05-07.txt",

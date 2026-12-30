@@ -70,6 +70,8 @@ Thirteen words depart from the key by one or two letters (`slips.tsv`) and are m
 
 ## Prior art
 
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
+
 Searches of 29 December 2026 across this repository's `targets/`, `catalogue.json`, and web searches for *Bristol Times* 1864 cipher, `KDSSDR`, and `BNLLTMHB1SD` returned no prior reading.
 
 ## Sources and licence

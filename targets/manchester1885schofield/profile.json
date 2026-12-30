@@ -60,7 +60,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and web searches on 29 December 2026; no prior reading found.",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
    "found": "not found",
    "used": false
   },
@@ -128,7 +128,6 @@
  ],
  "outcome": {
   "class": "read in part",
-  "first_break": true,
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Custom ROT13-variant monoalphabetic substitution (ROT13 with cipher t mapped to plain s across all 19 attested cipher symbols), recovered directly from the ciphertext by exhaustive shift-plus-override search on en-modern order-4 LM without any key sheet or crib.",
@@ -171,7 +170,7 @@
   ],
   "texts": [
    {
-    "doc": "1885-06-15",
+    "doc": "1885-06-15", "reading_review": {"grade": "B", "by": "PR review of #5343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 31 of 37 cipher words exact. The sense is clear, but several words are corrected."},
     "label": "Manchester Evening News, 15 June 1885 (Charles Schofield)",
     "transcription": "transcription_1885-06-15.txt",
     "decryption": "decryption_1885-06-15.txt",

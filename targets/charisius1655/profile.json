@@ -110,16 +110,7 @@
       ],
       "result": "worked"
     },
-    {
-      "date": "2026-12-15",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 77 tokens, 32 types, de-1640s order 4: reading -1.934 per letter; random keys -2.763 (z 5.0); key annealed onto shuffled ciphertext best -1.963 (mean -2.009, z 2.5); annealer on the real text -1.955. Verdict: weak. The 13 Dec holdout (frozen key: letter signs, 6 and 10) stands.",
-      "result": "partial"
-    },
+    {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 80 tokens, 34 types, de-1640s order 4: reading -2.021 per letter; random keys -2.817 (z 4.8); key annealed onto shuffled ciphertext best -2.055 (mean -2.12, z 2.9); annealer on the real text -1.984. Verdict: underdetermined. The 13 Dec holdout (frozen key: letter signs, 6 and 10) stands.", "result": "partial"},
     {
       "date": "2026-12-30",
       "kind": "sibling key",
@@ -128,36 +119,7 @@
     }
   ],
   "outcome": {
-    "validation": {
-      "date": "2026-12-15",
-      "model": "de-1640s",
-      "file": "validation.tsv",
-      "tokens": 77,
-      "types": 32,
-      "tokens_per_type": 2.41,
-      "score": -1.934,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -2.763,
-          "sd": 0.167,
-          "max": -2.423,
-          "z": 5.0,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -2.009,
-          "sd": 0.03,
-          "max": -1.963,
-          "z": 2.5,
-          "p": 0.1429
-        }
-      },
-      "power": -1.955,
-      "verdict": "weak",
-      "notes": "2026-12-15 baseline run on 77 tokens before the 2026-12-30 addition of 183=bey (x2) and 142=KoenigvonDaenemark (now 80 read tokens in validation.tsv); 13 Dec RFC 3161 holdout stands."
-    },
+    "validation": {"date": "2026-12-30", "model": "de-1640s", "file": "validation.tsv", "tokens": 80, "types": 34, "tokens_per_type": 2.35, "score": -2.021, "nulls": {"random keys": {"n": 200, "mean": -2.817, "sd": 0.165, "max": -2.35, "z": 4.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.12, "sd": 0.034, "max": -2.055, "z": 2.9, "p": 0.1429}}, "power": -1.984, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.021; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -1.984"},
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
@@ -174,10 +136,7 @@
       "sender or date identified",
       "catalogue correction"
     ],
-    "verification": [
-      "statistical test",
-      "historical consistency"
-    ],
+    "verification": ["historical consistency"],
     "provenance": "contributed",
     "credits": [
       {

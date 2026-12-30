@@ -60,7 +60,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found.",
+   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
    "found": "not found",
    "used": false
   },
@@ -158,7 +158,6 @@
    "notes": "claimed per-occurrence score -2.146; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.146"
   },
   "class": "read",
-  "first_break": true,
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Custom alphanumeric monoalphabetic substitution (22 attested symbols: 15 letters and digits 1, 2, 3, 4, 6, 7, 8), recovered directly from the ciphertext by simulated annealing on en-modern order-4 LM without any key sheet or crib.",
@@ -196,7 +195,7 @@
   ],
   "texts": [
    {
-    "doc": "1877-05-07",
+    "doc": "1877-05-07", "reading_review": {"grade": "A", "by": "PR review of #5339 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 28 of 29 cipher words exact. The text makes whole sentences."},
     "label": "The Daily Telegraph, 7 May 1877 (Z. Z.)",
     "transcription": "transcription_1877-05-07.txt",
     "decryption": "decryption_1877-05-07.txt",

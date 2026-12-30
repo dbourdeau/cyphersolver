@@ -1,6 +1,6 @@
 # Chicherin to Kopp, Moscow ELLA Dispatch 243 (no. 6305), 19 October 1920 (`chicherin1920no243`)
 
-Status: read in part (31 of 65 lexical cipher words verbatim, 47.7%).
+Status: attempted, open (decoded, not read). Key recovered; 31 of 65 lexical cipher words stand verbatim (47.7%, under the 60% line).
 
 - **Catalogue**: `#11184` (D=3, I=3, S=4, class B)
 - **Archive source**: CAW-WBH I.301.8.660 part 1, f. 12, PDF p. 13, Stacja Radiotelegraficzna Torun intercept no. 1952 (received 21 October 1920, 19:18, by Faustman; Moscow radio no. 319, w. 115, dated 19 October 1920, dispatch no. 243 / footer no. 6305). [Archived WBH scan](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=13) · [Sources](sources.tsv)

@@ -568,7 +568,7 @@
    "none"
   ],
   "class": "read in part",
-  "fraction_read": 0.983,
+  "fraction_read": 0.958,
   "verification": [
    "matched control"
   ],
@@ -633,6 +633,14 @@
   ],
   "provenance": "mixed",
   "credits": [
+   {
+    "who": "hatai",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "R5450, R5455 and R5458: transcription, keys from the ciphertext alone, readings (pull request 5430)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5430",
+    "published": true
+   },
    {
     "who": "prabal",
     "role": "transcription",
@@ -815,6 +823,93 @@
     "note": "Decoded, not read; cipher words not counted (the decode has no word division). Catalogue 2403, sign family E1. Decoded by prabal-rje (pull request 825) with a key he recovered from the ciphertext alone; key table outside_prabal-rje_2026-11-19/key/R5445_p1_key.tsv; his frozen read is kept apart in the same folder; record page outside_prabal-rje_2026-11-19/r5445.md. Key not confirmed (page 1): no key sheet or clear passage checks it, and in the first review's solver control his key scores below what a hill-climbing solver reaches on the shuffled signs. Key table from the frozen read (page 1): its agreement with the frozen read holds by construction and does not test the key. By his statement the key is that of R5516, R5519 and R5522 (cart. 1598, catalogue 2634); not confirmed."
    },
    {
+    "doc": "R5450",
+    "label": "R5450 (contributed by roiponn)",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5430 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The whole postscript was read: what Cavalchino showed the envoy of Marino's letters from Florence, the names of Ridolfi, Soderini, Pitti and Lorenzo de' Medici. Connected Italian; 104 of 110 cipher words exact."
+    },
+    "transcription": [
+     "outside_roiponn_2026-12-30/r5450/r5450_transcription.txt"
+    ],
+    "decryption": [
+     "outside_roiponn_2026-12-30/r5450/decryption.txt"
+    ],
+    "reading": [
+     "outside_roiponn_2026-12-30/r5450/READING.md"
+    ],
+    "translation": [
+     "outside_roiponn_2026-12-30/r5450/READING.md"
+    ],
+    "state": "read in part",
+    "read_share": 0.945,
+    "cipher_words": 110,
+    "holes": 6,
+    "language": "it",
+    "note": "Key recovered from the ciphertext alone by roiponn (pull request 5430). The scans were not compared by the reviewer."
+   },
+   {
+    "doc": "R5455",
+    "label": "R5455 (contributed by roiponn)",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5430 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The whole text was read: the lord of Genoa, his nights in the Castelletto, his guards and his money. Connected Italian with many short holes; 131 of 149 cipher words exact."
+    },
+    "transcription": [
+     "outside_roiponn_2026-12-30/cluster1_r5455_r5458/r5455_transcription.txt"
+    ],
+    "decryption": [
+     "outside_roiponn_2026-12-30/cluster1_r5455_r5458/r5455_decryption.txt"
+    ],
+    "reading": [
+     "outside_roiponn_2026-12-30/cluster1_r5455_r5458/READING.md"
+    ],
+    "translation": [
+     "outside_roiponn_2026-12-30/cluster1_r5455_r5458/READING.md"
+    ],
+    "state": "read in part",
+    "read_share": 0.879,
+    "cipher_words": 149,
+    "holes": 18,
+    "language": "it",
+    "note": "Key recovered from the ciphertext alone by roiponn (pull request 5430). The scans were not compared by the reviewer."
+   },
+   {
+    "doc": "R5458",
+    "label": "R5458 (contributed by roiponn)",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5430 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The whole text was read: a messenger of Bartolomeo Colleoni with letters from Venice. The sense can be followed, but the first sentences are broken by holes; 49 of 70 cipher words exact."
+    },
+    "transcription": [
+     "outside_roiponn_2026-12-30/cluster1_r5455_r5458/r5458_transcription.txt"
+    ],
+    "decryption": [
+     "outside_roiponn_2026-12-30/cluster1_r5455_r5458/r5458_decryption.txt"
+    ],
+    "reading": [
+     "outside_roiponn_2026-12-30/cluster1_r5455_r5458/READING.md"
+    ],
+    "translation": [
+     "outside_roiponn_2026-12-30/cluster1_r5455_r5458/READING.md"
+    ],
+    "state": "read in part",
+    "read_share": 0.7,
+    "cipher_words": 70,
+    "holes": 21,
+    "language": "it",
+    "note": "Key recovered from the ciphertext alone by roiponn (pull request 5430). The scans were not compared by the reviewer."
+   },
+   {
     "doc": "R5453",
     "label": "R5453, pages 1 and 2 (contributed by prabal-rje)",
     "transcription": [
@@ -901,7 +996,7 @@
    }
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words of the two counted texts: R5464 943 of 953 unmarked (r5464_f75r_reading.md, review of #2581 count) and R5463 241 of 251 (review of #2533 count): 1,184 of 1,204. The box's other letters (decoded, not read) are not counted; they keep the class at read in part.",
+  "fraction_read_source": "Cipher words of the five counted texts: R5464 943 of 953 unmarked (r5464_f75r_reading.md, review of #2581 count) and R5463 241 of 251 (review of #2533 count): with R5450 104 of 110, R5455 131 of 149 and R5458 49 of 70 (pull request 5430): 1,468 of 1,533. The box's other letters (decoded, not read) are not counted; they keep the class at read in part.",
   "key": "partial",
   "gaps": [
    {

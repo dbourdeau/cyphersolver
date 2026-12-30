@@ -1,6 +1,6 @@
 # Bazaine and Castelnau to Napoleon III, Mexico, 3 December 1866 (catalogue 633)
 
-Status: read in part (46 of 85 numbers solid, 23 probable, 16 open). The clear text was already in print; the work here is the transcription and a partial key.
+Status: attempted, open (decoded, not read): 46 of 85 numbers solid (54%), 23 probable, 16 open. The clear text was already in print; the work here is the transcription and a partial key.
 
 ## What it is
 

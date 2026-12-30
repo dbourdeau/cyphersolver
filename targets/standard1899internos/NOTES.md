@@ -67,6 +67,8 @@ Seven word-level holes across the four notices (`slips.tsv`):
 
 ## Prior art
 
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
+
 Searches of 29-30 December 2026 across this repository's `targets/`, `catalogue.json`, Newspapers.com follow-up issues, and the web for *The Standard* 1 February 1899, 4-6 September 1899, and 11 June 1900, `INTER NOS`, `obcbmacig`, `hfojszzwbu`, and `psrfcca` returned no prior reading. No earlier reading was found; we welcome corrections if an earlier reading is known.
 
 ## Sources and licence

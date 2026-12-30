@@ -23,6 +23,7 @@ A worked line (opening seven words, sign by sign):
 
 - **The paper.** *The Standard* (London) carried one of late-Victorian Britain's busiest front-page personal ("agony") columns alongside *The Times*. This notice appears on page 1, column 2 of Tuesday 10 February 1891 (no. 20,778), headed with the drop numeral `5.` and signed `UNA.`.
 - **The message** (`reading_1891-02-10.md`): "When you have seen this send me a letter to let me know, then i will at once send a letter to the usual place to wait for you."
+- **Likely the same writers.** The notices headed `14.` and signed `26.` of 1889 (`../standard1889fourteen/`, the same shift of 1) and those from `5.` to `UNA` of July 1890 (`../standard1890una/`, a shift of 2) share the letters left at an aunt's town and the phrase "after seeing this, then shall know you have seen". This is an inference from the wording, not proved.
 - **Who.** Signed `UNA.`; the sender's and recipient's full identities are not known.
 
 ## The key
@@ -52,6 +53,8 @@ None. All 29 cipher words (96 letters) decode verbatim with 0 holes.
 - [x] retry: verified by a blind second transcription from a 2x crop.
 
 ## Prior art
+
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
 
 Searches of 29 December 2026 across this repository's `targets/`, `catalogue.json`, and web searches for *The Standard* 10 February 1891 and `Xifo zpv ibwf` returned no prior reading.
 

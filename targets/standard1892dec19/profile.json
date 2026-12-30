@@ -60,7 +60,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and the web on 29 December 2026; no prior reading found.",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and the web on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
    "found": "not found",
    "used": false
   },
@@ -132,7 +132,6 @@
  ],
  "outcome": {
   "class": "read",
-  "first_break": true,
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Forward Caesar +1 shift (decoded +25 mod 26), recovered directly from ciphertext alone by exhaustive search over all 51 simple shifts and reversed-alphabet slides on en-modern order-4 LM.",
@@ -170,7 +169,7 @@
   ],
   "texts": [
    {
-    "doc": "1892-12-19",
+    "doc": "1892-12-19", "reading_review": {"grade": "A", "by": "PR review of #5351 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 35 of 37 cipher words exact. The text makes whole sentences."},
     "label": "The Standard, 19 December 1892 (JT'U USVF! / GJUIFS)",
     "transcription": "transcription_1892-12-19.txt",
     "decryption": "decryption_1892-12-19.txt",

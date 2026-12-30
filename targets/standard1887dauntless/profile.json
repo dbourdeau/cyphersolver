@@ -60,7 +60,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and web searches on 29 December 2026; no prior reading found.",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
    "found": "not found",
    "used": false
   },
@@ -128,7 +128,6 @@
  ],
  "outcome": {
   "class": "read",
-  "first_break": true,
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "ROT13 (Caesar shift by 13), recovered directly from the ciphertext by exhaustive scoring over all 51 Caesar shifts and reversed-alphabet slides on en-modern order-4 LM without any key sheet or crib.",
@@ -166,7 +165,7 @@
   ],
   "texts": [
    {
-    "doc": "1887-09-24",
+    "doc": "1887-09-24", "reading_review": {"grade": "A", "by": "PR review of #5343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 90 of 92 cipher words exact. The text makes whole sentences."},
     "label": "The Standard, 24 September 1887 (DAUNTLESS.—B. S. T.)",
     "transcription": "transcription_1887-09-24.txt",
     "decryption": "decryption_1887-09-24.txt",

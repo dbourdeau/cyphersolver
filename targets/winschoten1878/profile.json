@@ -126,7 +126,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read", "first_break": "unpublished prior",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Self-reciprocal modified ROT13 (d=d, q=q, ij=l) recovered directly from the ciphertext via exhaustive search scored by fr-modern order-4 character LM (derive_key.py).",
@@ -198,7 +198,7 @@
   ],
   "texts": [
    {
-    "doc": "1878-04-20",
+    "doc": "1878-04-20", "reading_review": {"grade": "A", "by": "PR review of #5223 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as French sentences: 85 of 89 cipher words exact. The text makes whole sentences."},
     "label": "Winschoter courant, 20 April 1878 (SENAF)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",

@@ -29,7 +29,7 @@ A worked opening from 24 January 1899 (cipher words only):
   1. **7 January 1899** (`reading_1899-01-07.md`): *"HAS anything happened? Did you not receive my official letter twenty nine? Am ill and wretched. For Gods sake write and assure me still love me or shall go mad—STRING."*
   2. **24 January 1899** (`reading_1899-01-24.md`): *"THANK GOD.—Anxious your health. Will remain to 2nd, none know my arrival till 3rd, when go A. Meet you 12 oclock. Say where. Loug [Long] country drive till 6. Love kisses. Ever yours.—STRING."*
   3. **26 January 1899** (`reading_1899-01-26.md`): *"GLAD better. 31st W's birthday. Arr. P 3rd. Blow holiday. Do meet me cab. Await you nightly place indicated 6. Make note questions.—STRING."*
-- **Prior-art search.** Searches of the repository, subsequent issues of *The Standard* (1898-1900), and web/code indices for distinctive cipher tokens (`XLERO`, `sjjmgmep`, `avixglih`, `fmvxlhec`, `rmklxpc`) found no earlier reading; we welcome corrections if an earlier reading is known.
+- **Prior-art search.** Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made. Searches of the repository, subsequent issues of *The Standard* (1898-1900), and web/code indices for distinctive cipher tokens (`XLERO`, `sjjmgmep`, `avixglih`, `fmvxlhec`, `rmklxpc`) found no earlier reading; we welcome corrections if an earlier reading is known.
 
 ## Key recovery and verification
 

@@ -21,7 +21,7 @@
    "length": {
     "tokens": 93,
     "unit": "mixed",
-    "measured": false
+    "measured": true
    },
    "transcription": {
     "by": "llm from images",
@@ -47,7 +47,7 @@
    "length": {
     "tokens": 85,
     "unit": "mixed",
-    "measured": false
+    "measured": true
    },
    "transcription": {
     "by": "llm from images",
@@ -73,7 +73,7 @@
    "length": {
     "tokens": 90,
     "unit": "mixed",
-    "measured": false
+    "measured": true
    },
    "transcription": {
     "by": "llm from images",
@@ -181,12 +181,15 @@
    {
     "who": "chikchikchak",
     "role": "solution",
-    "date": "2026-12-30"
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5424",
+    "note": "Transcription, key, reading and translation, with an AI agent; text CC BY 4.0, code MIT (issue #5424, pull request #5425)."
    },
    {
     "who": "didier-muller",
     "role": "pointer",
-    "note": "scans"
+    "note": "scans",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1876/"
    }
   ],
   "gaps": [],
@@ -199,6 +202,10 @@
     "translation": "translation_en.txt",
     "state": "read",
     "language": "fr",
+    "cipher_words": 31,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {"grade": "A", "by": "PR review of #5425 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Connected French; all words explained by the key, one sign for one sound; the misprint 9 for g of 14 October is corrected by the printing of 15 October. No person has checked it."},
     "summary": "The writer asks Lili to write and to drop the letter on the path."
    },
    {
@@ -209,6 +216,10 @@
     "translation": "translation_en.txt",
     "state": "read",
     "language": "fr",
+    "cipher_words": 32,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {"grade": "A", "by": "PR review of #5425 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Connected French; all words explained by the key, one sign for one sound. No person has checked it."},
     "summary": "The writer thanks her for a letter and asks for another."
    },
    {
@@ -219,6 +230,10 @@
     "translation": "translation_en.txt",
     "state": "read",
     "language": "fr",
+    "cipher_words": 34,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {"grade": "A", "by": "PR review of #5425 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Connected French; all words explained by the key, one sign for one sound; three worn signs settled on the enlarged crop. No person has checked it."},
     "summary": "The writer sees Lili often but she no longer writes."
    }
   ],

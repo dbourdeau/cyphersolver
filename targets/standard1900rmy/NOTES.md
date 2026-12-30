@@ -54,6 +54,8 @@ One compositor slip (`slips.tsv`):
 
 ## Prior art
 
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
+
 Searches of 29 December 2026 across this repository's `targets/`, `catalogue.json`, Newspapers.com (1900-1905), and the web for *The Standard* 28 December 1900, `R. M. Y.`, `surplvhv`, `txhvwlrq`, and `vwuhqjwk` returned no prior reading. No earlier reading was found; we welcome corrections if an earlier reading is known.
 
 ## Sources and licence

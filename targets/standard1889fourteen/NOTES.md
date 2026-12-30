@@ -37,6 +37,7 @@ A worked opening line (4 June 1889, letter by letter, `-1 mod 26`):
   - **9 July 1889:** "Shall arrive at aunts town at twelve thirty five. Shall wait bet[wee]n station and cathol[i]c [c]hurch t[i]ll five, Try utmost. Tel[e]graph if impossi[b]le [b]efore ten tu[e]sday morning."
   - **13 July 1889:** "Every lette[r] safely received. Sending another letter same address, and place aunts town, call there after sunday, then letter will have arrived, shall send letter there every sunday, untill furt[h]er notice."
   - **4 December 1889:** "If you have receiv[e]d letter wish you would write m[e] [at] onc[e], a[n]d t[e]ll me you ar[e] not cross, if you dont shall think you are."
+- **Likely the same writers later.** `../standard1890una/` (July 1890, a shift of 2, from `5.` to `UNA`) also uses an "aunts town" for letters and the phrase "after seeing this, then shall know you have seen this". `../standard1891una/` (February 1891, from `UNA` to `5.`) has the same shift of 1 as here. This is an inference from the wording, not proved.
 - **Context.** A six-month clandestine correspondence in which `26` repeatedly urges `14` not to elope ("bolt") until `14` is free, arranges Poste Restante delivery under the cover initials `A.B` at the town where an aunt lives, and schedules a rendezvous between the railway station and the Catholic church.
 
 ## The key
@@ -75,6 +76,8 @@ Twenty holes across six notices (`slips.tsv`), all typical Victorian typesetting
 - [x] retry: verified by a blind second transcription of all seven notices plus 4x–5x zooms.
 
 ## Prior art
+
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
 
 Searches of 29 December 2026 across this repository's `targets/`, `catalogue.json`, and web searches for *The Standard* 1889, `Vuufsmy`, `Xifo zpv dpnf`, and `impossible to bolt` returned no prior reading. No earlier reading was found; we welcome corrections if an earlier reading is known.
 

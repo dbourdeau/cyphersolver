@@ -26,6 +26,7 @@ A worked line (17 July 1890, line 1, letter by letter):
 - **A linked two-part exchange.** Both notices appear in the front-page personal column of *The Standard* addressed to `UNA` and signed `"5."`:
   - **17 July 1890** (`reading_1890-07-17.md`): *"Find letter waiting at aunts town, fetch letter soon as able."*
   - **25 July 1890** (`reading_1890-07-25.md`): *"Letter been waiting at usual place since the seventeenth, fetch letter soon, dont write after the thirtyfirst, send paper after seeing this, then shall know you have seen this."*
+- **Likely the same writers in 1889.** The notices headed `14.` and signed `26.` (`../standard1889fourteen/`, a shift of 1) also send letters to an "aunts town" and use the phrase "after seeing this, then i shall know you have seen it". This is an inference from the wording, not proved.
 - **Internal cross-reference.** The phrase *"since the seventeenth"* in the 25 July notice explicitly confirms that it is a direct follow-up to the 17 July notice after the waiting letter went uncollected for eight days. (A separate notice on 10 February 1891 in *The Standard*—addressed to `5.` and signed `UNA.`—uses a different key, forward Caesar +1, and is documented separately.)
 
 ## The key
@@ -55,6 +56,8 @@ None (`slips.tsv` has zero entries). Every cipher word in both notices decodes v
 - [x] retry: verified by completely blind second transcriptions of both scans (`work/readers.tsv`: 49/49 = 100.0% on 17 July, 139/143 = 97.2% on 25 July, 188/192 = 97.9% overall) plus 8x pixel zoom of all four `c/e` doubts.
 
 ## Prior art
+
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
 
 Searches of 29-30 December 2026 across this repository's `targets/`, `catalogue.json`, Newspapers.com follow-up issues, F. E. Hulme (*Cryptography*, 1898), and the web for *The Standard* 17 July and 25 July 1890, `UNA`, `ngvvgt`, `yckvkpi`, and `ugxgpvggpvj` returned no prior reading. No earlier reading was found; we welcome corrections if an earlier reading is known.
 

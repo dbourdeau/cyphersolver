@@ -26,7 +26,7 @@ A worked excerpt from 2 March 1885:
   1. **24 February 1885** (`reading_1885-02-24.md`): *"TAX, pattern, packet Boat will leave for Liberty on twenty-four. July second to 24. Sunday. Mill. remains at 17. till fifteenth Year.—Noel. The, letter, is, proba[b]ly, destroyed."*
   2. **2 March 1885** (`reading_1885-03-02.md`): *"E M D.—Sunday, Tuesday 9. Wednesday 24. February. July 13, second. Noel. Year. received, flowers, penwiper, and, diary, on, saturda[y], morning; many, thanks, darling, beloved."*
 - **Historical detail.** The Saturday morning acknowledged on Monday 2 March 1885 was 28 February 1885, four days after the 24 February warning about a lost letter; a cloth or leather penwiper, flowers, and a diary were classic Victorian personal gifts.
-- **Prior-art search.** Searches of the repository, *The Standard* (1883-1888) for both cipher words (`exmmxk`, `kxvxboxw`, `uxehoxw`, `fhkgbgz`, `matgdl`, `wtkebgz`) and decoded text (`penwiper`), and web/code indices found no other notices in this key and no earlier reading; we welcome corrections if an earlier reading is known.
+- **Prior-art search.** Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made. Searches of the repository, *The Standard* (1883-1888) for both cipher words (`exmmxk`, `kxvxboxw`, `uxehoxw`, `fhkgbgz`, `matgdl`, `wtkebgz`) and decoded text (`penwiper`), and web/code indices found no other notices in this key and no earlier reading; we welcome corrections if an earlier reading is known.
 
 ## Key recovery and verification
 

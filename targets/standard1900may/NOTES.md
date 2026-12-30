@@ -63,6 +63,8 @@ Seven words carry single-character compositor or manuscript-reading slips (`slip
 
 ## Prior art
 
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
+
 Searches of 29 December 2026 across this repository's `targets/`, `catalogue.json`, and web searches for *The Standard* 10 November 1900, `Fddmiyy`, `Y24mhix`, and `Shirley Rd Vicarage Lane Stratford` returned no prior reading.
 
 ## Sources and licence

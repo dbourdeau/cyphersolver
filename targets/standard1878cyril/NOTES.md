@@ -56,6 +56,8 @@ Two slips (`slips.tsv`):
 
 ## Prior art
 
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
+
 Searches of 29 December 2026 across this repository's `targets/`, `catalogue.json`, and web searches for *The Standard* 29 April 1878 and `CYRIL BROWN Uibolt gps mfuufs` returned no prior reading.
 
 ## Sources and licence

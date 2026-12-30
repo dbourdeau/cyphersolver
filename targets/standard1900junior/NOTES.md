@@ -53,6 +53,8 @@ None. All 28 cipher words (126 letters) decode verbatim with 0 holes.
 
 ## Prior art
 
+Not compared: Jean Palmer (Tony Gaffney), *The Agony Column Codes & Ciphers* (2005), a printed book with over a thousand Victorian newspaper cipher notices, many of them solved. It may hold this one, so no claim to be first is made.
+
 Searches of 29 December 2026 across this repository's `targets/`, `catalogue.json`, and web searches for *The Standard* 25 January 1900 and `Opuijoh` returned no prior reading.
 
 ## Sources and licence

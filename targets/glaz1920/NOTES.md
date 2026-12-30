@@ -2,8 +2,10 @@ The Polish Cipher Bureau read this message on 28 June 1920 ([CAW-WBH I.301.8.639
 
 # First Cavalry Army Numerical Cipher `Głaz` (Catalogue `7068`), 23 June 1920
 
+Status: no write-up (the Polish Cipher Bureau read this message on 28 June 1920).
+
 - **Status:** partial Russian decipherment from surviving 108-word intercept (`24/35 = 68.6%` cipher words under merged `48 = ы/и/й`; `16/35 = 45.7%` under strict single-letter `48 = ы`; `11` holes; words known only from the 28 June 1920 Polish translation are excluded; key `partial`; `first_break: false`)
-- **Method:** `read after matching with key from external sources` (Polish Cipher Bureau solved-key sheets for `Głaz`: [CAW-WBH I.301.8.631/2 p. 32](https://web.archive.org/web/20200704062805id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_2.pdf#page=32) and [I.301.8.631/5 p. 47](https://web.archive.org/web/20200704154922id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_5.pdf#page=47), por. Jan Kowalewski)
+- **Method:** `read with known key` (Polish Cipher Bureau solved-key sheets for `Głaz`: [CAW-WBH I.301.8.631/2 p. 32](https://web.archive.org/web/20200704062805id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_2.pdf#page=32) and [I.301.8.631/5 p. 47](https://web.archive.org/web/20200704154922id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_5.pdf#page=47), por. Jan Kowalewski)
 - **Cipher intercept:** [CAW-WBH, NDWP Oddział II, I.301.8.628/4 pp. 91–92](https://web.archive.org/web/20200703163504id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_4.pdf#page=91) (folios `389–390`, Polish Field Station No. 6, `kopja wtora`, `108 wyr.` of a `190`-group dispatch dated `23 June 1920`, relayed `27 June 1920` at `10:10` by `kapral Jeszke`)
 - **Contemporary translation:** [CAW-WBH, NDWP Oddział II, I.301.8.639/4 p. 81](https://web.archive.org/web/20200704155149id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_639_4.pdf#page=81) (folio `447`, `SZYFR № 26352/II`, received `27/VI`, deciphered `28/VI` by `Rupniewski`, signed `Kowalewski`)
 - **Correspondents:** Soviet First Cavalry Army Staff (`Krapiwna`, Budyonny's army) → Southwestern Front Staff

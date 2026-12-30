@@ -173,6 +173,12 @@
   ],
   "credits": [
    {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "first public reading, in part: transcription, key recovered from the text, reading and translation (241 of 268 words, code groups open), with Claude; dating from Sanudo (issue #5210)"
+   },
+   {
     "who": "hatai",
     "role": "solution",
     "date": "2026-12-30",
@@ -188,7 +194,7 @@
   "key_evidence": "Surviving Sforza chancery key sheet DECODE R2663 (ÖNB Vienna, Cod. Vind. Pal. 2398, f. 165v–166r, dated Milan 17 Jan 1496, headed 'Cum D. Petro Griffo ore Pisanorum'), located after ciphertext-only recovery: all 73 non-open sign types used in R5490 (42 letter signs, 9 Gemine doubles, 10 word signs, 10 nomenclators, 2 nulls) agree 100% (key_r2663.tsv).",
   "texts": [
    {
-    "doc": "R5490",
+    "doc": "R5490", "reading_review": {"grade": "A", "by": "PR review of #5357 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole letter was read in Italian and English: the king leaves Lyon to raise money, the mission to Hungary, Orléans and Trivulzio for Asti, the Florentines. Connected sentences; 261 of 266 words exact, a few odd forms kept as they stand. decode.py gives the file again."},
     "label": "R5490, ASMi cart. 1598 no. 16: Pietro Griffo (Lyon) to Duke Ludovico Sforza on Charles VIII, Spain, Hungary, Orléans/Trivulzio, Genoa, Florence, and Ligny (c. Feb–Mar 1496)",
     "transcription": [
      "transcription.txt"
