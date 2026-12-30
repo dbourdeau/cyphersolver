@@ -81,6 +81,10 @@ This is recorded as the sender's version of the wire, decoded in part (three wor
 
 Issue #2636 (Vincent Johansson, GitHub OrjanLax345, AI-assisted, 17 Dec 2026) transcribed the whole wire and decoded the other runs with `key.tsv` unchanged (`transcription_1561-12-13.txt`, `decryption_1561-12-13.txt`, `reading_1561-12-13.md`): ZTWBG LZNKA MLMK PBZF GOTH = *triunfo está* (two pairs repaired, zt for zo and mk for mj), GTHBI BKHZN = *tregua* (gt for go, hb for wb; its a fused to the clear *atratare*), PYZQN ZAIBX = *con Méx* (n and x clear inside the run). Checked at the round-14 review: the typed text compared with the CEHM scan line by line and every pair redecoded from the card. The pencil notes of the time over the runs (*armisticio*, *riunf*, *esta*, *co mex*) and the vertical "(No se entiende)" show the receiver got that far and stopped. The contributor's statement that the wire had no mention in this repository is wrong (this section). Count 45 of 48 words (93.8%); not added to the 39 of 41 above, class unchanged (read in part). Credit: Vincent Johansson (full transcription and the remaining runs).
 
+## Added on 29 December 2026
+
+- [gonzalezgarza_mar1911_beling/](gonzalezgarza_mar1911_beling/NOTES.md): CMXV.14.1348.2-5 (12 March 1911): 2 of 2 cipher words with this card, read, not in the counts above. It is the earliest use of the card known here. By Andrew Beling, with AI agents (PR #5045).
+
 ## Remaining gaps
 
 - "Ag": the letters are certain, the person is not identified - blocker: needs-physical-access; the period sources that might name him (the recipients' papers, Narváez 2011 and 2019) were not searched

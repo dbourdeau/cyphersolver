@@ -296,7 +296,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "A homophonic table: two-figure numbers and the signs $ (RR) and % (LL), several for most letters, 58 signs in the hashed table and two added since (key.tsv). The last figure mostly tells the letter: 37, 57 and 97 are A; 35, 55, 65 and 95 E; 32, 52 and 92 I.",
+  "summary": "A homophonic table: two-figure numbers and the signs $ (RR) and % (LL), several for most letters, 58 signs in the hashed table and two added since (key.tsv). The last figure mostly tells the letter: 37, 57 and 97 are A; 35, 55 and 95 E; 32, 52 and 92 I.",
   "symbol_kind": "digits and symbols",
   "distinct_symbols": 62,
   "diacritics": {
@@ -373,10 +373,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.894,
+  "fraction_read": 0.882,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "76 clean cipher words of 85 (scripts/decrypt.py)",
+  "fraction_read_source": "75 clean cipher words of 85 (scripts/decrypt.py)",
   "verification": [
    "matched control",
    "statistical test",
@@ -418,7 +418,8 @@
     "role": "key corrected",
     "note": "Andrew Beling, with AI agents: 46 = y confirmed, 59 = c and 98 = h added, from DCXXI.11.1070.1 (beling/, PR #4977).",
     "date": "2026-12-29"
-   }
+   },
+   {"who": "ajbeling", "role": "transcription", "date": "2026-12-29", "note": "Andrew Beling, with AI agents: four letters of 1922 in the same key (DCXXI.4.382.1, 4.402.2, 5.528.2, 6.539.1); PR #5151, beling_1922/; not in the counts of this record."}
   ],
   "gaps": [
    {
@@ -515,18 +516,18 @@
      "by": "PR review of #4023 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Mostly names, which fit the clear text. 18 of 18 exact. The words were known from the notes of the time and helped to build the key. Scan not opened in the review."
+     "note": "Mostly names, which fit the clear text. 17 of 18 exact (18 with 65 = e, before 29 December 2026). The words were known from the notes of the time and helped to build the key. Scan not opened in the review."
     },
     "reading": "texts/DCXXI.11.1056.2_reading.md",
     "translation": "texts/DCXXI.11.1056.2_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 1.0,
+    "read_share": 0.944,
     "cipher_words": 18,
-    "holes": 0,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "José Mariscal, Ernesto Zorrilla, Gálvez, Aguirre; General Gilberto Márquez goes to the coast of Oaxaca; leaders of Puebla; the movement of Nautla, with help from Puebla and Hidalgo; Victoriano Fuentes.",
-    "note": "18 of 18 cipher words clean; 17 with the key as it was before the test. Page 1 only. Clear of the time on the page."
+    "note": "17 of 18 cipher words clean; 16 with the key as it was before the test. Page 1 only. Clear of the time on the page."
    },
    {
     "doc": "DCXXI.11.1098.2",

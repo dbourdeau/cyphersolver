@@ -235,8 +235,7 @@ tokens, `1` unvalued token `X5`).
 - tied or flicked circle pairs (106v 1.1, 5.9, and about 20 other places) - read: tied pair = n; checked: image, decode,
   transcription; R5 and the 106v checker wrote a circle whose top stroke runs into the next as `s o`; on recheck these
   are tied pairs (the chart's rule), so no value changes.
-- circle runs (106r and 106v, 10 places) - read: the order of a and n from the sense; checked: image (106r 23.8 manu,
-  by the review), decode, transcription; the circles are evenly spaced, so the key cannot tell a+n from n+a.
+- circle runs (106r and 106v, 10 places) - read: the order of a and n from the sense; checked: decode, transcription, image (106r 23.8 manu, by the review); the circles are evenly spaced, so the key cannot tell a+n from n+a.
 
 ## Checks
 First cold check, 6 Dec 2026, by an AI agent of ours that built none of rounds 1-4 (keys, transcriptions, tests,

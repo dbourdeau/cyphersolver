@@ -262,10 +262,45 @@
    "kind": "verification",
    "what": "Tarruck Wheeler's separate reading (issue #3274) used as a third reading, by one rule in both directions (third_reading_rule.md), with the museum's photographs: 9 holes become sure, 3 sure words become holes, mitnander is one word. 405 of 423.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Two more alphabets in the diary inv. 1984-1049 (image 140) and the birth date in inv. 1984-1048 (image 14), sent by Tarruck Wheeler, compared with the photographs: they agree. Neither alphabet is that of the cards.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-22", "model": "de-modern", "file": "validation.tsv", "tokens": 1929, "types": 22, "tokens_per_type": 87.68, "score": -1.824, "nulls": {"random keys": {"n": 200, "mean": -7.323, "sd": 0.559, "max": -5.848, "z": 9.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -5.114, "sd": 0.057, "max": -5.025, "z": 57.5, "p": 0.1429}}, "power": -2.995, "verdict": "pass", "notes": "docs/_validate.py on the six cards, run at the write-up"},
+  "validation": {
+   "date": "2026-12-22",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 1929,
+   "types": 22,
+   "tokens_per_type": 87.68,
+   "score": -1.824,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.323,
+     "sd": 0.559,
+     "max": -5.848,
+     "z": 9.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -5.114,
+     "sd": 0.057,
+     "max": -5.025,
+     "z": 57.5,
+     "p": 0.1429
+    }
+   },
+   "power": -2.995,
+   "verdict": "pass",
+   "notes": "docs/_validate.py on the six cards, run at the write-up"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -305,6 +340,13 @@
     "date": "2026-12-22",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/3173#issuecomment-7971011404",
     "note": "separate reading; corrected the dates of cards 04 and 10, the places and the names Kätche and Spittel"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "identification",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5176",
+    "note": "Hermann Rech's birth date, two more secret alphabets in his diary, the notes in the margins, and a wrong year on the page"
    }
   ],
   "gaps": [
@@ -319,7 +361,8 @@
    },
    {
     "item": "clear notes in the margins",
-    "blocker": "workable"
+    "blocker": "workable",
+    "detail": "copied by Tarruck Wheeler with doubtful words (margin_notes.md); not compared with the photographs here"
    },
    {
     "item": "card of 8 December 1913 (diary 1984-1049, image 144): one reading with the key in hand, 68 of 73 words",
@@ -330,7 +373,13 @@
   "texts": [
    {
     "doc": "card12",
-    "reading_review": {"grade": "A", "by": "PR review of #3173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: connected, 59 of 60 words sure. Card image not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3173 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as sentences against the decryption and the English: connected, 59 of 60 words sure. Card image not compared."
+    },
     "label": "Luise to Hermann Rech, postmark 1913",
     "transcription": "card12.txt",
     "decryption": "decryption12.txt",
@@ -346,7 +395,13 @@
    },
    {
     "doc": "card10",
-    "reading_review": {"grade": "A", "by": "PR review of #3173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: connected, 98 of 100 words sure. The first lines were compared with the card image and agree."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3173 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as sentences against the decryption and the English: connected, 98 of 100 words sure. The first lines were compared with the card image and agree."
+    },
     "label": "Luise to Hermann Rech, 16 Jan 1914",
     "transcription": "card10.txt",
     "decryption": "decryption10.txt",
@@ -362,7 +417,13 @@
    },
    {
     "doc": "card04",
-    "reading_review": {"grade": "A", "by": "PR review of #3173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: connected, 93 of 96 words sure. Held at \"read in part\" by the contributor's own rule on the second reader. Card image not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3173 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as sentences against the decryption and the English: connected, 93 of 96 words sure. Held at \"read in part\" by the contributor's own rule on the second reader. Card image not compared."
+    },
     "label": "Luise to Hermann Rech, 13 Jul 1913",
     "transcription": "card04.txt",
     "decryption": "decryption04.txt",
@@ -378,7 +439,13 @@
    },
    {
     "doc": "card08",
-    "reading_review": {"grade": "A", "by": "PR review of #3173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: connected, 55 of 58 words sure. Card image not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3173 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as sentences against the decryption and the English: connected, 55 of 58 words sure. Card image not compared."
+    },
     "label": "Luise to Hermann Rech, 19 Sep 1915",
     "transcription": "card08.txt",
     "decryption": "decryption08.txt",
@@ -394,7 +461,13 @@
    },
    {
     "doc": "card06",
-    "reading_review": {"grade": "B", "by": "PR review of #3173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: the sense carries through, but 16 of 70 words are probable, destroyed or open and the last sentence is broken. Card image not compared."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3173 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as sentences against the decryption and the English: the sense carries through, but 16 of 70 words are probable, destroyed or open and the last sentence is broken. Card image not compared."
+    },
     "label": "Luise to Hermann Rech, postmark 1915",
     "transcription": "card06.txt",
     "decryption": "decryption06.txt",
@@ -410,7 +483,13 @@
    },
    {
     "doc": "card02",
-    "reading_review": {"grade": "A", "by": "PR review of #3173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: connected, 40 of 40 words sure. Card image not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3173 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read the German as sentences against the decryption and the English: connected, 40 of 40 words sure. Card image not compared."
+    },
     "label": "Luise to Hermann Rech, 3 Feb 1916",
     "transcription": "card02.txt",
     "decryption": "decryption02.txt",

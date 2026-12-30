@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "wessel1771",
- "title": "Teodor Wessel, cipher letter of 24 March 1771 (6 articles, Bar Confederation; AP Łódź 39/592/0/1.4/142): dotted pigpen substitution, key learned from the glossed reply of 10 April, read in part",
+ "title": "Wessel and Gomoliński, three letters in a dotted pigpen cipher, March 1771",
  "documents": [
   {
    "id": "apl-bartoszewicz-142-24mar1771",
@@ -26,7 +26,7 @@
     "tokens": 1379,
     "distinct": 28,
     "unit": "symbols",
-    "measured": false,
+    "measured": true,
     "file": "transcriptions/consensus_decrypt.txt"
    },
    "transcription": {
@@ -34,6 +34,70 @@
     "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl), not reproduced",
     "image_quality": "fair",
     "notes": "Two independent passes (Claude Opus 5.5) on each half of the left column, agreement about 94 % of the lines at letter level, then a third targeted pass (Claude Sonnet 5.5) on the 84 diverging places and on the signs r, D**, U**, and an arbitration (majority, else third pass if 'high' confidence, else first pass). A blind fourth pass (Claude Opus 5.6, 23 Dec 2026) equals the consensus on 95.7 % of the signs; the 56 disagreements were looked at on the scan and settled by two of three. Dot counts (0, 1, 2) are the main source of error. Not checked by a person."
+   }
+  },
+  {
+   "id": "wessel-1mar1771",
+   "read": "read in part",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Teki Wessla, 39/592/0/1.4/157, scans 55-60, left column",
+   "date": "headed 1 April 1771, probably 1 March 1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "Teodor Wessel -> Karol Gomoliński",
+   "language": "Polish",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Clear letters by an old hand over some lines, noted in the transcription file."
+   },
+   "length": {
+    "tokens": 1686,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/1771-03-01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl)",
+    "image_quality": "good",
+    "notes": "By the contributor of issue #4992 with an AI model, knowing the reading. Not blind and not checked by a person."
+   }
+  },
+  {
+   "id": "gomolinski-16mar1771",
+   "read": "read",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Teki Wessla, 39/592/0/1.4/157, scans 55-61, right column",
+   "date": "16 March 1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "Karol Gomoliński -> Teodor Wessel",
+   "language": "Polish",
+   "pages": 7,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "Clear letters by an old hand over some lines, noted in the transcription file."
+   },
+   "length": {
+    "tokens": 2498,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/1771-03-16.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl)",
+    "image_quality": "good",
+    "notes": "By the contributor of issue #4992 with an AI model, knowing the reading. Not blind and not checked by a person."
    }
   }
  ],
@@ -158,21 +222,33 @@
    ],
    "what": "The letter compared with its clear draft of 23 March 1771 (unit 157, scans 44-46) by Krzysztof Atlasiewicz (issue #4820); by the author's count it confirms 51 of 57 probable or restored words. Five places checked on the public scans in the review: 195 -> 199 of 252 words certain; U** = h removed from the key. The author's transcription of the draft was added on the same day (CC BY 4.0); its first page (scan 44) agrees with the scan.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "The key run on the two letters of unit 157, scans 55-61 (issue #4992). One sign added, L** = x.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Counted again by script: 257 of 316 and 466 of 485 words exact; 260 of 317 and 467 of 485 after the contributor corrected four signs on 29 December 2026. Silent corrections of the contributor marked.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines on the same scans, gave the key; the letter of 24 March, not used for the key, reads as Polish with 79.0 % of words certain.",
+  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines, gave the key; the three letters were not used for it, except that the signs for p (bare r) and f were set from the letter of 24 March itself.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.79,
+  "fraction_read": 0.8786,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict count in reading.md: 199 certain of 252 words (probable and restored words are holes); 97.6 % when probable words are counted. 195 before 29 Dec 2026, 173 before the 23 Dec 2026 pass.",
+  "fraction_read_source": "Strict count over three letters: 926 of 1054 words exact (199/252, 260/317, 467/485); corrected and supplied words are holes.",
   "first_break": false,
   "verification": [
    "independent clear copy"
@@ -212,6 +288,13 @@
     "date": "2026-12-28",
     "note": "Issue #4820: compared the letter with its clear draft (unit 157, scans 44-46), found the addressee Gomoliński, corrected four places and one key value, and transcribed the draft, with Claude (Opus 5.6)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4820"
+   },
+   {
+    "who": "atlasiewicz",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4992",
+    "note": "The two letters of unit 157: found, transcribed, read and translated with the published key, plus one sign (L** = x), with an AI model; CC BY 4.0."
    }
   ],
   "gaps": [
@@ -227,8 +310,23 @@
    },
    {
     "item": "The reply of 10 April (right column) and the French letter on scans 35-37 are not read here",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "same key; the reply carries its own clear text"
+   },
+   {
+    "item": "letter of 1 March: 57 words corrected, supplied or doubtful",
+    "blocker": "workable",
+    "detail": "look at the dots on the public scans"
+   },
+   {
+    "item": "letter of 16 March: 18 words corrected or supplied",
+    "blocker": "workable",
+    "detail": "same check"
+   },
+   {
+    "item": "clear French postscript, scans 61-62 (not transcribed), and scan 47 (transcribed and decoded, not read)",
+    "blocker": "workable",
+    "detail": "transcribe the postscript; write a reading and translation of scan 47"
    }
   ],
   "texts": [
@@ -241,7 +339,7 @@
     "translation": "translation.md",
     "language": "pl",
     "state": "read in part",
-    "read_share": 0.79,
+    "read_share": 0.7897,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4820 (AI agent, for the maintainers); not a person",
@@ -250,10 +348,57 @@
      "note": "199 certain, 47 probable, 6 restored of 252; five places looked at on the public scans; the letter agrees in sense with its clear draft as given in issue #4820. Reads as six connected Polish articles."
     },
     "summary": "Instructions from the Bar Confederation circle: insist against the old opinion in the interest of the Senate, console Dzierzanowski and have him write to Pulaski and Walewski, gather well-meaning people at Presov with the Ordynat and the voivode's wife of Belz, and keep away from projects and decoys. The reply of 10 April confirms articles 1, 4, 5 and 6.",
-    "note": "Words marked {probable} need a corrected sign; [restored] words are holes."
+    "note": "Words marked {probable} need a corrected sign; [restored] words are holes.",
+    "cipher_words": 252,
+    "holes": 53
+   },
+   {
+    "doc": "wessel-1mar1771",
+    "label": "Wessel to Gomoliński, probably 1 March 1771",
+    "transcription": "transcriptions/1771-03-01.txt",
+    "decryption": "decryption_1771-03-01.txt",
+    "reading": "reading_1771-03-01.md",
+    "translation": "translation_1771-03-01.md",
+    "state": "read in part",
+    "language": "pl",
+    "cipher_words": 317,
+    "holes": 57,
+    "read_share": 0.8202,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4992 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "260 of 317 words exact; sense throughout, but many words need one letter changed, and a clause in article 6 is not settled. No person has checked it."
+    },
+    "summary": "Eight articles: the plague, Prince Radziwiłł, Dzierżanowski, the oath asked of the senators, the project of entering the country."
+   },
+   {
+    "doc": "gomolinski-16mar1771",
+    "label": "Gomoliński to Wessel, 16 March 1771",
+    "transcription": "transcriptions/1771-03-16.txt",
+    "decryption": "decryption_1771-03-16.txt",
+    "reading": "reading_1771-03-16.md",
+    "translation": "translation_1771-03-16.md",
+    "state": "read",
+    "language": "pl",
+    "cipher_words": 485,
+    "holes": 18,
+    "read_share": 0.9629,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4992 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "467 of 485 words exact; eight articles that answer the other letter point by point. No person has checked it."
+    },
+    "summary": "The answer, article by article: Pac refuses a new oath, the French legion must be formed first, Dumouriez cannot be approached."
    }
   ],
-  "key_file": "key.tsv",
-  "notes": "No image or crop in the repository. Piasecki letters of the same file (catalogue 4937-4939, 4980) are not pigpen: syllable transposition, not treated."
+  "key_file": [
+   "key.tsv"
+  ],
+  "notes": "No image or crop in the repository. Piasecki letters of the same file (catalogue 4937-4939, 4980) are not pigpen: syllable transposition, not treated.",
+  "key_evidence": "The key was learned from the clear Polish written beside the reply of 10 April 1771 in the same file, which is not among the counted texts. An old hand wrote the same letters over about 60 lines of the letter of 16 March."
  }
 }

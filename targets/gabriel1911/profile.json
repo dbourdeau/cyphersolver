@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "gabriel1911",
+ "title": "\"Gabriel\" to William Oliphant, San Antonio to El Paso, 27 April 1911",
+ "documents": [
+  {
+   "id": "1648.2-3",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CMXV (Archivo Federico González Garza), CMXV.17.1648.2-3",
+   "date": "27 April 1911",
+   "year": 1911,
+   "country": "United States",
+   "language": "Spanish",
+   "route": "San Antonio -> El Paso",
+   "places": {
+    "from": "San Antonio",
+    "to": "El Paso"
+   },
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 74,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "human (project)",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/17/1648/2-3/CMXV.17.1648.2-3.0001.jpg",
+    "image_quality": "good",
+    "notes": "By Daniel Jalkut (PR #831). Compared with the image by an AI agent: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "polygraphic"
+  ],
+  "summary": "Two letters for one: the first (any of three) gives the row, the second the column.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Not in the repository, and nothing found on the web by the contributor. Narváez 2019 was not seen."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Oakly Herrington directed the work. No person has checked the reading.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-11-20",
+   "kind": "sibling key",
+   "what": "The Hernández swap card and the Clave G.A. card were tried (PR #831).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "statistics",
+   "what": "First and second letters of the pairs come from almost separate sets.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "The coded word after \"hablar con\" has the letter pattern of Carranza once the rows are grouped; its values give Daniel, Cárdenas and the last words.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by a second script and every coded letter compared with the image: 5 of 7 cipher words exact, two with one slip.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was built from the coded words of this one telegram, with its clear words as context; no outside text was used.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.7143,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "5 of 7 cipher words (reading.md, holes in square brackets); read by the short-text floor.",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "too short",
+   "notes": "37 plain letters. 15 squares, 22 repeats, no square with two values."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "breadofbred",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5200",
+    "note": "Oakly Herrington directed the work; decoded by Claude."
+   },
+   {
+    "who": "jalkut",
+    "role": "transcription",
+    "date": "2026-11-20",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/831",
+    "note": "Transcription of the telegram."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Manu[e]l, one letter left out",
+    "blocker": "too-short",
+    "detail": "the telegram exists once"
+   },
+   {
+    "item": "espe[r]a, pair er for ep",
+    "blocker": "too-short",
+    "detail": "the telegram exists once"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1648.2-3",
+    "label": "Gabriel to Mr Wm Oliphant, 27 April 1911",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 7,
+    "holes": 2,
+    "read_share": 0.7143,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5200 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "One clear sentence; the names fit the clear words around them; two single-letter slips. No person has checked it."
+    },
+    "summary": "Manuel Cárdenas needs to speak with Carranza at once. Gabriel asks whether he is coming to El Paso or waits in San Antonio."
+   }
+  ],
+  "first_break": true
+ }
+}

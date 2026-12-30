@@ -27,4 +27,6 @@
 
 1902-12-01	Pensais dîner avec toi hier. Espoir trompé. T'attends jeudi 3 heure. Viens, chère désirée !
 
+1900-07-14	Campagne jeud[i] soir, écris Bordeaux mercredi.
+
 1901-08-10	Ch[a]ngez donc votre ch[i]ffre, en 5 mi[nu]tes je l'ai tro[u]vé. Vous risquez de c[om]promettre votre amie et j'en serai pein[é], pein[é] pour elle. Salutations.

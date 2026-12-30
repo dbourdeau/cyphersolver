@@ -1,0 +1,214 @@
+# Key table for Nicodemo Tranchedini's February 1448 cipher letters (BnF ital. 1585 ff. 28, 30)
+# Derived directly from DECODE R5318 ("Nicodemus", ASMi Carteggio Sforzesco cart. 1597 no. 18)
+# Identical to ../f139/key.tsv (Nov 1446 state) with two documented 1448 updates:
+#   1. bar_o_bar_o (-o-o): reassigned from "Duca" (Nov 1446; Filippo Maria Visconti died 13 Aug 1447)
+#      to "Venetiani" (Feb 1448), confirmed across f. 28 and f. 30 against the clear copies ff. 27 and 29.
+#   2. H_2loops (φ-φ) and L_dot (L·): two signs appearing in the unlabelled reserve pool at the bottom of
+#      R5318 (below the nomenclator) and copied unread into the left margin of f. 29; recorded honestly as ??.
+#
+# Columns: glyph_id	section	value	visual_description
+# Policy:
+#   - Every glyph_id is purely visual/shape-based.
+#   - True polyphones/homographs present on the R5318 sheet itself are kept as a SINGLE glyph_id with
+#     slash-separated values (e.g., p/ss, sa/con, c/d, b/f, bu/cu, du/lo) — zero contextual splitting.
+
+# --- ALPHABET (homophones) ---
+rev_c	alpha	a	reversed c (ɔ)
+num_2	alpha	a	digit 2
+oval_0	alpha	a	small vertical oval (0)
+num_4	alpha	b	closed-loop digit 4 (distinct from open-top fork num_4_con)
+num_6	alpha	b/f	digit 6 (shared on R5318 between b and f)
+cur_n	alpha	c	cursive n
+q_long	alpha	c/d	9 with long straight vertical stem (shared on R5318 between c and d)
+o_bar_r	alpha	c/d	circle/oval with horizontal bar to the right (o-; shared on R5318 between c and d)
+num_3	alpha	d	digit 3
+hook_e	alpha	e	rounded hook-topped stem (ϥ-like; distinct from tall angular hook_re)
+plus	alpha	e	plain cross (+)
+delta	alpha	e	small loop with stem curving up-left (δ)
+rev_c_bar	alpha	f	reversed c with bar right (ɔ-)
+bar_o	alpha	f	bar left then circle (-o)
+bar_o_bar	alpha	g	bar-circle-bar (-o-)
+tall_6	alpha	g	tall-stemmed 6 (b-like)
+num_7	alpha	g	digit 7
+phi_h	alpha	h	stem through small loop (ϕ)
+ang_9	alpha	h	angular 9 with stem
+gamma_cap	alpha	h	capital gamma (Γ)
+num_8	alpha	i	digit 8
+bar_7	alpha	i	7 with crossbar (Ŧ)
+dagger	alpha	i	cross with short top (†)
+num_9	alpha	l	curved 9 (l)
+bslash_dot	alpha	l	backslash with right dot (\.)
+d_curl	alpha	l	curly d (∂)
+x_4dots	alpha	l	slanted cross with dots (foot of l col)
+cur_m	alpha	m	cursive m
+bar_q_bar	alpha	m	circle on stem crossed by bar (-q-)
+n_dot_bar	alpha	n	stem with loop, dot and bar right (q·-)
+cap_S	alpha	n	capital S
+n_bar	alpha	n	stem with loop and bar right, no dot (q-)
+S_bar	alpha	n	S with top bar (§-like)
+oo_loop	alpha	o	curly oo / horizontal 8 (ꝏ)
+o_bar_loop	alpha	o	circle, bar, slanted loop (o-ℓ)
+dot_oo	alpha	o	curly oo with dot at left (·ꝏ)
+b_topbar	alpha	p/ss	b with long top bar (б; shared on R5318 between alpha p and misc ss)
+lt_angle	alpha	p	left angle (<)
+cap_T	alpha	q	capital T
+gt_hook	alpha	q	right angle / hook with foot (>)
+inv_T	alpha	r	inverted T (⊥)
+left_T	alpha	r	bar left of vertical stem (⊣)
+c_dot	alpha	r	c with dot inside (c·)
+right_T	alpha	s	bar right of vertical stem (⊢)
+cur_g	alpha	s	cursive g
+beta_s	alpha	s	slashed b / beta (ß)
+dot_bslash_dot	alpha	t	backslash with dots both sides (·\·)
+num_3_t	alpha	t	tall 3 / g-like 3
+dot_slash_dot	alpha	u	slash with dots both sides (·/·)
+F_2bar	alpha	u	F with two bars
+Y_dot	alpha	u	Y-like fork with dot
+pi_x	alpha	x	Greek pi (π)
+II_bar	alpha	z	two vertical stems on long bar
+cap_Sigma	alpha	z	capital Sigma (Σ)
+Pi_stem	alpha	z	Pi with top vertical stem
+
+# --- SYLLABARY ---
+oo	syl	ba	two small circles (oo)
+ooo	syl	be	three small circles (ooo)
+h_bar	syl	bi	h with crossing bar (ħ)
+b6_bar	syl	bo	6 with top bar and no dots (distinct from dotted b6_bar_dots)
+num_8_tail	syl	bu/cu	8 with right foot tail (shared on R5318 between bu and cu)
+bar_oo	syl	ca	bar left then two circles (-oo)
+oo_bar	syl	ce	two circles then bar right (oo-)
+m_stem	syl	ci	tall stem + m (ih-like)
+b_dot	syl	co	b with dot at left
+o_d_o	syl	da	circle + d-curl + circle (o∂o)
+qpo	syl	de	q-p-o triple loop (qpo/opo)
+tri_r	syl	di	right-pointing triangle (▷)
+tri_solid	syl	do	solid filled triangle (▲)
+tri_dn	syl	do	inverted triangle (∇)
+num_8_topstem	syl	du	8 with vertical stem on top
+ooo_bar	syl	du/lo	three circles then bar right (shared on R5318 between du and lo)
+bar_ooo	syl	fa	bar left then three circles (-ooo)
+n3_leftT	syl	fe	3 + ⊣ (3⊣)
+num_8_botstem	syl	fi	8 with vertical stem below
+o_bar_o	syl	fo	circle-bar-circle (o-o)
+gamma	syl	la	Greek gamma (γ)
+loop_x	syl	le	looped lambda (λ-loop)
+loop_x_dot	syl	li	looped lambda with dot underneath
+num_8_stem	syl	lo	8 crossed vertically by stem
+heart	syl	lu	heart / V with two top loops (♡)
+loz_top	syl	ma	lozenge with loops/cross on top
+tri_l_bar	syl	me	left-pointing triangle with bar right (◁-)
+tri_l	syl	me	left-pointing triangle (◁)
+bar_tri_r	syl	mi	bar left then right-pointing triangle (-▷)
+bold_8	syl	mo	bold/thick 8 (three stacked loops in 1448 hand)
+bar_ooo_bar	syl	mu	bar + three circles + bar (-ooo-)
+b6_bar_dots	syl	na	6 with top bar and dotted bar right
+p_bar_dots	syl	ne	p with top bar and two dots right
+oo_wave	syl	ni	double loop with superscript w/wave
+circ_dot	syl	no	circle with central dot (⊙)
+circ_dot_tail	syl	nu	circle with dot/bar and tail loop (o-ℓ)
+four_circ	syl	pa	four circles in clover/cross
+double_8	syl	pe	double 8 / four loops (clover)
+V_hook	syl	pi	V with hook on right top
+cap_A_po	syl	po	curved Lambda with inward-curled legs (distinct from unbarred te and barred ti)
+c_bar_pu	syl	pu	c open to the right crossed at top by a short upright stroke (ȼ)
+hook_l_pu	syl	pu	vertical stem with foot bar running left and hooking down (⅃)
+flat_3	syl	ra	3 with tall top / flat top (ʒ)
+hook_re	syl	re	angular tall-stemmed 4/5-like left hook (ς; distinct from rounded hook_e)
+thorn	syl	ri	top bar + stem with right loop (Þ)
+cross_loop	syl	ro	stem crossed with loop and top hook
+bar_phi	syl	ru	bar left then loop-on-stem (-ϕ)
+div_plus	syl	sa/con	cross with dots above and below (÷+; shared on R5318 between syl sa and misc con)
+sq_4	syl	se	squared 4 / Ч-shape
+cap_I	syl	si	capital I with top and bottom bars
+cap_H	syl	so	capital H
+cap_N	syl	su	capital N
+V_dot	syl	ta	V with dot above/inside
+cap_A_te	syl	te	unbarred Lambda / A without crossbar (distinct from curled po and barred ti)
+cap_A_ti	syl	ti	barred capital A with clear horizontal crossbar (distinct from curled po and unbarred te)
+inv_A_bar	syl	to	inverted A with crossbar (∀)
+Lambda_bar	syl	tu	Lambda with top bar (Λ-bar)
+V_tick	syl	tto	V with small tick top-right
+loz	syl	ga	vertical lozenge (◊)
+bar_loz_bar	syl	ge	lozenge crossed by horizontal bar (-◊-)
+loz_dot	syl	gi	lozenge with dot/small circle inside
+oo_vbar	syl	go	double circle crossed by vertical stem
+bar_oo_bar	syl	gu	bar + two circles + bar (-oo-)
+
+# --- MISC / COMMON WORDS / DOUBLES ---
+comb	misc	non	comb hanging from top bar (ПП)
+bar_bracket	misc	et	bar left then right-open bracket (-⊏)
+d_bar	misc	et	curly d crossed by bar (∂-bar)
+v_rho	misc	et	V joined to p-loop (vρ)
+ooo_underbar	misc	che	three small circles sitting on a bar
+dbar_o	misc	per	two vertical stems crossed by bar + o (‡o)
+bar_phi_bar	misc	nn	stem with loop crossed by bar (-ϕ-)
+S_dot	misc	vv	S with dot(s)
+L_loop	misc	bb	L joined to loop
+dots_leftT	misc	cc	two dots + ⊣ (:⊣)
+n4_o	misc	pp	4 joined to o (4o)
+num_4_con	misc	con	open-top angular fork 4-shape (second sign for con; distinct from closed num_4)
+dots_H	misc	tt	two dots + H-like crossed stems (:H)
+U_stem	misc	como	square U-frame with vertical stem inside (⊔+I)
+
+# --- NULLS (insignificanti) ---
+tri_bar	null	NULL	triangle with crossbar (Δ-bar)
+k_null	null	NULL	k-like sign (ꝁ)
+v_curl_null	null	NULL	v with curl (ʋ)
+venus_dots	null	NULL	circle on cross with two dots on top
+hourglass_l	null	NULL	hourglass joined to loop (⧖ℓ)
+cross_loop_null	null	NULL	double-barred stem with loop at foot
+y_loop_null	null	NULL	y/q joined to loop
+bar_oo_stem_null	null	NULL	-oo- with vertical stem through first loop
+o_bar_hook_null	null	NULL	circle-bar-downstem (o-┐)
+b6_null	null	NULL	6 with crossbar
+R_dot_null	null	NULL	R with dot
+bar_d_bar_null	null	NULL	-∂- (d curl between bars)
+slash_oo_null	null	NULL	heavy crossed double loop
+dots_kH_null	null	NULL	dotted k joined to H
+tall_3_null	null	NULL	tall 3 on stem ending in loop
+I_8_I_null	null	NULL	8 on stem between top and bottom bars
+
+# --- NOMENCLATOR (1448 state) ---
+step_hooks	nom	denaro	stepped angular hooks (┘┌)
+frame_cosmo	nom	Cosimo	rectangular arch with central vertical stem (ΓIΓ)
+bar_o_bar_o	nom	Venetiani	bar-o-bar-o (-o-o) [1448 state: reassigned from Duca (1446) to Venetiani]
+bar_sq_bar	nom	Camerlengo	square crossed by horizontal bar (-□-)
+tri_dn_dot_stem	nom	Sig. de Faenza	inverted triangle with dot inside and top stem
+plus_ooo	nom	Sig. Federico	cross over three circles (+ over ooo)
+tri_up_dot	nom	Marchese de Ferrara	upright triangle with dot inside (Δ·)
+V_2circ	nom	Fiorentini	inverted triangle / V with small circle on each top corner
+cap_M	nom	Gente d'arme	capital M (Ϻ)
+ooo_plus_dn	nom	Sig. Malatesta	three circles over cross
+tri_2circ_bot	nom	Marchese de Mantua	upright triangle with small circle on each bottom corner
+theta	nom	provisione	vertical oval with horizontal crossbar (θ)
+F_stantie	nom	stantie	F with two bars and left-curved foot (Ŧ)
+ooo_plus_r	nom	Sig. Sigismondo	three circles followed by cross (ooo+)
+U_2loops	nom	la S.V.	U-bracket with 9-loops at both top ends
+o_div_o	nom	Toscana	o + horizontal bar with dots above/below + o (o÷o)
+o_bar_theta	nom	Venetiani	o-bar-o-bar (o-θ-) [1446 Venetiani sign]
+loop_bar_r	nom	victoria	loop with right horizontal bar (ϑ-)
+A_underbar	nom	Io	capital A with vertical stem and bottom bar
+V_curls	nom	Venetia	V with curls on top of arms
+d_bar_q	nom	cavalli	d-loop + bar + q (∂-q)
+n8_bar_oo	nom	fanti	8 + bar + oo (8-oo)
+V_papa	nom	Papa	V with curled right arm (Ʊ)
+X_bar_dots	nom	Romagna	X with top bar and dots
+three_stems_bar	nom	Collegati	three vertical stems crossed by horizontal bar (-III-)
+circ_invT	nom	Signore	circle on vertical stem standing on bar (o⊥)
+venus_2circ	nom	Milano	double-circle on cross (below struck Milano on R5318)
+N_dot	nom	Sua Sig.ia	capital N with dot (N.)
+tri_dn_2bar	nom	Campo	inverted triangle under double top bar with stem
+E_bar	nom	dice	reversed E crossed by vertical stem (∃-stem)
+o_bar_hook_dot	nom	facto	circle + bar + dot + long tail hook
+cur_amb	nom	Ambassadore	cursive m with ʒ-tail and dot
+cap_R	nom	Fiorini	capital R
+angle_2circ	nom	Re de Ragona	< with small circle and dot at right ends
+u_curl_bar	nom	Italia	u/v with curl and bar right (ʋ-)
+loz_dot_tail	nom	pace	lozenge with dot inside and bottom tail
+plus_dot_q	nom	dicto	cross + dot + q (+·q)
+earth_sign	nom	Repubblica	circle with cross on top (♁)
+gamma_dbar	nom	Fiorenza	Γ joined to double-barred stems (Γ‡)
+
+# --- UNLABELLED R5318 RESERVE SIGNS (present in bottom spare row of R5318 and copied unread in f. 29 margin) ---
+H_2loops	reserve	??	two looped stems joined by horizontal bar (φ-φ; R5318 bottom reserve row, f. 30 L21, f. 29 margin)
+L_dot	reserve	??	capital L with long flat foot and inner dot (L·; R5318 bottom reserve row, f. 30 L25, f. 29 margin)

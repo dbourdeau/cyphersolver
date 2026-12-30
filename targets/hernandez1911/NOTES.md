@@ -56,6 +56,10 @@ the decryption and the readings with English are filed in `../duron1911/siblings
 `../duron1911/siblings/`. Credit: Ashton Allen, readings of the three outgoing documents (credited in `profile.json`,
 with a note that the documents are held, not filed).
 
+## Added on 29 December 2026
+
+- [gonzalezgarza_apr1911_beling/](gonzalezgarza_apr1911_beling/NOTES.md): CMXV.15.1493.1 (9 April 1911): 5 of 5 cipher words with this card, read, not in the counts above. The CEHM record already gives the names in brackets. By Andrew Beling, with AI agents (PR #5152).
+
 ## Remaining gaps
 
 - A human check of the transcriptions and of the key card against the CEHM scans - blocker: needs-physical-access; the PR #831 review (an AI agent) compared the card with scan 16 and the groups of 1430.3-3 with its image over plain http, but no person has, the four coded words of 1420.3-6 were not compared with their image, and the images may not be redistributed
