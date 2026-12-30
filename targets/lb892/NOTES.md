@@ -2,6 +2,8 @@
 
 Status: in progress
 
+Lead 13147 in `research/leads.json` (with LB 891).
+
 ## Result (30 Dec 2026)
 
 **Not read.** LB 892 carries about 200 letter-like signs, 8 lines on each side, in a script nobody has identified. Tests here found

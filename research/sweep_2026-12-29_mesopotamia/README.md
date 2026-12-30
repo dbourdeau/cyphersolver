@@ -27,7 +27,7 @@ Evidence for the two partial readings:
 
 `scripts/ebl_notes_crawl.py` reads eBL's live list of tablets, 200 at a time, for the editors' descriptions and notes. New so far:
 
-- **LB 891 and LB 892** (Leiden): two clay tablets in an unidentified letter-like script, about 200 signs on LB 892. Not read; possibly forgeries. Added to `candidates.json`. LB 892 was then transcribed and tested: its sign order looks like chance, and no letter-for-letter reading in seven languages was found (`targets/lb892/NOTES.md`).
+- **LB 891 and LB 892** (Leiden): two clay tablets in an unidentified letter-like script, about 200 signs on LB 892. Not read; possibly forgeries. Lead 13147. LB 892 was then transcribed and tested: its sign order looks like chance, and no letter-for-letter reading in seven languages was found (`targets/lb892/NOTES.md`).
 - K.21207 ("Odd signs"): five broken lines of cuneiform, left out. BM 91445 (stone, "alphabetic script"): no photograph on eBL, not followed.
 
 ## Looked at and left out
