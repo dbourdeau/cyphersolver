@@ -893,3 +893,12 @@ See also [the 13 March personnel comparison](review_2026-12-17/README.md#march).
 [Louisiana records to compare](review_2026-12-17/witnesses.md). Brent Collection RG 55, LSM 8932.1, item 387 gives the three place names and ordnance context for 17 March. Compare 239 and 393. For April check 267, 269–270 and 392, also Louisiana National Guard Museums 1955.002.004 record 26. Finding aids only.
 
 [11 April lower, unrestricted key comparison](review_2026-12-17/key_check.md). Removing the two-group condition changes the raw results. On summed group counts two keys score 56 against RALLYTOTHEFRONT's 55. On summed letters in exact groups the latter wins uniquely with 248/428. Transferring only the 12 definite November tick calls gives a unique RALLYTOTHEFRONT maximum on each stream by both measures. The original blind test and its failure stand.
+
+### 30 Dec 2026: Earlier witnesses of THENAVYOURPRIDE — Buckner (30 August 1863 and 28 April 1864), NARA RG 109 Ch. II Vol. 235 (Andrew Beling, with AI agents)
+
+Folder [`addition_2026-12-30/`](addition_2026-12-30/README.md). Method: **read with known key** (`THENAVYOURPRIDE`, offset 0).
+
+- Two telegrams of Maj. Gen. Simon Bolivar Buckner from NARA RG 109 Ch. II Vol. 235 (`NAID 24621771`, frames 0154 and 0212; 9 cipher words, 44 cipher letters), transcribed twice (second reader blind; `addition_2026-12-30/work/readers.tsv`): `235-0154-aug30` (30 August 1863, Loudon to Mackall, `UBVABMGRAV -> BURNBRIDGE`, 10/10 exact) and `235-0212-apr28` (28 April 1864, to Breckinridge, 31/34 exact; overall 41/44 = 93.2% settled, 37/44 = 84.1% blind first-choice shapes; `python3 targets/taylor1865/addition_2026-12-30/decode.py --check`; `control.py` `z = 8.18`, `0/2000` random keys).
+- Extends the documented use of `THENAVYOURPRIDE` sixteen months earlier than January 1865, and restores Buckner's omitted reference in `235-0212` to the cipher key known to Maj. Stoddard Johnston from summer 1863. Both clear texts are already printed in *Official Records* Ser. I Vol. 30 Pt. 4 and Vol. 33 p. 1323 (not a first break).
+- **Remaining gaps (30 Dec 2026):** three single-letter clerk slips in `235-0212` (`K` for `M`, `K` for `R`, `F` for `P`; blocker: `needs-physical-access`); no person has checked the NARA scans yet (`needs-human-review`).
+
