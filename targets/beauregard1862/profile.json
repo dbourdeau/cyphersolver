@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "beauregard1862",
+ "title": "Gen. P. G. T. Beauregard's 10 December 1862 Charleston cipher telegram to Gen. S. Cooper (NARA RG 109, Ch. II Vol. 48)",
+ "documents": [
+  {
+   "id": "charleston-1862-12-10",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 109, Chapter II, Volume 48 (NAID 18255161), frame 0034 (objectId 18255070), manuscript page 41",
+   "date": "10 Dec 1862",
+   "year": 1862,
+   "country": "Confederate States of America",
+   "route": "Charleston, South Carolina -> Richmond, Virginia",
+   "places": {
+    "from": "Charleston, South Carolina",
+    "to": "Richmond, Virginia"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Stamped 'WAR RECORDS COPIED' (not 'PRINTED') on MS p. 41; 0 hits in Official Records of the Union and Confederate Armies Ser. I Vol. XIV, Official Records of the Union and Confederate Navies Ser. I Vol. 13, and web searches."
+   },
+   "length": {
+    "tokens": 75,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/charleston-1862-12-10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan rg-109-chapter-2-volume-48-0034.jpg (8568x6667 px)",
+    "image_quality": "good",
+    "notes": "Two separate AI transcriptions (second blind without key or plaintext; work/readers.tsv). 75/75 ink letters agreed on first choice; single cursive u/n slip at G10 pos 1 (ut -> [up]) kept verbatim in transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple monoalphabetic letter substitution with word divisions preserved (18 cipher letters observed across 75 letters / 14 words; distinct from Confederate Signal Corps Vigenere and from Beauregard's April 1862 Shiloh half-alphabet shift (ROT13) cipher).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "18 distinct cipher letters map 1-to-1 to 18 plaintext letters (key.tsv). Eight plaintext letters (d, j, k, q, u, v, x, z) are unattested in the 75-letter text (the lone u in 'up' is written as cursive u/n in G10 'ut')."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No clear copy on MS p. 41 (stamped WAR RECORDS COPIED, not PRINTED); 0 hits in OR Series I Vol. XIV, ORN Series I Vol. 13, and web searches. Satoshi Tomokiyo's two Cryptiana pages on Confederate ciphers ('Confederate Ciphers during the Civil War: Various Vigenere Keywords', civilwar4.htm, and 'Confederate Ciphers (Other Than Vigenere) during the Civil War', civilwar5.htm) survey Confederate systems; civilwar5.htm quotes Beauregard sending 'a telegraphic cipher' to W. H. C. Whiting on 14 December 1862 (OR vol. 14, p. 714), four days after this telegram, which may be the same cipher.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the archival hunt and evidence standards; AI agents located the unprinted 10 Dec 1862 telegram in NARA RG 109 Ch. II Vol. 48, performed blind double-transcription from native-resolution crops, solved the monoalphabetic substitution from ciphertext alone, and ran statistical controls and OR/ORN checks. No person has checked the transcription against the scan yet.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two separate visual transcriptions of NAID 18255161 frame 0034 MS p. 41 (second reader blind without key or plaintext; work/readers.tsv); 75/75 ink letters agreed on first choice.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Computed IC = 0.0663 over the 75-letter ciphertext and ran an unconstrained monoalphabetic hill-climber with lang/lm.py (en-modern, order 4, spaces=True), recovering the 18-sign substitution key and complete 14-word plaintext directly from ciphertext alone.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Tested key.tsv in control.py (en-modern order 4, spaces=True) against 2,000 random bijective 18-sign keys (mean -8.8065 +/- 0.7466, max -6.1196, z = 8.92, 0/2000 beats), all 52 Caesar/Atbash shifts (best -7.2743), and 8 Confederate Vigenere keywords across all offsets (best -7.7537) vs real key -2.1454 nats/char.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Searched full DjVu texts of OR Series I Vol. XIV (dli.ernet.171305), ORN Series I Vol. 13 (officialrecordso0013john), and web sources; 0 hits found, while naval history corroborates USS Passaic putting into Washington Navy Yard for boiler/seaworthiness repairs in early December 1862.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Recovered the 18-sign monoalphabetic substitution alphabet directly from the 75-letter ciphertext via unconstrained LM hill climbing with no prior key or clear text.",
+  "key_evidence": "All 18 observed cipher signs map 1-to-1 to English letters across 74/75 ink letters (98.7%, single cursive u/n slip at G10 'ut' -> [up]), producing a historically corroborated intelligence report on USS Passaic's December 1862 repairs at Washington; control.py scores -2.1454 nats/char and beats 2,000/2,000 random keys (z = 8.92), 52/52 Caesar/Atbash shifts (best -7.2743), and 8/8 Confederate Vigenere keywords (best -7.7537).",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "fraction_read": 0.929,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py beauregard1862 and work/counts.tsv: strict exact count 13 of 14 cipher words (92.9%, 1 hole at G10 cursive u/n slip 'ut' -> [up]; stays 'read' under the <40-word short-text floor with floor_used: true); 74 of 75 ink letters exact mechanically and on blind first-choice image reading (98.7%, 0 unmarked diffs). All 14 of 14 words are understood.",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "too short",
+   "notes": "75 cipher letters (5 below docs/_validate.py's 80-letter floor); companion control.py (en-modern order 4, spaces=True) scores -2.1454 nats/char and beats 2,000/2,000 random monoalphabetic keys (mean -8.8065 +/- 0.7466, z = 8.92), 52/52 Caesar/Atbash shifts (best -7.2743), and 8/8 Confederate Vigenere keywords (best -7.7537)."
+  },
+  "gaps": [
+   {
+    "item": "Eight unattested plaintext letters (d, j, k, q, u, v, x, z)",
+    "blocker": "too-short",
+    "detail": "Not present in the 75-letter telegram (the single plaintext u in 'up' appears as a cursive u/n stroke in G10 'ut'); a second telegram in Beauregard's December 1862 personal cipher would settle the remaining eight alphabet slots."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: located the unprinted 10 Dec 1862 Beauregard telegram in NARA RG 109 Ch. II Vol. 48, double-transcribed it blind, solved the monoalphabetic cipher from ciphertext alone, and verified zero hits in OR Vol. XIV and ORN Vol. 13",
+    "date": "2026-12-30"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "charleston-1862-12-10",
+    "label": "charleston-1862-12-10: Beauregard to Cooper, 10 Dec 1862",
+    "transcription": "transcription/charleston-1862-12-10.txt",
+    "decryption": "decryption/charleston-1862-12-10.txt",
+    "reading": "reading/charleston-1862-12-10.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.929,
+    "cipher_words": 14,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Gen. P. G. T. Beauregard wires Gen. S. Cooper in Richmond from Charleston (after clear-text news of the French steamer Milan and British cruisers Petrel and Cadmus) that reliable intelligence reports the Union ironclad USS Passaic is not seaworthy and has gone up to Washington for repairs."
+   }
+  ]
+ }
+}
