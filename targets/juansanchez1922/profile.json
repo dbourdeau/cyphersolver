@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "target": "juansanchez1922",
+ "title": "Juan Sánchez to [Félix Díaz], 26 November 1922: an address in the number alphabet 8-32 (CEHM-Carso DCXXI.7.677.2)",
+ "documents": [
+  {
+   "id": "DCXXI.7.677.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.677.2",
+   "date": "26 November 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "Juan Sánchez -> [Félix Díaz] (no addressee named)",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "The clear of every cipher word written above it in ink by a period hand."
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": true,
+    "file": "words_DCXXI.7.677.2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/677/2/DCXXI.7.677.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription; 54 numbers, all agree with his file after one keying slip was corrected."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "summary": "Numbers 8 to 32 for the Spanish alphabet a-z without k and w, ñ kept, one number per letter.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": 16
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "George Lasry, The WWI Cipher Repository, message 15945, December 2026; given in his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b). His statement of the key was used (no repository key matches); his groups only for the comparison. The page carries a period ink decipherment above each word."
+  },
+  "inputs": [
+   "images",
+   "published reading",
+   "known plaintext"
+  ],
+  "attack": "published key",
+  "human_role": "Daniel Bourdeau set the task (targets from George Lasry's file). No person checked the transcription or the reading.",
+  "tools": [
+   "decode.py",
+   "compare.py",
+   "PIL crops"
+  ],
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5), a subagent of the session"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Scan 0001 of DCXXI.7.677.2 fetched by curl from the CEHM visor; 0002 is 404.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "54 numbers in 11 cipher words transcribed at 1-3x before his groups were opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "automated search (unspecified)"
+   ],
+   "what": "targets/sanchez1922 (Gronsfeld 313) and every key table in targets/ and research/ checked against the 15 values of the ink glosses: best 9 of 15 (hernandez1917, huerta1920: a = 08 with k kept); no match.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "George Lasry's stated rule (8..32 = a..z without k and w) written out as key.tsv and applied; the ink glosses confirm the 16 values used.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Comparison with his 54 groups: 53 agree, 1 transcription differs (word 07, our 12 vs his 22); re-read at 3x, his 22 is right; after correction 54 of 54.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Address set out and translated (reading.md).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "method": "read from existing decipherment",
+  "method_basis": "George Lasry read this letter first (Dec 2026) and stated its key; no key held here matches, so his key is used, applied to our own transcription; the period ink glosses confirm every value used.",
+  "contribution": [
+   "transcription"
+  ],
+  "key": "recovered",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt: 11 of 11 cipher words",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "grades": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "independent verification"
+  ],
+  "first_break": false,
+  "notes": "No write-up: read by others first.",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12",
+    "note": "First modern reading of these letters, on The WWI Cipher Repository, with his transcription, groups and translation.",
+    "source": "WWI Cipher Repository; his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b)",
+    "published": true
+   },
+   {
+    "who": "lasry",
+    "role": "key or decipherment used",
+    "date": "2026-12",
+    "note": "His statement of the key (8 to 32 for a to z without k and w), from his file of 30 Dec 2026; no key held here matches."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1922",
+    "note": "The ink clear above each cipher word."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.7.677.2",
+    "label": "DCXXI.7.677.2, 26 November 1922",
+    "reading_review": {
+     "grade": "A",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "An address in three parts, all words clean; the period gloss agrees."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 11,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "His address: Botica de los Dolores, Orizaba, State of Veracruz.",
+    "note": "Read by the short-text floor: 0 holes in 11 cipher words.",
+    "floor_used": true
+   }
+  ]
+ }
+}
