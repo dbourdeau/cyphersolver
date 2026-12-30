@@ -20,7 +20,7 @@ So here the key itself reads both words in the original, and the gloss agrees.
 
 **Not counted here**
 
-- 3 July 1672 (183 of 198). The clerk's decipherment in the register of the States General (1.01.02 inv. 11670) has 14 of the 15 open words, but it is the same day's report sent to another addressee, enciphered apart and with small differences of wording. We leave it open whether that is the same message.
+- 3 July 1672 (183 of 198). Andrew Beling counts this letter in PR #5299 with the clerk's decipherment in the register of the States General (1.01.02 inv. 11670), which has 14 of the 15 open words. It is the same day's report sent to another addressee, enciphered apart and with small differences of wording. Whether that is the same message is left open there and here.
 - 7/17 May 1672: no clear text was found.
 
 **Limits.** Nothing else in the folder is changed: the readings, the profile and the state stay as they are. One AI agent made this count and looked at the images. There was no second reader, and no person has checked it.
