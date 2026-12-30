@@ -57,10 +57,17 @@ No proposal: 3', 4', 6' (*qa-...*), 7' (*kupītu*; CAD K also doubts this pair),
 
 A test of sound alone (`scripts/k8668_sound_test.py`: does any sign on the left have a reading that begins the word on the right?) fits 5 of 11 rows. Shuffling the words among the rows gives 3.5 on average and does as well 21% of the time, so sound is not shown to be the rule. The sign readings are learnt from eBL's own lines and contain some noise. The proposals were made with the answers in view. Not opened: Langdon, *RA* 28, 140; Landsberger, *MSL* 8/2, 136; Weidner, *BE* D 1.
 
+### Last sign searches (30 Dec 2026)
+
+Eight more strings on eBL's live search: HI TA AB 30 NAGAR, HI TA AB, NU GIN₂ ŠID (learned spellings of "may he not carry it off"), rows of BA, AN, AŠ and ŠU₂, and BA NA₂ MUŠEN. Only the row of AN had hits:
+
+- **BM 113865** (black stone amulet against ghosts): a museum note says "partly mumbo-jumbo with seven signs repeated seven times" (AN, KI, LAGAR, GIDIM, ŠITA₂, BARA₂, EZEN). It is transliterated on eBL. The rest is a Sumerian spell against an evil ghost, sworn by heaven and earth. Taken as magical repetition, not hidden text; not a lead.
+- **K.13376** (Nineveh): broken star omens, two of which begin with a row of AN signs. Discussed by Reiner (*Fs. Borger*, 265), not opened. Too broken to test; not a lead.
+
 ### Photographs of eBL's "Uncertain" and "Fake" tablets (30 Dec 2026)
 
-Of 1,256 tablets, 839 have a photograph; 722 were looked at on contact sheets, mostly at about 240 pixels wide, and 117 are still to be fetched. **No non-cuneiform script or unusual sign system was seen.** Nearly all are Nineveh chips of 1 to 3 cm with a few cuneiform signs, or with none. This was a check for odd scripts only: at this size an unusual text in ordinary cuneiform signs would not show.
-Looked at larger: HS 316 and HS 429 (recorded forgeries; HS 429 is discussed in *NABU* 2003-84), K.14780 ("split stylus" wedges), K.14965 (bowl with a capacity mark), K.21176, K.21207 ("Odd signs"; worn ordinary cuneiform), K.21784, K.22196 (clay nail), K.22308, HS 1421, 1879,0708.161 (seal impression). None is a lead.
+Of 1,256 tablets, 839 have a photograph; and all were looked at on contact sheets, mostly at about 240 pixels wide. **No non-cuneiform script or unusual sign system was seen.** Nearly all are Nineveh chips of 1 to 3 cm with a few cuneiform signs, or with none. This was a check for odd scripts only: at this size an unusual text in ordinary cuneiform signs would not show.
+Looked at larger: HS 316 and HS 429 (recorded forgeries; HS 429 is discussed in *NABU* 2003-84), K.14780 ("split stylus" wedges), K.14965 (bowl with a capacity mark), K.21176, K.21207 ("Odd signs"; worn ordinary cuneiform), K.21784, K.22196 (clay nail), K.22308, HS 1421, 1879,0708.161 (seal impression), 1856,0903.1410 (painted cuneiform on glazed brick), BM 48984, and BM 31311, 31350, 31594 and 31638 ("Illegible": worn smooth). None is a lead.
 
 ## Looked at and left out
 
@@ -92,6 +99,6 @@ Looked at larger: HS 316 and HS 429 (recorded forgeries; HS 429 is discussed in 
 - **ORACC**: its server and build server send an incomplete certificate chain, so the connection cannot be verified. Verification was not switched off.
 - **British Museum collection search**: bot check (needs Chrome). Freie Universität Berlin repository: connection reset. Google Books: no usable answer.
 - **Print not opened**: Pearce, *Cuneiform Cryptography* (1982); Zand 2009; Krecher 1992; Krebernik 1984 and 1998; Rutz 2013; Bartelmus 2016; Ambos 2004; Pearce 1996 (*JAOS* 116) and SpTU 4, 218 (number tables). Any of these could change a status above.
-- eBL genres "Fake" and "Uncertain": 117 photographs not yet looked at; 417 tablets have no photograph.
+- eBL genres "Fake" and "Uncertain": 417 tablets have no photograph.
 
 Request rate: eBL's robots.txt asks for 10 seconds between requests and CDLI's for 60. Early requests in this sweep were faster (about 2 seconds apart on eBL) until the files were read.
