@@ -139,6 +139,15 @@
    "technique": [
     "crib testing"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Myshlayevsky's quoted request of 28 May ('прошу немедленно доставить дессантъ сто человѣкъ въ Таку, для слѣдованія въ Пекинъ') tested against all thirteen telegrams with crib_test.py. One group per word: one fit only (12615), its groups not in the order of the words (Spearman 0.03). Requiring the group order to follow the Cyrillic order of the words (one-part code), with up to two other groups between words: no fit for the whole quote. Without the order requirement the quote fits as often as random word lists with the same repeat of въ (614 against 324-430 at gap 1), so the repeat alone proves nothing. Parts of the quote fit as often as reversed or random lists. The quote is not in any telegram word for word, or the code is not in Cyrillic word order.",
+   "result": "failed",
+   "technique": [
+    "crib testing"
+   ]
   }
  ],
  "outcome": {
