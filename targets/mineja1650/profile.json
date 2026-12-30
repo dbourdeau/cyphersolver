@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "target": "mineja1650",
+  "title": "Church Slavonic Simple-Litorea Colophon in the Przemysl Menaion, ca. 1650 (Biblioteka Narodowa Rps 12150 III, f. 134v)",
+  "documents": [
+    {
+      "id": "bn-rps-12150-iii-f134v",
+      "read": "read",
+      "shelfmark": "Biblioteka Narodowa (Warsaw), Rps 12150 III, f. 134v (Polona 8403f006-8e09-4669-a71f-3c7fa5b35e6e; BN b0000003048020)",
+      "date": "ca. 1650",
+      "year": 1650,
+      "country": "Poland-Lithuania (Ruthenian / Przemysl Eparchy)",
+      "route": "Colophon at the close of the February liturgical offices in a Cyrillic Menaion copied/bound by Simeon Zubcewicz (provenance: Orthodox/Greek Catholic parishes of Biecz and Bircza, later Library of the Greek Catholic Chapter in Przemysl, now National Library of Poland, Warsaw)",
+      "language": "Church Slavonic",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "partial": false,
+        "source": "A later hand wrote the clear Church Slavonic decipherment ('Конецъ приѧлъ м(с)цъ февраль Слава Богу ам(и)нь') directly above the main enciphered line on f. 134v, and a faint pencil gloss ('Конецъ приѧлъ мсцъ') above the lower trial line. Biblioteka Narodowa catalogue record b0000003048020 (citing Naumow nr 616, s. 297 and Kaszlej 2011, s. 156) notes the f. 134v simple-litorea colophon."
+      },
+      "length": {
+        "tokens": 48,
+        "distinct": 21,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://polona.pl/preview/8403f006-8e09-4669-a71f-3c7fa5b35e6e",
+        "image_quality": "good",
+        "notes": "Transcribed directly from the full-resolution Public Domain Polona IIIF scan (3591 x 5121 px) and 6x zoomed crops of both enciphered lines at the foot of f. 134v, bringing the two superscript vynos consonants (д in Топед, п in арип) inline, verifying the two-stroke semi-uncial к (|() in нмиѧкъ (aorist приѧтъ) in both lines against clear-text к on f. 134v, and confirming soft yer ь in зешмась (февраль)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Canonical Church Slavonic simple litorea (litorea prosta / литорея простая): reciprocal ten-pair consonant involution (б<->щ, в<->ш, г<->ч, д<->ц, ж<->х, з<->ф, к<->т, л<->с, м<->р, н<->п) with all vowels and yers left unchanged.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 21,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Later interlinear decipherment written directly above the main enciphered line on Biblioteka Narodowa Rps 12150 III, f. 134v; cipher type identified in BN catalogue b0000003048020 (Naumow nr 616, Kaszlej 2011).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "known plaintext"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Andrew Beling (ajbeling): directed archival search, review, and packaging",
+    "models": [
+      "AI agents"
+    ],
+    "tools": [
+      "Python mechanical decoder (decode.py), key-replay adapter (replay.py), and 5,000-trial random consonant-involution controls (control.py)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Located Biblioteka Narodowa Rps 12150 III (ca. 1650 Cyrillic Menaion, 427 ff., Public Domain) via Polona search and MARC record b0000003048020, and downloaded the full-resolution IIIF scan of f. 134v (3591 x 5121 px).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Inspected 6x zoomed crops of both enciphered lines at the foot of f. 134v, transcribing all 10 words (48 letters, 21 distinct letters), including superscript vynos consonants (д in Топед, п in арип), confirming two-stroke poluustav к (not с) in нмиѧкъ in both lines against clear-text к on f. 134v, and confirming soft yer ь in зешмась.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "key from source",
+      "what": "Applied the canonical Church Slavonic simple-litorea consonant involution (key.tsv) mechanically to both lines, reproducing 10 of 10 words (48 of 48 letters, 100.0% exact, 0 holes): both F134V_L1 ('Конец приѧтъ мцъ февраль слава богу амин') and F134V_L2 ('Конец приѧтъ мцъ') use the standard Church Slavonic 3rd sg. aorist colophon formula приѧтъ.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Tested the canonical 10-pair simple-litorea involution against 5,000 random 10-pair consonant involutions on a disjoint 40,391-letter East Slavic bigram LM (z = 3.81, 0/5,000 exceedances, p < 0.0002) and on the disjoint clear Church Slavonic Menaion text of f. 134v lines 1-21 (z = 2.76, 8/5,000, p = 0.0016).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "key_evidence": "Every enciphered consonant in both colophon lines obeys the standard ten-pair Church Slavonic simple-litorea involution (zero free parameters), resolving both lines' нмиѧкъ to the grammatical Church Slavonic 3rd sg. aorist приѧтъ and зешмась to февраль, matching the later interlinear gloss on f. 134v (which substitutes l-participle приѧлъ).",
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "5,000 random 10-pair consonant involutions (control.py): disjoint 40,391-letter East Slavic bigram LM z = 3.81 (0/5,000, p < 0.0002); disjoint f. 134v clear Church Slavonic LM z = 2.76 (8/5,000, p = 0.0016)."
+    },
+    "class": "already solved",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "A later hand wrote the clear Church Slavonic reading ('Конецъ приѧлъ м(с)цъ февраль Слава Богу ам(и)нь') directly above the main enciphered line on f. 134v (and a faint gloss above the lower line), and the BN catalogue notes the litorea prosta colophon. This package transcribes both enciphered lines from the full-resolution Polona IIIF scan and verifies them mechanically against the canonical simple-litorea ten-pair consonant involution (10 of 10 words exact, 48 of 48 letters exact, 0 holes, confirming aorist приѧтъ in both lines against the interlinear l-participle приѧлъ).",
+    "first_break": false,
+    "provenance": "contributed",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.json & decryption.txt: 10 of 10 enciphered words exact (100.0%), 48 of 48 letters exact (100.0%), 0 holes, 0 silent, 0 dropped, 0.0% unmarked",
+    "fraction_read_unit": "words",
+    "fraction_read": 1.0,
+    "verification": [
+      "matched control",
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "bn-rps-12150-iii-f134v",
+        "label": "February-close simple-litorea colophon and lower trial line (f. 134v, ca. 1650)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "cu",
+        "cipher_markup": "⟦⟧",
+        "read_share": 1.0,
+        "cipher_words": 10,
+        "holes": 0,
+        "summary": "Two Church Slavonic simple-litorea (litorea prosta) lines at the close of the February offices on f. 134v of Biblioteka Narodowa Rps 12150 III (ca. 1650): the main 7-word colophon ('Конец приѧтъ мцъ февраль слава богу амин') and a 3-word lower trial line ('Конец приѧтъ мцъ'), both reading 3rd sg. aorist приѧтъ from two-stroke poluustav ink нмиѧкъ. Mechanical replay via key.tsv yields 10 of 10 words exact (100.0%, 48/48 letters, 0 holes, 0.0% unmarked)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1650",
+        "note": "Later interlinear hand on Biblioteka Narodowa Rps 12150 III f. 134v wrote the clear Church Slavonic decipherment above the main enciphered line (and a faint gloss above the lower line); the BN catalogue (Naumow nr 616, Kaszlej 2011) identifies the cipher as litorea prosta."
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher",
+        "date": "2026-12-29",
+        "note": "Located the digitized manuscript on Polona, transcribed both enciphered lines from 6x zoomed crops of the full-resolution IIIF scan (confirming нмиѧкъ -> приѧтъ in both lines and зешмась -> февраль), encoded the canonical simple-litorea key table, and built mechanical decode, replay, and 5,000-trial involution controls (with AI agents)."
+      }
+    ]
+  }
+}
