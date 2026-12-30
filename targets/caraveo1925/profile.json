@@ -4,7 +4,7 @@
  "title": "Marcelo Caraveo, Durango, to President Calles, 27 January 1925, no. 19, Clave Primera: already known in clear, key word PALA",
  "documents": [
   {
-   "id": "no19", "read": "read in part",
+   "id": "no19", "read": "read",
    "shelfmark": "FAPECFT, UNM fapecft item 6726, PDF pp. 10-11",
    "date": "27 January 1925", "year": 1925, "country": "Mexico",
    "route": "Marcelo Caraveo to President Plutarco Elías Calles",
@@ -41,8 +41,8 @@
   "class": "already solved", "key": "recovered", "method": "read with known key",
   "method_basis": "Rule published by Daniel Bourdeau on 8 December 2026; the key word PALA is pencilled on the received form.",
   "contribution": ["transcription"],
-  "fraction_read": 0.875, "fraction_read_method": "measured", "fraction_read_unit": "words",
-  "fraction_read_source": "14 of 16 cipher words with one-digit slips corrected; 12 of 16 as the key gives them; 16 of 16 with the decipherment of the time.",
+  "fraction_read": 1.0, "fraction_read_method": "measured", "fraction_read_unit": "words",
+  "fraction_read_source": "16 of 16 cipher words with the decipherment of the time (issue #4889); 14 of 16 with one-digit slips corrected; 12 of 16 as the key gives them.",
   "verification": ["contemporary decipherment", "key confirms", "matched control"],
   "validation": {"date": "2026-12-24", "verdict": "pass", "notes": "Own test, not docs/_validate.py: see verification/README.md."},
   "provenance": "mixed",
@@ -52,11 +52,11 @@
    {"who": "dudout", "role": "transcription", "date": "2026-12-24", "note": "Transcription and application of PALA, made with a Claude agent (Sonnet 5.6)."}
   ],
   "gaps": [
-   {"item": "conferencias", "blocker": "illegible", "detail": "Two figures of the message give wrong letters; the word is known from the decipherment of the time."},
-   {"item": "Galindo, second occurrence", "blocker": "illegible", "detail": "Two figures of the message give wrong letters; the word is known from the decipherment of the time."}
+   {"item": "conferencias (by the key alone)", "blocker": "illegible", "detail": "Two figures of the message give wrong letters; the word counts from the decipherment of the time since 30 Dec 2026."},
+   {"item": "Galindo, second occurrence (by the key alone)", "blocker": "illegible", "detail": "Two figures of the message give wrong letters; the word counts from the decipherment of the time since 30 Dec 2026."}
   ],
   "texts": [
-   {"doc": "no19", "label": "Durango no. 19, 27 January 1925", "transcription": "transcription.txt", "decryption": "decryption.txt", "reading": "reading.md", "translation": "translation.md", "contemporary": "contemporary.txt", "language": "es", "state": "read in part", "read_share": 0.875, "cipher_words": 16, "holes": 2, "reading_review": {"grade": "A", "by": "PR review of #3537 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "The Spanish reads as connected sentences and agrees with the typed decipherment of the time. Holes: Galindo (second time) and conferencias. decrypt.py rerun, same output. All 130 groups compared with the scan (PDF pp. 10-11): no difference."}, "cipher_markup": "⟦⟧", "summary": "Caraveo reports that people asking Calles to revoke a removal order are probably moved by clerical elements, and that two priests of Durango have been meeting the bandit Galindo.", "note": "Already known in clear from the typed decipherment."}
+   {"doc": "no19", "label": "Durango no. 19, 27 January 1925", "transcription": "transcription.txt", "decryption": "decryption.txt", "reading": "reading.md", "translation": "translation.md", "contemporary": "contemporary.txt", "language": "es", "state": "read", "read_share": 1.0, "cipher_words": 16, "holes": 0, "reading_review": {"grade": "A", "by": "PR review of #3537 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "The Spanish reads as connected sentences and agrees with the typed decipherment of the time. Holes: Galindo (second time) and conferencias. decrypt.py rerun, same output. All 130 groups compared with the scan (PDF pp. 10-11): no difference."}, "cipher_markup": "⟦⟧", "summary": "Caraveo reports that people asking Calles to revoke a removal order are probably moved by clerical elements, and that two priests of Durango have been meeting the bandit Galindo.", "note": "Already known in clear from the typed decipherment. Recount of 30 Dec 2026, words of the time counted (issue #4889): 16 of 16, 0 hole(s); the figures before it are by the key alone."}
   ],
   "key_file": "key.tsv", "notes": "No image in the repository. The scan is linked."
  }

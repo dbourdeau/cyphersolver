@@ -1,6 +1,8 @@
 # Notes — `escontria1902` (Catalogue 11347)
 
-Status: read in part. 27 of 27 cipher words: 24 from the key alone (88.9%), 3 with a slip or a doubtful group given by the contemporary typed copy of the same telegram, DLI.34.6728.1 (rule of issue #4889, recount of 30 December 2026)
+Status: read. 27 of 27 cipher words: 24 from the key alone (88.9%), 3 with a slip or a doubtful group given by the contemporary typed copy of the same telegram, DLI.34.6728.1 (rule of issue #4889, recount of 30 December 2026)
+
+30 December 2026: set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
 
 ## Document & Source
 - **Cipher telegram**: CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), `DLI.34.6727.1` (`https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6727/1/DLI.34.6727.1.0001.jpg`, 1,769 x 2,857 px). Telégrafos Federales *Mensaje Oficial* form, Potosí to Mexico City, 28 January 1902, to `C. Ministro Guerra` (Gen. Bernardo Reyes), signed `Blas Escontría` (Governor of San Luis Potosí).

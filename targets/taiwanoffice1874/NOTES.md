@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues.
 
+30 December 2026: no. 39 set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). 7 of 8 words; the first sign of the ship group is illegible. No. 180 (9 of 10) stays read in part.
+
 Six dispatches from three National Archives of Japan files preserve code and contemporary readings. This candidate compares the clerks’ readings with the April numerical grid, the May 14 expansion, the August mixed table, the September circular, and selected cells of the October successor.
 
 | Number and date | Cipher | Separate period clear copy |
@@ -27,7 +29,7 @@ The May 14 table has ハ as a column head, including departure at ハ5 and urgen
 
 ## Reading extent
 
-The six readings contain 76 of 79 cipher words. The ledger counts each lexical word once, including words enciphered with several kana coordinates and several words represented by one phrase cell. It excludes plain kana, headings and clear-copy additions. A nearby period gloss counts when it supplies the exact word. Five such words occur in no. 180. With table evidence alone the count is 71 of 79. No short-text floor is used. Run `python3 -X utf8 -BI lexical.py` to check the marked readings and the profile. [Word ledger](witnesses/lexical-coverage.tsv), [sentence review](witnesses/reading-review.md)
+The six readings contain 76 of 79 cipher words. The ledger counts each lexical word once, including words enciphered with several kana coordinates and several words represented by one phrase cell. It excludes plain kana, headings and clear-copy additions. A nearby period gloss counts when it supplies the exact word. Five such words occur in no. 180. With table evidence alone the count is 71 of 79. No short-text floor was used in that count; since 30 December 2026 it is used for the state of no. 39. Run `python3 -X utf8 -BI lexical.py` to check the marked readings and the profile. [Word ledger](witnesses/lexical-coverage.tsv), [sentence review](witnesses/reading-review.md)
 
 `python3 -X utf8 -BI key_output.py --check` verifies the unedited key output against the selected layers and source transcriptions. `python3 -X utf8 -BI focused180.py` compares both digit orders and the saved May mixed-table alternatives. These are local known-key checks. In the Japanese reading files, ⟦ ⟧ encloses enciphered words and square brackets mark holes. Word divisions and punctuation are editorial.
 

@@ -1,6 +1,8 @@
 # Dukes Ernst and Franz of Brunswick-Lüneburg to Elector John Frederick of Saxony and Landgrave Philip of Hesse, Celle, 14 and 16 April 1539: words in cipher
 
-Status: read in part by the image alone (128 of 140 cipher words, 0.914); 138 of 140 (0.986) when a doubtful figure is settled by the sentence. **All but one of the cipher words were read at the time:** the solution is written above the signs. The one without a note, *zuziehen* on image 14 right, has a note in three other places.
+Status: read since 30 December 2026: 140 of 140 cipher words with the notes of the time. By the image alone it is in part (128 of 140 cipher words, 0.914); 138 of 140 (0.986) when a doubtful figure is settled by the sentence. **All but one of the cipher words were read at the time:** the solution is written above the signs. The one without a note, *zuziehen* on image 14 right, has a note in three other places.
+
+30 December 2026: state set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count).
 
 New are the key, the transcription of both letters in full, and the translation. No key sheet for this cipher is in the file.
 

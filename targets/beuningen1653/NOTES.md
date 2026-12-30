@@ -1,6 +1,8 @@
 # Coenraad van Beuningen to Johan de Witt, 2 December 1653 (Nationaal Archief 3.01.17, inv. 2011)
 
-Status: read in part (contributed by Chen-Yu Chu, issue #1206, recorded 5 Dec 2026; write-up page owed)
+Status: read in part (contributed by Chen-Yu Chu, issue #1206, recorded 5 Dec 2026). 438 of 464 cipher words over thirty-nine letters (94.4%), 31 of them read
+
+30 December 2026: the letters of 22 February 1653 (25 of 27) and 20 March 1654 (12 of 13) set to read by the short-text floor: at most 2 holes in a text under 40 cipher words.
 
 Three lines of number cipher in a letter of Coenraad van Beuningen, Dutch envoy in Sweden, to Johan de Witt, Uppsala,
 2 December 1653, with two short comparison passages from letters of 18 October and 16 December 1653. The reading, the
@@ -209,7 +211,7 @@ By Brice Dudout, with Claude agents. Three passages in number cipher without a g
 
 | Letter | Shelfmark | Numbers | Words sure | State we propose |
 |---|---|---:|---:|---|
-| Stockholm, 22 February 1653, "Mijn Heer" | 3.01.17 inv. 2007, view 23 right | 142 | 24 of 27 (88.9%) | read in part |
+| Stockholm, 22 February 1653, "Mijn Heer" | 3.01.17 inv. 2007, view 23 right | 142 | 25 of 27 (92.6%; 24 before 30 December 2026) | read |
 | Uppsala, 9 January 1654, States of Holland | 3.01.17 inv. 2008, view 13 left | 21 | 5 of 5 | read |
 | undated, received 11 February 1654, States of Holland | 3.01.17 inv. 2008, view 28 right | 22 | 4 of 4 | read |
 

@@ -2,6 +2,8 @@
 
 Status: in progress (write-up sweep, 9 Dec 2026: no write-up. The profile's fraction_read 0.996 is document A alone, 262 of 263 tokens of the 23 March letter to Meyercron. By document: 27 image-55 (K55) letters to Høeg and Meyercron read (their read_share is the decoder's token share, 0.976-1.000, not yet recounted by words); under the 95% bar: Gioë 12 Jan 44 of 49 words, the six minimumnz letters to Gioë and Schröder 0.796-0.940, Dudout's ten Gioë letters 451 of 515 and Schröder/Meyercrone 79 of 100, Reetz 24 June 203 of 237 (its own working key), Liliencron 2,474 of 3,017 (0.820, the contributor's ledger replayed; decoded, not read here); Gioë 9 March - 24 June and Schröder 30 Jan / 6 Feb not attempted; Lindenow, Gioë in Moscow, Lincker, Meyercron 2 Jan, Høeg and Lente 21 June keyless. The folder holds three keys (K55, the Reetz working key, the Liliencron key): before any write-up it has to be split by key (one key, one entry), the K55 letters being the candidate for a page.)
 
+30 December 2026: the letters to Gioë of 6 February (65 of 67 words) and 13 February 1675 (28 of 29) set to read, after a look at the scans (`image_check/`).
+
 Conrad Biermann's copybook of outgoing letters from the Danish German Chancery (Tyske Kancelli, Udenrigske
 Afdeling) to Danish envoys abroad, 1675: Rigsarkivet, TKUA Almindelig del, "Conrad Biermanns kopibog over
 udgående skrivelser til danske ministre i udlandet" (Daisy heid 2130515, unit S-1418). 255 images on

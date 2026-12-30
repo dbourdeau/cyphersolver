@@ -1,6 +1,8 @@
 # Hamburg, Fragm. copt. Pischoi Horol. 15: a scribe's note partly in cipher, 1262
 
-Status: read in part (27 Dec 2026). Most of the cipher was read by O. H. E. Burmester in 1975. Added here: the first three letters of the one word he left open and its join over the line end, ⲉⲥⲥⲣ[ⲑ]ⲓ, perhaps a name, and one correction. The name is not identified.
+Status: read since 30 December 2026, by the short-text floor (8 of 9 cipher words; read in part on 27 Dec 2026). Most of the cipher was read by O. H. E. Burmester in 1975. Added here: the first three letters of the one word he left open and its join over the line end, ⲉⲥⲥⲣ[ⲑ]ⲓ, perhaps a name, and one correction. The name is not identified.
+
+30 December 2026: state set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). The word that Burmester left open stays open.
 
 Staats- und Universitätsbibliothek Hamburg, Fragm. copt. Pischoi Horol. 15, leaf A, from the monastery of Abba Pisoi (Pischoi) in Scetis: a book of hours, Coptic (Bohairic) and Arabic. One side has Ps 118 (119), 1-3; the other only this note.
 Scan: <https://digitalisate.sub.uni-hamburg.de/recherche/detail?tx_dlf%5Bid%5D=50687> (PPN1697015581, image 2; Public Domain Mark 1.0).

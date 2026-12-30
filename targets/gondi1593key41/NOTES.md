@@ -2,7 +2,9 @@
 
 Status: no write-up. The key is a sheet of the time, Satoshi Tomokiyo had already paired it with these three letters, and all three carry a decipherment between the lines (25 Dec 2026).
 
-**State:** read in part. The cipher of all three letters was decoded with the key sheet and agrees with the gloss of the time: 543 signs, 149 cipher words, of which 127 (85.2%) come whole from the key sheet (f178 99 of 109, f189 8 of 16, f79 20 of 24); with the gloss between the lines 139 (93.3%: 108, 8 and 23; recount of 30 Dec 2026 below). The first count, 136, also took nine words in which the writer left out a letter (recounted in the review of PR #3985). The gloss supports most of the other 22. Some of the clear text, mainly in f189, is a working reading. This is not a first break and not a decipherment without help: key, pairing and gloss all existed.
+**State:** read in part (f178 and f79 read, f189 read in part). The cipher of all three letters was decoded with the key sheet and agrees with the gloss of the time: 543 signs, 149 cipher words, of which 127 (85.2%) come whole from the key sheet (f178 99 of 109, f189 8 of 16, f79 20 of 24); with the gloss between the lines 139 (93.3%: 108, 8 and 23; recount of 30 Dec 2026 below). The first count, 136, also took nine words in which the writer left out a letter (recounted in the review of PR #3985). The gloss supports most of the other 22. Some of the clear text, mainly in f189, is a working reading. This is not a first break and not a decipherment without help: key, pairing and gloss all existed.
+
+30 December 2026: f178 and f79 set to read by the rule of issue #4889 (words written over the cipher at the time count). f189 (8 of 16) stays read in part.
 
 | Document | Where | Date | Cipher |
 |---|---|---|---|

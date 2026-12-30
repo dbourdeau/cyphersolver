@@ -1,7 +1,9 @@
 # `saintromain1668` — Abbé de Saint-Romain to Jean-Baptiste Colbert (20 October 1668)
 
-Status: read in part (word-exact replay 149 of 167 words = 89.2%; 92.2% with declared `dr` polyphony; 528 of 544 units exact = 97.1%; every token has a value; 0 unmarked differences). The 13 marked words each differ by one letter (scribal slips, and three `-ez` endings, below).
+Status: read since 30 December 2026: 165 of 167 words with the clerk's decipherment of the same letter. By the key alone (word-exact replay 149 of 167 words = 89.2%; 92.2% with declared `dr` polyphony; 528 of 544 units exact = 97.1%; every token has a value; 0 unmarked differences). The 13 marked words each differ by one letter (scribal slips, and three `-ez` endings, below).
 Method: read from existing decipherment (key extracted from the contemporary interlinear glosses on the original letter in the same volume, BnF Mélanges de Colbert 149, ff. 126v–127r, Gallica `f208`–`f209`). No cryptanalytic break is claimed.
+
+30 December 2026: state set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
 
 ## Source & Imaging
 

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.4.382.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.4.382.1, pp. 1–3",
    "date": "27 February 1922",
    "year": 1922,
@@ -235,7 +235,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "first_break": false,
@@ -245,10 +245,10 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.936,
+  "fraction_read": 0.979,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check and docs/_replay.py: 88 of 94 cipher words exact (93.6%) by key alone, 6 marked single-digit typist slips, 0 unmarked, 0 transcription doubts (image-alone = 88/94). With the contemporary 1922 slip on DCXXI.4.382.1 p. 1 (confirming el, Michoacan, estados, Marzo -> 31/31 on 4.382.1) and marginal pencil glosses on 5.528.2 (confirming Sn Anto, Dr Ibarra -> 45/45), all 94 of 94 words are confirmed.",
+  "fraction_read_source": "92 of 94 cipher words: 88 by the key and four from the slip of the time filed with DCXXI.4.382.1 (rule of PR #4889). By the key alone, decode.py --check and docs/_replay.py: 88 of 94 cipher words exact (93.6%) by key alone, 6 marked single-digit typist slips, 0 unmarked, 0 transcription doubts (image-alone = 88/94). With the contemporary 1922 slip on DCXXI.4.382.1 p. 1 (confirming el, Michoacan, estados, Marzo -> 31/31 on 4.382.1) and marginal pencil glosses on 5.528.2 (confirming Sn Anto, Dr Ibarra -> 45/45), all 94 of 94 words are confirmed.",
   "verification": [
    "contemporary decipherment",
    "historical consistency",
@@ -330,10 +330,10 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.871,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 31,
-    "holes": 4,
+    "holes": 0,
     "floor_used": false,
     "clear_markup": "⟦⟧",
     "summary": "Reports Dr. Ibarra's dealings with Murguía and Montes near León and Berber's plans to launch the Michoacán rising on 8 March with Joaquín Méndez.",

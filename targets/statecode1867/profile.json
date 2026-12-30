@@ -617,7 +617,7 @@
   },
   {
    "id": "seward_1868-10-05_sent",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Diplomatic Instructions, Spain, microfilm M77 roll 143 (NAID 149332219), file M77-143-0360",
    "date": "5 Oct 1868",
    "year": 1868,
@@ -889,7 +889,7 @@
   },
   {
    "id": "johnson_1868-11-12",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from U.S. Ministers to Great Britain, microfilm M30 roll 93 (NAID 188545064), file M30-093-0331",
    "date": "12 Nov 1868 (received)",
    "year": 1868,
@@ -991,7 +991,7 @@
   },
   {
    "id": "johnson_1868-12-18",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from U.S. Ministers to Great Britain, microfilm M30 roll 93 (NAID 188545064), file M30-093-0399",
    "date": "18 Dec 1868 (received)",
    "year": 1868,
@@ -1025,7 +1025,7 @@
   },
   {
    "id": "johnson_1869-01-12",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from U.S. Ministers to Great Britain, microfilm M30 roll 93 (NAID 188545064), file M30-093-0463",
    "date": "12 Jan 1869 (received)",
    "year": 1869,
@@ -1093,7 +1093,7 @@
   },
   {
    "id": "johnson_1869-01-15",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from U.S. Ministers to Great Britain, microfilm M30 roll 94 (NAID 188545524), file M30-094-0011",
    "date": "15 Jan 1869 (received)",
    "year": 1869,
@@ -1705,7 +1705,7 @@
   },
   {
    "id": "washburne_1870-09-03",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from U.S. Ministers to France, microfilm M34 roll 70 (NAID 188693786), file M34-070-0459",
    "date": "3 Sept 1870",
    "year": 1870,
@@ -2170,7 +2170,7 @@
    {
     "label": "William H. Seward to John P. Hale, Madrid, 5 Oct 1868, as sent",
     "method": "read from existing decipherment",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "William H. Seward to John P. Hale, Madrid, 14 Oct 1868, as sent",
@@ -2210,7 +2210,7 @@
    {
     "label": "Reverdy Johnson, London to William H. Seward, 12 Nov 1868 (received)",
     "method": "read from existing decipherment",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "John P. Hale, Madrid to William H. Seward, 14 Nov 1868 (received)",
@@ -2225,12 +2225,12 @@
    {
     "label": "Reverdy Johnson, London to William H. Seward, 18 Dec 1868 (received)",
     "method": "read from existing decipherment",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "Reverdy Johnson, London to William H. Seward, 12 Jan 1869 (received)",
     "method": "read from existing decipherment",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "Reverdy Johnson, London to William H. Seward, 14 Jan 1869 (received)",
@@ -2240,7 +2240,7 @@
    {
     "label": "Reverdy Johnson, London to William H. Seward, 15 Jan 1869 (received)",
     "method": "read from existing decipherment",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "Reverdy Johnson, London to Hamilton Fish, 27 Mar 1869 (received)",
@@ -2295,7 +2295,7 @@
    {
     "label": "Elihu B. Washburne, Paris to Hamilton Fish, 3 Sept 1870",
     "method": "read from existing decipherment",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "Elihu B. Washburne, Paris to Hamilton Fish, 7 Sept 1870",
@@ -2328,10 +2328,10 @@
    "independent clear copy",
    "contemporary decipherment"
   ],
-  "fraction_read": 0.857,
+  "fraction_read": 0.896,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decode.py over the counted texts (states read and read in part) only: 750 of 875 cipher groups (26 Dec 2026: one group settled by context; image alone 749). The 18 explained texts are not in it. The figure is here because the profile asks for one; the counts per cable in cables.tsv are the result.",
+  "fraction_read_source": "784 of 875 cipher groups in the 41 counted texts (states read and read in part): since 30 Dec 2026 six cables also count the words of the clear text printed by the Department at the time (issue #4889; 197 of 200, 163 by the code alone). Before that: decode.py over the counted texts (states read and read in part) only: 750 of 875 cipher groups (26 Dec 2026: one group settled by context; image alone 749). The 18 explained texts are not in it. The figure is here because the profile asks for one; the counts per cable in cables.tsv are the result.",
   "provenance": "mixed",
   "credits": [
    {
@@ -2653,12 +2653,13 @@
     "transcription": "ciphertext_seward_1868-10-05_sent.txt",
     "decryption": "decryption_seward_1868-10-05_sent.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
+    "note": "30 Dec 2026: 42 of 42, 0 hole(s), with the clear text that the Department printed at the time (issue #4889); the figures before it are by the code alone.",
     "summary": "Hale is to recognize the new government of Spain if it is peacefully in full possession.",
     "reading": "reading_seward_1868-10-05_sent.txt",
-    "read_share": 0.929,
+    "read_share": 1.0,
     "cipher_words": 42,
-    "holes": 3
+    "holes": 0
    },
    {
     "doc": "seward_1868-10-14_sent",
@@ -2769,12 +2770,13 @@
     "transcription": "ciphertext_johnson_1868-11-12.txt",
     "decryption": "decryption_johnson_1868-11-12.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
+    "note": "30 Dec 2026: 49 of 50, 1 hole(s), with the clear text that the Department printed at the time (issue #4889); the figures before it are by the code alone.",
     "summary": "Johnson will try for Washington as the seat of the commission, but gives his reasons against it.",
     "reading": "reading_johnson_1868-11-12.txt",
-    "read_share": 0.74,
+    "read_share": 0.98,
     "cipher_words": 50,
-    "holes": 13
+    "holes": 1
    },
    {
     "doc": "hale_1868-11-14",
@@ -2813,12 +2815,13 @@
     "transcription": "ciphertext_johnson_1868-12-18.txt",
     "decryption": "decryption_johnson_1868-12-18.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
+    "note": "30 Dec 2026: 58 of 58, 0 hole(s), with the clear text that the Department printed at the time (issue #4889); the figures before it are by the code alone.",
     "summary": "New wording for the claims convention: a friendly sovereign to decide where the commissioners cannot.",
     "reading": "reading_johnson_1868-12-18.txt",
-    "read_share": 0.845,
+    "read_share": 1.0,
     "cipher_words": 58,
-    "holes": 9
+    "holes": 0
    },
    {
     "doc": "johnson_1869-01-12",
@@ -2827,12 +2830,14 @@
     "transcription": "ciphertext_johnson_1869-01-12.txt",
     "decryption": "decryption_johnson_1869-01-12.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
+    "note": "30 Dec 2026: 20 of 22, 2 hole(s), with the clear text that the Department printed at the time (issue #4889); the figures before it are by the code alone.",
+    "floor_used": true,
     "summary": "Johnson expects success with Clarendon and failure of the Paris conference.",
     "reading": "reading_johnson_1869-01-12.txt",
-    "read_share": 0.773,
+    "read_share": 0.9091,
     "cipher_words": 22,
-    "holes": 5
+    "holes": 2
    },
    {
     "doc": "johnson_1869-01-14",
@@ -2855,12 +2860,13 @@
     "transcription": "ciphertext_johnson_1869-01-15.txt",
     "decryption": "decryption_johnson_1869-01-15.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
+    "note": "30 Dec 2026: 9 of 9, 0 hole(s), with the clear text that the Department printed at the time (issue #4889); the figures before it are by the code alone.",
     "summary": "Both conventions were signed on 14 January.",
     "reading": "reading_johnson_1869-01-15.txt",
-    "read_share": 0.667,
+    "read_share": 1.0,
     "cipher_words": 9,
-    "holes": 3
+    "holes": 0
    },
    {
     "doc": "seward_1869-02-18",
@@ -3075,12 +3081,13 @@
     "transcription": "ciphertext_washburne_1870-09-03.txt",
     "decryption": "decryption_washburne_1870-09-03.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
+    "note": "30 Dec 2026: 19 of 19, 0 hole(s), with the clear text that the Department printed at the time (issue #4889); the figures before it are by the code alone.",
     "summary": "The defeat at Sedan: the Emperor a prisoner.",
     "reading": "reading_washburne_1870-09-03.txt",
-    "read_share": 0.789,
+    "read_share": 1.0,
     "cipher_words": 19,
-    "holes": 4
+    "holes": 0
    },
    {
     "doc": "washburne_1870-09-07",

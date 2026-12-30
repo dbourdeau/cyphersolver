@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The war from within: envoys&rsquo; letters in cipher, 1496&ndash;1752</title>
+<meta name="description" content="Nine diplomatic letters in cipher from six correspondences: Pisa and Milan 1496, France and Florence 1528-29, Tours 1589, Paris 1601, Munich 1742 and Dresden 1752.">
+<link rel="stylesheet" href="style.css"></head><body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>422 104 235 788 710 766 256 &hellip;</span><span>le Roy Angleterre est toujours extr&ecirc;me piqu&eacute;</span></div>
+<p class="kicker">Lyon, Florence, Tours, Paris, Munich and Dresden &middot; Italian, French and Dutch &middot; 1496 to 1752</p>
+<h1>The war from within: envoys&rsquo; letters in cipher</h1>
+<p class="sub">An envoy in Florence fears a rising more than a siege. Another in Lyon watches the King of France empty the treasures of his churches. Six correspondences, six ciphers, and several ways to the key.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Several methods &middot; 3 complete, 2 partial, 1 already solved</span></p>
+<dl>
+<dt>The letters</dt><dd>Nine, from six correspondences, 1496 to 1752. They have no link with each other.</dd>
+<dt>Where</dt><dd>State Archives of Milan, Biblioth&egrave;que nationale de France, National Archives of the Netherlands, Bavarian State Archives. The letter of 1601 was taken from a printed edition.</dd>
+<dt>The ciphers</dt><dd>Letters with several signs each, with signs for names and common words; a table of syllables; a code of 999 numbers; a code book.</dd>
+<dt>How the keys were found</dt><dd>Griffo&rsquo;s from the ciphertext alone, and then confirmed by a key sheet of the time. Dodieu&rsquo;s and Montholon&rsquo;s were begun by Satoshi Tomokiyo and completed here. The others come from old decipherments, or from the code book itself.</dd>
+<dt>What they say</dt><dd>Money for a new French war in Italy; quarrels inside Florence; who should be king after Henri III; the Dutch and a cooling France; George II still angry with France; Britain gives up an imperial election.</dd>
+<dt>Still open</dt><dd>Some code signs, damaged spots, and 32 of the 153 signs of the letter of 1601.</dd>
+<dt>Credit</dt><dd>Andrew Beling; hatai; Mikael Hammarlind; chikchikchak; Viktor Kvant; Brice Dudout; all with AI models. Satoshi Tomokiyo for two of the keys. No person has checked the texts.</dd>
+</dl>
+</div>
+
+<h2 id="list"><span class="num">01</span> The letters</h2>
+<table>
+<thead><tr><th>Letter</th><th>Date</th><th>Cipher words</th><th>State</th><th>Contributor</th></tr></thead>
+<tbody>
+<tr><td><a href="#sforza1496_r5490">Pietro Griffo to Ludovico Sforza, Lyon</a></td><td>early 1496</td><td>261 of 266 (98.1%)</td><td>deciphered in full</td><td>hatai, <a href="https://github.com/dbourdeau/cyphersolver/pull/5357" rel="noopener">#5357</a>; Mikael Hammarlind, <a href="https://github.com/dbourdeau/cyphersolver/issues/5210" rel="noopener">#5210</a></td></tr>
+<tr><td><a href="#dodieu1528">Claude Dodieu to Montmorency, Florence, two letters</a></td><td>26 July 1528; 15 June 1529</td><td>522 of 539 (96.8%)</td><td>deciphered in full</td><td>Andrew Beling, <a href="https://github.com/dbourdeau/cyphersolver/pull/5234" rel="noopener">#5234</a></td></tr>
+<tr><td><a href="#montholon1589">J&eacute;r&ocirc;me de Montholon to the Duke of Nevers, Tours, three letters</a></td><td>30 October to November 1589</td><td>1,251 of 1,281 (97.7%)</td><td>deciphered in part (two in full)</td><td>Andrew Beling, <a href="https://github.com/dbourdeau/cyphersolver/pull/5325" rel="noopener">#5325</a></td></tr>
+<tr><td><a href="#valcke1601">Fran&ccedil;ois d&rsquo;Aerssen to Jacques Valcke, Paris</a></td><td>11 May 1601</td><td>121 of 153 signs (79.1%)</td><td>deciphered in part; 96 signs in print since 1908</td><td>chikchikchak, <a href="https://github.com/dbourdeau/cyphersolver/pull/5185" rel="noopener">#5185</a></td></tr>
+<tr><td><a href="#haslang1742">Munich to Baron Haslang, London, one passage</a></td><td>1742</td><td>20 of 21 (95.2%)</td><td>deciphered in full</td><td>Viktor Kvant, <a href="https://github.com/dbourdeau/cyphersolver/pull/5449" rel="noopener">#5449</a>; lead by Brice Dudout</td></tr>
+<tr><td><a href="#calkoen1752">Cornelis Calkoen to Griffier Fagel, Dresden</a></td><td>9 August 1752</td><td>78 of 86 (90.7%)</td><td>already solved in 1752</td><td>Andrew Beling, <a href="https://github.com/dbourdeau/cyphersolver/pull/5231" rel="noopener">#5231</a></td></tr>
+</tbody>
+</table>
+<p class="muted">In the texts below, square brackets mark letters or words that the key does not give.</p>
+
+<h2 id="letters"><span class="num">02</span> What they say</h2>
+<h3 id="sforza1496_r5490">The treasures of the churches, Lyon 1496</h3>
+<blockquote lang="it" translate="no"><p>et par che già sia stabilito ualersi del tezoro di San Martino di Torsa, e di quello di Nostra Dama di Paris, et di certi depositi che sono ad San Dionis, che si farà, ut fertur, gram summa di denari</p></blockquote>
+<blockquote><p>And it seems already decided to use the treasure of Saint Martin of Tours, and that of Notre-Dame of Paris, and certain deposits at Saint-Denis; which will make, as is said, a great sum of money.</p></blockquote>
+<p>Pietro Griffo, envoy of Pisa, writes from the French court to Ludovico Sforza, Duke of Milan. Charles VIII thinks of nothing but money. A man is being sent to the King of Hungary to turn him against the Venetians. Orl&eacute;ans and Trivulzio are to go to Asti. The Florentines, he writes, are bound to the King &ldquo;for a thousand men-at-arms&rdquo; and do all they can to bring him back to Italy.</p>
+<p>The letter (Milan, Carteggio Sforzesco 1598, no. 16; DECODE R5490) was deciphered twice. Mikael Hammarlind was first in public, on 29 December 2026, with 241 of 268 words. The work of hatai was made independently, from the ciphertext alone. After that hatai found the key sheet for Griffo in Vienna, dated Milan, 17 January 1496 (DECODE R2663): all 73 signs compared agree with it. The day is not settled. Late January is possible, from Sanudo&rsquo;s diary; so is late February or March.</p>
+
+<h3 id="dodieu1528">Florence between the Pope and the Emperor, 1528 and 1529</h3>
+<blockquote lang="fr" translate="no"><p>la guerre que je crains plus ici est celle de dedans, car de dehors s&rsquo;ilz son[t] uniz il le[u]r sera facile de leur deffendre</p></blockquote>
+<blockquote><p>The war I fear most here is the one from within; from without, if they are united, it will be easy for them to defend themselves.</p></blockquote>
+<p>Claude Dodieu, sieur de Velly, was the French envoy in the Florentine Republic. He writes to Anne de Montmorency (BnF, Fran&ccedil;ais 20506, ff. 49r&ndash;50r and 52r&ndash;53r). In July 1528 he advises how Saint-Pol&rsquo;s army should march by Parma and Piacenza, threaten Bologna and help Lautrec at Naples. He also asks for a grain licence for the city: &ldquo;the greatest difficulty&rdquo; in all this war, he writes, seems to be food.</p>
+<p>In June 1529 he fears that the party out of power will rise, with hope in the Emperor. The Pope has a secret plot in Siena. The King is said to think the former gonfaloniere Niccol&ograve; Capponi a friend of the Pope; Dodieu doubts the man who wrote it, and stays on good terms with both sides.</p>
+<p>Satoshi Tomokiyo had rebuilt the core of the key from letters glossed at the time, and wrote that it would open these two. That is what happened. New are the two texts, most of the double letters and the signs for the Emperor and the Pope. Seventeen words have a slip of one letter. Jan Pendergrass is preparing an edition that has the letter of 1529; its text is not online, so we do not know if the cipher is deciphered there.</p>
+
+<h3 id="montholon1589">Who shall be king? Tours, 1589</h3>
+<blockquote><p>It has been eighteen days since any news has been had of the King, and the opinion of many is that his affairs are going badly and that people are abandoning him.</p></blockquote>
+<p>Henri III had been murdered in August. Henri IV was a Protestant, and the Pope&rsquo;s legate, Cardinal Caetani, was on his way. J&eacute;r&ocirc;me de Montholon tells the Duke of Nevers what is said at Tours (BnF, Fran&ccedil;ais 4715, ff. 50r, 81r and 83r). The Prince of Conti wants the old Cardinal de Bourbon, a prisoner, recognised as king, and himself regent until the cardinal is free. He opens himself to Nevers because Nevers can speak to the legate. Montholon warns the duke that he must now make up his mind.</p>
+<table>
+<thead><tr><th>Letter</th><th>Date</th><th>Cipher words</th></tr></thead>
+<tbody>
+<tr><td>f. 50r</td><td>30 October 1589</td><td>370 of 390 (94.9%)</td></tr>
+<tr><td>f. 81r</td><td>8 November 1589</td><td>665 of 674 (98.7%)</td></tr>
+<tr><td>f. 83r</td><td>November 1589</td><td>216 of 217 (99.5%)</td></tr>
+</tbody>
+</table>
+<p>Tomokiyo had rebuilt the alphabet and about sixteen codes, and had deciphered some lines of f. 50r and f. 81r and drafted f. 83r. More codes came from twelve other letters of the volume that Nevers&rsquo;s clerks had glossed. Four codes stay open, and nine more rest on the sense and their place in the alphabet. The names Conti and Cardinal are among these nine.</p>
+
+<h3 id="valcke1601">&ldquo;Villeroy goes back to his nature&rdquo;, Paris 1601</h3>
+<blockquote lang="fr" translate="no"><p>Villeroy revient à son naturel &hellip; tout le conseil {le} suporte</p></blockquote>
+<blockquote><p>Villeroy goes back to his nature &hellip; the whole council supports him.</p></blockquote>
+<p>Fran&ccedil;ois d&rsquo;Aerssen, agent of the States General in Paris, writes to Jacques Valcke that France is tired of its Dutch friends. J. Nouaillac printed the letter in 1908 (pp. 107&ndash;110) with the numbers and an old translation of most of the thirteen cipher passages, the lines above among them. The key was rebuilt from those passages. It gives nine more words: <i>et les occasions</i> (and the occasions), <i>&agrave; Naples</i>, and <i>pour se soulager de</i> (to be relieved of), the last one less sure.</p>
+<p>The print lost the small marks on the numbers; tox5tox5 pointed this out. Feyseel Nur&rsquo;s transcription of a letter of the same day supports <i>&agrave; Naples</i>. That and other letters are on the page <a href="aerssen1601.html">D&rsquo;Aerssen to Oldenbarnevelt</a>; their key is a different one.</p>
+
+<h3 id="haslang1742">The King of England is still annoyed, 1742</h3>
+<figure class="creveal" data-src="reveal/dodieu1528.json"></figure>
+<p class="ct" translate="no">422 104 235 788 710 766 256 / 452 47 851 736 309 345 40 94 / 460 34 90 332_ 21 460 413 107 / 745 13 33 501 869 385 169</p>
+<blockquote lang="fr" translate="no"><p>Le Roy [d&rsquo;]Angleterre est toujours extrême[ment] piqué contre la France sur ce qui s&rsquo;est passé l&rsquo;anné[e] passée [745] à tout avec plaisir.</p></blockquote>
+<blockquote><p>The King [of] England is still extreme[ly] annoyed with France over what happened last year, [745] to everything with pleasure.</p></blockquote>
+<p>One paragraph of a letter from Munich to Baron Haslang, the envoy in London of the Bavarian Emperor Charles VII (Bavarian State Archives, Gesandtschaft London 206, view 132, item 6). Other letters of the correspondence were deciphered between the lines at the time, but not this. From those other letters 507 of the code&rsquo;s numbers were collected, and they open the paragraph without any change. &ldquo;What happened last year&rdquo; is probably the neutrality that France forced on George II in 1741. One number, 745, is on none of the pages searched.</p>
+
+<h3 id="calkoen1752">Britain drops an election, Dresden 1752</h3>
+<blockquote><p>&hellip; His Majesty of Great Britain had resolved for the present to let that affair [run its course], and had sent orders to Lord Hyndford to return [again].</p></blockquote>
+<p>Cornelis Calkoen, Dutch envoy in Dresden, tells Griffier Fagel what Sir Charles Hanbury Williams said to the King of Poland. Britain will for the present no longer press for the election of a King of the Romans. The office of the griffier deciphered the letter in 1752, and that clear copy lies beside it (The Hague, National Archives, 1.10.29, inv. 4151). New is the match with the code book of 1749 (inv. 1243), which gives 78 of 86 words by itself. Six words were spelled with a loose table that is lost; two are slips.</p>
+
+<h2 id="keys"><span class="num">03</span> The ciphers and how the keys were found</h2>
+<table>
+<thead><tr><th>Letter</th><th>The cipher</th><th>The key</th></tr></thead>
+<tbody>
+<tr><td>Griffo 1496</td><td>Signs for letters, double letters, names and common words</td><td>From the ciphertext alone; then the key sheet of 1496 agreed</td></tr>
+<tr><td>Dodieu 1528&ndash;29</td><td>Signs for letters, several for a vowel, and a few for names</td><td>Tomokiyo&rsquo;s, from glossed letters; extended here</td></tr>
+<tr><td>Montholon 1589</td><td>Numbers for letters; numbers with dots or bars for words, places and persons</td><td>Tomokiyo&rsquo;s, from glossed letters; extended here from about 16 to 57 codes</td></tr>
+<tr><td>D&rsquo;Aerssen 1601</td><td>Numbers and letters for syllables, letters and a few names</td><td>From the old translation printed in the same edition</td></tr>
+<tr><td>Haslang 1742</td><td>Numbers from 1 to 999 for words and syllables; a line under a number cuts off its last letter</td><td>From other letters deciphered at the time</td></tr>
+<tr><td>Calkoen 1752</td><td>A code book, with accents over the numbers</td><td>The Dutch code book of 1749, still in the archive</td></tr>
+</tbody>
+</table>
+
+<h2 id="checked"><span class="num">04</span> What was checked</h2>
+<ul>
+<li><b>Repeat.</b> Scripts in the folders make the texts again from the transcriptions and keys.</li>
+<li><b>Scans.</b> In our review AI models compared the whole cipher page of Calkoen (94 numbers) and the 30 numbers of the Haslang passage with the images, and found them right. In the Haslang passage the last number, 169, may also have a line under it.</li>
+<li><b>The original of 1601</b> is not scanned and was not seen.</li>
+<li><b>The original key sheets</b> of Dodieu and Montholon were not found.</li>
+<li><b>No person</b> has compared the signs with the images or checked the texts.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What is still open</h2>
+<ul>
+<li>Griffo: one code sign, one burnt hole and three slips; the date; the place &ldquo;Bosa&rdquo; and the name &ldquo;Buniagla&rdquo;.</li>
+<li>Montholon: four codes and five faint or spoiled groups.</li>
+<li>D&rsquo;Aerssen: two stretches of 17 and 5 signs, the code 76 and some doubtful words. A photograph of the original (National Archives, 1.11.01.01, inv. 58) would help most.</li>
+<li>Haslang: the number 745. More glossed pages of the same volume have not been searched.</li>
+<li>Calkoen: the loose letter table, no. 284.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco 1598, no. 16: DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/5490" rel="noopener">R5490</a>; the key sheet, Vienna, Cod. 2398, ff. 165v&ndash;166r: DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/2663" rel="noopener">R2663</a>.</li>
+<li>BnF, <a href="https://gallica.bnf.fr/ark:/12148/btv1b525047581" rel="noopener">Fran&ccedil;ais 20506</a> and <a href="https://gallica.bnf.fr/ark:/12148/btv1b52509819x" rel="noopener">Fran&ccedil;ais 4715</a>.</li>
+<li>Satoshi Tomokiyo, <i>Cryptiana</i>: <a href="https://cryptiana.web.fc2.com/code/francis.htm" rel="noopener">ciphers of Francis I</a> and <a href="https://cryptiana.web.fc2.com/code/nevers.htm" rel="noopener">ciphers of the Duke of Nevers</a>.</li>
+<li>J. Nouaillac, <a href="https://archive.org/details/unenvoyhollanda00nouagoog" rel="noopener"><i>Un envoy&eacute; hollandais &agrave; la cour de Henri IV</i></a> (1908), pp. 107&ndash;110.</li>
+<li>Bayerisches Hauptstaatsarchiv, <a href="https://www.gda.bayern.de/mets/a34dab61-b509-4689-bb83-bae5de737128" rel="noopener">Gesandtschaft London 206</a> and <a href="https://www.gda.bayern.de/mets/ef01ac9e-9686-4ebd-a7a5-59d02d46fc36" rel="noopener">205</a>.</li>
+<li>Nationaal Archief, 1.10.29, <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/4151" rel="noopener">inv. 4151</a> and <a href="https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/1243" rel="noopener">inv. 1243</a>.</li>
+<li>Contributions: <a href="https://github.com/dbourdeau/cyphersolver/pull/5185" rel="noopener">#5185</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5231" rel="noopener">#5231</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5234" rel="noopener">#5234</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5325" rel="noopener">#5325</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5357" rel="noopener">#5357</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5449" rel="noopener">#5449</a> and issue <a href="https://github.com/dbourdeau/cyphersolver/issues/5210" rel="noopener">#5210</a>.</li>
+</ul>
+<p class="muted">No image is shown. Transcriptions, keys, texts and notes are in the folders <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sforza1496_r5490"><code translate="no">sforza1496_r5490</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/dodieu1528"><code translate="no">dodieu1528</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/montholon1589"><code translate="no">montholon1589</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/valcke1601"><code translate="no">valcke1601</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/haslang1742"><code translate="no">haslang1742</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/calkoen1752"><code translate="no">calkoen1752</code></a>.</p>
+</main>
+<!-- site:footer -->
+</body></html>

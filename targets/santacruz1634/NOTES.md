@@ -5,6 +5,8 @@ D.113 91 of 94, 96.8%; D.99 130 of 136, 95.6%; D.107 103 of 110, 93.6%; D.118 16
 of 1634-1635; the holes are codes no sibling decipherment values, plus two stained or inked groups in D.99. Written up
 (`docs/santacruz1634.html`).
 
+30 December 2026: D.118 set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 18 of 19 cipher words, by the short-text floor. Four of the six letters are read.
+
 Contributed by Craig Vander Galien (GitHub @CraigVG, ORCID 0009-0002-7714-2210): issue #1548 (D.113, round 27, 9 Dec
 2026), then issues #1596 (D.99), #1597 (D.107), #1598 (D.143), #1599 (D.145) and #1608 (D.118), 9 Dec 2026 (round 29).
 Edition: https://github.com/CraigVG/santa-cruz-1632-1634-ciphers (commit c3084da for 4401; commit 5272839, version

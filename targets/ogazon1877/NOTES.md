@@ -3,6 +3,8 @@
 Status: in progress. Decoded, not read: 309 of 430 cipher words sure (71.9%) in seventeen telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
 The key itself rests on clear copies of the time. No person has checked the images or the texts.
 
+30 December 2026: 12075-9 set to read: 25 of 27 cipher words, 2 holes, so it needs the short-text floor (under 40 words). Four of the seventeen telegrams are now read; the class of the folder stays decoded, not read.
+
 From issues #4237 and #4252 by Joshua Farrow (warrofua) with Anthropic Claude, and #4348 and #4349 by tox5tox5 with Claude, all of 26 Dec 2026, CC BY 4.0.
 
 ## The documents

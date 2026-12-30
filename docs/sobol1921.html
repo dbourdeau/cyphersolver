@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobol, Zemla, Spartak and five more Soviet radio ciphers, 1920 to 1922</title>
+<meta name="description" content="Eight groups of Soviet radio messages: gold weighed in Stockholm, Berzin asking about 2.5 million roubles, the Persian Red Army, and bands in the Kharkov district. 1,100 of 1,535 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">95878 47858 76064 29886 53805<br>9&middot;58&middot;78 &rarr; 49 69 &rarr; д л<br>47&middot;85&middot;8 &rarr; 39 77 &rarr; я к</div>
+  <p class="kicker">Moscow, Stockholm, Berlin, Warsaw, Kharkov, Odessa, Baku &middot; 36 radio messages, eight keys &middot; December 1920 to June 1922</p>
+  <h1>Sobol, Zemla, Spartak and five more Soviet radio ciphers, 1920 to 1922</h1>
+  <p class="sub">Polish and American stations took down these messages of Soviet envoys and army staffs. One weighs the gold in 648 crates in Stockholm. One is signed by Berzin, later the chief of Red Army intelligence. One reports a hunt for bands of horsemen in the Kharkov district.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Three keys from the ciphertext alone, five from outside &middot; partial (1,100 of 1,535 cipher words)</span></p>
+<dl>
+  <dt>The messages</dt><dd>36 radio messages in eight groups, each group with its own key. 21 more in the same folders are decoded, not read, and are not counted.</dd>
+  <dt>Where</dt><dd>Central Military Archive, Warsaw (CAW-WBH), I.301.8.653, 654, 657, 658 and 660; US National Archives, RG 59, 861.00, microfilm M316, rolls 42, 43, 46 and 47.</dd>
+  <dt>The ciphers</dt><dd>Figures in groups of four, five or six. Most stand for Russian letters or syllables in a table; the figures are then changed by adding a number, by dropping a figure, or by moving a strip.</dd>
+  <dt>How the keys were found</dt><dd>Sobol, Zemla and the Berzin message: from the ciphertext alone. The tables of Spartak 1921 and of the two Odessa ciphers were in the files of the Polish Cipher Bureau. The Sevastopol key was built from the Bureau&rsquo;s notes on another message. The key of the Kharkov messages was published first by George Lasry.</dd>
+  <dt>How sure</dt><dd>1,100 of 1,535 cipher words come out exactly from the figures as received. One message, no. 30 on the gold, has no gap. No person has checked the readings.</dd>
+  <dt>Read before us</dt><dd>George Lasry read both Kharkov messages. The Polish Cipher Bureau read one Odessa telegram in May 1921 and the first six words of one Spartak message.</dd>
+  <dt>Still open</dt><dd>Words damaged in reception, lost sheets, and a few table places that no source gives.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien, with Claude and Google Gemini; the Polish Cipher Bureau (1921 and 1922); George Lasry; Tarruck Wheeler, with Claude; Daniel Bourdeau. Details <a href="#credit">below</a>.</dd>
+</dl>
+</div>
+
+<h2 id="list"><span class="num">01</span> The eight groups</h2>
+<p>&ldquo;Words&rdquo; are the cipher words that the key gives exactly, of all cipher words in the messages counted. All eight groups are deciphered in part.</p>
+<table>
+<tr><th>Group</th><th>Date</th><th>Messages counted</th><th>Words</th><th>Method</th><th>Contributor</th></tr>
+<tr><td><a href="#sobol">Sobol</a> (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sobol1921"><code>sobol1921</code></a>)</td><td>13 December 1920 to 5 March 1921</td><td>14 of 27</td><td>469 of 669 (70.1%)</td><td>key recovered from ciphertext-only</td><td>Craig Vander Galien</td></tr>
+<tr><td><a href="#zemla">Zemla and Saturn</a> (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/zemla1921"><code>zemla1921</code></a>)</td><td>14 November 1921 to 9 June 1922</td><td>11 of 12</td><td>181 of 254 (71.3%)</td><td>key recovered from ciphertext-only</td><td>Craig Vander Galien</td></tr>
+<tr><td><a href="#berzin">Berzin to Berlin</a> (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/berzin1921"><code>berzin1921</code></a>)</td><td>5 October 1921</td><td>1 of 1</td><td>22 of 30 (73.3%)</td><td>key recovered from ciphertext-only</td><td>Craig Vander Galien</td></tr>
+<tr><td><a href="#kharkov">Kharkov staff</a> (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kharkov1921"><code>kharkov1921</code></a>)</td><td>12 to 14 November 1921</td><td>2 of 4</td><td>229 of 296 (77.4%)</td><td>read after matching with an external key; George Lasry read both first</td><td>George Lasry; Craig Vander Galien (Polish copies)</td></tr>
+<tr><td><a href="#spartak">Spartak, Baku to Persia</a> (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/spartak1921"><code>spartak1921</code></a>)</td><td>9 February and 14 March 1921</td><td>2 of 7</td><td>45 of 66 (68.2%)</td><td>read with known key</td><td>Craig Vander Galien</td></tr>
+<tr><td><a href="#odessa">Odessa, table 21845</a> (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/odessa1921"><code>odessa1921</code></a>)</td><td>19 May to 24 June 1921</td><td>3 of 3</td><td>101 of 143 (70.6%)</td><td>read after matching with an external key</td><td>Craig Vander Galien</td></tr>
+<tr><td><a href="#proletarij">Odessa, table 13130</a> (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/proletarij1921"><code>proletarij1921</code></a>)</td><td>19 and 20 May 1921</td><td>2 of 2</td><td>30 of 43 (69.8%)</td><td>read after matching with an external key</td><td>Craig Vander Galien</td></tr>
+<tr><td><a href="#sevastopol">Sevastopol no. 173</a> (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sevastopol1922no173"><code>sevastopol1922no173</code></a>)</td><td>7 February 1922</td><td>1 of 1</td><td>23 of 34 (67.6%)</td><td>read after matching with an external key</td><td>Daniel Bourdeau (key); Craig Vander Galien (transcription)</td></tr>
+</table>
+<p class="muted">In the texts, [square brackets] mark a word that the figures do not give exactly: it has a wrong or missing sign, and the sense supplies it. [&hellip;] is lost or not understood. Word breaks and punctuation are supplied. Most of these ciphers have no й, so и stands for it in some texts.</p>
+
+<h2 id="sobol"><span class="num">02</span> Sobol: gold and locomotives</h2>
+<p>Yuri Lomonosov bought locomotives and rails for Soviet Russia. From Berlin and Stockholm he wrote to Moscow in a cipher whose clear heading is <i>sobol</i>. Most of his messages go to Andrei Lezhava, the deputy commissar of foreign trade. Most answers from Moscow went out under Chicherin&rsquo;s name.</p>
+<h3>The gold in 648 crates</h3>
+<p>No. 30, Stockholm to Moscow, 24 January 1921. All 22 words are exact.</p>
+<figure class="creveal" data-src="reveal/sobol1921.json"></figure>
+<p class="ct" translate="no">95878 47858 76064 29886 53805 21204 34410 52565 57010 06163 45082 18580 43888 89223 27217 14410 39694 88550 13570 14573 &hellip;</p>
+<blockquote lang="ru" translate="no"><p>Для Крестинского, Лежавы. После точного изследования монеты в отпущенных мне 648 ящиках там оказалось 30008 килограм чистого золота и 3000,8 килограм лигатуры.</p></blockquote>
+<blockquote><p>For Krestinsky, Lezhava. After an exact assay of the coin in the 648 crates issued to me, there proved to be 30,008 kilograms of pure gold and 3,000.8 kilograms of alloy.</p></blockquote>
+<h3>A sentence put right two days later</h3>
+<p>On 13 December 1920 Lomonosov sends Moscow a warning (no. 7276, 29 of 40 words). On 15 December he corrects its last sentence (no. 7289, 15 of 18 words). The two texts support each other: the second quotes the number of the first, which stands there in clear.</p>
+<blockquote><p>13 December: For Lezhava. Yours 895. You forget that the first ten [tons] are [already] [pledged] for [locomotives] and the second for Swedish [industry]. [&hellip;] Either transfer 11 million, or allow me [to take] [from] Reval the [fifteen] tons that I left there. [Otherwise] on the 20th [I stop] payments on the priority orders.</p>
+<p>15 December: For Lezhava. [The last] sentence of my 7276 must read: otherwise I will stop giving out [priority] [orders], and the payments on them.</p></blockquote>
+<h3>The other messages counted</h3>
+<table>
+<tr><th>No.</th><th>Date</th><th>Way</th><th>Subject</th><th>Words</th></tr>
+<tr><td>7301</td><td>17 December 1920</td><td>Berlin &rarr; Moscow</td><td>Krasin agrees to send ten more tons from Reval to Stockholm, for a loan of 48 million</td><td>39 of 46</td></tr>
+<tr><td>relay 314</td><td>22 December 1920</td><td>Moscow &rarr; Berlin</td><td>nine million more, and a warning on the fall in the price [of gold]; the third sheet is lost</td><td>24 of 38</td></tr>
+<tr><td>3</td><td>31 December 1920</td><td>Stockholm &rarr; Moscow</td><td>Swedish firms want 20 per cent when the contract is [signed] and 80 per cent against [shipping] papers</td><td>88 of 137</td></tr>
+<tr><td>417</td><td>8 January 1921</td><td>Moscow &rarr; Stockholm</td><td>two telegrams of Lezhava passed on</td><td>15 of 24</td></tr>
+<tr><td>572</td><td>11 January 1921</td><td>Moscow &rarr; Stockholm</td><td>640 tons of [sheet] [zinc], with gauge, size and price</td><td>32 of 50</td></tr>
+<tr><td>1384</td><td>23 January 1921</td><td>Moscow &rarr; Stockholm</td><td>one of his telegrams cannot be deciphered; repeat it</td><td>22 of 32</td></tr>
+<tr><td>3476</td><td>10 February 1921</td><td>Moscow &rarr; Stockholm</td><td>wait for Krasin&rsquo;s orders; another telegram that does not decipher</td><td>53 of 75</td></tr>
+<tr><td>3668</td><td>12 February 1921</td><td>Moscow &rarr; Stockholm</td><td>benzine from Novorossiysk, four thousand [tons] a month at most</td><td>53 of 82</td></tr>
+<tr><td>3669</td><td>12 February 1921</td><td>Moscow &rarr; Stockholm</td><td>ask for terms and prices; the beginning is lost</td><td>10 of 14</td></tr>
+<tr><td>relay 281</td><td>24 February 1921</td><td>Moscow &rarr; Stockholm</td><td>deadlines [for the sale] [of gold]; Krasin will stop in Berlin for two or three [days]</td><td>35 of 47</td></tr>
+<tr><td>432/s</td><td>5 March 1921</td><td>Moscow &rarr; Stockholm</td><td>ask the firm Sleer to lower the price of its ploughs</td><td>32 of 44</td></tr>
+</table>
+<p><b>The cipher.</b> A table gives each letter one to seven numbers from 00 to 99. Two numbers go into each group of five figures. The fifth figure is a small key: it is added to both numbers. In the first group this figure stands in front, in the next one at the end, and so on by turns. In the example at the top of the page, 95878 has the key 9: 58 less 9 is 49, д; 78 less 9 is 69, л.</p>
+<p><b>How the key was found.</b> The contributor compared 16 messages and saw that each candidate key figure pulled the numbers beside it by its own amount. A computer search on Russian letters then gave 95 of the 100 table places. Three messages were kept aside and then deciphered with these 95 places, among them no. 30; that order of work rests on the author&rsquo;s own record. The last five places, all of them figures, come from dates and sums. The values of 4 and 5 rest on one comparison: 15 tons in figures in one message, fifteen in words in another.</p>
+<p><b>Open.</b> Thirteen messages stay decoded, not read: the largest has 85 of 165 exact words. Sheets are missing from the file, and the stations misheard single figures.</p>
+
+<h2 id="zemla"><span class="num">03</span> Zemla and Saturn: the Ukrainian missions</h2>
+<p>In 1921 and 1922 Soviet Ukraine had its own missions in Warsaw, Berlin, Prague and Vienna. Twelve of their telegrams share one cipher. Eleven have the clear word <i>zemla</i> (earth) in several spellings, and the last one <i>saturn</i>.</p>
+<p>Shumsky in Warsaw to Levytsky in Prague, 15 March 1922, 19 of 21 words:</p>
+<p class="ct" translate="no">21123 11121 08181 27816 14982 17212 16317 01112 21229 93379 19412 00873 22202 20202 46869 95239 &hellip;</p>
+<blockquote lang="ru" translate="no"><p>Повторяю нр [131]. По распоряжению [соответственного] органа прошу срочно командировать Тура с материалами для доклада и получения директив от компетентного лица.</p></blockquote>
+<blockquote><p>I repeat no. [131]. By order of the [proper] authority I ask you to send Tur urgently, with papers for a report, and to receive instructions from a competent person.</p></blockquote>
+<p>Khurgin in Warsaw to Lomowski in Prague, 28 February 1922, 25 of 29 words:</p>
+<blockquote><p>By order of Bron, Vukospilka is sending to your address a train of raw materials, 73 [wagons]. I am making terms with Schenker for the transit. [Report] on what conditions I should [conclude] an agreement with him. I will send the list of the goods separately. For now, refrain from [publication].</p></blockquote>
+<ul>
+<li>From Prague, 24 January 1922 (35 of 54 words): 500 wagons of [barley] can be bought there and moved to Zdolbunovo under the [Czech] flag, 15 to 20 [wagons] a day.</li>
+<li>To Vienna, 4 March 1922 (22 of 35 words): a [Soviet] newspaper should be [opened] under a new [name], perhaps <i>Novi shliakhy</i> (New Paths, in Ukrainian in the message), with [Kaliuzhny] as editor.</li>
+<li>To Prague, 10 March 1922 (4 of 5 words): report the [price] of santonin, a drug.</li>
+<li>To Khurgin in Danzig, 9 June 1922 (19 of 27 words, heading <i>saturn</i>): Bron has [told] [Krasin] of his candidacy for London.</li>
+</ul>
+<p><b>The cipher.</b> Three groups near the start carry the length of the text, the number of columns and a key number, each with a second number that must add up to 1000 or 100. So the message proves its own settings. Each letter is a place on a strip of 46 signs (33 in the message of 22 March 1922). The key number is taken away and a running count from 0 to 9 is added. The places are then written into columns, and in each column all the tens are sent before all the units.</p>
+<p><b>How the key was found.</b> From the figures alone, on nine messages. Three whole messages and the end of a fourth were kept aside, by the author&rsquo;s own record. The message to Levytsky above is one of them. For the review of the submission an AI agent wrote a second decoder from the rule and got the same letters in five messages.</p>
+<p><b>Open.</b> No. 106/S of 21 December 1921, on the price of a [Russian] gold loan, has 6 of 11 exact words and is not counted. In a few messages the clerk took the columns in another order, and two Polish copies leave out figures. Five more telegrams of these missions use other ciphers, and nobody has deciphered them here.</p>
+
+<h2 id="berzin"><span class="num">04</span> Berzin asks for a rate of exchange</h2>
+<p>Moscow to the Soviet mission in Berlin, 5 October 1921, taken down on 7 October. 22 of 30 words; 25 if the sender&rsquo;s three short forms count.</p>
+<p class="ct" translate="no">0120 3265 2004 3055 1319 4575 2904 4577 1093 0120 5558 1697 4358 2506 3565 1297 4465 2998 5261 2192 ?055 2607 &hellip;</p>
+<blockquote lang="ru" translate="no"><p>Москва, пять октября два один года. Сообщите, [к]акому курсу, какие валюты обменены два с половинои миллиона ник[олаевских] рублеи, выданные Раковс[&hellip;]. Нач[альник] втор[ого] о[т]д[ел]а Берзин, [н]р два шесть три.</p></blockquote>
+<blockquote><p>Moscow, 5 October [19]21. Report at what rate, and into what currencies, the two and a half million Nik[olai] roubles issued to [or by] Rakovs[&hellip;] were exchanged. Chief of the second department Berzin, no. 263.</p></blockquote>
+<p>Nikolai roubles are banknotes of the Tsar&rsquo;s time. The contributor takes the sender as Jan Berzin, who was then chief of the second department of Red Army intelligence and became head of the whole service in 1924. The person named may be a Rakovsky; the end of the name is lost.</p>
+<p><b>The cipher.</b> The alphabet starts with the key word ПЕРВЫМ (&ldquo;first&rdquo;) and then runs on in order, numbered from 00 to 28. Two letters make a group of four figures. The numbers 3759 and 1391 are added in turn, figure by figure, without carrying. The two numbers and the key word were found from this one message. The part before the gap alone gives them, and they fit the part after it.</p>
+<p><b>Open.</b> Two groups typed over, one group lost in the name, and two slips. Two other telegrams under the same catalogue number do not use this table. Another message signed Berzin, no. 515, has a different key and is on the page <a href="solnze1921c3.html">Solnze C3</a>.</p>
+
+<h2 id="kharkov"><span class="num">05</span> Kharkov: bands on horseback</h2>
+<p><b>George Lasry read both messages first</b>, from the American copies, and published the whole key in December 2026 (<a href="https://www.ww1ciphers.com/m/9896" rel="noopener">9896</a>, <a href="https://www.ww1ciphers.com/m/9897" rel="noopener">9897</a>, <a href="https://www.ww1ciphers.com/m/9900" rel="noopener">9900</a>). Mark Vladimir Prizmic published a part of the first one on 28 December 2026. The cipher is the sliding strip that Tarruck Wheeler found in <a href="rak1921no98.html">a message on bands near Uman</a>. New here are the Polish copies in Warsaw. Joined with the American ones they give one more passage of the summary and several words.</p>
+<p><b>The summary</b> (13 November 1921, 198 of 253 words) goes from the staff of the troops of Ukraine and Crimea to Moscow and to three other staffs:</p>
+<blockquote><p>[Krivoi Rog] district: Ivanov&rsquo;s band, fifty-five sabres strong, held Pokrovka at 13 hours on the tenth of November, [about] twenty versts south-east of Alferovo. A detachment of the Verkhnedneprovsk military office pursued it from there, and it went off to the east, towards Aleksandrovka. The pursuit goes on.</p>
+<p>Slavyansk district: at four o&rsquo;clock on the tenth of November a detachment of the 1st Cavalry Regiment of the Red Hussar Brigade overtook Pogorelov&rsquo;s band, sixty sabres, in Novolyubovka, twenty-five [versts] north-east of Liman station. It lost [fourteen] bandits killed by sabre, twenty-nine horses, saddles, rifles and sabres, and scattered [&hellip;]. The search goes on.</p></blockquote>
+<p>One passage is about the radio itself: a stronger station is disturbing the reception.</p>
+<p><b>The second message</b> (Kharkov to Sevastopol, no. 1155, 31 of 43 words) asks for reports by radio, because the wires are damaged, and wants to know why those of yesterday evening and this morning did not come. George Lasry&rsquo;s text is as full as ours here, and the division of the signature is his.</p>
+<p><b>Open.</b> 67 damaged words. Where the Polish and American copies differ, the reading takes one of the two; at 32 places the sense decided. Two messages of the 24th Rifle Division, found only in Warsaw, stay decoded, not read (50 of 97 and 10 of 38 words).</p>
+
+<h2 id="spartak"><span class="num">06</span> Spartak in 1921: Baku and the Persian Red Army</h2>
+<p>This is not the <a href="spartak1920.html">Spartak cipher of January 1920</a>. The name is the same, the table is another. The Polish Cipher Bureau had this table: 87 of its 100 places are filled on two sheets in the same file. The first four groups of each message give the order of its rows and columns.</p>
+<p>No. 716, Baku to the brigade commander at Enzeli, 9 February 1921, 11 of 13 words:</p>
+<p class="ct" translate="no">29401 83756 81064 29735 34365 41396 40494 44376 20087 77154 08000 51493 85037 33614 70904 &hellip;</p>
+<blockquote lang="ru" translate="no"><p>Срочно выезжайте [в] Баку. Командарм фронта возвратился сегодня. Военком [бригады] Беляев.</p></blockquote>
+<blockquote><p>Leave for Baku at once. The commander of the front returned today. Military commissar of the [brigade] Belyaev.</p></blockquote>
+<p>No. 1238, Ordzhonikidze in Tiflis to Ehsanullah Khan in Resht, text of 14 March 1921, 34 of 53 words. The Bureau wrote the first six words under the figures in 1921, as far as &ldquo;copy&rdquo;.</p>
+<blockquote><p>Resht, to the representative of the Persian government [Ehsanullah Khan], copy to the commander of the Persian army Gikalo. By a [report] of the [representative] of Russian Foreign Trade [in] Persia, the stores of Foreign Trade and of the [Tsentrosoyuz] have been [sealed], and the work of Foreign Trade in buying rice [is being paralysed] by the action of [some] agents. [&hellip;] the bodies under you should put no obstacles in the way of our [representatives]. [Comradely] greetings. Ordzhonikidze, Tiflis.</p></blockquote>
+<p><b>Open.</b> Seventeen groups of no. 1238 are lost, 14 of them in one stretch before &ldquo;the bodies under you&rdquo;. The 13 empty places of the table stay empty; the contributor&rsquo;s guesses for some of them are not counted. Five more messages, nos. 447, 586, 717, 828 and 1243, have 26 to 56 per cent of exact words: decoded, not read. No. 1244 in the same file was deciphered in full by the Bureau in 1921.</p>
+
+<h2 id="odessa"><span class="num">07</span> Odessa: two tables for one circle</h2>
+<p>A man who signs Leonidov, and inside the cipher Mikhailov, writes from Odessa to &ldquo;Berg, Denezhny 5&rdquo; in Moscow. The contributor notes from other sources that this house belonged to the Communist International; the telegrams do not say so. The Polish Cipher Bureau solved both of his tables in July 1921 and copied each of them twice into its key books. The opening group names the table. One figure of each group means nothing: the middle one with 21845, the fourth with 13130.</p>
+<h3>Table 21845</h3>
+<p>Odessa to Sevastopol, no. 187, 24 June 1921, 30 of 36 words:</p>
+<blockquote lang="ru" translate="no"><p>Срочно сообщите, возможно ли скорая отправка Нейчева из Севастополя в Болгарию. [&hellip;] лидер [румынской] компартии [командирован] в [Одессу] Коминтерном. В Одессе [&hellip;] уже давно здесь имел некоторые партийные поручения. Макс по [выздоровлении] будет отправлен к вам.</p></blockquote>
+<blockquote><p>Report at once if Neichev can soon be sent from Sevastopol to Bulgaria. [&hellip;] a leader of the [Romanian] Communist Party, [sent] to [Odessa] by the Comintern. In Odessa [&hellip;] has long had some party tasks here. Max will be sent to you when he has [recovered].</p></blockquote>
+<p>Both gaps are the sign 06, which the Bureau&rsquo;s sheets leave without a value. &ldquo;He&rdquo; (он) would fit both places; it is a proposal and is not counted.</p>
+<p>No. 67 of 19 May 1921 (29 of 41 words) reports that Bulgarian and [Italian] steamers and a delegate from Bulgaria have arrived. <b>The Polish Cipher Bureau translated it in May 1921.</b> The translation left the last words open; they are &ldquo;With greetings, Mikhailov&rdquo;. A telegram of 31 May (42 of 66 words) is about a yacht that cannot move by itself and has to be towed. Its end is damaged.</p>
+<h3 id="proletarij">Table 13130</h3>
+<p>The Bureau noted that this table was the base of a cipher <i>Proletarij</i> of February 1921. Odessa to Moscow, no. 70, about 20 May 1921, 16 of 20 words:</p>
+<blockquote><p>[We are in extreme] need of [funds]. Please send some to Mikhailov by the first courier. Or give Kazimir an order to pay money to me. Mikhailov.</p></blockquote>
+<p>The first words are damaged. The folder counts them as two open words, <i>we</i> and <i>greatly</i>. The review of the submission proposes one word, крайне (extremely), which fits a correction by the typist, and we translate it so. The count is not changed.</p>
+<p>A message from Sevastopol of 19 May 1921 (14 of 23 words) asks that a person called Malvina be handed over to the foreign commissariat, or asks Malvina to pass something on. The Russian allows both. It passes our limit of 60 per cent by one word, which rests on one handwritten figure.</p>
+
+<h2 id="sevastopol"><span class="num">08</span> Sevastopol: an American destroyer brought to Odessa</h2>
+<p>No. 173, signed by the commissar Yagenko, 7 February 1922, 23 of 34 words:</p>
+<blockquote lang="ru" translate="no"><p>Доношу, задание выполнил. [&hellip;] [февраля] в [1?] час [?9] мин благополучно доставил американский [миноносец] [2?9] в [Одессу]. На [канлодке] оба котла [текут], машина требует срочной переборки и ремонта.</p></blockquote>
+<blockquote><p>I report: task carried out. On [&hellip;] [February], at [1?] hours [?9] minutes, I brought the American [destroyer] [2?9] safely to [Odessa]. On the [gunboat] both boilers [leak]; the engine needs an urgent overhaul and repair.</p></blockquote>
+<p>The middle figure of the ship&rsquo;s number and two figures of the time have no proved value. The contributor points to the destroyer <i>Overton</i>, no. 239, which was in the Black Sea at that time; this is outside knowledge, not a reading.</p>
+<p><b>The key.</b> The Polish Cipher Bureau had written 26 letters and figures over another Sevastopol message of 17 February 1922. In December 2026 Daniel Bourdeau built the key from these notes, added seven values from the sense, and found that the numbers move by 0, &minus;1, 1, 2 and 4 places in turn. With the Bureau&rsquo;s 26 values alone, 10 of 34 words are exact. Craig Vander Galien copied the message again and corrected two groups of the first copy. Seven signs stay without a value.</p>
+
+<h2 id="unread"><span class="num">09</span> Decoded, not read</h2>
+<p>For these messages of the same years the key gives letters, but too few whole words. They are not results. &ldquo;Exact words&rdquo; in the last four rows follow a stricter count, in which short, doubtful and restored words do not count.</p>
+<table>
+<tr><th>Folder</th><th>Message</th><th>Exact words</th><th>Contributor</th></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/izjum1920"><code>izjum1920</code></a></td><td>no. 15, 2 December 1920: men, horses and carts</td><td>25 of 49</td><td>Tarruck Wheeler, with Claude</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/znamja1920"><code>znamja1920</code></a></td><td>2 December 1920: the border of the 17th Division</td><td>4 of 14</td><td>Tarruck Wheeler, with Claude</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pobeda1920"><code>pobeda1920</code></a></td><td>5 December 1920, 24 groups</td><td>8 of 16</td><td>Tarruck Wheeler, with Claude</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sztyk1921"><code>sztyk1921</code></a></td><td>17 April, probably 1921: opening of a report of the 3rd Kazan Division</td><td>7 of 17</td><td>Tarruck Wheeler, with Claude</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/tula1921"><code>tula1921</code></a></td><td>no. 10, 22 April 1921; about half is missing</td><td>18 of 29</td><td>Tarruck Wheeler, with Claude</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kaspij1921no20"><code>kaspij1921no20</code></a></td><td>no. 20, 22 January 1921; translated by the Polish Cipher Bureau in January 1921, also read by George Lasry</td><td>8 of 20</td><td>Tarruck Wheeler</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/chicherin1920no243"><code>chicherin1920no243</code></a></td><td>Chicherin to Kopp, 19 October 1920: a mission to Italy, and false news of risings</td><td>31 of 65</td><td>Jo&atilde;o Costa</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kopp1921no174"><code>kopp1921no174</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kopp1921no222"><code>no222</code></a></td><td>Kopp to Chicherin, SWET, 2 and 12 April 1921</td><td>55 of 70; 33 of 46</td><td>Daniel Bourdeau; transcriptions by Brice Dudout</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kopp1921no182"><code>kopp1921no182</code></a></td><td>Kopp to Chicherin, SWET, 4 April 1921; George Lasry completed the reading on 27 December 2026</td><td>70 of 99</td><td>Daniel Bourdeau; George Lasry; transcription by Brice Dudout</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/swet1921no256"><code>swet1921no256</code></a></td><td>Kopp to Chicherin, SWET, 18 April 1921; George Lasry read it first</td><td>40 of 51</td><td>George Lasry; transcription by Brice Dudout</td></tr>
+<tr><td><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921no62"><code>solnze1921no62</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921no156"><code>no156</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921no215"><code>no215</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921f0885a"><code>f0885a</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921f0885b"><code>f0885b</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921f0888a"><code>f0888a</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921f0951b"><code>f0951b</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921f1087a"><code>f1087a</code></a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/solnze1921f1087b"><code>f1087b</code></a></td><td>nine SOLNZE messages from Moscow, March to June 1921; George Lasry also read parts of f0885b and f0888a</td><td>5 of 20; 9 of 26; 7 of 12; 0 of 3; 0 of 30; 3 of 9; 11 of 24; 5 of 10; 1 of 8</td><td>Daniel Bourdeau; transcriptions by Brice Dudout</td></tr>
+</table>
+<p>The SWET and SOLNZE tables are Craig Vander Galien&rsquo;s. For the four SWET messages the project asked for 80 per cent of sure words, so they stay here. The other messages of the time have their own pages: <a href="kawalerja1920.html">Kawalerja</a>, <a href="natisk1920.html">Natisk</a>, <a href="kinval1920.html">Kinval II</a> and <a href="swet1921.html">SWET</a>. A message of the First Cavalry Army of 23 June 1920 (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/glaz1920"><code>glaz1920</code></a>) is not listed as a result, because the Polish Cipher Bureau read it on 28 June 1920.</p>
+
+<h2 id="check"><span class="num">10</span> What was checked</h2>
+<ul>
+<li><b>The count.</b> A word counts only if the key gives it exactly from the figures as received. A wrong, missing or extra letter makes it a gap, also when the sense is clear. Messages under 60 per cent are left out of the totals.</li>
+<li><b>The keys.</b> For the review an AI agent decoded messages of seven groups again with its own scripts, and ran the folder&rsquo;s script for the Sevastopol message. The letters are the same.</li>
+<li><b>The scans.</b> The agent compared two Odessa telegrams (24 June, all 78 groups; no. 70, all 41 groups) with the American film, and they agree. The Berzin message agrees where a small copy could be read.</li>
+<li><b>Not checked.</b> The Polish scans, because the archive&rsquo;s site did not answer on 30 December 2026; the American film of the Kharkov messages and of the two other Odessa telegrams; the contributor&rsquo;s statistical tests; and the notes on persons and firms. No person has checked the figures or the readings.</li>
+</ul>
+
+<h2 id="credit"><span class="num">11</span> Who did what</h2>
+<ul>
+<li><b>Craig Vander Galien</b>, with Claude and Google Gemini, found the keys of Sobol, Zemla and the Berzin message, matched the Spartak and Odessa messages with the Bureau&rsquo;s tables, transcribed all eight groups and made the readings and translations (pull requests <a href="https://github.com/dbourdeau/cyphersolver/pull/5370" rel="noopener">#5370</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5367" rel="noopener">#5367</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5435" rel="noopener">#5435</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5469" rel="noopener">#5469</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5374" rel="noopener">#5374</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5366" rel="noopener">#5366</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5369" rel="noopener">#5369</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5371" rel="noopener">#5371</a>).</li>
+<li><b>The Polish Cipher Bureau</b> solved the tables of Spartak 1921, 21845 and 13130, translated Odessa no. 67 in May 1921, and wrote the notes from which the Sevastopol key comes. Polish radio stations took down most of the messages.</li>
+<li><b>George Lasry</b> read both Kharkov messages first and published their full key (WWI Cipher Repository, December 2026). <b>Mark Vladimir Prizmic</b> published a partial reading of the summary.</li>
+<li><b>Tarruck Wheeler</b>, with Claude, found the sliding strip used in the Kharkov messages, its letters and the first ten of its 29 markers (<a href="https://github.com/dbourdeau/cyphersolver/issues/4516" rel="noopener">issue #4516</a>).</li>
+<li><b>Daniel Bourdeau</b> found the key of the Sevastopol message and entered the messages in the catalogue.</li>
+<li><b>David Oranchak</b> had noted that one of the Sobol messages, 432/s, is not in the SWET cipher. <b>Lance Skarada</b> had pointed to the later Spartak table.</li>
+</ul>
+
+<h2 id="sources"><span class="num">12</span> Sources</h2>
+<ul>
+<li>Centralne Archiwum Wojskowe, Wojskowe Biuro Historyczne, Warsaw (CAW-WBH), Oddzia&#322; II NDWP, archived scans:
+ Sobol, I.301.8.660 parts 5 to 8 (<a href="https://web.archive.org/web/20200705014909id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_8.pdf#page=5" rel="noopener">no. 30, part 8, PDF p. 5</a>);
+ Zemla, I.301.8.653 parts 1 and 4 (<a href="https://web.archive.org/web/20200703192750id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=47" rel="noopener">part 4, PDF p. 47</a>), and 660 part 7, p. 78;
+ Spartak, 660 part 8, PDF pp. 55&ndash;78 (<a href="https://web.archive.org/web/20200705014909id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_8.pdf#page=60" rel="noopener">the table, p. 60</a>);
+ Kharkov, <a href="https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=47" rel="noopener">657 part 1, PDF pp. 46&ndash;50</a>;
+ Sevastopol, <a href="https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=98" rel="noopener">654 part 6, PDF p. 98</a>, and the Bureau&rsquo;s notes on <a href="https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=117" rel="noopener">p. 117</a>;
+ Odessa no. 67, <a href="https://web.archive.org/web/20200703143237id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_2.pdf#page=4" rel="noopener">658 part 2, PDF pp. 4&ndash;12</a>, and the message of 19 May, <a href="https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=29" rel="noopener">660 part 5, PDF p. 29</a>;
+ the Bureau&rsquo;s key books, <a href="https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=85" rel="noopener">631 part 4, PDF pp. 85&ndash;86</a>, and <a href="https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf#page=52" rel="noopener">631 part 3, PDF pp. 52&ndash;53</a>.</li>
+<li>US National Archives, RG 59, 861.00, microfilm M316: roll 42, frames 0867, 0868 and 1262, and roll 43, frame 0581 (Odessa); <a href="https://catalog.archives.gov/id/530216169" rel="noopener">roll 46, frame 0258</a> (Berzin); <a href="https://catalog.archives.gov/id/604709981" rel="noopener">roll 47, frames 0185&ndash;0191</a> (Kharkov).</li>
+<li>Mark Vladimir Prizmic, partial reading of roll 47, frame 0185, <a href="https://doi.org/10.5281/zenodo.25707517" rel="noopener">doi:10.5281/zenodo.25707517</a>.</li>
+</ul>
+<p class="muted">Transcriptions, keys, readings and notes are in the folders <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sobol1921">sobol1921</a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/zemla1921">zemla1921</a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/berzin1921">berzin1921</a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kharkov1921">kharkov1921</a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/spartak1921">spartak1921</a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/odessa1921">odessa1921</a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/proletarij1921">proletarij1921</a>, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sevastopol1922no173">sevastopol1922no173</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

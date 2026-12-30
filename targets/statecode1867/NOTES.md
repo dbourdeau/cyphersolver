@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues. Fifty-two cables between American ministers and the Department of State are set beside the Department's own code book, group by group.
 
+30 December 2026: six cables set to read by the rule of issue #4889 (words given by a clear copy of the same message count). The Department printed them in clear at the time: 5 October 1868 (42 of 42), 12 November 1868 (49 of 50), 18 December 1868 (58 of 58), 12 January 1869 (20 of 22, short text), 15 January 1869 (9 of 9) and 3 September 1870 (19 of 19). The counts in the table below are by the code alone. With these words the 41 counted texts are at 784 of 875 groups; 31 are read, 10 in part.
+
 **These texts were known at the time.** Washington or the legation had every one of them, at least in substance: at once, after a repeat, or when a letter brought the words.
 
 **The code and its fault were described before us.** Ralph E. Weber, *Masked Dispatches*, pp. 121 and 134-137, tells how groups of unequal length were run together by the operators, so that dispatches often stayed unread until the mailed copy came, and prints part of the code list. What is added here is each sheet set beside the book group by group, the exact words, and the single errors. More under "Who read these texts before us".
@@ -43,7 +45,7 @@ Status: read in part, open avenues. Fifty-two cables between American ministers 
 | 4 Jan 1868 | Hay, Vienna, to Seward | read | 8/8 | - | 8/8 | the Department, the same day |
 | 11 Jan 1868 | Seward, to Yeaman, Copenhagen | read, from the cable as sent | not seen | 10/10 | 10/10 | Yeaman, on 11 January; he had found the word himself on the 8th |
 | 31 Jan 1868 | Yeaman, Copenhagen, to Seward | read, short text | 8/9 | - | 8/9 | the Department |
-| 5 Oct 1868 | Seward, to Hale, Madrid | read in part, from the cable as sent | not seen | 39/42 | 36/42 | Hale, who acted on it |
+| 5 Oct 1868 | Seward, to Hale, Madrid | read since 30 Dec 2026, with the printed clear text, from the cable as sent | not seen | 39/42 | 36/42 | Hale, who acted on it |
 | 14 Oct 1868 | Seward, to Hale, Madrid | read, from the cable as sent | not seen | 41/42 | 34/42 | Hale and Perry, enough to act on it |
 | 20 Oct 1868, 10.50 a.m. | Johnson, London, to Seward | read, short text | 13/14 | - | 11/14 | the Department, without "eighth" |
 | 20 Oct 1868, 12.50 p.m. | Johnson, London, to Seward | read, short text | 15/17 | - | 13/17 | the Department |
@@ -51,13 +53,13 @@ Status: read in part, open avenues. Fifty-two cables between American ministers 
 | 27 Oct 1868, Willard's | Johnson, London, to Seward | read, short text | 7/8 | - | 5/8 | the Department |
 | 29 Oct 1868 | Johnson, London, to Seward | read | 9/9 | - | 8/9 | the Department |
 | 9 Nov 1868 | Johnson, London, to Seward | read | 15/15 | - | 14/15 | the Department, with three guessed words |
-| 12 Nov 1868 | Johnson, London, to Seward | read in part | 37/50 | - | 34/50 | the Department, but two groups dropped without a mark |
+| 12 Nov 1868 | Johnson, London, to Seward | read since 30 Dec 2026, with the printed clear text | 37/50 | - | 34/50 | the Department, but two groups dropped without a mark |
 | 14 Nov 1868 | Hale, Madrid, to Seward | read, short text | 13/15 | - | 12/15 | the Department |
 | 17 Dec 1868 | Hale, Madrid, to Seward | read, short text | 15/16 | - | 14/16 | the Department |
-| 18 Dec 1868 | Johnson, London, to Seward | read in part | 49/58 | - | 43/58 | the Department |
-| 12 Jan 1869 | Johnson, London, to Seward | read in part | 17/22 | - | 16/22 | the Department |
+| 18 Dec 1868 | Johnson, London, to Seward | read since 30 Dec 2026, with the printed clear text | 49/58 | - | 43/58 | the Department |
+| 12 Jan 1869 | Johnson, London, to Seward | read since 30 Dec 2026, with the printed clear text | 17/22 | - | 16/22 | the Department |
 | 14 Jan 1869 | Johnson, London, to Seward | read | 6/6 | - | 4/6 | the Department |
-| 15 Jan 1869 | Johnson, London, to Seward | read in part | 6/9 | - | 6/9 | the Department |
+| 15 Jan 1869 | Johnson, London, to Seward | read since 30 Dec 2026, with the printed clear text | 6/9 | - | 6/9 | the Department |
 | 18 Feb 1869 | Seward, to Hale, Madrid | explained | 17/35 | - | 16/35 | not Hale; he had it from the repeated cable |
 | 27 Mar 1869 | Johnson, London, to Fish | read in part | 9/14 | - | 9/14 | the Department |
 | 6 Apr 1869 | Johnson, London, to Fish | read in part | 11/17 | - | 8/17 | the Department, without "suggesting" |
@@ -75,7 +77,7 @@ Status: read in part, open avenues. Fifty-two cables between American ministers 
 | 4 June 1870 | Fish, to Morris, Constantinople | explained | 1/2 | - | 1/2 | Morris, all but "extensive" |
 | 15 July 1870 | Hoffman, Paris, to Fish | explained | 3/6 | - | 2/6 | the Department |
 | 30 Aug 1870 | Washburne, Paris, to Fish | read in part | 24/29 | - | 21/29 | the Department in part; the rest from Washburne's No. 288 |
-| 3 Sept 1870 | Washburne, Paris, to Fish | read in part | 15/19 | - | 13/19 | the Department |
+| 3 Sept 1870 | Washburne, Paris, to Fish | read since 30 Dec 2026, with the printed clear text | 15/19 | - | 13/19 | the Department |
 | 7 Sept 1870 | Washburne, Paris, to Fish | read, short text | 7/8 | - | 6/8 | the Department |
 | 29 Sept 1870 | Sickles, Madrid, to Fish | explained | 5/10 | - | 5/10 | the Department in part; Sickles's repeat and duplicate gave the rest, with one word wrong |
 | 7 Oct 1870 | Sickles, Madrid, by London, to Fish | read | 45/46 | - | 40/46 | the Department, the same day, but for one word |

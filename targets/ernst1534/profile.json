@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "hstam-3-1491-ernst",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 1491, images 0015, 0016 and 0029 right; key sheet image 0003",
    "date": "24 April 1534, with an undated slip",
    "year": 1534,
@@ -142,10 +142,10 @@
    "catalogue correction"
   ],
   "first_break": false,
-  "fraction_read": 0.875,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 42 of 48 cipher words with every sign settled on the image; 47 (0.979) with 5 words in which only one of the possible shapes of a doubtful sign makes sense; 1 known only from the note of the time.",
+  "fraction_read_source": "48 of 48 cipher words with the notes of the time above the signs (rule of PR #4889, recount_2026-12-30.py). By the key alone, count.py: 42 of 48 cipher words with every sign settled on the image; 47 (0.979) with 5 words in which only one of the possible shapes of a doubtful sign makes sense; 1 known only from the note of the time.",
   "verification": [
    "contemporary decipherment"
   ],
@@ -201,7 +201,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
+    "state": "read",
     "read_share": 1.0,
     "cipher_words": 48,
     "holes": 0,
