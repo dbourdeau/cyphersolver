@@ -296,6 +296,7 @@ The 59 other telegrams: [VERIFICATION_59.md](VERIFICATION_59.md) has every check
 - 11763: 4 groups with a word not proved by a second telegram (key_one_telegram.tsv) - blocker: workable; a second telegram with the same group, or the printed code book, would settle it
 - 11764: open 37158, 47260; 6 groups with a word not proved by a second telegram (key_one_telegram.tsv) - blocker: workable; a second telegram with the same group, or the printed code book, would settle it
 - 11765: open 39628, 3196, 1095, 12909 - blocker: workable; a second telegram with the same group, or the printed code book, would settle it
+- 11663, 11680, 11701, 11705, 11724, 11729, 11745, 11746: George Lasry proposes a word for most of these open groups and holes (ww1ciphers.com, list of 30 Dec 2026); all 46 are plausible and none is proved, since each stands in one telegram only (lasry_verification.tsv) - blocker: workable; a second telegram with the same group would prove them
 
 ## Open avenues
 
@@ -333,3 +334,13 @@ George Lasry reads these messages further than this target does, or where it had
 - https://www.ww1ciphers.com/m/14952 (21 May 1916): https://www.ww1ciphers.com/m/14952 (Counts: Cyphersolver no. 11746: ww1ciphers reads 21 of 22 groups; Cyphersolver 15 of 22)
 - https://www.ww1ciphers.com/m/7421 (27 May 1916): https://www.ww1ciphers.com/m/7421 (Counts: Cyphersolver no. 11705: ww1ciphers reads 7 of 7 groups; Cyphersolver 5 of 7)
 - https://www.ww1ciphers.com/m/14953 (15 May 1916): https://www.ww1ciphers.com/m/14953 (Counts: Cyphersolver no. 11745: ww1ciphers reads 8 of 10 groups; Cyphersolver 6 of 10)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+Each group of the eight telegrams that he reads and we leave open or count as a hole was checked against our
+transcription, the key held here and all 91 transcriptions (`lasry_verification.tsv`, `lasry_verification.md`).
+48 units: 0 verified, 46 plausible, 2 rejected (45155 *marinha*: our key has *marinhagem* on that line, in two
+telegrams). None of his new values is in `key_extended.tsv`, none stands in a second telegram (four groups repeat only
+inside one telegram), and none of the eight has a clear copy. Counts per telegram, ours before / his claim / verified:
+11680 5/10/0, 11663 5/9/0, 11729 4/9/0, 11701 10/16/0, 11724 2/4/0, 11746 6/21/0, 11705 5/7/0, 11745 1/8/0.
+Nothing changes: fraction_read stays 948 of 1,057 (0.897), no text changes state.

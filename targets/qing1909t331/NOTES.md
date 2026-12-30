@@ -98,6 +98,8 @@ What is said here about its order comes only from the values recovered.
 - group 3720 ([…]代回堂): 懇 guessed; first figure doubtful - blocker: illegible
 - group 4749 (closing group after 玉麟等): 叩 or a day character, neither fits the code position - blocker: no-key-material
 
+- Wires 7143 and 7157 (30 Dec 2026, after the verification of George Lasry's readings): 7143 has 20 of 90 body groups open and 7157 17 of 71; his values that were not verified are listed in `lasry_verification.tsv` (plausible: one place or a transcription that differs from ours; rejected: against the Paris quotation) - blocker: no-key-material for the single-place values, illegible for the doubtful figures (7143 00??, ?775, 72?8; 7157 5?08)
+
 Reclassified on 14 Dec 2026: the groups listed above as no-key-material were open-codes. The 洪 book itself is in no print or archive copy found (the escalation print step was repeated on 14 Dec 2026), the code-position bracketing is done and gives candidates only, and the second independent key (hong7150) has no value for them, so nothing in the key can be worked further without a new parallel text; items 109, 120 and 122 were then the only untried sibling route. They were tried on 20 Dec 2026 (section "Items 109, 120 and 122" below): one value fixed (接 2102). The read share is 76.3%, under the 80% of the open-avenues tier, so this stays "read in part".
 
 ## Escalation
@@ -286,3 +288,25 @@ George Lasry reads these messages further than this target does, or where it had
 
 - https://www.ww1ciphers.com/m/6986 (1 February 1909): https://www.ww1ciphers.com/m/6986 (Counts: 7143: ww1ciphers reads 82 of 98 groups (address included); Cyphersolver 44 of 90 body groups)
 - https://www.ww1ciphers.com/m/6997 (1 June 1909): https://www.ww1ciphers.com/m/6997 (Counts: 7157: ww1ciphers reads 57 of 71 groups; Cyphersolver 25 of 71)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His readings of wires 7143 (ww1ciphers m/6986) and 7157 (m/6997) were checked group by group on our transcriptions
+(`wires1909/<cat>/decryption.tsv`) against every Hong table in the repository: this folder's `key.tsv` (grade C), the
+frozen 7150 H1 key, the strict wires table, `luzhengxiang1907/key.tsv` (grade C) and `parallels.tsv`, Johansson's
+`pairs.tsv`, Brice Dudout's printed clears, the cclodty key and the 7156 key; for 7157 also the Agriculture Ministry's
+quotation (`wires1909/paris_quotation.txt`). New values count as consistency-verified only with two places or an outside
+source (a docket, a parallel).
+
+- 7143: ours 44 of 90 body groups; his claim 82 of 98 with the address; verified 26 (16 by key, 10 by consistency:
+  禮 ×2, 午帥 ×2, 申, 例 (also t331 律例), 情 (docket 開會情形), 麟 (signature in 7144, 7145, 7148, docket 劉道玉麟)).
+  After: 70 of 90 (77.8%), read in part (`wires1909/7143/reading_lasry.md`). Five plausible only: four groups where his
+  transcription differs from ours (00??, 2816, ?775, 72?8 際) and our 4403 at position 79, where he has 4402 由.
+- 7157: ours 25 of 71; his claim 57 of 71; verified 29 (24 by key, 5 by the quotation: 地 六 巴 宜 貴). After: 54 of 71
+  (76.1%), read in part (`wires1909/7157/reading_lasry.md`). Rejected 3 against the quotation: 寄 at 16 (his 1353; ours
+  1253 年), 進 at 19 (quotation 京), 關 at 57 (quotation 闢). Plausible 3: 6252/6253 農 and 5?08/5008 興 (his transcription
+  only), 6772 訓 (signature, one place).
+- fraction_read (telegram 331 only) is unchanged at 0.763: his list reads no group of 331. The same parallels now give
+  values for three 331 gaps (1424 後, 6981 電, 0460 例 recurring in 7143); they were not applied here (outside this check).
+
+Rows: `lasry_verification.tsv`; summary: `lasry_verification.md`.

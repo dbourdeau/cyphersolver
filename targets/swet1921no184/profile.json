@@ -121,6 +121,15 @@
    "kind": "literature search",
    "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): our pull request 4484, opened 27 Dec 2026 19:47 UTC confirmed with gh; his ww1ciphers reading (f17e5c9eb, 27 Dec 2026 09:30 UTC) came first; credited as prior solution, first_break set to false.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "George Lasry's ww1ciphers reading of no. 184 (m9460) checked: replay.py (key.tsv, order 059) on our transcription gives his literal text letter for letter. His reading of the three open words (Рейхенбах[?се], Лихтерфе[ль]де, од[и]н) restores them in brackets like ours. 0 units added; fraction_read unchanged (17/20).",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -184,7 +193,7 @@
     "role": "prior solution",
     "date": "2026-12-27",
     "source": "https://www.ww1ciphers.com/m/9460",
-    "note": "Reading of no. 184, fuller than the partial reading of 22 Dec on the WWI Cipher Repository (ww1ciphers.com), site commit f17e5c9eb, 27 Dec 2026 09:30 UTC as George Lasry gives it, before our pull request 4484, opened 27 Dec 2026 19:47 UTC. Not used in our reading. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
+    "note": "Reading of no. 184, fuller than the partial reading of 22 Dec on the WWI Cipher Repository (ww1ciphers.com), site commit f17e5c9eb, 27 Dec 2026 09:30 UTC as George Lasry gives it, before our pull request 4484, opened 27 Dec 2026 19:47 UTC. Not used in our reading. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md). Verification of 30 Dec 2026 (lasry_verification.md): his literal text is identical to ours (replay.py); the three words we leave open he also restores in brackets. 0 of his units add to our count."
    }
   ],
   "texts": [

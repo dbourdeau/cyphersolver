@@ -16,9 +16,9 @@
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No clear copy on M473 roll 94; not found in web searches or upstream targets. House Ex. Doc. 30 (44th Cong. 2nd Sess., 1877) not checked (borrow-only)."
+    "source": "NARA RG 94, 1876 File No. 4788 (Sherman), NAID 142988081, frame 0437 (objectId 142988518; https://catalog.archives.gov/id/142988081?objectPage=437), Secretary of War J. D. Cameron's contemporary clear outgoing draft headed 'A.G.O. cipher' and endorsed 'Sent in cipher at 4 pm'. Located on 2026-12-30 after our blind ciphertext-only break; confirms all 18 enciphered words 100.0% word-for-word (including W09 'please' over the clerk's dark in-situ ink overwrite; the draft writes 'Gen' for 'General' and includes 'privately' before 'please', omitted on the enciphered wire). No clear copy appears on M473 roll 94 and no printed copy was found in web searches; House Ex. Doc. 30 (44th Cong. 2nd Sess., 1877) was not checked (borrow-only)."
    },
    "length": {
     "tokens": 90,
@@ -61,9 +61,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Gen. Augur's headquarters in New Orleans deciphered the telegram in December 1876, but no clear copy is filed on M473 roll 94 and no printed text was found in web searches.",
-   "found": "not found",
+   "exists": "in archive",
+   "where": "NARA RG 94, 1876 File No. 4788 (Sherman), NAID 142988081, frame 0437 (objectId 142988518): Secretary of War J. D. Cameron's contemporary clear outgoing draft headed 'A.G.O. cipher' and endorsed 'Sent in cipher at 4 pm'.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -79,9 +79,9 @@
   "models": [
    "AI agents"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-29",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -115,7 +115,16 @@
    "what": "Checked upstream targets (including augur1874) and web searches; no printed text found, while Rep. Stephen A. Hurlbut's December 1876 congressional committee mission in New Orleans and Gen. Augur's Department of the Gulf command corroborate the dispatch.",
    "result": "worked"
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 90 tokens, 20 types, en-modern order 4: reading -2.091 per letter; random keys -6.757 (z 7.7); key annealed onto shuffled ciphertext best -3.276 (mean -3.554, z 8.9); annealer on the real text -3.191. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 90 tokens, 20 types, en-modern order 4: reading -2.091 per letter; random keys -6.757 (z 7.7); key annealed onto shuffled ciphertext best -3.276 (mean -3.554, z 8.9); annealer on the real text -3.191. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Subsequent NARA RG 94 archival search located Secretary of War J. D. Cameron's contemporary clear outgoing draft in NAID 142988081 (1876 File No. 4788, Sherman), frame 0437 (objectId 142988518), headed 'A.G.O. cipher' and endorsed 'Sent in cipher at 4 pm'. It confirms our blind ciphertext-only break 100.0% word-for-word across all 18 enciphered words, including W09 'please' over the dark in-situ ink overwrite (the draft writes 'Gen' where the wire spells out 'General' and includes 'privately' before 'please', which the enciphering clerk omitted).",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-29", "model": "en-modern", "file": "validation.tsv", "tokens": 90, "types": 20, "tokens_per_type": 4.5, "score": -2.091, "nulls": {"random keys": {"n": 200, "mean": -6.757, "sd": 0.608, "max": -4.889, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.554, "sd": 0.164, "max": -3.276, "z": 8.9, "p": 0.1429}}, "power": -3.191, "verdict": "pass", "notes": "claimed per-occurrence score -2.091; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.191"}, 
   "provenance": "contributed",
@@ -123,8 +132,8 @@
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "20-letter A.G.O. monoalphabetic substitution recovered directly from the 90 enciphered letters on frame 0764 without external key or plaintext.",
-  "key_evidence": "All 20 cipher letters map cleanly with zero conflicts across 18 words, scoring -1.7793 nats/char under en-modern (order 4, spaces=True) and beating 25/25 Caesar shifts and 1,000/1,000 random monoalphabetic permutations (mean -9.0745 +/- 0.7432, z = 9.82); corroborated by Rep. Stephen A. Hurlbut's presence in New Orleans in December 1876 and Gen. C. C. Augur's command of the Department of the Gulf.",
+  "method_basis": "20-letter A.G.O. monoalphabetic substitution recovered directly from the 90 enciphered letters on frame 0764 without external key or plaintext; subsequently confirmed word-for-word by Cameron's clear outgoing draft in NARA RG 94 NAID 142988081, frame 0437.",
+  "key_evidence": "All 20 cipher letters map cleanly with zero conflicts across 18 words, scoring -1.7793 nats/char under en-modern (order 4, spaces=True) and beating 25/25 Caesar shifts and 1,000/1,000 random monoalphabetic permutations (mean -9.0745 +/- 0.7432, z = 9.82); subsequently confirmed 100.0% word-for-word across all 18 enciphered words by Cameron's contemporary clear outgoing draft in NARA RG 94 (NAID 142988081, frame 0437, objectId 142988518), and corroborated by Rep. Stephen A. Hurlbut's presence in New Orleans in December 1876 and Gen. C. C. Augur's command of the Department of the Gulf.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -138,7 +147,7 @@
    {
     "item": "Dark in-situ ink overwrite in W09 (jrfsmf / jrfstnff -> please)",
     "blocker": "needs-physical-access",
-    "detail": "The clerk heavily overwrote the last two letters on frame 0764; Gen. Augur's received telegram in NARA RG 393 (Department of the Gulf) would confirm the transmitted string."
+    "detail": "Cameron's clear outgoing draft in NARA RG 94 (NAID 142988081, frame 0437, objectId 142988518) confirms the intended plaintext word is 'please'; the clerk's heavily overwritten last two cipher letters on frame 0764 remain physically obscured, and Gen. Augur's received telegram in NARA RG 393 (Department of the Gulf) would confirm the exact transmitted string."
    },
    {
     "item": "Six unattested alphabet letters (d, e, h, k, l, o)",

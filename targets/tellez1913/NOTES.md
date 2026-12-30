@@ -221,3 +221,7 @@ NOTES.md, profile.json and the replay files no longer hold.
 
 The words that count from the draft: *propio, Rodríguez, Laredo, imposible, maniobrar, empleada, reconstrucción* (slips), *marche* twice (203 stands for the verb), *desvíos*.
 By the contributor's report the best of 2,000 shuffled tables misses 126 of 195 letters; the table misses 7. No person has checked the scans or the texts.
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His three messages (1.29.12-30, m/3444; 1.32.3-41 of 8 Oct, m/3449; 1.30.17-49 of 19 July, m/3446) were checked group by group against unified_bravo_key.tsv and our run files (lasry_verification.tsv, lasry_verification.md). 216 of his 221 group values are those of our key and none contradicts it; five are new one-off values (191 coronel, 237 seis, 167 ve, 193 ya, 13 d), plausible only. 13 = d does not give the 15 October gap an outside source: in his own 8 Oct reading it stands in *re(or)ganizaran*. The three messages are outside sources of the key, not counted texts, so they do not change fraction_read (0.6739 when they were checked; the same-day additions of issue #5250, above, changed it). Adding them as texts would be circular for the July draft and the 8 Oct sheets; left to the maintainer.

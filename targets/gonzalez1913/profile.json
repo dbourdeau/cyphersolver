@@ -182,6 +182,15 @@
    "kind": "literature search",
    "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "George Lasry's readings of LXVIII-1.2.56.1 and 1.2.75.1 (ww1ciphers m/3458, m/3459): no transcription or key of ours to apply; his runs aligned with his readings give 49 numbers, each with one letter. Nothing counted; fraction_read unchanged.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -227,7 +236,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/3458",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): CEHM, LXVIII-1.2.56.1, 27 January 1913 (https://www.ww1ciphers.com/m/3458); CEHM, LXVIII-1.2.75.1, 28 February 1913 (https://www.ww1ciphers.com/m/3459). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): CEHM, LXVIII-1.2.56.1, 27 January 1913 (https://www.ww1ciphers.com/m/3458); CEHM, LXVIII-1.2.75.1, 28 February 1913 (https://www.ww1ciphers.com/m/3459). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Checked 30 Dec 2026 (lasry_verification.tsv): the two 1913 messages are not texts of this target and have no transcription or key here, so none of his values is verified or counted; his own values agree with each other (49 numbers, none with two letters)."
    }
   ],
   "texts": [

@@ -294,6 +294,7 @@ maintainers did this; no person has checked the transcriptions or the readings.
 - **Prior art and duplicates.** No target, catalogue entry or lead uses this key or these leaves.
   `research/medici_bia/README.md` looked at Codex 531 only and did not keep it; a cross-reference is added there.
 - **Credit.** The contributor's role is now "new cipher with solution": Codex 533 was in no ledger.
+- The ten short pieces of Codex 533 that were "read in part" are now "decoded, not read": the reviewer gave these fragments no grade (30 Dec 2026). The counts do not change.
 - The folder stays `Status: in progress` with no page: the bare pages of Codex 534 are not attempted and Penn
   Ms. Coll. 180 Folder 114 is not seen.
 
