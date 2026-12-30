@@ -1,6 +1,6 @@
-# Letter-table oracles: answers woven into a grid of letters (37 tables in ten BnF Arabic manuscripts)
+# Letter-table oracles: answers woven into a grid of letters (38 tables in eleven BnF Arabic manuscripts)
 
-Status: read (1,512 of 1,513 words, one of them a conjecture). The rule stands beside each table. Not checked by a reader of Arabic.
+Status: read (1,527 of 1,528 words, one of them a conjecture). The rule stands beside each table. Not checked by a reader of Arabic.
 
 ## What they are
 
@@ -22,8 +22,9 @@ In cipher terms it is a transposition: n texts of equal length are written in tu
 | 5097 | BnF Arabe 5097, ff. 14r-25v (rule f. 13v), btv1b10031948k views 21-33 | 18th c. (BnF) | 24 tables of 16 rows of 10 | leave four, take the fifth, 32 letters | 5 each, 120 passages of the Quran |
 | 5437 | BnF Arabe 5437, f. 104r, btv1b90655237 view 108 | no date seen; from Segou, entered the BnF in 1892 | 10 x 10 | every 10th | 10 of ten letters |
 | 6919 | BnF Arabe 6919, f. 59r, btv1b10030199q view 66 | no date or notice found | 10 x 10 | no rule on the page; read as a copy of 4839 | the five of 4839 |
+| 4941 | BnF Arabe 4941, f. 31r, btv1b10031845v view 32 | 19th c. (BnF, for the book); the leaf is in another, rougher hand | 10 rows of 5 | written down the side: "drop five by five, each letter" | 5 of ten letters, but only two different: "void" twice, "firm" three times |
 
-The first six were found by eye in the sweep, the others on 28 Dec 2026 by an image classifier run over 1,116,294 page images.
+The first six were found by eye in the sweep, the others on 28 Dec 2026 by an image classifier run over 1,116,294 page images. 4941 was found on 30 Dec 2026: the classifier had scored it -8.1 and missed it (large cells, five columns); a line of charm signs on the facing page brought the opening up in another check. So other tables with few, large cells may have been missed too.
 
 Attributions on the pages: 2684 to Ali; 2631a to "the Maghribi"; 2631c to Ja'far al-Sadiq from Ali; 6998 to Ja'far al-Sadiq. These are the usual names for such texts, not evidence of authorship.
 4839, 2631a, 2631c and 6998 have the user recite the Fatiha or the verse "With Him are the keys of the unseen" (Quran 6:59), or both.
@@ -47,7 +48,8 @@ In 2631b the starting cell is not chosen by finger: the letters of the question 
 - 2732: the readings follow the clear copy on ff. 169v-170; letters that the table lacks or has wrongly, or that are torn or faint, stand in brackets (36 and 89). In the north table almost all are slips of the table, not damage. In verses 5 and 7 of the south table a few words are read but not understood. The verses are padded with ha at the end of the rows. The worked example adds up: 1,413 + 8 + 4 + 5 = 1,430, remainder 2.
 - 3571: many slips (15 letters corrected). 6919 begins with the first letters of the answers; its answer 2 is "your way is good fortune, joys and good". 5437: ten answers, no letter corrected; some cells are blotted.
 - 2562b: one word of answer 1 not read; the checker proposed الغرض ("this aim"), which needs two letters changed and one moved, so it is left open.
-- All 37 tables: 1,513 words, one unread, 314 letters in brackets, 6,354 cells.
+- 4941: heading, cut off at the inner edge, literally "this omen: the judgement, [the] firm and the void; it is with this sand (?); you take a finger (?) and strike on the square; first recite the Fatiha, the Throne Verse, al-Ikhlas and the two chapters of refuge, and `with Him are the keys of the unseen`" (Quran 6:59). A yes-or-no table. Every fifth letter is simply one column, read down. As in 4839 the last letter of four answers stands in the top row; the fifth begins at the top with its first letter. The hand writes kha for ha in all five answers and ta for the final-syllable ta' (باتل for باطل): seven letters corrected. Two corrections by the scribe in column 3, both where the two answers part: row 8, tha' struck through its dots and made ba'; row 10, the dot below blotted and two dots put above. The copyist had begun to write the other answer there.
+- All 38 tables: 1,528 words, one unread, 321 letters in brackets, 6,404 cells.
 
 ## A related puzzle: the incense square
 
@@ -85,6 +87,11 @@ Arabe 2710 f. 8r (Shumus al-anwar, 1164 H / 1750, btv1b110026019 view 9) and Ara
 - 5440, row 2, cell 3 - read: dal; checked: image, decode, transcription; under a smudge, the name is ward (rose)
 - 5097, table 17, row 3, cells 2 and 8 - read: ghayn; checked: image, decode, transcription; dotted, the words need ayn
 
+- ba over a struck tha in 4941, row 8, cell 3 - read: ba; checked: image, decode, transcription; the dots above are struck out
+- ta over a blotted ba in 4941, row 10, cell 3 - read: ta; checked: image, decode, transcription; the dot below is blotted out
+
+- dhal in 4941, rows 2 and 3 - read: dhal; checked: image, decode, transcription; first copied as nun (هنا, "here"); the blind second copy read dhal, which gives هذا, "this"
+
 ## Remaining gaps
 
 - one word in 2562b, answer 1 - blocker: illegible; the first column is hidden in the fold
@@ -105,6 +112,7 @@ Arabe 2710 f. 8r (Shumus al-anwar, 1164 H / 1750, btv1b110026019 view 9) and Ara
 - 28 Dec 2026, a separate AI agent of the same model, given the images, transcriptions, readings and translations: every table compared cell by cell, 13 cells and several readings and translations corrected, the open word and واشراق proposed, line-by-line scansion; grade A for all six. Its corrections are taken in.
 - 28 Dec 2026, claims review of the page by another separate AI agent (page against sources and scans): one count, one contradiction and several overclaims, all corrected.
 - 28 Dec 2026, a separate AI agent of the same model, second round: every cell of 5437, 5440, 6919, 3571 and both tables of 2562, five of the 24 tables of 5097 with all headings and all 120 answers and translations, and the rule of f. 13v. Eight cells and several readings changed, one wrong verse number (7:40, not 7:36) corrected; grades A, 2562b B. The two tables of 2732 were not in this round; their readings rest on the clear copy.
+- 30 Dec 2026, a separate AI agent of the same model, given only the image of 4941 and not told what the table was: all 50 cells copied afresh. It agreed on 45 and read dhal for nun in the other five, which was right; the same answers and the same two corrections by the scribe.
 - No person who reads Arabic has checked the reading.
 
 ## English demonstration

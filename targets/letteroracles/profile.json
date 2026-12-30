@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "letteroracles",
- "title": "Letter-table oracles in ten Arabic manuscripts of the BnF: answers woven into a grid of letters",
+ "title": "Letter-table oracles in eleven Arabic manuscripts of the BnF: answers woven into a grid of letters",
  "documents": [
   {
    "id": "2684",
@@ -408,6 +408,35 @@
     "image_quality": "good"
    },
    "read": "read"
+  },
+  {
+   "id": "4941",
+   "shelfmark": "Paris, BnF, Arabe 4941, f. 31r",
+   "date": "19th century (BnF, for the book)",
+   "year": 1850,
+   "country": "unknown",
+   "route": "none (table in a book)",
+   "language": "Arabic",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_4941.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica IIIF via openapi.bnf.fr, from microfilm, full size",
+    "image_quality": "good"
+   },
+   "read": "read"
   }
  ],
  "system": {
@@ -455,7 +484,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -547,6 +576,18 @@
    "kind": "control",
    "what": "A separate AI agent of the same model compared the tables of 5437, 5440, 6919, 3571 and 2562, and five of the 24 of 5097, with the images and read all 120 passages: eight cells and several readings changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Arabe 4941 f. 31r: a small table of 50 cells, missed by the classifier, found beside a line of charm signs flagged by another check. Every fifth letter gives 'This is a void judgement' twice and 'This is a firm judgement' three times; seven letters corrected.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "A separate AI agent of the same model, given only the image of Arabe 4941 f. 31r, copied all 50 cells afresh: 45 agreed, and its dhal for nun in the other five was taken over ('this' for 'here').",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -565,7 +606,7 @@
   "fraction_read": 0.9993,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_*.txt counted by check.py: 1,512 of 1,513 words, one of them a conjecture",
+  "fraction_read_source": "reading_*.txt counted by check.py: 1,527 of 1,528 words, one of them a conjecture",
   "credits": [
    {
     "who": "contemporary",
@@ -748,6 +789,28 @@
      "independent": true,
      "date": "2026-12-28",
      "note": "Compared with the image cell by cell. No person who reads Arabic has checked it."
+    }
+   },
+   {
+    "doc": "4941",
+    "label": "Arabe 4941, f. 31r: firm or void?",
+    "transcription": "transcription_4941.txt",
+    "decryption": "decryption_4941.txt",
+    "reading": "reading_4941.txt",
+    "translation": "translation_4941.txt",
+    "language": "ar",
+    "state": "read",
+    "cipher_words": 15,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Five answers of ten letters, but only two different ones: the judgement is firm, or it is void.",
+    "reading_review": {
+     "grade": "A",
+     "by": "A separate AI agent of the same model, with the image; not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-30",
+     "note": "All 50 cells copied afresh from the image; five changed from nun to dhal. No person who reads Arabic has checked it."
     }
    },
    {
