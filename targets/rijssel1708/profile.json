@@ -193,6 +193,15 @@
    ],
    "what": "Andrew Beling, with AI agents: verified doubtful digits, overbars, five 1708 worksheet errors, and four right-margin binding-gutter cuts on enlarged crops; assembled the 207-entry key (key.tsv, zero unused entries) and verified decode.py --check, count.py --check (148 of 160 cipher words = 0.925), and docs/_replay.py --check.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount by AI agents (Claude), rule written before the count: the four clerk's slips of 16 October 1708 looked up in the clear draft minute of the same resolution as transcribed here (minute_count.py): 152 of 160 = 0.950 with the minute, exactly at the bar, against 148 of 160 = 0.925 by the key alone. A blind reading of the minute's words on cropped images (one model reader, rule hashed before): ambagt and aengescreven confirmed to one letter; Vlaenderen and werden undecided, the final -en being an abbreviation loop. The minute is a draft, not a word-for-word copy. fraction_read, read shares and holes left as they were.",
+   "result": "partial"
   }
  ],
  "outcome": {
