@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "target": "odessa1921",
+  "title": "Odessa–Moscow–Sevastopol five-figure syllabic cipher 21845 (Catalogue 12057), May–June 1921 · 3 radiograms",
+  "documents": [
+    {
+      "id": "042-0867",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, M316 Roll 042, Frame 0867 (Nr 67); collated with five Polish copies in CAW-WBH I.301.8.658, part 2, PDF pp. 5–12 (contemporary Polish translation on p. 4, folio 142)",
+      "date": "19 May 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Odessa to Moscow",
+      "places": {
+        "from": "Odessa",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate collection"
+        ],
+        "source": "https://web.archive.org/web/20200703143237id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_2.pdf#page=4",
+        "partial": true
+      },
+      "length": {
+        "tokens": 89,
+        "distinct": 84,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/042-0867/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0867.jpg",
+        "notes": "Two-pass blind transcription of NARA M316-042-0867 collated with blind transcriptions of five Polish Hughes-tape copies in CAW-WBH I.301.8.658/2 pp. 5–12 (collation.tsv); exactly 5 slots mended where Polish copies show clean figures. Wire no. 67 already has a May 1921 Polish translation on 658/2 p. 4."
+      }
+    },
+    {
+      "id": "042-1262",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, M316 Roll 042, Frame 1262",
+      "date": "31 May 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Odessa to Moscow",
+      "places": {
+        "from": "Odessa",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 132,
+        "distinct": 130,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/042-1262/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1262.jpg",
+        "notes": "Two-pass blind transcription from native scan plus internal second-model blind audit. Overstrike 6591{6/5} masked as 6591?; two dot lacunae (24 dots and 19 dots) marked explicitly; 45291 12290 75102 intact after the 20th dot."
+      }
+    },
+    {
+      "id": "043-0581",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, M316 Roll 043, Frame 0581 (Nr 187)",
+      "date": "24 June 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Odessa to Sevastopol",
+      "places": {
+        "from": "Odessa",
+        "to": "Sevastopol"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 78,
+        "distinct": 76,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/043-0581/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-043/M316-043-0581.jpg",
+        "notes": "Two-pass blind transcription from native scan plus internal second-model blind audit. Dual indicator 13130 21845; overstrikes 0{2/3}824 and {8/5}3433 masked as '?'; typist's interlinear '1' above '0' of 38240 applied (38241)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "homophonic"
+    ],
+    "summary": "10x10 Russian syllabic-and-letter dinome table ('21845', 95 active cells across CAW-WBH I.301.8.631/4 p. 85 and I.301.8.631/3 p. 53) packed two cells per five-figure group by inserting a null middle figure and interleaving pairs: drop digit 3, read (digit 1 + digit 5) then (digit 2 + digit 4).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 95,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "notes": "Each five-figure group g = d1 d2 d3 d4 d5 discards null d3 and extracts two 2-digit table coordinates (d1 d5) and (d2 d4), as documented verbatim by the Polish Cipher Bureau on CAW-WBH I.301.8.631/4 p. 85 and I.301.8.631/3 p. 53. Odd-cell clauses before clear STOP carry a single-cell half-group filler in the second slot of the final group (00=ре, 78=за, 97=ду in 042-0867; 35=х, 84=т in 042-1262). Five cells (06, 32, 44, 63, 98) are blank or struck on both Bureau sheets; cell 71 reads 'по' on both sheets."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Wire 1 (042-0867, Nr 67) was already deciphered and translated into Polish in May 1921 in CAW-WBH I.301.8.658/2 p. 4 (folio 142, dossier 1979, omitting the closing 'С приветом Михайлов'); the Polish Cipher Bureau also recorded the solved 21845 table and rule in July 1921 (I.301.8.631/4 p. 85 and I.301.8.631/3 p. 53). No prior reading or translation was found for 042-1262 or 043-0581.",
+      "found": "during attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Selected archival target group and enforced blind scan transcription, external-key attribution, and strict counting rules.",
+    "tools": [
+      "Blind double-pass scan transcription and 6-witness collation of 042-0867 against CAW 658/2 pp. 5–12",
+      "Independent Bureau-table decoder, strict contiguous word counter, and Russian 4-gram validation (replay.py, ru_validate.py)"
+    ],
+    "models": [
+      "Claude",
+      "Gemini"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed NARA M316-042-0867, M316-042-1262, M316-043-0581, both Polish Cipher Bureau sheets for table 21845 (CAW I.301.8.631/4 p. 85 and I.301.8.631/3 p. 53), and all five Polish Hughes-tape copies of Wire no. 67 (CAW I.301.8.658/2 pp. 5–12) in blind passes from native scans.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "what": "Matched opening indicator 21845 (and dual indicator 13130 21845 on 043-0581) to the Polish Cipher Bureau's solved key sheets of 22 July 1921 (631/4 p. 85, 631/3 p. 53) and applied the Bureau's stated packing rule (drop digit 3, read d1d5 then d2d4) verbatim using Bureau-attested cell values only.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "manual reconstruction"
+      ],
+      "what": "Collated 042-0867 against all five Polish copies in 658/2 pp. 5–12 (mending 5 slots / 3 strict words) and checked against the May 1921 Polish translation on 658/2 p. 4; ran 200 shuffled-group and 200 random-key controls per wire (all 0/200) and whole-text Russian 4-gram validation (ru_validate.py: pass, score -2.636, z=15.9 vs random keys, z=18.2 vs shuffled refit).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Read with an outside archival key: the Polish Cipher Bureau's solved 10x10 syllabic table '21845' and five-figure packing rule recorded in CAW-WBH I.301.8.631/4 p. 85 (22 July 1921) and I.301.8.631/3 p. 53. Wire 1 (042-0867) also has a May 1921 Polish translation on CAW-WBH I.301.8.658/2 p. 4.",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.706294,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv and replay.py count 101 strict unedited words out of 143 cipher words (42 holes, 70.63%) across all 3 telegrams using Polish Cipher Bureau cell values only (cell 71='по' stays a hole; cell 06 stays unresolved [06]). Without the 5-slot Polish collation of 042-0867 the total is 98/143 (68.53%); excluding the 5 single-cell half-group pads before STOP it is 101/138 (73.19%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "key_evidence": "Polish Cipher Bureau solved-key registers: CAW-WBH I.301.8.631/4 p. 85 (https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=85) and I.301.8.631/3 p. 53 (https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf#page=53), corroborated by the contemporary May 1921 Polish translation of Wire no. 67 on CAW-WBH I.301.8.658/2 p. 4 (https://web.archive.org/web/20200703143237id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_2.pdf#page=4).",
+    "verification": [
+      "contemporary decipherment",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-29",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 576,
+      "types": 86,
+      "tokens_per_type": 6.7,
+      "score": -2.636,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.822,
+          "sd": 0.137,
+          "max": -4.398,
+          "z": 15.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.449,
+          "sd": 0.045,
+          "max": -3.391,
+          "z": 18.2,
+          "p": 0.1429
+        }
+      },
+      "power": -3.17,
+      "verdict": "pass",
+      "notes": "Russian 4-gram adapter to docs/_validate.py passed across all 576 extracted table-21845 cells (10 unread/gap cells excluded; score -2.636 vs best shuffled refit -3.391); negative --control run scored -3.480 (underdetermined)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=85",
+        "note": "Solved table 21845 and five-figure packing rule in CAW-WBH I.301.8.631/4 p. 85 (22 July 1921) and I.301.8.631/3 p. 53, plus May 1921 Polish translation of Wire no. 67 (042-0867) in I.301.8.658/2 p. 4."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-29",
+        "note": "AI-assisted matching to Bureau table 21845, blind double-pass scan transcription of M316-042-0867, 042-1262, 043-0581, Bureau sheets 631/4 p. 85 and 631/3 p. 53, and five Polish copies in 658/2 pp. 5–12; collation, strict counts, and packaging."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "source": "https://cyphersolver.com/catalogue.html",
+        "note": "Catalogued NARA M316 Odessa–Moscow five-figure radiograms under Catalogue 12057 and flagged the CAW 631/3–4 key-book cross-reference in hunt wbh_x3 (23 Dec 2026)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "042-0867",
+        "label": "042-0867 · NARA M316 Roll 042, Frame 0867 (Nr 67; collated with CAW 658/2 pp. 5–12; translated May 1921 on 658/2 p. 4) · 1921-05-19",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/042-0867/cipher.txt",
+        "decryption": "texts/042-0867/literal.txt",
+        "reading": "texts/042-0867/ru.txt",
+        "translation": "texts/042-0867/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Already translated into Polish in May 1921 (CAW-WBH I.301.8.658/2 p. 4); Mikhailov (signed Leonidov) reports that Bulgarian and Italian steamships have begun arriving in Odessa with comrades and a delegate from Bulgaria for the Congress, and gives a new Odessa Narkomindel address.",
+        "cipher_words": 41,
+        "holes": 12,
+        "read_share": 0.707317,
+        "note": "Already translated into Polish in May 1921 (CAW-WBH I.301.8.658/2 p. 4); not an unread wire. Collating M316-042-0867 with five Polish copies (658/2 pp. 5–12) mends 5 slots / 3 strict words (прибывать, болгарский, Наркоминдел), raising strict words from 26/41 (63.4%) on M316 alone to 29/41 (70.7%) collated (29/38 = 76.3% excluding 3 pre-STOP half-group pads)."
+      },
+      {
+        "doc": "042-1262",
+        "label": "042-1262 · NARA M316 Roll 042, Frame 1262 · 1921-05-31",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/042-1262/cipher.txt",
+        "decryption": "texts/042-1262/literal.txt",
+        "reading": "texts/042-1262/ru.txt",
+        "translation": "texts/042-1262/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Unsigned Odessa dispatch to Moscow reporting on Sobolevsky's delay, arranging to tow an immobilized yacht, Kazimir's departure by rail, impatient Armenian passengers wishing to go to Moscow and via Germany, and a partially lost closing.",
+        "cipher_words": 66,
+        "holes": 24,
+        "read_share": 0.636364,
+        "note": "42/66 strict words (63.6%) including 4 lost words in the 24-dot and 19-dot lacunae, 2 unread words in the 4-group closing span, and 2 pre-STOP single-cell pads (42/64 = 65.6% excluding pads). 45291 12290 75102 (Леонидову) is intact after the 20th dot."
+      },
+      {
+        "doc": "043-0581",
+        "label": "043-0581 · NARA M316 Roll 043, Frame 0581 (Nr 187) · 1921-06-24",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/043-0581/cipher.txt",
+        "decryption": "texts/043-0581/literal.txt",
+        "reading": "texts/043-0581/ru.txt",
+        "translation": "texts/043-0581/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Leonidov asks Andreev in Sevastopol whether Neichev can be dispatched rapidly to Bulgaria, notes a Romanian Communist Party leader assigned to Odessa by the Comintern (coreference with Neichev uncertain while struck/blank cell 06 stays unresolved), and states Max will be sent upon recovery.",
+        "cipher_words": 36,
+        "holes": 6,
+        "read_share": 0.833333,
+        "note": "Dual indicator 13130 21845; encrypted in Table 21845. 30/36 strict words (83.3%) with typist's interlinear '1' on 38240 -> 38241 (29/36 = 80.6% without it); struck/blank cell 06 remains [06]."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Bureau table 21845 cell 71 ('по' on both sheets where texts want 'му') and struck/blank cells 06 and 63",
+        "blocker": "no-key-material",
+        "detail": "Both CAW-WBH I.301.8.631/4 p. 85 and I.301.8.631/3 p. 53 write 'по' in cell 71 (leaving [?поэтому] x2, [?прежнему], [?следующему] uncounted), leave cell 63 blank ([?сообщаю] in 042-1262), and strike/omit cell 06 (leaving [06] x2 unresolved in 043-0581)."
+      },
+      {
+        "item": "042-0867, sender slips shared across all six American and Polish copies plus three pre-STOP half-group pads",
+        "blocker": "illegible",
+        "detail": "All six witnesses share 06359 ([?Сегодня]), missing conjunction [?и] and initial и- plus 26152 ([?итальянский]), single-с конгрес, 03390 ([?прежнему]), double-с адресс, missing -л in перемени, missing у in следюще-, and three single-cell pre-STOP half-group pads (ре, за, ду)."
+      },
+      {
+        "item": "042-1262, two typed dot lacunae (24 dots and 19 dots), four-group damaged closing span, overstrike 6591?, and sender/reception slips",
+        "blocker": "needs-physical-access",
+        "detail": "The sole known copy (NARA M316-042-1262) has 24 lost characters after 'DWOETOCHIE 522;', 19 lost characters at the end, a 4-group garbled closing span (44050 09930 00204 20952), overstrike 6591{6/5}, two pre-STOP half-group pads (х, т), and isolated single-cell slips; no Polish copy was found in local CAW files."
+      },
+      {
+        "item": "043-0581, two typewriter overstrikes (0?824, ?3433), missing 'д' in О[д]ессу, and orthographic 'выздоравлении'",
+        "blocker": "illegible",
+        "detail": "On the sole known copy (NARA M316-043-0581), 0{2/3}824 and {8/5}3433 are physically overstruck, 20740 05704 omits 'д' in О[д]ессу, and 74862..55946 spells выздоравлении with 'а'; no second copy exists in local CAW files."
+      }
+    ]
+  }
+}
