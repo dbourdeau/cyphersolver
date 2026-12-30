@@ -1,0 +1,23 @@
+{
+ "system": "SWET (two-digit table, then columnar transposition)",
+ "table": "targets/swet1921/key.tsv, unchanged",
+ "order_code": "081",
+ "order_source": "targets/swet1921/wires.json, no. 322: found by search by Brice Dudout, with Claude agents, 18 December 2026",
+ "indicator_note": "The middle digit of the length is not settled in either indicator (5?6); the body has 576 digits after the fill.",
+ "width": 22,
+ "wire_block_to_grid_col_zero_based": [19, 18, 4, 11, 5, 13, 21, 8, 20, 6, 0, 3, 7, 14, 16, 12, 2, 17, 9, 1, 10, 15],
+ "indicators": {
+  "order": ["081", "081"],
+  "length": ["5?6", "5?6"]
+ },
+ "framing": {
+  "opener_group_index": 0,
+  "counter_group_indices": [26, 52, 78, 104],
+  "struck_group_indices": [15],
+  "early_indicator_groups": 10,
+  "early_indicator_digit": "third digit of each",
+  "late_indicator_body_groups_from_end": [-3, -2],
+  "terminal_fill": 4,
+  "payload_digits": 576
+ }
+}
