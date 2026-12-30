@@ -105,7 +105,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "not applicable",
   "first_break": false,
   "method": "read from existing decipherment",
@@ -115,10 +115,10 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.75,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "8 of 8 cipher words (100.0%) read with key_v19 and the contemporary 1911 pencil gloss; decode.py --check: 61 of 62 pairs (98.4%) and 6 of 8 cipher words (75.0%) exact from key.tsv alone.",
+  "fraction_read_source": "6 of 8 cipher words (75.0%) and 61 of 62 pairs (98.4%) exact from key.tsv (key_v19) alone (decode.py --check and docs/_replay.py; 2 encoding/telegraph slips: defenderno[s], gobi[e]rno; short-text floor: < 40 words, <= 2 holes); 8 of 8 cipher words (100.0%) read when the contemporary 1911 interlinear pencil gloss is included.",
   "verification": [
    "contemporary decipherment",
    "key confirms"
@@ -193,11 +193,13 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.75,
     "cipher_words": 8,
-    "holes": 0,
+    "holes": 2,
+    "floor_used": true,
     "cipher_markup": "⟦⟧",
-    "summary": "Gustavo A. Madero wires Undersecretary of the Interior Federico González Garza from Monterrey that they must defend themselves with government forces and bring in private elements only if government forces should fail them."
+    "summary": "Gustavo A. Madero wires Undersecretary of the Interior Federico González Garza from Monterrey that they must defend themselves with government forces and bring in private elements only if government forces should fail them.",
+    "note": "6 of 8 cipher words (75.0%) exact from key_v19 alone (2 slips: defenderno[s], gobi[e]rno; read by the short-text floor: < 40 cipher words, <= 2 holes); 8 of 8 (100.0%) with the contemporary 1911 interlinear pencil gloss."
    }
   ],
   "notes": "No image in the repository; the CEHM-Carso scan is linked in sources.tsv."
