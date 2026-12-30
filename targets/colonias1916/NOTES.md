@@ -320,3 +320,16 @@ Transcription, key rule, table, Portuguese readings and English translations: Ja
 The 59 other telegrams: transcription, extension of the key, readings and translations by cclodty with Claude, [issue #4577](https://github.com/dbourdeau/cyphersolver/issues/4577), CC BY 4.0. Claude (Claude Opus 5.6; one critic was a Claude Sonnet model) did the deciphering and the checks; cclodty commissioned the work and has not checked the readings. They stand on the key of Jacob Houtrouw and on the values of the hunt. `decode.py` was extended for them.
 
 The WWI Cipher Repository lists the same collection ("Portuguese colonial ministry, 1916–1917"). Its list and two message pages were opened on 28 December 2026: [168292](https://www.ww1ciphers.com/message/mpr-aaja-168292) and [128300](https://www.ww1ciphers.com/message/mpr-aaja-128300). Both have a partial decipherment by George Lasry, with a value for a few of the groups; the list marks more telegrams as having a modern reading. They were found after the readings here were finished and were not used. I read the site's robots.txt only after that; it asks AI crawlers to stay out, so no other page was opened. A person could compare its transcriptions with ours.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- https://www.ww1ciphers.com/m/7251 (1 December 1916 [?]): https://www.ww1ciphers.com/m/7251 (Counts: Cyphersolver no. 11680: ww1ciphers reads 10 of 10 groups; Cyphersolver 8 of 10)
+- https://www.ww1ciphers.com/m/7292 (14 July 1916): https://www.ww1ciphers.com/m/7292 (Counts: Cyphersolver no. 11663: ww1ciphers reads 9 of 9 groups; Cyphersolver 6 of 9)
+- https://www.ww1ciphers.com/m/7362 (22 May 1916): https://www.ww1ciphers.com/m/7362 (Counts: Cyphersolver no. 11729: ww1ciphers reads 9 of 9 groups; Cyphersolver 6 of 9)
+- https://www.ww1ciphers.com/m/7407 (23 December 1916): https://www.ww1ciphers.com/m/7407 (Counts: Cyphersolver no. 11701: ww1ciphers reads 16 of 17 groups; Cyphersolver 11 of 17)
+- https://www.ww1ciphers.com/m/7409 (6 March 1917): https://www.ww1ciphers.com/m/7409 (Counts: Cyphersolver no. 11724: ww1ciphers reads 4 of 5 groups; Cyphersolver 3 of 5)
+- https://www.ww1ciphers.com/m/14952 (21 May 1916): https://www.ww1ciphers.com/m/14952 (Counts: Cyphersolver no. 11746: ww1ciphers reads 21 of 22 groups; Cyphersolver 15 of 22)
+- https://www.ww1ciphers.com/m/7421 (27 May 1916): https://www.ww1ciphers.com/m/7421 (Counts: Cyphersolver no. 11705: ww1ciphers reads 7 of 7 groups; Cyphersolver 5 of 7)
+- https://www.ww1ciphers.com/m/14953 (15 May 1916): https://www.ww1ciphers.com/m/14953 (Counts: Cyphersolver no. 11745: ww1ciphers reads 8 of 10 groups; Cyphersolver 6 of 10)

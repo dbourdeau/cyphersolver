@@ -62,3 +62,9 @@ The Russian adapter uses the repository validator with a four-letter model built
 ## Credit and AI disclosure
 
 Craig Vander Galien reviewed this reading. OpenAI Codex recovered the key and prepared the edition. Google Gemini checked the scans and tested the result. All model reviews were internal. Thanks to the Polish intercept staff and Cipher Bureau, CAW-WBH and the Internet Archive for the records, Wikipedia contributors and tttzqw with Gemini 4 Carbon for the Stomoniakov corpus, and the TRUD, NATISK and Rewolucja contributors for replay and Russian validation methods.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- Document 10643 = ww1ciphers m/15046: https://www.ww1ciphers.com/m/15046 (Read: ww1ciphers 0 of 129 code groups with a value (reading with 1 gaps); Cyphersolver part of 42 of 78 words with U222 (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 14 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-28)

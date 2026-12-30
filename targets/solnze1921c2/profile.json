@@ -456,6 +456,12 @@
       "kind": "verification",
       "what": "The Russian adapter to docs/_validate.py passed on all 1,547 assigned suffixes across 10 messages (-3.042, best of six shuffled refits -4.260, z=83.7). The artificial control scored -4.359 (underdetermined).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -496,6 +502,14 @@
         "date": "2026-12-28",
         "source": "https://www.ww1ciphers.com/messages/unidentified/x-moscow-berlin-radiograms-1921",
         "note": "Four SOLNZE tables 1–2 list pages on ww1ciphers.com checked 28 Dec 2026 (list CAW 660/4 p. 29, 660/3 p. 23 and NARA frames only; neither 9030 nor 9004)."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/9503",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): NARA, RG 59, M316, roll 42, frame 0864, May 17, 1921 (ww1ciphers m9503) (https://www.ww1ciphers.com/m/9503); NARA, RG 59, M316, roll 42, frame 1261, May 31, 1921 (ww1ciphers m9560) (https://www.ww1ciphers.com/m/9560). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
       }
     ],
     "texts": [
@@ -669,7 +683,13 @@
       },
       {
         "doc": "9030",
-        "reading_review": {"grade": "B", "by": "PR review of #4944 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: a specimen of the half-verst map is wanted, the Staff refuses to take it before inspection, 10 June, no. 248, Berzin; 8 strict of 18 words, 15 of 19 outside the fillers without a changed letter. PDF p. 55 (21 groups) compared with the scan: one difference, 1357 looks like 1358 on the sheet, in the opening filler."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4944 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read the Russian as Russian: a specimen of the half-verst map is wanted, the Staff refuses to take it before inspection, 10 June, no. 248, Berzin; 8 strict of 18 words, 15 of 19 outside the fillers without a changed letter. PDF p. 55 (21 groups) compared with the scan: one difference, 1357 looks like 1358 on the sheet, in the opening filler."
+        },
         "label": "9030 · CAW I.301.8.660/5 pp. 55–56 · 1921-06-17",
         "language": "ru",
         "state": "read in part",
@@ -686,7 +706,13 @@
       },
       {
         "doc": "9004",
-        "reading_review": {"grade": "B", "by": "PR review of #4944 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: one question (about which army are you asking, please answer urgently), no. 35; 7 strict of 17 words, 13 of 16 outside the fillers without a changed letter. PDF p. 43 of 660/2 looked at against the transcription; the ten 3/9 corrections agree with the typed copy where that copy is legible."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4944 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read the Russian as Russian: one question (about which army are you asking, please answer urgently), no. 35; 7 strict of 17 words, 13 of 16 outside the fillers without a changed letter. PDF p. 43 of 660/2 looked at against the transcription; the ten 3/9 corrections agree with the typed copy where that copy is legible."
+        },
         "label": "9004 · CAW I.301.8.660/2 p. 43 (+ 660/3 pp. 42–43) · 1921-06-30",
         "language": "ru",
         "state": "read in part",

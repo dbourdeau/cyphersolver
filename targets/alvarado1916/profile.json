@@ -209,7 +209,16 @@
    "what": "Reading review of 5652, 5661, 5761 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
    "result": "worked"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 735 tokens, 113 types, es-modern order 4: reading -2.713 per letter; random keys -7.581 (z 14.7); key annealed onto shuffled ciphertext best -3.827 (mean -3.854, z 39.3); annealer on the real text -3.14. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 735 tokens, 113 types, es-modern order 4: reading -2.713 per letter; random keys -7.581 (z 14.7); key annealed onto shuffled ciphertext best -3.827 (mean -3.854, z 39.3); annealer on the real text -3.14. Verdict: pass.",
+   "result": "worked"
+  },
   {
    "date": "2026-12-17",
    "kind": "solver",
@@ -219,9 +228,45 @@
    ],
    "what": "Escalation before a write-up (round 12): a group-by-group search of the Marte keyword phase on 5661 (phase_search.py; beam 3,000, es-modern order-5 letter model without spaces, penalty 10 or 25 per phase change; output phase_search_5661.txt). It finds phase changes inside rows, which the row-start resets of replay.py cannot express, and gives sense where the reading has gaps: f. 38 rows 9-11 'y los cuales han [s]ido [r]ecogidos y trasladados por fuerzas refer[i]das al otro lado'; f. 39 'por reciente organizacion gru[p]o villista o f[e]licista en ...' and '... situacion dificil en la frontera'. Not adopted: the search selects on the text, so each change must be checked against the figures on the scan, and the reading is akmathes's. Still without sense: f. 38 rows 2-3 after guatemalte[c]o, row 12, and part of f. 39 row 3. Also found: the catalogue entries name an El Colegio de Mexico copy of item 502 (pp. 37-39) and a second Obregon draft in Clave Marte on f. 4 (vetting of 5761), neither opened or tried. Target left in progress: workable gaps, 65% read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 735, "types": 113, "tokens_per_type": 6.5, "score": -2.713, "nulls": {"random keys": {"n": 200, "mean": -7.581, "sd": 0.331, "max": -6.763, "z": 14.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.854, "sd": 0.029, "max": -3.827, "z": 39.3, "p": 0.1429}}, "power": -3.14, "verdict": "pass", "notes": "claimed per-occurrence score -2.713; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.14"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-17",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 735,
+   "types": 113,
+   "tokens_per_type": 6.5,
+   "score": -2.713,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.581,
+     "sd": 0.331,
+     "max": -6.763,
+     "z": 14.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.854,
+     "sd": 0.029,
+     "max": -3.827,
+     "z": 39.3,
+     "p": 0.1429
+    }
+   },
+   "power": -3.14,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.713; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.14"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
@@ -231,7 +276,11 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["key confirms", "matched control", "statistical test"],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
   "fraction_read": 0.6515,
   "fraction_read_method": "estimated",
   "fraction_read_unit": "words",
@@ -245,6 +294,14 @@
     "note": "Recovered the Marte key from the crib in the clear parallel 5783, transcribed, decoded, read and translated the three telegrams (with AI tools).",
     "covers": "5652, 5661, 5761",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, list of 30 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/15279",
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): https://www.ww1ciphers.com/m/15279 (5 May 1916) (https://www.ww1ciphers.com/m/15279). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
    }
   ],
   "key_file": "keys/marte.json",

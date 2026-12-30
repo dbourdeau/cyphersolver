@@ -77,3 +77,11 @@ excluded.
 
 The same reports went to Berlin, Constantinople and Pola in another code with a key group (entry 12026). No. 593 is the counterpart of no. 595
 and now has a nearly full clear.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 242, T1022, roll 278, frame 0278, May 20, 1917: https://www.ww1ciphers.com/m/8081 (Groups read: ww1ciphers 30, Cyphersolver 7, total 35). Credit asked: Modern decryption by Brice Dudout ([Cyphersolver pull request 3384](https://github.com/dbourdeau/cyphersolver/pull/3384)) and George Lasry, December 2026 (30 of 35 groups)
+- NARA, RG 242, T1022, roll 278, frame 0285, May 19, 1917: https://www.ww1ciphers.com/m/8083 (Groups read: ww1ciphers 5, Cyphersolver 4, total 5). Credit asked: Modern decryption by Brice Dudout ([Cyphersolver pull request 3384](https://github.com/dbourdeau/cyphersolver/pull/3384)) and George Lasry, December 2026 (5 of 5 groups)
+- NARA, RG 242, T1022, roll 278, frame 0300, May 16, 1917: https://www.ww1ciphers.com/m/8090 (Groups read: ww1ciphers 14, Cyphersolver 7, total 14). Credit asked: Modern decryption by Brice Dudout ([Cyphersolver pull request 3384](https://github.com/dbourdeau/cyphersolver/pull/3384)) and George Lasry, December 2026 (14 of 14 groups)

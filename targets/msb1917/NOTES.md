@@ -318,3 +318,11 @@ Kosuke Hatai (roiponn), with Gemini models: identification of the code, second l
 ## Tools & Independent Audit
 - **Tools used**: AI assistance (Gemini models for cryptanalysis, manuscript inspection, and independent adversarial audit), pure Python 3 standard library (`verify_12025.py`), and macOS `sips` for lossless HD crop and gamma contrast enhancement of NARA TIF scans.
 - **Independent Audit**: All manuscript corrections, coverage counts, block-shift mappings, and intra-block bracketing proofs underwent a separate skeptical model audit prior to release; all critical and major findings were incorporated (reclassifying `14178`, excluding `09470`/`41919` from `CONFIRMED`, correcting `01351` to `roc / rock(s)`, separating empty-block plaintext identifications, and enabling live `shift_25_to_18()` assertions).
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 242, T1022, roll 278, frame 0377, March 29, 1917: https://www.ww1ciphers.com/m/8104 (Groups read: ww1ciphers 22, Cyphersolver 13 of 22, total 22). Credit asked: Modern decryption by George Lasry and Kosuke Hatai ([Cyphersolver pull request 3568](https://github.com/dbourdeau/cyphersolver/pull/3568)), December 2026
+- NARA, RG 242, T1022, roll 278, frame 0384, March 24, 1917: https://www.ww1ciphers.com/m/8105 (Groups read: ww1ciphers 32, Cyphersolver 14 of 27, total 32). Credit asked: Modern decryption by George Lasry and Kosuke Hatai ([Cyphersolver pull request 3568](https://github.com/dbourdeau/cyphersolver/pull/3568)), December 2026
+- NARA, RG 242, T1022, roll 278, frame 0399, March 11, 1917: https://www.ww1ciphers.com/m/8106 (Groups read: ww1ciphers 18, Cyphersolver 14 of 18, total 18). Credit asked: Modern decryption by George Lasry and Kosuke Hatai ([Cyphersolver pull request 3568](https://github.com/dbourdeau/cyphersolver/pull/3568)), December 2026

@@ -225,3 +225,9 @@ Craig Vander Galien. The Polish Cipher Bureau supplied the glosses and the earli
 AI disclosure. Google Gemini assisted with transcription, the first readings and internal review of the gloss table. OpenAI Codex assisted with the table, scan comparisons, internal review of the readings, translation, testing and packaging. All model reviews were internal.
 
 Google Gemini located the additional copies, proposed the first readings and applied the pair alignment to radios 88 and 126. OpenAI Codex transcribed those radios separately, checked the disputed signs and collated the copies internally.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- CAW-WBH, I.301.8.665/2, p. 88, 13 December 1920 (year inferred): https://www.ww1ciphers.com/m/15411 (Groups read: site 32 of 32; Cyphersolver 0). Credit asked: Modern decryption by George Lasry, December 2026

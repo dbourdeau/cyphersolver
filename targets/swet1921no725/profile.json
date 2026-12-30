@@ -98,10 +98,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "Catalogue #12697 is listed as Not deciphered on ww1ciphers.com and never appeared on David Oranchak's 21 Dec 2026 blog page; sibling witness #9187 is explicitly listed as 'not read' on Oranchak's page. Order 028 is absent from pool.tsv, catalogue.tsv, orders.tsv, and all targets/swet* directories (Oranchak's 21 Dec 2026 page published Order 028 [..., 2, 5] on companion #9173 without a PR; targets/brodowski1921no582 of 26 Dec 2026 used the swapped-tail variant [..., 5, 2] on nos. 582 and 586)."
+   "where": "Catalogue #12697 is listed as Not deciphered on ww1ciphers.com and never appeared on David Oranchak's 21 Dec 2026 blog page; sibling witness #9187 is explicitly listed as 'not read' on Oranchak's page. Order 028 is absent from pool.tsv, catalogue.tsv, orders.tsv, and all targets/swet* directories (Oranchak's 21 Dec 2026 page published Order 028 [..., 2, 5] on companion #9173 without a PR; targets/brodowski1921no582 of 26 Dec 2026 used the swapped-tail variant [..., 5, 2] on nos. 582 and 586). George Lasry's reading of no. 725 was on ww1ciphers.com (https://www.ww1ciphers.com/m/9695) on 27 December 2026 (site commit f17e5c9eb, 27 Dec 2026 09:30 UTC), before our pull request 4520, opened 27 Dec 2026 21:37 UTC; it was not used here."
   },
   "inputs": [
    "images",
@@ -146,12 +146,18 @@
    "technique": [
     "statistical test"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): our pull request 4520, opened 27 Dec 2026 21:37 UTC confirmed with gh; his ww1ciphers reading (f17e5c9eb, 27 Dec 2026 09:30 UTC) came first; credited as prior solution, first_break set to false.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "read with known key",
   "method_basis": "Order 028 with the ending 2, 5 (29 columns) was published complete by David Oranchak on 21 Dec 2026 (swet_open/new_orders.tsv, from catalogue 9173) and is the same in every column; letter table of targets/swet1921 unchanged. Neither 12697 nor its Polish copy 9187 had been read before. The contributor reports finding the order again from the ciphertext without use of the published one.",
   "key_file": "order_028.txt",
@@ -203,7 +209,13 @@
    "notes": "5,000 random 29-col keys: z=+19.04 (0/5000); 5,000 shuffled CTs under Order 028: z=+19.22 (0/5000); 20 search-matched SA refits (48x25,000 steps): z=+48.27 (0/20, margin +1.6035). Blind cross-checks: #9173 (+0.8813, z=+28.40) and cleaned sibling #9187 (+0.6334, z=+16.70)."
   },
   "credits": [
-   {"who": "oranchak", "role": "key or decipherment used", "date": "2026-12-21", "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/", "note": "Published the complete order 028 with the ending 2, 5 (new_orders.tsv) and a transcript of the Polish copy, catalogue 9187, listed as not read."},
+   {
+    "who": "oranchak",
+    "role": "key or decipherment used",
+    "date": "2026-12-21",
+    "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/",
+    "note": "Published the complete order 028 with the ending 2, 5 (new_orders.tsv) and a transcript of the Polish copy, catalogue 9187, listed as not read."
+   },
    {
     "who": "vandergalien",
     "role": "key or decipherment used",
@@ -225,11 +237,24 @@
     "role": "solution",
     "date": "2026-12-27",
     "note": "NARA M316-044-0498 scan verification, ciphertext-only recovery of 29-column Order 028 (..., 2, 5), sibling witness #9187 alignment, reading, translation, and zero-leakage controls, with Antigravity (Gemini Neon)."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://www.ww1ciphers.com/m/9695",
+    "note": "Reading of no. 725 on the WWI Cipher Repository (ww1ciphers.com), site commit f17e5c9eb, 27 Dec 2026 09:30 UTC as George Lasry gives it, before our pull request 4520, opened 27 Dec 2026 21:37 UTC. Not used in our reading. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    }
   ],
   "texts": [
    {
-    "reading_review": {"grade": "A", "by": "PR review of #4520 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decoded again with a separate script: the same text; 44 of 45 words whole. Clear connected Russian; the one word left is spelled so in both copies. Sheet not compared."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4520 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decoded again with a separate script: the same text; 44 of 45 words whole. Clear connected Russian; the one word left is spelled so in both copies. Sheet not compared."
+    },
     "doc": "12697",
     "label": "Brodowski (relaying Ionov) to Chicherin (for Kamenev), SWET radiogram 725 (2 August 1921)",
     "state": "read",

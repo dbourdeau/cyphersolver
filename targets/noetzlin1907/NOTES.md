@@ -87,3 +87,10 @@ One more short cable in this code, of 19 March 1903 (no. 18, Paris, CDLIV.2a.190
 Telegram 204 of May 1907 has no list: apply the values of all the 1907 lists to it, and measure on a portion not used here, with a freeze pushed before the measure.
 
 Prepared with Claude agents.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- Telegram 204, Noetzlin, Paris, to Limantour, 21 May 1907 (CEHM-Carso CDLIV.2a.1907.18.7, image 2): https://www.ww1ciphers.com/m/4278 (Code words read: ww1ciphers 27 of 29; Cyphersolver 18 of 29 (+9 words, 31% of the telegram).). Credit asked: Brice Dudout, partial decoding with the 1908 decode lists (Cyphersolver, 19 Dec 2026); George Lasry, fuller reading (ww1ciphers, 28 Dec 2026).
+- Catalogue 10773, Absalon to Noetzlin, 15 Dec 1903 (CEHM-Carso CDLIV.2a.1903.11.129): https://www.ww1ciphers.com/m/4242 (Code words read: ww1ciphers 4 of 5; Cyphersolver 3 of 5 (+1 word, 20% of the telegram; Brice Dudout's note in `telegrams_1904/README.md` already calls the telegram a proposal to buy).). Credit asked: Vincent Johansson, partial decoding (Cyphersolver issue #2944, 21 Dec 2026); George Lasry, accoler = acheter (ww1ciphers, 29 Dec 2026).
