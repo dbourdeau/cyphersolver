@@ -171,3 +171,7 @@ Bernardo Montalvo (0xmontalvo), issue #3298: found the telegrams, transcription,
 George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
 
 - AHSEDENA XI/481.5/77, part 2, p. 77 — ahsedena-77-2-77: https://www.ww1ciphers.com/m/463 (Code groups read: ww1ciphers 9 of 0; Cyphersolver 0 of 0). Credit asked: first reading George Lasry (ww1ciphers, site 9b545dee1 2026-12-29 12:03:58 +0200 (kind)); key: Bernardo Montalvo (Cyphersolver murguia1917, PR #3713)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+The telegram of p. 77 (part 2 of XI/481.5/77, ww1ciphers m/463) is not a document of this target. Our key.tsv applied to his 12 groups gives his 12 letters, *pase solisite*. It is not counted: the groups are his transcription only, not checked against the scan here. See lasry_verification.md.

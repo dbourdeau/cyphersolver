@@ -220,6 +220,15 @@
       "kind": "literature search",
       "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Checked George Lasry's ww1ciphers readings word by word against our key output: our column order (his read-out order is the same key) applied to our transcription with our framing, the projection's letter edits set back to the ink. 6695: 45 of 97 of his words exact, 52 repairs or supplied letters, none contradicted; 58 words read exactly with ours of an estimated 163; 6818: 63 of 109 of his words exact, 46 repairs or supplied letters, none contradicted; 80 words read exactly with ours of an estimated 164. His transcription is identical to ours. lasry_verification.tsv, lasry_verification/verify_lasry.py.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -311,7 +320,7 @@
         "date": "2026-12",
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/15316",
-        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): ww1ciphers m/15316 (https://www.ww1ciphers.com/m/15316); ww1ciphers m/15315 (https://www.ww1ciphers.com/m/15315). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): ww1ciphers m/15316 (https://www.ww1ciphers.com/m/15316); ww1ciphers m/15315 (https://www.ww1ciphers.com/m/15315). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 against our key output (lasry_verification.tsv): 45 of 97 words of 6695; 63 of 109 words of 6818 are exact and are now counted in the measured read share of each entry (the rest are letter repairs, held as plausible). The entries stay decoded, not read."
       }
     ],
     "gaps": [
@@ -347,7 +356,10 @@
         "reading": "wires/467-reading-ru.md",
         "translation": "wires/467-translation.md",
         "summary": "A reported assessment of Piłsudski, Polish party politics and the difficulty of demobilization.",
-        "note": "Marked Russian interpretation and English rendering from the primary projection. Other letter repairs are recorded in the comparison ledger. The later collation is a separate candidate."
+        "note": "Marked Russian interpretation and English rendering from the primary projection. Other letter repairs are recorded in the comparison ledger. The later collation is a separate candidate. Verification of 30 Dec 2026 (lasry_verification.md): of George Lasry's 97 read words (ww1ciphers), 45 are exact in our key output (our order on our transcription, our framing) and 52 are letter repairs or supplied letters, held as plausible. Counting every exact word of his reading and of ours (5 only in his), 58 of an estimated 163 words read exactly (read share 0.356, measured on lasry_verification/6695_reading_verified.md; repaired words and uncovered letters are holes). The verified words do not yet read as sentences throughout, so the state stays decoded, not read.",
+        "cipher_words": 163,
+        "holes": 105,
+        "read_share": 0.356
       },
       {
         "doc": "6718",
@@ -379,7 +391,10 @@
         "transcription": "evidence-313/ink/first/6818.txt",
         "decryption": "evidence-313/reading/projection.txt",
         "summary": "The sender objects to the demand for ratification of a Red Cross agreement.",
-        "note": "The unchanged order failed on the literal tape. The first pass has 1,002 slots with 35 masks. The revision has 37. The indicator reads 41990 at the opening and 41999 at the close. The 990-slot frame is a reconstruction. See evidence-313/README.md for the separate editorial interpretation."
+        "note": "The unchanged order failed on the literal tape. The first pass has 1,002 slots with 35 masks. The revision has 37. The indicator reads 41990 at the opening and 41999 at the close. The 990-slot frame is a reconstruction. See evidence-313/README.md for the separate editorial interpretation. Verification of 30 Dec 2026 (lasry_verification.md): of George Lasry's 109 read words (ww1ciphers), 63 are exact in our key output (our order on our transcription, our framing) and 46 are letter repairs or supplied letters, held as plausible. Counting every exact word of his reading and of ours (1 only in his), 80 of an estimated 164 words read exactly (read share 0.488, measured on lasry_verification/6818_reading_verified.md; repaired words and uncovered letters are holes). The verified words do not yet read as sentences throughout, so the state stays decoded, not read.",
+        "cipher_words": 164,
+        "holes": 84,
+        "read_share": 0.488
       }
     ]
   }

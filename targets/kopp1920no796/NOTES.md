@@ -1,6 +1,6 @@
 # Viktor Kopp to Georgy Chicherin, Berlin radiogram 796 of 20 December 1920 on French policy, trade resumption, and the Balkans (Catalogue 6720)
 
-Status: decoded, not read (19 of 83 cipher words exact, strict count; 22.9%).
+Status: decoded, not read (20 of 84 cipher words exact, strict count; 23.8%; 19 of 83 before the verification of George Lasry's reading, 30 Dec 2026).
 
 > **Conjectural note (`decoded, not read`):** Any narrative summary below (including diplomatic/economic fragments and references to Hungary) relies on supplied words beyond the 19/83 exact mechanical fragments and is provisional.
 
@@ -23,7 +23,7 @@ Matched via SALAMBO indicator prefix 05 (05903 -> 903 cells, 25 columns, shared 
 Run `python3 targets/kopp1920no796/replay.py`, `python3 docs/_replay.py kopp1920no796 --check`, `python3 docs/_check_profile.py kopp1920no796`, and `python3 targets/kopp1920no796/control.py` from the repository root.
 
 ## Remaining gaps
-- **Fitted stream edits, borrowed-order column check, and overstruck scan groups across bracketed/open spans** (`blocker: workable`): The trimmed 6-letter groups, inserted `?`/`?????` placeholders, column-by-column alignment of the borrowed `targets/chicherin1920no7808` order, and overstruck groups on CAW-WBH I.301.8.660 part 1, PDF p. 25-26 can still be worked further.
+- **Fitted stream edits, borrowed-order column check, and overstruck scan groups across bracketed/open spans** (`blocker: workable`): The trimmed 6-letter groups, inserted `?`/`?????` placeholders, column-by-column alignment of the borrowed `targets/chicherin1920no7808` order, and overstruck groups on CAW-WBH I.301.8.660 part 1, PDF p. 25-26 can still be worked further. George Lasry's fuller reading (m/15164) was checked on 30 Dec 2026: it gives these spans the same restorations as ours, or other ones, and none of them comes from the key, so the gap stays open.
 
 ## Transcription doubts
 - `biev` (group 29) - read: `biev?`; checked: image, decode (alignment edit in `key.json` to match indicator length 903).
@@ -50,3 +50,13 @@ Run `python3 targets/kopp1920no796/replay.py`, `python3 docs/_replay.py kopp1920
 George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
 
 - ww1ciphers m/15164: https://www.ww1ciphers.com/m/15164 (Groups read: site 0 of 181 (first reading in site commit ); Cyphersolver: CS 22.9% of words). Credit asked: Andrew Beling (key 05, 12 Dec 2026); Feng-Yi Wang (first partial reading, 19 Dec 2026); George Lasry (extended reading, Dec 2026)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His reading of 6720 (m/15164) was checked word by word against our key output. His order and stream are the same as ours.
+
+- **Verified.** One word is key-verified and now counted: the opening **от** (`ot` before the separator `x`).
+- **Not verified.** 29 of his words are plausible but need letters the key does not give, most of them the same
+  restorations as our bracketed words. One word is rejected: не, where the key gives ей exactly.
+- **Counts.** 19/83 → 20/84 exact words (0.229 → 0.238). The state stays "decoded, not read" and the class "not read".
+- **Files.** [lasry_verification.tsv](lasry_verification.tsv) and [lasry_verification.md](lasry_verification.md).
