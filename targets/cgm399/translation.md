@@ -1,4 +1,4 @@
-# Translation — Munich, BSB, Cgm 399 (eight folios)
+# Translation — Munich, BSB, Cgm 399 (nine folios)
 
 ## f. 13r — Fire-pot and Fire-ball
 
@@ -15,6 +15,12 @@ saltpeter, *one*;
 ## f. 13v — Inextinguishable fire-lance recipe
 
 *Make it thus: take 9 lot* sulfur, *1 lot* saltpeter, *3 lot* gunpowder.
+
+## f. 54v — Fly repellent for horses
+
+Etenhofer.
+
+*Item: take frogspawn ... when you ride across country, put it under the saddle:* In the morning when you wipe a horse with it, neither midges nor horseflies come at that same horse, *without any doubt.*
 
 ## f. 125r — Wine-restoration recipe attribution
 

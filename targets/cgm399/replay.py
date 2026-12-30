@@ -1,4 +1,4 @@
-"""Replay adapter for docs/_replay.py (Munich, BSB, Cgm 399, eight folios)."""
+"""Replay adapter for docs/_replay.py (Munich, BSB, Cgm 399, nine folios)."""
 import pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent

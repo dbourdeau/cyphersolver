@@ -59,7 +59,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No earlier reading found. Weimann (1980, pp. 21-24) notes only that digits substitute for vowels without printing any transcription or decoded words.",
+   "where": "No earlier transcription or full reading of the 36 vowel-digit words across ff. 125r, 125v, 126r, 130v, and 224r was found. Weimann (1980, pp. 21-24) notes digits as vowel substitutes without printing any transcription or decoded text. In GitHub issue #3486 (24 Dec 2026), Luca Di Santo (Zelozzzz) read a separate two-word pigpen heading ('ad podagram') on f. 224r and noted in passing the opening of the f. 224r plague heading ('Contra p2st3l2ncz31 vera medicina et pres...') without transcribing it fully or reading ff. 125r-130v.",
    "found": "not found",
    "used": false
   },
@@ -186,6 +186,7 @@
     "detail": "Single 2/rotunda-r stroke between p and ser-ligature (omits r or e of pre-); unique 1482 witness."
    }
   ],
+  "notes": "Single-key folder for the five-vowel Arabic-numeral system (ff. 125r, 125v, 126r, 130v, 224r). A separate two-word pigpen (Kreuzalphabet) heading on f. 224r ('ad podagram', over a juniper-oil recipe) belongs to a second cipher system noted and read by Luca Di Santo (Zelozzzz) in issue #3486 (https://github.com/dbourdeau/cyphersolver/issues/3486) and is excluded under the one-folder-per-key rule.",
   "texts": [
    {
     "doc": "germqu8",

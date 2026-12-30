@@ -1,6 +1,6 @@
 # Reading
 
-Diplomatic reading of the eight Early New High German and Latin enciphered folios in Munich, Bayerische Staatsbibliothek, Cgm 399 (ff. 13r, 13v, 125r, 128r, 129v, 132r, 133r, and inserted slip after f. 134). Cipher words are printed in CAPITALS using the scribe's Bavarian spelling (`b` for `w`, `uon` for `von`); the twelve words counted as strict holes are bracketed (`[word]`). Surrounding clear German or Latin words are in ordinary case.
+Diplomatic reading of the nine Early New High German and Latin enciphered folios in Munich, Bayerische Staatsbibliothek, Cgm 399 (ff. 13r, 13v, 54v, 125r, 128r, 129v, 132r, 133r, and inserted slip after f. 134). Cipher words are printed in CAPITALS using the scribe's Bavarian spelling (`b` for `w`, `uon` for `von`); the twelve words counted as strict holes are bracketed (`[word]`). Surrounding clear German or Latin words are in ordinary case. Prior reading credit: Luca Di Santo (`Zelozzzz`, GitHub issue `#3457`, 23–24 Dec 2026, CC BY 4.0) first identified the system in this repository and read the three coded lines on `f. 54v`, the Good Friday ring charm on `f. 133r`, and the seven invisible inks on `f. 128r`.
 
 ## f. 13r
 
@@ -11,6 +11,12 @@ ain tail HOLZ [feiler?], SALPETER ain, ain quinten GAFER, drey tail pulver, 12 t
 ## f. 13v
 
 mach also nim 9 lot SCHBEBEL, 1 lot SALPETER, 3 lot PULFER.
+
+## f. 54v
+
+ETENHOFER.
+
+Item nim das gelaich von den froschen ... so du uber lant reitest leg es unter den satel: AN DEM MORGEN BO DU EIN ROS DA MIT BISCHEST SO KIMT DIER BEDER MUGKEN NOCH PREN AN DAS SELB ROS NIT an allen zbeifel.
 
 ## f. 125r
 
