@@ -12,19 +12,22 @@ Q+=[[('scriptPeriod',p),('genre',g)] for g in G for p in ('Neo-Assyrian','Neo-Ba
 Q+=[[('scriptPeriod','None')]]
 fail=0
 for q in Q:
-    v=' '.join(x[1] for x in q); off=0; total=None; bad=0; new=0
+    v=' '.join(x[1] for x in q); off=0; total=None; bad=skipped=0
     while total is None or off<total:
         p=os.path.join(out,re.sub(r'\W+','_',v)+f'_{off:06d}.json')
-        if os.path.exists(p): total=json.load(open(p,encoding='utf8'))['total']; off+=200; continue
+        if os.path.exists(p): total=json.load(open(p,encoding='utf8'))['total']; fail=bad=skipped=0; off+=200; continue
         r=subprocess.run(['curl','-s','-m','90','-G',U]+[y for k,w in q for y in ('--data-urlencode',f'{k}={w}')]+['-d','limit=200','-d',f'offset={off}'],capture_output=True); time.sleep(10)
         try: d=json.loads(r.stdout); its=d['items']
         except Exception:
             fail+=1; print('fail',v,off,r.stdout[:120],flush=True)
             bad+=1
             if fail>=12: sys.exit('stopped: 6 failed queries in a row')
-            if bad>=2: break
-            time.sleep(30); continue
-        fail=bad=0; total=d['totalDocuments']
+            if bad>=2:
+                skipped+=1; bad=0; off+=200      # one bad record breaks its page: skip the page, give up after 3 in a row or near the 9,800 limit
+                if skipped>=3 or total is None or off>9600: break
+                continue
+            time.sleep(20); continue
+        fail=bad=skipped=0; total=d['totalDocuments']
         slim=[{'id':'.'.join(x for x in (i['museumNumber']['prefix'],i['museumNumber']['number'],i['museumNumber']['suffix']) if x),'d':i.get('description'),'g':[g['category'] for g in i.get('genres') or []],'photo':i.get('hasPhoto'),
                'r':[[r.get('id'),r.get('type'),r.get('pages'),r.get('notes')] for r in i.get('references') or []]} for i in its]
         json.dump({'total':total,'items':slim},open(p,'w',encoding='utf8'),ensure_ascii=False)
