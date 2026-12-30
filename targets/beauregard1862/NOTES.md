@@ -1,6 +1,6 @@
 # Beauregard's 10 December 1862 Charleston cipher telegram (NARA RG 109, Ch. II Vol. 48)
 
-Status: read (14 of 14 cipher words, 100%; 74 of 75 ink letters exact mechanically and on blind first-choice transcription, 98.7%, with one cursive `u`/`n` slip marked). Solved from ciphertext alone with no prior decipherment or printed text found.
+Status: read (strict exact count: 13 of 14 cipher words = 92.9%, 1 hole at G10 `ut` -> `[up]`, staying `read` by the `<40`-word short-text floor with `floor_used: true`; 74 of 75 ink letters exact mechanically and on blind first-choice transcription = 98.7%, 0 unmarked diffs in `docs/_replay.py`. Secondary note: all 14 of 14 words are understood). Solved from ciphertext alone with no prior decipherment or printed text found.
 
 ## Source
 
@@ -27,7 +27,7 @@ The 18 observed cipher signs (`a, d, f, g, h, i, j, l, m, o, p, q, r, s, t, u, v
 
 The Union ironclad monitor **USS *Passaic*** — lead vessel of the new *Passaic*-class monitors, commissioned 25 November 1862 — suffered severe boiler leaks and seaworthiness defects on her maiden voyage south in early December 1862 and was forced into the **Washington Navy Yard for repairs** in the second week of December 1862 before heading to Charleston. The French warship *Milan* and British cruisers *Petrel* and *Cadmus* were visiting/observing off Charleston Harbor in early December 1862.
 
-**Prior-art verification:** On manuscript page 41, the dispatch bears the 1890s War Records stamp **`WAR RECORDS COPIED`** (in contrast to the 11 December telegram lower on the same page, which is stamped `WAR RECORDS PRINTED`). Full-text searches of both *Official Records of the Union and Confederate Armies*, Series I, Volume XIV (Operations in SC, GA & FL, Apr 1862 – Jun 1863; Archive.org `dli.ernet.171305`) and *Official Records of the Union and Confederate Navies*, Series I, Volume 13 (South Atlantic Blockading Squadron, May 1862 – Apr 1863; Archive.org `officialrecordso0013john`), as well as web searches, returned **0 hits** for this 10 December 1862 telegram. No earlier publication or decipherment was found; we welcome corrections if an earlier reading is known.
+**Prior-art verification:** On manuscript page 41, the dispatch bears the 1890s War Records stamp **`WAR RECORDS COPIED`** (in contrast to the 11 December telegram lower on the same page, which is stamped `WAR RECORDS PRINTED`). Full-text searches of both *Official Records of the Union and Confederate Armies*, Series I, Volume XIV (Operations in SC, GA & FL, Apr 1862 – Jun 1863; Archive.org `dli.ernet.171305`) and *Official Records of the Union and Confederate Navies*, Series I, Volume 13 (South Atlantic Blockading Squadron, May 1862 – Apr 1863; Archive.org `officialrecordso0013john`), as well as web searches, returned **0 hits** for this 10 December 1862 telegram. Satoshi Tomokiyo's two *Cryptiana* pages on Confederate ciphers — *"Confederate Ciphers during the Civil War: Various Vigenere Keywords"* (`https://cryptiana.web.fc2.com/code/civilwar4.htm`) and *"Confederate Ciphers (Other Than Vigenere) during the Civil War"* (`https://cryptiana.web.fc2.com/code/civilwar5.htm`) — survey Confederate systems without printing this dispatch; notably, `civilwar5.htm` quotes Beauregard writing from Charleston to W. H. C. Whiting on **14 December 1862** sending *"a telegraphic cipher for use between us in cases of importance"* (*OR*, Ser. I, Vol. XIV, p. 714), four days after this 10 December telegram, which may be this same cipher. No earlier publication or decipherment was found; we welcome corrections if an earlier reading is known.
 
 ## Statistical control
 
@@ -46,7 +46,7 @@ A separate reader with no key and no knowledge of the plaintext transcribed the 
 
 | Metric | Count | Share |
 |---|---|---|
-| Cipher words read | 14 / 14 | **100.0%** (0 holes) |
+| Strict exact cipher words (`docs/_replay.py`) | 13 / 14 | **92.9%** (1 hole, `floor_used: true`; 14 / 14 words understood) |
 | Blind first-choice ink agreement with settled transcription | 75 / 75 | **100.0%** |
 | Blind first-choice mechanical exact (image alone, before bracketing `ut`) | 74 / 75 | **98.7%** |
 | Mechanical exact via `key.tsv` (`docs/_replay.py`) | 74 / 75 letters, 13 / 14 words | **98.7% letters / 92.9% words exact, 1 marked, 0 unmarked** |

@@ -65,7 +65,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No clear copy on MS p. 41 (stamped WAR RECORDS COPIED, not PRINTED); 0 hits in OR Series I Vol. XIV, ORN Series I Vol. 13, and web searches.",
+   "where": "No clear copy on MS p. 41 (stamped WAR RECORDS COPIED, not PRINTED); 0 hits in OR Series I Vol. XIV, ORN Series I Vol. 13, and web searches. Satoshi Tomokiyo's two Cryptiana pages on Confederate ciphers ('Confederate Ciphers during the Civil War: Various Vigenere Keywords', civilwar4.htm, and 'Confederate Ciphers (Other Than Vigenere) during the Civil War', civilwar5.htm) survey Confederate systems; civilwar5.htm quotes Beauregard sending 'a telegraphic cipher' to W. H. C. Whiting on 14 December 1862 (OR vol. 14, p. 714), four days after this telegram, which may be the same cipher.",
    "found": "not found",
    "used": false
   },
@@ -136,10 +136,10 @@
    "matched control",
    "historical consistency"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.929,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "work/counts.tsv: 14 of 14 cipher words read (100.0%, 0 unread holes); 74 of 75 ink letters exact mechanically and on blind first-choice image reading (98.7%), with 1 cursive u/n slip at G10 ('ut' -> [up]) kept verbatim in transcription and bracketed in reading.",
+  "fraction_read_source": "docs/_replay.py beauregard1862 and work/counts.tsv: strict exact count 13 of 14 cipher words (92.9%, 1 hole at G10 cursive u/n slip 'ut' -> [up]; stays 'read' under the <40-word short-text floor with floor_used: true); 74 of 75 ink letters exact mechanically and on blind first-choice image reading (98.7%, 0 unmarked diffs). All 14 of 14 words are understood.",
   "validation": {
    "date": "2026-12-30",
    "verdict": "too short",
@@ -169,9 +169,10 @@
     "reading": "reading/charleston-1862-12-10.md",
     "language": "en",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.929,
     "cipher_words": 14,
-    "holes": 0,
+    "holes": 1,
+    "floor_used": true,
     "summary": "Gen. P. G. T. Beauregard wires Gen. S. Cooper in Richmond from Charleston (after clear-text news of the French steamer Milan and British cruisers Petrel and Cadmus) that reliable intelligence reports the Union ironclad USS Passaic is not seaworthy and has gone up to Washington for repairs."
    }
   ]
