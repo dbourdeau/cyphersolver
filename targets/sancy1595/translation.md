@@ -1,6 +1,6 @@
-# English Translation — Nicolas de Harlay de Sancy to Jacques Bongars, Paris, December 1595
+# English Translation — Nicolas de Harlay de Sancy to Jacques Bongars, Paris, 15 December 1595
 
-**Source:** BnF Français 7126, ff. 85r–86v. Plain-text French framing prose is translated alongside all 65 newly deciphered bare cipher passages (marked with `⟦...⟧`).
+**Source:** BnF Français 7126, ff. 85r–86v (compared with the contemporary clear copy / retained draft in the same volume, ff. 140r–141r, dated `Du xve Decembre 1595`). Plain-text French framing prose is translated alongside all 65 deciphered bare cipher passages (marked with `⟦...⟧`).
 
 ---
 
@@ -22,7 +22,7 @@ You see the care we take to pay ⟦our Landsknechts⟧. Yet I cannot hide from y
 
 ### f. 86v
 
-I beg you to assure the magistrates of Strasbourg that I shall work on the matter of their Charterhouse, and that if I do not go to court for four or five months they will be out of it; if I do go, their business will drag on longer because in my absence nobody will think of it. We have already sent a dispatch about it to Rome from which we are given very good hope; in short, I urge them that there is nothing troublesome except a little time, which they must bear with patience, confident they will come out well. I am sending you the ratification of what I arranged regarding the bishopric, which you will present to them. You will also receive that of the Count of Durlach, which I shall likewise have sent to Monsieur the Margrave, to whom I cannot write. Praying God to keep you, Sir, in His holy keeping. From Paris, this 23rd of December 1595.
+I beg you to assure the magistrates of Strasbourg that I shall work on the matter of their Charterhouse, and that if I do not go to court for four or five months they will be out of it; if I do go, their business will drag on longer because in my absence nobody will think of it. We have already sent a dispatch about it to Rome from which we are given very good hope; in short, I urge them that there is nothing troublesome except a little time, which they must bear with patience, confident they will come out well. I am sending you the ratification of what I arranged regarding the bishopric, which you will present to them. You will also receive that of the Count of Durlach, which I shall likewise have sent to Monsieur the Margrave, to whom I cannot write. Praying God to keep you, Sir, in His holy keeping. From Paris, this 15th of December 1595.
 
 Your humble and most affectionate servant,
 Sancy

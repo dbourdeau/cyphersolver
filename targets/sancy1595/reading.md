@@ -1,6 +1,6 @@
-# Nicolas de Harlay de Sancy a Jacques Bongars, Paris, decembre 1595 (BnF Francais 7126, ff. 85r-86v)
+# Nicolas de Harlay de Sancy a Jacques Bongars, Paris, 15 decembre 1595 (BnF Francais 7126, ff. 85r-86v)
 
-Notation: text inside `⟦...⟧` is decoded from the 65 bare enciphered segments interspersed across ff. 85r-86r using Bongars's contemporary key sheet BnF Francais 7131, f. 241r and cleaned copy f. 259r (`key.tsv`); resolved nomenclator words appear inline without extra braces. Editorial letters marking scribal slips or binding-gutter clipping appear in `[...]`.
+Notation: text inside `⟦...⟧` is decoded from the 65 bare enciphered segments interspersed across ff. 85r-86r using Bongars's contemporary key sheet BnF Francais 7131, f. 241r and cleaned copy f. 259r (`key.tsv`); resolved nomenclator words appear inline without extra braces. Editorial letters marking scribal slips or binding-gutter clipping appear in `[...]` (each is independently confirmed by the contemporary clear copy / retained draft in the same volume, BnF Francais 7126, ff. 140r-141r, dated `Du xve Decembre 1595`).
 
 ---
 
@@ -22,7 +22,7 @@ Vous voyez le soing que nous avons de payer ⟦nos Lansquenets⟧. Je ne vous pu
 
 ### f. 86v
 
-Je vous prie asseurer messieurs de Strasbourg que je travailleray au fait de leur Chartreuse et que si je ne vay en cour devant qu'il soit quatre ou cinq mois ils y seront dehors ; si j'y vay leur affaire trainera davantage parce qu'en mon absence personne n'y pensera. Nous en avons desja fait une depesche à Rome de laquelle on nous donne fort bonne esperance ; en somme je les exhorte qu'il n'y a rien de fascheux qu'un peu de temps lequel il fault qu'ils supportent avec patience s'asseurant qu'ils en sortiront. Je vous envoye la ratification de ce que j'ay fait de l'evesché laquelle vous leur presenterez. Vous recevrez aussi celle du comte de Durlach que je feray aussi tenir à monsieur le marquis à qui je ne puis escrire. Priant Dieu vous tenir, Monsieur, en sa sainte garde. De Paris ce 23e decembre 1595.
+Je vous prie asseurer messieurs de Strasbourg que je travailleray au fait de leur Chartreuse et que si je ne vay en cour devant qu'il soit quatre ou cinq mois ils y seront dehors ; si j'y vay leur affaire trainera davantage parce qu'en mon absence personne n'y pensera. Nous en avons desja fait une depesche à Rome de laquelle on nous donne fort bonne esperance ; en somme je les exhorte qu'il n'y a rien de fascheux qu'un peu de temps lequel il fault qu'ils supportent avec patience s'asseurant qu'ils en sortiront. Je vous envoye la ratification de ce que j'ay fait de l'evesché laquelle vous leur presenterez. Vous recevrez aussi celle du comte de Durlach que je feray aussi tenir à monsieur le marquis à qui je ne puis escrire. Priant Dieu vous tenir, Monsieur, en sa sainte garde. De Paris ce 15e decembre 1595.
 
 Vostre humble et plus affectionné pour vous servir,
 Sancy
