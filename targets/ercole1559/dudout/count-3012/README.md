@@ -1,26 +1,34 @@
 # Count with the interlinear decipherment, 30 December 2026
 
 A word written over the cipher at the time counts as read (Daniel Bourdeau, issue #4889, 29 December 2026). A contemporary decipherment runs between the cipher lines of c. 50r. The signs, the key,
-the reading and the copy of that decipherment (`gloss_c50r_firstread.txt`) are the work of lccompany (WAINUT). We only recounted, from the files; we did not open the image.
+the reading and the first copy of that decipherment (`gloss_c50r_firstread.txt`) are the work of lccompany (WAINUT). We recounted, and had the decipherment copied a second time from photographs of the page.
 
 | | Words | Share |
 |---|---|---|
 | cipher words | 197 | |
 | key alone (`python scripts/check_marks.py 50`) | 181 | 91.9 % |
-| key or gloss | 189 | 95.9 % |
+| **key or gloss, after the second copy** | **190** | **96.4 %** |
+| key or gloss, from the first copy only (superseded) | 189 | 95.9 % |
 | bar (95 %) | 188 | |
 
-- **Rule.** [RULE.txt](RULE.txt): the 16 open words and the criterion. SHA-256 `507ca1f3239ef06e4504061376fd7b4d172c06e5a52f5122afbea28940d82173`, kept locally before the word-by-word alignment.
-  The count is not blind: the gloss and the folder's own table of differences had been read before the rule was written.
-- **Decisions.** [holes.tsv](holes.tsv). Counted (8): *hauer, attenderui, piu, si, saria, haura, dirmi, rispetti*. Open (8): *fatta, possono, dare, se, le, la, in, dependente*.
-- **Margin.** The count is one word over the bar. The two weakest are *si* (its right-hand neighbour is itself an open word) and *haura* (row 14 of the gloss copy is incomplete, though not at this
-  place). Without one of them the text is just on the bar, 188; without both it is under it, 187.
-- **The gloss has one reader.** Its copy is a first reading. A second, blind reading of the gloss at rows 01, 07, 10, 14, 16 and 18 would settle the eight words. It is still to be done.
+## The second copy
 
-**Control.** Twenty words read by the key, drawn at random where the gloss has text (method in RULE.txt): 18 have the same word in the gloss. The other two are *andati* (gloss *andar*) and *questa*
-(gloss *quella*). The key was built from the gloss of rows 1-9, so this tests the alignment and the gloss copy, not the key.
+- **Reader.** A new AI agent, shown only photographs of the page. It was not told of the open words, the key, the reading or the first copy. Its copy is [gloss_second_copy.txt](gloss_second_copy.txt),
+  exactly as it wrote it; `{sign: che}` is what it took a looped sign to stand for.
+- **Rule.** [RULE-2.txt](RULE-2.txt), SHA-256 `480c6c0759a7321b30c8e8d3b7baee007e88d02577c97f8cf57260999820736e`, written before the reader started; the hash was kept locally and not published.
+  Who wrote it had seen the photographs and the first copy.
+- **Valid.** The rule asked for 145 of the 181 words given by the key alone. 156 stand in the new copy but for spelling (`python align2.py words.tsv gloss_second_copy.txt`). In the first copy it was 149.
+- **Decisions.** [holes-2.tsv](holes-2.tsv). Counted (9): *hauer, fatta, attenderui, si, possono, dare, saria, haura, rispetti*. Open (7): *piu, se, le, dirmi, la, in, dependente*.
+  Against the first count, *fatta, possono* and *dare* come in, and *piu* and *dirmi* go out.
+- **Margin.** Two words. The weakest are *dare* (a raised *a*, which the notes of this folder call "not plain") and *saria* (the reader hesitated between *a* and *e*). Without both the count is 188, just on the bar.
+  *si* and *possono* are neighbours, and each was open.
 
-**All words** ([words.tsv](words.tsv)). Of the 181 words given by the key, 149 stand in the gloss but for spelling, 16 differ and 16 are missing from the gloss copy. Where the two differ the signs stand,
-as in the reading; no word was changed. So the gloss copy is not exact everywhere, mostly in rows 16-19. *dirmi* and *rispetti* are in those rows; there the settled signs fit the gloss word.
+The photographs were taken on screen by Brice Dudout from the library's own viewer (Biblioteca Estense, Este (d'), Ercole II d'Este, sfasc. II, cc. 50-51). They are not in this folder.
 
-No person has checked this.
+## The first count
+
+Made from the files, without the image: [RULE.txt](RULE.txt) (SHA-256 `507ca1f3239ef06e4504061376fd7b4d172c06e5a52f5122afbea28940d82173`), [holes.tsv](holes.tsv), [words.tsv](words.tsv). It was not blind.
+Its control: of 20 words read by the key and drawn at random, 18 have the same word in the first copy; the others are *andati* (*andar*) and *questa* (*quella*). The second copy has *andati* and *questa*, as the signs do.
+The key was built from the gloss of rows 1-9, so these comparisons test the copies and the alignment, not the key.
+
+No word or mark of the reading was changed. No person has checked this.
