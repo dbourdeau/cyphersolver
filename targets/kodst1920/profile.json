@@ -7307,10 +7307,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.7,
+  "fraction_read": 0.701,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule, >=60% reading total): 1,165 of 1,665 cipher words (70.0%, 500 holes) across the 46 telegrams at or above 60% (1,137 of 1,665 = 68.3%, 528 holes by the key alone, plus 28 outgoing-draft-verified words across texts/{6731,6730,6806,6655,7020}_draft.txt in clear_words_2026-12-30.tsv: 6731 +1 to 9/9, 6730 +2 to 13/13, 6806 +13 to 35/35, 6655 +9 to 30/30, 7020 +3 to 16/19; 6841 unchanged). The 166 telegrams under 60% (including 6559 at 26/45 = 57.8% and 6732 at 3/7 = 42.9%) hold 3,242 of 6,859 cipher words (47.3%, 3,617 holes), are marked decoded, not read, and are excluded from the reading total. Across all 212 sheets combined: 4,379 of 8,524 (51.4%, 4,145 holes) by the key alone and 4,407 of 8,524 (51.7%, 4,117 holes) with outgoing drafts.",
+  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule, >=60% reading total): 1,137 of 1,621 cipher words (70.1%, 484 holes) across the 44 telegrams at or above 60% that build sentences (1,109 of 1,621 = 68.4%, 512 holes by the key alone, plus 28 outgoing-draft-verified words across texts/{6731,6730,6806,6655,7020}_draft.txt in clear_words_2026-12-30.tsv: 6731 +1 to 9/9, 6730 +2 to 13/13, 6806 +13 to 35/35, 6655 +9 to 30/30, 7020 +3 to 16/19; 6841 unchanged). The other 168 (166 under 60%, including 6559 at 26/45 = 57.8% and 6732 at 3/7 = 42.9%; and 6264 and 6398, which pass 60% but build no sentences) hold 3,270 of 6,903 cipher words (47.4%, 3,633 holes), are marked decoded, not read, and are excluded from the reading total. Across all 212 sheets combined: 4,379 of 8,524 (51.4%, 4,145 holes) by the key alone and 4,407 of 8,524 (51.7%, 4,117 holes) with outgoing drafts.",
   "verification": [
    "matched control",
    "key confirms",
@@ -7382,7 +7382,7 @@
    {
     "doc": "6730",
     "label": "6730 · Szyfr. No. 222a/II · Warsaw → Copenhagen, 6 Jan 1920",
-    "state": "read in part",
+    "state": "read",
     "language": "pl",
     "transcription": [
      "texts/6730_sheet.txt",
@@ -7409,7 +7409,7 @@
    {
     "doc": "6806",
     "label": "6806 · Sz. No. 8563/II · Warsaw → Riga (Capt. Myszkowski), 27/28 Feb 1920",
-    "state": "read in part",
+    "state": "read",
     "language": "pl",
     "transcription": [
      "texts/6806_sheet.txt"
@@ -7461,7 +7461,7 @@
    {
     "doc": "6655",
     "label": "6655 · Sz. No. 41748/II · Warsaw → Reval (Tallinn), 16 Sep 1920",
-    "state": "read in part",
+    "state": "read",
     "language": "pl",
     "transcription": [
      "texts/6655_sheet.txt"
@@ -7485,7 +7485,7 @@
     "contemporary": "texts/6655_draft.txt"
    },
    {
-    "doc": "6756",
+    "doc": "6756", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The enclosure on cipher St 3 goes to Bucharest on 14 February. Open: \"our\" and \"by officer courier\" are proposals. 10 of 13 cipher words read (76.9%)."},
     "label": "6756 · Sz. No. 3842/II · Warsaw → Bucharest, 9 Feb 1920",
     "state": "read in part",
     "language": "pl",
@@ -7656,7 +7656,7 @@
     "note": "Basis: the draft of order 279/II, item 3 (plaintext from an external source). Read with the draft of 279/II (630/1 PDF p. 79, item 3). First read in the GPT-6.3 Astra lane; reviewed by Claude Opus 5.5. [Fleissner], Hand[buch] and [Wien] rest on units set from this draft alone (grade C)."
    },
    {
-    "doc": "6258",
+    "doc": "6258", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Ukrainians cannot be sent by the asked way in the present situation; they should go through Romania. Open: the destination, the date and the stem \"naddnieprzanskich\". 19 of 31 cipher words read (61.3%)."},
     "label": "6258 · 55458 · Warsaw → Budapest, 26 Nov 1920",
     "state": "read in part",
     "language": "pl",
@@ -7690,7 +7690,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The terminal digits stay on the sheet and in the decryption and are not counted. Według, wskutek, go, the ending of niemożliwem and the ending enie rest on grade C units, and the month unit 1016 is disputed; those words are bracketed."
    },
    {
-    "doc": "6419",
+    "doc": "6419", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks Riga to check and repeat a telegram of December from a quoted passage to the end. Open: the number, the day and the quoted words. 12 of 17 cipher words read (70.6%)."},
     "label": "6419 · 57352 · Warsaw → Riga for Matuszewski, 14 Dec 1920",
     "state": "read in part",
     "language": "pl",
@@ -7707,7 +7707,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The quotation (units 17-24, with the fragment szy … łączność) has unknown word division and counts as one hole; unit 2011 (ż, grade B in all three lane tables) is read after it, and the two grade C punctuation units after ż (0380, 5210) close the quotation and are not counted. The lane tables differed on 0634 (tam or tamt)."
    },
    {
-    "doc": "7039",
+    "doc": "7039", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "No (probably Finnish) detachment fights on the Polish side on the Bolshevik front. Open: the reference number and \"Finnish\". 12 of 17 cipher words read (70.6%)."},
     "label": "7039 · 7499 · Warsaw → Helsinki, 1 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -7724,7 +7724,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Unresolved spans count at minimum extent. The related July message is not treated as an independent source."
    },
    {
-    "doc": "7034",
+    "doc": "7034", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "No (probably Finnish) detachment fights on the Polish side; a remark on applying to it follows. Open: the number and the last word, so whether applying is possible or impossible is not read. 14 of 19 cipher words read (73.7%)."},
     "label": "7034 · 24729 · Warsaw → Helsinki, 2 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -7826,7 +7826,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The number answered begins with the grade C unit 9 and is not read. tekst, umow-, rozejm- and kurjerem rest on contexts only (the cross-provider review by GPT-6.3 Astra brackets them, and so does this reading); the date fits the armistice signed at Riga on 12 October 1920."
    },
    {
-    "doc": "6311",
+    "doc": "6311", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "For lack of something not read, Division 2 is to send a sum of money to Riga for purchases. Open: what is lacking, the verb after \"ma\" and the things to be bought. 18 of 25 cipher words read (72.0%)."},
     "label": "6311 · 45838 (51260/II) · Warsaw → Riga, 4 Nov 1920",
     "state": "read in part",
     "language": "pl",
@@ -7843,7 +7843,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. What is lacking (unit 3686), the verb after ma (5234, one occurrence) and the things to be bought (7093, 9712) are not read; kup- may be completed by the unread unit after it. ryga (6640) and the ending ę (4550) are valued differently by the lane tables before the decisions and are bracketed."
    },
    {
-    "doc": "7035",
+    "doc": "7035", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Newspapers say that Romania declared a state of something after Bolshevik attacks on the Dniester; verify. Open: the kind of state (siege, war) and the first place. 15 of 22 cipher words read (68.2%)."},
     "label": "7035 · 27376 (27740/II) · Warsaw → Bucharest, 3 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -7911,7 +7911,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The name Nollet is spelled in syllables (no-l-le-ta) and bracketed as in the cross-provider review by GPT-6.3 Astra; zawiadomić rests on 0383 and an infinitive ending; the month is 9474, 10 by the decision of 12 December (grade C here). The terminal digit stays on the sheet and is not counted."
    },
    {
-    "doc": "6305",
+    "doc": "6305", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A visa is not to be granted; Colonel Diekterew is to supply news of the (probably Soviet) army and the 13th division. Open: the verb of the second sentence and the end after \"Lid-\". 14 of 17 cipher words read (82.4%)."},
     "label": "6305 · disp. 52823 · Warsaw → Belgrade, 17 Nov 1920",
     "state": "read in part",
     "language": "pl",
@@ -7945,7 +7945,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"Cross-provider pass for the partial bulletin and request, with the route and names still bracketed.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6394",
+    "doc": "6394", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Office reminder to settle a matter of the B.W. of September. Open: the matter itself, the number and the day; a formula text of 14 words. 9 of 14 cipher words read (64.3%)."},
     "label": "6394 · disp. 43967 · Warsaw → Riga, 2 Oct 1920",
     "state": "read in part",
     "language": "pl",
@@ -8115,7 +8115,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The Makhno and French-mission inquiries replay with the disputed title bracketed.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7021",
+    "doc": "7021", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks for the strength and make-up of Wrangel's forces and of the Bolsheviks on the Crimean front and in the Caucasus. Open: the full forms of \"strength\" and \"conducting\", and the adjective for the reply. 43 of 54 cipher words read (79.6%)."},
     "label": "7021 · disp. 26206 · Warsaw → Sevastopol, 20 Jun 1920",
     "state": "read in part",
     "language": "pl",
@@ -8132,7 +8132,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The request for Wrangel's strength and Bolshevik troop information survives replay.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7024",
+    "doc": "7024", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A captain is to report at once at the Supreme Command. Open: the captain's name and the reference numbers. 12 of 20 cipher words read (60.0%)."},
     "label": "7024 · disp. 17589a · Warsaw → Bucharest, 22 Jun 1920",
     "state": "read in part",
     "language": "pl",
@@ -8149,7 +8149,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The instruction to the captain to report immediately is supported by the repaired transcription.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7033",
+    "doc": "7033", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Reminder of the order to send news on conditions inside Soviet Russia. Open: the beginning of the verb \"send\" and \"Soviet\". 7 of 11 cipher words read (63.6%)."},
     "label": "7033 · disp. 27336 · Warsaw → Reval, 1 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -8200,7 +8200,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The restored b2234 independently confirms rząd rumuński in the press report.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7160",
+    "doc": "7160", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A Bredov transport was stopped for lack of a Romanian permit; intervene with the help of the Entente. Open: the place, the number and the words on further transports. 29 of 46 cipher words read (63.0%)."},
     "label": "7160 · disp. 28773 · Warsaw → Bucharest, 9 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -8217,7 +8217,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The stopped Bredov transport and request for intervention are supportable as a partial reading.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7161",
+    "doc": "7161", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A general reports anti-Bolshevik risings in the Kuban and a second region; verify. Open: the general's name, the second region and the last question. 12 of 20 cipher words read (60.0%)."},
     "label": "7161 · disp. 28532 · Warsaw → Sevastopol, 8 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -8319,7 +8319,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The question whether the Estonian–Bolshevik armistice still holds passes.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6795",
+    "doc": "6795", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A radio report of Czech-Yugoslav talks on a military convention is to be verified. Open: the source of the radio and the object of the last clause. 16 of 23 cipher words read (69.6%)."},
     "label": "6795 · Ew/3 6241/II · Warsaw → Belgrade, 10 Feb 1920",
     "state": "read in part",
     "language": "pl",
@@ -8336,7 +8336,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The reported negotiations and instruction to verify them survive with the disputed passages marked.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6807",
+    "doc": "6807", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Examine closely the reports of a Russian army being formed in Yugoslavia and one other place, and report. Open: the first place, the number and the last words. 19 of 27 cipher words read (70.4%)."},
     "label": "6807 · Ew/4 8564/II · Warsaw → Belgrade, 3 Mar 1920",
     "state": "read in part",
     "language": "pl",
@@ -8353,7 +8353,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The order to investigate reports of a Russian army and report back survives replay.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6808",
+    "doc": "6808", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Report to the Supreme Command all news of German, Czech and Russian action together against Poland. Open: the words before \"in telegram no.\" and the number. 18 of 25 cipher words read (72.0%)."},
     "label": "6808 · Ew/6 8576a/II · Warsaw → Copenhagen, 6 Mar 1920",
     "state": "read in part",
     "language": "pl",
@@ -8489,7 +8489,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The month is bracketed in English and the verb before the deadline remains open.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6381",
+    "doc": "6381", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A general asks whether a mission from Wrangel is coming to Poland, because peace may soon be made. Open: the verb for the mission, the clause on its departure, and the closing address. 28 of 46 cipher words read (60.9%)."},
     "label": "6381 · disp. 45542 · Warsaw → Sevastopol for Lieutenant Michalski, 3 Oct 1920",
     "state": "read in part",
     "language": "pl",
@@ -8523,7 +8523,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The bracketed infinitive completion, omitted subject and unexpanded B.W. are preserved.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6480",
+    "doc": "6480", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "War news for Danzig: Zbrucz and Styr lines held, enemy attacks near Grodno, coalition government formed. Open: the direction of the attack and what was captured. 25 of 38 cipher words read (65.8%)."},
     "label": "6480 · disp. 31810 · Warsaw → Gdańsk, 24 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -8574,7 +8574,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"English preserves the with/from ambiguity and the detached final n.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6505",
+    "doc": "6505", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Investigate at once the disarming and internment by the Czechs of (probably Ukrainian) officers and soldiers. Open: the second verb and its object, and the place; a weak B. 12 of 19 cipher words read (63.2%)."},
     "label": "6505 · disp. 33764 · Warsaw → Budapest, 5 Aug 1920",
     "state": "read in part",
     "language": "pl",
@@ -8591,7 +8591,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The English retains the broken construction and Cribs identifies what supports the full czech stem.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6510",
+    "doc": "6510", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "War news for Danzig: Przasnysz lost, retreat to the Bug, defence of Warsaw prepared, a turn expected. Open: the main verb of the first sentence and what was given up. 32 of 49 cipher words read (65.3%)."},
     "label": "6510 · disp. 34299 · Warsaw → Gdańsk, 9 Aug 1920",
     "state": "read in part",
     "language": "pl",
@@ -8880,7 +8880,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The Russian Army attachment and the identity of the unsent item remain open.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6449",
+    "doc": "6449", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Tells the Third Army which codes and ciphers to use with other commands and with divisions, and which to stop using. Open: the numbers of the army and of the code withdrawn. 30 of 44 cipher words read (68.2%)."},
     "label": "6449 · disp. 23951/II · Warsaw → Kyiv, Third Army command, 9 Jun 1920",
     "state": "read in part",
     "language": "pl",
@@ -8897,7 +8897,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The command and cipher names stay fragmentary and the St 2 normalization is explained.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6511",
+    "doc": "6511", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks for the forces of General ...len, his relations with the Latvian government and the S.R.s, and what he can do. Open: the general's name (only \"len\" is read) and the start of the last question. 17 of 28 cipher words read (60.7%)."},
     "label": "6511 · disp. 34955 · Warsaw → Riga, 10 Aug 1920",
     "state": "read in part",
     "language": "pl",
@@ -9050,7 +9050,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The newly supported middle of the major’s surname and relative stem are distinguished from supplied letters.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6799",
+    "doc": "6799", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Verify the Reuter report of an armistice between Latvia and Russia. Open: the verbal noun before \"further military steps\", so stopping or taking them is not settled. 14 of 19 cipher words read (73.7%)."},
     "label": "6799 · Ew/6 7321/II · Warsaw → Riga, 16 Feb 1920",
     "state": "read in part",
     "language": "pl",
@@ -9169,7 +9169,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The operational adjective distinguishes the decided ending from the conjectural stem.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7166",
+    "doc": "7166", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Reminder for an answer on the numbers and positions of Wrangel's and the Bolshevik units and on transports from the Caucasus. Open: the reference numbers and the word after \"an answer\". 33 of 46 cipher words read (71.7%)."},
     "label": "7166 · disp. 29172 · Warsaw → Sevastopol, 12 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -9186,7 +9186,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The wording now distinguishes radio transmission of the main news from details by report.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6376",
+    "doc": "6376", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The arrival in Poland of General Szk... and the officers with him is not wanted. Open: the general's name, the participle and the city (Constantinople is a guess). 14 of 19 cipher words read (73.7%)."},
     "label": "6376 · disp. 44823 · Warsaw → Constantinople, 2 Oct 1920",
     "state": "read in part",
     "language": "pl",
@@ -9322,7 +9322,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: Scan agrees; tally `50-34` and the reading has 34 cipher words. Map refits (68.9/81.0). *Kontkowski* is kept as the literal kont-kow-ski with no identification; the plebiscite request and the prisoner-transport report replay.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7170",
+    "doc": "7170", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Former German officers are leaving Danzig for the Bolshevik army; find out the names. Open: the lieutenant's name, the number of officers and the verbal noun. 15 of 23 cipher words read (65.2%)."},
     "label": "7170 · disp. 29232 · Warsaw → Gdańsk, 13 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -9424,7 +9424,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: The added \"concerning\" is gone. *zatrzym[…]* \"detain[…]\", *wysy[…]* \"Send[…]\", *akcj[…]* \"action[…]\" and *nowy* \"new\" are rendered.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6420",
+    "doc": "6420", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The Supreme Command says that the Bolshevik information was wrong and confirms its instruction of 3 December; the Bolsheviks did not begin the withdrawal in time. Open: the content of the instruction (the clause after \"aby\"); a weak B. 41 of 65 cipher words read (63.1%)."},
     "label": "6420 · disp. 57553 · Warsaw → Matuszewski in Riga, 12 Dec 1920",
     "state": "read in part",
     "language": "pl",
@@ -9849,7 +9849,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: *bolszewicy pod[ciąg]ą now[e] siły* is rendered as \"the Bolsheviks [bring up] fresh forces\". The front line is carried in full (\"from the Berezina via Mozyrz – […]or[ć] – Rowno – […]ieetów […], […]pol\"). The number agrees in both languages. Phase 6: 8692 = 26 gives *27326*, matching the clear number on 640/4 p. 57. 7350 *mozyrz* (B) opens *Mozyrza* and *Mozyrz* in both languages. The C lead 3643 stays bracketed.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6649",
+    "doc": "6649", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The first million tsarist roubles met difficulties; 168 thousand was sent for Witek and the million follows by courier on 14 September. Open: \"168\" and \"budget\" are uncertain and the noun after \"car\" is not finished. 15 of 21 cipher words read (71.4%)."},
     "label": "6649 · disp. 41331 · Warsaw → Tallinn, 10 Sep 1920",
     "state": "read in part",
     "language": "pl",
@@ -9900,7 +9900,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: \"It is necessary to\" renders *Należy*. Both phase 6 C leads stay bracketed in both languages: 7250 (*amplifi[kat]orów*, \"amplifi[ers]\") and 5915 *het^3* (*[het]erodyn*, \"[het]erodynes\"). S.F.R., E.C. and M.R. stay unexpanded.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6683",
+    "doc": "6683", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Captain Merian Cooper did not return from a flight on 13 July and nothing more is known of him. Open: the squadron's name and several bracketed words. 31 of 50 cipher words read (62.0%)."},
     "label": "6683 · disp. 3008/lot.pf. · Warsaw → Washington, 22 Sep 1920",
     "state": "read in part",
     "language": "pl",
@@ -10004,7 +10004,7 @@
    {
     "doc": "6264",
     "label": "6264 · disp. 53381 · Warsaw → Reval, 24 Nov 1920",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "pl",
     "transcription": [
      "texts/6264_sheet.txt"
@@ -10070,7 +10070,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, fifth pass); cross-provider review by Claude Opus 5.5: \"vetted: -\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6411",
+    "doc": "6411", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "To Matuszewski: his plan is spoken of, he should act if he can, and material will follow. Open: the aim of the action and the verb on the plan, so approval is likely but not read; a weak B. 27 of 45 cipher words read (60.0%)."},
     "label": "6411 · disp. 60030 · Warsaw → Matuszewski in Riga, 31 Dec 1920",
     "state": "read in part",
     "language": "pl",
@@ -10361,7 +10361,7 @@
    {
     "doc": "6398",
     "label": "6398 · disp. 49166 · Warsaw → Vienna, 26 Oct 1920",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "pl",
     "transcription": [
      "texts/6398_sheet.txt"
@@ -10461,7 +10461,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6581",
+    "doc": "6581", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A courier brings 1 million tsarist roubles in September; report on conditions in Russia. Open: the day and the last sentence on the work of Za...cki. 17 of 26 cipher words read (65.4%)."},
     "label": "6581 · disp. 39868 · Warsaw → Tallinn, 4 Sep 1920",
     "state": "read in part",
     "language": "pl",
@@ -10631,7 +10631,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7011",
+    "doc": "7011", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks Riga whether the Latvian army command has grouped its units against a Bolshevik move on the Polish flank near Polotsk. Open: what the Bolsheviks do, the second place and the purpose clause. 43 of 64 cipher words read (67.2%)."},
     "label": "7011 · disp. 24853 · Warsaw → Riga, 16 Jun 1920",
     "state": "read in part",
     "language": "pl",
@@ -10665,7 +10665,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6474",
+    "doc": "6474", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The Supreme Command stops, for political and military reasons, further sending of Ukrainian groups; sent in two copies. Open: the noun \"re...etow\", the day and the destination. 28 of 40 cipher words read (70.0%)."},
     "label": "6474 · disp. 26057 · Warsaw → Budapest and Bucharest, 21 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -10699,7 +10699,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6681",
+    "doc": "6681", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Reval and Sevastopol are to verify news of the 2nd Bolshevik army near Minsk, the 30th division and divisions from Siberia; a courier travels back. Open: the army strengths, the line, the source and the destinations; the weakest B among the long texts. 73 of 106 cipher words read (68.9%)."},
     "label": "6681 · disp. 42820 · Warsaw → Tallinn and Sevastopol, 21 Sep 1920",
     "state": "read in part",
     "language": "pl",
@@ -10869,7 +10869,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6442",
+    "doc": "6442", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Long message to Paris on the Russian forces in Poland, the raid on Korosten, Balachowicz and the blockade; connected sense in all four parts. Open: many bracketed words, the name at the end of part 1, \"W...skiej front\"; an edition supplied plain text, so it is not an independent test. 185 of 261 cipher words read (70.9%)."},
     "label": "6442 · disp. 47233 · Warsaw → Paris, 15 Oct 1920",
     "state": "read in part",
     "language": "pl",
@@ -11005,7 +11005,7 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"vetted: English nit: carry the read się; phase 8: Wyra[ża] -> Wyraża (Consent is expressed)\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7060",
+    "doc": "7060", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The Ukrainian Front orders Rowno to be held until the 1st and 18th divisions come; an order is on the way. Open: the adjective of the order and the noun after \"until\". 12 of 20 cipher words read (60.0%)."},
     "label": "7060 · disp. 7264/III · Warsaw → Równe, 4 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -11015,7 +11015,7 @@
     "decryption": "texts/7060_decryption.txt",
     "reading": "texts/7060_reading.md",
     "translation": "texts/7060_translation.md",
-    "summary": "Ukrainian Front Command [orders] the defence of Równo […] until the […] of the [1-go] and 18· divisions. The […]yjny order of [Ukrainian] Front Command. On the way. No draft; read with the recovered key alone.",
+    "summary": "Ukrainian Front Command [orders] the defence of Równo […] until the […] of the [1st] and 18· divisions. The […]yjny order of [Ukrainian] Front Command. On the way. No draft; read with the recovered key alone.",
     "cipher_words": 20,
     "holes": 8,
     "read_share": 0.6,

@@ -145,7 +145,7 @@ def main():
         t = texts[doc]
         assert (t["cipher_words"], t["holes"]) == (w, nh), (doc, t["cipher_words"], t["holes"], w, nh)
         assert abs(t["read_share"] - round((w - nh) / w, 3)) <= 0.0005, (doc, t["read_share"], (w - nh) / w)
-        if (w - nh) / w < 0.60:
+        if (w - nh) / w < 0.60 or doc in ("6264", "6398"):  # these two pass 60% but build no sentences (review of PR #5513)
             assert t["state"] == "decoded, not read", (doc, t["state"], (w - nh) / w)
             dnr_n += 1
         else:
@@ -155,12 +155,12 @@ def main():
             rd_h += nh
             rd_kh += kh
 
-    assert (rd_n, dnr_n) == (46, 166), (rd_n, dnr_n)
-    assert (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h) == (1137, 1165, 1665, 500), (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h)
+    assert (rd_n, dnr_n) == (44, 168), (rd_n, dnr_n)
+    assert (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h) == (1109, 1137, 1621, 484), (rd_w - rd_kh, rd_w - rd_h, rd_w, rd_h)
     print(
         f"  counted (>=60%, {rd_n} texts): key alone {rd_w - rd_kh}/{rd_w} ({(rd_w - rd_kh)/rd_w:.4f}) -> "
         f"with drafts {rd_w - rd_h}/{rd_w} ({(rd_w - rd_h)/rd_w:.4f}, {rd_h} holes); "
-        f"excluded (<60%, {dnr_n} texts): decoded, not read"
+        f"excluded (<60%, or no sentences: 6264 and 6398; {dnr_n} texts): decoded, not read"
     )
     assert out["fraction_read"] == round((rd_w - rd_h) / rd_w, 3), out["fraction_read"]
     assert "4379" in out["fraction_read_source"] or "4,379" in out["fraction_read_source"], (

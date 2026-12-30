@@ -180,7 +180,6 @@ def audit(write: bool = False) -> dict:
                 assert (t["cipher_words"], t["holes"], t["read_share"], t["state"]) == (
                     c["cipher_words"], c["holes"], c["read_share"], c["state"]
                 ), (t, c)
-                assert "reading_review" not in t
             assert out["fraction_read"] == round(50 / 62, 6)
 
         if (ROOT / "SHA256SUMS.txt").exists():

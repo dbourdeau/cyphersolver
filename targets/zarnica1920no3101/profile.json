@@ -64,7 +64,7 @@
  },
  "conditions": {
   "first_date": "2026-12-23",
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-30",
   "human_role": "Andrew Sabo directed the work with Claude. The review (AI agent) compared the groups of PDF p. 38 with the scan.",
   "models": [
    "Claude (Anthropic), version not stated by the contributor"
@@ -113,6 +113,15 @@
    "kind": "verification",
    "what": "Review: the contributor's script run again with the same figures (55, 62 and 76 of 76 words); own count on all words, 52 of 79 with the interlinear values and the groups as received. PDF p. 38 compared with the scan: every group agrees.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Issue #5488 (Craig Vander Galien, with Gemini and Claude): five other ZARNICA telegrams confirm 03 and 95, correct 07 and 19 and add 13 values. Count here 56 of 79 instead of 52.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -124,14 +133,15 @@
   "key_file": [
    "key.tsv"
   ],
-  "key_evidence": "67 values and the space come from the Bureau's interlinear on another telegram. Five more values were set from the typed text of this one.",
+  "key_evidence": "67 values and the space come from the Bureau's interlinear on another telegram. 03 and 95 are confirmed, 07 corrected and 86 added from five other telegrams (issue #5488, pull request #5487). 36 and 71 rest on the typed text of this one.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.658228,
+  "fraction_read": 0.708861,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.tsv: 52 of 79 words whole with the interlinear values and the groups as received.",
+  "fraction_read_source": "reading.tsv: 56 of 79 words whole with the values of the interlinear and of other telegrams and the groups as received (52 with the interlinear alone).",
   "verification": [
    "contemporary decipherment"
   ],
@@ -156,6 +166,13 @@
     "source": "https://github.com/dbourdeau/cyphersolver/issues/3844"
    },
    {
+    "who": "vandergalien",
+    "role": "key corrected",
+    "date": "2026-12-30",
+    "note": "With Gemini and Claude. 07 and 19 corrected, 03 and 95 confirmed, 13 values added from five other telegrams.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5488"
+   },
+   {
     "who": "bourdeau",
     "role": "identification",
     "date": "2026-12-23",
@@ -166,9 +183,9 @@
   "provenance": "mixed",
   "gaps": [
    {
-    "item": "Five key values rest on the typed text of this telegram",
-    "blocker": "workable",
-    "detail": "03, 07, 36, 71, 95; look for them in the other ZARNICA telegrams."
+    "item": "Two key values rest on the typed text of this telegram",
+    "blocker": "no-key-material",
+    "detail": "36 and 71; the five other telegrams of pull request #5487 have no whole word with them."
    },
    {
     "item": "Repaired groups and broken digits",
@@ -195,15 +212,15 @@
     "language": "ru",
     "summary": "The writer reports that the head of the garrison ordered an apology to the French for a shot at the warship La Scarpe, that the ship was received in port on 3 May with a guard and the anthem, and asks whether a head of garrison may give such orders.",
     "cipher_words": 79,
-    "holes": 27,
-    "read_share": 0.658228,
+    "holes": 23,
+    "read_share": 0.708861,
     "note": "A word with a damaged group, a damaged word space, lost letters or a value set from the typed text is a hole.",
     "reading_review": {
      "grade": "A",
      "by": "Issue review of #3844 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-25",
-     "note": "Connected Russian from start to end, and it agrees in substance with the Bureau's typed text of 1920. 52 of 79 words stand as received."
+     "note": "Connected Russian from start to end, and it agrees in substance with the Bureau's typed text of 1920. 56 of 79 words stand as received (52 before issue #5488)."
     }
    }
   ]

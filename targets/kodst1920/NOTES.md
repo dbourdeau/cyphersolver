@@ -1,16 +1,16 @@
 # Kod St I, the Polish General Staff code of 1919-1920: two hundred and twelve outgoing telegrams, January to December 1920
 
-Status: read in part. Across the **46 telegrams at or above 60%**, the folder yields 1,137 of 1,665 cipher words (68.3%, 528 holes) by the key alone and **1,165 of 1,665 (70.0%, 500 holes)** when recounted under PR #4889 with the outgoing transmission drafts on disk (see the Clear-copy recount section at the end; both counts stay side by side). The remaining **166 telegrams under 60%** (3,242 of 6,859 cipher words, 47.3%, 3,617 holes; including 6559 at 57.8% and 6732 at 42.9%) are marked **decoded, not read** and excluded from the reading total. Across all 212 sheets combined: 4,379 of 8,524 cipher words (51.4%, 4,145 holes) by the key alone and 4,407 of 8,524 (51.7%, 4,117 holes) with outgoing drafts. Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. Across the **44 telegrams at or above 60% that build sentences**, the folder yields 1,109 of 1,621 cipher words (68.4%, 512 holes) by the key alone and **1,137 of 1,621 (70.1%, 484 holes)** when recounted under PR #4889 with the outgoing transmission drafts on disk (see the Clear-copy recount section at the end; both counts stay side by side). The other **168 telegrams** (3,270 of 6,903 cipher words, 47.4%, 3,633 holes; 166 under 60%, including 6559 at 57.8% and 6732 at 42.9%, and 6264 and 6398, which pass 60% but build no sentences) are marked **decoded, not read** and excluded from the reading total. Across all 212 sheets combined: 4,379 of 8,524 cipher words (51.4%, 4,145 holes) by the key alone and 4,407 of 8,524 (51.7%, 4,117 holes) with outgoing drafts. Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The text of 6442, the order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 
 | Telegram | Register | Date | Warsaw to | Cipher words | Holes | Read | State | English |
 |---|---|---|---|---:|---:|---:|---|---|
 | [6731](texts/6731_reading.md) | 228/II | 7 Jan 1920 | military attaché, Helsinki | 9 | 1 | 88.9% | read (floor) | [English](texts/6731_translation.md) |
-| [6730](texts/6730_reading.md) | 222a/II | 6 Jan 1920 | military attaché, Copenhagen | 13 | 2 | 84.6% | read in part | [English](texts/6730_translation.md) |
-| [6806](texts/6806_reading.md) | 8563/II | 27/28 Feb 1920 | Capt. Myszkowski, Riga | 35 | 13 | 62.9% | read in part | [English](texts/6806_translation.md) |
+| [6730](texts/6730_reading.md) | 222a/II | 6 Jan 1920 | military attaché, Copenhagen | 13 | 2 | 84.6% | read (all words with the draft, see the recount section) | [English](texts/6730_translation.md) |
+| [6806](texts/6806_reading.md) | 8563/II | 27/28 Feb 1920 | Capt. Myszkowski, Riga | 35 | 13 | 62.9% | read (all words with the draft, see the recount section) | [English](texts/6806_translation.md) |
 | [6841](texts/6841_reading.md) | 11794A/II | 8 Feb 1920 | military plenipotentiary, Constantinople | 9 | 1 | 88.9% | read in part | [English](texts/6841_translation.md) |
-| [6655](texts/6655_reading.md) | 41748/II | 16 Sep 1920 | Reval (Tallinn) | 30 | 9 | 70.0% | read in part | [English](texts/6655_translation.md) |
+| [6655](texts/6655_reading.md) | 41748/II | 16 Sep 1920 | Reval (Tallinn) | 30 | 9 | 70.0% | read (all words with the draft, see the recount section) | [English](texts/6655_translation.md) |
 | [6756](texts/6756_reading.md) | 3842/II | 9 Feb 1920 | Bucharest | 13 | 3 | 76.9% | read in part | [English](texts/6756_translation.md) |
 | [7020](texts/7020_reading.md) | 25400a/II | 18 Jun 1920 | First Army Command | 19 | 6 | 68.4% | read in part | [English](texts/7020_translation.md) |
 | [6559](texts/6559_reading.md) | 38555/II | 26 Aug 1920 | Helsinki | 45 | 19 | 57.8% | decoded, not read | [English](texts/6559_translation.md) |
@@ -157,7 +157,7 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [7025](texts/7025_reading.md) | disp. 26246 | 24 Jun 1920 | Reval | 27 | 14 | 48.1% | decoded, not read | [English](texts/7025_translation.md) |
 | [6323](texts/6323_reading.md) | disp. 50947 | 3 Nov 1920 | Bucharest | 79 | 36 | 54.4% | decoded, not read | [English](texts/6323_translation.md) |
 | [6360](texts/6360_reading.md) | disp. 57332 | 11 Dec 1920 | Paris | 79 | 39 | 50.6% | decoded, not read | [English](texts/6360_translation.md) |
-| [6264](texts/6264_reading.md) | disp. 53381 | 24 Nov 1920 | Reval | 21 | 8 | 61.9% | read in part | [English](texts/6264_translation.md) |
+| [6264](texts/6264_reading.md) | disp. 53381 | 24 Nov 1920 | Reval | 21 | 8 | 61.9% | decoded, not read | [English](texts/6264_translation.md) |
 | [6307](texts/6307_reading.md) | disp. 53663 | 22 Nov 1920 | Riga | 75 | 43 | 42.7% | decoded, not read | [English](texts/6307_translation.md) |
 | [6357](texts/6357_reading.md) | disp. 50948 | 5 Nov 1920 | Paris | 62 | 41 | 33.9% | decoded, not read | [English](texts/6357_translation.md) |
 | [6368](texts/6368_reading.md) | disp. 53668 | 6 Dec 1920 | Constantinople | 26 | 16 | 38.5% | decoded, not read | [English](texts/6368_translation.md) |
@@ -178,7 +178,7 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6377](texts/6377_reading.md) | disp. 48433 | 26 Oct 1920 | Sevastopol | 37 | 19 | 48.6% | decoded, not read | [English](texts/6377_translation.md) |
 | [6389](texts/6389_reading.md) | disp. 50144 | 28 Oct 1920 | Riga | 61 | 37 | 39.3% | decoded, not read | [English](texts/6389_translation.md) |
 | [6395](texts/6395_reading.md) | disp. 47586 | 19 Oct 1920 | Washington | 57 | 36 | 36.8% | decoded, not read | [English](texts/6395_translation.md) |
-| [6398](texts/6398_reading.md) | disp. 49166 | 26 Oct 1920 | Vienna | 23 | 8 | 65.2% | read in part | [English](texts/6398_translation.md) |
+| [6398](texts/6398_reading.md) | disp. 49166 | 26 Oct 1920 | Vienna | 23 | 8 | 65.2% | decoded, not read | [English](texts/6398_translation.md) |
 | [6417](texts/6417_reading.md) | disp. 58409 | 18 Dec 1920 | Matuszewski in Riga | 93 | 52 | 44.1% | decoded, not read | [English](texts/6417_translation.md) |
 | [6425](texts/6425_reading.md) | disp. 55460 | 5 Dec 1920 | Matuszewski in Riga | 61 | 36 | 41.0% | decoded, not read | [English](texts/6425_translation.md) |
 | [6516](texts/6516_reading.md) | disp. 35933 | 13 Aug 1920 | Sevastopol | 83 | 44 | 47.0% | decoded, not read | [English](texts/6516_translation.md) |
@@ -892,7 +892,7 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6680, Vienna, 22 September.** Consent [is expressed] n[…] concerning supplement no. 3 […]/[…], [subject to] […]enia […]ości. […]e […] […] by the [next] courier. Also for [the budget] […]y.
 
-- **7060, Równe, 4 July.** Ukrainian Front Command [orders] the defence of Równo […] until the […] of the [1-go] and 18· divisions. The […]yjny order of [Ukrainian] Front Command. On the way.
+- **7060, Równe, 4 July.** Ukrainian Front Command [orders] the defence of Równo […] until the […] of the [1st] and 18· divisions. The […]yjny order of [Ukrainian] Front Command. On the way.
 
 - **6371, Helsinki and Tallinn, 17 December.** […] […]i […]u p pa from Szczecin is to be transported away[…] to […]u. […]ki […]tiłowskie […] […] […] […]om [1/4] […]i. French [source]. […] […].
 
@@ -2044,17 +2044,18 @@ Following the maintainers' review of PR #5363 (30 December 2026):
 | Telegram / Group | Cipher words | By the key alone | With outgoing draft | +Counted | Kept open | State / Notes |
 |---|---:|---:|---:|---:|---:|---|
 | `6731` | 9 | 8 (88.9%) | **9 (100.0%)** | +1 | 0 | `read` (floor); now 100% |
-| `6730` | 13 | 11 (84.6%) | **13 (100.0%)** | +2 | 0 | `read in part` (passes 95%; state left for maintainers) |
-| `6806` | 35 | 22 (62.9%) | **35 (100.0%)** | +13 | 0 | `read in part` (passes 95%; 34/35 without pre-1936 *delegacyą*) |
+| `6730` | 13 | 11 (84.6%) | **13 (100.0%)** | +2 | 0 | `read` |
+| `6806` | 35 | 22 (62.9%) | **35 (100.0%)** | +13 | 0 | `read` (34/35 without pre-1936 *delegacyą*) |
 | `6841` | 9 | 8 (88.9%) | 8 (88.9%) | 0 | 1 | `read in part` (`6841:9` withheld: provisional digit key and omitted `3122`) |
-| `6655` | 30 | 21 (70.0%) | **30 (100.0%)** | +9 | 0 | `read in part` (passes 95%; state left for maintainers) |
+| `6655` | 30 | 21 (70.0%) | **30 (100.0%)** | +9 | 0 | `read` |
 | `7020` | 19 | 13 (68.4%) | **16 (84.2%)** | +3 | 3 | `read in part` (`7020:7`, `7020:8`, `7020:19` kept open) |
-| Other 40 at >= 60% | 1,550 | 1,054 (68.0%) | 1,054 (68.0%) | 0 | 496 | `read in part`; no draft on disk |
-| **Counted reading total (46 >= 60%)** | **1,665** | **1,137 (68.3%)** | **1,165 (70.0%)** | **+28** | **500** | **folder `fraction_read = 0.700`** |
+| Other 38 at >= 60% | 1,506 | 1,026 (68.1%) | 1,026 (68.1%) | 0 | 480 | `read in part`; no draft on disk |
+| **Counted reading total (44)** | **1,621** | **1,109 (68.4%)** | **1,137 (70.1%)** | **+28** | **484** | **folder `fraction_read = 0.701`** |
 | `6559` (under 60%) | 45 | 26 (57.8%) | 26 (57.8%) | 0 | 19 | `decoded, not read` (excluded from reading total) |
 | `6732` (under 60%) | 7 | 3 (42.9%) | 3 (42.9%) | 0 | 4 | `decoded, not read` (draft `279/II` item 3 differs; excluded) |
+| `6264`, `6398` (over 60%, no sentences) | 44 | 28 (63.6%) | 28 (63.6%) | 0 | 16 | `decoded, not read` (excluded from reading total) |
 | Other 164 under 60% | 6,808 | 3,211 (47.2%) | 3,211 (47.2%) | 0 | 3,597 | `decoded, not read` (excluded from reading total) |
-| **Excluded (`decoded, not read`, 166 < 60%)** | **6,859** | **3,242 (47.3%)** | **3,242 (47.3%)** | **0** | **3,617** | out of folder reading total |
+| **Excluded (`decoded, not read`, 168)** | **6,903** | **3,270 (47.4%)** | **3,270 (47.4%)** | **0** | **3,633** | out of folder reading total |
 | **All 212 sheets combined** | **8,524** | **4,379 (51.4%)** | **4,407 (51.7%)** | **+28** | **4,117** | folder stays `read in part` |
 
-The draft scans were not re-opened for this recount; every counted word is verified in context against `texts/*_draft.txt` on disk by `python3 targets/kodst1920/recount.py --check`. Both `python3 targets/kodst1920/replay.py` and `python3 targets/kodst1920/recount.py --check` verify the key-alone counts, draft-recounted totals, the 46-text reading total (`1,165/1,665 = 0.700`), and `SHA256SUMS`.
+The draft scans were not re-opened for this recount; every counted word is verified in context against `texts/*_draft.txt` on disk by `python3 targets/kodst1920/recount.py --check`. Both `python3 targets/kodst1920/replay.py` and `python3 targets/kodst1920/recount.py --check` verify the key-alone counts, draft-recounted totals, the 44-text reading total (`1,137/1,621 = 0.701`), and `SHA256SUMS`.

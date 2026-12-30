@@ -34,6 +34,7 @@ The 119 words for 6959 include one disputed segmentation (столь). The stric
 - The missing opening of 6963 - blocker: needs-physical-access; the sheet with the opening is not in the scanned file; only the archive could hold it or another copy.
 - George Lasry's words where our deciphered letters differ from his (218 in lasry_verification.tsv) - blocker: illegible; mostly digits where his transcription differs from ours (e.g. 6963 783691/793691, 084326/094326, 133801/133901); his readings make sense there, which suggests some of our digits are misread, but they were not re-collated against the scans in this pass, so they are not counted.
 - Letter pairs at the extreme end of the alphabet (inferred on 6959) - blocker: too-short; these pairs occur neither in the gloss on no. 32/ch nor often enough in four telegrams to fix them; where the sense suggests a value it is supplied in brackets and counted as a hole.
+- **Reported, not checked (issue #4163, 26 Dec 2026):** syberfisherman reports 113 digit corrections on 6959, 6960, 6962 and 6963 and a share of 67.2% with them (41.4% before). The report's DOI did not open on 26 or 30 December. Needed: the table of corrections with what the scan shows, the list of the 498 words counted without corrections, and the script of the controls. Nothing of it is counted here. The issue was closed for want of a reply and can be reopened.
 
 ## Escalation
 

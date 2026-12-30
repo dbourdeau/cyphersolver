@@ -27,7 +27,7 @@ A worked opening from 22 September 1891:
   1. **16 May 1891** (`reading_1891-05-16.md`): *"BARA.—I never doubt you for a moment or think you anything but loving and sweet will it assist your plans if we write and ask you now although cant fix date exactly."*
   2. **22 September 1891** (`reading_1891-09-22.md`): *"BARA.—All right again now. Write usual address. When do you go home darling."*
   3. **26 September 1891** (`reading_1891-09-26.md`): *"BARA.—All right again now darling, write usual address. Have you returned home yet."*
-- **Prior-art search.** Searches of the repository, open pull requests, subsequent issues of *The Standard* and *The Morning Post* (1891), and web/code indices for distinctive cipher tokens (`rmdoz`, `twwkxll`, `wtkebgz`, `jwlmjfwv`, `sdlzgmyz`) found no earlier reading; we welcome corrections if an earlier reading is known.
+- **Prior-art search.** Searches of the repository, open pull requests, subsequent issues of *The Standard* and *The Morning Post* (1891), and web/code indices for distinctive cipher tokens (`rmdoz`, `twwkxll`, `wtkebgz`, `jwlmjfwv`, `sdlzgmyz`) found no earlier reading; we welcome corrections if an earlier reading is known. Not seen: Jean Palmer, *The Agony Column Codes & Ciphers* (2005), which prints solutions of more than a thousand Victorian newspaper notices.
 
 ## Key recovery and verification
 

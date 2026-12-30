@@ -25,7 +25,7 @@ A worked opening from 26 March 1902:
 - **The messages across the two notices:**
   1. **26 March 1902** (`reading_1902-03-26.md`): *"EINNA.—Write at once to O. Quite safe. Awful row on here but can be[a]r it if u w write. Your AS."*
   2. **5 April 1902** (`reading_1902-04-05.md`): *"EINNA.—Write me throu[gh] Cordelia who w help u[s]. She knows all—do trust her if u still V me. Your ever faithful As."*
-- **Prior-art search.** Searches of the repository, open pull requests, subsequent issues of *The Evening Standard* (March–May 1902), and web/code indices for distinctive cipher tokens (`Dpsefmjb`, `Bxgvm`, `gbjuigvm`, `uispvlhi`, `Xsjuf bu podf`) found no earlier reading; we welcome corrections if an earlier reading is known.
+- **Prior-art search.** Searches of the repository, open pull requests, subsequent issues of *The Evening Standard* (March–May 1902), and web/code indices for distinctive cipher tokens (`Dpsefmjb`, `Bxgvm`, `gbjuigvm`, `uispvlhi`, `Xsjuf bu podf`) found no earlier reading; we welcome corrections if an earlier reading is known. Not seen: Jean Palmer, *The Agony Column Codes & Ciphers* (2005), which prints solutions of more than a thousand Victorian newspaper notices.
 
 ## Key recovery and verification
 

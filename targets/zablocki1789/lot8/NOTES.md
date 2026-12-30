@@ -14,11 +14,11 @@ Decryptions were made with `../lot6/decode.py`, key B v4, `../lot7/added-values-
 Abbreviation letters under a number cut letters from the end of the value: a = 1, b = 2, c = 3, d = 4, e = 5. A small curly tail under a number is the letter d (written `_d`).
 
 ## Test
-Same test as lots 6 and 7: French letter 4-grams across group junctions, S and P values of key B v4 only (no added value), against 1,000 shuffled keys. Not pre-registered. All 163 despatches rank 1/1001. The weakest are short texts: 17 May 1785 (159 groups, z = 3.1), the annex of 30 July 1785 (203 groups, z = 4.9) and 20 December 1788 (40 groups, z = 7.1).
+Same test as lots 6 and 7: French letter 4-grams across group junctions, S and P values of key B v4 only (no added value), against 1,000 shuffled keys. Not pre-registered. All 163 despatches rank 1/1001. The weakest are short texts: 20 December 1788 (40 groups, z = 3.1), 17 May 1785 (159 groups, z = 4.9) and the annex of 30 July 1785 (203 groups, z = 7.1).
 
 ## Outside checks
 Blind historical queries (questions only, no deciphered text) were answered from Politische Correspondenz 44–46, Rödenbeck's Tagebuch III, Dohm, Reimann and the Deboli correspondence 1781–1782. Matches with sources independent of Zabłocki, among others:
-- 19 Sept 1780: "on Saturday count Reuss, grand marshal, died aged 69": Heinrich IX Reuss died Saturday 16 Sept 1780, aged 69.
+- 19 Sept 1780: "on Saturday count Reuss, grand marshal, died aged 69": Heinrich IX Reuss died Saturday 16 Sept 1780, aged 69. This sentence stands in clear in the despatch, so it confirms the date and not the key.
 - Nov 1780, on "De la littérature allemande": the phrase the King gave to Heineccius was really by "Eberti"; L. Geiger's edition shows it was by Adolf Ebert. Hertzberg's objection about Thomasius, refused by the King: Rödenbeck III 241–242.
 - Dec 1780: on the first news of Maria Theresa's death the King invited the Prince of Prussia to dinner "on Sunday": the first, premature news reached the King on Saturday 2 Dec (PC 45, 75).
 - 1780: the King angry that Russian troops leave Poland (PC 44, 487, 544); resident Axt neglecting his work and recalled (PC 44, 517–518); Hertzberg's haemorrhage, late Nov (PC 45, 63).

@@ -340,7 +340,7 @@
   ],
   "fraction_read": 0.995,
   "fraction_read_method": "measured",
-  "fraction_read_source": "work/counts.tsv: 799 of 801 code words of the ledger (John, twice, is a hole); book13/decode.py: 41 of 43 in the eight Boston telegrams",
+  "fraction_read_source": "work/counts.tsv: 799 of 801 code words of the ledger (John, twice, is a hole); book13/decode.py: 41 of 43 in the eight Boston telegrams; addition_2026-12-30: beckwith 68 of 70 and gilmore 71 of 71 cipher words (counted apart)",
   "fraction_read_unit": "words",
   "codes_open": {
    "open": 1,
@@ -434,7 +434,7 @@
     }
    },
    {
-    "doc": "beckwith-657765546",
+    "doc": "beckwith-657765546", "reading_review": {"grade": "A", "by": "PR review of #5392 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "68 of 70 words; connected telegram, 2 ink slips"},
     "label": "beckwith-657765546: S. H. Beckwith (for Grant) to A. H. Caldwell (for Meade), 3 Feb 1865 (Bashful 7x9 route)",
     "transcription": "addition_2026-12-30/beckwith/transcription/657765546.txt",
     "decryption": "addition_2026-12-30/beckwith/decryption/657765546.txt",
@@ -448,7 +448,7 @@
     "note": "Method: read with known key (Book No. 2, mssEC 47), with the 7x9 Bashful route recovered from ciphertext as a new part of the key (addition_2026-12-30/beckwith/derive_key.py --check). 68 of 70 cipher words (97.1%) read verbatim; two ink slips (exton for Sexton, fry for fy) counted as holes. Edited clear text printed in OR I/46/2 p. 361."
    },
    {
-    "doc": "gilmore-362-0964",
+    "doc": "gilmore-362-0964", "reading_review": {"grade": "A", "by": "PR review of #5392 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "71 of 71 words; connected telegram"},
     "label": "gilmore-362-0964: E. D. Townsend to Maj. Gen. Q. A. Gillmore, 16 Jun 1865 (Volunteers/plenty 8x8 route)",
     "transcription": "addition_2026-12-30/gilmore/transcription/362-0964.txt",
     "decryption": "addition_2026-12-30/gilmore/decryption/362-0964.txt",

@@ -21,7 +21,7 @@ A worked opening:
 
 - **The paper.** *The Standard* (London), Tuesday 24 December 1889, no. 20,424, page 1, column 2 (no `PERSONAL, &c.` heading printed; placed directly below `AREA BELLE.—` and `BEST wishes...` and above `FOLLY.—`). Native scan archived locally (`3323 x 4449 px`, image `409720715`; URL and SHA-256 hash in `sources.tsv`).
 - **The message** (`reading_1889-12-24.md`): *"AGGIE.—Was it you dear. So sorry but so changed. I have but one sweet vision of you, love, w[h]ich reduced me to liquid happiness, and it is my talisman. Cannot afford this mode of correspondence. With love.—F."*
-- **Prior-art search.** Searches of the repository, open pull requests, subsequent issues of *The Standard* (December 1889–January 1890), and web/code indices for distinctive cipher tokens (`CIIKG`, `vcnkuocp`, `eqttgurqpfgpeg`, `jcrrkpguu`, `nkswkf`) found no earlier reading; we welcome corrections if an earlier reading is known.
+- **Prior-art search.** Searches of the repository, open pull requests, subsequent issues of *The Standard* (December 1889–January 1890), and web/code indices for distinctive cipher tokens (`CIIKG`, `vcnkuocp`, `eqttgurqpfgpeg`, `jcrrkpguu`, `nkswkf`) found no earlier reading; we welcome corrections if an earlier reading is known. Not seen: Jean Palmer, *The Agony Column Codes & Ciphers* (2005), which prints solutions of more than a thousand Victorian newspaper notices.
 
 ## Key recovery and verification
 
