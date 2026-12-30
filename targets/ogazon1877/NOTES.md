@@ -1,6 +1,6 @@
 # ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and seventeen telegrams (catalogue 11497, 11498, 11482, 11484 p. 36 and others)
 
-Status: in progress. Decoded, not read: 308 of 430 cipher words sure (71.6%) in seventeen telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
+Status: in progress. Decoded, not read: 309 of 430 cipher words sure (71.9%) in seventeen telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
 The key itself rests on clear copies of the time. No person has checked the images or the texts.
 
 From issues #4237 and #4252 by Joshua Farrow (warrofua) with Anthropic Claude, and #4348 and #4349 by tox5tox5 with Claude, all of 26 Dec 2026, CC BY 4.0.
@@ -14,7 +14,7 @@ AHSEDENA, Fondo Operaciones Militares, on Memórica México. The scans are linke
 | 11826-107 | exp. XI/481.4/11826, [PDF p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11826.pdf#page=107) | 9 July 1877 | Minister Ogazón to General Tolentino, Tepic | 11497 | 15 of 26 |
 | 11826-108 | the same, p. 108 (answer p. 109) | 9 July 1877 | the same | 11498 | 5 of 9 |
 | 9920-36 | exp. XI/481.4/9920, p. 36 | 26 May 1878 | Mier y Terán, Veracruz, to the Minister | 11484, one of three | 2 of 3 |
-| 12075-9 | exp. XI/481.4/12075, [PDF p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=9) | 18 Jul 1878 | Gen. Francisco Tolentino (Guadalajara, by way of León) to Minister of War (Mexico City) | 11482 | 24 of 27 |
+| 12075-9 | exp. XI/481.4/12075, [PDF p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=9) | 18 Jul 1878 | Gen. Francisco Tolentino (Guadalajara, by way of León) to Minister of War (Mexico City) | 11482 | 25 of 27 |
 | 9920-19 | exp. XI/481.4/9920, [PDF p. 19](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=19) | 21 Apr 1878 | Gen. Francisco Tolentino (Guadalajara) to Minister of War (Mexico City) | 11482 | 10 of 15 |
 | 12075-4 | exp. XI/481.4/12075, [PDF p. 4](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12075.pdf#page=4) | 27 Mar 1878 | Gen. Francisco Tolentino (Guadalajara, by way of León) to Minister of War (Mexico City) | - | 7 of 8 |
 | 11837-14 | exp. XI/481.4/11837, [PDF p. 14](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=14) | 25 Jan 1878 | Luis Mier y Terán (Veracruz) to Minister of War (Mexico City) | - | 50 of 63 |
@@ -29,7 +29,7 @@ AHSEDENA, Fondo Operaciones Militares, on Memórica México. The scans are linke
 | 11772-10 | exp. XI/481.4/11772, [PDF p. 10](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11772.pdf#page=10) | 27 June 1878 | Mauro F. de Córdova, Chilpancingo, to the Minister of War | - | 2 of 7 |
 | 11686-148 | exp. XI/481.4/11686, [PDF p. 148](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=148) | 13 June 1879 | J. A. Flores, Tampico, to the Minister of War | - | 3 of 3, decipherment on the telegram |
 
-12075-9 repeats the telegram of 15 July 1878 (exp. 9920 p. 55, catalogue 11482), which the Minister found "incomprensible". A clerk deciphered it in pencil on 22 July 1878 and left two gaps; it is read from his text (24 of 27 words).
+12075-9 repeats the telegram of 15 July 1878 (exp. 9920 p. 55, catalogue 11482), which the Minister found "incomprensible". A clerk deciphered it in pencil on 22 July 1878 and left two gaps; it is read from his text (24 of 27 words). One word more comes from the first sending (30 December 2026): where the repeat has 3919, a damaged number, the first sending has 3915 (copied by the contributor, issue #4252, and seen on the scan by an AI agent on 30 December 2026), and 3915 is *fuerza* by the key (grade A; the repeat has it twice more, both times deciphered by the clerk). So 25 of 27, and 24 without the first sending.
 The answer to 11826-108 (p. 109, 14 July 1877), with six pencil glosses of the time, is copied in `witness_11826-109.txt` (PR #4265).
 
 Patiño's telegrams of 9 and 10 April 1878 (catalogue 11483) are in [patino1878](../patino1878/NOTES.md), Treviño's of 1878 in [trevino1878b](../trevino1878b/NOTES.md): the same list, other numberings.
@@ -87,12 +87,13 @@ On 29 December 2026 (issue #4954, tox5tox5) a seventeenth telegram was added, 11
 - `5349` (11826-108) - read: 5349; PR #4265 agrees; the contributor's second copy allows 5342
 - `2123` (11826-107) - read: 2123, clear on the scan; the sense wants 3123, *dicte*: a conjecture, a hole
 - `6028`, `50`, `73`, `6935` (11826-108) - read: as here; PR #4265 has 5028, *lo*, 43 and 6938. Seen again on the scan on 26 Dec 2026: 6028, 50, 73 and 6935. With 50 the run is *dejándoles*
+- `3919 / 3915` (12075-9) - read: 3919, as on the form; the first sending has 3915 (exp. 9920 p. 55, line 2, seen on the scan); 3915 is counted
 - `3303 / 961 / 2971` (12075-9) - read: 961, as on the form; the first sending has 2971, by the contributor
 - `177` (9920-36) - read: 177; the note in trevino1878b had 147 or 177; 177 is *me*, which the word needs
 
 ## Remaining gaps
 
-- 122 words known only by place and sense, with a changed figure, or without a value - blocker: workable; each needs a telegram with a clear copy that has the word (*parque*, *tiro*, *pieza*, *gobernador*, *castigar*, *justicia*, *rebelde* ...)
+- 121 words known only by place and sense, with a changed figure, or without a value - blocker: workable; each needs a telegram with a clear copy that has the word (*parque*, *tiro*, *pieza*, *gobernador*, *castigar*, *justicia*, *rebelde* ...)
 - López's telegram of 11 June 1878 (11484, p. 42) and Cuéllar's of 7 February 1878 (exp. 11676 p. 34) - blocker: workable; two more numberings, one short telegram each; the text proposed for Cuéllar is in issue #4252 and is not taken in
 
 ## Escalation
