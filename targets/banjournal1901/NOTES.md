@@ -8,8 +8,9 @@ Not in the catalogue. Le Journal (Paris), personal notices, BnF JOD-220. No imag
 - 21 October 1901, Ban., p. 6: [bpt6k76242270](https://gallica.bnf.fr/ark:/12148/bpt6k76242270/f6.item); 124 signs; 26 of 27 cipher words read (96.3%): read
 - 26 October 1901, B. A. N., p. 8: [bpt6k76242329](https://gallica.bnf.fr/ark:/12148/bpt6k76242329/f8.item); 136 signs; 25 of 29 cipher words read (86.2%): read in part
 - 1 November 1901, Ban., p. 6: [bpt6k7624238s](https://gallica.bnf.fr/ark:/12148/bpt6k7624238s/f6.item); 127 signs; 29 of 30 cipher words read (96.7%): read
+- 22 November 1901, Ban., p. 5: [bpt6k7624259z](https://gallica.bnf.fr/ark:/12148/bpt6k7624259z/f5.item); 82 signs; 17 of 18 cipher words read (94.4%, short-text floor): read
 
-Together 80 of 86 cipher words read (93.0%). Words printed in clear are not counted. Method: key recovered from ciphertext-only.
+Together 97 of 104 cipher words read (93.3%). Words printed in clear are not counted. Method: key recovered from ciphertext-only.
 
 ## The key
 
@@ -17,14 +18,14 @@ One figure or letter for each letter: 1 A, 2 E, 3 I, 0 F; a J, b D, c H, d M, e 
 
 ## Why the key is right
 
-- The same table reads three notices, two of them with one hole each.
+- The same table reads four notices, three of them with one hole each.
 - The table was fixed by 21 October and 1 November; both contain long words (jamais, tendres baisers, confiance).
 
 ## How sure the words are
 
 A word counts as read only when the key gives it exactly. A word with a wrong, missing or extra letter is a hole, also when the meaning is plain; in reading.md it carries square brackets where we put a letter right. Words that the writer cut short are completed by us in round brackets.
 
-A fourth notice of the same writer, 22 November 1901 (bpt6k7624259z), is known from the machine-read text only and is not used here. The three notices stood unread in this project's list of 13 December 2026 (records 9846, 10586 and 10315).
+The contributor added the notice of 22 November 1901 later in the same issue. The first three notices stood unread in this project's list of 13 December 2026 (records 9846, 10586 and 10315).
 
 ## Checked in the review (29 December 2026)
 
@@ -42,6 +43,7 @@ An AI agent compared every sign with the BnF scan and ran the key by script. Dif
 - 21 October 1901: c2jl2ji2dene - blocker: too-short; a wrong, missing or worn sign; the notice was printed once, so nothing can prove the correction
 - 26 October 1901: a2jb3, 2iz2le, o1je, mgil - blocker: too-short; a wrong, missing or worn sign; the notice was printed once, so nothing can prove the correction
 - 1 November 1901: 1bkl2 - blocker: too-short; a wrong, missing or worn sign; the notice was printed once, so nothing can prove the correction
+- 22 November 1901: agy2i (*joles*, we take *jolis*) - blocker: too-short; a wrong sign; the notice was printed once, so nothing can prove the correction
 
 ## Escalation
 

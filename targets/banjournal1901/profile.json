@@ -86,6 +86,33 @@
     "image_quality": "fair",
     "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
    }
+  },
+  {
+   "id": "1901-11-22",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 22 November 1901, Ban., p. 5 (bpt6k7624259z)",
+   "date": "22 November 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 82,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624259z/f5.item",
+    "notes": "Contributor's agent; all signs compared with the scan by an AI agent. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -145,6 +172,12 @@
    "kind": "verification",
    "what": "Key run by script, signs compared with the scan; 80 of 86 words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "A fourth notice with the same key: key run by script, signs compared with the scan; 17 of 18 words; together 97 of 104.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -159,17 +192,17 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9302,
+  "fraction_read": 0.9327,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "80 of 86 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "fraction_read_source": "97 of 104 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
   "verification": [
    "historical consistency"
   ],
   "validation": {
    "date": "2026-12-29",
    "verdict": "too short",
-   "notes": "387 signs, 26 different ones; no test against random text was run."
+   "notes": "469 signs, 26 different ones; no test against random text was run."
   },
   "provenance": "contributed",
   "credits": [
@@ -196,6 +229,11 @@
     "item": "1 November 1901: 1bkl2",
     "blocker": "too-short",
     "detail": "wrong, missing or worn signs in a notice printed once"
+   },
+   {
+    "item": "22 November 1901: agy2i",
+    "blocker": "too-short",
+    "detail": "wrong sign in a notice printed once"
    }
   ],
   "texts": [
@@ -261,6 +299,28 @@
      "note": "Connected French with scattered holes."
     },
     "summary": "A visit to the rue Lafayette without result; details will follow by letter."
+   },
+   {
+    "doc": "1901-11-22",
+    "label": "22 November 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 18,
+    "holes": 1,
+    "read_share": 0.9444,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5003 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "17 of 18 cipher words from the key; connected French. No person has checked it."
+    },
+    "summary": "Thanks for news and a million kisses."
    }
   ]
  }

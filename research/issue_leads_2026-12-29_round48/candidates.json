@@ -1,0 +1,159 @@
+[
+ {
+  "place": "Gothenburg, Sweden",
+  "region": "Scandinavia",
+  "period": "1801-1900",
+  "cls": "C",
+  "seen": "image",
+  "year": 1876,
+  "date": "1876-11-04, 1876-11-17 and 1876-12-07",
+  "title": "Göteborgsposten personal notices headed \"99!\", signed \"80.\", November and December 1876",
+  "correspondents": "Unidentified; \"99\" and \"80.\"",
+  "language": "unknown, probably Swedish",
+  "shelfmark": "Göteborgsposten, Kungliga biblioteket: 1876-11-04, p. 3 (dark-7064829); 1876-11-17, p. 4 (dark-7064819); 1876-12-07, p. 3 (dark-7064800)",
+  "folio_note": "4 Nov: 4.29.5. - 10.21.31. - 1.80.7. - 7.1.6. - Gf. - 1.1.6. - 1.23.5. - 7.3 7. - 3.5.25. - 5.1.9. - 10.78.13. 421.30, 1.1.5. - 10.1.3. - 1.1.6. - 4.1.7. 8.1.9. - å. - 2.5 19. - 7.8.7. - 3.5.19. The two longer notices are in issue #5123.",
+  "status": "No reading known. Groups of three numbers, about 175 in three notices.",
+  "why": "The shape of the groups suggests a book cipher (this is a guess). The signature 80. is also a code number in the notices of Hjalmar and Dea in the same newspaper (deagoteborg1876a, deagoteborg1876b); this is a hint, not a proof.",
+  "importance": 1,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "If it is a book cipher, the book must be found; 4,2,5 stands six times and 7,1,7 five times.",
+  "verify": "The notice of 4 November 1876 was compared with the page by an AI agent and agrees. The two longer notices were not compared.",
+  "links": [
+   {
+    "label": "KB, 1876-11-04",
+    "href": "https://data.kb.se/dark-7064829/part/1/page/3"
+   },
+   {
+    "label": "KB, 1876-11-17",
+    "href": "https://data.kb.se/dark-7064819/part/1/page/4"
+   },
+   {
+    "label": "KB, 1876-12-07",
+    "href": "https://data.kb.se/dark-7064800/part/1/page/3"
+   }
+  ],
+  "source": "Bryce Adams, issue #5123",
+  "prior_art": "29 Dec 2026: the newspaper name and the notice were searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and ww1ciphers were not searched for these notices."
+ },
+ {
+  "place": "Helsingborg, Sweden",
+  "region": "Scandinavia",
+  "period": "1801-1900",
+  "cls": "C",
+  "seen": "image",
+  "year": 1851,
+  "date": "1851-01-04 and 1851-03-29",
+  "title": "Öresundsposten, two notices of the society Broderenigheten in cipher, 1851",
+  "correspondents": "Sällskapet Broderenigheten, Helsingborg, to its members",
+  "language": "unknown, probably Swedish",
+  "shelfmark": "Öresundsposten, Kungliga biblioteket: 1851-01-04, no. 1, p. 4 (dark-15084562); 1851-03-29, no. 21, p. 4 (dark-15084567)",
+  "folio_note": "4 Jan: TAEMOGOLHAECTABEUOAKHAXND6ENTSRMÖKAINMTSÅ. / 29 Mar: ESRÄNOSFNEEPAÖDARTMSMLASVTOSEÄTMUTPOSTLRHTISRKSLA",
+  "status": "No reading known. The contributor tried a list of methods without result (issue #5146); those runs were not repeated here.",
+  "why": "A club cipher that the Swedish press wrote about at the time (Post- och inrikes tidningar, 4 April 1851; Bore, 7 April 1851; reported by the contributor). The notice of 28 December 1850 is only written backwards.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "41 and 49 signs. The letter counts look like Swedish, so a change of letter order is likely. Such short texts can give many false answers: a solution must explain both with one rule.",
+  "verify": "The notice of 4 January 1851 was compared with the page by an AI agent and agrees, with the figure 6. The notice of 29 March was not compared.",
+  "links": [
+   {
+    "label": "KB, 1851-01-04",
+    "href": "https://data.kb.se/dark-15084562/part/1/page/4"
+   },
+   {
+    "label": "KB, 1851-03-29",
+    "href": "https://data.kb.se/dark-15084567/part/1/page/4"
+   }
+  ],
+  "source": "Bryce Adams, issue #5146",
+  "prior_art": "29 Dec 2026: the newspaper name and the notice were searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and ww1ciphers were not searched for these notices."
+ },
+ {
+  "year": 1677,
+  "date": "undated; the volume covers 1675-1677",
+  "title": "BNE Mss/2043, f. 558r-v: a letter in a second cipher, with what seems to be its clear text on ff. 556r-557v",
+  "correspondents": "not established; papers of Cardinal Pascual de Aragón and Pedro Antonio de Aragón",
+  "place": "unknown",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1651-1700",
+  "shelfmark": "BNE Mss/2043 (olim G. 85), f. 558r-v; clear text ff. 556r-557v; BDH bdh0000042925",
+  "folio_note": "one leaf, two sides",
+  "cls": "C",
+  "status": "Not worked. Not the cipher S1 of targets/aragon1676. The clear text was matched by its opening only.",
+  "why": "The pair could give the key of a second cipher of this volume; the contributor counts six pieces in other ciphers.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 2,
+  "verify": "Compare the whole of ff. 556r-557v with the length and the signs of f. 558r-v.",
+  "links": [
+   {
+    "label": "BNE viewer",
+    "href": "https://bnedigital.bne.es/bd/es/viewer?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae&page=561"
+   }
+  ],
+  "seen": "catalogue",
+  "source": "Carlos Ortega (coforfe), issue #5195 (CC BY 4.0)",
+  "prior_art": "Not searched for this leaf.",
+  "score_note": "The clear text may stand beside it; not compared in full."
+ },
+ {
+  "year": 1908,
+  "date": "9 January 1908",
+  "title": "C. in Nuevo Mundo, 9 January 1908, p. 30: twelve cipher groups, then \"conseguiremos. Siempre—C.\"",
+  "correspondents": "not known",
+  "place": "Madrid (magazine)",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1901-1950",
+  "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 9 January 1908, p. 30",
+  "folio_note": "Ermnñ arsizi foimr biproz dujra rsrmn iarllo, rñdzj pndll ñnllz ipjiz llimi conseguiremos. Siempre—C.",
+  "cls": "C",
+  "status": "Not opened by the keys of C. (1907) or Radamés, nor by the simple keys the finder tried.",
+  "why": "The same page of this magazine carried two other ciphers that are now deciphered (targets/nuevomundo1907, targets/nuevomundo1908).",
+  "importance": 1,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Short text; one notice.",
+  "verify": "Look for more notices of the same writer in Nuevo Mundo, 1907 to 1909.",
+  "links": [
+   {
+    "label": "Nuevo Mundo (Madrid), 9 January 1908, p. 30",
+    "href": "https://hemerotecadigital.bne.es/hd/es/viewer?id=532fc843-2a2c-45f0-9e38-78c030341561&page=30"
+   }
+  ],
+  "seen": "image",
+  "source": "Carlos Ortega (coforfe), issue #5199 (CC BY 4.0)",
+  "prior_art": "29 Dec 2026: catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and print were not searched."
+ },
+ {
+  "year": 1908,
+  "date": "23 January 1908",
+  "title": "Unsigned notice in Nuevo Mundo, 23 January 1908, p. 30: fifteen cipher groups",
+  "correspondents": "not known",
+  "place": "Madrid (magazine)",
+  "language": "Spanish (presumed)",
+  "region": "Spain",
+  "period": "1901-1950",
+  "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 23 January 1908, p. 30",
+  "folio_note": "Rñpnr oadsi orpru jrerg izaü(?) zqdñn izifo nozdñ dydñl ldzrd zirñs orñnd llmra jpion xdtuc.",
+  "cls": "C",
+  "status": "Not opened by the keys of C. (1907) or Radamés, nor by the simple keys the finder tried. The last letter of izaü may be ü or ñ.",
+  "why": "The same page of this magazine carried two other ciphers that are now deciphered (targets/nuevomundo1907, targets/nuevomundo1908).",
+  "importance": 1,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Short text; one notice.",
+  "verify": "Look for more notices of the same writer in Nuevo Mundo, 1907 to 1909.",
+  "links": [
+   {
+    "label": "Nuevo Mundo (Madrid), 23 January 1908, p. 30",
+    "href": "https://hemerotecadigital.bne.es/hd/es/viewer?id=f1bfdede-d348-4c2b-af0e-d7f4eeeb4654&page=30"
+   }
+  ],
+  "seen": "image",
+  "source": "Carlos Ortega (coforfe), issue #5199 (CC BY 4.0)",
+  "prior_art": "29 Dec 2026: catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and print were not searched."
+ }
+]

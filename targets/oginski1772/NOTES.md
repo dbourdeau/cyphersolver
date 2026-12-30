@@ -1,10 +1,12 @@
 # oginski1772: Ogiński's cipher despatches from Vienna, 1772-1774 (AGAD Zbiór Popielów 317)
 
-Status: read in part (French p.l.r. series, block s70R only; written up 5 Dec 2026, round 11; the Polish series stays not read: the three letters under 55% - s163R, s164R, s208R - were filed as not read in round 6)
+Status: read in part, open avenues (Polish letters No 5 and No 6 of 1772, issue #5193; French block s70R; 29 December 2026)
 
 AGAD Warsaw, Zbiór Popielów 1/12/0/-/317, "Zbiór samych cyffer iuż decyfrowanych listów do korrespondencyi z JW. Ogińskim Posłem Polskim w Wiedniu należących", 1772-1774. A bound folio book of 323 scans: the cipher texts of the Polish envoy's despatches from Vienna in the First Partition years, with pasted slips lying over one another.
 
-Result plainly: on the Polish series one of eight held-out letters (T3-1, s165R) meets the pre-registered bar and seven miss it or fail a control; on the French series one of four held-out blocks (s70R) passes. No letter is read to the project's read bar; the only passage that builds sentences is s70R (grade B, read in part).
+**Two whole Polish letters (29 Dec 2026, issue #5193, Krzysztof Atlasiewicz).** No 5 of 23 May 1772 and No 6 of 10 June 1772 now give connected Polish with the cabinet's card. No 5: 666 of 714 cipher words (93.3%); No 6: 452 of 480 (94.2%). The limit for "read" is 95%. With the French block s70R (302 of 385, a machine lower limit) the counted texts stand at 1420 of 1579 (89.9%). See "Two whole letters" below. What follows is the state of 5 Dec 2026.
+
+Result plainly, as of 5 Dec 2026: on the Polish series one of eight held-out letters (T3-1, s165R) meets the pre-registered bar and seven miss it or fail a control; on the French series one of four held-out blocks (s70R) passes. No letter is read to the project's read bar; the only passage that builds sentences is s70R (grade B, read in part).
 **Held-out result: 1 of 8 letters passes (T3-1, 78/107 = 72.9%). Seven fail.** Outcome method of the target: key recovered from ciphertext-only (the French p.l.r. key, KEY_FR_v1; the ZbPop 453 word list was a disclosed crib on training data, so whether the key counts as ciphertext-only is for the paper's reviewers); the Polish series keeps read after matching with key from external sources (the cabinet's own key card, ZbPop 454). Extent: the Polish text does not read (class "not read" for it since 4 Dec 2026): no Polish letter has a reading that builds sentences at the bar. The French block s70R is read in part (5 Dec 2026). No read share has been measured (fraction_read "unknown"; the 0.729 filed before was T3-1's judge share on 107 groups).
 
 **French p.l.r. series (plr/, added 5 Dec 2026): 1 of 4 held-out blocks passes.** A key recovered from the ciphertext (KEY_FR_v1, frozen before the test) reads s70R (No 32, Vienne 8 Août 1772) at 112/120 = 93.3% strict with J rank 1 at both seeds. s76L (79.2%) fails J; s98R (59.2%) and s289L (61.7%) fail. Details in the section "French p.l.r. series: key recovered (plr/)" below.
@@ -14,7 +16,19 @@ Result plainly: on the Polish series one of eight held-out letters (T3-1, s165R)
 - It fits the Polish series of the book ("Prześwietne Ministerium", p.l.m.), 1772 and 1774. It does not fit the French "p.l.r." series (letters to the King); that key was not found in ZbPop 445-454.
 - Held-out result of record (blind AI judge, strict): **1 of 8 held-out letters passes**: TEST3 letter T3-1 (scan 165R) 78/107 = 72.9%, controls rank 1 in all four runs. The other seven fail: five under the 65% line, T3-2 on its ciphertext-shuffle control, T3-3 a French-series letter (table below).
 - No person has checked the transcription, the key or the reading (HUMAN_CHECK.md). Brice Dudout has independently checked part of the key card (below).
-- The envoy: Michał Kazimierz Ogiński (the hetman) is ruled out (a Bar confederate émigré in 1771-76). Andrzej Ignacy Ogiński (1740-1787) is our inference, not a sourced fact. No source naming him envoy at Vienna in 1772-74 has been found (a short web search on 4 Dec 2026 found none). The book's title gives only "JW. Ogińskim Posłem Polskim w Wiedniu".
+- The envoy: Michał Kazimierz Ogiński (the hetman) is ruled out (a Bar confederate émigré in 1771-76). Andrzej Ignacy Ogiński (1740-1787) was our inference; issue #5193 names a source: Zofia Zielińska's article in the Polski Słownik Biograficzny has him in Vienna from mid-February to December 1772 (we did not open the article). In No 6 the writer calls the Grand Hetman of Lithuania his kinsman. The book's title gives only "JW. Ogińskim Posłem Polskim w Wiedniu".
+
+## Two whole letters: No 5 and No 6 (29 December 2026)
+Contributed by Krzysztof Atlasiewicz (issue #5193, CC BY 4.0), made with an AI model from the AGAD scans, with our key and the context known. Doubtful figures were settled with the sense in view, so it is not a blind test. The held-out figures below stay as they were.
+
+- **Files.** transcription/TX_no5_s164R-s167L.txt and TX_no6_s167R-s168R.txt (the author's), key/key_v5.tsv with KEY_V5_CHANGES.tsv, code/decode_letters.py (ours), reading/decode_no5.tsv and decode_no6.tsv, reading_no*.txt, translation_no*.txt, word_table_no*.tsv, replay.py.
+- **Counts.** 2,876 groups, 254 nulls, and every other group has a value. 
+- **Words.** No 5: 666 of 714; No 6: 452 of 480; together 1118 of 1194 (93.6%). Clear words and figures are left out; się counts as the card's sią; y and i are taken together, as are capitals and accents. A word is a hole when any letter differs from the groups, a case ending included (Króla eight times in No 5), or when it stands in brackets. (The review of the issue had 675 of 725 and 439 of 465; that count left out a cipher clause at the head of No 6 and took the ordinals 1o to 11mo as words.)
+- **Strokes.** A stroke under the last digit cuts one letter from the end, like the letters a, b, c of the card.
+- **Key.** 459-465 are wsza to wszy. On the second copy of card N. 54 we saw był 1015-1016, byłem 1017 and 1019, byle 1020, całość 1021, całować 1022, cechy 1023, cel 1024, cena 1025, cera 1026, ch 1029, chce 1030, chęć 1031, choć 1036, choćby 1037, chociaż 1039, chod 1040, choroba 1041, chorąży 1042, chować 1043, chwila 1046, chyba 1047, chybić 1049. The author had set the first ones from the sense before looking at the card. 1797 rożnie and 1572 naście come from the letters alone.
+- **Order of the sheets.** On scan 165 the left sheet is marked 2 and the right one 3, in the same hand, and the text runs on: "annexa, w których / są wyrażone zamysły". So the held-out text T3-1 belongs to No 5 of 23 May 1772 and not to No 17 of 9 September. We looked at the five scans 164 to 168.
+- **To whom.** The author reads "J.W.O.S.K." at the foot of both letters and takes it as Jacek Ogrodzki, Grand Secretary of the Crown, named at the same place on No 10 and No 11. We saw J.W.O.S.K. on scans 165 and 166; No 10 and No 11 were not opened. No 5 was received on 6 June (seen on scan 164); our notes had 26 June.
+- **Words left over.** Names of continents and provinces (Afryka, Ameryka, Azia, Transilwania) stand between sentences. The author takes them as nulls; the reading keeps them in ( ).
 
 ## System (key/key_v1_RULES.md, from the card's "Obserwacye", 454 scan 13)
 Letters 44-129, syllables 200-505, words 900-2044, numbers 2400-2462, punctuation 2463-2471, months 2511-2537, days 2624-2631, places 4125-4255, persons 5112-5400, and an Ogiński-only list 540-576. Nulls: any group containing the digit 8, and the fixed ranges 1-43, 130-199, 506-539, 577-899, 2045-2399, 2472-2510, 2538-2623, 2632-4124 and 4256-5111. A letter a, b, c under a group cuts 1, 2, 3 letters from the end. Strokes before a group cut letters from the start (rule coded, strokes not applied in our transcriptions).
@@ -27,7 +41,7 @@ Letters 44-129, syllables 200-505, words 900-2044, numbers 2400-2462, punctuatio
 | TEST2 C | s163R No 4 | 12 May 1772 | v2 | 67/109 = 61.5% | 59/109 = 54.1% | 1 / 1 | fail |
 | TEST2 D | s164R No 5to | 23 May 1772 | v2 | 48/107 = 44.9% | 44/107 = 41.1% | 1 / 1 | fail |
 | TEST2 E | s208R No 8 | 25 May 1774 | v2 | 60/109 = 55.0% | 42/109 = 38.5% | 1 / 7 | fail |
-| TEST3 T3-1 | s165R (sheet "3" of No 17) | 9 Sep 1772 | v3 | 69/107 = 64.5% | 78/107 = 72.9% (72.4% without punctuation) | 1 / 1 | **pass** |
+| TEST3 T3-1 | s165R (sheet 3 of No 5) | 23 May 1772 (filed as 9 Sep until 29 Dec 2026) | v3 | 69/107 = 64.5% | 78/107 = 72.9% (72.4% without punctuation) | 1 / 1 | **pass** |
 | TEST3 T3-2 | s167R No 6 | 10 Jun 1772 | v3 | 76/108 = 70.4% | 78/108 = 72.2% (70.9% without punctuation) | 1 / 6 | fail (control) |
 | TEST3 T3-3 | s285R No 7 p.l.r. | 25 May 1774 | v3 | 0/28 | 0/28 | 5001 / 5001 | fail (French series) |
 
@@ -39,7 +53,7 @@ Pooled figures are shown only for disclosure, not as a result: TEST2 judge 145/3
 3. key_v3 made 58 changes: 46 from a full-size re-read of key page h15 (36 existing entries raised from P to S, 23 of them with a value change, and 10 codes added; corrected 4 Dec 2026 from "42 ... 25 value changes" after the second audit, counted from key/KEY_V3_CHANGES.tsv: 46 + 11 + 1 = 58); 11 promotions from P to S from repeated secured use in letters already seen, including the TEST2 letters (punctuation 2463-2466, Krol, który, [p]rzy, [p]rawo, Warszawa, Kaunitz, Austrya); and 1 from an external key title (Berlin). The 11 promotions are exposed to the spent letters. TEST3 used only unseen letters.
 4. TEST2 deviation: the selection rule named s164R as "No 17", but the top layer is a slip of No 5to. That slip was used.
 5. TEST3 deviations (prereg/SELECTION_TEST3*.md, stamped before transcription):
-   - T3-1: the visible top layer on s165R is a continuation sheet marked "3" pasted over No 17's first page. That sheet was transcribed.
+   - T3-1: the visible top layer on s165R is a continuation sheet marked "3" pasted over No 17's first page. That sheet was transcribed. (29 Dec 2026: it is sheet 3 of No 5 of 23 May 1772, not part of No 17.)
    - T3-2: the selected 26 Aug letter had 0 visible groups. It was replaced by the slip No 6 on the same scan. The other reading of the rule, s177R No 16, was not used. This was my choice.
 6. T3-3 pre-registration gap: the rule did not restrict the 1774 pick to the Polish series, so it drew a French p.l.r. letter that the Polish key cannot fit. The misfit was noted before the letter was opened, and the letter was kept and reported.
 7. The transcriber knew the key throughout and recognised repeated formulae (e.g. the "Prześwietne Ministerium" opening on s208R). There is no blind second transcription. The judges saw only decoded values.
@@ -53,7 +67,7 @@ Pooled figures are shown only for disclosure, not as a result: TEST2 judge 145/3
 - Second copy: as he pointed out, a second copy of card N. 54 follows the Psarski Spa key in ZbPop 454, at pencil folios 31, 32, 33 and 35 (list positions hash 28-31, i.e. scans 27-30; his image numbers are one off from the list positions). Its Obserwacye repeat the null rules and add "Cyfra kończy się na liczbie 5327". Notes: key/pages/COPY2_NOTES.md.
 - key_v4 (key/key_v4.tsv, md5 bc1c53b1ef5359d3e43293e54995e6b8, frozen and stamped 2026-12-03T22:31:07Z) uses the second copy where the first copy was torn or doubtful. 71 changes (key/KEY_V4_CHANGES.tsv): 38 value changes (mostly torn first letters restored on h17, e.g. [p]rzez -> przez, and 1161 "eh" -> "ego", 1307 iałowity -> iadowity, 1775 ? -> Pułk, 1792 [?]yrada -> retyrada, 2026 zęby -> żeby, 1790 [ra]da -> Rada) and 33 status changes. Status counts: v3 S 1256 / P 358 / N 38; v4 S 1325 / P 296 / N 31; total 1652.
 - KEY.tsv stays key_v3, the key of the TEST3 figure of record; key_v4 is the current best key. Secondary re-decode only: results/secondary_v4/SECONDARY_v4.md (6 groups in T3-1 and T3-2 change value; no new judge).
-- Still open: copy 2 entries 995-1132 (folios 31-32) not yet compared entry by entry; folio 34 not seen; the 5327 end rule versus copy 1's persons list to 5400.
+- Still open: copy 2 entries 1050-1132 (folios 31-32) not yet compared entry by entry (995-1049 done 29 Dec 2026, key_v5); folio 34 not seen; the 5327 end rule versus copy 1's persons list to 5400.
 
 ## Independent audit of PR #1228 (4 Dec 2026): read share and class
 
@@ -82,6 +96,18 @@ as filed; control J was not rerun (it needs the Wolne Lektury corpus, not in the
   with the class "not read"; the key stays matched (method unchanged).
 
 ## Transcription doubts
+
+Whole letters (29 Dec 2026):
+
+- 2005, 2004, 2403 (No 5 sheet 4) and 2027 (No 6 sheet 3) - read: as 205 bo, 204 bi, 243 cze, 227 ci; checked: image, decode, transcription; the zero is clear on the scans, so a slip of the clerk; holes in the count
+- 373 (No 5 sheet 1 line 12, No 6 sheet 2 line 13) - read: as 473 za; checked: image, decode, transcription; the 3 is clear on both scans, a slip of the clerk; holes in the count
+- 1137 with a stroke (s165R line 27) - read: as 1147, będzie; checked: image, decode, transcription; 1137 stands on the scan; a hole in the count
+- 429 (No 6 sheet 1 line 6) - read: 429 szę; checked: image, decode, transcription; the author had 425 sza for rozszarpania, but the scan has a clear 9, as in our first transcription; put back to 429, and the word is a hole
+- 452 267 79 (No 6 sheet 2 line 18) - read: [wexel]; checked: image, decode, transcription; the figures stand so on the scan (we-gę-l); a guess of the author
+- 1324 followed by 2 (No 6 sheet 1 line 20) - read: iest; checked: image, decode, transcription; the 2 stands apart after a full stop on the scan, perhaps meant to cut two letters
+- 11 other figures where the author departs from our first transcriptions (list in issue #5193) - read: as the author; checked: image, decode, transcription; ten looked at on the scans and right (335, 124, 1515, 5161, 189, 365, 1151, 732, 3542, 435); 183 or 143 is a null either way
+
+First transcriptions:
 
 Added 4 Dec 2026 (audit of PR #1228, S2). README Conventions, "Doubtful signs are checked, not carried (20 Nov 2026)".
 Count of groups carrying a `?` mark in each whole transcription file, by script (clear words in `{}` and line labels left
@@ -125,16 +151,18 @@ groups.
 The s70R lines come from `plr/reading/READING_s70R.md` (the adjudication was made by an AI reader on the crops at full scale; no person checked the images).
 
 ## Remaining gaps
-- Polish series: no reading that builds sentences, so no read share (fraction_read "unknown"); 7 of 8 held-out Polish and French letters fail - blocker: open-codes; a blind second transcription of T3-1 and T3-2, key_v4 on fresh held-out letters, then a reading counted by words, are all workable
-- French p.l.r. series (scans ~4-158, 285-294), blocks s76L, s98R and s289L fail their gate and are not read - blocker: open-codes; a second key round on training scans is workable
-- French p.l.r. series, unvalued codes: person codes 6007, 6031, 6133 and words 2221, 2223 - blocker: open-codes; no context narrows them yet, and the values supplied from history were removed before the freeze
-- French p.l.r. series, an outside key (the cabinet's French cipher card) is not located in ZbPop 445-454 - blocker: no-key-material; the ZbPop 453 and 454 French tables were checked at full size on seven scans only
-- s70R reading: 13 transcription doubts settled on the image by an AI reader, one open (c06 L2 "841?"); the order of the slip and the lower sheet is uncertain - blocker: open-codes; a second reader or a person with the images
-- Polish key: key_v4 has 296 P and 31 N entries; the second copy (folios 31-35) covers the torn fold and 1133-1350, and 995-1132 and places 4125-4255 are not yet compared - blocker: open-codes
-- The contemporary clear copies implied by the unit title are not located - blocker: needs-physical-access; an archive search outside the scans (AKP, Czartoryski Library, RGADA)
-- No person has checked anything; image login test not done - blocker: open-codes; a person with the AGAD images can do it
-- Hand B (1774) digits are often doubtful: 14 `?` on s208R and 17 on s285R (Transcription doubts) - blocker: open-codes; a second reader
-- Control J needs the Wolne Lektury corpus, which is not in the repository (`code/README.md`), so the one Polish pass (T3-1) cannot be rerun from the repository alone - blocker: open-codes; a licence check before committing it, or a move to a corpus in `lang/`
+- No 5 and No 6 of 1772: the bracketed places and the words in { } - blocker: workable; a second look at the scans; [k...], [wexel], [oddalą], [Czemuż?] and the stretch before "Mimo to" are not settled
+- No 5 and No 6: four groups with a zero too many (2005, 2004, 2027, 2403), three with one wrong digit (373 twice, 1137), and 429 for 425 - blocker: workable; seen on the scans: the clerk wrote them so; a clear copy or a second cipher copy could confirm the words
+- No 5 and No 6: the doubtful groups were looked at on the scans; the other lines were not compared one by one - blocker: workable; AGAD scans are public
+- Polish series: the other letters of 1772 and all of 1774 have no reading; key_v5 has not been tested on fresh letters - blocker: workable; the same key card
+- Polish key: 1797 rożnie and 1572 naście not looked at again on the card; entries 1050-1132 and places 4125-4255 of the second copy not compared - blocker: workable; ZbPop 454 scans 27-30
+- Hand B (1774) digits are often doubtful: 14 `?` on s208R and 17 on s285R - blocker: workable; a second reader
+- French p.l.r. series, blocks s76L, s98R and s289L fail their test and have no reading - blocker: workable; a second key round on training scans
+- French p.l.r. series: person codes 6007, 6031, 6133 and words 2221, 2223 have no value - blocker: workable; more of the series
+- s70R: one group open (c06 L2 "841?"); the order of the slip and the lower sheet is uncertain - blocker: workable; a second reader
+- The cabinet's French cipher card is not located in ZbPop 445-454 - blocker: no-key-material; the ZbPop 453 and 454 French tables were checked at full size on seven scans only
+- The clear copies of the time that the unit title implies are not located - blocker: needs-physical-access; AKP, Czartoryski Library, RGADA
+- No person has checked the readings or the images (an AI model graded them) - blocker: workable; a reader of Polish with the scans
 
 ## Escalation
 - [x] siblings: the key cards ZbPop 444-454 were opened, 453 and 454 checked at full size; the other leaves of the book were sampled as held-out and training blocks, and no DECODE record for the book was found in the public search
@@ -142,7 +170,7 @@ The s70R lines come from `plr/reading/READING_s70R.md` (the adjudication was mad
 - [x] known-keys: the Spa and Petersburg keys tried on the 1774 block; ZbPop 445, 448, 450, 452, 453 and 454 tried or searched for the French series, none fits (plr/PRIOR_ART.md row 1)
 - [x] print: PRIOR_ART.md and plr/PRIOR_ART.md searched the IH PAN editions, the Bajer edition (announced, not found published) and the web; Tomokiyo's and Lasry's pages gave no hit for this code; an RCIN search gave a bot check, and RGADA, HHStA and the Czartoryski catalogue were not checked
 - [x] key-rebuild: KEY_FR_v1 (1,088 codes) recovered from training scans of the French series and frozen before the test; key_v3 and key_v4 rebuilt from the Polish key card
-- [n/a] retry: the French key was frozen and tested once, so a retry with an extended key on the same blocks would not be a test; it waits for new held-out blocks
+- [x] retry: key_v5 applied to No 5 and No 6 of the Polish series as whole letters (29 Dec 2026); the French key was tested once and waits for new held-out blocks
 
 ## Files
 transcription/ (frozen transcriptions; freezes and timestamp tokens in timestamps/), key/ (KEY.tsv = key_v3; earlier versions, change lists, key-page transcriptions and notes), code/ (decoder, control, scorer; portable/ re-runs TEST3), results/ (ledgers, controls, fit tests), judge/round1-3 (packets and judge outputs), prereg/, reading/READING_T3-1.md, PRIOR_ART.md, IMAGE_ACCESS.md, RUN_RECORD.tsv, profile.json.

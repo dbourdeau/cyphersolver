@@ -41,7 +41,7 @@ In **10 of the 82 body words**, the unedited output of `key.tsv` differs from th
 
 Six of the ten slips involve American Morse dot-only characters (`p = .....`, `h = ....`, `s = ...`, `r = . ..`): dropping one dot turns `p` into `h` three times and `h` into `s` once, while omitting the internal space turns `r` into `s` twice (both in `xshmlqfn`).
 
-Four additional words carry harmless spelling or word-division slips and are not bracketed as holes:
+Four more words have an odd spelling or a missing space. The first three stand in `reading.md` as the key gives them, and only the space is added in the fourth, so they are not holes:
 
 - `qllmddon` → `assurred` (*assured*, doubled *r*, p. 1 l. 1)
 - `yoxkfy` → `geting` (*getting*, single *t*, p. 1 l. 2)
@@ -54,26 +54,36 @@ Four additional words carry harmless spelling or word-division slips and are not
 
 1. **Decoder check:** `python targets/young1871/decode.py --check` reproduces `decryption.txt` byte-for-byte from `transcription.txt` and `key.tsv`. Mapped tokens: **338 / 341 body letters (99.1%)**; letters matching intended English verbatim (counting the 12 letter errors/insertions/omissions above, excl. period spelling *brethern* and spacing *inthe*): **329 / 341 (96.5%)**.
 2. **Lexicon control (10,000 random 23-letter bijections against `lang/lexicons/en.json.gz`):** The real key hits **66 / 82 words (80.5%)** (note that the early-modern lexicon omits modern *have* ×3 and *assassinate*), compared with null mean `3.25`, sd `2.55`, max `18` (**`z = +24.61`**, `0 / 10,000 >= real`).
-3. **Zero-crib CSP null:** `0 / 1,000` shuffled-ciphertext trials of the four-word system admit any solution.
+3. **Word-pattern null:** `0 / 1,000` shuffled-ciphertext trials of the four-word system admit any solution.
 4. **Repository validation (`docs/_validate.py young1871`):** See the recorded result in `profile.json` (`outcome.validation`).
+
+## Transcription doubts
+
+The letters were transcribed by the contributor's AI agent. The library does not allow automatic access, so the maintainers did not open the scan again.
+
+- `omodyofjp` (p. 3 l. 8) - read: `[emergency]`; checked: enlarged image (contributor), decode; the glyph is clearly `m`, not `e`, so the slip is in the telegram.
+- `xshmlqfn` (p. 1 l. 5, p. 3 l. 4) and `xdshil` (p. 1 l. 5) - read: `[thousand]`, `[troops]`; checked: enlarged image (contributor), decode; `s` is left without a value.
+- The other six slips (`jqd`, `rqzokq`, `qfhxrkfy`, `jkxh`, `doqnh`, `aha`) - read: `[Can]`, `have [a]`, `[anything]`, `[city]`, `[ready]`, `[for]`; checked: enlarged image (contributor), decode; to be compared with the sheets again.
 
 ## Remaining gaps
 
 - **Ten words with a slip** - blocker: workable; compare the letters again on the sheet. All 82 body words are understood in full context, with 10 words carrying the single-letter telegraph/encipherment slips tabulated above (leaving strict word-level `read_share = 72 / 82 = 0.878`, below the 0.95 bar for `class: "read"` unless telegraph slips are exempted by maintainers).
 - **15 September 1872 sibling key** - blocker: workable; read online on 21 Dec 2026 for the key, its full table is not copied here; needed only to confirm the full 26-letter table (including unused `c, t, v` and whether `s` is a telegraph slip or a secondary substitute for `h`).
-- **Second reader:** As noted in the catalogue, this transcription is a single AI-assisted pass from the scans and awaits independent human/second-reader review (`reading_review` is intentionally omitted in `profile.json`).
+- **Second reader** - blocker: workable; as noted in the catalogue, this transcription is a single AI-assisted pass from the scans and awaits a second reader with the scans. An AI reader for the maintainers graded the sense of the text (PR #5082) without the scans.
 
 ## Escalation
 
 - [x] siblings: the telegram of 15 September 1872 has the same key.
 - [x] known-keys: `wells1871` uses another alphabet.
-- [ ] print: *Mormonism and American Politics* (Columbia University Press) is said in issue #4647 to print part of the text; not checked.
+- [x] clear-pages: the verso of sheet 2 has only an endorsement; no clear copy is in the folder's four frames.
+- [x] print: web searches of 29 Dec 2026 for the words of the telegram found no print. *Mormonism and American Politics* (Columbia University Press), said in issue #4647 to print part of the text, and John A. Peterson's lecture of 2016 (its PDF answers 404) could not be opened; both stay on the list below.
+- [x] key-rebuild: 22 letters recovered; c, t and v do not occur.
 - [ ] retry: the ten words, from the sheet.
 
 ## Open avenues
 
 - Copy the full table of the 1872 telegram and test whether *s* is a second sign for *h*.
-- Look up the print named in issue #4647.
+- Look up the book named in issue #4647 and the 2016 lecture in a library.
 
 ## Historical context
 
@@ -82,6 +92,7 @@ In December 1871, Brigham Young was wintering in St George, Utah, while facing f
 Sources consulted:
 - Church History Library catalogue record `f9cfbec2-f355-4ac4-9d8c-d52676d1517c` (`CR 1234 1`, box 73, folder 34; adjacent items include Young's telegram of 12 Dec 1871 about bail and letter of 15 Dec 1871 on his return).
 - Wikipedia, *Clinton v. Englebrecht* and *James B. McKean*.
+- *Saints*, vol. 2, ch. 27 (seen 29 Dec 2026): return on 26 December 1871, arrest about 2 January 1872, bail refused, house arrest, Supreme Court ruling of April 1872.
 
 ## Disclosure
 
