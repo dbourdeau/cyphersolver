@@ -63,6 +63,8 @@ This measures whether the table fits. It is not the reading count: "leter" and "
 | longest run of such groups | 18 |
 | agreement of A and B | 232 of 236 positions = 0.9831 |
 
+**Added after the fact, not part of the hashed criterion:** `scripts/all_assignments.py` tries all 9! = 362,880 assignments of the nine letters to the nine figures on the same transcription B. The table of musty1864 gives 58 of 67; the next best, with l and m exchanged, gives 55 of 67 (0.8209); no other assignment reaches 55. l and m are the weakest pair: swapping them changes 9 of the 67 groups (5 different words: leter/meter, me/le, should, from, will) and lowers the count by 3. The predicted result above (200 random draws, best 0.4776) stands as written.
+
 The criterion is met. The groups not in web2 are tel (2), leter (3), answerd, wating, plese and nt. "tel", "leter" and
 "bin" also occur in the plain text of these letters, in the same hand. Computed after the freeze, and without effect
 on the verdict: transcription A gives 0.8696 against 0.4928; B with 3 for the open 8 gives 0.8806 against 0.4925; B
@@ -179,6 +181,7 @@ and its vetting of 3 November 2026 note no decipherment.
 - `key.tsv`: the nine values, copied from `targets/musty1864/key.tsv`; the third column concerns Musty's letters.
 - `transcription_mcintosh1864.tsv`: every group, with both transcriptions; `settled` is the frozen transcription B, doubt marks kept. `[x?]` doubtful, `[a|b]` two forms possible, `[#]` struck or blotted. `reading` gives the usual spelling in square brackets. `basis`: agreed, form (settled on form) or open. `checked_on_image` "yes": also shown to the form-only judge.
 - `decryption_mcintosh1864.txt`: `key.tsv` applied to `settled`, doubt marks dropped, the open group shown as `[nt/it]`.
+- `scripts/all_assignments.py`: added after the fact; tries all 362,880 assignments of the nine letters, run from this folder with `python scripts/all_assignments.py TRANSCRIPTION-B.txt` (about 7 seconds).
 - `scripts/count_strict.py`: the strict reading count, run from this folder with `python scripts/count_strict.py`.
 - `CRITERE.md`, `CRITERE.hash.txt`, `GEL.hash.txt`, `TRANSCRIPTION-B.txt`, `mesure.py`: the criterion fixed and hashed before the measurement, the hash of the frozen second transcription, that transcription, and the script that gives the dictionary-word share (58 of 67); a reviewer can rerun the measurement from them.
 - `profile.json`: the cipher profile.
