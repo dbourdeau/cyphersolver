@@ -4,7 +4,7 @@ The cipher passage, scans s98-s99. Text by Krzysztof Atlasiewicz, with an AI mod
 
 Plain words are given letter by letter by the figures (accents aside; i, j and y count as one). {Braces}: the figures give other letters, usually another ending. [Square brackets]: supplied or doubtful letters, or a word with a figure that the scan leaves open, [99] an unread figure, [a-b] syllables that do not join. [..] a gap; each gap that stands alone counts as one word. All these are holes. Groups of 800 and above are nulls.
 
-**184 of 249 words exact (73.9%).**
+**183 of 249 words exact (73.5%).**
 
 ## Text
 
@@ -12,7 +12,7 @@ Odpowiedź Dworu {Wiedeńskiego} stanęła iuż w Petersbur[gu], {ktorą} Xiąż
 
 *page break*
 
-Patrz teraz[?], Jaśnie Wielmożny Wać Pan {Dobrodziey}, iak wszystkich sposobow zażywa Moskwa do zakończenia swey planty, co zda mi się [w-s-p-te-c-z-ni], kiedy Xiąże {Kaunitz} z Krolową Węgierską {unikaią} wszelkiey okazyi do {woyny}; z Francyą się nie {znoszą}, co wszystko iest nieszczęściem {naszym}. Wymowił się przede mną poseł francuski, kiedy mu reprezentacye czyniłem {na} bezczynność Dworu {Wiedeńskiego}, że {tey} zimy zapewne co nowego wypadnie, ktory [sic] całą tę machinę odmie[ni] negocyacyi. Ja, przyznam się, negocyacyi, kiedy [726] iego pisać mogę, że nie widzę nic y w przyszły czas pociesznego. Piękne są obietnice zawsze, ale [399] potencya {unika} {woyny}, a ztąd poki {przyiaźń} Wiedniu z Francyą, [r-li-ne-m], będzie [116] nam [107], niczego [..] się {spodziewać} nie trzeba [od?] {woyny} tych dwoch {potencyi}, y dopiero to, że na {zmętnym} naylepszy [..] ryb bywa połow.
+Patrz teraz[?], Jaśnie Wielmożny Wać Pan {Dobrodziey}, iak wszystkich sposobow zażywa Moskwa do zakończenia swey planty, co zda mi się [w-s-p-te-c-z-ni], kiedy Xiąże {Kaunitz} z Krolową Węgierską {unikaią} wszelkiey okazyi do {woyny}; z Francyą się nie {znoszą}, co wszystko iest nieszczęściem {naszym}. Wymowił się przede mną poseł francuski, kiedy mu reprezentacye czyniłem {na} bezczynność Dworu {Wiedeńskiego}, że {tey} zimy zapewne co nowego wypadnie, ktory [sic] całą tę machinę odmie[ni] negocyacyi. Ja, przyznam się, negocyacyi, kiedy [726] iego pisać mogę, że nie widzę nic y w przyszły czas pociesznego. Piękne są obietnice zawsze, ale [399] potencya {unika} {woyny}, a ztąd poki {przyiaźń} Wiedniu z [Francyą?], [r-li-ne-m], będzie [116] nam [107], niczego [..] się {spodziewać} nie trzeba [od?] {woyny} tych dwoch {potencyi}, y dopiero to, że na {zmętnym} naylepszy [..] ryb bywa połow.
 
 ## End
 

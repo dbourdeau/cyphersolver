@@ -8,9 +8,9 @@ Nos. 19 and 23 are read in part since 29 December 2026. Krzysztof Atlasiewicz, w
 
 | Dispatch | State | Words | Holes | Exact | Share | Before |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| No. 19 (4690) | read in part | 249 | 65 | 184 | 73.9% | 67.4% |
-| No. 23 (4691) | read in part | 749 | 211 | 538 | 71.8% | 62.5% |
-| Combined | | 998 | 276 | 722 | 72.3% | 63.8% |
+| No. 19 (4690) | read in part | 249 | 66 | 183 | 73.5% | 67.4% |
+| No. 23 (4691) | read in part | 749 | 212 | 537 | 71.7% | 62.5% |
+| Combined | | 998 | 278 | 720 | 72.1% | 63.8% |
 
 A word is exact when the figures give every letter. Endings that the key does not give (*Turek* written as *Turka*), supplied and doubtful words, words with a figure that the scan leaves open, unread figures and every word that rests on a guessed value are holes. The twelve places where [..] stands alone and words are missing count as one word and one hole each. Until the scan check they were left out, and the count was 718 of 986. Many of them are only endings, so the sense is clearer than the number.
 
@@ -20,11 +20,13 @@ What is new, and how sure it is:
 - **The second hand (s127-s130) writes a looped 0 that looks like 8.** Most groups taken for 488 are 480 (*li*). In this hand 7 starts without a hook and 4 with one, so 475 and 445, 34 and 37 can be told apart.
 - **Scan check, 29 December 2026.** An AI agent of the review compared all 195 corrections with the public scans (`scan_check.tsv`). 184 of the 195 places have the corrected figure on the scan. In 11 the ink is written over, blotted or cut and allows another figure. In no place does the scan clearly have the first figure where a correction belongs; the correction of s129.19 had been put at the wrong 489 of its line, and the first 489 stands. At the first look, with the figures masked, 174 of 195 agreed exactly; the others were enlarged. The agent knew the corrected text from earlier work, so this is not a fully blind check.
 - **What the check changed.** The unclear figures have a ? in the transcription. They make holes of *że* (714?), *zaczyna* (710?) and *naprawi* (796?); the other eight stand in words that were holes already. Two more figures were corrected: s128.08 has 34, not 37 (*do* is now a hole), and s129.19 ends 337, not 334. With 489 back in its place *pozwoleniem* is exact.
-- **Not compared in full:** the figures that nobody corrected. Three of them looked doubtful in passing: 326 in s129.02 (perhaps 726), 469 in s130.12 (perhaps 769) and 484 in s129.24 (perhaps 493).
+- **Second scan check: every figure.** The same agent then wrote down all lines of the seven pages from the scans and compared the lists by script; differences were enlarged. `scan_check_holes.tsv` lists the 652 uncorrected figures that stand in words which are holes: 645 are the same, 6 are different and 1 is unclear. In all other words the figures agree. Corrected: s129.05 and s129.14 have 782, not 702; s129.26 has 457, not 437, which gives *potakuie mi*; s130.10 has no 24, so *Francya* is not there; s130.12 has 769, not 469; s130.19 has 242, not 272. Unclear: s99.21, 24 or 34. The three doubts noted before are settled: 326 in s129.02 and 484 in s129.24 stand, 469 in s130.12 is 769.
+- **782 is not Xiąże.** *Jego Mść Pan* 782 stands twice in No. 23 (s129.05, s129.14). *Xiąże* is 702, and 782 has no value. The same words *Jego Mść Pan* 782 stand in No. 21 (s109.04-05: *co Jego Mść Pan* 782 *postrzeże zawsze*), in a passage that the period clear copy leaves out. It is probably the name or title of one person. The prince of the earlier text rested on a copying error.
+- **Francya or Berlin (s99.21).** With 34 = *be* the figures give *z Berlinem*: as long as the friendship of Vienna with Berlin lasts. With 24 = *francya* they leave *r-li-ne-m* over. The sense favours 34, the shape is closer to 24, so *Francyą* is now a hole.
 - **687 = Petersbur(g)-, 16 = Carow-** and 13 more values come from the period decipherments of Nos. 20 and 21 (`keys/system_B_v2.tsv` gives the source of each value). The others rest on Nos. 19 and 23 alone.
 - **Guessed values** (the contributor's list in issue #5157, checked against the files). 505 *teraz* (s99.01, s127.14, s127.22, s129.25, s130.02), 502 *taki* (s128.23) and 104 *nas* (s128.31): every use is a hole. The other *teraz* (s126.02, s127.01, s127.23, s128.04) are 663, a value of the frozen table, and count.
-- **222 has two values.** It stands four times, all in No. 23. *ob* in s128.17-18 (*observationis*), s128.18 (*obroty*) and s129.23 (*obiaśnienie*, which runs on to s129.24): three words that support each other. *mieć* in s127.14 rests on the sense of one sentence there and is a hole, although Nos. 20 and 21 gave that value to the frozen table.
-- **Coverage:** 592 of 604 groups in No. 19 and 1816 of 1870 in No. 23 have a value, nulls left out. 45 different numbers have none, 37 of them seen once; 11 more groups are unclear on the scan. 518 stands three times in No. 23 and once in No. 21.
+- **222 has two values.** It stands four times, all in No. 23. *ob* in s128.17-18 (*observationis*), s128.18 (*obroty*) and s129.23 (*obiaśnienie*, which runs on to s129.24): three words that support each other. *mieć* in s127.14 rests on the sense of one sentence there and is a hole, although No. 21 gave that value to the frozen table.
+- **Coverage:** 591 of 604 groups in No. 19 and 1812 of 1869 in No. 23 have a value, nulls left out. 47 different numbers have none, 38 of them seen once; 12 more groups are unclear on the scan. 518 stands three times in No. 23 and once in No. 21.
 - **Not blind.** Krzysztof Atlasiewicz made the corrections with the sense in view. No person has checked the figures or the texts. The contributor says so too, and plans to ask historians, but had not yet written to anyone about these two letters (issue #5157, 29 December 2026).
 - **Weak passages:** s98.04-05 and s98.16-18 in No. 19; in No. 23 s127.07-11, s129 from *za pozwoleniem* on, and the end of s130, which does not build sentences.
 
@@ -120,11 +122,11 @@ All marked numeric doubts and changes of figure segmentation are indexed in the 
 The locations below belong to the first transcription. Where issue #5157 decides a doubt, `corrections_5157.tsv` gives the figure now used.
 
 - 689/684 (s98.03.13) - read: 684 (first {689|684}?); checked: image, decode, transcription; the independent image pass allows 684, and the scan check sees 684.
-- 209/309 (s99.24) - read: 309 in the reconciled transcript; checked: image, decode, transcription; the independent pass gives 209. Neither result makes the connective unequivocal. Not part of the scan check.
+- 209/309 (s99.24) - read: 309 in the reconciled transcript; checked: image, decode, transcription; the independent pass gives 209. The scan check sees 309.
 - 508/588/500 (s127.22 and s127.28) - read: {508|588}?; checked: image, decode, transcription; the independent pass gives 500. The scan check sees 500 in both lines.
-- 340/370 and 445/475 (s127.30) - read: 340 and 445 in the reconciled transcript; checked: image, decode, transcription; the independent pass gives 370 and 475 in the compared positions. The scan check sees 475.
+- 340/370 and 445/475 (s127.30) - read: 340 and 445 in the reconciled transcript; checked: image, decode, transcription; the independent pass gives 370 and 475 in the compared positions. The scan check sees 340 and 475.
 - 556 (s128.08) - read: 556 in the reconciled transcript; checked: image, decode, transcription; the independent pass splits the ink into two groups. The scan check sees 34, 55 and a struck 6. The clause stays open.
-- 686 and following figure (s130.06) - read: separate groups in the reconciled transcript; checked: image, decode, transcription; the independent pass joins a disputed sequence as 6864. The clause stays fragmentary.
+- 686 and following figure (s130.06) - read: separate groups in the reconciled transcript; checked: image, decode, transcription; the independent pass joins a disputed sequence as 6864. The scan check sees 68 and 67. The clause stays fragmentary.
 - 711/771 (s102.07.06 and s102.16.01) - read: 771; checked: image, decode, transcription; reread shows sloping sevens and the clear copy supplies *Konfederacya* or its inflection.
 - 714/716 (s112.04.11) - read: {714|716}?; checked: image, decode, transcription; heavily corrected final digit, with a same-reader reread and no independent ruling for this position.
 
@@ -149,9 +151,13 @@ The doubt register records the retained forms, alternatives and checks. The inde
 
 ## Remaining gaps
 
-- Nos. 19 and 23, the 45 numbers with no value (99, 90, 167, 399, 452, 518, 657, 794 and others; most are seen once), endings that the key does not give, and the close of No. 23 - blocker: no-key-material. Settling these values needs a period key sheet or another same-key cipher and clear-text pair. The available October alignments leave them open.
-- No. 19, the precise role of the Muscovite envoy and the wording of the Vienna proposals, and No. 23, the fragmentary mediation clauses and unsized gaps - blocker: no-key-material. A contemporary decipherment or a parallel copy of the same passages is needed to fix the wording and the extent of the unsized gaps. The current replays allow competing readings.
-- Nos. 19 and 23, eleven corrected figures that are written over, blotted or cut on the paper (marked unclear in `scan_check.tsv`), and the doubts of the register that no correction touches, including the end of No. 23 - blocker: needs-physical-access. The public scans were enlarged at the eleven places and do not settle them; the figures that no correction touches were not all enlarged. Inspection of the Łódź originals or a better photograph is needed.
+All figures of Nos. 19 and 23 were compared with the public scans, so no hole is left that a second look at the scans could close.
+
+- Numbers with no value: 47 different ones (99, 90, 167, 399, 452, 518, 657, 782, 794 and others; 38 are seen once), in 44 words or broken passages - blocker: open-codes. The figures are clear on the scans. No held key and neither October letter gives a value.
+- Words in the clerk's own form: 158 words in braces, and most of the words with supplied letters - blocker: no-key-material. The figures are clear and their values known, but they give a stem or another ending. The text supplies the form; only a period decipherment can show that it is right.
+- Guessed values (505, 502, 104, and 222 for *mieć*) and other doubtful words - blocker: no-key-material. The figures are clear.
+- The twelve places marked [..], the role of the Muscovite envoy and the Vienna proposals in No. 19, and the broken clauses of No. 23, including its close - blocker: no-key-material. A contemporary decipherment or a parallel copy of the same passages is needed.
+- Twelve unclear figures (eleven in `scan_check.tsv`, s99.21 in `scan_check_holes.tsv`) - blocker: needs-physical-access. They are written over, blotted, cut or badly shaped, and enlarging the public scans does not settle them.
 - Crib No. 21, last six cipher lines on s117 - blocker: no-key-material. A continuation of the period decipherment or a parallel copy of the postscript is needed to align these lines. The surviving clear witness ends before them.
 
 ## Escalation
@@ -161,7 +167,7 @@ The doubt register records the retained forms, alternatives and checks. The inde
 - [x] known-keys — The Wessel sweep tried the published Polish and French Ogiński keys on the opening figures. The System A reverse test also failed to recover connected Polish. [Historical and key checks](witnesses/skeptic/history.md) · [Control results](witnesses/controls.txt)
 - [x] print — Checked the two scanned books, the available part of Konopczyński's monograph and bibliographic leads. [Prior work](#prior-work)
 - [x] key-rebuild — Rebuilt the October table separately and recorded two later values with October support. [Rebuild audit](witnesses/skeptic/summary.md) · [Post-freeze values](keys/POST-FREEZE.tsv)
-- [x] retry — Done on 29 December 2026 from issue #5157: figures compared again with the scans, 45 new values, nulls, new texts and a new count. The same day all 195 corrections were compared with the public scans, and the words were counted again.
+- [x] retry — Done on 29 December 2026 from issue #5157: figures compared again with the scans, 45 new values, nulls, new texts and a new count. The same day all 195 corrections were compared with the public scans, and the words were counted again. Then all other figures were compared too (`scan_check_holes.tsv`): six more corrected, one unclear.
 
 ## Credits of 29 December 2026
 

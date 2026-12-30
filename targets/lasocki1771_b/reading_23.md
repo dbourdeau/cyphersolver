@@ -4,7 +4,7 @@ The cipher passage, scans s126-s130. Text by Krzysztof Atlasiewicz, with an AI m
 
 Plain words are given letter by letter by the figures (accents aside; i, j and y count as one). {Braces}: the figures give other letters, usually another ending. [Square brackets]: supplied or doubtful letters, or a word with a figure that the scan leaves open, [99] an unread figure, [a-b] syllables that do not join. [..] a gap; each gap that stands alone counts as one word. All these are holes. Groups of 800 and above are nulls.
 
-**538 of 749 words exact (71.8%).**
+**537 of 749 words exact (71.7%).**
 
 ## Text
 
@@ -22,13 +22,13 @@ moiey wyciągał, żeby na mnie ten {urząd} był włożony, bo tak w nieszczę�
 
 {Porta} iuż [..]czyna żałować, że Anglią odr[z]uciła od medyacyi, a Dwor Wiedeński, nie dowierz[aiąc] {zupełnie} {Krolowi} {Pruskiemu}, straciwszy {zaufanie}, [282] potwierdza y zdaie się {wstrzymywać} propozycye do pokoiu moskiewskie. Moskwa corpus obserwationis na obroty {Dworu} {Wiedeńskiego} ma postawić, z [..] [755 525] woysk[iem], do czego zdaie się, że Krol Pruski przyłącza się, kiedy z na[?] samą Moskwę trudno by było y {przeciw} Niemcom, y przeciw Turk[om] trzymać {woysko}. Taki[?] iest stan {teraznieyszych} {rzeczy}, a w sercu rada by Moskwa zakończyć tę {woynę}. We {wszystkich} dworach, {czyniących} [fo?] negocyacyi teraznieyszego traktatu pokoiu, nic o Polszcze nie mowi się. Generalność zdaie się rownie zapominać, a Turcy wszelką nieszczęśliwość {teraznieyszey} [woyny?] na [104: nas? Polakow?] składaią. O, to te piękne okoliczności zagrzewać powinni Jaśnie {Wielmożnego} Wać {Pana} {Dobrodzieia}, abyś szczerze, {iaśniey} {y} mocn[iey] to proponował {Generalności}.
 
-{Y} że Jego Mść [..] Pan Xiąże do tego czas[u] wkłada operacye {woienne} na papierze, a w is[?]mi[?]cie {woysko} bez p[ł]acy {zostaie}, iak mi wyrażasz, Jaśnie Wielmożny Wać Pan {Dobrodziey}, [no-we-lo?] cale skąpe bardzo {proiekta}. [955 558-że-li] pieniędzmi chce nas {wspierać}, ale to ostatnie musi nastąpić. Nieodezwanie się, Jaśnie Wać Pan {Dobrodziey}, do {posła} {francuskiego} wie[?], że z {nieukontentowania} pochodzi, iż Jego Mść [..] Pan Xiąże y {inni} da[wni?] tutay y mimo niego traktowali {interessa} z {Generalnością} bez dołożenia się {tym}. Jaśnie Wielmożny Wać [Pan], co się [134] nie [naprawi], kiedy w swey {delikatności} trwać będzie [s-z-co] za pozwoleniem [pan-s-pan-m wy dla za-m-z? na 337] Francya, że my iey [558-e], ona nas szuka. Postrzega[m] poseł francuski y daie mi do {zrozumienia} z {daleka}, że na {wdzięczności} {Generalności} y Jaśnie {Wielmożnego} Wać {Dobrodzieia} za obiaśnienie [169] zawiodł się. Negocyacyi [493-r-z-że] teraz[?], Jaśnie Wać Wielmożny Pan {Dobrodziey}, {iak} ia tu [90] co popierać po[...] w [127] zawsze; poseł francuski {wszystkie} sentymenta iego [249-się 657 y 738] wiązanie do {Francyi}, lecz znam, że politycznie, bo mi nieraz to powtorzył, że naylepsi, Wać Pan, przyiaciele, y ktor[ymi] się zaszczycasz, mniey {ważą} w {Generalności}, kiedy osoby {iego} [464: honor-?]u {utrzymywać} y [705 763]ści {przekładać} nie mogą. {Się} [wa-sa-to 179 ktory] ostatnią razą wyraził, kiedy mo[im?] {interessach} {mowił}; ia to kręciłem, iak mogłem, {zwalaiąc} na [450] winę, ale mi reszt[y]
+{Y} że Jego Mść [..] Pan [782] do tego czas[u] wkłada operacye {woienne} na papierze, a w is[?]mi[?]cie {woysko} bez p[ł]acy {zostaie}, iak mi wyrażasz, Jaśnie Wielmożny Wać Pan {Dobrodziey}, [no-we-lo?] cale skąpe bardzo {proiekta}. [955 558-że-li] pieniędzmi chce nas {wspierać}, ale to ostatnie musi nastąpić. Nieodezwanie się, Jaśnie Wać Pan {Dobrodziey}, do {posła} {francuskiego} wie[?], że z {nieukontentowania} pochodzi, iż Jego Mść [..] Pan [782] y {inni} da[wni?] tutay y mimo niego traktowali {interessa} z {Generalnością} bez dołożenia się {tym}. Jaśnie Wielmożny Wać [Pan], co się [134] nie [naprawi], kiedy w swey {delikatności} trwać będzie [s-z-co] za pozwoleniem [pan-s-pan-m wy dla za-m-z? na 337] Francya, że my iey [558-e], ona nas szuka. Postrzega[m] poseł francuski y daie mi do {zrozumienia} z {daleka}, że na {wdzięczności} {Generalności} y Jaśnie {Wielmożnego} Wać {Dobrodzieia} za obiaśnienie [169] zawiodł się. Negocyacyi [493-r-z-że] teraz[?], Jaśnie Wać Wielmożny Pan {Dobrodziey}, {iak} ia tu [90] co popierać potakuie mi w [127] zawsze; poseł francuski {wszystkie} sentymenta iego [249-się 657 y 738] wiązanie do {Francyi}, lecz znam, że politycznie, bo mi nieraz to powtorzył, że naylepsi, Wać Pan, przyiaciele, y ktor[ymi] się zaszczycasz, mniey {ważą} w {Generalności}, kiedy osoby {iego} [464: honor-?]u {utrzymywać} y [705 763]ści {przekładać} nie mogą. {Się} [wa-sa-to 179 ktory] ostatnią razą wyraził, kiedy mo[im?] {interessach} {mowił}; ia to kręciłem, iak mogłem, {zwalaiąc} na [450] winę, ale mi reszt[y]
 
 *page break*
 
 śmiechem swym dał do {zrozumienia}, [?] pozor [132] teraz[?]. Te {wszystkie} {okoliczności} martwić mię nie[ustannie] musz[ą].
 
-{Uważyć} możesz, Jaśnie Wielmożny Wać Pan {Dobrodziey}, kto [..] osłodzić w mocy iest iego, kiedy delikat[n]ą s[pra]wa na stronę odrzuciwszy, [..] tak zacznie [s-z-czy-544], iak mu obowiązek {wielkiego} {ministra}, {dystyngowanego} {obywatela} w [657 dy-k-to] Francya będzie. Nie pisałbym tak szczerze {wszystkiego}, kiedybym nie był s[łu]gą y przyiacielem {Pańskim}, {dozgonny}, {żebym} miał co sobie na {potym} {wyrzucać}, żem szczerze nie kładał {wszystkiego}. Y nie iest teraznieyszego wieku [553-ch-lo-dzi], co podchlebnemi radami y nadskakiwaniami skar[bo]we {Pańskie} expek[ta?] [end: nulls and unread groups].
+{Uważyć} możesz, Jaśnie Wielmożny Wać Pan {Dobrodziey}, kto [..] osłodzić w mocy iest iego, kiedy delikat[n]ą s[pra]wa na stronę odrzuciwszy, [..] tak zacznie [s-z-czy-544], iak mu obowiązek {wielkiego} {ministra}, {dystyngowanego} {obywatela} w [657 dy-k-to] będzie. Nie pisałbym tak szczerze {wszystkiego}, kiedybym nie był s[łu]gą y przyiacielem {Pańskim}, {dozgonny}, {żebym} miał co sobie na {potym} {wyrzucać}, żem szczerze nie kładał {wszystkiego}. Y nie iest teraznieyszego wieku [553-ch-lo-dzi], co podchlebnemi radami y nadskakiwaniami skar[bo]we {Pańskie} respek[ta?] [end: nulls and unread groups].
 
 ## End
 
@@ -142,10 +142,10 @@ moiey wyciągał, żeby na mnie ten {urząd} był włożony, bo tak w nieszczę�
 | isterdys | ministra |
 | tyngwowanegooby | dystyngowanego |
 | watolaw#dy | obywatela |
-| ysstkiegokie | wszystkiego |
+| wszysst#ego | wszystkiego |
 | s#doz | Pańskim |
 | ebybymmia | żebym |
 | ywyr | potym |
 | ucaczem | wyrzucać |
 | ysstkiigoiegoyni | wszystkiego |
-| s#eka | Pańskie |
+| pans#e | Pańskie |

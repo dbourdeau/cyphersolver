@@ -32,7 +32,7 @@
     "by": "llm from images",
     "source": "Public digital facsimiles of archive unit 6537284, linked in witnesses/frames.tsv.",
     "image_quality": "fair",
-    "notes": "Reconciled image passes with a separate blind check of three lines per cipher frame. s128–s129 come from a later collation. Distinct count uses legible numeric types only. The 195 places corrected from issue #5157 were compared with the public scans on 29 December 2026 (scan_check.tsv)."
+    "notes": "Reconciled image passes with a separate blind check of three lines per cipher frame. s128–s129 come from a later collation. Distinct count uses legible numeric types only. The 195 places corrected from issue #5157 were compared with the public scans on 29 December 2026 (scan_check.tsv), then all other figures (scan_check_holes.tsv)."
    }
   },
   {
@@ -54,8 +54,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 1896,
-    "distinct": 253,
+    "tokens": 1895,
+    "distinct": 254,
     "unit": "code groups",
     "measured": true,
     "file": "transcription_23.txt"
@@ -64,7 +64,7 @@
     "by": "llm from images",
     "source": "Public digital facsimiles of archive unit 6537284, linked in witnesses/frames.tsv.",
     "image_quality": "fair",
-    "notes": "Reconciled image passes with a separate blind check of three lines per cipher frame. s128–s129 come from a later collation. Distinct count uses legible numeric types only. The 195 places corrected from issue #5157 were compared with the public scans on 29 December 2026 (scan_check.tsv)."
+    "notes": "Reconciled image passes with a separate blind check of three lines per cipher frame. s128–s129 come from a later collation. Distinct count uses legible numeric types only. The 195 places corrected from issue #5157 were compared with the public scans on 29 December 2026 (scan_check.tsv), then all other figures (scan_check_holes.tsv)."
    }
   }
  ],
@@ -188,51 +188,19 @@
   {
    "date": "2026-12-29",
    "kind": "verification",
-   "what": "All 195 corrected figures compared with the public scans, first with the figures masked: 184 confirmed, 11 unclear, none with the first figure (scan_check.tsv). One misplaced correction and two more figures put right. Guessed values (505, 502, 104 and 222 = mieć) marked after the contributor's answer on issue #5157. New count with the twelve gaps: 722 of 998 words exact.",
+   "what": "All 195 corrected figures compared with the public scans, first with the figures masked: 184 confirmed, 11 unclear, none with the first figure (scan_check.tsv). One misplaced correction and two more figures put right. Guessed values (505, 502, 104 and 222 = mieć) marked after the contributor's answer on issue #5157. New count with the twelve gaps: 722 of 998 words exact at that point.",
    "result": "worked"
   },
   {
    "date": "2026-12-29",
    "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 2408 tokens, 210 types, pl-1790 order 4: reading -2.291 per letter; random keys -3.434 (z 10.1); key annealed onto shuffled ciphertext best -2.602 (mean -2.615, z 34.2); annealer on the real text -2.481. Verdict: pass.",
+   "what": "All other figures of Nos. 19 and 23 compared with the public scans. Of the 652 uncorrected figures in words that are holes, 645 are the same, 6 different and 1 unclear (scan_check_holes.tsv). The six were corrected. New count: 720 of 998 words exact.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2403 tokens, 209 types, pl-1790 order 4: reading -2.279 per letter; random keys -3.435 (z 11.9); key annealed onto shuffled ciphertext best -2.607 (mean -2.621, z 28.6); annealer on the real text -2.447. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-12-29",
-   "model": "pl-1790",
-   "file": "validation.tsv",
-   "tokens": 2408,
-   "types": 210,
-   "tokens_per_type": 11.47,
-   "score": -2.291,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -3.434,
-     "sd": 0.113,
-     "max": -3.195,
-     "z": 10.1,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.615,
-     "sd": 0.009,
-     "max": -2.602,
-     "z": 34.2,
-     "p": 0.1429
-    }
-   },
-   "power": -2.481,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.291; polyphony 0.0; 66 unread tokens left out; annealer on the real text from random keys reached -2.481"
-  },
+  "validation": {"date": "2026-12-29", "model": "pl-1790", "file": "validation.tsv", "tokens": 2403, "types": 209, "tokens_per_type": 11.5, "score": -2.279, "nulls": {"random keys": {"n": 200, "mean": -3.435, "sd": 0.097, "max": -3.224, "z": 11.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.621, "sd": 0.012, "max": -2.607, "z": 28.6, "p": 0.1429}}, "power": -2.447, "verdict": "pass", "notes": "claimed per-occurrence score -2.279; polyphony 0.0; 70 unread tokens left out; annealer on the real text from random keys reached -2.447"},
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
@@ -248,15 +216,11 @@
    "keys/system_B.tsv",
    "keys/POST-FREEZE.tsv"
   ],
-  "verification": [
-   "contemporary decipherment",
-   "matched control",
-   "statistical test"
-  ],
-  "fraction_read": 0.7234,
+  "verification": ["contemporary decipherment", "matched control", "statistical test"],
+  "fraction_read": 0.7214,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "184 of 249 words exact in reading_19.md and 538 of 749 in reading_23.md. Endings that the key does not give, supplied and doubtful words, words with a figure that the scan leaves open and unread figures are holes; each of the twelve gaps [..] counts as one word and one hole.",
+  "fraction_read_source": "183 of 249 words exact in reading_19.md and 537 of 749 in reading_23.md. Endings that the key does not give, supplied and doubtful words, words with a figure that the scan leaves open and unread figures are holes; each of the twelve gaps [..] counts as one word and one hole.",
   "texts": [
    {
     "doc": "4690",
@@ -268,14 +232,14 @@
     "state": "read in part",
     "language": "pl",
     "cipher_words": 249,
-    "holes": 65,
-    "read_share": 0.739,
+    "holes": 66,
+    "read_share": 0.7349,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #5157 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "184 of 249 words exact. Most sentences build; two clauses are broken (s98.04-05, s98.16-18). No person has checked it."
+     "note": "183 of 249 words exact. Most sentences build; two clauses are broken (s98.04-05, s98.16-18). No person has checked it."
     },
     "summary": "The answer of Vienna has reached Petersburg; Kaunitz and the Queen of Hungary avoid war, and France stays outside. Lasocki sees nothing comforting."
    },
@@ -289,14 +253,14 @@
     "state": "read in part",
     "language": "pl",
     "cipher_words": 749,
-    "holes": 211,
-    "read_share": 0.7183,
+    "holes": 212,
+    "read_share": 0.717,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #5157 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "538 of 749 words exact. B for s126-s128. The end of s129 and s130 is C: a chain of words. No person has checked it."
+     "note": "537 of 749 words exact. B for s126-s128. The end of s129 and s130 is C: a chain of words. No person has checked it."
     },
     "summary": "Peace may come this winter and Poland may be forgotten. Lasocki asks for instructions and speaks of the French envoy."
    }
@@ -343,19 +307,24 @@
   ],
   "gaps": [
    {
-    "item": "Nos. 19 and 23, 45 numbers with no value, most of them seen once, endings that the key does not give, and the close of No. 23",
-    "blocker": "no-key-material",
-    "detail": "Settling these values needs a period key sheet or another same-key cipher and clear-text pair."
+    "item": "Nos. 19 and 23, 47 numbers with no value, 38 of them seen once",
+    "blocker": "open-codes",
+    "detail": "The figures are clear on the scans. No held key and neither October letter gives a value."
    },
    {
-    "item": "No. 19, the precise role of the Muscovite envoy and the wording of the Vienna proposals, and No. 23, the fragmentary mediation clauses and unsized gaps",
+    "item": "Nos. 19 and 23, words that the clerk wrote as a stem or with another ending, and guessed values (505, 502, 104, 222 for mieć)",
     "blocker": "no-key-material",
-    "detail": "A contemporary decipherment or a parallel copy of the same passages is needed to fix the wording and the extent of the unsized gaps. The current replays allow competing readings."
+    "detail": "All figures compared with the scans. Only a period decipherment can show the intended forms."
    },
    {
-    "item": "Nos. 19 and 23, eleven corrected figures that are written over, blotted or cut on the paper, and other disputed digits, including the end of No. 23",
+    "item": "Nos. 19 and 23, the twelve gaps and the broken passages, including the close of No. 23",
+    "blocker": "no-key-material",
+    "detail": "A contemporary decipherment or a parallel copy of the same passages is needed."
+   },
+   {
+    "item": "Nos. 19 and 23, twelve unclear figures",
     "blocker": "needs-physical-access",
-    "detail": "The public scans were enlarged at the eleven places and do not settle them (scan_check.tsv). Inspection of the Łódź originals or a better photograph is needed."
+    "detail": "Written over, blotted, cut or badly shaped; the public scans were enlarged and do not settle them (scan_check.tsv, scan_check_holes.tsv)."
    },
    {
     "item": "Crib No. 21, last six cipher lines on s117",
