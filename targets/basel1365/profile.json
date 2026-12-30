@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "basel1365",
+ "title": "Otto von Passau's Alphabetum Kaldeorum ownership inscription in Basel, UB, F II 25, f. 121r (c. 1362-1385)",
+ "documents": [
+  {
+   "id": "f121r",
+   "read": "read",
+   "shelfmark": "Basel, Universitätsbibliothek, F II 25, f. 121r",
+   "year": 1365,
+   "date": "c. 1362-1385 (ownership entry in codex dated 1 Feb 1342)",
+   "country": "Switzerland",
+   "route": "Basel Franciscan Convent (Barfüsserkloster)",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Late 19th-century decipherment note by Basel chief librarian Ludwig Sieber on front flyleaf V1v ('Iste liber est fratrs Ottonis de Patavia'); cipher uses the 14th-century Alphabetum Kaldeorum (Duke Rudolf IV of Austria cipher, Bischoff 1981 Type 62)."
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "e-codices / Universitätsbibliothek Basel open IIIF facsimile (ubb-F-II-0025_0121r.jp2, 2000 x 2938 px).",
+    "image_quality": "good",
+    "notes": "3x and 5x contrast-enhanced grayscale crops of the two-line ownership inscription at the bottom right of f. 121r; 34 cipher signs across 7 space-delimited words (15 distinct sign tokens = 14 base letters plus capital O_BAR)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "14th-century Alphabetum Kaldeorum (Duke Rudolf IV of Austria cipher, Bischoff 1981 Type 62): monoalphabetic substitution of Latin letters by reassigned and modified Gothic glyphs, with 14 base Latin letters (15 tokens including capital O_BAR for I) attested across 34 signs.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "Zero contradictions across all 34 signs; capital O_BAR and minuscule O both represent i."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Autograph note by Basel chief librarian Ludwig Sieber (1833-1891) on front flyleaf V1v of Basel, UB, F II 25, and the Universitätsbibliothek Basel / e-codices catalogue description (ubb-F-II-0025): 'Iste liber est fratr[i]s Ottonis / de Patavia'.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "No person has compared this reading against the images. Andrew Beling directed the work; AI agents inspected the open e-codices facsimiles of f. 121r and flyleaf V1v, transcribed all 34 cipher signs, extracted the 15-sign Alphabetum Kaldeorum key table, documented the diplomatic spellings 'fratrs' and 'pateuia', built the decoder, replay adapter, and statistical control, and prepared the package.",
+  "tools": [
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "replay.py (this folder)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 34 invented/reassigned glyphs across 7 space-delimited words on Basel, UB, F II 25, f. 121r from 3x and 5x crops of the open e-codices scan, noting the omitted i in 'fratrs' and the open-topped U (e) slip in 'pateuia'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Matched all 15 sign tokens (14 base letters plus capital O_BAR = I) against the 14th-century Alphabetum Kaldeorum (Bischoff Type 62) and Ludwig Sieber's flyleaf reading on V1v with zero contradictions.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Tested the 14-class key across all 34 signs against 2,000 random monoalphabetic bijections in control.py: repo lang/lm (la) spaced score -2.4506 vs random mean -6.2454, sd 0.8294 (z = +4.58, p = 0.0005, 0/2,000 beat it; continuous z = +1.95, p = 0.0310); standalone disjoint classical Latin bigram fallback spaced z = +3.44, p = 0.0005 (0/2,000).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Verified exact mechanical replay across all 7 words (34/34 signs = 100.0%, 0 unmarked differences) with decode.py --check and docs/_replay.py --check.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Ownership inscription already read by Basel chief librarian Ludwig Sieber on flyleaf V1v and printed in the e-codices catalogue ('Iste liber est fratr[i]s Ottonis de Patavia'); here re-transcribed sign by sign from the high-resolution image, mapped to the 14th-century Alphabetum Kaldeorum key table (15 tokens, 34/34 signs = 100.0%), and verified mechanically and statistically (z = +4.58, p = 0.0005), documenting the exact scribal spellings 'fratrs' and 'pateuia'.",
+  "key_evidence": "All 34 signs decode cleanly via the 14th-century Alphabetum Kaldeorum (Duke Rudolf IV cipher, Bischoff Type 62) with 0 contradictions, reproduce the historically attested ownership inscription of Franciscan lector Otto von Passau (active in Basel c. 1362-1386), and beat all 2,000 random 14-letter bijections in control.py (z = +4.58, p = 0.0005).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "All 7 words (34 of 34 cipher signs = 100.0%) reproduce mechanically in the scribe's own orthography ('Iste liber est fratrs Ottonis de Pateuia').",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Known 14th-century Alphabetum Kaldeorum inscription (34 signs, 14 base classes, prior reading on flyleaf V1v). In control.py against 2,000 random 14-letter bijections: repo lang/lm (la) spaced score -2.4506 vs random mean -6.2454, sd 0.8294 (z = +4.58, p = 0.0005, 0/2,000 beat it; continuous z = +1.95); standalone disjoint classical Latin bigram fallback spaced z = +3.44, p = 0.0005 (0/2,000)."
+  },
+  "provenance": "contributed",
+  "first_break": false,
+  "credits": [
+   {
+    "who": "bischoff",
+    "role": "prior solution",
+    "covers": "f. 121r ownership inscription",
+    "note": "Basel chief librarian Ludwig Sieber (1833-1891) deciphered the 7-word inscription in his autograph note on flyleaf V1v ('Iste liber est fratrs Ottonis de Patavia'), subsequently recorded in the Universitätsbibliothek Basel / e-codices catalogue (ubb-F-II-0025, printing 'fratr[i]s'); cipher system catalogued by Bernhard Bischoff (Mittelalterliche Studien III, 1981, Type 62)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: brought Basel, UB, F II 25 f. 121r into the ledger with sign-level Alphabetum Kaldeorum transcription, key table, deterministic decoder, replay adapter, and statistical control (z = +4.58, p = 0.0005)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: image-verified 34-sign transcription from e-codices, documenting scribal 'fratrs' and 'pateuia'."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "f121r",
+    "label": "Basel, UB, F II 25, f. 121r (c. 1362-1385)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 7,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Fourteenth-century Alphabetum Kaldeorum ownership inscription of Franciscan lector and mystic Otto von Passau ('Iste liber est fratrs Ottonis de Pateuia') at the end of William of Ockham's Summa logicae."
+   }
+  ]
+ }
+}
