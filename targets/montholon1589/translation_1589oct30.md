@@ -1,0 +1,15 @@
+# English Translation: Jerome de Montholon to the Duke of Nevers, Tours, 30 October 1589 (BnF Francais 4715, no. 27, f. 50r)
+
+### Bare cipher block (f. 50r, lines 1–22)
+
+It has been eighteen days since any news has been had of the King [Henri IV], and the opinion of many is that his affairs are going badly and that people are abandoning him, both on account of religion and because they have read that the Pope [Sixtus V] is banding together with the League and calling upon the Dukes of Ferrara, Florence, and Mantua to form a league to ruin the King—even though he has learned that Luxembourg has been sent toward him—and Cardinal Caetani is coming to promote this. In addition, the Parlement of Paris, having heard of it, has issued a decree declaring the King incapable of succeeding, with confiscation of goods for those who follow him past one month, [as abettors?], basing their decree on the Fundamental Laws of the kingdom and the Edict of Union; to which decree little reply is found.
+
+It is assured that the Pope's design is also to favor Spain and Savoy, and that the said Cardinal is to make some declaration for the Pope, who has sent to the Parlement of Grenoble the said declaration [of] the Pope, and has put a garrison into the town of Aix, whose infantrymen have mutinied. People believe nevertheless that [..] has received three hundred thousand ecus and ten thousand equipped men, who [mean] to divide up the cake at will; they believe the Pope cannot oppose him given the few forces he has and because the towns are resolved not to receive him, the Duke of Mayenne having seized the town of La Fere in [code ''51, likely Picardy] and Saint-Quentin wavering.
+
+It is also held that [code ~44] has declared with Lavardin and they are moving toward [..] the princes of the blood [..], La Tremoille poorly accompanied and in dispute with Montigny because he brings a Protestant minister whom Montigny prevents from preaching; moreover his mother has sent for him to go defend Thouars, which Lavardin is besieging.
+
+All this I lay before you so that you may look all the more closely to your own resolution, since upon it depends either your preservation or your ruin. If you can confer with the said Cardinal [Caetani], he will be able to serve you greatly; he is to go straight to Paris and does not address himself to Conti whatever he may have said, and Conti and his followers are astonished at this arrival, seeing nothing in it to their advantage. It is held that [code ~24, unassigned claimant—possibly Lorraine] intends to seize Champagne for his share. Bordeaux does not recognize Navarre at all and continues issuing official acts in the name of the late King [Henri III].
+
+### Clear-text postscript (summary of lines 23–31)
+
+Montholon adds brief clear-text intelligence with scattered codes (partly glossed by Nevers's clerk): news of Navarre and La Tremoille, talk of returning to Paris, La Chastre, a defeat in Champagne, the son of the Keeper of the Seals, and the report that Cardinal Caetani arrives with twelve bishops and is rumored to have reached Lyon, where an honorable reception is being prepared. Dated 30 October [1589].
