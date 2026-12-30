@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unbiased statistical controls for maury1864aug using lang/lm.py (en-modern, order 4, spaces=True).
+"""Unbiased statistical controls for pemberton1863 using lang/lm.py (en-modern, order 4, spaces=True).
 
 Compares the target Confederate Vigenere keyword against:
   1. All wrong starting offsets of the target keyword
@@ -7,7 +7,7 @@ Compares the target Confederate Vigenere keyword against:
   3. 2,000 random keys of the same length
 
 Run from repository root:
-    python3 targets/maury1864aug/control.py
+    python3 targets/johnston1863/addition_2026-12-30/pemberton/control.py
 """
 import importlib.util
 import math
@@ -16,21 +16,21 @@ import random
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[3]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from lang import lm
 
-_spec = importlib.util.spec_from_file_location("maury1864aug_decode", str(HERE / "decode.py"))
+_spec = importlib.util.spec_from_file_location("pemberton1863_decode", str(HERE / "decode.py"))
 _d = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_d)
 
 ALPHA = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-SEED = 18640828
+SEED = 18630403
 N_RANDOM = 2000
 
-OTHER_KEYS = ['MANCHESTERBLUFF', 'COMERETRIBUTION', 'THENAVYOURPRIDE', 'OURKENTUCKYHOME', 'MYOLDKENTUCKYHOME', 'WEMETBYCHANCE']
+OTHER_KEYS = ['COMPLETEVICTORY', 'COMERETRIBUTION', 'THENAVYOURPRIDE', 'OURKENTUCKYHOME', 'MYOLDKENTUCKYHOME', 'WEMETBYCHANCE']
 
 
 def score_key(model, all_groups, key, offset=0):
