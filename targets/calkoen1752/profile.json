@@ -134,7 +134,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: decoded 1752aug09 mechanically from key.tsv: 80 of 86 cipher words (0.930) read counting the two 1752 encipherer slips confirmed by the contemporary clear copy (78 of 86, 0.907, strictly from inv. 1243 alone); 6 spelled words (31 letter-table numbers under switch 284) remain open because inv. 1243 lacks its loose letter-table sheet.",
+   "what": "Andrew Beling, with AI agents: decoded 1752aug09 mechanically from key.tsv: 78 of 86 cipher words (0.907, 8 holes) read verbatim from inv. 1243 alone; 6 spelled words (31 letter-table numbers under switch 284) remain open because inv. 1243 lacks its loose letter-table sheet, and 2 whole-word 1752 encipherer slips (721 for g721 ordre; c730 for c739 weder) stay counted as holes under README Conventions despite confirmation by the contemporary clear copy.",
    "result": "partial"
   },
   {
@@ -151,16 +151,16 @@
   "class": "already solved",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The word and geographical-name code book survives in Nationaal Archief 1.10.29 inv. 1243 and decodes 78 of 86 cipher words (0.907) verbatim (60 of 62 word/name tokens); the office of the griffier deciphered the whole letter in August 1752 (scans 0005R-0006L), confirming both the two 1752 encipherer slips (721 -> g721 ordre, c730 -> c739 weder, bringing the read count to 80 of 86, 0.930) and the six words spelled out in the missing loose letter-table sheet (table 284).",
+  "method_basis": "The word and geographical-name code book survives in Nationaal Archief 1.10.29 inv. 1243 and decodes 78 of 86 cipher words (0.907, 8 holes) verbatim (60 of 62 word/name tokens); the office of the griffier deciphered the whole letter in August 1752 (scans 0005R-0006L), confirming both the two whole-word 1752 encipherer slips (721 -> g721 ordre, c730 -> c739 weder, counted as holes under README Conventions) and the six words spelled out in the missing loose letter-table sheet (table 284).",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.93,
+  "fraction_read": 0.907,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 80 of 86 cipher words (0.930, 6 open words) counting two 1752 encipherer slips (721 -> g721 ordre, c730 -> c739 weder) confirmed by the contemporary clear copy; 78 of 86 (0.907, 8 bracketed words) strictly from 1.10.29 inv. 1243 alone (60 of 62 word/name code tokens verbatim, 0.968). Six spelled words (31 letter-table tokens under switch 284) are open because the loose letter-table sheet for table 284 does not survive in inv. 1243 (all 23 scans 0001-0023 inspected).",
+  "fraction_read_source": "count.py: 78 of 86 cipher words (0.907, 8 bracketed holes) exact from 1.10.29 inv. 1243 alone (60 of 62 word/name code tokens verbatim, 0.968). The 8 holes comprise 6 spelled words (31 letter-table tokens under switch 284; the loose letter-table sheet for table 284 does not survive in inv. 1243, all 23 scans 0001-0023 inspected) plus 2 whole-word 1752 encipherer slips (721 for g721 ordre, missing grave accent; c730 for c739 weder), which are confirmed by the contemporary clear copy but counted as holes under README Conventions.",
   "codes_open": {
    "open": 31,
    "total": 87,
@@ -204,6 +204,11 @@
     "item": "Six spelled words (audientie, bekent, was, kragtige, was, lopen; 31 letter-table numbers under table switch 284)",
     "blocker": "no-key-material",
     "detail": "All 23 scans of 1.10.29 inv. 1243 were inspected on disk (0001 marbled front cover, 0002 blank inside front cover and blank folded flyleaf partially overlaying opening 1 392-438, 0003-0004 duplicate photographs of opening 1 Acces 300-438, 0005-0019 remaining word and proper-name tables, 0020-0022 blank leaves, 0023 marbled back cover). Its loose letter-table sheet for table 284 does not survive in the volume; another copy in un-digitized legation or States General Poland/Saxony papers would be needed."
+   },
+   {
+    "item": "Two whole-word 1752 encipherer slips (721 for g721 ordre on line 2; c730 for c739 weder on line 8)",
+    "blocker": "needs-physical-access",
+    "detail": "Both slips are confirmed in ink on native 2600 px crops of scan 0006R and resolved by the contemporary clear copy (scans 0005R-0006L), but stay bracketed as holes because whole-word code groups do not qualify under the README one-digit-slip rule (and 721 is a missing grave accent rather than a wrong digit)."
    }
   ],
   "key_file": [
@@ -220,12 +225,12 @@
     "translation": "1752aug09_translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.93,
+    "read_share": 0.907,
     "cipher_words": 86,
-    "holes": 6,
+    "holes": 8,
     "cipher_markup": "⟦⟧",
     "summary": "Sir Charles Hanbury Williams informed King Augustus III in a private audience that, because the Imperial Court refused to contribute its share toward the election of a King of the Romans despite George II's utmost efforts, Britain has decided to let the matter rest for now and has recalled Lord Hyndford from Vienna.",
-    "note": "Already deciphered at the time (1.10.29 inv. 4151, scans 0005R-0006L). 80 of 86 cipher words (0.930, 6 open words) counting the two contemporary-clear-confirmed 1752 encipherer slips (721 -> g721 ordre, c730 -> c739 weder); 78 of 86 (0.907, 8 bracketed words) strictly from 1.10.29 inv. 1243 alone. Six spelled words (table 284) await the missing loose letter-table sheet."
+    "note": "Already deciphered at the time (1.10.29 inv. 4151, scans 0005R-0006L). 78 of 86 cipher words (0.907, 8 bracketed holes) exact from 1.10.29 inv. 1243 alone: 6 spelled words under missing loose letter-table sheet 284 plus 2 whole-word 1752 encipherer slips (721 -> g721 ordre, c730 -> c739 weder), which are confirmed by the contemporary clear copy but counted as holes under README Conventions."
    }
   ],
   "notes": "One folder for the one key (1.10.29 inv. 1243). No images are included; all scans are open on nationaalarchief.nl. codes_open counts the 30 distinct letter-table numbers plus switch sign 284 (31 distinct open codes of 87 distinct symbols total; 32 open code tokens of 94 code tokens total) whose loose letter-table sheet is missing from inv. 1243."

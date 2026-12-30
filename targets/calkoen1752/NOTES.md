@@ -1,6 +1,6 @@
 # calkoen1752: Cornelis Calkoen, Dutch minister in Dresden, 9 August 1752, read with his 1749 code book
 
-Status: read in part (80 of 86 cipher words, 0.930, counting two 1752 encipherer slips confirmed by the contemporary clear copy; 78 of 86, 0.907, strictly from the surviving 1749 code book alone). **This letter was already deciphered at the time:** the office of the griffier of the States General filed a fair decipherment beside the signed cipher original (`Nationaal Archief, The Hague, 1.10.29 inv. 4151`, scans `0005 right–0006 left`). No earlier modern reading, key transcription, or published edition was found in this repository, DECODE, Cryptiana, or web searches.
+Status: already solved (78 of 86 cipher words, 0.907, 8 holes, exact from the surviving 1749 code book; 6 spelled words under missing table 284 plus 2 whole-word 1752 encipherer slips confirmed by the contemporary clear copy). **This letter was already deciphered at the time:** the office of the griffier of the States General filed a fair decipherment beside the signed cipher original (`Nationaal Archief, The Hague, 1.10.29 inv. 4151`, scans `0005 right–0006 left`). No earlier modern reading, key transcription, or published edition was found in this repository, DECODE, Cryptiana, or web searches.
 
 [reading](1752aug09_reading.md) · [English translation](1752aug09_translation.md) · [contemporary clear copy](1752aug09_clear_copy.txt) · [transcription](1752aug09_transcription.txt) · [mechanical decryption](1752aug09_decryption.txt) · [key](key.tsv) · [slips](slips.tsv)
 
@@ -12,11 +12,10 @@ Cornelis Calkoen, minister of the Dutch Republic to Poland and Saxony at Dresden
 
 | metric | count | share |
 |---|---:|---:|
-| Cipher words including 2 clear-copy-confirmed encipherer slips (`count.py`, `slips.tsv`) | **80 / 86** | **0.930** |
-| Cipher words exact strictly from `inv. 1243` alone (`count.py`) | **78 / 86** | **0.907** |
+| Cipher words exact from `inv. 1243` (`count.py`) | **78 / 86** | **0.907** |
 | Word/name code tokens exact from `inv. 1243` | **60 / 62** | **0.968** |
 | Cipher code units exact from `inv. 1243` (62 word/name + 6 letter runs) | **60 / 68** | **0.882** |
-| Open cipher words (6 spelled words on missing loose letter-table sheet `284`) | **6** | **0.070** |
+| Holes (6 spelled words on missing loose letter-table sheet `284` + 2 whole-word 1752 encipherer slips) | **8** | **0.093** |
 
 The dispatch falls short of 95% for one clear, outside archival reason: all 23 scans of `inv. 1243` were inspected on disk (`0001` marbled front cover, `0002` blank inside front cover and blank folded flyleaf partially overlaying opening 1 `392–438`, `0003–0004` duplicate photographs of opening 1 `Accès 300–438`, `0005–0019` remaining alphabetical word and geographical-name tables, `0020–0022` blank leaves, `0023` marbled back cover). Its separate loose letter-table sheet—selected by the switch code `284` on line 1—does not survive in `inv. 1243`, leaving six short spelled words (`audientie`, `bekent`, `was`, `kragtige`, `was`, `lopen`, 31 letter-table tokens / 30 distinct numbers in all) open under the codebook alone. Every single word and name code in the letter is accounted for by `inv. 1243`.
 
@@ -71,7 +70,7 @@ Two genuine 1752 encipherer slips (`slips.tsv`) were confirmed on native 2600 px
 1. **`4151-0006R.02`, token 2 (`721`):** Calkoen wrote unmarked `721` (*devoir*, scan `0006`) without its grave accent; `g721` (*ordre*, scan `0010`) was intended, as confirmed both by the contemporary clear copy (*op ordre van zijn Hof*) and by Calkoen's own correctly accented `g721` on line 8 (*ordre hadde gezonden*).
 2. **`4151-0006R.08`, token 9 (`c730`):** Calkoen wrote a clean closed `0` with no descender tail (`c730` = *gewaegt*, scan `0013`) where `c739` (*weder*, scan `0013`) was intended, confirmed by the clear copy (*van weder te rug te komen*).
 
-Both slip words are confirmed by the contemporary clear copy of the same dispatch (`80/86 = 93.0%` read with clear-confirmed slips; `78/86 = 90.7%` strictly from `inv. 1243` alone). Both remain bracketed (`[ordre]`, `[weder]`) in `1752aug09_reading.md` so `docs/_replay.py` marks both differences cleanly (`marked: 2`, `0` unmarked differences).
+Both slip words are confirmed by the contemporary clear copy of the same dispatch, and both remain bracketed (`[ordre]`, `[weder]`) in `1752aug09_reading.md` and counted as holes under README Conventions (whole-word code groups do not qualify under the one-digit-slip rule, and `721` for `g721` is a missing grave accent rather than a wrong digit). Counting all 8 bracketed holes (6 open letter-table words + 2 whole-word slips) gives **78 of 86 (0.907)**, and `docs/_replay.py` marks both slip differences cleanly (`marked: 2`, `0` unmarked differences).
 
 Minor morphological variants between the codebook's literal output and the clerk's clear copy (all preserved literally inside `⟦...⟧` in `1752aug09_reading.md` and counted as exact): `o561` *de Ridder Hamburij Williams* (clerk: *De Ridder Williams*), `c559 g350` *voor leeden* (clerk: *voorlede*), `309` *aen de* (clerk: *aen den*), `656 928` *dat geen* (clerk: *datgeene*), `g136 c762` *hoe wel* (clerk: *hoewel*), `c848` *Zake* (clerk: *zaek*), `307 o315` *aen de Lord Hijndfort* (clerk: *aen den Lord Hyndford*).
 
@@ -81,7 +80,7 @@ Minor morphological variants between the codebook's literal output and the clerk
 - **Codebook verification:** Every entry in `key.tsv` was transcribed directly from 2400 px scans of `1.10.29 inv. 1243`, with zoomed native crops confirming `g324` (*laten*), `g350` (*leeden*), `g378` (*gemaekt*), `g404` (*meest*), `g761` (*particulier*), `g784` (*gepermoveert*), `c25` (*geresolveert*), `c202/c203/c209` (*te*, *te*, *te rug*), `c559` (*voor*), `c730` (*gewaegt*), `c739` (*weder*), `c762` (*wel*), `c821` (*worden*), `c848` (*Zake*), `c875` (*gezonden*), `c879` (*zij*), and `c881` (*zijn*).
 - **Scripts and checks:**
   - `python3 decode.py --check` reproduces `1752aug09_decryption.txt` verbatim.
-  - `python3 count.py --check` confirms 80/86 cipher words (0.930, 6 open words) with the 2 contemporary-clear-confirmed encipherer slips, and 78/86 (0.907, 8 bracketed words) strictly from `inv. 1243` alone; 60/62 (0.968) word-code tokens exact; 94 total code tokens and 87 distinct symbols (31 open distinct codes / 32 open code tokens).
+  - `python3 count.py --check` confirms 78/86 cipher words (0.907, 8 bracketed holes: 6 open letter-table words + 2 whole-word 1752 encipherer slips confirmed by the contemporary clear copy); 60/62 (0.968) word-code tokens exact; 94 total code tokens and 87 distinct symbols (31 open distinct codes / 32 open code tokens).
   - `python3 control.py` (500 seeded trials, seed `17520809`):
     - Within-series value-shuffle ordered LCS against the 1752 clear copy: real **67/80 (0.838)** vs null **20.62 ± 2.97** (max 30), `z = +15.61`, `0/500 >= real` (`p < 0.0020`).
     - Within-series alphabetical concordance across `plain` + `grave` + `circumflex`: real **412/425 (0.9694)** vs null **0.5021 ± 0.0515** (max 0.6541), `z = +9.07`, `0/500 >= real` (`p < 0.0020`).
@@ -91,6 +90,7 @@ Minor morphological variants between the codebook's literal output and the clerk
 ## Remaining gaps
 
 - **Six spelled words (`audientie`, `bekent`, `was`, `kragtige`, `was`, `lopen`; 31 letter-table numbers under table switch `284`)** — blocker: no-key-material; all 23 scans of `1.10.29 inv. 1243` (`0001` marbled front cover, `0002` blank inside front cover and blank folded flyleaf partially overlaying opening 1 `392–438`, `0003–0004` duplicate opening 1 `Accès 300–438`, `0005–0019` remaining word and name tables, `0020–0022` blank leaves, `0023` marbled back cover) were inspected on disk and contain no loose letter-table sheet `284`. Locating Calkoen's retained copy of the 1749 cipher or a surviving loose letter-table sheet in un-digitized Nationaal Archief holdings (States General secret correspondence with Poland/Saxony, `1.01.02`, or Calkoen's legation papers) would supply table `284`.
+- **Two whole-word 1752 encipherer slips (`721` for `g721` `[ordre]` on line 2; `c730` for `c739` `[weder]` on line 8)** — blocker: needs-physical-access; both slips are clear in the original ink on scan `0006R` and resolved by the contemporary clear copy (`scans 0005R–0006L`), but stay counted as holes under README Conventions because whole-word code groups do not qualify for the one-digit-slip rule (and `721` is a missing grave accent).
 
 ## Escalation
 

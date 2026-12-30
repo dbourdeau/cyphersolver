@@ -129,12 +129,11 @@ def count_all():
 
 def main():
     r = count_all()
+    holes = r["open_letter_words"] + r["clear_confirmed_slip_words"]
     print(
-        f"1752aug09: {r['words_read_with_slips']}/{r['total_words']} cipher words read "
-        f"({r['with_clear_slips_share']:.3f}; {r['open_letter_words']} open letter-run words) "
-        f"| {r['strict_words_read']}/{r['total_words']} ({r['strict_word_share']:.3f}) strictly from codebook alone "
-        f"({r['open_letter_words']} open letter-run words + {r['clear_confirmed_slip_words']} clear-confirmed slips = "
-        f"{r['open_letter_words'] + r['clear_confirmed_slip_words']} bracketed words)"
+        f"1752aug09: {r['strict_words_read']}/{r['total_words']} cipher words read "
+        f"({r['strict_word_share']:.3f}; {holes} holes: {r['open_letter_words']} open letter-run words + "
+        f"{r['clear_confirmed_slip_words']} whole-word 1752 encipherer slips confirmed by contemporary clear copy)"
     )
     print(
         f"  By code units: {r['unit_read_strict']}/{r['unit_total']} ({r['unit_share_strict']:.3f}); "
@@ -146,7 +145,8 @@ def main():
         f"distinct symbols: {r['distinct_symbols']} (open: {r['open_distinct_codes']} distinct / {r['open_code_tokens']} tokens)"
     )
     if "--check" in sys.argv:
-        assert r["strict_words_read"] == 78 and r["words_read_with_slips"] == 80 and r["total_words"] == 86
+        assert r["strict_words_read"] == 78 and holes == 8 and r["total_words"] == 86
+        assert r["open_letter_words"] == 6 and r["clear_confirmed_slip_words"] == 2
         assert r["word_code_exact"] == 60 and r["word_code_tokens"] == 62
         assert r["total_tokens"] == 94 and r["distinct_symbols"] == 87
         assert r["open_distinct_codes"] == 31 and r["open_code_tokens"] == 32
