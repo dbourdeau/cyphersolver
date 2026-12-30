@@ -6,7 +6,7 @@ One row per cipher group, in the order of the letter. "Clear words before" are t
 the group, as the transcribers recorded them (settle/groups_settled.tsv); the rest of the clear text of the letter is
 not transcribed here. Cipher words are those of `marked_DCXXI.6.624.1.txt`, in CAPITALS: {x/y} the key gives x,
 the reading has y (a hole); [?x] unattested or doubtful (a hole). ° marks a hole whose word stands at the same
-place on the pencil slip filed with the letter; it counts as read (rule of issue #4889, table in
+place on the pencil slip filed with the letter; it counts as read (rule of #4889, table in
 `dudout/count-3012/decisions.tsv`), and the key alone does not give it. The English keeps all the holes of the key alone
 in square brackets.
 System: NL number-letter key (key_v1.tsv); RED red letter run, shifts 4-3-2.

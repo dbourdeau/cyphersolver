@@ -4,9 +4,9 @@ Written by an AI agent (Claude Opus 5.5) for Andrew Beling, 28 Nov 2026. No pers
 
 One row per cipher group, in the order of the letter. "Clear words before" are the last typed clear words before
 the group, as the transcribers recorded them (settle/groups_settled.tsv); the rest of the clear text of the letter is
-not transcribed here. Cipher words are those of `marked_DCXXI.7.657.2.txt`, in CAPITALS: {x/y} the key gives x,
+not transcribed here. Cipher words are those of `marked_DCXXI.7.657.2.txt` (but for CASTILLO, L5.34, [?CASTIKLO] there), in CAPITALS: {x/y} the key gives x,
 the reading has y (a hole); [?x] unattested or doubtful (a hole). ° marks a hole whose word stands at the same
-place on the pencil slip filed with the letter; it counts as read (rule of issue #4889, table in
+place on the pencil slip filed with the letter; it counts as read (rule of #4889, table in
 `dudout/count-3012/decisions.tsv`), and the key alone does not give it. The English keeps all the holes of the key alone
 in square brackets.
 System: NL number-letter key (key_v1.tsv); RED red letter run, shifts 4-3-2.
@@ -46,11 +46,11 @@ System: NL number-letter key (key_v1.tsv); RED red letter run, shifts 4-3-2.
 | L5.31 | .0004 | NL | por el rumbo de | ACATLAN SE HA LANZADO | Acatlán, has taken the field |
 | L5.32 | .0004 | NL | Por | LA SIERRA | the Sierra |
 | L5.33 | .0004 | NL | acaba de | LEVANTARSE EL GRAL | has just risen, General |
-| L5.34 | .0004 | RED | (follows L5.33 directly) | {QEDRO/PEDRO°} [?CASTIKLO] | [Pedro] [?Castiklo] |
+| L5.34 | .0004 | RED | (follows L5.33 directly) | {QEDRO/PEDRO°} {CASTIKLO/CASTILLO°} | [Pedro] [Castillo] |
 | L5.35 | .0004 | RED | de acuerdo con el Crel. | AVELINO GUTIERREZ | Avelino Gutiérrez |
 | L5.36 | .0004 | NL | recibe órdenes de | ESTA MISMA JUNTA | this same Junta |
 | L5.37 | .0005 | RED | un acuerdo con el Gral. | GABRIEL BARRIOS | Gabriel Barrios |
-| L5.38 | .0005 | RED | recomendacion del Ing. | {POLPOSO/POMPOSO°} BONILLA | [Pomposo] Bonilla |
+| L5.38 | .0005 | RED | recomendacion del Ing. | {POLPOSO/POMPOSO} BONILLA | [Pomposo] Bonilla |
 | L5.39 | .0005 | NL | (follows L5.38 directly) | VICEPRESIDENTE DE LA JUNTA | vice-president of the Junta |
 | L5.40 | .0005 | RED | y del señor | ABRAHAM {KUCAS/LUCAS°} | Abraham [Lucas] |
 | L5.41 | .0005 | NL | salí para el rumbo | DE LA SIERRA | of the Sierra |
