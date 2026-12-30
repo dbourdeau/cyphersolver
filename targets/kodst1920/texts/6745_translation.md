@@ -4,4 +4,4 @@ Translation of 6745_reading.md (catalogue 6745, Ew/2 1910/II, 12 Jan 1920). Squa
 
 ## Translation
 
-In reply to [your] no. [4…] […] [Jakobsohn?] K[…] and […] are sent by the Press Bureau of the Supreme Command [as] […].
+In reply to [your] no. [4…] […] […] się […] […] [Jakobsohn…] K[…] and […] […] […] […] are sent by the Press Bureau of the Supreme Command [as] […]a […] for […] […].

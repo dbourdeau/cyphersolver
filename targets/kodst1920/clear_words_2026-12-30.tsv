@@ -1,0 +1,47 @@
+# Recount of kodst1920 (Polish General Staff Kod St I, 212 telegrams of 1920) under PR #4889 / #4993.
+# Contemporary outgoing drafts (koncepty) on disk for 7 telegrams: texts/{6731,6730,6806,6841,6655,7020,6732}_draft.txt
+# (CAW-WBH I.301.8.630 and I.301.8.647). The other 205 telegrams (4,293 of 8,402 sure, 4,109 holes) have no draft and are unchanged.
+# Key alone: 4,379 of 8,524 cipher words (51.4%, 4,145 holes); across the 7 drafted telegrams 86 of 122 (36 holes).
+# With outgoing drafts (reviewed): 4,407 of 8,524 cipher words (51.7%, 4,117 holes); across the 7 drafted telegrams 114 of 122 (+28, 8 open):
+#   6731 8/9 -> 9/9 (1.000); 6730 11/13 -> 13/13 (1.000); 6806 22/35 -> 35/35 (1.000; 34/35 without pre-1936 delegacya);
+#   6841 8/9 -> 8/9 (unchanged: provisional digit key margin 8.6 < 12 and omitted unit 3122);
+#   6655 21/30 -> 30/30 (1.000); 7020 13/19 -> 16/19 (0.842); 6732 3/7 -> 3/7 (unchanged: draft has different opening wording).
+# Scan status: the draft scans were not re-opened for this recount.
+# Checked by recount.py --check.
+place	cipher_word	key_output	clear_word	source_line	context	decision	reason
+6731:1	Depesz[a]	depesz	Depesza	texts/6731_draft.txt:31	{Depesza No.402 z dnia 3 stycz-}	counted	exact match in outgoing draft 228/II; ending -a omitted by cipher
+6730:5	niemieck[ich],	niemieck|ch	niemieckich	texts/6730_draft.txt:32	{wiska oficerów niemieckich , wy=}	counted	exact match in outgoing draft 222a/II; ending unit grade C / lacks i
+6730:10	[129]	1|29	129	texts/6730_draft.txt:33	{mienione w depeszy No. 129 z dnia}	counted	exact match in outgoing draft 222a/II; number units grade C
+6806:6	[delegacją]	delegac|ją	delegacyą	texts/6806_draft.txt:35	@ starania, by z delegacyą	counted	pre-1936 Polish spelling delegacyą for delegacją in draft 8563/II (grade C units; 34/35 = 97.1% if excluded)
+6806:7	Łotew[sk]ą	ło|te|wsk|^3|ą	Łotewską	texts/6806_draft.txt:36	@ Łotewską do Warszawy	counted	exact match in outgoing draft 8563/II; grade C / partial stem
+6806:9	Warszaw[y]	warszaw|·	Warszawy	texts/6806_draft.txt:36	@ Łotewską do Warszawy	counted	exact match in outgoing draft 8563/II; open ending unit 8906
+6806:12	[miarodajny]	miaro|da|ny	miarodaj=ny	texts/6806_draft.txt:37-38	@ przyjechał starszy miarodaj= / @ ny oficer, o ile możności	counted	exact match (line-break hyphenated) in outgoing draft 8563/II; grade C units missing j
+6806:14	[o]	oile	o	texts/6806_draft.txt:38	@ ny oficer, o ile możności	counted	exact match in outgoing draft 8563/II; unit 0778 grade C
+6806:15	[ile]	oile	ile	texts/6806_draft.txt:38	@ ny oficer, o ile możności	counted	exact match in outgoing draft 8563/II; unit 0778 grade C
+6806:16	możnoś[ci]	możność	możności	texts/6806_draft.txt:38	@ ny oficer, o ile możności	counted	exact match in outgoing draft 8563/II; key gives nominative możność
+6806:20	arm[ii]	armj	armii	texts/6806_draft.txt:39	@ sam szef sztabu armii Łotew-	counted	exact match in outgoing draft 8563/II; key gives stem armj
+6806:21	Ło[tew]skiej.	ło|t|skiej	Łotew-skiej	texts/6806_draft.txt:39-40	@ sam szef sztabu armii Łotew- / @ skiej stop Jeżeli rząd Łotew-	counted	exact match (line-break hyphenated) in outgoing draft 8563/II; cipher skips -ew-
+6806:24	Łot[ew]ski	ł|ot|ski	Łotew-ski	texts/6806_draft.txt:40-41	@ skiej stop Jeżeli rząd Łotew- / @ ski się na to zgodzi, ma	counted	exact match (line-break hyphenated) in outgoing draft 8563/II; cipher skips -ew-
+6806:31	[Myszkowski]	my|szk|^4|w|ski	Myszkowski	texts/6806_draft.txt:42	@ Kapitan Myszkowski mu	counted	exact match in outgoing draft 8563/II; grade C units missing o
+6806:34	[Warszawy]	warszaw	Warszawy	texts/6806_draft.txt:43	@ do Warszawy towarzyszyć.	counted	exact match in outgoing draft 8563/II; grade C unit missing -y
+6806:35	[towarzyszyć].	towarzysz|yć	towarzyszyć.	texts/6806_draft.txt:43	@ do Warszawy towarzyszyć.	counted	exact match in outgoing draft 8563/II; grade C units
+6841:9	[11794/2]?	1|17|94|/|2	11794/II.	texts/6841_draft.txt:36	{11794/II.}	open	withheld: sheet 6841 digit substitution is provisional (margin 8.6 < 12) and unvalued unit 3122 is omitted from reading
+6655:8	depesz[ach]	depesz|ch	depeszach	texts/6655_draft.txt:5	W depeszach Witka bywa szyfrowany na końcu	counted	exact match in outgoing draft 41748/II; cipher skips -a-
+6655:9	[Witka]	wi|t|ka	Witka	texts/6655_draft.txt:5	W depeszach Witka bywa szyfrowany na końcu	counted	exact match in outgoing draft 41748/II; grade C units
+6655:20	[64]	64	64	texts/6655_draft.txt:6	podpis, a nadto w depeszy No 64 z 12/9	counted	exact match in outgoing draft 41748/II; grade C number unit 0870
+6655:22	[12/9]	12|/|9	12/9	texts/6655_draft.txt:6	podpis, a nadto w depeszy No 64 z 12/9	counted	exact match in outgoing draft 41748/II; grade C date units
+6655:25	[jednocyfrowa].	jedno|cyfr|owa	jednocyfrowa.	texts/6655_draft.txt:7	ostatnia grupa jednocyfrowa.	counted	exact match in outgoing draft 41748/II; grade C units
+6655:26	Opiesza[łość]	opie|^4|sza|łość	Opieszałość	texts/6655_draft.txt:8	Opieszałość [struck karygodna] narażająca szyfry na kompromitację.	counted	exact match in outgoing draft 41748/II; grade C ending unit 8548
+6655:27	[narażająca]	naraż|ając|a	narażająca	texts/6655_draft.txt:8	Opieszałość [struck karygodna] narażająca szyfry na kompromitację.	counted	exact match in outgoing draft 41748/II (manuscript addition); grade C units
+6655:28	[szyfry]	szyfr	szyfry	texts/6655_draft.txt:8	Opieszałość [struck karygodna] narażająca szyfry na kompromitację.	counted	exact match in outgoing draft 41748/II; key gives singular stem szyfr
+6655:30	kompromitac[j]ę.	kompromit|ac|ę	kompromitację.	texts/6655_draft.txt:8	Opieszałość [struck karygodna] narażająca szyfry na kompromitację.	counted	exact match in outgoing draft 41748/II; cipher omits j
+7020:2	[tamt.]	tam|t|.	tamt.	texts/7020_draft.txt:5	Na tamt. No. 1215 / II z dnia 16.5. 20.	counted	exact match in outgoing draft 25400a/II; grade C units
+7020:4	[1215/2]	12|15|/|2	1215 / II	texts/7020_draft.txt:5	Na tamt. No. 1215 / II z dnia 16.5. 20.	counted	Roman II (Oddział II) encoded as Arabic 2 in outgoing draft 25400a/II (15/19 if excluded)
+7020:7	[16.6?]	16|.|6	16.5.	texts/7020_draft.txt:5	Na tamt. No. 1215 / II z dnia 16.5. 20.	open	withheld: draft typed 16.5. where cipher has 16.6 (month differs)
+7020:8	[…].	·|.	20.	texts/7020_draft.txt:5	Na tamt. No. 1215 / II z dnia 16.5. 20.	open	withheld: open unit 2267 stands at year numeral 20., which replay.py does not count as a lexical word
+7020:15	[powrócić]	powrócić	powrócić	texts/7020_draft.txt:6	Wyszkolić 3 oficerów z Dow. Armji i powrócić do Nacz. Dow.	counted	exact match in outgoing draft 25400a/II; grade C unit 1159
+7020:19	[…]	·	-	texts/7020_draft.txt:6	Wyszkolić 3 oficerów z Dow. Armji i powrócić do Nacz. Dow.	open	withheld: open unit 8906 after Nacz. Dow. absent from draft
+6732:2	książ[ki]:	książk|ki	dzieła o szyfrach p.t.:	texts/6732_draft.txt:6	dzieła o szyfrach p.t.:	open	withheld: draft 279/II item 3 has different opening wording (not a word-for-word copy)
+6732:3	[Fleissner]	fl|ei|s|s|ne|r	Fleissner:	texts/6732_draft.txt:7	Fleissner: „Handbuch der	open	withheld: draft 279/II item 3 uses different opening wording (entire telegram kept at key-alone 3/7 under #4889)
+6732:4	„Hand[buch]	hand|^4|bu|ch	„Handbuch	texts/6732_draft.txt:7	Fleissner: „Handbuch der	open	withheld: draft 279/II item 3 uses different opening wording (entire telegram kept at key-alone 3/7 under #4889)
+6732:7	[Wien]	wien	Wien	texts/6732_draft.txt:8	Kryptographie" Wien 1881.	open	withheld: draft 279/II item 3 uses different opening wording (entire telegram kept at key-alone 3/7 under #4889)
