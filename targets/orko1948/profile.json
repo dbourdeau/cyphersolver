@@ -10,7 +10,7 @@
       "date": "post-1947 (ca. 1948-1950)",
       "year": 1948,
       "country": "Ukraine (OUN/UPA)",
-      "route": "Local OUN/UPA underground reporter ('Orko', Yaniv/Yavoriv region, Lviv oblast) -> internal biographical intelligence note on a 7th-grade pupil",
+      "route": "Local OUN/UPA underground reporter ('Orko', Lviv oblast) -> internal biographical note on a pupil",
       "language": "Ukrainian",
       "pages": 1,
       "cleartext_in_document": "interspersed",
@@ -150,10 +150,11 @@
         "detail": "Verified on 400-DPI zooms of both archival copies (8459 and 8460): the slips are in the original 1948 ink itself rather than transcription errors, and the original printed Ukrainian key booklet starting '...не визволення Українського...' has not yet been located to check whether 2/3 ('і') is a valid homophone or a slip for 2/5."
       }
     ],
+    "texts_withheld": "The note is about a pupil who may still be living. The text is not shown on the site (review of #5232, 30 Dec 2026).",
     "texts": [
       {
         "doc": "avr-8459-acdvr-7-1-022", "reading_review": {"grade": "A", "by": "PR review of #5232 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole note as Ukrainian sentences and compared all 116 signs with the scan: 24 of 28 cipher words exact by the key, and the gloss of the time on the second copy gives all 28."},
-        "label": "OUN/UPA 'Orko' biographical report on a 7th-grade pupil (bare ciphertext 8459, paired with glossed copy 8460)",
+        "label": "OUN/UPA 'Orko' biographical report on a pupil (bare ciphertext 8459, paired with glossed copy 8460)",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",
@@ -164,7 +165,7 @@
         "read_share": 0.8571,
         "cipher_words": 28,
         "holes": 4,
-        "summary": "One-page handwritten OUN/UPA key-text fraction ciphertext (116 tokens, 28 cipher words, 27 distinct signs) reporting the biography of a 7th-grade pupil (b. 1935, Stavky, Yaniv raion; deported to Siberia 1939; returned 1947 to Rokytno). Aligning bare copy 8459 against companion glossed copy 8460 recovers all 27 coordinates, reconstructs Line 1 of the underlying Ukrainian key page ('...не визволення Українського...'), documents copy 8460's +1 column drift on 'д' (2/28 -> 2/29), and reproduces 24/28 words (85.7%) and 110/116 units (94.8%) mechanically with all 4 slip-bearing words bracket-marked (0.0% unmarked)."
+        "summary": "One-page handwritten OUN/UPA key-text fraction ciphertext (116 tokens, 28 cipher words, 27 distinct signs) with a few facts of the life of a pupil. Aligning bare copy 8459 against companion glossed copy 8460 recovers all 27 coordinates, reconstructs Line 1 of the underlying Ukrainian key page ('...не визволення Українського...'), documents copy 8460's +1 column drift on 'д' (2/28 -> 2/29), and reproduces 24/28 words (85.7%) and 110/116 units (94.8%) mechanically with all 4 slip-bearing words bracket-marked (0.0% unmarked)."
       }
     ],
     "credits": [

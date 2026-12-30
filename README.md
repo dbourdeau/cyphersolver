@@ -18,19 +18,19 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**2,090** entries report a full or partial reading; in 58 more the key was obtained but the text does not read. The site has **1,926** [write-ups](https://cyphersolver.com/writeups.html) and **7,833** [open targets](https://cyphersolver.com/catalogue.html).
+**2,145** entries report a full or partial reading; in 58 more the key was obtained but the text does not read. The site has **1,964** [write-ups](https://cyphersolver.com/writeups.html) and **7,814** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete | Partial | Key only |
 |---|---:|---:|---:|---:|
-| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 698 | 282 | 395 | 21 |
-| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 100 | 42 | 56 | 2 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 387 | 148 | 225 | 14 |
+| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 730 | 299 | 410 | 21 |
+| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 102 | 43 | 57 | 2 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 403 | 160 | 229 | 14 |
 | [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 205 | 89 | 109 | 7 |
-| [Read with known key](RESULTS.md#read-with-known-key) | 312 | 143 | 157 | 12 |
+| [Read with known key](RESULTS.md#read-with-known-key) | 317 | 148 | 157 | 12 |
 | [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 446 | 370 | 74 | 2 |
 | [Not solved](RESULTS.md#not-solved) | 92 | &mdash; | &mdash; | &mdash; |
 | [Not applicable](RESULTS.md#not-applicable) | 35 | &mdash; | &mdash; | &mdash; |
-| [In progress](RESULTS.md#in-progress) | 10 | &mdash; | &mdash; | &mdash; |
+| [In progress](RESULTS.md#in-progress) | 12 | &mdash; | &mdash; | &mdash; |
 <!-- glance:end -->
 
 One entry can cover several letters. **Complete** describes how much of the text was read.

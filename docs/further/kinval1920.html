@@ -10,10 +10,10 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/kinval1920.html">
 <meta property="og:title" content="Kinval II: the report from Mogilev on the fighting at Turov, November 1920 — read it further">
-<meta property="og:description" content="A cipher read in part (52.9%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (67.7%), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (52.9%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (67.7%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Kinval II, Mogilev report 1920","item":"https://cyphersolver.com/further/kinval1920.html"}]}</script>
 <link rel="stylesheet" href="style.css?v=9e65eb37">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -52,15 +52,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 52.9% · external key matched &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 67.7% · external key matched &middot; partial</p>
   <h1>Kinval II: the report from Mogilev on the fighting at Turov, November 1920</h1>
-  <p class="sub">A Soviet staff report copied by Polish radio stations, enciphered with a letter table and a repeating additive. The table comes from a Polish Cipher Bureau decipherment of an earlier message and the additive was recovered from this one. 45 of 85 cipher words are deciphered exactly; the report tells of a brigade clearing Turov and the villages nearby.</p>
+  <p class="sub">A Soviet staff report copied by Polish radio stations, enciphered with a letter table and a repeating additive. The table comes from a Polish Cipher Bureau decipherment of an earlier message and the additive was recovered from this one. 54 of 85 cipher words are deciphered exactly; the report tells of a brigade clearing Turov and the villages nearby. A second message with the same key orders a division to report its front (34 of 45 words).</p>
   <dl class="facts">
     <dt>Date</dt><dd>29 Nov 1920</dd>
-    <dt>Read now</dt><dd>52.9% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>67.7% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="kinval1920.html">kinval1920.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kinval1920" rel="noopener">targets/kinval1920</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">no key known</span><span class="gap">needs the archive</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap">hard to read on the scan</span><span class="gap">too short to break</span><span class="gap">needs the archive</span></dd>
   </dl>
 </section>
 
@@ -79,19 +79,20 @@ THE READING
   Write-up:   https://cyphersolver.com/kinval1920.html (read it first: how the text was read, the key, the reading)
   Date:       29 Nov 1920
   Outcome:    external key matched · partial
-  Read now:   52.9% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   67.7% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/kinval1920 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [no-key-material: needs a new source] Missing code values, including 26 - blocker: no-key-material. The two decipherments leave no secure full subtraction for these positions. Some other results are outside the range of the alphabet.
-  2. [needs-physical-access: needs a new source] Damaged ordinals, place names, wording before the border, serial and signatures - blocker: needs-physical-access. The copies share defects or disagree. No sending copy or Bureau text of this report was located. The preposition cannot be recovered from a separate group.
+  1. [illegible: needs a new source] Results outside the alphabet (8 pairs) - blocker: illegible. The figures are wrong in the reception; the table itself is complete since 30 December 2026.
+  2. [too-short: needs a new source] no. 37: теконт литер г, ноу, км, and six words with a wrong figure - blocker: too-short. The abbreviations stand once each; no second copy of the message is known.
+  3. [needs-physical-access: needs a new source] Damaged ordinals, place names, wording before the border, serial and signatures - blocker: needs-physical-access. The copies share defects or disagree. No sending copy or Bureau text of this report was located. The preposition cannot be recovered from a separate group.
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] siblings: — Compared all three witnesses and the April 1921 message on pp. 61–62. The latter uses a different additive.
   [x] clear-pages: — Checked pp. 55–75. The neighbouring Bureau clear texts refer to other messages.
   [x] known-keys: — Compared both Bureau examples in the file and the catalogue’s key search.
   [x] print: — Checked Polish and Russian collections, including the report on the Mozyr district. The search limits are in PRIOR_ART.md.
-  [x] key-rebuild: — Required complete external subtractions, removed 26 and repeated the period fit.
+  [x] key-rebuild: — Required complete external subtractions and repeated the period fit. The Bureau's full table (631/1 p. 39) closed the open values on 30 December 2026.
   [x] retry: — Replaced the relay composite with the full manuscript and compared the other copies sign by sign. An OCR screen of files 653, 660, 663 and 665 found no additional reading. Handwriting is poorly indexed.
 
 STEPS
@@ -132,8 +133,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">no key known</span> Missing code values, including 26 - blocker: no-key-material. The two decipherments leave no secure full subtraction for these positions. Some other results are outside the range of the alphabet.</li><li><span class="gap">needs the archive</span> Damaged ordinals, place names, wording before the border, serial and signatures - blocker: needs-physical-access. The copies share defects or disagree. No sending copy or Bureau text of this report was located. The preposition cannot be recovered from a separate group.</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> — Compared all three witnesses and the April 1921 message on pp. 61–62. The latter uses a different additive.</li><li>&#9745; <b>clear-pages</b> — Checked pp. 55–75. The neighbouring Bureau clear texts refer to other messages.</li><li>&#9745; <b>known-keys</b> — Compared both Bureau examples in the file and the catalogue’s key search.</li><li>&#9745; <b>print</b> — Checked Polish and Russian collections, including the report on the Mozyr district. The search limits are in PRIOR_ART.md.</li><li>&#9745; <b>key-rebuild</b> — Required complete external subtractions, removed 26 and repeated the period fit.</li><li>&#9745; <b>retry</b> — Replaced the relay composite with the full manuscript and compared the other copies sign by sign. An OCR screen of files 653, 660, 663 and 665 found no additional reading. Handwriting is poorly indexed.</li></ul>
+<ul class="gaplist"><li><span class="gap">hard to read on the scan</span> Results outside the alphabet (8 pairs) - blocker: illegible. The figures are wrong in the reception; the table itself is complete since 30 December 2026.</li><li><span class="gap">too short to break</span> no. 37: теконт литер г, ноу, км, and six words with a wrong figure - blocker: too-short. The abbreviations stand once each; no second copy of the message is known.</li><li><span class="gap">needs the archive</span> Damaged ordinals, place names, wording before the border, serial and signatures - blocker: needs-physical-access. The copies share defects or disagree. No sending copy or Bureau text of this report was located. The preposition cannot be recovered from a separate group.</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> — Compared all three witnesses and the April 1921 message on pp. 61–62. The latter uses a different additive.</li><li>&#9745; <b>clear-pages</b> — Checked pp. 55–75. The neighbouring Bureau clear texts refer to other messages.</li><li>&#9745; <b>known-keys</b> — Compared both Bureau examples in the file and the catalogue’s key search.</li><li>&#9745; <b>print</b> — Checked Polish and Russian collections, including the report on the Mozyr district. The search limits are in PRIOR_ART.md.</li><li>&#9745; <b>key-rebuild</b> — Required complete external subtractions and repeated the period fit. The Bureau's full table (631/1 p. 39) closed the open values on 30 December 2026.</li><li>&#9745; <b>retry</b> — Replaced the relay composite with the full manuscript and compared the other copies sign by sign. An OCR screen of files 653, 660, 663 and 665 found no additional reading. Handwriting is poorly indexed.</li></ul>
 <h2>Needs the archive</h2><p>These gaps can only be closed from the original or a book out of reach. If you can visit or order, take one: <a href="archives.html">all archive requests</a>.</p><ul class="gaplist"><li><b>ar-2757</b> Centralne Archiwum Wojskowe (Wojskowe Biuro Historyczne), Warsaw: Damaged ordinals, place names, wording before the border, serial and signatures (open, <a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=archive-visit.yml&amp;request=ar-2757" rel="noopener">I can do this</a>)</li></ul>
 
 <h2>Send a result</h2>

@@ -135,4 +135,4 @@ By authorization of ⟦the Leadership, the Leader of the Lviv Region of the OUN 
 
 Postii [Station], June 1953.
 
-P.S. Taking advantage of the opportunity, I am sending a short letter to my ⟦brother⟧, which I ask, if there is such a possibility, to forward to ⟦Belgium⟧ (the last letter my ⟦brother⟧ sent from there came via ⟦Lieutenant Yavir⟧). Thanking you in advance for this trouble. ⟦Chernets⟧.
+P.S. (A private matter; left out here.) ⟦Chernets⟧.
