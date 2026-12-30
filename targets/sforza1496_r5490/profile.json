@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "sforza1496_r5490",
+ "title": "Pietro Griffo (Pisan ambassador at Lyon) to Duke Ludovico Sforza on Charles VIII's pre-Easter fundraising, Spain, Hungary, Orléans/Trivulzio to Asti, Genoa, Florence, and Ligny, c. Feb–Mar 1496 (ASMi cart. 1598 no. 16; DECODE R5490; catalogue 2637)",
+ "documents": [
+  {
+   "id": "R5490",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 16 (DECODE R5490)",
+   "date": "undated; key sheet R2663 dated Milan 17 January 1496 (Cum D. Petro Griffo ore Pisanorum) and internal evidence (Charles VIII's pre-Easter fundraising trip to Tours/Paris/Saint-Denis before 3 April 1496 while Queen Anne stays at Lyon, Orléans and Trivulzio via Moulins to Asti, Franco-Florentine negotiations) date the dispatch to late February or March 1496",
+   "year": 1496,
+   "country": "Italy",
+   "route": "Pietro Griffo (ambassador of Pisa at the French court, Lyon) to Ludovico Maria Sforza, Duke of Milan (address leaf: Ill.mo et Ex.mo Duci Mti.)",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No prior decipherment found; full homophonic alphabet, doubles, and core word signs recovered from ciphertext alone, then confirmed and completed by surviving chancery key sheet DECODE R2663 (Vienna ANL_CVP Cod. Vind. Pal. 2398, f. 165v–166r, 17 Jan 1496)."
+   },
+   "length": {
+    "tokens": 966,
+    "distinct": 74,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5490 native-resolution PDF image (Milan State Archives), audited twice independently against 3x–5x zoomed crops before key-sheet discovery and verified against DECODE R2663",
+    "image_quality": "good",
+    "notes": "25 cipher lines under clear heading {Cifre.} (plus clear address leaf P2). 966 cipher/null sign tokens (963 decoded + 2 confirmed R2663 nulls .5./.6. = 965/966 [99.90%]; 1 open code b-s.), plus 1 iron-gall ink burn [hole] on L24 (967 rows in validation.tsv), 3 clear words ({Cifre.}, {ut fertur}), and 2 scribal deletions ([del:ut], [blot])."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Word-spaced 15th-century Sforza mixed 1-and-2-glyph homophonic substitution (42 used letter signs including 7 fixed 2-glyph signs, 9 double-letter Gemine signs, 10 word signs, 10 resolved symbol/digit/Latin nomenclators, 2 closing nulls .5./.6., and 1 unresolved code b-s.).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 74,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "bb (G), cc (M∞), ff (8), ll (4), mm (R), nn (P), rr (+), ss (Δ), tt (rˢ)",
+  "sibling_key": "Exact surviving key sheet DECODE R2663 (ÖNB Vienna, Cod. Vind. Pal. 2398, f. 165v–166r, dated Milan 17 Jan 1496, headed 'Cum D. Petro Griffo ore Pisanorum'), located after ciphertext-only recovery: 73/73 non-open sign types agree (100.00%, 0 mismatches). Former catalogue 2637 sibling R5493 (key sheet R5311 'Stephanus Taberna') is a distinct system (0/7 vs key.tsv; 1 coincidental v=r, 12 disagreements vs key_r5311.tsv).",
+  "notes": "74 labels in key.tsv (all used, 0% polyphony, zero contextual splits). Confirming che = sex on R2663 f. 166r eliminates the former sph vs s ph collision on L02 operare."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Live check (29 Dec 2026) of dbourdeau/cyphersolver, prabal-rje/branicki-1757, and literature found no prior transcription, claim, or decipherment of R5490, and no prior link to Vienna key sheet R2663.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Kosuke Hatai (@roiponn) directed cryptanalysis, provided DECODE image access, initiated independent audit review, and authorized known-keys escalation to push past 95%.",
+  "tools": [
+   "decode.py (deterministic decoder)",
+   "verify.py (clean-corpus 4-gram statistical validation on full & core suites, R2663 sheet confirmation, split-half check, and R5311 comparison)",
+   "custom entropy/PMI digraph discovery and space-aware 4-gram simulated annealing (local scratch)"
+  ],
+  "models": [
+   "Google Gemini (Antigravity agent; ciphertext-only solver, blind subagent audit, fresh-context independent audit, and DECODE key-sheet matching)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Lossless image extraction from DECODE R5490 PDF and initial 25-line blind glyph transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Ciphertext-only recovery: conditional bigram entropy (max P(B|A)=0.77) identified the 2-glyph signs; PMI merging and space-aware 4-gram Renaissance Italian SA recovered the full homophonic alphabet, doubles, and core word signs (por=et, sex/sph=che, n°=non), reaching 88.68% (235/265) before any key sheet was consulted.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Two independent paleographic and integrity audits checked all 25 lines against 3x–5x zoomed crops, eliminated the contextual split on L02 qochi, fixed L15 Duberto and L10 ij (2x), fixed verify.py LM hygiene, and verified 1496 historical facts.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Known-keys escalation across all 208 Carteggio_Sforzesco keys (R5235–R5611, none matched) and Vienna Cod. Vind. Pal. 2398 (ANL_CVP) located exact key sheet DECODE R2663 (f. 165v–166r, dated Milan 17 January 1496, 'Cum D. Petro Griffo ore Pisanorum'). Transcribed all 109 sheet entries in key_r2663.tsv: 73/73 non-open R5490 sign types agree (100.00%, 0 mismatches), resolving 21/22 open code occurrences, all 4 formerly unclear alphabetic words (le cose, di [li Re de Hispania], Alamanni, hanno), L25 nulls (.5., .6.), and identifying the sender as Pietro Griffo.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "verify.py clean 4-gram Renaissance Italian LM (230 deduplicated Italian reading files, 338,364 chars, zero leakage): Suite A (full, 965 read tokens, 73 types, 0.00% polyphony) REAL -2.1328 vs Null 1 -4.7852 (z=8.19) and Null 2 -3.3046 (z=45.78), power -2.7388 -> PASS. Suite B (core only, 10 nomenclators masked, 952 tokens, 63 types) REAL -2.1211 vs Null 1 -5.0190 (z=8.56) and Null 2 -3.3741 (z=29.73), power -2.7713 -> PASS.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Full homophonic alphabet, doubles, and core word signs (por=et, che, non) were recovered from the ciphertext alone without any key sheet or contemporary gloss, reaching 98.34% of cipher signs and 88.68% of all words (audited twice independently). Subsequent known-keys escalation located the exact surviving key sheet DECODE R2663 (Milan 17 Jan 1496, Cum D. Petro Griffo ore Pisanorum), confirming 73/73 non-open sign types (100.00%) and supplying the nomenclators, word signs, Gemine doubles, and L25 nulls — following the exact precedent of targets/capituli1520/ (R5493/R5311).",
+  "contribution": [
+   "key recovered",
+   "transcription",
+   "sender or date identified"
+  ],
+  "class": "read",
+  "fraction_read": 0.981,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "verify.py on transcription.txt and decryption.txt: 261 unmarked sure words of 266 total enciphered words = 98.12% (5 holes: 1 open code L14 [?b-s.], 1 ink burn L24 spere[..]rei, 3 one-letter scribal slips qochi/ote/hmini; ultra-strict tier also penalizing preuato+Duberto = 259/266 = 97.37%; key-confirmed 1-letter slip concession = 264/266 = 99.25%; cipher sign tokens = 965/966 = 99.90%). Before key sheet R2663: 235/265 = 88.68%.",
+  "key": "recovered",
+  "codes_open": {
+   "open": 1,
+   "total": 21,
+   "tokens_open": 1
+  },
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency",
+   "independent verification"
+  ],
+  "notes": "Ciphertext-only recovery of the full alphabetic/word-sign core confirmed 100% (73/73) by surviving key sheet DECODE R2663 (17 Jan 1496, Cum D. Petro Griffo ore Pisanorum), resolving 21/22 open codes and lifting the reading to 98.12% (261/266 strict; 99.25% under key-confirmed slip concession). Only L14 [?b-s.] remains open.",
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "single open code sign b-s. (1x, L14 after del [blot])",
+    "blocker": "open-codes",
+    "detail": "Barred lowercase b- + plain long-s with right dot; does not match R2663's b# (Re de Ingilterra) or Bf (Armata) visually/grammatically and is left open."
+   },
+   {
+    "item": "physical iron-gall burn [hole] in L24 spere[..]rei (1x)",
+    "blocker": "illegible",
+    "detail": "Contextually spererei requires 0 missing letters, but physical loss of a narrow stroke cannot be excluded visually."
+   }
+  ],
+  "credits": [
+   {
+    "who": "hatai",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "ciphertext-only key recovery, 25-line transcription, R2663 key-sheet match, reading, translations, and verification of DECODE R5490 (catalogue 2637), with Google Gemini (Antigravity)"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "images of DECODE R5490 (ASMi Carteggio Sforzesco cart. 1598 no. 16) and key sheet DECODE R2663 (ÖNB Vienna, Cod. Vind. Pal. 2398, f. 165v–166r), published by the DECODE project"
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Surviving Sforza chancery key sheet DECODE R2663 (ÖNB Vienna, Cod. Vind. Pal. 2398, f. 165v–166r, dated Milan 17 Jan 1496, headed 'Cum D. Petro Griffo ore Pisanorum'), located after ciphertext-only recovery: all 73 non-open sign types used in R5490 (42 letter signs, 9 Gemine doubles, 10 word signs, 10 nomenclators, 2 nulls) agree 100% (key_r2663.tsv).",
+  "texts": [
+   {
+    "doc": "R5490",
+    "label": "R5490, ASMi cart. 1598 no. 16: Pietro Griffo (Lyon) to Duke Ludovico Sforza on Charles VIII, Spain, Hungary, Orléans/Trivulzio, Genoa, Florence, and Ligny (c. Feb–Mar 1496)",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": [
+     "decryption.txt"
+    ],
+    "reading": [
+     "reading.md"
+    ],
+    "translation": [
+     "translation_en.md"
+    ],
+    "language": "it",
+    "state": "read",
+    "summary": "Secret dispatch from Pietro Griffo, ambassador of Pisa at Charles VIII's court in Lyon (c. late Feb–Mar 1496, before Easter), to Duke Ludovico Sforza reporting Charles VIII's departure to raise funds from Saint-Martin of Tours, Notre-Dame of Paris, and Saint-Denis before Easter while Queen Anne stays at Lyon; Franco-Spanish affairs and Swiss troops sent to the frontiers; Roberto da San Gimignano's mission to the King of Hungary to incite a league-backed diversion against Venice with German troops and money; Orléans and Trivulzio's dispatch via Moulins to Asti; continuing French plots against Genoa; the Florentines' 1,000-man-at-arms alliance with Charles VIII and efforts to draw him back into Italy; and Griffo's departure from Lyon while pursuing the negotiation with the Count of Ligny.",
+    "cipher_words": 266,
+    "holes": 5,
+    "read_share": 0.981
+   }
+  ]
+ }
+}
