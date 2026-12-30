@@ -1,0 +1,193 @@
+{
+ "schema_version": 1,
+ "target": "manigault1863",
+ "title": "Capt. Joseph Manigault's Savannah Signal Office Cipher Letter (7 September 1863): Confederate Vigenere dispatch in OURDESTINYISONE (NARA RG 109, Ch. VIII Vol. 32 Misc, NAID 7557411)",
+ "documents": [
+  {
+   "id": "savannah-1863-09-07",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter VIII, Volume 32 Misc (NAID 7557411), frame 0025, MS p. 38",
+   "date": "7 Sep 1863",
+   "year": 1863,
+   "country": "Confederate States",
+   "route": "Savannah, Georgia -> Richmond, Virginia",
+   "places": {
+    "from": "Savannah, Georgia",
+    "to": "Richmond, Virginia"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Not found in Official Records Ser. I Vol. 28 Pt. 2 (warofrebellion282unit) or public web searches."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/savannah-1863-09-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan rg-109-chapter-8-volume-32-misc-0025.jpg (4525x3600 px)",
+    "image_quality": "good",
+    "notes": "Two visual transcriptions from native-resolution grayscale crops (second reader strictly blind; work/readers.tsv). 76/89 decoded units (85.4%; 76/90 verbatim ink letters = 84.4%) exact from blind first-choice shapes alone; 79/89 decoded units (88.8%; 79/90 verbatim ink letters = 87.8%; 79/92 original enciphered positions = 85.9%) exact after resolving 3 blind-listed ink alternatives (decode.py merges G14 rv into 1 keystep unit 14:rv, giving 89 units from 90 ink letters); 12 ledger-copyist letter/count slips kept verbatim and bracketed in reading."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Confederate Signal Corps Vigenere cipher on the standard 26-letter tabula recta with the 15-letter keyword OURDESTINYISONE, starting at offset 0 on the message body.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "All 20 words of the message body are enciphered in cursive (opening capital W in G01 plus lowercase letters; clear header, salutation, and closing excluded). Case-sensitive measurement counts 22 distinct symbols (uppercase W separately from lowercase w; 21 case-insensitive distinct letters, with d, k, p, q, u absent). The Savannah ledger fair copy contains four letter-count slips (three single-letter omissions and one split w -> rv) and eight single-letter substitutions (including three q -> g confusions), all kept verbatim."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Zero hits for Capt. Joseph Manigault, Lt. James Cary, or this 7 September 1863 dispatch in Official Records Ser. I Vol. 28 Pt. 2 (warofrebellion282unit) or public web searches. The phrase 'Our Destiny Is One' is recorded in published cryptology literature as a Confederate keyword attested in early-1864 dispatches.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the search scope; AI agents located the cipher letter in NARA RG 109 NAID 7557411 frame 0025, made two visual transcriptions (the second strictly blind), matched the published Confederate Signal Corps keyword OURDESTINYISONE (also surfaced by period-15 language-model scoring), verified Official Records Vol. 28 Pt. 2, and ran controls. No person has compared this reading against the source image yet.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Screened NARA RG 109 Ch. VIII Vol. 32 Misc (NAID 7557411, Signal Office Savannah) and downloaded full-resolution scan rg-109-chapter-8-volume-32-misc-0025.jpg (4525x3600 px).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two visual transcriptions of the four cursive cipher lines from native-resolution grayscale crops (second reader strictly blind without keyword or plaintext; work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ],
+   "what": "Matched the published 15-letter Confederate Signal Corps Vigenere keyword OURDESTINYISONE at offset 0 on the message body (period-15 coordinate ascent under en-modern order-4 LM also surfaced 'the ... of your ...' and the acknowledgment wording directly on the ciphertext).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Scored OURDESTINYISONE at offset 0 in control.py under lang/lm.py (en-modern, order 4, spaces=True): -3.7711 nats/char, beating all 14 wrong offsets, seven other Confederate keywords, and all 2,000 random 15-letter keys (mean -9.0163 +/- 0.4656, max -6.8895, z = 11.27, 0/2000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Searched full text of Official Records Ser. I Vol. 28 Pt. 2 (warofrebellion282unit) and public web indices: zero hits for this 7 September 1863 Manigault-to-Cary dispatch; confirmed published cryptology surveys record OURDESTINYISONE from early 1864 (four to six months later).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "read",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "read after matching with key from external sources",
+  "first_break": true,
+  "method_basis": "Matched the published 15-letter Confederate Signal Corps Vigenere keyword OURDESTINYISONE at offset 0 to Capt. Joseph Manigault's previously unpublished 7 September 1863 Savannah Signal Office letter (NARA RG 109 NAID 7557411 frame 0025, MS p. 38), an earliest archival witness to the keyword by four to six months. No clear text appears in the ledger, Official Records Ser. I Vol. 28 Pt. 2, or web searches.",
+  "key_evidence": "OURDESTINYISONE at offset 0 decodes 76/89 decoded units (85.4%; 76/90 verbatim ink letters = 84.4%) from blind first-choice shapes alone and 79/89 decoded units (88.8%; 79/90 verbatim ink letters = 87.8%; 79/92 original enciphered positions = 85.9%) after settling 3 blind-listed ink alternatives, reading all 20 of 20 cipher words (100%, 0 unread holes) as a coherent Signal Corps acknowledgment matching the clear 5 September 1863 letter immediately above it on MS p. 38; scores -3.7711 nats/char in control.py (en-modern order 4, spaces=True), beating all 14 wrong offsets, seven other Confederate keywords, and 2,000 random 15-letter keys (z = 11.27, 0/2000).",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py, replay.json, and work/readers.tsv: 20 of 20 cipher words read as sense (1.000; 0 unread holes; read_share 1.0); mechanical exactness on settled verbatim ink is 79 of 89 decoded units (0.888; G14 rv merged into 1 keystep unit 14:rv) = 79 of 90 verbatim ink letters (0.878) = 79 of 92 original enciphered positions (0.859), and 76 of 89 decoded units (0.854; 76/90 ink letters = 0.844) from blind first-choice shapes alone, with 12 ledger-copyist letter/count slips kept verbatim and bracketed in reading/savannah-1863-09-07.md.",
+  "gaps": [
+   {
+    "item": "Twelve ledger-copyist letter and count slips across nine cipher groups (G02, G04, G06, G08, G11, G14, G15, G17, G19)",
+    "blocker": "needs-physical-access",
+    "detail": "Both visual readers confirm the written cursive shapes on NARA RG 109 NAID 7557411 frame 0025 (MS p. 38); locating Lt. James Cary's received original in Richmond Signal Bureau records would settle whether each slip occurred at ledger copying or initial encipherment."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: located Capt. Joseph Manigault's 7 September 1863 Savannah Signal Office cipher letter in NARA RG 109 NAID 7557411 frame 0025, transcribed twice (second blind), matched and verified the published Confederate keyword OURDESTINYISONE, checked Official Records Vol. 28 Pt. 2 (zero hits), and ran unbiased LM controls",
+    "date": "2026-12-30"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Confederate Signal Corps Vigenere keyword OURDESTINYISONE (1863; previously recorded in published surveys from early-1864 dispatches)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "savannah-1863-09-07",
+    "label": "savannah-1863-09-07: Manigault to Cary, 7 Sep 1863",
+    "transcription": "transcription/savannah-1863-09-07.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading/savannah-1863-09-07.md",
+    "translation": "translation/savannah-1863-09-07.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 20,
+    "holes": 0,
+    "summary": "Unpublished in Official Records: Capt. Joseph Manigault in Savannah acknowledges receipt of Lt. James Cary's 1 September 1863 letter containing the new Confederate Signal Corps alphabet and keyword."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "Polyalphabetic Vigenere cipher (OURDESTINYISONE, period 15) has no single-value monoalphabetic key K for docs/_validate.py; matched controls in control.py (en-modern order 4, spaces=True) score -3.7711 nats/char, beating all 14 wrong offsets, seven other Confederate keywords, and 2,000 random 15-letter keys (z = 11.27, 0/2000)."
+  }
+ }
+}
