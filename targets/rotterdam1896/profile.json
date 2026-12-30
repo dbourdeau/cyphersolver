@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "rotterdam1896",
+ "title": "The em-dash numeric personal notice in Rotterdamsch Nieuwsblad (30 November 1896): dotted A=1..Z=26",
+ "documents": [
+  {
+   "id": "1896-11-30",
+   "read": "read",
+   "shelfmark": "Rotterdamsch Nieuwsblad (Rotterdam), No. 5741, Monday 30 November 1896, p. 3, signed O/0 (KB Delpher ddd:010177931:mpeg21:a0131)",
+   "year": 1896,
+   "date": "30 November 1896",
+   "country": "Netherlands",
+   "route": "Rotterdam newspaper personal advertisement",
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or in Rotterdamsch Nieuwsblad (November 1896 - January 1897)."
+   },
+   "length": {
+    "tokens": 33,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "KB Delpher native page scan ddd:010177931:mpeg21:p015:image (4253x6086 px JP2, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a magnified native scan crop (the second completely blind) agreed on 33 of 33 numeric tokens (100%), correcting garbled KB OCR."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Dotted numeric alphabetical rank substitution (1=a..26=z) with periods between numerals inside words, long em-dashes separating words, and a centered display symbol (O or 0) in clear below.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 16,
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, catalogue, open pull requests, KB Delpher (November 1896 - January 1897), and the open web on 29 December 2026; no earlier reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (second blind AI transcription, strict counts). AI agents searched KB Delpher, fetched the native scan, transcribed, recovered the key, ran controls and replay checks, and packaged. No person has compared the numerals with the scan yet.",
+  "tools": [
+   "KB Delpher SRU API and resolver",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, native-scan transcription, second blind AI transcription, ciphertext-only key recovery, permutation control, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "KB Delpher SRU searches of 1850-1940 Dutch newspaper advertisements for numeric A=1..Z=26 patterns located the 30 November 1896 personal advertisement in Rotterdamsch Nieuwsblad.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Native-scan AI transcription and a separate blind AI transcription from a magnified crop of the 4253x6086 px JP2 scan agreed on 33 of 33 numeric tokens (100%), restoring the OCR-mangled opening words 7.18.9.20 and 3.15.5 and closing 8.15.15.18.20.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Exhaustive ciphertext-only search (derive_key.py) over 104 forward, reversed, 25-letter I=J, and no-Q alphabetical numeric encodings using nl-modern order-4 LM automatically recovered standard A=1..Z=26 (-2.16876 nats/char, +2.93144 over runner-up).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 9 of 10 cipher words exact (90.0%, short-text floor; 32 of 33 numeric tokens = 97.0%) under key.tsv with 1 marked single-digit compositor slip ([hoe]) and 0 unmarked silent differences. control.py (5,000 random permutations) yields obs -2.16876 vs null -7.58693 +/- 0.79699 (z = +6.80, p = 0.0).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Exhaustive ciphertext-only search over 104 alphabetical numeric encodings on nl-modern order-4 LM uniquely selects A=1..Z=26 (-2.16876 nats/char, +2.93144 over runner-up), decoding 32 of 33 numeric tokens verbatim into a coherent 10-word Dutch personal notice.",
+  "key_evidence": "Zero-free-parameter alphabetical rank mapping (1=a..26=z) reproduces 9 of 10 cipher words (90.0%; 32 of 33 numeric tokens = 97.0%) with one marked single-digit slip (3 for 8 in [hoe]).",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 9 of 10 cipher words exact (90.0%, short-text floor; 32 of 33 numeric tokens = 97.0%; 1 single-digit compositor slip 3.15.5 -> [hoe]).",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "33 numeric tokens (below docs/_validate.py's 40-token / 80-letter monoalphabetic-refit floor) under a zero-free-parameter alphabetical rank mapping (1=a..26=z); derive_key.py --check (+2.93144 nats/char), control.py (5,000 random permutations: z = +6.80, p = 0.0), and docs/_replay.py --check confirm the reading."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling (ajbeling), with AI agents: located in KB Delpher, blind double-transcribed from native scan, recovered key from ciphertext-only, ran permutation control, and translated."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Line 1 word 2 [hoe] (1 word, printed 3.15.5 = coe)",
+    "blocker": "needs-physical-access",
+    "detail": "The 1896 letterpress clearly prints 3.15.5 (misreading handwritten 8 as 3); only the unpreserved original manuscript advertisement could confirm the source of the slip."
+   },
+   {
+    "item": "Identities of 'Grit' and signer O/0",
+    "blocker": "no-key-material",
+    "detail": "No surname or address accompanies the notice."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1896-11-30",
+    "label": "Rotterdamsch Nieuwsblad (No. 5741), Monday 30 November 1896, p. 3, signed O/0",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 10,
+    "holes": 1,
+    "read_share": 0.9,
+    "floor_used": true,
+    "summary": "Brief anonymous Dutch agony-column appeal signed O/0 asking 'Grit, [how] is it that I hear nothing from you.'",
+    "note": "9 of 10 cipher words exact (90.0%, short-text floor; 32 of 33 numeric tokens = 97.0%), 1 marked single-digit slip ([hoe]), 0 unmarked silent differences."
+   }
+  ]
+ }
+}
