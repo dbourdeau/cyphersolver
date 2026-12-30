@@ -10,7 +10,7 @@ Compares the Huntington mssEC 47 Book No. 2 route (up 6, down 7, up 2, down 1, u
 against 1,000 random column orders and up/down directions on the exact same 8 column chunks.
 
 Run from repository root:
-    python3 targets/gilmore1865/control.py
+    python3 targets/eckertdana1864/addition_2026-12-30/gilmore/control.py
 """
 import collections
 import importlib.util
@@ -21,7 +21,7 @@ import re
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[3]
 sys.path.insert(0, str(ROOT))
 from lang import corpora, lm  # noqa: E402
 

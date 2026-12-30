@@ -1,6 +1,6 @@
 # nfish1875: Nicholas Fish to Secretary of State Hamilton Fish, Berlin, 7 December 1875 (Sevellon A. Brown's May 1875 State Department Quagmire III cipher)
 
-Status: read (53 of 53 plaintext words read = 100.0%, 0 unread; 234 of 247 ciphertext letters = 94.7% exact after reconciling 8 cursive ink alternatives listed by the blind reader, 226 of 247 = 91.5% exact from blind first-choice shapes alone, with 13 single-letter Berlin clerk copy slips preserved verbatim in the transcription and bracket-marked in the reading).
+Status: read in part (41 of 53 plaintext words exact = 77.4%, 12 holes for words containing a corrected clerk-copy letter; 53 of 53 words understood in context; 234 of 247 ciphertext letters = 94.7% exact after reconciling 8 cursive ink alternatives listed by the blind reader, 226 of 247 = 91.5% exact from blind first-choice shapes alone, with 13 single-letter Berlin clerk copy slips across 12 words preserved verbatim in the transcription and bracket-marked in the reading).
 
 ## The document
 
@@ -76,7 +76,7 @@ Two separate visual transcriptions were produced from the NARA scan (first by th
 
 ## Remaining gaps
 
-- **Thirteen single-letter clerk copy slips on the Berlin file copy** (`G06 e`, `G09 o`, `G10 g`, `G12 u`, `G13 p`, `G22 a`, `G31 a`, `G32 g`, `G39 e`, `G43 o`, `G47 x`, `G48 g`, `G49 u`): blocker: `needs-physical-access`. None affects the reading of any word (all 53 words are unambiguous); the original received Western Union cable slip or missing Enclosure 4 translation sheet in NARA RG 59 State Department cable files would confirm whether each slip entered during Berlin file-copying or transatlantic transmission.
+- **Thirteen single-letter clerk copy slips on the Berlin file copy** (`G06 e`, `G09 o`, `G10 g`, `G12 u`, `G13 p`, `G22 a`, `G31 a`, `G32 g`, `G39 e`, `G43 o`, `G47 x`, `G48 g`, `G49 u`): blocker: `needs-physical-access`. Twelve words contain a corrected letter and are counted as holes under the strict rule (41 of 53 exact = 77.4%, read in part; 53 of 53 words understood in context); the original received Western Union cable slip or missing Enclosure 4 translation sheet in NARA RG 59 State Department cable files would confirm whether each slip entered during Berlin file-copying or transatlantic transmission.
 
 ## Prior art
 
