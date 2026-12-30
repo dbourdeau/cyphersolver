@@ -4,8 +4,10 @@
 
 | run | clear before | cipher | clear after |
 |---|---|---|---|
-| p1.01 | le acompaño | ⟦la clave del mayor manuel {(j)·menez/Jiménez} labora jefe del⟧ | cuarenta y |
+| p1.01 | le acompaño | ⟦la clave del mayor manuel (j)imenez labora jefe del⟧ | cuarenta y |
 | p1.02 | cuarenta y | ⟦siete {r·gimi/regimiento}⟧ | en |
 | p1.03 | en | ⟦to⟧ | en |
 | p1.04 | en | ⟦tuxtla⟧ | Gtz. |
-| p1.05 | Aunque | ⟦{elma·or/el mayor}⟧ | es antiguo conocido |
+| p1.05 | Aunque | ⟦el mayor⟧ | es antiguo conocido |
+
+p1.01 (35) and p1.05 (first figure of 22): a person chose the shapes 3, 5 and 2 (30 Dec 2026). See the notes, "Six doubted figures compared by a person".

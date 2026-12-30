@@ -14,4 +14,6 @@
 | p1.08 | desde la | ⟦ca⟧ | ñ |
 | p1.09 | ñ | ⟦ada⟧ | hasta |
 | p1.10 | hasta | ⟦la costa⟧ | y que desea saber |
-| p2.01 | si hay alguna inteligencia | ⟦con {flores/flores}⟧ | Ud debe conocer mejor los |
+| p2.01 | si hay alguna inteligencia | ⟦con flores⟧ | Ud debe conocer mejor los |
+
+p2.01: the second figure of 62 is under the library's mark; a person chose the shape 2 (30 Dec 2026). The letter stays decoded, not read. See the notes, "Six doubted figures compared by a person".

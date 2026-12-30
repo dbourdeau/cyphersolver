@@ -4,8 +4,8 @@
 
 | run | English |
 |---|---|
-| p1.01 | the key of Major Manuel [Jiménez] Labora, commander of the |
+| p1.01 | the key of Major Manuel Jiménez Labora, commander of the |
 | p1.02 | (forty-)seventh [regiment] |
 | p1.03 | [to] |
 | p1.04 | Tuxtla |
-| p1.05 | [the major] |
+| p1.05 | the major |
