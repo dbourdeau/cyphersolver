@@ -1,6 +1,6 @@
 # Jean de La Croix de Chevrières to Henri IV, Turin, 6 May 1607
 
-*Note of 24 December 2026: the main files now have the reading of 23 December. 150 of 170 cipher groups are spelled by the clerk's glosses alone, 164 of 170 with the clear leaf f. 62. The text from here to the section on the clear slip describes the state of 11 December 2026, whose files are in `main_20261211/`. See the last section.*
+*Note of 24 December 2026 (recounted 30 December 2026 under PR #4889): the main files have the reading of 23 December. By the clerk's glosses alone, 150 of 170 cipher groups (88.2%, 20 open) are spelled; with the clear leaf f. 62 (recounted in `clear_words_2026-12-30.tsv` and `recount.py --check`), 164 of 170 cipher groups (96.5%, 6 open; 162 of 170 = 95.3% without the two one-letter slips M04.04 and M11.06) count as read, keeping the 150 key-alone count side by side. The text from here to the section on the clear slip describes the state of 11 December 2026, whose files are in `main_20261211/`. See the last two sections.*
 
 The closing passage attributes an unidentified matter to a design concerning Geneva (*l’attribue au dessein de Genève*). On the verso, La Croix names Léopold, speaks of his marriage, and writes that the Marquis of Castillon has spoken for someone. The proposed spouse remains unidentified. [Recto, canvas 536](https://gallica.bnf.fr/ark:/12148/btv1b90573494/f536.item) · [Verso, canvas 535](https://gallica.bnf.fr/ark:/12148/btv1b90573494/f535.item)
 
@@ -211,3 +211,17 @@ Rows of `key.tsv` (40):
 | `tt=` | c | new | clear leaf f. 62 only | leaf:B03.02 |
 
 Other files: `replay.py` (leaf state, commonest value, checks of the French and English, new counts), `replay.json`, `replay.tsv` and `validation.tsv` (rebuilt), `reading_fr.md` and `translation_en.md` (replaced), `profile.json` (count, gaps, summary, length, prior solution, statistical test, one new step). The review grade in `profile.json` was given to the reading of 11 December and is left as it is, for the maintainers to renew.
+
+## Clear-copy recount (30 December 2026)
+
+Under the clear-copy rule (PR #4889 / #4993), [clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv) and [recount.py](recount.py) recount all 20 non-strict cipher groups against the contemporary clear leaf on f. 62 (`verification_kubafracek/slip_f62.txt`, found and transcribed by Jakub Frąckiewicz / KubaFracek in PRs #3440 and #3519). No transcription, key, decryption, `state`, or `reading_review` is changed.
+
+| Basis | Groups read | Open | Share |
+|---|---:|---:|---:|
+| By the clerk's glosses alone (`decryption.tsv` `status=strict`) | 150 / 170 | 20 | 88.2% |
+| With clear leaf f. 62 (`clear_words_2026-12-30.tsv`, reviewed) | **164 / 170** | **6** | **96.5%** |
+| Without the two 1-letter cipher slips (`M04.04` *six*, `M11.06` *temps*) | 162 / 170 | 8 | 95.3% |
+
+- **Counted (+14):** 12 non-conflicting `leaf` groups (`B02.05` *mais*, `B02.11` *naissent*, `B03.02` *discours*, `B04.02` *mais*, `B07.06` *ha*/*a*, `B07.12` *opinion*, `B08.04` *frere*, `B09.05` *c’est*, `B10.07` *advis*, `M01.03` *dehors*, `M02.03` *car*, `M11.01` *c’est*) plus 2 one-letter cipher slips standing verbatim at their slots on f. 62 (`M04.04` `siy` -> *six*, `M11.06` `semps` -> *temps*).
+- **Kept open (6):** `B07.13` (`6dd`, glossed *de* five times on 11 May and *qui* on 13 May) and `M03.09` (`19`, glossed *le roi d'Espagne* on 11 May) are withheld because they contradict `glosses.tsv`; `B04.03` (`ncy` vs *elles(?)*), `B04.10` (`main+15` vs *amoindrist*), `M02.08` (`iuprs` vs *fort*), and `M03.11` (line-end marks absent from f. 62) stay open.
+- **Limits and maintainer question:** the scans of f. 62 (Gallica views 486 and 485) were **not** checked on the scan for this recount; the recount relies on `verification_kubafracek/slip_f62.txt`. On the 150 strict gloss-read groups, f. 62 agrees on 141 (94.0%) and departs in wording at 9 places (including *les trouppes dudit conte de fuentes* for *le souspeson* and *amoindrist* for *a [main-15]*), so whether f. 62 qualifies as a clear copy under #4889 is left to the maintainers. Run `python3 targets/lacroix1607/recount.py --check`.
