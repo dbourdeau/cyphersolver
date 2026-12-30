@@ -22,7 +22,7 @@ Numbers for letters in no order: 1 D, 3 G, 4 B, 5 K, 6 F, 7 L, 8 A, 9 I, 10 R, 1
 
 ## Why the key is right
 
-- The same 26 values give connected German in eight notices, with *Brief erhalten* in six of them and names of real places near Prague and in northern Bohemia: Liboch, Turnau, Dobrichowitz, Neratowitz.
+- The same 26 values give connected German in eight notices, with *Brief* and *erhalten* in six of them and names of real places near Prague and in northern Bohemia: Liboch, Turnau, Dobrichowitz, Neratowitz.
 
 ## The second key
 

@@ -11,11 +11,11 @@ Together 217 of 221 cipher words (98.2%). Words in clear on the page are not cou
 
 ## The key
 
-The alphabet has 24 letters (i and j are one letter, so are u and v). In the first line of cipher each letter is moved one place on, in the second line two places, in the third three, and so on to 23. In the second passage the count starts again with one. In addition a few signs stand for whole words: a bar for *Arm*, the sign of Libra for *Wage*, a triangle for *Gewicht*, a circle for *Schale*, two strokes for *multiplicirt*, a row of points for *Theile*. The meaning of the signs is taken from the sense and from the lines in clear, where Voigt uses the same signs.
+The alphabet has 24 letters (i and j are one letter, so are u and v). In the first line of cipher each letter is moved one place on, in the second line two places, in the third three, and so on to 23. In the second passage the count starts again with one. In addition a few signs stand for whole words: a bar for *Arm*, the sign of Libra for *Wage*, a triangle for *Gewicht*, a circle for *Schale* (once, in brackets, for *Auge*), two strokes for *multiplicirt*, a row of points for *Theile*. The meaning of the signs is taken from the sense and from the lines in clear, where Voigt uses the same signs.
 
 ## Why the key is right
 
-The shift follows the lines without a break through 26 lines, and the words give connected German. The two arms of 13 and 12 parts agree with the sum in clear on the same page: 312 to 288.
+The shift follows the lines without a break through 26 lines, and the words give connected German. The two arms of 13 and 12 parts agree with the sum in clear on the same page: 312 to 288. The 11 1/3 pounds do not: twelve pounds would give 11 1/13 (noted by the contributor).
 
 ## Found before
 

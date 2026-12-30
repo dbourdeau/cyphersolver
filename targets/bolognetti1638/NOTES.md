@@ -15,7 +15,7 @@ Numbers written without a break. Two figures stand for a letter (most letters ha
 
 ## Why the key is right
 
-The key was built by the contributor from pairs of cipher and decipherment in the same volume; the review did not open these pairs. The text confirms itself: the first words are those written in clear above the cipher (*Essendo uscito più volte*), and the generalship of Cîteaux, Marshal d’Estrées in Rome and Richelieu fit the date.
+The key was built by the contributor from pairs of cipher and decipherment in Barb. lat. 8175 and 8178; the review did not open these pairs. The text confirms itself: the first words are those written in clear above the cipher (*Essendo uscito più volte*), and the generalship of Cîteaux, Marshal d’Estrées in Rome and Richelieu fit the date.
 
 ## Found before
 

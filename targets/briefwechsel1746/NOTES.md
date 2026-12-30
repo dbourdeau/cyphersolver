@@ -23,7 +23,7 @@ No earlier decipherment was found: the project’s own files, and a web search (
 
 ## The count
 
-Three words have a wrong letter in the print: *bdbebnkfo* (acadamien), *spmmfo* (rollen for *sollen*, the s was not moved) and *benbohmfo* (admanglen for *ermanglen*). The sense is clear, but by our rule they are holes: 34 of 37 words are 91.9%, and the rule for short texts allows two holes, not three.
+Three words have one or two wrong letters in the print: *bdbebnkfo* (acadamien), *spmmfo* (rollen for *sollen*, the s was not moved) and *benbohmfo* (admanglen for *ermanglen*). The sense is clear, but by our rule they are holes: 34 of 37 words are 91.9%, and the rule for short texts allows two holes, not three.
 
 ## Checked in the review (30 December 2026)
 
@@ -35,7 +35,7 @@ The key was run by script (check.py) and the words were counted again. An AI age
 
 ## Remaining gaps
 
-- three words printed with a wrong letter: *acad[e]mien*, *[s]ollen*, *[er]manglen* - blocker: illegible; the print itself is wrong; no second edition is known to us
+- three words printed with one or two wrong letters: *acad[e]mien*, *[s]ollen*, *[er]manglen* - blocker: illegible; the print itself is wrong; no second edition is known to us
 - the end: the cipher stops after *bis an das* - blocker: illegible; one word, perhaps *Ende*, is not printed
 
 ## Escalation

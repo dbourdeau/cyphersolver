@@ -25,7 +25,7 @@ No earlier decipherment was found: the project’s own files, and a web search (
 
 ## The count
 
-**Changed in the review.** The number 58 is a second number for *n*: it stands clearly six times (*accennarmi*, *anzi*, *usandole*, *tornaua*, *grande*, *benignissimi*). The contributor had written 08 there and gave 58 the value *f*. In six places he had changed the figures so that the word came out right; here the figures of the page stand and the word is a hole: *quanto* (155, not 154), *che* (12, not 13), *nel* (19, not 14), *lui* (41, not 75), *risposta* (03 and 05 exchanged), *sentito* (05, not 08).
+**Changed in the review.** The number 58 is a second number for *n*: it stands clearly six times (*accennarmi*, *anzi*, *usandole*, *tornaua*, *grande*, *benignissimi*). The contributor had written 08 there and gave 58 the value *f*. In six places he had changed the figures so that the word came out right; here the figures of the page stand and the word is a hole: *quanto* (155, not 154), *che* (12, not 13), *nel* (19, not 14), *lui* (41, not 75), *risposta* (03, not 05), *sentito* (05, not 08).
 
 ## Checked in the review (30 December 2026)
 

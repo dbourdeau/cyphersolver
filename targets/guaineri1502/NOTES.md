@@ -28,7 +28,7 @@ By our rule a word counts only when the key gives it exactly. The contributor co
 
 ## Checked in the review (30 December 2026)
 
-The key was run by script (check.py) and the words were counted again. An AI agent compared the page images: **The signs were not compared with the manuscript by us.** The site of the library in Jena shows a check against robots, and the review stopped there. All signs are the contributor’s. No person has checked the signs or the reading.
+The key was run by script (check.py) and the words were counted again. **The signs were not compared with the manuscript by us.** The site of the library in Jena shows a check against robots, and the review stopped there. All signs are the contributor’s. No person has checked the signs or the reading.
 
 ## Transcription doubts
 
@@ -38,7 +38,7 @@ The key was run by script (check.py) and the words were counted again. An AI age
 
 ## Remaining gaps
 
-- ?OPPOSD on line 10, and the first letters of two words on lines 1 and 4 - blocker: illegible; unclear or overwritten signs, by the contributor
+- ?OPPOSD on line 10, and one sign each in two words on lines 1 and 4 - blocker: illegible; unclear or overwritten signs, by the contributor
 - nine words with a slip or a sign too like another, among them *illi[n]at* three times - blocker: illegible; the scribe closed the sign for n so that it looks like r, or left a letter out
 - *spermati[z]et* - blocker: illegible; one sign serves for d and z
 
