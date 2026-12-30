@@ -1,0 +1,19 @@
+# Giovanni Battista Spinelli to Pedro de Urrea, Venice, 16 April 1512 (DARA C_CRAR/000001/0055 and 0056): the fifteen cipher words (8 in Letter A, 7 in Letter B) that key_v2.tsv alone does not settle (slips, disputed signs, single-occurrence values, blots) and that stand clearly in the contemporary interlinear glosses written above or below the cipher lines (glosses.md and the blind second gloss reading of 2 Dec 2026 in NOTES.md). Counted as read since 30 December 2026 (decisions in PR #4889 and PR #4993).
+# Seven holes stay open: Letter A (3): A1.02 timore (gloss has "sotembre"), A2.07 coe (not in gloss), A2.09 pagheno (gloss garbled "spagneno"/"pag.eno"); Letter B (4): B1.04 [la S.] (position mismatch in gloss), B1.04 e (gloss has "et", not "e"), B3.02 alcune (gloss incomplete "al ..."), B3.02-03 terre (gloss incomplete "al ..ma terra").
+# Checked by recount.py --check.
+letter	lines	word	key_status	gloss form	source file	folio	context in interlinear gloss	why key alone does not settle it
+A	A1.02	dubitando	H	dubitando	glosses.md	C_CRAR/000001/0055	[sotembre] dubitando	sign o gives c in key; b wanted (blind gloss check 2 Dec 2026 confirms)
+A	A2.01	dubito	H	dubito	NOTES.md	C_CRAR/000001/0055	"dubito" (A2.01)	sign o gives c in key; b wanted (read blind in gloss 2 Dec 2026)
+A	A2.04	[la S.]	H	la S.	glosses.md	C_CRAR/000001/0055	hagio confortato la S. de [Bolognia] ad dare	lone sign p (l elsewhere) where gloss writes la S.
+A	A2.07	milia	H	milia	glosses.md	C_CRAR/000001/0055	li dece milia fanti	last sign under an ink blot
+A	A2.08	spagnioli	P	esspanyoli	glosses.md	C_CRAR/000001/0055	esspanyoli soplendo de fanti	g sign disputed between readers
+A	A2.09	se	P	se	NOTES.md	C_CRAR/000001/0055	The gloss has "se pag.eno li"	looped hxA seen once and disputed (read blind in gloss 2 Dec 2026)
+A	A2.10	[la S.]	H	la S.	glosses.md	C_CRAR/000001/0055	so certo che la S. de bolognia	lone sign p (l elsewhere) where gloss writes la S.
+A	A3.01	delibera	H	delibera	glosses.md	C_CRAR/000001/0055	solo papa lo move era delibera	sign o gives c in key; b wanted (blind gloss check 2 Dec 2026 confirms)
+B	B1.01	pensa	P	pensa	glosses.md	C_CRAR/000001/0056	B1.01: et pensa	second sign crossed by gloss descender and disputed
+B	B1.02	de	P	de	glosses.md	C_CRAR/000001/0056	B1.02: de andarle	d sign disputed between readers
+B	B1.04	che	P	che	glosses.md	C_CRAR/000001/0056	campo per che le S	h sign disputed between readers
+B	B2.01	tutto	H	tutto	glosses.md	C_CRAR/000001/0056	or lo real tutto e venuto	lamf = t/tt occurs once (blind gloss check 2 Dec 2026 confirms)
+B	B3.01-02	contrario	H	contrario	glosses.md	C_CRAR/000001/0056	io son de contrario boto	sign overwritten by gloss descender
+B	B3.03	stato	H	stato	glosses.md	C_CRAR/000001/0056	del stato de milano	s sign read dbar?/6bar?, neither in key
+B	B3.04	restituire	H	restituire	glosses.md	C_CRAR/000001/0056	la restituire ... ala M.ta Cesarea	one sign cancelled by writer and one blotted

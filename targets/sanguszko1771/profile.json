@@ -74,10 +74,11 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-19",
+  "last_date": "2026-12-30",
   "tools": [
    "scripts/align.py, build_key.py, build_key_full.py, build_key_v2.py, make_settled.py, make_settled_v2.py, reading_count.py",
-   "test/heldout_R7523.py"
+   "test/heldout_R7523.py",
+   "recount.py"
   ]
  },
  "solution": [
@@ -190,6 +191,15 @@
    "kind": "verification",
    "what": "Claims review of the write-up by a separate read-only reviewer: 12 findings (key-test wording, superseded gloss quote, DECODE image ids, the five settled doubts in counted words, key-table descriptions, clear-text quote, glance-box wording) applied to the page, NOTES and this profile. The DECODE record serves the images as IMG_R7523_I33986_P1 and _P2; img33987/img33988 are this folder's labels.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after Daniel Bourdeau's decisions in PR #4889 and PR #4993: a cipher word spoilt by the clerk or resting on a single-occurrence sign counts as read when the interlinear decipherment written over the cipher gives it clearly. Two of the six key-alone holes (moge in C11, częsci in C12) stand unambiguously in transcription/gloss_v2.txt (clear_words_2026-12-30.tsv, recount.py --check): 100 of 104 cipher words (0.962, 4 holes), 98 of 104 (0.942) by key v2 alone. Four holes stay open (ułożyć, bardziej, vieux, C13 end mark).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -237,10 +247,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.942,
+  "fraction_read": 0.962,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading/READING_table.tsv by scripts/reading_count.py (v2, 19 Dec 2026): 98 of 104 cipher words given letter for letter by key/key_v2.json on transcription/R7523_settled_v2.txt; 6 holes, one of them the unglossed last mark of C13 counted as one unread word (without it 98 of 103, 95.1%). Before (v1, 11 Dec 2026): 79 of 102 (77.5%).",
+  "fraction_read_source": "recount.py --check: 100 of 104 cipher words (0.962, 4 holes): 98 of 104 (0.942) given letter for letter by key/key_v2.json alone (reading/READING_table.tsv, scripts/reading_count.py; v1 was 79 of 102, 0.775), plus 2 words (moge in C11, częsci in C12) given clearly by the contemporary interlinear decipherment above the cipher lines (transcription/gloss_v2.txt; clear_words_2026-12-30.tsv).",
   "provenance": "project",
   "verification": [
    "contemporary decipherment",
@@ -281,10 +291,10 @@
      "date": "2026-12-23",
      "note": "Coherent Polish and French with six holes; some words lean on the gloss of the time. Read from the text only; images not compared."
     },
-    "read_share": 0.942,
+    "read_share": 0.962,
     "cipher_words": 104,
-    "holes": 6,
-    "note": "Words counted on the reading (the cipher has no word spaces): 104 words, 98 given letter for letter by key v2; the unglossed last mark of C13 counts as one unread word. v1 (11 Dec 2026): 79 of 102.",
+    "holes": 4,
+    "note": "100 of 104 (0.962): 98 of 104 (0.942) given letter for letter by key v2 alone, plus 2 words (moge in C11, częsci in C12) from the contemporary interlinear decipherment (transcription/gloss_v2.txt; clear_words_2026-12-30.tsv). Four holes stay open (ułożyć, bardziej, vieux, and the unglossed last mark of C13). v1 (11 Dec 2026): 79 of 102.",
     "summary": "Józef Sanguszko asks his mother how his journey abroad should be arranged with the elders, and says the place must be near the border: Wro: (Wrocław?), Gdańsk or Königsberg, and that Zamoyski should be consulted. He wonders that he has no word of Repnin, the former Russian ambassador, and expects Saldern's arrival to change things (Warsaw under Russian influence, 1768-1771)."
    }
   ],
@@ -298,15 +308,7 @@
     "blocker": "illegible"
    },
    {
-    "item": "vieux (C05): the centred-stem 9 (x) occurs once.",
-    "blocker": "too-short"
-   },
-   {
-    "item": "mogę (C11): the writer enciphered a (5) for o, and the T-sign (ę?) occurs once.",
-    "blocker": "too-short"
-   },
-   {
-    "item": "części (C12): the Z/7 sign occurs once, next to a sign retouched in dark ink.",
+    "item": "vieux (C05): the centred-stem 9 (x) occurs once, and the reread interlinear gloss has aieux.",
     "blocker": "too-short"
    },
    {

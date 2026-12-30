@@ -1075,7 +1075,8 @@
   "tools": [
    "decode.py",
    "count.py",
-   "replay.py (docs/_replay.py)"
+   "replay.py (docs/_replay.py)",
+   "recount.py"
   ],
   "models": [
    "AI agents (model not named)",
@@ -1083,7 +1084,7 @@
   ],
   "sessions": 3,
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -1157,6 +1158,15 @@
    ],
    "what": "Brice Dudout, with Claude agents: the same resolution decoded with the code book: 229 of 232 words (best of 500 shuffled books: 10); 3 words are not given by the numbers as written. 52 values that key.tsv does not have were read from the scans of the book (resolution_1749oct06/book_looked_up.tsv). The rebuilt key against the book: 240 the same, 30 other spelling, ending or abbreviation, 13 different (compare.tsv). 338 entries of key.tsv compared with the scans, not blind: no error.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount of 13 March 1749 after Daniel Bourdeau's decision in PR #4889: 15 of its 16 slip words stand at their exact places in 1749mar13_clear_copy.txt (inv. 4051, scans 21R-22L; clear_words_2026-12-30.tsv, recount.py --check), bringing 13 March 1749 to 221 of 222 (0.995; 206 of 222, 0.928, by the code book alone). Word 21 (Hertog van) stays a hole because the clear copy has Graaf van. All 28 letters: 4,310 of 4,370 (0.986), 4,295 (0.983) by the book alone; the other 27 already pass 95% by the book alone.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1177,7 +1187,7 @@
     "records": "inv. 3983, 4051, 4093, 5133",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "3600 of 3656 words with the values of the surviving book; already deciphered at the time. One letter, 13 March 1749, is read in part (206 of 222)."
+    "basis": "3600 of 3656 words with the values of the surviving book; 3615 of 3656 with the 15 slip words of 13 March 1749 supplied by its contemporary clear copy (221 of 222; 206 by the book alone)."
    }
   ],
   "contribution": [
@@ -1186,10 +1196,10 @@
    "sender or date identified"
   ],
   "first_break": false,
-  "fraction_read": 0.983,
+  "fraction_read": 0.986,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 4295 of 4370 cipher words in 28 letters, with the values of the surviving code book and the figures as written; 4226 (0.967) with every sign plain on the image. The letter of 4 and 5 March 1750: 695 of 714 (0.973); the lowest is 13 March 1749, 206 of 222 (0.928). The resolution of 6 October 1749 is not in these figures: 229 of 232 (0.987; resolution_1749oct06/resolution.py).",
+  "fraction_read_source": "recount.py --check: 4310 of 4370 cipher words in 28 letters (0.986): 4295 of 4370 (0.983; 4226 = 0.967 with every sign plain on the image) from the surviving code book alone (count.py), plus 15 slip words of 13 March 1749 from 1749mar13_clear_copy.txt (clear_words_2026-12-30.tsv; 13 March 1749 is 221 of 222, 0.995, 206 by the book alone; Hertog van stays a hole). The other 27 letters already pass 95% by the book alone. The resolution of 6 October 1749 is not in these figures: 229 of 232 (0.987; resolution_1749oct06/resolution.py).",
   "codes_open": {
    "open": 0,
    "total": 1730,
@@ -1276,9 +1286,9 @@
     "detail": "It could still lie in papers that are not scanned: 1.01.50 inv. 1955 (De Larrey's own drafts), 1.02.14 inv. 6, 17 and 37, 1.10.29 inv. 1369 and 1549, and the Royal House Archive."
    },
    {
-    "item": "58 words with a slip of the writer, 16 of them in the letter of 13 March 1749",
+    "item": "43 words with a slip of the writer (1 in 13 March 1749 where the clear copy has Graaf for Hertog, plus 42 across the other letters)",
     "blocker": "open-codes",
-    "detail": "The numbers are plain on the images and the book is legible there; what was meant is known only from the clear copy. All are in slips.tsv."
+    "detail": "The numbers are plain on the images and the book is legible there; all 66 original slips are in slips.tsv, and 15 of the 16 in 13 March 1749 now count as read via 1749mar13_clear_copy.txt (clear_words_2026-12-30.tsv)."
    },
    {
     "item": "3 words of the resolution of 6 October 1749 (met, gebrande, wijnen)",
@@ -1293,7 +1303,13 @@
   "texts": [
    {
     "doc": "larrey-1748dec26",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 26 of 27 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 26 of 27 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 26 December 1748",
     "transcription": "1748dec26_transcription.txt",
     "decryption": "1748dec26_decryption.txt",
@@ -1311,7 +1327,13 @@
    },
    {
     "doc": "larrey-1749feb25",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 5 marked holes, scattered. 105 of 110 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 5 marked holes, scattered. 105 of 110 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 25 February 1749",
     "transcription": "1749feb25_transcription.txt",
     "decryption": "1749feb25_decryption.txt",
@@ -1329,7 +1351,13 @@
    },
    {
     "doc": "larrey-1749mar13",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 16 marked holes, scattered. 206 of 222 cipher words come from the code book of the time. Under the read bar because the writer left out marks above the numbers; the first 12 cipher lines agree with the scan (inv. 4051 scan 20). No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 16 marked holes, scattered. 206 of 222 cipher words come from the code book of the time. Under the read bar because the writer left out marks above the numbers; the first 12 cipher lines agree with the scan (inv. 4051 scan 20). No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 13 March 1749",
     "transcription": "1749mar13_transcription.txt",
     "decryption": "1749mar13_decryption.txt",
@@ -1338,16 +1366,22 @@
     "translation": "1749mar13_translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.928,
+    "read_share": 0.995,
     "cipher_words": 222,
-    "holes": 16,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
-    "summary": "Yorke showed De Larrey his report to the Duke of Bedford: Puisieux fears the closeness of England, Russia and Denmark. Read in part, because the writer left out many marks.",
-    "note": "Could be read at the time. Read here with the surviving code book; words in brackets are from the clear copy of the time. Under the bar because the writer left out the marks above many numbers."
+    "summary": "Yorke showed De Larrey his report to the Duke of Bedford: Puisieux fears the closeness of England, Russia and Denmark.",
+    "note": "221 of 222 (0.995): 206 of 222 (0.928) by the surviving code book alone, and 15 slip words by the contemporary office clear copy (1749mar13_clear_copy.txt, inv. 4051 scans 21R-22L; clear_words_2026-12-30.tsv). Word 21 (Hertog van) stays a hole because the clear copy has Graaf van."
    },
    {
     "doc": "larrey-1749mar27",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 4 marked holes, scattered. 368 of 372 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 4 marked holes, scattered. 368 of 372 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 27 March 1749",
     "transcription": "1749mar27_transcription.txt",
     "decryption": "1749mar27_decryption.txt",
@@ -1365,7 +1399,13 @@
    },
    {
     "doc": "larrey-1749jul18",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 2 marked holes, scattered. 83 of 85 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 2 marked holes, scattered. 83 of 85 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Compiègne, 18 July 1749",
     "transcription": "1749jul18_transcription.txt",
     "decryption": "1749jul18_decryption.txt",
@@ -1383,7 +1423,13 @@
    },
    {
     "doc": "larrey-1749aug10",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 2 marked holes, scattered. 213 of 215 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 2 marked holes, scattered. 213 of 215 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 10 August 1749",
     "transcription": "1749aug10_transcription.txt",
     "decryption": "1749aug10_decryption.txt",
@@ -1401,7 +1447,13 @@
    },
    {
     "doc": "larrey-1749oct01",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, no holes. 139 of 139 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, no holes. 139 of 139 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 1 October 1749",
     "transcription": "1749oct01_transcription.txt",
     "decryption": "1749oct01_decryption.txt",
@@ -1419,7 +1471,13 @@
    },
    {
     "doc": "larrey-1749oct06",
-    "reading_review": {"grade": "A", "by": "PR review of #4315 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch from first to last, and it agrees with the clear copy of the time. 229 of 232 cipher words come from the code book. The first ten lines of scan 28 right and three entries on scan 4 of the book (414, 479, 498) were seen on the scans and agree. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4315 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch from first to last, and it agrees with the clear copy of the time. 229 of 232 cipher words come from the code book. The first ten lines of scan 28 right and three entries on scan 4 of the book (414, 479, 498) were seen on the scans and agree. No person has checked the signs."
+    },
     "label": "States General to Marselis and De Larrey, Paris, resolution of 6 October 1749",
     "transcription": "resolution_1749oct06/1749oct06_transcription.txt",
     "decryption": "resolution_1749oct06/1749oct06_decryption.txt",
@@ -1437,7 +1495,13 @@
    },
    {
     "doc": "larrey-1749nov09",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, no holes. 38 of 38 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, no holes. 38 of 38 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Fontainebleau, 9 November 1749",
     "transcription": "1749nov09_transcription.txt",
     "decryption": "1749nov09_decryption.txt",
@@ -1455,7 +1519,13 @@
    },
    {
     "doc": "larrey-1749nov13",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 4 marked holes, scattered. 196 of 200 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 4 marked holes, scattered. 196 of 200 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 13 November 1749",
     "transcription": "1749nov13_transcription.txt",
     "decryption": "1749nov13_decryption.txt",
@@ -1473,7 +1543,13 @@
    },
    {
     "doc": "larrey-1749dec11",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 110 of 111 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 110 of 111 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 11 December 1749",
     "transcription": "1749dec11_transcription.txt",
     "decryption": "1749dec11_decryption.txt",
@@ -1491,7 +1567,13 @@
    },
    {
     "doc": "larrey-1749dec19",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 86 of 87 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 86 of 87 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 19 December 1749",
     "transcription": "1749dec19_transcription.txt",
     "decryption": "1749dec19_decryption.txt",
@@ -1509,7 +1591,13 @@
    },
    {
     "doc": "larrey-1750jan02",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, no holes. 95 of 95 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, no holes. 95 of 95 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 2 January 1750",
     "transcription": "1750jan02_transcription.txt",
     "decryption": "1750jan02_decryption.txt",
@@ -1527,7 +1615,13 @@
    },
    {
     "doc": "larrey-1750mar04",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 19 marked holes, scattered. 695 of 714 cipher words come from the code book of the time. No clear text of the time is known for this letter; the holes are mostly torn or washed paper. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 19 marked holes, scattered. 695 of 714 cipher words come from the code book of the time. No clear text of the time is known for this letter; the holes are mostly torn or washed paper. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 4-5 March 1750",
     "transcription": "1750mar04_transcription.txt",
     "decryption": "1750mar04_decryption.txt",
@@ -1544,7 +1638,13 @@
    },
    {
     "doc": "larrey-1750mar09",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 98 of 99 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 98 of 99 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 9 March 1750",
     "transcription": "1750mar09_transcription.txt",
     "decryption": "1750mar09_decryption.txt",
@@ -1562,7 +1662,13 @@
    },
    {
     "doc": "larrey-1750mar19",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 25 of 26 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 25 of 26 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 19 March 1750",
     "transcription": "1750mar19_transcription.txt",
     "decryption": "1750mar19_decryption.txt",
@@ -1580,7 +1686,13 @@
    },
    {
     "doc": "larrey-1750mar20",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 4 marked holes, scattered. 111 of 115 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 4 marked holes, scattered. 111 of 115 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "Hendrik Fagel, griffier, to T. I. de Larrey, The Hague, 20 March 1750",
     "transcription": "1750mar20_transcription.txt",
     "decryption": "1750mar20_decryption.txt",
@@ -1598,7 +1710,13 @@
    },
    {
     "doc": "larrey-1750apr10",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, no holes. 77 of 77 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, no holes. 77 of 77 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 10 April 1750",
     "transcription": "1750apr10_transcription.txt",
     "decryption": "1750apr10_decryption.txt",
@@ -1616,7 +1734,13 @@
    },
    {
     "doc": "larrey-1750apr13",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, no holes. 23 of 23 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, no holes. 23 of 23 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 13 April 1750",
     "transcription": "1750apr13_transcription.txt",
     "decryption": "1750apr13_decryption.txt",
@@ -1634,7 +1758,13 @@
    },
    {
     "doc": "larrey-1750apr27",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 5 marked holes, scattered. 216 of 221 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 5 marked holes, scattered. 216 of 221 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 27 April 1750",
     "transcription": "1750apr27_transcription.txt",
     "decryption": "1750apr27_decryption.txt",
@@ -1652,7 +1782,13 @@
    },
    {
     "doc": "larrey-1750apr30",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 151 of 152 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 151 of 152 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 30 April 1750",
     "transcription": "1750apr30_transcription.txt",
     "decryption": "1750apr30_decryption.txt",
@@ -1670,7 +1806,13 @@
    },
    {
     "doc": "larrey-1750may03",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, no holes. 321 of 321 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, no holes. 321 of 321 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 3 May 1750",
     "transcription": "1750may03_transcription.txt",
     "decryption": "1750may03_decryption.txt",
@@ -1688,7 +1830,13 @@
    },
    {
     "doc": "larrey-1750may04",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 161 of 162 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 161 of 162 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 4 May 1750",
     "transcription": "1750may04_transcription.txt",
     "decryption": "1750may04_decryption.txt",
@@ -1706,7 +1854,13 @@
    },
    {
     "doc": "larrey-1750may11",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 3 marked holes, scattered. 362 of 365 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 3 marked holes, scattered. 362 of 365 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 11 May 1750",
     "transcription": "1750may11_transcription.txt",
     "decryption": "1750may11_decryption.txt",
@@ -1724,7 +1878,13 @@
    },
    {
     "doc": "larrey-1750may14",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, no holes. 83 of 83 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, no holes. 83 of 83 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 14 May 1750",
     "transcription": "1750may14_transcription.txt",
     "decryption": "1750may14_decryption.txt",
@@ -1742,7 +1902,13 @@
    },
    {
     "doc": "larrey-1750jun05",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 71 of 72 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 71 of 72 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 5 June 1750",
     "transcription": "1750jun05_transcription.txt",
     "decryption": "1750jun05_decryption.txt",
@@ -1760,7 +1926,13 @@
    },
    {
     "doc": "larrey-1750jun07",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, one marked hole. 68 of 69 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, one marked hole. 68 of 69 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Paris, 7 June 1750",
     "transcription": "1750jun07_transcription.txt",
     "decryption": "1750jun07_decryption.txt",
@@ -1778,7 +1950,13 @@
    },
    {
     "doc": "larrey-1750jun25",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, no holes. 90 of 90 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, no holes. 90 of 90 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Compiègne, 25 June 1750",
     "transcription": "1750jun25_transcription.txt",
     "decryption": "1750jun25_decryption.txt",
@@ -1796,7 +1974,13 @@
    },
    {
     "doc": "larrey-1750jun28",
-    "reading_review": {"grade": "A", "by": "PR review of #4221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, 2 marked holes, scattered. 78 of 80 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, 2 marked holes, scattered. 78 of 80 cipher words come from the code book of the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "T. I. de Larrey to the griffier Fagel, Compiègne, 28 June 1750",
     "transcription": "1750jun28_transcription.txt",
     "decryption": "1750jun28_decryption.txt",

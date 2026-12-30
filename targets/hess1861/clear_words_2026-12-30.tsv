@@ -1,0 +1,8 @@
+# Charles Hess, February 1861: the five cipher words that the music notes do not give letter for letter and that stand in clear, at the same place, in Hess's own enclosed solution slip (solution_hess1861.txt, Library of Congress mal0748200, image 1). Counted as read since 30 December 2026 (decision in PR #4889).
+# word = 1-based word index in the 18-word message; bar = bar number in music_hess1861.tsv. Checked by recount.py --check.
+word	bar	notes	key output	clear word	source file	folio	context in clear copy	slip
+3	3	cq fe fs fq ft	borts	forts	solution_hess1861.txt	mal0748200 image 1	Defend the forts. Close	cq (b) for ch (f): right pitch, wrong length
+4	5	ct eq fe ft de	dlose	Close	solution_hess1861.txt	mal0748200 image 1	the forts. Close the ports	ct (d) for cs (c): c and d exchanged
+11	13	eq de ce gq ee	leavi	leave	solution_hess1861.txt	mal0748200 image 1	mail, and leave the rest	ee (i) for de (e): one pitch step too high
+12	14	fs de ft fq	rest	the	solution_hess1861.txt	mal0748200 image 1	and leave the rest to	Hess wrote the bar for rest twice
+15	17	dq fe cs	goc	God	solution_hess1861.txt	mal0748200 image 1	rest to God and the	cs (c) for ct (d): c and d exchanged

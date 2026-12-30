@@ -1,8 +1,6 @@
 # Jonathan Russell, Paris, to the Secretary of State, March and September 1811: two despatches in the State Department code (972 = the)
 
-Status: read in part. From code values alone 406 of 499 cipher words are read (0.814); no value is counted on the letter it was
-learned from. Neither letter reaches 95% this way. Not a first reading: State Department clerks decoded both letters in 1811,
-and their clear copies, filed with the letters, supply the other 93 words.
+Status: read in part (state left to the maintainers). With the State Department clerks' 1811 clear copies filed with the two despatches, all 499 of 499 cipher words count as read (1.000; 357 of 357 and 142 of 142; see "Recount of 30 December 2026"). From code values alone 406 of 499 cipher words are read (0.814; 296 of 357 and 110 of 142); no value is counted on the letter it was learned from, so neither letter reaches 95% by code values alone. Not a first reading: State Department clerks decoded both letters in 1811, and their clear copies, filed with the letters, supply the other 93 words.
 
 **Result.** Jonathan Russell was the American chargé d'affaires in Paris. He put two passages into the numbered code that the
 Paris legation shared with the State Department, 785 numbers in all:
@@ -34,6 +32,18 @@ The full text, with every word that the code does not give in brackets, is in `s
 - *Collonial* is the spelling of the code and of the clerk's copy, and is counted.
 - With the values that each letter supplies for itself, 350 and 139 words come out. That shows only that the table is
   consistent, and is not a reading.
+
+## Recount of 30 December 2026
+
+Daniel Bourdeau decided in PR #4889 that a cipher word whose value is not given by the key alone counts as read when it stands in a clear copy of the same message. Here both despatches are filed with their 1811 State Department clerk decipherments (`sep02_clerk_copy.txt`, NARA M34 roll 15 frames 0310–0312; `mar26_clerk_copy.txt`, frame 0171 right), which run beside the coded passages word for word (apart from the three small clerk differences noted under "What the code corrects in the clerk's copies", none of which removes a counted word). All 93 open words (61 in 2 September, 32 in 26 March) stand in the clerks' clear copies ([clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv); *negotiate* is spelt *negociate*, *November* and *February* are written *Novr* and *Feby*, and *officers* stands in parentheses in the clerk's copy).
+
+| Letter | Cipher words | Published sheet alone | Sheet + other letters | With the 1811 clerk clear copy |
+|---|---:|---:|---:|---:|
+| 2 September 1811 (`sep02`) | 357 | 264 (0.739) | 296 (0.829) | **357 (1.000)** |
+| 26 March 1811 (`mar26`) | 142 | 93 (0.655) | 110 (0.775) | **142 (1.000)** |
+| **Both letters** | **499** | **357 (0.715)** | **406 (0.814)** | **499 (1.000)** |
+
+No image was opened for this recount; every word is verified against `count.py` and the two `*_clerk_copy.txt` files by `python3 targets/russell1811/recount.py --check`. `decode.py --check`, `count.py --check`, and `docs/_replay.py russell1811 --check` stay unchanged and pass. The states (`read in part`) and `reading_review` entries are left as they were. No person has checked this recount.
 
 ## The code
 
@@ -123,11 +133,13 @@ Mrs. Russell's health.
 
 ## Remaining gaps
 
-- 78 words with a number that has no value outside the letter itself (such as *possessions*, *skill*, *February*, *Congress*) - blocker: no-key-material; no sheet of this code is known, and the clerk's copy gives the word but cannot confirm the value
-- 14 words whose numbers all have a value, but whose spelling is wrong, mostly because the published value is wrong (such as 279 *tion* for *produce*, 1177 *pur* for *pu*) - blocker: no-key-material; the right value is known only from the same letter. In *decided* (de-ci-ed) the slip is Russell's
+- 78 single-letter code numbers without an outside occurrence (such as the numbers behind *possessions*, *skill*, *February*, *Congress*) - blocker: no-key-material; no sheet of this code is known, so although the clerks' copies give every word of the reading, those code values themselves remain unconfirmed outside these letters
+- 14 words whose published table values need confirmation against another letter or a key sheet (and Russell's slip *de-ci-ed* for *decided*) - blocker: no-key-material
 - 288 in *propositions* and the last figures of 124, 279, 1480 and 1284 in March (*clear*, *produce*, *execution*, *amendment*), in the dark edge - blocker: illegible; the bound volume at the National Archives would show them
 - the first copy of each letter, and Russell's own retained copies - blocker: needs-physical-access; both letters here are duplicates, and no other copy was seen
 - the value of 431, and whether the hooked mark always drops one letter - blocker: too-short; these letters do not settle either
+
+Not gaps in the reading: the 93 words bracketed in `sep02_reading.md` and `mar26_reading.md`, all of which stand in the 1811 State Department clerks' clear copies (`clear_words_2026-12-30.tsv`).
 
 ## Escalation
 

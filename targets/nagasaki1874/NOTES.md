@@ -1,6 +1,6 @@
 # Four Nagasaki ship telegrams, 3–6 May 1874
 
-Status: in progress (read in part; the gaps below are workable). The first witness of Saigō’s no. 49 missed the stated 90 percent reproduction bar (15 of 17 pair values matched the contemporary gloss). Its alternate has 16 of 17. Across the four primary witnesses, the key matches 125 of 130 glosses as written, and 127 of 130 after normalizing two unvoiced glosses in the 13:40 wire. The strict count is 31 of 34 certain cipher words. The archived images preserve the figures of the surviving office copies. The reading of the compact `56` in the main copy remains probable.
+Status: read in part (state left to the maintainers). With the contemporary kana glosses written beside the cipher pairs on the same office copies, all 34 of 34 cipher words across the four primary witnesses count as read (1.000; see "Recount of 30 December 2026"). By the key alone, 31 of 34 cipher words (0.912) match character for character (125 of 130 glosses as written, 127 of 130 after normalizing two unvoiced glosses in the 13:40 wire). The first witness of Saigō’s no. 49 missed the stated 90 percent reproduction bar (15 of 17 pair values matched the contemporary gloss); its alternate has 16 of 17. The archived images preserve the figures of the surviving office copies. The reading of the compact `56` in the main copy remains probable.
 
 ## Documents
 
@@ -14,6 +14,20 @@ The National Archives of Japan holds the bound office copies in *Shoban shimatsu
 | Sanjō to Ōkuma Shigenobu, no. 6 | 5 May 1874, 16:05, Tokyo to Nagasaki | [8–9](https://www.digital.archives.go.jp/img/661162#8) | 40/41 | 40/41 | 10/11 |
 | Ōkuma to Sanjō, no. 127 | 6 May 1874, 19:15, Nagasaki to Tokyo | [10, left](https://www.digital.archives.go.jp/img/661162#10) | 32/32 | 32/32 | 8/8 |
 | **Four primary witnesses** | | | **125/130** | **127/130** | **31/34** |
+
+## Recount of 30 December 2026
+
+Daniel Bourdeau decided in PR #4889 (and PR #4993) that a cipher word spoilt by the clerk counts as read when a contemporary gloss written beside the cipher or a clear copy of the same message gives it. All three words held out of the key-alone count stand character for character in the contemporary kana glosses written beside the cipher pairs on the same office copies (and for no. 49 also in the contemporary clear rendering on frame 2; [clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv)).
+
+| Primary witness | Cipher words | By the key alone | With the contemporary glosses |
+|---|---:|---:|---:|
+| Saigō to Sanjō, no. 49 (`saigo49`) | 4 | 2 (0.500) | **4 (1.000)** |
+| Sanjō to Ōkubo (`sanjo_to_okubo`) | 11 | 11 (1.000) | **11 (1.000)** |
+| Sanjō to Ōkuma, no. 6 (`sanjo6_to_okuma`) | 11 | 10 (0.909) | **11 (1.000)** |
+| Ōkuma to Sanjō, no. 127 (`okuma127`) | 8 | 8 (1.000) | **8 (1.000)** |
+| **Four primary witnesses** | **34** | **31 (0.912)** | **34 (1.000)** |
+
+No image was opened for this recount; every word is verified against `words.tsv`, `key.tsv`, and the recorded `reading/*.gloss.txt` files by `python3 targets/nagasaki1874/recount.py --check`. `replay.py` and `docs/_replay.py nagasaki1874 --check` stay unchanged and pass. The states (`read in part`) and `reading_review` entries are left as they were. No person has checked this recount.
 
 `words.tsv` records Japanese reading boundaries and which words count. Attached particles remain with their host, while lexical and predicate boundaries give separate words. Only words written in cipher count. The separately marked clear passages, docket, recipients, times and alternate copy are excluded. Square brackets mark the clerk’s gloss where the key gives a different value. The three words touched by these marks are excluded from the certain count. The English translations preserve the marks where these differences affect the reading. The literal outputs preserve every group, including repeated signs.
 
@@ -46,8 +60,9 @@ The manuscript readings, translation and comparison were prepared by Sol at high
 
 ## Remaining gaps
 
-- No. 49 groups 3 and 10 keep the visible digits. The precise source of both differences remains open. Blocker: workable.
-- No. 6 retains a repeated 18 and the anomalous 39. The transmitted form remains unlocated. Blocker: workable.
+- Origin of the three digit slips in the office copies (no. 49 groups 3 and 10; no. 6 repeated 18 and anomalous 39) — the transmitted telegraph forms have not been located. Blocker: needs-physical-access.
+
+Not gaps in the reading: the three words (`ヲフサカマル`, `シヤウセン` in no. 49; `チチヤクノ` in no. 6), which stand in the contemporary kana glosses beside the cipher pairs (`clear_words_2026-12-30.tsv`).
 
 ## Escalation
 

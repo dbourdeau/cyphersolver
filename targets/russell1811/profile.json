@@ -126,14 +126,15 @@
   "tools": [
    "decode.py",
    "count.py",
+   "recount.py",
    "replay.py (docs/_replay.py)"
   ],
   "models": [
    "AI agents (model not named)"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-24",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -174,22 +175,31 @@
    "kind": "literature search",
    "what": "Andrew Beling: the Madison papers, American State Papers, Foreign Relations 3, and web searches; no full printing found.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: recounted both despatches under the clear-text rule (PR #4889), verifying all 93 words not spelled by external code values against the 1811 State Department clerks' clear copies filed with the letters (sep02_clerk_copy.txt, mar26_clerk_copy.txt; clear_words_2026-12-30.tsv, recount.py --check): 357 of 357 (1.000) for 2 September (296 of 357 by external code values alone; 264 by the published table alone) and 142 of 142 (1.000) for 26 March (110 of 142 by external code values alone; 93 by the published table alone), 499 of 499 (1.000) together. Key-only counts and key files unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read from existing decipherment",
-  "method_basis": "The clerks' clear copies of 1811 give the whole text and fixed the word division. The share read counts only what the code gives without them: the published table and values that have a use in another letter. The other words stand in brackets in the readings, from the clerks' copies.",
+  "method_basis": "The clerks' clear copies of 1811 give the whole text and fixed the word division. Since 30 December 2026 (PR #4889 clear-text rule), the main share counts all 499 cipher words verified against the 1811 clerks' copies (clear_words_2026-12-30.tsv); the key-only count (406 of 499 with values from other letters, 357 of 499 with the published table alone) is kept beside it.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
   "first_break": false,
-  "fraction_read": 0.814,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 406 of 499 cipher words (296 of 357 and 110 of 142) with the published table and values from other letters; 357 of 499 (0.715) with the published table alone.",
+  "fraction_read_source": "recount.py: 499 of 499 cipher words (1.000; 357 of 357 for 2 September and 142 of 142 for 26 March) with the 1811 State Department clerks' clear copies filed with the two despatches (clear_words_2026-12-30.tsv, PR #4889 rule). By the key alone (count.py, unchanged): 406 of 499 (0.814; 296 of 357 and 110 of 142) with the published table and values from other letters; 357 of 499 (0.715; 264 of 357 and 93 of 142) with the published table alone.",
   "codes_open": {
    "open": 81,
    "total": 322,
@@ -235,14 +245,14 @@
   ],
   "gaps": [
    {
-    "item": "78 words that hold a number with no value outside the letter itself",
+    "item": "78 words whose numbers have no value confirmed outside the letter itself (key gap; word given by the 1811 clerk's copy)",
     "blocker": "no-key-material",
-    "detail": "No sheet of this code is known. The clerk's copy gives the word but cannot confirm the value."
+    "detail": "No sheet of this code is known. The clerk's copy gives the word (0 reading holes since 30 Dec 2026) but cannot independently confirm the code value."
    },
    {
-    "item": "14 words whose numbers all have a value but do not spell the word",
+    "item": "14 words whose numbers all have a value in the table that does not spell the word (key gap; word given by the 1811 clerk's copy)",
     "blocker": "no-key-material",
-    "detail": "Mostly a wrong value in the published table; the right one is known only from the same letter. In decided (de-ci-ed) the slip is Russell's."
+    "detail": "Mostly a wrong value in the published table; the right one is known only from the same letter. In decided (de-ci-ed) the slip is Russell's. All 14 words stand in the 1811 clerks' copies."
    },
    {
     "item": "288 in 'propositions' (September); the last figures of 124, 279, 1480 and 1284 (March)",
@@ -275,12 +285,12 @@
     "contemporary": "sep02_clerk_copy.txt",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.829,
+    "read_share": 1.0,
     "cipher_words": 357,
-    "holes": 61,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "The Duke of Bassano tells Russell that Napoleon will acknowledge and aid the independence of Spanish America through the United States. Russell asks for French consent to the American possession of Amelia Island and the Floridas, and Bassano agrees that annexation would accord with the Emperor's policy.",
-    "note": "The share counts only words that the key spells with values known outside this letter. The bracketed words are the clerk's of 1811, so the whole sense is known."
+    "note": "357 of 357 (1.000, 0 holes) with the 1811 clerk's clear copy (sep02_clerk_copy.txt; clear_words_2026-12-30.tsv, PR #4889 rule). By the key alone (count.py): 296 of 357 (0.829, 61 holes) with values known outside this letter, and 264 of 357 (0.739) with the published table alone."
    },
    {
     "doc": "russell1811-mar26",
@@ -292,12 +302,12 @@
     "contemporary": "mar26_clerk_copy.txt",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.775,
+    "read_share": 1.0,
     "cipher_words": 142,
-    "holes": 32,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "No ship may enter or clear without the Emperor's permission and nothing has been admitted for a month. Russell fears for the effect of a proposed amendment to the non-importation act and sees the entire destruction of external commerce as French policy.",
-    "note": "The share counts only words that the key spells with values known outside this letter. The bracketed words are the clerk's of 1811, so the whole sense is known."
+    "note": "142 of 142 (1.000, 0 holes) with the 1811 clerk's clear copy (mar26_clerk_copy.txt; clear_words_2026-12-30.tsv, PR #4889 rule). By the key alone (count.py): 110 of 142 (0.775, 32 holes) with values known outside this letter, and 93 of 142 (0.655) with the published table alone."
    }
   ],
   "notes": "No images are included; the film is on the open National Archives Catalog."

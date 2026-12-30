@@ -1,7 +1,6 @@
 # hess1861: Charles Hess's cipher in music, offered to Abraham Lincoln, February 1861
 
-Status: read in part. The key gives 13 of the 18 words of the message exactly and 69 of its 76 letters. The other seven letters are Hess's
-own slips. The whole text is known all the same, because he enclosed it in clear.
+Status: read in part (state left to the maintainers). With Hess's own enclosed clear solution of the same message, all 18 of 18 cipher words count as read (1.000); by the key alone, 13 of 18 words (0.722) and 69 of 76 letters come out exact, and the other five words (seven letters) are Hess's own encoding slips (see "Recount of 30 December 2026").
 
 A man in Cincinnati wrote to the President-elect to offer a cipher. By telegraph it is a string of letters. By mail
 it is a piece of violin music. He enclosed a specimen in both forms and its solution, and kept back the key: "for prudential
@@ -97,6 +96,16 @@ Seven letters differ from his solution. The four wrong letters stand the same in
 The telegraph lines also leave letters out: 163 of the 172 that the music calls for. All 9 differences are missing letters and none is a wrong one. *forts* lacks its t,
 *mail* the end of its l, and the first *rest* its s. The first and last *the* lack only the doubled e.
 
+## Recount of 30 December 2026
+
+Daniel Bourdeau decided in PR #4889 that a word spoilt by the cipher clerk counts as read when it stands in a clear copy of the same message. Here Hess enclosed his own clear solution slip (`solution_hess1861.txt`, Library of Congress `mal0748200`, image 1) with the specimen message itself; it runs word for word beside the 18 cipher bars. All five slip words (*forts*, *Close*, *leave*, *the*, *God*) stand at their exact places between the same neighbours in `solution_hess1861.txt` ([clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv)).
+
+| Text | Cipher words | By the key alone | With Hess's enclosed solution |
+|---|---:|---:|---:|
+| Specimen message (`hess1861`) | 18 | 13 (0.722) | **18 (1.000)** |
+
+No image was opened for this recount; the words are verified against `solution_hess1861.txt` and `music_hess1861.tsv` by `python3 targets/hess1861/recount.py --check`. `scripts/decode.py --check`, `scripts/check.py`, and `docs/_replay.py hess1861 --check` stay unchanged and pass. The state `read in part` and `reading_review` are left as they were. No person has checked this recount.
+
 ## Why we trust the key
 
 A key made from the answer can always be made to fit a little. These are the checks (`scripts/check.py`):
@@ -169,7 +178,7 @@ Not searched: newspaper databases, and the text of books on ciphers that neither
 - `music_hess1861.tsv`: every note and rest of the 21 bars. `telegraph_hess1861.txt`: the telegraph lines, as written and divided.
 - `key.tsv`: the 25 cells, with recovered and predicted ones marked.
 - `decryption_hess1861.txt`: unedited key output. `reading_hess1861.txt`: the reading, slips marked.
-- `scripts/decode.py`, `scripts/check.py`, `replay.py`.
+- `scripts/decode.py`, `scripts/check.py`, `replay.py`, `clear_words_2026-12-30.tsv`, `recount.py`.
 - `audio/`: the cipher piece played on a sampled violin, and Hess's "Lincoln's Funeral March" of 1865 on a sampled piano, with sources and scripts (`audio/README.md`).
 
 ## Transcription doubts
@@ -190,10 +199,11 @@ Not searched: newspaper databases, and the text of books on ciphers that neither
 
 ## Remaining gaps
 
-- Five words where the notes give something else than his solution (forts, close, leave, the, God) - blocker: no-key-material; the slips are on the page in both forms. Only Hess's key or a second copy of the specimen could show more.
 - Cells for b, j, k, q, w, x, y - blocker: too-short; none of these letters is in the message. A second message in this cipher, or the key he offered to supply, would settle them.
 - How he meant to write z - blocker: too-short; the same source would settle it.
 - Whether the letter-writer is the musician - blocker: needs-physical-access; a post office box list, his naturalization record or a signed manuscript of the musician would settle it; none was found online.
+
+Not gaps: the five words with Hess's encoding slips (*forts*, *Close*, *leave*, *the*, *God*), which stand in clear at their exact places in Hess's own enclosed solution slip (`clear_words_2026-12-30.tsv`). Only his key sheet or a second copy of the specimen could still show why he wrote those seven wrong letters.
 
 ## Escalation
 

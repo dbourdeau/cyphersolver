@@ -1,6 +1,6 @@
 # De Larrey in Paris and the griffier Fagel, 1748 to 1750: twenty-eight letters in one numbered code
 
-Status: read in part. 27 of the 28 letters pass the read bar; one, of 13 March 1749, does not, because the writer left out the marks above many numbers.
+Status: read in part (state left to the maintainers). All 28 letters now pass the 95% read bar: 27 pass by the code book alone, and 13 March 1749 reaches 221 of 222 (0.995; 206 of 222, 0.928, by the code book alone) with the contemporary office clear copy of the same letter (see "Recount of 30 December 2026"). All 28 letters together: 4,310 of 4,370 cipher words (0.986), 4,295 of 4,370 (0.983) by the code book alone.
 **27 of the 28 were already read at the time**: a clear text of each lies in the same archive. **For the letter of 4 and 5 March 1750 no clear text is known, as far as we have looked.**
 It was very probably deciphered too when it came in, since Fagel answered its contents on 20 March 1750.
 The code book survives (Nationaal Archief 1.10.29 inv. 1241), and all the readings here are made from it.
@@ -12,7 +12,7 @@ The code book survives (Nationaal Archief 1.10.29 inv. 1241), and all the readin
 | 4 and 5 Mar 1750 | 1158 | 695 of 714 (0.973) | **Scheffer's opening: how the crisis between Russia and Sweden could be ended** |
 | 26 Dec 1748 | 49 | 26 of 27 (0.963) | The Portuguese minister in Paris is told from The Hague what De Larrey and Puisieux say about trade |
 | 25 and 26 Feb 1749 | 173 | 105 of 110 (0.955) | France fears that Russia and Denmark will attack Sweden, and says money for a war would be found |
-| 13 Mar 1749 | 441 | 206 of 222 (0.928) (**read in part**) | What the British envoy Yorke reported to the Duke of Bedford about his talk with Puisieux |
+| 13 Mar 1749 | 441 | 221 of 222 (0.995); 206 (0.928) by key alone | What the British envoy Yorke reported to the Duke of Bedford about his talk with Puisieux |
 | 27 Mar 1749 | 665 | 368 of 372 (0.989) | The British answer: peace in the North, but England will stand by her allies; Tobago; the King of Prussia |
 | 18 July 1749, Compiègne | 132 | 83 of 85 (0.976) | A subsidy treaty between France and Denmark is well advanced |
 | 10 Aug 1749 | 386 | 213 of 215 (0.991) | Puisieux admits that the new duty on cod amounts to a ban; Rouillé will not give way |
@@ -37,7 +37,7 @@ The code book survives (Nationaal Archief 1.10.29 inv. 1241), and all the readin
 | 7 June 1750 | 125 | 68 of 69 (0.986) | The French answer on trade is worse than he expected |
 | 25 June 1750, Compiègne | 126 | 90 of 90 (1.000) | Prussia seeks a trade convention with Spain, for Silesian linen |
 | 28 June 1750, Compiègne | 149 | 78 of 80 (0.975) | Unrest at Court: D'Argenson wants to be first minister |
-| **all 28** | **7503** | **4295 of 4370 (0.983)** | |
+| **all 28** | **7503** | **4310 of 4370 (0.986); 4295 (0.983) by key alone** | |
 
 **A 29th text, counted apart.** The States General sent Marselis and De Larrey a resolution in the same code on 6 October 1749. It is in [`resolution_1749oct06/`](resolution_1749oct06/NOTES.md) (Brice Dudout, #4174).
 The book gives 229 of its 232 cipher words (0.987). Its text is known from a clear copy of the time. The figures for "all 28" on this page do not include it.
@@ -154,6 +154,18 @@ Inv. 1241 is the book of that code. We compared the two, and the rebuilt key sta
 - **Lost words.** In the letter of March 1750 nine words are gone with the paper. Their number is an estimate from the space, so its total of 714 is an estimate by a few words.
 - **Control.** The same count with the values of the book dealt out again at random inside each series and table (`count.py`, 500 times) gives at most 26 words in any letter.
 
+## Recount of 30 December 2026
+
+Daniel Bourdeau decided in PR #4889 that a word spoilt by the cipher writer counts as read when it stands in a clear copy of the same message, and not when the clear copy has another word. The other 27 letters already pass the 95% bar by the code book alone and are left at their key-alone counts. On 13 March 1749 (`1749mar13`), the contemporary office clear copy (`1749mar13_clear_copy.txt`, Nationaal Archief 1.10.29 inv. 4051, scans 21R–22L) runs word for word beside the cipher and supplies 15 of the 16 slip words at their exact places ([clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv)). One stays a hole: word 21 (`176`, *Hertog van*), because the clear copy writes *den Graaf van Bedford* ("Earl") instead of *Hertog van* ("Duke").
+
+| Letter | Cipher words | By the code book alone | With the clear copy of the same letter |
+|---|---:|---:|---:|
+| 13 March 1749 (`1749mar13`) | 222 | 206 (0.928) | **221 (0.995)** (1 hole: *Hertog van*) |
+| Other 27 letters (not recounted) | 4148 | 4089 (0.986) | 4089 (0.986) |
+| **All 28 letters** | **4370** | **4295 (0.983)** | **4310 (0.986)** |
+
+No image was opened for this recount; every word is verified against `slips.tsv`, `count.py`, and `1749mar13_clear_copy.txt` by `python3 targets/larrey1748/recount.py --check`. `decode.py --check`, `count.py --check`, and `docs/_replay.py larrey1748 --check` stay unchanged and pass. The state `read in part` and `reading_review` are left as they were. No person has checked this recount.
+
 ## Slips of the writer
 
 All 66 are in `slips.tsv`, with the number, what the book gives, what was meant and why it stays open. Four kinds:
@@ -239,8 +251,10 @@ Nationaal Archief, The Hague, 1.10.29 (Fagel papers): [inv. 3983](https://www.na
 - 12 words of 4 and 5 March 1750 lost or broken by the torn paper - blocker: illegible; the numbers are gone, and no copy was found in the folders and registers listed above
 - 5 words in the washed first lines of the same letter, where the number stands without a mark (*vijfde*, *te*, *vreede*, *Muscovien*, *het*) - blocker: illegible; whether the marks were washed off or never written cannot be seen on the scan
 - a clear copy of that letter - blocker: needs-physical-access; the papers where it could still lie are not scanned: De Larrey's own drafts for 1746 to 1755 (1.01.50 inv. 1955), the Paris legation (1.02.14 inv. 6, 17 and 37), 1.10.29 inv. 1369 and 1549, and the letters to the Prince in the Royal House Archive
-- 58 words with a slip of the writer, 16 of them in the letter of 13 March 1749 - blocker: open-codes; the numbers are plain on the images and the book is legible there, so what was meant can only be taken from the clear copy
+- 43 words with a slip of the writer (1 in 13 March 1749 where the clear copy has *Graaf* for *Hertog*, plus 42 across the other letters, not recounted here because each already passes 95% by the book alone) - blocker: open-codes; the numbers are plain on the images and the book is legible there
 - 3 words of the resolution of 6 October 1749 where the numbers give something else (498 *capaciteit* for '498 *met*, *gebande*, *wijnaa*) - blocker: open-codes; the numbers are plain on the image
+
+Not gaps: 15 of the 16 slip words of 13 March 1749, which stand at their exact places in the contemporary office clear copy (`clear_words_2026-12-30.tsv`).
 
 ## Escalation
 
