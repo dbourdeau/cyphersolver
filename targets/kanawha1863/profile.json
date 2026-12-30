@@ -213,6 +213,7 @@
   "human_role": "Andrew Beling set the research direction and the posting restraint and opened the library subscription in his browser; AI agents transcribed, recovered the route and code words, froze the keys, ran both tests and packaged the folder. No human reading check.",
   "tools": [
    "route undo and held-out scorer (freeze/round2, verify.py)",
+   "recount.py",
    "Huntington Digital Library IIIF images of Cipher Book No. 2",
    "Plum 1882 archive.org text"
   ],
@@ -220,7 +221,7 @@
    "Claude Opus 5.5 (Anthropic) agents, 13 Nov 2026"
   ],
   "first_date": "2026-11-13",
-  "last_date": "2026-11-13"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -330,8 +331,17 @@
    ],
    "what": "Integration check (PR #585) by an AI reader of the project, not a person: verify.py re-run (all checks pass, four freeze hashes match); a second decoder written from key_v2.json without the contributor's code reproduces the grids of all five telegrams and the held-out score on .185, 60 of 66 cells; 2,000 random six-column routes of ours: median 1, maximum 41, none at or above 60. The order of freeze and scoring is by the contributor's record (file times 11 seconds apart, no outside stamp). Read shares recounted strictly per telegram: .341 32/36, .229 71/72, .344 54/54, .185 66/66, .339 33/42. Images not compared: gilderlehrman.org answered 403 (bot check) and the readable images are in a licensed edition.",
    "result": "worked"
-  },
-  {"date": "2026-11-24", "kind": "literature search", "technique": ["other"], "what": "Write-up pass (maintainers' integration agent): escalation re-checked against the read-in-part bar. The unopened GLC02414 items (.100-.350 outside the neighbours already opened) are online in the licensed Adam Matthew edition the contributor uses, so the open code words are not yet outside-blocked; key-rebuild and retry wait on those pairs. No page written; the target stays in progress.", "result": "failed"}
+  },
+  {"date": "2026-11-24", "kind": "literature search", "technique": ["other"], "what": "Write-up pass (maintainers' integration agent): escalation re-checked against the read-in-part bar. The unopened GLC02414 items (.100-.350 outside the neighbours already opened) are online in the licensed Adam Matthew edition the contributor uses, so the open code words are not yet outside-blocked; key-rebuild and retry wait on those pairs. No page written; the target stays in progress.", "result": "failed"},
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: recounted GLC02414.341 under the clear-text rule (PR #4889), verifying its four image-uncertain or patch-covered grid cells (from, out, Truly, yours) at their exact coordinates in Scammon headquarters' 1863 decipherment grid (contemporary/GLC02414.114.txt; clear_words_2026-12-30.tsv, recount.py --check): .341 moves from 32 of 36 (0.889) to 36 of 36 (1.000), and the five-telegram total from 256 of 270 (0.948) to 260 of 270 (0.963). GLC02414.339 has no decipherment of the time and stays at 33 of 42 (0.786). Strict image/key counts and valued code words (14) unchanged.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "provenance": "contributed",
@@ -349,9 +359,9 @@
    "matched control",
    "statistical test"
   ],
-  "fraction_read": 0.948,
+  "fraction_read": 0.963,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of the integration check (14 Nov 2026), unit grid cells: 256 of 270 over five telegrams (.341 32/36, .229 71/72, .344 54/54, .185 66/66, .339 33/42). Four of the five were deciphered in 1863 and are read here against those decipherments; the only reading of ours is .339, 33 of 42 (0.786). The contributor's count is 263 of 270 (0.974), with .339 at 35 of 42.",
+  "fraction_read_source": "recount.py (30 Dec 2026, PR #4889 rule): 260 of 270 grid cells (0.963) across five telegrams with Scammon headquarters' 1863 decipherment grid GLC02414.114 for GLC02414.341 (.341 36/36, .229 71/72, .344 54/54, .185 66/66, .339 33/42; clear_words_2026-12-30.tsv). Strict image/key integration count (14 Nov 2026, unchanged): 256 of 270 (0.948; .341 32/36, .229 71/72, .344 54/54, .185 66/66, .339 33/42). Four of the five were deciphered in 1863; the only reading of ours is .339, unchanged at 33 of 42 (0.786).",
   "codes_open": {
    "open": 8,
    "tokens_open": 8
@@ -371,11 +381,6 @@
     "item": "the cipher book behind the route, commencement words and code words",
     "blocker": "no-key-material",
     "detail": "Books 1, 2 and 9 do not fit; No. 10 and No. 12 not seen."
-   },
-   {
-    "item": ".341: two words under the paper repair patch",
-    "blocker": "needs-physical-access",
-    "detail": "Supplied from the decipherment .114."
    }
   ],
   "validation": {
@@ -413,9 +418,9 @@
     "contemporary": "contemporary/GLC02414.114.txt",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.889,
+    "read_share": 1.0,
     "summary": "A soldier's wife from the head of Paint Creek reports that the 45th and 22nd Virginia were to leave Lewisburg.",
-    "note": "Two grid words under the repair patch supplied from .114. Words 2 (Venus/Agnes) and 14 (Italy/truly) are uncertain readings; the cells read 'yours' and 'Truly' in .114 either way. Strict count (integration check, 14 Nov 2026): 32 of 36 cells; the two words under the repair patch are supplied from .114 and words 2 and 14 are uncertain readings, so four cells count as holes.",
+    "note": "36 of 36 cells (1.000) with Scammon headquarters' 1863 decipherment grid GLC02414.114 (clear_words_2026-12-30.tsv, PR #4889 rule): the two words under the repair patch (from, out) and the two uncertain handwritten words (Venus/Agnes -> yours, Italy/truly -> Truly) stand at their exact cells in .114. Strict count on the cipher image alone (integration check, 14 Nov 2026): 32 of 36 cells (0.889); words 2 and 14 stay outside the valued code-word count.",
     "reading_review": {
      "grade": "B",
      "by": "the packaging AI agent (Claude Opus 5.5), one of the contributor's own agents, not a human review",

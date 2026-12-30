@@ -362,13 +362,14 @@
   "tools": [
    "decode.py",
    "count.py",
+   "recount.py",
    "replay.py (docs/_replay.py)"
   ],
   "models": [
    "AI agents (model not named)"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -431,6 +432,15 @@
    "kind": "verification",
    "what": "Issue #5291 (Claude Code for Team CIARA): blind copy of all numbers of the seven letters to Fagel and of their entries in the code book. 700 of 784 pairs agree in the first pass; where they differ the image shows our reading at 96 of 142 places; one, a glossed number, was wrong in ours. Seven spellings and one abbreviation in key.tsv (as_in_book) and one glossed number (\\190) corrected after our own look at the scans.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after Daniel Bourdeau's decision in PR #4889: a word spoilt by the clerk or cut in the binding counts as read when a clear copy of the same message gives it. All 54 open word numbers across the six clear-copied letters to Fagel stand in the States General secret-register clear copies (clear_words_2026-12-30.tsv, recount.py --check): 583 of 583 across the seven Fagel letters (529 by the key alone) and 589 of 590 (0.998) across all eight counted letters (535 of 590, 0.907, by the key alone). The two Heinsius letters have no clear copy and are unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -473,10 +483,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.907,
+  "fraction_read": 0.998,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 529 of 583 word numbers in the seven letters to Fagel and 6 of 7 in the letter to Heinsius of 10 May 1715, together 535 of 590; the letter of 19 August 1715 (decoded, not read) is left out. The page gives the shares letter by letter.",
+  "fraction_read_source": "recount.py --check: 589 of 590 word numbers across the eight counted letters (0.998): 535 of 590 (0.907) given by key.tsv alone (count.py: 529 of 583 in the seven Fagel letters and 6 of 7 in 10 May 1715 to Heinsius), plus 54 word numbers across the six clear-copied Fagel letters supplied by their States General secret-register clear copies (clear_words_2026-12-30.tsv). 19 August 1715 to Heinsius (decoded, not read) is left out.",
   "first_break": false,
   "verification": [
    "independent clear copy",
@@ -530,16 +540,6 @@
     "detail": "3.01.19 inv. 1894 is not scanned; the print shows no marks. An image of the two letters would settle them."
    },
    {
-    "item": "twelve numbers cut or not to be divided in the letters to Fagel",
-    "blocker": "needs-physical-access",
-    "detail": "Mostly lost in the binding of inv. 8674 and 8701; the clear copies give the words."
-   },
-   {
-    "item": "36 missing marks and six wrong numbers in the letters to Fagel",
-    "blocker": "too-short",
-    "detail": "Slips of the encipherer; the clear copies give the words."
-   },
-   {
     "item": "12 letter signs without a value (tables 30, 70, 90)",
     "blocker": "no-key-material",
     "detail": "The tables used have not been found; the words are known from the clear copies."
@@ -548,7 +548,13 @@
   "texts": [
    {
     "doc": "1714-08-15",
-    "reading_review": {"grade": "A", "by": "PR review of #3951 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected, 64 of 68 word numbers from the key; the text is known from the clear copy."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as Dutch sentences: connected, 64 of 68 word numbers from the key; the text is known from the clear copy."
+    },
     "label": "Buys to Fagel, 15 Aug 1714",
     "transcription": "1714-08-15_transcription.txt",
     "decryption": "1714-08-15_decryption.txt",
@@ -557,16 +563,22 @@
     "translation": "1714-08-15_translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.941,
+    "read_share": 1.0,
     "cipher_words": 68,
-    "holes": 4,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "Torcy asks whether the State would lend warships to the House of Hanover while Queen Anne lies dying; talk with the Dowager Duchess of Orleans about the Elector.",
-    "note": "Read in full at the time: clear copy in the secret register. Words in [ ] are not given by the key as the number stands (corrections.tsv) and count as not read."
+    "note": "68 of 68: 64 of 68 (0.941) by key.tsv alone, and 4 open word number(s) by the States General secret-register clear copy (1714-08-15_clear_copy.txt; clear_words_2026-12-30.tsv)."
    },
    {
     "doc": "1714-08-24",
-    "reading_review": {"grade": "A", "by": "PR review of #3951 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected, 31 of 32 word numbers from the key."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as Dutch sentences: connected, 31 of 32 word numbers from the key."
+    },
     "label": "Buys to Fagel, 24 Aug 1714",
     "transcription": "1714-08-24_transcription.txt",
     "decryption": "1714-08-24_decryption.txt",
@@ -575,16 +587,22 @@
     "translation": "1714-08-24_translation.md",
     "language": "nl",
     "state": "read",
-    "read_share": 0.969,
+    "read_share": 1.0,
     "cipher_words": 32,
-    "holes": 1,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "The Dowager Duchess of Orleans on the Elector of Brunswick and the King and Queen of Prussia; mere guesses, Buys thinks.",
-    "note": "Read in full at the time: clear copy in the secret register. Words in [ ] are not given by the key as the number stands (corrections.tsv) and count as not read."
+    "note": "32 of 32: 31 of 32 (0.969) by key.tsv alone, and 1 open word number(s) by the States General secret-register clear copy (1714-08-24_clear_copy.txt; clear_words_2026-12-30.tsv)."
    },
    {
     "doc": "1715-05-10-fagel",
-    "reading_review": {"grade": "A", "by": "PR review of #3951 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as Dutch sentences: connected, 67 of 76 word numbers from the key; the others are marked."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as Dutch sentences: connected, 67 of 76 word numbers from the key; the others are marked."
+    },
     "label": "Buys to Fagel, 10 May 1715",
     "transcription": "1715-05-10-fagel_transcription.txt",
     "decryption": "1715-05-10-fagel_decryption.txt",
@@ -593,16 +611,22 @@
     "translation": "1715-05-10-fagel_translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.882,
+    "read_share": 1.0,
     "cipher_words": 76,
-    "holes": 9,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "The ministers of Prussia and of Sweden in Paris on Usedom, Stralsund and the war in the North.",
-    "note": "Read in full at the time: clear copy in the secret register. Words in [ ] are not given by the key as the number stands (corrections.tsv) and count as not read."
+    "note": "76 of 76: 67 of 76 (0.882) by key.tsv alone, and 9 open word number(s) by the States General secret-register clear copy (1715-05-10-fagel_clear_copy.txt; clear_words_2026-12-30.tsv)."
    },
    {
     "doc": "1715-05-10-heinsius",
-    "reading_review": {"grade": "B", "by": "PR review of #3951 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "One Dutch clause that makes sense, 6 of 7 numbers as printed; the mark of the seventh is chosen by the sense. Probable, not proven."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "One Dutch clause that makes sense, 6 of 7 numbers as printed; the mark of the seventh is chosen by the sense. Probable, not proven."
+    },
     "label": "Buys to Heinsius, 10 May 1715",
     "transcription": "1715-05-10-heinsius_transcription.txt",
     "decryption": "1715-05-10-heinsius_decryption.txt",
@@ -635,7 +659,13 @@
    },
    {
     "doc": "1715-08-26",
-    "reading_review": {"grade": "B", "by": "PR review of #3951 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "One Dutch sentence that makes sense, 19 of 22 word numbers from the key."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "One Dutch sentence that makes sense, 19 of 22 word numbers from the key."
+    },
     "label": "Buys to Fagel, 26 Aug 1715",
     "transcription": "1715-08-26_transcription.txt",
     "decryption": "1715-08-26_decryption.txt",
@@ -644,16 +674,22 @@
     "translation": "1715-08-26_translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.864,
+    "read_share": 1.0,
     "cipher_words": 22,
-    "holes": 3,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "What is Buys to do if the testament of Louis XIV calls the King of Spain to the regency?",
-    "note": "Read in full at the time: clear copy in the secret register. Words in [ ] are not given by the key as the number stands (corrections.tsv) and count as not read."
+    "note": "22 of 22: 19 of 22 (0.864) by key.tsv alone, and 3 open word number(s) by the States General secret-register clear copy (1715-08-26_clear_copy.txt; clear_words_2026-12-30.tsv)."
    },
    {
     "doc": "1715-08-29",
-    "reading_review": {"grade": "A", "by": "PR review of #3951 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "One Dutch sentence that makes sense, 7 of 7 numbers from the book; compared with scan 848."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "One Dutch sentence that makes sense, 7 of 7 numbers from the book; compared with scan 848."
+    },
     "label": "Buys to Fagel, 29 Aug 1715",
     "transcription": "1715-08-29_transcription.txt",
     "decryption": "1715-08-29_decryption.txt",
@@ -670,7 +706,13 @@
    },
    {
     "doc": "1715-09-06",
-    "reading_review": {"grade": "B", "by": "PR review of #3951 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch, 137 of 155 word numbers from the key; many marked words in some sentences, supplied from the clear copy."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Dutch, 137 of 155 word numbers from the key; many marked words in some sentences, supplied from the clear copy."
+    },
     "label": "Buys to Fagel, 6 Sep 1715",
     "transcription": "1715-09-06_transcription.txt",
     "decryption": "1715-09-06_decryption.txt",
@@ -679,16 +721,22 @@
     "translation": "1715-09-06_translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.884,
+    "read_share": 1.0,
     "cipher_words": 155,
-    "holes": 18,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "A rumoured protest of the Spanish ambassador against the testament of Louis XIV, and what the Dutch, Savoyard and British ministers could do.",
-    "note": "Read in full at the time: clear copy in the secret register. Words in [ ] are not given by the key as the number stands (corrections.tsv) and count as not read."
+    "note": "155 of 155: 137 of 155 (0.884) by key.tsv alone, and 18 open word number(s) by the States General secret-register clear copy (1715-09-06_clear_copy.txt; clear_words_2026-12-30.tsv)."
    },
    {
     "doc": "1717-05-28",
-    "reading_review": {"grade": "B", "by": "PR review of #3951 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Dutch, 204 of 223 word numbers from the key; the marked words come from the clear copy."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3951 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Dutch, 204 of 223 word numbers from the key; the marked words come from the clear copy."
+    },
     "label": "Scheltus to Fagel, 28 May 1717",
     "transcription": "1717-05-28_transcription.txt",
     "decryption": "1717-05-28_decryption.txt",
@@ -697,12 +745,12 @@
     "translation": "1717-05-28_translation.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.915,
+    "read_share": 1.0,
     "cipher_words": 223,
-    "holes": 19,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "An informant on the imperial ambassador's talk against the Triple Alliance, Swedish approaches to the Regent, and a Russian treaty of commerce.",
-    "note": "Read in full at the time: clear copy in the secret register. Words in [ ] are not given by the key as the number stands (corrections.tsv) and count as not read."
+    "note": "223 of 223: 204 of 223 (0.915) by key.tsv alone, and 19 open word number(s) by the States General secret-register clear copy (1717-05-28_clear_copy.txt; clear_words_2026-12-30.tsv)."
    }
   ],
   "notes": "No images are included. The guess \"defensieve alliantie\" for 315 is the editor's (Briefwisseling Heinsius 17 no. 22)."
