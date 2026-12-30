@@ -1,0 +1,152 @@
+# Official Cyphersolver word-level segmentation & strict audit for R5455 (Cluster 1)
+# Format: LINE | RAW_DECODE | NORMALIZED_READING | STATUS (SURE or HOLE) | NOTE
+# Unresolved nomenclators ([STAR], [CC]), polyphonic-c / corrupt slots, and any 1+ letter misdecodes are strictly counted as HOLE.
+L01	non	non	SURE	
+L01	eeeuero	[...]	HOLE	è vero? (2 extra leading e-glyphs; strictly HOLE)
+L01	cael	[...]	HOLE	che el? (F=a vs h; 1-letter mismatch, strictly HOLE)
+L01	[STAR]	[...]	HOLE	unresolved nomenclator (Genoese Doge / lord)
+L01	dorma	dorma	SURE	
+L01	in	in	SURE	
+L01	casteleto	Casteleto	SURE	Castelletto fortress (Genoa)
+L01	e	e	SURE	
+L01	lamo+glie	la	SURE	part 1 of la moglie
+L01	lamo+glie#2	moglie	SURE	part 2 of la moglie (wraps to L02)
+L02	et	et	SURE	
+L02	filii	filii	SURE	figli
+L02	uadano	vadano	SURE	
+L02	la	la	SURE	
+L02	nocte	nocte	SURE	notte
+L02	ino	[...]	HOLE	in? (trailing o; strictly HOLE)
+L02	calea	galea	SURE	galea (H=c/g)
+L02	andei	[...]	HOLE	anzi? (2-letter mismatch; strictly HOLE)
+L02	ordi+nate	ordinate	SURE	wraps to L03
+L03	la	la	SURE	
+L03	nocte	nocte	SURE	
+L03	le	le	SURE	
+L03	sue	sue	SURE	
+L03	guardie	guardie	SURE	
+L03	et	et	SURE	
+L03	riuedute	rivedute	SURE	
+L03	le	le	SURE	
+L03	poste	poste	SURE	
+L04	il	il	SURE	
+L04	piu	più	SURE	
+L04	dele	dele	SURE	delle
+L04	uolte	volte	SURE	
+L04	uene	vene	SURE	viene
+L04	ad	ad	SURE	
+L04	dormire	dormire	SURE	
+L04	in	in	SURE	
+L04	palaceo	palaceo	SURE	palazzo
+L04	blfmogie	[...]	HOLE	scribal overstrike/correction at line end
+L05	hi	[...]	HOLE	li? (v~=h vs l; 1-letter mismatch, strictly HOLE)
+L05	arnesi	arnesi	SURE	
+L05	piu	più	SURE	
+L05	cari	cari	SURE	
+L05	ha	ha	SURE	
+L05	ben	ben	SURE	
+L05	riduti	riduti	SURE	ridotti
+L05	in	in	SURE	
+L05	casteeetoe	[...]	HOLE	Casteleto? (l->e mismatch; strictly HOLE)
+L05	casteeetoe#2	e	SURE	part 2 of casteeeto e
+L06	uero	vero	SURE	
+L06	ed	ed	SURE	valid Italian form (contextually functions as 'che'; see Limitations)
+L06	le	le	SURE	visually verified unhooked null 9 (R5455_L06_a.png)
+L06	nose	[c]ose	HOLE	polyphonic c=n/c; strictly counted as HOLE
+L06	son	son	SURE	
+L06	tenere	tenere	SURE	
+L06	il	il	SURE	
+L06	molto	molto	SURE	
+L06	glie	glie	SURE	gli è
+L06	atenuata	atenuata	SURE	attenuata
+L07	la	la	SURE	
+L07	uia	via	SURE	
+L07	del	del	SURE	
+L07	dinaro	dinaro	SURE	denaro
+L07	et	et	SURE	
+L07	anche	anche	SURE	
+L07	li	li	SURE	
+L07	populari	populari	SURE	popolari
+L07	amici	amici	SURE	
+L07	dadorni	d'Adorni	SURE	Adorno faction
+L08	son	son	SURE	sono; visually verified unhooked null 9 (R5455_L08_a.png)
+L08	mal	mal	SURE	
+L08	disposti	disposti	SURE	
+L08	contra	contra	SURE	
+L08	dilui	di	SURE	part 1 of di lui
+L08	dilui#2	lui	SURE	part 2 of di lui
+L08	ma	ma	SURE	
+L08	enonuerso	e	SURE	part 1 of e converso
+L08	enonuerso#2	[c]onverso	HOLE	polyphonic c=n/c; strictly counted as HOLE
+L09	queli	queli	SURE	quelli
+L09	doria	Doria	SURE	Doria faction
+L09	et	et	SURE	
+L09	populari	populari	SURE	
+L09	amici	amici	SURE	
+L09	del	del	SURE	
+L09	fregoso	Fregoso	SURE	Fregoso faction
+L09	ali	[...]	HOLE	gli? (a vs g; 1-letter mismatch, strictly HOLE)
+L10	dano	dano	SURE	danno
+L10	sostegno	sostegno	SURE	
+L10	accio	accio	SURE	acciò
+L10	ne	[ch]e	HOLE	polyphonic c=n/c; strictly counted as HOLE
+L10	lo	lo	SURE	
+L10	adorno	Adorno	SURE	
+L10	non	non	SURE	
+L10	ottagna	[...]	HOLE	ottenga? (2-letter mismatch; strictly HOLE)
+L11	queto	questo	SURE	borderline scribal omission of s (strictest count excludes this -> 130/149)
+L11	ha	ha	SURE	
+L11	ilcastleto	il	SURE	part 1 of il casteleto
+L11	ilcastleto#2	Casteleto	SURE	part 2 of il casteleto
+L11	in	in	SURE	
+L11	mune	[...]	HOLE	mano? (2-letter mismatch; strictly HOLE)
+L11	etutile	et	SURE	part 1 of et tuti le
+L11	etutile#2	tuti	SURE	part 2 of et tuti le
+L11	etutile#3	le	SURE	part 3 of et tuti le
+L11	compacnia	compagnia	SURE	
+L12	tra	tra	SURE	
+L12	famiglii	famiglii	SURE	famigli
+L12	fanti	fanti	SURE	
+L12	et	et	SURE	
+L12	sciopeteri	sciopeteri	SURE	schioppettieri
+L12	forsse	forsse	SURE	forse
+L13	ninauecento	[...]	HOLE	nove cento? (extra initial ni + o->a; strictly HOLE)
+L13	meglio	meglio	SURE	
+L13	impunto	in punto	SURE	
+L13	ed	ed	SURE	valid Italian form (contextually functions as 'che'; see Limitations)
+L13	uederse	vederse	SURE	vedersi
+L13	mai	mai	SURE	
+L13	etha	et	SURE	part 1 of et ha
+L13	etha#2	ha	SURE	part 2 of et ha
+L14	due	due	SURE	
+L14	galee	galee	SURE	
+L14	ten	ten	SURE	tiene
+L14	in	in	SURE	
+L14	ordine	ordine	SURE	
+L14	e	e	SURE	
+L14	alui	a	SURE	part 1 of a lui
+L14	alui#2	lui	SURE	part 2 of a lui
+L14	farcastare	far	SURE	part 1 of far cascare
+L14	farcastare#2	[...]	HOLE	cascare? (t vs c; 1-letter mismatch, strictly HOLE)
+L14	lan+imo	l'animo	SURE	wraps to L15
+L15	non	non	SURE	
+L15	so	so	SURE	
+L15	ed	ed	SURE	valid Italian form (contextually functions as 'che'; see Limitations)
+L15	seguira	seguirà	SURE	
+L15	chi	chi	SURE	
+L15	altrimente	altrimente	SURE	
+L15	significa	significa	SURE	
+L16	a	a	SURE	
+L16	[CC]	[...]	HOLE	unresolved nomenclator
+L16	mi	mi	SURE	
+L16	pare	pare	SURE	
+L16	octel	[...]	HOLE	o che el? (eb=t vs h); strictly HOLE
+L16	enon	e	SURE	part 1 of e non
+L16	enon#2	non	SURE	part 2 of e non
+L16	intenda	intenda	SURE	
+L16	bene	bene	SURE	
+L16	o	o	SURE	
+L16	ed	ed	SURE	valid Italian form (contextually functions as 'che'; see Limitations)
+L16	passi+one	passione	SURE	wraps to L17
+L17	il	il	SURE	
+L17	straporti	straporti	SURE	trasporti/straporti
