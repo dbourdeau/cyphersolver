@@ -70,7 +70,7 @@
       "published key",
       "known plaintext"
     ],
-    "attack": "published key",
+    "attack": "archive decipherment",
     "human_role": "Andrew Beling (ajbeling): directed archival search, review, and packaging",
     "models": [
       "AI agents"
@@ -118,10 +118,10 @@
       "verdict": "pass",
       "notes": "5,000 random 10-pair consonant involutions (control.py): disjoint 40,391-letter East Slavic bigram LM z = 3.81 (0/5,000, p < 0.0002); disjoint f. 134v clear Church Slavonic LM z = 2.76 (8/5,000, p = 0.0016)."
     },
-    "class": "read",
+    "class": "already solved",
     "key": "recovered",
-    "method": "read with known key",
-    "method_basis": "Applied the canonical Church Slavonic simple-litorea (litorea prosta) ten-pair consonant involution mechanically to both enciphered lines on f. 134v (10 of 10 words exact, 48 of 48 letters exact, 0 holes, 0.0% unmarked replay differences), verified against the later interlinear decipherment on the folio and 5,000-trial random involution controls.",
+    "method": "read from existing decipherment",
+    "method_basis": "A later hand wrote the clear Church Slavonic reading ('Конецъ приѧлъ м(с)цъ февраль Слава Богу ам(и)нь') directly above the main enciphered line on f. 134v (and a faint gloss above the lower line), and the BN catalogue notes the litorea prosta colophon. This package transcribes both enciphered lines from the full-resolution Polona IIIF scan and verifies them mechanically against the canonical simple-litorea ten-pair consonant involution (10 of 10 words exact, 48 of 48 letters exact, 0 holes, confirming aorist приѧтъ in both lines against the interlinear l-participle приѧлъ).",
     "first_break": false,
     "provenance": "contributed",
     "contribution": [
@@ -157,13 +157,13 @@
     "credits": [
       {
         "who": "contemporary",
-        "role": "prior solution",
+        "role": "key or decipherment used",
         "date": "1650",
-        "note": "Later interlinear hand on Biblioteka Narodowa Rps 12150 III f. 134v wrote the clear Church Slavonic decipherment above the main enciphered line; the BN catalogue (Naumow nr 616, Kaszlej 2011) identifies the cipher as litorea prosta."
+        "note": "Later interlinear hand on Biblioteka Narodowa Rps 12150 III f. 134v wrote the clear Church Slavonic decipherment above the main enciphered line (and a faint gloss above the lower line); the BN catalogue (Naumow nr 616, Kaszlej 2011) identifies the cipher as litorea prosta."
       },
       {
         "who": "ajbeling",
-        "role": "new cipher with solution",
+        "role": "new cipher",
         "date": "2026-12-29",
         "note": "Located the digitized manuscript on Polona, transcribed both enciphered lines from 6x zoomed crops of the full-resolution IIIF scan (confirming нмиѧкъ -> приѧтъ in both lines and зешмась -> февраль), encoded the canonical simple-litorea key table, and built mechanical decode, replay, and 5,000-trial involution controls (with AI agents)."
       }
