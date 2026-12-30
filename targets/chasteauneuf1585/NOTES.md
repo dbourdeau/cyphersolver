@@ -1094,3 +1094,10 @@ has **T** for *Roy* and separate dotted signs for *du*, *de* and *le*.
 [The editor](https://manuscrit-esperluette.jimdofree.com/chiffre-ambassade/)
 leaves its connection with the request uncertain. Its T cannot supply
 the value of the October crossed loop.
+
+## Count in words, 30 December 2026
+
+By words, the six-line block stands at 39 of 58 with the key alone and 50 of 58 with the slip, each of the three
+final signs taken as one word. The rule is the one given in #4889. The key itself rests on the slip. Eight words
+stay open: *poinct, et, fort, l'on, dict* and the three signs after *Roy*. The count in signs above is unchanged.
+Table, rule and script: [dudout/count-3012](dudout/count-3012/README.md).
