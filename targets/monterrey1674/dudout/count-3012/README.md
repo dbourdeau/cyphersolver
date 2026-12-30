@@ -1,7 +1,7 @@
 # One key value for the letter of 29 June 1674: ~17 = je
 
-30 December 2026. Made by one Claude agent for Brice Dudout, from the files of this folder; no image was opened and no person has
-checked it. The key, the transcriptions and the readings are Andrew Beling's, with AI agents. Nothing outside this subfolder is changed.
+30 December 2026. Made by one Claude agent for Brice Dudout, from the files of this folder. The images of the three
+places of ~17 were then looked at (see below). No person has checked it. The key, the transcriptions and the readings are Andrew Beling's, with AI agents. Nothing outside this subfolder is changed.
 
 **No clear of the time.** The five letters under 95% (9 May, 29 June, April f. 337, September f. 247, 29 April) have none, as NOTES
 says. So the rule of #4889 (a clear copy of the same message) closes no hole here. We only looked for signs whose value a translated
@@ -28,10 +28,18 @@ reader marked the sign as doubtful and the other copy has 17 without a bar. See 
 - The rule and the list of holes were hashed before the search over all the holes, but after ~17 had been seen (`RULE.txt` says so).
 - As a control, for 20 codes with a known value we drew one aligned place each at random (seed 3012): 14 of 20 gave the value of key v6.
   A single place is therefore weak in general. Here the groups on both sides are fixed by the clear and spell a whole word.
-- The image of 290R l25 would decide: if the bar is really there, ~17 also stands for *se* and the word should stay a hole.
 - The two holes left on 29 June are 42 for "el" (*ce* in key v6; the sign has no bar) and 56 (*l*) alone before "Ypre".
 
-**Images to look at** (BNE Digital, `https://bnedigital.bne.es/bd/es/viewer?id=c8c4fef0-4231-43f0-9270-c8a6f84a4215&page=N`): N = 307, right
+**The three places on the image.** One Claude agent, who knew the question, looked at them on BNE Digital on 30 December 2026.
+
+- 307R l22: 17 has the long bar through both figures, like the barred 39 before it.
+- 192R l16: the bar is clear.
+- 290R l25: there is no long bar. A short stroke crosses the 1 only, unlike every other barred number on that page. We take it as a
+  plain 17 with a mark on the 1, which agrees with the other copy of the letter. This is one agent's judgement, not a blind reading.
+
+So the only place behind ~17 = *se* does not show the barred sign.
+
+**Where they are** (BNE Digital, `https://bnedigital.bne.es/bd/es/viewer?id=c8c4fef0-4231-43f0-9270-c8a6f84a4215&page=N`): N = 307, right
 page, l22; N = 290, right page, l25; N = 289, left page, l4; N = 192, right page, l16.
 
 **A lead, not counted.** ~z is *os* in "desinios" (289L l16, 291L l11) and "vazios" (302R l10), but *is* or *ys* in "pais" (199R l11,
