@@ -119,4 +119,6 @@ values of k, p, 2 and 3 were settled with the words in view.
 
 ## Images
 
-ISOS, https://www.isos.dias.ie/RIA/RIA_MS_23_E_29.html, canvas 059, region 2350,4980,1750,750. No image is kept in the repository.
+ISOS, https://www.isos.dias.ie/RIA/RIA_MS_23_E_29.html, canvas 059, region 2350,4980,1750,750. No photograph is kept in the repository: the images are
+marked © Royal Irish Academy, and the ISOS terms allow private study only without the holder's permission. The page shows a drawing made from
+`cipher.txt` by `draw.py` (`docs/bookoffermoy1457_drawing.jpg`).

@@ -230,6 +230,10 @@ notes, never a guess from git authorship. Required parts, in order:
      there, fetch them (Gallica IIIF, DECODE with the cookie, BL IIIF, PARES, archive.org for printed texts). Only
      when no image can be had (none exists, or only a paid or physical copy) record why in
      `docs/_explore_skip.json` under `"snip"`.
+   - **No permission to reproduce the photograph: make a drawing** (README Conventions, 30 Dec 2026). Check the holder's terms before
+     cropping. If they do not allow reproduction and no permission is on record, draw the lines from our own transcription (never
+     traced from the photograph), label it a drawing, credit it `Drawn here from our transcription of <holder, shelfmark, page>, not a
+     photograph`, and link the holder's image. Model: `targets/bookoffermoy1457/draw.py`. A `"snip"` skip is then only for a drawing that cannot be made.
    - Every image figure carries `data-credit` naming **its specific source**: holder, shelfmark and folio or
      page, and the route. For example: `<figure data-credit="Biblioth&egrave;que nationale de France, fr. 3976
      f. 133v, via Gallica">`, `"British Library, Harley MS 260 f. 419r, via DECODE R8364"`, `"Meister, Die
