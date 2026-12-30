@@ -1,8 +1,8 @@
 # Bertram Philip Sigismund Albrecht graaf van Gronsveld, Dutch envoy at Berlin, October-December 1747: six dispatches in a reconstructed three-series numerical code
 
-Status: already solved (contemporary office clear copies survive in the same folder; the 1747 cipher key itself was absent and the values used across these six letters are reconstructed here from the ciphertexts and clear copies, then validated by blind held-out cross-dispatch prediction and permutation controls).
+Status: already solved (contemporary office clear copies survive in the same folder; the 1747 cipher key itself was absent and the values used across these six letters are reconstructed here from the ciphertexts and clear copies, with split-key cross-dispatch and alphabetical permutation controls).
 
-**Result.** Count van Gronsveld-Diepenbroick-Impel served as Envoy Extraordinary of the Dutch Republic to Frederick II of Prussia at Berlin during the closing year of the War of the Austrian Succession. Nationaal Archief, The Hague, 1.10.29 (Fagel papers), [inv. 3940](https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3940) holds six enciphered dispatches and postscripts from Berlin to Griffier Hendrik Fagel between 28 October and 28 December 1747 (19 enciphered pages, 4,301 code groups), together with contemporary clear copies made in Fagel's office. Because the original 1747 key sheet does not accompany the folder, we reconstructed the 467 key values used by these six letters (`key.tsv`), tested a frozen subset blind on held-out dispatches before opening their clear copies, and verified every reading mechanically (`decode.py --check`, `count.py --check`, and `replay.py`).
+**Result.** Count van Gronsveld-Diepenbroick-Impel served as Envoy Extraordinary of the Dutch Republic to Frederick II of Prussia at Berlin during the closing year of the War of the Austrian Succession. Nationaal Archief, The Hague, 1.10.29 (Fagel papers), [inv. 3940](https://www.nationaalarchief.nl/onderzoeken/archief/1.10.29/invnr/3940) holds six enciphered dispatches and postscripts from Berlin to Griffier Hendrik Fagel between 28 October and 28 December 1747 (19 enciphered pages, 4,301 code groups), together with contemporary clear copies made in Fagel's office. Because the original 1747 key sheet does not accompany the folder, we reconstructed the 467 key values used by these six letters (`key.tsv`), ran an initial blind split-key test before opening four held-out clear copies, later re-audited all 19 cipher pages digit by digit (re-running the split-key controls on the revised post-audit files), and verified every reading mechanically (`decode.py --check`, `count.py --check`, and `replay.py`).
 
 | document | scans (cipher) | code groups | words from key | what it says |
 |---|---|---:|---:|---|
@@ -45,9 +45,11 @@ The mechanical decode recovers damaged text and exposes small encipherment slips
 - **23 December 1747 (scan 26L, line 4):** Gronsveld wrote `^32` (*aangewend*) where `^321` (*heeft*) was meant; on the clear copy (scan 26 right) the 1747 clerk noted `^32` above *heeft*.
 - **28 October 1747 (scan 11R, line 4 and line 10):** on line 4 Gronsveld wrote `^288 ^431 ^588` (`geweest maar zijn`, omitting `is` and `Ed:` of the clear copy `geweest is, maer zijn Ed:`); on line 10 he wrote `^436` (*Majesteit*) by mistake inside *veldmarschalk*, which the office clerk silently wrote as *Veldmarschalk*.
 
-## Blind held-out validation and controls
+## Held-out cross-dispatch validation and controls
 
-Before opening the contemporary clear copies of 12 December, 19 December, 28 December, and Sheet 2 of 28 October, a training key (`key_train.tsv`: 125 letter codes and 181 caret codes) was frozen exclusively from 28 October Sheet 1, 23 December, and 26 December. `control.py` evaluates this frozen key on all four unseen held-out texts (2,773 tokens total) against 500 random permutations of the letter values, 500 random permutations of the caret values, and 500 joint permutations (`control_results.txt`):
+**Important note on blind vs. post-audit files:** In the initial submission (commit `47fa881`), a training key (`key_train.tsv`: 127 letter codes and 190 caret codes, 317 entries) was frozen from 28 October Sheet 1, 23 December, and 26 December before opening the clear copies of 28 October Sheet 2, 12 December, 19 December, and 28 December (2,774 tokens). After the maintainer review of scan 17R, all 19 cipher pages were re-audited digit by digit after all clear copies had been seen, and `key_train.tsv` was revised accordingly (306 entries: 125 letter codes and 181 caret codes — 5 codes added: `73`, `^284`, `^32`, `^33`, `^364`; 16 phantom or unmarked-series entries removed; and 14 entries corrected or normalised, including `90: s -> h`, `102: o -> i`, `^369: Hoog Mogende -> gehoort`, `^498: Holland -> niet`, and `^733: Zeker -> ze`), alongside re-audited held-out transcriptions (2,773 tokens). **Accordingly, the current `control.py` / `control_results.txt` output reflects the post-audit revised `key_train.tsv` and re-audited transcriptions after clear copies had been seen, and is not a pre-inspection blind test.** Both sets of figures (current post-audit files and earlier pre-audit frozen files from commit `47fa881`) are reported side by side below (500 random permutations per test, seed `20261229`):
+
+**Current post-audit revised files (`control_results.txt`, 306-entry revised `key_train.tsv`, 2,773 re-audited held-out tokens):**
 
 | held-out text | tokens | real 4-gram cos | shuffled letter null (mean / max / z) | shuffled caret null (mean / max / z) | joint null (mean / max / z) |
 |---|---:|---:|---|---|---|
@@ -56,7 +58,16 @@ Before opening the contemporary clear copies of 12 December, 19 December, 28 Dec
 | 19 Dec 1747 | 569 | 0.7142 | 0.3863 / 0.4410 / +24.59 | 0.4312 / 0.5292 / +8.56 | 0.2310 / 0.3760 / +11.84 |
 | 28 Dec 1747 | 1317 | 0.6863 | 0.3484 / 0.3921 / +27.86 | 0.3953 / 0.4782 / +8.78 | 0.2505 / 0.3500 / +13.60 |
 
-All twelve held-out permutation tests yield `p < 0.0020` (0 of 500 random permutations reach the real score). The separate one-part alphabetical concordance test on all 281 word-list entries (`^2`-`^733`, including `_262 = even`) in `key.tsv` gives 0.9900 versus 0.5016 +/- 0.0199 (`z = +24.48`, `p < 0.0020`).
+**Earlier pre-audit frozen blind run (commit `47fa881`, 317-entry `key_train.tsv` frozen before opening the four held-out clear copies, 2,774 pre-audit held-out tokens):**
+
+| held-out text | tokens | real 4-gram cos | shuffled letter null (mean / max / z) | shuffled caret null (mean / max / z) | joint null (mean / max / z) |
+|---|---:|---:|---|---|---|
+| 28 Oct Sheet 2 | 340 | 0.4113 | 0.1796 / 0.2128 / +25.39 | 0.1940 / 0.3025 / +6.83 | 0.0910 / 0.1993 / +10.21 |
+| 12 Dec 1747 | 548 | 0.6669 | 0.3069 / 0.3614 / +31.90 | 0.3694 / 0.4530 / +9.81 | 0.1747 / 0.2686 / +14.64 |
+| 19 Dec 1747 | 569 | 0.7094 | 0.3843 / 0.4521 / +24.07 | 0.4319 / 0.5321 / +8.30 | 0.2338 / 0.3641 / +11.69 |
+| 28 Dec 1747 | 1317 | 0.6680 | 0.3543 / 0.3945 / +27.42 | 0.4022 / 0.4807 / +8.37 | 0.2674 / 0.3538 / +11.88 |
+
+All twelve held-out permutation tests in both runs yield `p < 0.0020` (0 of 500 random permutations reach the real score). The separate one-part alphabetical concordance test on all 281 word-list entries (`^2`-`^733`, including `_262 = even`) in the current `key.tsv` gives 0.9900 versus 0.5016 +/- 0.0199 (`z = +24.48`, `p < 0.0020`; pre-audit 284-entry `key.tsv` in commit `47fa881`: 0.9877 vs 0.5014 +/- 0.0196, `z = +24.86`, `p < 0.0020`).
 
 ## Historical context
 
@@ -94,10 +105,10 @@ Inv. 3940 also contains a clear letter of 11 November 1747 (scans 0015R-0016R) a
 
 ## What was checked
 
-- All 19 enciphered pages were transcribed from Nationaal Archief scans (`1600` px wide IIIF JPEGs; URLs and hashes in `sources.tsv`). The four held-out texts were transcribed and decoded with `key_train.tsv` before their clear copies were opened.
-- Following maintainer review of scan 17R, all 19 enciphered pages were re-audited digit by digit on enlarged grayscale crops, with 4x zoomed checks of every doubtful digit, caret mark, supposed writer slip, and low-frequency entry in `key.tsv`.
+- All 19 enciphered pages were transcribed from Nationaal Archief scans (`1600` px wide IIIF JPEGs; URLs and hashes in `sources.tsv`). The four held-out texts were initially transcribed and decoded with the pre-audit frozen `key_train.tsv` (commit `47fa881`) before their clear copies were opened; both `key_train.tsv` and the held-out transcriptions were later updated during the post-review 19-page ink re-audit after all clear copies had been seen.
+- Following an AI-drafted maintainer review of scan 17R, all 19 enciphered pages were re-audited digit by digit on enlarged grayscale crops, with 4x zoomed checks of every doubtful digit, caret mark, supposed writer slip, and low-frequency entry in `key.tsv`.
 - `decode.py --check`, `count.py --check`, `control.py`, and `docs/_replay.py gronsveld1747 --check` all pass with zero silent departures and zero dropped words.
-- Maintainer Daniel Bourdeau spot-checked scan 17R against the Nationaal Archief image; the other 18 cipher pages have not yet been checked by a person against the scans.
+- No person has compared the numbers with the images (an AI-drafted maintainer review spot-checked scan 17R against the Nationaal Archief image; the other 18 cipher pages were not inspected in review).
 
 ## Remaining gaps
 

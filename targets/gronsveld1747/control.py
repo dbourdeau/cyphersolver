@@ -2,10 +2,11 @@
 """Statistical permutation controls for gronsveld1747 (NL-HaNA 1.10.29 inv. 3940).
 
 Runs two reproducible, seeded (500-trial) controls using only files in this folder:
-  1. Blind held-out cross-dispatch prediction: applies key_train.tsv (frozen strictly
-     from 28 Oct Sheet 1, 23 Dec, and 26 Dec) to the four held-out texts
-     (28 Oct Sheet 2, 12 Dec, 19 Dec, 28 Dec) and scores character-level similarity
-     against their independent contemporary clear copies, compared against:
+  1. Split-key cross-dispatch prediction: applies key_train.tsv (derived from
+     28 Oct Sheet 1, 23 Dec, and 26 Dec, and revised after the 19-page ink
+     re-audit) to the four held-out texts (28 Oct Sheet 2, 12 Dec, 19 Dec,
+     28 Dec) and scores character-level similarity against their independent
+     contemporary clear copies, compared against:
        (a) 500 random permutations of the letter/digraph key values;
        (b) 500 random permutations of the caret nomenclator word values.
   2. One-part alphabetical monotonicity test: measures pairwise alphabetical
@@ -156,8 +157,11 @@ def main():
     lines.append(f"Seed: {SEED} | Trials per test: {N_TRIALS}")
     lines.append("=" * 72)
 
-    # Test 1: Held-out blind prediction (real key_train vs 500 shuffled letter keys & 500 shuffled caret keys)
-    lines.append("\n1. HELD-OUT CROSS-DISPATCH PREDICTION (frozen key_train.tsv -> 4 unseen texts)")
+    # Test 1: Held-out split-key prediction (post-audit revised key_train.tsv vs 500 shuffled letter/caret/joint keys)
+    lines.append("\n1. HELD-OUT CROSS-DISPATCH PREDICTION (post-audit revised key_train.tsv -> 4 held-out texts)")
+    lines.append("   Note: key_train.tsv and the held-out transcriptions were revised during the post-review")
+    lines.append("   19-page ink re-audit after all clear copies had been read (not a pre-inspection blind run;")
+    lines.append("   see NOTES.md for the earlier pre-audit frozen figures from commit 47fa881).")
     lines.append("   Training split: 1747oct28 Sheet 1, 1747dec23, 1747dec26")
     lines.append("   Held-out split: 1747oct28 Sheet 2, 1747dec12, 1747dec19, 1747dec28")
     lines.append("   Metric: 4-gram character cosine similarity + exact SequenceMatcher ratio against independent clear copy\n")
@@ -208,7 +212,7 @@ def main():
         pb = (sum(1 for x in null_b if x >= real_cos) + 1) / (N_TRIALS + 1)
 
         lines.append(f"  [{name}] ({len(toks)} held-out tokens)")
-        lines.append(f"    Real frozen key_train:  4-gram cos = {real_cos:.4f} | SeqMatcher = {real_seq:.4f}")
+        lines.append(f"    Revised key_train.tsv:  4-gram cos = {real_cos:.4f} | SeqMatcher = {real_seq:.4f}")
         lines.append(f"    Shuffled letter key:    mean = {mp:.4f}, sd = {sdp:.4f}, max = {maxp:.4f}, z = {zp:+.2f}, p < {pp:.4f}")
         lines.append(f"    Shuffled caret key:     mean = {mc:.4f}, sd = {sdc:.4f}, max = {maxc:.4f}, z = {zc:+.2f}, p < {pc:.4f}")
         lines.append(f"    Jointly shuffled key:   mean = {mb:.4f}, sd = {sdb:.4f}, max = {maxb:.4f}, z = {zb:+.2f}, p < {pb:.4f}")

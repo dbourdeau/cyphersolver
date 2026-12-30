@@ -2,28 +2,31 @@ gronsveld1747 statistical permutation controls
 Seed: 20261229 | Trials per test: 500
 ========================================================================
 
-1. HELD-OUT CROSS-DISPATCH PREDICTION (frozen key_train.tsv -> 4 unseen texts)
+1. HELD-OUT CROSS-DISPATCH PREDICTION (post-audit revised key_train.tsv -> 4 held-out texts)
+   Note: key_train.tsv and the held-out transcriptions were revised during the post-review
+   19-page ink re-audit after all clear copies had been read (not a pre-inspection blind run;
+   see NOTES.md for the earlier pre-audit frozen figures from commit 47fa881).
    Training split: 1747oct28 Sheet 1, 1747dec23, 1747dec26
    Held-out split: 1747oct28 Sheet 2, 1747dec12, 1747dec19, 1747dec28
    Metric: 4-gram character cosine similarity + exact SequenceMatcher ratio against independent clear copy
 
   [1747oct28_sheet2] (339 held-out tokens)
-    Real frozen key_train:  4-gram cos = 0.4168 | SeqMatcher = 0.4385
+    Revised key_train.tsv:  4-gram cos = 0.4168 | SeqMatcher = 0.4385
     Shuffled letter key:    mean = 0.1699, sd = 0.0101, max = 0.2081, z = +24.41, p < 0.0020
     Shuffled caret key:     mean = 0.2025, sd = 0.0328, max = 0.3179, z = +6.53, p < 0.0020
     Jointly shuffled key:   mean = 0.0887, sd = 0.0310, max = 0.2086, z = +10.58, p < 0.0020
   [1747dec12] (548 held-out tokens)
-    Real frozen key_train:  4-gram cos = 0.6803 | SeqMatcher = 0.7291
+    Revised key_train.tsv:  4-gram cos = 0.6803 | SeqMatcher = 0.7291
     Shuffled letter key:    mean = 0.2979, sd = 0.0116, max = 0.3404, z = +32.92, p < 0.0020
     Shuffled caret key:     mean = 0.3867, sd = 0.0268, max = 0.4657, z = +10.94, p < 0.0020
     Jointly shuffled key:   mean = 0.1637, sd = 0.0303, max = 0.2542, z = +17.02, p < 0.0020
   [1747dec19] (569 held-out tokens)
-    Real frozen key_train:  4-gram cos = 0.7142 | SeqMatcher = 0.7961
+    Revised key_train.tsv:  4-gram cos = 0.7142 | SeqMatcher = 0.7961
     Shuffled letter key:    mean = 0.3863, sd = 0.0133, max = 0.4410, z = +24.59, p < 0.0020
     Shuffled caret key:     mean = 0.4312, sd = 0.0330, max = 0.5292, z = +8.56, p < 0.0020
     Jointly shuffled key:   mean = 0.2310, sd = 0.0408, max = 0.3760, z = +11.84, p < 0.0020
   [1747dec28] (1317 held-out tokens)
-    Real frozen key_train:  4-gram cos = 0.6863 | SeqMatcher = 0.7454
+    Revised key_train.tsv:  4-gram cos = 0.6863 | SeqMatcher = 0.7454
     Shuffled letter key:    mean = 0.3484, sd = 0.0121, max = 0.3921, z = +27.86, p < 0.0020
     Shuffled caret key:     mean = 0.3953, sd = 0.0332, max = 0.4782, z = +8.78, p < 0.0020
     Jointly shuffled key:   mean = 0.2505, sd = 0.0320, max = 0.3500, z = +13.60, p < 0.0020
@@ -32,4 +35,3 @@ Seed: 20261229 | Trials per test: 500
   Entries tested: 281 caret word codes (^2..^733)
   Real pairwise concordance: 0.9900 (38948/39340 ordered pairs)
   Shuffled null (500 trials): mean = 0.5016, sd = 0.0199, max = 0.5722, z = +24.48, p < 0.0020
-
