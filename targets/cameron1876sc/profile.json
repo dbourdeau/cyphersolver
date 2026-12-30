@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "target": "cameron1876sc",
+ "title": "Secretary of War J. D. Cameron to Gov. D. H. Chamberlain, Washington, 25 November 1876 (NARA RG 107, M473 roll 94, frame 0753)",
+ "documents": [
+  {
+   "id": "cameron-1876-11-25",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 107, M473 roll 94 (Vol. 198, p. 153), NAID 294644848, frame 0753",
+   "date": "25 Nov 1876",
+   "year": 1876,
+   "country": "United States",
+   "route": "Washington, D.C. -> Columbia, South Carolina",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy on M473 roll 94; not found in Walter Allen (1888), South Carolina in 1876 Congressional testimony on Internet Archive, or web searches. House Ex. Doc. 30 (44th Cong. 2nd Sess., 1877) not checked (borrow-only)."
+   },
+   "length": {
+    "tokens": 95,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan of M473 roll 94, frame 0753 (2592x3216 px)",
+    "image_quality": "good",
+    "notes": "Two separate AI transcriptions from enlarged grayscale crop (second reader blind without key or context; work/readers.tsv). Two blind-listed shapes (W03 {O, C} -> C, W15 {E, F} -> F) settled under the key established by the other 18 words; single-letter clerk omission W14 (YSA.) kept verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple monoalphabetic substitution on the 26-letter English alphabet with word divisions and sentence punctuation preserved (21 observed cipher letters; 5 letters unattested).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "21 distinct cipher letters observed across 95 cipher letters (20 words); 5 letters (I, J, M, Q, W) do not occur and are left unassigned in key.tsv. Distinct from the A.G.O. cipher key in cameron1876la."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Gov. Chamberlain's office in Columbia deciphered the telegram in November 1876, but no clear copy is filed on M473 roll 94 and no printed clear text was found in Walter Allen (1888), South Carolina in 1876, or web searches.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the search scope; AI agents located frame 0753 on NARA M473 roll 94, made two visual transcriptions (the second blind), recovered the monoalphabetic substitution key from ciphertext alone, and ran controls. No person has checked the transcription against the scan yet.",
+  "tools": [
+   "derive_key.py",
+   "decode.py",
+   "control.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two separate visual transcriptions of M473 roll 94 frame 0753 (second reader blind, listing every image-allowed shape before decoding); recorded in work/readers.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "frequency analysis"
+   ],
+   "what": "Recovered the 21-letter monoalphabetic substitution table directly from repeated letter patterns and word lengths across the 20 cipher words with zero conflicts; derive_key.py reproduces 20 of 21 mappings blind under en-modern (order 4, spaces=True), leaving only the proper-noun singleton n -> g (RUGER).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Scored the recovered key under lang/lm.py (en-modern, order 4, spaces=True) in control.py: -1.8828 nats/char, beating 25/25 Caesar shifts (max -7.1424) and 1,000/1,000 random monoalphabetic permutations (mean -8.9852 +/- 0.7440, max -6.6274, z = 9.55).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Checked Walter Allen (1888), South Carolina in 1876 testimony on Internet Archive, and web searches; no printed text found, while 25 Nov 1876 South Carolina Supreme Court contempt proceedings and Gen. Ruger's deployment to Columbia corroborate the message.",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 95 tokens, 21 types, en-modern order 4: reading -2.274 per letter; random keys -6.957 (z 7.3); key annealed onto shuffled ciphertext best -3.119 (mean -3.494, z 4.3); annealer on the real text -2.847. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "en-modern", "file": "validation.tsv", "tokens": 95, "types": 21, "tokens_per_type": 4.52, "score": -2.274, "nulls": {"random keys": {"n": 200, "mean": -6.957, "sd": 0.639, "max": -5.409, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.494, "sd": 0.286, "max": -3.119, "z": 4.3, "p": 0.1429}}, "power": -2.847, "verdict": "pass", "notes": "claimed per-occurrence score -2.274; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.847"}, 
+  "provenance": "contributed",
+  "class": "read",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "21-letter monoalphabetic substitution recovered directly from the 95 enciphered letters on frame 0753 without external key or plaintext.",
+  "key_evidence": "All 21 cipher letters map cleanly with zero conflicts across 20 words, scoring -1.8828 nats/char under en-modern (order 4, spaces=True) and beating 25/25 Caesar shifts and 1,000/1,000 random monoalphabetic permutations (mean -8.9852 +/- 0.7440, z = 9.55); corroborated by Gen. Ruger's 24 Nov 1876 move to Columbia and the 25 Nov 1876 South Carolina Supreme Court contempt action against the Board of Canvassers.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
+  "fraction_read": 0.95,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "transcription.txt and work/readers.tsv: 19 of 20 cipher words (0.95) decoded mechanically with zero smoothing after settling two blind-listed shapes (W03 {O,C}->C, W15 {E,F}->F), counting the clerk omission W14 (YSA. -> [well]) as 1 hole; 17 of 20 words (0.85) and 93 of 95 letters (0.979) from blind first-choice shapes alone.",
+  "gaps": [
+   {
+    "item": "Single-letter clerk omission in W14 (YSA. -> WEL. -> [well])",
+    "blocker": "needs-physical-access",
+    "detail": "Both readers confirm YSA. in ink (missing final A = L); counted as 1 hole. Chamberlain's received copy in South Carolina archives would confirm whether the letter was dropped in Washington."
+   },
+   {
+    "item": "Identification of Colonel Cook (ECACDSA ECCG) and signature HOME. (KCBS.)",
+    "blocker": "needs-physical-access",
+    "detail": "Letters are crisp on frame 0753 (G is a singleton mapping to K); manuscript Chamberlain or Cameron papers would be needed to identify Colonel Cook and the HOME signature."
+   },
+   {
+    "item": "Five unattested alphabet letters (I, J, M, Q, W)",
+    "blocker": "too-short",
+    "detail": "Not present in this 95-letter telegram; another message in the same key is needed to determine them."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: located frame 0753 on NARA M473 roll 94, transcribed twice (second blind), recovered the 21-letter monoalphabetic key from ciphertext alone, and verified the reading",
+    "date": "2026-12-29"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "cameron-1876-11-25",
+    "label": "cameron-1876-11-25: Sec. of War J. D. Cameron to Gov. D. H. Chamberlain, 25 Nov 1876",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 20,
+    "holes": 1,
+    "summary": "Secretary of War Cameron informs Gov. Chamberlain that Gen. Ruger was ordered to Columbia yesterday and Colonel Cook is in Washington, urges him to stand firm ('all will be [well]'), and asks him to report the South Carolina Supreme Court's action today, signed 'Home'."
+   }
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "target": "cameron1876la",
+ "title": "Secretary of War J. D. Cameron to Brig. Gen. C. C. Augur, Washington, 7 December 1876 (NARA RG 107, M473 roll 94, frame 0764)",
+ "documents": [
+  {
+   "id": "cameron-1876-12-07",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 107, M473 roll 94 (Vol. 198, p. 165), NAID 294644848, frame 0764",
+   "date": "7 Dec 1876",
+   "year": 1876,
+   "country": "United States",
+   "route": "Washington, D.C. -> New Orleans, Louisiana",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy on M473 roll 94; not found in web searches or upstream targets. House Ex. Doc. 30 (44th Cong. 2nd Sess., 1877) not checked (borrow-only)."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan of M473 roll 94, frame 0764 (2672x3200 px)",
+    "image_quality": "good",
+    "notes": "Two separate AI transcriptions from native-resolution grayscale crops (second reader blind without key or context; work/readers.tsv). Clear prefix 'A.G.O. cipher .' excluded from counts. W06 pos 5 ({g, q} -> q) settled under the key; W09 (jrfsmf) read as the clerk's dark in-situ ink overwrite from the blind reader's {tn, m, tm} + {ff, f} options."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Adjutant General's Office (A.G.O.) monoalphabetic substitution on the 26-letter English alphabet with word divisions, capitalization, and punctuation preserved (20 observed cipher letters; 6 letters unattested).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "20 distinct cipher letters observed across 90 cipher letters (18 words); 6 letters (d, e, h, k, l, o) do not occur and are left unassigned in key.tsv. Distinct from the key in cameron1876sc and from the 1874 route cipher in augur1874."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Gen. Augur's headquarters in New Orleans deciphered the telegram in December 1876, but no clear copy is filed on M473 roll 94 and no printed text was found in web searches.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the search scope; AI agents located frame 0764 on NARA M473 roll 94, made two visual transcriptions (the second blind), recovered the A.G.O. monoalphabetic key from ciphertext alone, and ran controls. No person has checked the transcription against the scan yet.",
+  "tools": [
+   "derive_key.py",
+   "decode.py",
+   "control.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two separate visual transcriptions of M473 roll 94 frame 0764 (second reader blind, listing every image-allowed shape before decoding); recorded in work/readers.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "frequency analysis"
+   ],
+   "what": "Recovered the 20-letter A.G.O. monoalphabetic substitution table directly from repeated letter patterns (including Sbbifmm = Address and tcvvqaztsnf = communicate) across the 18 cipher words with zero conflicts; derive_key.py reproduces all 20 of 20 mappings blind under en-modern (order 4, spaces=True).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Scored the recovered key under lang/lm.py (en-modern, order 4, spaces=True) in control.py: -1.7793 nats/char, beating 25/25 Caesar shifts (max -7.3701) and 1,000/1,000 random monoalphabetic permutations (mean -9.0745 +/- 0.7432, max -5.8976, z = 9.82).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Checked upstream targets (including augur1874) and web searches; no printed text found, while Rep. Stephen A. Hurlbut's December 1876 congressional committee mission in New Orleans and Gen. Augur's Department of the Gulf command corroborate the dispatch.",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 90 tokens, 20 types, en-modern order 4: reading -2.091 per letter; random keys -6.757 (z 7.7); key annealed onto shuffled ciphertext best -3.276 (mean -3.554, z 8.9); annealer on the real text -3.191. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "en-modern", "file": "validation.tsv", "tokens": 90, "types": 20, "tokens_per_type": 4.5, "score": -2.091, "nulls": {"random keys": {"n": 200, "mean": -6.757, "sd": 0.608, "max": -4.889, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.554, "sd": 0.164, "max": -3.276, "z": 8.9, "p": 0.1429}}, "power": -3.191, "verdict": "pass", "notes": "claimed per-occurrence score -2.091; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.191"}, 
+  "provenance": "contributed",
+  "class": "read",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "20-letter A.G.O. monoalphabetic substitution recovered directly from the 90 enciphered letters on frame 0764 without external key or plaintext.",
+  "key_evidence": "All 20 cipher letters map cleanly with zero conflicts across 18 words, scoring -1.7793 nats/char under en-modern (order 4, spaces=True) and beating 25/25 Caesar shifts and 1,000/1,000 random monoalphabetic permutations (mean -9.0745 +/- 0.7432, z = 9.82); corroborated by Rep. Stephen A. Hurlbut's presence in New Orleans in December 1876 and Gen. C. C. Augur's command of the Department of the Gulf.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "transcription.txt and work/readers.tsv: 18 of 18 cipher words (1.0) decoded mechanically after settling W06 pos 5 ({g,q}->q) and reading the clerk's dark in-situ ink overwrite in W09 as jrfsmf from the blind reader's {tn,m,tm}+{ff,f} options (16 of 18 words = 0.889 and 87 of 90 letters = 0.967 from blind first-choice shapes alone; 17 of 18 = 0.944 if W09 overwrite is counted as a hole).",
+  "gaps": [
+   {
+    "item": "Dark in-situ ink overwrite in W09 (jrfsmf / jrfstnff -> please)",
+    "blocker": "needs-physical-access",
+    "detail": "The clerk heavily overwrote the last two letters on frame 0764; Gen. Augur's received telegram in NARA RG 393 (Department of the Gulf) would confirm the transmitted string."
+   },
+   {
+    "item": "Six unattested alphabet letters (d, e, h, k, l, o)",
+    "blocker": "too-short",
+    "detail": "Not present in this 90-letter telegram; another message in the 1876 A.G.O. cipher or a surviving RG 94 key sheet is needed to determine them."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: located frame 0764 on NARA M473 roll 94, transcribed twice (second blind), recovered the 20-letter A.G.O. monoalphabetic key from ciphertext alone, and verified the reading",
+    "date": "2026-12-29"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "cameron-1876-12-07",
+    "label": "cameron-1876-12-07: Sec. of War J. D. Cameron to Brig. Gen. C. C. Augur, 7 Dec 1876",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 18,
+    "holes": 0,
+    "summary": "Secretary of War Cameron wires Gen. Augur in New Orleans in the A.G.O. cipher instructing him that if Gen. Stephen A. Hurlbut desires to communicate with Cameron, Augur should use his cipher for that purpose and address Cameron directly."
+   }
+  ]
+ }
+}
