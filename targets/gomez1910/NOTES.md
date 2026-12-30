@@ -1,6 +1,6 @@
 # gomez1910: the cipher of Porfirio Díaz and Miguel V. Gómez, Orizaba, June to November 1910
 
-Status: already solved; known in clear. UDLAP already publishes the text of every telegram below. New here: the letter
+Status: decoded, not read here; known in clear. UDLAP already publishes the text of every telegram below. New here: the letter
 table, which we did not find in this repository, rebuilt from three telegrams glossed at the time and tested on a fourth. Nothing unread is opened by it.
 
 **Table: 72 groups in 24 cells, 56 seen with their letter written under them at the time, 16 extended by the row rule.**
