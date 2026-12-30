@@ -131,6 +131,71 @@
     "image_quality": "fair",
     "notes": "Two copies by two Claude Opus agents on the same line strips, equal at 979 of 984 places; the other five are '?'. Punctuation and end-of-clause marks are left out of the count. Not checked by a person."
    }
+  },
+  {
+   "id": "wessel-16mar1771",
+   "read": "read",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Teki Wessla, 39/592/0/1.4/157, scan 47, left column",
+   "date": "headed 16 March 1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "Teodor Wessel -> Karol Gomoliński",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Pencil letters by an old hand over all 18 lines; a clear copy of the letter, not word for word, on scan 36 of the same unit."
+   },
+   "length": {
+    "tokens": 400,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/scan47.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl)",
+    "image_quality": "unknown",
+    "notes": "By the contributor of issue #4992 with an AI model, after the clear text had been seen. Not checked by a person."
+   }
+  },
+  {
+   "id": "gomolinski-27mar1771",
+   "read": "read",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Teki Wessla, 39/592/0/1.4/157, scan 47, right column",
+   "date": "headed 27 March 1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "Karol Gomoliński -> Teodor Wessel",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "A clear copy of the passage on scan 36 of the same unit; pencil letters over the first line only."
+   },
+   "length": {
+    "tokens": 79,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/scan47.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl)",
+    "image_quality": "unknown",
+    "notes": "By the contributor of issue #4992 with an AI model, after the clear text had been seen. Not checked by a person."
+   }
   }
  ],
  "system": {
@@ -304,21 +369,27 @@
    "kind": "reading",
    "what": "Words of the letter of 13 May counted: 176 of 201 where signs and clear line agree; 185 by the signs alone, 189 with four signs settled on the image; the 12 others are in the clear line. The text was already in clear under the cipher.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Reading and translation of the two short letters on scan 47 added (issue #4992): 71 of 85 words by the signs, the other 14 by the clear text of the same letters.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines, gave the key; the three letters were not used for it, except that the signs for p (bare r) and f were set from the letter of 24 March itself.",
+  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines, gave the key; the letters counted here were not used for it, except that the signs for p (bare r) and f were set from the letter of 24 March itself.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8786,
+  "fraction_read": 0.8876,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict count over three letters: 926 of 1054 words exact (199/252, 260/317, 467/485); corrected and supplied words are holes.",
+  "fraction_read_source": "Count over five texts: 1011 of 1139 words (199/252, 260/317, 467/485 by the signs alone; 69/69 and 16/16 on scan 47, of which 56 and 15 by the signs alone and 14 by the clear text of the same letters). By the signs alone 997 of 1139. Corrected and supplied words are holes.",
   "first_break": false,
   "verification": [
    "independent clear copy"
@@ -489,6 +560,50 @@
     "holes": 25,
     "summary": "News from Dresden for a \"Monseigneur\": a rumour that someone is in the city incognito, two delegates back from Leipzig without success and leaving for Prague and Vienna, and an audience at court with the voivode of Wilno.",
     "note": "The clear text of the time stands under every cipher line: this entry adds the key and the signs, not a new reading. 176 of 201 words where signs and clear line agree; 189 (0.940) by the signs alone, four signs settled on the image; the 12 others are in the clear line."
+   },
+   {
+    "doc": "wessel-16mar1771",
+    "label": "Wessel to Gomoliński, headed 16 March 1771, article 1",
+    "transcription": "transcriptions/scan47.txt",
+    "decryption": "decryption_scan47.txt",
+    "reading": "reading_1771-03-16-wessel.md",
+    "translation": "translation_1771-03-16-wessel.md",
+    "state": "read",
+    "language": "pl",
+    "cipher_words": 69,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "56 of 69 words come from the signs alone (81.2%); 13 are given by the pencil letters over the lines or by the clear copy of the same letter (scan 36).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4992 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Three connected sentences on keeping unity; the clear copy says the same. One word, zadufanym, has a doubtful sense."
+    },
+    "summary": "Wessel praises the efforts for unity, asks that good men be won over, and wants more goodwill shown to friends so that they fear no new connections."
+   },
+   {
+    "doc": "gomolinski-27mar1771",
+    "label": "Gomoliński to Wessel, headed 27 March 1771",
+    "transcription": "transcriptions/scan47.txt",
+    "decryption": "decryption_scan47.txt",
+    "reading": "reading_1771-03-27.md",
+    "translation": "translation_1771-03-27.md",
+    "state": "read",
+    "language": "pl",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "15 of 16 words come from the signs alone (93.8%); iuż is given by the clear copy (scan 36).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4992 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "One complete sentence, the same as the clear copy."
+    },
+    "summary": "He has already written where the disunity comes from and has nothing to add."
    }
   ],
   "key_file": [

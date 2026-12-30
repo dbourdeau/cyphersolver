@@ -108,3 +108,7 @@ On 29 December 2026 (issue #4954, tox5tox5) a seventeenth telegram was added, 11
 ## Credit
 
 Joshua Farrow (warrofua) with Anthropic Claude: eight numberings, transcription, texts. tox5tox5 with Claude: six telegrams, the clear copy of 11838-42 and over a hundred words (issues #4348, #4349), one telegram and the word *atacar* (issue #4505), and the telegram 11772-10 (issue #4954). Jakub Frąckiewicz with Gemini: the answer on p. 109, and an independent finding of the syllable list. Brice Dudout and Vincent Johansson: the partial keys and the rule it starts from. Daniel Bourdeau: catalogue entries. The clerks of the Ministry: the clear copies.
+
+## 2096 in the numbering of Guerrero (issue #5409, Tarruck Wheeler)
+
+2096 is *elección* there, not *ejército*. Governor Cuéllar's telegram to the President of 1 October 1878 (exp. 11677, PDF p. 44; found by tox5tox5, issue #4349) has `3915 2096 72 6720`, and its clear copy on p. 43 has "motivo elección en Huetamo". An AI agent saw both pages in the review. So the two places of 2096 in 11677-9 are *elecciones* and *elección*, as tox5tox5 read them. key.tsv, the reading of 11677-9 and the counts are not changed here.

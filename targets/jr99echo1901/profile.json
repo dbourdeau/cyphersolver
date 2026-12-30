@@ -1,0 +1,153 @@
+{
+ "schema_version": 1,
+ "target": "jr99echo1901",
+ "title": "J. R. 99. in L'Écho de Paris, 11 November 1901",
+ "documents": [
+  {
+   "id": "1901-11-11",
+   "read": "read",
+   "shelfmark": "Bibliothèque nationale de France, L'Écho de Paris (Paris), 11 November 1901, J. R. 99., p. 6, col. 2 (bpt6k8030853)",
+   "date": "11 November 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 16,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k8030853/f6.item",
+    "image_quality": "unknown",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numbers for letters in the order of the alphabet, starting with a = 2.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 6,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository, on Müller's list (Le Figaro only) or in the literature known to the project."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Key found by the contributor: Numbers for letters in the order of the alphabet, starting with a = 2.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 5 of 5 words. No notice was compared with the page image.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone. The key is one plain rule with nothing to choose except the starting number. It gives five words in a row and an address that makes sense: the rue de Berne is a street in Paris.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "5 of 5 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The key is one plain rule with nothing to choose except the starting number. It gives five words in a row and an address that makes sense: the rue de Berne is a street in Paris."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5316",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5316)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1901-11-11",
+    "label": "11 November 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5316 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "5 of 5 cipher words from the key; connected French. No person has checked it."
+    },
+    "summary": "An address in cipher: 31, rue de Berne."
+   }
+  ]
+ }
+}

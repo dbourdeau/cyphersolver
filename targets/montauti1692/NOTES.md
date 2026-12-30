@@ -1,13 +1,63 @@
 # montauti1692: Cosimo III's autograph letter cipher in his letters to Montauti (Penn Ms. Codex 533), key rebuilt from the interlined despatches of Codex 534
 
-Status: in progress (folder only, no page; contributed by Andrew Beling, with AI agents)
+Status: in progress (folder only, no page; contributed by Andrew Beling, with AI agents; fuller readings by Tarruck Wheeler, 30 Dec 2026, see the round of that date)
 
-Next step (write-up check 24 Nov 2026): decode the bare System B pages of Codex 534 ff. 1-113 (bare/bare_passages.md) with key v3; they are online and not attempted, so no page yet.
+Next step (write-up check 24 Nov 2026; two pages done on 30 Dec 2026): decode the bare System B pages of Codex 534 ff. 1-113 (bare/bare_passages.md) with key.tsv; they are online and not attempted, so no page yet.
 
 Holder: University of Pennsylvania Libraries, Kislak Center for Special Collections. Ms. Codex 533 (36 autograph letters
 of Cosimo III, Grand Duke of Tuscany, to his envoy Anton Francesco Montauti, 80 leaves); Oversize Ms. Codex 534 (279
 despatches of the Florentine secretariat to Montauti, 1689-1699, signed "Il gran duca di Toscana"); Oversize Ms. Codex
 531 and Ms. Codex 536 as context. All online with IIIF (`sources.md`).
+
+## Round of 30 December 2026: the eleventh sign is an 8, and three more volumes
+
+Contributed by Tarruck Wheeler, with Claude (Anthropic) (issues #5380, #5381, #5382). Where this section and the older ones differ, this one holds.
+Files: [transcription.txt](transcription.txt), [key.tsv](key.tsv), [reading.md](reading.md), [translation.md](translation.md), [words.tsv](words.tsv), [decode.py](decode.py), [replay.py](replay.py).
+
+**The key in order.** The eleventh sign, written w in the older files, is the figure 8: the clerks write it in dates (18 December 1691, 20 June 1698, 8 March, 8 May 1694, 28 November 1690).
+
+| a | b | c | d | e | f | g | h | i | l | m | n | o | p | q | r | s | t | u, v | z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 11 82 | 42 | 44 | 46 | 21 84 | 48 | 50 | 52 | 31 86 | 55 | 56 | 58 | 41 88 | 60 | 62 | 64 | 66 | 68 | 51 91 | 76 |
+
+- **A point over a figure means "read this twice"**: the letter is doubled, or the figure belongs to two groups. Two points on f. 114r of Codex 534 stay unexplained.
+- **20, 30, 40, 80 and 90 mean nothing.** Other numbers are persons and titles. The sense gives some, and none is counted as read: 108 Princess, 110 Duke, 15 King of the Romans, 13 the Emperor, 14 perhaps the Empress, 22 the Elector of Bavaria, 26 an ambassador.
+- By the contributor's report the recipient himself wrote q over 62, i over 86 and o over 88 on ff. 14r, 15r and 21r of Codex 534, so these values no longer rest on the context. His count there: 682 of 683 letters agree with the ordered key.
+- Two dates change: f. 15r is of 28 November 1690 (not 20), f. 116v of 8 May 1694 (not 15).
+
+| letter | id | cipher words | from the key | with a slip | open | class |
+|---|---|---|---|---|---|---|
+| Codex 533 ff. 1r and 1v, no date | L01 | 16 | 13 | 3 | 0 | read in part |
+| Codex 533 f. 3r | L03 | 4 | 2 | 0 | 2 | decoded, not read |
+| Codex 533 f. 19r | L19 | 1 | 0 | 1 | 0 | decoded, not read |
+| Codex 533 ff. 21v and 22r | L21 | 8 | 7 | 1 | 0 | read in part |
+| Codex 533 f. 25r | L25 | 5 | 3 | 2 | 0 | read in part |
+| Codex 533 f. 26r | L26 | 20 | 7 | 4 | 9 | decoded, not read |
+| Codex 533 f. 28v | L28 | 6 | 4 | 2 | 0 | read in part |
+| Codex 533 ff. 35r and 35v | L35 | 17 | 12 | 4 | 1 | read in part |
+| Codex 533 f. 36r | L36 | 1 | 1 | 0 | 0 | read in part |
+| Codex 533 f. 53r | L53 | 2 | 2 | 0 | 0 | read in part |
+| Codex 533 ff. 56r and 57r | L56 | 3 | 3 | 0 | 0 | read in part |
+| Codex 533 f. 63r | L63 | 6 | 4 | 2 | 0 | read in part |
+| Codex 533 f. 70v | L70 | 1 | 1 | 0 | 0 | read in part |
+| Codex 534 f. 24v, Dal Poggio Imperiale, 17 July 1691 | 534 24v | 21 | 20 | 1 | 0 | read |
+| Codex 534 f. 100v, Florence, 7 November 1693 | 534 100v | 18 | 18 | 0 | 0 | read |
+| Codex 534 f. 114r and 114v, Florence, 24 April 1694 | P1 | 72 | 60 | 1 | 11 | read in part |
+| Codex 534 f. 115r, Florence, 1 May 1694 (p.mo Maggio) | P2 | 31 | 27 | 0 | 4 | read in part |
+| Codex 534 f. 116r and 116v, Florence, 8 May 1694 | P3 | 17 | 15 | 0 | 2 | read |
+| Codex 531 f. 4r, Florence, 17 July 1694 | P4 | 3 | 2 | 1 | 0 | read |
+| Codex 537 ff. 8v and 9r, Florence, 15 May 1691 | 537 8v | 58 | 54 | 4 | 0 | read in part |
+| Codex 535 f. 16v, Florence, 18 December 1691 | 535 16v | 11 | 10 | 1 | 0 | read |
+| Codex 535 f. 48v, postscript, Dal Poggio Imperiale, 8 July 1692 | 535 48v | 18 | 17 | 1 | 0 | read |
+| Codex 535 f. 54r, Florence, 22 July 1692 | 535 54r | 3 | 2 | 0 | 1 | read |
+| Codex 535 ff. 63r and 63v, Florence, 26 August 1692 | 535 63r | 90 | 80 | 8 | 2 | read in part |
+| Codex 535 ff. 65r and 65v, Florence, 9 September 1692 | 535 65r | 10 | 9 | 1 | 0 | read |
+
+All: 373 of 442 words. Codex 533, in the Grand Duke's hand: 59 of 90 (before: 29 of 87). A word made of an article and a number (*l'[13]*) is one hole here. The contributor counts a little differently (61 of 94 for Codex 533, 125 of 139 for Codex 535, 61 of 63 for Codex 537).
+
+**What was checked.** The key and the rules were run by script over all passages. The values agree with key v3 of this folder. An AI agent compared the first eight lines of f. 9r of Codex 537 with the scan: they agree, points included. The other scans were not compared, because the library's server broke off the downloads on 30 December 2026. The attached picture of the dates was not checked. No person has checked the copies.
+
+**What is left.** The other bare pages of Codex 534 (ff. 33r-103v, about 320 lines) and further leaves of Codex 535 (84r-85r, 93r-93v, 95r, 101r, 123r-123v, 154r, 157v, 158r, 184v) can be copied and read with this key. The two test pages (ff. 24v and 100v) show that it works there: 38 of 39 words. For this reason the folder stays in progress and has no page.
 
 ## Result
 
@@ -312,6 +362,8 @@ word as sure, against its own rule. It is now `supplied`:
 - Clear text around the runs of 25r, 26r, 28v, 56r-57r, 63r, 70v (transcribed 16 Nov 2026, most words doubtful) - blocker: illegible; needs a palaeographer before those entries can be read
 
 ## Transcription doubts
+- points over the 84 before 13 and over the 84 of *in Liege* (534 f. 114r) - read: not explained; checked: image (by the contributor's agent only), decode; open
+- 31 in *Amilton* (533 f. 28v) - read: i; checked: image (by the contributor's agent only), decode
 Clear words around the runs of 25r, 26r, 28v, 56r-57r, 63r and 70v (two AI passes of 16 Nov 2026, pass A not blind
 to pass B; `readings/clear_context_533.md`). Doubtful cipher signs are marked in `readings/runs_533.tsv` and are
 not repeated here. None of the doubts below is settled.
@@ -353,6 +405,7 @@ is committed. The full images stay with Penn; folio numbers and manifests are in
 
 ## Credits
 
+- Round of 30 Dec 2026 (issues #5380, #5381, #5382): Tarruck Wheeler, with Claude (Anthropic). The match of Codex 535 and 537 with this key is from this project's hunt of 23 December 2026.
 Andrew Beling, with AI agents (Claude): the key rebuilt from the Codex 534 interlines, the tests, the two transcriptions
 of Codex 533, the reading. The first letter was checked by a second AI agent of ours that read it blind from the images
 first. The recipient's interlinear decipherments in Codex 534 (Montauti or his secretary, 1690) supply the key.

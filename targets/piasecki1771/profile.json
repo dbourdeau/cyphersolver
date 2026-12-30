@@ -35,7 +35,7 @@
   },
   {
    "id": "aplodz-4937",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/154, scan 5; catalogue 4937",
    "date": "27 February 1771",
    "year": 1771,
@@ -65,7 +65,7 @@
   },
   {
    "id": "aplodz-4938",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/154, scans 10-11; catalogue 4938",
    "date": "13 March 1771",
    "year": 1771,
@@ -405,6 +405,12 @@
    "kind": "verification",
    "what": "Counted on our grids by script: 1713 of 2135 words exact. Twelve changed groups seen on the scans; the others stay corrections.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Krzysztof Atlasiewicz sent the grids of 4937 and 4938 read cell by cell from the scans with an AI model (issue #5127). The review looked at the changed groups on the same scans; eleven that can be read two ways keep the earlier reading. Exact words: 201 of 207 and 323 of 334; both texts are read. All: 1762 of 2134.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -417,10 +423,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8023,
+  "fraction_read": 0.8257,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "1713 of 2135 words exact on our grids (reading_full_*.md). Words that need an unconfirmed changed group, supplied and doubtful words are holes.",
+  "fraction_read_source": "1762 of 2134 words exact on the grids (reading_full_*.md): 4937 and 4938 on the grids read again from the scans, the others on our earlier grids. Words that need an unconfirmed changed group, supplied and doubtful words are holes.",
   "verification": [
    "matched control",
    "statistical test"
@@ -490,14 +496,14 @@
     "detail": "read these groups on the public scans, without the text in view"
    },
    {
-    "item": "4937: 15 words where the text needs a changed group, 1 supplied or doubtful",
-    "blocker": "workable",
-    "detail": "read these groups on the public scans, without the text in view"
+    "item": "4937: 6 words where the writer slipped or a group can be read two ways",
+    "blocker": "illegible",
+    "detail": "the groups were looked at on the scan (cells_open_2026-12-30.tsv, replay.tsv)"
    },
    {
-    "item": "4938: 48 words where the text needs a changed group, 3 supplied or doubtful",
-    "blocker": "workable",
-    "detail": "read these groups on the public scans, without the text in view"
+    "item": "4938: 11 words where the writer slipped or a group can be read two ways",
+    "blocker": "illegible",
+    "detail": "the groups were looked at on the scan (cells_open_2026-12-30.tsv, replay.tsv)"
    },
    {
     "item": "4939: 41 words where the text needs a changed group, 1 supplied or doubtful",
@@ -550,42 +556,42 @@
    {
     "doc": "aplodz-4937",
     "label": "4937: Antoni Piasecki, 27 February 1771",
-    "transcription": "transcription_4937.txt",
+    "transcription": "transcription_5127_grids.txt",
     "decryption": "decode_full_4937.txt",
     "reading": "reading_full_4937.md",
     "translation": "translation_full_4937.md",
-    "state": "read in part",
+    "state": "read",
     "language": "pl",
     "cipher_words": 207,
-    "holes": 16,
-    "read_share": 0.9227,
+    "holes": 6,
+    "read_share": 0.971,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5127 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-29",
-     "note": "191 of 207 words exact on our grids. Connected Polish; the grade is for the text with the proposed groups. No person has checked it."
+     "date": "2026-12-30",
+     "note": "201 of 207 words exact on the grid read again from the scan. Connected Polish; the translation follows it. No person has checked it."
     },
     "summary": "News from Dresden, a hetman offers his pension, and 6000 ducats paid to Moscow."
    },
    {
     "doc": "aplodz-4938",
     "label": "4938: Antoni Piasecki, 13 March 1771",
-    "transcription": "transcription_4938.txt",
+    "transcription": "transcription_5127_grids.txt",
     "decryption": "decode_full_4938.txt",
     "reading": "reading_full_4938.md",
     "translation": "translation_full_4938.md",
-    "state": "read in part",
+    "state": "read",
     "language": "pl",
-    "cipher_words": 335,
-    "holes": 51,
-    "read_share": 0.8478,
+    "cipher_words": 334,
+    "holes": 11,
+    "read_share": 0.9671,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5127 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-29",
-     "note": "284 of 335 words exact on our grids. Connected Polish; the grade is for the text with the proposed groups. No person has checked it."
+     "date": "2026-12-30",
+     "note": "323 of 334 words exact on the grid read again from the scan. Connected Polish; the translation follows it. No person has checked it."
     },
     "summary": "The French Legion was voted against four voices; the council may not move after all."
    },

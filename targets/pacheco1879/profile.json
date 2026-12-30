@@ -178,6 +178,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11678 p. 283",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11678, PDF p. 283",
+   "date": "1879-09-01",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Cuernavaca -> Mexico City",
+   "places": {
+    "from": "Cuernavaca",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11678 p. 284.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11678.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=283",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -267,6 +303,12 @@
    "kind": "verification",
    "what": "Recount under issue #4889. The seven open words were listed and hashed, then the clear texts were opened again: five stand there between the same neighbours, two (esto, fuerzas) do not. 70 of 78 words from the numbers alone, 76 with the clear texts.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram (issue #5408) run through the key by script: 10 of 14 cipher words straight from the key, 4 more from the clear copies, 0 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -328,6 +370,25 @@
     "role": "key or decipherment used",
     "note": "Clear copies of the time: 11869 p. 37.",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=37"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5408"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5408"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (11678 p. 284)."
    }
   ],
   "gaps": [
@@ -338,10 +399,10 @@
    }
   ],
   "notes": "Texts already known in clear. No image in the repository; the scans are linked.",
-  "fraction_read": 0.974,
+  "fraction_read": 0.978,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "76 of 78 cipher words of the five telegrams: 70 (89.7%) given by the numbers without a slip, 6 by the clear texts of the time at the same place (issue #4889; clear_words_2026-12-30.tsv). The key values come from the clear texts too, so this measures how much of the text is known, not a new reading.",
+  "fraction_read_source": "90 of 92 cipher words of six telegrams. The telegram of issue #5408: 14 of 14 (10 from the key, 4 more from the clear copies). The other five: 76 of 78: 70 (89.7%) given by the numbers without a slip, 6 by the clear texts of the time at the same place (issue #4889; clear_words_2026-12-30.tsv). The key values come from the clear texts too, so this measures how much of the text is known, not a new reading.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -462,6 +523,29 @@
      "reader_kind": "model",
      "date": "2026-12-29",
      "note": "Read in Spanish, clear and cipher words together. 4 of 5 cipher words straight from the key, 1 with a slip in the numbers from the clear copy. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11678 p. 283",
+    "label": "1 September 1879, Pacheco: Tello is to be searched",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11678.txt",
+    "decryption": "decryption_11678.txt",
+    "reading": "reading_11678.md",
+    "reading_section": "## 1 September 1879, Pacheco: Tello is to be searched",
+    "translation": "translation_11678.md",
+    "summary": "Tello leaves tomorrow and will be searched; is he to be held?",
+    "cipher_words": 14,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "10 of 14 cipher words straight from the key, 4 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5408 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ]

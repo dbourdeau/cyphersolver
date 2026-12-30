@@ -16,6 +16,8 @@ The spelling is that of the cipher (*vien*, *savido*, *asta*); accents are left 
 
 ## Paper 6. The "Duke of Sogor[be]" to the cardinal (f. 660r)
 
+Later state: `medellin_reading_4.md`, 97 of 100 words (30 Dec 2026).
+
 > {Del} señor {duque} de {Sogorbe} al cardenal mi señor.
 > Lo que puedo responder a VEm en lo que toca a la jornada de Aragon es que luego que oy hablar en ella di quenta a VEm en la {forma} que me permitia el silencio de entonces, añadiendo havia entendido el que VEm seria uno de los que fuesen a {ella}.
 > Oy no esta {publicada}, aunque hay orden de ir previniendo lo que toca a {criados}. Persuadome que asta que VEm este aca no se publicara, para lo qual se insta en que venga VEm siquiera por tres o {quatro} {dias}.

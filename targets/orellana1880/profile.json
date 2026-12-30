@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "orellana1880",
+ "title": "Miguel Orellana Nogueras, Actopan, to the Minister of War, 13 May 1880 (received 14 May)",
+ "documents": [
+  {
+   "id": "11879 pp. 30-31",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11879, PDF pp. 30-31",
+   "date": "1880-05-14",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Actopan -> Mexico City",
+   "places": {
+    "from": "Actopan",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11879 p. 32.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 160,
+    "distinct": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11879.pdf#page=30",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: first sheet (p. 30) and the clear copy (p. 32); it agrees. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters. The tens figure gives the letter, the units figure one of three classes; three numbers for each letter.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 56,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear copies of the War Ministry are in the same files. Whether the telegrams are printed was not searched beyond a short web search.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: the numbers set against the clear copies of the time in the same files.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 13 of 25 cipher words straight from the key, 10 more from the clear copies, 2 not settled.",
+   "result": "worked"
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 156 tokens, 56 types, es-modern order 4: reading -2.818 per letter; random keys -7.146 (z 8.6); key annealed onto shuffled ciphertext best -2.671 (mean -2.819, z 0.0); annealer on the real text -3.019. Verdict: fail.", "result": "failed"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "es-modern", "file": "validation.tsv", "tokens": 156, "types": 56, "tokens_per_type": 2.79, "score": -2.818, "nulls": {"random keys": {"n": 200, "mean": -7.146, "sd": 0.505, "max": -5.744, "z": 8.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.819, "sd": 0.088, "max": -2.671, "z": 0.0, "p": 0.5714}}, "power": -3.019, "verdict": "fail", "notes": "claimed per-occurrence score -2.818; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -3.019"}, 
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same files.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the time (11879 p. 32): 145 of the 160 numbers agree.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["contemporary decipherment"],
+  "fraction_read": 0.92,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 23 of 25 cipher words; 13 straight from the key, 10 more from the clear copies, 2 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings and the key. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5348"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5348"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (11879 p. 32)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11879 pp. 30-31",
+    "label": "14 May 1880, Orellana Nogueras: four batteries at Huauchinango",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 14 May 1880, Orellana Nogueras: four batteries at Huauchinango",
+    "translation": "translation.md",
+    "summary": "Cravioto told him of four batteries at Huauchinango and of preparations in the villages.",
+    "cipher_words": 25,
+    "holes": 2,
+    "read_share": 0.92,
+    "floor_used": true,
+    "note": "13 of 25 cipher words straight from the key, 10 more from the clear copy of the time, 2 not settled. Read by the floor for short texts (at most two holes under 40 cipher words).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5348 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: first sheet (p. 30) and the clear copy (p. 32); it agrees. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "11879 pp. 30-31: 2 of 25 words not settled",
+    "blocker": "no-key-material",
+    "detail": "The clear copy of the time has a blank here or does not settle them."
+   }
+  ]
+ }
+}

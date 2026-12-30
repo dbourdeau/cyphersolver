@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "target": "oviedo1571",
+ "title": "Miguel de Oviedo to Philip II, Genoa, 2 June 1571 (AGS, EST,LEG,1401,225)",
+ "documents": [
+  {
+   "id": "1571-06-02",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1401,225 (PARES 3552745)",
+   "date": "2 June 1571",
+   "year": 1571,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ]
+   },
+   "length": {
+    "tokens": 380,
+    "distinct": 103,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552745",
+    "image_quality": "fair",
+    "notes": "One AI reader of the contributor, in the PARES viewer. Not compared with the photographs in the review."
+   },
+   "route": "Genoa → Spain"
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "A number is a consonant, in alphabetical order (2 b to 15 t), and a mark on it is the vowel; other numbers are single vowels and pairs of consonants; numbers with a line above and a few letter groups are words.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 103,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "diacritics": {
+   "used": true
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "after reading",
+   "used": true,
+   "where": "A decipherment of 1571 is in the same bundle, EST,LEG,1401,137 (PARES 3551791). It was found after the key was made; it gave four code words."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "human_role": "Carlos Ortega directed the work. No person has checked the readings.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "statistics",
+   "what": "12 has the mark ; fifteen times and * twice and no other, as q in que and qui.",
+   "result": "worked",
+   "technique": [
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Counting from q in alphabetical order, 8, 10, 13 and 14 are l, n, r and s, the consonants that most often stand without a mark. The rest came from frequency and the sense. This was table v1.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "The decipherment of 1571 was found in the same bundle. It gave franceses, Francia, V. M.d and duque de Florencia.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: 158 of 161 cipher words come out whole (98.1%). Without the four code words the key agrees with the decipherment of 1571 at 0.943, and with them at 0.991 (letters, difflib ratio).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key came from the counts of the signs (12 takes only two marks, as q does) and the alphabetical order of the numbers. Four code words came from the decipherment of 1571, found later.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9814,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "158 of 161 cipher words (words.tsv, written by decode.py count).",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "key_evidence": "The decipherment of 1571, found after the key was made, agrees with it at 0.943 of the letters.",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The key follows a rule and agrees with a decipherment of the time."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5468",
+    "note": "Copy, key, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "three words with a slip in the cipher: compamia, do for de, trasado for tratado",
+    "blocker": "illegible",
+    "detail": "the cipher has another sign than the word; the decipherment of 1571 has the right words"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1571-06-02",
+    "label": "Genoa, 2 June 1571",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 161,
+    "holes": 3,
+    "read_share": 0.9814,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5468 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout, and a decipherment of 1571 says the same. No person has checked it."
+    },
+    "summary": "French dealings in Savona, and a report of secret dealings between the king of France and the duke of Florence."
+   }
+  ],
+  "first_break": true
+ }
+}

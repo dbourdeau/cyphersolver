@@ -2,15 +2,17 @@
 
 Status: read in part, open avenues
 
-Three letters in one key. 926 of 1054 words are exact (87.9%); the lowest letter is at 79.0%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
+Three letters and two short ones in one key. 1011 of 1139 words are read (88.8%): 997 by the signs alone, 14 by the clear text of the same two short letters. The lowest letter is at 79.0%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
 
 | Letter | Words exact | Share | State |
 |---|---|---|---|
 | Wessel to Gomoliński, probably 1 March 1771 (unit 157) | 260 of 317 | 82.0% | read in part |
 | Gomoliński to Wessel, 16 March 1771 (unit 157) | 467 of 485 | 96.3% | read |
 | Wessel to Gomoliński, 24 March 1771 (unit 142, catalogue 4981) | 199 of 252 | 79.0% | read in part |
+| Wessel to Gomoliński, headed 16 March 1771, article 1 (unit 157, scan 47 left) | 56 of 69 by the signs; 69 with the clear text | 81.2%; 100% | read |
+| Gomoliński to Wessel, headed 27 March 1771 (unit 157, scan 47 right) | 15 of 16 by the signs; 16 with the clear copy | 93.8%; 100% | read |
 
-The two letters of unit 157 were added on 29 December 2026 (issue #4992); see the last section. The next paragraphs are the notes of the letter of 24 March.
+The two letters of unit 157, scans 55 to 61, were added on 29 December 2026 and the two short letters of scan 47 on 30 December 2026 (issue #4992); see the last two sections. The next paragraphs are the notes of the letter of 24 March.
 
 Contributor's summary: **read in part.** 199 of 252 words are certain (79.0 %; 195 before 29 Dec 2026, 173 before 23 Dec 2026); 47 are probable (a sign has to be corrected), 6 restored. The 95 % bar is not met. The key was learned from clear text written next to the cipher (key recovered based on adjacent plaintext).
 
@@ -41,7 +43,7 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 - Letter of 1 March: 57 words where the signs give another letter, or with supplied or doubtful letters - blocker: workable; the contributor looked at 64 of these places again on 29 December 2026 and corrected four signs in the two letters; a second reader should look too (list in `reading_1771-03-01.md`).
 - Letter of 16 March: 14 such words and 4 with supplied letters - blocker: workable; same check (list in `reading_1771-03-16.md`).
 - The clear French postscript of the letter of 16 March (scans 61-62) - blocker: workable; not transcribed.
-- Scan 47 (letters headed 16 and 27 March 1771): transcribed and decoded (`transcriptions/scan47.txt`, `decryption_scan47.txt`), not counted - blocker: workable; no reading and translation written yet.
+- Scan 47 (letters headed 16 and 27 March 1771): 14 words are given by the clear text and not by the signs - blocker: workable; a second reader should look at the signs of these words on the scan. The clear copy on scan 36 goes on with article 2, which is not transcribed.
 
 ## Escalation
 - [x] siblings: the reply of 10 April on the same scans gave the key; the Piasecki letters of the file are another system.
@@ -178,3 +180,13 @@ Krzysztof Atlasiewicz, with an AI model, found and read two letters that stand s
 - **Checked by the review on the image:** the old letters on scan 57, right column, lines d01 to d18, stand there as noted, and they agree with the key. The other scans were not compared sign by sign. No person has checked the readings.
 - **Outside support, by the contributor:** K. Pułaski, *Teki Teodora Wessla* (1909), pp. 300-301. The print was not opened here.
 - **Second look at the signs (contributor, 29 Dec 2026):** four signs corrected in s58L-g03, s59L-g12, s59L-g13 and s55R-d14; in the other places the sign on the paper really is another one. In s59L-g09 the signs give *wszytko iey to*; the first text had left out *iey*. Still doubtful: the second n sign of *cartonyask* (s58L-g05), the blotted sign in s56L-g06 and the second sign of *te* (s59R-d01). The review did not compare these with the scans.
+
+## 30 Dec 2026: the two short letters of scan 47 (issue #4992)
+
+Reading and translation by Krzysztof Atlasiewicz, with an AI model (CC BY 4.0). Files: `reading_1771-03-16-wessel.md`, `reading_1771-03-27.md`, `translation_*.md` with the same dates; the signs and the key output are in `transcriptions/scan47.txt` and `decryption_scan47.txt`.
+
+- **Clear text beside the cipher.** Old pencil letters stand over all 18 lines of the left column and over the first line of the right one. A clear copy of both letters is on scan 36 of the same unit. The copy is not word for word: it has *wmawiać* where the cipher has *wzmacniać*.
+- **Count.** By the signs alone 56 of 69 words (left) and 15 of 16 (right). The other 14 words are given by the clear text of the same letter, and by the README rule on such text they count as read. The table in each reading says which text gives the word.
+- **Evidence for the key.** Only lines d02 to d05 of the right column (13 words) were read before the clear copy was opened, by the contributor's word. The rest is not independent evidence.
+- **Doubt.** *Zadufanym* (signs and clear copy) against *za ufanym* (pencil); its sense here is a guess.
+- **Not checked by the review:** scans 36 and 47. No person has checked the reading.

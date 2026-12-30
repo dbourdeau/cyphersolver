@@ -83,3 +83,28 @@ None gives Spanish. DLI.34.6603.1, sent by Porfirio Díaz from Cuernavaca on 17 
 - [x] clear-pages: all four clear texts are in the file and were copied twice
 - [x] known-keys: 1,046 key tables in the repository compared by program, none agrees; the best has 9 values of 24 in common
 - [ ] print: one web search, nothing. DECODE, Cryptiana, HCPortal and the printed Archivo del General Porfirio Díaz were not searched
+
+## One more telegram (issue #5408, Tarruck Wheeler (github.com/Tarrucks))
+
+The published key gives it.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11678 p. 283](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=283) | Carlos Pacheco | Cuernavaca, 1879-09-01 | p. 284 | 76 | 14 | 10 | 4 | 0 |
+
+Together: 76 numbers, 14 cipher words, 10 from the key, 4 more from the clear copies, 0 not settled.
+
+Files: [reading](reading_11678.md) · [English](translation_11678.md) · [word by word](words_11678.tsv) · [check](decode_11678.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11678 p. 283: *registrara* (rngistrara), *encuentro* (epcuentro), *papeles* (p?peles), *continuar* (contin?ar)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11678.py --check): the counts are in the table.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Credit: Tarruck Wheeler (github.com/Tarrucks), with Claude (Anthropic) (issue #5408): the find, the copies and the readings.

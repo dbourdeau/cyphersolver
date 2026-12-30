@@ -87,8 +87,24 @@ The clear copies were read on the page images as well as in the archive's machin
 
 Buys to Fagel, 31 October 1715 (1.01.02 inv. 4213 scans 211-213) and 5 November 1715 (inv. 4214 scan 25), both with clear copies in inv. 4638. They support the letter tables and are not included here.
 
+## Check by Team CIARA (28 to 30 December 2026, issue #5291)
+
+Claude Code (Anthropic), for Team CIARA, copied every number of the seven letters to Fagel from the scans, and typed the entries of the code book for them, before opening our files. No person took part. Then it compared the two and looked at every difference on the images, no longer blind.
+
+- First pass against ours: 700 of 784 pairs have the same figures. By letter: 359 of 375 in the letter of 1717, 341 of 409 in the others with the glossed rows.
+- At the 142 places that differ, the image shows our reading at 96, and at 16 more, not settled, a clear word supports ours. At one (the number over *waardig*, below) the clear word is against us. The rest are not settled, hidden in the binding, or no real difference.
+- At 49 places its own decoding gives another word. At 47 of these the clerk's clear copy has our entry; the other two are not decided against us.
+- The letter tables 30, 70 and 90 agree with those of the book no better than chance, as said above.
+
+We looked at eight entries of the book on the scans and changed the column `as_in_book` in `key.tsv`: *beeter, maaken, Marchalk, tractaaten, geloven, genegen, Steevenswaart*, and *Sijn Furstelijke Dt:* written out. The check says that the last has no t. On scan 12 a raised t is plain. No word of a letter changes.
+
+One number is corrected. Over *waardig* (15 August 1714, second page, line 12) we had \198, which is not in the key. The last figure is an upright oval with a stroke through it, so 0, and \190 is *waardig* in the book. This stands in the glossed rows and is not in the count.
+
+The check did not cover the letters to Heinsius, the entries with a bar above, or `corrections.tsv`. Our counts stay as they are.
+
 ## Transcription doubts
 
+- \190 (15 August 1714, glossed row over *waardig*) - read: 190, last figure struck; checked: image, decode, transcription (second copy, Team CIARA); first copied as 198
 - |525 (10 May 1715 to Fagel) - read: |525; checked: image, decode, transcription (clear copy, two AI copies); the middle figure is thick, 2 or 3; a hole in the count
 - /907 (letters to Fagel) - read: /907; checked: image, decode, transcription (clear copy); the first figure is blotted, 1, 3 or 9; a hole in the count
 - /344 (6 September 1715) - read: /344; checked: image, decode, transcription (clear copy, blind copies); altered first figure, one blind copy read /244

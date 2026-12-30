@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "target": "tellez1913",
-  "title": "Rubio Navarrete to Joaquín Téllez, 14 and 15 Oct 1913: two federal telegrams in the División del Bravo syllabary (CEHM DLXXIII), read in part",
+  "title": "Rubio Navarrete to Joaquín Téllez, 14 and 15 Oct 1913: two federal telegrams in the División del Bravo syllabary (CEHM DLXXIII)",
   "documents": [
     {
       "id": "cehm-dlxxiii-1-32-5-41",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, DLXXIII.1.32.5-41",
       "date": "14 Oct 1913",
       "year": 1913,
@@ -33,12 +33,12 @@
         "tokens": 53,
         "unit": "code groups",
         "measured": true,
-        "file": "oct14.runs"
+        "file": "herrington_2026-12/transcription.txt"
       }
     },
     {
       "id": "cehm-dlxxiii-1-32-6-41",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "CEHM-Carso, DLXXIII.1.32.6-41",
       "date": "15 Oct 1913",
       "year": 1913,
@@ -53,9 +53,9 @@
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
-          "none"
+          "separate folio"
         ],
-        "source": "Handwritten telegram, clear Spanish with numerical passages; no contemporary decipherment."
+        "source": "Clear pencil draft of the same message, struck out: CEHM-Carso DLXXIII.1.28.4-23, page 2."
       },
       "transcription": {
         "by": "llm from images",
@@ -63,10 +63,10 @@
         "image_quality": "fair"
       },
       "length": {
-        "tokens": 104,
+        "tokens": 103,
         "unit": "code groups",
         "measured": true,
-        "file": "oct15.runs"
+        "file": "herrington_2026-12/transcription.txt"
       }
     }
   ],
@@ -74,9 +74,9 @@
     "types": [
       "syllabic"
     ],
-    "summary": "Numerical syllabary (numbers 1-255 for letters, syllables and a few words) set in the clear text; table rebuilt from pencil glosses, sibling telegrams, and Clave #10 (-1)",
+    "summary": "Numerical syllabary (numbers 1-255 for letters, syllables and a few words, in alphabetical order inside each block) set in the clear text; table rebuilt from pencil glosses, sibling telegrams, Clave #10 (-1) and a clear draft",
     "symbol_kind": "digits",
-    "distinct_symbols": "unknown",
+    "distinct_symbols": 60,
     "homophones": {
       "used": true
     },
@@ -84,12 +84,12 @@
       "present": false
     },
     "nulls": {
-      "present": "unknown"
+      "present": false
     },
     "diacritics": {
       "used": false
     },
-    "key_order": "unknown",
+    "key_order": "alphabetical",
     "word_division": "partial"
   },
   "conditions": {
@@ -105,10 +105,11 @@
     ],
     "attack": "known plaintext",
     "first_date": "2026-11-18",
-    "last_date": "2026-12-25",
-    "human_role": "Andrew Beling chose the target, set the rules (frozen plans, blind transcriptions, controls) and photographed the Narváez book; Vincent Johansson contributed sibling and Clave #10 transcriptions and 24 proposed values; AI agents transcribed, rebuilt, audited provenance, and tested the key.",
+    "last_date": "2026-12-30",
+    "human_role": "Andrew Beling chose the target, set the rules (frozen plans, blind transcriptions, controls) and photographed the Narváez book; Vincent Johansson contributed sibling and Clave #10 transcriptions and 24 proposed values; AI agents transcribed, rebuilt, audited provenance, and tested the key. Oakly Herrington directed the work of issue #5250 (30 Dec 2026).",
     "models": [
-      "AI agents run by Andrew Beling; the model of each step is not recorded in the work files (Claude Opus 5.5, Anthropic, for the 22 Nov 2026 steps)"
+      "AI agents run by Andrew Beling; the model of each step is not recorded in the work files (Claude Opus 5.5, Anthropic, for the 22 Nov 2026 steps)",
+      "Claude (Anthropic), run by Oakly Herrington (issue #5250)"
     ]
   },
   "solution": [
@@ -245,20 +246,39 @@
       "kind": "literature search",
       "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 3 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "reading",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "what": "Issue #5250 (Oakly Herrington, with Claude): the clear pencil draft of the 15 October telegram (DLXXIII.1.28.4-23, page 2; also noted in the hunt of 23 Dec 2026) confirms 13 = d, 20 = i, 42 = x; the six open places of the telegram read on the scan as 148, 141, 5 33, the clear word yo, and 69.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Review of #5250, scans looked at by an AI agent: the six places of the 15 October telegram agree with the issue; the open number in line 1 of the 14 October telegram is 143 (ra). Counts by script: 14 October 14 of 16 cipher words (2 holes), 15 October 30 of 30 (21 from the key, 9 more from the draft).",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Table rebuilt from pencil glosses on the 19 July 1913 draft, the 8 Oct 1913 telegram, unshifted sibling 1.29.12-30, Clave #10 (-1) letter 1.30.15-49, and the Zacatecas list 1.29.15-30; target-only values without an outside source (13, 20, 42) are excluded.",
+    "method_basis": "Table rebuilt from pencil glosses on the 19 July 1913 draft, the 8 Oct 1913 telegram, unshifted sibling 1.29.12-30, Clave #10 (-1) letter 1.30.15-49, and the Zacatecas list 1.29.15-30; 13, 20 and 42 from the clear draft of the 15 October telegram (1.28.4-23).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.6739,
+    "fraction_read": 0.957,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Strict outside-source word count under unified_bravo_key.tsv (99 outside-sourced entries; 13=d, 20=i, 42=x excluded): 14 Oct 12/16 (75.00%) + 15 Oct 19/30 (63.33%) = 31/46 (67.39%); excluding Zacatecas-only 206=noticia gives 30/46 (65.22%).",
+    "fraction_read_source": "herrington_2026-12/decode.py --check: 44 of 46 cipher words; 34 straight from the key, 10 more from the clear or half-clear drafts of the time (DLXXIII.1.28.4-23), 2 holes.",
     "first_break": true,
     "verification": [
       "statistical test",
@@ -266,14 +286,9 @@
     ],
     "gaps": [
       {
-        "item": "14 Oct, 4 of 16 cipher words",
-        "blocker": "illegible",
-        "detail": "1 illegible group under watermark (repa[?]cion), 2 clerk encoding slips (74=do for de, 69=con in conpletamente), and 1 target-only code (20=i in destru[i]da) lacking an outside source."
-      },
-      {
-        "item": "15 Oct, 11 of 30 cipher words",
-        "blocker": "illegible",
-        "detail": "6 illegible '?' positions in the blind two-reader consensus, 4 clerk/handwriting slips (39=u for o, 25=ll for l, 32=p for o, 78=en for em), and 3 target-only codes (13=d, 20=i, 42=x) lacking an outside source."
+        "item": "14 October: 74 (do) where de is wanted; 69 (con) in completamente",
+        "blocker": "no-key-material",
+        "detail": "two slips of the clerk; the part of the draft that was seen does not have these words"
       }
     ],
     "credits": [
@@ -310,44 +325,66 @@
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/3444",
         "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 3 message(s): CEHM, DLXXIII.1.29.12-30, 1913 (file) (https://www.ww1ciphers.com/m/3444); CEHM, DLXXIII.1.32.3-41, 8 October 1913 (https://www.ww1ciphers.com/m/3449); CEHM, DLXXIII.1.30.17-49, 19 July 1913 (https://www.ww1ciphers.com/m/3446). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+      },
+      {
+        "who": "breadofbred",
+        "role": "solution",
+        "date": "2026-12-30",
+        "note": "The clear draft of the 15 October telegram matched to it, three values confirmed, six open places read, the connected text (issue #5250), with Claude.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5250"
       }
     ],
     "texts": [
       {
         "doc": "cehm-dlxxiii-1-32-5-41",
         "label": "14 Oct 1913, Rubio to Téllez (DLXXIII.1.32.5-41)",
-        "transcription": "oct14.runs",
-        "decryption": "decryption_oct14_2026-12-25.txt",
-        "reading": "reading_oct14_2026-12-25.md",
+        "transcription": "herrington_2026-12/transcription.txt",
+        "decryption": "herrington_2026-12/decryption.txt",
+        "reading": "herrington_2026-12/reading.md",
         "language": "es",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 16,
-        "holes": 4,
-        "summary": "Rubio reports lacking [repair] material to carry the repair to Laredo, asks for another repair train from that garrison, and notes the telegraph line is [completely] [destroyed] and he will build bypasses instead of bridges.",
+        "holes": 2,
+        "summary": "He lacks repair material, asks for another repair train from Laredo, and will build detours instead of bridges so that the traffic can start again.",
         "reading_review": {
-          "grade": "B",
-          "by": "PR review of #3890 (AI agent, for the maintainers); not a person",
+          "grade": "A",
+          "by": "PR review of #5250 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
-          "date": "2026-12-26",
-          "note": "With the clear words around them the cipher words make whole Spanish sentences: material for the repair as far as Laredo, a repair train from that garrison, sidings instead of bridges. 12 of 16 words come whole from values that have a source outside the two telegrams. Numbers not compared with the scan."
+          "date": "2026-12-30",
+          "note": "Clear and cipher words together are whole Spanish sentences. Two words have a slip."
         },
-        "translation": "translation_oct14.md"
+        "translation": "herrington_2026-12/translation.md",
+        "reading_section": "## 14 October 1913, Rubio Navarrete to Téllez",
+        "read_share": 0.875,
+        "floor_used": true,
+        "note": "13 of 16 cipher words straight from the key, 1 more from the draft of the time, 2 holes."
       },
       {
         "doc": "cehm-dlxxiii-1-32-6-41",
         "label": "15 Oct 1913, Rubio to [Téllez] (DLXXIII.1.32.6-41)",
-        "transcription": "oct15.runs",
-        "decryption": "decryption_oct15_2026-12-25.txt",
-        "reading": "reading_oct15_2026-12-25.md",
+        "transcription": "herrington_2026-12/transcription.txt",
+        "decryption": "herrington_2026-12/decryption.txt",
+        "reading": "herrington_2026-12/reading.md",
         "language": "es",
-        "state": "decoded, not read",
+        "state": "read",
         "cipher_words": 30,
-        "holes": 11,
-        "summary": "Rubio reports the track is [destroyed], mentions a force he sent to relieve a detachment and something halted, [Rodríguez] marches [La?do] without [...], awaiting relief, it is [impossible] with our resources [...], a force [employed], threatened, rebel forces, and he fears remaining without news.",
-        "translation": "translation_oct15.md"
+        "holes": 0,
+        "summary": "The line is destroyed as far as Rodríguez and the relief force is held up; he offers to march to Laredo with his forces and to repair the line afterwards.",
+        "translation": "herrington_2026-12/translation.md",
+        "reading_section": "## 15 October 1913, Rubio Navarrete to Téllez",
+        "read_share": 1.0,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5250 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The whole message makes sense in Spanish, and the draft in clear has the same text."
+        },
+        "note": "21 of 30 cipher words straight from the key, 9 more from the draft of the time, 0 holes."
       }
     ],
     "key_file": [
+      "herrington_2026-12/key.tsv",
       "candidate.tsv",
       "candidate15.tsv",
       "key_provenance.tsv",

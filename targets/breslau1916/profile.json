@@ -75,7 +75,7 @@
     ]
    },
    "length": {
-    "tokens": 8,
+    "tokens": 9,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -103,7 +103,7 @@
     ]
    },
    "length": {
-    "tokens": 12,
+    "tokens": 13,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -174,15 +174,30 @@
   {
    "date": "2026-12-29",
    "kind": "verification",
-   "what": "The contributor withdrew the match for message 31 (30 Dec 2026): its first group, mcxr, is Dampfer in other messages, and the UB-7 text has no steamer. Their list of 38 words is not checked here.",
+   "what": "The contributor withdrew the match for message 31 (30 Dec 2026): its first group, mcxr, is Dampfer in other messages, and the UB-7 text has no steamer. Later the same day they asked to keep it open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Contributor: 38 groups given a word from two or more messages with a clear text; 109 weaker values; one order of the letters puts the words in dictionary order.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: 23 words, 252 pairs; posted order: wrong pairs 2; best order found for the real list: wrong pairs 0; best order found for 25 shuffled lists: wrong pairs, least 37 middle 59. Frames 52, 62, 64 and 65 opened: yofn, mvyt and the double äboä stand; täuc is tkuc.",
    "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
-  "key": "none",
+  "key": "partial",
   "method": "not solved",
-  "method_basis": "Clear texts were matched to messages by station and time; no group has a proven value.",
+  "method_basis": "Clear texts were matched to messages by station and time. 38 groups have a word from known texts; the messages themselves are not deciphered.",
   "contribution": [
    "none"
   ],
@@ -196,11 +211,18 @@
     "date": "2026-12-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5179",
     "note": "clear texts for four messages in the war diary of the Mittelmeer-Division"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "identification",
+    "date": "2026-12-30",
+    "note": "List of 38 words, 109 weaker values and the letter order of the code book.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5179"
    }
   ],
   "gaps": [
    {
-    "item": "the code itself: no group has a proven value",
+    "item": "the code itself: most groups of messages 31 to 34 have no value",
     "blocker": "workable"
    },
    {

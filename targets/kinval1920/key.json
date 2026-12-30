@@ -1,10 +1,11 @@
 {
-  "source": "Polish Cipher Bureau, CAW-WBH I.301.8.665/1 pp. 66–67, Kinval I. See glosses.tsv.",
+  "source": "Polish Cipher Bureau, CAW-WBH I.301.8.665/1 pp. 66–67, Kinval I (26 values, see glosses.tsv); 05, 13 and 26 from the bureau's table \"Kinżał\" in its key book, I.301.8.631/1 p. 39 (Tarruck Wheeler, issue #5422). The keyword КИНЖАЛ gives the same 29 values by the bureau's rule (631/1 p. 80).",
   "alphabet": {
     "01": "к",
     "02": "б",
     "03": "м",
     "04": "у",
+    "05": "щ",
     "06": "ш",
     "07": "т",
     "08": "з",
@@ -12,6 +13,7 @@
     "10": "и",
     "11": "в",
     "12": "о",
+    "13": "ф",
     "14": "ь",
     "15": "я",
     "16": "ч",
@@ -24,14 +26,12 @@
     "23": "х",
     "24": "ы",
     "25": "ю",
+    "26": "ц",
     "27": "р",
     "28": "д",
     "29": "ж"
   },
   "blank": [
-    "05",
-    "13",
-    "26",
     "30"
   ],
   "gamma": [
@@ -47,5 +47,6 @@
     "26": "ц",
     "used_in_decryption": false,
     "basis": "Inferred in Kinval II. See alignment.tsv. No complete Kinval I group establishes 26."
-  }
+  },
+  "keyword": "кинжал"
 }

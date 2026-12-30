@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "graziellamarseille1888",
- "title": "Graziella to T. M. in Le Petit Marseillais, 19 September 1888",
+ "title": "Graziella to T. M. in Le Petit Marseillais, 19 September 1888 to 28 February 1889",
  "documents": [
   {
    "id": "1888-09-19",
@@ -29,6 +29,90 @@
     "source": "https://gallica.bnf.fr/ark:/12148/bpt6k49022891/f4.item",
     "image_quality": "good",
     "notes": "Contributor's agent; compared with the page image by an AI agent. No person has checked it."
+   }
+  },
+  {
+   "id": "1888-11-22",
+   "read": "not read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 22 November 1888, p. 4, col. 5 (bpt6k4902353r)",
+   "date": "22 November 1888",
+   "year": 1888,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 149,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4902353r/f4.item",
+    "image_quality": "unknown",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1889-02-15",
+   "read": "not read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 15 February 1889, p. 4, col. 5 (bpt6k4902438d)",
+   "date": "15 February 1889",
+   "year": 1889,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 184,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k4902438d/f4.item",
+    "image_quality": "unknown",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1889-02-28",
+   "read": "not read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 28 February 1889, p. 4, col. 5 (bpt6k49024518)",
+   "date": "28 February 1889",
+   "year": 1889,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 159,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k49024518/f4.item",
+    "image_quality": "unknown",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
    }
   }
  ],
@@ -71,7 +155,7 @@
    "Gemini (Google), through Antigravity"
   ],
   "first_date": "2026-12-29",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -88,6 +172,12 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 11 of 30 words. 1 of 1 notice(s) compared with the page image.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Three later notices, copied again by the contributor, run with the same key (the two of February 1889 read backwards): 74 of 138 words by the strict count. They were not compared with the page images.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -102,10 +192,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.3667,
+  "fraction_read": 0.506,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "11 of 30 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "fraction_read_source": "85 of 168 cipher words in the four texts (reading.md, holes in square brackets).",
   "verification": [
    "historical consistency"
   ],
@@ -129,6 +219,21 @@
     "item": "19 September 1888: mi[l]le, foi[s], court[e], e[t], journ[é]e, m'a[s], lai[s]sé, brûlan[t], e[n]nui, insomni[e], Croi[s], plu[s], se[p]t, heu[res], Vien[s], Écri[s], échangeron[s], le[t]tre, Éperdum[ent]",
     "blocker": "too-short",
     "detail": "the writer spells by sound and leaves letters out; a supplied letter is a hole by the project rule"
+   },
+   {
+    "item": "22 November 1888: the words with square brackets in reading.md",
+    "blocker": "too-short",
+    "detail": "the writer spells by sound, cuts words and leaves letters out; the words marked ? are not explained"
+   },
+   {
+    "item": "15 February 1889: the words with square brackets in reading.md",
+    "blocker": "too-short",
+    "detail": "the writer spells by sound, cuts words and leaves letters out; the words marked ? are not explained"
+   },
+   {
+    "item": "28 February 1889: the words with square brackets in reading.md",
+    "blocker": "too-short",
+    "detail": "the writer spells by sound, cuts words and leaves letters out; the words marked ? are not explained"
    }
   ],
   "texts": [
@@ -146,6 +251,51 @@
     "read_share": 0.3667,
     "note": "The writer spells by sound; 29 of 30 words are clear by sound, 11 are spelled in full.",
     "summary": "Thanks for a day together and a plan to meet at seven."
+   },
+   {
+    "doc": "1888-11-22",
+    "label": "22 November 1888",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "fr",
+    "cipher_words": 42,
+    "holes": 20,
+    "read_share": 0.5238,
+    "note": "The writer spells by sound and cuts words; the contributor counts 44 of 45 words as clear by sound.",
+    "summary": "The writer remembers an embrace and would have liked the violet."
+   },
+   {
+    "doc": "1889-02-15",
+    "label": "15 February 1889",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "fr",
+    "cipher_words": 50,
+    "holes": 25,
+    "read_share": 0.5,
+    "note": "The writer spells by sound and cuts words; the contributor counts 46 of 53 words as clear by sound.",
+    "summary": "Offers to go anywhere for a meeting, and complains of no news."
+   },
+   {
+    "doc": "1889-02-28",
+    "label": "28 February 1889",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "fr",
+    "cipher_words": 46,
+    "holes": 19,
+    "read_share": 0.587,
+    "note": "The writer spells by sound and cuts words; the contributor counts 43 of 48 words as clear by sound.",
+    "summary": "Vexed at a silent meeting; asks for five minutes alone."
    }
   ]
  }

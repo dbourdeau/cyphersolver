@@ -119,3 +119,39 @@ The two April telegrams were deciphered at the War Ministry. None found for that
 The telegram of 15 May 1882: tox5tox5, with Claude Opus 5.6 (issue #4428, CC BY 4.0). The rest:
 
 Pablo Martínez Bernal, with Claude Opus 5.6: key and readings, issue #3534, CC BY 4.0. Transcription and translation: the review (AI agent). No person has compared the groups with the scan.
+
+## 4 more telegrams (issues #5240 and #5249, tox5tox5)
+
+The published key gives them. Four numbers are new, each met once: 56 = *r*, 70 = *ñ*, 75 and 85 = *k* (key_additions_11891-92.tsv). The telegram of 21 August 1878 has many slips: 22 of 46 words come from the key alone, 23 more from the clear copy. The telegrams of 21 and 22 November are nearly all in clear.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11891 p. 270](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=270) | Servando Canales | Matamoros, 1878-08-21 | p. 272 | 252 | 46 | 22 | 23 | 1 |
+| [11892 p. 51](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11892.pdf#page=51) | Servando Canales | Matamoros, 1878-08-17 | p. 52 | 85 | 18 | 15 | 3 | 0 |
+| [11892 pp. 238-239](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11892.pdf#page=238) | Servando Canales | Matamoros, 1878-11-21 | p. 239 | 50 | 9 | 5 | 4 | 0 |
+| [11892 pp. 243-244](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11892.pdf#page=243) | Servando Canales | Matamoros, 1878-11-22 | p. 244 | 13 | 2 | 1 | 1 | 0 |
+
+Together: 400 numbers, 75 cipher words, 43 from the key, 31 more from the clear copies, 1 not settled.
+
+Files: [reading](reading_11891-92.md) · [English](translation_11891-92.md) · [word by word](words_11891-92.tsv) · [check](decode_11891-92.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11891 p. 270: *tropas* (t?opas), *americanas* (americaeas), *duncan* (duncn), *y* (f), *clark* (c??ark), *numero* (ncmeroi), *cien* (e?en), *hombres* (hombre), *sitiada* (siqiadz), *siete* (ite), *horas* (ho?as), *villa* (?illa), *jimenez* (jimenes), *juez* (juet), *rumbo* (?umbo), *pellotes* (p?otes), *consul* (collsul), *envio* (c?dio), *consul* (conoul), *bronsville* (bronsvie), *agitados* (agivados), *reunir* (reueir), *de* (d??). Not settled: a word (84 45 34 = nse)
+- 11892 p. 51: *un* (uu), *herald* (hjrald), *anuncia* (snuncia)
+- 11892 pp. 238-239: *laredo* (rlaredp), *ó* (), *alrededores* (alred?dores), *mostraron* (mostrallor)
+- 11892 pp. 243-244: *general* (genncral)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11891-92.py --check): the counts are in the table.
+- Compared with the public scans in the review by an AI agent: 11891 p. 270 (the sheet). They agree.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11891 p. 270: 1 of 46 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5240 and #5249): the find, the copies and the readings.

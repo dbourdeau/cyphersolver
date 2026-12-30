@@ -20,7 +20,7 @@ Count: ff. 151-152 738 of 777 words (94.98 %); f. 24r 124 of 128 (96.9 %), two o
 
 ## Two more letters, 29 December 2026
 
-- `*_f54.*`: fr. 15567 f. 54r-v (issue #5191), 1,063 signs, 237 of 256 words (236 by the key alone; *lequel* by the gloss of the time above it). The first and last parts of the letter are in clear.
+- `*_f54.*`: fr. 15567 f. 54r-v (issue #5191), 1,064 signs, 240 of 255 words. Corrected on 30 December 2026 after his second look (issue #5191): `QUE` for `QUI` (*lequel*), `4z` twice (*quilz*), *mal*, a missed `f` (*monferrant*), and an *a* that the clerk struck out (`dc_del`). The first and last parts of the letter are in clear.
 - `*_f85.*`: fr. 3255 f. 85r (issue #5192), 457 signs, 99 of 102 words. `gloss_f85.tsv` has the decipherment that a hand of the time wrote between the lines.
 - `key.tsv` joins the tables of both issues with the earlier one. No sign has two different letters in the letters where the issues use it; where a value differs between documents, it stands in its own column. New: `ft` = f, `4o` = ff, `o_h` = h, `pi_g` = g, `OV2` a name code, `iT_x` open, and 16 nulls.
 - `o_slip` of f. 151v l. 9 is the same plain oval as `o_h` and now reads h: *cheual*. ff. 151-152 are at 738 of 777 words.

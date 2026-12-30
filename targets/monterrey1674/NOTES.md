@@ -372,6 +372,13 @@ Integrated from PR #1334 (Andrew Beling) by Claude (AI agent) for Daniel Bourdea
 
 ## Transcription doubts
 
+Four places of 9 May that Brice Dudout asks about (issue #5313, 30 December 2026). He looked at each once, without the expected word; only one of his three control signs came out right, so his choices do not count, and nothing is changed. In this round we asked BNE Digital for the pages by script and it refused, so we did not look.
+
+- ~x (9 May, 160R l6, sign 4) - read: ~x (te), a hole; checked: image, decode, transcription; the sentence wants t1 ("motibo")
+- ~85 (9 May, 160R l12, sign 8) - read: ~85 (nou), a hole; checked: image, decode, transcription; 85 without a bar would give "buena"
+- ~13 (9 May, 161L l24, sign 8) - read: ~13, a hole; checked: image, decode, transcription; see the next entry
+- ~u (9 May, 161R l1, sign 4) - read: ~u, a hole; checked: image, decode, transcription; ~11 would give "tuue"
+
 - 13 / ~13 (9 May, 161L l24) - read: ~13 by the rule, a hole; checked: image, decode; both readers wrote both signs and the number looks barred on the image; "Mastrique" would need 13.
 - ~n / ~72 (September, 252L l2) - read: ~72 by the rule, a hole; checked: image, decode; one reader wrote ~n, the other both; the image looks like ~n, and the sentence wants it ("pidieren").
 - forms of g, f and t (all six letters, 26 Dec) - read: by the form of the tail and the number of bars; checked: image, decode, transcription; `transcription/reread_2026-12-26/disputes.tsv` lists each place where the two blind readers used different names.

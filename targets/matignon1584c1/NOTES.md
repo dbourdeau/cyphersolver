@@ -8,11 +8,11 @@ Four letters in one cipher. All four are in Vincent Johansson's transcription (a
 |---|---|---|---|---|
 | fr. 15568 ff. 151r-152r, June 1584 (cat. 2840) | #4911 | 738 of 777 | 94.98% | read in part |
 | fr. 15567 f. 24r, received 15 January 1584 (cat. 2838) | #4912 | 124 of 128 | 96.9% | read |
-| fr. 15567 f. 54r-v, 29 January 1584 | #5191 | 237 of 256 (236 by the key alone) | 92.6% | read in part |
+| fr. 15567 f. 54r-v, 29 January 1584 | #5191 | 240 of 255 | 94.1% | read in part |
 | fr. 3255 f. 85r, no date | #5192 | 99 of 102 | 97.1% | read, from the decipherment of the time |
-| all | | 1198 of 1263 | 94.9% | |
+| all | | 1201 of 1262 | 95.2% | |
 
-The folder stays read in part because of f. 54 and ff. 151r-152r. Words with one u or v missing (pouoict, mauais, ouert, trouez, troue, trouer three times) are holes, like suire. The text of f. 54 is as sent; five doubted places are listed first under "Transcription doubts". **No person has checked this work.** Earlier states (Brice Dudout 373 of 689 words on ff. 151r-152r, Viktor Kvant 106 of 114 on f. 24, the tests E1 and E2) are told in the sections below, which keep the wording of their time.
+The folder stays read in part because f. 54 and ff. 151r-152r are each under 95%. Words with one u or v missing (pouoict, mauais, ouert, trouez, troue, trouer three times) are holes, like suire. The text of f. 54 has the five corrections of 30 December 2026 (first entries under "Transcription doubts"). The contributor counts 244 of 255; he takes *troue* and *trouer* (three times), which lack a u or v, as whole. **No person has checked this work.** Earlier states (Brice Dudout 373 of 689 words on ff. 151r-152r, Viktor Kvant 106 of 114 on f. 24, the tests E1 and E2) are told in the sections below, which keep the wording of their time.
 
 ## Two more letters: fr. 15567 f. 54 and fr. 3255 f. 85 (29 December 2026)
 
@@ -20,7 +20,7 @@ Vincent Johansson, assisted by Google Gemini, issues #5191 and #5192 (MIT licenc
 
 **F. 54r-v**, Matignon to Henry III, Bordeaux, 29 January 1584. The letter begins and ends in clear; 24 lines are in cipher. A gentleman whom Matignon pays goes to La Rochefoucauld and to Brantome, La Morye, Preaulx and du Bourdet for the king of Navarre: an enterprise on Perigueux, which Brantome proposed. The churches are to meet at Montauban on 15 March. Segur has in hand no more than a hundred thousand ecus.
 - Compared with the scans (Gallica views f60 and f61) sign by sign in the review: f. 54r lines 1-2 and f. 54v lines 1-3. The other lines were not. The facing letter, f. 55r, was not opened in the review.
-- The 19 holes are fifteen slips of the clerk, one unknown sign, one abbreviation, one doubled article and one name code (`words_f54.tsv`).
+- The 15 holes are twelve slips of the clerk, one abbreviation, one doubled article and one name code (`words_f54.tsv`).
 - *a la cousture* is a place (La Cousture) or a slip for *a la coustume*. *le posse au mal* is doubtful in the translation.
 
 **Fr. 3255 f. 85r**, no signature and no date; the cipher and Tomokiyo's list point to Matignon in 1584, so "probably". The enterprise on Perigueux again: the writer has been asked not to name the persons, and d'Aubeterre has let slip a word of serving the king of Navarre.
@@ -30,7 +30,7 @@ Vincent Johansson, assisted by Google Gemini, issues #5191 and #5192 (MIT licenc
 
 **Glosses against the holes, ff. 151r and 54r (30 December 2026).** An AI agent for Brice Dudout looked at every hole of the two pages on the scans, by a rule fixed before the count (`dudout/glosses_3012/`). A word of the gloss counts if it stands above the signs and gives the whole word.
 - F. 151r: 18 holes, none filled. The gloss over *fesoin* repeats the slip and stops early (*fesoi*); over *pouoict* it has only *po*. The other 16 have no gloss. The letter stays at 738 of 777 (94.98%), by the key alone and with the gloss.
-- F. 54r: 14 holes, one filled: *lequel* (l. 1). Over *uu* (l. 17) the gloss has *vu*, the same slip. The other 12 have no gloss. The letter goes from 236 to 237 of 256. F. 54v was not looked at.
+- F. 54r: 14 holes, one filled: *lequel* (l. 1). Over *uu* (l. 17) the gloss has *vu*, the same slip. The other 12 have no gloss. (Count of that morning, before the five corrections, which give *lequel* by the key itself:) the letter goes from 236 to 237 of 256. F. 54v was not looked at.
 
 **The plain oval is h.** It stands six times under a gloss *h* on f. 85r. So *c[?]eual* on f. 151v l. 9 is *cheual*, and ff. 151r-152r gain one word.
 
@@ -112,13 +112,13 @@ Adour below Bayonne); the inhabitants of Bayonne; "soubz peine"; "faisant sembla
 
 ## Transcription doubts
 
-The first five are proposals of the review of issue #5191 (AI agent) for f. 54. None is applied. With all five, 240 of 255 words (94.1%) would be exact. A second person or session should look at the signs without knowing the words.
+The five places of f. 54 are settled (30 December 2026). An AI agent of the review proposed them from the Gallica scans. Vincent Johansson, with Gemini, looked at each at 6 to 10 times the size and agrees; the fifth he found himself on the sign. Both knew the words. No person has checked them.
 
-- `4` and `iT_x` (f. 54r l. 12 sign 30, l. 13 sign 10) - read: g and open; checked: image, decode; the two signs look the same, a 4 joined to a crossed foot with a double bar, and both stand where *quilz* wants z
-- `a` (f. 54v l. 2 sign 5) - read: y (*may*); checked: image, decode; it looks like the l of *peult* on the same line, so *mal*
-- missing sign (f. 54v l. 3 after sign 22) - read: *monferant*; checked: image, decode; a clear f (= r) stands there, so *monferrant*
-- `dc` (f. 54v l. 3 sign 34) - read: a, doubled; checked: image, decode; the sign is struck through by the clerk, so it is no word
-- `QUI` (f. 54r l. 1 sign 27) - read: *lequil*; checked: image, decode; the gloss of the time has *le*, the que sign, *l* = *lequel*, so the word counts by the gloss (30 December 2026). The sign itself has the shape of `QUE` (f. 54r l. 3 sign 5, l. 10 sign 8, l. 17 sign 6), not of `QUI` (l. 19 sign 17); if a second reader agrees, the key alone gives *lequel*. The transcription is not changed Blind check (30 December 2026): 27 crops of single signs of f. 54r, mixed, rule hashed before, read by a new model reader who grouped identical signs without being told the words. The series is valid (25 of 26 witnesses placed with their own kind; all 7 QUE and both QUI right). Sign 27 was put in the group of the seven QUE and in none other, so its shape is that of QUE, not of QUI. If the sign is filed as QUE, the key alone gives *lequel* and the f. 54 count by the key alone becomes 237 of 256, the same figure as with the gloss. One model reader, no person; the filed `QUI` is not changed here.
+- `4z` (f. 54r l. 12 sign 30, l. 13 sign 10) - read: z (*quilz*, twice); checked: image, decode, transcription (both readers: a 4 on a crossed double foot). The other 15 signs `4` of the letter have no foot, by the contributor
+- `w` (f. 54v l. 2 sign 5) - read: l (*mal*); checked: image, decode, transcription (both readers)
+- `f` (f. 54v l. 3 sign 23) - read: r (*monferrant*); checked: image, decode, transcription (both readers)
+- `dc_del` (f. 54v l. 3 sign 35) - read: nothing; checked: image, decode, transcription (both readers: struck through by the clerk). So the count goes from 256 to 255 words
+- `QUE` (f. 54r l. 1 sign 27) - read: que (*lequel*); checked: image (by the contributor), decode; the gloss of the time has *leql* (*le*, the que sign, *l*). Blind check (30 December 2026): 27 crops of single signs of f. 54r, mixed, rule hashed before, read by a new model reader who grouped identical signs without being told the words. The series is valid (25 of 26 witnesses placed with their own kind; all 7 QUE and both QUI right). Sign 27 was put in the group of the seven QUE and in none other, so its shape is that of QUE, not of QUI. So it is filed as `QUE` now.
 
 ## Doubts of the first transcription (November 2026, kept as history)
 
@@ -135,7 +135,7 @@ is recorded as checked sign by sign on the enlarged scans, so each stays open.
 
 ## Remaining gaps
 
-- f. 54r-v: the five places of "Transcription doubts", and the lines not compared with the scan - blocker: workable; a second reader compares the signs with Gallica views f60 and f61
+- f. 54r-v: the lines not compared with the scan by a second reader - blocker: workable; compare the signs with Gallica views f60 and f61
 - f. 54r-v: twelve slips of the clerk, one abbreviation and one doubled article - blocker: illegible; the signs are clear and give no whole word
 - f. 54r l. 18: one name code (OV2) after *Mr de* - blocker: no-key-material; it stands once in the four letters
 - ff. 151r-152r: 39 of 777 words (clerk's slips, *le* doubled before the royal sign, one blot, one abbreviation) - blocker: illegible; the signs are clear and give no whole word; `johansson/words_f151.tsv`

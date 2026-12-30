@@ -85,3 +85,46 @@ It belongs in a folder of its own with the telegram of exp. 11826 p. 277.
 ## Credit
 
 Joshua Farrow (warrofua) with Anthropic Claude: find, key and readings. The Ministry's clerk of 1877: the clear copy on p. 104.
+
+## 6 more telegrams (issue #5240, tox5tox5)
+
+The published key gives them. Three numbers are new: 27 = *á* and 21 = *ó* where the letter has an accent or stands alone, and 19 = *m* once (key_additions_11890-91.tsv). Treviño used this key too, from San Luis Potosí and Monterrey (December 1877 and March 1878).
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11890 pp. 121-122](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11890.pdf#page=121) | Francisco Naranjo | Monterrey, 1877-10-09 | pp. 124-127 | 740 | 141 | 115 | 21 | 5 |
+| [11890 p. 130](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11890.pdf#page=130) | Francisco Naranjo | Monterrey, 1877-10-10 | none found | 153 | 37 | 35 | 0 | 2 |
+| [11890 p. 129](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11890.pdf#page=129) | Francisco Naranjo | Monterrey, 1877-10-11 | none found | 123 | 26 | 23 | 0 | 3 |
+| [11890 p. 240](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11890.pdf#page=240) | Gerónimo Treviño | San Luis Potosí, 1877-12-12 | none found | 85 | 21 | 20 | 0 | 1 |
+| [11891 p. 68](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=68) | Gerónimo Treviño | Monterrey, 1878-03-12 | p. 69 | 109 | 22 | 14 | 8 | 0 |
+| [11891 pp. 70-71](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=70) | Gerónimo Treviño | Monterrey, 1878-03-18 | p. 72 | 180 | 34 | 25 | 9 | 0 |
+
+Together: 1390 numbers, 281 cipher words, 232 from the key, 38 more from the clear copies, 11 not settled.
+
+Files: [reading](reading_11890-91.md) · [English](translation_11890-91.md) · [word by word](words_11890-91.tsv) · [check](decode_11890-91.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11890 pp. 121-122: *lipanes* (lipanfs), *adjunta* (adjunqa), *rodriguez* (rodriguiz), *pormenores* (pormenores), *del* (el), *coronel* (oronel), *forzando* (forzao), *una* (un), *que* (qcae), *enemigos* (enemigor), *haciendo* (hacienndo), *movimientos* (ovimientos), *tiempo* (tiedo), *para* (ara), *el* (sl), *mucha* (muchac), *prudencia* (?rudencia), *falcon* (ealcon), *indica* (inica), *correspondencia* (corespondencia), *sosteniendo* (sosteniendi). Not settled: a word (10 20 = io), *alcanz* (7 18 24 41 4 27 = alnsea), a word (14 20 = mo), a word (35 10 41 9 18 1 45 = vishld?), a word (28 4 14 10 28 25 = remir?)
+- 11890 p. 130: Not settled: *puso* (32 37 41 30 = pusq), *en* (4 28 = er)
+- 11890 p. 129: Not settled: *friccion* (6 28 10 3 3 10 20 20 24 = friccioon), *la* (18 = l), *usted* (37 4 1 39 4 1 = uedted)
+- 11890 p. 240: Not settled: *contesta* (3 20 23 39 4 41 39 7 = co?testa)
+- 11891 p. 68: *desgracia* (desgracianu), *no* (nu), *tengo* (teego), *tropa* (qropa), *invacion* (invaciont), *reclama* (r?lama), *salinas* (yalinas), *parte* (parc?)
+- 11891 pp. 70-71: *fuerza* (fuc?za), *cojerlos* (cojeolos), *pie* (pi?), *invitelo* (invitel?), *sino* (lno), *aprehendalo* (apreheo?lo), *saldra* (sardra), *juarez* (juaref), *acuerdo* (acuero)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11890-91.py --check): the counts are in the table.
+- Clear copies seen in the review: 11890 pp. 121-122 (a part of the clear copy (p. 126)).
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11890 pp. 121-122: 5 of 141 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+- 11890 p. 130: 2 of 37 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+- 11890 p. 129: 3 of 26 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+- 11890 p. 240: 1 of 21 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5240): the find, the copies and the readings.
