@@ -22083,18 +22083,24 @@
    "key": {
     "decode": "R5318 (key sheet headed 'Nicodemus', Milan State Archives, Carteggio Sforzesco cart. 1597; pencil note 'Chiave della cifra di Nicodemo del gennaio ... 1451'; identified as this key by Brice Dudout, PR #630; its image needs a DECODE login and was not seen by the maintainers)"
    },
-   "cite": "Brice Dudout (with Claude agents), issue #616, PRs #625 (1448 table and held-out test on f. 30) and #630 (key sheet R5318 compared with the 1448 labels), and the lead-1317 tests (K2/K3 keys; ital. 1584 f. 353 0.650, ital. 1585 f. 71 0.709, f. 35 0.550); checked in targets/tranchedini1446/NOTES.md (14 Nov 2026). Checked on Gallica (openapi.bnf.fr) 12 Dec 2026: BnF italien 1585 f. 28 (19 Feb 1448, cipher) with f. 27 (later clear copy), f. 30 (22 Feb 1448) with f. 29.",
+   "cite": "Kosuke Hatai, PRs #5000 (f. 139) and #5178 (f. 134; BnF ital. 1585 ff. 28 and 30): readings with the key sheet R5318. Brice Dudout (with Claude agents), issue #616, PRs #625 (1448 table and held-out test on f. 30) and #630 (key sheet R5318 compared with the 1448 labels), and the lead-1317 tests (K2/K3 keys; ital. 1584 f. 353 0.650, ital. 1585 f. 71 0.709, f. 35 0.550); checked in targets/tranchedini1446/NOTES.md (14 Nov 2026). Checked on Gallica (openapi.bnf.fr) 12 Dec 2026: BnF italien 1585 f. 28 (19 Feb 1448, cipher) with f. 27 (later clear copy), f. 30 (22 Feb 1448) with f. 29.",
    "fields": {},
    "records": {
     "R7905": {
      "decode_status": "Non-decrypted",
-     "proposed": "Partially decrypted",
-     "note": "BnF italien 1583 f. 134 (Nicodemo Tranchedini to Francesco Sforza, Florence, 27 Nov 1446): a short clear letter with six or seven runs of cipher signs; over most runs a small contemporary hand wrote the plain words between the lines, so a contemporary decipherment exists on the image. Not a new reading: the runs are transcribed sign by sign (targets/tranchedini1446/texts/f134_signs.md) and the glossed word signs (stantie, duca, gente d'arme, Toscana, Fiorentini) are entries of the key sheet DECODE R5318 'Nicodemus' by the contributor's record. Same key as R7908 and, in a later state with at least one nomenclator sign reassigned (bar-o-bar-o: Duca in 1446, Venetiani in 1448), as the Feb 1448 letters BnF ital. 1585 ff. 28 and 30 (lead 1317, which have later clear copies ff. 27 and 29). Proposed status to be confirmed by the maintainers: the gloss does not cover every run.",
-     "reading": null,
+     "proposed": "Decrypted",
+     "note": "HOLD: do not send until the contributor agrees (Kosuke Hatai, PR #5178). BnF italien 1583 f. 134 (Nicodemo Tranchedini to Francesco Sforza, Florence, 27 Nov 1446): a short clear letter with six or seven runs of cipher signs; over most runs a small contemporary hand wrote the plain words between the lines, so a contemporary decipherment exists on the image. Read with the key sheet DECODE R5318 'Nicodemus' by Kosuke Hatai (PR #5178, 29 Dec 2026): 39 of 39 undamaged signs, 19 of 21 cipher words, two holes from paper damage. The glosses clearly agree for runs 2, 4, 6 and 7; those of runs 1, 3 and 5 need a new look. Same key as R7908 and, in a later state with at least one nomenclator sign reassigned (bar-o-bar-o: Duca in 1446, Venetiani in 1448), as the Feb 1448 letters BnF ital. 1585 ff. 28 and 30 (lead 1317, which have later clear copies ff. 27 and 29).",
+     "reading": [
+      {
+       "file": "targets/tranchedini1446/f134/reading_f134.md"
+      },
+      {
+       "file": "targets/tranchedini1446/f134/translation_en.md"
+      }
+     ],
      "sent": false,
-     "reading_not_needed": true,
      "transcription": [
-      "targets/tranchedini1446/texts/f134_signs.md"
+      "targets/tranchedini1446/f134/transcription.txt"
      ]
     },
     "R7908": {
