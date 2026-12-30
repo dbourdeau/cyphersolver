@@ -4,4 +4,8 @@ Translation of 6311_reading.md (catalogue 6311, 51260/II, 4 Nov 1920). Square br
 
 ## Translation
 
-In reply to No. […]51: in view of the lack of […], Division 2 of the Staff of the Ministry of Military Affairs (M.S.Wojsk.) is to […] to [Riga], at your disposal, for the [purchase?] of […] and […], a suitable [sum] of money.
+In reply to No. […]51: in view of the lack of […]owania, Division 2 of the Staff of M.S.Wojsk. is to […] to [Riga], at your disposal, for kup[…]y and […]ów, a suitable [sum] of money.
+
+## Note
+
+M.S.Wojsk. = Ministerstwo Spraw Wojskowych (Ministry of Military Affairs).
