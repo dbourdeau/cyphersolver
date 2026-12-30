@@ -23,16 +23,17 @@ Evidence for the two partial readings:
 - The 9-and-10 lines were found by `scripts/number_colophons.py`. No source seen puts the four tablets together; Rutz 2013 (p. 223 n. 118) was not opened and may.
 - The 71% of uncertain lines given for UD.GAL.NUN (`scripts/kiengi_uncertainty.py`) counts question marks in one site's draft translations. It is not a count of undeciphered signs.
 
-## Second pass (30 Dec 2026, in progress)
+## Second pass (30 Dec 2026)
 
-`scripts/ebl_notes_crawl.py` reads eBL's live list of tablets, 200 at a time, for the editors' descriptions and notes. New so far:
+`scripts/ebl_notes_crawl.py` reads eBL's live list of tablets, 200 at a time, for the editors' descriptions and notes. It finished on 30 Dec 2026 with 153,621 tablets, whose notes were searched for words such as "cipher", "crypt", "Geheim", "undeciphered" and "unknown script" (127 hits, no lead beyond those below).
+Not reached, because the server refuses pages far into a long list or holds a bad record: about 58,500 of 68,321 tablets with no period given, 13,100 Neo-Babylonian and 11,600 Ur III administrative tablets, and about 2,400 others. New:
 
 - **LB 891 and LB 892** (Leiden): two clay tablets in an unidentified letter-like script, about 200 signs on LB 892. Not read; possibly forgeries. Lead 13147. LB 892 was then transcribed twice and tested without a reading. The two copies agree on only 46% of the signs, too few for the tests to mean anything (`targets/lb892/NOTES.md`).
 - **Ashmolean 1923.724** (sale contract, Larsa, 225 BC): a note on eBL says it "carries an inscription in unknown characters on the reverse". The CDLI photograph and the published drawing (OECT 9, 26) show only cuneiform. The article behind the note was not opened. Not a lead yet.
 - **VAT 8800** (Berlin, from Assur; KAM 10, no. 11-bis): an old museum register, read by software and garbled, seems to say "Kryptschrift". No photograph or text on eBL. Not a lead yet.
 - **Jiménez 2016** (*Babel und Bibel* 9, 227-239): almost thirty scribes' notes with one learned formula. All the examples are read.
 - **Live transliteration search** (`scripts/ebl_transliteration_query.py`): eBL's site can search all its transliterations, those newer than October 2023 included. 20 sign strings were tried: the K.14974+ refrain, the number codes of BM 92685, the Regulus phrase, the 9-and-10 lines and numbers after "son of", "hand of" and the man's-name wedge. The cryptic strings found only the tablets already known; the other hits looked at are astronomy, mathematics and accounts. This covers those strings only, not every possible number code.
-- K.21207 ("Odd signs"): five broken lines of cuneiform, left out. BM 91445 (stone, "alphabetic script"): no photograph on eBL, not followed.
+- K.21207 ("Odd signs"): five broken lines of cuneiform, left out. N 4516 ("Undeciphered"): a worn school tablet in what looks like ordinary cuneiform, by the CDLI photograph. BM 91445 (stone, "alphabetic script"): no photograph on eBL, not followed.
 
 ### K.8668 used as a key
 
