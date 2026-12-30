@@ -56,7 +56,7 @@ KEY = {
  '53471': ('der', P, 'no. 543; alphabetical place'), '53670': ('ein', P, 'no. 543, with 59334: eingezeichnet; alphabetical place'),
  '59334': ('zeichnen', P, 'no. 543, after ein + participle; alphabetical place'),
  '55820': ('Minen- (a compound, perhaps Minensperre)', P, 'no. 543; two entries after Minen'),
- '55963': ('Motorboot', P, 'no. 559, answering a question about a motor boat; no. 565 of the days when boat 6 was for sale; alphabetical place'),
+ '55963': ('Motorboot', P, 'no. 559, answering a question about a motor boat; no. 565 of the days when boat 6 was for sale; alphabetical place; George Lasry reads nach for this group (issue #5283, from the clear copy), which the alphabet also allows (55912 Motor, 55986 naechster): not settled'),
  '58149': ('Treffen', H, 'no. 595; the diary f. 217 calls the ten mines of 15 May "III. Treffenteil"; alphabetical place'),
  '53478': ('des', H, 'no. 559; file index: "Weiterverwendung des Kommandos"'),
  '55289': ('Kommando', H, 'no. 559; file index: "Weiterverwendung des Kommandos"'),
@@ -65,6 +65,15 @@ KEY = {
  '55986': ('naechster', H, 'no. 559'), '59191': ('Woche', H, 'no. 559'),
  '55111': ('Kavalla', H, 'no. 572; file index: "Beschiessung Kavallas"'),
  '54915': ('in', H, 'no. 572; alphabetical place between im and ist'),
+ '54596': ('Hafen', H, 'no. 572; George Lasry, issue #5283 (30 Dec 2026), from the clear copy of the Admiralty Staff (NARA RG 242, T1022, roll 765, frame 464); not checked by us; the alphabet allows it (between des and je)'),
+ '55186': ('kein', H, 'no. 572, with 58627: kein Verlust; George Lasry, issue #5283 (30 Dec 2026), from the clear copy of the Admiralty Staff (NARA RG 242, T1022, roll 765, frame 464); not checked by us; the alphabet allows it (between Kavalla and Kommando)'),
+ '58627': ('Verlust', H, 'no. 572, with 55186: kein Verlust; George Lasry, issue #5283 (30 Dec 2026), from the clear copy of the Admiralty Staff (NARA RG 242, T1022, roll 765, frame 464); not checked by us; the alphabet allows it (between unterwegs and Verwendung)'),
+ '55912': ('Motor', H, 'no. 572; George Lasry, issue #5283 (30 Dec 2026), from the clear copy of the Admiralty Staff (NARA RG 242, T1022, roll 765, frame 464); not checked by us; the alphabet allows it (between Mitte and 55963)'),
+ '53598': ('durch', H, 'no. 572; proposed by Tarruck Wheeler (issue #5283, diary of the Admiralty Staff, roll 459, frame 260, and alphabetical place); the reading of George Lasry agrees; not checked by us; the alphabet allows it (between der and ein)'),
+ '55754': ('mehrere', H, 'no. 572; proposed by Tarruck Wheeler (issue #5283, diary of the Admiralty Staff, roll 459, frame 260, and alphabetical place); the reading of George Lasry agrees; not checked by us; the alphabet allows it (between Mai and Minen)'),
+ '55897': ('Monitore', H, 'no. 572; proposed by Tarruck Wheeler (issue #5283, diary of the Admiralty Staff, roll 459, frame 260, and alphabetical place); the reading of George Lasry agrees; not checked by us; the alphabet allows it (between Mitte and Motor)'),
+ '52903': ('beschossen', H, 'no. 572; proposed by Tarruck Wheeler (issue #5283, diary of the Admiralty Staff, roll 459, frame 260, and alphabetical place); the reading of George Lasry agrees; not checked by us; the alphabet allows it (between Bericht and bis)'),
+ '52879': ('Bericht', H, 'no. 572; proposed by Tarruck Wheeler (issue #5283, diary of the Admiralty Staff, roll 459, frame 260, and alphabetical place); the reading of George Lasry agrees; not checked by us; the alphabet allows it (between aus and beschossen)'),
 }
 for n in range(0, 100):                      # numbers: 59800 + n
     g = str(59800 + n)
