@@ -19,3 +19,17 @@ Controls (200 draws, seed 3012): a counterpart drawn at random in the fair copy 
 **Count.** Applying the symmetrical rule of our protocol (a contradicted position leaves the count): 164 becomes 160 of 233 (68.7 %), and 140 becomes 136. The class is not changed here. Counting the holes the fair copy fills, by the rule of #4889 (a clear copy of the same message), is a separate step and is not done here.
 
 **Limits.** The same model family on both sides, no person has read either piece, and the fair copy may itself be wrong. Its transcriber knew the signer, the date and the code from its instructions, so on those signs its agreement is not independent. The agent that made the comparison had seen both texts before writing its protocol (said in the protocol; five gaps were noticed, 23, 47, 84, 243, 245, and the added table of equivalent forms affects only 33 and 176). The captures are 990×748 pixels. The rates concern the positions held as sure, not the 233, and say nothing of the holes. The Wilson interval assumes independent positions, which they are not quite. The position-by-position table contains the signs of both pieces and stays local; the protocol (SHA-256 b5526a4e946862f8971464be53630f832210f75fa79b6693e96932346fa46785) and program (e47e2d5b977089f7ad474b1d88757382f0cc41dac89f23ac668c5f97ebbd415c) were hashed before the one run on the real data.
+
+## Count by the rule of #4889 (second step, 30 December 2026)
+
+By the rule of #4889 a word counts as read if it is given by a clear copy of the same message. Applied to the 233 positions of the body of 0049-061 (the 13 positions of the address are outside the count), with our own count beside it, in one run with a protocol hashed before (SHA-256 30920e2272ea235a085269e24d72e7d47b517810f0d0470b1e6f085173fb179d; program c7e404d0bf67a22986ac78966cc9837d834b76fc53dcb427a96f7844ac41ea5d):
+
+| count | positions | share of 233 | the bar of 222 (95 %) |
+|---|---|---|---|
+| **strict**: our reading alone, after the symmetrical rule (164 minus the 4 contradicted) | 160 | 68.67 % | not reached |
+| #4889, positions given by a **sure** character of the fair copy added | 218 (160 + 58) | 93.56 % | not reached (4 short) |
+| #4889, sure and **probable** (first choice) characters of the fair copy | 228 (160 + 58 + 10) | 97.85 % | reached, but only if at least 4 of the 10 probable ones are right |
+
+Five positions stay holes, each contradicted by a sure character of the fair copy: 84, 98, 245, **243 (蔡 against 龔, the signer's name, which our sense judge had accepted)** and 47. The four sets are disjoint (160 + 58 + 10 + 5 = 233). By page (strict, sure, with probable, body): page 1 60, 76, 82, 84; page 2 70, 96, 99, 100; page 3 30, 46, 47, 49. Without positions 99 and 246 (a shift suspected at the end) and 119 (no sign), the totals fall to 215 with the sure ones and 225 with the probable ones. For 8 of the 68 positions added, the blind reread had given, alone, a sign different from the fair copy's.
+
+**This is a count, not a validation of the reading.** The signs added come from a copy transcribed by an agent of the same family, with no person reading. We did not verify that 0048-020 is a copy of the SAME message: the known differences (節, 人團 against 團人, 呈卅 against 卅日) are those of a fair copy against a draft, but if it were another version only the strict count holds. We quote the two #4889 totals together, and nothing is called read by this count alone.
