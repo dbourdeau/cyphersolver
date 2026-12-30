@@ -71,10 +71,20 @@ A second Claude agent copied the three cipher telegrams from the images alone. I
 one number in an ink blot, one 87 that we had read 57 (the image and the second sending give 87), and the last two numbers, on the back, which our first copy left out. The two sendings differ from each other in 18 places;
 these are slips of the sender or the telegraph and are kept.
 
-## Strict count
+## Count
 
-138 of 153 cipher words (0.902) are given by the numbers without a slip: 96 of 104 in the text sent twice, 42 of 49 in the other. *hombres*, *fondos* and *proporcione* are not counted: the cipher has only
-the stem. The values come from the decipherments of the time, so this says how complete the key is; it is not a new reading. `docs/_check_reading.py` rates the readings below its line,
+| Text | Key alone | Key or clear of the time |
+|---|---|---|
+| 31 May, sent again 3 June (one text) | 96 of 104 (92.3 %) | 102 of 104 (98.1 %) |
+| 3 June (p. 61) | 42 of 49 (85.7 %) | 46 of 49 (93.9 %) |
+| both | 138 of 153 (90.2 %) | 148 of 153 (96.7 %) |
+
+**Key or clear of the time** (30 December 2026). A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). Ten of the 15 open words stand in the Ministry's decipherment
+at the same place: *hombres*, *salió*, *haga*, *esfuerzo*, *decirlo*, *porque*; *Charles*, *proporcione*, *fondos*, *se*. Five stay open: *Guerrero* (the first decipherment has *guía*), *setenta* (the clerk wrote
+*seten*), *Garza* (not understood), *algunos* (left out) and *auxilios* (the clerk wrote *auxilio*). Rule, table and control: [dudout/count-3012](dudout/count-3012/README.md).
+
+**Key alone** (23 December 2026). 138 of 153 cipher words (0.902) are given by the numbers without a slip: 96 of 104 in the text sent twice, 42 of 49 in the other. *hombres*, *fondos* and *proporcione* are not
+counted: the cipher has only the stem. The values come from the decipherments of the time, so this says how complete the key is; it is not a new reading. On 23 December `docs/_check_reading.py` rated the readings below its line,
 because the open words are spread over many sentences.
 
 ## Transcription doubts
@@ -93,6 +103,8 @@ Three telegrams of exp. XI/481.4/9920 (catalogue 11484), compared with the scan 
 - **PDF p. 39**, J. Alonso Flores, 29 May 1878. Its decipherment of the time is on p. 38: *He redoblado la vigilancia y tomado providencias para evitar cualquiera trastorno aunque no temo pronunciamiento arriba. No hay novedad.* It gives 5172 redoblar, 6563 vigilancia, 6160 tomar, 4930 providencia, 4410 para, 2508 evitar, 1551 cualquiera, 6271 trastorno, 6038 temer. Five of these stand a few places too low for the word list here (4410 *para* before 4422 *pagar*, 4930 *providencia* before 4934 *proporcionar*, 5172 before 5200 *recurso*, 2508 before 2513 *esta*, 1551 before 1554 *coronel*), so Flores may have used another setting of the list. The values are not in key.tsv.
 
 ## Remaining gaps
+
+These are gaps of the key. Where the clear of the time gives the word, it counts as read (see "Count").
 
 - 413 after *proporcione* (9922-61) - blocker: no-key-material; the clerk of 1878 left it out, *algunos* is a guess
 - 78 before *presten*, 17 and 193 in *auxilios*, 4705 where the clerk put *porque*, 5066 - blocker: no-key-material; each needs another telegram in this code

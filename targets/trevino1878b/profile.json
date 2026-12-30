@@ -165,7 +165,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -198,6 +198,12 @@
    "date": "2026-12-23",
    "kind": "reading",
    "what": "28 values added and two changed (113, 143) after the test. The pencilled word \"oprsahayala\" of p. 60 explained as Garza Ayala with one wrong number (113 for 213).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Count under issue #4889: 10 of the 15 open words stand at the same place in the decipherments of 1878; 138 -> 148 of 153 cipher words (102 of 104, 46 of 49), 138 by the key alone. An AI agent compared the clear pages on the images; no person has checked it.",
    "result": "worked"
   }
  ],
@@ -244,10 +250,10 @@
    }
   ],
   "notes": "Texts already known in clear. No image in the repository; the scans are linked.",
-  "fraction_read": 0.902,
+  "fraction_read": 0.967,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "138 of 153 cipher words are given by the numbers without a slip (96 of 104 and 42 of 49), the two sendings of the first text counted once. The values come from the decipherments of the time, so this measures how complete the key is, not a new reading.",
+  "fraction_read_source": "148 of 153 cipher words (102 of 104 and 46 of 49), the two sendings of the first text counted once: 138 given by the numbers without a slip (96 and 42), 10 with a slip or only a stem from the decipherments of the time at the same place (issue #4889); dudout/count-3012/. The key values come from the same decipherments, so this is not a new reading.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -267,12 +273,12 @@
      "note": "Read as sentences, translated: Escobedo has crossed, Nuncio pursues, no horses, no money, Charles to be unmasked. The Spanish runs on and agrees with the decipherment of 1878. 8 holes in 104 cipher words (slips, 5066 and 4705 open), each plain from the sense. Values come from the 1878 decipherment. Images not opened at this review."
     },
     "state": "read in part",
-    "read_share": 0.923,
+    "read_share": 0.981,
     "cipher_words": 104,
-    "holes": 8,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
     "summary": "Escobedo has crossed with seventy or more men; Colonel Nuncio pursues him. Treviño has no horses or money and wants Charles unmasked. Deciphered at the time.",
-    "note": "Deciphered in 1878. The first sending (transcription_9922-51.txt) is used where the second has a slip."
+    "note": "Deciphered in 1878. The first sending (transcription_9922-51.txt) is used where the second has a slip. 96 of 104 cipher words by the key alone; 6 more stand at the same place in the decipherment of 1878 (issue #4889). Guerrero and setenta stay open."
    },
    {
     "doc": "9922-51",
@@ -301,12 +307,12 @@
      "note": "Read as sentences, translated: Charles is ready to help, the towns are not paid, funds are asked for. The Spanish runs on and agrees with the decipherment of 1878. 7 holes in 49 cipher words (7626, 413, 78, 17 and 193 open, stems without ending, Garza by a corrected number). Images not opened at this review."
     },
     "state": "read in part",
-    "read_share": 0.857,
+    "read_share": 0.939,
     "cipher_words": 49,
-    "holes": 7,
+    "holes": 3,
     "cipher_markup": "⟦⟧",
     "summary": "Charles is ready to help against the rebellion. The towns give no help because they are not paid, and Treviño asks for funds. Deciphered at the time, except the name Garza Ayala.",
-    "note": "Deciphered in 1878; the clerk left one word, here explained as Garza Ayala."
+    "note": "Deciphered in 1878; the clerk left one word, here explained as Garza Ayala. 42 of 49 cipher words by the key alone; 4 more stand at the same place in the decipherment of 1878 (issue #4889). Garza, algunos and auxilios stay open."
    }
   ]
  }
