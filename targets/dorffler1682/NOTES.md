@@ -4,6 +4,93 @@
 
 **Merged 10 Dec 2026 (the maintainer's decision):** `targets/dorffler1689/` (catalogue 1773: the despatches of 17 May 1689, 22 July 1689 and 14 February 1690) was merged into this folder, because both folders were deciphered with the same key, and one key gives one folder, one profile, one results record and one page. The folder name and the page slug stay `dorffler1682` (the earlier and larger set); `docs/dorffler1689.html` is now a moved-page stub pointing here. What moved: the 17 May 1689 transcription, decryption, reading and translation (under their dated names, alongside the 1682 ones), `p540/` and `v103p17/` unchanged, the blind verification (now part 2 of `VERIFY.md`), and the NOTES and profile, merged below. `key.tsv` and `key_corrections.tsv` were byte for byte the same in both folders and are kept once. The two `decode.py` differed only in the handling of gutter-clipped groups (`~`) and the file names; one `decode.py` now decodes both top-level despatches and reproduces both stored decryptions byte for byte (checked at the merge, as were the five subfolder decoders and `work/verify.py` scripts). Before the merge, this folder was classed read (373 of 385, 0.969) and `dorffler1689` read in part (290 of 311, 0.932).
 
+## Recount of seven passages with the clerk's line (30 Dec 2026)
+
+Proposed by Brice Dudout, with Claude agents. The maintainers' answer in issue #4889: a word counts as read when it is written over the cipher at the time. The tables and counts elsewhere in these notes are by the key and are left as they were. The clerk's words are taken from the records already in this repository: the folder's own notes, the CLERK sections of readers A and B (`work/blind/A.txt` and `B.txt` of each folder), and Mike German's transcription of the clerk's line (`research/dudout_dorffler1773/german2026/transcription/p5_lines.jsonl`, lines tagged G). Only image 468 was opened. These seven are not the seven passages of the table below.
+
+| Passage | Cipher words | By the key | With the clerk's words | Holes left |
+|---|---|---|---|---|
+| 14 Jan 1689 (`p418/`) | 38 | 35 (34 without the one-digit slip) | **37 (0.974)** | *leydet* |
+| 22 July 1689 (`p540/`) | 121 | 113 (105 without the one-digit slips) | **120 (0.992)** | *selbst* |
+| 25 May / 4 June 1697, D1 (`storren1697/`) | 41 | 38 | **39 (0.951)** | *gezweifelt*, *besten* |
+| 9 March 1685 (`v101p277/`) | 210 | 192 | **206 (0.981)** | end of *ledigen*, *schlecht*, *gerechnet*, *eine* |
+| 17 May 1689 (images 502, 503) | 140 | 127 | **139 (0.993)** | *bewacht* |
+| 25 March 1689 (`p468/`) | 143 | 124 | **143 (1.000)** | none |
+| 15 April 1689 (`p483/`) | 212 | 176 | **203 (0.958)** | *wurde*, *ihnen*, *Kayserlich*, *Churfürstlicher*, *abgenommen*, group 295 (three words), *zwar* |
+
+| Passage | Hole | The clerk's word over it | Where it is recorded |
+|---|---|---|---|
+| p418 | `35.8.18.2.3`, opening | *allhiesigen* | `p418/reading_1689-01-14.md`; German: "allhiesigen ChurBrandenburgischen Ministri" |
+| p418 | `9~`, *Span[he]im* | *Spanheim* | German: "hingegen seinen Abgesandten den Spanheim nicht" |
+| p418 | `10~`, *[le]ydet* | the two records differ: *leydet* in `p418/reading_1689-01-14.md`, *logiret* in German; kept as a hole | |
+| p540 | `123`, `117` | *wie*, *König* | German: "wie auch der König" |
+| p540 | *letxrn* | *letzten* | German: "gegen die beyden letzten ReichsTage" |
+| p540 | *minirte* | *Minister* | `p540/README.md` only (a word at seven of the eight holes); German has only "der Kayser:" there |
+| p540 | `31?` in the fold | *Hollsteinschen* | German: "conduite in der Hollsteinschen Sache" |
+| p540 | *tgctaten*, *gehodan* | *tractaten*, *gehoben* | German: "glucklich vollzogene tractaten ist gehoben worden" |
+| p540 | *zwischenst* | none | |
+| D1 | `233` | *gemelte drey* | `storren1697/README.md` |
+
+- **D1 hangs on one word.** 233 is *zwey* in the key and the clerk wrote *gemelte drey*; *drey* is 234, one digit away. If the clerk's word is not taken there, D1 stays at 38 of 41. Whether the clerk has words over *gezweifelt* and *besten* is not recorded here (images `R0003658_00030` and `00031`).
+- D5 has the clerk's *zur neuen* over `165.112.35.44.28`. That would give 33 of 37, still short, and it is not entered.
+
+### The four longer passages, hole by hole
+
+A word fills a hole only if the clerk wrote that word whole, in its place. Where there are three records (A, B, German), at least two must have it and none may have a different word. A paraphrase or an abbreviation leaves the hole. Endings and spelling are not compared.
+
+**9 March 1685 (`v101p277/`), 18 holes, 14 filled.** A, B and German all have the word at each of the 14.
+
+| Holes | The clerk's line |
+|---|---|
+| *gar*, *Methode* | "gar wohl die methode so anderer Potentaten" |
+| *verantworten*, *Spesen*, *wolte* | "auch nicht verantworten"; "vergeblichen spesen"; "verleiten wolte" |
+| *darauss*, *würde*, *rathsamsten* | "darauß erfolgende inconvenientien zu verhüten, würde ... rathsambsten sein" |
+| *Alliirten*, *Brandenburg*, *ein* | "mit seinen Alliirten, dem Churfürsten zu Brandenburg"; "ein Corpo von Acht" |
+| *bey*, *de*, *Printz* | "bey Königs Michaels"; "Mademoiselle de Bourbon"; "den Printz Jacobum" |
+| *schlecht* | hole: A "schliesse(?)", B "schlechts(?)", German "schlecht" |
+| *gerechnet* | hole: A "gereichend(?)", B "gereichen", German "gerechnet" |
+| *eine* | hole: A and B "keine", German "eine" |
+| end of *ledigen* | hole: the word begins on the facing page, and the records of this page do not have it |
+
+**17 May 1689, 13 holes, 12 filled.** There is one record only, German's.
+
+| Holes | The clerk's line |
+|---|---|
+| *gar*, *gemacht*, *genommen* | "man will gar"; "solle blind ge- macht"; "reiß auß genommen haben" |
+| *alter*, *Stelle*, *Senatores* | "sein alter diener"; "welche stelle vor"; "leüte und Senatores" |
+| *Verkauf*, *siebenzig*, *gethan* | "verkauff des Getraids"; "siebentzig tausendt gulden"; "gethan." |
+| *Revision*, *von*, *Landtagen* | "revision zu thun"; "die Königin von"; "auf den Landtägen" |
+| *bewacht* | hole: five dashes |
+
+**25 March 1689 (`p468/`), 19 holes, 19 filled.** A, B and German agree on 15: *Sarnowski, gehaltenen, gegen, Littausche, hielte, gäntzlich, einzugehen, an, König, endlich, succumbiren, müssen, succurriren, Geld, Vermögen*. At the other four they differ, and a model agent that knew the sense looked at image `R0003596_00468`, enlarged. No person has checked it.
+
+| Hole | Records | On the image |
+|---|---|---|
+| *schwer* | A "seiner seithen(?)", B and German "schwer" | "in die länge zu schwer fallen" |
+| *unter* | A "unter ihnen", B not read, German "unter seinen" | "wann die unter seinem" |
+| *Commendo* | A "commencirende", B "commen..", German "commens-" | "commendo", its last letter at the edge of the blot, then "stehende division" |
+| *untergedruckt* | A "unterdrucket(?)", B "mehrer gedruckt(?)", German "untergedruckt" | "das jus vetandi untergedruckt" |
+
+**15 April 1689 (`p483/`), 36 holes, 27 filled.**
+
+| Holes | The clerk's line |
+|---|---|
+| *solle* | A and B "solle", German "soll" |
+| *heftig*, *Landtagen* (R12), *auf*, *werden* | "hefftig wieder ihn"; "werden sie auf den Landtägen" (B: "werden?") |
+| *Favoriten*, *lassen*, *im* | "Die Favoriten des Hoffes laßen sich"; "im Felde" |
+| *Mittel*, *Untercantzlers*, *Inthronisation*, *bewerckstelligen* | "durch dieses Mittel, des verstorbenen Unter Cantzlers"; "die inthronisation ... zu bewerckstelligen" |
+| *von*, *Siradien*, *Cron*, *Schatzmeister*, *Zamoyski*, *Medicis* | "Ministri von"; "Siradien"; "der Cron Schatzmeister Zamoyskj, welchem von den Medicis" |
+| *langes*, *Leben*, *versprochen*, *Seite*, *fast* | "kein langes Leben versprochen wird, seine Seite halten, fast der eintzige" |
+| *conjunctim*, *Arme*, *subsidio*, *praevaliren* | "conjunctim unter die Arme gegriffen"; "geldt subsidio"; "praevaliren solte" |
+| *wurde* | hole: A not clear, B "werde", German "würde" |
+| *ihnen* | hole: A and B "ihnen", German "nun" |
+| *Kayserlich*, *Churfürstlicher* | holes: abbreviated, "Kayserl. und Churfürstl." |
+| *abgenommen* | hole: A "abzunehmen", B "abnehme", German "abgenommen" |
+| 295, in the key *E. K. Mt.*, three words | hole: the clerk has "und" |
+| *zwar* | hole: the clerk has "ob" |
+
+The bar for `p483/` is 202 of 212, so it passes by one word. It would fail if two of the 27 were refused; *solle* and *werden* are the weakest.
+
 ## The count (measured at the merge, 10 Dec 2026)
 
 Cipher words read, by the read-bar rules (strict count; clear words left out; one-digit slips inside a word against the surviving period key counted as read; a whole-word group one digit off counted as a hole). Each row was measured when its passage was reviewed, and rechecked at the merge: the cipher words of the subfolders from `work/words.txt` (holes are the words marked `?`, plus the whole-word groups that `verify.py` takes as slips: one on p386, two on p540), those of the two top-level passages from the reading files (words by whitespace less the clear bridges; holes are the bracketed words, less *n[a]hmens*, a one-digit slip). Groups: the transcriptions with the `{}` bridges removed and split on the dots (`docs/_check_profile.py --measure` on that form).
