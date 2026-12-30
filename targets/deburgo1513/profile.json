@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://www.archivinformationssystem.at/detail.aspx?ID=4622394",
     "image_quality": "fair",
-    "notes": "Blind copy by Brice Dudout's agent (27 Dec 2026); image-verified against AIS scan 16 (SIZE=200) using the archival key sheet 44-4-89 fol. 385r (29 Dec 2026), with every difference logged in transcription/32-2-6_view16_diff.tsv. No person has checked the images."
+    "notes": "Blind copy by Brice Dudout's agent (27 Dec 2026); reconciled against AIS scan 16 (SIZE=200) with fol. 385r open (29 Dec 2026, 43 diff rows in transcription/32-2-6_view16_diff.tsv), plus a second keyless blind copy (transcription/32-2-6_view16_blind2.txt). Conservative primary count uses only words strictly unchanged from the 27 Dec blind copy (69/102). No person has checked the images."
    }
   },
   {
@@ -182,11 +182,20 @@
   },
   {
    "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out Test 2 (32-2-6 view 15 unmodified 27 Dec blind copy) with key_fol385r.tsv: 0.8069 on 725 decoded letters, best of 200 shuffled keys 0.5974 (margin +0.2095). Fail (below both 0.85 bar and +0.30 margin).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
    "kind": "reading",
    "technique": [
     "key matching"
    ],
-   "what": "Applied key_fol385r.tsv to 32-2-6 view 16 (95/102 = 93.1% strict exact; 97/102 = 95.1% with two 1-letter scribe/key-table marks; 100/102 = 98.0% with all 5 marks), logging every difference from Brice Dudout's 27 Dec 2026 blind copy in transcription/32-2-6_view16_diff.tsv.",
+   "what": "Applied key_fol385r.tsv to 32-2-6 view 16: 69/102 (67.6%) strictly unchanged from the 27 Dec blind copy and unmarked (78/102 = 76.5% accepting verbatim ?(...) shape descriptions; 95/102 = 93.1% in the key-open reconciled copy), logging all 43 diff rows in transcription/32-2-6_view16_diff.tsv and adding a fresh keyless blind second copy in transcription/32-2-6_view16_blind2.txt.",
    "result": "worked"
   },
   {
@@ -202,10 +211,10 @@
  "outcome": {
   "provenance": "contributed",
   "class": "read in part",
-  "fraction_read": 0.9314,
+  "fraction_read": 0.6765,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "scripts/count.py over reading_32-2-6_view16.md: 95/102 strict exact cipher words (every bracketed/mended word and [..] counted as a hole; 97/102 = 95.1% with two 1-letter marks, 100/102 = 98.0% with all 5 marks).",
+  "fraction_read_source": "scripts/count.py: 69/102 (67.6%) cipher words strictly unchanged from Brice Dudout's 27 Dec 2026 blind copy and unmarked (33 holes: 7 strict holes + 26 words with diffs in 32-2-6_view16_diff.tsv). Accepting verbatim ?(...) blind descriptions gives 78/102 (76.5%); the key-open reconciled copy 32-2-6_view16_fol385r.txt gives 95/102 (93.1%, 7 strict holes).",
   "key": "recovered",
   "key_file": "key_fol385r.tsv",
   "method": "read after matching with key from external sources",
@@ -278,6 +287,11 @@
   ],
   "gaps": [
    {
+    "item": "32-2-6 view 16, 26 unmarked words differing from the 27 Dec 2026 blind copy (9 verbatim ?(...) descriptions + 17 relabellings/splits)",
+    "blocker": "illegible",
+    "detail": "Fine pairs (c/C:, x/Xlo, three/threeplus, ob/ib, sl/beta, qo/q=) were not reliably separated blind on the SIZE=200 scan (confirmed by transcription/32-2-6_view16_blind2.txt); higher-resolution scans and a trained visual-exemplar blind copy would settle them."
+   },
+   {
     "item": "32-2-6 view 16, L1 [..]n[..]dia and L5 ce[..]tmoolomeo",
     "blocker": "illegible",
     "detail": "Horizontal fold crease (L1) and faded ink (L5); higher-resolution or raking-light imaging of the original leaf needed."
@@ -313,11 +327,11 @@
     "decryption": "decryption_fol385r.txt",
     "reading": "reading_32-2-6_view16.md",
     "translation": "translation_32-2-6_view16.md",
-    "read_share": 0.9314,
+    "read_share": 0.6765,
     "cipher_words": 102,
-    "holes": 7,
+    "holes": 33,
     "summary": "Andrea de Burgo reports to Maximilian I that after August pay for the army besieging Crema was raised, opponents tried to derail the expedition and a secret parley with Venetian commander Renzo da Ceri failed over distrust of imperial intentions, before Paulus de Laude's letters steadied affairs against Milanese 'evil spirits'.",
-    "note": "95 of 102 cipher words exact from key_fol385r.tsv (93.1% strict, 7 strict holes; 97 of 102 = 95.1% with two 1-letter marks; 100 of 102 = 98.0% with all 5 marks); 368 of 376 cipher tokens mapped (97.9%); docs/_validate.py pass (z=7.9/6.7)."
+    "note": "Conservative primary figure: 69 of 102 cipher words (67.6%, 33 holes) strictly unchanged from Brice Dudout's 27 Dec 2026 blind copy and unmarked; 78 of 102 (76.5%) accepting verbatim ?(...) blind descriptions; 95 of 102 (93.1%, 7 strict holes) in the key-open reconciled copy 32-2-6_view16_fol385r.txt (368/376 tokens mapped, 97.9%; docs/_validate.py pass z=7.9/6.7)."
    },
    {
     "doc": "29-3-19",
@@ -329,6 +343,6 @@
     "note": "Brice Dudout's 27 Dec 2026 blind copy and consonant-level decode preserved unchanged; word proposals in draft_words.md, none graded sure."
    }
   ],
-  "notes": "Archival syllabary key HHStA RK Maximiliana 44-4-89 fol. 385r (key_fol385r.tsv) applied to 32-2-6 view 16: 95/102 strict exact cipher words (93.1%; 97/102 = 95.1% with two 1-letter marks; 100/102 = 98.0% with all 5 marks), docs/_validate.py pass (z=7.9 random, z=6.7 shuffled refit, 0.0% polyphony), and docs/_replay.py --check pass (0 silent, 0 dropped, 0.0% unmarked). All 27 frozen files of Brice Dudout's MANIFEST.sha256 remain byte-identical; 29-3-19 stays decoded, not read."
+  "notes": "Archival syllabary key HHStA RK Maximiliana 44-4-89 fol. 385r (key_fol385r.tsv) applied to 32-2-6 view 16: conservative primary count 69/102 (67.6%, 33 holes) strictly unchanged from the 27 Dec blind copy and unmarked (78/102 = 76.5% accepting verbatim ?(...) blind descriptions; 95/102 = 93.1% in the key-open reconciled copy 32-2-6_view16_fol385r.txt); docs/_validate.py pass (z=7.9 random, z=6.7 shuffled refit, 0.0% polyphony), docs/_replay.py --check pass (0 silent, 0 dropped, 0.0% unmarked). Held-out Test 1 passes (0.9199); Held-out Test 2 fails (0.8069 < 0.85, margin +0.2095 < 0.30). All 27 frozen files of Brice Dudout's MANIFEST.sha256 remain byte-identical; 29-3-19 stays decoded, not read."
  }
 }
