@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "charles1922b",
+ "title": "\"Charles\" to Félix Díaz, 10 November 1922: names in the homophonic number table of \"Carlos\" (CEHM-Carso DCXXI.7.660.2)",
+ "documents": [
+  {
+   "id": "DCXXI.7.660.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.660.2",
+   "date": "10 November 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "\"Charles\" -> \"Muy querido amigo\" [Félix Díaz]",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "Pencil names in the left margin of page 3 in a period hand give every cipher word."
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": true,
+    "file": "words_DCXXI.7.660.2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/660/2/DCXXI.7.660.2.0003.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription, made before his groups were opened; 88 numbers, all 88 agree with his file."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "summary": "Names in two-figure numbers of the carlos1924 table, several numbers per letter (the last figure mostly tells the letter), with $ = rr and % = ll.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "George Lasry, The WWI Cipher Repository, message 15937, December 2026; given in his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b). Used only for the comparison, after our transcription and decryption. The margin of page 3 carries a period pencil decipherment of every cipher word."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "published reading",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Daniel Bourdeau set the task (targets from George Lasry's file, read with keys the repository holds; named targets/charles1922 as the key). No person checked the transcription or the reading.",
+  "tools": [
+   "decode.py",
+   "compare.py",
+   "PIL crops"
+  ],
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5), a subagent of the session"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Scans 0001-0003 of DCXXI.7.660.2 fetched by curl from the CEHM visor until 404, 2 s apart; cipher only on page 3.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "88 numbers in 9 cipher words transcribed from page 3 at 1-4x, before his groups were opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The table of targets/charles1922 (named in the task) applied: 24 of 88 numbers have a value and none gives the glossed names.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "automated search (unspecified)"
+   ],
+   "what": "Every key file in targets/ and research/ searched for the margin values (Ernesto Zorrilla): only targets/carlos1924 fits all 11; applied with its beling/ additions, 87 of 88 numbers give the margin names.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Comparison with George Lasry's 88 groups (compare.py): 87 agree, 1 his only (28 = p, also given by the margin); no transcription difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Spanish set in the clear sentences and translated (reading.md).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "method": "read from existing decipherment",
+  "method_basis": "George Lasry read this letter first (Dec 2026). Here it is re-read from our own transcription with the table of targets/carlos1924, held before his file arrived (the charles1922 table named for it does not fit); his groups were used only for the comparison.",
+  "contribution": [
+   "transcription"
+  ],
+  "key": "recovered",
+  "fraction_read": 0.889,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt column K and reading.md: 8 of 9 cipher words; word 04 has 28, which no held key gives (margin and his file: p)",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "grades": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "independent verification",
+   "key confirms"
+  ],
+  "first_break": false,
+  "notes": "The key is carlos1924's, not charles1922's. No write-up: read by others first.",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12",
+    "note": "First modern reading of these letters, on The WWI Cipher Repository, with his transcription, groups and translation.",
+    "source": "WWI Cipher Repository; his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b)",
+    "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "The carlos1924 table, rebuilt from the period notes, with Claude agents (targets/carlos1924)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-29",
+    "note": "Values added to the carlos1924 table (98 = h used here), targets/carlos1924/beling."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1922",
+    "note": "The pencil names in the margin of page 3; the carlos1924 table was rebuilt from period notes of the same kind."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.7.660.2",
+    "label": "DCXXI.7.660.2, 10 November 1922",
+    "reading_review": {
+     "grade": "A",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Every cipher word a name or place that fits its sentence; one hole (28 in Don Pablo); the margin agrees."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.889,
+    "cipher_words": 9,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Charles urges Díaz not to return without a strong army and money; recommends Ernesto Zorrilla; letters to go to his address in San Antonio; Don Pablo has erred, misled by G. Pous; scorn for Lic. de la Hoz, the \"sole representative\"; greetings from Pablo González the railwayman; praise of Eduardo del Moral.",
+    "note": "Read by the short-text floor: 1 hole in 9 cipher words.",
+    "floor_used": true
+   }
+  ]
+ }
+}
