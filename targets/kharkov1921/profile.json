@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "target": "kharkov1921",
+  "title": "Polish CAW reception of catalogue 9594 and catalogue 9593 (prior key and American readings by George Lasry), fuller collated text of 9594, and Polish companions 657_1_p117 and 10644",
+  "documents": [
+    {
+      "id": "9594",
+      "country": "Soviet Russia",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Radio heading, inline clear punctuation marks (tczk, zpt, skoba) and station sign-off in clear; no decipherment or gloss on the sheets."
+      },
+      "read": "read in part",
+      "date": "1921-11-13 / 1921-11-14",
+      "year": 1921,
+      "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.657, part 1, PDF pp. 47-50 (folios 46-49, V/460-VII/460) collated with US NARA RG 59, M316 roll 47, frames 0185-0190 (NAID 604709981, catalogue 12703/12704)",
+      "route": "Kharkov (Armed Forces of Ukraine and Crimea, no. 3988) to Moscow, Orel, Rostov, Smolensk (US header f0185) and Sevastopol, Moscow, Smolensk (Polish header p. 47); intercepted by Polish station (Sierż. Snarski, 14 Nov 1921) and US monitoring (dated 15 Nov 1921 from Nikolaev)",
+      "places": {
+        "from": "Kharkov",
+        "to": "Moscow, Orel, Rostov, Smolensk, Sevastopol"
+      },
+      "pages": 10,
+      "length": {
+        "tokens": 597,
+        "distinct": 578,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/9594/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=47 ; https://catalog.archives.gov/id/604709981",
+        "image_quality": "good",
+        "notes": "Collated from blind two-pass native-scan transcriptions of Polish Witness A (CAW 657/1 pp. 47-50, 316 groups) and American Witness B (NARA M316 r47 frames 0185-0190 across all carbon impressions, 598 groups); every collated group taken strictly from A or B (collation.tsv)."
+      }
+    },
+    {
+      "id": "657_1_p117",
+      "country": "Soviet Russia",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "partial": true,
+        "source": "On the second partial reception (PDF p. 119), the Polish Cipher Bureau solved in pencil only the 28-group four-figure address header ('нач оперупр шта к в о копия ком кор 1 , нач дивам 1 чер. каз. и 4 5 стрелк.'); the 219-group six-figure body carries no gloss on either copy."
+      },
+      "read": "not read",
+      "date": "1921-11-12",
+      "year": 1921,
+      "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.657, part 1, PDF pp. 117-118 (folios 114-115, Lwów no. 581, Kprl. Szenajch), with partial second reception on PDF pp. 119-120 (folios 116-117, 2nd Army Field Radio Station No. 28, no. 991, Plut. Andrejewski)",
+      "route": "24th Rifle Division Staff via RAK (Kiev, no. 774/795) to Chief of Operations Directorate, Staff Kharkov Military District (copies to 1st Corps, 1st Chervonoe Cossack Division, and 45th Rifle Division); received at Lwów and 2nd Army Field Radio Station No. 28",
+      "places": {
+        "from": "Kiev",
+        "to": "Kharkov"
+      },
+      "pages": 4,
+      "length": {
+        "tokens": 219,
+        "distinct": 217,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/657_1_p117/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=117",
+        "image_quality": "fair",
+        "notes": "Blind two-pass transcription of the 219 six-figure body groups on Copy 1 (pp. 117-118), collated against Copy 2 (pp. 119-120, texts/657_1_p117/copy2_p119.txt), incorporating one 3x native RGB scan correction at g113 (618978, broken top stem dot of Szenajch's 6)."
+      }
+    },
+    {
+      "id": "9593",
+      "country": "Soviet Russia",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Radio heading, two inline clear punctuation marks (toczka, zpt) and station sign-off in clear; no decipherment or gloss on the sheets."
+      },
+      "read": "read in part",
+      "date": "1921-11-12 / 1921-11-13",
+      "year": 1921,
+      "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.657, part 1, PDF pp. 46-47 (folios 45-46, IV/460, W 129) collated with US NARA RG 59, M316 roll 47, frame 0191 (NAID 604709981, carbons 0192-0193)",
+      "route": "Kharkov (Chief of Staff of Ukrainian Forces, no. 1155 secret) to Sevastopol (and relay Nikolaev/Moscow/Kiev); intercepted by Polish station (St. szer. Sokołowski, 14 Nov 1921) and US monitoring (16 Nov 1921)",
+      "places": {
+        "from": "Kharkov",
+        "to": "Sevastopol"
+      },
+      "pages": 3,
+      "length": {
+        "tokens": 101,
+        "distinct": 101,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/9593/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=46 ; https://catalog.archives.gov/id/604709981",
+        "image_quality": "good",
+        "notes": "Collated from blind two-pass native-scan transcriptions of Polish Witness A (CAW 657/1 pp. 46-47, 71 groups, including blind RGB foxing fix g19=276936) and American Witness B (NARA M316 r47 frame 0191, 101 groups); every collated group taken strictly from A or B (collation.tsv)."
+      }
+    },
+    {
+      "id": "10644",
+      "country": "Soviet Russia",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Radio heading and station sign-off in clear; no decipherment or gloss on the sheets."
+      },
+      "read": "not read",
+      "date": "1921-11-15",
+      "year": 1921,
+      "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.657, part 1, PDF pp. 43-44 (folios 42-43, XIV/460, no. 1100/cb)",
+      "route": "RAK (Kiev) to HG, no. 1100/cb (relaying 24th Rifle Division operational summary no. 1676/op); received by Polish monitoring station (Sierż. Herbst / Plut. J. Kubicki, 15 November 1921)",
+      "places": {
+        "from": "Kiev",
+        "to": "unknown"
+      },
+      "pages": 2,
+      "length": {
+        "tokens": 91,
+        "distinct": 90,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/10644/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=43",
+        "image_quality": "good",
+        "notes": "Blind two-pass transcription of all 91 cipher groups across both PDF p. 43 (13 groups) and PDF p. 44 (78 groups); zero post-key edits."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "George Lasry published the full 29-row sliding-strip key and read both 9594 and 9593 from the American NARA M316 roll 47 intercepts before us (December 2026, ww1ciphers.com/m/9896, /m/9897, /m/9900): two-figure numbers transmitted in six-figure groups, with a 29-number strip under the 29-letter Russian alphabet shifted by 29 disjoint row-opening markers (10 base markers also found by Tarruck Wheeler on catalogue 12236, plus 19 markers independently verified here on the Polish sheets) and 2-figure group-filler nulls before inline clear punctuation.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 62,
+    "key_order": "random",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 8
+    },
+    "digit_groups": {
+      "width": "6",
+      "separation": "spaces"
+    },
+    "sibling_key": "Full 29-row key published first by George Lasry (ww1ciphers.com/m/9896, /m/9897, /m/9900); our independent recovery on the Polish sheets started from Tarruck Wheeler's 29-number strip, 26 alphabet values, and first 10 row markers on catalogue 12236 (rak1921no98, issue #4516).",
+    "notes": "Each row marker opens a run at exact shift row r in 0..28, allowing +1, -1, and arbitrary jumps (nominal runs of 6, 7, 8, or 9 letters per telegram). With the longer collated text, previously weak markers 61 (row 12) and 04 (row 14) are newly fixed (4 full + 1 partial, and 3 full + 1 stub); row marker 35 (row 13, 2 full clean runs + 1 partial) and alphabet places ф (place 19) and щ (place 24) (2 exact words each) remain weak."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "after reading",
+      "used": true,
+      "where": "George Lasry published the full 29-row key and readings of both telegrams from the American NARA M316 roll 47 frames 0185-0189 and 0191 in December 2026 (ww1ciphers.com/m/9896, /m/9897, /m/9900); Mark Vladimir Prizmic published a partial reading of frame 0185 on 28 December 2026 (doi:10.5281/zenodo.25707517). Used only after our own reading was finished, for the signature division of 9593 and two names in 9594. Companions 657_1_p117 and 10644 have no known prior reading and no American copies in M316 rolls 46-47; undigitized RGVA and UK TNA HW 12 files could not be checked."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "sibling key",
+    "human_role": "Craig Vander Galien directed the AI workflow. No person has checked the figures or the readings.",
+    "models": [
+      "Google Gemini (blind native-scan transcriptions, training-set key extension, sealed holdout tests, internal blind review, and packaging)",
+      "Anthropic Claude (task orchestration)"
+    ],
+    "tools": [
+      "Python, Pillow",
+      "replay.py, controls.py, ru_validate.py"
+    ],
+    "sessions": 4,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-30"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Transcribed all four November 1921 six-figure telegrams in two blind passes from native scans of CAW I.301.8.657/1 and sealed the final third of each telegram before testing any key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "sibling key",
+      "what": "Screened the training slices against known 1920-1922 Soviet keys; membership in Tarruck Wheeler's 29-number strip from catalogue 12236 (issue #4516) exceeded 75% across all four telegrams once single-digit reception offsets were aligned by strip membership alone.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "solver",
+      "what": "Established opener-marker semantics on the 10 base markers and recovered the remaining 19 row markers (rows 7..25) and three open alphabet places (19=ф, 24=щ, 25=ю) strictly from the training two-thirds.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "control",
+      "what": "Evaluated the frozen 29-row key once on the sealed final thirds against 1,000 random keys and 1,000 shuffled-pair controls: 0/1,000 controls beat the key on any telegram (controls.py: holdout random-key z = +14.63 on 9594, +6.09 on 657_1_p117, +7.19 on 9593, +6.84 on 10644).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Internal second-model blind figure transcription, clean-room key rebuild on the training two-thirds, audit of supporting run counts (flagging 61, 35, 04, ф, and щ as weak), re-inspection of all 43 gaps of 9594 on the native scans (gaps.tsv), and whole-text validation via docs/_validate.py (1,702 tokens, 29 types, score -3.411, random-key z 11.9, shuffled-refit z 47.0, verdict pass; negative control -4.915, fail).",
+      "result": "worked",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "transcription",
+      "what": "Fetched NARA M316 roll 47 frames 0185-0191, read them blind twice across all carbon impressions before collation, collated group by group with Polish CAW 657/1 receptions (collation.tsv: 597 groups for 9594, 101 for 9593), recomputed strict counts on Polish-alone, American-alone, and collated bases, re-examined weak rows (61 and 04 newly fixed; 35, ф, щ still weak), adopted and credited George Lasry's 9593 signature division, and verified zero American copies of 657_1_p117 or 10644 across all 2,880 frames of M316 rolls 46-47.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read after matching with key from external sources",
+    "method_basis": "George Lasry read both 9594 and 9593 from the American NARA M316 roll 47 intercepts and published the full 29-row key before us (ww1ciphers.com/m/9896, /m/9897, /m/9900); independently, we matched Tarruck Wheeler's 29-number strip and 10 row markers from catalogue 12236 (rak1921no98, issue #4516) to four November 1921 radiograms in CAW I.301.8.657/1, recovered the remaining 19 row markers and three letters on the Polish training two-thirds, and collated the Polish and American receptions.",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "key_evidence": "Full 29-row key published first by George Lasry (ww1ciphers.com/m/9896, /m/9897, /m/9900); base 29-number strip, 26 letters, and 10 row markers independently recovered by Tarruck Wheeler on December 1921 catalogue 12236 (https://github.com/dbourdeau/cyphersolver/issues/4516); our independent 19-row recovery on the Polish training two-thirds passes zero-exposure sealed final-third holdouts and zero-exposure American-only extensions (9594 head z=+14.00, tail z=+16.93; 9593 tail z=+8.36) at 0/1,000 random keys and docs/_validate.py shuffled-refit validation at z = 70.0 (2,514 tokens).",
+    "contribution": [
+      "transcription",
+      "catalogue correction"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.773649,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "words.tsv and replay.py count 229 strict exact words out of 296 (67 holes, 77.36%) across the two collated telegrams above 60%: 9594 (198/253 = 78.26%; Polish alone 93/136 = 68.38%, American alone 180/253 = 71.15% blind / 183/253 = 72.33% 3x-zoom; fuller than Lasry's 183/227 in one passage and several words) and 9593 (31/43 = 72.09%; Polish alone 15/28 = 53.57%, American alone 28/43 = 65.12%; not fuller than Lasry's ~32 clean words, adding the Polish reception only). Polish-only companions 657_1_p117 (50/97 = 51.55%) and 10644 (10/38 = 26.32%) remain decoded, not read and are excluded from the reading total.",
+    "gaps": [
+      {
+        "item": "Catalogue 9594 (collated, 55 holes) and catalogue 9593 (collated, 12 holes) damaged by reception dropouts, typed dots, 3+3 splits, duplicated line, or shared wireless/encipherment slips",
+        "blocker": "illegible",
+        "detail": "Every hole audited in gaps.tsv (67 rows total across 9594 and 9593); verified across all surviving Polish Hughes-tape and NARA carbon impressions."
+      },
+      {
+        "item": "Catalogue 9594, unverified micro-toponym Княжев (g418..g420)",
+        "blocker": "needs-physical-access",
+        "detail": "One word whose sharp identical figures on both receptions decode to Княжев (~35 versts north of Lugansk), kept uncounted pending a period 3-verst military-topographic sheet."
+      },
+      {
+        "item": "Polish-only companions 657_1_p117 (50/97) and catalogue 10644 (10/38) below the 60% read floor",
+        "blocker": "illegible",
+        "detail": "Heavy radio interference (QRM) and damaged groups keep both under 60% (decoded, not read); exhaustive check of all 2,880 frames of NARA M316 rolls 46-47 found zero American copies."
+      },
+      {
+        "item": "Weak row marker 35 (row 13) and weak alphabet places ф (place 19) and щ (place 24)",
+        "blocker": "no-key-material",
+        "detail": "Row marker 35 has 2 full clean runs + 1 partial (<3 full clean runs, confirmed in Lasry's published key); ф and щ remain on 2 exact words each with zero new clean runs in the American sections; markers 61 and 04 are newly fixed."
+      }
+    ],
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-30",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 2514,
+      "types": 29,
+      "tokens_per_type": 86.69,
+      "score": -3.193,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.385,
+          "sd": 0.271,
+          "max": -5.641,
+          "z": 11.8,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.89,
+          "sd": 0.024,
+          "max": -4.864,
+          "z": 70.0,
+          "p": 0.1429
+        }
+      },
+      "power": -4.307,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -3.193; polyphony 0.0; 77 unread tokens left out; annealer on real text from random keys reached -4.307; negative --control run scored -4.896 (underdetermined)"
+    },
+    "credits": [
+      {
+        "who": "lasry",
+        "role": "prior solution",
+        "date": "2026-12",
+        "source": "https://ww1ciphers.com/m/9896",
+        "covers": "full 29-row key, 9594 (M316 r47 f0185-0189), and 9593 (M316 r47 f0191)",
+        "note": "Published the full 29-row key and readings of both telegrams from NARA M316 roll 47 frames 0185-0189 and 0191 (ww1ciphers.com/m/9896, /m/9897, /m/9900); also supplies the 9593 signature division (наштаукркрыма Сологуб, военком Шле[…]) and 9594 Наштаорво / Пет[р]енко adopted here."
+      },
+      {
+        "who": "prizmic",
+        "role": "prior solution",
+        "date": "2026-12-28",
+        "source": "https://doi.org/10.5281/zenodo.25707517",
+        "covers": "9594 (partial, M316 r47 f0185)",
+        "note": "Published a partial reading of NARA M316 roll 47 frame 0185 on 28 December 2026."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "key or decipherment used",
+        "date": "2026-12-27",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/4516",
+        "note": "Discovered the sliding-strip cipher system, the 29-number strip, 26 alphabet values, and the first ten row markers on catalogue 12236 (rak1921no98), with Claude (Anthropic)."
+      },
+      {
+        "who": "caw-wbh",
+        "role": "transcription",
+        "source": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=47",
+        "note": "Polish radio monitoring stations that intercepted and recorded the four November 1921 radiograms preserved in CAW-WBH I.301.8.657/1."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "identification",
+        "source": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=119",
+        "note": "Contemporary pencil decipherment of the 28-group four-figure address header on I.301.8.657/1 PDF p. 119."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-23",
+        "note": "Catalogue entries 9594, 9593, 10644, 12703, and 12704, and archival attachment of I.301.8.657/1 PDF pp. 117-120 (RAK no. 774/795) to 9594."
+      },
+      {
+        "who": "vandergalien",
+        "role": "transcription",
+        "date": "2026-12-30",
+        "note": "Polish reception of 9594 and 9593 from CAW-WBH I.301.8.657/1 collated with blind readings of NARA RG 59 M316 roll 47 frames 0185-0191 (fuller collated text of 9594; Polish reception only added for 9593), independent 19-row key verification on the Polish training two-thirds, and decoding of Polish-only companions 657_1_p117 and 10644."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "9594",
+        "label": "Catalogue 9594 (collated A+B) · CAW I.301.8.657/1 pp. 47-50 & NARA M316 r47 f0185-0190 (cat. 12703/12704) · 1921-11-13/14",
+        "state": "read in part",
+        "transcription": "texts/9594/transcription.txt",
+        "decryption": "texts/9594/decryption.txt",
+        "reading": "texts/9594/reading.md",
+        "translation": "texts/9594/translation_en.md",
+        "clear_markup": "⟨⟩",
+        "language": "ru",
+        "cipher_words": 253,
+        "holes": 55,
+        "read_share": 0.782609,
+        "summary": "Full collated Armed Forces of Ukraine and Crimea operational summary no. 3988 (13 November 1921, 16:45, as of 18:00): Kiev district wire outage; Kharkov district engagements against Ivanov's band near Pokrovka and Alferovo (55 sabres), Pogorelov's band at Novolyubovka near Liman (Red Hussar Brigade, 14 sabred and 29 horses taken), Fedorov's band north of Lugansk (Don Division cavalry, 6 sabred, continuing search around Stanitsa Luganskaya); Slavyansk report of Ataman Donchenko's defection back to the bandits during the 8 November fight near Shandryholove and zero reports on Petrenko's band; conclusions noting Ivanov's band in Krivoi Rog district; signed by Chief of Operations Directorate Ma...rov and for the Military Commissar Sokolov."
+      },
+      {
+        "doc": "657_1_p117",
+        "label": "RAK no. 774/795 (attached to 9594) · CAW I.301.8.657/1 PDF pp. 117-118 (witness pp. 119-120) · 1921-11-12",
+        "state": "decoded, not read",
+        "transcription": "texts/657_1_p117/transcription.txt",
+        "decryption": "texts/657_1_p117/decryption.txt",
+        "reading": "texts/657_1_p117/reading.md",
+        "translation": "texts/657_1_p117/translation_en.md",
+        "clear_markup": "⟨⟩",
+        "language": "ru",
+        "cipher_words": 97,
+        "holes": 47,
+        "read_share": 0.515464,
+        "summary": "24th Rifle Division operational summary as of 21:00 (citing report no. 1649/op) addressed to Kharkov Military District Staff: no reports from the 70th and 71st Brigades for lack of communications; in the 72nd Brigade sector, capture of a bandit ringleader at a village assembly in Bubnovka (4-7 versts north-east of Ladyzhino).",
+        "note": "Under 60% strict exact words (50 of 97); marked decoded, not read and excluded from the reading total."
+      },
+      {
+        "doc": "9593",
+        "label": "Catalogue 9593 (collated A+B) · CAW I.301.8.657/1 pp. 46-47 & NARA M316 r47 f0191 · 1921-11-12/13",
+        "state": "read in part",
+        "transcription": "texts/9593/transcription.txt",
+        "decryption": "texts/9593/decryption.txt",
+        "reading": "texts/9593/reading.md",
+        "translation": "texts/9593/translation_en.md",
+        "clear_markup": "⟨⟩",
+        "language": "ru",
+        "cipher_words": 43,
+        "holes": 12,
+        "read_share": 0.72093,
+        "summary": "Collated Kharkov to Sevastopol service radiogram (W 129, no. 1155 secret, 12-13 November 1921; Polish reception added here, text not fuller than Lasry's) stating that wire communications are damaged, requesting operational and intelligence reports by radio, asking why yesterday's evening and today's morning reports were not sent by radio, and signed by Chief of Staff of Armed Forces of Ukraine and Crimea Sollogub and Military Commissar Shlei... (signature division credited to George Lasry)."
+      },
+      {
+        "doc": "10644",
+        "label": "Catalogue 10644 · RAK to HG, no. 1100/cb · CAW I.301.8.657/1 PDF pp. 43-44 · 1921-11-15",
+        "state": "decoded, not read",
+        "transcription": "texts/10644/transcription.txt",
+        "decryption": "texts/10644/decryption.txt",
+        "reading": "texts/10644/reading.md",
+        "translation": "texts/10644/translation_en.md",
+        "clear_markup": "⟨⟩",
+        "language": "ru",
+        "cipher_words": 38,
+        "holes": 28,
+        "read_share": 0.263158,
+        "summary": "Kiev relay (no. 1100/cb, 15 November 1921) of 24th Rifle Division operational summary no. 1676/op: no reports received from the 70th and 71st Brigades; positions of the 72nd Brigade quiet.",
+        "note": "Under 60% strict exact words (10 of 38); marked decoded, not read and excluded from the reading total."
+      }
+    ]
+  }
+}
