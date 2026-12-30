@@ -56,6 +56,11 @@ No proposal: 3', 4', 6' (*qa-...*), 7' (*kupītu*; CAD K also doubts this pair),
 
 A test of sound alone (`scripts/k8668_sound_test.py`: does any sign on the left have a reading that begins the word on the right?) fits 5 of 11 rows. Shuffling the words among the rows gives 3.5 on average and does as well 21% of the time, so sound is not shown to be the rule. The sign readings are learnt from eBL's own lines and contain some noise. The proposals were made with the answers in view. Not opened: Langdon, *RA* 28, 140; Landsberger, *MSL* 8/2, 136; Weidner, *BE* D 1.
 
+### Photographs of eBL's "Uncertain" and "Fake" tablets (30 Dec 2026)
+
+Of 1,256 tablets, 839 have a photograph; 722 were looked at on contact sheets, mostly at about 240 pixels wide, and 117 are still to be fetched. **No non-cuneiform script or unusual sign system was seen.** Nearly all are Nineveh chips of 1 to 3 cm with a few cuneiform signs, or with none. This was a check for odd scripts only: at this size an unusual text in ordinary cuneiform signs would not show.
+Looked at larger: HS 316 and HS 429 (recorded forgeries; HS 429 is discussed in *NABU* 2003-84), K.14780 ("split stylus" wedges), K.14965 (bowl with a capacity mark), K.21176, K.21207 ("Odd signs"; worn ordinary cuneiform), K.21784, K.22196 (clay nail), K.22308, HS 1421, 1879,0708.161 (seal impression). None is a lead.
+
 ## Looked at and left out
 
 | Item | Reason |
@@ -86,6 +91,6 @@ A test of sound alone (`scripts/k8668_sound_test.py`: does any sign on the left 
 - **ORACC**: its server and build server send an incomplete certificate chain, so the connection cannot be verified. Verification was not switched off.
 - **British Museum collection search**: bot check (needs Chrome). Freie Universität Berlin repository: connection reset. Google Books: no usable answer.
 - **Print not opened**: Pearce, *Cuneiform Cryptography* (1982); Zand 2009; Krecher 1992; Krebernik 1984 and 1998; Rutz 2013; Bartelmus 2016; Ambos 2004; Pearce 1996 (*JAOS* 116) and SpTU 4, 218 (number tables). Any of these could change a status above.
-- eBL genres "Fake" (109) and "Uncertain" (1,140) were listed, not opened one by one.
+- eBL genres "Fake" and "Uncertain": 117 photographs not yet looked at; 417 tablets have no photograph.
 
 Request rate: eBL's robots.txt asks for 10 seconds between requests and CDLI's for 60. Early requests in this sweep were faster (about 2 seconds apart on eBL) until the files were read.
