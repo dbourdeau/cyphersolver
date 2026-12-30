@@ -156,10 +156,10 @@
   "verification": [
    "independent clear copy"
   ],
-  "fraction_read": 0.71,
+  "fraction_read": 0.986,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --count: 49 of 69 cipher words from the key, each value supported at another place. With the clear copy at the same place 68 of 69.",
+  "fraction_read_source": "decode.py --count: 68 of 69 cipher words by the key or by the clear copy of the same letter at the same place. By the key alone, each value supported at another place, 49 of 69 (71.0%).",
   "validation": {
    "date": "2026-12-30",
    "verdict": "not applicable",
@@ -210,9 +210,9 @@
   ],
   "texts": [
    {
-    "doc": "f558",
+    "doc": "f558", "reading_review": {"grade": "A", "by": "PR review of #5356 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole leaf in Spanish beside the clear copy: a coherent letter up to the place where it breaks off. 68 of 69 cipher words with the clear copy, 49 of 69 by the key alone."},
     "label": "Letter to a cardinal, f. 558r-v, about 1677",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -221,11 +221,11 @@
     "reading_section": "## F. 558r-v",
     "translation": "translation.md",
     "cipher_words": 69,
-    "holes": 20,
-    "read_share": 0.71,
+    "holes": 1,
+    "read_share": 0.986,
     "floor_used": false,
     "summary": "The King will answer the Prior of the Escorial once Don Juan has come. The Nuncio brings a memorial on the immunity of the Church; the writer calls it the friars' fear and passes it to the Duke of Medina.",
-    "note": "Count by the key alone. With the clear copy of the time at the same place 68 of 69 words."
+    "note": "Counted with the clear copy of the same letter at the same place. By the key alone 49 of 69 words."
    }
   ]
  }

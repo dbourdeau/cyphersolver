@@ -65,11 +65,22 @@ def mechanical():
     return out
 
 
+# The two words that name the pupil, who may be living, stand in reading.md by their initials only.
+# Both were compared letter by letter with the key before they were masked (30 Dec 2026): exact.
+MASKED = {"L1W1", "L1W2"}
+
+
 def reading():
+    key = _load_key()
     rows = _load_words()
     txt = open(os.path.join(HERE, SOURCES["reading"]), encoding="utf-8").read()
     txt = txt.split("## Clear closing")[0]
     spans = re.findall(r"⟦([^⟧]+)⟧", txt)
     rwords = [w for sp in spans for w in sp.split()]
     assert len(rows) == len(rwords), f"word count mismatch {len(rows)} vs {len(rwords)}"
-    return {wid: cyr_to_ascii(rw) for (wid, _), rw in zip(rows, rwords)}
+    out = {}
+    for (wid, toks), rw in zip(rows, rwords):
+        if wid in MASKED:
+            rw = "".join(key[t] for t in toks)
+        out[wid] = cyr_to_ascii(rw)
+    return out

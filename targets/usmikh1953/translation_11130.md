@@ -1,5 +1,7 @@
 # English Translation — Letter from "Usmikh" (Myron Matvieiko) to ZCh OUN Leader Stepan Bandera, August 1953 (ЦДВР f. 10, acdvr-10-0-003)
 
+> **Read this first.** The letters make heavy accusations against named people of the Ukrainian underground, among them Vasyl Kuk, Mykola Lebed and Ivan Hrynokh. The dates suggest that the Soviet security service had them written, as a deception; that is an inference, not a proven fact. What the text says about anybody is the claim of the letter. It must not be repeated as a fact.
+
 Conventions:
 - Passages translated from enciphered line/letter fractions are enclosed in `⟦...⟧` to match `reading_11130.md`.
 - `[...]` inside `⟦...⟧` marks every cipher word containing an open singleton sign or a margin-clipped, corner-folded, or crease-obscured token (24 cipher words in total).

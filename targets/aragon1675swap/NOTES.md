@@ -1,10 +1,10 @@
 # aragon1675swap: five leaves in a cipher of exchanged consonants in the Aragón papers (BNE Mss/2043, ff. 33r, 37r-38v, 40r, 41r)
 
-Status: one key for all five leaves. Taken from f. 33r alone, it was tried unchanged on ff. 40r and 41r and holds. **The text of f. 40r stands in clear on f. 39r, and ff. 33r and
+Status: already solved, read in part (189 of 197 cipher words with the clear text of the time beside; ff. 37v-38r and 40r read, ff. 33r and 41r in part). One key for all five leaves. Taken from f. 33r alone, it was tried unchanged on ff. 40r and 41r and holds. **The text of f. 40r stands in clear on f. 39r, and ff. 33r and
 37v-38r have glosses of the time**, so most of the content was known in clear; new here are the transcription, the key, and the end of f. 41r, for which we saw no clear text.
 
 **How the leaves were found.** Carlos Ortega (coforfe, issue #5195) stated that the volume has six pieces in other ciphers, without giving folios. Our own search of the volume found these
-leaves. The leaves are probably among those six, so `profile.json` names Carlos Ortega for "new cipher"; this is our inference, and we ask Carlos Ortega to correct it if the leaves are others. We claim no "new cipher" credit. Transcription, key and tests by AI agents (Claude Opus 5.6, with Claude Sonnet copyists) for Brice Dudout. No person has checked them.
+leaves. Carlos Ortega confirmed on 30 December 2026 (comment on #5359) that the six are ff. 34r, 37r-38v, 40r, 41r, 250r and 558r-v; f. 33r was not among them. `profile.json` names Carlos Ortega for "new cipher". Transcription, key and tests by AI agents (Claude Opus 5.6, with Claude Sonnet copyists) for Brice Dudout. No person has checked them.
 
 ## The leaves
 
@@ -102,6 +102,12 @@ F. 40r has a struck *q* before *quiera*. F. 33r has *podrido* where one expects 
 - the figure for the Queen on f. 37v - blocker: illegible
 - the left edge of the margin on ff. 33r and 38r - blocker: needs-physical-access
 - the clear lines 1-6 of f. 41r and a few clear words of ff. 37r-38v - blocker: workable
+
+## More leaves in the same cipher (not worked here)
+
+Carlos Ortega (coforfe, comment on #5359, 30 December 2026) reports that ff. 34r and 250r are in the same cipher, each with its text in clear at the foot. On f. 34r figures
+also stand for letters: 3 a, 5 e, 6 o, 7 s, 8 f, 9 y, 11 l, 13 n, 14 p, 15 q, 16 r, 18 u, and 74 is the Count of Medellín, so the doubtful figure of f. 37v is perhaps 84. F. 35r names
+a "conde de Talara", which fits the [..]lara of f. 33r. Not checked by us.
 
 ## Prior art
 

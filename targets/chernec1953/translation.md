@@ -1,5 +1,7 @@
 # English Translation — Letter in the Name of "Chernets" (Yevhen Pryshliak) to ZCh OUN Leader Stepan Bandera, June 1953 (АЦДВР f. 10, acdvr-10-0-004)
 
+> **Read this first.** The letter makes heavy accusations against named people of the Ukrainian underground, among them Vasyl Kuk, Mykola Lebed and Ivan Hrynokh. The dates suggest that the Soviet security service had it written, as a deception; that is an inference, not a proven fact. What the text says about anybody is the claim of the letter. It must not be repeated as a fact.
+
 Conventions:
 - Passages translated from enciphered homophonic line/letter fractions are enclosed in `⟦...⟧` to match `reading.md`.
 - `[...]` marks the 16 cipher words containing an open sign (14 unconfirmed singletons plus the one conflicting 2-occurrence sign `8/3`).

@@ -4,7 +4,7 @@ Orko
 
 7th-grade pupil
 
-- **Line 1:** Koliasa Bohdan
+- **Line 1:** K. B. (surname and forename, given here by initials)
 - **Line 2:** born 1935 in the village of Stavky
 - **Line 3:** Yaniv raion. In 1939, together
 - **Line 4:** with [his] family, [he] was deported to

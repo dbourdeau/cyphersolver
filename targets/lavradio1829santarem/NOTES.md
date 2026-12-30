@@ -4,7 +4,7 @@ Status: in progress (decoded, not read: 95 of 126 cipher words come whole from t
 
 Source: Correspondência do 2.º Visconde de Santarém, ed. Rocha Martins, vol. II (1918), pp. 201-202 and 410-412 (Internet Archive, correspondenciac02sant). Clear text with passages in numbers, printed bare. Only the print was seen, not the manuscript.
 
-Files: transcription.txt; key.tsv; decryption.txt (key output, unedited); words.tsv (each word, with both readers); reading.md; translation.md; replay.py; verification/ (criterion, two copies, scripts and result, as frozen; the criterion is in French).
+Files: transcription.txt; key.tsv; decryption.txt (key output, unedited); words.tsv (each word, with both readers); reading.md; translation.md; replay.py, replay.tsv and replay.json; verification/ (criterion, two copies, scripts and result, as frozen; the criterion is in French).
 
 ## The key
 
@@ -55,7 +55,7 @@ One number for one letter, 23 values. key.tsv is a copy, byte for byte, of targe
 
 27 May 1829:
 
-- After an audience of the Pope ("papa": second syllable supplied) Lavradio wrote to the Secretary of State. He sends a copy and has no answer yet.
+- After an audience of the Pope ("papa": one syllable supplied) Lavradio wrote to the Secretary of State. He sends a copy and has no answer yet.
 - He is glad that the king approves his seeking the intervention of Cardinal Fransoni (name restored).
 - Influential persons in Rome think that recognition by the powers will come shortly.
 - It is feared that the king may be [...] to abdicate. The clear text before it speaks of the king of Sardinia.

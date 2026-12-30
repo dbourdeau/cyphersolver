@@ -1,5 +1,7 @@
 # Two Letters from "Usmikh" (Myron Matvieiko) to ZCh OUN Leader Stepan Bandera, June–August 1953 (АЦДВР f. 10, acdvr-10-0-002 & acdvr-10-0-003)
 
+> **Read this first.** The letters make heavy accusations against named people of the Ukrainian underground, among them Vasyl Kuk, Mykola Lebed and Ivan Hrynokh. The dates suggest that the Soviet security service had them written, as a deception; that is an inference, not a proven fact. What the text says about anybody is the claim of the letter. It must not be repeated as a fact.
+
 - **Archive / Shelfmarks:** Archive of the Center for Research on the Liberation Movement (АЦДВР / ЦДВР), Lviv, Fond 10:
   1. `acdvr-10-0-002.pdf` (`https://avr.org.ua/viewDoc/11129`, 11 pp., original onion-skin typescript, June 1953 with July 1953 postscript on Beria's arrest)
   2. `acdvr-10-0-003.pdf` (`https://avr.org.ua/viewDoc/11130`, 3 pp., original onion-skin typescript, August 1953)

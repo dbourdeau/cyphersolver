@@ -257,10 +257,10 @@
    "contemporary decipherment",
    "independent clear copy"
   ],
-  "fraction_read": 0.853,
+  "fraction_read": 0.959,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --count: 168 of 197 cipher words by the key alone; with the clear text of the time at the same place 189 of 197.",
+  "fraction_read_source": "decode.py --count: 189 of 197 cipher words by the key or by the clear text of the time at the same place; 168 of 197 (85.3%) by the key alone.",
   "validation": {
    "date": "2026-12-30",
    "verdict": "not applicable",
@@ -272,7 +272,7 @@
     "who": "coforfe",
     "role": "new cipher",
     "date": "2026-12-29",
-    "note": "Carlos Ortega stated in issue #5195, after going through the whole volume, that it has six pieces in other ciphers, without folios. These leaves are probably among them; this is our inference, not yet confirmed.",
+    "note": "Carlos Ortega stated in issue #5195, after going through the whole volume, that it has six pieces in other ciphers, without folios. Confirmed on 30 December 2026 in pull request #5359: the six are ff. 34r, 37r-38v, 40r, 41r, 250r and 558r-v. F. 33r was not among them.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5195"
    },
    {
@@ -304,7 +304,7 @@
   ],
   "texts": [
    {
-    "doc": "f33r",
+    "doc": "f33r", "reading_review": {"grade": "B", "by": "PR review of #5359 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the note beside its margin: coherent Spanish, with the count's name and three other words open. 44 of 48 words with the margin, 42 by the key alone."},
     "label": "Note, f. 33r, about November 1675",
     "state": "read in part",
     "language": "es",
@@ -315,16 +315,16 @@
     "reading_section": "## F. 33r",
     "translation": "translation.md",
     "cipher_words": 48,
-    "holes": 6,
-    "read_share": 0.875,
+    "holes": 4,
+    "read_share": 0.917,
     "floor_used": false,
     "summary": "The writer sends a paper to be passed to the cardinal, will be at the cardinal's house at half past six, and wants to deal with the reader and not with another person. The count named in it is not established.",
-    "note": "Count by the key alone. With the clear text of the time at the same place 44 of 48 words."
+    "note": "Counted with the clear text of the time at the same place. By the key alone 42 of 48 words."
    },
    {
-    "doc": "f37-38",
+    "doc": "f37-38", "reading_review": {"grade": "A", "by": "PR review of #5359 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the passage beside the glosses: full Spanish sentences. 58 of 58 words with the glosses, 54 by the key alone."},
     "label": "Cipher passage in a letter to Don Pedro Antonio de Aragón, ff. 37v-38r, 3 November (?) 1675",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -333,16 +333,16 @@
     "reading_section": "## Ff. 37v-38r",
     "translation": "translation.md",
     "cipher_words": 58,
-    "holes": 4,
-    "read_share": 0.931,
+    "holes": 0,
+    "read_share": 1.0,
     "floor_used": false,
     "summary": "Monterrey told the writer that Valenzuela had been made a marquis, without a trace of respect or fear. The cardinal is about to give the paper to the Queen.",
-    "note": "Count by the key alone. With the clear text of the time at the same place 58 of 58 words."
+    "note": "Counted with the clear text of the time at the same place. By the key alone 54 of 58 words."
    },
    {
-    "doc": "f40r",
+    "doc": "f40r", "reading_review": {"grade": "A", "by": "PR review of #5359 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the note beside the clear copy on f. 39r: full Spanish sentences. 65 of 66 words with the copy, 51 by the key alone."},
     "label": "Note, f. 40r, about November 1675",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -351,14 +351,14 @@
     "reading_section": "## F. 40r",
     "translation": "translation.md",
     "cipher_words": 66,
-    "holes": 15,
-    "read_share": 0.773,
+    "holes": 1,
+    "read_share": 0.985,
     "floor_used": false,
     "summary": "The writer returns a paper of the cardinal uncopied because the cipher is elsewhere, asks for the cipher, and asks to be told when they will meet at the cardinal's house.",
-    "note": "Count by the key alone. With the clear text of the time at the same place 65 of 66 words."
+    "note": "Counted with the clear text of the time at the same place. By the key alone 51 of 66 words."
    },
    {
-    "doc": "f41r",
+    "doc": "f41r", "reading_review": {"grade": "B", "by": "PR review of #5359 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the three cipher lines: the first sentence is complete, the end is open. 22 of 25 words with the clear line, 21 by the key alone."},
     "label": "Cipher lines of a note, f. 41r, about November 1675",
     "state": "read in part",
     "language": "es",
@@ -369,11 +369,11 @@
     "reading_section": "## F. 41r",
     "translation": "translation.md",
     "cipher_words": 25,
-    "holes": 4,
-    "read_share": 0.84,
+    "holes": 3,
+    "read_share": 0.88,
     "floor_used": false,
     "summary": "The writer has told the King's teacher what the reader said last night, pressed the whole matter, and will say more when they meet.",
-    "note": "Count by the key alone. With the clear text of the time at the same place 22 of 25 words."
+    "note": "Counted with the clear text of the time at the same place. By the key alone 21 of 25 words."
    }
   ]
  }

@@ -1,6 +1,6 @@
 # mcintosh1864: three coded letter endings of Isaac McIntosh, 1864 (catalogue 1290)
 
-Proposed class: read in part; the maintainers set it. Catalogue 1290, archive request ar-762.
+Status: read in part, open avenues (64 of 69 places). Pages 29 (2 holes in 18 words, floor for short texts) and 42 (15 of 15) are read; page 38 (3 holes in 36) is read in part. Catalogue 1290, archive request ar-762.
 Three letters from Isaac McIntosh to Harriet (Hattie) McIntosh end with a few lines in a mixture of figures and
 letters. We read them here from the scans of the Wilson Library, with the table 1-9 = a e i o u l m n r, every other
 letter written plain: 64 of 69 places are read (0.928). The same table is documented in `targets/musty1864`. Five places

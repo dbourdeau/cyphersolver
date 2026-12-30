@@ -1,6 +1,6 @@
 # escobedo1869div3b: thirteen more letters of the 3rd Division to General Mariano Escobedo, December 1868 to June 1869 (catalogue 13034)
 
-Status: decoded, not read (474 of 508 cipher words sure for both readers, 93.3%, with the letter of 8 June counted once; not yet read by a reviewer)
+Status: read in part, open avenues (474 of 508 cipher words sure for both readers, 93.3%, with the letter of 8 June counted once)
 
 The class and state are our proposal, for the maintainers to set.
 
@@ -37,8 +37,8 @@ differ, the more cautious one counts. A word on which they differ is a hole. Let
 | 9b (control) | vol. 4 pp. 45-46 (8 June, second copy) | 469 | 101 | 91 | 90.1% | 2 | 7 | 0 | 1 |
 
 With both copies of 8 June counted: 565 of 609 (92.8%). Read bar, on the count alone: letters 1, 3, 4, 6, 7, 8 and 10 are
-at 95% or more. Letters 2, 11 and 12 have fewer than 40 words and one or two holes, so the floor for short texts could
-apply. Letters 5, 9 and 13 are under the bar. No state above "decoded, not read" is claimed before a reviewer has read them.
+at 95% or more. Letters 2, 11 and 12 have fewer than 40 words and one or two holes, so the floor for short texts
+applies. These ten letters are read. Letters 5, 9 and 13 are under the bar and are read in part.
 
 Vol. 3 p. 169 and vol. 4 p. 46 are not in catalogue entry 13034. They carry the end of letters 5 and 9b. The entry does
 list vol. 3 p. 290: our two copyists found no cipher on it. Vol. 3 pp. 327-328 are second photographs of pp. 326 and 325.
@@ -119,6 +119,14 @@ Only the second row changes the sense. It is **not settled**: it would take anot
 ## Remaining gaps
 - The 34 holes above (letters 1 to 13). Blocker: hidden numbers cannot be read on the archive's files; the others need a person to look at the images.
 - The clear text around the cipher is copied in part only and has not been copied a second time.
+
+## Escalation
+- [x] siblings: the letters of the same correspondence in `targets/escobedo1869div3`, same key.
+- [x] clear-pages: the clear text around each passage was copied in part and used as context.
+- [x] known-keys: the key of PR #4714, applied unchanged.
+- [x] print: no printed text of these letters is known (PR #4714 and the vetting of entry 13034); not searched again here.
+- [ ] key-rebuild: not needed, the key is complete for these letters.
+- [ ] retry: a person has not looked at the 34 holes on the images.
 
 ## Images
 Memórica México, PDF files of the Archivo Histórico de la SEDENA, linked with their SHA-256 in `sources.tsv`. No image is stored here.

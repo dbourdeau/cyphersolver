@@ -1,6 +1,6 @@
 # aragon1677b558: a letter in a second cipher in the Aragón papers (BNE Mss/2043, f. 558r-v)
 
-Status: key rebuilt from the clear copy of the time that stands on ff. 556r-556v of the same volume. **The text was already known in clear there**; new here are
+Status: already solved (68 of 69 cipher words with the clear copy beside). Key rebuilt from the clear copy of the time that stands on ff. 556r-556v of the same volume. **The text was already known in clear there**; new here are
 the transcription of the leaf and the key. 49 of 69 cipher words are given by the key with each value supported at another place; 68 of 69 with the clear copy beside.
 
 **The pair was found by Carlos Ortega** (coforfe, issue #5195, CC BY 4.0; lead 13143), who saw that f. 558r-v is not in the cipher S1 of `targets/aragon1676`
@@ -82,7 +82,7 @@ Not taken over: the group after *con su* (v14; coforfe has a doubtful `llo` as a
 | by the key or by the clear copy at the same place (rule given in #4889) | **68 of 69** (98.6%) |
 
 Cipher words only; a word partly in clear (*con*migo, *representa*ron, *a*l) counts as one. *Señor* (v01) and *que* (v13) are wholly lost in the fold on the leaf and stand in the copy. In the copy *mante[..], R[..]* and *Vini[..]* are cut by the fold too;
-the signs give the rest of those words. `python3 decode.py --count` makes the count again (`count.txt`). The state in `profile.json` follows the first line; we leave the other to the maintainers.
+the signs give the rest of those words. `python3 decode.py --count` makes the count again (`count.txt`). The state in `profile.json` follows the last line: a clear copy of the same letter gives the word (README, "Only sure words count as read").
 
 ## Transcription doubts
 

@@ -1,7 +1,7 @@
 """Marquês de Lavradio to the Visconde de Santarém, 21 February and 27 May 1829, vol. II pp. 201-202 and 410-411.
 Looks up every printed sign of transcription.txt in key.tsv (a copy of ../lavradio1830santarem/key.tsv, unchanged) and
 checks the other files of this folder against the result. Reads files only, writes nothing.
-Run: python replay.py   (exit 1 on any difference). Not an adapter for docs/_replay.py."""
+Run: python replay.py   (exit 1 on any difference). Also the adapter for docs/_replay.py."""
 import collections
 import csv
 import re
@@ -10,6 +10,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SIGN = re.compile(r"\d+s?|á|\bs\b")
+SOURCES = {"key": "key.tsv", "transcription": "transcription.txt", "reading": "reading.md"}
+DIVIDED = True   # the words are those of words.tsv (the print runs on; the division is ours)
+POLYPHONY = {}
 
 def read(name):
     return (HERE / name).read_text(encoding="utf-8")
@@ -37,10 +40,23 @@ def copy(name):
     lines = [l.split("|", 1)[1] for l in read(name).splitlines() if re.match(r"\d+\.\d+ \|", l)]
     return SIGN.findall(bare(" ".join(lines)))
 
-def reading():
+def passages():
     # a mark such as [?word] or [...] holds no space, so every item of a span is one word
     return {part.split(":")[0]: " ".join(" ".join(re.findall(r"⟦([^⟧]+)⟧", part)).split())
             for part in read("reading.md").split("\n## ")[1:]}
+
+def mechanical():
+    """For docs/_replay.py: {document: words}, each sign with its value in key.tsv."""
+    values, out = key(), collections.OrderedDict()
+    for w in table("words.tsv"):
+        out.setdefault(w["group"].split(".")[0], []).append([(s, values.get(s)) for s in SIGN.findall(w["cipher"])])
+    return list(out.items())
+
+def reading():
+    """For docs/_replay.py: the cipher words of reading.md; an open word [...] is given as one hole per sign."""
+    text = passages()
+    return {doc: " ".join("#" * len(w) if t == "[...]" else t for t, w in zip(text[doc].split(), words))
+            for doc, words in mechanical()}
 
 def main():
     bad = []
@@ -50,7 +66,7 @@ def main():
         if not ok:
             bad.append(what)
 
-    values, signs, words, spans = key(), printed(), table("words.tsv"), reading()
+    values, signs, words, spans = key(), printed(), table("words.tsv"), passages()
     decoded = [l.split("\t") for l in read("decryption.txt").splitlines() if l and not l.startswith("#")]
     every = [s for part in signs.values() for s in part]
     check(copy("verification/copie-A/copie.txt") == copy("verification/copie-B/copie.txt") == every,

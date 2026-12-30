@@ -1,6 +1,8 @@
 # gift1863: George W. Gift's "Key to Secret cypher", 1863 (catalogue 1291)
 
-Key only. This folder holds a key copied from the page on which its author wrote it out. We have no message written
+Status: in progress. Key only: no message in this key is known to us, so there is nothing to decipher.
+
+This folder holds a key copied from the page on which its author wrote it out. We have no message written
 in it, so there is nothing here to decipher.
 
 ## The document

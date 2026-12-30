@@ -8,6 +8,9 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
+# The two words that name the pupil, who may be living: written by their initials only.
+MASKED = {"L1W1", "L1W2"}
+
 
 def load_key():
     key = {}
@@ -34,6 +37,8 @@ def run():
                 continue
             lid, wid, toks = s.split("\t")
             dec = "".join(key.get(t, "?") for t in toks.split())
+            if wid in MASKED:
+                dec = dec[0] + "."
             lines.append(f"{lid}\t{wid}\t{dec}")
     return "\n".join(lines) + "\n"
 

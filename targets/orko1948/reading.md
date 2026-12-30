@@ -8,7 +8,7 @@ Every enciphered word of the bare ciphertext (`avr.org.ua/viewDoc/8459`) is encl
 
 уч. 7 кл.
 
-- Line 1: ⟦Коляса Богдан⟧
+- Line 1: ⟦К. Б.⟧ (surname and forename, given here by initials)
 - Line 2: ⟦нар⟧ 1935 р. ⟦в с Ставки⟧
 - Line 3: ⟦Янівського р⟧-⟦[н]⟧. 1939 р ⟦разом⟧
 - Line 4: ⟦з род[и]ною був в[и]ве[з]ений на⟧

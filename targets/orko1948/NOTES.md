@@ -2,7 +2,7 @@
 
 ## Summary
 
-Two archival leaves in the Center for Research on the Liberation Movement (ЦДВР, Lviv), Fond 7, Opys 1, preserve the same short OUN/UPA underground biographical note headed **"Орко"** (*"уч. 7 кл."*, reporting on 7th-grade pupil **Bohdan Koliasa**, born 1935 in Stavky, Yaniv raion, deported to Siberia with his family in 1939, and returned in 1947 to Rokytno near Lviv):
+Two archival leaves in the Center for Research on the Liberation Movement (ЦДВР, Lviv), Fond 7, Opys 1, preserve the same short OUN/UPA underground biographical note headed **"Орко"** (*"уч. 7 кл."*, reporting on a 7th-grade pupil, born 1935 in Stavky, Yaniv raion, deported to Siberia with his family in 1939, and returned in 1947 to Rokytno near Lviv):
 
 - **Bare ciphertext (`acdvr-7-1-022.pdf`, `avr.org.ua/viewDoc/8459`):** 1 handwritten leaf containing `28` enciphered Ukrainian words (`116` vertical `line/column` fraction tokens across `27` distinct signs) interspersed with clear dates (`1935 р.`, `1939 р`, `1947 р`).
 - **Companion glossed copy (`acdvr-7-1-023.pdf`, `avr.org.ua/viewDoc/8460`):** 1 handwritten leaf carrying the full period interlinear Ukrainian decipherment above every cipher word plus a clear closing sentence (*"В школі найбільш цікавиться такими предметами як фізика і хімія."*).
@@ -31,16 +31,18 @@ Placing the 15 recovered Line-1 coordinates back into column order visibly recon
 
 Letters absent from Line 1 take their earliest appearance on lower lines: Line 2 supplies `т` (`2/2`), `і` (`2/5`, plus singleton `2/3` in `звідки`), and `д` (`2/28`); Line 3 supplies `ж` (`3/3`), `б` (`3/6`), `м` (`3/16`), `х` (`3/19`), and `п` (`3/36`); Line 4 supplies `ш` (`4/5`); Line 5 supplies `й` (`5/13`); and Line 9 supplies `ю` (`9/32`).
 
-**Worked line (`L1`, token by token):**
+**Worked words (`L7W2` and `L7W4`, token by token):**
 
-- `1/14 1/7 1/8 1/12 1/19 1/16` → `к` `о` `л` `я` `с` `а` → **`Коляса`**
-- `3/6 1/7 1/23 2/28 1/16 1/1` → `б` `о` `г` `д` `а` `н` → **`Богдан`**
+- `3/19 1/7 2/28 1/4 2/2 1/20` → `х` `о` `д` `и` `т` `ь` → **`ходить`**
+- `4/5 1/14 1/7 1/8 1/4` → `ш` `к` `о` `л` `и` → **`школи`**
+
+**The name.** The pupil may still be living, so the surname and forename (`L1W1`, `L1W2`) are given by their initials in every file of this folder (maintainers, 30 Dec 2026). The cipher signs are kept as they stand on the leaf; both words were exact before they were masked and are counted so.
 
 ### Two-copy comparison (`8459` vs `8460`) and 1948 clerk slips
 
 High-resolution (400-DPI) inspection of both leaves establishes two paleographic findings:
 
-1. **Copyist column drift in `8460`:** In bare copy `8459`, the letter `д` is written `2/28` in all **7 of 7** occurrences (`Богдан`, `родиною`, `звідки`, `до`, `де`, `ходить`, `до`). In glossed copy `8460`, the copyist writes `2/28` in `Богдан` (Line 1) and then drifts to `2/29` in all **6 remaining occurrences** on Lines 4–7. Thus `8459` preserves the cleaner underlying key coordinate.
+1. **Copyist column drift in `8460`:** In bare copy `8459`, the letter `д` is written `2/28` in all **7 of 7** occurrences (the forename, `родиною`, `звідки`, `до`, `де`, `ходить`, `до`). In glossed copy `8460`, the copyist writes `2/28` in the forename (Line 1) and then drifts to `2/29` in all **6 remaining occurrences** on Lines 4–7. Thus `8459` preserves the cleaner underlying key coordinate.
 2. **Six shared 1948 clerk-slip tokens across four words (present in ink in both copies):**
    - `L3W3` (`р-[н]`): `1/4` (`и`) written for `1/1` (`н`) — likely visual confusion of handwritten Cyrillic `н`/`и` or `1`/`4`.
    - `L4W2` (`род[и]ною`): `1/14` (`к`) written for `1/4` (`и`).
@@ -49,7 +51,7 @@ High-resolution (400-DPI) inspection of both leaves establishes two paleographic
 
 ## What was happening
 
-The note records basic biographical vetting data collected by the post-war OUN underground in **Yaniv (now Ivano-Frankove) raion**, northwest of Lviv (Stavky and Rokytno are neighbouring villages in today's Yavoriv/Lviv area), shortly after 1947 (ca. 1948–1950, when a boy born in 1935 was in 7th grade). Following the Soviet annexation of Eastern Galicia in September 1939, thousands of Galician families were deported to Siberia; Bohdan Koliasa's family was deported in 1939 and returned in 1947 to Rokytno, where the local underground reporter `"Orko"` logged his schooling and aptitude for physics and chemistry for potential youth recruitment or contact.
+The note records basic biographical vetting data collected by the post-war OUN underground in **Yaniv (now Ivano-Frankove) raion**, northwest of Lviv (Stavky and Rokytno are neighbouring villages in today's Yavoriv/Lviv area), shortly after 1947 (ca. 1948–1950, when a boy born in 1935 was in 7th grade). Following the Soviet annexation of Eastern Galicia in September 1939, thousands of Galician families were deported to Siberia; the family of the pupil was deported in 1939 and returned in 1947 to Rokytno, where the local underground reporter `"Orko"` logged his schooling and aptitude for physics and chemistry for potential youth recruitment or contact.
 
 ## Verification and controls
 
@@ -68,7 +70,7 @@ The note records basic biographical vetting data collected by the post-war OUN u
 - `1/14` (`L4W2` `род[и]ною` and `L4W4` `в[и]ве[з]ений`) - read: `1/14` in ink (clerk slip for `1/4` = `и`); checked: image, decode; 400-DPI zooms of both copies show two digits (`14`) in the denominator in both words.
 - `3/3` (`L4W4`, `в[и]ве[з]ений`) - read: `3/3` in ink (clerk slip for `1/5` = `з`); checked: image, decode; 400-DPI zooms of both copies show `3/3` (which decodes to `ж` in `L6W6` `живе`).
 - `1/7 1/4` (`L5W3`, `повер[ну]в`) - read: `1/7 1/4` in ink (clerk slip for `1/1 1/13` = `ну`); checked: image, decode; 400-DPI zooms of both copies clearly show denominators `7` and `4`.
-- `2/28` vs `2/29` (`L1W2`, `L4W2`, `L5W2`, `L6W1`, `L6W4`, `L7W2`, `L7W3`) - read: `2/28` in primary bare copy `8459` (7/7 occurrences); checked: image, decode; 400-DPI zooms confirm bare copy `8459` writes `28` throughout whereas companion copy `8460` writes `28` once (`Богдан`) and drifts to `29` in the remaining six places.
+- `2/28` vs `2/29` (`L1W2`, `L4W2`, `L5W2`, `L6W1`, `L6W4`, `L7W2`, `L7W3`) - read: `2/28` in primary bare copy `8459` (7/7 occurrences); checked: image, decode; 400-DPI zooms confirm bare copy `8459` writes `28` throughout whereas companion copy `8460` writes `28` once (the forename) and drifts to `29` in the remaining six places.
 - `1/15` (`L5W1`, `Сибір`, 5th token) - read: `1/15` (`р`); checked: image, decode; in bare copy `8459` the lower loop of `5` in the denominator is slightly closed, while companion copy `8460` writes an unambiguously open `1/15`.
 - `1/4` (`L5W2`, `звідки`, 6th token in companion copy `8460`) - read: `1/4` (`и`); checked: image, decode; `8459` writes a clean `1/4`, whereas `8460` visibly scratches out an initial `1/14` and corrects it to `1/4`, directly corroborating the clerk's `1/14`-for-`1/4` slip habit left uncorrected in `L4W2` and `L4W4`.
 
