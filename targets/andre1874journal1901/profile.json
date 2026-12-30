@@ -124,7 +124,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Single 20-letter 1-to-1 monoalphabetic bijection reads both July 1901 notices into connected phonetic French (29/30 exact cipher words, 96.7%); Notice 1's 16-letter key covers 53/59 (89.8%) of Notice 2's letters out of sample.",
+  "method_basis": "Single 20-letter 1-to-1 monoalphabetic bijection recovered from the two July 1901 notices together reads both into connected phonetic French (29/30 exact cipher words, 96.7%; 110 ciphertext letters across two issues).",
   "key_file": [
    "key.json"
   ],
@@ -142,7 +142,7 @@
   "validation": {
    "date": "2026-12-29",
    "verdict": "pass",
-   "notes": "Cross-notice blind coverage 53/59 (89.8%); Ctrl 1 (2000 random keys) z=+7.66 (0/2000) on fr-modern.o5.sp and z=+6.27 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+10.93 (0/25) on fr-modern.o5.sp."
+   "notes": "Joint 20-letter bijection over 110 ciphertext letters (29/30 exact cipher words); Ctrl 1 (2000 random keys) z=+7.66 (0/2000) on fr-modern.o5.sp and z=+6.27 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+10.93 (0/25) on fr-modern.o5.sp."
   },
   "provenance": "contributed",
   "credits": [

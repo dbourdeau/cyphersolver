@@ -27,7 +27,7 @@ Six plaintext letters (`k, q, w, x, y, z`) do not occur in the two notices.
 
 ## Why the key is right
 
-- **Cross-notice validation:** The 16 ciphertext letters of the 13 July notice cover 53 of the 59 ciphertext letters (89.8%) of the 28 July notice, decoding it immediately into connected French; the four remaining symbols (`h, i, q, z`) are uniquely pinned by *pense*, *bel*, *cheri*, *ecri*, and *membrase*.
+- **Joint key across both notices:** One 20-letter 1-to-1 monoalphabetic bijection recovered from the two notices together (110 ciphertext letters across 30 words, 16 symbols shared between both notices and 4 additional symbols `h, i, q, z` in the 28 July notice) decodes 29 of 30 cipher words verbatim (96.7%) into connected phonetic French, with one doubled-letter misprint (*gblcbbt* -> *revieen*).
 - **Control 1 (2,000 random 20-letter bijections on frozen repo French LMs):**
   - `fr-modern.o4.ns`: real = `-2.2842`, random = `-8.0974 ± 0.9273`, `z = +6.27`, `0/2,000` beats.
   - `fr-modern.o5.sp`: real = `-2.4700`, random = `-9.0496 ± 0.8588`, `z = +7.66`, `0/2,000` beats.
