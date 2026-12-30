@@ -70,6 +70,41 @@ Imperatrice, 113 matrimonio, 43 Sua Maestà, 31 with a dot before 142 = dal Sere
 figures that seem wrong are listed, not used. Letter 16 has a boxed insertion on f. 373v, counted where its mark places it;
 f. 325v holds the end of letter 27 and the start of letter 28.
 
+## Recount with the glosses, 30 Dec 2026
+
+The 18 words below stand over a hole of the strict count, in the hand that glossed these letters. They were known at the time, so they
+count as read by the rule of issue #4889 (a word written over the cipher counts). The table above, `COUNTS.json`, `decryption/` and
+`reading/` stay as they were: they give the count by the key alone.
+
+| Letter | Key alone | With the glosses | Bar (95%) | If the figures read again are accepted: key alone | with the glosses |
+|---|---|---|---|---|---|
+| 27 | 245/269, 91.1% | **259/269, 96.3%** | 256 | 253/269, 94.1% | 263/269, 97.8% |
+| 19 | 374/395, 94.7% | **376/395, 95.2%** | 376 | 387/393, 98.5% | 388/393, 98.7% |
+| 18 | 94/102, 92.2% | 96/102, 94.1% | 97 | 98/102, 96.1% | 99/102, 97.1% |
+| 25 | 151/159, 95.0% | the same, no gloss | 152 | 153/154, 99.4% | the same |
+
+With them the whole target has 6,248 of 6,797 words (91.9%). `python3 recount_2026-12-30/recount.py --holes` makes the table again.
+
+**The glosses** (`recount_2026-12-30/gloss_words.tsv`).
+- Letter 27, fourteen words: veduta, Principessa (twice), dice, ricusare, l'Hamilton, all'Imperatrice, Montauti, sarebbe, Viser, dalla,
+  Dermstat, mando, molto. Not counted: "impegnat armstatt e" (325r:8) for "impegno con Darmstat", "scritto" for scritta (325r:11), "l.
+  digenato", and "ol" for vuol, because the gloss gives another word or only part of it.
+- Letter 19, two words: tutto and tuo. The letter then stands exactly at the bar, with no word to spare.
+- Letter 18, two words: costì, and "qu.to" over code 158 (343r:23, "Le accludo qui quanto mi viene scritto"). With the two
+  q-abbreviations in Codex 531 this is a third gloss on 158, and here the ending is -to. We propose 158 = quanto; it is not
+  entered in the key.
+
+**Figures read again: proposals, not entered.** In 32 places of these four letters a filed figure, dot, stop or clear ending looks
+different to us on Penn's image. Most are a 3 or a 1 filed as 2, a dot not filed, or a group left open that can be read. With them the key itself gives the word: 344v:7-8 becomes "non ci sia
+da far niente per Darmestat" in place of "nien, questo† s† per dar me stat†", and 344r:6 "il Montauti avrà tutto scritto a V.A."
+They are in `recount_2026-12-30/figures.tsv`, with the filed figures, the new ones and how sure each is.
+They were read by one AI agent that knew the key and the sense, and we looked only where a word failed. This folder's rule is
+that no figure is changed toward the sense, and three of the places (324r:7, 339v:4, 344r:6) were left open here by blind readers.
+So the transcriptions are not changed. A blind reader, or a person, should look at these places first.
+
+The list of holes was hashed before the images were opened, but these notes, with their list of glosses, had been read. No
+person has checked the glosses or the figures.
+
 ## How the cipher works
 
 Plain numbers. The numbers 4 to 24, with 28, 32, 36 and 40, stand for letters, and several letters have two numbers (a = 4 or 8;
@@ -249,7 +284,7 @@ changes from the first reading is not here.
 ## Remaining gaps
 
 - Ten code numbers, 63 holes - blocker: open-codes; no gloss for them in Codex 534. In Codex 531 (the same cipher, interlined) nine do not occur;
-  158 has two glosses (ff. 20r and 24v), q.do or q.to, quando or quanto, so its value is still open. Stanford M0320 box 1
+  158 has two glosses (ff. 20r and 24v), q.do or q.to, quando or quanto, so its value is still open. A third gloss, "qu.to" at 343r:23, points to quanto (recount of 30 Dec 2026). Stanford M0320 box 1
   folder 1 ("Ciphers", Montauti papers) and the cipher keys of 1689 and 1694 (Penn Ms. Coll. 180, folder 114) are not online.
   A lead from the maintainer, not yet checked: a library description (SNAC resource 6901190) says that a copy of a key of the
   time is kept with Codex 531.
