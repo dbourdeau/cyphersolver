@@ -151,3 +151,7 @@ The pairs are sorted by group, so they do not give the order of the telegrams (f
 ## Why "decoded, not read"
 
 The maintainers' reply in #4889 (29 December 2026) reports Daniel Bourdeau's answer: "Such a word counts as read when it is written over the cipher or stands in a clear copy of the same message. It does not count when the clear text is another message with other wording." Here the plaintext is written beside the groups, so its words could count. For 0049-061 they are counted in `reading_061/`: 139 of 233, under the 60% of the repository rule, so it stays decoded, not read. For the other telegrams we claim none: the brush text has not been transcribed as sentences, and its words have not been counted.
+
+## Blind re-reading of 0049-061 (30 December 2026)
+
+A second blind pass at the viewer's maximum zoom, with the rules hashed before each step, is in `reading_061/blind_2026-12-30/` (`BLIND_REREAD.md`, `positions.tsv`). The series is valid (127 of 134 witnesses). One counted position is contradicted, 26 of 39 lifted holes make sense, so the net count goes from 139 to 164 of 233 (70.4 %; 161 without three verdicts that include a blank). The 60 % line is passed and the 95 % line is not. Same family of models throughout, no person has read the brush text, and the pass was not fully independent. The frozen reading is unchanged; the class and state are for the maintainers to set.
