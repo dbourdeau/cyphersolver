@@ -72,7 +72,7 @@ Two agents copied the image separately; 78 of 79 fields agree (counters included
 
 - `held.json` (Daniel Bourdeau, 22 December 2026): the draft compared above.
 - No folder or open pull request for no. 222 was found.
-- The WWI Cipher Repository has a page for the message (nara-rg59-m316-r41-0887-2-unidentified); the repository's list of 24 December 2026 gives it as not deciphered there. We did not open it.
+- The WWI Cipher Repository has a page for the message (nara-rg59-m316-r41-0887-2-unidentified); the repository's list of 24 December 2026 gives it as not deciphered there. We did not open it. A page by Oranchak of 21 December 2026 also exists; we did not open it.
 - Printed editions (Документы внешней политики СССР, vols. III and IV, and others): **not verified**. We make no claim about them.
 
 ## Analysis, not reading

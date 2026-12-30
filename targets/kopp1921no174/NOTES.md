@@ -39,7 +39,7 @@ The draft was not opened before the measurement. The list `messages.json` of the
 ## Key
 
 - Table: Craig Vander Galien, `targets/swet1921/key.tsv`, unchanged.
-- Order 081, width 22: found by search on no. 322 by Brice Dudout, with Claude agents, 18 December 2026 (`targets/swet1921`, wires.json and profile.json). `targets/brodowski1921no581` and `targets/kopp1921no205` name Craig Vander Galien for it; the record in `targets/swet1921` is followed here.
+- Order 081, width 22: found by search on no. 322 by Brice Dudout, with Claude agents, 18 December 2026 (`targets/swet1921`, wires.json and profile.json).
 - Framing: opener dropped; third digit of the opening ten body groups and the two groups before the last are indicators; terminal fill of 4 digits dropped.
 - Four service counters are taken out: 00025, 00050, 00075 and 00100. They are not text.
 - Group 16 (body group 15) is taken out as well: it is struck out on the sheet. The length 576 with a fill of 4 is met only without it. Reader 2 tried each of the 120 places for one surplus group; this one scores best (four-letter score -2.545, the next -2.592).
@@ -73,7 +73,7 @@ Two agents copied the image separately; 124 of 126 fields agree (counters includ
 
 - `held.json` (Daniel Bourdeau, 22 December 2026): the draft compared above.
 - No folder or open pull request for no. 174 was found.
-- The WWI Cipher Repository has a page for the message (nara-rg59-m316-r41-0788-4-unidentified); the repository's list of 24 December 2026 gives it as not deciphered there. We did not open it.
+- The WWI Cipher Repository has a page for the message (nara-rg59-m316-r41-0788-4-unidentified); the repository's list of 24 December 2026 gives it as not deciphered there. We did not open it. A page by Oranchak of 21 December 2026 also exists; we did not open it.
 - Printed editions (Документы внешней политики СССР, vols. III and IV, and others): **not verified**. We make no claim about them.
 
 ## Analysis, not reading
