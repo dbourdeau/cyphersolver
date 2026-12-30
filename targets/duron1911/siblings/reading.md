@@ -76,7 +76,7 @@ sentence).
 
 ## Not read
 
-- **CMXV.17.1648.2-3** (Gabriel, San Antonio, 27 Apr 1911): the Hernández swap and Clave G.A. cards do not read it,
+- **CMXV.17.1648.2-3** (Gabriel, San Antonio, 27 Apr 1911; read on 29 December 2026 with another key, see `../../gabriel1911/`): the Hernández swap and Clave G.A. cards do not read it,
   nor does a simple-substitution solver that recovers a control of the same length. The recipient wrote **"No se
   entiende"** across the form. In 1795.1, entry 103 (San Antonio, 1 May) is signed "Gabriel Madero" in full and entry 98
   (San Antonio, 30 April) "Adrían Gabriel", so the sender is perhaps Gabriel Madero; the 1795.1 page that would hold

@@ -3,12 +3,12 @@
 **Header (in clear):**
 > Lutovinov [ar] Berlin, no. 269, 185 words, 24 June [1921], 02:10 — to Chicherin, Moscow — radiogram no. 560 of 23 June 1921, SWET.
 
-**Translation:**
-> Mezhsovprof [Profintern / International Council of Trade Unions], to Lozovsky. The congress of Luxembourg trade unions is convened for 17 July. Send representatives. Please inform the delegates to the Luxembourg congress who are in Moscow. Ziese.
+**Translation (words whose Russian source in `reading.md` carries a restored letter are in square brackets):**
+> Mezhsovprof (Profintern / International Council of Trade Unions), to Lozovsky. The congress of [Luxembourg] trade unions is convened for 17 [July]. Send [representatives]. Please inform the delegates to the [Luxembourg] congress [who are] in Moscow. Ziese.
 >
-> We report that we handed over to delegates Blütgen and Brodovsky ten spools of monotype paper each, packet numbers 12 to 15; to delegates Zickler, Eberts, Henkel, Stetter, Ertel, Schwemzel, and Rosefeld ten spools each; to Hausding fifteen spools, packet numbers 16 to 32; to delegates Preis [or Greis], Nölting, and Kraas ten spools each; and to delegate Liske five spools, numbers 33 to 39. Ziese.
+> We report that we handed over to delegates Blütgen and Brodovsky ten spools of monotype [paper] each, packet numbers 12 to 15; to delegates Zickler, [Eberts], [Henkel], Stetter, Ertel, Schwemzel, and [Rosefeld] [ten] [spools] each; to Hausding [fifteen] spools, [packet] numbers [sixteen] to [thirty]-two; to [delegates] [Preis or Greis], [Nölting], and [Kraas] ten spools each; and to delegate Liske [five] spools, numbers 33 to 39. Ziese.
 
-**Note (maintainers, 25 Dec 2026):** 20 of the 80 cipher words are restored in the Russian (see `reading.md`), and the English above does not mark them. They include the month (July), "representatives", "Luxembourg", "paper", the names Eberts, Henkel, Rosefeld, Preis, Nölting and Kraas, and the numbers fifteen, sixteen and thirty.
+*(All 20 bracketed English words correspond 1-to-1 to the 20 restored cipher words in `reading.md`. In particular, `[paper]` is an editorial guess for garbled `буманои`; see `NOTES.md`.)*
 
 ## Historical Context
 - **Sender / Relay**: Yuri Lutovinov (Soviet trade-union and Profintern envoy in Berlin, 1921) transmitting via the Berlin–Moscow radio link to People's Commissar for Foreign Affairs Georgy Chicherin, relaying two messages signed **Цизе** (Max Ziese, Berlin Comintern/Profintern liaison).

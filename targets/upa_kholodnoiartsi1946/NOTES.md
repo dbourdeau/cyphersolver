@@ -18,25 +18,40 @@ Both companies (Підвідділ "Х1" and Підвідділ "Х2") use the s
 - **Alphabet** (33 letters, including `ґ` at index 4 and soft sign `ь` at index 32):
   `а б в г ґ д е є ж з и і ї й к л м н о п р с т у ф х ц ч ш щ ю я ь`
 - **Key**: Period-7 additive shift **`1 - 0 - 2 - 1 - 9 - 4 - 6`** (the date **10.2.1946**), running **continuously across all cipher words on each card** (surname/given name → second name → birthplace).
-- **Nulls**: Two random null letters are appended to the end of every cipher word and do **not** advance the key index (e.g., on `28423` "Хома": `хетлчок` = `Ферко` + `ок`, `ґуерїкут` = `Андрій` + `ут`, `штсьнїмо` = `Поляни` + `мо`).
+- **Nulls**: Two random null letters are appended to the end of every cipher word and do **not** advance the key index (e.g., on `28423` "Хома": `хетлчок` = `Ферко` + `ок`, `ґуерйкут` = `Андрій` + `ут`, `штсьнїмо` = `Поляни` + `мо`).
+
+## Scan Re-transcription Pass (`#4730` Follow-up, 29 December 2026)
+
+All 26 card scans from `avr.org.ua` were re-inspected from 3x zoomed high-contrast crops, directly addressing the `#4730` review items:
+
+1. **Exact readings recovered from scans (+8 exact words, `16/72` → `24/72` = `33.3%`)**:
+   - `28408`: word 1 is `ттжхзсшм` (`тт`, not `тг`) → **`Стефан`** exact; word 2 is `юєрмпчв` (`п`, not `и`) → **`Ферко`** exact.
+   - `28411` & `28417`: line 4 is `дхвщтжіцаан` / `дхвщтжіцано` (6th letter is `ж` with central stem, not `з`) → **`Дубровиця`** exact on both cards.
+   - `28415` & `28423`: word 2 is `ґуерйкцз` / `ґуерйкут` (5th letter carries a curved breve `й`, not two-dot `ї`) → **`Андрій`** exact on both cards.
+   - `28424`: word 1 is `ттжхзсшє` (`тт`, not `тг`) → **`Стефан`** exact.
+   - `28505`: word 2 is `рмцалмчуь` (3rd letter has the descender of `ц`, not `у`) → **`Михайло`** exact.
+2. **Specific `#4730` review checks**:
+   - `28504`: corrected word 1 to `пкйсоів` (`к`, not `ю`, confirmed on scan); key output `окірз` remains `[...]`.
+   - `28406`: corrected word 3 to `мпцсмтьмблю` (`мп`, not `мн`, confirmed on scan) and word 2 to `шимсовя`; key output remains `[...]`.
+   - `28425`: 3x crop confirms `бнєсрнку` (8 letters, 6 core = `Андрій`), `зеввл` (5 letters, 3 core = `гдв`), and `штсьнїзв`. Because `штсьнї` is the `j ≡ 4 (mod 7)` encipherment of `Поляни` (as on `28408`, `28410`, `28423`, `28424`, where words 1+2 total 11 core letters), word 2 on `28425` is 2 core letters short of reaching `j ≡ 4` (either 2 letters were omitted by the clerk in word 2, or `штсьнї` was copied from the `j ≡ 4` Poliany cards). Words 2 and 3 remain `[...]`.
+   - `28413`: 3x crop of word 2 (`іляуожтжомкбсь`) shows letter 4 has the curved down-left tail of `у` (`у - 1 = т`, giving `віхто...` rather than `віххо...`), letter 5 is `о` (`о`), letter 6 is `ж` (or `з`, giving `е`/`є`, not `т` for `р`), and letter 12 has an extra `б` before the 2 trailing nulls `сь` (`віхтоеськийб`); line 4 is `звтьпсожно`. Because the key does not yield an exact surname, words 2 and 3 remain `[...]`.
+   - Additional scan-faithful transcription fixes: `28410` (`лосіучу`), `28412` (`изйсюгрійха`), `28416` (`цщешщбцкар`), `28418` (`хлчакйчлб`), `28421` (`їігуьї`), `28426` (`двіаффнк`), `28502` (`рліїонбон`), `28503` (`є?бичкі`, 2nd letter obscured by a rust stain), `28506` (`цимсоуф`, trailing mark is a hyphen, not `р`).
 
 ## Summary of Contents
 
-The 26 ciphered casualty notifications ("Повідомлення IX про смерть повстанця") record fallen soldiers of UPA companies Kholodnoiartsi-1 and Kholodnoiartsi-2. Because these entries name real historical individuals, `reading.txt` and `translation.txt` retain **only** exact mechanical outputs (`16/72` cipher words: e.g., `Поляни`, `Михайло`, `Вагицкий`, `Іван`, `Яцко`, `Ферко`, `Андрій`, `Дружбляк`) plus two `i/y` spellings of a name (`Андр[і]й`, key output `андрий`) and one village name with one supplied letter (`Дубро[в]иця`, twice). A person's name with any other supplied letter is a hole. All `52` other personal and village names are marked `[...]` pending full re-transcription from the archival card scans.
+The 26 ciphered casualty notifications ("Повідомлення IX про смерть повстанця") record fallen soldiers of UPA companies Kholodnoiartsi-1 and Kholodnoiartsi-2. Because these entries name real historical individuals, `reading.txt` and `translation.txt` retain **only** exact mechanical key outputs (`24/72` cipher words: every single letter produced directly by the key, zero supplied letters, zero `i/y` or bracketed emendations). All `48` other personal and village names (including `Сосновськ[...]` on `28409`) remain `[...]`.
 
 ## Verification
 
-- **Statistical control** (`control.py`): Scores the continuous period-7 shift `[1, 0, 2, 1, 9, 4, 6]` (after stripping the 2 trailing nulls per word) against 2,000 random period-7 keys on all 26 cards (72 cipher words, 474 core letters).
-- **Key replay** (`replay.py` / `replay.json`): `16` of `72` cipher words (`22.2%`) match the key output exactly (`1` additional `i/y` word `Андр[і]й`, `3` bracket-marked words, `52` unread `[...]` holes; `56` holes total; **0.0% unmarked word differences**).
+- **Statistical control** (`control.py`): Scores the continuous period-7 shift `[1, 0, 2, 1, 9, 4, 6]` (after stripping the 2 trailing nulls per word) against 2,000 random period-7 keys on all 26 cards (72 cipher words, 473 core letters): real = `-3.5012`, null mean = `-4.1122` (sd = `0.0893`, max = `-3.7818`), `Z = +6.84`, `0/2000` exceedances, `p = 0.00050`.
+- **Key replay** (`replay.py` / `replay.json`): `24` of `72` cipher words (`33.3%`) match the key output exactly (`0` `i/y`, `0` marked, `48` unread `[...]` holes; `48` holes total; **0.0% unmarked word differences** and **0.0% unmarked unit differences**).
 
 ## Remaining gaps
 
-- **52 unread cipher words (`[...]`) and 4 bracket-marked/`i/y` cipher words across the 26 cards** (`blocker: workable`): Handwritten Cyrillic cursive transcription errors—including dropped or inserted letters that shift the continuous period-7 key phase on subsequent words of the same card (for instance on `28425`, where `штсьнїзв` decodes to `Поляни` only at a shifted key phase)—corrupt 56 of 72 cipher words. Full letter-by-letter re-transcription from high-resolution crops of all 26 card scans is required before these personal and village names can be published as read.
-
-Maintainer note, 28 December 2026: cards `28406` and `28504` were compared with the scans. On `28504` the second letter of the first word is `к` (`Пкйс.ів`; the transcription has `пюйсоів`). On `28406` the third word begins `мп` (the transcription has `мн`). The other 24 cards were not compared.
+- **48 unread cipher words (`[...]`) across the 26 cards** (`blocker: workable`): Despite re-transcribing all 26 cards from 3x zoomed crops (raising exact matches from `16/72` to `24/72`), the remaining 48 words still do not decode to clean Ukrainian personal or village names under the continuous period-7 shift `1-0-2-1-9-4-6` due to cursive ambiguity, clerk encipherment/omission slips (such as the 2-letter phase deficit on `28425` and the extra letter `б` on `28413`), rust damage (`28503`), and possible key/phase differences on the 25 March 1946 Х1 cards (`28502–28508`). Every such name remains `[...]` until exact key replay holds.
 
 ## Escalation
 
-1. Re-transcribe every handwritten cipher word on all 26 cards (`avr.org.ua` records `28406–28426` and `28502–28508`) from high-resolution image crops, checking for dropped or merged cursive letters that break the continuous period-7 key phase.
-2. Verify whether the 6 Kholodnoiartsi-1 cards of 25 March 1946 (`28502–28508`) use a shifted starting phase or a different key/null convention, as noted in `catalogue.json` `#13069`.
-3. Re-run `replay.py`, `docs/_replay.py`, and `control.py` once re-transcription is complete, and keep every unverified personal or village name marked `[...]` until exact key replay holds.
+1. Compare the remaining 48 unreadable words against higher-resolution archival scans from ЦДВР (Lviv) where `avr.org.ua` web images (`600px` wide) leave cursive strokes (`и/н/п/т`, `ж/з/в`, `г/ґ`) ambiguous.
+2. Investigate whether the 6 Kholodnoiartsi-1 cards of 25 March 1946 (`28502–28508`, where `28505` word 2 now decodes exactly to `Михайло`) use a different key/null convention on word 1 or clerk slips on `28502–28504`, `28506`, `28508`.
+3. Keep every unverified personal or village name marked `[...]` until exact key replay holds for every letter.

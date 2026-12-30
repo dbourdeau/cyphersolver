@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
-"""Derive key.tsv strictly from the contemporary interlinear glosses of CCXVIII.3.198.
+"""Derive key.tsv strictly from the contemporary interlinear glosses of CCXVIII.3.198
+and the sender's explicit null-list dispatch CCXVIII.2.136.
 
 Reads key_source_3198.tsv (51 glossed cipher-plaintext word pairs transcribed from
 CEHM-Carso CCXVIII.3.198 pp. 1, 2, 6, 7, 10, 11, 12), checks 100% consistency across
-every attested token, and writes (or with --check, verifies) key.tsv without consulting
-the bare target letter CCXVIII.3.208.
+every attested token, verifies the 6 nulls attested in 3.198 against Montenegro's
+explicit 7-null instruction in CCXVIII.2.136 (141, 180, 181, 193, 36, 61, 94), adds
+the 7th declared null 181, and writes (or with --check, verifies) key.tsv without
+consulting the bare target letter CCXVIII.3.208.
 """
 import collections
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+DECLARED_NULLS_2136 = ("36", "61", "94", "141", "180", "181", "193")
 
 
 def derive():
@@ -33,6 +37,14 @@ def derive():
             if tag not in examples[c] and len(examples[c]) < 3:
                 examples[c].append(tag)
 
+    # Cross-check all 7 nulls declared in Montenegro's own hand in CCXVIII.2.136 p. 1
+    for n in DECLARED_NULLS_2136:
+        if n in seen:
+            assert seen[n] == {"-"}, f"Declared null {n} conflicts with 3.198: {seen[n]}"
+        else:
+            seen[n].add("-")
+            examples[n].append("declared null in Montenegro's instruction (2.136.0001)")
+
     rows = ["cipher\tplain\tkind\tcount_in_3198\tnotes"]
     for c in sorted(seen.keys(), key=lambda x: (int(x), x)):
         vals = seen[c]
@@ -50,11 +62,11 @@ def main():
     tsv, n_types, n_toks = derive()
     key_path = HERE / "key.tsv"
     if check:
-        assert key_path.read_text(encoding="utf-8") == tsv, "key.tsv does not match derivation from CCXVIII.3.198"
-        print(f"OK: key.tsv verified from CCXVIII.3.198 ({n_types} distinct tokens across {n_toks} glossed occurrences, 0 conflicts).")
+        assert key_path.read_text(encoding="utf-8") == tsv, "key.tsv does not match derivation from CCXVIII.3.198 + CCXVIII.2.136"
+        print(f"OK: key.tsv verified from CCXVIII.3.198 + CCXVIII.2.136 ({n_types} distinct tokens: 25 letters + 7 declared nulls across {n_toks} glossed occurrences, 0 conflicts).")
     else:
         key_path.write_text(tsv, encoding="utf-8")
-        print(f"Wrote key.tsv from CCXVIII.3.198 ({n_types} distinct tokens across {n_toks} glossed occurrences, 0 conflicts).")
+        print(f"Wrote key.tsv from CCXVIII.3.198 + CCXVIII.2.136 ({n_types} distinct tokens: 25 letters + 7 declared nulls across {n_toks} glossed occurrences, 0 conflicts).")
 
 
 if __name__ == "__main__":

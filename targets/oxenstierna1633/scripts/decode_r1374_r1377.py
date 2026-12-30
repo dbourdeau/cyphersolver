@@ -23,12 +23,14 @@ SYM_ALIAS = {
     "d.9": "d.9",
     "b.7": "b.7",
     "a.6": "a.6",
+    "b.6": "b.6",
     "c.10": "c.10",
     "6": "sigma",
     "π": "pi",
     "ŧ": "t",
     "η": "q",
     "θ": "O-bar",
+    "μ": "mu",
     "[g/S]": "§",
     "00": "oo",
 }
@@ -72,6 +74,16 @@ def load_merged_key() -> dict[str, tuple[str, str, str]]:
         if len(p) >= 4:
             code, kind, val, grade = p[0].strip(), p[1].strip(), p[2].strip(), p[3].strip()
             kv[code] = (kind, val, grade)
+    # 5. R0002225 / DECODE R4126 direct keybook additions (Salvius June & Nov 1632 bare dispatches)
+    k2225_path = HERE / "key_additions_r2225_r4126.tsv"
+    if k2225_path.exists():
+        for line in k2225_path.read_text(encoding="utf-8").splitlines():
+            if not line.strip() or line.startswith("#") or line.startswith("code\t"):
+                continue
+            p = line.split("\t")
+            if len(p) >= 4:
+                code, kind, val, grade = p[0].strip(), p[1].strip(), p[2].strip(), p[3].strip()
+                kv[code] = (kind, val, grade)
     return kv
 
 
@@ -106,7 +118,7 @@ def decode_transcription(path: pathlib.Path, kv: dict[str, tuple[str, str, str]]
 
         def decode_seg(seg: str) -> str:
             seg = seg.replace("[g/S]", " § ").replace("[C/2?]", " C2 ")
-            toks = re.findall(r"[a-zA-Z]\.\d+|\d+\s*1/2|\d{1,4}|[a-z]{2}|[a-zA-Zπŧηθ§]", seg)
+            toks = re.findall(r"K\.k|Gg|[a-zA-Z]\.\d+|\d+\s*1/2|\d{1,4}|[a-z]{2}|[a-zA-Zπŧηθ§μ]", seg)
             res = []
             cur_let_seq: list[str] = []
 
@@ -230,28 +242,37 @@ def main() -> int:
     kv = load_merged_key()
     d74, s74, runs74 = decode_transcription(HERE / "transcription_r1374.txt", kv, "R0001374, 10 July 1633")
     d77, s77, _ = decode_transcription(HERE / "transcription_r1377.txt", kv, "R0001377, 6 December 1634")
+    dps, sps, runs_ps = decode_transcription(HERE / "transcription_r2225_ps.txt", kv, "R0002225 Postscriptum, June 1632")
+    dnov, snov, runs_nov = decode_transcription(HERE / "transcription_r2225_nov1632.txt", kv, "R0002225 Hamburg, 17 November 1632")
 
     pairs = [
         (HERE / "decode_r1374.txt", d74),
         (HERE / "decode_r1377.txt", d77),
+        (HERE / "decode_r2225_ps.txt", dps),
+        (HERE / "decode_r2225_nov1632.txt", dnov),
     ]
     if args.write:
         for p, text in pairs:
             p.write_text(text, encoding="utf-8")
-        print("Wrote decode_r1374.txt and decode_r1377.txt")
+        print("Wrote decode_r1374.txt, decode_r1377.txt, decode_r2225_ps.txt, and decode_r2225_nov1632.txt")
     else:
         for p, expected in pairs:
             if not p.exists() or p.read_text(encoding="utf-8") != expected:
                 print(f"ERROR: {p.name} missing or out of sync", file=sys.stderr)
                 return 1
-        print("OK: decode_r1374.txt and decode_r1377.txt match mechanical output byte-for-byte.")
+        print("OK: all four decode files match mechanical output byte-for-byte.")
 
-    for name, s in [("R0001374 (10 Jul 1633)", s74), ("R0001377 (6 Dec 1634)", s77)]:
+    for name, s in [
+        ("R0001374 (10 Jul 1633)", s74),
+        ("R0001377 (6 Dec 1634)", s77),
+        ("R0002225_PS (Jun 1632)", sps),
+        ("R0002225_Nov1632 (17 Nov 1632)", snov),
+    ]:
         print(
             f"{name}: tokens={s['resolved_tokens']}/{s['tokens']} ({s['resolved_tokens']/s['tokens']:.1%}), "
             f"distinct={len(s['distinct_tokens'])}, "
             f"groups={s['resolved_groups']}/{s['groups']} ({s['resolved_groups']/s['groups']:.1%}), "
-            f"open_groups={s['open_groups']}"
+            f"open_groups={s['open_groups']} open={s['open_list']}"
         )
 
     obs, mu, sd, z, beaten = score_spelled_runs(runs74, kv)
@@ -260,6 +281,14 @@ def main() -> int:
             f"R0001374 bare 2-digit runs ({len(runs74)} runs, {sum(len(r) for r in runs74)} tokens): "
             f"sv+la 4-gram obs={obs:.4f} vs 1000 letter-block shuffles {mu:.4f} +/- {sd:.4f}, "
             f"Z=+{z:.2f}, beaten={beaten}/1000"
+        )
+    all_r2225_runs = runs_ps + runs_nov
+    obs2, mu2, sd2, z2, beaten2 = score_spelled_runs(all_r2225_runs, kv)
+    if beaten2:
+        print(
+            f"R0002225 bare 2-digit runs ({len(all_r2225_runs)} runs, {sum(len(r) for r in all_r2225_runs)} tokens): "
+            f"sv+la 4-gram obs={obs2:.4f} vs 1000 letter-block shuffles {mu2:.4f} +/- {sd2:.4f}, "
+            f"Z=+{z2:.2f}, beaten={beaten2}/1000"
         )
     return 0
 

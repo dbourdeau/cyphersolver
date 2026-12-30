@@ -36,7 +36,7 @@ Confirmed signed by Lev Karakhan (Nr 2092, resolving the catalogue's tentative a
 
 ## Remaining gaps
 
-- 12 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 70-71 with no parallel NARA M316 or Moscow outgoing copy staged
+- 10 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 70-71 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
@@ -58,3 +58,10 @@ The other groups have to be compared too, above all those with a 2, a 9, or a 7 
 
 ### 220 DPI scan verification (25 Dec 2026)
 One visually confirmed handwriting correction applied after 220 DPI inspection: grp[91] 41080 -> 41090 (open-loop 9 on p. 71; restores значительных). All remaining marked words and unread span were verified at 220 DPI as ink-confirmed wireless/clerk slips on this single-witness sheet (blocker set to illegible).
+
+## 250 DPI Scan Re-Verification (29 December 2026)
+
+- Re-checked every remaining bracketed/mismatched group against 250 DPI archival renders of CAW-WBH I.301.8.660 part 4, PDF pp. 70–71.
+- Confirmed 1 additional scan fix: group 44 (`08152` -> `03152`, p. 70 row 8 col 6: open-left `3` matching adjacent `38530`), changing pair `98` (`ка`) -> `93` (`п`) so **Альпари** decodes exact.
+- Confirmed all 9 remaining bracketed words and 1 unread group (`01 73 91 14 11`) reflect the actual ink on the Polish intercept sheet (`60412`, `76581`, `81625`, `92272`, `13253`, `04520`, `94103`, `39120`).
+- Updated replay counts: **54/64 exact words (84.4%)**, 217/236 exact pairs (91.9%), 0.0% unmarked.

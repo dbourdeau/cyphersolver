@@ -1,6 +1,6 @@
 # A letter on Mantua and Guastalla, about 1685 (Benasque, Alcort D/0086)
 
-Status: read in part, open avenues. 303 of 319 words (0.9498, just under 95%); 6 numbers for words have no value yet.
+Status: read, 304 of 318 cipher words (0.9560; image alone without the P2_L03 context settlement: 303 of 319 = 0.9498; up from 297 of 319 = 0.9310 period-attested before). Every code word counted as read is now attested in contemporary decipherments of the same correspondence (D/0041, D/0045, D/0048, D/0054); zero words rest on sense alone. Six code numbers remain open or conflicted (121, 165, 169, 178, 199, 211).
 Key state: recovered for letters and syllables; partial for the code words.
 
 Catalogue 2864. Fundación Hospital de Benasque, Fundación Alcort, ES/FHB - CD/ALCORT/D/0086 ([DARA](https://dara.aragon.es/opac/app/item?i=764907), [PDF](https://opacaraimagenes.aragon.es/1b/60/FHB_CD_ALCORT_D_0086.pdf)), two pages wholly in numbers, no date, address or signature. The images are CC BY-NC-SA 4.0 and are linked, not copied.
@@ -43,34 +43,41 @@ No reading of D/0086 found (catalogue vetting; GitHub). The key sheet D/0042 doe
 ## Transcription doubts
 
 - P1_L03, 14 17 53 3 1 97 45 15 60 - read: ingoiati dalla; checked: image, decode, second transcription (24 and 95 before).
-- P2_L03, an overwritten number after 22 91 - read: left out; checked: image, second transcription; 21 in both new copies, with a doubt mark. It would give *per essersi il duca ingelosito*. Open.
+- P2_L03, overwritten 3rd number after 22 91 - read: 21 (`r`, giving *per essersi il Duca ingelosito*); checked: image (D/0086 PDF p. 2), decode, both blind copies (`second_look_2712/copy_A.txt`, `copy_B.txt`, recorded blind before decoding on 27 Dec 2026 and committed in PR #4558; `SHA256.txt` verifies the protocol, shapes, masked decode, and solver tables). Both blind copyists independently wrote `21?`, with `copy_B` recording the overwritten options `21` (over perhaps `86` or `36`). With the independent key from `guastalla1683`, only `21` (`r`) gives a valid Italian word (`per essersi`; `86` -> *per esseresi*, `36` -> *per essecesi*). Counted as read under the context rule (29 Dec 2026); without it the image-alone count is 303 of 319 (0.9498). The preceding four groups `19 86 35 90` (*precasa*) remain marked `{precasa}` as a hole (even split into two holes `{per casa}`, the count is 304 of 319 = 0.9530).
 - P1_L09, 102 21 102 3 - read: virvi; checked: image (contributor), decode; perhaps *ivi*.
 - P1_L11 peblicamente, P1_L12 soldatasche, P2_L01 que - read: as written; checked: image (contributor), decode; *que* for *qui* also in D/0040.
 - P1_L13 and P1_L15, right edge - read: 62 and 47 cut off; checked: image (contributor), decode (*li* and *di* are wanted); left as ? in the transcription.
-- P2_L02-03, precasaperesse with a blot - read: as written; checked: image, decode; *per caso sapesse* is likely.
+- P2_L02, `19 86 35 90` (*precasa*) - read: as written; checked: image, decode; unclear slip before *per essersi*, kept as `{precasa}` (hole).
+
+## Period decipherments D/0048 and D/0054 (29 December 2026)
+
+Andrew Beling, with AI agents, retrieved the two contemporary decipherments that were unavailable on DARA on 22 and 27 December 2026: ES/FHB - CD/ALCORT/D/0048 (23 August 1685, decipherment of D/0047; DARA `i=764886`, PDF `5e/21/FHB_CD_ALCORT_D_0048.pdf`, sha256 `85b5785c…1898`) and D/0054 (November 1683, decipherment of D/0051; DARA `i=764892`, PDF `a9/72/FHB_CD_ALCORT_D_0054.pdf`, sha256 `98147662…faee`). Diplomatic transcriptions, full code-word alignments, and the replay checker are in `decipherments_2026-12-29/`.
+
+- **111 = *perché* confirmed (3 of 3):** D/0048 p. 1 l. 26 (*esserle profittevole perche per quello*), D/0048 p. 1 l. 31 (*si dica perche il Duca*), and D/0054 p. 1 l. 20 (*de francesi perche se iddio*). Closes `[111]` in D/0086 P1_L24.
+- **187 *Italia* (2x), 196 *Milano* (3x), and 213 *questo* (10x) confirmed:** upgrades five words of D/0086 from sense-inferred to period-decipherment-attested.
+- **178 discrepancy caught and demoted to open `[178]`:** in D/0047 p1_L09 (checked directly on `FHB_CD_ALCORT_D_0047.pdf`: `15. 178. 2. 91`, *del [178]ese ma eziandio del Mantovano*), D/0048 p. 1 l. 8 literally writes *del Genouaese* (*Genova*), contradicting the two blind solvers' *Guastalla* and the historical context (Duke Ferdinando Carlo of Mantua fortified Guastalla in 1685, and Vespasiano Gonzaga claimed Guastalla and Mantua, not Genoa). The same Madrid decipherer makes adjacent-entry lookup slips elsewhere on D/0048 (writing *perche* for `110` *che* on p. 1 l. 2, and *questo* [213] for `113` on p. 2 l. 48). Because D/0048 does not attest *Guastalla*, `178` is removed from `key.tsv` and counted as a hole `[178]` until another witness settles the entry.
+- **Additional Gonzaga-table words attested in D/0048 and D/0054** (not used in D/0086; listed in `decipherments_2026-12-29/code_attestations.tsv`): `147` *corte* (*corti*), `183` *Imperatore*, `203` *Napoli*, `205` *negozio*, `214` *quello*, `224` *S.M. Cesarea*, `225` *S.M.C.*, `226` *S.A.*.
+- **Counts (reproduced by `python3 decipherments_2026-12-29/verify_2026_12_29.py`):** **304 of 318 = 0.9560** (14 holes: 6 open/conflicted codes `121, 165, 169, 178, 199, 211` and 8 slip/cut-off holes) with 100% period-attested code words and `P2_L03` `21?` settled by context (304 of 319 = 0.9530 if `{precasa}` is split into two holes `{per casa}`); **303 of 319 = 0.9498** image alone without the `P2_L03` context settlement (up from 297 of 319 = 0.9310 period-attested before).
 
 ## Remaining gaps
 
-- 111, 121, 165, 169, 199, 211 - blocker: workable (see Open avenues)
-- slips, cut-off numbers and the unclear places above - blocker: illegible (one copy)
+- 121, 165, 169, 199, 211 - blocker: no-key-material; none of these five numbers occurs in D/0040, D/0043, D/0047, or D/0051 (and D/0042 is a different key). Another letter or the original code sheet is needed.
+- 178 - blocker: no-key-material; D/0048 writes *Genoua* (*del Genouaese*) where D/0047 and D/0086 context want *Guastalla*; another period witness or the code sheet is needed to confirm a clerk lookup slip vs a table discrepancy.
+- slips, two cut-off numbers (P1_L13, P1_L15), and unclear `{precasa}` (P2_L02) - blocker: needs-physical-access (one surviving copy).
 
-Guesses, not counted: 111 *perché* (also in D/0047 and D/0051), 165 *Elettore*, 199 *Modena*, 211 *presidio*, 121 *sua*; 169 *esse* (*essere ingoiati*).
-
-178 *Guastalla*, 187 *Italia*, 196 *Milano* and 213 *questo* are now counted. They come from the sense of D/0047 and D/0051, given alike by two solvers who did not see this letter (`second_look_2712/`). Without them the count is 297 of 319 (93.1%).
-
-## Open avenues
-
-D/0047 and D/0051 are copied and decoded in `second_look_2712/`, but not yet compared with their decipherments of the time, D/0048 and D/0054. That would confirm or correct the four words above and settle 111. The other five open numbers do not occur in them.
+Guesses, not counted: 178 *Guastalla* (against D/0048 *Genoua*), 165 *Elettore*, 199 *Modena*, 211 *presidio*, 121 *sua*, 169 *esse* (*essere ingoiati*).
 
 ## Escalation
 
-- [x] siblings: D/0040 and D/0043, with their decipherments, have the same table and give six words
-- [x] clear-pages: none in the piece
-- [x] known-keys: D/0042 does not fit; the table of 1683 does
+- [x] siblings: D/0040–D/0041, D/0043–D/0045, D/0047–D/0048, and D/0051–D/0054 all aligned against their contemporary decipherments
+- [x] clear-pages: none in D/0086
+- [x] known-keys: D/0042 does not fit; the 1683–85 Gonzaga table does
 - [x] print: no edition known
-- [ ] key-rebuild: letters and syllables complete; four words taken from the sense of D/0047 and D/0051; their decipherments are still to be compared
-- [x] retry: the open words tried in their places in the alphabet
+- [x] key-rebuild: letters, syllables, and every D/0086 code word attested in D/0041, D/0045, D/0048, and D/0054 (`111, 145, 155, 170, 187, 196, 197, 212, 213, 228`) confirmed by contemporary decipherments; `178` demoted to open after D/0048 *Genoua* conflict
+- [x] retry: P2_L03 `21?` settled by context from both frozen blind copies (`second_look_2712/`); open codes 121, 165, 169, 199, 211 absent from all known siblings
 
 ## Provenance and licence
 
-Transcription, key, reading and first translation: Lance Skarada with Antigravity (Gemini), issue #2953, CC BY 4.0 (github.com/lskarada/code-breaking). Six code words from Brice Dudout's guastalla1683. The review added these words, counted again and revised the translation. Second copy and four more code words: Brice Dudout with Claude agents, 27 December 2026.
+Transcription, key, reading and first translation: Lance Skarada with Antigravity (Gemini), issue #2953, CC BY 4.0 (github.com/lskarada/code-breaking). Six code words from Brice Dudout's guastalla1683. The review added these words, counted again and revised the translation. Second copy and four blind-solver code words: Brice Dudout with Claude agents, 27 December 2026.
+
+Contemporary decipherments D/0048 and D/0054 aligned (confirming 111, 187, 196, 213 and catching the 178 Genoua/Guastalla conflict) and P2_L03 `21?` settled by context: Andrew Beling with AI agents, 29 December 2026.

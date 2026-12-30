@@ -74,7 +74,8 @@
     "attack": "archive decipherment",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched Batch-3 parallel cryptanalysis; AI agent transcribed both CEHM leaves (19.90 and 19.89), corrected the catalogue date from 13 April 1911 to 1 October 1911, aligned recurring codebook tokens, and cracked the Caesar +10 signature OBXOCDY WKNOBY = ERNESTO MADERO.",
     "models": [
-      "Gemini"
+      "Gemini",
+      "Google Gemini in Antigravity (independent blind verification of CEHM scans 19.90 and 19.89 and script audit, 29 Dec 2026)"
     ],
     "tools": [
       "CEHM archival leaf collation",
@@ -84,7 +85,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-19",
-    "last_date": "2026-12-19"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -109,6 +110,16 @@
         "statistical test"
       ],
       "what": "5,000-trial random bijection control on the 13-letter encrypted signature yields z = 13.76 (0/5,000 exceedances); 13.47 on the 21 Dec 2026 rerun after control.py was corrected to assert 13 (see outcome.validation).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction",
+        "statistical test"
+      ],
+      "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against fresh downloads of all three CEHM scans (19.90 pp. 1-2 and 19.89 p. 1): confirmed all 78 tape tokens, OBXOCDY WKNOBY (oval O at pos 4 confirmed on zoom), 1 8bre 11 postmark, and verbatim 19.89 translation; reproduced replay.py (checksums match) and control.py (z = 13.47, 0/5,000).",
       "result": "worked"
     }
   ],
@@ -144,6 +155,12 @@
         "who": "bourdeau",
         "role": "new cipher",
         "note": "Catalogued entry 10757."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-29",
+        "note": "independent blind verification of CEHM scans 19.90 (envelope and tape) and 19.89 (contemporary translation), plus reproduction of replay.py and control.py (with Gemini in Antigravity)"
       }
     ],
     "contribution": [
@@ -159,7 +176,8 @@
     "verification": [
       "key confirms",
       "statistical test",
-      "historical consistency"
+      "historical consistency",
+      "independent verification"
     ],
     "validation": {
       "date": "2026-12-19",

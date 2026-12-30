@@ -1,9 +1,9 @@
 """Adapter for docs/_replay.py: register_ivan1946 (Catalogue #13065).
 
 Applies the word-resetting period-6 shift [2, 3, 4, 1, 2, 3] over the
-33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь) to all 118
-ciphered birthplace entries on complete pages 1-6 in transcription.txt and
-compares against reading.md.
+33-letter Ukrainian alphabet (абвгґдеєжзиіїйклмнопрстуфхцчшщюяь) to all
+explicitly typed ciphered birthplace entries across complete pages 1-21
+in transcription.txt and compares against reading.md.
 """
 import os
 import re
@@ -29,14 +29,16 @@ CYR_TO_ASCII = {
     "щ": "shch", "ю": "qu", "я": "qa", "ь": "x",
 }
 
+
 def cyr_to_ascii(s):
     out = []
     for ch in s.lower():
         if ch in CYR_TO_ASCII:
             out.append(CYR_TO_ASCII[ch])
-        elif ch in "[] ":
+        elif ch in "[] ?":
             out.append(ch)
     return "".join(out)
+
 
 def _load_tr():
     rows = []
@@ -49,6 +51,7 @@ def _load_tr():
             rows.append((f"E{eno}", ct))
     return rows
 
+
 def mechanical():
     out = []
     for lid, ct in _load_tr():
@@ -57,6 +60,10 @@ def mechanical():
             units = []
             i = 0
             for ch in part.lower():
+                if ch == "?":
+                    units.append(("?", None))
+                    i += 1
+                    continue
                 if ch not in ALPH:
                     continue
                 k = KEY[i % len(KEY)]
@@ -67,6 +74,7 @@ def mechanical():
                 mwords.append(units)
         out.append((lid, mwords))
     return out
+
 
 def reading():
     with open(os.path.join(HERE, SOURCES["reading"]), encoding="utf-8") as fh:

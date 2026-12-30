@@ -40,6 +40,11 @@ def extract_all_pairs():
             if not s or s.startswith("#"):
                 continue
             for g in s.split():
+                if len(g) % 2 == 1 and len(g) >= 3:
+                    # Preserve odd-length operator slip (7-digit '0060329' = stray leading '0' before '060329')
+                    # as an unmapped 3-digit token followed by the remaining 2-digit pairs, without silent correction.
+                    pairs.append(g[:3])
+                    g = g[3:]
                 for i in range(0, len(g), 2):
                     p = g[i : i + 2]
                     if len(p) == 2:

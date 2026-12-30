@@ -28,7 +28,7 @@ Status: **in progress** (read in part: 95 of 139 cipher words = 68.3% exact, 44 
 - [x] clear-pages: the clear words on the same sheets fit the reading; no decipherment seen there.
 - [x] known-keys: compared by script with every key.tsv of the project's Mexican folders (review, 28 December 2026).
 - [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
-- [ ] retry: the bracketed words, from the scan.
+- [x] retry: 300 dpi blind re-check of all `p` and `h` tokens on `10831 p. 850` (2026-12-29) confirmed that all 13 `p` tokens (2 for *g* in *Brígido*, *grandes*; 11 for *u* in *Jesús*, *Rubalcaba*, *que* ×3, *puede*, *comunico*, *V.*, *su*, *su parte*, *consecuencias*) have a straight descender below the baseline and no ascender loop, whereas all 3 `h` tokens (`a h s 4 2` in L5 *cuñado*, and `h h 1 j` in L6 *Rodríguez*, where the clerk even wrote `h` for `p`=*g*) have a tall looped ascender and no descender. Zero `p`/`h` transcription errors; the clerk genuinely swapped `p` and `h` on p. 850.
 - [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/`, PRs, and issues (no prior write-up).
 - [x] Downloaded `SEDENA_AH_XI_481_4_10831.pdf` and `SEDENA_AH_XI_481_4_10832.pdf` and recorded URLs and SHA-256 in `sources.tsv`.
 - [x] Verified mechanical replay (`docs/_replay.py --check`, `0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +15.28`, `0/5000`).

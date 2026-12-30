@@ -44,8 +44,8 @@ def _iter_lines(fname):
 def mechanical():
     out = []
     for lid, body in _iter_lines("transcription.txt"):
-        words = []
         j = 0
+        wi = 0
         for m in re.finditer(r"⟦([^⟧]+)⟧", body):
             run = m.group(1)
             core = run[:-2] if len(run) > 2 else run
@@ -56,20 +56,21 @@ def mechanical():
                     p = ALPH[(ALPH.index(low) - KEY[j % 7]) % len(ALPH)]
                     w.append((f"{low}@{j%7}", MAP[p]))
                     j += 1
+                elif low == "?":
+                    w.append((f"?@{j%7}", None))
+                    j += 1
             if w:
-                words.append(w)
-        if words:
-            out.append((lid, words))
+                wi += 1
+                out.append((f"{lid}.{wi}", [w]))
     return out
 
 def reading():
     out = {}
     for lid, body in _iter_lines("reading.txt"):
-        parts = []
+        wi = 0
         for m in re.finditer(r"⟦([^⟧]+)⟧", body):
             t = tr_text(m.group(1))
             if t:
-                parts.append(t)
-        if parts:
-            out[lid] = " ".join(parts)
+                wi += 1
+                out[f"{lid}.{wi}"] = t
     return out

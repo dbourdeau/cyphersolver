@@ -35,7 +35,7 @@ Deciphered across three archival pages (PDF pp. 118-120) via independently recov
 
 ## Remaining gaps
 
-- 25 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 118-120 with no parallel NARA M316 or Moscow outgoing copy staged
+- 23 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 118-120 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
@@ -57,3 +57,12 @@ The other groups have to be compared too, above all those with a 2, a 9, or a 7 
 
 ### 220 DPI scan verification (25 Dec 2026)
 One visually confirmed handwriting correction applied after 220 DPI inspection: grp[26] 11572 -> 11512 (unbarred 1 on p. 118; restores разрешения). All remaining 25 marked words (including dot-omitted 991.9) were verified at 220 DPI on pp. 118-120 (blocker set to illegible).
+
+## 250 DPI Scan Re-Verification (29 December 2026)
+
+- Re-checked every remaining bracketed group against 250 DPI archival renders of CAW-WBH I.301.8.660 part 4, PDF pp. 118–120.
+- Confirmed 2 additional scan fixes:
+  - group 18 (`53278` -> `53778`, p. 118 row 8 col 6: crossbar `7`): pair `12` (`с`) -> `17` (`ла`) -> **неблагоприятного** (exact)
+  - group 69 (`00329` -> `00379`, p. 119 row 2 col 3: crossbar `7`): pair `26` (`за`) -> `76` (`ю`) -> **всякую** (exact)
+- Confirmed all 23 remaining bracketed words reflect the actual ink on the Polish intercept sheets.
+- Updated replay counts: **64/87 exact words (73.6%)**, 379/404 exact pairs (93.8%), 0.0% unmarked.

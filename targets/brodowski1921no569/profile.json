@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 110 groups from I_301_8_660_3.pdf pp. 88-89, aligned 25-group counters and dual SWET decimal indicators, applied 28-column SWET Order 048 permutation [2, 4, 12, 27, 3, 18, 7, 9, 22, 24, 11, 26, 1, 16, 21, 10, 19, 25, 17, 20, 6, 0, 8, 15, 23, 13, 14, 5] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-25"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -127,6 +127,12 @@
       "kind": "transcription",
       "what": "220 DPI scan verification (25 Dec 2026, I_301_8_660_3.pdf pp. 88-89): Five visually confirmed handwriting corrections applied after 220 DPI inspection of clerk Kowalski's pencil sheet: grp[18] 44887 -> 44888 (closed lower loop 8; restores телеграфировали), grp[56] 34834 -> 34854 (flat top-bar 5; restores телеграфировали), grp[65] 01530 -> 01550 (matching double 5; restores мне выехать), grp[82] 16580 -> 16570 (barred 7; Кр[оли]ка remains marked), and grp[106] 43483 -> 43485 (flat top-bar 5; restores адресата). All remaining 13 marked words were checked at 220 DPI and confirmed as ink/pencil reception slips on this single-witness sheet (blocker set to illegible).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Follow-up 250 DPI scan check (#3850): reverted grp[82] on p. 88 from 16570 back to 16580 (closed figure-8 beneath the detached top flag of 5) and re-verified replay (50/63 exact words = 79.37%, 236/251 exact pairs = 94.0%, 0.0% unmarked) and 5,000-trial controls (all 0/5000).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -146,9 +152,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (50/63 exact words = 79.4%, 236/251 exact pairs = 94.0%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (50/63 exact words = 79.4%, 236/251 exact pairs = 94.0%, 0.0% unmarked, reproduces), and control.py after 250 DPI follow-up check (29 Dec 2026)."
     },
     "credits": [
       {

@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "carranza1915/elias_dec1915_beling",
+ "title": "F. S. Elías's office (New York) to Venustiano Carranza, confirmation of telegram of Monday, 20 December 1915 in the 'lunes' reciprocal table (CEHM-Carso XXI.63.7007.1; addition to carranza1915)",
+ "documents": [
+  {
+   "id": "XXI.63.7007.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo XXI (Archivo de Venustiano Carranza), XXI.63.7007.1 (record 18794)",
+   "date": "20 December 1915",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "F. S. Elías's office (per Mateo) -> Venustiano Carranza",
+   "places": {
+    "from": "New York",
+    "to": "Ciénega del Toro, Coahuila"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "Bare ciphertext on the scan; no contemporary decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 41,
+    "distinct": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/63/7007/1/XXI.63.7007.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed directly from a compact JPEG preview of the CEHM-Carso public scan; 41/41 letters crisp and unambiguous."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal 13-pair letter-inversion table ('lunes' of targets/carranza1915/key.tsv: a<->n, b<->x, c<->d, e<->q, f<->z, g<->k, h<->p, i<->t, j<->o, l<->r, m<->w, s<->u, v<->y), confirmed by period instruction letter XXI.24.2382.1 (8 January 1915).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "The 'lunes' table was recovered in targets/carranza1915 (Prabal Gupta, 8 November 2026) and applied to XXI.63.7007.1 by Daniel Bourdeau on 23 December 2026 (research/hunt_2026-12-23/cehm5/held.json)."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the task and rules; AI agents transcribed XXI.63.7007.1 from the scan, applied the held 'lunes' table, linked the period explanation letter XXI.24.2382.1, and ran replay checks. No person has checked the scan or reading.",
+  "tools": [
+   "targets/carranza1915/elias_dec1915_beling/decode.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 41 cipher letters across five runs of XXI.63.7007.1 directly from a compact preview of the CEHM-Carso public scan.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the held 'lunes' reciprocal table from targets/carranza1915/key.tsv unchanged: 41/41 letters and 5/5 cipher words decode exact (100.0%).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "method": "read with known key",
+  "method_basis": "Applies the held 'lunes' reciprocal letter-pair table of targets/carranza1915/key.tsv unchanged to a bare confirmation letter dated Monday, 20 December 1915 (41/41 letters exact), extending the table's documented span by seven months.",
+  "key_file": "key.tsv",
+  "key_evidence": "All 16 distinct cipher letters in XXI.63.7007.1 match the independently recovered May 1915 'lunes' table with zero errors, and 20 December 1915 was a Monday.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 5 of 5 cipher words (41 of 41 letters, 100.0%) exact from key.tsv; image-only count 5/5.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 41,
+   "types": 16,
+   "tokens_per_type": 2.56,
+   "score": -1.869,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "41 cipher letters (38 scored), below the 80-letter standalone validation floor; the lunes table is validated independently across targets/carranza1915."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "prabal",
+    "role": "prior solution",
+    "date": "2026-11-07",
+    "source": "targets/carranza1915",
+    "note": "Recovered the 'lunes' reciprocal letter-pair table from CDLXXX.1.29.1 (17 May 1915)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "source": "research/hunt_2026-12-23/cehm5/held.json",
+    "note": "Located XXI.63.7007.1 and read all 41 cipher letters with the held 'lunes' table."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: image transcription, full packaging, replay verification, and linkage to period instruction letter XXI.24.2382.1."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Text length 41 letters (below 80-letter standalone validation floor)",
+    "blocker": "too-short",
+    "detail": "The 'lunes' table is already established independently across May 1915 telegrams in targets/carranza1915."
+   },
+   {
+    "item": "No check by a person",
+    "blocker": "workable",
+    "detail": "All transcription and verification steps were performed by AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "XXI.63.7007.1",
+    "reading_review": {"grade": "A", "by": "PR review of #5045 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Five words, a clear Spanish order (short)."},
+    "label": "XXI.63.7007.1, 20 December 1915 (lunes)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "F. S. Elías's New York office confirms a Monday, 20 December 1915 telegram assuring Carranza they are doing everything possible to send ammunition to Veracruz in larger quantities than recently."
+   }
+  ],
+  "notes": "No image in the repository; CEHM-Carso scans are linked in sources.tsv."
+ }
+}

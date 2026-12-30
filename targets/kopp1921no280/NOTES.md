@@ -35,7 +35,7 @@ Deciphered via newly recovered 23-column SWET Order 073: Boris Stomonyakov write
 
 ## Remaining gaps
 
-- 11 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 4-6 with no parallel NARA M316 or Moscow outgoing copy staged
+- 7 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 4-6 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
@@ -65,3 +65,10 @@ The other groups have to be compared too, above all those with a 2, a 9, or a 7 
 
 ### 220 DPI scan verification (25 Dec 2026)
 Seven visually confirmed handwriting corrections plus heading correction (w 125 -> w 122 on p. 4) applied after 220 DPI inspection: grp[5] 90339 -> 90559 (p. 4), grp[10] 42620 -> 42690 (p. 4), grp[46] 79842 -> 79847 (barred 7, p. 5; restores копия), grp[61] 15320 -> 15390 (p. 5; restores двадцать), grp[72] 04672 -> 04677 (double barred 7, p. 5; restores небрежности), grp[80] 65720 -> 65790 (p. 5; restores terminal period), and grp[88] 27120 -> 27190 (p. 5; restores Передаите [Александре] и Елене). Exact cipher-word share rises to 41/49 (83.7%, 247/253 units = 97.6%); remaining 8 marked words are ink-confirmed slips (blocker set to illegible).
+
+## 250 DPI Scan Re-Verification (29 December 2026)
+
+- Re-checked every remaining bracketed group against 250 DPI archival renders of CAW-WBH I.301.8.660 part 4, PDF pp. 4–6.
+- Confirmed 1 additional scan fix: group 40 (`11278` -> `11778`, p. 5 row 3 col 6: crossbar `7`), changing pair `26` (`за`) -> `76` (`ю`) so **нерасшифровывающихся** decodes exact.
+- Confirmed all 7 remaining bracketed words reflect the actual ink on the Polish intercept sheets (including clerk omissions in `aleksanre`, `xsferom`, `mirow`).
+- Updated replay counts: **42/49 exact words (85.7%)**, 248/253 exact pairs (98.0%), 0.0% unmarked.

@@ -1,15 +1,47 @@
 {
-  "rule": "5-column vertical word transposition + digraph-preserving word reversal",
+  "rule": "5-column vertical word transposition + Fraktur consonant-ligature word reversal",
   "columns": 5,
-  "column_heights": [
-    8,
-    8,
-    7,
-    8,
-    7
-  ],
   "fill_order": "down columns 1 to 5 (plain word order)",
-  "read_order": "across rows 1 to 8 left to right (cipher word order)",
-  "word_reversal": "reverse digraph units (ch, ck, ſt, ſſ, ei, ie kept intact; Fraktur ſ normalized to s)",
-  "total_words": 38
+  "read_order": "across rows left to right (cipher word order)",
+  "word_reversal": "reverse digraph units keeping Fraktur consonant ligatures (ch, ck, ſt, ſſ) intact; vowel digraphs reversed letter by letter; Fraktur ſ normalized to s",
+  "notices": {
+    "1872-04-06": {
+      "column_heights": [
+        8,
+        8,
+        7,
+        8,
+        7
+      ],
+      "dittography_skip_indices": [],
+      "printed_words": 38,
+      "grid_words": 38
+    },
+    "1872-04-09": {
+      "column_heights": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "dittography_skip_indices": [
+        45
+      ],
+      "printed_words": 81,
+      "grid_words": 80
+    },
+    "1872-04-13": {
+      "column_heights": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "dittography_skip_indices": [],
+      "printed_words": 90,
+      "grid_words": 90
+    }
+  }
 }

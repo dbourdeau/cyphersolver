@@ -1,5 +1,5 @@
 page	line	grp	signs	tokens	decoded	unvalued_tokens
-106r	9	2	2 5	2 5	{2}{5}	2
+106r	9	2	2 5	2 5	[null]	0
 106r	9	3	q/ d D Y1	q/ d D Y1	quod	0
 106r	9	4	z p o o a p o o a w o	z p OO a p OO a w o	sententia	0
 106r	9	5	b p o	b p o	mea	0
@@ -71,9 +71,9 @@ page	line	grp	signs	tokens	decoded	unvalued_tokens
 106r	15	5	o Y1	o Y1	ad	0
 106r	15	6	a d p o o Y1 o z	a d p OO Y1 o z	tuendas	0
 106r	15	7	SA p z	SA p z	res	0
-106r	15	8	b o a w z 5 d 2	b o a w z 5 d 2	matis{5}u{2}	2
+106r	15	8	b o a w z 5 d 2	b o a w z 5 d 2	matisu	0
 106r	15	9	o Y1 d p SA z d z	o Y1 d p SA z d z	aduersus	0
-106r	15	10	ZZ	ZZ	{ZZ}	1
+106r	15	10	ZZ	ZZ	<Veneti>	0
 106r	15	11	w K2 z o b q/ d p	w K2 z o b q/ d p	ipsamque	0
 106r	16	1	o Y1 g d Y2	o Y1 g d Y2	adhuc	0
 106r	16	2	o d V ^o w K1 w o	o d V^o w K1 w o	auxilia	0
@@ -178,7 +178,7 @@ page	line	grp	signs	tokens	decoded	unvalued_tokens
 106v	2	6	Y1 w z + SA a i ^. b p o o	Y1 w z + SA a i^. b p OO	discrtamen	0
 106v	2	7	K1 D o o 3 w d z	K1 D OO 3 w d z	longius	0
 106v	2	8	o n q d w z z p a	o n q d w z z p a	abfuisset	0
-106v	2	9	AR	AR	{AR}	1
+106v	2	9	AR	AR	<Papa>	0
 106v	2	10	F p Y1 d z	F p Y1 d z	aedus	0
 106v	2	11	K2 d n K1 w Y2 o CX1 p	K2 d n K1 w Y2 o CX1 p	publicare	0
 106v	3	1	o o D o o	OO D OO	non	0
@@ -262,10 +262,10 @@ page	line	grp	signs	tokens	decoded	unvalued_tokens
 106v	10	7	Y1 w z z D Y2 w o a d SA d b	Y1 w z z D Y2 w o a d SA d b	dissociaturum	0
 106v	10	8	s	s	r	0
 106v	10	9	b a p	b a p	mte	0
-106v	10	10	2 5 .	2 5 .	{2}{5}.	2
-106v	10	11	MD M1 .	MD M1 .	{MD}{M1}.	2
+106v	10	10	2 5 .	2 5 .	.	0
+106v	10	11	d M1 .	d M1 .	u.	0
 106v	10	12	7	7	et	0
-106v	10	13	M2 2 5	M2 2 5	{M2}{2}{5}	3
+106v	10	13	M2 2 5	M2 2 5	<Rex_Arragoniae>	0
 106v	11	1	z p	z p	se	0
 106v	11	2	p o o o Y1 p b	p OO o Y1 p b	enadem	0
 106v	11	3	q D SA a d o o o b	q D SA a d OO o b	fortunam	0
@@ -273,17 +273,17 @@ page	line	grp	signs	tokens	decoded	unvalued_tokens
 106v	11	5	g D Y2	g D Y2	hoc	0
 106v	11	6	Y2 p SA a w z z w b E b	Y2 p SA a w z z w b E b	certissimum	0
 106v	11	7	p z a	p z a	est	0
-106v	11	8	3 o K1 K1 X1 z M1 .	3 o K1 K1 X1 z M1 .	gallos{M1}.	1
+106v	11	8	3 o K1 K1 X1 z M1 .	3 o K1 K1 X1 z M1 .	gallos.	0
 106v	11	9	z w n Q	z w n Q	sibi	0
-106v	11	10	2	2	{2}	1
+106v	11	10	2	2	[null]	0
 106v	12	1	w o o q p o o z D z	w OO q p OO z D z	infensos	0
 106v	12	2	p z z + o	p z z +o	esse	0
 106v	12	3	8 a CX1? 4	8 a CX1 4	contra	0
 106v	12	4	d p SA D	d p SA D	uero	0
 106v	12	5	b a p b	b a p b	mtem	0
-106v	12	6	X5 i d 2 .	X5 i d 2 .	{X5}au{2}.	2
+106v	12	6	X5 i d 2 .	X5 i d 2 .	{X5}au.	1
 106v	12	7	i +	i +	ac	0
-106v	12	8	M2 2 5	M2 2 5	{M2}{2}{5}	3
+106v	12	8	M2 2 5	M2 2 5	<Rex_Arragoniae>	0
 106v	12	9	Y1 w K1 w 3 p SA p	Y1 w K1 w 3 p SA p	diligere	0
 106v	12	10	a w b w Y1 w D SA a o b p o o	a w b w Y1 w D SA a o b p OO	timidiortamen	0
 106v	13	1	o Y2	o Y2	ac	0
@@ -293,4 +293,4 @@ page	line	grp	signs	tokens	decoded	unvalued_tokens
 106v	13	5	q/ d o b	q/ d o b	quam	0
 106v	13	6	K2 o SA	K2 o SA	par	0
 106v	13	7	z w a	z w a	sit	0
-106v	13	8	2 5 : / .	2 5 : / .	{2}{5}:/.	2
+106v	13	8	2 5 : / .	2 5 : / .	:/.	0

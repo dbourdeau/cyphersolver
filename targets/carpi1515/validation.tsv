@@ -1,8 +1,8 @@
 # model: la-letters
 # source: decryption_groups.tsv (scripts/decode.py with key/KEY_carpi1515.tsv, no departures)
-# note: one line per sign token; figures, code signs and punctuation left out as unread
-2	?
-5	?
+# note: one line per sign token; nulls (2, 5, M1) marked -; nomenclator signs and unread X5 left out as ?
+2	-
+5	-
 q/	q
 d	u
 D	o
@@ -386,9 +386,9 @@ o	a
 a	t
 w	i
 z	s
-5	?
+5	-
 d	u
-2	?
+2	-
 o	a
 Y1	d
 d	u
@@ -818,7 +818,7 @@ Y2	c
 w	i
 z	s
 z	s
-p^~	e~
+p	e
 a	t
 q/	q
 d	u
@@ -960,7 +960,7 @@ z	s
 +	c
 SA	r
 a	t
-i^.	a
+i	a
 b	m
 p	e
 OO	n
@@ -1087,7 +1087,7 @@ D	o
 Y2	c
 OO	n
 Y2	c
-a^.	t
+a	t
 w	i
 z	s
 Y2	c
@@ -1433,14 +1433,14 @@ s	r
 b	m
 a	t
 p	e
-2	?
-5	?
-MD	?
-M1	?
+2	-
+5	-
+d	u
+M1	-
 7	et
 M2	?
-2	?
-5	?
+2	-
+5	-
 z	s
 p	e
 p	e
@@ -1489,12 +1489,12 @@ K1	l
 K1	l
 X1	o
 z	s
-M1	?
+M1	-
 z	s
 w	i
 n	b
 Q	i
-2	?
+2	-
 w	i
 OO	n
 q	f
@@ -1522,12 +1522,12 @@ b	m
 X5	?
 i	a
 d	u
-2	?
+2	-
 i	a
 +	c
 M2	?
-2	?
-5	?
+2	-
+5	-
 Y1	d
 w	i
 K1	l
@@ -1579,5 +1579,5 @@ SA	r
 z	s
 w	i
 a	t
-2	?
-5	?
+2	-
+5	-

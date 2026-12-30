@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "avr-28346-cat13065",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Centre for Research of the Liberation Movement (ЦДВР), Lviv, acdvr-31-14-005",
       "date": "1 Aug 1946 (covering 15 May 1945 – 15 Jul 1946)",
       "year": 1946,
@@ -22,7 +22,7 @@
         "source": "Names/pseudonyms, birth years, education, ranks, and circumstances of death are in clear Ukrainian; the birthplace column ('Місце нар.') is enciphered."
       },
       "length": {
-        "tokens": 909,
+        "tokens": 4297,
         "distinct": 33,
         "unit": "letters",
         "measured": true,
@@ -32,7 +32,7 @@
         "by": "llm from images",
         "source": "https://avr.org.ua/viewDoc/28346",
         "image_quality": "fair",
-        "notes": "Transcribed complete pages 1-6 (entries 001-172: all 118 rows with ciphered birthplaces, 135 cipher words, 909 letters) from enlarged crops of ЦДВР acdvr-31-14-005 (avr.org.ua record 28346); corrected in the PR review of 29 Dec 2026; pages 7-21 by Tarruck Wheeler with Claude, issue #4927, as a list of different words (pages7_21.tsv)."
+        "notes": "Complete pages 1-21 (entries 001-952: all 609 explicitly typed cipher rows, 685 cipher words, 4,297 letters) verified against native 2560px scans of ЦДВР acdvr-31-14-005 (avr.org.ua record 28346). Builds on pages 1-6 by agp1p7 (PR #4726) and pages 7-21 by tarruckwheeler (issue #4927, CC BY 4.0); scan-verified and unified by ajbeling with AI agents (29 Dec 2026)."
       }
     }
   ],
@@ -63,16 +63,17 @@
       "exists": "unpublished",
       "found": "after reading",
       "used": false,
-      "where": "D. Bourdeau noted the period-8 key [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet on 22 December 2026 in research/hunt_2026-12-22/ukraine_russia/held.json (catalogue #13065); this submission is an independent re-solution and partial transcription of complete pages 1-6."
+      "where": "D. Bourdeau noted the period-8 key [2, 3, 4, 1, 2, 3, 2, 3] over the 33-letter Ukrainian alphabet on 22 December 2026 in research/hunt_2026-12-22/ukraine_russia/held.json (catalogue #13065); this folder is an independent re-solution and full 21-page transcription."
     },
     "inputs": [
       "images",
       "cleartext context"
     ],
     "attack": "ciphertext-only",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed pages 1-6, Tarruck Wheeler pages 7-21. No person has checked the readings.",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed pages 1-6, Tarruck Wheeler pages 7-21, and Andrew Beling (ajbeling) the full 21-page scan audit and unified package. No person outside the project has checked the readings.",
     "models": [
       "Gemini (Google), 28 Dec 2026: inspected avr.org.ua record 28346, recovered the 33-letter Ukrainian alphabet (with ґ at index 4) and word-resetting period-8 key [2, 3, 4, 1, 2, 3, 2, 3], transcribed complete pages 1-6 (118 cipher rows / 135 words / 909 letters) letter by letter with clerical slips preserved, and built replay and 5,000-trial null controls.",
+      "AI agents (ajbeling), 29 Dec 2026: verified all 21 pages on native 2560px PDF scans, corrected typewriter look-alike misreadings across pages 1-21, and built the unified 609-row transcription, reading, translation, replay, and control package.",
       "Anthropic Claude (pages 7-21 and the key of six steps, issue #4927)"
     ],
     "first_date": "2026-12-28",
@@ -124,22 +125,28 @@
       "kind": "transcription",
       "what": "Tarruck Wheeler, with Claude: pages 7-21, 236 different words in 707 entries; 399 entries exact.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "Full 21-page scan audit (ajbeling, with AI agents) against native 2560px scans of avr_28346.pdf: corrected 11 exact words on pp. 1-6 (81/135 = 60.0%) and 112 net exact entries on pp. 7-21 (511/706 = 72.4%, reclassifying clear-text entry 651 and downgrading 6 false-exact entries); unified all 609 typed cipher rows (685 words, 4,297 letters; 484/685 = 70.66% exact) with replay (0.0% unmarked) and 5,000-trial null controls (z = 14.95 and z = 20.82, 0/5000).",
+      "result": "worked"
     }
   ],
-  "outcome": {
-    "class": "not read",
+  "outcome": {"validation": {"date": "2026-12-29", "verdict": "not applicable", "notes": "lang/ has no Ukrainian letter model; control.py tests the key instead, on a letter-pair model from clear Ukrainian text: z = 14.95 and 20.82 against 5,000 random six-step keys each, none as high"}, 
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Shift of six steps [2, 3, 4, 1, 2, 3] over the 33-letter Ukrainian alphabet, found from the cipher words and begun again at each word. 70 of 135 cipher words exact on pages 1-6, 399 of 707 entries on pages 7-21.",
-    "key_evidence": "Villages named in clear in the columns of death and burial come out of the cipher column. Pages 1-6: z = 11.65 and 14.29 against 5,000 random keys each, none as high.",
+    "method_basis": "Shift of six steps [2, 3, 4, 1, 2, 3] over the 33-letter Ukrainian alphabet, found from the cipher words and begun again at each word. 484 of 685 explicitly typed cipher words exact across all 21 pages (81/135 on pp. 1-6, 403/550 on pp. 7-21); 511 of 706 cipher+ditto entries exact on pp. 7-21.",
+    "key_evidence": "Villages named in clear in the columns of death and burial come out of the cipher column. All 21 pages (609 typed rows, 4,262 letters in 649 multi-letter words): z = 14.95 and 20.82 against 5,000 random period-6 keys each, none as high.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md: 70 of 135 cipher words on pages 1-6 without a bracket; pages7_21.py: 399 of 707 entries exact on pages 7-21. Together 469 of 842.",
+    "fraction_read_source": "reading.md: 484 of 685 explicitly typed cipher words across all 21 pages without a bracket (81/135 on pp. 1-6, 403/550 on pp. 7-21); pages7_21.py: 511 of 706 cipher and ditto entries exact on pp. 7-21.",
     "fraction_read_unit": "words",
-    "fraction_read": 0.557,
+    "fraction_read": 0.7066,
     "provenance": "contributed",
     "verification": [
       "matched control",
@@ -149,36 +156,47 @@
     "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "Words that are not exact: 65 of 135 on pages 1-6, 308 of 707 entries on pages 7-21",
-        "blocker": "workable",
-        "detail": "Second look at the scan; check against a list of villages; table row by row for pages 7-21."
+        "item": "Entries 762-764 (page 18, 3 typed words)",
+        "blocker": "illegible",
+        "detail": "Dark ink stain obscures letters of the birthplace column on page 18 (764 reads ?овцфг -> [?]ляхта)."
       },
       {
-        "item": "Entries 762-764",
+        "item": "Entry 918 line 1 (page 21, 1 typed word)",
         "blocker": "illegible",
-        "detail": "Dark stain."
+        "detail": "Horizontal paper fold obscures the first four glyphs (????кїи -> [????їзж] above Дсфвмйґ = Горбк[і]в)."
       },
       {
-        "item": "Entries 933-936 on page 21",
+        "item": "Entries 933-935 (page 21, 2 typed words plus 1 ditto)",
         "blocker": "illegible",
-        "detail": "Physical paper tear on the left margin of page 21 removes the birthplace column for 4 rows."
+        "detail": "Physical paper holes remove letters in entries 933 (Ук?єшв Г.) and 934-935 (П?еішк); entry 936 is intact."
+      },
+      {
+        "item": "Original 1946 clerical encryption slips across pages 1-21 (180 typed words)",
+        "blocker": "needs-physical-access",
+        "detail": "2560px scans confirm the typist struck 1-2 wrong letters (e.g. Замочом, Любелю, Ременив, Реклїнець, Горбкив, Тепевчичі); confirming intended forms requires an unenciphered archival counterpart in ЦДВР or HDA SBU."
+      },
+      {
+        "item": "Unidentified place names and abbreviations (15 typed words across 12 entries: 92, 93, 186, 283, 558 [2], 593, 596, 646, 708 [2], 715 [2], 728, 923)",
+        "blocker": "needs-physical-access",
+        "detail": "Settling distorted or abbreviated local hamlet names requires archival VO-2 'Buh' casualty rosters or pre-1946 hamlet gazetteers."
       }
     ],
     "texts": [
       {
         "doc": "avr-28346-cat13065",
+        "reading_review": {"grade": "B", "by": "PR review of #5154 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "A list of place names, not sentences; most are known villages, three in ten have a letter wrong in the typescript."},
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "state": "decoded, not read",
+        "state": "read in part",
         "language": "uk",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 135,
-        "holes": 65,
-        "summary": "Birthplaces in a register of 952 fallen of the UPA and OUN, 1945-1946, signed \"Іван\". The places lie around Zhovkva, Rava-Ruska, Kamianka, Radekhiv and Sokal.",
-        "note": "The counted text is pages 1-6: 70 of 135 cipher words exact. Pages 7-21 are in pages7_21.tsv: 399 of 707 entries exact. Under 60%, so decoded, not read.",
-        "read_share": 0.5185
+        "cipher_words": 685,
+        "holes": 201,
+        "summary": "Birthplaces in a register of 952 fallen of the UPA and OUN, 1945-1946, signed \"Іван\". The places lie across northern Lviv Oblast around Zhovkva, Rava-Ruska, Kamianka-Buzka, Velyki Mosty, Radekhiv, Busk, and Sokal.",
+        "note": "Complete 21-page row-by-row table of all 609 explicitly typed cipher rows (685 cipher words, 484 exact = 70.66% image-alone; 664/685 = 96.9% identify a known village including 180 verified 1946 clerical slips; 201 holes = 6 illegible + 180 clerical slips + 15 unidentified). Pages 7-21 including ditto rows in pages7_21.tsv: 511/706 = 72.4% exact.",
+        "read_share": 0.7066
       }
     ],
     "credits": [
@@ -215,6 +233,13 @@
         "covers": "pages 7-21",
         "note": "Pages 7-21, 236 words in 707 entries, and six corrections on pages 1-6; with Claude; CC BY 4.0.",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/4927"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-29",
+        "covers": "pages 1-21",
+        "note": "Full 21-page scan audit and unified row-by-row transcription, reading, translation, replay, and controls (609 typed rows, 484/685 exact words; 511/706 exact entries on pp. 7-21), with AI agents."
       }
     ],
     "first_break": false

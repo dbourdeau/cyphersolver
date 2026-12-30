@@ -80,10 +80,11 @@
    "verify.py"
   ],
   "models": [
-   "Google Gemini, as stated in issue #3463"
+   "Google Gemini, as stated in issue #3463",
+   "Google Gemini in Antigravity (independent verification, blind for C1-C7 only, 29 Dec 2026)"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -113,6 +114,16 @@
    ],
    "what": "Review: signs compared with the scan, key applied again by verify.py.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "key matching"
+   ],
+   "what": "Independent blind verification by kubafracek (with Google Gemini in Antigravity) from unresized HCPortal master JPEGs (3469 x 2298, media 3252 and 3253) with rotated crops and green-channel separation: blind pass captured C1-C8 (C1-C7 49/50 exact/structural with C4 sign 1 flagged and C6 trailing wave-over-dot; C8 corrected after 180 deg rotation; C9 missed on upside-down crop and confirmed 5/5 upright as 6 - v 0 -). Noted trailing 2 in C3 is legible in green channel with no further hidden sign, and a distinct !-shaped stroke+dot stands before C8. verify.py reproduces (63 signs, 17 different).",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-23", "verdict": "not applicable", "notes": "63 signs: the text is too short for the test"}, 
@@ -125,7 +136,8 @@
    "key recovered"
   ],
   "verification": [
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -139,6 +151,12 @@
     "role": "solution",
     "note": "Issue #3463: transcription, key and reading; MIT licence.",
     "date": "2026-12-23"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "Independent blind inspection of unresized HCPortal master JPEGs (media 3252, 3253), palaeographic notes (C3 trailing 2 legible in green channel; ! before C8), and verify.py check (with Gemini in Antigravity)",
+    "date": "2026-12-29"
    }
   ],
   "key_file": "key.tsv",

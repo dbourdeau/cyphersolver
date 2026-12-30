@@ -86,7 +86,7 @@
       "Gemini (Google), 22 Dec 2026: transcribed 130 groups from I_301_8_660_4.pdf pp. 3-4, aligned 25-group counters and dual SWET decimal indicators, applied 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-25"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -133,7 +133,7 @@
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4]; 48 of 70 cipher words are exact (68.57%, 267/298 scored pairs exact = 89.6%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv Russian substitution table unchanged together with 21-column SWET Order 080 permutation [12, 10, 9, 11, 8, 13, 7, 2, 6, 15, 19, 0, 1, 18, 16, 5, 17, 20, 3, 14, 4]; 51 of 70 cipher words are exact (72.86%, 270/298 scored pairs exact = 90.6%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -146,9 +146,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (48/70 exact words = 68.6%, 267/298 exact pairs = 89.6%, 0.0% unmarked, reproduces), and docs/_check_reading.py after 220 DPI scan verification (25 Dec 2026)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (51/70 exact words = 72.9%, 270/298 exact pairs = 90.6%, 0.0% unmarked, reproduces), after 250 DPI scan re-verification (29 Dec 2026)."
     },
     "credits": [
       {
@@ -180,10 +180,10 @@
         "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
       }
     ],
-    "fraction_read": 0.6857,
+    "fraction_read": 0.7286,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 220 DPI scan verification (25 Dec 2026): 48 of 70 cipher words exact (68.57%), 22 marked, 0 unread, 0 unmarked (267/298 scored pairs exact = 89.6%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md after 250 DPI scan re-verification (29 Dec 2026): 51 of 70 cipher words exact (72.86%), 19 marked, 0 unread, 0 unmarked (270/298 scored pairs exact = 90.6%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -205,17 +205,17 @@
           "by": "PR review of #3097 (AI agent, for the maintainers); not a person",
           "reader_kind": "model",
           "date": "2026-12-25",
-          "note": "Connected text on Hultberg's offer of Daimler engines. 48 of 70 words exact, the rest repaired in brackets."
+          "note": "Connected text on Hultberg's offer of Daimler engines. 51 of 70 words exact, the rest repaired in brackets."
         },
-        "read_share": 0.685714,
+        "read_share": 0.728571,
         "cipher_words": 70,
-        "holes": 22,
+        "holes": 19,
         "summary": "Soviet Berlin trade representative Boris Stomonyakov (via Viktor Kopp) reports to Deputy Foreign Trade Commissar Andrei Lezhava that Platon Kerzhentsev in Stockholm relayed an offer from Swedish aviator Hultberg to supply 200-hp Daimler engines at 6,800 Swedish kronor, whereas Daimler directly quoted Berlin 6,500 German marks (68% cheaper), refuting Hultberg's claim of Moscow authorization and insisting German goods be procured directly through the Berlin mission."
       }
     ],
     "gaps": [
       {
-        "item": "22 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "item": "19 bracketed/unread word(s) affected by ink-confirmed wireless reception slips or dropped groups in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 3-4 with no parallel NARA M316 or Moscow outgoing copy staged"
       }

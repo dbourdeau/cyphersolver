@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "vizvizis1821",
+ "title": "Philiki Etaireia Iereus initiation diploma of Chatzis Antonios Vizvizis, 15 March 1821 (Academy of Athens, Α03-154-03-010)",
+ "documents": [
+  {
+   "id": "aoa149614",
+   "read": "read",
+   "shelfmark": "Academy of Athens Digital Repository, Thrakika collection, Α03-154-03-010 (item 149614, 0091.jpeg); original in National Library of Greece, Archive of the Fighters of 1821",
+   "date": "15 March 1821",
+   "year": 1821,
+   "country": "Ottoman Empire (Thessaly, Milies on Mount Pelion; recipient from Ainos, Thrace)",
+   "route": "Philiki Etaireia initiation diploma (Anthimos Gazis 'Z.' to Chatzis Antonios Vizvizis)",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin",
+     "separate paragraph"
+    ],
+    "source": "Emblem flags ΗΕΑ / ΗΘΣ, line sigla Κ:, Μ:, Ζ:, date digits 21. (?) and 15:, top-left marginal number 13931., vertical left-margin pencil note ('Χειρόγρ. Εθν. αγώνος / Εθν. Βιβλ...'), and a later pencil archive caption at the foot identifying 'Δίπλωμα Φιλ. Εταιρείας Αντων. Βιζβίζη'.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 311,
+    "distinct": 23,
+    "unit": "mixed",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academy of Athens Digital Repository open scan (https://digitallibrary.academyofathens.gr/archive/item/149614, 0091.jpeg, 1080 x 1507 px, CC BY-NC-ND 4.0); not committed",
+    "corrections": 2,
+    "image_quality": "good",
+    "notes": "Two independent blind readings from 2x/3x zoomed crops plus 6x high-zoom re-examination of four disputed signs (L03 W6, L05 W2, L06 W2, L09 W6). 39 of 56 cipher words (69.6%) are unambiguous from the image alone; 15 more settle uniquely on the scan under the independent 1818 key and context (including 2 instances of the scribe's closed tall looped-6 allograph for μ in L09 and L10, ligatured open 3 in L05 W2 συμπολίτην, and heavily inked 7 in L06 W2 χρόνων); 2 words remain marked holes (blotted final letter on L05 W6 πατρίδο[ς] and small closed oval ο in L09 W6 φιλικ[ο]ν)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "simplified",
+  "sibling_key": "none",
+  "summary": "Classic 1818 Philiki Etaireia Iereus ('Priest') phonetic monoalphabetic cipher (Ioannis Philemon, 1834, p. 143): Greek letters α-ε map to cursive η/ξ/υ/ψ/ω (π,9,ν,f,ω plus homophone υ for ε/αι), ζ-π map to digits 1-9 (skipping η, which merges with ι=3; ζ appears as dotted ί), ρ-χ and digraph ου map to ο,α,β,γ,δ,ε (Philemon p. 143 prints ε=υ; here ε writes ου while υ merges into 3=ι). Phonetic spelling merges η/ι/υ/ει/οι -> 3, ο/ω -> 8, ε/αι -> ω/υ, and splits ευ into εφ (γ) before voiceless consonants and εβ (9) before voiced consonants."
+ },
+ "conditions": {
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the Academy of Athens manuscript and archive sweep; AI agents retrieved the public scan, performed primary, blind, and 6x zoomed transcriptions, verified the 1818 Philiki Etaireia key against Philemon (1834, p. 143) and the 1931 Thrakika print (p. 18), and ran replay and statistical controls.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 2,
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Cipher alphabet published by Ioannis Philemon, Dokimion istorikon peri tes Philikes Etairias (Nauplion, 1834), p. 143 (https://books.google.com/books?id=lC1CAAAAcAAJ&pg=PA143); full Greek reading of Vizvizis's diploma published in Tryphon E. Evangelidis (ed.), 'Oliga peri Thrakes', Thrakika, Centenary Special Issue, Supplement to Vol. 3 (Athens, 1931), p. 18 (https://www.he.duth.gr/erg_laog/thrakika/Thrakika03parartima.pdf).",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Downloaded the public CC BY-NC-ND scan of Academy of Athens item 149614 (Α03-154-03-010, 0091.jpeg) and created 2x/3x and 6x zoomed crops of all ten cipher lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Matched the 23 attested cipher signs (21 core values plus capitals W, A) to Ioannis Philemon, Dokimion istorikon peri tes Philikes Etairias (1834), p. 143, and collated every word directly against Evangelidis (ed.), Thrakika, Supplement to Vol. 3 (1931), p. 18, verifying 3 discrepancies in the 1931 print.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two independent blind readers plus a 6x high-zoom review confirmed all 56 words, established 39/56 clean from the image alone, confirmed open 3 in L05 W2 συμπολίτην, blotted 7 in L06 W2 χρόνων, and 4ω in L03 W6 καί, and marked the 2 remaining holes (blotted final sign on L05 W6 πατρίδο[ς] and small closed oval ο in L09 W6 φιλικ[ο]ν).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic: key -2.029/letter vs 20,000 random permutations (median -7.567, best -4.667, 0 of 20,000 at or above).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Published 1818 Philiki Etaireia Iereus key (Philemon 1834, p. 143) applied unchanged; control.py tests 20,000 random permutations with el-phonetic (-2.029 vs median -7.567, 0/20,000)."
+  },
+  "class": "already solved",
+  "key": "recovered",
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.964,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Image-alone unambiguous count: 39 of 56 cipher words (69.6%); strict mechanical replay (cipher.txt with key.tsv, counting both marked words as holes): 54 of 56 exact (96.4%, 309/310 exact units); with context settling doubtful strokes and the 2 marked holes: 56 of 56 (100.0%).",
+  "fraction_read_unit": "words",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Top-left marginal number beside the emblem (13931.)",
+    "blocker": "needs-physical-access",
+    "detail": "Five slanted digits with two dots above characters 3-4 sit left of the 16-column emblem. Thrakika (Supplement to Vol. 3, 1931, p. 18) assigns docket number 13932 to the Vizvizis heirs' 20 June 1865 Naval Services claim in the National Library of Greece Archive of the Fighters, strongly pointing to 13931. as the immediately preceding archival docket number; confirming this requires checking the National Library register."
+   },
+   {
+    "item": "Parenthesized numeral in L09 date ('21. (?)')",
+    "blocker": "illegible",
+    "detail": "A heavily blotted single glyph inside parentheses follows '21.' on L09 (visually compatible with Greek stigma ς = 6, digit 9, or a blotted 5); a higher-resolution color photograph of the original sheet in the National Library of Greece is needed to separate the strokes."
+   },
+   {
+    "item": "Blotted final sign on L05 W6 (gπβο3f8• = πατρίδο[ς])",
+    "blocker": "illegible",
+    "detail": "A solid ink dot stands after '8' where final 'α' (σ) belongs (cf. complete gπβο3f8α on L08); supplied from grammar and context."
+   },
+   {
+    "item": "Small round ο-shaped penultimate sign on L09 W6 (γ3534ο7 -> φιλικρν, marked φιλικ[ο]ν)",
+    "blocker": "illegible",
+    "detail": "At 6x zoom the penultimate sign is a small tilted closed oval matching the scribe's ο (ρ) elsewhere on the sheet, with no upper fork of 8 (either a plaintext-intrusion slip for Greek ο or a collapsed single-loop 8); counted as a marked hole pending a higher-resolution photograph of the original."
+   }
+  ],
+  "method": "read with known key",
+  "method_basis": "Published 1818 Philiki Etaireia Iereus alphabet (Ioannis Philemon, 1834, p. 143) applied unchanged to a fresh blind transcription of the Academy of Athens scan; earlier printed reading in Evangelidis (ed.), Thrakika, Supplement to Vol. 3 (1931), p. 18 credited verbatim, with three scan-verified discrepancies documented.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1834",
+    "note": "1818 Philiki Etaireia Iereus cipher alphabet published by Ioannis Philemon, Dokimion istorikon peri tes Philikes Etairias (Nauplion, 1834), p. 143 (https://books.google.com/books?id=lC1CAAAAcAAJ&pg=PA143); full Greek reading of Vizvizis's initiation diploma previously printed in Tryphon E. Evangelidis (ed.), 'Oliga peri Thrakes', Thrakika, Centenary Special Issue, Supplement to Vol. 3 (Athens, 1931), p. 18 (https://www.he.duth.gr/erg_laog/thrakika/Thrakika03parartima.pdf)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-29",
+    "note": "transcribed and blind-verified all 10 cipher lines from the Academy of Athens scan (item 149614), replayed Philemon's 1834 p. 143 key mechanically, ran statistical controls, and documented three discrepancies against the 1931 Thrakika print (p. 18), with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "aoa149614",
+    "reading_review": {"grade": "A", "by": "PR review of #4981 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Coherent Greek; two words with one letter open."},
+    "label": "Initiation diploma of Chatzis Antonios Vizvizis (L01-L10)",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 56,
+    "holes": 2,
+    "floor_used": false,
+    "read_share": 0.964,
+    "summary": "Complete 56-word Greek initiation diploma conferring the Philiki Etaireia grade of Iereus ('Priest') on sea-captain Chatzis Antonios Vizvizis of Ainos, age 45, dated 15 March [18]21 and signed 'Z.' (Anthimos Gazis) at Milies."
+   }
+  ],
+  "notes": "Image-alone unambiguous count: 39/56 words (69.6%); strict mechanical replay: 54/56 exact (96.4%, 2 marked holes: blotted final sign on L05 W6 πατρίδο[ς] and ο-shaped penultimate sign on L09 W6 φιλικ[ο]ν, 0 unmarked, 309/310 exact units); with context settling doubtful strokes and the 2 marked holes: 56/56 words (100.0%). First witness of the classic 1818 Philiki Etaireia Iereus cipher alphabet (Philemon 1834, p. 143) in the repository.",
+  "first_break": false
+ }
+}

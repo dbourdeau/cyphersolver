@@ -1,0 +1,57 @@
+# Key A of the Ankara embassy letter cipher in Moscow (March-April 1921, CAW-WBH I.301.8.658/1).
+# 52 settled three-digit groups (digits 1-9 only; 0 does not appear) covering 29 Ottoman letters/signs plus 5 word-divider groups (_).
+# Settled by frozen decision/held-out split (checks/key_A_decision.json, checks/heldout_results.json): 43 sure + 8 of 11 questioned values confirmed on held-out sheets + 348=ظ (3 independent telegrams, LM rank 3/32).
+# Excluded from the counted key: 835 (rejected Morse-1 slip of 735=ه), 657 and 673 (singletons), and single-telegram leads (826, 356, 569, 954, 412).
+group	letter	name	translit	count	grade	heldout_note	examples
+354	_	word divider	—	133	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	word divider
+864	_	word divider	—	60	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	word divider
+739	_	word divider	—	12	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	word divider
+344	_	word divider	—	8	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	word divider
+793	_	word divider	—	4	probable	questioned-value check on reserved p. 22, p. 123, p. 56: n=3, LM rank 1/32 (delta +11.80); joint 8-group draw 0/2,000	word divider (reserved-sheet rank 1/32)
+789	ا	elif	a	111	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اولدقجه، ایدر، حالده، قطعاتیله
+895	ا	elif	a	47	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	جواب، تركیا، ماءمور، مالزمهدن
+689	ا	elif	a	10	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	زیاده، حكمفرمادر، مواد، احتراقیهنك
+561	ی	ye	y	132	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	ایدر، ظنندهیم، قطعاتیله، چیقارلمامسی
+896	ی	ye	y	22	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	زیاده، قیام، ایسهلر
+423	و	vav	w	124	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اولدقجه، و، روس، اولدیغی
+531	و	vav	w	16	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	موسقووایه، و، ماءمور، كوندرمك
+264	ن	nun	n	67	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	ظنندهیم، روسیهدن، صندق، المان
+325	ن	nun	n	16	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	نوع، كلان، كوندرمك
+735	ه	he	h	82	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اولدقجه، ظنندهیم، هر، حالده
+832	ه	he	h	14	probable	questioned-value check on reserved p. 22, p. 123, p. 56: n=5, LM rank 1/32 (delta +38.61); joint 8-group draw 0/2,000	زیاده، نوطهده، چیچرینه (reserved-sheet rank 1/32)
+635	ه	he	h	11	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	هر، روسیهده، دها
+139	ر	re	r	108	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	ایدر، هر، روس، بر
+593	ر	re	r	8	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	تلغرافلر، تلغرافخانهلری، ایدهجكدر
+213	د	dal	d	83	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اولدقجه، ایدر، ظنندهیم، حالده
+462	ك	kef	k	62	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	فكر، توركیه، كبی، كلان
+571	ك	kef	k	6	probable	questioned-value check on reserved p. 22, p. 123, p. 56: n=2, LM rank 1/32 (delta +9.29); joint 8-group draw 0/2,000	كوندرمك، ایدهجكدر، كوندریلان (reserved-sheet rank 1/32)
+934	م	mim	m	75	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	ظنندهیم، چیقارلمامسی، موسقوه، یاپلمش
+174	م	mim	m	11	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	موسقووایه، ماءمور، كوندرمك، موومی
+579	ل	lam	l	57	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اولدقجه، حالده، قطعاتیله، چیقارلمامسی
+589	ل	lam	l	12	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	حالك، عمله، كویلی، ایسهلر
+421	ت	te	t	74	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	قطعاتیله، اختلاف، توركیه، ایتمسی
+786	ب	be	b	39	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	بر، كبی، جواب، بعض
+136	ب	be	b	5	probable	questioned-value check on reserved p. 22, p. 123, p. 56: n=3, LM rank 2/32 (delta +9.56); joint 8-group draw 0/2,000	بابدهكی، بین، استانبوله (reserved-sheet rank 2/32)
+159	ق	kaf	q	40	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اولدقجه، فقط، قطعاتیله، چیقارلمامسی
+246	س	sin	s	38	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	روس، چیقارلمامسی، موسقوه، ایسمده
+465	س	sin	s	5	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	ایتمسی، موسقووایه، تواپسه
+157	ج	cim	g	19	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اولدقجه، جواب، معالجه، موجود
+563	ع	ayn	e	24	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	قطعاتیله، بعض، معالجه، اشعار
+671	ع	ayn	e	2	probable	questioned-value check on reserved p. 22, p. 123, p. 56: n=1, LM rank 3/32 (delta +9.26); joint 8-group draw 0/2,000	نوع، اعضا (reserved-sheet rank 3/32)
+425	ز	ze	z	14	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	لازم، یوز، مالزمهدن، اوتوز
+863	ف	fe	f	19	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	فقط، اختلاف، فكر، حكمفرمادر
+971	ف	fe	f	3	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	تلغرافلر، تلغرافخانهلری، تفلیسه
+576	ش	şin	xs	12	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	باشقه، اشعار، بش، قارشو
+687	ش	şin	xs	2	probable	questioned-value check on reserved p. 22, p. 123, p. 56: n=1, LM rank 2/32 (delta +6.32); joint 8-group draw 0/2,000	یاپلمش، ویرلمش (reserved-sheet rank 2/32)
+728	ص	sad	xc	10	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	خصوصده، صوك، صندق، فرصت
+937	ص	sad	xc	3	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	خصوصده، قارص، مخصوصلر
+129	ط	ta (ṭ)	xf	17	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	فقط، قطعاتیله، بطریه، طرز
+539	ح	ha (ḥ)	xh	15	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	حالده، حكمفرمادر، احتراقیهنك، حالك
+724	چ	çim	c	6	probable	questioned-value check on reserved p. 22 ([چ]یچرینه) + exact چیقارلمامسی on p. 74; joint 8-group draw 0/2,000	چیقارلمامسی، چیچرینه، اوچ
+314	پ	pe	p	3	probable	questioned-value check on reserved p. 22 (ت[و]اپسه) + exact یاپلمش on p. 20; joint 8-group draw 0/2,000	یاپلمش، یاپاجغی، تواپسه
+999	غ	gayn	xb	5	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اولدیغی، یاپاجغی، تبلیغاتك
+827	ض	dad	xe	7	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	بعض، اعضا، ضابطان
+753	خ	hı (kh)	xk	8	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اختلاف، خصوصده، مخصوصلر
+348	ظ	za (ẓ)	xg	4	probable	3 independent decision telegrams (6915 p. 54, A-2582 p. 63, A-2244 p. 74), LM rank 3/32 (delta +8.39); also A-285h p. 18	ظنندهیم، منتظر، انتظامسزلق (3 telegrams, LM rank 3/32)
+239	ء	hamza	o	12	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	ماءمور، عاءد، فاءیقهسی
+341	لا	lam-alif	la	10	sure	core Key A table (12 Dec A-2582 blind holdout 0/2,000 shuffles; 28 Dec collated check)	اختلاف، لازم، كلان

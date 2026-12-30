@@ -1,0 +1,46 @@
+# Cipher key for kuk_fedun_1950/addendum_letter_1_51 (Vasyl Kuk Letter 1/51, avr.org.ua 3316 & 3314)
+# Sibling key from kuk_fedun_1950 (Catalogue #13066):
+# 32-letter pre-1990 Ukrainian alphabet (no ghe-with-upturn; soft sign at 31) mapped to 19..50
+# Repeating period-7 additive key: 7, 3, 8, 4, 2, 5, 0 (applied only to valid groups)
+# Letter 1/51 uses mod-32 wrapping (valid 19..50; <=18 and >=51 are nulls), matching Letter 2/50.
+# Structural plaintext conventions: 'в' = sentence stop (.), 'ввв' = section divider (///), 'нн...нн' = numeral bracket
+kind	index	value	note
+letter	19	а	base 19
+letter	20	б	base 20
+letter	21	в	base 21; single stop (.) and triple divider (ввв = ///)
+letter	22	г	base 22
+letter	23	д	base 23
+letter	24	е	base 24
+letter	25	є	base 25
+letter	26	ж	base 26
+letter	27	з	base 27
+letter	28	и	base 28
+letter	29	і	base 29
+letter	30	ї	base 30
+letter	31	й	base 31
+letter	32	к	base 32
+letter	33	л	base 33
+letter	34	м	base 34
+letter	35	н	base 35
+letter	36	о	base 36
+letter	37	п	base 37
+letter	38	р	base 38
+letter	39	с	base 39
+letter	40	т	base 40
+letter	41	у	base 41; digit 1 inside нн...нн
+letter	42	ф	base 42; digit 2 inside нн...нн
+letter	43	х	base 43; digit 3 inside нн...нн
+letter	44	ц	base 44; digit 4 inside нн...нн
+letter	45	ч	base 45; digit 5 inside нн...нн
+letter	46	ш	base 46; digit 6 inside нн...нн
+letter	47	щ	base 47; digit 7 inside нн...нн
+letter	48	ю	base 48; digit 8 inside нн...нн
+letter	49	я	base 49; digit 9 inside нн...нн
+letter	50	ь	base 50; digit 0 inside нн...нн
+step	0	7	period-7 additive step at pos % 7 == 0
+step	1	3	period-7 additive step at pos % 7 == 1
+step	2	8	period-7 additive step at pos % 7 == 2
+step	3	4	period-7 additive step at pos % 7 == 3
+step	4	2	period-7 additive step at pos % 7 == 4
+step	5	5	period-7 additive step at pos % 7 == 5
+step	6	0	period-7 additive step at pos % 7 == 6

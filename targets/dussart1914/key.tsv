@@ -1,0 +1,39 @@
+# 3x10 homophonic coordinate grid for dussart1914 (CEHM-Carso XXI.9.962.2-2)
+# Recovered ciphertext-only by derive_key.py (exhaustive 3x10 search, zero cribs).
+# Columns 1..9,0: Row 0 (tens 1,2) = A..J; Row 1 (tens 4,7) = K..T; Row 2 (tens 3) = U..Z.
+# Code 64 (3x, only in 17.78.21.72.64) uses unattested tens-digit 6 and is left open here (row-step +3 symmetry would give 64=x).
+code	letter	count	row	col
+10	j	3	0	0
+11	a	9	0	1
+12	b	1	0	2
+13	c	6	0	3
+14	d	6	0	4
+15	e	12	0	5
+16	f	1	0	6
+17	g	8	0	7
+18	h	1	0	8
+19	i	8	0	9
+21	a	18	0	1
+23	c	3	0	3
+25	e	5	0	5
+29	i	1	0	9
+31	u	7	2	1
+32	v	4	2	2
+34	x	2	2	4
+35	y	1	2	5
+36	z	1	2	6
+40	t	5	1	0
+42	l	13	1	2
+43	m	1	1	3
+44	n	7	1	4
+45	o	7	1	5
+46	p	3	1	6
+48	r	17	1	8
+49	s	13	1	9
+64		3	open	4
+70	t	5	1	0
+72	l	4	1	2
+74	n	3	1	4
+75	o	5	1	5
+78	r	3	1	8
+79	s	3	1	9

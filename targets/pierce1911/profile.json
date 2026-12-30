@@ -82,10 +82,11 @@
   "attack": "archive decipherment",
   "human_role": "Contributor (OrjanLax345) directed AI-assisted work; details not stated.",
   "models": [
-   "unknown"
+   "unknown",
+   "Google Gemini in Antigravity (independent blind verification of CEHM scans 218 and 223 and replay audit, 29 Dec 2026)"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -108,6 +109,16 @@
    "kind": "verification",
    "what": "Maintainers' review: both scans opened, copies and alignment compared word by word, no difference.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Independent blind verification by kubafracek (with Gemini in Antigravity) against fresh downloads of CEHM scans 218 and 223: confirmed all 54 body words (22 code-word places, 32 clear words) and typed slips on 218, confirmed the entire handwritten Translation Personal signed H C Pierce on 223 against all 20 key.tsv entries, and reproduced decode.py --check cleanly (0 open).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -119,7 +130,8 @@
    "transcription"
   ],
   "verification": [
-   "contemporary decipherment"
+   "contemporary decipherment",
+   "independent verification"
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
@@ -139,6 +151,12 @@
     "role": "key or decipherment used",
     "note": "translation signed H C Pierce, CDLIV.2a.1910.23.223",
     "date": "1911"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "independent blind verification of CEHM scans 218 and 223 and reproduction of decode.py --check (with Gemini in Antigravity)",
+    "date": "2026-12-29"
    }
   ],
   "texts": [

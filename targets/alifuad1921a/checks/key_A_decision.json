@@ -1,0 +1,37 @@
+{
+  "notes": "Frozen BEFORE inspecting any decoded output of the Held-out test sheets (A-0412 p.22, A-0411 pp.123-124, A-285 p.56, A-285h p.18). Decided strictly on the Decision set (RULES.md Section 3).",
+  "sure_43": {
+    "354": "_", "864": "_", "344": "_", "739": "_",
+    "789": "ا", "895": "ا", "689": "ا",
+    "786": "ب", "421": "ت", "157": "ج", "539": "ح", "753": "خ",
+    "213": "د", "139": "ر", "593": "ر", "425": "ز",
+    "246": "س", "465": "س", "576": "ش",
+    "728": "ص", "937": "ص", "827": "ض", "129": "ط",
+    "563": "ع", "999": "غ", "863": "ف", "971": "ف",
+    "159": "ق", "462": "ك", "579": "ل", "589": "ل",
+    "341": "لا", "934": "م", "174": "م",
+    "264": "ن", "325": "ن", "735": "ه", "635": "ه",
+    "423": "و", "531": "و", "561": "ی", "896": "ی", "239": "ء"
+  },
+  "q11_decision": {
+    "793": {"val": "_", "decision_n": 2, "note": "p.20: تبیغاتك [793] ا قره; بیا· [793] ایتمسی"},
+    "136": {"val": "ب", "decision_n": 2, "note": "p.63: بو [136] ابدهكی; p.58 closing"},
+    "314": {"val": "پ", "decision_n": 2, "note": "p.20: ا [314] اجغ·; یا [314] لم·"},
+    "724": {"val": "چ", "decision_n": 5, "note": "p.74: اختلاف [724] یقارلمامسی; p.60/61: و [724] یوز; p.58 (2)"},
+    "657": {"val": "ح", "decision_n": 1, "note": "p.20 singleton: ا قره [657] كومتنه (cannot pass 2-sheet rule unless found on held-out)"},
+    "687": {"val": "ش", "decision_n": 1, "note": "p.20: یا·لم [687] كبی"},
+    "571": {"val": "ك", "decision_n": 3, "note": "p.61: كوندرم [571] و; p.54: · [571] ·زیاد·; p.63: در [571]"},
+    "832": {"val": "ه", "decision_n": 6, "note": "p.54 (3): یله, هرطر·ده, زیاده; p.61: م·افعه; p.63: ··رفننده; p.20: بءنوره·ه"},
+    "835": {"val": "ه", "decision_n": 2, "note": "p.54: ایسهلر·ه, فو·ا·عاده — FLAGGED: Morse-1 slip neighbor of 735 (ه, n=53 on decision set)"},
+    "671": {"val": "ع", "decision_n": 1, "note": "p.20: هر نو [671]"},
+    "673": {"val": null, "decision_n": 0, "note": "Absent from Decision set; cannot be proposed from Decision set (singleton check on held-out)"}
+  },
+  "extra_candidates": {
+    "348": {"val": "ظ", "decision_n": 3, "note": "3 distinct words on 3 telegrams: p.54 انتظامسزلق, p.63 منتظر, p.74 ظنندهیم"},
+    "569": {"val": "ل", "decision_n": 5, "note": "p.54 (3) + p.58 (2): بالخاصه, حسبیله, فوق العاده, ·دتلی, ایده‌بیله‌جك — FLAGGED: Morse-1 neighbor of 579 (ل)"},
+    "356": {"val": "ج", "decision_n": 2, "note": "p.20: ایده‌جكنی, جالب دقتدر"},
+    "954": {"val": "_", "decision_n": 3, "note": "p.54 (3 word boundaries): لوقوموتیف [954] و, فنادر [954] ·و, تشویق· [954]"},
+    "412": {"val": "ك", "decision_n": 3, "note": "p.60/61 ایكی, p.63 حربیهنك (Morse-5 from 462)"},
+    "826": {"val": "چ", "decision_n": 1, "note": "p.20 end: [826] ی (prior lead for Chicherin across page break)"}
+  }
+}

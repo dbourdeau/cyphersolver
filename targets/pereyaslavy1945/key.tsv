@@ -1,0 +1,14 @@
+# UPA Company "Pereyaslavy I" (TV-13 "Roztochchia", VO-2 "Buh"), Nov 1945 - Apr 1946
+# Period-7 repeating Gronsfeld shift derived from date 12.8.1945 -> [1, 2, 8, 1, 9, 4, 5]
+# Decryption: P[i] = ALPH[(index(C[i]) - K[(i + offset) mod 7]) mod N]
+# Alphabet variant 33 (Nov 1945 - Feb 1946, docs 28243/28247/28248/28254/28262/28269): 33 letters with ґ at index 4 and ь at index 32.
+# Alphabet variant 32 (Mar - Apr 1946, docs 28273/28282): 32 letters without ґ, ь at index 31; surname+given-name run continuously across space.
+# Note on disguised numbers in doc 28248 (S15, S17, S18, S19): stripping 2 leading and 3 trailing dummy digits (raw[2:-3]) is a proposal only, not an established key rule.
+pos_mod_7	date_digit	shift_enc	shift_dec	alphabet_33	alphabet_32
+0	1	+1	-1	абвгґдеєжзиіїйклмнопрстуфхцчшщюяь	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+1	2	+2	-2	абвгґдеєжзиіїйклмнопрстуфхцчшщюяь	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+2	8	+8	-8	абвгґдеєжзиіїйклмнопрстуфхцчшщюяь	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+3	1	+1	-1	абвгґдеєжзиіїйклмнопрстуфхцчшщюяь	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+4	9	+9	-9	абвгґдеєжзиіїйклмнопрстуфхцчшщюяь	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+5	4	+4	-4	абвгґдеєжзиіїйклмнопрстуфхцчшщюяь	абвгдеєжзиіїйклмнопрстуфхцчшщюяь
+6	5	+5	-5	абвгґдеєжзиіїйклмнопрстуфхцчшщюяь	абвгдеєжзиіїйклмнопрстуфхцчшщюяь

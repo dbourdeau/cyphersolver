@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "target": "berlinertageblatt1885",
+  "title": "Berliner Tageblatt personal notice, 13 September 1885 (A. E.)",
+  "documents": [
+    {
+      "id": "1885-09-13",
+      "read": "read",
+      "shelfmark": "Berliner Tageblatt und Handels-Zeitung (Berlin), Morgen-Ausgabe Nr. 463, Sunday 13 September 1885, p. 12, column 3 (headed A. E.)",
+      "year": 1885,
+      "date": "13 September 1885",
+      "country": "Germany",
+      "route": "A. (Berlin) -> A. E.",
+      "language": "German",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear addressee initials A. E. and numeral 1000 only; no decipherment printed or found elsewhere."
+      },
+      "length": {
+        "tokens": 42,
+        "distinct": 18,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription_1885-09-13.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Staatsbibliothek zu Berlin ZEFYS (SNP27646518-18850913-0-0-0-0, p. 12, downloaded manually by Andrew Beling) and Deutsches Zeitungsportal (sources.tsv)",
+        "image_quality": "good",
+        "notes": "Two AI transcriptions (the second blind) from 700-DPI renders of the SBB PDF, with 1400-DPI comparison on the borderline final glyph of cskfq/cskfg (blind shortlist q/g/a)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "25-letter German Caesar cipher (i=j merged), shift +1 (decode -1). Umlauts written as digraphs (ue); standard German personal-column abbreviations enciphered letter by letter. Word division is kept.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "doubled_letters": "written twice"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Searched this repository's targets, issues and pull requests, and the web on 29 December 2026; no prior reading found.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling set the task and evidence rules and manually downloaded the Staatsbibliothek zu Berlin ZEFYS PDF. AI agents searched Deutsches Zeitungsportal, transcribed (with a blind second pass), recovered the key ciphertext-only, checked and packaged. No person has compared the letters with the scan yet.",
+    "tools": [
+      "Deutsches Zeitungsportal public Solr API (Deutsche Digitale Bibliothek)",
+      "Staatsbibliothek zu Berlin ZEFYS (manual PDF download)",
+      "derive_key.py (this folder)",
+      "decode.py (this folder)",
+      "docs/_replay.py"
+    ],
+    "models": [
+      "AI agents (search, first transcription, blind second transcription, ciphertext-only recovery, reading and verification)"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "literature search",
+      "what": "Full-text search of Deutsches Zeitungsportal (DDB public Solr API) for 25-letter German Caesar +1 words located this 13 September 1885 notice in Berliner Tageblatt.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "hypothesis",
+      "what": "Exhaustive 51-shift sweep (derive_key.py) using de-modern order-4 (spaces=True) LM recovered 25-letter German Caesar +1 (i=j) at #1 (-4.6532 vs az26 +1 -5.6030 and next shift -6.8908).",
+      "result": "worked",
+      "technique": [
+        "exhaustive search"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Blind double transcription from 700-DPI renders of the SBB PDF with 1400-DPI comparison on cskfq/cskfg (blind shortlist q/g/a).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "decode.py --check and docs/_replay.py --check confirm 12/13 cipher words (92.3%; 41/42 letters, 97.6%) exact from the scan alone and 13/13 (100.0%) with the blind-shortlist context call on cskfg -> brief.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "25-letter German Caesar shift +1 (i=j, decode -1), recovered exhaustively from the 42-letter ciphertext via de-modern LM without any key sheet or crib.",
+    "key_evidence": "Every word decodes cleanly to coherent 1885 German personal-column prose and abbreviations (M. l Herz. 1000 Gruesse u. Kuesse ales muenlich b brief d tr. A.), with k -> i in both muenlich and brief confirming the 25-letter i=j alphabet.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.923,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "12 of 13 cipher words (0.923) and 41 of 42 letters (0.976) from the image, 1 hole; 1 doubtful glyph in cskfq/cskfg settled by blind shortlist q/g/a + independently established key).",
+    "verification": [
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-29",
+        "note": "Andrew Beling, with AI agents: discovery in Deutsches Zeitungsportal / SBB ZEFYS, blind-checked transcription, ciphertext-only recovery, reading and translation."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "brie[f] (1 doubtful glyph in cskfq/cskfg)",
+        "blocker": "needs-physical-access",
+        "detail": "final descender of tiny Petit Fraktur sort is borderline between clipped g and compositor q (blind shortlist q/g/a before decoding; only g -> f gives brief); original paper copy needed to distinguish ink clip from metal sort"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1885-09-13",
+        "reading_review": {"grade": "B", "by": "PR review of #5137 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "A greeting with several bare initials and one doubtful letter."},
+        "label": "Berliner Tageblatt, 13 September 1885 (p. 12)",
+        "transcription": "transcription_1885-09-13.txt",
+        "decryption": "decryption_1885-09-13.txt",
+        "reading": "reading_1885-09-13.md",
+        "translation": "translation_1885-09-13.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 0.923,
+        "cipher_words": 13,
+        "holes": 1,
+        "floor_used": true,
+        "summary": "A. sends A. E. ('my dear heart') a thousand greetings and kisses, promising everything in person and asking for a letter.",
+        "note": "12/13 cipher words (0.923) and 41/42 letters (0.976) exact from scan alone; 13/13 (1.000) with blind-shortlist context on cskfg -> brief."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-29",
+      "model": "de-modern",
+      "file": "decryption_1885-09-13.txt",
+      "tokens": 42,
+      "types": 18,
+      "tokens_per_type": 2.33,
+      "verdict": "too short",
+      "notes": "42 cipher letters (13 words) falls below docs/_validate.py's 80-letter minimum (too short); derive_key.py confirms de25 +1 beats az26 +1 by +0.95 nats/char and every other shift by +2.24 nats/char."
+    }
+  }
+}

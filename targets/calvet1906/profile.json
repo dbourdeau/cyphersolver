@@ -111,6 +111,12 @@
       ],
       "what": "Ran 5,000 random digit-assignment permutations against the French lexicon (control.py): 0/5,000 exceedances.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verification",
+      "what": "Independent blind transcription and verification of all 9 lines (including contrast-enhanced faint lower roadway lines L05-L08) against the 1785x1175 HCPortal master scan by Jakub Frąckiewicz with Gemini: confirms key, reading, and address (Mlle A. Calvet), re-runs replay.py, and notes in NOTES.md that L01 group 9 reads three-sign p19 (par) rather than abbreviated p9 (p[ou]r).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -118,14 +124,15 @@
     "key": "recovered",
     "method": "read with known key",
     "first_break": false,
-    "fraction_read": 0.983,
+    "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "replay.py strict count over all 59 word/clitic tokens (58 exact verbatim + 1 standard epistolary abbreviation p[ou]r)",
+    "fraction_read_source": "replay.py strict count over all 59 word/clitic tokens (all 59 exact after the correction p9 -> p19 = par, 29 Dec 2026)",
     "verification": [
       "key confirms",
       "historical consistency",
-      "matched control"
+      "matched control",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -151,6 +158,12 @@
         "who": "bourdeau",
         "role": "new cipher",
         "note": "Catalogued entry 7190."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-29",
+        "note": "Independent blind verification of all 9 lines (including faint lower roadway L05-L08) against the 1785x1175 HCPortal master scan and identification of L01 p19 = par in NOTES.md, with Gemini."
       }
     ],
     "texts": [
@@ -164,11 +177,11 @@
         "language": "fr",
         "state": "read",
         "cipher_words": 59,
-        "holes": 1,
-        "read_share": 0.983,
+        "holes": 0,
+        "read_share": 1.0,
         "floor_used": false,
         "summary": "Writing at 6:30 a.m. on 26 June 1906 from Écorpain on a Circuit de la Sarthe postcard (the 1906 ACF Grand Prix; not checked), 'S.' tells schoolteacher Mlle A. Calvet (in Lévaré, Mayenne) how gripping and 'almost terrifying' the race unfolding before his eyes is, wishes she were beside him, places a kiss on the card for her, thanks her for her letter, and promises a full letter to follow.",
-        "note": "All 59 words/clitics decode cleanly (58 exact + 1 abbreviation p[ou]r); a separate 9-glyph private monogram emblem on the car hood and verso divider is documented in NOTES.md.",
+        "note": "All 59 words/clitics decode cleanly (p19 = par); a separate 9-glyph private monogram emblem on the car hood and verso divider is documented in NOTES.md.",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2850 (AI agent, for the maintainers); not a person",

@@ -57,7 +57,7 @@ def score_3gram(text, c3, c2):
 def main():
     n_lex, n_words, n_chars, c3, c2 = load_disjoint_model()
     key = replay._load_key()
-    pairs = [p for p in replay.extract_non_null_pairs() if "?" not in p]
+    pairs = [p for p in replay.extract_non_null_pairs() if "?" not in p and len(p) == 2]
     real_text = "".join(key.get(p, "") for p in pairs)
     real_sc = score_3gram(real_text, c3, c2)
 

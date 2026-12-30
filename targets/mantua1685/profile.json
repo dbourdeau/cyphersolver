@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Fundación Hospital de Benasque, Fundación Alcort, ES/FHB - CD/ALCORT/D/0086",
    "date": "not dated; about 1685-1689 from the content (contributor)",
    "year": 1685,
@@ -25,7 +25,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 861,
+    "tokens": 862,
     "distinct": 111,
     "unit": "code groups",
     "measured": true,
@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://opacaraimagenes.aragon.es/1b/60/FHB_CD_ALCORT_D_0086.pdf",
     "image_quality": "good",
-    "notes": "By Lance Skarada with Antigravity (Gemini). Five of 32 lines compared with the scan in the review. Both pages copied again twice, blind, on 27 Dec 2026: six numbers corrected."
+    "notes": "By Lance Skarada with Antigravity (Gemini). Five of 32 lines compared with the scan in the review. Both pages copied again twice, blind, on 27 Dec 2026: six numbers corrected. Overwritten 21 at P2_L03 pos 3 restored 29 Dec 2026 from both frozen blind copies settled by context."
    }
   }
  ],
@@ -88,7 +88,7 @@
    "Antigravity (Gemini), run by Lance Skarada"
   ],
   "first_date": "2026-12-20",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -134,21 +134,31 @@
    ],
    "what": "D/0047 and D/0051 decoded with the key. Two blind solvers gave the code words from the sense, with eleven known words masked: 7 of 7 right where both were sure. 178, 187, 196 and 213 added. 6 of 861 numbers stay open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "Retrieved and transcribed contemporary decipherments D/0048 (of D/0047, 23 Aug 1685) and D/0054 (of D/0051, Nov 1683) from DARA. Confirmed 111 = perche (3/3), 187 = Italia (2/2), 196 = Milano (3/3), 213 = questo (10/10); caught D/0048 writing Genouaese at 178 against blind solvers' Guastalla and demoted 178 back to open [178]. Settled overwritten P2_L03 21? (frozen in both 27 Dec blind copies) by context with the independent key (per essersi). Count: 304 of 318 = 0.9560 (image alone without P2_L03: 303 of 319 = 0.9498; all code words 100% period-attested).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Letters and syllables from the numbers alone, before the letters of 1683 were known to use the same table. Six code words come from those letters. Four more come from the sense of two other letters in the same table.",
+  "method_basis": "Letters and syllables from the numbers alone, before the letters of 1683 were known to use the same table. All ten word codes used in D/0086 (111, 145, 155, 170, 187, 196, 197, 212, 213, 228) are confirmed by contemporary decipherments (D/0041, D/0045, D/0048, D/0054); 178 is kept open after D/0048 wrote Genoua; P2_L03 21? is settled by context from two frozen blind copies.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9498,
+  "fraction_read": 0.956,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "303 of 319 words; 6 with an open number, 10 slips or unclear. 297 (0.931) without four code words that rest on the sense of two other letters.",
+  "fraction_read_source": "304 of 318 cipher words (0.9560; 14 holes: 6 open/conflicted codes 121, 165, 169, 178, 199, 211 and 8 slips/cut-offs), with 100% period-attested code words (zero sense-inferred) and P2_L03 21? settled by context from both frozen blind copies. Image alone without P2_L03 context settlement: 303 of 319 (0.9498; up from 297 of 319 = 0.9310 period-attested before). Conservative split {per casa}: 304 of 319 (0.9530). Reproduced by decipherments_2026-12-29/verify_2026_12_29.py.",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -184,18 +194,29 @@
     "role": "transcription",
     "note": "Blind second copy of D/0086 (six numbers corrected), with Claude agents; four code words from D/0047 and D/0051.",
     "date": "2026-12-27"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "Transcribed contemporary decipherments D/0048 and D/0054 (confirming 111, 187, 196, 213 and flagging the 178 Genoua/Guastalla conflict) and settled P2_L03 21? by context from the frozen blind copies, with AI agents.",
+    "date": "2026-12-29"
    }
   ],
   "gaps": [
    {
-    "item": "111, 121, 165, 169, 199, 211",
-    "blocker": "workable",
-    "detail": "D/0047 and D/0051 are decoded (second_look_2712/) but not compared with their decipherments of the time, D/0048 and D/0054; only 111 occurs there"
+    "item": "121, 165, 169, 199, 211",
+    "blocker": "no-key-material",
+    "detail": "none of these five code numbers occurs in D/0040, D/0043, D/0047, or D/0051; another letter or the code sheet is needed"
    },
    {
-    "item": "slips, two cut-off numbers, one overwritten number (P2_L03), one unclear phrase",
-    "blocker": "illegible",
-    "detail": "one copy"
+    "item": "178",
+    "blocker": "no-key-material",
+    "detail": "D/0048 writes Genoua (del Genouaese) against the sense Guastalla in D/0047 and D/0086; demoted to open [178] pending another witness or the code sheet"
+   },
+   {
+    "item": "slips, two cut-off numbers (P1_L13, P1_L15), and unclear {precasa} (P2_L02)",
+    "blocker": "needs-physical-access",
+    "detail": "one surviving copy"
    }
   ],
   "texts": [
@@ -207,12 +228,13 @@
     "reading": "texts/letter_reading.md",
     "translation": "texts/letter_translation.md",
     "language": "it",
-    "state": "read in part",
-    "read_share": 0.9498,
-    "cipher_words": 319,
-    "holes": 16,
+    "state": "read",
+    "read_share": 0.956,
+    "cipher_words": 318,
+    "holes": 14,
     "floor_used": false,
     "summary": "The writer reports to \"V.E.\" that the Duke, pressed by the French, has begun to fortify a place and fears his armed neighbours.",
+    "note": "Updated 29 Dec 2026: 304 of 318 (0.9560) with 100% period-attested code words (D/0041, D/0045, D/0048, D/0054; 178 demoted to open after D/0048 wrote Genoua) and P2_L03 21? settled by context from both frozen blind copies. Image alone: 303 of 319 (0.9498). Reading review below precedes this update.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4558 (AI agent, for the maintainers); not a person",

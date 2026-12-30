@@ -134,7 +134,7 @@ code	kind	value	grade	source
 2428	nomenclator	Moskowitiske (Moskowiter)	rosetta_glossed	R0001373/74/77 fol.586
 2444	nomenclator	myndig (mund)	r4126_keybook	DECODE R4126 p.11 col.2 (with superscript ig = myndig)
 2456	nomenclator	modet (Mut)	rosetta_glossed	R0001373/74/77 fol.894
-2468	nomenclator	moder (Mutter)	inferred_alpha_context	F1208 L10: som een 2468; alpha 2456 Mut < 2468 < 2487 Nation
+2468	nomenclator	moder (Mutter)	r4126_keybook	DECODE R4126 p.11 col.3 (2468 = Mutter); F1208 L10
 2487	nomenclator	nation / Nation (Nation)	rosetta_glossed	R0001373/74/77 fol.894, fol.895
 2510	nomenclator	Nÿe (Neu)	rosetta_glossed	R0001373/74/77 fol.586, fol.587
 2519	nomenclator	nÿe (neun)	rosetta_glossed	R0001373/74/77 fol.895
@@ -154,7 +154,7 @@ code	kind	value	grade	source
 2699	nomenclator	personer (Personen)	r4126_keybook	DECODE R4126 p.12 col.2
 2701	nomenclator	persuasion (persuasion)	r4126_keybook	DECODE R4126 p.12 col.2
 2731	nomenclator	plågar (plagen)	rosetta_glossed	R0001373/74/77 fol.587
-2757	nomenclator	posi[tur] (Positur)	rosetta_glossed	R0001373/74/77 fol.586
+2757	nomenclator	Posten (Post)	r4126_keybook	DECODE R4126 p.12 col.3 (2757 = Post; corrects earlier Rosetta gloss guess posi[tur])
 2767	nomenclator	practiken (Practicken)	r4126_keybook	DECODE R4126 p.12 col.4
 2780	nomenclator	praejuditz (præjuditz)	r4126_keybook	DECODE R4126 p.12 col.4
 2806	nomenclator	Principem (Prince)	r4126_keybook	DECODE R4126 p.12 col.4
@@ -167,7 +167,7 @@ code	kind	value	grade	source
 2906	nomenclator	reputation (Reputation)	rosetta_glossed	R0001373/74/77 fol.895
 2909	nomenclator	tala / talat (reden)	rosetta_glossed	R0001373/74/77 fol.586, fol.587
 2923	nomenclator	Regiment (Regiment)	r4126_keybook	DECODE R4126 p.13 col.1 (corrects earlier contextual guess Rijket)
-2931	nomenclator	recte (recte)	rosetta_glossed	R0001373/74/77 fol.587
+2931	nomenclator	Reich / rike (reich)	r4126_keybook	DECODE R4126 p.13 col.1 (2931 = reich; corrects earlier Rosetta gloss guess recte)
 2939	nomenclator	Rijksens Ständer (Reichs Ständ)	r4126_keybook	DECODE R4126 p.13 col.2
 2976	nomenclator	resolution (Resolution)	rosetta_glossed	R0001373/74/77 fol.586, fol.587
 2977	nomenclator	respect (Respekt)	rosetta_glossed	R0001373/74/77 fol.1263
@@ -263,7 +263,7 @@ u	function	är / ähr	rosetta_glossed	R0001373/74/77 fol.586, fol.587, fol.894
 uu	function	af / om (von)	rosetta_glossed	R0001373/74/77 fol.586, fol.587, fol.894
 v	function	ty (denn/weil)	rosetta_glossed	R0001373/74/77 fol.1263
 ww	function	för / före / förende (vor)	rosetta_glossed	R0001373/74/77 fol.587, fol.1263
-§	function	the / de	rosetta_glossed	Chancery loop glyph [g/S] in Pass A/B
+§	function	die / the (die)	r4126_keybook	DECODE R4126 p.17 (4029 = die; chancery loop glyph [g/S])
 200	nomenclator	allein	r4126_keybook	DECODE R4126 p.2 col.6
 208	nomenclator	Also	r4126_keybook	DECODE R4126 p.2 col.6
 443	nomenclator	Bedachtsamb	r4126_keybook	DECODE R4126 p.3 col.5
@@ -304,3 +304,4 @@ e.10	function	zum	r4126_keybook	DECODE R4126 p.17 (4008)
 alpha	function	ab	r4126_keybook	DECODE R4126 p.17 (4010)
 ff	function	nichts	r4126_keybook	DECODE R4126 p.17 (3985 nichts)
 ss	function	under	r4126_keybook	DECODE R4126 p.17 (3997 vnder)
+b.6	function	wie / som (wie)	r4126_keybook	DECODE R4126 p.17 (4004 b.6 = wie)

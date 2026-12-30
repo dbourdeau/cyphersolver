@@ -1,0 +1,65 @@
+# Blind scan collation of lab transcriptions vs yrasool (CC BY 4.0, dbourdeau/cyphersolver#1978, 28 Dec 2026)
+# Every disagreement, split, struck-through group, folio number, and '*' witness flag checked on native pdfimages scans (658_1.pdf) blind to key and plaintext.
+sheet	slot	pdf_page	line	lab_token	yrasool_token	kind	settled	winner	eye_check	visual_note
+6915_pp54_56_58	37	54	L4	891*	89?	diff	891	scan/lab	yes	Dot at i-dot height above short vertical stroke; matches hand's dotted 1, though shorter than usual (eye_check)
+6915_pp54_56_58	38	54	L4	164*	164	agree_star	164	agree/scan	no	Clear dotted 1, 6, 4
+6915_pp54_56_58	57	54	L6	1?3*	??3	diff	??3	scan/yr	yes	Two operator dots (..3) before 3; first mark has no i-dot above it (eye_check)
+6915_pp54_56_58	107	54	L10	354	???	diff	354	scan/lab	yes	Red-channel scan removes red crayon circle; 354 is clearly legible under a grey-pencil bar/arrow (eye_check)
+6915_pp54_56_58	125	54	L14	2	---	lab_only	~2~	scan/yr	no	Aborted digit 2 at left margin struck through with horizontal line; excluded
+6915_pp54_56_58	126	54	L14	2*	?2?	diff	?	scan	no	Operator wrote a single question mark after struck ~2~, before 2.. (2??)
+6915_pp54_56_58	129	54	L14	353	35?	diff	353	scan/lab	no	Red-channel scan removes red crayon loop touching final 3; crisp 353
+6915_pp54_56_58	171	54	L17	563*	563	agree_star	563	agree/scan	no	Clear 5, 6, 3
+6915_pp54_56_58	217	54	L21	589	5?9	diff	589	scan/lab	no	Clear 5, two-loop 8, 9
+6915_pp54_56_58	222	54	L22	549	5?9	diff	549	scan/lab	no	Clear 5, open-top angular 4 matching adjacent 462, 9
+6915_pp54_56_58	231	54	L23	1?9	??9	diff	1?9	scan/lab	no	Clear dotted 1 (dot directly above short stem), mid-line dot, 9
+6915_pp54_56_58	234	54	L23	563	?563	diff	563	scan/lab	no	Two tiny stray ink specks before 563, not a digit; 563 is a clean 3-digit group
+6915_pp54_56_58	273	56	L1	4*	---	lab_only	~4~	scan/yr	no	Aborted digit 4 at left margin crossed out with two horizontal strokes before 423; excluded
+6915_pp54_56_58	315	56	L4	42*	[x 421]	lab_only	~421~	scan/yr	no	Group at right end of line struck through with heavy horizontal line; excluded
+6915_pp54_56_58	333	56	L6	263	2?3	diff	263	scan/lab	no	Clear 2, tall-stemmed 6 matching nearby 246/886, 3
+6915_pp54_56_58	531	56	L24	164*	?64	diff	164	scan/lab	no	Clear dotted 1, 6, 4 matching 164 on L27
+6915_pp54_56_58	534	56	L25	7?	??	diff	??	scan/yr	no	Two handwritten question marks (first carries a short crossbar like p.58 L3), not 7?
+6915_pp54_56_58	555	56	L27	354*	[x 354]	lab_only	~354~	scan/yr	no	First of three groups (354 539 .19) struck through with double horizontal lines; excluded
+6915_pp54_56_58	556	56	L27	539	[x 539]	lab_only	~539~	scan/yr	no	Second of three struck-through groups; excluded
+6915_pp54_56_58	557	56	L27	?19	[x ?19]	lab_only	~?19~	scan/yr	no	Third of three struck-through groups; excluded
+6915_pp54_56_58	559	56	L27	674*	---	lab_only	FOLIO	scan/yr	no	Archive grey-pencil folio number 674 at bottom-right corner (between 673 on p.54 and 675 on p.58); excluded
+6915_pp54_56_58	603	58	L4	412*	[x 412]	lab_only	~412~	scan/yr	no	First of three groups (412 156 753) struck through with triple horizontal lines; excluded
+6915_pp54_56_58	604	58	L4	156	[x 156]	lab_only	~156~	scan/yr	no	Second of three struck-through groups; excluded
+6915_pp54_56_58	605	58	L4	753	[x 753]	lab_only	~753~	scan/yr	no	Third of three struck-through groups; excluded
+6915_pp54_56_58	646	58	L8	577	57?	diff	577	scan/lab	no	Both second and third digits have clear horizontal 7 crossbars and no i-dot
+6915_pp54_56_58	733	58	L16	823*	823	agree_star	823	agree/scan	no	Clear 8, curved-base 2, 3 (in closing block after 3050 gr)
+6915_pp54_56_58	739	58	L16	823*	8?3	diff	8?3	scan/yr	yes	Middle digit overwritten: shows both looped base of 2 and horizontal crossbar of 7 (eye_check)
+p18	3	18	L1	424	724	diff	424	scan/lab	no	First digit is an open-top U-bowl 4 with no crossbar, identical to 4 in 421 and final 4; every 7 on p.18 is crossed
+p18	67	18	L7	531*	531	agree_star	531	agree/scan	no	Clear 5, 3, dotted 1
+p18	195	18	L20	133*	133	agree_star	133	agree/scan	no	Clear slanted 1 (no crossbar), 3, 3
+p18	240	18	L24	834	934	diff	834	scan/lab	yes	First digit shows two closed loops (8) matching 884 above it; faint stain behind glyph (eye_check)
+p20	1	20	L1	439*	?39	diff	439	scan/lab	no	Clear open-top 4 with no crossbar (matching 423); colon precedes group, red crayon crosses 39
+p20	4	20	L1	789	78?	diff	789	scan/lab	no	Clear closed-oval 9 matching 579/999 on same line
+p20	31	20	L3	561	5?1	diff	561	scan/lab	no	Clear 6 matching 462 immediately before it
+p20	42	20	L4	895	8?5	diff	895	scan/lab	no	Clear 9 matching 789/999 on same line
+p20	62	20	L6	159	1?9	diff	159	scan/lab	no	Clear integral-shaped 5 matching 159 on L3 and L8
+p20	84	20	L8	579*	579	agree_star	579	agree/scan	no	Clear 5, crossed 7, 9
+p20	119	20	L11	786*	7?6	diff	786	scan/lab	no	Clear crossed 7, two-loop 8 matching 786 earlier on same line, 6
+p20	129	20	L12	561	56?	diff	561	scan/lab	no	Clear 561; diagonal strike of archive folio 646 below touches foot of 1
+p22	45	22	L5	789561	789 561	split	789 561	scan/yr	no	Six digits written without gap; unambiguously two 3-digit groups 789 and 561
+p22	56	22	L6	424	724	diff	424	scan/lab	no	First digit is an open-top angular 4 with no crossbar (paper speck floats above); all 29 sevens on p.22 are crossed
+p22	59	22	L6	593*	593	agree_star	593	agree/scan	no	Clear 5, retraced 9, 3
+p22	64	22	L7	129*	129	agree_star	129	agree/scan	no	Clear 1, 2, 9
+p22	65	22	L7	???*	[x]	lab_only	~???~	scan/yr	no	Heavily scribbled-out group between 129 and 139; excluded
+p22	115	22	L11	934623	934 623	split	934 623	scan/yr	no	Six digits written without gap; unambiguously two 3-digit groups 934 and 623
+p22	138	22	L13	471	971	diff	471	scan/lab	yes	First digit shows open V-top and horizontal bar into stem like adjacent 465, though narrow enough that cramped 971 cannot be wholly excluded (eye_check)
+p61	23	61	L3	?	???	notation	?	agree/scan	no	Operator wrote a single question mark for missed group
+p61	24	61	L3	?	???	notation	?	agree/scan	no	Operator wrote a second question mark for missed group
+p61	89	61	L9	251*	251	agree_star	251	agree/scan	no	Clear 2, 5, dotted 1; red crayon runs left of 2
+p61	174	61	L17	879	[x 879]	lab_only	~879~	scan/yr	no	Struck through with two horizontal lines between 864 and 789; excluded
+p61	204	61	L20	451*	457	diff	451	scan/lab	no	Third digit has clear i-dot above and no crossbar (5's flag touches top of 1); contrast crossed 7 in 457 on p.65
+p61	256	61	L25	051*	05?	diff	051	scan/lab	no	Clear 0, 5, dotted 1 with no crossbar
+p63	7	63	L1	7*	[x]	lab_only	~7~	scan/yr	no	Aborted digit 7 crossed out between 934 and 789; excluded
+p63	42	63	L4	357	35?	diff	351	scan	no	Third digit has clear i-dot above and no crossbar (5's flag meets top of 1); both lab (357) and yrasool (35?) missed the i-dot
+p63	101	63	L10	94	94?	diff	94	scan/lab	no	Two digits 94 clearly written with no dot
+p63	107	63	L10	513*	513	agree_star	513	agree/scan	no	Clear 5, dotted 1 (no crossbar), 3
+p63	128	63	L12	589*	589	agree_star	589	agree/scan	no	Clear 5, 8, 9
+p63	135	63	L13	?	???	notation	?	agree/scan	no	Operator wrote a single question mark
+p63	136	63	L13	?	???	notation	?	agree/scan	no	Operator wrote a second question mark
+p63	141	63	L13	61	?61	diff	61	scan/lab	no	Two digits 6 and dotted 1 written without dot (slight gap before 6)
+p63	194	63	L18	211*	[x 261]	lab_only	~211~	scan/yr	no	Group 211 (two dotted 1s) struck through with two horizontal lines between 246 and 561; excluded
+p63	281	63	L27	679*	---	lab_only	FOLIO	scan/yr	no	Archive grey-pencil folio number 679 at bottom-right corner (between 678 on p.61 and 680 on p.65); excluded

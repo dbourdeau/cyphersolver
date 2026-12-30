@@ -32,9 +32,19 @@ def decrypt(ct, order):
     return "".join(buf)
 
 
+def load_stream():
+    raw = "".join(c for c in text("ciphertext.txt").lower() if c.isalpha() or c == "?")
+    # Explicit 2-group wire slip on p. 53 line 3 (see NOTES.md):
+    # 4-letter 'epmt' lacks its 5th letter (R18 C23 of 'proek[t]a' -> 'epmt?'),
+    # and 5-letter 'eqnae' carries a spurious scribe-inserted 'n' between the end
+    # of C23 ('eq') and the start of C24 ('ae') -> 'eqae'. Net length stays 617.
+    assert "aplexepmttoxeoeqnaeokbil" in raw
+    return raw.replace("aplexepmttoxeoeqnaeokbil", "aplexepmt?toxeoeqaeokbil", 1)
+
+
 def measure():
     key = load_key()
-    ct = "".join(c for c in text("ciphertext.txt").lower() if c.isalpha() or c == "?")
+    ct = load_stream()
     assert len(ct) == key["declared_length"]
     grid = decrypt(ct, key["send_to_plain"])
     assert grid == "".join(text("decryption.txt").splitlines())

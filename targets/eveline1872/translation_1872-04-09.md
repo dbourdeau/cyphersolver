@@ -1,0 +1,5 @@
+# 9 April 1872: English
+
+Eveline. My beloved Buschelkopf ("bushy-head"). I travel home again Thursday. I am among happy, cheerful people there, [but] I am not happy without you. My friend walks past almost daily at half past two; he has a letter [written] in pencil that he wants to toss over. Can you toss a note over the railing/gate (*übers Gitter*)? When I drive past, a handkerchief in [your] hand will tell [me] that you read my words. Thursday farewell; Saturday news again. A thousand kisses, my darling wife; read with caution. Your eternally faithful husband, Allan.
+
+Notes: Published on Tuesday 9 April 1872, the exact day promised in the 6 April notice ("next letter Tuesday"), confirming his departure home on Thursday (four days after 6 April) and announcing the next notice for Saturday (13 April). "glüklich(en)" (without c), "das" (for *daß*), and "ließ" (for imperative *lies*) are the writer's own spellings in the cipher. Nine printed `u`-for-`n` sorts (plus dittographic `uieb` before `nib` in row 10, col. 1) stem from the typesetter misreading 19th-century Kurrent `n` as `u` in reversed words.

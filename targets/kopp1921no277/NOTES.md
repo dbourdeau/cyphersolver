@@ -35,7 +35,7 @@ Soviet Berlin trade representative Boris Stomonyakov (via Viktor Kopp) reports t
 
 ## Remaining gaps
 
-- 22 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 3-4 with no parallel NARA M316 or Moscow outgoing copy staged
+- 19 bracketed word(s) affected by single-digit wireless reception slips or missing figures in single-witness Polish intercept sheet - blocker: workable; Single-witness Polish radio-intercept copy in I_301_8_660_4.pdf pp. 3-4 with no parallel NARA M316 or Moscow outgoing copy staged
 
 ## Escalation
 
@@ -58,3 +58,12 @@ The other groups have to be compared too, above all those with a 2, a 9, or a 7 
 
 ### 220 DPI scan verification (25 Dec 2026)
 Checked all groups on pp. 3-4 at 220 DPI, including tight crops of grp[94] (19172, p. 4 L3) and grp[109] (01182, p. 4 L5) compared directly against p. 4 L4 reference groups 24202 and 87572. On p. 4, every 7 carries a bold horizontal crossbar (e.g., 36725, 19172[3], 70314, 74143, 87572[1,3]), whereas the final digit of both 19172 and 01182 is an unbarred cursive 2 with bottom loop identical to 24202 and 87572[4]. Both are therefore retained as inked (19172, 01182) as copyist Zymarski's own 7->2 transcription slips when copying from Grajkowski's intercept; all remaining gaps are marked blocker: illegible.
+
+## 250 DPI Scan Re-Verification (29 December 2026)
+
+- Re-checked every remaining bracketed group against 250 DPI archival renders of CAW-WBH I.301.8.660 part 4, PDF pp. 3–4 (applying both post-merge review corrections missed in commit `b928a9be` plus 1 additional crossbar-`7` fix):
+  - group 39 (`31216` -> `31716`, p. 3 row 8 col 1: crossbar `7`): pair `22` (`во`) -> `72` (`ль`) -> **Гульберг** (exact)
+  - group 94 (`19172` -> `19177`, p. 4 row 3 col 6: crossbar `7`): pair `42` (`ия`) -> `47` (`в`) -> **процентов** (exact)
+  - group 109 (`01182` -> `01187`, p. 4 row 5 col 7: crossbar `7`): pair `02` (`ны`) -> `07` (`л`) -> **Для** (exact)
+- Confirmed all 19 remaining bracketed words reflect the actual ink on the Polish intercept sheets.
+- Updated replay counts: **51/70 exact words (72.9%)**, 270/298 exact pairs (90.6%), 0.0% unmarked.

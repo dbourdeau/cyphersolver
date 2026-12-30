@@ -2,7 +2,7 @@
 
 **Source:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/143, PDF pp. 23–29 (telegram no. 5, Toluca to Zimapán, 9 January 1918, key "undécima").
 
-Clear Spanish on the first and last sheets is printed in roman; deciphered text is in **bold**. Sixty-seven words with letter-level discrepancies against the mechanical key output are bracketed in `replay.py` and documented in `NOTES.md`; the bare code `33` (`h`) on `P024` before `lograr` is left open as `[...]` (198/266 cipher words exact = 74.4%; status: in progress).
+Clear Spanish on the first and last sheets is printed in roman; deciphered text is in **bold**. Seventy words with letter-level discrepancies against the mechanical key output (including words spanning 18 half-seen cut or punched numbers) are bracketed in `replay.py` and documented in `NOTES.md`; the bare code `33` (`h`) on `P024` before `lograr` is left open as `[...]` (196/267 cipher words exact = 73.4%; status: in progress).
 
 > De Toluca á Zimapán el 9 de Enero de 1918.
 > Sr. Gral. de Div. Pablo González, Nº 5.

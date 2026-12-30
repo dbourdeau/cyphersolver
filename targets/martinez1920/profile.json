@@ -120,11 +120,12 @@
    "control.py"
   ],
   "models": [
-   "claude-opus-5.5"
+   "claude-opus-5.5",
+   "Google Gemini in Antigravity (independent blind verification, 29 Dec 2026)"
   ],
   "sessions": 1,
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -148,9 +149,10 @@
    "what": "control.py: key scores -2.423 against a mean of -4.388 and a best of -3.204 for 5,000 shuffles (z = 4.7).",
    "result": "worked"
   },
-  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 191 tokens, 20 types, es-modern order 4: reading -2.236 per letter; random keys -6.446 (z 5.1); key annealed onto shuffled ciphertext best -3.421 (mean -3.573, z 9.9); annealer on the real text -2.544. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 190 tokens, 20 types, es-modern order 4: reading -2.231 per letter; random keys -6.452 (z 5.1); key annealed onto shuffled ciphertext best -3.395 (mean -3.492, z 14.4); annealer on the real text -2.631. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-29", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "Independent blind transcription by kubafracek (with Google Gemini in Antigravity) from UNM item 5842 PDF pp. 47-48 (300 dpi + zoomed crops) before reading repo files: 190/191 tokens match exactly (ob.p47 90/91, ma.p48 100/100); single discrepancy at ob.p47 pos 7 where the form clearly reads 77 (clerk's slip for 17 = s in distrito, matching catalogue #11826). ob.p47 pos 24 (36) shows a heavily overwritten first digit; all other doubtful cells (ob.p47 pos 4 41, pos 22 36; ma.p48 pos 22 38, pos 26 17, pos 54 14, pos 98 36) and Num. 2 confirmed. Re-ran docs/_replay.py martinez1920 (reproduces) and control.py (z = 4.7, 0/5,000 as good).", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 191, "types": 20, "tokens_per_type": 9.55, "score": -2.236, "nulls": {"random keys": {"n": 200, "mean": -6.446, "sd": 0.825, "max": -4.519, "z": 5.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.573, "sd": 0.135, "max": -3.421, "z": 9.9, "p": 0.1429}}, "power": -2.544, "verdict": "pass", "notes": "claimed per-occurrence score -2.236; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.544"}, 
+ "outcome": {"validation": {"date": "2026-12-29", "model": "es-modern", "file": "validation.tsv", "tokens": 190, "types": 20, "tokens_per_type": 9.5, "score": -2.231, "nulls": {"random keys": {"n": 200, "mean": -6.452, "sd": 0.825, "max": -4.473, "z": 5.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.492, "sd": 0.087, "max": -3.395, "z": 14.4, "p": 0.1429}}, "power": -2.631, "verdict": "pass", "notes": "claimed per-occurrence score -2.231; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.631"}, 
   "method": "key recovered from ciphertext-only",
   "class": "read in part",
   "key": "recovered",
@@ -160,11 +162,11 @@
    "key recovered"
   ],
   "key_evidence": "Annealing gives the Spanish text unaided; both copies read the same; control z = 4.7.",
-  "fraction_read": 0.743,
+  "fraction_read": 0.714,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 26 of 35 words: 14 of 16 in ob, 12 of 19 in ma. docs/_replay.py: 6 more words are exact once the declared second values are allowed (15 n and 25 m in the Mastache copy; 35 q in que), and 3 are corrected.",
-  "verification": ["matched control", "historical consistency", "statistical test"],
+  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 25 of 35 words: 13 of 16 in ob, 12 of 19 in ma. docs/_replay.py: 6 more words are exact once the declared second values are allowed (15 n and 25 m in the Mastache copy; 35 q in que), and 4 are corrected.",
+  "verification": ["matched control", "historical consistency", "statistical test", "independent verification"],
   "provenance": "contributed",
   "credits": [
    {
@@ -178,6 +180,12 @@
     "role": "solution",
     "note": "transcription, key, reading and translation, with Anthropic Claude",
     "date": "2026-12-22"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "Independent blind transcription from UNM item 5842 PDF pp. 47-48 (190/191 exact match; ob.p47 pos 7 reads 77 for 17 on the form), palaeographic notes, and replay/control check (with Gemini in Antigravity)",
+    "date": "2026-12-29"
    }
   ],
   "key_file": "key.tsv",
@@ -202,21 +210,20 @@
     "reading": "reading.md",
     "reading_section": "## ob",
     "translation": "translation.md",
-    "state": "read",
+    "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
     "cipher_words": 16,
-    "holes": 2,
-    "read_share": 0.875,
+    "holes": 3,
+    "read_share": 0.8125,
     "summary": "The district is in agreement and calm; awaiting orders.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3164 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-22",
-     "note": "Two plain sentences; two words need a second value or a correction."
-    },
-    "floor_used": true
+     "note": "Two plain sentences; three words need a second value or a correction."
+    }
    },
    {
     "doc": "ma",

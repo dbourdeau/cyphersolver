@@ -1,0 +1,3990 @@
+{
+  "A-2244": {
+    "name": "A-2244",
+    "total_words": 16,
+    "as_received": 13,
+    "one_morse_slip": 0,
+    "one_other_slip": 0,
+    "one_marked_slip": 0,
+    "unread": 3,
+    "share_as_received": 0.8125,
+    "share_with_morse1": 0.8125,
+    "share_with_1slip": 0.8125,
+    "boundary_dot_words": 1,
+    "rendered": "[...] اولدقجه [...] ایدر ظنندهیم و فقط هر حالده· روس قطعاتیله بر اختلاف چیقارلمامسی فكر ق[ط]عی[س]نده[-][…]",
+    "hole_letters": [
+      2,
+      5
+    ],
+    "audit": [
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "اولدقجه",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ایدر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ظنندهیم",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "فقط",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "هر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "حالده·",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "روس",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "قطعاتیله",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "بر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "اختلاف",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "چیقارلمامسی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "فكر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ق[ط]عی[س]نده[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "128"
+            ],
+            "ط"
+          ],
+          [
+            "morse1",
+            [
+              "236"
+            ],
+            "س"
+          ],
+          [
+            "del",
+            [
+              "?"
+            ],
+            "·"
+          ]
+        ]
+      }
+    ]
+  },
+  "A-0412": {
+    "name": "A-0412",
+    "total_words": 45,
+    "as_received": 20,
+    "one_morse_slip": 5,
+    "one_other_slip": 2,
+    "one_marked_slip": 7,
+    "unread": 18,
+    "share_as_received": 0.4444,
+    "share_with_morse1": 0.5556,
+    "share_with_1slip": 0.6,
+    "boundary_dot_words": 1,
+    "rendered": "[…]ی[ر]مش اولدیغی ب[ر] نو[ط]ه[د]ه موسقوه توركیه سفار[-][…] [ی]اپاجغ[ی] هر نوع تب[ل]یغاتك ا[ن]قره [ح]كومتنه یاپلمش كبی [ت]لقی· ایده[ج]كنی بیا[ن] ایتمسی [ج]الب دقتدر ب[و] خصوصده [چ]یچرینه لازم كلان جواب ویرلمش ایسمده مدیو[ا]نی[ن]ك موسقووایه [...] […][-][ت]لغراف[ل]ر طربزو[ن] ویا قا[ر]ص تلغراف[خ]انهلری ت[و]اپسه ویا [ت]فلی[س]ه [چ]كم[ه]دن اول موسقووا[-] تركیا س[ف]ا[-][…]",
+    "hole_letters": [
+      3
+    ],
+    "audit": [
+      {
+        "word": "[…]ی[ر]مش",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "439"
+            ],
+            "ر"
+          ]
+        ]
+      },
+      {
+        "word": "اولدیغی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ب[ر]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "239"
+            ],
+            "ر"
+          ]
+        ]
+      },
+      {
+        "word": "نو[ط]ه[د]ه",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "139"
+            ],
+            "ط"
+          ],
+          [
+            "morse1",
+            [
+              "223"
+            ],
+            "د"
+          ]
+        ]
+      },
+      {
+        "word": "موسقوه",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "توركیه",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "سفار[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "423"
+            ],
+            "و"
+          ]
+        ]
+      },
+      {
+        "word": "[ی]اپاجغ[ی]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "375"
+            ],
+            "ی"
+          ],
+          [
+            "far",
+            [
+              "359"
+            ],
+            "ی"
+          ]
+        ]
+      },
+      {
+        "word": "هر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "نوع",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "تب[ل]یغاتك",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "ins_missing",
+            [],
+            "ل"
+          ]
+        ]
+      },
+      {
+        "word": "ا[ن]قره",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "ins_missing",
+            [],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "[ح]كومتنه",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "657"
+            ],
+            "ح"
+          ]
+        ]
+      },
+      {
+        "word": "یاپلمش",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "كبی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ت]لقی·",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "ins_missing",
+            [],
+            "ت"
+          ]
+        ]
+      },
+      {
+        "word": "ایده[ج]كنی",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "356"
+            ],
+            "ج"
+          ]
+        ]
+      },
+      {
+        "word": "بیا[ن]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "326"
+            ],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "ایتمسی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ج]الب",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "356"
+            ],
+            "ج"
+          ]
+        ]
+      },
+      {
+        "word": "دقتدر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ب[و]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "413"
+            ],
+            "و"
+          ]
+        ]
+      },
+      {
+        "word": "خصوصده",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[چ]یچرینه",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "826"
+            ],
+            "چ"
+          ]
+        ]
+      },
+      {
+        "word": "لازم",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "كلان",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "جواب",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ویرلمش",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ایسمده",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "مدیو[ا]نی[ن]ك",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "795"
+            ],
+            "ا"
+          ],
+          [
+            "ins_missing",
+            [],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "موسقووایه",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[…][-][ت]لغراف[ل]ر",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "462"
+            ],
+            "ك"
+          ],
+          [
+            "del",
+            [
+              "561"
+            ],
+            "ی"
+          ],
+          [
+            "del",
+            [
+              "794"
+            ],
+            "·"
+          ],
+          [
+            "other1",
+            [
+              "424"
+            ],
+            "ت"
+          ],
+          [
+            "ins_missing",
+            [],
+            "ل"
+          ]
+        ]
+      },
+      {
+        "word": "طربزو[ن]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "315"
+            ],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "ویا",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "قا[ر]ص",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "149"
+            ],
+            "ر"
+          ]
+        ]
+      },
+      {
+        "word": "تلغراف[خ]انهلری",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "123"
+            ],
+            "خ"
+          ]
+        ]
+      },
+      {
+        "word": "ت[و]اپسه",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "426"
+            ],
+            "و"
+          ]
+        ]
+      },
+      {
+        "word": "ویا",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ت]فلی[س]ه",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "423"
+            ],
+            "ت"
+          ],
+          [
+            "other1",
+            [
+              "463"
+            ],
+            "س"
+          ]
+        ]
+      },
+      {
+        "word": "[چ]كم[ه]دن",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "826"
+            ],
+            "چ"
+          ],
+          [
+            "far",
+            [
+              "623"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "اول",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "موسقووا[-]",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "421"
+            ],
+            "ت"
+          ]
+        ]
+      },
+      {
+        "word": "تركیا",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "س[ف]ا[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "471"
+            ],
+            "ف"
+          ],
+          [
+            "del",
+            [
+              "577"
+            ],
+            "·"
+          ]
+        ]
+      }
+    ]
+  },
+  "A-0411": {
+    "name": "A-0411",
+    "total_words": 23,
+    "as_received": 7,
+    "one_morse_slip": 3,
+    "one_other_slip": 4,
+    "one_marked_slip": 7,
+    "unread": 9,
+    "share_as_received": 0.3043,
+    "share_with_morse1": 0.4348,
+    "share_with_1slip": 0.6087,
+    "boundary_dot_words": 1,
+    "rendered": "[-]بی[ن] الم[ل]لی· مو[س]ق[و]واده [ا]جتماع اید[ه]جكدر توركیا و [ا]ستانبووله كوندریلا[ن] بعض ماءمور [م]خصوصلر [م]عر[ف]تیله بو اجتم[ا]عده اورال[ر][-][…] اعض[ا] اشتراكی [...] اجتم[اعد]ه [ت]وركیادن اعضا [...]",
+    "hole_letters": [
+      6,
+      5
+    ],
+    "audit": [
+      {
+        "word": "[-]بی[ن]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "136"
+            ],
+            "ب"
+          ],
+          [
+            "morse1",
+            [
+              "265"
+            ],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "الم[ل]لی·",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "673"
+            ],
+            "ل"
+          ]
+        ]
+      },
+      {
+        "word": "مو[س]ق[و]واده",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "216"
+            ],
+            "س"
+          ],
+          [
+            "other1",
+            [
+              "123"
+            ],
+            "و"
+          ]
+        ]
+      },
+      {
+        "word": "[ا]جتماع",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "781"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "اید[ه]جكدر",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "932"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "توركیا",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ا]ستانبووله",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "845"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "كوندریلا[ن]",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "partial1",
+            [
+              "?64"
+            ],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "بعض",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ماءمور",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[م]خصوصلر",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "931"
+            ],
+            "م"
+          ]
+        ]
+      },
+      {
+        "word": "[م]عر[ف]تیله",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "984"
+            ],
+            "م"
+          ],
+          [
+            "ins_missing",
+            [],
+            "ف"
+          ]
+        ]
+      },
+      {
+        "word": "بو",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "اجتم[ا]عده",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "?25",
+              "894"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "اورال[ر][-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "conflict_morse1",
+            [
+              "239",
+              "139"
+            ],
+            "ر"
+          ],
+          [
+            "del",
+            [
+              "423",
+              "423"
+            ],
+            "و"
+          ],
+          [
+            "del",
+            [
+              "264",
+              "264"
+            ],
+            "ن"
+          ],
+          [
+            "del",
+            [
+              "678",
+              "678"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "832",
+              "832"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "اعض[ا]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "conflict_morse1",
+            [
+              "895",
+              "896"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "اشتراكی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "اجتم[اعد]ه",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "898"
+            ],
+            "ا"
+          ],
+          [
+            "other1",
+            [
+              "565"
+            ],
+            "ع"
+          ],
+          [
+            "morse1",
+            [
+              "113"
+            ],
+            "د"
+          ]
+        ]
+      },
+      {
+        "word": "[ت]وركیادن",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "497"
+            ],
+            "ت"
+          ]
+        ]
+      },
+      {
+        "word": "اعضا",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      }
+    ]
+  },
+  "A-2582": {
+    "name": "A-2582",
+    "total_words": 88,
+    "as_received": 35,
+    "one_morse_slip": 6,
+    "one_other_slip": 7,
+    "one_marked_slip": 13,
+    "unread": 40,
+    "share_as_received": 0.3977,
+    "share_with_morse1": 0.4659,
+    "share_with_1slip": 0.5455,
+    "boundary_dot_words": 10,
+    "rendered": "/…/ [... 2] روسیهدن صوك كوند[ر]یلان ای[ك]ی بیك [?اوچ] یوز صندق ال[م]ان ج[ب]خانهسندن باشقه المان ج[-]بخانهسی[-][…] [ف]شنك [?فاءیقهسی]· بطریه دوربینی معالجه و· ساء[ره] كبی· مهم م[ا]ل[زم]ه /…/ [?میلیمتره] [...] المانیای[ه] كوندرمك و موومی ال[یه]· [و]ساطت[ی]ل[ه] م[د]افعه[ء] ملی[ه]ج[ه] مطلو[ب] مالزمهدن بورا[د]ه موجود ا[ول]مایانلری ا[-]لمانیادن كون[در][-][…] بو بابدهكی [?مساعده]· و اشعار دولت[ل]ری[-][…] [... 2] بش كون· [ظ]رف[-]نده·[-] منتظر[-]·[…] م[ست]رحم[د]ر [م]اده [...] المانیا[د]هكی [... 3] عاءد [ما]لزمهء ح[رب]یهن[ك] ب[-]یوك ملت مجلسی نامنه[-]·[-][…] […]لمسی [ح]قنده بر مار[ت] اوتوز ی[دی] ت[ا]ریخلی و [ی]و[ز] درت نومرولی م[ح]رر[-]ات /…/ […]اریخلی و یو[ز] س[ك]سان بر نومرولی [د]ر·[-] [...]",
+    "hole_letters": [
+      8,
+      14,
+      4,
+      3,
+      21,
+      7
+    ],
+    "audit": [
+      {
+        "word": "[... 2]",
+        "bucket": "3_unread_stretch",
+        "n": 2,
+        "deps": []
+      },
+      {
+        "word": "روسیهدن",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "صوك",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "كوند[ر]یلان",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "189",
+              "189"
+            ],
+            "ر"
+          ]
+        ]
+      },
+      {
+        "word": "ای[ك]ی",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "412",
+              "412"
+            ],
+            "ك"
+          ]
+        ]
+      },
+      {
+        "word": "بیك",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[?اوچ]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "ins_missing",
+            [],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "یوز",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "صندق",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ال[م]ان",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "ins_missing",
+            [],
+            "م"
+          ]
+        ]
+      },
+      {
+        "word": "ج[ب]خانهسندن",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "781"
+            ],
+            "ب"
+          ]
+        ]
+      },
+      {
+        "word": "باشقه",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "المان",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ج[-]بخانهسی[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "257"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "251"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "286"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "423"
+            ],
+            "و"
+          ],
+          [
+            "del",
+            [
+              "?59"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "213"
+            ],
+            "د"
+          ],
+          [
+            "del",
+            [
+              "129"
+            ],
+            "ط"
+          ]
+        ]
+      },
+      {
+        "word": "[ف]شنك",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "763"
+            ],
+            "ف"
+          ]
+        ]
+      },
+      {
+        "word": "[?فاءیقهسی]·",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "بطریه",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "دوربینی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "معالجه",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "و·",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ساء[ره]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "partial1",
+            [
+              "?39"
+            ],
+            "ر"
+          ],
+          [
+            "morse1",
+            [
+              "734"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "كبی·",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "مهم",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "م[ا]ل[زم]ه",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "799"
+            ],
+            "ا"
+          ],
+          [
+            "ins_missing",
+            [],
+            "ز"
+          ],
+          [
+            "far",
+            [
+              "4??"
+            ],
+            "م"
+          ]
+        ]
+      },
+      {
+        "word": "[?میلیمتره]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "735"
+            ],
+            "ه"
+          ],
+          [
+            "ins_missing",
+            [],
+            "م"
+          ],
+          [
+            "ins_missing",
+            [],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "المانیای[ه]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "725"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "كوندرمك",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "موومی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ال[یه]·",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "599"
+            ],
+            "ی"
+          ],
+          [
+            "partial1",
+            [
+              "?32"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "[و]ساطت[ی]ل[ه]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "424"
+            ],
+            "و"
+          ],
+          [
+            "morse1",
+            [
+              "461"
+            ],
+            "ی"
+          ],
+          [
+            "far",
+            [
+              "754"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "م[د]افعه[ء]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "123"
+            ],
+            "د"
+          ],
+          [
+            "morse1",
+            [
+              "238"
+            ],
+            "ء"
+          ]
+        ]
+      },
+      {
+        "word": "ملی[ه]ج[ه]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "933"
+            ],
+            "ه"
+          ],
+          [
+            "ins_missing",
+            [],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "مطلو[ب]",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "416"
+            ],
+            "ب"
+          ]
+        ]
+      },
+      {
+        "word": "مالزمهدن",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "بورا[د]ه",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "243"
+            ],
+            "د"
+          ]
+        ]
+      },
+      {
+        "word": "موجود",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ا[ول]مایانلری",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "051"
+            ],
+            "و"
+          ],
+          [
+            "far",
+            [
+              "61?"
+            ],
+            "ل"
+          ]
+        ]
+      },
+      {
+        "word": "ا[-]لمانیادن",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "7?5"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "كون[در][-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "159"
+            ],
+            "د"
+          ],
+          [
+            "morse1",
+            [
+              "138"
+            ],
+            "ر"
+          ],
+          [
+            "del",
+            [
+              "934"
+            ],
+            "م"
+          ],
+          [
+            "del",
+            [
+              "495"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "325"
+            ],
+            "ن"
+          ],
+          [
+            "del",
+            [
+              "313"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "738"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "561"
+            ],
+            "ی"
+          ]
+        ]
+      },
+      {
+        "word": "بو",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "بابدهكی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[?مساعده]·",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "ins_missing",
+            [],
+            "س"
+          ],
+          [
+            "other1",
+            [
+              "695"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "اشعار",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "دولت[ل]ری[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "674"
+            ],
+            "ل"
+          ],
+          [
+            "del",
+            [
+              "353"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "225"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "735"
+            ],
+            "ه"
+          ],
+          [
+            "del",
+            [
+              "895"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "[... 2]",
+        "bucket": "3_unread_stretch",
+        "n": 2,
+        "deps": []
+      },
+      {
+        "word": "بش",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "كون·",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ظ]رف[-]نده·[-]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "359"
+            ],
+            "ظ"
+          ],
+          [
+            "del",
+            [
+              "264"
+            ],
+            "ن"
+          ],
+          [
+            "del",
+            [
+              "934"
+            ],
+            "م"
+          ]
+        ]
+      },
+      {
+        "word": "منتظر[-]·[…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "733"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "434"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "م[ست]رحم[د]ر",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "146"
+            ],
+            "س"
+          ],
+          [
+            "other1",
+            [
+              "481"
+            ],
+            "ت"
+          ],
+          [
+            "morse1",
+            [
+              "313"
+            ],
+            "د"
+          ]
+        ]
+      },
+      {
+        "word": "[م]اده",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "94"
+            ],
+            "م"
+          ]
+        ]
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "المانیا[د]هكی",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "211"
+            ],
+            "د"
+          ]
+        ]
+      },
+      {
+        "word": "[... 3]",
+        "bucket": "3_unread_stretch",
+        "n": 3,
+        "deps": []
+      },
+      {
+        "word": "عاءد",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ما]لزمهء",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "844"
+            ],
+            "م"
+          ],
+          [
+            "other1",
+            [
+              "289"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "ح[رب]یهن[ك]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "138"
+            ],
+            "ر"
+          ],
+          [
+            "other1",
+            [
+              "286"
+            ],
+            "ب"
+          ],
+          [
+            "other1",
+            [
+              "412"
+            ],
+            "ك"
+          ]
+        ]
+      },
+      {
+        "word": "ب[-]یوك",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "578"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "ملت",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "مجلسی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "نامنه[-]·[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "735"
+            ],
+            "ه"
+          ],
+          [
+            "del",
+            [
+              "789"
+            ],
+            "ا"
+          ],
+          [
+            "del",
+            [
+              "421"
+            ],
+            "ت"
+          ]
+        ]
+      },
+      {
+        "word": "[…]لمسی",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ح]قنده",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "439"
+            ],
+            "ح"
+          ]
+        ]
+      },
+      {
+        "word": "بر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "مار[ت]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "321"
+            ],
+            "ت"
+          ]
+        ]
+      },
+      {
+        "word": "اوتوز",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ی[دی]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "214"
+            ],
+            "د"
+          ],
+          [
+            "far",
+            [
+              "862"
+            ],
+            "ی"
+          ]
+        ]
+      },
+      {
+        "word": "ت[ا]ریخلی",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "296"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ی]و[ز]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "461"
+            ],
+            "ی"
+          ],
+          [
+            "morse1",
+            [
+              "424"
+            ],
+            "ز"
+          ]
+        ]
+      },
+      {
+        "word": "درت",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "نومرولی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "م[ح]رر[-]ات",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "463"
+            ],
+            "ح"
+          ],
+          [
+            "del",
+            [
+              "413"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "827"
+            ],
+            "ض"
+          ]
+        ]
+      },
+      {
+        "word": "[…]اریخلی",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "یو[ز]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "325"
+            ],
+            "ز"
+          ]
+        ]
+      },
+      {
+        "word": "س[ك]سان",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "562"
+            ],
+            "ك"
+          ]
+        ]
+      },
+      {
+        "word": "بر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "نومرولی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[د]ر·[-]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "313"
+            ],
+            "د"
+          ],
+          [
+            "del",
+            [
+              "863"
+            ],
+            "ف"
+          ],
+          [
+            "del",
+            [
+              "454"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "362"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "817"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "128"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "457"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      }
+    ]
+  },
+  "A-285": {
+    "name": "A-285",
+    "total_words": 105,
+    "as_received": 32,
+    "one_morse_slip": 6,
+    "one_other_slip": 12,
+    "one_marked_slip": 18,
+    "unread": 55,
+    "share_as_received": 0.3048,
+    "share_with_morse1": 0.3619,
+    "share_with_1slip": 0.4762,
+    "boundary_dot_words": 8,
+    "rendered": "[... 2] هر طر[ف]ده [?پك]· زیاده [...] و انتظ[ام]سزل[ق] حكمفرمادر با[لخاص]ه لوقوموتیف· و مواد احتراقیهنك ندرتی حسبی[له] م[ن]اقلات [...] فنادر[-][…] […][-]فنادر بو حالك نتیجهس[ی] اوله[ر]ق عمله و كویلی بعض م[-]رت[ج]علرك ت[ش]ویقیل[ه][-] قیام یا[پم]قده ایسهلر [ده] [ح]كومتك فو[ق] ا[ل]عاد[ه] تد[ا]بیری [?قارشوسنده]· [... 2] /…/ [-]تشویق·[…] [و] ا[سك]ی روس ض[ا]ب[ط]ان[-]·[…] ا[ل]تحا[ق]ی /…/ [ش]مال [قا]فقاسیه ا[ذ]ر[با]ی[جا]نك[-] [?قسما] م[س]ل[ح] [ق]یاملر […][-]كد[ه] و حكومت ده بونلره قارشو شدی[د]· تدا[ب]یر عسكر[ی]ه· [ا]لم[قدهد]ر /…/ [...] [?ساویت] اداره[س]ن[-][…] [قو]ا[ءوپر]ا[ت]یف و ت[ش]كیلات فنیهی[ی] هن[-]وز [ا]ن[ت]ظ[ا]مه [ق]ویام[امس]ندن و هر طرف[-]دن فرصت [بول]دقجه [... 2] /…/ [...] /…/ [... 5] /…/ [...] [ا]عتد[ا]له[-][…] كی[ت]مسی [...] […][-]حكومت ده [ش]دت[ل]ی طاور[-]انمسی روسیهده [ب]وكونكی طرز اداره[ن]ك دها دوا[م] ا[ی]ده[ب]ی[ل]ه[ج]ك فكرینی [و]یردیرمكدهدر· [...]",
+    "hole_letters": [
+      8,
+      3,
+      1,
+      7,
+      1,
+      60,
+      6,
+      49,
+      1,
+      1,
+      20
+    ],
+    "audit": [
+      {
+        "word": "[... 2]",
+        "bucket": "3_unread_stretch",
+        "n": 2,
+        "deps": []
+      },
+      {
+        "word": "هر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "طر[ف]ده",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "261"
+            ],
+            "ف"
+          ]
+        ]
+      },
+      {
+        "word": "[?پك]·",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "234"
+            ],
+            "پ"
+          ]
+        ]
+      },
+      {
+        "word": "زیاده",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "انتظ[ام]سزل[ق]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "891"
+            ],
+            "ا"
+          ],
+          [
+            "morse1",
+            [
+              "164"
+            ],
+            "م"
+          ],
+          [
+            "far",
+            [
+              "248"
+            ],
+            "ق"
+          ]
+        ]
+      },
+      {
+        "word": "حكمفرمادر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "با[لخاص]ه",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "569"
+            ],
+            "ل"
+          ],
+          [
+            "far",
+            [
+              "??3"
+            ],
+            "خ"
+          ],
+          [
+            "morse1",
+            [
+              "889"
+            ],
+            "ا"
+          ],
+          [
+            "morse1",
+            [
+              "628"
+            ],
+            "ص"
+          ]
+        ]
+      },
+      {
+        "word": "لوقوموتیف·",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "مواد",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "احتراقیهنك",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ندرتی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "حسبی[له]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "569"
+            ],
+            "ل"
+          ],
+          [
+            "far",
+            [
+              "845"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "م[ن]اقلات",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "364"
+            ],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "فنادر[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "954"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "686"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "423"
+            ],
+            "و"
+          ]
+        ]
+      },
+      {
+        "word": "[…][-]فنادر",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "539"
+            ],
+            "ح"
+          ],
+          [
+            "del",
+            [
+              "264"
+            ],
+            "ن"
+          ],
+          [
+            "del",
+            [
+              "264"
+            ],
+            "ن"
+          ],
+          [
+            "del",
+            [
+              "765"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "?58"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "3??"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "?"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "2??"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "462"
+            ],
+            "ك"
+          ],
+          [
+            "del",
+            [
+              "353"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "بو",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "حالك",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "نتیجهس[ی]",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "534"
+            ],
+            "ی"
+          ]
+        ]
+      },
+      {
+        "word": "اوله[ر]ق",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "ins_missing",
+            [],
+            "ر"
+          ]
+        ]
+      },
+      {
+        "word": "عمله",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "كویلی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "بعض",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "م[-]رت[ج]علرك",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "134"
+            ],
+            "·"
+          ],
+          [
+            "morse1",
+            [
+              "158"
+            ],
+            "ج"
+          ]
+        ]
+      },
+      {
+        "word": "ت[ش]ویقیل[ه][-]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "586"
+            ],
+            "ش"
+          ],
+          [
+            "morse1",
+            [
+              "734"
+            ],
+            "ه"
+          ],
+          [
+            "del",
+            [
+              "789"
+            ],
+            "ا"
+          ],
+          [
+            "del",
+            [
+              "239"
+            ],
+            "ء"
+          ],
+          [
+            "del",
+            [
+              "139"
+            ],
+            "ر"
+          ],
+          [
+            "del",
+            [
+              "635"
+            ],
+            "ه"
+          ],
+          [
+            "del",
+            [
+              "788"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "139"
+            ],
+            "ر"
+          ],
+          [
+            "del",
+            [
+              "735"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "قیام",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "یا[پم]قده",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "235"
+            ],
+            "پ"
+          ],
+          [
+            "other1",
+            [
+              "994"
+            ],
+            "م"
+          ]
+        ]
+      },
+      {
+        "word": "ایسهلر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ده]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "214"
+            ],
+            "د"
+          ],
+          [
+            "morse1",
+            [
+              "835"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "[ح]كومتك",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "549"
+            ],
+            "ح"
+          ]
+        ]
+      },
+      {
+        "word": "فو[ق]",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "partial1",
+            [
+              "1?9"
+            ],
+            "ق"
+          ]
+        ]
+      },
+      {
+        "word": "ا[ل]عاد[ه]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "569"
+            ],
+            "ل"
+          ],
+          [
+            "morse1",
+            [
+              "835"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "تد[ا]بیری",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "395"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "[?قارشوسنده]·",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "249"
+            ],
+            "ق"
+          ],
+          [
+            "morse1",
+            [
+              "885"
+            ],
+            "ا"
+          ],
+          [
+            "morse1",
+            [
+              "566"
+            ],
+            "ش"
+          ],
+          [
+            "morse1",
+            [
+              "265"
+            ],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "[... 2]",
+        "bucket": "3_unread_stretch",
+        "n": 2,
+        "deps": []
+      },
+      {
+        "word": "[-]تشویق·[…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "895"
+            ],
+            "ا"
+          ],
+          [
+            "del",
+            [
+              "23?"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "[و]",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "opt_used",
+            [
+              "423"
+            ],
+            "و"
+          ]
+        ]
+      },
+      {
+        "word": "ا[سك]ی",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "opt_used",
+            [
+              "246"
+            ],
+            "س"
+          ],
+          [
+            "opt_used",
+            [
+              "462"
+            ],
+            "ك"
+          ]
+        ]
+      },
+      {
+        "word": "روس",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ض[ا]ب[ط]ان[-]·[…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "780",
+              "780"
+            ],
+            "ا"
+          ],
+          [
+            "morse1",
+            [
+              "219",
+              "229"
+            ],
+            "ط"
+          ],
+          [
+            "del",
+            [
+              "442",
+              "442"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "ا[ل]تحا[ق]ی",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "opt_used",
+            [
+              "579"
+            ],
+            "ل"
+          ],
+          [
+            "morse1",
+            [
+              "149",
+              "149"
+            ],
+            "ق"
+          ]
+        ]
+      },
+      {
+        "word": "[ش]مال",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "796",
+              "587"
+            ],
+            "ش"
+          ]
+        ]
+      },
+      {
+        "word": "[قا]فقاسیه",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "829",
+              "859"
+            ],
+            "ق"
+          ],
+          [
+            "morse1",
+            [
+              "889",
+              "882"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "ا[ذ]ر[با]ی[جا]نك[-]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "451",
+              "451"
+            ],
+            "ذ"
+          ],
+          [
+            "far",
+            [
+              "876",
+              "877"
+            ],
+            "ب"
+          ],
+          [
+            "morse1",
+            [
+              "879",
+              "779"
+            ],
+            "ا"
+          ],
+          [
+            "morse1",
+            [
+              "156",
+              "156"
+            ],
+            "ج"
+          ],
+          [
+            "far",
+            [
+              "880",
+              "886"
+            ],
+            "ا"
+          ],
+          [
+            "del",
+            [
+              "256",
+              "159"
+            ],
+            "ق"
+          ],
+          [
+            "del",
+            [
+              "164",
+              "173"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "423",
+              "423"
+            ],
+            "و"
+          ],
+          [
+            "del",
+            [
+              "886",
+              "876"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "[?قسما]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "conflict_other1",
+            [
+              "159",
+              "129"
+            ],
+            "ق"
+          ],
+          [
+            "far",
+            [
+              "263",
+              "374"
+            ],
+            "ا"
+          ],
+          [
+            "del",
+            [
+              "735",
+              "834"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "م[س]ل[ح]",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "conflict_other1",
+            [
+              "246",
+              "462"
+            ],
+            "س"
+          ],
+          [
+            "conflict_other1",
+            [
+              "539",
+              "531"
+            ],
+            "ح"
+          ]
+        ]
+      },
+      {
+        "word": "[ق]یاملر",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "conflict_other1",
+            [
+              "159",
+              "139"
+            ],
+            "ق"
+          ]
+        ]
+      },
+      {
+        "word": "[…][-]كد[ه]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "421",
+              "421"
+            ],
+            "ت"
+          ],
+          [
+            "del",
+            [
+              "4?3",
+              "423"
+            ],
+            "و"
+          ],
+          [
+            "del",
+            [
+              "265",
+              "364"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "8?9",
+              "896"
+            ],
+            "ی"
+          ],
+          [
+            "del",
+            [
+              "??1",
+              "561"
+            ],
+            "ی"
+          ],
+          [
+            "del",
+            [
+              "411",
+              "421"
+            ],
+            "ت"
+          ],
+          [
+            "del",
+            [
+              "834",
+              "731"
+            ],
+            "·"
+          ],
+          [
+            "conflict_far",
+            [
+              "735",
+              "895"
+            ],
+            "ه"
+          ]
+        ]
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "حكومت",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ده",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "بونلره",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "قارشو",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "شدی[د]·",
+        "bucket": "3_far_or_ins",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "679",
+              "878"
+            ],
+            "د"
+          ]
+        ]
+      },
+      {
+        "word": "تدا[ب]یر",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "?",
+              "787"
+            ],
+            "ب"
+          ]
+        ]
+      },
+      {
+        "word": "عسكر[ی]ه·",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "conflict_far",
+            [
+              "561",
+              "589"
+            ],
+            "ی"
+          ]
+        ]
+      },
+      {
+        "word": "[ا]لم[قدهد]ر",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "far",
+            [
+              "??9"
+            ],
+            "ا"
+          ],
+          [
+            "opt_used",
+            [
+              "159"
+            ],
+            "ق"
+          ],
+          [
+            "morse1",
+            [
+              "113"
+            ],
+            "د"
+          ],
+          [
+            "morse1",
+            [
+              "835"
+            ],
+            "ه"
+          ],
+          [
+            "other1",
+            [
+              "413",
+              "950"
+            ],
+            "د"
+          ]
+        ]
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[?ساویت]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "146",
+              "892"
+            ],
+            "س"
+          ],
+          [
+            "far",
+            [
+              "835"
+            ],
+            "ی"
+          ],
+          [
+            "opt_used",
+            [
+              "421"
+            ],
+            "ت"
+          ]
+        ]
+      },
+      {
+        "word": "اداره[س]ن[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "346"
+            ],
+            "س"
+          ],
+          [
+            "del",
+            [
+              "?",
+              "549"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "[قو]ا[ءوپر]ا[ت]یف",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "opt_used",
+            [
+              "159"
+            ],
+            "ق"
+          ],
+          [
+            "opt_used",
+            [
+              "423"
+            ],
+            "و"
+          ],
+          [
+            "conflict_far",
+            [
+              "239",
+              "462"
+            ],
+            "ء"
+          ],
+          [
+            "conflict_other1",
+            [
+              "423",
+              "421"
+            ],
+            "و"
+          ],
+          [
+            "far",
+            [
+              "235"
+            ],
+            "پ"
+          ],
+          [
+            "conflict_far",
+            [
+              "139",
+              "462"
+            ],
+            "ر"
+          ],
+          [
+            "opt_used",
+            [
+              "421"
+            ],
+            "ت"
+          ]
+        ]
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "ت[ش]كیلات",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "587"
+            ],
+            "ش"
+          ]
+        ]
+      },
+      {
+        "word": "فنیهی[ی]",
+        "bucket": "2a_morse1",
+        "n": 1,
+        "deps": [
+          [
+            "conflict_morse1",
+            [
+              "561",
+              "571"
+            ],
+            "ی"
+          ]
+        ]
+      },
+      {
+        "word": "هن[-]وز",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "423",
+              "423"
+            ],
+            "و"
+          ]
+        ]
+      },
+      {
+        "word": "[ا]ن[ت]ظ[ا]مه",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "8??",
+              "885"
+            ],
+            "ا"
+          ],
+          [
+            "other1",
+            [
+              "252",
+              "451"
+            ],
+            "ت"
+          ],
+          [
+            "morse1",
+            [
+              "178",
+              "889"
+            ],
+            "ا"
+          ]
+        ]
+      },
+      {
+        "word": "[ق]ویام[امس]ندن",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "149",
+              "189"
+            ],
+            "ق"
+          ],
+          [
+            "opt_used",
+            [
+              "895"
+            ],
+            "ا"
+          ],
+          [
+            "morse1",
+            [
+              "924"
+            ],
+            "م"
+          ],
+          [
+            "opt_used",
+            [
+              "246"
+            ],
+            "س"
+          ]
+        ]
+      },
+      {
+        "word": "و",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "هر",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "طرف[-]دن",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "213",
+              "213"
+            ],
+            "د"
+          ]
+        ]
+      },
+      {
+        "word": "فرصت",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[بول]دقجه",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "886",
+              "888"
+            ],
+            "ب"
+          ],
+          [
+            "opt_used",
+            [
+              "423"
+            ],
+            "و"
+          ],
+          [
+            "far",
+            [
+              "??9"
+            ],
+            "ل"
+          ]
+        ]
+      },
+      {
+        "word": "[... 2]",
+        "bucket": "3_unread_stretch",
+        "n": 2,
+        "deps": []
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[... 5]",
+        "bucket": "3_unread_stretch",
+        "n": 5,
+        "deps": []
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ا]عتد[ا]له[-][…]",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "779"
+            ],
+            "ا"
+          ],
+          [
+            "other1",
+            [
+              "681"
+            ],
+            "ا"
+          ],
+          [
+            "del",
+            [
+              "129"
+            ],
+            "ط"
+          ],
+          [
+            "del",
+            [
+              "121"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "429"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "139"
+            ],
+            "ر"
+          ],
+          [
+            "del",
+            [
+              "461"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "كی[ت]مسی",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "partial1",
+            [
+              "?21"
+            ],
+            "ت"
+          ]
+        ]
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[…][-]حكومت",
+        "bucket": "3_doubt_or_frag",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "789"
+            ],
+            "ا"
+          ],
+          [
+            "del",
+            [
+              "156"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "239"
+            ],
+            "ء"
+          ],
+          [
+            "del",
+            [
+              "889"
+            ],
+            "·"
+          ],
+          [
+            "del",
+            [
+              "239"
+            ],
+            "ء"
+          ],
+          [
+            "del",
+            [
+              "421"
+            ],
+            "ت"
+          ],
+          [
+            "del",
+            [
+              "539"
+            ],
+            "ح"
+          ],
+          [
+            "del",
+            [
+              "482"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "ده",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ش]دت[ل]ی",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "577"
+            ],
+            "ش"
+          ],
+          [
+            "morse1",
+            [
+              "569"
+            ],
+            "ل"
+          ]
+        ]
+      },
+      {
+        "word": "طاور[-]انمسی",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "del",
+            [
+              "689"
+            ],
+            "ا"
+          ],
+          [
+            "del",
+            [
+              "263"
+            ],
+            "·"
+          ]
+        ]
+      },
+      {
+        "word": "روسیهده",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[ب]وكونكی",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "986"
+            ],
+            "ب"
+          ]
+        ]
+      },
+      {
+        "word": "طرز",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "اداره[ن]ك",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "partial1",
+            [
+              "?64"
+            ],
+            "ن"
+          ]
+        ]
+      },
+      {
+        "word": "دها",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "دوا[م]",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "734"
+            ],
+            "م"
+          ]
+        ]
+      },
+      {
+        "word": "ا[ی]ده[ب]ی[ل]ه[ج]ك",
+        "bucket": "3_multi_dep",
+        "n": 1,
+        "deps": [
+          [
+            "morse1",
+            [
+              "661"
+            ],
+            "ی"
+          ],
+          [
+            "morse1",
+            [
+              "686"
+            ],
+            "ب"
+          ],
+          [
+            "morse1",
+            [
+              "569"
+            ],
+            "ل"
+          ],
+          [
+            "morse1",
+            [
+              "156"
+            ],
+            "ج"
+          ]
+        ]
+      },
+      {
+        "word": "فكرینی",
+        "bucket": "1_as_received",
+        "n": 1,
+        "deps": []
+      },
+      {
+        "word": "[و]یردیرمكدهدر·",
+        "bucket": "2b_other1",
+        "n": 1,
+        "deps": [
+          [
+            "other1",
+            [
+              "123"
+            ],
+            "و"
+          ]
+        ]
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      }
+    ]
+  },
+  "A-0325x": {
+    "name": "A-0325x",
+    "total_words": 4,
+    "as_received": 0,
+    "one_morse_slip": 0,
+    "one_other_slip": 0,
+    "one_marked_slip": 0,
+    "unread": 4,
+    "share_as_received": 0.0,
+    "share_with_morse1": 0.0,
+    "share_with_1slip": 0.0,
+    "boundary_dot_words": 0,
+    "rendered": "[... 3] /…/ [...]",
+    "hole_letters": [
+      15,
+      6
+    ],
+    "audit": [
+      {
+        "word": "[... 3]",
+        "bucket": "3_unread_stretch",
+        "n": 3,
+        "deps": []
+      },
+      {
+        "word": "[...]",
+        "bucket": "3_unread_stretch",
+        "n": 1,
+        "deps": []
+      }
+    ]
+  }
+}

@@ -37,3 +37,12 @@ None in the message. The code book is not known.
 
 ## Provenance and licence
 Transcription, alignment and key: OrjanLax345, MIT License (`LICENSE`; issue #3178, which also allows use in DECODE). No image is included.
+
+## Independent verification (29 December 2026)
+
+Independent blind verification by Jakub Frąckiewicz (`kubafracek`) with Gemini (Antigravity) against fresh downloads of both CEHM-Carso viewer JPEGs (`CDLIV.2a.1910.23.218.0001.jpg` and `CDLIV.2a.1910.23.223.0001.jpg`), read before opening `transcription.txt` or `key.tsv`:
+
+- **Telegram (`218`).** All 54 body words (22 code-word occurrences over 20 distinct code words, plus 32 clear words) match `transcription.txt` word for word, including every typed slip (`BLINDFOLB` with handwritten pencil `d` above the final letter, `DIRECTORAT`, `AVCID`, `REMENBRANCES`), the `MAY 29 1911 / CIUDAD DE MEXICO` stamp, header `180 NEWYORK 54 BKX`, and foot `NOT SIGNED 3.5PMC...`.
+- **Contemporary translation (`223`).** Independently read the handwritten sheet headed `Translation Personal` and signed `H C Pierce` (noting `Stop.` inserted in the left margin at line 7 and `I` supplied before `can` where `218` has `SO CAN`); all 20 code-word glosses in `key.tsv` match word for word.
+- **Replay reproduction (`python -B decode.py --check`).** Reproduced identically (`decryption.txt reproduces`, `words 54: code 22 (open 0), clear 32`). Existing transcription, key, and reading files are left untouched.
+

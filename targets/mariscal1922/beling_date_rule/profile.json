@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "target": "mariscal1922/beling_date_rule",
+ "title": "Four additional date-rule letters of José Mariscal to Félix Díaz, April–July 1922 (CEHM-Carso Fondo DCXXI, incl. Lead #12918 DCXXI.6.539.2)",
+ "documents": [
+  {
+   "id": "DCXXI.5.452.2",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.5.452.2, pp. 1–3",
+   "date": "15 April 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "José Mariscal (Rafael Laffitte) -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "United States"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 97,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/452/2/DCXXI.5.452.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "14 numerical runs (97 tokens) on bare pp. 1–2; p. 3 is a contemporary handwritten slip."
+   }
+  },
+  {
+   "id": "DCXXI.5.466.2",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.5.466.2, pp. 1–4",
+   "date": "29 April 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "José Mariscal (Rafael Laffitte) -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "United States"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 310,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/466/2/DCXXI.5.466.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "41 numerical runs (310 tokens) across all 4 pages, signed José Mariscal on p. 4; marginal pencil glosses present."
+   }
+  },
+  {
+   "id": "DCXXI.5.488.2",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.5.488.2, pp. 1–4",
+   "date": "21 May 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "José Mariscal (Rafael Laffitte) -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "United States"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 116,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/488/2/DCXXI.5.488.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "25 numerical runs (116 tokens) on bare pp. 1–2; pp. 3–4 are a contemporary handwritten slip."
+   }
+  },
+  {
+   "id": "DCXXI.6.539.2",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.6.539.2, pp. 1–3",
+   "date": "17 July 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "José Mariscal (Rafael Laffitte) -> Félix Díaz",
+   "places": {
+    "from": "Mexico City",
+    "to": "United States"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 66,
+    "distinct": 18,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/539/2/DCXXI.6.539.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "10 numerical runs (66 tokens) across all 3 pages, signed José Mariscal on p. 3; Catalogue Lead #12918."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Ordered numbered Spanish alphabet (24 letters without K, Ñ, W; 23 letters without X on 15 April) whose starting number A follows the date rule A = day if day <= 24 else digit_sum(day).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Extends targets/mariscal1922 and validates its two previously unvalidated keys (27 April A=9, 31 May A=4) via the date rule; documents the 23-letter no-X wrap on 15 April and wrap-29 on 29 April."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unpublished",
+   "where": "research/hunt_2026-12-23/mexico5/held.json noted the date rule on 5.452.2, 5.466.2, and 5.488.2; DCXXI.6.539.2 stood unread in Lead #12918.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling directed the project. AI agents transcribed all 14 pages across the four letters, ran zero-crib shift/wrap searches and permutation controls independently per letter, verified all typist slips on zoomed crops, and translated the passages. No person has checked the transcription or reading.",
+  "tools": [
+   "targets/mariscal1922/beling_date_rule/derive_key.py",
+   "targets/mariscal1922/beling_date_rule/decode.py",
+   "targets/mariscal1922/beling_date_rule/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Downloaded all 14 pages across DCXXI.5.452.2, 5.466.2, 5.488.2, and 6.539.2 (Lead #12918); transcribed all 90 cipher runs (589 tokens) to the signature on each final page.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "derive_key.py exhaustively searched all starting numbers and wrap bounds (23..31) over 23/24-letter alphabets independently on each letter (zero cribs), recovering the exact date-rule key #1 on all four letters (margins +4.7625, unique admissibility on day 29, +4.5185, +4.2852).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "control.py ran 5,000 random symbol permutations independently per letter: 5.452.2 z = 8.34, 5.466.2 z = 8.03, 5.488.2 z = 5.81, 6.539.2 z = 5.75 (0/5,000 exceedances, p <= 0.00020 on all four).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "docs/_validate.py (es-modern order 4, 589 tokens, 84 doc-prefixed types): score -3.205; 200 random keys mean -7.368 (z = 8.4); 6 shuffled refits mean -3.671 (z = 10.4); verdict pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "The key was already in the repository (see prior work); the solver is an independent check. Zero-crib exhaustive shift/modulus search (derive_key.py) independently recovers the date-rule key on each of the four letters without using the period slips or marginal glosses, confirming the date rule across targets/mariscal1922 and newly reading Lead #12918 letter DCXXI.6.539.2.",
+  "key_file": "key.tsv",
+  "key_evidence": "derive_key.py ranks the exact date-rule shift #1 on all four letters; per-letter 5,000-perm controls give z = 5.75 to 8.34; docs/_validate.py passes (z = 8.4 vs random keys, z = 10.4 vs shuffled refits); plaintexts match period slips and signatures.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.853,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 99 of 116 cipher words exact (85.3%), 17 marked typist slips, 0 unmarked, 0 transcription doubts (image-alone = 99/116).",
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 589,
+   "types": 84,
+   "tokens_per_type": 7.01,
+   "score": -3.205,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.368,
+     "sd": 0.497,
+     "max": -5.927,
+     "z": 8.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.671,
+     "sd": 0.045,
+     "max": -3.587,
+     "z": 10.4,
+     "p": 0.1429
+    }
+   },
+   "verdict": "pass",
+   "notes": "589 tokens across 84 doc-prefixed types (four date-rule letters), polyphony 0.0.",
+   "power": -3.073
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "note": "Noted the Mariscal date rule on 5.452.2, 5.466.2, and 5.488.2 in research/hunt_2026-12-23/mexico5/held.json."
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "date": "2026-12-27",
+    "note": "Catalogued DCXXI.6.539.2 in open Lead #12918 and authored parent targets/mariscal1922."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: complete 14-page transcription of all four letters, identification of the 23-letter no-X wrap on 5.452.2 and first reading of Lead #12918 DCXXI.6.539.2, zero-crib solver, permutation and validation controls, and translations."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "17 typist slips across the four letters (1 in 5.452.2, 10 in 5.466.2, 5 in 5.488.2, 1 in 6.539.2)",
+    "blocker": "no-key-material",
+    "detail": "Verified verbatim on zoomed crops of the unique surviving typescripts."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.5.452.2",
+    "reading_review": {"grade": "A", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Names that fit; 1 slip."},
+    "label": "José Mariscal to Félix Díaz, 15 April 1922 (A=15, wrap 23)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.941,
+    "cipher_words": 17,
+    "holes": 1,
+    "floor_used": true,
+    "clear_markup": "⟦⟧",
+    "summary": "Reports on Luis Felipe Domínguez, Orizaba, the rivalry with Green, Torruco pursuing Green after breaking with Cástulo Pérez, and greetings to Guillermo, Don Víctor, Willy, and Levy.",
+    "note": "16 of 17 cipher words exact (94.1%); 1 omitted digit in vict[o]r."
+   },
+   {
+    "doc": "DCXXI.5.466.2",
+    "reading_review": {"grade": "B", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Fits; 10 slips of the typist."},
+    "label": "José Mariscal to Félix Díaz, 29 April 1922 (A=11, wrap 29)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.828,
+    "cipher_words": 58,
+    "holes": 10,
+    "floor_used": false,
+    "clear_markup": "⟦⟧",
+    "summary": "Detailed report on organizing across Tabasco, Chiapas, Oaxaca, Tres Valles, Ojitlán, Orizaba, Barranca de Metlac, and Juchitán, naming Pineda, Ibarra, Pedro Corro, Ernesto Zorrilla, Guadalupe Sánchez, Doctor Alejo, Juan Barrios, General Olguín, Eneas Levy, and Pablo Ariza.",
+    "note": "48 of 58 cipher words exact (82.8%); 10 single-digit typist slips."
+   },
+   {
+    "doc": "DCXXI.5.488.2",
+    "reading_review": {"grade": "B", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Mostly names and initials; 5 slips."},
+    "label": "José Mariscal to Félix Díaz, 21 May 1922 (A=21, wrap 24)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.833,
+    "cipher_words": 30,
+    "holes": 5,
+    "floor_used": false,
+    "clear_markup": "⟦⟧",
+    "summary": "Reports on Don Víctor, Oaxaca Secretary Lic. Arriola, Vigil, Luis Felipe Domínguez, Green, and Manuel E. Guzmán of Chiapas (relative of Rafael Cal y Mayor).",
+    "note": "25 of 30 cipher words exact (83.3%); 5 typist slips."
+   },
+   {
+    "doc": "DCXXI.6.539.2",
+    "reading_review": {"grade": "A", "by": "PR review of #5151 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Fits, and the margin notes agree."},
+    "label": "José Mariscal to Félix Díaz, 17 July 1922 (A=17, wrap 24; Lead #12918)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.909,
+    "cipher_words": 11,
+    "holes": 1,
+    "floor_used": true,
+    "clear_markup": "⟦⟧",
+    "summary": "Notes William's absence, accounts for 1,000 pesos raised in Orizaba (General Raúl Ruiz absconding with $800 and six Mausers; $200 delivered to the late Feliciano Carrere), and mentions Lic. Amaya.",
+    "note": "10 of 11 cipher words exact (90.9%); 1 single-digit slip (a[m]aya)."
+   }
+  ]
+ }
+}

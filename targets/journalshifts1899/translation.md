@@ -24,4 +24,6 @@ K. 7, 6 October 1902. The nest is ready to receive a bird mad with joy and desir
 
 Bébé, 1 December 1902. I thought to dine with you yesterday. Hope deceived. I expect you Thursday at three. Come, dear longed-for one!
 
+12, 14 July 1900. In the country on Thursday evening; write to Bordeaux on Wednesday.
+
 Salve 21, 10 August 1901. Do change your cipher: I found it in five minutes. You risk compromising your lady friend, and I should be sorry for her. Greetings.

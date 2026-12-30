@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "zuniga1910",
+ "title": "President Porfirio Díaz, Mexico City, to Colonel Ismael G. Zúñiga, Ciudad Lerdo, 21 November 1910 (UDLAP SACE, Archivo Porfirio Díaz, Folio 4786): 3x10 homophonic numerical cipher, read",
+ "documents": [
+  {
+   "id": "4786",
+   "read": "read",
+   "shelfmark": "Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales (SACE), Archivo Porfirio Díaz, Telegramas 1910, Folio 4786",
+   "date": "1910-11-21",
+   "year": 1910,
+   "country": "Mexico",
+   "route": "President Porfirio Díaz, Mexico City -> Col. Ismael G. Zúñiga, Ciudad Lerdo, Durango",
+   "places": {
+    "from": "Mexico City",
+    "to": "Ciudad Lerdo, Durango"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Handwritten outgoing Telégrafos Federales Modelo C-1 form (123 words, 11:25 a.m., signed Porfirio Díaz) with 109 two-digit cipher numbers interleaved with clear Spanish; no contemporary pencil glosses on the sheet, and no transcription on the UDLAP record page."
+   },
+   "length": {
+    "tokens": 109,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catarina.udlap.mx/ximg/db/xmlibris/sala_de_archivos_y_colecciones_especiales/fondo_historico/telegramas_1910/img/udlap_sace_telegrama_004786.jpg",
+    "image_quality": "good",
+    "notes": "Handwritten in clear copperplate ink with separating periods; all 109 groups verified on enlarged crops including right-margin group 32 on line 8."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Scrambled 3x10 homophonic two-digit letter table: each letter has three codes sharing one units digit across one of three fixed tens rows ({1,8,9}, {2,3,5}, {4,6,7}), including digraph ll and letter ñ.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 78,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found for Folio 4786 in this repository (catalogue.json, targets/, research/), on UDLAP SACE (record page key=4786&period=NULL has no transcription), or in web searches. Two sibling telegrams in the same key (Folios 4660-4661 and 5080) carry contemporary pencil decipherments and UDLAP transcriptions and supplied the external plaintext for reconstructing the key. Not checked: physical microfilms at Universidad Iberoamericana, Narváez (2019), DECODE, Cryptiana, and HCPortal live."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and evidence rules. AI agents located the bare telegram and its glossed siblings on UDLAP SACE, transcribed all three sheets, rebuilt the 3x10 homophonic table from the glossed siblings, applied it to Folio 4786, and ran mechanical replay and statistical controls. No person has checked the images or the reading.",
+  "tools": [
+   "targets/zuniga1910/derive_key.py",
+   "targets/zuniga1910/decode.py",
+   "targets/zuniga1910/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Visually transcribed all 109 two-digit cipher groups of bare Folio 4786 and all 182 cipher groups with contemporary pencil glosses on sibling Folios 4660-4661 (108 groups) and 5080 p. 1 (74 groups) from open UDLAP SACE scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "what": "Tested all 3,267 key tables in targets/ against Folio 4786; none matched (zuniga1900 is an unrelated 1900 syllable/word code).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Rebuilt the 3x10 homophonic table ({1,8,9}, {2,3,5}, {4,6,7}) from the 182 period-glossed witness groups of Folios 4660-4661 and 5080 (181/182 exact; 23 letters, 49 directly attested codes). Applied unchanged to bare Folio 4786, the witness-only table decoded 101/109 groups (92.7%, 14/24 words complete); the remaining 8 groups locked three letters (66=f 4x, 29/59=j 3x across two homophones in row {2,3,5} col 9, 99=z 1x), completing all 24/24 cipher words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Two 5,000-trial random key permutation controls (control.py, es-modern 4-gram LM without spaces, per-4-gram log-probability): (1) full 109-token / 41-type key: real -2.440533 vs null mean -6.536637 (sd 0.562984, max -4.785195, z = 7.28, 0/5,000 exceedances, p = 0.000200); (2) strictly witness-only held-out control (101 witness-covered tokens, 91 scored in contiguous >=4-letter sub-runs, 37 types, zero parameters fitted to Folio 4786): real -2.151693 vs null mean -5.999856 (sd 0.664221, max -3.699489, z = 5.79, 0/5,000 exceedances, p = 0.000200).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mechanical replay (docs/_replay.py zuniga1910 --check) reproduces the reading with 0.0% unmarked differences (24/24 exact words, 109/109 exact units). decode.py --check verifies 24/24 cipher words straight from key.tsv (100.0%, 0 holes).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "verdict": "not applicable", "notes": "key fixed by two telegrams deciphered at the time (181 of 182 groups agree); 109 tokens over 41 types are too few for the free re-solving test, so control.py tests the held-out table instead (z 5.79, 0 of 5,000 random keys)"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "3x10 homophonic table ({1,8,9}, {2,3,5}, {4,6,7}) rebuilt from the contemporary pencil decipherments on sibling telegrams Folios 4660-4661 and 5080 (181/182 groups exact; 101/109 groups of bare Folio 4786 decoded unchanged from witness letters alone), plus three letters (66=f, 29/59=j, 99=z) locked by Folio 4786.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "23 letters (49 codes) directly attested by contemporary pencil glosses on sibling Folios 4660-4661 and 5080 (181/182 exact); 3 additional letters (66=f 4x, 29/59=j 3x confirming row {2,3,5} col 9, 99=z 1x) attested in bare Folio 4786; remaining homophones follow from the 3-tens row symmetry; 4 unattested cells left unmapped.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 24 of 24 cipher words (100.0%, 0 holes) straight from key.tsv; 109 of 109 cipher groups exact (100.0%); excluding single-occurrence 99=z, 23 of 24 words (95.8%) and 108 of 109 groups (99.1%).",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located bare Folio 4786 and glossed siblings Folios 4660-4661 and 5080 on UDLAP SACE; transcription, 3x10 homophonic key reconstruction, mechanical replay, statistical control, reading, and translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1910",
+    "note": "Contemporary pencil decipherment letters written under the cipher numbers of sibling telegrams Folios 4660-4661 and 5080 (transcribed online by UDLAP SACE), which provided the external plaintext for reconstructing the key."
+   }
+  ],
+  "notes": "No image in the repository; scans are linked to UDLAP SACE.",
+  "texts": [
+   {
+    "doc": "4786",
+    "reading_review": {"grade": "A", "by": "PR review of #5173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Complete, natural Spanish telegram that answers the glossed one of the day before."},
+    "label": "21 November 1910: President Porfirio Díaz to Col. Ismael G. Zúñiga (Folio 4786)",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "President Díaz replies to Zúñiga at Ciudad Lerdo that reinforcements are already coming from General Treviño, along with fifty men setting out from La Flor de Jimulco under Joaquín Favila to report to Colonel Castro, and instructs Zúñiga to pass this word to Castro.",
+    "cipher_words": 24,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false
+   }
+  ],
+  "gaps": []
+ }
+}
