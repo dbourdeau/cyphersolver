@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "target": "sevastopol1922no173",
+  "title": "Sevastopol naval radiogram no. 173 (Catalogue 6961), 7 February 1922 · key from maintainers' hunt wbh_x3 / CAW 654/6 p. 117",
+  "documents": [
+    {
+      "id": "6961",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.654, part 6, PDF p. 98, folio 790 (Równe K2, L.dz. 64/p, transmission 186, original no. 173)",
+      "date": "7 February 1922",
+      "year": 1922,
+      "country": "Soviet Russia",
+      "route": "FIN to REG (Sevastopol, intercepted Równe)",
+      "places": {
+        "from": "Sevastopol",
+        "to": "unknown"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 68,
+        "distinct": 66,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/6961/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=98",
+        "notes": "Two-pass blind transcription from native CAW-WBH PDF extraction (68 five-digit groups = indicator 96125 + 67 body groups = 167 pairs + trailing '6'), correcting g27=14111 (американскии) and g36=55767 (2[53]9) from the preliminary wbh_x3 hunt transcript."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic",
+      "superencipherment"
+    ],
+    "summary": "Two-digit Russian monoalphabetic/digit code table (26 values from the Polish Cipher Bureau interlinear gloss on CAW-WBH I.301.8.654/6 p. 117 plus 7 context values supplied by maintainers' hunt wbh_x3) superenciphered by a periodic 5-column shift (0, -1, 1, 2, 4) within each parity class (odd 11..99 and even 12..98 excluding multiples of 10).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 33,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "doubled_letters": "other",
+    "notes": "Following indicator 96125, the 67 five-digit body groups (335 digits = 167 pairs + 1 trailing digit '6') are sliced continuously into two-digit pairs at phase 0. Each pair at index i is shifted back by shifts[i mod 5] = (0, -1, 1, 2, 4) steps inside its parity sequence (45 odd codes 11..99 or 36 even codes 12..98, skipping multiples of 10). Base codes increase roughly alphabetically in two parity tracks (e.g. 54=ч, 56=ш, 58=щ; odd digits 41=1, 43=2, 47=4, 49=0, 59=9). Single 'с' appears in 'одесу'."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "Cyphersolver maintainers' own hunt of 23 December 2026 (research/hunt_2026-12-23_wbh_x3, sevastopol1922_pairs.txt; replayed and confirmed with shuffled controls in research/hunt_2026-12-23_wbh_x4), derived from the Polish Cipher Bureau's interlinear gloss on CAW-WBH I.301.8.654/6 p. 117 (Sevastopol no. 503, 17 Feb 1922).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Enforced blind double-pass transcription, strict word counting, full attribution to maintainers' hunt wbh_x3/wbh_x4 and the Polish Cipher Bureau gloss on 654/6 p. 117, and reproducible packaging.",
+    "tools": [
+      "Blind double-pass native scan transcription of 654/6 p. 98 and direct verification of the Bureau gloss on 654/6 p. 117",
+      "Independent replay, matched-freedom shuffled controls, and Russian 4-gram validation (replay.py, ru_validate.py)"
+    ],
+    "models": [
+      "Claude",
+      "Gemini"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "kind": "key from source",
+      "what": "Applied the key table (26 Bureau-glossed values on CAW-WBH I.301.8.654/6 p. 117 plus 7 context values) and 5-column parity-class shift vector (0, -1, 1, 2, 4) discovered by the Cyphersolver maintainers' hunt of 23 December 2026 (wbh_x3, replayed in wbh_x4).",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Produced an independent blind double-pass transcription of CAW-WBH I.301.8.654/6 p. 98 (100% raw pass agreement across 68 groups) and verified all 26 Bureau-glossed values on 654/6 p. 117, yielding two visual corrections to wbh_x3: g27=14111 (американскии, not ммериканский) and g36=55767 (crossed 7 -> 2[53]9, pointing to USS Overton DD-239 rather than 249).",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "manual reconstruction"
+      ],
+      "what": "Counted strict unedited words (23/34 = 67.65% under the wbh_x3 key; 10/34 under Bureau p. 117 gloss alone), marked all 7 wbh_x3-supplied values and all 7 unmapped codes in key.tsv, ran 200 matched-freedom pair-shuffled controls (full z=+14.61, 0/200; tail z=+5.91, 0/200) and whole-text Russian 4-gram validation (ru_validate.py: pass, score -3.181, z=9.0 vs random keys, z=10.6 vs shuffled refit).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The key and 5-column parity-class shift rule were found by the Cyphersolver maintainers' hunt of 23 December 2026 (wbh_x3, replayed in wbh_x4) from the Polish Cipher Bureau's interlinear gloss on CAW-WBH I.301.8.654/6 p. 117 (26 values) plus 7 values supplied by wbh_x3. This package claims only the blind copy, strict count, two scan corrections, and packaging.",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.676471,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv and replay.py count 23 strict unedited words out of 34 cipher words (11 holes, 67.65%) under the wbh_x3 33-value key (counting spelled punctuation зпт/тчк and numbers; 19/29 = 65.52% excluding зпт/тчк; 25/34 = 73.53% if period spellings одесу and конлодке are allowed). Under the 26 Bureau-glossed values on 654/6 p. 117 alone (excluding wbh_x3's 7 supplied values), 134/167 pairs (80.2%) map and 10/34 complete words (29.41%) are exact.",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "key_evidence": "Polish Cipher Bureau interlinear gloss on CAW-WBH I.301.8.654/6 p. 117 (https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=117) and Cyphersolver maintainers' hunt wbh_x3 / wbh_x4 (23 December 2026); all 4 wbh_x3-supplied letters appearing in 6961 (15=б, 18=н, 56=ш, 62=ы) are independently attested in the unglossed half of 654/6 p. 117.",
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-29",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 154,
+      "types": 23,
+      "tokens_per_type": 6.7,
+      "score": -3.181,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.854,
+          "sd": 0.298,
+          "max": -4.888,
+          "z": 9.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.891,
+          "sd": 0.067,
+          "max": -3.787,
+          "z": 10.6,
+          "p": 0.1429
+        }
+      },
+      "power": -3.593,
+      "verdict": "pass",
+      "notes": "Russian 4-gram adapter to docs/_validate.py passed across 154 de-shifted letter tokens (8 unread/unmapped tokens excluded; score -3.181 vs best shuffled refit -3.787); negative --control run scored -4.010 (underdetermined)."
+    },
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "solution",
+        "date": "2026-12-23",
+        "source": "https://cyphersolver.com/catalogue.html",
+        "note": "Cyphersolver maintainers' hunt of 23 December 2026 (wbh_x3, replayed in wbh_x4): extracted the 26-value Bureau gloss from CAW-WBH I.301.8.654/6 p. 117, supplied 7 context values, and recovered the 5-column parity-class shift vector (0, -1, 1, 2, 4) reading Catalogue 6961; also catalogued 6961."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=117",
+        "note": "Contemporary interlinear gloss of 21 letters and 5 digits on Sevastopol radiogram no. 503 (CAW-WBH I.301.8.654/6 p. 117, 17 February 1922)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "transcription",
+        "date": "2026-12-29",
+        "note": "Blind double-pass scan transcription of 654/6 p. 98, direct scan check of 654/6 p. 117, strict word count, two visual scan corrections to wbh_x3 (g27=14111 американскии; g36=55767 2[53]9), statistical controls, and target packaging."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6961",
+        "label": "6961 · CAW-WBH I.301.8.654, part 6, PDF p. 98, folio 790 (Sevastopol no. 173) · 1922-02-07",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/6961/cipher.txt",
+        "decryption": "texts/6961/literal.txt",
+        "reading": "texts/6961/ru.txt",
+        "translation": "texts/6961/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Commissar Yagenko reports safely escorting/delivering an American destroyer (2[53]9, consistent with USS Overton DD-239) to Odessa and states that on the gunboat both boilers are leaking and the engine requires urgent overhaul and repair.",
+        "cipher_words": 34,
+        "holes": 11,
+        "read_share": 0.676471,
+        "note": "Key found by maintainers' hunt wbh_x3/wbh_x4 (23 Dec 2026) from 654/6 p. 117. Strict count 23/34 (67.65%) under wbh_x3's 33-value key (10/34 under Bureau p. 117 gloss alone); corrects wbh_x3 at g27 (14111 -> американскии) and g36 (55767 -> 2[53]9)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "6961, seven unmapped base codes ([42], [45], [46], [52], [53] x2, [74], [91]) absent from CAW 654/6 p. 117 and wbh_x3",
+        "blocker": "no-key-material",
+        "detail": "Neither the Bureau gloss on 654/6 p. 117 nor wbh_x3 supplies values for base codes 42 (теку[42]), 45 ([45]9 мин), 46 (фев[46]аля), 52 (миноносе[52]), 53 (1[53] час and 2[53]9), 74, or 91 (т[74][91]); all 7 remain bracketed."
+      },
+      {
+        "item": "6961, truncated leading date digit ('0'), period spellings ('одесу', 'конлодке'), and unidentified closing initials ('дф')",
+        "blocker": "illegible",
+        "detail": "Bare '0' before фев[46]аля lacks a leading digit, 'одесу' (single с) and 'конлодке' (о for а) are non-standard spellings kept out of the strict count, and closing 'дф' is not identified; no second copy exists in CAW 654/6."
+      }
+    ]
+  }
+}
