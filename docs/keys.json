@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-irish-vowel-oghams", "label": "Irish vowel oghams: consonant ogham and coll ogham", "kind": "scholar's key", "by": "Charles Vallancey", "year": 1457, "found": 1782, "note": "Tables printed in his Grammar of the Iberno-Celtic, or Irish Language: bh for a; a vowel shown by one to five c's."},
   {"id": "k-bonde1675code246", "label": "Carl Bonde's second number table, 1675 (numbers 9-248)", "kind": "rebuilt here", "by": "Viktor Kvant and Brice Dudout, with AI agents", "year": 1675, "note": "162 values. The main Bonde table moved by 10 (9-32) and by 9 (33-160), with å, ä and ö on 161-169 and double letters on 212-248. Made with the chancery's decipherment between the lines. targets/bonde1675code246/key/key_unified.tsv."},
   {"id": "k-albertoni97-despuig1459", "label": "Cipher key with Lluís Despuig, master of Montesa, October 1459, Cremona, ms. Albertoni 97 (DECODE R2853, image P106 left)", "kind": "archive key", "by": "Milanese chancery", "year": 1459, "note": "Two to four signs for most letters, nine word signs, nulls. targets/despuig1460/key_sheet_montesa_1459.tsv."},
   {"id": "k-despuig1460", "label": "Despuig’s letter signs, found from the slip R5582 alone", "kind": "rebuilt here", "by": "Mikael Hammarlind (with Claude)", "year": 1460, "note": "Letter values from 735 signs, frozen on 28 December 2026 before the key sheet was matched; 48 signs of rows 6 and 7 were not independent. targets/despuig1460/."},
@@ -10746,6 +10747,7 @@
   }
  ],
  "links": [
+  {"key": "k-irish-vowel-oghams", "target": "bookoffermoy1457", "how": "adapted", "note": "bh, cccc and ccccc from the printed tables; k, p, 2 and 3 added here"},
   {"key": "k-bonde1675code246", "target": "bonde1675code246", "how": "rebuilt from", "note": "227 of 276 cipher words whole; all 1,285 visible numbers have a value."},
   {"key": "k-bonde1676", "target": "bonde1675code246", "how": "adapted", "note": "Malcolm McBratney's table of the main Bonde cipher (KEY_v10), with the numbers moved by 9 or 10."},
   {"key": "k-r5318-nicodemus", "target": "tranchedini1446", "how": "read unchanged", "note": "BnF ital. 1583 f. 139 (R7908), 29 November 1446: 272 of 280 cipher words; reading by Kosuke Hatai. In February 1448 one word sign (Duke) means the Venetians."},
