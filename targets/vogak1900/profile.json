@@ -28,7 +28,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "PAAA RZ 201/18497, images 618-709 (archive's own viewer)",
-    "image_quality": "unknown",
+    "image_quality": "good",
     "notes": "Tarruck Wheeler with Claude (issue #4460); five telegrams compared with George Lasry's transcription in the review."
    }
   }
@@ -57,7 +57,7 @@
  },
  "conditions": {
   "first_date": "2026-12-27",
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-30",
   "prior_solution": {
    "exists": "no",
    "found": "not found",
@@ -103,6 +103,51 @@
    "kind": "verification",
    "what": "Review of #4460: counts reproduced (411 groups, 247 different, no c, q, w); five telegrams agree with Lasry's transcription.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Letter frequencies by place in the group: first letter IoC 0.121 (r 120 of 411 groups, j 48, y 38), second 0.050, third 0.048. No letter cipher on Russian can give 0.121 in one column (plain Russian is about 0.055), so a letter or period-3 cipher is ruled out and the groups are code values; the first letter looks like a section of the code book.",
+   "result": "ruled out",
+   "technique": [
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Print searched for the plaintexts: Krasny Arkhiv 1926 no. 1 (14), 'Boksérskoe vosstanie' (A. L. Popov), full text on DrevLit, prints Giers's secret telegrams to St Petersburg of 7 and 9 June 1900 and none to Vogak; web searches found no edition of the Giers-Vogak telegrams.",
+   "result": "failed",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Images checked for German decodes or glosses (PAAA Invenio viewer, file id f5a285cc-4cda-4f7a-9d2a-85386b7f073c): the 18 sheets of the thirteen telegrams, the wrapper (001, 721), the envelope 'Englische Gesandtschaft' (002) and images 696-720. Bare telegraph forms only, no pencil, no decode; the 12621 form (695) agrees with transcription.txt. Lasry's code page reports that Willisch of the German cipher bureau judged the telegrams solvable only from published texts, so no German decode is expected in the main file A 2743/1901 either.",
+   "result": "failed",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Myshlayevsky, Voennyia deistviia v Kitae 1900-1901, vol. 1 (1904) and Prilozhenie (1905), archive.org voennyiadiestvi00myshgoog and voennyiadiestvi01myshgoog, OCR searched: no Giers-Vogak telegram printed in full. Vol. 1 p. 26 quotes the request of 15 (28) May sent to Alekseyev 'directly and through Vogak': 'прошу немедленно доставить дессантъ сто человѣкъ въ Таку, для слѣдованія въ Пекинъ' (crib for 12611, untested). Prilozhenie p. 298: on 27 May (9 June) Vogak acted on 'the telegram of the minister, who proposed to him to send to Peking an additional landing party of the same strength as the others' (100 men): content of 12621 or 12622, paraphrase only. Vol. 1 p. 55: on 26 May (8 June) the minister, asking for reinforcements, reported that the Chinese government had promised to restore the railway to Tientsin.",
+   "result": "partial",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Myshlayevsky's quoted request of 28 May ('прошу немедленно доставить дессантъ сто человѣкъ въ Таку, для слѣдованія въ Пекинъ') tested against all thirteen telegrams with crib_test.py. One group per word: one fit only (12615), its groups not in the order of the words (Spearman 0.03). Requiring the group order to follow the Cyrillic order of the words (one-part code), with up to two other groups between words: no fit for the whole quote. Without the order requirement the quote fits as often as random word lists with the same repeat of въ (614 against 324-430 at gap 1), so the repeat alone proves nothing. Parts of the quote fit as often as reversed or random lists. The quote is not in any telegram word for word, or the code is not in Cyrillic word order.",
+   "result": "failed",
+   "technique": [
+    "crib testing"
+   ]
   }
  ],
  "outcome": {

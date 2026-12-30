@@ -1156,3 +1156,14 @@ German, 0 of 83 French, 0 of 20 Italian and 1 of 7 English works. The month-name
 Hainaut and Metz). Added: Penn LJS 473 (probably Venice, 1464-65, archer on foot with an ordinary bow); the combined ranking, which is
 not stable; the ink comparison (f. 17r line not separable from the main text's ink, f. 71r month name different, the rest undecided); and
 the search for a second book in the script (433 books, 102,718 pages, none found by 25 Dec). Place still not established.
+
+**Origin map, fourth update (30 Dec 2026).** New flow: the answer first ("Nobody knows yet"), a six-step tour, then the older steps
+regrouped under six questions, each step with a one-line takeaway and its own link (`#castle-2`); cards step through the examples of
+one kind and lead back to the tour. Corrected: the last-page writer moved from Swabia to Bavaria, Austria or the Nuremberg side (p- for
+b- in *pox* and *palsen*, two words only); in the month names only April still looks German; parchment about 1405-1440 with today's curve, the
+earliest the book can be; notched castles in northern Italy 3 of 9, strictly 1 of 7 (BnF Italien 81, Milan 1447, is square); the Innsbruck
+castle list and the Ambras list of 1596 were read and name nothing that fits (Ambras cannot rule the book out); the second-book search
+ended at 1,078 books, about 156,000 pages, nothing found. Added: the San Zeno wall calendar (Verona, about 1455 by its seller, archer on
+foot; the abbey was German-run), Jakub Horcicky at Prague as first known owner, quires in the Veneto and Brescia (12 of 81 mainly eights),
+north Italian skin evidence, and central Italy as hardly tested. Place still not established. From this version on, the page in
+`docs/voynich-map/index.html` is the source: edit it directly, because the generator outside the repository was not updated.
