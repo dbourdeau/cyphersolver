@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "martinez1910",
- "title": "President Porfirio Díaz, Mexico City, to Governor General Mucio P. Martínez, Puebla, July–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 6 bare telegrams): 'Clave Sr. Gobernador' 00–99 homophonic + nomenclator cipher, read",
+ "title": "President Porfirio Díaz, Mexico City, to Governor General Mucio P. Martínez, Puebla, July–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 6 bare telegrams): 'Clave Sr. Gobernador' 00–99 homophonic + nomenclator cipher",
  "documents": [
   {
    "id": "2502",
@@ -306,7 +306,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "first_break": false,
@@ -338,7 +338,7 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-29",
     "note": "Andrew Beling, with AI agents: located the six bare outgoing telegrams and four pencil-glossed sibling witnesses on UDLAP SACE; ink-first transcriptions, brand-new 00–99 homophonic + nomenclator key reconstruction ('Clave Sr. Gobernador'), mechanical replay, statistical controls, readings, translations, recovery of the omitted 19-group clause in Folio 4649, and corrections to UDLAP Contenido."
    },
@@ -347,6 +347,12 @@
     "role": "key or decipherment used",
     "date": "1910",
     "note": "Contemporary pencil decipherment letters written under the cipher groups of sibling Folios 1615, 2538, 3998, and 5075 ('Clave Sr. Gobernador'), and contemporary office clear drafts reflected in UDLAP SACE's online Contenido transcriptions."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1910",
+    "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
    }
   ],
   "notes": "No image in the repository; scans are linked to UDLAP SACE.",

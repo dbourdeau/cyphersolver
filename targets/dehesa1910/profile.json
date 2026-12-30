@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "dehesa1910",
- "title": "President Porfirio Díaz, Mexico City, to Governor Teodoro A. Dehesa, Jalapa, Veracruz, June–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 10 bare telegrams): homophonic numerical cipher with nomenclator, read",
+ "title": "President Porfirio Díaz, Mexico City, to Governor Teodoro A. Dehesa, Jalapa, Veracruz, June–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 10 bare telegrams): homophonic numerical cipher with nomenclator",
  "documents": [
   {
    "id": "1573",
@@ -446,7 +446,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "first_break": false,
@@ -478,7 +478,7 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-29",
     "note": "Andrew Beling, with AI agents: inspected all 25 outgoing Díaz/Chousal->Dehesa records on UDLAP SACE; ink-first transcriptions of 10 bare telegrams and 8 glossed witnesses, brand-new 68-entry homophonic + nomenclator key reconstruction, mechanical replay, statistical controls, readings, translations, clarification of Folio 4246 (63-77-21-23) = general Luque, and UDLAP Contenido corrections across Folios 1573, 3121, 3227, 3570, 3996, and 4514."
    },
@@ -487,6 +487,12 @@
     "role": "key or decipherment used",
     "date": "1910",
     "note": "Contemporary pencil decipherment letters on 8 sibling telegrams (Folios 1614, 2820 p. 1, 2875–2876, 3144, 3432, 3798, 3987, and 4246) and contemporary office clear copies reflected in UDLAP SACE's online Contenido transcriptions."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1910",
+    "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
    }
   ],
   "notes": "No image in the repository; scans are linked to UDLAP SACE.",

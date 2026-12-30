@@ -1,5 +1,6 @@
 # President Porfirio Díaz to Governor General José María Mier (June–November 1910)
 
+**Status:** already solved — archival Spanish plaintexts for all 5 bare outgoing telegrams appear online in UDLAP SACE `Contenido` (from contemporary clear drafts or archival cards). This package contributes the first reconstructed 3×10 homophonic key table (`key.tsv`), ink-first transcriptions, mechanical replay/controls, and documented `Contenido` corrections (`Ya esperaba yo que` in `1669`, `sin novedad` in `4653`, `para juez segundo` in `1513`, `aspecto toma la` in `1618`).  
 **Archive:** Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales (SACE), *Archivo Porfirio Díaz, Telegramas 1910*.  
 **Target documents (5 bare outgoing cipher telegrams):** Folios `1669` (11 Jun), `2567` (21 Jul), `4491` (18 Nov), `4518` (18 Nov), and `4653` (20 Nov 1910).  
 **Key witness documents (8 contemporary pencil-glossed outgoing sibling telegrams in the same key):** Folios `1513` (8 Jun), `1618` (10 Jun; clear draft `1598`), `2018` (22 Jun), `2143` (27 Jun), `3799` (5 Oct), `3811` (7 Oct), `3884` (11 Oct), and `4018` (18 Oct 1910) — **566/567 witness groups exact (99.8%, 1 slip: `99=o` for `98=u` in `3799` *que*)**. Seven further outgoing records (`1162`, `1202`, `1598`, `1599`, `3783`, `3819`, `4937`) are clear handwritten *acuerdos* or telegrams.  

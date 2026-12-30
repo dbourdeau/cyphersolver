@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "mier1910",
- "title": "President Porfirio Díaz, Mexico City, to Governor General José María Mier, Monterrey, Nuevo León, June–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 5 bare telegrams): 3x10 homophonic numerical cipher, read",
+ "title": "President Porfirio Díaz, Mexico City, to Governor General José María Mier, Monterrey, Nuevo León, June–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 5 bare telegrams): 3x10 homophonic numerical cipher",
  "documents": [
   {
    "id": "1669",
@@ -270,7 +270,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "first_break": false,
@@ -302,7 +302,7 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-29",
     "note": "Andrew Beling, with AI agents: inspected all 20 outgoing Díaz/Chousal->Mier records on UDLAP SACE; ink-first transcriptions of 5 bare telegrams and 8 glossed witnesses, 3x10 homophonic key reconstruction, mechanical replay, statistical controls, readings, translations, and UDLAP Contenido corrections including 'Ya esperaba yo que' in Folio 1669, omitted 'sin novedad' in Folio 4653, 'para juez segundo' in witness 1513, and 'qué aspecto toma la' in witness 1618."
    },
@@ -311,6 +311,12 @@
     "role": "key or decipherment used",
     "date": "1910",
     "note": "Contemporary pencil decipherment letters on 8 sibling telegrams (Folios 1513, 1618, 2018, 2143, 3799, 3811, 3884, and 4018), contemporary clear draft Folio 1598, and contemporary office clear copies reflected in UDLAP SACE's online Contenido transcriptions."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1910",
+    "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
    }
   ],
   "notes": "No image in the repository; scans are linked to UDLAP SACE.",

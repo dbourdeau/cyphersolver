@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "bravo1910",
- "title": "President Porfirio Díaz and Rafael Chousal, Mexico City, to General Ignacio A. Bravo, Valladolid and Santa Cruz de Bravo, June–September 1910 (UDLAP SACE, Archivo Porfirio Díaz, 3 bare telegrams): 3x10 homophonic numerical cipher, read",
+ "title": "President Porfirio Díaz and Rafael Chousal, Mexico City, to General Ignacio A. Bravo, Valladolid and Santa Cruz de Bravo, June–September 1910 (UDLAP SACE, Archivo Porfirio Díaz, 3 bare telegrams): 3x10 homophonic numerical cipher",
  "documents": [
   {
    "id": "1665",
@@ -200,7 +200,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "first_break": false,
@@ -232,7 +232,7 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-29",
     "note": "Andrew Beling, with AI agents: screened all 20 outgoing Díaz/Chousal->Bravo records plus incoming witness 2158 on UDLAP SACE; ink-first transcriptions, brand-new 3x10 homophonic key reconstruction, mechanical replay, statistical control, readings, translations, decipherment of empty-Contenido witness 2158, and correction of witness 2140 to 'de Luque cuando venga'."
    },
@@ -241,6 +241,12 @@
     "role": "key or decipherment used",
     "date": "1910",
     "note": "Contemporary pencil decipherment letters on 11 transcribed sibling telegrams (Folios 1576, 1749, 1837, 1857, 1956, 1998, 2140, 2158, 2239, 2715, 2771) and contemporary office clear copies reflected in UDLAP SACE's online Contenido transcriptions."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1910",
+    "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
    }
   ],
   "notes": "No image in the repository; scans are linked to UDLAP SACE.",

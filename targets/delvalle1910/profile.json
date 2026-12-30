@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "delvalle1910",
- "title": "President Porfirio Díaz, Mexico City, to Governor Licenciado Jesús del Valle, Saltillo, Coahuila, June–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 11 bare telegrams): 3x10 homophonic numerical cipher, read",
+ "title": "President Porfirio Díaz, Mexico City, to Governor Licenciado Jesús del Valle, Saltillo, Coahuila, June–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 11 bare telegrams): 3x10 homophonic numerical cipher",
  "documents": [
   {
    "id": "1670",
@@ -480,7 +480,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "first_break": false,
@@ -512,7 +512,7 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-29",
     "note": "Andrew Beling, with AI agents: inspected all 25 outgoing Díaz/Chousal->Del Valle records on UDLAP SACE; ink-first transcriptions of 11 bare telegrams and 5 glossed witnesses, 3x10 homophonic key reconstruction, mechanical replay, statistical controls, readings, translations, and UDLAP Contenido corrections including 'salió ya' (vs. 'salgo ya') in Folio 4782 and 'de El Paso' / 'comunícame con fecha' in Folio 4084."
    },
@@ -521,6 +521,12 @@
     "role": "key or decipherment used",
     "date": "1910",
     "note": "Contemporary pencil decipherment letters on 5 sibling telegrams (Folios 2848 block 1, 3813 pp. 1–2, 3943, 3999, and 4643) and contemporary office clear copies reflected in UDLAP SACE's online Contenido transcriptions."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1910",
+    "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
    }
   ],
   "notes": "No image in the repository; scans are linked to UDLAP SACE.",

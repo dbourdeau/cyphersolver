@@ -1,5 +1,6 @@
 # President Porfirio Díaz to Governor Tomás Aznar y Cano (July–August 1910)
 
+**Status:** already solved — archival Spanish plaintexts for both bare outgoing telegrams appear online in UDLAP SACE `Contenido` (from contemporary clear office draft `2646` or archival cards). This package contributes the first reconstructed 3×10 homophonic key table (`key.tsv`), ink-first transcriptions, strictly held-out mechanical replay/controls, and documented `Contenido` verification (`dejar en Yucatán` in `2673`, `sugeción` in `3123`).  
 **Archive:** Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales (SACE), *Archivo Porfirio Díaz, Telegramas 1910*.  
 **Target documents (2 bare outgoing cipher telegrams):** Folios `2673` (26 Jul 1910) and `3123` (23 Aug 1910).  
 **Key witness documents (3 contemporary pencil-glossed sibling telegrams, 4 pages):** Folios `1931`–`1932` (19 Jun, incoming, 277 groups), `1959` (20 Jun, outgoing, 27 groups), and `2160` (29 Jun, incoming, 45 groups).  

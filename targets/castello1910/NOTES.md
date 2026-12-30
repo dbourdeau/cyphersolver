@@ -1,5 +1,6 @@
 # President Porfirio Díaz to Governor Juan B. Castelló (August–November 1910)
 
+**Status:** already solved — archival Spanish plaintexts for all 4 bare outgoing telegrams appear online in UDLAP SACE `Contenido` (from contemporary clear drafts or archival cards). This package contributes the first reconstructed 3×10 homophonic key table (`key.tsv`), ink-first transcriptions, mechanical replay/controls, witness Folio `4906` (empty UDLAP `Contenido`), and documented `Contenido` corrections (`a todo trance` in `3120`, `seleccionando personal` in `4447`, `Tampico` in `3689`/`3699`).  
 **Archive:** Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales (SACE), *Archivo Porfirio Díaz, Telegramas 1910*.  
 **Target documents (4 complete bare outgoing cipher telegrams):** Folios `3120` (24 Aug), `4447` (16 Nov), `4462` (17 Nov), and `5151` (26 Nov 1910).  
 **Key witness documents (4 contemporary pencil-glossed sibling telegrams in the same key):** Folios `1878` (17 Jun, Chousal → Castelló), `2819` (6 Aug, p. 1), `3699` (30 Sep), and `4906` (23 Nov, incoming Castelló → Díaz, empty UDLAP `Contenido`).  

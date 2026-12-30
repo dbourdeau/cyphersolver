@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "pimentel1910",
- "title": "President Porfirio Díaz, Mexico City, to Governor Licenciado Emilio Pimentel, Oaxaca, June–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 6 bare telegrams): 3x10 homophonic numerical cipher, read",
+ "title": "President Porfirio Díaz, Mexico City, to Governor Licenciado Emilio Pimentel, Oaxaca, June–November 1910 (UDLAP SACE, Archivo Porfirio Díaz, 6 bare telegrams): 3x10 homophonic numerical cipher",
  "documents": [
   {
    "id": "1664",
@@ -305,7 +305,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "first_break": false,
@@ -337,7 +337,7 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-29",
     "note": "Andrew Beling, with AI agents: inspected all 25 outgoing Díaz->Pimentel records on UDLAP SACE; ink-first transcriptions of 6 bare telegrams and 6 glossed witnesses, 100% witness-derived 3x10 homophonic key reconstruction, mechanical replay, statistical controls, readings, translations, and UDLAP Contenido corrections including 'fundo legal' and 'el asunto' in Folio 3232, 'Chilapeños' (75=ñ) in Folio 1664, and consistent 'Taolaba' in Folio 1668."
    },
@@ -346,6 +346,12 @@
     "role": "key or decipherment used",
     "date": "1910",
     "note": "Contemporary pencil decipherment letters on 6 sibling telegrams (Folios 1751, 2041, 2260, 3350, 3429, and 3748 pp. 1–2), contemporary clear drafts 1637 and 1639, and contemporary office clear copies reflected in UDLAP SACE's online Contenido transcriptions."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1910",
+    "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
    }
   ],
   "notes": "No image in the repository; scans are linked to UDLAP SACE.",

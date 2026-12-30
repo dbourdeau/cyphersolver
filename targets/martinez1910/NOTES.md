@@ -1,5 +1,6 @@
 # President Porfirio Díaz to Governor General Mucio P. Martínez, Puebla (July–November 1910)
 
+**Status:** already solved — archival Spanish plaintexts for all 6 bare outgoing telegrams appear online in UDLAP SACE `Contenido` (from contemporary clear drafts or archival cards), except for an omitted 19-group clause in Folio `4649`. This package contributes the first reconstructed Puebla *Clave Sr. Gobernador* 00–99 homophonic + nomenclator key table (`key.tsv`), ink-first transcriptions, mechanical replay/controls, recovery of the omitted 19-group clause (`en la Golazo o Tepiojin`) in Folio `4649`, and documented `Contenido` corrections (`costaría sangre quitárselos` in `4970`, `me dé` in `3645`, `le estimaré` in `2502`).  
 **Archive:** Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales (SACE), *Archivo Porfirio Díaz, Telegramas 1910*.  
 **Target documents (6 complete bare outgoing cipher telegrams):** Folios `2502` (16 Jul), `3645` (26 Sep), `4649` (20 Nov), `4970` (24 Nov), `5146` pp. 1–2 (`5146` + `5146a`, 26 Nov), and `5148` (26 Nov 1910).  
 **Key witness documents (4 contemporary pencil-glossed sibling telegrams in the same key):** Folios `1615` (10 Jun), `2538` (17 Jul), `3998` (17 Oct), and `5075` p. 1 (25 Nov, Demetrio Salazar → Díaz, explicitly headed **"Clave Sr. Gobernador"**).  
