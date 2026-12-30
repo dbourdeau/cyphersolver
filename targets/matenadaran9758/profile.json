@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "target": "matenadaran9758",
+  "title": "Alchemical treatise of Avetik Vardapet Baghishetsi, 1814 (Matenadaran MS 9758, f. 12b / p. 16)",
+  "documents": [
+    {
+      "id": "ms9758_f12b",
+      "read": "read in part",
+      "shelfmark": "Mesrop Mashtots Institute of Ancient Manuscripts (Matenadaran, Yerevan), MS 9758, f. 12b (treatise p. 16)",
+      "date": "November 1814",
+      "year": 1814,
+      "country": "Ottoman Empire (copied by Avetik Vardapet Baghishetsi / Salanadzortsi; kept in Alashkert until 1914)",
+      "route": "Alchemical treatise in the Armenian 'Albanian' (Aghuanits) cryptographic script",
+      "language": "Armenian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate paragraph",
+          "margin"
+        ],
+        "source": "Page number '16' at top-left margin; two-line plaintext Armenian rubric on L20-L21 ('յաղաքս սպ[ի]տակացուցանել կոկորթին / և զառիկին :.', 'Concerning whitening of sulfur and arsenic/orpiment'); plain recipe symbols '{Rx}' and plain Armenian '{առ}' ('take') opening L09 and L22; and 24 standalone occurrences of the plain Armenian ligature '{և}' ('and') throughout (excluded from cipher counts).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 744,
+        "distinct": 41,
+        "unit": "mixed",
+        "measured": true,
+        "file": "cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Halftone plate Fig. I in A. Sh. Mnatsakanyan, 'Hay tsatskagir grakanutyan ev mi antip bnagri masin', Lraber Hasarakakan Gitutyunneri 1974 No. 2, p. 94 (https://arar.sci.am/dlibra/publication/38622/edition/34666); not committed",
+        "corrections": 0,
+        "image_quality": "fair",
+        "notes": "Transcribed sign-by-sign from 500-DPI cropped strips of the 1974 black-and-white halftone print using neutral sign IDs (s01-s37, including distinct allograph IDs for the three forms of դ and պ). Clear-text tokens ({Rx}, {առ}, and the 24 standalone plain Armenian {և} 'and' words) are marked in braces and excluded from cipher counts. 169 of 192 whole cipher words (88.0%; 695/744 cipher signs = 93.4%, or 688/737 = 93.4% also excluding the 7 plain և ligatures inside enciphered words) replay mechanically from the image alone with zero unmarked differences (162/192 = 84.4% strictly lexically confirmed when 7 dialectal/alchemical or grainy words are also held aside); 2 further single-glyph doubts settle cleanly in context (171/192 = 89.1%). Two horizontal white printing/fold creases obliterate ink on L18-L19 and L27, and halftone grain obscures several glyphs on L08, L13-L14, L17, and L22."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "symbol_kind": "letters and symbols",
+    "distinct_symbols": 41,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept",
+    "doubled_letters": "kept",
+    "sibling_key": "none",
+    "summary": "Armenian 'Albanian' (Aghuanits) cryptographic substitution alphabet: 35 Classical Armenian letters mapped to cursive graphic signs (partially related to Caucasian Albanian and stylized Armenian minuscules, with 3 graphic allographs each for դ and պ, dot diacritics distinguishing ո = circle with 1 dot below vs ս = circle with 2 dots above, and overbars marking Armenian numerals and scribal abbreviations), retaining plain Armenian '{և}', '{Rx} {առ}' recipe openers, and plain Armenian rubrics."
+  },
+  "conditions": {
+    "attack": "crib",
+    "human_role": "Andrew Beling directed the Armenian manuscript campaign and supplied the arar.sci.am source PDF; AI agents rendered high-resolution crops, built a neutral visual sign transcription, recovered the 20 unanchored letter values cryptanalytically, and ran replay and permutation controls.",
+    "tools": [
+      "build_corpus.py",
+      "decode.py",
+      "derive_key.py",
+      "control.py",
+      "docs/_replay.py"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29",
+    "models": [
+      "AI agents"
+    ],
+    "sessions": 1,
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "A. Sh. Mnatsakanyan (Lraber 1974 No. 2, pp. 91-98) published the list of plaintext subheadings (pp. 92-93), the halftone plate of f. 12b (Fig. I, p. 94), 8 isolated letter forms (Fig. II, p. 96), and 7 sample words/abbreviations (Fig. III, p. 96), explicitly leaving the enciphered text unread. However, A. G. Abrahamyan ('Mi qani tsatskagreri vertsanyutyun', Patma-Banasirakan Handes 1961 No. 3-4, pp. 210-218; Haykakan tsatskagrutyun, Yerevan 1978; cf. Hayots gir ev grchutyun 1959/1973) published a study and printed key table of the Aghuanits cipher alphabet used in Matenadaran chemical/alchemical manuscripts; we have not inspected Abrahamyan's printed alphabet tables directly, so prior coverage of this alphabet variant or manuscript cannot be ruled out.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "published key"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Rendered Mnatsakanyan 1974 p. 94 (Fig. I, Matenadaran MS 9758 f. 12b / p. 16) at 500 DPI and p. 96 (Figs. II-III) at 300 DPI into cropped horizontal strips.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Transcribed all 25 cipher lines (192 whole cipher words and 744 cipher signs after excluding the 24 standalone plain Armenian {և} 'and' tokens, {Rx}, and {առ}) into neutral sign codes s01-s37, marking overbarred numerals/abbreviations with '^', clear text in '{...}', and genuinely illegible/creased glyphs with '?'.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "solver",
+      "what": "Anchored 15 cipher letters from Mnatsakanyan 1974 Figs. II-III plus plain 'և' and numeral 'Ա', then recovered all 20 remaining Classical Armenian letter values cryptanalytically. Blind simulated annealing (derive_key.py --check) on the bundled public-domain Classical Armenian (Grabar) reference corpus (corpus_grabar.txt.gz, Agathangelos, 464,932 chars, rebuildable via build_corpus.py) with zero cribs automatically recovers 18/20 unanchored sign types (186/194 = 95.9% of unmapped occurrences); only the low-frequency pair s12 (խ, 3 occ.) / s16 (ձ, 5 occ.) swaps and is flagged context_expected_word in key.tsv (an earlier run on an unbundled mixed Armenian corpus recovered 12/20 signs and left 8 letters to expected words).",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "frequency analysis",
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "what": "Ran control.py (20,000 random permutations on the bundled Agathangelos Classical Armenian 4-gram LM, excluding clear {և}): key -2.7979 nats/char vs full 35-letter shuffle median -5.7659 (mean -5.7461 +/- 0.2619, best -4.4599, z = +11.26, 0/20,000) and strict partial shuffle holding all 15 Mnatsakanyan letters fixed and shuffling only the 20 unanchored letters: median -3.7126 (mean -3.7096 +/- 0.1080, best -3.1921, z = +8.44, 0/20,000).",
+      "result": "worked",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "Two 20,000-trial permutation controls on the bundled public-domain Agathangelos Classical Armenian (Grabar) corpus (corpus_grabar.txt.gz, 464,932 chars, SHA-256 c4a0b84630fc..., excluding clear {և}): full 35-letter shuffle z = +11.26 (0/20,000); strict partial shuffle of only the 20 unanchored letters z = +8.44 (0/20,000). Blind SA with zero cribs (derive_key.py --check) recovers 18/20 unanchored signs (186/194 = 95.9% of occurrences); the 2 swapped signs (s12 խ, s16 ձ) are flagged context_expected_word in key.tsv."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "fraction_read": 0.88,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Mechanical image-alone replay (cipher.txt with key.tsv, excluding 24 standalone plain {և} 'and' words, {Rx}, and {առ}, zero silent or dropped units): 169 of 192 whole cipher words exact (88.0%; 695/744 cipher signs = 93.4%, or 688/737 = 93.4% excluding 7 in-word plain և ligatures); 171 of 192 (89.1%) with 2 single-glyph context restorations (զկար[մ]իր L02-03, կիր[ա]ցուր L14); 162 of 192 (84.4%) if 7 clear-glyph but dialectal/alchemical or grainy words are also held aside.",
+    "fraction_read_unit": "words",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "project",
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Horizontal white printing/fold creases obliterating words on L18 w6, L19 w4-w7, and L27 w8",
+        "blocker": "illegible",
+        "detail": "Two physical white streaks across the 1974 halftone plate destroy the middle/lower strokes of 6 words (L18 կատ[..]րե[..]դ, L19 four consecutive tokens after '{և} բ̄ մաս', L27 word after 'ի ձէթ'). A direct high-resolution color photograph of Matenadaran MS 9758 f. 12b from the Matenadaran in Yerevan is needed."
+      },
+      {
+        "item": "Halftone grain and faint diacritics on 12 partial/uncertain words (L08 w5/w7, L11 w9, L13 w2, L14 w4/w6/w7/w8, L17 w6/w7, L19 w11, L22 w7) plus 2 single-glyph halftone blots (L02-L03 զկար[մ]իր, L14 կիր[ա]ցուր)",
+        "blocker": "illegible",
+        "detail": "Dot diacritics distinguishing ո/ս and thin strokes on blurred 1974 halftone ink are lost on these tokens; a direct high-resolution color scan of f. 12b is needed to read them without guesswork."
+      },
+      {
+        "item": "Rare/dialectal alchemical or unconfirmed lexical forms on clear glyphs (L01 աւ, L18 անպ, L23 հրիս)",
+        "blocker": "needs-physical-access",
+        "detail": "Individual cipher glyphs are largely visible on the image, but the words are dialectal, abbreviated, or specialized 18th-19th c. Bitlis Armenian alchemical terms that require specialist review or consultation of the surrounding folios of MS 9758 at the Matenadaran in Yerevan."
+      }
+    ],
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "15 cipher letters anchored from Mnatsakanyan 1974 Figs. II-III (8 isolated sign forms and 7 sample words/abbreviations); the remaining 20 Classical Armenian letters recovered cryptanalytically via blind simulated annealing on the bundled Classical Armenian Grabar 4-gram model (derive_key.py --check recovers 18/20 signs, 95.9% of unmapped occurrences, automatically with zero cribs) plus expected Classical Armenian words for the swapped pair s12 (խ) / s16 (ձ) (flagged context_expected_word in key.tsv).",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-29",
+        "note": "decipherment and partial reading of Matenadaran MS 9758 f. 12b (p. 16, photographed unread in Mnatsakanyan 1974 Fig. I): built neutral visual sign transcription, recovered the 20 unanchored cipher letters, ran blind SA recovery and 20,000-trial permutation controls on bundled Agathangelos Grabar corpus, and produced Armenian reading and English translation, with AI agents"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ms9758_f12b",
+        "label": "Alchemical recipes on whitening sulfur and arsenic/orpiment (f. 12b / p. 16, L01-L27)",
+        "transcription": "cipher.txt",
+        "decryption": "decrypt.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "state": "read in part",
+        "language": "hy",
+        "clear_markup": "{}",
+        "cipher_words": 192,
+        "holes": 23,
+        "floor_used": false,
+        "read_share": 0.88,
+        "summary": "Three 1814 Classical/Middle Armenian alchemical recipes: (1) boiling sulfur in quicklime water 4 times to remove yellowness, imbuing with sal ammoniac oil, and roasting inside a dough-luted eggshell for 12 hours; (2) layering 1 part sulfur and 2 parts mercury in a crucible for 12 hours to form a black stone (mercuric sulfide), then washing and imbuing with 'oil of the eagle' (sal ammoniac oil) 7 times; (3) whitening orpiment/arsenic or sulfur by boiling in oil for a day and a night over a gentle fire without letting the oil blacken."
+      }
+    ],
+    "notes": "Decipherment and partial reading of Matenadaran MS 9758 f. 12b (p. 16), an 1814 Armenian alchemical treatise in the 'Albanian' (Aghuanits) cryptographic script. Mechanical image-alone replay (excluding 24 standalone plain {և} 'and' words, {Rx}, and {առ}): 169/192 whole cipher words exact (88.0%; 695/744 signs = 93.4%, 0 silent, 0 dropped); 171/192 (89.1%) with 2 single-glyph context restorations; 162/192 (84.4%) if 7 dialectal/grainy words are also set aside. Ceiling is set by the 1974 black-and-white halftone plate (two horizontal white creases on L18-L19 and L27 plus grain). Abrahamyan's printed Aghuanits alphabet tables (1961 PBH; 1978 book) were not inspected directly, so prior_solution.exists is 'unknown' and first_break is false.",
+    "first_break": false
+  }
+}
