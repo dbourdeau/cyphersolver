@@ -1942,4 +1942,4 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`issue_leads_2026-12-29_journal1899/`](issue_leads_2026-12-29_journal1899/) | 1 | Lead from issue #4934: two notices with letters and digits, Le Journal, 1899 (29 Dec 2026) |
 | [`sweep_2026-12-29_australia_bryceadams/`](sweep_2026-12-29_australia_bryceadams/) | 3 | Australian newspapers and libraries, sweep by Bryce Adams (29 Dec 2026) |
 | [`sweep_2026-12-29_korea_bryceadams/`](sweep_2026-12-29_korea_bryceadams/) | 3 | Korean archives and Korean material abroad, sweep by Bryce Adams (29 Dec 2026) |
-| [`sweep_2026-12-29_mesopotamia/`](sweep_2026-12-29_mesopotamia/) | 1 | Mesopotamia sweep (29-30 Dec 2026) |
+| [`sweep_2026-12-29_mesopotamia/`](sweep_2026-12-29_mesopotamia/) | 2 | Mesopotamia sweep (29-30 Dec 2026) |

@@ -23,6 +23,13 @@ Evidence for the two partial readings:
 - The 9-and-10 lines were found by `scripts/number_colophons.py`. No source seen puts the four tablets together; Rutz 2013 (p. 223 n. 118) was not opened and may.
 - The 71% of uncertain lines given for UD.GAL.NUN (`scripts/kiengi_uncertainty.py`) counts question marks in one site's draft translations. It is not a count of undeciphered signs.
 
+## Second pass (30 Dec 2026, in progress)
+
+`scripts/ebl_notes_crawl.py` reads eBL's live list of tablets, 200 at a time, for the editors' descriptions and notes. New so far:
+
+- **LB 891 and LB 892** (Leiden): two clay tablets in an unidentified letter-like script, about 200 signs on LB 892. Not read; possibly forgeries. Added to `candidates.json`.
+- K.21207 ("Odd signs"): five broken lines of cuneiform, left out. BM 91445 (stone, "alphabetic script"): no photograph on eBL, not followed.
+
 ## Looked at and left out
 
 | Item | Reason |
