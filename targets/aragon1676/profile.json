@@ -841,6 +841,15 @@
    ],
    "what": "Twelve letters of 1675-1677 sent by Carlos Ortega (issue #5195), deciphered with the fuller key. In review the key was applied again to all the sign tables: the same output but for one sign, do = fo, which our table did not have. Strict count against the published reading, by script: 1112 of 1269 words in eleven letters; letter 11, 122 of 158, is decoded only. The control of the issue, not repeated here: Spanish trigram score -2.16 against -3.44 for the best of 1,000 shuffled keys.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Papers 1 to 5 recounted with their clear copies of the time (rule of #4889): 103 of 106 words that the key does not give whole stand in the copy at the same place, between the same neighbours (medellin_clear_words.tsv). Signs, key and readings unchanged; no image opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -853,9 +862,9 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "fraction_read": 0.894,
+  "fraction_read": 0.932,
   "fraction_read_method": "measured",
-  "fraction_read_source": "P. 0496: 82 of 95 margin words (41 certain, 41 probable). Four papers of 26 Dec 2026: 836 of 901 words from the key alone, words completed from the clear copy counted as holes. Together 918 of 996. 27 Dec 2026, with a second copy of the signs (medellin_count_3.py): ff. 72-73 289 of 330 (277 before), f. 660r 91 of 100 (about 82 of 101 before). All together 1298 of 1426. 29 Dec 2026, twelve letters of issue #5195 (medellin_words_4.tsv, medellin_reading_4.md): 1112 of 1269 in eleven of them; letter 11 (ff. 182r-183r, 122 of 158) does not build connected sentences and is left out (with it 1234 of 1427, and 2532 of 2853 in all). All together 2410 of 2695.",
+  "fraction_read_source": "P. 0496: 82 of 95 margin words (41 certain, 41 probable). Four papers of 26 Dec 2026: 836 of 901 words from the key alone, words completed from the clear copy counted as holes. Together 918 of 996. 27 Dec 2026, with a second copy of the signs (medellin_count_3.py): ff. 72-73 289 of 330 (277 before), f. 660r 91 of 100 (about 82 of 101 before). All together 1298 of 1426. 29 Dec 2026, twelve letters of issue #5195 (medellin_words_4.tsv, medellin_reading_4.md): 1112 of 1269 in eleven of them; letter 11 (ff. 182r-183r, 122 of 158) does not build connected sentences and is left out (with it 1234 of 1427, and 2532 of 2853 in all). All together 2410 of 2695. Recount of 30 Dec 2026 (medellin_clear_count.py; rule of #4889): a word that the clear copy of the same paper has at that place counts as read. Papers 1 to 5: 155 of 155, 325 of 326, 261 of 263, 157 of 157 and 330 of 330; by the key alone 148, 300, 243, 145 and 289. The other texts have no such copy here and keep their count. All together 2513 of 2695; by the key alone 2410.",
   "verification": [
    "contemporary decipherment",
    "statistical test",
@@ -940,7 +949,7 @@
    {
     "item": "ff. 28-52: letters in the fold and slips, 65 of 901 words",
     "blocker": "needs-physical-access",
-    "detail": "the clear copies of the time give the words; the cipher signs themselves need a photograph with the volume opened wider"
+    "detail": "the clear copies of the time give the words; the cipher signs themselves need a photograph with the volume opened wider. By the rule of #4889 the clear copies count for all but three of these words (30 Dec 2026)"
    },
    {
     "item": "ferrión (f. 51v)",
@@ -950,12 +959,12 @@
    {
     "item": "ff. 72-73: line ends of ff. 72v and 73v in the fold, 28 of 330 words",
     "blocker": "needs-physical-access",
-    "detail": "the clear copy gives the words; the signs need a photograph with the volume opened wider"
+    "detail": "the clear copy gives the words; the signs need a photograph with the volume opened wider. By the rule of #4889 these words count as read from the clear copy (30 Dec 2026)"
    },
    {
     "item": "ff. 72-73: 13 more words: doubtful signs (Justamente, estado, y twice, minutado, generica, con on f. 73r, en), 666 in vea, cu = bu in tribunal, slips or missing letters (han, o, obligacion)",
     "blocker": "illegible",
-    "detail": "two separate copies and enlarged strips do not settle the doubtful signs; a better image might"
+    "detail": "two separate copies and enlarged strips do not settle the doubtful signs; a better image might. By the rule of #4889 these words count as read from the clear copy (30 Dec 2026)"
    },
    {
     "item": "f. 660r: 9 of 100 words (Del, duque, Sogorbe, forma, ella, publicada, criados, quatro, dias)",
@@ -1006,9 +1015,9 @@
     "translation": "medellin_translation.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.955,
+    "read_share": 1.0,
     "cipher_words": 155,
-    "holes": 7,
+    "holes": 0,
     "floor_used": false,
     "summary": "The cardinal will be in Madrid on All Saints' Day but cannot go straight to the King. Everything depends on the King standing firm; people must see that they aim only at his service.",
     "reading_review": {
@@ -1030,9 +1039,9 @@
     "translation": "medellin_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.92,
+    "read_share": 0.997,
     "cipher_words": 326,
-    "holes": 26,
+    "holes": 1,
     "floor_used": false,
     "summary": "The King is firm but cold with those about him. Medellín proposes that he and the cardinal run the business until they agree on the right person, wants the King's tutor and confessor rewarded, and expects Osuna, the Admiral and Alburquerque to be taken by surprise.",
     "reading_review": {
@@ -1054,9 +1063,9 @@
     "translation": "medellin_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.924,
+    "read_share": 0.992,
     "cipher_words": 263,
-    "holes": 20,
+    "holes": 2,
     "floor_used": false,
     "summary": "Medellín sees no human remedy in the King's nature. He knows no more than the cardinal of Don Juan and advises him not to move. Valenzuela triumphs, and the poor will pay.",
     "reading_review": {
@@ -1078,9 +1087,9 @@
     "translation": "medellin_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.924,
+    "read_share": 1.0,
     "cipher_words": 157,
-    "holes": 12,
+    "holes": 0,
     "floor_used": false,
     "summary": "The cardinal has no news of Don Juan but a letter from Diego de Velasco. The bishops are asked for a donation. He pities the King and is ashamed of what is happening.",
     "reading_review": {
@@ -1102,9 +1111,9 @@
     "translation": "medellin_translation_3.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.876,
+    "read_share": 1.0,
     "cipher_words": 330,
-    "holes": 41,
+    "holes": 0,
     "floor_used": false,
     "summary": "Medellín has not seen the letter that Don Juan wrote to Zaragoza. He gave back a paper of Don Juan's for the King that had no proper address, and he is glad to be away from the palace.",
     "reading_review": {

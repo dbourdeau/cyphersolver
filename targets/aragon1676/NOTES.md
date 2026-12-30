@@ -1,6 +1,6 @@
 # aragon1676: Cardinal Pascual de Aragón to his brother Pedro de Aragón (BNE Mss/2043), system S1, p. 0496
 
-Status: read in part, open avenues (2410 of 2695 words, 89.4%; five rounds. 29 Dec 2026, Carlos Ortega: twelve letters of 1675-1677, 1112 of 1269 words in eleven of them, two over 95%; letter 11 is decoded, not read, and not counted; see "Twelve letters". 27 Dec 2026, second copy of the signs of Carlos Ortega's papers 5 and 6: ff. 72-73, 289 of 330 words, and f. 660r, 91 of 100; see "Papers 5 and 6, a second copy". 27 Dec 2026, Carlos Ortega: these two papers read, 277 of 330 and about 82 of 101; see "Two more papers". 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
+Status: read in part, open avenues (2513 of 2695 words, 93.2%, with the clear copies of the time of papers 1 to 5; 2410, 89.4%, by the key alone; five rounds and a recount. 30 Dec 2026, recount; see "Papers 1 to 5 counted with their clear copies". 29 Dec 2026, Carlos Ortega: twelve letters of 1675-1677, 1112 of 1269 words in eleven of them, two over 95%; letter 11 is decoded, not read, and not counted; see "Twelve letters". 27 Dec 2026, second copy of the signs of Carlos Ortega's papers 5 and 6: ff. 72-73, 289 of 330 words, and f. 660r, 91 of 100; see "Papers 5 and 6, a second copy". 27 Dec 2026, Carlos Ortega: these two papers read, 277 of 330 and about 82 of 101; see "Two more papers". 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Not in the catalogue; first reported in issue #254
 (new lead "BNE Mss/2043"). No DECODE record found, nothing at Cryptiana (Tomokiyo), no edition found.
@@ -138,6 +138,23 @@ The stricter rule also turns some words of the first count into holes (*generica
 - No person has checked the signs or the reading.
 
 Files: `medellin_transcription_3.txt`, `medellin_copy_B_3.txt` (the blind copy as handed in), `medellin_sign_changes_3.tsv`, `medellin_decryption_3.txt`, `medellin_reading_3.md`, `medellin_translation_3.md`, `medellin_clear_copy_f75v.txt`, `medellin_criterion_3.md` and `medellin_criterion_3.sha256`, `medellin_count_3.py`.
+
+## Papers 1 to 5 counted with their clear copies (30 Dec 2026)
+
+Daniel Bourdeau decided in #4889 that a word also counts as read when it stands in a clear copy of the same message. Papers 1 to 5 have such copies, found and transcribed by Carlos Ortega (ff. 29r, 32r-v, 48r, 49r, 75r) and, for one line, by us (f. 75v). They follow the cipher word for word but for small changes (0.94-0.97 of the letters). `medellin_clear_count.py` counts a hole as read only if the copy has the same word there, between the nearest words that the key gives on both sides, and if the letters the cipher does give belong to that word. Every word is listed in `medellin_clear_words.tsv`.
+
+| paper | words | by the key alone | with the clear copy | still open |
+|---|---:|---:|---:|---|
+| 1, ff. 28r-v | 155 | 148 (95.5%) | 155 (100%) | |
+| 2, ff. 30r-31v | 326 | 300 (92.0%) | 325 (99.7%) | *las* (the copy has *desde seis*) |
+| 3, ff. 50r-51v | 263 | 243 (92.4%) | 261 (99.2%) | *ni* (the copy leaves out *ni él a mí*); *porque* (two words, *por que*, in the copy) |
+| 4, ff. 52r-v | 157 | 145 (92.4%) | 157 (100%) | |
+| 5, ff. 72r-73v | 330 | 289 (87.6%) | 330 (100%) | |
+
+- F. 660r (paper 6) has no clear copy: 91 of 100, unchanged. P. 0496 is not recounted: six stretches of its cipher have no counterpart in the margin, and the margin itself is cut.
+- The brackets and braces in the readings stay: they show what the key does not give. In most of these words the fold hides one or more letters.
+- The rule was put into the script after the copies had been read. No image was opened and no sign, value or reading was changed. The reading reviews in `profile.json` were written before this count.
+- In the whole folder, with the eleven letters below, this makes 2513 of 2695 words (93.2%); by the key alone 2410 (89.4%). The values added to the key on 29 Dec 2026 (`do`, `ge~` and seven nulls) do not occur in papers 1 to 5, so both columns stay as they were.
 
 ## Twelve letters of 1675-1677 (29 Dec 2026, issue #5195)
 
