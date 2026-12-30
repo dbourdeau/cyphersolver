@@ -66,7 +66,7 @@
     "by": "llm from images",
     "source": "Independent copies of the digits by AI agents. No image and no full copy in this folder.",
     "image_quality": "fair",
-    "notes": "Planned brush test, decides. Count includes the public-code address (13 groups)."
+    "notes": "Planned brush test, decides. Count includes the public-code address (13 groups). Decoded, not read: 139 of 233 characters by transcription (59.7%) of the period clear text (reading_061/READING.md); the address is not in the 233."
    }
   },
   {
@@ -342,6 +342,12 @@
     "plaintext matching",
     "statistical test"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Brush text of 0049-061 as sentences, protocol hashed before the readings: two AI readers, two more for the disagreements, one checker. 139 of 233 characters by transcription (59.7%): decoded, not read; 133 without the 6 settled by two later readers. The checker agreed on 19 of 30 controls. AI translation, checked by no person.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -381,7 +387,12 @@
   ],
   "gaps": [
    {
-    "item": "The telegrams as sentences",
+    "item": "0049-061: 94 of 233 characters not given by the transcription",
+    "blocker": "workable",
+    "detail": "84 uncertain, 1 with no character written, 9 sure characters without sense. The images are small screen views."
+   },
+   {
+    "item": "The other telegrams as sentences",
     "blocker": "workable",
     "detail": "The brush text is not transcribed in full and not translated."
    },
@@ -399,6 +410,6 @@
    "rule.py",
    "key.tsv"
   ],
-  "notes": "Class and state are a proposal, for the maintainers to set: decoded, not read. Full copies and decoded texts are not given; the pairs published are sorted by group."
+  "notes": "Decoded, not read. 0049-061: 139 of 233 characters by transcription (59.7%) of the period clear text. The class and state are our proposal, for the maintainers to set. Full copies of the digits and decoded texts are not given; the pairs published are sorted by group."
  }
 }
