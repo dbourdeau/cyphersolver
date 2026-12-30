@@ -1,0 +1,312 @@
+{
+ "schema_version": 1,
+ "target": "standard1891bara",
+ "title": "Three personal notices headed BARA in The Standard and The Morning Post (London), 1891",
+ "documents": [
+  {
+   "id": "1891-05-16",
+   "read": "read",
+   "shelfmark": "The Standard (London), Saturday 16 May 1891, no. 20,860, p. 1, col. 2 (Newspapers.com image 409754406)",
+   "year": 1891,
+   "date": "16 May 1891",
+   "country": "United Kingdom",
+   "route": "personal notice (BARA)",
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 127,
+    "distinct": 82,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1891-05-16.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409754406 (3866 x 4567 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3866 x 4567 px scan, the second completely blind (126/127 raw agreement; blind Pass 2 corrected Pass 1 efu to cfu, verified at 4x zoom; work/readers.tsv)."
+   }
+  },
+  {
+   "id": "1891-09-22",
+   "read": "read",
+   "shelfmark": "The Morning Post (London), Tuesday 22 September 1891, no. 37,214, p. 1, col. 2 (Newspapers.com image 409992744)",
+   "year": 1891,
+   "date": "22 September 1891",
+   "country": "United Kingdom",
+   "route": "personal notice (BARA)",
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 55,
+    "distinct": 37,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1891-09-22.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409992744 (3954 x 4755 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3954 x 4755 px scan, the second completely blind (55/55 = 100.0% raw exact letter agreement; work/readers.tsv)."
+   }
+  },
+  {
+   "id": "1891-09-26",
+   "read": "read",
+   "shelfmark": "The Morning Post (London), Saturday 26 September 1891, no. 37,218, p. 1, col. 2 (Newspapers.com image 409993405)",
+   "year": 1891,
+   "date": "26 September 1891",
+   "country": "United Kingdom",
+   "route": "personal notice (BARA)",
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 62,
+    "distinct": 42,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1891-09-26.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409993405 (3950 x 4760 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3950 x 4760 px scan, the second completely blind (61/62 raw agreement; blind Pass 2 corrected Pass 1 jwlmjfwr to jwlmjfwv, verified crisp at 4x zoom; work/readers.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Word-length-shifted polyalphabetic cipher: every letter of a word of length L is shifted backward by L places in the 26-letter alphabet (c = p - L mod 26; decode p = c + L mod 26). Across word lengths 1 to 8 this yields 8 active Caesar alphabets (99 attested length-indexed letter pairs in key.tsv). Only the heading BARA. stands in clear text; word division, capitalization, and punctuation are kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 99,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues of The Standard and The Morning Post (1891), and the web on 30 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scans, double-transcribed them (including a blind second pass and enlarged pixel checks), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for BARA and word-length-shifted token rmdoz located the three connected 1891 notices in The Standard (16 May) and The Morning Post (22 and 26 September).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI transcriptions of all three native scans (images 409754406, 409992744, 409993405), the second completely blind (242/244 = 99.2% raw agreement; blind Pass 2 corrected two Pass 1 letters cfu and jwlmjfwv, both confirmed crisp at 4x zoom; work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 1,351 non-trivial linear and reversed word-length shift rules using the repository's general en-modern order-4 LM uniquely recovered linear_a1_b0 (p = c + len(word) mod 26) at -1.9816 vs runner-up linear_a14_b13 at -3.7841.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "derive_key.py --check, decode.py --check, control.py (5,000 random-key trials, z=12.54, p=0.0002), and docs/_replay.py --check confirm 58 of 58 cipher words (100.0%) and 244 of 244 cipher units (100.0%) exact with 0 print slips and 0 unmarked differences (51 of 58 words = 87.9% crisp image-only).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 244 tokens, 99 types, en-modern order 4: reading -1.982 per letter; random keys -6.483 (z 11.9); key annealed onto shuffled ciphertext best -2.594 (mean -2.691, z 9.7); annealer on the real text -2.518. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Word-length-shifted polyalphabetic rule (p = c + len(word) mod 26) recovered from ciphertext alone via exhaustive search over all 1,351 non-trivial linear and reversed word-length shift rules scored by the repository's general en-modern order-4 LM.",
+  "key_evidence": "All 58 cipher words across three dated notices in two London newspapers (244 cipher letters, 99 attested length-indexed letter types across word lengths 1 to 8) decode verbatim to coherent English prose with zero print slips.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 58 of 58 cipher words (100.0%) and 244 of 244 cipher units (100.0%) exact across the three notices (51 of 58 words = 87.9% crisp image-only with zero visual doubt).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "109 unattested (word-length, letter) cells across lengths 1 to 8 (out of 208 cells in key.tsv)",
+    "blocker": "no-key-material",
+    "detail": "99 length-indexed cipher-letter pairs appear in the 244 cipher tokens; the remaining 109 cells follow directly from the uniform rule p = c + L mod 26."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1891-05-16",
+    "label": "The Standard, 16 May 1891 (BARA)",
+    "transcription": "transcription_1891-05-16.txt",
+    "decryption": "decryption_1891-05-16.txt",
+    "reading": "reading_1891-05-16.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 32,
+    "holes": 0,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Reassures BARA that the writer never doubts them, asks whether it will assist their plans to write and ask now, and notes they cannot fix the date exactly.",
+    "note": "32 of 32 cipher words (100.0%) and 127 of 127 cipher units exact; 0 print slips (26 of 32 words crisp with zero visual doubt; 5 agreed soft-ink letters plus cfu caught by blind Pass 2, all settled by the rule)."
+   },
+   {
+    "doc": "1891-09-22",
+    "label": "The Morning Post, 22 September 1891 (BARA)",
+    "transcription": "transcription_1891-09-22.txt",
+    "decryption": "decryption_1891-09-22.txt",
+    "reading": "reading_1891-09-22.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 13,
+    "holes": 0,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Reports all is right again now, instructs BARA to write to the usual address, and asks when they are going home.",
+    "note": "13 of 13 cipher words (100.0%) and 55 of 55 cipher units exact; 0 print slips (12 of 13 words crisp with zero visual doubt)."
+   },
+   {
+    "doc": "1891-09-26",
+    "label": "The Morning Post, 26 September 1891 (BARA)",
+    "transcription": "transcription_1891-09-26.txt",
+    "decryption": "decryption_1891-09-26.txt",
+    "reading": "reading_1891-09-26.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 13,
+    "holes": 0,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Repeats that all is right again now, asks BARA to write to the usual address, and asks whether they have returned home yet.",
+    "note": "13 of 13 cipher words (100.0%) and 62 of 62 cipher units exact; 0 print slips (13 of 13 words crisp at 4x zoom)."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 244,
+   "types": 99,
+   "tokens_per_type": 2.46,
+   "score": -1.982,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.483,
+     "sd": 0.378,
+     "max": -5.545,
+     "z": 11.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.691,
+     "sd": 0.073,
+     "max": -2.594,
+     "z": 9.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.518,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.982; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.518"
+  }
+ }
+}
