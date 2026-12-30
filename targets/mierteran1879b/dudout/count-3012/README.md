@@ -9,7 +9,7 @@ The folder counted numbers, not words, and listed no text. Here the three telegr
 | T3 Pacheco, 2 September 1879 | 10 | 7 | 10 | two holes at most |
 | Together | 176 | 140 (79.5 %) | 172 (97.7 %) | |
 
-**T2 has no margin.** It stands exactly on the bar, and its numbers have been copied only once, by a reader who knew the clear copy.
+**T2 has no margin.** It stands exactly on the bar. Its numbers were first copied by a reader who knew the clear copy, so a second reader copied them again (see below).
 
 **The key of T1 was built from its own clear copy.** Its count by the key alone shows how well the table holds together. It is not an independent reading. The tables of T2 and T3 come from other telegrams (trevino1879 with the three numbers 62, 63, 68 of issue #4553, and pacheco1879) and were not changed.
 
@@ -44,8 +44,12 @@ Of all 140 words read by the key, 131 are the same in the clear copy, three have
 
 Five of the six words not in the copy are *línea Bravo* and *en tan mal*, where the copy shortens the sentence. We take it as a copy of the same message, because the rest runs word for word.
 
+## Second copy of T2
+
+A second AI reader copied the numbers of T2 from the images on 30 December 2026. It was given only the seven image strips, not the transcription, the key or the clear copy; the telegram's own clear words are on the page. It has 301 numbers, as the first copy, and 300 are the same. The one that differs is the first number of line 17, already marked as doubtful: 28 in the first copy, 78 (or 28) in the second. Both stand for *l* elsewhere in the telegram, and the word (*las*) was already counted from the clear copy, so the counts do not change. Like the first copy, it marks the first 33 of *conspiraciones* as doubtful. The second copy is in [second_copy_t2.txt](second_copy_t2.txt).
+
 ## Limits
 
-No image was opened for this count and no person has checked it. `profile.json` gives 302 numbers for T2; the transcription file has 301.
+The images were opened for the second copy of T2 only, and no person has checked this count. `profile.json` gives 302 numbers for T2; the transcription file has 301.
 
 Prepared with Claude agents, for Brice Dudout.
