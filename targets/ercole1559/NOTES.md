@@ -47,6 +47,15 @@ Limits. This reader had the earlier transcription and the gloss's text in mind, 
 
 Word count: 197 words, 195 reading as sense, 181 with no restored or changed letter (91.9%). The bar is 188, so it stays read in part, as a transcription job.
 
+**Count with the gloss** (30 December 2026, Brice Dudout's agents). A word written over the cipher at the time counts as read (Daniel Bourdeau, issue #4889).
+
+| | Words of 197 | Share |
+|---|---|---|
+| key alone, as above | 181 | 91.9% |
+| key or gloss | 189 | 95.9% |
+
+Eight of the 16 marked words stand in the gloss at the same place and fit the signs: *hauer, attenderui, piu, si, saria, haura, dirmi, rispetti*. Eight stay open: *fatta, possono, dare, se, le, la, in, dependente*. The count is one word over the bar of 188 and rests on the one first reading of the gloss. The marks in the reading are unchanged. Rule, table and control: [dudout/count-3012](dudout/count-3012/README.md).
+
 Two attempts at a language-free shape check failed: machine segments could not be paired with the transcription (k-fold 5.9% and 8.0%, against 8.6% and 9.3% best for shuffled labels). That says nothing for or against the signs.
 
 ## Reading
