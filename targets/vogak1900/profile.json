@@ -57,7 +57,7 @@
  },
  "conditions": {
   "first_date": "2026-12-27",
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-30",
   "prior_solution": {
    "exists": "no",
    "found": "not found",
@@ -103,6 +103,24 @@
    "kind": "verification",
    "what": "Review of #4460: counts reproduced (411 groups, 247 different, no c, q, w); five telegrams agree with Lasry's transcription.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Letter frequencies by place in the group: first letter IoC 0.121 (r 120 of 411 groups, j 48, y 38), second 0.050, third 0.048. No letter cipher on Russian can give 0.121 in one column (plain Russian is about 0.055), so a letter or period-3 cipher is ruled out and the groups are code values; the first letter looks like a section of the code book.",
+   "result": "ruled out",
+   "technique": [
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Print searched for the plaintexts: Krasny Arkhiv 1926 no. 1 (14), 'Boksérskoe vosstanie' (A. L. Popov), full text on DrevLit, prints Giers's secret telegrams to St Petersburg of 7 and 9 June 1900 and none to Vogak; web searches found no edition of the Giers-Vogak telegrams.",
+   "result": "failed",
+   "technique": [
+    "crib testing"
+   ]
   }
  ],
  "outcome": {

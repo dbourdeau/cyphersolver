@@ -12,6 +12,8 @@ Politisches Archiv des Auswärtigen Amts, RZ 201/18497, images 618 to 709: thirt
 
 Not the letter cipher of `targets/giers1900`: the 1,233 letters hold no c, q or w (in the five giers1900 telegrams q and w are 56 of 1,375 letters, so about 50 would be expected). Each group is taken as one code value. `python count.py` gives 411 groups, 247 different, 1,233 letters; the most frequent groups are rin (15), yng (14) and jpv (12).
 
+Letter frequencies by place in the group (30 Dec 2026): the first letter has an index of coincidence of 0.121 (r begins 120 of the 411 groups, j 48, y 38), the second 0.050 and the third 0.048. A letter cipher on Russian cannot reach 0.121 in one column (plain Russian is about 0.055), so a letter or period-3 cipher is ruled out: the groups are code values, and the first letter looks like a section of the code book.
+
 Words sent in clear: soobschu (12614), beretsia and telegrafiruite chto sdelaete (12616), vozstanolenii (12619), ostavim (12622).
 
 ## Transcription doubts
@@ -27,7 +29,7 @@ Words sent in clear: soobschu (12614), beretsia and telegrafiruite chto sdelaete
 - [x] siblings: telegram 415 of 2 June (image 650, read in targets/giers1900) tells the admiral that Giers is telegraphing Vogak to send Cossacks for the Europeans who fled Paotingfu; 12616 (No. 412, taken in about 3:25 pm) is very likely that order (contributor's crib, not tested against the groups). The Belgian minister's telegram of 3 June (targets/joostens1900) names Ossent, Madame Astier and two Italians as missing.
 - [x] clear-pages: the clear words above; no gloss on the sheets.
 - [x] known-keys: the giers1900 key fails (no c, q, w).
-- [ ] print: Russian printed collections of Giers's telegrams of 1900 not searched.
+- [x] print (30 Dec 2026, in part): *Krasny Arkhiv* 1926, no. 1 (14), "Bokserskoe vosstanie" (A. L. Popov; full text on [DrevLit](https://drevlit.ru/docs/kitay/XIX/1880-1900/Boxer_vosst/text.php)) prints Giers's secret telegrams to St Petersburg of 7 and 9 June 1900 and none to Vogak. Web searches found no edition of the Giers-Vogak telegrams. Not searched: the Russian General Staff's *Sbornik materialov* on China 1900 and AVPRI/RGVIA inventories, which are not online.
 - [ ] key-rebuild: the contributor's guesses (jpv a stop or "and"; groups in r mostly endings or small words; uxk the Cossacks or the missing people) are not confirmed.
 
 ## Credit
