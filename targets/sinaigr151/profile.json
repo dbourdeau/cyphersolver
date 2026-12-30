@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "sinaigr151",
+ "title": "Sinai, St. Catherine's Monastery, gr. 151, f. 253v (11th century): Four Gospels colophon of Georgios in Byzantine 9+9+9 cipher with on-leaf key sequence",
+ "documents": [
+  {
+   "id": "f253v",
+   "read": "read",
+   "shelfmark": "Sinai, St. Catherine's Monastery, gr. 151, f. 253v (Library of Congress microfilm 00271078201-ms, frame 0260)",
+   "date": "11th century (Four Gospels / Gregory-Aland 1188)",
+   "year": 1050,
+   "country": "Byzantine Empire",
+   "route": "scribal colophon at the end of the Gospel of John, preserved at St. Catherine's Monastery, Mount Sinai",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin",
+     "separate paragraph"
+    ],
+    "source": "Later plain-Greek transcriptions appear in the left margin and at the foot of f. 253v ('κύριε βοήθι τῶ εὐτελες τῶ καὶ ταπινῶ γεωργίω'), beneath a medieval 24-sign 9+9+9 key sequence.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 39,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Library of Congress Mount Sinai microfilm 00271078201-ms, frame 0260, full-resolution IIIF image (4227x2830)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "39 alphabetical cipher tokens (17 distinct Greek cipher signs) plus the 24-sign medieval key table below, transcribed from full-resolution crops and verified by a separate blind AI paleographical audit cropped to exclude the clear glosses. 8/8 cipher words (100.0%, 0 holes); 39/39 tokens decoded; 34/39 (87.2%) unambiguous on the image alone (32/39 = 82.1% if circumflexed σ/ο is excluded)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "not applicable",
+  "sibling_key": "sinaigr1106",
+  "summary": "Standard 27-letter Byzantine 9+9+9 reciprocal substitution (units α↔θ with stigma ϛ, tens ι↔ϟ with koppa, hundreds ρ↔ϡ with sampi; ε, ν, φ fixed), attested directly on f. 253v by a medieval 24-sign key sequence written beneath the colophon.",
+  "notes": "Written in scriptio continua with breathings and accents preserved over enciphered vowels. Sinuous koppa appears medially in Κύριε and ταπεινῷ alongside hooked koppa elsewhere."
+ },
+ "conditions": {
+  "attack": "key from archive",
+  "human_role": "Andrew Beling set the Mount Sinai Library of Congress microfilm search scope and evidence rules; AI agents located f. 253v, transcribed the full-resolution image and on-leaf key table, ran a blind paleographical audit on cropped images, and executed the derivation, replay, and statistical controls. No person has compared the transcriptions against the scans yet.",
+  "tools": [
+   "derive_key.py",
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Viktor Gardthausen, Catalogus codicum graecorum Sinaiticorum (Oxford, 1886), p. 33 (printed decoded Greek without ciphertext or key table, with print error ταπεινοῦ (sic) for ink ταπεινῷ).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "published key"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Located Sinai gr. 151 in Gardthausen (1886, p. 33) and downloaded full-resolution Library of Congress microfilm frame 0260 (f. 253v, 4227x2830) of 00271078201-ms.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Transcribed the 24-sign medieval key sequence on f. 253v (θ η ζ ϛ ε γ β α ϟ π ο ξ ν μ λ κ ϡ ω ψ χ φ υ τ σ), verified exact agreement with the 27-letter Byzantine 9+9+9 involution (derive_key.py --check), and decoded all 39/39 letters (8/8 words) mechanically, correcting Gardthausen's print error ταπεινοῦ (sic) to ταπεινῷ.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "A separate blind AI paleographical audit inspected cropped full-resolution ink strips (cropped to hide the clear glosses) and verified all 39 colophon signs and all 24 key-table signs with shape shortlists.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic (20,000 random injective letter assignments, unspaced): key -3.024/char vs random mean -8.479 (sd 1.087, median -8.492, best -4.319, z = +5.02, 0/20,000 at or above).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "On-leaf 24-sign 9+9+9 key sequence and standard 27-letter Byzantine 9+9+9 involution applied unchanged; all 39 letters verified by replay and 20,000-trial el-phonetic control."
+  },
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md and cipher.txt with key.tsv: 8 of 8 cipher words read (100.0%, 0 holes); 39 of 39 alphabetical tokens (100.0%) decoded; 34 of 39 (87.2%) unambiguous on the image alone (32/39 = 82.1% if circumflexed σ/ο is excluded)",
+  "fraction_read_unit": "words",
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "On-leaf 24-sign Byzantine 9+9+9 key sequence beneath the colophon matches the standard 27-letter involution (Gardthausen 1913, II pp. 301-304) and decodes all 39 letters to the prayer of scribe Georgios, matching the later clear glosses on f. 253v.",
+  "gaps": [
+   {
+    "item": "review by a person",
+    "blocker": "workable",
+    "detail": "Transcribed and blind-checked by separate AI agent sessions from the full-resolution microfilm; not yet checked by a person."
+   }
+  ],
+  "method": "read with known key",
+  "method_basis": "Standard 27-letter Byzantine 9+9+9 reciprocal key attested directly on f. 253v applied unchanged to the full-resolution microfilm image; 39/39 letters (8/8 words) decode cleanly with 0/20,000 random keys matching its el-phonetic score (z = +5.02).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "medieval 24-sign Byzantine 9+9+9 key sequence and later clear glosses on f. 253v; Viktor Gardthausen (1886, p. 33) published the decoded Greek without the ciphertext or key table (printing ταπεινοῦ (sic) for ink ταπεινῷ)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "located f. 253v on the Library of Congress Sinai microfilm, transcribed the unprinted 24-sign medieval key table, corrected Gardthausen's print error ταπεινοῦ to ταπεινῷ, and ran replay and statistical controls with AI agents"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "first full-resolution 39-letter ciphertext and 24-sign key-table transcription from f. 253v with blind AI paleographical audit"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f253v",
+    "label": "f. 253v scribal colophon of Georgios",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 8,
+    "holes": 0,
+    "floor_used": false,
+    "read_share": 1.0,
+    "summary": "An 11th-century Byzantine 9+9+9 scribal prayer at the end of the Gospel of John asking the Lord to help the humble and lowly Georgios, accompanied by a medieval 24-sign key sequence."
+   }
+  ],
+  "notes": "8 cipher words (39 letter tokens, 17 distinct Greek cipher signs), 0 holes, read_share 1.0. Image-only unambiguous token count: 34/39 (87.2%), or 32/39 (82.1%) if circumflexed σ/ο is excluded. Also preserves a 24-sign medieval 9+9+9 key sequence on the same leaf and corrects Gardthausen (1886) ταπεινοῦ (sic) -> ταπεινῷ."
+ }
+}
