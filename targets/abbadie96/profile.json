@@ -60,9 +60,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "d'Abbadie 1859 and Chaîne 1912 mention a secret writing and do not explain it; four clear words stand on the page itself. The system is in print from another manuscript (Kebede 2017, pp. 229-231), found after the reading; it does not mention this leaf.",
-   "found": "during attempt",
+   "exists": "in print",
+   "where": "C. Conti Rossini, Rendiconti Lincei, Cl. sci. morali, ser. 6, 3 (1927), pp. 524-528, prints this leaf, its title and key (seen in search extracts only; whether he read the practice words is not checked). D'Abbadie 1859 and Chaîne 1912 mention the secret writing without explaining it. The same system from another manuscript: Kebede 2017, pp. 229-231.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -117,6 +117,12 @@
    "kind": "literature search",
    "what": "Kebede's Hamburg dissertation (2017) prints the same ten pairs from a private notebook, with k-w and y-z clear, and calls the method täwlaṭ.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Bausi 2022 cites Conti Rossini 1927, pp. 524-528 for Ethiopian cryptography; Google Books extracts show that article prints this leaf (Abb. 96 f. 2r), its title and key; Cohen 1939 cites it for secret writing by substitution of letters.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -138,6 +144,11 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "the key and four clear words on the page"
+   },
+   {
+    "who": "conti-rossini-c",
+    "role": "historical research",
+    "note": "printed this leaf and its key in 1927"
    },
    {
     "who": "kebede-gm",

@@ -7,7 +7,7 @@ In Ethiopian books hidden text is nearly always in ordinary letters, so the page
 
 | Method | Source |
 |---|---|
-| *täwlaṭ*, letters change places in pairs: h-ʾ, l-m, s-ṣ, r-n, q-g, b-f, t-d, k-w, y-z, ṭ-p̣ | G. M. Kebede, *Ethiopian Abənnät Manuscripts* (diss. Hamburg 2017), table 14; d'Abbadie 96 |
+| *täwlaṭ*, letters change places in pairs: h-ʾ, l-m, s-ṣ, r-n, q-g, b-f, t-d, k-w, y-z, ṭ-p̣ | C. Conti Rossini, *Rendiconti Lincei* 1927, pp. 524-528 (d'Abbadie 96); G. M. Kebede, *Ethiopian Abənnät Manuscripts* (diss. Hamburg 2017), table 14 |
 | *azawər*, the letters of a word in another order or backwards | Kebede 2017 |
 | whole words or lines backwards | IV Ef. 40; d'Abbadie 59; Princeton 56 |
 | numerals for letters | `sweep_2026-12-27_ethiopic_numerals` |
@@ -18,7 +18,7 @@ In Ethiopian books hidden text is nearly always in ordinary letters, so the page
 | Item | Result |
 |---|---|
 | St Petersburg, IV Ef. 40 | words printed in 1901 as meaningless sounds: spelled backwards; read in full. `targets/ivef40` |
-| Paris, d'Abbadie 96 | our page said the rule was unknown in print; Kebede 2017 has it. Corrected. `targets/abbadie96` |
+| Paris, d'Abbadie 96 | our page said the rule was unknown in print; Kebede 2017 has it, and Conti Rossini printed this very leaf and its key in 1927. Corrected. `targets/abbadie96` |
 | Princeton Ethiopic 56, f. 22r-v | a communion chant written backwards round a table of crosses; read in part, in progress. `targets/princeton56` |
 | Cambridge Or. 1885, f. 91v, head margin | letters in turn black and red: black ቃል ሥጋ ኮነ, "the Word became flesh" (John 1:14), red the same words turned about, "flesh became the Word". One letter is damaged. Solved on the page; no target made. |
 
@@ -66,11 +66,12 @@ A short word inside a full page can be missed at this size. No person who reads 
 
 ## Named in catalogues, not seen
 
-EMIP 5 (prayer "written backward", in `candidates.json`); EMIP 274 (letter charts); EMIP 2107 ("undeciphered" lists of names); GT001 (cryptographic colophon, edited by Bausi 2022, not opened); EAP 823-1-1-11 and -13 (scrolls).
+EMIP 5 (prayer "written backward", in `candidates.json`); EMIP 274 (letter charts); EMIP 2107 ("undeciphered" lists of names); GT001 (cryptographic colophon, edited by Bausi 2022; seen 29 Dec in `sweep_2026-12-29_ethiopic_wide`, solved by Bausi); EAP 823-1-1-11 and -13 (scrolls).
 Already explained by their cataloguers: ESmm004 f. 94v (a scribe's name, letters reversed), EMML 4345 f. 140b (an owner's name from right to left), NLA 23 p. 130 (owner's name in cipher; not located on the film).
 
 ## Access
 
 - betamasaheft.eu forbids robots; the GitHub copy of the data is open.
 - `openapi.bnf.fr`: 2 s between requests, Retry-After honoured; one book refused with a 403 and was skipped (`btv1b100931070`). 429 answers are common while another job uses the host.
-- Open by script: figgy.princeton.edu, cudl.lib.cam.ac.uk, iiif.sub.uni-hamburg.de.
+- Open by script: cudl.lib.cam.ac.uk, iiif.sub.uni-hamburg.de.
+- **Not to be used by script again:** figgy.princeton.edu. Its robots.txt bars all robots (read 29 Dec 2026, after the Princeton books had been fetched by script); `research/COVERAGE.md` already said so. vhmml.org bars ClaudeBot.
