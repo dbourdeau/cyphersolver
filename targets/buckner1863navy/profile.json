@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "target": "buckner1863navy",
+ "title": "Maj. Gen. S. B. Buckner to Mackall (30 August 1863) and Breckinridge (28 April 1864): two Confederate Vigenere telegrams in THENAVYOURPRIDE (NARA RG 109, Ch. II Vol. 235, NAID 24621771, frames 0154 and 0212)",
+ "documents": [
+  {
+   "id": "235-0154-aug30",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 235 (NAID 24621771), frame 0154, MS p. 149",
+   "date": "30 Aug 1863",
+   "year": 1863,
+   "country": "Confederate States",
+   "route": "Loudon, Tennessee -> Chattanooga, Tennessee",
+   "places": {
+    "from": "Loudon, Tennessee",
+    "to": "Chattanooga, Tennessee"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 30, Part 4 (warofrebellion304unit), prints the clear text ('burn bridges') without noting the cipher or keyword.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 10,
+    "distinct": 7,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/235-0154-aug30.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan chapter-2-volume-235-0154.jpg (8585x3360 px)",
+    "image_quality": "good",
+    "notes": "Two visual transcriptions from enlarged grayscale crop (second reader blind; work/readers.tsv). 10/10 (100.0%) letters exact from blind first-choice shapes alone."
+   }
+  },
+  {
+   "id": "235-0212-apr28",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 235 (NAID 24621771), frame 0212, MS p. 206 (inverted)",
+   "date": "28 Apr 1864",
+   "year": 1864,
+   "country": "Confederate States",
+   "route": "Abingdon, Virginia -> Dublin, Virginia",
+   "places": {
+    "from": "Abingdon, Virginia",
+    "to": "Dublin, Virginia"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 33 (warofrebellion33unit), p. 1323, prints the clear strength figures while omitting the cipher, keyword, and Buckner's opening sentence naming Maj. Stoddard Johnston.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/235-0212-apr28.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan chapter-2-volume-235-0212.jpg (8661x3390 px, rotated 180 degrees)",
+    "image_quality": "fair",
+    "notes": "Two visual transcriptions from enlarged grayscale crops (second reader blind; work/readers.tsv). 27/34 (79.4%) letters exact from blind first-choice shapes alone; 31/34 (91.2%) exact after resolving 4 blind-listed ink alternatives; 3 single-letter clerk slips kept verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Confederate Army Vigenere cipher on the standard 26-letter tabula recta with the 15-letter keyword THENAVYOURPRIDE, starting at offset 0 for each telegram and advancing only on enciphered letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "sibling_key": "Same THENAVYOURPRIDE keyword later seen in Jan 1865 (targets/taylor1865/); distinct from the MANCHESTERBLUFF (targets/buckner1863/) and OURKENTUCKYHOME (targets/buckner1863kentucky/) telegrams in the same NARA volume."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Official Records Ser. I Vol. 30 Pt. 4 (warofrebellion304unit) and Vol. 33 p. 1323 (warofrebellion33unit) print both telegrams in clear without noting the cipher or keyword.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the search scope; AI agents located frames 0154 and 0212 in NARA RG 109 NAID 24621771, made two visual transcriptions (the second blind), matched both telegrams to THENAVYOURPRIDE, checked Official Records Vols. 30 Pt. 4 and 33, and ran controls. No person has compared this reading against the source images yet.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two visual transcriptions of NARA RG 109 Ch. II Vol. 235 frames 0154 and 0212 from enlarged grayscale crops (frame 0212 rotated 180 degrees; second reader blind; work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Matched both telegrams to the 15-letter Confederate Vigenere keyword THENAVYOURPRIDE at offset 0 (10/10 exact on 30 Aug 1863; 31/34 exact on 28 Apr 1864), establishing August 1863 as the earliest known archival use of THENAVYOURPRIDE.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Scored THENAVYOURPRIDE under lang/lm.py (en-modern, order 4, spaces=True) in control.py: -4.1758 nats/char, beating all 14 wrong offsets (mean -9.5169, max -7.9380), six other Confederate keywords (best -8.0305), and all 2,000 random 15-letter keys (mean -9.6154 +/- 0.6651, max -7.2938, z = 8.18, 0/2000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Checked Official Records Ser. I Vol. 30 Pt. 4 (warofrebellion304unit) and Vol. 33 (warofrebellion33unit, p. 1323): confirmed both clear texts are printed without mentioning the cipher, keyword, or Stoddard Johnston's summer 1863 key.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "already solved",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "read after matching with key from external sources",
+  "first_break": false,
+  "method_basis": "Both clear texts were printed in Official Records Ser. I Vol. 30 Pt. 4 and Vol. 33 p. 1323 without noting the cipher or keyword; this work transcribes both archival cipher originals from NARA RG 109, recovers their match to THENAVYOURPRIDE (sixteen months earlier than previously documented in targets/taylor1865/), and restores Buckner's omitted reference to Maj. Stoddard Johnston's summer 1863 key.",
+  "key_evidence": "THENAVYOURPRIDE at offset 0 reproduces 10/10 letters on 30 Aug 1863 (UBVABMGRAV -> BURNBRIDGE) and 31/34 letters on 28 Apr 1864 (37/44 = 84.1% from blind first-choice shapes alone; 41/44 = 93.2% settled across both telegrams), matching both Official Records prints and scoring -4.1758 nats/char under en-modern (order 4, spaces=True), beating all 14 wrong offsets, six other Confederate keywords, and 2,000 random 15-letter keys (z = 8.18, 0/2000) in control.py.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "fraction_read": 0.932,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py and work/readers.tsv: 9 of 9 cipher words read as sense (0 unread holes; read_share 1.0 per document); 41 of 44 cipher letters (0.932: 235-0154 10/10, 235-0212 31/34) decoded mechanically after settling 4 blind-listed ink alternatives; 37 of 44 cipher letters (0.841) exact from blind first-choice shapes alone.",
+  "gaps": [
+   {
+    "item": "Three single-letter clerk slips in 235-0212-apr28 (G01 pos 1 K for M, G03 pos 6 K for R, G03 pos 12 F for P)",
+    "blocker": "needs-physical-access",
+    "detail": "Confirmed in ink by both visual readers; Breckinridge's received copy would show whether they arose during encipherment or copybook entry."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: transcribed both archival cipher originals from NARA RG 109 NAID 24621771 frames 0154 and 0212 (second reader blind), matched both to THENAVYOURPRIDE (earliest known Aug 1863-Apr 1864 witness), and restored Buckner's omitted Stoddard Johnston key line",
+    "date": "2026-12-30"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Contemporary 1863-1864 decipherments printed in clear in Official Records Ser. I Vol. 30 Pt. 4 and Vol. 33 p. 1323",
+    "source": "https://archive.org/details/warofrebellion33unit"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Confederate Vigenere keyword THENAVYOURPRIDE (previously documented from Jan 1865 in targets/taylor1865/)",
+    "source": "https://catalog.archives.gov/id/16878212"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "235-0154-aug30",
+    "label": "235-0154-aug30: Buckner to Mackall, 30 Aug 1863",
+    "transcription": "transcription/235-0154-aug30.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading/235-0154-aug30.md",
+    "translation": "translation/235-0154-aug30.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 2,
+    "holes": 0,
+    "summary": "Buckner asks Mackall whether to burn the bridge and steamers at Loudon during the evacuation to the Hiwassee and asks for a ciphered reply to authenticate the withdrawal order."
+   },
+   {
+    "doc": "235-0212-apr28",
+    "label": "235-0212-apr28: Buckner to Breckinridge, 28 Apr 1864",
+    "transcription": "transcription/235-0212-apr28.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading/235-0212-apr28.md",
+    "translation": "translation/235-0212-apr28.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 7,
+    "holes": 0,
+    "summary": "Citing the key known to Maj. Stoddard Johnston from summer 1863, Buckner reports his departmental strength at about two thousand infantry, three cavalry brigades, and at most four thousand able to assemble at one point."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "Polyalphabetic Vigenere cipher (THENAVYOURPRIDE, period 15) has no single-value monoalphabetic key K for docs/_validate.py; matched controls in control.py (en-modern order 4, spaces=True) score -4.1758 nats/char, beating all 14 wrong offsets, six other Confederate keywords, and 2,000 random 15-letter keys (z = 8.18, 0/2000)."
+  }
+ }
+}
