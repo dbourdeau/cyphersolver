@@ -165,7 +165,7 @@
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
   "first_break": false,
-  "method_basis": "Clear text of both telegrams was printed in Official Records Ser. I Vol. 30 Pt. 4 (pp. 568, 571) without noting the cipher or keyword; this work transcribes the archival cipher originals from NARA RG 109 and recovers the previously unrecorded 15-letter keyword OURKENTUCKYHOME (distinct from published MYOLDKENTUCKYHOME).",
+  "method_basis": "Clear text of both telegrams was printed in Official Records Ser. I Vol. 30 Pt. 4 (pp. 568, 571) without noting the cipher or keyword; this work transcribes the archival cipher originals from NARA RG 109 and recovers the previously unrecorded 15-letter keyword OURKENTUCKYHOME (distinct from MYOLDKENTUCKYHOME listed in Satoshi Tomokiyo, Cryptiana, 'Confederate Ciphers during the Civil War', and corroborated by Buckner's 22 Aug and 2 Sep 1863 dispatches asking for 'the new key').",
   "key_evidence": "OURKENTUCKYHOME at offset 0 reproduces 34/35 letters (97.1%) from blind first-choice shapes alone and 35/35 letters (100.0%) after settling one blind-listed ink alternative across both telegrams, matching the OR Ser. I Vol. 30 Pt. 4 clear text verbatim and scoring -2.2087 nats/char under en-modern (order 4, spaces=True), beating MYOLDKENTUCKYHOME (best -4.4583), all 14 wrong offsets, and 2,000 random 15-letter keys (z = 8.79, 0/2000) in control.py.",
   "contribution": [
    "transcription",

@@ -22,7 +22,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Not printed in Official Records Ser. I Vol. 48 Pt. 1 (warofrebellion481unit). A contemporary clear/recipient copy (omitting the closing sentence on Houston) was offered by Heritage Auctions (ha.com).",
+    "source": "Heritage Auctions (ha.com), 30 Nov 2022 Texana / Civil War auction, Lot #60029 (Walker to E. Kirby Smith, Houston, 11 Mar 1865): catalogue transcript (checked via web search; auction photograph not opened) prints the clear text verbatim including Hemphill, Jasper, and Neches: 'Cypher dispatches received. On account of the swolen [sic] condition of the streams I recommend that you send Forney's Division via Milam, Hemphill and Jasper to Town Bluff, to which point the Angelina and Neches are navigable for steamers.' Not found in Official Records Ser. I Vol. 48 Pt. 1.",
     "partial": true
    },
    "length": {
@@ -255,10 +255,10 @@
    "verdict": "not applicable",
    "notes": "Polyalphabetic Vigenere cipher (WEMETBYCHANCE, period 13) has no single-value monoalphabetic key K for docs/_validate.py; matched controls in control.py (en-modern order 4, spaces=True) score -2.3844 nats/char, beating all 12 wrong offsets, six published Confederate keywords, and 2,000 random 13-letter keys (z = 22.71, 0/2000)."
   },
-  "fraction_read": 0.977,
+  "fraction_read": 0.958,
   "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "decode.py and work/readers.tsv: 48 of 48 cipher words read as sense (0 unread holes; read_share 1.0 per document); 260 of 266 cipher letters (0.977: #170 116/119, #174 36/36, #175 89/90, #177 19/21) decoded mechanically with zero smoothing after settling 7 blind-listed ink alternatives (43 of 48 cipher groups exact, 6 single-letter clerk slips bracketed in reading/*.md); 253 of 266 cipher letters (0.951) and 37 of 48 groups exact from blind first-choice shapes alone.",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py, replay.json, and work/readers.tsv: 46 of 48 cipher words (0.958, 2 holes) read under the strict rule with the Heritage Auctions Lot #60029 clear copy of #170 confirming Hemphill, Jasper, and Neches (#170: 22/22, #174: 5/5, #175: 16/17 with short-text floor, #177: 3/4 with short-text floor); 43 of 48 cipher words (0.896, 5 holes: #170 19/22 read in part) from the NARA RG 109 copybook alone without the auction copy. At letter level: 260 of 266 cipher letters (0.977) exact mechanically after settling 7 blind-listed ink alternatives (253 of 266 = 0.951 from blind first-choice shapes alone).",
   "gaps": [
    {
     "item": "Six single-letter clerk slips (#170 G07/G09/G15, #175 G01, #177 G02)",
@@ -276,8 +276,8 @@
    {
     "who": "contemporary",
     "role": "prior solution",
-    "covers": "partial contemporary clear copy of telegram #170 (11 Mar 1865) listed at Heritage Auctions",
-    "note": "Contemporary recipient clear copy of #170 omitting the closing sentence on Houston; does not cover #174, #175, #177, or the keyword WEMETBYCHANCE",
+    "covers": "contemporary clear copy of telegram #170 (11 Mar 1865), Heritage Auctions Lot #60029 (30 Nov 2022)",
+    "note": "Heritage Auctions, 30 Nov 2022, Lot #60029: contemporary clear copy of #170 whose catalogue transcript shows Hemphill, Jasper, and Neches in clear (checked via web search, image not opened); does not cover #174, #175, #177, or the keyword WEMETBYCHANCE",
     "source": "https://www.ha.com"
    }
   ],
@@ -294,7 +294,8 @@
     "read_share": 1.0,
     "cipher_words": 22,
     "holes": 0,
-    "summary": "Walker recommends routing Forney's division via Milam, Hemphill, and Jasper to Town Bluff on the Neches River because streams are swollen, noting his corn depot at Jasper and steamer access to Beaumont, and warning the proposed route would take over six weeks to reach Houston."
+    "summary": "Walker recommends routing Forney's division via Milam, Hemphill, and Jasper to Town Bluff on the Neches River because streams are swollen, noting his corn depot at Jasper and steamer access to Beaumont, and warning the proposed route would take over six weeks to reach Houston.",
+    "note": "22 of 22 cipher words (100.0%, 0 holes) with the contemporary clear copy of #170 in Heritage Auctions Lot #60029 (30 Nov 2022; catalogue transcript checked via web search, image not opened), which shows Hemphill, Jasper, and Neches in clear (see NOTES.md). From the NARA RG 109 copybook alone without the auction copy: 19 of 22 (86.4%, 3 holes, read in part)."
    },
    {
     "doc": "137-0062-174",
@@ -308,7 +309,8 @@
     "read_share": 1.0,
     "cipher_words": 5,
     "holes": 0,
-    "summary": "Walker asks Boggs whether Polignac's old brigade will come by Hemphill and Jasper."
+    "summary": "Walker asks Boggs whether Polignac's old brigade will come by Hemphill and Jasper.",
+    "note": "5 of 5 cipher words exact (100.0%, 0 holes)."
    },
    {
     "doc": "137-0062-175",
@@ -319,10 +321,12 @@
     "translation": "translation/137-0062-175.md",
     "language": "en",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.941,
     "cipher_words": 17,
-    "holes": 0,
-    "summary": "Walker reports he can transport the whole of Forney's division by water if two Sabine River steamers return to Beaumont in time; otherwise remaining steamboats can carry only heavy baggage, the sick, and perhaps the light batteries."
+    "holes": 1,
+    "summary": "Walker reports he can transport the whole of Forney's division by water if two Sabine River steamers return to Beaumont in time; otherwise remaining steamboats can carry only heavy baggage, the sick, and perhaps the light batteries.",
+    "floor_used": true,
+    "note": "16 of 17 cipher words exact (94.1%, 1 hole for single-letter clerk slip in transpor[t]); counts as read by the short-text floor (under 40 cipher words, at most 2 holes)."
    },
    {
     "doc": "137-0062-177",
@@ -333,10 +337,12 @@
     "translation": "translation/137-0062-177.md",
     "language": "en",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.75,
     "cipher_words": 4,
-    "holes": 0,
-    "summary": "Walker reports Gen. Robertson has twenty-eight hundred men in camps, of whom 850 are on duty at Dallas and Tyler."
+    "holes": 1,
+    "summary": "Walker reports Gen. Robertson has twenty-eight hundred men in camps, of whom 850 are on duty at Dallas and Tyler.",
+    "floor_used": true,
+    "note": "3 of 4 cipher words exact (75.0%, 1 hole for clerk slip in [ei]ght); counts as read by the short-text floor (under 40 cipher words, at most 2 holes)."
    }
   ]
  }
