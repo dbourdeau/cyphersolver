@@ -2,6 +2,7 @@
 
 Status: in progress
 **27 Dec 2026, two letters of 1524 in this key**: Venice, 6 May and 1 September 1524 (BNE MSS/20214/42), found by Carlos Ortega (issue #4437), are in [venice1524/](venice1524/NOTES.md) with their own profile. They are not in the counts below.
+**30 Dec 2026, holes checked on the image (Brice Dudout, Claude Opus 5.6)**: **R9618** 276 of 288 cipher words sure (95.8 %, was 267) and R9651's postscript of 13 Nov, the copy counted for R9655, 129 of 138 (93.5 %, was 127): words that the key spells exactly but that had been counted as holes. No sign or key value changed. fraction_read: 23,196 of 25,668 = 0.904. Clear texts of the time also show `nuc` nada, `toc` exercito, `no` mucha and `zub` Adorno; these are proposed, not entered (`dudout/count-3012/README.md`).
 **24 Dec 2026, maintainer decision (Daniel Bourdeau, review of PR #3518)**: R9616 (1,950 of 2,167 cipher words sure, 90.0 %) and R9638's cipher letter (639 of 726, 88.0 %) are raised from "decoded, not read" to **read in part** and counted. fraction_read: 23,185 of 25,668 = 0.903. Lines below that call them "decoded, not read" are older.
 
 **24 Dec 2026, the last three letters copied by form (Brice Dudout, Claude Opus 5.6)**: R9638 (cipher letter), R9643 and R9655 copied again by sign form and read with the adopted table, no value changed: 639 of 726 (88.0 %), 1,071 of 1,190 (90.0 %) and 131 of 149 (87.9 %) cipher words sure. **fraction_read stays 0.904**: R9643 is the second copy of R9640 (97.9 % of letters align) and R9655 the same text as R9651's postscript (95.2 %), each counted once by the other copy; R9638 stays decoded, not read, by the review of PR #2838. No other duplicate found among the letters copied by form (`dudout/THREE-LETTERS-2412.md`).
@@ -849,6 +850,10 @@ existing Madrid request ar-088. No claim to have seen that leaf.
 
 ## Transcription doubts
 
+- `ql?` (R9618 246r.18, *les*) - read: ql, l; checked: image, decode; round head and plain tail, as in *responderle* 246r.24; the t-sign has a stroke at the foot (246r.21)
+- `ql?` (R9651 278r.19, *leon*) - read: ql, l; checked: image, decode, transcription; R9655 303r.04 has the same sign in the same word
+- `bb` (R9618 246r.12, "toberar") - read: bb, b; checked: image, decode; the stem is barred, unlike the plain b of 246r.10; the sense wants *tolerar*; kept as a hole
+- `tt m bb hk` (R9618 246r.22, "pube") - read: as filed; checked: image, decode; the sense wants *duce*; kept as a hole
 - `vad?` (R9655 303r.07, first letter torn) - read: vad, *duque*; checked: image, decode, transcription; R9651 f. 278r has `veg vad pef tac` in the same place; counted probable (torn)
 - `ho?` (R9655 303r.14, stained, looks like `no`) - read: ho, *que*; checked: image, decode, transcription; R9651 `ho Q # &` (*que son*); counted probable
 - `e9` curl (R9655 303r.01-02, 03, 05, 08, 09, 12, 16) - read: c; checked: image, decode, transcription; R9651 writes *cinco* and *cada* with z (c, R9605 ground truth); a look-alike of 3 (d|e), so its words count probable
