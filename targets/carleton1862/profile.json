@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "carleton1862",
+ "title": "Brig. Gen. James H. Carleton to Brig. Gen. Joseph R. West, Santa Fe, 16 December 1862 (NARA RG 107, M492 roll 24, Exhibit C)",
+ "documents": [
+  {
+   "id": "carleton-1862-12-16",
+   "read": "read in part",
+   "shelfmark": "National Archives (US), RG 107, M492 (Letters Received by the Secretary of War, Irregular Series, 1861-1866), roll 24, NAID 450684326, frames 0094-0095 (Exhibit C)",
+   "date": "16 Dec 1862 (fair copy dated 16 Dec 1863)",
+   "year": 1862,
+   "country": "United States",
+   "route": "Santa Fe -> Mesilla, New Mexico",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Official Records ser. 1 vol. 15 prints related exhibits and West's 3 Jan 1863 instructions (pp. 634-635, 681-687) but omits Exhibit C; ser. 1 vol. 50 pt 2 checked. No earlier reading found."
+   },
+   "length": {
+    "tokens": 92,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog TIFF scans of M492 roll 24, frames 0094-0095",
+    "image_quality": "fair",
+    "notes": "Two AI readers transcribed frame 0094 separately, the second blind without key or context (work/readers.tsv). At 2x native zoom, fygfotf pos 3 and blotted tgjft pos 2 carry the curved lower g-hook seen in pgg (vs straight slanted q-stem in qmbz), giving 17/22 words (77.3%) / 87/92 letters (94.6%) from ink-preferred shapes alone and 19/22 words (86.4%) / 89/92 letters (96.7%) after resolving the blind reader's {g, q} set; three single-letter clerk slips (of, ovtjoftt, Bucvsh) kept verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift (+1 encipherment, -1 decode) on the 26-letter English alphabet with word division kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "21 distinct cipher letters observed in the 92 cipher letters; all 26 positions determined by the +1 shift."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Not found in Official Records ser. 1 vol. 15 (which omits Exhibit C while printing related exhibits on pp. 634-635 and 681-687), vol. 50 pt 2, or web searches.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the search scope; AI agents located the document, transcribed the images, recovered the Caesar shift from the ciphertext alone, and verified the reading. No person has checked the transcription against the image yet.",
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two separate transcriptions of frame 0094 (second reader blind, listing every image-allowed shape before decoding); recorded in work/readers.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Tested all 26 Caesar shifts on the 22 cipher words; shift -1 immediately produced connected English across both passages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Scored the mechanical decode with lang/lm.py (en-modern, order 5 with spaces) against all 25 wrong Caesar shifts (real -2.3519 per char vs max wrong shift -7.9535, 0/25) and 1,000 random monoalphabetic permutations (mean -9.1791, sd 0.5804, z = 11.76, 0/1000) in control.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Checked Official Records ser. 1 vol. 15 and vol. 50 pt 2 plus web searches; Exhibit C is omitted from OR vol. 15 while West's 3 Jan 1863 instructions corroborate both the San Antonio spies and Elsberg & Amberg.",
+   "result": "worked"
+  },
+  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 92 tokens, 21 types, en-modern order 4: reading -2.53 per letter; random keys -7.098 (z 7.4); key annealed onto shuffled ciphertext best -3.347 (mean -3.5, z 8.6); annealer on the real text -3.153. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-29", "model": "en-modern", "file": "validation.tsv", "tokens": 92, "types": 21, "tokens_per_type": 4.38, "score": -2.53, "nulls": {"random keys": {"n": 200, "mean": -7.098, "sd": 0.617, "max": -5.214, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.5, "sd": 0.113, "max": -3.347, "z": 8.6, "p": 0.1429}}, "power": -3.153, "verdict": "pass", "notes": "claimed per-occurrence score -2.53; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.153"}, 
+  "provenance": "contributed",
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Uniform Caesar +1 shift recovered directly from the 92 enciphered letters on frame 0094 without external key or plaintext.",
+  "key_evidence": "Scored with lang/lm.py (en-modern, order 5 with spaces), the real -1 shift (-2.3519 per char) beats all 25 wrong Caesar shifts (max -7.9535) and all 1,000 random monoalphabetic keys (mean -9.1791, sd 0.5804, z = 11.76); West's printed 3 Jan 1863 letters to Maj. Fergusson (OR ser. 1 vol. 15 pp. 634-635) corroborate both the San Antonio spies and the warning on Elsberg & Amberg.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
+  "fraction_read": 0.864,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "transcription.txt and work/readers.tsv: 19 of 22 cipher words (86.4%, 3 clerk-slip holes: of, ovtjoftt, Bucvsh) and 89 of 92 cipher letters (96.7%) after resolving 2 image-allowed {g, q} shapes; strict ink-preferred shapes alone (2x zoom shows curved g-hook in fygfotf pos 3 and blotted tgjft pos 2 vs straight q-stem in qmbz) give 17 of 22 words (77.3%) / 87 of 92 letters (94.6%).",
+  "gaps": [
+   {
+    "item": "Three single-letter clerk copyist slips in fair copy (of -> [be], ovtjoftt -> [business], Bucvsh -> [Amburg])",
+    "blocker": "needs-physical-access",
+    "detail": "The War Department fair copy twice misread Carleton's c as o and once misread n as u; Carleton's original sent letter to Gen. West (NARA RG 393) would settle them."
+   },
+   {
+    "item": "Identification of 'old Rhotan' (pme Sipubo)",
+    "blocker": "needs-physical-access",
+    "detail": "All six letters are crisp on frame 0094 and decode mechanically to Rhotan, but the individual is not named in OR ser. 1 vol. 15 or vol. 50 pt 2."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: located Exhibit C in NARA M492 roll 24, transcribed, recovered the Caesar shift from ciphertext alone, and read both passages",
+    "date": "2026-12-29"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "carleton-1862-12-16",
+    "label": "carleton-1862-12-16: Brig. Gen. J. H. Carleton to Brig. Gen. J. R. West, 16 Dec 1862",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.864,
+    "cipher_words": 22,
+    "holes": 3,
+    "summary": "Carleton warns West that spies in San Antonio will be a delicate business to handle and may play off at Union expense, and cautions him to be on guard against 'old Rhotan' and '[Amburg]' (Jacob Amberg of Elsberg & Amberg, Santa Fe)."
+   }
+  ]
+ }
+}
