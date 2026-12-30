@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "standard1892nov1",
+ "title": "Dual-alphabet personal notice headed NOV I.—Queenie in The Standard (London), 3 September 1892",
+ "documents": [
+  {
+   "id": "1892-09-03",
+   "read": "read",
+   "shelfmark": "The Standard (London), Saturday 3 September 1892, no. 21,268, p. 1, col. 2 (PERSONAL, &c.; Newspapers.com image 409749294)",
+   "year": 1892,
+   "date": "3 September 1892",
+   "country": "United Kingdom",
+   "route": "personal notice (NOV I.—Queenie / Sunbury)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 185,
+    "distinct": 41,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1892-09-03.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409749294 (3835 x 5099 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop (plus 4x zoom of rivox and doubtful c/e shapes), the second completely blind (100% agreement across all 185 cipher letters)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Dual-alphabet word-switched substitution: 21 cipher words (100 letters) use standard Atbash (a <-> z) and 17 cipher words (85 letters) use an arbitrary 20-symbol monoalphabetic bijection. Word division and capitalization are kept; heading NOV I.—Queenie, &, I, and B. are clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and the web on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, double-transcribed it (including a blind second pass), recovered both alphabets from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com (1860-1905) for Atbash word pair blf droo located this 3 September 1892 personal notice headed NOV I.—Queenie in The Standard (London).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Two-stage ciphertext-only solver (derive_key.py) first ran an exhaustive scan over all 51 simple shifts and reversed slides per word (isolating Atbash on 21 words, gain 70.76 vs runner-up 17.91), then ran joint EM + simulated annealing on en-modern order-4 LM plus lang/lexicons/en.json.gz to recover 19/20 arbitrary Alphabet 2 symbols and word assignments (40/41 total symbols; hapax 2/e in et settled syntactically as me in 'play me false').",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a 2x crop plus 4x zoom of the native 3835 x 5099 px scan, the second completely blind (100% agreement across all 185 cipher letters).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "derive_key.py --check, decode.py --check, control.py (5,000 random-key trials, z=10.78, p=0.0002), and docs/_replay.py --check confirm 37 of 38 cipher words (97.4%) and 183 of 185 cipher units (98.9%) exact from the scan alone with 1 marked compositor slip (rivox -> c[o]ld) and 0 unmarked differences.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 185 tokens, 41 types, en-modern order 4: reading -2.182 per letter; random keys -7.329 (z 10.9); key annealed onto shuffled ciphertext best -3.486 (mean -3.631, z 11.0); annealer on the real text -3.505. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Dual-alphabet word-switched substitution (Atbash on 21 words + 20-symbol arbitrary monoalphabetic bijection on 17 words) recovered from ciphertext alone via exhaustive affine detection followed by joint EM + simulated annealing on en-modern order-4 LM and the repository's general English lexicon.",
+  "key_evidence": "37 of 38 cipher words (97.4%) decode verbatim to coherent 1892 English prose from the native scan alone, with a single print slip (rivox -> cvild for cold, handwritten w misread as iv).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9737,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "37 of 38 cipher words (97.4%) exact from the native scan alone (decode.py --check, docs/_replay.py --check); sole slip is rivox (cvild for c[o]ld).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "One compositor slip rivox (cvild for c[o]ld, line 1)",
+    "blocker": "needs-physical-access",
+    "detail": "The original handwritten advertisement copy submitted to The Standard does not survive."
+   },
+   {
+    "item": "Six unattested plaintext letters in Alphabet 2 (b, j, k, w, x, z) and five in Alphabet 1 (c, j, q, x, z)",
+    "blocker": "no-key-material",
+    "detail": "Completing all 26 entries of Alphabet 2 would require another notice by the same correspondent."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1892-09-03",
+    "label": "The Standard, 3 September 1892 (NOV I.—Queenie)",
+    "transcription": "transcription_1892-09-03.txt",
+    "decryption": "decryption_1892-09-03.txt",
+    "reading": "reading_1892-09-03.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9737,
+    "cipher_words": 38,
+    "holes": 1,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "A suitor signing as Sunbury reproaches Queenie for her cold reception and heartless letter after her social debut, urges her not to play him false or act out of revenge, and promises to wait.",
+    "note": "37 of 38 cipher words (97.4%) exact from the native scan alone; 1 marked compositor slip (rivox -> c[o]ld)."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 185,
+   "types": 41,
+   "tokens_per_type": 4.51,
+   "score": -2.182,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.329,
+     "sd": 0.474,
+     "max": -6.081,
+     "z": 10.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.631,
+     "sd": 0.132,
+     "max": -3.486,
+     "z": 11.0,
+     "p": 0.1429
+    }
+   },
+   "power": -3.505,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.182; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.505"
+  }
+ }
+}

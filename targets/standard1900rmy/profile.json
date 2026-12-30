@@ -1,0 +1,220 @@
+{
+ "schema_version": 1,
+ "target": "standard1900rmy",
+ "title": "Personal notice headed R. M. Y. in The Standard (London), 28 December 1900",
+ "documents": [
+  {
+   "id": "1900-12-28",
+   "read": "read",
+   "shelfmark": "The Standard (London), Friday 28 December 1900, no. 23,871, p. 1, col. 2 (PERSONAL, &c.) (Newspapers.com image 409767423)",
+   "year": 1900,
+   "date": "28 December 1900",
+   "country": "United Kingdom",
+   "route": "personal notice (R. M. Y. / O.)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1900-12-28.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409767423 (3559 x 4843 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop plus 8x pixel zoom of ink-degraded characters (surplvhv, vruh, frqylfwlrq, euhdwk r.), the second completely blind."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Forward Caesar +3 substitution (decoded +23 mod 26). Word division is kept; the entire enciphered body including pronoun l (I) and closing initial r. (O.) is lowercase; heading R. M. Y.— is clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and the web on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, double-transcribed it (including a blind second pass), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of The Standard on Newspapers.com for Caesar +3 word wkh located this 28 December 1900 notice headed R. M. Y.—.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Exhaustive search (derive_key.py) over all 51 simple shifts and reversed-alphabet slides on en-modern order-4 LM uniquely recovered shift_+23 (forward Caesar +3).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a 2x crop plus 8x pixel zoom of ink-degraded positions in surplvhv, vruh, frqylfwlrq, and euhdwk r., the second completely blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "derive_key.py --check, decode.py --check, control.py (5,000 trials, z=8.20, p=0.0002), and docs/_replay.py --check confirm 32 of 33 cipher words (97.0%) and 140 of 141 units (99.3%) exact with 1 marked slip (trzdugob -> [c]owardly) and 0 unmarked differences.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 141 tokens, 22 types, en-modern order 4: reading -1.822 per letter; random keys -7.665 (z 7.8); key annealed onto shuffled ciphertext best -3.644 (mean -4.039, z 9.9); annealer on the real text -3.701. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Forward Caesar +3 shift (decoded +23 mod 26), recovered directly from ciphertext alone by exhaustive search over all 51 simple shifts and reversed-alphabet slides on en-modern order-4 LM.",
+  "key_evidence": "Forward Caesar +3 decodes 32 of 33 cipher words (97.0%) and 140 of 141 cipher units (99.3%) verbatim into connected 1900 English prose, with one f/t print slip (trzdugob -> qowardly).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9697,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "32 of 33 cipher words (97.0%) and 140 of 141 units (99.3%) exact after settling 3 ink-degraded positions narrowed by 8x pixel zoom under the independent key (29/33 = 87.9% completely crisp from the scan alone); sole slip is trzdugob ([c]owardly).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "One compositor slip trzdugob (qowardly for [c]owardly) and three ink-degraded spots (surplvhv, vruh, frqylfwlrq)",
+    "blocker": "needs-physical-access",
+    "detail": "A cleaner press copy or the lost manuscript submission would confirm the inked letters without key-assisted disambiguation."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1900-12-28",
+    "label": "The Standard, 28 December 1900 (R. M. Y.—)",
+    "transcription": "transcription_1900-12-28.txt",
+    "decryption": "decryption_1900-12-28.txt",
+    "reading": "reading_1900-12-28.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9697,
+    "cipher_words": 33,
+    "holes": 1,
+    "floor_used": false,
+    "summary": "Sender O. tells R. M. Y. that their promises have never been a question of time, while expressing lingering hurt that the recipient's conviction was again shattered at the first cowardly breath.",
+    "note": "32 of 33 cipher words (97.0%) and 140 of 141 units (99.3%) exact after settling 3 ink-degraded words under the independent key (29/33 = 87.9% crisp from the scan alone); 1 marked slip (trzdugob -> [c]owardly).",
+    "clear_markup": "{}"
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 141,
+   "types": 22,
+   "tokens_per_type": 6.41,
+   "score": -1.822,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.665,
+     "sd": 0.745,
+     "max": -5.757,
+     "z": 7.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.039,
+     "sd": 0.224,
+     "max": -3.644,
+     "z": 9.9,
+     "p": 0.1429
+    }
+   },
+   "power": -3.701,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.822; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.701"
+  }
+ }
+}
