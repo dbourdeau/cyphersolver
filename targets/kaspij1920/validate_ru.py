@@ -71,7 +71,7 @@ if __name__ == '__main__':
                               for opt in (dict(variant='straight'), dict(body=True))] + [
                               ('88', dict(variant='straight')), ('88', dict(body=True)),
                               ('126', dict(variant='straight')), ('126', dict(variant='older')),
-                              ('8533-14', dict(variant='58259')), ('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
+                              ('8533-14', dict(variant='58459')), ('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
                               ('109', dict(body=True)), ('109', dict(variant='59274')),
                               ('109', dict(variant='5?274')), ('109', dict(variant='5?274', nofig=True)),
                               ('162', dict(variant='straight')), ('162', dict(variant='alternate')),

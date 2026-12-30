@@ -31,7 +31,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=57",
         "image_quality": "fair",
-        "notes": "All 100 fields on p. 57. The two parts total 286 against 284 stated. Two typed dots and one faint digit left open."
+        "notes": "All 100 fields on p. 57. The two parts total 286 against 284 stated. Two typed dots left open; faint second digit of field 38 resolved as 9 (29939), corroborated by 61-II-3arm.txt."
       }
     },
     {
@@ -177,7 +177,7 @@
       },
       "length": {
         "tokens": 933,
-        "distinct": 797,
+        "distinct": 795,
         "unit": "code groups",
         "measured": true,
         "file": "9559.txt"
@@ -217,7 +217,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=118",
         "image_quality": "fair",
-        "notes": "Catalogue tentatively reads 189. The typescript gives 139. The handwriting and three obscured groups plus one at the edge are retained separately."
+        "notes": "Catalogue tentatively reads 189. The typescript gives 139. Fields 33 (93318), 75 (07199) and 89 (51420) resolved on the native scan; fields 21 (2171?), 49 (2285?) and 61 (5?404) stay open."
       }
     },
     {
@@ -479,7 +479,7 @@
       "width": "5",
       "separation": "mixed"
     },
-    "distinct_symbols": 94,
+    "distinct_symbols": 93,
     "diacritics": {
       "used": false
     },
@@ -641,32 +641,32 @@
       "statistical test"
     ],
     "validation": {
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "model": "ru-stomoniakov-wiki",
       "file": "validation.tsv",
-      "tokens": 230,
+      "tokens": 231,
       "types": 28,
-      "tokens_per_type": 8.21,
-      "score": -3.102,
+      "tokens_per_type": 8.25,
+      "score": -3.052,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -6.104,
+          "mean": -6.108,
           "sd": 0.336,
-          "max": -5.052,
-          "z": 8.9,
+          "max": -5.066,
+          "z": 9.1,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.888,
-          "sd": 0.131,
-          "max": -3.724,
-          "z": 6.0,
+          "mean": -3.894,
+          "sd": 0.139,
+          "max": -3.704,
+          "z": 6.1,
           "p": 0.1429
         }
       },
-      "power": -3.395,
+      "power": -3.482,
       "verdict": "pass",
       "notes": "Radio 61 Part 2 (validation.tsv) under the 30-pair key. Separate whole-wire tests in validate_ru.py also pass for 109, 162, 88, 126, 9559, 8530-14, 8530-lwow, 8533-5, witnesses 8530-37/38 and 61-II-3arm, and new wire 9562. Short or interference-cut wires (8533-14, 9546, 9546-lwow, 9563, 9579) are under 85 contiguous non-figure letters for standalone 30-key annealer refit and pass 1,000-trial fixed-key text-shuffle, key-shuffle and 5!-refit controls."
     },
@@ -687,12 +687,18 @@
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "Polish Cipher Bureau, Division II NDWP. Interlinear Russian glosses in I.301.8.665 and contemporary translations of radio 61 Part 1 (665/3 pp. 124–127) and Catalogue 8533 (I.301.8.632/9 p. 33)."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "transcription",
+        "date": "2026-12-30",
+        "note": "Checked figures of 9559, 8530-14, 8530-lwow, 8533-14 and 61-II against CAW-WBH I.301.8.665 scans and flagged the 665/2 p. 86 figure-code conflict and 665/3 p. 132 blank for 66 08 (PR #5373; Claude-assisted, no human check)."
       }
     ],
     "fraction_read": 0.711111,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by replay.py under the strict letter-only exactness rule (no и/й/ы or у/ю folding; 66-XX figure tokens counted as holes). Across the two documents classed 'read in part' (126: 22/31 = 71.0%; 9546: 10/14 = 71.4%), 32 of 45 cipher words are exact (71.11%). Across all 15 scored documents (including the 13 'decoded, not read' drafts), 313 of 787 cipher words are strict letter-only exact (39.77%).",
+    "fraction_read_source": "Measured by replay.py under the strict letter-only exactness rule (no и/й/ы or у/ю folding; 66-XX figure tokens counted as holes). Across the two documents classed 'read in part' (126: 22/31 = 71.0%; 9546: 10/14 = 71.4%), 32 of 45 cipher words are exact (71.11%). Across all 15 scored documents (including the 13 'decoded, not read' drafts), 318 of 787 cipher words are strict letter-only exact (40.41%).",
     "texts": [
       {
         "doc": "61-II",
@@ -785,10 +791,10 @@
         "translation": "9559-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "The three-houses clause is read in part. The December report supports the signature, which needs a change of final letter. Only the clause enters the reading total.",
-        "note": "136/377 strict letter-only exact words (36.1%).",
+        "note": "141/377 strict letter-only exact words (37.4%).",
         "cipher_words": 377,
-        "holes": 241,
-        "read_share": 0.360743
+        "holes": 236,
+        "read_share": 0.374005
       },
       {
         "doc": "8530-14",
@@ -939,7 +945,7 @@
       {
         "item": "27-letter cipher alphabet lacking й, ы, ю, э and ъ",
         "blocker": "no-key-material",
-        "detail": "The sender's table writes и for й/ы, у for ю and е for э and omits ъ; 60 non-exact words match as sent but remain holes under the strict rule."
+        "detail": "The sender's table writes и for й/ы, у for ю and е for э and omits ъ; 61 non-exact words match as sent but remain holes under the strict rule."
       },
       {
         "item": "Figure digits 66 08 = 3? and 66 86 = 4?",

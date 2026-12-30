@@ -177,7 +177,7 @@ def units(doc, variant=None):
                 assert part[10] == '50144'
                 part[10] = '50444'
         if doc == '8533-14' and variant:
-            assert part[17] == '58459'
+            assert part[17] == '58259'
             part[17] = variant
         if doc == '8530-37':
             part[4] = '40?52'
