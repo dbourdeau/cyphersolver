@@ -10781,6 +10781,70 @@
    "by": "Claude (Anthropic), run by Daniel Bourdeau",
    "year": 1600,
    "note": "Strokes on the right give the row, on the left the place. targets/bnfsyr173/tree_key.txt."
+  },
+  {
+   "id": "k-gabriel1911",
+   "label": "Gabriel to Oliphant: two letters for one, three by eight table, 1911",
+   "kind": "rebuilt here",
+   "by": "Oakly Herrington (with Claude)",
+   "year": 1911,
+   "note": "targets/gabriel1911/key.tsv."
+  },
+  {
+   "id": "k-lasocki1771_b",
+   "label": "Lasocki and Wessel: System B, 1771",
+   "kind": "rebuilt here",
+   "by": "Allen Matheson; Krzysztof Atlasiewicz (with AI models)",
+   "year": 1771,
+   "note": "targets/lasocki1771_b/keys/system_B_v2.tsv."
+  },
+  {
+   "id": "k-tomokiyo-matignon1",
+   "label": "Matignon's Cipher-1, 1584 (Tomokiyo's table, extended)",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo; Brice Dudout, Viktor Kvant, Vincent Johansson (with AI models)",
+   "year": 1584,
+   "note": "targets/matignon1584c1/johansson/key.tsv."
+  },
+  {
+   "id": "k-mrozowicki1864",
+   "label": "Mrozowicki: the Wilia stanza of Mickiewicz’s Konrad Wallenrod, 1864",
+   "kind": "rebuilt here",
+   "by": "Krzysztof Atlasiewicz (with an AI model)",
+   "year": 1864,
+   "note": "targets/mrozowicki1864/key.tsv."
+  },
+  {
+   "id": "k-nuevomundo1908",
+   "label": "Radamés: vowels two places, consonants three places, ll one letter, 1908",
+   "kind": "rebuilt here",
+   "by": "Carlos Ortega (with Claude)",
+   "year": 1908,
+   "note": "targets/nuevomundo1908/key.tsv."
+  },
+  {
+   "id": "k-nuevomundo1907",
+   "label": "C. in Nuevo Mundo: reversed alphabet of 25 letters, 1907",
+   "kind": "rebuilt here",
+   "by": "Carlos Ortega (with Claude)",
+   "year": 1907,
+   "note": "targets/nuevomundo1907/key.tsv."
+  },
+  {
+   "id": "k-piasecki1771",
+   "label": "Letters to Wessel: 20 × 20 turning grille, 1771",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw (with AI models)",
+   "year": 1771,
+   "note": "targets/piasecki1771/key.tsv."
+  },
+  {
+   "id": "k-wessel1771",
+   "label": "Wessel and Gomoliński: dotted pigpen, 1771",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout (with AI models)",
+   "year": 1771,
+   "note": "targets/wessel1771/key.tsv; one sign added by Krzysztof Atlasiewicz."
   }
  ],
  "links": [
@@ -10795,7 +10859,6 @@
   {"key": "k-caemarseille1895", "target": "cocarde1892", "how": "rebuilt from", "note": "C. A. E., 1 August 1895; 19 of 20 words."},
   {"key": "k-carmenteplitz1883", "target": "carmenteplitz1883", "how": "rebuilt from", "note": "Carmen, 28 November 1883 to 23 January 1884; 178 of 186 words."},
   {"key": "k-chic86marseille1897", "target": "cocarde1892", "how": "rebuilt from", "note": "86. Chic., 7 October 1897; 5 of 6 words."},
-  {"key": "the Piasecki grille key (impossiblebearclaw), if it has an id in keys.json", "target": "chomentowski1771", "how": "matched", "note": "Same mask, passes 3, 0, 2, 1."},
   {"key": "k-cocarde1892", "target": "cocarde1892", "how": "rebuilt from", "note": "La Cocarde, 2 October and 12 October 1892; 97 of 108 words."},
   {"key": "k-cymmarseille1895", "target": "cocarde1892", "how": "rebuilt from", "note": "Cym., 8 September 1895 and 30 January 1896; 19 of 20 words."},
   {"key": "k-deagoteborg1876a", "target": "deagoteborg1876a", "how": "rebuilt from", "note": "Hjalmar and Dea, first key, 6 April to 4 August 1876; 418 of 479 words."},
@@ -10812,7 +10875,7 @@
   {"key": "k-koelnische1854", "target": "koelnische1854", "how": "rebuilt from", "note": "39 of 39 words."},
   {"key": "k-koelnische1854", "target": "berlinertageblatt1885", "how": "rebuilt from", "note": "12 of 13 words."},
   {"key": "k-lasocki1771_b", "target": "lasocki1771_b", "how": "rebuilt from", "note": "Nos. 20 and 21 with their period decipherments."},
-  {"key": "k-tomokiyo-matignon1", "target": "matignon1584c1", "how": "read with", "note": "Four letters."},
+  {"key": "k-tomokiyo-matignon1", "target": "matignon1584c1", "how": "adapted", "note": "Four letters."},
   {"key": "k-mrozowicki1864", "target": "mrozowicki1864", "how": "rebuilt from", "note": "Seven items; 7 of 11 words."},
   {"key": "k-nemomarseille1889", "target": "cocarde1892", "how": "rebuilt from", "note": "Nemo, 23 May 1889; 17 of 18 words."},
   {"key": "k-no22marseille1897", "target": "cocarde1892", "how": "rebuilt from", "note": "22., 15 September 1897; 10 of 10 words."},
@@ -10825,7 +10888,7 @@
   {"key": "k-pereyaslavy1945", "target": "pereyaslavy1945", "how": "rebuilt from", "note": "25 of 48 words exact; 18 of 22 in the four reports read in part."},
   {"key": "k-pesterlloyd1890", "target": "carmenteplitz1883", "how": "rebuilt from", "note": "F.edi, 17 June to 25 June 1890; 86 of 90 words."},
   {"key": "k-piasecki1771", "target": "piasecki1771", "how": "rebuilt from", "note": "Seven letters."},
-  {"key": "k-piasecki1771", "target": "chomentowski1771", "how": "matched", "note": "Same mask."},
+  {"key": "k-piasecki1771", "target": "chomentowski1771", "how": "read unchanged", "note": "Same mask, passes 3, 0, 2, 1."},
   {"key": "k-pragertagblatt1904", "target": "carmenteplitz1883", "how": "rebuilt from", "note": "Obgleich, Verdriesslich, Versuche, Nochmals, 18 December 1904; 12 of 12 words."},
   {"key": "k-register-ivan1946", "target": "register_ivan1946", "how": "rebuilt from", "note": "484 of 685 words exact."},
   {"key": "k-rijssel1708", "target": "rijssel1708", "how": "rebuilt from", "note": "Decipherment of 16 Oct 1708, inv. 9190 scans 844-845; 58 values from the summary of 17 Nov, inv. 4172 scan 50; 148 of 160 words."},
