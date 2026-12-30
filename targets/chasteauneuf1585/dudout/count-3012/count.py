@@ -56,7 +56,7 @@ print(f"words, each final sign one word: key alone {key}/{total} = {key/total:.4
 print(f"words, final run as one word:    key alone {key}/{total-2} = {key/(total-2):.4f}; key or slip {both}/{total-2} = {both/(total-2):.4f}")
 print(f"words of the slip only:          key alone {key}/{total-3} = {key/(total-3):.4f}; key or slip {both}/{total-3} = {both/(total-3):.4f}")
 k = sum(s[5] == "count" for s in signs)
-filled = {"1.7", "1.14", "1.32", "2.7", "3.13", "4.31", "5.29", "6.3", "6.26", "6.27"}
+filled = {"1.7", "1.14", "1.27", "1.28", "1.32", "2.7", "3.13", "4.29", "4.31", "5.29", "6.3", "6.26", "6.27"}
 assert all(s[5] == "open" for s in signs if s[0] in filled)
 print(f"signs: key alone {k}/189 = {k/189:.4f}; key or slip {k+len(filled)}/189 = {(k+len(filled))/189:.4f}")
 draw = sorted(random.Random(15851016).sample([r for r in rows if r[4] == "read"], 20))

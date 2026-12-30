@@ -1097,7 +1097,8 @@ the value of the October crossed loop.
 
 ## Count in words, 30 December 2026
 
-By words, the six-line block stands at 39 of 58 with the key alone and 50 of 58 with the slip, each of the three
-final signs taken as one word. The rule is the one given in #4889. The key itself rests on the slip. Eight words
-stay open: *poinct, et, fort, l'on, dict* and the three signs after *Roy*. The count in signs above is unchanged.
+By words, the six-line block stands at 39 of 58 with the key alone and 54 of 58 with the slip, each of the three
+final signs taken as one word (54 of 56 if they are one word). The rule is the one given in #4889. The key itself rests on the slip. Four words
+stay open: *fort* and the three signs after *Roy*. *poinct, et, l'on* and *dict* rest on a comparison of the
+forms of 1.28 and 4.29 by an AI reader without the text. The count in signs above is unchanged.
 Table, rule and script: [dudout/count-3012](dudout/count-3012/README.md).
