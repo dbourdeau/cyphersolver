@@ -158,10 +158,26 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "Hildegard of Bingen's published 23-letter Litterae Ignotae alphabet (Wiesbaden Riesencodex f. 464v) in the shared early Zwiefalten scriptorium ductus attested across both Cod. theol. et phil. 4° 253 f. 75v (read in full, 3/3 words) and Cod. bibl. 2° 67, b f. 117v (cipher substitution layer decoded 120/122 signs = 98.4%, leaving suspended medieval Latin sigla unexpanded).",
+  "method_basis": "Hildegard of Bingen's published 23-letter Litterae Ignotae alphabet (Wiesbaden Riesencodex f. 464v) in the shared early Zwiefalten scriptorium ductus attested across both Cod. theol. et phil. 4° 253 f. 75v (3-word rubric already read in print by Schrader & Führkötter 1956, Bischoff 1981, and Higley 2007) and Cod. bibl. 2° 67, b f. 117v (first transcription and 120/122 = 98.4% cipher-layer decode, but heavily suspended medieval Latin sigla remain unexpanded). Target class is not read (retaining method 'read with known key' with outcome.parts separating the already-solved rubric on f. 75v from the decoded-not-read sigla on f. 117v).",
+  "parts": [
+   {
+    "label": "Cod. theol. et phil. 4° 253, f. 75v (3-word rubric, already solved in print)",
+    "records": "Stuttgart, WLB, Cod. theol. et phil. 4° 253, f. 75v",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Three-word Litterae Ignotae rubric ('Hildigardis Xuivild(ensibus) monac(his)', 23/23 signs) already read in print by Schrader & Führkötter (1956), Bischoff (1981), and Higley (2007); re-transcribed sign by sign here from the open WLB Stuttgart scan."
+   },
+   {
+    "label": "Cod. bibl. 2° 67, b, f. 117v (three lines of suspended Latin sigla, decoded, not read)",
+    "records": "Stuttgart, WLB, Cod. bibl. 2° 67, b, f. 117v",
+    "method": "read with known key",
+    "extent": "none",
+    "basis": "First sign-level transcription and cipher-layer decode using Hildegard's shared Zwiefalten Litterae Ignotae alphabet (120 of 122 cipher signs decoded = 98.4%, z = +3.82 alone / +4.06 combined, p = 0.0005), extending the attested Zwiefalten inventory to 19 of 23 letters; text stays not read because the 72 heavily suspended medieval Latin sigla cannot be expanded into continuous prose without locating the underlying 12th-century Latin source text."
+   }
+  ],
   "key_evidence": "All 12 overlapping base letters match identically between Cod. 253 f. 75v and Cod. 67, b f. 117v (extending the attested Zwiefalten inventory to 19 of 23 letters), match the Wiesbaden Riesencodex f. 464v chart, yield the historically attested sender-and-recipient rubric on f. 75v, and beat all 2,000 random 19-letter bijections on spaced Latin 4-grams in control.py (combined z = +4.06, p = 0.0005).",
   "key_file": "key.tsv",
   "contribution": [
@@ -193,9 +209,21 @@
    },
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-29",
-    "note": "Andrew Beling with AI agents: image-verified sign-level transcriptions of both Zwiefalten witnesses (Cod. 253 f. 75v and Cod. bibl. 2° 67, b f. 117v), unified 19-letter Zwiefalten Litterae Ignotae key table, first transcription and 120/122 cipher-layer decode of f. 117v, deterministic decoder, replay adapter, and unified statistical control (z = +4.06, p = 0.0005)."
+    "note": "Andrew Beling with AI agents: brought both Zwiefalten Litterae Ignotae witnesses (Cod. 253 f. 75v and Cod. bibl. 2° 67, b f. 117v) into the ledger with deterministic decoder, replay adapter, and unified statistical control (z = +4.06, p = 0.0005)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: image-verified sign-level transcriptions of Cod. 253 f. 75v and first transcription and 120/122 cipher-layer decode of Cod. bibl. 2° 67, b f. 117v."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: unified 19-letter Zwiefalten Litterae Ignotae ductus table linking both manuscripts (12/12 overlapping letters identical, adding 5 new Zwiefalten base letters from f. 117v)."
    }
   ],
   "gaps": [

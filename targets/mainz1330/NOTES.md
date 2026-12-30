@@ -1,6 +1,6 @@
 # Colophon cipher of Frater C. de Niwnburch: Mainz, Wissenschaftliche Stadtbibliothek, Hs I 280, f. 51vb (23 April 1330)
 
-Status: read (14 of 14 words exact key match, 100.0%; 13 of 14 = 92.9% if the scribal omission *Pereginus* for *Peregrinus* is counted as a hole; fixed medieval vowel-shift rule). Prior decipherment printed in Gerhard List's 2006 catalogue; this package adds the image-verified diplomatic transcription, corrects a catalogue misprint (`Lkbkcps`, not `Ikbkcps`), explains the three trailing `phps` groups, and provides a formal key, deterministic decoder, statistical control, and English translation.
+Status: already solved (prior decipherment printed in Gerhard List's 2006 catalogue; 14 of 14 words exact key match, 100.0%; 13 of 14 = 92.9% if the scribal omission *Pereginus* for *Peregrinus* is counted as a hole; fixed medieval vowel-shift rule). This package adds the image-verified diplomatic transcription, corrects a catalogue misprint (`Lkbkcps`, not `Ikbkcps`), explains the three trailing `phps` groups, and provides a formal key, deterministic decoder, statistical control, and English translation.
 
 Mainz, Wissenschaftliche Stadtbibliothek, Hs I 280, f. 51vb (parchment, 51 ff., 16.5 x 12.5 cm). Open IIIF3 facsimile via Universitätsbibliothek Heidelberg (*Bibliotheca Cartusiana Moguntina – digital*, `mzstb_hs_i_280_051v.jpg`).
 

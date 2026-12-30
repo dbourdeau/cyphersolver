@@ -104,7 +104,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Standard medieval next-consonant vowel substitution (Bischoff 1954 Type 11a) verified directly against the 1330 parchment image and exhaustive 120-permutation / 1,000-random-key control.",
@@ -137,9 +137,15 @@
    },
    {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-29",
-    "note": "Andrew Beling with AI agents: image-verified diplomatic transcription correcting List (2006) 'Ikbkcps' to 'Lkbkcps', explanation of trailing 'phps' refrain, formal key, deterministic decoder, statistical control, reading, and English translation."
+    "note": "Andrew Beling with AI agents: located open UB Heidelberg IIIF3 scan of Mainz Hs I 280 f. 51vb, explained the trailing 'phps' refrain, and built formal key, deterministic decoder, statistical control, and English translation."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: image-verified diplomatic transcription correcting List (2006) 'Ikbkcps' to manuscript 'Lkbkcps'."
    }
   ],
   "gaps": [],
