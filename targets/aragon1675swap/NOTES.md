@@ -4,7 +4,7 @@ Status: one key for all five leaves. Taken from f. 33r alone, it was tried uncha
 37v-38r have glosses of the time**, so most of the content was known in clear; new here are the transcription, the key, and the end of f. 41r, for which we saw no clear text.
 
 **How the leaves were found.** Carlos Ortega (coforfe, issue #5195) stated that the volume has six pieces in other ciphers, without giving folios. Our own search of the volume found these
-leaves. They may well be among those six; if so, the first notice is theirs. We claim no "new cipher" credit and leave it to the maintainers and to them. Transcription, key and tests by AI agents (Claude Opus 5.6, with Claude Sonnet copyists) for Brice Dudout. No person has checked them.
+leaves. The leaves are probably among those six, so `profile.json` names Carlos Ortega for "new cipher"; this is our inference, and we ask Carlos Ortega to correct it if the leaves are others. We claim no "new cipher" credit. Transcription, key and tests by AI agents (Claude Opus 5.6, with Claude Sonnet copyists) for Brice Dudout. No person has checked them.
 
 ## The leaves
 
