@@ -78,8 +78,9 @@
   <dt>The cipher</dt><dd>Vigen&egrave;re on the standard table. The key runs on from one cipher word to the next and advances by the length of each plaintext word.</dd>
   <dt>How it was deciphered</dt><dd>A leaf headed &ldquo;Translation of Cypher&rdquo; (image 3) gives the five words in clear: <em>invade Kentucky</em>, <em>extend</em>, <em>East Tennessee</em>. Subtracting them from the cipher gives the key stream MANCHESTERBLUFF, 26 of 33 positions; the other seven are the clerk&rsquo;s slips.</dd>
   <dt>What it says</dt><dd>Part of the Union 9th and 23rd Corps has gone to reinforce Grant: &ldquo;Will not this enable us to invade Kentucky?&rdquo;</dd>
-  <dt>Still open</dt><dd>Nothing in the text. Whether the fourth letter of UNIEK is an E or a hasty C is not certain; it does not change the reading.</dd>
-  <dt>Credit</dt><dd>Transcription, the key match and the controls by WAINUT (pull request #100, 27 October 2026), done with AI language-model agents. The decipherment is the Confederate War Department&rsquo;s of 1863.</dd>
+  <dt>Added later</dt><dd>Seven more telegrams of 1863 in the same key, from Generals Pemberton and Buckner: 78 of 86 cipher words (<a href="#seven">below</a>).</dd>
+  <dt>Still open</dt><dd>Nothing in the text of 16 June; eight words in the added telegrams. Whether the fourth letter of UNIEK is an E or a hasty C is not certain; it does not change the reading.</dd>
+  <dt>Credit</dt><dd>Transcription, the key match and the controls by WAINUT (pull request #100, 27 October 2026), done with AI language-model agents. The decipherment is the Confederate War Department&rsquo;s of 1863. The seven added telegrams: Andrew Beling, with AI agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/5344">pull request #5344</a>).</dd>
 </dl>
 </div>
 
@@ -117,11 +118,31 @@
 <blockquote><p>General Bragg informs me that a telegram from Louisville of the 10th says that part of the 9th, 23d Corps have been sent to reinforce Grant. Will not this enable us to INVADE KENTUCKY? For this General Bragg &amp; should EXTEND over EAST TENNESSEE. J. E. Johnston, General.</p></blockquote>
 <p>The cipher words are in capitals. Johnston passes on Bragg&rsquo;s report that the 9th and 23d Corps were going west to Grant, and proposes that Bragg use the opening to move into Kentucky with his command extended over East Tennessee. Only the operative words were enciphered; the movement of the Union corps went in clear. Vicksburg surrendered on 4 July.</p>
 
-<h2 id="uncertain"><span class="num">05</span> What remains uncertain</h2>
+<h2 id="seven"><span class="num">05</span> Seven more telegrams in the same key</h2>
+<p>On 30 December 2026 Andrew Beling, with AI agents, added seven telegrams of 1863 from volumes of Confederate records in the National Archives (<a href="https://github.com/dbourdeau/cyphersolver/pull/5344">pull request #5344</a>). They were read with the known key MANCHESTERBLUFF. Here the key starts at M in each telegram and moves on with each cipher letter. 78 of 86 cipher words are exact, or are settled by a clear copy of the same message.</p>
+<table>
+<thead><tr><th>Date</th><th>From and to</th><th>What it says</th><th>Words</th><th>Clear text in print</th></tr></thead>
+<tbody>
+<tr><td>28 February</td><td>Pemberton to Gardner, Port Hudson</td><td>it was perhaps not a gunboat that passed Vicksburg; if so, send all stores by the Big Black</td><td>18 of 18</td><td>OR I, 15, p. 999</td></tr>
+<tr><td>3 April</td><td>Pemberton to Stevenson, Vicksburg</td><td>state the force of Maury&rsquo;s division that joined Loring</td><td>11 of 11</td><td>OR I, 24/3, p. 713</td></tr>
+<tr><td>3 April</td><td>Pemberton to Loring, Fort Pemberton</td><td>more heavy guns are expected, but there are none to lend now</td><td>8 of 13</td><td>none found</td></tr>
+<tr><td>11 April</td><td>Pemberton to Stevenson, Vicksburg</td><td>take heavy guns from Haynes&rsquo; Bluff; a raft is ordered down from Yazoo City</td><td>5 of 7</td><td>none found</td></tr>
+<tr><td>17 April</td><td>Pemberton to Johnston, Tullahoma</td><td>he cannot send any more troops from his department</td><td>12 of 12</td><td>OR I, 24/3, p. 756</td></tr>
+<tr><td>25 June</td><td>Buckner to Mackall, Shelbyville</td><td>he can send two batteries and nearly three thousand infantry</td><td>11 of 12</td><td>OR I, 23/2, pp. 885&ndash;886</td></tr>
+<tr><td>11 July</td><td>Buckner to Mackall, Chattanooga</td><td>he is to move into Kentucky; can Bragg spare two or three brigades?</td><td>13 of 13</td><td>OR I, 23/2, p. 906</td></tr>
+</tbody>
+</table>
+<p>No earlier reading was found for two of them, those of 3 April to Loring and of 11 April. The one to Loring reads:</p>
+<blockquote><p>I am expecting more he[a]vy [g]uns [b]ut h[a]v[e] none now to lend [y]ou.</p></blockquote>
+<p>The letters in brackets are corrected, so these five words count as open. The sense is clear. On 3 April the clerk left several letters A as they were, without enciphering them.</p>
+<p>In the telegram of 25 June the group UFFM stands before &ldquo;tomorrow&rdquo;. It is a piece of the key itself, written down in place of a word. The print has no word there.</p>
+<p>For the review an AI agent ran the scripts again and read all seven texts. The scans and the printed volumes were not opened, and no person has checked the letters.</p>
+<h2 id="uncertain"><span class="num">06</span> What remains uncertain</h2>
 <ul>
 <li>UNIEK: the fourth letter is an E with a hooked top. A hasty C would fit the key (27 of 33 instead of 26); either way the word is INVADE.</li>
 <li>The cross-like sign after &ldquo;Bragg&rdquo; is in clear, read as &ldquo;&amp;&rdquo; on both the telegram and the 1863 leaf; the prints have &ldquo;Bragg&rsquo;s command&rdquo;.</li>
 <li>Which telegraph office enciphered the words, and which copy of the key it held, is not shown on the leaf.</li>
+<li>In the seven added telegrams eight words are open: five to Loring, two to Stevenson on 11 April, and UFFM. The sheets of the receiving offices could settle them.</li>
 </ul>
 
 <!-- texts:start -->
@@ -214,13 +235,14 @@ J. E. Johnston, General.</pre></details>
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/johnston1863.json"></figure>
 <!-- replay:end -->
-<h2 id="sources"><span class="num">06</span> Sources</h2>
+<h2 id="sources"><span class="num">07</span> Sources</h2>
 <ul>
 <li>National Archives, RG 109, War Department Collection of Confederate Records, Telegrams Received by the Confederate Secretary of War (series naId 651917), item <a href="https://catalog.archives.gov/id/3854726" rel="noopener">naId 3854726</a>, &ldquo;Enciphered Telegram from General J. E. Johnston to Secretary of War J. A. Seddon&rdquo;: image 1 the telegram, image 2 the docket, image 3 the &ldquo;Translation of Cypher&rdquo;; also as a two-page PDF with the native page images.</li>
 <li><em>Correspondence between the President and General Joseph E. Johnston, together with that of the Secretary of War and the Adjutant and Inspector General, during the months of May, June and July, 1863</em> (Richmond: R. M. Smith, 1864), <a href="https://archive.org/details/correspondencebe00conf" rel="noopener">archive.org</a>.</li>
 <li><em>The War of the Rebellion: Official Records of the Union and Confederate Armies</em>, Series I, vol. 24, part 1 (1889), p. 196 (letter to Bragg, 17 June 1863) and p. 227 (the telegram), <a href="https://archive.org/details/warofrebellion241unit" rel="noopener">archive.org</a>.</li>
+<li>The seven added telegrams: National Archives, RG 109, Chapter II, volume 57 (<a href="https://catalog.archives.gov/id/18220719" rel="noopener">NAID 18220719</a>), volume 60 (<a href="https://catalog.archives.gov/id/19082026" rel="noopener">NAID 19082026</a>) and volume 235 (<a href="https://catalog.archives.gov/id/24621771" rel="noopener">NAID 24621771</a>); <em>Official Records</em>, Series I, vol. 15, vol. 23, part 2, and vol. 24, part 3, at the pages in the table.</li>
 </ul>
-<p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/johnston1863">targets/johnston1863/</a> (notes, transcription, the 1863 leaf, key, <code translate="no">check.py</code> with its output). Contributed by WAINUT in pull request #100; reviewed for the site on 27 October 2026.</p>
+<p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/johnston1863">targets/johnston1863/</a> (notes, transcription, the 1863 leaf, key, <code translate="no">check.py</code> with its output). Contributed by WAINUT in pull request #100; reviewed for the site on 27 October 2026. The seven added telegrams are in <code translate="no">addition_2026-12-30/</code>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
 <p class="citetext">WAINUT, “Johnston to Seddon, Jackson, 16 June 1863”, Cyphersolver, posted 27 October 2026, updated 6 December 2026, repository commit 91096873e9, https://cyphersolver.com/johnston1863.html.</p>

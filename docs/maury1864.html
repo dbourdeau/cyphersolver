@@ -73,8 +73,9 @@
 <dt>The cipher</dt><dd>A Vigen&egrave;re with the keyword COMPLETEVICTORY on the ordinary alphabet. Only the cipher letters advance the key, which runs on across the clear words and line breaks. There are five cipher groups, 34 letters.</dd>
 <dt>How it was deciphered</dt><dd>The keyword was already known (Friedman named it in 1960). It was applied to the corrected transcription of the five groups; all 34 letters re-encrypt exactly. The sense had been known since 1864.</dd>
 <dt>What it says</dt><dd>&ldquo;A member of the Signal Corps of this district has gone into Memphis. He left here on sick leave. He knows the cypher key word and signals.&rdquo;</dd>
+<dt>Added later</dt><dd>Five telegrams of August 1864 in the same key, all already in print in clear: 68 of 68 cipher words (<a href="#august">below</a>).</dd>
 <dt>Still open</dt><dd>Letter-level doubts of the transcription (group 4, letter 3, W against K; group 3, letter 4, A against H) are recorded, and no human check against the images is recorded. The tenth group of the Maury&ndash;Taylor telegram used as a control is two letters short; a second copy of 1864 has the same twelve letters (<a href="maury1864b.html">Maury to Taylor, November 1864</a>).</dd>
-<dt>Credit</dt><dd>Andrew Beling introduced the telegram to the ledger and directed AI agents that revised the transcription, checked the keyword and identified Beauregard&rsquo;s relay. The sense was given in Beauregard&rsquo;s relay of 14 November 1864, in interlinear handwriting of unknown date and in the Rosenbach&rsquo;s 2014 transcription.</dd>
+<dt>Credit</dt><dd>Andrew Beling introduced the telegram to the ledger and directed AI agents that revised the transcription, checked the keyword and identified Beauregard&rsquo;s relay; he also added the five telegrams of August 1864 (<a href="https://github.com/dbourdeau/cyphersolver/pull/5344">pull request #5344</a>). The sense was given in Beauregard&rsquo;s relay of 14 November 1864, in interlinear handwriting of unknown date and in the Rosenbach&rsquo;s 2014 transcription.</dd>
 </dl>
 </div>
 
@@ -105,7 +106,20 @@
 <p><b>The transcription.</b> A second AI reader, working from the image before seeing the key or the exhibit, saw the X of group 1 independently, and allowed K or W for the last letter of group 4. W gives AND under the key; K would give ANR and the exhibit&rsquo;s N would give ANU. In group 3 the second reader first read H for the fourth letter and then saw the narrower top; A gives KEYWORD, H would give KEYDORD. A third AI reader ran the replay twice and compared the two Xs and the W with examples elsewhere on the manuscript after seeing the proposed reading. The second reader also marked several other forms tentative (U/W/K, L and M/W in group 1 and one in group 2; W, J, Y, I/D and Z in groups 3 to 5); the exhibit, the first reader and the key agree on each, and each gives the expected letter.</p>
 <p><b>A second telegram.</b> On 22 November Maury sent a telegram to Richard Taylor, preserved independently; the museum gives an earlier decoded copy as well as the cipher. Applying the same key and starting position to its first nine groups matches 47 of 57 letters. One position later the key matches 1 of 57, the keyword MANCHESTERBLUFF matches 6 of 57, and 1,000 shuffled versions of COMPLETEVICTORY match at most 20 of 57. The comparison concerns the 57-letter prefix only: the museum&rsquo;s tenth cipher group has twelve letters where the decoded copy has fourteen, and the continuation is obscured in the exhibit image, so the cause of the length difference was open here; a second copy of 1864 in the Brent Collection has the same twelve letters (<a href="maury1864b.html">Maury to Taylor, November 1864</a>). This is a check of the keyword on a sibling message, not a test of the Beauregard telegram.</p>
 
-<h2 id="open"><span class="num">05</span> What remains uncertain</h2>
+<h2 id="august"><span class="num">05</span> Five telegrams of August 1864</h2>
+<p>On 30 December 2026 Andrew Beling, with AI agents, added five telegrams that Maury sent from Meridian, Mississippi, three months earlier (<a href="https://github.com/dbourdeau/cyphersolver/pull/5344">pull request #5344</a>). They stand in cipher in his department&rsquo;s book of telegrams sent, now in the National Archives. They were read with the known key COMPLETEVICTORY, which starts at C in each telegram. All five were already in print in clear in the <i>Official Records</i>, which do not mention the cipher.</p>
+<table>
+<tr><th>Date</th><th>To</th><th>What the cipher words say</th><th>Cipher words</th><th>Print (OR I, 39/2)</th></tr>
+<tr><td>20 August</td><td>S. Cooper, Richmond</td><td>Taylor&rsquo;s planned movement is impracticable; North Mississippi and Mobile need troops at once</td><td>13</td><td>p. 784</td></tr>
+<tr><td>21 August</td><td>Frank Gardner, Mobile</td><td>&ldquo;Forrest&rdquo; and &ldquo;Memphis&rdquo;: he attacked the city at five that morning</td><td>2</td><td>p. 784</td></tr>
+<tr><td>28 August</td><td>Braxton Bragg, Richmond</td><td>Taylor and his troops will probably not cross soon; the Louisiana Brigade is said to be willing</td><td>10</td><td>pp. 801&ndash;802</td></tr>
+<tr><td>28 August</td><td>Jefferson Davis, Richmond</td><td>the state troops will not go to Mobile, which depends on Alabama militia and reserves, &ldquo;and very few of them&rdquo;</td><td>15</td><td>p. 802</td></tr>
+<tr><td>30 August</td><td>N. B. Forrest, Grenada</td><td>the enemy is moving probably to Mobile: &ldquo;you my only hope of succour&rdquo;</td><td>28</td><td>p. 807</td></tr>
+</table>
+<p>All 68 cipher words are read. 313 of the 326 letters fit the key exactly. The other 13 are slips of the clerk, who also left out the last letter of <i>Memphis</i>; the printed texts settle those words.</p>
+<p>On the page before the telegram to Forrest there is a crossed-out draft of it. There the clerk had gone on with the key from the end of the telegram to Davis. The draft was cancelled, and the message was enciphered again from the start of the key.</p>
+<p>For the review an AI agent ran the script again and read the five texts. The scans and the printed volume were not opened, and no person has checked the letters.</p>
+<h2 id="open"><span class="num">06</span> What remains uncertain</h2>
 <ul>
 <li>No human check of the transcription against the images is recorded; the readers were AI agents.</li>
 <li>Group 4, letter 3 (W; the second reader allowed K or W) and group 3, letter 4 (A; first read H by the second reader): each alternative gives a non-word under the key. The other doubtful forms are listed in the notes with the same result.</li>
@@ -144,10 +158,11 @@ LS&gt; = D H Maury Maj Genl Comdg</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/maury1864/reading.md">reading.md</a></p><pre translate="no">I have just heard that a member of the Signal Corps of this district has gone into Memphis. He left here on sick leave. He knows the cypher key word and signals.</pre></details>
 <p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/maury1864/key.md">key.md</a></p>
 <!-- texts:end -->
-<h2 id="sources"><span class="num">06</span> Sources</h2>
+<h2 id="sources"><span class="num">07</span> Sources</h2>
 <ul>
 <li>The Rosenbach, <i>The telegraphic history of the Civil War, 1861&ndash;1865</i>, AMs 434/16: <a href="https://civilwar.rosenbach.org/?p=4372">Maury to Beauregard, 13 November 1864</a> (exhibit and transcription; <a href="https://civilwar.rosenbach.org/wp-content/uploads/2011/04/Telegram111364MaurytoBrent10mp_thumb.jpg">manuscript image</a>) and <a href="https://civilwar.rosenbach.org/?p=4379">Maury to Taylor, 22 November 1864</a>. The image is not reproduced here.</li>
 <li><i>The War of the Rebellion: Official Records</i>, series I, volume XLV, part I, p. 1206: Beauregard to S. Cooper, 14 November 1864 (<a href="https://archive.org/details/cu31924077743031/page/1206/mode/1up">Internet Archive</a>).</li>
+<li>The telegrams of August 1864: National Archives, RG 109, Chapter II, volume 6 (<a href="https://catalog.archives.gov/id/12497590">NAID 12497590</a>), frames 0137, 0142 and 0143; <i>Official Records</i>, series I, volume XXXIX, part II, pp. 784, 801&ndash;802 and 807 (<a href="https://archive.org/details/warofrebellion392unit">Internet Archive</a>).</li>
 <li>William F. Friedman, <i>Communication Intelligence and Security</i>, lecture of 26 April 1960, p. 8 (<a href="https://www.nsa.gov/portals/75/documents/resources/everyone/digital-media-center/video-audio/historical-audio/friedman-audio/Communication_Intelligence_Security_26_Apr_1960_LtCol_W_F_Friedman_Transcript.pdf#page=8">NSA Center for Cryptologic History</a>).</li>
 </ul>
 <p class="muted">The transcription, key, reading and replay script are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/maury1864">targets/maury1864/</a>. AI work, not checked by a person.</p>

@@ -1,6 +1,6 @@
 # DLI.3.410.1 and DLI.3.411.1: Díaz to Reyes, 27 November 1885
 
-Status: **decoded, not read**. Of 8 cipher words, 6 follow from the 1885 table and its shift law; 2 are values we **propose, not validated**. An addition to [reyes1885](../NOTES.md); its counts (71 of 98), its key file and its reviews are not changed. Lead 12925.
+Status: **decoded, not read**. Of 8 cipher words, 6 follow from the 1885 table and its shift law; 2 are values we **propose, not validated**. An addition to [reyes1885](../NOTES.md); its counts, its key file and its reviews were not changed by it. Lead 12925.
 
 Two short telegrams of the evening of 27 November 1885, on sheets marked "1" and "2": [DLI.3.410.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/3/410/1/DLI.3.410.1.0001.jpg) and [DLI.3.411.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/3/411/1/DLI.3.411.1.0001.jpg). Each is complete on its one page and signed. The lead thought that a second page was missing; we found no sign of one. DLI.3.409.1, already in this target, is Reyes's telegram to Díaz of the same day.
 

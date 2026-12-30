@@ -1,42 +1,42 @@
 # Reading: reyes1885 (CEHM-Carso Fondo DLI, catalogues 1446 & 10747)
 
-Normalized Spanish text reconstructed from `key_1885.tsv` (verified `high`/`medium` entries plus 28 sentence-confirmed `shift` entries derived via the 1885/1886 alphabetical shift law against `targets/diaz1886/KEY_FROZEN.tsv`). Unread code groups with no 1886 counterpart are marked `[code]`. Across all four 1885 telegrams, **71 of 98 cipher words (72.4%)** are read (`27` open codes). See `decryption.txt` for the unedited mechanical output of `key_1885.tsv`.
+Spanish text by the table `key_1885.tsv`, spelling and accents normalised. Across the four telegrams **84 of 95 cipher words (88.4%)** are read; 11 are holes. Bold = a cipher word that is read. `[number]` = a hole; `[number ?word]` = a word that fits by the order of the alphabet only, a hole too. Endings follow the written marks: *qq.* gives the plural, *un centavo* the first person, *cuarenta y tres centavos* the subjunctive. See `decryption.txt` for the unedited output of the table. Fuller reading of 30 December 2026 by Jacob Houtrouw (issue #5520), on Feng-Yi (Hamilton) Wang's table and reading.
 
-## 1. DLI.2.283.1 (10 Nov 1885 — 12/19 cipher words read = 63.2%, 7 holes; read in part; parallel clear version in DLI.2.283.2)
+## 1. DLI.2.283.1 (10 Nov 1885: 16/19 cipher words read = 84.2%, 3 holes; read in part; parallel clear version in DLI.2.283.2)
 
 > Monterrey, noviembre 10 de 1885. Señor Presidente de la República, México.
 >
-> Me refiero a la correspondencia que `[lle-va-N-da-vi-la-pa-ra]` [a] usted.
+> Me refiero a la correspondencia que **lleva N. Dávila para** usted.
 >
-> Ayer han tenido `[1446]` larga **Treviño** y este **Gobernador**, y han convenido en **guardar** sus pocos **elementos** a todo **trane** *[= trance]*. Van a esa capital y su **política** será **proponer** a **Villarreal** para que con carácter de `[3689]` siga de `[11448]`; pero contarán con toda la `[454]`, y además **detrás** de la `[6369]` de que goza **Villarreal**, estarán ellos en `[4945]` evitando los **golpes** de la **oposición**.
+> Ayer han tenido **conferencia** larga **General Treviño** y este **Gobernador**, y han convenido en **guardar** sus pocos **elementos** a todo **trance**. Van a esa capital y su **política** será **proponer** a **Villarreal** para que con carácter de **interino** siga de `[11448]`; pero contarán con toda la **administración**, y además **detrás** de la `[6369 ?simpatía]` de que goza **Villarreal**, estarán ellos en `[4945 ?parapeto]` evitando los **golpes** de la **oposición**.
 
 *(Compare the parallel clear minute `DLI.2.283.2`: "Ayer han arreglado General Treviño y Gobernador conservar sus elementos á toda costa. Van á ver á Presidente y su política será proponer á Villareal para que entre como Gobernador; pero contaran con Congreso, Ayuntamientos S. S.; y detras de la popular figura de dicho Señor estarán ellos parapetados evitando que los hostilizen sus enemigos. Diga esto al Presidente.")*
 
-## 2. DLI.2.292.1 (12 Nov 1885 — 21/33 cipher words read = 63.6%, 12 holes; read in part)
+## 2. DLI.2.292.1 (12 Nov 1885: 28/33 cipher words read = 84.8%, 5 holes; read in part)
 
 > Monterrey, noviembre 12 de 1885. Señor Presidente de la República, México.
 >
 > Gobierno del Estado me dirige protesta porque hubo patrullas día elección. Yo rechacé respetuosamente el cargo.
 >
-> Como anuncié a usted, `[11400]` del **Estado** por **decreto** de **hoy** manda **suspender** `[2558]` **general** de **elección** en los `[4548]` donde consiguió **triunfo** la **oposición**.
+> Como anuncié a usted, `[11400]` del **Estado** por **decreto** de **hoy** manda **suspender** **escrutinios** **generales** de **elección** en los **municipios** donde consiguió **triunfo** la **oposición**.
 >
-> Los `[571]` llenos de `[2657]` y hay `[5335]` de un `[3148]` `[2527]`.
+> Los **ánimos** llenos de `[2657 ?exaltación]` y hay `[5335 ?probabilidad]` de un **gran** **escándalo**.
 >
-> Si **lo** cree **conveniente**, es el **momento** de **obrar**, según **la** **indicaciones** que hice **en** la `[5280]`. ¿**Dejar** **obrar**?
+> Si **lo** cree **conveniente**, es el **momento** de **obrar**, según **la** **indicación** que hice **en** la **presidencia**. ¿**Dejo** **obrar**?
 >
-> No es absolutamente necesario que `[11725]` **personalmente** **obrar** *[= obre]*.
+> No es absolutamente necesario que `[11725]` **personalmente** **obre**.
 >
-> Se pueden **reunirse** `[7261]` `[12036]` **hombre** *[= hombres]*. El General.
+> Se pueden **reunir** `[7261 ?violentamente]` **mil** **hombres**. El General.
 
-## 3. DLI.2.299.1 (13 Nov 1885 — 25/33 cipher words read = 75.8%, 8 holes; read in part)
+## 3. DLI.2.299.1 (13 Nov 1885: 27/30 cipher words read = 90.0%, 3 holes; read in part)
 
 > Noviembre 13 de 1885. Señor Presidente:
 >
-> En mi carta fecha 9 dije a usted que `[11754]` había dado **instrucciones** a un **general** = **Cisneros**, y que por el **proceder** de este se deduciría de las **instrucciones** dadas por el **otro**. Pues bien, tengo **noticia** de que `[ci-s-164-ro-s]` *[= Cisneros]* **an** `[1144]` preparando un `[4061]` y ya **mando** `[1232]` de él. Si trae **gente armada**, procederé **luego** en **su** **contra**.
+> En mi carta fecha 9 dije a usted que **General Naranjo** había dado **instrucciones** a un **general**, **Cisneros**, y que por el **proceder** de este se deduciría de las **instrucciones** dadas por el **otro**. Pues bien, tengo **noticia** de que `[ci-s-164-ro-s ?Cisneros]` **anda** preparando un `[4061 ?levantamiento]` y ya **mando** a alguien **cerca** de él. Si trae **gente** **armada**, procederé **luego** en **su** **contra**.
 >
-> En `[9503]` pretenden `[1900]` la **autoridad** los de **oposición**. Si se deja, esta **acabar** *[= acabará]* **oposición** este **gobierno**.
+> En **Linares** pretenden `[1900 ?desconocer]` la **autoridad** los de **oposición**. Si se deja esta **caer**, acabará este **Gobierno**.
 >
-> **Juzgar** *[= Juzgo]* de **mal** `[2311]` proceder de **lleno** contra la **gente** **ne** de **Lampazos**.
+> **Juzgo** de **mal** **efecto** proceder de **lleno** contra la **gente** de **Lampazos**.
 >
 > Estoy en espera de que se sirva contestar telegrama de ayer.
 

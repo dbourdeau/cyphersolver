@@ -1,6 +1,8 @@
 # Attempts on two Enigma entries of the catalogue, 6226 and 12044 (December 2026)
 
-Scan notes and searches without a result, sent in by Bryce Adams (https://bryce.se) in issue #5215 on 30 December 2026, CC BY 4.0, made with AI assistance (Antigravity / Gemini). The text below is his. **We did not check it:** the scans were not opened again and no search was repeated, so a key that he excludes is excluded by his report only.
+Scan notes and searches without a result, sent in by Bryce Adams (https://bryce.se) in issue #5215 on 30 December 2026, CC BY 4.0, made with AI assistance (Antigravity / Gemini). The text below is his. **The searches were not repeated**, so a key that he excludes is excluded by his report only.
+
+**One check of the scan (AI agent for the maintainers, 30 December 2026).** The [form of no. 53](https://www.cryptocellar.org/bgac/spruch/28061941-053-in.pdf) was opened at eight times its size. The form has 107 boxes after the Kenngruppe, with two dots, as he counts. We cannot confirm his change in group 16: the third letter looks to us like the *x* at the start of the same group (two crossed strokes), and not like the *d* of *smrdd* or *jgpdd*, which has a curved top. So XHXRQ stands, as CryptoCellar has it, with *d* as a doubt; both should be tried. The fifth letter of group 9 is written over another one, as he says. The frames of roll 3844 were not opened again.
 
 ## 1. Catalogue `6226` — German Army Enigma Nr. 53 (`RXPSB`, 28 June 1941)
 
