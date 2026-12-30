@@ -44,9 +44,9 @@ The contributor searched House Ex. Doc. 177 (1868) for NC6 to NC8, Stephen Field
 
 ## Transcription doubts
 
-- NC5, ridge - read: ridge; checked: image (the g looks like a d; the volunteers have ridde), decode gives Lieutenant as in the draft.
-- NC5, taylor - read: taylor; checked: image (faint; the volunteers have tartar), decode the same: report.
-- NC8, Whinny - read: Whinny; checked: image (plain), decode gives 7, as in the date.
+- NC5, ridge - read: ridge; checked: image, decode; on the image the g looks like a d (the volunteers have ridde); the decode gives Lieutenant as in the draft.
+- NC5, taylor - read: taylor; checked: image, decode; faint on the image (the volunteers have tartar); both decode the same: report.
+- NC8, Whinny - read: Whinny; checked: image, decode; plain on the image, and it gives 7, as in the date.
 
 ## Remaining gaps
 
