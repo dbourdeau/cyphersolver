@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "caw-660-3-p61-62-cat9051",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 61-62",
       "date": "1921-06-29",
       "year": 1921,
@@ -20,14 +20,14 @@
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
-          "none"
+          "printed edition"
         ],
-        "partial": false,
-        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 61-62 in I_301_8_660_3.pdf."
+        "partial": true,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 61-62 in I_301_8_660_3.pdf. The quoted 25 June 1921 Politburo resolution (Protocol No. П42/6) is printed in Moskva-Berlin: politika i diplomatiya Kremlya, 1920-1941, vol. 1 (Moscow: Nauka, 2011), Doc. 18, p. 40; Litvinov's opening and closing sentences are unprinted."
       },
       "length": {
         "tokens": 121,
-        "distinct": 120,
+        "distinct": 119,
         "unit": "code groups",
         "measured": true,
         "file": "transcription.txt"
@@ -35,8 +35,9 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=61",
+        "corrections": 1,
         "image_quality": "good",
-        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 61-62, preserving all 121 groups verbatim including opener 24428 and periodic 25-group counters."
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 61-62, preserving all 121 groups verbatim including opener 24428 and periodic 25-group counters; raw index 71 (p. 61 L14 G6) corrected from 05380 to 05580 on 29 Dec 2026 against the scan."
       }
     }
   ],
@@ -72,7 +73,7 @@
     "prior_solution": {
       "exists": "online",
       "found": "not found",
-      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005)",
+      "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 December 2026, linked from issue #3005, not used); the printed text of the quoted 25 June 1921 decree in Moskva-Berlin, vol. 1 (2011), Doc. 18, p. 40 was known before the 29 December 2026 framing places were chosen (not used to read 05580).",
       "used": false
     },
     "inputs": [
@@ -83,10 +84,11 @@
     "attack": "sibling key",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "models": [
-      "Gemini (Google), 22 Dec 2026: transcribed 121 groups from I_301_8_660_3.pdf pp. 61-62, aligned 25-group counters and dual SWET decimal indicators, applied 28-column SWET Order 030 permutation [8, 11, 13, 2, 14, 5, 18, 25, 9, 12, 16, 21, 15, 3, 19, 10, 22, 23, 26, 1, 27, 0, 7, 17, 6, 24, 20, 4] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+      "Gemini (Google), 22 Dec 2026: transcribed 121 groups from I_301_8_660_3.pdf pp. 61-62, aligned 25-group counters and dual SWET decimal indicators, applied 28-column SWET Order 030 permutation [8, 11, 13, 2, 14, 5, 18, 25, 9, 12, 16, 21, 15, 3, 19, 10, 22, 23, 26, 1, 27, 0, 7, 17, 6, 24, 20, 4] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls.",
+      "Gemini (Google), 29 Dec 2026: re-read raw index 71 as 05580 on CAW I.301.8.660/3 p. 61 (not using Doc. 18), updated Block 1 and Block 3 framing in key.json (drop 43, insert 48 and 82, with 82 and 83 both possible in Block 3 and Doc. 18 already known before the places were chosen; Order 030 and key.tsv unchanged), updated reading/translation/replay, and added Moskva-Berlin vol. 1 Doc. 18 prior-art note (issue #4946)."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -121,13 +123,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "reading",
+      "what": "Updated framing in key.json (drop duplicate 08103 at raw 43; insert masked groups before raw 48 and 82, with 82 and 83 both possible in Block 3; the printed decree in Moskva-Berlin vol. 1 Doc. 18, p. 40 was already known before the places were chosen, so 82 is not counted as independent support) and corrected sheet reading 05380 -> 05580 at raw 71 in transcription.txt from the scan alone (outside Doc. 18; issue #4946). Exact words rise from 24/64 (37.5%) to 45/65 (69.2%; 251/264 scored pairs = 95.1%, 0.0% unmarked; 66 reading words with [о] classed added); control.py z = 7.58 / 10.39 / 10.34 (0/5000 on 955-word disjoint NOTES.md snapshot). Added Moskva-Berlin vol. 1 Doc. 18 (p. 40) to PRIOR_ART.md.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 28-column SWET Order 030 permutation [8, 11, 13, 2, 14, 5, 18, 25, 9, 12, 16, 21, 15, 3, 19, 10, 22, 23, 26, 1, 27, 0, 7, 17, 6, 24, 20, 4]; 24 of 64 cipher words are exact (37.50%, 215/267 scored pairs exact = 80.5%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 28-column SWET Order 030 permutation [8, 11, 13, 2, 14, 5, 18, 25, 9, 12, 16, 21, 15, 3, 19, 10, 22, 23, 26, 1, 27, 0, 7, 17, 6, 24, 20, 4]; 45 of 65 counted cipher words are exact (69.2%, 251/264 scored pairs exact = 95.1%, 0.0% unmarked differences, 1 added word [о]).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +148,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (24/64 exact words = 37.5%, 215/267 exact pairs = 80.5%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 3.85 / 5.32 / 5.44, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (45/65 counted exact words = 69.2%, 20 marked, 1 added, 251/264 exact pairs = 95.1%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.58 / 10.39 / 10.34, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -172,19 +180,26 @@
         "role": "prior solution",
         "date": "2026-12-21",
         "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      },
+      {
+        "who": "vandergalien",
+        "role": "transcription",
+        "date": "2026-12-29",
+        "source": "issue #4946",
+        "note": "Corrected sheet reading 05380 -> 05580 at raw 71 on CAW I.301.8.660/3 p. 61 (not using Doc. 18), updated Block 1/3 framing in key.json (82 and 83 both possible in Block 3; Doc. 18 was known before the places were chosen; key.tsv and Order 030 unchanged), updated reading/translation/replay (24/64 -> 45/65), and added Moskva-Berlin vol. 1 Doc. 18 citation (AI-assisted)."
       }
     ],
     "gaps": [
       {
-        "item": "40 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "item": "20 bracketed word(s) (plus 1 added word [о]) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 61-62 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.375,
+    "fraction_read": 0.6923,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 28-column Order 030: 24 of 64 cipher words exact (37.50%), 40 marked, 0 unread, 0 unmarked (215/267 scored pairs exact = 80.5%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 28-column Order 030: 45 of 65 counted cipher words exact (69.2%), 20 marked, 0 unread, 0 unmarked, 1 added [о] (251/264 scored pairs exact = 95.1%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -200,11 +215,11 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "Russian",
-        "state": "decoded, not read",
-        "read_share": 0.375,
-        "cipher_words": 64,
-        "holes": 40,
-        "summary": "Outgoing Moscow SWET radiogram Nr 300 of 29 June 1921 from Deputy Foreign Commissar Maxim Litvinov to Viktor Kopp in Berlin: transmits the verbatim text of the RCP(b) Politburo decree rejecting Workers' Opposition figure Yuri Lutovinov's complaints against Kopp, appointing Kopp temporary Soviet Plenipotentiary Political Representative in Germany while placing the Berlin trade mission under Boris Stomonyakov, and directing Kopp to assume office immediately."
+        "state": "read in part",
+        "read_share": 0.692308,
+        "cipher_words": 65,
+        "holes": 20,
+        "summary": "Outgoing Moscow SWET radiogram Nr 300 of 29 June 1921 from Deputy Foreign Commissar Maxim Litvinov to Viktor Kopp in Berlin: transmits the verbatim text of the 25 June 1921 RCP(b) Politburo decree (printed in Moskva-Berlin, vol. 1, Doc. 18, p. 40) rejecting Workers' Opposition figure Yuri Lutovinov's complaints against Kopp, appointing Kopp temporary Soviet Plenipotentiary Political Representative in Germany while separating the trade section and transferring it to Boris Stomonyakov, and directing Kopp to assume office immediately."
       }
     ]
   }
