@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "colbert398-p377-1576dec14",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "BnF Cinq Cents de Colbert 398, pp. 377-384 (Gallica ark:/12148/btv1b525218133, canvases f411-f418)",
       "date": "14-20 December 1576",
       "year": 1576,
@@ -77,7 +77,7 @@
     },
     {
       "id": "colbert398-p519-1577oct16",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "BnF Cinq Cents de Colbert 398, pp. 518-522 (Gallica ark:/12148/btv1b525218133, canvases f552-f556)",
       "date": "16 October 1577",
       "year": 1577,
@@ -113,7 +113,7 @@
     },
     {
       "id": "colbert398-p575-1578jan",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "BnF Cinq Cents de Colbert 398, pp. 575-576 (Gallica ark:/12148/btv1b525218133, canvases f609-f610)",
       "date": "ca. January 1578",
       "year": 1578,
@@ -220,7 +220,7 @@
     {
       "date": "2026-12-30",
       "kind": "reading",
-      "what": "Andrew Beling, with AI agents: decoded all 68 bare cipher passages mechanically with key.tsv (527/529 cipher words read = 99.6%; 409/529 = 77.3% exact verbatim words; 2,395/2,403 = 99.7% exact verbatim units; 118 marked gutter/scribal restorations; 2 honest unread gutter holes; 0 unmarked differences; 0 open codes) and produced full French readings and English translations for all four letters.",
+      "what": "Andrew Beling, with AI agents: decoded all 68 bare cipher passages mechanically with key.tsv (strict count 409/529 = 77.3% exact verbatim words, 120 holes comprising 118 bracketed binding-gutter or scribal-slip restorations and 2 unread gutter holes; 527/529 = 99.6% words understood in context; 2,395/2,403 = 99.7% exact verbatim units; 0 unmarked differences; 0 open codes) and produced full French readings and English translations for all four letters.",
       "result": "worked"
     },
     {
@@ -261,7 +261,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.198; polyphony 0.0; 380 word-divider tokens (.7.) marked - in validation.tsv so docs/_validate.py scores pure letter and word substitution across 2,409 decoded letters; verdict pass (beats shuffled refit by z = +56.3 and random keys by z = +6.3), corroborated by control.py N=2000 (z = +6.50, 0/2000 exceed)"
     },
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "first_break": false,
     "method": "read with known key",
@@ -272,10 +272,10 @@
       "transcription",
       "sender or date identified"
     ],
-    "fraction_read": 0.996,
+    "fraction_read": 0.773,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "docs/_replay.py labbe1576: 527 of 529 cipher words read (99.6%; 409/529 = 77.3% exact verbatim, 118 marked binding-gutter or single-letter scribal restorations, 2 honest unread gutter holes on p. 522 and p. 576, 0 unmarked diffs). Strict image-only verbatim count is 409/529 words (77.3%) and 2,395/2,403 non-separator cipher units (99.7%).",
+    "fraction_read_source": "docs/_replay.py labbe1576: strict exact count 409 of 529 cipher words (77.3%, 120 holes: 118 words with bracket-supplied binding-gutter or single-letter scribal restorations plus 2 unread multi-letter gutter holes on p. 522 and p. 576; 2,395/2,403 = 99.7% non-separator cipher units exact, 0 unmarked diffs). Secondary count: 527 of 529 words (99.6%) are understood once the 118 bracketed binding-gutter and scribal-slip letters are supplied from context.",
     "verification": [
       "key confirms",
       "historical consistency",
@@ -319,7 +319,7 @@
       {
         "doc": "colbert398-p377-1576dec14",
         "label": "Letter 1: Vienna, 14-20 December 1576 (pp. 377-384)",
-        "state": "read",
+        "state": "read in part",
         "language": "fr",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
@@ -327,8 +327,8 @@
         "translation": "translation_p377.md",
         "cipher_markup": "⟦⟧",
         "cipher_words": 199,
-        "holes": 0,
-        "read_share": 1.0,
+        "holes": 32,
+        "read_share": 0.839,
         "floor_used": false,
         "summary": "Reports on vice-chancellor Weber, Emperor Rudolf II's departure for Prague under the influence of Empress Maria, the Papal Nuncio, and the Jesuit-guided Spanish Ambassador, growing Polish discontent against Stephen Bathory, Archduke Ernest enforcing Polish campaign pledges after Maximilian II's death, Ottoman preparations against Spain rather than Hungary, the Mantuan envoy Riva's covert mission concerning the Duke of Nevers, and Tuscan negotiations over a prisoner."
       },
@@ -351,7 +351,7 @@
       {
         "doc": "colbert398-p519-1577oct16",
         "label": "Letter 3: Vienna, 16 October 1577 (pp. 518-522)",
-        "state": "read",
+        "state": "read in part",
         "language": "fr",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
@@ -359,15 +359,15 @@
         "translation": "translation_p519.md",
         "cipher_markup": "⟦⟧",
         "cipher_words": 135,
-        "holes": 1,
-        "read_share": 0.993,
+        "holes": 32,
+        "read_share": 0.763,
         "floor_used": false,
         "summary": "Reports Rudolf II detaining the Spanish Ambassador's courier, requests that the Governor of Verdun punish the Bailiff of the bishopric for hostile remarks against the King and l'Abbe, and details Archduke Matthias's secret departure for the Low Countries (80,000 crowns, Jan van Maelstede's negotiations, Rudolf's courier backdating his departure, and Florentine failure over Siena)."
       },
       {
         "doc": "colbert398-p575-1578jan",
         "label": "Letter 4: Undated Cipher Enclosure, ca. January 1578 (pp. 575-576)",
-        "state": "read",
+        "state": "read in part",
         "language": "fr",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
@@ -375,8 +375,8 @@
         "translation": "translation_p575.md",
         "cipher_markup": "⟦⟧",
         "cipher_words": 181,
-        "holes": 1,
-        "read_share": 0.994,
+        "holes": 56,
+        "read_share": 0.691,
         "floor_used": false,
         "summary": "Reports that the Elector of Saxony counseled Archduke Matthias, that Lazarus von Schwendi and Hans Rueber urged Emperor Rudolf II and his counselors not to back Spain against Flanders lest German funding against the Ottomans collapse, that a Fugger agent confirmed his masters will disburse no more money for Spain, that the Flanders question is being referred to the Imperial Diet, and that Spain complained against Schwendi."
       }

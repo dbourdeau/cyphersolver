@@ -1,19 +1,19 @@
 # Docteur Desiderio l'Abbé to Catherine de Médicis, Vienna and Prague, December 1576 – January 1578 (BnF Cinq Cents de Colbert 398)
 
-**Status:** `read` — **527 of 529 cipher words read (99.6%)** across four bare diplomatic letters (68 enciphered passages, 200 cipher-bearing manuscript lines, 2,783 cipher tokens including 380 word dividers; **409/529 = 77.3%** exact verbatim words, **2,395/2,403 = 99.7%** exact verbatim letter/word units, **118** bracketed single-letter binding-gutter or scribal-slip restorations, **2** genuine multi-letter binding-gutter holes, **0** unmarked differences in `docs/_replay.py --check`, **0** open codes).  
+**Status:** read in part — **409 of 529 cipher words (77.3%, 120 holes)** on the strict exact count across four bare diplomatic letters (68 enciphered passages, 200 cipher-bearing manuscript lines, 2,783 cipher tokens including 380 word dividers; **2,395/2,403 = 99.7%** exact verbatim letter/word units, **0** unmarked differences in `docs/_replay.py --check`, **0** open codes). Under the strict count, every word with a supplied letter counts as a hole (118 words clipped by the tight binding gutter or carrying minor scribal slips, plus 2 unread multi-letter binding-gutter holes on p. 522 and p. 576; blocker: `needs-physical-access`). *(Secondary count: **527 of 529 words understood (99.6%)**, meaning all words except the 2 multi-letter gutter holes are unambiguous in context once the clipped edge letters and single-letter scribal slips are supplied in brackets.)*  
 **Statistical validation (`docs/_validate.py`):** `verdict: pass` on `fr-1600-letters` (reading `-2.198` vs. random keys `-5.731`, `z = +6.3`, `p = 0.005`, `n = 200`; vs. shuffled refit `-3.773`, `z = +56.3`, `n = 6`; annealer power `-2.198`; polyphony `0.0`), corroborated by `control.py` (`N = 2,000`, real `-2.1958` vs. null mean `-5.7035`, `z = +6.50`, `0/2000` exceed, `p <= 0.000500`).
 
 ---
 
 ## Summary Table
 
-| Document | BnF Cinq Cents de Colbert 398 | Gallica Canvases (`btv1b525218133`) | Date & Place | Cipher Tokens (Non-Sep) | Words Counted | Exact Verbatim | Marked | Unread Holes | Read Share |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| **Letter 1** (`p377-384`) | pp. 377–384 (cipher on pp. 377, 379–383) | `f411`–`f418` | 14–20 Dec 1576, Vienna | 1,097 (931) | 199 | 167 (83.9%) | 32 | 0 | **100.0%** |
-| **Letter 2** (`p403-406`) | pp. 403–406 (cipher on p. 405) | `f437`–`f440` | 12 Jan 1577 | 73 (61) | 14 | 14 (100.0%) | 0 | 0 | **100.0%** |
-| **Letter 3** (`p518-522`) | pp. 518–522 (cipher on pp. 519–522) | `f552`–`f556` | 16 Oct 1577, Vienna (`D. l'Abbe`) | 716 (610) | 135 | 103 (76.3%) | 31 | 1 | **99.3%** |
-| **Letter 4** (`p575-576`) | pp. 575–576 (standalone two-page cipher sheet) | `f609`–`f610` | Undated, ca. Jan 1578 | 897 (801) | 181 | 125 (69.1%) | 55 | 1 | **99.4%** |
-| **Total** | **Four bare letters** | **200 cipher lines** | **Dec 1576 – Jan 1578** | **2,783 (2,403)** | **529** | **409 (77.3%)** | **118** | **2** | **99.6%** |
+| Document | BnF Cinq Cents de Colbert 398 | Gallica Canvases (`btv1b525218133`) | Date & Place | Cipher Tokens (Non-Sep) | Words Counted | Strict Exact | Holes (Marked + Unread) | Strict Share | State | Words Understood |
+|---|---|---|---:|---:|---:|---:|---:|---:|---|---:|
+| **Letter 1** (`p377-384`) | pp. 377–384 (cipher on pp. 377, 379–383) | `f411`–`f418` | 14–20 Dec 1576, Vienna | 1,097 (931) | 199 | **167** | 32 (32 + 0) | **83.9%** | `read in part` | 199 / 199 |
+| **Letter 2** (`p403-406`) | pp. 403–406 (cipher on p. 405) | `f437`–`f440` | 12 Jan 1577 | 73 (61) | 14 | **14** | 0 (0 + 0) | **100.0%** | `read` | 14 / 14 |
+| **Letter 3** (`p518-522`) | pp. 518–522 (cipher on pp. 519–522) | `f552`–`f556` | 16 Oct 1577, Vienna (`D. l'Abbe`) | 716 (610) | 135 | **103** | 32 (31 + 1) | **76.3%** | `read in part` | 134 / 135 |
+| **Letter 4** (`p575-576`) | pp. 575–576 (standalone two-page cipher sheet) | `f609`–`f610` | Undated, ca. Jan 1578 | 897 (801) | 181 | **125** | 56 (55 + 1) | **69.1%** | `read in part` | 180 / 181 |
+| **Total** | **Four bare letters** | **200 cipher lines** | **Dec 1576 – Jan 1578** | **2,783 (2,403)** | **529** | **409** | **120 (118 + 2)** | **77.3%** | **`read in part`** | **527 / 529 (99.6%)** |
 
 ---
 
@@ -67,8 +67,8 @@ The four bare letters in **BnF Cinq Cents de Colbert 398** were sent from Vienna
   - **160 of 200 lines** matched character-for-character on raw digit strings;
   - **5,165 of 5,201 digits (99.3%)** agreed across both blind passes;
   - All remaining edge/stamp/overwritten spots (`p. 377` L1–L2, `p. 381` interlinear, `p. 575` BnF stamp `575-31`–`33`, `p. 576` top gutter, and 6 zoomed scribal-slip spots) were verified blind on high-resolution crops (recovering `18 47` in `faire`, `47 85 47` in `ele[c]teu[r]s`, and `21 47` in `de` directly inside the BnF stamp on p. 575).
-- **Strict image-only vs. marked counts (`docs/_replay.py labbe1576 --check`):**
-  - **Words:** **527 / 529 read (99.6%)**, comprising **409 / 529 exact verbatim (77.3%)** from the visible ink alone, **118 marked** restorations (primarily 1–2 letters tucked into the tight binding gutter of the bound Colbert volume, plus 8 verified single-letter scribal slips such as `31` for `35` in `be[a]ucoup` and `esp[a]igne`, `14` for `54` in `se[i]gneur` and `a[i]t`, `45` for `54` in `tra[i]cter`, `11` for `47` in `baill[e]`, and `55` for `59` in `for[te]`), **0 unmarked differences (0.0%)**, **0 dropped**, **2 honest unread gutter holes**, and **0 open codes**.
+- **Strict image-only vs. understood counts (`docs/_replay.py labbe1576 --check`):**
+  - **Words (strict exact count):** **409 / 529 exact verbatim (77.3%)** from the visible ink alone, with **120 holes** — **118 marked** restorations (primarily 1–2 letters tucked into the tight binding gutter of the bound Colbert volume, plus 8 verified single-letter scribal slips such as `31` for `35` in `be[a]ucoup` and `esp[a]igne`, `14` for `54` in `se[i]gneur` and `a[i]t`, `45` for `54` in `tra[i]cter`, `11` for `47` in `baill[e]`, and `55` for `59` in `for[te]`) and **2 unread** multi-letter gutter holes (`ce [...]ien`, `du seign[e]ur de [...]c`), **0 unmarked differences (0.0%)**, **0 dropped**, and **0 open codes**. As a second number, **527 / 529 words are understood (99.6%)** once the 118 bracketed binding-gutter and scribal-slip letters are supplied from context.
   - **Cipher units (excluding `.7.` separators):** **2,395 / 2,403 exact verbatim (99.7%)**, **4 marked**, **0 unmarked (0.0%)**, **4 unread** (the 4 surviving edge units of the two clipped hole words).
 - **Statistical controls:**
   - `docs/_validate.py labbe1576 --no-write`: `fr-1600-letters`, 2,783 read tokens (0 unread), 22 types, 126.5 tokens/type, 2,409 letters, polyphony `0.0`: reading `-2.198` vs. random keys `-5.731` (`sd = 0.561`, `max = -4.301`, `z = +6.3`, `p = 0.005`, `n = 200`), vs. shuffled refit `-3.773` (`sd = 0.028`, `max = -3.724`, `z = +56.3`, `n = 6`), annealer power `-2.198` — **`verdict: pass`**.
@@ -90,10 +90,19 @@ The four bare letters in **BnF Cinq Cents de Colbert 398** were sent from Vienna
 - `06` (`521-03`) - read: `66` (`n`, in `renoncia[t]ion`); checked: image, decode, transcription; second blind reader noted stemless oval `[0/6]6` for `66`.
 - `ce [...]ien` (`522-03`–`522-04`) and `du seign[e]ur de [...]c` (`576-01`–`576-02`) - read: unread holes; checked: image, decode, transcription; digits disappear into the right binding gutter and cannot be recovered from the scan alone.
 
-## Remaining Gaps
+## Remaining gaps
 
-Only two words across all 529 cipher words remain genuinely unread because key digits disappear into the tight right-hand binding gutter of the bound manuscript:
+All 120 strict-count word holes across the four letters stem from the tight spine binding of BnF Cinq Cents de Colbert 398 (plus 8 minor single-letter scribal slips); only 2 of the 529 words remain genuinely unread in context:
 
-1. **Letter 3, p. 522, lines `522-03`–`522-04` (`ce [...]ien`, 1 unread word):** After clear French *"Le secretaire du du roi m'ait baille"*, line `522-03` ends `52 47` (`ce`) against the right spine gutter and line `522-04` opens `54 47 66` (`ien`) before *"pource quil ne scavoit par quelle uoie elle enuoie"*. The clipped letter(s) could be `s` (*ce sien [paquet/chiffre]*), `l` (*ce lien*), or `m` (*ce mien*); **blocker: `needs-physical-access`** (unbinding inspection of BnF Cinq Cents de Colbert 398, p. 522, or a retained draft would settle the clipped sign).
-2. **Letter 4, p. 576, lines `576-01`–`576-02` (`du seign[e]ur de [...]c`, 1 unread word):** After *"ceci uient de la borse"*, line `576-01` ends `21 47` (`de`) against the right spine gutter and line `576-02` opens `52 .7.` (`c`) before *"qui est aupres [de] lempereur come [maho]met bassa est au[pr]es du turc"*. The clipped proper name ends in `-c` (perhaps *Harrach/Harrac* or another senior minister at Rudolf II's court); **blocker: `needs-physical-access`** (physical gutter inspection of BnF Cinq Cents de Colbert 398, p. 576, or a duplicate dispatch would recover the clipped surname).
-3. **Single-letter binding-gutter restorations (118 marked words across pp. 380, 382, 519–522, 575–576):** Tight spine margins on bound versos and rectos clip 1–2 letters at line edges, and 8 places show minor single-letter scribal slips (`be[a]ucoup`, `tra[i]cter`, `se[i]gneur`, `baill[e]`, `a[i]t`, `esp[a]igne`, `for[te]`, `d[e]`). All are transparently bracketed in `reading_*.md` and verified mechanically (`0` unmarked differences in `docs/_replay.py --check`); **blocker: `needs-physical-access`** for direct physical confirmation of the tucked gutter digits.
+- Letter 3, p. 522, lines `522-03`–`522-04` (`ce [...]ien`, 1 unread word) - blocker: needs-physical-access; after clear French *"Le secretaire du du roi m'ait baille"*, line `522-03` ends `52 47` (`ce`) against the right spine gutter and line `522-04` opens `54 47 66` (`ien`) before *"pource quil ne scavoit par quelle uoie elle enuoie"*; unbinding inspection of BnF Cinq Cents de Colbert 398, p. 522, or a retained draft would settle the clipped sign (`sien`, `lien`, or `mien`).
+- Letter 4, p. 576, lines `576-01`–`576-02` (`du seign[e]ur de [...]c`, 1 unread proper name) - blocker: needs-physical-access; after *"ceci uient de la borse"*, line `576-01` ends `21 47` (`de`) against the right spine gutter and line `576-02` opens `52 .7.` (`c`) before *"qui est aupres [de] lempereur come [maho]met bassa est au[pr]es du turc"*; physical gutter inspection of BnF Cinq Cents de Colbert 398, p. 576, or a duplicate dispatch would recover the clipped surname (perhaps *Harrach/Harrac*).
+- Single-letter binding-gutter restorations and minor scribal slips (118 marked words across pp. 380, 382, 519–522, 575–576) - blocker: needs-physical-access; tight spine margins on bound versos and rectos clip 1–2 letters at line edges, and 8 places show minor single-letter scribal slips (`be[a]ucoup`, `tra[i]cter`, `se[i]gneur`, `baill[e]`, `a[i]t`, `esp[a]igne`, `for[te]`, `d[e]`). All are bracketed in `reading_*.md` (0 unmarked differences in `docs/_replay.py --check`, 527 of 529 words understood); physical inspection of the bound gutter or retained drafts would confirm the tucked digits directly.
+
+## Escalation
+
+- [x] siblings: checked neighbouring folios and facing gutter overhangs across BnF Cinq Cents de Colbert 398 (`f411`–`f418`, `f437`–`f440`, `f552`–`f557`, `f608`–`f611`) and verified `targets/ancel1577` and `targets/labbe1582` use unrelated keys
+- [x] clear-pages: checked all framing prose pages and margins across all four letters; no contemporary decipherment survives in Colbert 398
+- [x] known-keys: verified every sign in the 22-sign table published by S. Tomokiyo (`frenchnumerical.htm`), correcting the `a=31` typo to `35=a` across all four letters
+- [x] print: checked Tomokiyo's `frenchnumerical.htm`, all upstream targets, open/closed PRs, external cipher repositories, and published scholarship; no prior full reading exists
+- [x] key-rebuild: all 22 cipher signs are completely known and verified (`z = +56.3` vs shuffled refit, 0 open codes); all 120 word holes are binding-gutter clips or scribal slips, not missing key values
+- [x] retry: every line (200/200) was double-transcribed blind (`work/readers.tsv`) and native-resolution regional crops were adjudicated for the p. 575 BnF stamp, p. 381 interlinear lines, and p. 576 spine gutter
