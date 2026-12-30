@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "gemi1927",
- "title": "The 革密 code of telegrams to the Wuhan leaders, August 1927 (國史館 / Academia Historica, Taipei): rule recovered from the brush plaintext; read in part (0049-061, 160 of 233 by our own reading)",
+ "title": "The 革密 code of telegrams to the Wuhan leaders, August 1927 (國史館 / Academia Historica, Taipei): rule recovered from the brush plaintext; decoded, not read (0049-061, 160 of 233 by our own reading)",
  "documents": [
   {
    "id": "0049-062",
@@ -38,7 +38,7 @@
   },
   {
    "id": "0049-061",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "國史館 / Academia Historica, Taipei, 118-010100-0049-061",
    "date": "30 August 1927",
    "year": 1927,
@@ -66,7 +66,7 @@
     "by": "llm from images",
     "source": "Independent copies of the digits by AI agents. No image and no full copy in this folder.",
     "image_quality": "fair",
-    "notes": "Planned brush test, decides. Count includes the public-code address (13 groups). Read in part (our proposal): 160 of 233 characters (68.7%) by our own reading after the blind re-reading of 30 December 2026 (reading_061/blind_2026-12-30/) and the check against the fair copy 0048-020 (check_061_clear/; 4 contradicted positions taken out of the 164); first count 139 of 233 (59.7%) of the period clear text (reading_061/READING.md). By the rule of #4889 (a clear copy of the same message): 218 of 233 with the sure characters of the fair copy, 228 with the probable ones too (the bar of 222 is reached only in that case); a count, not a validation, the fair copy is a model transcription not verified as a copy of the same message. The address is not in the 233."
+    "notes": "Planned brush test, decides. Count includes the public-code address (13 groups). Decoded, not read, by the review of #5433 (the contributor proposes 'read in part'): 160 of 233 characters (68.7%) by our own reading after the blind re-reading of 30 December 2026 (reading_061/blind_2026-12-30/) and the check against the fair copy 0048-020 (check_061_clear/; 4 contradicted positions taken out of the 164); first count 139 of 233 (59.7%) of the period clear text (reading_061/READING.md). By the rule of #4889 (a clear copy of the same message): 218 of 233 with the sure characters of the fair copy, 228 with the probable ones too (the bar of 222 is reached only in that case); a count, not a validation, the fair copy is a model transcription not verified as a copy of the same message. The address is not in the 233."
    }
   },
   {
@@ -346,12 +346,12 @@
   {
    "date": "2026-12-30",
    "kind": "transcription",
-   "what": "Brush text of 0049-061 as sentences, protocol hashed before the readings: two AI readers, two more for the disagreements, one checker. 139 of 233 characters by transcription (59.7%), then 164 of 233 (70.4%) after a blind re-reading with a sense check, then 160 of 233 (68.7%) after the check against the fair copy 0048-020 took out four contradicted positions (check_061_clear/); read in part, fragile (see reading_061/blind_2026-12-30/BLIND_REREAD.md); 133 without the 6 settled by two later readers. The checker agreed on 19 of 30 controls. AI translation, checked by no person.",
+   "what": "Brush text of 0049-061 as sentences, protocol hashed before the readings: two AI readers, two more for the disagreements, one checker. 139 of 233 characters by transcription (59.7%), then 164 of 233 (70.4%) after a blind re-reading with a sense check, then 160 of 233 (68.7%) after the check against the fair copy 0048-020 took out four contradicted positions (check_061_clear/); decoded, not read, by the review of #5433 (see reading_061/blind_2026-12-30/BLIND_REREAD.md); 133 without the 6 settled by two later readers. The checker agreed on 19 of 30 controls. AI translation, checked by no person.",
    "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Rule found from the brush characters written on one telegram, frozen, then compared with the brush characters of others. It missed the bar of exactness at 0.85, gives no Chinese on 0049-007 and says nothing above public number 8100.",
@@ -410,6 +410,6 @@
    "rule.py",
    "key.tsv"
   ],
-  "notes": "Read in part (our proposal). 0049-061: 160 of 233 characters (68.7%) by our own reading of the period clear text, after a blind re-reading, a sense check and a check against the fair copy 0048-020 (check_061_clear/; the signer's name 蔡 against 龔 was one of the four contradictions); by the rule of #4889, 218 of 233 with the sure characters of that fair copy and 228 with the probable ones; the first count was 139 of 233 (59.7%). The class and state are our proposal, for the maintainers to set. Full copies of the digits and decoded texts are not given; the pairs published are sorted by group."
+  "notes": "Decoded, not read, by the review of #5433 (the contributor proposes 'read in part'; for that the full text with the signs of the fair copy marked, and its translation, must be in the folder). 0049-061: 160 of 233 characters (68.7%) by our own reading of the period clear text, after a blind re-reading, a sense check and a check against the fair copy 0048-020 (check_061_clear/; the signer's name 蔡 against 龔 was one of the four contradictions); by the rule of #4889, 218 of 233 with the sure characters of that fair copy and 228 with the probable ones; the first count was 139 of 233 (59.7%). The class and state are our proposal, for the maintainers to set. Full copies of the digits and decoded texts are not given; the pairs published are sorted by group."
  }
 }
