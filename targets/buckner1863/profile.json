@@ -1,0 +1,247 @@
+{
+ "schema_version": 1,
+ "target": "buckner1863",
+ "title": "Maj. Gen. S. B. Buckner to Gen. W. W. Mackall, Knoxville, 25 June and 11 July 1863: two East Tennessee Vigenere telegrams in MANCHESTERBLUFF (NARA RG 109, Ch. II Vol. 235, NAID 24621771, frames 0067 and 0089)",
+ "documents": [
+  {
+   "id": "235-0067-jun25",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 235 (NAID 24621771), frame 0067, MS p. 63",
+   "date": "25 Jun 1863",
+   "year": 1863,
+   "country": "Confederate States",
+   "route": "Knoxville, Tennessee -> Shelbyville, Tennessee",
+   "places": {
+    "from": "Knoxville, Tennessee",
+    "to": "Shelbyville, Tennessee"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 23, Part 2 (warofrebellion232unit), pp. 885-886, prints the clear text without noting the cipher or the garbled time group UFFM.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 69,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/235-0067-jun25.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan chapter-2-volume-235-0067.jpg (8681x3335 px)",
+    "image_quality": "good",
+    "notes": "Two visual transcriptions from enlarged grayscale crop (second reader blind; work/readers.tsv). 59/65 non-echo letters exact from blind first-choice shapes alone; 61/65 (93.8%) exact after settling 2 blind-listed ink alternatives (G09 {Z,T,L}->T, G10 {G,C,Q}->Q); 4 single-letter clerk slips and the 4-letter key-echo UFFM kept verbatim."
+   }
+  },
+  {
+   "id": "235-0089-jul11",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 235 (NAID 24621771), frame 0089, MS p. 85",
+   "date": "11 Jul 1863",
+   "year": 1863,
+   "country": "Confederate States",
+   "route": "Knoxville, Tennessee -> Chattanooga, Tennessee",
+   "places": {
+    "from": "Knoxville, Tennessee",
+    "to": "Chattanooga, Tennessee"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 23, Part 2 (warofrebellion232unit), p. 906, prints the clear text without noting the cipher or keyword.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 69,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/235-0089-jul11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan chapter-2-volume-235-0089.jpg (8560x3335 px)",
+    "image_quality": "fair",
+    "notes": "Two visual transcriptions from enlarged autocontrasted grayscale crop (second reader blind; work/readers.tsv). 61/69 letters exact from blind first-choice shapes alone; 64/69 (92.8%) exact after settling 3 blind-listed ink alternatives (G04 {U,V}->V, G09 {L,I}->I, G12 {T,J,I}->J); 5 single-letter clerk slips kept verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Confederate Army Vigenere cipher on the standard 26-letter tabula recta with the published 15-letter keyword MANCHESTERBLUFF, starting at offset 0 for each telegram and advancing only on enciphered letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "Same MANCHESTERBLUFF key as targets/johnston1863/; distinct from the August 1863 OURKENTUCKYHOME telegrams in the same volume (targets/buckner1863kentucky/)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 23, Part 2 (warofrebellion232unit), pp. 885-886 and 906, prints both telegrams in clear without mentioning the cipher or keyword.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling set the search scope; AI agents located frames 0067 and 0089 in NARA RG 109 NAID 24621771, made two visual transcriptions (the second blind), matched both telegrams to MANCHESTERBLUFF, checked them against Official Records Ser. I Vol. 23 Pt. 2, and ran controls. No person has compared this reading against the source images yet.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two visual transcriptions of NARA RG 109 Ch. II Vol. 235 frames 0067 and 0089 from enlarged grayscale crops (second reader blind; work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Matched both telegrams to the Confederate Vigenere keyword MANCHESTERBLUFF at offset 0, recovering 125/134 non-echo cipher letters mechanically (120/134 from blind first-choice shapes alone) and identifying the 4-letter key-echo UFFM = AAAA on 25 June.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Scored MANCHESTERBLUFF under lang/lm.py (en-modern, order 4, spaces=True) in control.py: -2.9063 nats/char, beating all 14 wrong offsets (mean -9.1119, max -8.5674), five other Confederate keywords (best -8.0409), and all 2,000 random 15-letter keys (mean -9.1204 +/- 0.3765, max -7.8347, z = 16.50, 0/2000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Checked Official Records Ser. I Vol. 23 Pt. 2 (Archive.org warofrebellion232unit): confirmed both telegrams are printed in clear on pp. 885-886 and 906 without mentioning the cipher or key.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "already solved",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "read after matching with key from external sources",
+  "first_break": false,
+  "method_basis": "Clear text of both telegrams was printed in Official Records Ser. I Vol. 23 Pt. 2 (pp. 885-886, 906) without noting the cipher or key; this work transcribes the archival cipher originals from NARA RG 109, matches them to MANCHESTERBLUFF, and documents the UFFM key-echo slip and caret correction HANPGYX.",
+  "key_evidence": "MANCHESTERBLUFF at offset 0 reproduces 120/134 non-echo cipher letters (89.6%) from blind first-choice shapes alone and 125/134 (93.3%) after settling five blind-listed ink alternatives, matching OR Ser. I Vol. 23 Pt. 2 and scoring -2.9063 nats/char under en-modern (order 4, spaces=True), beating all 14 wrong offsets, five other Confederate keywords (best -8.0409), and 2,000 random 15-letter keys (z = 16.50, 0/2000) in control.py.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "fraction_read": 0.906,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py and work/readers.tsv: 24 of 25 cipher words read as sense (235-0067-jun25: 11/12 = 0.917 under short-text floor with 1 unread key-echo hole UFFM; 235-0089-jul11: 13/13 = 1.0); letter-level mechanical exactness is 125 of 138 total cipher letters (0.906; 125 of 134 = 0.933 excluding the 4-letter raw key-echo UFFM) after settling 5 blind-listed ink alternatives, and 120 of 138 (0.870; 120 of 134 = 0.896 excluding UFFM) from blind first-choice shapes alone.",
+  "gaps": [
+   {
+    "item": "Four-letter key-echo UFFM in 235-0067-jun25 (by [....] tomorrow)",
+    "blocker": "needs-physical-access",
+    "detail": "Both readers confirm UFFM in ink, which equals the raw key stream at positions 57-60 and decodes to AAAA; OR Vol. 23 Pt. 2 p. 886 omits any word before tomorrow. Mackall's received copy would be needed to confirm the intended time word."
+   },
+   {
+    "item": "Nine single-letter clerk slips across 235-0067-jun25 and 235-0089-jul11",
+    "blocker": "needs-physical-access",
+    "detail": "Confirmed in ink by both readers; receiving-office sheets would show whether they arose during encipherment or ledger copying."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: transcribed both archival cipher originals from NARA RG 109 NAID 24621771 frames 0067 and 0089 (second reader blind), matched them to MANCHESTERBLUFF, and documented the UFFM key-echo and caret correction",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Contemporary 1863 decipherment printed in clear in Official Records Ser. I Vol. 23 Pt. 2 (pp. 885-886 and 906)",
+    "source": "https://archive.org/details/warofrebellion232unit"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Published Confederate War Department Vigenere keyword MANCHESTERBLUFF (1863)",
+    "source": "https://catalog.archives.gov/id/3854726"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "235-0067-jun25",
+    "label": "235-0067-jun25: Buckner to Mackall, 25 Jun 1863",
+    "transcription": "transcription/235-0067-jun25.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading/235-0067-jun25.md",
+    "translation": "translation/235-0067-jun25.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.917,
+    "floor_used": true,
+    "cipher_words": 12,
+    "holes": 1,
+    "note": "Read under the short-text floor (12 cipher words, 1 unread key-echo hole UFFM = 11/12 = 91.7%, <= 2 holes; letter-exact count 61/65 = 93.8% excluding UFFM, 61/69 = 88.4% overall).",
+    "summary": "Buckner confirms he has made out Mackall's dispatch and can send two batteries and nearly three thousand infantry, accompanying them on summons and moving tomorrow (with the 4-letter raw key-echo UFFM standing before tomorrow)."
+   },
+   {
+    "doc": "235-0089-jul11",
+    "label": "235-0089-jul11: Buckner to Mackall, 11 Jul 1863",
+    "transcription": "transcription/235-0089-jul11.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading/235-0089-jul11.md",
+    "translation": "translation/235-0089-jul11.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 13,
+    "holes": 0,
+    "summary": "Buckner reports instructions to move into Kentucky for a demonstration, emphasizes that concert with Gen. Bragg is essential, and asks whether Bragg can spare two or three brigades."
+   }
+  ]
+ }
+}
