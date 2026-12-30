@@ -1,0 +1,138 @@
+{
+ "schema_version": 1,
+ "target": "k14974",
+ "title": "K.14974+ (Nineveh): star-omen tablet with a cryptic refrain",
+ "documents": [
+  {
+   "id": "k14974",
+   "read": "not read",
+   "shelfmark": "London, British Museum, K.14974 + 1880,0719.270 (P401102)",
+   "year": -650,
+   "date": "Neo-Assyrian, reign of Ashurbanipal, by the colophon",
+   "country": "Iraq",
+   "language": "Akkadian and Sumerian logograms",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy known.",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "distinct": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "published",
+    "source": "eBL (Jiménez), October 2023 dump",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Checked against the photograph for the refrain and the reverse run of KU only."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "symbol_kind": "symbols",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "none",
+  "summary": "Learned or cryptic use of ordinary cuneiform signs in what looks like a set of omens; not shown to be a cipher.",
+  "distinct_symbols": "unknown"
+ },
+ "conditions": {
+  "attack": "ciphertext-only",
+  "human_role": "Asked for a sweep, then for further work on this lead. No hint on the content.",
+  "tools": [
+   "search of the eBL dump"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30",
+  "models": [
+   "unknown"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "None on eBL. Pearce 1982 and Borger's note not opened.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "transcription",
+   "images"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Found by searching the eBL dump for editors' words for cryptic writing.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Refrain and sign groups searched in the dump and on the live site: no other tablet has them.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Layout: refrain = condition, indented line = outcome, as in omen tablets; 'in that year' is common in omen outcomes.",
+   "result": "partial",
+   "technique": [
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "IN.NA2 'lay down' and KU.KU 'sleep' against MU2 'rise' and NU MU2 'not rise', from ancient commentaries and bilinguals. No chance test.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0.0,
+  "fraction_read_method": "measured",
+  "verification": [
+   "none"
+  ],
+  "provenance": "project",
+  "gaps": [
+   {
+    "item": "whole text",
+    "blocker": "workable"
+   }
+  ],
+  "method": "not solved",
+  "method_basis": "No reading; proposals for the layout and a few signs only."
+ }
+}

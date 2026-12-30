@@ -9,7 +9,7 @@ Later Iraq (Syriac, Arabic, Ottoman, British) was checked against earlier sweeps
 
 | Lead | Outcome | Why |
 |---|---|---|
-| **K.14974+** (British Museum, Nineveh): star-omen tablet with a repeated cryptic refrain | **Open, not read** (lead 13146) | The refrain and its sign groups were searched in the eBL dump and its word lists. No parallel or equivalence was found |
+| **K.14974+** (British Museum, Nineveh): star-omen tablet with a repeated cryptic refrain | **Open, not read** (lead 13146) | The refrain and its sign groups were searched in the eBL dump and its word lists. No parallel was found. Proposals for the layout and a few signs are in `targets/k14974/NOTES.md` |
 | **IM 76937** (Uruk): number groups in a broken colophon | Closed: too broken | Key known. `1 21` is probably the start of a man's name, "Anu-..." (Anu is Ambos's suggestion). The sign for 3 is not in the table we could open |
 | **BM 40201** (Babylon): astrological tablet with number strings | Closed: not a cipher | Learned number-writing. `3 20 ina GABA UR.A` = "the King (star) in the breast of the Lion", Regulus. Other numbers in the section are not read |
 | **UD.GAL.NUN texts** (Abu Salabikh, Fara, Nippur) | Closed: already deciphered in principle | By Krebernik, Krecher and Zand. Nothing added here |
