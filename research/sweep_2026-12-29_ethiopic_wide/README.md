@@ -4,8 +4,9 @@ Follows `sweep_2026-12-29_ethiopic_deep`, the same day. One session, models clau
 The aim was to read the Ethiopic books of charms, prayers and notes on every image host open to a script, and to search
 the printed literature on Ethiopian secret writing.
 
-0 new ciphertexts read. Two leads (`candidates.json`), one correction to a published page (d'Abbadie 96), and one
-printed decipherment found and checked (Bausi 2022).
+One new hidden text, deciphered in part (8 of 9 words): five Amharic remedies in BnF Éthiopien 77, ff. 56r-56v, whose
+instructions are spelled out in the names of the Hebrew letters (`targets/ethiopien77`). Two leads (`candidates.json`), one correction to a published
+page (d'Abbadie 96), and one printed decipherment found and checked (Bausi 2022).
 
 ## Which books
 
@@ -43,14 +44,36 @@ table of letter pairs).
 | Vatican, Vat. et. 29 | all 65 | none; the note of names on f. 56v is a protection charm |
 | Vatican, Vat. et. 40 | all 80 | none read; the traveller's prayer on f. 78r is a list of magic names, its line ends cut off in the scan |
 | Vatican, Vat. et. 1, 14, 15, 16, 18, 24, 25, 35, 36, 38 | first and last 6 each | none; Vat. et. 14 f. 186r (an erased magic prayer) is not legible in the black-and-white scan |
+| Vatican, Vat. et. 48 | all 70 | none; the additions on ff. 1r-1v and the name list on ff. 61v-62r are *ʾasmāt* |
+| Vatican, Vat. et. 64 | all 30 | none; ff. 1v-4r are an Italian-Ge'ez glossary, Italian words in Ethiopic letters |
+| Vatican, Vat. et. 66 | all 71 | none; many additions blotted in the microfilm and read only in part |
+| Vatican, Vat. et. 8, 9 | ends, and Vat. et. 8 ff. 30v-38r | none; Vat. et. 8 f. 38v (a magic text) is image 43, which was not fetched |
+| Vatican, Vat. et. 14, 15, 18, 24, 29, 40, Comb. O 24 (second pass) | the folios the catalogue names, two images either side | none; Vat. et. 15 f. 138va and Vat. et. 24 ff. 166r, 172v-174r are *ʾasmāt* prayers; Vat. et. 18 f. 141r could not be placed for certain (the images there show a calendar) |
 
-About 1,900 images in all. Every odd word in a charm was tried by the ten-pair letter exchange and backwards. Everything
+About 2,300 images in all, with the second BnF pass and the whole of Éth. 77. Every odd word in a charm was tried by the ten-pair letter exchange and backwards. Everything
 found was ordinary *ʾasmāt*, lists of names of God and the angels, which are not hidden text.
 A short word inside a full page can be missed at this size. No person who reads Ge'ez has checked any of it.
 
 The Vatican viewer numbers images, not folios, and Gallica labels its pages "NP". So the first pass fetched only the
-first and last leaves of the long books, not the folios the catalogue names. The second pass (fetching those folios) is recorded under
-Access, below.
+first and last leaves of the long books, not the folios the catalogue names. A second pass fetched those folios, two
+images either side (Vatican rows above; BnF below).
+
+### Second BnF pass
+
+One request every 90 s, 30 Dec 2026: the folios the Beta maṣāḥǝft record names, two images either side, or the last six
+images of a book that names none. 127 images of 20 books, read by the same reader:
+
+| Book | Images | Found |
+|---|---|---|
+| **Éthiopien 77** (*Kidān*, hymns; 17th c. by its hand) | 15, then the whole book (73 views) | **ff. 56r-56v: five Amharic remedies whose instructions are spelled in Hebrew letter names (ዳሌጥ ቆፍ ሳን = ደቁስ, "pound"; ዮድ ሚም ጤት ጤት = ይምጠጥ, "let him suck").** Found on f. 56v in this pass; the three recipes of f. 56r when the whole book was read. Deciphered in part; `targets/ethiopien77` |
+| Éthiopien 130 | 6 (last leaves) | f. 183r: two columns of Arabic in Ethiopic letters, in a second hand, probably a magical recipe (*li-l-ʿabd*, *qirṭās*, *wa-yarbuṭū*, *al-bayt* ...). A transliteration, not a cipher; not read in full |
+| Éthiopien 13, 48, 50, 58, 160 | 5-14 each | charms against demons with *ʾasmāt* (Éth. 13 f. 1r, 48 f. 31v, 50 f. 3r, 58 ff. 1v-7r, 160 f. 1v); plain |
+| Éthiopien 116, 150, 170, 71, 74 | 5-6 each | prayer against hail (116 f. 47v), a grammar treatise (150 f. 75r), numbered medical recipes (170 ff. 2v-7r), liturgical additions; plain |
+| Éthiopien 32, 33, 34, 35, 37, 59, 435; d'Abbadie 95 | 2-6 each | bindings, inventories of church goods, an owner's prayer, sketches of saints; Éth. 435 is a healing scroll of the Griaule mission; plain |
+
+Not fetched: Éth. 33 has 3 of its last 6 images (the run was restarted after a server error and skips books it has
+begun); one image each of Éth. 58 (view 68) and Éth. 77 (view 58, fetched later with the whole book) failed twice
+with 502 and were skipped. Éthiopien 147 (`btv1b100931070`) refuses with 403, as in the deep sweep.
 
 ## In print
 
@@ -92,6 +115,10 @@ Access, below.
   poor; nothing read suggests hidden writing.
 - Hamburg Or. 411: several erased or blacked-out passages (ff. 7r, 27v, 66r, 110r, 118v-119v).
 - Vat. et. 40, image 3: two bold lines, perhaps European words in Ethiopic letters, beside an Italian note.
+- Vat. et. 24 f. 63r and f. 174v: short lists of words, each glossed with ብሂል ("that is"), like the Italian-Ge'ez
+  glossary of Vat. et. 64; the glossed words are not identified.
+- BnF Éthiopien 77, view 69 (the opening after f. 66r): washed out, not legible on the microfilm image.
+- Not fetched: Vat. et. 8 f. 38v (image 43); Vat. et. 118 is not digitised (the viewer gives 404).
 
 ## Access
 
@@ -100,7 +127,7 @@ Access, below.
 - **`openapi.bnf.fr`:** began at one request every 2.5 s. 45 refusals (429) came while another job used the host, and
   the script waited 60 s after each. That was too fast for the project's rule. It was stopped on 29 Dec at 23:30 and
   restarted: an hour's pause, then one request every 90 s, stopping at the next refusal, fetching only the named folios
-  (or the last six images) of 21 more books. Its result is below, under "Second BnF pass".
+  (or the last six images) of 21 more books. Its result is above, under "Second BnF pass".
 - **Barred by robots.txt or refusing ClaudeBot, not fetched:**
   - `eap.bl.uk`, the Endangered Archives scrolls, including the two catalogued as holding "cryptographic words". Its
     robots.txt, behind a firewall check and read in Chrome, blocks ClaudeBot and other AI crawlers.
