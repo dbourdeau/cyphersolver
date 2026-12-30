@@ -44,3 +44,9 @@ Run `python3 targets/kopp1920no796/replay.py`, `python3 docs/_replay.py kopp1920
 - [x] key-rebuild: verified mechanical replay (`replay.py`, `docs/_replay.py kopp1920no796 --check`) and fixed-order permutation control (`control.py`); column-by-column refinement remains `workable`.
 - [x] retry: re-checked overstruck groups and alignment edits on CAW-WBH I.301.8.660 part 1, PDF p. 25-26; remaining open spans marked `workable` and status set to `decoded, not read`.
 - [ ] physical: archival Moscow/Berlin file copy not consulted (`workable` stream and column-order checks take priority).
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- ww1ciphers m/15164: https://www.ww1ciphers.com/m/15164 (Groups read: site 0 of 181 (first reading in site commit ); Cyphersolver: CS 22.9% of words). Credit asked: Andrew Beling (key 05, 12 Dec 2026); Feng-Yi Wang (first partial reading, 19 Dec 2026); George Lasry (extended reading, Dec 2026)

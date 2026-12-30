@@ -4127,7 +4127,7 @@
     "attack": "ciphertext-only",
     "prior_solution": {
       "exists": "unknown",
-      "where": "No matching continuous text identified in printed editions. For no. 424, an earlier or simultaneous proposed partial reading by George Lasry dated 27 December 2026 on ww1ciphers.com was found during prior-art checking after our reading was completed and was not used (credited under prior solution). Nos. 208 (dated December 2026), 198, 379 and the repeat of 17 June (dated 27 December 2026) also have readings by George Lasry there, seen on 28 December 2026 after ours were finished and not used; which came first is not known. British HW 12, US RG 457 NR 1894 and Soviet office files in AVP RF and RGASPI remain unchecked at document level. See PRIOR_ART.md.",
+      "where": "No matching continuous text identified in printed editions. For no. 424, an earlier partial reading by George Lasry dated 27 December 2026 on ww1ciphers.com was found during prior-art checking after our reading was completed and was not used (credited under prior solution). Nos. 208 (dated December 2026), 198, 379 and the repeat of 17 June (dated 27 December 2026) also have readings by George Lasry there, seen on 28 December 2026 after ours were finished and not used; which came first is not known. British HW 12, US RG 457 NR 1894 and Soviet office files in AVP RF and RGASPI remain unchecked at document level. See PRIOR_ART.md.",
       "used": false
     },
     "inputs": [
@@ -4395,6 +4395,18 @@
       ],
       "what": "No. 526: column order 026 (width 29) recovered with the unchanged key.tsv. A search on the digits where the two Polish copies agree places 22 columns (three independent starts agree; score 0.5127 against at most 0.0895 in 200 same-effort searches on shuffled texts). Two more columns are placed by words that run across the lost passage. Five columns hold only lost digits and stay undetermined (Google Gemini 4 Neon; internal review by Google Gemini 4 Carbon). Decoded, not read; not counted.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): our commits 94f3ce210e (no. 424, 28 Dec 01:09 -0600) and 820e9146c9 (nos. 198, 379, 208, 0437, 28 Dec 23:24 -0600) come after his ww1ciphers commits of 27 Dec; the \"which came first is not known\" notes replaced.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -4469,7 +4481,7 @@
         "covers": "no. 424",
         "date": "2026-12-27",
         "source": "https://www.ww1ciphers.com/message/nara-rg59-m316-r42-0958-1-unidentified",
-        "note": "Earlier or simultaneous proposed partial reading of no. 424 dated 27 December 2026 on ww1ciphers.com, found during prior-art checking after our reading was completed and not used."
+        "note": "Reading on ww1ciphers.com, first there in site commit f17e5c9eb, 27 Dec 2026 09:30 UTC (as George Lasry gives it), before our reading (commit 94f3ce210e, 28 Dec 2026 01:09 -0600). Seen here on 28 December 2026 after our reading was finished, and not used. Order settled from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
       },
       {
         "who": "oranchak",
@@ -4501,7 +4513,7 @@
         "covers": "no. 198",
         "date": "2026-12-27",
         "source": "https://www.ww1ciphers.com/m/9479",
-        "note": "Reading on ww1ciphers.com, seen on 28 December 2026 after our reading was finished and not used; which came first is not known."
+        "note": "Reading on ww1ciphers.com, first there in site commit da5b292cc, 27 Dec 2026 10:37 UTC (as George Lasry gives it), before our reading (commit 820e9146c9, 28 Dec 2026 23:24 -0600). Seen here on 28 December 2026 after our reading was finished, and not used. Order settled from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
       },
       {
         "who": "lasry",
@@ -4509,7 +4521,7 @@
         "covers": "no. 379",
         "date": "2026-12-27",
         "source": "https://www.ww1ciphers.com/m/9500",
-        "note": "Reading on ww1ciphers.com, seen on 28 December 2026 after our reading was finished and not used; which came first is not known."
+        "note": "Reading on ww1ciphers.com, first there in site commit f17e5c9eb, 27 Dec 2026 09:30 UTC (as George Lasry gives it), before our reading (commit 820e9146c9, 28 Dec 2026 23:24 -0600). Seen here on 28 December 2026 after our reading was finished, and not used. Order settled from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
       },
       {
         "who": "lasry",
@@ -4517,15 +4529,23 @@
         "covers": "the repeat of 17 June 1921 (sheet 0437)",
         "date": "2026-12-27",
         "source": "https://www.ww1ciphers.com/m/9601",
-        "note": "Reading on ww1ciphers.com, seen on 28 December 2026 after our reading was finished and not used; which came first is not known."
+        "note": "Reading on ww1ciphers.com, first there in site commit f17e5c9eb, 27 Dec 2026 09:30 UTC (as George Lasry gives it), before our reading (commit 820e9146c9, 28 Dec 2026 23:24 -0600). Seen here on 28 December 2026 after our reading was finished, and not used. Order settled from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
       },
       {
         "who": "lasry",
         "role": "prior solution",
         "covers": "no. 208",
-        "date": "2026-12",
+        "date": "2026-12-27",
         "source": "https://www.ww1ciphers.com/m/9499",
-        "note": "Reading on ww1ciphers.com, seen on 28 December 2026 after our reading was finished and not used; which came first is not known. The page gives the month only."
+        "note": "Reading on ww1ciphers.com, first there in site commit 32c07802e, 27 Dec 2026 12:23 UTC (as George Lasry gives it), before our reading (commit 820e9146c9, 28 Dec 2026 23:24 -0600). Seen here on 28 December 2026 after our reading was finished, and not used. Order settled from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/15301",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): ww1ciphers m/15301 (https://www.ww1ciphers.com/m/15301); NARA, RG 59, M316, roll 41, frame 0873, April 16, 1921 (https://www.ww1ciphers.com/m/9349). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
       }
     ],
     "texts": [
@@ -7665,7 +7685,13 @@
       {
         "doc": "247",
         "label": "No. 247 · 18 April 1921 · catalogue 669, 9093",
-        "reading_review": {"grade": "B", "by": "PR review of #4941 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Clear Russian on both dispatches; the two service lines at the end and the names fit the traffic. replay.py gives 57 of 63 words with the table and a published order unchanged. The scan was not compared by this reviewer."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4941 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Clear Russian on both dispatches; the two service lines at the end and the names fit the traffic. replay.py gives 57 of 63 words with the table and a published order unchanged. The scan was not compared by this reviewer."
+        },
         "language": "ru",
         "state": "read in part",
         "transcription": "texts/247/cipher.txt",
@@ -7685,7 +7711,13 @@
       {
         "doc": "198",
         "label": "No. 198 · 13 May 1921 · catalogue 669",
-        "reading_review": {"grade": "B", "by": "PR review of #4941 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "One plain request for passports with visas for Slivkin; 13 of 16 words. The verb is a one-figure repair. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4941 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "One plain request for passports with visas for Slivkin; 13 of 16 words. The verb is a one-figure repair. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."
+        },
         "language": "ru",
         "state": "read in part",
         "transcription": "texts/198/cipher.txt",
@@ -7705,7 +7737,13 @@
       {
         "doc": "379",
         "label": "No. 379 · 14 May 1921 · catalogue 669",
-        "reading_review": {"grade": "B", "by": "PR review of #4941 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "One sentence about a correspondent who wishes to travel to Russia; 13 of 22 words. The persons she refers to are partly guesses. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4941 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "One sentence about a correspondent who wishes to travel to Russia; 13 of 22 words. The persons she refers to are partly guesses. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."
+        },
         "language": "ru",
         "state": "read in part",
         "transcription": "texts/379/cipher.txt",
@@ -7725,7 +7763,13 @@
       {
         "doc": "208",
         "label": "No. 208 · 17 May 1921 · catalogue 669",
-        "reading_review": {"grade": "B", "by": "PR review of #4941 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected Russian on secret mail held by customs; 42 of 55 words. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4941 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Connected Russian on secret mail held by customs; 42 of 55 words. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."
+        },
         "language": "ru",
         "state": "read in part",
         "transcription": "texts/208/cipher.txt",
@@ -7745,7 +7789,13 @@
       {
         "doc": "0437",
         "label": "17 June 1921 repeat (number absent) · catalogue 669",
-        "reading_review": {"grade": "B", "by": "PR review of #4941 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "One short sentence; 10 of 12 words. The name that matters is lost. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4941 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "One short sentence; 10 of 12 words. The name that matters is lost. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."
+        },
         "language": "ru",
         "state": "read in part",
         "transcription": "texts/0437/cipher.txt",
@@ -7765,7 +7815,13 @@
       {
         "doc": "561",
         "label": "No. 561 · 23 June 1921 · uncatalogued CAW-WBH intercept",
-        "reading_review": {"grade": "B", "by": "PR review of #4941 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Connected Russian on the candidate for the German post in Moscow; 53 of 66 words. All groups of the telegram on 660/5 p. 71 were compared with the scan and agree; the sheet heads it 5601, and no. 590 names it as 561."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4941 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Connected Russian on the candidate for the German post in Moscow; 53 of 66 words. All groups of the telegram on 660/5 p. 71 were compared with the scan and agree; the sheet heads it 5601, and no. 590 names it as 561."
+        },
         "language": "ru",
         "state": "read in part",
         "transcription": "texts/561/cipher.txt",

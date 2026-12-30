@@ -69,7 +69,7 @@
    "exists": "online",
    "found": "before attempt",
    "used": false,
-   "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 Dec 2026): complete order 020 (swet_open/new_orders.tsv), transcript (transcripts/9214.txt), literal output without word division (results/summary.json) and English summary. Known to the contributor before the work; the contributor's text said that order and literal text were not published. used = false rests on the contributor alone."
+   "where": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen (David Oranchak, 21 Dec 2026): complete order 020 (swet_open/new_orders.tsv), transcript (transcripts/9214.txt), literal output without word division (results/summary.json) and English summary. Known to the contributor before the work; the contributor's text said that order and literal text were not published. used = false rests on the contributor alone. George Lasry's word-divided reading of the American copy of no. 400 was on ww1ciphers.com (https://www.ww1ciphers.com/m/9520) on 27 December 2026 (site commit 32c07802e, 27 Dec 2026 12:23 UTC), before our pull request 4548, opened 27 Dec 2026 22:43 UTC; it was not used here."
   },
   "inputs": [
    "images",
@@ -123,6 +123,12 @@
     "key matching",
     "statistical test"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): our pull request 4548, opened 27 Dec 2026 22:43 UTC confirmed with gh; his ww1ciphers reading (32c07802e, 27 Dec 2026 12:23 UTC) came first; credited as prior solution, first_break set to false.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -132,7 +138,9 @@
   "method": "read with known key",
   "method_basis": "Order 020 (29 columns) was published complete by David Oranchak on 21 Dec 2026 (swet_open/new_orders.tsv) and is the same in every column; letter table of targets/swet1921 unchanged. The contributor reports finding the order again from the ciphertext, which the files do not show.",
   "key_file": "key.json",
-  "contribution": ["transcription"],
+  "contribution": [
+   "transcription"
+  ],
   "provenance": "contributed",
   "fraction_read": 0.719,
   "fraction_read_method": "measured",
@@ -179,6 +187,13 @@
     "role": "solution",
     "date": "2026-12-27",
     "note": "independent ciphertext-only recovery of 29-column Order 020, scan-direct audit of pp. 85-87, counter-proved alignment, Russian reading, English translation, zero-leakage controls, and blind confirmations on D=4 #6672 and #9069, with Antigravity (Gemini Neon)"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://www.ww1ciphers.com/m/9520",
+    "note": "Word-divided reading of the American copy of no. 400 on the WWI Cipher Repository (ww1ciphers.com), site commit 32c07802e, 27 Dec 2026 12:23 UTC as George Lasry gives it, before our pull request 4548, opened 27 Dec 2026 22:43 UTC. Not used in our reading. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    }
   ],
   "texts": [

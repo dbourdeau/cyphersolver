@@ -135,10 +135,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "found": "after reading",
    "used": false,
-   "where": "Catalogues #12682 and #12684 are listed as undeciphered on ww1ciphers.com and never appeared on David Oranchak's Dec 21, 2026 blog page; Polish sibling #6622 is explicitly marked 'not read' on Oranchak's Dec 21 page. Order 021 is absent from targets/swet1921/pool.tsv and targets/swet1921_latin/orders.tsv. All columns of order 021 are in David Oranchak's new_orders.tsv of the same day (from catalogue 9154)."
+   "where": "Catalogues #12682 and #12684 are listed as undeciphered on ww1ciphers.com and never appeared on David Oranchak's Dec 21, 2026 blog page; Polish sibling #6622 is explicitly marked 'not read' on Oranchak's Dec 21 page. Order 021 is absent from targets/swet1921/pool.tsv and targets/swet1921_latin/orders.tsv. All columns of order 021 are in David Oranchak's new_orders.tsv of the same day (from catalogue 9154). George Lasry's partial reading of no. 315 (his estimate: 97 of 173 groups) was on ww1ciphers.com (https://www.ww1ciphers.com/m/9465) on 27 December 2026 (site commit 545fb9430, 27 Dec 2026 10:16 UTC), before our pull request 4528, opened 27 Dec 2026 22:10 UTC; it was not used here."
   },
   "inputs": [
    "images",
@@ -191,14 +191,20 @@
    "technique": [
     "key matching"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): our pull request 4528, opened 27 Dec 2026 22:10 UTC confirmed with gh; his ww1ciphers reading (545fb9430, 27 Dec 2026 10:16 UTC) came first; credited as prior solution, first_break set to false.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "recovered",
-  "first_break": true,
+  "first_break": false,
   "method": "read with known key",
-  "method_basis": "The letter table of targets/swet1921 and order 021, published by David Oranchak on 21 December 2026 (from catalogue 9154), both applied without a change. The contributor reports finding the order again from catalogue 9154. First reading of this message.",
+  "method_basis": "The letter table of targets/swet1921 and order 021, published by David Oranchak on 21 December 2026 (from catalogue 9154), both applied without a change. The contributor reports finding the order again from catalogue 9154. First reading on this site; George Lasry's reading on ww1ciphers.com came earlier the same day.",
   "key_file": "key.json",
   "contribution": [
    "transcription",
@@ -254,7 +260,14 @@
     "who": "joaocpst-code",
     "role": "solution",
     "date": "2026-12-27",
-    "note": "first-ever decipherment of #12682, #12684, and #6622, scan-direct verification on NARA M316-042-0615/0616, structural counter/data-group resolution, Russian reading, English translation, and zero-leakage controls, with Antigravity (Gemini Neon)"
+    "note": "decipherment on Cyphersolver (the first reading on this site; George Lasry's partial reading on ww1ciphers.com came earlier the same day) of #12682, #12684, and #6622, scan-direct verification on NARA M316-042-0615/0616, structural counter/data-group resolution, Russian reading, English translation, and zero-leakage controls, with Antigravity (Gemini Neon)"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://www.ww1ciphers.com/m/9465",
+    "note": "Partial reading of no. 315 (his estimate: 97 of 173 groups) on the WWI Cipher Repository (ww1ciphers.com), site commit 545fb9430, 27 Dec 2026 10:16 UTC as George Lasry gives it, before our pull request 4528, opened 27 Dec 2026 22:10 UTC. Not used in our reading. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    }
   ],
   "texts": [

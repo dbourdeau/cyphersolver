@@ -172,3 +172,10 @@ refiero"), and that the key has internal order. Three cells (ll, v, x) were set 
 one place each. Strict share by the README rule: 59 of 61 coded words (96.7%; the repaired word and the open word count as not
 read), over 95%, so the class stays read; key recovered from ciphertext-only. The identification of the writer as Pablo
 González is the contributor's inference (the papers, the letterhead and a letter of Murguía), not a name on the sheet.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- CEHM, LXVIII-1.2.56.1, 27 January 1913: https://www.ww1ciphers.com/m/3458 (Groups read: site 6 of 6; Cyphersolver 0). Credit asked: Modern decryption by George Lasry, December 2026
+- CEHM, LXVIII-1.2.75.1, 28 February 1913: https://www.ww1ciphers.com/m/3459 (Groups read: site 25 of 25; Cyphersolver 0). Credit asked: Modern decryption by George Lasry, December 2026

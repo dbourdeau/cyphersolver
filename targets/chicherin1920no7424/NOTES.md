@@ -52,3 +52,10 @@ Counting rule as in kopp1920no745: a word counts only when the key output gives 
 ## Credit
 
 Bryce Adams with Antigravity (Gemini): transcription, key 02, reading and translation (issue #4804, CC BY 4.0); re-reading of 6886 on the scan (issue #4933, CC BY 4.0). Daniel Bourdeau: catalogue 6886 and 6716.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- ww1ciphers m/15628: https://www.ww1ciphers.com/m/15628 (Groups read: site 150 of 171 (first reading in site commit 2ddd194d3 2026-12-29 15:31:11 ); Cyphersolver: CS 74/116 words (64%)). Credit asked: Bryce Adams (key 02 and first reading, 28 Dec 2026); George Lasry (extended reading, 29 Dec 2026)
+- ww1ciphers m/15629: https://www.ww1ciphers.com/m/15629 (Groups read: site 0 of 78 (first reading in site commit ); Cyphersolver: CS 10/35 words, "decoded, not read"). Credit asked: Bryce Adams (key 02, 28 Dec 2026); George Lasry (first reading, Dec 2026)

@@ -61,3 +61,9 @@ None found: the catalogue entry had no match to a table. The contributor searche
 ## Credit
 
 Tarruck Wheeler (Tarrucks), with Claude (Anthropic), issue #3973, CC BY 4.0: transcription and match of the key. Table: Craig Vander Galien, `targets/kwadrat1921`, from the work of the Polish cipher bureau of 1921. No person has checked the figures, and the review did not compare them with the scan.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- CAW-WBH, I.301.8.664/3, p. 109, 19 November 1921: https://www.ww1ciphers.com/m/2926 (Groups read: site 36 of 41; Cyphersolver 0 read (letters decoded, not read)). Credit asked: Modern decryption by George Lasry, December 2026, after a decoding by Tarruck Wheeler (Cyphersolver, 25 December 2026) with the table of the key word КВАДРАТ of Craig Vander Galien

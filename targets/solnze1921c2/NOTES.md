@@ -132,3 +132,10 @@ Human review: Craig Vander Galien reviewed the earlier edition (S09–S18, W2, 0
 ## Write-up (15 Dec 2026)
 
 Page `docs/solnze1921c2.html` added. The images are crops of the NARA frames (US federal records); no CAW-WBH scan is reproduced, as its reuse terms are not known. The maintainer review added reading_review blocks to profile.json after the contributor sealed SHA256SUMS.txt, so replay.py stopped on profile.json. The digests for profile.json and NOTES.md were refreshed; no key, transcription or reading file changed. On 28 December 2026 `profile.json`, `NOTES.md` and `PRIOR_ART.md` were removed from `SHA256SUMS.txt` per repository policy so later maintainer review edits do not break `replay.py`.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 59, M316, roll 42, frame 0864, May 17, 1921 (ww1ciphers m9503): https://www.ww1ciphers.com/m/9503 (Groups read site/CS/total (estimate): 69/23/69). Credit asked: Craig Vander Galien and Daniel Bourdeau (Cyphersolver), with a reading by George Lasry, 27 December 2026
+- NARA, RG 59, M316, roll 42, frame 1261, May 31, 1921 (ww1ciphers m9560): https://www.ww1ciphers.com/m/9560 (Groups read site/CS/total (estimate): 81/51/81). Credit asked: Reading by George Lasry, 27 December 2026 using the SOLNZE material published by Craig Vander Galien and Daniel Bourdeau.
