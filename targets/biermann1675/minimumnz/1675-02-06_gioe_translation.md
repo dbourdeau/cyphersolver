@@ -5,7 +5,7 @@ the copybook. Translation by the contributor (issue #1293).
 
 Sir, since my last letter of the 30th of last month I have received your two packets of the 19th and 26th of the same
 month, whose reports have been read to His Majesty. The later one notes **the inclination at the court of England
-towards a great [?change] in affairs**, both **domestic and foreign**. This could only have very favourable effects if
+towards a great change in affairs**, both **domestic and foreign**. This could only have very favourable effects if
 the matter **had the outcome one would wish for**. But, as you judge very prudently, Sir, there is reason to fear that
 **these may be mere devices to flatter the people, given the necessity in which [?the King of England, 123] finds
 himself of convening a p{+a}rliament to obtain money** (the French has *o{+u}*, *p{+a}rlement*: a letter supplied and a

@@ -1,0 +1,247 @@
+{
+ "schema_version": 1,
+ "target": "gonzalez1919_colima",
+ "title": "General Pablo González, Tacubaya, to General Fernando Vizcaíno, Puebla, two telegrams in “Clave Colima”, 11 September 1919",
+ "documents": [
+  {
+   "id": "102 tomo 1 p. 113",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/102, tomo 1, PDF p. 113",
+   "date": "1919-09-11",
+   "year": 1919,
+   "country": "Mexico",
+   "route": "Tacubaya -> Puebla",
+   "places": {
+    "from": "Tacubaya",
+    "to": "Puebla"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found in the file by the contributor.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_102_1.pdf#page=113",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the sheet; it agrees. No person has checked it."
+   }
+  },
+  {
+   "id": "102 tomo 1 p. 114",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.5/102, tomo 1, PDF p. 114",
+   "date": "1919-09-11",
+   "year": 1919,
+   "country": "Mexico",
+   "route": "Tacubaya -> Puebla",
+   "places": {
+    "from": "Tacubaya",
+    "to": "Puebla"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found in the file by the contributor.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_5_102_1.pdf#page=114",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the sheet; it agrees. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "Two-digit numbers for letters and syllables. The first figure picks the row, the last figure the column: three rows of letters in alphabetical order (a to i, j to r, s to z) and two rows of syllables (in, pro, re, tra, ia, ado, de).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Bernardo Montalvo lists both telegrams as not read. None found in the project or on the web (short search); print not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Contributor: a program tried orders of the ten last figures and ways to share out the first figures, scored with a Spanish four-letter model; the sense then showed two rows of syllables.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 18 of 20 cipher words straight from the key, 0 more from the clear copies, 2 not settled. By the contributor, a search over tables of this type gives -346.7 for the table (Spanish four-letter model); the next best table has -382.7, and the best of 30 shuffled copies of the numbers -386.5.",
+   "result": "worked"
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 94 tokens, 38 types, es-modern order 4: reading -2.504 per letter; random keys -4.824 (z 6.2); key annealed onto shuffled ciphertext best -2.238 (mean -2.363, z -1.7); annealer on the real text -2.299. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "es-modern", "file": "validation.tsv", "tokens": 94, "types": 38, "tokens_per_type": 2.47, "score": -2.504, "nulls": {"random keys": {"n": 200, "mean": -4.824, "sd": 0.371, "max": -3.88, "z": 6.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.363, "sd": 0.081, "max": -2.238, "z": -1.7, "p": 1.0}}, "power": -2.299, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.504; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.299"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "From the numbers alone; the type of table is known from the other keys of Pablo González of 1919.",
+  "key_file": "key.tsv",
+  "key_evidence": "From the numbers alone. The clear part of the second telegram, read by the contributor after the solution, says “fué capturado el llamado Coronel zapatista Lorenzo Gonzalez”: the name that the numbers had given.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["historical consistency"],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 18 of 20 cipher words; 18 straight from the key, 0 more from the clear copies, 2 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "montalvo",
+    "role": "new cipher",
+    "date": "2026-12-28",
+    "note": "Found both telegrams and published their numbers without a reading (N1555, N1556).",
+    "source": "https://doi.org/10.5281/zenodo.25734115"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "Key and readings from the numbers alone; own copy of the numbers. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5379"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5379"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "102 tomo 1 p. 113",
+    "label": "11 September 1919, González: the prisoners of Guajardo",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 11 September 1919, González: the prisoners of Guajardo",
+    "translation": "translation.md",
+    "summary": "General Guajardo has been ordered to proceed with all energy against the captured individuals.",
+    "cipher_words": 8,
+    "holes": 1,
+    "read_share": 0.875,
+    "floor_used": true,
+    "note": "7 of 8 cipher words straight from the key, 0 more from the clear copy of the time, 1 not settled. Read by the floor for short texts (at most two holes under 40 cipher words).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5379 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: the sheet; it agrees. No person has checked it."
+    }
+   },
+   {
+    "doc": "102 tomo 1 p. 114",
+    "label": "11 September 1919, González: the Zapatista colonel Lorenzo González",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 11 September 1919, González: the Zapatista colonel Lorenzo González",
+    "translation": "translation.md",
+    "summary": "General Tejada has been ordered to proceed with all energy against the captured Zapatista colonel Lorenzo González.",
+    "cipher_words": 12,
+    "holes": 1,
+    "read_share": 0.917,
+    "floor_used": true,
+    "note": "11 of 12 cipher words straight from the key, 0 more from the clear copy of the time, 1 not settled. Read by the floor for short texts (at most two holes under 40 cipher words).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5379 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: the sheet; it agrees. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "102 tomo 1 p. 113: 1 of 8 words not settled",
+    "blocker": "no-key-material",
+    "detail": "No clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value."
+   },
+   {
+    "item": "102 tomo 1 p. 114: 1 of 12 words not settled",
+    "blocker": "no-key-material",
+    "detail": "No clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value."
+   }
+  ]
+ }
+}

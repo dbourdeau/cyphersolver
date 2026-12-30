@@ -1,0 +1,11 @@
+wellington1922b, rule fixed 30 Dec 2026 before the alignment
+Known beforehand: NOTES.md, profile.json, the marked word division and the three transcribers' READMEs. They already quote many slip words (Mendo[z|za], Ba[ri|vi]los, Castilla/Castillo, Mollán, Seavell, One[cá|sí]mo, policiacos/policiaco, Barrios), so this is not blind. The slip files of T1, T2 and settle had not been opened.
+1. Holes: HOLES.tsv, 33 places (4 in 624.1, 2 in 647.1, 27 in 657.2), taken by script from marked_*.txt.
+2. The slips count only if they are filed with the same letter and give its words in its order. What is not known of their writer and date is said.
+3. A hole is filled only if, in BOTH blind copies of the slip (T1, T2), the slip has a word at that place, with the neighbouring words aligned on both sides: words of the same group, or, at the edge of a group, the clear words of the letter or the last/first word of the group before/after. For a name alone in a red run, the neighbours are the names of the run before and after in the list, or the words round it on the slip.
+4. The slip word must be the word meant by the cipher letters: it agrees with the signs that have a value, but for typing faults (one or two letters wrong, left out, added or changed round). If the key output is itself another word or name, or another form of the word, the hole stays. If the slip word is itself no word or known name, the hole stays.
+5. A slip word marked doubtful in T1 or T2, or not the same in T1 and T2, leaves the hole, except for accents, capitals and line-end hyphens. The settled copy (settle/) is shown but cannot fill a hole on which T1 and T2 differ.
+6. In any doubt the hole stays. Nothing is filled from sense.
+7. All words given as clean are compared with the slip too. A clean word against which the slip has another word is listed; it stays counted by the key if its letters are clear, and the count without it is given as well.
+8. Control: 20 clean words drawn with random.Random(20261230).sample from the list of clean words (624.1, 647.1, 657.2, in order). Same word on the slip, accents and capitals apart? Result given whatever it is.
+9. Two counts per letter: key alone; key or period clear. If a letter reaches 95 percent with fewer than two words to spare, this is said.

@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "gazo1461",
+ "title": "An unnamed envoy to the Duke of Milan in Antonio Gazo's cipher, Milan State Archives, Carteggio Visconteo-Sforzesco cart. 1597 no. 151 (DECODE R5451)",
+ "documents": [
+  {
+   "id": "R5451",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 151, pencil 146 (DECODE R5451; catalogue 2405 in part)",
+   "date": "no date; after March 1466 and probably before August 1474 (inferred); key of 13 January 1461",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "unnamed envoy -> the Duke of Milan",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 397,
+    "distinct": 52,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5451 image, read by Mikael Hammarlind with Claude (issue #5439); his rows copied unchanged",
+    "image_quality": "unknown",
+    "notes": "397 cipher signs, clear words left out. The contributor quotes a second AI agent's check of 74 signs against the image. The maintainers did not see the image; no second transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic alphabet (one to four signs a letter) with signs for words and names, from the register of keys of the Milan chancery.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 52,
+  "diacritics": {
+   "used": true,
+   "note": "bars, rings and dots tell signs apart"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "names",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "Cremona, Biblioteca Statale, ms. Albertoni 97 (DECODE R2853, image P125, right page), 13 January 1461"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor (this repository, Zenodo, a published key list) or in the vetting of catalogue 2405. Printed Sforza correspondence not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind directed the work and posted it; the model copied the signs and read the letter. No person is known to have checked the text.",
+  "tools": [
+   "simulated annealing solver of the contributor (not in the repository)",
+   "replay.py"
+  ],
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Contributor: cipher rows copied from the DECODE image before any key was tried; eight signs corrected later on the enlarged image with the text known.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Contributor: homophonic solver with an Italian five-letter model, the same text in 9 of 24 runs; 375 of 397 signs had their final value, the others came from the sense and the clear words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: the same signs in shuffled order gave no text (best score -1547 against -1309).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "what": "Contributor: the note under the letter names Antonio Gazo and 13 January 1461; the sheet was then found in Albertoni 97 (DECODE R2853, P125 right). It agrees with the letter values and gave the word and name signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review (AI agent): key.tsv on the sign list gives the printed decryption in all 17 rows; 90 of 93 cipher words exact, three corrected words are holes. Images not seen, solver not run.",
+   "result": "worked"
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 397 tokens, 52 types, it-cinquecento order 4: reading -2.25 per letter; random keys -4.716 (z 8.3); key annealed onto shuffled ciphertext best -2.842 (mean -2.905, z 19.7); annealer on the real text -2.506. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 397, "types": 52, "tokens_per_type": 7.63, "score": -2.25, "nulls": {"random keys": {"n": 200, "mean": -4.716, "sd": 0.297, "max": -4.025, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.905, "sd": 0.033, "max": -2.842, "z": 19.7, "p": 0.1429}}, "power": -2.506, "verdict": "pass", "notes": "claimed per-occurrence score -2.25; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.506"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "By the contributor, the letter values came from a solver on the ciphertext and from the clear words around it. The key sheet was found afterwards; it confirms them and gave the word and name signs.",
+  "key_file": "key.tsv",
+  "key_evidence": "The note under the letter and the key sheet carry the same name and day (Gazo, 13 January 1461). The letter values agree with the sheet, by the contributor; five signs are only similar.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["key confirms", "statistical test"],
+  "fraction_read": 0.9677,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py: 93 cipher words, 90 straight from the key, three corrected.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "sign list, key, match with the key sheet, reading and translation, with Claude (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5439",
+    "published": true
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key register of the Milanese ducal chancery, Cremona, Biblioteca Statale, ms. Albertoni 97 (key with Antonio Gazo, 13 January 1461)"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "images of the letter (DECODE record 5451, Milan State Archives) and of Albertoni 97 (record 2853), published by the DECODE project (Beata Megyesi and the DECODE team)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R5451",
+    "label": "R5451, to the Duke of Milan: the army goes by Offida",
+    "state": "read",
+    "language": "it",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "summary": "King Ferrante presses the duke to join the Count of Urbino with the whole army; it will march inland by Offida.",
+    "cipher_words": 93,
+    "holes": 3,
+    "read_share": 0.9677,
+    "clear_markup": "{}",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5439 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Connected Italian; clear and cipher words run into each other in every row. The first cipher words (so io al present a squadre) and et lui mete stay open in sense."
+    }
+   }
+  ],
+  "notes": "No image in the repository: DECODE needs a login.",
+  "gaps": [
+   {
+    "item": "three words with a slip of the writer (slgniore, einquanta, matriae)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "sense of so io al present a squadre, et lui mete, Maneri, ad oto",
+    "blocker": "too-short"
+   }
+  ]
+ }
+}

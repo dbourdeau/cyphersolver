@@ -1,0 +1,22 @@
+{
+ "system": "SWET (two-digit table, then columnar transposition)",
+ "table": "targets/swet1921/key.tsv, unchanged",
+ "order_code": "086",
+ "order_source": "targets/swet1921/pool.tsv (order bank of Craig Vander Galien)",
+ "width": 19,
+ "wire_block_to_grid_col_zero_based": [1, 12, 15, 6, 9, 8, 14, 18, 2, 10, 17, 3, 4, 5, 7, 11, 16, 0, 13],
+ "indicators": {
+  "order": ["086", "086"],
+  "length": ["356", "356"]
+ },
+ "framing": {
+  "opener_group_index": 0,
+  "counter_group_indices": [25, 51],
+  "struck_group_indices": [],
+  "early_indicator_groups": 10,
+  "early_indicator_digit": "third digit of each",
+  "late_indicator_body_groups_from_end": [-3, -2],
+  "terminal_fill": 4,
+  "payload_digits": 356
+ }
+}

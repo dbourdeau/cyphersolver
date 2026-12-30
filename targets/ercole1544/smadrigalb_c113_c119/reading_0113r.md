@@ -1,0 +1,11 @@
+# Catalogue 1554, letter 1 (c. 113r): Italian reading
+
+An unmarked word is exactly what the key gives for the signs. `word°` is an editorial repair, listed in [`editorial_0113r.md`](editorial_0113r.md). `[?word]` is a proposed value or contextual restoration, counted as a hole. `[code]` or `[...]` is open or unread. Made by `build.py`; do not edit by hand.
+
+IT[A01-A02]: [29] Copia di avisi della duchessa di Castro al conte di Pitigliano suo fratello di sette di novembre.
+
+IT[A03-A17]: Di novo la pratica di mia figliuola è rinovata per il duca d'Orliens, et [?S.S.ta] è disposta a lasciar Parma et Piasenza [...] che diano ricompensa alla Sede Apostolica; et sopra di ciò il Papa ha dimandato Siena, Tagliacozzo et San Germano° nel regno, il che non era dispiacciuto° a chi n'haveva parlato con [?S.S.ta] a nome del [?Re di Franza]. Et perché il Papa è stato° malcontento del Imperatore per le cose d'Ottavio et altre che tra loro sono occorse°, vuole voluntieri attendercci, non ostante° che l'imperiali gli habbino offerto lo Stato di Milano per due millioni d'oro, tenendo l'imperatore le fortezze in mano per certo tempo: cosa che non piace al Papa considerando la sua età. Et quando lo Imperatore lo volesse dar libero, voluntieri lo piglieria et pagheria; et quando questo non piaccia a [?S.S.ta], ancor di più° offerono l'Aquila, Tagliacozzo et certi luoghi del regno, et [...] [...] pur che [?S.S.ta] dia denari et se declari. Il duca d'Orbino et Piombino non stanno ben, et [?ciò facendo] questo [?S.S.ta] haverà Siena.
+
+IT[A18-A18]: Avisi° di Francia di ventiquattro di novembre.
+
+IT[A19-A27]: Pier Strozzi viene di là senza commissione alcuna, et poco amato da soi et da altri per haver loro usati di strani modi, et [...] è stato° malcontento per non haver potuto haver l'ordine. Qui non è governo, et pochi che vaglino et sappino. Il [?Re di Franza] non ha laudato che il [L^3] dia la sua primogenita al figliuolo del [?Imperatore] per rispetto de li [...] che il Papa habbi l'altra [...] la presentia° del Imperatore, et sa che costoro non possono attender alle cose de Italia, delle quali alquanto più parlano credendo che il Papa sia appoggiato di qua; il che se sarà, sarà solo per lasciar Siena alli soi.

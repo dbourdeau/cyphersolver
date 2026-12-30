@@ -624,6 +624,12 @@
    "kind": "reading",
    "what": "Review decoded the transcription with key_v5 and our own script and counted 1118 of 1194 words without a change; looked at the second copy of the card and at scans 164-168: of the 12 disputed figures ten are right for the author, one is wrong (429) and one is a null either way.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Second look by the author at scans 165-168 (issue #5193): three words lose their brackets because the groups give them, three struck-out words leave the count, oddalać for oddalą; recount 1119 of 1191 words. The scans were not opened again in review.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -637,7 +643,7 @@
     "records": "scans ~160-284",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "No 5 and No 6 of 1772 as whole letters with key_v5: 1118 of 1194 words (issue #5193); the other letters are not read; 1 of 6 held-out letters had passed the blind test"
+    "basis": "No 5 and No 6 of 1772 as whole letters with key_v5: 1119 of 1191 words (issue #5193); the other letters are not read; 1 of 6 held-out letters had passed the blind test"
    },
    {
     "label": "Polish series 1774",
@@ -660,9 +666,9 @@
    "key extended or corrected",
    "key recovered"
   ],
-  "fraction_read_source": "No 5 666/714, No 6 452/480 (docs/_replay.py, reading/word_table_no*.tsv), s70R 302/385 (machine lower limit): 1420/1579. This is the share of the three texts that are read in part, not of the book of 323 scans.",
+  "fraction_read_source": "No 5 666/711, No 6 453/480 (docs/_replay.py, reading/word_table_no*.tsv), s70R 302/385 (machine lower limit): 1421/1576. This is the share of the three texts that are read in part, not of the book of 323 scans.",
   "fraction_read_unit": "words",
-  "fraction_read": 0.8993,
+  "fraction_read": 0.9016,
   "verification": [
    "statistical test"
   ],
@@ -726,9 +732,9 @@
     "translation": "reading/translation_no5.txt",
     "state": "read in part",
     "language": "pl",
-    "cipher_words": 714,
-    "holes": 48,
-    "read_share": 0.9328,
+    "cipher_words": 711,
+    "holes": 45,
+    "read_share": 0.9367,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5193 (AI agent, for the maintainers); not a person",
@@ -748,8 +754,8 @@
     "state": "read in part",
     "language": "pl",
     "cipher_words": 480,
-    "holes": 28,
-    "read_share": 0.9417,
+    "holes": 27,
+    "read_share": 0.9437,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #5193 (AI agent, for the maintainers); not a person",

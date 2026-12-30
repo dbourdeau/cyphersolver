@@ -179,3 +179,7 @@ George Lasry reads these messages further than this target does, or where it had
 
 - CEHM, LXVIII-1.2.56.1, 27 January 1913: https://www.ww1ciphers.com/m/3458 (Groups read: site 6 of 6; Cyphersolver 0). Credit asked: Modern decryption by George Lasry, December 2026
 - CEHM, LXVIII-1.2.75.1, 28 February 1913: https://www.ww1ciphers.com/m/3459 (Groups read: site 25 of 25; Cyphersolver 0). Credit asked: Modern decryption by George Lasry, December 2026
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His two messages (LXVIII-1.2.56.1, m/3458; LXVIII-1.2.75.1, m/3459) are not texts of this target: we have no transcription of them and no key for them, so nothing of his could be checked against our material and nothing is counted. His own values are consistent among themselves (49 numbers, one letter each; lasry_verification.md). fraction_read stays 0.967 (LXVIII-1.7.890.1). They could be counted after a transcription of ours from the CEHM scans.

@@ -168,6 +168,7 @@
    "solver/solve.py",
    "parallel/compare.py",
    "replay.py",
+   "recount.py",
    "docs/_validate.py"
   ],
   "models": [
@@ -175,7 +176,7 @@
    "Claude Opus 5.5"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -245,6 +246,15 @@
    ],
    "what": "The key as it stands at the foot of Brasser's letter of 12 January 1672 (3.01.17 inv. 1624, scan 2), under his signature and in the hand of the letter, found after the key was recovered: 'Ba-te-li-go-ru', consonants for vowels and vowels for consonants. It gives the five swaps of key.tsv.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: recounted dewitt (3 July 1672) under the PR #4889 clear-copy rule against the States General clerk's decipherment of the parallel 3 July report (parallel/decipherment_1672.txt; clear_words_2026-12-30.tsv, recount.py --check): 14 of 15 key-alone holes stand verbatim in place (dewitt 197 of 198 = 0.995, 1 hole: [?simpelijck] kept open because the States General copy has 'simpel'); pooled across all four letters 268 of 294 (0.912). Strict key-alone counts (183 of 198 on dewitt, 254 of 294 pooled) unchanged; May, June and February duplicate unchanged. Whether the parallel States General dispatch copy qualifies as a clear copy of the same message is left to the maintainers. No person has checked this recount.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -286,10 +296,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.864,
+  "fraction_read": 0.912,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "254 of 294 cipher words over the four letters by count_words.py (COUNTS.json): 3 July 183 of 198, May 28 of 40, June 28 of 39, duplicate of February 15 of 17; every word with a doubtful or corrected letter is a hole.",
+  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 268 of 294 cipher words (0.912) across the four letters, with 14 of 15 key-alone holes of dewitt (3 July 1672) verified in the States General clerk's decipherment of the parallel 3 July report (parallel/decipherment_1672.txt; clear_words_2026-12-30.tsv): dewitt 197 of 198 (0.995, 1 hole [?simpelijck], where the States General copy has 'simpel'), May 28 of 40, June 28 of 39, Feb duplicate 15 of 17. Strict key-alone count (count_words.py / COUNTS.json, unchanged): 254 of 294 (0.864; dewitt 183 of 198 = 0.924).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -299,19 +309,14 @@
   "key_evidence": "The solver gives the same key from the letters alone in 16 of 16 starts; 0.954 agreement with a second copy in another cipher, against at most 0.320 for 1,000 shuffled keys; De Witt's office's own decipherments of Brasser's other letters in this cipher use the same swaps. The key stands at the foot of Brasser's letter of 12 January 1672, under his signature and in the hand of the letter (3.01.17 inv. 1624, scan 2): 'Ba-te-li-go-ru'.",
   "gaps": [
    {
-    "item": "saecken (L02): one letter in the fold",
-    "blocker": "needs-physical-access",
-    "detail": "The letter runs into the binding on the archive's full image; the leaf itself or a new photograph of the opening would show it."
-   },
-   {
-    "item": "geven (R02), mogen (L03), simpelijck (R18) in the 3 July letter, and eight words in the added letters: a letter that could not be settled on the image (t or b, m or n, c or o, h or k)",
+    "item": "simpelijck (R18) in the 3 July letter: m or n could not be settled on the image, and the States General copy reads 'simpel'",
     "blocker": "illegible",
-    "detail": "The images are sharp; in this hand these letter pairs can share one shape. The second copy or the duplicates show what was meant; they are not counted."
+    "detail": "The image is sharp; in this hand m and n can share one shape, and the States General parallel copy has the shorter form 'simpel', so it stays open (1 hole on dewitt)."
    },
    {
-    "item": "Eleven words with a slip of the writer in the 3 July letter and fourteen in the added letters, with three May words the key gives but nobody can read",
+    "item": "Eight words with a doubtful letter and seventeen words with writer slips or unread May strings in the three added letters (may1672, june1672, feb1672dup)",
     "blocker": "no-key-material",
-    "detail": "The writer enciphered these letters wrongly or left them in clear; no source can change what he wrote. The register copy shows the intended words and is not counted."
+    "detail": "No transcribed clear copy is in this folder for the three added letters (the clear duplicate of June on scans 130-131 and the deciphered original of February on scans 26-30 are not transcribed here; May has no clear copy)."
    }
   ],
   "credits": [
@@ -351,12 +356,14 @@
     "transcription": "transcription_dewitt.txt",
     "decryption": "decryption_dewitt.txt",
     "reading": "reading_dewitt.md",
+    "contemporary": "parallel/decipherment_1672.txt",
     "translation": "translation_dewitt.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.924,
+    "read_share": 0.995,
     "cipher_words": 198,
-    "holes": 15,
+    "holes": 1,
+    "note": "197 of 198 (0.995, 1 hole: [?simpelijck], where the States General copy has 'simpel'): 183 of 198 (0.924) by key.tsv alone, plus 14 words verified in the States General clerk's decipherment of the parallel 3 July report (parallel/decipherment_1672.txt; clear_words_2026-12-30.tsv).",
     "summary": "Brasser reports that the Count of Waldeck offers to raise a corps in Germany at the States' cost in some prince's name, warns that in winter the enemy may break into Holland and attack the towns over the ice, and asks that his interests be remembered.",
     "clear_markup": "{}"
    },

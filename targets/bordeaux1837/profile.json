@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "bordeaux1837",
+ "title": "Letter in French from Bordeaux, 24 September 1837, for the Queen Regent of Spain (AHN, DIVERSOS-TITULOS_FAMILIAS,3388,LEG.88,Exp.1)",
+ "documents": [
+  {
+   "id": "1837-09-24",
+   "read": "read in part",
+   "shelfmark": "Madrid, Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3388,LEG.88,Exp.1, images 62-63 (PARES 1352752)",
+   "date": "24 September 1837",
+   "year": 1837,
+   "country": "France",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 865,
+    "distinct": 88,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352752",
+    "image_quality": "fair",
+    "notes": "By the contributor in the PARES viewer. The front is a second state, corrected with the reading begun; the copy of the back was not blind. Not compared with the photographs in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "25 letters (no j), four signs a letter: 75-99, 101-125, 551-575 in alphabetical order and the alphabet moved five places; an underlined i for i; a few word signs and punctuation signs.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 88,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "diacritics": {
+   "used": true
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The contributor made a short search and found nothing. Books and theses were not searched."
+  },
+  "attack": "known plaintext",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Carlos Ortega directed the work. No person has checked the readings.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "what": "A letter from Toulouse of 9 December 1837 in the same file (images 28-29) has the plain letters written above most of its cipher at the time. Put in order they show the runs 75-99 and 101-125 and the alphabet moved five places.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "The front of the Bordeaux letter gave the third run, 551-575, and the underlined i.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "By the contributor’s account the table was closed before the back was opened. On the back 368 of 381 signs have a value and the table scores -2.540 in pairs of letters against -3.925 for the best of 1,000 shuffled tables. The record was not checked here.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: the rule was applied to all signs by our own script. It gives 145 of 207 cipher words whole with no doubtful sign (70.0%), 163 (78.7%) with the doubtful signs accepted. On the Toulouse letter it gives 146 of the 158 letters written above at the time; the others are nine plain i signs and the spelling Reyna Cristina.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The first two runs of numbers and the moved alphabet come from the letters written at the time above a letter of 9 December 1837 in the same file; the third run and the underlined i come from the front of this letter.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.7005,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "145 of 207 cipher words (words.tsv, written by decode.py count).",
+  "verification": [
+   "key confirms"
+  ],
+  "key_evidence": "The letters written at the time above the Toulouse letter agree with the rule in 146 of 158 places.",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The key follows a rule fixed by a letter with its decipherment written above it."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5251",
+    "note": "Find, copy, key, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "44 words with a wrong, missing or unread letter (images 62 and 63)",
+    "blocker": "illegible",
+    "detail": "ink shows through from the other side, and the writer made slips; the contributor looked at both pages twice"
+   },
+   {
+    "item": "18 words that rest on a doubtful sign",
+    "blocker": "illegible",
+    "detail": "the sign is not clear in the photograph"
+   },
+   {
+    "item": "word signs 18, 28, 53 and 183",
+    "blocker": "open-codes",
+    "detail": "each stands once in this letter; 28 is probably Don Carlos, from the sense"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1837-09-24",
+    "label": "Bordeaux, 24 September 1837",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_words": 207,
+    "holes": 62,
+    "read_share": 0.7005,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5251 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences on the front; the middle of the back has gaps. 145 of 207 cipher words with no doubt. No person has checked it."
+    },
+    "summary": "The brother of the Queen Regent, the King of Naples, advises her once more to come to terms with her uncle and to carry out a plan of union that would keep a rank for her daughters."
+   }
+  ],
+  "first_break": true
+ }
+}

@@ -1,0 +1,21 @@
+trevino1878b, count with the decipherment of the time. Written 30 Dec 2026, BEFORE texts/contemporary_*.txt or verification/transcriptions/clair_* were opened for this count.
+Already known from NOTES.md, profile.json and key.tsv: the clerk's words at some holes (Charles, porque, salio, decir/decimetro, algunos left out, oprsahayala for Garza Ayala, auxilio without s). This is not a blind count.
+
+UNIT. The word in cipher of texts/reading_*.md. 9922-54 (text A, 104 words) and 9922-61 (text B, 49 words). The first sending 9922-51 is the same text as A and is not counted a second time.
+CLEAR. A: p. 53 (same sending); p. 50 (first sending, same text) as second witness. B: p. 60.
+
+HOLES, text A (8): A1 Guerrero 2981; A2 setenta 76 66 136 [128]; A3 hombres 3058; A4 salio 5066 15cs; A5 haga 203 113; A6 esfuerzo 230 216 241 13; A7 decirlo 1694 152; A8 porque 4705.
+HOLES, text B (7): B1 Charles 7626; B2 Garza 113 88 6; B3 proporcione 4934; B4 algunos 413; B5 fondos 2702; B6 se 78; B7 auxilios 280 17 193 110.
+
+CRITERION. A hole is filled only if all hold:
+1. the clear is a copy of the same message;
+2. the clear has a word at the place of the hole, and the neighbours before and after, given by the key or in clear on the cipher sheet, stand in the same order in the clear;
+3. the word of the clear is a real word that fits there, not a literal string the clerk did not understand;
+4. it does not contradict sure groups of the hole. A missing ending or a wrong number of the sender is no contradiction; a letter given by a sure group and absent from the clear is;
+5. text A: if p. 50 and p. 53 differ, p. 53 decides only when the clerk marked the word of p. 50 as not understood (underlined) or left it blank; otherwise the hole stays.
+A word the clerk left blank, left out or did not understand stays a hole. A word guessed from the sense stays a hole. In doubt the hole stays.
+The words given as sure next to each hole are read again; if the clear contradicts one, it is reported and becomes a hole if the key does not carry it.
+
+CONTROL. 20 words read by the key, drawn with Python random.Random(3012).sample from the counted words of A then B in order (holes left out); the clear must give the same word at the same place (accents, spelling and number of the time ignored but noted).
+
+BAR. 95 percent of the cipher words: A 99 of 104, B 47 of 49.

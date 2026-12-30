@@ -1,0 +1,72 @@
+# Official Cyphersolver word-level segmentation & strict audit for R5458 (Cluster 1, Held-Out sister letter)
+# Format: LINE | RAW_DECODE | NORMALIZED_READING | STATUS (SURE or HOLE) | NOTE
+L01	ee	[...]	HOLE	leading p p 9 (heri/è?)
+L01	euenoto	è	SURE	part 1 of è venuto
+L01	euenoto#2	venuto	SURE	part 2 of è venuto
+L01	qui	qui	SURE	
+L01	francesco	Francesco	SURE	
+L01	de	de	SURE	
+L01	oaldesturlu	[...]	HOLE	Valdesturlo? (2-letter mismatch V->o, o->u; strictly HOLE)
+L01	tromta	[...]	HOLE	trom[be]ta? (2 letters missing; strictly HOLE)
+L01	de	de	SURE	
+L01	bartolomeo	Bartolomeo	SURE	Bartolomeo Colleoni
+L02	cogeione	Cogione	SURE	Colleoni (Lombard Cogione; borderline extra e)
+L02	ttruuestito	[...]	HOLE	travestito? (doubled t + a->u; strictly HOLE)
+L02	erolto	[...]	HOLE	e molto? (m->r; strictly HOLE)
+L02	secreto	secreto	SURE	
+L02	et	et	SURE	
+L02	ha	ha	SURE	
+L02	dito	dito	SURE	detto
+L02	agartohomeo	a	SURE	part 1 of a Bartolomeo
+L02	agartohomeo#2	[...]	HOLE	Bartolomeo? (2-letter mismatch B->g, l->h; strictly HOLE)
+L03	da	da	SURE	
+L03	baiauaro	[...]	HOLE	place/person name (Val di Taro? Baiavaro?)
+L03	seo	[...]	HOLE	uncertain short word
+L03	comino	Comino	SURE	Comino
+L03	iouiubonato	[...]	HOLE	name (Giovanbonato?)
+L03	del	del	SURE	
+L03	[STAR]	[...]	HOLE	unresolved nomenclator
+L03	ed	ed	SURE	
+L03	a	ha	SURE	
+L03	portato	portato	SURE	
+L03	letere	letere	SURE	lettere
+L04	dela	dela	SURE	della
+L04	signoria	Signoria	SURE	
+L04	deuenecia	de	SURE	part 1 of de Venetia
+L04	deuenecia#2	Venecia	SURE	part 2 of de Venetia
+L04	ede	ed	SURE	part 1 of ed e
+L04	ede#2	e	SURE	part 2 of ed e
+L04	eso	esso	SURE	
+L04	tertolameo	[...]	HOLE	Bartolomeo? (3-letter mismatch; strictly HOLE)
+L04	el	el	SURE	il
+L04	qualil	[...]	HOLE	quali? (trailing l; strictly HOLE)
+L04	dice	dice	SURE	
+L05	rompara	rompere	SURE	
+L05	tuti	tuti	SURE	tutti
+L05	disecni	disegni	SURE	
+L05	di	di	SURE	
+L05	[CC]	[...]	HOLE	unresolved nomenclator
+L05	intendo	intendo	SURE	
+L05	ritornare	ritornare	SURE	
+L05	prerto	[...]	HOLE	per certo? (2-3 letters missing; strictly HOLE)
+L05	per	per	SURE	
+L06	uapdenuria	[...]	HOLE	Valdenura? (l->p + extra i; strictly HOLE)
+L06	seela	se	SURE	part 1 of se ella
+L06	seela#2	ella	SURE	part 2 of se ella
+L06	eosa	[...]	HOLE	fossa/cosa?
+L06	potra	potrà	SURE	
+L06	intendere	intendere	SURE	
+L06	tuto	tuto	SURE	tutto
+L06	qeeta	[...]	HOLE	questa? (u->e + missing s; strictly HOLE)
+L06	ede	è	SURE	part 1 of è de
+L06	ede#2	de	SURE	part 2 of è de
+L06	tren+tasei	trentasei	SURE	36 (wraps to L07)
+L07	anni	anni	SURE	
+L07	pico+lo	picolo	SURE	piccolo
+L07	et	et	SURE	
+L07	barnomo	[...]	HOLE	bon omo? Barnabo?
+L07	eu	[...]	HOLE	uncertain 2-letter word
+L07	cia	[...]	HOLE	sia? (s->c; 1-letter mismatch, strictly HOLE)
+L07	col	col	SURE	
+L07	nonte	[c]onte	HOLE	polyphonic c=n/c; strictly counted as HOLE
+L07	iacomo	Iacomo	SURE	Conte Jacopo Piccinino

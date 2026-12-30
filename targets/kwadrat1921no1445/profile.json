@@ -108,6 +108,15 @@
    "kind": "literature search",
    "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Checked George Lasry's reading of relay 1445 (ww1ciphers m/2926) pair by pair against transcription.txt with decode.py and key.tsv. All pairs he reads where our key has a value agree. Of 8 further pair values: 62 = 4 verified by the bureau's glosses (2 of 3), figure 43 = 9 by the sheet's clear date 19/11; 92 = е (выезжает) and 11 = ы (twice, one sensible place) plausible; 80 = о rejected (glosses give е and а, and neither place makes a word); 05 = в rests on his 533394 against our 533594. The output still does not make sentences: state decoded, not read, class not read.",
+   "result": "partial",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -155,7 +164,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/2926",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): CAW-WBH, I.301.8.664/3, p. 109, 19 November 1921 (https://www.ww1ciphers.com/m/2926). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): CAW-WBH, I.301.8.664/3, p. 109, 19 November 1921 (https://www.ww1ciphers.com/m/2926). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 (lasry_verification.tsv): of the 8 pairs where his values go beyond our key output, 2 are verified (62 = 4 with the bureau's glosses; figure 43 = 9 against the sheet's clear date 19/11); 92 е and 11 ы are plausible (one sensible place each); 80 о conflicts with the bureau's glosses (е, а) and 05 в rests on his reading 533394 of our 533594. The wire stays decoded, not read; nothing is counted."
    }
   ],
   "texts": [
@@ -176,7 +185,7 @@
    {
     "item": "Eleven pairs with no value (80, 11, 05, 07, 62, 70, 75, 92, 95) and the words around them",
     "blocker": "workable",
-    "detail": "The bureau's glosses on I.301.8.664/3 p. 140 and 664/4 pp. 9-13 (gloss_607_600.txt) give a likely value only for 62 (the figure 4)."
+    "detail": "The bureau's glosses on I.301.8.664/3 p. 140 and 664/4 pp. 9-13 (gloss_607_600.txt) give a likely value only for 62 (the figure 4). On 30 Dec 2026 George Lasry's 62 = 4 and 43 = 9 were verified (lasry_verification.tsv); 92 = е and 11 = ы remain one-place values."
    },
    {
     "item": "The beginning of the wire",

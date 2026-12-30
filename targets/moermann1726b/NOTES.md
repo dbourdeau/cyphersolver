@@ -1,6 +1,6 @@
 # Vienna, April 1726 (BayHStA, Gesandtschaft Wien 159, images 019-054): Bavarian drafts read in part with the key of `torring1726` and `moermann1726`
 
-Status: in progress; read in part. No page yet: this volume has now been searched for pages with words written above the numbers (`moermann1726c`), but the other volumes with this code were seen only in part. A key frozen before any image of this volume was opened passes on the draft of 6 April, on sheet 1 of the draft of 24 April and on the single pages: -2.290 on 944 pairs of neighbouring numbers (best of 200 shuffled keys -3.412), -2.213 on 128 (-3.268) and -2.369 on 74 (-3.174). Together they give 645 cipher words: 569 sure (0.882), 52 probable, 16 supplied, 8 open.
+Status: in progress; read in part. No page yet: this volume has now been searched for pages with words written above the numbers (`moermann1726c`), but the other volumes with this code were seen only in part. A key frozen before any image of this volume was opened passes on the draft of 6 April, on sheet 1 of the draft of 24 April and on the single pages: -2.290 on 944 pairs of neighbouring numbers (best of 200 shuffled keys -3.412), -2.213 on 128 (-3.268) and -2.369 on 74 (-3.174). Together they give 645 cipher words: 572 sure (0.886), 49 probable, 16 supplied, 8 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `torring1726` (PR #3991) and `moermann1726` (PR #3996), and through them on `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -73,15 +73,17 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| 6 April | 482 | 418 | 41 | 15 | 8 | 0.867 | 0.952 |
+| 6 April | 482 | 420 | 39 | 15 | 8 | 0.871 | 0.952 |
 | 13 April | 26 | 23 | 3 | 0 | 0 | 0.884 | 1.000 |
-| 24 April, sheet 1 | 73 | 69 | 4 | 0 | 0 | 0.945 | 1.000 |
+| 24 April, sheet 1 | 73 | 70 | 3 | 0 | 0 | 0.958 | 1.000 |
 | single pages | 64 | 59 | 4 | 1 | 0 | 0.921 | 0.984 |
-| together | 645 | 569 | 52 | 16 | 8 | 0.882 | 0.962 |
+| together | 645 | 572 | 49 | 16 | 8 | 0.886 | 0.962 |
 
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers. The reading of the single pages leaves out sentences without cipher; the transcription has them.
 
 **Counted again on 28 December 2026: 569 of 645 cipher words sure (0.882), before 568 (0.880).** 386 *Buol* has words of the time above it in Wien 156 (`moermann1725b`, grade B), so *Buol* leaves the braces. 72 is *ss*, not *s* (grade A: six places for, one against): *impossible* and *access* stay sure, *{unter}lassen* stays probable because of 1122. The table shows the new count; the first one stays in `verification/COMPTES.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
+
+**Counted again on 29 December 2026: 572 of 645 cipher words sure (0.886), before 569 (0.882).** One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). 102 is *z*, grade B. Three words leave the braces: *allianz* twice and *conferenz*. One more *conferenz* (6 April) is written with 83 and stays in braces. Sheet 1 of the draft of 24 April now has 70 of 73 words sure (0.958). It is the first sheet of a report that goes on in `moermann1726c`; its state is left to the reviewer. The first counts, the frozen key and the tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Prior work
 

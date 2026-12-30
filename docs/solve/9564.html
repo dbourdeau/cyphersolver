@@ -92,18 +92,20 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: Modern decryption by George Lasry, December 2026 (68 of 68 groups), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/15687; George Lasry's list of 30 Dec 2026, research/ww1ciphers_lasry_2026-12-30). Earlier: Numeric groups, sample run 50403 35932 93719. The typescript on folio 54 reports 92 groups, 22/1200, and gives the year in the address. A crease crosses the numeric body. The Russian month reference is inline with the groups. The close has 19/op and Lwów at 23:15. No decipherment of Lwów Kaspij radio 20, receipt no. 122 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Hunt of 23 Dec 2026, outside plaintext found, reading not entered (research/hunt_2026-12-23/wbh_y1/cribs.json): page I.301.8.632 part 8, PDF p. 53 (folio 1064), translation no. 1369, Sz. 164/2: Same sender, addressee, date and number: 9564 is Kaspij radio no. 122 of 22 January 1921 with a Nizhny dateline, Baku address and a close with 19/op; the translation is Nizhny Novgorod to Baku, 22/I/1921, Nr. 19/op .
-  Outcome so far: read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)
+  Outcome so far: read elsewhere: a contemporary decryption on record, Polish Cipher Bureau translation no. 1369 of 24 January 1921 (CAW-WBH I.301.8.632/8 p. 53); a modern reading by George Lasry (ww1ciphers.com/m/15687); decoded in part here (targets/kaspij1921no20)
   Check first: Consult I.301.8.665, part 1, PDF 115, no. 122. Check for attached readings. Confirm call signs and relay numbers against the station register. Compare other numeric traffic for a parallel decipherment.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1920/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1921no20/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kaspij1920/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kaspij1920/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kaspij1920/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+9564&amp;target=catalogue+9564
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,9 +164,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> Modern decryption by George Lasry, December 2026 (68 of 68 groups), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/15687; George Lasry's list of 30 Dec 2026, research/ww1ciphers_lasry_2026-12-30). Earlier: Numeric groups, sample run 50403 35932 93719. The typescript on folio 54 reports 92 groups, 22/1200, and gives the year in the address. A crease crosses the numeric body. The Russian month reference is inline with the groups. The close has 19/op and Lwów at 23:15. No decipherment of Lwów Kaspij radio 20, receipt no. 122 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Hunt of 23 Dec 2026, outside plaintext found, reading not entered (research/hunt_2026-12-23/wbh_y1/cribs.json): page I.301.8.632 part 8, PDF p. 53 (folio 1064), translation no. 1369, Sz. 164/2: Same sender, addressee, date and number: 9564 is Kaspij radio no. 122 of 22 January 1921 with a Nizhny dateline, Baku address and a close with 19/op; the translation is Nizhny Novgorod to Baku, 22/I/1921, Nr. 19/op .</p>
-<p><b>Outcome so far.</b> read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)</p>
+<p><b>Outcome so far.</b> read elsewhere: a contemporary decryption on record, Polish Cipher Bureau translation no. 1369 of 24 January 1921 (CAW-WBH I.301.8.632/8 p. 53); a modern reading by George Lasry (ww1ciphers.com/m/15687); decoded in part here (targets/kaspij1921no20)</p>
 <p><b>Check first.</b> Consult I.301.8.665, part 1, PDF 115, no. 122. Check for attached readings. Confirm call signs and relay numbers against the station register. Compare other numeric traffic for a parallel decipherment.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1920/NOTES.md" rel="noopener">targets/kaspij1920/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kaspij1920" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1921no20/NOTES.md" rel="noopener">targets/kaspij1921no20/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kaspij1921no20" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=864f471d"></script>
+<script src="catalogue-data.js?v=05b9f3ac"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

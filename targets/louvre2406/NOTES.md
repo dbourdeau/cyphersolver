@@ -1,10 +1,27 @@
 # Louvre N 2406, fragments A-D: writing in unknown signs on Coptic papyri
 
-Status: in progress (27 Dec 2026). Not deciphered. Transcribed twice and tested as a letter cipher without result. No write-up page yet.
+Status: in progress (30 Dec 2026). Key found by Tarruck Wheeler (issue #5354): Sahidic Coptic, decoded, not read. Needs a Coptologist and a photograph. No write-up page yet.
 
 Four small papyrus fragments with writing in unknown signs, on the backs of pieces of the correspondence of Pesynthios, bishop of Coptos (7th century), Louvre, then inventory no. 2406.
 Published by P. Pierret, "Sur quelques signes inconnus tracés sur des fragments de papyrus coptes du musée du Louvre", *Comptes rendus de l'Académie des Inscriptions* 15 (1871) 185-187 with pl. II, a drawn facsimile
 ([Persée](https://www.persee.fr/doc/crai_0065-0536_1871_num_15_1_67777)); G. Maspero, same volume, 189-193.
+
+## Decoded in part, 30 December 2026
+
+Contributed by Tarruck Wheeler (issue #5354), with Claude, Gemini and GPT as he states. This section replaces the older result "a letter cipher in Sahidic is made less likely" below; the older runs had the text backwards.
+
+- **The plate of 1871 is upside down** for fragments A, C and D. Turned by 180 degrees the text runs from left to right.
+- **It is Sahidic Coptic in a simple substitution**, close to one sign for one letter, with plain and altered Coptic letters. The sign L of our copy is two signs, ⲩ (short tick) and ⲕ (tall stem). Key: [key_coptic.tsv](key_coptic.tsv).
+- Text: [reading.md](reading.md), [transcription_upright.txt](transcription_upright.txt), [decryption_upright.txt](decryption_upright.txt), checked by [decode_upright.py](decode_upright.py).
+- **Class: decoded, not read.** The contributor's strict count is 12 of about 49 words exact (24%); 28 whole when weaker ones are let in. The word division is his own.
+- It seems to be a letter about a man who is arrogant and becomes a layman, with a request to send for him. That is an inference from broken lines.
+
+**Checked in the review (AI agent, 30 Dec 2026).** The key was applied to this project's own copy of 27 December, read backwards. It gives the same words without any help from the contributor's copy, among them ⲕⲟⲥⲙⲓⲕⲟⲛ ⲁⲣⲓ ⲧⲁ[ⲅⲁⲡⲏ] (D2), ⲡϫⲁⲥⲓϩⲏⲧ (D1) and ⲡⲣϫⲟⲟⲥ ⲇⲉ ⲉⲣⲟⲓ (B1).
+Script output: 180 signs, 169 with a value; 174 of 180 signs are the same as in the project's own copy, read backwards (B too: our copy had it turned).
+
+**Not checked.** The contributor's controls (20 of 20 texts solved; 0 of 5,000 shuffles on unseen fragments), the joins of the fragments, the parallels on papyri.info (O.Mon.Epiph. 213, O.Frangé 155, 349, 585) and the shape test were not repeated. The plate was not opened again. No Coptologist has checked the reading.
+
+**Leads he gives.** Crum, *Epiphanius* II (1926), p. 294, no. 555 n. 1, calls the source the "alleged 'Pesenthius' papyri", so the origin is not certain. Pierret says in the Louvre catalogue of 1872 (p. 230 n. 1) that the pieces are among N 2406, nos. 9 to 13.
 
 ## What has been said
 
@@ -57,7 +74,8 @@ The unknown signs were not recognised on any of them, and no record mentions the
 
 ## Remaining gaps
 
-- the whole text - blocker: no-key-material; no parallel text or key known
+- the words at the breaks and the damaged signs - blocker: needs-physical-access; the drawing of 1871 is the only image
+- the division and sense of about half the words - blocker: no-key-material; needs a Coptologist
 - better images - blocker: needs-physical-access; not recognised among the Louvre's online photographs
 
 ## Escalation

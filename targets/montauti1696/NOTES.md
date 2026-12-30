@@ -11,7 +11,7 @@ Not the same cipher as `targets/montauti1692` (Cosimo's own two-sign letter ciph
 
 ## Result
 
-**Whole target: 6230 of 6797 (91.7%) of the cipher words read; below the read bar, so the target is read in part.** Letters 1-11: 1,981
+**Whole target by the key alone, as filed: 6230 of 6797 (91.7%) of the cipher words read (6255 of 6790, 92.1%, with the glosses and the confirmed figures, see the recount below); below the read bar, so the target is read in part.** Letters 1-11: 1,981
 of 2,084 (95.1%), at the bar and within one word of it under other ways of counting (95.0% if a two-word code such as Sua Maestà
 counts as one word and the 19 cipher endings of words begun in clear are left out; 95.1% if elided pairs count as two).
 
@@ -69,6 +69,49 @@ figures, which found code numbers that a first decode had spelled out as letters
 Imperatrice, 113 matrimonio, 43 Sua Maestà, 31 with a dot before 142 = dal Serenissimo). No figure was changed for the sense:
 figures that seem wrong are listed, not used. Letter 16 has a boxed insertion on f. 373v, counted where its mark places it;
 f. 325v holds the end of letter 27 and the start of letter 28.
+
+## Recount with the glosses, 30 Dec 2026
+
+The 18 words below stand over a hole of the strict count, in the hand that glossed these letters. They were known at the time, so they
+count as read by the rule of issue #4889 (a word written over the cipher counts). The table above, `COUNTS.json`, `decryption/` and
+`reading/` stay as they were: they give the count by the key alone.
+
+| Letter | Key alone | With the glosses | Figures confirmed by a person: key alone | with the glosses | Bar |
+|---|---|---|---|---|---|
+| 27 | 245/269, 91.1% | 259/269, 96.3% | 245/269, 91.1% | **259/269, 96.3%** | 256 |
+| 19 | 374/395, 94.7% | 376/395, 95.2% | 378/393, 96.2% | **379/393, 96.4%** | 374 |
+| 18 | 94/102, 92.2% | 96/102, 94.1% | 97/102, 95.1% | **98/102, 96.1%** | 97 |
+| 25 | 151/159, 95.0% | the same, no gloss | 153/154, 99.4% | **153/154, 99.4%** | 147 |
+
+The counts in bold are the ones in `profile.json`. With them the whole target has 6,255 of 6,790 words (92.1%); the number of words changes
+because some words filed in two parts become one. `python3 recount_2026-12-30/recount.py --holes` makes the table again, with a last pair of
+columns for all the figures read again.
+
+**The glosses** (`recount_2026-12-30/gloss_words.tsv`).
+- Letter 27, fourteen words: veduta, Principessa (twice), dice, ricusare, l'Hamilton, all'Imperatrice, Montauti, sarebbe, Viser, dalla,
+  Dermstat, mando, molto. Not counted: "impegnat armstatt e" (325r:8) for "impegno con Darmstat", "scritto" for scritta (325r:11), "l.
+  digenato", and "ol" for vuol, because the gloss gives another word or only part of it.
+- Letter 19, two words: tutto and tuo. Without the confirmed figures the letter stands exactly at the bar, with no word to spare.
+- Letter 18, two words: costì, and "qu.to" over code 158 (343r:23, "Le accludo qui quanto mi viene scritto"). With the two
+  q-abbreviations in Codex 531 this is a third gloss on 158, and here the ending is -to. We propose 158 = quanto; it is not
+  entered in the key.
+
+**Figures read again.** In 32 places of these four letters a filed figure, dot, stop or clear ending looks
+different to us on Penn's image. Most are a 3 or a 1 filed as 2, a dot not filed, or a group left open that can be read. With them the key itself gives the word: 344v:7-8 becomes "non ci sia
+da far niente per Darmestat" in place of "nien, questo† s† per dar me stat†", and 344r:6 "il Montauti avrà tutto scritto a V.A."
+They are in `recount_2026-12-30/figures.tsv`, with the filed figures, the new ones and how sure each is.
+They were read by one AI agent that knew the key and the sense, and we looked only where a word failed. This folder's rule is
+that no figure is changed toward the sense, and three of the places (324r:7, 339v:4, 344r:6) were left open here by blind readers.
+So the transcriptions are not changed.
+
+**Checked by a person.** Fourteen of these places (letters 18, 19 and 25) were then shown to a person, enlarged and one by one, mixed with six
+controls whose figure or dot is not in doubt. The choices were single figures, or dot / no dot; the word, the filed figure and our proposal were not
+shown. The rule for counting was fixed first. All six controls were right. In 13 places the answer was our figure or dot; at 339r:9 it was the filed 2,
+so *pa[r]lare* stays a hole. Only these 13 count above. All answers: `recount_2026-12-30/person_check.tsv`. Limit: the questions were made by an agent
+that knew both readings. The other 18 places, with all of letter 27, were not shown and are not counted.
+
+The list of holes was hashed before the images were opened, but these notes, with their list of glosses, had been read. No
+person has checked the glosses, or the figures beyond these 14 places.
 
 ## How the cipher works
 
@@ -249,7 +292,7 @@ changes from the first reading is not here.
 ## Remaining gaps
 
 - Ten code numbers, 63 holes - blocker: open-codes; no gloss for them in Codex 534. In Codex 531 (the same cipher, interlined) nine do not occur;
-  158 has two glosses (ff. 20r and 24v), q.do or q.to, quando or quanto, so its value is still open. Stanford M0320 box 1
+  158 has two glosses (ff. 20r and 24v), q.do or q.to, quando or quanto, so its value is still open. A third gloss, "qu.to" at 343r:23, points to quanto (recount of 30 Dec 2026). Stanford M0320 box 1
   folder 1 ("Ciphers", Montauti papers) and the cipher keys of 1689 and 1694 (Penn Ms. Coll. 180, folder 114) are not online.
   A lead from the maintainer, not yet checked: a library description (SNAC resource 6901190) says that a copy of a key of the
   time is kept with Codex 531.
@@ -306,4 +349,4 @@ changes from the first reading is not here.
 
 Andrew Beling, with AI agents: blind transcriptions, key rebuilt from the interlines and tested, strict count, readings and
 translations. Key source: Anton Francesco Montauti or his secretary (interlinear decipherments in Codex 534). No person
-has checked the transcription, the key or the readings.
+has checked the transcription (except 14 places, see the recount), the key or the readings.

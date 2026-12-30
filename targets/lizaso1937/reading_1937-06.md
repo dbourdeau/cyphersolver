@@ -2,6 +2,8 @@
 
 Marks: plain = given by the key (dictionary entry counted on the page, sheet 685, the letter and number tables, or a value that passed a frozen test); word* = value rests on context; [?] = one group not read; [NN] = unread entry NN of the numbered list of names; [word] = supplied or corrected by us, never counted; CAPITALS = spelled in the letter tables or sent in clear.
 
+° = name from the printed list of the time (AHE legajo 271-03, images 281-282), filled in on 30 December 2026 where a number in [ ] stood before; see vandergalien_2026-12/. The notes after a telegram are older and may still call that number unread. Values with * for list names and for the second letter alphabet are confirmed by the same sheets.
+
 ## T102 · 1937-06-01 · from CAMPSA (signature) · to EUZKADI LONDRES; inside "Para García de CAMPSA"
 <!-- Cable and Wireless form, 41 Parliament Street; Bilbao Presidencia no. 109, 45 words, ETAT; handed in 1 Jun 1937, 12:10; received 13:08 (?) -->
 
@@ -12,20 +14,20 @@ Para García de CAMPSA. Rogámosle diga si tiene noticia de salida de para fino 
 
 Me dice Embajada que Delegación española encontró Ginebra ambiente político favorABLE. Discurso ALVAREZ [DEL] VAYO causó gran impresión, y resolución adoptada [en] Consejo facilitará gestiones gobiernos COMITÉ No Intervención retirada combatIENTES no españoles. Recibido tu telegrama respecto incidente DEUTSCHLAND y bombardeo ALMERÍA. Reacción BRITÁNICA gran disgusto [y] preocupaCIÓN, no sólo por riesgos inherentes estos incidentes sino por retirada Alemania [e] Italia [del] COMITÉ No Intervención y CONTROL hasta recibir garantías contra ataques a sus buques. Gobierno inglés lleva estas negociaciones, pero hasta ahora no se ha hecho ninguna proposición Gobierno República. Probablemente se buscará solución creando se zonas de seguridad para buques potencias ejerciendo CONTROL. Opina Embajada es actitud Gobierno República debe ser gran calma [y] ecuanimidad. Incidente no cambia agresión alemanA, aunque agrava riesgos internacionales sobre todo para potencias interesadas No Intervención. Impresiones de Alemania no hacen temer tenga intención reforzar intervención o reproducir ataques, pero la situación sigue siendo peligrosa. Saludos. Lizaso
 
-## T104 · 1937-06-01 · from [19] (signature) · to EUZKADI LONDRES
+## T104 · 1937-06-01 · from Industrias Movilizadas° (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, Central Station, circuit Bi; Bilbao Presidencia no. 148, 37/36 words, ETAT; handed in 1 Jun 1937, 21:00; received 22:55; number 4433 -->
 
-Interesaría adquirir veinte mil, son 20000, caretas condicionando plazo de entrega en Bilbao no superior quince días. Tipo de careta debe ser aprobado por LEIZAOLA [10]. [19]
+Interesaría adquirir veinte mil, son 20000, caretas condicionando plazo de entrega en Bilbao no superior quince días. Tipo de careta debe ser aprobado por LEIZAOLA Delegación de Euzkadi en París°. Industrias Movilizadas°
 
 ## T105 · 1937-06-01 · from Hacienda* [?] (signature) · to EUZKADI LONDON
 <!-- Cable and Wireless form, Central Station, circuit Bi; Bilbao Presidencia no. 160, 44 words, ETAT; handed in 1 Jun 1937, 23:10; received 23:20; number 4532 -->
 
 Abone WESTMINSTER BANK esa para salitres ROS libras nueve catorce CHELINES en pago nitrato sosa CHILE para SA dinamita. Telegrafíe cumplido. Hacienda* [?]
 
-## T106 · 1937-06-01 · from [37] Presidente (signature) · to EUZKADI LONDON; inside "[11] Lizaso*"
+## T106 · 1937-06-01 · from [37] Presidente (signature) · to EUZKADI LONDON; inside "Delegación de Euzkadi en Londres° Lizaso*"
 <!-- Cable and Wireless form, Central Station, circuit Bi; Bilbao Presidencia no. 161, 24 words, ETAT; handed in 1 Jun 1937, 23:10; received 23:21; number 4524 -->
 
-[11] Lizaso*. Téngame minuciosamente detallado rumbo internacional referente últimos sucesos DEUSTLAND [y] Almería. Presidente
+Delegación de Euzkadi en Londres° Lizaso*. Téngame minuciosamente detallado rumbo internacional referente últimos sucesos DEUSTLAND [y] Almería. Presidente
 
 ## T107 · 1937-06-01 · from Marina Civil* (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, Whitehall office; Bilbao Presidencia GX 123, 37 words, ETAT; handed in 1 Jun 1937, 20:30; received 9.32 p.m. -->
@@ -35,7 +37,7 @@ Telegrafíe urgentemente si para viaje especial inmediato podemos contar con tre
 ## T108 · 1937-06-01 · from Marina Civil* (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, Whitehall office; Bilbao Presidencia GX 116, 53 words, ETAT; handed in 1 Jun 1937, 20:10; received 8.47 [p.m.] -->
 
-Telegrafíe urgentemente concretando nombres y destinos oficial[es] IDA D[e] desembarcados de nuestros vapores. BACKWOORTH saldrá sábado con mineral para IMUIDEN; después descargado procederá [71] cargamento completar trigo para Bilbao. Marina Civil*
+Telegrafíe urgentemente concretando nombres y destinos oficial[es] IDA D[e] desembarcados de nuestros vapores. BACKWOORTH saldrá sábado con mineral para IMUIDEN; después descargado procederá Rotterdam° cargamento completar trigo para Bilbao. Marina Civil*
 
 ## T109 · 1937-06-02 · from Lizaso (signature in clear) · to Presidencia Gobierno Euzkadi, Bilbao; "Para Consejero Sanidad" in clear
 <!-- typed copy of an outgoing cable, dated 2.6.37, no hour; "Official A/c." -->
@@ -60,7 +62,7 @@ Para Gamboa*. Confirmamos* nuestro urgente ayer. Ordene seguidamente que MANUCHU
 ## T113 · 1937-06-02 · from Marina Civil* (signature) · to EUZKADI LONDRES; inside "Para Gamboa*"
 <!-- Cable and Wireless form, Central Station, circuit Bi; Bilbao Presidencia ORD 143, 30 words, ETAT; handed in 2 Jun 1937, 21:20; received 22:30; number 4320 -->
 
-Para Gamboa*. Armador vapor DEVA A. NAVARRA CLEMZNT y otro, matrícula [53]. Contesto su telegrama de hoy. Marina Civil*
+Para Gamboa*. Armador vapor DEVA A. NAVARRA CLEMZNT y otro, matrícula Barcelona°. Contesto su telegrama de hoy. Marina Civil*
 
 ## T114 · 1937-06-02 · from Marina Civil* (signature) · to EUZKADI LONDRES; inside "Para Cónsul General español Londres"
 <!-- Cable and Wireless form, Central Station, circuit Bi; Bilbao Presidencia ORD 144, 40 words, ETAT; handed in 2 Jun 1937, 21:20; received 22:30; number 4319 -->
@@ -97,10 +99,10 @@ Para Gamboa*. Arrendamiento SEVEN SEAS SPRAY terminará veinte junio. Conviene s
 
 Para Gamboa*. Conforme* substitución BAURDO por MANUCHU y URUMEA por GAZTELU, procurando despacharlos mayor rapidez LENINgrado; telegrafíe salidas. ASTOIMENDI puede fletarlo para Plata. Aunque carta hoy enviamos instrucciones concretas y situación actual flota, tome nota que todos vapores que lleguen Inglaterra terminen compromisos contraídos armadores deberán hacerse cargo ellos, sin tolerar nuevos fletamentos [?] hagan armadores. Concrete nombres buques desea conocer consigna para complacerle. Marina Civil*
 
-## T121 · 1937-06-04 · from [38] (signature, unread) · to EUZKADI LONDON; inside "Para Lizaso*"
+## T121 · 1937-06-04 · from Relaciones Exteriores° (signature) · to EUZKADI LONDON; inside "Para Lizaso*"
 <!-- Cable and Wireless form, 41 Parliament Street; Bilbao Presidencia PT 208, 32 words, ETAT; handed in 4 Jun 1937, 18:30; received 19:52 -->
 
-Para Lizaso*. Vía Bayona* enviamos folletines GUERNICA inglés, EUZKERA. Conveniente comunique con Bayona* para poneros acuerdo. [38]
+Para Lizaso*. Vía Bayona* enviamos folletines GUERNICA inglés, EUZKERA. Conveniente comunique con Bayona* para poneros acuerdo. Relaciones Exteriores°
 
 ## T122 · 1937-06-04 · from URTANTEA ARENGA (signature as sent) · to EUZKADI LONDON; inside "Para Gamboa*"
 <!-- Cable and Wireless form, 41 Parliament Street; Bilbao Presidencia PT 123, 64 words, ETAT; handed in 4 (?) Jun 1937, 13:25; pencil 1/534 (time?) -->
@@ -125,7 +127,7 @@ Para Gamboa*. BLAZQUEZ me escribe diciéndome está dispuesto rescindir contrato
 ## T126 · 1937-06-06 · from [7] (signature) · to EUZKADI LONDRES; inside "Gamboa*"
 <!-- Cable and Wireless form, Whitehall office; Bilbao Presidencia GX 91, 83 words, ETAT; handed in 6 Jun 1937, 18:40; received 19:51 -->
 
-Gamboa*. [69] comunica imposibilidad contratar Londres barcos abastecimiento Bilbao. Insistimos necesario afirmar contratos BLAZQUEZ, llegando [a] costa sacrificios necesarios. Inteligencia obligada único armador [que] salva, corriendo graves riesgos situación difícil Bilbao. Cualquiera rompimiento momentos actuales produciRÍA perjuicios incalculables. Díganos estado gestiones fletamento dos nuevos barcos Valencia* Bilbao, señalando divisas necesarias. Rogamos urgenTÍSIMA contestación. [7]
+Gamboa*. París° comunica imposibilidad contratar Londres barcos abastecimiento Bilbao. Insistimos necesario afirmar contratos BLAZQUEZ, llegando [a] costa sacrificios necesarios. Inteligencia obligada único armador [que] salva, corriendo graves riesgos situación difícil Bilbao. Cualquiera rompimiento momentos actuales produciRÍA perjuicios incalculables. Díganos estado gestiones fletamento dos nuevos barcos Valencia* Bilbao, señalando divisas necesarias. Rogamos urgenTÍSIMA contestación. [7]
 
 ## T127 · 1937-06-06 · from Dirección Marina Civil* (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, Whitehall office; Bilbao Presidencia GX 80, 33 words, ETAT; handed in 6 Jun 1937, 18:30; received 18:54 -->
@@ -182,10 +184,10 @@ Para Gamboa*. Creo muy interesante llegar acuerdo con BLAZQUEZ, teniendo asegura
 
 Para Gamboa*. SHEAFIELD salido ayer tres mil novecientas mineral; TUURSTON sale hoy cuatro mil seiscientas mineral; ambos destino NEWCCASTLE. No asegure cargamentos. SHEAFIELD conduce* baúl señor ORTUZAR. Marina Civil*
 
-## T138 · undated (between 1937-06-09 and 1937-06-10, by file order) · from Lizaso (signature in clear) · to Presidencia Gobierno Euzkadi, Bilbao; inside "Para [38]"
+## T138 · undated (between 1937-06-09 and 1937-06-10, by file order) · from Lizaso (signature in clear) · to Presidencia Gobierno Euzkadi, Bilbao; inside "Para Relaciones Exteriores°"
 <!-- typed sheet (outgoing copy), no date; "Official Account - Spanish Embassy" -->
 
-Para [38]. Dígame si recibe recortes prensa. Si no ha recibido, reclame Bayona* RAPORT [que] mandé labor propaganda primer mes casa [que] sabe. Dígame qué le parece [a] Presidencia y qué te parece. Me ocupo intensamente propaganda orientando las líneas considero política[mente] más convenientes cada momento. Estoy muy satisfecho* resultados; dígalo así Presidencia. Considero necesario venga una banda TXISTULARIS para organizar exhibiciones ESPATADANTZA y GURULARIS [con] niños evacuados aquí. Saludos. Lizaso
+Para Relaciones Exteriores°. Dígame si recibe recortes prensa. Si no ha recibido, reclame Bayona* RAPORT [que] mandé labor propaganda primer mes casa [que] sabe. Dígame qué le parece [a] Presidencia y qué te parece. Me ocupo intensamente propaganda orientando las líneas considero política[mente] más convenientes cada momento. Estoy muy satisfecho* resultados; dígalo así Presidencia. Considero necesario venga una banda TXISTULARIS para organizar exhibiciones ESPATADANTZA y GURULARIS [con] niños evacuados aquí. Saludos. Lizaso
 
 ## T139 · 1937-06-10 · from Marina Civil* (signature) · to EUZKADI LONDON; inside "Para Gamboa*"
 <!-- Cable and Wireless form, 41 Parliament Street; Bilbao Presidencia PT 240, 16 words, ETAT; handed in 10 Jun 1937, 17:50; pencil 6/18 (time?) -->
@@ -205,7 +207,7 @@ Para Industria. Vapores pedidos por Marina Civil* eran tres: Marrojo, Manutxu, G
 ## T142 · 1937-06-10 · from BILBAOPRESIDENCIA (in clear); signed Marina Civil* · to EUZKADI LONDON; inside [14] Gamboa*
 <!-- Cable and Wireless form, Swallow St. office; SW 228 Bilbaopresidencia, 72 words; handed in 10 Jun 1937, 19:20; ETAT; received 20:05 -->
 
-Gamboa*. Como Saturno quedará listo Burdeos* martes próximo, si Instone mantiene viaje golfo México Inglaterra para el que fue fletado, telegrafíe directamente [09] órdenes salida Gales para carbón y seguimiento viaje golfo, Thurston con cuatro mil trescientas diez y ocho mina salió hoy para Tyne vía [64]. Marina Civil*
+Gamboa*. Como Saturno quedará listo Burdeos* martes próximo, si Instone mantiene viaje golfo México Inglaterra para el que fue fletado, telegrafíe directamente Delegación de Euzkadi en Bayona° órdenes salida Gales para carbón y seguimiento viaje golfo, Thurston con cuatro mil trescientas diez y ocho mina salió hoy para Tyne vía La Pallice°. Marina Civil*
 
 ## T143 · 1937-06-10 · from BILBAOPRESIDENCIA (in clear); signed Industria* · to EUZKADI LONDRES; inside [14] Gamboa*
 <!-- Cable and Wireless form, 41 Parliament St.; PT 254 Bilbaopresidencia, 80 words; handed in 10 Jun 1937, 18:20; ETAT; received 19:07 -->
@@ -245,7 +247,7 @@ Gamboa*. Satisfecho* con cable de anteanoche, última hora* contestación mía. 
 ## T150 · undated (between 1937-06-12 and 1937-06-14, by file order) · from [24] Lizaso* (signature) · to Presidencia Gobierno Euzkadi, Bilbao (typed heading); addressed as "tú" (the President, presumably)
 <!-- typed sheet, two pages, heading "PRESIDENCIA GOBIERNO EUZKADI - Bilbao"; page 2 marked "Spanish Embassy Official account"; typed copy (outgoing from London), no date, no hour; several figures corrected in ink or overtyped -->
 
-Consultado Azkarate su opinión acerca conversaciones Londres Inglaterra, Alemania, Francia*, Italia, opina que negociaciones seguidas para restablecer control y normas Comité No Intervención muestran tendencia dar máximas satisfacciones* Alemania. Añade Embajada que en esas circunstancias la defensa de Bilbao eliminaría riesgo Inglaterra favoreciera intentos mediación y compromisos incompatibles mantener esencias idea que todos defendemos, lo cual, y esto añado yo, significa que Azcárate ve la posibilidad de una mediación a costa de la pérdida de Bilbao, después satisfacción* [?] italiano alemán triunfal ofensiva contra nuestra patria. Coincido Azcárate Inglaterra trata todos medios acercamiento Alemania y romper eje política Roma-Berlín, ganar tiempo rearmarse, pero discrepo segunda parte ya que opino [mediación] vendría tarde o temprano si Bilbao resiste. En cambio, mi juicio, posibilidades [mediación] disminuyen hipótesis caída Euzkadi, pues supondría además débil enemiga material desaparición única fuerza moral que República ha tenido exterior. Caída Bilbao podría incluso suponer, mi juicio, reconocer Franco por Inglaterra, posibilidad apuntaba ayer Times, y que actual política Inglaterra acercamiento Alemania podría inclinarla tomar tal decisión por presión Alemania. Últimos acontecimientos internos [73] favorecen también mi juicio política Alemania Italia. Si Bilbao resiste, como tengo seguridad, tengo motivos fundados para asegurarte que Euzkadi y su Gobierno jugarían papel excepcional si llegara momento política mediación, que creo desde hace tiempo solución futura salvo guerra mundial. Hoy más que nunca gira política futura suerte Bilbao. Para mis gestiones preciso imprescindiblemente tu continua orientación. Saludos Lizaso*
+Consultado Azkarate su opinión acerca conversaciones Londres Inglaterra, Alemania, Francia*, Italia, opina que negociaciones seguidas para restablecer control y normas Comité No Intervención muestran tendencia dar máximas satisfacciones* Alemania. Añade Embajada que en esas circunstancias la defensa de Bilbao eliminaría riesgo Inglaterra favoreciera intentos mediación y compromisos incompatibles mantener esencias idea que todos defendemos, lo cual, y esto añado yo, significa que Azcárate ve la posibilidad de una mediación a costa de la pérdida de Bilbao, después satisfacción* [?] italiano alemán triunfal ofensiva contra nuestra patria. Coincido Azcárate Inglaterra trata todos medios acercamiento Alemania y romper eje política Roma-Berlín, ganar tiempo rearmarse, pero discrepo segunda parte ya que opino [mediación] vendría tarde o temprano si Bilbao resiste. En cambio, mi juicio, posibilidades [mediación] disminuyen hipótesis caída Euzkadi, pues supondría además débil enemiga material desaparición única fuerza moral que República ha tenido exterior. Caída Bilbao podría incluso suponer, mi juicio, reconocer Franco por Inglaterra, posibilidad apuntaba ayer Times, y que actual política Inglaterra acercamiento Alemania podría inclinarla tomar tal decisión por presión Alemania. Últimos acontecimientos internos Rusia° favorecen también mi juicio política Alemania Italia. Si Bilbao resiste, como tengo seguridad, tengo motivos fundados para asegurarte que Euzkadi y su Gobierno jugarían papel excepcional si llegara momento política mediación, que creo desde hace tiempo solución futura salvo guerra mundial. Hoy más que nunca gira política futura suerte Bilbao. Para mis gestiones preciso imprescindiblemente tu continua orientación. Saludos Lizaso*
 
 ## T151 · 1937-06-14 · from BILBAOPRESIDENCIA (in clear); signed [26] Marina Civil* · to EUZKADI LONDON (no addressee inside)
 <!-- Cable and Wireless form, 41 Parliament St.; PT 214 Bilbaopresidencia, 19 words; handed in 14 Jun 1937, 19:20; ETAT; received 19:55 -->
@@ -257,20 +259,20 @@ Telegrafíe urgencia si Arichachu llegó Imuiden. Marina Civil*
 
 PARA MARINA CIVIL. Buques destinados para Leningrado son Baurdo, que salió día diez, Cabo Prior, que saldrá día diez y seis, Iciar día diez y ocho, Aritxatxu día diez y ocho. Además por orden Valencia* para CAMPSA sale Saturno día diez seis. Además disponemos en Burdeos* el Marrojo, Ayamendi; si necesario telegrafíen. GAMBOA.
 
-## T153 · undated (between 1937-06-15 and 1937-06-17, by file order) · from [02] (signature, unread list number) · to Presidente Gobierno Euzkadi, Bilbao (typed heading)
+## T153 · undated (between 1937-06-15 and 1937-06-17, by file order) · from Kepa Albizu° (signature) · to Presidente Gobierno Euzkadi, Bilbao (typed heading)
 <!-- typed sheet, heading "Presidente Gobierno Euzkadi Bilbao"; typed copy (outgoing from London), no date, no hour; one or two characters blacked out after 11102 in line 1 -->
 
-Recibido cable [02]. Comuniqué F febrero encargar propaganda. Sobre este asunto hablará personalmente Lizaso*. Saludos [02]
+Recibido cable Kepa Albizu°. Comuniqué F febrero encargar propaganda. Sobre este asunto hablará personalmente Lizaso*. Saludos Kepa Albizu°
 
-## T154 · 1937-06-17 · from VALENCIADEFENSA (in clear); signed Torre = DELEGACION EUZKADI VALENCIA (in clear) · to EUZKADI LONDON; inside [09]
+## T154 · 1937-06-17 · from VALENCIADEFENSA (in clear); signed Torre = DELEGACION EUZKADI VALENCIA (in clear) · to EUZKADI LONDON; inside Delegación de Euzkadi en Bayona°
 <!-- Cable and Wireless form, 41 Parliament St.; PT 139 Valenciadefensa, 44 words; handed in 17 Jun 1937, 12:00; ETAT; pencil 2/50p (time?); 24405 on a separate slip pasted above line 3, with an ink caret below 27667 -->
 
-[09] Villa Mimo. Decid Teresa Azku Azkue se presente jueves hotel Desarc[?]es, donde avistador [46] entregue depositar [?] confianza* Lucio. Torre = DELEGACION EUZKADI VALENCIA
+Delegación de Euzkadi en Bayona° Villa Mimo. Decid Teresa Azku Azkue se presente jueves hotel Desarc[?]es, donde avistador Yangüas° entregue depositar [?] confianza* Lucio. Torre = DELEGACION EUZKADI VALENCIA
 
-## T155 · undated (between 1937-06-17 and 1937-06-18, by file order) · from Presidente (tested list value, signature); the clear note is signed Albeniz (?) · to [11] (unread list number)
+## T155 · undated (between 1937-06-17 and 1937-06-18, by file order) · from Presidente (tested list value, signature); the clear note is signed Albeniz (?) · to Delegación de Euzkadi en Londres° (unread list number)
 <!-- handwritten sheet, ink; heading AMUNIP - LONDRES - FLORK (one letter overwritten); a note in clear Spanish at the top, then a ruled line and code groups; no date, no hour -->
 
-Continuo situado cerca G. V. Stop Comunicarme pueden dirigirse Presidencia Euzkadi vias Bilbao Santander mi nombre Albeniz. Para [11][.] Envíen con toda urgencia cuanto puedan. Situación población civil [?] [?] sima. Gestionen urgentemente con todo tesón barcos evacuación. Presidente
+Continuo situado cerca G. V. Stop Comunicarme pueden dirigirse Presidencia Euzkadi vias Bilbao Santander mi nombre Albeniz. Para Delegación de Euzkadi en Londres°[.] Envíen con toda urgencia cuanto puedan. Situación población civil [?] [?] sima. Gestionen urgentemente con todo tesón barcos evacuación. Presidente
 
 ## T156 · 1937-06-18 · from Presidente (tested list value, signature) · to not named (London)
 <!-- handwritten sheet, pencil, faint, ink bars between groups; at the foot 18.6.37, "hor" 11.30 and an initial, struck by a double line -->
@@ -297,40 +299,40 @@ Para Embajador. Comunícanme capitán vapor Habana que capitán acorazado inglé
 
 Para Gamboa*, ordene todos barcos carbón víveres procedan Santander*. Resto manifiesta usted procuraremos pulular. Industria* REEXPEDIDO DE BILBAO = IRUJO
 
-## T161 · 1937-06-18 · from Lizaso* (signature, "remitente Lizaso*") · to EUZKADI BAYONNE (typed heading); inside [31]
+## T161 · 1937-06-18 · from Lizaso* (signature, "remitente Lizaso*") · to EUZKADI BAYONNE (typed heading); inside Nicolás°
 <!-- typed sheet, heading "E U Z K A D I - BAYONNE", "Official Account - Spanish Embassy"; typed copy (outgoing from London); pencil 18-6-1937 12.- and initial -->
 
-[31]. Tres días hace cortado cable. Prensa inglesa sólo información rebelde. Debe evitarse, perjudícanos enormemente. Retransmítame telegrafía lenguaje reciba toda información Bilbao con destinos y firmas. Remitente Lizaso*
+Nicolás°. Tres días hace cortado cable. Prensa inglesa sólo información rebelde. Debe evitarse, perjudícanos enormemente. Retransmítame telegrafía lenguaje reciba toda información Bilbao con destinos y firmas. Remitente Lizaso*
 
 ## T162 · 1937-06-19 · from Lizaso (in clear, signature) · to not named (the President, addressed as tú, presumably)
 <!-- handwritten sheet, pencil, pages 2 and 3, groups joined by hyphens; at the foot 19/6/1937 Lizaso; lines 12 to 14 partly in another hand -->
 
-Protección barcos evacuados vascos no ha cambiado y protección plegadera desde Santander* continuaría prestándose barcos guerra ingleses* si Francia* está dispuesta recibir más evacuados, pues dice Eden Francia* pone dificultades seguir recibiendo más: primero porque temo que entre evacuados vengan hombres de edad militar; segundo por condición salud refugiados; tercero por problema economía atender los [?]. Siempre tono confidencial* Eden añade que a pesar Stevenson salió Bilbao, si Francia* accede recibir más refugiados podría desplazarse en veinte cuatro horas* a Santander* representante Francia* o Inglaterra fiscalizar evacuación. Gobierno inglés está constante contacto con francés tomar decisión. Estas impresiones me han sido confirmadas* por [?] oficial Embajada. Me he puesto inmediatamente [en] contacto [10] urgiéndoles presionen fuertemente Gobierno francés. Avisado también Valencia*. Indícote conveniencia te dirijas Gobierno Valencia* y Presidencia Gobierno Francia* aumentar presión. Creo es posible evitar abandonar protección. Gestión fletamento trasatlánticos Inglaterra fracasado a pesar esfuerzos. Intentamos suplirlos con barcos carga fletaremos. Lizaso
+Protección barcos evacuados vascos no ha cambiado y protección plegadera desde Santander* continuaría prestándose barcos guerra ingleses* si Francia* está dispuesta recibir más evacuados, pues dice Eden Francia* pone dificultades seguir recibiendo más: primero porque temo que entre evacuados vengan hombres de edad militar; segundo por condición salud refugiados; tercero por problema economía atender los [?]. Siempre tono confidencial* Eden añade que a pesar Stevenson salió Bilbao, si Francia* accede recibir más refugiados podría desplazarse en veinte cuatro horas* a Santander* representante Francia* o Inglaterra fiscalizar evacuación. Gobierno inglés está constante contacto con francés tomar decisión. Estas impresiones me han sido confirmadas* por [?] oficial Embajada. Me he puesto inmediatamente [en] contacto Delegación de Euzkadi en París° urgiéndoles presionen fuertemente Gobierno francés. Avisado también Valencia*. Indícote conveniencia te dirijas Gobierno Valencia* y Presidencia Gobierno Francia* aumentar presión. Creo es posible evitar abandonar protección. Gestión fletamento trasatlánticos Inglaterra fracasado a pesar esfuerzos. Intentamos suplirlos con barcos carga fletaremos. Lizaso
 
 ## T163 · 1937-06-23 · from [14] Gamboa* (signature) · to [18] Industria*, [26] Marina Civil*; passed by telephone to [09]
 <!-- handwritten sheet, ink and pencil, groups joined by hyphens; "Por telefo 11809" underlined; 23.6.37 7.= and initial -->
 
-Industria*, Marina Civil*. Confirmamos* nuestro hoy. Ante manejos vemos se tramen en centrales navieras, esto creemos imprescindible y urgente: diríjase Gobierno Valencia* necesario incautarse flota Euzkadi. Este sentido dirigimos cables [29] Gamboa* Valencia*. Tememos caso no incautarse perderemos control barcos debido trámites judicatura retén de enemigos. Instruya. Gamboa*
+Industria*, Marina Civil*. Confirmamos* nuestro hoy. Ante manejos vemos se tramen en centrales navieras, esto creemos imprescindible y urgente: diríjase Gobierno Valencia* necesario incautarse flota Euzkadi. Este sentido dirigimos cables Ministro Irujo° Gamboa* Valencia*. Tememos caso no incautarse perderemos control barcos debido trámites judicatura retén de enemigos. Instruya. Gamboa*
 
-## T164 · 1937-06-23 · from [11] (signature, unread list number) · to Presidente (tested list value); passed by telephone to [09]
+## T164 · 1937-06-23 · from Delegación de Euzkadi en Londres° (signature) · to Presidente (tested list value); passed by telephone to [09]
 <!-- handwritten sheet, pencil, groups joined by hyphens; title line struck out (first word doubtful), then "Nacionalista Vasca" in clear; "Dado telefono a 11809 5.30 p.m 23.6.37" and initial -->
 
-Nacionalista Vasca. Presidente. Conseguida afirmación rotunda Gobierno inglés Parlamento barcos guerra ingleses protegerán evacuación desde Santander* barcos cualquier nación transportando niños, mujer, ancianos. Gobierno inglés espera* decisión francés organice recepción marquetería refugiados. Intensificación evacuación depende pues exclusivamente Gobierno francés. Dándome cuenta situación, agradecería sin embargo su orientación respecto actuación política Londres y conveniencia continuación, y si posibilidad intensificar propaganda manteniendo contrato casa publicación. Espero instrucciones vía Bayona* [11]
+Nacionalista Vasca. Presidente. Conseguida afirmación rotunda Gobierno inglés Parlamento barcos guerra ingleses protegerán evacuación desde Santander* barcos cualquier nación transportando niños, mujer, ancianos. Gobierno inglés espera* decisión francés organice recepción marquetería refugiados. Intensificación evacuación depende pues exclusivamente Gobierno francés. Dándome cuenta situación, agradecería sin embargo su orientación respecto actuación política Londres y conveniencia continuación, y si posibilidad intensificar propaganda manteniendo contrato casa publicación. Espero instrucciones vía Bayona* Delegación de Euzkadi en Londres°
 
 ## T165 · undated (between 1937-06-23 and 1937-06-25, by file order) · from not named (London; the sheet ends without a signature) · to "Para Presidencia - Bilbao" (in clear); inside Presidente
 <!-- handwritten sheet, pencil, groups joined by hyphens; "Para Presidencia - Bilbao" underlined; no date; 84703 written above the struck-out 68529 (line 10) -->
 
 Presidente. Recibidos radiogramas vía Bayona*. Iniciadas gestiones inmediatamente. Prensa inglesa publica hoy grandes titulares drama evacuación nuestro pueblo y mensaje acorazado, resolución capitán Habana. Además gestiones oficial Embajada cerca Foreign Office púseme comunicación políticos. Sir Walter Citrine, jefe Trade Unions y amigo personal Eden, ha celebrado con él dos conferencias* esta mañana. Díjole Eden criterio Gobierno inglés
 
-## T166 · 1937-06-25 · from [11] (signature, unread list number) · to Presidente (tested list value), addressed as tú
+## T166 · 1937-06-25 · from Delegación de Euzkadi en Londres° (signature) · to Presidente (tested list value), addressed as tú
 <!-- handwritten sheet, pencil, small, groups joined by hyphens, two pages; on page 2: 25.6.37 12.- and initial -->
 
-Presidente. Anúnciote barcos hemos fletado acuerdo Valencia* aceleración evacuación son Sarastone, Kellvyn, Pilton, actualmente Santander*; Gordonia y Bramden estarán listos Santander cinco o siete próximo mes, todos* contratados timecharter un mes. Hechas gestiones Gobierno inglés influya conmutación pena muerte pasajeros y piloto avión iba Espinosa. Hoy nuevamente Parlamento se insista desplazamiento Bilbao testigos internacionales evitar si posible represalias. Situación internacional cada vez más tensa consecuencia últimos acuerdos Italia Alemania han producido reacción más viva que nunca opinión inglesa. Gobierno inglés parece acuerdo francés dispuesto tomar actitud más decidida contra proposiciones Alemania Italia. Representantes Segunda Internacional y Trade Unions reunidos [69] han acordado presionar todos medios gobiernos levantar embargo armas Gobierno República y denuncia agresión Alemania Italia Liga Liga Naciones. Hoy Cámara inglesa debate sobre política internacional Inglaterra; espéranse importantes declaraciones; Presidencia Gobierno te las transmitiré. Ruégote contestes mis anteriores radiogramas [11]
+Presidente. Anúnciote barcos hemos fletado acuerdo Valencia* aceleración evacuación son Sarastone, Kellvyn, Pilton, actualmente Santander*; Gordonia y Bramden estarán listos Santander cinco o siete próximo mes, todos* contratados timecharter un mes. Hechas gestiones Gobierno inglés influya conmutación pena muerte pasajeros y piloto avión iba Espinosa. Hoy nuevamente Parlamento se insista desplazamiento Bilbao testigos internacionales evitar si posible represalias. Situación internacional cada vez más tensa consecuencia últimos acuerdos Italia Alemania han producido reacción más viva que nunca opinión inglesa. Gobierno inglés parece acuerdo francés dispuesto tomar actitud más decidida contra proposiciones Alemania Italia. Representantes Segunda Internacional y Trade Unions reunidos París° han acordado presionar todos medios gobiernos levantar embargo armas Gobierno República y denuncia agresión Alemania Italia Liga Liga Naciones. Hoy Cámara inglesa debate sobre política internacional Inglaterra; espéranse importantes declaraciones; Presidencia Gobierno te las transmitiré. Ruégote contestes mis anteriores radiogramas Delegación de Euzkadi en Londres°
 
 ## T167 · 1937-06-25 · from not named · to "Para [14] Gamboa*"
 <!-- handwritten sheet, pencil (page 2 of T166); a separate message between two heavy pencil bars, lines 3 to 5; 25.6.37 12.- and initial on the page -->
 
-Para Gamboa*. Hermana [02] encuéntrase Santander* departamento Hacienda Euzkadi. Resto personal Urtantea.
+Para Gamboa*. Hermana Kepa Albizu° encuéntrase Santander* departamento Hacienda Euzkadi. Resto personal Urtantea.
 
 ## T168 · 1937-06-25 (date on the page) · from not named · to not named
 <!-- handwritten sheet, pencil (page 2 of T166), below the message T167: two clear English drafts crossed out with large X marks; no code groups -->
@@ -340,17 +342,17 @@ Para Gamboa*. Hermana [02] encuéntrase Santander* departamento Hacienda Euzkadi
 ## T169 · 1937-06-28 · from [24] Lizaso* (signature); inside it quotes a telegram of Azcárate* · to Presidente (tested list value); passed to Bayonne
 <!-- handwritten sheet, first eleven lines pencil, the rest ink, groups joined by hyphens, two pages; on page 2: 28/6/37 "Dado Baiona" and initial -->
 
-Presidente. Recibido radiograma. [Acuerdo] Embajador retransmitímoslo Valencia*; decida y remita fondos nuevo fletamento. Hasta ahora fletados seis. Dígame número personas podrían evacuarse a bordo barcos españoles actualmente en puertos Santoña y Santander* si protegidos, y en ese caso resto de personas a evacuar bordo barcos extranjeros. Recibido radiograma Industria* mismo sentido, urgencia evacuación, gestión sus amigos políticos. Confíe* en que tanto Embajador como yo sin descansar hacemos todas gestiones posibles, dándonos perfecta cuenta urgencia situación. Embajador se ha entrevistado con el Foreign Office cuatro tarde. Resultado entrevista refléjase este telegrama cursa a Gobierno Valencia*, dice: Foreign Office infórmame que protección barco refugiados Santander* está pendiente decisión manera garantizar no figuren entre evacuados hombres edad militar. Dificultad proviene ausencia Santander* representante consular Inglaterra o Francia*. Estudian ahora fórmula consistente prohibición desembarcar hombres edad militar. Además según Foreign Office Gobierno Francia* no está dispuesto continuar recibiendo refugiados, aunque sí dispuesto facilitar su tránsito a frontera española. He insistido con gran energía necesario llegar rápidamente a un* decisión, subrayando tremebunda grave situación creada por aglomeración refugiados en Santander*. Comunico telegrama a [12] y Presidente. Azcárate. Vista esta actitud, esta tarde he celebrado entrevista oposición, preparada interpelación Parlamento sesión mañana. Lizaso*
+Presidente. Recibido radiograma. [Acuerdo] Embajador retransmitímoslo Valencia*; decida y remita fondos nuevo fletamento. Hasta ahora fletados seis. Dígame número personas podrían evacuarse a bordo barcos españoles actualmente en puertos Santoña y Santander* si protegidos, y en ese caso resto de personas a evacuar bordo barcos extranjeros. Recibido radiograma Industria* mismo sentido, urgencia evacuación, gestión sus amigos políticos. Confíe* en que tanto Embajador como yo sin descansar hacemos todas gestiones posibles, dándonos perfecta cuenta urgencia situación. Embajador se ha entrevistado con el Foreign Office cuatro tarde. Resultado entrevista refléjase este telegrama cursa a Gobierno Valencia*, dice: Foreign Office infórmame que protección barco refugiados Santander* está pendiente decisión manera garantizar no figuren entre evacuados hombres edad militar. Dificultad proviene ausencia Santander* representante consular Inglaterra o Francia*. Estudian ahora fórmula consistente prohibición desembarcar hombres edad militar. Además según Foreign Office Gobierno Francia* no está dispuesto continuar recibiendo refugiados, aunque sí dispuesto facilitar su tránsito a frontera española. He insistido con gran energía necesario llegar rápidamente a un* decisión, subrayando tremebunda grave situación creada por aglomeración refugiados en Santander*. Comunico telegrama a Embajada de España en París° y Presidente. Azcárate. Vista esta actitud, esta tarde he celebrado entrevista oposición, preparada interpelación Parlamento sesión mañana. Lizaso*
 
 ## T170 · 1937-06-28 · from [14] Gamboa* (signature) · to [26] Marina Civil*; passed by telephone to Bayonne
 <!-- handwritten sheet, pencil, groups joined by hyphens; 28/6/37 "Dado Baiona Telefono" and initial; 13829 written below the struck-out 22908 (line 16) -->
 
-Marina Civil*. Suyo hoy referencia Backvorth, Marqués Urkijo procedemos. Recibidas hoy revocaciones por cable procedentes Bilbao de autoridades concedidas favor Gamboa* por siguientes sociedades navieras: Bachijoseagustinmutiozabal, Marítima Nervión, Ja la justicia, Naviera Gipuzcoana, Naviera Vascongada, Naviera Vasco Cantábrica, Naval, Auxiliar Marítima, Marítima Unión, Naviera Easo. Estamos en relación Ministerio [29]. Gamboa*
+Marina Civil*. Suyo hoy referencia Backvorth, Marqués Urkijo procedemos. Recibidas hoy revocaciones por cable procedentes Bilbao de autoridades concedidas favor Gamboa* por siguientes sociedades navieras: Bachijoseagustinmutiozabal, Marítima Nervión, Ja la justicia, Naviera Gipuzcoana, Naviera Vascongada, Naviera Vasco Cantábrica, Naval, Auxiliar Marítima, Marítima Unión, Naviera Easo. Estamos en relación Ministerio Ministro Irujo°. Gamboa*
 
-## T171 · 1937-06-28 · from [02] (signature, unread list number) · to [17] Hacienda*, "Para Torre"; passed by telephone to Bayonne
+## T171 · 1937-06-28 · from Kepa Albizu° (signature) · to [17] Hacienda*, "Para Torre"; passed by telephone to Bayonne
 <!-- handwritten sheet, pencil, groups joined by hyphens; 28/6/37 "Dado telefono Baiona" and initial; 13526 (line 18) heavily rewritten over an earlier group -->
 
-Hacienda*. Para Torre. Debo comunicarte que hoy recibimos de navieras Bachijoseagustinmutiozabal, Marítima Nervión Augusto la justicia, Naviera Gipuzcoana, Naviera Vascongada Vasco Cantábrica, Naval, Auxiliar Marítima, Marítima Unión, Naviera Easo revocaciones por cable procedentes de Bilbao poderes otorgados favor Gamboa*. Puesto comunicación abogados, manifiéstannos que todos actos que realicemos después recepción mencionados avisos podrán hacer responder Gamboa*. Cablegrafiado [29] dándole nombres compañías y barcos. Asimismo Marina Civil*. Estimamos, supeditado tu parecer, que será conveniente inmediata urgente requisa por Gobierno Valencia* barcos flota vasca, supeditándola criterio nuestro su administración. Gamboa* continúa Valencia*. Recuerdo para hermana. [02]
+Hacienda*. Para Torre. Debo comunicarte que hoy recibimos de navieras Bachijoseagustinmutiozabal, Marítima Nervión Augusto la justicia, Naviera Gipuzcoana, Naviera Vascongada Vasco Cantábrica, Naval, Auxiliar Marítima, Marítima Unión, Naviera Easo revocaciones por cable procedentes de Bilbao poderes otorgados favor Gamboa*. Puesto comunicación abogados, manifiéstannos que todos actos que realicemos después recepción mencionados avisos podrán hacer responder Gamboa*. Cablegrafiado Ministro Irujo° dándole nombres compañías y barcos. Asimismo Marina Civil*. Estimamos, supeditado tu parecer, que será conveniente inmediata urgente requisa por Gobierno Valencia* barcos flota vasca, supeditándola criterio nuestro su administración. Gamboa* continúa Valencia*. Recuerdo para hermana. Kepa Albizu°
 
 ## T172 · 1937-06-28 · from not named (London); the quoted telegram signed «FELIPENOELBAKER» · to [18] Industria*; passed by telephone to Bayonne
 <!-- handwritten sheet, pencil, groups joined by hyphens; 28/6/37 "Telefono Baiona" and initial; 68531 inserted above line 9 with a caret -->

@@ -60,6 +60,8 @@ Content: Deboli has handed Vice-Chancellor Ostermann his written observations on
 Branicki-Czartoryski affair) and sends them to the King, with a passage added for Ambassador Stackelberg, whose agreement is
 the condition for success in St Petersburg; Sedler presented the memorandum only on the Sunday.
 
+Count in words of 30 Dec 2026, first page (scan 146 right) only (Brice Dudout with Claude Opus 5.6 agents, `evidence/word_count_2026-12-30/`; rule hashed before the count; alignment redone alone by a new agent, then counted by program). The 94.1% above counts groups and includes the probable ones. By words, with probable words as holes: **156/200 = 78.0%** by the key alone; **191/200 = 95.5%** with the words given by the cabinet's clear of the same message, nine contradicted words not counted; the margin is one word. Our two earlier counts (154/198 and 188/198, then 156/200 and 191/200 after correcting two alignment slips) are kept in the folder as a record. Of the 37 probable groups 32 agree with the clear; 714 (ete / entier), 1516 (nat / n'est), 475e and 316 (in correction) and 654 (en / on) do not. A blind reading of three possibly misread numbers (774, 1039, 2064) was invalid, so they stay as transcribed, marked doubtful. Status, class and read share are left as they were, for the maintainers to set.
+
 ## Key K4 and the despatches of 1783 (`k4/`, 23 Dec 2026)
 
 Brice Dudout with Claude Opus 5.6 agents. **K4 is proposed, not validated.** It was learnt on 19 cipher/clear pairs (the 16 of K3

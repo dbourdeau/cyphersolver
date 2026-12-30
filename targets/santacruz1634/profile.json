@@ -227,7 +227,7 @@
   ],
   "attack": "known plaintext",
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-30",
   "human_role": "Craig Vander Galien directed the work and takes responsibility for the edition; AI agents (Codex, Gemini, Claude Opus, Claude) rebuilt the key, transcribed, read and translated. Sent as issues #1548, #1596-#1599 and #1608; the project checked the key against the sure words, the counts, the fitting question, and the transcription of D.113 and D.99 against the images.",
   "models": [
    "OpenAI Codex, Google Gemini, Anthropic Claude Opus, Anthropic Claude (contributor's agents)",
@@ -307,6 +307,15 @@
    "kind": "verification",
    "what": "Re-inspection of PARES frames and sibling contemporary decipherments (documented in numeral_pairs.tsv and pair_checks.tsv) resolves 29 holes across the six letters (D.113 encaminar, socorrais; D.99 han hecho, necesario, 1500/500/1500, grueso, quien, escribo, podais hazer; D.107 con, ello, cuidado, servicio; D.143 importante, apruebo, 9, dificultad; D.145 si, prontitud, lo, prudencia, assegura, mucho, voluntad, escrivo, al Conde, socorra), withdraws socoxer and mesmas in D.145, aligns 117 = [?relacion] as a hole in D.118, and excludes four single-bar qBoundary separators (D.118 3.02:2,4 and 3.05:3; D.145 41.06:14 and 42.02:15). Sign s (D.107 o, fio) and three open D.145 items remain holes. All six letters reproduced via decode_1634.py / replay.check_new: 620 of 657 sure (94.4%).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recounted under the PR #4889 / #4993 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). On D.118 (5484), cartas (Vplain X) and relacion (117) stand verbatim in the clear passage of signed duplicate D.117 (vandergalien/5484/D117/transcription.txt:5), raising D.118 from 16 of 19 (84.2%, 3 holes) by the key alone to 18 of 19 (94.7%, 1 hole; qualifies for read under the <40-word floor) and the six-letter folder from 620 of 657 (94.4%, 37 holes) to 622 of 657 (94.7%, 35 holes). Word 10 of D.118 (18 6 tt = y g s vs D.117 clear vras) stays open. The other five letters have no clear copy and are unchanged. The D.117 scan was not re-opened for this recount. Transcription, key, decryption, state, and reading_review are unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -318,10 +327,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.944,
+  "fraction_read": 0.947,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "words.tsv of the six letters, checked by vandergalien/code/decode_1634.py (updated 24 Dec 2026): 657 cipher words, 620 sure (D.113 91/94, D.99 130/136, D.107 103/110 with s in o/fio held open, D.118 16/19 with 117 = relacion held as a hole and opening/closing qBoundary marks excluded as separators, D.143 112/117 with 37' held as hole [?Alemania], D.145 168/181 after scan fixes, sibling decipherments, withdrawals of socoxer and mesmas, and two qBoundary separators); 620/657 = 0.944.",
+  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 622 of 657 cipher words (94.7%, 35 holes) with signed duplicate D.117 (vandergalien/5484/D117/transcription.txt; clear_words_2026-12-30.tsv): 620 of 657 (94.4%, 37 holes) by the key alone (vandergalien/*/words.tsv, decode_1634.py: D.113 91/94, D.99 130/136, D.107 103/110, D.118 16/19, D.143 112/117, D.145 168/181) plus 2 words on D.118 (cartas, relacion -> D.118 18/19 = 94.7%, 1 hole; 18 6 tt = y g s vs vras kept open).",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -485,7 +494,10 @@
      "date": "2026-12-09",
      "note": "The 19-word cipher passage reads into the clear frame; three holes (16 of 19; count updated 24 Dec 2026, when the marks at its edges were taken as separators)."
     },
-    "read_share": 0.842
+    "read_share": 0.947,
+    "cipher_words": 19,
+    "holes": 1,
+    "note": "18 of 19 cipher words (94.7%, 1 hole) with clear passage of signed duplicate D.117 (vandergalien/5484/D117/transcription.txt; clear_words_2026-12-30.tsv); 16 of 19 (84.2%, 3 holes) by the key alone (vandergalien/5484/words.tsv). Word 10 (18 6 tt = y g s vs vras) stays open."
    },
    {
     "doc": "santa-cruz-c51-d143",

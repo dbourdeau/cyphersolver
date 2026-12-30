@@ -4,7 +4,7 @@
 
 [Lutovinov’s No. 461](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1265.jpg) of 30 May describes a proposed independent Silesian republic on both banks of the Oder. The name of the party is damaged. [Moscow No. 189](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0614.jpg) and its [continuation](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0615.jpg) give instructions about Shuman and financing. The close names Berzin and gives 8 May and three seven nine. The intercept sheet is dated 12 May.
 
-**41 strict word occurrences** in S13 and S15, plus **14** on W3, **10** on 6920, **37** on 6860 and **6** on 6858 (**108 strict of 254** estimated words across the whole edition; **102 of 237** across the five texts counted as read in part). The original reserve assignment failed, with zero words credited. That dispatch is excluded. No original reserve passed for C3. The later tests on 6920, 6860 and 6858 are separate and use the unchanged C3 key (no refit). The internal check recovered all ten row starts from S15 alone and again from the return message alone. S13 gives six strict words. Its French names and the proposed verb remain conjectural.
+**41 strict word occurrences** in S13 and S15, plus **14** on W3, **10** on 6920, **37** on 6860 and **6** on 6858 (**108 strict of 254** estimated words across the whole edition; **102 of 237** across the five texts counted as read in part). The original reserve assignment failed, with zero words credited. That dispatch is excluded. No original reserve passed for C3. The later tests on 6920, 6860 and 6858 are separate and use the unchanged C3 key (no refit). The internal check recovered all ten row starts from S15 alone and again from the return message alone. S13 gave six strict words; since the verification of 30 December 2026 (below) it gives nine, with the names Панафье and Ниссель counted, and the proposed verb remains conjectural.
 
 [Moscow No. 3566](texts/6920/en.txt) of 11 February addresses Brodovsky in Berlin. It mentions **Шуман**, asks him to issue 50,000 marks and appears to request two passports for travel to Yugoslavia. A further transfer of one [?million] marks follows. The closing бррзин нр один один восем suggests **Berzin, No. 118**. [Berlin No. 1321](texts/6858/en.txt) of 18 February (catalogue 6858, signed `brodowski` in clear) replies to Chicherin in Moscow, requesting urgent instruction regarding **Armand Shulman** (*Арманда Шульмана*) and his wife, and **signs Степанов (Stepanov)** in cipher (possibly Berlin Razvedupr/INO resident Artur Karlovich Stashevsky, whose operational pseudonym *Степанов* is reported in Russian biographical sources, e.g. [Wikipedia](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%88%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9,_%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B8%D1%87); the telegram itself gives only the surname). W3, dated 8 May in the cipher, also concerns Shuman and financing and ends with Berzin, No. 379. Neither the damaged signature in 6920 nor the identity of the two travellers is certain.
 
@@ -16,7 +16,7 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 
 | ID | Scans | Use | Strict / words | Holes | State | Subject |
 |---|---|---|---:|---:|---|---|
-| S13 | [M316-042-1260.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1260.jpg) | train | 6/17 | 11 | decoded, not read | Fragment of a report on Silesia. The names look like Panafieu and Niessel. The damaged verb cannot establish their policy. |
+| S13 | [M316-042-1260.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1260.jpg) | train | 9/17 | 8 | read in part | The French minister in Warsaw, Panafieu, and the military mission under General Niessel support intervention in Upper Silesia. Панафье, воен and Ниссель counted from 30 Dec 2026 (key-verified with George Lasry's reading); the verb and интервенцию are restorations. |
 | S15 | [M316-042-1265.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1265.jpg) [M316-042-1266.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1266.jpg) | train | 35/83 | 48 | read in part | A proposal for a Silesian republic on both banks of the Oder. The report goes on to a dispute over the plebiscite and the Polish army’s position. |
 | W3 | [M316-042-0614.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0614.jpg) [M316-042-0615.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0615.jpg) | return | 14/32 | 18 | read in part | Instructions about Shuman’s work and financing. The dispatch ends with Berzin, 8 May and an internal 379. The intercept sheet is dated 12 May. |
 | 6920 | [663/1 p. 139](https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=139) | later transfer | 10/37 | 27 | read in part | Instructions to Brodovsky about Shuman, 50,000 marks and two probable passports for travel to Yugoslavia. The signature, serial and larger amount need repairs. |
@@ -106,7 +106,7 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 - 6860 - blocker: illegible. Twelve words on the sole surviving Toruń copy carry single-copy transmission or copyist slips or truncated three-digit fields (162, 143, 340, 871) with no parallel intercept; opening three-group and closing five-group null blocks remain unparsed.
 - 6858 - blocker: illegible. One word (вашег for вашего) omits final о literally on the sole surviving Toruń sheet with no parallel copy; opening and closing five-group null blocks remain unparsed.
 - 6920 - blocker: illegible. No parallel resolves the given names, damaged signature, final digit of the internal serial or беопа. Field 100 is cramped. The literal text has сроехать.
-- S13 - blocker: illegible. The beginning is clipped and the verb is damaged. The general’s name has no secure letter-by-letter confirmation.
+- S13 - blocker: illegible. The beginning is clipped and the verb and интервенцию (0?01) are damaged. Панафье and Ниссель now count (key-verified with George Lasry's reading, 30 Dec 2026).
 - S15 - blocker: no-key-material. A blacked-out indicator and damaged party name, modifiers and ending have no intact parallel or checked period key.
 - W3 - blocker: too-short. An isolated insertion and short marginal starts leave ordering uncertain. No second reception or clear copy settles the opening or the damaged first serial.
 - Other digit pair and service groups - blocker: no-key-material. No operating instructions explain their selection, the short prefixes or the terminal material.
@@ -131,7 +131,7 @@ Human review: Craig Vander Galien reviewed the earlier edition (S13, S15, W3). T
 
 ## Write-up check (15 Dec 2026; updated 27 Dec 2026)
 
-- Headline share: 102 of 237 estimated cipher words (43.0%), the five documents counted as read in part only (README, "A reading must read"; 59 of 152, 38.8%, before adding 6860 and 6858). The 108 of 254 above includes S13, marked decoded, not read.
+- Headline share: 102 of 237 estimated cipher words (43.0%), the five documents counted as read in part only (README, "A reading must read"; 59 of 152, 38.8%, before adding 6860 and 6858). The 108 of 254 above includes S13, then marked decoded, not read. Since 30 Dec 2026 S13 is read in part and the headline share is 111 of 254 (43.7%; see the verification section).
 - replay.py no longer hashes profile.json or NOTES.md (ledger files that change after the edition); the other hashes are kept.
 - M316-042-0614 opened: the clear heading of No. 189 reads MAASENSTRASSE (the files had LAASENSTRASSE; corrected). The opening groups agree with texts/W3/tape.txt. Page crop cut from this frame.
 - Portraits: Lutovinov (Commons "File:Lutovinov YuKh.jpg", public domain) and Chicherin, for No. 461.
@@ -141,3 +141,13 @@ Human review: Craig Vander Galien reviewed the earlier edition (S13, S15, W3). T
 George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
 
 - NARA, RG 59, M316, roll 42, frame 1260, May 31, 1921 (ww1ciphers m9558): https://www.ww1ciphers.com/m/9558 (Groups read site/CS/total (estimate): 106/82/106). Credit asked: Reading by George Lasry, following Craig Vander Galien and Daniel Bourdeau, 27 December 2026
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His reading of S13 was checked unit by unit against our transcription decoded with key.json under this folder's
+counting rule ([lasry_verification.md](lasry_verification.md), [lasry_verification.tsv](lasry_verification.tsv)).
+Three units are key-verified and now counted: *Панафье*, *воен* and *Ниссель*. All cells have training counts of 2 or
+more. *франц* is key-verified, but its cell has a training count of 1, so it stays uncounted. *интервенцию* rests on
+his 0991 for our 0?01 and is rejected. S13 is now read in part (9/17, grade B from the verification agent, a model).
+fraction_read goes from 102/237 (0.43038) to 111/254 (0.437008): every text is now counted. The class stays read in
+part. 

@@ -13,7 +13,7 @@ DIVIDED = False
 POLYPHONY = {}
 SOURCES = {
     'key': 'key.json',
-    'transcription': 'alignment.tsv (collated from transcription.tsv and pencil_receptions.tsv)',
+    'transcription': 'alignment.tsv (collated from transcription.tsv, pencil_receptions.tsv and pencil_receptions_664_1.tsv)',
     'reading': 'reading_2026-12-26.md',
 }
 
@@ -55,6 +55,9 @@ def verify_sources():
         for r in csv.DictReader(f, delimiter='\t'):
             if r['n'].isdigit():
                 pmap[f"664/2 p.{r['page']}/{r['n']}"] = r['group']
+    with (D / 'pencil_receptions_664_1.tsv').open(encoding='utf-8') as f:
+        for r in csv.DictReader(f, delimiter='\t'):
+            pmap[f"664/1 p.{r['page']}/{r['n']}"] = r['group']
     rows = []
     with (D / 'alignment.tsv').open(encoding='utf-8') as f:
         for r in csv.DictReader(f, delimiter='\t'):

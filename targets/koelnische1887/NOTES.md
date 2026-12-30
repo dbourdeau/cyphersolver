@@ -1,6 +1,6 @@
 # H. D. 4.: eight enciphered love notices in Kölnische Zeitung, 19 July to 11 August 1887
 
-Status: read (29 Dec 2026): all eight notices are read. Two have no hole (22 and 23 July). The other six are read by the floor for short texts (README Conventions: under 40 cipher words, at most 2 holes): 20 and 28 July with 1 hole each, and 19, 26, 30 July and 11 August with 2 holes each. The project owner decided on 29 December 2026 to apply the floor to these last four; no letter and no count changed. Together: 107 cipher words in one key. From the scan alone, 97 of 107 words (90.7%) are exactly what the key gives. With the five stroke-constrained doubtful signs read in context (`Mein[e]`, `Wird[s]`, `Pa[r]adis`, `Hab[e]`, `Br[i]f`), 102 of 107 (95.3%) are read; including two further single-letter gaps where almost no ink survives (`Erwart[e]`, `Kue[s]e`), 104 of 107 (97.2%). The remaining 3 words have clear print slips (`Wi[e]`, `Kom[t]`, `Nich[t]`). Key state: recovered from the ciphertext alone. No earlier reading was found.
+Status: already solved (first published online by Malcolm Werchota / Werchota.ai on 22 December 2026; independently re-solved on 29 December 2026): all eight notices are read. Two have no hole (22 and 23 July). The other six are read by the floor for short texts (README Conventions: under 40 cipher words, at most 2 holes): 20 and 28 July with 1 hole each, and 19, 26, 30 July and 11 August with 2 holes each. The project owner decided on 29 December 2026 to apply the floor to these last four; no letter and no count changed. Together: 107 cipher words in one key. From the scan alone, 97 of 107 words (90.7%) are exactly what the key gives. With the five stroke-constrained doubtful signs read in context (`Mein[e]`, `Wird[s]`, `Pa[r]adis`, `Hab[e]`, `Br[i]f`), 102 of 107 (95.3%) are read; including two further single-letter gaps where almost no ink survives (`Erwart[e]`, `Kue[s]e`), 104 of 107 (97.2%). The remaining 3 words have clear print slips (`Wi[e]`, `Kom[t]`, `Nich[t]`). Key state: recovered independently from the ciphertext alone (`first_break: false`; prior published solution by Malcolm Werchota / `werchota-ai/discoveries` found in a retrospective audit after PR #4976 was merged; retention or disposition of this folder is left to the maintainers per #5177 and #5222).
 
 ## The notices
 
@@ -8,14 +8,14 @@ All eight stand in the right-hand personal-advertisement column of *Kölnische Z
 
 | Issue | Page | Cipher words | From the scan alone | With doubtful/gutter signs in context | Clear slips | Read before us |
 |---|---|---|---|---|---|---|
-| Tuesday 19 July 1887 | 8 | 20 | 18 (90.0%, floor) | 19 (95.0%) | 1 (`Wi[e]`) | no |
-| Wednesday 20 July 1887 | 8 | 7 | 6 (85.7%, floor) | 7 (100.0%) | 0 | no |
-| Friday 22 July 1887 | 8 | 20 | 20 (100.0%) | 20 (100.0%) | 0 | no |
-| Saturday 23 July 1887 | 7 | 12 | 12 (100.0%) | 12 (100.0%) | 0 | no |
-| Tuesday 26 July 1887 | 8 | 21 | 19 (90.5%, floor) | 20 (95.2%) | 1 (`Kom[t]`) | no |
-| Thursday 28 July 1887 | 8 | 7 | 6 (85.7%, floor) | 6 (85.7%) | 1 (`Nich[t]`) | no |
-| Saturday 30 July 1887 | 8 | 11 | 9 (81.8%, floor) | 11 (100.0%) | 0 | no |
-| Thursday 11 August 1887 | 8 | 9 | 7 (77.8%, floor) | 9 (100.0%) | 0 | no |
+| Tuesday 19 July 1887 | 8 | 20 | 18 (90.0%, floor) | 19 (95.0%) | 1 (`Wi[e]`) | yes (Werchota.ai, 22 Dec 2026) |
+| Wednesday 20 July 1887 | 8 | 7 | 6 (85.7%, floor) | 7 (100.0%) | 0 | yes (Werchota.ai, 22 Dec 2026) |
+| Friday 22 July 1887 | 8 | 20 | 20 (100.0%) | 20 (100.0%) | 0 | yes (Werchota.ai, 22 Dec 2026) |
+| Saturday 23 July 1887 | 7 | 12 | 12 (100.0%) | 12 (100.0%) | 0 | yes (Werchota.ai, 22 Dec 2026) |
+| Tuesday 26 July 1887 | 8 | 21 | 19 (90.5%, floor) | 20 (95.2%) | 1 (`Kom[t]`) | yes (Werchota.ai, 22 Dec 2026) |
+| Thursday 28 July 1887 | 8 | 7 | 6 (85.7%, floor) | 6 (85.7%) | 1 (`Nich[t]`) | yes (Werchota.ai, 22 Dec 2026) |
+| Saturday 30 July 1887 | 8 | 11 | 9 (81.8%, floor) | 11 (100.0%) | 0 | yes (Werchota.ai, 22 Dec 2026) |
+| Thursday 11 August 1887 | 8 | 9 | 7 (77.8%, floor) | 9 (100.0%) | 0 | yes (Werchota.ai, 22 Dec 2026) |
 | All eight | | 107 | 97 (90.7%) | 104 (97.2%) | 3 | |
 
 Clear text inside `{ }` (the heading `H. D. 4.`, day/hour numerals `3`, `4`, `5`, `7`, and clear abbreviated openings/closings such as `Mttw. Fr. Brf. Hrzl.Dnk.`, `Mein Alles. Ewg Dn!`, `Postlagern.`) is left uncounted.
@@ -112,13 +112,13 @@ Every departure from the key is listed in `slips.tsv` and marked `[ ]` in the re
 - [x] siblings: scanned all 350 page-8 issues of *Kölnische Zeitung* for 1887 plus 200 non-page-8 advertisement pages (pages 4, 6, 7, 9, 10) for July-August 1887, and searched 1886-1888 for `H. D. 4.` and series tokens; found these eight notices and nothing further in this cipher.
 - [x] clear-pages: no printed solution or editorial comment found.
 - [x] known-keys: no prior key needed; recovered from ciphertext alone.
-- [x] print: web searches and repository checks found no prior mention or reading of this series.
+- [x] print: initial repository and web searches on 29 December 2026 missed it; a retrospective audit on 29 December 2026 found the prior online publication by Malcolm Werchota / Werchota.ai (22 December 2026) in `werchota-ai/discoveries`.
 - [x] key-rebuild: complete (`derive_key.py`).
 - [x] retry: every letter verified by two copies (the second blind) on native 4940 x 7092 px scan crops.
 
 ## Prior art
 
-Searches of 29 December 2026 across this repository's targets, open and closed issues, and pull requests, and web searches for *Kölnische Zeitung*, `Wydpa`, `Opnarai`, `Xgaex` and `H. D. 4.` returned no prior reading.
+Malcolm Werchota (Werchota.ai) published the first reading of this eight-notice *Kölnische Zeitung* `H. D. 4.` series and its 25-letter (`i = j`) Caesar +4 key on 22 December 2026 — seven days before PR #4976 — at `https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-cologne-1887` and `https://portal.werchota.ai/koeln-1887/`. Our initial 29 December 2026 search across this repository's targets, issues, pull requests and the web missed that repository; the overlap was identified during a retrospective audit after PR #4976 was merged. Our solution was carried out independently from the scans, but Werchota.ai was first (`outcome.first_break: false`, `outcome.class: "already solved"`). Consistent with the maintainers' handling of prior Werchota.ai publications in #5177 and #5222, we leave retention or disposition of this already-merged folder to the maintainers.
 
 ## Sources and licence
 
@@ -130,4 +130,5 @@ For each notice (`<date>` = 1887-07-19, 1887-07-20, 1887-07-22, 1887-07-23, 1887
 
 ## Credit
 
-Andrew Beling, with AI agents, 29 December 2026: discovery of all eight notices, native-scan transcriptions, blind second transcriptions, ciphertext-only key recovery, readings, translations and verification. No person has compared the letters with the scans yet.
+- **Malcolm Werchota (Werchota.ai), 22 December 2026:** first published solution of all eight `H. D. 4.` notices and the 25-letter (`i = j`) Caesar +4 key (`https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-cologne-1887`, `https://portal.werchota.ai/koeln-1887/`).
+- **Andrew Beling, with AI agents, 29 December 2026:** independent discovery of the eight notices, native-scan transcriptions, blind second transcriptions, ciphertext-only key recovery, readings, translations and verification. No person has compared the letters with the scans yet.

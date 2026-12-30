@@ -1,0 +1,33 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+no. 168 B1 word 2	3.2 3.3 4.1 4.2 4.3	bnfkbmcnak	bn[bl]bmcnak[dn]	marked
+no. 168 B1 word 3	5.1 5.2 5.3 6.1 6.2 6.3 7.1 7.2 7.3	alfpbmdoepakcnakdn	alfpbm[bl]doepakcnakdn	marked
+no. 168 B1 word 4	8.1 8.2 8.3 9.1 9.2 9.3 10.1 10.2	eocmdk######cmfk	eocmdk[amdncn]cmfk	marked
+no. 168 B1 word 6	11.3 12.1 12.2	bndpfp	bndpfp[fl]	marked
+no. 168 B1 word 11	17.3 18.1 18.2 18.3	bn######	bn[dpfpfl]	marked
+no. 168 B1 word 12	19.1 19.2 19.3 20.1 20.2 20.3 21.1	akfkcmeoambpdl	[ep]akfkcmeoambpdl	marked
+no. 168 B1 word 14	24.2 24.3 25.1 25.2 25.3 26.1 26.2 26.3	bnbmdnepcmbocm##	bnbmdnepcmbocm[do]	marked
+no. 168 B1 word 15	27.1 27.2 27.3 28.1 28.2 28.3	bnblbmcn####	bnblbmcn[akbl]	marked
+no. 168 B1 word 16	29.1 29.2 29.3	bobmfk	[cm]bmfk	marked
+no. 168 B1 word 20	36.2 36.3 37.1 37.2 37.3 38.1	emblbmcnakdn	[bn]blbmcnakdn	marked
+no. 168 B1 word 21	38.2 38.3 39.1 39.2 39.3 40.1 40.2 40.3	bnfpbmbldoamdncn	[al]fpbmbldoamdncn	marked
+no. 168 B1 word 22	41.1 41.2 41.3 42.1 42.2 42.3 43.1 43.2 43.3 44.1	bmbmbo##bmcmfpdnfpfl	[cnak]bo[cn]bmcmfpdnfpfl	marked
+no. 168 B1 word 25	48.3 49.1 49.2 49.3 50.1 50.2 50.3 51.1	akeleo##eocpfpfl	akel[bmcm]eo[dp]fpfl	marked
+no. 168 B1 word 26	51.2 51.3 52.1 52.2 52.3	cpblckblan	cpbl[bm]blan	marked
+no. 168 B1 word 30	57.2 57.3 58.1 58.2 58.3 59.1 59.2 59.3 60.1 60.2 60.3	dpanakeo##dnckepcmanak	dpanak[bmdo]dnckepcmanak	marked
+no. 168 B1 word 31	61.1 61.2 61.3 62.1 62.2 62.3	bocmdocncncm	bocmdo[dn]cncm	marked
+no. 168 B1 word 41	76.1 76.2 76.3 77.1 77.2 77.3 78.1	cmcmeoaodneodn	##############	unread
+no. 168 B1 word 43	80.1 80.2 80.3 81.1 81.2 81.3 82.1 82.2 82.3 83.1 83.2 83.3	cnepdobodkdnfp##dofleoak	cnepdo[bp]dkdnfp[bl]dofleoak	marked
+no. 168 B1 word 44	84.1 84.2 84.3 85.1 85.2 85.3	######fpflbl	[fpbmbl]fpflbl	marked
+no. 168 B1 word 48	91.3 92.1 92.2 92.3	bncnbodn	[al]cn[dp]bodn	marked
+no. 168 B1 word 49	93.1 93.2 93.3 94.1 94.2 94.3	doblcnalanak	doblcn[ak]anak	marked
+no. 168 B1 word 54	102.1 102.2 102.3 103.1 103.2 103.3	docmfpam##cn	docmfpam[dn]cn	marked
+no. 168 B1 word 55	104.1 104.2 104.3 105.1 105.2 105.3	bmcmdnak####	bmcmdnak[eobl]	marked
+no. 168 B2 word 59	4.1 4.2 4.3 5.1 5.2 5.3	bnbmepcmbocm	bnbm[dn]epcmbocm	marked
+no. 168 B2 word 61	6.2 6.3 7.1 7.2 7.3 8.1 8.2 8.3 9.1	bnblbldocmeoeoekel	[alam]bldocmeoeoekel	marked
+no. 168 B2 word 62	9.2 9.3 10.1 10.2 10.3 11.1 11.2 11.3 12.1 12.2 12.3 13.1 13.2	bmcmalbn##bmcp##bleocpdpel	bmcmalbn[ak]bm[dpfm]bleo[dn]dpel	marked
+no. 168 B2 word 63	13.3 14.1 14.2 14.3 15.1 15.2 15.3	amakamblalfpdn	amak[eo]blalfpdn	marked
+no. 168 B3 word 65	3.2 3.3 4.1 4.2 4.3	aoblalamdp	aoblal[fpfl]	marked
+no. 168 B3 word 66	5.1 5.2 5.3 6.1 6.2 6.3 7.1 7.2 7.3 8.1	fpakepcmbmblcnalepbl	fpakepcmbmblcnalep[dndn]	marked
+no. 168 B3 word 67	8.2 8.3 9.1 9.2 9.3 10.1	akbleobn##fk	[cn]akbleo[epak]fk	marked
+no. 168 B3 word 68	10.2 10.3 11.1 11.2 11.3 12.1 12.2 13.1 13.2 13.3	epcoboblfkalep##cn##	epcoboblfkalep[dndn]	marked

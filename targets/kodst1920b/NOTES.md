@@ -1,6 +1,6 @@
 # kodst1920b: 113 Additional Polish General Staff Kod St I Telegrams (January–December 1920, CAW-WBH I.301.8.640 & I.301.8.652)
 
-Status: read in part (`3684 / 6912 = 53.3%` exact words under the `targets/kodst1920/replay.py` space-separated word-count rule across 113 dispatches: `0` read with short-text floor, `91` read in part, `22` decoded, not read; `0.0%` unmarked differences on `docs/_replay.py kodst1920b --check`).
+Status: read in part (`3696 / 6906 = 53.5%` exact words under the `targets/kodst1920/replay.py` space-separated word-count rule across 113 dispatches, including 20 verified values of George Lasry in `6735`: `0` read with short-text floor, `92` read in part, `21` decoded, not read; `0.0%` unmarked differences on `docs/_replay.py kodst1920b --check`).
 
 ## 1. Scope and Consolidation
 
@@ -23,7 +23,7 @@ Only Grade A and Grade B entries from published `targets/kodst1920/key.tsv` (exc
 
 ## Remaining gaps
 
-- 3228 bracketed or unread words across the 113 dispatches caused by unvalued 4-digit `Kod St I` codebook units, Grade-C/disputed entries, and supplied Polish inflections - blocker: no-key-material; the original 1919–1920 Polish General Staff `Kod St I` codebook is not known to survive.
+- 3210 bracketed or unread words across the 113 dispatches caused by unvalued 4-digit `Kod St I` codebook units, Grade-C/disputed entries, and supplied Polish inflections - blocker: no-key-material; the original 1919–1920 Polish General Staff `Kod St I` codebook is not known to survive.
 
 ## Escalation
 
@@ -37,6 +37,26 @@ Only Grade A and Grade B entries from published `targets/kodst1920/key.tsv` (exc
 
 ## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
 
-George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) were not raised by his until the verification below.
 
 - Warsaw to Vienna, 8 January 1920 (No. 434/II) — catalogue 6735: https://www.ww1ciphers.com/m/2145 (Code groups read: ww1ciphers 72, Cyphersolver 54, total 82). Credit asked: Feng-Yi Wang — first reading, Cyphersolver targets/kodst1920b (commit 530dccb68, 23 Dec 2026); George Lasry — fuller reading on ww1ciphers (18 further code units), first published 2026-12-27 (site commit edbb98973); Craig Vander Galien — Kod St I code table (targets/kodst1920/key.tsv, 11-12 Dec 2026): 54 of the read units; George Lasry — further table values (ww1ciphers Kod St I page): 18 of the read units
+
+## Verification of George Lasry's readings (30 December 2026)
+
+Checked his reading of catalogue `6735` (ww1ciphers m/2145) unit by unit against our transcription
+(`texts/6735_sheet.txt`), sheet key `1386954072` and `key.tsv`; rows in `lasry_verification.tsv`.
+
+- He reads 23 code units that our reading left open. 5 are key-verified: `key.tsv` already holds the same value at
+  grade C, which `replay.py` did not count (`8500` en twice, `2215` ch, `3779` j, `9869` go). 15 are
+  consistency-verified: the same frame unit carries the same value with sense in at least one more place of
+  `targets/kodst1920` or this target (`7252` naby: 6507 "celem nabycia"; `9100` acji: 6430 "kompromitacji szyfru";
+  `6955` umocni: 6392; `3309` pół: 6418 "i pół miljona"; `3612` stał twice: 6682 "na stałe", 6414; `7519` doświadcz:
+  6357; `6997` wojny: 6685, 6502, 6796; `7540` i: 6651 "i inne rosyjskie fabryki"; `4270` inne: 6324 "na inne cele";
+  `3042` całą: 6406 "całą służbę"; `1719` wydaw: 6468 "wydawanie"; `4869` twa: 6799, 6810 "Łotwą"; `7029` rok: 6507
+  "pyroksylin", 6793; `7790` 18: 6574 "od 18 do 50 lat"). 3 are one-off values, plausible only: `4280` publik,
+  `6586` polow, `2017` świat. No transcription differences; none rejected.
+- `6735`: 17 / 51 words (0.333, decoded, not read) before; his claim 72 groups of 82 against our 54; after, 29 / 45
+  words (0.644), read in part (reading review B by the verification agent, a model). The verified values apply to
+  `6735` only (`replay.py` overlay from `lasry_verification.tsv`); `key.tsv` is unchanged, and the other dispatches
+  where the same units occur were not re-read.
+- Target: 3684 / 6912 (0.533) -> 3696 / 6906 (0.535). Class unchanged (read in part).

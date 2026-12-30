@@ -71,7 +71,7 @@ Ten unfinished working leaves in this mixed dossier show no sustained solution. 
 
 ## Remaining gaps
 
-- 6189, 10642, numerals, denominations and payment formulas - blocker: illegible; displaced strips, short groups and a worksheet that skips the damaged run.
+- 6189, 10642, numerals, denominations and payment formulas - blocker: illegible; displaced strips, short groups and a worksheet that skips the damaged run. George Lasry's ww1ciphers reading of 10642 (30 Dec 2026) fills it with letter corrections against the key; none verified (see `lasry_verification.md`).
 - 6191, 6197, 6203 and 6205, names, clauses and slashed digits - blocker: illegible; surviving copies or worksheet disagree or end before the disputed text.
 - 6196, 6199, 6204 and U40, introductions, place names and references - blocker: too-short; isolated damaged forms have no intact parallel.
 - 6200–6202, damaged protest, driver and surveillance clauses - blocker: no-key-material; no period table or uncorrupted parallel settles these slips or the last group boundaries.
@@ -117,3 +117,13 @@ Jakub Frąckiewicz (`kubafracek`, AI-assisted with `Gemini Helium High`, orchest
 George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
 
 - Document 10642 = ww1ciphers m/15053: https://www.ww1ciphers.com/m/15053 (Read: ww1ciphers 0 of 64 code groups with a value (reading with 3 gaps); Cyphersolver decoded, not read (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 14 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-28)
+
+## Verification of George Lasry's reading (30 December 2026)
+
+His reading of 10642 (ww1ciphers m/15053) was checked against our transcription and the curated key
+([lasry_verification.md](lasry_verification.md), [lasry_verification.tsv](lasry_verification.tsv)). His groups match
+ours except group 10 (his 351348, our 391348), which lies in an unread run. Each word he reads beyond ours carries a
+bracketed letter that the key reads otherwise at every occurrence in the corpus (36 = п, against his `про[ш]у`; 65 = ю,
+42 = а, 71 = д, 26 = ш, 34 = ы, 96 = х, 83 = ф likewise), so these are corrections, not key values; two key-given
+single letters border unread runs. Verified: 0 of 11 units. 10642 stays decoded, not read, at 9/25, and
+`fraction_read` stays 359/453.

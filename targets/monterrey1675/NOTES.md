@@ -302,6 +302,12 @@ Integrated from PR #1217 (Andrew Beling) by Claude (AI agent) for Daniel Bourdea
 
 ## Transcription doubts
 
+Three places of 3 July that Brice Dudout asks about (issue #5313, 30 December 2026). He looked at each once, without the expected word; only one of his three control signs came out right, so his choices do not count, and nothing is changed. In this round we asked BNE Digital for the pages by script and it refused, so we did not look.
+
+- in / on (3 Jul, 235R l15, sign 10) - read: left open, a hole; checked: image, decode, transcription; `in` gives "vencido"; see the entry below
+- so (3 Jul, 235R l23, sign 8) - read: so (mo), a hole; checked: image, decode, transcription; 10 would give "subsidios"
+- 18 (3 Jul, 236L l24, sign 17) - read: 18 (s), a hole; checked: image, decode, transcription; 13 would give "tiene"; the doubt is the second figure
+
 - 80 / `to`, 50 / `so`, 21 / 24, 13 / 18 / 19, b / 6 (all three letters, 26 Dec) - read: as both new blind readers wrote them; checked: image, decode, transcription; the readers were warned of the pairs and the places where they disagreed are in `transcription/reread_2026-12-26/disputes.tsv`.
 - 63 / 69 (14 Aug, 152L l11) - read: left open, a hole; checked: image, decode; both readers wrote both signs, the sentence wants 69, "tan desnudo".
 - 25 / 26 (14 Aug, 151R l15) and 23 / 25 (14 Aug, 152L l13) - read: 26 by the rule, and left open; both words are holes; checked: image, decode; both readers wrote both signs and the image does not settle them; the sentence wants 25 ("podiamos") and 23 ("una").

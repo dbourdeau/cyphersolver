@@ -10,7 +10,7 @@
    "date": "28 December 1920",
    "year": 1920,
    "country": "Soviet Russia",
-   "route": "Sevastopol → unknown (second call sign unclear)",
+   "route": "Nikolaev to Sevastopol",
    "language": "Russian",
    "cleartext_in_document": "separate passages",
    "plaintext": {
@@ -62,8 +62,10 @@
  "conditions": {
   "first_date": "2026-12-24",
   "prior_solution": {
-   "exists": "no",
-   "where": "No reading on the sheet, in the repository, its issues or the HCPortal AI register."
+   "exists": "in archive",
+   "found": "after reading",
+   "used": false,
+   "where": "The Polish cipher bureau's translation no. 1245 of 3 January 1921, CAW-WBH I.301.8.632/9 p. 26 (found by Craig Vander Galien, issue #5400)."
   },
   "inputs": [
    "images",
@@ -76,7 +78,7 @@
   "models": [
    "Claude (Anthropic)"
   ],
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -118,6 +120,12 @@
    "kind": "reading",
    "what": "Contributor’s reading re-marked letter by letter; 13 of 22 cipher words as the figures stand.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "The bureau's Polish translation found in I.301.8.632/9 p. 26 (issue #5400). It confirms the reading, the icebreaker included, and gives the route, the number and the names.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -131,7 +139,8 @@
   ],
   "verification": [
    "key confirms",
-   "matched control"
+   "matched control",
+   "contemporary decipherment"
   ],
   "provenance": "contributed",
   "credits": [
@@ -153,6 +162,13 @@
     "role": "identification",
     "date": "2026-12",
     "note": "Catalogued the message (catalogue survey of CAW-WBH I.301.8)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "identification",
+    "date": "2026-12-30",
+    "note": "Found the bureau's translation of 3 January 1921 and compared it with the reading (with Google Gemini and Claude).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5400"
    }
   ],
   "texts": [
@@ -170,13 +186,13 @@
     "holes": 9,
     "read_share": 0.590909,
     "summary": "An icebreaker, Gaidamak, is at Sevastopol; the sender asks for it at Nikolaev, so that manganese ore can go by water to Odessa in exchange for coal arriving on an English steamer.",
-    "note": "A word with any bracketed letter is a hole.",
+    "note": "A word with any bracketed letter is a hole. The bureau's Polish translation agrees; it does not give the Russian words, so no hole is closed by it.",
     "reading_review": {
      "grade": "B",
      "by": "Issue review of #3617 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-25",
-     "note": "The cipher passages run on from the clear words and make one connected request. 13 of 22 words come out letter for letter. “Icebreaker” rests on a garbled stretch (лб·чкол), so the reading of that word is likely, not certain."
+     "note": "The cipher passages run on from the clear words and make one connected request. 13 of 22 words come out letter for letter. “Icebreaker” rests on a garbled stretch (лб·чкол), so the reading of that word is likely, not certain. 30 Dec 2026: the bureau's translation confirms the icebreaker."
     }
    }
   ],
@@ -188,9 +204,9 @@
     "detail": "Figures to be compared with the scan again; a second reception not searched for."
    },
    {
-    "item": "Two names and some words in clear",
+    "item": "Some words in clear",
     "blocker": "workable",
-    "detail": "Polish copyist’s spelling, not settled."
+    "detail": "Polish copyist's spelling; the sense is known from the bureau's translation."
    }
   ],
   "fraction_read": 0.590909,

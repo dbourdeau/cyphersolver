@@ -39,7 +39,7 @@
   },
   {
    "id": "1937-02",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de Euskadi, Gobierno Vasco, Presidencia, Delegación en Londres (Lizaso), legajo 256-01; Badator images 001_01033_see telegrams.tsv",
    "date": "February 1937",
    "year": 1937,
@@ -209,7 +209,7 @@
   },
   {
    "id": "1937-07",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de Euskadi, Gobierno Vasco, Presidencia, Delegación en Londres (Lizaso), legajo 256-01; Badator images 001_01033_see telegrams.tsv",
    "date": "July 1937",
    "year": 1937,
@@ -240,13 +240,48 @@
     "image_quality": "good",
     "notes": "two blind copies by AI agents, differences settled on the image"
    }
+  },
+  {
+   "id": "bayonne-4568",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de Euskadi, signatura 23.6 (2), Badator 3431674, folder 0001/027943, image 3",
+   "date": "1937-03-26",
+   "year": 1937,
+   "country": "Spain",
+   "route": "Basque Government, Bilbao -> delegation in Bayonne",
+   "places": {
+    "from": "Bilbao",
+    "to": "Bayonne"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet; a clear report on the camphor stands below the groups."
+   },
+   "length": {
+    "tokens": 18,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "vandergalien_2026-12/transcription_4568.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHE image (not reproduced)",
+    "image_quality": "good",
+    "notes": "All 18 groups compared with the image in the review of issue #5428 by an AI agent: they agree."
+   }
   }
  ],
  "system": {
   "types": [
    "code"
   ],
-  "summary": "Book code on a Spanish-English pocket dictionary renumbered in ink: five figures = page (3) and entry (2). Grammar sheet \"685\" for persons, tenses, participle, gerund/plural, plural and EUZKADI; groups 2AABB = two letters from the slide strip in the key file (images 00264-00265); groups 1MMNN with MM = NN + 9 = entry NN of a numbered list of names (not in the file); numbers in letters by a reversed table; clear words mixed in.",
+  "summary": "Book code on a Spanish-English pocket dictionary renumbered in ink: five figures = page (3) and entry (2). Grammar sheet \"685\" for persons, tenses, participle, gerund/plural, plural and EUZKADI; groups 2AABB = two letters from the slide strip in the key file (images 00264-00265); groups 1MMNN with MM = NN + 9 = entry NN of a printed list of names (images 281-282); numbers in letters by a reversed table; clear words mixed in.",
   "symbol_kind": "digits",
   "distinct_symbols": "unknown",
   "diacritics": {
@@ -288,7 +323,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-03",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -329,47 +364,59 @@
    "kind": "verification",
    "what": "Second independent check: the two-letter table found in the key file (slide strip, images 00264-00265), agreeing with every cell; all 47 corrected groups looked at on the image (46 as copied, one undecided); tense marks 68507-68512 read as the perfect, as sheet 685 says.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Issue #5428 (Craig Vander Galien, with AI models): the printed list of names (legajo 271-03, images 281-282), the sheet with the second letter alphabet (image 287), and two January 1937 radiograms with clear copies that confirm 89330 = se and 89321 = satisfacer. Catalogue 4568 read with the same code: 10 of 12 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Review of #5428 (AI agent): sheets copied from the images and run over groups.tsv. 14487 of 14706 code groups read (98.5%); no value found earlier by context or test goes against the sheets.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "not applicable",
   "method": "read with known key",
-  "method_basis": "The code book of the time (AHE 271-03): every dictionary group counted on the page image; values added after the frozen tests are marked tested or context in groups.tsv. The main count (95.6%) includes 340 groups whose added value passed a frozen test; without them it is 13716 of 14706 (93.3%). Context values and our corrections are counted apart (count.py).",
+  "method_basis": "The code book of the time (AHE 271-03): every dictionary group counted on the page image, with its grammar sheet, letter strip, printed list of names and second letter alphabet. Values by context and our corrections are not counted.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.956,
+  "fraction_read": 0.985,
   "fraction_read_method": "measured",
-  "fraction_read_source": "count.py: 14056 of 14706 code groups read without context values; 13716 (93.3%) without the 340 tested values either; 14488 (98.5%) with context values. The fifteen telegrams in the second code are in targets/lizaso1937b and are not counted here.",
+  "fraction_read_source": "vandergalien_2026-12/recount.py: 14487 of 14706 code groups of the London file read from keys of the time; 80 more by context, 47 corrected and 92 open are not counted. The fifteen telegrams in the second code are in targets/lizaso1937b. Catalogue 4568 is counted apart: 16 of 18 groups.",
   "verification": [
    "independent verification",
    "contemporary decipherment",
    "key confirms"
   ],
   "provenance": "contributed",
-  "key_file": "key_values_used.tsv",
+  "key_file": [
+   "key_values_used.tsv",
+   "vandergalien_2026-12/list_1MMNN.tsv",
+   "vandergalien_2026-12/key_second_alphabet.tsv"
+  ],
   "gaps": [
    {
-    "item": "numbered list of names",
+    "item": "five dictionary pages and most of a sixth not in the scan (474, 476, 684, 686, 892, 893)",
     "blocker": "no-key-material",
-    "detail": "The list is not in the file: 296 groups by context only, 88 open."
+    "detail": "another copy of the same pocket dictionary would settle them"
    },
    {
-    "item": "six dictionary pages not in the scan (474, 476, 684, 686, 892, 893)",
-    "blocker": "no-key-material",
-    "detail": "13 groups open, others by context; another copy of the same pocket dictionary would settle them."
-   },
-   {
-    "item": "second letter alphabet of February 1937 and a few unread letter groups",
-    "blocker": "no-key-material",
-    "detail": "The table is not in the key file; rebuilt from context, not counted."
-   },
-   {
-    "item": "slips and lost figures",
+    "item": "slips, lost figures, ten groups 1xxxx that do not fit the list, letter groups that give no word",
     "blocker": "needs-physical-access",
-    "detail": "47 groups corrected by us and not counted, groups on page or entry numbers the dictionary does not have, and figures lost in punch holes; no second copy of the telegrams is in the file."
+    "detail": "only another copy of the telegrams would settle them"
    }
   ],
   "credits": [
@@ -385,6 +432,19 @@
     "role": "solution",
     "note": "transcription, decoding with the file's key, tests, readings and translations, with AI agents",
     "date": "2026-12-22"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "Found the printed list of names and the sheet with the second letter alphabet, two clear copies that settle two values, and read catalogue 4568 (issue #5428), with AI models.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5428"
+   },
+   {
+    "who": "larragan",
+    "role": "key or decipherment used",
+    "date": "2026-10-22",
+    "note": "First page of the list of names, published in post CDXXVI of his blog (as cited in issue #5428)."
    }
   ],
   "parts": [
@@ -396,7 +456,7 @@
    {
     "label": "Telegrams of February 1937 (27)",
     "method": "read with known key",
-    "extent": "partial"
+    "extent": "complete"
    },
    {
     "label": "Telegrams of March 1937 (23)",
@@ -421,7 +481,12 @@
    {
     "label": "Telegrams of July 1937 (43)",
     "method": "read with known key",
-    "extent": "partial"
+    "extent": "complete"
+   },
+   {
+    "label": "Bilbao to Bayonne, 25-26 March 1937 (catalogue 4568)",
+    "method": "read with known key",
+    "extent": "complete"
    }
   ],
   "texts": [
@@ -432,28 +497,40 @@
     "language": "es",
     "state": "read",
     "cipher_words": 342,
-    "holes": 5,
+    "holes": 0,
     "decryption": "decryption_1937-01.txt",
     "reading": "reading_1937-01.md",
     "translation": "translation_1937-01.md",
-    "read_share": 0.985,
-    "reading_review": {"grade": "B", "by": "PR review of #3221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."},
-    "summary": "8 telegrams; 337 of 342 code groups read without context values (98.5%), 341 with them (99.7%); 332 (97.1%) without the 5 tested values either."
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."
+    },
+    "summary": "8 telegrams; 342 of 342 code groups read from keys of the time (100.0%)."
    },
    {
     "doc": "1937-02",
     "label": "Telegrams of February 1937 (27)",
     "transcription": "transcription_1937-02.txt",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 1207,
-    "holes": 66,
+    "holes": 24,
     "decryption": "decryption_1937-02.txt",
     "reading": "reading_1937-02.md",
     "translation": "translation_1937-02.md",
-    "read_share": 0.945,
-    "reading_review": {"grade": "B", "by": "PR review of #3221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."},
-    "summary": "27 telegrams; 1141 of 1207 code groups read without context values (94.5%), 1191 with them (98.7%); 1132 (93.8%) without the 9 tested values either."
+    "read_share": 0.98,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."
+    },
+    "summary": "27 telegrams; 1183 of 1207 code groups read from keys of the time (98.0%)."
    },
    {
     "doc": "1937-03",
@@ -462,13 +539,19 @@
     "language": "es",
     "state": "read",
     "cipher_words": 1090,
-    "holes": 36,
+    "holes": 18,
     "decryption": "decryption_1937-03.txt",
     "reading": "reading_1937-03.md",
     "translation": "translation_1937-03.md",
-    "read_share": 0.967,
-    "reading_review": {"grade": "B", "by": "PR review of #3221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."},
-    "summary": "23 telegrams; 1054 of 1090 code groups read without context values (96.7%), 1075 with them (98.6%); 1026 (94.1%) without the 28 tested values either."
+    "read_share": 0.983,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."
+    },
+    "summary": "23 telegrams; 1072 of 1090 code groups read from keys of the time (98.3%)."
    },
    {
     "doc": "1937-04",
@@ -477,13 +560,19 @@
     "language": "es",
     "state": "read",
     "cipher_words": 959,
-    "holes": 23,
+    "holes": 15,
     "decryption": "decryption_1937-04.txt",
     "reading": "reading_1937-04.md",
     "translation": "translation_1937-04.md",
-    "read_share": 0.976,
-    "reading_review": {"grade": "B", "by": "PR review of #3221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."},
-    "summary": "10 telegrams; 936 of 959 code groups read without context values (97.6%), 944 with them (98.4%); 917 (95.6%) without the 19 tested values either."
+    "read_share": 0.984,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."
+    },
+    "summary": "10 telegrams; 944 of 959 code groups read from keys of the time (98.4%)."
    },
    {
     "doc": "1937-05",
@@ -492,13 +581,19 @@
     "language": "es",
     "state": "read",
     "cipher_words": 2161,
-    "holes": 93,
+    "holes": 31,
     "decryption": "decryption_1937-05.txt",
     "reading": "reading_1937-05.md",
     "translation": "translation_1937-05.md",
-    "read_share": 0.957,
-    "reading_review": {"grade": "B", "by": "PR review of #3221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."},
-    "summary": "36 telegrams; 2068 of 2161 code groups read without context values (95.7%), 2117 with them (98.0%); 2014 (93.2%) without the 54 tested values either."
+    "read_share": 0.986,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."
+    },
+    "summary": "36 telegrams; 2130 of 2161 code groups read from keys of the time (98.6%)."
    },
    {
     "doc": "1937-06",
@@ -507,28 +602,62 @@
     "language": "es",
     "state": "read",
     "cipher_words": 5612,
-    "holes": 237,
+    "holes": 68,
     "decryption": "decryption_1937-06.txt",
     "reading": "reading_1937-06.md",
     "translation": "translation_1937-06.md",
-    "read_share": 0.958,
-    "reading_review": {"grade": "B", "by": "PR review of #3221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."},
-    "summary": "73 telegrams; 5375 of 5612 code groups read without context values (95.8%), 5542 with them (98.8%); 5244 (93.4%) without the 131 tested values either."
+    "read_share": 0.988,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."
+    },
+    "summary": "73 telegrams; 5544 of 5612 code groups read from keys of the time (98.8%)."
    },
    {
     "doc": "1937-07",
     "label": "Telegrams of July 1937 (43)",
     "transcription": "transcription_1937-07.txt",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 3335,
-    "holes": 190,
+    "holes": 63,
     "decryption": "decryption_1937-07.txt",
     "reading": "reading_1937-07.md",
     "translation": "translation_1937-07.md",
-    "read_share": 0.943,
-    "reading_review": {"grade": "B", "by": "PR review of #3221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."},
-    "summary": "43 telegrams; 3145 of 3335 code groups read without context values (94.3%), 3278 with them (98.3%); 3051 (91.5%) without the 94 tested values either."
+    "read_share": 0.981,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3221 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Sampled telegrams read as sentences: coherent telegraphic Spanish with marked holes; a few odd words are left as sent. English agrees."
+    },
+    "summary": "43 telegrams; 3272 of 3335 code groups read from keys of the time (98.1%)."
+   },
+   {
+    "doc": "bayonne-4568",
+    "label": "Bilbao to Bayonne, 25-26 March 1937 (catalogue 4568)",
+    "transcription": "vandergalien_2026-12/transcription_4568.txt",
+    "language": "es",
+    "state": "read",
+    "cipher_words": 12,
+    "holes": 2,
+    "floor_used": true,
+    "decryption": "vandergalien_2026-12/decryption_4568.txt",
+    "reading": "vandergalien_2026-12/reading_4568.md",
+    "translation": "vandergalien_2026-12/translation_4568.md",
+    "read_share": 0.833,
+    "summary": "When the camphor from Paris arrives, ship it to Bilbao by motor boat.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5428 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "One whole sentence. Two holes, both slips; the clear report on the same sheet speaks of camphor shipped to Bilbao."
+    }
    }
   ]
  }

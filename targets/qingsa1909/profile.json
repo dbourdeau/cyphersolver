@@ -125,10 +125,19 @@
       "kind": "literature search",
       "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Checked George Lasry's ww1ciphers reading of 2049 on our transcription against every Hong key of the repository (t331, 7150 H1, luzhengxiang1907 key and parallels, Dudout's printed clears, cclodty, Johansson pairs) and the 2049 docket; consistency rule: two places or an outside source. 17 verified (32 -> 49 of 55); 5 differ from our transcription; 1 plausible.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The separate period clear form of 2199 supplies local alignments. The earlier Hong and Paris alignments, the corrected 7150 comparisons and the Shanghai witnesses support the deposited values. The key projects fragments of 2049.",
@@ -138,9 +147,9 @@
       "key recovered"
     ],
     "codes_open": {
-      "open": 21,
+      "open": 6,
       "total": 48,
-      "tokens_open": 23
+      "tokens_open": 6
     },
     "verification": [
       "matched control",
@@ -189,25 +198,25 @@
         "date": "2026-12",
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/6988",
-        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): https://www.ww1ciphers.com/m/6988 (1 September 1909 (cover sheet)) (https://www.ww1ciphers.com/m/6988). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): https://www.ww1ciphers.com/m/6988 (1 September 1909 (cover sheet)) (https://www.ww1ciphers.com/m/6988). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)). Verified on 30 Dec 2026 (lasry_verification.tsv): of the 23 units he reads that we did not, 17 are verified (16 by the Hong keys of the repository, 1 by consistency) and now counted (32 -> 49 of 55); 5 differ from our transcription, 1 is plausible only."
       }
     ],
     "key_file": "key.tsv",
     "gaps": [
       {
-        "item": "23 open groups in the deposited projection",
-        "blocker": "open-codes",
-        "detail": "7171 → 除 is confined to the 2049 docket branch. 1201 → 工, 6671 → 通, 6938 → 譯, the date numeral and the preferred 0305 remain open."
-      },
-      {
-        "item": "Digit-sensitive 章, 申 and 日",
-        "blocker": "illegible",
-        "detail": "2199 rows 2 and 3 allow different numerals for 章 and 申. The 2049 date alternative for 日 stays outside the coverage counts."
-      },
-      {
-        "item": "No surviving running plaintext for 2049 located",
+        "item": "2049 positions 7, 19, 25, 27 (0205, 0588, 3572, 3881) and 15 (2772 次)",
         "blocker": "workable",
-        "detail": "The docket summarizes 2049 and the period clear form belongs to separate dispatch 2199."
+        "detail": "George Lasry reads 0305 前, 0388 代, 3512 念, 3381 日 and 2972 本 on his transcription; ours differs. A second look at the images (2049 rows) would settle them; 3381 日 is already the independent reading at 27 (verification/DATE_CHECK.md)."
+      },
+      {
+        "item": "2049 position 17 (6693)",
+        "blocker": "no-key-material",
+        "detail": "遣 (George Lasry) fits 遣員代往, but the group occurs once; public telegraph code 6693 is 選."
+      },
+      {
+        "item": "2049 position 29 (2493)",
+        "blocker": "no-key-material",
+        "detail": "no value in any Hong key or in his reading."
       }
     ],
     "texts": [
@@ -218,15 +227,27 @@
           "transcription_2049_body.txt"
         ],
         "decryption": "decryption_2049.txt",
-        "reading": "reading_2049.txt",
-        "translation": "translation.md",
+        "reading": "reading_2049_lasry.md",
+        "translation": "translation_2049_lasry_en.md",
         "language": "zh",
-        "state": "decoded, not read",
+        "state": "read in part",
         "cipher_words": 55,
-        "holes": 23,
-        "summary": "The projection names the Copenhagen materials congress and provides fragments of the delegates’ roster, including 彬熙. The body remains fragmentary.",
-        "note": "32/55 groups have deposited values, including cross-message 派 and 電. The public 洪, the local 除, the digit-sensitive names and contextual proposals are outside this count."
+        "holes": 6,
+        "summary": "Sa Yintu reports that the legation, asked by the Ministry of Agriculture, Industry and Commerce to send an official to the Copenhagen materials congress, has dispatched Counsellor Zhang Zushen and Interpreter Bin Xi, and has telegraphed that ministry.",
+        "note": "49 of 55 body groups: the 32 deposited values plus 17 values of George Lasry verified on 30 Dec 2026 (lasry_verification.tsv: 16 by the repository's Hong keys, 1 by consistency). Five holes are places where his transcription differs from ours (0205, 0588, 3572, 3881 and 2772, read 次 here); 6693 遣 is plausible only; 2493 he leaves open. The public 洪 is outside the count.",
+        "read_share": 0.891,
+        "reading_review": {
+          "grade": "B",
+          "by": "verification agent (Claude), reading of 30 Dec 2026; not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Read the merged decryption as sentences: the congress, the ministry's request, the date, the two delegates with their ranks and the closing formula 除電農工商部外謹聞 all form and agree with the docket (除電農工商部外) and the 2199 clear form (章祖申, 彬熙). 次館 (our 2772) reads oddly where 本館 is expected. Grade B: 6 of 55 groups are holes."
+        }
       }
-    ]
+    ],
+    "fraction_read": 0.891,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "reading_2049_lasry.md (30 Dec 2026): 49 of 55 body groups of 2049 given a value, the 32 deposited values (positions_2049.tsv, column cross_message) plus 17 verified values of George Lasry (lasry_verification.tsv); the public 洪 is outside the count."
   }
 }

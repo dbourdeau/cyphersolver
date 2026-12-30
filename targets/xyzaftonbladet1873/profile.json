@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "target": "xyzaftonbladet1873",
+ "title": "X. Y. Z.: Gustaf to Ida in Aftonbladet, autumn 1873",
+ "documents": [
+  {
+   "id": "1873-09-30",
+   "read": "read in part",
+   "shelfmark": "Kungliga biblioteket, data.kb.se, Aftonbladet (Stockholm), 30 September 1873, p. 4 (data.kb.se dark-99901)",
+   "date": "30 September 1873",
+   "year": 1873,
+   "country": "Sweden",
+   "language": "Swedish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 119,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://data.kb.se/dark-99901/part/1/page/4",
+    "image_quality": "good",
+    "notes": "Contributor's agent; compared with the page image by an AI agent. No person has checked it."
+   }
+  },
+  {
+   "id": "1873-11-01",
+   "read": "read",
+   "shelfmark": "Kungliga biblioteket, data.kb.se, Aftonbladet (Stockholm), 1 November 1873, p. 4 (data.kb.se dark-100509)",
+   "date": "1 November 1873",
+   "year": 1873,
+   "country": "Sweden",
+   "language": "Swedish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 162,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://data.kb.se/dark-100509/part/1/page/4",
+    "image_quality": "good",
+    "notes": "Contributor's agent; compared with the page image by an AI agent. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The alphabet backwards, with two pairs that change places. Every pair works both ways.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "during attempt",
+   "used": false,
+   "where": "A reader who signs —l—n. printed the text of the first notice (1 August 1873) and the rule of the key in Oscarshamnsposten, 9 August 1873, p. 2; reprinted in Karlshamn, 13 August 1873 (as the contributor reports). The two autumn notices were not solved there."
+  },
+  "attack": "published key",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Key found by the contributor: The alphabet backwards, with two pairs that change places. Every pair works both ways.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 53 of 59 words. 2 of 2 notice(s) compared with the page image.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The rule was in print in August 1873; the contributor found the same key and then the article. A newspaper reader who signs —l—n. printed this rule in August 1873, with the text of the notice of 1 August. It gives connected Swedish in the two autumn notices too. C = Å is new: that reader wrote that Å is left out, but nåt is och (twice) and häåsä is tacka.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "transcription"
+  ],
+  "fraction_read": 0.8983,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "53 of 59 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "A newspaper reader who signs —l—n. printed this rule in August 1873, with the text of the notice of 1 August. It gives connected Swedish in the two autumn notices too. C = Å is new: that reader wrote that Å is left out, but nåt is och (twice) and häåsä is tacka."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ln-oscarshamnsposten-1873",
+    "role": "prior solution",
+    "date": "1873-08-09",
+    "source": "https://data.kb.se/dark-23926508/part/1/page/2",
+    "note": "The reader who signs —l—n. printed the text of the notice of 1 August 1873 and the rule of the key."
+   },
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5145",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5145)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "30 September 1873: Outsägli[g]t, Id[a], snä[l]la, evig[t]",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   },
+   {
+    "item": "1 November 1873: di[t]t, ald[ri]g",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1873-09-30",
+    "label": "30 September 1873",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "sv",
+    "cipher_words": 22,
+    "holes": 4,
+    "read_share": 0.8182,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5145 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "18 of 22 cipher words from the key; the sense is clear, with cut or damaged words. No person has checked it."
+    },
+    "summary": "He thanks her for portraits and asks for an answer in the newspaper."
+   },
+   {
+    "doc": "1873-11-01",
+    "label": "1 November 1873",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "sv",
+    "cipher_words": 37,
+    "holes": 2,
+    "read_share": 0.9459,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5145 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "35 of 37 cipher words from the key; connected Swedish sentences. No person has checked it."
+    },
+    "summary": "A journey because of his father, and a promise to write tomorrow."
+   }
+  ],
+  "first_break": false
+ }
+}

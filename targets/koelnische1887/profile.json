@@ -17,7 +17,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment printed with the notices or found elsewhere."
+    "source": "No decipherment printed with the notices; first published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries)."
    },
    "length": {
     "tokens": 103,
@@ -47,7 +47,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment printed with the notices or found elsewhere."
+    "source": "No decipherment printed with the notices; first published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries)."
    },
    "length": {
     "tokens": 45,
@@ -77,7 +77,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment printed with the notices or found elsewhere."
+    "source": "No decipherment printed with the notices; first published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries)."
    },
    "length": {
     "tokens": 94,
@@ -107,7 +107,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment printed with the notices or found elsewhere."
+    "source": "No decipherment printed with the notices; first published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries)."
    },
    "length": {
     "tokens": 68,
@@ -137,7 +137,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment printed with the notices or found elsewhere."
+    "source": "No decipherment printed with the notices; first published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries)."
    },
    "length": {
     "tokens": 91,
@@ -167,7 +167,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment printed with the notices or found elsewhere."
+    "source": "No decipherment printed with the notices; first published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries)."
    },
    "length": {
     "tokens": 35,
@@ -197,7 +197,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment printed with the notices or found elsewhere."
+    "source": "No decipherment printed with the notices; first published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries)."
    },
    "length": {
     "tokens": 58,
@@ -227,7 +227,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment printed with the notices or found elsewhere."
+    "source": "No decipherment printed with the notices; first published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries)."
    },
    "length": {
     "tokens": 43,
@@ -270,9 +270,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Searched this repository's targets, issues and pull requests, and the web on 29 December 2026; no prior reading found.",
-   "found": "not found",
+   "exists": "online",
+   "where": "Malcolm Werchota (Werchota.ai), https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-cologne-1887 and https://portal.werchota.ai/koeln-1887/ (published 22 December 2026, seven days before PR #4976): same eight Kölnische Zeitung H. D. 4. notices and 25-letter (i=j) Caesar +4 key.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -373,8 +373,9 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.784; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.476"
   },
-  "class": "read",
+  "class": "already solved",
   "key": "recovered",
+  "first_break": false,
   "method": "key recovered from ciphertext-only",
   "method_basis": "Uniform cyclic shift +4 over the 25-letter German alphabet (i=j), recovered directly from the ciphertext with no key sheet or crib.",
   "key_evidence": "One parameterless cyclic rule over 25 letters yields connected 1887 German across all eight notices: 97 of 107 cipher words (90.7%) exact from the scan alone, 104 of 107 (97.2%) with seven doubtful gutter/faded letters in context.",
@@ -396,10 +397,17 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "werchota",
+    "role": "prior solution",
+    "date": "2026-12-22",
+    "source": "https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-cologne-1887",
+    "note": "First published reading of all eight H. D. 4. Kölnische Zeitung notices and the 25-letter (i=j) Caesar +4 key (Werchota.ai, also at https://portal.werchota.ai/koeln-1887/)."
+   },
+   {
     "who": "ajbeling",
-    "role": "new cipher with solution",
+    "role": "solution",
     "date": "2026-12-29",
-    "note": "Andrew Beling, with AI agents: discovery of all eight notices in Deutsches Zeitungsportal / zeitpunkt.nrw, blind-checked transcriptions, ciphertext-only key recovery, readings and translations."
+    "note": "Andrew Beling, with AI agents: independent discovery of all eight notices in Deutsches Zeitungsportal / zeitpunkt.nrw, blind-checked transcriptions, ciphertext-only key recovery, readings and translations (prior publication by Werchota.ai found in retrospective audit)."
    }
   ],
   "gaps": [
@@ -556,6 +564,7 @@
     "summary": "Confirms letter 3 and that everything turned out well; sends many sweet kisses.",
     "note": "7 of 9 cipher words (0.778) exact from the scan alone; 2 holes: Br[i]f and Kue[s]e. Read by the floor for texts under 40 cipher words (at most 2 holes)."
    }
-  ]
+  ],
+  "notes": "First published online by Malcolm Werchota (Werchota.ai) on 22 December 2026 (werchota-ai/discoveries/tree/main/cipher-ads-cologne-1887), seven days before PR #4976. Retention or disposition of this merged folder is left to the maintainers (cf. #5177, #5222)."
  }
 }

@@ -249,6 +249,12 @@
       ],
       "what": "Corrected text of pp. 191-194 and split labels put into the main transcription and key at the maintainer's request (pull request 3524): 73 shapes, 36 with an old code, 37 new codes G52-G88, // (G02) = c; twelve missing lines added, two of them on pp. 195 and 198 with old labels. Pp. 195-198 not read again. Older files reproduced (11,344 of 14,626 letters as in the 1867 print, 0.776); main files now 13,621 of 15,852 (0.859): pp. 191-194 8,527 of 9,323 (0.915; before 6,498 of 8,385, 0.775), pp. 195-198 5,094 of 6,529 (0.780; before 4,846 of 6,241, 0.776). Not a test: the text was corrected with the print known and nine shape values were fitted with it (marked in key_bazin1573.tsv); without those signs pp. 191-194 give 8,191 of 8,932 (0.917). docs/_validate.py on the new files: reading -1.920 per letter, shuffled refit best -3.250, pass (-2.772 before). First transcription and key (tttzqw) kept in main_files_before_2026-12-25/. No human palaeographer has checked it.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Issue #5455 (Claude agents for Brice Dudout): p. 189 copied again; the folder's copy of the margin and of the cipher differs from the page at about 21 places. The folder's own blind copy of 5 Dec 2026 (verification/holdout_v1.txt), decoded with the key, supports him at p189.20, .22 and .27. The count of 114 of 125 is under doubt until the new copy is in the folder.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -294,6 +300,7 @@
       "sender or date identified",
       "catalogue correction"
     ],
+    "key_evidence": "Key found on p. 191 alone, then tested unchanged on lines 1-15 of p. 197 (0.5034 against 0.2782 for the best of 200 shuffled keys); the margin decipherment of p. 189 and the 1867 print of pp. 191-198 agree with it.",
     "fraction_read": 0.912,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
@@ -326,6 +333,11 @@
         "item": "Colbert338_pp191_198 unreadable signs (203 '?' tokens, 106 of them line ends at the fold) and, on pp. 195-198, first-pass twin-glyph ambiguities and mixed old labels",
         "blocker": "illegible",
         "detail": "Ink blots, inner-binding shadow, and close secretary-hand glyph pairs kept the automatic 12-word sentence clean share of the first reading at 0.167, so Document 2 is recorded as state 'decoded, not read'. Since 25 Dec 2026 pp. 191-194 stand corrected in the main files, with split labels, // = c and the missing lines. Pp. 195-198 are still to be transcribed again from the images; until then they keep the old labels."
+      },
+      {
+        "item": "Colbert338_pp189_190: about 21 places of the margin and the cipher of p. 189 are doubted (issue #5455)",
+        "blocker": "workable",
+        "detail": "take in the new copy offered by Brice Dudout, then count again"
       }
     ],
     "texts": [
@@ -344,6 +356,8 @@
         "clear_markup": "⟨⟩",
         "state": "read in part",
         "read_share": 0.912,
+        "cipher_words": 125,
+        "holes": 11,
         "reading_review": {
     "grade": "A",
     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",

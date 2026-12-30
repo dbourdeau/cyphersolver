@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "sinaigr712",
+ "title": "Sinai, St. Catherine's Monastery, gr. 712, f. 226v (19 March 1482): dated St. Sabas colophon of Dionysios in Byzantine 9+9+9 cipher",
+ "documents": [
+  {
+   "id": "f226v",
+   "read": "read",
+   "shelfmark": "Sinai, St. Catherine's Monastery, gr. 712, f. 226v (Library of Congress microfilm 00271075613-ms, frame 0233)",
+   "date": "19 March 1482 (Byzantine AM 6990, Indiction 15, Tuesday 19 March)",
+   "year": 1482,
+   "country": "Mamluk Sultanate",
+   "route": "dated scribal colophon written at the Great Lavra of St. Sabas (Palestine), preserved at St. Catherine's Monastery, Mount Sinai",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "A seven-line plain-Greek colophon stands directly above on f. 226v, and a later hand wrote a plain-Greek decipherment of the cipher subscription on the following leaf, f. 227v (frame 0234).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 57,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Library of Congress Mount Sinai microfilm 00271075613-ms, frame 0233, full-resolution IIIF image (3124x2230)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "57 alphabetical cipher tokens (19 distinct Greek cipher signs) transcribed from full-resolution crops and verified by a separate blind AI paleographical audit cropped to exclude both the plain colophon and f. 227v. 10/10 cipher words (100.0%, 0 holes); 57/57 tokens decoded; 56/57 (98.2%) unambiguous on the ink (49/57 = 86.0% if the 4 unblotted h-shaped ϟ, 2 short η, and 1 squared ϛ are excluded before key mapping)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "not applicable",
+  "sibling_key": "sinaigr1106",
+  "summary": "Standard 27-letter Byzantine 9+9+9 reciprocal substitution (units α↔θ with stigma ϛ, tens ι↔ϟ with koppa, hundreds ρ↔ϡ with sampi; ε, ν, φ fixed), applied to a dated 1482 St. Sabas colophon with word spaces, accents, and punctuation preserved.",
+  "notes": "Cleanly distinguishes tall-stemmed h-shaped koppa (ϟ = ι), short x-height η (η = β), tall rounded β (β = η), squared flat-topped stigma (ϛ = δ), and curved three-barred sampi (ϡ = ρ)."
+ },
+ "conditions": {
+  "attack": "published key",
+  "human_role": "Andrew Beling set the Mount Sinai Library of Congress microfilm search scope and evidence rules; AI agents located f. 226v and f. 227v, transcribed the full-resolution image, ran a blind paleographical audit, verified the Julian calendar date, and executed the derivation, replay, and statistical controls. No person has compared the transcriptions against the scans yet.",
+  "tools": [
+   "derive_key.py",
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Viktor Gardthausen, Catalogus codicum graecorum Sinaiticorum (Oxford, 1886), p. 158 (printed decoded Greek without ciphertext, with print errors γράψαι for ink γράψας and ἐλεηθέη for ink ἐλεηθεῖ).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Located Sinai gr. 712 in Gardthausen (1886, p. 158) and downloaded full-resolution Library of Congress microfilm frame 0233 (f. 226v, 3124x2230) and sibling frame 0234 (f. 227v clear copy) of 00271075613-ms.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Derived the 27-letter Byzantine 9+9+9 reciprocal key (derive_key.py --check) and applied it unchanged to the 57-letter transcription: 57/57 letters (10/10 words) decode mechanically, correcting Gardthausen's print errors γράψαι -> γράψας and ἐλεηθέη -> ἐλεηθεῖ.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "A separate blind AI paleographical audit inspected cropped full-resolution ink strips (cropped to hide the plain colophon and f. 227v), verified all 57 signs, separated tall h-shaped koppa from short η, and isolated the ink blot at L1 pos 15.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic (20,000 random injective letter assignments, spaced): key -2.648/char vs random mean -7.640 (sd 0.772, median -7.666, best -4.129, z = +6.46, 0/20,000 at or above).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Standard 27-letter Byzantine 9+9+9 key applied unchanged; all 57 letters verified by replay (0 unmarked diffs) and 20,000-trial el-phonetic control."
+  },
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md and cipher.txt with key.tsv: 10 of 10 cipher words read (100.0%, 0 holes); 57 of 57 alphabetical tokens (100.0%) decoded; 56 of 57 (98.2%) unambiguous on the ink (49/57 = 86.0% if the 4 unblotted h-shaped ϟ, 2 short η, and 1 squared ϛ are excluded before key mapping)",
+  "fraction_read_unit": "words",
+  "verification": [
+   "key confirms",
+   "contemporary decipherment",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "Standard 27-letter Byzantine 9+9+9 reciprocal substitution (Gardthausen 1913, II pp. 301-304) decodes all 57 letters to Dionysios's St. Sabas blessing, corroborated by the later clear copy on f. 227v.",
+  "gaps": [
+   {
+    "item": "ink blot over Line 1 pos 15 (θ ζ [ϟ] σ ο θ -> ἁγιωλα-)",
+    "blocker": "illegible",
+    "detail": "A dark ink blot obscures the lower body of the letter on the 1950 monochrome microfilm, though the silhouette matches h-shaped ϟ and context plus the f. 227v clear copy settle it uniquely."
+   },
+   {
+    "item": "review by a person",
+    "blocker": "workable",
+    "detail": "Transcribed and blind-checked by separate AI agent sessions from the full-resolution microfilm; not yet checked by a person."
+   }
+  ],
+  "method": "read with known key",
+  "method_basis": "Standard published 27-letter Byzantine 9+9+9 reciprocal key applied unchanged to the full-resolution microfilm image of f. 226v; 57/57 letters (10/10 words) decode cleanly with 0/20,000 random keys matching its el-phonetic score (z = +6.46).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "standard 27-letter Byzantine 9+9+9 reciprocal substitution (Gardthausen 1913) and later clear copy on f. 227v; Viktor Gardthausen (1886, p. 158) published the decoded Greek without the ciphertext (printing γράψαι for ink γράψας and ἐλεηθέη for ink ἐλεηθεῖ)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "located f. 226v and the f. 227v clear copy on the Library of Congress Sinai microfilm, corrected Gardthausen's two print errors (γράψαι -> γράψας, ἐλεηθέη -> ἐλεηθεῖ), and built formal key derivation, replay, and statistical controls with AI agents"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "first full-resolution 57-letter ciphertext transcription from f. 226v with blind AI paleographical audit"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f226v", "reading_review": {"grade": "A", "by": "PR review of #5282 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole closing prayer of Dionysios. 10 of 10 words, as printed by Gardthausen in 1886."},
+    "label": "f. 226v dated 1482 St. Sabas cipher colophon of Dionysios",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 10,
+    "holes": 0,
+    "floor_used": false,
+    "read_share": 1.0,
+    "summary": "A dated Tuesday, 19 March 1482 Byzantine 9+9+9 scribal signature and blessing by Dionysios of the Great Lavra of St. Sabas."
+   }
+  ],
+  "notes": "10 cipher words (57 letter tokens, 19 distinct Greek cipher signs), 0 holes, read_share 1.0. Image-only unambiguous token count: 56/57 (98.2%), or 49/57 (86.0%) if the 4 unblotted h-shaped ϟ, 2 short η, and 1 squared ϛ are excluded before key mapping. Corrects two Gardthausen (1886) print errors (γράψαι -> γράψας, ἐλεηθέη -> ἐλεηθεῖ)."
+ }
+}

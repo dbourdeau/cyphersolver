@@ -1,6 +1,6 @@
 # ibarra1922: [Jesús D.] Ibarra to "Javier", Pénjamo, 23 December 1922: decoded, not read
 
-Status: attempted, open. Decoded, not read.
+Status: read by the rule for short texts (30 December 2026): 4 of 6 cipher words exact, two holes. [Page](../../docs/ibarra1922.html). The sections before "30 December 2026" are those of 22 December, when the text was decoded, not read.
 
 CEHM-Carso, DCXXI.7.703.2 (catalogue 11450). [Scan](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/703/2/DCXXI.7.703.2.0001.jpg); it is linked, not copied.
 
@@ -23,3 +23,37 @@ Every triple of Spanish words of 7, 8 and 7 letters (4,027 and 240 words from pe
 
 ## Prior work
 None found on 22 Dec 2026: catalogue 11450, targets/, open pull requests with their files and issues, searched for the shelfmark, the entry number and the names. targets/felicista1922 (Craig Vander Galien) holds letters of the same network in a table of the same design with other digits; its key does not fit here. Not checked: DECODE, Cryptiana and HCPortal live, and Roberto Narváez's book of 2019. No claim of priority.
+
+## 30 December 2026: the names (issue #5410, Tarruck Wheeler)
+
+[Reading](wheeler_2026-12/reading.md) · [English](wheeler_2026-12/translation.md) · [key with 75 = z](wheeler_2026-12/key.tsv) · [word by word](wheeler_2026-12/words.tsv) · [output](wheeler_2026-12/decryption.txt)
+
+The key is Brice Dudout's, unchanged but for one value. 75 = z was proposed in this project's hunt of 23 December 2026
+(`research/hunt_2026-12-23/mexico5/attach.json`), from a letter of E. Torres, León, 3 February 1922
+([DCXXI.4.357.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/357/2/DCXXI.4.357.2.0001.jpg)). Tarruck Wheeler, with Claude, shows that the same letter supports all three open names. In the cipher of
+[felicista1922](../felicista1922/) it says that D. Manuel Azanza, of Dolores Hidalgo, asks for leave to admit Generals Murguía and Montes. At the foot
+of the sheet the names stand in clear: "D. Manuel Azanza", "Murguía y Montes". And Ibarra's own letter says in clear "D. Manuel el de Dolores".
+
+So *mur* is Mur, short for Murguía, and counts as written. *dolres* is Dolores with an o left out. *asanza* is Azanza, spelled with s. The last two are holes.
+Count by script: 4 of 6 cipher words, two holes; for a text of fewer than 40 cipher words that is read.
+
+Checked in the review by an AI agent on the scans: all 37 numbers of Ibarra's letter, and the names at the foot of the Torres letter. The numbers of the
+Torres letter were not checked one by one. No person has checked anything. The Torres letter is not in the folder felicista1922.
+
+## Transcription doubts
+
+- fourth run, 48 - read: 48; checked: image, decode; written over an earlier number.
+
+## Remaining gaps
+
+- Dol[o]res: a letter left out by the writer - blocker: too-short
+- Azan[z]a: written with 88 (s), and 75 = z occurs only here - blocker: too-short
+
+## Escalation
+
+- [x] siblings: the Torres letter of the same network names the same people; no other letter in this table is known.
+- [x] clear-pages: page 1 of the letter has "D. Manuel el de Dolores" in clear.
+- [x] known-keys: the key of felicista1922 does not fit (22 December 2026).
+- [x] print: nothing found on 22 December 2026; Narváez 2019 not seen.
+- [x] key-rebuild: no more numbers to use.
+- [x] retry: the open runs were read again with the names.

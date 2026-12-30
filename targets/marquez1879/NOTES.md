@@ -45,7 +45,7 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | [216](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=216) | 1879-09-10 | Márquez | M | 218 | 79 | 13 | 10 | 2 | 1 |
 | [217](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=217) | 1879-09-10 | Márquez | M | 219 | 151 | 19 | 13 | 6 | 0 |
 | [224](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=224) | 1879-09-12 | Márquez | M | 225 | 135 | 19 | 11 | 7 | 1 |
-| [227-228](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=227) | 1879-09-11 | Márquez | M | 229-230 | 233 | 38 | 21 | 13 | 4 |
+| [227-228](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=227) | 1879-09-11 | Márquez | M | 229-230 | 233 | 38 | 21 | 16 | 1 |
 | [235-236](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=235) | 1879-09-12 | Colonel Epifanio Reyes | R | 238 | 351 | 66 | 47 | 19 | 0 |
 | [240](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=240) | 1879-09-15 | Márquez | M | 241 | 32 | 6 | 5 | 1 | 0 |
 | [246](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=246) | 1879-09-17 | Márquez | M | 247 | 140 | 26 | 16 | 10 | 0 |
@@ -56,9 +56,9 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 | [360](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=360) | 1879-10-25 | Márquez | M | 361 | 82 | 11 | 8 | 2 | 1 |
 | [365](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=365) | 1879-10-30 | Márquez | M | 367 | 48 | 11 | 10 | 0 | 1 |
 | [377](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11824.pdf#page=377) | 1879-11-05 | Márquez | M | 379 | 81 | 14 | 13 | 1 | 0 |
-| all | | | | | 6,050 | 987 | 725 | 243 | 19 |
+| all | | | | | 6,050 | 987 | 725 | 246 | 16 |
 
-725 of 987 cipher words (73.5%) come straight from the key. The clear copies give 243 more, which have a slip in the numbers. 19 are not settled. The share from the key is lower than for Escudero (84 %) because many numbers are wrong on the telegraph forms: on p. 149, the page with the most slips that the review opened, the wrong numbers stand on the sheet as copied.
+725 of 987 cipher words (73.5%) come straight from the key. The clear copies give 246 more, which have a slip in the numbers. 16 are not settled. The share from the key is lower than for Escudero (84 %) because many numbers are wrong on the telegraph forms: on p. 149, the page with the most slips that the review opened, the wrong numbers stand on the sheet as copied.
 
 They tell of the hunt for the bands of Lerma, Rentería and Benito Ramos, of the talks with Cipriano Ruiz, and of a garrison without pay. None was in the catalogue. The file also has about eleven telegrams of General Tolentino at Guadalajara in a mixed word and number code (pp. 167, 232, 243, 273, 300, 321, 325, 330, 341, 363, 374), which are not in this folder; see [plata1879](../plata1879/NOTES.md) for that book.
 
@@ -108,6 +108,12 @@ By the contributor, unless marked; the review opened only p. 149 and p. 153.
 - p. 358: *adidos* in the copy is *adictos* in the cipher.
 - p. 365: the copy has *es cosa necesaria atacar*; the cipher gives *necesita?e atacar*.
 
+## Recount of p. 227-228, 30 December 2026
+
+A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). The copy on pp. 229-230 has *á revoltosos* after *unirse* and *envíe parque* after *suplico*, the places where the cipher has *a revol?* (clear *si*) *s?s* and (clear *en*) *pdd parque*.
+So *revoltosos*, two entries in [words.tsv](words.tsv), and *envie* now count: 37 of 38 entries, 21 of them by the key alone. *sabese* stays open, because the copy has *Parece*.
+The second half of *revoltosos* fits the numbers badly, as the contributor says; if it is left open the count is 36 of 38. The numbers give nothing of *vie* (*pdd*), so that word rests on the copy alone. The copy was opened on 30 December 2026 by an AI agent: p. 229 has *Parece que ha venido gente de Jalisco á unirse á revoltosos = Esta sociedad, desmoralizada*, and p. 230 *Suplico envíe parque y fuerza, que pedí*. This agrees with the words the contributor quoted. No person has checked it.
+
 ## Words not settled
 
 The word, and in brackets what the numbers give:
@@ -123,7 +129,7 @@ The word, and in brackets what the numbers give:
 - p. 173: *bandidos* (artes)
 - p. 216: *cientos* (bnf)
 - p. 224: *vengan* (veamdnto)
-- p. 227-228: *sabese* (?abese), *revolt[o-]* (revol?), *sos* (s?s), *vie* (pdd)
+- p. 227-228: *sabese* (?abese)
 - p. 358: *un* (me), *a* (nothing)
 - p. 360: *venga* (negun)
 - p. 365: *necesitase* (necesita?e)
@@ -145,7 +151,7 @@ Four of these were found in the review. On p. 92 the numbers give *debo* for *de
 
 - *deseo* (p. 92), *bandidos* (p. 173), *un* (p. 358), *venga* (p. 360), *cientos* (p. 216) - blocker: workable; the numbers give something else; compare the clear copies on pp. 94, 180, 359, 361 and 218.
 - *varas* (p. 28) - blocker: no-key-material; the clear copy has a blank there.
-- *revoltosos* and *envie* (p. 227), *vengan* (p. 224), *podia* (p. 120), *volteando* (p. 7), *interpretanse* (p. 149), *sabese* (p. 227), *necesitase* (p. 365), *intereses* (p. 106) - blocker: no-key-material; a number is wrong and the copy has another wording.
+- *vengan* (p. 224), *podia* (p. 120), *volteando* (p. 7), *interpretanse* (p. 149), *sabese* (p. 227), *necesitase* (p. 365), *intereses* (p. 106) - blocker: no-key-material; a number is wrong and the copy has another wording.
 - *la* (p. 37) - blocker: no-key-material; no clear copy was found.
 - two words with no number of their own, *y* (p. 17) and *a* (p. 358) - blocker: no-key-material.
 

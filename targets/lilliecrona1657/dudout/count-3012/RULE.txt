@@ -1,0 +1,33 @@
+lilliecrona1657 - rule written on 30 Dec 2026 BEFORE the gloss column (field "tolkning", type CH) of
+research/kvant_zenodo_2026-12-05/lilliecrona1657/D_corpus/D/*.tsv (origin/main 42efac12a965) was opened.
+Already seen before this rule: NOTES.md, reading.md (54 words corrected there by the sense), the count of filled and
+empty gloss fields, the one gloss quoted in NOTES.md (069|11) and nine words of the 1908 print quoted in NOTES.md.
+So the likely words were known; the glosses were not.
+
+HOLES: the 71 words with a star in reading.txt, listed in HOLES.tsv. Denominator 999, unchanged. Bar: 950 of 999.
+
+SPELLING. Gloss and cipher word are compared in lower case with the equivalences of the folder (i/j/y, u/v/w, e/ä,
+single/double letter, th/t, dh/d, c/k/ch, nd/nn) and with the marks on a/å/ä and o/ö ignored.
+
+A HOLE COUNTS "BY THE GLOSS" ONLY IF ALL OF THIS HOLDS
+ G1 The gloss column of the SAME run has the word, written out, without "?" and not in brackets. A gloss of a parallel
+    page, the 1908 print, or the sense never fill a hole; they are only noted.
+ G2 Place: the nearest cipher word on each side in the run stands in the gloss in the same order (at most one letter
+    in four different). At a run edge the side without a cipher word is replaced by the edge itself; a hole which is a
+    whole run has no neighbour and stays a hole.
+ G3 Signs: every sure group of the hole has the letter which the gloss word has at that place, and there is no letter
+    too many or too few. A group is UNSURE only if it was marked before today: "?" or "#" in transcription.txt, or a row
+    of replay/transcription_fixes_B_gloss_or_unclear.tsv (column unsure_groups of HOLES.tsv). At most one unsure group
+    may differ. If the gloss contradicts a sure group, the hole stays.  -> COUNT A (this is the count proposed)
+ G4 In doubt the hole stays.
+SEPARATE COUNT B, never merged into A: G1, G2 and G4 hold, and the gloss differs from the hole in exactly ONE group, sure or
+not (one letter changed, left out or added), word of at least three letters; for three letters both neighbours must
+agree exactly. This is the case of a slip of the writer which the period decipherer put right. The maintainers decide
+whether it counts.
+Two or more groups different: hole in A and in B.
+Words now counted as read which stand beside a hole are read again; one that is no word or that the gloss shows to be
+another word is reported and taken off in both counts.
+
+CONTROL: the words read by the key (no star, no "=") of at least three letters in runs with any gloss text, in file order,
+random.Random(30122026).sample(list, 30). For each: gloss gives the same word (spelling as above) / another word /
+nothing or "?" at that place. The rate is given on 30 and on those which have a gloss.

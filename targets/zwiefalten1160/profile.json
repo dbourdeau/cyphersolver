@@ -1,0 +1,270 @@
+{
+ "schema_version": 1,
+ "target": "zwiefalten1160",
+ "title": "Hildegard of Bingen's Litterae Ignotae in two Zwiefalten manuscripts: Stuttgart, WLB, Cod. theol. et phil. 4° 253, f. 75v and Cod. bibl. 2° 67, b, f. 117v (c. 1154-1170)",
+ "documents": [
+  {
+   "id": "f75v",
+   "read": "read",
+   "shelfmark": "Stuttgart, Württembergische Landesbibliothek, Cod. theol. et phil. 4° 253, f. 75v",
+   "year": 1160,
+   "date": "c. 1154-1170 (12th century, 3rd quarter)",
+   "country": "Germany",
+   "route": "Rupertsberg to Zwiefalten",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No key sheet or contemporary decipherment in Cod. theol. et phil. 4° 253; Hildegard's 23-letter alphabet is externally attested in Wiesbaden, Hessische Landesbibliothek, Hs. 2 (Riesencodex), f. 464v, and Berlin, Staatsbibliothek, Ms. lat. qu. 674, f. 58r."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "WLB Stuttgart open viewer (urn:nbn:de:bsz:24-digibib-bsz3672710877, image 00000162.jpg, 1985 x 3271 px).",
+    "image_quality": "good",
+    "notes": "Enlarged grayscale and color-channel crops of the f. 75v red rubric directly above the initial S of 'Serena claritas dicit'; 23 cipher signs across 4 point-separated groups (17 distinct sign codes distinguishing figure-8 I1 from sinuous S1 and looped-fork A1 from open Y-fork A2); final sign C1~ sits tight against the right inner binding gutter with red diamond dot and wavy suspension tilde visible."
+   }
+  },
+  {
+   "id": "f117v",
+   "read": "not read",
+   "shelfmark": "Stuttgart, Württembergische Landesbibliothek, Cod. bibl. 2° 67, b, f. 117v",
+   "year": 1165,
+   "date": "c. 1160-1170 (contemporary Zwiefalten addition; later 13th-century additions on adjacent leaves)",
+   "country": "Germany",
+   "route": "Zwiefalten Abbey (Swabia)",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No key sheet or contemporary decipherment in Cod. bibl. 2° 67, b; uses the exact same Zwiefalten Litterae Ignotae alphabet as sister manuscript Stuttgart, WLB, Cod. theol. et phil. 4° 253, f. 75v, supplemented by Wiesbaden Riesencodex f. 464v."
+   },
+   "length": {
+    "tokens": 122,
+    "distinct": 25,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "WLB Stuttgart open viewer (urn:nbn:de:bsz:24-digibib-bsz4111004593, image 00000240.jpg, 3134 x 4738 px).",
+    "image_quality": "good",
+    "notes": "Full-resolution and 1.5x enlarged grayscale crops of all three lines directly below the plaintext Mirabilia Urbis Romae pen trial 'Si lapis est un(us)...'; 72 dot/space-delimited groups containing 122 cipher signs (25 distinct sign codes; 120 decoded, 2 open X4) plus 3 plain Latin intrusions (<Qa>, <Sed>, <il>) and 2 plain Latin letters (<n>, <o>) after X4."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Hildegard of Bingen's invented 23-letter monoalphabetic alphabet (Litterae Ignotae, Bischoff Type 60) in the early Zwiefalten scriptorium ductus shared by both manuscripts (19 of 23 base letters attested); multiple sign tokens (A1/A2, I1/S1, B1/L0) are paleographical allographs or scribal slips alongside standard medieval Latin abbreviation marks rather than cryptographic homophones.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 31,
+  "diacritics": {
+   "used": true,
+   "note": "Standard medieval Latin suspension tildes (~), horizontal bars through descenders (-), and superscript abbreviation marks (9, i, s, u) applied directly to Litterae Ignotae glyphs."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "Unified 31-token sign inventory across both Zwiefalten witnesses represents 19 of 23 base letters (a, b, c, d, e, f, g, h, i, l, m, n, o, p, r, s, t, u, x; missing only k, q, y, z) plus 1 open sign X4. All 12 overlapping base letters match identically between f. 75v and f. 117v."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "For Cod. theol. et phil. 4° 253 f. 75v: Marianna Schrader & Adelgundis Führkötter (1956, pp. 64-79), Bernhard Bischoff (Mittelalterliche Studien III, 1981, p. 132), and Sarah L. Higley (Hildegard of Bingen's Unknown Language, 2007, pp. 146, 231) read the 3-word rubric as Hildigardis Xuivild(ensibus) monach(is). For Cod. bibl. 2° 67, b f. 117v: Sigrid von Borries-Schulten (1987, Nr. 69-70, pp. 118-119) and Carsten Kottmann (2014) identify the script as Geheimschrift Hildegards von Bingen without printing any transcription or decipherment; no earlier reading of f. 117v found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the work; AI agents inspected both open WLB Stuttgart facsimiles, transcribed all signs on f. 75v and f. 117v, reconciled the shared Zwiefalten glyph inventory against the Wiesbaden Riesencodex f. 464v chart, built the unified decoder, replay adapter, and statistical control, and prepared the package.",
+  "tools": [
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "replay.py (this folder)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 23 invented glyphs on Cod. 253 f. 75v (distinguishing figure-8 I1 at pos 5 and 10 from sinuous S1 at pos 2, 14, 16, and looped-fork A1 from open Y-fork A2) and all 72 dot/space-delimited groups (122 cipher signs plus plain Latin intrusions <Qa>, <Sed>, <il>, <n>, <o>) on Cod. 67, b f. 117v from enlarged WLB Stuttgart scans 00000162.jpg and 00000240.jpg.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Matched all 19 attested base letters (143 of 145 cipher signs across both manuscripts, 98.6%) against Hildegard of Bingen's published Litterae Ignotae chart (Wiesbaden Riesencodex f. 464v) and verified 12/12 exact overlap between f. 75v and f. 117v, extending the attested Zwiefalten inventory from 14 to 19 of 23 letters (five new base letters b, e, f, p, t added by f. 117v, plus bare C1 = c); 2 occurrences of unidentified tall-right-stem sign X4 on f. 117v stay open.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Tested the unified 19-class Zwiefalten key across all 143 pure Litterae Ignotae signs (71 groups) against 2,000 random 19-letter bijections in control.py with repo lang/lm (la): combined spaced score -3.2220 vs random mean -5.5887, sd 0.5832 (z = +4.06, p = 0.0005, 0/2,000 beat it; continuous z = +1.60; Z=g spaced z = +4.00; P1=q spaced z = +3.42). Per manuscript: f75v spaced z = +2.39 (continuous z = +1.39); f117v spaced z = +3.82 (0/2,000, continuous z = +1.45). Standalone disjoint top-45 classical Latin bigram fallback gives combined spaced z = +2.72, p = 0.0030.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "what": "f75v reads in full as the 3-word abbreviated Latin rubric 'Hildigardis Xuivild(ensibus) monac(his)'. f117v decodes cleanly on the cipher layer (120/122 signs, 98.4%) to 72 heavily suspended medieval Latin sigla (mean 1.82 letters/group, 61/72 = 84.7% 1-2 letters) with legible function words (de, et 4x, in 4x, Sed, Qa, si, hos, ei) and Latin stems (cel-, bel- 2x, cat-, tel-, fu-, ti-, il- 3x, hu-, fl-, ue-, fi-, mo-, au-, rest-, be-, ho- 2x, uo-), but continuous prose expansion is blocked until the underlying 12th-century Latin source text is located.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Verified mechanical replay across both manuscripts with decode.py --check and docs/_replay.py --check (0 unmarked differences; all 143 mapped cipher signs reproduce exactly, 2 X4 signs marked as open codes).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Hildegard of Bingen's published 23-letter Litterae Ignotae alphabet (Wiesbaden Riesencodex f. 464v) in the shared early Zwiefalten scriptorium ductus attested across both Cod. theol. et phil. 4° 253 f. 75v (3-word rubric already read in print by Schrader & Führkötter 1956, Bischoff 1981, and Higley 2007) and Cod. bibl. 2° 67, b f. 117v (first transcription and 120/122 = 98.4% cipher-layer decode, but heavily suspended medieval Latin sigla remain unexpanded). Target class is not read (retaining method 'read with known key' with outcome.parts separating the already-solved rubric on f. 75v from the decoded-not-read sigla on f. 117v).",
+  "parts": [
+   {
+    "label": "Cod. theol. et phil. 4° 253, f. 75v (3-word rubric, already solved in print)",
+    "records": "Stuttgart, WLB, Cod. theol. et phil. 4° 253, f. 75v",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Three-word Litterae Ignotae rubric ('Hildigardis Xuivild(ensibus) monac(his)', 23/23 signs) already read in print by Schrader & Führkötter (1956), Bischoff (1981), and Higley (2007); re-transcribed sign by sign here from the open WLB Stuttgart scan."
+   },
+   {
+    "label": "Cod. bibl. 2° 67, b, f. 117v (three lines of suspended Latin sigla, decoded, not read)",
+    "records": "Stuttgart, WLB, Cod. bibl. 2° 67, b, f. 117v",
+    "method": "read with known key",
+    "extent": "none",
+    "basis": "First sign-level transcription and cipher-layer decode using Hildegard's shared Zwiefalten Litterae Ignotae alphabet (120 of 122 cipher signs decoded = 98.4%, z = +3.82 alone / +4.06 combined, p = 0.0005), extending the attested Zwiefalten inventory to 19 of 23 letters; text stays not read because the 72 heavily suspended medieval Latin sigla cannot be expanded into continuous prose without locating the underlying 12th-century Latin source text."
+   }
+  ],
+  "key_evidence": "All 12 overlapping base letters match identically between Cod. 253 f. 75v and Cod. 67, b f. 117v (extending the attested Zwiefalten inventory to 19 of 23 letters), match the Wiesbaden Riesencodex f. 464v chart, yield the historically attested sender-and-recipient rubric on f. 75v, and beat all 2,000 random 19-letter bijections on spaced Latin 4-grams in control.py (combined z = +4.06, p = 0.0005).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.159,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "f75v reads in full (23 of 23 cipher signs, 3 of 3 rubric words = 100.0%); f117v decodes 120 of 122 cipher signs (98.4%, 70 of 72 groups) on the substitution layer but is classed decoded, not read because the 72 suspended Latin sigla cannot be expanded without locating the source text. Tokens in documents read as continuous text: 23 of 145 = 0.159.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Known published 12th-century alphabet across 2 Zwiefalten manuscripts (143 decoded signs, 19 base classes). In control.py with repo lang/lm (la) against 2,000 random 19-letter bijections: combined spaced score -3.2220 vs random mean -5.5887, sd 0.5832 (z = +4.06, p = 0.0005, 0/2,000 beat it; continuous z = +1.60; Z=g spaced z = +4.00; P1=q spaced z = +3.42); f75v alone spaced z = +2.39, continuous z = +1.39; f117v alone spaced z = +3.82 (0/2,000), continuous z = +1.45. Standalone disjoint top-45 classical Latin bigram fallback yields combined spaced z = +2.72, p = 0.0030. Continuous no-space docs/_validate.py is structurally under-powered across 1.82-letter sigla boundaries."
+  },
+  "provenance": "contributed",
+  "first_break": false,
+  "credits": [
+   {
+    "who": "bischoff",
+    "role": "prior solution",
+    "covers": "Cod. theol. et phil. 4° 253 f. 75v",
+    "note": "Bernhard Bischoff (Mittelalterliche Studien III, 1981, p. 132, Type 60), alongside Marianna Schrader & Adelgundis Führkötter (1956, pp. 64-79) and Sarah L. Higley (2007, pp. 146, 231), read the Litterae Ignotae rubric on Cod. 253 f. 75v; Sigrid von Borries-Schulten (1987, Nr. 69-70) and Carsten Kottmann (2014) cited Bischoff to identify the same script on Cod. bibl. 2° 67, b f. 117v without printing a transcription or reading."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: brought both Zwiefalten Litterae Ignotae witnesses (Cod. 253 f. 75v and Cod. bibl. 2° 67, b f. 117v) into the ledger with deterministic decoder, replay adapter, and unified statistical control (z = +4.06, p = 0.0005)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: image-verified sign-level transcriptions of Cod. 253 f. 75v and first transcription and 120/122 cipher-layer decode of Cod. bibl. 2° 67, b f. 117v."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: unified 19-letter Zwiefalten Litterae Ignotae ductus table linking both manuscripts (12/12 overlapping letters identical, adding 5 new Zwiefalten base letters from f. 117v)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f117v: expansion of the 72 suspended medieval Latin sigla into continuous prose",
+    "blocker": "too-short",
+    "detail": "85% of dot-separated groups (61 of 72, 84.7%) on Cod. bibl. 2° 67, b f. 117v are 1-2 letters long (mean 1.82, max 4); unique prose expansion requires locating the underlying 12th-century Latin source text (psalm/liturgical/patristic excerpt or monastic note) not present in open corpora."
+   },
+   {
+    "item": "f117v: unidentified tall-right-stem sign X4 (2 occurrences: L2 X4 <n~>, L3 X4 <o>)",
+    "blocker": "no-key-material",
+    "detail": "Appears twice before plain Latin letters on Cod. bibl. 2° 67, b f. 117v; not attested in Wiesbaden Riesencodex f. 464v or Cod. 253 f. 75v; requires a paleographical parallel or source-text identification."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f75v", "reading_review": {"grade": "A", "by": "PR review of #5235 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the three-word heading naming Hildegard; it agrees with the printed readings. 3 of 3 words."},
+    "label": "Stuttgart, WLB, Cod. theol. et phil. 4° 253, f. 75v (c. 1154-1170)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 3,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Twelfth-century rubric in Hildegard of Bingen's Litterae Ignotae naming sender and recipients ('Hildigardis Xuivildensibus monachis') above her sharp visionary rebuke 'Serena claritas dicit' to the monks of Zwiefalten."
+   },
+   {
+    "doc": "f117v",
+    "label": "Stuttgart, WLB, Cod. bibl. 2° 67, b, f. 117v (c. 1160-1170)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "decoded, not read",
+    "summary": "Three lines (72 dot-delimited groups, 122 cipher signs) in the same Zwiefalten Litterae Ignotae hand, decoding cleanly on the cipher layer (120/122 signs = 98.4%, z = +3.82 alone / +4.06 combined, p = 0.0005) to heavily suspended Latin sigla with plain Latin intrusions (Qa, Sed., il:); continuous prose expansion blocked on identifying the underlying Latin source text."
+   }
+  ]
+ }
+}

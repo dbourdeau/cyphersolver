@@ -3179,6 +3179,15 @@
    "kind": "literature search",
    "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 8 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Checked George Lasry's fuller readings of eight telegrams (ww1ciphers.com, list of 30 Dec 2026) group by group: page and line from our transcription and decode.py, the key held here, and every occurrence in the 91 transcriptions. 48 units he reads that we leave open or count as holes: 0 verified, 46 plausible (none stands in a second telegram or a clear copy), 2 rejected (45155 marinha against marinhagem of the key). lasry_verification.tsv.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -3210,7 +3219,7 @@
   "fraction_read": 0.897,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "948 of 1,057 code groups in 49 counted documents (strict count); 42 more documents are decoded, not read, and not counted",
+  "fraction_read_source": "948 of 1,057 code groups in 49 counted documents (strict count); 42 more documents are decoded, not read, and not counted; George Lasry's values of 30 Dec 2026 were checked (lasry_verification.tsv): none verified, none counted",
   "gaps": [
    {
     "item": "11672: 7670, 27623",
@@ -3610,7 +3619,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/7251",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 8 message(s): https://www.ww1ciphers.com/m/7251 (1 December 1916 [?]) (https://www.ww1ciphers.com/m/7251); https://www.ww1ciphers.com/m/7292 (14 July 1916) (https://www.ww1ciphers.com/m/7292); https://www.ww1ciphers.com/m/7362 (22 May 1916) (https://www.ww1ciphers.com/m/7362); https://www.ww1ciphers.com/m/7407 (23 December 1916) (https://www.ww1ciphers.com/m/7407); https://www.ww1ciphers.com/m/7409 (6 March 1917) (https://www.ww1ciphers.com/m/7409); https://www.ww1ciphers.com/m/14952 (21 May 1916) (https://www.ww1ciphers.com/m/14952); https://www.ww1ciphers.com/m/7421 (27 May 1916) (https://www.ww1ciphers.com/m/7421); https://www.ww1ciphers.com/m/14953 (15 May 1916) (https://www.ww1ciphers.com/m/14953). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 8 message(s): https://www.ww1ciphers.com/m/7251 (1 December 1916 [?]) (https://www.ww1ciphers.com/m/7251); https://www.ww1ciphers.com/m/7292 (14 July 1916) (https://www.ww1ciphers.com/m/7292); https://www.ww1ciphers.com/m/7362 (22 May 1916) (https://www.ww1ciphers.com/m/7362); https://www.ww1ciphers.com/m/7407 (23 December 1916) (https://www.ww1ciphers.com/m/7407); https://www.ww1ciphers.com/m/7409 (6 March 1917) (https://www.ww1ciphers.com/m/7409); https://www.ww1ciphers.com/m/14952 (21 May 1916) (https://www.ww1ciphers.com/m/14952); https://www.ww1ciphers.com/m/7421 (27 May 1916) (https://www.ww1ciphers.com/m/7421); https://www.ww1ciphers.com/m/14953 (15 May 1916) (https://www.ww1ciphers.com/m/14953). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings were not changed by them before the verification of 30 Dec 2026. Verification of 30 Dec 2026: each of his 48 values for groups that this target leaves open or counts as holes in eight telegrams was checked against the key held here and all 91 transcriptions (lasry_verification.tsv); none is verified (46 plausible, each in one telegram only; 2 rejected), so none is counted."
    }
   ],
   "texts": [

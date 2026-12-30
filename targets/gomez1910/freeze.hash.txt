@@ -1,0 +1,20 @@
+# SHA-256 of what was fixed before each measurement. Kept on our machine only: the times below are ours, no third party
+# saw them, and nothing was posted in the freeze registry (issue #1023) beforehand. The criterion, programs and list are
+# in French and not copied here; control.py is a rewrite that gives the same figures.
+
+# before measurement 1 (4581-4582), 30 December 2026, 00:32:32 CET
+0804733d6c70106adeb20bdbeb7a3f9d4c4a182e88421a7444023f0a4d4a7032  criterion 1
+73c0e47c1211daa70b15535e653957063b9db56cc2bec2f899d9182081ae6ce3  table 1 (63 groups)
+db3ec564d0727e1e6bcb4b62241a259162ca9086dbef8e0d231d63b227978f26  measuring program 1
+e2662ff7eac87ce3cebfe7985d38293ebc59fe57d16523f61db839cefcc872d2  copy of the digits of 4581-4582
+
+# before measurement 2 (1673-1674 against 1644), 30 December 2026, 00:43:06 CET
+cd848f6a64a6cab5011b0a22a12e84cc913affb8decda1106b05714bb3c4bae4  list of all files of freeze 2
+3296f65965e40203ef34ed66a249c556339648c7a2556d724fbe8e47aa288621  criterion 2
+9a703050142cc71848f562b1f33814b4ed010a499e00f91f8d45c55d9a8598ce  table 2 (72 groups); derive_key.py --check rebuilds it from witnesses.tsv
+617e0d751d44a63c0e35196292c4b07b6d0a08a00a4bc9e314435c78e97118ed  measuring program 2
+
+# the two readings of the digits of 1673-1674, hashed before they were compared, and the settled copy
+2b9ed0c15d38617928d08f2f5b9d62595e671748be8f57dc49252b0a1ff1c9c0  reading A
+60ebf8bb0e42774355dee5bef0e740a67fc8a2d287d4c11a7d2fa6e0869e7e70  reading B
+e0d4da0d452c9fa5de4514973e5aedc8033681de0f31f8cd87c8a31f19fdefe0  settled copy

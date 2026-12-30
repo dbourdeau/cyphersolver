@@ -1,6 +1,6 @@
 # Vienna, January-April 1725 (BayHStA, Gesandtschaft Wien 153): three Bavarian drafts and parts of two more, read with the key of `moermann1720b`
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1720b` was tested on this volume before anything was read. It passes on pages without any decipherment (score -2.513 on 124 pairs, best of 200 shuffled keys -3.080). It also agrees with **224 of 245** syllables and words written above the numbers in a letter of 30 December 1725 (0.914; best shuffled key 0.069). Five drafts, two of them only in part, then give 452 cipher words: 373 sure, 53 resting on a value given from the context, 16 supplied, 10 open.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. The key frozen in `targets/moermann1720b` was tested on this volume before anything was read. It passes on pages without any decipherment (score -2.513 on 124 pairs, best of 200 shuffled keys -3.080). It also agrees with **224 of 245** syllables and words written above the numbers in a letter of 30 December 1725 (0.914; best shuffled key 0.069). Five drafts, two of them only in part, then give 452 cipher words: 375 sure, 52 resting on a value given from the context, 16 supplied, 9 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder depends on `moermann1720b` (PR #3960) and through it on `mirandola1723` (PR #3366).
 
@@ -55,13 +55,13 @@ Agreement of the two blind copies: 345 numbers of 347 and 346 (images 232-234, 2
 300 numbers: the 272 of `moermann1720b` and 28 new ones.
 
 - **Confirmed by a word written at the time:** three values that were only guessed there, 270 *ec*, 888 *Preussen*, 1101 *Tochter*.
-- **New, from the letter of 30 December (11):** 101 *z*, 133 *go*, 186 *qui*, 425 *Elector*, 525 *englisch*, 636 *Heurath*, 676 *Jalousie*, 783 *Minister*, 857 *Obristlieutenant*, 885 *Pfaltz*, 1062 *spannisch*.
+- **New, from the letter of 30 December (11):** 101 *z*, 133 *go*, 186 *qui*, 425 *Elector*, 525 *englisch*, 636 *Heurath*, 676 *Jalousie*, 783 *Minister*, 857 *Obristlieutenant* (now *obrist Camerer*, see *Readings*), 885 *Pfaltz*, 1062 *spannisch*.
 - **New, from the context (17, grade D, no test):** 102, 188, 215, 356, 362, 431, 521, 553, 558, 610, 635, 687, 752, 1015, 1082, 1122, 1123. Each has its reason in the table. They share the alphabetical order of the code.
 - **Changed:** 1166 is *wie* (grade D). `moermann1720b` had *wegen*, from one pale word, and noted that the draft of 1725 wants *wie*.
 
 **The persons.** 1082 is taken as Sinzendorff, the court chancellor, 521 as Prince Eugene and 1015 as the imperial vice-chancellor. One draft says in cipher that 1082 and 1015 met "at 521 in a conference". The clear text of the same draft names Prince Eugene, the court chancellor Sinzendorff and the vice-chancellor together. 1082 has a son for whom he wants "das 431-at"; 431 stands between *Churprinz* and *con*, which suits *Cardinal*. This supports 1082 but does not prove it: *Cardinal* and *Sinzendorff* rest on each other in that sentence. The value would also apply to 1082 in the draft of 6 June 1725 in `moermann1720b`; that folder is not changed here.
 
-**Open:** 380, 607, 673, 825 (the sense wants "never"), 827, 830 and the person 1083, an imperial minister.
+**Open:** 380, 607, 673, 827, 830 and the person 1083, an imperial minister.
 
 ## Readings
 
@@ -69,16 +69,18 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 
 | Draft | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| January, part | 44 | 31 | 13 | 0 | 0 | 0.704 | 1.000 |
+| January, part | 44 | 32 | 12 | 0 | 0 | 0.727 | 1.000 |
 | 27 January, part | 56 | 48 | 5 | 2 | 1 | 0.857 | 0.946 |
 | 2 February | 61 | 52 | 8 | 1 | 0 | 0.852 | 0.983 |
 | 17 February | 149 | 123 | 15 | 9 | 2 | 0.825 | 0.926 |
-| 4 April | 142 | 119 | 12 | 4 | 7 | 0.838 | 0.922 |
-| together | 452 | 373 | 53 | 16 | 10 | 0.825 | 0.942 |
+| 4 April | 142 | 120 | 12 | 4 | 6 | 0.845 | 0.929 |
+| together | 452 | 375 | 52 | 16 | 9 | 0.829 | 0.944 |
 
 Most supplied words are endings: 481 is *dieselbe* in the key where the sentence wants *derselben*. "Sure" means that every number of the word has a value published or written above it at the time; it does not mean that a person has checked it. In the draft of 4 April one *Kaiser* is supplied because 715 stands there with a stroke through it.
 
 **Counted again on 28 December 2026: 373 of 452 cipher words sure (0.825), before 372 (0.823).** 558 is *frau* (grade A, words of the time in Wien 160, `moermann1726d`), so *Frau* in the draft of 17 February is a sure word. 72 and 267 are settled too (`moermann1725b`, `torring1726`); 72 does not occur here, and 267 only in *Cardinalat*, which also needs 431 and stays in braces. The table shows the new count; the first one stays in `verification/COMPTES.txt`. Frozen key and tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
+
+**Counted again on 29 December 2026: 375 of 452 cipher words sure (0.829), before 373 (0.825).** One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). 102 is *z*, 825 *niemahl*, both grade B. *conferenz* (January) leaves the braces, and 825 in the draft of 4 April, open until now, gives *niemahl*, "never", as the sense asked. 857 is *obrist Camerer*, not *obristlieutenant*: *C* after "obrist" at both places of the letter of 30 December, *m* before the abbreviation point. That letter is not counted here. The frozen test (224 of 245) still has the old value. The first counts, the frozen key and the tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Prior work
 
@@ -108,7 +110,7 @@ The doubtful numbers, each looked at on the enlarged image after two blind copie
 ## Remaining gaps
 
 - 17 values of grade D of this folder and those taken over from `moermann1720b` (Sinzendorff, Eugeni, Cardinal, Beichtvatter ...) - blocker: workable; letters with words above the numbers may confirm them.
-- 380, 607, 673, 825, 827, 830 and the person 1083 - blocker: open-codes.
+- 380, 607, 673, 827, 830 and the person 1083 - blocker: open-codes.
 - Rest of Wien 153 (images 230-231, 235-247, 262-279, 029-037, 157) - blocker: workable; not transcribed.
 - Dispatches as received in Munich - blocker: needs-physical-access; not online.
 - Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.

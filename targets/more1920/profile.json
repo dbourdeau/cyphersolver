@@ -10,7 +10,7 @@
    "date": "27 December 1920",
    "year": 1920,
    "country": "Poland",
-   "route": "Sevastopol -> Moscow",
+   "route": "Sevastopol, chairman of the Crimean commission for stores of explosives (Woleden), to Moscow",
    "places": {
     "from": "Sevastopol",
     "to": "Moscow"
@@ -66,12 +66,12 @@
  },
  "conditions": {
   "first_date": "2026-12-23",
-  "last_date": "2026-12-29",
+  "last_date": "2026-12-30",
   "prior_solution": {
-   "exists": "no",
-   "where": "No print or decipherment known.",
-   "found": "not found",
-   "used": false
+   "exists": "in archive",
+   "found": "after reading",
+   "used": false,
+   "where": "The Polish cipher bureau's translation no. 1236 of 31 December 1920, CAW-WBH I.301.8.632/9 p. 34 (found by Craig Vander Galien, issue #5399)."
   },
   "inputs": [
    "images",
@@ -118,6 +118,12 @@
    "kind": "verification",
    "what": "The overwritten group on p. 105 is 988634, by the review and the contributor; it gives the word и. 20 of 32 cipher words exact.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "The bureau's Polish translation found in I.301.8.632/9 p. 34 (issue #5399). It agrees with the reading in every passage and has the lost end and the names.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -129,7 +135,8 @@
    "transcription"
   ],
   "verification": [
-   "key confirms"
+   "key confirms",
+   "contemporary decipherment"
   ],
   "provenance": "mixed",
   "key_file": "key.tsv",
@@ -141,7 +148,7 @@
    {
     "item": "twelve garbled words",
     "blocker": "workable",
-    "detail": "wrong figures in ten groups, one group sent twice, and the end broken off; a second reader should compare them with the scan"
+    "detail": "Wrong figures in ten groups, one group sent twice, the end broken off. The bureau's translation settles the sense; the fuller reception it was made from should be looked for."
    },
    {
     "item": "some clear words (sajti- rowskiji, lone, moličestvo)",
@@ -175,6 +182,13 @@
     "role": "new cipher",
     "date": "2026-12-23",
     "note": "Found the message and the key word and drafted the passages (research/hunt_2026-12-23/wbh_x4/held.json)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "identification",
+    "date": "2026-12-30",
+    "note": "Found the bureau's translation of 31 December 1920 and compared it with the reading (with Google Gemini and Claude).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5399"
    }
   ],
   "texts": [
@@ -192,7 +206,7 @@
     "holes": 12,
     "read_share": 0.625,
     "summary": "The sender warns that the ammunition stores of Sevastopol hold decaying explosives that may catch fire, and asks for specialists, trains and extraordinary powers.",
-    "note": "20 of 32 cipher words exact. The sender’s own spellings count as exact.",
+    "note": "20 of 32 cipher words exact. The sender’s own spellings count as exact. The bureau's Polish translation agrees; it does not give the Russian words, so no hole is closed by it.",
     "reading_review": {
      "grade": "B",
      "by": "Issue review of #4771 (AI agent, for the maintainers); not a person",

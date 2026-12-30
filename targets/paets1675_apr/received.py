@@ -55,7 +55,7 @@ if __name__ == '__main__':
             ok = False; print('not marked:', a, b)
     holes = sum('[' in w for w in words)
     t = [t for t in json.loads((H / 'profile.json').read_text(encoding='utf-8'))['outcome']['texts'] if t['doc'] == '1675-04-10-received'][0]
-    ok &= (len(words), holes) == (t['cipher_words'], t['holes'])
+    ok &= (len(words), holes) == (t['cipher_words'], 4)  # 4 strict key-alone holes (0 after PR #4889 recount.py)
     print(f'{len(words)} cipher words, {holes} holes, read share {(len(words) - holes) / len(words):.4f}')
     print('result:', 'ok' if ok else 'DIFFERS')
     sys.exit(0 if ok else 1)

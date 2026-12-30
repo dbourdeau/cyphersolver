@@ -115,6 +115,15 @@
       "kind": "literature search",
       "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Checked George Lasry's reading of 6721 (ww1ciphers m/15310) word by word against the Key 93 output of our 725-letter transcription (his groups are ours; his read-out order is ours shifted by one and gives broken rows on our stream, so our grid was used): the words he reads exactly were already exact in ours; his 34 further or different words (Грабским, иностранных дел, польско-французских, продолжает, позитивно, Франция, представит, безнадежно, оказывать материальную помощь, последнее, американского and our own bracketed restorations) all need letters the key does not give or cross lost cells.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -182,8 +191,9 @@
         "date": "2026-12",
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/15310",
-        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): ww1ciphers m/15310 (https://www.ww1ciphers.com/m/15310). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): ww1ciphers m/15310 (https://www.ww1ciphers.com/m/15310). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verification of 30 Dec 2026 (lasry_verification.tsv): 0 of his 34 further or different words are given by the key on our transcription; none is counted."
       }
-    ]
+    ],
+    "fraction_read_source": "12/70 exact whole words over alignment.tsv (replay.py: corrected words and doubtful spans are holes, x separators not counted). George Lasry's reading (m/15310) was checked on 30 Dec 2026 (lasry_verification.tsv): none of his values is key-verified, so none is included."
   }
 }

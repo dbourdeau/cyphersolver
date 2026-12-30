@@ -1,0 +1,21 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+9537 C01 word 1	1.1 1.2 2.1 2.2 3.1 3.2	####cmbmcmam	[alep]cmbmcmam	marked
+9537 C02 word 9	4.1 4.2 5.1 5.2 6.1	fkblaldkak	fkblal[fp]ak	marked
+9537 C03 word 15	8.1 8.2 9.1 9.2 10.1 10.2	elbl##alakeo	elbl[bm]alakeo	marked
+9537 C04 word 16	1.1 1.2 2.1 2.2 3.1 3.2	aofpcmamblfk	aofpcmam[dncn]	marked
+9537 C05 word 19	1.1 1.2 2.1 2.2 3.1	aocmamdncn	ao[fp]cmamdncn	marked
+9537 C05 word 22	9.2 10.1 10.2 11.1 11.2 12.1 12.2 13.1 13.2	cmbmfkdpeockepdndn	cmbmfkdpeo[al]epdndn	marked
+9537 C05 word 23	14.1 14.2 15.1 15.2 16.1	cpcmepcmbm	cpcm[bo]cmbm	marked
+9537 C06 word 26	6.1 6.2 7.1 7.2	bndpfp##	bndpfp[fl]	marked
+9537 C08 word 33	1.1 1.2 2.1	aofpcm	aofpcm[cp]	marked
+9537 C08 word 34	2.2 3.1 3.2 4.1 4.2 5.1 5.2 6.1	akambldofleoakdn	ak[fp]ambldofleoakdn	marked
+9537 C08 word 35	6.2 7.1 7.2 8.1 8.2 9.1 9.2 10.1 10.2	epcmcncpdnancmamek	epcmcncp[bm]dnancmamek	marked
+9537 C08 word 36	11.1 11.2 12.1 12.2 13.1 13.2 14.1 14.2 15.1 15.2 16.1 16.2 17.1 17.2 18.1	fkblal##akeocmelakfmambleodndp	fkblal[fp]akeocmelakfmambleodndp	marked
+9537 C08 word 37	18.2 19.1 19.2 20.1 20.2 21.1 21.2 22.1 22.2	eodlcnbocnblalfpeo	eo[bldn]bocnblalfpeo[ak]	marked
+9537 C09 word 38	1.1 1.2 2.1 2.2 3.1 3.2	aofpcmambmcn	aofpcmam[dn]cn	marked
+9537 C10 word 42	5.2 6.1 6.2 7.1 7.2 8.1 8.2 9.1 9.2 10.1 10.2 11.1	bmcmamdnakalfpcmeodo##dn	bmcmamdnakalfpcmeo[ckdn]dn	marked
+9537 C11 word 46	10.1 10.2 11.1 11.2 12.1 12.2 13.1 13.2 14.1 14.2	bnbmakcnakdofmdkakdn	bnbmakcnakdo[ak]dk[eo]akdn	marked
+9537 C12 word 53	7.1 7.2 8.1 8.2 9.1	aocmalfpfl	ao[bl]alfpfl	marked
+9537 C12 word 57	17.2 18.1 18.2 19.1 19.2 20.1 20.2	al##amdnepakcn	al[cm]amdnepakcn	marked
+9537 C12 word 59	26.1 26.2 27.1 27.2 28.1 28.2 29.1	doambncmfpepak	do[ak]bncmfpepak	marked

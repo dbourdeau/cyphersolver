@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "target": "bayonne1937",
+  "title": "Two Basque Government Clave Bayon telegrams of January 1937 (AHE 0001/027942 f. 50 and 034/05237 f. 1)",
+  "documents": [
+    {
+      "id": "027942_f50",
+      "read": "read in part",
+      "shelfmark": "Archivo Histórico de Euskadi (AHE), signatura 23.6 (1), Badator 3431673, digital folder 0001/027942, frame 50",
+      "date": "13 January 1937",
+      "year": 1937,
+      "country": "Spain",
+      "route": "Presidency of the Government of Euzkadi, Bilbao -> Delegation of Euzkadi, Bayonne",
+      "places": {
+        "from": "Bilbao",
+        "to": "Bayonne"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear indicator 'Bayon' and signature '-Presidente Euzkadi' printed on the form; no decipherment or clear copy on frame 50 or neighbouring frames 45-49 and 51-55."
+      },
+      "length": {
+        "tokens": 155,
+        "distinct": 65,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/027942_f50/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.artxibo.euskadi.eus/dokuklik/0001/027942/0001_027942_00050.jpg",
+        "image_quality": "good",
+        "notes": "Blind two-pass transcription of all 62 five-digit groups (310 digits = 155 pairs) from the native AHE scan, checked by a second internal blind pass (0/310 primary digit disagreements). Three typewriter overstrikes noted at g4, g12, and g20 where the correcting stroke is heaviest."
+      }
+    },
+    {
+      "id": "034_05237_f1",
+      "read": "read",
+      "shelfmark": "Archivo Histórico de Euskadi (AHE), Fondo especial Beyris, LEG 302 DOC 109 ARCH 23, Badator 3456743, digital folder 034/05237, frame 1",
+      "date": "19-20 January 1937",
+      "year": 1937,
+      "country": "Spain",
+      "route": "Department of Finance (Eliodoro de la Torre), Bilbao <-> Delegation of Euzkadi, Bayonne",
+      "places": {
+        "from": "Bilbao",
+        "to": "Bayonne"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear indicator 'Bayon', ten clear Spanish words between Run 1 and Run 2, and a separate clear reply in the right column ('De momento no es necesario recibir billetes - Euzkadi -'); no decipherment or clear copy of the enciphered runs on the sheet or adjacent records DOC 108 and DOC 110."
+      },
+      "length": {
+        "tokens": 79,
+        "distinct": 44,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/034_05237_f1/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.artxibo.euskadi.eus/dokuklik/034/05237/034_05237_00001.jpg",
+        "image_quality": "good",
+        "notes": "Blind two-pass transcription of all 32 five-digit groups (160 digits = 79 pairs plus two trailing '0' group-rounding digits across two runs) from the native AHE scan, checked by a second internal blind pass (0/160 digit disagreements)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two-figure homophonic substitution (Clave Bayon, 00-99) sent in five-figure groups with no word division; 83 valid cells published by Mikel García Larragan (18 November 2026, post CDXXXVI) plus one six-word correction (87=C) established here.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 84,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 6,
+      "max_per_consonant": 5
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 1
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "doubled_letters": "written twice with distinct homophones at run ends (SS, EE)",
+    "sibling_key": "Mikel García Larragan (post CDXXXVI, 18 November 2026) reconstructed 83 valid two-figure pairs of Clave Bayon from AHE 0001/027942 ff. 48-49 (9 January 1937, 44 valid pairs plus slip 08=J) and companion Bayonne telegrams, assigning 87=R; that published table was matched here and 87=C was established across six words of 0001/027942 f. 50.",
+    "notes": "One pair encodes punctuation (31=STOP) and three encode numerals (54=1, 53=6, 51=7) in García Larragan's table. Runs of odd pair-plus-digit length append a single trailing '0' to complete the final five-digit group (seen twice on 034/05237 f. 1). Single-word proposals 84=H and 30=Q and unresolved 74 are kept outside the strict 84-pair key."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Neither telegram appears across all 928 posts (2012-2026) of Mikel García Larragan's blog, Cyphersolver, DECODE, or Spanish/Basque web searches, and adjacent archive frames hold no clear copy. Offline 1937 Basque/Spanish press, non-full-text print monographs, and unfetched AHE Beyris records LEG 302 DOC 104-107 and 111-113 could not be checked; see PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "sibling key",
+      "cleartext context"
+    ],
+    "attack": "published key",
+    "human_role": "Craig Vander Galien directed the AI workflow. No person has checked the figures or the readings.",
+    "tools": [
+      "Python",
+      "replay.py, controls.py"
+    ],
+    "models": [
+      "Google Gemini (blind native-scan transcriptions, key matching, controls, internal blind review, and packaging)",
+      "Anthropic Claude (task orchestration)"
+    ],
+    "sessions": 3,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-30"
+  },
+  "solution": [
+    {
+      "date": "2026-12-30",
+      "kind": "transcription",
+      "what": "Blind two-pass transcription of 0001/027942 f. 50 (62 groups = 155 pairs) and 034/05237 f. 1 (32 groups = 79 pairs + 2 trailing '0' pads) from native AHE scans before applying any key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "sibling key",
+      "what": "Applied the 44 valid pairs fixed by the contemporary 9 January 1937 clear/cipher pair (0001/027942 ff. 48-49) zero-shot to both bare telegrams: 101/155 pairs (4/28 words) on 027942_f50 and 52/79 pairs (1/11 words) on 034_05237_f1 with zero conflicts (0/1,000 random keys and 0/1,000 shuffled pairs on both).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Matched Mikel García Larragan's published Clave Bayon table (post CDXXXVI, 18 November 2026: 83 valid pairs, 13 of which also cross-confirm between 027942_f50 and 034_05237_f1): 11/11 words (79/79 pairs) on 034_05237_f1 and 20/28 words (146/155 pairs) on 027942_f50, with six conflicts all on pair 87 (published as R).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "reading",
+      "what": "Established 87=C across six words of 027942_f50 (Federico, cuchillas x2, ochocientos, dieciséis, Especial; ranks #1/26 in controls.py), bringing 027942_f50 to 25/28 strict exact words (152/155 pairs) and combined totals to 36/39 words (92.31%). Proposed single-word values 84=H and 30=Q and kept them plus unresolved 74 uncounted.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Internal second-model blind transcription (0/470 primary digit diffs; 3 overstrikes noted on 027942_f50), strict word recount, prior-art audit across all 928 posts of García Larragan's blog and ±5 neighbouring frames, controls.py (0/1,000 random keys and 0/1,000 shuffled pairs on all 5 splits), and docs/_validate.py (es-modern).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 231 tokens, 65 types, es-modern order 4: reading -2.383 per letter; random keys -5.964 (z 10.8); key annealed onto shuffled ciphertext best -2.626 (mean -2.793, z 4.7); annealer on the real text -2.783. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-30",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 231,
+      "types": 65,
+      "tokens_per_type": 3.55,
+      "score": -2.383,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.964,
+          "sd": 0.331,
+          "max": -5.065,
+          "z": 10.8,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.793,
+          "sd": 0.088,
+          "max": -2.626,
+          "z": 4.7,
+          "p": 0.1429
+        }
+      },
+      "power": -2.783,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.383; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.783"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Matched Mikel García Larragan's published Clave Bayon table (post CDXXXVI, 18 November 2026: 83 valid pairs) and the contemporary 9 January 1937 clear/cipher pair (0001/027942 ff. 48-49: 44 valid pairs) to two bare January 1937 Bayonne telegrams, correcting 87=C across six words in 0001/027942 f. 50.",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "key_evidence": "83 valid pairs published independently by Mikel García Larragan (18 November 2026, post CDXXXVI), 44 of them fixed by contemporary clear/cipher pair 0001/027942 ff. 48-49 (zero-shot 0/1,000 random keys and shuffled pairs on both bare telegrams); 87=C confirmed across six words of 0001/027942 f. 50 (rank #1/26); decoded word 'billetes' on 034/05237 f. 1 directly answered by same-page clear reply.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.923077,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "words.tsv and replay.py: 36 strict exact enciphered words of 39 across both telegrams (25/28 = 89.29% on 027942_f50 and 11/11 = 100.0% on 034_05237_f1 under MGL CDXXXVI + 87=C; single-word proposals 84=H and 30=Q and unresolved 74 counted as holes).",
+    "gaps": [
+      {
+        "item": "027942_f50 word 19 ([?cuchillas], p102 pair 84)",
+        "blocker": "no-key-material",
+        "detail": "Pair 84 occurs once and is blank in García Larragan CDXXXVI; proposed H by parallel with cuchillas at p61..p69, kept uncounted without a second witness or archival key sheet."
+      },
+      {
+        "item": "027942_f50 word 25 ([?máquina], p134 pair 30)",
+        "blocker": "no-key-material",
+        "detail": "Pair 30 occurs once and is blank in García Larragan CDXXXVI; proposed Q before Mauser Especial, kept uncounted without a second witness or archival key sheet."
+      },
+      {
+        "item": "027942_f50 word 28 (IB[74], p155 pair 74)",
+        "blocker": "no-key-material",
+        "detail": "Final pair 74 occurs once and is blank in García Larragan CDXXXVI; left strictly unresolved pending an archival Clave Bayon key sheet or another telegram witness."
+      }
+    ],
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "larragan",
+        "role": "key or decipherment used",
+        "date": "2026-11-18",
+        "source": "https://mikelgarcialarragan.blogspot.com/2026/11/criptografia-cdxxxvi-guerra-civil.html",
+        "note": "Published 83 valid two-figure pairs of Clave Bayon (post CDXXXVI)."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1937-01-09",
+        "published": false,
+        "source": "https://www.artxibo.euskadi.eus/dokuklik/0001/027942/0001_027942_00048.jpg",
+        "note": "Contemporary clear copy and cipher of 0001/027942 ff. 48-49 (44 valid pairs used for zero-shot control)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-30",
+        "note": "AI-assisted blind transcriptions, matching of García Larragan's key to two bare January 1937 Bayonne telegrams, six-word correction 87=C, single-word proposals 84=H and 30=Q, controls, and readings."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "027942_f50", "reading_review": {"grade": "A", "by": "PR review of #5426 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: twelve cutting blades of each of two models for a Mauser machine, through Federico Llano. Correct Spanish, 25 of 28 words exact; a script written for this review gives the same letters."},
+        "label": "AHE 0001/027942 f. 50 · Bilbao Presidency to Bayonne · 13 January 1937",
+        "state": "read in part",
+        "transcription": "texts/027942_f50/transcription.txt",
+        "decryption": "texts/027942_f50/decryption.txt",
+        "reading": "texts/027942_f50/reading.md",
+        "translation": "texts/027942_f50/translation_en.md",
+        "clear_markup": "⟨⟩",
+        "language": "es",
+        "cipher_words": 28,
+        "holes": 3,
+        "read_share": 0.892857,
+        "summary": "President of Euzkadi asks Bayonne to have Federico Llano, who travelled there on the motor vessel S. Asarta, procure twelve IAB 816 AM and twelve IA 815 M cutting blades for a Mauser Especial IB[74] machine."
+      },
+      {
+        "doc": "034_05237_f1", "reading_review": {"grade": "A", "by": "PR review of #5426 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Every word was read: the device is ready to be sent; does Bayonne want banknotes. The clear reply on the same sheet answers the question. A script written for this review gives the same letters."},
+        "label": "AHE 034/05237 f. 1 · Hacienda (Torre) and Bayonne · 19-20 January 1937",
+        "state": "read",
+        "transcription": "texts/034_05237_f1/transcription.txt",
+        "decryption": "texts/034_05237_f1/decryption.txt",
+        "reading": "texts/034_05237_f1/reading.md",
+        "translation": "texts/034_05237_f1/translation_en.md",
+        "clear_markup": "⟨⟩",
+        "language": "es",
+        "cipher_words": 11,
+        "holes": 0,
+        "read_share": 1.0,
+        "summary": "Signed Torre (Eliodoro de la Torre, Minister of Finance), reporting that the requested apparatus is ready to send at the first opportunity and asking whether Bayonne independently wants a quantity of already prepared banknotes; answered in clear on the same sheet that banknotes are not needed for the moment."
+      }
+    ],
+    "notes": "AHE scans are for private study only and are linked by frame address, not copied."
+  }
+}

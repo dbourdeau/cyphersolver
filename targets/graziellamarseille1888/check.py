@@ -65,6 +65,9 @@ def blocks(parts):                                           # one key word for 
 def decode(s, n):
     if K['kind'] != 'numbers':
         s = s.replace('~', '')                               # ~ marks a space or line break inside a word
+    if n in K.get('reversed', []):                           # the whole notice is written backwards
+        head = re.match(r'(\{[^}]*\}\s*)?', s)[0]          # but for the heading in clear
+        s = head + s[len(head):][::-1].translate(str.maketrans('{}', '}{'))
     parts = re.split(r'(\{[^}]*\})', s)                      # {clear words} stay as they are
     if K['kind'] == 'blocks':
         return blocks(parts)
