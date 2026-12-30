@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "dailytelegraph1877zz",
+ "title": "Personal notice headed Z. Z. in The Daily Telegraph (London), 7 May 1877",
+ "documents": [
+  {
+   "id": "1877-05-07",
+   "read": "read",
+   "shelfmark": "The Daily Telegraph (London), Monday 7 May 1877, p. 8, col. 8 (personal column, headed Z. Z.—; Newspapers.com image 811825522)",
+   "year": 1877,
+   "date": "7 May 1877",
+   "country": "United Kingdom",
+   "route": "personal notice (Z. Z.)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 142,
+    "distinct": 22,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_1877-05-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 811825522 (2939 x 3563 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x crop plus 4x and 6x zooms of disputed sorts (150, Vzhsqylk), the second completely blind (no key, no plaintext, no first copy)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Custom alphanumeric monoalphabetic substitution mapping 15 attested plaintext letters to single letters and 7 plaintext letters (b, g, k, m, s, w, y) to Arabic digits (7, 4, 2, 6, 8, 1, 3). Word division, capitalization, and punctuation are preserved; the sum 150 stands in clear text.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, transcribed it (including a blind second transcription), recovered the alphanumeric key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Inspecting the personal column of The Daily Telegraph (London) for 7 May 1877 (p. 8, col. 8) directly beneath the JORUD notice located this four-line alphanumeric notice headed Z. Z.—.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular simulated annealing (derive_key.py, 30 restarts x 5,000 steps) on en-modern order-4 LM (spaced) with no cribs or wordlists recovered all 22 alphanumeric cipher symbols verbatim (total log-prob -309.6487).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a 2x crop plus 4x and 6x zooms of the native 2939 x 3563 px scan, the second blind (catching z in Vzhsqylk and 150).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=9.80, p=0.0002), and docs/_replay.py --check confirm 28 of 29 cipher words (96.6%) and 142 of 142 cipher units (100.0%) exact, with 1 omitted-letter contraction (Hccywdjk -> Appoint[e]d) marked and 0 unmarked differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 142 tokens, 22 types, en-modern order 4: reading -2.146 per letter; random keys -7.266 (z 9.8); shuffled refit best -3.964 (mean -4.105, z 14.6); annealer on real text -2.146. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 142,
+   "types": 22,
+   "tokens_per_type": 6.45,
+   "score": -2.146,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.266,
+     "sd": 0.521,
+     "max": -5.821,
+     "z": 9.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.105,
+     "sd": 0.134,
+     "max": -3.964,
+     "z": 14.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.146,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.146; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.146"
+  },
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Custom alphanumeric monoalphabetic substitution (22 attested symbols: 15 letters and digits 1, 2, 3, 4, 6, 7, 8), recovered directly from the ciphertext by simulated annealing on en-modern order-4 LM without any key sheet or crib.",
+  "key_evidence": "One bijective 22-symbol substitution yields connected 1877 English naming an actual Gloucestershire village (Chalford) and an income sum (150): 28 of 29 cipher words (96.6%) and 142 of 142 cipher units (100.0%) match verbatim from the scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9655,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "28 of 29 cipher words (0.966) and 142 of 142 cipher tokens (1.000; 141/143 positional letters = 0.986) exact from the native scan alone (decode.py --check, docs/_replay.py --check); the sole difference is the single omitted plain e in Hccywdjk (Appoint[e]d).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Four plaintext letters (j, q, x, z) do not occur in the notice",
+    "blocker": "no-key-material",
+    "detail": "Settling their cipher symbols would require locating another notice in this same key."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1877-05-07",
+    "label": "The Daily Telegraph, 7 May 1877 (Z. Z.)",
+    "transcription": "transcription_1877-05-07.txt",
+    "decryption": "decryption_1877-05-07.txt",
+    "reading": "reading_1877-05-07.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9655,
+    "cipher_words": 29,
+    "holes": 1,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "H. H. complains that uncles will not allow a farthing until coming of age, notes that sisters' income is only about 150 each so H must provide, calls Chalford impossible and useless, and closes 'Aunty knows. Disgusted.'",
+    "note": "28 of 29 cipher words (0.966) and 142 of 142 cipher tokens (1.000) exact from the scan alone; 1 omitted plain e in Hccywdjk (Appoint[e]d)."
+   }
+  ]
+ }
+}
