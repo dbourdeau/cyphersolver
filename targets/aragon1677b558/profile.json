@@ -26,8 +26,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 184,
-    "distinct": 55,
+    "tokens": 188,
+    "distinct": 56,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/viewer?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae&page=561",
     "image_quality": "fair",
-    "notes": "Screenshots of the viewer at 90 percent, not the full-size file. Two AI copies compared; the first reader knew the subject and a few pairs. Eight places lost in the fold."
+    "notes": "Screenshots of the viewer at 90 percent, not the full-size file. Two AI copies compared; the first reader knew the subject and a few pairs. Five places lost in the fold."
    }
   }
  ],
@@ -49,7 +49,7 @@
   "summary": "Syllables written with letters round the vowel (f- l, g- r, t-c d, ch- t, x- v, -x n, -p s), the numbers 28-32 for ma to mu, single signs for letters, and a few signs for whole words (rey, nuncio, señor, que).",
   "symbol_kind": "digits and letters",
   "word_division": "none",
-  "distinct_symbols": 55,
+  "distinct_symbols": 56,
   "diacritics": {
    "used": "unknown"
   },
@@ -128,6 +128,15 @@
    ],
    "what": "Values compared with both tables of aragon1676 (0 equal of 18 and of 17 shared signs) and with every key table of the repository that shares five or more sign names (best 4 of 21).",
    "result": "ruled out"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Compared by program with the key that coforfe made separately from the same pair (#5412, CC BY 4.0): 182 of 189 signs are the same in both copies, and no value differs among the 52 signs valued in both. Their copy, at a higher magnification, gave j apart from o, h and o in hijo, and four signs at the edge of the fold.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -139,7 +148,7 @@
   "key_file": [
    "key.tsv"
   ],
-  "key_evidence": "52 of 55 signs have a value: 30 sure, 17 probable, 5 seen once. Values from f. 558r give 0.761 of f. 558v (best of 200 shuffled tables 0.369), not blind and under the criterion of 0.85.",
+  "key_evidence": "55 of 56 signs have a value: 30 sure, 18 probable, 7 seen once. A key made separately by coforfe (#5412) agrees on all 52 signs that have a value in both. Values from f. 558r give 0.761 of f. 558v (best of 200 shuffled tables 0.369), not blind and under the criterion of 0.85.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -147,10 +156,10 @@
   "verification": [
    "independent clear copy"
   ],
-  "fraction_read": 0.667,
+  "fraction_read": 0.71,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --count: 46 of 69 cipher words from the key, each value supported at another place. With the clear copy at the same place 68 of 69.",
+  "fraction_read_source": "decode.py --count: 49 of 69 cipher words from the key, each value supported at another place. With the clear copy at the same place 68 of 69.",
   "validation": {
    "date": "2026-12-30",
    "verdict": "not applicable",
@@ -164,6 +173,13 @@
     "date": "2026-12-29",
     "note": "Found that f. 558r-v is in a second cipher and that its text stands in clear on ff. 556r-557v; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5195"
+   },
+   {
+    "who": "coforfe",
+    "role": "verification",
+    "date": "2026-12-30",
+    "note": "A key made separately from the same pair, with a held-out reading of f. 558v (72 of 76 signs, their count). It corrected ours at the sign for j, at two signs of hijo and at four signs in the fold.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5412"
    },
    {
     "who": "dudout",
@@ -180,15 +196,15 @@
   ],
   "gaps": [
    {
-    "item": "eight places lost in the fold on f. 558v",
+    "item": "five places lost in the fold on f. 558v",
     "blocker": "needs-physical-access"
    },
    {
-    "item": "fep, 4x and 22 without a value",
+    "item": "fep without a value",
     "blocker": "too-short"
    },
    {
-    "item": "five values seen once (18, 2, 39, B, m) and the second value of s",
+    "item": "seven values seen once (18, 2, 39, B, m, 4x, 22) and the s of Juan on f. 558r",
     "blocker": "too-short"
    }
   ],
@@ -205,8 +221,8 @@
     "reading_section": "## F. 558r-v",
     "translation": "translation.md",
     "cipher_words": 69,
-    "holes": 23,
-    "read_share": 0.667,
+    "holes": 20,
+    "read_share": 0.71,
     "floor_used": false,
     "summary": "The King will answer the Prior of the Escorial once Don Juan has come. The Nuncio brings a memorial on the immunity of the Church; the writer calls it the friars' fear and passes it to the Duke of Medina.",
     "note": "Count by the key alone. With the clear copy of the time at the same place 68 of 69 words."

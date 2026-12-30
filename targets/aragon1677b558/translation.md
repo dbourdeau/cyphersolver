@@ -10,9 +10,9 @@ Don [J]uan before he decided. In everything they went to the Nuncio, and he has 
 the immunity of the Church, and he gave me the memorial that they had presented to him. I said that it was the friars' fear, that there was no such
 thing. I took the memorial to the [?fep] Duke of Medina, so that he might read it to the King, and said that I was writing to Medina Sidonia (as I have
 done, and the Duke of Al[ba] to his [son]) to take care, and that in no case should His Excellency or [the Lord] Don Antonio de To[le]do give the Nuncio
-an occasion touching the immunity. The Nuncio (told me) that his mind was at rest while Your (Eminence) was here, and I assured him that he could keep it
+an occasion touching the immunity. The Nuncio (told me) that his mind was at rest while Your (Eminence) was here, and I assured him that he will be able to keep it
 so. I told Medina that in my judgement the King should be kept to what he had answered with regard to the Queen, telling him that he already knew how
-[un]quiet all this was, and the union that they had with the Lord Don [J]uan, (and) that it was necessary to wait for him to [co]me, so that with his
+[un]quiet all this was, and the union that they had with the Lord Don Juan, (and) that it was necessary to wait for him to [co]me, so that with his
 [...] all may be cal[med]
 
 The leaf breaks off here.
