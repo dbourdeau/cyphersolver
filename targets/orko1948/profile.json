@@ -123,7 +123,7 @@
       "verdict": "pass",
       "notes": "Disjoint 40,391-letter external Ukrainian bigram LM (control.py, 5,000 trials each): all_valued (27 signs, 109 toks) z = 7.47 (0/5,000); repeat_only_ge2 (20 signs, 100 toks) z = 6.34 (0/5,000); split_L1_L4_to_L5_L7 (16 shared signs, 47 toks) z = 4.28 (0/5,000); split_L5_L7_to_L1_L4 (16 shared signs, 33 toks) z = 4.15 (0/5,000)."
     },
-    "class": "read in part",
+    "class": "already solved",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "All 27 line/column fraction signs (20 signs occurring >=2 times across 8459 covering 109/116 tokens = 94.0%, 7 gloss-attested singletons; 19 signs with >=2 exact non-slip hits) recovered by aligning bare ciphertext 8459 against companion interlinear decipherment 8460, corroborated by the reconstructed Line-1 key phrase '...не визволення Українського...' and 5,000-trial disjoint Ukrainian bigram controls (z = 7.47 all, z = 6.34 repeat-only, z = 4.28/4.15 split-half, 0/5,000). Under strict exact-word counting without repairing the 1948 clerk's six wrong fraction tokens across four words, 24 of 28 cipher words (85.7%) and 110 of 116 units (94.8%) match mechanically; all 28 words (100.0%) are read once those four slip-bearing words are bracket-marked.",
@@ -176,9 +176,15 @@
       },
       {
         "who": "ajbeling",
-        "role": "new cipher with solution",
+        "role": "new cipher",
         "date": "2026-12-29",
-        "note": "Transcribed bare copy avr.org.ua 8459 and companion copy 8460 from 400-DPI zooms, recovered the 27-sign first-occurrence key-text coordinate table, reconstructed Line 1 of the Ukrainian key text ('...не визволення Українського...'), documented the 1948 clerk slips and copy 8460's 2/28 -> 2/29 column drift, and built mechanical decode, replay, and 5,000-trial disjoint bigram controls (with AI agents)."
+        "note": "Located paired OUN/UPA 'Orko' cipher leaves CDVR acdvr-7-1-022 (avr.org.ua 8459) and acdvr-7-1-023 (8460), recovered the 27-sign first-occurrence key-text coordinate table, reconstructed Line 1 of the Ukrainian key text ('...не визволення Українського...'), and built mechanical decode, replay, and 5,000-trial disjoint bigram controls (with AI agents)."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-29",
+        "note": "Transcribed bare copy avr.org.ua 8459 and companion glossed copy 8460 from 400-DPI zooms, documenting the six 1948 clerk slips and copy 8460's 2/28 -> 2/29 column drift (with AI agents)."
       }
     ]
   }
