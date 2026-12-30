@@ -1,4 +1,6 @@
-# George Lasry's readings on the WWI Cipher Repository: kodst1920
+# George Lasry's readings on the WWI Cipher Repository: catalogue 6732, Paris, Rome and Washington sheets
+
+These three sheets are not documents of targets/kodst1920 (its texts/6732_sheet.txt holds the Vienna sheet only), so they are kept here.
 
 Copied on 30 December 2026 at George Lasry's request, from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md). Each reading is his, on
 ww1ciphers.com, unless the credit line names someone else; the page link is the authority. Our own

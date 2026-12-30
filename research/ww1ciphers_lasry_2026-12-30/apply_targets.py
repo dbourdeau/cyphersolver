@@ -10,6 +10,8 @@ recs = json.loads((HERE / 'assigned.json').read_text(encoding='utf8'))
 by = collections.OrderedDict()
 for x in recs:
     if x['target'] and x['target'] not in CREDIT_ONLY:
+        if x['target'] == 'kodst1920':
+            continue                      # sheets 6732 Paris/Rome/Washington are not documents of the target: kodst1920_6732_sheets.md
         if x['target'] == 'swet1921' and x['part'] == 9:
             continue                      # credit-order change only, done in apply_part9_credits.py
         by.setdefault(x['target'], []).append(x)

@@ -38,7 +38,7 @@ no reading. Prilep and WAINUT credits stay as they are (his words). Messages aft
 | credit changed in targets/swet1921/profile.json | 5 |
 | targets/seriesg1922 | 4 |
 | targets/solnze1921c1 | 4 |
-| targets/kodst1920 | 3 |
+| research | 3 |
 | targets/tellez1913 | 3 |
 | targets/sofia1917 | 3 |
 | targets/msb1917 | 3 |
@@ -205,9 +205,9 @@ no reading. Prilep and WAINUT credits stay as they are (his words). Messages aft
 | Warsaw to Riga, 14 June 1920 (No. 23993a) — caw-wbh-i301-8-640-3-p128 | https://www.ww1ciphers.com/m/1607 | not in the catalogue or a target: listed here |
 | AHSEDENA XI/481.5/77, part 2, p. 77 — ahsedena-77-2-77 | https://www.ww1ciphers.com/m/463 | targets/murguia1917/ww1ciphers_lasry.md |
 | Warsaw to Vienna, 8 January 1920 (No. 434/II) — catalogue 6735 | https://www.ww1ciphers.com/m/2145 | targets/kodst1920b/ww1ciphers_lasry.md |
-| Warsaw to Paris, 21 January 1920 (No. 279/II) — catalogue 6732 | https://www.ww1ciphers.com/m/2139 | targets/kodst1920/ww1ciphers_lasry.md |
-| Warsaw to Rome, 21 January 1920 (No. 279/II) — catalogue 6732 | https://www.ww1ciphers.com/m/2140 | targets/kodst1920/ww1ciphers_lasry.md |
-| Warsaw to Washington, 21 January 1920 (No. 279/II) — catalogue 6732 | https://www.ww1ciphers.com/m/2141 | targets/kodst1920/ww1ciphers_lasry.md |
+| Warsaw to Paris, 21 January 1920 (No. 279/II) — catalogue 6732 | https://www.ww1ciphers.com/m/2139 | research/ww1ciphers_lasry_2026-12-30/kodst1920_6732_sheets.md (not documents of targets/kodst1920); catalogue 6732 noted in status |
+| Warsaw to Rome, 21 January 1920 (No. 279/II) — catalogue 6732 | https://www.ww1ciphers.com/m/2140 | research/ww1ciphers_lasry_2026-12-30/kodst1920_6732_sheets.md (not documents of targets/kodst1920); catalogue 6732 noted in status |
+| Warsaw to Washington, 21 January 1920 (No. 279/II) — catalogue 6732 | https://www.ww1ciphers.com/m/2141 | research/ww1ciphers_lasry_2026-12-30/kodst1920_6732_sheets.md (not documents of targets/kodst1920); catalogue 6732 noted in status |
 | Warsaw to Washington, 15 July 1920 (No. 29314) — catalogue 6466 | https://www.ww1ciphers.com/m/1702 | catalogue 6466: read elsewhere |
 | Warsaw to Riga, 19 July 1920 (No. 30439) — catalogue 6471 | https://www.ww1ciphers.com/m/1712 | catalogue 6471: read elsewhere |
 | Warsaw to Sevastopol, 19 July 1920 (No. 26045) — catalogue 6472 | https://www.ww1ciphers.com/m/1716 | catalogue 6472: read elsewhere |

@@ -9,6 +9,8 @@ CREDIT_ONLY = {'swet1921latin_apr26', 'swet1921no184', 'swet1921no315', 'swet192
 def where(x):
     if x['target'] in CREDIT_ONLY or (x['target'] == 'swet1921' and x['part'] == 9):
         return f'credit changed in targets/{x["target"]}/profile.json'
+    if x['target'] == 'kodst1920':
+        return 'research/ww1ciphers_lasry_2026-12-30/kodst1920_6732_sheets.md (not documents of targets/kodst1920); catalogue 6732 noted in status'
     if x['target']:
         return f'targets/{x["target"]}/ww1ciphers_lasry.md'
     if x['cat']:
