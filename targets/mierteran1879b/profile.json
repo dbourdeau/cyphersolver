@@ -151,7 +151,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -193,6 +193,12 @@
    "date": "2026-12-28",
    "kind": "transcription",
    "what": "Second copy of the 513 numbers of T1, blind (a reader who had seen neither the first transcription nor the key), from enlarged captures about twice as sharp: the two copies agree on 508 of the 509 numbers readable in both (0.998); one number differs (p. 3, line 11: 11 or 41) and four are doubtful on one side or the other. Both readers are Claude, not a person.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Division into words and count under issue #4889, rule hashed before the count, clear copies already known: 140 of 176 cipher words by the key alone, 172 with the clear copies. Of the 140, 131 are the same in the clear copy, 3 have another ending, 6 are not in it. Readings and translations added. No image opened.",
    "result": "worked"
   }
  ],
@@ -249,10 +255,63 @@
    }
   ],
   "notes": "Texts already known in clear; this is a key, not a new reading. Source: Memórica México, AHSEDENA XI/481.4/9926; no image in the repository, the scans are linked. No claim of priority.",
-  "fraction_read": 0.939,
-  "fraction_read_unit": "tokens",
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "19 July 1879, Mier y Terán: the new commander of the steamer Libertad",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_t1.txt",
+    "decryption": "texts/decryption_t1.txt",
+    "contemporary": "contemporary_t1.txt",
+    "reading": "texts/reading_t1.md",
+    "translation": "texts/translation_t1.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 99,
+    "holes": 1,
+    "read_share": 0.99,
+    "summary": "Mier y Terán warns that Luis Ortiz Jiménez, appointed to command the steamer Libertad, is a friend of Juan E. Foster and no pilot, and that the Government would lose the ship. Already known in clear in 1879.",
+    "note": "84 of 99 cipher words by the key alone, 98 with the clear copy of the time (issue #4889). The key was built from this clear copy. No reading_review and no state \"read\": they are for the reviewer."
+   },
+   {
+    "doc": "t2",
+    "label": "20 June 1879, Treviño: no cavalry, no money, uprisings every day",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_t2.txt",
+    "decryption": "texts/decryption_t2.txt",
+    "contemporary": "contemporary_t2.txt",
+    "reading": "texts/reading_t2.md",
+    "translation": "texts/translation_t2.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 67,
+    "holes": 3,
+    "read_share": 0.955,
+    "summary": "Treviño has no cavalry he can count on and no money for the troops; there are uprisings every day, and he cannot answer for anything if there is a disturbance. Already known in clear in 1879.",
+    "note": "49 of 67 cipher words by the key alone, 64 with the clear copy of the time (issue #4889). Exactly on the 95 percent bar; one copy of the numbers only. No reading_review and no state \"read\": they are for the reviewer."
+   },
+   {
+    "doc": "t3",
+    "label": "2 September 1879, Pacheco: nothing found on Tello",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_t3.txt",
+    "decryption": "texts/decryption_t3.txt",
+    "contemporary": "contemporary_t3.txt",
+    "reading": "texts/reading_t3.md",
+    "translation": "texts/translation_t3.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 10,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Nothing has been found on Tello: should he be held, or may he leave? Already known in clear in 1879.",
+    "note": "7 of 10 cipher words by the key alone, 10 with the clear copy of the time (issue #4889). A text of ten cipher words. No reading_review and no state \"read\": they are for the reviewer."
+   }
+  ],
+  "fraction_read": 0.977,
+  "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Numbers aligned and sure with their clear copies: 501 of 513 in T1, 260 of 301 in T2, 38 of 38 in T3 (800 of 852 numbers, 0.939); this measures the key against clear copies already known, not a new reading.",
+  "fraction_read_source": "dudout/count-3012/count.py: 172 of 176 cipher words with the key or the clear copy of the time (98 of 99, 64 of 67, 10 of 10; issue #4889); 140 of 176 (0.795) by the key alone (84, 49, 7). Before, in numbers aligned and sure with their clear copies: 800 of 852 (0.939). The texts were already known in clear; this is not a new reading.",
   "key_file": "key.tsv"
  }
 }

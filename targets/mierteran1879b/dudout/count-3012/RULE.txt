@@ -1,0 +1,27 @@
+mierteran1879b, count in words with the clear copies of 1879. Written 30 Dec 2026, before the word table was made and before any word was counted.
+Not a blind count: NOTES.md, the aligned passages and the three clear copies had been read when this was written. The key of T1 was itself built from its clear copy.
+
+UNIT. One Spanish word with at least one number in it. A word written partly in clear letters (Ji-me-nez, a-mi-go, si-guientes, or-de-nes, Con-sul-tese) is one word. Initials and abbreviations (E., Sr, Gral) are words. Words wholly in clear on the cipher sheet are not counted.
+KEYS. T1: key.tsv of this folder. T2: trevino1879/key_11665.tsv, unchanged. T3: pacheco1879/key.tsv, unchanged.
+
+COUNT 1, KEY ALONE. A word is read when every number in it
+ a) is read without doubt in the first copy, or (T1) is doubtful there and read without doubt, with the same figures, in verification/blind_copy2_t1.txt;
+ b) has a value in the key that gives the letter of the word, with no missing or extra number (n-tilde is not n here);
+ c) has that value supported outside this word: T1, the other words of the telegram give the same letter most often; T2 and T3, the published key marks it as attested (not "from the table"), or another word of the same telegram gives the same letter.
+ Otherwise it is a hole.
+
+COUNT 2, KEY OR CLEAR COPY (issue #4889). A hole is filled only if all hold:
+ 1. the clear is the copy of the same telegram, in the same file;
+ 2. the clear has a word at the place of the hole, and the words next to it on both sides (in cipher or in clear on the sheet) are read and stand in the same order in the clear. A neighbour that is itself a hole left open does not serve;
+ 3. the numbers that are sure agree with the clear word except for one number at most (wrong, missing or extra). Doubtful numbers, numbers lost at the edge and numbers without support are not held against it;
+ 4. in doubt the hole stays. No number is corrected by the sense.
+ Where the key gives a good word and the clear has another, the word of the key is kept if the sentence holds with it, and the difference is listed. If the sentence does not hold, it is a hole in count 1.
+
+HOLES EXPECTED BEFORE THE COUNT (from the raw decode; the script may add those that fail 1c)
+T1: Jimenez 72; primero 66; de 88?; Juan 55; ciegamente 17; oficiales 39; conciencia 8? [..]; senor 69; llega 66 [..]; vapores (third) 17; Peza 22; quien 11?/41; informes 59 48; exactos 94; senor 19.
+T2: conspiraciones 33? 6; sublevaciones 33?; ya 55; debe [..]; el 82; que 63 [..]; las 28?; pintando 60; que 74; hallo 10; dinero 89; Bravo (no b); se 34; vienen 92 99 13.
+T3: encontrado 28; Tello 29; puede 46.
+
+CONTROL. 20 words read by the key alone, drawn with Python random.Random(3012).sample from the words read in count 1, T1 then T2 then T3 in order. The clear must have the same word at the same place (accents and spelling of the time ignored).
+
+BAR. 95 percent of the cipher words; under 40 words, two holes at most.
