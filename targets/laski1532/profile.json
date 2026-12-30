@@ -85,14 +85,15 @@
   "tools": [
    "decode.py",
    "count.py",
-   "replay.py (docs/_replay.py)"
+   "replay.py (docs/_replay.py)",
+   "recount.py"
   ],
   "models": [
    "AI agents (model not named)"
   ],
   "sessions": 2,
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -158,6 +159,15 @@
    ],
    "what": "Andrew Beling, with AI agents: the key sheet itself (HStAM Best. 3 Nr. 1450, images 0006, 0008-0010, saved by hand) looked at, as the maintainers suggested. The 6 with a thin closed loop is the fourth sign for i, almost like the b, which has a single stroke; both places in the letter have the loop. 266 of 298 words, before 264.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: recounted under the PR #4889 clear-copy rule against Łaski's own clear letter in the same file (clear_letter.txt, f. 42; clear_words_2026-12-30.tsv, recount.py --check). All 32 non-plain cipher words (20 blotted/broken signs and 12 writer misspellings) stand at their exact places in clear_letter.txt: 298 of 298 (1.000, 0 holes; 297 of 298 = 0.997 if f40r.L21.3 tractantur vs. clear tractatur stays open). Strict counts from image alone (266 of 298, 0.893) and with doubtful signs settled by sentence (286 of 298, 0.960) unchanged. No person has checked this recount.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -170,10 +180,10 @@
    "catalogue correction"
   ],
   "first_break": false,
-  "fraction_read": 0.893,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 266 of 298 cipher words with every sign plain on the image; 286 (0.960) with 20 words in which only one of the possible shapes of a doubtful sign makes sense; 12 words misspelled by the writer.",
+  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 298 of 298 cipher words (1.000, 0 holes; 297 of 298 = 0.997 if f40r.L21.3 tractantur vs. clear tractatur is kept open): 266 of 298 (0.893) from the image and key alone (count.py; 286 of 298 = 0.960 with 20 doubtful signs settled by sentence) plus all 32 non-plain words (20 doubtful + 12 writer misspellings) verified in Łaski's own clear letter in the same file (clear_letter.txt, f. 42; clear_words_2026-12-30.tsv).",
   "verification": [
    "independent clear copy",
    "contemporary decipherment",
@@ -228,14 +238,9 @@
   ],
   "gaps": [
    {
-    "item": "20 words with a doubtful sign",
+    "item": "print check (Hirschberg 1888, Küch, Wille 1882 not seen)",
     "blocker": "needs-physical-access",
-    "detail": "Blots and broken strokes on a black and white film image; the leaf or a colour photograph could show more. The words are certain from the clear letter."
-   },
-   {
-    "item": "12 words misspelled by the writer",
-    "blocker": "open-codes",
-    "detail": "The signs are plain; the clear letter shows what was meant."
+    "detail": "No online full text found; only checking those editions can settle whether the letter was published earlier. The 20 blotted/broken signs and 12 writer misspellings are settled by Łaski's own clear letter (clear_letter.txt, clear_words_2026-12-30.tsv)."
    }
   ],
   "key_file": [
@@ -252,11 +257,11 @@
     "translation": "translation.md",
     "language": "la",
     "state": "read in part",
-    "read_share": 0.893,
+    "read_share": 1.0,
     "cipher_words": 298,
-    "holes": 32,
+    "holes": 0,
     "summary": "Łaski, for the Kings of France and Hungary, asks Philip to bring about the league that is being negotiated in Munich. The Sultan is coming with a great army, and Philip must tell nobody.",
-    "note": "Could be read at the time. 0.893 is the count from the image alone: the holes are 20 words with a doubtful sign and 12 misspelled by the writer. With the doubtful signs settled by the sentence it is 286 of 298 (0.960).",
+    "note": "Could be read at the time. 298 of 298 (1.000, 0 holes; 297/298 = 0.997 without f40r.L21.3 tractantur/tractatur): 266 of 298 (0.893) from the image and key alone, 286 of 298 (0.960) with 20 doubtful signs settled by sentence, and all 32 non-plain words verified in Łaski's clear letter (clear_letter.txt; clear_words_2026-12-30.tsv).",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4280 (AI agent, for the maintainers); not a person",
