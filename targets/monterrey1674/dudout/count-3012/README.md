@@ -35,7 +35,13 @@ reader marked the sign as doubtful and the other copy has 17 without a bar. See 
 - 307R l22: 17 has the long bar through both figures, like the barred 39 before it.
 - 192R l16: the bar is clear.
 - 290R l25: there is no long bar. A short stroke crosses the 1 only, unlike every other barred number on that page. We take it as a
-  plain 17 with a mark on the 1, which agrees with the other copy of the letter. This is one agent's judgement, not a blind reading.
+  plain 17 with a mark on the 1, which agrees with the other copy of the letter.
+
+**A blind reading of the three places.** A second Claude agent then read 24 strips cut from the same three images: these three places
+and 21 controls (plain and barred numbers, most beginning with 1), in random order, under a rule hashed before (`READER_RULE.txt`).
+It did not know the letter, the value or what depended on it. All 21 controls agree with the earlier readings. 192R l16 and 307R l22
+are 17 with a stroke through the whole group, sure. 290R l25 is 17 without a stroke, sure; it takes the mark on the 1 for ink showing
+through. See `second_reader.tsv`. Some strips show a neighbouring group, so the readings are not fully independent of each other.
 
 So the only place behind ~17 = *se* does not show the barred sign.
 
@@ -46,4 +52,4 @@ page, l22; N = 290, right page, l25; N = 289, left page, l4; N = 192, right page
 266R l24) and "Artoys" (267L l8). In "vazios" the two blind readers of 26 December wrote `z|~z` and `#Z`; on 251R l17 both wrote `~z`.
 There may be two signs. If the one on 251R l17 is *ys*, `17 ~z` gives "seys", the word supplied there (September would have 278 of 304).
 
-Files: `RULE.txt`, `holes.tsv` (the 71 holes before), `rule_and_holes.hash.txt` (their SHA-256), `key_value.tsv`, `count.py`.
+Files: `READER_RULE.txt`, `second_reader.tsv`, `RULE.txt`, `holes.tsv` (the 71 holes before), `rule_and_holes.hash.txt` (their SHA-256), `key_value.tsv`, `count.py`.
