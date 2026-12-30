@@ -1,0 +1,11 @@
+escudero1923, rule fixed 30 Dec 2026 before the alignment
+Known beforehand: NOTES.md (its table of four differences: controlados/Contratados, Lindoro Perez/Hernandez, Carsnas/Carsnat, Westrop/Westroup), the readings, and the first three lines of period_slips.tsv (names, no hole). The rest of the slips had not been opened.
+1. Holes: HOLES.tsv, 21 words (12 in 791, 9 in 858), taken by script from the readings.
+2. The slips count only if they are of the time, filed with the same letter, and give the words of that letter in its order.
+3. A hole is filled only if, in BOTH copies of the slip (period_slips.tsv and second_copy/leaflets_*), the slip has a word at that place, with the neighbouring cipher words of the same run aligned on both sides. At the edge of a run, the neighbour is the last/first word of the run before/after, on the slip.
+4. The slip word must be the word meant by the cipher letters: same word but for typing faults (one or two letters wrong, left out or added). If cipher and slip have two different words or names, the hole stays. If the slip word is itself no word or known name, the hole stays.
+5. A slip word marked doubtful in either copy, or not the same in both copies, leaves the hole, except for accents and capitals.
+6. In any doubt the hole stays. Nothing is filled from sense.
+7. All words given as clean are compared with the slip too. A clean word against which the slip has another word is listed; it stays counted by the key if its letters are clear, and the count without it is given as well.
+8. Control: 20 clean words drawn with random.Random(20261230).sample from the list of clean words (791 then 858, in order). Same word on the slip, accents and capitals apart? Result given whatever it is.
+9. Two counts per letter: key alone; key or period clear. If a letter reaches 95 percent with fewer than two words to spare, this is said.
