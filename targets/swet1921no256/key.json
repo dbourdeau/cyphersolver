@@ -1,0 +1,27 @@
+{
+ "system": "SWET (two-digit table, then columnar transposition)",
+ "table": "targets/swet1921/key.tsv, unchanged",
+ "order_code": "039",
+ "order_source": "PR #3909 (smadrigalb): targets/chicherin1921no115, chicherin1921no181, kopp1921no193, kopp1921no639",
+ "width": 30,
+ "wire_block_to_grid_col_zero_based": [1, 23, 4, 19, 13, 15, 6, 8, 27, 29, 11, 7, 26, 9, 12, 14, 16, 25, 17, 22, 5, 10, 20, 24, 3, 0, 2, 28, 21, 18],
+ "indicators": {
+  "order": [
+   "039",
+   "039"
+  ],
+  "length": [
+   "460",
+   "460"
+  ]
+ },
+ "framing": {
+  "opener_group_index": 0,
+  "counter_group_indices": [25, 51, 77],
+  "early_indicator_groups": 10,
+  "early_indicator_digit": "third digit of each",
+  "late_indicator_body_groups_from_end": [-3, -2],
+  "terminal_fill": 0,
+  "payload_digits": 460
+ }
+}
