@@ -1,0 +1,3 @@
+# English translation: San Francisco Chronicle, 19 November 1893
+
+At last I spoke; he received me well; he told me that for his part there was no objection, but that he had to consult about it; that if I went I should speak there, and if I did not go I should wait for them to return the coming year, and that meanwhile I could write to you directly without fear of the letters being interrupted. I already wrote to you directly by the last mail; tell me if you receive it properly so I can write to you again and do so more frankly. I have not gambled again. Fear nothing; we are already on the other side of the river and I do not change. Because I went out again these notices were interrupted; they will not fail again. May you keep well.

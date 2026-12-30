@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "standard1878cyril",
+ "title": "Personal notice addressed to Cyril Brown in The Standard (London), 29 April 1878",
+ "documents": [
+  {
+   "id": "1878-04-29",
+   "read": "read",
+   "shelfmark": "The Standard (London), Monday 29 April 1878, no. 16,775, p. 1, col. 2 (personal column, no section heading printed; Newspapers.com image 409581810)",
+   "year": 1878,
+   "date": "29 April 1878",
+   "country": "United Kingdom",
+   "route": "personal notice (Charlie to Cyril Brown)",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-04-29.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409581810 (3992 x 5126 px; sources.tsv)",
+    "image_quality": "fair",
+    "notes": "Two AI transcriptions from a 2x crop plus 4x zoom, the second blind."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Forward Caesar shift by 1 (decoded -1 mod 26). Word division, capitalization, and punctuation are kept; heading CYRIL BROWN.— and closing date Thursday, 25th April. are clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, transcribed it (including a blind second transcription), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com (1850-1910) for forward-shifted word mfuufs (letter) located this 29 April 1878 CYRIL BROWN notice in The Standard (London).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over 26-letter shifts and reversed slides on en-modern order-4 LM uniquely recovered shift_+25 (-2.1732 vs runner-up revslide_23 -6.8732).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a 2x crop plus 4x zoom of the native 3992 x 5126 px scan, the second blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=8.69, p=0.0002), and docs/_replay.py --check confirm 32 of 34 cipher words (94.1%) and 138 of 141 units (97.9%) exact, with 2 slips marked and 0 unmarked differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 141 tokens, 21 types, en-modern order 4: reading -2.173 per letter; random keys -7.120 (z 8.4); key annealed onto shuffled ciphertext best -3.905 (mean -4.025, z 14.5); annealer on the real text -3.831. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 141,
+   "types": 21,
+   "tokens_per_type": 6.71,
+   "score": -2.173,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.12,
+     "sd": 0.589,
+     "max": -5.322,
+     "z": 8.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.025,
+     "sd": 0.128,
+     "max": -3.905,
+     "z": 14.5,
+     "p": 0.1429
+    }
+   },
+   "power": -3.831,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.173; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.831"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Forward Caesar shift by 1 (cipher - 1 mod 26), recovered directly from the ciphertext without any key sheet or crib.",
+  "key_evidence": "One deterministic shift rule yields connected 1878 English across the whole notice: 32 of 34 cipher words (94.1%) and 138 of 141 units (97.9%) exact from the scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9412,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "32 of 34 cipher words (0.941) and 138 of 141 units (0.979) exact from the native scan alone (decode.py --check, docs/_replay.py --check); 2 slips (eppp -> [do], Dibsmif -> Charl[i]e) preserved verbatim in slips.tsv.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "2 print/author slips (eppp -> [do], Dibsmif -> Charl[i]e) in slips.tsv",
+    "blocker": "needs-physical-access",
+    "detail": "Original handwritten advertisement copy submitted to The Standard does not survive."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1878-04-29",
+    "label": "The Standard, 29 April 1878 (Cyril Brown)",
+    "transcription": "transcription_1878-04-29.txt",
+    "decryption": "decryption_1878-04-29.txt",
+    "reading": "reading_1878-04-29.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9412,
+    "cipher_words": 34,
+    "holes": 2,
+    "floor_used": true,
+    "clear_markup": "{}",
+    "summary": "Charlie thanks Cyril Brown for a letter, tells them not to flirt too much, notes going nowhere at Easter, asks them to write when coming up, and signs off loving and true (dated Thursday, 25th April).",
+    "note": "32 of 34 cipher words (0.941) and 138 of 141 units (0.979) exact from the scan alone; 2 slips marked in slips.tsv."
+   }
+  ]
+ }
+}
