@@ -50,7 +50,8 @@ Ludwig Schuba, *Die medizinischen Handschriften der Codices Palatini Latini in d
 - 19v-05 (s t l p^ s) - read: salts for sal[i]s (sign 2 is visibly t lacking the diagonal stroke of Gothic x = i, followed by a raised interpunct dot; counted as hole); checked: image (2.5x zoom), decode, second blind AI transcription
 - 19v-06 (x t p^ x n q~ = m r p^) - read: armuniati (on L6 start, arch ^ over p sits beneath the descender of fiat, followed by virgule / and Tironian et, `et sic immerge ut prius scriptum est`); checked: image (2.5x zoom), decode, second blind AI transcription
 - 19v-07 (q= c x n f s r p^) - read: arsenicu[m] (horizontal medieval nasal bar over q abbreviating -um; counted strictly as hole); checked: image (2.5x zoom), decode, second blind AI transcription
-- Line 3 end (`fusus`) and Line 4 after virgule (`postea hoc cum tinctura`) - read: clear Latin (`fusus` or `fusis`; `postea hoc` or `postea sic`, followed by a crossed-out word after `fiat` on Line 5); checked: image (2.6x zoom)
+
+In the clear Latin: line 3 end (`fusus`) and line 4 after virgule (`postea hoc cum tinctura`) - read: clear Latin (`fusus` or `fusis`; `postea hoc` or `postea sic`, followed by a crossed-out word after `fiat` on Line 5); checked: image (2.6x zoom)
 
 ## Remaining gaps
 

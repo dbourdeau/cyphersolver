@@ -65,4 +65,15 @@ Writing from Fontainebleau on **2 November 1604** (ten weeks after England and S
 
 ## Remaining gaps
 
-- **Single garbled cipher word on f. 268r, line 24 (`3 oo y cc [g_cur 7_cross] n_loop =7` = `auanire`, between `des puretains` and `eulx c[ont]re les catholicques`) and 8 marked scribal slips/abbreviations (`Ang[leter]re`, `con[tant]ement`, `c[ont]re`, `se[s]`, `[s]oubjecte[s]`, `[toutesfois]`, `il[s]`, `proc[e]der`; 9 strict holes total, 107/116 = 92.2%):** Blocker: **`needs-physical-access`**. On `268r-05`, both readers see the cancelled sign plus `7_cross` mid-word, pointing to a scribal false start and garbled restart right next to the adjacent-number slip `81` (*outre*) for `82` (*ont*) three tokens later. The 8 marked words carry supplied letters correcting scribal slips or period abbreviations in the sent cipher (`115 of 116 words understood` in sense, `107 of 116` exact under strict counting). Locating Villeroy's retained minute or a contemporary clear copy of 2 November 1604 would settle the garbled word `auanire` and confirm the 8 emended words.
+- **Single garbled cipher word on f. 268r, line 24 (`3 oo y cc [g_cur 7_cross] n_loop =7` = `auanire`, between `des puretains` and `eulx c[ont]re les catholicques`) and 8 marked scribal slips/abbreviations (`Ang[leter]re`, `con[tant]ement`, `c[ont]re`, `se[s]`, `[s]oubjecte[s]`, `[toutesfois]`, `il[s]`, `proc[e]der`; 9 strict holes total, 107/116 = 92.2%)** - blocker: needs-physical-access. On `268r-05`, both readers see the cancelled sign plus `7_cross` mid-word, pointing to a scribal false start and garbled restart right next to the adjacent-number slip `81` (*outre*) for `82` (*ont*) three tokens later. The 8 marked words carry supplied letters correcting scribal slips or period abbreviations in the sent cipher (`115 of 116 words understood` in sense, `107 of 116` exact under strict counting). Locating Villeroy's retained minute or a contemporary clear copy of 2 November 1604 would settle the garbled word `auanire` and confirm the 8 emended words.
+
+## Escalation
+
+Written by the maintainers' review (AI agent, 30 December 2026) from these notes; items the notes do not record are left open.
+
+- [ ] siblings: no search for other letters in this key is recorded here
+- [ ] clear-pages: no clear copy is known; a search for Villeroy's minute of 2 November 1604 is not recorded
+- [x] known-keys: read with the original key sheet, Français 7129 f. 275r, and the clerk's aid, Français 7131 f. 228r
+- [x] print: Tomokiyo (*Cryptiana*, `bongars.htm`) lists the letter as unsolved; no earlier full reading was found
+- [x] key-rebuild: 0 open codes; the key sheet gives every sign, and the holes are slips and one garbled word
+- [x] retry: a blind second reader copied all 13 lines (`work/readers.tsv`)

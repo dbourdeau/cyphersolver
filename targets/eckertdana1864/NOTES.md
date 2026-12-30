@@ -271,7 +271,7 @@ Two code words are missing from the ledger itself and are not counted: "in spite
 and the word for hundred in 2,488 (D11).
 
 - exton, fry (NARA P2282 roll 0121, Fold3 657765546, 3 Feb 1865) - read: exton (clerk slip for Book No. 2 Sexton = Rebel) and fry (clerk slip for fy in Note I fry = notify); checked: image, decode, OR I/46/2 p. 361; both counted as holes (68/70 = 97.1%). (30 Dec 2026)
-- confirmed, D. W., is (NARA M504 roll 362 frame 0964, 16 Jun 1865) - read: confined, O N (in I R O N S), its; checked: image (M504) and sending ledger image (Huntington mssEC 19 p. 357, item 9251), where all four stand clearly in ink as confined, I r o / n s, and its. (30 Dec 2026)
+- confirmed, D. W., is (NARA M504 roll 362 frame 0964, 16 Jun 1865) - read: confined, O N (in I R O N S), its; checked: image (M504), decode (67 of 71 words from the wire alone) and sending ledger image (Huntington mssEC 19 p. 357, item 9251), where all four stand clearly in ink as confined, I r o / n s, and its. (30 Dec 2026)
 
 ## Escalation
 
