@@ -169,7 +169,7 @@ The count of the review of PR #3596 was about 818 of 923. Its script was not kep
 - **Proposed values** (`key_additions.tsv`): `pp` and `pr` Gouvernement, `iy` Consul, `68` y. They come from this clear, so No 6 cannot test them, and the other dispatches hardly can: `pp` and `iy` do not occur there, `pr` once with no clear copied, and `68` once, where it is mute (No 11, *benutzen*). `key.tsv` is not changed. With them the key alone would give 927 of 1,005 (92.2 %).
 - **Seen once only**, and so not proposed: `qy` gegangen, `alp` Stuttgart, `pc` Frieden, `qh` Fürst, `rx` Gesandtschaft, `mk` cependant, `wo` Kaiser von Russland, `adi` oder, `sx` bonne (but No 5 has *bestimmen* there), `aky` stehe, `yy` machen.
 - **Sense.** Little changes: *il n'y en a pas* for *il n'en a pas*, and the gaps of the first reading are filled in `translation.md`.
-- **Not done.** No second reader has checked version 2, and no person has checked any of it.
+- **Second reader.** One page of the eleven (N6-04, chosen before the images were opened) was copied again by an AI agent that saw only the images: 547 of the 552 ciphered groups of version 2 are the same, and three of the other five it marked as doubtful (`second_reading_N6-04.txt`). The other ten pages have no second reader, and no person has checked any of it.
 
 Source: Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart, A 16 a Bü 710, views 18 to 30, https://www2.landesarchiv-bw.de/ofs21/bild_zoom/thumbnails.php?bestand=52116&id=13119630 (Public Domain Mark 1.0). No image is included.
 
