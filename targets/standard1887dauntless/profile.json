@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "standard1887dauntless",
+ "title": "Personal notice headed DAUNTLESS.—B. S. T. in The Standard (London), 24 September 1887",
+ "documents": [
+  {
+   "id": "1887-09-24",
+   "read": "read",
+   "shelfmark": "The Standard (London), Saturday 24 September 1887, p. 1, col. 2 (personal column, headed DAUNTLESS.—B. S. T.; Newspapers.com image 425365604; collateral earlier printing 3 September 1887, image 409697176)",
+   "year": 1887,
+   "date": "24 September 1887",
+   "country": "United Kingdom",
+   "route": "personal notice (DAUNTLESS.—B. S. T.)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 358,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1887-09-24.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 425365604 (4419 x 5316 px; collateral earlier printing image 409697176, 4025 x 5368 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a cropped scan of the primary witness plus 6x zooms of disputed letters and comparison against the 3 September 1887 earlier printing; the second transcription was completely blind (100% agreement on the 24 September text)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "ROT13 (Caesar shift by 13: a <-> n, b <-> o, ..., m <-> z). Word division, capitalization, and punctuation are preserved; the heading DAUNTLESS.—B. S. T. and numerals 3, 4, and 8 stand in clear text.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and web searches on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scans, transcribed them (including a blind second transcription), recovered the ROT13 key from ciphertext alone, and ran all checks. No person has compared the letters with the scans yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text searches of Newspapers.com (The Standard, 1875-1899) for ROT13 words fgnaqneq (Standard) and qneyvat (darling) located this nine-line personal notice headed DAUNTLESS.—B. S. T. on 24 September 1887 (and its earlier printing on 3 September 1887).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 non-trivial Caesar shifts and 26 reversed-alphabet slides on en-modern order-4 LM uniquely recovered shift_+13 (-2.0781 vs runner-up revslide_9 -7.1668).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from cropped native scans (4419 x 5316 px primary witness and 4025 x 5368 px collateral 3 September printing) plus 6x zooms, the second completely blind (100% agreement on the 24 September notice).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=10.41, p=0.0002), and docs/_replay.py --check confirm 90 of 92 cipher words (97.8%) and 356 of 358 cipher units (99.4%) exact, with 2 single-letter slips marked and 0 unmarked differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 358 tokens, 22 types, en-modern order 4: reading -2.078 per letter; random keys -7.277 (z 10.9); key annealed onto shuffled ciphertext best -4.55 (mean -4.719, z 20.4); annealer on the real text -4.261. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "ROT13 (Caesar shift by 13), recovered directly from the ciphertext by exhaustive scoring over all 51 Caesar shifts and reversed-alphabet slides on en-modern order-4 LM without any key sheet or crib.",
+  "key_evidence": "One deterministic ROT13 involution yields a coherent 92-word Victorian personal message referencing The Standard, a birthday drawing, an address change from 8 to 4 near Mrs P., and a promised photo: 90 of 92 cipher words (97.8%) and 356 of 358 cipher units (99.4%) match verbatim from the scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9783,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "90 of 92 cipher words (0.978) and 356 of 358 cipher units (0.994) exact from the native 24 September 1887 scan alone (decode.py --check, docs/_replay.py --check); 2 single-letter slips (Nar -> A[r]e, nag -> an[d]) marked in slips.tsv.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Two single-letter slips (Nar -> A[r]e and nag -> an[d]) carried identically in both the 3 September and 24 September 1887 printings (slips.tsv)",
+    "blocker": "needs-physical-access",
+    "detail": "The original handwritten advertisement copy submitted to The Standard does not survive."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1887-09-24",
+    "label": "The Standard, 24 September 1887 (DAUNTLESS.—B. S. T.)",
+    "transcription": "transcription_1887-09-24.txt",
+    "decryption": "decryption_1887-09-24.txt",
+    "reading": "reading_1887-09-24.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9783,
+    "cipher_words": 92,
+    "holes": 2,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "The sender asks whether Dauntless saw an answer three times in The Standard and received a birthday drawing at R, reports moving close to Mrs P. (same address 4 instead of 8) because L is mute, reaffirms devotion, and misses a promised photo.",
+    "note": "90 of 92 cipher words (0.978) and 356 of 358 cipher units (0.994) exact from the scan alone; 2 slips marked in slips.tsv."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 358,
+   "types": 22,
+   "tokens_per_type": 16.27,
+   "score": -2.078,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.277,
+     "sd": 0.477,
+     "max": -5.85,
+     "z": 10.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.719,
+     "sd": 0.13,
+     "max": -4.55,
+     "z": 20.4,
+     "p": 0.1429
+    }
+   },
+   "power": -4.261,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.078; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.261"
+  }
+ }
+}
