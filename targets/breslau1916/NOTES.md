@@ -4,10 +4,10 @@ Status: in progress
 
 Catalogue entries 12006 (four messages in a four-letter code) and 12008 (three messages in a system that is not determined). Both stay open. NARA, RG 242, T1022, roll 380 (NAID 336158224), wireless log of S.M.S. Breslau.
 
-**No message is deciphered.** Tarruck Wheeler found clear texts that belong to three of the four messages of 12006 (31, 32, 34) and to one of 12008 (29). They stand in the war diary of the Mittelmeer-Division, T1022 roll 185 (NAID 336016970), frames 214 to 216. See `matches.tsv`. The diary may have shortened the texts, so they are given for each message, not group by group.
+**No message is deciphered.** Tarruck Wheeler found clear texts that may belong to two of the four messages of 12006 (32 and 34) and to one of 12008 (29); a third match, for message 31, is withdrawn. They stand in the war diary of the Mittelmeer-Division, T1022 roll 185 (NAID 336016970), frames 214 to 216. See `matches.tsv`. The diary may have shortened the texts, so they are given for each message, not group by group.
 
 - Message 34 (to Sunguldak, the steamer Patmos): strong.
-- Message 31 (from Varna, UB-7 has sailed): good.
+- Message 31 (from Varna, UB-7 has sailed): withdrawn by the contributor on 30 December 2026. Its first group, *mcxr*, stands for *Dampfer* in other messages, and the UB-7 text has no steamer. It is open.
 - Message 29 (from Varna, the handover trip; catalogue 12008): likely. Message 28 of the same day is a rival.
 - Message 32 (to Breslau, the pilot steamer Gairet): possible. The message has *äboä äboä* and the clear text has no double word.
 - Message 33 has no clear text. It shares *mäbo* with two messages about seaplane 240, and *mflq* with message 34.
@@ -32,7 +32,7 @@ An AI agent opened frames 214, 215 and 216 of roll 185 at the National Archives.
 
 ## Remaining gaps
 
-- the code itself: no group of messages 31 to 34 has a proven value - blocker: workable; line up the four matches and the other messages of the log that have a clear text
+- the code itself: no group of messages 31 to 34 has a proven value - blocker: workable; a first list of 38 words is in issue #5179 and is not checked here; line up the remaining matches and the other messages of the log that have a clear text
 - message 32: the double group - blocker: workable
 - message 33: no clear text on frames 215 and 216 - blocker: workable; other diaries of the day
 - messages 26 and 28 (12008) - blocker: no-key-material
