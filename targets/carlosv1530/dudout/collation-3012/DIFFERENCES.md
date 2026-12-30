@@ -2,7 +2,7 @@
 
 P = the published transcription (Carlos Ortega, issue #4158), 2,316 signs. A = copy A (agent that knew the key). B = copy B (agent with a chart of sign shapes, no values). Both copies were frozen before the comparison; their hashes are in SHA256SUMS. Copy A numbers f. 548v one too high from line 14 on (it skips 13): its 548v.14 is 548v.13, and so on to 33, which is 32. All places below use the published numbers.
 
-The agents worked from screen images at 150 %. No person has checked the signs.
+The agents worked from screen images at 150 %. A person checked only the eight cut signs (below).
 
 ## Changed in the transcription
 
@@ -50,13 +50,23 @@ Another agent, with the chart only, was given 35 small pieces in mixed order: ou
 
 So the test does not confirm the seven. The protocol asked for no such test; we added it after the comparison, because the seven decide whether the count passes 95 percent.
 
+## The cut signs, judged by a person
+
+Brice Dudout then judged the eight cut signs by shape, once, on images at 240 %. The rule for counting was fixed first. Each piece was shown with six whole signs, one for each value; our readings were not shown. Six whole signs with their right side covered were mixed in as controls, and all six were right. File: cut-signs-person.tsv.
+
+- Same sign as ours: 548v.03 `mp`, 548v.06 `q`, 548v.30 `F`, 548v.13 `p`. The first three complete a word and now count.
+- Not confirmed: 549v.07 (undecided between `R` and `S`), 548v.28 (another sign), 548v.09 (`7`, against our `x`), 549v.08 (cannot say). These words stay holes.
+
+Limits: whoever chose the six signs knew our readings, and the controls were in general less cut than the line ends.
+
 ## Count (563 cipher words, same words and same rule as before)
 
 | | read | share |
 |---|---|---|
 | before | 529 | 94.0 % |
 | (a) whole signs and the key | 530 | 94.1 % |
-| (b) with the seven cut signs | 537 | 95.4 % |
+| (b) with the three cut signs confirmed by a person (**in the profile**) | 533 | 94.7 % |
+| (c) with all seven cut signs | 537 | 95.4 % |
 
 ## April
 
