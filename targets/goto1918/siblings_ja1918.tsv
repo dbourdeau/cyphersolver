@@ -1,6 +1,6 @@
 # Sibling 1918 Ja pair: B13080295700 p.11/22 (0341) <-> B03051316300 p.28/51 (0467, densou 2650)
 # Clear-text (p.28/51, v13 full 4x Lines 1-8: 本大臣発 wrap + kundoku ミギサンコウノタメ, 214 chars): ハルビンソウリヨウジハツホンダイジンアテライデンダイ285ゴウニテゴシヨウチノトホリドウソウリヨウジニオイテモダイタイホンダイジンハツハルビンアテデンポウダイ117ゴウノホウシンニイゾンナキモヨウニツキドウソウリヨウジライデンマツダンイケンノシダイハアルモヤハリミギオウデンダイ117ゴウトウホウホウシントホリノシユシニテレンゴウガワダイヒヨウシヤトシヨウギヲススメラレサシツカエナシミギサンコウノタメハルビンヘテンデンアリタシ
-# P11 (23 groups, 112 slots; 0/100 CC; go=ケン, xu=ガ, op=デン?, iw=repeat, iz=context): R1C3:obdada R2C1:onutsiegnu R2C2:urdisygezo R2C3:uolupruba R3C1:lytinineij R3C2:bosoolujoi R3C3:urozododuj R4C1:yepaewilnu R4C2:ubuhiliwhy R4C3:kalauysool R5C1:upmoubopwy R5C2:bokoilubgo R5C3:yeewlyfywi R6C1:pobaizijok R6C2:armyododuj R6C3:akpapaewil R7C1:akokyekaew R7C2:nuurnyileg R7C3:xufylysuel R8C1:xiiyayasow R8C2:owzimonytu R8C3:ononiwewen R9C1:ajojodny
+# P11 (23 groups, 113 slots; 0/100 CC; R9C1=gajojodny 9L w/ 1-vowel omission, 48 valid CC=0 edits, only trailing ny strictly invariant; go=ケン, xu=ガ, op=デン?, iw=repeat, iz=context): R1C3:obdada R2C1:onutsiegnu R2C2:urdisygezo R2C3:uolupruba R3C1:lytinineij R3C2:bosoolujoi R3C3:urozododuj R4C1:yepaewilnu R4C2:ubuhiliwhy R4C3:kalauysool R5C1:upmoubopwy R5C2:bokoilubgo R5C3:yeewlyfywi R6C1:pobaizijok R6C2:armyododuj R6C3:akpapaewil R7C1:akokyekaew R7C2:nuurnyileg R7C3:xufylysuel R8C1:xiiyayasow R8C2:owzimonytu R8C3:ononiwewen R9C1:gajojodny
 slot	segment	pair	yardley_or_numeral_value	repeat_consistent_gloss	context_inferred_gloss	anchor_tier	shared_with_7140
 0	pre_285	ob				unassigned	no
 1	pre_285	da				unassigned	no
@@ -110,7 +110,8 @@ slot	segment	pair	yardley_or_numeral_value	repeat_consistent_gloss	context_infer
 105	closing_clause	iw		ナ		repeat_inferred	yes
 106	closing_clause	ew		シ		repeat_inferred	yes
 107	closing_clause	en				unassigned	yes
-108	closing_clause	aj				unassigned	yes
-109	closing_clause	oj				unassigned	yes
-110	closing_clause	od		1_or_prose		numeral_or_polysemous	yes
-111	closing_clause	ny			レ?	context_inferred	no
+108	closing_clause	g?				garble_omission_ambig	no
+109	closing_clause	aj				garble_omission_ambig	yes
+110	closing_clause	oj				garble_omission_ambig	yes
+111	closing_clause	od		1_or_prose		numeral_or_polysemous	yes
+112	closing_clause	ny			レ?	context_inferred	no

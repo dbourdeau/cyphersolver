@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "goto1918",
- "title": "Foreign Minister Goto Shinpei to Acting CG Tamura (Mukden), No. 84 Urgent (swapped Koshiye 350), 23 May 1918 (#7140)",
+ "title": "Foreign Minister Goto Shinpei to Acting CG Tamura (Mukden), No. 84 Urgent (swapped Koshiye 350), 23 May 1918 (catalogue 7140)",
  "documents": [
   {
    "id": "7140",
    "read": "not read",
-   "shelfmark": "MOFA, JACAR B13080295700 p.10/22 (0340; 7.1.4.18_002 #58), Mukden No. 31, 26/5 -18, Riyoji Hoten (2658), No. 120, Words 25, Filed 23/5 18 1.35 p.m., Remarks No. 84 (meiji1918.jpg)",
+   "shelfmark": "MOFA, JACAR B13080295700 p.10/22 (0340; 7.1.4.18_002 item 58), Mukden No. 31, rec'd 24/5 -18 (26 struck out, 24 written above), Riyoji Hoten (2658), No. 120, Words 25, Filed 23/5 18 1.35 p.m., Remarks No. 84 (meiji1918.jpg)",
    "date": "23 May 1918",
    "year": 1918,
    "country": "Japan",
@@ -17,22 +17,22 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": ["none"],
-    "source": "B13080295700 memos identify #7140 as No. 84 Urgent (23 May 1918). JACAR (incl. N.2.2.0.9 B13080930400-600 253 pp., B12080889500 pp.10-83, B16080599300 56 pp., BA0203/BA0206, C-series, 16 sampled 32-100 p. PDFs), NAJ 2431222/3258211, NDL Lab, Diet S41, and Shenbao: none visible at contact-sheet scale (with zoomed reads on May 1918 and Sakuma memo pages); no No. 84 draft or 1918 code table (Sinica reCAPTCHA v3 not probed). Sibling: B03051316300 p.28/51 (214 chars).",
+    "source": "B13080295700 memos identify catalogue 7140 as No. 84 Urgent (23 May 1918). JACAR (incl. N.2.2.0.9 B13080930400-600 253 pp., B12080889500 pp.10-83, B16080599300 56 pp., BA0203/BA0206, C-series, 16 sampled 32-100 p. PDFs), NAJ 2431222/3258211, NDL Lab, Diet S41, and Shenbao: none visible at contact-sheet scale (with zoomed reads on May 1918 and Sakuma memo pages); no No. 84 draft or 1918 code table (Sinica reCAPTCHA v3 not probed). Sibling: B03051316300 p.28/51 (214 chars).",
     "partial": false
    },
    "length": {"tokens": 20, "distinct": 20, "unit": "code groups", "measured": true, "file": "transcription.txt"},
    "transcription": {
     "by": "llm from images",
     "source": "B13080295700 p.10/22 (0340, 400 DPI 6593x4673, SHA-256 63f294fdb35bed420ff950d04d52f5dbb29e93e7cc259b5e5f975012c482f97f); meiji1918.jpg (424x223, 5224e3e49bcb4b41b24783617e5e284d633997aa89909bbb2a53d65698193eb1)",
-    "corrections": 10,
+    "corrections": 11,
     "image_quality": "fair",
-    "notes": "20 groups (zero ?, [...]): 13 strict 10L, 3 doubtful 10L, 3 9L, 1 11L. Words: 25=2+2+20+1."
+    "notes": "20 groups (zero ?, [...]): 13 strict 10L, 3 doubtful 10L, 3 9L, 1 11L. Words: 25=2+2+20+1. Received 24/5 -18 6.50 pm (26 struck out, 24 written above)."
    }
   }
  ],
  "system": {
   "types": ["code", "syllabic"],
-  "summary": "1918 Gaimusho Ja 2-letter code (110 clean pairs: 25/26 letters, q=0/220; 0/200 CC; IC2=0.0149 vs odd 0.00544). Post-hoc 5-digit fit: cv_vc_no_q R^2=0.999927, cc0_no_q R^2=0.999699. B13080294100 equates on=2,ut=8 and confirms oy,ra are numerals (indices hit d=3,4 windows, p=0.000731, not printed as 3/4); conditional 7-digit cc0_no_q R^2=0.999126 (p_uncond_ub=9.921e-10). 1919 intercept: q=0, mc_p_max=0.9626. p.11/p.28 (214 chars): 23/24 strict, 24/24 Hepburn (max_step=6: mean 9.33, max 14, 0/300; max_step=8: mean 9.54, max 14, 0/300); repeats 51/54 / 53/54. OOS Tier-2 (31 edges, excl. ra, matched ur): p=0.0036 / Hep p=0.0034. #7140: 31/59 distinct / 58/94 tokens direct (+ra=4? -> 32/59 / 59/94 in M4e).",
+  "summary": "1918 Gaimusho Ja 2-letter code (110 clean pairs: 25/26 letters, q=0/220; 0/200 CC; IC2=0.0149 vs odd 0.00544). Post-hoc 5-digit fit: cv_vc_no_q R^2=0.999927, cc0_no_q R^2=0.999699. B13080294100 equates on=2,ut=8 and confirms oy,ra are numerals (indices hit d=3,4 windows, p=0.000731, not printed as 3/4); conditional 7-digit cc0_no_q R^2=0.999126 (p_uncond_ub=9.921e-10). 1919 intercept: q=0, mc_p_max=0.9626. p.11/p.28 (113 slots, R9C1=gajojodny, 214 chars): 23/24 strict, 24/24 Hepburn (max_step=6: mean 9.27, max 14, 0/300; max_step=8: mean 9.51, max 14, 0/300); repeats 51/54 / 53/54. OOS Tier-2 (31 edges, excl. ra, matched ur): p=0.0036 / Hep p=0.0034. Catalogue 7140: 29/59 / 56/94 unambiguous, 31/59 / 58/94 pos 0/1 (+ra=4? -> 32/59 / 59/94 in M4e).",
   "symbol_kind": "letters",
   "distinct_symbols": 59,
   "diacritics": {"used": false},
@@ -47,43 +47,42 @@
   "prior_solution": {"exists": "no", "where": "Cryptiana & Satoru note Ja format, no reading.", "found": "not found", "used": false},
   "inputs": ["images", "cleartext context"],
   "attack": "ciphertext-only",
-  "human_role": "Contributor impossiblebearclaw directed N.2.2.0.9 Sakuma audit, non-circular B13080294100 oy/ra analysis, 1919 shift null, and M4e bijective stride+Sydney control with Gemini.",
+  "human_role": "Contributor impossiblebearclaw directed p.10 date (24/5 -18) and p.11 R9C1 (gajojodny) 400 DPI re-inspections, FRUS 1918 public-domain EN corpus rebuild, uncompressed controls_data.json with full provenance, and M4e bijective stride+Sydney control with Gemini.",
   "tools": [
-   "reproduce_controls.py (stdlib structural, post-hoc 5/7-digit stride, 1919 shift null, DP n=300, OOS matched-ur n=5000, ordering 1000, R2C2-R2C3 n=10000, 137u LM_BLOB, 16x6000 delta SA, 5-seed M4c/M4d/M4e, as='wo' n=20)",
-   "verify_goto1918.py (hashes, hygiene, stride, 1919 test, OOS & --full parity)"
+   "reproduce_controls.py (stdlib structural, post-hoc 5/7-digit stride, 1919 shift null, DP n=300, OOS matched-ur n=5000, ordering 1000, R2C2-R2C3 n=10000, controls_data.json FRUS 1918 EN + 1918 JA 137u, 16x6000 delta SA, 5-seed M4c/M4d/M4e, as='wo' n=20)",
+   "verify_goto1918.py (hashes, hygiene, cp1250 safety, provenance, zero Yardley, stride, 1919 test, OOS & --full parity)"
   ],
   "models": ["Gemini"],
-  "sessions": 20,
+  "sessions": 22,
   "first_date": "2026-12-22",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {"date": "2026-12-23", "kind": "literature search", "what": "N.2.2.0.9 (B13080930400-600, 253 pp., Sakuma memo), B12080889500 pp.10-83 (1931 satevituyi/tewomiawse), B16080599300 (56 pp.), BA0203/206, C-series, 16 PDFs, NDL Lab, Diet S41, Shenbao: none visible at contact-sheet scale (zoomed May 1918 & Sakuma pages). Zero 1918 code table or No. 84 draft.", "result": "worked"},
-  {"date": "2026-12-23", "kind": "transcription", "what": "20-group #7140, 23-group p.11/22 (0/200 CC), 4x p.28/51 (214 chars), 3x B13080294100 f2 (oyraononut otodanodue).", "result": "worked"},
-  {"date": "2026-12-23", "kind": "crib", "technique": ["crib testing", "statistical test"], "what": "DP: 23/24 strict, 24/24 Hepburn (max_step=6: mean 9.33, max 14, 0/300; max_step=8: mean 9.54, max 14, 0/300); repeats 51/54 / 53/54; 31/59 / 58/94 direct (+ra=4? -> 32/59 / 59/94). OOS Tier-2 (31 edges, matched ur): p=0.0036 / Hep p=0.0034; ij-bo=ハ-ツ. R2C2-R2C3: p_6fixed=6.166e-10, p_8fixed_with_ay=2.392e-11.", "result": "worked"},
+  {"date": "2026-12-30", "kind": "transcription", "what": "20-group catalogue 7140 (rec'd 24/5 -18, 26 struck out -> 24), 23-group p.11/22 (R9C1=gajojodny, 113 slots, 0/200 CC), 4x p.28/51 (214 chars), 3x B13080294100 f2 (oyraononut otodanodue).", "result": "worked"},
+  {"date": "2026-12-30", "kind": "crib", "technique": ["crib testing", "statistical test"], "what": "DP: 23/24 strict, 24/24 Hepburn (max_step=6: mean 9.27, max 14, 0/300; max_step=8: mean 9.51, max 14, 0/300); repeats 51/54 / 53/54; 29/59 / 56/94 unambiguous, 31/59 / 58/94 pos 0/1 (+ra=4? -> 32/59 / 59/94). OOS Tier-2 (31 edges, matched ur): p=0.0036 / Hep p=0.0034; ij-bo=ハ-ツ. R2C2-R2C3: p_6fixed=6.166e-10, p_8fixed_with_ay=2.392e-11.", "result": "worked"},
   {"date": "2026-12-23", "kind": "statistics", "what": "0/200 CC, q=0/220 (110 pairs), post-hoc 5-digit cv_vc_no_q R^2=0.999927, B13080294100 oy/ra window hit p=0.000731, conditional 7-digit cc0_no_q R^2=0.999126 (p_uncond_ub=9.921e-10); 1919 shift null mc_p_max=0.9626; no kana order (extended_26 p=0.386..0.753, yardley_12 p=0.145..0.654).", "result": "worked"},
-  {"date": "2026-12-29", "kind": "control", "technique": ["simulated annealing", "language-model scoring", "statistical test"], "what": "137u LM_BLOB + 16x6000 delta SA (non-circular on=2,ut=8): M1a JA z=+2.81, M1b JA z=+2.07 (10/20), M2 JA z=+0.47 (20/20), M3 JA z=+1.03; M1a EN z=+2.03, M1b EN z=+2.34, M2 EN z=+2.65 (20/20), M3 EN z=+2.68; M4a z=+1.96, M4b row z=+0.15 / col z=+1.73, M4c (51/94) z=+0.35 (mean +1.03, sa->ta 5/5, me->ji 4/5, 0/20, as='wo' z=+1.64), M4d (54/94) z=+2.67 (mean +2.32, 1/20), M4e (52/94, bij+str+Syd, oy=3?,ra=4?) z=+1.54 (mean +2.59, sa->ta 5/5, an->go 3/5, freq>=2 0.527 vs freq==1 0.092, 0/20).", "result": "failed"}
+  {"date": "2026-12-30", "kind": "control", "technique": ["simulated annealing", "language-model scoring", "statistical test"], "what": "controls_data.json (disjoint 19/11 1918 JA & 31/4 FRUS 1918 EN, zero Yardley; 137u) + 16x6000 delta SA (non-circular on=2,ut=8): M1a JA z=+1.63 (3/20), M1b JA z=+1.84 (15/20, 0.793), M2 JA z=+0.76 (20/20), M3 JA z=+0.68 (2/20); M1a EN z=+2.27, M1b EN z=+0.32 (3/20), M2 EN z=+1.17 (20/20), M3 EN z=+1.72 (1/20); M4a z=+0.75, M4b row z=+0.44 / col z=+0.53, M4c (51/94) z=+0.79 (mean +1.03, sa->ta 5/5, me->ji 4/5, 0/20, as='wo' z=+1.64), M4d (54/94) z=+0.60 (mean +2.32, 1/20), M4e (52/94, bij+str+Syd, oy=3?,ra=4?) z=+1.54 (mean +2.59, sa->ta 5/5, an->go 3/5, freq>=2 0.527 vs freq==1 0.092, 0/20).", "result": "failed"}
  ],
  "outcome": {
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "provenance": "contributed",
-  "method_basis": "No. 84 Urgent (23 May 1918, swapped Koshiye 350). Post-hoc 5-digit fit: cv_vc_no_q R^2=0.999927. B13080294100 equates on=2,ut=8 and confirms oy,ra are numerals (not printed as 3/4; d=3,4 window hit p=0.000731); conditional 7-digit cc0_no_q R^2=0.999126 (p_uncond_ub=9.921e-10). 1919 intercept: q=0, mc_p_max=0.9626. p.11/p.28: 23/24 strict, 24/24 Hepburn (max_step=6: mean 9.33, max 14, 0/300; max_step=8: mean 9.54, max 14, 0/300), 51/54 / 53/54 repeats, 31/59 / 58/94 direct. OOS Tier-2 (31 edges): p=0.0036, Hep p=0.0034; ij-bo=ハ-ツ. R2C2-R2C3: p_6fixed=6.166e-10, p_8fixed_with_ay=2.392e-11. M4c z=+0.35 (mean +1.03, as='wo' z=+1.64), M4d z=+2.67 (mean +2.32, 1/20), M4e z=+1.54 (mean +2.59, freq>=2 0.527 vs freq==1 0.092, 0/20); underdetermined at 94 pairs / 59 types (in-vocab upper bound).",
+  "provenance": "mixed",
+  "method_basis": "No. 84 Urgent (23 May 1918, rec'd 24/5 -18, swapped Koshiye 350). Post-hoc 5-digit fit: cv_vc_no_q R^2=0.999927. B13080294100 equates on=2,ut=8 and confirms oy,ra are numerals (not printed as 3/4; d=3,4 window hit p=0.000731); conditional 7-digit cc0_no_q R^2=0.999126 (p_uncond_ub=9.921e-10). 1919 intercept: q=0, mc_p_max=0.9626. p.11/p.28 (113 slots, R9C1=gajojodny): 23/24 strict, 24/24 Hepburn (max_step=6: mean 9.27, max 14, 0/300; max_step=8: mean 9.51, max 14, 0/300), 51/54 / 53/54 repeats, 29/59 / 56/94 unambiguous, 31/59 / 58/94 pos 0/1. OOS Tier-2 (31 edges): p=0.0036, Hep p=0.0034; ij-bo=ハ-ツ. R2C2-R2C3: p_6fixed=6.166e-10, p_8fixed_with_ay=2.392e-11. Disjoint 19/11 JA & 31/4 FRUS 1918 EN controls clean (M1b JA 15/20, 0.793); M4c z=+0.79 (mean +1.03, as='wo' z=+1.64), M4d z=+0.60 (mean +2.32, 1/20), M4e z=+1.54 (mean +2.59, freq>=2 0.527 vs freq==1 0.092, 0/20); underdetermined at 94 pairs / 59 types (in-vocab upper bound).",
   "contribution": ["transcription", "sender or date identified"],
   "fraction_read": 0,
   "texts": [
    {"doc": "7140", "transcription": "transcription.txt", "language": "ja", "note": "Ciphertext transcription of the 20 groups on B13080295700 p.10/22; no reading or decryption."}
   ],
   "gaps": [
-   {"item": "May 1918 Gaimusho Ja codebook", "blocker": "no-key-material", "detail": "31/59 / 58/94 direct (+ra=4? -> 32/59 / 59/94); M4c 0/20 (0.374), M4d 1/20 (0.434), M4e 0/20 (0.375)."},
+   {"item": "May 1918 Gaimusho Ja codebook", "blocker": "no-key-material", "detail": "29/59 / 56/94 unambiguous, 31/59 / 58/94 pos 0/1 (+ra=4? -> 32/59 / 59/94); M4c 0/20 (0.378), M4d 1/20 (0.408), M4e 0/20 (0.375)."},
    {"item": "No. 84 draft, Peking No. 352, Mukden 機密公第二九号, C102030786500 JPEG, NR 2076/NAID 5956434", "blocker": "needs-physical-access", "detail": "Absent from all inspected digitized MOFA/JACAR/NAJ/NDL/Waijiaobu archives and offline NARA RG 457 holdings."}
   ],
   "verification": ["matched control"],
   "credits": [
-   {"who": "impossiblebearclaw", "role": "solution", "note": "Attempt, not solved: N.2.2.0.9/B13080294100 audit + M4c/M4d/M4e bijective stride+Sydney controls (M4e mean +2.59, freq>=2 0.527 vs freq==1 0.092, 0/20)", "date": "2026-12-29"},
-   {"who": "impossiblebearclaw", "role": "transcription", "note": "20-group #7140, 23-group p.11/22, B13080294100 f2 (0/200 CC)", "date": "2026-12-23"},
-   {"who": "impossiblebearclaw", "role": "identification", "note": "B13080295700, B03051316300 p.28, MOFA/NAJ/NDL/Shenbao", "date": "2026-12-23"},
+   {"who": "impossiblebearclaw", "role": "transcription", "note": "20-group catalogue 7140 (rec'd 24/5 -18), 23-group p.11/22 (R9C1=gajojodny), B13080294100 f2 (0/200 CC)", "date": "2026-12-30"},
+   {"who": "impossiblebearclaw", "role": "identification", "note": "B13080295700, B03051316300 p.28, MOFA/NAJ/NDL/Shenbao, FRUS 1918 public-domain EN controls", "date": "2026-12-30"},
    {"who": "tomokiyo", "role": "identification", "note": "Cryptiana meiji1918.jpg, yardley_jp.htm & Ja notes", "date": "2014", "source": "https://cryptiana.web.fc2.com/code/meiji.htm"},
    {"who": "satoru", "role": "pointer", "note": "8 tentative groups & 1919 intercept", "date": "2026-10", "source": "https://satoru.net/crypt/yardley1919/"}
   ]
