@@ -1,35 +1,56 @@
-# No. 19 · Pera, 3 October 1771 · Polish reading of the cipher
+# No. 19, Roch Lasocki to Teodor Wessel, Pera, 3 October 1771
 
-<!-- Word division, punctuation, capitalization, Polish diacritics (including ł) and i/j are editorial. Period spellings are otherwise retained where possible. [x] supplies or changes letters, including words based on the post-freeze table. [?x] is a conjecture. [47] is an unread group, with a question mark or alternatives if the transcription is doubtful. [...] is a gap; its extent is unknown unless a number is given, which is a minimum word estimate. Headings cover every cipher line, including passages too fragmentary to print as sentences. Figures for the gaps are in the matching lines of decryption_19.txt. -->
+The cipher passage, scans s98-s99. Text by Krzysztof Atlasiewicz, with an AI model (issue #5157, CC BY 4.0), on Allen Matheson's transcription and key; the review marked the words and compared the corrected figures with the scans (scan_check.tsv).
 
-### s98.01–07
+Plain words are given letter by letter by the figures (accents aside; i, j and y count as one). {Braces}: the figures give other letters, usually another ending. [Square brackets]: supplied or doubtful letters, or a word with a figure that the scan leaves open, [99] an unread figure, [a-b] syllables that do not join. [..] a gap; each gap that stands alone counts as one word. All these are holes. Groups of 800 and above are nulls.
 
-Odpowiedź Dworu Wiedeński[ego] stanęła już w [...], [?którą] Xiążę Kawnitz nie komunikował [?posłowi] [?moskiewskiemu] [...] w Wiedniu. [34]da[80|83?] mu [...] [mie]szkającym do wierzenia, że ta odpowiedź nie do smaku był[?a] [16] y iey.
+**183 of 249 words exact (73.5%).**
 
-### s98.08–18
+## Text
 
-Minister [...] pod pretextem bawienia się przy następcy [?tronu], który z choroby wychodzi, [unika] z [ministrem] [...] rozmowy, formując [...] na plantę popierania swych propozycyi. [...] docieczono, iż [nad] Dnieprze[m] [719][90] małych [...], iż zakłada poseł sobie ich [zażyć] pod swoje [...] wysadzić [...].
+Odpowiedź Dworu {Wiedeńskiego} stanęła iuż w Petersbur[gu], {ktorą} Xiąże {Kaunitz} nie komunikował {posłowi} moskiewskiemu, {xiążęciu} [99], w Wiedniu będącemu, co [d-ie-w-tego 432 794] {ministrom} {mieszkaiącym} do wierzenia, że ta odpowiedź nie do smaku był[a] Carow[ey] y iey ministr[owi]. Minister [?] pod pretextem bawienia się przy następcy {tronu}, ktory z choroby wychodzi, {unika} z {ministrem} [794] rozmowy, formuiąc [im?] na plantę popierania swych propozycyi, {w} [..] ktorey docieczono, iż {nad} {Dnieprem} y [452] y [90] małych [167], iż zakłada poseł sobie ich zażyć pod swoie woysk[o], to raz wysadzić w [?] na {brzeg} Romanii, aby {tym} {sposobem} przez siebie przymusili {Turka} do przyięcia tych {propozycyi}, {ktore} raz by się y naylepsze {zdały}, nie {powiększaiąc} iednak tych, ktore Dwor Wiedeński oświadczył. [..]
 
-### s98.19–24
+*page break*
 
-[...] Romanii, aby tym [sposobem] przez [?siebie] przymusili [Turka] do przyjęcia [tych] [propozycyi], [które] raz by się [...] najlepsze [zdały], [?niepowiększając] jednak [tych] [...], które Dwór Wiedeński [...].
+Patrz teraz[?], Jaśnie Wielmożny Wać Pan {Dobrodziey}, iak wszystkich sposobow zażywa Moskwa do zakończenia swey planty, co zda mi się [w-s-p-te-c-z-ni], kiedy Xiąże {Kaunitz} z Krolową Węgierską {unikaią} wszelkiey okazyi do {woyny}; z Francyą się nie {znoszą}, co wszystko iest nieszczęściem {naszym}. Wymowił się przede mną poseł francuski, kiedy mu reprezentacye czyniłem {na} bezczynność Dworu {Wiedeńskiego}, że {tey} zimy zapewne co nowego wypadnie, ktory [sic] całą tę machinę odmie[ni] negocyacyi. Ja, przyznam się, negocyacyi, kiedy [726] iego pisać mogę, że nie widzę nic y w przyszły czas pociesznego. Piękne są obietnice zawsze, ale [399] potencya {unika} {woyny}, a ztąd poki {przyiaźń} Wiedniu z [Francyą?], [r-li-ne-m], będzie [116] nam [107], niczego [..] się {spodziewać} nie trzeba [od?] {woyny} tych dwoch {potencyi}, y dopiero to, że na {zmętnym} naylepszy [..] ryb bywa połow.
 
-### s99.01–07
+## End
 
-[Patrz], [...] Jaśnie Wielmożny Wać Pan Dobrodz, jak wszystkich [sposobów] [zażywa] Moskwa do zakończenia swej [planty], [...] kiedy Xiążę Kawnitz z [...] [unikają] wszelkiej okazyi do [...].
-
-### s99.08–10
-
-[...] z Francyą się nie [znoszą], co wszystko jest nieszczęściem [naszym]. Wymówił się przede mną poseł francuski,
-
-### s99.11–15
-
-kiedy mu reprezentacyę [?czyniłem] [...] czynność Dworu [Wiedeńskiego], że [...] zimy [...] co nowego [wypadnie], który całą tę machinę [...] negocyacyi. Ja przyznam się negocyacyi, kiedy
-
-### s99.16–20
-
-[...] jego pisać mogę, że nie widzę nic i w przyszł[y] czas pociesznego. [?Piękne] są [?obietnice] zawsze, ale [...] potencya [unika] [...], a ztąd póki przyiźn[787?].
-
-### s99.21–25
-
-Z Francyą [?Berlinem] [?będzie] [...] nam [...], niczego się się [?spodziewać] nie trzeba [633] [tych] dwóch potency[i], i [?dopiero] to, że na [?zmętym] [naylepszy] ryb bywa połów.
+| the figures give | reading |
+|---|---|
+| wiedenski | Wiedeńskiego |
+| ktory | ktorą |
+| awnitzn | Kaunitz |
+| oselm | posłowi |
+| iaze#ww | xiążęciu |
+| ewtego##ministermnie | ministrom |
+| eszkaiacymdo | mieszkaiącym |
+| okto | tronu |
+| kazmi | unika |
+| ister#roz | ministrem |
+|  | w |
+| przey#y#m | Dnieprem |
+| zegrom | brzeg |
+| po | tym |
+| sob-prz | sposobem |
+| ekdop | Turka |
+| zicyikto | propozycyi |
+| raz | ktore |
+| lznie | zdały |
+| ieksziacied | powiększaiąc |
+| rodziak | Dobrodziey |
+| itzzkro | Kaunitz |
+| aiawsze | unikaią |
+| zfra | woyny |
+| zcows | znoszą |
+| smwymo | naszym |
+| c | na |
+| enskiwiedenskizete | Wiedeńskiego |
+| zimy | tey |
+| awoyn | unika |
+| azta | woyny |
+| iznwied | przyiaźń |
+| podziewniet | spodziewać |
+| tych | woyny |
+| ncyidop | potencyi |
+| ynayl | zmętnym |

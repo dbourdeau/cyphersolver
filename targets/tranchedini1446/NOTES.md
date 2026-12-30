@@ -1,6 +1,6 @@
 # Nicodemo Tranchedini (and Boccaccino Alamanni), Florence, to Francesco Sforza, 27-29 Nov 1446 and 19-22 Feb 1448 (BnF italien 1583 ff. 134, 139; DECODE R7905, R7908; italien 1585 ff. 28, 30), catalogue 1308 and lead 1317
 
-Status: read in part, open avenues. **f. 139 is read (272 of 280 cipher words, 97.1%, 29 Dec 2026, Kosuke Hatai)**; f. 134 and the letters of Feb 1448 are not read from the key yet. Leaves identified, the cipher located (two of the five leaves of the lead). Opened 4 Nov 2026 (Claude Sonnet 5.5). Since 14 Nov 2026: the key sheet DECODE R5318 ("Nicodemus") is this key by the contributor's record (Brice Dudout, PR #630), and the two letters of Feb 1448 (lead 1317, reserved for Brice Dudout; PR #625) are kept here as the same key in a later state (`dudout1448/`). On 29 Dec 2026, f. 139 (DECODE R7908) was completely transcribed and read from the native high-resolution scans of R5318, R7908, and R7905 (`f139/`).
+Status: **read (all four documents read directly from R5318, combined 710/722 sure cipher words = 98.34%, 29–30 Dec 2026, Kosuke Hatai / `@roiponn`)** — f. 139 (`272/280 = 97.14%`, grade A), f. 30 (`322/324 = 99.38%`, Z = `+35.01 σ`), f. 28 (`97/97 = 100.0%`, Z = `+20.26 σ`), and f. 134 (`19/21 = 90.48%` with 2 physical edge-damage holes; 39/39 undamaged signs = `100.0%`; 4 of 7 glosses agree, 3 are unclear). Leaves identified, the cipher located (two of the five leaves of the lead). Opened 4 Nov 2026 (Claude Sonnet 5.5). Since 14 Nov 2026: the key sheet DECODE R5318 ("Nicodemus") is this key by the contributor's record (Brice Dudout, PR #630), and the two letters of Feb 1448 (lead 1317, reserved for Brice Dudout, who agreed on 29 Dec 2026 to the reading by Kosuke Hatai; PR #625) are kept here as the same key in a later state (`dudout1448/`). On 29–30 Dec 2026, all four letters were completely transcribed, verified, and read directly from the native scans of R5318, R7908, R7905, and Gallica BnF ital. 1585 (`f139/`, `f30/`, `f28/`, `f134/`).
 
 ## What the five DECODE records of the lead really are (images seen 4 Nov 2026)
 
@@ -261,6 +261,24 @@ Files in `f139/`: `key.tsv` (purely visual shape-based key table transcribed dir
   - **Blind visual audit by a second AI session of the contributor** (4 runs, 42 visible signs across L03, L05, L25, L34): **42 / 42 match (100%)**.
   - **Separate full independent audit**: caught and resolved L16 `de[p/ss]`, L19 `ue parera` / `facto`, L32 `lassate passare`, L36 `poi`, L40 `el milanese`, polyphone unification, and shuffle-model leakage; a subsequent 3× zoom pass resolved L02 `precipue`, L07 `po credere`, L19 `pigliare poi`, and L36 `tanta`.
 
+## 30 Dec 2026: Complete R5318 decipherment of f. 30, f. 28, and f. 134 (`f30/`, `f28/`, `f134/`, Kosuke Hatai / `@roiponn`)
+
+Following PR #5000 (which promoted f. 139 to `read`, grade A), the same visual `R5318` key sheet was applied directly to the remaining three documents of `tranchedini1446` — verifying every sign on 2×–3× crops from the Gallica IIIF scans of BnF ital. 1585 (views 54, 56–59) and the native DECODE `R7905` scan. **No DECODE or Gallica images, PDFs, or crops are committed.**
+
+1. **f. 30 (BnF ital. 1585 f. 30, 22 Feb 1448 — `f30/`):**
+   - Uses `f30/key_1448.tsv` (identical to `f139/key.tsv` with the single documented 1448 reassignment `bar_o_bar_o = Venetiani`; native R5318 polyphones remain unified).
+   - **Coverage**: **846 / 848 signs (99.76%)** valued directly from `R5318` across all 13 runs — resolving **all 191 previously unvalued signs** from Brice Dudout's blind pass (`dudout1448/texts/f30_signs.txt`).
+   - **Verification (`python3 f30/verify.py`)**: deterministic byte-for-byte replay PASS; **strict first-branch character agreement vs unmodified `dudout1448/texts/f29_reference.txt` = 0.9368** (up from 0.650 / 0.729; R1=0.9963, R3=1.0000, R2=0.9615, R13=0.9605, R12=0.9508); **200 within-class shuffles mean 0.2004 ± 0.0210 (best 0.2555), `Z = +35.01 σ`**. Strict cipher-only word count: **322 / 324 sure cipher words (99.38%)**.
+   - **Resolution of the f. 29 copyist dashes & misreadings**: Direct inspection of f. 29 (views 56–57) and f. 30 (views 58–59) shows that three dashes in `f29_reference.txt` (`fiorini —`, `Ragona —`, `facto —`) are merely line-end dashes or scribal scratch-outs with no missing sign on f. 30, and `Fiorentini, — Milanesi` decodes cleanly as `V_2circ` + `venus_2circ plus v_curl_null cap_I` (`Fiorentini Milano+esi`). Only **two** single-occurrence signs in the entire letter are genuinely unread: `H_2loops` (`φ-φ`, R6 L21 `mandandossi per [?]`) and `L_dot` (`L·`, R8 L25 `finche [?] vivesse`). Both signs appear unlabelled side by side in the spare/reserve row at the foot of `R5318` and were copied identically into the left margin of `f. 29` (the cleartext of f. 30v L9 *"li più dicono che se mandi per lo Re Renato"* strongly suggests `H_2loops` stood for King René of Anjou). R5318 also corrects f. 29's misreading `adrizassi` to **`advisassi`** (R5 L18) and restores gutter-clipped words on f. 29: **`emuli soi grilare`** (R9 L29, replacing `in.. gilare`), **`advisarlo`** (R10 L43), and **`se lassi`** (R11 L45).
+2. **f. 28 (BnF ital. 1585 f. 28, 19 Feb 1448 — `f28/`):**
+   - Uses the exact same `f30/key_1448.tsv`.
+   - **Coverage & verification (`python3 f28/verify.py`)**: **243 / 243 signs (100.00%)** valued across all 8 runs (**97 / 97 sure cipher words = 100.0%**, 0 holes); strict first-branch agreement vs f. 27 copy = **0.9364**; 200 within-class shuffles mean `0.2045 ± 0.0361`, **`Z = +20.26 σ`**.
+   - Resolves both f. 27 copyist blanks (`E_bar = dice` in R4 L6; `venus_2circ + plus + cap_I = Milanesi` in R6 L10) and every previously unsettled sign in `f28_signs.txt` (`a la persona`, `habiate`, `facto`, `bel tracto`).
+3. **f. 134 (BnF ital. 1583 f. 134 / DECODE R7905, 27 Nov 1446 — `f134/`):**
+   - Uses the exact 1446-state `f139/key.tsv`.
+   - **Coverage & verification (`python3 f134/verify.py`)**: **39 / 39 undamaged signs (100.0%)** across all 7 runs decode deterministically and agree with the interlinear glosses where these are legible (runs 2, 4, 6 and 7; the glosses of runs 1, 3 and 5 were read differently or not in full in Nov 2026) (**19 / 21 sure cipher words = 90.48%**, with 2 physical edge-damage holes: L4 right-margin tear `[...]ia` and L5 right-margin ink stain after `per Venetiani`).
+   - **Key correction**: Run 1 decodes cleanly to **`conte dolce in Toscana`** (Count Dolce dell'Anguillara), correcting earlier notes (`texts/f134_signs.md`, `texts/f134_glosses.md`) that tentatively read the cramped gloss as *"gente d'arme(?)"*.
+
 ## Transcription doubts
 
 Every doubtful or damaged sign on f. 139 (R7908) was checked at 3× zoom with no overlay against the native R7908 and R5318 scans:
@@ -275,14 +293,37 @@ Every doubtful or damaged sign on f. 139 (R7908) was checked at 3× zoom with no
 - `bar_q_bar num_9 o_bar_r plus` (L39, `{mlde} Italia`) - read: unresolved hole `{mlde}`; checked: image, decode; glyphs visually clear (`m-l-[c/d]-e`), likely abbreviated *Milano*, kept as hole.
 - `{..}` physical paper holes/tears (L35–36 right/left edge, L36 right hole `prospe{..}`, L37 left edge `{..}`, L39 left edge `{..}a`) - read: 4 physical lacunae, all counted as holes; checked: image, decode.
 
+Additional visual checks at 2×–3× zoom on f. 30, f. 28, and f. 134 (30 Dec 2026):
+- f. 30 `H_2loops` (R6 L21, `mandandossi per [?]`) and `L_dot` (R8 L25, `finche [?] vivesse`) - read: kept honestly as `[?]` / `{id:??}`; checked: image, decode, f. 29 margin; both appear unlabelled in R5318's spare pool (bottom reserve row) and unread in f. 29's margin.
+- f. 30 slips of the scribe (R2 L10 `bar_oo`; R4 L13; R5 L18; R8 L25; R12 vL15) - read: `cacenda` for `facenda`, `perseuera i[n]`, `rasoneele`, `trictamente` (dropped `s`), `uuesse` (dropped `i`), `conteto` (dropped `n`); checked: image, decode, f. 29 copy; kept as written in `f30/transcription.txt`; the copy gives the words.
+- f. 28 slips of the scribe (R2 L4 `tri_r`; R3 L5; R4 L7 `phi_h`; R6 L9) - read: `di` for `e` in `disse`, `seentiriano`, `hli` for `gli`, `ma[i]`; checked: image, decode, f. 27 copy; kept as written in `f28/transcription.txt`; the copy gives the words.
+- f. 134 edge damage (L4 right tear; L5 right ink stain `HOLE_STAIN` after `per Venetiani`) - read: `[la u-]` and `{...}`, both counted as holes; checked: image, decode; the 39 undamaged signs verified by the contributor at 3x zoom against R5318.
+
+The image checks of 30 Dec are by the contributor's record; the review did not compare the scans.
+
+## 29 Dec 2026: review of PR #5178 and write-up
+
+- Counts run again from the scripts: f. 134 19/21 (90.5%), f. 139 272/280 (97.1%), f. 28 97/97, f. 30 322/324 (99.4%); 710/722 (98.3%). Without
+  the words with a spoilt spelling: f. 139 267/280 (i[n], co[n]drieto, uos[t]ra, scoprisseto, abuiare), f. 28 93/97, f. 30 about 97%.
+- **f. 134 is under 95%.** It is read only by the rule for texts under 40 cipher words with at most two holes (`floor_used`); both holes are paper damage.
+  Of its glosses only those of runs 2, 4, 6 and 7 clearly agree with the key. `f134/verify.py` prints 7 of 7 because it holds the decoded text as the gloss for
+  runs 1, 3 and 5; these need a new look at the image.
+- **What is new on ff. 28 and 30.** The later copies ff. 27 and 29 already gave almost the whole text. New on f. 30: `advisassi` (copy `adrizassi`), `soi grilare`,
+  `advisarlo`, `se lassi` (cut off at the gutter of the copy). On f. 28 the copy has both `dice` and `Milanesi`, each with a dash beside it: the key sheet
+  shows that the dashes hide no word. So these two are not new words, although the sections above call them blanks filled.
+- The transcriptions of ff. 28 and 30 were cross-checked against the copies, so the agreement of 0.94 is not a blind test. Nobody from the review compared the scans of
+  ff. 28, 30 and 134, or the key sheet. No person has checked the readings.
+- Lead 1317 was reserved for Brice Dudout, who agreed on 29 Dec 2026 that the letters of 1448 go in as Kosuke Hatai's reading.
+
 ## Remaining gaps
 
-- f. 139: **read (272/280 sure cipher words = 97.14%)**; 4 physically missing words (paper holes/tears on L35–39) and 4 unresolved scribal/abbreviated words (`L09 meroeoe`, `L16 de[p/ss]`, `L28 cennuto`, `L39 mlde`) remain open - blocker: illegible
-- ff. 28 and 30 of Feb 1448 (`dudout1448/`): the text is known from the later copies ff. 27 and 29; the 191 signs of f. 30 without a 1448 value, and the word signs the copyist left as dashes (two on f. 27, about six on f. 29), are not yet read from R5318 - blocker: workable; the 17 matches of `r5318/f30_check.py` were made from shape descriptions and need the image of the sheet
-- A held-out measurement of R5318: none exists - blocker: workable; the other letters of lead 1317 (ital. 1584 f. 353; ital. 1585 ff. 35, 71, each with a clear copy or a 15th-century decipherment) are untranscribed and would serve
+- f. 139: **read (272/280 sure cipher words = 97.14%, grade A)**; 4 physically missing words (paper holes/tears on L35–39) and 4 unresolved scribal/abbreviated words (`L09 meroeoe`, `L16 de[p/ss]`, `L28 cennuto`, `L39 mlde`) remain open - blocker: illegible
+- f. 30: **read (322/324 sure cipher words = 99.38%, 846/848 signs valued)**; 2 single-use signs (`H_2loops`, `L_dot`) come from the unlabelled reserve pool at the foot of R5318 and were also left blank by the f. 29 copyist - blocker: open-codes
+- f. 28: **read (97/97 sure cipher words = 100.0%, 243/243 signs valued)**; zero remaining gaps.
+- f. 134: **read (19/21 sure cipher words = 90.48%, 39/39 undamaged signs = 100.0%; 4 of 7 glosses agree, 3 are unclear)**; only the right-margin physical tear (`[...]ia`, L4) and ink stain after `per Venetiani` (L5) remain illegible - blocker: illegible
+- A held-out measurement of R5318 on other lead 1317 letters outside this folder (ital. 1584 f. 353; ital. 1585 ff. 35, 71): remains open in `dudout/lead1317/` - blocker: workable
 - R5318 itself: seen by Brice Dudout and Kosuke Hatai with a DECODE login, not by the maintainers; Cerioni 1970 not checked for a printed copy of the key - blocker: workable
 - Whether `tranchedini1452` (Lasry's table, 1452) is this key in its later state: not tested - blocker: workable
-- f. 134: seven short runs transcribed sign by sign (texts/f134_signs.md) but only partly aligned to the glosses (span marks approximate) - blocker: workable
 - f. 145 (R7909, Duke's slip, key R5323): not read; belongs to visconti1446 - blocker: workable (Gallica ital. 1597 canvas 160 holds a 19th-c. copy)
 
 ## Escalation
@@ -293,8 +334,8 @@ Every doubtful or damaged sign on f. 139 (R7908) was checked at 3× zoom with no
 - [x] print: web search; no edition found
 - [x] key-rebuild: attempted; solvers fail held-out controls (solver.py, solver2.py, heldout.py); content words are nomenclator signs (cribs.py)
 - [x] siblings and clear-pages, 14 Nov 2026 (issue #616, PR #625, Brice Dudout): the same envoy's letters of 19 and 22 Feb 1448 (BnF ital. 1585 ff. 28, 30; lead 1317) have later clear copies beside them (ff. 27, 29) with a few word signs left blank; table built on f. 28, held-out f. 30 at 0.650 (partial by his thresholds); the table does not read f. 139 (joining rule not met)
-- [ ] retry, open since 14 Nov 2026: f. 139 done on 29 Dec 2026 (`f139/`); still to do: the f. 30 shapes against R5318 on its image, and a measurement of R5318 on a fresh letter of lead 1317
-- [x] DECODE queue (12 Dec 2026, review of issue #616): `decode_updates/queue.json` entry `tranchedini1446` for R7905 (f. 134, proposed Partially decrypted: contemporary gloss over most runs; to be confirmed) and R7908 (f. 139, Non-decrypted), key R5318, with the sibling records and the f. 134 and f. 139 sign transcriptions attached; not sent.
+- [x] retry, completed 29–30 Dec 2026: all four documents in `tranchedini1446` (`f139/`, `f30/`, `f28/`, `f134/`) transcribed, verified, and read directly from `R5318` (710/722 sure cipher words = 98.34%). Separate held-out testing on the remaining lead 1317 letters (`ital. 1584 f. 353`, `ital. 1585 ff. 35, 71`) stays open in `dudout/lead1317/`.
+- [x] DECODE queue (12 Dec 2026, review of issue #616): `decode_updates/queue.json` entry `tranchedini1446` for R7905 (f. 134) and R7908 (f. 139), key R5318, with the sibling records; since 29 Dec 2026 both proposed Decrypted with their readings, on hold until the contributor agrees; not sent.
 - [x] retry (5 Nov): f. 134 transcribed (duca, Fiorentini, compagnie), f. 139 relabelled with them and l (z 4.0, 62% of signs valued); 301 signs open
 
 ## For visconti1446 (not edited there)

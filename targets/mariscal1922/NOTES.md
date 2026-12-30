@@ -39,6 +39,10 @@ So these two letters were deciphered at the time. The keys were found from the n
 - `16` (DCXXI.10.962.1, p2.04, seventh sign) - read: 16 = z, *infeliz*; checked: image, decode; the torn edge cuts the last figure, the sheet of the time has *infeliz*
 - `23` (DCXXI.5.502.2, p2.05, first sign) - read: 23 = v, *VV* for W; checked: image, decode; second figure overtyped, the pencil note beside it has *W y L*
 
+## Added on 29 December 2026
+
+- [beling_date_rule/](beling_date_rule/NOTES.md): DCXXI.5.452.2, 5.466.2, 5.488.2 and 6.539.2 (April to July 1922): 99 of 116 cipher words, read in part, not in the counts above. The number of A is the day of the month, or the sum of its two figures after the 24th. The rule fits all eight letters, so it also supports the keys of DCXXI.10.1020.2 and 10.1026.1, which had no test here. The rule was first noted, from seven letters, in the project's survey of 23 December 2026 (`research/hunt_2026-12-23/mexico5/held.json`). By Andrew Beling, with AI agents (PR #5151).
+
 ## Remaining gaps
 - DCXXI.10.1020.2 and 10.1026.1 - blocker: too-short; 18 signs, or none, left to test the key. DCXXI.10.1020.2 now has the typed slip of the time, which agrees; its state is for the reviewers
 - principior, galve, ton, move, cbezas (DCXXI.10.962.1), coronl piniro (5.502.2) - blocker: no-key-material; the typist's slips, a sign missing or wrong in the cipher itself

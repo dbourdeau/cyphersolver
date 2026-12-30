@@ -1,4 +1,6 @@
-"""Replay the frozen System B table and check the literal files and validation pairs.
+"""Replay System B and check the literal files and validation pairs.
+
+Nos. 19 and 23 use keys/system_B_v2.tsv, the cribs Nos. 20 and 21 the frozen keys/system_B.tsv.
 
     python targets/lasocki1771_b/replay.py --check
     python docs/_replay.py lasocki1771_b --check
@@ -15,14 +17,14 @@ HERE = Path(__file__).resolve().parent
 TARGETS = (19, 23)
 CRIBS = (20, 21)
 DIVIDED = False
-POLYPHONY = {}
+POLYPHONY = {"222": ["ob", "miec"]}
 SOURCES = {
-    "key": "keys/system_B.tsv",
+    "key": "keys/system_B_v2.tsv",
     "transcription": ["transcription_19.txt", "transcription_23.txt"],
     "reading": ["reading_19.md", "reading_23.md"],
 }
 TARGET_HEADER = (
-    "# Frozen System B replay\n"
+    "# System B replay, second table (keys/system_B_v2.tsv). Groups of 800 and above are nulls.\n"
     "# Each workshop line corresponds to one manuscript cipher line.\n"
     "# Vertical bars separate cipher groups. Brackets retain unread or unmapped figures.\n"
     "# Joined text preserves group content and makes no editorial restorations."
@@ -47,39 +49,32 @@ def cipher_rows(dispatch):
         yield (frame, row), units
 
 
-def frozen_key():
-    with (HERE / SOURCES["key"]).open(encoding="utf-8", newline="") as source:
-        return {entry["code"]: entry["value"] for entry in csv.DictReader(source, delimiter="\t")}
+def table(name):
+    with (HERE / "keys" / name).open(encoding="utf-8", newline="") as source:
+        return {entry["code"]: entry["value"].split("/")[0] for entry in csv.DictReader(source, delimiter="\t")}
 
 
-def edition(dispatch):
-    doc = (HERE / f"reading_{dispatch}.md").read_text(encoding="utf-8")
-    for match in re.finditer(r"^### (s\d+)\.(\d+)–(\d+)\n(.*?)(?=^### |\Z)", doc, re.M | re.S):
-        frame, first, last, text = match.groups()
-        yield (frame, int(first), int(last)), text.strip()
-
-
-def reading():
-    # The upstream fold drops Polish ł. Transliterate it to l as declared in
-    # the editions, and keep gap brackets around the checker's hole character.
-    return {
-        f"{frame}.{first:02}–{last:02}": re.sub(
-            r"\[\.\.\.(?: \d+)?\]", "[#]", text.translate(str.maketrans("łŁ", "lL"))
-        )
-        for dispatch in TARGETS
-        for (frame, first, last), text in edition(dispatch)
-    }
+def null(unit):
+    return unit.isdigit() and int(unit) >= 800
 
 
 def mechanical():
-    key = frozen_key()
+    key = table("system_B_v2.tsv")
     for dispatch in TARGETS:
-        pending = dict(cipher_rows(dispatch))
-        for (frame, first, last), _ in edition(dispatch):
-            units = [unit for row in range(first, last + 1) for unit in pending.pop((frame, row))]
-            yield f"{frame}.{first:02}–{last:02}", [[(unit, key.get(unit)) for unit in units]]
-        if pending:
-            raise ValueError(f"No. {dispatch} has unaccounted cipher lines: {', '.join(map(str, pending))}")
+        yield f"No. {dispatch}", [[(u, key.get(u)) for _, units in cipher_rows(dispatch) for u in units if not null(u)]]
+
+
+def reading():
+    out = {}
+    for dispatch in TARGETS:
+        text = (HERE / f"reading_{dispatch}.md").read_text(encoding="utf-8").split("## Text")[1].split("## End")[0]
+        text = text.replace("*page break*", " ").translate(str.maketrans("łŁ{}", "lL[]"))
+        words = []
+        for word in re.findall(r"(?:\[[^\]]*\]|[^\s\[])+", text):
+            inner = re.sub(r"[\[\]]", "", word)
+            words.append(f"[{inner if re.search('[a-z]', inner, re.I) else '..'}]" if "[" in word else word)
+        out[f"No. {dispatch}"] = " ".join(words)
+    return out
 
 
 def literal(dispatch, key):
@@ -88,9 +83,9 @@ def literal(dispatch, key):
     for frame, rows in groupby(cipher_rows(dispatch), key=lambda item: item[0][0]):
         lines.extend(("", f"[{frame}]"))
         for (_, row), units in rows:
-            values = [key.get(unit, f"[{unit}]") for unit in units]
+            values = ["·" if dispatch in TARGETS and null(unit) else key.get(unit, f"[{unit}]") for unit in units]
             lines.append(f"{frame}.{row:02} " + " | ".join(values))
-            lines.append("        " + "".join(values))
+            lines.append("        " + "".join(v for v in values if v != "·"))
     if dispatch in TARGETS:
         lines.append("")
     return "\n".join(lines) + "\n"
@@ -100,14 +95,14 @@ def validation(key):
     """Emit one token/value pair per target body group."""
     header = (
         "# model: pl-1790\n"
-        "# source: transcription_19.txt, transcription_23.txt and keys/system_B.tsv\n"
-        "# note: Nos. 19 and 23 in manuscript order. ? marks an unread or unmapped group.\n"
+        "# source: transcription_19.txt, transcription_23.txt and keys/system_B_v2.tsv\n"
+        "# note: Nos. 19 and 23 in manuscript order. ? marks an unread or unmapped group. Nulls (800 and above) are left out.\n"
     )
     rows = (
         f"{unit}\t{key.get(unit, '?')}\n"
         for dispatch in TARGETS
         for _, units in cipher_rows(dispatch)
-        for unit in units
+        for unit in units if not null(unit)
     )
     return header + "".join(rows)
 
@@ -116,9 +111,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="compare with the recorded files")
     args = parser.parse_args()
-    key = frozen_key()
+    key, frozen = table("system_B_v2.tsv"), table("system_B.tsv")
     outputs = {
-        f"decryption_{dispatch}.txt": literal(dispatch, key)
+        f"decryption_{dispatch}.txt": literal(dispatch, key if dispatch in TARGETS else frozen)
         for dispatch in sorted(TARGETS + CRIBS)
     }
     outputs["validation.tsv"] = validation(key)

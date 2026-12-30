@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "breslau1916",
+ "title": "Four-letter code of the Breslau log, 4 April 1916: clear texts found",
+ "documents": [
+  {
+   "id": "31",
+   "read": "not read",
+   "shelfmark": "NARA, RG 242, T1022, roll 380, frame 60, no. 0815",
+   "date": "4 April 1916",
+   "year": 1916,
+   "country": "Ottoman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ]
+   },
+   "length": {
+    "tokens": 11,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/336158224?objectPage=60",
+    "image_quality": "fair",
+    "notes": "From the hunt of 22 December 2026; not read again for this folder."
+   }
+  },
+  {
+   "id": "32",
+   "read": "not read",
+   "shelfmark": "NARA, RG 242, T1022, roll 380, frame 63-64, no. 1600",
+   "date": "4 April 1916",
+   "year": 1916,
+   "country": "Ottoman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ]
+   },
+   "length": {
+    "tokens": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/336158224?objectPage=63",
+    "image_quality": "fair",
+    "notes": "From the hunt of 22 December 2026; not read again for this folder."
+   }
+  },
+  {
+   "id": "33",
+   "read": "not read",
+   "shelfmark": "NARA, RG 242, T1022, roll 380, frame 65, no. 1800",
+   "date": "4 April 1916",
+   "year": 1916,
+   "country": "Ottoman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/336158224?objectPage=65",
+    "image_quality": "fair",
+    "notes": "From the hunt of 22 December 2026; not read again for this folder."
+   }
+  },
+  {
+   "id": "34",
+   "read": "not read",
+   "shelfmark": "NARA, RG 242, T1022, roll 380, frame 65, no. 1805",
+   "date": "4 April 1916",
+   "year": 1916,
+   "country": "Ottoman Empire",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ]
+   },
+   "length": {
+    "tokens": 12,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/336158224?objectPage=65",
+    "image_quality": "fair",
+    "notes": "From the hunt of 22 December 2026; not read again for this folder."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Groups of four letters; no code book is known here.",
+  "symbol_kind": "letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The WWI Cipher Repository was not consulted."
+  },
+  "attack": "known plaintext",
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "human_role": "Tarruck Wheeler directed the search. No person has checked the matches.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Clear texts for messages 31, 32 and 34 (and 29 of catalogue 12008) found in the war diary of the Mittelmeer-Division, T1022 roll 185, by the full-text search of the National Archives Catalog.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Frames 214 to 216 of roll 185 opened: texts and times agree. Match 34 strong, 31 good, 29 likely, 32 possible.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "The contributor withdrew the match for message 31 (30 Dec 2026): its first group, mcxr, is Dampfer in other messages, and the UB-7 text has no steamer. Their list of 38 words is not checked here.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "Clear texts were matched to messages by station and time; no group has a proven value.",
+  "contribution": [
+   "none"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "historical research",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5179",
+    "note": "clear texts for four messages in the war diary of the Mittelmeer-Division"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the code itself: no group has a proven value",
+    "blocker": "workable"
+   },
+   {
+    "item": "message 32, double group äboä",
+    "blocker": "workable"
+   },
+   {
+    "item": "message 33, no clear text",
+    "blocker": "workable"
+   }
+  ]
+ }
+}

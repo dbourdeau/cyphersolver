@@ -55,7 +55,8 @@ Papadopoulos-Kerameus (*Hierosolymitike Bibliotheke* II, 1894, p. 319) catalogue
 ## Remaining gaps
 
 - Positions 6–7 (`τ`, `α`) of `Δέσποτα` are cramped/darkly inked (with a small vertical paper crease/flap at sign 7) on the black-and-white 1950 microfilm (`illegible`): a colour scan from the Greek Orthodox Patriarchate in Jerusalem would sharpen the right foot of `⊥` (`τ`) and the inner chevron of `A` (`α`).
-- No check by a person (`workable`, left for maintainer/human review).
+
+No person has checked the reading.
 
 ## Transcription doubts
 

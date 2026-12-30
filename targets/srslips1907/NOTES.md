@@ -8,6 +8,13 @@ IISG Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 74
 ## Cipher
 Letters are swapped in pairs: а-я, б-в, г-х, д-т, е-о, ж-з, к-с, л-м, н-п, р-ф, ц-ч, ш-щ, ю-у. ы stands for и, і for ы. Greek letters γ, β, ζ, ω are nulls; β may also mark a final ъ. An apostrophe stands for й, a comma inside a word for ь. Full table: `key.tsv`.
 
+## Figures (added 29 December 2026, issue #5175)
+The figures are swapped in pairs like the letters: 1 = 7, 2 = 9, 3 = 5, 0 = 6, and 4 and 8 stay. Tarruck Wheeler found it. On image 131 the companies of one regiment stand as 7, 9, 5, 4, 3. If they simply run 1, 2, 3, 4, 5, the key follows. The contributor sees 0, 1, 8 on image 132, which go on with 6, 7, 8. Of all ways to write 1 to 8 with eight different figures, 1 in 208 is reciprocal (8,732 of 1,814,400; counted again in the review). 2 and 6 do not stand in the list; their values come from the pairs.
+
+Two places were not used for the key. Image 135 has companies 5, 4, 0, 1, which become 3, 4, 6, 7. Image 108 has three days, 93 (Thursday), 57 (Wednesday), 7 (Thursday), which become 25, 31 and 1. That is right for October and November 1907, Old Style, and for a few other months. In the review 30 of the 9,496 reciprocal keys gave a possible calendar there; the contributor counts 58 by a rule that is not given in full.
+
+So "7th regiment" on the slips is the 1st and "9th regiment" the 2nd. The figures, except list numbers and those of image 138 (blurred by the writing on the back, by the contributor), are in `figures.tsv`, as written and with the key. `decryption.txt` keeps them as written. The key was run on our transcription. The scans were not compared, because the IISG image server did not answer. **One place does not fit:** image 104, see Remaining gaps. The words do not change, and the slips stay decoded, not read.
+
 ## Test
 The key was built on images 92, 93, 94 and 96 and frozen before the other slips were opened (`verification/`). On the 237 held-out words of four letters or more the mean trigram score is -2.916. The best of 2000 permuted keys gives -5.095.
 
@@ -37,6 +44,11 @@ Eight words are sure in both readings but differ (reader 1 / reader 2): печо
 ## Prior work
 Catalogue entry 11849 had read two names. Nothing else found on 22 December 2026 (sources in `profile.json`). HCPortal cryptogram names (1,875) were searched too: nothing.
 
+## Credit
+Key of the letters and reading: Brice Dudout (PR #3176). Key of the figures: Tarruck Wheeler, with an AI model (issue #5175). The first two names: catalogue entry 11849.
+
 ## Remaining gaps
 - Probable names and the 6 open places: a reader on the scans, best a person who reads Russian hands (workable).
-- Figures are copied as written. Company numbers 0 and 1 suggest that some may be enciphered (not attempted).
+- Image 104, "from 4-5": with the figure key it is "from 4 to 3". Either hours are in plain figures or the place is misread - blocker: workable; a look at the scan.
+- Boat numbers on images 96 and 139 are not matched to known boats - blocker: workable.
+- Images 132 and 139: three lines and one figure that the contributor of issue #5175 sees on the scans are not in `transcription.txt` - blocker: workable; the IISG image server did not answer on 29 December 2026.
