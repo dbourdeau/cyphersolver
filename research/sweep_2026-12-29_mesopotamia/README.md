@@ -34,6 +34,13 @@ Evidence for the two partial readings:
 - **Live transliteration search** (`scripts/ebl_transliteration_query.py`): eBL's site can search all its transliterations, those newer than October 2023 included. 20 sign strings were tried: the K.14974+ refrain, the number codes of BM 92685, the Regulus phrase, the 9-and-10 lines and numbers after "son of", "hand of" and the man's-name wedge. The cryptic strings found only the tablets already known; the other hits looked at are astronomy, mathematics and accounts. This covers those strings only, not every possible number code.
 - K.21207 ("Odd signs"): five broken lines of cuneiform, left out. BM 91445 (stone, "alphabetic script"): no photograph on eBL, not followed.
 
+### K.8668 used as a key
+
+K.8668 (Neo-Assyrian, copied from a Nippur original) is an ancient two-column list; an eBL note calls it a "cryptographic list of bird names". Left: unusual spellings. Right: Akkadian words, e.g. GIR₂.PA = *ku-pi-t*[*u*], HUR.GIŠ.GI = *ur-ša₂-nu*, EDIN.E₂ = *tu-ku*[*r₂-ru*], BA.NA₂ = *har-ba-q*[*a-nu*]. One editor calls the match between the columns doubtful.
+
+Its 13 usable left-hand spellings were searched by sign (`scripts/k8668_glossary_search.py`) in the 23,289 tablets of the October 2023 export, and eight of them in the live database. **No use as a bird name was found.** Five spellings occur only on K.8668: DU₃ GIR₂ GID₂, UD HUM TU, HUR GIŠ GI, TI TAG ŠE₃, KIR KU₆ GI; so does the opening of a sixth, LU₂ DILI ŠU₂ UGU. The other hits looked at are ordinary text: GIR₂ PA in liver omens ("the Path has a branch"), BA.NA₂ as the Sumerian verb "lay down", and accidental sign sequences. Not opened: AMM 119.1.9 and Tarsus 8 (live hits for HUL AB₂). Only the first 14 hits of the three commonest pairs were read.
+K.14974+ and BM 92685 share no whole entry with it.
+
 ## Looked at and left out
 
 | Item | Reason |
