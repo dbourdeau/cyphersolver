@@ -155,3 +155,7 @@ The maintainers' reply in #4889 (29 December 2026) reports Daniel Bourdeau's ans
 ## Blind re-reading of 0049-061 (30 December 2026)
 
 A second blind pass at the viewer's maximum zoom, with the rules hashed before each step, is in `reading_061/blind_2026-12-30/` (`BLIND_REREAD.md`, `positions.tsv`). The series is valid (127 of 134 witnesses). One counted position is contradicted, 26 of 39 lifted holes make sense, so the net count goes from 139 to 164 of 233 (70.4 %; 161 without three verdicts that include a blank). The 60 % line is passed and the 95 % line is not. Same family of models throughout, no person has read the brush text, and the pass was not fully independent. The frozen reading is unchanged; the class and state are for the maintainers to set.
+
+## 0049-007 (30 December 2026)
+
+0049-007 is in the code 新革密, not 革密; with its fair copy 0048-012 and two copies of its digits, 27 of 66 body groups are read by the rule of #4889 (8 in a strict count) and 27 key pairs are established. See `xingemi_007/README.md`. Nothing here reads another telegram.
