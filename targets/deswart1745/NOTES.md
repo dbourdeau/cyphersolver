@@ -2,27 +2,27 @@
 
 Status: decoded, not read. **All fourteen were already deciphered at the time**, and a clear copy of each survives in The Hague (two partly torn). The code book has not been found, so the key here is rebuilt from the clear copies.
 
-**Result.** Marcellus de Swart, Dutch resident (from 1747 envoy) in St Petersburg, and Cornelis Calkoen, Dutch minister in Dresden, had the same code. The office in The Hague called it "'t Register der Cijffers van den Heer Calkoen". Adding five later letters of De Swart from 1749–1751 (Nationaal Archief 1.10.29 inv. 4041 and inv. 4080) expands `key.tsv` by 240 clear-attested entries (to 1445 rows) with zero conflicts, raising the cross-letter word reading of the original nine letters from **2219 to 2416 of 2942 words (0.754 to 0.821, +197 words)** — pushing 28 November 1747 over the 95% bar (0.955) — and bringing all fourteen letters combined to **3940 of 4778 words (0.825)**.
+**Result.** Marcellus de Swart, Dutch resident (from 1747 envoy) in St Petersburg, and Cornelis Calkoen, Dutch minister in Dresden, had the same code. The office in The Hague called it "'t Register der Cijffers van den Heer Calkoen". Adding five later letters of De Swart from 1749–1751 (Nationaal Archief 1.10.29 inv. 4041 and inv. 4080) expands `key.tsv` by 235 clear-attested entries (to 1440 rows) with zero conflicts, raising the cross-letter word reading of the original nine letters from **2219 to 2418 of 2942 words (0.754 to 0.822, +199 words)** — pushing 28 November 1747 over the 95% bar (0.955) — and bringing all fourteen letters combined to **3953 of 4778 words (0.827)**.
 
 | letter | in cipher | words given by the other letters | what it says |
 |---|---|---|---|
 | States General to Calkoen, 28 September 1745 | 1046 groups | 473 of 605 (0.782) | Maria Theresa is to be urged to accept the peace that Prussia offers. Calkoen is to win over the court of Saxony, in secret |
 | De Swart, 23 October 1745 | 417 | 221 of 263 (0.840) | Bestuzhev offers thirty thousand men by galley as far as Lübeck, or forty thousand for three and a half million, but none for Austria |
 | States General to Calkoen, 24 January 1746 | 126 | 69 of 89 (0.775) | Saxony may be offered more money if it sends twelve thousand men instead of ten |
-| States General to Calkoen, 15 April 1746 | 839 | 470 of 569 (0.826) | Terms for hiring twelve thousand Saxons: 150,000 pounds sterling in the first year |
+| States General to Calkoen, 15 April 1746 | 839 | 471 of 569 (0.828) | Terms for hiring twelve thousand Saxons: 150,000 pounds sterling in the first year |
 | De Swart, 8 April 1747 | 322 | 181 of 202 (0.896) | Count Santi is spared Siberia for now. British money will keep thirty thousand Russians ready in Livonia |
 | De Swart, 26 August 1747 | 990 | 448 of 549 (0.816) | Opened letters of Prince August of Holstein; the chamberlain Schild must go; Betskoy and Sanches are dismissed |
 | De Swart, 28 November 1747 | 44 | 42 of 44 (0.955) | The convention for the Russian auxiliary corps will be signed the day after tomorrow |
-| **De Swart, 9 December 1747** | 853 | 389 of 483 (0.805) | **He asks for a new cipher, because Goldbach is deciphering in St Petersburg** |
+| **De Swart, 9 December 1747** | 853 | 390 of 483 (0.807) | **He asks for a new cipher, because Goldbach is deciphering in St Petersburg** |
 | De Swart, 30 April 1748 | 239 | 123 of 138 (0.891) | A pretended negotiation for thirty thousand more Russians, to weigh on the peace conference at Aix-la-Chapelle |
 | De Swart, 7 January 1749 | 309 | 189 of 229 (0.825) | Empress Elizabeth awards reciprocal presents after the 1747 convention (2,000 ducats for De Swart, 1,000 for the griffie, 150 for his staff) |
-| De Swart, 24 February 1750 | 355 | 149 of 203 (0.734) | Vienna's full powers for Britain's accession to the 1746 alliance; De Swart buys the Secret Articles; pique over no reply to General Lieven |
-| De Swart, 3 March 1750 | 464 | 260 of 306 (0.850) | Russian ministers in Vienna misroute a secret reply to the College; Sweden rejects Russia's convention over Nystad and Åbo |
-| **De Swart, 11 April 1750** | 1397 | 810 of 969 (0.836) | **Bestuzhev weeps over Empress Elizabeth's inaction, vows no war with Sweden, calls a rumoured Panin ultimatum *gestonken en gelogen*; Sweden seeks Austrian mediation** |
+| De Swart, 24 February 1750 | 355 | 151 of 203 (0.744) | Vienna's full powers for Britain's accession to the 1746 alliance; De Swart buys the Secret Articles; pique over no reply to General Lieven |
+| De Swart, 3 March 1750 | 464 | 264 of 306 (0.863) | Russian ministers in Vienna misroute a secret reply to the College; Sweden rejects Russia's convention over Nystad and Åbo |
+| **De Swart, 11 April 1750** | 1397 | 815 of 969 (0.841) | **Bestuzhev weeps over Empress Elizabeth's inaction, vows no war with Sweden, calls a rumoured Panin ultimatum *gestonken en gelogen*; Sweden seeks Austrian mediation** |
 | De Swart, 9 January 1751 | 172 | 116 of 129 (0.899) | Austrian ratifications of Britain's accession to the 1746 alliance, with £1,200 for Bestuzhev and £1,000 for Vorontsov; Dutch accession next |
-| **all fourteen** | **7573** | **3940 of 4778 (0.825)** | |
+| **all fourteen** | **7573** | **3953 of 4778 (0.827)** | |
 
-If the values of a letter's own clear copy are counted too, it is 4648 of 4778 words (0.973). That is no test of anything, because the values were taken from those words. Two doubtful signs in 7 January 1749 (`778/` and `A 107`) are resolved in context using the key established by the other letters; from the image alone, 7 January 1749 reads 187 of 229 (0.817) and all fourteen read 3938 of 4778 (0.824).
+If the values of a letter's own clear copy are counted too, it is 4652 of 4778 words (0.974). That is no test of anything, because the values were taken from those words. Two doubtful signs in 7 January 1749 (`778/` and `A 107`) are resolved in context using the key established by the other letters; from the image alone, 7 January 1749 reads 187 of 229 (0.817) and all fourteen read 3951 of 4778 (0.827).
 
 ## The letter about Goldbach
 
@@ -80,7 +80,7 @@ Worked line, 9 December 1747, line 11 of scan 21 right, with the values of the o
 `count.py` counts a word as read when every group has a value and the values joined give the word. **A value counts only if another letter gives it.** A phrase with one number (*haar hoog mogende*) is one word.
 Words that the other letters do not give stand in brackets in the readings, from the clear copy, and are holes. The word division comes from the clear copies.
 
-- By groups it is 6803 of 7573 (0.898). The best of 500 keys with the values shuffled gives 4 to 28 words in a letter (mean 0.32 to 7.00).
+- By groups it is 6817 of 7573 (0.900). The best of 500 keys with the values shuffled gives 3 to 31 words in a letter (mean 0.29 to 7.07).
 - On the original nine letters alone, a second AI reader who had not built the key recounted the eight letters whose clear copies stand beside them with its own program and rules: 2184 of 2875 words (0.760) under the nine-letter key, or 0.724 requiring exact spelling agreement.
 
 ## Four tests
@@ -95,13 +95,13 @@ Words that the other letters do not give stand in brackets in the readings, from
 
    April 1746 passes, and the other two would. The letters to Calkoen show that Dresden and St Petersburg had the same book. The freezes are local records without an outside time stamp.
 2. **Later dispatches held out (1750–1751).** After settling the four `inv. 4080` cipher transcriptions by shape and hashing them locally before any decoding, the frozen nine-letter key was applied directly to them before adding any 1749–1751 values. It immediately valued **144 of 172 groups (83.7%)** in 9 January 1751, **300 of 357 (84.0%)** in 24 February 1750, **404 of 464 (87.1%)** in 3 March 1750, and **1203 of 1397 (86.1%)** in 11 April 1750.
-3. **The order of the alphabet.** Of 503 word values that rest on one letter only, **466 stand in their alphabetical place** between their neighbours. Dealt out at random inside the series, 134 would (`count.py --order` lists the 37 others, most of which are `ge-` past participles filed under their root).
+3. **The order of the alphabet.** Of 494 word values that rest on one letter only, **457 stand in their alphabetical place** between their neighbours. Dealt out at random inside the series, 130 would (`count.py --order` lists the 37 others, most of which are `ge-` past participles filed under their root).
 4. **A prediction.** 24 January 1746 had no clear copy beside it. We inferred its 24 open words from the sense and the order of the numbers, and hashed that reading. Then we looked for the resolution in the register of secret resolutions (1.01.02 inv. 4699) and found it.
    21 of the 24 words agree, two differ in a vowel (*werd*, *wierd*), and one was wrong: we had *corps*, the register has *getal* (number).
 
 ## The key
 
-`key.tsv`: 1445 entries with a value, taken from the clear copies, with the letters in which each was found. 46 distinct signs in the fourteen letters have none (mostly clerk slips or torn/damaged spots).
+`key.tsv`: 1440 entries with a value, taken from the clear copies, with the letters in which each was found. 42 distinct signs in the fourteen letters have none (mostly clerk slips or torn/damaged spots).
 
 - `v988 Romen` is not from a letter but from the note of the office on 23 October 1745, which quotes the register. It is never counted.
 - That note is about `988^` in "three and a half million 988^". The clerk did not find it in the register and thought that the secretary meant roubles.
@@ -109,7 +109,7 @@ Words that the other letters do not give stand in brackets in the readings, from
 
 ## Clerks' slips
 
-`slips.tsv` lists 75 places across the fourteen letters (24 in the first nine, 51 in the five 1749–1751 dispatches) where the number does not give the word of the clear copy. Most are a diacritic left out (e.g., `636` for `636-` *zoude*, `919` for `919/` *ook*, `926` for `926/` *oorlog*, `729` for `729/` *nog*) or a neighbouring number or table. They are not corrected in the count and not used in the key.
+`slips.tsv` lists 71 places across the fourteen letters (24 in the first nine, 47 in the five 1749–1751 dispatches) where the number does not give the word of the clear copy. Most are a diacritic left out (e.g., `636` for `636-` *zoude*, `919` for `919/` *ook*, `926` for `926/` *oorlog*, `729` for `729/` *nog*) or a neighbouring number or table. They are not corrected in the count and not used in the key.
 
 ## Search for the code book
 
@@ -156,15 +156,15 @@ Inv. 8756 is the report (*verbaal*) of Calkoen's mission to Poland and Saxony. D
 
 - Every line of cipher across all fourteen letters was transcribed twice from the images by AI readers, the second without sight of the first. On the first nine letters they differed at 36 signs; on the four `inv. 4080` letters they agreed on 2322 of 2412 tokens (96.27%) and differed at 84 spots, settled on zoomed crops by shape before anything was decoded.
 - On the first nine letters, a second AI reader who had not built the key read 25 lines (365 groups) again from the images (differing at two groups on the cut/blotted line `196L.12`) and flagged about 50 values that were corrected.
-- On the four `inv. 4080` letters, 26 token positions (22 distinct code forms) where the settled reading clashed with the clear copy were inspected on 4x enlarged ink crops; where the crop unambiguously confirmed a Pass A or Pass B ink shape (or a gutter digit), the transcription was corrected and noted below, while every genuine clerk slip (51 across the five 1749–1751 letters) was left untouched as a hole and excluded from `key.tsv`.
+- On the five 1749–1751 letters, all 32 singleton groups whose plaintext word another code in `key.tsv` already mapped (plus the `5/3` slips on `14L.04` and `43R.12`) were re-inspected on 1-bit high-contrast crops of the Nationaal Archief scans following maintainer review of scan 13 right, correcting ten misread digits/marks (`382/ -> 582/`, `980/ -> 986/`, `475/ -> 473/`, `584v -> 384v` in 3 March 1750; `777/ -> 772/`, `607/ -> 602/`, `59- -> 591-` in 24 February 1750; `579 -> 579/`, `56- -> 36-`, `585v -> 385v` in 11 April 1750) while leaving all 47 verified clerk slips untouched as holes.
 - `python targets/deswart1745/decode.py --check`, `count.py --check`, `count.py --order`, and `python docs/_replay.py deswart1745 --check` pass across all fourteen letters.
 - No person has checked the transcriptions or the readings against the archive images.
 
 ## Remaining gaps
 
-- 838 words in which at least one number has no value from another letter, or another value - blocker: needs-physical-access; the code book is needed. 1.02.13 inv. 84 (Cijfer, 1744) and inv. 66 (ciphers, 1750-1751) are the first volumes to look at; neither is scanned
+- 825 words in which at least one number has no value from another letter, or another value - blocker: needs-physical-access; the code book is needed. 1.02.13 inv. 84 (Cijfer, 1744) and inv. 66 (ciphers, 1750-1751) are the first volumes to look at; neither is scanned
 - About twelve groups at the ends of lines on scan 196 left (28 September 1745), a repair patch on inv. 4041 scan 2 left (7 January 1749), and the torn upper two-fifths and vertical mend seam of inv. 4080 scans 9-10 (24 February 1750) - blocker: illegible; physically cut, covered, or torn away
-- 75 clerk's slips, among the words above - blocker: too-short; each occurs once, and only the clear copy shows what was meant
+- 71 clerk's slips, among the words above - blocker: too-short; each occurs once, and only the clear copy shows what was meant
 - The code of 2 December 1747 - blocker: too-short; 47 numbers, not part of this folder
 
 ## Escalation
@@ -173,7 +173,7 @@ Inv. 8756 is the report (*verbaal*) of Calkoen's mission to Poland and Saxony. D
 - [x] clear-pages: a clear copy of each of the fourteen found and transcribed
 - [x] known-keys: the scanned code books in 1.10.29 inv. 1207 to 1267 compared; none fits
 - [x] print: short searches; no edition found
-- [x] key-rebuild: `key.tsv` (1445 rows from all fourteen letters)
+- [x] key-rebuild: `key.tsv` (1440 rows from all fourteen letters)
 - [x] retry: every line transcribed a second time without sight of the first; doubtful signs checked on 4x crops
 
 ## Transcription doubts
@@ -191,8 +191,8 @@ Inv. 8756 is the report (*verbaal*) of Calkoen's mission to Poland and Saxony. D
 - A 107 (4041-0002L line 2) - read: 107; checked: image, decode, transcription (image allows 107 or 101; key established by other letters gives A 107 = *d*, the only shape that fits *adres*; image-only count excludes it)
 - 4041-0002L line 1 - read: four groups partly hidden under a paper repair patch; checked: image, decode, transcription (left as gaps in the count)
 - 4080-0009R and 4080-0010L vertical mend seam (24 February 1750) - read: damaged/partial groups at seam transcribed as `...` or exact visible digits; checked: image, decode, transcription (upper two-fifths torn away; 12 seam/tear gaps left open)
-- 584v (4080-0014L line 4) and 585v (4080-0043R line 12) - read: 584v, 585v; checked: image, decode, transcription (first digit has a flattened top stroke resembling 5 where 384v/385v = *waar* was meant; kept as transcribed and listed in slips.tsv)
-- 4x ink-crop audit on 4080-0001R, 0009R-0010L, 0013R-0014L, 0036R-0037L, 0041R, 0043R-0044L - read: 26 token positions (22 distinct code forms) checked on 4x enlarged crops (restoring clear ink marks/digits such as 606-, 795/, 796/, 611/, 726/, 270/, 174/, 609/, 601-, 637-, 496/, 662-, 175/, 109/, 600/, 9/, 360, 121, 573/, 185, 603/, plus gutter digits on 0014L and 0037L); checked: image, decode, transcription (all 51 genuine clerk slips kept untouched as holes)
+- 384v (4080-0014L line 4) and 385v (4080-0043R line 12) - read: 384v, 385v (*waar*); checked: image, decode, transcription (enlarged 1-bit crops confirm curved `3` under the hook, matching 384v/385v elsewhere)
+- Singleton-pair ink audit across all five 1749–1751 letters (inv. 4041 and inv. 4080) - read: all 32 single-occurrence groups sharing a plaintext word with another key entry were checked on 1-bit crops, confirming 24 as written (including 217/, 281, 313, 892-, 256, 869v, 799/, 793, 770v, 321, 435/, 697/, 973/, 848, 850, 646/, 463-, and omitted marks on 919, 329, 926, 911, gutter-cut 722-, and 667) and correcting 8 misreads (382/->582/, 980/->986/, 475/->473/, 777/->772/, 607/->602/, 59-->591-, 579->579/, 56-->36-) plus 584v->384v and 585v->385v; checked: image, decode, transcription (all 47 verified clerk slips kept untouched as holes)
 
 ## Related
 

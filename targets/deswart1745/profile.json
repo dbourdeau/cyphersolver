@@ -446,7 +446,7 @@
    },
    "length": {
     "tokens": 1397,
-    "distinct": 592,
+    "distinct": 591,
     "unit": "code groups",
     "measured": true,
     "file": "1750apr_transcription.txt"
@@ -506,7 +506,7 @@
    "width": "1-3",
    "separation": "mixed"
   },
-  "distinct_symbols": 1464,
+  "distinct_symbols": 1454,
   "diacritics": {
    "used": true
   },
@@ -550,9 +550,9 @@
   "models": [
    "AI agents (model not named)"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -615,7 +615,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Andrew Beling, with AI agents: applying the frozen nine-letter key to the four inv. 4080 letters before adding any 1749-1751 values covered 83.7% to 87.1% of code groups directly. Aligning all five new letters with their clear copies added 240 clear-attested rows to key.tsv (1445 total) with zero conflicts, lifting the original nine letters from 2219 to 2416 of 2942 words (0.754 to 0.821) and all fourteen combined to 3940 of 4778 words (0.825).",
+   "what": "Andrew Beling, with AI agents: applying the frozen nine-letter key to the four inv. 4080 letters before adding any 1749-1751 values covered 83.7% to 87.1% of code groups directly. Aligning all five new letters with their clear copies (and re-auditing all 32 duplicate-word singletons on 1-bit scan crops following review of scan 13 right) added 235 clear-attested rows to key.tsv (1440 total) with zero conflicts, lifting the original nine letters from 2219 to 2418 of 2942 words (0.754 to 0.822) and all fourteen combined to 3953 of 4778 words (0.827).",
    "result": "worked"
   }
  ],
@@ -623,27 +623,27 @@
   "class": "not read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "The key was made from the fourteen letters and the clear copies made at the time. All fourteen are known from these copies (two with torn corners or tops); the values of the other letters alone give 82.5% of the words (3940 of 4778).",
+  "method_basis": "The key was made from the fourteen letters and the clear copies made at the time. All fourteen are known from these copies (two with torn corners or tops); the values of the other letters alone give 82.7% of the words (3953 of 4778).",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.825,
+  "fraction_read": 0.827,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 3940 of 4778 cipher words across fourteen letters, each letter counted only with the values found in the other thirteen letters (6803 of 7573 groups, 0.898; image-only before two context-resolved doubts in 1749jan: 3938 of 4778 = 0.824). With the values of the letter's own clear copy added it is 4648 (0.973; count.py --own), which is no test.",
+  "fraction_read_source": "count.py: 3953 of 4778 cipher words across fourteen letters, each letter counted only with the values found in the other thirteen letters (6817 of 7573 groups, 0.900; image-only before two context-resolved doubts in 1749jan: 3951 of 4778 = 0.827). With the values of the letter's own clear copy added it is 4652 (0.974; count.py --own), which is no test.",
   "codes_open": {
-   "open": 654,
-   "total": 1464,
-   "tokens_open": 770
+   "open": 641,
+   "total": 1454,
+   "tokens_open": 756
   },
   "verification": [
    "contemporary decipherment",
    "matched control"
   ],
   "provenance": "contributed",
-  "key_evidence": "Three letters of 1745-1747 held out from a five-letter key: 98.5 to 99.6 in 100 of covered groups agree with their clear copies; the four 1750-1751 letters held out from the nine-letter key: 83.7 to 87.1 in 100 groups covered directly. 466 of 503 word values known from one letter only stand at their place in the alphabet (134 when dealt out at random; count.py --order). Best of 500 shuffled keys gives 4 to 28 words per letter.",
+  "key_evidence": "Three letters of 1745-1747 held out from a five-letter key: 98.5 to 99.6 in 100 of covered groups agree with their clear copies; the four 1750-1751 letters held out from the nine-letter key: 83.7 to 87.1 in 100 groups covered directly. 457 of 494 word values known from one letter only stand at their place in the alphabet (130 when dealt out at random; count.py --order). Best of 500 shuffled keys gives 3 to 31 words per letter.",
   "credits": [
    {
     "who": "contemporary",
@@ -672,7 +672,7 @@
   ],
   "gaps": [
    {
-    "item": "838 words with a number whose value no other letter gives (or a clerk's slip)",
+    "item": "825 words with a number whose value no other letter gives (or a clerk's slip)",
     "blocker": "needs-physical-access",
     "detail": "The code book is not among the scanned ones. The best candidates are a cipher of 1744 in the papers of the legation in Russia (Nationaal Archief 1.02.13 inv. 84) and De Swart's ciphers of 1750-1751 (1.02.13 inv. 66), neither of which is scanned."
    },
@@ -682,7 +682,7 @@
     "detail": "Binding cuts on inv. 8756 scan 196 left and a paper mend on inv. 4041 scan 2 left hide a few signs; the upper two-fifths of both the cipher and clear leaves of 24 February 1750 (inv. 4080 scans 8-10) are physically torn away."
    },
    {
-    "item": "75 clerk's slips and a few numbers without a word in the clear copy",
+    "item": "71 clerk's slips and a few numbers without a word in the clear copy",
     "blocker": "too-short",
     "detail": "One place each; listed in slips.tsv and NOTES.md."
    }
@@ -751,9 +751,9 @@
     "translation": "1746apr_translation.md",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.826,
+    "read_share": 0.828,
     "cipher_words": 569,
-    "holes": 99,
+    "holes": 98,
     "cipher_markup": "⟦⟧",
     "summary": "Calkoen is to hire twelve thousand Saxon troops. In the last extremity he may promise a convention for three years: 150,000 pounds sterling in the first year, and 50,000 or 60,000 a year afterwards even if the troops are not used.",
     "note": "Already deciphered at the time (clear copy, inv. 8756, scans 256-258). The share counts only words that the other letters' values give; the bracketed words are from the clear copy.",
@@ -819,9 +819,9 @@
     "translation": "1747dec_translation.md",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.805,
+    "read_share": 0.807,
     "cipher_words": 483,
-    "holes": 94,
+    "holes": 93,
     "cipher_markup": "⟦⟧",
     "summary": "De Swart asks for a new cipher, because the Russians have an exceptionally able decipherer, Goldbach, who also works for the court of Vienna and is about to be made a baron.",
     "note": "Already deciphered at the time (clear copy, inv. 3960, scans 22-23). The share counts only words that the other letters' values give; the bracketed words are from the clear copy.",
@@ -870,9 +870,9 @@
     "translation": "1750feb_translation.md",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.734,
+    "read_share": 0.744,
     "cipher_words": 203,
-    "holes": 54,
+    "holes": 52,
     "cipher_markup": "⟦⟧",
     "summary": "Count Bernes receives Vienna's full powers for Britain's accession to the 1746 Austro-Russian alliance; De Swart buys copies of the Secret Articles and shares them with Guy Dickens, and reports Russian pique that Prince William IV did not reply to General Lieven.",
     "note": "Already deciphered at the time (clear copy, inv. 4080, scans 8-9 and 11; upper two-fifths of both cipher and clear leaves torn away). The share counts only words that the other letters' values give; the bracketed words are from the clear copy.",
@@ -887,9 +887,9 @@
     "translation": "1750mar_translation.md",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.85,
+    "read_share": 0.863,
     "cipher_words": 306,
-    "holes": 46,
+    "holes": 42,
     "cipher_markup": "⟦⟧",
     "summary": "Russian ministers in Vienna accidentally route a secret Austrian reply to the full College of Foreign Affairs rather than Bestuzhev; Sweden rejects Russia's proposed convention, arguing the Treaty of Åbo superseded Article 7 of Nystad.",
     "note": "Already deciphered at the time (clear copy, inv. 4080, scans 12-13; the cipher preserves 'geen' before 'mentie' on scan 14 left, which the clear copy accidentally dropped). The share counts only words that the other letters' values give.",
@@ -904,9 +904,9 @@
     "translation": "1750apr_translation.md",
     "language": "nl",
     "state": "decoded, not read",
-    "read_share": 0.836,
+    "read_share": 0.841,
     "cipher_words": 969,
-    "holes": 159,
+    "holes": 154,
     "cipher_markup": "⟦⟧",
     "summary": "Bestuzhev weeps while telling De Swart he will not start a war with Sweden and cannot get Empress Elizabeth to discuss business; he dismisses an alleged Panin ultimatum as 'gestonken en gelogen', while Sweden seeks Austrian mediation to disarm.",
     "note": "Already deciphered at the time (clear copy, inv. 4080, scans 37-39; the cipher recovers Bestuzhev's idiom 'gestonken en gelogen', misread as 'geStonden en gelogen' in the clear copy). The share counts only words that the other letters' values give.",
