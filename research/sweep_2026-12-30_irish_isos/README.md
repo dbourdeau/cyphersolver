@@ -1,13 +1,13 @@
 # Irish Script on Screen sweep, second pass (30 Dec 2026)
 
 Lane: cipher notes in medieval and early modern Irish manuscripts. `research/sweep_2026-12-27_north_east_codices` searched the catalogue of Irish Script on Screen (ISOS) but opened no page and read only the first 90
-of its 185 hits. This pass read all 185 and opened the pages worth seeing. Asked for by Daniel Bourdeau; done with Claude. **One cipher found and handed to a target, two unvetted leads, one short note read.**
+of its 185 hits. This pass read all 185 and opened the pages worth seeing. Asked for by Daniel Bourdeau; done with Claude. **One cipher found and handed to a target, two leads looked into (one held back, one probably not a cipher), one short note read.**
 
 ## Finds
 
 1. **Book of Fermoy (RIA 23 E 29), p. 55 col. 2**, four lines after a colophon of 1457: now `targets/bookoffermoy1457` (separate pull request), read in part. The page is 55; the earlier sweep's "p. 53 or near it" was wrong.
-2. **Trinity College Dublin MS 1435 (E.3.30), p. 273 foot**: one line of about 70 letters that does not read as words. Lead.
-3. **RIA D i 3, f. [1]v**: note with letter groups the cataloguer could not decipher. Weak lead: may be abbreviations.
+2. **Trinity College Dublin MS 1435 (E.3.30), p. 273 foot**: one line of about 70 letters that does not read as words. Held back after vetting (30 Dec 2026): dense abbreviation is at least as likely as cipher; needs a reader of early modern Irish hands.
+3. **RIA D i 3, f. [1]v**: note with letter groups the cataloguer could not decipher. Closed as probably not a cipher (30 Dec 2026): the main text on the same page also writes words as single letters between points.
 4. **UCD Franciscan MS A 15, p. 374 (old 274)**, read here: *Is é manm bhntdlng Mc [..]dlndlch*. With the printed consonant ogham table (bh = a, dl = o, ng = i; Vallancey 1782) = *Is é m'anm Antoi Mc [..]onoch*, "my name is
    Antoi(n) Mac [..]onoch". An owner's or scribe's name in a book of 1638-1746. The start of the surname is struck out. A key in print, so not a lead.
 

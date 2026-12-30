@@ -2,7 +2,7 @@
 
 Lane: printed editions of 14th- and early 15th-century diplomatic papers on archive.org, searched as text for mentions of cipher (Aragon, Avignon, the Schism and
 Constance, Venice, Florence, the German diets, archive journals). Asked for by Daniel Bourdeau; done with Claude. PARES was left out.
-**177 of 236 listed volumes had text and were searched. Three leads, four key leads, no ciphertext seen.** Nothing here is vetted.
+**177 of 236 listed volumes had text and were searched. Three leads, four key leads, no ciphertext seen.** Vetted 30 Dec 2026: lead 2 open; leads 1 and 3 held back.
 
 ## Route
 
@@ -18,6 +18,13 @@ unaufgelöst, notis arcanis; English and Irish catalogue words as well in the se
 2. **Sienese envoys, Aug-Nov 1433**, Siena, Concistoro letters: at least five originals "zum Teil chiffriert" (Deutsche Reichstagsakten XI, pp. 24-27, notes): two from Rome about 4 Aug, Cione di Battista
    Orlandi from Voghera on 8 and 15 Sept and from Milan on 8 Nov. The filed Sienese key DECODE R4746 carries the date 1433 (`research/siena2308/README.md`): the first key to try.
 3. **Gabriel Johannis de Leodio, prisoner at Bologna, to Gregory XII, 1413**, partly in secret writing (Finke, Acta Concilii Constanciensis IV, p. XXXVII). The letter may not survive.
+
+### Vetting, 30 Dec 2026
+
+- **Lead 2 (Siena 1433): open, needs scans from the archive.** Not on DECODE, not in Tomokiyo's list, no decipherment found. The August and September letters should be in Concistoro, Carteggio 1930 (Kovács cites that
+  volume for June to 28 Sept 1433); November probably in 1931. Proske's *Der Romzug Kaiser Sigismunds* could not be opened (amad.org: certificate error).
+- **Lead 3 (Bologna 1413): held back** until the archive confirms that the cipher text itself survives.
+- **Lead 1 (John XXII)**: in its own session.
 
 ## Key leads (`key_leads.json`)
 
