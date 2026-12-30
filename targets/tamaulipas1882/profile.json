@@ -335,7 +335,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-27",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -367,6 +367,12 @@
    "date": "2026-12-28",
    "kind": "verification",
    "what": "Issue #4505 and the reply in issue #4428, repeated by script: key A gives 48 of 53 numbers of the telegram of 29 July 1879, with 21 = g and 23 = f new; the 31 numbers of the first six words of the ministry's answer are all right.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Recount under issue #4889: persecucion and aquellos at the end of the telegram of 14 October 1882 stand in the clear copy at the same place; 31 -> 33 of 35 words, 29 by the key alone.",
    "result": "worked"
   }
  ],
@@ -415,10 +421,10 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.612; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.914 Key D only; the other keys have files of their own."
   },
-  "fraction_read": 0.977,
+  "fraction_read": 0.989,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 170 of 174 cipher words; 143 straight from the key, 27 with a slip from the clear copies, 4 not settled.",
+  "fraction_read_source": "decode.py --check: 172 of 174 cipher words; 143 straight from the key, 29 with a slip from the clear copies, 2 not settled.",
   "provenance": "contributed",
   "credits": [
    {
@@ -538,16 +544,17 @@
     "translation": "translation.md",
     "summary": "Rebels are at El Mesquite, twelve leagues from Camargo; Cuéllar sends a force of Rurales after them.",
     "cipher_words": 35,
-    "holes": 4,
-    "read_share": 0.886,
-    "note": "29 of 35 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 4 not settled.",
+    "holes": 2,
+    "read_share": 0.943,
+    "note": "29 of 35 cipher words straight from the key, 4 with a slip or a missing number from the clear copy, 2 not settled (fuerza, and persecucion the second time). Two holes in a text of 35 words: within the short-text floor.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4428 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-27",
      "note": "Read in Spanish: connected text, clear and cipher together. 29 of 35 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 4 not settled. Compared with the image in the review by an AI agent, with its clear copy: all 189 numbers agree. No person has checked it."
-    }
+    },
+    "floor_used": true
    },
    {
     "doc": "11689 p. 340",
@@ -645,9 +652,9 @@
   "notes": "No first reading is claimed: the telegrams were deciphered at the time.",
   "gaps": [
    {
-    "item": "persecucion, aquellos (twice) and fuerza, 14 October 1882",
+    "item": "fuerza, and persecucion the second time, 14 October 1882",
     "blocker": "no-key-material",
-    "detail": "46, 99 and 17 occur only here, and some letters have no number."
+    "detail": "46, 99 and 17 occur only here, and some letters have no number. The clear copy has another word for fuerza and gives the repeated end once."
    }
   ]
  }
