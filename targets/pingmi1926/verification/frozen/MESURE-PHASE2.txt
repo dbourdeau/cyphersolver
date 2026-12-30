@@ -1,0 +1,111 @@
+== lectures (corps prive)
+0568-014 cases communes 164 non communes 0 | groupes identiques et complets 90 | desaccord de chiffre 6 | meme caractere 162 | retenues 88 | hors code public []
+0568-028 cases communes 240 non communes 0 | groupes identiques et complets 222 | desaccord de chiffre 7 | meme caractere 237 | retenues 219 | hors code public ['陝']
+0568-032 cases communes 168 non communes 0 | groupes identiques et complets 132 | desaccord de chiffre 8 | meme caractere 160 | retenues 129 | hors code public []
+0568-040 cases communes 139 non communes 8 | groupes identiques et complets 134 | desaccord de chiffre 1 | meme caractere 136 | retenues 131 | hors code public ['欵']
+0568-047 cases communes 235 non communes 8 | groupes identiques et complets 213 | desaccord de chiffre 2 | meme caractere 234 | retenues 212 | hors code public []
+0569-005 cases communes 319 non communes 0 | groupes identiques et complets 240 | desaccord de chiffre 3 | meme caractere 313 | retenues 235 | hors code public ['衛']
+0634-012 cases communes 29 non communes 0 | groupes identiques et complets 29 | desaccord de chiffre 0 | meme caractere 29 | retenues 29 | hors code public []
+0614-012 cases communes 240 non communes 0 | groupes identiques et complets 184 | desaccord de chiffre 26 | meme caractere 236 | retenues 181 | hors code public []
+0614-043 cases communes 243 non communes 8 | groupes identiques et complets 193 | desaccord de chiffre 14 | meme caractere 238 | retenues 190 | hors code public []
+0568-019 cases communes 181 non communes 0 | groupes identiques et complets 156 | desaccord de chiffre 2 | meme caractere 179 | retenues 154 | hors code public ['蘊']
+0615-002 cases communes 81 non communes 2 | groupes identiques et complets 81 | desaccord de chiffre 0 | meme caractere 79 | retenues 79 | hors code public ['粵']
+== M3 REGLE FIGEE sur les deux telegrammes a l'ecart : 222/229 = 0.969 ; temoins mediane 0.009 max 0.026 ; PASSE
+   0568-019 147 / 153 = 0.961
+   0615-002 75 / 76 = 0.987
+   ecart 0568-019 (2, 7, 2) 皖 lu 5882 regle ['5682'] caractere de lu 碩
+   ecart 0568-019 (2, 10, 5) 總 lu 6569 regle ['6589'] caractere de lu 織
+   ecart 0568-019 (2, 12, 6) 遂 lu 8491 regle ['8497'] caractere de lu 逼
+   ecart 0568-019 (3, 2, 8) 初 lu 1528 regle ['1526'] caractere de lu 删
+   ecart 0568-019 (3, 9, 8) 回 lu 1244 regle ['2144'] caractere de lu 你
+   ecart 0568-019 (3, 10, 6) 回 lu 1244 regle ['2144'] caractere de lu 你
+   ecart 0615-002 (2, 7, 1) 蓋 lu 5621 regle ['7291'] caractere de lu 葢
+== table des neuf : 537 groupes ; conflits {'8382': {'軍': 37, '民': 1}, '1471': {'其': 7, '共': 1}, '1499': {'八': 1, '於': 1}, '1472': {'公': 1, '功': 1}, '1772': {'叩': 2, '印': 2}, '3611': {'攻': 10, '改': 1}, '2191': {'圖': 1, '圍': 2}, '1576': {'則': 5, '前': 1}, '1193': {'事': 10, '之': 1}, '4584': {'治': 7, '怡': 1}, '8163': {'資': 1, '責': 1}, '9382': {'軍': 2, '餘': 1}, '1732': {'同': 4, '向': 1}, '9563': {'曹': 3, '魯': 2}, '4813': {'梁': 1, '灤': 3}, '4922': {'與': 1, '無': 2}, '1199': {'於': 13, '毫': 1}, '6781': {'言': 1, '聲': 2}}
+== M4 TABLE sur les telegrammes a l'ecart : 166/167 = 0.994 ; temoins max 0.036 ; PASSE [('9563', '魯', '曹')]
+   couverture de 0568-019 par la table des neuf : 113 / 154 = 0.734
+   couverture de 0615-002 par la table des neuf : 54 / 79 = 0.684
+== STABILITE (groupes communs, desaccords)
+   0568-014 0568-019 20 communs 0 desaccords 0.000 
+   0568-014 0568-028 29 communs 1 desaccords 0.034 [('1472', '公', '功')]
+   0568-014 0568-032 23 communs 1 desaccords 0.043 [('1499', '八', '於')]
+   0568-014 0568-040 18 communs 1 desaccords 0.056 [('1772', '叩', '印')]
+   0568-014 0568-047 28 communs 1 desaccords 0.036 [('1772', '叩', '印')]
+   0568-014 0569-005 23 communs 0 desaccords 0.000 
+   0568-014 0614-012 21 communs 0 desaccords 0.000 
+   0568-014 0614-043 25 communs 0 desaccords 0.000 
+   0568-014 0615-002 7 communs 0 desaccords 0.000 
+   0568-014 0634-012 5 communs 0 desaccords 0.000 
+   0568-019 0568-028 45 communs 0 desaccords 0.000 
+   0568-019 0568-032 34 communs 2 desaccords 0.059 [('9563', '魯', '曹'), ('4922', '無', '與')]
+   0568-019 0568-040 22 communs 0 desaccords 0.000 
+   0568-019 0568-047 44 communs 1 desaccords 0.023 [('4584', '治', '怡')]
+   0568-019 0569-005 42 communs 0 desaccords 0.000 
+   0568-019 0614-012 30 communs 0 desaccords 0.000 
+   0568-019 0614-043 26 communs 0 desaccords 0.000 
+   0568-019 0615-002 15 communs 0 desaccords 0.000 
+   0568-019 0634-012 8 communs 0 desaccords 0.000 
+   0568-028 0568-032 41 communs 0 desaccords 0.000 
+   0568-028 0568-040 34 communs 0 desaccords 0.000 
+   0568-028 0568-047 55 communs 2 desaccords 0.036 [('4584', '治', '怡'), ('2191', '圖', '圍')]
+   0568-028 0569-005 48 communs 2 desaccords 0.042 [('8163', '資', '責'), ('9382', '軍', '餘')]
+   0568-028 0614-012 27 communs 0 desaccords 0.000 
+   0568-028 0614-043 42 communs 1 desaccords 0.024 [('1732', '同', '向')]
+   0568-028 0615-002 25 communs 0 desaccords 0.000 
+   0568-028 0634-012 16 communs 0 desaccords 0.000 
+   0568-032 0568-040 24 communs 1 desaccords 0.042 [('4813', '梁', '灤')]
+   0568-032 0568-047 43 communs 2 desaccords 0.047 [('4922', '與', '無'), ('4813', '梁', '灤')]
+   0568-032 0569-005 23 communs 1 desaccords 0.043 [('4922', '與', '無')]
+   0568-032 0614-012 25 communs 0 desaccords 0.000 
+   0568-032 0614-043 26 communs 1 desaccords 0.038 [('9563', '曹', '魯')]
+   0568-032 0615-002 9 communs 0 desaccords 0.000 
+   0568-032 0634-012 9 communs 0 desaccords 0.000 
+   0568-040 0568-047 38 communs 0 desaccords 0.000 
+   0568-040 0569-005 25 communs 1 desaccords 0.040 [('1772', '印', '叩')]
+   0568-040 0614-012 22 communs 0 desaccords 0.000 
+   0568-040 0614-043 26 communs 0 desaccords 0.000 
+   0568-040 0615-002 9 communs 0 desaccords 0.000 
+   0568-040 0634-012 11 communs 0 desaccords 0.000 
+   0568-047 0569-005 40 communs 3 desaccords 0.075 [('1772', '印', '叩'), ('4584', '怡', '治'), ('9382', '軍', '餘')]
+   0568-047 0614-012 32 communs 0 desaccords 0.000 
+   0568-047 0614-043 39 communs 0 desaccords 0.000 
+   0568-047 0615-002 17 communs 0 desaccords 0.000 
+   0568-047 0634-012 13 communs 0 desaccords 0.000 
+   0569-005 0614-012 38 communs 0 desaccords 0.000 
+   0569-005 0614-043 37 communs 0 desaccords 0.000 
+   0569-005 0615-002 19 communs 0 desaccords 0.000 
+   0569-005 0634-012 13 communs 0 desaccords 0.000 
+   0614-012 0614-043 39 communs 2 desaccords 0.051 [('6781', '言', '聲'), ('1732', '同', '向')]
+   0614-012 0615-002 16 communs 0 desaccords 0.000 
+   0614-012 0634-012 13 communs 0 desaccords 0.000 
+   0614-043 0615-002 19 communs 0 desaccords 0.000 
+   0614-043 0634-012 11 communs 0 desaccords 0.000 
+   0615-002 0634-012 6 communs 0 desaccords 0.000 
+janvier-avril contre juillet-octobre : 158 groupes communs, 1 desaccords = 0.006 [('9563', {'魯': 1, '曹': 3}, {'魯': 2})]
+taux maximal sur une paire d au moins 10 communs : 0.075 -> CLE STABLE
+== PERMUTATIONS apprises (majorite), separement
+   sur les neuf de la table
+      millier du groupe <- page//9 : 0->1(353/357) 1->2(203/207) 2->3(206/213) 3->4(108/110) 4->5(124/128) 5->6(69/69) 6->7(75/77) 7->8(171/175) 8->9(43/43)
+      centaine <- page%9 : 0->1(231/234) 1->2(111/114) 2->3(139/143) 3->4(137/143) 4->5(125/127) 5->6(142/146) 6->7(197/199) 7->8(132/137) 8->9(135/136)
+      dizaine <- colonne : 0->0(177/182) 1->8(140/141) 2->6(111/114) 3->4(98/102) 4->2(152/157) 5->9(154/157) 6->7(141/145) 7->5(163/170) 8->3(93/96) 9->1(111/115)
+      unite <- ligne : 0->2(197/205) 1->4(120/125) 2->6(88/97) 3->8(134/138) 4->0(122/125) 5->1(126/128) 6->3(148/156) 7->5(131/135) 8->7(134/137) 9->9(128/133)
+      occurrences 1379
+   sur les deux a l ecart
+      millier du groupe <- page//9 : 0->1(62/62) 1->2(35/37) 2->3(32/32) 3->4(20/20) 4->5(17/17) 5->6(7/7) 6->7(14/15) 7->8(28/28) 8->9(9/9)
+      centaine <- page%9 : 0->1(32/34) 1->2(15/16) 2->3(28/28) 3->4(20/20) 4->5(27/27) 5->6(28/29) 6->7(29/29) 7->8(22/22) 8->9(22/22)
+      dizaine <- colonne : 0->0(19/19) 1->8(26/27) 2->6(19/19) 3->4(24/24) 4->2(24/24) 5->9(26/27) 6->7(26/26) 7->5(27/27) 8->3(16/16) 9->1(18/18)
+      unite <- ligne : 0->2(27/27) 1->4(17/17) 2->6(17/18) 3->8(33/33) 4->0(19/19) 5->1(24/24) 6->3(36/36) 7->5(21/21) 8->7(13/14) 9->9(18/18)
+      occurrences 227
+   regle figee :  ('123456789', '123456789', '0864297531', '2468013579')
+== regle figee sur les huit nouveaux de la table (non independant de rien, simple constat)
+   0568-014 85 / 88 = 0.966
+   0568-028 211 / 218 = 0.968
+   0568-032 109 / 129 = 0.845
+   0568-040 124 / 130 = 0.954
+   0568-047 197 / 212 = 0.929
+   0569-005 220 / 234 = 0.940
+   0634-012 29 / 29 = 1.000
+   0614-012 166 / 181 = 0.917
+   0614-043 181 / 190 = 0.953
+== CIBLE 0566-005
+   couverture par la table des neuf ( 537 groupes ) : 39 / 105 = 0.371 ; distincts 36
+   couverture par la table des onze ( 590 groupes ) : 40 / 105 = 0.381 ; distincts 37
