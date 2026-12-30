@@ -43,11 +43,11 @@ for t,x in R:
     x=re.sub(r'(^|(?<![apm])\. |\? )([a-z])',lambda m:m[1]+m[2].upper(),x)
     if x[-1] not in '.?': x+='.'
     h=HEAD[t]; c=CNT[t]; inf=''
-    if t in OPEN:               # John, Judah = Washington, inferred from its place: a hole
-        assert x.startswith('Washington, ') and c['read_inferred']=='1'
+    if t in OPEN and c['read_inferred']=='1':   # John = Washington, inferred from its place: a hole (Judah is proved, issue #5342)
+        assert x.startswith('Washington, ')
         x='[Washington]'+x[len('Washington'):]; inf=', inferred and counted as a hole 1'
     out['19nov1863' if t in OPEN else 'read']+=[f'## {t}. {TO.get(t,"Dana to Grant")}, {WHEN[t]} (ledger {h[0]}; code words {c["cipher_words"]}, without a value {c["holes"]}{inf}; print: {PRINT[t]["print"]})','',x,'']
-NOTE={'19nov1863':'The code book of D01-D03 has not been found. The values of their code words come from clear texts of the same telegrams: the Official Records and, for D03, Stanton\'s own draft. "[Washington]" at the head of each is inferred from its place in the heading and counted as a hole: 19 of 22 code words read.\n\n'}
+NOTE={'19nov1863':'The code book of D01-D03 has not been found. The values of their code words come from clear texts of the same telegrams: the Official Records and, for D03, Stanton\'s own draft. "[Washington]" (John) at the head of D01 and D03 is inferred from its place in the heading and counted as a hole: 20 of 22 code words read. Judah = Washington, at the head of D02, is proved by a draft of 1864 (issue #5342).\n\n'}
 for k,v in out.items():
     open(f'reading/telegrams_{k}.md','w').write('# The coded telegrams of the "Dana" ledger (mssEC 35)\n\n'+NOTE.get(k,'')+'\n'.join(v))
     for src,dst,pat,g in (('work/coded_telegrams.txt','transcription',r'(?m)^(?=#T )',3),('work/reading.txt','decode',r'(?m)^(?=== D)',3)):

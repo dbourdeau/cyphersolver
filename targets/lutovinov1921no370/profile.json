@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "lutovinov1921no370",
+ "title": "Lutovinov to Chicherin, no. 370, 13 May 1921 (SWET, catalogue 6539)",
+ "documents": [
+  {
+   "id": "6539",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH, Warsaw, I.301.8.660, part 5, PDF pp. 12-13",
+   "date": "13 May 1921",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "Berlin (Yuri Lutovinov) to Moscow (Georgy Chicherin)",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 190,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=12",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor with an AI tool (issue #5206). The review did not see the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "transposition"
+  ],
+  "summary": "SWET: pairs 00-99 for letters, syllables and stops (table of targets/swet1921), then a transposition by 23 columns, order 015, with indicator groups and a counter after every 25 groups.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "targets/swet1921/key.tsv, unchanged"
+ },
+ "conditions": {
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30",
+  "prior_solution": {
+   "exists": "no",
+   "where": "Not in targets/swet1921, its text index, the catalogue or the open pull requests (review, 30 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Vincent Johansson directed the work. No person is recorded as having checked the reading.",
+  "models": [
+   "Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "190 groups copied from the scans and looked at again at six times the size.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "SWET table of targets/swet1921 and order 015 applied without a change; 182 body groups received, three more missing between the counters 00075 and 00100; 901 figures. Both indicators give 901 and order 015. One figure too many stands at place 802 of the grid (in the group 71449); without it the last 49 pairs come out right.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Review: 1,000 random column orders and 1,000 random tables, scored with a letter model from other Russian texts of the repository: the real key scores -2.53, the best random order -3.05 (z 13.6), the best random table -2.97 (z 7.4).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "The review wrote the decoding again: every pair as in the issue.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "key_file": "key.json",
+  "method": "read with known key",
+  "method_basis": "Table of targets/swet1921 and order 015, both known from other radiograms.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "Transcription, framing, reading and translation, with Google Gemini; MIT licence.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5206"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-14",
+    "note": "The Russian SWET table (PR #2420) and order 015."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12",
+    "note": "Catalogue entry 6539."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "pass",
+   "notes": "1,000 random column orders and 1,000 random tables, scored with a letter model from other Russian texts of the repository: the real key scores -2.53, the best random order -3.05 (z 13.6), the best random table -2.97 (z 7.4)."
+  },
+  "texts": [
+   {
+    "doc": "6539",
+    "label": "Lutovinov to Chicherin, no. 370, 13 May 1921 (SWET, catalogue 6539)",
+    "language": "ru",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "state": "read in part",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 106,
+    "holes": 41,
+    "read_share": 0.613208,
+    "summary": "Lutovinov reports that the British envoy in Warsaw, Max Muller, spoke sharply to the Polish deputy foreign minister Piltz about the rising in Upper Silesia, and that London presses France to stop supporting the Polish claims.",
+    "note": "Counted on reading.md: a word with any bracketed letter or an unread stretch is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5206 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A connected report on known people and events; 65 of 106 words exact, most of the others wrong in one letter."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "41 words with a wrong or missing figure",
+    "blocker": "illegible",
+    "detail": "The figures stand so on the only copy known."
+   }
+  ],
+  "fraction_read": 0.613208,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "65 of 106 cipher words in reading.md come out exactly (review count, 30 Dec 2026)."
+ }
+}

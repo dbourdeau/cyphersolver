@@ -2,6 +2,8 @@
 
 Marks: plain = given by the key (dictionary entry counted on the page, sheet 685, the letter and number tables, or a value that passed a frozen test); word* = value rests on context; [?] = one group not read; [NN] = unread entry NN of the numbered list of names; [word] = supplied or corrected by us, never counted; CAPITALS = spelled in the letter tables or sent in clear.
 
+° = name from the printed list of the time (AHE legajo 271-03, images 281-282), filled in on 30 December 2026 where a number in [ ] stood before; see vandergalien_2026-12/. The notes after a telegram are older and may still call that number unread. Values with * for list names and for the second letter alphabet are confirmed by the same sheets.
+
 ## T054 · 1937-04-01 · from Departamento Industria (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, Bilbao Presidencia ORD 2, 163/158 words, ETAT; handed in 1 Apr 1937, 00:40 -->
 
@@ -42,12 +44,12 @@ Cuide de conseguir, influyendo medios políticos Gobierno, que barcos ingleses e
 
 Para Embajador. Cuide de conseguir, influyendo medios política Gobierno, que barcos ingleses escolten buques nuestros conduciendo* población civil si fuera necesario por precipitarse acontecimientos, o porque tardarán [en] ponerse [a] nuestro servicio buque o buques ingleses que solicitan anterior telegrama. Motivos humanos entiendo serán suficientes para conseguir permiso escolta Gobierno inglés. Presidente
 
-## T062 · 1937-04-30 · from [37] Presidente (signature) · to EUZKADI LONDRES; inside "Para [11] y Embajador"
+## T062 · 1937-04-30 · from [37] Presidente (signature) · to EUZKADI LONDRES; inside "Para Delegación de Euzkadi en Londres° y Embajador"
 <!-- Cable and Wireless form, Central Station; Bilbao Presidencia ORD 250, 121 words, ETAT; handed in 30 Apr 1937, 22:10; received 11.30 [p.m.]; number 4730 -->
 
-Para [11] y Embajador. Ha llegado señor[a] MANNING representando proyecto traslado cuatro mil niños. Gobierno agradece profundamente. Ruégole apoye contenido telegrama envía señor[a] MANN[?]G, objeto facilitar transporte, consiguiendo rápidamente fletamento barco inglés capaz albergar dichos cuatro mil niños, mas personas adultas suficientes para su cuidado. Mismo tiempo ruégole active urgencia sumamente campaña pro evacuación mujeres, niños menores, contestándome marcha gestiones que deben ser realizadas máxima brevedad. Interese asimismo [10] [12] prosigan idénticas gestiones conseguir evacuación máximo número posible población civil. Presidente
+Para Delegación de Euzkadi en Londres° y Embajador. Ha llegado señor[a] MANNING representando proyecto traslado cuatro mil niños. Gobierno agradece profundamente. Ruégole apoye contenido telegrama envía señor[a] MANN[?]G, objeto facilitar transporte, consiguiendo rápidamente fletamento barco inglés capaz albergar dichos cuatro mil niños, mas personas adultas suficientes para su cuidado. Mismo tiempo ruégole active urgencia sumamente campaña pro evacuación mujeres, niños menores, contestándome marcha gestiones que deben ser realizadas máxima brevedad. Interese asimismo Delegación de Euzkadi en París° Embajada de España en París° prosigan idénticas gestiones conseguir evacuación máximo número posible población civil. Presidente
 
-## T063 · undated (between 1937-04-30 and 1937-05-05, by file order) · from Marino (signature; Marino de Gamboa is likely, not shown) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao; inside "Para [21]"
+## T063 · undated (between 1937-04-30 and 1937-05-05, by file order) · from Marino (signature; Marino de Gamboa is likely, not shown) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao; inside "Para Jacinto°"
 <!-- typed sheet (outgoing copy), no date, no hour -->
 
-Para [21]. Risco me familia [?] sometida vigilancia humillación por parte policía. Estimo tal medida injusticia y vejación para quien[es] [?] todo momento dedicaron devoción a la patria, realizando este [?] muy reciente[mente] con motivo Banco Bilbao proposiciones «chantagistas» enemigas que implicaban una fortuna, sin más pensamiento que seguir sirviendo Euzkadi. Deber elemental justicia incita me poner en su conocimiento. Marino
+Para Jacinto°. Risco me familia [?] sometida vigilancia humillación por parte policía. Estimo tal medida injusticia y vejación para quien[es] [?] todo momento dedicaron devoción a la patria, realizando este [?] muy reciente[mente] con motivo Banco Bilbao proposiciones «chantagistas» enemigas que implicaban una fortuna, sin más pensamiento que seguir sirviendo Euzkadi. Deber elemental justicia incita me poner en su conocimiento. Marino

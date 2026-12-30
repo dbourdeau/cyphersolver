@@ -209,6 +209,15 @@
    "kind": "control",
    "what": "An original key sheet (AGR Brussels, SEG 2560; private images) transcribed twice by AI agents for Brice Dudout and compared with the tables: 116 of 132 shared signs of key.tsv agree, 127 without spelling; 138 of 166 and 153 of 166 for key_extended.tsv (PR #5008). The letters keep 5 = t and s = n against the sheet as read. No table changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after Daniel Bourdeau's rule in #4889: a word that a clear copy of the same message gives counts as read. Rebuilt table 942 of 1,006 words, with the original key sheet 943 (86 = auiso), with the office inserts 995. Criterion and holes hashed before the decisions, not blind. dudout/count-3012.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -235,7 +244,7 @@
     "state": "read in part",
     "language": "Spanish",
     "summary": "Subject from the period decipherment. The Duke of Mantua and communications with Count della Torre.",
-    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert.",
+    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert. 448 of 452: 425 by the key alone, 23 by the office insert of the same letter (dudout/count-3012). No person has checked it.",
     "reading": "texts/1680-04-27/reading.txt",
     "translation": "texts/1680-04-27/translation.txt",
     "reading_review": {
@@ -246,8 +255,8 @@
      "note": "Read in full beside the office insert: connected Spanish, 425 of 452 words by extended.py; the bracketed words come from the insert or are open. English follows. Images not opened."
     },
     "cipher_words": 452,
-    "holes": 27,
-    "read_share": 0.94
+    "holes": 4,
+    "read_share": 0.991
    },
    {
     "doc": "1680-08-10",
@@ -258,7 +267,7 @@
     "state": "read in part",
     "language": "Spanish",
     "summary": "Subject from the period decipherment. Empress Leonor, the Duke of Mantua and a postscript on affairs at court.",
-    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert.",
+    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert. 242 of 246: 236 by the key alone, 6 by the office insert of the same letter (dudout/count-3012). No person has checked it.",
     "reading": "texts/1680-08-10/reading.txt",
     "translation": "texts/1680-08-10/translation.txt",
     "reading_review": {
@@ -269,8 +278,8 @@
      "note": "Read in full: connected Spanish, letter and postscript, 236 of 246 words by extended.py. English follows. Images not opened."
     },
     "cipher_words": 246,
-    "holes": 10,
-    "read_share": 0.959
+    "holes": 4,
+    "read_share": 0.984
    },
    {
     "doc": "1681-08-10",
@@ -291,9 +300,9 @@
     },
     "state": "read in part",
     "cipher_words": 308,
-    "holes": 27,
-    "read_share": 0.912,
-    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert."
+    "holes": 3,
+    "read_share": 0.99,
+    "note": "Square brackets in the reading mark letters the table does not give; most come from the office insert. 305 of 308: 282 by the key alone (281 by the rebuilt table, 1 by the original key sheet), 23 by the office insert of the same letter (dudout/count-3012). No person has checked it."
    }
   ],
   "key_file": "key_extended.tsv",

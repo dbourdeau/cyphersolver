@@ -1,0 +1,31 @@
+# Recount of lacroix1607 (BnF Francais 16913, 6 May 1607 cipher ending, catalogue 2916) under PR #4889 / #4993.
+# Contemporary clear leaf on disk: verification_kubafracek/slip_f62.txt (BnF Francais 16913 f. 62, Gallica views 486r and 485v,
+# found and transcribed by Jakub Frackiewicz / KubaFracek in PRs #3440 and #3519).
+# Key alone (clerk's interlinear glosses on 11 May, 13 May and 7 June): 150 of 170 cipher groups (88.2%, 20 open).
+# With f. 62 (reviewed): 164 of 170 cipher groups (96.5%, 6 open): +12 leaf groups without gloss conflicts plus +2 one-letter
+# cipher slips (M04.04 siy->six, M11.06 semps->temps; 162 of 170 = 95.3% if those two slips are excluded).
+# Withheld (6 open): B07.13 (6dd glossed de/qui) and M03.09 (19 glossed le roi d'Espagne) conflict with glosses.tsv;
+# B04.03 (ncy vs elles(?)), B04.10 (main+15 vs amoindrist), M02.08 (iuprs vs fort), and M03.11 (line-end marks absent from slip).
+# Scan status: the f. 62 leaf scans (Gallica views 486/485) were NOT checked on the scan for this recount.
+# Checked by recount.py --check.
+place	cipher_word	key_output	clear_word	source_line	context	decision	reason
+4 (B02.05)	{mais} [Rdot]	{Rdot}	Mais	verification_kubafracek/slip_f62.txt:3	Le Comte de fuentes ne desarme point Mais	counted	exact match on f. 62 R1; Rdot unvalued in glosses (not checked on scan)
+10 (B02.11)	{naissent} [N Y Iplus E 15]	nais{15}	naissent	verification_kubafracek/slip_f62.txt:4	de forces dela naissent divers discours	counted	exact match on f. 62 R2; sign 15 unvalued in glosses (not checked on scan)
+12 (B03.02)	{discours} [TallS I E tt= k Cplus FF Eplus]	{TallS}is{tt=}{k}urs	discours	verification_kubafracek/slip_f62.txt:4	naissent divers discours qui +	counted	exact match on f. 62 R2; TallS, tt=, k unvalued in glosses (not checked on scan)
+19 (B04.02)	{mais} [Rdot]	{Rdot}	Mais	verification_kubafracek/slip_f62.txt:5	dessain de Geneve Mais elles(?) ne bougent	counted	exact match on f. 62 R3; Rdot unvalued in glosses (not checked on scan)
+20 (B04.03)	[...] [N K A]	ncy	elles(?)	verification_kubafracek/slip_f62.txt:5	Mais elles(?) ne bougent	open	withheld: marked uncertain (?) on f. 62 R3 and conflicts with key output ncy
+27 (B04.10)	[...] [LL Y Iplus N 15]	main{15}	amoindrist	verification_kubafracek/slip_f62.txt:6	point / <Ce> qui amoindrist les p[ar]tisans	open	withheld: f. 62 R4 paraphrases a + main{15} as amoindrist
+52 (B07.06)	{ha} [Oplus Y]	{Oplus}a	a	verification_kubafracek/slip_f62.txt:9	a la diette qu'on a volonte de faire	counted	spelling variant a for ha on f. 62 R7; Oplus unvalued in glosses (not checked on scan)
+58 (B07.12)	{opinion} [@ocara]	{@ocara}	opinion	verification_kubafracek/slip_f62.txt:10	avec quelque opinion que ce sera	counted	exact match on f. 62 R8; jargon @ocara unvalued in glosses (not checked on scan)
+59 (B07.13)	{que} [6dd]	de	que	verification_kubafracek/slip_f62.txt:10	avec quelque opinion que ce sera	open	withheld: 6dd glossed de five times on 11 May and qui on 13 May (conflicts with glosses.tsv)
+64 (B08.04)	{frere} [@fasara]	{@fasara}	frere	verification_kubafracek/slip_f62.txt:11	Leopold frere de la Royne d'espagne	counted	exact match on f. 62 R9; jargon @fasara unvalued in glosses (not checked on scan)
+68 (B09.05)	{c’est} [2dd]	{2dd}	c'est	verification_kubafracek/slip_f62.txt:12	plus d'aparance q[ue] c'est car(?) -	counted	exact match on f. 62 R10; 2dd unvalued in glosses (not checked on scan)
+80 (B10.07)	{advis} [@anauu]	{@anauu}	advis	verification_kubafracek/slip_f62.txt:14	de ce coste la advis de ce qu'il aura	counted	exact match on f. 62 R12; jargon @anauu unvalued in glosses (not checked on scan)
+93 (M01.03)	{dehors} [6dd O Gqbar Eplus]	deh{Gqbar}s	dehors	verification_kubafracek/slip_f62.txt:17	au dehors de l'estat de Millan	counted	exact match on f. 62 R15; Gqbar unvalued in glosses (not checked on scan)
+102 (M02.03)	{car} [26]	{26}	Car	verification_kubafracek/slip_f62.txt:18	au dedans Car le pais en est fort charge	counted	exact match on f. 62 R16; 26 unvalued in glosses (not checked on scan)
+107 (M02.08)	[...] [Iplus C H F E]	iuprs	fort	verification_kubafracek/slip_f62.txt:18	Car le pais en est fort charge	open	withheld: 5 valued signs spell iuprs, conflicting with 4-letter fort on f. 62 R16
+120 (M03.09)	{tient} [19]	le roi d'Espagne	tient	verification_kubafracek/slip_f62.txt:20	estre rompuz on tient la despence estre	open	withheld: 19 glossed le roi d'Espagne on 11 May (glosses.tsv 531.17; conflicts with glosses)
+122 (M03.11)	[...] [?wordLo? Lam]	{?wordLo?}b	-	verification_kubafracek/slip_f62.txt:20	on tient la despence estre	open	withheld: unread line-end marks absent from f. 62 R18
+126 (M04.04)	[...] [BigE Iplus A]	siy	six	verification_kubafracek/slip_f62.txt:21	de six mil escus par jour	counted	1-letter cipher slip (siy for six) at exact slot on f. 62 V1 (not checked on scan; 162/170 if excluded)
+162 (M11.01)	{c’est} [2dd]	{2dd}	c'est	verification_kubafracek/slip_f62.txt:31	c'est estat po[ur] en mesme temps	counted	exact match on f. 62 V11; 2dd unvalued in glosses (not checked on scan)
+167 (M11.06)	[...] [BigE R LLx H Eplus]	semps	temps	verification_kubafracek/slip_f62.txt:31	po[ur] en mesme temps fa[ire]	counted	1-letter cipher slip (semps for temps) at exact slot on f. 62 V11 (not checked on scan; 162/170 if excluded)

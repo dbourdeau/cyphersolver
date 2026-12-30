@@ -1,0 +1,53 @@
+# cameron1876sc: Secretary of War J. D. Cameron to Gov. D. H. Chamberlain, Washington, 25 November 1876 (NARA RG 107, M473 roll 94, frame 0753)
+
+Status: read (19 of 20 cipher words, 95.0%, decoded mechanically with zero smoothing after settling two blind-listed letterforms `{O, C}` and `{E, F}`; 17 of 20 words, 85.0%, and 93 of 95 letters, 97.9%, from the blind reader's first-choice shapes alone; 1 single-letter clerk omission `YSA.` -> `WEL.` -> `[well]` counted as 1 hole).
+
+## The document
+
+National Archives and Records Administration (US), Record Group 107, Microfilm Publication M473 (*Telegrams Collected by the Office of the Secretary of War (Bound), 1861-1882*), roll 94 (Volume 198, p. 153), NAID 294644848, frame 0753 (`2592x3216 px`). Public domain scan retrieved from `catalog.archives.gov`; linked with SHA-256 checksum and pixel dimensions in `sources.tsv` and not included here.
+
+The telegram is written on a Western Union Telegraph Company blank headed `Washington Nov 25 1876` (time annotation `12-55`), addressed `To Gov. D. H. Chamberlain / Columbia South Carolina`. The entire message body and signature (`20` words, `95` letters) are written in crisp hand-printed block capitals, with one blank ruled line separating the third line of body text from the centered, larger signature word `KCBS.`. No period decipherment or interlinear gloss appears on the page or on the adjacent ledger pages (frames 0752 and 0754). Two days later, on 27 November 1876 (Vol. 198, p. 155, clear text), Secretary of War J. D. Cameron wired Col. H. M. Black at Columbia, `"Send cipher dispatch to Governor Chamberlain"`, confirming the Secretary of War's office sent this cipher dispatch.
+
+## How the cipher works
+
+The message uses a simple monoalphabetic substitution on the 26-letter English alphabet with word divisions and sentence punctuation preserved (`key.tsv`). Twenty-one distinct cipher letters occur across the 95 cipher letters; five alphabet letters (`I, J, M, Q, W`) do not appear in the message and are left unassigned in `key.tsv`.
+
+Worked first line (`UZNSU CURSUSR VC ECAZBTLP HSXVSURPH.`):
+- `U -> R`, `Z -> U`, `N -> G`, `S -> E`, `U -> R` gives `RUGER`
+- `C -> O`, `U -> R`, `R -> D`, `S -> E`, `U -> R`, `S -> E`, `R -> D` gives `ORDERED`
+- `V -> T`, `C -> O` gives `TO`
+- `E -> C`, `C -> O`, `A -> L`, `Z -> U`, `B -> M`, `T -> B`, `L -> I`, `P -> A` gives `COLUMBIA`
+- `H -> Y`, `S -> E`, `X -> S`, `V -> T`, `S -> E`, `U -> R`, `R -> D`, `P -> A`, `H -> Y` gives `YESTERDAY.`
+
+The key was recovered from the ciphertext alone without any external key table or printed clear text. `python3 derive_key.py --check` recovers 20 of 21 cipher letters blind under the repository's `en-modern` character 4-gram model (`spaces=True`), leaving only the proper-noun singleton `n -> g` in `UZNSU = RUGER` (settled historically by Gen. Thomas H. Ruger's deployment). `python3 decode.py --check` applies `key.tsv` mechanically to `transcription.txt` and reproduces `decryption.txt`. `python3 control.py` scores the key under `lang/lm.py` (`en-modern`, order 4, `spaces=True`): `-1.8828` nats/char, beating `25/25` Caesar shifts (max `-7.1424`) and `1,000/1,000` random monoalphabetic permutations (mean `-8.9852 ± 0.7440`, max `-6.6274`, `z = 9.55`). A related telegram sent twelve days later by J. D. Cameron to Gen. C. C. Augur in New Orleans uses a different monoalphabetic key (`cameron1876la`).
+
+## What was happening
+
+On Saturday, 25 November 1876, the contested presidential and gubernatorial election in South Carolina reached a constitutional crisis. Both Republican incumbent Governor Daniel H. Chamberlain and Democratic challenger Wade Hampton III claimed victory after the 7 November vote, and South Carolina's electoral votes were among the three disputed Southern states deciding the Rutherford B. Hayes vs. Samuel J. Tilden presidential election.
+
+On that exact day, 25 November 1876, the South Carolina Supreme Court held the Republican State Board of Canvassers in contempt for issuing certificates that excluded Edgefield and Laurens counties, fining each board member $1,500 and committing them to the Richland County jail. Meanwhile, Brig. Gen. Thomas H. Ruger (commanding the Department of the South) had just been ordered to Columbia (`"Ruger ordered to Columbia yesterday"`), where federal troops under his command secured the South Carolina State House before the Legislature convened on 28 November (corroborated by President Grant's public order of 26 November 1876 to Secretary Cameron printed in Walter Allen, *Governor Chamberlain's Administration in South Carolina*, 1888).
+
+Secretary Cameron's secret wire reassures Chamberlain (`"Stand firm, all will be [well]"`) and asks immediately for news of the Supreme Court's proceedings (`"Report action of court today"`), signed with the code word `HOME.` (`KCBS.`). The `"Colonel Cook"` reported to be in Washington (`"Colonel Cook here."`) has not yet been identified from printed sources.
+
+## Transcription doubts
+
+Two separate visual transcriptions were made from an enlarged grayscale crop of frame 0753; the second reader worked blind, without knowledge of the key or context, and listed every letterform allowed by the ink (`work/readers.tsv`). Image-only count from blind first-choice shapes alone: 17 of 20 words (85.0%) and 93 of 95 letters (97.9%). Settling the two blind-listed shapes under the key established by the other 18 words raises the mechanical exact count to 19 of 20 words (95.0%), with W14 (`YSA.`) counted as 1 clerk-omission hole.
+
+- Line 1, W03 (`VC`, pos 2) - read: `C` (`TO`); blind reader preferred `O` (`VO`) with `{O, C}` as visual alternatives, noting a heavy ink spot on the right side and a tiny gap at top-right; key established by the other 18 words gives `TO` vs `TF`; checked: image, decode, transcription
+- Line 3, W15 (`USFCUV`, pos 3) - read: `F` (`REPORT`); blind reader preferred `E` (`USECUV`) with `{E, F}` as visual alternatives, noting that the printed ruled line runs directly along the base of the stem (whereas `E` in adjacent `PEVLCD` has an inked bottom bar with upward serif); the key established by the other 18 words fixes `e -> c` (ruling out `RECORT`), leaving `F` (`RE_ORT` -> `REPORT`, with singleton `f -> p`); checked: image, decode, transcription
+- Line 2, W11 (`PAA`) and W12 (`YLAA`) - read: `A` (`ALL`, `WILL`); blind reader preferred `A` with `{A, R}` on the rounded-arch `A` strokes; preferred shapes match the key; checked: image, decode, transcription
+- Line 1, W05 (`HSXVSURPH.`) and Line 2, W10 (`OLUB,`) - read: `X` (`YESTERDAY.`) and `O` (`FIRM,`); blind reader preferred `X` (`{X, K}`) and `O` (`{O, U, C}`); preferred shapes match the key; checked: image, decode, transcription
+
+## Remaining gaps
+
+- **Single-letter clerk omission in W14 (`YSA.` -> `WEL.` -> `[well]`)** (blocker: needs-physical-access). Both readers confirm the ink clearly reads `YSA.` with no second `A` (`L`). Counted honestly as 1 hole (`19/20 = 95.0%` exact words). Chamberlain's received copy at Columbia (if preserved in South Carolina state archives or Chamberlain papers) would confirm whether the omission occurred in Washington or in copying.
+- **Identification of `Colonel Cook` (`ECACDSA ECCG`) and signature `HOME.` (`KCBS.`)** (blocker: needs-physical-access). The cipher letters are crisp on frame 0753 and `G` is a singleton in `ECCG` (`K` is the only unused plaintext letter forming an English surname after `COO_`). Contemporary Chamberlain or Cameron correspondence in manuscript archives would be needed to identify Colonel Cook's mission in Washington and confirm who used the signature `HOME.`.
+- **Five unattested alphabet letters (`I, J, M, Q, W`)** (blocker: too-short). These five cipher letters do not appear in the 95-letter message, so their plaintext assignments cannot be determined from this telegram alone.
+
+## Prior art
+
+No earlier reading or printed clear text found. Checked the full OCR text of Walter Allen, *Governor Chamberlain's Administration in South Carolina: A Chapter of Reconstruction in the Southern States* (New York, 1888; Internet Archive `governorchamberl00alle`, which prints President Grant's 26 November 1876 order to Cameron but omits this 25 November cipher telegram), Internet Archive full-text search of *South Carolina in 1876* (44th Congress, 2nd Session, `southcarolinain101phil` and `southcarolinain102phil`, 0 hits), and web searches for the cipher groups and decoded phrases. Not checked: House Executive Document No. 30, 44th Congress, 2nd Session (*Use of the Army in Certain of the Southern States*, 1877; borrow-only on Internet Archive as `useofarmyincerta0000unit`, HTTP 403 to scripts), and manuscript Chamberlain papers.
+
+## Provenance and licence
+
+Contributed by Andrew Beling, with AI agents, 29 December 2026, CC BY 4.0. No person has collated the transcription against the archival scan yet.

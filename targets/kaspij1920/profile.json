@@ -31,7 +31,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=57",
         "image_quality": "fair",
-        "notes": "All 100 fields on p. 57. The two parts total 286 against 284 stated. Two typed dots and one faint digit left open."
+        "notes": "All 100 fields on p. 57. The two parts total 286 against 284 stated. Two typed dots left open; faint second digit of field 38 resolved as 9 (29939), corroborated by 61-II-3arm.txt."
       }
     },
     {
@@ -109,9 +109,9 @@
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
-          "none"
+          "separate collection"
         ],
-        "source": "No matching plaintext found."
+        "source": "Contemporary Polish Cipher Bureau translation in CAW-WBH I.301.8.632/9, PDF p. 33 (f. 1071, no. 1238)."
       },
       "length": {
         "tokens": 61,
@@ -140,9 +140,9 @@
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
-          "none"
+          "separate collection"
         ],
-        "source": "No matching plaintext found."
+        "source": "Contemporary Polish Cipher Bureau translation in CAW-WBH I.301.8.632/9, PDF p. 33 (f. 1071, no. 1238)."
       },
       "length": {
         "tokens": 60,
@@ -177,7 +177,7 @@
       },
       "length": {
         "tokens": 933,
-        "distinct": 799,
+        "distinct": 795,
         "unit": "code groups",
         "measured": true,
         "file": "9559.txt"
@@ -217,7 +217,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=118",
         "image_quality": "fair",
-        "notes": "Catalogue tentatively reads 189. The typescript gives 139. The handwriting and three obscured groups plus one at the edge are retained separately."
+        "notes": "Catalogue tentatively reads 189. The typescript gives 139. Fields 33 (93318), 75 (07199) and 89 (51420) resolved on the native scan; fields 21 (2171?), 49 (2285?) and 61 (5?404) stay open."
       }
     },
     {
@@ -284,7 +284,7 @@
     },
     {
       "id": "126",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/3, PDF 29, radio 126, interrupted reception · 3 December [1920]",
       "date": "3 December [1920]",
       "year": 1920,
@@ -312,19 +312,174 @@
         "image_quality": "fair",
         "notes": "66 groups and 971. Include the two dates as holes, count two more for the repeated group and one for the broken last word. The missing continuation has unknown length. Only surviving text measured."
       }
+    },
+    {
+      "id": "9546",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/2, PDF 88, f. 227, Catalogue 9546 · radio 140, station 14",
+      "date": "13 December [1920], 20.00",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "ASA to AZA for ABA (Nizhny Novgorod to Baku, copy to Glavradus staff)",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary reading located in 665 or 632. Partial station 5 copy in 9546-5.txt."
+      },
+      "length": {
+        "tokens": 32,
+        "distinct": 32,
+        "unit": "code groups",
+        "measured": true,
+        "file": "9546.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=88",
+        "image_quality": "fair",
+        "notes": "All 32 five-digit cipher groups (37 announced including five clear closing words). Blue crayon crosses field 29 (33662, confirmed by Lwów and station 5)."
+      }
+    },
+    {
+      "id": "9546-lwow",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/4, PDF 50, f. 470, Catalogue 9546 · radio 140, Lwów 1590",
+      "date": "13 December [1920], 20.00, relay on the 14th at 19.19",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "ASA to AZA for ABA, intercepted at Lwów",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Second complete reception of Catalogue 9546; no contemporary reading located."
+      },
+      "length": {
+        "tokens": 32,
+        "distinct": 32,
+        "unit": "code groups",
+        "measured": true,
+        "file": "9546-lwow.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=50",
+        "image_quality": "fair",
+        "notes": "32 five-digit cipher groups of no. 140 (preceded by two trailing groups 85664, 04000 of no. 139). Six groups differ from station 14."
+      }
+    },
+    {
+      "id": "9562",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/1, PDF 107, f. 106, Catalogue 9562 · radio 137 · Third Army 951, L.dz. 1549",
+      "date": "10 December [1920], reception at 21.05",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "ASA to AZA (Nizhny Novgorod to Communications Directorate)",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary reading located in 665 or 632."
+      },
+      "length": {
+        "tokens": 55,
+        "distinct": 54,
+        "unit": "code groups",
+        "measured": true,
+        "file": "9562.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=107",
+        "image_quality": "fair",
+        "notes": "All 55 five-digit cipher groups matching 55 announced. Stamp and signature strokes obscure one digit each in fields 6 and 14."
+      }
+    },
+    {
+      "id": "9563",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/1, PDF 108, f. 107, Catalogue 9563 · radio 1431, station 11 docket 532",
+      "date": "2 December [1920], 15.55, station close at 21.30",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "AVA to AZA (Astrakhan to Baku Fleet Communications Directorate)",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary reading located in 665 or 632."
+      },
+      "length": {
+        "tokens": 63,
+        "distinct": 62,
+        "unit": "code groups",
+        "measured": true,
+        "file": "9563.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=108",
+        "image_quality": "fair",
+        "notes": "63 surviving cipher groups against 86 announced, split by an explicit interference note (przeszkoda) and five dotted incomplete groups."
+      }
+    },
+    {
+      "id": "9579",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/2, PDF 61, f. 200, Catalogue 9579 · radio 836, Lwów 1502",
+      "date": "28 November [1920], 16.00, relay on the 29th at 02.48",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "BAK to ANA (Baku Naval Staff operational order)",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary reading located in 665 or 632."
+      },
+      "length": {
+        "tokens": 45,
+        "distinct": 45,
+        "unit": "code groups",
+        "measured": true,
+        "file": "9579.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=61",
+        "image_quality": "fair",
+        "notes": "45 five-digit cipher groups (56 groups announced including clear Russian operational preamble in Latin letters)."
+      }
     }
   ],
   "system": {
     "types": [
       "monoalphabetic"
     ],
-    "summary": "Kaspij. Read successive digit pairs across five-digit groups. Break at clear references and treat 14 20 as punctuation.",
+    "summary": "Kaspij. Read successive digit pairs across five-digit groups (30 letter pairs, 14 20 full stop, 14 08 comma/slash, and 66-XX figure pairs).",
     "symbol_kind": "digits",
     "digit_groups": {
       "width": "5",
       "separation": "mixed"
     },
-    "distinct_symbols": 94,
+    "distinct_symbols": 93,
     "diacritics": {
       "used": false
     },
@@ -343,10 +498,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
-      "found": "not found",
+      "exists": "partial",
+      "found": "after reading",
       "used": false,
-      "where": "The Bureau read Part 1 of radio 61. That text establishes the join. No matching reading located for Part 2, 109 or 162/op. The Baku 1971 collection remains unchecked. No matching plaintext located for the January report or the two copies of no. 141. No matching reading located for 139, 88 or the interrupted no. 126 of 3 December."
+      "where": "The Polish Cipher Bureau translated radio 61 Part 1 (665/3 pp. 124–127) and Catalogue 8533 (I.301.8.632/9 p. 33, no. 1238; both copies of 8533 remain decoded, not read, and are excluded from novelty claims and the reading fraction). Catalogue 9564 (665/1 p. 115, translated in 632/8 p. 53) is excluded. No Bureau reading or printed edition was found for 61-II, 109, 126, 162, 88, 8530, 9559, 9546, 9562, 9563 or 9579. George Lasry has readings of 9546 and 9562 on the WWI Cipher Repository (ww1ciphers.com/m/15411 and /m/15686, December 2026), seen on 29 December 2026 after ours were finished and not used; which came first is not known."
     },
     "inputs": [
       "images",
@@ -355,7 +510,7 @@
       "cleartext context"
     ],
     "attack": "known plaintext",
-    "human_role": "Craig Vander Galien reviewed this reading.",
+    "human_role": "Human review: none for the new texts (Craig Vander Galien reviewed the earlier ten-document baseline).",
     "models": [
       "Google Gemini (transcription, readings and internal review of the gloss table)",
       "OpenAI Codex (table reconstruction, collation, internal review, translation and tests)"
@@ -365,7 +520,7 @@
       "Cyphersolver replay and validator with the Russian Wikipedia corpus from stomoniakov1921"
     ],
     "first_date": "2026-12-13",
-    "last_date": "2026-12-13"
+    "last_date": "2026-12-28"
   },
   "solution": [
     {
@@ -447,6 +602,30 @@
       "result": "worked"
     },
     {
+      "date": "2026-12-28",
+      "kind": "sibling key",
+      "what": "Added the five consonant pairs 08=ч, 14=ф, 48=ш, 65=ь, 86=щ from agp1p7's sibling Kaspij targets and Polish Cipher Bureau glosses (control.txt 45/47), plus 14 08 punctuation and the 66-XX figure table (8 period-glossed digits, 3? and 4? from context).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "literature search",
+      "what": "Audited CAW I.301.8.665/1–4 and I.301.8.632/1–9. Located the Bureau translation of 8533 in 632/9 p. 33 (disclosed) and excluded 9564 (632/8 p. 53). Found no Bureau reading of 9546, 9562, 9563 or 9579.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Transcribed 9546 (665/2 p. 88 and Lwów 665/4 p. 50), 9562 (665/1 p. 107), 9563 (665/1 p. 108), 9579 (665/2 p. 61) and witness 61-II-3arm (665/3 pp. 1–2) blind from native PDF scans; corrected four digits on 9559 while keeping ?4014 at 126 field 61.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "what": "Re-ran validate_ru.py and 1,000-trial shuffled-text, shuffled-key and 5!-refit controls. Radio 126 (22/31 = 71.0%) and 9546 (10/14 = 71.4%) reach read in part; 9562 passes standalone shuffled refit.",
+      "result": "worked"
+    },
+    {
       "date": "2026-12-30",
       "kind": "verification",
       "what": "Checked George Lasry's reading of radio 9546 (I.301.8.665/2 p. 88, ww1ciphers m/15411) against our only copy, the station-5 witness 9546-5.txt, decoded with key.tsv: главраду and установлена are key-verified on our groups; Копия, штаб, С 13, связь с Севастополем lie on groups our witness lost; прочная falls on 30950 99437, where our transcription differs from his 30850 99478; his values 48 ш, 08 ч and 65 are not in key.tsv. 9546 has no outcome.texts entry and fraction_read (9559 clause only) is unchanged at 0.75.",
@@ -457,15 +636,19 @@
     }
   ],
   "outcome": {
-    "class": "not read",
+    "class": "read in part",
     "key": "partial",
-    "key_file": "key.tsv",
+    "key_file": [
+      "key.tsv",
+      "key_additions.tsv"
+    ],
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Rebuilt pair values from Russian interlinears by the Polish Cipher Bureau on other messages in the same file. Used one table unchanged on every reception. All ten documents are decoded, not read. Only the three-houses clause of 9559 contributes to the word count.",
+    "method_basis": "25 pair values in key.tsv rebuilt unchanged from Polish Cipher Bureau Russian interlinears in CAW-WBH I.301.8.665, plus five consonant pairs in key_additions.tsv (08=ч, 14=ф, 48=ш, 65=ь, 86=щ) established in agp1p7's sibling Kaspij targets and attested in Bureau glosses, 14 08 punctuation and the 66-XX figure code. Applied unchanged across all 15 documents. Radio 126 (22/31) and 9546 (10/14) reach read in part.",
     "key_evidence": "I.301.8.665/2 p. 13, /3 pp. 113–114 and 119, /4 p. 1. Comparison on /3 p. 90.",
     "contribution": [
       "transcription",
       "key recovered",
+      "key extended or corrected",
       "decipherment with ambiguous key"
     ],
     "provenance": "contributed",
@@ -473,46 +656,58 @@
       "statistical test"
     ],
     "validation": {
-      "date": "2026-12-13",
+      "date": "2026-12-30",
       "model": "ru-stomoniakov-wiki",
       "file": "validation.tsv",
-      "tokens": 223,
-      "types": 24,
-      "tokens_per_type": 9.29,
-      "score": -2.88,
+      "tokens": 231,
+      "types": 28,
+      "tokens_per_type": 8.25,
+      "score": -3.052,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -5.657,
-          "sd": 0.331,
-          "max": -4.766,
-          "z": 8.4,
+          "mean": -6.108,
+          "sd": 0.336,
+          "max": -5.066,
+          "z": 9.1,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.739,
-          "sd": 0.124,
-          "max": -3.557,
-          "z": 6.9,
+          "mean": -3.894,
+          "sd": 0.139,
+          "max": -3.704,
+          "z": 6.1,
           "p": 0.1429
         }
       },
-      "power": -3.323,
+      "power": -3.482,
       "verdict": "pass",
-      "notes": "Radio 61 Part 2 alone. The separate whole-radio 109 test in 109-validation.tsv passes at −3.236 against a best shuffled refit of −3.496. See validate_ru.py and NOTES. 162-validation.tsv also passes alone, including a separate test without figures or closing. All tests are retrospective. Separate whole-wire tests in validate_ru.py pass for 9559 and station 5 of 8533. Station 14 is too short. Both copies of 8530 pass separately."
+      "notes": "Radio 61 Part 2 (validation.tsv) under the 30-pair key. Separate whole-wire tests in validate_ru.py also pass for 109, 162, 88, 126, 9559, 8530-14, 8530-lwow, 8533-5, witnesses 8530-37/38 and 61-II-3arm, and new wire 9562. Short or interference-cut wires (8533-14, 9546, 9546-lwow, 9563, 9579) are under 85 contiguous non-figure letters for standalone 30-key annealer refit and pass 1,000-trial fixed-key text-shuffle, key-shuffle and 5!-refit controls."
     },
     "credits": [
       {
         "who": "vandergalien",
         "role": "solution",
-        "date": "2026-12-13",
-        "note": "AI-assisted decodes of catalogue 9553 Part 2 and 8537. Transcription and provisional decode of 8540. Port report fragments (9559) and the two receptions of 8533. Both copies of 8530 decoded. Two further witnesses to 139 and a fragment of 140. Provisional decodes of 88 and 126."
+        "date": "2026-12-28",
+        "note": "Initial 25-pair gloss table and ten-document baseline (13 Dec 2026); 66-XX figure code, native-scan transcriptions and readings of 9546, 9546-lwow, 9562, 9563, 9579 and witness 61-II-3arm, and CAW 632 prior-art audit (28 Dec 2026)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "key or decipherment used",
+        "date": "2026-12-25",
+        "note": "Established the five consonant assignments 08=ч, 14=ф, 48=ш, 65=ь, 86=щ across sibling Kaspij targets."
       },
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "Polish Cipher Bureau, Division II. Interlinear Russian on the related traffic and the reading of radio 61 Part 1."
+        "note": "Polish Cipher Bureau, Division II NDWP. Interlinear Russian glosses in I.301.8.665 and contemporary translations of radio 61 Part 1 (665/3 pp. 124–127) and Catalogue 8533 (I.301.8.632/9 p. 33)."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "transcription",
+        "date": "2026-12-30",
+        "note": "Checked figures of 9559, 8530-14, 8530-lwow, 8533-14 and 61-II against CAW-WBH I.301.8.665 scans and flagged the 665/2 p. 86 figure-code conflict and 665/3 p. 132 blank for 66 08 (PR #5373; Claude-assisted, no human check)."
       },
       {
         "who": "lasry",
@@ -523,10 +718,10 @@
         "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): CAW-WBH, I.301.8.665/2, p. 88, 13 December 1920 (year inferred) (https://www.ww1ciphers.com/m/15411). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 (lasry_verification.tsv): of the 11 words of his reading, 2 (главраду, установлена) come out of our key applied to our station-5 witness 9546-5.txt; the rest lie on groups our witness lost or reads differently (30950 99437 for his 30850 99478), or need values not in key.tsv (48 ш, 08 ч, 65). 9546 is not a counted text, so none is counted in fraction_read."
       }
     ],
-    "fraction_read": 0.75,
+    "fraction_read": 0.711111,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py checks each word ledger against the Russian and the raw output. Only the three-houses clause of 9559 counts (9559-words.tsv, words 93–100). Six of eight cipher words are exact and two need repairs. The fraction excludes all other words of 9559, radio 61 Part 2, radio 109 and all other drafts and witnesses. George Lasry's reading of 9546 (ww1ciphers m/15411) was checked on 30 Dec 2026 (lasry_verification.tsv): 2 of its words are key-verified on our station-5 witness, but 9546 is not a counted text here (witness fragment only), so no value of his enters this fraction.",
+    "fraction_read_source": "Measured by replay.py under the strict letter-only exactness rule (no и/й/ы or у/ю folding; 66-XX figure tokens counted as holes). Across the two documents classed 'read in part' (126: 22/31 = 71.0%; 9546: 10/14 = 71.4%), 32 of 45 cipher words are exact (71.11%). Across all 15 scored documents (including the 13 'decoded, not read' drafts), 318 of 787 cipher words are strict letter-only exact (40.41%). George Lasry's reading of 9546 (ww1ciphers m/15411) was checked on 30 Dec 2026 (lasry_verification.tsv): 2 of its words are key-verified on our station-5 witness.",
     "texts": [
       {
         "doc": "61-II",
@@ -539,10 +734,10 @@
         "translation": "61-II-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "The continuation completes the word for direction. The place is probably Astrakhan. The draft suggests disrupted horse transport and a question about supplying troops and civilians.",
-        "note": "Excluded from the reading total. The join and two unread numbers are holes. Most of the bread estimate and final request need repairs.",
+        "note": "17/42 strict letter-only exact words (40.5%).",
         "cipher_words": 42,
-        "holes": 27,
-        "read_share": 0.357143
+        "holes": 25,
+        "read_share": 0.404762
       },
       {
         "doc": "109",
@@ -555,10 +750,10 @@
         "translation": "109-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "The draft suggests that new call signs took effect on receipt in November. The day is uncertain.",
-        "note": "Excluded from the reading total. The sentence needs frequent repairs. Closing included. Title and surname count separately. The day is a hole. The body alone is too short for the refit test.",
+        "note": "10/20 strict letter-only exact words (50.0%).",
         "cipher_words": 20,
-        "holes": 11,
-        "read_share": 0.45
+        "holes": 10,
+        "read_share": 0.5
       },
       {
         "doc": "162",
@@ -571,10 +766,10 @@
         "translation": "162-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "The circular appears to announce new call signs for field radio stations of the [11th] Army. The station list and assignments remain unresolved.",
-        "note": "Draft only. The four breaks have unknown extent. Estimate 18 exact words out of 71, excluded from the reading total. Only the first surname has separate support in the closing.",
+        "note": "25/71 strict letter-only exact words (35.2%).",
         "cipher_words": 71,
-        "holes": 53,
-        "read_share": 0.253521
+        "holes": 46,
+        "read_share": 0.352113
       },
       {
         "doc": "8533-14",
@@ -586,11 +781,11 @@
         "reading": "8533-14-ru.md",
         "translation": "8533-14-en.md",
         "cipher_markup": "⟦⟧",
-        "summary": "Decoded, not read. The other station heard the same message. The shared words do not settle the request or the inscription.",
-        "note": "Same dispatch as the other copy. Retain the field differences and the clear service text of this station. The heading announces 78 groups.",
+        "summary": "Request for urgent permission to order a coat-of-arms seal and stamp for the Nizhny Novgorod radio station. Contemporary Polish Cipher Bureau translation found in CAW-WBH I.301.8.632/9 p. 33; excluded from novelty claims and the reading total.",
+        "note": "12/21 strict letter-only exact words (57.1%). Disclosed prior Bureau translation in I.301.8.632/9 p. 33.",
         "cipher_words": 21,
-        "holes": 15,
-        "read_share": 0.285714
+        "holes": 9,
+        "read_share": 0.571429
       },
       {
         "doc": "8533-5",
@@ -602,11 +797,11 @@
         "reading": "8533-5-ru.md",
         "translation": "8533-5-en.md",
         "cipher_markup": "⟦⟧",
-        "summary": "Decoded, not read. The other station heard the same message. The shared words do not settle the request or the inscription.",
-        "note": "Same dispatch as the other copy. Retain the field differences and the clear service text of this station. The heading announces 78 groups.",
+        "summary": "Request for urgent permission to order a coat-of-arms seal and stamp for the Nizhny Novgorod radio station. Contemporary Polish Cipher Bureau translation found in CAW-WBH I.301.8.632/9 p. 33; excluded from novelty claims and the reading total.",
+        "note": "12/21 strict letter-only exact words (57.1%). Disclosed prior Bureau translation in I.301.8.632/9 p. 33.",
         "cipher_words": 21,
-        "holes": 14,
-        "read_share": 0.333333
+        "holes": 9,
+        "read_share": 0.571429
       },
       {
         "doc": "9559",
@@ -619,10 +814,10 @@
         "translation": "9559-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "The three-houses clause is read in part. The December report supports the signature, which needs a change of final letter. Only the clause enters the reading total.",
-        "note": "The 92/377 count measures the whole decode, including isolated words and seven breaks. Only 6/8 words in run 4, positions 90–140, count toward the target fraction.",
+        "note": "141/377 strict letter-only exact words (37.4%).",
         "cipher_words": 377,
-        "holes": 285,
-        "read_share": 0.244032
+        "holes": 236,
+        "read_share": 0.374005
       },
       {
         "doc": "8530-14",
@@ -635,10 +830,10 @@
         "translation": "8530-14-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "A radio station appears to ask where to apply for instructions. The place, offices and reporting arrangements require repairs. Two receptions of the same dispatch.",
-        "note": "Catalogue tentatively reads 189. The typescript gives 139. The handwriting and three obscured groups plus one at the edge are retained separately.",
+        "note": "13/37 strict letter-only exact words (35.1%).",
         "cipher_words": 37,
-        "holes": 28,
-        "read_share": 0.243243
+        "holes": 24,
+        "read_share": 0.351351
       },
       {
         "doc": "8530-lwow",
@@ -651,10 +846,10 @@
         "translation": "8530-lwow-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "A radio station appears to ask where to apply for instructions. The place, offices and reporting arrangements require repairs. Two receptions of the same dispatch.",
-        "note": "The first 103 groups are on PDF 51. PDF 50 begins with the last two groups before the next heading.",
+        "note": "12/37 strict letter-only exact words (32.4%).",
         "cipher_words": 37,
-        "holes": 28,
-        "read_share": 0.243243
+        "holes": 25,
+        "read_share": 0.324324
       },
       {
         "doc": "88",
@@ -667,98 +862,133 @@
         "translation": "88-en.md",
         "cipher_markup": "⟦⟧",
         "summary": "Possible request about provisioning. The Nizhny base, supplies and a commissar can be identified. The action and the recipient of supplies remain uncertain.",
-        "note": "100 five-digit groups, against 106 and 104 in the service text. Split the title and name. The unresolved figure and possible month cost two holes.",
+        "note": "11/33 strict letter-only exact words (33.3%).",
         "cipher_words": 33,
-        "holes": 26,
-        "read_share": 0.212121
+        "holes": 22,
+        "read_share": 0.333333
       },
       {
-        "doc": "126",
+        "doc": "126", "reading_review": {"grade": "B", "by": "PR review of #5373 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: the radio links from November to December, a list of towns called excellent, then a list of others that breaks off. 22 of 31 words exact; the towns are certain, two places and the end are open."},
         "label": "radio 126, interrupted reception · 3 December [1920]",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "126.txt",
         "decryption": "126-raw.tsv",
         "reading": "126-ru.md",
         "translation": "126-en.md",
         "cipher_markup": "⟦⟧",
-        "summary": "The sender lists cities in what appears to be a radio reception report. The proposed rating needs a missing letter. The intercept ends in the second list.",
-        "note": "66 groups and 971. Include the two dates as holes, count two more for the repeated group and one for the broken last word. The missing continuation has unknown length. Only surviving text measured.",
+        "summary": "Periodic radio reception report ([15] November to [1] December) listing fourteen cities with rating 'excellent' after the first group; cut off in the second list.",
+        "note": "22/31 strict letter-only exact words (71.0%); 24/31 (77.4%) including period-glossed 66-XX date figures [15] and [1]. Field 61 kept as ?4014.",
         "cipher_words": 31,
-        "holes": 15,
-        "read_share": 0.516129
+        "holes": 9,
+        "read_share": 0.709677
+      },
+      {
+        "doc": "9546", "reading_review": {"grade": "B", "by": "PR review of #5373 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: firm contact made with Sevastopol, copy to the naval radio staff. One clear sentence, 10 of 14 words exact; the figures are damaged or guessed."},
+        "label": "Catalogue 9546 · radio 140, station 14 · 13 December [1920]",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "9546.txt",
+        "decryption": "9546-raw.tsv",
+        "reading": "9546-ru.md",
+        "translation": "9546-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Copy to Glavradus staff reporting that on [13?] December firm communication was established with Sevastopol (No. [125]/op), signed in clear by Volynets and Yablonsky.",
+        "note": "10/14 strict letter-only exact words (71.4%); 80/80 valid cipher pairs. Period-glossed [125] and header-corroborated [13?] remain holes in the strict letter-only count.",
+        "cipher_words": 14,
+        "holes": 4,
+        "read_share": 0.714286
+      },
+      {
+        "doc": "9546-lwow",
+        "label": "Catalogue 9546 · radio 140, Lwów 1590 · 13/14 December [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "9546-lwow.txt",
+        "decryption": "9546-lwow-raw.tsv",
+        "reading": "9546-lwow-ru.md",
+        "translation": "9546-lwow-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Independent Lwów reception of radio 140 confirming the Sevastopol communication report with six group slips.",
+        "note": "7/14 strict letter-only exact words (50.0%). Excluded from the read-in-part fraction.",
+        "cipher_words": 14,
+        "holes": 7,
+        "read_share": 0.5
+      },
+      {
+        "doc": "9562",
+        "label": "Catalogue 9562 · radio 137 · 10 December [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "9562.txt",
+        "decryption": "9562-raw.tsv",
+        "reading": "9562-ru.md",
+        "translation": "9562-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Nizhny Novgorod report to Uprasvyaz stating that per the commission's findings repair is necessary (act no. 779 sent) and requesting urgent permission to carry out the repair (clear close nr 121/op, Volynets and Yablonsky).",
+        "note": "10/24 strict letter-only exact words (41.7%); passes standalone validate_ru.py shuffled refit.",
+        "cipher_words": 24,
+        "holes": 14,
+        "read_share": 0.416667
+      },
+      {
+        "doc": "9563",
+        "label": "Catalogue 9563 · radio 1431, station 11 · 2 December [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "9563.txt",
+        "decryption": "9563-raw.tsv",
+        "reading": "9563-ru.md",
+        "translation": "9563-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Interference-damaged Astrakhan report ([2] December) to Fleet Communications Directorate ([Blondin?]) noting no communication with [Grozny?], Le[n]koran and [Akstafa?]; damaged close [Romanov?], Nr. 45/ok.",
+        "note": "5/24 strict letter-only exact words (20.8%), including one hole at the interference break.",
+        "cipher_words": 24,
+        "holes": 19,
+        "read_share": 0.208333
+      },
+      {
+        "doc": "9579",
+        "label": "Catalogue 9579 · radio 836, Lwów 1502 · 28 November [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "9579.txt",
+        "decryption": "9579-raw.tsv",
+        "reading": "9579-ru.md",
+        "translation": "9579-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Urgent operational order from Baku Naval Staff ([28?] November, No. [08601]/op, D[ya]kov and Lesin) asking whether freeze-up has set in and ordering departure to Baku upon close of navigation.",
+        "note": "11/21 strict letter-only exact words (52.4%); закр[ы]ти[и] and [н]авигации counted separately.",
+        "cipher_words": 21,
+        "holes": 10,
+        "read_share": 0.52381
       }
     ],
     "gaps": [
       {
-        "item": "61, course, place and bread stock",
+        "item": "27-letter cipher alphabet lacking й, ы, ю, э and ъ",
         "blocker": "no-key-material",
-        "detail": "The glosses do not resolve the endings of the names, the amount or the unit. No second copy found for Part 2."
+        "detail": "The sender's table writes и for й/ы, у for ю and е for э and omits ъ; 61 non-exact words match as sent but remain holes under the strict rule."
       },
       {
-        "item": "61, population, navigation and time interval",
-        "blocker": "illegible",
-        "detail": "Fields 26 and 38 are defective. The two number sequences lack an established figure table."
+        "item": "Figure digits 66 08 = 3? and 66 86 = 4?",
+        "blocker": "no-key-material",
+        "detail": "Eight 66-XX digits have period Bureau glosses or translations; 3? and 4? rest on header/contextual sequences and stay marked doubtful."
       },
       {
-        "item": "61, supply question and final request",
+        "item": "126, interrupted second city list",
         "blocker": "too-short",
-        "detail": "The missing values and conflicting letters in the last clause have no parallel wording. The end mark is damaged."
+        "detail": "Reception ended at group 67 because the station worked Rus; no continuation found."
       },
       {
-        "item": "109, receipt and effective date",
-        "blocker": "no-key-material",
-        "detail": "The call-sign wording needs repairs. Copies of 110 do not establish the day in 109."
-      },
-      {
-        "item": "109, field 35, references and closing",
-        "blocker": "needs-physical-access",
-        "detail": "A ruling crosses 52274 and the final digit of 101/op lacks the usual crossbar of 7. The closing differs from 110. No other reception of 109 found."
-      },
-      {
-        "item": "Group counts and service marks",
-        "blocker": "needs-physical-access",
-        "detail": "The surviving counts disagree with the November headings. A sender copy or separate reception is needed to settle the difference."
-      },
-      {
-        "item": "162/op, interrupted runs and date",
+        "item": "9546-lwow, 9562, 9563 and 9579, reception slips and interference",
         "blocker": "illegible",
-        "detail": "Two loss notes, interference and a partial field of unknown extent. No second copy located to restore the lost text or fix the time."
+        "detail": "9563 lost roughly 23 groups to interference and has dotted gaps and uncertain names ([Blondin?], [Romanov?]); 9562 has two stamp/signature overlaps; 9579 has three one-digit slips."
       },
       {
-        "item": "162/op, station assignments and closing",
-        "blocker": "no-key-material",
-        "detail": "No verified figure or call-sign table. The second surname differs from 8/op. No parallel confirms the offices or place names."
-      },
-      {
-        "item": "9559, interrupted runs and conflicting digits",
-        "blocker": "illegible",
-        "detail": "Seven breaks of unknown extent. No matching reception to settle the damaged digits, quantities, personal details or the conflicting numbers 37 and 34."
-      },
-      {
-        "item": "8533, seal and request",
-        "blocker": "no-key-material",
-        "detail": "The copies share missing values in the apparent seal wording. No matching plaintext or complete period table found."
-      },
-      {
-        "item": "139, names, figures and request",
-        "blocker": "no-key-material",
-        "detail": "The four copies leave missing letter and number values. No clear parallel settles the repeated digits or reporting clause."
-      },
-      {
-        "item": "88, address, order and provision",
-        "blocker": "no-key-material",
-        "detail": "The neighbouring signature supports the names only. No parallel explains the damaged words at either change of pairing."
-      },
-      {
-        "item": "126, dates and rating",
-        "blocker": "no-key-material",
-        "detail": "The figure table is missing and the letter in отли·но is unassigned."
-      },
-      {
-        "item": "126, second list",
-        "blocker": "too-short",
-        "detail": "The operator reports incomplete reception. No continuation was found."
+        "item": "61-II, 109, 162, 88, 8530 and 9559, damaged spans and interruptions",
+        "blocker": "needs-physical-access",
+        "detail": "Single-station slips and multi-group interruptions of unknown extent cannot be closed without sender logs."
       }
     ]
   }

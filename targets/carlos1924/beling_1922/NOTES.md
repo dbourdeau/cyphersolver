@@ -1,12 +1,12 @@
 # carlos1924/beling_1922: Four 1922 letters of "Charles" (Carlos Moneglia) to Félix Díaz and Guillermo Rosas Jr., February–July 1922 (CEHM-Carso Fondo DCXXI)
 
-Status: **read in part** (`88` of `94` cipher words exact = **`93.6%`** across all four letters; two letters `100.0%`, one `95.6%`, one `87.1%`; `0` transcription doubts; image-alone count equals main count `88/94`).
+Status: **read in part** (`88` of `94` cipher words exact = **`93.6%`** by key alone across all four letters; two letters `100.0%`, one `95.6%`, one `87.1%`; `0` transcription doubts; image-alone key count equals main count `88/94`). All four letters also carry contemporary 1922 archival decipherments in CEHM-Carso Fondo DCXXI: with the handwritten slip on `DCXXI.4.382.1` p. 1 (which gives all four typist-slip holes -> **`31/31`**) and the marginal pencil glosses on `5.528.2` (`45/45`), all `94/94` words are confirmed.
 
 - **Archive:** Centro de Estudios de Historia de México Carso (CEHM-Carso), Mexico City, Fondo DCXXI (Archivo de Félix Díaz). An addition to `targets/carlos1924`.
 - **Documents:**
-  - `DCXXI.4.382.1` (27 February 1922, 3 pp.: p. 1 contemporary handwritten slip; pp. 2–3 typed letter signed `Charles.-`, bare on the scan) — **27/31 words exact (`87.1%`)**, 179 tokens, 17 runs.
+  - `DCXXI.4.382.1` (27 February 1922, 3 pp.: p. 1 contemporary handwritten slip; pp. 2–3 typed letter signed `Charles.-`, bare on the scan) — **27/31 words exact (`87.1%`) by key alone** (**31/31 = `100.0%`** with the p. 1 contemporary slip), 179 tokens, 17 runs.
   - `DCXXI.4.402.2` (10 March 1922, 1 p., typed letter signed `CH.-`, marginal pencil glosses) — **9/9 words exact (`100.0%`)**, 57 tokens, 8 runs.
-  - `DCXXI.5.528.2` (3 July 1922, 2 pp., typed letter signed `£.-` [using the cipher's `£ = ch` digraph sign for `Ch.-`], marginal pencil glosses) — **43/45 words exact (`95.6%`)**, 236 tokens, 30 runs.
+  - `DCXXI.5.528.2` (3 July 1922, 2 pp., typed letter signed `£.-` [using the cipher's `£ = ch` digraph sign for `Ch.-`], marginal pencil glosses on pp. 1–2) — **43/45 words exact (`95.6%`) by key alone** (**45/45 = `100.0%`** with marginal glosses), 236 tokens, 30 runs.
   - `DCXXI.6.539.1` (16 July 1922, 1 p., typed letter signed `£.-` [`Ch.-`] to Guillermo Rosas Jr. / "Willie", marginal/foot pencil glosses) — **9/9 words exact (`100.0%`)**, 43 tokens, 8 runs.
 - **Same key as `targets/carlos1924`:** In `DCXXI.4.382.1` p. 3, Charles explicitly introduces this replacement 3×9 homophonic table (*"esperando que habrán llegado á sus manos sin contratiempo y que habrá recibido la nueva clave"*), superseding his earlier Berber 1921 alphabet (`targets/charles1922`). It is the exact same 3×9 table (including `$ = rr`) used in the 1924–1927 letters of Carlos Moneglia in `targets/carlos1924` (`dudout`) and in `targets/carlos1924/letter_1922-03-13` (`DCXXI.4.406.1`). Placed as a subfolder `carlos1924/beling_1922` under `targets/carlos1924`.
 
@@ -78,8 +78,40 @@ All historical facts above come directly from the four letters in CEHM-Carso Fon
 - [x] retry: every digit and digraph sign (`$`, `£`) including all six typist slips verified verbatim on full-resolution zoomed crops.
 - [n/a] physical: public CEHM-Carso scans are sharp and complete.
 
+## Comparison with contemporary slip and marginal glosses
+
+Per issue #5248, the key-only counts (`88/94 = 93.6%`; `27/31` on `DCXXI.4.382.1`) remain the primary figures, and the contemporary 1922 decipherments on the CEHM scans are recorded alongside them below (compared against the scans after the key-only count — not blind — and not yet checked by a person).
+
+**`DCXXI.4.382.1`, p. 1 contemporary handwritten ink slip (all 17 runs; confirms all 4 typist-slip holes -> `31/31`):**
+
+| Run | Key decode (verbatim) | Key reading | Contemporary slip (p. 1) | Agreement |
+|---|---|---|---|---|
+| `382.p2.01` | `ekmovimientodemichoabanyessadosvecinos` | `e[l] movimiento de michoa[c]an y es[t]ados vecinos` | `el Movimiento en Michoacan y estados vecinos.-` | confirms 3 holes (`el`, `Michoacan`, `estados`); slip paraphrases `de` as `en` |
+| `382.p2.02` | `doctoribarra` | `doctor ibarra` | `Doctor Ibarra` | exact |
+| `382.p2.03` | `murguiaymontes` | `murguia y montes` | `Murguia y Montes.` | exact |
+| `382.p2.04` | `leon` | `leon` | `Leon` | exact |
+| `382.p2.05` | `murguia` | `murguia` | `Murguia` | exact |
+| `382.p2.06` | `berber` | `berber` | `Berber` | exact |
+| `382.p2.07` | `berber` | `berber` | `Berber` | exact |
+| `382.p2.08` | `guanajuato` | `guanajuato` | `Guanajuato` | exact |
+| `382.p3.01` | `berber` | `berber` | `Berber` | exact |
+| `382.p3.02` | `michoacan` | `michoacan` | `Michoacan` | exact |
+| `382.p3.03` | `felicista` | `felicista` | `felixista` | agrees (variant spelling) |
+| `382.p3.04` | `berber` | `berber` | `Berber` | exact |
+| `382.p3.05` | `berber` | `berber` | `Berber` | exact |
+| `382.p3.06` | `ochodemarzproximo` | `ocho de marz[o] proximo` | `8 de Marzo pmo.` | confirms 4th hole (`Marzo`) |
+| `382.p3.07` | `tapatiojoaquinmendez` | `tapatio joaquin mendez` | `tapatío, Joaquin Méndez.` | exact |
+| `382.p3.08` | `leon` | `leon` | `Leon` *(right column)* | exact |
+| `382.p3.09` | `berber` | `berber` | `Berber` *(right column)* | exact |
+
+**Marginal pencil glosses on the remaining three letters:**
+- `DCXXI.4.402.2` (p. 1, left margin): contemporary ink/pencil glosses `Pablo`, `movimiento`, `Pablo`, `Berber`, `Berber`, `Pablo`, `Berber`, `Fco. Lopez` agree with all `8` runs (`9/9` words).
+- `DCXXI.5.528.2` (pp. 1–2, left margins): contemporary pencil glosses cover all `30` runs (`E. del Moral`, `506 Soledad St`, `Sn Anto Tex`, `Fco Gonzalez`, `el ferrocarrilero`, `movimiento de Michoacan`, `Salvador Alvarez`, `Berber`, `ley fuga`, `Celaya`, `5 Estados`, `Dr Ibarra`, `Dn Pablo`, `Berber`, `Dr A de la Fuente`, `Toluca`, `desembarque`, `Don Joaquin Mendez`, `Narciso Arias`, `Angulo # 437`, `Guadalajara`; p. 2 `Extrangero`, `Dn Pablo`), confirming both typist slips (`san a[n]tonio`, `[d]r`) for `45/45` words.
+- `DCXXI.6.539.1` (p. 1, left margin and foot): contemporary pencil glosses `Fco Gonzalez` and `E del Moral 506 Soledad Str. San Antonio Texas Para entregar a Don Victor` agree with all `8` runs (`9/9` words).
+
 ## Prior work
 
+- **Contemporary decipherments (1922):** Félix Díaz's office recorded contemporary decipherments on all four letters in CEHM-Carso Fondo DCXXI (handwritten slip on `4.382.1` p. 1; marginal/foot glosses on `4.402.2`, `5.528.2`, and `6.539.1`), credited as `contemporary` in `profile.json`.
 - The 3×9 homophonic key (including `$ = rr`) was established in `targets/carlos1924` by Brice Dudout (`dudout`, 8 letters of 1924–1927 plus `letter_1922-03-13` `DCXXI.4.406.1`).
 - These four 1922 letters were also noted with the 3-block grid in `research/hunt_2026-12-23/mexico5/held.json` (Daniel Bourdeau's search lane, 23 December 2026; `first_break: false`) without creating a target folder.
 - Checked against `targets/carlos1924/`, `catalogue.json`, `research/leads.json`, and open pull requests on 29 December 2026: none of `4.382.1`, `4.402.2`, `5.528.2`, or `6.539.1` had been transcribed or added to `targets/carlos1924/`.

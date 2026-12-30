@@ -1,6 +1,6 @@
 # Vienna, 24 April 1726 (BayHStA, Gesandtschaft Wien 159): a long Bavarian draft on the alliance of Hanover, read in part with the key of `torring1726` and `moermann1726`
 
-Status: in progress; read in part. The volume has now been searched for pages with words written above the numbers (26 December 2026): five images have them, and the frozen key agrees with **206 of 217** of those words and syllables (0.949; best of 200 shuffled keys 0.087). Since then (27 December) Wien 156, 158 and 160 have been looked at in full as well, mostly on small images: none in 158, three images in 160, 92 in 156. Of these, 22 are copied in full; the other 70 have been searched for the open numbers of `moermann1725b`, and 46 strips of them are copied. Wien 138, 147, 149, 151, 152, 153, 154 and 161 have only been seen in part. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,219 sure (0.919), 142 probable, 43 supplied, 10 open (28 December 2026, see *Count of the whole code*; 2,216 before).
+Status: in progress; read in part. The volume has now been searched for pages with words written above the numbers (26 December 2026): five images have them, and the frozen key agrees with **206 of 217** of those words and syllables (0.949; best of 200 shuffled keys 0.087). Since then (27 December) Wien 156, 158 and 160 have been looked at in full as well, mostly on small images: none in 158, three images in 160, 92 in 156. Of these, 22 are copied in full; the other 70 have been searched for the open numbers of `moermann1725b`, and 46 strips of them are copied. Wien 138, 147, 149, 151, 152, 153, 154 and 161 have only been seen in part. A key frozen before any image of this volume was opened scores -2.598 on 1,619 pairs of neighbouring numbers (best of 200 shuffled keys -3.457). The next pages, images 091-114, were added later with their own frozen key and test: -2.494 on 1,130 pairs (best of 200 shuffled keys -3.317). Images 116-167 carry the report to its end and add two postscripts: -2.462 on 129 pairs (-3.183) and -2.275 on 101 pairs (-3.216). A third postscript, of 26 April (images 168-174), has only 17 pairs, too few to test. Sheets 2 to 55 and the three postscripts give 2,414 cipher words: 2,224 sure (0.921), 137 probable, 43 supplied, 10 open (28 December 2026, see *Count of the whole code*; 2,216 before).
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. This folder follows `moermann1726b` (PR #4009, images 019-054 of the same volume), which holds sheet 1 of this draft. The key comes from `torring1726` (PR #3991) and `moermann1726` (PR #3996), and through them from `moermann1725b` (#3970), `moermann1725` (#3965), `moermann1720b` (#3960) and `mirandola1723` (#3366).
 
@@ -192,24 +192,26 @@ In `reading/`, words in bold are in cipher. Every probable, supplied or open wor
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
 |---|---|---|---|---|---|---|---|
-| images 055-090 | 1184 | 1084 | 74 | 22 | 4 | 0.915 | 0.978 |
-| images 091-114 | 948 | 866 | 58 | 18 | 6 | 0.913 | 0.974 |
+| images 055-090 | 1184 | 1087 | 71 | 22 | 4 | 0.918 | 0.978 |
+| images 091-114 | 948 | 867 | 57 | 18 | 6 | 0.914 | 0.974 |
 | image 115 | 55 | 51 | 3 | 1 | 0 | 0.927 | 0.981 |
-| images 116-134 | 115 | 111 | 3 | 1 | 0 | 0.965 | 0.991 |
+| images 116-134 | 115 | 112 | 2 | 1 | 0 | 0.973 | 0.991 |
 | images 135-166 left | 58 | 55 | 2 | 1 | 0 | 0.948 | 0.982 |
 | postscript, 25 April | 31 | 31 | 0 | 0 | 0 | 1.000 | 1.000 |
 | postscript, 26 April | 23 | 21 | 2 | 0 | 0 | 0.913 | 1.000 |
-| together | 2414 | 2219 | 142 | 43 | 10 | 0.919 | 0.978 |
+| together | 2414 | 2224 | 137 | 43 | 10 | 0.921 | 0.978 |
 
 The postscript of 25 April is a piece of its own and is marked *read*. The report as a whole stays *read in part*, though images 116-134 alone pass 0.95.
 
+**Counted again on 29 December 2026: 2,224 of 2,414 cipher words sure (0.921), before 2,219 (0.919).** One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). 102 is *z*, grade B. Five words leave the braces: *allianz* twice, *conferenz* twice and *kirzlich*. The first counts, the frozen key and the tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
+
 "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers. The English translation summarises some long passages without cipher and says where.
 
-## Count of the whole code (28 December 2026)
+## Count of the whole code (29 December 2026)
 
 The folders from `mirandola1723` to `moermann1726e` and `torring1726` use one key. They have one page (`docs/moermann1726c.html`) and one count, kept here: `verification/whole-code/`. Two records in `results.json` link the page, because the folders have two methods: `mirandola1723`, `moermann1720b` and `torring1726` recovered values from words written above the numbers; the twelve others were read with the key so made. The same key was still used in 1731 (`moermann1731`, Wien 196/1); that folder is not in this count.
 
-**8,186 of 8,999 cipher words are sure (0.909); 572 are probable, 181 supplied, 60 open.** Before, the folders gave 8,131. Seven values have words of the time above them and are now the same, with the same grade, in every folder that has them:
+**8,225 of 8,999 cipher words are sure (0.913); 536 are probable, 179 supplied, 59 open.** On 28 December it was 8,186, and before that the folders gave 8,131. Ten values have words of the time above them and are now the same, with the same grade, in every folder that has them:
 
 | Number | Value | Grade | Source | Words now sure |
 |---|---|---|---|---|
@@ -220,18 +222,25 @@ The folders from `mirandola1723` to `moermann1726e` and `torring1726` use one ke
 | 423 | *Churfürst* | B | `torring1726` | 8 |
 | 485 | *durchleichtig* | B | `torring1726` | 2 |
 | 785 | *ministerium* | B | `torring1726` | 2 |
+| 102 | *z* | B | `moermann1726d`, one person | 27 |
+| 825 | *niemahl* (was *niemahls*) | B | `moermann1726d`, one person | 6 |
+| 857 | *obrist Camerer*, *grand chambellan* | B | `moermann1726d`, one person | 4 |
+
+The last three were settled on 29 December 2026 by one person who matched letters written above the numbers to sample letters without seeing the reading (`moermann1726d/verification/signs-dec29/`). 857 gives two words at each of its four places; the second had been counted as sure before, by mistake, so by the rule eight words close and the count rises by four. Two more words of `moermann1726d` closed on the same day without a new value; its count before is therefore 1,790 here, not 1,788.
 
 | Folder | Cipher words | Sure before | Sure now |
 |---|---|---|---|
 | `moermann1720b` | 344 | 282 | 286 (0.831) |
-| `moermann1725` | 452 | 372 | 373 (0.825) |
-| `moermann1725b` | 835 | 763 | 784 (0.938) |
-| `moermann1726` | 1,221 | 1,090 | 1,105 (0.904) |
-| `moermann1726b` | 645 | 568 | 569 (0.882) |
-| `moermann1726c` | 2,414 | 2,216 | 2,219 (0.919) |
-| `moermann1726d` | 1,917 | 1,788 | 1,798 (0.937) |
-| the four others | 1,171 | 1,052 | 1,052 |
-| together | 8,999 | 8,131 | 8,186 (0.909) |
+| `moermann1724` | 483 | 434 | 436 (0.902) |
+| `moermann1725` | 452 | 372 | 375 (0.829) |
+| `moermann1725b` | 835 | 763 | 785 (0.940) |
+| `moermann1726` | 1,221 | 1,090 | 1,118 (0.915) |
+| `moermann1726b` | 645 | 568 | 572 (0.886) |
+| `moermann1726c` | 2,414 | 2,216 | 2,224 (0.921) |
+| `moermann1726d` | 1,917 | 1,790 | 1,806 (0.942) |
+| `moermann1726e` | 496 | 460 | 465 (0.937) |
+| the two others | 192 | 158 | 158 |
+| together | 8,999 | 8,133 | 8,225 (0.913) |
 
 **Two pages were counted twice.** Until now the total was 9,067 words. It held images 133 and 277 of Wien 147 twice (68 words, 59 of them sure): once as the first fragments in `moermann1724/reading/`, and once inside the whole drafts that replace them. The profile of `moermann1724` always had 483 words, without the fragments; the common count now has 483 too. No other two texts of the eleven folders overlap (compared by runs of eight numbers). With the fragments the numbers would be 8,245 of 9,067, before 8,190.
 

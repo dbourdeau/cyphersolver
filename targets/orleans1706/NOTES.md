@@ -1,6 +1,6 @@
 # orleans1706: Philippe d'Orléans, Grenoble, 30 October 1706 (Archives départementales de l'Isère, 1 J 1300): numbers transcribed, period clear text transcribed, alignment test, partial key (not validated)
 
-Status: read from existing decipherment (the clear text of the time written between the lines); key partial, not validated. The numbers (two blind model readers, consensus) and the clear text written between the lines by the period hand are transcribed. One alignment test was run on four held-out lines. Its initial criterion was not reached; a corrected criterion, declared before the run, was reached (see "The criterion was corrected" below). A hand alignment across the line breaks was made afterwards (post hoc, not validated). No decipherment by this project is claimed: the letter carries its own clear text and is read from it (about 111 of the 119 words of the clear text of the time (L1-L16) are made out without doubt, 93.3%). The two numbers of L17 have no clear text.
+Status: read from existing decipherment (the clear text of the time written between the lines); key partial, not validated. The numbers (two blind model readers, consensus) and the clear text written between the lines by the period hand are transcribed. One alignment test was run on four held-out lines. Its initial criterion was not reached; a corrected criterion, declared before the run, was reached (see "The criterion was corrected" below). A hand alignment across the line breaks was made afterwards (post hoc, not validated). No decipherment by this project is claimed: the letter carries its own clear text and is read from it (117 of the 119 words of the clear text of the time (L1-L16) are made out without doubt, 98.3%; about 111 before the new look of 30 Dec 2026). The two numbers of L17 have no clear text.
 
 ## Source and credit
 
@@ -47,6 +47,24 @@ Each entry: line and position in the consensus, what the two readers wrote (A / 
 - L15 #14 - both {336|936}; same open-3 confusion as L10 #11.
 - Clear text: three doubtful letters, in L3 (initial letter of "prochain", overwritten), L4 (end of line, torn edge) and L10 ("l?ve", overwritten); in the alignment each is a wildcard letter that any predicted letter matches and that is never learned.
 - Not marked in the consensus but noted by the readers: the open "3" of this hand versus 8 and 9; 5/3 in L4; 8 in "187" (L3, L7, L13); "269" versus "260" at the end of L2, L8 and L10 (read 269 by A); "26" underlined at the start of L5 (and above it, in the clear text), read as a repeated number, not as text.
+
+## New look at the doubtful words of the clear text (30 Dec 2026)
+
+A model agent (Claude Opus 5.6) looked again at the doubtful words on the image, enlarged, with the earlier transcription, the hand alignment and the sense in view, so this is not a blind reading. No person has checked it. The review of PR #2996 put the doubtful words at about 8 and named the end of the torn line, *ne promes* and *lavoit fait presentement*; it gave no word-by-word list.
+
+| Place | Before | Now | What the image shows | Counted |
+|---|---|---|---|---|
+| L3 | *?rochaén* | *prochaén* | only the first letter is overwritten; the rest is clear | read |
+| L4, end | *d?u?* | *du* | a looped d and a u at the torn edge; L5 goes on with the underlined 26, so "sa lettre du 26" | read |
+| L10 | *ne* | *me* | *me promes*; the number below is 48, which is also under *me* in L3 | read |
+| L10 | *promes* | *promes* | clear | read |
+| L10 | *l?ve* | *[u?ne?]* | written over another word; probably *une* | hole |
+| L12, end | *lavoit* | *[?]aurois* | the first letter can be j or l; the sense asks for *jaurois* | hole |
+| L13 | *fait presentement* | the same | both words are clear | read |
+
+**117 of 119 (0.983), 2 holes.** The 119 are the words as written line by line, with the date 26 and the two halves of *camp- | ag-ne* each as one. This measures how well the decipherment of the time is made out. By the key alone there is no count: the key is not validated. If *me*, *du* and *prochaén* were also held doubtful, it would be 114 of 119 (0.958).
+
+Lines 3, 4, 10 and 12 of `epoch_clear.txt` and the French and English versions are corrected. The frozen clear text, the alignment test and its result, and both keys are unchanged; the test used the old readings.
 
 ## One reading by the contributor (doubtful numbers)
 
@@ -102,7 +120,7 @@ Post hoc, not measured: the same method on L1-L16, segments deduced from the ali
 
 ## Remaining gaps
 
-- 14 disagreements and 3 shared doubts in the numbers (one reading by the contributor, an indication only), and three doubtful letters in the clear text (blocker: workable: a person with the images, or a published edition).
+- 14 disagreements and 3 shared doubts in the numbers (one reading by the contributor, an indication only), and two doubtful words in the clear text, L10 and L12 (blocker: workable: a person with the images, or a published edition).
 - The 15 places without a value in the hand alignment (blocker: workable) and the values seen once (blocker: too-short).
 - Other letters in the same cipher, to confirm the key (blocker: no-key-material).
 - The addressee and any copy or decipherment kept elsewhere (the war-ministry correspondence of October-December 1706 at the Service historique de la Défense was not opened) (blocker: not-attempted).

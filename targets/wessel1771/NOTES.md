@@ -2,15 +2,17 @@
 
 Status: read in part, open avenues
 
-Three letters in one key. 926 of 1054 words are exact (87.9%); the lowest letter is at 79.0%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
+Three letters and two short ones in one key. 1011 of 1139 words are read (88.8%): 997 by the signs alone, 14 by the clear text of the same two short letters. The lowest letter is at 79.0%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
 
 | Letter | Words exact | Share | State |
 |---|---|---|---|
 | Wessel to Gomoliński, probably 1 March 1771 (unit 157) | 260 of 317 | 82.0% | read in part |
 | Gomoliński to Wessel, 16 March 1771 (unit 157) | 467 of 485 | 96.3% | read |
 | Wessel to Gomoliński, 24 March 1771 (unit 142, catalogue 4981) | 199 of 252 | 79.0% | read in part |
+| Wessel to Gomoliński, headed 16 March 1771, article 1 (unit 157, scan 47 left) | 56 of 69 by the signs; 69 with the clear text | 81.2%; 100% | read |
+| Gomoliński to Wessel, headed 27 March 1771 (unit 157, scan 47 right) | 15 of 16 by the signs; 16 with the clear copy | 93.8%; 100% | read |
 
-The two letters of unit 157 were added on 29 December 2026 (issue #4992); see the last section. The next paragraphs are the notes of the letter of 24 March.
+The two letters of unit 157, scans 55 to 61, were added on 29 December 2026 and the two short letters of scan 47 on 30 December 2026 (issue #4992); see the last two sections. The next paragraphs are the notes of the letter of 24 March.
 
 Contributor's summary: **read in part.** 199 of 252 words are certain (79.0 %; 195 before 29 Dec 2026, 173 before 23 Dec 2026); 47 are probable (a sign has to be corrected), 6 restored. The 95 % bar is not met. The key was learned from clear text written next to the cipher (key recovered based on adjacent plaintext).
 
@@ -37,11 +39,11 @@ Pigpen (Freemason-type) substitution: 13 shapes (box, four open boxes, four corn
 ## Remaining gaps
 - 47 probable words - blocker: workable; on most of them the two transcriptions agree and the sign itself is not the one the word needs (z for w or d, b for s): probably slips of the cipher clerk. A person's look at the scans (public, szukajwarchiwach.gov.pl) would tell a slip from a misread sign.
 - 6 restored words (trzeba, trudnościami, powiedzieć, kłaniam, Proszę, pewny), each with a sign left undecided - blocker: workable; same check.
-- The reply of 10 April (right column, with its own clear text) and the French letter on scans 35-37 - blocker: workable; same key, not done here.
+- The reply of 10 April (right column, with its own clear text) - blocker: workable; same key, not done here. (Corrected 30 Dec 2026: this line also named "the French letter on scans 35-37" and gave "same key" for it. That was wrong: the letter on scans 35-37 is the Dresden letter of 13 May 1771 and has another key; see "30 Dec 2026" below.)
 - Letter of 1 March: 57 words where the signs give another letter, or with supplied or doubtful letters - blocker: workable; the contributor looked at 64 of these places again on 29 December 2026 and corrected four signs in the two letters; a second reader should look too (list in `reading_1771-03-01.md`).
 - Letter of 16 March: 14 such words and 4 with supplied letters - blocker: workable; same check (list in `reading_1771-03-16.md`).
 - The clear French postscript of the letter of 16 March (scans 61-62) - blocker: workable; not transcribed.
-- Scan 47 (letters headed 16 and 27 March 1771): transcribed and decoded (`transcriptions/scan47.txt`, `decryption_scan47.txt`), not counted - blocker: workable; no reading and translation written yet.
+- Scan 47 (letters headed 16 and 27 March 1771): 14 words are given by the clear text and not by the signs - blocker: workable; a second reader should look at the signs of these words on the scan. The clear copy on scan 36 goes on with article 2, which is not transcribed.
 
 ## Escalation
 - [x] siblings: the reply of 10 April on the same scans gave the key; the Piasecki letters of the file are another system.
@@ -106,6 +108,65 @@ So a clear text of this letter exists in the archive. It was not used for the ke
 - **trzeba, kłaniam:** the author now also leaves "trzeba" open; still reads one dot in "kłaniam". Both stay holes.
 - **Not checked here:** scans 45 and 46 of unit 157, Konopczyński 1928 pp. 106-109 (the Korczyn act), and the author's corrections to four glosses of the reply (`crib-pairs/`).
 
+## 30 Dec 2026: the letter from Dresden (scans 35-37) has another key
+
+Letter of 13 May 1771, "w Dreznie", to "Monseigneur"; signature not read. Polish with French passages, not a French letter. Cipher on 15 lines of scan 35 and 9 of scan 36; scan 37 is all in clear. Files in `dresden-1771-05-13/`.
+
+**The text was already readable:** every cipher line has its clear text, of the time, written under it. What is added is the key, the transcription of the signs (984: 615 on scan 35, 369 on scan 36) and a copy of the clear line. It is not a new reading. The counts of the letter of 24 March do not change.
+
+- **Another key.** Same family of dotted pigpen signs, other values. Of the 24 signs that stand in both keys, only L = e and V = y have the same letter. (L** = x, added to the other key on 29 Dec 2026, is counted; here L** is b, and x is a sign of its own shape.) The key of 24 March (frozen file) gives 252 of 1,088 aligned places (0.232) over the whole passage.
+- **Key** (`dresden-1771-05-13/key.tsv`): 25 values, learned on scan 35 by majority vote (101 word pairs). One more sign, A*, gives z, always where modern Polish has ż, so probably ż. One X-shaped sign is the letter x. J* = f and L* = q rest on few examples.
+- **Test on scan 36, not used for the key:** 353 of 372 aligned places equal the clear line (0.949); the best of 200 keys with the same values shuffled gives 0.278. The bar, set before, was 0.85 and 0.30 above the best control. It was run once.
+- **Two copies of the signs** by two agents agree on 979 of 984 places; the five others are `?` in the consensus.
+
+### Word counts (201 cipher words, `words.tsv`)
+
+| Count | Words | Share |
+|---|---:|---:|
+| Signs and clear line agree | 176 | 0.876 |
+| Signs alone, consensus of the two copies, nothing corrected | 185 | 0.920 |
+| Signs alone, with four signs settled on the image after the key was known | 189 | 0.940 |
+| Signs and clear line agree, or the clear line gives a word the signs do not (#4889) | 188 | 0.935 |
+| Given by the signs or by the clear line | 201 | 1.000 |
+
+Under the answer in #4889 a word written over the cipher counts as read; here the clear text is under it. The 12 words that the signs do not give (three spoilt or unclassed signs, three undecided dot counts, six words where a clear sign gives another letter or a sign is missing) are all in the clear line, and both copies of that line agree on them. The last row also counts 13 words where signs and clear line write something different. We put the lowest count in `profile.json` and propose "decoded, not read" for this letter.
+
+### Where the signs and the clear line differ
+
+- The signs give the better word: `upewniaiąc` (clear line: upewnienie) and `obydway` (dbydway).
+- Probably also `maią` (maias; one of our two copies of the clear line has maią), `instruit` (the clear line is blotted there) and `mieux` (mieu), whose last sign is a small X that only one of the two copies could name.
+- Spelling only: onegdaiszym, byc, tesz, woisku. Abbreviation or ending: Wilensk:, ichm:. `iusz` depends on a doubtful last sign. `ons` (clear line: ont) is a slip in either form.
+
+### Limits
+
+- **Not blind.** The whole pages, clear line of scan 36 included, had been seen before the criterion was written, and also a strip on which the key of 24 March did not fit.
+- The two copies were made by the same model on the same strips, so they can share errors. Remains of the clear line's ink were visible on the strips.
+- The hashes (`*.hash.txt`) are local, with no outside time stamp, and were not published before the measurement. This is not a held-out test in the sense of the README rule of 27 Nov 2026.
+- The two copies of the clear line differed at five places; these were settled on the image, with the signs in view, before the key was built.
+- Read by AI agents (Claude Opus). No person has checked the signs, the clear line or the translation.
+- The printed editions (Konopczyński, Pułaski) were not consulted. We cannot say that the letter was never published.
+- Names are left as written (S., X. Jabło:, Castell:, Sarnack:, Belosielski, Dumurier).
+
+### Earlier work
+
+The project's sweep of 7 Dec 2026 (`research/sweep_2026-12-07_500_wessel/README.md`) had already listed this letter, with its date, place and scans, and noted that the clear text stands between the lines; the next sweep (8 Dec) warned against assuming that it has the alphabet of the other letters.
+
+The letter of 24 March and the glossed reply of 10 April (this folder), its clear draft in unit 157 (Krzysztof Atlasiewicz, #4820) and his two further letters from unit 157 (#4992, in this folder since 29 Dec 2026), which use the key of 24 March and not this one.
+
+### Remaining gaps (letter of 13 May)
+
+- 25 words on which signs and clear line do not agree, or that need the clear line - blocker: workable; a person's look at the signs on scans 35 and 36.
+- The clear passages (start of scan 35, scan 37) and the signature - blocker: not-attempted.
+
+### Transcription doubts (letter of 13 May)
+
+- J* or U* (s35_L12, first sign) - read: f (fortement); checked: image, decode, transcription; J* on the image.
+- C** or C* (s36_L09, last sign) - read: ę (donoszę); checked: image, decode, transcription; C* on the image.
+- X (s36_L08, sign 34) - read: x (mieux), marked in the reading; checked: image, decode, transcription; `?` kept in the consensus.
+- D* or D** (s35_L05, sign 43) and C or C* (s35_L08, sign 41) - read: zadney, supçon, from the clear line; checked: image, decode, transcription; not settled, `?` kept.
+- U* (s36_L02, last sign, doubted in both copies) - read: z (iusz), marked in the reading; checked: image, decode, transcription; not settled.
+- two signs under a stain (s35_L04) - read: oz (supozycyą), from the clear line; checked: image, decode; not settled.
+
 ## 29 Dec 2026: two more letters in this key, unit 157, scans 55-62 (issue #4992)
 
 Krzysztof Atlasiewicz, with an AI model, found and read two letters that stand side by side in 39/592/0/1.4/157. Files: `transcriptions/1771-03-01.txt`, `transcriptions/1771-03-16.txt`, `decryption_*.txt`, `reading_*.md`, `translation_*.md` with the same dates. Licence CC BY 4.0. `replay.py` applies the key to all three letters.
@@ -119,3 +180,13 @@ Krzysztof Atlasiewicz, with an AI model, found and read two letters that stand s
 - **Checked by the review on the image:** the old letters on scan 57, right column, lines d01 to d18, stand there as noted, and they agree with the key. The other scans were not compared sign by sign. No person has checked the readings.
 - **Outside support, by the contributor:** K. Pułaski, *Teki Teodora Wessla* (1909), pp. 300-301. The print was not opened here.
 - **Second look at the signs (contributor, 29 Dec 2026):** four signs corrected in s58L-g03, s59L-g12, s59L-g13 and s55R-d14; in the other places the sign on the paper really is another one. In s59L-g09 the signs give *wszytko iey to*; the first text had left out *iey*. Still doubtful: the second n sign of *cartonyask* (s58L-g05), the blotted sign in s56L-g06 and the second sign of *te* (s59R-d01). The review did not compare these with the scans.
+
+## 30 Dec 2026: the two short letters of scan 47 (issue #4992)
+
+Reading and translation by Krzysztof Atlasiewicz, with an AI model (CC BY 4.0). Files: `reading_1771-03-16-wessel.md`, `reading_1771-03-27.md`, `translation_*.md` with the same dates; the signs and the key output are in `transcriptions/scan47.txt` and `decryption_scan47.txt`.
+
+- **Clear text beside the cipher.** Old pencil letters stand over all 18 lines of the left column and over the first line of the right one. A clear copy of both letters is on scan 36 of the same unit. The copy is not word for word: it has *wmawiać* where the cipher has *wzmacniać*.
+- **Count.** By the signs alone 56 of 69 words (left) and 15 of 16 (right). The other 14 words are given by the clear text of the same letter, and by the README rule on such text they count as read. The table in each reading says which text gives the word.
+- **Evidence for the key.** Only lines d02 to d05 of the right column (13 words) were read before the clear copy was opened, by the contributor's word. The rest is not independent evidence.
+- **Doubt.** *Zadufanym* (signs and clear copy) against *za ufanym* (pencil); its sense here is a guess.
+- **Not checked by the review:** scans 36 and 47. No person has checked the reading.

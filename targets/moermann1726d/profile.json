@@ -255,7 +255,7 @@
    "sibling key"
   ],
   "attack": "sibling key",
-  "human_role": "Brice Dudout chose the archive and set the rules. No person has checked the copies against the images.",
+  "human_role": "Brice Dudout chose the archive and set the rules, and on 29 December 2026 matched eight doubtful letters above the numbers to samples, without seeing the reading. No person has checked the copies against the images.",
   "tools": [
    "verification/tools/lire.py",
    "verification/tools/mesurer.py",
@@ -267,9 +267,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 5,
+  "sessions": 6,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -341,14 +341,26 @@
    ],
    "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 72 is ss, 386 Buol. Ten words leave the braces. Now 1798 sure, 80 probable, 38 supplied, 1 open of 1917 cipher words; before: 1788 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Holes listed and hashed, then the images opened again. Two words close without a new value: beisambehaltung (12 January; a page mark had been counted as a supplied word) and heer (7 January; 137 280 as in the postscript, where he and er stand above). A second blind reading of the words above 102, 511, 825 and others confirms none. Now 1800 of 1917 words sure.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 825 niemahl, 857 obrist Camerer; 511 eines not confirmed, the last letter was taken for r. Six words leave the braces (allianz, prouinz, tanzmeister, niemahl three times). Now 1806 sure, 74 probable, 36 supplied, 1 open of 1917 cipher words; before: 1800 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.937,
+  "fraction_read": 0.942,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 1798/1917; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1806/1917; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "402 of 410 values from moermann1726c and moermann1726b; 8 from the context of this volume, one of them (1130) since confirmed by a word of the time in Wien 159.",
@@ -372,9 +384,9 @@
   ],
   "gaps": [
    {
-    "item": "values given from the context (eines, niemahls, Befelch, umb, sehr ...)",
+    "item": "values given from the context (eines, Befelch, umb, sehr ...)",
     "blocker": "workable",
-    "detail": "two blind copies of Wien 160 images 108-110 and Wien 161 image 068 did not confirm eines (511) and niemahls (825); these and Befelch, umb, sehr, ich and wie need other pages with words above the numbers; Wien 156 has many, not all copied"
+    "detail": "two blind copies of Wien 160 image 109 and one person read \"einer\", not eines, above 511; this and Befelch, umb, sehr, ich and wie need other pages with words above the numbers; Wien 156 has many, not all copied"
    },
    {
     "item": "images 001-029, 104-136, 147-186, 205-207: not copied",
@@ -423,8 +435,8 @@
     "summary": "Mörmann proposes to Sinzendorff, as his own idea, {a} marriage of the Emperor's first lady daughter with a Bavarian prince yet to be born. Sinzendorff puts it off. Rival suitors: Spain, Saxony, Lorraine. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 642,
-    "holes": 34,
-    "read_share": 0.947,
+    "holes": 31,
+    "read_share": 0.951,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -454,11 +466,11 @@
     "reading": "reading/wien160-12jan1726.md",
     "reading_review": {"grade": "A", "by": "PR review of #4027 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German: how to speak of a prince not yet born; 164 of 173 words sure."},
     "translation": "reading/wien160-12jan1726_en.md",
-    "summary": "The marriage again: Sinzendorff asks how one is to speak of a prince who is not born. The Emperor will not let his hands be tied; Don Carlos should {never} come to the Empire; a Countess Badiani might be promised money to help. Words in braces rest on context.",
+    "summary": "The marriage again: Sinzendorff asks how one is to speak of a prince who is not born. The Emperor will not let his hands be tied; Don Carlos should never come to the Empire; a Countess Badiani might be promised money to help. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 173,
-    "holes": 9,
-    "read_share": 0.947,
+    "holes": 7,
+    "read_share": 0.959,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -474,8 +486,8 @@
     "summary": "The Palatine envoy at Vienna courts Mörmann and speaks of accession to the Spanish peace on conditions; no decision yet. Mörmann fears for the Bavarian lands if an {enemy} should enter them, and recalls that the grandfather of the Elector had joined Austria and lost Munich. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 480,
-    "holes": 34,
-    "read_share": 0.929,
+    "holes": 33,
+    "read_share": 0.931,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -491,8 +503,8 @@
     "summary": "Mörmann at last speaks with Sinzendorff of a marriage between the Emperor's first lady daughter and Bavaria. Sinzendorff: the Elector has no prince yet, and one would be ten years too young. Mörmann: then the Austrian lands should come to Bavaria. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 476,
-    "holes": 32,
-    "read_share": 0.932,
+    "holes": 30,
+    "read_share": 0.936,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    }
   ],

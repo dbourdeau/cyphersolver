@@ -224,6 +224,12 @@
    "kind": "verification",
    "what": "Hill’s pencil draft, 5134 pp. 3–4, has Stetsons, Morawitz, Coster and Stetson in clear at the places of structure sports, myrtle wets, commandant and structure sport. Recorded as evidence; the count is unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Recount after Daniel Bourdeau’s decision in PR #4889: a word that a clear copy of the same message gives counts as read. Hill’s drafts of the same wires give four names of 5134 and the plural shares of 5265: 89 of 90 words, 84 by the key alone (recount.py).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -260,9 +266,9 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.py counts words inside ⟦ ⟧ in the four reading files. Each joined name counts once. Each square-bracketed intervention costs one word. Clear words and signatures are excluded.",
+  "fraction_read_source": "89 of 90 cipher words (recount.py): 84 by the key alone (0.933), five by the clear words of Hill’s own drafts of the same wires (clear_words_2026-12-29.tsv). Words inside ⟦ ⟧ in the four reading files; each joined name counts once; clear words and signatures are excluded.",
   "fraction_read_unit": "words",
-  "fraction_read": 0.933,
+  "fraction_read": 0.989,
   "verification": [
    "key confirms",
    "contemporary decipherment",
@@ -302,19 +308,9 @@
   ],
   "gaps": [
    {
-    "item": "5134, myrtle wets",
+    "item": "5134, Cromwell (dancing worldly)",
     "blocker": "needs-physical-access",
-    "detail": "More Vortex requires an unshifted second syllable to suggest Morawetz. The draft gives a spelling like Morawitz. The decoded London cable is unavailable online."
-   },
-   {
-    "item": "5134, Stetson twice, Cromwell and Coster",
-    "blocker": "needs-physical-access",
-    "detail": "Phonetic spellings in Slater (Serges=Siemens and betide matutinal=Beaman are now independently attested by period glosses in MNHS 5221 p. 2 and MNHS 5160 p. 1). The draft and the March 1896 plan support the remaining names; the original cable or decoded copy would settle them."
-   },
-   {
-    "item": "5265, sightless",
-    "blocker": "needs-physical-access",
-    "detail": "The wire supplies singular share. The pencil draft supplies the plural ending. No receiving copy is linked."
+    "detail": "Phonetic spellings in Slater (Serges=Siemens and betide matutinal=Beaman are now independently attested by period glosses in MNHS 5221 p. 2 and MNHS 5160 p. 1). The draft has the code here too; the March 1896 plan names Cromwell as counsel. The original cable or decoded copy would settle it."
    },
    {
     "item": "Decoded cable and office key material",
@@ -355,9 +351,9 @@
     "language": "en",
     "cipher_markup": "⟦⟧",
     "cipher_words": 54,
-    "holes": 5,
-    "read_share": 0.907,
-    "note": "Beside the count: Hill’s pencil draft (5134 pp. 3–4) has four of the five in clear (53 of 54, 0.981). They stay holes; see NOTES.md.",
+    "holes": 1,
+    "read_share": 0.981,
+    "note": "53 of 54: 49 by the key alone (0.907), four names by Hill’s pencil draft of the same wire (5134 pp. 3–4), in clear there. Cromwell is the hole.",
     "summary": "London warns against delay. Hill proposes that a Great Northern shareholder raise a question about the charter by injunction. The phonetic names are marked.",
     "contemporary": "contemporary_5134.txt",
     "reading_review": {
@@ -379,8 +375,9 @@
     "language": "en",
     "cipher_markup": "⟦⟧",
     "cipher_words": 27,
-    "holes": 1,
-    "read_share": 0.963,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "27 of 27: 26 by the key alone, shares by Hill’s pencil draft of the same wire (5265 p. 2).",
     "summary": "The Hearst estate wants a separate sale. Hill thinks he can obtain participation with the Exploration Company and says his object is to secure what Farrer wants.",
     "contemporary": "contemporary_5265.txt",
     "reading_review": {

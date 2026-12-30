@@ -413,3 +413,24 @@ The 10 May reading also lost a wrong mark (*h{+i}ndra*: 154 = hi gives it; it wa
 in passing: `texts/decryption_5891.txt` has *firmerrarat* where key v4 and v5 give *firmerarat* (00173L Lb).
 `RESULTS.md`, `results.json` and the page still give 789 of 831. Work by AI agents for Andrew Beling (ajbeling); counts and
 glosses checked by AI agents that did not build them; no person has checked the glosses.
+
+## 30 Dec 2026: 10 May, 11 June and 23 June 1679 counted with the chancery's words
+
+The rule given in PR #4889 (29 Dec 2026): a cipher word counts as read when it is written over the cipher or stands in a clear copy of the same
+message. In these three letters the chancery wrote its decipherment over the numbers of the leaves that were read (section of 25 Dec 2026), so the
+words that the key does not give whole count now. The count by the key alone stays beside it.
+
+| letter | key alone | + words over this letter | + value glossed on other letters | read now |
+|---|---|---|---|---|
+| 10 May 1679 | 96 of 102 (0.941) | 5: *Skånör, Carlshamn, ruinera, möieligh, ryttare* | 1: *Helsingborg* | **102 of 102** |
+| 11 June 1679 | 27 of 32 (0.844) | 4: *drager, något, visar, hosliggiande* | 1: *Helsingborg* | **32 of 32** |
+| 23 June 1679 | 53 of 58 (0.914) | 5: *menagerades, allehanda, provision, guarnizonens, betalande* | 0 | **58 of 58** |
+
+- `clear_words_2026-12-30.tsv` lists the sixteen words with their leaf, line and numbers and with what key v5 gives there; `recount_2026-12-30.py` checks
+  the list against the transcriptions and the readings and prints the counts.
+- *Helsingborg* is 347. Key v5 does not have it. It is glossed on two other letters, 00158L and 00158R (`hand_images_2312/second_batch/key_status.tsv`). The
+  record does not say that the chancery wrote it over 347 here, so we do not count it as such. Without it: 101 of 102 and 31 of 32.
+- The key, the transcriptions and the readings are unchanged. The words are those that Andrew Beling's agents reported from the leaves (PR #3984). We opened no
+  image for this recount, and no person has checked the glosses.
+- Catalogue 5973 stays at 49 of 52: it is a doublet without words above, and no glossed copy of it is known.
+- The folder's `fraction_read` (0.958) stays the count by the key alone: 889 of 928. With the sixteen words it is 905 of 928 (0.975).

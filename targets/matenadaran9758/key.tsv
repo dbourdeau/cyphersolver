@@ -1,0 +1,48 @@
+# Neutral visual sign inventory and key for Matenadaran MS 9758, f. 12b (p. 16), 1814.
+# Columns: sign	plain	source	visual_description	basis
+# source values:
+#   published             = sign form published in Mnatsakanyan 1974 Figs. II-III (15 letters, 19 sign entries with allographs)
+#   solver                = recovered automatically by blind simulated annealing (derive_key.py on bundled Agathangelos Grabar corpus, 18/20 unknown letters)
+#   context_expected_word = not recovered by blind derive_key.py (swapped pair s12/s16); set from expected Classical Armenian words (2/20 unknown letters)
+#   plain                 = unenciphered Armenian sign retained in the manuscript (s36 և ligature; s37 numeral Ա)
+s01	ա	published	arch with initial left curl (cursive l-arch)	Mnatsakanyan 1974 Fig. III.1,7 (աւ, սպիտակեսցի)
+s02	բ	published	vertical stem with two right bars/loops (F/B-like)	Mnatsakanyan 1974 Fig. III.3 (ուբ̄); confirmed արբեցո, բայց, Բ̄, ԺԲ̄
+s03	գ	solver	crossed fork/curved stem (G-like)	Blind SA (derive_key.py on Grabar); earlier mixed-corpus run set from expected words: անգամ, գիշեր, գետին, զգործն, գայցէ
+s04a	դ	published	T-bar glyph (allograph 1)	Mnatsakanyan 1974 Fig. II.6 (դ form 1); confirmed Դ̄, դ̄ր̄լ
+s04b	դ	published	upright d-loop with right curve (allograph 2)	Mnatsakanyan 1974 Fig. II.6 (դ form 2); confirmed դիր (L23)
+s04c	դ	published	curved loop with right descender (allograph 3)	Mnatsakanyan 1974 Fig. II.6 (դ form 3); confirmed կոկորդն, դիր, այդ, դեղնութիւն, դատարկի
+s05	ե	published	tall vertical stroke with bottom-right bowl	Mnatsakanyan 1974 Fig. III.7 (սպիտակեսցի); confirmed եփեա, գիշեր, քամեա, արբեցո, ծեփէ
+s06	զ	solver	2-like hook with flat horizontal base	Blind SA (derive_key.py): զջուրն, զզառիկ, զկոկորդն, զձէթն, զգործն, զայն, զի, նուազ
+s07	է	solver	curved hook with top horizontal bar	Blind SA (derive_key.py): խորովէ, կոկորդէն, կէս, ձէթն, կրկնակէ, գայցէ, Է̄
+s08	թ	solver	arch with right loop/tick	Blind SA (derive_key.py on Grabar); earlier mixed-corpus run set from expected words: փութայի, հաւկթին, դեղնութիւն, ձիթով, ձէթն
+s09	ժ	solver	curved loop with upper-left hook	Blind SA (derive_key.py): ժամ, ԺԲ̄
+s10	ի	published	tall vertical/slanted stroke with middle crossbar	Mnatsakanyan 1974 Fig. II.7, III.4,7 (իւ, ոսկի, սպիտակեսցի)
+s11	լ	solver	L-hook curving right at base	Blind SA (derive_key.py): լից, այլ, հանիալ, զլաւ, լուա, հալեսցի
+s12	խ	context_expected_word	tall vertical stem with upper-right loop/hook	Swapped with s16 (ձ) by blind SA on Grabar (3 occ.); set from expected words խորովէ ("roast", L05, L17), խմորով ("with dough", L07)
+s13	ծ	solver	curled loop with descending tail	Blind SA (derive_key.py on Grabar); earlier mixed-corpus run set from expected words: զգործն, ծեփէ, արծւի
+s14	կ	published	4/k-like fork with descending stem	Mnatsakanyan 1974 Fig. III.4,7 (ոսկի, սպիտակեսցի)
+s15	հ	solver	tall curved hook bending right	Blind SA (derive_key.py on Grabar); earlier mixed-corpus run set from expected words: հաւկթին, հանիալ, հրով, հալեսցի
+s16	ձ	context_expected_word	tall 3/double-curved vertical stem	Swapped with s12 (խ) by blind SA on Grabar (5 occ.); set from expected words ձիթով ("with oil", L23), ձէթն ("the oil", L23, L26), զձէթն (L25), ձէթ (L27)
+s17	ղ	solver	7-like hook with lower curve	Blind SA (derive_key.py): իւղ, աղայ, դեղնութիւն, մաղն, մաղման, թաղէ
+s18	ճ	solver	oval loop with flat top bar	Blind SA (derive_key.py; singleton): զճիւէն (L10)
+s19	մ	solver	tall cursive J/S stroke	Blind SA (derive_key.py): մաս, մի, մնայ, մինչև, անգամ, կամ, քամեա, միջն, ժամ
+s20	յ	solver	lowercase j-hook with bottom-left curl	Blind SA (derive_key.py): մնայ, տայ, չորանայ, այլ, այդ, բայց, զայն, այնչափ, գայցէ, աղայ
+s21	ն	published	numeral-6 shape	Mnatsakanyan 1974 Fig. III.5,6 (նոսր, ջուրն)
+s22	շ	solver	S/2-curve without flat foot	Blind SA (derive_key.py on Grabar); earlier mixed-corpus run set from expected words: նշատրի, գիշեր, զնշա
+s23	ո	published	circle with 1 dot underneath	Mnatsakanyan 1974 Fig. II.2,8, III.4,5,6 (ո, ու, ոսկի, նոսր, ջուրն)
+s24	չ	solver	loop with bottom descender	Blind SA (derive_key.py): չորացո, չորանայ, չի, մինչև, ոչ, այնչափ
+s25a	պ	published	hooked-loop p (allograph 1)	Mnatsakanyan 1974 Fig. II.5 (պ form 1); confirmed պատրաստ, ապա
+s25b	պ	published	open bowl p (allograph 2)	Mnatsakanyan 1974 Fig. II.5 (պ form 2)
+s25c	պ	published	crossed-loop X-shape (allograph 3)	Mnatsakanyan 1974 Fig. II.5, III.2,7 (պ form 3, ոպ, սպիտակեսցի); confirmed անպ, զինպս
+s26	ջ	published	curved hook with flat bottom-left curl	Mnatsakanyan 1974 Fig. III.6 (ջուրն); confirmed ջուր, միջն, մէջ
+s27	ռ	solver	low horizontal wave/stroke	Blind SA (derive_key.py): զզառիկ, առ
+s28	ս	published	circle with 2 dots above	Mnatsakanyan 1974 Fig. II.3, III.4,5,7 (ս, ոսկի, նոսր, սպիտակեսցի)
+s29	վ	solver	descending hook with upper-left tick	Blind SA (derive_key.py): խորովէ, խմորով, ձիթով, հրով, վէրն, վր̄
+s30	տ	published	vertical figure-8	Mnatsakanyan 1974 Fig. II.1, III.7 (տ, սպիտակեսցի)
+s31	ր	published	small p-like loop with left descender	Mnatsakanyan 1974 Fig. III.5,6 (նոսր, ջուրն)
+s32	ց	published	curved y-tail	Mnatsakanyan 1974 Fig. III.7 (սպիտակեսցի); confirmed լից, չորացո, արբեցո, բայց, կաց, գայցէ
+s33	ւ	published	circle with right-downward hooked tail	Mnatsakanyan 1974 Fig. II.4,7,8, III.3,6 (ւ, իւ, ու, ուրբ, ջուրն)
+s34	փ	solver	vertical stroke with middle oval	Blind SA (derive_key.py on Grabar); earlier mixed-corpus run set from expected words: փութայի, եփեա, եփէ, ծեփէ, այնչափ
+s35	ք	solver	crossed stroke with lower curve	Blind SA (derive_key.py on Grabar); earlier mixed-corpus run set from expected words: քամեա, քար, քարն, քարէդ
+s36	և	plain	plain cursive Armenian և ligature	Unenciphered Armenian ligature; 24 standalone "and" tokens are marked {և} as clear text and excluded from cipher counts; 7 occurrences remain inside enciphered words (մինչև x3, տերևին x1, սև x3)
+s37	Ա	plain	Armenian numeral A (1)	Plain/overbarred Armenian numeral Ա̄ (L14)

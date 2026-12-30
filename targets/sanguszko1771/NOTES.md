@@ -1,7 +1,6 @@
 # sanguszko1771: Józef Sanguszko to his mother Barbara Sanguszkowa, 4 November [1768-1771], a sign cipher with its decipherment of the time (DECODE R7523; part of catalogue 444)
 
-Status: read in part (19 Dec 2026): 98 of 104 cipher words given letter for letter by the key (94.2%, strict count);
-every one of the six holes is blocked from outside (signs seen once, a blot, an unglossed last mark). Key rebuilt from the period decipherment and passed a
+Status: read in part (state left to the maintainers). With the contemporary interlinear decipherment written above the cipher lines, 100 of 104 cipher words count as read (96.2%, 4 holes; see "Recount of 30 December 2026"). By key v2 alone, 98 of 104 cipher words come out letter for letter (94.2%, strict count of 19 Dec 2026), with every remaining hole blocked from outside (signs seen once, a blot, an unglossed last mark). Key rebuilt from the period decipherment and passed a
 held-out test (11 Dec 2026); the v2 key of 19 Dec 2026 is not covered by that test (see Tests).
 
 **Result first.** We rebuilt the key from the decipherment written between the lines by its first reader.
@@ -171,6 +170,16 @@ The six holes:
 - the last mark of C13 after *odmieni.*: the ß-like sign with a z-stroke over it, unglossed by the decipherer, and not
   clearly cipher or clear text by its ink.
 
+## Recount of 30 December 2026
+
+Daniel Bourdeau decided in PR #4889 (and PR #4993) that a cipher word spoilt by the clerk or resting on a single-occurrence sign counts as read when the contemporary decipherment written over the cipher gives it clearly. Two of the six key-alone holes stand unambiguously in the interlinear decipherment (`transcription/gloss_v2.txt`, lines G11–G12, checked at 3x by the cold check of 11 Dec 2026): *moge* (C11, `wydziwic sie nie moge co to znaczy`) and *częsci* (C12, `nic niemam wzmianki y częsci iuz`), listed in [clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv).
+
+| Text | Cipher words | By key v2 alone | With the interlinear decipherment |
+|---|---:|---:|---:|
+| DECODE R7523 (`img33987`) | 104 | 98 (0.942, 6 holes) | **100 (0.962, 4 holes)** |
+
+Four holes stay open: *ułożyć* (C01: the decipherer wrote a T-like letter, `uT ozycz`, not a clear *ł*), *bardziej* second half (C03: an ink blot covers cipher and decipherment alike), *vieux* (C05: `gloss_v2.txt` reads *aieux* against `gloss_A.txt` *vieux*), and the unglossed last mark of C13. No image was opened for this recount; `python3 targets/sanguszko1771/recount.py --check` checks `clear_words_2026-12-30.tsv` and `profile.json` against `reading/READING_table.tsv` and `transcription/gloss_v2.txt`. `scripts/reading_count.py` and `docs/_replay.py sanguszko1771 --check` stay unchanged and pass. The state `read in part` and `reading_review` are left as they were. No person has checked this recount.
+
 Gist: Sanguszko asks his mother's advice on going abroad. The elders should arrange it. Orders must be given on the
 estates, "et cela suivant les vieux". The place must be near the border: Wro: (Wrocław?), Gdańsk or Königsberg. Zamoyski is to be consulted, being "too
 honest a man not to tell you". He wonders that he has had no word about Repnin, and expects that Saldern's arrival
@@ -182,12 +191,12 @@ will change things.
   no other letter of this alphabet; the decipherer's letter over it is T-like, not a clear ł.
 - *bardziej*, second half (C03, tokens 2-4) - blocker: illegible; an ink blot covers the cipher and the decipherment of
   the time; no other image.
-- *vieux* (C05, the centred-stem 9) - blocker: too-short; the x-sign occurs once.
-- *mogę* (C11) - blocker: too-short; the writer enciphered a (a clear 5) for o, and the T-sign (ę?) occurs once.
-- *części* (C12) - blocker: too-short; the Z/7 sign [n27] occurs once, beside a closed 4 retouched in dark ink.
+- *vieux* (C05, the centred-stem 9) - blocker: too-short; the x-sign occurs once, and the gloss rereading gives *aieux*.
 - the last mark of C13 (after *odmieni.*) - blocker: too-short; the ß-like sign with a z-stroke over it has no value
   (the ß-sign occurs only here and in *ułożyć*), the decipherer wrote nothing over it, and the ink does not tell whether
   it is cipher or the first letter of the clear sentence that follows.
+
+Not gaps in the reading: *mogę* (C11) and *części* (C12), which stand clearly in the interlinear decipherment written above the cipher lines (`transcription/gloss_v2.txt`; `clear_words_2026-12-30.tsv`). The single-occurrence T-sign and Z/7 sign still need another letter in this alphabet to settle their key values independently.
 
 ## Open checks (not unread text)
 

@@ -1,0 +1,44 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+042-0867	c00 c87 c67 c21 c31 c09	arafbaafadapaeaoamak	[####]	unread
+042-0867	c00 c87 c67 c21 c31 c09	arafbaafadapaeaoamak	[################]	unread
+042-0867	c83 c14 c34 c60 c31 c04 c22 c65 c56	bbaaambmanakaobaalaqak	[######################]	unread
+042-0867	c78	ahaa	[####]	unread
+042-0867	c53 c31 c40 c00 c04	alapaoadarafba	[##############]	unread
+042-0867	c65 c00 c39 c69 c71	aqarafbhaoafaqap	[################]	unread
+042-0867	c07 c20 c88 c71 c85 c21 c00 c04 c04 c91 c00 c24 c10	aqapafbbapaqapaaaearafbabaaqafarafanafaoak	[##############]	unread
+042-0867	c07 c20 c88 c71 c85 c21 c00 c04 c04 c91 c00 c24 c10	aqapafbbapaqapaaaearafbabaaqafarafanafaoak	[############]	unread
+042-0867	c07 c20 c88 c71 c85 c21 c00 c04 c04 c91 c00 c24 c10	aqapafbbapaqapaaaearafbabaaqafarafanafaoak	[################]	unread
+042-0867	c07 c96 c77 c56 c79	aqapbaakamaaakbbaf	aqapbablamaaakbbaf	polyphony
+042-0867	c04 c41 c21 c11 c61 c20 c71	baamafaebnbkafaqap	[##################]	unread
+042-0867	c97	aebc	[####]	unread
+042-1262	c93 c57	baapaqaa	[###########]	unread
+042-1262	c50 c03 c04 c34 c60 c80	bcaqakbabmanakaoap	[################]	unread
+042-1262	c07 c20 c88 c71 c65 c12 c10 c33 c13 c84 c04 c99	aqapafbbapaqapaqarakaoakanaaabafbbbabo	[##############]	unread
+042-1262	c07 c20 c88 c71 c65 c12 c10 c33 c13 c84 c04 c99	aqapafbbapaqapaqarakaoakanaaabafbbbabo	[########################]	unread
+042-1262	c28	apbb	[###############]	unread
+042-1262	c51 c72 c23 c20	araaacalafaf	[##]	unread
+042-1262	c30 c04 c22 c72 c50 c34	anapbaalacbcbm	[##############]	unread
+042-1262	c37 c70 c30 c36 c80 c04 c84 c99	acapahanapagaoapbabbbo	[######################]	unread
+042-1262	c66	agaa	[####]	unread
+042-1262	c04 c85 c55 c90 c99 c69	baaaaranboaoaf	[##############]	unread
+042-1262	c35	be	[##]	unread
+042-1262	c28 c50 c86 c82 c65 c46 c83 c84 c04 c04 c99	apbbbcbbbcaeaaaqblbbaabbbababo	[##############]	unread
+042-1262	c28 c50 c86 c82 c65 c46 c83 c84 c04 c04 c99	apbbbcbbbcaeaaaqblbbaabbbababo	[################]	unread
+042-1262	c52 c55 c33 c10 c11 c84 c79 c41 c40 c51 c74 c07 c96 c77 c46 c79	bgafaranaaaoakbnbbbbafamafadaraaanblaqapbaakamaablbbaf	[################]	unread
+042-1262	c52 c55 c33 c10 c11 c84 c79 c41 c40 c51 c74 c07 c96 c77 c46 c79	bgafaranaaaoakbnbbbbafamafadaraaanblaqapbaakamaablbbaf	[##]	unread
+042-1262	c52 c55 c33 c10 c11 c84 c79 c41 c40 c51 c74 c07 c96 c77 c46 c79	bgafaranaaaoakbnbbbbafamafadaraaanblaqapbaakamaablbbaf	[##################]	unread
+042-1262	c52 c55 c33 c10 c11 c84 c79 c41 c40 c51 c74 c07 c96 c77 c46 c79	bgafaranaaaoakbnbbbbafamafadaraaanblaqapbaakamaablbbaf	[##################]	unread
+042-1262	gap	{gap}	[#]	no-value
+042-1262	gap	{gap}	[#]	no-value
+042-1262	c65 c12 c19 c40 c14 c40 c45 c00 c93 c04 c00 c22 c05	aqarakabadamadamaparafbaapbaarafalak	[############]	unread
+042-1262	c65 c12 c19 c40 c14 c40 c45 c00 c93 c04 c00 c22 c05	aqarakabadamadamaparafbaapbaarafalak	[##############]	unread
+042-1262	c65 c12 c19 c40 c14 c40 c45 c00 c93 c04 c00 c22 c05	aqarakabadamadamaparafbaapbaarafalak	[##########]	unread
+042-1262	gap	{gap}	[#]	no-value
+042-1262	gap	{gap}	[#]	no-value
+043-0581	c06	{c06}	[#]	no-value
+043-0581	c55 c50 c74 c31 c04	arbcanblaoba	[#################]	unread
+043-0581	gap	{gap}	[#####################]	no-value
+043-0581	c59 c20 c04 c04 c50	apafbababc	[##########]	unread
+043-0581	c06	{c06}	[#]	no-value
+043-0581	c72 c46 c70 c29 c51 c72 c41 c10 c56	acblahaeaparaaacamafaoakak	[##########################]	unread

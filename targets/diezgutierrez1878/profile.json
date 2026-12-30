@@ -103,6 +103,42 @@
     "from": "San Luis Potosí",
     "to": "Mexico City"
    }
+  },
+  {
+   "id": "11891 p. 203",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11891, PDF p. 203",
+   "date": "1878-07-24",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found in the file by the contributor.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 166,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11891.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=203",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -201,6 +237,12 @@
     "key matching"
    ],
    "what": "Issue #4623: the key, unchanged, on a third telegram of Díez Gutiérrez (31 July 1878, exp. 11738 p. 24): 92 of 92 groups agree with the clear copy of the ministry. Repeated by script.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram (issue #5240) run through the key by script: 25 of 31 cipher words straight from the key, 0 more from the clear copies, 6 not settled.",
    "result": "worked"
   }
  ],
@@ -303,6 +345,29 @@
      "date": "2026-12-28",
      "note": "Plain Spanish; all 19 cipher words come whole from the key. Not compared with the scan. No person has checked it."
     }
+   },
+   {
+    "doc": "11891 p. 203",
+    "label": "24 July 1878, Díez Gutiérrez: Martínez, Palacios and Amador at Salado",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_11891.txt",
+    "decryption": "decryption_11891.txt",
+    "reading": "reading_11891.md",
+    "reading_section": "## 24 July 1878, Díez Gutiérrez: Martínez, Palacios and Amador at Salado",
+    "translation": "translation_11891.md",
+    "summary": "The rebels reached Salado and split into two parties; cavalry has left after them.",
+    "cipher_words": 31,
+    "holes": 6,
+    "read_share": 0.806,
+    "note": "25 of 31 cipher words straight from the key, 0 more from the clear copy of the time, 6 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5240 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: the sentences hold together, with holes; read in part. Not compared with the scan in the review. No person has checked it."
+    }
    }
   ],
   "credits": [
@@ -330,6 +395,20 @@
     "date": "2026-12-28",
     "note": "Copy and reading of T3. With Claude Opus 5.6; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4623"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5240"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5240"
    }
   ],
   "gaps": [
@@ -342,6 +421,11 @@
     "item": "Unattested rare letters (k, ñ, rr, w, x) in the 1878 San Luis Potosí key",
     "blocker": "no-key-material",
     "detail": "Absent from T1, T2, and witness W1."
+   },
+   {
+    "item": "11891 p. 203: 6 of 31 words not settled",
+    "blocker": "no-key-material",
+    "detail": "No clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value."
    }
   ]
  }

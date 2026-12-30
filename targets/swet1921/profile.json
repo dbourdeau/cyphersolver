@@ -699,7 +699,7 @@
     {
       "id": "592",
       "read": "read in part",
-      "shelfmark": "CAW I.301.8.660/3 p. 57",
+      "shelfmark": "CAW I.301.8.660/3 p. 57; second Polish copy CAW I.301.8.660/3 p. 58 (lower)",
       "date": "1 July 1921",
       "year": 1921,
       "country": "Soviet Russia",
@@ -764,7 +764,7 @@
     },
     {
       "id": "661",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW I.301.8.660/2 p. 5 · CAW I.301.8.660/2 p. 6",
       "date": "18 July 1921",
       "year": 1921,
@@ -962,8 +962,8 @@
     },
     {
       "id": "184",
-      "read": "read in part",
-      "shelfmark": "CAW I.301.8.660/4 p. 63",
+      "read": "read",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 57–58 (SWET 184) · catalogue 6454; damaged Polish copy CAW-WBH I.301.8.660 part 4, PDF p. 63",
       "date": "5 April 1921",
       "year": 1921,
       "country": "Soviet Russia",
@@ -983,10 +983,10 @@
         "file": "texts/184/cipher.txt"
       },
       "transcription": {
-        "by": "mixed",
-        "image_quality": "poor",
-        "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=63",
-        "notes": "Archive transcription with OCR and model assistance. Body fields before edits, excluding opener and service counters. See wires.json for alterations and source links."
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=57",
+        "notes": "Opener 64028 and 93 body groups on CAW I.301.8.660/1 pp. 57–58, excluding service counters (00050 at p. 58 row 6 col 5 is a literal cipher group). Zero masks, edits or shifts; replaces damaged 660/4 p. 63 (moved to copies.json). Checked twice blind against native scans (Google Gemini 4 Neon and Carbon); no human check."
       },
       "places": {
         "from": "Berlin",
@@ -1061,7 +1061,7 @@
     },
     {
       "id": "264",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW I.301.8.660/4 p. 10 · CAW I.301.8.660/4 p. 11",
       "date": "19 April 1921",
       "year": 1921,
@@ -1259,7 +1259,7 @@
     },
     {
       "id": "352",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW I.301.8.660/4 p. 121 · CAW I.301.8.660/4 p. 122",
       "date": "9 May 1921",
       "year": 1921,
@@ -1325,7 +1325,7 @@
     },
     {
       "id": "402",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW I.301.8.660/5 p. 1 · CAW I.301.8.660/5 p. 2",
       "date": "19 May 1921",
       "year": 1921,
@@ -1424,7 +1424,7 @@
     },
     {
       "id": "375",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW I.301.8.660/5 p. 11",
       "date": "13 May 1921",
       "year": 1921,
@@ -2414,7 +2414,7 @@
     },
     {
       "id": "170",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00 · M316-041-0788",
       "date": "2 April 1921",
       "year": 1921,
@@ -3272,7 +3272,7 @@
     },
     {
       "id": "672",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00 · M316-044-0186",
       "date": "19 July 1921",
       "year": 1921,
@@ -3932,7 +3932,7 @@
     },
     {
       "id": "379",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00 · M316-042-0862 (third telegram, Funkspruch 379)",
       "date": "14 May 1921",
       "year": 1921,
@@ -4094,6 +4094,105 @@
         "from": "Berlin",
         "to": "Moscow"
       }
+    },
+    {
+      "id": "666",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 2, PDF p. 6 (SWET 666) · catalogue 6340; second truncated Polish copy CAW-WBH I.301.8.660 part 2, PDF p. 16",
+      "date": "17 July 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 110,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/666/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=6",
+        "notes": "Missing opener (?????) and 110 surviving body groups on CAW I.301.8.660/2 p. 6, excluding service counters. Two groups lost in block 1 (I1 I18, physically fixed by second copy p. 16 in copies.json); two typewriter overstrikes (6?196, 986?9) kept masked on the primary sheet. Read twice blind against native scans (Google Gemini 4 Neon and Carbon); no human check."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
+    },
+    {
+      "id": "641",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 3, PDF p. 39 (SWET 641, Polish intercept nr 152) · catalogue 9007",
+      "date": "13 July 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 180,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/641/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=39",
+        "notes": "Opener 02846 and 180 surviving body groups on CAW I.301.8.660/3 p. 39, excluding service counters. Two lost five-digit groups (I2 before counter 00025 and I113 before 26036 between 00800[=00100] and 00125); faint 3?129 and overstruck 474?2 kept masked. Read twice blind against native scans (Google Gemini 4 Neon and Carbon); no human check."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
+    },
+    {
+      "id": "288",
+      "read": "not read",
+      "shelfmark": "CAW-WBH I.301.8.660 part 4, PDF p. 28 (upper telegram, SWET 288) · catalogue 6451",
+      "date": "23 April 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 80,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/288/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "poor",
+        "source": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=28",
+        "notes": "Opener 28460 and 80 surviving body groups on CAW I.301.8.660/4 p. 28 upper, excluding service counters and hyphen-struck duplicate 68347 12209. Five contiguous groups lost in block 2 after 64636b (I29+5); four typewriter overstrikes (63?2?, 296??, 24?19, 122?9) kept masked. Read twice blind against native scans (Google Gemini 4 Neon and Carbon); no human check."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
     }
   ],
   "system": {
@@ -4136,13 +4235,13 @@
       "cleartext context",
       "crib"
     ],
-    "human_role": "Craig Vander Galien reviewed the first edition only. His review does not cover no. 458, the 24 December 2026 scan/second-copy updates (prepared with Google Gemini and Anthropic Claude), the 27 December 2026 re-reads of nos. 404, 192 and 590 and addition of no. 424, or the 28 December 2026 scan corrections to nos. 278M, 727, 446, 285, 619, 403, 264 and 684 and addition of four second copies and of nos. 247, 198, 379, 208, 561, 0437 and 526 (prepared with Google Gemini 4 Neon; internal adversarial review: Google Gemini 4 Carbon), all of which have had internal model review only and no human review. Nos. 621, 619, 676 and 322 have no human reader of the Russian. No. 590 was submitted by David Oranchak, worked with Claude; no human reader of the Russian is recorded.",
+    "human_role": "Craig Vander Galien reviewed the first edition only. His review does not cover no. 458, the 24 December 2026 scan/second-copy updates (prepared with Google Gemini and Anthropic Claude), the 27 December 2026 re-reads of nos. 404, 192 and 590 and addition of no. 424, or the 28 December 2026 scan corrections to nos. 278M, 727, 446, 285, 619, 403, 264 and 684 and addition of four second copies and of nos. 247, 198, 379, 208, 561, 0437 and 526 (prepared with Google Gemini 4 Neon; internal adversarial review: Google Gemini 4 Carbon), or the 29 December 2026 additions of nos. 666, 641 and 288, second copies of nos. 184 and 592, and 60% status reclassifications (prepared with Google Gemini 4 Neon; internal review: Google Gemini 4 Carbon), all of which have had internal model review only and no human review. Nos. 621, 619, 676 and 322 have no human reader of the Russian. No. 590 was submitted by David Oranchak, worked with Claude; no human reader of the Russian is recorded.",
     "models": [
       "OpenAI Codex",
       "Google Gemini",
       "Anthropic Claude"
     ],
-    "last_date": "2026-12-28"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -4409,6 +4508,12 @@
       "result": "worked"
     },
     {
+      "date": "2026-12-29",
+      "kind": "reading",
+      "what": "Added nos. 666 (catalogue 6340, 50/71, order 071 of David Oranchak and joaocpst-code, with truncated copy p. 16 in copies.json and alternatives.tsv), 641 (catalogue 9007, 67/105, order 041 of David Oranchak and joaocpst-code), and 288 (catalogue 6451, 10/41, order 077 of David Oranchak and agp1p7, decoded, not read); upgraded no. 184 from damaged 660/4 p. 63 (moved to copies.json) to complete reception 660/1 pp. 57–58 (33/55 -> 53/53 = 100%, read, identifying Gutmacher); added second copy 660/3 p. 58 lower for no. 592 in copies.json and blank-only fills in alternatives.tsv (primary kept at 66/92; parallel 84/91 outside counts); and reclassified eight published texts under 60% (170, 264, 352, 375, 379, 402, 661, 672) to decoded, not read outside the total. New counted total: 6293/7618 (82.61%) across 110 counted dispatches (127 total, 17 decoded, not read). Orders 041, 071 and 077 kept out of pool.tsv, pool_added.tsv and bare catalogue.tsv cells. Prepared with Google Gemini 4 Neon; internal review by Google Gemini 4 Carbon; no human review.",
+      "result": "worked"
+    },
+    {
       "date": "2026-12-30",
       "kind": "verification",
       "what": "George Lasry's ww1ciphers reading of no. 269 (catalogue 6461; order 086, Russian table) checked against texts/269/literal.txt from replay.py (our transcription, key.tsv, pool.tsv 086). His groups equal ours. 2 words key-verified: Это (literal ето; our edition had the emendation Эта) and у (divided from подро?нос?у). His other values fill pairs that are illegible digits in our transcription: restorations, not counted. 269 stays decoded, not read (12/55 words); fraction_read unchanged.",
@@ -4555,6 +4660,30 @@
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/15301",
         "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): ww1ciphers m/15301 (https://www.ww1ciphers.com/m/15301); NARA, RG 59, M316, roll 41, frame 0873, April 16, 1921 (https://www.ww1ciphers.com/m/9349). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verification of 30 Dec 2026 (lasry_verification.tsv), no. 269 only: of the units he reads and we did not, 2 are key-verified (Это, у) and counted in no. 269, which stays decoded, not read; his other values fill digits illegible in our transcription and are not counted."
+      },
+      {
+        "who": "oranchak",
+        "role": "key or decipherment used",
+        "covers": "nos. 666, 641, 288",
+        "date": "2026-12-21",
+        "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen",
+        "note": "SWET column orders 071 (issue #3005 and swet_open/new_orders.tsv), 041 (#11237) and 077 (#9100), published on 21 December 2026 and here applied unchanged to nos. 666, 641 and 288."
+      },
+      {
+        "who": "joaocpst-code",
+        "role": "key or decipherment used",
+        "covers": "nos. 666, 641",
+        "date": "2026-12-27",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/4396",
+        "note": "SWET column orders 041 (targets/swet1921no598, PR #4396; also targets/swet1921latin_no600) and 071 (targets/swet1921no193, PR #4494), applied unchanged to nos. 641 and 666 (kept out of pool.tsv, pool_added.tsv and bare catalogue.tsv cells)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "key or decipherment used",
+        "covers": "no. 288",
+        "date": "2026-12-22",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/3097",
+        "note": "23-column SWET order 077 (targets/lutovinov1921no349, PR #3097), applied unchanged to no. 288 (kept out of pool.tsv, pool_added.tsv and bare catalogue.tsv cells)."
       }
     ],
     "texts": [
@@ -5142,7 +5271,7 @@
         "cipher_words": 92,
         "holes": 26,
         "read_share": 0.717391,
-        "note": "Order 047. Estimated divisions. Bracketed repairs and doubtful words count as holes. Bare gaps have unknown extent."
+        "note": "Order 047 (width 28, fill 3). Primary CAW I.301.8.660/3 p. 57 stays untouched at 66/92 literal words; second Polish copy CAW I.301.8.660/3 p. 58 lower (C660_3-058_02 in copies.json) supplies blank-only fills recorded in alternatives.tsv (84/91 parallel reading, outside primary counts)."
       },
       {
         "doc": "464",
@@ -5183,7 +5312,7 @@
         },
         "label": "No. 661 · 18 July 1921 · catalogue 6326",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/661/cipher.txt",
         "decryption": [
           "texts/661/literal.txt",
@@ -5345,7 +5474,7 @@
         },
         "label": "No. 184 · 5 April 1921 · catalogue 6454",
         "language": "ru",
-        "state": "read in part",
+        "state": "read",
         "transcription": "texts/184/cipher.txt",
         "decryption": [
           "texts/184/literal.txt",
@@ -5354,11 +5483,11 @@
         "reading": "texts/184/ru.txt",
         "translation": "texts/184/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Oil interests and reports of British purchases in Baltic ports.",
-        "cipher_words": 55,
-        "holes": 22,
-        "read_share": 0.6,
-        "note": "Order 010. Estimated divisions. Bracketed repairs and doubtful words count as holes. Bare gaps have unknown extent."
+        "summary": "Oil interests and reports of British purchases in Baltic ports, including Gutmacher in Reval.",
+        "cipher_words": 53,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "Order 010 (width 29, fill 3). Complete reception CAW I.301.8.660/1 pp. 57–58 replaces damaged 660/4 p. 63 (moved to copies.json) with zero masks, edits or shifts: 53/53 literal words (100.0%), identifying the Reval firm as Gutmacher."
       },
       {
         "doc": "327",
@@ -5427,7 +5556,7 @@
         },
         "label": "No. 264 · 19 April 1921 · catalogue 6460",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/264/cipher.txt",
         "decryption": [
           "texts/264/literal.txt",
@@ -5581,7 +5710,7 @@
         },
         "label": "No. 352 · 9 May 1921 · catalogue 6484",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/352/cipher.txt",
         "decryption": [
           "texts/352/literal.txt",
@@ -5635,7 +5764,7 @@
         },
         "label": "No. 402 · 19 May 1921 · catalogue 6533",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/402/cipher.txt",
         "decryption": [
           "texts/402/literal.txt",
@@ -5716,7 +5845,7 @@
         },
         "label": "No. 375 · 13 May 1921 · catalogue 6538",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/375/cipher.txt",
         "decryption": [
           "texts/375/literal.txt",
@@ -6526,7 +6655,7 @@
         },
         "label": "No. 170 · 2 April 1921 · catalogue 669",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/170/cipher.txt",
         "decryption": [
           "texts/170/literal.txt",
@@ -7228,7 +7357,7 @@
         },
         "label": "No. 672 · 19 July 1921 · catalogue 669",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/672/cipher.txt",
         "decryption": [
           "texts/672/literal.txt",
@@ -7754,7 +7883,7 @@
           "note": "One sentence about a correspondent who wishes to travel to Russia; 13 of 22 words. The persons she refers to are partly guesses. George Lasry has a reading on ww1ciphers.com. The scan was not compared by this reviewer."
         },
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/379/cipher.txt",
         "decryption": [
           "texts/379/literal.txt",
@@ -7865,41 +7994,98 @@
         "holes": 49,
         "read_share": 0.209677,
         "note": "Order 026 (width 29, fill 4), recovered here from this telegram: 22 columns from the ciphertext alone, two more from words, five not determined (placeholders in wires.json, they hold only lost digits). Estimated divisions. Bracketed repairs count as holes. The test mean uses the scorer of indicators.py; the 200 draws are same-effort searches on shuffled texts, reported in NOTES.md."
+      },
+      {
+        "doc": "666", "reading_review": {"grade": "B", "by": "PR review of #5372 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: the Germans must be let in, who in particular is to be settled with Lomonosov, and the matter went the wrong way through the railway ministry. Three complete sentences; 50 of 71 words exact, the numbers and dates at the start are mostly damaged."},
+        "label": "No. 666 · 17 July 1921 · catalogue 6340",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/666/cipher.txt",
+        "decryption": [
+          "texts/666/literal.txt",
+          "texts/666/pairs.tsv"
+        ],
+        "reading": "texts/666/ru.txt",
+        "translation": "texts/666/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Admitting the Germans, deciding the list with Lomonosov, and friction over routing through Narkomput.",
+        "cipher_words": 71,
+        "holes": 21,
+        "read_share": 0.704225,
+        "note": "Order 071 (width 20, fill 2; published by David Oranchak on 21 Dec 2026 and in targets/swet1921no193 by joaocpst-code, PR #4494) applied unchanged to CAW I.301.8.660/2 p. 6 (edits I1 I18, physically fixed by truncated second copy p. 16 P6340 in copies.json and alternatives.tsv). Two overstrikes (6?196, 986?9) stay masked and об\"ясняется=объясняется counts as an editorial hole: 50/71 literal words (70.42%, 21 holes)."
+      },
+      {
+        "doc": "641", "reading_review": {"grade": "B", "by": "PR review of #5372 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: the demand for a mixed commission is called a tactical mistake, with the state of Polish policy. The sense is clear throughout, but 38 of 105 words need a corrected letter."},
+        "label": "No. 641 · 13 July 1921 · catalogue 9007",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/641/cipher.txt",
+        "decryption": [
+          "texts/641/literal.txt",
+          "texts/641/pairs.tsv"
+        ],
+        "reading": "texts/641/ru.txt",
+        "translation": "texts/641/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "[?Lapinsky] / Michalski (no. 1[?1]6) criticizes Moscow’s demand for a mixed commission as a tactical mistake during Skirmunt’s conflict with Piłsudski and worsening Franco-Polish relations.",
+        "cipher_words": 105,
+        "holes": 38,
+        "read_share": 0.638095,
+        "note": "Order 041 (width 24, fill 2; published by David Oranchak on 21 Dec 2026 and by joaocpst-code in targets/swet1921no598, PR #4396, and targets/swet1921latin_no600) applied unchanged to CAW I.301.8.660/3 p. 39 (edits I2 I113 for two lost five-digit groups). Faint 3?129 and overstruck 474?2 stay masked: 67/105 literal words (63.81%, 38 holes; 68/105 if faint 36129 is unmasked)."
+      },
+      {
+        "doc": "288",
+        "label": "No. 288 · 23 April 1921 · catalogue 6451",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "texts/288/cipher.txt",
+        "decryption": [
+          "texts/288/literal.txt",
+          "texts/288/pairs.tsv"
+        ],
+        "reading": "texts/288/ru.txt",
+        "translation": "texts/288/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Cipher-only traffic for [?Fedorovsky]’s commission, a request for fresh credits, and a 60-person transport via Reval with [?Rotmund].",
+        "cipher_words": 41,
+        "holes": 31,
+        "read_share": 0.243902,
+        "note": "Order 077 (width 23, fill 1; published by David Oranchak on 21 Dec 2026 and by agp1p7 in targets/lutovinov1921no349, PR #3097) applied unchanged to CAW I.301.8.660/4 p. 28 upper (edits I29+5 for five contiguous lost groups after 64636b). Four overstrikes stay masked: 10/41 literal words (24.39%, 31 holes; 11/41 unmasked). Classed decoded, not read and excluded from the counted total."
       }
     ],
-    "fraction_read": 0.803404,
+    "fraction_read": 0.82607,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "6420/7991 estimated cipher words over the 116 bodies read or read in part. The eight decoded, not read (181, 269, 446, 526, 0120, 240, 241, 278 of 21 April) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included: two words of no. 269, a text not counted, so the figure is unchanged.",
+    "fraction_read_source": "6293/7618 estimated cipher words over the 110 bodies read or read in part. The seventeen decoded, not read (170, 181, 240, 241, 264, 269, 278 of 21 April, 288, 352, 375, 379, 402, 446, 526, 661, 672, 0120; all under 60% literal words) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included: two words of no. 269, a text not counted, so the figure is unchanged.",
     "validation": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 33966,
+      "tokens": 34810,
       "types": 96,
-      "tokens_per_type": 353.81,
-      "score": -2.525,
+      "tokens_per_type": 362.6,
+      "score": -2.526,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.884,
+          "mean": -4.883,
           "sd": 0.115,
-          "max": -4.603,
+          "max": -4.602,
           "z": 20.5,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.129,
-          "sd": 0.006,
-          "max": -4.123,
-          "z": 277.2,
+          "mean": -4.123,
+          "sd": 0.008,
+          "max": -4.115,
+          "z": 212.3,
           "p": 0.1429
         }
       },
-      "power": -3.536,
+      "power": -3.747,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.525; polyphony 0.0; 2647 unread tokens left out; annealer on the real text from random keys reached -3.536"
+      "notes": "claimed per-occurrence score -2.526; polyphony 0.0; 2721 unread tokens left out; annealer on the real text from random keys reached -3.747"
     },
     "gaps": [
       {
@@ -7991,6 +8177,26 @@
         "item": "526, 27 lost groups and five columns of order 026",
         "blocker": "illegible",
         "detail": "Both Polish copies lost the same 27 groups between counters 00025 and 00075. They hold every digit of five columns, so the places of these columns cannot be fixed and most words have a hole. A copy from another station, or a second telegram on order 026, would settle both."
+      },
+      {
+        "item": "666, two lost block-1 groups, two overstrikes and interior slips",
+        "blocker": "illegible",
+        "detail": "Primary CAW I.301.8.660/2 p. 6 loses the opener and two block-1 groups (I1 I18, physically confirmed by truncated second copy p. 16 in copies.json and alternatives.tsv) and carries two overstrikes (6?196, 986?9) plus 1921 sheet slips, leaving 21 of 71 words bracketed."
+      },
+      {
+        "item": "641, two lost groups and crisp 1921 sheet slips",
+        "blocker": "illegible",
+        "detail": "CAW I.301.8.660/3 p. 39 loses two five-digit groups (I2 and I113), has faint 3?129 and overstruck 474?2, and carries 29 crisp 1921 wireless or typist digit slips with no second reception, leaving 38 of 105 words bracketed."
+      },
+      {
+        "item": "288, five lost block-2 groups and four overstrikes",
+        "blocker": "illegible",
+        "detail": "CAW I.301.8.660/4 p. 28 upper loses five contiguous groups after 64636b (I29+5) and carries four typewriter overstrikes with no second copy, leaving 31 of 41 words bracketed (decoded, not read; two short spans unread)."
+      },
+      {
+        "item": "592, primary sheet masks and encipherment slips",
+        "blocker": "illegible",
+        "detail": "Primary CAW I.301.8.660/3 p. 57 stays unspliced at 66/92 literal words; second Polish copy 660/3 p. 58 lower (C660_3-058_02 in copies.json) supplies blank-only fills in alternatives.tsv (84/91 parallel reading, outside primary counts), leaving one faint digit (73?90) and six sender slips."
       }
     ],
     "notes": ""

@@ -73,3 +73,28 @@ Bernardo Montalvo (0xmontalvo, issue #3264, 22 Dec 2026) found the table separat
 
 ## Prior work
 None found on 22 Dec 2026: catalogue 11502 (its check of 21 Dec found no DECODE record and nothing in the Cryptiana pages unsolved.htm and GL.htm), targets/, open pull requests with their files, issues, HCPortal cryptogram names, three web searches, and the text of Roberto Narváez, 'Sobre algunos sistemas criptográficos mexicanos de principios del siglo XX' (Documenta & Instrumenta 2015), searched for the names. The key was compared with those of the other Mexican folders in open pull requests: #3112 (sapien1908), #3084 (ballesteros1908), #3105 (diezgutierrez1878), #3107 (escobedo1876), #3116 (corona1871), #3082 (canales1878) and #3059 (mierteran1879). No key is the same; it shares the order of the units with #3059. Not checked: DECODE and Cryptiana live, Narváez's articles in Historia Mexicana (the site excludes our crawler) and his book of 2019. No claim of priority.
+
+## One more telegram (issue #5249, tox5tox5)
+
+The key of 1879 (key_11665.tsv) was in use by October 1878. By the contributor it agrees with 0.93 of the clear copy, the next key of the project with 0.28.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11892 pp. 138-139](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11892.pdf#page=138) | Gerónimo Treviño, sent on by Inocente Rodríguez | Zaragoza (Coahuila), 1878-10-15 | p. 140 | 354 | 63 | 51 | 12 | 0 |
+
+Together: 354 numbers, 63 cipher words, 51 from the key, 12 more from the clear copies, 0 not settled.
+
+Files: [reading](reading_11892.md) · [English](translation_11892.md) · [word by word](words_11892.tsv) · [check](decode_11892.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11892 pp. 138-139: *combinar* (conbinar), *jefe* (oefe), *hacienda* (lcienda), *cantidad* (canbidad), *veintiun* (veitiun), *que* (qce), *situacion* (sqtuacion), *muy* (muf), *entorpecer* (enlorpecr), *combinacion* (conbinacion), *fuerzas* (fueozas), *elementos* (nmentos)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11892.py --check): the counts are in the table.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5249): the find, the copies and the readings.

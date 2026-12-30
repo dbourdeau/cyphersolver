@@ -181,6 +181,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11892 pp. 138-139",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11892, PDF pp. 138-139",
+   "date": "1878-10-15",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Zaragoza -> Mexico City",
+   "places": {
+    "from": "Zaragoza",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11892 p. 140.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 354,
+    "distinct": 57,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11892.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11892.pdf#page=138",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -260,6 +296,12 @@
    "kind": "verification",
    "what": "Issue #4553, repeated by script: the key unchanged gives 614 of 673 numbers of four telegrams with clear copies; with 62 s, 63 u, 68 t 102 of 141 cipher words whole, 37 with a slip settled by the clear copies, 2 not settled.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram (issue #5249) run through the key by script: 51 of 63 cipher words straight from the key, 12 more from the clear copies, 0 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -321,6 +363,25 @@
     "role": "key or decipherment used",
     "note": "Clear copies in the same files (11665 p. 99, 11665 p. 117, 11665 pp. 122-123, 11665 p. 153).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11665.pdf#page=99"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5249"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5249"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (11892 p. 140)."
    }
   ],
   "gaps": [
@@ -437,6 +498,29 @@
      "reader_kind": "model",
      "date": "2026-12-28",
      "note": "Read in Spanish: clear and cipher together. 6 of 8 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11892 pp. 138-139",
+    "label": "15 October 1878, Treviño: to confer with General Ord",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11892.txt",
+    "decryption": "decryption_11892.txt",
+    "reading": "reading_11892.md",
+    "reading_section": "## 15 October 1878, Treviño: to confer with General Ord",
+    "translation": "translation_11892.md",
+    "summary": "He marches to Piedras Negras to confer with General Ord on the campaign against the Indians, and asks for money.",
+    "cipher_words": 63,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "51 of 63 cipher words straight from the key, 12 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5249 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

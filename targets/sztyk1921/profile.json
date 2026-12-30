@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "target": "sztyk1921",
+ "title": "Opening of a report of the 3rd Kazan Division, 17 April [1921], bureau worksheet `Wolnyj`, keyword ШТЫК",
+ "documents": [
+  {
+   "id": "664/2 p.78",
+   "read": "not read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF p. 78 (folio 216)",
+   "date": "17 April (text); year taken as 1921",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "staff of the 3rd Kazan Division, Feodosiya, to the chief of staff of the 4th Army",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 36,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703175823id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=78",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor's Claude agent (issue #5432). The review did not see the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from a keyword table (Polish bureau's rule: columns numbered alternately from the left downwards and from the right upwards), three pairs to a group, then two six-figure additives added in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading on the sheet and none found in the catalogue, the issues or web searches (contributor) or in the repository (review, 30 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Contributor's agent copied 36 group positions from the scan and checked them a second time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "what": "Additives 188797 and 334255: the bureau's own pair, written on its worksheets for this traffic and used in `targets/konsul1921`.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "The tables of about two million Russian word forms tried by the contributor, scored with letter triples.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Keyword control by the review: ШТЫК ranks first (-2.67; mean -4.151, sd 0.231, z = 6.4; next штук -2.868). With the pairs shuffled five times the best keyword of all reached -3.408.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "The review rebuilt the table from the rule and decoded every group: same letters as in the issue.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "key_file": "key.json",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Additives 188797 and 334255 known from the bureau and sibling traffic; the keyword ШТЫК found by a word-list search on this message alone.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Found the sheet; keyword, transcription, reading and translation (issue #5432, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5432"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives and the keyword-table rule from the bureau's sheets (CAW-WBH I.301.8.631/1 p. 80)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12",
+    "note": "Konsul (targets/konsul1921): the additive pair 188797/334255 in the project."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "664/2 p.78",
+    "label": "Opening of a report of the 3rd Kazan Division, 17 April [1921], bureau worksheet `Wolnyj`, keyword ШТЫК",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "decoded, not read",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 17,
+    "holes": 10,
+    "read_share": 0.411765,
+    "summary": "Opening of the operational report of the staff of the 3rd Kazan Division for 9 o'clock on 17 April, Feodosiya, ten-verst map.",
+    "note": "Counted on reading.md: a word with any bracketed letter or an unread stretch is a hole; тчк, тире, и and оп count as words. Not graded A or B: The opening formula of the Konsul reports is clear, but only 7 of 17 words are exact and the report itself is not on the sheet."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Words with a wrong or lost figure",
+    "blocker": "workable",
+    "detail": "The figures should be compared again with the scan and with any second copy; the keyword is rebuilt here, so corrected letters are holes."
+   }
+  ],
+  "fraction_read": 0.411765,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "7 of 17 cipher words in reading.md come out exactly (review count, 30 Dec 2026)."
+ }
+}

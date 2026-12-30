@@ -121,6 +121,15 @@
    "kind": "reading",
    "what": "Andrew Beling, with AI agents: 42 of 48 words from the image alone, 47 with a doubtful sign settled by the sentence, one from the note of the time; English translation.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after Daniel Bourdeau's decision in PR #4889: a word that a note of the time gives above its own signs counts as read. 48 of 48 words; 42 by the key alone (recount_2026-12-30.py). No key value, transcription or reading changed; no image opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -193,12 +202,12 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.875,
+    "read_share": 1.0,
     "cipher_words": 48,
-    "holes": 6,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "Duke Ernst asks about Philip's troops, promises money and asks that Philip's chancellor be given a copy of his cipher. The slip warns that Schenck Jörg has brought much money to the camp before Münster.",
-    "note": "Read at the time. 0.875 is the count from the image alone: the holes are 5 words with a doubtful sign and one that only the note gives. With the doubtful signs settled by the sentence it is 47 of 48 (0.979)."
+    "note": "48 of 48 (rule of PR #4889): 42 by the key alone (0.875) and 6 words of the slip that the notes of the time give above their signs (recount_2026-12-30.py). Two of the 6 notes have the same spelling as the reading, three differ in spelling, one is shortened (\"h. heinrich\"). No image opened for the recount."
    }
   ]
  }

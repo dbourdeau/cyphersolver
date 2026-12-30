@@ -1,0 +1,13 @@
+saintromain1668, blind second reading of the gloss. Fixed before any reader is started. 30 December 2026.
+Order of the strips: random.Random(301226).shuffle over the 29 glossed lines (order.tsv). 15 lines hold the 18 open words, 14 hold none.
+Compared with gloss.txt after folding: case, accents, punctuation, word division; u=v; i=j=y.
+
+WITNESSES: all gloss words that are not open words. The reading is valid if at least 90 % of them agree.
+OPEN WORDS: a word counted from the gloss stays counted if the reader gives the same letters.
+ - another letter at the deciding place, or a bracket there: the word goes back to the open words, unless a person settles it;
+ - a difference at another place of the word: looked at on the scan, and reported.
+ - efets: the deciding letter is the f. "[f/s]" or "s" is accepted only if the reader gives the same for the f of fort, fait or defendu.
+Deciding letters: monsieu(r) l'aue(z) considerie(z) au(o)it R(o)yaume l'omb(r)e Minis(t)re I(l) auroi(t) c(o)nsiderable
+ c(o)nquestes (o)nt e(f)ets afectionne(z) p(o)uuoient Esti(m)er loue(r) (g)re.
+"louer" is not counted, whatever the reader gives: the gloss has "le" between it and Roy, the cipher has not.
+The words "restent dans" (the cipher has "encore" between) and "vous escris" (the cipher has "en") are witnesses too.

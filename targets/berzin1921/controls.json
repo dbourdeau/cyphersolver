@@ -1,0 +1,115 @@
+{
+  "seed": 20261230,
+  "n_controls": 200,
+  "model": "DVP SSSR vols. II, III, V (4-gram natural log-probability, dvp_ru4.u32.gz)",
+  "observed_full_score4": -2.4743,
+  "observed_full_misses": 0,
+  "pre_gap_dp_recovered_keys": [
+    "37",
+    "59",
+    "13",
+    "91"
+  ],
+  "full_dp_recovered_keys": [
+    "37",
+    "59",
+    "13",
+    "91"
+  ],
+  "sub10_vs_sub100_min_misses": [
+    {
+      "channel": 0,
+      "n_pairs": 36,
+      "min_misses_sub10": 0,
+      "min_misses_sub100": 0
+    },
+    {
+      "channel": 1,
+      "n_pairs": 36,
+      "min_misses_sub10": 0,
+      "min_misses_sub100": 0
+    },
+    {
+      "channel": 2,
+      "n_pairs": 37,
+      "min_misses_sub10": 0,
+      "min_misses_sub100": 1
+    },
+    {
+      "channel": 3,
+      "n_pairs": 35,
+      "min_misses_sub10": 0,
+      "min_misses_sub100": 1
+    }
+  ],
+  "fixed_key_whole_group_shuffles": {
+    "n": 200,
+    "observed": -2.4743,
+    "null_mean": -8.4407,
+    "null_sd": 0.5155,
+    "null_max": -6.7248,
+    "z": 11.57,
+    "exceedances": 0,
+    "p_empirical": 0.004975
+  },
+  "refit_100e4_whole_group_shuffles": {
+    "n": 200,
+    "observed": -2.4743,
+    "null_mean": -7.9802,
+    "null_sd": 0.381,
+    "null_max": -6.7248,
+    "z": 14.45,
+    "exceedances": 0,
+    "p_empirical": 0.004975
+  },
+  "fixed_key_within_parity_shuffles": {
+    "n": 200,
+    "observed": -2.4743,
+    "null_mean": -4.3257,
+    "null_sd": 0.1739,
+    "null_max": -3.8512,
+    "z": 10.65,
+    "exceedances": 0,
+    "p_empirical": 0.004975
+  },
+  "refit_100e4_within_parity_shuffles": {
+    "n": 200,
+    "observed": -2.4743,
+    "null_mean": -4.3257,
+    "null_sd": 0.1739,
+    "null_max": -3.8512,
+    "z": 10.65,
+    "exceedances": 0,
+    "p_empirical": 0.004975
+  },
+  "fixed_shift_random_29_tables": {
+    "n": 200,
+    "observed": -2.4743,
+    "null_mean": -6.5546,
+    "null_sd": 0.3441,
+    "null_max": -5.7605,
+    "z": 11.86,
+    "exceedances": 0,
+    "p_empirical": 0.004975
+  },
+  "refit_100e4_random_29_tables": {
+    "n": 200,
+    "observed": -2.4743,
+    "null_mean": -5.8671,
+    "null_sd": 0.2494,
+    "null_max": -5.0854,
+    "z": 13.61,
+    "exceedances": 0,
+    "p_empirical": 0.004975
+  },
+  "heldout_post_gap_within_parity_shuffles": {
+    "n": 200,
+    "observed": -3.1158,
+    "null_mean": -4.902,
+    "null_sd": 0.4378,
+    "null_max": -3.6038,
+    "z": 4.08,
+    "exceedances": 0,
+    "p_empirical": 0.004975
+  }
+}

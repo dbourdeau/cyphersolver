@@ -201,9 +201,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -276,14 +276,20 @@
    "kind": "literature search",
    "what": "Repository, pull requests, issues, two web searches: archive finding aids only. DECODE, Cryptiana and printed works not consulted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 857 obrist Camerer. One word leaves the braces (allianz). Now 785 sure, 24 probable, 6 supplied, 20 open of 835 cipher words; before: 784 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.938,
+  "fraction_read": 0.94,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 784/835; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 785/835; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "300 of 338 values from moermann1725 and its sources; 22 new from words written above the numbers here; the others first guessed from the context, most of them then found written above the numbers in Wien 156 (torring1726 and the second search of 27 December 2026); 11 numbers used in the drafts still rest on the context.",
@@ -324,7 +330,7 @@
     "detail": "letters with words above the numbers may confirm them"
    },
    {
-    "item": "857: two readings that conflict; 381 and 356: probable",
+    "item": "381 and 356: probable",
     "blocker": "workable",
     "detail": "a person who looks at Wien 156 images 203 right (381) and 052 right (356) may settle these two"
    },
@@ -379,8 +385,8 @@
     "summary": "The English minister on the peace with Spain: Don Carlos and the eldest archduchess, the Spanish ambassador and Sinzendorff, secret articles, two million thalers, Gibraltar and Mahon. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 332,
-    "holes": 25,
-    "read_share": 0.924,
+    "holes": 24,
+    "read_share": 0.927,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {

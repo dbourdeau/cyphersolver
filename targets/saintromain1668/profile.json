@@ -108,7 +108,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-21",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-30"
   },
   "solution": [
     {
@@ -152,6 +152,12 @@
       "kind": "verification",
       "what": "Write-up check: the three -ez places compared on the glossed original (Gallica f208, 1,400 px crop of the consideriez line); the sign there looks like the ordinary t under the clerk's z, so the scan does not settle whether it is a distinct z sign. Profile brought in line with NOTES (no open codes after the eye check; control z = 6.95 as in control_out.txt); the Schomberg sibling moved out of the gap list into its own NOTES section.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Count under #4889: the interlinear decipherment of the original (ff. 126v-127r, Gallica f208-f209) read again; 16 of the 18 words that the key does not give exactly are counted from it, at the same place. 149 -> 165 of 167 cipher words, 149 by the key alone; 157 without the three -ez words and the five words with dr = o. First copy not blind; a second, blind AI reader has 143 of 150 other words the same, confirms the 16 and leaves one word open. No person has checked it.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -166,8 +172,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "docs/_replay.py saintromain1668: 149 of 167 words exactly as the key gives them (0.892; 92.2% with declared dr polyphony); 528/544 units exact.",
-    "fraction_read": 0.892,
+    "fraction_read_source": "165 of 167 cipher words: 149 exactly as the key gives them (docs/_replay.py saintromain1668: 0.892; 92.2% with declared dr polyphony; 528/544 units exact) and 16 from the period decipherment of the same letter, ff. 126v-127r (#4889; dudout/count-3012/).",
+    "fraction_read": 0.988,
     "codes_open": {
       "open": 0,
       "total": 39,
@@ -217,8 +223,8 @@
         "state": "read in part",
         "language": "French",
         "cipher_words": 167,
-        "holes": 18,
-        "read_share": 0.892,
+        "holes": 2,
+        "read_share": 0.988,
         "summary": "Saint-Romain tells Colbert that a minister like him would give Portugal ample revenue and strength through its overseas conquests, and that French warships in the Tagus and Villars's declaration at Madrid have won admiration even from pro-Spanish Portuguese.",
         "reading_review": {
           "grade": "A",

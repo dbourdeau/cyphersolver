@@ -157,7 +157,7 @@
    "Claude Opus 5.5 (Anthropic): main agent, two blind transcribers, a settler and an independent reviewer, separate instances"
   ],
   "first_date": "2026-11-28",
-  "last_date": "2026-11-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -211,7 +211,8 @@
   },
   {"date": "2026-11-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1080 tokens, 46 types, es-modern order 4: reading -2.338 per letter; random keys -7.529 (z 8.3); key annealed onto shuffled ciphertext best -4.027 (mean -4.083, z 44.1); annealer on the real text -2.526. Verdict: pass.", "result": "worked"},
   {"date": "2026-12-01", "kind": "verification", "what": "Write-up (AI agent, Claude Opus 5.5, for the maintainers): the page docs/wellington1922b.html, ledgers and key web written from NOTES.md and this profile; the word counts rerun with docs/_check_reading.py (225 of 258, as in results/word_counts_marked.txt) and the readings looked through against the decryptions. No DECODE record for the three shelfmarks. The text reviews by OpenAI Codex (29 Nov) are recorded as the contributor's note; the page's separate claims review is still owed. No change to the reading, key or counts.", "result": "worked"},
-  {"date": "2026-12-15", "kind": "verification", "technique": ["manual reconstruction"], "what": "Date (30 October 1922), addressee (Jose Gonzalez, N.O.) and signer (J. W. Wellington) read on image .0002 and checked on the CEHM image (typed date and address clear; signature a flourish consistent with J. W. Wellington); entered in NOTES, the profile and the reading header; no key value or sign changed (issue #2362, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "worked"}
+  {"date": "2026-12-15", "kind": "verification", "technique": ["manual reconstruction"], "what": "Date (30 October 1922), addressee (Jose Gonzalez, N.O.) and signer (J. W. Wellington) read on image .0002 and checked on the CEHM image (typed date and address clear; signature a flourish consistent with J. W. Wellington); entered in NOTES, the profile and the reading header; no key value or sign changed (issue #2362, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "worked"},
+  {"date": "2026-12-30", "kind": "verification", "what": "Recount under #4889. The 33 holes and the rule were hashed, then aligned with both blind copies of the slips: 22 count. DCXXI.6.624.1 52 to 55 of 56, DCXXI.7.647.1 48 to 50 of 50, DCXXI.7.657.2 125 to 142 of 152. Of 20 clean words drawn at random, 16 are the same on the slips and 4 have no slip line. A blind second reader (Claude agent) then read 35 slip lines under a rule hashed before: 32 of 32 control words right by first choice, 29 with no doubtful letter; Castillo (L5.34) came in on two copies of three and Pomposo (L5.38) went out, so 22 still count. Decisions by a Claude agent (claude-opus-5-6) run by Brice Dudout, not blind; no person has checked them.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -236,10 +237,10 @@
     "basis": "shifts 4-3-2 from four runs paired with slip .0001; held-out R1 0.800 on 15 runs against 0.606 for the next best of 19,682 triples; the 15 test runs were held out of the fit, but their slips had been seen; 17 of 35 words clean."
    }
   ],
-  "fraction_read": 0.872,
+  "fraction_read": 0.957,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "225 clean words of 258 word places in the three letters (marked_*.txt, scripts/count_marked.py; results/word_counts_marked.txt): 6.624.1 52 of 56, 7.647.1 48 of 50, 7.657.2 125 of 152 (number-letter 108 of 117, red runs 17 of 35). A word with any changed, supplied, dropped or unknown letter, or a name no slip, margin note or catalogue entry gives (JIMENEZ, BARILLAS), is a hole. The red run THILKERMOROSAS counts as one place; as two or three, 225 of 259 or 260.",
+  "fraction_read_source": "247 of 258 cipher words: 225 from the key alone (0.872), 22 from the slips filed with the letters (#4889; dudout/count-3012/). Key alone: 225 clean words of 258 word places in the three letters (marked_*.txt, scripts/count_marked.py; results/word_counts_marked.txt): 6.624.1 52 of 56, 7.647.1 48 of 50, 7.657.2 125 of 152 (number-letter 108 of 117, red runs 17 of 35). A word with any changed, supplied, dropped or unknown letter, or a name no slip, margin note or catalogue entry gives (JIMENEZ, BARILLAS), is a hole. The red run THILKERMOROSAS counts as one place; as two or three, 225 of 259 or 260.",
   "verification": ["statistical test", "contemporary decipherment", "matched control"],
   "validation": {"date": "2026-11-28", "model": "es-modern", "file": "validation.tsv", "tokens": 1080, "types": 46, "tokens_per_type": 23.48, "score": -2.338, "nulls": {"random keys": {"n": 200, "mean": -7.529, "sd": 0.626, "max": -5.961, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.083, "sd": 0.04, "max": -4.027, "z": 44.1, "p": 0.1429}}, "power": -2.526, "verdict": "pass", "notes": "claimed per-occurrence score -2.338; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.526"},
   "provenance": "contributed",
@@ -285,10 +286,10 @@
     "language": "es",
     "state": "read in part",
     "summary": "A journey to Mexico City with Ricardo Lobato and Corona; José Siliceo; groups in Mexico City and Puebla; an envoy of the Junta will bring precise information about 'Bolshevik' projects of the members of the present regime against North American capitalism. Only the groups and the clear words just before each are given; the rest of the clear text is not transcribed.",
-    "note": "52 clean words of 56 (0.929). Holes: MJO for MIO, TRATARAE, BOLSHEVIQUIS, TOD? (an unread sign).",
-    "read_share": 0.929,
+    "note": "52 of 56 cipher words from the key alone (0.929), 3 more from the slip (dudout/count-3012/). Holes of the key alone: MJO for MIO, TRATARAE, BOLSHEVIQUIS, TOD? (an unread sign).",
+    "read_share": 0.982,
     "cipher_words": 56,
-    "holes": 4,
+    "holes": 1,
     "cipher_markup": "CAPS"
    },
    {
@@ -302,10 +303,10 @@
     "language": "es",
     "state": "read in part",
     "summary": "The arrest of 'our friend Corona', after a search of his house; he applied for amparo and no document was taken; a person leaves for Mexico City; our representative will meet you; the election of a vice-president; a nom de guerre, Mateo López. Only the groups and the clear words just before each are given.",
-    "note": "48 clean words of 50 (0.960); the post hoc alignment script gives 47 of 49 (it skips LOPEZ, split between two groups). Holes: RECOGLDO and MD?ICO, typing slips of the encipherer (35 for 32, 27 for 28, and sign 11).",
-    "read_share": 0.96,
+    "note": "48 of 50 cipher words from the key alone (0.960), 2 more from the slip (dudout/count-3012/); the post hoc alignment script gives 47 of 49 (it skips LOPEZ, split between two groups). Holes of the key alone: RECOGLDO and MD?ICO, typing slips of the encipherer (35 for 32, 27 for 28, and sign 11).",
+    "read_share": 1.0,
     "cipher_words": 50,
-    "holes": 2,
+    "holes": 0,
     "cipher_markup": "CAPS"
    },
    {
@@ -319,10 +320,10 @@
     "language": "es",
     "state": "read in part",
     "summary": "An arrest and a search; secret police; the Junta of Mexico City; risings at Acatlán and in the Sierra; Isabel Guerrero at La Malinche, Federico Córdoba, the Peláez movement, Oaxaca, García Vigil and his Congress; a new cipher, and a channel through 'nuestro amigo de La Habana'; the red runs give the names of the slip (Gabriel Barrios, Avelino Gutiérrez, Pomposo Bonilla and others). Only the groups and the clear words just before each are given.",
-    "note": "125 clean words of 152 (0.822): number-letter 108 of 117, red runs 17 of 35. BARILLAS (L5.43) is plain in the cipher but the slip has 'Barrios', and JIMENEZ (L5.28) is against the slip's 'Román J. Mendo[z|za]': both counted as holes.",
-    "read_share": 0.822,
+    "note": "125 of 152 cipher words from the key alone (0.822), 17 more from the slips (dudout/count-3012/). Key alone: number-letter 108 of 117, red runs 17 of 35. BARILLAS (L5.43) is plain in the cipher but the slip has 'Barrios', and JIMENEZ (L5.28) is against the slip's 'Román J. Mendo[z|za]': both counted as holes.",
+    "read_share": 0.934,
     "cipher_words": 152,
-    "holes": 27,
+    "holes": 10,
     "cipher_markup": "CAPS"
    }
   ],
@@ -333,7 +334,7 @@
    {
     "item": "Encipherer's typing slips in the number-letter groups: MJO (L3.10), TRATARAE, BOLSHEVIQUIS (L3.11), RECOGLDO (L4.03), MD?ICO (L4.04), CNTEO, DOMICJLIO (L5.06), POLICIACO (L5.10), DU (L5.15), YO (L5.17), DECIRAR (L5.62)",
     "blocker": "no-key-material",
-    "detail": "The cipher itself has the wrong or a missing sign; the slips give the intended words, which are not supplied."
+    "detail": "The cipher itself has the wrong or a missing sign; the slips give the intended words, which count since 30 Dec 2026 where the rule of dudout/count-3012 accepts them (not BOLSHEVIQUIS, POLICIACO, YO)."
    },
    {
     "item": "Unread signs: 11 (L4.04), 844 (L3.11, an overtyped hyphen?), 0 (L5.08, '0 3' split by a space)",
@@ -353,7 +354,7 @@
    {
     "item": "Red-run names not matched by any slip word: [?CASTIKLO] (L5.34), [?MOLKANO] (L5.48)",
     "blocker": "too-short",
-    "detail": "One occurrence each; the slip names (Pedro Castilla, José Mollán) differ by more than one letter."
+    "detail": "One occurrence each; the slip names (Pedro Castilla, José Mollán) differ by more than one letter. T2 and the blind reader of 30 Dec 2026 have Castillo on the slip, one letter from the cipher; it counts since then."
    },
    {
     "item": "Names that decode cleanly but that no slip gives: [?JIMENEZ] (L5.28, against 'Román J. Mendo[z|za]'), [?BARILLAS] (L5.43, against 'Barrios')",

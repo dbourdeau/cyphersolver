@@ -1,0 +1,73 @@
+## T1 slip DCXXI.6.624.1.0001 | 56 cipher words; slip words 60
+  insert L3.01 [] | slip: ['No']
+  insert L3.07 [] | slip: ['de']
+  delete L3.07 ['DE'] | slip: []
+  insert end [] | slip: ['J.', 'W.', 'Wellington']
+## T1 slip DCXXI.7.647.1.0001 | 50 cipher words; slip words 55
+  insert L4.06 [] | slip: ['que', 'expondrá']
+  insert L4.07 [] | slip: ['tan', 'pronto', 'como']
+## T1 slip DCXXI.7.657.2.0001 | 27 cipher words; slip words 29
+  replace L5.28 ['JIMENEZ'] | slip: ['J.', 'Mendoz']
+  replace L5.34 ['CASTIKLO'] | slip: ['Castilla']
+  replace L5.37 ['BARRIOS'] | slip: ['Barilos']
+  insert L5.42 [] | slip: ['J.']
+  replace L5.48 ['MOLKANO'] | slip: ['Mollán']
+## T1 slip DCXXI.7.657.2.0002 DCXXI.7.657.2.0003 | 125 cipher words; slip words 114
+  insert L5.05 [] | slip: ['fue', 'el']
+  delete L5.11 ['DON', 'LUIS'] | slip: []
+  replace L5.19 ['CASTULO', 'PEREZ', 'PAPA', 'DE', 'THILKERMOROSAS', 'APARTADO', 'DE', 'UD', 'NOMBRES', 'DE', 'GUERRA', 'DOMICILIO', 'EN', 'TIBURCIO', 'CUELLAR'] | slip: ['parte']
+  replace L5.43 ['BARILLAS'] | slip: ['Barrios']
+  replace L5.54 ['ONECIMO'] | slip: ['y', 'Onesímo']
+  insert L5.63 [] | slip: ['que', 'esta.']
+## T2 slip DCXXI.6.624.1.0001 | 56 cipher words; slip words 61
+  insert L3.01 [] | slip: ['Nº1-']
+  insert L3.07 [] | slip: ['de']
+  insert end [] | slip: ['J.', 'W.', 'Wellington']
+## T2 slip DCXXI.7.647.1.0001 | 50 cipher words; slip words 55
+  insert L4.06 [] | slip: ['que', 'expondrá']
+  insert L4.07 [] | slip: ['tan', 'pronto', 'como']
+## T2 slip DCXXI.7.657.2.0001 | 27 cipher words; slip words 29
+  replace L5.28 ['JIMENEZ'] | slip: ['J.', 'Mendez']
+  replace L5.34 ['CASTIKLO'] | slip: ['Castillo']
+  replace L5.37 ['BARRIOS'] | slip: ['Barilos']
+  insert L5.42 [] | slip: ['J.']
+  replace L5.48 ['MOLKANO'] | slip: ['Mollán']
+## T2 slip DCXXI.7.657.2.0002 DCXXI.7.657.2.0003 | 125 cipher words; slip words 113
+  insert L5.05 [] | slip: ['fué', 'el']
+  replace L5.10 ['POLICIACO'] | slip: ['policiaco']
+  delete L5.11 ['DON', 'LUIS'] | slip: []
+  insert L5.17 [] | slip: ['y']
+  replace L5.18 ['A', 'SU', 'APARTADO', 'CASTULO', 'PEREZ', 'PAPA'] | slip: ['padre']
+  delete L5.21 ['THILKERMOROSAS', 'APARTADO', 'DE', 'UD', 'NOMBRES', 'DE', 'GUERRA', 'DOMICILIO', 'EN', 'TIBURCIO', 'CUELLAR'] | slip: []
+  replace L5.43 ['BARILLAS'] | slip: ['Barrios']
+  replace L5.54 ['ONECIMO'] | slip: ['y', 'Onecamo']
+  insert L5.63 [] | slip: ['que', 'esta"']
+## control: 20 of 225 clean words, seed 20261230
+  DCXXI.7.657.2 L5.47 PELAECISTA | T1: Pelaecista | T2: Pelaecista
+  DCXXI.6.624.1 L3.11 DEL | T1: del | T2: del
+  DCXXI.7.657.2 L5.23 NOMBRES | T1: NOT ON THE SLIP | T2: NOT ON THE SLIP
+  DCXXI.7.657.2 L5.64 PALABRA | T1: palabra | T2: palabra
+  DCXXI.7.657.2 L5.22 DE | T1: NOT ON THE SLIP | T2: NOT ON THE SLIP
+  DCXXI.7.657.2 L5.62 NOMBRES | T1: nombres | T2: nombres
+  DCXXI.7.657.2 L5.41 DE | T1: de | T2: de
+  DCXXI.7.647.1 L4.01 DE | T1: de | T2: de
+  DCXXI.7.657.2 L5.39 LA | T1: la | T2: la
+  DCXXI.6.624.1 L3.11 REGIMEN | T1: regimen | T2: regimen
+  DCXXI.7.657.2 L5.57 LA | T1: la | T2: la
+  DCXXI.7.657.2 L5.44 ISABEL | T1: Isabel | T2: Isabel
+  DCXXI.7.657.2 L5.09 MEXICO | T1: México. | T2: México
+  DCXXI.7.657.2 L5.20 PAPA | T1: NOT ON THE SLIP | T2: NOT ON THE SLIP
+  DCXXI.7.657.2 L5.61 LA | T1: la | T2: la
+  DCXXI.7.657.2 L5.19 PEREZ | T1: NOT ON THE SLIP | T2: NOT ON THE SLIP
+  DCXXI.6.624.1 L3.11 DE | T1: de | T2: de
+  DCXXI.7.647.1 L4.01 AMIGO | T1: amigo | T2: amigo
+  DCXXI.7.647.1 L4.08 DE | T1: de | T2: de
+  DCXXI.7.657.2 L5.58 A | T1: a | T2: a
+  same word: 16 of 20 in T1, 16 of 20 in T2
+## counts: key alone | key, or word on the slip
+  DCXXI.6.624.1: 52 of 56 (0.929) | 55 of 56 (0.982), holes 1; 95% needs 54
+  DCXXI.7.647.1: 48 of 50 (0.960) | 50 of 50 (1.000), holes 0; 95% needs 48
+  DCXXI.7.657.2: 125 of 152 (0.822) | 142 of 152 (0.934), holes 10; 95% needs 145
+  DCXXI.7.657.2 NL: 108 of 117 (0.923) | 113 of 117 (0.966), holes 4; 95% needs 112
+  DCXXI.7.657.2 RED: 17 of 35 (0.486) | 29 of 35 (0.829), holes 6; 95% needs 34
+  all: 225 of 258 (0.872) | 247 of 258 (0.957), holes 11; 95% needs 246

@@ -7,12 +7,16 @@ Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Op
 ([PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11800.pdf), 101 pages). Licence on the
 record: « Uso educativo no comercial ». The scans are linked, not copied.
 
-| Text | Cipher | Clear text of 1879 | Numbers | Cipher words | Given without a slip |
-|---|---|---|---|---|---|
-| [22 January](texts/reading_t1.md) ([English](texts/translation_t1.md)) | p. 43 (f. 36) | p. 44 (f. 37) | 83 | 16 | 15 |
-| [31 January](texts/reading_t2.md) ([English](texts/translation_t2.md)) | p. 51 (f. 43) | p. 52 (f. 44) | 76 | 12 | 11 |
-| [30 June](texts/reading_t3.md) ([English](texts/translation_t3.md)) | p. 65-66 (f. 56-57) | p. 67 (f. 58) | 151 | 29 | 26 |
-| [1 July](texts/reading_t4.md) ([English](texts/translation_t4.md)) | p. 71 (f. 62) | p. 73 (f. 63) | 112 | 16 | 14 |
+| Text | Cipher | Clear text of 1879 | Numbers | Cipher words | Given without a slip | With the clear text |
+|---|---|---|---|---|---|---|
+| [22 January](texts/reading_t1.md) ([English](texts/translation_t1.md)) | p. 43 (f. 36) | p. 44 (f. 37) | 83 | 16 | 15 | 16 |
+| [31 January](texts/reading_t2.md) ([English](texts/translation_t2.md)) | p. 51 (f. 43) | p. 52 (f. 44) | 76 | 12 | 11 | 12 |
+| [30 June](texts/reading_t3.md) ([English](texts/translation_t3.md)) | p. 65-66 (f. 56-57) | p. 67 (f. 58) | 151 | 29 | 26 | 27 |
+| [1 July](texts/reading_t4.md) ([English](texts/translation_t4.md)) | p. 71 (f. 62) | p. 73 (f. 63) | 112 | 16 | 14 | 16 |
+
+**Recount of 30 December 2026.** A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). The four clear texts were opened again and the seven open words looked up in them ([table](clear_words_2026-12-30.tsv)).
+Five stand there between the same neighbours: *valer*, *con*, *mañana*, *hombres*, *infantería*. Two stay holes, both on 30 June: for *fuerzas* the clear text has *fuerza*, and for *cierto esto* it has *sea esto cierto*.
+So 71 of 73 cipher words are read, 66 of them by the numbers alone. With the fifth telegram, below, it is 76 of 78, and 70 by the numbers alone. The key was taken from these clear texts, so the higher count says that the text is known; it does not test the key.
 
 ## A fifth telegram, 3 April 1879
 
@@ -71,7 +75,7 @@ None gives Spanish. DLI.34.6603.1, sent by Porfirio Díaz from Cuernavaca on 17 
 
 ## Remaining gaps
 
-- *valer, con, esto, fuerzas, mañana, hombres, infantería* - blocker: illegible; one wrong or doubtful number each, plain from the clear text. The full scan may settle some of them
+- *esto, fuerzas* (30 June) - blocker: illegible; one wrong or doubtful number each, and the clear text has another wording there. The full scan may settle *fuerzas* (19 or 18)
 
 ## Escalation
 
@@ -79,3 +83,28 @@ None gives Spanish. DLI.34.6603.1, sent by Porfirio Díaz from Cuernavaca on 17 
 - [x] clear-pages: all four clear texts are in the file and were copied twice
 - [x] known-keys: 1,046 key tables in the repository compared by program, none agrees; the best has 9 values of 24 in common
 - [ ] print: one web search, nothing. DECODE, Cryptiana, HCPortal and the printed Archivo del General Porfirio Díaz were not searched
+
+## One more telegram (issue #5408, Tarruck Wheeler (github.com/Tarrucks))
+
+The published key gives it.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11678 p. 283](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=283) | Carlos Pacheco | Cuernavaca, 1879-09-01 | p. 284 | 76 | 14 | 10 | 4 | 0 |
+
+Together: 76 numbers, 14 cipher words, 10 from the key, 4 more from the clear copies, 0 not settled.
+
+Files: [reading](reading_11678.md) · [English](translation_11678.md) · [word by word](words_11678.tsv) · [check](decode_11678.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11678 p. 283: *registrara* (rngistrara), *encuentro* (epcuentro), *papeles* (p?peles), *continuar* (contin?ar)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11678.py --check): the counts are in the table.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Credit: Tarruck Wheeler (github.com/Tarrucks), with Claude (Anthropic) (issue #5408): the find, the copies and the readings.

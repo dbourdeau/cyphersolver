@@ -96,6 +96,39 @@ validation/SHA256SUMS also covers em_align.py, align.py, slip.txt and slip_train
   *Superioris* is a writer's slip under a rebuilt key: with the two words above, six holes.
 - `scripts/`, `validation/` and `validation.tsv` are left as they were on 9 Dec 2026. The failed held-out test stands.
 
+## Count with the sheet (30 Dec 2026)
+
+A second count beside the strict one, under the answer given on #4889: a word counts as read when it stands in a clear copy of
+the same message. The strict count stays in `profile.json` until the maintainers decide.
+
+| Count | Words read | Share |
+|---|---|---|
+| Strict, as in the profile | 87 of 93 | 0.935 |
+| With the sheet | 88 of 93 | 0.946 |
+
+Both are below 95 % (89 of 93). The rule was written and hashed before the count, but with the 87 of 93 and its six holes known.
+Rule, script and word table: `evidence/count-2026-12-30/`.
+
+- **Same message.** The sheet has the passages in the same order, with the clear words of the power underlined between them
+  (*vel*, *vel*, *et Ejus*, *cum*, *tranquillitate*, *praesertim*, *reducenda*). It is not word for word the cipher: it has *et*
+  for *ac*, and leaves out most of the Lusatia clause and *penitus*.
+- **The word gained** is the first *Superioris*, spoilt by the slip 179 for 279. The sheet has "ac Superioris et Inferioris
+  Silesiae" at that place.
+- **Five holes stay:** the second *Superioris*, *Inferioris*, *Sclavonicae*, *penitus* and P8a. The sheet has none of them.
+  Where the cipher has *Dominum Marchiae Sclavonicae* it has only *Schlavoniae*, which is another word.
+- **`scripts/slip_full.txt` is not a transcription of the sheet**, although its first line says so. The contributor added the
+  cipher's own *ac*, the Lusatia clause and *penitus* to it for the alignment (`slip_train.txt` has the first two). Only
+  `slip.txt` follows the sheet, with *speciali* where it has *specialique*. Checked on the image by one AI reader.
+- **Key alone:** `key.tsv` spells 83 of the 93 words letter for letter, 44 of them with values seen at least twice. Seven words of the
+  strict 87 are not spelt in full by the key and rest on the sheet: *Carinthiae*, the *et* of *Esitackae*, *Imperii*,
+  *consentanea*, *specialique*, *firmanda*, *stabiliendaque*. The statement above that the cipher spells the counted words
+  letter for letter does not hold for them.
+- **Seen on the way, not counted and not changed in the key:** the sheet writes *Blogoviae*, not *Burgoviae*. With 27 = b and
+  223 = lo, line v4.L13 gives *b·lo·go·u·ia·e*, and v4.L11 *ha·b·s·bu·r·gi*. 223 then fits between 221 li and 224 lu, and the
+  conflict on 27 goes. *Imperii* would lack its last i.
+
+One AI reader; no person has checked this count.
+
 ## Transcription doubts
 
 - 158 (v4.L05), first read 15θ - read: 158; checked: image (contributor, enlarged crop), decode (gives ge in Regem, as on the sheet); images not seen in the review.

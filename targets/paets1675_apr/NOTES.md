@@ -1,6 +1,6 @@
 # paets1675_apr: Adriaen Paets, Madrid, 10 April 1675, with a postscript (register copy, States General)
 
-Status: read in part, with a known key. The register copy: 576 of 635 cipher words by the strict count (90.7%). The letter as Fagel received it, added on 25 December 2026 (issue #3791): 611 of 615 (99.3%). The two are one text, enciphered twice, and the received letter settles every hole of the register copy.
+Status: read in part by the strict key-alone count (states left to the maintainers). By the key alone: register copy 576 of 635 (90.7%), letter as Fagel received it 611 of 615 (99.3%), combined 1,187 of 1,250 (0.9496). Under the PR #4889 clear-copy/gloss rule: the States General clerk's interlinear words on Fagel's received copy mend all 4 slips of the received copy (**615 of 615, 1.000**; combined **1,191 of 1,250, 0.9528** with the register copy untouched) and confirm 55 of 59 figure-bearing holes of the register copy of the same letter (**631 of 635, 0.9937**, 4 omissions/variants kept open; combined **1,246 of 1,250, 0.9968**; see "Recount of 30 December 2026").
 Key state: published (minimumnz; codes added by Craig Vander Galien), used unchanged. 221 is the Bishop of Osnabrück (*Bisschop van Osnabrugge*), from the clerk's decipherment on the received letter; 341 is a slip for 381.
 
 The letter reads from end to end. What keeps it under the 95% bar is slips in the figures, by the encipherer or the copyist. Of the 59 holes, 54 are words with a wrong or missing figure, 2 have a figure that cannot be told, 2 are lost words and 1 is a code with a wrong figure. They stay holes here because the count is of what this copy's figures give.
@@ -188,6 +188,21 @@ Figures as written, the letters they give, and the reading. The last column mark
 - 397 (0200R line 36) - read: 397; checked: image, decode, transcription; the last two figures are blotted; the archive's machine text has 398.
 
 "Transcription" means the second reader's. If every doubt on a counted word went the other way, six more words would be holes (569 of 635, 89.6%).
+
+## Recount of 30 December 2026 (PR #4889 rule)
+
+Under Daniel Bourdeau's decision in PR #4889, a cipher word spoilt by a slip counts as read when a contemporary clear word is written over the cipher or stands in a clear copy of the same message. Every word in `clear_words_2026-12-30.tsv` is verified programmatically against `decryption_1675-04-10_received.tsv` (`recount.py --check`):
+
+- **Letter as Fagel received it (`1675-04-10-received`, NA 3.01.18 inv. 385, scans 0158R–0166L):** the States General clerk deciphered every cipher word between the lines directly over the figures, mending all 4 single-figure slips (*se[v]ere* -> `severe`, *[f]laeuwlycc* -> `flaeuwlyck`, *geca[p]ituleerde* -> `gecapituleerde`, *defensi[e]* -> `defensie`) -> **615 of 615 (1.000)** (611 of 615, 0.9935, by the key alone).
+- **Register copy (`1675-04-10`, NA 1.01.02 inv. 11673, scans 0197L–0201R):** this is a register copy of the same 10 April 1675 letter. The clerk's interlinear decipherment on the received copy confirms **55** of the 59 register holes (`631 of 635, 0.9937`). Four places are kept open conservatively: the two words with no cipher figures in the register (`0198L l. 36` *Oorlogh*, `0199R l. 7` *landt te setten*), `0199L l. 38` (`[d]en`, where the register omitted code `136`), and `0200L l. 35` (`co[m]m[a]ndement`, where the received clerk wrote `commanderen` over the key's `commandement`).
+
+| Witness | Cipher words | By key alone | Received interlinear glosses only | + received clear copy for register |
+|---|---:|---:|---:|---:|
+| Register copy (`1675-04-10`) | 635 | 576 (0.9071) | 576 (0.9071) | **631 (0.9937)** (4 kept open) |
+| Letter as received (`1675-04-10-received`) | 615 | 611 (0.9935) | **615 (1.0000)** | **615 (1.0000)** |
+| **Combined** | **1,250** | **1,187 (0.9496)** | **1,191 (0.9528)** | **1,246 (0.9968)** |
+
+No new image was opened; `replay.py`, `received.py --check`, `slip_test.py`, and `docs/_replay.py --check` continue to pass unchanged. `state`, `outcome.class`, and `reading_review` are left untouched for the maintainers. No person has checked this recount.
 
 ## Remaining gaps
 Of the register copy; the letter as received settles the word at every one of them.

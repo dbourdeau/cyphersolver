@@ -4207,7 +4207,7 @@
     "R3812": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Key complete (rebuilt from R3811 glosses); 55-80% of each letter coherent. 23 Oct 2026 (reading audit): Mírka's key attachments on R3811-R3815 (xlsx and table, Nov 2022) confirmed; k = to (not ti), m = va (not a), 9 = vo at all 48 occurrences; the crossed sign is two shapes (f-form ta, p-form vi); crossed 4 = x. Label corrections per record in read/<record>_corrections.tsv; the letter reads as sentences (holes marked).",
+     "note": "Key complete (rebuilt from R3811 glosses); 55-80% of each letter coherent. 23 Oct 2026 (reading audit): Mírka's key attachments on R3811-R3815 (xlsx and table, Nov 2022) confirmed; k = to (not ti), m = va (not a), 9 = vo at all 48 occurrences; the crossed sign is two shapes (f-form ta, p-form vi); crossed 4 = x. Label corrections per record in read/<record>_corrections.tsv; the letter reads as sentences (holes marked). 30 Dec 2026: Date: 3 February 1639, not 1638 (it answers R3813 of 27 January 1639; its postscript is dated 1639). The leaves carry no decipherment between the lines; the only insertions are the writer's own corrections (Mikael Hammarlind, issue #5384, from the 25 pages of text; not checked again on the images).",
      "reading": [
       {
        "file": "targets/kurtz1639/read/R3812_reading.md"
@@ -22659,7 +22659,8 @@
    "fields": {},
    "note": "HOLD, 17 Dec 2026: contributed transcription (Jakub Frąckiewicz, MIT-licensed repository KubaFracek/historical-cipher-decipherment-lab), not yet cleared for DECODE: ask him on the issue thread before sending; until then no transcription is attached and nothing is sent.",
    "records": {
-    "R5391": {
+    "R5414": {"decode_status": "N/A", "proposed": "Decrypted", "note": "Image 2 is a cipher letter, not a key: Blasio de Gradi (signed 'Blasius'), probably Genoa, to Francesco Sforza, no date (1461-1463, inferred): the doge bargains in secret to give the castle to the artisans. Italian. Key: R2853 P97 left. Read 30 Dec 2026 by Mikael Hammarlind, with Claude (issue #5411, CC BY 4.0; targets/gradi1461). Image 1 not examined.", "reading": null, "sent": false},
+     "R5391": {
      "decode_status": "N/A",
      "proposed": "Decrypted",
      "note": "Blasio de Gradi (signed 'Idem Blasius'), probably Genoa, to Francesco Sforza, on the truce (after 22 Nov 1458). Italian. The small text at the foot of the leaf is a contemporary decipherment of the cipher passages (identified by Andrew Beling, PR #2017). Key: R2853 P97 left. Read 17 Dec 2026 (targets/gradi1461); agrees 0.966 with the old decipherment. Supersedes the 12 Dec note under sforza1597.",
@@ -24186,6 +24187,552 @@
   },
   "malapert1674": {
    "skip": "No DECODE record is named in the notes; Nationaal Archief 1.01.02 inv. 11148. HOLD: do not send until the contributor agrees (Andrew Beling, PR #4980)."
+  },
+  "abrahamgonzalez1913": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "aduana1917": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "aguilar1911": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "ahumada1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "akessonmalmo1873": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "alcudia1837": {
+   "skip": "No DECODE record found for AHN DIVERSOS-COLECCIONES,161,N.1 (PARES 3735700) in the catalogue vetting of 9 Nov 2026 (the live database was not queried); keys, transcription and reading are in targets/alcudia1837/."
+  },
+  "amerongen1667": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "aragon1675swap": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "aragon1677b558": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "asfalt1946": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "aznar1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "balasan1833": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "basel1365": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "bayonne1937": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "bazaine1866": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "berzin1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "bordeaux1837": {
+   "skip": "No DECODE record was looked up in the live database; the repository index has none for AHN DIVERSOS-TITULOS_FAMILIAS,3388. Key, transcription and reading are in targets/bordeaux1837/."
+  },
+  "bravo1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "bristoltimes1864": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "brook1841": {
+   "skip": "No DECODE record was looked up in the live database; the repository index has none for AHN DIVERSOS-TITULOS_FAMILIAS,3359. Key, transcription and reading are in targets/brook1841/."
+  },
+  "c23echo1901": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "caamano1880": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "calkoen1752": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "cameron1876la": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "cameron1876sc": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "castello1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "chernec1953": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "chicherin1920no243": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "clm28642": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "corinto1909": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "cravioto1879": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "cuatrocienegas1913": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "cuellar1879": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "dailytelegraph1877flora": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "dailytelegraph1877zz": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "dehesa1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "delvalle1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "devonport1915": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "dodieu1528": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "dominguez1915": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "doria1572": {
+   "skip": "No DECODE record was looked up in the live database; the repository index has none for EST,LEG,1402,259. Key, transcription and reading are in targets/doria1572/."
+  },
+  "egloff1519": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "elliberal1909": {
+   "skip": "Printed newspaper notices, not a DECODE record. Key, transcription and readings are in targets/elliberal1909/."
+  },
+  "ernestorafael1911": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "escobedo1869div3b": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "espana1879": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "farnese1580": {
+   "skip": "No DECODE record was looked up in the live database; the repository index has none for EST,LEG,1416,225. Key, transcription and reading are in targets/farnese1580/."
+  },
+  "ferdinando1700": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "figaro1876lili": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "figaro1896v": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "galvan1880": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "gazo1461": {
+   "writeup": "https://cyphersolver.com/gazo1461.html",
+   "key": {
+    "decode": "R2853, image P125, right page: Cremona, ms. Albertoni 97, key with Antonio Gazo, 13 January 1461",
+    "lang": "IT"
+   },
+   "cite": "Mikael Hammarlind, with Claude (cyphersolver issue #5439, CC BY 4.0)",
+   "records": {
+    "R5451": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Unnamed envoy to the Duke of Milan, no date (after March 1466, probably before August 1474, inferred). Italian, clear and cipher mixed. A note under the letter names the cipher: Antonio Gazo, 13 January 1461. Key: R2853 P125 right.",
+     "reading": "targets/gazo1461/reading.md",
+     "transcription": "targets/gazo1461/transcription.txt",
+     "sent": false
+    }
+   }
+  },
+  "gemi1927": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "ghunkianos1786": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "gift1863": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "glaz1920": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "gomez1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "gonzalez1880": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "gonzalez1919_colima": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "gordon1725": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "goto1918": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "haloaftenposten1913": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "haslang1742": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "inydanarodni1907": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "izjum1920": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "jr99echo1901": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "kaspij1921no20": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "katyiwien1892": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "kharkov1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "kopp1921no174": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "kopp1921no182": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "kopp1921no222": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "lavradio1829santarem": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "llm10echo1901": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "ludovicus1737": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "luque1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "lutovinov1921no370": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "lutovinov1921no406": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "mainz1330": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "manchester1885schofield": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "mancini1654": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "mansfeld1594": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "martinez1878": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "martinez1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "matenadaran9758": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "mcintosh1864": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "methodius1647": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "mier1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "migliore1529": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "mineja1650": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "montholon1589": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "morningpost1896pig": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "muzerlwien1897": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "niccolini1492": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "nieuws1893": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "nyherald1874dc": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "odessa1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "orellana1880": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "orko1948": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "oviedo1571": {
+   "skip": "No DECODE record was looked up in the live database; the repository index has none for EST,LEG,1401,225. Key, transcription and reading are in targets/oviedo1571/."
+  },
+  "patoni1911": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "peithynen": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "pimentel1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "pingmi1926": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "platen1813": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "pobeda1920": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "polkowyj1920": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "praed175": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "prager1909b": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "prager1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "prager1911": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "proletarij1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "rafaelhernandez1911": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "rezkij1920": {
+   "skip": "Not in DECODE by the repository index (catalogue 9537 vetting); key, transcription and reading are in targets/rezkij1920/."
+  },
+  "rotterdam1891": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "rotterdam1896": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "rubionavarrete1914": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "ruiz1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "salvadormadero1911": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "schlimmprager1900": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sevastopol1922no173": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sfchronicle1892": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sforza1496_r5490": {
+   "skip": "Records named in the notes: R2663, R5311, R5490, R5493. The transcription and reading in targets/sforza1496_r5490/ are not sent yet. HOLD: do not send until the contributor agrees (PR #5357, roiponn)."
+  },
+  "siebengebirge1877": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sinaigr1106": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sinaigr123": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sinaigr151": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sinaigr712": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sinaigr817": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sobol1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921f0885a": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921f0885b": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921f0888a": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921f0951b": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921f1087a": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921f1087b": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921no156": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921no215": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "solnze1921no62": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "spartak1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1878cyril": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1885noel": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1887dauntless": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1889fourteen": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1889hindostan": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1890sdof": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1890una": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1890zit": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1891feb23": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1891una": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1892dec19": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1892nov1": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1893july6": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1899internos": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1899string": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1900junior": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1900may": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1900oct": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "standard1900rmy": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "swet1921no256": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "sztyk1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "thompsonliberty": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "tolentino1879": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "trevino1910": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "tula1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "usmikh1953": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "valcke1601": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "vidoni1691": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "villarreal1911": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "winschoten1878": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "winschoten1878red": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "xyzaftonbladet1873": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "zaragoza1907": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "zemla1921": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "znamja1920": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "zueprager1904": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "zwiefalten1160": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
   }
  }
 }

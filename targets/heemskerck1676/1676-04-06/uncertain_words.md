@@ -1,4 +1,6 @@
-# The seven words not counted as read
+# The seven words that the key alone does not give
+
+Since 29 December 2026 the last six count as read through the clear copy of the same memorial (`clear_words.tsv`). *Quarenta* stays a hole: the copy has the figure 40.
 
 | word | number in the list | key gives | why |
 |---|---|---|---|

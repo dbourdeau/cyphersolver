@@ -17,8 +17,8 @@ def mechanical():
     k, out = key(), []
     for l in lines('transcription.txt'):
         doc, body = l.split('\t')
-        words = re.findall(r'[a-zñ]+', re.sub(r'\{[^}]*\}', ' ', body).lower())
-        out.append((doc, [[(t, k[t]) for t in re.findall('ll|.', w)] for w in words]))
+        words = re.findall(r'[a-zñ□]+', re.sub(r'\{[^}]*\}', ' ', body).lower())
+        out.append((doc, [[(t, k.get(t, "□")) for t in re.findall('ll|.', w)] for w in words]))
     return out
 
 

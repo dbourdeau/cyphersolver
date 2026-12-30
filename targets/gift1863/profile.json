@@ -1,0 +1,154 @@
+{
+ "schema_version": 1,
+ "target": "gift1863",
+ "title": "The 'Key to Secret cypher' of George W. Gift, Confederate naval officer, 1863: key only, no message in it known to us",
+ "documents": [
+  {
+   "id": "gift1863-key",
+   "shelfmark": "George W. Gift Papers #01152, folder 3, Wilson Special Collections Library, UNC-Chapel Hill, page 28 of the PDF",
+   "date": "undated; pencil note '63 / Oct 6 / 2', possibly by another hand",
+   "year": 1863,
+   "country": "Confederate States of America",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The author writes the clear text of his example beside it, on the same line."
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 16,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans supplied free of charge by the Wilson Special Collections Library, UNC-Chapel Hill; images not reproduced",
+    "image_quality": "good",
+    "notes": "A key sheet, not a message. length counts the signs of the author's own example (3n×gp C. Uj4em1nhq9f), given in NOTES.md. The year is inferred from the pencil note and from the letter before the page. Two separate AI readings of the table agree in all 52 cells (35 of 35 filled). No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Alphabet shifted by two letters (a = c ... z = b), with eleven alternative signs for nine letters.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 2,
+   "per_letter": {
+    "a": 2,
+    "e": 4,
+    "h": 2,
+    "i": 2,
+    "l": 2,
+    "m": 2,
+    "o": 2,
+    "r": 2,
+    "u": 2
+   }
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "26 letters, the figures 1-9, a small cross (l) and two strokes (m). The cross may be the letter x, which stands for v. Word division is as in the example."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The page is the key itself, with an example and its clear text.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout requested the scans from the library, received them and directed the work. AI agents read the page. No person has checked the readings.",
+  "tools": [
+   "Python (check of the example against the table)"
+  ],
+  "models": [
+   "Claude agents (version not recorded)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Scans of folder 3 (88 pages) supplied free of charge by the Wilson Special Collections Library, UNC-Chapel Hill; downloaded on 29 December 2026.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "An AI agent looked through the 88 pages and copied the key on page 28. No enciphered message was seen on the other 87; some cross-written pages were looked at, not transcribed in full.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "A second AI agent copied the page without the first reading (it had been told the page number and the title); its copy was frozen before the comparison. The table agrees in 52 of 52 cells, 35 of 35 filled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "The author's example checked against the table by script: 17 of 17 signs stand in the expected column. It uses 12 of the 26 letters.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "recovered",
+  "method": "not applicable",
+  "method_basis": "A key written out by its author, with an example and its clear text. There is no message on the page.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "George W. Gift: the key and the example with its clear text",
+    "date": "1863"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Brice Dudout, with Claude agents: the key page copied twice and compared. Not checked by a person.",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 1291 (US societies finding-aid sweep, research/us_societies/, Oct 2026)",
+    "date": "2026-10-28"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No message in this key is known to us."
+ }
+}

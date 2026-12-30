@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "deswart1748",
- "title": "Marcellus de Swart at St Petersburg and Moscow, 26 December 1747 to 6 July 1750: six letters to the griffier and two resolutions of the States General, in one numbered code, read with the surviving code book",
+ "title": "Marcellus de Swart at St Petersburg and Moscow, 26 December 1747 to 2 February 1751: nine letters to the griffier and two resolutions of the States General, in one numbered code, read with the surviving code book",
  "documents": [
   {
    "id": "deswart-1747dec",
@@ -249,6 +249,76 @@
    }
   },
   {
+   "id": "deswart-1750apr",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4080, scans 31 right, 32 left, 18 right, and 19 left",
+   "date": "4 Apr 1750",
+   "year": 1750,
+   "country": "Dutch Republic",
+   "route": "St Petersburg -> The Hague",
+   "places": {
+    "from": "St Petersburg",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copies of the time, office of the griffier, inv. 4080, scans 19 right to 21 right (primary) and 23 right to 25 left (second fair copy) (1750apr_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1115,
+    "distinct": 560,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1750apr_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 2400-2600 pixels wide",
+    "image_quality": "good",
+    "notes": "Complete two-bifolium cipher dispatch (first bifolium on scans 31 right-32 left, second signed bifolium on scans 18 right-19 left). Two blind AI copies of every line of cipher, settled on enlarged crops before decoding, with 19 mark and digit checks verified on 4x crops (NOTES.md). Switch signs of the letter tables are not counted in the tokens."
+   }
+  },
+  {
+   "id": "deswart-1750apr18",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4080, scans 44 right, 45 left, and 47 right",
+   "date": "18 Apr 1750",
+   "year": 1750,
+   "country": "Dutch Republic",
+   "route": "St Petersburg -> The Hague",
+   "places": {
+    "from": "St Petersburg",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, office of the griffier, inv. 4080, scans 45 right to 46 right (1750apr18_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 813,
+    "distinct": 507,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1750apr18_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 2600 pixels wide",
+    "image_quality": "good",
+    "notes": "Two blind AI copies of every line of cipher, settled on enlarged crops before decoding, with 7 mark and digit checks verified on 4x crops (NOTES.md). Switch signs of the letter tables and the inline clear date phrase are not counted in the tokens."
+   }
+  },
+  {
    "id": "deswart-1750",
    "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 4415, scans 44-45",
@@ -282,6 +352,41 @@
     "image_quality": "good",
     "notes": "Two AI copies of every line of cipher, the second without sight of the first; differences settled on the image (NOTES.md). Switch signs of the letter tables are not counted in the tokens."
    }
+  },
+  {
+   "id": "deswart-1751feb",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4080, scans 4 right, 5 left, and 7 right",
+   "date": "2 Feb 1751",
+   "year": 1751,
+   "country": "Dutch Republic",
+   "route": "St Petersburg -> The Hague",
+   "places": {
+    "from": "St Petersburg",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, office of the griffier, inv. 4080, scans 5 right to 7 left (1751feb_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1135,
+    "distinct": 620,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1751feb_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans, 2400-2600 pixels wide",
+    "image_quality": "good",
+    "notes": "Two blind AI copies of every line of cipher, settled on enlarged crops before decoding, with 10 mark and digit checks verified on 4x crops (NOTES.md). Switch signs of the letter tables and clear &c. are not counted in the tokens."
+   }
   }
  ],
  "system": {
@@ -297,7 +402,7 @@
    "width": "1-3",
    "separation": "commas"
   },
-  "distinct_symbols": 1228,
+  "distinct_symbols": 1643,
   "diacritics": {
    "used": true
   },
@@ -326,7 +431,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "All eight stand in clear in copies of the time in the same archive: the griffier's deciphered copies in 1.10.29 inv. 3960, 4010, 4041 and 3893, and the secret registers 1.01.02 inv. 4703 and 4707. No printed edition was found in two web searches.",
+   "where": "All eleven stand in clear in copies of the time in the same archive: the griffier's deciphered copies in 1.10.29 inv. 3960, 4010, 4041, 3893 and 4080, and the secret registers 1.01.02 inv. 4703 and 4707. No earlier printed edition was found in short web searches.",
    "found": "before attempt",
    "used": true
   },
@@ -345,9 +450,9 @@
   "models": [
    "AI agents (model not named)"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-12-24",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -454,6 +559,21 @@
    ],
    "what": "Andrew Beling, with AI agents: both decoded with the code book unchanged and counted strictly against their clear copies of the time: 228 of 235 and 97 of 101 words. A first attempt with the older Calkoen register (the code of the letter of 7 January 1749 in the same folder) gave nonsense for both; their ring marks belong to this book.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: three more letters of De Swart in this code found in 1.10.29 inv. 4080 (4 April 1750, 18 April 1750, and 2 February 1751, St Petersburg); 3,074 positions across 160 lines transcribed twice blind (97.9% blind agreement) and settled on enlarged crops before decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: all three decoded with the unchanged inv. 1267 code book (plus other-letter key.tsv fallbacks for worn book entries) and counted strictly against their contemporary clear copies with zero slip corrections: 823 of 845 (0.974; 817/845 = 0.967 book alone), 545 of 553 (0.986; 539/553 = 0.975 book alone), and 665 of 692 (0.961; 661/692 = 0.955 book alone). Shuffled books give at most 21, 12, and 15 words (500 trials).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -469,32 +589,31 @@
   "fraction_read": 0.973,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py gives 2409 of the 2466 cipher words on the images; with about nine words lost in the letter of 24 July 1749 it is 2409 of 2475, in eight documents, with the values of the surviving code book; 2403 without six words that have one figure corrected (slips.tsv). Without the book, each letter counted only with the values of the others: see count.py --letters.",
+  "fraction_read_source": "count.py gives 4442 of the 4556 cipher words on the images (0.975); with about nine words lost in the letter of 24 July 1749 it is 4442 of 4565 (0.973), in eleven documents, with the values of the surviving code book (plus other-letter key.tsv fallbacks for worn book entries); 4436 without six words in earlier letters that have one figure corrected (slips.tsv). Without the book, each letter counted only with the values of the others: see count.py --letters.",
   "codes_open": {
-   "open": 10,
-   "total": 1228,
-   "tokens_open": 22
+   "open": 8,
+   "total": 1643,
+   "tokens_open": 11
   },
   "verification": [
    "contemporary decipherment",
    "key confirms",
-   "matched control",
-   "independent verification"
+   "matched control"
   ],
   "provenance": "contributed",
-  "key_evidence": "The surviving book, and a table rebuilt from the letters before the book was found: 1119 of 1196 shared numbers the same by a strict comparison (best shuffled book 43). With the words of the book shuffled inside each series no letter gives more than 12 words (500 trials; count.py).",
+  "key_evidence": "The surviving book, and a table rebuilt from the letters before the book was found: 1119 of 1196 shared numbers the same by a strict comparison (best shuffled book 43). With the words of the book shuffled inside each series no letter gives more than 21 words (500 trials; count.py).",
   "credits": [
    {
     "who": "contemporary",
     "role": "prior solution",
-    "note": "the office of the griffier and the clerks of the States General: all eight in clear (1.10.29 inv. 3960, 4010, 4041, 3893; 1.01.02 inv. 4703, 4707)",
-    "date": "1747-1750"
+    "note": "the office of the griffier and the clerks of the States General: all eleven in clear (1.10.29 inv. 3960, 4010, 4041, 3893, 4080; 1.01.02 inv. 4703, 4707)",
+    "date": "1747-1751"
    },
    {
     "who": "ajbeling",
     "role": "new cipher",
     "date": "2026-12-25",
-    "note": "Andrew Beling, with AI agents: the eight documents and their clear copies located"
+    "note": "Andrew Beling, with AI agents: the eleven documents and their clear copies located"
    },
    {
     "who": "ajbeling",
@@ -511,17 +630,17 @@
   ],
   "gaps": [
    {
-    "item": "53 words with a clerk's slip that the one-digit rule does not cover, a wrong whole-word number, or a mark the image does not show",
+    "item": "103 words with a clerk's slip that the one-digit rule does not cover, a wrong whole-word number, or a mark the image does not show (including 19 in 4 April 1750, 7 in 18 April 1750, and 24 in 2 February 1751)",
     "blocker": "open-codes",
     "detail": "The numbers are plain on the images and the book is legible there; what the clerk meant is known only from the clear copy. Listed in NOTES.md."
    },
    {
-    "item": "4 words with a number that is worn or torn away in the book: 212, 217, 222 and D 1",
+    "item": "11 words with a number that is worn or torn away in the book: 212, 215, 217, 220 (three times), 222, 15o, A 55 (twice) and D 1",
     "blocker": "illegible",
     "detail": "A second copy of the book would settle them. The ciphers in De Swart's and De Dieu's papers (1.02.13 inv. 66 and 84) are not scanned."
    },
    {
-    "item": "26 other numbers of the book that are not legible",
+    "item": "22 other numbers of the book that are not legible",
     "blocker": "illegible",
     "detail": "No word of these documents is left open by them."
    },
@@ -636,7 +755,13 @@
    },
    {
     "doc": "deswart-1749mar",
-    "reading_review": {"grade": "A", "by": "PR review of #4147 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch, the 7 holes scattered and marked. 228 of 235 cipher words come from the code book of the time. The text was known at the time. Not compared with the scan in this review. No person has checked the signs."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4147 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch, the 7 holes scattered and marked. 228 of 235 cipher words come from the code book of the time. The text was known at the time. Not compared with the scan in this review. No person has checked the signs."
+    },
     "label": "Marcellus de Swart, Moscow, 27 March 1749",
     "transcription": "1749mar_transcription.txt",
     "decryption": "1749mar_decryption.txt",
@@ -653,7 +778,13 @@
    },
    {
     "doc": "deswart-1749jul",
-    "reading_review": {"grade": "B", "by": "PR review of #4147 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Dutch on both sides of one gap of about nine words, where the head of the leaf is lost. 97 of about 110 cipher words come from the code book of the time. The three cipher lines of scan 12 left were compared with the scan: they agree. No person has checked the signs."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4147 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Dutch on both sides of one gap of about nine words, where the head of the leaf is lost. 97 of about 110 cipher words come from the code book of the time. The three cipher lines of scan 12 left were compared with the scan: they agree. No person has checked the signs."
+    },
     "label": "Marcellus de Swart, Moscow, 24 July 1749 (cipher passage)",
     "transcription": "1749jul_transcription.txt",
     "decryption": "1749jul_decryption.txt",
@@ -694,6 +825,40 @@
     "note": "Deciphered at the time (office of the griffier). Read here with the surviving code book; words in brackets are from the clear copy."
    },
    {
+    "doc": "deswart-1750apr", "reading_review": {"grade": "A", "by": "PR review of #5230 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read whole. Clear, continuous Dutch on Britain's accession to the treaty of 1746 and Dutch terms; 22 marked holes in 845 words (97.4%)."},
+    "label": "Marcellus de Swart, St Petersburg, 4 April 1750 (O.S. 24 March)",
+    "transcription": "1750apr_transcription.txt",
+    "decryption": "1750apr_decryption.txt",
+    "reading": "1750apr_reading.md",
+    "contemporary": "1750apr_clear_copy.txt",
+    "translation": "1750apr_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.974,
+    "cipher_words": 845,
+    "holes": 22,
+    "cipher_markup": "⟦⟧",
+    "summary": "Bernes and Guy Dickens hand over Britain's accession papers; De Swart lobbies Bestuzhev, discusses Dutch accession terms (8,000 men or warships, or reciprocal cash), and Saxony refuses a French subsidy treaty.",
+    "note": "Deciphered at the time (office of the griffier; two clear copies). Read here from key_book.tsv plus other-letter key.tsv fallbacks (823/845 = 97.4%; 817/845 = 96.7% from the surviving code book alone) with zero slip corrections; words in brackets are from the clear copy."
+   },
+   {
+    "doc": "deswart-1750apr18", "reading_review": {"grade": "A", "by": "PR review of #5230 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read whole. Clear, continuous Dutch on Bestuzhev, Sweden and the new Prussian minister; 8 marked holes in 553 words (98.6%)."},
+    "label": "Marcellus de Swart, St Petersburg, 18 April 1750 (O.S. 7 April)",
+    "transcription": "1750apr18_transcription.txt",
+    "decryption": "1750apr18_decryption.txt",
+    "reading": "1750apr18_reading.md",
+    "contemporary": "1750apr18_clear_copy.txt",
+    "translation": "1750apr18_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.986,
+    "cipher_words": 553,
+    "holes": 8,
+    "cipher_markup": "⟦⟧",
+    "summary": "Bestuzhev circulates Sweden's Vienna proposal to the Foreign Affairs College; Britain answers Prussia's warning; Empress Elizabeth approves snubbing and dismissing the Prussian envoy in retaliation for Gross's treatment in Berlin.",
+    "note": "Deciphered at the time (office of the griffier). Read here from key_book.tsv plus other-letter key.tsv fallbacks (545/553 = 98.6%; 539/553 = 97.5% from the surviving code book alone) with zero slip corrections; words in brackets are from the clear copy."
+   },
+   {
     "doc": "deswart-1750",
     "label": "States General to Marcellus de Swart, 6 July 1750",
     "transcription": "1750_transcription.txt",
@@ -716,6 +881,23 @@
     "cipher_markup": "⟦⟧",
     "summary": "De Swart is to work with the ministers of Vienna and Great Britain for the release of the Duke of Courland, held by Russia, as the senators and ministers of Poland had asked.",
     "note": "Deciphered at the time (secret register of the States General). Read here with the surviving code book; words in brackets are from the clear copy."
+   },
+   {
+    "doc": "deswart-1751feb", "reading_review": {"grade": "A", "by": "PR review of #5230 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read whole. Clear, continuous Dutch on the exchange of Holstein and the rebuke to the Grand Duchess; 27 marked holes in 692 words (96.1%), and two stray groups marked [?]."},
+    "label": "Marcellus de Swart, St Petersburg, 2 February 1751",
+    "transcription": "1751feb_transcription.txt",
+    "decryption": "1751feb_decryption.txt",
+    "reading": "1751feb_reading.md",
+    "contemporary": "1751feb_clear_copy.txt",
+    "translation": "1751feb_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.961,
+    "cipher_words": 692,
+    "holes": 27,
+    "cipher_markup": "⟦⟧",
+    "summary": "Empress Elizabeth sharply reprimands the Grand Duchess (future Catherine II) over the Holstein-Oldenburg exchange, telling her she was brought to bear children, not govern; Grand Duke Peter yields, empowers Pechlin, and obsesses over Oldenburg fortification plans.",
+    "note": "Deciphered at the time (office of the griffier). Read here from key_book.tsv plus other-letter key.tsv fallbacks (665/692 = 96.1%; 661/692 = 95.5% from the surviving code book alone) with zero slip corrections; words in brackets are from the clear copy."
    }
   ],
   "notes": "No images are included; the scans are open on the site of the Nationaal Archief."

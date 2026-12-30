@@ -36,6 +36,27 @@ P. 13, a typed sheet dated 28 January with Calles's message to the governor, rep
 ## Test
 See [verification/README.md](verification/README.md). PALA against 200 random four-letter keys on the whole text: score -8.10, best random -13.36. Against the typed decipherment: 0.954 of letters, best random 0.519.
 
+## Count with the clear copy of the same message (30 December 2026)
+Rule applied: Daniel Bourdeau's answer in pull request #4889. A word that a clear text of the time gives counts as read when it is written over the cipher or stands in a clear copy of the same message.
+
+P. 12 is a clear copy of this message, not a parallel one. It has the same number (19), place, date, sender and addressee, the same service line (*226.69-61*, *18 h*, *19.10*), and the same words around the thirteen runs of figures. P. 14 is another telegram that quotes it; it is not used for the count.
+
+| Count | Words | Share |
+|---|---|---|
+| Strict: the key gives every letter | 12 of 16 | 0.750 |
+| One wrong letter corrected from the sense (the share now in `profile.json`) | 14 of 16 | 0.875 |
+| With the clear copy of the same message | 16 of 16 | 1.000 |
+
+- The copy gives the two holes, *Galindo* (second time) and *conferencias*, word for word at their places, and also *clericales* and *religiosos*.
+- It leaves out the *y* after *clericales*. That word is counted from the key alone.
+- The bar of 95% is met only with the clear copy. On 16 words the margin is less than one word: one word lost gives 15 of 16, 0.9375.
+- The README counts a corrected letter as a hole. On that wording the count without the copy is 12 of 16, not 14.
+- `profile.json` is not changed. Whether the state or the share changes is for the maintainers.
+
+Blind reading of pp. 10-12 (30 December 2026): two new model readers, criterion hashed before the cuts, one pass each, 69 crops of single words, number runs and whole typed lines. Both series are valid (witnesses 11 of 11 and 11 of 11 in series 1; 202 of 209 words within one letter in series 2). *Galindo* (second), *conferencias*, *clericales* and *religiosos* are read letter for letter on the sheet; at their places on both pieces the framing words are read and the number of number groups equals the number of letters (7, 12, 11, 10). The seven number runs tested are read as transcribed; one group was read 99|09 on one line, 09 on the other. So the four words are confirmed as being in the copy at those places, which supports 16 of 16 with the copy. It does not show that the key alone gives them: the strict count stays 12 of 16. Two model readers, no person; the second loaded its 36 crops at once.
+
+Word by word: [verification/words_2026-12-30.tsv](verification/words_2026-12-30.tsv). The counting rule was hashed before the count, but its writer had already seen the three figures above in this file, so this is a recount and not a blind test. One AI reader compared pp. 10-12 on the scan; no person has checked it.
+
 ## Transcription doubts
 None between the two copies. Pen and pencil strokes cross several figures on p. 11; both copies read them alike.
 

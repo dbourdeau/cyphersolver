@@ -1,0 +1,29 @@
+kassel1719 - count with the clear copies of 1719. Written 30 December 2026, before the word-by-word decision.
+Base: origin/main, files reading_L42.md, reading_june1719_de.md, transcription_june1719.txt, NOTES.md,
+book_cipher_references.tsv, book_cipher_L50_transcription.txt. All of these had been read before this rule was
+written, so the count is not blind. The images are not opened.
+
+RULE (D. Bourdeau, issue #4889, 29 December 2026): a word counts as read when it is written over the cipher or
+stands in a clear copy of the same message; not when the clear text is another message with other wording.
+
+A bracketed word is counted only if ALL hold:
+ 1. a file of the folder says that this word stands in the clear copy, and names the image
+    (grade A: the wording of the copy is quoted, with image and line, mark, or neighbours;
+     grade B: NOTES.md names the word as settled by the copy, with the range of images, without quoting the line);
+ 2. the place is the same: the words on both sides in the cipher run on without contradiction by what is quoted;
+ 3. the groups that do have a value (number key, or the printed book of the book references) agree with the word.
+General statements ("all five clear copies collated", the legend of the brackets) prove no single word.
+A standard abbreviation in the copy (Dhl. = Durchlaucht) is accepted if the cipher gives the full word.
+Clerk's slips and stains not named under 1 stay holes. In doubt the word stays a hole.
+Words read only through the printed book are reported apart and are not in the count by the number key.
+
+CONTROL: from all unbracketed cipher words of the five letters, in file order (L42, L41, L43, L44, L46), draw 20 with
+Python random.Random(17190629).sample; compare with the clear copy wherever the folder quotes it. Report how many can
+be compared at all.
+
+BRACKETED WORDS (95)
+L42 43 words, 1 bracketed: 2 [au]
+L41 212 words, 16 bracketed: 12 [Durchlaucht]; 27 ra[i]sonnablen; 30 Herstel[lu]ng; 46 ve[r]nehmen; 75 Freun[d]schaft; 81 [Landgrafen]; 82 [Hochfürstliche]; 83 [Durchlaucht]; 93 Mayesta[t]; 103 [Stift]; 104 [Verden]; 126 Des[se]ins; 127 [hinreichende]; 166 nach[d]rü[c]klich; 173 [Kaysers]; 174 [Mayestät]
+L43 47 words, 15 bracketed: 7 sou[ti]en; 13 wohlgemei[n]tem; 17 [zu]; 25 [So]hns; 29 Lie[be]; 30 Begier[de]; 31 [gütige]; 32 Propen[si]on; 34 Beförderun[g]; 35 hohe[n]; 40 [me]ines; 42 Lieb[de]n; 44 [interesse]; 46 [appuy]; 47 [af]fe[c]tion
+L44 146 words, 44 bracketed: 16 [au]fgegebenen; 23 Lan[d]; 26 aner[bo]tten; 38 lasse[n]; 41 Ob[ri]sten; 42 [Ba]ssewitz; 53 Herzogthu[me]r; 56 [wordurch]; 57 [mir]; 58 [die]; 60 [As]sistentz; 61 [von]; 65 [billigmä]ssigere; 67 beha[nde]ln; 70 [Obri]sten; 71 [Ba]ssewi[t]z; 74 anhe[ro]; 75 ver[wie][se]n; 76 Beste[n]; 79 ge[he]n; 80 [in]; 82 [Ha]nd[lu]n[g]; 90 me[i]ner; 94 auszuwü[rc]ken; 98 Wa[s]ser; 103 gege[n]; 108 [England]; 109 [solche]; 110 [verspro]chene[r]; 111 [Ma]s[se]n; 112 [oh]ne; 113 Zeitver[lu]st; 115 anzuwende[n]de; 117 be[y]; 119 [Cro]n; 122 [an][dere]n; 123 [Fei]n[de]n; 124 keine[n]; 125 in[gre]ss; 128 [mi]t; 129 na[ch]tru[c]k; 132 [s]olte; 135 Sch[w]ierigkeiten; 141 co[nsi]derablen
+L46 204 words, 19 bracketed: 6 pro[po]sitiones; 11 [Stifts]; 12 [Verden]; 14 errei[ch]ung; 21 [de]s; 25 Maye[st]at; 71 [Herzogthümer]; 72 [Bremen]; 73 [und]; 74 [Verden]; 90 Mylo[r]d; 105 du[r]ch; 147 [Herzogthümer]; 148 [Bremen]; 149 [und]; 150 [Verden]; 153 gene[i]gt; 159 Festsetzu[ng]; 185 diese[l]be

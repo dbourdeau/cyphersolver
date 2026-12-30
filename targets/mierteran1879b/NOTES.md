@@ -43,11 +43,25 @@ To run it again: copy the `key.tsv` of mierteran1879, trevino1879 and pacheco187
 
 In T3, 46 = *d* is new and is what the table of pacheco1879 predicts. The second miss is 29 (*o*) where *Tello* needs *ll*. In T2, 60 = *p* and 6 = *i* are outside the published table, once each.
 
+## Texts and count in words
+
+Added 30 December 2026. Readings and translations: T1 [reading](texts/reading_t1.md), [translation](texts/translation_t1.md); T2 [reading](texts/reading_t2.md), [translation](texts/translation_t2.md); T3 [reading](texts/reading_t3.md), [translation](texts/translation_t3.md).
+
+| Telegram | Cipher words | Key alone | Key or clear copy (issue #4889) |
+|---|---|---|---|
+| T1 | 99 | 84 | 98 |
+| T2 | 67 | 49 | 64 |
+| T3 | 10 | 7 | 10 |
+
+The key of T1 was built from its clear copy, so its first count is not independent. T2 stands exactly on the 95 percent bar and has one copy only. Rule, table of words and open holes: [dudout/count-3012/README.md](dudout/count-3012/README.md).
+
 ## Where the clear copy differs from the cipher
 
 - T1: *quien dará informes*; the copy has *que dará informes*.
 - T2: *telégramas relativas*; the copy has *relativos*.
 - T2: *á que está cubriendo linea bravo y está en tan mal estado por falta de recursos que no puedo contar con ella*; the copy has *la que está al Estado; por falta de recursos no puedo contar con ella*. The cipher says that the cavalry covers the Bravo line and is in a bad state.
+- T1: *persona segura*; the copy has *personas seguras*.
+- T2: *en el estado en que me hallo*; the copy has *en el estado que me hallo*.
 
 ## Limits
 

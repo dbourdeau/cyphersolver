@@ -122,7 +122,7 @@
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
 <h3>Philippe d&#x27;Orléans, Grenoble, 30 October 1706 <span class="st partial">read in part</span></h3>
 <p>The king will not send the army back into Italy before next spring; the writer hopes the addressee will keep some important places until then, regrets being unable to act now and pities the addressee. Summary of the clear text of the time.</p>
-<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (93% of words read sure here); the holes are marked in the reading.</p>
+<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (98% of words read sure here); the holes are marked in the reading.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/orleans1706/transcription.txt">transcription.txt</a></p><pre translate="no"># AD Isère 1 J 1300 (Philippe d&#x27;Orléans, Grenoble, 30 Oct 1706): numbers, consensus of two blind model readers.
 # One line of numbers per line of the sheet (L1-L17, recto). Numbers are separated by colons.
 # [a/b] = the readers disagree (reader A / reader B); {x|y} = a reader hesitates between x and y; [x] = shared doubt.
@@ -146,20 +146,20 @@ L16 : 20:255:358:294:223:222:418:64:396:429:492:5:281:303
 L17 : 177:211</pre></details>
 <details class="ftext"><summary>Decipherment of the time</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/orleans1706/epoch_clear.txt">epoch_clear.txt</a></p><pre translate="no"># AD Isère 1 J 1300: the clear text written by the period hand ABOVE each line of numbers (a decipherment of the time, not ours).
 # Format: L&lt;n&gt; : &lt;first number&gt; ... &lt;last number&gt; | &lt;clear text of that line&gt;. Period spelling kept; &#x27;?&#x27; = doubtful letter.
-# The French header below is the original one. Same as alignment/frozen/CLAIR-INTERLIGNE.txt below these three English header lines (this copy is not hashed).
+# The French header below is the original one. Body from alignment/frozen/CLAIR-INTERLIGNE.txt, which is unchanged; lines 3, 4, 10 and 12 corrected here on 30 Dec 2026 after a new look at the image (see NOTES.md).
 # Clair écrit AU-DESSUS de chaque ligne de nombres. Ligne 17 : pas de clair (signature).
 L1 : 58 … 222 | le roy a prit la resolution de ne
 L2 : 233 … 260 | faire rentrer larmee en italie
-L3 : 252 … 217 | quau printems ?rochaén   [1re lettre de prochaén biffée/surchargée] et me mande
-L4 : 401 … 157 | quil vous a informe de ses intentions par sa lettre [d?u?]
+L3 : 252 … 217 | quau printems prochaén   [1re lettre de prochaén surchargée] et me mande
+L4 : 401 … 157 | quil vous a informe de ses intentions par sa lettre du   [bord déchiré ; suite : 26, L5]
 L5 : 26 … 281 | 26 ie souhaitte que vous prisies le parti
 L6 : 58 … 419 | le plus propre a conserver jusqua la camp-
 L7 : 417 … 151 | ag-ne prochaine quelques places
 L8 : 417 … 177 | importantes ie suis dans la derniere affliction
 L9 : 350 … 64 | de ne pouvoir agir presentement et
-L10 : 32 … 269 | quoyque le roy ne promes l?ve armee formidable
+L10 : 32 … 269 | quoyque le roy me promes [u?ne?] armee formidable   [mot surchargé avant armee : probablement une]
 L11 : 481 … 178 | le mois de may ie ne puis pas
-L12 : 220 … 225 | esperer de faire pour lors les memes choses que lavoit
+L12 : 220 … 225 | esperer de faire pour lors les memes choses que [?]aurois   [1re lettre incertaine, j ou l ; sens : jaurois]
 L13 : 378 … 418 | fait presentement ie vous plains
 L14 : 376 … 14 | Mr. et vous merite destre plains on ne pouvoit
 L15 : 155 … 80 | rien ajouter a mon zele pour le service
@@ -167,20 +167,20 @@ L16 : 20 … 303 | des deux couronnes et pour vous en particulier
 L17 : 177 … 211 | [aucun clair : signature] Philippe dorleans</pre></details>
 <details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/orleans1706/epoch_clear.txt">epoch_clear.txt</a></p><pre translate="no"># AD Isère 1 J 1300: the clear text written by the period hand ABOVE each line of numbers (a decipherment of the time, not ours).
 # Format: L&lt;n&gt; : &lt;first number&gt; ... &lt;last number&gt; | &lt;clear text of that line&gt;. Period spelling kept; &#x27;?&#x27; = doubtful letter.
-# The French header below is the original one. Same as alignment/frozen/CLAIR-INTERLIGNE.txt below these three English header lines (this copy is not hashed).
+# The French header below is the original one. Body from alignment/frozen/CLAIR-INTERLIGNE.txt, which is unchanged; lines 3, 4, 10 and 12 corrected here on 30 Dec 2026 after a new look at the image (see NOTES.md).
 # Clair écrit AU-DESSUS de chaque ligne de nombres. Ligne 17 : pas de clair (signature).
 L1 : 58 … 222 | le roy a prit la resolution de ne
 L2 : 233 … 260 | faire rentrer larmee en italie
-L3 : 252 … 217 | quau printems ?rochaén   [1re lettre de prochaén biffée/surchargée] et me mande
-L4 : 401 … 157 | quil vous a informe de ses intentions par sa lettre [d?u?]
+L3 : 252 … 217 | quau printems prochaén   [1re lettre de prochaén surchargée] et me mande
+L4 : 401 … 157 | quil vous a informe de ses intentions par sa lettre du   [bord déchiré ; suite : 26, L5]
 L5 : 26 … 281 | 26 ie souhaitte que vous prisies le parti
 L6 : 58 … 419 | le plus propre a conserver jusqua la camp-
 L7 : 417 … 151 | ag-ne prochaine quelques places
 L8 : 417 … 177 | importantes ie suis dans la derniere affliction
 L9 : 350 … 64 | de ne pouvoir agir presentement et
-L10 : 32 … 269 | quoyque le roy ne promes l?ve armee formidable
+L10 : 32 … 269 | quoyque le roy me promes [u?ne?] armee formidable   [mot surchargé avant armee : probablement une]
 L11 : 481 … 178 | le mois de may ie ne puis pas
-L12 : 220 … 225 | esperer de faire pour lors les memes choses que lavoit
+L12 : 220 … 225 | esperer de faire pour lors les memes choses que [?]aurois   [1re lettre incertaine, j ou l ; sens : jaurois]
 L13 : 378 … 418 | fait presentement ie vous plains
 L14 : 376 … 14 | Mr. et vous merite destre plains on ne pouvoit
 L15 : 155 … 80 | rien ajouter a mon zele pour le service
@@ -193,22 +193,22 @@ L17 : 177 … 211 | [aucun clair : signature] Philippe dorleans</pre></details>
 
 À Grenoble, le 30e octobre 1706.
 
-Le roi a pris la résolution de ne faire rentrer l&#x27;armée en Italie qu&#x27;au printemps prochain, et me mande qu&#x27;il vous a informé de ses intentions par sa lettre [fin de ligne illisible, bord déchiré].
+Le roi a pris la résolution de ne faire rentrer l&#x27;armée en Italie qu&#x27;au printemps prochain, et me mande qu&#x27;il vous a informé de ses intentions par sa lettre du 26.
 Je souhaite que vous preniez [période : « prisies »] le parti le plus propre à conserver jusqu&#x27;à la campagne prochaine quelques places importantes.
-Je suis dans la dernière affliction de ne pouvoir agir présentement, et, quoique le roi [période : « ne promes »] [?] armée formidable le mois de mai, je ne puis pas espérer de faire pour lors les mêmes choses que [période : « lavoit fait presentement »] [?].
+Je suis dans la dernière affliction de ne pouvoir agir présentement, et, quoique le roi me promette [période : « me promes »] [une ?] armée formidable le mois de mai, je ne puis pas espérer de faire pour lors les mêmes choses que [j&#x27; ?]aurais fait présentement.
 Je vous plains, Monsieur, et vous méritez d&#x27;être plaint. On ne pouvait rien ajouter à mon zèle pour le service des deux couronnes et pour vous en particulier.
 
 [Signature : Philippe d&#x27;Orléans. Les deux derniers nombres (L17) précèdent la signature et n&#x27;ont pas de clair.]
-[Un « 26 » souligné figure en tête de la ligne de clair L5 ; il n&#x27;est pas lu comme du texte.]</pre></details>
+[Le « 26 » souligné en tête de la ligne de clair L5 est lu comme la date de la lettre du roi : « sa lettre du | 26 ».]</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/orleans1706/translation_en.txt">translation_en.txt</a></p><pre translate="no"># AD Isère 1 J 1300 (Philippe d&#x27;Orléans, Grenoble, 30 Oct 1706): English translation of the period clear text.
 # Prepared by a model agent from clear_modernized_fr.txt; not reviewed by a historian. It translates the text written by
 # the period decipherer between the lines; it is not a reading by this project. Doubtful points are marked [?].
 
 At Grenoble, 30 October 1706.
 
-The King has resolved not to bring the army back into Italy until next spring, and writes to me that he has informed you of his intentions by his letter [end of line illegible, torn edge].
+The King has resolved not to bring the army back into Italy until next spring, and writes to me that he has informed you of his intentions by his letter of the 26th.
 I hope that you will take the course best suited to keeping some important places until the next campaign.
-I am in the deepest distress at being unable to act at present, and although the King [promises ?] a formidable army for the month of May, I cannot hope then to do the same things as [what was done at present ?] [the period wording is unclear here].
+I am in the deepest distress at being unable to act at present, and although the King promises me [a ?] formidable army for the month of May, I cannot hope then to do the same things as [I ?] would have done at present.
 I pity you, Sir, and you deserve to be pitied. Nothing could be added to my zeal for the service of the two crowns and for you in particular.
 
 [Signature: Philippe d&#x27;Orléans. The last two numbers (L17) stand before the signature and have no clear text.]</pre></details>
@@ -227,13 +227,13 @@ I pity you, Sir, and you deserve to be pitied. Nothing could be added to my zeal
 <p class="muted">The modern French and the English translation were made by an AI model, and no person has reviewed them. The transcription, clear text, translation, test and proposed key are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/orleans1706">targets/orleans1706</a>. A letter of Hugues de Lionne from the same archive, in another set of numbers, has <a href="lionne1670.html">its own page</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Brice Dudout and Daniel Bourdeau, “Philippe d’Orléans, Grenoble, 30 October 1706: no army for Italy before spring”, Cyphersolver, posted 22 December 2026, repository commit eb9b74ed08, https://cyphersolver.com/orleans1706.html.</p>
-<p class="citebtns"><button type="button" data-copy="Brice Dudout and Daniel Bourdeau, “Philippe d’Orléans, Grenoble, 30 October 1706: no army for Italy before spring”, Cyphersolver, posted 22 December 2026, repository commit eb9b74ed08, https://cyphersolver.com/orleans1706.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-orleans1706,
+<p class="citetext">Brice Dudout and Daniel Bourdeau, “Philippe d’Orléans, Grenoble, 30 October 1706: no army for Italy before spring”, Cyphersolver, posted 22 December 2026, repository commit 0688bc874a, https://cyphersolver.com/orleans1706.html.</p>
+<p class="citebtns"><button type="button" data-copy="Brice Dudout and Daniel Bourdeau, “Philippe d’Orléans, Grenoble, 30 October 1706: no army for Italy before spring”, Cyphersolver, posted 22 December 2026, repository commit 0688bc874a, https://cyphersolver.com/orleans1706.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-orleans1706,
   author = {Brice Dudout and Daniel Bourdeau},
   title = {Philippe d’Orléans, Grenoble, 30 October 1706: no army for Italy before spring},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 22 December 2026, repository commit eb9b74ed08},
+  note = {posted 22 December 2026, repository commit 0688bc874a},
   url = {https://cyphersolver.com/orleans1706.html}
 }">Copy BibTeX</button></p>
 </details>

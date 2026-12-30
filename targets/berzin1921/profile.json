@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "target": "berzin1921",
+  "title": "Berzin to Berlin, 7 October 1921 (Nr 8399/S, NARA M316-046-0258b, catalogue 12056)",
+  "documents": [
+    {
+      "id": "046-0258b",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, CDF 861.00, Microfilm M316 Roll 46, Frame 0258 (lower telegram, Nr 8399/S; cat #12056)",
+      "date": "1921-10-07 (sheet date; internal date 5 October 1921)",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 80,
+        "distinct": 71,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-046/M316-046-0258.jpg",
+        "notes": "Two blind passes from the official NARA M316 Roll 46 Frame 0258 scan (2952x5008; NAID 530216169, Unrestricted U.S. government scan in the public domain under 17 U.S.C. 105; linked rather than copied, matching merged M316 folders). Counts all 80 printed fields including three 0120 indicators, 75 payload slots (with truncated 206, 10-period fade .........., overstrikes ?055 and 21?4, and odd-length pad 11 in 4011), and closing check 7533 9933."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "superencipherment"
+    ],
+    "summary": "29-letter Russian keyword table built from ПЕРВЫМ (codes 00 to 28, omitting ё, й, ъ, and э), superenciphered two letters per four-figure group by non-carrying digitwise addition modulo 10 with the two alternating four-figure keys 3759 and 1391.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "4",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 29,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 1
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "notes": "Each four-figure payload group holds two two-digit letter codes. Even payload slots add 3759 without carrying; odd payload slots add 1391 without carrying (fixed modulo a global tens-row shift: 00..28 with 3759/1391 is equivalent on one message to 10..38 with 2749/0381). The indicator 0120 frames the 8-group header and the body; 7533 9933 gives the exact 75-slot payload count plus 339933; trailing 11 in final group 4011 is an unenciphered odd-length pad."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No prior reading found in the Cyphersolver catalogue and repository (commit 42efac12a9), Polish Cipher Bureau CAW-WBH OCR and dossiers, DVP SSSR, docs.historyrussia.org, Polish/Russian/German print, DECODE, Cryptiana, or Zenodo. Offline archives (TNA HW 12, NARA RG 457, AVPRF, RGVA, RGASPI) remain unchecked.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work. No person has checked the reading yet.",
+    "tools": [
+      "Blind two-pass scan transcription and 5x glyph audit",
+      "Period-2 circular range and sub10 vs sub100 alignment tests",
+      "Russian keyword-table and exact 4-cycle shift DP search (controls.py)",
+      "Whole-text Russian 4-gram validation (ru_validate.py)"
+    ],
+    "models": [
+      "Claude",
+      "Google Gemini"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-30"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Transcribed M316-046-0258b (and the two unread November wires M316-046-1164b and M316-047-0161c of catalogue 12056) blind from the official NARA scans before any key search; an internal second-model blind pass agreed on all 313 legible digits and both overstrike masks (?055, 21?4).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "statistics",
+      "technique": [
+        "repeat/pattern analysis",
+        "statistical test"
+      ],
+      "what": "Confirmed period-2 four-digit structure (four pair channels, each spanning 3 consecutive tens rows, z = +18.83 vs 200 group shuffles), decoded closing group 7533 9933 as exact 75-slot payload count plus 339933 (fixing the 10-period radio fade to 1 lost group), and showed non-carrying mod-10 subtraction (0 out-of-table misses) outperforms carrying mod-100 subtraction (which cannot achieve 0 misses on channels 2 and 3).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "beam/DP decoding",
+        "language-model scoring"
+      ],
+      "what": "Screened 375 known Russian pair tables (all negative, ruling out SOLNZE C1-C5) and then Russian keyword tables with exact 4-cycle shift DP under non-carrying mod-10 subtraction, recovering the 29-letter table from ПЕРВЫМ (00..28) and alternating keys 3759 / 1391 from M316-046-0258b alone.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "beam/DP decoding"
+      ],
+      "what": "Ran 200-control suites (controls.py, seed 20261230, DVP SSSR 4-gram model): 0/200 whole-group shuffles (fixed z=+11.57, exact 100^4 DP refit z=+14.45), 0/200 within-parity shuffles (z=+10.65), 0/200 random 29-letter tables (fixed z=+11.86, DP refit z=+13.61), and 0/200 within-parity shuffles on the held-out post-gap tail (slots 57..74, 34 intact letters, 0 free parameters, z=+4.08). Tested the ПЕРВЫМ table on the other two wires of catalogue 12056 (046-1164b and 047-0161c): both failed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "reading",
+      "what": "Counted 22 of 30 words strict unbracketed exact in raw output (73.33%, 8 holes; denominator 30, upper bound 31 across 1 lost group); 25 of 30 (83.33%) with the sender's three undamaged abbreviations (ник., нач., втор.). Kept Раковс[...] incomplete and excluded garbled ода (о[т]д[ел]а) and slip ор ([н]р).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Internal second-model review verified transcription, decipherment, word count, table novelty, and historical context. Whole-text Russian 4-gram validation (ru_validate.py via docs/_validate.py) passed on all 144 intact table tokens (score -2.474, z=+10.1 vs 200 random keys, z=+16.3 vs 6 shuffled refits); negative --control scored -3.842 (weak, did not pass). Key replay (docs/_replay.py --check) reproduced 22 exact, 7 marked, 1 unread, 0 unmarked.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The 29-letter table from ПЕРВЫМ (00..28) and the two alternating non-carrying mod-10 keys 3759 and 1391 were recovered from the figures of M316-046-0258b alone.",
+    "key_evidence": "Pre-gap slots 00..54 alone recover the exact keys 3759 / 1391 and table ПЕРВЫМ and decode the held-out post-gap tail (slots 57..74, 34 intact letters, 0 free parameters, 0/200 within-parity shuffles, z=+4.08); whole-text controls beat 200 shuffles and 200 random tables (0/200) and docs/_validate.py passes (z=+16.3 vs 6 shuffled refits).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "fraction_read": 0.733333,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv and replay.py: 22 of 30 cipher words exact unbracketed in the raw output (73.33%, 8 holes; denominator 30, upper bound 31 across 1 lost group at slot 56; 25 of 30 = 83.33% with the sender's three undamaged abbreviations ник., нач., втор.). The other two wires of catalogue 12056 (046-1164b and 047-0161c) are unread and not counted.",
+    "key_file": [
+      "key.json",
+      "key.tsv"
+    ],
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-30",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 144,
+      "types": 25,
+      "tokens_per_type": 5.76,
+      "score": -2.474,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.134,
+          "sd": 0.363,
+          "max": -4.697,
+          "z": 10.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.84,
+          "sd": 0.084,
+          "max": -3.74,
+          "z": 16.3,
+          "p": 0.1429
+        }
+      },
+      "power": -3.88,
+      "verdict": "pass",
+      "notes": "Whole-text Russian 4-gram validation (ru_validate.py via docs/_validate.py, DVP SSSR vols. II, III, V model) passed on all 144 intact table tokens (5 damaged/lost cells excluded; score -2.474 vs best shuffled refit -3.740). Negative --control scored -3.842 (weak, did not pass). Standalone controls.py also ran 200 whole-group shuffles, 200 within-parity shuffles, 200 random 29-letter tables (both fixed and exact 100^4 shift DP refit), and a 200-shuffle post-gap holdout test (all 0/200)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-30",
+        "note": "Ciphertext-only recovery of the ПЕРВЫМ table and alternating non-carrying keys 3759/1391, blind transcription, partial reading, controls, and packaging (with internal AI assistance from Claude and Google Gemini; no person has checked the reading yet)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-22",
+        "note": "Catalogued the three October-November 1921 NARA M316 four-figure radiograms under catalogue 12056."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "046-0258b", "reading_review": {"grade": "B", "by": "PR review of #5435 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read: at what rate and into what currencies two and a half million Nikolai roubles were changed. A script written for this review from the two numbers and the table gives the same letters. 22 of 30 words exact; the name of the person paid is incomplete."},
+        "label": "046-0258b · Berzin to Polpred Berlin, Nr 8399/S · 1921-10-07 (internal date 5 October 1921)",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "clear_markup": "⟨⟩",
+        "summary": "Jan Berzin, signing as Chief of the 2nd Department of Red Army Intelligence (Razvedupr), asks the Soviet mission in Berlin on 5 October 1921 at what exchange rate and into what currencies the 2.5 million Nikolai roubles issued to or by Rakovs[...] were exchanged (outgoing no. 263).",
+        "cipher_words": 30,
+        "holes": 8,
+        "read_share": 0.733333,
+        "note": "22 of 30 words strict unbracketed exact in raw output (73.33%, 8 holes; denominator 30, upper bound 31 across 1 lost group at slot 56). Counting the sender's three undamaged abbreviations (ник., нач., втор.) unexpanded gives 25 of 30 (83.33%). Раковс[...] stays incomplete; raw ода (о[т]д[ел]а) and ор ([н]р) are excluded."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "046-0258b overstruck groups (?055 at slot 18 and 21?4 at slot 57)",
+        "blocker": "illegible",
+        "detail": "First digit of ?055 ([к]акому) and third digit of 21?4 (т[ч]к) are physically typed over on the sole surviving NARA M316 sheet."
+      },
+      {
+        "item": "046-0258b radio fade and lost group (206 .......... at slots 55-56, Раковс[...])",
+        "blocker": "illegible",
+        "detail": "Slot 55 is truncated to three digits 206 whose third digit 6 falls out of table in channel 3 ((6-9) mod 10 = 7), followed by 10 periods where closing check 7533 proves 1 four-figure group was lost; kept incomplete as Раковс[...] on this single copy."
+      },
+      {
+        "item": "046-0258b single-copy sender abbreviations (ник., нач., втор.), garbled contraction (ода), and one-digit slip (ор)",
+        "blocker": "needs-physical-access",
+        "detail": "On the sole surviving NARA M316 copy, ник[олаевских], Нач[альник], and втор[ого] are the sender's own abbreviations (excluded from strict 22/30, included in 25/30); clearly typed 4358 1998 gives literal ода for о[т]д[ел]а, and clearly typed 4265 gives literal ор (65 for 64) for [н]р. No second intercept or Moscow/Berlin archival original was found."
+      },
+      {
+        "item": "Four unattested rare letters in the ПЕРВЫМ table (10:ж, 20:ф, 21:х, 22:ц)",
+        "blocker": "no-key-material",
+        "detail": "These four letters never occur in the 144 intact cells of 046-0258b; their positions are interpolated alphabetically between attested neighbours and await a second wire on the same table."
+      },
+      {
+        "item": "Other two wires of catalogue 12056 (M316-046-1164b of 2 November 1921 and M316-047-0161c of 11 November 1921)",
+        "blocker": "too-short",
+        "detail": "Neither November wire opens with the ПЕРВЫМ table (81/200 and 131/200 within-parity shuffles) or with any tested Russian keyword table; at 63 and 89 payload symbols they sit below unicity for a non-keyword table without additional siblings, remain unread, and are not counted here."
+      },
+      {
+        "item": "Offline archives",
+        "blocker": "needs-physical-access",
+        "detail": "TNA HW 12, NARA RG 457, non-digitised CAW folders, and Russian archives (AVPRF, RGVA, RGASPI) remain offline."
+      }
+    ],
+    "notes": "Catalogue 12056 groups three NARA M316 four-figure radiograms (046-0258b, 046-1164b, 047-0161c). Only 046-0258b is read here; 046-1164b and 047-0161c do not use this table, remain unread, and are not counted. No image is copied into the repository (the official NARA scan is linked, public domain under 17 U.S.C. 105, following merged M316 folders). All model checks are internal; no person has checked the reading yet."
+  }
+}

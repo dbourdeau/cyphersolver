@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "standard1891feb23",
+ "title": "Personal notice headed FEB. 23, 1887.— in The Standard (London), 24 January 1891",
+ "documents": [
+  {
+   "id": "1891-01-24",
+   "read": "read",
+   "shelfmark": "The Standard (London), Saturday 24 January 1891, p. 1, col. 2 (personal column, headed FEB. 23, 1887.—; Newspapers.com image 409744118; collateral earlier printing 21 January 1891, image 409743701)",
+   "year": 1891,
+   "date": "24 January 1891",
+   "country": "United Kingdom",
+   "route": "personal notice (FEB. 23, 1887.)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 216,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1891-01-24.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409744118 (3874 x 4607 px; collateral earlier printing image 409743701, 3859 x 4622 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a cropped scan of the primary witness plus 6x zooms of disputed letters (Fraq, zoffrq) and comparison against the 21 January 1891 earlier printing; the second transcription was completely blind and caught capital F in Fraq."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "ROT13 (Caesar shift by 13: a <-> n, b <-> o, ..., m <-> z). Word division, capitalization, and punctuation are preserved; the heading FEB. 23, 1887. and dates 5, 1888. and 1888 stand in clear text.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scans, transcribed them (including a blind second transcription), recovered the ROT13 key from ciphertext alone, and ran all checks. No person has compared the letters with the scans yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text searches of Newspapers.com (The Standard, 1885-1899) for ROT13 words qrnerfg (dearest) and erprvirq (received) located this six-line personal notice headed FEB. 23, 1887.— on 24 January 1891 (and its earlier printing on 21 January 1891).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 non-trivial Caesar shifts and 26 reversed-alphabet slides on en-modern order-4 LM uniquely recovered shift_+13 (-2.4546 vs runner-up revslide_9 -6.4662).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from cropped native scans (3874 x 4607 px primary witness and 3859 x 4622 px collateral 21 January printing) plus 6x zooms, the second completely blind (catching F in Fraq = Send).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=8.90, p=0.0002), and docs/_replay.py --check confirm 57 of 58 cipher words (98.3%) and 215 of 216 cipher units (99.5%) exact, with 1 single-letter slip marked and 0 unmarked differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 216 tokens, 23 types, en-modern order 4: reading -2.455 per letter; random keys -7.557 (z 9.0); key annealed onto shuffled ciphertext best -4.148 (mean -4.255, z 13.7); annealer on the real text -4.073. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "ROT13 (Caesar shift by 13), recovered directly from the ciphertext by exhaustive scoring over all 51 Caesar shifts and reversed-alphabet slides on en-modern order-4 LM without any key sheet or crib.",
+  "key_evidence": "One deterministic ROT13 involution yields a coherent 58-word Victorian personal message recounting silence since a July 1888 letter and an 1888 Christmas telegram, giving M. as contact for a new address, and asking for photos: 57 of 58 cipher words (98.3%) and 215 of 216 cipher units (99.5%) match verbatim from the scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9828,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "57 of 58 cipher words (0.983) and 215 of 216 cipher units (0.995) exact from the native 24 January 1891 scan alone (decode.py --check, docs/_replay.py --check); the sole difference is 1 single-letter slip (zoffrq -> m[i]ssed) marked in slips.tsv.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "One single-letter slip (zoffrq -> m[i]ssed) carried identically in both the 21 January and 24 January 1891 printings (slips.tsv)",
+    "blocker": "needs-physical-access",
+    "detail": "The original handwritten advertisement copy submitted to The Standard does not survive."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1891-01-24", "reading_review": {"grade": "A", "by": "PR review of #5343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 57 of 58 cipher words exact. The text makes whole sentences."},
+    "label": "The Standard, 24 January 1891 (FEB. 23, 1887.)",
+    "transcription": "transcription_1891-01-24.txt",
+    "decryption": "decryption_1891-01-24.txt",
+    "reading": "reading_1891-01-24.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9828,
+    "cipher_words": 58,
+    "holes": 1,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "The sender writes that the last letter received was dated 5 July 1888 with only an 1888 Christmas wire since, notes living in the same town as M. who can give the new address, asks when to meet or write, and requests photos.",
+    "note": "57 of 58 cipher words (0.983) and 215 of 216 cipher units (0.995) exact from the scan alone; 1 slip marked in slips.tsv."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 216,
+   "types": 23,
+   "tokens_per_type": 9.39,
+   "score": -2.455,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.557,
+     "sd": 0.564,
+     "max": -5.945,
+     "z": 9.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.255,
+     "sd": 0.132,
+     "max": -4.148,
+     "z": 13.7,
+     "p": 0.1429
+    }
+   },
+   "power": -4.073,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.455; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.073"
+  }
+ }
+}

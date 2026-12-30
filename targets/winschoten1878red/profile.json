@@ -1,0 +1,257 @@
+{
+ "schema_version": 1,
+ "target": "winschoten1878red",
+ "title": "Editorial ROT13 replies in Winschoter courant (1 May and 8 May 1878, Dutch and French)",
+ "documents": [
+  {
+   "id": "1878-05-01",
+   "read": "read in part",
+   "shelfmark": "Winschoter courant (Winschoten, Groningen), Wednesday 1 May 1878, p. 5, col. 3, Correspondentie (KB Delpher MMRHCG03:163371035:mpeg21:a00016)",
+   "year": 1878,
+   "date": "1 May 1878",
+   "country": "Netherlands",
+   "route": "Winschoten newspaper correspondence column",
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Clear heading Correspondentie. and signature RED. only; no decipherment printed."
+   },
+   "length": {
+    "tokens": 106,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-05-01.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "KB Delpher native page scan MMRHCG03:163371035:mpeg21:p00005:image (3432x6056 px JP2, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from magnified native scan crops (the second completely blind); 3x lossless native comparison confirmed three compositor turned-n sorts (u printed for n in xua, junebz, zunxg)."
+   }
+  },
+  {
+   "id": "1878-05-08",
+   "read": "read",
+   "shelfmark": "Winschoter courant (Winschoten, Groningen), Wednesday 8 May 1878, p. 3, col. 2, editorial footnote on H. J. W. Booms's letter (KB Delpher MMRHCG03:163371037:mpeg21:a00009)",
+   "year": 1878,
+   "date": "8 May 1878",
+   "country": "Netherlands",
+   "route": "Winschoten newspaper editorial footnote",
+   "language": "Dutch",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Clear Dutch editorial prose framing three enciphered phrases; no decipherment printed."
+   },
+   "length": {
+    "tokens": 46,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1878-05-08.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "KB Delpher native page scan MMRHCG03:163371037:mpeg21:p00003:image (4586x6037 px JP2, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from magnified native scan crops (the second completely blind) agreed 100% across all 46 cipher letters, confirming the compositor slip cyr for cyv (sous pli)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Standard 26-letter ROT13 (a-m <-> n-z, with d <-> q and k <-> x active; Dutch y <-> l in schryver), contrasting with the modified d=d, q=q ROT13 of the 20 April SENAF notice (targets/winschoten1878/).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, catalogue, open and closed issues and pull requests, KB Delpher, and the open web on 29 December 2026; no earlier reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (second blind AI transcription, strict counts). AI agents searched KB Delpher, fetched the native scans, transcribed, recovered the key, ran validation and controls, checked and packaged. No person has compared the letters with the scan yet.",
+  "tools": [
+   "KB Delpher SRU API and resolver",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_validate.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, native-scan transcription, second blind AI transcription, ciphertext-only key recovery, statistical validation, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "KB Delpher SRU follow-up searches of Winschoter courant (April-June 1878) located both the 1 May 1878 Correspondentie reply and the 8 May 1878 editorial footnote to H. J. W. Booms's letter.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Native-scan AI transcription and a separate blind AI transcription from magnified crops of both JP2 scans; 3x lossless comparison strips confirmed three compositor turned-n sorts (xua, junebz, zunxg) on 1 May and one misprinted r (cyr) on 8 May.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Exhaustive ciphertext-only search (derive_key.py) over 39 Caesar and single-pair fixed-point ROT13 variants using nl-modern order-4 character LM recovered standard 26-letter ROT13 (d <-> q, k <-> x; -2.60231 nats/char, +0.70834 over rot13_fix_dq).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 24 of 28 cipher words (85.7%; 148 of 152 letters = 97.4%) exact under key.tsv with 4 marked compositor slips and 0 unmarked silent differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 152 tokens, 24 types, nl-modern order 4: reading -2.602 per letter; random keys -7.113 (z 9.4); key annealed onto shuffled ciphertext best -3.841 (mean -4.093, z 9.8); annealer on the real text -3.320. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Standard 26-letter ROT13 recovered directly from the ciphertext via exhaustive search scored by nl-modern order-4 character LM (derive_key.py).",
+  "key_evidence": "One parameterless standard ROT13 rule reads 148 of 152 cipher letters (97.4%) and 24 of 28 words (85.7%) verbatim as connected Dutch and French editorial prose; all four word holes are single-letter compositor slips.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8571,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "24 of 28 cipher words (0.857; 148 of 152 letters = 0.974) exact from the native scans under key.tsv (decode.py --check, docs/_replay.py --check); 4 compositor slips ([kan], [waarom], [maakt], [pli]) counted as holes.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "nl-modern",
+   "file": "validation.tsv",
+   "tokens": 152,
+   "types": 24,
+   "tokens_per_type": 6.33,
+   "score": -2.602,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.113,
+     "sd": 0.482,
+     "max": -5.735,
+     "z": 9.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.093,
+     "sd": 0.152,
+     "max": -3.841,
+     "z": 9.8,
+     "p": 0.1429
+    }
+   },
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.602; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.320"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery in KB Delpher, native-scan transcription, second blind AI transcription, ciphertext-only key recovery, statistical validation, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "[kan] (xua), [waarom] (junebz), [maakt] (zunxg) on 1 May and [pli] (cyr) on 8 May: 4 words",
+    "blocker": "needs-physical-access",
+    "detail": "Three compositor turned-n sorts (printing u for n) on 1 May and one wrong letter (r for v in letter-spaced sous pli) on 8 May; only the lost 1878 editorial manuscript slips could document the uncorrupted handwritten draft."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1878-05-01", "reading_review": {"grade": "B", "by": "PR review of #5223 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Dutch sentences: 17 of 20 cipher words exact. The sense is clear, but several words are corrected."},
+    "label": "Winschoter courant, 1 May 1878 (Correspondentie)",
+    "transcription": "transcription_1878-05-01.txt",
+    "decryption": "decryption_1878-05-01.txt",
+    "reading": "reading_1878-05-01.md",
+    "translation": "translation_1878-05-01.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.85,
+    "cipher_words": 20,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "Editorial reply stating that the French note in question can only be placed as an advertisement and asking why the writer does not identify themselves."
+   },
+   {
+    "doc": "1878-05-08", "reading_review": {"grade": "B", "by": "PR review of #5223 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Dutch sentences: 7 of 8 cipher words exact. Three short phrases set in a clear Dutch frame; they make sense there."},
+    "label": "Winschoter courant, 8 May 1878 (editorial footnote on Booms letter)",
+    "transcription": "transcription_1878-05-08.txt",
+    "decryption": "decryption_1878-05-08.txt",
+    "reading": "reading_1878-05-08.md",
+    "translation": "translation_1878-05-08.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.875,
+    "cipher_words": 8,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Three ROT13 phrases assuring H. J. W. Booms that the French note was not his warning postcard, which was forwarded under seal (sous pli) with kind regards."
+   }
+  ]
+ }
+}

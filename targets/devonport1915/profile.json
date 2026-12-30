@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "devonport1915",
+ "title": "The Admiral at Devonport to homeward-bound British ships, 10 March 1915",
+ "documents": [
+  {
+   "id": "1",
+   "read": "read in part",
+   "shelfmark": "US National Archives, RG 242, T1022, roll 1173 (NAID 336913884), frame 177, sheet 146",
+   "date": "1915-03-10",
+   "year": 1915,
+   "country": "United Kingdom",
+   "route": "Admiral, Devonport -> homeward-bound British ships",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet; the German staff noted that it could not be deciphered."
+   },
+   "length": {
+    "tokens": 130,
+    "distinct": 48,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/336913884?objectPage=177",
+    "image_quality": "good",
+    "notes": "All 22 groups compared with the scan in the review by an AI agent: they agree with the contributed copy. The typed sheet is a German copy of an intercepted signal, so errors of the wireless operator stand in it."
+   },
+   "places": {
+    "from": "Devonport (by Land's End)",
+    "to": "ships at sea"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Vigenere with the key BDEDE: each letter is moved on by 1, 3, 4, 3, 4 places in turn, across the groups.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading found by the contributor; the WWI Cipher Repository listed it as undeciphered. The German Admiralty Staff wrote on the sheet that it could not be deciphered.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Sabo directed the work and posted it; a Claude agent checked it. No person has checked the reading in the review.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Contributor: Vigenere with the key BDEDE gives English for the first 96 letters.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Contributor: after two groups of five letters the key phase moves by two, and INSTEAD OF ST HELENS follows.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Review: A search for the best key of each length from 1 to 8, on the 16 sound groups with an English letter model, gives BDEDE (-4.90 a letter; the next length -7.21). The best of 20 shuffled copies gets -7.65.",
+   "result": "worked",
+   "technique": [
+    "hill climbing",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Review: with the two lost letters put back, the join gives THEY ARE STATION AT DEAL with four wrong letters and two letters changed round.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Notice of 8 March 1915 in the New Zealand Gazette, no. 64, p. 1763, opened in the review: coast lights, pilots between the Downs and Great Yarmouth from 10 March, pilot steamers off Deal Pier, the St. Helens station closed.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "verdict": "not applicable", "notes": "A Vigenere key moves the whole alphabet, so the test of single sign values does not fit it. The review tested the key itself: a search over key lengths 1 to 8 and 20 shuffled copies (NOTES.md, Evidence)."}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key comes out of the first 96 letters by an English letter model.",
+  "key_file": "key.tsv",
+  "key_evidence": "A search for the best key of each length from 1 to 8, on the 16 sound groups with an English letter model, gives BDEDE (-4.90 a letter; the next length -7.21). The best of 20 shuffled copies gets -7.65. The official notice of the same days has the same orders.",
+  "contribution": [
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency",
+   "statistical test"
+  ],
+  "fraction_read": 0.778,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 21 of 27 words straight from the received letters.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "Key and reading. Checked by a Claude agent.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5456"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1",
+    "label": "Admiral, Devonport, to homeward-bound British ships, 10 March 1915",
+    "state": "read in part",
+    "language": "en",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## Admiral, Devonport, to homeward-bound British ships, 10 March 1915",
+    "translation": "translation.md",
+    "summary": "Coast lights are normal as far as Deal. Pilots are compulsory from Deal to Great Yarmouth, Thames included, and they are at Deal, no longer at St Helens.",
+    "cipher_words": 27,
+    "holes": 6,
+    "read_share": 0.778,
+    "note": "21 of 27 cipher words straight from the key; 0 with a slip where words written at the time over the cipher give the word; 5 with a supplied or changed letter, 1 open.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5456 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in English: one message in plain sentences, and the notice of the same days gives the same orders. The words at the join rest on repaired letters."
+    }
+   }
+  ],
+  "notes": "The four words at the join are a proposal of the review and count as holes.",
+  "gaps": [
+   {
+    "item": "they, station, at, Deal: six groups with letters lost or wrong in the received copy",
+    "blocker": "illegible",
+    "detail": "The sense and the notice give the words; only another copy of the signal could prove them."
+   },
+   {
+    "item": "The last group vvzkmz (srwglw)",
+    "blocker": "illegible",
+    "detail": "No key phase gives a word: filler, a call sign or a damaged group."
+   }
+  ]
+ }
+}

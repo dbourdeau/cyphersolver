@@ -1,0 +1,86 @@
+fersen1676: count with the words of the time. Rule and holes, written before the alignment (30 December 2026)
+
+Basis: origin/main 42efac12a96. Unit: the words of the readings written in cipher, as in NOTES.md (13 July 348, 17 July 378,
+11 July 143 and 143). Numbers below are positions in the reading, clear passages left out. The published totals leave out one
+word of 17 July and one of the duplicate of 11 July that our split of the text counts (379, 144); we keep the published totals.
+
+Not blind: NOTES.md, read first, quotes parts of the decipherment of 13 July and the whole gloss of 17 July, and the readings of
+11 July already carry the words of their clear copy. contemporary_decipherment_0713.txt was not opened before this file was hashed.
+
+A hole counts as read by the words of the time only if ALL of these hold:
+ 1. the word stands at the place of the hole: the words before and after it are the same words in the cipher and in the clear;
+ 2. it is a correct German word in this sentence, period spelling allowed; a slip of the writer copied by the decipherer is not read;
+ 3. it agrees with the signs that have a value: the letters of the key stand in it in order, but for the letter that is missing
+    or wrong and no more than two signs for one word; a code word without a sure value must fit the word above it;
+ 4. the transcription of the clear gives the word without a gap or doubt mark at the letters that matter.
+In doubt the hole stays. Words lost in the cipher itself stay holes, whatever the clear gives.
+A word counted as sure that the clear contradicts is taken out of the new count, and named.
+The count by the key alone is kept beside the new one. A text passes the bar at 95 percent of its cipher words.
+
+Control: 20 words without a hole from 13 July, drawn with Python random.Random(3012).sample over the ordered list of positions,
+compared with the clear. All other words without a hole are compared as well.
+
+Holes, 13 July and the eleven glossed words of 17 July; brackets of the two copies of 11 July:
+[0713]
+7	mensch[l]ich
+22	g[e]sinndt,
+43	hineing[e]drungen;
+51	[G]ott
+73	[?mein]
+171	[e]hrlic[h]e[n]
+172	schwed[en]
+176	ermah[ne]n
+177	[so]lte,
+184	[...]nd
+188	her[tzen],
+193	[LOST]
+194	[LOST]
+196	wol[fa]hrt
+201	[alle]
+203	und[t]
+204	verfo[lger]
+205	[LOST]
+206	[LOST]
+207	[?Engelland]
+208	[LOST]
+209	[LOST]
+210	[n]u[n]mehr
+216	[s]eyn
+217	[?wir]d,
+243	quocunqu[e]
+259	assi[s]tence
+270	meh[r]
+279	lu[f]ft
+297	Pa[e]ssen
+327	anschlae[g]e
+[0717]
+3	g[e]stern
+5	eine[m]
+[0711]
+18	si[c]h
+39	Teutsch[e]
+40	Volck[er]
+42	gese[h]e[n],
+46	sol[te]n;
+60	r[e]media
+61	[ge]den[c]ken,
+65	furzuba[w]en,
+71	lenge[r]
+77	Offizier[e]n
+94	wi[e]
+110	[G]ott
+118	wi[r]
+125	gelt[e]n
+132	th[u]n
+138	[b]is
+[0711dup]
+30	can[t]zeley
+49	sol[t]en;
+64	geden[c]ken,
+68	fu[r]zubawen,
+74	lange[r]
+79	Offizier[e]n
+88	Ob[r].
+139	t[h]un
+[control sample, 0713, seed 3012]
+62 67 104 105 106 108 141 142 144 145 156 159 231 263 275 285 314 315 335 343

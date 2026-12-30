@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "target": "figaro1896v",
+ "title": "Le Figaro, 56 notices headed V, August to October 1896: decoded, not read",
+ "documents": [
+  {
+   "id": "v-1896",
+   "read": "not read",
+   "shelfmark": "Le Figaro, personal notices, 4 August to 16 October 1896 (catalogue 6015-6034, 6037-6050, 6052-6065, 6103-6105, 6107-6111)",
+   "date": "4 Aug to 16 Oct 1896",
+   "year": 1896,
+   "country": "France",
+   "language": "fr",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known. A clear notice of 31 July 1896 repeats one phrase."
+   },
+   "length": {
+    "tokens": 715,
+    "distinct": 195,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Didier Müller's scans, https://www.apprendre-en-ligne.net/crypto/Figaro/1896/",
+    "notes": "56 notices; 50 of them read a second time by the same model. No person has checked them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "monoalphabetic"
+  ],
+  "summary": "Private word code: stem, counting consonant and ending; rare words by a letter shift of 6.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 195,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 195,
+   "kinds": [
+    "common words"
+   ],
+   "unread_groups": 44
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "Weekdays, running numbers and hours follow the order of the consonants."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Daniel Navarro Leiva, https://github.com/Dani-Navarr0/Ciphers, 9 and 10 December 2026: structure, weekdays, dates, letter shift, drizo and the clear notices.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "An AI agent did the work on the contributor's behalf. No person has checked it.",
+  "tools": [
+   "read.py",
+   "check.py",
+   "kwic.py",
+   "wtest.py",
+   "wtest2.py",
+   "bscore.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "camembert-base"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "56 notices read from Müller's scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis",
+    "exhaustive search"
+   ],
+   "what": "Letter shift 6, weekdays and running numbers found again; Navarro Leiva was first.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Word meanings from context, graded firm, likely and guess.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "A French model trained on other Figaro notices, given only the firmest words, does not solve the notices.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The clear notice of 31 July beside the coded one of 9 October: same words in the same order.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Daily temperatures support larso (bon) and larto (froid) only.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Three blind AI readers: 77, 81 and 70% of a control text right, less sure on V.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Newspaper texts and Google Books searched for more notices or a code book.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Meanings from context, then compared with a clear notice and with the weather. Decoded, not read: 39% of the coded words are firm.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.386,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/read.py: 276 of 715 coded words firm",
+  "fraction_read_unit": "words",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "note": "word meanings and weather check",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "prior solution",
+    "note": "structure, weekdays, dates, letter shift, drizo, clear notices"
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "note": "scans"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "49 places, 44 code words without a meaning",
+    "blocker": "no-key-material",
+    "detail": "Almost all occur once."
+   },
+   {
+    "item": "165 places, 29 guessed words",
+    "blocker": "no-key-material",
+    "detail": "The context allows more than one meaning."
+   },
+   {
+    "item": "225 places, 42 likely words",
+    "blocker": "workable",
+    "detail": "Often the sense is supported but not which of two words; a reader of French private letters of the 1890s could help."
+   },
+   {
+    "item": "running numbers: dates or letter numbers",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "v-1896",
+    "transcription": "transcription.txt",
+    "decryption": "reading.txt",
+    "state": "decoded, not read",
+    "language": "fr",
+    "summary": "Love notices of an unknown couple in Le Figaro; thanks for letters, longing, weather, travel."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
