@@ -125,38 +125,54 @@
    ],
    "what": "docs/_validate.py: 1722 units, en-modern: reading -2.130; random keys -8.042 (z 8.9); shuffled refit best -4.447 (z 51.2); annealer -2.150. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1721 tokens, 36 types, en-modern order 4: reading -2.146 per letter; random keys -7.862 (z 9.0); key annealed onto shuffled ciphertext best -4.449 (mean -4.499, z 69.4); annealer on the real text -2.153. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Issue #5434 (AI agent for Brice Dudout): blind copy of the title and eight coded lines of leaf 0164, 393 of 398 signs agree, no key value changed. Four corrections to the copy, seen on the scan in the review and taken in.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-26",
+   "date": "2026-12-30",
    "model": "en-modern",
    "file": "validation.tsv",
-   "tokens": 1722,
-   "types": 35,
-   "tokens_per_type": 49.2,
-   "score": -2.13,
+   "tokens": 1721,
+   "types": 36,
+   "tokens_per_type": 47.81,
+   "score": -2.146,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -8.042,
-     "sd": 0.666,
-     "max": -6.34,
-     "z": 8.9,
+     "mean": -7.862,
+     "sd": 0.632,
+     "max": -6.142,
+     "z": 9.0,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.507,
-     "sd": 0.046,
-     "max": -4.447,
-     "z": 51.2,
+     "mean": -4.499,
+     "sd": 0.034,
+     "max": -4.449,
+     "z": 69.4,
      "p": 0.1429
     }
    },
-   "power": -2.15,
+   "power": -2.153,
    "verdict": "pass",
-   "notes": "key output, corrections not used; plain letters carry themselves; & and &c and apostrophes left out"
+   "notes": "claimed per-occurrence score -2.146; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.153"
   },
   "method": "read after matching with key from external sources",
   "class": "read",
@@ -166,10 +182,10 @@
    "transcription"
   ],
   "key_evidence": "One fixed value per digit reads all ten passages as English; the keeper's own plain copy of the front-cover verse agrees sign for sign; the same key reads Sanford's Phoenix journal; _validate.py pass.",
-  "fraction_read": 0.959,
+  "fraction_read": 0.956,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Over the 389 cipher words that hold a code digit, 16 are marked or unread: 0.959. research/reading_audit/v10_relabel.py on reading.md: 419 words, 16 holes, 0.963. docs/_replay.py: 429 cipher words, 413 exact, 15 marked, 1 unread, none unmarked.",
+  "fraction_read_source": "Over the 388 cipher words that hold a code digit, 17 are marked or unread: 0.956. research/reading_audit/v10_relabel.py on reading.md: 419 words, 17 holes, 0.959. docs/_replay.py: 429 cipher words, 412 exact, 16 marked, 1 unread, none unmarked.",
   "verification": [
    "historical consistency",
    "statistical test"
@@ -181,6 +197,13 @@
     "role": "new cipher with solution",
     "note": "found the coded passages in KWM-43 (New Bedford Whaling Museum logbooks sweep); transcription and reading, with Anthropic Claude",
     "date": "2026-12-26"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-30",
+    "note": "blind check of eight coded lines of leaf 0164: 393 of 398 signs; four corrections to the copy (with Claude)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5434"
    }
   ],
   "key_file": "key.tsv",
@@ -204,10 +227,16 @@
     "language": "en",
     "cipher_markup": "**",
     "cipher_words": 419,
-    "holes": 16,
-    "read_share": 0.963,
+    "holes": 17,
+    "read_share": 0.959,
     "summary": "Oliver Wilcox's private pages in the Canton's log. Outbound (1834-35) he coded love verse: 'Peace to thy heart though another's it be', a poem signed Love, and 'Cease then my fond heart'. From 1836 he coded grudges: words 'of rather a malignant nature' saying he had been 'of no material service on board', a 'scene of discord' blamed on 'pre-existing prejudices... formed against me', and a boatsteerer (Reminton) who treated him 'in a very rascally manner', each 'to remember in days to come'. The last, near home in April 1838, says the storm long brewing 'busted this day in all its magesty: but no fear, stiff upper lip, for right is right and wrong is wrong', and asks himself to 'mark and bare in remembrance the scenes of difficultys and trubles which as ails me now'.",
-    "reading_review": {"grade": "B", "by": "PR review of #4211 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected English: love verse, then complaints about officers; the keeper's spellings are kept. Leaves 0128, 0164, 0191 and 0226 were compared with the scans: no word differs in sense. The share is 0.959 over the 389 coded words, close to the bar. No person has checked it."}
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4211 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected English: love verse, then complaints about officers; the keeper's spellings are kept. Leaves 0128, 0164, 0191 and 0226 were compared with the scans: no word differs in sense. The share is 0.959 over the 389 coded words, close to the bar. No person has checked it."
+    }
    }
   ],
   "human_check": {

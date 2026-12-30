@@ -116,6 +116,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1515 tokens, 18 types, la-letters order 4: reading -2.705 per letter; random keys -5.819 (z 4.2); key annealed onto shuffled ciphertext best -3.898 (mean -3.976, z 27.6); annealer on the real text -2.686. Verdict: underdetermined.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Issue #5434 (AI agent for Brice Dudout): blind copy of the 25 cipher words of ff. 19r, 19v and 21r, 152 of 155 letter signs agree; the table inside the front cover gives the same letters. No change to the key or the reading.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -145,6 +151,13 @@
     "role": "new cipher with solution",
     "date": "2026-12-24",
     "note": "Key, transcription, reading and translation, with Claude Opus 5.6 (issue #3657)"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-30",
+    "note": "blind check of ff. 19r, 19v and 21r: 152 of 155 letter signs; comparison with the table in the cover (with Claude)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5434"
    }
   ],
   "gaps": [

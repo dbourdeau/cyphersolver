@@ -72,6 +72,42 @@
     "image_quality": "good",
     "notes": "Transcribed by a Claude agent (Opus 5.6) from the PDF images, then by another agent, blind; compared. No person has checked it."
    }
+  },
+  {
+   "id": "11792 p. 62",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11792, PDF p. 62",
+   "date": "1878-07-15",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Morelia -> Mexico City",
+   "places": {
+    "from": "Morelia",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found in the file by the contributor.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11792.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11792.pdf#page=62",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the sheet; it agrees. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -164,6 +200,12 @@
    "kind": "reading",
    "what": "Issue #4252 (warrofua, with Anthropic Claude): the second table gives 43 of the 62 words of 10 April and 15 of the 23 of 9 April (6 probable, 2 open). Decoded, not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram (issue #5383) run through the key by script: 22 of 25 cipher words straight from the key, 0 more from the clear copies, 3 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -208,6 +250,30 @@
     "role": "key corrected",
     "note": "Issues #4237 and #4252, with Anthropic Claude: the common word list and the texts of 10 April (43 of 62 words sure) and 9 April (15 of 23); 8310, 8312, 8315 are 1, 3, 6. CC BY 4.0.",
     "date": "2026-12-26"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5383"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5383"
+   },
+   {
+    "who": "warrofua",
+    "role": "key or decipherment used",
+    "note": "Column P of ogazon1877."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "key or decipherment used",
+    "note": "Values of ogazon1877."
    }
   ],
   "gaps": [
@@ -220,6 +286,11 @@
     "item": "7901, 6631, 5599, 83 in the telegram of 11 April",
     "blocker": "workable",
     "detail": "Underlined in pencil in 1878; slips of the sender or numbers the clerk could not read."
+   },
+   {
+    "item": "11792 p. 62: 3 of 25 words not settled",
+    "blocker": "no-key-material",
+    "detail": "No clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value."
    }
   ],
   "notes": "No held-out test. Key proposed, not validated. Key only: decoded, not read. 37 of 95 numbers of the two telegrams have a value.",
@@ -246,6 +317,29 @@
     "language": "es",
     "summary": "Partial decode: names a prefect and Franco. 8 of 24 numbers have a value.",
     "state": "decoded, not read"
+   },
+   {
+    "doc": "11792 p. 62",
+    "label": "15 July 1878, Patiño: news of a rising in Colima",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_11792.txt",
+    "decryption": "decryption_11792.txt",
+    "reading": "reading_11792.md",
+    "reading_section": "## 15 July 1878, Patiño: news of a rising in Colima",
+    "translation": "translation_11792.md",
+    "summary": "A letter from Uruapan: at Colima they have risen in revolt, and someone hid in the house of the American consul.",
+    "cipher_words": 25,
+    "holes": 3,
+    "read_share": 0.88,
+    "note": "22 of 25 cipher words straight from the key, 0 more from the clear copy of the time, 3 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5383 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: the sentences hold together, with holes; read in part. Compared with the public scan in the review by an AI agent: the sheet; it agrees. No person has checked it."
+    }
    }
   ]
  }

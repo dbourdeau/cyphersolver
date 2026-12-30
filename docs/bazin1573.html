@@ -70,7 +70,7 @@
 <!-- op --></div><!-- /op --></section>
 
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The two dispatches</a><a href="#cipher">The cipher</a><a href="#key">The key and its tests</a><a href="#reading">The reading</a><a href="#open">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The two dispatches</a><a href="#cipher">The cipher</a><a href="#key">The key and its tests</a><a href="#reading">The reading</a><a href="#open">What remains uncertain</a><a href="#texts">Full texts</a><a href="#avenues">Open avenues</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (91% of cipher words sure, not the sign count)</span></p>
 <dl>
@@ -79,7 +79,7 @@
   <dt>The cipher</dt><dd>A homophonic substitution for 21 letters with a nomenclator of 21 entries, and clear Latin and French words set among the signs. On pp. 191&ndash;194, the pages transcribed a second time, there are 73 sign shapes: 72 for letters, 11 of them for a double letter, and one slash that stands for nothing. A double slash stands for <em>c</em>. The first key had 51 labels, some of which cover two shapes; pp. 189&ndash;190 and 195&ndash;198 still use them, so the key file now has 88 codes. 16,788 cipher tokens in all (519 on pp. 189&ndash;190, 16,269 on pp. 191&ndash;198).</dd>
   <dt>How it was deciphered</dt><dd>A contributor recovered the key by annealing on p. 191 and froze it. A held-out test on p. 189 missed its bar; a second on p. 197 passed (0.5034 against 0.2782 for the best of 200 shuffled keys). A 32-line decipherment written in the margin of p. 189 then confirmed all 45 signs it uses.</dd>
   <dt>What it says</dt><dd>To Catherine: if the Infanta&rsquo;s marriage fails, the Polish lords would prefer the Duke of Saxony&rsquo;s daughter; the Emperor has cut the Vienna&ndash;Cracow posts. To the King: a report on the dietines and on the Estates, debts, Danzig and Muscovite and Ottoman affairs, not yet read as sentences from the cipher here; the whole letter was printed in clear by the Marquis de Noailles in 1867.</dd>
-  <dt>Still open</dt><dd>The reading of pp. 189&ndash;190 marks ten bracketed holes (nine words and one blotted sign); the project&rsquo;s count (114 of 125 words read) is 11 holes, and the eleventh is not identified in the sources; the whole of pp. 191&ndash;198 is mechanically decoded but not read (its text is known from the edition of 1867); 6 of the 21 nomenclator entries have no value; 203 places in the main transcription of that letter are marked <em>?</em>, 106 of them only line ends at the fold, where signs may be lost. The corrected text of pp. 191&ndash;194 is in the main files since 25 December 2026; pp. 195&ndash;198 were not transcribed again.</dd>
+  <dt>Still open</dt><dd>Our copy of p. 189 is in doubt since 30 December 2026: Brice Dudout, with Claude, finds other words at about 21 places, and a blind copy made earlier supports him where we tried it. The count of 114 of 125 may change. The reading of pp. 189&ndash;190 marks ten bracketed holes (nine words and one blotted sign); the project&rsquo;s count (114 of 125 words read) is 11 holes, and the eleventh is not identified in the sources; the whole of pp. 191&ndash;198 is mechanically decoded but not read (its text is known from the edition of 1867); 6 of the 21 nomenclator entries have no value; 203 places in the main transcription of that letter are marked <em>?</em>, 106 of them only line ends at the fold, where signs may be lost. The corrected text of pp. 191&ndash;194 is in the main files since 25 December 2026; pp. 195&ndash;198 were not transcribed again.</dd>
   <dt>Credit</dt><dd>The key, the transcription and the decoding are by tttzqw with Gemini 4 Carbon, in pull request #1332. The contemporary margin decipherment and the Fran&ccedil;ais 5806 copy are the earlier readings of the first letter. Brice Dudout, with Claude, found the letter to the King in Noailles&rsquo;s edition and took from it the values of 11 cover words, the meaning of G16 and the order of the pages (pull request #3355). Jakub Fr&#261;ckiewicz (KubaFracek), with Claude, transcribed pp. 191&ndash;194 again, found twelve missing lines and the value of the double slash, and corrected the text of those pages (<a href="https://github.com/dbourdeau/cyphersolver/pull/3524" rel="noopener">pull request #3524</a>); the corrected text went into the main files with <a href="https://github.com/dbourdeau/cyphersolver/pull/3977" rel="noopener">pull request #3977</a>.</dd>
 </dl>
 </div>
@@ -469,6 +469,12 @@ p191.c44 d xi H n r k q S h P S k D S b al L // P pi k / c ta xi ++ + 4 N S g ta
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/bazin1573.json"></figure>
 <!-- replay:end -->
+<h2 id="avenues">Open avenues</h2>
+<ul>
+<li>Brice Dudout offers a new copy of the cipher and the margin of p. 189. It has to be taken in, and the words counted again.</li>
+<li>Pp. 195&ndash;198 have to be transcribed again from the images, as pp. 191&ndash;194 were.</li>
+</ul>
+
 <h2 id="sources"><span class="num">06</span> Sources</h2>
 <ul>
 <li>Cinq cents de Colbert 338, pp. 189&ndash;198, BnF Gallica <a href="https://gallica.bnf.fr/ark:/12148/btv1b10033937d">btv1b10033937d</a>, views f111&ndash;f116 (each view is a two-page spread; the right-hand page number is twice the view number minus 33).</li>

@@ -1,12 +1,27 @@
-# Catalogue 9565 · Sevastopol radiogram, 28 December 1920, keyword ДУБИНУШКА
+# Catalogue 9565 · Nikolaev to Sevastopol, radiogram of 28 December 1920, keyword ДУБИНУШКА
 
-Status: in progress. Read in part: 13 of 22 cipher words read as the figures stand (59%), measured on `reading.md`.
+Status: no write-up. The Polish bureau deciphered this message and translated it on 3 January 1921 (I.301.8.632/9 p. 26).
+Here 13 of 22 cipher words read as the figures stand (59%), measured on `reading.md`.
 
 ## The document
 
 Handwritten Hughes copy no. 673 of 29 December 1920, CAW-WBH I.301.8.665, part 1, PDF p. 114 (folio 53), taken down by
 Station 5 at 08.00. 49 groups of six figures between Russian words in clear. The catalogue reads the message number as
 447, the contributor as 477; not settled here.
+
+## The bureau's translation (issue #5400, 30 December 2026)
+
+Craig Vander Galien, with Google Gemini and Claude, found the bureau's Polish translation no. 1245, dated 3 January 1921 and
+signed Kowalewski: CAW-WBH I.301.8.632, part 9, [PDF p. 26](https://web.archive.org/web/20200703164713id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_632_9.pdf#page=26). The review did not see this scan (on 30 December 2026 the archive's site did not resolve and the Internet Archive refused requests); the Polish text is quoted from the issue.
+
+- The message went from Nikolaev to Sevastopol. The clear word at the start is the address, not the place of sending.
+- "Icebreaker" is right: *statek do łamania lodu "Hajdamak"*. So are есть, доставки, марганцевой and пароходе.
+- The sender asks whether the ship can be sent to Nikolaev at once.
+- The number is 3303/op/948/sz. It is signed for the head of the administrative section by Stiepanow, and by the military
+  commissar Mostyka (Polish spellings).
+- The bureau's text leaves out Одесском and "by water to Odessa". Both rest on the cipher here; в Одессу is exact.
+
+A Polish translation does not give the Russian word letter by letter, so the damaged words stay holes in the count.
 
 ## Key
 
@@ -26,17 +41,17 @@ first place with a wider margin; it was not run again.
 ## Reading
 
 `reading.md` and `translation.md`. The cipher runs on from the clear words: сведениям | Одеском | окружном отделении;
-для | доставки. “Icebreaker” rests on a garbled stretch (лб·чкол) and is likely, not certain.
+для | доставки. “Icebreaker” rests on a garbled stretch (лб·чкол); the bureau's translation confirms it.
 
 ## Remaining gaps
 
 - Nine garbled words - blocker: workable; the figures have not been compared with the scan by a second reader, and no
   second reception was searched for.
-- Two names at the end and some clear words - blocker: workable.
+- Some clear words, among them прошу ... на ли срочна - blocker: workable; the sense is known from the bureau's translation.
 
 ## Escalation
 
-- [x] siblings - additives shared with catalogue 12220.
+- [x] siblings - additives shared with catalogue 12220; the bureau's Polish translation found (issue #5400).
 - [x] clear-pages - clear words on the sheet read in part; no decipherment on it.
 - [x] known-keys - the table of `moskva1920` does not read it.
 - [ ] print - not searched.
@@ -46,5 +61,5 @@ first place with a wider margin; it was not run again.
 ## Credit
 
 Tarruck Wheeler (issue #3617, CC BY 4.0 for the transcription, reading and translation): keyword, transcription and
-reading, with Claude (Anthropic). The Polish cipher bureau of 1920: the additive 128732 and the table rule. CAW-WBH: the
+reading, with Claude (Anthropic). Craig Vander Galien (issue #5400): the bureau's translation. The Polish cipher bureau of 1920: the additive 128732 and the table rule. CAW-WBH: the
 scan (not licensed with this folder).

@@ -98,3 +98,32 @@ and GL.htm. **Not searched:** live DECODE, HCPortal, Cryptiana's thematic pages.
 
 The clerk of 1878 (decipherment on p. 2); Daniel Bourdeau's vetting pass (catalogue entry, which points to the pair); dudout (Brice
 Dudout, with Claude agents): transcription; the code values are a proposal, not validated. Joshua Farrow (warrofua, issues #4237 and #4252): the texts of 10 and 9 April with the common word list.
+
+## One more telegram (issue #5383, Tarruck Wheeler (github.com/Tarrucks))
+
+The telegram has no clear copy. The values are those of column P of [ogazon1877](../ogazon1877/NOTES.md) (Joshua Farrow, tox5tox5) and the endings of this folder; 7005 = *Colima* and 7010 = *Guanajuato* follow from the list of states (Tarruck Wheeler). They are in key_11792.tsv. Three nouns stay open: 1493, 282 and 1376, so the text is read in part. 7010 stands in the telegram of 10 April 1878 of this folder, and the ending 6 is *han*.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11792 p. 62](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11792.pdf#page=62) | Bruno Patiño | Morelia, 1878-07-15 | none found | 25 | 25 | 22 | 0 | 3 |
+
+Together: 25 numbers, 25 cipher words, 22 from the key, 0 more from the clear copies, 3 not settled.
+
+Files: [reading](reading_11792.md) · [English](translation_11792.md) · [word by word](words_11792.tsv) · [check](decode_11792.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11792 p. 62: Not settled: a word (1493 = ?), a word (282 = ?), a word (1376 = ?)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11792.py --check): the counts are in the table.
+- Compared with the public scans in the review by an AI agent: 11792 p. 62 (the sheet). They agree.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11792 p. 62: 3 of 25 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+
+Credit: Tarruck Wheeler (github.com/Tarrucks), with Claude (Anthropic) (issue #5383): the find, the copies and the readings.

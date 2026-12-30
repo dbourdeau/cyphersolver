@@ -34,10 +34,10 @@ if __name__ == '__main__':
     with patch.object(validate, 'Scorer', RussianScorer):
         result = validate.validate(HERE.name, control=control)
     validate.show(HERE.name, result)
-    assert result['tokens'] == 515 and result['types'] == 26
+    assert result['tokens'] == 529 and result['types'] == 28
     if control:
         assert result['verdict'] in ('fail', 'weak', 'underdetermined')
     else:
-        assert result['unread'] == 22 and result['verdict'] == 'pass'
+        assert result['unread'] == 8 and result['verdict'] == 'pass'
         if '--write' in sys.argv:
             validate.record(HERE.name, result)

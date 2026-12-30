@@ -100,3 +100,48 @@ Treviño's telegram of 11 June 1879 (catalogue 11502), read by 0xmontalvo in #32
 ## Credit
 
 Daniel Bourdeau's vetting pass: catalogue entry 11481. 0xmontalvo: independent reading of 9920-50. dudout (Brice Dudout, with Claude agents): transcriptions, key, test, readings.
+
+## 7 more telegrams (issue #5240, tox5tox5)
+
+The published key gives them. The telegram of 22 March 1878 sends that of 15 March again as a correction. That of 17 March (p. 75) is badly garbled: 10 of 18 words, so it is a decoding, not a reading. The telegrams of 27 July and 23 August were sent for Canales by others (Francisco Santa Cruz, F. Magaña).
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11891 p. 74](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=74) | Gerónimo Treviño | Monterrey, 1878-03-15 | p. 83 | 96 | 21 | 19 | 2 | 0 |
+| [11891 p. 84](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=84) | Gerónimo Treviño | Monterrey, 1878-03-22 | p. 83 | 96 | 21 | 20 | 1 | 0 |
+| [11891 p. 75](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=75) | Gerónimo Treviño | Monterrey, 1878-03-17 | none found | 103 | 18 | 10 | 0 | 8 |
+| [11891 pp. 81-82](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=81) | Gerónimo Treviño | Monterrey, 1878-03-21 | none found | 92 | 19 | 17 | 0 | 2 |
+| [11891 p. 85](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=85) | Gerónimo Treviño | Monterrey, 1878-03-31 | p. 86 | 68 | 13 | 8 | 3 | 2 |
+| [11891 pp. 204-205](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=204) | Francisco Santa Cruz, for Naranjo and Canales | Ciudad Victoria, 1878-07-27 | p. 206 | 183 | 33 | 24 | 8 | 1 |
+| [11891 p. 265](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=265) | F. Magaña, for Canales | Monterrey, 1878-08-23 | p. 267 | 92 | 20 | 13 | 7 | 0 |
+
+Together: 730 numbers, 145 cipher words, 111 from the key, 21 more from the clear copies, 13 not settled.
+
+Files: [reading](reading_11891.md) · [English](translation_11891.md) · [word by word](words_11891.tsv) · [check](decode_11891.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11891 p. 74: *ninguno* (uinguno), *completo* (co?pleto)
+- 11891 p. 84: *pertenecen* (pertenecea)
+- 11891 p. 75: Not settled: *conducir* (60 1 53 63 11 60 84 6 = conduc?a), *que* (48 11 10 5 = queo), *bien* (68 8 10 53 = hien), *conveniente* (60 1 53 42 10 53 80 10 53 44 10 = convenyente), *completar* (60 1 56 50 57 10 44 9 42 = completav), *mes* (16 10 45 = ues), *conducirlo* (60 1 53 63 11 60 10 46 57 11 = conducerlu), *ahora* (9 68 16 9 = ahua)
+- 11891 pp. 81-82: Not settled: *este* (12 37 13 12 = esue), *caballeria* (17 3 28 19 34 2 3 = calleria)
+- 11891 p. 85: *salgo* (salgu), *visitar* (visitav), *parras* (pa?as). Not settled: *a* (8 = i), *durango* (13 46 9 29 22 5 = urango)
+- 11891 pp. 204-205: *guarnicion* (guar?icion), *brown* (bro?n), *familias* (familiaas), *interior* (inter?r), *para* (xara), *violentamente* (violentntamente), *que* (h), *hay* (ay). Not settled: a word (38 10 29 8 19 29 36 19 = veniente)
+- 11891 p. 265: *consul* (ponsul), *ornelas* (ornxlas), *anuncia* (onuncia), *tropas* (torpas), *duncan* (ducan), *clark* (chlam), *mexico* (mebico)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11891.py --check): the counts are in the table.
+- Clear copies seen in the review: 11891 pp. 204-205 (the clear copy (p. 206)).
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11891 p. 75: 8 of 18 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+- 11891 pp. 81-82: 2 of 19 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+- 11891 p. 85: 2 of 13 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+- 11891 pp. 204-205: 1 of 33 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5240): the find, the copies and the readings.

@@ -1,12 +1,15 @@
-# Coenraad van Beuningen to Johan de Witt, 15 January and 9 July 1666 (not in the catalogue): two names in a shifting number alphabet
+# Van Beuningen, Van Goch and Ysbrandts to Johan de Witt, 1664 to 1666: words that De Witt’s office left in cipher (not in the catalogue)
 
-Status: in progress (read in part). 3 of 5 cipher words come whole from the attested key (60%). Other passages in the same cipher (1664-1666) are still to be added.
+Status: **read in part**
+Key state: recovered
 
-Contributed by warrofua (issue #3756; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
+32 of 39 cipher words come whole from the key (82.1%) over nine passages. The passages of 1664, 1665 and April and July 1666 were added on 30 December 2026 (issue #5391).
+
+Contributed by warrofua (issue #3756; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026), Craig Vander Galien (supplement of 25 December) and Tarruck Wheeler (issue #5391, CC BY 4.0).
 
 ## What it is
 
-Two short number passages in the printed letters of the Dutch envoy in France to De Witt, about the time of the Four Days' Battle.
+Short number passages in letters of the Dutch envoys in France, England and Sweden to De Witt that have no words written over them. In the letter of 22 May 1665 De Witt's office wrote in the margin that the underlined numbers could not be deciphered, because all the letters are consonants.
 
 ## The key
 
@@ -14,8 +17,19 @@ An alphabet of 24 letters (a b c d e f g h i k l m n o p q r s t v w x y z) that
 
 | document | words whole / all | share | state |
 |---|---|---|---|
-| beuningen15jan1666: Coenraad van Beuningen, Paris, to Johan de Witt, 15 January 1666 (vol. II p. 167) | 3/4 | 75.0% | read in part |
-| beuningen9jul1666: Coenraad van Beuningen, near Fontainebleau, to Johan de Witt, 9 July 1666, postscript (vol. II p. 305) | 0/1 | 0.0% | decoded, not read |
+| beuningen26dec1664: 26 December 1664 | 10/11 | 90.9% | read, short-text floor |
+| goch3apr1665: 3 April 1665 | 4/5 | 80.0% | read, short-text floor |
+| goch22may1665: 22 May 1665 | 1/1 | 100.0% | read |
+| beuningen4dec1665: 4 December 1665 | 1/2 | 50.0% | read in part |
+| beuningen15jan1666: 15 January 1666 | 4/4 | 100.0% | read |
+| ysbrandts3apr1666: 3 April 1666 | 4/4 | 100.0% | read |
+| beuningen9jul1666a: 9 July 1666 | 2/3 | 66.7% | read, short-text floor |
+| beuningen9jul1666: 9 July 1666, postscript | 0/1 | 0.0% | decoded, not read |
+| beuningen16jul1666: 16 July 1666 | 6/8 | 75.0% | read, short-text floor |
+
+## The word that the office could not decipher (22 May 1665)
+
+Van Goch changed the setting from V to A just before the word, but wrote the word itself, 31, 10, 72, 34, 46, still with V. With A the numbers give g k z k x, all consonants, as the margin note says. With V they give *beter*. The same five numbers stand two lines higher in the same letter, and there the office wrote *beter* over them. Found by Tarruck Wheeler; seen on scan 54 of inv. 1703 in the review.
 
 ## The setting of 15 January
 
@@ -26,25 +40,30 @@ The print has "C." before the numbers, but only E gives words: 14 letters, de he
 - All numbers compared with the page images of pp. 167 and 305: no difference from issue #3756.
 - The three words worked out again by hand and by replay.py.
 
+- 30 December 2026 (issue #5391): the numbers of the new passages compared by an AI agent with scans 36 and 54 of inv. 1703 and with the page images of Brieven II pp. 10, 11, 304, 309 and VI p. 545: no difference, but for the last sign of *notables*. No person has checked the signs or the reading.
+- The hunt of 23 December 2026 (research/hunt_2026-12-23/print_runs2/held.json) had already deciphered most of the bare words of December 1664, July 1666, 3 April 1665 and April 1666. New in issue #5391: *beter*, *oude*, and the word codes 295, 307 and 599 used in these letters. New in the review: 517 *resident* and 589 *trouppes*, from the glossed letters of Isbrants (targets/isbrants1665/key.tsv); both fit the sentence.
+
 ## Transcription doubts
 
-- beuningen15jan1666.g01 `334` - read: #; checked: image, decode, transcription; key gives #; a code number for a person or state, open. Counted as a hole.
+- goch3apr1665.g01 last sign `61` - read: notable[s]; checked: image, decode, transcription; 61 is a, 6 would be s; the sign on scan 36 may be `6;`. Counted as a hole.
+- beuningen9jul1666a.g02 `47` - read: a[e]n; checked: image, decode; the key needs 50; one digit in the print. Counted as a hole.
 - beuningen9jul1666.g01 `13, 4, 23, 9, 24, 18, 13` - read: sid[n]eys; checked: image, decode, transcription; key gives sidoeys; 9 (o) for 8 (n), one digit. Counted as a hole.
-- beuningen15jan1666: the print has the setting letter C; E is needed. C and E are easily confused in handwriting.
+- beuningen15jan1666: setting letter `C` in the print - read: E; checked: image, decode; only E gives words; C and E are easily confused in handwriting.
 
 - beuningen4dec1665.g02 pos 7 `60` or `68` (`1881:0094R`) - read: unread hole `christ[...]ffel`; checked: image, decode, transcription; Craig Vander Galien read `60` on a tight crop while internal AI models read open-top `68` (comparing `38`/`58` and closed `60` three places later); treated as disputed and not counted as an exact word pending a whole-line eye check.
 
 ## Remaining gaps
 
-- beuningen15jan1666.g01 `334` (#) - blocker: open-codes: a code number for a person or state, open
-- beuningen9jul1666.g01 `13, 4, 23, 9, 24, 18, 13` (sid[n]eys) - blocker: open-codes: 9 (o) for 8 (n), one digit
-- Other passages in this cipher (December 1664, July 1666; Van Gogh 1665; Ysbrandts 1666), listed in the hunt notes - blocker: not-attempted
+- code numbers 609 (December 1664), 585 and 378 (July 1666) - blocker: open-codes; not among the glossed codes known from these letters
+- *sid[n]eys*, *a[e]n* - blocker: illegible; one wrong digit each in the print; the original letters were not looked up
+- *notable[s]* - blocker: illegible; the last sign on scan 36 can be 61 or 6 with a stop
+- *christ[...]ffel* (4 December 1665) - blocker: illegible; 60 or 68, see above
 
 ## Escalation
 
-- [ ] siblings: the passages in the hunt notes to be transcribed from the page images.
+- [x] siblings: the passages in the hunt notes are now all here. The original of Ysbrandts may be in inv. 2030 (by the contributor).
 - [x] clear-pages: the clear text around the numbers used; "den Heere Sidney" stands in clear in the same volume (pp. 205 and 263, reported in issue #3756).
-- [x] known-keys: the system of the hunt.
+- [x] known-keys: the system of the hunt, the 35 codes of the supplement, and the codes of `isbrants1665`.
 - [x] print: the edition is bare.
 - [x] key-rebuild: not needed.
 - [x] retry: the one wrong number is one digit from the right one.
@@ -52,7 +71,7 @@ The print has "C." before the numbers, but only E gives words: 14 letters, de he
 
 ## Who
 
-warrofua, with Anthropic Claude: both names, and the rule for the setting (issue #3756). The system: this project (hunt of 23 December 2026). Reviewed for the maintainers by an AI agent.
+warrofua, with Anthropic Claude: the names Sehested and Sidney, and the rule for the setting (issue #3756). Tarruck Wheeler: the passages of 1664, 1665 and April and July 1666, with *beter* and *oude* (issue #5391). The system: this project (hunt of 23 December 2026). Reviewed for the maintainers by an AI agent.
 
 ## Supplement of 25 December 2026: 4 December 1665 (`inv. 1881:0094R`) and 35-code Paris 1665–1667 nomenclator
 

@@ -217,6 +217,15 @@
     "crib testing",
     "exhaustive search"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Issue #5378 (second attempt, by Claude (Anthropic), 26 Dec 2026): polyphonic search, two or three letters to a figure, with and without a dummy figure, on the 126 figures in runs, with test passages. No reading. Without a dummy the design is unlikely; with one it stays open. Also: three dots in the string of 13 January 1561 (seen on the page image by the review), and T always before an even figure (8 of 8).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -247,6 +256,6 @@
     "note": "Transcription from the printed edition, search for key material, solver runs with controls and a power test, with Claude."
    }
   ],
-  "notes": "Not read. Claim #4327. Attempt closed for now on 26 Dec 2026; the passage stays open on archival key material."
+  "notes": "Not read. Claim #4327. Attempt closed for now on 26 Dec 2026; the passage stays open on archival key material. Notes of a second attempt (issue #5378) are by Claude (Anthropic), which asked for no contributor entry."
  }
 }

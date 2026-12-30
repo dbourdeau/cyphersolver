@@ -39,7 +39,25 @@ def alphabet():
         for c, g, p, ch in zip(pairs(r['cipher']), pairs(r['additive']),
                                pairs(r['codes']), r['letters'], strict=True):
             assert c - g == p and evidence.setdefault(p, ch) == ch, r
-    assert evidence == table and 26 not in table and len(inverse) == len(table) == 26
+    # 26 values from the worked sheets of Kinval I; the other three from the bureau's own table (631/1 p. 39).
+    assert len(evidence) == 26 and {n: ch for n, ch in table.items() if n not in evidence} == {5: 'щ', 13: 'ф', 26: 'ц'}
+    assert all(table[n] == ch for n, ch in evidence.items()) and len(inverse) == len(table) == 29
+    assert keyword_table(key['keyword']) == table
+    return evidence
+
+
+def keyword_table(word):
+    """The bureau's rule (631/1 p. 80): keyword, then the other letters, in rows as wide as the keyword; columns numbered
+    in turn from the left downwards and from the right upwards."""
+    letters = list(word) + [ch for ch in 'абвгдежзиклмнопрстуфхцчшщьыюя' if ch not in word]
+    width = len(word)
+    left, right, order = 0, width - 1, []
+    while left <= right:
+        order += letters[left::width]
+        if left < right:
+            order += letters[right::width][::-1]
+        left, right = left + 1, right - 1
+    return dict(enumerate(order, 1))
 
 
 def groups(name):
@@ -51,7 +69,7 @@ def recover(training):
     freq = dict(zip('оеаинтсрвлкмдпуягызбчьхжшю',
                     [1097,845,801,735,670,626,547,473,454,440,349,321,298,
                      281,262,201,170,190,165,159,144,174,97,94,73,64], strict=True))
-    weights = {n: math.log(freq[ch]/10000) for n, ch in table.items()}
+    weights = {n: math.log(freq[ch]/10000) for n, ch in alphabet().items()}
     stream = [c for group in training for c in pairs(group)]
     def fit(period):
         return [max((sum(weights.get(c-g, -9) for c in stream[j::period]), g)
@@ -105,7 +123,7 @@ def words():
     relay = ''.join(r['W3_text'] for r in ledger[142:])
     codes = [int(c) for r in ledger for c in r['A_codes'].split()]
     alternative = ''.join(table.get(n - (j % 12 == 1), '?') for j, n in enumerate(codes))
-    assert (primary[375:].count('?'), alternative[375:].count('?')) == (5, 6)
+    assert (primary[375:].count('?'), alternative[375:].count('?')) == (1, 1)
     body = read('reading.md').split('## Cipher body')[1].split('## Service')[0]
     alignment = rows('alignment.tsv')
     cursor = 0
@@ -117,15 +135,15 @@ def words():
         if r['status'] == 'exact':
             assert clean(token) == r['A']
         if 26 in codes[i:j]:
-            assert r['status'] == 'supplied' and 'ц' in clean(token)
+            assert 'ц' in clean(token)
         cursor = j
     assert cursor == len(primary) == 537
     return alignment, codes
 
 
 # The shared replay accepts ASCII. Keep the Cyrillic comparison above as the strict test.
-roman = dict(zip('абвгдежзиклмнопрстухцчшыьюя',
-                 'a b v g d e zh z i k l m n o p r s t u kh ts ch sh y q yu ya'.split(), strict=True))
+roman = dict(zip('абвгдежзиклмнопрстуфхцчшщыьюя',
+                 'a b v g d e zh z i k l m n o p r s t u f kh ts ch sh w y q yu ya'.split(), strict=True))
 
 
 def mechanical():
@@ -154,13 +172,13 @@ if __name__ == '__main__':
         assert hashlib.sha256((HERE/name).read_bytes().replace(b'\r', b'')).hexdigest() == digest, name
     alignment, codes = words()
     exact = [r for r in alignment if r['status'] == 'exact']
-    extra = [r for r in alignment if r['status'] == 'supplied' and r['W3'] == clean(r['edition'])]
+    extra = [r for r in alignment if r['status'] == 'supplied' and r['W3'] == clean(r['edition']) != r['A']]
     assert [r['W3'] for r in extra] == ['триста']
     assert (codes[:375].count(26), codes[375:].count(26)) == (10, 3)
     out = json.loads(read('profile.json'))['outcome']
-    doc, = out['texts']
+    doc = out['texts'][0]  # 9539; no. 37 has its own replay in no37_1920-11-30
     assert (doc['cipher_words'], doc['holes']) == (len(alignment), len(alignment)-len(exact))
-    assert out['fraction_read'] == doc['read_share'] == round(len(exact)/len(alignment), 6)
+    assert doc['read_share'] == round(len(exact)/len(alignment), 6)
     print(f"A {len(exact)}/{len(alignment)}, with W3 {len(exact)+len(extra)}/{len(alignment)}")
     print('Exact beyond pair 374:', ' '.join(r['A'] for r in exact if int(r['start']) >= 375))
     print('W3 agrees throughout:', ' '.join(r['A'] for r in exact if r['W3'] == r['A']))

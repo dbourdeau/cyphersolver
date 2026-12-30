@@ -156,6 +156,16 @@
    ],
    "what": "Merged key (key_k8.tsv, 175 signs) applied to the same transcription. 287 of 363 words sure (79.1%); 313 of 369 by the contributor's own count. 28 signs without a value.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "contextual inference",
+    "plaintext matching"
+   ],
+   "what": "Stuart Hind proposed four values from the order of the word signs; Brice Dudout confirmed two of them (275 rey, gos buena) in other letters of the same key with a decipherment of the time. 290 of 363 words sure (79.9%).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -168,10 +178,10 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "fraction_read": 0.791,
+  "fraction_read": 0.799,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode_k8.py: 287 of 363 words of words_k8.txt are sure; a word with an open or doubtful sign, or cut by the inner margin, is a hole.",
+  "fraction_read_source": "decode_k8.py: 290 of 363 words of words_k8.txt are sure; a word with an open or doubtful sign, or cut by the inner margin, is a hole.",
   "verification": [
    "matched control",
    "key confirms"
@@ -216,11 +226,18 @@
     "note": "Two values (140 ello, tar año) from the key of the same papers.",
     "date": "2026-12-09",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1625"
+   },
+   {
+    "who": "hindstu",
+    "role": "key corrected",
+    "date": "2026-12-30",
+    "note": "Proposed 275 = rey and gos: = buena, with Claude (Anthropic); confirmed by Brice Dudout in other letters of the key.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5314"
    }
   ],
   "gaps": [
    {
-    "item": "28 signs without a value, 30 places, among them 275 and I",
+    "item": "26 signs without a value, 27 places, among them I",
     "blocker": "workable",
     "detail": "other letters in this key, also pairs below K8's filter"
    },
@@ -245,9 +262,9 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.791,
+    "read_share": 0.799,
     "cipher_words": 363,
-    "holes": 76,
+    "holes": 73,
     "floor_used": false,
     "summary": "The writer doubts the safety of the person who is leaving, marvels at the freedom of the pens, finds that the subsidies and the clergy's money do not reach two and a half millions, does not want to carry the weight of a war, and would rather wait than strike when it suits the enemies.",
     "reading_review": {

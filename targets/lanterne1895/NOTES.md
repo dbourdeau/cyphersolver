@@ -6,10 +6,10 @@ Key state: recovered
 Not in the catalogue. La Lanterne (Paris), personal notices, BnF JOD-54. No image is kept here.
 
 - 24 March 1895, 16., p. 4: [bpt6k7506297g](https://gallica.bnf.fr/ark:/12148/bpt6k7506297g/f4.item); 128 signs; 27 of 29 cipher words read (93.1%, short-text floor): read
-- 7 April 1895, 16., p. 4: [bpt6k7506301x](https://gallica.bnf.fr/ark:/12148/bpt6k7506301x/f4.item); 362 signs; 68 of 75 cipher words read (90.7%): read in part
+- 7 April 1895, 16., p. 4: [bpt6k7506301x](https://gallica.bnf.fr/ark:/12148/bpt6k7506301x/f4.item); 362 signs; 69 of 75 cipher words read (92.0%): read in part
 - 29 August 1895, Le Soldat D. M. au Général Segge, p. 4: [bpt6k7506347x](https://gallica.bnf.fr/ark:/12148/bpt6k7506347x/f4.item); 63 signs; 17 of 18 cipher words read (94.4%, short-text floor): read
 
-Together 112 of 122 cipher words read (91.8%). Words printed in clear are not counted. Method: key recovered from ciphertext-only.
+Together 113 of 122 cipher words read (92.6%). Words printed in clear are not counted. Method: key recovered from ciphertext-only.
 
 ## The key
 
@@ -33,12 +33,13 @@ An AI agent compared every sign with the BnF scan and ran the key by script. Dif
 ## Transcription doubts
 
 - {est} (29 August) - read: est; checked: image, decode; the word was left in clear and is not counted.
+- behmqigcrer (7 April), m - read: o (*démoralises*); checked: image (issue #5434), decode; a broken m, first copied as a space and n. Its width is that of the worn m in *niqbmkke*, about 15 pixels; an n has 9 or 10. An AI agent for Brice Dudout, who copied the whole notice without our files open: 360 of 362 letters agree
 - 2cek (24 March) - read: 2cek; checked: image, decode; Qcek (rien) is wanted.
 
 ## Remaining gaps
 
 - 24 March 1895: 2cek, hok - blocker: too-short; a wrong, missing or worn sign; the notice was printed once, so nothing can prove the correction
-- 7 April 1895: ejmrte, Bcrier, beh nqigcrer, qenmbqe, agicehekt, oicktekikt, ivir - blocker: too-short; a wrong, missing or worn sign; the notice was printed once, so nothing can prove the correction
+- 7 April 1895: ejmrte, Bcrier, qenmbqe, agicehekt, oicktekikt, ivir - blocker: too-short; a wrong, missing or worn sign; the notice was printed once, so nothing can prove the correction
 - 29 August 1895: qenmkbre - blocker: too-short; a wrong, missing or worn sign; the notice was printed once, so nothing can prove the correction
 
 ## Escalation

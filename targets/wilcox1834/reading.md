@@ -34,7 +34,7 @@
 
 ## w0164
 
-**a few remarks which i conceive to be necesary in remembrance of a scene of discord which took place or came to hearing about the [beginning] of this day the language in qustion arose [probably] by forming a hasty [judgment] or judging of things by their external appearance only etc etc but i believe it arose from preexisting [prejudices] which has continualy been formed against me and giving [credit] to the assertions or mis [representations] of others [without] inquireing into their [motives] and reasons etc and [further] observed that i had rather not have no whale to the ship unless i caught them myself etc etc etc etc etc etc**
+**a few remarks which i conceive to be necesary in remembrance of a scene of discord which took place or came to hearing about the [beginning] of this day the language in qustion arose [probably] by forming a hasty [judgment] or judging of things by their external appearances only etc etc but i believe it arose from preexisting [prejudices] which has continualy been formed against me and giving [credit] to the assertions or mis [representations] of others [without] inquireing into [their] [motives] and reasons etc and [further] observed that i had rather not have no whale to the ship unless i caught them myself etc etc etc etc etc etc**
 
 ## w0191
 

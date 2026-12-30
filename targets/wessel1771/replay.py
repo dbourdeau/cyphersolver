@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py: key.tsv over the three transcriptions, against the three readings.
+"""Adapter for docs/_replay.py: key.tsv over the five transcriptions, against the five readings.
 {x} and [x] in the readings are words that the signs do not give; both are marked emendations here."""
 import re
 from pathlib import Path
@@ -7,8 +7,9 @@ HERE = Path(__file__).resolve().parent
 DIVIDED = False
 POLYPHONY = {'C**': ['a'], 'r**': ['e']}
 NEW = ('1771-03-01', '1771-03-16')
-SOURCES = {'key': 'key.tsv', 'transcription': 'transcriptions/consensus_decrypt.txt, transcriptions/1771-03-01.txt, transcriptions/1771-03-16.txt',
-           'reading': 'reading.md, reading_1771-03-01.md, reading_1771-03-16.md'}
+S47 = (('1771-03-16-wessel', 's47L'), ('1771-03-27', 's47R'))   # both letters are in transcriptions/scan47.txt
+SOURCES = {'key': 'key.tsv', 'transcription': 'transcriptions/consensus_decrypt.txt, transcriptions/1771-03-01.txt, transcriptions/1771-03-16.txt, transcriptions/scan47.txt',
+           'reading': 'reading.md, reading_1771-03-01.md, reading_1771-03-16.md, reading_1771-03-16-wessel.md, reading_1771-03-27.md'}
 
 
 def lines(name):
@@ -27,6 +28,8 @@ def mechanical():
     out = [('1771-03-24', [units(l.split('\t')[1]) for l in lines('decryption.txt') if l.startswith('s') and '\t' in l])]
     for d in NEW:
         out.append((d, [units(l.split(' : ', 1)[1]) for l in lines(f'transcriptions/{d}.txt') if not l.startswith('#')]))
+    for d, side in S47:
+        out.append((d, [units(l.split(' : ', 1)[1]) for l in lines('transcriptions/scan47.txt') if l.startswith(side)]))
     return out
 
 
@@ -47,6 +50,6 @@ def plain(t):
 def reading():
     old = re.findall(r'Continuous text:\s*\n\n> (.*)', '\n'.join(lines('reading.md')))
     out = {'1771-03-24': plain(' '.join(old))}
-    for d in NEW:
+    for d in NEW + tuple(d for d, _ in S47):
         out[d] = plain('\n'.join(lines(f'reading_{d}.md')).split('## Text')[1].split('## Words')[0].split('Signed in')[0])
     return out

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilots for the ships coming home: a British signal of March 1915 </title>
+<meta name="description" content="The German listening station wrote it down and could not decipher it. It tells ships where to find lights and pilots on the English coast.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">odzlkb wmrrml kkxtqs oqboev<br>navigation lights normal as</div>
+  <p class="kicker">Devonport → ships at sea · Vigenère with the key BDEDE · 10 March 1915 · key recovered from the ciphertext</p>
+  <h1>Pilots for the ships coming home: a British signal of March 1915</h1>
+  <p class="sub">Two letters were lost on the air, and the key slips by two places where they are missing.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from the ciphertext · deciphered in part</span></p>
+<dl>
+  <dt>The message</dt><dd>The Admiral at Devonport to all homeward-bound British ships, 10 March 1915, sent on by Land's End.</dd>
+  <dt>Where</dt><dd>US National Archives, RG 242, T1022, roll 1173, <a href="https://catalog.archives.gov/id/336913884?objectPage=177" rel="noopener">frame 177</a>: a typed German copy.</dd>
+  <dt>The cipher</dt><dd>Vigenère, key BDEDE.</dd>
+  <dt>How it was deciphered</dt><dd>From the ciphertext alone.</dd>
+  <dt>How much is deciphered</dt><dd>21 of 27 words come straight from the received letters.</dd>
+  <dt>Still open</dt><dd>Five words with letters lost or wrong in the copy, and the last group.</dd>
+  <dt>Credit</dt><dd>Andrew Sabo, checked by a Claude agent (<a href="https://github.com/dbourdeau/cyphersolver/issues/5456" rel="noopener">#5456</a>). The words at the join: proposed in the review.</dd>
+</dl>
+</div>
+
+<h2 id="text"><span class="num">01</span> The message</h2>
+<figure data-credit="US National Archives, RG 242, T1022, roll 1173, frame 177, public domain"><img src="devonport1915_lead.jpg" alt="Typed German sheet with groups of six letters" loading="lazy"><figcaption>The German copy. The cipher begins after <i>begins</i> in the sixth line.</figcaption></figure><blockquote><p>Navigation lights [normal] as far as Deal. Pilots compulsory from Deal to Great Yarmouth, including Thames, and [they] are [station] [at] [Deal] instead of St Helens. [?]</p></blockquote><p>[ ] marks a word that the received letters do not give. [?] is the last group: the key gives <i>rwglw</i>, which is no word.</p>
+
+<h2 id="sense"><span class="num">02</span> What it says</h2>
+<p>The Admiralty had just changed the rules for merchant ships. From 10 March 1915 ships had to take a licensed pilot between the Downs, off Deal, and Great Yarmouth, because of the minefields. The pilot station at St Helens, on the Isle of Wight, was closed. The signal passes this on to ships already at sea.</p><p>The printed notice has the same orders. It was reprinted in the <a href="https://gazette.howison.co.nz/nzg/1915/issue/64/page/1763" rel="noopener">New Zealand Gazette</a>, 1915, no. 64, p. 1763.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<p>Each letter is moved on by 1, 3, 4, 3 and 4 places in turn: the letters B, D, E, D, E. The key runs on over the spaces between the groups.</p><table>
+<tr><th>received</th><th>key</th><th>text</th></tr>
+<tr><td>o d z l k b</td><td>b d e d e b</td><td>n a v i g a</td></tr>
+<tr><td>w m r r m l</td><td>d e d e b d</td><td>t i o n l i</td></tr>
+<tr><td>k k x t q s</td><td>e d e b d e</td><td>g h t s n o</td></tr>
+</table>
+
+<h2 id="join"><span class="num">04</span> Where two letters are missing</h2>
+<p>Two groups, <i>hwpul</i> and <i>quegi</i>, have five letters, not six. After them the key is two places ahead. Before and after that point the text runs well.</p><table>
+<tr><th>received, with the key</th><th>proposed</th><th>what went wrong</th></tr>
+<tr><td>thea</td><td>they</td><td>b (–···) taken as d (–··)</td></tr>
+<tr><td>are</td><td>are</td><td>nothing</td></tr>
+<tr><td>s, a gap, ltin</td><td>station</td><td>two letters lost, one wrong</td></tr>
+<tr><td>two letters changed round</td><td>at</td><td>sent <i>eu</i>, received <i>ue</i></td></tr>
+<tr><td>deyl</td><td>Deal</td><td>d (–··) taken as b (–···)</td></tr>
+</table><p>So the line probably said that the pilots are stationed at Deal instead of St Helens. This is a repair. Its four mended words are not counted as deciphered.</p>
+
+<h2 id="check"><span class="num">05</span> What was checked</h2>
+<ul>
+<li><b>The scan.</b> All 22 groups were compared with the scan by an AI agent. They agree with the contributed copy.</li>
+<li><b>The key.</b> A computer search over key lengths 1 to 8 gives BDEDE and nothing else near it. Shuffled copies of the message give no text.</li>
+<li><b>The notice.</b> The page of the New Zealand Gazette was opened.</li>
+<li><b>Limits.</b> No person has checked the reading. The WWI Cipher Repository, which lists the message, was not opened.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>US National Archives, RG 242, T1022, roll 1173 (NAID 336913884), frame 177. Public domain.</li>
+<li>New Zealand Gazette 1915, no. 64, p. 1763, <a href="https://gazette.howison.co.nz/nzg/1915/issue/64/page/1763" rel="noopener">notice of the Hydrographer, 8 March 1915</a>.</li>
+<li>Andrew Sabo, issue <a href="https://github.com/dbourdeau/cyphersolver/issues/5456" rel="noopener">#5456</a>, 30 December 2026.</li>
+</ul>
+<p class="muted">Transcription, key, reading and notes are in the folder <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/devonport1915">devonport1915</a>.</p>
+
+</main>
+<!-- site:footer -->
+</body>
+</html>
