@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "target": "valcke1601",
+ "title": "François d'Aerssen to Jacques Valcke, Paris, 11 May 1601",
+ "documents": [
+  {
+   "id": "1601-05-11",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief 1.11.01.01 inv. 58 (not seen); Nouaillac 1908, pp. 107-110",
+   "date": "11 May 1601",
+   "year": 1601,
+   "country": "Dutch Republic",
+   "route": "Paris -> Valcke",
+   "places": {
+    "from": "Paris",
+    "to": "unknown"
+   },
+   "language": "fr",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "source": "Old translation of most passages, printed in Nouaillac's footnotes.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 153,
+    "distinct": 56,
+    "unit": "mixed",
+    "measured": true,
+    "file": "runs.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Nouaillac 1908, pp. 107-110, https://archive.org/details/unenvoyhollanda00nouagoog",
+    "notes": "Taken from the OCR and compared with the page images by an AI model. Marks on the numbers are lost in print."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Numbers and a few letters stand for single letters, syllables and some names; marks that told values apart are lost in print.",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "commas"
+  },
+  "distinct_symbols": 56,
+  "diacritics": {
+   "used": true,
+   "note": "Not in the print; inferred from 14 numbers with more than one value."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 6,
+   "kinds": [
+    "syllables",
+    "names",
+    "titles"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "None found. The keys of aerssen1601, aerssen1598 and aerssens1607 do not fit."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Nouaillac 1908 prints the old translation and leaves three stretches and the code 76 unread.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "An AI agent did the work on the contributor's behalf. No person has checked it.",
+  "tools": [
+   "align_test.py",
+   "beam.py",
+   "wbeam.py",
+   "control.py",
+   "wcontrol.py",
+   "blind.py",
+   "words.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Key rebuilt from the printed translations of the cipher passages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "A program cut the translations without the key: 37 of 78 signs keep their value, best of 200 shuffled orders 24.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "et les occasions, à Naples and pour se soulager de read; si qu'il laisse doubtful.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "Word search on the rest of the long run, with shuffled keys and a known-answer test: 47% of words right for the first half, so no reading there.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Keys of aerssen1601, aerssen1598 and aerssens1607 compared number by number.",
+   "result": "ruled out"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Values come from the old translation printed beside most cipher passages, then applied to the stretches without one.",
+  "first_break": false,
+  "contribution": [
+   "key recovered"
+  ],
+  "fraction_read": 0.791,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/words.py: 121 of 153 signs stand in read words; 96 of the 121 were already translated in print",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "note": "key and new readings",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "pointer",
+    "note": "issue 3349: marks lost in print"
+   },
+   {
+    "who": "feyseel",
+    "role": "transcription",
+    "note": "the Oldenbarnevelt letter of the same day, used as a parallel"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "17 signs on p. 108 (23 6 28 ... 1 27)",
+    "blocker": "needs-physical-access",
+    "detail": "Marks lost in print; the original is not scanned."
+   },
+   {
+    "item": "5 signs on p. 108 (51 36 16 60 1)",
+    "blocker": "needs-physical-access",
+    "detail": "Marks lost in print; the original is not scanned."
+   },
+   {
+    "item": "code 76",
+    "blocker": "no-key-material",
+    "detail": "One occurrence, no translation."
+   },
+   {
+    "item": "doubtful words si qu'il laisse and ce",
+    "blocker": "needs-physical-access",
+    "detail": "The marks on the numbers would settle them."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1601-05-11",
+    "transcription": "runs.tsv",
+    "decryption": "decode.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "state": "read in part",
+    "language": "fr",
+    "summary": "D'Aerssen tells Valcke that Villeroy and the French council lean to Spain, speaks of Bouillon and Rosny, and reports that the Prince of Portugal is said to seek a pension at Naples."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
