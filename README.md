@@ -307,6 +307,15 @@ marks gaps explicitly and distinguishes partial readings from complete ones.
   say what happened (deciphered with a known key, key recovered from the clear passages, the contemporary
   decipherment transcribed). A catalogue's "undeciphered" (Tomokiyo) means no contemporary decipherment is known, not
   unsolved. `python docs/_check_terms.py <slug>` lints a page for these and for the style tells.
+- **No permission for the photograph: make a drawing (30 Dec 2026, owner's decision).** Where a holder's terms do not allow its
+  photograph to be reproduced and no permission has been given, the page shows a drawing instead of a photograph or a bare
+  "No crop" note. The drawing is made from our own transcription, not traced or filtered from the photograph. It keeps the lines, the
+  signs, raised letters and gaps of the transcription, marks what is lost or doubtful, and shows no sign the transcription does not have.
+  It says "drawing, not a photograph" on its face or in the caption, and that the lettering is not the scribe's. Its `data-credit` reads
+  `Drawn here from our transcription of <holder, shelfmark, page>, not a photograph`, and the page links the holder's own image. The script that
+  draws it is kept in the target folder. A drawing is not evidence for a reading: signs are checked on the photograph. If permission
+  comes later, the photograph replaces it. Only where a drawing cannot be made (no transcription, or signs that cannot be drawn faithfully)
+  is the reason recorded in `docs/_explore_skip.json` under `"snip"`. Pages finished earlier are not redone at once. Model: `targets/bookoffermoy1457/draw.py`.
 - Dates in notes are absolute. Sessions are dated so that "since" claims can be checked against the source lists' last-modified dates.
 
 </details>

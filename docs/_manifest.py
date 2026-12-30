@@ -528,6 +528,11 @@ PAGES = [
          blurb='A secret instruction from Francesco Sforza, Duke of Milan, countersigned Cichus, written at Lodi on 25 June 1454 between the Peace of Lodi and the Italian League, and filed in the Medici papers at Florence. The contributor tttzqw, with AI agents, recovered a 75-sign homophonic key with nomenclator monograms and nulls by annealing and read 442 of 547 cipher words as sure (80.8%). The leaf is one sheet, not two, the year is written on it, and it carries no address, so the entry&rsquo;s &ldquo;to Cosimo de&rsquo; Medici&rdquo; is not supported. Five monograms and a few runs stay open.',
          quote='&ldquo;lo [?cane] scotato dal aqua calda ha paura dela freda&rdquo;',
          rights='Transcription, key and reading: tttzqw with AI agents; the Archivio di Stato di Firenze photographs are not reproduced'),
+    dict(slug='bookoffermoy1457', footer_date='December 2026', label='Book of Fermoy, 1457', year='22 November 1457', y=1457.89, place='Fermoy, Ireland', st='partial', stt='matched with printed ogham tables, partial',
+         title='Four hidden lines in the Book of Fermoy, 1457',
+         blurb='Four lines after the colophon of a Life of St George hide their vowels in four different ways at once. They hold the old verse on the girdle of St Mob&iacute;, and the name of Colum Cille. 13 of 17 words are read; a stain covers the rest.',
+         quote='&ldquo;Cris Mabi nirbo [&hellip;] for lo niro oslaiged fri sa[ith]&rdquo;',
+         rights='Royal Irish Academy, Dublin, MS 23 E 29, via Irish Script on Screen (linked, not reproduced)'),
     dict(slug='ottocarretto1458', footer_date='December 2026', label='Francesco Sforza to Otto del Carretto', year='about 1455&ndash;1458', y=1457.5, place='Milan chancery &rarr; Rome', st='partial', stt='external key applied',
          title='Francesco Sforza to Otto del Carretto in Rome, five cipher letters (about 1455&ndash;1458)',
          blurb='Five cipher letters of Francesco Sforza to his ambassador at the papal court, Otto del Carretto: Siena, Bologna, the dying Calixtus III and a French protonotary the Duke recommended without meaning it. Jakub Fr&#261;ckiewicz matched them to the key the chancery made for Otto (Cremona, Albertoni 97 f. 69v) and read them; one letter carries the decipherment of its time, and the decode agrees with it at 0.914. 844 of 863 cipher words read; the burnt top of one letter is lost.',
@@ -9127,6 +9132,7 @@ IMAGES['tranchedini1446'] = None
 IMAGES['despuig1460'] = None
 IMAGES['najera1525'] = None
 IMAGES['codex326'] = None
+IMAGES['bookoffermoy1457'] = ('bookoffermoy1457_drawing.jpg', 'The four lines, drawn from the transcription: vowel signs in red', 'Drawn here from our transcription of Royal Irish Academy, MS 23 E 29, p. 55, not a photograph')
 IMAGES['serristori1554'] = None
 IMAGES['powditch1904'] = None
 IMAGES['langer1914'] = None
