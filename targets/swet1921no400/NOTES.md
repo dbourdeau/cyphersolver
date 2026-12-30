@@ -71,3 +71,7 @@ Every group was checked directly on native scans of `CAW-WBH I.301.8.660/1 pp. 8
 - [x] prior art: Order `020` (`w = 29`) is absent from `pool.tsv`, `catalogue.tsv`, `orders.tsv`, all merged `targets/swet*`, and all open GitHub issues/PRs. David Oranchak's Dec 21, 2026 blog page listed `#9214`, `#6672`, and `#9069` with English summaries noting `new 020 (9069)`, together with the complete order, the transcribed groups and the undivided literal output, but without a word-divided Russian reading or a PR (disclosed honestly with `first_break: false`).
 - [x] siblings: confirmed Order `020` blind on `D=4` companion `#6672` (`z = +24.70`) and `#9069` (`z = +31.73`).
 - [x] film/scan check: all three `Radjotelegram` sheets `CAW-WBH I.301.8.660/1 pp. 85–87` visually audited directly on native archival scans.
+
+## Earlier reading on ww1ciphers.com (credit, 30 December 2026)
+
+George Lasry's word-divided reading of the American copy of no. 400 was on the WWI Cipher Repository, https://www.ww1ciphers.com/m/9520, on 27 December 2026 (site commit 32c07802e, 27 Dec 2026 12:23 UTC, as he gives it), before our pull request 4548, opened 27 Dec 2026 22:43 UTC. It was not used here; he is credited as prior solution and this is not a first break. Source: George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md).

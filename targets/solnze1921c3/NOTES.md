@@ -135,3 +135,9 @@ Human review: Craig Vander Galien reviewed the earlier edition (S13, S15, W3). T
 - replay.py no longer hashes profile.json or NOTES.md (ledger files that change after the edition); the other hashes are kept.
 - M316-042-0614 opened: the clear heading of No. 189 reads MAASENSTRASSE (the files had LAASENSTRASSE; corrected). The opening groups agree with texts/W3/tape.txt. Page crop cut from this frame.
 - Portraits: Lutovinov (Commons "File:Lutovinov YuKh.jpg", public domain) and Chicherin, for No. 461.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 59, M316, roll 42, frame 1260, May 31, 1921 (ww1ciphers m9558): https://www.ww1ciphers.com/m/9558 (Groups read site/CS/total (estimate): 106/82/106). Credit asked: Reading by George Lasry, following Craig Vander Galien and Daniel Bourdeau, 27 December 2026

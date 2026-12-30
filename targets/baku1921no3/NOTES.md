@@ -64,3 +64,9 @@ Faint Russian pencil runs under the first fields of station 11, p. 18, and stops
 - A human check of both transcriptions and of the Russian.
 - The dates, and the passage between the date and Вологда.
 - A comparison with [132/op of 16 December 1920, part 3 pp. 135–136](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=135), which shares runs of groups with no. 3.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- CAW-WBH, I.301.8.665/2, p. 93, 4 January 1921, 17.10: https://www.ww1ciphers.com/m/15216 (Groups read: site 113 of 113; Cyphersolver about 10 of 40 words). Credit asked: Modern decryption by George Lasry, December 2026, after a partial decoding by Brice Dudout (Cyphersolver, 22 December 2026) with the Kaspij table of Craig Vander Galien

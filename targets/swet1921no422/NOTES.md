@@ -89,3 +89,7 @@ Verifies all four indicators (`a = b = 037`, `c = e = 714`), payload length (`71
 ## Review (28 December 2026)
 
 The three groups that decide between 76 and 78 whole words (`70502`, `96101`, `07221`) were looked at again on the NARA image by an AI model and stand as given. Control 2 of `control.py` (48 starts of 25,000 steps, 20 times, on shuffled texts) was also run by the review on the true text. It found the order in none of the 20 runs, so the z value of control 2 says little. The order rests on nos. 637 and 712, on the indicators and on the clear text.
+
+## Earlier reading on ww1ciphers.com (credit, 30 December 2026)
+
+George Lasry's reading of no. 422 (his estimate: 71 of 153 groups) was on the WWI Cipher Repository, https://www.ww1ciphers.com/m/9546, on 27 December 2026 (site commit f17e5c9eb, 27 Dec 2026 09:30 UTC, as he gives it), before our pull request 4492, opened 27 Dec 2026 20:19 UTC. It was not used here; he is credited as prior solution and this is not a first break. Source: George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md).

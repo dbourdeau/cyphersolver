@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "target": "princeton56",
+ "title": "A communion chant written backwards round a table of crosses, Princeton Ethiopic MS 56, f. 22r-v",
+ "documents": [
+  {
+   "id": "a",
+   "shelfmark": "Princeton University Library, Princeton Ethiopic MS 56 (C0776), f. 22r-v",
+   "date": "1800-1830 (library)",
+   "year": 1815,
+   "country": "Ethiopia",
+   "route": "none (charm in a book of magical prayers)",
+   "language": "Ge'ez",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": ""
+   },
+   "length": {
+    "tokens": 103,
+    "distinct": 46,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Princeton online images 45-46",
+    "image_quality": "good",
+    "notes": "Read by a model reader and checked on enlarged images by the main session."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 46,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "summary": "Undivided Ge'ez letters, each line written from its last sign to its first; the pieces of the chant stand out of order round a table of crosses."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The library's contents list does not mention the passage.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau asked for a heavier sweep for Ethiopian ciphers; the work was done by Claude.",
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "tools": [
+   "Beta maṣāḥǝft corpus",
+   "Python"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Found by a model reader going through the whole book for hidden writing; it read \"his precious blood\" and \"for the sake of\" backwards.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "crib",
+   "what": "Compared by program with the whole Beta maṣāḥǝft corpus: the text is the chant 'The hosts of the angels of the Saviour of the World' (d'Abbadie 96, d'Abbadie 13).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Runs of 3 or more signs found in the chant cover 65 of 103 signs reversed, 9 as written, 6.5 on average in shuffles.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "what": "Hand alignment of the remaining single letters and pairs: 22 more signs proposed, 16 open; runs of two are no better evidence than chance in part (shuffles 45 of 103).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "verification": [
+   "statistical test",
+   "independent clear copy"
+  ],
+  "method_basis": "The backward writing was seen from the words themselves; the clear text of the chant was found afterwards.",
+  "fraction_read": 0.63,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "65 of 103 signs in runs of 3 or more that stand in the chant; decode.py",
+  "gaps": [
+   {
+    "item": "38 signs outside the runs of three or more",
+    "blocker": "workable"
+   },
+   {
+    "item": "the order of the pieces on f. 22r",
+    "blocker": "workable"
+   }
+  ],
+  "key_file": "key.txt",
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "A plain reversal has no key to fit. Runs of 3+ signs of the chant cover 65 of 103 signs reversed, 9 as written, 6.5 on average (highest 24) in 1,000 shuffles; decode.py."
+  }
+ }
+}
