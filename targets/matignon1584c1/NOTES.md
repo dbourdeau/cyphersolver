@@ -8,9 +8,9 @@ Four letters in one cipher. All four are in Vincent Johansson's transcription (a
 |---|---|---|---|---|
 | fr. 15568 ff. 151r-152r, June 1584 (cat. 2840) | #4911 | 738 of 777 | 94.98% | read in part |
 | fr. 15567 f. 24r, received 15 January 1584 (cat. 2838) | #4912 | 124 of 128 | 96.9% | read |
-| fr. 15567 f. 54r-v, 29 January 1584 | #5191 | 236 of 256 | 92.2% | read in part |
+| fr. 15567 f. 54r-v, 29 January 1584 | #5191 | 237 of 256 (236 by the key alone) | 92.6% | read in part |
 | fr. 3255 f. 85r, no date | #5192 | 99 of 102 | 97.1% | read, from the decipherment of the time |
-| all | | 1197 of 1263 | 94.8% | |
+| all | | 1198 of 1263 | 94.9% | |
 
 The folder stays read in part because of f. 54 and ff. 151r-152r. Words with one u or v missing (pouoict, mauais, ouert, trouez, troue, trouer three times) are holes, like suire. The text of f. 54 is as sent; five doubted places are listed first under "Transcription doubts". **No person has checked this work.** Earlier states (Brice Dudout 373 of 689 words on ff. 151r-152r, Viktor Kvant 106 of 114 on f. 24, the tests E1 and E2) are told in the sections below, which keep the wording of their time.
 
@@ -20,13 +20,17 @@ Vincent Johansson, assisted by Google Gemini, issues #5191 and #5192 (MIT licenc
 
 **F. 54r-v**, Matignon to Henry III, Bordeaux, 29 January 1584. The letter begins and ends in clear; 24 lines are in cipher. A gentleman whom Matignon pays goes to La Rochefoucauld and to Brantome, La Morye, Preaulx and du Bourdet for the king of Navarre: an enterprise on Perigueux, which Brantome proposed. The churches are to meet at Montauban on 15 March. Segur has in hand no more than a hundred thousand ecus.
 - Compared with the scans (Gallica views f60 and f61) sign by sign in the review: f. 54r lines 1-2 and f. 54v lines 1-3. The other lines were not. The facing letter, f. 55r, was not opened in the review.
-- The 20 holes are sixteen slips of the clerk, one unknown sign, one abbreviation, one doubled article and one name code (`words_f54.tsv`).
+- The 19 holes are fifteen slips of the clerk, one unknown sign, one abbreviation, one doubled article and one name code (`words_f54.tsv`).
 - *a la cousture* is a place (La Cousture) or a slip for *a la coustume*. *le posse au mal* is doubtful in the translation.
 
 **Fr. 3255 f. 85r**, no signature and no date; the cipher and Tomokiyo's list point to Matignon in 1584, so "probably". The enterprise on Perigueux again: the writer has been asked not to name the persons, and d'Aubeterre has let slip a word of serving the king of Navarre.
 - A hand of the time wrote the decipherment between the lines. So the method is *read from existing decipherment*; the author claims no first reading. `johansson/gloss_f85.tsv` has that decipherment.
 - Compared in the review (view f88): the signs of line 3, the glosses of lines 1, 3 and 9. The gloss is wrong in places (*me* for *de*, *monmyeur*). Lines 13-16 were not looked at.
 - *nai deu aultrement* is not clear.
+
+**Glosses against the holes, ff. 151r and 54r (30 December 2026).** An AI agent for Brice Dudout looked at every hole of the two pages on the scans, by a rule fixed before the count (`dudout/glosses_3012/`). A word of the gloss counts if it stands above the signs and gives the whole word.
+- F. 151r: 18 holes, none filled. The gloss over *fesoin* repeats the slip and stops early (*fesoi*); over *pouoict* it has only *po*. The other 16 have no gloss. The letter stays at 738 of 777 (94.98%), by the key alone and with the gloss.
+- F. 54r: 14 holes, one filled: *lequel* (l. 1). Over *uu* (l. 17) the gloss has *vu*, the same slip. The other 12 have no gloss. The letter goes from 236 to 237 of 256. F. 54v was not looked at.
 
 **The plain oval is h.** It stands six times under a gloss *h* on f. 85r. So *c[?]eual* on f. 151v l. 9 is *cheual*, and ff. 151r-152r gain one word.
 
@@ -114,7 +118,7 @@ The first five are proposals of the review of issue #5191 (AI agent) for f. 54. 
 - `a` (f. 54v l. 2 sign 5) - read: y (*may*); checked: image, decode; it looks like the l of *peult* on the same line, so *mal*
 - missing sign (f. 54v l. 3 after sign 22) - read: *monferant*; checked: image, decode; a clear f (= r) stands there, so *monferrant*
 - `dc` (f. 54v l. 3 sign 34) - read: a, doubled; checked: image, decode; the sign is struck through by the clerk, so it is no word
-- `QUI` (f. 54r l. 1 sign 27) - read: *lequil*; checked: image, decode; the gloss of the time has *leql*, so the word could count
+- `QUI` (f. 54r l. 1 sign 27) - read: *lequil*; checked: image, decode; the gloss of the time has *le*, the que sign, *l* = *lequel*, so the word counts by the gloss (30 December 2026). The sign itself has the shape of `QUE` (f. 54r l. 3 sign 5, l. 10 sign 8, l. 17 sign 6), not of `QUI` (l. 19 sign 17); if a second reader agrees, the key alone gives *lequel*. The transcription is not changed Blind check (30 December 2026): 27 crops of single signs of f. 54r, mixed, rule hashed before, read by a new model reader who grouped identical signs without being told the words. The series is valid (25 of 26 witnesses placed with their own kind; all 7 QUE and both QUI right). Sign 27 was put in the group of the seven QUE and in none other, so its shape is that of QUE, not of QUI. If the sign is filed as QUE, the key alone gives *lequel* and the f. 54 count by the key alone becomes 237 of 256, the same figure as with the gloss. One model reader, no person; the filed `QUI` is not changed here.
 
 ## Doubts of the first transcription (November 2026, kept as history)
 
