@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "target": "beaumont1603",
+  "title": "Christophe de Harlay, comte de Beaumont to Jacques Bongars, London, 8 February 1603 (BnF Francais 7131, f. 256r)",
+  "documents": [
+    {
+      "id": "fr7131-f256r-1603feb08",
+      "read": "read",
+      "shelfmark": "BnF Francais 7131, f. 256r-v (Gallica ark:/12148/btv1b10509420g, canvases 523-524)",
+      "date": "8 February 1603",
+      "year": 1603,
+      "country": "England",
+      "route": "Christophe de Harlay, comte de Beaumont -> Jacques Bongars",
+      "places": {
+        "from": "London",
+        "to": "Frankfurt"
+      },
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Bare unglossed ciphertext across 14 manuscript lines (L04-L17, 7 cipher passages interspersed with clear French prose). Satoshi Tomokiyo (Cryptiana, bongars.htm) listed f. 256r under Unsolved Ciphertext, linked it to key sheet no. 16 (f. 243r), and published a 4-word Latin snippet ('Sabini sumniant quod volunt'); no earlier full reading was found.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 298,
+        "distinct": 77,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BnF Gallica open IIIF viewer (ark:/12148/btv1b10509420g, canvas 523, 1500x2254 text crop); not reproduced",
+        "image_quality": "good",
+        "notes": "Line-by-line transcription of all 14 enciphered lines (298 tokens, 77 distinct signs including 2 control signs and 1 struck-through ink blot ?BLOT) checked blind across all 14 lines by a second reader on 1-bit PNG strips (245/298 = 82.2% unambiguous single-shape agreement, 276/298 = 92.6% within blind candidate sets, 5 blind catches adopted; work/readers.tsv)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Beaumont-Bongars 1603 homophonic nomenclator (original contemporary key sheet BnF Francais 7131, f. 243r, Cryptiana no. 16): 22-letter alphabet with 3 homophones per letter (digits, Latin/Greek letters, and graphic symbols), overlined two-digit ruler codes (=14 le Roy d'Espaigne, =22 l'Archiduc), graphic common-word and noun codes, six nulls (none used on f. 256r), and two active control signs explicitly defined on f. 243r: a crossed 4 (4_x) that doubles the preceding sign and a Greek pi (pi_c) that cancels the preceding sign. Word divisions are suppressed.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 77,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 24,
+      "kinds": [
+        "common words",
+        "names",
+        "titles"
+      ]
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Original contemporary key sheet preserved in the same volume (BnF Francais 7131, f. 243r). Satoshi Tomokiyo (Cryptiana, bongars.htm) catalogued f. 243r as no. 16, linked it to f. 256r under Unsolved Ciphertext, and read the 4-word Latin proverb 'Sabini sumniant quod volunt'. No earlier full reading of f. 256r was found after searching upstream targets/, open and closed PRs and issues, and published scholarship; we welcome corrections if an earlier reading is known.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "key from archive",
+      "cleartext context"
+    ],
+    "attack": "key from archive",
+    "human_role": "Andrew Beling directed the project and review; AI agents transcribed the original key sheet (f. 243r) and bare ciphertext (f. 256r) from BnF Gallica IIIF scans, ran a blind second-reader transcription check across all 14 cipher lines (work/readers.tsv), produced the French reading and English translation, and executed the mechanical replay and statistical tests. No person has compared the signs against the images.",
+    "tools": [
+      "decode.py",
+      "replay.py (docs/_replay.py)",
+      "control.py",
+      "docs/_validate.py"
+    ],
+    "models": [
+      "AI agents (model not named)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-30"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "key from source",
+      "what": "Andrew Beling, with AI agents: transcribed the 22-letter homophonic alphabet, ruler codes, common-word codes, and control-sign rules ('doublera son preceden' for crossed 4; 'l'annullera' for pi) directly from the original contemporary key sheet on BnF Francais 7131, f. 243r (Gallica canvas 499).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "transcription",
+      "what": "Andrew Beling, with AI agents: transcribed all 14 bare cipher lines of f. 256r (298 tokens across 7 cipher passages, plus surrounding clear French prose and the f. 256v address); a second agent transcribed all 14 lines blind on 1-bit PNG strips with no key (245/298 = 82.2% unambiguous single-shape agreement, 276/298 = 92.6% within blind candidate sets), yielding 5 blind image catches adopted into the settled transcription (work/readers.tsv).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "reading",
+      "what": "Andrew Beling, with AI agents: decoded all 7 cipher passages mechanically using key.tsv (including both active control signs: 4_x doubling 're' in 'beaufrere' on L12 and pi_c cancelling an erroneous 'ce' before 'luy' on L16), producing the full French reading (86/90 = 95.6% valued words exact verbatim, 90/91 = 98.9% words read with only 1 ink strikethrough ?BLOT open on L12) and English translation.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (86/90 valued words exact = 95.6%, 296/297 valued units exact = 99.7%, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -1.9865 vs null mean -3.9971, z = +11.03, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, z = +11.4 vs random keys, z = +15.9 vs shuffled refit, verdict: pass).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-30",
+      "model": "fr-1600-letters",
+      "file": "validation.tsv",
+      "tokens": 294,
+      "types": 74,
+      "tokens_per_type": 3.97,
+      "score": -1.995,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.035,
+          "sd": 0.179,
+          "max": -3.559,
+          "z": 11.4,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.516,
+          "sd": 0.033,
+          "max": -2.459,
+          "z": 15.9,
+          "p": 0.1429
+        }
+      },
+      "power": -2.423,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.995; polyphony 0.0; 4 non-static tokens left out (control signs 4_x, pi_c, cancelled la_x, illegible ?BLOT); annealer on the real text from random keys reached -2.423"
+    },
+    "class": "read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "The original contemporary key sheet survives in the same volume on BnF Francais 7131, f. 243r (catalogued as no. 16 by Satoshi Tomokiyo on Cryptiana, who linked it to f. 256r but left f. 256r unsolved apart from a 4-word Latin proverb). Every cipher sign on f. 256r is attested directly on f. 243r, including both active control signs (4_x doubler in 'beaufrere' and pi_c canceller before 'luy').",
+    "key_file": "key.tsv",
+    "key_evidence": "key.tsv (77 signs: 50 letter homophones used, 24 nomenclator words/rulers, 2 active control signs, 1 open ?BLOT) decodes all 298 tokens on f. 256r with 296/297 valued units exact (99.7%), 86/90 valued words exact verbatim (95.6%), and 0 unmarked edits in docs/_replay.py. Permutation control (control.py, fr-1600-letters, n=2,000) scores real -1.9865 vs null mean -3.9971 (sd 0.1822, max -3.3919, z = +11.03, 0/2000 exceed); docs/_validate.py passes with z = +11.4 vs random keys and z = +15.9 vs shuffled refit.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.989,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py beaumont1603: 90 of 91 total cipher words read (98.9%; 86/90 = 95.6% valued words exact verbatim, 86/91 = 94.5% exact including the single struck-through ?BLOT on L12; 4 marked one-letter scribal slips: [l]aisser, cest[e], esco[n]duict, esp[e]rances). Strict image-only count excluding the 4 scribal slips and 1 ?BLOT is 86/91 (94.5%, or 86/90 = 95.6% over unblotted words); on units, 296/297 valued units exact (99.7%).",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1603",
+        "note": "Original contemporary key sheet preserved in BnF Francais 7131, f. 243r.",
+        "published": false
+      },
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used",
+        "source": "Cryptiana, 'Ciphers of Jacques Bongars' (cryptiana.web.fc2.com/code/bongars.htm)",
+        "note": "Identified BnF fr. 7131 f. 243r as Bongars cipher no. 16, linked it to the unsolved letter f. 256r, and published the 4-word Latin snippet 'Sabini sumniant quod volunt'.",
+        "published": true
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-30",
+        "note": "Andrew Beling, with AI agents: full transcription of key sheet f. 243r and all 14 bare cipher lines of f. 256r with 100% blind second-reader check (work/readers.tsv), full Middle French and Latin reading, English translation, mechanical replay, and statistical validation."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "One struck-through ink erasure (?BLOT, ~2-3 signs) on f. 256r line 12 inside 'son beaufrere en t[..]y et la a la paix'",
+        "blocker": "needs-physical-access",
+        "detail": "A heavy horizontal ink stroke in the original manuscript obliterates roughly two to three cipher signs between 8_l (t) and apx (y). Multispectral imaging or physical inspection of BnF Francais 7131, f. 256r (or a retained minute of Beaumont's dispatch) would be needed to recover the cancelled signs."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "fr7131-f256r-1603feb08",
+        "label": "Christophe de Harlay, comte de Beaumont to Jacques Bongars, London, 8 February 1603 (BnF Francais 7131, f. 256r)",
+        "state": "read",
+        "language": "fr",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 91,
+        "holes": 1,
+        "read_share": 0.989,
+        "floor_used": false,
+        "summary": "Writing from London six weeks before Queen Elizabeth I's death, French ambassador Christophe de Harlay de Beaumont reports that the English fleet is being fitted out to cruise off the coasts of Spain continuously from March to November, which would force King Philip III into a major naval clash if he opposes it with an equal fleet. He dismisses rumors that Archduke Albert expects to persuade Philip III to make peace with Elizabeth ('sicut Sabini somniant quod volunt'), remarking that the Archduke's straitened affairs make him entertain groundless hopes, and adds in clear text that English operations in Ireland are prospering under Lord Mountjoy."
+      }
+    ]
+  }
+}
