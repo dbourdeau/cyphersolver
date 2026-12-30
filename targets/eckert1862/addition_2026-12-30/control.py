@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Statistical control for sheldon1865 using the repository's external English corpus and language model.
+"""Statistical control for eckert1862/addition_2026-12-30 (Fort Monroe Book No. 1 telegrams) using the repository's external English corpus and language model.
 
 Scores each candidate route transposition using two external scorers from lang/ with zero target-specific
 phrases hardcoded:
@@ -13,7 +13,7 @@ Compares the Huntington mssEC 43 Book No. 1 route for each telegram against:
   - 200 random routes at every other valid candidate grid size (ncols >= 4, nlines >= 2, ncols*(nlines+1) == len(body)).
 
 Run from repository root:
-    python3 targets/sheldon1865/control.py
+    python3 targets/eckert1862/addition_2026-12-30/control.py
 """
 import collections
 import importlib.util
@@ -24,7 +24,7 @@ import re
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT))
 from lang import corpora, lm  # noqa: E402
 

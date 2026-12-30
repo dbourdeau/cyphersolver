@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Decode the three Fort Monroe Union Cipher Book No. 1 telegrams of sheldon1865 and verify decryption files."""
+"""Decode the three Fort Monroe Union Cipher Book No. 1 telegrams (NARA M504 roll 415) and verify decryption files."""
 import csv
 import pathlib
 import sys
@@ -156,7 +156,7 @@ def main():
     if check:
         assert total_cipher == 198, f"expected 198 cipher words, got {total_cipher}"
         assert total_codes == 50, f"expected 50 Book 1 code words, got {total_codes}"
-        print(f"OK: sheldon1865 all 3 telegrams match decryption/ ({total_cipher} cipher words, {total_codes} Book 1 code-word occurrences)")
+        print(f"OK: eckert1862/addition_2026-12-30 all 3 telegrams match decryption/ ({total_cipher} cipher words, {total_codes} Book 1 code-word occurrences)")
 
 
 if __name__ == "__main__":
