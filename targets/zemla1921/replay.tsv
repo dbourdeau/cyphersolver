@@ -1,0 +1,76 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+9520	12 14 43 47 15	blbmamapbk	[##########]	unread
+9520	?1	{?1}	[#################]	no-value
+9520	2?	{2?}	[###########]	no-value
+9521	29 32 24 34 35	bgbkbabkbk	[##########]	unread
+9521	31	bb	[##]	unread
+9521	37 36 40 32 34 43 27 26 28	bmbkbnbcbdbnbebcbd	[##################]	unread
+9521	?6	{?6}	[#######]	no-value
+9521	15 17 14 26 40 19	alaaagapbkaq	[######]	unread
+9522	19 09 44 12 06 16 37 20	blbkaqblbcbnahbp	[################]	unread
+9523	07 09	blbm	[####]	unread
+9524	45 38 02 46 43 42 51 20 20	bbambnbkbebcbmckch	[##################]	unread
+9524	53 53 51 04 09 36 47 43	blbkbfbpcbarbhbc	[#################]	unread
+9524	19	cg	[#########]	unread
+9524	47 47 06 35 39 53 40 47 12 34	blbkboaoarbmaqbcboar	[####################]	unread
+9525	33 38 37	chadab	[######]	unread
+9525	29 27 18 23 06 10 26 26 28 11 15 26 17 19 07 22	bnbkbkboaoarbobnboaoarbhbhbkapbl	[################################]	unread
+9526	39 38 42 10 10 12 44	aoamapbkbhbkan	[##############]	unread
+9526	17 15 06 39 19 49 14 46	bnbkbkaocdbcboar	[################]	unread
+9526	53 36 03 05 25 19 51 16 26	bbambebfckcbbcbocf	[##################]	unread
+9526	10 15 42 09 53 10 36 14 47 48	blbpanbfbcbeafcabcbc	[####################]	unread
+9527	15 12 48 17 28 51	bobkarbncfar	[############]	unread
+9527	20 18 51	bnbkao	[#################]	unread
+9527	20 17 10 17 28 21 31	cabobebmcebocf	[##############]	unread
+9527	16 48 11 52 41 11 17 19 23 07 49 12 17 15 13 11 13	bhambbaoambhbobpcabaaobcbgbdbmbhbk	[####################]	unread
+9527	16 48 11 52 41 11 17 19 23 07 49 12 17 15 13 11 13	bhambbaoambhbobpcabaaobcbgbdbmbhbk	[##############]	unread
+9527	09 44 13 31 08 17 19 53 11	beambgchbabhbkapbk	[##################]	unread
+9527	?6	{?6}	[#####]	no-value
+9527	09 53 53 50 07 16 13 16 45	bbaraqambebobkbmam	[##################]	unread
+9527	18 51 12 48 08 15 24 12 48	bhanblarbcbkcabdam	[################]	unread
+9527	18 51 12 48 08 15 24 12 48	bhanblarbcbkcabdam	[##]	unread
+9527	47 45 08 53 22	apambbarbo	[##########]	unread
+9527	18 16 49 15 49 23 70 24	bnbkaobfambncfce	[################]	unread
+9528	26 09 15 26	caarbdbp	[########]	unread
+9529	39 12 04 06 05 09 01 10 09 31 41 34 02 30 32	bdbkblbmbkbnbcbmbkaqbfarbhclbc	[############]	unread
+9529	39 12 04 06 05 09 01 10 09 31 41 34 02 30 32	bdbkblbmbkbnbcbmbkaqbfarbhclbc	[##################]	unread
+9529	37 20 22 35 23 21 06 28 12 33 43 25 03 05	bbamanbfamcgbgaobmarbgarbhbk	[############################]	unread
+9529	28 21 04 06 27 13 34 28 32 34 05 28 82 10 20 10 26 35 12 34 13 16 04 32 29	bbambhbkapbpbbanaqarbmbacdbocfbmambbblarcccebhclar	[############]	unread
+9529	28 21 04 06 27 13 34 28 32 34 05 28 82 10 20 10 26 35 12 34 13 16 04 32 29	bbambhbkapbpbbanaqarbmbacdbocfbmambbblarcccebhclar	[##################]	unread
+9529	28 21 04 06 27 13 34 28 32 34 05 28 82 10 20 10 26 35 12 34 13 16 04 32 29	bbambhbkapbpbbanaqarbmbacdbocfbmambbblarcccebhclar	[####################]	unread
+9529	22 04 06 08 07 11 20	aobkblbmbkbncd	[##############]	unread
+9529	13 25 06 87 26 07 27 09 12 11 31	blarbmckapbkaobkbmbkao	[######################]	unread
+9529	34 87 30 16 05 21	bbcdaobobmam	[############]	unread
+9529	18 12 14 03 23 05 87 24	cablbmbkaobkcham	[##]	unread
+9529	18 12 14 03 23 05 87 24	cablbmbkaobkcham	[##############]	unread
+9529	34	bg	[##########]	unread
+9529	05 05	blbk	[###########]	unread
+9529	07 29 14 12 28 37 24 86 35 22 29 12 26 15 34 54 34 34 27 25 34 16	bkaqbpbmambbaqckbfckarboambparcbbgbfaraobcca	[##################]	unread
+9529	07 29 14 12 28 37 24 86 35 22 29 12 26 15 34 54 34 34 27 25 34 16	bkaqbpbmambbaqckbfckarboambparcbbgbfaraobcca	[##########]	unread
+9529	07 29 14 12 28 37 24 86 35 22 29 12 26 15 34 54 34 34 27 25 34 16	bkaqbpbmambbaqckbfckarboambparcbbgbfaraobcca	[###############]	unread
+9529	81 87 28 06 37 09	cdckarbhbebk	[############]	unread
+9530	??	{??}	[######################]	no-value
+9530	?4	{?4}	[##########]	no-value
+9530	48 37 51 39 36 44 27 47 11 32 31 52 16	blarbmbhbdbmambnceaoambocf	[##########################]	unread
+9530	06 35 11 51 45 34 39	brarccbnbebcbg	[##############]	unread
+9530	39 25 06 27	bhamccam	[########]	unread
+9530	41 30 43 32 32 29 09 36 43	blarblaraqamcbarbd	[##################]	unread
+9530	31 30 34 48 48 40 37	aoamapbkbhbkbe	[##############]	unread
+9530	44 31 27 40 45 33 37	bnarambebkapar	[##############]	unread
+9530	30 38 39 38 28 40 31 89 43 45 47 49 41 40 10 45 09 35 33 42 48 38 56 43 40 27 42 07 29 49 50 14 45 45 37 47 45 49	ambabaaraqbharbkbhbkblbmclbackbocfbbarbfbmbacabcbkaobkcbambnbncebebpbebpbmbp	[####################]	unread
+9530	30 38 39 38 28 40 31 89 43 45 47 49 41 40 10 45 09 35 33 42 48 38 56 43 40 27 42 07 29 49 50 14 45 45 37 47 45 49	ambabaaraqbharbkbhbkblbmclbackbocfbbarbfbmbacabcbkaobkcbambnbncebebpbebpbmbp	[##############]	unread
+9530	30 38 39 38 28 40 31 89 43 45 47 49 41 40 10 45 09 35 33 42 48 38 56 43 40 27 42 07 29 49 50 14 45 45 37 47 45 49	ambabaaraqbharbkbhbkblbmclbackbocfbbarbfbmbacabcbkaobkcbambnbncebebpbebpbmbp	[####################]	unread
+9530	30 38 39 38 28 40 31 89 43 45 47 49 41 40 10 45 09 35 33 42 48 38 56 43 40 27 42 07 29 49 50 14 45 45 37 47 45 49	ambabaaraqbharbkbhbkblbmclbackbocfbbarbfbmbacabcbkaobkcbambnbncebebpbebpbmbp	[##########]	unread
+9530	30 38 39 38 28 40 31 89 43 45 47 49 41 40 10 45 09 35 33 42 48 38 56 43 40 27 42 07 29 49 50 14 45 45 37 47 45 49	ambabaaraqbharbkbhbkblbmclbackbocfbbarbfbmbacabcbkaobkcbambnbncebebpbebpbmbp	[##########################]	unread
+9530	34 42 30 45 52 42	anbmarbncbbg	[############]	unread
+9530	41 30 44 32 32	blarbmaraq	[#################]	unread
+11224	13 11 17 05 04 45 10 10 24	bnbkbpbmbkbcbobnck	[##################]	unread
+11224	39 08 53 47 48 06 05 44 48 07 49 08 10 44 12 05 40 12 38 06 48 25	anbhbfararbnblclbebkbdbhbkapbkbmarbraobhbcck	[##########]	unread
+11224	39 08 53 47 48 06 05 44 48 07 49 08 10 44 12 05 40 12 38 06 48 25	anbhbfararbnblclbebkbdbhbkapbkbmarbraobhbcck	[####################]	unread
+11224	39 08 53 47 48 06 05 44 48 07 49 08 10 44 12 05 40 12 38 06 48 25	anbhbfararbnblclbebkbdbhbkapbkbmarbraobhbcck	[##############]	unread
+11224	38 07 09 11 10 13 42	aobkblbmbkbmam	[##############]	unread
+11224	11 08 09 42 23 43 47 47 18 37 11 49 09 16	bnbhbhancdbcbfbeceambnbcbhbp	[##############]	unread
+11224	11 08 09 42 23 43 47 47 18 37 11 49 09 16	bnbhbhancdbcbfbeceambnbcbhbp	[##############]	unread
+11224	3?	{3?}	[#]	no-value
+11224	04 08 11 18 44 12 14 42 55 39 03 45 42	bkbnbpcdarbnboanbfarbhbcar	[##########################]	unread
