@@ -6,8 +6,8 @@ the copybook. Translation by the contributor (issue #1296).
 Sir, His Majesty was very pleased to learn from your report of the second of this month of the inclination now shown
 in England towards his interests. It can truly be said that they do him justice in this, since perhaps no prince has
 ever had more affection for another than His Majesty has for the King of Great Britain and for the whole nation. I must
-nevertheless tell you, Sir, that **the [?Swedes, 279] [365?] themselves to be so assured of England that they believe
-they will [?un]failingly obtain assistance from it if need be**.
+nevertheless tell you, Sir, that **the Swedes [?say] they are so assured of England that they believe
+they will** unfailingly **obtain assistance from it if need be**.
 
 I have already had the honour of making known to you the chief points of the proposal that Count Niels Brahe has made
 here. Beyond that, you can be quite certain that he has put forward nothing further so far, referring all
