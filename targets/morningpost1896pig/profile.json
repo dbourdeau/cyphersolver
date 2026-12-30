@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "morningpost1896pig",
+ "title": "Personal notice beginning CQN unjawnm yrp in The Morning Post (London), 30 November 1896",
+ "documents": [
+  {
+   "id": "1896-11-30",
+   "read": "read",
+   "shelfmark": "The Morning Post (London), Monday 30 November 1896, no. 38,839, p. 1, col. 2 (Newspapers.com image 409715774)",
+   "year": 1896,
+   "date": "30 November 1896",
+   "country": "United Kingdom",
+   "route": "personal notice (learned pig reply)",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 118,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1896-11-30.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409715774 (4079 x 5268 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop plus 4x pixel zoom of the native 4079 x 5268 px scan, the second completely blind (117/118 = 99.2% raw agreement; single doubtful descender in L3 Cqn/Con recorded in work/readers.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Forward Caesar shift by 9 (a -> j, b -> k, ..., q -> z, r -> a, ..., z -> i; decode -9 / +17 mod 26) applied across the entire notice, including initials (F.J.B. = W.A.S.) and a hyphenated word (uj-bc = la-st). Word division, apostrophes, and capitalization are kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com issues of The Morning Post (1896-1897), and the web on 30 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scans, double-transcribed them (including a blind second pass and enlarged pixel checks), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for Caesar +9 shifted English words (hxda) located the 30 November 1896 personal notice in The Morning Post (London), p. 1, col. 2.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI transcriptions of the native 4079 x 5268 px scan (image 409715774), the second completely blind (117/118 = 99.2% raw agreement; single faint-descender difference Cqn vs Con checked at 4x zoom in work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 forward shifts and 26 reversed slides using the repository's general en-modern order-4 LM uniquely recovered shift_+17 (decode -9 mod 26) at -2.1576 vs runner-up revslide_4 at -6.4814.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "derive_key.py --check, decode.py --check, control.py (5,000 random-key trials, z=7.57, p=0.0002), and docs/_replay.py --check confirm 28 of 28 cipher words (100.0%) and 118 of 118 cipher units (100.0%) exact under the recovered key (27 of 28 words = 96.4% and 117 of 118 units = 99.2% crisp image-only) with 0 print slips and 0 unmarked differences.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 118 tokens, 22 types, en-modern order 4: reading -2.158 per letter; random keys -7.276 (z 7.3); key annealed onto shuffled ciphertext best -3.551 (mean -3.725, z 14.1); annealer on the real text -3.480. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Uniform forward Caesar shift by 9 (decode -9 / +17 mod 26) recovered from ciphertext alone via exhaustive search over all 25 forward shifts and 26 reversed-alphabet slides scored by the repository's general en-modern order-4 LM.",
+  "key_evidence": "All 28 cipher words (118 cipher letters, 22 attested letter types) decode verbatim to three witty English sentences mocking an earlier cryptogram in the personal column, with zero print slips.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 28 of 28 cipher words (100.0%) and 118 of 118 cipher units (100.0%) exact under the recovered key (27 of 28 words = 96.4% and 117 of 118 units = 99.2% crisp image-only, excluding L3 Cqn where the faint descender above the rule allows q or o).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Four unattested cipher letters (g = plain x, i = plain z, s = plain j, z = plain q) in the 118-letter notice",
+    "blocker": "no-key-material",
+    "detail": "These four mappings follow directly from the uniform shift rule (-9 / +17 mod 26)."
+   },
+   {
+    "item": "Faint descender on L3 Cqn (q vs o above the bottom horizontal rule)",
+    "blocker": "illegible",
+    "detail": "The descender of q sits directly above the column rule and is faint on the microfilmed scan; q and o are visually allowed, and the +9 key established from the rest of the notice settles it uniquely to q (The)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1896-11-30",
+    "label": "The Morning Post, 30 November 1896 (learned pig reply)",
+    "transcription": "transcription_1896-11-30.txt",
+    "decryption": "decryption_1896-11-30.txt",
+    "reading": "reading_1896-11-30.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 28,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "A satirical reader's reply mocking an earlier personal-column cipher: the learned pig needed no learning to read the friend's easy cryptogram, initially mistaking it for a thief's advert, and adds that the last W.A.S. correct.",
+    "note": "28 of 28 cipher words (100.0%) and 118 of 118 units exact under the recovered key (27 of 28 = 96.4% crisp image-only); 0 print slips."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 118,
+   "types": 22,
+   "tokens_per_type": 5.36,
+   "score": -2.158,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.276,
+     "sd": 0.7,
+     "max": -5.694,
+     "z": 7.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.725,
+     "sd": 0.111,
+     "max": -3.551,
+     "z": 14.1,
+     "p": 0.1429
+    }
+   },
+   "power": -3.48,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.158; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.48"
+  }
+ }
+}
