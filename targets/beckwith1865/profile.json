@@ -1,0 +1,242 @@
+{
+ "schema_version": 1,
+ "target": "beckwith1865",
+ "title": "Hampton Roads Peace Conference raw route-transposed Union Cipher Book No. 2 telegram of 3 February 1865 (NARA RG 94, P2282 roll 0121)",
+ "documents": [
+  {
+   "id": "657765546",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 94, P2282, NAID 1236976, roll 0121, Beckwith, S H, Fold3 images 657765545-657765546",
+   "date": "3 Feb 1865",
+   "year": 1865,
+   "country": "United States",
+   "route": "City Point, Virginia -> Headquarters Army of the Potomac, Virginia",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "An edited clear text was printed in The War of the Rebellion: A Compilation of the Official Records of the Union and Confederate Armies, Ser. I, Vol. XLVI, Part 2 (Washington, 1894), p. 361 (Grant to Meade, Feb. 3, 1865, 3 p.m.). No clear copy is filed beside the cipher sheet on P2282 roll 0121. The cipher manuscript differs materially in enclosing '(Rebel Commander)' in Book No. 2 parentheses where OR prints 'of the enemy', writing 'Mr. Stephens' and 'as they come', and omitting the 'U. S. GRANT' signature."
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/657765546.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Fold3 JPEG scans of NARA RG 94, P2282 roll 0121, images 657765545-657765546",
+    "image_quality": "fair",
+    "notes": "Two separate visual transcriptions (second reader blind without Book No. 2 or print; work/readers.tsv). 70 cipher words (63 grid words + 7 pencil-underlined check words, all 7 underlines confirmed by both readers); route indicator Bashful, one crossed-out word on line 13, and trailing '=' excluded. Printed blank year '1864.' was left unamended for 3 Feb 1865."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition",
+   "code"
+  ],
+  "summary": "Union Military Telegraph Cipher Book No. 2 raw wire transmission: 7-column x 9-line whole-word column route transposition (indicator Bashful, route down 1, down 6, up 7, down 2, up 5, down 3, up 4, with one pencil-underlined check word after each column) combined with Book No. 2 arbitrary code words from Huntington mssEC 47.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 61,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 12,
+   "kinds": [
+    "common words",
+    "titles",
+    "phrases"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": true,
+   "count": 8
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "sibling_key": "Union Cipher Book No. 2 arbitrary vocabulary (Huntington Library, Thomas T. Eckert Papers, mssEC 47; targets/eckertdana1864/work/key_book2_mssEC47.tsv; related Eckert Book No. 2 and Stager targets in targets/eckertdana1864/, targets/eckertsent1864/, and targets/eckert1862/), used for the 13 code-word occurrences; the 7x9 Bashful route was not transcribed there and is recovered from the ciphertext here.",
+  "notes": "61 distinct lowercase body tokens (excluding indicator Bashful). Nulls count the 7 pencil-underlined column check words (forty, busy, Texas, operator, Hoop, Hind, washburne) plus the single closing grid filler word ('around' at R9 C7). Homophones occur in Book No. 2 punctuation (Tulip = Period, Yacht = Period). All 12 distinct Book No. 2 code words (13 occurrences, Turtle used twice for open/close parentheses) match mssEC 47."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Official Records, Ser. I, Vol. XLVI, Part 2 (1894), p. 361 (edited clear dispatch only; raw Book No. 2 cipher text and Bashful 7x9 route unpublished).",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling supplied signed-in Fold3 access and set the search scope; AI agents located the unglossed cipher sheet on P2282 roll 0121, transcribed it twice (second pass blind), recovered the Bashful 7x9 route by exact dynamic programming from the ciphertext, applied Huntington mssEC 47 (Book No. 2) for the 13 code-word occurrences, and later compared the decoded text against OR I/46/2 p. 361. No person has checked the transcription against the scans yet.",
+  "tools": [
+   "decode.py",
+   "derive_key.py",
+   "control.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two separate visual transcriptions of Fold3 image 657765546 (second pass blind without Book No. 2 or print); both readers recorded all 7 pencil-underlined check words at positions 10, 20, 30, 40, 50, 60, and 70 after Bashful (work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "Exact Held-Karp dynamic programming over all 645,120 seven-column routes (derive_key.py) using an external en-gutenberg word-bigram LM recovered the Bashful route (down 1, down 6, up 7, down 2, up 5, down 3, up 4) at rank #1 of 645,120 both on raw ciphertext alone and with Book No. 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Matched all 13 arbitrary code-word occurrences (12 distinct entries) to Union Cipher Book No. 2 (Huntington mssEC 47, targets/eckertdana1864/work/key_book2_mssEC47.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Tested the recovered Bashful route against 1,000 random 7x9 routes and alternative grid shapes in control.py using external en-gutenberg word bigrams (raw ciphertext z = 4.86, 0/1000 beats; with Book No. 2 z = 5.21, 0/1000 beats) and companion en-modern char 5-gram LM (with Book No. 2 z = 2.46).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "After decoding, located the edited printed dispatch in Official Records, Ser. I, Vol. XLVI, Part 2 (1894), p. 361, confirming the Hampton Roads Peace Conference date (3 Feb 1865, despite the unamended '1864.' blank) and documenting substantive variants ('(Rebel Commander)' vs 'of the enemy', 'Mr. Stephens', 'as they come', no Grant signature).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "already solved",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "first_break": false,
+  "method": "read after matching with key from external sources",
+  "parts": [
+   {
+    "label": "Bashful 7x9 route transposition",
+    "records": "657765546",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Exact Held-Karp DP over all 645,120 seven-column routes with an external en-gutenberg word-bigram LM (derive_key.py) recovers the Bashful route at rank #1 of 645,120 on raw ciphertext alone (control z = 4.86, 0/1000 beats)."
+   },
+   {
+    "label": "Cipher Book No. 2 codewords (13 occurrences) and four manuscript variants vs. OR",
+    "records": "657765546",
+    "method": "read after matching with key from external sources",
+    "extent": "complete",
+    "basis": "All 12 distinct arbitrary words (13 occurrences) match Huntington mssEC 47 (targets/eckertdana1864/work/key_book2_mssEC47.tsv); post-reading collation against OR I/46/2 p. 361 documents four substantive manuscript variants ('(Rebel Commander)' vs 'of the enemy', 'Mr. Stephens', 'as they come', no Grant signature)."
+   }
+  ],
+  "method_basis": "Recovered the undocumented 7x9 Bashful route from ciphertext alone by exact external-LM dynamic programming (derive_key.py) and matched all 13 code-word occurrences to Union Cipher Book No. 2 (Huntington mssEC 47).",
+  "key_evidence": "Exact Held-Karp DP places the Bashful route #1 of 645,120 routes on raw ciphertext alone (control z = 4.86, 0/1000 beats; with Book No. 2 z = 5.21, 0/1000 beats), Huntington mssEC 47 supplies all 12 distinct Book No. 2 codewords (13 occurrences), and all 7 column check words are underlined in pencil on the manuscript.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "work/counts.tsv: 68 of 70 cipher words read verbatim without slip normalization (70 of 70 = 1.000 placed in the 7x9 route grid with all 13 Book No. 2 code-word occurrences and all 7 pencil-underlined check words resolved; 2 verbatim ink slips counted as holes: 'exton' for Book No. 2 'Sexton' = Front and 'fry' for 'fy' in phonetic 'Note I fy' = notify); route indicator Bashful excluded.",
+  "codes_open": {
+   "open": 0,
+   "total": 12,
+   "tokens_open": 0
+  },
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Whole-word route transposition combined with Union Cipher Book No. 2 (Huntington mssEC 47); control.py tests the recovered Bashful route against 1,000 random 7x9 routes and alternative grid dimensions using external en-gutenberg word bigrams (raw z = 4.86, with Book No. 2 z = 5.21, 0/1000 beats) and companion en-modern char 5-gram LM (z = 2.46)."
+  },
+  "gaps": [
+   {
+    "item": "Two verbatim ink slips (exton for Sexton = Front; fry for fy in Note I fy = notify) and translucent repair tape partially darkening three right-margin words on lines 15-17 (fact, through, washburne)",
+    "blocker": "needs-physical-access",
+    "detail": "All three taped words remain legible on the Fold3 scan; the original NARA RG 94 paper sheet or A. H. Caldwell's deciphered copy for Meade would verify the original sending hand and how the clerk expanded '(Rebel Commander)' into OR's 'of the enemy'."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Union Cipher Book No. 2 arbitrary words (Huntington Library, Thomas T. Eckert Papers, mssEC 47, via targets/eckertdana1864/work/key_book2_mssEC47.tsv)",
+    "date": "1864"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "1865 A. H. Caldwell decipherment; edited clear text printed in Official Records, Ser. I, Vol. XLVI, Part 2 (1894), p. 361",
+    "date": "1865"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "note": "Andrew Beling, with AI agents: located the raw route-transposed Hampton Roads Book No. 2 telegram on NARA P2282 roll 0121 via Fold3, applied mssEC 47, and collated four manuscript variants against OR I/46/2 p. 361",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Two visual transcriptions of Fold3 image 657765546 (second pass blind; work/readers.tsv), recording all seven pencil-underlined check words and two verbatim ink slips",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "note": "Recovered the previously untranscribed Book No. 2 Bashful 7x9 route (down 1, down 6, up 7, down 2, up 5, down 3, up 4) from ciphertext via exact Held-Karp DP",
+    "date": "2026-12-29"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "657765546",
+    "label": "657765546: S. H. Beckwith (for U. S. Grant) to A. H. Caldwell (for G. G. Meade), 1865-02-03",
+    "transcription": "transcription/657765546.txt",
+    "decryption": "decryption/657765546.txt",
+    "reading": "reading/657765546.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.971,
+    "cipher_words": 70,
+    "holes": 2,
+    "summary": "At 3 p.m. on 3 February 1865, Grant's cipher operator S. H. Beckwith wires Meade's operator A. H. Caldwell from City Point that Confederate Vice President Alexander H. Stephens and his Hampton Roads Peace Conference commissioners will return to City Point that night and be sent forward by the 10 a.m. train next morning to pass back through the lines, directing Meade to notify the commanding officer on the front (Rebel Commander) so preparations can be made to receive them."
+   }
+  ]
+ }
+}

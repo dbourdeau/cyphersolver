@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "schofield1863",
+ "title": "Maj. Gen. J. M. Schofield route-cipher telegram of 10 August 1863 in an undocumented Department of the Missouri key (NARA RG 94, P2282 roll 0120)",
+ "documents": [
+  {
+   "id": "657753670",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 94, P2282, NAID 1236976, roll 0120, Clerk, Cypher, Fold3 images 657753669-657753670",
+   "date": "10 Aug 1863",
+   "year": 1863,
+   "country": "United States",
+   "route": "Saint Louis, Missouri -> Fort Leavenworth, Kansas",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Printed in The War of the Rebellion: A Compilation of the Official Records of the Union and Confederate Armies, Ser. I, Vol. XXII, Part 2 (Washington, 1888), p. 446 (Maj. Gen. J. M. Schofield to Maj. H. Z. Curtis, Fort Scott, Kans., Aug. 10, 1863). No clear copy is filed beside the cipher telegram on P2282 roll 0120."
+   },
+   "length": {
+    "tokens": 69,
+    "distinct": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/657753670.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Fold3 JPEG scans of NARA RG 94, P2282 roll 0120, images 657753669-657753670",
+    "image_quality": "good",
+    "notes": "Two separate visual transcriptions (second reader blind without key or print; work/readers.tsv). 69 cipher words (62 message words + 5 R14 bottom check words + 2 R1 pre-message boundary words); route indicator Africa and one crossed-out word on line 5 excluded; interlinear caret insertion ^general on line 6 included."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition",
+   "code"
+  ],
+  "summary": "Undocumented 1863 Department of the Missouri Stager-family route cipher: 5-column x 13-row whole-word column transposition (indicator Africa, route up 1, down 4, up 3, down 5, up 2, with a bottom check word on every column at R14) combined with local officer codewords on the Stager alphabetical word list.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 56,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 3,
+   "kinds": [
+    "names"
+   ],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": true,
+   "count": 7
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "sibling_key": "Built on the same Anson Stager alphabetical arbitrary-word template as Union Ciphers E, No. 9, No. 10, and No. 12 (Plum 1882; targets/eckert1862/), but assigns distinct local meanings (Africa = 5-column route indicator; Asia = Schofield; Abel = McNeil's; Arctic = Blunt).",
+  "notes": "56 distinct lowercase body tokens (57 case-sensitive; excluding indicator Africa). Nulls count the 5 R14 bottom check words (go, in, Lemmons, Bey, is) plus the 2 R1 pre-message boundary words (him at R1 C1, Gallahas at R1 C3; R1 C2 omitted at the end of the wire)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Official Records, Ser. I, Vol. XXII, Part 2 (1888), p. 446 (clear text only; neither the 1863 Missouri route Africa nor the officer codewords Asia, Abel, Arctic appear in Plum 1882 or the Huntington Eckert papers).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling supplied signed-in Fold3 access and set the search scope; AI agents located the unglossed cipher sheet on P2282 roll 0120, transcribed it twice (second pass blind), recovered the 5-column Africa route from the ciphertext, confirmed the three local officer codewords against OR I/22/2 p. 446, and ran exhaustive route controls. No person has checked the transcription against the scans yet.",
+  "tools": [
+   "decode.py",
+   "derive_key.py",
+   "control.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two separate visual transcriptions of Fold3 image 657753670 (second pass blind without route or print); differences reconciled on tight grayscale crops in work/readers.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Exhaustive search over all 3,840 five-column routes on raw ciphertext alone using an external en-gutenberg word-bigram LM (derive_key.py) placed the true Africa route (up 1, down 4, up 3, down 5, up 2) and its vertical row-mirror at ranks 1-2 of 3,840 (z = 4.03); vertical orientation is fixed by the opening address ('for H. Z. Curtis') and closing signature ('signed Asia major general').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Located the printed clear dispatch in Official Records, Ser. I, Vol. XXII, Part 2 (1888), p. 446, confirming the three local Department of the Missouri officer codewords (Asia = Schofield, Abel = McNeil's, Arctic = Blunt), none of which match Plum 1882 Cipher No. 9 or the Huntington Eckert tables.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Exhaustive 3,840-route control (control.py) using external en-gutenberg word bigrams yields z = 4.03 on raw ciphertext (only the vertical row-mirror scores higher) and beats all 900 random routes at alternative column counts (4, 6, 7 columns).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "already solved",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "first_break": false,
+  "method": "key recovered based on plaintext from external sources",
+  "parts": [
+   {
+    "label": "Africa 5-column route transposition",
+    "records": "657753670",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Exhaustive search over all 3,840 5-column routes with an external en-gutenberg word-bigram LM (derive_key.py) recovers the exact column order and relative directions on raw ciphertext alone (z = 4.03)."
+   },
+   {
+    "label": "Three Department of the Missouri officer codewords (Asia, Abel, Arctic) and manuscript variant Connection",
+    "records": "657753670",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "complete",
+    "basis": "Confirmed against the printed dispatch in Official Records, Ser. I, Vol. XXII, Part 2, p. 446; the cipher sheet also preserves the lexical variant 'Connection' where OR prints 'communication'."
+   }
+  ],
+  "method_basis": "5-column Africa route recovered from ciphertext alone via exhaustive external LM search (derive_key.py); three undocumented Department of the Missouri officer codewords (Asia, Abel, Arctic) and the manuscript variant 'Connection' (OR: 'communication') confirmed against Official Records, Ser. I, Vol. XXII, Part 2, p. 446.",
+  "key_evidence": "Exhaustive 3,840-route external en-gutenberg word-bigram control places the Africa route and its vertical row-mirror at ranks 1-2 of 3,840 on raw ciphertext (z = 4.03), and the printed dispatch in OR I/22/2 p. 446 matches all 62 message cells.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "work/counts.tsv: 67 of 69 cipher words read without slip normalization (62 message words minus 2 verbatim ink slips 'see' for 'so' and 'Mayaville' for 'Maysville', plus 5 R14 bottom check words and 2 R1 pre-message boundary words; 69 of 69 = 1.000 placed in the route grid; strictest count also treating R1 C1 'him' and R1 C3 'Gallahas' as unresolved opening cells = 65 of 69 = 0.942); route indicator Africa excluded.",
+  "codes_open": {
+   "open": 0,
+   "total": 3,
+   "tokens_open": 0
+  },
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Whole-word route transposition combined with three local officer codewords; control.py runs an exhaustive 3,840-route test using an external en-gutenberg word-bigram LM (raw ciphertext z = 4.03, companion en-modern char 5-gram z = 1.27)."
+  },
+  "gaps": [
+   {
+    "item": "Pre-message Row 1 boundary words (him at R1 C1, Gallahas at R1 C3; R1 C2 omitted at end of transmission)",
+    "blocker": "no-key-material",
+    "detail": "Their symmetrical placement in the unused cells before 'for H.' (R1 C4-C5) matches leading null/check fillers, though without the lost 1863 Department of the Missouri cipher book it cannot be ruled out that they carried an opening date or office arbitrary."
+   },
+   {
+    "item": "Two verbatim clerk/telegraphic slips (see for so, Mayaville for Maysville) and manuscript variant Connection (OR: communication)",
+    "blocker": "needs-physical-access",
+    "detail": "The original St. Louis sending sheet or Fort Leavenworth deciphered fair copy (not filed on P2282 roll 0120) would confirm whether the slips occurred in St. Louis encipherment or Leavenworth receipt."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "1863 Fort Leavenworth receiving clerk decipherment; clear text printed in Official Records, Ser. I, Vol. XXII, Part 2 (1888), p. 446",
+    "date": "1863"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "note": "Andrew Beling, with AI agents: located the unglossed 10 August 1863 cipher telegram on NARA P2282 roll 0120 via Fold3, recovered the undocumented Missouri Africa 5-column route and three local officer codewords, and verified against OR I/22/2 p. 446",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Two visual transcriptions of Fold3 image 657753670 (second pass blind; work/readers.tsv), preserving the manuscript variant Connection and two verbatim ink slips",
+    "date": "2026-12-29"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "657753670",
+    "label": "657753670: Maj. Gen. J. M. Schofield to Maj. H. Z. Curtis, 1863-08-10",
+    "transcription": "transcription/657753670.txt",
+    "decryption": "decryption/657753670.txt",
+    "reading": "reading/657753670.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.971,
+    "cipher_words": 69,
+    "holes": 2,
+    "summary": "Maj. Gen. John M. Schofield wires Maj. Henry Z. Curtis at Fort Scott, Kansas, from St. Louis that he has ordered Brig. Gen. John McNeil's troops to Bentonville or Maysville, Arkansas, to open communication with Maj. Gen. James G. Blunt and support him if driven back from Fort Gibson, refusing to send them directly to Fort Gibson lest Southwestern Missouri be left exposed."
+   }
+  ]
+ }
+}
