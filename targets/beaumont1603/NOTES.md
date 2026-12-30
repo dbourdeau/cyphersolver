@@ -3,7 +3,7 @@
 **Shelfmark:** Bibliothèque nationale de France, Département des Manuscrits, Français 7131, f. 256r–v (Gallica `ark:/12148/btv1b10509420g`, canvases 523–524).
 **Key witness:** Original contemporary key sheet in the same volume, BnF Français 7131, f. 243r (canvas 499; Cryptiana "Bongars collection" no. 16).
 **Address (f. 256v):** *"A Monsieur / Monsieur de Bongars / A Francfort"*.
-**Result:** **Read** — 90 of 91 cipher words read (**98.9%**; 86 of 90 valued words exact verbatim = **95.6%**, 296 of 297 valued units exact = **99.7%**, 0 unmarked diffs in `docs/_replay.py`; strict image-only count excluding 4 one-letter scribal slips and 1 ink erasure is 86/91 = **94.5%**). Only one struck-through ink erasure (`?BLOT`, ~2–3 signs on line 12) remains illegible.
+**Status:** **Read in part** — **86 of 91 cipher words (94.5%, 5 holes)** on the strict count (86 of 90 valued words exact verbatim = 95.6%, 296 of 297 valued units exact = 99.7%, 0 unmarked diffs in `docs/_replay.py`). Five words count as holes because they contain a supplied or missing letter: four one-letter scribal omissions or slips (`[l]aisser`, `cest[e]`, `esco[n]duict`, `esp[e]rances`) and one struck-through ink erasure (`t[..]y`, `?BLOT`, ~2–3 signs on line 12). *(Secondary note: **90 of 91 words (98.9%) are understood** once the four one-letter scribal slips are supplied from context; only the single ink erasure `t[..]y` cannot be read.)*
 
 ## How the cipher works
 
@@ -38,6 +38,7 @@ In the clear-text closing, Beaumont adds that English operations in Ireland are 
 - **Contemporary key sheet:** BnF Français 7131, f. 243r preserves the original cipher table in contemporary ink.
 - **Satoshi Tomokiyo (*Cryptiana*, `bongars.htm`):** Catalogued BnF fr. 7131, f. 243r as Bongars cipher no. 16, linked it to f. 256r under *"Unsolved Ciphertext"*, noted its doubler and canceller rules, and published a four-word Latin snippet from lines 14–15 (*"Sabini sumniant quod volunt"*).
 - **Camille Desenclos and Marie-France Vial (2014):** Surveyed Bongars's diplomatic cipher archive in BnF Français 7125–7132.
+- **Léon Anquez, *Henri IV et l'Allemagne* (1887):** Uses BnF Français 7131; searched during review and neither this letter nor `bongars1594` was found there.
 - **No earlier full reading was found; we welcome corrections if an earlier reading is known.**
 
 ## Verification and blind second-reader check
@@ -63,4 +64,14 @@ In the clear-text closing, Beaumont adds that English operations in Ireland are 
 
 ## Remaining gaps
 
-- **Line 12 ink erasure (`?BLOT`, ~2–3 signs inside `son beaufrere en t[..]y et la a la paix`):** Blocker: **`needs-physical-access`**. A heavy horizontal ink strikethrough in the original manuscript obliterates roughly two to three cipher signs between `8_l` (*t*) and `apx` (*y*). Physical inspection or multispectral imaging of BnF Français 7131, f. 256r (or a retained minute of Beaumont's dispatch) would be needed to recover the cancelled signs.
+- Line 12 ink erasure (`?BLOT`, ~2–3 signs inside `son beaufrere en t[..]y et la a la paix`) - blocker: needs-physical-access; a heavy horizontal ink strikethrough in the original manuscript obliterates roughly two to three cipher signs between `8_l` (*t*) and `apx` (*y*), requiring multispectral imaging, physical inspection of BnF Français 7131, f. 256r, or a retained minute of Beaumont's dispatch.
+- Four one-letter scribal omissions or slips (`[l]aisser` on L09, `cest[e]` and `esco[n]duict` on L13, `esp[e]rances` on L16) - blocker: needs-physical-access; each word is missing or mis-enciphered by one letter in the sole surviving witness on f. 256r and therefore counts as a hole on the strict count (86/91 = 94.5%, though 90/91 words are understood), and only a second contemporary copy or minute would supply the uncorrected clear text.
+
+## Escalation
+
+- [x] siblings: checked neighbouring folios and key sheets in BnF Français 7131 (including f. 243r key sheet no. 16 and Bongars letters in the same volume)
+- [x] clear-pages: checked f. 256r and f. 256v (address leaf) for any contemporary interlinear or separate decipherment; none is present
+- [x] known-keys: applied the original contemporary key sheet BnF Français 7131, f. 243r (Cryptiana no. 16), which accounts for every sign on f. 256r
+- [x] print: checked Satoshi Tomokiyo (*Cryptiana*, `bongars.htm`), Desenclos & Vial (2014), and Léon Anquez, *Henri IV et l'Allemagne* (1887); no full printed decipherment found
+- [x] key-rebuild: all 76 non-blotted sign types are directly attested on f. 243r; remaining holes are scribal slips and one obliterated ink blot, not missing key entries
+- [x] retry: every doubtful sign and scribal slip was re-checked against enlarged 1-bit crops and a 100% blind second-reader transcription (`work/readers.tsv`)

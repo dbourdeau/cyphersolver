@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "fr7131-f256r-1603feb08",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "BnF Francais 7131, f. 256r-v (Gallica ark:/12148/btv1b10509420g, canvases 523-524)",
       "date": "8 February 1603",
       "year": 1603,
@@ -72,7 +72,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "Original contemporary key sheet preserved in the same volume (BnF Francais 7131, f. 243r). Satoshi Tomokiyo (Cryptiana, bongars.htm) catalogued f. 243r as no. 16, linked it to f. 256r under Unsolved Ciphertext, and read the 4-word Latin proverb 'Sabini sumniant quod volunt'. No earlier full reading of f. 256r was found after searching upstream targets/, open and closed PRs and issues, and published scholarship; we welcome corrections if an earlier reading is known.",
+      "where": "Original contemporary key sheet preserved in the same volume (BnF Francais 7131, f. 243r). Satoshi Tomokiyo (Cryptiana, bongars.htm) catalogued f. 243r as no. 16, linked it to f. 256r under Unsolved Ciphertext, and read the 4-word Latin proverb 'Sabini sumniant quod volunt'. Leon Anquez, Henri IV et l'Allemagne (1887), which draws on these volumes, was also checked and does not contain this letter. No earlier full reading of f. 256r was found after searching upstream targets/, open and closed PRs and issues, and published scholarship; we welcome corrections if an earlier reading is known.",
       "found": "before attempt",
       "used": true
     },
@@ -112,7 +112,7 @@
     {
       "date": "2026-12-30",
       "kind": "reading",
-      "what": "Andrew Beling, with AI agents: decoded all 7 cipher passages mechanically using key.tsv (including both active control signs: 4_x doubling 're' in 'beaufrere' on L12 and pi_c cancelling an erroneous 'ce' before 'luy' on L16), producing the full French reading (86/90 = 95.6% valued words exact verbatim, 90/91 = 98.9% words read with only 1 ink strikethrough ?BLOT open on L12) and English translation.",
+      "what": "Andrew Beling, with AI agents: decoded all 7 cipher passages mechanically using key.tsv (including both active control signs: 4_x doubling 're' in 'beaufrere' on L12 and pi_c cancelling an erroneous 'ce' before 'luy' on L16), producing the full French reading (strict count 86/91 = 94.5% exact verbatim with 5 holes — four one-letter scribal omissions/slips [l]aisser, cest[e], esco[n]duict, esp[e]rances and one struck-through ink erasure t[..]y on L12; 90/91 = 98.9% words understood) and English translation.",
       "result": "worked"
     },
     {
@@ -153,7 +153,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -1.995; polyphony 0.0; 4 non-static tokens left out (control signs 4_x, pi_c, cancelled la_x, illegible ?BLOT); annealer on the real text from random keys reached -2.423"
     },
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "first_break": true,
     "method": "read with known key",
@@ -163,10 +163,10 @@
     "contribution": [
       "transcription"
     ],
-    "fraction_read": 0.989,
+    "fraction_read": 0.945,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "docs/_replay.py beaumont1603: 90 of 91 total cipher words read (98.9%; 86/90 = 95.6% valued words exact verbatim, 86/91 = 94.5% exact including the single struck-through ?BLOT on L12; 4 marked one-letter scribal slips: [l]aisser, cest[e], esco[n]duict, esp[e]rances). Strict image-only count excluding the 4 scribal slips and 1 ?BLOT is 86/91 (94.5%, or 86/90 = 95.6% over unblotted words); on units, 296/297 valued units exact (99.7%).",
+    "fraction_read_source": "docs/_replay.py beaumont1603: strict count 86 of 91 cipher words exact verbatim (94.5%, 5 holes: four one-letter scribal omissions/slips supplied in brackets — [l]aisser, cest[e], esco[n]duict, esp[e]rances — plus 1 struck-through ink erasure t[..]y on L12; 296/297 valued units exact = 99.7%, 0 unmarked diffs). With the 4 one-letter scribal slips supplied from context, 90 of 91 cipher words (98.9%) are understood.",
     "verification": [
       "key confirms",
       "historical consistency",
@@ -200,13 +200,18 @@
         "item": "One struck-through ink erasure (?BLOT, ~2-3 signs) on f. 256r line 12 inside 'son beaufrere en t[..]y et la a la paix'",
         "blocker": "needs-physical-access",
         "detail": "A heavy horizontal ink stroke in the original manuscript obliterates roughly two to three cipher signs between 8_l (t) and apx (y). Multispectral imaging or physical inspection of BnF Francais 7131, f. 256r (or a retained minute of Beaumont's dispatch) would be needed to recover the cancelled signs."
+      },
+      {
+        "item": "Four one-letter scribal omissions or slips supplied in brackets ([l]aisser on L09, cest[e] and esco[n]duict on L13, esp[e]rances on L16)",
+        "blocker": "needs-physical-access",
+        "detail": "Each word is missing or mis-enciphered by one letter in the sole surviving manuscript (BnF Francais 7131, f. 256r), so each counts as a hole under the strict word count (86/91 = 94.5%, though 90/91 words are understood). A retained minute or second contemporary copy of Beaumont's dispatch would be needed to confirm the clear text without editorial brackets."
       }
     ],
     "texts": [
       {
         "doc": "fr7131-f256r-1603feb08",
         "label": "Christophe de Harlay, comte de Beaumont to Jacques Bongars, London, 8 February 1603 (BnF Francais 7131, f. 256r)",
-        "state": "read",
+        "state": "read in part",
         "language": "fr",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
@@ -214,8 +219,8 @@
         "translation": "translation.md",
         "cipher_markup": "⟦⟧",
         "cipher_words": 91,
-        "holes": 1,
-        "read_share": 0.989,
+        "holes": 5,
+        "read_share": 0.945,
         "floor_used": false,
         "summary": "Writing from London six weeks before Queen Elizabeth I's death, French ambassador Christophe de Harlay de Beaumont reports that the English fleet is being fitted out to cruise off the coasts of Spain continuously from March to November, which would force King Philip III into a major naval clash if he opposes it with an equal fleet. He dismisses rumors that Archduke Albert expects to persuade Philip III to make peace with Elizabeth ('sicut Sabini somniant quod volunt'), remarking that the Archduke's straitened affairs make him entertain groundless hopes, and adds in clear text that English operations in Ireland are prospering under Lord Mountjoy."
       }

@@ -3,7 +3,7 @@
 **Shelfmark:** Bibliothèque nationale de France, Département des Manuscrits, Français 7131, ff. 583r–583v (Gallica `ark:/12148/btv1b10509420g`, canvases 1176–1177).
 **Key witnesses:** Original contemporary key sheet in the same volume, BnF Français 7131, f. 245r (canvas 503; Cryptiana "Bongars collection" no. 17) and its cleaned contemporary copy on f. 247r (canvas 507; Cryptiana no. 18).
 **Dateline and signature (f. 583v):** *"De Nurenberg ce 15 de fevrier 1594 St. v. / Vostre tres obligé et obeissant serviteur, J. d. b."* (**Jacques de Bongars**, retained autograph draft/copy with two minor plain-French self-corrections: `vouloit` above crossed-out `devoit` on f. 583r L20 and `ra` above `porter` on f. 583v L7).
-**Result:** **Read** — **144 of 144 cipher words read (100.0%)**, with **141/144 exact verbatim (97.9%)**, **144/147 units exact (98.0%)**, 3 marked differences (1 declared key-sheet polyphony `60` = *le Roy* on f. 583r L11 plus 2 scribal slips: `cle[r]ge` on f. 583r L15 and `[et]` for `te` on f. 583r L37), **0 holes**, and **0 unmarked diffs** in `docs/_replay.py`. Strict image-only count excluding those 3 marked items is 141/144 (**97.9%**).
+**Result:** **Read** — **141 of 144 cipher words (97.9%, 3 holes)** on the strict count (144/147 units exact = **98.0%**, 0 unmarked diffs in `docs/_replay.py`). Three marked words count as holes: declared key-sheet polyphony `[le Roy]` (`60` on f. 583r L11) and two scribal slips (`cle[r]ge` on f. 583r L15 and `[et]` for `te` on f. 583r L37). *(Secondary note: all **144 of 144 words (100.0%) are understood** in context.)*
 
 ## How the cipher works
 
@@ -41,6 +41,7 @@ Writing in haste from Nuremberg before heading to Frankfurt, Henry IV's resident
 - **Contemporary key sheets:** BnF Français 7131, f. 245r (original) and f. 247r (cleaned copy) preserve the cipher table in contemporary ink.
 - **Satoshi Tomokiyo (*Cryptiana*, `bongars.htm`):** Catalogued ff. 245r and 247r as Bongars ciphers nos. 17 and 18, tied f. 583 (dated 15 February 1594) to no. 17, read two short snippets (*"ce quil tient de le..."* and *"deux cent mille flori..."*), and explicitly noted that he could not read the signature.
 - **Camille Desenclos and Marie-France Vial (2014):** Surveyed Bongars's diplomatic cipher archive in BnF Français 7125–7132.
+- **Léon Anquez, *Henri IV et l'Allemagne* (1887):** Uses BnF Français 7131; searched during review and neither this letter nor `beaumont1603` was found there.
 - **No earlier full reading was found; we welcome corrections if an earlier reading is known.**
 
 ## Verification and blind second-reader check
@@ -48,7 +49,7 @@ Writing in haste from Nuremberg before heading to Frankfurt, Henry IV's resident
 - **Blind second reader (`work/readers.tsv`):** A second agent transcribed all 37 enciphered manuscript lines (147 cipher tokens) across ff. 583r–583v blind on seven 1-bit PNG strips (`<= 33 KB` each) with no access to `ff. 245r/247r`, `key.tsv`, or any reading. It confirmed zero interlinear decipherment glosses, confirmed the Nuremberg dateline (*"De Nurenberg ce 15 de fevrier 1594 St. v."*) and monogram signature (`J. d. b.`), and achieved **136/147 (92.5%) unambiguous single-shape blind agreement** and **147/147 (100.0%) agreement within its explicit multi-shape candidate lists**. Two blind catches were adopted into the settled transcription:
   1. `583r-37`: `po ly cd gm` — Bongars transposed `ly` (*t*) and `cd` (*e*), writing `te` where `et` was meant between *Duc de Wirtenberg* and *Electeur Palatin*;
   2. `583v-01`: `21` (rather than `cq`) for *r* in `guerre` (`=53 21 =45`), matching `583r-18`.
-- **Mechanical replay (`docs/_replay.py bongars1594 --check`):** **141/144 cipher words exact verbatim (97.9%)**, **3 marked differences** (`[le Roy]` for key-sheet polyphonous `60`, scribal omission `cle[r]ge`, scribal transposition `[et]` for `te`), **0 holes**, **0 unmarked differences**; on units, **144/147 exact (98.0%)**.
+- **Mechanical replay (`docs/_replay.py bongars1594 --check`):** **141/144 cipher words exact verbatim (97.9%)**, **3 marked holes** (`[le Roy]` for key-sheet polyphonous `60`, scribal omission `cle[r]ge`, scribal transposition `[et]` for `te`), **0 unmarked differences**; on units, **144/147 exact (98.0%)**.
 - **Statistical validation:**
   - `control.py` (`fr-1600-letters`, order 4, N = 2,000 length-preserving permutations, scoring `60` uniformly at its primary value `di`): real `-2.2125` vs null mean `-2.5965` (sd `0.0748`, max `-2.3729`, **z = +5.13**, `0/2000` exceed).
   - `docs/_validate.py bongars1594` (`fr-1600-letters`, 147 tokens, 60 types, 2.45 tokens/type): real `-2.235` vs random keys `-2.591` (**z = +4.4**, p = 0.005); shuffled refit is **verdict: `underdetermined`** (z = -2.3) because 60 distinct sign types appear across only 147 tokens (2.45 tokens/type) with 15 multi-word nomenclator phrases, allowing a free refit to reassign long strings. The solution rests directly on the surviving contemporary key sheets ff. 245r and 247r together with the `z = +5.13` length-preserving permutation control.
@@ -62,4 +63,4 @@ Writing in haste from Nuremberg before heading to Frankfurt, Henry IV's resident
 
 ## Remaining gaps
 
-- **Recipient identity (unnamed on f. 583r–v):** Blocker: **`needs-physical-access`**. Folio 583r–v is Bongars's retained draft or copy with no address leaf; the recipient is addressed only as *"Monsieur"* and expected at Nancy or in Lorraine during the February 1594 negotiations with Duke Charles III of Lorraine. Every cipher word on ff. 583r–583v (144/144) is read.
+- Recipient identity (unnamed on f. 583r–v) - blocker: needs-physical-access; folio 583r–v is Bongars's retained draft or copy with no address leaf; the recipient is addressed only as *"Monsieur"* and expected at Nancy or in Lorraine during the February 1594 negotiations with Duke Charles III of Lorraine. On the strict count, 141 of 144 cipher words (97.9%) match verbatim with 3 marked holes (`[le Roy]`, `cle[r]ge`, `[et]`), and all 144 of 144 words are understood.

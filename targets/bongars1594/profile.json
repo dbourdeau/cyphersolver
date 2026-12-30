@@ -74,7 +74,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "Original contemporary key sheets preserved in the same volume (BnF Francais 7131, f. 245r and cleaned copy f. 247r). Satoshi Tomokiyo (Cryptiana, bongars.htm) catalogued them as nos. 17 and 18, tied f. 583 to no. 17, published two short snippets ('ce quil tient de le...', 'deux cent mille flori...'), and noted he could not read the signature. No earlier full reading of ff. 583r-583v was found after searching upstream targets/, open and closed PRs and issues, and published scholarship; we welcome corrections if an earlier reading is known.",
+      "where": "Original contemporary key sheets preserved in the same volume (BnF Francais 7131, f. 245r and cleaned copy f. 247r). Satoshi Tomokiyo (Cryptiana, bongars.htm) catalogued them as nos. 17 and 18, tied f. 583 to no. 17, published two short snippets ('ce quil tient de le...', 'deux cent mille flori...'), and noted he could not read the signature. Leon Anquez, Henri IV et l'Allemagne (1887), which draws on these volumes, was also checked and does not contain this letter. No earlier full reading of ff. 583r-583v was found after searching upstream targets/, open and closed PRs and issues, and published scholarship; we welcome corrections if an earlier reading is known.",
       "found": "before attempt",
       "used": true
     },
@@ -114,7 +114,7 @@
     {
       "date": "2026-12-30",
       "kind": "reading",
-      "what": "Andrew Beling, with AI agents: decoded all 44 cipher passages mechanically using key.tsv (144/144 cipher words read = 100.0%, 141/144 = 97.9% exact verbatim, 3 marked differences: key-sheet polyphony [le Roy] on 583r-11 and two scribal slips cle[r]ge on 583r-15 and [et] for te on 583r-37, 0 holes) and produced the full French reading and English translation.",
+      "what": "Andrew Beling, with AI agents: decoded all 44 cipher passages mechanically using key.tsv (strict count 141/144 = 97.9% exact verbatim, 3 holes: declared key-sheet polyphony [le Roy] on 583r-11 and two scribal slips cle[r]ge on 583r-15 and [et] for te on 583r-37; all 144/144 words understood) and produced the full French reading and English translation.",
       "result": "worked"
     },
     {
@@ -161,15 +161,15 @@
     "method": "read with known key",
     "method_basis": "The original contemporary key sheet (BnF Francais 7131, f. 245r, no. 17) and its cleaned copy (f. 247r, no. 18) survive in the same volume and were tied to f. 583 by Satoshi Tomokiyo on Cryptiana, who published two short snippets and could not read the signature. Every cipher sign on ff. 583r-583v is directly attested on ff. 245r and 247r.",
     "key_file": "key.tsv",
-    "key_evidence": "key.tsv (60 signs: 20 letter homophones, 25 CV syllables, 15 nomenclator entries) decodes all 147 cipher tokens across ff. 583r-583v with 144/147 units exact (98.0%), 141/144 words exact verbatim (97.9%), 3 marked items (declared key-sheet polyphony 60='le Roy' on 583r-11 plus two scribal slips cle[r]ge and [et] for te), 0 unmarked diffs, and 0 holes in docs/_replay.py. Permutation control (control.py, fr-1600-letters, n=2,000) scores real -2.2125 vs null mean -2.5965 (sd 0.0748, max -2.3729, z = +5.13, 0/2000 exceed).",
+    "key_evidence": "key.tsv (60 signs: 20 letter homophones, 25 CV syllables, 15 nomenclator entries) decodes all 147 cipher tokens across ff. 583r-583v with 144/147 units exact (98.0%), 141/144 words exact verbatim (97.9%), 3 marked holes (declared key-sheet polyphony 60=[le Roy] on 583r-11 plus two scribal slips cle[r]ge and [et] for te), and 0 unmarked diffs in docs/_replay.py. Permutation control (control.py, fr-1600-letters, n=2,000) scores real -2.2125 vs null mean -2.5965 (sd 0.0748, max -2.3729, z = +5.13, 0/2000 exceed).",
     "contribution": [
       "transcription",
       "sender or date identified"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.979,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "docs/_replay.py bongars1594: 144 of 144 cipher words read (100.0%; 141/144 = 97.9% exact verbatim, 0 holes, 0 unmarked diffs; 3 marked items: key-sheet polyphony 60=[le Roy] on 583r-11, scribal omission cle[r]ge on 583r-15, and scribal transposition [et] for te on 583r-37). Strict image-only count excluding the 2 scribal slips and 1 polyphonous sign is 141/144 (97.9%); on units, 144/147 exact (98.0%).",
+    "fraction_read_source": "docs/_replay.py bongars1594: strict count 141 of 144 cipher words exact verbatim (97.9%, 3 holes: key-sheet polyphony 60=[le Roy] on 583r-11, scribal omission cle[r]ge on 583r-15, and scribal transposition [et] for te on 583r-37; 144/147 units exact = 98.0%, 0 unmarked diffs). All 144 of 144 cipher words (100.0%) are understood in context.",
     "verification": [
       "key confirms",
       "historical consistency",
@@ -217,8 +217,8 @@
         "translation": "translation.md",
         "cipher_markup": "⟦⟧",
         "cipher_words": 144,
-        "holes": 0,
-        "read_share": 1.0,
+        "holes": 3,
+        "read_share": 0.979,
         "floor_used": false,
         "summary": "Writing from Nuremberg on 15 February 1594 Old Style during the Strasbourg Bishops' War, Jacques Bongars reports that Waldenfels has returned from the Elector of Brandenburg, who opposes war but is willing to contribute money for Henry IV if Duke Charles III of Lorraine can be persuaded to relinquish his holdings in the Bishopric of Strasbourg to the Protestant Administrator (Johann Georg of Brandenburg). The Margrave of Ansbach offers 200,000 florins and promises an equal sum from the Elector Palatine, the Duke of Wurttemberg, Baden-Durlach, and Strasbourg (400,000 florins over two years), which Bongars judges far too small for the King or to compensate Cardinal Charles of Lorraine without Papal, Imperial, and local clerical consent. Ansbach plans a meeting of the Protestant princes and asks Bongars to travel to Strasbourg in two weeks to meet the Count of Mansfeld, while urging the recipient (expected at Nancy) to sound out the Duke of Lorraine."
       }
