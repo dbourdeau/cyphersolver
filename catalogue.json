@@ -11928,7 +11928,7 @@
     "verdict": "open"
    },
    "repository": "an",
-   "outcome": "attempted, open: decoded, not read; 1,302 of 1,629 cipher words sure (79.9%), 1,554 with probable (95.4%), with a merged key (Brice Dudout, PR #2927; targets/valliere1767)",
+   "outcome": "read in part: 1,439 of 1,627 cipher words (88.4%, strict recount of 30 Dec 2026) with the Algiers consular code (Brice Dudout, PR #2927; Joshua Farrow, issue #5523; key by Andrew Beling and Craig Vander Galien; targets/valliere1767). Workable gaps left.",
    "known": "Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions), recounted after review (PR #2927, 21 Dec 2026), the letter reads 1,302 of 1,629 cipher words sure (79.9%), 252 probable, 33 restored, 36 unresolved, 5 still illegible (Q) and the four-digit sum 2529 unresolved; no person has read it as sentences. Transcription, key and word table in targets/valliere1767. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.",
    "open": "36 unresolved words (codes absent from both keys); 5 Q words and the group 2529 (illegible / no key value); 252 probable words; f. 136r (enciphered état des donatives secrètes) and f. 137r (its plaintext) of the same bundle not used; no print search; no person has read it as sentences.",
    "as_of": "2026-12-21"
@@ -20202,7 +20202,7 @@
    "shelfmark": "AGS, EST,LEG,1402-1420: EST,LEG,1402,259; EST,LEG,1410,134; EST,LEG,1410,138; EST,LEG,1414,101; EST,LEG,1415,43; EST,LEG,1415,44; EST,LEG,1415,58; EST,LEG,1415,59; EST,LEG,1415,61; EST,LEG,1415,62; EST,LEG,1415,65; EST,LEG,1415,77; EST,LEG,1415,83; EST,LEG,1415,87; EST,LEG,1415,113; EST,LEG,1416,183; EST,LEG,1416,190; EST,LEG,1416,191; EST,LEG,1416,218; EST,LEG,1416,219; EST,LEG,1416,220; EST,LEG,1416,221; EST,LEG,1416,225; EST,LEG,1418,46; EST,LEG,1418,77; EST,LEG,1418,79; EST,LEG,1418,80; EST,LEG,1418,83; EST,LEG,1418,145; EST,LEG,1420,213",
    "folio_note": "30 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593). Update 24 Dec 2026 (Brice Dudout, PR #3477, targets/sfondrato1582): four of the 30 items, EST,LEG,1416,218 to 221, are worked with known keys and are at 59 to 76% of their words, in progress; the other 26 stay open. 30 Dec 2026: EST,LEG,1416,225 (Farnese to Philip II, 7 June 1580) read with Cp.30 (targets/farnese1580, issue #5445, 860 of 898 words); EST,LEG,1402,259 (Doria, 3 January 1572) read in part (targets/doria1572, issue #5458). Cp.30 is the first key to try on the items of about 1577 to 1583. The other items stay open.",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"/\"en cifra\"; EST,LEG,1410,134 also \"no descifrada\"). PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos or Sfondrato; Olivares's 1592-93 cipher is cited in targets/sessa1593). Update 24 Dec 2026 (Brice Dudout, PR #3477, targets/sfondrato1582): four of the 30 items, EST,LEG,1416,218 to 221, are worked with known keys and are at 59 to 76% of their words, in progress; the other 26 stay open. 30 Dec 2026: EST,LEG,1416,225 (Farnese to Philip II, 7 June 1580) read with Cp.30 (targets/farnese1580, issue #5445, 860 of 898 words); EST,LEG,1402,259 (Doria, 3 January 1572) read in part (targets/doria1572, issue #5458). Cp.30 is the first key to try on the items of about 1577 to 1583. The other items stay open. 30 Dec 2026: EST,LEG,1414,101 (Sfondrato and Padilla, August 1581) read with the Genoa table of 1577 (targets/idiaquez1577/sfondrato1581, issue #5492, 906 of 947 words). The other items stay open. 30 Dec 2026: EST,LEG,1418,77 (Doria to Philip II, 21 December 1585) read with the key of sfondrati1583 (targets/sfondrati1583/doria1585, issue #5498). The other items stay open.",
    "why": "Admiral Doria's galley and Mediterranean reports and Sfondrato's Milanese letters in cipher; a different set of cipher users from the ambassadors.",
    "importance": 3,
    "solvability": 3,
@@ -23490,9 +23490,9 @@
    "source": "Huntington Library sweep",
    "prior_art": "open (checked 28 Oct 2026: catalogue, DS9605, web search; no reading)",
    "outcome": "read in part, open avenues",
-   "known": "Vowels are the scribe’s numerals (Brice Dudout, 9 Dec 2026; 4 = i and a second a, Joshua Farrow, 26 Dec 2026). 20 of 24 cipher words read (targets/hm64, hm64.html).",
-   "open": "f. 143r; swewenge, maris and swiv(i)ng probable; a second sweep of the volume for the looped 4.",
-   "as_of": "2026-12-26",
+   "known": "Vowels are the scribe’s numerals (Brice Dudout, 9 Dec 2026; 4 = i and a second a, Joshua Farrow, 26 Dec 2026). 23 of 27 cipher words read (targets/hm64, hm64.html); second look through the book, issue #5497, 30 Dec 2026.",
+   "open": "f. 143r; swewenge, maris and swiv(i)ng probable.",
+   "as_of": "2026-12-30",
    "ark": "",
    "scored": "sweep",
    "access": "online",
@@ -42646,8 +42646,8 @@
    },
    "repository": "cehm",
    "outcome": "attempted, open",
-   "known": "Read: CMXV.15.1420.3-6 and 15.1430.3-3 with the Hernández key card (targets/hernandez1911, written up; class read, 14 of 14 cipher words; 1430.3-3 also carries a pencil decipherment of the time). Read in part: 18.1770.2-4 with the signer's key card (targets/mexico1911, written up; 59 of 65 letters, 90.8%); 15.1432.1-4 and 16.1561.7-13 with the Clave G.A. card (targets/mccarty1911, written up; 39 of 41 words, 95.1%), with 17.1695.1-2 read from the decipherment of the time and 1695.2-2 decoded, not read; 16.1551.3-4, 16.1561.3-13, 16.1561.5-13 and 16.1569.3-10 with a turning grille (targets/nuevaclave1911, written up; 64 of 77 words sure, 83%); 18.1777.1-6 (targets/duron1911, written up; 15 of 19 words, 78.9%, key not validated); 31.3092.3-6, 33.3231.2-2 and 34.3344.1 (targets/villa1914, written up 25 Dec 2026; read in part, 28 of 32 cipher words: 17 of 18, 4 of 4 and 7 of 10; key by Ashton Allen, issue #845, full 3 x 10 grid and the telegram of 16 May 1914 by Seth McIntyre, issue #2813; the four open words are slips on the forms). 35.3464.1 (2 Aug 1914, Consul Hernández's relay of Villa's offer to President Carbajal, a word code in alphabetical order): read in part by Seth McIntyre (issue #2813, targets/carbajal1914, status in progress, no page): 24 of 46 code words sure, 18 doubtful, 4 without a value; the transcription agrees with the CEHM image. In targets/duron1911/siblings, not filed as targets: 15.1420.5-6 read in part with the Hernández card (10 of 19 words); 15.1420.6-6, 15.1432.3-4 and 15.1447.1-3 decoded, not read. 16.1561.4-13 was deciphered at the time and 16.1561.10-13 is clear text (typed in CMXV.18.1795.1, entry 66). 17.1648.2-3: 5 of 7 cipher words deciphered (targets/gabriel1911, issue #5200, 29 Dec 2026).",
-   "open": "14.1354.1 (44 groups): attempted, not read (targets/duron1911/siblings/luque1354). 18.1770.1-4 (numeric code groups): not read. 15.1420.6-6, 15.1432.3-4, 15.1447.1-3 and 17.1695.2-2: decoded, not read. 16.1561.12-13 (listed by the CEHM as partly read): three words and \"armisticio\" decoded with the Clave G.A. card from the groups Craig Vander Galien gives (issue #2215; the sender's version, Vazquez Gomez, Memorias politicas, part I, ch. XI; targets/mccarty1911, not counted); the rest of the wire not worked here. 1914: 35.3464.1 (targets/carbajal1914, in progress): 24 of 46 code words sure, 18 doubtful, 4 without a value (custodia, sobreverterse, contender, durable); cerodos = civil reads badly in two places, and ciudadano keeps the alphabetical order and is untried; the plain original that the secret-service report 35.3468.1 says was attached is to be looked for in legajo 35. 35.3433.1-2 is done, in another key (targets/dieguez1914). The unread words of the read-in-part telegrams above. The CEHM images are online; no outside blocker is recorded for these.",
+   "known": "Read: CMXV.15.1420.3-6 and 15.1430.3-3 with the Hernández key card (targets/hernandez1911, written up; class read, 14 of 14 cipher words; 1430.3-3 also carries a pencil decipherment of the time). Read in part: 18.1770.2-4 with the signer's key card (targets/mexico1911, written up; 59 of 65 letters, 90.8%); 15.1432.1-4 and 16.1561.7-13 with the Clave G.A. card (targets/mccarty1911, written up; 39 of 41 words, 95.1%), with 17.1695.1-2 read from the decipherment of the time and 1695.2-2 decoded, not read; 16.1551.3-4, 16.1561.3-13, 16.1561.5-13 and 16.1569.3-10 with a turning grille (targets/nuevaclave1911, written up; 64 of 77 words sure, 83%); 18.1777.1-6 (targets/duron1911, written up; 15 of 19 words, 78.9%, key not validated); 31.3092.3-6, 33.3231.2-2 and 34.3344.1 (targets/villa1914, written up 25 Dec 2026; read in part, 28 of 32 cipher words: 17 of 18, 4 of 4 and 7 of 10; key by Ashton Allen, issue #845, full 3 x 10 grid and the telegram of 16 May 1914 by Seth McIntyre, issue #2813; the four open words are slips on the forms). 35.3464.1 (2 Aug 1914, Consul Hernández's relay of Villa's offer to President Carbajal, a word code in alphabetical order): read in part by Seth McIntyre (issues #2813 and #5496, targets/carbajal1914, status in progress, no page): 32 of 40 code words sure, 8 with a probable value; four sister telegrams of July 1914 (35.3436.1 image 4, 35.3454.1 image 3) copied, not read; the transcription agrees with the CEHM image. In targets/duron1911/siblings, not filed as targets: 15.1420.5-6 read in part with the Hernández card (10 of 19 words); 15.1420.6-6, 15.1432.3-4 and 15.1447.1-3 decoded, not read. 16.1561.4-13 was deciphered at the time and 16.1561.10-13 is clear text (typed in CMXV.18.1795.1, entry 66). 17.1648.2-3: 5 of 7 cipher words deciphered (targets/gabriel1911, issue #5200, 29 Dec 2026).",
+   "open": "14.1354.1 (44 groups): attempted, not read (targets/duron1911/siblings/luque1354). 18.1770.1-4 (numeric code groups): not read. 15.1420.6-6, 15.1432.3-4, 15.1447.1-3 and 17.1695.2-2: decoded, not read. 16.1561.12-13 (listed by the CEHM as partly read): three words and \"armisticio\" decoded with the Clave G.A. card from the groups Craig Vander Galien gives (issue #2215; the sender's version, Vazquez Gomez, Memorias politicas, part I, ch. XI; targets/mccarty1911, not counted); the rest of the wire not worked here. 1914: 35.3464.1 (targets/carbajal1914, in progress): 32 of 40 code words sure, 8 with a probable value (issue #5496); four sister telegrams in the same code are not read; the dictionary behind the code is not known; the plain original that the secret-service report 35.3468.1 says was attached is to be looked for in legajo 35. 35.3433.1-2 is done, in another key (targets/dieguez1914). The unread words of the read-in-part telegrams above. The CEHM images are online; no outside blocker is recorded for these.",
    "as_of": "2026-12-20"
   },
   {
@@ -60244,7 +60244,7 @@
     "note": "Corrected 11 Nov 2026 (cloud sweep us_uk_leftovers): images are online and were viewed; fields corrected. The earlier block called BL Add MS 28418 \"a different person's correspondence\": it is the same Paolo Sfondrati (ambassador at Turin), his letters to Philip II with decipherings, so it is a source for the cipher. DECODE R9318 is a \"Duca di Terranova\" key (Munich). Searches and prior_art as in this sweep's MSS 518 row."
    },
    "repository": "byu",
-   "outcome": "attempted, open",
+   "outcome": "attempted, open: read in part (targets/sfondrati1583). Items 12, 13, 14, 18, 25 and 26 filed 30 Dec 2026 (Craig Vander Galien, issue #5493, 1,234 of 1,519 words). Field open: items 7, 9 and 15 of MSS 771; the open code words.",
    "open": "File the transcriptions and readings for items 9, 12 and 14. File the Item 25 test artifacts and prepare a reading. Transcribe and read items 7, 13 and 18 and the remaining cipher in item 26."
   },
   {
@@ -63141,7 +63141,8 @@
      }
     ]
    },
-   "repository": "agi"
+   "repository": "agi",
+   "outcome": "read in part (targets/sosa1554): letters 2-5 3,913 of 4,056 cipher words (WAINUT's key corrected by Carlos Ortega, issue #5486, 30 Dec 2026); letter 1 decoded, not read, its text known from Panama 29"
   },
   {
    "id": 2205,
@@ -68438,7 +68439,8 @@
     "duplicates": "known.py on the filza, 'Farnese 1547' and 'Della Casa': no catalogue entry, target or other lead for c. 78; vatican5 and farnese1541 are the 1541-42 papal ciphers; Comelli's August 1547 letters are Farnese-Della Casa originals in BAV/ASPr, not this copy.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "outcome": "read in part (targets/farnese1547/c78r_r6047): 347 of 364 cipher words with DECODE R6047 (Yassin En Naimi, issue #5507, 30 Dec 2026). Field open: about 100 look-alike figures to settle on the image without the key; 17 words."
   },
   {
    "id": 2343,
@@ -68640,7 +68642,8 @@
     "duplicates": "known.py on 'Griffoli', 'Mediceo del Principato 451', '443, c. 315': only this lead and its sweep files; no DECODE, catalogue or target duplicate.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "outcome": "read in part (targets/griffoli1555): 362 of 405 cipher words; 443 c. 315 read, 451 c. 25 in part, with DECODE R6094 (Yassin En Naimi, issue #5508, 30 Dec 2026) after WAINUT's rebuilt key"
   },
   {
    "id": 2353,
@@ -69975,8 +69978,8 @@
   {
    "id": 2388,
    "counted": true,
-   "year": 1512,
-   "date": "7 Mar 1512 and 6 Jun 1513 (inventory: 1512 mar. 7, n. 130; 1513 giu. 5-6, nn. 139-140)",
+   "year": 1513,
+   "date": "7 Mar 1513 (1512 in the Florentine style of the inventory) and 6 Jun 1513 (inventory: 1512 mar. 7, n. 130; 1513 giu. 5-6, nn. 139-140)",
    "title": "Antonio Maria Bonanni of San Gimignano, Piacenza, 1512-13: two letters to ser Giovanni da Poppi with cipher runs (letters and digits with superscript index figures), bare",
    "correspondents": "Antonio Maria Bonanni (Bonannius geminianensis), Piacenza -> ser Giovanni da Poppi, Medici secretary",
    "place": "Piacenza",
@@ -70065,7 +70068,12 @@
     "duplicates": "known.py on \"docs. 130\", \"Bonanni\", \"Giovanni da Poppi\": no catalogue entry, other lead or target with these letters.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "outcome": "attempted, open: read in part (targets/bonanni1513)",
+   "writeup": "bonanni1513.html",
+   "known": "Key recovered from the ciphertext by Craig Vander Galien (PR #5506, 30 Dec 2026): raised figures 1-5 = a, e, i, o, u over consonant signs, single letter signs, four word signs. 50 of 62 cipher words (doc. 130: 29 of 35; doc. 140: 21 of 27). Doc. 130 is of 7 March 1513 in modern style; doc. 139 (5 June 1513) is all in clear.",
+   "open": "Ten signs that occur once, the pair nu-re in doc. 130, two slips in doc. 140: blocker, no key sheet, duplicate or further cipher letter of Bonanni in this archive.",
+   "as_of": "2026-12-31"
   },
   {
    "id": 2389,
@@ -75957,7 +75965,7 @@
    "shelfmark": "Gelders Archief (Arnhem), 0525 Huis Rosendael, inv. nr. 577",
    "folio_note": "2 pieces; amount of cipher not stated",
    "cls": "C",
-   "status": "Inventory: \"Van L. de Marteville te Stockholm, 1752. 2 stukken. N.B. Gedeeltelijk in geheimschrift.\" Not digitised (no scans in the viewer, 11 Nov 2026). Not on DECODE.",
+   "status": "Inventory: \"Van L. de Marteville te Stockholm, 1752. 2 stukken. N.B. Gedeeltelijk in geheimschrift.\" Not digitised (no scans in the viewer, 11 Nov 2026). Not on DECODE. 30 Dec 2026: a letter of Marteville of 1754 was deciphered with the code volume it was written in (targets/marteville1754, issue #5524); the same volume may serve here, not tested.",
    "why": "Letters of the Republic's envoy in Stockholm in his first year there, to the Torck family of Rosendael.",
    "importance": 2,
    "solvability": 2,
@@ -79678,7 +79686,8 @@
     "verdict": "open",
     "key_in_volume": "None found: the unit has no key leaf among the 22 leaves viewed (D.12 images 5-7 and D.11 images 5-7 were not opened)."
    },
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "outcome": "read in part (targets/pena1685): 319 of 337 cipher words, key recovered from the signs; contributed by Carlos Ortega, issue #5515, 30 Dec 2026"
   },
   {
    "id": 2708,
@@ -238284,7 +238293,7 @@
    "region": "Germany",
    "period": "1901-1950",
    "shelfmark": "German Army message collection, 1941 traffic, Spruch Nr. 53 incoming, RXPSB",
-   "folio_note": "The original and challenge header give 114 letters including the Kenngruppe. The December status pages differ in their legacy figure. Some pencil groups are damaged or incomplete. The form records reception at 11:26 and header time 10:20. Bryce Adams (issue #5215, 30 Dec 2026; not checked by us) reads the third letter of group 16 as d (XHDRQ, not XHXRQ), counts 107 body boxes with two dots against the 114 of the header, and finds no German in his searches with the published 1941 keys, a bombe and blind sweeps; see research/enigma_attempts_2026-12/.",
+   "folio_note": "The original and challenge header give 114 letters including the Kenngruppe. The December status pages differ in their legacy figure. Some pencil groups are damaged or incomplete. The form records reception at 11:26 and header time 10:20. Bryce Adams (issue #5215, 30 Dec 2026; searches not repeated by us) reads the third letter of group 16 as d (XHDRQ, not XHXRQ; on the scan it looks to us like an x), counts 107 body boxes with two dots against the 114 of the header (so do we), and finds no German in his searches with the published 1941 keys, a bombe and blind sweeps; see research/enigma_attempts_2026-12/.",
    "cls": "A",
    "status": "Original scan visually verified. Published status and targeted searches found no exact decipherment.",
    "why": "An original radio form preserves a distinct wartime cipher payload from the Eastern Front.",
@@ -293779,7 +293788,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "amae"
+   "repository": "amae",
+   "outcome": "read in part (targets/sartine1775): 365 of 526 cipher words together with 7110 (12 Dec 2026; Andrew Beling, Craig Vander Galien); f. 75r is faded. Second transcription by Joshua Farrow (issue #5518)."
   },
   {
    "id": 7110,
@@ -293852,7 +293862,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "amae"
+   "repository": "amae",
+   "outcome": "read in part (targets/sartine1775): one word open (bruit, 190). Signed Massiac, not Massias. Andrew Beling; 565 = sçavoir from Joshua Farrow (issue #5519)."
   },
   {
    "id": 7111,
@@ -293929,7 +293940,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "amae"
+   "repository": "amae",
+   "outcome": "read in part (targets/sartine1775): 1,761 of 1,828 cipher words (96.3%, strict count of 30 Dec 2026); Andrew Beling, Craig Vander Galien and Brice Dudout, values added by Joshua Farrow (issues #5517, #5523). Some figures to look at again on the scan."
   },
   {
    "id": 7127,
@@ -401544,7 +401556,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 25 June 1863, Alice Clay no. 1335",
-   "folio_note": "Clay’s 1881 edition, no. 1335. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1863-JUN25-001.txt lines 1–2 (0.97). Numbers in parentheses measure digit similarity across the notice. No original image inspected.",
+   "folio_note": "Clay’s 1881 edition, no. 1335. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1863-JUN25-001.txt lines 1–2 (0.97). Numbers in parentheses measure digit similarity across the notice. No original image inspected. On the print (Newspapers.com, image 32822706), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): the second group is 8321, not 8391. Clay has 8391. An AI reading; not compared with the image by the project.",
    "cls": "B",
    "status": "Numerical personal notice under Pollaky’s name. The opening pair is 507 and 8391 in Clay. The newspaper OCR gives 8321 for the second group. The printed transcription contains no reading of the numerical passage. No reproducible reading of Clay no. 1335 identified in date and text searches, Schmeh’s discussion of the family, or the checked HistoCrypt and Cryptologia metadata.",
    "why": "One advertisement across both sources. The date and opening digit sequence 5078391907132 distinguish this from the February 1871 Telegram notice in case 6174. No other selected message matches the numerical sequence.",
@@ -401720,7 +401732,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 10 June 1864, Alice Clay no. 1383",
-   "folio_note": "Clay’s 1881 edition, no. 1383. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1864-JUN10-001.txt lines 8–10 (0.93). Numbers in parentheses measure digit similarity across the notice. No original image inspected.",
+   "folio_note": "Clay’s 1881 edition, no. 1383. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1864-JUN10-001.txt lines 8–10 (0.93). Numbers in parentheses measure digit similarity across the notice. No original image inspected. On the print (Newspapers.com, image 32832170), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): 124.05.39.0.70, so 05 is right. Clay has 05 as well. An AI reading; not compared with the image by the project.",
    "cls": "B",
    "status": "Numerical personal notice under Pollaky’s name. The series starts with 78 and 543 and contains short letter strings amid the numbers. Clay and OCR differ around 05. The printed transcription contains no reading of the numerical passage. No reproducible reading of Clay no. 1383 identified in date and text searches, Schmeh’s discussion of the family, or the checked HistoCrypt and Cryptologia metadata.",
    "why": "One advertisement across both sources. The date and opening digit sequence 7854301240539 distinguish this from the February 1871 Telegram notice in case 6174. No other selected message matches the numerical sequence.",
@@ -402164,7 +402176,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 24 May 1865, Alice Clay no. 1466",
-   "folio_note": "Clay’s 1881 edition, no. 1466. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1865-MAY24-001.txt lines 7–9 (0.98). Numbers in parentheses measure digit similarity across the notice. No original image inspected.",
+   "folio_note": "Clay’s 1881 edition, no. 1466. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1865-MAY24-001.txt lines 7–9 (0.98). Numbers in parentheses measure digit similarity across the notice. No original image inspected. On the print (Newspapers.com, image 32802787), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): the heading is S. F. and the group is 9865. Clay agrees. An AI reading; not compared with the image by the project.",
    "cls": "B",
    "status": "Numerical personal notice under Pollaky’s name. The run begins 5634. The southward travel notice is in clear. OCR gives F. F. and differs at 9865. Check the marks near 005 against Schmeh’s variant. The printed transcription contains no reading of the numerical passage. No reproducible reading of Clay no. 1466 identified in date and text searches, Schmeh’s discussion of the family, or the checked HistoCrypt and Cryptologia metadata.",
    "why": "One advertisement across both sources. The date and opening digit sequence 5634347056357 distinguish this from the February 1871 Telegram notice in case 6174. No other selected message matches the numerical sequence.",
@@ -402608,7 +402620,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 8 August 1867, Alice Clay no. 1611",
-   "folio_note": "Clay’s 1881 edition, no. 1611. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1867-AUG08-001.txt lines 5–11 (0.82). Numbers in parentheses measure digit similarity across the notice. No original image inspected.",
+   "folio_note": "Clay’s 1881 edition, no. 1611. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1867-AUG08-001.txt lines 5–11 (0.82). Numbers in parentheses measure digit similarity across the notice. No original image inspected. On the print (Newspapers.com, image 33019320), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): 33. 37. 39. 11. 1. 6, 11, 24 stands after 124, and 12, 10, 14. 6. 7. 23. before the signature. Clay has both runs. An AI reading; not compared with the image by the project.",
    "cls": "B",
    "status": "Numerical personal notice under Pollaky’s name. The sequence contains English words about following and tracking. Several groups near the end differ in OCR. Use the printed transcription as the starting witness. The printed transcription contains no reading of the numerical passage. No reproducible reading of Clay no. 1611 identified in date and text searches, Schmeh’s discussion of the family, or the checked HistoCrypt and Cryptologia metadata.",
    "why": "One advertisement across both sources. The date and opening digit sequence 7361861700492 distinguish this from the February 1871 Telegram notice in case 6174. No other selected message matches the numerical sequence.",
@@ -402960,7 +402972,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 23 May 1870, Alice Clay no. 1741",
-   "folio_note": "Clay’s 1881 edition, no. 1741. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1870-MAY23-001.txt lines 3–4 (0.92). Numbers in parentheses measure digit similarity across the notice. No original image inspected.",
+   "folio_note": "Clay’s 1881 edition, no. 1741. Compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1870-MAY23-001.txt lines 3–4 (0.92). Numbers in parentheses measure digit similarity across the notice. No original image inspected. On the print (Newspapers.com, image 33079595), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): the second line opens with 4561. Clay has 4561 as well. An AI reading; not compared with the image by the project.",
    "cls": "B",
    "status": "Numerical personal notice under Pollaky’s name. Two runs of digits flank a French phrase. The heading is less clear in the OCR than in Clay. The printed transcription contains no reading of the numerical passage. No reproducible reading of Clay no. 1741 identified in date and text searches, Schmeh’s discussion of the family, or the checked HistoCrypt and Cryptologia metadata.",
    "why": "One advertisement across both sources. The date and opening digit sequence 1573456718621 distinguish this from the February 1871 Telegram notice in case 6174. No other selected message matches the numerical sequence.",
@@ -403048,7 +403060,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 19 January 1871, 1871-JAN19 personal notices",
-   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1871-JAN19-001.txt, lines 5–6. Only OCR inspected. Verify digits, spacing and punctuation against the original issue.",
+   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1871-JAN19-001.txt, lines 5–6. Only OCR inspected. Verify digits, spacing and punctuation against the original issue. On the print (Newspapers.com, image 33080334), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): 189, not 185; the sign after 1971 is a question mark in brackets, not (0). An AI reading; not compared with the image by the project.",
    "cls": "C",
    "status": "Inspected the OCR transcription signed Pollaky. The numerical sequence follows an abbreviated heading. A plain word appears before the final 4389. No decipherment is printed in the inspected lines. No reproducible reading found for 19 January 1871 in date and text searches or checked HistoCrypt and Cryptologia metadata.",
    "why": "The Second Meeting text of 23 January shares the abbreviation but has different groups. The initials in both notices need image confirmation.",
@@ -403224,7 +403236,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 18 March 1871, 1871-MAR18 personal notices",
-   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1871-MAR18-001.txt, lines 10–12. Only OCR inspected. Verify digits, spacing and punctuation against the original issue.",
+   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1871-MAR18-001.txt, lines 10–12. Only OCR inspected. Verify digits, spacing and punctuation against the original issue. On the print (Newspapers.com, image 33079997), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): 149360, not 140360. An AI reading; not compared with the image by the project.",
    "cls": "C",
    "status": "Inspected the OCR transcription signed Pollaky. Two lines of figures beginning 166 and 472 precede a warning about an operation. OCR may run adjacent groups together. No decipherment is printed in the inspected lines. No reproducible reading found for 18 March 1871 in date and text searches or checked HistoCrypt and Cryptologia metadata.",
    "why": "Case 6174 is the 20 February Telegram beginning 56 and 717. The two notices have different texts and endings.",
@@ -403312,7 +403324,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 14 April 1871, 1871-APR14 personal notices",
-   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1871-APR14-001.txt, lines 12–14. Only OCR inspected. Verify digits, spacing and punctuation against the original issue.",
+   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1871-APR14-001.txt, lines 12–14. Only OCR inspected. Verify digits, spacing and punctuation against the original issue. On the print (Newspapers.com, image 33083143), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): the heading is S. S., not W. S.; the groups are 6390 and 3611, not 6300 and 3311; the mark after 36518 is a hyphen at the end of the line. An AI reading; not compared with the image by the project.",
    "cls": "C",
    "status": "Inspected the OCR transcription signed Pollaky. The W.S. heading and a mention of a carrier pigeon precede three lines containing digits. Verify the letter-like mark after 36518. No decipherment is printed in the inspected lines. No reproducible reading found for 14 April 1871 in date and text searches or checked HistoCrypt and Cryptologia metadata.",
    "why": "Distinct from the March Telegram by heading and sequence. The notice gives no proof of its actual means of delivery.",
@@ -403400,7 +403412,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 2, 5 and 7 February 1872, 1872-FEB02 personal notices",
-   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1872-FEB02-001.txt, lines 6–8 and Newspapers/0FFO-1872-FEB05-001.txt, lines 1–3 and Newspapers/0FFO-1872-FEB07-001.txt, lines 3–6. Only OCR inspected. Verify digits, spacing and punctuation against the original issue.",
+   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1872-FEB02-001.txt, lines 6–8 and Newspapers/0FFO-1872-FEB05-001.txt, lines 1–3 and Newspapers/0FFO-1872-FEB07-001.txt, lines 3–6. Only OCR inspected. Verify digits, spacing and punctuation against the original issue. On the print (Newspapers.com, image 33088558), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): on 5 February the group after 9437 looks like 620 (first figure worn), and 07134 is right. An AI reading; not compared with the image by the project.",
    "cls": "C",
    "status": "Inspected the OCR transcription signed Pollaky. Each printing opens with 7180 and 12. The group after 9437 appears as 620, 520 or a gap. The third OCR gives 07184 where the other two give 07134. No decipherment is printed in the inspected lines. No reproducible reading found for 2, 5 and 7 February 1872 in date and text searches or checked HistoCrypt and Cryptologia metadata.",
    "why": "One message across three issues. The January fragment opens differently. The reward notices in February and March do not reproduce or align with these groups.",
@@ -403488,7 +403500,7 @@
    "region": "England",
    "period": "1801-1900",
    "shelfmark": "The Times (London), 15 and 18 March 1872, 1872-MAR15 personal notices",
-   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1872-MAR15-001.txt, lines 6–7 and Newspapers/0FFO-1872-MAR18-001.txt, lines 8–9. Only OCR inspected. Verify digits, spacing and punctuation against the original issue.",
+   "folio_note": "Ciphers of The Times, Newspapers/0FFO-1872-MAR15-001.txt, lines 6–7 and Newspapers/0FFO-1872-MAR18-001.txt, lines 8–9. Only OCR inspected. Verify digits, spacing and punctuation against the original issue. On the print (Newspapers.com, image 33087715), as read by Tarruck Wheeler with Claude (issue #5477, 30 Dec 2026): on 18 March the heading is HIEROGLYPHICS. An AI reading; not compared with the image by the project.",
    "cls": "C",
    "status": "Inspected the OCR transcription signed Pollaky. Both witnesses give eight groups beginning 293 and 56734 with the same break after 6189. A Nimes dateline and Pollaky signature follow. Verify the initial letter of the heading. No decipherment is printed in the inspected lines. No reproducible reading found for 15 and 18 March 1872 in date and text searches or checked HistoCrypt and Cryptologia metadata.",
    "why": "The two OCR texts differ in punctuation but reproduce the same numerical sequence. Count once and keep separate from the February telegram.",
@@ -530526,7 +530538,7 @@
    "solvability": 3,
    "difficulty": 4,
    "status": "No decipherment in the notebook or found elsewhere in the folder.",
-   "known": "Images 24-32, 39-40, 44, 48-56 and 58-63 (27 images) deciphered in part by Jacob Houtrouw, issue #3611, targets/psrnotebook1907: a book cipher (line and letter) on pages of the Znanie miscellany, book XIII (St Petersburg, 1906), identified by João Costa in issue #3871; the key pages were first rebuilt from the cipher alone; 440 of 597 enciphered words (73.7%), lists of army officers and addresses by town. The two books of 11853 do not fit.",
+   "known": "Images 24-32, 39-40, 44, 48-56 and 58-63 (27 images) deciphered in part by Jacob Houtrouw, issue #3611, targets/psrnotebook1907: a book cipher (line and letter) on pages of the Znanie miscellany, book XIII (St Petersburg, 1906), identified by João Costa in issue #3871; the key pages were first rebuilt from the cipher alone; 443 of 598 enciphered words (74.1%), lists of army officers and addresses by town. The two books of 11853 do not fit.",
    "open": "Images 21-23, 33-38, 41-43, 45-47, 57 and 64-87, which use other key pages. João Costa reports readings of images 23, 35, 45, 47, 65, 70, 75, 80, 85 and 87 (issue #3871); the files are awaited. Jacob Houtrouw is working on the notebook as well (issue #3576).",
    "why": "A whole notebook in fraction cipher from the party's clandestine work, by far the longest cipher text in the folder.",
    "score_note": "Large volume and a few clear words; the headings \"+1\" suggest a shifted key (untested).",
@@ -575801,7 +575813,8 @@
     "key_held": "Key recovered here from the ciphertext and its clear words, 23 Dec 2026; no earlier reading is known to us. Draft reading, not written up: “conducta de … muy sospechosa también”, “apoderarse”, “ha sucedido lo mismo”. Several words are uncertain."
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: decoded, not read (targets/fuero1876sep): 49 of 93 cipher words; the rule of the key (FUERO fixed, the other 20 letters moved five places) by Joshua Farrow, issue #5538, 30 Dec 2026. Open: a corrected copy of exp. 11510 p. 165; words with slips."
   },
   {
    "id": 13032,
