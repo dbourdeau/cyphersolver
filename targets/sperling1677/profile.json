@@ -177,14 +177,15 @@
   "attack": "archive decipherment",
   "tools": [
    "contributor's scripts (malmo_sperling2.py, malmo_sperling3_em.py, malmo_finalize_all.py; not run here)",
-   "replay/replay_malmo.py"
+   "replay/replay_malmo.py",
+   "recount.py"
   ],
   "human_role": "Viktor Kvant (contributor) chose the targets from the catalogue, locked a plan and filed the result with a Zenodo deposit (10.5281/zenodo.25002800); AI agents transcribed, built the key and ran the tests. The maintainer review (round 28) re-decoded every cipher line with his key, recounted the readings, compared the key with targets/bonde1676 (System 2B) and looked at images 00028 (glossed) and 00361 (System 2A).",
   "models": [
    "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 28"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -333,6 +334,15 @@
     "key matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after PR #4889 (clear_words_2026-12-30.tsv, recount.py --check): 8 open words of malmo_16770822 stand in the Swedish royal chancery's interlinear decipherment above the numbers (71 of 71 = 1.000; 63 of 71 = 0.887 by key alone), and 9 open words of catalogue_5665 stand in the contemporary clear copy R0003390_00010R (205 of 205 = 1.000; 196 of 205 = 0.956 by key alone). Across all four letters: 328 of 332 (0.988), or 319 of 332 (0.961) with interlinear glosses alone, beside 311 of 332 (0.937) by the key alone. Catalogue 5704 has no clear copy and stays 44 of 48 (0.917).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -381,7 +391,7 @@
    "contemporary decipherment"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.937,
+  "fraction_read": 0.988,
   "credits": [
    {
     "who": "teamciara",
@@ -445,7 +455,7 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 196 of 205 (22 Dec 2026: 198 = Konungen i Dannemark, glossed on 00037 and in the clear copy 00010; 195 before), 5666 8 of 8, 5704 44 of 48 (00361R 28 of 31, 00362L 16 of 17, issue #2518); every [?word] and every word with a supplied letter a hole; 248 of 261 = 0.9502 in all. Not counted: with the words settled by the clear copy 00010, 5665 would be 205 of 205 (NOTES) Letter of 22 August 1677 (reading_16770822.txt, 25 Dec 2026): 71 of 71 with the words the chancery wrote above the numbers, 63 by the key alone, which is the count used here; 311 of 332 in all.",
+  "fraction_read_source": "recount.py --check (PR #4889 rule): 328 of 332 cipher words (0.988) with the chancery interlinear glosses on malmo_16770822 (71 of 71, +8) and contemporary clear copy R0003390_00010R on 5665 (205 of 205, +9), 5666 8 of 8, 5704 44 of 48 (no clear copy); 319 of 332 (0.961) with the interlinear glosses on malmo_16770822 alone. Strict key-alone count (unchanged): 311 of 332 (0.937; 5665 196/205, 5666 8/8, 5704 44/48, 16770822 63/71).",
   "codes_open": {
    "open": 0,
    "total": 6,
@@ -463,7 +473,7 @@
     "language": "sv",
     "state": "read",
     "clear_markup": "⟨⟩",
-    "read_share": 0.956,
+    "read_share": 1.0,
     "summary": "Sperling reports artillery, foot and horse ferried from Landskrona to Copenhagen, the snapphanar stopping supplies to Malmö and levying contributions, and an undated letter from the Scanian nobles Krabbe, both Tottes, Bille and Swabe excusing their absence from his summons; in the margin, that more than half the garrison is sick and the duplicate goes by the clergy.",
     "reading_review": {
      "grade": "A",
@@ -472,7 +482,8 @@
      "note": "Read the reading against the replayed decryption: coherent Swedish dispatch prose; holes are eight words on figures the writer wrote or altered (five of them overwritten, blotted or doubtful on the scan) and two words or codes read from context (198 and the 14); the two 195s are read since the gloss of 00316R (round 37, 10 Dec 2026).",
      "reader_kind": "model",
      "independent": false
-    }
+    },
+    "note": "205 of 205 (1.000) with contemporary clear copy R0003390_00010R (clear_words_2026-12-30.tsv); 196 of 205 (0.956) by key.tsv alone."
    },
    {
     "doc": "catalogue_5666",
@@ -526,12 +537,20 @@
     "translation": "translation_16770822.txt",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.887,
+    "read_share": 1.0,
     "cipher_words": 71,
-    "holes": 8, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 63 of 71 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3984 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Read as sentences with the English: connected Swedish. 63 of 71 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."
+    },
     "floor_used": false,
     "summary": "A list of the artillery in Malmö and of the horses needed to move it; the citizens can raise hardly six or eight pairs, and next to nothing has come in to the magazine.",
-    "clear_markup": "⟨⟩"
+    "clear_markup": "⟨⟩",
+    "note": "71 of 71 (1.000) with the royal chancery's interlinear words above the numbers (clear_words_2026-12-30.tsv); 63 of 71 (0.887) by key.tsv alone."
    }
   ],
   "notes": "Issue #1567 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves, every hole enlarged; written up as read in part (5666 read; 5665 and 5704 under the bar on writer's figures). Round 37 (10 Dec 2026): the volume paged; code 195 glossed Landskrona on 00316R, so 5665 reaches 195 of 205 (95.1%); 231 of 244 in all, 5704 still under the bar. Issue #2518 (17 Dec 2026): the letter's second page 00362L (74 groups, 17 words, 16 sure) added from Brice Dudout's report and re-read here: 5704 44 of 48, 247 of 261 in all. 22 Dec 2026: 198 = Konungen i Dannemark and a clear copy of 5665 found on 00010 (Brice Dudout, with AI agents): 248 of 261, 5704 still under the bar."
