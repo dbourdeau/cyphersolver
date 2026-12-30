@@ -7,7 +7,7 @@ the reading and the first copy of that decipherment (`gloss_c50r_firstread.txt`)
 |---|---|---|
 | cipher words | 197 | |
 | key alone (`python scripts/check_marks.py 50`) | 181 | 91.9 % |
-| **key or gloss, after the second copy** | **190** | **96.4 %** |
+| **key or gloss, after the second copy** | **189** | **95.9 %** |
 | key or gloss, from the first copy only (superseded) | 189 | 95.9 % |
 | bar (95 %) | 188 | |
 
@@ -18,9 +18,9 @@ the reading and the first copy of that decipherment (`gloss_c50r_firstread.txt`)
 - **Rule.** [RULE-2.txt](RULE-2.txt), SHA-256 `480c6c0759a7321b30c8e8d3b7baee007e88d02577c97f8cf57260999820736e`, written before the reader started; the hash was kept locally and not published.
   Who wrote it had seen the photographs and the first copy.
 - **Valid.** The rule asked for 145 of the 181 words given by the key alone. 156 stand in the new copy but for spelling (`python align2.py words.tsv gloss_second_copy.txt`). In the first copy it was 149.
-- **Decisions.** [holes-2.tsv](holes-2.tsv). Counted (9): *hauer, fatta, attenderui, si, possono, dare, saria, haura, rispetti*. Open (7): *piu, se, le, dirmi, la, in, dependente*.
+- **Decisions.** [holes-2.tsv](holes-2.tsv). Counted (8): *hauer, fatta, attenderui, si, possono, dare, haura, rispetti*. Open (8): *saria, piu, se, le, dirmi, la, in, dependente*. (*saria* was counted at first; the reader wrote `sa[e?]ria`, a mark of doubt, so by points 1 and 5 of the rule it stays open.)
   Against the first count, *fatta, possono* and *dare* come in, and *piu* and *dirmi* go out.
-- **Margin.** Two words. The weakest are *dare* (a raised *a*, which the notes of this folder call "not plain") and *saria* (the reader hesitated between *a* and *e*). Without both the count is 188, just on the bar.
+- **Margin.** One word. The weakest is *dare* (a raised *a*, which the notes of this folder call "not plain"). Without it the count is 188, just on the bar.
   *si* and *possono* are neighbours, and each was open.
 
 The photographs were taken on screen by Brice Dudout from the library's own viewer (Biblioteca Estense, Este (d'), Ercole II d'Este, sfasc. II, cc. 50-51). They are not in this folder.

@@ -16,7 +16,7 @@ The plaintext of these telegrams is not unknown: someone wrote it in brush besid
 | 118-010100-0049-003 | 16 August | He Jian (何鍵), Huangmei | Presidium and Tang Shengzhi (唐生智) | 118, sheets 1 and 3; sheet 2 missing | planned brush test, replica |
 | 118-010100-0049-060 | 30 August | Gong Hao, Hankou | Presidium, Guling | 121, 2 pages | language and five-choice tests |
 | 118-010100-0049-058 | 30 August | He Guoguang (賀國光), Hankou | Wang Zhaoming and others, Guling | 80, 1 page | language test; observation afterwards |
-| 118-010100-0049-007 | 27 August | Chen Jiayou (陳嘉祐), Hukou | Wang Zhaoming and others | 66, 1 page | the rule gives no Chinese |
+| 118-010100-0049-007 | 27 August | Chen Jiayou (陳嘉祐), Hukou | Wang Zhaoming and others | 66, 1 page | the rule gives no Chinese: another code, 新革密 (`xingemi_007/`) |
 
 **Name of the code.** The address ends with the code name, 7245 1378, the public numbers of 革 and 密, so we call the code 革密 (Gemi). Our copy of 062 has 1376 for the second group. In brush, 革 looks like 華 or 羊 on some sheets; the digits give 革. Gong Hao (龔浩) is the sender of 060, 061 and 062, not the name of the code. 0049-057, in the same volume, holds telegrams in other codes (戰密, 雲密) and is not covered.
 
@@ -47,7 +47,7 @@ On 062 itself, where it was learned, it gives 394 of 492 places, but only 212 of
 - **Pilot B, isolated images: 67/73** = 0.918, bar 70/73. Failed.
 - **"Rule exact at 0.85": missed** on 060 and 061 together (115/142 = 0.810 of the cells kept, 115/160 = 0.719 of the cells drawn) and on 003 (62/78 = 0.795).
 - **058: five-choice test not conclusive** (30 cells kept, 50 needed). Calibration on 058: comparability not established.
-- **007: the rule gives no Chinese.** Officially not conclusive (29 character pairs, 30 needed; z = -1.24). But each copy of the digits taken alone has enough pairs and clearly fails (31 pairs, z = -1.06; 34 pairs, z = -1.30). Of 2000 draws of 29 pairs from the four other telegrams, 1990 beat all 1000 controls, and 1862 also reach z = 5. So the shortage of pairs does not explain it. Eight reading orders gave nothing. These checks were made afterwards. A reader without the rule agreed with it on 0 of 21 places (0 of 28 unfiltered). Misread digits or another system: we cannot tell.
+- **007: the rule gives no Chinese.** Officially not conclusive (29 character pairs, 30 needed; z = -1.24). But each copy of the digits taken alone has enough pairs and clearly fails (31 pairs, z = -1.06; 34 pairs, z = -1.30). Of 2000 draws of 29 pairs from the four other telegrams, 1990 beat all 1000 controls, and 1862 also reach z = 5. So the shortage of pairs does not explain it. Eight reading orders gave nothing. These checks were made afterwards. A reader without the rule agreed with it on 0 of 21 places (0 of 28 unfiltered). Misread digits or another system: we could not tell then. Settled the same day: the code is 新革密, another table (`xingemi_007/README.md`).
 - **Ichang page, 118-010100-0040-075 p. 6** (same code name, digits only): **key not confirmed.** Our criterion asked for the language test and a date check. It also asked for a plausible signature, which was not looked at. The language score is far above its controls (z = 27.3, 200 controls), but no day code was found at the end of the page. The criterion also allowed the trial only if the rule had already reached its 0.85 bar; it had not, and we made the trial all the same. The date was looked for through the rule. Afterwards we saw that 061 and 003 seem to have their day codes in the public code, so this check may have been badly designed; it was not made again and stands as not passed. The page has 97 groups for 173 words announced, so its end may also be missing.
 
 The rule was kept after several attempts. Our plan said that the rule of the two leading digits would be dropped if it failed. We kept it instead, moved pages 5-7 to the learning side and tried the full rule on other telegrams. The test planned at the start (whole groups, characters never seen, bar 0.85) was never run. A later plan with a bar of 0.70 was replaced before use, after the two pilots failed.
@@ -110,7 +110,7 @@ Method, counts, limits and departures: `reading_061/READING.md`.
 - 061 and 003 were chosen knowing that the rule had passed the language test there. 061 has the same sender as 062.
 - For 060, the code name was checked after decoding, not before.
 - The measurements count only places where both copies of the digits agree: 166 of 233 on 061. A digit marked doubtful counts as read when both copies give the same value: 40 of the 78 places of the brush test on 061 have one. Counted afterwards, agreement is 35 of 38 without a doubtful digit and 29 of 40 with one. The result holds on both sides.
-- The scope is these telegrams, not every telegram marked 革密: 007 carries the same code name and gives no Chinese.
+- The scope is these telegrams, not every telegram marked 革密. 007 ends its address with the same two groups, but 新 (new) is written before them: it is in 新革密, another table.
 - The public code is a modern table, not an edition of 1927.
 - The hashes are local. No outside timestamp shows that the protocols came before the measurements.
 - The captures are screen views of 1080 x 760 pixels.
@@ -141,7 +141,8 @@ The pairs are sorted by group, so they do not give the order of the telegrams (f
 
 - 0049-061: 94 of 233 characters not given by the transcription - blocker: workable
 - the other telegrams as sentences: the brush text is not transcribed in full and not translated - blocker: workable
-- 007: why the rule gives no Chinese - blocker: workable
+- 0049-007, code 新革密: 39 of 66 body groups not given by a group on which both copies agree and the fair copy - blocker: workable
+- 0005-039 (相密) and 0005-018 (戰密): pairs and a proposed decoding only, no reading - blocker: workable
 - public numbers above 8100 - blocker: no-key-material
 
 ## Credits
@@ -158,4 +159,10 @@ A second blind pass at the viewer's maximum zoom, with the rules hashed before e
 
 ## 0049-007 (30 December 2026)
 
-0049-007 is in the code 新革密, not 革密; with its fair copy 0048-012 and two copies of its digits, 27 of 66 body groups are read by the rule of #4889 (8 in a strict count) and 27 key pairs are established. See `xingemi_007/README.md`. Nothing here reads another telegram.
+0049-007 is in the code 新革密, not 革密; with its fair copy 0048-012 and two copies of its digits, 27 of 66 body groups are read by the rule of #4889 (8 in a strict count). These 27 places give 24 different key pairs, 20 of them outside the public code. See `xingemi_007/README.md`. Nothing here reads another telegram.
+
+## Other codes and other fair copies (30 December 2026)
+
+- `xiangmi_039/`: 0005-039 is in the code 相密 and 0005-038 is its clear copy: 248 pairs (205 established) and a table of pages. The key measure on a held-out part failed on coverage. Not a reading.
+- `zhanmi_018/`: 0005-018 is in the code 戰密. A formula gives a character for 77 of 85 body groups. A first check ended in a tie, which counts as a failure; a second one passed. A proposal, not a reading.
+- `check_fair_copies/`: the 革密 rule against the fair copies of 0049-058, -059, -060 and -062: 90 to 97 % of the comparable places agree. No text is read there.
