@@ -59,3 +59,14 @@ William L. L. Williams V (williamsv) directed the work and made the blind eye ch
 ## Sibling in the same cipher
 
 - Schomberg to Colbert de Terron, BnF Mélanges de Colbert 133 f. 131 (with f. 133v), 13 October 1665, named by Tomokiyo as using the same cipher; not in this repository or the catalogue, not transcribed, not read. If it is read, it belongs in this target as a second document (one key, one entry) (review of #2965, 21 Dec 2026). It is not a gap in this letter's reading.
+
+## Count with the period decipherment, 30 December 2026 (dudout, with Claude agents)
+
+A word that stands in a clear text of the time of the same message counts as read (Daniel Bourdeau, answer to #4889). The original, ff. 126v–127r, has one between the lines.
+
+| | Words of 167 | Share |
+|---|---|---|
+| key alone, as above | 149 | 89.2% |
+| key or decipherment | 166 | 99.4% |
+
+Of the 18 words that the key does not give exactly, 17 are counted from the clerk's decipherment, which has them at the same place, correctly written: nine of the ten slips, the three *-ez* words and the five words with `dr` = *o*. *Louer* stays open: the clerk wrote "louer le Roy", and the cipher has no "le". With the nine slips alone the count is 158, one under the bar of 159. The marks in the reading and the open question of the *-ez* sign are unchanged. The decipherment was copied by one reader who knew the expected words; no person has checked it. Rule, copy, table and control: [dudout/count-3012](dudout/count-3012/README.md).
