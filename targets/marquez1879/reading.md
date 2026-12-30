@@ -150,9 +150,9 @@ The numbers for *cientos* give *bnf*.
 
 ## 11 September 1879: warnings that are true
 
-**suplico se fije esa superioridad°** en **mis avisos** que son **veridicos** … **[sabese] que han venido gente°** de **jalisco°** á **unirse° a revolt[o-]** si **[sos]** esta **sociedad desmoralizada** creo **importante° emprender° sobre gavillas°** y no **dar lugar** a que **se moralizen°** suplico en **[vie] parque** y **fuerza°** que pedi **piquetes°** con **caballada° inservible°** octavo **apenas puede tener disponibles°**
+**suplico se fije esa superioridad°** en **mis avisos** que son **veridicos** … **[sabese] que han venido gente°** de **jalisco°** á **unirse° a revolto°** si **sos°** esta **sociedad desmoralizada** creo **importante° emprender° sobre gavillas°** y no **dar lugar** a que **se moralizen°** suplico en **vie° parque** y **fuerza°** que pedi **piquetes°** con **caballada° inservible°** octavo **apenas puede tener disponibles°**
 
-The clear copy has *Parece que ha venido gente*, *á revoltosos* and *envíe parque*. The numbers of the second and third do not settle the words.
+The clear copy has *Parece que ha venido gente*, *á revoltosos* and *envíe parque*. *Revoltosos* and *envíe* are taken from the copy (recount of 30 December 2026, issue #4889); the numbers do not give them. *Sabese* stays open, because the copy has *Parece*.
 
 ## 12 September 1879, Reyes: the misery of the troops
 
