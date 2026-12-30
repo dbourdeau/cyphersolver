@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "target": "proletarij1921",
+  "title": "Odessa–Sevastopol–Moscow five-figure syllabic cipher 13130 / Proletarij base (Catalogue 12057), May 1921 · 2 radiograms",
+  "documents": [
+    {
+      "id": "042-0868",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, M316 Roll 042, Frame 0868 (Nr 70)",
+      "date": "20 May 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Odessa via Nikolaev to Moscow",
+      "places": {
+        "from": "Odessa",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 42,
+        "distinct": 42,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/042-0868/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0868.jpg",
+        "notes": "Two-pass blind transcription from native scan plus internal second-model blind audit. Interlinear '17' stands over digits 4-5 ('71') of 40271 (recorded in alternatives.tsv)."
+      }
+    },
+    {
+      "id": "660-5-p29",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660, part 5, PDF p. 29, folio 588 (blue 3470; Toruń Nr 780)",
+      "date": "19 May 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Sevastopol to rez (intercepted Toruń)",
+      "places": {
+        "from": "Sevastopol",
+        "to": "unknown"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 50,
+        "distinct": 50,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/660-5-p29/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=29",
+        "notes": "Two-pass blind transcription from native CAW-WBH PDF extraction plus 4x RGB zoom audit. Handwritten overstrikes 08{3/5}72 and {1/5}3342 masked as '?'; 7593 is 4 digits on sheet; uncrossed '1' in 62931 verified against crossed '7's on same line."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "homophonic"
+    ],
+    "summary": "10x10 Russian syllabic-and-letter dinome table ('13130', 87 active cells across CAW-WBH I.301.8.631/4 p. 86 and I.301.8.631/3 p. 52, noted by the Bureau as the base of the February 1921 cipher 'Proletarij') packed two cells per five-figure group: drop digit 4, read (digit 1 + digit 5) then (digit 2 + digit 3).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 87,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "notes": "Each five-figure group g = d1 d2 d3 d4 d5 discards null d4 and extracts two 2-digit table coordinates (d1 d5) and (d2 d3), as documented verbatim by the Polish Cipher Bureau on CAW-WBH I.301.8.631/4 p. 86 and I.301.8.631/3 p. 52. Twelve cells (05, 12, 13, 17, 33, 34, 37, 48, 63, 66, 89, 93, 98) are blank and cell 41 ('ва') is struck out on 631/4 p. 86; cell 46 is single-letter 'ж' on both sheets."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "The Polish Cipher Bureau solved table 13130 by 23 July 1921 (CAW-WBH I.301.8.631/4 p. 86 and I.301.8.631/3 p. 52). No period translation of 042-0868 or 660/5 p. 29 was found in 660/5 pp. 27–31, 658/2, or 78,968 searched local CAW OCR and transcription files; unexamined Polish translation volumes and RGASPI archives stay unchecked.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Selected archival target group and enforced blind scan transcription, external-key attribution, and strict counting rules.",
+    "tools": [
+      "Blind double-pass scan transcription of both radiograms and both Bureau key sheets",
+      "Independent Bureau-table decoder, strict contiguous word counter, and Russian 4-gram validation (replay.py, ru_validate.py)"
+    ],
+    "models": [
+      "Claude",
+      "Gemini"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed NARA M316-042-0868, CAW-WBH I.301.8.660/5 p. 29, and both Polish Cipher Bureau sheets for table 13130 (CAW I.301.8.631/4 p. 86 and I.301.8.631/3 p. 52) in blind passes from native scans.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "what": "Matched opening indicator 13130 on both radiograms to the Polish Cipher Bureau's solved key sheets of 23 July 1921 (631/4 p. 86, 631/3 p. 52) and applied the Bureau's stated packing rule (drop digit 4, read d1d5 then d2d3) verbatim using Bureau-attested cell values only.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "manual reconstruction"
+      ],
+      "what": "Verified cell 46='ж' on both Bureau sheets (restoring strict нуждаемся, распоряжение, может), ran 200 shuffled-group and 200 random-key controls per wire (all 0/200), and ran whole-text Russian 4-gram validation (ru_validate.py: pass, score -2.808, z=10.3 vs random keys, z=4.2 vs shuffled refit).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Read with an outside archival key: the Polish Cipher Bureau's solved 10x10 syllabic table '13130' (noted as 'Proletarij' base of February 1921) and five-figure packing rule recorded in CAW-WBH I.301.8.631/4 p. 86 (23 July 1921) and I.301.8.631/3 p. 52.",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.697674,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv and replay.py count 30 strict unedited words out of 43 cipher words (13 holes, 69.77%) across both telegrams (042-0868: 16/20 = 80.00%; 660-5-p29: 14/23 = 60.87%) using Polish Cipher Bureau cell values only.",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "key_evidence": "Polish Cipher Bureau solved-key registers: CAW-WBH I.301.8.631/4 p. 86 (https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=86) and I.301.8.631/3 p. 52 (https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf#page=52).",
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-29",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 174,
+      "types": 56,
+      "tokens_per_type": 3.11,
+      "score": -2.808,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.694,
+          "sd": 0.184,
+          "max": -4.056,
+          "z": 10.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.89,
+          "sd": 0.019,
+          "max": -2.87,
+          "z": 4.2,
+          "p": 0.1429
+        }
+      },
+      "power": -2.749,
+      "verdict": "pass",
+      "notes": "Russian 4-gram adapter to docs/_validate.py passed across all 174 extracted table-13130 cells (5 unread/gap cells excluded; score -2.808 vs best shuffled refit -2.870); negative --control run scored -2.986 (underdetermined)."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=86",
+        "note": "Solved table 13130 (noted as 'Proletarij' base) and five-figure packing rule in CAW-WBH I.301.8.631/4 p. 86 (23 July 1921) and I.301.8.631/3 p. 52."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-29",
+        "note": "AI-assisted matching to Bureau table 13130, blind double-pass scan transcription of M316-042-0868, CAW 660/5 p. 29, and Bureau sheets 631/4 p. 86 and 631/3 p. 52; strict word counts, statistical controls, and packaging."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "source": "https://cyphersolver.com/catalogue.html",
+        "note": "Catalogued M316-042-0868 and CAW 660/5 p. 29 under Catalogue 12057 and flagged the CAW 631/3–4 key-book cross-reference in hunt wbh_x3 (23 Dec 2026)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "042-0868",
+        "label": "042-0868 · NARA M316 Roll 042, Frame 0868 (Nr 70) · 1921-05-20",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/042-0868/cipher.txt",
+        "decryption": "texts/042-0868/literal.txt",
+        "reading": "texts/042-0868/ru.txt",
+        "translation": "texts/042-0868/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Mikhailov (signed Leonidov) requests urgent funds sent to Mikhailov by the first courier opportunity, or an instruction to Kazimir to issue money to him.",
+        "cipher_words": 20,
+        "holes": 4,
+        "read_share": 0.8,
+        "note": "16/20 strict words (80.0%) under the Bureau sheets (46=ж on both sheets validates нуждаемся and распоряжение; 68=не on 631/4 p. 86 validates мне and денег; 55550[2] 83171 67515 gives clean nominative Михайлов before trailing 76778=ус)."
+      },
+      {
+        "doc": "660-5-p29",
+        "label": "660-5-p29 · CAW-WBH I.301.8.660, part 5, PDF p. 29, folio 588 (Toruń Nr 780) · 1921-05-19",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/660-5-p29/cipher.txt",
+        "decryption": "texts/660-5-p29/literal.txt",
+        "reading": "texts/660-5-p29/ru.txt",
+        "translation": "texts/660-5-p29/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Mikhailov (signed Leonidov) relays a question over handing Malvina (person, vessel, or cover-name) over to Narkomindel, noting that he can render a service in their work.",
+        "cipher_words": 23,
+        "holes": 9,
+        "read_share": 0.608696,
+        "note": "14/23 strict words (60.9%) under the Bureau sheets (46=ж on both sheets plus uncrossed '1' in 62931 validate может; 26=он in pencil on 631/4 p. 86). Syntactic ambiguity in 'просит Мальвину передать им' ('hand Malvina over to them' vs 'asks Malvina to convey to them') noted in NOTES.md."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Bureau table 13130 struck cell 41 and blank cell 33",
+        "blocker": "no-key-material",
+        "detail": "Cell 41 ('ва') is struck out on 631/4 p. 86 and blank on 631/3 p. 52 (leaving opening 40271 in 042-0868 unread), and cell 33 is blank on both sheets (leaving [?Михайлов] in 660-5-p29 unread)."
+      },
+      {
+        "item": "042-0868, opening 40271 (with interlinear '17') and 36821, missing 'т' in средс[т]вах, and trailing group 76778 (ус)",
+        "blocker": "illegible",
+        "detail": "Interlinear '17' sits over '71' of 40271 (giving 40217=кора), 36821 yields ине/иче, 65217..82218 lacks 'т', and trailing 76778 gives 'ус' after clean nominative Михайлов; no second copy exists in local CAW files."
+      },
+      {
+        "item": "660-5-p29, handwritten copying slips (4-digit 7593, 65747=луей, 41413, 28693), two unparsed stretches (лужетна, халкешдое), and overstrikes 08?72 and ?3342",
+        "blocker": "illegible",
+        "detail": "Unique handwritten Polish intercept sheet (Toruń Nr 780) has a 4-digit group 7593, single-stroke slips, two unparsed 5- to 6-cell spans, and two overwritten figures; no duplicate reception was found in local CAW files."
+      }
+    ]
+  }
+}
