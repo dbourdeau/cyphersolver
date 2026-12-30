@@ -121,6 +121,12 @@
    "kind": "reading",
    "what": "Two agents divided and read the decode separately; disagreements are holes. 40 of 51 words are sure for both.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): he read this message on ww1ciphers.com on 27 December 2026, before our decode of 30 December. His 100 groups and ours differ at 12 places (88 identical; eight of the twelve are a 3/5 or 4/3 confusion of the typewriter, and groups 98 and 99 are 93380 and 83399 in his list, 93580 and 83599 in ours). His Russian text and ours differ in 3 of 51 words, and he reads the last two words that we leave as holes. We compared the two readings after our measure had been run and left it as it stood; none of his words is used in our reading or in the counts.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -172,6 +178,13 @@
     "who": "bourdeau",
     "role": "pointer",
     "note": "M316 hunt of 22 December 2026: frame, number, date and correspondents of the message."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://www.ww1ciphers.com/m/9400",
+    "note": "Reading by George Lasry, 27 December 2026, with the SWET table of Craig Vander Galien (100 groups of 100 on his estimate), site commit f17e5c9eb, before our decode of 30 December 2026. Not used in our reading or in the counts. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    },
    {
     "who": "dudout",

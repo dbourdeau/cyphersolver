@@ -52,7 +52,8 @@ Two agents copied the image separately; 97 of 100 groups agree. The typewriter's
 ## Prior work (checked 30 December 2026)
 
 - `research/hunt_2026-12-22/nara_other` (Daniel Bourdeau) lists the message with its frame, date and correspondents and calls it not read. Order 039 was not in its bank of orders.
-- No folder, catalogue entry, `held.json` record or open pull request has a reading of no. 256.
+- **George Lasry read this message first.** Credit list of 30 December 2026 (`research/ww1ciphers_lasry_2026-12-30/requests.md`, https://www.ww1ciphers.com/m/9400): reading on ww1ciphers.com, 27 December 2026, site commit f17e5c9eb, with the SWET table of Craig Vander Galien. Our decode is of 30 December 2026, so ours is the later one. We had not found his reading on 30 December (the line below was true of our own folders, not of his site). Compared after our measure, which stays as it stood: of 100 groups, 88 are identical, and of 12 differences eight are a 3/5 or a 4/3 confusion of the typewriter (his 66330, 32444, 49341, 21399, 04328, 30994, 15345, 45020 against our 66550, 52444, 49541, 21599, 04528, 50994, 15545, 43020); groups 98 and 99 are 93380 and 83399 for him, 93580 and 83599 for us (read: 5, both indicators repeat); groups 1 and 44 hold a `?` for us. Of 51 words, 47 are the same; he writes сообщили where we have сообщали, and he gives кабель and предложения (the two holes of our words 48 and 49) and a closing group of words we do not have. None of his words is used in our reading, our counts or our fraction read.
+- Apart from his, no folder, catalogue entry, `held.json` record or open pull request has a reading of no. 256.
 - The WWI Cipher Repository has a page for the message (nara-rg59-m316-r41-1066-2-unidentified). We did not open it.
 - Printed editions (Документы внешней политики СССР, vols. III and IV, and others): **not verified**. We make no claim about them.
 
