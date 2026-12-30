@@ -13,25 +13,25 @@ Seed: 20261229 | Trials per test: 500
   [1747oct28_sheet2] (339 held-out tokens)
     Revised key_train.tsv:  4-gram cos = 0.4168 | SeqMatcher = 0.4385
     Shuffled letter key:    mean = 0.1699, sd = 0.0101, max = 0.2081, z = +24.41, p < 0.0020
-    Shuffled caret key:     mean = 0.2025, sd = 0.0328, max = 0.3179, z = +6.53, p < 0.0020
-    Jointly shuffled key:   mean = 0.0887, sd = 0.0310, max = 0.2086, z = +10.58, p < 0.0020
+    Shuffled caret key:     mean = 0.1984, sd = 0.0312, max = 0.3004, z = +7.01, p < 0.0020
+    Jointly shuffled key:   mean = 0.0906, sd = 0.0310, max = 0.1946, z = +10.52, p < 0.0020
   [1747dec12] (548 held-out tokens)
     Revised key_train.tsv:  4-gram cos = 0.6803 | SeqMatcher = 0.7291
-    Shuffled letter key:    mean = 0.2979, sd = 0.0116, max = 0.3404, z = +32.92, p < 0.0020
-    Shuffled caret key:     mean = 0.3867, sd = 0.0268, max = 0.4657, z = +10.94, p < 0.0020
-    Jointly shuffled key:   mean = 0.1637, sd = 0.0303, max = 0.2542, z = +17.02, p < 0.0020
+    Shuffled letter key:    mean = 0.2977, sd = 0.0115, max = 0.3404, z = +33.25, p < 0.0020
+    Shuffled caret key:     mean = 0.3883, sd = 0.0263, max = 0.4600, z = +11.09, p < 0.0020
+    Jointly shuffled key:   mean = 0.1664, sd = 0.0318, max = 0.2860, z = +16.15, p < 0.0020
   [1747dec19] (569 held-out tokens)
     Revised key_train.tsv:  4-gram cos = 0.7142 | SeqMatcher = 0.7961
-    Shuffled letter key:    mean = 0.3863, sd = 0.0133, max = 0.4410, z = +24.59, p < 0.0020
-    Shuffled caret key:     mean = 0.4312, sd = 0.0330, max = 0.5292, z = +8.56, p < 0.0020
-    Jointly shuffled key:   mean = 0.2310, sd = 0.0408, max = 0.3760, z = +11.84, p < 0.0020
+    Shuffled letter key:    mean = 0.3861, sd = 0.0133, max = 0.4410, z = +24.70, p < 0.0020
+    Shuffled caret key:     mean = 0.4310, sd = 0.0339, max = 0.5397, z = +8.35, p < 0.0020
+    Jointly shuffled key:   mean = 0.2315, sd = 0.0410, max = 0.3872, z = +11.77, p < 0.0020
   [1747dec28] (1317 held-out tokens)
-    Revised key_train.tsv:  4-gram cos = 0.6863 | SeqMatcher = 0.7454
-    Shuffled letter key:    mean = 0.3484, sd = 0.0121, max = 0.3921, z = +27.86, p < 0.0020
-    Shuffled caret key:     mean = 0.3953, sd = 0.0332, max = 0.4782, z = +8.78, p < 0.0020
-    Jointly shuffled key:   mean = 0.2505, sd = 0.0320, max = 0.3500, z = +13.60, p < 0.0020
+    Revised key_train.tsv:  4-gram cos = 0.6864 | SeqMatcher = 0.7479
+    Shuffled letter key:    mean = 0.3510, sd = 0.0122, max = 0.3934, z = +27.38, p < 0.0020
+    Shuffled caret key:     mean = 0.3952, sd = 0.0329, max = 0.5034, z = +8.86, p < 0.0020
+    Jointly shuffled key:   mean = 0.2513, sd = 0.0327, max = 0.3539, z = +13.30, p < 0.0020
 
 2. ONE-PART ALPHABETICAL MONOTONICITY TEST (key.tsv caret word list ^2..^733)
-  Entries tested: 281 caret word codes (^2..^733)
-  Real pairwise concordance: 0.9900 (38948/39340 ordered pairs)
-  Shuffled null (500 trials): mean = 0.5016, sd = 0.0199, max = 0.5722, z = +24.48, p < 0.0020
+  Entries tested: 277 caret word codes (^2..^733)
+  Real pairwise concordance: 0.9904 (37860/38226 ordered pairs)
+  Shuffled null (500 trials): mean = 0.5012, sd = 0.0211, max = 0.5652, z = +23.22, p < 0.0020

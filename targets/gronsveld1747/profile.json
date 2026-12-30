@@ -207,7 +207,7 @@
    },
    "length": {
     "tokens": 1317,
-    "distinct": 306,
+    "distinct": 301,
     "unit": "code groups",
     "measured": true,
     "file": "1747dec28_transcription.txt"
@@ -233,7 +233,7 @@
    "width": "1-3",
    "separation": "dots"
   },
-  "distinct_symbols": 477,
+  "distinct_symbols": 472,
   "diacritics": {
    "used": true,
    "note": "A caret (^) above a number selects the alphabetical word/syllable list (^2-^733, plus uniquely underlined _262 = even), numerals (^737-^773), ^778 (geenen), and Imperial/German entities (^735, ^791-^978); unmarked 1-200 are letters/digraphs and unmarked 367-974 are non-German political entities."
@@ -243,7 +243,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 337,
+   "entries": 333,
    "kinds": [
     "syllables",
     "common words",
@@ -252,14 +252,14 @@
     "places",
     "titles"
    ],
-   "unread_groups": 10
+   "unread_groups": 9
   },
   "nulls": {
    "present": false
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "Distinct from the 1754 States General cipher in gronsvelt1754. key.tsv holds the 467 values used by these six letters. The 281 word-list entries (^2-^733 including _262 = even) follow 18th-century Dutch alphabetical order with 0.9900 pairwise concordance (z = +24.48, p < 0.002)."
+  "notes": "Distinct from the 1754 States General cipher in gronsveld1754. key.tsv holds the 463 values used by these six letters. The 277 word-list entries (^2-^733 including _262 = even) follow 18th-century Dutch alphabetical order with 0.9904 pairwise concordance (z = +23.22, p < 0.002)."
  },
  "conditions": {
   "prior_solution": {
@@ -273,7 +273,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Andrew Beling directed the archival search; AI agents transcribed all 19 scans, reconstructed the 467 key values used by these letters, ran split-key and permutation controls, and re-audited all 19 cipher pages digit by digit on enlarged crops. No person has compared the numbers with the images (an AI-drafted maintainer review spot-checked scan 17R).",
+  "human_role": "Andrew Beling directed the archival search; AI agents transcribed all 19 scans, reconstructed the 463 key values used by these letters, ran split-key and permutation controls, and re-audited all 16 cipher scans at 3600-px resolution. No person has compared the numbers with the images (AI-drafted maintainer reviews spot-checked scans 17R and 0042).",
   "tools": [
    "decode.py",
    "count.py",
@@ -283,9 +283,9 @@
   "models": [
    "AI agents (model not named)"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-29",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -307,7 +307,7 @@
     "key-structure hypothesis",
     "plaintext matching"
    ],
-   "what": "Andrew Beling, with AI agents: reconstructed the initial training key (317 entries in commit 47fa881; later revised post-audit to 306 entries in key_train.tsv: 125 letter/digraph codes, 181 caret codes) from 28 Oct Sheet 1, 23 Dec, and 26 Dec, identifying the static homophonic alphabet (1-200), one-part alphabetical caret nomenclator (^2-^733 plus _262), caret numerals/Imperial entities (^735-^978), and unmarked 3-digit non-German entity series (367-974).",
+   "what": "Andrew Beling, with AI agents: reconstructed the initial training key (317 entries in commit 47fa881; later revised post-audit to 305 entries in key_train.tsv: 125 letter/digraph codes, 180 caret codes) from 28 Oct Sheet 1, 23 Dec, and 26 Dec, identifying the static homophonic alphabet (1-200), one-part alphabetical caret nomenclator (^2-^733 plus _262), caret numerals/Imperial entities (^735-^978), and unmarked 3-digit non-German entity series (367-974).",
    "result": "worked"
   },
   {
@@ -325,16 +325,16 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Andrew Beling, with AI agents: ran seeded 500-trial permutation controls (control.py) on the four held-out texts both on the initial pre-audit frozen split (commit 47fa881: letter z = +24.07 to +31.90, caret z = +6.83 to +9.81, joint z = +10.21 to +14.64; concordance 0.9877, z = +24.86) and on the post-audit revised key_train.tsv and re-audited transcriptions (control_results.txt: letter z = +24.41 to +32.92, caret z = +6.53 to +10.94, joint z = +10.58 to +17.02; concordance 0.9900, z = +24.48); all p < 0.0020.",
+   "what": "Andrew Beling, with AI agents: ran seeded 500-trial permutation controls (control.py) on the four held-out texts both on the initial pre-audit frozen split (commit 47fa881: letter z = +24.07 to +31.90, caret z = +6.83 to +9.81, joint z = +10.21 to +14.64; concordance 0.9877, z = +24.86) and on the post-audit revised key_train.tsv and re-audited transcriptions (control_results.txt: letter z = +24.41 to +33.25, caret z = +7.01 to +11.09, joint z = +10.52 to +16.15; concordance 0.9904, z = +23.22); all p < 0.0020.",
    "result": "worked"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "kind": "verification",
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: re-audited all 19 cipher pages digit by digit on enlarged crops after an AI-drafted maintainer review spot-checked scan 17R, resolving open-loop 8, 4/9/7, and caret errors across all six dispatches, rebuilding key.tsv (467 entries used by these letters, zero unused), updating key_train.tsv and control_results.txt (disclosing that the revised split-key run is post-audit, alongside the earlier pre-audit frozen figures in NOTES.md), and confirming decode.py --check, count.py --check (1,711 of 1,760 cipher words = 0.972), and docs/_replay.py --check (0 silent departures, 0 dropped words).",
+   "what": "Andrew Beling, with AI agents: re-audited all 16 cipher scans at 3600-px resolution following AI-drafted maintainer reviews of scans 17R and 0042, checking every line of slips.tsv, every occurrence of ^489/^597/567, and all 1-2-occurrence codes, rebuilding key.tsv (463 entries used by these letters, zero unused), updating key_train.tsv (305 entries) and control_results.txt, and confirming decode.py --check, count.py --check (1,714 of 1,759 cipher words = 0.974), and docs/_replay.py --check (0 silent departures, 0 dropped words).",
    "result": "worked"
   }
  ],
@@ -342,27 +342,27 @@
   "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "467-entry three-series key (key.tsv, holding the values used by these six letters) reconstructed from contemporary office clear copies in inv. 3940, supported by both the initial pre-audit blind split-key test (commit 47fa881, p < 0.002) and post-audit split-key controls (p < 0.002) plus 0.9900 alphabetical concordance.",
+  "method_basis": "463-entry three-series key (key.tsv, holding the values used by these six letters) reconstructed from contemporary office clear copies in inv. 3940, supported by both the initial pre-audit blind split-key test (commit 47fa881, p < 0.002) and post-audit split-key controls (p < 0.002) plus 0.9904 alphabetical concordance.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.972,
+  "fraction_read": 0.974,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 1711 of 1760 cipher words across six dispatches decoded mechanically from key.tsv with zero silent departures (49 clerk-slip, omitted-caret, and open-code words counted as holes).",
+  "fraction_read_source": "count.py: 1714 of 1759 cipher words across six dispatches decoded mechanically from key.tsv with zero silent departures (45 clerk-slip, omitted-caret, and open-code words counted as holes).",
   "codes_open": {
-   "open": 10,
-   "total": 477,
-   "tokens_open": 13
+   "open": 9,
+   "total": 472,
+   "tokens_open": 11
   },
   "verification": [
    "contemporary decipherment",
    "matched control"
   ],
   "provenance": "contributed",
-  "key_evidence": "Pre-audit frozen training key (commit 47fa881, 317 entries) predicted all four unseen held-out texts at z = +24.07 to +31.90 (shuffled letter null) and z = +6.83 to +9.81 (shuffled caret null), p < 0.002; post-audit revised key_train.tsv (306 entries) on the re-audited transcriptions yields z = +24.41 to +32.92 (letter) and z = +6.53 to +10.94 (caret), p < 0.002 (500 trials; control.py). Word-list entries ^2-^733 (including _262 = even) show 0.9900 alphabetical concordance (z = +24.48, p < 0.002).",
+  "key_evidence": "Pre-audit frozen training key (commit 47fa881, 317 entries) predicted all four unseen held-out texts at z = +24.07 to +31.90 (shuffled letter null) and z = +6.83 to +9.81 (shuffled caret null), p < 0.002; post-audit revised key_train.tsv (305 entries) on the re-audited transcriptions yields z = +24.41 to +33.25 (letter) and z = +7.01 to +11.09 (caret), p < 0.002 (500 trials; control.py). Word-list entries ^2-^733 (including _262 = even) show 0.9904 alphabetical concordance (z = +23.22, p < 0.002).",
   "key_file": [
    "key.tsv"
   ],
@@ -389,19 +389,19 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-29",
-    "note": "Andrew Beling, with AI agents: reconstructed the 467 key values used by these six letters (key.tsv) and ran split-key and alphabetical permutation controls (control.py)"
+    "note": "Andrew Beling, with AI agents: reconstructed the 463 key values used by these six letters (key.tsv) and ran split-key and alphabetical permutation controls (control.py)"
    }
   ],
   "gaps": [
    {
-    "item": "4 unvalued single-occurrence codes (^88 on 18L.15, 179 on 42L.12, 291 on 41R.15, unmarked 312 on 15L.05)",
+    "item": "5 unvalued single-occurrence codes (^88 on 18L.15, 179 on 42L.12, 291 on 41R.15, unmarked 312 on 15L.05, ^567 on 42R.10)",
     "blocker": "open-codes",
-    "detail": "Each occurs once; the contemporary clear copies supply als voor, t (in zedert), Weenen, and hebbe, but the original 1747 key sheet is absent."
+    "detail": "Each occurs once; the contemporary clear copies supply als voor, t (in zedert), Weenen, hebbe, and zo (^567 likely a clerk slip for ^597 = zo), but the original 1747 key sheet is absent."
    },
    {
-    "item": "6 caret-series codes written without carets (9 tokens: 236, 337, 396, 455 x4, 773, 958) and 35 other bracketed slip words across the six dispatches (slips.tsv)",
+    "item": "4 caret-series codes written without carets (6 tokens: 236, 337, 396, 455 x3) and 34 other bracketed slip words across the six dispatches (slips.tsv)",
     "blocker": "open-codes",
-    "detail": "The written digits and absent carets are preserved verbatim from the scans; all are bracketed in *_reading.md and counted strictly as holes."
+    "detail": "The written digits and absent carets are preserved verbatim from the 3600-px scans; all are bracketed in *_reading.md and counted strictly as holes."
    },
    {
     "item": "Undated clear office copy concerning Count von Podewils (inv. 3940, scans 33R-34L)",
@@ -505,14 +505,14 @@
     "translation": "1747dec28_translation.md",
     "language": "nl",
     "state": "read",
-    "read_share": 0.966,
-    "cipher_words": 557,
-    "holes": 19,
+    "read_share": 0.973,
+    "cipher_words": 556,
+    "holes": 15,
     "cipher_markup": "⟦⟧",
     "summary": "Detailed Prussian three-army war plan (Berlin, Prussia, Neisse), Schmettau's 1741 Vienna map, Keith's map of Finland, Walrave's Maastricht plan, and Russian and Austrian counter-proposals by Keyserling, Golowkin, and Bernes.",
-    "note": "Held-out validation dispatch; contemporary clear copy survives in inv. 3940; recovers hostile on 43L.09 across a physical paper tear on scan 0040R and resolves _262 as even (19 bracketed clerk-slip, omitted-caret, and open-code holes)."
+    "note": "Held-out validation dispatch; contemporary clear copy survives in inv. 3940; recovers hostile on 43L.09 across a physical paper tear on scan 0040R and resolves _262 as even (15 bracketed clerk-slip, omitted-caret, and open-code holes)."
    }
   ],
-  "notes": "No images are included; all scans are open public-domain images at the Nationaal Archief (1.10.29 inv. 3940), with exact 1600-px IIIF URLs, pixel sizes, and SHA-256 hashes recorded in sources.tsv and SHA256SUMS.txt."
+  "notes": "No images are included; all scans are open public-domain images at the Nationaal Archief (1.10.29 inv. 3940), with exact 3600-px (cipher scans) and 1600-px (clear-only scans) IIIF URLs, pixel sizes, and SHA-256 hashes recorded in sources.tsv and SHA256SUMS.txt."
  }
 }
