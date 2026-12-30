@@ -1,8 +1,9 @@
 # gemi1927: the 革密 code of telegrams to the Wuhan leaders at Guling (牯嶺), August 1927
 
 Status: rule recovered, telegrams **decoded, not read**. The class and state are our proposal, for the maintainers to set.
+0049-061: decoded, not read; 139 of 233 characters by transcription (59.7%). See "Transcription of 0049-061" below and `reading_061/READING.md`.
 
-The plaintext of these telegrams is not unknown: someone wrote it in brush beside the groups, apparently at the time. What this folder adds is the **rule of the code**. No sentence is read here and nothing is translated.
+The plaintext of these telegrams is not unknown: someone wrote it in brush beside the groups, apparently at the time. What this folder adds is the **rule of the code**. Apart from the partial transcription and AI translation of 0049-061 in `reading_061/`, no sentence is transcribed here and nothing is translated.
 
 ## Source
 
@@ -86,6 +87,16 @@ The share combines the reading of the brush, the copy of the digits and the rule
 - 12 are one digit away from the group of the character read;
 - the others are 甯 and 迫 on 061, where the rule gives the variants 寧 and 廹, absent from our table of variants, and 7 places on 003.
 
+## Transcription of 0049-061 (30 December 2026)
+
+State: **decoded, not read**; 139 of 233 characters by transcription (59.7%), taken from the period clear text. Our protocol called this result "read in part" (half-of-positions threshold, ours); the repository rule, 60%, prevails. The class and state are our proposal, for the maintainers to set.
+
+The brush text of 0049-061 was transcribed as sentences by AI agents, under a protocol hashed beforehand (SHA-256 `e4e28ef3f0b2039b4d4c179decebb9a6c2d3638d81e8884292cc94580aaa6c13`). The 95 % bar (222) is not reached, as we expected in writing. Without the 6 positions with the weakest support, the count is 133. A checker agreed on only 19 of 30 control positions. No person has checked the text or its translation.
+
+The words come from the brush text, not from the rule, and no hole was filled with the rule. This is not further evidence for the rule.
+
+Method, counts, limits and departures: `reading_061/READING.md`.
+
 ## The other tests
 
 - **Language test.** The decoded text is scored with a character-pair model learned on six Chinese texts unrelated to these telegrams, against 1000 rules of the same form with other digits. Bar: better than all 1000, and 5 standard deviations. 060: z = 26.8 (90 pairs). 061: z = 21.3 (120). 003: z = 22.6 (83). 058: z = 18.4 (45). 007: no Chinese, see above.
@@ -117,9 +128,10 @@ The share combines the reading of the brush, the copy of the digits and the rule
 - `pairs_learning_062.tsv`: group and character on 062, agreed by two copies out of three.
 - `pairs_061.tsv`, `pairs_003.tsv`: the places of the brush test, group and brush character as read, errors included.
 - `verification/frozen/`: files kept as hashed, in French. `VARIANTES.tsv` is the table of variant forms; the `SORTIE-*.json` files are the outputs of the brush test.
+- `reading_061/`: the partial transcription of 0049-061, its AI translation, the status of each position and the counts.
 - `verification/SHA256-ORIGINALS.tsv`: hashes of the protocols, programs, copies and readings, and which are here.
 
-The pairs are sorted by group, so the order of the telegrams is not given and the shuffles of the replay differ slightly from the frozen ones. The full copies and decoded texts are left out. The language, five-choice and 058 figures are reported from our records and cannot be recounted here, nor can the split by doubtful digits. The original programs hold local paths and are not included.
+The pairs are sorted by group, so they do not give the order of the telegrams (for 0049-061, `reading_061/` now gives the order of the characters, so part of the order of the groups can be deduced), and the shuffles of the replay differ slightly from the frozen ones. The full copies and decoded texts are left out. The language, five-choice and 058 figures are reported from our records and cannot be recounted here, nor can the split by doubtful digits. The original programs hold local paths and are not included.
 
 ## Conditions of the archive
 
@@ -127,7 +139,8 @@ The pairs are sorted by group, so the order of the telegrams is not given and th
 
 ## Remaining gaps
 
-- the telegrams as sentences: the brush text is not transcribed in full and not translated - blocker: workable
+- 0049-061: 94 of 233 characters not given by the transcription - blocker: workable
+- the other telegrams as sentences: the brush text is not transcribed in full and not translated - blocker: workable
 - 007: why the rule gives no Chinese - blocker: workable
 - public numbers above 8100 - blocker: no-key-material
 
@@ -137,4 +150,4 @@ The pairs are sorted by group, so the order of the telegrams is not given and th
 
 ## Why "decoded, not read"
 
-The maintainers' reply in #4889 (29 December 2026) reports Daniel Bourdeau's answer: "Such a word counts as read when it is written over the cipher or stands in a clear copy of the same message. It does not count when the clear text is another message with other wording." Here the plaintext is written beside the groups, so its words could count. We claim none: the brush text has not been transcribed as sentences, and its words have not been counted.
+The maintainers' reply in #4889 (29 December 2026) reports Daniel Bourdeau's answer: "Such a word counts as read when it is written over the cipher or stands in a clear copy of the same message. It does not count when the clear text is another message with other wording." Here the plaintext is written beside the groups, so its words could count. For 0049-061 they are counted in `reading_061/`: 139 of 233, under the 60% of the repository rule, so it stays decoded, not read. For the other telegrams we claim none: the brush text has not been transcribed as sentences, and its words have not been counted.
