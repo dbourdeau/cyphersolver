@@ -7,6 +7,8 @@ Nationaal Archief, NL-HaNA 1.01.02 (States General) inv. 8564, a volume of Amero
 
 **Already known in clear; no solution is claimed.** The cipher passages of both were written out in clear at the time, on scans 0811 right and 0814 right. This folder gives the key, which we did not find published, and the transcription.
 
+30 December 2026: the eight texts of 1671 to 1673 that were read in part set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count). With the clear words 1,902 of 1,928 cipher words; the count by the key alone is 1,638. See recount_2026-12-30/. The class stays already solved.
+
 A note under Fagel's signature says that he used "het cyffer van[de] generaliteyt", the cipher of the States General.
 
 ## System

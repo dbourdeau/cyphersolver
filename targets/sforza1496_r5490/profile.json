@@ -131,9 +131,10 @@
    ],
    "what": "verify.py clean 4-gram Renaissance Italian LM (230 deduplicated Italian reading files, 338,364 chars, zero leakage): Suite A (full, 965 read tokens, 73 types, 0.00% polyphony) REAL -2.1328 vs Null 1 -4.7852 (z=8.19) and Null 2 -3.3046 (z=45.78), power -2.7388 -> PASS. Suite B (core only, 10 nomenclators masked, 952 tokens, 63 types) REAL -2.1211 vs Null 1 -5.0190 (z=8.56) and Null 2 -3.3741 (z=29.73), power -2.7713 -> PASS.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 965 tokens, 73 types, it-cinquecento order 4: reading -2.132 per letter; random keys -4.873 (z 8.3); key annealed onto shuffled ciphertext best -2.96 (mean -2.983, z 50.6); annealer on the real text -2.222. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-30", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 965, "types": 73, "tokens_per_type": 13.22, "score": -2.132, "nulls": {"random keys": {"n": 200, "mean": -4.873, "sd": 0.329, "max": -4.129, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.983, "sd": 0.017, "max": -2.96, "z": 50.6, "p": 0.1429}}, "power": -2.222, "verdict": "pass", "notes": "claimed per-occurrence score -2.132; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.222"}, 
   "method": "key recovered from ciphertext-only",
   "method_basis": "Full homophonic alphabet, doubles, and core word signs (por=et, che, non) were recovered from the ciphertext alone without any key sheet or contemporary gloss, reaching 98.34% of cipher signs and 88.68% of all words (audited twice independently). Subsequent known-keys escalation located the exact surviving key sheet DECODE R2663 (Milan 17 Jan 1496, Cum D. Petro Griffo ore Pisanorum), confirming 73/73 non-open sign types (100.00%) and supplying the nomenclators, word signs, Gemine doubles, and L25 nulls — following the exact precedent of targets/capituli1520/ (R5493/R5311).",
   "contribution": [
@@ -151,12 +152,7 @@
    "total": 21,
    "tokens_open": 1
   },
-  "verification": [
-   "matched control",
-   "key confirms",
-   "historical consistency",
-   "independent verification"
-  ],
+  "verification": ["matched control", "key confirms", "historical consistency", "independent verification", "statistical test"],
   "notes": "Ciphertext-only recovery of the full alphabetic/word-sign core confirmed 100% (73/73) by surviving key sheet DECODE R2663 (17 Jan 1496, Cum D. Petro Griffo ore Pisanorum), resolving 21/22 open codes and lifting the reading to 98.12% (261/266 strict; 99.25% under key-confirmed slip concession). Only L14 [?b-s.] remains open.",
   "provenance": "contributed",
   "gaps": [

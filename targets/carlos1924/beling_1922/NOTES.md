@@ -1,6 +1,8 @@
 # carlos1924/beling_1922: Four 1922 letters of "Charles" (Carlos Moneglia) to Félix Díaz and Guillermo Rosas Jr., February–July 1922 (CEHM-Carso Fondo DCXXI)
 
-Status: **read in part** (`88` of `94` cipher words exact = **`93.6%`** by key alone across all four letters; two letters `100.0%`, one `95.6%`, one `87.1%`; `0` transcription doubts; image-alone key count equals main count `88/94`). All four letters also carry contemporary 1922 archival decipherments in CEHM-Carso Fondo DCXXI: with the handwritten slip on `DCXXI.4.382.1` p. 1 (which gives all four typist-slip holes -> **`31/31`**) and the marginal pencil glosses on `5.528.2` (`45/45`), all `94/94` words are confirmed.
+Status: **read** since 30 December 2026: `92` of `94` cipher words, four of them from the slip of the time filed with `DCXXI.4.382.1`. By the key alone (`88` of `94` cipher words exact = **`93.6%`** by key alone across all four letters; two letters `100.0%`, one `95.6%`, one `87.1%`; `0` transcription doubts; image-alone key count equals main count `88/94`). All four letters also carry contemporary 1922 archival decipherments in CEHM-Carso Fondo DCXXI: with the handwritten slip on `DCXXI.4.382.1` p. 1 (which gives all four typist-slip holes -> **`31/31`**) and the marginal pencil glosses on `5.528.2` (`45/45`), all `94/94` words are confirmed.
+
+30 December 2026: `DCXXI.4.382.1` set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 31 of 31; all four letters are now read.
 
 - **Archive:** Centro de Estudios de Historia de México Carso (CEHM-Carso), Mexico City, Fondo DCXXI (Archivo de Félix Díaz). An addition to `targets/carlos1924`.
 - **Documents:**

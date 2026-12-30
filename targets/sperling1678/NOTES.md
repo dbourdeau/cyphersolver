@@ -7,6 +7,8 @@ Halland och Blekinge*, SE/RA/1134/12/1/9 (image series R0003391, public domain m
 `https://lbiiif.riksarkivet.se/arkis!R0003391/manifest`). Göran Sperling, commandant of Malmö, to Charles XI with the army.
 Three letters with short numerical cipher passages, all bare (six more were added on 25 Dec 2026; see the last section):
 
+30 December 2026: the letters of 8 and 10 July 1678 set to read by the rule of issue #4889 (words written over the cipher at the time count). 40 of 40 and 39 of 41. All nine letters: 203 of 208 (97.6%), 196 by the key alone. Catalogue 5518 (41 of 44) stays read in part.
+
 | catalogue | date | images | cipher tokens (counted here) |
 |---|---|---|---|
 | 5519 | Malmö, 4 July 1678 | 00007R-00008L (copy headed "Copia Malmö 4 Julÿ 1678"; cipher on 8L) | 61 |
@@ -230,4 +232,4 @@ message. The chancery wrote its decipherment on both letters (section of 25 Dec 
 - The key, the transcriptions and the readings are unchanged. The words are those that Andrew Beling's agents reported from the leaves (PR #3984). We opened no
   image for this recount, and no person has checked the glosses.
 - Catalogue 5518 stays at 41 of 44: it has no words above and no second copy.
-- The folder's `fraction_read` (0.942) stays the count by the key alone: 196 of 208. With the seven words it is 203 of 208 (0.976).
+- By the key alone the folder is 196 of 208 (0.942). With the seven words it is 203 of 208 (0.976), which is now its `fraction_read`.

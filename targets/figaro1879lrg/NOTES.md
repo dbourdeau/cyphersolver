@@ -1,6 +1,8 @@
 # Le Figaro L. R. G. / L. G. R. Personal Notices Series (1879–1882; 11 Notices)
 
-Status: no write-up (read from existing decipherment; by Daniel Navarro Leiva, 6 Dec 2026). Measured: read in part (142/155 words = 91.6% exact across 11 L. R. G. / L. G. R. notices, 13 holes; 710/716 units exact in mechanical replay, plus one open code: the printed `o` in cat. 5740).
+Status: no write-up (read from existing decipherment; by Daniel Navarro Leiva, 6 Dec 2026). Measured: read in part (141/154 words = 91.6% exact across 11 L. R. G. / L. G. R. notices, 13 holes; 710/716 units exact in mechanical replay, plus one open code: the printed `o` in cat. 5740).
+
+30 December 2026: cat. 5740 set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). It has 18 words, not 19 (*triste*, cut by the line end, had been counted twice), 16 of them read. The total is 141 of 154.
 
 ## 1. Series consolidation & prior work
 - Consolidates the 11 L. R. G. notices (`5845`, `5849`, `5851`, `5853`, `5856`, `5862`, `5863`, `5566`, `5740`, `5741`, `5742`; superseding `#2861`–`#2865`, `#2867`–`#2868`, `#2879`, `#2892`) into one folder per `#2495` point 5.
@@ -26,7 +28,7 @@ Each `notices/<n>/control.py` compares the notice's key with 5,000 permutations 
 - [x] known-keys: applied Daniel Navarro Leiva's published L. R. G. table (`key.tsv`, without printer-slip additions) across all 11 notices.
 - [x] print: checked `Dani-Navarr0/Ciphers` (6 Dec 2026) and `#2435` (`PRIOR_ART.md`).
 - [x] key-rebuild: verified unified mechanical replay (`replay.py`, `docs/_replay.py figaro1879lrg --check`) across all 11 notices.
-- [x] retry: reconciled word counts (5740 = 19 words, 5741 = 20 words, 5863 = 8 words with 4 marked endings) and verified every doubtful sign against the crops.
+- [x] retry: reconciled word counts (5740 = 18 words, 5741 = 20 words, 5863 = 8 words with 4 marked endings) and verified every doubtful sign against the crops.
 - [n/a] physical: all 11 notices are legible on the linked crops and read in full in sense.
 ## Added notices (5742 and 5845)
 

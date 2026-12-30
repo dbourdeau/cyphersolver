@@ -1,6 +1,8 @@
 # Dorotheum Postcard (June 1903, Catalogue #7159)
 
-Status: read in part (19 of 21 cipher words exact, 90.5%; 124 of 125 cipher units exact, 99.2%; 2 unconfirmed writer-slip holes).
+Status: read since 30 December 2026, by the short-text floor (19 of 21 cipher words exact, 90.5%; 124 of 125 cipher units exact, 99.2%; 2 unconfirmed writer-slip holes).
+
+30 December 2026: state set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). The count stays 19 of 21.
 
 ## Overview, Postal History, and Both Layers of "Doppelt chiffriert"
 

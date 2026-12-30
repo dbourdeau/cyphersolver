@@ -2,6 +2,8 @@
 
 **Read in part.** 3 telegrams of the Millán line, all in one four-row table, ZFLH. 60 of 85 cipher words are read (70.6%); the 25 holes are listed with their blockers under Remaining gaps.
 
+30 December 2026: telegram 5763 set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). 7 of 8 words. 5758 and 5762 stay read in part.
+
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
 | [5758](telegrams/5758/reading.md) | 1916-05-08 | Agustín Millán → Álvaro Obregón | 56 | 20 | 64.3% | [English](telegrams/5758/translation.md) |

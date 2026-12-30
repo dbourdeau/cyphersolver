@@ -2,6 +2,8 @@
 
 Status (26 Dec 2026): read in part: 889 of 928 cipher words (95.8%) in fifteen texts, counted on key v5 alone (key v4 with five values glossed by the chancery on other letters; see "26 Dec 2026: key v5"); under the bar: catalogue 5973 (49 of 52), 10 May (96 of 102), 11 June (27 of 32) and 23 June 1679 (53 of 58); 12 February (the whole letter, 136 of 143) and 25 March (29 of 29) now pass. Before: 789 of 831 cipher words (94.9%) in fifteen letters, counted on key v4 alone (818 with the chancery's own words). Under the bar on the key alone: catalogue 5973 (49 of 52) and the letters of 12 February (43 of 46), 25 March (26 of 29), 10 May (93 of 102), 11 June (27 of 32) and 23 June 1679 (52 of 58). The six catalogued letters: 481 of 494 (97.4%). Written up 22 Dec 2026 (docs/sperling1679.html).
 
+30 December 2026: 10 May, 11 June and 23 June 1679 set to read by the rule of issue #4889 (words written over the cipher at the time count): 102 of 102, 32 of 32 and 58 of 58. All fifteen letters: 905 of 928 (97.5%), 889 by the key alone. Only 25 May 1679 (catalogue 5973, 49 of 52) stays read in part.
+
 Catalogue 5871, 5872, 5873, 5891, 5973, 5974.
 
 Stockholm, Riksarkivet, *Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne,
@@ -433,4 +435,4 @@ words that the key does not give whole count now. The count by the key alone sta
 - The key, the transcriptions and the readings are unchanged. The words are those that Andrew Beling's agents reported from the leaves (PR #3984). We opened no
   image for this recount, and no person has checked the glosses.
 - Catalogue 5973 stays at 49 of 52: it is a doublet without words above, and no glossed copy of it is known.
-- The folder's `fraction_read` (0.958) stays the count by the key alone: 889 of 928. With the sixteen words it is 905 of 928 (0.975).
+- By the key alone the folder is 889 of 928 (0.958). With the sixteen words it is 905 of 928 (0.975), which is now its `fraction_read`.

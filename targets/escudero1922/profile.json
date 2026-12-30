@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "target": "escudero1922",
+ "title": "Three letters of M. Escudero to Félix Díaz, October to December 1922, with his reversed and numbered alphabets (CEHM-Carso DCXXI)",
+ "documents": [
+  {
+   "id": "DCXXI.6.624.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.6.624.2",
+   "date": "5 October [1922]",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "M. Escudero -> \"P. H. Suarez\" [Félix Díaz]",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true,
+    "source": "A pencil gloss at the foot gives \"Almirante / Amador Cárdenas\"."
+   },
+   "length": {
+    "tokens": 3,
+    "distinct": 3,
+    "unit": "code groups",
+    "measured": true,
+    "file": "words_DCXXI.6.624.2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/624/2/DCXXI.6.624.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription from the scan, made before his groups were opened; 23 units, 15 figures agree with his file, the letter run is ours only."
+   }
+  },
+  {
+   "id": "DCXXI.7.672.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.672.1",
+   "date": "20 November [1922]",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "M. Escudero -> \"Sr. D. W.... R...\"",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "partial": true,
+    "source": "Pencil glosses in a period hand over most cipher words and in the left margin."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 22,
+    "unit": "mixed",
+    "measured": true,
+    "file": "words_DCXXI.7.672.1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/672/1/DCXXI.7.672.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription; 7 letter runs differ from his groups (5 ours at 3-6x, 2 unresolved under the pencil); one of ours (672.15) corrected to his after the re-check."
+   }
+  },
+  {
+   "id": "DCXXI.7.682.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.682.1",
+   "date": "1 December [1922]",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "M. Escudero -> \"P. H. Suarez\" [Félix Díaz]",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 6,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Two slips in a period hand filed with the letter (scans 0001, 0003) give the cipher words in clear."
+   },
+   "length": {
+    "tokens": 55,
+    "distinct": 53,
+    "unit": "mixed",
+    "measured": true,
+    "file": "words_DCXXI.7.682.1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/682/1/DCXXI.7.682.1.0005.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription; 381 units, all 364 figures he reads agree; the 13 figures 01-11 outside the held key are read by key_extension.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "monoalphabetic"
+  ],
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "summary": "Cipher words inside clear letters, spelled with two alphabets used together, the alphabet reversed in letters (W=a ... 7=z) and the numbers 14=a ... 40=z, with 01-03 = x-z and figures plus four in the 1 December letter.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "George Lasry, The WWI Cipher Repository, messages 15922, 15942 and 15947, December 2026; given to this project in his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b). Used only for the unit-by-unit comparison, after our transcription and decryption. The letters also carry period glosses (672.1, 624.2) and period slips (682.1)."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "published reading",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Daniel Bourdeau set the task (targets from George Lasry's file, read with keys the repository holds). No person checked the transcription or the reading.",
+  "tools": [
+   "decode.py",
+   "compare.py",
+   "PIL crops"
+  ],
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5), a subagent of the session"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Scans of DCXXI.6.624.2, 7.672.1 and 7.682.1 fetched by curl from the CEHM visor, every page until 404 (1, 2 and 6 pages), 2 s apart.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Cipher words transcribed from the scans at 1-6x crops, letter by letter, before his groups were opened: 3, 23 and 55 cipher words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The held key of targets/escudero1921 (reversed letters W=a..7=z and numbers 14=a..40=z) applied by decode.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "The figures 01, 02, 03 and 04-11 of DCXXI.7.682.1, outside the held key, read as x, y, z and as figures written plus four, from Oaxaca/México, Gabay, Espinoza/Domínguez/Jiménez and the 350 and 57 of the period slip (key_extension.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Our values compared with the period pencil glosses of 672.1, the gloss of 624.2 and the slips of 682.1: every glossed word agrees (Mallén written for the gloss's Mayén).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Unit-by-unit comparison with George Lasry's groups (compare.py, comparison.tsv): 15/16, 11/40 and 364/381 units agree; the rest are letter runs and extension figures he leaves unread; 8 transcription differences in 672.1.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Each of the 8 differences re-checked on the scan at 3-6x: 5 ours, 1 his (672.15 C, corrected in our transcription), 2 unresolved under the pencil gloss (672.09, 672.13).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Spanish set back into the clear sentences and translated into English (reading.md).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "method": "read from existing decipherment",
+  "method_basis": "George Lasry read these letters first (Dec 2026). Here they are re-read from our own transcription with the key of targets/escudero1921, held in this repository before his file arrived; his groups were used only for the comparison.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key": "recovered",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 81 of 81 cipher words read (71 of 81 by the held key alone; the other 10 by key_extension.tsv)",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "grades": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "independent verification",
+   "key confirms"
+  ],
+  "first_break": false,
+  "notes": "His groups read only the figures; the reversed-letter runs (1 in 624.2, all 22 runs of 672.1, 4 in 682.1) are read here by the held key. In 672.1 he reads 11 of 33; we read all 23 cipher words. No write-up: read by others first.",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12",
+    "note": "First modern reading of these letters, on The WWI Cipher Repository, with his transcription, groups and translation.",
+    "source": "WWI Cipher Repository; his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b)",
+    "published": true
+   },
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "Escudero's two alphabets and their mixed use, research/hunt_2026-12-23/mexico5, as targets/escudero1921 records it."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-29",
+    "note": "First transcription and reading of DCXXI.3.247.2 with the composite two-alphabet key, targets/escudero1921."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-28",
+    "note": "The reversed-letter alphabet with A = w, 9 = x, targets/escudero1923."
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-27",
+    "note": "Lead 12918 lists DCXXI.6.624.2.",
+    "covers": "DCXXI.6.624.2"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1922",
+    "note": "The pencil glosses of 624.2 and 672.1 and the slips of 682.1; used to confirm doubtful signs and the extension."
+   }
+  ],
+  "key_file": "key_extension.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.6.624.2",
+    "label": "DCXXI.6.624.2, 5 October [1922]",
+    "reading_review": {
+     "grade": "A",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Three cipher words, a title and a name, read in the clear sentence; the foot gloss agrees."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 3,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "The admiral (pencil: Amador Cárdenas) can count on all the men of his region and will lead them if Díaz agrees."
+   },
+   {
+    "doc": "DCXXI.7.672.1",
+    "label": "DCXXI.7.672.1, 20 November [1922]",
+    "reading_review": {
+     "grade": "A",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Every cipher word reads as a name or word that fits its sentence; the period glosses agree. Two signs doubtful under the gloss (672.09, 672.13)."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 23,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Medina Barrón is arranging the surrender of Cástulo [Hernández] and claims popularity in the army; Mario holds on; failures with Don Aristeo; Viesca Arispe of San Antonio asks for money; Calero; Mr Leví."
+   },
+   {
+    "doc": "DCXXI.7.682.1",
+    "label": "DCXXI.7.682.1, 1 December [1922]",
+    "reading_review": {
+     "grade": "B",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Connected sentences throughout; ten words read only with key_extension.tsv (81.8% by the held key alone); the period slips agree."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 55,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Report of supporters ready to rise: Caraveo for San Luis Potosí, 350 men in the Oaxaca sierra under Vidal Tenorio, Querétaro and San Luis ready, Villa and Frías, Luis Felipe Domínguez for Tabasco, Blanquet, Maure and Villar, the flag of the 1857 Constitution, Cantú, García Cuéllar, Mena, the Gabays.",
+    "note": "read_share 1.0 counts key_extension.tsv; by the held key alone it is 45/55 = 0.818."
+   }
+  ]
+ }
+}

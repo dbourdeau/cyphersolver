@@ -2,6 +2,8 @@
 
 Status: no write-up. 13 of 14 cipher words come whole from the attested key (93%). The letters were deciphered in the edition of 1860. This folder holds corrections only.
 
+30 December 2026: the letter of 12 June 1635 set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). All three letters are now read.
+
 Contributed by warrofua (issue #3825; CC BY 4.0 by the statement in issues #3719 and #3726, 25 Dec 2026).
 
 ## What it is
@@ -14,7 +16,7 @@ The editor's key: letters from 30 to 82 in regular pairs and threes, short words
 
 | document | words whole / all | share | state |
 |---|---|---|---|
-| laud12jun1635: William Laud to Thomas Wentworth, 12 June 1635 (p. 145) | 9/10 | 90.0% | read in part |
+| laud12jun1635: William Laud to Thomas Wentworth, 12 June 1635 (p. 145) | 9/10 | 90.0% | read (one hole, short text) |
 | laud1638: William Laud to Thomas Wentworth, June 1638 (p. 453) | 3/3 | 100.0% | read |
 | laudmar1639: William Laud to Thomas Wentworth, March 1638/9 (p. 543) | 1/1 | 100.0% | read |
 

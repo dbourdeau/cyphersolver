@@ -4,6 +4,8 @@ A French text of about 3,390 numbers, between other papers of Adriaan Pauw and J
 
 **This text was not lost, and no first reading is claimed.**
 
+30 December 2026: `1635-01` and `1635-06-19` set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 768 of 770 (726 by the frozen key alone) and 195 of 195 (143 by the key alone). The class stays already solved.
+
 - It stands in clear in inv. 3907 on the leaves around the cipher (scans 0358 right, 0359 left, 0361 right), and again in inv. 4563 just before it (scans 0264 to 0266 left).
 - Nearly all of it is in print, almost word for word, in the treaty signed in Paris on 8 February 1635 (Du Mont, *Corps universel diplomatique*, VI, part 1): article I (the armies), article IX (peace and truce), and a secret article of the same day (the last paragraph).
 
@@ -44,7 +46,7 @@ The hashed gloss files are left as they were, with that error.
 
 ## Count
 
-With the frozen key alone: 770 words, elided words counted apart. 21 have a slip of the cipher clerk (*recetoir* for *recevoir*, *oayx* for *payx*), and 23 are signs or number codes that the glossed page does not give (*ao* the States, 244 Germany, the numbers of troops). That leaves 726 of 770 (94.3%), so the profile says "read in part" for the decode. The clear copies settle the rest. The clerk wrote two short passages twice.
+With the frozen key alone: 770 words, elided words counted apart. 21 have a slip of the cipher clerk (*recetoir* for *recevoir*, *oayx* for *payx*), and 23 are signs or number codes that the glossed page does not give (*ao* the States, 244 Germany, the numbers of troops). That leaves 726 of 770 (94.3%), so the profile said "read in part" for the decode until 30 December 2026. The clear copies settle the rest. The clerk wrote two short passages twice.
 
 ## What the comparison shows
 
@@ -70,7 +72,7 @@ Two Claude agents copied the numbers blind, without the key: the same on all 3,3
 
 ## Remaining gaps
 
-- Inv. 3907 was not collated number by number.
+- Inv. 3907 was not collated number by number; it was compared at the slips only (30 December 2026).
 - The same key serves in other letters of the register: Pauw, 8 September 1634 (scans 0123-0126); January and February 1635 (scans 0258, 0262, 0272-0275). They were looked at in reduced images: every cipher group seen has its gloss. The letter of the States to the Prince of 19 June 1635 (scans 0355-0357) is treated in the section below.
 - The search for more cipher used machine transcriptions, which miss pages.
 

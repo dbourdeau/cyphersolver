@@ -2,6 +2,8 @@
 
 Status: **decoded, not read**. The key alone gives 194 of 215 cipher words letter for letter. With the words on the slips of the time (rule of issue #4889, recount of 30 December 2026) the count is 93 of 98 for the letter of March, one word under the bar, and 116 of 117 for the letter of May. Both letters were deciphered at the time, and the system was already known in this repository. An AI reviewer graded the texts at the merge, B and A (PR #4621); no person has checked them.
 
+30 December 2026: the letter of May (DCXXI.9.858.1) set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 116 of 117; the words come from the slips of the time. The letter of March (93 of 98) is one word under the bar and keeps its state.
+
 CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in clear; names and key words are in a letter cipher. Lead 12920. Years in square brackets are not on the letter.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [period slips](period_slips.tsv) · [checks](verification/) · readings and English in [texts/](texts/)
@@ -9,7 +11,7 @@ CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in
 | Letter | Date | To | Key alone | Key, or word on the slip | State |
 |---|---|---|---|---|---|
 | [DCXXI.8.791.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/791/1/DCXXI.8.791.1.0001.jpg) | 18 March [1923] | "Señor D. W. R" | 86 of 98 | 93 of 98 | decoded, not read |
-| [DCXXI.9.858.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/9/858/1/DCXXI.9.858.1.0001.jpg) | 22 May [1923] | "Señor P. H. Suarez" (Félix Díaz) | 108 of 117 | 116 of 117 | decoded, not read |
+| [DCXXI.9.858.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/9/858/1/DCXXI.9.858.1.0001.jpg) | 22 May [1923] | "Señor P. H. Suarez" (Félix Díaz) | 108 of 117 | 116 of 117 | read (30 December 2026) |
 
 ## Prior work
 - **The two letters were deciphered when they arrived.** Slips with the clear words are filed with both: 791 images .0003 to .0005, 858 images .0004 to .0006. They are copied in [period_slips.tsv](period_slips.tsv); they are not our reading. Lead 12920, which is ours, said "No reading seen" and links page 1 only.

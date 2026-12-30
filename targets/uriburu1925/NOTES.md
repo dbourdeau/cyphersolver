@@ -3,6 +3,8 @@
 Status: read in part. 42 of 50 cipher words come out of the key letter for letter (84.0%); the other 8 are slips of the writer, and each word is known from the sense or a gloss.
 Key state: recovered. Letters exchanged in pairs: A-L, E-M, I-C, O-S, U-B, N-W, D-X, G-Z; every other letter stands for itself.
 
+30 December 2026: the letter of 25 November 1925 (DCXXI.12.1190.1) set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). 8 of 9 words. 1157.1 (2 of 4) and 1194.1 (9 of 14) stay read in part.
+
 CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo DCXXI, the papers of General Félix Díaz. 11 letters, in clear Spanish except for some names and words, which are enciphered by exchanging letters in pairs.
 
 [Key](key.tsv) · [the cipher words, as written](transcription.txt) · [every word with its decode](words.tsv) · [readings and English](texts/) · [script](scripts/build.py)
@@ -18,7 +20,7 @@ CEHM-Carso (Centro de Estudios de Historia de México Carso, Mexico City), Fondo
 | [DCXXI.12.1153.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1153/2/DCXXI.12.1153.2.0001.jpg) | 13 July 1925 | J. Ziegner Uriburu, Los Angeles, to Félix Díaz ("Muy estimado General y fino amigo") | 1 | 1 | read |
 | [DCXXI.12.1157.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1157/1/DCXXI.12.1157.1.0001.jpg) | 21 July 1925 | J. Ziegner Uriburu, Los Angeles, to Félix Díaz, New Orleans | 4 | 2 | read in part |
 | [DCXXI.12.1163.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1163/1/DCXXI.12.1163.1.0001.jpg) | 6 August 1925 | J. Ziegner Uriburu, Los Angeles, to Félix Díaz, New Orleans | 1 | 1 | read |
-| [DCXXI.12.1190.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1190/1/DCXXI.12.1190.1.0001.jpg) | 25 November 1925 | J. Ziegner Uriburu, Los Angeles, to an unnamed friend ("Muy estimado amigo"; Green is named in the third person) | 9 | 8 | read in part |
+| [DCXXI.12.1190.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1190/1/DCXXI.12.1190.1.0001.jpg) | 25 November 1925 | J. Ziegner Uriburu, Los Angeles, to an unnamed friend ("Muy estimado amigo"; Green is named in the third person) | 9 | 8 | read (one hole, short text) |
 | [DCXXI.12.1194.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/12/1194/1/DCXXI.12.1194.1.0001.jpg) | 3 December 1925 | J. Ziegner Uriburu, Los Angeles, to an unnamed friend ("Muy estimado amigo") | 14 | 9 | read in part |
 
 The count: a cipher word counts as exact when the pairs turn the letters on the sheet into the word (accents and case aside). `python scripts/build.py` writes `texts/decryption.tsv` and prints the counts. In the reading files ⟦ ⟧ marks a cipher word, `[?word]` a hole.

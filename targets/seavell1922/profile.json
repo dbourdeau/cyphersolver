@@ -1,0 +1,244 @@
+{
+ "schema_version": 1,
+ "target": "seavell1922",
+ "title": "M. Seavell to Félix Díaz, Mexico City, 5 November 1922: arrest, prison and a new address, in the Seavell number and letter alphabets (CEHM-Carso DCXXI.7.652.2)",
+ "documents": [
+  {
+   "id": "DCXXI.7.652.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.652.2",
+   "date": "5 November 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "M. Seavell -> \"señor General\" [Félix Díaz]",
+   "places": {
+    "from": "Mexico City",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "A period pencil decipherment on a Postal Telegraph form filed with the letter (scan 0001) gives the cipher passages in clear."
+   },
+   "length": {
+    "tokens": 78,
+    "distinct": 74,
+    "unit": "mixed",
+    "measured": true,
+    "file": "words_DCXXI.7.652.2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/652/2/DCXXI.7.652.2.0003.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription, made with the period slip in view (it was used to segment run-together signs and to tell letter O from figure 0); 397 signs in 78 words. Measured tokens are cipher words."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "monoalphabetic"
+  ],
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "summary": "Words spelled with two alphabets used together: numbers 04 = a ... 30 = z, and the alphabet turned round (figures 6 ... 0 = a ... g, letters Z ... H = h ... z); figures in clear written as the letters a ... g.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": 43
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "George Lasry, The WWI Cipher Repository, message 15934, December 2026; given in his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b). Used only for the comparison, after our transcription and decryption. The letter also carries a period pencil decipherment (scan 0001), which was used."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext",
+   "published reading"
+  ],
+  "attack": "sibling key",
+  "human_role": "Daniel Bourdeau set the task (targets from George Lasry's file, read with keys the repository holds; test the proposed seavell1923 key). No person checked the transcription or the reading.",
+  "tools": [
+   "decode.py",
+   "compare.py",
+   "PIL crops"
+  ],
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5), a subagent of the session"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Scans 0001-0003 of DCXXI.7.652.2 fetched by curl from the CEHM visor until 404, 2 s apart; 0001 is a period pencil decipherment, 0002 its printed verso, 0003 the letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "397 signs in 78 cipher words transcribed from scan 0003 at 1-5x, before his groups were opened; the period slip used to segment run-together signs and to tell O from 0.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of targets/seavell1923 applied: its number alphabet (key.tsv), the letter signs of letters_1922/key.tsv and the turned-round rule stated in letters_1922/README.md (decode.py): 73 of 78 words read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Letters a-g written for figures (FA = 16, b and B = 5, a = 6) read from the slip (key_extension.tsv): 4 more words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Test of the proposed seavell1923 key against the period slip: all 19 numbers that occur (04-26) and every letter sign fit, apart from five typing slips (24 for n twice, 11 for i twice, R for P). Known-plaintext, not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Comparison with George Lasry's 221 groups (compare.py, aligned on the typed characters): 200 agree, 5 ours only, 7 key differs, 9 transcription differs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Every difference re-checked at 2-5x: 12 ours, 4 unresolved (stray or overtyped marks), none his.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Spanish set in the clear sentences and translated (reading.md).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "method": "read from existing decipherment",
+  "method_basis": "George Lasry read this letter first (Dec 2026). Here it is re-read from our own transcription with the key of targets/seavell1923, held before his file arrived; the letter tests that proposed key against the period slip and confirms it.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key": "recovered",
+  "fraction_read": 0.987,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 77 of 78 cipher words (73 of 78 by the held key alone; 4 by key_extension.tsv); word 38 (\"el 28\") unread",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "grades": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "independent verification",
+   "key confirms"
+  ],
+  "first_break": false,
+  "notes": "Validates the proposed seavell1923 number alphabet and the letters_1922 letter layer (known plaintext from the period slip). No write-up: read by others first.",
+  "gaps": [
+   {
+    "item": "word 38, \"el 28\" (e 1 E o2)",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "units 32, 47, 90: stray or overtyped marks",
+    "blocker": "illegible"
+   }
+  ],
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12",
+    "note": "First modern reading of these letters, on The WWI Cipher Repository, with his transcription, groups and translation.",
+    "source": "WWI Cipher Repository; his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b)",
+    "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "The Seavell number alphabet, proposed in targets/seavell1923 (key.tsv)."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-28",
+    "note": "The letter signs and the turned-round rule of targets/seavell1923/letters_1922 (key.tsv, README.md)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1922",
+    "note": "The pencil decipherment on scan 0001, used as plaintext for the key test."
+   }
+  ],
+  "key_file": "key_extension.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.7.652.2",
+    "label": "DCXXI.7.652.2, 5 November 1922",
+    "reading_review": {
+     "grade": "B",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Connected sentences throughout; one hole (el 28); typing slips noted; the period slip agrees."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.987,
+    "cipher_words": 78,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Seavell went to Puebla; on the 16th he was arrested by the garrison headquarters after his house was searched, held 5 days and handed to the Attorney General; freed through his lawyer, rearrested on the 28th and held 5 days in Belem prison; the police know of the work; new address c/o Mrs Louise Neville, Hollywood, and The Equitable Life Ins. Co., Mexico City."
+   }
+  ]
+ }
+}

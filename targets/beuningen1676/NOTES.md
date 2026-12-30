@@ -1,9 +1,11 @@
 # Coenraad van Beuningen to Gaspar Fagel, 23 May/2 June 1676
 
-Status: read in part. The full text of the letters of June, September and November 1674 is known from their period decipherments; 545 of the 547 cipher groups of 1674 count as read, 517 by the key alone (counts below). The states of the letters are left as they were. The letter of June 1676 is read in part; **key recovered based on adjacent plaintext**. No earlier reading of
+Status: read in part. The full text of the letters of June, September and November 1674 is known from their period decipherments; 545 of the 547 cipher groups of 1674 count as read, 517 by the key alone (counts below). The five letters of 1674 are read; the letters of June and October 1676 are read in part; **key recovered based on adjacent plaintext**. No earlier reading of
 this letter was found in the sources checked, and it has no contemporary decipherment. The extent is **PARTIAL**: the
 reading does not meet the repository's bar unconditionally.
 Decipherment by **Feyseel Nur (with Claude and Codex)**; added 5 October 2026.
+
+30 December 2026: the letters of 19 June, 11 September and 27 November 1674 set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count).
 
 ## Document and key
 

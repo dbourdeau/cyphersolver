@@ -1,6 +1,8 @@
 # hpbk1901: Mabeyn to the Yemen vilayet, System B, April 1901: HPBK 483 and 599 (catalogue 2577)
 
-Status: in progress (round-31 review, 9 Dec 2026): 135 of 143 cipher words (0.944); 483 is 73/77 (0.948) and 599 is 62/66 (0.939), both read in part. Read from existing decipherment: the fair copies HPBK 1282 (483) and 725/748 (599) and the clerk's glosses on both sheets.
+Status: in progress (no page yet). Both sheets are read since 30 December 2026: 141 of 143 cipher words (0.986) with the glosses and fair copies of the time. By the key alone (round-31 review, 9 Dec 2026) 135 of 143 (0.944); 483 is 73/77 (0.948) and 599 is 62/66 (0.939). Read from existing decipherment: the fair copies HPBK 1282 (483) and 725/748 (599) and the clerk's glosses on both sheets.
+
+30 December 2026: 483 (76 of 77) and 599 (65 of 66) set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count).
 
 - **Credit:** `impossiblebearclaw`, working with Google Gemini (PRs #1570 and #1613; the commits are authored as `zambrjan`). Brice Dudout's independent blind reading of 599 (frozen with FreeTSA on 3 Dec 2026; his comment on PR #1570) was reconciled in PR #1613.
 - **Why a separate folder:** these two sheets use the System B table of `hpbk1896` (catalogue 2646), and hpbk1896's NOTES list them as untranscribed. That target is written up, so in the round-31 split (one key, one folder) they were moved out of `mabeyn1902` into this sibling rather than into its page. `hpbk1896/NOTES.md` links here. The System A sheets of `mabeyn1902` (550, 595) are now in `mabeyn1901/sheets_550_595_772/`. The contributor's full notes stay in `mabeyn1902/NOTES.md`, and the earlier profile is in `mabeyn1902/profile.pre-split.json`.
@@ -25,7 +27,7 @@ The count is 143 cipher words inside the brackets with 8 holes, 135 of 143 (0.94
 - 483 is 73/77: 711 twice, 765 and 69 are open codes, and `تن[ق>ك]ه` is a corrected word.
 - 599 is 62/66: `[?778]` is an open code, two words have a supplied ن, and `ك[و>ن]د` is pencil 36 glossed ن.
 
-A word broken at a line end counts as two words. Joined up, the shares fall slightly (483 about 67/71). Both sheets are read in part.
+A word broken at a line end counts as two words. Joined up, the shares fall slightly (483 about 67/71). By this count both sheets are read in part; with the words of the time they are read (30 December 2026).
 
 ## HPBK 483 page 2 (gokalpselamet, 10 Dec 2026)
 

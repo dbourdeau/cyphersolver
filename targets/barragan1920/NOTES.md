@@ -4,6 +4,8 @@ FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, movimiento revolu
 
 **Read in part.** 58 of 72 cipher words are sure (81 %).
 
+30 December 2026: `t2`, the third form, set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words). 7 of 8 words. The first two forms (51 of 64) stay read in part.
+
 [First two forms, PDF p. 15-16](texts/t1_reading.md) ([English](texts/t1_translation.md), [scan](https://econtent.unm.edu/digital/api/collection/fapecft/id/5841/download#page=15)) · [Third form, PDF p. 17 (held out)](texts/t2_reading.md) ([English](texts/t2_translation.md), [scan](https://econtent.unm.edu/digital/api/collection/fapecft/id/5841/download#page=17))
 
 | Text | Groups | Cipher words | Sure | Restored | Not read |

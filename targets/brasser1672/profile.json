@@ -67,7 +67,7 @@
   },
   {
    "id": "june1672",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Grand Pensionary Johan de Witt), inv. 1624, scans 129-132 (cipher on scan 129, right page)",
    "date": "21 June 1672",
    "year": 1672,
@@ -98,7 +98,7 @@
   },
   {
    "id": "feb1672dup",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Grand Pensionary Johan de Witt), inv. 1624, scans 33-35 (a duplicate in a clerk's hand; cipher on scans 33 right and 34 left)",
    "date": "9 February 1672",
    "year": 1672,
@@ -296,10 +296,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.912,
+  "fraction_read": 0.949,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 268 of 294 cipher words (0.912) across the four letters, with 14 of 15 key-alone holes of dewitt (3 July 1672) verified in the States General clerk's decipherment of the parallel 3 July report (parallel/decipherment_1672.txt; clear_words_2026-12-30.tsv): dewitt 197 of 198 (0.995, 1 hole [?simpelijck], where the States General copy has 'simpel'), May 28 of 40, June 28 of 39, Feb duplicate 15 of 17. Strict key-alone count (count_words.py / COUNTS.json, unchanged): 254 of 294 (0.864; dewitt 183 of 198 = 0.924).",
+  "fraction_read_source": "279 of 294 cipher words (0.949): dewitt 197 of 198, May 28 of 40, June 37 of 39 (clear duplicate, inv. 1624 scans 130-131), February duplicate 17 of 17 (glossed original), recount_2026-12-30/. Before the June and February recount: recount.py --check (30 Dec 2026, PR #4889 rule): 268 of 294 cipher words (0.912) across the four letters, with 14 of 15 key-alone holes of dewitt (3 July 1672) verified in the States General clerk's decipherment of the parallel 3 July report (parallel/decipherment_1672.txt; clear_words_2026-12-30.tsv): dewitt 197 of 198 (0.995, 1 hole [?simpelijck], where the States General copy has 'simpel'), May 28 of 40, June 28 of 39, Feb duplicate 15 of 17. Strict key-alone count (count_words.py / COUNTS.json, unchanged): 254 of 294 (0.864; dewitt 183 of 198 = 0.924).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -392,10 +392,12 @@
     "reading": "reading_june1672.md",
     "translation": "translation_june1672.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.718,
+    "state": "read",
+    "note": "Recount of 30 Dec 2026, words of the time counted (issue #4889): 37 of 39, 2 hole(s); the figures before it are by the key alone.",
+    "floor_used": true,
+    "read_share": 0.9487,
     "cipher_words": 39,
-    "holes": 11,
+    "holes": 2,
     "summary": "Brasser reports in cipher that the Emperor has resolved to help the Elector of Brandenburg with fifteen thousand men without waiting for the Elector's own notification, and that the Republic's holding out would weigh with the Duke.",
     "clear_markup": "{}"
    },
@@ -408,10 +410,11 @@
     "reading": "reading_feb1672dup.md",
     "translation": "translation_feb1672dup.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.882,
+    "state": "read",
+    "note": "Recount of 30 Dec 2026, words of the time counted (issue #4889): 17 of 17, 0 hole(s); the figures before it are by the key alone.",
+    "read_share": 1.0,
     "cipher_words": 17,
-    "holes": 2,
+    "holes": 0,
     "summary": "Two short passages: the Duke's opinion of the States, and that he would not negotiate without being at the same time in a posture of defence.",
     "clear_markup": "{}"
    }
