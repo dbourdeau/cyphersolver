@@ -1,6 +1,6 @@
 # Reading
 
-Diplomatic reading of the Latin alchemical and medical recipe headings and openings containing vowel-digit cipher words in Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. germ. qu. 8 (dated 1482), ff. 125r, 125v, 126r, 130v, and 224r. Words containing Arabic vowel digits are printed in CAPITALS; the twelve words with a scribal slip, omitted consonant, or blotted vowel sign are bracketed (`[WORD]`) and counted as strict holes. Standard medieval Latin abbreviations and recipe numerals in the clear prose are expanded silently.
+Diplomatic reading of the Latin alchemical and medical recipe headings and openings containing vowel-digit cipher words in Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. germ. qu. 8 (dated 1482), ff. 125r, 125v, 126r, 130v, and 224r. Words containing Arabic vowel digits are printed in CAPITALS; the eight words with a scribal slip, descending `1`/`j` stroke in an `i`-slot, or blotted vowel sign are bracketed (`[WORD]`) and counted as strict holes. Standard medieval Latin abbreviations and recipe numerals in the clear prose are expanded silently.
 
 ## f. 125r
 
@@ -20,11 +20,11 @@ Item recipe unam partem LUNE et quattuor mercurii et fac amalgama; item recipe u
 
 PRO CINOBRIO. Bulias sal armoniacum in aceto, laua et sicca bene.
 
-[preparacio] [salis] [communis]. Imple ollam rudem de ipso SALE et pone in forti igne.
+PREPARACIO [salis] [communis]. Imple ollam rudem de ipso SALE et pone in forti igne.
 
 ## f. 130v
 
-QUOMODO [faciliter] FIAT UERUM AURUM. Recipe de [calce] [solis] CONBUSTI partem unam, SULFURIS partem unam, SALIS ARMONIACI soluti duplo tantum, et tere CALCEM illam donec totum imbibatur.
+QUOMODO FACILITER FIAT UERUM AURUM. Recipe de CALCE SOLIS CONBUSTI partem unam, SULFURIS partem unam, SALIS ARMONIACI soluti duplo tantum, et tere CALCEM illam donec totum imbibatur.
 
 ## f. 224r
 

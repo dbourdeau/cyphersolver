@@ -20,7 +20,7 @@
     "source": "No contemporary decipherment or printed reading found."
    },
    "length": {
-    "tokens": 91,
+    "tokens": 92,
     "distinct": 5,
     "unit": "symbols",
     "measured": true,
@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "UB Frankfurt open IIIF scans (manifest 3650177, canvases 3650431, 3650432, 3650433, 3650442, and 3650629; 2200 px wide).",
     "image_quality": "good",
-    "notes": "Two blind model readings of all five folios reconciled on 2200-px crops; 36 cipher words containing 91 vowel-digit tokens."
+    "notes": "Two blind model readings plus a full blind re-copy of all five folios on 2200-px crops after review; 36 cipher words containing 92 vowel-digit tokens."
    }
   }
  ],
@@ -78,71 +78,71 @@
    "AI agents"
   ],
   "first_date": "2026-12-29",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "kind": "transcription",
-   "what": "Two blind AI-agent readings of 2200-px UB Frankfurt IIIF scans across ff. 125r, 125v, 126r, 130v, and 224r identified all 36 vowel-digit cipher words and 12 scribal/blotting slips.",
+   "what": "Two blind AI-agent readings plus a full blind re-copy of all five folios (ff. 125r, 125v, 126r, 130v, 224r) at 2200-px resolution recovered all 36 vowel-digit cipher words (92 vowel digits), confirming four joined/looped readings (preparacio, faciliter, calce, solis) as complete on the page and isolating 8 remaining scribal/blotting holes.",
    "result": "worked"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "kind": "reading",
-   "what": "Recovered the five-vowel Arabic-numeral mapping (1=a, 2=e, 3=i, 4=o, 5=u/v) directly from ciphertext alone; 24 of 36 cipher words decode strictly with zero slips (36/36 transparent in context).",
+   "what": "Recovered the five-vowel Arabic-numeral mapping (1=a, 2=e, 3=i, 4=o, 5=u/v) directly from ciphertext alone; 28 of 36 cipher words decode strictly with zero slips (36/36 transparent in context).",
    "result": "partial",
    "technique": [
     "repeat/pattern analysis",
     "contextual inference"
    ]
   },
-  {"date": "2026-12-29", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 139 tokens, 22 types, la-letters order 4: reading -2.462 per letter; random keys -5.859 (z 5.9); key annealed onto shuffled ciphertext best -3.092 (mean -3.178, z 11.0); annealer on the real text -2.462. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 168 tokens, 22 types, la-letters order 4: reading -2.457 per letter; random keys -5.863 (z 5.5); key annealed onto shuffled ciphertext best -2.907 (mean -3.049, z 5.7); annealer on the real text -2.690. Verdict: pass. Exact 5! = 120 control.py: real=28/36, perm_mean=5.86, z=6.18, rank 1/120.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-29", "model": "la-letters", "file": "validation.tsv", "tokens": 139, "types": 22, "tokens_per_type": 6.32, "score": -2.462, "nulls": {"random keys": {"n": 200, "mean": -5.859, "sd": 0.573, "max": -4.307, "z": 5.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.178, "sd": 0.065, "max": -3.092, "z": 11.0, "p": 0.1429}}, "power": -2.462, "verdict": "pass", "notes": "claimed per-occurrence score -2.462; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.462"}, 
+ "outcome": {"validation": {"date": "2026-12-30", "model": "la-letters", "file": "validation.tsv", "tokens": 168, "types": 22, "tokens_per_type": 7.64, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -5.863, "sd": 0.616, "max": -4.316, "z": 5.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.049, "sd": 0.105, "max": -2.907, "z": 5.7, "p": 0.1429}}, "power": -2.69, "verdict": "pass", "notes": "claimed per-occurrence score -2.457; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.690"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The five vowel-digit values (1=a, 2=e, 3=i, 4=o, 5=u/v) were derived directly from the 36 enciphered Latin words across ff. 125r, 125v, 126r, 130v, and 224r without any key sheet or contemporary decipherment; every digit repeats 11 to 25 times across distinct words.",
-  "key_evidence": "All five late-15th-century Arabic numerals repeat 11 to 25 times across distinct Latin alchemical and medical terms (recipe, magnam, ferro, nitri, uiride eris, lune, sulfuris, cinobrio, sale, quomodo, fiat, uerum aurum, conbusti, salis armoniaci, calcem, pestilenciam) matching the surrounding clear recipes.",
+  "method_basis": "The five vowel-digit values (1=a, 2=e, 3=i, 4=o, 5=u/v) were derived directly from the 36 enciphered Latin words across ff. 125r, 125v, 126r, 130v, and 224r without any key sheet or contemporary decipherment; every digit repeats 12 to 25 times across distinct words.",
+  "key_evidence": "All five late-15th-century Arabic numerals repeat 12 to 25 times across distinct Latin alchemical and medical terms (recipe, magnam, ferro, nitri, uiride eris, lune, sulfuris, cinobrio, preparacio, sale, quomodo, faciliter, fiat, uerum aurum, calce, solis, conbusti, salis armoniaci, calcem, pestilenciam) matching the surrounding clear recipes.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.667,
+  "fraction_read": 0.778,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 24 of 36 cipher words exact (66.7%; 12 strict holes for scribal slips/blotting in the unique 1482 witness; 29/36 = 80.6% if the 5 descending 1/j strokes in i-slots are read as unenciphered homographic j)",
+  "fraction_read_source": "decode.py --check: 28 of 36 cipher words exact (77.8%; 8 strict holes for scribal slips/blotting in the unique 1482 witness; 33/36 = 91.7% if the 5 descending 1/j strokes in i-slots are read as unenciphered homographic j)",
   "verification": ["key confirms", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
     "who": "ajbeling",
     "role": "solution",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "note": "Andrew Beling (ajbeling), with AI agents: transcription, ciphertext-only key recovery, reading, and translation"
    }
   ],
   "gaps": [
    {
     "item": "W02 [laminam] (f. 125r)",
-    "blocker": "too-short",
-    "detail": "Descending 1/j stroke at char 4 instead of 3 (=i); unique 1482 witness."
+    "blocker": "needs-physical-access",
+    "detail": "Descending 1/j stroke at char 4 (with faint dot above) instead of 3 (=i); unique 1482 witness."
    },
    {
     "item": "W06 [laminam] (f. 125r)",
-    "blocker": "too-short",
+    "blocker": "needs-physical-access",
     "detail": "Descending 1/j stroke at char 4 instead of 3 (=i); unique 1482 witness."
    },
    {
     "item": "W09 [fixacione] (f. 125r)",
-    "blocker": "too-short",
+    "blocker": "needs-physical-access",
     "detail": "Garbled scribal form faxaen2 (missing -cio-, plain a/e); unique 1482 witness."
    },
    {
     "item": "W10 [salis] (f. 125r)",
-    "blocker": "too-short",
+    "blocker": "needs-physical-access",
     "detail": "Descending 1/j stroke at char 4 instead of 3 (=i); unique 1482 witness."
    },
    {
@@ -151,38 +151,18 @@
     "detail": "Final vowel heavily blotted/overwritten (not a clean 3); unique 1482 witness."
    },
    {
-    "item": "W19 [preparacio] (f. 126r)",
-    "blocker": "too-short",
-    "detail": "Scribal omission of c/t between 1 and 3; unique 1482 witness."
-   },
-   {
     "item": "W20 [salis] (f. 126r)",
-    "blocker": "too-short",
+    "blocker": "needs-physical-access",
     "detail": "Descending 1/j stroke at char 4 instead of 3 (=i); unique 1482 witness."
    },
    {
     "item": "W21 [communis] (f. 126r)",
-    "blocker": "too-short",
+    "blocker": "needs-physical-access",
     "detail": "Descending 1/j stroke at char 6 instead of 3 (=i); unique 1482 witness."
    },
    {
-    "item": "W24 [faciliter] (f. 130v)",
-    "blocker": "too-short",
-    "detail": "Scribal omission of c between 1 and 3; unique 1482 witness."
-   },
-   {
-    "item": "W28 [calce] (f. 130v)",
-    "blocker": "too-short",
-    "detail": "Scribal omission of second c (contrast complete c1lc2m on next line); unique 1482 witness."
-   },
-   {
-    "item": "W29 [solis] (f. 130v)",
-    "blocker": "too-short",
-    "detail": "Plain Bastarda e written instead of looped 4 (=o); unique 1482 witness."
-   },
-   {
     "item": "W36 [preseruatiuum] (f. 224r)",
-    "blocker": "too-short",
+    "blocker": "needs-physical-access",
     "detail": "Single 2/rotunda-r stroke between p and ser-ligature (omits r or e of pre-); unique 1482 witness."
    }
   ],
@@ -197,12 +177,12 @@
     "translation": "translation.md",
     "language": "la",
     "state": "read in part",
-    "read_share": 0.667,
+    "read_share": 0.778,
     "cipher_words": 36,
-    "holes": 12,
+    "holes": 8,
     "floor_used": false,
     "summary": "Thirty-six Latin alchemical and medical terms (iron water, saltpeter fixing, verdigris, silver-vitriol-sulfur amalgams, cinnabar, salt purification, gold-making, and Georg Swiczer's plague remedy) across five folios of a 1482 miscellany, enciphered with late-15th-century Arabic numerals 1-5 for the five vowels.",
-    "note": "Strict mechanical key-alone count: 24 of 36 cipher words exact (66.7%; 12 strict holes for unique-witness scribal slips and one blotted vowel; 29/36 = 80.6% if the five 1/j strokes in i-slots are read as unenciphered long j); 36 of 36 transparent in context."
+    "note": "Strict mechanical key-alone count: 28 of 36 cipher words exact (77.8%; 8 strict holes for unique-witness scribal slips and one blotted vowel; 33/36 = 91.7% if the five 1/j strokes in i-slots are read as unenciphered long j); 36 of 36 transparent in context."
    }
   ]
  }
