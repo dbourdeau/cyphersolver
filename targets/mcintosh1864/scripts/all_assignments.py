@@ -27,5 +27,8 @@ print('best other assignment:', rest[0][0], 'of', len(T), '= %.4f' % (rest[0][0]
 print('assignments with a count >= Musty\'s:', sum(1 for c, p in best if c >= base))
 sw = dict(musty); sw['6'], sw['7'] = sw['7'], sw['6']
 print('l and m swapped:', count(sw), 'of', len(T))
-d = [(t, mesure.dec(t, musty), mesure.dec(t, sw)) for t in T if mesure.ok(mesure.dec(t, musty)) != mesure.ok(mesure.dec(t, sw))]
-print('words that change when l and m are swapped:', len(d), d)
+d = [(t, mesure.dec(t, musty), mesure.dec(t, sw)) for t in T if mesure.dec(t, musty) != mesure.dec(t, sw)]
+print('groups changed by the l/m swap:', len(d), '| different words:', len({x[1] for x in d}))
+v = [x for x in d if mesure.ok(x[1]) != mesure.ok(x[2])]
+print('groups whose dictionary verdict changes:', len(v), '| lost:', sum(mesure.ok(x[1]) for x in v), '| gained:', sum(mesure.ok(x[2]) for x in v))
+for t, a, b in v: print(' ', a, '->', b, '(lost)' if mesure.ok(a) else '(gained)')
