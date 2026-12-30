@@ -239,6 +239,12 @@
       ],
       "what": "Audited per-value outside provenance for all 102 union entries in key_provenance.tsv: 98 outside-confirmed (July 19 gloss, Oct 8 sheets 1-2, sibling 1.29.12-30, Clave #10 -1), 1 Zacatecas-only (206=noticia), and 3 target-only values (13=d, 20=i, 42=x) excluded from unified_bravo_key.tsv (99 entries). Applying unified_bravo_key.tsv in new 2026-12-25 edition files (preserving Andrew Beling's November 2026 files verbatim) gives 14 Oct 12/16 exact (75.0%, 51/53 groups) and 15 Oct 19/30 exact (63.3%, 93/104 groups; 18/30 = 60.0% without Zacatecas-only 206=noticia), combined 31/46 (67.4%, read in part). Verified with 5,000-trial value-permutation test (control.py: z = +5.21 on oct14+oct15, 0/5,000 ties; z = +2.73 on siblings) and mechanical replay (docs/_replay.py --check, 0.0% unmarked).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 3 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -296,6 +302,14 @@
         "role": "verification",
         "date": "2026-12-25",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): per-value outside-source provenance audit (key_provenance.tsv), 99-entry outside-sourced decode (31/46 = 67.4%, read in part), 5,000-trial value-permutation test (control.py), and docs/_replay.py adapter."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/3444",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 3 message(s): CEHM, DLXXIII.1.29.12-30, 1913 (file) (https://www.ww1ciphers.com/m/3444); CEHM, DLXXIII.1.32.3-41, 8 October 1913 (https://www.ww1ciphers.com/m/3449); CEHM, DLXXIII.1.30.17-49, 19 July 1913 (https://www.ww1ciphers.com/m/3446). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
       }
     ],
     "texts": [
@@ -310,7 +324,13 @@
         "cipher_words": 16,
         "holes": 4,
         "summary": "Rubio reports lacking [repair] material to carry the repair to Laredo, asks for another repair train from that garrison, and notes the telegraph line is [completely] [destroyed] and he will build bypasses instead of bridges.",
-    "reading_review": {"grade": "B", "by": "PR review of #3890 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "With the clear words around them the cipher words make whole Spanish sentences: material for the repair as far as Laredo, a repair train from that garrison, sidings instead of bridges. 12 of 16 words come whole from values that have a source outside the two telegrams. Numbers not compared with the scan."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3890 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-26",
+          "note": "With the clear words around them the cipher words make whole Spanish sentences: material for the repair as far as Laredo, a repair train from that garrison, sidings instead of bridges. 12 of 16 words come whole from values that have a source outside the two telegrams. Numbers not compared with the scan."
+        },
         "translation": "translation_oct14.md"
       },
       {

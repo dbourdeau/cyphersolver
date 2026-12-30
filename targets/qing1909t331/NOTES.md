@@ -279,3 +279,10 @@ Duanfang's office, the viceroy's yamen, written out on receipt) is the plaintext
 `transcription.txt`, `key.tsv`, `decode.py` -> `decryption.txt`, `reading.md`; work scripts `ctc.py`, `rad.py`, `anchors.py`,
 `reading.py`, `brute.py`, `hill.py`, `cand.py` (brute/hill/cand need `targets/sunyatsen/lm_zh.json`, untracked, and the
 Unihan file in `unihan/`, git-ignored). Scans in `src/` (git-ignored). `wires1909/`: telegrams 7143, 7156, 7157 and `verify.py` (PR #1873). `yao_2026-12-14/`: files and checks for the values sent by Jason Yao (not merged). `siblings_2026-12-20/`: transcriptions of items 109 and 122 and the alignment of 122 with item 123 (20 Dec 2026).
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- https://www.ww1ciphers.com/m/6986 (1 February 1909): https://www.ww1ciphers.com/m/6986 (Counts: 7143: ww1ciphers reads 82 of 98 groups (address included); Cyphersolver 44 of 90 body groups)
+- https://www.ww1ciphers.com/m/6997 (1 June 1909): https://www.ww1ciphers.com/m/6997 (Counts: 7157: ww1ciphers reads 57 of 71 groups; Cyphersolver 25 of 71)

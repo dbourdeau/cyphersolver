@@ -527,3 +527,14 @@ Credit Craig Vander Galien for this reading. Daniel Bourdeau and the Cyphersolve
 AI disclosure. OpenAI Codex recovered the orders and table, transcribed and edited the messages and prepared the translations. Google Gemini independently re-decoded the material and reviewed the evidence. All model reviews were internal.
 
 Human review: Craig Vander Galien reviewed the first edition only. None of no. 458, the 24 December 2026 scan/second-copy updates (prepared with Google Gemini and Anthropic Claude), the 27 December 2026 re-reads of nos. 404, 192 and 590 and addition of no. 424, or the 28 December 2026 scan corrections, second copies and seven added telegrams (prepared with Google Gemini 4 Neon; internal adversarial review: Google Gemini 4 Carbon) have had human review; all have had internal model review only.
+
+## Order of the ww1ciphers readings (30 December 2026)
+
+George Lasry's ww1ciphers readings of nos. 198, 379, 208, 424 and the 17 June repeat (sheet 0437) came first: his site commits are of 27 December 2026 (da5b292cc, f17e5c9eb, 32c07802e, as he gives them); ours are 94f3ce210e (no. 424, 28 Dec) and 820e9146c9 (the others, 28 Dec). They were not used here. Source: George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md).
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- ww1ciphers m/15301: https://www.ww1ciphers.com/m/15301 (Groups read: site 97 of 97 (first reading in site commit 19d05abf4 2026-12-29 04:04:16 ); Cyphersolver: CS not read). Credit asked: Craig Vander Galien (table and order 086, tentative word lookups, 14 Dec 2026); George Lasry (reading, 29 Dec 2026)
+- NARA, RG 59, M316, roll 41, frame 0873, April 16, 1921: https://www.ww1ciphers.com/m/9349 (Groups read: ww1ciphers 203, Cyphersolver -, total 204). Credit asked: Modern decryption by Daniel Bourdeau, 22 December 2026 (in part, with the SWET table of Craig Vander Galien and transposition order 034); completed by George Lasry, 27 December 2026

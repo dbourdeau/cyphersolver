@@ -64,10 +64,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "Held-out unread reserve wire N422 in targets/swet1921/reserve.json (predict.tsv: code=037, known=no). The same 30-column Order 037 permutation was already on main in targets/kopp1921no712 (catalogue 11246, smadrigalb, 25 Dec 2026) and targets/kopp1921no637 (catalogue 9023), though absent from pool.tsv."
+   "where": "Held-out unread reserve wire N422 in targets/swet1921/reserve.json (predict.tsv: code=037, known=no). The same 30-column Order 037 permutation was already on main in targets/kopp1921no712 (catalogue 11246, smadrigalb, 25 Dec 2026) and targets/kopp1921no637 (catalogue 9023), though absent from pool.tsv. George Lasry's reading of no. 422 (his estimate: 71 of 153 groups) was on ww1ciphers.com (https://www.ww1ciphers.com/m/9546) on 27 December 2026 (site commit f17e5c9eb, 27 Dec 2026 09:30 UTC), before our pull request 4492, opened 27 Dec 2026 20:19 UTC; it was not used here."
   },
   "inputs": [
    "images",
@@ -112,6 +112,12 @@
    "technique": [
     "statistical test"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): our pull request 4492, opened 27 Dec 2026 20:19 UTC confirmed with gh; his ww1ciphers reading (f17e5c9eb, 27 Dec 2026 09:30 UTC) came first; credited as prior solution, first_break set to false.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -190,11 +196,24 @@
     "role": "solution",
     "date": "2026-12-27",
     "note": "Scan-verified transcription of NARA M316-042-0955 (resolving three overstrikes), independent re-derivation and application of Order 037 (crediting smadrigalb targets/kopp1921no712 & kopp1921no637), reading, translation, and zero-leakage controls, with Antigravity (Gemini Neon)."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://www.ww1ciphers.com/m/9546",
+    "note": "Reading of no. 422 (his estimate: 71 of 153 groups) on the WWI Cipher Repository (ww1ciphers.com), site commit f17e5c9eb, 27 Dec 2026 09:30 UTC as George Lasry gives it, before our pull request 4492, opened 27 Dec 2026 20:19 UTC. Not used in our reading. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    }
   ],
   "texts": [
    {
-    "reading_review": {"grade": "A", "by": "PR review of #4492 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decoded again with a separate script: the same text; 78 of 81 words whole. Clear connected Russian. The three overstruck groups 70502, 96101 and 07221 were looked at on the NARA image (frame 0955) and stand as given."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4492 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Decoded again with a separate script: the same text; 78 of 81 words whole. Clear connected Russian. The three overstruck groups 70502, 96101 and 07221 were looked at on the NARA image (frame 0955) and stand as given."
+    },
     "doc": "669",
     "label": "Lutovinov (relaying Fedorovsky no. 1592) to Chicherin (for Lezhava), SWET radiogram 422 (26 May 1921)",
     "state": "read",

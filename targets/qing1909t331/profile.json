@@ -430,6 +430,12 @@
     "key matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -514,6 +520,14 @@
     "date": "2026-12-28",
     "covers": "wire 7156 (wires1909/7156/key_2026-12-28/)",
     "note": "with Google Gemini (issue #4568): the enlarged Hong tables applied to the Berlin telegram, 28 of 34 characters; four more clear/numeric pairs in luzhengxiang1907/johansson_4568/"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, list of 30 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/6986",
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): https://www.ww1ciphers.com/m/6986 (1 February 1909) (https://www.ww1ciphers.com/m/6986); https://www.ww1ciphers.com/m/6997 (1 June 1909) (https://www.ww1ciphers.com/m/6997). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
    }
   ],
   "texts": [
@@ -561,7 +575,13 @@
     "decryption": "wires1909/7156/key_2026-12-28/decryption.txt",
     "reading": "wires1909/7156/key_2026-12-28/reading.md",
     "translation": "wires1909/7156/key_2026-12-28/translation_en.md",
-    "reading_review": {"grade": "B", "by": "PR review of #4568 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Every clause forms and agrees with the clerk's docket (p. 5214), which was not used for the key. Six of 34 characters are holes."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4568 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Every clause forms and agrees with the clerk's docket (p. 5214), which was not used for the key. Six of 34 characters are holes."
+    },
     "label": "Minister Yinchang to the Foreign Ministry, Berlin 1100, received 6 Jun 1909 (catalogue 7156)"
    },
    {

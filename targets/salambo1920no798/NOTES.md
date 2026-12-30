@@ -29,3 +29,9 @@ Viktor Kopp's Berlin-to-Moscow radiogram no. 798 of 20 December 1920 (`SALAMBO 9
 ## Escalation
 
 - [ ] Search other CAW-WBH I.301.8.660 parts or British HW 12 intercepts for Sheet III (or a complete copy) of Berlin radiogram 798 (`93809`, 20 Dec 1920) to restore lost columns 2, 10, and lower 21 (1-based 22).
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- ww1ciphers m/15310: https://www.ww1ciphers.com/m/15310 (Groups read: site 0 of 145 (first reading in site commit c8e38eb19 2026-12-30 12:56:47 ); Cyphersolver: CS 17.1% of words). Credit asked: Feng-Yi Wang (first partial reading, 25 Dec 2026); George Lasry (extended reading, 30 Dec 2026)

@@ -93,3 +93,7 @@ Verifies absence of Order `028` from `pool.tsv`, all four indicators (`a = b = 0
 Order `028` with the ending `2, 5` is complete in David Oranchak's [new_orders.tsv](https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/swet_open/new_orders.tsv), as section 2 says, and the contributor knew the page. Finding it again from the ciphertext cannot be checked from the files, so the method is recorded as "read with known key". The message itself had not been read before, so `first_break` stays true.
 
 Control 2 of `control.py` (48 starts of 25,000 steps, 20 times, on shuffled texts) was also run by the review on the true text. It found the order in none of the 20 runs, so the z value of control 2 says little; the order is certain from the other evidence.
+
+## Earlier reading on ww1ciphers.com (credit, 30 December 2026)
+
+George Lasry's reading of no. 725 was on the WWI Cipher Repository, https://www.ww1ciphers.com/m/9695, on 27 December 2026 (site commit f17e5c9eb, 27 Dec 2026 09:30 UTC, as he gives it), before our pull request 4520, opened 27 Dec 2026 21:37 UTC. It was not used here; he is credited as prior solution and this is not a first break. Source: George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md).

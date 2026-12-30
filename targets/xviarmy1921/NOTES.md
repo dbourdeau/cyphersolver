@@ -112,3 +112,8 @@ Jakub Frąckiewicz (`kubafracek`, AI-assisted with `Gemini Helium High`, orchest
   - **`6196` #30** (PDF 3.131 L5): raw ink shows **`083341`**, not `085341` (inside skipped repeat run 22–31; no edition/score change).
 - **Two blind `?`/slips supporting the repo:** `6196` #29 (`275467`) and `6197` #21 (`532669`).
 
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- Document 10642 = ww1ciphers m/15053: https://www.ww1ciphers.com/m/15053 (Read: ww1ciphers 0 of 64 code groups with a value (reading with 3 gaps); Cyphersolver decoded, not read (NOTES.md)). Credit asked: Craig Vander Galien, table/key and first reading (Cyphersolver, 14 December 2026); George Lasry, fuller reading (ww1ciphers, first 2026-12-28)

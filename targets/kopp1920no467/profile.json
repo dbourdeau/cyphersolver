@@ -214,6 +214,12 @@
       "kind": "verification",
       "result": "worked",
       "what": "Split the joint folder: dispatch 467 now has its own target. Its archived trial rows were re-scored and its full fixed-rank collation grid recomputed from the split files with the frozen model (hash unchanged); the preferred search was rerun and reproduced row for row."
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -298,6 +304,14 @@
         "covers": "11115, second layer",
         "note": "With Antigravity (Gemini), read the 55 groups again with the key in view: 37 letters changed, 22 of 33 words exact (issue #4635).",
         "source": "evidence-11115/collation-4635/README.md"
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/15316",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): ww1ciphers m/15316 (https://www.ww1ciphers.com/m/15316); ww1ciphers m/15315 (https://www.ww1ciphers.com/m/15315). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
       }
     ],
     "gaps": [
@@ -347,7 +361,13 @@
         "cipher_words": 33,
         "holes": 11,
         "read_share": 0.667,
-        "reading_review": {"grade": "B", "by": "PR review of #4635 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "22 of 33 lexical spans exact on the second transcription layer; 10 repaired, 1 unread. Connected Russian with an instruction, a condition and a close. The changed letters were chosen with the key in view; no blind reading of them yet."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4635 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-28",
+          "note": "22 of 33 lexical spans exact on the second transcription layer; 10 repaired, 1 unread. Connected Russian with an instruction, a condition and a close. The changed letters were chosen with the key in view; no blind reading of them yet."
+        },
         "summary": "Permission to include up to twenty per cent with families among the specialists invited in the first group, with a monthly allowance to the family until departure for Russia, on condition of the highest qualification.",
         "note": "Second transcription layer (Bryce Adams, issue #4635), read with the key in view, not blind: 22 of 33 lexical spans exact. The first, cold layer (evidence-11115/ciphertext.txt) gives 13 of 36 and stays beside it. Counted at the decision of Daniel Bourdeau, 28 December 2026; Brice Dudout asks for a blind reading of the eight changed groups, which is still open."
       },

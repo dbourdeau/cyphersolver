@@ -52,3 +52,9 @@ Andrew Beling with AI agents identified the two 7295 copies and contributed the 
 ## Attribution
 
 Polish intercept personnel preserved the sheet. Daniel Bourdeau’s catalogue identified and vetted the item. **GPT-6.3 Astra (high)** coordinated the work and ran the key searches and original controls. **GPT-6.2 Sol (high)** produced the independent cold transcription and adjudication, interpreted the assigned projection, reviewed the associated source evidence, and packaged and replayed the work. Claude Opus 5.5 split the joint folder on 13 December 2026 and reran the checks. Andrew Beling directed the project with AI agents. [Earlier related readings and method sources](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- ww1ciphers m/15317: https://www.ww1ciphers.com/m/15317 (Groups read: site 145 of 145 (first reading in site commit 19d05abf4 2026-12-29 04:04:16 ); Cyphersolver: CS not read). Credit asked: Andrew Beling (column order, 13 Dec 2026); George Lasry (reading, 29 Dec 2026)
