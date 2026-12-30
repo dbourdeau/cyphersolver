@@ -1,0 +1,408 @@
+{
+  "target": "spartak1921",
+  "bureau_sheets": [
+    "CAW-WBH I.301.8.660/8, PDF p. 60 (folio 1040 / old 904; 84 dark-ink + 3 pencil cells)",
+    "CAW-WBH I.301.8.660/8, PDF p. 72 (folio 1052 / old 914; 86 ink + 1 pencil cell)"
+  ],
+  "written_cells": 87,
+  "p60_dark_ink_cells": 84,
+  "p60_pencil_cells": [
+    "r2c7=за",
+    "r8c2=ц",
+    "r8c7=чи"
+  ],
+  "blank_cells": 13,
+  "rule": "First four 5-digit groups give the 10 row digits (g1+g2) and 10 column digits (g3+g4) for the 10x10 alphabetical Russian syllabary; body digits read continuously as 2-digit (row, col) pairs; trailing zeros pad the final 5-digit group.",
+  "order": [
+    "447",
+    "586",
+    "716",
+    "717",
+    "828",
+    "1238",
+    "1243"
+  ],
+  "wires": {
+    "447": {
+      "catalogue": "",
+      "shelfmark": "CAW-WBH, Oddział II NDWP, I.301.8.660, part 8, PDF p. 69 (folio 1049 / old 911), Baku no. 447",
+      "iso_date": "1921-01-25",
+      "route": "Baku to Azerbaijani Composite Brigade (Persia)",
+      "indicator": "spartak",
+      "header_groups": 4,
+      "header_tokens": [
+        "29381",
+        "00547",
+        "21803",
+        "42059"
+      ],
+      "row_key": "2938160547",
+      "col_key": "2186347059",
+      "key_source": "Repaired by Polish Cipher Bureau on p. 72 (Key pair E) from raw header 29381 00547 21803 42059",
+      "total_tokens": 82,
+      "segments": [
+        {
+          "kind": "pairs",
+          "start": 0,
+          "end": 42,
+          "skip_left": 0,
+          "skip_right": 1,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": true
+        },
+        {
+          "kind": "pairs",
+          "start": 42,
+          "end": 78,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": false
+        }
+      ]
+    },
+    "586": {
+      "catalogue": "",
+      "shelfmark": "CAW-WBH, Oddział II NDWP, I.301.8.660, part 8, PDF p. 56 (folio 1036 / old 901; verso p. 57), Baku no. 586",
+      "iso_date": "1921-02-09",
+      "route": "Baku to Military Commissar of the Persian Red Army Staff",
+      "indicator": "Spartak (red crayon on sheet)",
+      "header_groups": 4,
+      "header_tokens": [
+        "64214",
+        "87098",
+        "06813",
+        "24987"
+      ],
+      "row_key": "6421357098",
+      "col_key": "0681324957",
+      "key_source": "Disambiguated strictly on Train body[0:18] among 16 duplicate-digit repairs of 64214 87098 06813 24987",
+      "total_tokens": 31,
+      "segments": [
+        {
+          "kind": "pairs",
+          "start": 0,
+          "end": 27,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 3,
+          "gap_left": false,
+          "gap_right": false
+        }
+      ]
+    },
+    "716": {
+      "catalogue": "",
+      "shelfmark": "CAW-WBH, Oddział II NDWP, I.301.8.660, part 8, PDF p. 58 (folio 1038 / old 902), Baku no. 716",
+      "iso_date": "1921-02-09",
+      "route": "Baku to Enzeli (Persia)",
+      "indicator": "spartak",
+      "header_groups": 4,
+      "header_tokens": [
+        "29401",
+        "83756",
+        "81064",
+        "29735"
+      ],
+      "row_key": "2940183756",
+      "col_key": "8106429735",
+      "key_source": "Transmitted intact in first four 5-digit groups (zero header repairs)",
+      "total_tokens": 27,
+      "segments": [
+        {
+          "kind": "pairs",
+          "start": 0,
+          "end": 23,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 1,
+          "gap_left": false,
+          "gap_right": false
+        }
+      ]
+    },
+    "717": {
+      "catalogue": "",
+      "shelfmark": "CAW-WBH, Oddział II NDWP, I.301.8.660, part 8, PDF p. 73 (folio 1053 / old 915, page 1 only), Baku no. 717",
+      "iso_date": "1921-02-09",
+      "route": "Baku to Commander of the Persian Red Army",
+      "indicator": "Spartak (red crayon on sheet)",
+      "header_groups": 4,
+      "header_tokens": [
+        "54187",
+        "2397",
+        "57",
+        "57853"
+      ],
+      "row_key": "5418702396",
+      "col_key": "5784926031",
+      "key_source": "Recovered strictly on Train body[5:33] from damaged opening 54187 2397 57 57853",
+      "total_tokens": 52,
+      "segments": [
+        {
+          "kind": "gap",
+          "start": 0,
+          "end": 3,
+          "tag": "opening_lacuna"
+        },
+        {
+          "kind": "pairs",
+          "start": 3,
+          "end": 31,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": false
+        },
+        {
+          "kind": "pairs",
+          "start": 31,
+          "end": 32,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": false
+        },
+        {
+          "kind": "pairs",
+          "start": 32,
+          "end": 48,
+          "skip_left": 1,
+          "skip_right": 1,
+          "pad_right_zeros": 0,
+          "gap_left": true,
+          "gap_right": true
+        }
+      ]
+    },
+    "828": {
+      "catalogue": "",
+      "shelfmark": "CAW-WBH, Oddział II NDWP, I.301.8.660, part 8, PDF pp. 76-77 (collated with Hughes relay p. 78), Baku no. 828",
+      "iso_date": "1921-02-15",
+      "route": "Baku to Chief of Staff of the Persian Red Army",
+      "indicator": "spartak",
+      "header_groups": 4,
+      "header_tokens": [
+        "13298",
+        "40746",
+        "30949",
+        "28576"
+      ],
+      "row_key": "1329840756",
+      "col_key": "3094128576",
+      "key_source": "Repaired from 13298 40746 30949 28576 (p. 78 carries pencil '5' over 2nd '4'; col repair fitted on Train [0:40])",
+      "total_tokens": 65,
+      "segments": [
+        {
+          "kind": "pairs",
+          "start": 0,
+          "end": 4,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": false
+        },
+        {
+          "kind": "gap",
+          "start": 4,
+          "end": 5,
+          "tag": "g04_1393"
+        },
+        {
+          "kind": "pairs",
+          "start": 5,
+          "end": 34,
+          "skip_left": 1,
+          "skip_right": 0,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": false
+        },
+        {
+          "kind": "pairs",
+          "start": 34,
+          "end": 61,
+          "skip_left": 1,
+          "skip_right": 0,
+          "pad_right_zeros": 4,
+          "gap_left": true,
+          "gap_right": false
+        }
+      ]
+    },
+    "1238": {
+      "catalogue": "",
+      "shelfmark": "CAW-WBH, Oddział II NDWP, I.301.8.660, part 8, PDF pp. 61-62 (collated with handwritten reception sheet pp. 66-68), Baku no. 1238",
+      "iso_date": "1921-03-15",
+      "route": "Tiflis (via Baku) to Resht (Persia)",
+      "indicator": "spartak",
+      "header_groups": 4,
+      "header_tokens": [
+        "78129",
+        "34056",
+        "91328",
+        "74560"
+      ],
+      "row_key": "7812934056",
+      "col_key": "9132874560",
+      "key_source": "Transmitted intact in first four 5-digit groups and written in dark ink inside p. 60 borders",
+      "total_tokens": 98,
+      "segments": [
+        {
+          "kind": "pairs",
+          "start": 0,
+          "end": 67,
+          "skip_left": 0,
+          "skip_right": 1,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": true
+        },
+        {
+          "kind": "pairs",
+          "start": 67,
+          "end": 81,
+          "skip_left": 1,
+          "skip_right": 1,
+          "pad_right_zeros": 0,
+          "gap_left": true,
+          "gap_right": true
+        },
+        {
+          "kind": "gap",
+          "start": 81,
+          "end": 82,
+          "tag": "g85_102222"
+        },
+        {
+          "kind": "gap",
+          "start": 82,
+          "end": 83,
+          "tag": "g86_60_63"
+        },
+        {
+          "kind": "pairs",
+          "start": 83,
+          "end": 94,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 3,
+          "gap_left": false,
+          "gap_right": false
+        }
+      ]
+    },
+    "1243": {
+      "catalogue": "",
+      "shelfmark": "CAW-WBH, Oddział II NDWP, I.301.8.660, part 8, PDF pp. 63-64 (Bureau typed copy p. 65), Baku no. 1243",
+      "iso_date": "1921-03-15",
+      "route": "Baku to Chief of Staff of the Persian Red Army",
+      "indicator": "none (lost in 'przeszkoda')",
+      "header_groups": 0,
+      "header_tokens": [],
+      "row_key": "4569873201",
+      "col_key": "1239845607",
+      "key_source": "Borrowed from consecutive same-evening Baku no. 1244 (p. 74, sent 45 min earlier on the same circuit to the same addressee; recorded in pencil on p. 60)",
+      "total_tokens": 85,
+      "segments": [
+        {
+          "kind": "gap",
+          "start": 0,
+          "end": 4,
+          "tag": "open_4g"
+        },
+        {
+          "kind": "pairs",
+          "start": 4,
+          "end": 27,
+          "skip_left": 0,
+          "skip_right": 1,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": true
+        },
+        {
+          "kind": "gap",
+          "start": 27,
+          "end": 28,
+          "tag": "g28_1860"
+        },
+        {
+          "kind": "pairs",
+          "start": 28,
+          "end": 42,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": false
+        },
+        {
+          "kind": "gap",
+          "start": 42,
+          "end": 44,
+          "tag": "g43_44_2153_2253"
+        },
+        {
+          "kind": "gap",
+          "start": 44,
+          "end": 46,
+          "tag": "g45_46_6024_8295"
+        },
+        {
+          "kind": "pairs",
+          "start": 46,
+          "end": 49,
+          "skip_left": 1,
+          "skip_right": 3,
+          "pad_right_zeros": 0,
+          "gap_left": true,
+          "gap_right": true
+        },
+        {
+          "kind": "gap",
+          "start": 49,
+          "end": 54,
+          "tag": "g50_54_damaged"
+        },
+        {
+          "kind": "pairs",
+          "start": 54,
+          "end": 66,
+          "skip_left": 0,
+          "skip_right": 0,
+          "pad_right_zeros": 0,
+          "gap_left": false,
+          "gap_right": false
+        },
+        {
+          "kind": "gap",
+          "start": 66,
+          "end": 67,
+          "tag": "g67_918"
+        },
+        {
+          "kind": "gap",
+          "start": 67,
+          "end": 72,
+          "tag": "g68_72_damaged"
+        },
+        {
+          "kind": "pairs",
+          "start": 72,
+          "end": 85,
+          "skip_left": 1,
+          "skip_right": 0,
+          "pad_right_zeros": 0,
+          "gap_left": true,
+          "gap_right": false
+        }
+      ]
+    }
+  }
+}

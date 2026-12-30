@@ -1,0 +1,104 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+447	r5c4 r6c2 r3c1 r2c7 r3c7 r1c2 r0c9	aqarakalaaahaaamapacapacaa	[##################]	unread
+447	r5c4 r6c2 r3c1 r2c7 r3c7 r1c2 r0c9	aqarakalaaahaaamapacapacaa	[########]	unread
+447	r9c9 r4c4 r0c9 r6c9 r9c9	boaoacaababbbo	[##############]	unread
+447	r3c1 r3c2 r3c2	alaaalapalap	[############]	unread
+447	r5c8 r6c9 r9c9 r1c7 r3c0 r2c2 r6c4 r6c2 r3c1 r2c7 r7c8 r6c7 r4c4 r7c2 r1c7 r0c2 r4c8 r3c3 r9c7 r1c6	aqapbabbboaealafbaarakalaaahaabdbaakaobbaaaeabaaaoapambladap	[################]	unread
+447	r5c8 r6c9 r9c9 r1c7 r3c0 r2c2 r6c4 r6c2 r3c1 r2c7 r7c8 r6c7 r4c4 r7c2 r1c7 r0c2 r4c8 r3c3 r9c7 r1c6	aqapbabbboaealafbaarakalaaahaabdbaakaobbaaaeabaaaoapambladap	[##############]	unread
+447	r5c8 r6c9 r9c9 r1c7 r3c0 r2c2 r6c4 r6c2 r3c1 r2c7 r7c8 r6c7 r4c4 r7c2 r1c7 r0c2 r4c8 r3c3 r9c7 r1c6	aqapbabbboaealafbaarakalaaahaabdbaakaobbaaaeabaaaoapambladap	[############]	unread
+447	r5c8 r6c9 r9c9 r1c7 r3c0 r2c2 r6c4 r6c2 r3c1 r2c7 r7c8 r6c7 r4c4 r7c2 r1c7 r0c2 r4c8 r3c3 r9c7 r1c6	aqapbabbboaealafbaarakalaaahaabdbaakaobbaaaeabaaaoapambladap	[######]	unread
+447	r5c8 r6c9 r9c9 r1c7 r3c0 r2c2 r6c4 r6c2 r3c1 r2c7 r7c8 r6c7 r4c4 r7c2 r1c7 r0c2 r4c8 r3c3 r9c7 r1c6	aqapbabbboaealafbaarakalaaahaabdbaakaobbaaaeabaaaoapambladap	[########]	unread
+447	r5c8 r6c9 r9c9 r1c7 r3c0 r2c2 r6c4 r6c2 r3c1 r2c7 r7c8 r6c7 r4c4 r7c2 r1c7 r0c2 r4c8 r3c3 r9c7 r1c6	aqapbabbboaealafbaarakalaaahaabdbaakaobbaaaeabaaaoapambladap	[####]	unread
+447	r9c4	{r9c4}	[##]	no-value
+447	r9c4	{r9c4}	[#######]	no-value
+447	r6c2 r9c6 r1c7 r0c2	arakbmaeabaa	[######]	unread
+447	r7c9	{r7c9}	[#####]	no-value
+447	r6c6 r5c8 r6c2 r7c7 r6c7 r3c7 r6c4 r3c2 r3c3	baafaqaparakbcbaakamapbaalapam	[##################]	unread
+447	r6c6 r5c8 r6c2 r7c7 r6c7 r3c7 r6c4 r3c2 r3c3	baafaqaparakbcbaakamapbaalapam	[#############]	unread
+447	r3c2 r2c2 r7c5 r1c6 r8c7 r6c4 r3c4	alapafbbapadapbgakbaamaa	[##########]	unread
+447	r3c2 r2c2 r7c5 r1c6 r8c7 r6c4 r3c4	alapafbbapadapbgakbaamaa	[##########]	unread
+447	r5c3	{r5c3}	[################]	no-value
+447	r6c0 r0c8 r3c5 r4c1 r7c0 r6c4 r6c4 r6c7 r8c4	araaacamafanakbabobababaakbg	[############]	unread
+447	r6c0 r0c8 r3c5 r4c1 r7c0 r6c4 r6c4 r6c7 r8c4	araaacamafanakbabobababaakbg	[###]	unread
+447	r5c3	{r5c3}	[###########]	no-value
+447	r6c2 r2c2 r3c7 r6c4 r9c6	arakafamapbabm	[##############]	unread
+447	r6c0 r6c2 r6c8 r5c9 r9c9	araaarakbaaparbo	[#######################]	unread
+447	r5c8 r3c4 r4c5 r8c8 r7c2 r5c9 r3c4	aqapamaaaoaabhbbaaaramaa	[########################]	unread
+447	r6c6 r3c6	baafamak	[#############]	unread
+586	r6c4 r6c7 r8c5 r4c8 r1c3 r6c4 r2c4 r7c1 r9c6	babaakbgaaaoapacblbaagaabbbm	[##############]	unread
+586	r6c4 r6c7 r8c5 r4c8 r1c3 r6c4 r2c4 r7c1 r9c6	babaakbgaaaoapacblbaagaabbbm	[##############]	unread
+586	r5c3	{r5c3}	[##############]	no-value
+586	r5c0 r2c0 r4c5	apaeakaoaa	[##########]	unread
+586	r8c6	bgaf	[#########]	unread
+586	r7c0 r8c4 r3c0	babobgal	[########]	unread
+586	r5c0 r2c0 r4c5 r1c7 r2c2 r9c0 r7c1 r9c6	apaeakaoaaaeafbhafbbbm	[######################]	unread
+716	r0c1 r6c2 r1c4 r0c0 r1c7 r0c0	abarakadaaaeaa	[##############]	unread
+717	gap	{gap}	[#]	no-value
+717	r6c2 r3c1 r2c7 r4c7 r9c8	arakalaaahaaaoakbn	[##################]	unread
+717	r6c8 r5c1	baapapab	[###########]	unread
+717	r5c3	{r5c3}	[###############]	no-value
+717	r7c2 r3c8 r3c8	bbaaanan	[########]	unread
+717	r2c5	{r2c5}	[#]	no-value
+717	r5c8 r3c7	aqapamap	[###############]	unread
+717	r7c7 r8c7	bcbgak	[#####################]	unread
+717	r2c7 r0c7 r0c9 r2c2 r7c1 r7c0 r7c1	ahaaabblacaaafbbbabobb	[####################]	unread
+717	r2c7 r0c7 r0c9 r2c2 r7c1 r7c0 r7c1	ahaaabblacaaafbbbabobb	[#####]	unread
+717	r5c4 r6c2 r0c7 r0c9 r7c1 r9c0 r5c8 r5c8 r3c3 r4c6 r4c7 r0c9	aqarakabblacaabbbhafaqapaqapamaoafaoakacaa	[####################]	unread
+717	r5c4 r6c2 r0c7 r0c9 r7c1 r9c0 r5c8 r5c8 r3c3 r4c6 r4c7 r0c9	aqarakabblacaabbbhafaqapaqapamaoafaoakacaa	[######################]	unread
+717	r0c6	{r0c6}	[#######]	no-value
+717	r5c0 r5c9 r6c4 r0c0 r5c9	aparbaaaar	[###########]	unread
+828	r4c5 r8c2 r7c2 r5c9 r3c8	aoaabfbbaaaran	[##############]	unread
+828	gap	{gap}	[#######]	no-value
+828	r4c7 r9c9 r8c2 r0c5 r2c6 r6c8 r6c4 r7c2 r0c9	aoakbobfabapahbaapbabbaaacaa	[######################]	unread
+828	r0c2 r1c7 r3c8	abaaaean	[#########################]	unread
+828	r2c6 r6c8 r6c4 r7c2 r0c9 r5c0 r5c9 r3c3 r9c9 r7c1 r9c6	ahbaapbabbaaacaaaparambobbbm	[############]	unread
+828	r5c3	{r5c3}	[############]	no-value
+828	r9c9 r1c4 r6c2 r7c8 r9c7 r3c2 r0c8 r3c8 r3c3	boadarakbdblalapacanam	[##########]	unread
+828	r9c9 r1c4 r6c2 r7c8 r9c7 r3c2 r0c8 r3c8 r3c3	boadarakbdblalapacanam	[###########]	unread
+828	r7c5 r9c9 r8c7 r6c4 r3c3 r3c5 r2c8 r8c2 r5c0 r0c8	bbapbobgakbaamamafakbfapac	[######]	unread
+828	r7c5 r9c9 r8c7 r6c4 r3c3 r3c5 r2c8 r8c2 r5c0 r0c8	bbapbobgakbaamamafakbfapac	[########]	unread
+828	r7c5 r9c9 r8c7 r6c4 r3c3 r3c5 r2c8 r8c2 r5c0 r0c8	bbapbobgakbaamamafakbfapac	[############]	unread
+828	r3c2 r3c8 r6c8 r6c4	alapanbaapba	[############]	unread
+828	gap	{gap}	[##########################]	no-value
+828	r2c3 r1c9 r3c3 r9c6 r4c8	agaeafambmaoap	[##############]	unread
+828	r4c2 r2c2 r4c4 r8c8 r7c2 r0c2 r3c0 r7c7 r2c6 r1c6 r8c2 r5c0 r0c8	anapafaobhbbaaabaaalbcahadapbfapac	[##################]	unread
+828	r4c2 r2c2 r4c4 r8c8 r7c2 r0c2 r3c0 r7c7 r2c6 r1c6 r8c2 r5c0 r0c8	anapafaobhbbaaabaaalbcahadapbfapac	[################]	unread
+828	r0c1 r6c3 r4c4	abarapao	[########]	unread
+1238	r2c2 r6c4 r8c0 r4c4 r7c7 r3c4 r8c0 r0c0 r4c4 r7c7	afbabeaobcamaabeaaaobc	[######################]	unread
+1238	r6c8 r5c1	baapapab	[###############]	unread
+1238	r4c7 r9c8 r5c4 r6c1 r1c7 r6c4	aoakbnaqarafaeba	[#########################]	unread
+1238	r8c3	{r8c3}	[#################]	no-value
+1238	r4c4 r7c1 r6c3 r6c8 r9c8 r2c6 r5c0 r5c6 r8c5 r7c2 r4c4	aobbarapbaapbnahapaqafbgaabbaaao	[################]	unread
+1238	r5c3	{r5c3}	[############]	no-value
+1238	r5c8 r6c0 r3c6 r2c6 r7c7 r9c8 r7c1 r7c0 r5c8 r3c2 r5c9 r4c6 r2c8	aqaparaaamakahbcbnbbbaboaqapalaparaoafak	[########################]	unread
+1238	r5c8 r6c0 r3c6 r2c6 r7c7 r9c8 r7c1 r7c0 r5c8 r3c2 r5c9 r4c6 r2c8	aqaparaaamakahbcbnbbbaboaqapalaparaoafak	[#################]	unread
+1238	gap	{gap}	[############]	no-value
+1238	r5c4 r6c1 r1c7 r6c4 r7c2	aqarafaebabbaa	[################]	unread
+1238	gap	{gap}	[#########]	no-value
+1243	gap	{gap}	[#]	no-value
+1243	r5c1	apab	[#######]	unread
+1243	r1c7 r0c8 r7c7	aeacbc	[#######]	unread
+1243	r2c2 r3c0 r2c6 r2c2 r3c8 r5c4 r3c3 r9c9 r6c0	afalahafanaqamboaraa	[#####################]	unread
+1243	r5c3	{r5c3}	[#############]	no-value
+1243	r1c9 r3c3 r9c6 r4c8 r0c0 r1c7 r3c8	aeafambmaoapaaaean	[#####################]	unread
+1243	r3c4	amaa	[###########]	unread
+1243	r9c0 r2c8 r6c4 r3c5 r1c7 r7c7	bhafakbaamafaebc	[############]	unread
+1243	r7c9	{r7c9}	[########]	no-value
+1243	r1c7 r0c8 r7c1 r8c4 r0c0	aeacbbbgaa	[######]	unread
+1243	r5c3	{r5c3}	[#########]	no-value
+1243	r2c0 r4c6 r2c7 r4c7 r3c9 r2c1 r3c9 r3c9 r2c1 r3c3	aeakaoafahaaaoakanaaaeapanaaanaaaeapam	[########################]	unread
+1243	r2c0 r4c6 r2c7 r4c7 r3c9 r2c1 r3c9 r3c9 r2c1 r3c3	aeakaoafahaaaoakanaaaeapanaaanaaaeapam	[###################]	unread
+1243	r4c8 r6c4 r7c0 r9c6 r0c8 r9c5 r6c3 r2c2	aoapbababobmacbkakarapaf	[############]	unread
+1243	r5c0 r7c3 r8c6 r6c4	apbbafbgafba	[#############]	unread
+1243	gap	{gap}	[##]	no-value
+1243	gap	{gap}	[##]	no-value
+1243	r7c2 r6c3 r2c8 r5c9 r4c0 r2c8	bbaaarapakaranafak	[##########]	unread
+1243	r7c2 r6c3 r2c8 r5c9 r4c0 r2c8	bbaaarapakaranafak	[########]	unread
+1243	r3c0 r6c3 r6c4 r4c8 r2c8	alarapbaaoapak	[##############]	unread
+1243	r7c1 r8c4	bbbg	[#####]	unread
+1243	gap	{gap}	[#]	no-value
+1243	gap	{gap}	[###]	no-value
+1243	r3c8 r5c5 r2c0 r4c5 r1c7 r8c2 r0c0 r7c0 r9c6 r6c4 r0c3 r7c1 r2c8 r4c4 r8c4	anaqaaaeakaoaaaebfaababobmbaabafbbakaobg	[########################]	unread
+1243	r3c8 r5c5 r2c0 r4c5 r1c7 r8c2 r0c0 r7c0 r9c6 r6c4 r0c3 r7c1 r2c8 r4c4 r8c4	anaqaaaeakaoaaaebfaababobmbaabafbbakaobg	[##########]	unread
+1243	r3c8 r5c5 r2c0 r4c5 r1c7 r8c2 r0c0 r7c0 r9c6 r6c4 r0c3 r7c1 r2c8 r4c4 r8c4	anaqaaaeakaoaaaebfaababobmbaabafbbakaobg	[####]	unread
