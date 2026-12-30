@@ -1,0 +1,238 @@
+{
+ "schema_version": 1,
+ "target": "calkoen1752",
+ "title": "Cornelis Calkoen, Dutch minister in Dresden, 9 August 1752: cipher dispatch to Griffier Hendrik Fagel read with his surviving 1749 code book",
+ "documents": [
+  {
+   "id": "calkoen-1752aug09",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 4151, scan 0006 right (cipher) and scan 0007 left-right (clear continuation)",
+   "date": "9 Aug 1752",
+   "year": 1752,
+   "country": "Dutch Republic",
+   "route": "Dresden -> The Hague",
+   "places": {
+    "from": "Dresden",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary office decipherment in the same folder, 1.10.29 inv. 4151, scans 0005 right and 0006 left (1752aug09_clear_copy.txt).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 94,
+    "distinct": 87,
+    "unit": "code groups",
+    "measured": true,
+    "file": "1752aug09_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief open scans, 2600 px",
+    "image_quality": "good",
+    "notes": "Two separate blind AI transcriptions of all 8 cipher lines agreed on 100% of all 94 code tokens (62 word/name codes, 1 switch sign 284, 31 letter-table numbers) plus clear text; o561, 721, g404+er, and c730 verified on native 2600 px zoom crops."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "One-part alphabetical Dutch diplomatic code of 1-3 digit numbers in four diacritic series (no mark 300-999 A-G, grave 1-999 G-R, circumflex 1-999 R-Z and dates, ring 1-863 numerals and proper names/courts), with unmarked 1-240 for a separate homophonic letter table selected by switch sign 284 (missing from the surviving volume).",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 87,
+  "diacritics": {
+   "used": true,
+   "note": "No mark (300-999), grave accent (g1-g999), circumflex (c1-c999), and small ring (o1-o863). Clear grammatical endings (+e, +de, +er) attach directly to word codes."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 3560,
+   "kinds": [
+    "common words",
+    "phrases",
+    "names",
+    "places",
+    "titles"
+   ],
+   "unread_groups": 31
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "The surviving code book is Nationaal Archief 1.10.29 inv. 1243 (23 scans, all inspected on disk: 0001 marbled front cover titled 'Cijffer Voor den Heer Calckoen gaende als Minister van den Staet na Dresden 1749', 0002 blank inside front cover and blank folded flyleaf partially overlaying opening 1 392-438, 0003-0004 duplicate photographs of opening 1 Acces 300-438, 0005-0019 remaining word, date, numeral, and geographical-name tables totaling about 3,560 entries, 0020-0022 blank leaves, 0023 marbled back cover). No loose letter-table sheet (table 284) survives in the volume. Distinct from ../deswart1745 (Calkoen's earlier 1745-1746 register)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary office decipherment of the entire letter filed beside the cipher original in Nationaal Archief 1.10.29 inv. 4151, scans 0005 right and 0006 left (1752aug09_clear_copy.txt). No earlier modern reading found in print, DECODE, Cryptiana, or this repository.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling directed the search of the Dutch Fagel archives; AI agents located the dispatch, clear copy, and surviving 1749 code book, made two blind transcriptions, transcribed the codebook entries used, and ran all verification scripts. No person has checked the images, transcriptions, or counts.",
+  "tools": [
+   "decode.py",
+   "count.py",
+   "control.py",
+   "replay.py (docs/_replay.py)"
+  ],
+  "models": [
+   "AI agents (model not named)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Andrew Beling, with AI agents: located Calkoen's cipher dispatch of 9 August 1752 and its office clear copy in Nationaal Archief 1.10.29 inv. 4151 (scans 0005R-0007R) while screening digitized Calkoen Fagel folders (1744-1757), and matched it to Calkoen's surviving 1749 code book in 1.10.29 inv. 1243 (23 scans).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Andrew Beling, with AI agents: two separate blind AI transcriptions of all 8 cipher lines of 1.10.29 inv. 4151 scan 0006R agreed on 100% of all 94 code tokens plus clear text; o561, 721, g404+er, and c730 verified on native 2600 px zoom crops.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: transcribed all 57 word and name entries needed from 2400 px scans of 1.10.29 inv. 1243 (key.tsv), confirming 60 of 62 word/name tokens verbatim and identifying two genuine 1752 encipherer slips (721 for g721 ordre; c730 for c739 weder).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling, with AI agents: decoded 1752aug09 mechanically from key.tsv: 78 of 86 cipher words (0.907, 8 holes) read verbatim from inv. 1243 alone; 6 spelled words (31 letter-table numbers under switch 284) remain open because inv. 1243 lacks its loose letter-table sheet, and 2 whole-word 1752 encipherer slips (721 for g721 ordre; c730 for c739 weder) stay counted as holes under README Conventions despite confirmation by the contemporary clear copy.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Andrew Beling, with AI agents: seeded 500-trial permutation controls (control.py, seed 17520809): within-series shuffle LCS vs 1752 clear copy 67/80 vs null 20.62 +/- 2.97 (max 30, z +15.61, p < 0.0020); within-series alphabetical concordance 412/425 (0.9694) vs null 0.5021 +/- 0.0515 (z +9.07, p < 0.0020). docs/_replay.py passes with 0 unmarked differences.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The word and geographical-name code book survives in Nationaal Archief 1.10.29 inv. 1243 and decodes 78 of 86 cipher words (0.907, 8 holes) verbatim (60 of 62 word/name tokens); the office of the griffier deciphered the whole letter in August 1752 (scans 0005R-0006L), confirming both the two whole-word 1752 encipherer slips (721 -> g721 ordre, c730 -> c739 weder, counted as holes under README Conventions) and the six words spelled out in the missing loose letter-table sheet (table 284).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.907,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count.py: 78 of 86 cipher words (0.907, 8 bracketed holes) exact from 1.10.29 inv. 1243 alone (60 of 62 word/name code tokens verbatim, 0.968). The 8 holes comprise 6 spelled words (31 letter-table tokens under switch 284; the loose letter-table sheet for table 284 does not survive in inv. 1243, all 23 scans 0001-0023 inspected) plus 2 whole-word 1752 encipherer slips (721 for g721 ordre, missing grave accent; c730 for c739 weder), which are confirmed by the contemporary clear copy but counted as holes under README Conventions.",
+  "codes_open": {
+   "open": 31,
+   "total": 87,
+   "tokens_open": 32
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key_evidence": "Surviving archival code book Nationaal Archief 1.10.29 inv. 1243 matches 60 of 62 word/name code tokens verbatim (and the remaining 2 are single-mark/single-digit slips confirmed by the 1752 clear copy). Seeded permutation controls (control.py, n=500, seed=17520809): within-series shuffle LCS vs clear copy 67/80 vs null 20.62 +/- 2.97 (max 30, z=+15.61, 0/500 >= real, p < 0.0020); within-series alphabetical concordance 412/425 (0.9694) vs null 0.5021 +/- 0.0515 (z=+9.07, 0/500 >= real, p < 0.0020).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1752",
+    "note": "The office of the griffier of the States General: full contemporary decipherment of 9 August 1752 on 1.10.29 inv. 4151, scans 0005 right and 0006 left."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: located Calkoen's 9 August 1752 cipher dispatch in 1.10.29 inv. 4151 and matched it to his 1749 code book in 1.10.29 inv. 1243."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: two blind transcriptions of the cipher dispatch, transcription of the contemporary clear copy, and transcription of the 57 codebook entries used from inv. 1243."
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: matched inv. 1243 to inv. 4151, reproduced 78 of 86 cipher words verbatim from the code book, and documented two 1752 encipherer slips."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Six spelled words (audientie, bekent, was, kragtige, was, lopen; 31 letter-table numbers under table switch 284)",
+    "blocker": "no-key-material",
+    "detail": "All 23 scans of 1.10.29 inv. 1243 were inspected on disk (0001 marbled front cover, 0002 blank inside front cover and blank folded flyleaf partially overlaying opening 1 392-438, 0003-0004 duplicate photographs of opening 1 Acces 300-438, 0005-0019 remaining word and proper-name tables, 0020-0022 blank leaves, 0023 marbled back cover). Its loose letter-table sheet for table 284 does not survive in the volume; another copy in un-digitized legation or States General Poland/Saxony papers would be needed."
+   },
+   {
+    "item": "Two whole-word 1752 encipherer slips (721 for g721 ordre on line 2; c730 for c739 weder on line 8)",
+    "blocker": "needs-physical-access",
+    "detail": "Both slips are confirmed in ink on native 2600 px crops of scan 0006R and resolved by the contemporary clear copy (scans 0005R-0006L), but stay bracketed as holes because whole-word code groups do not qualify under the README one-digit-slip rule (and 721 is a missing grave accent rather than a wrong digit)."
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "calkoen-1752aug09",
+    "label": "Cornelis Calkoen (Dresden) to Griffier Hendrik Fagel, 9 August 1752",
+    "transcription": "1752aug09_transcription.txt",
+    "decryption": "1752aug09_decryption.txt",
+    "reading": "1752aug09_reading.md",
+    "contemporary": "1752aug09_clear_copy.txt",
+    "translation": "1752aug09_translation.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.907,
+    "cipher_words": 86,
+    "holes": 8,
+    "cipher_markup": "⟦⟧",
+    "summary": "Sir Charles Hanbury Williams informed King Augustus III in a private audience that, because the Imperial Court refused to contribute its share toward the election of a King of the Romans despite George II's utmost efforts, Britain has decided to let the matter rest for now and has recalled Lord Hyndford from Vienna.",
+    "note": "Already deciphered at the time (1.10.29 inv. 4151, scans 0005R-0006L). 78 of 86 cipher words (0.907, 8 bracketed holes) exact from 1.10.29 inv. 1243 alone: 6 spelled words under missing loose letter-table sheet 284 plus 2 whole-word 1752 encipherer slips (721 -> g721 ordre, c730 -> c739 weder), which are confirmed by the contemporary clear copy but counted as holes under README Conventions."
+   }
+  ],
+  "notes": "One folder for the one key (1.10.29 inv. 1243). No images are included; all scans are open on nationaalarchief.nl. codes_open counts the 30 distinct letter-table numbers plus switch sign 284 (31 distinct open codes of 87 distinct symbols total; 32 open code tokens of 94 code tokens total) whose loose letter-table sheet is missing from inv. 1243."
+ }
+}
