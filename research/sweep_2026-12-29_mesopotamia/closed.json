@@ -1,0 +1,178 @@
+[
+ {
+  "correspondents": "unknown",
+  "region": "Other",
+  "period": "unknown",
+  "source": "Mesopotamia sweep, 29-30 Dec 2026",
+  "needs_archive_scan": "no",
+  "decode_ids": [],
+  "year": -1300,
+  "date": "Middle Babylonian (Kassite period), per eBL; sorting year only",
+  "title": "Four Nippur scribal tablets that end in a line of only 9s and 10s",
+  "place": "Nippur",
+  "language": "Akkadian and Sumerian",
+  "shelfmark": "Philadelphia, Penn Museum, UM 29-15-798 (P256494), N 7674 (+) N 7686 (P281400), UM 29-16-668 (P257096); Istanbul, Archaeological Museums, Ni 470",
+  "folio_note": "Last line in each: 9 10 9 10 9 10 9 10 (29-15-798); [...] 10 9 10 9 10 9 (N 7674); 10 9 9 [...] with a second line of signs (29-16-668); 10 10 10 10 10 10 10 [...] (Ni 470).",
+  "cls": "C",
+  "seen": "image",
+  "access_note": "Free record from the Electronic Babylonian Library (eBL); no login; photographs of N 7674 and UM 29-16-668 only",
+  "status": "All four are transliterated on eBL. eBL calls the line of 29-16-668 a 'Cryptographic colophon' and points to Rutz 2013, p. 223 n. 118; no meaning is given for any of them. The texts above the line are ordinary: school extracts, a bilingual, liver omens, medical omens.",
+  "why": "The same odd closing line on four tablets from one town, not found put together anywhere. It may hide a name, or be a scribe's filler or school mark.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "A cipher is not proven: a pattern of two values carries little information, and Ni 470 has only 10s, so it may not belong",
+  "verify": "Open Rutz 2013 p. 223 n. 118, Bartelmus 2016 p. 45 and the edition of Ni 470 ('Verstreute Omentexte aus Nippur im Istanbuler Museum', pp. 196-202); look for the line on other Kassite school tablets; read the second line of 29-16-668.",
+  "links": [
+   {
+    "label": "eBL, UM 29-16-668",
+    "href": "https://www.ebl.lmu.de/library/UM.29-16-668"
+   },
+   {
+    "label": "eBL, UM 29-15-798",
+    "href": "https://www.ebl.lmu.de/library/UM.29-15-798"
+   },
+   {
+    "label": "eBL, N 7674",
+    "href": "https://www.ebl.lmu.de/library/N.7674"
+   },
+   {
+    "label": "eBL, Ni 470",
+    "href": "https://www.ebl.lmu.de/library/Ni.470"
+   }
+  ],
+  "prior_art": "uncertain, checked 29-30 Dec 2026: no explanation in eBL, six web searches, known.py or DECODE. The works most likely to explain it, Rutz 2013 and Bartelmus 2016, were not opened. eBL finds 9 10 9 10 only in the first two and 10 9 9 only in the third.",
+  "closed": {
+   "date": "2026-12-30",
+   "verdict": "no cipher shown",
+   "reason": "Only two values, 9 and 10, in simple alternation or repetition, after ordinary school and scholarly texts. In UM 29-16-668 the line under the numbers looks like an ordinary phrase (ina SAG?! E₂.GAL ...). A school mark or filler explains this as well as a hidden name would, and two values in a row of eight cannot be tested. Reopen if Rutz 2013 (p. 223 n. 118) or Bartelmus 2016 (p. 45), not opened here, gives a meaning."
+  }
+ },
+ {
+  "correspondents": "unknown",
+  "region": "Other",
+  "period": "unknown",
+  "source": "Mesopotamia sweep, 29-30 Dec 2026",
+  "needs_archive_scan": "no",
+  "decode_ids": [],
+  "year": -2550,
+  "date": "Early Dynastic IIIa, c. 2600-2500 BC, per CDLI",
+  "title": "UD.GAL.NUN: Sumerian myths and hymns in a systematic sign-substitution spelling, read in part",
+  "place": "Abu Salabikh, Fara (Shuruppak) and Nippur",
+  "language": "Sumerian",
+  "shelfmark": "Mainly Baghdad, Iraq Museum (OIP 99 nos. 112-254 and others); Istanbul and Berlin (TSŠ, NTSŠ, SF); CDLI marks 100 tablets and fragments as UD.GAL.NUN and 9 more with a query",
+  "folio_note": "30 separate texts in Zand's corpus as listed on kiengi.org. Best placed for testing sign values: CUT 7, 'Which hero is going to the KUR?', with 16 witnesses.",
+  "cls": "B",
+  "seen": "catalogue",
+  "access_note": "Hand copies free in Biggs, OIP 99 (ISAC, Chicago); CDLI has transliterations for almost none of the tablets",
+  "status": "Read in part by specialists. The substitution (UD for DINGIR, GAL for EN, NUN for LIL₂ and so on) is largely worked out: Krebernik 1984 and 1998, Krecher 1992, Zand 2009 (edition, no translation). 'A small group' of signs has no explained substitution, says a note in an article on anefest.spbu.ru that cites Krecher and Krebernik. Whether the scribes meant secrecy is debated.",
+  "why": "Among the oldest systematic sign substitutions known, and still poorly understood: in the draft translations on kiengi.org 1,565 of 2,215 lines (71%, 28 texts) carry a question mark.",
+  "importance": 4,
+  "solvability": 2,
+  "difficulty": 5,
+  "score_note": "The key is mostly known. What remains is specialist philology, with no machine-readable text open to test on",
+  "verify": "Get Zand 2009 (Jena thesis, 577 pp.) for the sign list and the unexplained signs; ask for the transliterations, which kiengi.org holds back until the rights holders agree; then test the unexplained signs across duplicates.",
+  "links": [
+   {
+    "label": "OIP 99, Inscriptions from Tell Abu Salabikh (free PDF)",
+    "href": "https://isac-assets.s3.amazonaws.com/isac-publications/oip99.pdf"
+   },
+   {
+    "label": "kiengi.org, CUT 7",
+    "href": "https://www.kiengi.org/texts/which-hero-is-going-to-the-kur.html"
+   },
+   {
+    "label": "anefest.spbu.ru, note 8 on the unexplained signs",
+    "href": "https://anefest.spbu.ru/en/articles/ancient-minor-asia/183-sumerian-ezen-festival-ideography-and-etymology.html"
+   }
+  ],
+  "prior_art": "partly deciphered, checked 30 Dec 2026: Biggs 1974 (p. 32) found the texts 'virtually unintelligible'; Krebernik, Krecher and Zand have since resolved most substitutions. Their works were not opened, only described by the two sites linked here. known.py: no hits.",
+  "closed": {
+   "date": "2026-12-30",
+   "verdict": "already deciphered in principle",
+   "reason": "The substitution was worked out by Krebernik, Krecher and Zand. Nothing is added here. The few unexplained signs need Zand's sign list and transliterations, which are not open."
+  }
+ },
+ {
+  "correspondents": "unknown",
+  "region": "Other",
+  "period": "unknown",
+  "source": "Mesopotamia sweep, 29-30 Dec 2026",
+  "needs_archive_scan": "no",
+  "decode_ids": [],
+  "year": -300,
+  "date": "Late Babylonian, 1st millennium BC (sorting year only)",
+  "title": "Broken tablet from Uruk with a colophon partly in numbers (IM 76937)",
+  "place": "Uruk",
+  "language": "Akkadian",
+  "shelfmark": "Baghdad, Iraq Museum, IM 76937 (SpTU II 17; P348622)",
+  "folio_note": "Colophon groups left: 1 21 3 13.40 (or 50); 1.40; 1(?) 6(?).40.",
+  "cls": "B",
+  "seen": "catalogue",
+  "access_note": "Free record from the Electronic Babylonian Library (eBL); no login; no photograph on eBL",
+  "status": "Published (SpTU II 17; Ambos 2004, pp. 112-116). Farber 1987: 'Kryptographischer Kolophon, sehr fragmentarisch'. eBL gives the numbers without a reading.",
+  "why": "A number colophon of the kind whose sign values are known from other Uruk tablets, so the surviving groups may give parts of a name.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Known key family, but only a few damaged groups are left",
+  "verify": "Open Ambos 2004 for his reading; apply the published number-syllabaries (Pearce) to the groups.",
+  "links": [
+   {
+    "label": "eBL record, IM 76937",
+    "href": "https://www.ebl.lmu.de/library/IM.76937"
+   },
+   {
+    "label": "CTMMA 2, no. 54: Pearce's edition of the number table MMA 86.11.364, pp. 222-229",
+    "href": "https://archive.org/details/CuneiformTextsinTheMetropolitanMuseumofArtVolumeIILiteraryandScholasticTextsoftheFi"
+   },
+   {
+    "label": "CDLI, TCL 6, 51 (P363723)",
+    "href": "https://cdli.earth/P363723"
+   }
+  ],
+  "prior_art": "uncertain, checked 29-30 Dec 2026: Ambos 2004 may already read the colophon and was not opened. known.py and DECODE: no hits.",
+  "closed": {
+   "date": "2026-12-30",
+   "verdict": "key known, text too broken",
+   "reason": "The number-syllabaries give 1.21 = SI, 1 = AŠ, 21 = AN, 13.40 = ŠEŠ or SIG, 6.40 = ḪA (values cited by eBL from Pearce; 1 and 1.21 checked in CTMMA 2 no. 54). The opening 1 21 is best taken as the man's-name wedge plus AN = Anu, so a name 'Anu-...': the number colophon of TCL 6, 51, also from Uruk, opens its two names the same way (DIŠ 21-...). Anu was already suggested by Ambos 2004, p. 116, as eBL reports. No single 3 survives in the table of CTMMA 2 no. 54, so the name cannot be finished; 1.40 and the damaged 6.40 stand alone. Three more lines are lost. Reopen with Pearce 1996, pp. 463-468 (full table), or SpTU 4, 218, the number table from Uruk."
+  }
+ },
+ {
+  "correspondents": "unknown",
+  "region": "Other",
+  "period": "unknown",
+  "source": "Mesopotamia sweep, 29-30 Dec 2026",
+  "needs_archive_scan": "no",
+  "decode_ids": [],
+  "year": -300,
+  "date": "Neo- or Late Babylonian, 1st millennium BC (sorting year only)",
+  "title": "Astrological tablet from Babylon with a closing section mostly in numbers (BM 40201)",
+  "place": "Babylon",
+  "language": "Akkadian",
+  "shelfmark": "London, British Museum, BM 40201 (P557766)",
+  "folio_note": "Last ruled section of the obverse: 15 4 me 60 2 10 20 6 10 2 4/5 8 200 [...]; 30 diš 20 3 20 ina GABA UR.A diš 5 30 [...]",
+  "cls": "C",
+  "seen": "image",
+  "access_note": "Free record from the Electronic Babylonian Library (eBL); no login, photograph included",
+  "status": "Transliterated on eBL and described as 'Astrological'; eBL does not call it cryptographic and lists no edition.",
+  "why": "Number strings among astrological words look like the Babylonian omens written in numbers (leads 12829-12832).",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Low confidence: the numbers may be ordinary astronomical or calendar values",
+  "verify": "Compare with BM 92684, BM 92685 and BM 41523; ask an Assyriologist whether the section is a calculation.",
+  "links": [
+   {
+    "label": "eBL record and photograph, BM 40201",
+    "href": "https://www.ebl.lmu.de/library/BM.40201"
+   }
+  ],
+  "prior_art": "open as far as seen, checked 29-30 Dec 2026: eBL, web search, known.py and DECODE (no hits).",
+  "closed": {
+   "date": "2026-12-30",
+   "verdict": "learned number-writing, not a cipher; one phrase read",
+   "reason": "Obverse 13': '3 20 ina GABA UR.A' = 'the King (star) in the breast of the Lion', that is Regulus. 3.20 is a usual writing of 'king', and MUL.APIN I i 9 describes the star LUGAL, 'King', as the one 'that stands in the breast of the Lion'. The line begins with 30 and 20, the usual numbers of Moon and Sun. In line 12' 200 is also a usual writing of 'king' in omens; the other numbers there are not read. The photograph agrees with eBL's 3 20. Proposed here; not checked by a cuneiform reader."
+  }
+ }
+]

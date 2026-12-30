@@ -3,17 +3,22 @@
 Lane: unread or partly read secret writing from ancient Mesopotamia, above all cuneiform tablets with numbers or odd signs put for ordinary ones.
 Later Iraq (Syriac, Arabic, Ottoman, British) was checked against earlier sweeps and DECODE, not swept again.
 
-**Result: 5 leads. The best is K.14974+, a star-omen tablet from Nineveh in cryptic signs. Nothing was deciphered, and no lead has been vetted by a cuneiform reader.**
+**Result: 5 leads found, then worked on 30 Dec 2026. None was solved. One stays open (K.14974+); four are closed, one of them with a phrase read. No cuneiform reader has checked any of this.**
 
-## Finds (`candidates.json`)
+## The five leads (`candidates.json` holds the open one, `closed.json` the rest with full reasons)
 
-| Lead | What | State | Confidence that it is unread secret writing |
-|---|---|---|---|
-| **K.14974+** (British Museum, Nineveh) | Cryptic lines with a repeated refrain and one plain star omen | Called cryptographic in print (2024); no reading found | Good |
-| **UM 29-15-798, N 7674+, UM 29-16-668, Ni 470** (Nippur) | Ordinary tablets that end in a line of only 9s and 10s | eBL calls one a "Cryptographic colophon"; no meaning found | Open: may be a school mark or filler |
-| **UD.GAL.NUN texts** (Abu Salabikh, Fara, Nippur) | Sumerian literature, c. 2600-2500 BC, in a sign-substitution spelling | Read in part by specialists; some signs unexplained | Certain, but mostly solved |
-| **IM 76937** (Uruk) | A few number groups in a broken colophon | Ambos 2004 may read it; not opened | Fair |
-| **BM 40201** (Babylon) | Astrological tablet with number strings | Not called cryptographic by anyone | Low |
+| Lead | Outcome | Why |
+|---|---|---|
+| **K.14974+** (British Museum, Nineveh): star-omen tablet with a repeated cryptic refrain | **Open, not read** | The refrain and its sign groups were searched in the eBL dump and its word lists. No parallel or equivalence was found |
+| **IM 76937** (Uruk): number groups in a broken colophon | Closed: too broken | Key known. `1 21` is probably the start of a man's name, "Anu-..." (Anu is Ambos's suggestion). The sign for 3 is not in the table we could open |
+| **BM 40201** (Babylon): astrological tablet with number strings | Closed: not a cipher | Learned number-writing. `3 20 ina GABA UR.A` = "the King (star) in the breast of the Lion", Regulus. Other numbers in the section are not read |
+| **UD.GAL.NUN texts** (Abu Salabikh, Fara, Nippur) | Closed: already deciphered in principle | By Krebernik, Krecher and Zand. Nothing added here |
+| **UM 29-15-798, N 7674+, UM 29-16-668, Ni 470** (Nippur): last line only 9s and 10s | Closed: no cipher shown | Two values carry too little to test. A school mark or filler fits as well |
+
+Evidence for the two partial readings:
+
+- **"Anu-..." (IM 76937).** A number colophon on another Uruk tablet, TCL 6, 51, opens its two names with the man's-name wedge and 21, as CDLI notes ("personal name cryptography"). 21 = AN, the sign for Anu.
+- **Regulus (BM 40201 obv. 13').** 3.20 is a usual writing of "king". MUL.APIN I i 9 calls the star LUGAL ("King") the one "that stands in the breast of the Lion". The photograph agrees with eBL's `3 20`.
 
 - The 9-and-10 lines were found by `scripts/number_colophons.py`. No source seen puts the four tablets together; Rutz 2013 (p. 223 n. 118) was not opened and may.
 - The 71% of uncertain lines given for UD.GAL.NUN (`scripts/kiengi_uncertainty.py`) counts question marks in one site's draft translations. It is not a count of undeciphered signs.
@@ -34,10 +39,11 @@ Later Iraq (Syriac, Arabic, Ottoman, British) was checked against earlier sweeps
 
 | Source | How | Result |
 |---|---|---|
-| eBL (Munich) | Full scan of the October 2023 dump (23,289 records, Zenodo 10018951) for cipher words, number runs and repeated signs; single queries on the live site | Leads 1, 2, 4, 5. The scan found all 3 control tablets |
-| CDLI | Keyword search: cryptography, undeciphered, UD.GAL.NUN and similar | Lead 3 |
+| eBL (Munich) | Full scan of the October 2023 dump (23,289 records, Zenodo 10018951) for cipher words, number runs and repeated signs; single queries on the live site | K.14974+, IM 76937, BM 40201 and the Nippur tablets. The scan found all 3 control tablets |
+| CDLI | Keyword search: cryptography, undeciphered, UD.GAL.NUN and similar | UD.GAL.NUN |
 | Bezold's Kuyunjik catalogue I-V, King's supplement, Smith 1875 | Full text for cipher words (OCR) | The Smith fragments |
 | OIP 99 | Full text | Biggs on UD.GAL.NUN |
+| CTMMA 2, no. 54 (archive.org) | Pearce's edition of the New York number table, text and page image | Used on IM 76937 |
 | DECODE | 14 place and script words | 0 for Mesopotamia; R8986-8987 (key, 1809) under "Bagdad" |
 | `known.py` | Every museum number above | No hits |
 
@@ -46,7 +52,7 @@ Later Iraq (Syriac, Arabic, Ottoman, British) was checked against earlier sweeps
 - **About 17,000 eBL transliterations newer than October 2023.** The bulk export gave no answer twice (waits of 2 and 15 minutes). The other tablets on eBL have no transliteration to search.
 - **ORACC**: its server and build server send an incomplete certificate chain, so the connection cannot be verified. Verification was not switched off.
 - **British Museum collection search**: bot check (needs Chrome). Freie Universität Berlin repository: connection reset. Google Books: no usable answer.
-- **Print not opened**: Pearce, *Cuneiform Cryptography* (1982); Zand 2009; Krecher 1992; Krebernik 1984 and 1998; Rutz 2013; Bartelmus 2016; Ambos 2004. Any of these could change a status above.
+- **Print not opened**: Pearce, *Cuneiform Cryptography* (1982); Zand 2009; Krecher 1992; Krebernik 1984 and 1998; Rutz 2013; Bartelmus 2016; Ambos 2004; Pearce 1996 (*JAOS* 116) and SpTU 4, 218 (number tables). Any of these could change a status above.
 - eBL genres "Fake" (109) and "Uncertain" (1,140) were listed, not opened one by one.
 
 Request rate: eBL's robots.txt asks for 10 seconds between requests and CDLI's for 60. Early requests in this sweep were faster (about 2 seconds apart on eBL) until the files were read.
