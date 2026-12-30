@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "standard1889aggie",
+ "title": "Personal notice to AGGIE in The Standard (London), 24 December 1889",
+ "documents": [
+  {
+   "id": "1889-12-24",
+   "read": "read",
+   "shelfmark": "The Standard (London), Tuesday 24 December 1889, no. 20,424, p. 1, col. 2 (Newspapers.com image 409720715)",
+   "year": 1889,
+   "date": "24 December 1889",
+   "country": "United Kingdom",
+   "route": "personal notice (AGGIE / F.)",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 160,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1889-12-24.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409720715 (3323 x 4449 px; sources.tsv)",
+    "image_quality": "fair",
+    "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3323 x 4449 px scan, the second completely blind (155/160 = 96.9% raw letter agreement; all 5 disagreements are dense-ink c/e or light-bar t/r glyphs settled uniquely by the shift +2 key from the 26 crisp words; work/readers.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Uniform forward Caesar shift by 2 (a -> c, b -> d, ..., y -> a, z -> b; decode -2 / +24 mod 26) applied to the entire notice including the recipient name (CIIKG -> AGGIE) and closing initial (H. -> F.). Word division, capitalization, and punctuation are kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues of The Standard (December 1889-January 1890), and the web on 30 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, double-transcribed it (including a blind second pass and enlarged pixel checks), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for Caesar +2 shifted English words (aqw, fgct, nqxg, vjku) located the 24 December 1889 notice in The Standard (London).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI transcriptions of the native scan (image 409720715), the second completely blind (155/160 = 96.9% raw letter agreement; 5 dense-ink c/e and t/r doubts verified at 4x zoom and logged in work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 forward shifts and 26 reversed slides using the repository's general en-modern order-4 LM uniquely recovered shift_+24 (decode -2 mod 26) at -2.2619 vs runner-up revslide_24 at -6.5670.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "derive_key.py --check, decode.py --check, control.py (5,000 random-key trials, z=9.07, p=0.0002), and docs/_replay.py --check confirm 38 of 39 cipher words (97.4%) and 159 of 160 cipher units (99.4%) exact with 1 marked print slip (yikej -> w[h]ich) and 0 unmarked differences (26 of 39 words = 66.7% crisp image-only).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 160 tokens, 22 types, en-modern order 4: reading -2.262 per letter; random keys -7.621 (z 8.8); key annealed onto shuffled ciphertext best -4.225 (mean -4.388, z 23.1); annealer on the real text -4.023. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Uniform forward Caesar shift by 2 (decode -2 / +24 mod 26) recovered from ciphertext alone via exhaustive search over all 25 forward shifts and 26 reversed-alphabet slides scored by the repository's general en-modern order-4 LM.",
+  "key_evidence": "38 of 39 cipher words (159 of 160 cipher letters, 22 attested letter types) decode verbatim to coherent English prose, with a single print slip (yikej -> wgich for w[h]ich).",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9744,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 38 of 39 cipher words (97.4%) and 159 of 160 cipher units (99.4%) exact with 1 verified print slip (26 of 39 words = 66.7% crisp image-only with zero visual doubt).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "first_break": true,
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1 print slip (yikej -> wgich for w[h]ich) on line 3",
+    "blocker": "needs-physical-access",
+    "detail": "Both readers and 4x pixel zoom confirm i is printed where cipher j (plain h) belongs; only a manuscript original could distinguish an author slip from a compositor slip."
+   },
+   {
+    "item": "Four unattested cipher letters (b = plain z, l = plain j, m = plain k, z = plain x)",
+    "blocker": "no-key-material",
+    "detail": "These four mappings follow directly from the uniform shift rule (-2 / +24 mod 26)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1889-12-24",
+    "label": "The Standard, 24 December 1889 (AGGIE)",
+    "transcription": "transcription_1889-12-24.txt",
+    "decryption": "decryption_1889-12-24.txt",
+    "reading": "reading_1889-12-24.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9744,
+    "cipher_words": 39,
+    "holes": 1,
+    "floor_used": false,
+    "summary": "Writes to AGGIE asking if it was her and noting she looked so changed, recalling one sweet vision of her as a talisman, and saying they cannot afford this mode of correspondence; signed F.",
+    "note": "38 of 39 cipher words (97.4%) and 159 of 160 cipher units (99.4%) exact; 1 print slip (yikej -> w[h]ich); 26 of 39 words crisp image-only with zero visual doubt."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 160,
+   "types": 22,
+   "tokens_per_type": 7.27,
+   "score": -2.262,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.621,
+     "sd": 0.612,
+     "max": -6.061,
+     "z": 8.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.388,
+     "sd": 0.092,
+     "max": -4.225,
+     "z": 23.1,
+     "p": 0.1429
+    }
+   },
+   "power": -4.023,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.262; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.023"
+  }
+ }
+}
