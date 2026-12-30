@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "bangkok-1877-01-31",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "National Archives (US), RG 45, M89 roll 263 (Asiatic Squadron, Vol. 270, 1877), NAID 312053890, frames 0061 (page 1) and 0060 (page 2)",
    "date": "31 Jan 1877",
    "year": 1877,
@@ -116,7 +116,7 @@
  ],
  "outcome": {
   "provenance": "contributed",
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
@@ -130,10 +130,10 @@
    "matched control",
    "historical consistency"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.577,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "work/counts.tsv: 26 of 26 plaintext words read (1.000), 0 unread; across 32 intact-length groups, 149 of 157 visible letters (0.949) decode exactly after reconciling 3 blind-listed cursive alternatives (146 of 157 = 0.930 on blind primary shapes alone), and 154 of 171 visible letters (0.901) across all 35 received groups, with 2 binding-gutter clips and telegraphic slips preserved verbatim and bracket-marked in reading/bangkok-1877-01-31.md.",
+  "fraction_read_source": "docs/_replay.py reynolds1877 and work/counts.tsv: strict exact count 15 of 26 plaintext words exact verbatim (57.7%, 11 holes where a word contains a bracket-marked telegraphic transmission slip or left binding-gutter clip; 156/173 = 90.2% units exact in replay, 0 unmarked diffs). With the 9 telegraphic slips and 2 gutter-clipped letters supplied in brackets from context, 26 of 26 words (100.0%) are understood; across the 32 intact-length groups, 149 of 157 visible letters (94.9%) decode exact after reconciling 3 blind-listed cursive alternatives (146/157 = 93.0% on blind primary shapes alone).",
   "validation": {
    "date": "2026-12-30",
    "verdict": "not applicable",
@@ -143,12 +143,12 @@
    {
     "item": "Two initial capital letters clipped by the bound volume's left binding gutter (G19 pos 1, G24 pos 1)",
     "blocker": "needs-physical-access",
-    "detail": "Both letters are uniquely fixed by context (B -> n in acceptance, R -> i in exhibition; 26/26 words read); inspecting the physical volume in NARA RG 45 or Reynolds's retained letterbook copy would confirm the unclipped left edge."
+    "detail": "Both letters are uniquely fixed by context (B -> n in acceptance, R -> i in exhibition; 26/26 words understood, though both count as holes under the strict 15/26 word count); inspecting the physical volume in NARA RG 45 or Reynolds's retained letterbook copy would confirm the unclipped left edge."
    },
    {
     "item": "Telegraphic transmission slips across nine received groups (G02, G03, G05, G06, G09, G22, G24, G25, G31)",
     "blocker": "needs-physical-access",
-    "detail": "All 26 words are unambiguous; locating Reynolds's outgoing cipher draft in the Asiatic Squadron letterbooks or the Singapore telegraph copy would confirm the original 174-letter transmitted stream."
+    "detail": "All 26 words are understood in context, though words containing supplied letters count as holes under the strict 15/26 word count; locating Reynolds's outgoing cipher draft in the Asiatic Squadron letterbooks or the Singapore telegraph copy would confirm the original 174-letter transmitted stream."
    }
   ],
   "credits": [
@@ -167,10 +167,11 @@
     "decryption": "decryption/bangkok-1877-01-31.txt",
     "reading": "reading/bangkok-1877-01-31.md",
     "language": "en",
-    "state": "read",
-    "read_share": 1.0,
+    "state": "read in part",
+    "read_share": 0.577,
     "cipher_words": 26,
-    "holes": 0,
+    "holes": 11,
+    "floor_used": false,
     "summary": "Rear Admiral William Reynolds (Asiatic Squadron, USS Tennessee) cables the Secretary of the Navy from Bangkok on 31 January 1877 (relayed via Singapore) that the Siamese Government has received neither acknowledgment of acceptance of its collection for exhibition at the 1876 Philadelphia Centennial nor acknowledgment of acceptance of the collection after the exhibition."
    }
   ]

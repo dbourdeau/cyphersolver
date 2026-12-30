@@ -1,6 +1,6 @@
 # reynolds1877: Rear Admiral William Reynolds to Secretary of the Navy, Bangkok, 31 January 1877 (Bureau of Navigation 1873 period-4 Vigenere cipher)
 
-Status: read (26 of 26 plaintext words read = 100.0%, 0 unread; across the 32 intact-length cipher groups, 149 of 157 visible letters = 94.9% decode directly after reconciling 3 blind-listed cursive alternatives, 146 of 157 = 93.0% on blind primary shapes alone; across all 35 received groups, 154 of 171 visible letters = 90.1% match at fixed 5-letter group phase, with 2 initial letters physically lost in the left binding gutter and telegraphic transmission slips at G02, G03, G05, G06, G09, G22, G24, G25, and G31 preserved verbatim in the transcription and bracket-marked in the reading).
+Status: read in part (strict exact count: 15 of 26 plaintext words = 57.7%, 11 holes, where every word containing a bracketed telegraphic transmission slip or left binding-gutter clip counts as a hole; 156 of 173 units = 90.2% exact in `docs/_replay.py`, 0 unmarked diffs. Secondary count: 26 of 26 words understood — the sense of the entire sentence is unambiguous once the 9 telegraphic slips at G02, G03, G05, G06, G09, G22, G24, G25, G31 and 2 gutter-clipped letters at G19, G24 are restored in brackets. Across the 32 intact-length cipher groups, 149 of 157 visible letters = 94.9% decode directly after reconciling 3 blind-listed cursive alternatives, 146 of 157 = 93.0% on blind primary shapes alone; across all 35 received groups, 154 of 171 visible letters = 90.1% match at fixed 5-letter group phase).
 
 ## The document
 
@@ -56,8 +56,17 @@ Two separate visual transcriptions were produced from the NARA scans (first by t
 
 ## Remaining gaps
 
-- **Two initial capital letters lost in the bound volume's left binding gutter (`G19 pos 1`, `G24 pos 1`)**: blocker: `needs-physical-access`. Both letters (`B -> n` in `acceptance`, `R -> i` in `exhibition`) are uniquely fixed by context and do not leave any word unread; inspecting the physical bound volume in NARA RG 45 or Reynolds's retained Asiatic Squadron letterbook copy would confirm the unclipped left margin.
-- **Telegraphic transmission slips across nine received groups (`G02`, `G03`, `G05`, `G06`, `G09`, `G22`, `G24`, `G25`, `G31`)**: blocker: `needs-physical-access`. All 26 words are unambiguous; locating Reynolds's outgoing cipher draft in the Asiatic Squadron letterbooks or the Singapore telegraph office copy would confirm the exact transmitted 174-letter stream (`GREHS`, `IMBVI`, `VTCIM`, `EOQNR`, etc.).
+- Two initial capital letters lost in the bound volume's left binding gutter (`G19 pos 1`, `G24 pos 1`) - blocker: needs-physical-access; both letters (`B -> n` in `accepta[n]ce`, `R -> i` in `exhib[i]ti[o]n`) are uniquely fixed by context (26 of 26 words understood) but count as holes under the strict word count (15 of 26 = 57.7%); inspecting the physical bound volume in NARA RG 45 or Reynolds's retained Asiatic Squadron letterbook copy would confirm the unclipped left margin.
+- Telegraphic transmission slips across nine received groups (`G02`, `G03`, `G05`, `G06`, `G09`, `G22`, `G24`, `G25`, `G31`) - blocker: needs-physical-access; all 26 words are understood in context, but words containing supplied letters count as holes under the strict word count (15 of 26 = 57.7%); locating Reynolds's outgoing cipher draft in the Asiatic Squadron letterbooks or the Singapore telegraph office copy would confirm the exact transmitted 174-letter stream (`GREHS`, `IMBVI`, `VTCIM`, `EOQNR`, etc.).
+
+## Escalation
+
+- [x] siblings: checked neighbouring frames on NARA M89 roll 263 (NAID 312053890), finding Reynolds's prose Despatch No. 12 (frames 0096-0097) and acknowledgment Despatch No. 34 (frame 0149), with no second cipher telegram or duplicate copy of this cable
+- [x] clear-pages: checked frame 0061 and frame 0060 endorsements; the Navy Department explicitly recorded that it was unable to decipher the telegram on 27 February 1877
+- [x] known-keys: checked repository targets and Bureau of Navigation references; no archival key sheet for `Cypher Letter bureau Navigation december [2]2. 1873` was found online, so the key was recovered ciphertext-only
+- [x] print: searched the repository, GitHub, and web sources for Reynolds's 31 January 1877 Bangkok cable, NAID 312053890, and keyword `EVOJ`; no prior decipherment or printed text found
+- [x] key-rebuild: standard period-4 Vigenere keyword `EVOJ` (`[4, 21, 14, 9]`) is uniquely recovered (`z = +12.72`, `0/1000` random beats); all 11 remaining word holes are telegraphic transmission errors or binding-gutter clips in the surviving telegram, not missing key values
+- [x] retry: every doubtful letter and transmission slip was re-checked against enlarged crops and a blind second-reader transcription (`work/readers.tsv`)
 
 ## Prior art
 
