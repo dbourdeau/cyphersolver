@@ -243,9 +243,17 @@ Stager's register of the code books (mssEC 36) lists a book "Dana" - 13 and note
 - The telegrams have 43 code words, 41 read and 2 holes (John in B13-1 and B13-5). They are not counted among the twenty of mssEC 35. Text, drafts, evidence and reading: [`book13/`](book13/reading.md); `python book13/decode.py --check`.
 - **Checked in the review (AI agent):** the ledger pages of B13-2, B13-3, B13-6 and B13-7, and the drafts of B13-2, B13-3 and B13-6. They agree with the contributor's texts. In B13-2 the clerk left out "you think". Not opened: B13-1, B13-4, B13-5 and B13-8, their drafts, and Lincoln's *Collected Works* 7:529, where B13-1 is printed. The contributor found the other seven in no printed text; that search was not repeated.
 
+## 30 Dec 2026: Two raw wire-transmitted Book No. 2 telegrams of 1865 (Andrew Beling, with AI agents)
+
+Folder [`addition_2026-12-30/`](addition_2026-12-30/README.md). Method: **read with known key** (Union Cipher Book No. 2, Huntington `mssEC 47`, `work/key_book2_mssEC47.tsv`), adding the ciphertext-recovered 7x9 **`Bashful`** route transposition as a new part of the key.
+
+- **`beckwith-657765546` (3 Feb 1865, NARA RG 94 P2282 roll 0121, Fold3 images 657765545-657765546):** Raw wire-transmitted Book No. 2 cipher of Grant's Hampton Roads Peace Conference dispatch to Meade (3 p.m., on Alexander H. Stephens and the Confederate peace commissioners returning through Petersburg). Exact Held-Karp dynamic programming (`addition_2026-12-30/beckwith/derive_key.py --check`) recovers the 7x9 `Bashful` route (`down 1, down 6, up 7, down 2, up 5, down 3, up 4`) at rank 1 of 645,120 routes (`control.py` word-bigram `z = 4.65`, `0/1000`). **68 of 70 cipher words (97.1%, 2 holes)** read verbatim (`exton` for `Sexton` and `fry` for `fy` counted as holes). Edited clear text is already printed in *OR* Ser. I Vol. 46 Pt. 2 p. 361; the wire sheet preserves four substantive manuscript variants including `(Rebel Commander)` in Book No. 2 `Turtle` parentheses.
+- **`gilmore-362-0964` (16 Jun 1865, NARA RG 107 M504 roll 362, `NAID 295631158`, frame 0964):** Raw wire-transmitted Book No. 2 cipher (`Volunteers` + `plenty`, 8x8 route from `mssEC 47` pp. 7-8) from E. D. Townsend to Maj. Gen. Q. A. Gillmore relaying President Johnson's order that Thomas A. Harris and Richard S. McCulloh (confined at Fort Taylor, Key West) be sent to Washington in irons. On the M504 received wire alone, four telegraphic typos (`confirmed` for *confined*, `D. W.` for *O N* in *I-R-O-N-S*, `is` for *its*) give **67 of 71 (94.4%, 4 holes)**. Direct inspection of the sending ledger copy in Huntington Library `mssEC 19`, p. 357 (item `9251`, <https://hdl.huntington.org/digital/collection/p16003coll11/id/9251>; collated in `addition_2026-12-30/gilmore/mssEC19_p357_collation.md`) confirms **`confined`**, **`I r o / n s`**, and **`its`** in clear ink, bringing the two-witness count to **71 of 71 (100.0%, 0 holes, `read`)**. Because `mssEC 19`, p. 357 was already noted under *Not taken* in `targets/eckertsent1864/NOTES.md`, this cipher is not called new.
+
 ## Remaining gaps
 
 - John (D01, D03), 2 of the 22 code words of D01-D03, Washington by its place in the heading and as the printed partner of Judah only - blocker: no-key-material; the code book has not been found, so the value cannot be checked against the book itself
+- beckwith-657765546: two verbatim ink slips (`exton` for `Sexton`, `fry` for `fy`), 2 of 70 cipher words - blocker: needs-physical-access; sending draft or receiving fair copy not filed on P2282 roll 0121
 
 Two more words are missing from the ledger (below); the clerk left them out, and they are not counted.
 
@@ -261,6 +269,9 @@ Two more words are missing from the ledger (below); the clerk left them out, and
 
 Two code words are missing from the ledger itself and are not counted: "in spite of all our [ ] to intercept" (D06; print has efforts)
 and the word for hundred in 2,488 (D11).
+
+- exton, fry (NARA P2282 roll 0121, Fold3 657765546, 3 Feb 1865) - read: exton (clerk slip for Book No. 2 Sexton = Rebel) and fry (clerk slip for fy in Note I fry = notify); checked: image, decode, OR I/46/2 p. 361; both counted as holes (68/70 = 97.1%). (30 Dec 2026)
+- confirmed, D. W., is (NARA M504 roll 362 frame 0964, 16 Jun 1865) - read: confined, O N (in I R O N S), its; checked: image (M504) and sending ledger image (Huntington mssEC 19 p. 357, item 9251), where all four stand clearly in ink as confined, I r o / n s, and its. (30 Dec 2026)
 
 ## Escalation
 

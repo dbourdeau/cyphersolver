@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "nfish1875",
+ "title": "Nicholas Fish to Secretary of State Hamilton Fish, Berlin, 7 December 1875 (State Department May 1875 Quagmire III cipher)",
+ "documents": [
+  {
+   "id": "berlin-1875-12-07",
+   "read": "read in part",
+   "shelfmark": "National Archives (US), RG 59, M44 roll 28 (Despatches from U.S. Ministers to Germany, Vol. 10), NAID 188823121, frame 0247 (Enclosure 4 to No. 220)",
+   "date": "7 Dec 1875",
+   "year": 1875,
+   "country": "United States",
+   "route": "Berlin, Germany -> Washington, D.C.",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Despatch No. 220 (8 December 1875) lists Enclosure 4 as including a translation, but no translation sheet is filmed on M44 roll 28 and no printed text of the cable was found in FRUS (1875-1876) or web searches."
+   },
+   "length": {
+    "tokens": 247,
+    "distinct": 26,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/berlin-1875-12-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan of M44 roll 28, NAID 188823121, frame 0247 (objectId 188823368, right page)",
+    "image_quality": "good",
+    "notes": "Two separate AI transcriptions (second blind without key or alphabet; work/readers.tsv). 50 groups (49 five-letter groups + final 2-letter group tj), 247 letters; 26 distinct letters occur. All 13 single-letter Berlin clerk copy slips are kept verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Sevellon A. Brown's May 1875 U.S. State Department interim cipher: period-5 Quagmire III polyalphabetic substitution on a shared 26-letter mixed sliding alphabet (WKFMHGONEVIDTUZSRPXBLAJQCY) with 6-letter keyword JASMIN (index letter J aligned against five cyclic key letters ASMIN, yielding shifts [25, 19, 7, 14, 11]).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "Mixed 26-letter sliding alphabet WKFMHGONEVIDTUZSRPXBLAJQCY appears in the Spelling Code (p. 579) of the November 1876 Red Code (NARA RG 59, T1171 roll 1, NAID 417267710, frames 0576-0577); the May 1875 interim period-5 key JASMIN is undocumented in T1171 and recovered ciphertext-only here.",
+  "notes": "247 ciphertext letters arranged in 49 five-letter groups plus 2-letter group tj; all 26 letters appear in the ciphertext. Period-5 IC = 0.0692 vs IC(1) = 0.0401."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Despatch No. 220 mentions a translation of Enclosure 4, but none is filmed on M44 roll 28 (NAID 188823121) and none was found in FRUS (1875-1876) or web searches.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the research scope; AI agents located the unglossed Berlin cable on NARA M44 roll 28, transcribed it twice (second pass blind), identified the mixed alphabet from NARA T1171 roll 1, recovered the period-5 shift vector [25, 19, 7, 14, 11] (keyword JASMIN) ciphertext-only via external LM ascent, and ran statistical controls. No person has checked the transcription against the scan yet.",
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two separate visual transcriptions of NARA M44 roll 28 frame 0247 right page (second reader blind without alphabet or key); recorded in work/readers.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Identified the shared 26-letter mixed sliding alphabet WKFMHGONEVIDTUZSRPXBLAJQCY from NARA RG 59 T1171 roll 1 (NAID 417267710, frames 0576-0577, 1876 Red Code Spelling Code p. 579).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Detected period 5 via Index of Coincidence (IC(5) = 0.0692 vs IC(1) = 0.0401) and recovered the undocumented 5-shift vector [25, 19, 7, 14, 11] (keyword JASMIN: index J against ASMIN) ciphertext-only via coordinate ascent on lang/lm.py en-modern order 4.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Tested the recovered key in control.py against 1,000 random period-5 shift vectors (z = +12.42, 0/1000 beats) and 1,000 random 26-letter mixed alphabets (z = +15.03, 0/1000 beats) on en-modern order 4.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Checked NARA M44 roll 28 adjacent frames, outgoing Department instructions to Germany (M77), FRUS (1875-1876), and web sources for Nicholas Fish's 7 December 1875 cable; no printed clear text found, while Despatch No. 220 (8 December 1875) corroborates the exact meeting with von Bulow and ad referendum response.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The 26-letter mixed base alphabet (WKFMHGONEVIDTUZSRPXBLAJQCY) came from the archive (NARA RG 59 T1171 roll 1, 1876 Red Code Spelling Code, p. 579), and only the five periodic shifts (keyword JASMIN, [25, 19, 7, 14, 11]) came from the ciphertext via period-5 IC (0.0692) and coordinate ascent on en-modern order 4.",
+  "key_evidence": "The 26-letter mixed base alphabet (WKFMHGONEVIDTUZSRPXBLAJQCY) comes directly from archival NARA RG 59 T1171 (1876 Red Code Spelling Code, p. 579; not recovered ciphertext-only). Given that archival base alphabet, ciphertext-only LM ascent recovers the undocumented 5-shift keyword JASMIN ([25, 19, 7, 14, 11]) on both the reconciled transcription (-5.0008/char) and the raw blind primary transcription (-5.2594/char); en-modern order 4 beats 1,000/1,000 random 5-shift keys (z = +12.42) and 1,000/1,000 random 26-letter alphabets (z = +15.03), and the decoded message aligns exactly with Nicholas Fish's Despatch No. 220 of 8 December 1875.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "fraction_read": 0.774,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "work/counts.tsv and replay.json: 41 of 53 plaintext words exact (0.774, 12 holes for words containing a corrected Berlin clerk copy letter; 53 of 53 words understood in context); at letter level, 234 of 247 ciphertext letters (0.947) decode exactly after reconciling 8 cursive ink pairs listed by the blind reader (226 of 247 = 0.915 on blind primary shapes alone), with 13 single-letter Berlin clerk copy slips preserved verbatim and bracket-marked in reading/berlin-1875-12-07.md.",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "Period-5 Quagmire III polyalphabetic substitution (mixed sliding alphabet WKFMHGONEVIDTUZSRPXBLAJQCY, shifts [25, 19, 7, 14, 11] = JASMIN); control.py verifies ciphertext-only key recovery on en-modern order 4 and beats 1,000/1,000 random 5-shift keys (z = +12.42) and 1,000/1,000 random 26-letter alphabets (z = +15.03)."
+  },
+  "gaps": [
+   {
+    "item": "Thirteen single-letter Berlin clerk copy slips (G06 e, G09 o, G10 g, G12 u, G13 p, G22 a, G31 a, G32 g, G39 e, G43 o, G47 x, G48 g, G49 u)",
+    "blocker": "needs-physical-access",
+    "detail": "Twelve words contain one or two of these 13 corrected clerk-copy letters and are counted as holes (41 of 53 words exact = 77.4%, read in part; all 53 words are understood in context). The original received Western Union cable blank or missing Enclosure 4 translation sheet in NARA RG 59 State Department cable files would confirm whether each slip entered during Berlin file copying or transatlantic transmission."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Mixed 26-letter sliding alphabet WKFMHGONEVIDTUZSRPXBLAJQCY preserved in the 1876 Red Code Spelling Code (NARA RG 59, T1171 roll 1, NAID 417267710, frames 0576-0577)",
+    "date": "1876"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: located the unglossed Berlin cable on NARA M44 roll 28, transcribed it twice (second blind), recovered the period-5 JASMIN key ciphertext-only, and verified the decode",
+    "date": "2026-12-30"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "berlin-1875-12-07",
+    "label": "berlin-1875-12-07: Nicholas Fish (Berlin) to Secretary of State Hamilton Fish, 1875-12-07",
+    "transcription": "transcription/berlin-1875-12-07.txt",
+    "decryption": "decryption/berlin-1875-12-07.txt",
+    "reading": "reading/berlin-1875-12-07.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.774,
+    "cipher_words": 53,
+    "holes": 12,
+    "summary": "U.S. Charge d'Affaires Nicholas Fish cables Secretary of State Hamilton Fish from Berlin on 7 December 1875 that he read the enclosure of Instruction No. 148 (on Cuba) to German State Secretary Bernhard Ernst von Bulow, who promised to lay it before Emperor Wilhelm I and Prince Bismarck and stated that Germany desired the question settled in the interest of peace and commerce but could only take the matter ad referendum.",
+    "note": "Strict exact word count: 41 of 53 words come out exactly without correcting a letter (77.4%, 12 holes, read in part); all 53 of 53 words are understood in context (234 of 247 letters exact, 13 single-letter Berlin clerk copy slips across 12 words)."
+   }
+  ]
+ }
+}

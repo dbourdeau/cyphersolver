@@ -98,6 +98,69 @@
     "image_quality": "good",
     "notes": "Tokens are the code words; the ordinary words between them are clear in the ledger and not counted."
    }
+  },
+  {
+   "id": "beckwith-657765546",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 94, P2282, NAID 1236976, roll 0121, Beckwith, S H, Fold3 images 657765545-657765546",
+   "date": "3 Feb 1865",
+   "year": 1865,
+   "country": "United States",
+   "route": "City Point, Virginia -> Headquarters Army of the Potomac, Virginia",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "An edited clear text was printed in The War of the Rebellion: A Compilation of the Official Records of the Union and Confederate Armies, Ser. I, Vol. XLVI, Part 2 (Washington, 1894), p. 361 (Grant to Meade, Feb. 3, 1865, 3 p.m.). No clear copy is filed beside the cipher sheet on P2282 roll 0121. The cipher manuscript differs materially in enclosing '(Rebel Commander)' in Book No. 2 parentheses where OR prints 'of the enemy', writing 'Mr. Stephens' and 'as they come', and omitting the 'U. S. GRANT' signature."
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addition_2026-12-30/beckwith/transcription/657765546.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Fold3 JPEG scans of NARA RG 94, P2282 roll 0121, images 657765545-657765546",
+    "image_quality": "fair",
+    "notes": "Two separate visual transcriptions (second reader blind without Book No. 2 or print; work/readers.tsv). 70 cipher words (63 grid words + 7 pencil-underlined check words, all 7 underlines confirmed by both readers); route indicator Bashful, one crossed-out word on line 13, and trailing '=' excluded. Printed blank year '1864.' was left unamended for 3 Feb 1865."
+   }
+  },
+  {
+   "id": "gilmore-362-0964",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, M504 roll 362 (NAID 295631158), frame 0964; collated with sending ledger Huntington Library mssEC 19, p. 357 (HDL item 9251)",
+   "date": "16 Jun 1865",
+   "year": 1865,
+   "country": "United States",
+   "route": "Washington, D.C. -> Hilton Head, South Carolina",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "War Department sending ledger copy in Huntington Library, Thomas T. Eckert Papers, mssEC 19, p. 357 (item 9251, https://hdl.huntington.org/digital/collection/p16003coll11/id/9251; already noted under Not taken in targets/eckertsent1864/NOTES.md) carries the message in reading order and confirms confined, I r o n s, and its in clear ink; not found in print in Official Records.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 71,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addition_2026-12-30/gilmore/transcription/362-0964.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan of M504 roll 362, frame 0964 (objectId 295632122)",
+    "image_quality": "good",
+    "notes": "Two separate AI transcriptions (second blind without Book No. 2; work/readers.tsv). 71 uncancelled cipher words (62 message words including paired ampersand before richard, 2 trailing-row fillers govia and ot, 7 column blinds); route and line indicators Volunteers and plenty excluded."
+   }
   }
  ],
  "system": {
@@ -231,6 +294,12 @@
    "kind": "sibling key",
    "what": "Issue #5342 (Joshua Farrow): eight telegrams to Boston of 1864, marked No 13, are in the book of D01-D04. Matched with the senders' drafts they prove Judah = Washington and give twenty more values. Review: three drafts and three ledger pages opened, the scripts run again; 799 of 801.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents (addition_2026-12-30/): added two raw wire-transmitted Book No. 2 telegrams of 1865 under method 'read with known key'. (1) beckwith-657765546 (3 Feb 1865, NARA P2282 roll 0121, Hampton Roads Peace Conference): recovered the 7x9 Bashful route transposition (down 1, down 6, up 7, down 2, up 5, down 3, up 4) from ciphertext via exact Held-Karp DP as a new part of the Book No. 2 key (rank 1/645,120; 68 of 70 cipher words = 97.1%, 2 holes for verbatim ink slips exton/fry; edited clear text in OR I/46/2 p. 361). (2) gilmore-362-0964 (16 Jun 1865, NARA M504 roll 362 frame 0964, Townsend to Gillmore on Harris and McCulloh in irons): Volunteers+plenty 8x8 route from mssEC 47 pp. 7-8, collated on the Huntington IIIF scan of sending ledger mssEC 19 p. 357 (item 9251, already noted in eckertsent1864), which supplies confined, I r o n s, and its in clear ink (71 of 71 = 100.0%, 0 holes; 67 of 71 = 94.4% on M504 alone).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -256,6 +325,12 @@
     "method": "key recovered based on plaintext from external sources",
     "extent": "complete",
     "basis": "The senders' drafts on film M473 and one printed letter of Lincoln; the book is that of D01-D04"
+   },
+   {
+    "label": "Two raw wire Book No. 2 telegrams of 1865: beckwith-657765546 and gilmore-362-0964 (addition_2026-12-30)",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "Union Cipher Book No. 2 (mssEC 47) applied to both wire telegrams, adding the ciphertext-recovered 7x9 Bashful route as a new part of the key; Huntington mssEC 19 p. 357 (item 9251, checked on image) supplies confined, I r o n s, and its in clear for gilmore-362-0964"
    }
   ],
   "key_evidence": "The books themselves (mssEC 43, 47, 48), the Official Records print of sixteen telegrams and the senders' clear drafts of the other four. 23 of the 801 values rest on a clear text by matching (D01-D04), which is a period text and not a decoding; two are inferred. Asia and Dawn have a second clear text in mssEC 34. Every code word that occurs has a value; the book of D01-D04 itself is not found.",
@@ -287,6 +362,11 @@
     "item": "John, in D01, D03, B13-1 and B13-5",
     "blocker": "no-key-material",
     "detail": "Washington by its place in the heading and as the printed partner of Judah; no clear text has it in a sentence, and the code book \"Dana\" - 13 has not been found."
+   },
+   {
+    "item": "beckwith-657765546: two verbatim ink slips (exton for Sexton, fry for fy), 2 of 70 cipher words",
+    "blocker": "needs-physical-access",
+    "detail": "Confirmed in ink by both readers on Fold3 image 657765546; the original sending draft or receiving office fair copy (not filed on P2282 roll 0121) would show whether they entered during wire transmission or copying."
    }
   ],
   "texts": [
@@ -352,12 +432,42 @@
      "date": "2026-12-30",
      "note": "Plain connected English; three telegrams compared with the drafts on the film."
     }
+   },
+   {
+    "doc": "beckwith-657765546",
+    "label": "beckwith-657765546: S. H. Beckwith (for Grant) to A. H. Caldwell (for Meade), 3 Feb 1865 (Bashful 7x9 route)",
+    "transcription": "addition_2026-12-30/beckwith/transcription/657765546.txt",
+    "decryption": "addition_2026-12-30/beckwith/decryption/657765546.txt",
+    "reading": "addition_2026-12-30/beckwith/reading/657765546.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.971,
+    "cipher_words": 70,
+    "holes": 2,
+    "summary": "On the day of the Hampton Roads Peace Conference, Grant notifies Meade that Alexander H. Stephens and the Confederate peace commissioners will return through the Union lines by way of Petersburg and directs him to notify the Rebel Commander.",
+    "note": "Method: read with known key (Book No. 2, mssEC 47), with the 7x9 Bashful route recovered from ciphertext as a new part of the key (addition_2026-12-30/beckwith/derive_key.py --check). 68 of 70 cipher words (97.1%) read verbatim; two ink slips (exton for Sexton, fry for fy) counted as holes. Edited clear text printed in OR I/46/2 p. 361."
+   },
+   {
+    "doc": "gilmore-362-0964",
+    "label": "gilmore-362-0964: E. D. Townsend to Maj. Gen. Q. A. Gillmore, 16 Jun 1865 (Volunteers/plenty 8x8 route)",
+    "transcription": "addition_2026-12-30/gilmore/transcription/362-0964.txt",
+    "decryption": "addition_2026-12-30/gilmore/decryption/362-0964.txt",
+    "reading": "addition_2026-12-30/gilmore/reading/362-0964.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 71,
+    "holes": 0,
+    "summary": "Assistant Adjutant General E. D. Townsend wires Maj. Gen. Q. A. Gillmore that General Newton reports from Key West holding Thomas A. Harris and Richard S. McCulloh confined in Fort Taylor, and relays President Johnson's order that they be sent to Washington in irons.",
+    "note": "Method: read with known key (Book No. 2, mssEC 47 pp. 7-8 and arbitrary words). 67 of 71 (94.4%, 4 holes) on NARA M504 roll 362 frame 0964 alone; 71 of 71 (100.0%, 0 holes) with the sending ledger copy in Huntington mssEC 19 p. 357 (item 9251, image checked: addition_2026-12-30/gilmore/mssEC19_p357_collation.md), which gives confined, I r o n s, and its in clear ink. Not called a new cipher (mssEC 19 p. 357 was noted under Not taken in targets/eckertsent1864/NOTES.md)."
    }
   ],
   "key_file": [
    "work/key_book2_mssEC47.tsv",
    "work/key_book1_used.tsv",
-   "work/key_nov1863.tsv"
+   "work/key_nov1863.tsv",
+   "addition_2026-12-30/beckwith/key.tsv",
+   "addition_2026-12-30/gilmore/key.tsv"
   ],
   "provenance": "contributed",
   "credits": [
@@ -414,6 +524,27 @@
     "date": "2026-12-30",
     "note": "Eight telegrams to Boston in the same book, its number 13, Judah = Washington and twenty more values (issue #5342). CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5342"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "date": "2026-12-30",
+    "covers": "Cipher Book No. 2 7x9 Bashful route transposition",
+    "note": "Andrew Beling, with AI agents: recovered the 7x9 Bashful route (down 1, down 6, up 7, down 2, up 5, down 3, up 4) from ciphertext via exact Held-Karp DP as a new part of the Book No. 2 key (addition_2026-12-30/beckwith/)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-30",
+    "covers": "beckwith-657765546 (3 Feb 1865) and gilmore-362-0964 (16 Jun 1865)",
+    "note": "Andrew Beling, with AI agents: transcribed both raw wire Book No. 2 telegrams twice (second blind), read them with known key (Book No. 2, mssEC 47), and collated gilmore-362-0964 on the Huntington scan of mssEC 19 p. 357 (not called a new cipher, as mssEC 19 p. 357 was noted in eckertsent1864)."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "published": true,
+    "covers": "beckwith-657765546 (3 Feb 1865)",
+    "note": "Edited clear text printed in Official Records Ser. I Vol. 46 Pt. 2 (1894), p. 361."
    }
   ],
   "notes": "One folder for three code books, an exception approved for this ledger on 22 Dec 2026, as in eckert1862. D01-D04 could be read only because their clear texts survive. John = Washington (twice) is inferred; without it 799 of 801, and 20 of 22 in D01-D03. The class changed from read in part to read on 30 Dec 2026, when Judah was proved (issue #5342)."
