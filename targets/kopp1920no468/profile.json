@@ -177,6 +177,21 @@
       "kind": "verification",
       "result": "worked",
       "what": "Split the joint folder: dispatch 468 now has its own target. Its archived trial rows were re-scored and its full fixed-rank collation grid recomputed from the split files with the frozen model (hash unchanged); the preferred search was rerun and reproduced row for row."
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Checked George Lasry's ww1ciphers readings word by word against our key output: our column order (his read-out order is the same key, written with the column numbers shifted by 5 mod 27) applied to our transcription with our framing, the projection's letter edits set back to the ink. 6696: 63 of 121 of his words exact, 58 repairs or supplied letters, none contradicted; 63 words read exactly with ours of an estimated 132. His transcription is identical to ours. lasry_verification.tsv, lasry_verification/verify_lasry.py.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -253,6 +268,14 @@
         "covers": "7295",
         "note": "With AI agents, contributed image readings and the comparison of the two 7295 copies.",
         "source": "NOTES.md"
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/15317",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): ww1ciphers m/15317 (https://www.ww1ciphers.com/m/15317). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 against our key output (lasry_verification.tsv): 63 of 121 words of 6696 are exact and are now counted in the measured read share of each entry (the rest are letter repairs, held as plausible). The entries stay decoded, not read."
       }
     ],
     "gaps": [
@@ -283,7 +306,10 @@
         "reading": "wires/468-reading-ru.md",
         "translation": "wires/468-translation.md",
         "summary": "A projected continuation of 467 recommending care in publicity and prompt peace negotiations.",
-        "note": "Marked Russian interpretation and English rendering from the primary projection. Other letter repairs are recorded in the comparison ledger. The later collation is a separate candidate."
+        "note": "Marked Russian interpretation and English rendering from the primary projection. Other letter repairs are recorded in the comparison ledger. The later collation is a separate candidate. Verification of 30 Dec 2026 (lasry_verification.md): of George Lasry's 121 read words (ww1ciphers), 63 are exact in our key output (our order on our transcription, our framing) and 58 are letter repairs or supplied letters, held as plausible. Counting every exact word of his reading and of ours (3 only in his), 63 of an estimated 132 words read exactly (read share 0.477, measured on lasry_verification/6696_reading_verified.md; repaired words and uncovered letters are holes). The verified words do not yet read as sentences throughout, so the state stays decoded, not read.",
+        "cipher_words": 132,
+        "holes": 69,
+        "read_share": 0.477
       },
       {
         "doc": "dispatch-7295",

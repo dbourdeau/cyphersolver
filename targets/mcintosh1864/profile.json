@@ -1,0 +1,333 @@
+{
+ "schema_version": 1,
+ "target": "mcintosh1864",
+ "title": "Isaac McIntosh to Harriet McIntosh, 1864: three letter endings in a figure code (catalogue 1290), with the table 1-9 = a e i o u l m n r documented in musty1864",
+ "documents": [
+  {
+   "id": "mcintosh1864-p29",
+   "shelfmark": "Harriet R. McIntosh Papers, 1861-1874 (#04794), folder 4, Wilson Special Collections Library, UNC-Chapel Hill, PDF page 29",
+   "date": "23 May 1864",
+   "year": 1864,
+   "country": "Confederate States",
+   "route": "Lynchburg, Virginia",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "length": {
+    "tokens": 18,
+    "unit": "mixed",
+    "file": "transcription_mcintosh1864.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans supplied by the Wilson Special Collections Library; not republished",
+    "image_quality": "fair",
+    "notes": "Two AI transcriptions; neither reader was independent of the system. length.tokens = coded groups (struck or blotted signs left out)."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The finding aid says that several of his letters end in code; we found no published reading (one web search and the finding aid, 29 December 2026)."
+   }
+  },
+  {
+   "id": "mcintosh1864-p38",
+   "shelfmark": "Harriet R. McIntosh Papers, 1861-1874 (#04794), folder 4, Wilson Special Collections Library, UNC-Chapel Hill, PDF page 38",
+   "date": "28 Aug 1864",
+   "year": 1864,
+   "country": "Confederate States",
+   "route": "near Petersburg, Virginia",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "length": {
+    "tokens": 34,
+    "unit": "mixed",
+    "file": "transcription_mcintosh1864.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans supplied by the Wilson Special Collections Library; not republished",
+    "image_quality": "fair",
+    "notes": "Two AI transcriptions; neither reader was independent of the system. length.tokens = coded groups (struck or blotted signs left out)."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The finding aid says that several of his letters end in code; we found no published reading (one web search and the finding aid, 29 December 2026)."
+   }
+  },
+  {
+   "id": "mcintosh1864-p42",
+   "shelfmark": "Harriet R. McIntosh Papers, 1861-1874 (#04794), folder 4, Wilson Special Collections Library, UNC-Chapel Hill, PDF page 42",
+   "date": "18 Sept [1864]",
+   "year": 1864,
+   "country": "Confederate States",
+   "route": "Petersburg, Virginia",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "length": {
+    "tokens": 15,
+    "unit": "mixed",
+    "file": "transcription_mcintosh1864.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans supplied by the Wilson Special Collections Library; not republished",
+    "image_quality": "fair",
+    "notes": "Two AI transcriptions; neither reader was independent of the system. length.tokens = coded groups (struck or blotted signs left out). The year is deduced from the neighbouring leaf and the contents."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The finding aid says that several of his letters end in code; we found no published reading (one web search and the finding aid, 29 December 2026)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Nine letters (a e i o u l m n r) replaced by the figures 1-9 inside English words; every other letter, and word division, written plain.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "sibling_key": "The same table is documented in targets/musty1864 (key.tsv); it was used here. No link between the two writers is known.",
+  "notes": "distinct_symbols counts the nine figures; the other letters are plain."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "The finding aid says that several of his letters end in code; we found no published reading (one web search and the finding aid, 29 December 2026). The table itself is documented in targets/musty1864 (Andrew Beling, PR #1200) and in a Clements Library post by Jakob Dopp (14 Feb 2018), which concerns the letters of Peter H. Musty only."
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout obtained the scans from the library. AI agents transcribed, measured and wrote this folder. One person checked seven signs on a plate; no person has checked the whole transcription or the text.",
+  "tools": [
+   "Python (word count and 200 random assignments)",
+   "/usr/share/dict/words (web2)"
+  ],
+  "models": "unknown",
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Scans of folders 3 and 4 delivered free of charge by the Wilson Special Collections Library (downloaded 29 Dec 2026).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "102 PDF pages viewed by one AI reader; coded endings found on pages 29, 38 and 42 of folder 4 (transcription A; the reader recognised the probable system while reading).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Second AI transcription (B) of the three passages, frozen by hash before the measurement. The reader had been given the assignment of the figures. A and B agree at 232 of 236 positions (0.9831).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The table of musty1864 applied unchanged to transcription B, under a criterion hashed before the measurement (c909414a...): 58 of 67 groups are words in web2 (0.8657), a share of dictionary words, not a reading count; longest run of listed words 18. Criterion met.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "200 random assignments of the same nine letters to the nine figures on the same transcription: best 0.4776, mean 0.2160 (margin 0.3881; threshold 0.30).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Added after the fact, not part of the hashed criterion and without effect on its verdict: all 9! = 362,880 assignments of the nine letters to the nine figures, tried in order by scripts/all_assignments.py on the same transcription B. The table of musty1864 gives 58 of 67 groups (0.8657); the next best assignment, with l and m exchanged, gives 55 of 67 (0.8209); no other assignment reaches 55. The planned result (200 random draws, best 0.4776) stands as written.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "The places where A and B differ were shown to an AI judge of form only (no readings, no key). Two stay open: p. 38 l. 3 after 62t29 (1 or a smudge) and p. 38 l. 4 group 6 (8 or 3).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "One web search and the finding aid of #04794: several letters are said to end in code; no published reading found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "The 16 doubtful places looked at enlarged by an AI agent (Claude) who knew the key, against clear signs of the same hand: 12 settled, 4 left as holes (NOTES.md, \"Transcription doubts\").",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "statistics",
+   "what": "Reading count per letter (scripts/count_strict.py), with no effect on the criterion: p. 29 17 of 18, p. 38 33 of 36, p. 42 15 of 15, total 65 of 69 (0.942). With every single-reader doubt as a hole: 53 of 69 (0.768).",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "what": "Plate of one-sign questions cut from the scans: seven signs in six doubtful places and six control signs (all right), answered by one person, not Brice Dudout, who had not seen the reading. Five signs confirmed; the first sign of \"73ss\" (p. 29) seen as 8, not 7, so \"miss\" became a hole; a 1 seen after 62t29 (p. 38), which stays a hole. Count from 65 to 64 of 69 (p. 29 from 17 to 16 of 18). Fewer than 8 target signs and a single reader: no sign_check is recorded.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table 1-9 = a e i o u l m n r of targets/musty1864 (key taken from musty1864, not rediscovered here), not previously tied to these letters, was applied unchanged and measured against 200 random assignments. 'recovered' here means every sign of the table has a value, taken from musty1864.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/count_strict.py over transcription_mcintosh1864.tsv: 64 of 69 places (67 coded groups and 2 struck or blotted places). Holes: the 2 [#] and the open group nt/it (p. 38), and \"miss\" and \"and\" (p. 29). 11 other doubts were settled (NOTES.md, \"Transcription doubts\"); with every single-reader doubt as a hole the count is 53 of 69 (0.768). Not to be confused with 58 of 67, the share of groups that are dictionary words.",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.928,
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Brice Dudout, with Claude agents: the three coded passages read from the scans with the table taken from targets/musty1864; the key was not rediscovered here",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Brice Dudout, with Claude agents: the coded lines of folder 4, pages 29, 38 and 42, transcribed twice from the scans supplied by the Wilson Special Collections Library; both readers knew the system",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "the same table is documented in targets/musty1864 (key.tsv)",
+    "date": "2026-12-02",
+    "source": "PR #1200 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "dopp",
+    "role": "key or decipherment used",
+    "note": "seven of the nine values of the same table, published in 2018 from the letters of Peter H. Musty; nothing on McIntosh",
+    "date": "2018-02-14",
+    "published": true,
+    "source": "https://clements.umich.edu/civil-war-era-valentines-day-print-in-the-peter-h-musty-papers/"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 1290 (US societies finding-aid sweep, research/us_societies/, Oct 2026)",
+    "date": "2026-10-28"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "p. 38 l. 3, after 62t29",
+    "blocker": "workable",
+    "detail": "a 1 (which would give \"a\") or a smudge; a person could look at the scan or the original"
+   },
+   {
+    "item": "p. 38 l. 3, after w1t38g",
+    "blocker": "workable",
+    "detail": "a stain and a blot; a person could look at the scan or the original"
+   },
+   {
+    "item": "p. 38 l. 4, sixth group",
+    "blocker": "workable",
+    "detail": "8 or 3: \"nt\" or \"it\"; a person could look at the scan or the original"
+   },
+   {
+    "item": "p. 29 l. 2, third group",
+    "blocker": "workable",
+    "detail": "\"and\", two clogged signs, mainly from the context; a person could look at the scan or the original"
+   },
+   {
+    "item": "p. 29 l. 1, fourth group",
+    "blocker": "workable",
+    "detail": "\"miss\": first sign 7 in both transcriptions, 8 for the plate reader (\"niss\"); a second reader could look at the scan or the original"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "mcintosh1864-p29", "reading_review": {"grade": "A", "by": "PR review of #5246 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the three lines: one plain English sentence, \"you may tel miss mag that i answerd her leter and i want her to write to me\". 16 of 18 words; miss and and are the holes."},
+    "label": "23 May 1864, coded ending (p. 29)",
+    "transcription": "transcription_mcintosh1864.tsv",
+    "decryption": "decryption_mcintosh1864.txt",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 18,
+    "holes": 2,
+    "floor_used": true,
+    "read_share": 0.889,
+    "summary": "Isaac McIntosh, a soldier in Virginia, asks his niece to tell \"miss mag\" that he has answered her letter and wants her to write to him.",
+    "note": "Lines p29 of both files. Counted by scripts/count_strict.py. The writer's spelling is kept; [#] = struck or blotted, [nt/it] = open. No review of the reading is recorded."
+   },
+   {
+    "doc": "mcintosh1864-p38", "reading_review": {"grade": "A", "by": "PR review of #5246 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the four lines: one coherent English sentence in the writer's spelling. 33 of 36 places; two blots and one open word (nt or it)."},
+    "label": "28 Aug 1864, coded ending (p. 38)",
+    "transcription": "transcription_mcintosh1864.tsv",
+    "decryption": "decryption_mcintosh1864.txt",
+    "state": "read in part",
+    "language": "en",
+    "cipher_words": 36,
+    "holes": 3,
+    "read_share": 0.917,
+    "summary": "He asks his niece to tell \"miss mag\" that he would like to hear from her once more: he wrote the last letter and has had no answer yet.",
+    "note": "Lines p38 of both files. Counted by scripts/count_strict.py. The writer's spelling is kept; [#] = struck or blotted, [nt/it] = open. No review of the reading is recorded."
+   },
+   {
+    "doc": "mcintosh1864-p42", "reading_review": {"grade": "A", "by": "PR review of #5246 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the two lines: \"i will send a leter in yours which you will plese hand to miss mag\". 15 of 15 words."},
+    "label": "18 Sept [1864], coded ending (p. 42)",
+    "transcription": "transcription_mcintosh1864.tsv",
+    "decryption": "decryption_mcintosh1864.txt",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 15,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "He will enclose a letter in his niece's, to be handed to \"miss mag\".",
+    "note": "Lines p42 of both files. Counted by scripts/count_strict.py. The writer's spelling is kept; [#] = struck or blotted, [nt/it] = open. No review of the reading is recorded."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "The class and state are the contributor's proposal, for the maintainers to set. One person checked seven signs on a plate; no person has checked the whole transcription or the text. Scans: Wilson Special Collections Library, UNC-Chapel Hill. Escalation steps: key-rebuild not done (the key comes from musty1864 and was not rebuilt from these passages); retry not done (no new attempt at the open and doubtful places).",
+  "key": "recovered"
+ }
+}

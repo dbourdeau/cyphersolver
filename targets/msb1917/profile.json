@@ -267,6 +267,22 @@
    ],
    "what": "Review: script rerun, four published values compared with the cited pages (all agree), groups recounted by the read bar: 100 of 123. After Brice Dudout's review the seven groups whose digits were changed to fit the expected text count as open, and group 37435 (f. 377) was added to the transcription: 93 of 124.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 3 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Checked George Lasry's readings of No. 315, T. 1102 and T. 949 (ww1ciphers_lasry.md, list of 30 Dec 2026) against our transcription and the clear texts (frames 362, 364, 377; file index f. 266): 8 values verified by the clear texts and counted, 4 plausible, 4 garble values rejected, 13 groups with other digits or not in our transcription not counted. 93 -> 101 of 124 groups. lasry_verification.tsv.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -299,14 +315,22 @@
     "role": "solution",
     "note": "PR #3568 and issue #3563, with Gemini models: identification of the code, groups read again, reading and translation.",
     "date": "2026-12-24"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, list of 30 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/8104",
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 3 message(s): NARA, RG 242, T1022, roll 278, frame 0377, March 29, 1917 (https://www.ww1ciphers.com/m/8104); NARA, RG 242, T1022, roll 278, frame 0384, March 24, 1917 (https://www.ww1ciphers.com/m/8105); NARA, RG 242, T1022, roll 278, frame 0399, March 11, 1917 (https://www.ww1ciphers.com/m/8106). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings were not changed by them before the verification of 30 Dec 2026. Verification of 30 Dec 2026: 8 of his values for groups we left open (No. 315: Porto, Lagos, Trümmer; T. 1102: stol, rock, parallel, Minuten twice) are verified by the clear texts and are now counted; 4 plausible; 4 garble values rejected; groups where his digits differ from ours not counted (lasry_verification.tsv)."
    }
   ],
   "key_file": "confirmed_vocab_12025.json",
   "gaps": [
    {
-    "item": "24 groups without a sure published value",
+    "item": "16 groups without a sure published value",
     "blocker": "open-codes",
-    "detail": "15 have a proposed word (one of them 37435), 4 are garbles, 5 are not read."
+    "detail": "7 have a proposed word, 4 are garbles, 5 are not read; George Lasry proposes values for 11453, 39296, 36202, 29054 (lasry_verification.tsv)."
    },
    {
     "item": "7 groups whose digits were changed on a second look at the film (5805, 1507?, 10436?, 36713?, 35423, 21842, 26721)",
@@ -366,14 +390,17 @@
     "label": "No. 315, 29 March 1917, f. 377",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
-    "reading": "reading.md",
+    "reading": [
+     "reading.md",
+     "reading_lasry.md"
+    ],
     "reading_section": "## nara242-104",
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.591,
+    "read_share": 0.727,
     "cipher_words": 22,
-    "holes": 9,
+    "holes": 6,
     "summary": "A mine plan was lost with an aircraft near Cape Fener and has not fallen into enemy hands.",
     "reading_review": {
      "grade": "B",
@@ -381,21 +408,25 @@
      "reader_kind": "model",
      "date": "2026-12-24",
      "note": "The sense holds with the clear German around it; 9 of 22 groups are open, garbled or read with changed digits, and are marked."
-    }
+    },
+    "note": "reading_lasry.md counts three verified values of George Lasry (Porto, Lagos, Trümmer; 30 Dec 2026)."
    },
    {
     "doc": "nara242-105",
     "label": "T. 1102, received 24 March 1917, f. 384",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
-    "reading": "reading.md",
+    "reading": [
+     "reading.md",
+     "reading_lasry.md"
+    ],
     "reading_section": "## nara242-105",
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.519,
+    "read_share": 0.704,
     "cipher_words": 27,
-    "holes": 13,
+    "holes": 8,
     "summary": "The air station at Xanthi reports a mine barrier found between Cape Fener and the Apostoli Rocks.",
     "reading_review": {
      "grade": "B",
@@ -403,7 +434,8 @@
      "reader_kind": "model",
      "date": "2026-12-24",
      "note": "The sense holds with the clear German around it; 13 of 27 groups are open, garbled or read with changed digits, and are marked; the clear copy on f. 362 confirms the sense."
-    }
+    },
+    "note": "reading_lasry.md counts five verified values of George Lasry (stol, rock, parallel, Minuten twice; 30 Dec 2026)."
    },
    {
     "doc": "nara242-106",
@@ -453,9 +485,9 @@
   ],
   "notes": "No image in the repository.",
   "key_evidence": "The code is published from other telegrams; the same values give a telegram whose clear copy survives.",
-  "fraction_read": 0.75,
+  "fraction_read": 0.815,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt: 93 of 124 groups have a published value for the digits as first transcribed; seven more have one only after their digits were changed."
+  "fraction_read_source": "decryption.txt and lasry_verification.tsv: 101 of 124 groups; 93 have a published value for the digits as first transcribed, and 8 more are verified values of George Lasry (30 Dec 2026) that the clear texts confirm; seven more have a value only after their digits were changed."
  }
 }

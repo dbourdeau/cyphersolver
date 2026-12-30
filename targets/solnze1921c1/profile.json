@@ -650,6 +650,21 @@
       "kind": "verification",
       "what": "The Russian adapter to docs/_validate.py passed on all 3,237 assigned suffixes across 15 messages (-3.070, best of six shuffled refits -4.204, z=44.3). The artificial control scored -4.293 (underdetermined).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 4 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "George Lasry's ww1ciphers readings of 9048, 9175, S06 and V02 checked word by word against our transcription decoded with key.json (replay.py, our counting rule). 1 unit key-verified and counted (S06 мартина, training 9); 9048 and 9175 add none (emendations, the other encipherment, or his transcription where it differs from ours: 9048 slots 2, 6, 69, 71, 127, 202 and an extra group 4516; 9175 from the pp. 121-123 copy); V02 adds none. S06 stays decoded, not read; fraction_read unchanged (205/492).",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -662,7 +677,7 @@
     "fraction_read": 0.416667,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 205 strict occurrences in 492 estimated cipher words in the thirteen documents read in part, including fragments. The two marked decoded, not read (27 words, 5 strict) are left out of numerator and denominator. No clear heading, punctuation group, trailer or duplicate.",
+    "fraction_read_source": "words.tsv gives 205 strict occurrences in 492 estimated cipher words in the thirteen documents read in part, including fragments. The two marked decoded, not read (27 words, 5 strict) are left out of numerator and denominator. No clear heading, punctuation group, trailer or duplicate. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included: one (S06 Мартина), in a text not counted, so the figure is unchanged.",
     "key": "partial",
     "key_file": "key.json",
     "key_evidence": "S16 and the Prague report about Ivan Andrukh. No. 558 (9025) gives ten strict words on the fixed C1 table (five wholly after field 148). On the unchanged C1 table with no refit, 9048 (22 strict), 9182 (4 strict) and 9175 (20 strict) each pass 0/200 shuffled-text and 0/200 random-key controls and form a dated three-message exchange (29 June, 6 July repeat request, 7 July re-enciphered repeat), independently confirming zero-training cells 02=п, 12=п, 58=н and 95=е.",
@@ -690,6 +705,14 @@
         "date": "2026-12-28",
         "source": "https://www.ww1ciphers.com/messages/unidentified/x-moscow-berlin-radiograms-1921",
         "note": "Four SOLNZE tables 1–2 list pages on ww1ciphers.com checked 28 Dec 2026 (list CAW 660/4 p. 29, 660/3 p. 23 and NARA frames only; none of 9048, 9182 or 9175)."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/2682",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 4 message(s): ww1ciphers m/2682 (https://www.ww1ciphers.com/m/2682); ww1ciphers m/15596 (https://www.ww1ciphers.com/m/15596); NARA, RG 59, M316, roll 42, frame 0618, May 10, 1921 (ww1ciphers m9473) (https://www.ww1ciphers.com/m/9473); NARA, RG 59, M316, roll 42, frame 0868, May 16, 1921 (ww1ciphers m9512) (https://www.ww1ciphers.com/m/9512). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verification of 30 Dec 2026 (lasry_verification.tsv): of the units he reads and we did not, 1 is key-verified and now counted (S06 Мартина); his other values in 9048, 9175, S06 and V02 are emendations, sibling-copy readings or his own transcription, recorded as plausible or rejected and not counted."
       }
     ],
     "texts": [
@@ -799,11 +822,11 @@
         "reading": "texts/S06/ru.txt",
         "translation": "texts/S06/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Fragmentary. A decision is mentioned. Neither the subject nor the presumed name is secure.",
-        "cipher_words": 8,
+        "summary": "Fragmentary. A decision about Martin is asked for. The subject (ликвидации, from миквадации) rests on emendation.",
+        "cipher_words": 9,
         "holes": 5,
-        "read_share": 0.375,
-        "note": "3 strict words, 3 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+        "read_share": 0.444444,
+        "note": "4 strict words (Мартина counted from 30 Dec 2026, George Lasry's reading confirmed by the key; lasry_verification.tsv), 4 selected literal. Estimated word boundaries; the old segment демумиквадации is divided as дему + миквадации after his reading. Every restoration and uncertain word is a hole."
       },
       {
         "doc": "S07",
@@ -967,7 +990,13 @@
       },
       {
         "doc": "9048",
-        "reading_review": {"grade": "B", "by": "PR review of #4943 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: connected sentences (escort and agent sailed on the Bagdad on 22 June, the cover name, who will deliver him if he is not found in Petrograd); replay.py gives 22 strict of 49 words; 38 of 48 words outside the fillers come from the key without a changed letter, 8 of them with a rare cell. PDF p. 66 (40 groups) compared with the scan: no difference."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4943 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read the Russian as Russian: connected sentences (escort and agent sailed on the Bagdad on 22 June, the cover name, who will deliver him if he is not found in Petrograd); replay.py gives 22 strict of 49 words; 38 of 48 words outside the fillers come from the key without a changed letter, 8 of them with a rare cell. PDF p. 66 (40 groups) compared with the scan: no difference."
+        },
         "label": "9048 · CAW I.301.8.660/3 pp. 66–68 (+ p. 44) · 1921-06-29",
         "language": "ru",
         "state": "read in part",
@@ -984,7 +1013,13 @@
       },
       {
         "doc": "9182",
-        "reading_review": {"grade": "B", "by": "PR review of #4943 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: \"Your telegram of two nine [June] was not deciphered. Repeat.\"; 4 strict of 11 words, 8 of 9 outside the fillers without a changed letter. All 53 groups compared with the scan: no difference; the changed group 9763 is 9763 on the sheet."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4943 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read the Russian as Russian: \"Your telegram of two nine [June] was not deciphered. Repeat.\"; 4 strict of 11 words, 8 of 9 outside the fillers without a changed letter. All 53 groups compared with the scan: no difference; the changed group 9763 is 9763 on the sheet."
+        },
         "label": "9182 · CAW I.301.8.660/2 p. 21 upper · 1921-07-06",
         "language": "ru",
         "state": "read in part",
@@ -1001,7 +1036,13 @@
       },
       {
         "doc": "9175",
-        "reading_review": {"grade": "B", "by": "PR review of #4943 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: the text of 9048 in other groups, sent after the request in 9182; 20 strict of 45 words, 36 of 44 outside the fillers without a changed letter. Not compared with the scan in the review."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4943 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read the Russian as Russian: the text of 9048 in other groups, sent after the request in 9182; 20 strict of 45 words, 36 of 44 outside the fillers without a changed letter. Not compared with the scan in the review."
+        },
         "label": "9175 · CAW I.301.8.660/2 pp. 125–127 (+ pp. 121–123) · 1921-07-07",
         "language": "ru",
         "state": "read in part",

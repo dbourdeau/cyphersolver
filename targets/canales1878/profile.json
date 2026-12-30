@@ -398,6 +398,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11889 p. 155",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11889, PDF p. 155",
+   "date": "1877-08-02",
+   "year": 1877,
+   "country": "Mexico",
+   "route": "Matamoros -> Mexico City",
+   "places": {
+    "from": "Matamoros",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy found in the file by the contributor.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11889.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11889.pdf#page=155",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -595,6 +631,12 @@
    "kind": "verification",
    "what": "Issue #4505, repeated by script: the key unchanged on five telegrams of 1877 gives 364 of 377 numbers, 13 wrong; 60 of 72 cipher words whole, 12 with a slip settled by the clear copies.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram (issue #5240) run through the key by script: 7 of 9 cipher words straight from the key, 0 more from the clear copies, 2 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -667,6 +709,20 @@
     "role": "key or decipherment used",
     "note": "Clear copies in the same files (11685 p. 66, 11685 p. 93, 11685 p. 105, 11685 p. 114, 11685 p. 111).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=66"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5240"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5240"
    }
   ],
   "gaps": [
@@ -684,13 +740,18 @@
     "item": "The 11 probable words of H (13 July 1878)",
     "blocker": "workable",
     "detail": "The figures are as written (re-checked 23 and 24 Dec 2026); the ministry asked Canales on 22 July 1878 to rectify the telegram. The rectified copy is not in exp. 9921 or 9925; another file of series XI/481.4 for July-August 1878 may hold it. H alone has more holes than the 10 the target may have at 95%."
+   },
+   {
+    "item": "11889 p. 155: 2 of 9 words not settled",
+    "blocker": "no-key-material",
+    "detail": "No clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value."
    }
   ],
   "notes": "Read in part, open avenues: 187 of 215 cipher words (87.0%), counting the decipherments of the time beside the telegrams of 14 and 21 June. By the key alone 82.3% of the cipher words are sure and 98.1% sure or probable (word_table.tsv); the pre-registered test failed its absolute bar (0.811 < 0.85) and is reported as such. The Canales telegrams of exp. 9925 (1879) are in another table.",
-  "fraction_read": 0.902,
+  "fraction_read": 0.899,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "259 of 287 cipher words: 187 of 215 in the six telegrams of 1878 (123 of 150 sure in the four without a decipherment, 64 of 65 in the two that have one), 72 of 72 in the five of 1877 (issue #4505, clear copies).",
+  "fraction_read_source": "266 of 296 cipher words: 259 of 287 before, 7 of 9 in the 1 telegram of issue #5240 (7 from the key, 0 more from the clear copies). Before: 259 of 287 cipher words: 187 of 215 in the six telegrams of 1878 (123 of 150 sure in the four without a decipherment, 64 of 65 in the two that have one), 72 of 72 in the five of 1877 (issue #4505, clear copies).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -934,6 +995,30 @@
      "reader_kind": "model",
      "date": "2026-12-28",
      "note": "Read in Spanish: clear and cipher together. 15 of 18 cipher words straight from the key, 3 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11889 p. 155",
+    "label": "2 August 1877, Canales: two thousand soldiers at Eagle Pass",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11889.txt",
+    "decryption": "decryption_11889.txt",
+    "reading": "reading_11889.md",
+    "reading_section": "## 2 August 1877, Canales: two thousand soldiers at Eagle Pass",
+    "translation": "translation_11889.md",
+    "summary": "Two thousand American soldiers gather at Eagle Pass; Escobedo has reached Laredo, Texas.",
+    "cipher_words": 9,
+    "holes": 2,
+    "read_share": 0.778,
+    "floor_used": true,
+    "note": "7 of 9 cipher words straight from the key, 0 more from the clear copy of the time, 2 not settled. Read by the floor for short texts (at most two holes under 40 cipher words).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5240 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

@@ -2,24 +2,26 @@
 
 Status: read in part, open avenues
 
-Six documents to Teodor Wessel in one turning grille; catalogue 4980 holds two letters, so there are seven texts. On our collated grids 1713 of 2135 words are exact (80.2%); no text is under 73%. See "Continuous texts, 29 December 2026" next. The sections after it are the notes of the earlier work, when all six documents were decoded, not read.
+Six documents to Teodor Wessel in one turning grille; catalogue 4980 holds two letters, so there are seven texts. 1762 of 2134 words are exact (82.6%); no text is under 73%. 4937 and 4938 are read. See "Continuous texts, 29 December 2026" next. The sections after it are the notes of the earlier work, when all six documents were decoded, not read.
 
 ## Continuous texts, 29 December 2026 (issue #5127)
 
 Krzysztof Atlasiewicz, with an AI model, made continuous Polish texts and translations of all six documents. The grille is impossiblebearclaw's, unchanged, and the work started from our collated grids. The contributor's text departs from them in 593 groups (`proposed_cells_5127.tsv`). **A changed group that nobody has seen on the scan stays a correction, and its word counts as a hole.**
 
-| Text | Writer | Date | Exact on our grids | Share |
+| Text | Writer | Date | Exact on the grids | Share |
 |---|---|---|---|---|
 | 4679 | Józef Chomentowski | 5 February 1771 | 180 of 244 | 73.8% |
-| 4937 | Antoni Piasecki | 27 February 1771 | 191 of 207 | 92.3% |
-| 4938 | Antoni Piasecki | 13 March 1771 | 284 of 335 | 84.8% |
+| 4937 | Antoni Piasecki | 27 February 1771 | 201 of 207 | 97.1% |
+| 4938 | Antoni Piasecki | 13 March 1771 | 323 of 334 | 96.7% |
 | 4939 | probably Morzkowski, marshal of Wieluń | 19 March 1771 | 160 of 202 | 79.2% |
 | 4681 | probably Morzkowski, marshal of Wieluń | 27 March 1771 | 327 of 434 | 75.3% |
 | 4980 pp. 1-3 | Antoni Piasecki | 27 April 1771 | 414 of 504 | 82.1% |
 | 4980 p. 4 | Morzkowski, marshal of Wieluń | 27 April 1771 | 157 of 209 | 75.1% |
-| all | | | 1713 of 2135 | 80.2% |
+| all | | | 1762 of 2134 | 82.6% |
 
-With the contributor's groups the count would be 2104 of 2135 (98.5%). That number holds only when the groups are confirmed on the scans.
+The first count, on 29 December, was 1713 of 2135 (80.2%); with all the contributor's groups it would have been 2104 (98.5%). That number holds only for groups confirmed on the scans.
+
+**New grids of 4937 and 4938 (30 December 2026).** The contributor sent whole grids of the three pages, read cell by cell from the scans with an AI model (`transcription_5127_grids.txt`). They differ in letters from ours in 95 of 980 cells. An AI agent of the review looked at the changed groups on the same scans (SHA-256 of 4937 as in `frames.tsv`). Nearly all hold. Eleven can be read two ways, and there `replay.py` keeps the earlier reading (`cells_open_2026-12-30.tsv`), so the words that need the other form stay holes. The other holes are slips of the writer. In 4938 the words *Xże Radziwił ieszcze w Dreznie* replace "Xże JW Wda": it is Prince Radziwiłł who is still in Dresden. The reader knew the text; this is not a blind reading. The other catalogue items (4679, 4681, 4939, 4980) are still counted on our older grids.
 
 - **4980 is two letters.** Pages 1 to 3 are Piasecki's and close with his name in clear. Page 4 (scan 5) is another letter of the same day. Its last groups are `Wier`, `nysłu`, `ga`: *Wierny sługa*, not "Pierzchała". An AI agent of the review saw them on the scan. The contributor names Morzkowski, marshal of Wieluń: K. Pułaski, *Szkice i poszukiwania historyczne* (1909), pp. 302-303, prints a part of it under that name. The book was not opened in the review; `PRIOR_ART.md` already cites p. 302 for the same journey.
 - **4939 is probably Morzkowski's too.** The hand and the closing words are like those of 4980 p. 4, by the contributor; the pencil note in the archive says Piasecki. The hands look alike to the AI agent of the review as well. That is not proof.
@@ -593,8 +595,8 @@ For the four additions, [the collation log](wessel_changes.tsv) preserves the fi
 ## Remaining gaps
 
 - 4679: 57 words where the text needs a changed group, 7 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
-- 4937: 15 words where the text needs a changed group, 1 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
-- 4938: 48 words where the text needs a changed group, 3 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
+- 4937: 6 words where the writer slipped or a group can be read two ways - blocker: illegible; looked at on the scan (`cells_open_2026-12-30.tsv`, `replay.tsv`)
+- 4938: 11 words where the writer slipped or a group can be read two ways - blocker: illegible; looked at on the scan (`cells_open_2026-12-30.tsv`, `replay.tsv`)
 - 4939: 41 words where the text needs a changed group, 1 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
 - 4681: 99 words where the text needs a changed group, 8 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
 - 4980 pp. 1-3: 86 words where the text needs a changed group, 4 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view

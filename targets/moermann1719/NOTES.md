@@ -43,6 +43,8 @@ The three misses are faint words: 137 and 51, where the copyists disagree and th
 
 **Values carried over on 28 December 2026.** 72 is *ss*, grade A (`moermann1725b`, PR #4510); 267 *at*, grade B (`torring1726`); 558 *frau*, grade A (`moermann1726d`, PR #4433). None of them stands in these drafts, so no count changes.
 
+**29 December 2026.** 102 is *z* and 857 *obrist Camerer*, not *obristlieutenant*, both grade B. One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). Neither stands in these drafts, so no count changes.
+
 ## Readings
 
 Six cipher words: 4 sure, 1 probable (*Engelland*), 1 corrected (*al[li]anz*); share sure 0.666.

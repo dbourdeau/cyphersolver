@@ -1,0 +1,220 @@
+{
+ "schema_version": 1,
+ "target": "manchester1885schofield",
+ "title": "Personal notice signed Charles Schofield in Manchester Evening News, 15 June 1885",
+ "documents": [
+  {
+   "id": "1885-06-15",
+   "read": "read in part",
+   "shelfmark": "Manchester Evening News (Manchester), Monday 15 June 1885, p. 1, col. 2 (personal column, headed TRG, signed PUNEYRT TPUBSVRYQ.; Newspapers.com image 799864200)",
+   "year": 1885,
+   "date": "15 June 1885",
+   "country": "United Kingdom",
+   "route": "personal notice (Charles Schofield)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 154,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1885-06-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 799864200 (3961 x 4962 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a cropped scan plus 6x zoom of the clear date (June 13th, 1885.), the second completely blind (100% agreement across all 154 cipher letters)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Custom ROT13-variant monoalphabetic substitution: 18 of 19 attested cipher letters follow ROT13 (+13 mod 26), while cipher t replaces standard ROT13 f for plaintext s (8 times: Sunday x2, Betsy, see, is, necessary, Charles, Schofield; cipher f never appears) and also remains for plaintext g in three words (TRG = [G]ET and Zbeavat = Mornin[g] x2). Word division, capitalization, and punctuation are preserved; the date June 13th, 1885. stands in clear text.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, transcribed it (including a blind second transcription), recovered the modified ROT13 key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text searches of Newspapers.com (British provincial newspapers, 1870-1899) for ROT13 words erprvir (receive) and yrggre (letter) located this four-line personal notice signed PUNEYRT TPUBSVRYQ. in Manchester Evening News on 15 June 1885.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 51 Caesar shifts/reversed slides plus single-symbol overrides on en-modern order-4 LM (spaced) uniquely recovered shift_+13+t->s (-2.0141 vs runner-up shift_+13+t->t -2.2762), recovering all 19 attested cipher symbols without cribs.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a cropped native scan (3961 x 4962 px) plus 6x zoom of the clear date, the second completely blind (100% agreement on all 154 cipher letters).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=7.13, p=0.0002), and docs/_replay.py --check confirm 31 of 37 cipher words (83.8%) and 148 of 154 cipher units (96.1%) exact, with 6 slips (3 from the t -> s/g table collision and 3 print/author slips) marked and 0 unmarked differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 154 tokens, 19 types, en-modern order 4: reading -2.224 per letter; random keys -6.764 (z 7.1); key annealed onto shuffled ciphertext best -3.732 (mean -3.965, z 9.1); annealer on the real text -2.222. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Custom ROT13-variant monoalphabetic substitution (ROT13 with cipher t mapped to plain s across all 19 attested cipher symbols), recovered directly from the ciphertext by exhaustive shift-plus-override search on en-modern order-4 LM without any key sheet or crib.",
+  "key_evidence": "One deterministic 19-symbol bijection (shift_+13 with t -> s) yields a coherent 37-word Manchester personal notice naming Betsy and signed Charles Schofield: 31 of 37 cipher words (83.8%) and 148 of 154 cipher units (96.1%) match verbatim from the scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8378,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "31 of 37 cipher words (0.838) and 148 of 154 cipher units (0.961) exact from the native scan alone under the deterministic 19-symbol key (decode.py --check, docs/_replay.py --check); 6 single-letter differences (3 from cipher t standing for plain g in TRG and Zbeavat x2, plus Thagnl x2 and gq) marked in slips.tsv.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Six single-letter mismatches (slips.tsv): three where cipher t stands for plain g instead of plain s (TRG, Zbeavat x2) and three author or compositor slips (Thagnl x2, gq)",
+    "blocker": "needs-physical-access",
+    "detail": "The original handwritten advertisement copy submitted to the Manchester Evening News does not survive."
+   },
+   {
+    "item": "Seven plaintext letters (g, j, k, q, w, x, z) lack a separate uncollided cipher letter in this notice",
+    "blocker": "no-key-material",
+    "detail": "Plain g collides onto cipher t (with plain s) and the remaining six letters do not occur; settling the full 26-letter key table would require another notice by the same correspondent."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1885-06-15", "reading_review": {"grade": "B", "by": "PR review of #5343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 31 of 37 cipher words exact. The sense is clear, but several words are corrected."},
+    "label": "Manchester Evening News, 15 June 1885 (Charles Schofield)",
+    "transcription": "transcription_1885-06-15.txt",
+    "decryption": "decryption_1885-06-15.txt",
+    "reading": "reading_1885-06-15.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.8378,
+    "cipher_words": 37,
+    "holes": 6,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Charles Schofield urges the recipient to get very near home, send a letter no later than Sunday morning, and name a place for Betsy and him to meet on Sunday morning or afternoon, adding that it is very necessary (dated June 13th, 1885).",
+    "note": "31 of 37 cipher words (0.838) and 148 of 154 cipher units (0.961) exact from the scan alone; 6 single-letter differences marked in slips.tsv."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 154,
+   "types": 19,
+   "tokens_per_type": 8.11,
+   "score": -2.224,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.764,
+     "sd": 0.644,
+     "max": -5.082,
+     "z": 7.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.965,
+     "sd": 0.192,
+     "max": -3.732,
+     "z": 9.1,
+     "p": 0.1429
+    }
+   },
+   "power": -2.222,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.224; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.222"
+  }
+ }
+}

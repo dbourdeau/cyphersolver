@@ -1,0 +1,29 @@
+# Unedited output of `python decode.py ../minimumnz/1675-02-13_gioe_transcription_v2.txt` run in targets/biermann1675/dudout (key_K55.tsv with its additions). {r|t|a} = the hook sign, ambiguous between r, t and a; {l|t} likewise; ‹n› = group with no value.
+# Biermann copybook 1675 (Rigsarkivet TKUA, S-1418). Biermann to Marcus Gioe in England, 13 February 1675 (heading on p. 51, scan 55 right), cipher on p. 51v, scan 56 left (ids 48574006, 48574007). Eleven cipher lines in two passages; line numbers count clear lines of the page too. Sign labels are those of dudout/decode.py.
+# Contributed by minimumnz (issue #1296): transcribed from the public scans by an AI model (OpenAI Codex) and checked against the scans by a second AI session; no person has checked the transcription against the images.
+# Square brackets enclose French written in clear among the groups (words joined by _). Signs: see key.tsv / dudout/key_K55.tsv; doubtful groups are kept as the contributor wrote them (34?, 365?, blot, sq).
+# Version 2, 30 Dec 2026: compared with the scan by an AI agent (image_check/README.md). Two changes: p51v.04 `365?` is 368, its last digit small; p51v.06 the last sign `m?` is the clear syllable `in` with the line-end hyphen.
+p51v.03 [Je_vous_dois_neantmoins_dire_Monsieur_que] 498 10
+  → ‹p51v.03› Je vous dois neantmoins dire Monsieur que les
+p51v.04 279 624 368? Y Sq Qphi 601 649 dag 498 516 Pi
+  → ‹p51v.04›[Suédois (Svenske ?)]sediestrete{l|t}lemen
+p51v.05 Qphi Hbar W 624 X 601 mb 367 214 590 dag 10
+  → ‹p51v.05›tasseurezde[Angleterre]qui{l|t}s
+p51v.06 Eps 603 m Y Mbar Qphi 367 Mbar 650 601 9 [in]
+  → ‹p51v.06›croyentdentire{r|t|a} in 
+p51v.07 [failliblement] 367 497 10 625 Sq 649 Mbar
+  → ‹p51v.07› failliblement delassisten
+p51v.08 341 Y Mbar 340 10 367 313 626 17 Mbar [J'ay]
+  → ‹p51v.08›ceencasdebesoin J'ay 
+p51v.14 [qui] 369 17 Qphi Y 10 Qphi 601 601 Y dag 627 9
+  → ‹p51v.14› qui doitestreree{l|t}su{r|t|a}
+p51v.15 112 [et_tout_le_reste_ne_consistant_qu'en] 576
+  → ‹p51v.15›[Terlon] et tout le reste ne consistant qu'en pa
+p51v.16 603 498 10 341 589 537 Hbar Pi Qphi 518
+  → ‹p51v.16›rolescequeneantmo
+p51v.17 17 Mbar 10 673 X 10 516 536 431 601
+  → ‹p51v.17›insvousmenagere
+p51v.18 mb [s'il_vous_plaist._Le_Roy_son_Maistre]
+  → ‹p51v.18›z s'il vous plaist. Le Roy son Maistre 
+# cipher tokens: 100; valued by K55 (+additions): 89; corrected (TOK=v): 0; no value: 11
+# note: dudout/decode.py counts each line label as a token: 100 tokens are 89 groups, all with a value, and eleven labels.

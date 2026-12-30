@@ -72,6 +72,8 @@ The 407 numbers of `moermann1726e` (PR #4033), two of `moermann1724` (PR #4070: 
 
 **Values carried over on 28 December 2026.** 72 is *ss*, grade A (`moermann1725b`, PR #4510); 386 *Buol*, grade B (the same); 558 *frau*, grade A (`moermann1726d`, PR #4433). Only 72 stands here, once, in a word that was already sure, now *wissen*; no count changes.
 
+**29 December 2026.** 102 is *z*, 825 *niemahl* and 857 *obrist Camerer*, all grade B. One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). Only 102 stands here, once, in *Cobenzl*, a word that is supplied in any case; no count changes.
+
 ## Prior work
 
 - In this repository: `mirandola1723` (key, PR #3366) and the folders of the same code from 1719 to 1726. A search of files, issues and pull requests found nothing on Wien 149.

@@ -182,6 +182,21 @@
    "kind": "reading",
    "what": "Four of eight groups read as attested entries; four bracketed between attested neighbours and left as holes.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Checked George Lasry's four values for the open groups (ww1ciphers.com/m/8354, list of 30 Dec 2026): all fit our brackets, none stands in a second telegram of ours or a clear copy; none counted. A harvest of his VB pages found 28355 = 1 in 17 other messages; not counted because the site's robots.txt signals ai-input=no (seen after the harvest). lasry_verification.tsv.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -202,7 +217,7 @@
   ],
   "fraction_read": 0.5,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.tsv: 4 of the 8 code words are attested VB entries; the other 4 are holes in decryption.txt.",
+  "fraction_read_source": "reading.tsv: 4 of the 8 code words are attested VB entries; the other 4 are holes in decryption.txt. George Lasry's values of 30 Dec 2026 were checked (lasry_verification.tsv): none counted.",
   "codes_open": {
    "open": 4,
    "total": 8,
@@ -240,6 +255,14 @@
     "note": "The WWI Cipher Repository: the old Stamm/End table values, the Default slider and the Verkehrsbuch groups attested in its decrypted messages, from which the stems, ends and bracketing entries were taken.",
     "source": "https://www.ww1ciphers.com/code/vb",
     "published": true
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, list of 30 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/8354",
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): NARA, RG 242, T1022, roll 1126, frame 0041, April 12, 1913 (https://www.ww1ciphers.com/m/8354). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings were not changed by them before the verification of 30 Dec 2026. Verification of 30 Dec 2026: his four values for the open groups fit our brackets but none is verified from material held here, so none is counted; 28355 = 1 is attested elsewhere on his site, which the maintainer may accept (lasry_verification.tsv)."
    }
   ],
   "texts": [

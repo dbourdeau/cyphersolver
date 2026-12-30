@@ -12,10 +12,10 @@ another key, so it cannot settle those groups (see "Bearing on villa1914" below)
 
 ## Result
 
-- **Read in part: 19 of 33 cipher words (0.576), with a key rebuilt from a clear copy of the time.** A twentieth word,
+- **Read in part (state left to the maintainers): 31 of 33 cipher words (0.939, 2 holes) with the clear copy of the time filed beside the telegram; 19 of 33 (0.576, 14 holes) by the key alone.** See "Recount of 30 December 2026" below. By the key alone, a twentieth word,
   Corrua, is spelt by the key only with 49 = rr. The blind reader had r there, and the copy does not settle it (it
-  spells Corrua with rr, but contrarevolución with one r where the cipher has 49), so Corrua is counted as a hole. If
-  49 = rr is accepted, 20 of 33 (0.606). The class is "read in part" either way.
+  spells Corrua with rr, but contrarevolución with one r where the cipher has 49), so Corrua is counted as a hole by
+  the key alone. If 49 = rr is accepted, 20 of 33 (0.606) by the key alone.
 - **Method: key recovered based on adjacent plaintext.** The next item in the file, CMXV.35.3433.2-2, is a clear
   manuscript copy of the message, dated Guadalajara 22 July 1914 and initialled M. M. D. The key was rebuilt by laying
   the coded runs against it. A word counts as read when the key's output for its groups, unedited, spells it: the
@@ -113,6 +113,22 @@ telegram's eight groups are 95 61 90 84 50 80 97 74, which the key reads f r a g
   fueros" is now two words, the f u in place of y a hole and fueros read. The cipher's "a" before aprehender and "los"
   after denuncian were holes as "not in the copy"; they are now read, as the key gives them with nothing supplied.
 
+## Recount of 30 December 2026
+
+Daniel Bourdeau decided in PR #4889 that a cipher word spoilt by the clerk or unvalued in the key counts as read when it stands in a clear copy of the same message, while the strict key-alone count stays beside it. Here the next sheet in the same folder (`transcription/clearcopy_CMXV.35.3433.2-2.txt`, CEHM-Carso `CMXV.35.3433.2-2`, Guadalajara, 22 July 1914, initialled M. M. D.) is a clear manuscript copy of the same telegram. Twelve of the fourteen key-alone holes stand at their exact places between the same neighbours in `clearcopy_CMXV.35.3433.2-2.txt` ([clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv)): *descubriose*, *contrarevolución* (twice), *lema*, *Religion*, *y*, *procedido*, *aprehender*, *movimiento*, *Antonio*, *Corrua*, and *responsables*.
+
+Two holes stay open:
+- Word 3 (`fraguado` / `Irapuato`): the clear copy reads *Irapuato*, which contradicts the cipher's `95 61 90 84 50 80 97 74` (`f r a g [50] a d o`).
+- Word 19 (`denuncian`): the clear copy lacks this clause (reading *con* where the cipher has *que denuncian los como*).
+
+One borderline case is flagged: at word 10 (*y*, between *Religion* and *Fueros*), the cipher carries `85 46` (`fu`, a false start of the following `85 46 96 61 74 48` *Fueros*) where the clear copy reads *y*. Counting *y* as a spoilt word mended by the clear copy gives **31 of 33 (0.939, 2 holes — meeting the short-text floor of at most 2 holes under 40 words)**; if word 10 is kept open as a dittography rather than a spoilt *y*, the count is **30 of 33 (0.909, 3 holes)**.
+
+| Text | Cipher words | By the key alone | With clear copy `3433.2-2` |
+|---|---:|---:|---:|
+| `CMXV.35.3433.1-2` | 33 | 19 (0.576; 20 if 49 = rr) | **31 (0.939, 2 holes)** (30 / 0.909 without *y*) |
+
+No image was opened for this recount; every mended word is verified against `words_CMXV.35.3433.1-2.tsv` and `transcription/clearcopy_CMXV.35.3433.2-2.txt` by `python3 targets/dieguez1914/recount.py --check`. `scripts/decrypt.py` stays unchanged and passes. `state` (`read in part`) and `reading_review` are left to the maintainers. No person has checked this recount.
+
 ## The wrong groups
 
 About 19 of 211 groups give a letter the sense does not want (listed in the word list). They are not transcription
@@ -138,12 +154,11 @@ Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checke
 
 ## Remaining gaps
 
-- descubriose, religión, procedido, aprehender, denuncian, Antonio (one wrong group each) - blocker: no-key-material; three readers agree on the groups; the key is rebuilt, so the one-digit slip rule does not apply, and no period key or other telegram in this key has been found.
-- contrarrevolución (twice), lema, movimiento, responsables, y (two or more wrong or missing groups, or the code 121) - blocker: no-key-material; 121 = ción comes from the copy only; no key sheet found.
-- Corrua (98 64 49 56 90) - blocker: no-key-material; 49 is rr in this key and r to the blind reader, and the copy
-  supports each once; only another text in this key would settle it.
-- fraguado / Irapuato (95 61 90 84 50 80 97 74) - blocker: illegible; 50 has no value and 97 may be 17 or 47 on the image; the copy's word does not fit 95 or 84; no person has looked.
-- the key itself - blocker: no-key-material; rebuilt from the copy of this one telegram and not tested on any other text.
+- denuncian (word 19, one wrong group 98 for e, absent from the clear copy) - blocker: no-key-material; three readers agree on the groups; the clear copy lacks this clause, the key is rebuilt, and no period key or other telegram in this key has been found.
+- fraguado / Irapuato (word 3, 95 61 90 84 50 80 97 74) - blocker: illegible; 50 has no value and 97 may be 17 or 47 on the image; the copy's word (Irapuato) does not fit 95 or 84; no person has looked.
+- the key itself - blocker: no-key-material; rebuilt from the copy of this one telegram and not tested on any other text (also leaves 49 = rr vs r and 121 = -ción unverified outside this sheet).
+
+Not gaps under the PR #4889 clear-copy rule (recorded in `clear_words_2026-12-30.tsv`): twelve words with clerk slips, code 121, or unsettled 49 = rr (*descubriose*, *contrarevolución* twice, *lema*, *Religion*, *y* [flagged: cipher `85 46 = fu`], *procedido*, *aprehender*, *movimiento*, *Antonio*, *Corrua*, *responsables*) that stand at their exact places in `CMXV.35.3433.2-2`. By the key alone they remain holes (19 of 33).
 
 ## Escalation
 
@@ -186,6 +201,7 @@ Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checke
 | `scripts/decrypt.py` | writes the decryption, the word list and validation.tsv; `--key49 r` uses the blind reader's 49 = r (same count) |
 | `scripts/compare_readings.py` | compares the three transcriptions |
 | `scripts/compare_keys.py` | compares `key.tsv` with every key file under `targets/` (`python targets/dieguez1914/scripts/compare_keys.py origin/main`) |
+| `clear_words_2026-12-30.tsv`, `recount.py` | PR #4889 recount verifying the 12 clear-copy-mended words against `clearcopy_CMXV.35.3433.2-2.txt` |
 
 No images are in the folder. The CEHM viewer images are free to view and marked "Todos los Derechos Reservados".
 

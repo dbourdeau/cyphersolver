@@ -166,6 +166,21 @@
    "kind": "transcription",
    "what": "Contributor's re-reading of 6886 at 300 DPI with the key known (issue #4933): ten letters on the line and five upper variants proposed. The review saw the ten on the scan of pp. 5-6 and took them (67 to 74 of 116 words); the five upper variants are not taken, because the upper letter is wrong elsewhere on the sheet.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Checked George Lasry's readings of 6886 (m/15628) and 6716 (m/15629) word by word against key 02 on our transcriptions (decode.py --check). 6886: his 116 words equal our ledger readings; the 42 he reads that we count as holes are the same corrections (s/h, u/v, lost cells), not key output. 6716: his transcription differs from ours (nstdp kept twice, other letters in lines 3-5); his отсутствует, наверно остался, его … бегство and Германии conflict with our key output; his other words are our corrected words.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -183,7 +198,7 @@
   "fraction_read": 0.637931,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_6886.tsv: 74 of 116 words as received. 6716 (decoded, not read, 10 of 35) is left out; both together 84 of 151 (55.6%). Corrected and unread words are holes; the name markers x are not counted.",
+  "fraction_read_source": "reading_6886.tsv: 74 of 116 words as received. 6716 (decoded, not read, 10 of 35) is left out; both together 84 of 151 (55.6%). Corrected and unread words are holes; the name markers x are not counted. George Lasry's readings of both texts (m/15628, m/15629) were checked on 30 Dec 2026 (lasry_verification.tsv): none of his values is key-verified, so none is included.",
   "verification": [
    "matched control",
    "statistical test"
@@ -206,6 +221,14 @@
     "who": "bourdeau",
     "role": "new cipher",
     "note": "Catalogue 6886 and 6716."
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, list of 30 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/15628",
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): ww1ciphers m/15628 (https://www.ww1ciphers.com/m/15628); ww1ciphers m/15629 (https://www.ww1ciphers.com/m/15629). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verification of 30 Dec 2026 (lasry_verification.tsv): 6886: his 116 words are our ledger's readings; his 42 further words are the same corrections as our holes and are not given by the key. 6716: his further words need lost cells or come from his own transcription (nstdp kept twice); 0 of his units verified, none counted."
    }
   ],
   "gaps": [

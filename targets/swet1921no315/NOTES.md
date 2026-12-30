@@ -74,3 +74,7 @@ The other 15 differences spoil words or change nothing for the better, so the Am
 - [x] prior art: Catalogues `#12682` and `#12684` are listed as undeciphered on `ww1ciphers.com` and never appeared on David Oranchak's Dec 21 page; Polish sibling `#6622` is explicitly listed as `not read` on Oranchak's Dec 21 page (`first_break: true` for all three). Order `021` is absent from `pool.tsv`, `catalogue.tsv`, and `orders.tsv`, and cross-referenced with our companion `targets/swet1921no555`.
 - [x] siblings: unifies split NARA frames `#12682` + `#12684` with Polish sibling `#6622`.
 - [x] film/scan check: every group audited directly on razor-sharp native NARA scans `M316-042-0615.jpg` and `M316-042-0616.jpg`.
+
+## Earlier reading on ww1ciphers.com (credit, 30 December 2026)
+
+George Lasry's partial reading of no. 315 (his estimate: 97 of 173 groups) was on the WWI Cipher Repository, https://www.ww1ciphers.com/m/9465, on 27 December 2026 (site commit 545fb9430, 27 Dec 2026 10:16 UTC, as he gives it), before our pull request 4528, opened 27 Dec 2026 22:10 UTC. It was not used here; he is credited as prior solution and this is not a first break. Source: George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md).

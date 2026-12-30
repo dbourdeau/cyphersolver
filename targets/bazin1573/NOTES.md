@@ -1,6 +1,6 @@
 # Jean Bazin's Cipher Dispatches from Cracow (`15 September 1573`)
 
-**Catalogue `#1571`** (`status: read in part`) — Paris, Bibliothèque nationale de France, Département des manuscrits, **`Cinq cents de Colbert 338`**, `pp. 189–198` (BnF Gallica [`ark:/12148/btv1b10033937d`](https://gallica.bnf.fr/ark:/12148/btv1b10033937d), views `f111`–`f116`). Images are in the public domain under BnF Gallica non-commercial research reuse terms and are not committed to this repository.
+**Catalogue `#1571`** (`status: read in part, open avenues`) — Paris, Bibliothèque nationale de France, Département des manuscrits, **`Cinq cents de Colbert 338`**, `pp. 189–198` (BnF Gallica [`ark:/12148/btv1b10033937d`](https://gallica.bnf.fr/ark:/12148/btv1b10033937d), views `f111`–`f116`). Images are in the public domain under BnF Gallica non-commercial research reuse terms and are not committed to this repository.
 
 **Main files of pp. 191–198 changed on 25 December 2026** (last section): corrected text of pp. 191–194 with one code per shape, `//` = c; pp. 195–198 not read again. Counts, file contents and line quotations in the older sections below refer to the files kept in `main_files_before_2026-12-25/`.
 
@@ -70,6 +70,18 @@ Cropping `f111` (`p. 189`) to the inner binding (`x = 0.44 * width`) after `H1` 
 - **2 null slash signs (`G01` = `/`, `G02` = `//`)** inserted inside and between words as decoys.
 - **21 nomenclator entries + 11 null Latin chaff spellings** (`1` numeric group `723+e = comme` + `31` distinct inline `<...>` clear-script forms across both dispatches = `11` null Latin chaff spellings + `3` `p. 189`-glossed `<...>` cover words `<fortitudo>`, `<cur>`, `<Nouus>` + `17` unglossed cover spellings in Document 2: `<may>`, `<maie>`, `<maia>`, `<Januier>`, `<Juno>`, `<docetur>`, `<rhetor>`, `<atque>`, `<mars>`, `<vel>`, `<adhuc>`, `<Juillet>`, `<Juing>`, `<juing>`, `<nonne>`, `<steterit>`, `<nil>`, accounting for `128` open tokens plus `15` previously glossed/chaff tokens = `143` `<...>` tokens in Document 2).
 
+## The copy of p. 189 is doubted (30 December 2026, issue #5455)
+
+Brice Dudout, with Claude agents, copied the fifteen cipher lines and the margin of p. 189 again from the scan. He finds that our copy is wrong at about eight places in the margin and at thirteen or more in the cipher. At those places the margin, the cipher signs and the copy in Français 5806 agree with each other: *les seigneurs d'icy* (not *les grandz*), *Et s'il ne s'est rien conclu* (not *ne se fist rien de cela*), *de ce faict* (not *de la nuict*), *par main souveraine pour s'asseurer de ladicte Infante* (not *en main souveraine pour disposer de*), *son deu* (not *son don* or *son bien*), *tire en longueur entretenant* (not *tienne en longueur l'entretenement*).
+
+We tested this on a file made before the margin was found: `verification/holdout_v1.txt`, the blind consensus copy of this page. Put through `key_bazin1573.tsv` it gives `septrienconclud`, `parm?ins o..rayne`, `sngsurer` and `esquels`. These are *s'est rien conclud*, *par main souverayne*, *s'asseurer* and *esquels*, as he says. Our later copy has *se ft rien de ccla*, *en main*, *pour disposer* and *auquels* there. So that copy was most likely drawn towards a misread margin. We did not open the scan in this round.
+
+What follows from it:
+
+- The count 114 of 125 (0.912) rests on the doubted copy. His own count is 104 of 126 by the key alone, 116 of 126 with the margin, and less if every unconfirmed sign is a doubt. The count stays until his copy is in the folder.
+- The sentences about the night (*le regard de la nuict*) and about disposing of the Infanta in the reading and the translation should not be quoted.
+- The key is not touched. The held-out test on p. 197 is not touched.
+
 ## Transcription doubts
 
 - `G08 G10 G07 G11 G01 G05` (`p189.16`) - read: `[de] [deçà]` (`ddcea`); checked: image, decode, transcription; 3x crop of `f111` right shows `q p h ſ / s` (`ddcea`, single-letter encoder omission/transposition for *de deçà*; `Français 5806, fol. 87v` reads `d'icy`, omitted in `p. 189` `m.04`).
@@ -86,8 +98,14 @@ Cropping `f111` (`p. 189`) to the inner binding (`x = 0.44 * width`) after `H1` 
 
 minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription and decode of `p189` ll. 15-31 (Document 1) from the Gallica IIIF view f111 (key_bazin1573.tsv read first). It agrees with the decryption and with the contemporary marginal decipherment (32 lines), reads G51 = f independently, and 31/31 letters on p189.15-16a match. It also notes that `pp189_190_reading.md` follows the cipher where the margin paraphrases (les [seigneurs] against les grandz; de son bien against de son don). Reproduced here: `python targets/bazin1573/verify_bazin1573.py` prints 7/7 checks passed (16,015 tokens, G01-G50 match key_v1.tsv, G51 = f, H2 lex 0.5034 validated). The check covers Document 1 only, p189 ll. 15-31, not pp. 191-198 (15,496 tokens, state decoded, not read); counts and the read share are unchanged. No person checked the scans.
 
+## Open avenues
+
+- Take in the new copy of p. 189 (cipher and margin) that Brice Dudout offers in issue #5455, and count again.
+- Transcribe pp. 195-198 again from the images, as pp. 191-194 were.
+
 ## Remaining gaps
 
+- `Colbert338_pp189_190`: about 21 places of the margin and the cipher of p. 189 are doubted (issue #5455) - blocker: workable; take in the new copy offered by Brice Dudout, then count again.
 - `Colbert338_pp189_190` (`11` holes counted by the measure, `114/125 = 0.912`; the reading itself marks ten bracketed holes, and the eleventh is not identified in the sources) - blocker: illegible; one heavily blotted stroke (`?` on `p189.23`) and `9` bracketed cipher words with single-sign omissions, abbreviations, or garbles on `f111` (`[seigneurs]`, `[de]`, `[deçà]`, `[fille]`, `[n'y]`, `[vienne]`, `[faict]`, `[cela]`, `[seront]`) remain below `0.95` under the strict no-supplied-letter rule even after collating both `p. 189`'s margin and `BnF Français 5806, fols. 87r–89v`.
 - `Colbert338_pp191_198` (`7` cover-word tokens across `6` spellings: `<mars>`, `<Juillet>`, `<Juing>`, `<juing>`, `<nil>`, `<Coram>`; updated 25 Dec 2026) - blocker: open-codes; the printed text (Noailles, 1867) gives values for `11` spellings, `6` of them on one or two places only; at these six it gives nothing consistent. One more cover word (p191.16) is not legible.
 - `Colbert338_pp191_198` (`203` `?` in the main transcription, updated 25 Dec 2026: `106` mark line ends of pp. 192-194 at the fold, where signs may be lost, `37` are blots or open signs on pp. 191-194, `60` stand on pp. 195-198) - blocker: illegible; blot damage and inner-gutter curvature in `Cinq cents de Colbert 338` prevent full sign resolution from the Gallica scans (`state: "decoded, not read"`). The printed text shows which letter is meant at most of them.

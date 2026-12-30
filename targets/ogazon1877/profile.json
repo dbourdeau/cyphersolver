@@ -652,7 +652,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-26",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -743,6 +743,12 @@
    "kind": "verification",
    "what": "Issue #4954: Córdova's telegram of 27 June 1878 (exp. 11772 p. 10). By the key two of seven cipher words are sure (creer 1460; tropa 6158 with the proven constant -75); three more are probable, two open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "12075-9: one hole, fuerza, closed with the first sending of the same telegram (exp. 9920 p. 55): 3915 there, seen on the scan by an AI agent, for the damaged 3919. 24 -> 25 of 27 words. No person has checked it.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -826,16 +832,16 @@
   ],
   "gaps": [
    {
-    "item": "122 words: known by place and sense only, with a changed figure, or without a value",
+    "item": "121 words: known by place and sense only, with a changed figure, or without a value",
     "blocker": "workable",
     "detail": "Each needs another telegram with a clear copy that has the word. Exp. 12076 and the second half of 12075 have not been opened."
    }
   ],
-  "notes": "In progress. 308 of 430 cipher words sure (71.6%). 12075-9 was deciphered in 1878 except two gaps; 11838-42 has a clear copy.",
-  "fraction_read": 0.716,
+  "notes": "In progress. 309 of 430 cipher words sure (71.9%). 12075-9 was deciphered in 1878 except two gaps; 11838-42 has a clear copy.",
+  "fraction_read": 0.719,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of texts/reading_*.md: words by key, count, clerk, clear copy or answer, over all cipher words: 15/26 + 5/9 + 2/3 + 24/27 + 10/15 + 7/8 + 50/63 + 35/35 + 10/17 + 23/29 + 13/23 + 12/18 + 61/78 + 18/38 + 18/31 + 3/3 + 2/7",
+  "fraction_read_source": "Strict count of texts/reading_*.md: words by key, count, clerk, clear copy or answer, over all cipher words: 15/26 + 5/9 + 2/3 + 25/27 + 10/15 + 7/8 + 50/63 + 35/35 + 10/17 + 23/29 + 13/23 + 12/18 + 61/78 + 18/38 + 18/31 + 3/3 + 2/7",
   "key_file": [
    "key.tsv",
    "key_additions.tsv"
@@ -894,19 +900,20 @@
     "reading": "texts/reading_12075-9.md",
     "translation": "texts/translation_12075-9.md",
     "language": "es",
-    "summary": "The people of Teocaltiche have rebelled over the elections; the Governor asks for federal troops, which cannot march for lack of funds. 24 of 27 cipher words sure; a clerk of 1878 deciphered it with two gaps.",
+    "summary": "The people of Teocaltiche have rebelled over the elections; the Governor asks for federal troops, which cannot march for lack of funds. 25 of 27 cipher words sure; a clerk of 1878 deciphered it with two gaps.",
     "state": "read in part",
     "clear_markup": "⟨⟩",
     "cipher_words": 27,
-    "holes": 3,
-    "read_share": 0.889,
+    "holes": 2,
+    "read_share": 0.926,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4252 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
      "note": "Connected telegraphic Spanish; 24 of 27 words agree with the pencil decipherment of 1878 on the form, seen in the review. The three words in the gaps of the clerk are probable only."
-    }
+    },
+    "note": "24 of 27 cipher words from the key and the decipherment of 1878; 1 more (fuerza) from the number in the first sending of the same telegram, exp. 9920 p. 55. Two holes (mandó, compañía) in a text of 27 words: within the short-text floor."
    },
    {
     "doc": "9920-19",

@@ -41,6 +41,21 @@ ragEWHeG (Maksym Sniezhko, issue #2170, with Claude) found that the main text of
 
 Counted with the frozen table alone, 10 exact words are read (к, десяти, июля, части, шесть, бригад, через, реку, на, военком), 42 cipher words with 32 holes. The contributor adds eight cell values (`evidence/6979-cells.tsv`: 54 а, 87 с, 83 а, 92 н, 72 и, 86 я, and 59 г and 79 б, which the frozen table already has); with them he reads ОПЕРАТИВНАЯ, ЧАСАМ, ПЯТАГО, ПЕРЕПРАВИЛИСЬ, НАСТУПЛЕНИЕ too. They are not added to the shared table, which would change the other telegrams' output (the rule of this folder for lane values), so the letters that need them are holes here. [Russian](telegrams/6979/reading.md) · [English](telegrams/6979/translation.md) · [transcription](telegrams/6979/transcription.txt) · [pair output](telegrams/6979/decryption.tsv).
 
+## Fuller readings of 30 December 2026 (issue #5355)
+
+Tarruck Wheeler went through the telegrams again with two more table values, 58 = х and 13 = ф, and with a rule that
+cuts the figures into pairs again after a lost or added figure. George Lasry's table for this cipher
+(https://www.ww1ciphers.com/code/soviet-natisk, December 2026) has both values, and also 85 = н, as the contributor
+reports; the review did not open that page. The texts of 6979, 6980, 6991, 6993, 6999 (the end), 7000 and 7001 are in
+[fuller_2026-12-30/readings.md](fuller_2026-12-30/readings.md), with the letters the table does not give in brackets.
+`python targets/natisk1920/fuller_2026-12-30/check.py` finds 175 of their 351 words in the key output as printed (6980 28 of 56,
+its glossed opening included; 6991 64 of 106; 6993 15 of 38; 7000 9 of 39; 7001 36 of 61; 6979 11 of 32; 6999 12 of 19).
+
+These figures are counted on the printed texts and are not comparable with the 128 of 330 above, which `replay.py`
+counts with the frozen table. That figure, the frozen table and the class stay as they are. In 6980 the earlier guess
+Костополь is dropped: the figures give Городок and Стобыхва. The contributor's own count by the folder's rule (221 of
+497 over all ten telegrams) was not reproduced.
+
 ## Verification
 
 The Polish printings (Nowik 2004; *Bitwa o Ukrainę* 2020) give a check on the readings of 6980, 6991, 6993, 7000 and 7001 once the full pages are read; they were not used to build the table. The table from 6978 predicts 37 of 38 letters on the 6980 gloss, including all 37 it covers; in 1,000 within-line shuffles the best match is 15. On independent copies of 6991, 6993, 7000 and 7001 the fixed key beat 500 randomized keys on Russian trigram gain (`python3 targets/natisk1920/check_blind.py`). 7078 was read with the same table and its independently copied body agrees in all 39 tokens. The independent copy of the 6978 middle passage agrees with the primary in all 98 tape tokens.
@@ -71,7 +86,7 @@ For 6993 the edition covers p. 132, and for 7001 pp. 23–24, the portions the c
 
 - 6979, the 17 four-digit groups and `688 0320 326241` before the main text - blocker: not-attempted; they are not the pair system of the main text; no table or additive was tried on them here.
 - 6979, the lost digit of the group printed 9600 and eight 5/6 blends marked ? - blocker: illegible; the placement of the lost digit is the contributor's conjecture (with it the pairs of the rest stay in one alignment); no other copy of the radiogram is known.
-- Pairs with no value in the table (for example the pair supplied as х in Олевске необ[х]одимые and in [ч]еты[р]е) - blocker: too-short; these pairs occur neither in the Polish glosses nor in Gai's text, and they occur too few times in seven short telegrams to fix a value; the values the sense suggests are supplied in brackets and counted as holes.
+- Pairs with no value in the table (for example the pair supplied as х in Олевске необ[х]одимые and in [ч]еты[р]е) - blocker: too-short; these pairs occur neither in the Polish glosses nor in Gai's text, and they occur too few times in seven short telegrams to fix a value; the values the sense suggests are supplied in brackets and counted as holes. Two of them, 58 = х and 13 = ф, are used in the fuller readings of 30 December 2026.
 - Clipped groups, short fields and digits under pencil, red ink or the service stroke (6980, 6991, 6993, 7000) - blocker: illegible; checked on the scans; no other copy of these strips exists except the independent transcriptions already compared.
 - 6993, 7000 and 7001, the passages beyond the exact words - blocker: too-short; with the unvalued pairs and the uncertain pair phase after restarts, the exact words do not build sentences; these three are marked decoded, not read.
 - 6978, the damaged serial and minute - blocker: illegible; the tape is damaged there; Gai prints the serial 1033, which is not counted as read.

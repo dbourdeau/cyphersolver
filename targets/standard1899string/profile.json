@@ -1,0 +1,316 @@
+{
+ "schema_version": 1,
+ "target": "standard1899string",
+ "title": "Three personal notices signed STRING in The Standard (London), January 1899",
+ "documents": [
+  {
+   "id": "1899-01-07",
+   "read": "read",
+   "shelfmark": "The Standard (London), Saturday 7 January 1899, no. 23,254, p. 1, col. 2 (PERSONAL, &c.) (Newspapers.com image 409547595)",
+   "year": 1899,
+   "date": "7 January 1899",
+   "country": "United Kingdom",
+   "route": "personal notice (STRING)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 72,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1899-01-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409547595 (3936 x 5215 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3936 x 5215 px scan, the second completely blind (72/72 = 100.0% exact letter agreement; work/readers.tsv)."
+   }
+  },
+  {
+   "id": "1899-01-24",
+   "read": "read",
+   "shelfmark": "The Standard (London), Tuesday 24 January 1899, no. 23,268, p. 1, col. 2 (PERSONAL, &c.) (Newspapers.com image 409553080)",
+   "year": 1899,
+   "date": "24 January 1899",
+   "country": "United Kingdom",
+   "route": "personal notice (STRING)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1899-01-24.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409553080 (3874 x 5292 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3874 x 5292 px scan, the second completely blind (all 76 visible cipher letters match verbatim; a vertical paper fold passes between XL and ERO and between om and wwiw without removing any cipher letter, recorded in work/readers.tsv)."
+   }
+  },
+  {
+   "id": "1899-01-26",
+   "read": "read",
+   "shelfmark": "The Standard (London), Thursday 26 January 1899, no. 23,270, p. 1, col. 2 (PERSONAL, &c.) (Newspapers.com image 409553583)",
+   "year": 1899,
+   "date": "26 January 1899",
+   "country": "United Kingdom",
+   "route": "personal notice (STRING)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1899-01-26.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409553583 (3886 x 5302 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a 2x grayscale crop of the native 3886 x 5302 px scan, the second completely blind (29/29 = 100.0% exact letter agreement; work/readers.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Forward Caesar shift by 4 (a -> e, b -> f, ..., v -> z, w -> a, ..., z -> d; decode -4 / +22 mod 26) used selectively on sensitive words across three personal notices signed STRING in January 1899, with surrounding words and the signature left in clear English. Word division and capitalization are kept.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues of The Standard (1898-1900), and the web on 30 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scans, double-transcribed them (including a blind second pass and enlarged pixel checks), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com for Caesar +4 shifted English words (csyv, avmxi, pixxiv, qiix) located all three connected STRING notices in The Standard (London) on 7, 24, and 26 January 1899.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI transcriptions of all three native scans (images 409547595, 409553080, 409553583), the second completely blind (100.0% exact letter agreement across all 177 visible cipher letters; vertical paper fold gap on 24 January 1899 recorded in work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 forward shifts and 26 reversed slides using the repository's general en-modern order-4 LM uniquely recovered shift_+22 (decode -4 mod 26) at -2.3332 vs runner-up revslide_0 at -6.6846.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "derive_key.py --check, decode.py --check, control.py (5,000 random-key trials, z=9.59, p=0.0002), and docs/_replay.py --check confirm 36 of 36 cipher words (100.0%) and 177 of 177 cipher units (100.0%) exact with 0 print slips and 0 unmarked differences (34 of 36 words = 94.4% excluding the two fold-crossed words on 24 January 1899).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 177 tokens, 21 types, en-modern order 4: reading -2.333 per letter; random keys -7.264 (z 9.1); key annealed onto shuffled ciphertext best -4.164 (mean -4.324, z 11.6); annealer on the real text -2.333. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Uniform forward Caesar shift by 4 (decode -4 / +22 mod 26) recovered from ciphertext alone via exhaustive search over all 25 forward shifts and 26 reversed-alphabet slides scored by the repository's general en-modern order-4 LM.",
+  "key_evidence": "All 36 cipher words across three dated notices (177 cipher letters, 21 attested letter types) decode verbatim to coherent English prose with zero print slips and clear continuity across the interspersed clear English phrases.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 36 of 36 cipher words (100.0%) and 177 of 177 cipher units (100.0%) exact across the three notices (34 of 36 words = 94.4% excluding the two crease-crossed words XLERO and omwwiw on 24 January 1899 where all letters remain visible and the +4 key confirms no missing letter).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Vertical paper fold crossing XLERO, omwwiw, and clear words to and you on 24 January 1899",
+    "blocker": "needs-physical-access",
+    "detail": "All cipher letters of XLERO (THANK) and omwwiw (kisses) remain visible on either side of the fold and decode cleanly without any missing letter; an uncreased physical copy of The Standard for 24 January 1899 would confirm the grazed clear words to and you directly."
+   },
+   {
+    "item": "Five unattested cipher letters (b = plain x, d = plain z, n = plain j, t = plain p, u = plain q) across the 177-letter series",
+    "blocker": "no-key-material",
+    "detail": "These five mappings follow directly from the uniform shift rule (-4 / +22 mod 26)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1899-01-07", "reading_review": {"grade": "A", "by": "PR review of #5395 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 15 of 15 cipher words exact. The text makes whole sentences."},
+    "label": "The Standard, 7 January 1899 (STRING)",
+    "transcription": "transcription_1899-01-07.txt",
+    "decryption": "decryption_1899-01-07.txt",
+    "reading": "reading_1899-01-07.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 15,
+    "holes": 0,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Asks urgently whether anything has happened and whether the recipient received official letter twenty-nine, saying the writer is ill and wretched and pleading to be reassured of their love.",
+    "note": "15 of 15 cipher words (100.0%) and 72 of 72 cipher units exact from the scan alone; 0 print slips."
+   },
+   {
+    "doc": "1899-01-24", "reading_review": {"grade": "A", "by": "PR review of #5395 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 16 of 16 cipher words exact. The text makes whole sentences."},
+    "label": "The Standard, 24 January 1899 (STRING)",
+    "transcription": "transcription_1899-01-24.txt",
+    "decryption": "decryption_1899-01-24.txt",
+    "reading": "reading_1899-01-24.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 16,
+    "holes": 0,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Relieved at word received, expresses anxiety over the recipient's health, plans to stay until the 2nd with arrival unknown until the 3rd, and proposes meeting at 12 o'clock for a long country drive till 6.",
+    "note": "16 of 16 cipher words (100.0%) and 76 of 76 cipher units exact (14 of 16 words = 87.5% uncreased image-only; XLERO and omwwiw are crossed by a vertical paper fold with all letters visible)."
+   },
+   {
+    "doc": "1899-01-26", "reading_review": {"grade": "A", "by": "PR review of #5395 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 5 of 5 cipher words exact. The text makes whole sentences."},
+    "label": "The Standard, 26 January 1899 (STRING)",
+    "transcription": "transcription_1899-01-26.txt",
+    "decryption": "decryption_1899-01-26.txt",
+    "reading": "reading_1899-01-26.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Glad the recipient is better, notes W's birthday on the 31st and arrival at P on the 3rd, asks to be met by cab, and says the writer will await them nightly at the place indicated at 6.",
+    "note": "5 of 5 cipher words (100.0%) and 29 of 29 cipher units exact from the scan alone; 0 print slips."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 177,
+   "types": 21,
+   "tokens_per_type": 8.43,
+   "score": -2.333,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.264,
+     "sd": 0.54,
+     "max": -5.467,
+     "z": 9.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.324,
+     "sd": 0.172,
+     "max": -4.164,
+     "z": 11.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.333,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.333; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.333"
+  }
+ }
+}

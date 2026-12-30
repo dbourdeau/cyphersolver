@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "target": "standard1891una",
+ "title": "Personal notice signed UNA in The Standard (London), 10 February 1891",
+ "documents": [
+  {
+   "id": "1891-02-10",
+   "read": "read",
+   "shelfmark": "The Standard (London), Tuesday 10 February 1891, no. 20,778, p. 1, col. 2 (Newspapers.com image 409746070)",
+   "year": 1891,
+   "date": "10 February 1891",
+   "country": "United Kingdom",
+   "route": "personal notice (UNA)",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1891-02-10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409746070 (3827 x 4575 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from 2x magnification crops, the second completely blind (no key, no plaintext, no first copy)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Forward Caesar shift by 1 (decoding shifts each cipher letter -1 mod 26). Word division and punctuation are kept; prefix 5.— and signature —UNA. are clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, transcribed (including a blind second transcription), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com (1850-1910) for forward-shifted English personal-column words located this 10 February 1891 notice in The Standard (London).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over 26-letter shifts and reversed slides using the repository's general en-modern order-4 LM uniquely recovered shift_+25 (-1.8057 vs runner-up -6.6559).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a 2x crop of the native 3827 x 4575 px scan, the second completely blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=7.26, p=0.0002), and docs/_replay.py --check confirm 29 of 29 words (100.0%) and 96 of 96 letters exact.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 96 tokens, 20 types, en-modern order 4: reading -1.806 per letter; random keys -7.111 (z 7.0); key annealed onto shuffled ciphertext best -3.254 (mean -3.509, z 9.4); annealer on the real text -2.728. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 96,
+   "types": 20,
+   "tokens_per_type": 4.8,
+   "score": -1.806,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.111,
+     "sd": 0.756,
+     "max": -5.104,
+     "z": 7.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.509,
+     "sd": 0.18,
+     "max": -3.254,
+     "z": 9.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.728,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.806; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.728"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Forward Caesar shift by 1 (cipher - 1 mod 26), recovered directly from the ciphertext without any key sheet or crib.",
+  "key_evidence": "One deterministic shift rule yields connected 1891 English across the whole notice: 29 of 29 words (100.0%) and 96 of 96 letters exact from the scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "29 of 29 cipher words (1.000) and 96 of 96 cipher letters (1.000) exact from the native scan alone (decode.py --check, docs/_replay.py --check).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1891-02-10", "reading_review": {"grade": "A", "by": "PR review of #5278 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 29 of 29 cipher words exact. The text makes whole sentences."},
+    "label": "The Standard, 10 February 1891 (UNA)",
+    "transcription": "transcription_1891-02-10.txt",
+    "decryption": "decryption_1891-02-10.txt",
+    "reading": "reading_1891-02-10.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 29,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "UNA asks the recipient to send a letter upon seeing the notice, promising to send a letter immediately to the usual place to wait for them.",
+    "note": "29 of 29 cipher words (1.000) and 96 of 96 letters exact from the scan alone."
+   }
+  ]
+ }
+}

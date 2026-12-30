@@ -1,6 +1,7 @@
 # wellington1922b: three letters of the Wellington network in number-letter groups, 1922, key rebuilt from the plain-text slips filed with them
 
-Status: read in part (Andrew Beling, with AI agents, 28 Nov 2026). All the work below was done by AI agents (Claude
+Status: read in part (Andrew Beling, with AI agents, 28 Nov 2026). The key alone gives 225 of 258 cipher words; with the
+words on the slips filed with the letters (rule of #4889, recount of 30 Dec 2026, below) 247 of 258. All the work below was done by AI agents (Claude
 Opus 5.5) on 28 Nov 2026. **No person has checked any of it**; every "check" below is a model's.
 
 **What this is, and what it is not.** Each of the three letters has handwritten pencil slips filed with it that give,
@@ -63,6 +64,26 @@ name that no slip, margin note or catalogue entry gives, is a hole; nothing is s
   count, 18 of 35 for all 19 runs, counted JIMENEZ clean; the count here makes it a hole.
 - `docs/_validate.py` on the 1,083 number-letter signs (`validation.tsv`, the red runs left out): pass (reading -2.338
   per letter, random keys -7.529, key annealed onto shuffled signs -4.027).
+
+## Count with the slips (30 Dec 2026)
+
+A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, #4889). The slips hold the
+cipher words only, and their writer and date are not known. The 33 holes and the rule were hashed first; a hole counts
+only when both blind copies of the slip (T1, T2) have the same word at the same place, with its neighbours. A blind second
+reader then read 35 slip lines, under a rule hashed before (32 of 32 control words right by first choice, 29 without any
+doubtful letter): *Castillo* (L5.34) came in on two copies of three, *Pomposo* (L5.38) went out. 22 of the 33 count; they
+carry ° in the readings. The table above stays the count by the key alone.
+
+| | cipher words | key alone | key, or word on the slip | share |
+|---|---|---|---|---|
+| DCXXI.6.624.1 | 56 | 52 | 55 | 0.982 |
+| DCXXI.7.647.1 | 50 | 48 | 50 | 1.000 |
+| DCXXI.7.657.2 | 152 | 125 | 142 | 0.934 |
+| all | 258 | 225 | 247 | 0.957 |
+
+6.624.1 has one word to spare over 95%. 7.657.2 is three words short. Of 20 clean words drawn at random, 16 are the same
+on the slips and 4 are in groups with no slip line. Table, rule and limits: [dudout/count-3012/](dudout/count-3012/). The
+recount was made by a Claude agent run by Brice Dudout, not blind; the second reader is also a Claude agent, and no person has checked it.
 
 ## Documents
 
@@ -256,11 +277,11 @@ Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work inter
 
 ## Remaining gaps
 
-- Encipherer's typing slips in the number-letter groups (MJO L3.10; TRATARAE, BOLSHEVIQUIS L3.11; RECOGLDO L4.03; MD?ICO L4.04; CNTEO, DOMICJLIO L5.06; POLICIACO L5.10; DU L5.15; YO L5.17; DECIRAR L5.62) - blocker: no-key-material; the cipher itself has the wrong or a missing sign; the slips give the intended words, which are not supplied.
+- Encipherer's typing slips in the number-letter groups (MJO L3.10; TRATARAE, BOLSHEVIQUIS L3.11; RECOGLDO L4.03; MD?ICO L4.04; CNTEO, DOMICJLIO L5.06; POLICIACO L5.10; DU L5.15; YO L5.17; DECIRAR L5.62) - blocker: no-key-material; the cipher itself has the wrong or a missing sign; the slips give the intended words; those that both copies of the slip have at the same place count since 30 Dec 2026 (all but BOLSHEVIQUIS, POLICIACO and YO).
 - Unread signs 11 (L4.04), 844 (L3.11) and 0 (L5.08) - blocker: no-key-material; sign 11 occurs once and is not in the key; the other two are as transcribed (an overtype, a split).
 - [?ONECIMO] (L5.54) - blocker: illegible; the cipher gives ONECIMO, the slip's One[cá|sí]mo stays doubtful.
 - Red runs with letters off (JUIS, TOLAS HUELTA, ROLUALDO TLORES, ROLAN, QUIRSZ, QEDRO, POLPOSO, KUCAS, BARRJOS, DHILAPA, LTIS, SEAVELK) - blocker: no-key-material; typing slips as transcribed; several are a cipher N where the shift gives a letter one off (Ñ meant? post hoc, not tested); BARRJOS (L5.42) is one letter off the slip's "Gral. J. Barrios".
-- Red-run names not matched by a slip word ([?CASTIKLO] L5.34, [?MOLKANO] L5.48) - blocker: too-short; one occurrence each; the slip names (Pedro Castilla, José Mollán) differ by more than one letter.
+- Red-run names not matched by a slip word ([?CASTIKLO] L5.34, [?MOLKANO] L5.48) - blocker: too-short; one occurrence each; the slip names (Pedro Castilla, José Mollán) differ by more than one letter. T2 and the blind reader of 30 Dec 2026 have *Castillo* on the slip, one letter from the cipher, and it counts since then.
 - Names that decode cleanly but that no slip gives ([?JIMENEZ] L5.28, against "Román J. Mendo[z|za]"; [?BARILLAS] L5.43, against "Barrios") - blocker: too-short; one occurrence each; the cipher and the slip disagree, and nothing else names them.
 - L5.21 (THILKERMOROSAS) - blocker: too-short; one red run, 14 letters, no words and no slip line.
 
@@ -271,7 +292,7 @@ Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work inter
 - [x] known-keys: Narváez's 313 (miss, #1033) and Argumedo's table (a different table)
 - [x] print: Narváez 2015, 2019 (as read for `../wellington1922/`): these letters not discussed
 - [x] key-rebuild: the key is complete for every sign that occurs but 11, 844 and 0; the holes are mostly the cipher's own slips, and two are names no slip gives
-- [n/a] retry: the slips give every intended word, and supplying them would only add supplied letters, which the strict count treats as holes
+- [n/a] retry: the slips give every intended word, and supplying them would only add supplied letters, which the strict count treats as holes; since 30 Dec 2026 a second count takes them from the slips (#4889)
 
 ## Credits
 

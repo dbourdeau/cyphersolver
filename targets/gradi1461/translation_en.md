@@ -21,3 +21,9 @@ The galleys left on the 10th of the month, because they had turned back on accou
 ## R5460
 
 All the galleys of Genoa and of Provence left the Kingdom on 2 December. Five of Provence and one of Genoa were parted from the others by a storm, and there is no news of them. All the others arrived here today. I believe that those of Genoa will be laid up. The others will go home. Scarinchio and the Florentine will go raiding. The King of Sicily was at Capua. I confirm what my brother Luigi told you, with a letter of credence. From Genoa, 20 December. The son of lord Tiberto left here today, released on his word that he will return a month from now.
+
+## R5414
+
+(By Mikael Hammarlind with Claude, issue #5411, CC BY 4.0; words in clear included.)
+
+The illustrious lord the Doge, I believe because he is very greedy for money, is pursuing the negotiation to hand over the castle to the artisans for money, and this secretly, with one of the leading men. His Grace the Archbishop has got wind of it and wants to send word to that man that he will make him regret it if he does not withdraw from the affair. This I have prevented, by telling His Grace that it is not good for him to send any message at all, because he would provoke the hatred of all the artisans. And so the matter has rested. It seems to me very difficult, because messer Ibietto and all the other Fregosi are opposed to it. Nevertheless the said Doge persists in his intention and in the negotiation, as I say above, very secretly. Of what follows I shall inform your Illustrious Lordship. Given as in the letters. Blasius.

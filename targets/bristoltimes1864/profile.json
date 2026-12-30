@@ -1,0 +1,305 @@
+{
+ "schema_version": 1,
+ "target": "bristoltimes1864",
+ "title": "Three enciphered personal notices in Bristol Times, and Felix Farley's Bristol Journal, March-June 1864",
+ "documents": [
+  {
+   "id": "1864-03-05",
+   "read": "read in part",
+   "shelfmark": "Bristol Times, and Felix Farley's Bristol Journal (Bristol), Saturday 5 March 1864, p. 5, col. 2 (Newspapers.com image 917593387)",
+   "year": 1864,
+   "date": "5 March 1864",
+   "country": "United Kingdom",
+   "route": "personal notice (S. N. B. C.)",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 127,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1864-03-05.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 917593387 (2646 x 3869 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from 3x magnification crops, the second completely blind (no key, no plaintext, no first copy)."
+   }
+  },
+  {
+   "id": "1864-04-09",
+   "read": "read in part",
+   "shelfmark": "Bristol Times, and Felix Farley's Bristol Journal (Bristol), Saturday 9 April 1864, p. 5, col. 1 (Newspapers.com image 917594728)",
+   "year": 1864,
+   "date": "9 April 1864",
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 158,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1864-04-09.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 917594728 (2706 x 3783 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from 3x magnification crops, the second completely blind, plus 4x zoom of the battered middle sort in cnd."
+   }
+  },
+  {
+   "id": "1864-06-11",
+   "read": "read in part",
+   "shelfmark": "Bristol Times, and Felix Farley's Bristol Journal (Bristol), Saturday 11 June 1864, p. 8, col. 2 (Newspapers.com image 917738693)",
+   "year": 1864,
+   "date": "11 June 1864",
+   "country": "United Kingdom",
+   "route": "personal notice",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 184,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1864-06-11.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 917738693 (2687 x 3810 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from 3x magnification crops, the second completely blind, verifying digit 1 (plain a) vs lowercase l (plain m)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Backward Caesar shift by 1 (decoding shifts cipher letters +1 mod 26), with plain a (cipher z) typeset as digit 2 in March and April 1864 and as digit 1 in June 1864. Word division and punctuation are kept.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "notes": "Plain a (cipher z under shift -1) is represented by digit 2 in the March and April notices and by digit 1 in the June notice."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded native page scans, transcribed (including a blind second transcription), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scans yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, readings and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com (1850-1910) for backward-shifted English personal-column words located the three connected 1864 notices in Bristol Times, and Felix Farley's Bristol Journal.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over 26-letter forward shifts and reversed slides plus exhaustive 26-letter scoring of the two extra digit symbols using the repository's general en-modern order-4 LM uniquely recovered shift_+1 with 1 -> a and 2 -> a.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from 3x crops of the native full-page scans, the second completely blind, plus 4x pixel zooms of borderline sorts.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=9.47, p=0.0002), and docs/_replay.py --check confirm 102 of 115 cipher words (88.7%) and 455 of 469 cipher units (97.0%) exact with 0 unmarked differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 469 tokens, 25 types, en-modern order 4: reading -2.243 per letter; random keys -7.545 (z 9.1); key annealed onto shuffled ciphertext best -4.608 (mean -4.679, z 36.4); annealer on the real text -2.243. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 469,
+   "types": 25,
+   "tokens_per_type": 18.76,
+   "score": -2.243,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.545,
+     "sd": 0.582,
+     "max": -5.817,
+     "z": 9.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.679,
+     "sd": 0.067,
+     "max": -4.608,
+     "z": 36.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.243,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.243; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.243"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Backward Caesar shift by 1 (cipher + 1 mod 26) with digits 1 and 2 in the cipher-z slot (plain a), recovered directly from the ciphertext without any key sheet or crib.",
+  "key_evidence": "One deterministic substitution rule produces connected 1864 English across all three notices: 102 of 115 cipher words (88.7%) and 455 of 469 cipher units (97.0%) exact from the scans alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.887,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "102 of 115 cipher words (0.887) and 455 of 469 cipher units (0.970) exact across three notices (decode.py --check, docs/_replay.py --check); 13 print/handwriting slips listed in slips.tsv.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, readings and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "13 words with print or cursive-reading slips across the three notices (slips.tsv)",
+    "blocker": "needs-physical-access",
+    "detail": "Clear one- or two-letter typesetting and cursive-reading slips printed on the high-resolution newspaper scans; only the original manuscript advertisement slips submitted to the Bristol Times office (not known to survive) could confirm the sender's handwritten letters."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1864-03-05", "reading_review": {"grade": "B", "by": "PR review of #5278 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 27 of 32 cipher words exact. The sense is clear, but several words are corrected."},
+    "label": "Bristol Times, 5 March 1864 (S. N. B. C.)",
+    "transcription": "transcription_1864-03-05.txt",
+    "decryption": "decryption_1864-03-05.txt",
+    "reading": "reading_1864-03-05.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.8438,
+    "cipher_words": 32,
+    "holes": 5,
+    "floor_used": false,
+    "summary": "Promises to be there on Monday next, reports a very long letter waiting at Redland Post Office with full instructions, and vows not to rest until it is answered.",
+    "note": "27 of 32 cipher words (0.844) and 121 of 127 letters exact from the scan alone; 5 print slips."
+   },
+   {
+    "doc": "1864-04-09", "reading_review": {"grade": "A", "by": "PR review of #5278 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 36 of 39 cipher words exact. The text makes whole sentences."},
+    "label": "Bristol Times, 9 April 1864",
+    "transcription": "transcription_1864-04-09.txt",
+    "decryption": "decryption_1864-04-09.txt",
+    "reading": "reading_1864-04-09.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.9231,
+    "cipher_words": 39,
+    "holes": 3,
+    "floor_used": false,
+    "summary": "Mentions a letter sent to Vigo Street on the 24th, professes devotion, asks the recipient to write often until an interview can be arranged, and asks to communicate via the Bristol Daily Post.",
+    "note": "36 of 39 cipher words (0.923) and 155 of 158 letters exact from the scan alone; 3 print slips."
+   },
+   {
+    "doc": "1864-06-11", "reading_review": {"grade": "A", "by": "PR review of #5278 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 39 of 44 cipher words exact. The text makes whole sentences."},
+    "label": "Bristol Times, 11 June 1864",
+    "transcription": "transcription_1864-06-11.txt",
+    "decryption": "decryption_1864-06-11.txt",
+    "reading": "reading_1864-06-11.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.8864,
+    "cipher_words": 44,
+    "holes": 5,
+    "floor_used": false,
+    "summary": "Urges the recipient to communicate, vows to trace them and court the fullest investigation if necessary, declares their happiness the sole object of life regardless of money or distance, and begs them not to be unkind.",
+    "note": "39 of 44 cipher words (0.886) and 178 of 184 letters exact (38 of 44 = 0.864 from the scan alone without settling worn s in sn); 5 print slips."
+   }
+  ]
+ }
+}

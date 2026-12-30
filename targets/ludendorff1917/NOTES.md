@@ -53,3 +53,18 @@ The known entries are George Lasry's values, as quoted in [kz2208](../kz2208/NOT
 ## Provenance and licence
 
 Solution: Gustav Fagerlind with Claude, issue #3343, CC BY 4.0 (stated on 25 December 2026). VB values: George Lasry.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 242, T1022, roll 948, frame 0788, December 17, 1917: https://www.ww1ciphers.com/m/8296 (Groups read: ww1ciphers 94, Cyphersolver 59 of 95 (K, total 95). Credit asked: Modern decryption by Gustav Fagerlind and George Lasry, December 2026 (54 groups from the VB values of this site, 40 from proposals of Gustav Fagerlind)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His 35 values for the groups we left uncertain or unread were checked (`lasry_verification.tsv`,
+`lasry_verification.md`): none is given by a key held here or stands in a second telegram of ours, so none is counted
+(ours before / his claim / verified: 59 / 94 / 0; fraction_read stays 0.621). A harvest of his VB message pages found 18
+of them with the same meaning in other decrypted messages of his site, which would give 77 of 95; they are not counted
+because his robots.txt asks AI agents not to use the site (`ai-input=no`), seen only after the harvest. One B word of
+ours (43622 *Grenze*) he reads as *holländisch*; ours kept.

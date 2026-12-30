@@ -68,12 +68,12 @@ Six more documents of Escobar were opened. When this was written, nothing below 
 - `4?` (DCXXI.2.144.1, p2.07) - read: hole, *Caraveo*; checked: image, decode, transcription; the paper is torn after the 4
 - `2?` (DCXXI.2.144.1, p2.10) - read: hole, *Mixtecas*; checked: image, decode, transcription; the 1 of 21 is at the tear
 - `?1`, `3?`, `?3` (DCXXI.2.213.1, p1.08) - read: hole, *enemiga*; checked: image, decode, transcription; under the ink note, which has *enemiga*
-- `??` (DCXXI.5.489.1, p1.01) - read: hole, *Jiménez*; checked: image, decode, transcription; under the library's mark, the ink note has *Jimenez*
+- `35` (DCXXI.5.489.1, p1.01) - read: 35 = i, *Jiménez*; checked: image, decode, transcription, a person's comparison (3 and 5); under the library's mark, the ink note has *Jimenez*
 - `4?` (DCXXI.5.489.1, p1.02) - read: hole, *regimiento*; checked: image, decode, transcription; under the ink note, which has *regimiento*
-- `?2` (DCXXI.5.489.1, p1.05) - read: hole, *el mayor*; checked: image, decode, transcription; blotted, the ink note has *el Mayor*
-- `33` (DCXXI.8.825.1, p2.02, last sign) - read: hole, *político*; checked: image, decode, transcription; 32 not excluded, and the writer left out TI
-- `33` (DCXXI.8.825.1, p5.06) - read: hole, *Ocón*; checked: image, decode, transcription; the first figure is written over another
-- `62` (DCXXI.9.875.2, p2.01) - read: hole, *Flores*; checked: image, decode, transcription; under the library's mark, 63 not excluded
+- `22` (DCXXI.5.489.1, p1.05) - read: 22 = y, *el mayor*; checked: image, decode, transcription, a person's comparison (first figure 2); blotted, the ink note has *el Mayor*
+- `33` (DCXXI.8.825.1, p2.02, last sign) - read: hole, *político*; checked: image, decode, transcription, a person's comparison (3, not 2); still a hole, the writer left out TI
+- `33` (DCXXI.8.825.1, p5.06) - read: 33 = o, *Ocón*; checked: image, decode, transcription, a person's comparison (first figure 3); that figure is written over another
+- `62` (DCXXI.9.875.2, p2.01) - read: 62 = f, *Flores*; checked: image, decode, transcription, a person's comparison (second figure 2, not 3); under the library's mark
 - `15` (DCXXI.9.915.1, p1.03) - read: hole, *conozco*; checked: image, decode, transcription; added by hand in the margin
 - `51`, `19`, `62` (DCXXI.9.915.1, p1.08 and p1.10) - read: holes, *encontrara* and *fin*; checked: image, decode, transcription; typed over
 - `60`, `27` (DCXXI.10.980.1, p1.01 and p1.28) - read: holes, *apartado* and *gubernatura*; checked: image, decode, transcription; typed over or blotted
@@ -83,6 +83,22 @@ Six more documents of Escobar were opened. When this was written, nothing below 
 - [box18_beling2/](box18_beling2/NOTES.md): four short letters of Box 18, one placed in October 1929, 72 of 72 cipher words.
 - Both by Andrew Beling, with AI agents (PR #4977), with this key unchanged. Not in the counts above.
 
+## Six doubted figures compared by a person (30 Dec 2026)
+The status line and the table at the top give the counts before this check. After it, by `scripts/decrypt.py`:
+
+| Letter | Before | After | What changed |
+|---|---|---|---|
+| DCXXI.8.825.1 | 38 of 41 (0.927) | 39 of 41 (0.951) | p5.06, first figure of 33: 3, *Ocón*. p2.02, last figure: 3, so 33 is confirmed; the word stays a hole |
+| DCXXI.9.875.2 | 18 of 19 (0.947) | 19 of 19 (1.000) | p2.01, second figure of 62: 2, *Flores* |
+| DCXXI.5.489.1 | 11 of 15 (0.733) | 13 of 14 (0.929) | p1.01, both figures of 35: 3 and 5, *Jiménez*. p1.05, first figure of 22: 2, *el mayor* |
+| all thirteen | 552 of 584 (0.945) | 556 of 583 (0.954) | without 9.875.2 and 10.980.1: 465 of 491 (0.947), now 468 of 490 (0.955) |
+
+- **How.** Brice Dudout compared each doubted figure with the ten figures of the same hand, taken from other places, without being shown the reading expected. "None" and "illegible" could be chosen. One person, one pass. Three controls out of three were right. The rule was written and hashed before any answer (SHA-256 `6ff871720295da8021d3b20b2d1071e0cee2827f7f420e01872bb3522020833a`, a local hash with no outside timestamp).
+- **The states are not changed.** With this count DCXXI.8.825.1 passes the 95 percent bar; the state is left to the maintainers. DCXXI.9.875.2 stays decoded, not read: it missed the control announced for it, and a second look at a figure does not change that.
+- **The count of DCXXI.5.489.1.** The rule foresaw 13 of 15 at best: it took *el mayor* for one word and kept *Jiménez* in the total. The script counts *el* and *mayor*, both holes before, and leaves out a word that begins in clear, as (J)iménez does. One hole is left, *regimiento*. The rule foresaw no change of state for this letter.
+- **Limits.** The figure at p5.06 of 8.825.1 is written over another; the choice says which shape a person sees, not which was written last, and a maintainer may refuse to lift such a doubt this way. The line around each figure stayed visible. On 5.489.1 the words added in ink above the figures can be seen, in whole or in part. The sample figures for 9.875.2 and 5.489.1 come from DCXXI.2.144.1, taken as the same hand from the signature "E." and the strokes, without expert advice. The figures were chosen among the words still missing; the words already counted had no equal search. The agent that prepared the comparison knew the key and the readings.
+- Six figures are below the eight needed for a `sign_check`, so there is none. No other figure and no reading was checked by a person. Pages 6, 7 and 9 of 8.825.1 were copied once only here. Open PR #3826 has second copies: they differ in one group of *dape* (64 against 44, both A), counted there as a hole. With that the letter would stand at 38 of 41 (0.927), under the bar.
+
 ## Remaining gaps
 - 98 (once), DCXXI.1.115.2 - blocker: no-key-material; in none of the documents with clear text
 - 84 (three times), DCXXI.10.980.1 - blocker: no-key-material; a masculine plural noun, "los 84-s"
@@ -90,7 +106,7 @@ Six more documents of Escobar were opened. When this was written, nothing below 
 - 26 more letters of 1923-1926 with period clear text, page 1 groups copied for the test - blocker: workable; not written up
 - MI-59-O-C-E-39-O-S (DCXXI.10.954.1, p1.07) - blocker: no-key-material; every group has a value, but the word is not a form we know. It must mean millions
 - DCXXI.2.144.1, page 2, torn edge - blocker: illegible; the end of one name is lost
-- damaged or doubtful figures in DCXXI.2.144.1, 2.213.1, 5.489.1, 8.825.1, 9.875.2, 9.915.1 and 10.980.1 - blocker: illegible
+- damaged or doubtful figures in DCXXI.2.144.1, 2.213.1, 5.489.1 (p1.02), 9.915.1 and 10.980.1 - blocker: illegible
 - the other holes - blocker: no-key-material; the typist's slips, such as *inecsorable*, *entrelvista*, *rorres*
 
 ## Escalation

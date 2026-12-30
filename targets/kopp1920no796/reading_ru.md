@@ -6,7 +6,7 @@
 
 ## Cipher body
 
-[…] [семнадцатого] [декабря] [на] [заседании] [совета] [министров] [на] [котором] [присутствовал] [делегат] [французской]
+от […] [семнадцатого] [декабря] [на] [заседании] [совета] [министров] [на] [котором] [присутствовал] [делегат] [французской]
 […] [особенно] [мирной] [творческой] [работе] стоп […] стоп [соседние] [государства] [находятся] [в]
 […] [положении] […] [исключительно] […] [торговых] [сношений] с Россией стоп […] [при]
 [возобновлении] [торговых] [отношений] после [ожидаемого] [заключения] мира […] может быть [уверена] в
@@ -17,3 +17,7 @@
 ## Closing check
 
 > 05903 - kopp ar -
+
+## Verified values of George Lasry (30 December 2026)
+
+The first word, от, is from George Lasry's reading on ww1ciphers.com (m/15164): the key gives `ot` followed by the separator `x` at cells 1-3, so the word is key-verified on our transcription. His other words are not counted; see [lasry_verification.tsv](lasry_verification.tsv).

@@ -1,6 +1,6 @@
 # Wien 196/2 and 197, August to December 1731: the small German code
 
-Status: decoded, not read. 866 cipher words: 728 sure (84.1 %), 110 probable, 0 supplied, 28 open; sure and probable together 96.8 %. The published key is applied unchanged. No person has checked the copies against the images.
+Status: decoded, not read. 866 cipher words: 730 sure (84.3 %), 108 probable, 0 supplied, 28 open; sure and probable together 96.8 %. The published key is applied unchanged. No person has checked the copies against the images.
 
 This file continues `NOTES.md`. PR #4504, open when this was written, is merged since 28 December 2026; its values 72 *ss*, 386 *Buol* and 558 *frau* are in `key.tsv`. The French passages of the same volumes are in the large code, see `../moermann1733/NOTES.md`, section "Late 1731".
 
@@ -43,7 +43,7 @@ All of this is in `verification/late-1731/`, for both codes.
 | Volume | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure | With probable |
 |---|---|---|---|---|---|---|---|---|
 | 196/2 | image 7 | 29 | 20 | 8 | 0 | 1 | 0.690 | 0.966 |
-| 196/2 | image 11 | 11 | 4 | 5 | 0 | 2 | 0.364 | 0.818 |
+| 196/2 | image 11 | 11 | 6 | 3 | 0 | 2 | 0.545 | 0.818 |
 | 196/2 | image 19 left | 20 | 18 | 2 | 0 | 0 | 0.900 | 1.000 |
 | 196/2 | image 23 left | 27 | 24 | 2 | 0 | 1 | 0.889 | 0.963 |
 | 196/2 | image 59 | 23 | 19 | 4 | 0 | 0 | 0.826 | 1.000 |
@@ -65,7 +65,9 @@ All of this is in `verification/late-1731/`, for both codes.
 | 197 | image 130 | 9 | 8 | 0 | 0 | 1 | 0.889 | 0.889 |
 | 197 | image 127 | 25 | 21 | 1 | 0 | 3 | 0.840 | 0.880 |
 | 197 | images 170-173, 21 November 1731 | 76 | 60 | 12 | 0 | 4 | 0.789 | 0.947 |
-| both | together | 866 | 728 | 110 | 0 | 28 | **0.841** | 0.968 |
+| both | together | 866 | 730 | 108 | 0 | 28 | **0.843** | 0.968 |
+
+**29 December 2026.** The table has two more sure words than the first count (728, `verification/late-1731/COUNTS.tsv`): 857 on image 11 is *obrist Camerer*, no longer {grand chambellan}. One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). 102 *z* is no longer weak either; *alianz* on image 119 had been counted as sure before that.
 
 ## What they say
 

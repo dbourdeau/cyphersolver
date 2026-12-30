@@ -12,13 +12,28 @@ _s.loader.exec_module(first)
 DIVIDED = False
 TEXTS = {'4679': ('4679_p1', '4679_p2'), '4937': ('4937_p1',), '4938': ('4938_p1', '4938_p2'), '4939': ('4939_p1',),
          '4681': ('4681_p1', '4681_p2'), '4980_p1-3': ('4980_p1', '4980_p2', '4980_p3'), '4980_p4': ('4980_p4',)}
-SOURCES = {'key': 'key.tsv', 'transcription': first.SOURCES['transcription'] + ' + cells_seen_2026-12-29.tsv', 'reading': 'reading_full_*.md'}
+SOURCES = {'key': 'key.tsv', 'transcription': first.SOURCES['transcription'] + ' + cells_seen_2026-12-29.tsv + transcription_5127_grids.txt', 'reading': 'reading_full_*.md'}
+
+
+def second_look():
+    """The three pages that the contributor read again from the scans; {page: {row: [group]}}."""
+    pages = {}
+    for l in (HERE / 'transcription_5127_grids.txt').read_text(encoding='utf-8').splitlines():
+        if l and l[0] != '#':
+            tag, *row = l.split('\t')
+            page, r = tag.rsplit('_R', 1)
+            pages.setdefault(page, {})[int(r)] = [c.replace('r_do', 'r do').replace('æ', 'ae').replace('ß', 'ss') for c in row]
+    for r in csv.reader((l for l in (HERE / 'cells_open_2026-12-30.tsv').open(encoding='utf-8') if l[0] != '#'), delimiter='\t'):
+        if r[0] in pages:
+            pages[r[0]][int(r[1])][int(r[2]) - 1] = r[4]
+    return pages
 
 
 def cells(page):
-    rows = first._load_grid()[page]
+    new = second_look()
+    rows = new[page] if page in new else first._load_grid()[page]
     for r in csv.reader((l for l in (HERE / 'cells_seen_2026-12-29.tsv').open(encoding='utf-8') if l[0] != '#'), delimiter='\t'):
-        if r[0] == page:
+        if r[0] == page and page not in new:
             rows[int(r[1])][int(r[2]) - 1] = r[4]
     out = []
     for _, pos, c in first.project(rows, first._load_key()):

@@ -197,9 +197,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -251,14 +251,20 @@
    ],
    "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 72 is ss, 386 Buol. One word leaves the braces (Buol). Now 569 sure, 52 probable, 16 supplied, 8 open of 645 cipher words; before: 568 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z. Three words leave the braces (allianz twice, conferenz). Now 572 sure, 49 probable, 16 supplied, 8 open of 645 cipher words; before: 569 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.882,
+  "fraction_read": 0.886,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 569/645; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 572/645; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "383 of 388 values from torring1726 and moermann1726; 4 new and 1 changed from the context.",
@@ -325,8 +331,8 @@
     "summary": "Talks on two sides: the {French} ambassador and Saint-Saphorin on the treaty of Hanover, Sinzendorff on the peace with Spain; a cancelled passage on the Prince of Lorraine as King of the Romans. Reports of an envoy, not facts. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 482,
-    "holes": 64,
-    "read_share": 0.867,
+    "holes": 62,
+    "read_share": 0.871,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises some passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -359,8 +365,8 @@
     "summary": "Talks on the treaty of Hanover broken off, those with Sinzendorff begun; the ambassador comes at night. The draft goes on to image 090.",
     "cipher_markup": "**",
     "cipher_words": 73,
-    "holes": 4,
-    "read_share": 0.945,
+    "holes": 3,
+    "read_share": 0.958,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises some passages without cipher. reading_review is left to the reviewer."
    },
    {

@@ -1,0 +1,227 @@
+{
+  "system": "Six-figure groups split into two-figure numbers (with single-digit reception offsets resolved solely by membership in the 29-number letter strip, splitting digit streams at archival inline clear punctuation). Twenty-nine two-figure numbers stand for the 29-letter Russian alphabet (й folded into и, ё and э folded into е, ъ omitted); twenty-nine disjoint two-figure numbers act as row markers. Each marker m opens a run at exact shift row r in 0..28, decoding strip pair p at index i to alphabet[(i + r) mod 29]. Prior solution: George Lasry published the full 29-row key and readings of both NARA M316 roll 47 wires (frames 0185-0189 and 0191) in December 2026 (ww1ciphers.com/m/9896, /m/9897, /m/9900); Mark Vladimir Prizmic published a partial reading of frame 0185 on 28 December 2026 (doi:10.5281/zenodo.25707517). Our work started independently from Tarruck Wheeler's base system, 29-number strip, 26 alphabet values, and 10 row markers on catalogue 12236 (rak1921no98, issue #4516), extended to all 29 rows on the Polish training two-thirds, and here collates the Polish and American receptions of 9594 and 9593.",
+  "prior_solution_credit": "George Lasry (December 2026, ww1ciphers.com/m/9896, /m/9897, /m/9900): full 29-row key and readings of both telegrams on NARA M316 roll 47 frames 0185-0189 and 0191. Mark Vladimir Prizmic (28 December 2026, doi:10.5281/zenodo.25707517): partial reading of frame 0185.",
+  "base_credit": "Tarruck Wheeler (issue #4516, rak1921no98): system, 29-number strip, 26 letters, and 10 markers (52, 93, 55, 21, 08, 47, 38, 28, 83, 58).",
+  "strip": [
+    "59",
+    "85",
+    "53",
+    "78",
+    "56",
+    "11",
+    "02",
+    "99",
+    "23",
+    "69",
+    "36",
+    "81",
+    "37",
+    "06",
+    "27",
+    "95",
+    "63",
+    "88",
+    "07",
+    "48",
+    "77",
+    "10",
+    "98",
+    "24",
+    "75",
+    "89",
+    "26",
+    "03",
+    "44"
+  ],
+  "alphabet": [
+    "а",
+    "б",
+    "в",
+    "г",
+    "д",
+    "е",
+    "ж",
+    "з",
+    "и",
+    "к",
+    "л",
+    "м",
+    "н",
+    "о",
+    "п",
+    "р",
+    "с",
+    "т",
+    "у",
+    "ф",
+    "х",
+    "ц",
+    "ч",
+    "ш",
+    "щ",
+    "ю",
+    "я",
+    "ы",
+    "ь"
+  ],
+  "opening_markers_by_row": {
+    "0": "52",
+    "1": "93",
+    "2": "55",
+    "3": "21",
+    "4": "08",
+    "5": "47",
+    "6": "38",
+    "7": "76",
+    "8": "05",
+    "9": "86",
+    "10": "22",
+    "11": "79",
+    "12": "61",
+    "13": "35",
+    "14": "04",
+    "15": "96",
+    "16": "80",
+    "17": "66",
+    "18": "25",
+    "19": "01",
+    "20": "87",
+    "21": "74",
+    "22": "09",
+    "23": "49",
+    "24": "97",
+    "25": "00",
+    "26": "28",
+    "27": "83",
+    "28": "58"
+  },
+  "newly_fixed_markers": {
+    "61": "row 12 — newly fixed (weak -> strong): 2 full Polish runs + 2 full clean runs in 9594 (g53 скукркры, g289 четыреча) + 1 partial in 9593 (g93 мас[65]ло of -ма С[о]логуб)",
+    "04": "row 14 — newly fixed (weak -> supported): 2 full Polish runs (657_1_p117 g59 сположе, g107 апункты; +1 stub ие in 10644) + 1 full clean run in 9594 (g522 ноябрявр)"
+  },
+  "weak_elements": {
+    "markers": {
+      "35": "row 13 — still weak under strict >=3 full clean runs (published in Lasry's key; lightest of 29 rows): 2 full clean runs (657_1_p117 g110 четырет, 9593 g90 укрк of [?наштаукркрыма]) + 1 partial Polish run (657_1_p117 g65 адыспок|штнстикх, 7 clean + 8 garbled), breaking 35/45 tie 2+1 to 0+1"
+    },
+    "letters": {
+      "ф": "alphabet index 19 (strip 48 at row 0) — still weak: 2 clean runs total (алферова, федорова in 9594); 0 new clean runs in American head or tails",
+      "щ": "alphabet index 24 (strip 75 at row 0) — still weak: 2 exact words (мощная in 9594, сообщить in 9593) plus [н]астоящим in 657_1_p117; 0 new occurrences in American head or tails"
+    }
+  },
+  "inline_clear_breaks": {
+    "9594": {
+      "19": "STOP",
+      "139": "STOP",
+      "163": "STOP",
+      "185": "COMMA",
+      "211": "PARENTHESIS",
+      "222": "PARENTHESIS COMMA",
+      "257": "STOP COMMA",
+      "267": "STOP",
+      "302": "PARENTHESIS",
+      "311": "PARENTHESIS",
+      "328": "STOP COMMA",
+      "333": "COMMA",
+      "347": "COMMA",
+      "353": "COMMA",
+      "366": "COMMA",
+      "374": "STOP",
+      "439": "COMMA",
+      "472": "STOP",
+      "531": "STOP",
+      "544": "STOP",
+      "566": "STOP"
+    },
+    "9593": {
+      "5": "COMMA",
+      "40": "STOP",
+      "50": "COMMA"
+    }
+  },
+  "pre_clear_punctuation_fillers": [
+    {
+      "doc": "9594",
+      "group_idx": 222,
+      "pair": "34",
+      "before_clear": "PARENTHESIS COMMA"
+    },
+    {
+      "doc": "9594",
+      "group_idx": 328,
+      "pair": "32",
+      "before_clear": "STOP COMMA"
+    },
+    {
+      "doc": "9594",
+      "group_idx": 366,
+      "pair": "12",
+      "before_clear": "COMMA"
+    },
+    {
+      "doc": "9594",
+      "group_idx": 531,
+      "pair": "12",
+      "before_clear": "STOP"
+    },
+    {
+      "doc": "9594",
+      "group_idx": 544,
+      "pair": "12",
+      "before_clear": "STOP"
+    },
+    {
+      "doc": "9594",
+      "group_idx": 566,
+      "pair": "12",
+      "before_clear": "STOP"
+    },
+    {
+      "doc": "9593",
+      "group_idx": 5,
+      "pair": "45",
+      "before_clear": "COMMA"
+    },
+    {
+      "doc": "9593",
+      "group_idx": 50,
+      "pair": "14",
+      "before_clear": "COMMA"
+    }
+  ],
+  "order": [
+    "9594",
+    "657_1_p117",
+    "9593",
+    "10644"
+  ],
+  "telegrams": {
+    "9594": {
+      "cipher_groups": 597,
+      "polish_groups": 316,
+      "american_groups": 598,
+      "nominal_run_letters": 8,
+      "catalogue_id": "9594 (Polish CAW) / 12703-12704 (American NARA M316 r47 f0185-0190)"
+    },
+    "657_1_p117": {
+      "cipher_groups": 219,
+      "polish_groups": 219,
+      "american_groups": 0,
+      "nominal_run_letters": 7,
+      "catalogue_id": "attached_to_9594"
+    },
+    "9593": {
+      "cipher_groups": 101,
+      "polish_groups": 71,
+      "american_groups": 101,
+      "nominal_run_letters": 6,
+      "catalogue_id": "9593 (Polish CAW) / NARA M316 r47 f0191"
+    },
+    "10644": {
+      "cipher_groups": 91,
+      "polish_groups": 91,
+      "american_groups": 0,
+      "nominal_run_letters": 9,
+      "catalogue_id": "10644"
+    }
+  }
+}

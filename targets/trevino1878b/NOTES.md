@@ -71,10 +71,20 @@ A second Claude agent copied the three cipher telegrams from the images alone. I
 one number in an ink blot, one 87 that we had read 57 (the image and the second sending give 87), and the last two numbers, on the back, which our first copy left out. The two sendings differ from each other in 18 places;
 these are slips of the sender or the telegraph and are kept.
 
-## Strict count
+## Count
 
-138 of 153 cipher words (0.902) are given by the numbers without a slip: 96 of 104 in the text sent twice, 42 of 49 in the other. *hombres*, *fondos* and *proporcione* are not counted: the cipher has only
-the stem. The values come from the decipherments of the time, so this says how complete the key is; it is not a new reading. `docs/_check_reading.py` rates the readings below its line,
+| Text | Key alone | Key or clear of the time |
+|---|---|---|
+| 31 May, sent again 3 June (one text) | 96 of 104 (92.3 %) | 102 of 104 (98.1 %) |
+| 3 June (p. 61) | 42 of 49 (85.7 %) | 46 of 49 (93.9 %) |
+| both | 138 of 153 (90.2 %) | 148 of 153 (96.7 %) |
+
+**Key or clear of the time** (30 December 2026). A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). Ten of the 15 open words stand in the Ministry's decipherment
+at the same place: *hombres*, *salió*, *haga*, *esfuerzo*, *decirlo*, *porque*; *Charles*, *proporcione*, *fondos*, *se*. Five stay open: *Guerrero* (the first decipherment has *guía*), *setenta* (the clerk wrote
+*seten*), *Garza* (not understood), *algunos* (left out) and *auxilios* (the clerk wrote *auxilio*). Rule, table and control: [dudout/count-3012](dudout/count-3012/README.md).
+
+**Key alone** (23 December 2026). 138 of 153 cipher words (0.902) are given by the numbers without a slip: 96 of 104 in the text sent twice, 42 of 49 in the other. *hombres*, *fondos* and *proporcione* are not
+counted: the cipher has only the stem. The values come from the decipherments of the time, so this says how complete the key is; it is not a new reading. On 23 December `docs/_check_reading.py` rated the readings below its line,
 because the open words are spread over many sentences.
 
 ## Transcription doubts
@@ -94,6 +104,8 @@ Three telegrams of exp. XI/481.4/9920 (catalogue 11484), compared with the scan 
 
 ## Remaining gaps
 
+These are gaps of the key. Where the clear of the time gives the word, it counts as read (see "Count").
+
 - 413 after *proporcione* (9922-61) - blocker: no-key-material; the clerk of 1878 left it out, *algunos* is a guess
 - 78 before *presten*, 17 and 193 in *auxilios*, 4705 where the clerk put *porque*, 5066 - blocker: no-key-material; each needs another telegram in this code
 - 7626 (9922-61) - blocker: no-key-material; the clerk put *Charles*, which is 7826
@@ -107,3 +119,49 @@ telegrams, biographies of Treviño, Escobedo and Garza Ayala. No claim of priori
 ## Credit
 
 The Ministry's clerks of 1878 deciphered the telegrams. dudout (Brice Dudout, with Claude agents): transcription, code values and test.
+
+## 8 more telegrams (issues #5240 and #5249, tox5tox5)
+
+The word code in Treviño’s numbering, eight telegrams. The clear copies give 101 new numbers (issue #5240) and 52 more (issue #5249), and confirm 36 that Joshua Farrow had computed in [ogazon1877](../ogazon1877/NOTES.md) (issues #4237 and #4252). By the contributor three telegrams were decoded with the table before their copies were opened: 36 of 37 computed numbers were exact, and one (734) gave *auxilio* for *auxiliar*. That the table was fixed first is the contributor’s word. All values are in key_additions_11891-92.tsv; key.tsv is unchanged. The endings (Ncs, qsqs) are not all explained: the reading has the form that the clear copy gives.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11891 p. 155](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=155) | Gerónimo Treviño | Monterrey, 1878-06-24 | none found | 8 | 4 | 4 | 0 | 0 |
+| [11891 p. 162](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=162) | Gerónimo Treviño | Monterrey, 1878-06-25 | p. 163 | 95 | 66 | 57 | 3 | 6 |
+| [11891 pp. 186-187](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=186) | Gerónimo Treviño | Saltillo, 1878-07-10 | pp. 188-189 | 143 | 78 | 61 | 17 | 0 |
+| [11891 pp. 195-196](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=195) | Gerónimo Treviño | Saltillo, 1878-07-15 | p. 194 | 131 | 80 | 74 | 6 | 0 |
+| [11891 p. 209](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=209) | Carlos Díez Gutiérrez, for Treviño, Naranjo and Canales | San Luis Potosí, 1878-07-31 | p. 210 | 35 | 24 | 20 | 4 | 0 |
+| [11892 pp. 47-48](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11892.pdf#page=47) | Gerónimo Treviño | Matehuala, 1878-09-02 | pp. 49-50 | 155 | 96 | 87 | 9 | 0 |
+| [11892 p. 69](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11892.pdf#page=69) | Gerónimo Treviño | Monterrey, 1878-09-11 | p. 71 | 126 | 101 | 92 | 7 | 2 |
+| [11892 p. 81](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11892.pdf#page=81) | Gerónimo Treviño | Monterrey, 1878-09-21 | p. 83 | 79 | 36 | 29 | 2 | 5 |
+
+Together: 772 numbers, 485 cipher words, 424 from the key, 48 more from the clear copies, 13 not settled.
+
+Files: [reading](reading_11891-92.md) · [English](translation_11891-92.md) · [word by word](words_11891-92.tsv) · [check](decode_11891-92.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11891 p. 162: *abusos* (? bu so s), *esa* (? sa), *que* (?). Not settled: a word (3096 47cs = hostilizar +47cs), a word (4296 47cs = observar +47cs), a word (288 = al), a word (130 56 48 = ? ? ?), a word (535 = alguno), a word (298 140 26 88 136 253 136 = a mi ? r n de n)
+- 11891 pp. 186-187: *recibir* (?), *al* (?), *con* (?), *objeto* (?), *llevarse* (lle va r ?), *Texas* (?), *mano* (?), *la soberania* (+15cs ?), *ruina* (?), *instrucciones* (instruccion), *infinito* (in b ni to), *lerdistas* (de r di s ta s), *litoral* (li ? l), *dichas* (di ? as), *tropas* (?), *chalanes* (ch a la ne ? s), *los* (lo ?)
+- 11891 pp. 195-196: *al* (?), *espero* (? +1cs), *hasta* (?), *invasion* (va ta), *revolucionar* (re vo ? ci on ar), *litoral* (li to ? l)
+- 11891 p. 209: *brown* (b ro ? n), *moverse* (mover), *á primera* (Gobernador del Estado de ?), *proximamente* (proximo ?)
+- 11892 pp. 47-48: *toda* (todo), *puede* (pu e li), *indios* (? +qsqs), *hay* (ha y ?), *gravisima* (gr a vi si ?), *nada* (?), *vestuario* (?), *apuros* (? pu ro s), *Mexico* (?)
+- 11892 p. 69: *exasperada* (ex es pe ra da), *varias* (varios +qsqs), *cumplimiento* (cu m pli i mi en to), *angustiosa* (? gu us ti o sa), *en* (?), *que* (?), *tengo* (? +1cs). Not settled: a word (026 = ?), a word (5032 qsqs = ? +qsqs)
+- 11892 p. 81: *distribuidos* (? ? s tr i bu i do s), *responsabilidad* (re s po n st ? li da d). Not settled: a word (193 = ?), a word (38 88 63 80 = ? r ? s), a word (4883 = ?), a word (5990 = ?), a word (3280 qs = ? +qs)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11891-92.py --check): the counts are in the table.
+- Compared with the public scans in the review by an AI agent: 11891 p. 209 (the sheet and the clear copy (p. 210)); 11892 p. 69 (the sheet and the clear copy (p. 71)). They agree.
+- Clear copies seen in the review: 11891 p. 162 (the clear copy (p. 163)).
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11891 p. 162: 6 of 66 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+- 11892 p. 69: 2 of 101 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+- 11892 p. 81: 5 of 36 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5240 and #5249): the find, the copies and the readings.

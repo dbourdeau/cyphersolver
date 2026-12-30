@@ -1,6 +1,6 @@
 # lizaso1937: telegrams between the Basque Government and its London delegation, January-July 1937
 
-**Status: read in part.** 226 telegrams and slips of one file in one dictionary code are written out in Spanish as sent and in English, with every hole and every value that rests on context marked; 220 of them contain code groups (six are in clear). Fifteen more telegrams of the same file, of 16-27 July 1937, are in a second code on another dictionary; they have their own folder, [`../lizaso1937b/`](../lizaso1937b/NOTES.md) (decoded, not read), and are in no count here. The file holds 241 in all.
+**Status: read.** Since 30 December 2026 14,487 of 14,706 code groups (98.5%), every month at 98% or more, with the printed list of names and the second letter alphabet of the time (last section; the tables and tests before it are those of 23 December). 226 telegrams and slips of one file in one dictionary code are written out in Spanish as sent and in English, with every hole and every value that rests on context marked; 220 of them contain code groups (six are in clear). Fifteen more telegrams of the same file, of 16-27 July 1937, are in a second code on another dictionary; they have their own folder, [`../lizaso1937b/`](../lizaso1937b/NOTES.md) (decoded, not read), and are in no count here. The file holds 241 in all.
 
 | Part | Code groups | Read without tested or context values | Read without context values | Read with context values |
 |---|---|---|---|---|
@@ -79,6 +79,12 @@ Frozen before any group of images 71-274 was decoded (`FROZEN_TEST.md`, sha256 a
 - overtyped or retouched figures on the typed copies - read: as listed in the notes of each telegram; checked: image, decode, transcription; letter groups typed over with X and struck groups are not counted.
 
 ## Remaining gaps
+
+Since 30 December 2026 (219 groups are not counted: 80 by context, 47 corrected, 92 open):
+- Five dictionary pages and most of the sixth (474, 476, 684, 686, 892, 893) - blocker: no-key-material; 89330 *se* and 89321 *satisfacer* on page 893 are settled.
+- Slips, lost figures, ten groups 1xxxx that do not fit the list, and letter groups that give no word (ZTWCTQEZ, ZTAGKRHD, ZJHTXNDA and others) - blocker: needs-physical-access; only another copy of the telegrams would settle them.
+
+As they stood on 23 December 2026:
 650 of the 14,706 code groups are not counted as read: 432 have a value by context only, 47 are corrected by us, 171 are open.
 - **The numbered list of names** is not in the file: 296 groups have a value by context ([24] Lizaso, [14] Gamboa, [17] Hacienda, [18] Industria, [26] Marina Civil and others) and 88 are holes or do not fit the list's form ([69], [71], [50], [10], [11], [12] and others) - blocker: no-key-material; the list itself.
 - **Six dictionary pages are not in the scan:** 474 and 476 (Condigno to Congregación), 684 and 686 (Homicida to Hotel), 892 and 893 (Salvo to Seca), where the alphabet breaks. Their words are open (13 groups) or context - blocker: no-key-material; those pages, or another copy of the same pocket dictionary. The clerk's ink numbers skip elsewhere without a break in the alphabet (481, 648-649, and past 985, the last page).
@@ -94,3 +100,43 @@ Context, not reading gaps: the first sheets of T040 and T140 are missing from th
 - [x] print: Hansard, *The Times* and Manning's papers give the substance of several telegrams, none prints one; the works not seen are listed under "Who read this before us".
 - [x] key-rebuild: the list of names rebuilt from the telegrams and tested (test B), 89330 = se (test C), the letter table (test E, then found in the key file).
 - [x] retry: January-April read again with the values of 22 December 2026; all 47 corrected groups looked at again on the image.
+
+## 30 December 2026: the printed list, the second alphabet, two clear copies (issue #5428, Craig Vander Galien)
+
+Craig Vander Galien found what the notes above call missing, in the same legajo 271-03, after the last image used here (268):
+
+- Images 281-282: "Entidades y personas con su equivalencia de clave" and "Poblaciones y su equivalencia en clave", 85 typed names and four in pencil,
+  stamped "Gabinete Criptográfico, Presidencia". This is the 1MMNN list: [list_1MMNN.tsv](vandergalien_2026-12/list_1MMNN.tsv). Mikel García Larragan had published the first
+  page of it on 22 October 2026 (post CDXXVI of his blog, as cited in the issue).
+- Image 287: "Modificaciones a la clave desde primero febrero 1937", with the second letter alphabet (first letter Z), the reversed number table, and the new
+  use of 68530, 68531 and 68532: [key_second_alphabet.tsv](vandergalien_2026-12/key_second_alphabet.tsv). Image 288 is the letter of 17 February 1937, signed Ángel de Gondra,
+  that sends the list to London.
+- Two radiograms of January 1937 in the same code, from Bayonne, that lie next to their clear copies: AHE 0001/027940, images 9-10 (*No se comprometen*:
+  89330 = *se*) and 0001/027942, images 42-43 (*debemos satisfacer*: 89321 = *satisfacer*).
+
+The contributor sent the list with its image numbers and the two pairs, and did not count the London telegrams again. The review did (an AI agent): it copied both
+sheets from the public images, looked at both clear copies, and ran the sheets over `groups.tsv` ([recount.py](vandergalien_2026-12/recount.py), [result](vandergalien_2026-12/recount.txt),
+[every changed group](vandergalien_2026-12/recount_changes.tsv)). Not one of the names found by context or test goes against the sheets. Of the 52 letter groups that had been read by
+context with the rebuilt alphabet, the sheet gives 51; the other, ZXKQWZEWAM in T027, comes out as *iroscope*. One open group is new: ZTWCJWC in T083 is LONDON.
+
+| month | code groups | read | share | before |
+|---|---|---|---|---|
+| January | 342 | 342 | 100% | 98.5% |
+| February | 1,207 | 1,183 | 98.0% | 94.5% |
+| March | 1,090 | 1,072 | 98.3% | 96.7% |
+| April | 959 | 944 | 98.4% | 97.6% |
+| May | 2,161 | 2,130 | 98.6% | 95.7% |
+| June | 5,612 | 5,544 | 98.8% | 95.8% |
+| July | 3,335 | 3,272 | 98.1% | 94.3% |
+| **all** | **14,706** | **14,487** | **98.5%** | 95.6% |
+
+By single telegram 201 of 220 are at 95% or more, 13 are short with one or two holes, and six are at 87 to 94%: T018, T085, T154, T155, T192, T193.
+In the readings and translations the names now stand in place of the bare numbers, marked °: 78 open groups in all. Paris (17869), which test B had missed, is on
+the list. `groups.tsv`, `count.py`, the decryption files and the notes under each telegram are unchanged.
+
+**One more text: catalogue 4568.** The radiogram that Bilbao sent to Bayonne, received on 25 and 26 March 1937 (AHE 0001/027943, image 3), is in this code:
+[groups](vandergalien_2026-12/transcription_4568.txt), [words](vandergalien_2026-12/words_4568.tsv), [reading](vandergalien_2026-12/reading_4568.md), [English](vandergalien_2026-12/translation_4568.md). "Tan pronto reciban alcanfo[r]
+de París embarquen en [?motores] a ésta." 16 of 18 groups and 10 of 12 words are exact, with two holes: read by the rule for short texts. The sheet has a clear
+report below it: sixteen boxes of camphor were shipped to Bilbao that day in the *Txindor*.
+
+No person has checked the images or the texts.

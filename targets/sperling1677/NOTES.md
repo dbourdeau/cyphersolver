@@ -276,3 +276,22 @@ the numbers.
   eight pairs of horses; what came in from the country went to the dismounted troopers; next to nothing has reached the magazine.
 - **Where the key fails:** underd (E); hästar (63 120 126 51 27 93); illa (106 73 97 54); är (83 93); åtta (103 73 51 27); deel (28 62 71 97); erkleckeligt (62 84 48 97 80 104 39 89 64 115 29 42); ännu (103 40 58 94). All are slips of the
   writer but the first, a sign like a capital E where the chancery has "underd:" (*underdånig*, most humble).
+
+## Recount of 30 December 2026 (PR #4889 rule)
+
+Under Daniel Bourdeau's decision in PR #4889, a cipher word spoilt by a writer's slip or altered figure counts as read when the chancery wrote the word above the cipher or when a contemporary clear copy of the same message supplies it. No new reading is claimed and no image was opened; the transcriptions, key, and readings are unchanged (`docs/_replay.py --check` reproduces unchanged). `clear_words_2026-12-30.tsv` and `recount.py --check` record the 17 words already documented above:
+
+- **22 August 1677 (`malmo_16770822`, R0003390 00008R–00009R):** all 8 open words (*underd*, *hästar*, *illa*, *är*, *åtta*, *deel*, *erkleckeligt*, *ännu*) stand in the royal chancery's interlinear decipherment written directly above the numbers -> **71 of 71 (1.000)** (63 of 71, 0.887, by the key alone).
+- **Catalogue 5665 (15 August 1677, R0003390 00007L–00006R):** all 9 open words (*nådeligen*, *Holsten*, *yppas*, *Snapphanerne*, *sammankomsten*, *14*, *hwilka*, *säkerheten*, *forderligast*) stand in the contemporary clear copy of the same letter filed three leaves away (`R0003390_00010R`, blind-read on 22 December 2026 above) -> **205 of 205 (1.000)** (196 of 205, 0.956, by the key alone).
+- **Catalogue 5666 (8 June 1678):** 8 of 8 (1.000) by the key alone.
+- **Catalogue 5704 (22 June 1678):** no gloss or clear copy is known; stays **44 of 48 (0.917)** (4 holes).
+
+| Letter | Cipher words | By key alone | + chancery glosses (16770822) | + clear copy 00010 (5665) |
+|---|---:|---:|---:|---:|
+| 5665 (15 Aug 1677) | 205 | 196 (0.956) | 196 (0.956) | **205 (1.000)** |
+| 5666 (8 Jun 1678) | 8 | 8 (1.000) | 8 (1.000) | **8 (1.000)** |
+| 5704 (22 Jun 1678) | 48 | 44 (0.917) | 44 (0.917) | 44 (0.917) |
+| 22 Aug 1677 (`malmo_16770822`) | 71 | 63 (0.887) | **71 (1.000)** | **71 (1.000)** |
+| **All four letters** | **332** | **311 (0.937)** | **319 (0.961)** | **328 (0.988)** |
+
+Both `319 of 332 (0.961)` (interlinear glosses only) and `328 of 332 (0.988)` (interlinear glosses plus clear copy `00010` of 5665) cross the 95% bar beside the strict key-alone count `311 of 332 (0.937)`. `state`, `outcome.class`, and `reading_review` are left untouched for the maintainers. No person has checked this recount.

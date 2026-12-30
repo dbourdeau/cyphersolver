@@ -174,6 +174,38 @@
     "from": "Genoa",
     "to": "Milan"
    }
+  },
+  {
+   "id": "R5414",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 114, pencil 117 (DECODE R5414, image 2)",
+   "date": "no date; March 1461 to January 1463 by inference",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "Blasio de Gradi (signed Blasius) -> Francesco Sforza",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known. The key table of this folder reads it (32 of 32 comparable signs).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 581,
+    "distinct": 34,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_r5414.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5414 image 2, read by Mikael Hammarlind with Claude; his sign list copied unchanged (issue #5411)",
+    "image_quality": "unknown",
+    "notes": "581 signs without words in clear and dots. The maintainers did not see the image; no second transcription."
+   }
   }
  ],
  "system": {
@@ -309,6 +341,15 @@
    "kind": "verification",
    "what": "Write-up: the six signs the contributor marked doubtful (R5391 row 4, R5460 row 1, R5568 rows 6 and 9, R5574 rows 5 and 15) looked at on the full-resolution DECODE images, enlarged, no overlay: none contradicts the value the key gives; two are damaged (a spot in R5574 row 5, the edge of the hole in row 15); the marks are kept. Page docs/gradi1461.html written from NOTES and profile.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "R5414 image 2 (issue #5411, Mikael Hammarlind with Claude): key from the ciphertext alone by his solver, corrected from the sense, then compared with key_albertoni97_gradi.tsv: 32 of 32 comparable signs agree. Our script reproduces his decryption from his signs; his solver was not run.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
   }
  ],
  "outcome": {
@@ -357,6 +398,13 @@
     "method": "read after matching with key from external sources",
     "extent": "complete",
     "basis": "The register sheet 'Cum nobili Blasio de Gradi', already matched through R5391, applied to two unsigned slips from Genoa."
+   },
+   {
+    "label": "R5414: key recovered from its ciphertext, then compared with the table",
+    "records": "R5414",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "By the contributor, the key came from the ciphertext first and was compared with the known table afterwards. His solver was not run here."
    }
   ],
   "method_basis": "For the signed letters the key came first from the decipherment of the time at the foot of R5391 (Beling, PR #2017), lined up with the cipher signs; the register sheet Albertoni 97 P97 was found afterwards and confirms it.",
@@ -365,9 +413,9 @@
    "catalogue correction"
   ],
   "class": "read",
-  "fraction_read": 0.998,
+  "fraction_read": 0.9946,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_r*.md, cipher words only (clear in {} left out), v10_relabel measure: 604 words, 1 hole.",
+  "fraction_read_source": "reading_r*.md, cipher words only (clear in {} left out), v10_relabel measure: 744 words, 4 holes.",
   "key": "recovered",
   "verification": [
    "contemporary decipherment",
@@ -381,6 +429,10 @@
    {
     "item": "R5574 rows 16-17: one word lost in the hole of the leaf, supplied as [et] from the sense",
     "blocker": "illegible"
+   },
+   {
+    "item": "R5414: duce (twice) needs a sign not in our copy of the sheet; the signature reads bladius",
+    "blocker": "too-short"
    }
   ],
   "credits": [
@@ -425,6 +477,15 @@
     "note": "alignment with the R5391 decipherment, key values, sheet match, sign lists, readings and translations of R5391, R5568 (first slip), R5574 (#2572, #2573) and R5459, R5460 (#2580), with Claude; one AI-assisted reader",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2572",
     "published": true
+   },
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "sign list, key from the ciphertext, comparison with the known table, reading and translation of R5414 image 2, with Claude (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5411",
+    "published": true,
+    "covers": "R5414"
    }
   ],
   "texts": [
@@ -586,6 +647,37 @@
      "independent": false,
      "date": "2026-12-17",
      "note": "R5460 and R5459: two short dated dispatches from Genoa (20 and 21 December) on the galleys of Genoa and Provence and the corsairs Scarinchio and the Florentine. Decode reproduced from the sign lists and the Blasio de Gradi key table (17 of 17 rows). 127 cipher words, 4 with a one-letter supplement. R5460 postscript checked on the image; the cipher rows not checked sign by sign."
+    }
+   },
+   {
+    "doc": "R5414",
+    "label": "R5414, image 2: the doge bargains for the castle",
+    "transcription": [
+     "transcription_r5414.txt"
+    ],
+    "decryption": [
+     "decryption_r5414.txt"
+    ],
+    "reading": [
+     "reading_r5414.md"
+    ],
+    "translation": [
+     "translation_en.md"
+    ],
+    "state": "read",
+    "language": "it",
+    "summary": "The doge secretly bargains to give the castle to the artisans for money; the archbishop has heard of it, and Blasio keeps him from threatening the go-between.",
+    "read_share": 0.9786,
+    "cipher_words": 140,
+    "holes": 3,
+    "clear_markup": "{}",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5411 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-30",
+     "note": "Connected Italian from the first word to the signature; every sentence gives sense and the translation follows it. Decryption reproduced from the sign list. The image was not seen."
     }
    }
   ],

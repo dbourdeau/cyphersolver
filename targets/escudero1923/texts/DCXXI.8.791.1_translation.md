@@ -1,6 +1,6 @@
 # DCXXI.8.791.1, Escudero -> "Señor D. W. R", 18 March [1923]: English of the cipher words
 
-[ ] marks a word not sure.
+[ ] marks a word not sure. Seven words rest on the period slips, not on the key alone: region, companies, light, defence corps, Salina, isolate, and Westrop in the last line.
 
 | run | English |
 |---|---|

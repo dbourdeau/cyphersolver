@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "doria1572",
+ "title": "Juan Andrea Doria to Philip II, Genoa, 3 January 1572 (AGS, EST,LEG,1402,259)",
+ "documents": [
+  {
+   "id": "1572-01-03",
+   "read": "read in part",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1402,259, images 1-2 (PARES 4638894)",
+   "date": "3 January 1572",
+   "year": 1572,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 289,
+    "distinct": 84,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4638894",
+    "image_quality": "fair",
+    "notes": "One AI reader of the contributor, in the PARES viewer. Not compared with the photographs in the review."
+   },
+   "route": "Genoa → Spain"
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "A number is a consonant, in alphabetical order (5 b to 18 t), and a mark on it is the vowel; other signs for single vowels, for pairs of consonants and for double letters; numbers from 39 up are words, also in alphabetical order.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 84,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "diacritics": {
+   "used": true
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "not found",
+   "used": false,
+   "where": "The back says \"descifrada\": it was deciphered in 1572. That text has not been found. The contributor found nothing on the web and compared 131 tables of this repository."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "human_role": "Carlos Ortega directed the work. No person has checked the readings.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "In the lines next to \"sin hazer ninguna ... ocasion\" the numbers were seen to be consonants in alphabetical order, and the marks vowels. This was table v1.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Table v1 on the ten lines set aside: -2.026 per letter against -3.135 for the best of 1,000 shuffled tables (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "what": "A letter of Doria of 10 December 1571 in the same cipher (EST,LEG,1401,106, PARES 3551445) has its decipherment of the time on the same page. It confirmed the rule and gave the other signs.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: the table, written again as rules in our own script, gives 110 of 116 cipher words whole (94.8%). On the letter of 1571 it gives 830 of 851 letters of the decipherment of the time (97.5%).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule and the first table came from the signs of three lines and the clear words beside them, before the letter of 10 December 1571 with its decipherment was found. That letter then gave the signs that were missing.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9483,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "110 of 116 cipher words (words.tsv, written by decode.py count).",
+  "verification": [
+   "key confirms"
+  ],
+  "key_evidence": "The letter of 10 December 1571 with its decipherment of the time agrees with the key in 97.5% of its letters.",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The key follows a rule and agrees with a decipherment of the time."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5458",
+    "note": "Copy, key, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the word sign 75, perhaps rey de Francia",
+    "blocker": "no-key-material",
+    "detail": "it stands once; the decipherment of 1571 does not have it"
+   },
+   {
+    "item": "5 words with a slip or a doubtful sign: los, Señoría, demostrándole, platicar, servimos",
+    "blocker": "needs-physical-access",
+    "detail": "a sharper image, or the decipherment of 1572 that the back mentions, would settle them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1572-01-03",
+    "label": "Genoa, 3 January 1572",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "es",
+    "cipher_words": 116,
+    "holes": 6,
+    "read_share": 0.9483,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5458 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences; one word sign without a value. No person has checked it."
+    },
+    "summary": "Doria and the ambassador are quietly getting the Republic to expel Julio Centurión, who had come on behalf of France."
+   }
+  ],
+  "first_break": true
+ }
+}

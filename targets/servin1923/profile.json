@@ -315,7 +315,7 @@
    },
    "length": {
     "tokens": 49,
-    "distinct": 27,
+    "distinct": 26,
     "unit": "code groups",
     "measured": false,
     "file": "transcription.txt"
@@ -587,7 +587,7 @@
    "cleartext context"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "human_role": "Brice Dudout asked for the work and compared six doubted figures with sample shapes (30 Dec 2026). No person has checked the rest of the transcription or the reading.",
   "tools": [
    "Python scripts in this folder"
   ],
@@ -595,7 +595,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -683,6 +683,12 @@
    ],
    "what": "Five letters decoded; 8.825.1, taken for one without clear text, was then found to have it on its last page, and all 29 entries agree. Against 1,000 shuffled tables 8.825.1, 9.915.1 and 13.1278.2 pass; 9.875.2 and 10.980.1 miss the announced control and are given as decoded, not read. 199 of 211 cipher words clean.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Brice Dudout compared six doubted figures with the ten figures of the same hand, without being shown the expected reading, once; rule hashed before, three of three controls right. The shapes chosen are those the readings had supposed. DCXXI.8.825.1 38 to 39 of 41, 9.875.2 18 to 19 of 19, 5.489.1 11 of 15 to 13 of 14. Key unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -776,7 +782,7 @@
     "detail": "End of one group and perhaps more lost."
    },
    {
-    "item": "2.213.1 p1.08 and 5.489.1 p1.01, p1.02, p1.05; 2.144.1 p2.10",
+    "item": "2.213.1 p1.08 and 5.489.1 p1.02; 2.144.1 p2.10",
     "blocker": "illegible",
     "detail": "Damaged or doubtful figures."
    },
@@ -791,9 +797,9 @@
     "detail": "A masculine plural noun, \"los 84-s\"; in none of the documents with clear text."
    },
    {
-    "item": "Doubtful figures in DCXXI.8.825.1, 9.875.2, 9.915.1 and 10.980.1",
+    "item": "Doubtful figures in DCXXI.9.915.1 and 10.980.1",
     "blocker": "illegible",
-    "detail": "Nine groups written over or under the library mark; the word they suggest is given in braces and counted as a hole."
+    "detail": "Groups written or typed over; the word they suggest is given in braces and counted as a hole. The doubted figures of 8.825.1 and 9.875.2 were compared by a person on 30 Dec 2026."
    },
    {
     "item": "Clave E letters with period clear text, 1923-1926",
@@ -801,10 +807,10 @@
     "detail": "26 more letters copied for the test (page 1 groups in verification/letters_1923-1926); not written up as readings."
    }
   ],
-  "fraction_read": 0.945,
+  "fraction_read": 0.954,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "552 clean cipher words of 584 (scripts/decrypt.py); 465 of 491 (0.947) without DCXXI.9.875.2 and 10.980.1, which are decoded, not read",
+  "fraction_read_source": "556 clean cipher words of 583 (scripts/decrypt.py); 468 of 490 (0.955) without DCXXI.9.875.2 and 10.980.1, which are decoded, not read. Before the comparison of 30 Dec 2026: 552 of 584",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -986,12 +992,12 @@
     "translation": "texts/DCXXI.5.489.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.733,
-    "cipher_words": 15,
-    "holes": 4,
+    "read_share": 0.929,
+    "cipher_words": 14,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "He encloses the key of Major Manuel Jiménez Labora, commander of the 47th regiment at Tuxtla Gutiérrez.",
-    "note": "No reading_review: it is for the reviewer."
+    "note": "No reading_review: it is for the reviewer. Three figures were given their shape by a person (30 Dec 2026): Jiménez and el mayor are no longer holes. 13 of 14 by scripts/decrypt.py, before 11 of 15; Jiménez, which begins in clear, leaves the count. The state is left to the maintainers."
    },
    {
     "doc": "DCXXI.8.825.1",
@@ -1003,12 +1009,12 @@
     "translation": "texts/DCXXI.8.825.1_translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.927,
+    "read_share": 0.951,
     "cipher_words": 41,
-    "holes": 3,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
     "summary": "A long talk with Ocón, Villar, Esquivel and Garza Aldape in New York: two representatives stand in each other's way over the 'political' and the 'financial' problem; the bonds of 1865; a paper of April 1922 sent to Hughes. The writer asks Díaz to keep a single representative.",
-    "note": "No reading_review: it is for the reviewer."
+    "note": "No reading_review: it is for the reviewer. The first figure of 33 at p5.06, written over another, was given the shape 3 by a person (30 Dec 2026): Ocón counts as read, 39 of 41, before 38. The state is left to the maintainers."
    },
    {
     "doc": "DCXXI.9.875.2",
@@ -1019,12 +1025,12 @@
     "translation": "texts/DCXXI.9.875.2_translation.md",
     "language": "es",
     "state": "decoded, not read",
-    "read_share": 0.947,
+    "read_share": 1.0,
     "cipher_words": 19,
-    "holes": 1,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "A friend has come from Oaxaca who spoke with Aureliano Hernández: the chief can count on five thousand from the Cañada to the coast.",
-    "note": "Decoded, not read: it misses the control announced before the run (verification/letters_1923-1926/README.md). No reading_review: it is for the reviewer."
+    "note": "Decoded, not read: it misses the control announced before the run (verification/letters_1923-1926/README.md). No reading_review: it is for the reviewer. The second figure of 62 at p2.01 was given the shape 2 by a person (30 Dec 2026): 19 of 19, before 18. The state stays: this does not repair the missed control."
    },
    {
     "doc": "DCXXI.9.915.1",

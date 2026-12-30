@@ -449,5 +449,8 @@ Jakub Frąckiewicz (with OpenAI Codex, GPT-6; no independent human reading), fil
 - **R5420** (no. 120, I30436): the submitted 54-label reading is **hypothetical** (22 labels split from context, six x variants among them, with no visible rule; the author withdrew it). Kept as the first-pass transcription (736 slots) and a reverted replay, 73 word slots and 91 holes in 164; not a reading.
 - **R5441** (no. 141, I30471): preliminary sign transcription only.
 - Proposals, not checked: R5420 from Pietro da Gallarate and Giovanni Angelo Talenti at Naples, winter 1479-80; R5466 from (or about) Pietro Cara, the Piedmontese diplomat.
-- Open (family B): R5466 lines 7-8 as continuous text, the values of ttg, nn and nt, the `+` null - blocker: workable; a fresh R5420 sign inventory without the contextual splits - blocker: workable; the other seven records (R5434, R5438, R5450, R5454, R5455, R5458 and R5441 beyond its transcription) unread - blocker: workable.
+- Open (family B): R5466 lines 7-8 as continuous text, the values of ttg, nn and nt, the `+` null - blocker: workable; a fresh R5420 sign inventory without the contextual splits - blocker: workable; the other four records (R5434, R5438, R5454 and R5441 beyond its transcription) unread - blocker: workable. R5450, R5455 and R5458 were read in part on 30 Dec 2026, see the last section.
 - DECODE: the R5466 and R5420 transcriptions are held until he agrees (asked on #2688).
+
+## 30 Dec 2026: R5450, R5455 and R5458 read in part (PR #5430)
+roiponn, files in `outside_roiponn_2026-12-30/`. Keys recovered from the ciphertext alone. Counts as strict exact words: R5450 104 of 110 (94.5%), R5455 131 of 149 (87.9%), R5458 49 of 70 (70.0%). R5455 and R5458 share one key; no other letter of the box is known to use it. In the summary of R5458, "in disguise", "trumpeter" and "Valdesturlo" rest on words counted as holes. The scans were not compared by the reviewer; no person has checked the readings.

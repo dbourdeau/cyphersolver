@@ -1,0 +1,33 @@
+# Recount of hyde1818 (Hyde de Neuville to Guillemin, 26 January 1820, catalogue 6155) under PR #4889 / #4993.
+# Contemporary working decipherment on disk: contemporary.txt (AMAE 340PO/A/144 f. 86r, image 94 right).
+# Key alone (reading_fr.md, cipher spans only, split on apostrophe/hyphen): 90 of 114 cipher words (78.9%, 24 holes).
+# With f. 86r (reviewed): 103 of 114 cipher words (90.4%, 11 holes): +13 counted tokens (12 places, including
+# apostrophe-split quelqu'ombrage at tokens 74-75). Target stays read in part (< 95%).
+# Scan status: all 13 counted words and both scan-withheld places (#41 naturellem[ent] stopping above the archive
+# stamp on L7; #73 donner written above a struck inline word on L13) were checked on the local scan of f. 86r.
+# Checked by recount.py --check.
+place	cipher_word	key_output	clear_word	source_line	context	decision	reason
+1	[…] [126]	{126}	-	contemporary.txt:4	Votre avocat — jetter en avant	open	withheld: opening group 126 absent from f. 86r (starts at Votre avocat)
+3	[avocat] [23? 1129 682? 23? 1185]	à vo c à t	avocat	contemporary.txt:4	Votre avocat — jetter en avant	counted	exact match inline on f. 86r L1 (scan checked); blurred digits 23?, 682?, 23?
+12	[?Louisiane] [238 29 52 1155 345? 23 890]	l o u i si à ne	Louisiane	contemporary.txt:5	entre la Louisiane & [le Mexiq(ue) ? / l’ameriq ?]	counted	exact match inline on f. 86r L2 (scan checked); doubtful digit 345?
+15	[?Mexique] [373 1082 171]	Me xi que	[le Mexiq(ue) ? / l’ameriq ?]	contemporary.txt:5	entre la Louisiane & [le Mexiq(ue) ? / l’ameriq ?]	open	withheld: f. 86r L2 itself uncertain between le Mexique and l'amerique
+28	un[e] [6]	un	une	contemporary.txt:7	donner à une	counted	exact match inline on f. 86r L4 (scan checked); feminine -e not in key output
+30	[européenne] [721]	Europe	Européenne	contemporary.txt:8	puissance Européenne — rien à	counted	exact match inline on f. 86r L5 (scan checked); key gives stem Europe
+37	présent[e] [318]	présent	[se présent… ?]	contemporary.txt:9	La france [se présent… ?] […]	open	withheld: incomplete and marked uncertain (?) on f. 86r L6
+38	[?alors] [23 56]	à lors	[àlors ?]	contemporary.txt:10	[àlors ?] [qu’elle ?] très naturellem[ent]	open	withheld: marked uncertain (?) on f. 86r L7
+39	[…]	-	[…] [qu’elle ?]	contemporary.txt:9-10	La france [se présent… ?] […] [àlors ?] [qu’elle ?]	open	withheld: unread word and uncertain [qu'elle ?] at page turn with no assured cipher group
+40	[?très] [1069]	très	très	contemporary.txt:10	[àlors ?] [qu’elle ?] très naturellem[ent]	counted	exact match inline on f. 86r L7 (scan checked); grade M catchword group 1069
+41	[?naturellement]. [330]	naturellement	naturellem[ent]	contemporary.txt:10	[àlors ?] [qu’elle ?] très naturellem[ent]	open	withheld: bracketed editorial expansion [ent]; scan of f. 86r L7 shows ink stops at naturellem above archive stamp
+44	[vraisemblable] [770 1014 51?]	{770} {1014} {51}	vraisemblable	contemporary.txt:12	il est vraisemblable (pourra et devra [rature]	counted	exact match inline on f. 86r L8 (scan checked); unvalued groups 770 1014 51?
+59	parfait[e] [142 34]	par fait	parfaite	contemporary.txt:14	grande puissance vivra en parfaite	counted	exact match inline on f. 86r L10 (scan checked); feminine -e not in key output
+70	[avantage] [806 589]	avant ag	avantage	contemporary.txt:16	se refusera à [tout, retouché ?] avantage qui	counted	exact match inline on f. 86r L12 (scan checked); final -e not in key output
+72	[?pourroit] [156 371]	pour {371}	pourroit	contemporary.txt:17	pourroit [rature] donner quelqu’ombrage à	counted	exact match inline on f. 86r L13 (scan checked); unvalued ending 371
+73	[donner] [77 444?]	{77} {444}	donner	contemporary.txt:17	pourroit [rature] donner quelqu’ombrage à	open	withheld: scan of f. 86r L13 shows donner written above the line as a working revision over a struck inline word
+74	[quelqu’ombrage] (quelqu) [964 757? 138? 445]	{964} {757} ra {445}	quelqu’ombrage	contemporary.txt:17	pourroit [rature] donner quelqu’ombrage à	counted	exact match inline on f. 86r L13 (scan checked); word 1 (quelqu') of apostrophe-split token
+75	[quelqu’ombrage] (ombrage) [964 757? 138? 445]	{964} {757} ra {445}	quelqu’ombrage	contemporary.txt:17	pourroit [rature] donner quelqu’ombrage à	counted	exact match inline on f. 86r L13 (scan checked); word 2 (ombrage) of apostrophe-split token
+90	[?non] [296]	non	[nous ?]	contemporary.txt:20	[nous ?] —    lui [donne / donnons / donner ?] de	open	withheld: f. 86r L16 has uncertain [nous ?] (other word and marked ?)
+91	[?seulement] [563]	seul	—	contemporary.txt:20	[nous ?] —    lui [donne / donnons / donner ?] de	open	withheld: dash and blank space on f. 86r L16
+94	[donne] [117]	donner	[donne / donnons / donner ?]	contemporary.txt:20	[nous ?] —    lui [donne / donnons / donner ?] de	open	withheld: ending marked uncertain (?) on f. 86r L16
+109	[droit] [866]	droits	Droit	contemporary.txt:22	mettre en possession d’un Droit légitime	counted	exact match inline on f. 86r L18 (scan checked); key gives plural droits
+113	[incontestable] [1138 636 1133? 9 1166?]	in con tions ta {1166}	incontestable	contemporary.txt:23	et reellement incontestable	counted	exact match inline on f. 86r L19 (scan checked); doubtful/unvalued 1133? and 1166?
+114	[…] [17 1042 685? 921? 1056?]	{17} {1042} {685} {921} {1056}	-	contemporary.txt:23	et reellement incontestable	open	withheld: final five cipher groups lie beyond the end of f. 86r

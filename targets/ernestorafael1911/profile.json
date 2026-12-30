@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "ernestorafael1911",
+ "title": "\"Ernesto Rafael\" and Francisco I. Madero, May 1911: two telegrams with each letter moved three places (26 letters)",
+ "documents": [
+  {
+   "id": "Ms.M/T.1388 c.13",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de México (UNAM), Archivo Francisco I. Madero, Ms.M/T.1388 c.13",
+   "date": "1911-05-24",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Monterrey -> El Paso, Texas",
+   "places": {
+    "from": "Monterrey",
+    "to": "El Paso, Texas"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 83,
+    "distinct": 22,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000085199",
+    "image_quality": "poor",
+    "notes": "Copied by the contributor's agent from the library's large scan. Compared with the scan in the review by an AI agent: faint: it agrees as far as it can be made out. No person has checked it."
+   }
+  },
+  {
+   "id": "Ms.M/T.1843 c.17",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de México (UNAM), Archivo Francisco I. Madero, Ms.M/T.1843 c.17",
+   "date": "1911-05-30",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Ciudad Juárez -> Mexico City",
+   "places": {
+    "from": "Ciudad Juárez",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 49,
+    "distinct": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000074793",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent from the library's large scan. Compared with the scan in the review by an AI agent: it agrees. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift of 3 on an alphabet of 26 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. The contributor searched this repository; the review made a short web search on 30 December 2026. The printed letters of Madero for 1911 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied the sheets, found the key and read them. No person has checked the text.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Contributor: every shift on 128 alphabets; the best one gives Spanish.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 1 of 18 cipher words straight from the key, 0 more from a clear text of the time, 17 holes.",
+   "result": "worked"
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 131 tokens, 21 types, es-modern order 4: reading -4.668 per letter; random keys -7.504 (z 3.9); key annealed onto shuffled ciphertext best -3.865 (mean -4.185, z -2.7); annealer on the real text -3.576. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "es-modern", "file": "validation.tsv", "tokens": 131, "types": 21, "tokens_per_type": 6.24, "score": -4.668, "nulls": {"random keys": {"n": 200, "mean": -7.504, "sd": 0.727, "max": -5.315, "z": 3.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.185, "sd": 0.181, "max": -3.865, "z": -2.7, "p": 1.0}}, "power": -3.576, "verdict": "underdetermined", "notes": "claimed per-occurrence score -4.668; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.576"}, 
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor worked the shift out from the cipher words themselves. The clear words around them helped to choose between alphabets.",
+  "key_file": "key.tsv",
+  "key_evidence": "By the contributor's report, every shift was tried on 128 alphabets (with and without k, v, w, ñ, ll, ch and rr), and this one fits best. The review ran the key over the signs and got the same words.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["historical consistency"],
+  "fraction_read": 0.056,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 1 of 18 cipher words; 1 straight from the key, 0 more from a clear text of the time, 17 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "the find, the copy, the key and the reading. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5461"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5461"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "Ms.M/T.1388 c.13",
+    "label": "24 May 1911, Ernesto Rafael to Madero: Coahuila will not hand over to Carranza",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 24 May 1911, Ernesto Rafael to Madero: Coahuila will not hand over to Carranza",
+    "translation": "translation.md",
+    "summary": "Governor and legislature of Coahuila refuse to hand over to Carranza but would accept someone else.",
+    "cipher_words": 11,
+    "holes": 10,
+    "read_share": 0.091,
+    "note": "1 of 11 cipher words straight from the key, 0 more from a clear text of the time, 10 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5461 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The names of the two candidates rest on doubtful signs."
+    }
+   },
+   {
+    "doc": "Ms.M/T.1843 c.17",
+    "label": "30 May 1911, Madero to Ernesto Madero: money to discharge the troops",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 30 May 1911, Madero to Ernesto Madero: money to discharge the troops",
+    "translation": "translation.md",
+    "summary": "Some three hundred thousand pesos are wanted for Abraham González, to begin discharging the troops.",
+    "cipher_words": 7,
+    "holes": 7,
+    "read_share": 0.0,
+    "note": "0 of 7 cipher words straight from the key, 0 more from a clear text of the time, 7 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5461 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "One whole sentence, but every cipher word needs a letter changed."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "Ms.M/T.1388 c.13: gobernador, legislatura, entregar, Carranza, Práxedis, Peña, Carlos, Viesca, Lobatón, reyista",
+    "blocker": "illegible",
+    "detail": "The slips stand on the only sheet known; the sender's form or a clear copy would settle them."
+   },
+   {
+    "item": "Ms.M/T.1843 c.17: licenciamiento, tropas, situar, unos, trescientos, mil, pesos",
+    "blocker": "needs-physical-access",
+    "detail": "The slips stand on the only sheet known; the sender's form or a clear copy would settle them."
+   }
+  ]
+ }
+}

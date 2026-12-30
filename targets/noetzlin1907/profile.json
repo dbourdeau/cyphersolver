@@ -280,16 +280,35 @@
   {
    "date": "2026-12-26",
    "kind": "sibling key",
-   "technique": ["plaintext matching"],
+   "technique": [
+    "plaintext matching"
+   ],
    "what": "tox5tox5 (issue #4267): files 1907.18.3-6 are four cables of December 1907, each matched with its typed decode list of the time; 1,270 of 1,338 words on the forms equal, the rest nearly all spellings. Alignment repeated by script in the review and four of 32 images compared. Data in telegrams_1907_dec/. Not counted in this profile.",
    "result": "worked"
   },
   {
    "date": "2026-12-26",
    "kind": "verification",
-   "technique": ["plaintext matching"],
+   "technique": [
+    "plaintext matching"
+   ],
    "what": "tox5tox5 (issue #4337): the handwritten forms of 1908.18.2 copied and compared with the typed lists behind key_1908.tsv: 59 telegrams, 3,784 of 3,981 words equal (0.951). Repeated by script in the review; three images compared, two words corrected. New value altesse = amplement. Data in telegrams_1908_forms/. Not counted in this profile.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "George Lasry's readings of telegram 204 (1907) and catalogue 10773 (1903) checked against key_1908.tsv, key_1904.tsv and the 1907 lists: in 204, dofman, defire, giques and clumer give his values as dolman, delire, gigues and plumer (one-letter Morse garbles), and ressortir passes in clear in the 1907 lists; goche, cabitals, campanile, anemometre and accoler have no key entry and stay plausible. 5 values counted.",
+   "result": "partial",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -355,13 +374,21 @@
     "note": "the telegram forms of 1908 (1908.18.2) and their comparison with the decode lists, with Claude; CC BY 4.0",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4337",
     "date": "2026-12-26"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, list of 30 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/4278",
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): Telegram 204, Noetzlin, Paris, to Limantour, 21 May 1907 (CEHM-Carso CDLIV.2a.1907.18.7, image 2) (https://www.ww1ciphers.com/m/4278); Catalogue 10773, Absalon to Noetzlin, 15 Dec 1903 (CEHM-Carso CDLIV.2a.1903.11.129) (https://www.ww1ciphers.com/m/4242). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 (lasry_verification.tsv): 5 of his 9 added values in telegram 204 hold with the keys and lists of this folder (4 of them after a one-letter Morse correction of the code word) and are now counted; 4 in 204 and accoler in 10773 are plausible only."
    }
   ],
   "gaps": [
    {
     "item": "101 of 335 code words of 1907 absent from the 1908 lists",
     "blocker": "open-codes",
-    "detail": "the 1907 decode lists (telegrams_1904/) give most of them; 32 of the 335 words still have no period value, 29 of them in telegram 204"
+    "detail": "the 1907 decode lists (telegrams_1904/) give most of them; 32 of the 335 words still have no period value, 29 of them in telegram 204; in telegram 204, 5 more are given by George Lasry's values verified with the keys of this folder (lasry_verification.tsv), 6 remain"
    },
    {
     "item": "six cables of 1904 without a period clear; images 35-49 of 1907.18.2 copied once only",
@@ -370,9 +397,9 @@
    }
   ],
   "notes": "Decoded in part, not read: values from 1908 decodes carried back to 1907.",
-  "fraction_read": 0.699,
+  "fraction_read": 0.713,
   "fraction_read_method": "measured",
-  "fraction_read_source": "measure.json: 234 of 335 code words have a 1908 value; not a reading share.",
+  "fraction_read_source": "measure.json: 234 of 335 code words have a 1908 value; with 5 values of George Lasry for telegram 204 verified against key_1908.tsv, key_1904.tsv and the 1907 lists (lasry_verification.tsv), 239 of 335. Not a reading share.",
   "key_file": "key_1908.tsv",
   "texts": [
    {
@@ -434,7 +461,13 @@
     "read_share": 0.833,
     "floor_used": true,
     "summary": "Limantour leaves price and quantities of the share purchase to Noetzlin and had supposed that Noetzlin knew of the planned dividend of 20 %.",
-    "reading_review": {"grade": "A", "by": "PR review of #4567 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Two whole French telegraph sentences; the sense is repeated in a letter of 30 Dec 1903. 20 % is worked out, not taken from a list."}
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4567 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Two whole French telegraph sentences; the sense is repeated in a letter of 30 Dec 1903. 20 % is worked out, not taken from a list."
+    }
    },
    {
     "doc": [

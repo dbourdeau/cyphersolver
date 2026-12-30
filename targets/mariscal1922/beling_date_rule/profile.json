@@ -22,7 +22,8 @@
     "location": [
      "separate folio"
     ],
-    "partial": false
+    "partial": false,
+    "source": "Contemporary 13-line handwritten ink slip on p. 3 covering all 14 cipher runs (17 of 17 cipher words, confirming Don Victor on line 12)."
    },
    "length": {
     "tokens": 97,
@@ -57,7 +58,8 @@
     "location": [
      "margin"
     ],
-    "partial": true
+    "partial": true,
+    "source": "Contemporary marginal pencil glosses on pp. 1–4 (plus interlinear Pineda on p. 1) covering most runs and confirming 9 of 10 typist slips; a few runs (cunaco, ataque, hombres, p. 3 eu) lack marginal glosses."
    },
    "length": {
     "tokens": 310,
@@ -92,7 +94,8 @@
     "location": [
      "separate folio"
     ],
-    "partial": false
+    "partial": false,
+    "source": "Contemporary handwritten ink slip on pp. 3–4 covering all 25 cipher runs (30 of 30 cipher words, confirming all 5 typist slips: Dn. Victor, Lic. Arriola, Green twice, and levantarse for subleva[r]se)."
    },
    "length": {
     "tokens": 116,
@@ -127,7 +130,8 @@
     "location": [
      "margin"
     ],
-    "partial": true
+    "partial": false,
+    "source": "Contemporary ink marginal glosses on pp. 1–3 covering all 10 cipher runs (Willie, Orizaba, Gral Raul Ruiz, Maussers, Notario, Feliciano Carrere, Lic. Amaya)."
    },
    "length": {
     "tokens": 66,
@@ -169,8 +173,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unpublished",
-   "where": "research/hunt_2026-12-23/mexico5/held.json noted the date rule on 5.452.2, 5.466.2, and 5.488.2; DCXXI.6.539.2 stood unread in Lead #12918.",
+   "exists": "in archive",
+   "where": "Contemporary 1922 decipherments in CEHM-Carso Fondo DCXXI on all four letters (handwritten slips on 5.452.2 p. 3 and 5.488.2 pp. 3–4; marginal glosses on 5.466.2 and 6.539.2); research/hunt_2026-12-23/mexico5/held.json noted the date rule on 5.452.2, 5.466.2, and 5.488.2; DCXXI.6.539.2 was listed in open Lead #12918.",
    "found": "before attempt",
    "used": false
   },
@@ -234,7 +238,7 @@
   "key": "recovered",
   "method": "read with known key",
   "first_break": false,
-  "method_basis": "The key was already in the repository (see prior work); the solver is an independent check. Zero-crib exhaustive shift/modulus search (derive_key.py) independently recovers the date-rule key on each of the four letters without using the period slips or marginal glosses, confirming the date rule across targets/mariscal1922 and newly reading Lead #12918 letter DCXXI.6.539.2.",
+  "method_basis": "The key was already in the repository (see prior work); the solver is an independent check. Zero-crib exhaustive shift/modulus search (derive_key.py) independently recovers the date-rule key on each of the four letters without using the period slips or marginal glosses, confirming the date rule across targets/mariscal1922 and tying Lead #12918 letter DCXXI.6.539.2 (which carries contemporary marginal glosses) to the same date rule.",
   "key_file": "key.tsv",
   "key_evidence": "derive_key.py ranks the exact date-rule shift #1 on all four letters; per-letter 5,000-perm controls give z = 5.75 to 8.34; docs/_validate.py passes (z = 8.4 vs random keys, z = 10.4 vs shuffled refits); plaintexts match period slips and signatures.",
   "contribution": [
@@ -243,8 +247,9 @@
   "fraction_read": 0.853,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check and docs/_replay.py: 99 of 116 cipher words exact (85.3%), 17 marked typist slips, 0 unmarked, 0 transcription doubts (image-alone = 99/116).",
+  "fraction_read_source": "decode.py --check and docs/_replay.py: 99 of 116 cipher words exact (85.3%) by key alone, 17 marked typist slips, 0 unmarked, 0 transcription doubts (image-alone = 99/116). With the contemporary 1922 slips and marginal glosses, DCXXI.5.452.2 is 17/17 (p. 3 slip gives Don Victor), 5.488.2 is 30/30 (pp. 3–4 slip), 6.539.2 is 11/11 (marginal gloss Lic. Amaya), and 5.466.2 has 9 of its 10 typist slips confirmed in the margins (57/58, with unglossed cuna[d]o matched by clear Mi cuñado two lines later).",
   "verification": [
+   "contemporary decipherment",
    "historical consistency",
    "statistical test"
   ],
@@ -281,6 +286,13 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1922",
+    "published": false,
+    "note": "Contemporary 1922 decipherments in CEHM-Carso Fondo DCXXI: handwritten slips on DCXXI.5.452.2 p. 3 (all 14 runs -> 17/17, confirming Don Victor) and DCXXI.5.488.2 pp. 3–4 (all 25 runs -> 30/30), plus marginal glosses on DCXXI.5.466.2 and DCXXI.6.539.2."
+   },
+   {
     "who": "bourdeau",
     "role": "prior solution",
     "date": "2026-12-23",
@@ -296,7 +308,7 @@
     "who": "ajbeling",
     "role": "solution",
     "date": "2026-12-29",
-    "note": "Andrew Beling, with AI agents: complete 14-page transcription of all four letters, identification of the 23-letter no-X wrap on 5.452.2 and first reading of Lead #12918 DCXXI.6.539.2, zero-crib solver, permutation and validation controls, and translations."
+    "note": "Andrew Beling, with AI agents: complete 14-page transcription of all four letters, identification of the 23-letter no-X wrap on 5.452.2 and identification of Lead #12918 DCXXI.6.539.2 as a Mariscal date-rule letter (A = 17), zero-crib solver, permutation and validation controls, and translations."
    }
   ],
   "gaps": [
@@ -323,7 +335,7 @@
     "floor_used": true,
     "clear_markup": "⟦⟧",
     "summary": "Reports on Luis Felipe Domínguez, Orizaba, the rivalry with Green, Torruco pursuing Green after breaking with Cástulo Pérez, and greetings to Guillermo, Don Víctor, Willy, and Levy.",
-    "note": "16 of 17 cipher words exact (94.1%); 1 omitted digit in vict[o]r."
+    "note": "16 of 17 cipher words exact (94.1%) by key alone (1 omitted digit in vict[o]r; read under the short-text floor); 17 of 17 (100.0%) with the contemporary handwritten slip on p. 3 (line 12: Don Victor)."
    },
    {
     "doc": "DCXXI.5.466.2",
@@ -341,7 +353,7 @@
     "floor_used": false,
     "clear_markup": "⟦⟧",
     "summary": "Detailed report on organizing across Tabasco, Chiapas, Oaxaca, Tres Valles, Ojitlán, Orizaba, Barranca de Metlac, and Juchitán, naming Pineda, Ibarra, Pedro Corro, Ernesto Zorrilla, Guadalupe Sánchez, Doctor Alejo, Juan Barrios, General Olguín, Eneas Levy, and Pablo Ariza.",
-    "note": "48 of 58 cipher words exact (82.8%); 10 single-digit typist slips."
+    "note": "48 of 58 cipher words exact (82.8%) by key alone (10 single-digit typist slips); contemporary marginal/interlinear pencil glosses confirm 9 of the 10 slips (57/58; unglossed cuna[d]o matches clear Mi cuñado two lines later)."
    },
    {
     "doc": "DCXXI.5.488.2",
@@ -359,7 +371,7 @@
     "floor_used": false,
     "clear_markup": "⟦⟧",
     "summary": "Reports on Don Víctor, Oaxaca Secretary Lic. Arriola, Vigil, Luis Felipe Domínguez, Green, and Manuel E. Guzmán of Chiapas (relative of Rafael Cal y Mayor).",
-    "note": "25 of 30 cipher words exact (83.3%); 5 typist slips."
+    "note": "25 of 30 cipher words exact (83.3%) by key alone (5 typist slips); 30 of 30 (100.0%) with the contemporary handwritten slip on pp. 3–4 (confirms all 5 slips, paraphrasing subleva[r]se as levantarse)."
    },
    {
     "doc": "DCXXI.6.539.2",
@@ -377,7 +389,7 @@
     "floor_used": true,
     "clear_markup": "⟦⟧",
     "summary": "Notes William's absence, accounts for 1,000 pesos raised in Orizaba (General Raúl Ruiz absconding with $800 and six Mausers; $200 delivered to the late Feliciano Carrere), and mentions Lic. Amaya.",
-    "note": "10 of 11 cipher words exact (90.9%); 1 single-digit slip (a[m]aya)."
+    "note": "10 of 11 cipher words exact (90.9%) by key alone (1 single-digit slip: a[m]aya; read under the short-text floor); 11 of 11 (100.0%) with contemporary ink marginal glosses on pp. 1–3 (p. 3: Lic. Amaya)."
    }
   ]
  }

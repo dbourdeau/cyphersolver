@@ -1,0 +1,247 @@
+{
+ "schema_version": 1,
+ "target": "figaro1876lili",
+ "title": "Le Figaro, notices to Lili (P5p5), October to December 1876",
+ "documents": [
+  {
+   "id": "lili-1876-10",
+   "read": "read",
+   "shelfmark": "Le Figaro (Paris), 14 October 1876 (catalogue 5618), printed again 15 October 1876",
+   "date": "14 Oct 1876",
+   "year": 1876,
+   "country": "France",
+   "language": "fr",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known before 30 December 2026."
+   },
+   "length": {
+    "tokens": 93,
+    "unit": "mixed",
+    "measured": true,
+    "file": "cipher.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Didier Müller's scans, https://www.apprendre-en-ligne.net/crypto/Figaro/1876/",
+    "notes": "No person has checked it."
+   }
+  },
+  {
+   "id": "lili-1876-11",
+   "read": "read",
+   "shelfmark": "Le Figaro (Paris), 4 November 1876 (catalogue 5619)",
+   "date": "4 Nov 1876",
+   "year": 1876,
+   "country": "France",
+   "language": "fr",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known before 30 December 2026."
+   },
+   "length": {
+    "tokens": 85,
+    "unit": "mixed",
+    "measured": true,
+    "file": "cipher.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Didier Müller's scans, https://www.apprendre-en-ligne.net/crypto/Figaro/1876/",
+    "notes": "No person has checked it."
+   }
+  },
+  {
+   "id": "lili-1876-12",
+   "read": "read",
+   "shelfmark": "Le Figaro (Paris), 2 December 1876 (catalogue 5621)",
+   "date": "2 Dec 1876",
+   "year": 1876,
+   "country": "France",
+   "language": "fr",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known before 30 December 2026."
+   },
+   "length": {
+    "tokens": 90,
+    "unit": "mixed",
+    "measured": true,
+    "file": "cipher.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Didier Müller's scans, https://www.apprendre-en-ligne.net/crypto/Figaro/1876/",
+    "notes": "No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign for one sound: 26 letters and figures, French spelled by ear.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "kept",
+  "notes": "Vowels follow the order a, an, é, in, i, o, on, u, un; related consonants stand side by side. Silent letters are left out.",
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no"
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "An AI agent did the work on the contributor's behalf. No person has checked it.",
+  "tools": [
+   "decode.py",
+   "phon.py",
+   "autosolve.py",
+   "sub.c"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Four printings read from Müller's scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Letter models of French in normal spelling, English, Italian, Spanish and German.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Key made by hand from repeated words, taking the text as French spelled by ear.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "A solver given only French turned into sounds finds 18 of the 26 values (227 of 268 characters); 2 on shuffled signs.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.txt: every word read; scripts/decode.py: 268 of 268 signs have a value",
+  "fraction_read_unit": "words",
+  "verification": [
+   "historical consistency",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5424",
+    "note": "Transcription, key, reading and translation, with an AI agent; text CC BY 4.0, code MIT (issue #5424, pull request #5425)."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "note": "scans",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1876/"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "lili-1876-10",
+    "transcription": "cipher.tsv",
+    "decryption": "decode.txt",
+    "reading": "reading.txt",
+    "translation": "translation_en.txt",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 31,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {"grade": "A", "by": "PR review of #5425 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Connected French; all words explained by the key, one sign for one sound; the misprint 9 for g of 14 October is corrected by the printing of 15 October. No person has checked it."},
+    "summary": "The writer asks Lili to write and to drop the letter on the path."
+   },
+   {
+    "doc": "lili-1876-11",
+    "transcription": "cipher.tsv",
+    "decryption": "decode.txt",
+    "reading": "reading.txt",
+    "translation": "translation_en.txt",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 32,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {"grade": "A", "by": "PR review of #5425 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Connected French; all words explained by the key, one sign for one sound. No person has checked it."},
+    "summary": "The writer thanks her for a letter and asks for another."
+   },
+   {
+    "doc": "lili-1876-12",
+    "transcription": "cipher.tsv",
+    "decryption": "decode.txt",
+    "reading": "reading.txt",
+    "translation": "translation_en.txt",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 34,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {"grade": "A", "by": "PR review of #5425 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Connected French; all words explained by the key, one sign for one sound; three worn signs settled on the enlarged crop. No person has checked it."},
+    "summary": "The writer sees Lili often but she no longer writes."
+   }
+  ],
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "class": "read"
+ }
+}

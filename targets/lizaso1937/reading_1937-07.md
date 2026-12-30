@@ -2,10 +2,12 @@
 
 Marks: plain = given by the key (dictionary entry counted on the page, sheet 685, the letter and number tables, or a value that passed a frozen test); word* = value rests on context; [?] = one group not read; [NN] = unread entry NN of the numbered list of names; [word] = supplied or corrected by us, never counted; CAPITALS = spelled in the letter tables or sent in clear.
 
+° = name from the printed list of the time (AHE legajo 271-03, images 281-282), filled in on 30 December 2026 where a number in [ ] stood before; see vandergalien_2026-12/. The notes after a telegram are older and may still call that number unread. Values with * for list names and for the second letter alphabet are confirmed by the same sheets.
+
 ## T173 · 1937-07-01 · from [14] Gamboa* (signature) · to Presidente (tested list value); passed by telephone to Bayonne
 <!-- handwritten sheet, ink, "- D -" at the head, groups joined by hyphens; "1 Julio 1937 Telo Baiona" and initial -->
 
-Presidente. Decretada incautación flota vasca bajo nuestra administración día veinte ocho, consecuencia conversaciones teléfono sostenidas [29]. Confirmamos* radiograma este sentido enviado a Industria*, Hacienda*. Aprovechamos oportunidad reiterarnos más incondicionalmente que nunca. Gamboa* sale hoy Valencia* Londres. Gamboa*
+Presidente. Decretada incautación flota vasca bajo nuestra administración día veinte ocho, consecuencia conversaciones teléfono sostenidas Ministro Irujo°. Confirmamos* radiograma este sentido enviado a Industria*, Hacienda*. Aprovechamos oportunidad reiterarnos más incondicionalmente que nunca. Gamboa* sale hoy Valencia* Londres. Gamboa*
 
 ## T174 · 1937-07-01 · from Presidente (tested list value, signature); received from Bayonne by telephone · to not named (London)
 <!-- handwritten card, ink; "R/. de Baiona por telefono" underlined; "1 Julio 1937 10 a.m." and initial; groups joined by hyphens -->
@@ -20,12 +22,12 @@ Marina Civil*. Sospechamos que barco Tomo salió para Bilbao. Comunicámosle que
 ## T176 · 1937-07-06 · from [24] Lizaso* (signature) · to Presidente (tested list value), addressed as tú; passed by telephone to Bayonne
 <!-- handwritten sheet, pencil, groups joined by hyphens, two pages; "6 Julio 1937 Dado por telefono a Baiona" and initial -->
 
-Presidente. Reunión Comisión No Intervención debía celebrarse hoy queda retrasada, dícese hasta viernes. Actitud Francia* parece continúa firme. Periódicos ingleses, faltos noticias oficiales proyectos cancillerías, publican noticias desconcertantes antes presagiando intenciones y actitudes futuras adoptarán representantes naciones próxima reunión. Hablado Embajada, [?] situación hoy difiere poco de la creada después reunión pasado viernes. Añade que nota dominante es descontento creciente campo rebelde por política Italia, entrometimiento cada vez mayor, que dificulta relaciones rebeldes con Inglaterra. Recibí hoy cable [29], prométeme inmediato envío créditos más barcos. Firma nuevos contratos pendiente únicamente recepción mismos. Periódicos publican puerto Santander* está bloqueado y orden dada barcos ingleses por barcos guerra misma nación peligros entrada entrada puerto. Indícote conveniencia conocer todo momento dificultades puerto Santander* entrada barcos víveres y salida barcos con evacuados, pues para mis* gestiones aquí cerca Embajada y diputados necesito estar informado con detalle. Sin recibir contestación tuya distintos asuntos y especialmente continuación contrato publicación, hoy a mi juicio más necesaria que nunca. Espero tu orientación respecto este asunto. Lizaso*
+Presidente. Reunión Comisión No Intervención debía celebrarse hoy queda retrasada, dícese hasta viernes. Actitud Francia* parece continúa firme. Periódicos ingleses, faltos noticias oficiales proyectos cancillerías, publican noticias desconcertantes antes presagiando intenciones y actitudes futuras adoptarán representantes naciones próxima reunión. Hablado Embajada, [?] situación hoy difiere poco de la creada después reunión pasado viernes. Añade que nota dominante es descontento creciente campo rebelde por política Italia, entrometimiento cada vez mayor, que dificulta relaciones rebeldes con Inglaterra. Recibí hoy cable Ministro Irujo°, prométeme inmediato envío créditos más barcos. Firma nuevos contratos pendiente únicamente recepción mismos. Periódicos publican puerto Santander* está bloqueado y orden dada barcos ingleses por barcos guerra misma nación peligros entrada entrada puerto. Indícote conveniencia conocer todo momento dificultades puerto Santander* entrada barcos víveres y salida barcos con evacuados, pues para mis* gestiones aquí cerca Embajada y diputados necesito estar informado con detalle. Sin recibir contestación tuya distintos asuntos y especialmente continuación contrato publicación, hoy a mi juicio más necesaria que nunca. Espero tu orientación respecto este asunto. Lizaso*
 
 ## T177 · 1937-07-06 · from [Marina Civil] Euzkadi (signature; see notes) · to "[14] Gamboa*"; passed to Bayonne
 <!-- handwritten sheet, pencil, groups joined by hyphens, dashes above and below; 6/7/1937 "Baiona" and initial -->
 
-Gamboa*. Telegrafíen clase cargamento transportarán vapores Latimer y Bravvd [?] de [50] y [71] respectivamente para decidir sobre puerto deben ser destinados para su descarga. De ninguna manera acepten fletamentos para Bayona* o Boucau, a cuyos [?] no deben enviar nuestros vapores bajo ningún concepto. [Marina Civil] Euzkadi
+Gamboa*. Telegrafíen clase cargamento transportarán vapores Latimer y Bravvd [?] de Amberes° y Rotterdam° respectivamente para decidir sobre puerto deben ser destinados para su descarga. De ninguna manera acepten fletamentos para Bayona* o Boucau, a cuyos [?] no deben enviar nuestros vapores bajo ningún concepto. [Marina Civil] Euzkadi
 
 ## T178 · 1937-07-06 · from Presidente (tested list value, signature) · to not named (London); passed to Bayonne
 <!-- handwritten sheet, pencil, groups joined by hyphens, dashes above and below; 6/7/1937 "Baiona" and initial -->
@@ -47,10 +49,10 @@ Marina Civil*. Suyo hoy: barcos refiérese transportan harina, materias alimenta
 
 Presidente. Lamento no haber recibido datos pedí urgentemente radiograma ayer, que me ha imposibilitado suministrarlos diputados oposición. Celebrada sesión Parlamento, oposición con únicamente datos no oficiales hizo preguntas Gobierno respecto detención rebeldes barco inglés Gordonia y advertencias cursadas por barcos ingleses guerra a mercantes misma nación peligros entrada puerto Santander* supuesto bloqueo. Gobierno contestó oposición ser ciertas órdenes, responden noticias recibió Almirantazgo peligro. Reiteró Gobierno promesa protección hasta límite aguas territoriales. Insisto es absolutamente indispensable recibir de vosotros datos oficiales situación puerto Santander* e incidencias ocurridas, para dar cuenta de ello a Embajada y diputados oposición antes mediodía mañana jueves. Oposición desea saber si barcos rebeldes pueden entrar aguas territoriales o defensa puerto [y] aguas territoriales están garantizadas, medios defensa se cuenta, si barco francés fue apresado aguas territoriales, si después de obligarle entrar Bilbao ha podido continuar viaje, actuación de los dos destructores franceses que vinieron en su auxilio, y si barco ahora transporta refugiados. Además estos datos puede mandarme otros todos útiles. Reitero máxima urgencia recibirlos. Lizaso*
 
-## T182 · undated (between 1937-07-07 and 1937-07-09, by file order) · from [07] (signature, unread list number) · to [14] Gamboa* ("Para Marin Gamboa" in clear below)
+## T182 · undated (between 1937-07-07 and 1937-07-09, by file order) · from Comercio y Abastecimiento° (signature) · to [14] Gamboa* ("Para Marin Gamboa" in clear below)
 <!-- handwritten sheet, soft pencil, another hand; under the groups a pencil doodle and "Para Marin Gamboa - ALICE MARIE"; no date; a pencil line under the first line and through its last two groups -->
 
-Gamboa*. Alicemarie terminó descarga. Visite armador, consiga ordene capitán admita transportar evacuación conviniendo condiciones servicio. [07]
+Gamboa*. Alicemarie terminó descarga. Visite armador, consiga ordene capitán admita transportar evacuación conviniendo condiciones servicio. Comercio y Abastecimiento°
 
 ## T183 · undated (about 1937-07-08: the sheet's continuation is dated 8 July) · from [14] Gamboa* (signature) · to [26] Marina Civil*
 <!-- handwritten sheet, ink, three messages separated by ruled lines (this is the first, lines 1 to 3), groups joined by hyphens; no date on this page (the continuation 230R has 8/7/1937 "Dado Baiona telo") -->
@@ -70,7 +72,7 @@ Hacienda*. Para Torre. Regreso Valencia* tras conseguir su deseo; vengo muy bien
 ## T186 · 1937-07-08 · from [14] Gamboa* (signature) · to Presidente (tested list value)
 <!-- handwritten sheet, ink, second message on the page (after the ruled line at line 7), groups joined by hyphens; 8/7/1937 "Dado Baiona telo" and initial -->
 
-Presidente. Acumulación barcos por requisa requiere más asistentes esta oficina. Ruégole encarecidamente, por ser mi confianza* absoluta y conocer bien inglés, envíeme aquí mi sobrino Luis Enderica de [?] Militar y hermana [02] José en Hacienda*. Hágole ruego además por ser hijo único mi única hermana. Gamboa*
+Presidente. Acumulación barcos por requisa requiere más asistentes esta oficina. Ruégole encarecidamente, por ser mi confianza* absoluta y conocer bien inglés, envíeme aquí mi sobrino Luis Enderica de [?] Militar y hermana Kepa Albizu° José en Hacienda*. Hágole ruego además por ser hijo único mi única hermana. Gamboa*
 
 ## T187 · 1937-07-09 · from [24] Lizaso* (signature) · to Presidente (tested list value); passed to Bayonne
 <!-- handwritten sheet, ink, groups joined by hyphens; 9/7/37 and initial, "Dado a Bayona" underlined -->
@@ -112,10 +114,10 @@ Barcos salidas Santander* día nueve: Marvía, Asunción, Aller, Mina Cerote. En
 
 Presidente. Recibido radiograma de Marina Civil* con datos defensa costa y puerto e incidencias barcos ingleses por falta protección. Los comunico a Embajador y diputados oposición. Si además datos recibidos tenéis nuevos, puedan afianzar argumentaciones oposición; encarecidamente insisto debo tenerlos. Nueva* reunión Comisión No Intervención celebrarase miércoles o jueves. Inglaterra dícese presentará nuevo plan control costas barcos pequeñas potencias excluir Alemania Italia Francia* Inglaterra. Pocas esperanzas plan sea aceptado. Les tendré corriente acontecimientos. Lizaso*
 
-## T195 · undated (between 1937-07-11 and 1937-07-13, by file order) · from [14] Gamboa* (signature); a postscript signed [87] · to [26] Marina Civil*
+## T195 · undated (between 1937-07-11 and 1937-07-13, by file order) · from [14] Gamboa* (signature); a postscript signed Ángel de Gondra° · to [26] Marina Civil*
 <!-- handwritten sheet, ink, second message on 242L (after the ruled line) continued on 242R, groups joined by hyphens; no date -->
 
-Marina Civil*. Comunícanos armador Kelvyn que su barco intentó ayer entrar Santander* tres veces, siendo impedido por crucero rebelde. Con objeto de apoyar con datos campaña oposición, al objeto de conseguir que entren barcos ingleses, imprescindible nos comunique verdad situación puerto, indicándonos límite aguas protegidas por nosotros. Para facilitar labor mencionados parlamentarios oposición convenientísimo que barcos guerra nuestros, aviación leal y baterías consigan alejamiento cruceros enemigos, al objeto de seguir misma derrota política que prevaleció cuando bloqueo Bilbao. Gamboa*. [Firmante] particularmente opuesto me envío este telegrama por haber recibido [ya] datos necesarios esta mañana, pero insiste [02] y por eso lo hago. Agur* amigos. [87]
+Marina Civil*. Comunícanos armador Kelvyn que su barco intentó ayer entrar Santander* tres veces, siendo impedido por crucero rebelde. Con objeto de apoyar con datos campaña oposición, al objeto de conseguir que entren barcos ingleses, imprescindible nos comunique verdad situación puerto, indicándonos límite aguas protegidas por nosotros. Para facilitar labor mencionados parlamentarios oposición convenientísimo que barcos guerra nuestros, aviación leal y baterías consigan alejamiento cruceros enemigos, al objeto de seguir misma derrota política que prevaleció cuando bloqueo Bilbao. Gamboa*. [Firmante] particularmente opuesto me envío este telegrama por haber recibido [ya] datos necesarios esta mañana, pero insiste Kepa Albizu° y por eso lo hago. Agur* amigos. Ángel de Gondra°
 
 ## T196 · 1937-07-12 · from [14] Gamboa* (signature) · to [26] Marina Civil*
 <!-- handwritten sheet, ink, groups joined by hyphens; "12 Julio 1937" and initial -->
@@ -132,10 +134,10 @@ Marina Civil*. Recibimos cables referencias Alicemarie, Bacvorth,* ratificamos n
 
 Marina Civil* y Gobernación Santander*. Círculos ingleses comunícannos que si Santander* protegido como aseguran telegrama ayer, incomprensible que flota facciosa nos cause tanta molestia. Caso no actuar decididamente flota, aviación Gobierno, tememos repítase caso Bilbao, considerándose oficialmente puerto Santander* bloqueado.
 
-## T199 · 1937-07-13 · from [87] (signature, unread list number) · to [14] Gamboa* (?) and "amigo Salazar"
+## T199 · 1937-07-13 · from Ángel de Gondra° (signature) · to [14] Gamboa* (?) and "amigo Salazar"
 <!-- handwritten sheet, ink, last message on 244L (after the double rule), groups joined by hyphens; "13 Julio 1937" and initial; one struck group in line 5 -->
 
-Gamboa*, amigo Salazar: imprescindible urgentemente mandéis reformas clave según estudio hicimos, pues Lili hízolas muy mal. ¿Qué tal, amigos? [87]
+Gamboa*, amigo Salazar: imprescindible urgentemente mandéis reformas clave según estudio hicimos, pues Lili hízolas muy mal. ¿Qué tal, amigos? Ángel de Gondra°
 
 ## T200 · 1937-07-12 · from SANTANDER (in clear); signed Guardilla Comercial (as sent) · to EUZKADI LONDON; inside [14] Gamboa*
 <!-- Cable and Wireless form, 41 Parliament St.; PT 123 Santander, 69 words; handed in 12 Jul 1937, 23:00; handed Spanish 13th 11:50; received 13:17 (?) -->
@@ -145,17 +147,17 @@ Gamboa*. Alicemaria, Backborth esperando órdenes armador para poder embarcar re
 ## T201 · 1937-07-14 · from [14] Gamboa* (signature) · to [26] Marina Civil*
 <!-- handwritten sheet, ink, first of two messages separated by a ruled line, groups joined by hyphens; "14 Julio 1937" and initial -->
 
-Marina Civil*. Hemos cedido para viajar Santander* [53] barco Backvorth; si hubiéramos recibido dinero Valencia* hubiéramos fletado lo para evacuación. Gamboa*
+Marina Civil*. Hemos cedido para viajar Santander* Barcelona° barco Backvorth; si hubiéramos recibido dinero Valencia* hubiéramos fletado lo para evacuación. Gamboa*
 
-## T202 · 1937-07-14 · from [11] (signature, unread list number) · to Presidente (tested list value), [26] Marina Civil*
+## T202 · 1937-07-14 · from Delegación de Euzkadi en Londres° (signature) · to Presidente (tested list value), [26] Marina Civil*
 <!-- handwritten sheet, ink, second message (headed D) after a ruled line, groups joined by hyphens; "14 Julio 1937" and initial -->
 
-Presidente, Marina Civil*. Telegrafíe urgentemente todo detalle incidencia barco Molton antes mediodía mañana para darlos a diputados oposición. [11]
+Presidente, Marina Civil*. Telegrafíe urgentemente todo detalle incidencia barco Molton antes mediodía mañana para darlos a diputados oposición. Delegación de Euzkadi en Londres°
 
 ## T203 · 1937-07-15 · from [14] Gamboa* (signature) · to Presidente (tested list value), [26] Marina Civil*
 <!-- handwritten sheet, ink, lying on another sheet, groups joined by hyphens, two pages; "15 de Julio 1937" and initial on page 2 -->
 
-Presidente, Marina Civil*. Si no anula actividades Cervera en aguas Santander* nos encontraremos con que* puertos Santander* [59] bloqueados. Todos barcos fletados tipos elevadísimos no pueden cumplido contratos fletamento. Hay barco que lleva diez días queriendo entrar Santander* sin conseguirlo por impedírselo Cervera. Habiendo dado conocer esto, fuerzas cuentan Santander* defensa puerto consideran incomprensible cómo nuestros barcos no anulan Almirante Cervera. Gamboa*
+Presidente, Marina Civil*. Si no anula actividades Cervera en aguas Santander* nos encontraremos con que* puertos Santander* Gijón° bloqueados. Todos barcos fletados tipos elevadísimos no pueden cumplido contratos fletamento. Hay barco que lleva diez días queriendo entrar Santander* sin conseguirlo por impedírselo Cervera. Habiendo dado conocer esto, fuerzas cuentan Santander* defensa puerto consideran incomprensible cómo nuestros barcos no anulan Almirante Cervera. Gamboa*
 
 ## T204 · 1937-07-15 · from [13] Embajador (tested list value, signature; Azcárate) · to Presidente (tested list value)
 <!-- handwritten sheet, ink, groups joined by hyphens; "15 Julio 1937" and initial -->
@@ -167,10 +169,10 @@ Presidente. Proposición presentada por Inglaterra a potencias para llegar acuer
 
 [?] Averigüe urgencia certera noticia sobre empréstito firmas inglesas cuarenta millones libras a Franco. Presidente
 
-## T206 · 1937-07-16 · from [11] Lizaso* (signature: unread list number followed by Lizaso) · to Presidente (tested list value)
+## T206 · 1937-07-16 · from Delegación de Euzkadi en Londres° Lizaso* (signature: unread list number followed by Lizaso) · to Presidente (tested list value)
 <!-- handwritten sheet, ink, heading in clear "Primero arreglo anterior no 12011 - 12213", groups joined by hyphens; "16 Julio 1937" and initial -->
 
-Presidente. Impresión Embajador es nadie ha querido tomar responsabilidad rechazar hoy proposición, pero dificultades se presentarán en examen subcomité. Asunto empréstito a facciosos nada nuevo que comunicar. Seguiré* informando. [11] Lizaso*
+Presidente. Impresión Embajador es nadie ha querido tomar responsabilidad rechazar hoy proposición, pero dificultades se presentarán en examen subcomité. Asunto empréstito a facciosos nada nuevo que comunicar. Seguiré* informando. Delegación de Euzkadi en Londres° Lizaso*
 
 ## T207 · 1937-07-16 · from [24] Lizaso* (signature); quotes a telegram of the Embajador to Valencia · to Presidente (tested list value)
 <!-- handwritten sheet, ink, groups joined by hyphens; "16 de Julio de 1937" and initial -->
@@ -215,4 +217,4 @@ Para Gamboa*. Necesito me diga urgentísimamente si ha [hecho] nuevos timerchart
 ## T230 · 1937-07-17 · from SANTANDER (in clear); signed [26] Marina Civil* · to EUZKADI LONDON; inside [14] Gamboa*
 <!-- Cable and Wireless form; GX S 4 Santander, 39 words; handed in 17 Jul 1937, 24:00; ETAT W; stamp Whitehall 3696, 18 Jul 1937; received 9/45 a (?) -->
 
-Gamboa*. Contestando su telegrama hoy manifestamos puede [ordenar] que barcos contratados entren en Avilés o [59] y tengan menos catorce pies calado. También Ribadesella. Marina Civil*
+Gamboa*. Contestando su telegrama hoy manifestamos puede [ordenar] que barcos contratados entren en Avilés o Gijón° y tengan menos catorce pies calado. También Ribadesella. Marina Civil*

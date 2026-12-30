@@ -90,6 +90,22 @@ something different or the figures are doubtful. The counter splits on apostroph
 The gap at the turn is charged once without adding a cipher group. The length of the five final
 groups in words is unknown. One bare mark counts the minimum of one word. Clear passages, dates,
 signature and enclosures are excluded. The share measures different units from the raw lookups.
+
+**Clear-copy recount (30 December 2026, PR #4889 / #4993):** counting words that stand inline on
+the contemporary working decipherment of f. 86r (`contemporary.txt`, AMAE 340PO/A/144) brings
+the count from **90 of 114 (78.9%, 24 holes)** by the key alone to **103 of 114 cipher words
+(90.4%, 11 holes)** — still `read in part` (< 95%). All 24 key-alone holes are listed in
+[clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv) and verified by [recount.py](recount.py)
+(`python3 targets/hyde1818/recount.py --check`): 13 tokens across 12 inline places are counted
+(*avocat*, *Louisiane*, *une*, *Européenne*, *très*, *vraisemblable*, *parfaite*, *avantage*,
+*pourroit*, apostrophe-split *quelqu’ombrage* as two tokens, *Droit*, *incontestable*), all
+confirmed legible inline on the scan of f. 86r. Eleven tokens stay open: `#1` (group `126`,
+absent), `#15`, `#37`, `#38`, `#39`, `#90`, `#94` (marked uncertain on f. 86r), `#91` (dash),
+`#114` (final five groups beyond f. 86r), plus two places withheld after checking the scan of
+f. 86r: `#41` (`naturellem[ent]` on L7, where the ink stops at *naturellem* above the archive
+stamp) and `#73` (*donner* on L13, written above the line as a working revision over a struck
+inline word). Both counts remain side by side here and in `profile.json`; transcription, key,
+decryption, `state`, and `reading_review` are unchanged.
 A replay alignment can attach 156 to more than one word in the uncertain advantages phrase. The position table leaves the internal boundaries open. The dispatch transcription supplies the surrounding clear text. The edition and translation cover
 the whole cipher body. Dots between numbers become spaces, line breaks stay in the transcription
 and the same lines of the raw decryption. Numbers with a question mark enter the replay under

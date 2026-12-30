@@ -1,0 +1,43 @@
+# George Lasry's reading of catalogue 9548, station 14 (ww1ciphers m/15216), checked against s14.txt with key.tsv, 30 Dec 2026.
+# His 113 groups equal ours. Pair rows first (position 'pair'), then one row per word of s14-words.tsv that we did not read.
+# Verdicts key/consistency are applied by replay.py (LASRY) to s14 and to the second reception s11.
+doc	position	cipher_unit	our_value	his_value	verdict	basis
+s14	pair	08	[no value]	ч	consistency	3 places with sense: отлично, Челябинск, двоеточие; Polish bureau glosses (kaspij1920 key.tsv) ч=2
+s14	pair	48	[no value]	ш	consistency	хорошо, and 3 figure groups (кш, кшк); bureau gloss ш=1
+s14	pair	65	[no value]	ь	consistency	4 places: Казань, Архангельск, Севастополь, удовлетворительно; bureau gloss ь=1
+s14	pair	69	[no value]	е	consistency	3 places: двоеточие, Смоленск, Севастополь; key.tsv has no value (one gloss vote к)
+s14	pair	14	[no value]	ф	plausible	one letter place (Уфа); our table counts 14 only inside the separator 14 20, where he reads ф х too
+s14	pair	92	а	о	rejected	field 112 (удовлетворительно); key.tsv has 92 = а
+s14	pair	95	[no value]	м/с	plausible	his own values differ: [м] Москва, Батум; [с] Смоленск
+s14	pair	91	[no value]	б/о/а	plausible	his own values differ: [о] Петроград, [б] Челябинск, [б][а] Батум
+s14	pair	88	[no value]	л/у	plausible	his own values differ: [л] Александровский, [у] Баку
+s14	word 1	85 93 85 32 93 0 39	[состояние]	состояние	plausible	his brackets [яние]; 32 [т], illegible ?1
+s14	word 2	?1 99 31 40 93 85 74 47 23 40	[радиосвязи]	радиосвязи	plausible	first letter on the illegible figure of 039?1 ([р] his bracket)
+s14	word 3	83 66 48 66 2?	[…]	с 1[5]	plausible	figure letters (·кшк·); no figure table
+s14	word 4	51 59 66 99 11 79 ?7	[декабря]	декабря	plausible	51 [д], 79 [р], ?7 [я]: his brackets
+s14	word 6	66 48	[…]	1	plausible	figure letters кш; no figure table
+s14	word 7	?3 7? 74 99 71 47	[января]	января	plausible	[я] [н] on illegible ?37?7
+s14	word 8	66 33 66 48	[…]	21	plausible	figure letters кжкш; no figure table
+s14	word 9	82 13 31 99	[года]	года	plausible	13 [о] one place
+s14	word 10	31 64 93 69 22 93 08 40 59	[…]	:	plausible	двоеточие; 64 [в] his bracket (08 ч, 69 е verified)
+s14	word 11	?4 93 78 93 82 32 99	[Вологда]	Вологда	plausible	?4 illegible, 32 [д]
+s14	word 12	64 47 92 66 99	[Вятка]	Вятка	plausible	92 [т] against key.tsv 92 = а; 64 [в]
+s14	word 13	95 93 85 66 74 99	[Москва]	Москва	plausible	95 [м]
+s14	word 15	66 99 23 99 56 65	[Казань]	Казань	plausible	56 [н] (65 ь verified)
+s14	word 19	93 22 78 40 08 50 93	отлично	отлично	consistency	08 ч
+s14	word 21	19 59 22 81 91 82 71 79 31	[Петроград]	Петроград	plausible	81 [р], 91 [о], 79 [а]
+s14	word 22	99 71 20 99 50 82 59 78 65 85 66	Архангельск	Архангельск	consistency	65 ь
+s14	word 24	08 59 78 47 91 40 50 85 66	[Челябинск]	Челябинск	plausible	91 [б] (08 ч verified)
+s14	word 25	77 14 99	[Уфа]	Уфа	plausible	14 ф, see pair row
+s14	word 26	99 85 22 71 99 20 19 56 6?	[Астрахань]	Астрахань	plausible	19 [а] against key.tsv 19 = п; 56 [н], 6? [ь]
+s14	word 27	9? ?? 71 22	[Форт]	Форт	plausible	illegible 9? ??
+s14	word 28	99 88 59 66 85 99 50 31 71 93 74 85 66 40 40	[Александровский]	Александровский	plausible	88 [л]
+s14	word 29	11 99 66 88	[Баку]	Баку	plausible	88 [у]
+s14	word 30	91 91 23 17 95	[Батум]	Батум	plausible	all five letters in his brackets; 23 [т] against key.tsv 23 = з
+s14	word 31	52 ?3 74 93 71 93 85 85 40 40 85 66	[Новороссийск]	Новороссийск	plausible	52 [н], ?3 [о]
+s14	word 33	85 15 93 78 69 50 95 66	[Смоленск]	Смоленск	plausible	95 [с] (69 е verified)
+s14	word 36	20 43 71 93 48 93	[хорошо]	хорошо	plausible	43 [о] (48 ш verified)
+s14	word 38	93 71 57 50 19 71 71 82	[Оренбург]	Оренбург	plausible	57 [е], 19 [б] and 71 [у] against key.tsv 19 = п, 71 = р
+s14	word 39	4? 40 66 93 78 19 59 74	[Николаев]	Николаев	plausible	4? [н], 19 [а] against key.tsv 19 = п
+s14	word 41	85 69 74 99 85 22 93 19 93 78 65	Севастополь	Севастополь	consistency	69 е, 65 ь
+s14	word 42	79 41 93 74 78 59 22 74 93 71 40 22 59 78 65 50 92	[удовлетворительно]	удовлетворительно	rejected	final о needs 92 = о against key.tsv 92 = а; 79 [у], 41 [д] his brackets

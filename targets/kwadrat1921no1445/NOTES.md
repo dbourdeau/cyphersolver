@@ -46,7 +46,7 @@ None found: the catalogue entry had no match to a table. The contributor searche
 
 ## Remaining gaps
 
-- Eleven pairs with no value, and the words around them - blocker: workable; more glosses of the bureau may stand on other Kwadrat sheets. Those of 664/3 p. 140 and 664/4 pp. 9 to 13 (`gloss_607_600.txt`) do not settle them.
+- Eleven pairs with no value, and the words around them (62 = 4 and 43 = 9 now verified from George Lasry's reading, below; 92 = е and 11 = ы one-place values) - blocker: workable; more glosses of the bureau may stand on other Kwadrat sheets. Those of 664/3 p. 140 and 664/4 pp. 9 to 13 (`gloss_607_600.txt`) do not settle them.
 - The missing beginning - blocker: needs-physical-access; another copy of the wire.
 
 ## Escalation
@@ -61,3 +61,24 @@ None found: the catalogue entry had no match to a table. The contributor searche
 ## Credit
 
 Tarruck Wheeler (Tarrucks), with Claude (Anthropic), issue #3973, CC BY 4.0: transcription and match of the key. Table: Craig Vander Galien, `targets/kwadrat1921`, from the work of the Polish cipher bureau of 1921. No person has checked the figures, and the review did not compare them with the scan.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- CAW-WBH, I.301.8.664/3, p. 109, 19 November 1921: https://www.ww1ciphers.com/m/2926 (Groups read: site 36 of 41; Cyphersolver 0 read (letters decoded, not read)). Credit asked: Modern decryption by George Lasry, December 2026, after a decoding by Tarruck Wheeler (Cyphersolver, 25 December 2026) with the table of the key word КВАДРАТ of Craig Vander Galien
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His reading of this wire (ww1ciphers m/2926: "[…] сдачи […], который выезжает 19 […] ноября […]") was checked pair
+by pair: `decode.py` and `key.tsv` on our `transcription.txt` (`lasry_verification.tsv`, `lasry_verification.md`).
+
+- Every pair he reads where `key.tsv` has a value gives his letter. He goes further on 8 pairs.
+- Verified: 62 = 4 (the bureau's glosses give the figure 4, 2 of 3) and figure 43 = 9 (19 against the clear date
+  19/11 of the sheet).
+- Plausible, not verified: 92 = е (one place, выезжает) and 11 = ы (two places, only one makes a word).
+- Not taken: 80 = о at two places (the glosses give е and а, and neither place makes a word); 05 = в, which rests on
+  his reading 533394 of our 533594 (group 17, already listed under Transcription doubts).
+- Counts: ours 61 of 72 pairs with a value, no words read; his claim 36 of 41 groups; verified 2 pairs more (63 of 72).
+  The output still does not make sentences, so the wire stays decoded, not read; there is no fraction_read to raise.
+

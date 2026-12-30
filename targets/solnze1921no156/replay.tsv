@@ -1,0 +1,16 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+text	12[028][53]	{12[028][53]}	############	no-value
+text	4881 8[53][53]3 4857 5248 0[35]10 1975 8612 1248 1[02]89 7586	aa{8[53][53]3}bbaoapbhafaoakaf	[apbbaoapbhafaoakaf]	marked
+text	4852 8[95]51	aoan	[aoar]	marked
+text	111[08] 9885 4815 1029	{111[08]}aeakbf	[apaeakao]	marked
+text	1685 0[53]8[53] 10[208][08] 1[08]16	ae{0[53]8[53]}{10[208][08]}al	[bbbgal]	marked
+text	8[35]82 2[08]12 8[53]31 7084	abafarad	########################################	unread
+text	7783 7778 6724 8178 2017 8981 8479 4860 8[53][208]4 7970	acbmbabmamaabnbb{8[53][208]4}bo	[acbmbabmamaabnbbbabo]	marked
+text	6015	ak	[akah]	marked
+text	6[802][80]8 77[35]1 8141 [953]883 3112 6546 4170	{6[802][80]8}{77[35]1}afacafambo	[arafacafambo]	marked
+text			[ac]	added
+text	128[53] 70[35]1 1181 1214 6[08]64 1041 1455 8586	{128[53]}{70[35]1}aaahanafaraf	[araaahanafaraf]	marked
+text	6059 20[53]4 0719 1333 8021 4083	bd{20[53]4}aobbapac	[bdbcaobbapac]	marked
+text	158[53] 8910 8507 8312 1164	{158[53]}apbaafan	[acapbaafan]	marked
+text	8507	ba	###########	unread

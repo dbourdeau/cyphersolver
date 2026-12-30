@@ -83,10 +83,11 @@
     "attack": "ciphertext-only",
     "human_role": "Sergio Madrigal Bermúdez (smadrigalb)",
     "models": [
-      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 190 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712, aligned 25-group counters and dual SWET indicators, Recovered brand-new 30-column SWET Order 037 permutation from ciphertext alone on #11246 (explicitly marked 'not read' on prior SWET tables) and verified it blindly with zero free parameters on #9023 (kopp1921no637), and executed three 5,000-trial random permutation controls."
+      "Antigravity / Gemini (Google), 25 Dec 2026: transcribed and visually collated 190 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712, aligned 25-group counters and dual SWET indicators, Recovered brand-new 30-column SWET Order 037 permutation from ciphertext alone on #11246 (explicitly marked 'not read' on prior SWET tables) and verified it blindly with zero free parameters on #9023 (kopp1921no637), and executed three 5,000-trial random permutation controls.",
+      "Gemini (Google), 29 Dec 2026: shifted Block 3 lost-group placeholder in key.json from raw 89 to raw 90 (before 27447; transcription, key.tsv and Order 037 unchanged) and updated reading/replay (73/100 -> 75/100) (issue #4946)."
     ],
     "first_date": "2026-12-25",
-    "last_date": "2026-12-25"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -128,13 +129,19 @@
       "kind": "reading",
       "what": "Produced Russian reading (73/100 = 73.00% exact unbracketed words, 415/438 = 94.7% exact pairs, 0.0% unmarked differences in docs/_replay.py) and English translation.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "reading",
+      "what": "Shifted Block 3 lost-group placeholder in key.json from raw 89 to raw 90 (before 27447; transcription, key.tsv and Order 037 unchanged), raising docs/_replay.py exact words from 73/100 (73.0%) to 75/100 (75.0%; 417/438 exact pairs = 95.2%, 0.0% unmarked; control.py z = 9.79 / 13.82 / 13.47, 0/5000 on 955-word disjoint NOTES.md snapshot) (issue #4946).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]; 73 of 100 cipher words are exact (73.00%, 415/438 scored pairs exact = 94.7%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with novel 30-column SWET Order 037 permutation [21, 12, 3, 9, 18, 24, 26, 13, 27, 4, 16, 25, 1, 2, 10, 5, 7, 14, 17, 28, 8, 6, 15, 19, 0, 20, 23, 29, 11, 22]; 75 of 100 cipher words are exact (75.00%, 417/438 scored pairs exact = 95.2%, 0.0% unmarked differences).",
     "key_evidence": "Unchanged frozen targets/swet1921/key.tsv substitution table (SHA-256 7d0a1868a085...) and dual SWET decimal indicators matching Order 037 (892 payload digits); exact 30-column Order 037 independently confirmed across two separate dispatches (#11246 kopp1921no712 and blind held-out #9023 kopp1921no637)",
     "contribution": [
       "transcription",
@@ -150,9 +157,9 @@
       "statistical test"
     ],
     "validation": {
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (73/100 exact words = 73.0%, 415/438 exact pairs = 94.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.17 / 13.04 / 12.65, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (75/100 exact words = 75.0%, 417/438 exact pairs = 95.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 9.79 / 13.82 / 13.47, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -176,19 +183,26 @@
         "role": "solution",
         "date": "2026-12-25",
         "note": "Sergio Madrigal Bermúdez (https://github.com/smadrigalb), with Antigravity / Gemini: Recovered brand-new 30-column SWET Order 037 permutation from ciphertext alone on #11246 (explicitly marked 'not read' on prior SWET tables) and verified it blindly with zero free parameters on #9023 (kopp1921no637), applied unchanged targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (CC BY 4.0; scripts MIT)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key corrected",
+        "date": "2026-12-29",
+        "source": "issue #4946",
+        "note": "Block 3 framing correction in key.json (lost-group placeholder raw 89 -> 90; transcription, key.tsv and Order 037 unchanged) and updated reading/replay (73/100 -> 75/100) (AI-assisted)."
       }
     ],
     "gaps": [
       {
-        "item": "27 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness 1921 intercept",
+        "item": "25 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness 1921 intercept",
         "blocker": "illegible",
         "detail": "Single-witness 1921 radio intercept (Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, PDF pp. 128–129, Funkspruch Nr 712) with no second station reception located."
       }
     ],
-    "fraction_read": 0.73,
+    "fraction_read": 0.75,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 30-column Order 037: 73 of 100 cipher words exact (73.00%), 27 bracketed, 0 unread, 0.0% unmarked (415/438 scored pairs exact = 94.7%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and novel 30-column Order 037: 75 of 100 cipher words exact (75.00%), 25 bracketed, 0 unread, 0.0% unmarked (417/438 scored pairs exact = 95.2%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -206,9 +220,9 @@
         "language": "Russian",
         "state": "read in part",
         "reading_review": {"grade": "B", "by": "PR review of #3906 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Russian on travel plans; 73 of 100 words whole (73.0%), repairs bracketed. Part of the transcription compared with p. 128."},
-        "read_share": 0.73,
+        "read_share": 0.75,
         "cipher_words": 100,
-        "holes": 27,
+        "holes": 25,
         "summary": "Berlin-to-Moscow SWET Radiogram Nr 712 of 29 July 1921 from Viktor Kopp to Georgy Chicherin (CAW-WBH I.301.8.660/1 pp. 128–129, catalogue 11246 — direct 8-day sequel to Nr 681): announces that Kopp and Oskar von Niedermayer ('Neumann') leave Berlin for Moscow via Riga on 30 July, followed on 6–10 August by German consortium delegates with semi-official envoy Moritz Schlesinger and a three-man film team (Franz Bartels, Alfred Zawadzki, Walter Wienert) sailing from Stettin to Petrograd; protests that Moscow's silence on Report No. 8 has stalled Petrograd food-provisioning negotiations."
       }
     ]

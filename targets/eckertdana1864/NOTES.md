@@ -1,28 +1,29 @@
 # The "Dana" telegram ledger, 1863-1864 (Eckert Papers, mssEC 35)
 
-Status: read in part (798 of 801 code words, 99.6%; only D01-D03 are below the bar, at 19 of 22). D05-D20 are read with the War Department's own code books;
+Status: read (799 of 801 code words, 99.8%; D01-D03 stand at 20 of 22, two holes, inside the short-text limit). D05-D20 are read with the War Department's own code books;
 D01-D04 are read from existing clear texts of the time, because their book is not held.
 
 Huntington Library, Thomas T. Eckert Papers, mssEC 35, a ledger of the War Department telegraph office marked "Dana". Images and
 the volunteers' transcription: <https://hdl.huntington.org/digital/collection/p16003coll11/id/4147>. The cover says
 "Nov. 30, 1863 - Aug. 2d, 1864"; the first telegram is of 9 November 1863.
 
-Every coded telegram of the ledger is covered: twenty, with 801 code words between them. 798 are read. The other three (John twice, Judah, in D01-D03)
-are taken as Washington only from their place in the heading and are counted as holes: 19 of 22 in D01-D03.
+Every coded telegram of the ledger is covered: twenty, with 801 code words between them. 799 are read. The other two (John, in D01 and D03)
+are taken as Washington only from their place in the heading and from the printed partner Judah, and are counted as holes: 20 of 22 in D01-D03.
+Judah (D02) was a third hole until 30 Dec 2026, when a draft of 1864 proved it (issue #5342; see "The number of the book").
 
 | count | words with a value | share of 801 |
 |---|---|---|
-| all code words, with the three inferred from their place in the heading | 801 | 100% |
-| **read: without those three** | **798** | **99.6%** |
+| all code words, with the two inferred from their place in the heading | 801 | 100% |
+| **read: without those two** | **799** | **99.8%** |
 | without any value of D01-D04: only the surviving books | 776 | 96.9% |
 | the same without near spellings: the exact word in a surviving book | 712 | 88.9% |
 
-D01-D04 have 25 code words, and their book is not held. For 22 of them the value was found by laying a clear text beside the ledger, word for word: the
-Official Records for 16 places, and Stanton's own draft for six, all in D03. Those are texts of the time, not a decoding of ours.
+D01-D04 have 25 code words, and their book is not held. For 23 of them the value was found by laying a clear text beside the ledger, word for word: the
+Official Records for 16 places, Stanton's own draft for six, all in D03, and for Judah a draft of 1864 in the same book. Those are texts of the time, not a decoding of ours.
 A further 64 are near spellings of a word in Book No. 1 or No. 2.
 
 **Which telegrams pass 95%.** D05-D20: all sixteen, every code word in the ledger, from the War Department's own code books. The clerk left out one word in D06
-and one in D11 (see "Transcription doubts"). D04: all three code words, but only because the clear text survives. D01-D03: 19 of 22 (86.4%), read in part. Without those clear texts these four could not be read.
+and one in D11 (see "Transcription doubts"). D04: all three code words, but only because the clear text survives. D01-D03: 20 of 22, two holes (a text under 40 code words may have two). Without those clear texts these four could not be read.
 
 Readings: `reading/telegrams_read.md` (D04-D20) and `reading/telegrams_19nov1863.md` (D01-D03).
 
@@ -185,7 +186,7 @@ None of the surviving books fits D01-D04: Camden is Dalton in No. 1, Corinth in 
 - **Print, by matching.** OR I/52/1 p. 495 prints D01 (10 a.m.) and D02 (2 p.m.), and OR I/31/3 p. 256 prints D04. Word against word they give Lara = 10 a.m., Torch =
   Telegraph, Arabia = Rosecrans, Clarence and Claudius = Secretary of War; Minnie = 2 p.m., Saginaw = Major, Sextons = movements, Plato = enemy; Columbia and California =
   C. A. Dana; Camden = the President.
-- **Inferred.** John and Judah = Washington is a match by place in the heading, not word for word: they stand first, where the print has "Washington City" before the date and the hour.
+- **Inferred.** (Judah has since been proved: see "The number of the book". The counts in this paragraph are those of 22 December.) John and Judah = Washington is a match by place in the heading, not word for word: they stand first, where the print has "Washington City" before the date and the hour.
   Books No. 1 and No. 2 likewise put a word for Washington first in telegrams from there. Without these three places (John twice, Judah) the count is 798 of 801, and 19 of 22 in D01-D03.
 - **Stanton's draft of D03.** "If Anderson is not doing all that he ought to do why is not complaint made to the Quarter Master General instead of to me? Does General Grant stunt his powers so that he would not
   put on additional aid? ... An old railroad cannot be relaid and restocked in a week or even a month and complaints to me are of little use when the remedy is at Chattanooga." Against the ledger: Silver Raymond = Quartermaster
@@ -207,7 +208,7 @@ are Quartermaster and General in mssEC 16. The draft bears it out.
 the key and are not counted among the twenty, since they stand in another ledger.
 
 **Which book it was.** Plum (*The Military Telegraph*, 1882, vol. 1, pp. 48-50) says that Cipher No. 12 was in general use from 1862 until August 1864, and p. 52 that Asia or
-Adam meant General Halleck in No. 12 and President Lincoln in No. 9. Here Asia is Grant and Halleck is Coburg and Cognac, so this is not No. 12 as Plum describes it. Its number is not known.
+Adam meant General Halleck in No. 12 and President Lincoln in No. 9. Here Asia is Grant and Halleck is Coburg and Cognac, so this is not No. 12 as Plum describes it. Its number is 13: see "The number of the book".
 
 ### One more telegram in the same book: Stanton to Dana, 17 October 1863 (issue #4103, 26 Dec 2026)
 
@@ -230,9 +231,21 @@ and compared the ledger text with the volunteers' text.
   Its sixteen values are in `work/key_may1863.tsv`; Sulphur ("rebel") is by the sense only. Which book it was is not known.
 - **Four more telegrams**, two in each book: `reading/telegrams_elsewhere.md`. They are not counted here. In three of them the values come from the draft of the same telegram.
 
+### The number of the book: "Dana" - 13 (issue #5342, 30 Dec 2026)
+
+Joshua Farrow found eight telegrams to the operator W. F. Richards at Boston, September to December 1864, in mssEC 18 and 19. Several are marked "No 13".
+They are in the book of D01-D04: Judah, John, Claudius, Clarence, California, Columbia, Torch, Tower, Sexton and Optic have the same meanings, and Plainfield and Cadmus are the printed partners of Plato and Camden.
+Stager's register of the code books (mssEC 36) lists a book "Dana" - 13 and notes "No 13 Returned" for Richards (contributor; the register was not opened in the review). The book itself is still not found.
+
+- **Judah = Washington is proved.** B13-2 has "bring him immedy to Judah" and Stanton's draft "bring him immediately to Washington" (M473 roll 86, frame 896). Both pages were opened in the review. So D02 has no hole. John is its printed partner and opens four telegrams from Washington; that is good evidence, but no clear text has it in a sentence, so it stays a hole.
+- **Optic = Colonel** is borne out: B13-5 calls Harrison Ritchie of Boston Optic.
+- **Twenty new values** are in `work/key_nov1863.tsv`. Watson's name (Biped, Berth) is probably the book's entry for P. H. Watson, used here for a suspect.
+- The telegrams have 43 code words, 41 read and 2 holes (John in B13-1 and B13-5). They are not counted among the twenty of mssEC 35. Text, drafts, evidence and reading: [`book13/`](book13/reading.md); `python book13/decode.py --check`.
+- **Checked in the review (AI agent):** the ledger pages of B13-2, B13-3, B13-6 and B13-7, and the drafts of B13-2, B13-3 and B13-6. They agree with the contributor's texts. In B13-2 the clerk left out "you think". Not opened: B13-1, B13-4, B13-5 and B13-8, their drafts, and Lincoln's *Collected Works* 7:529, where B13-1 is printed. The contributor found the other seven in no printed text; that search was not repeated.
+
 ## Remaining gaps
 
-- John (D01, D03) and Judah (D02), 3 of the 22 code words of D01-D03, Washington by their place in the heading only - blocker: no-key-material; the code book of November 1863 has not been found, so its values cannot be checked against the book itself
+- John (D01, D03), 2 of the 22 code words of D01-D03, Washington by its place in the heading and as the printed partner of Judah only - blocker: no-key-material; the code book has not been found, so the value cannot be checked against the book itself
 
 Two more words are missing from the ledger (below); the clerk left them out, and they are not counted.
 
@@ -297,6 +310,7 @@ checked the first version and found D01 and D02 in print, and another checked th
 | `work/key_*.tsv` | the books |
 | `work/nov1863_book_elsewhere.tsv` | the November 1863 book in mssEC 16, 17 and 34 |
 | `work/key_may1863.tsv` | another book, used between Stanton and Seward in May 1863 |
+| `book13/` | eight telegrams to Boston, 1864, in the same book: coded texts, drafts, evidence, decoder, reading (issue #5342) |
 | `print_status.tsv`, `clear_telegrams.tsv` | where each telegram is printed, or its draft |
 | `reader2_book2.tsv`, `scripts/build_key.py` | the second reading of Book No. 2 and the script that builds the key file |
 | `test/` | both scores; `test/frozen/` holds the files as hashed and time-stamped before scoring. The scoring scripts take `work/` and a folder with the archive.org texts of the Official Records, which are not copied here |

@@ -8,7 +8,7 @@ Lundi. Ai été suivi hier soir par de T. [R]ien à craindre évidemment, que ga
 
 ## 7 April 1895
 
-Rouen, dimanche. Je pardonne ; mauvaise et égo[ï]ste. Disai[s] je que je suis las ? {2} lettres qui me poignardent. Tu dém[o]ralises quand ai besoin énergie. Étais assez ennuyé de ne pas te voir répo[n]dre franchement, clai[r]ement. Pardonne puisque n'as obéi que pour me faire plaisir. Je le sais [m]aintenant. J'ava[i]s tort alors. Viens seulement causer. Solution t'appartient. Te tuer ? Et ta chaîne ? Pas le droit. Soupçon injurieux, puisque toujours loyal, moi. Maître ou rien. {12.}
+Rouen, dimanche. Je pardonne ; mauvaise et égo[ï]ste. Disa[i]s je que je suis las ? {2} lettres qui me poignardent. Tu démoralises quand ai besoin énergie. Étais assez ennuyé de ne pas te voir répo[n]dre franchement, clai[r]ement. Pardonne puisque n'as obéi que pour me faire plaisir. Je le sais [m]aintenant. J'ava[i]s tort alors. Viens seulement causer. Solution t'appartient. Te tuer ? Et ta chaîne ? Pas le droit. Soupçon injurieux, puisque toujours loyal, moi. Maître ou rien. {12.}
 
 ## 29 August 1895
 

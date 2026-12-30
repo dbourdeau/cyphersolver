@@ -46,6 +46,21 @@ def _load_key():
     return confirmed, cuts
 
 
+def _lasry_overlay():
+    """Values of George Lasry (ww1ciphers, 30 Dec 2026) verified in lasry_verification.tsv, applied to their doc only."""
+    path = os.path.join(HERE, "lasry_verification.tsv")
+    out = {}
+    if not os.path.exists(path):
+        return out
+    rows = [l.split("\t") for l in _read("lasry_verification.tsv").split("\n") if l.strip() and not l.startswith("#")]
+    hdr = rows[0]
+    for r in rows[1:]:
+        d = dict(zip(hdr, r))
+        if d["verdict"] in ("key", "consistency"):
+            out.setdefault(d["doc"], {})[d["frame_unit"]] = d["his_value"]
+    return out
+
+
 def _sheet_segments():
     rows = [l.split("\t") for l in _read("sheet_keys.tsv").split("\n") if l.strip() and not l.startswith("#")]
     hdr = rows[0]
@@ -85,10 +100,12 @@ def _extract_units(doc, segs):
 
 
 def mechanical():
-    confirmed, cuts = _load_key()
+    base, cuts = _load_key()
+    overlay = _lasry_overlay()
     by_doc = _sheet_segments()
     out = []
     for doc in DOCS:
+        confirmed = dict(base, **overlay.get(doc, {}))
         units = _extract_units(doc, by_doc[doc])
         mech = []
         i = 0

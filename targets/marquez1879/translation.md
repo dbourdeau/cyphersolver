@@ -140,7 +140,7 @@ I lack infantry, if the detachments are not to be abandoned. I beg that [there c
 
 ## 11 September 1879: warnings that are true
 
-I beg my superiors to give attention to my warnings, which are true … [it is known] that people have come from Jalisco to join the [rebels]. This society is demoralised. I think it important to act against the bands and not to give them occasion to take heart. I beg you [to send] cartridges and the force I asked for. The pickets of the eighth, with useless horses, can hardly have [men] available.
+I beg my superiors to give attention to my warnings, which are true … [it is known] that people have come from Jalisco to join the rebels. This society is demoralised. I think it important to act against the bands and not to give them occasion to take heart. I beg you to send cartridges and the force I asked for. The pickets of the eighth, with useless horses, can hardly have [men] available.
 
 ## 12 September 1879, Reyes: the misery of the troops
 

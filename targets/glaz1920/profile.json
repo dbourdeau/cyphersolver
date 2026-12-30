@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "target": "glaz1920",
+  "title": "First Cavalry Army numerical cipher 'Głaz' (Catalogue 7068), 23 June 1920 · 1 radiogram (translated by Polish Cipher Bureau on 28 June 1920)",
+  "documents": [
+    {
+      "id": "7068",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, NDWP Oddział II, I.301.8.628, part 4, PDF pp. 91–92 (folios 389–390, Polish Field Station No. 6, kopja wtora, 27 June 1920); contemporary Polish Cipher Bureau translation on CAW-WBH I.301.8.639, part 4, PDF p. 81 (folio 447, SZYFR № 26352/II, deciphered 28 June 1920 by Rupniewski)",
+      "date": "23 June 1920 (relayed 27 June 1920)",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "First Cavalry Army Staff (Krapiwna) to Southwestern Front Staff",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate collection"
+        ],
+        "source": "https://web.archive.org/web/20200704155149id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_639_4.pdf#page=81",
+        "partial": false
+      },
+      "length": {
+        "tokens": 90,
+        "distinct": 87,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/7068/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://web.archive.org/web/20200703163504id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_4.pdf#page=91",
+        "notes": "Two-pass blind transcription from native paper scans of CAW-WBH I.301.8.628/4 pp. 91–92 (1934x2559 and 1908x2555 px, mean brightness 180.8 and 189.0) by kapral Jeszke's hand. Ninety numeric groups (89 five-figure and one four-figure group 2612) plus 18 clear body tokens match the operator's 108-word count."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "polyphonic"
+    ],
+    "summary": "10x10 Russian letter dinome table ('Głaz' № 51, 82 active cells across CAW-WBH I.301.8.631/2 p. 32 and I.301.8.631/5 p. 47) read as continuous two-digit pairs packed into five-figure transmission groups, with pairing resetting at clear-text breaks and cell 48 standing for three letters (ы, и, й) in this dispatch.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 82,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "notes": "Two Polish Cipher Bureau sheets record the solved Głaz table: CAW-WBH I.301.8.631/2 p. 32 (folio 132, 72 clear letters) and I.301.8.631/5 p. 47 (folio 447, 'Глаз [Wtóra] № 51, Odszyf. por. Kowalewski', 81 inked entries; combined 82 active cells including 61=ь from p. 32). Pairing runs continuously across five-figure groups and resets to phase 0 after each clear-text break; zero-padding fills incomplete final groups before clear text (20000 in Run 0, 10200 in Run 4). Both Bureau sheets ink ы in cell 48, whereas the First Cavalry Army encoder used cell 48 for ы, и, and й throughout Cat. 7068 (15 occurrences for и/й, 6 for ы; Bureau cells 69=и and 83=и do not appear in this message)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "The Polish Cipher Bureau deciphered and translated this entire dispatch into Polish on 28 June 1920: CAW-WBH I.301.8.639/4 p. 81 (folio 447, SZYFR № 26352/II, Deszyfrował: Rupniewski, signed Kowalewski, Szef Wydziału 2). The Bureau also recorded the solved Głaz key table on CAW-WBH I.301.8.631/2 p. 32 and I.301.8.631/5 p. 47 (por. Jan Kowalewski).",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Selected the archival target, required blind native-scan transcriptions, enforced strict counting without using the Polish translation to credit unread words, and directed the prior-art check.",
+    "tools": [
+      "Blind two-pass native-scan transcription of 628/4 pp. 91–92 and Bureau key sheets 631/2 p. 32 and 631/5 p. 47",
+      "Deterministic Bureau-table decoder, dual strict/merged word counter, 200-trial controls, and Russian 4-gram validator (replay.py, ru_validate.py)"
+    ],
+    "models": [
+      "Claude",
+      "Gemini"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-30"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.628/4 pp. 91–92 and both Polish Cipher Bureau Głaz key sheets (I.301.8.631/2 p. 32 and I.301.8.631/5 p. 47) in blind native-scan passes; corrected four earlier table-extraction slips (16=е, 54=ц, 90=ч/ѣ, 95=ь) and verified disputed figures 20000, 12238, 32025, 02548, and 25122 blind from the paper images.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "what": "Matched clear indicator 'glaz' on 628/4 p. 91 to the Polish Cipher Bureau's solved Głaz table (631/2 p. 32, 631/5 p. 47) and decoded the 90 numeric groups as continuous two-digit pairs resetting at clear-text breaks, keeping cell 48 explicitly marked as covering ы, и, and й.",
+      "result": "worked"
+    },
+    {
+      "kind": "literature search",
+      "what": "Searched 14,047 indexed CAW-WBH I.301.8 OCR pages using place names read from the cipher (Krapiwna, Emilczino, Seredy, Nowogród Wołyński); located the Polish Cipher Bureau's own 28 June 1920 translation on CAW-WBH I.301.8.639/4 p. 81 (folio 447, SZYFR № 26352/II, Rupniewski / Kowalewski) and transcribed it verbatim from the native scan.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "manual reconstruction"
+      ],
+      "what": "Verified exact alignment between the blind Russian decryption and 639/4 p. 81 without crediting any word known only from the Polish translation; ran 200 shuffled-pair and 200 random-key controls (both 0/200 under strict 48=ы and merged 48=и), whole-text Russian 4-gram validation (ru_validate.py: pass at -3.194, z=7.8 random keys / z=7.7 shuffled refit under c48=и; underdetermined at -3.755, z=7.1 / z=0.4 under strict c48=ы), and replay verification (16/35 = 45.7% exact, 24/35 = 68.6% with declared c48 polyphony, 0.0% unmarked).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read with known key",
+    "method_basis": "Applied the Polish Cipher Bureau's solved Głaz dinome table (CAW-WBH I.301.8.631/2 p. 32 and I.301.8.631/5 p. 47, por. Jan Kowalewski) to the blind transcription of CAW-WBH I.301.8.628/4 pp. 91–92; the Polish Cipher Bureau already deciphered and translated the full message on 28 June 1920 (CAW-WBH I.301.8.639/4 p. 81, Rupniewski).",
+    "key_evidence": "Polish Cipher Bureau solved key sheets CAW-WBH I.301.8.631/2 p. 32 and I.301.8.631/5 p. 47, independently confirmed by the Bureau's 28 June 1920 Polish translation on CAW-WBH I.301.8.639/4 p. 81 and by 0/200 shuffle and random-key controls.",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key"
+    ],
+    "fraction_read": 0.685714,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv and replay.py count 24/35 cipher words (68.57%, 11 holes) under merged encoder usage 48=ы/и/й and 16/35 cipher words (45.71%) under strict single-letter 48=ы (22/35 = 62.9% merged and 15/35 = 42.9% strict without the three blind scan re-reads 32025, 02548, 25122). Words known only from the Polish translation on 639/4 p. 81 are excluded.",
+    "verification": [
+      "matched control",
+      "contemporary decipherment",
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-30",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 221,
+      "types": 33,
+      "tokens_per_type": 6.7,
+      "score": -3.194,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.026,
+          "sd": 0.361,
+          "max": -5.198,
+          "z": 7.8,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.685,
+          "sd": 0.064,
+          "max": -3.612,
+          "z": 7.7,
+          "p": 0.1429
+        }
+      },
+      "power": -3.275,
+      "verdict": "pass",
+      "notes": "Russian 4-gram adapter to the Russian 4-gram validator passed across all 221 extracted Głaz pairs under single-value projection c48=и (majority of encoder 48=ы/и/й in 7068; score -3.194 vs best shuffled refit -3.612; negative --control run scored -3.721, underdetermined). Under strict c48=ы, ru_validate.py scores -3.755 (z=7.1 random keys, z=0.4 shuffled refit, underdetermined), while fixed-table 200-trial controls pass at z=+12.19 shuffled pairs and z=+5.69 random keys (both 0/200)."
+    },
+    "credits": [
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "prior solution",
+        "note": "Deciphered and translated the complete dispatch into Polish on 28 June 1920 (CAW-WBH I.301.8.639/4 p. 81, SZYFR № 26352/II, deciphered by ppor. Włodzimierz Rupniewski, signed por. Jan Kowalewski and por. Józef Serafin Stanslicki) and solved the Głaz key table (631/2 p. 32, 631/5 p. 47, por. Jan Kowalewski)."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Solved Głaz dinome table recorded in CAW-WBH I.301.8.631/2 p. 32 and I.301.8.631/5 p. 47."
+      },
+      {
+        "who": "caw-wbh",
+        "role": "transcription",
+        "note": "Polish Field Station No. 6 (Stacja Nr 6, kapral Jeszke) wireless reception of kopja wtora on 27 June 1920 (CAW-WBH I.301.8.628/4 pp. 91–92)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "transcription",
+        "note": "Blind scan transcription, replay pipeline, and packaging."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "7068", "reading_review": {"grade": "B", "by": "PR review of #5427 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The surviving part was read: the fights of the cavalry divisions near Novograd-Volynsk, clause by clause as in the Polish translation of 28 June 1920. 24 of 35 words exact when 48 counts as the three letters the sender used it for (16 if only as in the table)."},
+        "label": "7068 · CAW-WBH I.301.8.628/4 pp. 91–92 (folios 389–390) · 1920-06-23 (relayed 1920-06-27; Bureau read 1920-06-28)",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/7068/cipher.txt",
+        "decryption": "texts/7068/literal.txt",
+        "reading": "texts/7068/ru.txt",
+        "translation": "texts/7068/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Soviet First Cavalry Army operational report from Krapiwna (23 June 1920, 23:00) to the Southwestern Front Staff: Kazbek (4th Cavalry Division) fights around Yemilchyne–Seredy, Zwezda (11th Cavalry Division) attacks Novohrad-Volynskyi from the northeast, and Almaz (6th Cavalry Division) briefly took Novohrad-Volynskyi before withdrawing northeast under heavy artillery fire; already translated in full by the Polish Cipher Bureau on 28 June 1920 (CAW I.301.8.639/4 p. 81).",
+        "cipher_words": 35,
+        "holes": 11,
+        "read_share": 0.685714,
+        "note": "Already deciphered and translated into Polish on 28 June 1920 (CAW-WBH I.301.8.639/4 p. 81, folio 447, Rupniewski / Kowalewski). Surviving intercept (108 wyr. of 190 groups) yields 24/35 words (68.6%, 11 holes) under merged encoder usage 48=ы/и/й and 16/35 words (45.7%) under strict single-letter 48=ы. Words supplied only by 639/4 p. 81 (including 'w rejonie', 'z półn.wschodu', 'nieprzyjaciela', and ~45 unreceived tail words) are excluded from the count."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Cell 48 three-letter ambiguity (ы, и, й)",
+        "blocker": "no-key-material",
+        "detail": "Both Polish Cipher Bureau sheets (631/2 p. 32 and 631/5 p. 47) ink ы in cell 48, whereas the Soviet First Cavalry Army encoder wrote cell 48 for ы, и, and й throughout Cat. 7068 (8 words depend on 48=и/й: 24/35 merged vs 16/35 strict 48=ы)."
+      },
+      {
+        "item": "Transmission corruptions and unshown 1-digit drop in 34427 on 628/4 pp. 91–92",
+        "blocker": "illegible",
+        "detail": "Single-copy intercept from Polish Field Station No. 6 carries 4-digit truncated group 2612, corrupt 6-letter stretch маыпгл ([…]), isolated single-cell errors (крабывна, [ь]длт, серелы, ноноградволынск, оаввост, верео, сыльнагщ), abbreviation прка, and an unshown 1-digit drop ('3') inside 34427 before truncated безпрестанн[…]."
+      },
+      {
+        "item": "Missing tail of the 190-group dispatch (~45 words beyond 108 wyr.)",
+        "blocker": "needs-physical-access",
+        "detail": "Station No. 6's kopja wtora stops at 108 words mid-word in безпрестанн[…]; the remainder of the dispatch (enemy counterattacks, captured trenches/machine guns/prisoners, Diana concentration at Broniki–Gilsk, Army Staff arrival at Krapiwna) survives only in Polish translation on CAW-WBH I.301.8.639/4 p. 81."
+      }
+    ]
+  }
+}

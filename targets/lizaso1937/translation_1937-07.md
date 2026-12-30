@@ -2,10 +2,12 @@
 
 Marks: plain = given by the key (dictionary entry counted on the page, sheet 685, the letter and number tables, or a value that passed a frozen test); word* = value rests on context; [?] = one group not read; [NN] = unread entry NN of the numbered list of names; [word] = supplied or corrected by us, never counted; CAPITALS = spelled in the letter tables or sent in clear.
 
+° = name from the printed list of the time (AHE legajo 271-03, images 281-282), filled in on 30 December 2026 where a number in [ ] stood before; see vandergalien_2026-12/. The notes after a telegram are older and may still call that number unread. Values with * for list names and for the second letter alphabet are confirmed by the same sheets.
+
 ## T173 · 1937-07-01 · from [14] Gamboa* (signature) · to Presidente (tested list value); passed by telephone to Bayonne
 <!-- handwritten sheet, ink, "- D -" at the head, groups joined by hyphens; "1 Julio 1937 Telo Baiona" and initial -->
 
-President. The seizure of the Basque fleet under our administration was decreed on the twenty-eighth, as a result of telephone conversations held [with] [29]. We confirm* the radiogram to this effect sent to Industria*, Hacienda*. We take the opportunity to declare ourselves more unconditionally than ever [yours]. Gamboa* leaves Valencia* today for London. Gamboa*
+President. The seizure of the Basque fleet under our administration was decreed on the twenty-eighth, as a result of telephone conversations held [with] Minister Irujo°. We confirm* the radiogram to this effect sent to Industria*, Hacienda*. We take the opportunity to declare ourselves more unconditionally than ever [yours]. Gamboa* leaves Valencia* today for London. Gamboa*
 
 <!-- notes: 13829 is list [29], unread. Incautarse + Acción = incautación; Incondicional + Mentado = incondicionalmente; Radio + Grama = radiograma. "Gamboa sale hoy Valencia Londres" and the signature Gamboa as sent. -->
 
@@ -26,14 +28,14 @@ Marina Civil*. We suspect that the ship Tomo has sailed for Bilbao. We inform yo
 ## T176 · 1937-07-06 · from [24] Lizaso* (signature) · to Presidente (tested list value), addressed as tú; passed by telephone to Bayonne
 <!-- handwritten sheet, pencil, groups joined by hyphens, two pages; "6 Julio 1937 Dado por telefono a Baiona" and initial -->
 
-President. The meeting of the Non-Intervention Committee that was to be held today is postponed, it is said until Friday. France's* attitude seems to remain firm. The British papers, lacking official news of the chancelleries' plans, publish disconcerting news beforehand, foretelling the intentions and future attitudes the nations' representatives will adopt at the next meeting. Having spoken to the Embassy, [?] the situation today differs little from that created after last Friday's meeting. It adds that the dominant note is the growing discontent in the rebel camp over Italy's policy, an ever greater interference, which makes the rebels' relations with England difficult. I received today a cable from [29]; he promises me the immediate dispatch of credits for more ships. Signing of new contracts awaits only their receipt. The papers publish that the port of Santander* is blockaded and that orders were given to British ships by warships of the same nation on the dangers of entering entering the port. I point out to you that it would be well to know at every moment the difficulties at the port of Santander* for the entry of food ships and the departure of ships with evacuees, for my* dealings here with the Embassy and members of Parliament I need to be informed in detail. Without an answer from you on various matters, and especially the continuation of the publishing contract, today in my judgment more necessary than ever. I await your guidance on this matter. Lizaso*
+President. The meeting of the Non-Intervention Committee that was to be held today is postponed, it is said until Friday. France's* attitude seems to remain firm. The British papers, lacking official news of the chancelleries' plans, publish disconcerting news beforehand, foretelling the intentions and future attitudes the nations' representatives will adopt at the next meeting. Having spoken to the Embassy, [?] the situation today differs little from that created after last Friday's meeting. It adds that the dominant note is the growing discontent in the rebel camp over Italy's policy, an ever greater interference, which makes the rebels' relations with England difficult. I received today a cable from Minister Irujo°; he promises me the immediate dispatch of credits for more ships. Signing of new contracts awaits only their receipt. The papers publish that the port of Santander* is blockaded and that orders were given to British ships by warships of the same nation on the dangers of entering entering the port. I point out to you that it would be well to know at every moment the difficulties at the port of Santander* for the entry of food ships and the departure of ships with evacuees, for my* dealings here with the Embassy and members of Parliament I need to be informed in detail. Without an answer from you on various matters, and especially the continuation of the publishing contract, today in my judgment more necessary than ever. I await your guidance on this matter. Lizaso*
 
 <!-- notes: The group copied 88820 is rewritten on the sheet (image 225R, line 7): a 5 and a 3 over the first two figures, giving 53820 Desconcertar (checked on the image by two agents); 79025 (with the él marker) open; 13829 is list [29], unread. Seq 187 _6714 (first figure lost in a punch hole, plural marker before it) read as 76714 Mi, mis (row in overrides_helper, class context). «DEBIA» spelled out (debía); Dominación + Ante + «ES» = dominante es; Descontentadizo for descontento; Proyección for proyectos, Canciller for cancillerías; Diputación for diputados; Necesario with yo = necesito; Único/Especial + Mentado = únicamente/especialmente. "Entrada Entrada" as sent. The last group of line 7 (225R) is rewritten over other figures (first figure 5 over 6 or 8, second 3 or 8); last figure of 84701 rewritten. -->
 
 ## T177 · 1937-07-06 · from [Marina Civil] Euzkadi (signature; see notes) · to "[14] Gamboa*"; passed to Bayonne
 <!-- handwritten sheet, pencil, groups joined by hyphens, dashes above and below; 6/7/1937 "Baiona" and initial -->
 
-Gamboa*. Telegraph what kind of cargo the steamers Latimer and Bravvd [?] will carry from [50] and [71] respectively, so as to decide to which port they should be directed for unloading. On no account accept charters for Bayonne* or Boucau, to whose [?] our steamers must not be sent under any circumstances. [Marina Civil] Euzkadi
+Gamboa*. Telegraph what kind of cargo the steamers Latimer and Bravvd [?] will carry from Antwerp° and Rotterdam° respectively, so as to decide to which port they should be directed for unloading. On no account accept charters for Bayonne* or Boucau, to whose [?] our steamers must not be sent under any circumstances. [Marina Civil] Euzkadi
 
 <!-- notes: 2__68 (second and third figures lost in a punch hole and a smudge) and 804701 (six figures as written) open. 15950 is list [50] and 18071 list [71], unread (Amberes and Rotterdam have been suggested for these numbers; not proved). 13528 is not a well-formed list number (NN should be 26 for MM 35); 13526 Marina Civil is one figure off and fits the signature: [Marina Civil] is ours, not counted. Aceptación carries the ellos imperative twice. «BRAVVD» as spelled (VV for W). Respectivo + Mentado = respectivamente; Concepción for concepto. Third figure of 45608 rewritten. -->
 
@@ -65,10 +67,10 @@ President. I regret not having received the data I asked for urgently by radiogr
 
 <!-- notes: Gordiflón + «NIA» read as Gordonia (the clerk's building). 97801 is Xilografía by the key; 97802 Y is the next entry: [y] is ours, not counted. Rebelarse read as rebeldes, Mercachifle as mercantes, Limitación as límite, Destrucción as destructores, Auxiliador as auxilio, Garante (plural participle) as garantizadas, Sitiar as situación; Único/Absoluto/Urgencia + Mentado = únicamente/absolutamente/urgentemente. "Otros todos útiles" (Útil with ellos, preterite 2) as sent. 68515 heavily rewritten (last figure 5 over 3?); 85904 and 61909 written below struck-out figures (struck groups left out); second figures of 50816, 76420, 54015 partly cut by punch holes (read). -->
 
-## T182 · undated (between 1937-07-07 and 1937-07-09, by file order) · from [07] (signature, unread list number) · to [14] Gamboa* ("Para Marin Gamboa" in clear below)
+## T182 · undated (between 1937-07-07 and 1937-07-09, by file order) · from Trade and Supply° (signature) · to [14] Gamboa* ("Para Marin Gamboa" in clear below)
 <!-- handwritten sheet, soft pencil, another hand; under the groups a pencil doodle and "Para Marin Gamboa - ALICE MARIE"; no date; a pencil line under the first line and through its last two groups -->
 
-Gamboa*. Alicemarie has finished unloading. Visit the owner, get him to order the captain to agree to carry evacuees, agreeing the terms of service. [07]
+Gamboa*. Alicemarie has finished unloading. Visit the owner, get him to order the captain to agree to carry evacuees, agreeing the terms of service. Trade and Supply°
 
 <!-- notes: 11607 is list [07], unread. ALICEMARIE spelled (the Alice Marie of T144). "Marin" in the clear note may be Marina [Civil]. Convenio (gerund) read as conviniendo. The two groups under the pencil line (24976 24701, part of ALICEMARIE) are read. -->
 
@@ -96,7 +98,7 @@ Hacienda*. For Torre. I am back from Valencia* after obtaining what you wished; 
 ## T186 · 1937-07-08 · from [14] Gamboa* (signature) · to Presidente (tested list value)
 <!-- handwritten sheet, ink, second message on the page (after the ruled line at line 7), groups joined by hyphens; 8/7/1937 "Dado Baiona telo" and initial -->
 
-President. The accumulation of ships through the requisition requires more assistants in this office. I beg you earnestly, as he has my absolute confidence* and knows English well, to send me here my nephew Luis Enderica of [?] Military, and the brother of [02], José, at Hacienda*. I make the request also because he is the only son of my only sister. Gamboa*
+President. The accumulation of ships through the requisition requires more assistants in this office. I beg you earnestly, as he has my absolute confidence* and knows English well, to send me here my nephew Luis Enderica of [?] Military, and the brother of Kepa Albizu°, José, at Hacienda*. I make the request also because he is the only son of my only sister. Gamboa*
 
 <!-- notes: 89214 open (page missing; see T184) and 11102 list [02], unread. Hermana is the headword for hermano/hermana: "hermana" is kept in Spanish; in English "brother" follows José (JO cell + SE). [02] may be Albizu (José Albizu, T184-T185; [02] signs T171 with "Recuerdo para hermana"): not proved. Encarecer (participle) + Mentado = encarecidamente; Asistencia (plural) for asistentes. One struck group in line 10 (88607 + two strokes) left out; 68031 so written (read). -->
 
@@ -156,10 +158,10 @@ President. Received the radiogram from Marina Civil* with data on the defence of
 
 <!-- notes: The struck passages (19 groups, 75415 to 84723 and 35919 to 92308, and 71204) are left out as the sender struck them. Seq 81 78_09 (third figure lost in a punch hole, a tail as of 7 or 9) read as 78709 Nuevo (row in overrides_helper, class context). «SEA» spelled out; Encarecer (participle) + Mentado = encarecidamente; Pequeñez for pequeñas. Third figure of 68531 partly cut; first figure of 68521 rewritten. -->
 
-## T195 · undated (between 1937-07-11 and 1937-07-13, by file order) · from [14] Gamboa* (signature); a postscript signed [87] · to [26] Marina Civil*
+## T195 · undated (between 1937-07-11 and 1937-07-13, by file order) · from [14] Gamboa* (signature); a postscript signed Ángel de Gondra° · to [26] Marina Civil*
 <!-- handwritten sheet, ink, second message on 242L (after the ruled line) continued on 242R, groups joined by hyphens; no date -->
 
-Marina Civil*. The owner of the Kelvyn tells us that his ship tried three times yesterday to enter Santander* and was prevented by a rebel cruiser. In order to support the opposition's campaign with data, so as to get British ships to enter, it is indispensable that you tell us the truth about the situation of the port, showing us the limit of the waters protected by us. To make the work of the said opposition members of Parliament easier it would be most advisable that our warships, the loyal air force and the batteries should succeed in driving off the enemy cruisers, so as to follow the same political course that prevailed when Bilbao was blockaded. Gamboa*. The [signatory], personally opposed, sends me this telegram, having [already] received the necessary data this morning, but [02] insists and so I do it. Agur*, friends. [87]
+Marina Civil*. The owner of the Kelvyn tells us that his ship tried three times yesterday to enter Santander* and was prevented by a rebel cruiser. In order to support the opposition's campaign with data, so as to get British ships to enter, it is indispensable that you tell us the truth about the situation of the port, showing us the limit of the waters protected by us. To make the work of the said opposition members of Parliament easier it would be most advisable that our warships, the loyal air force and the batteries should succeed in driving off the enemy cruisers, so as to follow the same political course that prevailed when Bilbao was blockaded. Gamboa*. The [signatory], personally opposed, sends me this telegram, having [already] received the necessary data this morning, but Kepa Albizu° insists and so I do it. Agur*, friends. Ángel de Gondra°
 
 <!-- notes: KE is a cell of the key strip (Kelvyn; Kellvyn in T166). Conveniente + Istmo = convenientísimo (Istmo for -ísimo, as in T159, T178); Avío + Acción = aviación; Objeción for objeto; Rebelarse for rebelde; Derrota (a ship's course) read as it stands. Postscript: 64119 is Finado by the key; 64129 Firma is one figure off: [firmante] is ours, not counted. 97804 is Yacer by the key; 97803 Ya is the previous entry: [ya] is ours, not counted. Seq 146 25_76 (third figure lost in a punch hole, tail as of 9 or 7) read as 25976 «UR», giving AG+UR = Agur (row in overrides_helper, class context). 11102 is list [02] and 19687 list [87], unread. The postscript's syntax ("me envío") is as sent; the sense seems to be that the signatory was against sending it. -->
 
@@ -184,10 +186,10 @@ Marina Civil* and Gobernación, Santander*. British circles tell us that if Sant
 
 <!-- notes: No signature before the double rule. Circulación (plural) read as círculos; Aseguración with ellos = aseguran; Decidir/Oficial + Mentado = decididamente/oficialmente; Avío + Acción = aviación; Consideración (gerund) + Oficial Mentado = considerándose oficialmente. -->
 
-## T199 · 1937-07-13 · from [87] (signature, unread list number) · to [14] Gamboa* (?) and "amigo Salazar"
+## T199 · 1937-07-13 · from Ángel de Gondra° (signature) · to [14] Gamboa* (?) and "amigo Salazar"
 <!-- handwritten sheet, ink, last message on 244L (after the double rule), groups joined by hyphens; "13 Julio 1937" and initial; one struck group in line 5 -->
 
-Gamboa*, friend Salazar: it is indispensable that you send urgently the changes to the code according to the study we made, for Lili made them very badly. How are you, friends? [87]
+Gamboa*, friend Salazar: it is indispensable that you send urgently the changes to the code according to the study we made, for Lili made them very badly. How are you, friends? Ángel de Gondra°
 
 <!-- notes: Seq 1 1__14 (second and third figures lost in a punch hole, traces as of 2 and 3) read as 12314, list [14] Gamboa (row in overrides_helper, class context). Sala + Zar = Salazar; Clavel for clave (see T172); Estudiante for estudio; Urgencia + Mentado = urgentemente; «LILI» spelled. 19687 is list [87], unread (it also signs the postscript of T195). Struck group left out. -->
 
@@ -201,21 +203,21 @@ Gamboa*. Alicemaria, Backborth waiting for the owner's orders to be able to emba
 ## T201 · 1937-07-14 · from [14] Gamboa* (signature) · to [26] Marina Civil*
 <!-- handwritten sheet, ink, first of two messages separated by a ruled line, groups joined by hyphens; "14 Julio 1937" and initial -->
 
-Marina Civil*. We have released for the voyage to Santander* [53] the ship Backvorth; if we had received the money from Valencia* we would have chartered it for the evacuation. Gamboa*
+Marina Civil*. We have released for the voyage to Santander* Barcelona° the ship Backvorth; if we had received the money from Valencia* we would have chartered it for the evacuation. Gamboa*
 
 <!-- notes: 16253 is list [53], unread. «HUBIERAMOS» spelled out twice; Dinerada for dinero. Ceder with the nosotros imperfect marker as sent. Third figure of 24149 heavily rewritten 1. -->
 
-## T202 · 1937-07-14 · from [11] (signature, unread list number) · to Presidente (tested list value), [26] Marina Civil*
+## T202 · 1937-07-14 · from the Euzkadi delegation in London° (signature) · to Presidente (tested list value), [26] Marina Civil*
 <!-- handwritten sheet, ink, second message (headed D) after a ruled line, groups joined by hyphens; "14 Julio 1937" and initial -->
 
-President, Marina Civil*. Telegraph urgently every detail of the incident of the ship Molton before noon tomorrow, so as to give them to the opposition members. [11]
+President, Marina Civil*. Telegraph urgently every detail of the incident of the ship Molton before noon tomorrow, so as to give them to the opposition members. the Euzkadi delegation in London°
 
 <!-- notes: 12011 is list [11], unread. Urgencia + Mentado = urgentemente; Diputación for diputados. One struck group left out. -->
 
 ## T203 · 1937-07-15 · from [14] Gamboa* (signature) · to Presidente (tested list value), [26] Marina Civil*
 <!-- handwritten sheet, ink, lying on another sheet, groups joined by hyphens, two pages; "15 de Julio 1937" and initial on page 2 -->
 
-President, Marina Civil*. If you do not put an end to the Cervera's activities in Santander* waters, we shall find that* the ports of Santander* [59] are blockaded. All the ships chartered at very high rates cannot fulfil their charter contracts. There is a ship that has been trying for ten days to enter Santander* without managing it, the Cervera preventing it. Having made this known, the forces Santander* counts on for the defence of the port consider it incomprehensible that our ships do not put the Almirante Cervera out of action. Gamboa*
+President, Marina Civil*. If you do not put an end to the Cervera's activities in Santander* waters, we shall find that* the ports of Santander* Gijón° are blockaded. All the ships chartered at very high rates cannot fulfil their charter contracts. There is a ship that has been trying for ten days to enter Santander* without managing it, the Cervera preventing it. Having made this known, the forces Santander* counts on for the defence of the port consider it incomprehensible that our ships do not put the Almirante Cervera out of action. Gamboa*
 
 <!-- notes: Seq 21 8__01 (second and third figures in a punch hole; tops as of 4 and 9) read as 84901 Que (row in overrides_helper, class context). 16859 is list [59], unread. Activar (plural) read as actividades; Elevación + Istmo = elevadísimos (Istmo for -ísim-); Querencia (gerund) = queriendo; Contante with ellos read as cuentan; Almirantazgo + «CERVERA» = Almirante Cervera (the clerk's word). "No pueden cumplido" as sent. Two struck groups left out. -->
 
@@ -233,10 +235,10 @@ President. The proposal presented by England to the powers to reach agreement on
 
 <!-- notes: 67527 open (no such entry on page 675 in our index). Urgencia read as urgentemente in sense; Certero for certera. -->
 
-## T206 · 1937-07-16 · from [11] Lizaso* (signature: unread list number followed by Lizaso) · to Presidente (tested list value)
+## T206 · 1937-07-16 · from the Euzkadi delegation in London° Lizaso* (signature: unread list number followed by Lizaso) · to Presidente (tested list value)
 <!-- handwritten sheet, ink, heading in clear "Primero arreglo anterior no 12011 - 12213", groups joined by hyphens; "16 Julio 1937" and initial -->
 
-President. The Ambassador's impression is that nobody has wanted to take the responsibility of rejecting the proposal today, but difficulties will arise in the examination by the subcommittee. On the matter of the loan to the rebels, nothing new to report. I shall go on* informing [you]. [11] Lizaso*
+President. The Ambassador's impression is that nobody has wanted to take the responsibility of rejecting the proposal today, but difficulties will arise in the examination by the subcommittee. On the matter of the loan to the rebels, nothing new to report. I shall go on* informing [you]. the Euzkadi delegation in London° Lizaso*
 
 <!-- notes: The clear heading "Primero arreglo anterior no 12011 - 12213" names list numbers [11] and [13] (13 = Embajador) in clear; it is not part of the coded text. Seq 42 89_25 (third figure lost in a punch hole) read as 89425 Seguimiento with the yo future = seguiré (row in overrides_helper, class context; compare T207). 12011 is list [11], unread. Responder + «ILIDAD» = responsabilidad; Facción (plural) = facciosos; Comunicación for comunicar. -->
 
@@ -299,6 +301,6 @@ For Gamboa*. I need you to tell me most urgently whether you have [made] new tim
 ## T230 · 1937-07-17 · from SANTANDER (in clear); signed [26] Marina Civil* · to EUZKADI LONDON; inside [14] Gamboa*
 <!-- Cable and Wireless form; GX S 4 Santander, 39 words; handed in 17 Jul 1937, 24:00; ETAT W; stamp Whitehall 3696, 18 Jul 1937; received 9/45 a (?) -->
 
-Gamboa*. Answering your telegram of today, we state that you may [order] the chartered ships to enter Avilés or [59], and they should draw less than fourteen feet. Also Ribadesella. Marina Civil*
+Gamboa*. Answering your telegram of today, we state that you may [order] the chartered ships to enter Avilés or Gijón°, and they should draw less than fourteen feet. Also Ribadesella. Marina Civil*
 
 <!-- notes: 79509 is Oquedad by the key; 79519 Orden is one figure off: [ordenar] is ours, not counted. 16859 is list [59], unread (also in T203; a port near Santander). Riba + De + Sellar = Ribadesella (the clerk's building); «AVILES» spelled; Contrata with gerund and participle markers read as contratados. -->

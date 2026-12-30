@@ -1,0 +1,5 @@
+# 5661 · English (merged reading of 30 Dec 2026, reading_5661_lasry.md)
+
+Words in [ ] rest on letters that the key does not give on our groups (George Lasry's corrections or restorations); they are counted as not read.
+
+From reports I have from the Citizen Governor and Military Commander of the State of Chiapas, I know that Estrada Cabrera has brought disorder among the revolutionaries of that republic, sending as agent the so-called Villista general [Carlos Pineiro], who is inciting those forces to attack the town of Tapachula [together] with forces of the [Guatemalan] government, [which for the past] three [days] have taken a [hostile attitude] along the Suchiate, [where] they are deployed, [murdering] several peaceful citizens as they approached the river, and who have [been picked up] and taken by the [said] forces to the other side. There is [alarm] at the recent organization of a [group], Villista or [Felicista], in [Czaqerepeque]; the situation on the border is difficult. I greet you affectionately. The General in Chief, S. Alvarado.

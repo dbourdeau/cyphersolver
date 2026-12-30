@@ -134,3 +134,17 @@ The other 79 letters are clear on the TIFF, agree with the ww1ciphers transcript
 - `key_search.py`: the key ranking and the consecutive-pair test, on a harvested dictionary.
 - `reading.tsv`, `decryption.txt`, `reading.md`, `translation.md`: the reading.
 - `img/` (git-ignored): frames 40-42 and thumbnails of frames 2-3, 34-39, 43-46 of roll 1126.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 242, T1022, roll 1126, frame 0041, April 12, 1913: https://www.ww1ciphers.com/m/8354 (Groups read: ww1ciphers 8, Cyphersolver 4 of 8, total 8). Credit asked: Modern decryption by Daniel Bourdeau (key 720 and four groups, Cyphersolver, 13 December 2026) and George Lasry (the other four groups, December 2026)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His four values for the open groups fit our brackets but none stands in a second telegram of ours or a clear copy, so
+none is counted (`lasry_verification.tsv`, `lasry_verification.md`; ours before / his claim / verified: 4 / 8 / 0;
+fraction_read stays 0.5). A harvest of his VB message pages found 28355 = *1* in 17 other messages there; it is not
+counted, because his robots.txt asks AI agents not to use the site (`ai-input=no`), seen only after the harvest.
+Accepted by the maintainer, it would give 5 of 8.

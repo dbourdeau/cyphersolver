@@ -1,0 +1,256 @@
+{
+ "schema_version": 1,
+ "target": "lavradio1829santarem",
+ "title": "The Marquês de Lavradio to the Visconde de Santarém, Rome, 21 February and 27 May 1829 (not in the catalogue): two letters partly in numbers, decoded, not read",
+ "documents": [
+  {
+   "id": "lavradio21feb1829",
+   "read": "not read",
+   "shelfmark": "Arquivo do Ministério dos Negócios Estrangeiros, Lisbon (as the edition says; original not seen); Correspondência do 2.º Visconde de Santarém, ed. Rocha Martins, vol. II (1918), pp. 201-202",
+   "date": "21 February 1829",
+   "year": 1829,
+   "country": "Portugal",
+   "route": "Marquês de Lavradio to the Visconde de Santarém",
+   "language": "Portuguese",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 95,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/correspondenciac02sant/page/201/mode/1up",
+    "notes": "Two copies made apart by Claude agents from the page images: 598 numbers of 598 the same over both letters (600 signs with two single letters). No person has checked them."
+   },
+   "places": {
+    "from": "Rome",
+    "to": "Lisbon"
+   }
+  },
+  {
+   "id": "lavradio27may1829",
+   "read": "not read",
+   "shelfmark": "Arquivo do Ministério dos Negócios Estrangeiros, Lisbon (as the edition says; original not seen); Correspondência do 2.º Visconde de Santarém, ed. Rocha Martins, vol. II (1918), pp. 410-412",
+   "date": "27 May 1829",
+   "year": 1829,
+   "country": "Portugal",
+   "route": "Marquês de Lavradio to the Visconde de Santarém",
+   "language": "Portuguese",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 505,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/correspondenciac02sant/page/410/mode/1up",
+    "notes": "Two copies made apart by Claude agents from the page images: 598 numbers of 598 the same over both letters (600 signs with two single letters). No person has checked them."
+   },
+   "places": {
+    "from": "Rome",
+    "to": "Lisbon"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number for one letter, 1 to 25.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "partial",
+  "distinct_symbols": 23,
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "mixed"
+  },
+  "sibling_key": "The same key serves the letter of 18 October 1830 (targets/lavradio1830santarem)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "This repository, 23 December 2026: key and extracts of a reading made from scanned text (research/hunt_2026-12-23/print_runs2/held.json). No other decipherment found; DECODE not searched."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout directed the work. Claude agents made the copies, the measurement and the two readers' sheets. No person has checked the copies or the reading.",
+  "tools": [
+   "Python (replay.py)",
+   "Python (verification/scripts/mesure.py)"
+  ],
+  "models": [
+   "Anthropic Claude Opus (copies, measurement, two readers)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "solver",
+   "technique": [
+    "other"
+   ],
+   "what": "This repository's hunt found the key from the scanned text of these two letters (582 figures) and gave extracts of a reading. Its record does not name the technique; not redone here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "The letters of 21 February and 27 May 1829 copied twice, apart, from the page images of vol. II: 598 numbers of 598 the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Share of the 600 signs covered by Portuguese words of the same volume, criterion hashed before the decoding: 0.798 for a threshold of 0.85; best of 200 shuffled keys 0.082. Threshold not reached. Not an independent validation: the key was found from these same letters.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Vol. II p. 286 (Santarém to Lavradio, 24 March 1829) prints number and letter together, '7 a, 4 g, 8 r, 7 a, 10 d, 7 a vel' (agradavel): four values of the key confirmed (a, g, r, d).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Two readers (Claude agents) worked apart; the more cautious class was kept: 95 of 126 cipher words sure by the key alone, 15 probable, 12 restored, 4 holes.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The key had been found by this repository on 23 December 2026 from these same two letters; it is applied unchanged. The letters are decoded, not read.",
+  "key_evidence": "Outside the two letters: vol. II p. 286 prints number and letter together, '7 a, 4 g, 8 r, 7 a, 10 d, 7 a vel' (agradavel), which confirms four values (a, g, r, d); the letter of 18 October 1830 gives AUSTRIA with the same key (targets/lavradio1830santarem).",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "fail",
+   "notes": "Contributor's own criterion, hashed locally before the decoding, not docs/_validate.py. Share of 600 signs covered by Portuguese words of the volume: 0.798 for a threshold of 0.85, not reached; best of 200 shuffled keys 0.082 (gap condition met). The key was found from these same letters, so this is not an independent validation."
+  },
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "fraction_read": 0.754,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv: 95 of 126 cipher words sure by key.tsv alone (11 of 16; 84 of 110); probable, restored and open words are holes.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "Key found from these two letters.",
+    "source": "research/hunt_2026-12-23/print_runs2/held.json"
+   },
+   {
+    "who": "bourdeau",
+    "role": "prior solution",
+    "date": "2026-12-23",
+    "note": "Earlier reading from scanned text, published in extracts.",
+    "source": "research/hunt_2026-12-23/print_runs2/held.json"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "With Claude agents: two copies from the page images, the measurement, two readers' sheets and the passage of p. 286."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "31 of 126 cipher words not sure",
+    "blocker": "needs-physical-access",
+    "detail": "15 probable, 12 restored, 4 holes; many look like misprints of the edition of 1918, which only the manuscript can settle."
+   },
+   {
+    "item": "16 has no value in the key",
+    "blocker": "no-key-material",
+    "detail": "x would suit two places (w010 of February, w020 of May); not added."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "lavradio21feb1829",
+    "label": "The Marquês de Lavradio, Rome, to the Visconde de Santarém, 21 February 1829 (vol. II pp. 201-202)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "decoded, not read",
+    "cipher_words": 16,
+    "holes": 5,
+    "read_share": 0.688,
+    "cipher_markup": "⟦⟧",
+    "summary": "Lavradio answers despatch No. 3 on the Portuguese in Rome, says that a step (probably an oath) would upset negotiations well begun, and still hopes for an audience of Monsignor Polidori.",
+    "note": "11 of 16 cipher words sure by the key alone; the others are probable, restored or open, and count as holes. The preset measurement was not reached (0.798, threshold 0.85). The key comes from these same letters. The class and state are our proposal, for the maintainers to set."
+   },
+   {
+    "doc": "lavradio27may1829",
+    "label": "The Marquês de Lavradio, Rome, to the Visconde de Santarém, 27 May 1829 (vol. II pp. 410-412)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "decoded, not read",
+    "cipher_words": 110,
+    "holes": 26,
+    "read_share": 0.764,
+    "cipher_markup": "⟦⟧",
+    "summary": "After an audience of the Pope Lavradio has written to the Secretary of State. He reports that recognition by the powers is expected soon, fears of an abdication in Sardinia, two parties there (Carignan and Modena), and what the minister of Turin said.",
+    "note": "84 of 110 cipher words sure by the key alone; the others are probable, restored or open, and count as holes. The preset measurement was not reached (0.798, threshold 0.85). The key comes from these same letters. The class and state are our proposal, for the maintainers to set."
+   }
+  ]
+ }
+}
