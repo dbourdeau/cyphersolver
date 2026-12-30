@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "target": "balasan1833",
+  "title": "Physician Balasan's medical handbook and colophon cipher, 1833 (Matenadaran MSS 3441 & 3609)",
+  "documents": [
+    {
+      "id": "ms3441_3609",
+      "read": "read",
+      "shelfmark": "Mesrop Mashtots Institute of Ancient Manuscripts (Matenadaran, Yerevan), MS 3441 f. 19a and MS 3609 ff. 28a, 49a-51a (key sheet on f. 49b)",
+      "date": "1833",
+      "year": 1833,
+      "country": "Armenia / Russian Empire (copied by Physician Balasan)",
+      "route": "Medical handbook (Bzhshkaran) recipes, diagnostic cycle, and book-acquisition colophon",
+      "language": "Armenian",
+      "pages": 6,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "margin"
+        ],
+        "source": "Plain Armenian marginal entry numerals {Ա} through {ԺԲ} inside marginal boxes and plain Armenian full stops {:} (21 clear tokens total, excluded from cipher counts); contemporary 39-sign dual key sheet on MS 3609 f. 49b.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 1165,
+        "distinct": 38,
+        "unit": "letters",
+        "measured": true,
+        "file": "cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Native manuscript photograph plates in T. Manukyan & K. Harutyunyan, 'Erku norahayt tsatskagir', Banber Matenadarani 25 (2018), pp. 220-226 (https://arar.sci.am/dlibra/publication/397756/edition/368037); not committed",
+        "corrections": 5,
+        "image_quality": "good",
+        "notes": "Transcribed glyph-by-glyph into neutral sign IDs b01-b39 directly from the 19 native embedded plates (key sheet 1161x236 px; passage plates 351x165 to 732x397 px), then verified by a blind paleographic second check on the raw plates without consulting the printed reading (which fixed 5 ink-level errors: P07.L5 separate word օր, absent overbars on P03.L2 word 4 and P14.L1, and two-bar overbar placement on P09.L4 and P16.L3). All 1,165 cipher signs (264 whole cipher words after joining 9 line-wraps) decode cleanly with zero unknown glyphs; 21 plain Armenian marginal numerals and stops in {...} are excluded."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "symbol_kind": "symbols",
+    "distinct_symbols": 39,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "doubled_letters": "kept",
+    "sibling_key": "none",
+    "summary": "Custom 39-sign Armenian monoalphabetic cipher (Ա..Ֆ, including enciphered և) preserved with a contemporary 13-triad dual key sheet on MS 3609 f. 49b that simultaneously gives superlinear rod-and-dot (syunaketagir) equivalents above every glyph; words carry continuous underlines in most passages, overbars on abbreviations and cipher numerals, and Armenian liturgical musical neumes (khazer) above and below the cipher letters in Passages 11, 12, 13, and 15."
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "human_role": "No person has compared the transcriptions or readings against the manuscript plates; Andrew Beling directed the Armenian manuscript campaign and AI agents performed the visual transcription, blind second check, key-sheet and statistical verification, mechanical replay, and English translation.",
+    "tools": [
+      "build_corpus.py",
+      "decode.py",
+      "derive_key.py",
+      "control.py",
+      "docs/_replay.py"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29",
+    "models": [
+      "AI agents"
+    ],
+    "sessions": 1,
+    "prior_solution": {
+      "exists": "in print",
+      "where": "Tatevik Manukyan & Knar Harutyunyan, 'Erku norahayt tsatskagir' ('Two New-Found Cryptograms'), Banber Matenadarani 25 (2018), pp. 218-231 (https://arar.sci.am/dlibra/publication/397756/edition/368037): published the MS 3609 f. 49b key sheet (p. 220) and full Armenian decipherment of all 17 passages (pp. 221-226).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Extracted all 19 native embedded manuscript photograph plates (f. 49b key sheet 1161x236 px and 18 passage plates) from Manukyan & Harutyunyan 2018 (arar.sci.am edition 368037).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Transcribed all 17 cipher passages (1,165 cipher signs, 264 whole cipher words after joining 9 line-wraps; 21 plain Armenian marginal numerals and full stops excluded in braces) into neutral sign codes b01-b39 and verified every glyph via a blind paleographic second check on the raw plates, correcting 5 ink details and flagging the p. 220 printed key typo (pos 25 Ճ -> չ) and the liturgical musical neumes (khazer) on Passages 11, 12, 13, and 15.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "what": "Ran derive_key.py --check (39/39 unique signs in exact order Ա..Ֆ, 0/1,000 random shuffles >= key) and control.py (20,000 random 38-sign shuffles on bundled public-domain Agathangelos Classical Armenian 4-gram LM): key -3.2031 nats/char vs median -6.0850 (mean -6.1011 +/- 0.3812, best -4.5105, z = +7.60, 0/20,000).",
+      "result": "worked",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "Mechanical decode (1,165/1,165 signs, 264/264 whole words), docs/_replay.py --check (249/264 exact, 15 marked abbreviations/omissions, 0 unmarked, 0 dropped), derive_key.py --check (39/39 key order verified, pos 25 Ճ -> չ corrected), and 20,000-trial permutation control on bundled Agathangelos Classical Armenian corpus (z = +7.60, 0/20,000 >= key) all pass."
+    },
+    "class": "already solved",
+    "key": "not applicable",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Mechanical replay (cipher.txt with key.tsv, excluding 21 plain Armenian marginal numerals and stops): 264/264 whole cipher words read (100.0%; 249/264 = 94.3% exact letter-for-letter, 15 marked bracketed abbreviations/omissions, 0 unmarked, 0 dropped; 1,165/1,165 cipher signs = 100.0%).",
+    "fraction_read_unit": "words",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "project",
+    "key_file": "key.tsv",
+    "gaps": [],
+    "method": "read with known key",
+    "method_basis": "Applied the surviving contemporary 39-sign key sheet on Matenadaran MS 3609 f. 49b (first published in Manukyan & Harutyunyan 2018, p. 220, correcting the duplicate 'Ճ' typo at position 25 to 'չ'), verified visually against all 19 raw manuscript plates and statistically via 20,000 random key permutations on the bundled Classical Armenian 4-gram LM (z = +7.60, 0/20,000).",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1833",
+        "source": "Matenadaran MS 3609 f. 49b; first published and deciphered in T. Manukyan & K. Harutyunyan, Banber Matenadarani 25 (2018), pp. 218-231",
+        "note": "contemporary 1833 dual key sheet on MS 3609 f. 49b; full Armenian reading of all 17 passages first published by T. Manukyan & K. Harutyunyan (2018)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "date": "2026-12-29",
+        "note": "visual sign-by-sign transcription from the native manuscript plates, blind paleographic second check, correction of the p. 220 printed key typo (pos 25 Ճ -> չ) and ink-level abbreviation/neume details, mechanical replay, 20,000-trial permutation control on bundled Classical Armenian corpus, and first full English translation, with AI agents"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ms3441_3609",
+        "label": "Colophon (MS 3441 f. 19a) and 16 medical/diagnostic cipher entries (MS 3609 ff. 28a, 49a-51a)",
+        "transcription": "cipher.txt",
+        "decryption": "decrypt.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "hy",
+        "clear_markup": "{}",
+        "cipher_words": 264,
+        "holes": 0,
+        "floor_used": false,
+        "read_share": 1.0,
+        "summary": "Seventeen 1833 vernacular Armenian cipher passages by Physician Balasan: a book-acquisition colophon (MS 3441 f. 19a), two fumigation remedies for the kashi azar ailment, two fever-binding charms, and a twelve-entry diagnostic cycle on fright, fainting, fever, and sleeplessness linked to days of the week (four entries disguised with Armenian musical neumes)."
+      }
+    ],
+    "notes": "Previously deciphered in Armenian by T. Manukyan & K. Harutyunyan (Banber Matenadarani 25, 2018, pp. 218-231) using the surviving 1833 key sheet on MS 3609 f. 49b. This package adds a blind-verified visual transcription of all 17 passages (1,165 cipher signs, 264 whole words, 0 unmarked replay differences), corrects the duplicate 'Ճ' typo at position 25 of the 2018 printed key table to 'չ', documents superscribed scribal insertions and liturgical musical neumes (khazer) on Passages 11, 12, 13, and 15, verifies the key statistically (z = +7.60, 0/20,000), and supplies the first full English translation.",
+    "first_break": false
+  }
+}
