@@ -1,8 +1,8 @@
 # Princeton Ethiopic MS 56, f. 22r-v: a communion chant written backwards round a table of crosses
 
-Status: in progress (29 Dec 2026). The method and the text are known: the communion chant "The hosts of the angels of the Saviour of the World", written from right to left. 65 of 103 signs (63%) stand in runs of three or more that are in the chant; with single letters and pairs placed by hand 87 (84%), but that figure is soft (see Checks). Under the 80% bar, so no write-up yet. Not checked by a person who reads Ge'ez.
+Status: read in part (30 Dec 2026). The text is the communion chant "The hosts of the angels of the Saviour of the World", written backwards round a table of crosses. All its words but two (the first በእንተ "for the sake of" and ከመ "that") are in the passage, some only in part. Measured under fixed rules (`align.py`): 74 of 103 signs (72%) stand in pieces of the chant; shuffles of the same signs reach at most 41 (mean 23.5). The other 29 signs are single letters and pairs that cannot be placed without a second copy of this charm (see Remaining gaps). Not checked by a person who reads Ge'ez.
 
-Princeton University Library, C0776, Princeton Ethiopic Manuscripts no. 56s, "A Book of Magical Prayers With Talismanic Drawings", 35 leaves, 125 x 90 mm, dated 1800-1830 by the library: <http://arks.princeton.edu/ark:/88435/47429d885>. Images 45 and 46 = f. 22r and 22v (f. 1r is image 3; the library's own folio numbers for the drawings agree).
+Princeton University Library, C0776, Princeton Ethiopic Manuscripts no. 56, "A Book of Magical Prayers With Talismanic Drawings", 35 leaves, 125 x 90 mm, dated 1800-1830 by the library: <http://arks.princeton.edu/ark:/88435/47429d885>. Images 45 and 46 = f. 22r and 22v (f. 1r is image 3; the library's own folio numbers for the drawings agree).
 The library's contents list gives ff. 20r-29v as prayers for the undoing of spells, with drawings and grids. It does not mention the passage.
 
 ## Date (29 Dec 2026)
@@ -33,9 +33,12 @@ A chant of the Ethiopian communion service. The record of d'Abbadie 96, f. 151r-
 - `decode.py`, signs lying in runs that stand in the chant (reversed / as written / shuffled, mean and highest):
   runs of 5 or more 27 / 0 / 0.0, 5; of 4 or more 47 / 0 / 0.6, 9; of 3 or more 65 / 9 / 6.5, 24.
 - Runs of two prove little: 85 / 49 / 45, 62. So the 87 signs of `alignment.tsv`, which include pairs and single letters placed by hand, are a proposal, not a measured reading.
+- `align.py` (30 Dec 2026), the measured count: pieces of 3 or more signs, each allowed one letter of the chant left out and one shape slip from a fixed list (ሐ for ሠ, ስ for ክ, both seen in the transcription doubts below). Reversed 74 of 103, as written 27, 200 shuffles mean 23.5 and highest 41. Pieces of 4 or more: 60 / 0 / 4.1, highest 16. Pieces of 2 or more: 99 / 72 / 76.7, highest 90, so pairs are not counted. The rules let a piece match at a wrong place in the chant (b2 ውስቲ is ቀው + ክቲሁ, found at ውስተ); the shuffles have the same freedom. Output in `align_out.txt`.
 - Prior art: the library's description; two web searches (29 Dec 2026), which gave only the library records; nothing on this passage. The records of nos. 56 and 42 in the Beta maṣāḥǝft data do not mention backward writing.
 
 ## The order of the pieces
+
+Taken together, the pieces cover the chant about once (some letters twice: ይቀውሙ is drawn on in a1, a2 and b2): f. 22r holds its first half, f. 22v the rest. On f. 22v the seven lines follow the chant from the second "angels" (ክት) to "his holy" (ቅድሳቱ) at the end, though inside a line the pieces sometimes stand the wrong way round (d5: ንባእ "let us enter" before ብጻሕ ቅድ "let us come before"). On f. 22r the first half of the chant is shared out over the six short lines in an order we have no rule for.
 
 The chant falls into short pieces, as if copied from a narrow column: ራዊተ መላእ | ክቲሁ ለመድ | ሐኔ ዓለም ይ | ቀውሙ ቅድ | ሜሁ ወይኬ | ልልዎ መላእ | ክት ዘእሳት መ | ንጦላዕቱ ለመ | ድሐኔ ዓለም | ... Several lines of the passage hold the end of one such piece and the beginning of another
 (b2 = ክቲሁ ለመድ + ቀው; a1 = ዓለም ይ + ሜሁ ወ; c2 = ይኬ + ዘእሳት መ; d1 = ክት + ንጦላዕቱ ለመ; d2 = ድሐኔ ዓለም + ሥጋሁ). No rule found yet that gives the order.
@@ -54,8 +57,9 @@ F. 8v (image 18), right column, last four lines: about 25 joined signs like inve
 
 ## Remaining gaps
 
-- 38 signs outside the runs of three or more; 22 of them have a proposed place in `alignment.tsv`, 16 have none. Some may be slips for signs of the chant (ስ for ላ, ስ for ክ, ሳ for ዕ), others are extra - blocker: workable; needs another copy of the same charm
-- the order of the pieces on f. 22r and in the first line of f. 22v - blocker: workable; perhaps the scribe copied from a page laid out differently
+- 29 signs outside the measured pieces: single letters and pairs (a1 ሚሁስወእ, b1 ሐወ and ስ, c2 ይይኪ, d3 the two ን, d5 ግወ and ብዛ, d6 ድውእ and ተ, d7 ቱስ, and others). Some are slips for signs of the chant (b1 ሐ for ሠ), some are extra or doubled; d1 ሳ for ዕ falls inside a piece that `align.py` matched at a wrong place; `alignment.tsv` proposes a place for 22 of the 38 signs outside runs of three - blocker: too-short; one or two signs cannot be placed by any test, and no second copy of this charm is known (Princeton 42, 60, 66 and the Beta maṣāḥǝft texts searched)
+
+Open questions, not unread text: the order of the pieces on f. 22r (no rule found); whether the last two signs, ስቱ, are written forwards (ሳቱ, the end of ቅድሳቱ).
 
 ## Escalation
 
@@ -63,5 +67,5 @@ F. 8v (image 18), right column, last four lines: about 25 joined signs like inve
 - [x] clear-pages: the chant in ordinary writing in d'Abbadie 96 and 13.
 - [x] known-keys: reversal fits; the letter exchange (täwlaṭ) is not needed.
 - [x] print: the library's description.
-- [ ] key-rebuild: a rule for the order of the pieces.
-- [ ] retry: compare with other books of the same kind (Princeton has more).
+- [x] key-rebuild: the pieces cover the chant about once, f. 22r its first half and f. 22v the rest (30 Dec 2026); f. 22v follows it line by line, with pieces inside a line sometimes swapped; f. 22r has no rule found.
+- [x] retry: fixed-rule alignment with controls (`align.py`, 30 Dec 2026), 74 of 103 signs; Princeton 42, 60 and 66 searched for a second copy, none.

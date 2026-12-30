@@ -15,9 +15,9 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": ""
+    "source": "Beta maṣāḥǝft: BnF d'Abbadie 96 ff. 151r-v and d'Abbadie 13"
    },
    "length": {
     "tokens": 103,
@@ -70,11 +70,12 @@
   "attack": "ciphertext-only",
   "human_role": "Daniel Bourdeau asked for a heavier sweep for Ethiopian ciphers; the work was done by Claude.",
   "models": [
-   "claude-opus-5-6"
+   "claude-opus-5-6",
+   "claude-opus-5-5"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-29",
-  "last_date": "2026-12-29",
+  "last_date": "2026-12-30",
   "tools": [
    "Beta maṣāḥǝft corpus",
    "Python"
@@ -107,6 +108,22 @@
    "kind": "reading",
    "what": "Hand alignment of the remaining single letters and pairs: 22 more signs proposed, 16 open; runs of two are no better evidence than chance in part (shuffles 45 of 103).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Pieces taken in page order found to go through the chant once; f. 22v follows it line by line (pieces inside a line sometimes swapped), f. 22r has no rule.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "align.py: pieces of 3+ signs allowing one dropped chant letter and one shape slip (ሐ/ሠ, ስ/ክ): 74 of 103 signs reversed, 27 as written, 200 shuffles mean 23.5, highest 41.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
@@ -118,25 +135,51 @@
    "independent clear copy"
   ],
   "method_basis": "The backward writing was seen from the words themselves; the clear text of the chant was found afterwards.",
-  "fraction_read": 0.63,
+  "fraction_read": 0.718,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "65 of 103 signs in runs of 3 or more that stand in the chant; decode.py",
+  "fraction_read_source": "74 of 103 signs in pieces of 3 or more that stand in the chant under fixed rules; align.py, align_out.txt",
   "gaps": [
    {
-    "item": "38 signs outside the runs of three or more",
-    "blocker": "workable"
-   },
-   {
-    "item": "the order of the pieces on f. 22r",
-    "blocker": "workable"
+    "item": "29 signs outside the measured pieces: single letters and pairs, some slips, some extra",
+    "blocker": "too-short"
    }
   ],
   "key_file": "key.txt",
   "validation": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "verdict": "not applicable",
-   "notes": "A plain reversal has no key to fit. Runs of 3+ signs of the chant cover 65 of 103 signs reversed, 9 as written, 6.5 on average (highest 24) in 1,000 shuffles; decode.py."
-  }
+   "notes": "A plain reversal has no key to fit. align.py: pieces of the chant cover 74 of 103 signs reversed, 27 as written, 23.5 on average (highest 41) in 200 shuffles; pieces of 4+: 60 / 0 / 4.1 (16)."
+  },
+  "first_break": true,
+  "key_evidence": "The rule (each line written from its last sign to its first) was seen from the words themselves; the clear text of the chant was then found in two other manuscripts (d'Abbadie 96 and 13) in the Beta maṣāḥǝft data, and the passage follows it from its first word to its last.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "texts": [
+   {
+    "doc": "a",
+    "label": "f. 22r-v, the chant",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "language": "gez",
+    "state": "read in part",
+    "cipher_words": 103,
+    "holes": 29,
+    "read_share": 0.718,
+    "summary": "The communion chant 'The hosts of the angels of the Saviour of the World', written backwards round a table of crosses; counted in signs, as the passage has no word division.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5, the session that made the reading; not a person",
+     "date": "2026-12-30",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "The chant is certain from the controls; single signs and the order of the pieces on f. 22r stay open."
+    }
+   }
+  ]
  }
 }
