@@ -6,9 +6,9 @@ Lead 13147 in `research/leads.json` (with LB 891).
 
 ## Result (30 Dec 2026)
 
-**Not read.** LB 892 carries about 200 letter-like signs, 8 lines on each side, in a script nobody has identified. Tests here found
-no sign that it is a letter-for-letter text in Greek, Latin, German, French, Italian, English or Hungarian. The order of the signs is hard to tell from a random shuffle.
-That is what invented writing would look like, but it does not prove a forgery: a poor copy, a syllabic script or a cipher with several signs per letter could look the same.
+**Not read, and not testable from the present copies.** LB 892 carries about 200 letter-like signs, 8 lines on each side, in a script nobody has identified.
+Two copies made here agree on only 46% of the signs compared (67 of 146; 19% if the lines are mispaired). The statistical tests below fail once about 20% of the signs are misread.
+So their negative result says nothing firm: it does not show that the text is meaningless, nor that it is not Greek, Latin or another language tried. An earlier version of this page put it more strongly.
 
 ## The object
 
@@ -33,7 +33,8 @@ That is what invented writing would look like, but it does not prove a forgery: 
 
 Made by eye from the two hand copies, with side A of LB 892 compared against the photograph where the surface is whole. Side B was not compared.
 Mirror forms (E and reversed E, P and reversed P) are merged. LB 892 gives 193 clear signs of 32 kinds, Munich side A 191 of 30 kinds; 27 kinds are in both.
-No second reader has checked it, and some signs (the hooks C and c, the round and angular w) may be split or merged wrongly.
+A second copy (`signs_second.txt`) was made from the photograph alone by a separate AI reader that had not seen the first; no line was at high confidence. `agree.py` compares the two.
+The first copy leans on Böhl's drawing, made with the tablet in hand, and is probably the better one, but this was not shown. Some signs (the hooks C and c, the round and angular w) may be split or merged wrongly.
 
 ## Tests
 
@@ -45,9 +46,9 @@ No second reader has checked it, and some signs (the hooks C and c, the round an
 | Pairs shared by the two tablets | 27 | 37.9 expected; Latin samples mostly share more than chance |
 | Best substitution, eight models, three directions | No better than shuffled signs: inside or below their range in every case but one (Greek, both tablets: -3.457 against a best shuffle of -3.475, of 8) | The solver recovers 88-100% of clean text of the same length, except one Hungarian sample (66%) (`solver_results.tsv`) |
 
-- **The one repeat that stands out:** lines A4 and A5 both have N W S X, one sign, then a hook (И ω Ξ X . Ч). Four signs repeated by chance has p = 0.03, before counting the other tests made. It could be a formula, or a writer copying the line above.
+- **The one repeat that stands out:** lines A4 and A5 both have N W S X, one sign, then a hook (И ω Ξ X . Ч). Four signs repeated by chance has p = 0.03, before counting the other tests made. It could be a formula, or a writer copying the line above. The second copy does not have this repeat, so it may not be there.
 - **Signs face both ways within a line** (A8 has P and reversed P). In a real right-to-left or alternating text they would normally turn together.
-- **What the solver cannot exclude:** its controls fail once about 20% of the signs are misread. So a letter-for-letter text is ruled out only if the transcription is better than that.
+- **What the solver cannot exclude:** its controls fail once about 20% of the signs are misread, and the two copies differ far more than that. No language is ruled out.
 
 ## Remaining gaps
 
@@ -59,4 +60,4 @@ No second reader has checked it, and some signs (the hooks C and c, the round an
 - Clear text: none on the object. Known keys: the script matches none known, says the institute; no sign-by-sign comparison with Carian, Lydian, Phrygian or Sidetic was made here.
 - Print: Peiser 1900 read (no copy, no reading). Böhl and Friedrich not opened; this is the next step and needs a library.
 - Key rebuild: substitution solver, no result (see Tests).
-- Retry: a second, independent transcription from the large photograph would show how far the 20% limit is met.
+- Retry: second copy made 30 Dec 2026, poor agreement. A reliable copy needs the tablet itself, or photographs lit from several sides (RTI).

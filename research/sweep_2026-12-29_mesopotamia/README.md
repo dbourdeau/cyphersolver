@@ -27,7 +27,7 @@ Evidence for the two partial readings:
 
 `scripts/ebl_notes_crawl.py` reads eBL's live list of tablets, 200 at a time, for the editors' descriptions and notes. New so far:
 
-- **LB 891 and LB 892** (Leiden): two clay tablets in an unidentified letter-like script, about 200 signs on LB 892. Not read; possibly forgeries. Lead 13147. LB 892 was then transcribed and tested: its sign order looks like chance, and no letter-for-letter reading in seven languages was found (`targets/lb892/NOTES.md`).
+- **LB 891 and LB 892** (Leiden): two clay tablets in an unidentified letter-like script, about 200 signs on LB 892. Not read; possibly forgeries. Lead 13147. LB 892 was then transcribed twice and tested without a reading. The two copies agree on only 46% of the signs, too few for the tests to mean anything (`targets/lb892/NOTES.md`).
 - **Ashmolean 1923.724** (sale contract, Larsa, 225 BC): a note on eBL says it "carries an inscription in unknown characters on the reverse". The CDLI photograph and the published drawing (OECT 9, 26) show only cuneiform. The article behind the note was not opened. Not a lead yet.
 - **VAT 8800** (Berlin, from Assur; KAM 10, no. 11-bis): an old museum register, read by software and garbled, seems to say "Kryptschrift". No photograph or text on eBL. Not a lead yet.
 - **Jiménez 2016** (*Babel und Bibel* 9, 227-239): almost thirty scribes' notes with one learned formula. All the examples are read.
