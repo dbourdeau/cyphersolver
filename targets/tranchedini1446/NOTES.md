@@ -304,7 +304,7 @@ The image checks of 30 Dec are by the contributor's record; the review did not c
 ## 29 Dec 2026: review of PR #5178 and write-up
 
 - Counts run again from the scripts: f. 134 19/21 (90.5%), f. 139 272/280 (97.1%), f. 28 97/97, f. 30 322/324 (99.4%); 710/722 (98.3%). Without
-  the words with a spoilt spelling: f. 28 93/97, f. 30 about 97%.
+  the words with a spoilt spelling: f. 139 267/280 (i[n], co[n]drieto, uos[t]ra, scoprisseto, abuiare), f. 28 93/97, f. 30 about 97%.
 - **f. 134 is under 95%.** It is read only by the rule for texts under 40 cipher words with at most two holes (`floor_used`); both holes are paper damage.
   Of its glosses only those of runs 2, 4, 6 and 7 clearly agree with the key. `f134/verify.py` prints 7 of 7 because it holds the decoded text as the gloss for
   runs 1, 3 and 5; these need a new look at the image.

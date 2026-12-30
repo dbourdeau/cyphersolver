@@ -2,7 +2,7 @@
 
 Status: read in part, open avenues
 
-Three letters in one key. 926 of 1054 words are exact (87.9%); no letter is under 79%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
+Three letters in one key. 926 of 1054 words are exact (87.9%); the lowest letter is at 79.0%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
 
 | Letter | Words exact | Share | State |
 |---|---|---|---|
