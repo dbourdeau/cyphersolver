@@ -2,6 +2,8 @@
 
 Status: read in part, open avenues (2698 of 2898 words, 93.1%, with the clear copies of the time of papers 1 to 5; 2595, 89.5%, by the key alone; six rounds and a recount. 30 Dec 2026, Brice Dudout, recount; see "Papers 1 to 5 counted with their clear copies". 30 Dec 2026, Carlos Ortega: the twelve letters after a second copy of their signs, 1291 of 1472 words, and f. 660r, 97 of 100; see "Twelve letters". 27 Dec 2026, second copy of the signs of Carlos Ortega's papers 5 and 6: ff. 72-73, 289 of 330 words, and f. 660r, 91 of 100; see "Papers 5 and 6, a second copy". 27 Dec 2026, Carlos Ortega: these two papers read, 277 of 330 and about 82 of 101; see "Two more papers". 26 Dec 2026, Carlos Ortega: a fuller key, 0.989 on a page set aside, and four papers of ff. 28-52, 836 of 901 words = 92.8%; see "Four papers of about 1675". 5 Nov 2026, Brice Dudout, p. 0496; 82 of 95 words = 86% without restorations; key partial by our protocol, 0.742 on a single held-out page; the page carries a contemporary margin decipherment).
 
+30 December 2026: papers 2, 3, 4 and 5 set to read by the rule of issue #4889 (words given by a clear copy of the same message count). Paper 1, paper 6 and letter 17 were read already; the other eleven letters and p. 0496 stay read in part.
+
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Not in the catalogue; first reported in issue #254
 (new lead "BNE Mss/2043"). No DECODE record found, nothing at Cryptiana (Tomokiyo), no edition found.
 

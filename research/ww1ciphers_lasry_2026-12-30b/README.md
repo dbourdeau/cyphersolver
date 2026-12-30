@@ -42,3 +42,17 @@ His file names more entries than the messages it matches:
   - Craig Vander Galien decrypted it here on 14 Dec 2026, with the SWET Latin table, as a check on that table. It is not
     a counted text.
   - George Lasry's reading is dated 27 Dec 2026 and also names Vander Galien's table.
+
+## Targets made from them (30 Dec 2026)
+
+The 29 letters of the Félix Díaz papers (CEHM-Carso DCXXI) in his file are now targets. Each was re-read with a key
+held here, from our own transcription of the CEHM scans, and compared with his groups unit by unit
+(`comparison.tsv` in each folder). Each target is marked `Status: no write-up`, because he read them first.
+
+- 19 Clave E letters: targets/clavee1922
+- 3 Escudero letters: targets/escudero1922 (DCXXI.6.624.2 moved there from lead 12918)
+- 2 Ledón letters: targets/ledon1922
+- 1 Seavell letter: targets/seavell1922
+- 1 "Charles" letter: targets/charles1922b (read with the carlos1924 table, not the charles1922 one)
+- 1 Juan Sánchez letter: targets/juansanchez1922 (key from his file only)
+- 1 Mina letter: targets/mina1922greer

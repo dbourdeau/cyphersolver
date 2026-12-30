@@ -40,7 +40,7 @@
 ,
     {
       "id": "nl-hana-3.01.18-270-0048",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270, scans 0048 right (P1-P5) and 0049 left (P6-P11); catalogue 7274",
       "date": "19/29 June 1676",
       "year": 1676,
@@ -212,7 +212,7 @@
   {"date": "2026-12-30", "kind": "verification", "technique": ["key matching"], "what": "A glossed 309 found on inv. 270 scan 0059 right, a leaf about 4 June 1676: 60.63.32.77.309 with Churf. over it and d.f.i.p.309.398 with Churfurstin. This confirms Muthana03's 309 = Furst, so the letter of 19/29 June 1676 counts 29 of 31 (28 before). za^r and duysen[t] stay open.", "result": "worked"}
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "A contemporary gloss stands word by word over every cipher line of scan 0108 left (seen on the contributor's crop, 10 Dec 2026); his key, aligned on the glossed sibling 0087, reproduces it.",
@@ -322,7 +322,8 @@
         "reading": "muthana7274/reading_nl.md",
         "translation": "muthana7274/translation_en.md",
         "language": "nl",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "read_share": 0.935,
         "cipher_words": 31,
         "holes": 2, "note": "29 of 31: 28 as counted before, and Furst (309), now with a gloss of the time on another leaf of inv. 270, scan 0059 right (Churf., Churfurstin). Open: za^r and duysen[t].",
@@ -352,7 +353,7 @@
       {
         "label": "Scans 0048-0049, Wittstock 19/29 June 1676 (catalogue 7274)",
         "method": "read with known key",
-        "extent": "partial",
+        "extent": "complete",
         "basis": "the tocht1676 key, Dudout's v4 table and the period decipherments of scans 0149 and 0081; 28 of 31 cipher words, eight values derived from the letter itself"
       }
     ],

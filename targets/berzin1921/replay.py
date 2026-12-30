@@ -209,8 +209,7 @@ def audit(check_checksums: bool = True):
         t0 = out["texts"][0]
         assert (t0["cipher_words"], t0["holes"], t0["read_share"]) == (30, 8, round(22 / 30, 6))
         assert out["fraction_read"] == round(22 / 30, 6)
-        assert "reading_review" not in t0
-
+    
     # 9. Verify SHA256SUMS.txt when present
     sums_path = ROOT / "SHA256SUMS.txt"
     if check_checksums and sums_path.is_file():

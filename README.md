@@ -18,17 +18,17 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**2,145** entries report a full or partial reading; in 58 more the key was obtained but the text does not read. The site has **1,964** [write-ups](https://cyphersolver.com/writeups.html) and **7,805** [open targets](https://cyphersolver.com/catalogue.html).
+**2,229** entries report a full or partial reading; in 58 more the key was obtained but the text does not read. The site has **1,974** [write-ups](https://cyphersolver.com/writeups.html) and **7,801** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete | Partial | Key only |
 |---|---:|---:|---:|---:|
-| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 730 | 299 | 410 | 21 |
-| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 102 | 43 | 57 | 2 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 403 | 160 | 229 | 14 |
-| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 205 | 89 | 109 | 7 |
-| [Read with known key](RESULTS.md#read-with-known-key) | 317 | 148 | 157 | 12 |
-| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 446 | 370 | 74 | 2 |
-| [Not solved](RESULTS.md#not-solved) | 92 | &mdash; | &mdash; | &mdash; |
+| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 773 | 327 | 425 | 21 |
+| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 115 | 57 | 56 | 2 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 407 | 165 | 228 | 14 |
+| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 214 | 92 | 115 | 7 |
+| [Read with known key](RESULTS.md#read-with-known-key) | 331 | 160 | 159 | 12 |
+| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 447 | 377 | 68 | 2 |
+| [Not solved](RESULTS.md#not-solved) | 93 | &mdash; | &mdash; | &mdash; |
 | [Not applicable](RESULTS.md#not-applicable) | 35 | &mdash; | &mdash; | &mdash; |
 | [In progress](RESULTS.md#in-progress) | 12 | &mdash; | &mdash; | &mdash; |
 <!-- glance:end -->

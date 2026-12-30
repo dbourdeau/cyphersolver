@@ -2,7 +2,9 @@
 
 Status: read in part, open avenues
 
-Three letters and two short ones in one key. 1011 of 1139 words are read (88.8%): 997 by the signs alone, 14 by the clear text of the same two short letters. The lowest letter is at 79.0%. The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
+30 December 2026: the Dresden letter of 13 May 1771 set from "decoded, not read" to read in part: the review read it as sentences (grade B), 176 of 201 words (87.6%).
+
+Three letters and two short ones in one key. 1011 of 1139 words are read (88.8%): 997 by the signs alone, 14 by the clear text of the same two short letters. The lowest letter is at 79.0%. With the Dresden letter of 13 May 1771, in another key (176 of 201), it is 1187 of 1340 (88.6%). The key comes from the clear Polish beside the reply of 10 April 1771; two signs (bare r = p, D** = f) were added from the letter of 24 March itself, and x from unit 157.
 
 | Letter | Words exact | Share | State |
 |---|---|---|---|

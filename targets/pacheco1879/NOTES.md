@@ -3,6 +3,8 @@
 Status: already known in clear. The clear texts of 1879 are in the same file. New here: the key, which is not in the file, and a test of it on a held-out
 telegram. No person has checked the images or the readings.
 
+30 December 2026: t1, t2, t3 and t4 set to read by the rule of issue #4889 (words given by a clear copy of the same message count). t3 (27 of 29) is read by the short-text floor: 2 holes under 40 words.
+
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11800, on Memórica México
 ([PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11800.pdf), 101 pages). Licence on the
 record: « Uso educativo no comercial ». The scans are linked, not copied.

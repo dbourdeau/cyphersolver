@@ -3,6 +3,8 @@
 Status: already solved. The War Ministry deciphered the telegrams, and its clear copies are in the same file (all but one). This folder adds the two keys and the copies.
 Found by tox5tox5 (issue #4419, 27 December 2026). Method: key recovered based on adjacent plaintext.
 
+30 December 2026: `11824 p. 227-228` set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
+
 [Reading](reading.md) · [English](translation.md) · [keys](key.tsv) · [word by word](words.tsv)
 
 ## The telegrams

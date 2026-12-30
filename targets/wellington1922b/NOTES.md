@@ -1,8 +1,10 @@
 # wellington1922b: three letters of the Wellington network in number-letter groups, 1922, key rebuilt from the plain-text slips filed with them
 
-Status: read in part (Andrew Beling, with AI agents, 28 Nov 2026). The key alone gives 225 of 258 cipher words; with the
+Status: read in part, two of the three letters read (Andrew Beling, with AI agents, 28 Nov 2026). The key alone gives 225 of 258 cipher words; with the
 words on the slips filed with the letters (rule of #4889, recount of 30 Dec 2026, below) 247 of 258. All the work below was done by AI agents (Claude
 Opus 5.5) on 28 Nov 2026. **No person has checked any of it**; every "check" below is a model's.
+
+30 December 2026: 6.624.1 (55 of 56) and 7.647.1 (50 of 50) set to read by the rule of issue #4889 (words given by a clear copy of the same message count). The words come from the pencil slips filed with the letters, whose writer and date are not known. 7.657.2 (142 of 152) stays read in part.
 
 **What this is, and what it is not.** Each of the three letters has handwritten pencil slips filed with it that give,
 in order, the plain text of most of its cipher groups (the groups L5.19-L5.25 of DCXXI.7.657.2 have no certain slip line).

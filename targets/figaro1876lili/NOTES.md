@@ -34,17 +34,23 @@ Because the text is spelled by ear, a solver that expects ordinary French finds 
 - In the December notice (worn capitals) the enlarged scan gives `MGLE1`, `I3ML3` and `O8F8I15P`. Navarro Leiva has `MGLEJ` and `OSF8I15P`; only the first forms give words (je te vois, rue du Mail).
 - By sound, *adorée* could also be *adoré*, so the cipher does not show whether Lili is a woman. *tous les lundis* could also be *tout le lundi* by sound; the sense decides. The change from tu to vous in the last sentence is the writer's.
 
+## Transcription doubts
+
+- 14 October, heading `R5p5` and `91nfi3co5o` - read: `P5p5` and `g1nfi3co5o`, as printed on 15 October; checked: image, decode, the second printing
+- 2 December, worn capitals `MGLE1`, `I3ML3` and `O8F8I15P` - read: as given; checked: image (enlarged), decode, Navarro Leiva's transcription (differs: `MGLEJ`, `OSF8I15P`)
+
 ## Remaining gaps
 
 None in the texts. The two people are not identified.
 
 ## Escalation
 
-- siblings: none. The transcriptions of the 1875 to 1879 notices in Eppie/figaro-ciphers were searched for repeated words of this series; only these four printings match. The neighbour "R. 4," of 4 November 1876 (issue 5277) uses a different cipher.
-- clear-pages: none known.
-- known-keys: not needed.
-- print: no earlier reading found on 30 December 2026 (Müller lists the notices as not deciphered; Navarro Leiva has them under "Le Figaro Unsolved"; the Eppie collection has transcriptions only; web search, project issues).
-- key-rebuild: done.
+- [x] siblings: none. The transcriptions of the 1875 to 1879 notices in Eppie/figaro-ciphers were searched for repeated words of this series; only these four printings match. The neighbour "R. 4," of 4 November 1876 (issue 5277) uses a different cipher.
+- [n/a] clear-pages: none known.
+- [n/a] known-keys: not needed.
+- [x] print: no earlier reading found on 30 December 2026 (Müller lists the notices as not deciphered; Navarro Leiva has them under "Le Figaro Unsolved"; the Eppie collection has transcriptions only; web search, project issues).
+- [x] key-rebuild: done.
+- [n/a] retry: nothing unread; the worn signs were checked again on enlarged images (see Transcription doubts).
 
 ## Files and commands
 

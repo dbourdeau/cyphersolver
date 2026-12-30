@@ -6,6 +6,8 @@ of PRs #458 and #459. Opened 10 Nov 2026 as a split from `hopken1739` (catalogue
 #459, 11-12 Nov 2026, catalogue 2245-2248) was filed as `hopken1741a` and `hopken1741b` and folded back here at the integration,
 because both apply this folder's `key.tsv` byte for byte (one key, one entry; see "Integration check" at the end).
 
+30 December 2026: image R0003628_00054 set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
+
 **What this target holds.** (1) The despatch of 15/26 Jan 1740, volume I/9/21, images 321-331 (Dan Bourdeau's work of 10 Nov
 2026): transcribed from the Swedish decipherment of the time, 3,411 of 3,450 groups (98.9%) in confident words. (2) Lit. A,
 volume I/9/26 image 147 (a French memorandum of 1741 with a French gloss): the held-out test of this key in another volume,
@@ -913,7 +915,7 @@ Transcribed, read and translated by agp1p7 with AI agents, with the key of this 
 | R0003636_00045 | 1741-07-31 | 153 of 167 (91.6%) | read in part | `addendum_2026-12-25_R0003636_00045-00047/` | #3746 |
 | R0003636_00047 | 1741-07-31 | 58 of 63 (92.1%) | read in part | `addendum_2026-12-25_R0003636_00045-00047/` | #3746 |
 | R0003635_00158 | early 1741 | 82 of 90 (91.1%) | read in part | `addendum_2026-12-25_R0003635_00158/` | #3809 |
-| R0003628_00054 | 1740-02-09 | 94 of 101 (93.1%) | read in part | `addendum_2026-12-25_R0003628_00054/` | #3812 |
+| R0003628_00054 | 1740-02-09 | 99 of 101 (98.0%; 94 by the key alone) | read | `addendum_2026-12-25_R0003628_00054/` | #3812 |
 
 The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. Team CIARA (Claude Opus 5.5, no person; issue #4136, 26 Dec 2026) then copied all 78 groups of the right half of R0003635_00158 from the full-size scan before opening that folder: 76 agree. At 158R_01, group 6, our 1868 stands. At 158R_02, group 3, that copy has a sure 1585 where ours has 1525 (see that folder's NOTES). The transcription doubts are in the NOTES of each addendum.
 

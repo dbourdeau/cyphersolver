@@ -1,0 +1,285 @@
+{
+ "schema_version": 1,
+ "target": "ledon1922",
+ "title": "Two letters of Y. Ledón to Félix Díaz, 3 and 9 November 1922, in his three-block number grid (CEHM-Carso DCXXI)",
+ "documents": [
+  {
+   "id": "DCXXI.7.651.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.651.1",
+   "date": "3 November 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "Y. Ledón -> \"P. H. Suarez\" [Félix Díaz], New Orleans",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "partial": true,
+    "source": "Pencil letters under the figures of the first cipher word and pencil words in the margin (Cándido Aguilar, Veracruz, plena sierra)."
+   },
+   "length": {
+    "tokens": 3,
+    "distinct": 3,
+    "unit": "code groups",
+    "measured": true,
+    "file": "words_DCXXI.7.651.1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/651/1/DCXXI.7.651.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription, made before his groups were opened; 38 numbers, 36 agree with his file, one differs (76, his 75; ours at 5x)."
+   }
+  },
+  {
+   "id": "DCXXI.7.659.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.7.659.2",
+   "date": "9 November 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "Y. Ledón -> \"P. H. Rodríguez\" [Félix Díaz], New Orleans",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "A period pencil slip filed with the letter (scan 0001) gives six of the cipher words in clear; a pencil \"V. C. Ver.\" over the place line."
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 7,
+    "unit": "code groups",
+    "measured": true,
+    "file": "words_DCXXI.7.659.2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/659/2/DCXXI.7.659.2.0002.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription; 75 numbers, all agree with his groups in figure."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial",
+  "summary": "Two-figure numbers in a three-block grid (tens 1-3, 4-6, 7-9; units = column), each cell one letter with up to three numbers; ll has its own cell.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "George Lasry, The WWI Cipher Repository, messages 15933 and 15936, December 2026; given in his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b). Used only for the comparison, after our transcription and decryption. Both letters also carry period pencil glosses and 659.2 a period slip."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "published reading",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Daniel Bourdeau set the task (targets from George Lasry's file, read with keys the repository holds). No person checked the transcription or the reading.",
+  "tools": [
+   "decode.py",
+   "compare.py",
+   "PIL crops"
+  ],
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5), a subagent of the session"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Scans of DCXXI.7.651.1 (1 page) and 7.659.2 (slip + letter) fetched by curl from the CEHM visor until 404, 2 s apart.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "113 two-figure numbers in 10 cipher words transcribed from the scans at 1-5x, before his groups were opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "key-structure hypothesis"
+   ],
+   "what": "The three-block grid of targets/ledon1925 applied cell by cell (decode.py): no number contradicts a held cell; 8 numbers not listed in 1925 read by their cell.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Three cells empty in the 1925 key read from the period glosses on these letters: v (76, 86), z (79), ll (74) (key_gloss.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Unit-by-unit comparison with George Lasry's groups (compare.py): 106 of 113 units agree; his values for z and ll agree with the gloss; he leaves 76 and 86 unread and has 75 where we read 76.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "The one disagreement (651.02, 76 / 75) re-read at 5x: ours.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Spanish set in the clear sentences and translated (reading.md).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "method": "read from existing decipherment",
+  "method_basis": "George Lasry read these letters first (Dec 2026). Here they are re-read from our own transcription with the grid of targets/ledon1925, held before his file arrived, and three cells from the period glosses; his groups were used only for the comparison.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key": "recovered",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt and reading.md: 10 of 10 cipher words (6 of 10 by the held grid alone; the other 4 need the cells v, z, ll of key_gloss.tsv, given by the period glosses)",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "grades": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "independent verification",
+   "key confirms"
+  ],
+  "first_break": false,
+  "notes": "Same grid as ledon1925: no conflict; three cells it lacks (v, z, ll) read here from the period glosses. No write-up: read by others first.",
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12",
+    "note": "First modern reading of these letters, on The WWI Cipher Repository, with his transcription, groups and translation.",
+    "source": "WWI Cipher Repository; his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b)",
+    "published": true
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-29",
+    "note": "Ciphertext-only recovery of Ignacio Ledón's three-block grid from DCXXI.11.1113.2, targets/ledon1925."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-10-28",
+    "note": "Catalogued DCXXI.11.1113.2, the letter the held grid comes from (targets/ledon1925)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1922",
+    "note": "The pencil glosses of both letters and the slip of 659.2: they give the cells v, z and ll."
+   }
+  ],
+  "key_file": "key_gloss.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.7.651.1",
+    "label": "DCXXI.7.651.1, 3 November 1922",
+    "reading_review": {
+     "grade": "A",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Three cipher words, a name and two places, each fits its sentence; the period glosses agree. One word (en Veracruz) needs the gloss cells v and z."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 3,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Ledón has again been invited by Cándido Aguilar, who is in Veracruz and offers to recognise Díaz; friends there want the government set up in the open sierra; he asks whom to name governor."
+   },
+   {
+    "doc": "DCXXI.7.659.2",
+    "label": "DCXXI.7.659.2, 9 November 1922",
+    "reading_review": {
+     "grade": "B",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Connected sentences; 659.07 has letters left out (millone, dollar); three words need the gloss cells; the period slip agrees."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 7,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "summary": "Ledón went to Veracruz to see C. Aguilar, who had to flee the police; a committee dealing with the oil men was offered four million dollars; he asks whom Díaz authorises to treat with them."
+   }
+  ]
+ }
+}

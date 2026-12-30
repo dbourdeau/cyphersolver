@@ -8,7 +8,9 @@ It says that the Dutch cannot pay the subsidies of the allies. If the King canno
 
 State of the text `1677-05-05`: read since 29 December 2026 (56 of 58 cipher words, 96.6%). No person has checked it.
 
-State of the text `1676-04-06`: read in part, as before the recount. 107 of 108 cipher words count as read (99.1%), 101 (93.5%) by the key alone; see "Recount of 29 December 2026". No person has checked it.
+State of the text `1676-04-06`: read since 30 December 2026. 107 of 108 cipher words count as read (99.1%), 101 (93.5%) by the key alone; see "Recount of 29 December 2026". No person has checked it.
+
+30 December 2026: `1676-04-06` set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
 
 ## System
 
@@ -65,7 +67,7 @@ Chièze says that the 40,000 florins a month cover only the bread wagons and tha
 
 **Not lost either.** The next leaf has a Dutch translation of the time, and Heemskerck's report has the Spanish text in clear (1.01.02 inv. 8585, no. 103). We saw the nature of the Dutch leaf before the decode, and read it only afterwards. The Spanish copy was found after the freeze.
 
-The key above was used unchanged. 100 of 108 cipher words come straight from it. One more, *hazar*, follows since 29 December 2026 from 76 = z, which another letter of Chièze has under a period gloss (*alliez*, `targets/chieze1676_1678`, 0014R 17): 101 of 108. The other seven are listed in `1676-04-06/uncertain_words.md`: slips of the pen and two numbers on which the two transcriptions differ. The clear copy settles all seven; six of them count as read since the recount below. The state "read in part" was set on the count by the key alone (93.5%) and is left as it was. On 29 December we looked at the doubtful numbers again on the full-size image, and a third AI agent copied them without the key or the reading; none of the seven could be closed.
+The key above was used unchanged. 100 of 108 cipher words come straight from it. One more, *hazar*, follows since 29 December 2026 from 76 = z, which another letter of Chièze has under a period gloss (*alliez*, `targets/chieze1676_1678`, 0014R 17): 101 of 108. The other seven are listed in `1676-04-06/uncertain_words.md`: slips of the pen and two numbers on which the two transcriptions differ. The clear copy settles all seven; six of them count as read since the recount below. The state "read in part" was set on the count by the key alone (93.5%); it is read since 30 December 2026. On 29 December we looked at the doubtful numbers again on the full-size image, and a third AI agent copied them without the key or the reading; none of the seven could be closed.
 
 **Recount of 29 December 2026.** Daniel Bourdeau decided in PR #4889 that a word spoilt in the cipher counts as read when a clear copy of the same message gives it, and not when the clear text is another message with other wording.
 

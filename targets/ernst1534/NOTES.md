@@ -1,6 +1,8 @@
 # Duke Ernst of Brunswick-Lüneburg to Landgrave Philip of Hesse, Celle, 24 April 1534, and an undated slip: words in cipher
 
-Status: read in part by the image alone (42 of 48 cipher words, 0.875); 47 of 48 (0.979) when a doubtful sign is settled by the sentence. **Every cipher word was read at the time:** the solution is written above the signs, and the key sheet lies in the same file.
+Status: read since 30 December 2026: 48 of 48 cipher words with the notes of the time. By the image alone it is in part (42 of 48 cipher words, 0.875); 47 of 48 (0.979) when a doubtful sign is settled by the sentence. **Every cipher word was read at the time:** the solution is written above the signs, and the key sheet lies in the same file.
+
+30 December 2026: state set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count).
 
 New are the key sheet in usable form, the transcription and the translation. The file is online; catalogue 1625 says that the key in Nr. 1491 is not.
 

@@ -3,6 +3,8 @@
 Status: already known in clear. The Ministry deciphered these telegrams in 1878, with gaps, and its clear texts are in the file. New here: 149 values of the
 code, tested on a held-out telegram (43 of 46; **the test was not fully blind**, see "Test"), and an explanation of a word that the clerk could not read. No person has checked the images or the readings.
 
+30 December 2026: `9922-54` set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 102 of 104 cipher words, 96 by the key alone.
+
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9922, on Memórica México
 ([PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9922.pdf), SHA-256
 `e340def93774edf385e491735f72aaa214ac1a8f2b3694426670712d7de2b908`). Licence on the record: « Uso educativo no comercial ». The scans are linked, not copied.

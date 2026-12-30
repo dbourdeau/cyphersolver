@@ -3,6 +3,8 @@
 Status: read in part (contributed by Andrew Beling, with AI agents). Every leaf of the series without a running decipherment
 (ff. 324-539) is read; the holes and what would close them are under "Remaining gaps".
 
+30 December 2026: letters 18, 19, 25 and 27 set to read: 98 of 102, 379 of 393, 153 of 154 and 259 of 269. 18, 19 and 27 count words written over the figures at the time (issue #4889); 18, 19 and 25 count figures that a person confirmed on enlarged images. Fifteen of the 28 texts are read.
+
 Holder: University of Pennsylvania Libraries, Kislak Center for Special Collections, Oversize Ms. Codex 534 (despatches of the
 grand-ducal secretariat to Anton Francesco Montauti, 1689-1699, signed "Il gran duca di Toscana"). Online with IIIF:
 https://colenda.library.upenn.edu/items/ark:/81431/p33r0q38d/manifest . No image is in this folder.
