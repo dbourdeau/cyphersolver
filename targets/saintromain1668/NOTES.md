@@ -67,6 +67,6 @@ A word that stands in a clear text of the time of the same message counts as rea
 | | Words of 167 | Share |
 |---|---|---|
 | key alone, as above | 149 | 89.2% |
-| key or decipherment | 166 | 99.4% |
+| key or decipherment | 165 | 98.8% |
 
-Of the 18 words that the key does not give exactly, 17 are counted from the clerk's decipherment, which has them at the same place, correctly written: nine of the ten slips, the three *-ez* words and the five words with `dr` = *o*. *Louer* stays open: the clerk wrote "louer le Roy", and the cipher has no "le". With the nine slips alone the count is 158, one under the bar of 159. The marks in the reading and the open question of the *-ez* sign are unchanged. The decipherment was copied by one reader who knew the expected words; no person has checked it. Rule, copy, table and control: [dudout/count-3012](dudout/count-3012/README.md).
+Of the 18 words that the key does not give exactly, 16 are counted from the clerk's decipherment, which has them at the same place, correctly written: eight of the ten slips, the three *-ez* words and the five words with `dr` = *o*. *Louer* stays open: the clerk wrote "louer le Roy", and the cipher has no "le". *Gré* stays open: a second, blind reader does not settle its first letter (g or q). With the eight slips alone the count is 157, two under the bar of 159. The marks in the reading and the open question of the *-ez* sign are unchanged. The first copy of the decipherment was made knowing the expected words. The second reader, a fresh AI agent without them, has 143 of 150 other words the same and confirms the 16. No person has checked it. Rule, copy, table and control: [dudout/count-3012](dudout/count-3012/README.md).
