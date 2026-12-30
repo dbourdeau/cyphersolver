@@ -19,7 +19,7 @@ In Ethiopian books hidden text is nearly always in ordinary letters, so the page
 |---|---|
 | St Petersburg, IV Ef. 40 | words printed in 1901 as meaningless sounds: spelled backwards; read in full. `targets/ivef40` |
 | Paris, d'Abbadie 96 | our page said the rule was unknown in print; Kebede 2017 has it, and Conti Rossini printed this very leaf and its key in 1927. Corrected. `targets/abbadie96` |
-| Princeton Ethiopic 56, f. 22r-v | a communion chant written backwards round a table of crosses; read in part, in progress. `targets/princeton56` |
+| Princeton Ethiopic 56, f. 22r-v | a communion chant written backwards round a table of crosses; read in part, 74 of 103 signs (30 Dec 2026). `targets/princeton56`, [write-up](https://cyphersolver.com/princeton56.html) |
 | Cambridge Or. 1885, f. 91v, head margin | letters in turn black and red: black ቃል ሥጋ ኮነ, "the Word became flesh" (John 1:14), red the same words turned about, "flesh became the Word". One letter is damaged. Solved on the page; no target made. |
 
 ## Dates
