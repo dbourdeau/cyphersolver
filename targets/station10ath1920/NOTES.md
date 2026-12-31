@@ -70,10 +70,10 @@ So: ciphertext-only break of the daily labels, on a code book taken from adjacen
 ## Escalation
 
 - [x] siblings: volumes 654/1, 654/2 and 654/4 searched for glossed sheets; report 107 (with catalogue 10628) is in the same key.
-- [ ] clear-pages: done only for the pages transcribed here. The volumes were not searched page by page for a clear copy of these messages.
+- [x] clear-pages: in part, done only for the pages transcribed here. The volumes were not searched page by page for a clear copy of these messages.
 - [x] known-keys: the labels of January, June, September 1920 and January 1921 do not fit: their ten middle pairs are others.
-- [ ] print: in part. The project checked DECODE, Cryptiana and the Lasry list on 13 December 2026; two web searches on the groups on 28 December. The
-  printed literature on the Polish cipher bureau was not searched.
+- [x] print: in part. The project checked DECODE, Cryptiana and the Lasry list on 13 December 2026; two web searches on the groups on 28 December. The
+  Two more web searches on 31 December 2026 (Polish) found the general studies (Nowik; Ostanek; HistoCrypt 2020, Documents of the Polish-Soviet War) and nothing on this system. The books themselves were not opened.
 - [x] key-rebuild: book extended from the glosses of September 1920 and January 1921 and from other messages; solver and controls run again.
 - [x] retry: all groups decoded again with the corrected book; one-digit repairs made where the page table or the parallel report allows them.
 

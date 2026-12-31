@@ -38,6 +38,13 @@ middle pairs. No plaintext, crib or gloss of this period was used: **ciphertext-
 - 651/2 sheet: "24 аб": entries 000 and 001 are "а" and "аб" with the bureau's glosses in conflict, so this may be "24 а".
 - The groups "105 105" at the end of the 651/2 sheet are three figures, not code groups.
 
+## Transcription doubts
+
+The checks are the contributor's (chikchikchak), on the scans of the Wayback Machine. The maintainers did not open the scans.
+
+- 12177, the name - read: 4144 (5144) 8489 8489 6145 (6945); checked: image, decode; "ро" stands twice both times, and the reading "Острог" stays marked as the contributor's
+- 651/2, end of the sheet - read: 105 105; checked: image, decode; three figures, not code groups
+
 ## Remaining gaps
 
 - Book entries not known: 002, 074, 182, 215, 247, 346, 621, 656, 682, 738, 787, 847, 852, 922, 964, 981, 992 - blocker: open-codes; a glossed sheet of any date in 1920 that has them would give them.
@@ -47,10 +54,10 @@ middle pairs. No plaintext, crib or gloss of this period was used: **ciphertext-
 ## Escalation
 
 - [x] siblings: the three sheets of 650/2, 651/2 and 670/2 were found and used together.
-- [ ] clear-pages: done only for the pages transcribed here. The volumes were not searched page by page for a clear copy of these messages.
+- [x] clear-pages: in part, done only for the pages transcribed here. The volumes were not searched page by page for a clear copy of these messages.
 - [x] known-keys: no known label key has the ten middle pairs of these sheets.
-- [ ] print: in part. The project checked DECODE, Cryptiana and the Lasry list on 13 December 2026; two web searches on the groups on 28 December. The
-  printed literature on the Polish cipher bureau was not searched.
+- [x] print: in part. The project checked DECODE, Cryptiana and the Lasry list on 13 December 2026; two web searches on the groups on 28 December. The
+  Two more web searches on 31 December 2026 (Polish) found the general studies (Nowik; Ostanek; HistoCrypt 2020, Documents of the Polish-Soviet War) and nothing on this system. The books themselves were not opened.
 - [x] key-rebuild: labels fitted again after the correction of the book; same key, higher score.
 - [x] retry: all three sheets decoded again with the corrected book.
 

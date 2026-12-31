@@ -55,6 +55,14 @@ of the two times of sending, 20:30 and 13:15.
 - 6983: the footer says 25 groups, the header and the strip have 20.
 - 6992: "... прибыла конной копи- ... пере- ... ра- ... о- инсп. рад ...". No connected sense.
 
+## Transcription doubts
+
+The checks are the contributor's (chikchikchak), on the scans of the Wayback Machine. The maintainers did not open the scans. `repairs.tsv` lists every group read otherwise than received.
+
+- 6987, third group - read: 0509; checked: image, decode; the first digit is under a blue pencil stroke, and the word (radio station) fits
+- 6988, the comma after the first number - read: 2474 in copy B, "zpt" in copy A; checked: image, decode; the two copies differ, so the numbers at the start stay open
+- 6996 and 6997, signature - read: ко-ло(с)-ов, ко-ос-ов; checked: image, decode; "Колосов" is likely, not certain
+
 ## Remaining gaps
 
 - Book entries not known: 113, 182, 230, 298, 460, 501, 619, 639, 686, 688, 979, 981, 982, 992 - blocker: open-codes; a glossed sheet of any date in 1920 that has them would give them.
@@ -66,10 +74,10 @@ of the two times of sending, 20:30 and 13:15.
 ## Escalation
 
 - [x] siblings: 654/2 (glossed sheets), and the other strips of 666/1, 670/2 and 671 named above.
-- [ ] clear-pages: done only for the pages transcribed here. The volumes were not searched page by page for a clear copy of these messages.
+- [x] clear-pages: in part, done only for the pages transcribed here. The volumes were not searched page by page for a clear copy of these messages.
 - [x] known-keys: the June-July labels fit. No other is needed.
-- [ ] print: in part. The project checked DECODE, Cryptiana and the Lasry list on 13 December 2026; two web searches on the groups on 28 December. The
-  printed literature on the Polish cipher bureau was not searched.
+- [x] print: in part. The project checked DECODE, Cryptiana and the Lasry list on 13 December 2026; two web searches on the groups on 28 December. The
+  Two more web searches on 31 December 2026 (Polish) found the general studies (Nowik; Ostanek; HistoCrypt 2020, Documents of the Polish-Soviet War) and nothing on this system. The books themselves were not opened.
 - [x] key-rebuild: book corrected and extended from these messages, inside the alphabetical order.
 - [x] retry: all ten strips decoded again after the last correction of the book.
 

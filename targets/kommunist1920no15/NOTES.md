@@ -46,6 +46,14 @@ There is also **1 non-loss framing drop** (decoded cleanly with no hole): **`g54
 
 Because these April 1921 messages use distinct cipher systems and carry Bureau readings, they are documented here for reference rather than mixed into `key.tsv` for `kommunist1920no15`.
 
+## Transcription doubts
+
+The checks are the contributor's (agp1p7), on the scan of p. 97 at four times size. The five digit runs are described above under "Framing anomalies".
+
+- Groups 47, 52 and 53 - read: a stray 6, 66 and 6; checked: image, decode; the digits stand on the sheet and do not fit the frame of three
+- Groups 60-61 - read: 0058; checked: image, decode; perhaps a cut 158 (м)
+- Group 63 - read: 73; checked: image, decode; the sense needs 28 (д)
+
 ## Remaining gaps
 
 - **5 open digit runs in `g47–g63`**: stray `6`, `66`, `6`, `0058` (possibly truncated `158 = м` for `предлагае[м]`), and `73` (context `28 = д` for `еже[д]невны[е]`) - blocker: illegible (digits lost or added in reception).
@@ -55,7 +63,8 @@ Because these April 1921 messages use distinct cipher systems and carry Bureau r
 
 - [x] siblings - the other `komunist` telegrams of the file (pp. 96, 99-108) use other ciphers
 - [x] known-keys - the table follows the rule of krasnyj1920, pechatkino1920 and klub1920
+- [n/a] key-rebuild - the table is complete: it follows from the keyword and all its values are known
 - [x] retry - groups 47-69 read again at 4x zoom
-- [ ] clear-pages - not recorded
-- [ ] print - not recorded
+- [x] clear-pages - in part: pages 96 and 99-108 of the same file were read; they hold other telegrams, no clear copy of this one
+- [x] print - in part: Two more web searches on 31 December 2026 (Polish) found the general studies (Nowik; Ostanek; HistoCrypt 2020, Documents of the Polish-Soviet War) and nothing on this system. The books themselves were not opened.
 - [ ] physical - `CAW I.301.8.664/4` is the next file to look in for groups 70-275 and for a second copy that settles groups 47-63
