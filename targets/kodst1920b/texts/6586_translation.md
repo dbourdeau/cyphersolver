@@ -1,3 +1,11 @@
-# Translation: Polish General Staff (NDWP Division II) to Military Plenipotentiary in London, 29 July 1920: two-key Kod St I cipher telegram 31883 (Sz. No. 31799/II) reporting frontline positions along the Styr and Dniepr-Bug Canal, Allied missions in Warsaw, and the 30 July armistice delegation (CAW-WBH I.301.8.640/5 p. 72, catalogue 6586)
+# Catalogue 6586: English translation
+
+## Translation
+
+The line of the front runs along the […], further toward […] through Beresteczko along the Styr to […], […] to Uhrynowicz-[…]l Dniepr-Bug, […], Ty[koc]in, Oso[…]. […] Allied missions are staying in Warsaw, examining the situation and [a decision] regarding aid for Pol[…]; on 30 July representatives of Supreme Command are departing to conclude an armistice. Immediately communicate all news regarding Polish-Soviet negotiat[…] […] together with the text[…] of the exchang[…] notes. […] data, […] so that […] that they are known.
+
+George Lasry's translation of his full text (https://www.ww1ciphers.com/m/1741). It also renders words that stand in square brackets, as unconfirmed, in the Polish.
+
+## Our earlier translation
 
 [...] of the front [...] along the [...], further toward [...] through Beresteczko along the Styr to [...], [...] to Uhrynowicz-[...]l Dniepr-Bug, [...], Oso[...]. [...] Allied missions are staying in Warsaw, examining the situation and [...] regarding aid for Pol[...]; on 30 July representatives of Supreme Command are departing to conclude an armistice. Immediately communicate all news regarding Polish-Soviet negotiat[...] [...] together with the text[...] of the exchang[...] notes. [...] data, [...] so that [...] knows [...].

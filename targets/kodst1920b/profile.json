@@ -1127,7 +1127,7 @@
     },
     {
       "id": "6422",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF p. 61 (Sz. No. 57311/II, disp. 56015)",
       "date": "1920-12-10",
       "year": 1920,
@@ -1671,7 +1671,7 @@
     },
     {
       "id": "6507",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF p. 101 (Sz. No. 34318/II, disp. 34318)",
       "date": "1920-08-05",
       "year": 1920,
@@ -2283,7 +2283,7 @@
     },
     {
       "id": "6664",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 7, PDF p. 43 (Sz. No. 41778/II, disp. 42451)",
       "date": "1920-09-17",
       "year": 1920,
@@ -2317,7 +2317,7 @@
     },
     {
       "id": "6667",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 7, PDF p. 49 (Sz. No. 41790/II, disp. 42991)",
       "date": "1920-09-18",
       "year": 1920,
@@ -2827,7 +2827,7 @@
     },
     {
       "id": "6755",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 1, PDF p. 122 (Ew/7 No. 3805/II, disp. 3805/II)",
       "date": "1920-01-28",
       "year": 1920,
@@ -3911,6 +3911,12 @@
       "technique": [
         "key matching"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "reading",
+      "what": "Adopted George Lasry's fuller readings of 25 telegrams (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)). A word counts only when each of its letters comes from key.tsv or from a value that also stands in a second telegram; the rest is bracketed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -3938,19 +3944,20 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py, docs/_replay.py --check (0.0% unmarked across all 113 dispatches), targets/kodst1920b/replay.py self-check, and per-dispatch dual 5,000-trial disjoint Polish lexicon controls (0/5,000 exceedances)."
     },
-    "fraction_read": 0.535,
+    "fraction_read": 0.573,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by targets/kodst1920b/replay.py count() (same space-separated rule as targets/kodst1920/replay.py): 3696 of 6906 words exact (53.5%), 3210 holes across 113 dispatches; 0.0% unmarked on docs/_replay.py --check. Includes the values of George Lasry (ww1ciphers m/2145) verified in lasry_verification.tsv for catalogue 6735 (20 of his 23 further code units: 5 by key.tsv grade-C values, 15 by consistency in our corpus), applied to that dispatch only by replay.py's overlay.",
+    "fraction_read_source": "Measured by targets/kodst1920b/replay.py count() (31 Dec 2026): 3,903 of 6,816 words exact (57.3%), 2,913 holes across 113 dispatches, after George Lasry's fuller readings of 25 dispatches were adopted (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)). Values counted: key.tsv grades A and B, and the values of lasry_verification.tsv marked key or consistency, in their own dispatch only. Before: 3696 of 6906 (53.5%).",
     "texts": [
       {
         "doc": "6256",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (56 of 105 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1344) with every word that our key or a second telegram does not confirm in brackets: 59 of 103 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Chief of General Staff Rozwadowski to Polish Military Mission in London, 8 November 1920: Kod St I cipher telegram 50631 (Sz. No. 51288/II) explaining Major [...]ałkowski's stay and combat withdrawal from Wilno alongside a Lithuanian division (CAW-WBH I.301.8.640/1 p. 30, catalogue 6256)",
         "transcription": [
@@ -3961,9 +3968,9 @@
         "translation": "texts/6256_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.533,
-        "cipher_words": 105,
-        "holes": 49
+        "read_share": 0.573,
+        "cipher_words": 103,
+        "holes": 44
       },
       {
         "doc": "6257",
@@ -4468,10 +4475,11 @@
         "doc": "6383",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (25 of 44 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1517) with every word that our key or a second telegram does not confirm in brackets: 26 of 42 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Polish General Staff (NDWP Division II) to Military Attaché in Brussels, 12 October 1920: 5-digit-packed Kod St I cipher telegram 45835 (Sz. No. 45896/II) on the Zbrucz front and operational demarcation with Gen. Pavlenko's Ukrainian forces (CAW-WBH I.301.8.640/3 p. 14, catalogue 6383)",
         "transcription": [
@@ -4482,9 +4490,9 @@
         "translation": "texts/6383_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.568,
-        "cipher_words": 44,
-        "holes": 19
+        "read_share": 0.619,
+        "cipher_words": 42,
+        "holes": 16
       },
       {
         "doc": "6384",
@@ -4637,10 +4645,11 @@
         "doc": "6421",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (66 of 130 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1463) with every word that our key or a second telegram does not confirm in brackets: 75 of 125 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Gen. Kuliński (NDWP) to Col. Matuszewski in Riga, 11 December 1920: two-part 5-digit-packed Kod St I cipher telegram 57564 (Sz. No. 57323/II) on Bolshevik neutral-zone incursion pursuing Bałachowicz and Voldemaras's Geneva demand to cancel the Wilno plebiscite (CAW-WBH I.301.8.640/2 p. 60, catalogue 6421)",
         "transcription": [
@@ -4651,9 +4660,9 @@
         "translation": "texts/6421_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.508,
-        "cipher_words": 130,
-        "holes": 64
+        "read_share": 0.6,
+        "cipher_words": 125,
+        "holes": 50
       },
       {
         "doc": "6422",
@@ -4665,10 +4674,18 @@
         "reading": "texts/6422_reading.md",
         "translation": "texts/6422_translation.md",
         "language": "Polish",
-        "state": "decoded, not read",
-        "read_share": 0.409,
-        "cipher_words": 66,
-        "holes": 39
+        "state": "read in part",
+        "read_share": 0.607,
+        "cipher_words": 61,
+        "holes": 24,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1464) with every word that our key or a second telegram does not confirm in brackets: 37 of 61 words stand. The sentences hold together around the holes; the bracketed words are not readings."
+        }
       },
       {
         "doc": "6424",
@@ -4762,10 +4779,11 @@
         "doc": "6438",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (59 of 94 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1603) with every word that our key or a second telegram does not confirm in brackets: 61 of 92 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Polish General Staff (NDWP Division II) to Lt. Michalski in Sevastopol, 11 June 1920: three-key 4-digit Kod St I cipher telegram 23681 (Sz. No. 23980/II) urging an unofficial approach to Gen. Wrangel on launching a Crimean offensive during heavy Ukrainian-front fighting (CAW-WBH I.301.8.640/3 p. 124, catalogue 6438)",
         "transcription": [
@@ -4776,9 +4794,9 @@
         "translation": "texts/6438_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.628,
-        "cipher_words": 94,
-        "holes": 35
+        "read_share": 0.663,
+        "cipher_words": 92,
+        "holes": 31
       },
       {
         "doc": "6440",
@@ -4909,10 +4927,11 @@
         "doc": "6498",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (21 of 40 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1746) with every word that our key or a second telegram does not confirm in brackets: 22 of 38 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Polish General Staff (NDWP Division II) to Maj. Myszkowski in Riga, 30 July 1920: Kod St I circular operational communique 32665 (Sz. No. 32548/II) on southern counteraction, northern fighting, prisoners and machine guns taken, with Riga cipher addendum (CAW-WBH I.301.8.640/5 pp. 81-82, catalogue 6498)",
         "transcription": [
@@ -4923,9 +4942,9 @@
         "translation": "texts/6498_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.525,
-        "cipher_words": 40,
-        "holes": 19
+        "read_share": 0.579,
+        "cipher_words": 38,
+        "holes": 16
       },
       {
         "doc": "6499",
@@ -5003,19 +5022,28 @@
         "reading": "texts/6507_reading.md",
         "translation": "texts/6507_translation.md",
         "language": "Polish",
-        "state": "decoded, not read",
-        "read_share": 0.447,
-        "cipher_words": 123,
-        "holes": 68
+        "state": "read in part",
+        "read_share": 0.683,
+        "cipher_words": 101,
+        "holes": 32,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1763) with every word that our key or a second telegram does not confirm in brackets: 69 of 101 words stand. The sentences hold together around the holes; the bracketed words are not readings."
+        }
       },
       {
         "doc": "6513",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (13 of 23 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1776) with every word that our key or a second telegram does not confirm in brackets: 14 of 22 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Maj. Tadeusz Schaetzel (NDWP Division II) to Capt. Bogusławski in Reval (Tallinn), 12 August 1920: Kod St I cipher telegram 35823 (Sz. No. 35255/II) relaying Witek's departure from Warsaw for Reval before 20 August and requesting details on a prior dispatch (CAW-WBH I.301.8.640/5 p. 120, catalogue 6513)",
         "transcription": [
@@ -5026,9 +5054,9 @@
         "translation": "texts/6513_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.565,
-        "cipher_words": 23,
-        "holes": 10
+        "read_share": 0.636,
+        "cipher_words": 22,
+        "holes": 8
       },
       {
         "doc": "6514",
@@ -5063,9 +5091,9 @@
         "translation": "texts/6552_translation.md",
         "language": "Polish",
         "state": "decoded, not read",
-        "read_share": 0.395,
-        "cipher_words": 38,
-        "holes": 23
+        "read_share": 0.59,
+        "cipher_words": 39,
+        "holes": 16
       },
       {
         "doc": "6556",
@@ -5093,10 +5121,11 @@
         "doc": "6561",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (14 of 29 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1831) with every word that our key or a second telegram does not confirm in brackets: 16 of 29 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Polish General Staff (NDWP Division II) to Military Attaché in Bucharest, 25 August 1920: 5-digit-packed Kod St I cipher telegram 38335 (Sz. No. 37477/II) on the Ukrainian question and existing agreements (CAW-WBH I.301.8.640/6 p. 63, catalogue 6561)",
         "transcription": [
@@ -5107,9 +5136,9 @@
         "translation": "texts/6561_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.483,
+        "read_share": 0.552,
         "cipher_words": 29,
-        "holes": 15
+        "holes": 13
       },
       {
         "doc": "6562",
@@ -5166,9 +5195,9 @@
         "translation": "texts/6565_translation.md",
         "language": "Polish",
         "state": "decoded, not read",
-        "read_share": 0.455,
-        "cipher_words": 55,
-        "holes": 30
+        "read_share": 0.529,
+        "cipher_words": 51,
+        "holes": 24
       },
       {
         "doc": "6574",
@@ -5240,10 +5269,11 @@
         "doc": "6582",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (90 of 170 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1881) with every word that our key or a second telegram does not confirm in brackets: 111 of 163 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Polish General Staff (NDWP Division II) to Military Attaché in Bucharest, 5 September 1920: three-key 5-digit-packed Kod St I cipher telegram 39099 (Sz. No. 38999/II) on diplomatic negotiations for railway transit of two Ukrainian divisions ([...] troops) across Romania (CAW-WBH I.301.8.640/6 p. 126, catalogue 6582)",
         "transcription": [
@@ -5254,18 +5284,19 @@
         "translation": "texts/6582_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.529,
-        "cipher_words": 170,
-        "holes": 80
+        "read_share": 0.681,
+        "cipher_words": 163,
+        "holes": 52
       },
       {
         "doc": "6586",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (44 of 78 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1741) with every word that our key or a second telegram does not confirm in brackets: 47 of 76 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Polish General Staff (NDWP Division II) to Military Plenipotentiary in London, 29 July 1920: two-key Kod St I cipher telegram 31883 (Sz. No. 31799/II) reporting frontline positions along the Styr and Dniepr-Bug Canal, Allied missions in Warsaw, and the 30 July armistice delegation (CAW-WBH I.301.8.640/5 p. 72, catalogue 6586)",
         "transcription": [
@@ -5276,9 +5307,9 @@
         "translation": "texts/6586_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.564,
-        "cipher_words": 78,
-        "holes": 34
+        "read_share": 0.618,
+        "cipher_words": 76,
+        "holes": 29
       },
       {
         "doc": "6589",
@@ -5378,10 +5409,18 @@
         "reading": "texts/6664_reading.md",
         "translation": "texts/6664_translation.md",
         "language": "Polish",
-        "state": "decoded, not read",
-        "read_share": 0.421,
-        "cipher_words": 38,
-        "holes": 22
+        "state": "read in part",
+        "read_share": 0.6,
+        "cipher_words": 35,
+        "holes": 14,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1915) with every word that our key or a second telegram does not confirm in brackets: 21 of 35 words stand. The sentences hold together around the holes; the bracketed words are not readings."
+        }
       },
       {
         "doc": "6667",
@@ -5393,10 +5432,18 @@
         "reading": "texts/6667_reading.md",
         "translation": "texts/6667_translation.md",
         "language": "Polish",
-        "state": "decoded, not read",
-        "read_share": 0.497,
-        "cipher_words": 153,
-        "holes": 77
+        "state": "read in part",
+        "read_share": 0.673,
+        "cipher_words": 150,
+        "holes": 49,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1920) with every word that our key or a second telegram does not confirm in brackets: 101 of 150 words stand. The sentences hold together around the holes; the bracketed words are not readings."
+        }
       },
       {
         "doc": "6688",
@@ -5461,10 +5508,11 @@
         "doc": "6727",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (48 of 85 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/2125) with every word that our key or a second telegram does not confirm in brackets: 56 of 79 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "NDWP Division II to Polish Military Attaché in Helsinki and Capt. Myszkowski in Riga, 15 January 1920: twin-encrypted 4-digit Kod St I cipher telegram Ew/6 No. 62/II on the Dźwińsk offensive, Estonian-Bolshevik armistice, and transfer of Soviet brigades (CAW-WBH I.301.8.652/1 pp. 18 & 21, catalogue 6727)",
         "transcription": [
@@ -5475,9 +5523,9 @@
         "translation": "texts/6727_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.565,
-        "cipher_words": 85,
-        "holes": 37
+        "read_share": 0.709,
+        "cipher_words": 79,
+        "holes": 23
       },
       {
         "doc": "6728",
@@ -5527,10 +5575,11 @@
         "doc": "6734",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (85 of 150 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/2144) with every word that our key or a second telegram does not confirm in brackets: 107 of 142 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "NDWP Division II to Polish Military Attaché in Bucharest, 8 January 1920: three-part 4-digit Kod St I cipher telegram Ew/4 No. 318/II probing Romania's policy toward Ukraine after Denikin's defeat, readiness against a Bolshevik offensive, and attaché reciprocity (CAW-WBH I.301.8.652/1 p. 53, catalogue 6734)",
         "transcription": [
@@ -5541,9 +5590,9 @@
         "translation": "texts/6734_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.567,
-        "cipher_words": 150,
-        "holes": 65
+        "read_share": 0.754,
+        "cipher_words": 142,
+        "holes": 35
       },
       {
         "doc": "6735",
@@ -5630,10 +5679,11 @@
         "doc": "6741",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (45 of 88 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/2158) with every word that our key or a second telegram does not confirm in brackets: 56 of 84 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "NDWP Division II to Polish Military Attaché in Budapest, 9 January 1920: two-part 4-digit Kod St I cipher telegram Ew/3 No. 1311/II auditing infantry order-of-battle discrepancies and division dispositions (CAW-WBH I.301.8.652/1 pp. 76-77, catalogue 6741)",
         "transcription": [
@@ -5644,9 +5694,9 @@
         "translation": "texts/6741_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.511,
-        "cipher_words": 88,
-        "holes": 43
+        "read_share": 0.667,
+        "cipher_words": 84,
+        "holes": 28
       },
       {
         "doc": "6746",
@@ -5702,10 +5752,18 @@
         "reading": "texts/6755_reading.md",
         "translation": "texts/6755_translation.md",
         "language": "Polish",
-        "state": "decoded, not read",
-        "read_share": 0.461,
-        "cipher_words": 141,
-        "holes": 76
+        "state": "read in part",
+        "read_share": 0.646,
+        "cipher_words": 127,
+        "holes": 45,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/2187) with every word that our key or a second telegram does not confirm in brackets: 82 of 127 words stand. The sentences hold together around the holes; the bracketed words are not readings."
+        }
       },
       {
         "doc": "6790",
@@ -5777,9 +5835,9 @@
         "translation": "texts/6793_translation.md",
         "language": "Polish",
         "state": "decoded, not read",
-        "read_share": 0.467,
-        "cipher_words": 107,
-        "holes": 57
+        "read_share": 0.554,
+        "cipher_words": 112,
+        "holes": 50
       },
       {
         "doc": "6794",
@@ -5836,9 +5894,9 @@
         "translation": "texts/6803_translation.md",
         "language": "Polish",
         "state": "decoded, not read",
-        "read_share": 0.5,
-        "cipher_words": 32,
-        "holes": 16
+        "read_share": 0.512,
+        "cipher_words": 41,
+        "holes": 20
       },
       {
         "doc": "6805",
@@ -5991,9 +6049,9 @@
         "translation": "texts/6848_translation.md",
         "language": "Polish",
         "state": "decoded, not read",
-        "read_share": 0.396,
-        "cipher_words": 53,
-        "holes": 32
+        "read_share": 0.553,
+        "cipher_words": 47,
+        "holes": 21
       },
       {
         "doc": "7007",
@@ -6109,9 +6167,9 @@
         "translation": "texts/7028_translation.md",
         "language": "Polish",
         "state": "decoded, not read",
-        "read_share": 0.457,
-        "cipher_words": 46,
-        "holes": 25
+        "read_share": 0.61,
+        "cipher_words": 41,
+        "holes": 16
       },
       {
         "doc": "7031",
@@ -6183,10 +6241,11 @@
         "doc": "7059",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (55 of 103 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1656) with every word that our key or a second telegram does not confirm in brackets: 58 of 104 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Polish General Staff (NDWP Division II) to Military Attaché in Riga, 3 July 1920: three-key Kod St I cipher telegram 27383 (Sz. No. 27745/II) on Col. Hartman's inquiry into Latvian military action in case of a Bolshevik offensive (CAW-WBH I.301.8.640/4 p. 73, catalogue 7059)",
         "transcription": [
@@ -6197,18 +6256,19 @@
         "translation": "texts/7059_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.534,
-        "cipher_words": 103,
-        "holes": 48
+        "read_share": 0.558,
+        "cipher_words": 104,
+        "holes": 46
       },
       {
         "doc": "7062",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #3323 (AI agent, for the maintainers); not a person",
+          "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
           "reader_kind": "model",
-          "date": "2026-12-23",
-          "note": "Read as Polish against the decode (52 of 99 words). Connected service prose from the published Kod St I table, with holes; the bracketed words are holes, not readings. The English was checked by bracket counts, not read in full for every telegram."
+          "independent": false,
+          "note": "Read as Polish: George Lasry's fuller text (https://www.ww1ciphers.com/m/1663) with every word that our key or a second telegram does not confirm in brackets: 65 of 96 words stand. The sentences hold together around the holes; the bracketed words are not readings."
         },
         "label": "Gen. Haller (NDWP) to Capt. Myszkowski in Riga, 4 July 1920: urgent Kod St I cipher telegram 28400/II (Sz. 27776/II) announcing the start of the Bolshevik Dvina-Berezina offensive and requesting a Latvian counterattack from Prydruisk-Tschurilowo and toward Połock (CAW-WBH I.301.8.640/4 p. 82, catalogue 7062)",
         "transcription": [
@@ -6219,9 +6279,9 @@
         "translation": "texts/7062_translation.md",
         "language": "Polish",
         "state": "read in part",
-        "read_share": 0.525,
-        "cipher_words": 99,
-        "holes": 47
+        "read_share": 0.677,
+        "cipher_words": 96,
+        "holes": 31
       },
       {
         "doc": "7164",
@@ -6285,7 +6345,7 @@
     ],
     "gaps": [
       {
-        "item": "3210 words with unvalued 4-digit Kod St I codebook units, Grade-C/disputed entries, or supplied Polish inflections across 113 dispatches",
+        "item": "2913 words with unvalued 4-digit Kod St I codebook units, Grade-C/disputed entries, or supplied Polish inflections across 113 dispatches",
         "blocker": "no-key-material",
         "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; only Grade A and Grade B entries of targets/kodst1920/key.tsv are treated as confirmed."
       }
@@ -6327,6 +6387,14 @@
         "covers": "ww1ciphers readings, list of 30 Dec 2026",
         "source": "https://www.ww1ciphers.com/m/2145",
         "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): Warsaw to Vienna, 8 January 1920 (No. 434/II) — catalogue 6735 (https://www.ww1ciphers.com/m/2145). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 (lasry_verification.tsv): of 23 further code units he reads in 6735, 20 are verified (5 by grade-C values already in key.tsv, 15 by the same value fitting at least two places of our corpus) and are now counted in 6735's reading and in fraction_read; 3 one-off values (publik, polow, świat) are plausible, not counted."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "fuller readings of 25 telegrams, list of 31 Dec 2026",
+        "source": "https://www.ww1ciphers.com/code/polish-kod-st-i-1920",
+        "note": "Further code values and fuller readings of 6498, 6565, 6734, 6741, 6727, 6755, 6793, 6803, 6848, 6438, 7028, 7059, 7062, 6586, 6507, 6513, 6552, 6561, 6582, 6664, 6667, 6383, 6256, 6422, 6421 on ww1ciphers.com, adopted here at his request (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)); each value is in lasry_verification.tsv."
       }
     ]
   }

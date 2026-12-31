@@ -1,6 +1,6 @@
 # Kod St I, the Polish General Staff code of 1919-1920: two hundred and twelve outgoing telegrams, January to December 1920
 
-Status: read in part. Across the **46 telegrams at or above 60% that build sentences**, the folder yields 1,139 of 1,665 cipher words (68.4%, 526 holes) by the key alone and **1,167 of 1,665 (70.1%, 498 holes)** when recounted under PR #4889 with the outgoing transmission drafts on disk (see the Clear-copy recount section at the end; both counts stay side by side). The other **166 telegrams** (3,266 of 6,832 cipher words, 47.8%, 3,566 holes; 163 under 60%, including 6559 at 57.8% and 6732 at 42.9%, and 6264, 6398 and 6651, which pass 60% but build no sentences) are marked **decoded, not read** and excluded from the reading total. Across all 212 sheets combined: 4,405 of 8,497 cipher words (51.8%, 4,092 holes) by the key alone and 4,433 of 8,497 (52.2%, 4,064 holes) with outgoing drafts. Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. 1,225 of 1,755 cipher words (69.8%, 530 holes) across the 48 telegrams at or above 60% that build sentences (1,197 of 1,755 by the key and the confirmed values of George Lasry alone, plus 28 words verified against outgoing drafts). The other 164 hold 3,245 of 6,728 (48.2%, 3,483 holes) and are marked decoded, not read. All 212 sheets: 4,442 of 8,483 (52.4%, 4,041 holes) by the key and those values, 4,470 of 8,483 (52.7%) with the drafts. Counts of 31 December 2026, after George Lasry's fuller readings of 23 telegrams were adopted (last section). 6264, 6398, 6651, 7009 and 6666 pass 60% but build no sentences. The Clear-copy recount section below gives the counts of 30 December, before that.
 A related order helps with 6756. The text of 6442, the order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 
@@ -65,10 +65,10 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6831](texts/6831_reading.md) | Ew/4 10060/II | 6 Mar 1920 | Bucharest | 34 | 19 | 44.1% | decoded, not read | [English](texts/6831_translation.md) |
 | [6309](texts/6309_reading.md) | disp. 53355 | 16 Nov 1920 | Riga | 17 | 9 | 47.1% | decoded, not read | [English](texts/6309_translation.md) |
 | [6358](texts/6358_reading.md) | disp. 53664 | 23 Nov 1920 | Paris | 19 | 11 | 42.1% | decoded, not read | [English](texts/6358_translation.md) |
-| [6369](texts/6369_reading.md) | disp. 57532 | 10 Dec 1920 | Constantinople | 29 | 16 | 44.8% | decoded, not read | [English](texts/6369_translation.md) |
+| [6369](texts/6369_reading.md) | disp. 57532 | 10 Dec 1920 | Constantinople | 28 | 13 | 53.6% | decoded, not read | [English](texts/6369_translation.md) |
 | [6370](texts/6370_reading.md) | disp. 56073 | 8 Dec 1920 | Bern | 40 | 19 | 52.5% | decoded, not read | [English](texts/6370_translation.md) |
 | [6375](texts/6375_reading.md) | disp. 44128 | 1 Oct 1920 | Helsinki | 20 | 10 | 50.0% | decoded, not read | [English](texts/6375_translation.md) |
-| [6381](texts/6381_reading.md) | disp. 45542 | 3 Oct 1920 | Sevastopol for Lieutenant Michalski | 46 | 18 | 60.9% | read in part | [English](texts/6381_translation.md) |
+| [6381](texts/6381_reading.md) | disp. 45542 | 3 Oct 1920 | Sevastopol for Lieutenant Michalski | 46 | 17 | 63.0% | read in part | [English](texts/6381_translation.md) |
 | [6391](texts/6391_reading.md) | disp. 49433 | 29 Oct 1920 | Riga | 13 | 7 | 46.2% | decoded, not read | [English](texts/6391_translation.md) |
 | [6480](texts/6480_reading.md) | disp. 31810 | 24 Jul 1920 | Gdańsk | 38 | 13 | 65.8% | read in part | [English](texts/6480_translation.md) |
 | [6493](texts/6493_reading.md) | disp. 31746 | 28 Jul 1920 | Riga | 24 | 10 | 58.3% | decoded, not read | [English](texts/6493_translation.md) |
@@ -84,14 +84,14 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6733](texts/6733_reading.md) | 438/II W.M.20 | 20 Jan 1920 | Rome | 57 | 24 | 57.9% | decoded, not read | [English](texts/6733_translation.md) |
 | [6739](texts/6739_reading.md) | Ew/3 1127/II | 13 Jan 1920 | Vienna | 42 | 25 | 40.5% | decoded, not read | [English](texts/6739_translation.md) |
 | [6745](texts/6745_reading.md) | Ew/2 1910/II | 12 Jan 1920 | Gdańsk | 28 | 17 | 39.3% | decoded, not read | [English](texts/6745_translation.md) |
-| [6750](texts/6750_reading.md) | Ew/4 2877/II | 30 Jan 1920 | Bucharest | 39 | 25 | 35.9% | decoded, not read | [English](texts/6750_translation.md) |
+| [6750](texts/6750_reading.md) | Ew/4 2877/II | 30 Jan 1920 | Bucharest | 39 | 24 | 38.5% | decoded, not read | [English](texts/6750_translation.md) |
 | [6752](texts/6752_reading.md) | Ew/4 3179/II | 21 Jan 1920 | Belgrade | 23 | 14 | 39.1% | decoded, not read | [English](texts/6752_translation.md) |
 | [6754](texts/6754_reading.md) | Ew/1 3312/II | 21 Jan 1920 | Stockholm | 29 | 16 | 44.8% | decoded, not read | [English](texts/6754_translation.md) |
 | [6835](texts/6835_reading.md) | Ew/7 10797/II | 20 Mar 1920 | Washington, DC | 36 | 16 | 55.6% | decoded, not read | [English](texts/6835_translation.md) |
 | [6846](texts/6846_reading.md) | Ew/7 12189/II | 2 Apr 1920 | Washington, DC | 28 | 18 | 35.7% | decoded, not read | [English](texts/6846_translation.md) |
 | [6851](texts/6851_reading.md) | Ew/4 12711/II | 26 Mar 1920 | Budapest and Bucharest | 48 | 29 | 39.6% | decoded, not read | [English](texts/6851_translation.md) |
 | [6402](texts/6402_reading.md) | disp. 46948 | 19 Oct 1920 | Bucharest | 44 | 23 | 47.7% | decoded, not read | [English](texts/6402_translation.md) |
-| [6449](texts/6449_reading.md) | disp. 23951/II | 9 Jun 1920 | Kyiv, Third Army command | 44 | 14 | 68.2% | read in part | [English](texts/6449_translation.md) |
+| [6449](texts/6449_reading.md) | disp. 23951/II | 9 Jun 1920 | Kyiv, Third Army command | 43 | 12 | 72.1% | read in part | [English](texts/6449_translation.md) |
 | [6511](texts/6511_reading.md) | disp. 34955 | 10 Aug 1920 | Riga | 28 | 11 | 60.7% | read in part | [English](texts/6511_translation.md) |
 | [6551](texts/6551_reading.md) | disp. 36671 | 19 Aug 1920 | Helsinki | 14 | 9 | 35.7% | decoded, not read | [English](texts/6551_translation.md) |
 | [6560](texts/6560_reading.md) | disp. 37904 | 22 Aug 1920 | Bucharest | 64 | 30 | 53.1% | decoded, not read | [English](texts/6560_translation.md) |
@@ -110,7 +110,7 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [7058](texts/7058_reading.md) | disp. 27069 | 2 Jul 1920 | Sevastopol | 40 | 20 | 50.0% | decoded, not read | [English](texts/7058_translation.md) |
 | [7166](texts/7166_reading.md) | disp. 29172 | 12 Jul 1920 | Sevastopol | 46 | 13 | 71.7% | read in part | [English](texts/7166_translation.md) |
 | [6376](texts/6376_reading.md) | disp. 44823 | 2 Oct 1920 | Constantinople | 19 | 5 | 73.7% | read in part | [English](texts/6376_translation.md) |
-| [6753](texts/6753_reading.md) | Ew/4 3240/II | 23 Jan 1920 | Bucharest | 36 | 16 | 55.6% | decoded, not read | [English](texts/6753_translation.md) |
+| [6753](texts/6753_reading.md) | Ew/4 3240/II | 23 Jan 1920 | Bucharest | 36 | 17 | 52.8% | decoded, not read | [English](texts/6753_translation.md) |
 | [6303](texts/6303_reading.md) | disp. 51293 | 12 Nov 1920 | Copenhagen | 25 | 13 | 48.0% | decoded, not read | [English](texts/6303_translation.md) |
 | [6312](texts/6312_reading.md) | disp. 54460 | 30 Nov 1920 | Washington | 15 | 7 | 53.3% | decoded, not read | [English](texts/6312_translation.md) |
 | [6397](texts/6397_reading.md) | disp. 48448 | 27 Oct 1920 | Vienna | 37 | 17 | 54.1% | decoded, not read | [English](texts/6397_translation.md) |
@@ -119,26 +119,26 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [7019](texts/7019_reading.md) | disp. 25018 | 12 Jun 1920 | Kraków | 34 | 18 | 47.1% | decoded, not read | [English](texts/7019_translation.md) |
 | [7170](texts/7170_reading.md) | disp. 29232 | 13 Jul 1920 | Gdańsk | 23 | 8 | 65.2% | read in part | [English](texts/7170_translation.md) |
 | [6270](texts/6270_reading.md) | disp. 53094 | 20 Nov 1920 | Helsingfors | 13 | 6 | 53.8% | decoded, not read | [English](texts/6270_translation.md) |
-| [6314](texts/6314_reading.md) | disp. 55131 | 29 Nov 1920 | Vienna | 30 | 15 | 50.0% | decoded, not read | [English](texts/6314_translation.md) |
-| [6363](texts/6363_reading.md) | disp. 57344 | 17 Dec 1920 | Bucharest | 52 | 33 | 36.5% | decoded, not read | [English](texts/6363_translation.md) |
+| [6314](texts/6314_reading.md) | disp. 55131 | 29 Nov 1920 | Vienna | 30 | 14 | 53.3% | decoded, not read | [English](texts/6314_translation.md) |
+| [6363](texts/6363_reading.md) | disp. 57344 | 17 Dec 1920 | Bucharest | 50 | 31 | 38.0% | decoded, not read | [English](texts/6363_translation.md) |
 | [6393](texts/6393_reading.md) | disp. 45760 | 5 Oct 1920 | Riga | 32 | 15 | 53.1% | decoded, not read | [English](texts/6393_translation.md) |
-| [6403](texts/6403_reading.md) | disp. 47733 | 14 Oct 1920 | Bucharest | 31 | 20 | 35.5% | decoded, not read | [English](texts/6403_translation.md) |
+| [6403](texts/6403_reading.md) | disp. 47733 | 14 Oct 1920 | Bucharest | 31 | 18 | 41.9% | decoded, not read | [English](texts/6403_translation.md) |
 | [6420](texts/6420_reading.md) | disp. 57553 | 12 Dec 1920 | Matuszewski in Riga | 65 | 24 | 63.1% | read in part | [English](texts/6420_translation.md) |
 | [6467](texts/6467_reading.md) | disp. 29412 | 16 Jul 1920 | Riga | 40 | 21 | 47.5% | decoded, not read | [English](texts/6467_translation.md) |
-| [6504](texts/6504_reading.md) | disp. 33568 | 4 Aug 1920 | Gdańsk | 31 | 18 | 41.9% | decoded, not read | [English](texts/6504_translation.md) |
+| [6504](texts/6504_reading.md) | disp. 33568 | 4 Aug 1920 | Gdańsk | 31 | 16 | 48.4% | decoded, not read | [English](texts/6504_translation.md) |
 | [6566](texts/6566_reading.md) | disp. 38259a | 29 Aug 1920 | Riga | 43 | 19 | 55.8% | decoded, not read | [English](texts/6566_translation.md) |
 | [6587](texts/6587_reading.md) | disp. 28071 | 1 Aug 1920 | London | 25 | 11 | 56.0% | decoded, not read | [English](texts/6587_translation.md) |
 | [6686](texts/6686_reading.md) | disp. 44341 | 26 Sep 1920 | Washington | 18 | 11 | 38.9% | decoded, not read | [English](texts/6686_translation.md) |
 | [6691](texts/6691_reading.md) | disp. 44098 | 30 Sep 1920 | Sevastopol | 43 | 19 | 55.8% | decoded, not read | [English](texts/6691_translation.md) |
-| [7014](texts/7014_reading.md) | disp. 24730 | 18 Jun 1920 | Helsinki | 13 | 8 | 38.5% | decoded, not read | [English](texts/7014_translation.md) |
+| [7014](texts/7014_reading.md) | disp. 24730 | 18 Jun 1920 | Helsinki | 12 | 6 | 50.0% | decoded, not read | [English](texts/7014_translation.md) |
 | [7016](texts/7016_reading.md) | disp. 24882 | 19 Jun 1920 | Sevastopol | 27 | 13 | 51.9% | decoded, not read | [English](texts/7016_translation.md) |
 | [6491](texts/6491_reading.md) | disp. 17610 | 27 Jul 1920 | Washington | 35 | 18 | 48.6% | decoded, not read | [English](texts/6491_translation.md) |
 | [6267](texts/6267_reading.md) | disp. 51860 | 8 Nov 1920 | Reval | 26 | 15 | 42.3% | decoded, not read | [English](texts/6267_translation.md) |
 | [6306](texts/6306_reading.md) | disp. 53252 | 23 Nov 1920 | Riga | 15 | 9 | 40.0% | decoded, not read | [English](texts/6306_translation.md) |
 | [6308](texts/6308_reading.md) | disp. 53091 | 20 Nov 1920 | Riga | 46 | 22 | 52.2% | decoded, not read | [English](texts/6308_translation.md) |
-| [6317](texts/6317_reading.md) | disp. 51297 | 8 Nov 1920 | Vienna | 19 | 12 | 36.8% | decoded, not read | [English](texts/6317_translation.md) |
+| [6317](texts/6317_reading.md) | disp. 51297 | 8 Nov 1920 | Vienna | 18 | 10 | 44.4% | decoded, not read | [English](texts/6317_translation.md) |
 | [6359](texts/6359_reading.md) | disp. 54587 | 29 Nov 1920 | Paris | 29 | 14 | 51.7% | decoded, not read | [English](texts/6359_translation.md) |
-| [6361](texts/6361_reading.md) | disp. 57147 | 12 Dec 1920 | Paris | 21 | 13 | 38.1% | decoded, not read | [English](texts/6361_translation.md) |
+| [6361](texts/6361_reading.md) | disp. 57147 | 12 Dec 1920 | Paris | 21 | 11 | 47.6% | decoded, not read | [English](texts/6361_translation.md) |
 | [6390](texts/6390_reading.md) | disp. 49478 | 29 Oct 1920 | Riga | 47 | 24 | 48.9% | decoded, not read | [English](texts/6390_translation.md) |
 | [6399](texts/6399_reading.md) | disp. 45996 | 10 Oct 1920 | Vienna | 32 | 16 | 50.0% | decoded, not read | [English](texts/6399_translation.md) |
 | [6401](texts/6401_reading.md) | disp. 49891 | 26 Oct 1920 | Bucharest | 47 | 23 | 51.1% | decoded, not read | [English](texts/6401_translation.md) |
@@ -146,7 +146,7 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6429](texts/6429_reading.md) | disp. 2174 | 2 Jun 1920 | Reval for Captain Bogusławski | 75 | 33 | 56.0% | decoded, not read | [English](texts/6429_translation.md) |
 | [6437](texts/6437_reading.md) | disp. 23569 | 8 Jun 1920 | Riga | 22 | 9 | 59.1% | decoded, not read | [English](texts/6437_translation.md) |
 | [6443](texts/6443_reading.md) | disp. 46800 | 12 Oct 1920 | Paris | 16 | 10 | 37.5% | decoded, not read | [English](texts/6443_translation.md) |
-| [6465](texts/6465_reading.md) | disp. 28068 | 14 Jul 1920 | Riga | 60 | 26 | 56.7% | decoded, not read | [English](texts/6465_translation.md) |
+| [6465](texts/6465_reading.md) | disp. 28068 | 14 Jul 1920 | Riga | 60 | 24 | 60.0% | read in part | [English](texts/6465_translation.md) |
 | [6476](texts/6476_reading.md) | disp. 31164 | 23 Jul 1920 | Riga | 64 | 27 | 57.8% | decoded, not read | [English](texts/6476_translation.md) |
 | [6649](texts/6649_reading.md) | disp. 41331 | 10 Sep 1920 | Tallinn | 21 | 6 | 71.4% | read in part | [English](texts/6649_translation.md) |
 | [6656](texts/6656_reading.md) | disp. 41758 | 17 Sep 1920 | Riga | 64 | 29 | 54.7% | decoded, not read | [English](texts/6656_translation.md) |
@@ -167,33 +167,33 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6500](texts/6500_reading.md) | disp. 31886 | 31 Jul 1920 | Bucharest | 12 | 6 | 50.0% | decoded, not read | [English](texts/6500_translation.md) |
 | [6555](texts/6555_reading.md) | disp. 37441 | 22 Aug 1920 | Helsinki | 19 | 10 | 47.4% | decoded, not read | [English](texts/6555_translation.md) |
 | [6557](texts/6557_reading.md) | disp. 37943 | 25 Aug 1920 | Budapest | 22 | 9 | 59.1% | decoded, not read | [English](texts/6557_translation.md) |
-| [6652](texts/6652_reading.md) | disp. 41733 | 13 Sep 1920 | Washington | 33 | 20 | 39.4% | decoded, not read | [English](texts/6652_translation.md) |
+| [6652](texts/6652_reading.md) | disp. 41733 | 13 Sep 1920 | Washington | 33 | 18 | 45.5% | decoded, not read | [English](texts/6652_translation.md) |
 | [6658](texts/6658_reading.md) | disp. 40905 | 18 Sep 1920 | Rome | 29 | 17 | 41.4% | decoded, not read | [English](texts/6658_translation.md) |
 | [6668](texts/6668_reading.md) | disp. 42967 | 18 Sep 1920 | Copenhagen | 73 | 39 | 46.6% | decoded, not read | [English](texts/6668_translation.md) |
 | [6687](texts/6687_reading.md) | disp. 44072 | 27 Sep 1920 | Gdańsk | 19 | 10 | 47.4% | decoded, not read | [English](texts/6687_translation.md) |
-| [7163](texts/7163_reading.md) | disp. 28706 | 9 Jul 1920 | London | 31 | 14 | 54.8% | decoded, not read | [English](texts/7163_translation.md) |
+| [7163](texts/7163_reading.md) | disp. 28706 | 9 Jul 1920 | London | 31 | 11 | 64.5% | read in part | [English](texts/7163_translation.md) |
 | [6265](texts/6265_reading.md) | disp. 51284 | 12 Nov 1920 | Reval | 40 | 21 | 47.5% | decoded, not read | [English](texts/6265_translation.md) |
 | [6272](texts/6272_reading.md) | disp. 54481 | 30 Nov 1920 | the Polish mission in Riga | 89 | 48 | 46.1% | decoded, not read | [English](texts/6272_translation.md) |
-| [6298](texts/6298_reading.md) | disp. 52146 | 14 Nov 1920 | Sevastopol | 66 | 36 | 45.5% | decoded, not read | [English](texts/6298_translation.md) |
+| [6298](texts/6298_reading.md) | disp. 52146 | 14 Nov 1920 | Sevastopol | 65 | 34 | 47.7% | decoded, not read | [English](texts/6298_translation.md) |
 | [6377](texts/6377_reading.md) | disp. 48433 | 26 Oct 1920 | Sevastopol | 37 | 19 | 48.6% | decoded, not read | [English](texts/6377_translation.md) |
 | [6389](texts/6389_reading.md) | disp. 50144 | 28 Oct 1920 | Riga | 61 | 37 | 39.3% | decoded, not read | [English](texts/6389_translation.md) |
 | [6395](texts/6395_reading.md) | disp. 47586 | 19 Oct 1920 | Washington | 57 | 36 | 36.8% | decoded, not read | [English](texts/6395_translation.md) |
 | [6398](texts/6398_reading.md) | disp. 49166 | 26 Oct 1920 | Vienna | 23 | 8 | 65.2% | decoded, not read | [English](texts/6398_translation.md) |
 | [6417](texts/6417_reading.md) | disp. 58409 | 18 Dec 1920 | Matuszewski in Riga | 93 | 52 | 44.1% | decoded, not read | [English](texts/6417_translation.md) |
 | [6425](texts/6425_reading.md) | disp. 55460 | 5 Dec 1920 | Matuszewski in Riga | 61 | 35 | 42.6% | decoded, not read | [English](texts/6425_translation.md) |
-| [6516](texts/6516_reading.md) | disp. 35933 | 13 Aug 1920 | Sevastopol | 83 | 44 | 47.0% | decoded, not read | [English](texts/6516_translation.md) |
+| [6516](texts/6516_reading.md) | disp. 35933 | 13 Aug 1920 | Sevastopol | 83 | 41 | 50.6% | decoded, not read | [English](texts/6516_translation.md) |
 | [6550](texts/6550_reading.md) | disp. 36957 | 19 Aug 1920 | Bucharest | 30 | 17 | 43.3% | decoded, not read | [English](texts/6550_translation.md) |
 | [6576](texts/6576_reading.md) | disp. 38963 | 2 Sep 1920 | Tallinn | 52 | 35 | 32.7% | decoded, not read | [English](texts/6576_translation.md) |
 | [6581](texts/6581_reading.md) | disp. 39868 | 4 Sep 1920 | Tallinn | 26 | 9 | 65.4% | read in part | [English](texts/6581_translation.md) |
 | [6583](texts/6583_reading.md) | disp. 39903a | 4 Sep 1920 | Rome | 40 | 17 | 57.5% | decoded, not read | [English](texts/6583_translation.md) |
 | [6584](texts/6584_reading.md) | disp. 39478 | 4 Sep 1920 | Riga | 66 | 31 | 53.0% | decoded, not read | [English](texts/6584_translation.md) |
 | [6653](texts/6653_reading.md) | disp. 43261 | 21 Sep 1920 | Sevastopol | 53 | 28 | 47.2% | decoded, not read | [English](texts/6653_translation.md) |
-| [6666](texts/6666_reading.md) | disp. 43355 | 17 Sep 1920 | Helsinki | 51 | 22 | 56.9% | decoded, not read | [English](texts/6666_translation.md) |
+| [6666](texts/6666_reading.md) | disp. 43355 | 17 Sep 1920 | Helsinki | 51 | 20 | 60.8% | decoded, not read | [English](texts/6666_translation.md) |
 | [6679](texts/6679_reading.md) | disp. 43967 | 22 Sep 1920 | Riga | 41 | 18 | 56.1% | decoded, not read | [English](texts/6679_translation.md) |
 | [6684](texts/6684_reading.md) | disp. 43943 | 22 Sep 1920 | Riga and Tallinn | 35 | 18 | 48.6% | decoded, not read | [English](texts/6684_translation.md) |
 | [6685](texts/6685_reading.md) | disp. 42791 | 25 Sep 1920 | Tallinn | 25 | 15 | 40.0% | decoded, not read | [English](texts/6685_translation.md) |
-| [6690](texts/6690_reading.md) | disp. 44130 | 29 Sep 1920 | Bucharest | 72 | 33 | 54.2% | decoded, not read | [English](texts/6690_translation.md) |
-| [7009](texts/7009_reading.md) | disp. 24845 | 15 Jun 1920 | Reval | 39 | 18 | 53.8% | decoded, not read | [English](texts/7009_translation.md) |
+| [6690](texts/6690_reading.md) | disp. 44130 | 29 Sep 1920 | Bucharest | 71 | 31 | 56.3% | decoded, not read | [English](texts/6690_translation.md) |
+| [7009](texts/7009_reading.md) | disp. 24845 | 15 Jun 1920 | Reval | 36 | 12 | 66.7% | decoded, not read | [English](texts/7009_translation.md) |
 | [7011](texts/7011_reading.md) | disp. 24853 | 16 Jun 1920 | Riga | 64 | 21 | 67.2% | read in part | [English](texts/7011_translation.md) |
 | [7029](texts/7029_reading.md) | disp. 26602 | 27 Jun 1920 | Vienna | 27 | 13 | 51.9% | decoded, not read | [English](texts/7029_translation.md) |
 | [6474](texts/6474_reading.md) | disp. 26057 | 21 Jul 1920 | Budapest and Bucharest | 40 | 12 | 70.0% | read in part | [English](texts/6474_translation.md) |
@@ -207,11 +207,11 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6295](texts/6295_reading.md) | disp. 53009 | 15 Nov 1920 | Riga | 107 | 58 | 45.8% | decoded, not read | [English](texts/6295_translation.md) |
 | [6324](texts/6324_reading.md) | disp. 52413/Int | 1 Nov 1920 | Bucharest | 162 | 75 | 53.7% | decoded, not read | [English](texts/6324_translation.md) |
 | [6418](texts/6418_reading.md) | disp. 57592 | 14 Dec 1920 | Matuszewski in Riga | 187 | 120 | 35.8% | decoded, not read | [English](texts/6418_translation.md) |
-| [6423](texts/6423_reading.md) | disp. 57524 | 8 Dec 1920 | Matuszewski in Riga | 159 | 86 | 45.9% | decoded, not read | [English](texts/6423_translation.md) |
+| [6423](texts/6423_reading.md) | disp. 57524 | 8 Dec 1920 | Matuszewski in Riga | 156 | 77 | 50.6% | decoded, not read | [English](texts/6423_translation.md) |
 | [6442](texts/6442_reading.md) | disp. 47233 | 15 Oct 1920 | Paris | 261 | 76 | 70.9% | read in part | [English](texts/6442_translation.md) |
 | [7162](texts/7162_reading.md) | disp. 28569 | 8 Jul 1920 | Paris | 226 | 130 | 42.5% | decoded, not read | [English](texts/7162_translation.md) |
 | [6400](texts/6400_reading.md) | disp. 50322 | 29 Oct 1920 | Bucharest | 45 | 32 | 28.9% | decoded, not read | [English](texts/6400_translation.md) |
-| [6406](texts/6406_reading.md) | disp. 48405 | 23 Oct 1920 | Rome | 20 | 11 | 45.0% | decoded, not read | [English](texts/6406_translation.md) |
+| [6406](texts/6406_reading.md) | disp. 48405 | 23 Oct 1920 | Rome | 20 | 10 | 50.0% | decoded, not read | [English](texts/6406_translation.md) |
 | [6548](texts/6548_reading.md) | disp. 35346 | 14 Aug 1920 | Gdańsk | 25 | 13 | 48.0% | decoded, not read | [English](texts/6548_translation.md) |
 | [6651](texts/6651_reading.md) | disp. 41528 | 10 Sep 1920 | Helsinki and Tallinn | 39 | 15 | 61.5% | decoded, not read | [English](texts/6651_translation.md) |
 | [6661](texts/6661_reading.md) | disp. 42765 | 15 Sep 1920 | Budapest | 15 | 6 | 60.0% | read in part | [English](texts/6661_translation.md) |
@@ -2060,3 +2060,37 @@ Following the maintainers' review of PR #5363 (30 December 2026):
 | **All 212 sheets combined** | **8,497** | **4,405 (51.8%)** | **4,433 (52.2%)** | **+28** | **4,064** | folder stays `read in part` |
 
 The draft scans were not re-opened for this recount; every counted word is verified in context against `texts/*_draft.txt` on disk by `python3 targets/kodst1920/recount.py --check`. Both `python3 targets/kodst1920/replay.py` and `python3 targets/kodst1920/recount.py --check` verify the key-alone counts, draft-recounted totals, the 46-text reading total (`1,167/1,665 = 0.701`), and `SHA256SUMS`.
+
+## George Lasry's fuller readings (31 December 2026)
+
+He asked us to take his fuller readings of these telegrams (George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md)). Each was matched to our document by its code units. His running text is now the reading; our earlier one is kept below it in the same file. A word counts as read only when every letter comes from `key.tsv` or from a value that he also reads in a second, different telegram, and the reading agrees with the key output on `docs/_replay.py`; every other word is in square brackets. The second-telegram test shows that a value fits more than one context. It is weaker than a clear text, since both contexts come from the same table of his. `lasry_verification.tsv` lists each value; `key.tsv` is unchanged. 1 value(s) that stand in one telegram only are marked plausible and not counted.
+
+At 60% or more but still decoded, not read: 7009 (most of its sentences lack their verb or object); 6666 (the verbs and objects of its three sentences are open).
+
+| Telegram | Request | ww1ciphers | Words before | Words now | State |
+|---|---|---|---:|---:|---|
+| 6753 | R079 | [m/2185](https://www.ww1ciphers.com/m/2185) | 20 / 36 | 19 / 36 (0.528) | decoded, not read |
+| 6750 | R080 | [m/2182](https://www.ww1ciphers.com/m/2182) | 14 / 39 | 15 / 39 (0.385) | decoded, not read |
+| 6449 | R084 | [m/1600](https://www.ww1ciphers.com/m/1600) | 30 / 44 | 31 / 43 (0.721) | read in part |
+| 7009 | R085 | [m/1616](https://www.ww1ciphers.com/m/1616) | 21 / 39 | 24 / 36 (0.667) | decoded, not read |
+| 7014 | R086 | [m/1624](https://www.ww1ciphers.com/m/1624) | 5 / 13 | 6 / 12 (0.500) | decoded, not read |
+| 7163 | R089 | [m/1676](https://www.ww1ciphers.com/m/1676) | 17 / 31 | 20 / 31 (0.645) | read in part (was decoded, not read) |
+| 6465 | R091 | [m/1696](https://www.ww1ciphers.com/m/1696) | 34 / 60 | 36 / 60 (0.600) | read in part (was decoded, not read) |
+| 6504 | R094 | [m/1756](https://www.ww1ciphers.com/m/1756) | 13 / 31 | 15 / 31 (0.484) | decoded, not read |
+| 6516 | R096 | [m/1781](https://www.ww1ciphers.com/m/1781) | 39 / 83 | 42 / 83 (0.506) | decoded, not read |
+| 6652 | R102 | [m/1899](https://www.ww1ciphers.com/m/1899) | 13 / 33 | 15 / 33 (0.455) | decoded, not read |
+| 6666 | R103 | [m/1917](https://www.ww1ciphers.com/m/1917) | 29 / 51 | 31 / 51 (0.608) | decoded, not read |
+| 6683 | R104 | [m/1937](https://www.ww1ciphers.com/m/1937) | 31 / 50 | 31 / 50 (0.620) | read in part |
+| 6690 | R105 | [m/1955](https://www.ww1ciphers.com/m/1955) | 39 / 72 | 40 / 71 (0.563) | decoded, not read |
+| 6381 | R106 | [m/1514](https://www.ww1ciphers.com/m/1514) | 28 / 46 | 29 / 46 (0.630) | read in part |
+| 6403 | R108 | [m/1555](https://www.ww1ciphers.com/m/1555) | 11 / 31 | 13 / 31 (0.419) | decoded, not read |
+| 6406 | R110 | [m/1558](https://www.ww1ciphers.com/m/1558) | 9 / 20 | 10 / 20 (0.500) | decoded, not read |
+| 6317 | R112 | [m/1406](https://www.ww1ciphers.com/m/1406) | 7 / 19 | 8 / 18 (0.444) | decoded, not read |
+| 6298 | R113 | [m/1380](https://www.ww1ciphers.com/m/1380) | 30 / 66 | 31 / 65 (0.477) | decoded, not read |
+| 6314 | R114 | [m/1403](https://www.ww1ciphers.com/m/1403) | 15 / 30 | 16 / 30 (0.533) | decoded, not read |
+| 6423 | R116 | [m/1465](https://www.ww1ciphers.com/m/1465) | 73 / 159 | 79 / 156 (0.506) | decoded, not read |
+| 6369 | R117 | [m/1448](https://www.ww1ciphers.com/m/1448) | 13 / 29 | 15 / 28 (0.536) | decoded, not read |
+| 6361 | R118 | [m/1424](https://www.ww1ciphers.com/m/1424) | 8 / 21 | 10 / 21 (0.476) | decoded, not read |
+| 6363 | R119 | [m/1427](https://www.ww1ciphers.com/m/1427) | 19 / 52 | 19 / 50 (0.380) | decoded, not read |
+
+The requests for his other Kod St I telegrams that raised nothing by this count, and the reason for each, are in `research/ww1ciphers_lasry_2026-12-31/ledger.md`.
