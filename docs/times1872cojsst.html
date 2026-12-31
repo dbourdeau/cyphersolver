@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Oxford plays Cambridge: a cipher notice in The Times, 22 June 1872</title>
+<meta name="description" content="A personal notice in The Times of 22 June 1872 under the initials C.O.J.S.S.T. Someone asks to come up on the twenty-fourth, when Oxford plays Cambridge. The key was found from the cipher alone.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">yd3j Kzbkn6 lqfs2 Hfvgn46o3<br>when Oxford plays Cambridge<br>a 3 &middot; e 4 &middot; i 6 &middot; u 2</div>
+  <p class="kicker">The Times, London &middot; simple substitution &middot; 22 June 1872 &middot; key recovered from the cipher alone</p>
+  <h1>When Oxford plays Cambridge: a notice in The Times, 22 June 1872</h1>
+  <p class="sub">&ldquo;My dearest one, many thanks for both.&rdquo;</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (21 of 26 words)</span></p>
+<dl>
+  <dt>The notice</dt><dd>Three lines of cipher in the personal column of The Times, Saturday 22 June 1872, p. 1, column 2. The heading is a row of initials, C.O.J.S.S.T. The writer and the reader are not known.</dd>
+  <dt>The cipher</dt><dd>Each letter always has the same sign. The alphabet is cut into three runs and each run is turned. Where the result is a vowel, a figure is printed.</dd>
+  <dt>How the key was found</dt><dd>From the cipher alone, with a solver that allows for misread letters.</dd>
+  <dt>How sure</dt><dd>The 22 values that the solver found all follow one rule. The match of Oxford against Cambridge was played on 24 and 25 June 1872, as the notice says.</dd>
+  <dt>Still open</dt><dd>Four words with letters that the print does not show clearly, and the last letter, D or H.</dd>
+  <dt>Credit</dt><dd>Andrew Sabo (Sydney), working with Claude.</dd>
+</dl>
+</div>
+
+<h2 id="reading"><span class="num">01</span> The notice and its reading</h2>
+<figure class="creveal" data-src="reveal/times1872cojsst.json"></figure>
+<p>These are the letters as the contributor read them on the page, before he had the solution. Word breaks are as printed, and the last D is the signature.</p>
+<p class="ct" translate="no">rs 63fn32v kj3 rfjs vdfjp2 bkn gkvd 6k yn4v3 4vv364fv3q4 4b rs nrv4jc wl kj vy3jva bkwnvd y4qq 6k yd3j kzbkn6 lqfs2 hfvgn46o3 3r3n vd4j3 D</p>
+<blockquote><p>My dearest one, many thanks for both. Do write [immediately] if my [coming] up on twenty fourth will do, when Oxford plays [Cambridge]. [Ever] thine, [D. or H.]</p></blockquote>
+<p>[Square brackets] mark a word with at least one letter that the print does not show as the key needs it. So 21 of 26 words count (80.8%).</p>
+<p>The writer asks for a quick answer: may I come up to town on the twenty-fourth, for the cricket match at Lord&rsquo;s? The notice came out two days before it.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<tr><th>Clear letters</th><th>Turned by</th><th>Cipher signs</th></tr>
+<tr><td>a b c d e f g h i</td><td>5</td><td>f g h 6 3 b c d 4</td></tr>
+<tr><td>j k l m n o p q r</td><td>5</td><td>5 p q r j k l m n</td></tr>
+<tr><td>s t u v w x y z</td><td>2</td><td>2 v w x y z s t</td></tr>
+</table>
+<p>Figures stand for vowels: 3 for a, 4 for e, 6 for i, 5 for o and 2 for u. So <i>e</i> gives a, printed 3, and <i>s</i> gives u, printed 2. The letters j, q and z do not occur in the notice. The letter v occurs once, in <i>ever</i>, where the print shows another sign. These four values come from the rule only.</p>
+
+<h2 id="check"><span class="num">03</span> What was checked</h2>
+<ul>
+<li><b>The key and the count.</b> We rebuilt the rule and applied it with our own script to the letters as read on the page.</li>
+<li><b>The machine text of the column.</b> The Agony Column corpus of the project Ciphers of The Times has a rough machine transcription of the same notice. It was made without the solution, and it agrees with the contributor in most letters. It has <i>vysivs</i>, with the s that <i>twenty</i> needs.</li>
+<li><b>The open words.</b> <i>Immediately</i>, <i>coming</i>, <i>Cambridge</i> and <i>ever</i> need nine letters that the contributor did not read on the page. The machine text gives one of them, in <i>immediately</i>. For <i>coming</i> both have NRv where the key needs hkr. So the fault may be in the print or in the writer&rsquo;s own cipher.</li>
+<li><b>Not checked.</b> We have not seen the page: the Times Digital Archive needs a library login. No person has compared the letters with the print. Jean Palmer&rsquo;s book <i>The Agony Column Codes &amp; Ciphers</i> (2005) may have a solution; nobody here has seen it, so we do not say that this is the first one.</li>
+</ul>
+
+<h2 id="credit"><span class="num">04</span> Who did what</h2>
+<ul>
+<li><b>Andrew Sabo</b> (Sydney), working with Claude: the letters from the page, the key and the reading (<a href="https://github.com/dbourdeau/cyphersolver/issues/3469" rel="noopener">issue #3469</a>, 24 December 2026; text CC BY 4.0, code MIT).</li>
+<li>The notice was number 10610 of our catalogue, from the Agony Column corpus.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>The Times (London), 22 June 1872, p. 1, column 2, personal notices. The page is in the Times Digital Archive and is not shown here.</li>
+<li>Agony Column corpus, <a href="https://libraryponders.github.io/resources.html" rel="noopener">Ciphers of The Times</a>, file 0FFO-1872-JUN22-001.txt.</li>
+<li>Other cipher notices of The Times on this site: <a href="times1874kate.html">KATE to FRANK, 1874</a>, <a href="blackseal1874.html">Black Seal, 1874</a>, <a href="timesfanny1853.html">Fanny, 1853</a>. They have other keys.</li>
+</ul>
+<p class="muted">Transcription, key, script and notes are in the folder <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/times1872cojsst">targets/times1872cojsst</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
