@@ -2,6 +2,8 @@
 
 By zoomequipd, with Claude (Anthropic) AI agents. Worked out 26-27 December 2026, sent 31 December 2026.
 
+Jacob H. Allspaugh, a Union soldier, kept a pencil diary and wrote some lines of it in signs of his own. Each sign stands for one letter of plain English. Later someone, probably Allspaugh, went over some of those lines in purple pencil to hide them. This folder shows how we took the purple off, how we worked out the signs, and what 17 of the lines say.
+
 Andrew Beling deciphered this diary first (22 December 2026, `../NOTES.md`). We were working on the same pages, got our key on 26 December without having opened that entry, and only read it to prepare this folder. It adds:
 
 1. **A method**: how the later strokes were taken off and the signs cut out, and a solver that recovers such a key with no crib, no guessed word and no dictionary, from uncertain copies.
@@ -67,9 +69,11 @@ After that the lines were read by eye with the key, and sense settled some signs
 
 ## 3. Tests of the key
 
+"Learnt blind" below means that the computer worked out the key without being shown any reading. To see whether a key is real, we compare its score with the scores of the same signs in shuffled order, which hold no message. "z" says how far above the shuffled ones it lies: 2 could still be luck, 7 or more could not.
+
 **Can be rerun from this folder**
 
-- `python check.py` (numpy only, seconds). A key was learnt blind on 48 lines that are *not* in `signs.tsv` (725 signs, 14 pages) and applied unchanged to the 17 lines that are. It gives 71% of the letters of our reading, with whole phrases coming out by themselves: `togethisvashing`, `ihadent`, `challline`, `imeinyou`. Its score is above all 100 shuffles of the signs inside their lines (z about 10) and above all 100 random re-dealings of the key's letters. The learning itself cannot be rerun here, because the 48 lines are held back; the learnt table is `blind_key.tsv`. The split was made for this folder, by which lines may be shown, after both groups had been read.
+- `python check.py` (numpy only, seconds). A key was learnt blind on 48 lines that are *not* in `signs.tsv` (725 signs, 14 pages) and applied unchanged to the 17 lines that are. It gives 71% of the letters of our reading, with whole phrases coming out by themselves: `togethisvashing` (to get his washing), `ihadent` (I hadent), `challline` (chalk line). Its score is above all 100 shuffles of the signs inside their lines (z about 10) and above all 100 keys made by dealing the same letters out at random. The learning itself cannot be rerun here, because the 48 lines are held back; the learnt table is `blind_key.tsv`. The split was made for this folder, by which lines may be shown, after both groups had been read.
 - `python demo.py TEXTFILE` (needs numba). Enciphers English with a made-up key, spoils it and solves it. With 25% look-alike confusion and 8% misreading: 81% of letters right; with 35% and 10%: 73% (one run each, on J. Q. Adams's writings, `../../jqa/ford_writingsofjohnqu04wort.txt`).
 
 **From our own files, not rerunnable here**
@@ -95,18 +99,18 @@ Are the added strokes corrections, a second message, or covering?
 
 **They are covering, for the purple.** The text is in the first strokes, and the added ones spoil it.
 
-- *Test without any reading.* A key was learnt blind on lines with no added strokes at all. Each altered sign was then scored in its line twice, by its first strokes and by the shape it has with the added ones. The first strokes fit better on **16 of 19** purple signs. About 9 would be expected if the added strokes were the message and about 17 if the first strokes are; simulated p about 0.00003, treating the signs as independent.
+- *Test without any reading.* A key was learnt blind on lines with no added strokes at all. Each altered sign was then scored in its line twice, by its first strokes and by the shape it has with the added ones. The first strokes fit better on **16 of 19** purple signs. About 9 would be expected if the added strokes were the message and about 17 if the first strokes are; by luck a result this good would come up about 3 times in 100,000 (simulated, treating the signs as independent).
 - *A smaller version that can be rerun* is part 2 of `check.py`: 12 of 15 on the lines shown here. Read with the purple included, the lines turn to nonsense: they hold no second message.
 - *No correction found.* No purple stroke mends a word in any line we could read. Some stand alone between letters, where they only add a false sign.
 - *The same purple crosses out a line of ordinary writing* on page 768166 (the picture above).
 
-**The grey ones are less certain.** They act the same way where they can be tested (7 of 9 signs, 4 expected if they were the message, p about 0.04), but they could be the same pencil in the same sitting, and at least one is a true slip, struck out and rewritten.
+**The grey ones are less certain.** They act the same way where they can be tested (7 of 9 signs, 4 expected if they were the message; luck alone would do that about 4 times in 100), but they could be the same pencil in the same sitting, and at least one is a true slip, struck out and rewritten.
 
 **Who did it? Probably Allspaugh.** This is not proved: a short stroke shows no handwriting.
 
 - He used purple pencil himself in the same diary. Back pages 11 to 13 of the 1865 volume are written in it ([852071](https://digital.lib.uiowa.edu/node/852071), [293019](https://digital.lib.uiowa.edu/node/293019), [689896](https://digital.lib.uiowa.edu/node/689896)), and one of those notes is signed "H. A.".
 - A purple remark on the entry of 22 March 1865 ([164729](https://digital.lib.uiowa.edu/node/164729)) reads "This was as we got reports H.A.". Two entries of June 1865 ([128281](https://digital.lib.uiowa.edu/node/128281)) are headed "Private" in purple.
-- The colour matches. Shares of light absorbed in red, green and blue: .339 .427 .235 for the purple on cipher page 768166, and .336-.339 .444-.448 .214-.220 on his own purple pages in the same volume, with the same darkness. That is as close as the spread within one page. The purple on the 1864 pages is darker and wider, on other paper, so it says less.
+- The colour matches. Of all the light the purple on cipher page 768166 takes away, 34% is red, 43% green and 24% blue. On his own purple pages in the same volume it is 34%, 44 to 45% and 21 to 22%, and the pencil is equally dark. That is as close as the spread within one page. The purple on the 1864 pages is darker and wider, on other paper, so it says less.
 - He was going over the diary for readers. Back page 12 says: "We must tell on the boys, as they can enjoy it now if told against them. H. A."
 
 So the likeliest story is that he returned to the diary later, with others in mind, and disguised some of what he had once written in cipher. When he did so is not known.
@@ -136,9 +140,9 @@ The quotations in plain English are from the diary pages at the Iowa Digital Lib
 
 ## 7. Lines shown, and lines held back
 
-`signs.tsv` has the 17 lines sign by sign, `decryption.txt` the unedited output of the key, `reading.md` the text with every supplied letter marked. Of these, "Chalk line", "Putnam", "The night of wine", "My ... letters" and "I hadent any" are already in `../reading/passages.md`; the others are new here. They are read in part, not claimed as read.
+[`reading.md`](reading.md) gives the 17 lines in words, with the date, the page and what stands beside them in plain English. Five of them ("Chalk line", "Putnam", "The night of wine", "My ... letters" and "I hadent any") are already in `../reading/passages.md`; the others are new here. Most lines have a few letters we could not see clearly, so we call them read in part.
 
-We worked on 65 lines and read 63 of them, some with gaps. **48 are held back**, following the practice of this entry: they are coarse or intimate, concern private persons, or do not read. Figures that rest on them are marked above as not rerunnable. Some cipher pages were set aside unread and are not in any count.
+We worked on 65 lines and read 63 of them, some with gaps. **48 are held back**, following the practice of this entry: they are coarse or intimate, concern private persons, or do not read. Figures that rest on them are listed above as ones that cannot be rerun. Some cipher pages were set aside unread and are not in any count.
 
 ## For the site page
 
@@ -172,15 +176,18 @@ The entry's `rights` line would then need to say that this crop is reproduced.
 | `purple-lifted-1.jpg`, `purple-lifted-2.jpg`, `cutting.jpg`, `letters.jpg`, `purple-strokes.jpg`, `changes.jpg` | the pictures |
 | `lead.jpg` | a lead picture for the site page |
 
-Sign names: a base shape, then in brackets the marks the copyist saw on it (`S2[xm]`: two slashes crossed in the middle). `key.tsv` describes the shapes.
+Two of these files are made for the scripts and use codes. A line such as `23419_L1` is line 1 on the library's image 23419. A sign such as `S2[xm]` is a shape, then in brackets the extra marks on it: here two slashes, crossed in the middle. `key.tsv` describes every shape in words; "ag" in its second column means that the shape can be A or G.
 
-## Transcription doubts
+## Signs we are not sure of
 
-- first strokes of the two T's and the O under purple (23419_L1, signs 8, 9, 13) - read: le[tt]ers [o]n; checked: image, decode; in the picture the T's are plain and the O is likely, but the copyists marked them unclear
-- `EDIE` (23419_L1) - read: Edie; checked: image, decode; each letter is given by the first strokes, that it is a name is a guess
-- second word of 23419_L1s - read: webs; checked: image, decode; B rests on a sign drawn over
-- D and P (6689_L2) - read: So[d?] u[p?]; checked: image, decode; both drawn over, words chosen by sense
-- signs 3 to 8 (7105_L1), and the two words after "in" (7105_L2) - read: not read; checked: image, decode; drawn over
-- first words of 7151_L1 - read: O[h?], [stai]d; checked: image, decode; chosen by sense
+Letters in square brackets in `reading.md` are ones the page does not show clearly. The sense of the words supplied them. These are the places where that matters most:
+
+- **10 February 1864, "Got my letters on Edie".** Purple strokes cover both T's of "letters" and the O of "on". With the purple taken off, the T's are plain and the O is likely. All four letters of "Edie" can be read, but that it is a person's name is our guess.
+- **10 to 12 February 1864, in the margin, "Thayer webs".** The B of "webs" has been drawn over, so the word could be another one. It may be a name.
+- **27 September 1864, "Sod up our house".** The D of "sod" and the P of "up" are both drawn over. We chose the words because they fit the sense, so the start of this line is a guess. "Our house" is firmer.
+- **3 February 1865, "My ... letters begin to come in ...".** The word between "my" and "letters" has six signs that are drawn over, and what can be seen of them does not make a word. The two words after "in" are not read either; only a few of their letters are clear.
+- **7 March 1865, "Oh, staid night before that what a time we had".** The first two words are uncertain: the signs clearly give only the O of "oh" and the T and D of "staid", and the rest is chosen by sense. From "night" on the line is much clearer.
+
+We looked at each of these on the enlarged scan and compared it with what the key gives.
 
 All copying, reading and checking was done by AI agents. zoomequipd directed the work and chose what is shown.
