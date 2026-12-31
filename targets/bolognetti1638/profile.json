@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "bolognetti1638",
- "title": "Giorgio Bolognetti, nuncio in France, to Cardinal Francesco Barberini, Saint-Germain, 14 January 1638",
+ "title": "Giorgio Bolognetti, nuncio in France, to Cardinal Francesco Barberini, 14 January and 30 July 1638",
  "documents": [
   {
    "id": "f24",
@@ -30,6 +30,34 @@
     "image_quality": "good",
     "notes": "Contributor's agent; lines 9 to 18 of the front and all of the back compared with the scans; the upper eight lines of the front are partly hidden by ink from the other side and could only be followed in part (AI agent). No person has checked it."
    }
+  },
+  {
+   "id": "f32",
+   "read": "read",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 8178, f. 32r",
+   "date": "1638-07-30",
+   "year": 1638,
+   "country": "France",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 313,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.vatlib.it/view/MSS_Barb.lat.8178/0047",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all 13 lines compared with the scan (AI agent). No person has checked it."
+   }
   }
  ],
  "system": {
@@ -40,7 +68,7 @@
   ],
   "summary": "Numbers written without a break. Two figures stand for a letter (most letters have two or three numbers) or for a small word such as che, non or per; three figures stand for longer words and names, 952 for Sua Eminenza, 258 for the Cardinal de Richelieu. The figure 3 alone and the numbers 70 to 79 mean nothing. One number serves for questo and queste, one for scrittura and scritture; the sense decides.",
   "symbol_kind": "digits",
-  "distinct_symbols": 91,
+  "distinct_symbols": 99,
   "diacritics": {
    "used": false
   },
@@ -97,6 +125,21 @@
    "kind": "verification",
    "what": "Key run by script and words counted again in the review; 160 of 168 words. Page images: lines 9 to 18 of the front and all of the back compared with the scans; the upper eight lines of the front are partly hidden by ink from the other side and could only be followed in part. ",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "The contributor read a second letter without a decipherment, Barb. lat. 8178, f. 32r, with the same key and six more values from the letters that have one (66, 118, 121, 802, 869, 945).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script on f. 32r and words counted; 71 of 74. All 13 lines compared with the page image; one figure changed (42 for 22).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -111,10 +154,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.9524,
+  "fraction_read": 0.9545,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "160 of 168 cipher words (reading.md, holes in square brackets).",
+  "fraction_read_source": "231 of 242 cipher words (reading.md, holes in square brackets).",
   "verification": [
    "historical consistency"
   ],
@@ -131,6 +174,13 @@
     "date": "2026-12-30",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5534",
     "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5534)."
+   },
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5545",
+    "note": "The letter of 30 July 1638. With Antigravity (Gemini); CC BY 4.0 (issue #5545)."
    },
    {
     "who": "contemporary",
@@ -155,6 +205,11 @@
     "item": "d’ before Estre, a single l before Sua Eminenza, and a last che",
     "blocker": "illegible",
     "detail": "a faint figure and two slips of the clerk"
+   },
+   {
+    "item": "f. 32r: [cui], [della], [m]edesima",
+    "blocker": "illegible",
+    "detail": "three figures that cannot be read, a blot, and a wrong figure"
    }
   ],
   "texts": [
@@ -177,6 +232,27 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "160 of 168 cipher words from the key; one connected letter; a few numbers under the blots stay open. No person has checked it."
+    }
+   },
+   {
+    "doc": "f32",
+    "label": "Barb. lat. 8178, f. 32r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "it",
+    "cipher_words": 74,
+    "holes": 3,
+    "read_share": 0.9595,
+    "summary": "The Queen of France asks the Pope again for an indulgence for a number of medals.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5545 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "71 of 74 cipher words from the key; one connected letter; all lines compared with the scan. No person has checked it."
     }
    }
   ]
