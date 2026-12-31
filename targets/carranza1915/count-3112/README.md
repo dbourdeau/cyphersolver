@@ -15,10 +15,12 @@
 
 **Holes that stay.** *urgente*: three numbers where one e is wanted. *entradas*: the office has *entrada* and leaves out the next word. *situación*: the page has "se" in clear, then *tuacion* in cipher. *solucionarse*: three letters off.
 
+**Blind copy of two sheets, after the count.** Ricaut (p. 29) and Obregón of 30 April (p. 86) have no word to spare, so the two sheets were opened on Memórica and copied, letter by letter, by a new AI agent that had seen neither the telegrams nor our text. The rule was written before: a counted word stays only if this reader gives it at the same place without a doubt mark. All eight do: *millón, rechazados*; *papel, infestado, de, muy, medidas, emision*. The word *emision* stands in the last line above the crowded ones. The counts do not change.
+
 **Limits**
 - No word to spare for Ricaut and for Obregón of 30 April. If the two-letter words are not accepted (*millón*, *rechazados*), Ricaut goes back to 36 of 40.
 - Where a digit was settled with the office sheet in view (19 of the 28 key words of 30 April, 3 of 7 on 23 April), the word now stands on the sheet as well, so the count does not rest on that digit.
-- The sheets were transcribed by AI agents. The one for Ricaut (p. 29) was compared with the scan in the review of #4414; those for Obregón (pp. 81 and 86) and Denegri (p. 183) have one reader each. We did not open the scans. The last three lines of p. 86 are hard to read, by its transcriber's note; we cannot tell from the files whether *emision* stands in them.
+- The sheets were transcribed by AI agents. The one for Ricaut (p. 29) was compared with the scan in the review of #4414; those for Obregón of 23 April (p. 81) and Denegri (p. 183) have one reader each, and we did not open those scans. The cipher forms were not copied again.
 - The rule was written before the script was run, by an agent that already knew the holes and the office words. No person has checked this.
 
 `python targets/carranza1915/count-3112/count_office.py --check`
