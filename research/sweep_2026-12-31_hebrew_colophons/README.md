@@ -49,7 +49,8 @@ Psalm 91**: the first set matches in 34 of 39 letters from verse 1, the second i
 
 Daniel Bourdeau asked on 31 Dec 2026 that unsolved Hebrew ciphers be recorded, not solved, and left for George Lasry. That covers leads 13183 and 13184 (what is not read of them) and 13185 (Samaritan). A trial of the
 Hébreu 633 sentences on the machine transcriptions of `sweep_2026-12-31_geniza_text` was stopped before it finished and its output was not used. The Metatron alphabet was not compared with the ring-letter ciphers of the
-Geniza (catalogue 3757 and its family).
+Geniza (catalogue 3757 and its family). The full list, with links, is in
+`research/hebrew_for_lasry_2026-12-31/`.
 
 ## What is left
 
