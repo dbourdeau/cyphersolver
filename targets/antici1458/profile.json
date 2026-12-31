@@ -23,17 +23,17 @@
     "partial": false
    },
    "length": {
-    "tokens": 1465,
-    "distinct": 50,
+    "tokens": 1469,
+    "distinct": 51,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "DECODE R5440 images, read by Mikael Hammarlind with Claude (issue #5549); his rows copied unchanged",
+    "source": "DECODE R5440 images, read by Mikael Hammarlind with Claude (issue #5549); with his eight corrections of 31 December 2026",
     "image_quality": "unknown",
-    "notes": "1,465 cipher signs in 58 rows, clear words in braces. The contributor reports a second AI check of all signs against the images (1,464 agree, one doubtful). The maintainers did not see the images."
+    "notes": "1,469 cipher signs in 58 rows, clear words in braces. The contributor reported a second AI check of all signs against the images (1,464 of 1,465 agree, one doubtful). It missed errors: on 31 December 2026 he looked at the 14 marked places again and corrected eight places. The maintainers did not see the images."
    }
   }
  ],
@@ -42,9 +42,9 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Homophonic alphabet (one to three signs a letter), signs for che, qua, que, for the king's name and the king's majesty, and eight nulls.",
+  "summary": "Homophonic alphabet (one to three signs a letter), signs for che, qua, que, per, for the king's name and the king's majesty, and eight nulls.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 50,
+  "distinct_symbols": 51,
   "diacritics": {
    "used": true,
    "note": "bars, loops and cross strokes tell signs apart"
@@ -54,7 +54,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 5,
+   "entries": 6,
    "kinds": [
     "names",
     "common words"
@@ -88,7 +88,7 @@
    "Claude (Anthropic)"
   ],
   "first_date": "2026-12-30",
-  "last_date": "2026-12-30"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -151,6 +151,22 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1457 tokens, 48 types, it-cinquecento order 4: reading -2.128 per letter; random keys -4.458 (z 6.5); key annealed onto shuffled ciphertext best -2.959 (mean -2.98, z 42.0); annealer on the real text -2.148. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Contributor: the 14 marked places looked at again on the DECODE images at high magnification. Eight places of the transcription corrected (S01, S02 twice, S04 twice, R07 twice, R21) and one sign added to the key (double X = per). Six of the 14 words now follow from the key. He knew the expected text, so this is a check and not a blind reading; the other rows were not looked at again.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Review (AI agent), corrected rows: the key gives the stated word at each of the eight places; every departure of the reading is marked; 328 of 336 cipher words by script. Statistical validation again (docs/_validate.py): 1461 tokens, 49 types, it-cinquecento order 4: reading -2.121 per letter; random keys -4.438 (z 7.2); key annealed onto shuffled ciphertext best -2.975 (mean -3.001, z 36.8); annealer on the real text -2.117. Verdict: pass. Images not seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -158,9 +174,9 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "first_break": false,
-  "method_basis": "By the contributor, the letter values came from a solver on the ciphertext with the clear words as context. The printed text was found afterwards. It corrected N and f and gave the meaning of LO. An independent re-solution of a text known in print.",
+  "method_basis": "By the contributor, the letter values came from a solver on the ciphertext with the clear words as context. The printed text was found afterwards. It corrected N and f and gave the meaning of LO. The sign for per was added last, from the image, with the text known. An independent re-solution of a text known in print.",
   "key_file": "key.tsv",
-  "key_evidence": "The chancery's own decipherment, in print, agrees with the output of the key: 1,346 of 1,425 letters by the contributor, most of the rest spelling.",
+  "key_evidence": "The chancery's own decipherment, in print, agrees with the output of the key: 1,346 of 1,425 letters by the contributor, before the correction of 31 December 2026, most of the rest spelling.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -169,10 +185,10 @@
    "contemporary decipherment",
    "statistical test"
   ],
-  "fraction_read": 0.9583,
+  "fraction_read": 0.9762,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "336 cipher words by the contributor; 14 marked places are holes (reading.md). docs/_replay.py: every difference marked.",
+  "fraction_read_source": "328 of 336 cipher words, counted by script from reading.md; the eight marked places are holes. docs/_replay.py: every difference marked.",
   "provenance": "contributed",
   "credits": [
    {
@@ -186,7 +202,7 @@
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "decipherment of the letter by the Milan chancery (Sforzesco, Potenze Estere, Napoli 1250, ff. 48-49), printed by F. Senatore, 2004; used for 14 words and three signs"
+    "note": "decipherment of the letter by the Milan chancery (Sforzesco, Potenze Estere, Napoli 1250, ff. 48-49), printed by F. Senatore, 2004; used for the marked words and for the signs LO, f and N"
    },
    {
     "who": "decode",
@@ -206,23 +222,23 @@
     "translation": "translation_en.md",
     "summary": "The barons of Naples have left King Ferrante's court angry, because he gives the offices to Catalans. The Duke of Milan should write to the king himself.",
     "cipher_words": 336,
-    "holes": 14,
-    "read_share": 0.9583,
+    "holes": 8,
+    "read_share": 0.9762,
     "clear_markup": "{}",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5549 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-30",
-     "note": "Connected Italian; cipher and clear words run into each other in every row, and the chancery's text in print has the same sentences."
+     "note": "Connected Italian; cipher and clear words run into each other in every row, and the chancery's text in print has the same sentences. 31 Dec 2026: grade kept after the correction of eight places; six words that were marked now come from the key, and the sense is the same."
     }
    }
   ],
   "notes": "No image in the repository: DECODE needs a login.",
   "gaps": [
    {
-    "item": "Bucino: the key gives nfdino; the name rests on the chancery text",
-    "blocker": "illegible"
+    "item": "Bucino: the key gives nccdino; the name rests on the chancery text",
+    "blocker": "no-key-material"
    },
    {
     "item": "the exact words behind LO (the king's majesty)",
@@ -230,34 +246,34 @@
    }
   ],
   "validation": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "model": "it-cinquecento",
    "file": "validation.tsv",
-   "tokens": 1457,
-   "types": 48,
-   "tokens_per_type": 30.35,
-   "score": -2.128,
+   "tokens": 1461,
+   "types": 49,
+   "tokens_per_type": 29.82,
+   "score": -2.121,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -4.458,
-     "sd": 0.356,
-     "max": -3.673,
-     "z": 6.5,
+     "mean": -4.438,
+     "sd": 0.321,
+     "max": -3.763,
+     "z": 7.2,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.98,
-     "sd": 0.02,
-     "max": -2.959,
-     "z": 42.0,
+     "mean": -3.001,
+     "sd": 0.024,
+     "max": -2.975,
+     "z": 36.8,
      "p": 0.1429
     }
    },
-   "power": -2.148,
+   "power": -2.117,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.128; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.148"
+   "notes": "claimed per-occurrence score -2.121; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.117"
   }
  }
 }

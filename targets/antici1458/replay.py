@@ -29,6 +29,6 @@ def mechanical():
 
 def reading():
     s = (HERE / 'reading.md').read_text(encoding='utf-8').split('## Reading')[1].split('## Notes')[0]
-    s = re.sub(r'\[([^\]]*)\]\.?\}', r'}', s)           # closing words that are not on the leaf
+    s = re.sub(r' V\. Ill\. S\., a la quale continuamente[^}]*\}', '}', s)   # clear closing words, not in the 58 rows
     s = s.replace('{', '').replace('}', '')
     return {'r5440': ' '.join(s.split())}

@@ -72,9 +72,9 @@
 <dl>
   <dt>The letter</dt><dd>One leaf in Italian, clear words and cipher mixed, with no date and no name. By the printed edition it is from Bartolomeo Antici da Recanati to Francesco Sforza, Duke of Milan, 30 August 1458.</dd>
   <dt>Where</dt><dd>Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 140 (<a href="https://de-crypt.org/decrypt-web/RecordsView/5440" rel="noopener">DECODE R5440</a>).</dd>
-  <dt>The cipher</dt><dd>One to three signs for each letter, a few signs for words and for the king, and signs without meaning. 1,465 signs of 50 kinds.</dd>
+  <dt>The cipher</dt><dd>One to three signs for each letter, a few signs for words and for the king, and signs without meaning. 1,469 signs of 51 kinds.</dd>
   <dt>How it was deciphered</dt><dd>With a solver on the ciphertext and the clear words around it. The text was then found in print, from a decipherment made in the duke&rsquo;s own chancery.</dd>
-  <dt>How far</dt><dd>322 of 336 cipher words from the key (95.8%). The chancery text gives the others.</dd>
+  <dt>How far</dt><dd>328 of 336 cipher words from the key (97.6%). The chancery text gives the others.</dd>
   <dt>Credit</dt><dd>Mikael Hammarlind, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/issues/5549" rel="noopener">#5549</a>). First deciphered by the Milan chancery in the 15th century; printed by Francesco Senatore in 2004.</dd>
 </dl>
 </div>
@@ -101,7 +101,7 @@
 <tr><td>f</td><td>BB, b-</td><td>t</td><td>y, PI</td></tr>
 <tr><td>g</td><td>ff, FL</td><td>u, v</td><td>a, mm</td></tr>
 <tr><td>h</td><td>oo</td><td>x</td><td>N</td></tr>
-<tr><td>i</td><td>p, p+</td><td>che, qua, que</td><td>&oslash;, V, X</td></tr>
+<tr><td>i</td><td>p, p+</td><td>che, qua, que, per</td><td>&oslash;, V, X, XX</td></tr>
 <tr><td>l</td><td>ss, fl</td><td>the king&rsquo;s majesty</td><td>LO</td></tr>
 <tr><td>m</td><td>d, D</td><td>King Ferrante</td><td>f</td></tr>
 </table></div>
@@ -111,16 +111,18 @@
 <h2 id="check">How sure it is</h2>
 <ul>
 <li><strong>The text of the time.</strong> We compared the reading with the printed chancery text. It is the same letter, sentence by sentence, with other spellings.</li>
-<li><strong>The order of the work.</strong> The contributor says that the key was found first and the print afterwards. The print then changed two signs, N and f, and showed what LO means.</li>
-<li><strong>The count.</strong> Our script put the key on the signs and got the contributor&rsquo;s decryption in all 58 rows. Fourteen words need the sense or the chancery text, and we count them as holes. If the sign LO is a hole too, it is 315 of 336 (93.8%).</li>
-<li><strong>A test.</strong> Under a model of Italian of the time the key scores &minus;2.13 a letter. The best of 200 random keys scores &minus;3.67.</li>
-<li><strong>The images.</strong> DECODE needs a login, so we did not see the leaf. The contributor reports that a second AI agent compared all signs with it. No person is known to have checked them.</li>
+<li><strong>The order of the work.</strong> The contributor says that the key was found first and the print afterwards. The print then changed two signs, N and f, and showed what LO means. The sign XX, for <i>per</i>, came last, from the image.</li>
+<li><strong>The correction.</strong> On 31 December 2026 the contributor looked again at 14 doubtful places on the image and corrected eight. He knew the expected text, so this is a check, not a blind reading. He did not look at the other rows again. Our script gets the word he states at each of the eight places. The count was 322 of 336 before.</li>
+<li><strong>The count.</strong> Our script put the key on all 58 rows and counted the words. Eight words need the sense or the chancery text, and we count them as holes. If the sign LO is a hole too, it is 321 of 336 (95.5%).</li>
+<li><strong>A test.</strong> Under a model of Italian of the time the key scores &minus;2.12 a letter. The best of 200 random keys scores &minus;3.76.</li>
+<li><strong>The images.</strong> DECODE needs a login, so we did not see the leaf. The contributor reports that a second AI agent compared all signs with it, but that check missed the errors corrected on 31 December. No person is known to have checked them.</li>
 </ul>
 
 <h2 id="open">Still open</h2>
 <ul>
 <li><strong>The original?</strong> The edition calls the letter in cipher lost. This leaf may be that original or a copy of it.</li>
-<li><strong>Buccino.</strong> The signs give <i>nfdino</i>. The name comes from the chancery text only.</li>
+<li><strong>Buccino.</strong> The signs give <i>nccdino</i>, also after the second look at the image. The name comes from the chancery text only.</li>
+<li><strong>Seven more words.</strong> For <i>extreme</i>, <i>regni</i>, <i>refermato</i>, <i>fratello</i>, <i>el</i>, <i>Fundi</i> and the king&rsquo;s name, the signs alone are not enough. The contributor takes five of them for slips of the writer.</li>
 </ul>
 
 
@@ -130,13 +132,15 @@
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
 <h3>R5440, Bartolomeo Antici to Francesco Sforza, [30 August 1458]</h3>
 <p>The barons of Naples have left King Ferrante&#x27;s court angry, because he gives the offices to Catalans. The Duke of Milan should write to the king himself.</p>
-<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/antici1458/transcription.txt">transcription.txt</a></p><pre translate="no"># DECODE R5440, Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 140. Sign list by Mikael Hammarlind with Claude (issue #5549, CC BY 4.0), rows copied unchanged.
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/antici1458/transcription.txt">transcription.txt</a></p><pre translate="no"># DECODE R5440, Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 140. Sign list by Mikael Hammarlind with Claude (issue #5549, CC BY 4.0), with his eight corrections of 31 December 2026 from the image.
 # S = page with pencil 133, R = page with pencil 134; {clear text}; the names of the signs are explained in key.tsv.
-# SHA-256 of the 58 rows as he gives it: a38cf4fb3bc3b0f20911dda46ef619a5f8d78b4ff801af1f95560c09ae815295.
-S01 h- o- -| o- x q b oo x p 6 g p+ T B w zp y 7 ø c x ss xl 3 A zp y p b a fl A zf p y A PI w c x X g y A b 6 zp y w
-S02 {V Ill S} ss x y PI x zp w c w A q y 7 4 p 6 zp x g y A 2 p+ x q T D w q y x T c a p g + y T d x 2 A zp w
+# After R23 the leaf has, in clear (his report): V. Ill. S. a la quale continuamente me recomando. Data ut in litteris.
+# SHA-256 of the 58 rows with the corrections (computed here): 90b62792e7a5131c8621aff754b28f282f208362e1cede3695be7d9127de3641.
+# SHA-256 of the 58 rows as first posted, before the corrections: a38cf4fb3bc3b0f20911dda46ef619a5f8d78b4ff801af1f95560c09ae815295.
+S01 h- o-o -| o- x q b oo x p 6 g p+ T B w zp y 7 ø c x ss xl 3 A zp y p b a fl A zf p y A PI w c x X g y A b 6 zp y w
+S02 {V Ill S} XX ss x y PI x zp w c w A q y 7 4 p 6 zp x g y A 2 p+ x q T D w q y x T c a p g A y T d x 2 A zp w
 S03 w g g g x zp xl D p 6 c x o- p y 7 g b zf p a x zp q w pi ss b a a q A b 6 g A ss T V ss x q 6 4 g xl
-S04 ss A g p T p+ q y x q c w zp x c pi q x oo 7 d 6 b- T D A 3 a o- ss p b A w X y a b PI A p+ y A ss p pi
+S04 ss A g p T p+ q y x q c w zp x c pi 6 D q x oo 7 d 6 b- T D A 3 a o- ss p b A w XX y a b PI A p+ y A ss p pi
 S05 ø f oo A a x oo T a mm y 6 2 A b p b- p+ B T x y 3 p w q A 6 o- x c p w q y A c x y a b PI 6 X g y 7
 S06 zp w ff q 7 {et re vera} q x ss 2 zp p q b p+ 3 p 6 y a b PI p fl p+ o- A zp 6 q p {universalmente}
 S07 a x q w zp 6 7 D A q c T zf 6 q 8 T c 2 zp x g y T zf x 6 o- x c p x q y p A x y b- p c x ss p y A
@@ -174,7 +178,7 @@ R03 {fidelmente vivere} o-o th b 6 q LO {ve ne hanno scripto et cosi con bone ra
 R04 B 7 q b- 6 zp y A zf x LO A c 3 zf 6 a x c xl zf w {ad queste cose per modo che non gle ne}
 R05 {possa seguire inconveniente et so certo che de tale scrivere non ne pote seguire se non}
 R06 {gran fructo advisando V Ill S che hoggi non e} p+ q b 6 zp y x o- A zf 6 q x q w +
-R07 g x ff q p b zf xl c x X g y 8 zf x ff q p 7 {excepto lo conte de} q BB cl p q 8 {el quale e}
+R07 g x ff q p 6 zf xl c x X g y 8 zf x ff q p 7 {excepto lo conte de} q b b cl p q 8 {el quale e}
 R08 ss 6 3 p a 2 6 a x zf 8 {et quello che} d T q b 8 3 7 y x ø y a b y p ss A fl y zf p {ne alcuno}
 R09 {de loro} a x q ff 6 q 7 D A p T c a x c w zf x x ss zf xl q w pi c a p g p+ y A zf ss 8 {ymmo}
 R10 {ho visto una littera del} hp o-o b 6 q y x cl w b a q c p A c D x g w zf x p+ A b 6 d 7
@@ -188,14 +192,14 @@ R17 2 p a x g w zf x {exaltati et adcarezati et sonno quelli che quando loro cer
 R18 {cavano} h- th -| c x ss w a A zf ff ss p+ ss 6 g y A y 8 p+ 6 2 x zf b 6 q g x zf a T ff ss p x ss 7
 R19 b x 2 6 g p A c 3 x zf p b 6 ss 7 fl A a p y A {or sia con dio} otto {faccia} LO th hp
 R20 {como li piace che io deli facti mei dio sape como me hagio ad governare or}
-R21 {simile parole} x y A q b oo x xl 3 ff p 8 zf x p+ 6 q x g x q y 6 {omne di da persone}
+R21 {simile parole} x y A q b oo xl 3 x ff p 8 zf x p+ 6 q x g x q y 6 {omne di da persone}
 R22 {che parlano con gran segurta et ben che siano cose de natura} c A 3 6 b 7 B 6 d a q p
 R23 b A zp ss x 7 g b zf p+ a x zf ss x xl q 6 4 D x 3 A zf x {dovere tacere alcuna cosa a la}</pre></details>
 <details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/antici1458/decryption.txt">decryption.txt</a></p><pre translate="no"># DECODE R5440: unedited output of key.tsv (replay.py). &lt;..&gt; = null; &lt;LO&gt; = the king&#x27;s majesty; &lt;f&gt; = the king&#x27;s name; {clear text}.
-S01 &lt;h-&gt;b&lt;-|&gt;bencheiosiacertochedeleparticularitatedequestacorte
-S02 {V Ill S} letteredeantoniorestapienamenteaduis&lt;+&gt;tamepare
+S01 &lt;h-&gt;&lt;o-o&gt;&lt;-|&gt;bencheiosiacertochedeleparticularitatedequestacorte
+S02 {V Ill S} perletteredeantoniorestapienamenteaduisatamepare
 S03 essseremiodebitoscriuernealcuunacosalaqualenonse
-S04 lasiaintenderedanehomofamapublicaequetuctaitalia
+S04 lasiaintenderedaomnehomofamapublicaepertuctaitalia
 S05 che&lt;f&gt;hauehauutopacificaetpienaobedientadetuctoquesto
 S06 regno {et re vera} nelprincipiotuctilibaroni {universalmente}
 S07 ueneroomandaronoadprestareobedientiaetfidelita
@@ -233,7 +237,7 @@ R03 {fidelmente vivere} &lt;o-o&gt;&lt;th&gt;con&lt;LO&gt; {ve ne hanno scripto 
 R04 confortare&lt;LO&gt;adprouedere {ad queste cose per modo che non gle ne}
 R05 {possa seguire inconveniente et so certo che de tale scrivere non ne pote seguire se non}
 R06 {gran fructo advisando V Ill S che hoggi non e} incortebaronene&lt;+&gt;
-R07 segnicredequestoregnio {excepto lo conte de} nfdino {el quale e}
+R07 segnioredequestoregnio {excepto lo conte de} nccdino {el quale e}
 R08 lopiupouero {et quello che} mancopotechetuctilaltri {ne alcuno}
 R09 {de loro} uengonomaiaduedereelreneaduisitarlo {ymmo}
 R10 {ho visto una littera del} &lt;hp&gt;&lt;o-o&gt;contedecundiadmesereiacomo
@@ -247,45 +251,45 @@ R17 piuesere {exaltati et adcarezati et sonno quelli che quando loro cer}
 R18 {cavano} &lt;h-&gt;&lt;th&gt;&lt;-|&gt;deleuarglilostatoioperconseruaglielo
 R19 ceposiadpericololauita {or sia con dio} &lt;otto&gt; {faccia} &lt;LO&gt;&lt;th&gt;&lt;hp&gt;
 R20 {como li piace che io deli facti mei dio sape como me hagio ad governare or}
-R21 {simile parole} etancheepgioreionesento {omne di da persone}
+R21 {simile parole} etanchepegioreionesento {omne di da persone}
 R22 {che parlano con gran segurta et ben che siano cose de natura} dapococomuni
 R23 carleoscriuerleenonmepare {dovere tacere alcuna cosa a la}</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/antici1458/reading.md">reading.md</a></p><pre translate="no"># DECODE R5440: reading
 
 Cart. 1597 no. 140. Reading by Mikael Hammarlind, with an AI model (Claude), issue #5549, 31 December 2026, CC BY 4.0, in the marks of this repository. `{clear}`: written in clear on the leaf. `[word]`: the key alone does not give this; counted as a hole. SUA MAESTÀ: the sign LO, the king&#x27;s majesty. The writer&#x27;s spelling is kept (*esssere*, *usscire*). Word division, punctuation, accents and u/v are the reader&#x27;s.
 
-**322 of 336 cipher words from the key (95.8%).** LO is counted as read, because the chancery&#x27;s clear text of the same letter has the king&#x27;s majesty at all seven places. Without it the count is 315 of 336 (93.8%).
+**328 of 336 cipher words from the key (97.6%).** LO is counted as read, because the chancery&#x27;s clear text of the same letter has the king&#x27;s majesty at all seven places. Without it the count is 321 of 336 (95.5%). The eight holes: *el re Ferrando*, *extreme*, *regni*, *refermato*, *fratello*, *el*, *Bucino*, *Fundi*.
 
 ## Reading
 
-[b] Ben che io sia certo che de le particularitate de questa corte {V. Ill. S.} [per] lettere de Antonio resta pienamente advis[a]ta, me pare esssere mio debito scriverne alcuuna cosa la quale non se lasia intendere da [omne] homo. Fama publica è [per] tucta Italia che [el re Ferrando] have havuto pacifica et piena obedienta de tucto questo regno, {et re vera} nel principio tucti li baroni {universalmente} venero o mandarono ad prestare obedientia et fidelità; {ma omne uno} domandava grandi capitoli et cose e[x]treme, {de che se habero ad partire} de corte pro maiori parte mal contenti del re et desdengnati; {et precipue omne uno pensava dovere havere} grandi ofitii et lo governo de la persona del re et conducta ne le gente d&#x27;arme tale che non seria bastato {ad tucti} loro dieci re[g]ni {como questo.} Et la maestà de re, {per non gratificarne uno et} ofenderne molti, {fece et have facto demonstratione de} non volere dare ofitio ad neguno {se non ad quelli} che lo hanno {sempre} servito, et conducta {ad quelli che ad tempo} del patre non {havevano acostumato de} passsare condocta de dieci lance; {et in questo modo tucti sonno remasti mal contenti, ben che l&#x27;uno non habia ad havere invidia a l&#x27;altro.}
+Ben che io sia certo che de le particularitate de questa corte {V. Ill. S.} per lettere de Antonio resta pienamente advisata, me pare esssere mio debito scriverne alcuuna cosa la quale non se lasia intendere da omne homo. Fama publica è per tucta Italia che [el re Ferrando] have havuto pacifica et piena obedienta de tucto questo regno, {et re vera} nel principio tucti li baroni {universalmente} venero o mandarono ad prestare obedientia et fidelità; {ma omne uno} domandava grandi capitoli et cose e[x]treme, {de che se habero ad partire} de corte pro maiori parte mal contenti del re et desdengnati; {et precipue omne uno pensava dovere havere} grandi ofitii et lo governo de la persona del re et conducta ne le gente d&#x27;arme tale che non seria bastato {ad tucti} loro dieci re[g]ni {como questo.} Et la maestà de re, {per non gratificarne uno et} ofenderne molti, {fece et have facto demonstratione de} non volere dare ofitio ad neguno {se non ad quelli} che lo hanno {sempre} servito, et conducta {ad quelli che ad tempo} del patre non {havevano acostumato de} passsare condocta de dieci lance; {et in questo modo tucti sonno remasti mal contenti, ben che l&#x27;uno non habia ad havere invidia a l&#x27;altro.}
 
 {Ancora ce è una altra cosa} che universalmente ofende l&#x27;animo de tucti: questo re have re[f]ermato ne li ofitii de corte et {in governo de} sua persona {pro maiori parte} catalani, et {inter alios} ce è don Inico, [f]ratello del conte de Ariano, e[l] quale {have tanta reputatione et tanto loco} como alcuno altro che ce sia; {de che tucti quelli che} volivuano male al conte de Ariano, che {sonno molti, de questo} crepano de pasione et de {invidia, et grandemente} ne mormorano, {dicendo che loro non possono} usscire de mane de spagnoli et catalani.
 
-{Or perché questa è materia che} grandemente importa ad SUA MAESTÀ, {tornando} Iohan Caim {dal principe, con honesto et bon modo gli demostrai via et materia como largamente} ne potese parlare con sua magestà; {el che esso Iohanni fece prudentemente, secondo io gli haveva donato l&#x27;ordene, demostrando como de questo molti gli ne haveva parlato et} se erano doluti con lui {ad fine che lo dovesse referire ad V. Ill. S.} SUA MAESTÀ demostrò ad essso Iohanni {havere gran piacere de tucto quello che gli haveva dicto et recordato per} la salute de lo stato ssuo; {et poi, parlando con meco, me lo have grandemente comendato. Sì che io terria per bono che, per} obviare ad molti scandeli {quali io cognosco ne poteriano} facilmente seguire, {V. Ill. S. ne scrivesse per una littera de mano propria} a SUA MAESTÀ, demostrandoglie como {alcuni signori de questo regno vostri amici,} li quali desiderano {de pacifice et fidelmente vivere} con SUA MAESTÀ, {ve ne hanno scripto; et così con bone ragioni} confortare SUA MAESTÀ ad provedere {ad queste cose per modo che non gle ne possa seguire inconveniente. Et so certo che de tale scrivere non ne pote seguire se non gran fructo, advisando V. Ill. S. che hoggi non è} in corte barone né segni[o]re de questo regnio {excepto lo conte de} [Bucino], {el quale è} lo più povero {et quello che} manco pote che tucti l&#x27;altri; {né alcuno de loro} vengono mai ad vedere el re né ad visitarlo.
+{Or perché questa è materia che} grandemente importa ad SUA MAESTÀ, {tornando} Iohan Caim {dal principe, con honesto et bon modo gli demostrai via et materia como largamente} ne potese parlare con sua magestà; {el che esso Iohanni fece prudentemente, secondo io gli haveva donato l&#x27;ordene, demostrando como de questo molti gli ne haveva parlato et} se erano doluti con lui {ad fine che lo dovesse referire ad V. Ill. S.} SUA MAESTÀ demostrò ad essso Iohanni {havere gran piacere de tucto quello che gli haveva dicto et recordato per} la salute de lo stato ssuo; {et poi, parlando con meco, me lo have grandemente comendato. Sì che io terria per bono che, per} obviare ad molti scandeli {quali io cognosco ne poteriano} facilmente seguire, {V. Ill. S. ne scrivesse per una littera de mano propria} a SUA MAESTÀ, demostrandoglie como {alcuni signori de questo regno vostri amici,} li quali desiderano {de pacifice et fidelmente vivere} con SUA MAESTÀ, {ve ne hanno scripto; et così con bone ragioni} confortare SUA MAESTÀ ad provedere {ad queste cose per modo che non gle ne possa seguire inconveniente. Et so certo che de tale scrivere non ne pote seguire se non gran fructo, advisando V. Ill. S. che hoggi non è} in corte barone né segniore de questo regnio {excepto lo conte de} [Bucino], {el quale è} lo più povero {et quello che} manco pote che tucti l&#x27;altri; {né alcuno de loro} vengono mai ad vedere el re né ad visitarlo.
 
 {Ymmo ho visto una littera del} conte de [F]undi ad mesere Iacomo Gaitano {suo fratello, per la quale dice: &quot;Vuy me confortate} ad venire in campo et ad stare adpressso de re. {Me meraviglio de tali conforti, quasi non sapesseno que ragione habia io de farlo,} et como SUA MAESTÀ me habia tractato, che da poi che lui è re {non glie ho possuto mai domandare cosa piccola, grande né mediocre che me l&#x27;habia voluta consentire. Et quello che più me rencreste, vegio avanti l&#x27;ochi mei} li inimici mei ad mio despecto più esere {exaltati et adcarezati, et sonno quelli che, quando loro cercavano} de levargli lo stato, io per conservaglielo ce posi ad pericolo la vita. {Or sia con Dio: faccia} SUA MAESTÀ {como li piace, che io de li facti mei Dio sape como me hagio ad governare.&quot;}
 
-{Or simile parole} et anche [pe]giore io ne sento {omne dì da persone che parlano con gran segurtà; et ben che siano cose de natura} da poco comunicarle o scriverle, e non me pare {dovere tacere alcuna cosa a la [V. Ill. S., a la quale continuamente me recomando. Data ut in litteris].}
+{Or simile parole} et anche pegiore io ne sento {omne dì da persone che parlano con gran segurtà; et ben che siano cose de natura} da poco comunicarle o scriverle, e non me pare {dovere tacere alcuna cosa a la V. Ill. S., a la quale continuamente me recomando. Data ut in litteris.}
 
 ## Notes
 
-- `[b]`: a stray sign for b before the first word.
+- Corrected on 31 December 2026, after the contributor looked at the marked places on the image: *per* (twice), *advisata*, *omne*, *segniore* and *pegiore* now follow from the signs, and a stray b before the first word is gone.
 - *sapesseno* (in clear) stands for *sapessevo*, &quot;you did not know&quot; (chancery text *sapesevo*).
-- The leaf stops at *a la*. The words after it are taken from the chancery text, as printed by F. Senatore, *Dispacci sforzeschi da Napoli*, II (2004), no. 36.</pre></details>
+- The closing words, from *V. Ill. S., a la quale*, are in clear on the leaf (contributor&#x27;s report). They are not in the 58 rows of `transcription.txt`.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/antici1458/translation_en.md">translation_en.md</a></p><pre translate="no"># DECODE R5440: English translation
 
 By Mikael Hammarlind, with an AI model (Claude), issue #5549, CC BY 4.0. Words in [brackets] rest on a marked place. HIS MAJESTY: the sign LO.
 
-Although I am certain that Your Illustrious Lordship is kept fully [informed] of the particulars of this court [by] the letters of Antonio, it seems to me my duty to write something about them that does not let itself be understood by [every] man. It is public report [throughout] all Italy that [King Ferrando] has had peaceful and full obedience from the whole of this kingdom; and in truth, at the beginning all the barons without exception came, or sent, to give obedience and fealty. But each of them asked for great concessions and [extreme] things, so that most of them had to leave the court ill content with the king and offended; and above all each one thought he should have great offices, and the governance of the king&#x27;s person, and such a command of men-at-arms that ten [kingdoms] like this one would not have been enough for them all. And the king&#x27;s majesty, so as not to gratify one and offend many, showed and has shown that he did not wish to give office to anyone except those who have always served him, or a command to those who in his father&#x27;s time had not been used to more than a command of ten lances. And in this way all have been left ill content, although the one has no cause to envy the other.
+Although I am certain that Your Illustrious Lordship is kept fully informed of the particulars of this court by the letters of Antonio, it seems to me my duty to write something about them that does not let itself be understood by every man. It is public report throughout all Italy that [King Ferrando] has had peaceful and full obedience from the whole of this kingdom; and in truth, at the beginning all the barons without exception came, or sent, to give obedience and fealty. But each of them asked for great concessions and [extreme] things, so that most of them had to leave the court ill content with the king and offended; and above all each one thought he should have great offices, and the governance of the king&#x27;s person, and such a command of men-at-arms that ten [kingdoms] like this one would not have been enough for them all. And the king&#x27;s majesty, so as not to gratify one and offend many, showed and has shown that he did not wish to give office to anyone except those who have always served him, or a command to those who in his father&#x27;s time had not been used to more than a command of ten lances. And in this way all have been left ill content, although the one has no cause to envy the other.
 
 There is also another thing that offends the mind of everyone: in the offices of the court and in the governance of his person this king has [confirmed] for the greater part Catalans. Among others there is don Inico, [brother] of the Count of Ariano, [who] has as great a reputation and as great a place as any other there. At this all those who wished the Count of Ariano ill, and they are many, burst with passion and envy, and they murmur greatly about it, saying that they cannot get out of the hands of Spaniards and Catalans.
 
-Now, because this is a matter of great importance to HIS MAJESTY, when Iohan Caim was returning from the prince I showed him, in an honest and good manner, the way and the matter by which he might speak of it at length with his majesty. This the said Iohanni did prudently, following the order I had given him, showing how many had spoken to him of it and had complained to him so that he should report it to Your Illustrious Lordship. HIS MAJESTY showed the said Iohanni that he took great pleasure in all that he had told him and reminded him of for the safety of his state; and afterwards, speaking with me, he praised it to me greatly. So I would think it good, to prevent many scandals that I know could easily follow from this, that Your Illustrious Lordship should write of it in a letter in your own hand to HIS MAJESTY, showing him how some lords of this kingdom, your friends, who wish to live peacefully and faithfully with HIS MAJESTY, have written to you about it; and so, with good reasons, encourage HIS MAJESTY to provide for these things in such a way that no trouble can come to him from them. And I am certain that nothing but great fruit can come of such writing. I inform Your Illustrious Lordship that today there is at court neither baron nor [lord] of this kingdom except the Count of [Bucino], who is the poorest and the least powerful of them all; nor do any of them ever come to see the king or to visit him.
+Now, because this is a matter of great importance to HIS MAJESTY, when Iohan Caim was returning from the prince I showed him, in an honest and good manner, the way and the matter by which he might speak of it at length with his majesty. This the said Iohanni did prudently, following the order I had given him, showing how many had spoken to him of it and had complained to him so that he should report it to Your Illustrious Lordship. HIS MAJESTY showed the said Iohanni that he took great pleasure in all that he had told him and reminded him of for the safety of his state; and afterwards, speaking with me, he praised it to me greatly. So I would think it good, to prevent many scandals that I know could easily follow from this, that Your Illustrious Lordship should write of it in a letter in your own hand to HIS MAJESTY, showing him how some lords of this kingdom, your friends, who wish to live peacefully and faithfully with HIS MAJESTY, have written to you about it; and so, with good reasons, encourage HIS MAJESTY to provide for these things in such a way that no trouble can come to him from them. And I am certain that nothing but great fruit can come of such writing. I inform Your Illustrious Lordship that today there is at court neither baron nor lord of this kingdom except the Count of [Bucino], who is the poorest and the least powerful of them all; nor do any of them ever come to see the king or to visit him.
 
 Indeed, I have seen a letter of the Count of [Fondi] to messer Iacomo Gaitano, his brother, in which he says: &quot;You encourage me to come to the field and to stay near the king. I marvel at such encouragement, as if you did not know what reason I have to do it, and how HIS MAJESTY has treated me: since he has been king I have never been able to ask him for a thing, small, great or middling, that he was willing to grant me. And what grieves me more, I see before my eyes my enemies, to my despite, more exalted and caressed; and they are the men who, when they were trying to take the state from him, I put my life in danger to keep it for him. Now be it with God: let HIS MAJESTY do as he pleases, for God knows how I am to govern myself in my own affairs.&quot;
 
-Such words, and [worse], I hear every day from persons who speak with great boldness; and although these are things of a kind that should be little spoken of or written, I do not think I should keep silent about anything to [Your Illustrious Lordship, to whom I continually commend myself. Dated as in the letter].</pre></details>
+Such words, and worse, I hear every day from persons who speak with great boldness; and although these are things of a kind that should be little spoken of or written, I do not think I should keep silent about anything to Your Illustrious Lordship, to whom I continually commend myself. Dated as in the letter.</pre></details>
 <p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/antici1458/key.tsv">key.tsv</a></p>
 <!-- texts:end -->
 <!-- replay:start -->
