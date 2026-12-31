@@ -1,5 +1,7 @@
 # lozano1908: Lieutenant Leovigildo A. Lozano, Parral and Santa Bárbara, to the commander of the 2nd Military Zone, 27 to 30 June 1908: decoded, not read; test failed
 
+Status: in progress (read in part: three of the four telegrams read under the short-text floor, 16 of 18 cipher words; t1, 2 of 5, is decoded, not read. The held-out test of 22 December failed its own bar (3 of 6 words) and still stands as such; what changed the state is that the regular table gives plain sentences in three telegrams. State changed on 31 December 2026 after a comparison with George Lasry's reading. The write-up on the site is still to be made.)
+
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710 (catalogue 11492). The scans are linked, not copied.
 
 **Decoded, not read; test failed** (3 of 6 held-out words read strictly, bar 60 %). 16 of 23 cipher words are sure under the proposed key (70 %).

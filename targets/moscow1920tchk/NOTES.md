@@ -78,3 +78,7 @@ The Polish bureau deciphered the whole message in 1920 (see above). This was fou
 ## Provenance and licence
 
 Transcription, key, reading and translation: Vincent Johansson (OrjanLax345) with Google Gemini, issue #4288, MIT licence. Sheet 1 and the bureau's text: Craig Vander Galien, issue #5398. The Polish cipher bureau (Jan Kowalewski) deciphered the message in 1920. Catalogue entry: Daniel Bourdeau. Edition, count and marks: review with Claude. No person has checked the reading.
+
+## Credit order (31 December 2026)
+
+George Lasry read sheet 1 first, on ww1ciphers.com, 27 December 2026 (https://www.ww1ciphers.com/m/2433); Craig Vander Galien found it for this folder in issue #5398, 30 December. (request R009 in `research/ww1ciphers_lasry_2026-12-31/`)

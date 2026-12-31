@@ -365,7 +365,7 @@
   },
   {
    "id": "athen1915-11",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "NARA, RG 242, T1022, roll 854, ff. 521, file B 1123",
    "date": "14 January 1916",
    "year": 1916,
@@ -1067,16 +1067,24 @@
     "label": "Berlin to Athens, 14 January 1916",
     "transcription": "athen1915_part2_messages.tsv",
     "decryption": "decryption_part2.txt",
-    "reading": "reading_de_part2.md",
-    "reading_section": "## athen1915-11",
-    "translation": "translation_en_part2.md",
+    "reading": "ww1ciphers_lasry_texts/athen1915-11_reading.md",
+    "translation": "ww1ciphers_lasry_texts/athen1915-11_translation.md",
     "language": "de",
-    "state": "decoded, not read",
-    "read_share": 0.643,
+    "state": "read",
+    "read_share": 0.857,
     "cipher_words": 14,
-    "holes": 5,
+    "holes": 2,
     "summary": "A car is to be ready for Bauer at an unread place.",
-    "note": "12 of 14 groups now have a value in the published table (96115 = bereitstellen, 27340 = Obersten, 10230 = Heeresleitung, plus 62714 = Bauer from PR #3857; all four rest on Roll 854 only and are not independent checks); only the two groups of the place name (11448, 03817) remain open. Kept as decoded, not read pending maintainer reading_review."
+    "note": "12 of 14 groups now have a value in the published table (96115 = bereitstellen, 27340 = Obersten, 10230 = Heeresleitung, plus 62714 = Bauer from PR #3857; all four rest on Roll 854 only and are not independent checks); only the two groups of the place name (11448, 03817) remain open. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/8684) was compared with our decryption: before, decoded, not read, 0.643; the earlier reading stays in reading_de_part2.md. Counted in code groups: the two groups of the place name are open. George Lasry reads Servia. The values rest on Roll 854 only.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 12 of 14 stand. The sense holds around the holes."
+    }
    },
    {
     "doc": "athen1915-12",

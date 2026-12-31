@@ -84,10 +84,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "No reading in this repository, on Müller's list (Le Figaro only) or in the literature known to the project."
+   "where": "Mark Vladimir Prizmic, Zenodo record 25700850, 27 December 2026 (https://zenodo.org/records/25700850)."
   },
   "attack": "ciphertext-only",
   "inputs": [
@@ -116,6 +116,12 @@
    "date": "2026-12-29",
    "kind": "verification",
    "what": "Key run by script, signs compared with the scan; 31 of 33 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md), R007, R008: Mark Vladimir Prizmic read the Lygie notices first: Zenodo, 27 December 2026 (https://zenodo.org/records/25700850; https://www.ww1ciphers.com/m/7118, https://www.ww1ciphers.com/m/7122), before issue #5003 of 29 December. Bryce Adams's solution here is independent. The paper itself was not opened for this check; its date was.",
    "result": "worked"
   }
  ],
@@ -151,6 +157,13 @@
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5003",
     "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5003)."
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://zenodo.org/records/25700850",
+    "note": "Reading of the Lygie notices of Le Journal, 1902, on Zenodo (record created 28 December 2026, 00:05 UTC), before issue #5003 (29 December, 12:43 UTC); see ww1ciphers.com m/7118 and m/7122."
    }
   ],
   "gaps": [

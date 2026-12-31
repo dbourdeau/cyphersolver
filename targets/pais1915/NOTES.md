@@ -94,3 +94,7 @@ more cables with the same value and fit the alphabetical order of their page: ve
 (most stand in one cable only), 11 differ from a value of codes_816.tsv and are not taken. Ours before / his claim /
 verified, all cables: 464 / about 945 / 84. fraction_read 0.488 -> 0.576 (548 of 951). The 403 open groups remain the
 gap; his values for them are leads.
+
+## Credit order (31 December 2026)
+
+The ww1ciphers.com readings of the ten cables, catalogue 7440 to 7449, are by Prilep and George Lasry together. Both are credited. (request R011 in `research/ww1ciphers_lasry_2026-12-31/`)

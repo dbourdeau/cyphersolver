@@ -1,6 +1,8 @@
 # Lezhava’s inquiry in SALAMBO 7796
 
-Status: in progress
+Status: in progress (read in part: 20 of 24 words. State changed on 31 December 2026 after a comparison with George Lasry's reading. The write-up on the site is still to be made.)
+
+Until 31 December 2026: in progress
 
 A 15-column key recovers a telegram from Lezhava asking for the status of an order by **10 November** and calling the situation critical. The body spells its own number, **274**. The text is filed as **decoded, not read** pending review of the provisional edition and its open names. [Ciphertext](ciphertext.txt) · [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 

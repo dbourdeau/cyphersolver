@@ -1,4 +1,4 @@
-"""Check the 30 Slater cables: with targets/hill1893's index, plain rank - code rank must be one constant per cable."""
+"""Check the Slater cables: with targets/hill1893's index, plain rank - code rank must be one constant per cable."""
 import json, re, collections, difflib
 from pathlib import Path
 from measure import R, groups, H, ROOT
@@ -11,7 +11,7 @@ def rk(w):
     w = re.sub('[^a-z]', '', w.lower()); return rank.get(w)
 out = {}
 for r in R:
-    if 'hill1893' not in r['targets'] or not r['type'].startswith('New'): continue
+    if 'Slater' not in r['key'] or not r['type'].startswith('New'): continue
     d = []; miss = 0
     for g in groups(r['record']):
         c, p = g['group'], g['reading']

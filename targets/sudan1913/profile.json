@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "499",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Durham University Library, Archives and Special Collections, Abbas Hilmi II papers, HIL/65/157–158",
    "date": "12 May 1913",
    "year": 1913,
@@ -162,7 +162,7 @@
    "verdict": "weak",
    "notes": "claimed per-occurrence score -3.573; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.165"
   },
-  "class": "not read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Reciprocal substitution fitted to a separate contemporary plaintext in the same file.",
@@ -208,12 +208,23 @@
     "transcription": "ciphers/499.txt",
     "decryption": "decryptions/499.txt",
     "contemporary": "clear/499.txt",
-    "reading": "reading_499.md",
+    "reading": "ww1ciphers_lasry_texts/499_reading.md",
     "language": "en",
-    "state": "decoded, not read",
+    "state": "read in part",
     "cipher_markup": ">",
     "summary": "Phipps seeks approval for a series of staff moves including a transfer to the Red Sea and a possible appointment at Talodi.",
-    "note": "17 sure cipher words of 24. Square brackets mark readings supplied or corrected from the separate clear copy. Edge letters are in the literal decode. These are diagnostics of the substitution against the clerk’s text."
+    "note": "17 sure cipher words of 24. Square brackets mark readings supplied or corrected from the separate clear copy. Edge letters are in the literal decode. These are diagnostics of the substitution against the clerk’s text. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/4462) was compared with our decryption: before, decoded, not read, None; the earlier reading stays in reading_499.md.",
+    "cipher_words": 24,
+    "holes": 6,
+    "read_share": 0.75,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 18 of 24 stand. The sense holds around the holes."
+    }
    }
   ],
   "gaps": [
@@ -228,6 +239,10 @@
     "detail": "A single message does not establish a padding rule. All letters are retained."
    }
   ],
-  "notes": "Key reconstruction only. The separate contemporary copy supplies the prose. The key output has several discrepancies and no independent reading is claimed."
+  "notes": "Until 31 December 2026: Key reconstruction only. The separate contemporary copy supplies the prose. The key output has several discrepancies and no independent reading is claimed.",
+  "fraction_read": 0.75,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "18 of 24 cipher words come out letter for letter; the clerk's clear copy supplies the rest and is not counted."
  }
 }

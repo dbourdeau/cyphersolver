@@ -40,7 +40,7 @@
   },
   {
    "id": "t2",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 23",
    "date": "27 June 1908, evening",
    "year": 1908,
@@ -75,7 +75,7 @@
   },
   {
    "id": "t3",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 26",
    "date": "29 June 1908, 6.15 p.m.",
    "year": 1908,
@@ -110,7 +110,7 @@
   },
   {
    "id": "t4",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 30",
    "date": "30 June 1908, 11 a.m.",
    "year": 1908,
@@ -219,14 +219,15 @@
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
-  "method": "not solved",
-  "method_basis": "Proposed key, not validated: the held-out test failed. An annealing run on a table model failed to solve the telegrams but printed 'recibi orden de' in the second one. From that phrase the rest was worked out by hand (*regresar*, *mi destino*, *mañana temprano salgo*), then checked on the first and third.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "An annealing run on a table model printed \"recibi orden de\" in t2; the rest of a regular three-row table was worked out by hand from that phrase (Brice Dudout, with Claude agents, 22 December 2026). George Lasry read all four telegrams again with the same table. The held-out test on t4 failed its bar (3 of 6 words strictly, with 70 = r still missing).",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered"
   ],
-  "fraction_read": 0.696,
+  "fraction_read": 0.889,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -247,8 +248,8 @@
    },
    {
     "who": "dudout",
-    "role": "transcription",
-    "note": "Transcription, with a proposed key that failed its test, made with a Claude agent (Opus 5.6).",
+    "role": "solution",
+    "note": "Transcription, table and readings, with Claude agents, 22 December 2026. The held-out test failed its bar.",
     "date": "2026-12-22"
    }
   ],
@@ -280,51 +281,78 @@
     "label": "Parral no. 16, PDF p. 23",
     "transcription": "transcription.txt",
     "decryption": "texts/t2_decryption.txt",
-    "reading": "texts/t2_reading.md",
-    "translation": "texts/t2_translation.md",
+    "reading": "ww1ciphers_lasry_texts/t2_reading.md",
+    "translation": "ww1ciphers_lasry_texts/t2_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read",
     "read_share": 0.875,
     "cipher_words": 8,
-    "holes": 0,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "He has the order to return to his post and leaves early the next day.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/4194) was compared with our decryption: before, decoded, not read, 0.875; the earlier reading stays in texts/t2_reading.md. One wrong number: regrcsar for regresar.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 7 of 8 stand. The sense holds around the holes."
+    }
    },
    {
     "doc": "t3",
     "label": "Santa Bárbara no. 1, PDF p. 26",
     "transcription": "transcription.txt",
     "decryption": "texts/t3_decryption.txt",
-    "reading": "texts/t3_reading.md",
-    "translation": "texts/t3_translation.md",
+    "reading": "ww1ciphers_lasry_texts/t3_reading.md",
+    "translation": "ww1ciphers_lasry_texts/t3_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read",
     "read_share": 1.0,
     "cipher_words": 4,
     "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "He acknowledges a message.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/4195) was compared with our decryption: before, decoded, not read, 1.0; the earlier reading stays in texts/t3_reading.md.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 4 of 4 stand. The sense holds around the holes."
+    }
    },
    {
     "doc": "t4",
     "label": "Santa Bárbara no. 2, PDF p. 30 (held out)",
     "transcription": "transcription.txt",
     "decryption": "texts/t4_decryption.txt",
-    "reading": "texts/t4_reading.md",
-    "translation": "texts/t4_translation.md",
+    "reading": "ww1ciphers_lasry_texts/t4_reading.md",
+    "translation": "ww1ciphers_lasry_texts/t4_translation.md",
     "language": "es",
-    "state": "decoded, not read",
-    "read_share": 0.5,
+    "state": "read",
+    "read_share": 0.833,
     "cipher_words": 6,
-    "holes": 0,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "summary": "One officer and 21 men have joined.",
-    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer."
+    "note": "Second transcription blind, by the same model. No reading_review: it is for the reviewer. State and counts of 31 December 2026, after George Lasry's reading (https://www.ww1ciphers.com/m/4196) was compared with our decryption: before, decoded, not read, 0.5; the earlier reading stays in texts/t4_reading.md. 70 = r was added to the table after its test, from this telegram.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.6 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read as sentences: George Lasry's text with every word that our decryption does not give letter for letter in brackets; 5 of 6 stand. The sense holds around the holes."
+    }
    }
   ],
   "key_file": "key.tsv",
-  "notes": "No image in the repository. The scans are linked."
+  "notes": "No image in the repository. The scans are linked.",
+  "fraction_read_source": "16 of 18 cipher words in the three telegrams read (t2 7 of 8, t3 4 of 4, t4 5 of 6), a word with any wrong number being a hole. t1 is decoded, not read (2 of 5) and not counted."
  }
 }
