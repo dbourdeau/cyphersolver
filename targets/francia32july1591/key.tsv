@@ -1,54 +1,44 @@
-pair	value	grade	context
-02	l	M	13 la
-05	qu	M	20 quale
-06	che	I	04 giorni che, 16 intendo che, 24 che scriue
-07	r	I	12 per, 18 letera, 26 procrastinar
-08	non	I	05 non ha, 15 and 18 non ho
-09	et	I	02, 03, 10, 14, 19, 24, 28
-13	a	M	20 quale
-14	i	I	05 guarnigione, 16 intendo
-16	u	I	01 aiuto, 09 scudi, 22 duca
-17	u	I	03 confusioni, 05 guarnigione
-18	u	M	09 undeci
-23	z	M	10 possible z in unresolved run, also fails in 21
-24	m	I	02 molto, 11 Umena
-25	t	I	02 tanto, 16 intendo
-27	r	I	01 speranza, 05 guarnigione
-28	p	I	02 patisce, 15 risponderli
-31	o	I	02 molto, 16 intendo
-33	a	I	01 la, 02 asai
-34	b	I	11 habia, 29 titubanti, 184v notabile
-36	c	I	03 confusioni, 09 scudi
-37	e	I	03 le, 16 intendo
-38	d	I	05 soldo, 22 duca
-39	a	I	19 alcuno, 20 strada, 26 procrastinar
-40	l	M	04 molti, 26 almeno
-42	l	I	02 molto, 05 soldo
-43	n	I	01 speranza, 16 intendo
-44	h	I	05 ha, 15 and 18 ho
-45	n	M	184v disensioni
-48	n	M	184v Orleans, 27 con
-49	n	M	06 gran, 22 Monte
-52	u	I	05 un, 11 scriue, 19 alcuno
-53	z	M	01 speranza
-54	a	I	01 la, 05 ha
-55	e	I	01 speranza, 11 Umena
-56	c	M	22 conduce
-57	a	I	01 speranza, 05 guarnigione
-58	e	I	11 scriue, 28 presente
-59	e	M	14 letes, possible letere
-62	i	I	02 si, 15 risponderli
-72	s	I	05 soldo, 09 scudi
-73	i	I	03 confusioni, 05 guarnigione
-77	i	M	22 signor
-84	o	I	03 confusioni, 15 ho
-87	o	I	02 molto, 05 soldo
-91	o	I	22 signor, 26 meno
-92	r	I	08 per, 15 risponderli
-93	g	I	05 guarnigione twice, 21 progreso
-94	s	I	01 speranza, 02 patisce
-95	g	M	22 signor
-96	c	I	22 conduce, 26 procrastinar, 27 acresci
-97	e	I	05 guarnigione, 11 Umena
-99	f	M	03 confusioni
-q	-	M	provisional null within words, e.g. 05 guarnigi|one
+code	value	kind	grade	context
+02	l	letter	I	C13 di la, C23 a la uolta (2x; low-frequency homophone of 42=l)
+05	per	word	I	C13 per quatro, C20 per quale, C24 per quele, C25 per dificoltarli, C27 per conseguenza (5x)
+06	che	word	I	184v qualche, 190r C04, C09, C11, C14, C15, C16, C18, C20, C21, C22, C24, C25, C27 (16x)
+08	non	word	I	C05 non ha, C07 non uiene, C14/C15/C18/C23 non ho (6x)
+09	et	word	I	C02, C03, C04, C06, C09, C10, C14, C19, C23, C24, C28, C29 (13x)
+13	qua	syllable	I	184v qualche, C13 quatro, C17 quali, C20 quale (4x)
+14	i	letter	I	184v & 190r (79x)
+15	que	syllable	M	C24 uenticinque (1x hapax; fits 1x qu- series: 13=qua, 15=que, 18=qui, 19=quel)
+16	u	letter	I	aiuto, scudi, uolta, duca, uenuta, titubanti, C15 uintidue (17x)
+17	u	letter	I	confusioni, guarnigione, uiene, Duportes, uenuta (20x)
+18	qui	word/syll	I	C02 in tanto qui si patisce asai; C09 quindeci mila scudi (2x; 15,000 scudi/mo x 4 = 60,000 scudi)
+19	quel	word/syll	M	C24 per quele che scriue (1x hapax; fits 1x qu- series: 13=qua, 15=que, 18=qui, 19=quel)
+20	[S.S.]	nomenclator	M	C22 le forze di [20] che conduce il signor duca di Montemarciano (1x hapax; Pope Gregory XIV / Sua Santita)
+24	m	letter	I	molto, homini, mila, mesagieri, Montemarciano (22x)
+25	t	letter	I	tarda, tanto, patisce, stati, titubanti (67x)
+27	r	letter	I	184v Orleans, speranza, guarnigione, Duportes, Frigia (53x)
+28	p	letter	I	184v pericolose, patisce, pane, potere, Duportes, patimento (30x)
+31	o	letter	I	184v Orleans/disensioni, molto, soldo, signor, nostro (75x)
+33	a	letter	I	la, asai, fra, altri, pane, habia, Frigia, patimento (32x)
+34	b	letter	I	184v notabile, C11 habia, C25 garbugli, C29 titubanti (4x)
+36	c	letter	I	184v ciuili, patisce, confusioni, cedola, conduce, Francia (41x)
+37	e	letter	I	184v le/pericolose, intendo, letere, Duportes, forze (67x)
+38	d	letter	I	184v disensioni, del, soldo, Duportes, duca, dificoltarli (53x)
+39	f	letter	I	confusioni, fra, dificolta, fa, faciano, forze, Fiandra, fresche, Frigia, Francia, fano (13x)
+42	l	letter	I	184v Orleans/le/qualche, la, molto, soldo, lordine (68x)
+43	n	letter	I	184v in/Orleans/seguono, speranza, intendo, Montemarciano, titubanti (95x)
+44	h	letter	I	homini, ha, habia, ho, pochi, fresche (9x)
+52	u	letter	I	184v inconueniente, un, scriue, alcuno, conduce, uenticinque (10x)
+53	z	letter	I	C01 speranza, C22 forze, C27 conseguenza (3x)
+54	a	letter	I	speranza, tarda, ha, Anuersa, Fiandra, conseguenza (27x)
+55	e	letter	I	184v Orleans/notabile, speranza, patisce, dela, letere (36x)
+57	a	letter	I	184v Orleans, speranza, aiuto, tanto, guarnigione, Francia (44x)
+58	e	letter	I	184v seguono/disensioni/inconueniente, del, scriue, conduce, auenire (30x)
+62	i	letter	I	184v disensioni/ciuili/di, si, disordini, giorni, animi (24x)
+72	s	letter	I	184v seguono/disensioni, si, soldo, sesanta, sospeti (16x)
+73	i	letter	I	184v disensioni/ciuili, in, guarnigione, Fiandra, Frigia, timore (40x)
+84	o	letter	I	184v seguono/notabile, tanto, confusioni, soldo, ho, patimento (11x)
+87	o	letter	I	184v seguono/pericolose, homini, molto, soldo, Duportes, forze (20x)
+92	r	letter	I	184v pericolose, tarda, fra, ricuperare, relatione, Frigia, procrastinarli (22x)
+93	g	letter	I	184v seguono, guarnigione, giorni, genaro, giunge, garbugli, Frigia (23x)
+94	s	letter	I	184v Orleans/disensioni/pericolose, speranza, patisce, Duportes, sospeti (41x)
+106	[Duca di Parma]	nomenclator	M	C23 di Fiandra non ho letere del {106} piu fresche che deli 25 aprile (1x hapax; Alessandro Farnese)
+q	-	null	I	slashed-q null/separator (9x on 184v, 70x on 190r = 79x total; 0 pair splits)
