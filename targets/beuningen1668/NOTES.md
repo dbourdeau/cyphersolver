@@ -52,6 +52,8 @@ Trevor, the English envoy, is strongly inclined to meet the King's wishes and is
 
 **How much is read:** 23 of 36 cipher words (63.8%) from the numbers alone. With the note in the margin, a decipherment of the time, 35 of 36 are known; the 12 words that come only from it are not counted.
 
+**Provisional count with the margin (31 December 2026).** By the answers to #4889 and #4993 a word that a clear text of the time gives on the same sheet counts as read. That makes 33 of 36 (91.6%). Three codes (818 and both 914) stay open until a new blind reader has copied the margin. Rule and limits: `count_2026-12-31/README.md`. The figures below are the count of 26 December.
+
 - 23 are spelled by the numbers with the rule of the 9 March letter, nothing added: 63% of the words from the numbers alone.
 - 12 are word codes whose word comes from the margin.
 - One, the first 914, is left out. The plan asks for a matched word on both sides, and nothing stands before it. The margin has "Heer" there.
