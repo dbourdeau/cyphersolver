@@ -17,6 +17,8 @@ Status: in progress; two minutes **read in part**. Four letters from Munich carr
 
 In bold the figure in `profile.json`, same convention as before for each text. The answer to the minute of 19 January was found too. None of the persons 757, 727, 728, 733, 736 and 756 has a legible gloss. See "Letters of 1719".
 
+**Added 31 Dec 2026: letters of December 1718 from the volume in between (Wien 130, catalogue entry 12902)**, signed de Wilhelm, no words over the numbers. The key, unchanged, passes the test on them. **208 of 233 enciphered words are sure (0.893)**; without the 40 numbers for persons 186 of 193 (0.964). See "Letters of December 1718".
+
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
 ## Documents
@@ -116,6 +118,51 @@ The minute of 25 January 1719 (Wien 131, 029 right to 033 left) was copied twice
 
 **How the images were taken.** On the night of 23 to 24 December 2026 (UTC 01:20 to 01:38 for this series) Claude agents drove Brice Dudout's own Chrome: ordinary browser identity, no login, nothing told the site an agent was at work. One tab, one stream; each image was opened by navigating to its IIIF address (`/full/max/0/default.jpg`), one call per image, then photographed as screenshots. No JavaScript loop, no script, no curl. It was still an automated series: 36 images listed in advance, 39 page loads, at least 17 seconds apart, 28 in the median, nobody watching each one. No refusal. The survey pictures at 900 pixels came from another run, a serial download inside a tab, one image about every 4 seconds.
 
+## Letters of December 1718 (Wien 130, added 31 Dec 2026)
+
+BayHStA, **Gesandtschaft Wien 130**, views 104 to 132 of the digitised volume, seen at 2000 pixels. View 105 right is the title slip of the bundle: originals of October to December 1718 written to Count Törring by the late Elector and de Wilhelm. Text: [French](reading/letters-dec1718_fr.md), [English](reading/letters-dec1718_en.md).
+
+| Piece | Views | Numbers | Enciphered words | Sure | Probable | Restored | Not read | Share | Without the persons |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 December | 125R-127L | 120 | 70 | 65 | 0 | 1 | 4 | 0.929 | 59 of 60 |
+| 6 December (two) and 13 December | 123R, 124R, 117R-118R | 15 | 15 | 10 | 0 | 0 | 5 | 0.667 | 6 of 6 |
+| 16 December | 115R-117L | 13 | 10 | 8 | 1 | 0 | 1 | 0.800 | 6 of 7 |
+| 20 December, postscript | 114R | 61 | 36 | 32 | 1 | 0 | 3 | 0.889 | 30 of 31 |
+| 23 December | 110R-112L | 72 | 34 | 33 | 0 | 0 | 1 | **0.971** | 31 of 31 |
+| 30 December | 106R-109L | 138 | 68 | 60 | 1 | 3 | 4 | 0.882 | 54 of 58 |
+| All | | 419 | 233 | 208 | 3 | 4 | 18 | 0.893 | 186 of 193 |
+
+"Sure" = both copies agree and the values of the glossed key (grades A and B), of the table in The Hague (number + 27) or of the glossed key of 1721 (grade A) spell the word; 155 words need the glossed key alone. All 18 words not read are numbers for persons without a gloss or a clear document. `verification/wien130-1718/count.py` checks the word division against the copy and the keys. The letter of 23 December stands above 95% by less than one word, so one mistake would bring it under; we leave its state open.
+
+All in clear: the letter of 20 December itself (112R-113L), de Wilhelm's letters of 8 December (119R-121L) and 29 November (131R, cut off after 132), an undated postscript (127R), and two letters of the Elector, 29 November and 8 December, copied in `transcription/wien130-clear-letters-1718.txt`. Views 104 and 105 left are drafts of 1 June 1718, very pale, without numbers as far as we can see. The catalogue estimates 1,300 groups for the volume; these views hold 419. The rest of the volume was not seen.
+
+**Test.** Protocol and key hashed before any image was opened (`verification/wien130-1718/`). View 107 had been tried before (81 of 87 groups, catalogue entry), so it is left out. Letter triples across two neighbouring numbers: **-2.494 against -2.889 for the best of 5,000 permuted keys, 199 junctions (60 required): passed.** A first run is void and kept in `TEST.txt`: the second copy stood in the reverse order of views, so the script lined up only 78 numbers (59 junctions; its score, -2.349, was also above every permuted key).
+
+**Copies.** The two copies of the numbers have no difference. They are by the same agent, who had also seen the key, so they are not independent.
+
+**What they say.** On 2 December Munich is alarmed by a report that the Emperor has declared himself and that an archduchess goes to the Saxons; Count Flemming is to be spied upon. By the 13th Prince Eugene's assurances have calmed the Elector. The later letters turn on Münster: the Pope's decision is late, the bishop is ill, a minister who was "not bought" wants the fiefs of Tilly, and on the 30th comes the news that the bishop is dead. The envoy is told that he praises the Electoral Prince too much and the ministry too little.
+
+**Doubtful places**
+
+- 116L, 177.?53: a 3 and a 7 one over the other. 353 gives *de l'eveque*; 753 would be a person. Counted as probable.
+- 107R, 264.415.414.119.565 *fl-na-n-ce-s*: slip for 262 *fi*, *finances*. 126L, 354 *la* before *Saxons*: slip for 357 *les*. 107R, 354.246.206.522 *la eueque*: slip for 353 *l*.
+- 108L, 153: the table has *condui*; *conduite* is wanted. 114R, 609.287.206: *temoign* + *gn* + *e*.
+- 108L, 104.641.392.38 *Blumental*: 104 *bl* is only grade C; the table has *ble, able*. The man is named in clear on 13 and 16 December.
+- 124R, margin: the number of days is blotted, perhaps 10.
+
+**A stroke under a number** takes off the end of the value: 163 is *cour* without the stroke (116L, "la cour de Vienne") and *cou* with it (*coup*, *coûte*: 110R, 126R); so also 104 (*ble*: *bl*) and 631 on 107R and 108L. That explains why the key has *cou* where the table has *cour*.
+
+**Persons, proposed and not counted**
+
+- **733, the Elector.** 6 December: the Elector orders de Wilhelm to leave for Heidelberg, and the margin says "c'est l'ordre expres de 733". 13 December: "733 a repris sa premiere tranquilité, et S. A. S. E. m'a ordonné ...". 2 December: the alarm is that of S. A. S. E., and it is 733 who decides to tell nobody. No sheet writes the name for the number, so it stays open here: 12 places. Counted as read, it would give 68 of 70 (2 December), 35 of 36 (postscript), 63 of 68 (30 December).
+- **727, the elder daughter of the Emperor Joseph.** 2 December: "727 a eté donnée aux Saxons"; the Elector's clear letter of 29 November has the same fear, that the Emperor would declare "pour le mariage du dit Prince Electoral avec l'Ainée des ArchiDuchesses Josephines". One place.
+- 761 and 764: the same clear letter names "Prince Eugene" and "Comte de Starenberg", "ces deux Amys", from whom such a decision could not be hidden; on 2 December 761 and 764 are "ces deux amis". This agrees with `contributor_beling/names.tsv`.
+- 742 asks for an archduchess (30 December), which fits the Duke of Savoy. 785 "a parlé à 723", was not bought and wants the fiefs of Tilly; 769, 772 and 789 stay unknown.
+
+**For the minutes already here.** No open word of theirs is closed for certain, and no count is changed. 733 stands there in 12 places (6 in the express minute, 4 on 29 January 1718, 1 on 4 January and 1 on 25 January 1719) and 727 in 2 as the archduchess (4 and 19 January 1719): the evidence above is new for them. No line is added to `key.tsv`: every value used here is in it, in the table or in the key of 1721.
+
+**Prior art.** 31 December 2026: this repository, its pull requests and issues; the searches of 23 to 26 December below cover the same correspondence. No edition of these letters found; we have not looked in print again.
+
 ## The code
 
 A **one-part code in French alphabetical order**: 23 *a*, 67 *au*, 119 *ce*, 177 *de*, 217 *en*, 354 *la*, 499 *pour*, 522 *que*, 565 *s*, 607 *te*, 649 *ve*, 692 *un*; then a few numerals, and persons and places from 723 on (723 the Emperor, 734 the Electress, 735 the Electoral Prince, 775 Munich; 765, 786 and others have worn glosses). The program that made the key knew nothing of the order: it is a check of its own.
@@ -166,6 +213,7 @@ On 24 Dec 2026, for the letters of 1718 and 1719 together, no key or edition fou
 
 - Minute of 19 January 1719: 39 words that rest on a deduced value or on one copy, three not read (561 among them: now probable, still counted as not read), persons 727, 780, 784, 787, 789; 742 and 785 have only a probable name - blocker: workable; the minutes that follow it in the volume may name them.
 - Minute of 4 January 1719: 34 words that rest on a deduced value, one not read, persons 757, 727, 728, 733, 736 and 756 - blocker: workable; volume 131 holds many more minutes in this code; the glossed letters of volumes 132 and 133 taken on 24 Dec 2026 do not name them; those of volumes 140 and 143 use another table.
+- Letters of December 1718 (Wien 130): 733 in 12 places, 727, 742, 769, 772, 785, 789 - blocker: no-key-material; a glossed letter or the name list of the Munich code would settle them. The other views of the volume - blocker: workable; not seen.
 - Persons and places from 723 on - blocker: workable; only a few carry a gloss, mostly worn; other letters of the volume may name them.
 - 11 words of 1718 not read and 83 that rest on a deduced value - blocker: workable; about 60 more images of the volume carry glossed letters or minutes, not taken at full size.
 
