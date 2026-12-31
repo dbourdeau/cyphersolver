@@ -1,0 +1,82 @@
+# brochado1713: José da Cunha Brochado to D. Luís da Cunha, London, 22 December 1713 (Carta 134)
+
+Status: read in part, open avenues. 14 of 15 enciphered words read (93%); one word (*ceder*?) not read.
+Method: key recovered based on plaintext from external sources (the "Decifrada" pairs in the same volume's appendix
+and the deciphered copy of Carta 123), applied to a passage the volume leaves undeciphered.
+Found in the Torre do Tombo sweep (Gemini, 30 Dec 2026); new to the repository (issues, catalogue, leads, research and
+sweep records searched for the shelfmark and the DigitArq id, 30 Dec 2026; only research/torre_do_tombo/hits.jsonl
+names the volume). Not the 1701 Paris ciphers of brochado1701a/b.
+
+Torre do Tombo, Manuscritos da Livraria 638, PT/TT/MSLIV/0638,
+[DigitArq](https://digitarq.arquivos.pt/documentDetails/7049343e7af44ba7b4ec18e74e1b2cd7): an 18th-century copy of
+Brochado's letters from London (1712-1713) to D. Luís da Cunha, plenipotentiary at Utrecht. Cipher passages stand in the
+text as dotted groups of numbers and letters. The appendix (images m0279-m0296, "Cartas em cifra ... decifradas")
+gives cipher and "Decifrada" for 34 passages of 28 letters; Carta 134 (images m0275-m0277, signed "Londres 22 de
+Dezembro 1713") is not among them. The scans are linked, not copied.
+
+[Transcription](transcription.txt) · [key](key.tsv) · [values](decryption.txt) · [Portuguese](reading.md) ·
+[English](translation.md) · [check](verify.py)
+
+## What it says
+Brochado writes that the Lord Treasurer (Robert Harley, Earl of Oxford) is busy with his new treaty, and, in cipher, that
+"this rogue" may have meant to delay the Portuguese peace to make Portugal give way; that is impossible, he says, and
+"only serves as proof of his talent". In the appendix pairs the same writer calls the Treasurer "Velhaco do Thezoureiro"
+(Carta 79), so the rogue is Oxford. Portugal's peace with Spain, negotiated at Utrecht, was signed in February 1715.
+
+## The cipher
+Key 2 of the volume (Cartas 28-134): letters for letters, homophonic. Numbers 2-55 and the letter signs a c d e f m r x
+y z, plus two compound signs, ff (s) and tt (l or ll). Groups are dotted signs, ended by a comma or semicolon; a group may
+hold two short words (y.m.25.4.f.17 = a nossa). key.tsv gives every sign with its evidence.
+
+The key was rebuilt by aligning the appendix pairs with their Decifradas (Claude, from Gemini's transcription, spot-checked
+against the scans), then completed from the cipher copy of Carta 123 (images m0253-m0254) against its Decifrada (images
+m0294-m0296): 11 = p, 25 = o, r = z (Paz), ff = s (desejão). Four values used here were checked by Claude on the scans:
+- tt = ll: Carta 93 "m.a.z.tt.q.e.19.14.5.22.y" = intelligencia (image m0290, with its Decifrada); a single crossed t
+  is l in "55.19.20.t.15.f" = Pellos (m0291).
+- e = u/v as well as g: Carta 123 "13.e.y.m.x.d" = quando, "m.15.e.25" = novo (m0253; Decifrada m0294-0295).
+- 20 = d once: Carta 79 "26.24.20.10.17.5.15 20.15" = "Velhaco do" (m0287, with its Decifrada); elsewhere 20 = l.
+- d = o: 36 of 37 uses in the volume (Gemini's count, wave J); never e.
+
+## Test
+`python verify.py` decodes each group with key.tsv and checks it against the word of the reading: 14 of 15 words read.
+The passage is short, so the statistical validation cannot run (`_validate.py --na`); the evidence is that every
+value used has its own deciphered occurrence elsewhere in the volume (key.tsv).
+
+## Transcription doubts
+Settled by William L. L. Williams V on two check sheets (31 Dec 2026), each sign enlarged next to known signs:
+- `11.y.r` (paz), last sign - read: r, the same sign as the z of Paz in Carta 123; checked: image (sheet 1), decode
+- `5.z.x.d.12` (ceder?), 4th sign - read: d (the o-sign); checked: image (sheet 1), decode; left as a hole
+Read by Claude at zoom: `20.25.f.24.e` first sign is 20, not 2; `3.17.20.tt.19.m.a.d` has the double-crossed tt sign,
+the same as in intelligencia (m0290).
+
+## Limits
+- Read by Claude with one reader's check sheets; not blind (the context of the letter was known).
+- *do* rests on one occurrence of 20 = d (Carta 79); *seu* on e = u (11 occurrences).
+
+## Holes (1 of 15 enciphered words)
+- *ceder*? `5.z.x.d.12`: the key gives c-e-d-o-r. The d-sign is o in all 36 other places in the volume, so the writer or
+  copyist probably slipped; counted as a hole.
+
+## Remaining gaps
+- *ceder* (`5.z.x.d.12`) - blocker: workable; the key gives "cedor"; another copy of the letter would settle it
+
+## Escalation
+- [x] siblings - the appendix pairs and the cipher copy of Carta 123 in the same volume
+- [x] clear-pages - the clear text around the passage (images m0275-m0277)
+- [x] known-keys - Key 2 of the same volume, rebuilt from the appendix
+- [x] print - see Prior art: editions exist, none with text online
+- [x] key-rebuild - every sign used has its evidence in key.tsv
+- [ ] retry - the one gap above
+
+## Prior art
+Not cleared. Brochado's letters to D. Luís da Cunha were partly printed in O Investigador Portuguez em Inglaterra
+(1811-1819); a selection, Cartas, ed. António Álvaro Dória (Lisbon, Sá da Costa, 1944); and an edition of 92
+unpublished letters from a Braga (Biblioteca Pública) manuscript. Other manuscript copies: BL Add MS 20819 and the
+Academia das Ciências de Lisboa (Série Azul). None has its text online (web search, 31 Dec 2026), so whether any prints
+this passage deciphered is not known.
+
+## Open avenues
+1. Check the 1944 Dória selection and the Braga edition for Carta 134 (a library visit).
+2. Compare BL Add MS 20819 or the Academia copy: another copy would show whether the copyist slipped in `5.z.x.d.12`.
+3. Every other cipher passage of this volume has its Decifrada (Gemini's full sweep, 30 Dec 2026); the four manuscript
+   volumes of Brochado's letters at the Biblioteca Pública Municipal do Porto may hold more Key 2 passages.
