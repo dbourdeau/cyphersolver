@@ -42,8 +42,9 @@ The older files (`reading_78r.md`, `decryption_78r.txt`, `holes_78r.md`) stay as
 ## c. 76r counted again (`dudout/count-3112/`, 31 Dec 2026)
 
 With `key_mdp384_witness.tsv` (tttzqw) and the dots read again on the image, the key alone gives 239 of the 247 cipher words of c. 76r (96.8%); with the clear copy of the time, c. 79r, 241 (97.6%).
+Six of these words rest on the place of a dot. A blind look at the dots did not settle them, so the count we claim leaves them open: 235 of 247 (95.1%), exactly the bar.
 With the dots as filed on 9 November the key alone gives 232 (93.9%). The 192 of 243 above counts the words of c. 79r with the frozen `key_76r.tsv`.
-A new copy of c. 79r corrects `cleartext_79r.txt`: several divergences between cipher and clear were our misreadings. Proposal by Brice Dudout (with Claude); no blind reader of the dots yet, and no person has checked it. State and profile unchanged.
+A new copy of c. 79r corrects `cleartext_79r.txt`: several divergences between cipher and clear were our misreadings. Proposal by Brice Dudout (with Claude); no person has checked it. State and profile unchanged.
 
 ## Validation (`validation.txt`, `validate_c78r.py`, `validation_78r.txt`, `segment_suite.py`, `mcmc_solver.py`, `independent_check/`)
 
