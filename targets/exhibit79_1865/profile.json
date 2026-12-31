@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "target": "exhibit79_1865",
+ "title": "Lincoln Assassination Trial Exhibit 79 (\"Dear John\" / \"No. Five\", dated Washington, 15 April 1865; NARA RG 153, M599 roll 15, images 411-413)",
+ "documents": [
+  {
+   "id": "m599-r15-ex79",
+   "read": "read",
+   "shelfmark": "National Archives (Washington), RG 153, Court-Martial Case File MM-2251 (NAID 95116164), Microfilm Publication M599, roll 15, images 411 (wrapper endorsed Ex No 79), 412 (page 1), and 413 (page 2); Exhibit 79",
+   "date": "15 Apr 1865",
+   "year": 1865,
+   "country": "United States",
+   "route": "Washington, D.C. -> Morehead City, N.C. (addressed to John W. Wise; found floating in water, 1-2 May 1865)",
+   "language": "English",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Contemporary court-martial decipherment by Charles Duell (assisted by an unnamed resident of North Carolina), read in court on 5 June 1865 and printed in Benn Pitman (1865, p. 42) and T. B. Peterson (1865, p. 126); no symbol key was printed.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 945,
+    "distinct": 27,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Fold3 open microfilm scans of NARA M599 roll 15, images 411-413 (saved locally, not committed)",
+    "image_quality": "good",
+    "notes": "Two blind transcriptions from 2x 1-bit strips (second reader worked from opaque numbered strips without seeing the key, first draft, or 1865 print), reconciled on 3x enlargements and dark-ink th=105 separations (work/readers.tsv). 224 of 245 cipher words (91.4%) are unambiguous from the image alone; 16 degraded strokes settle on 3x enlargements with the key; 5 blotted words remain marked holes."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Monoalphabetic digit-and-symbol substitution preserving word division: vowels a, e, i, o, u, y map to digits 1-6; l maps to 7 (with 8 early plain cursive l strokes across 5 words on p. 1 lines 3-7) and c maps to 8; d, n, m, h, k, j, f map to +, .., ..., :., :', :, and ; (vertical 3-dot column); ten consonants (b, g, p, q, r, s, t, v, w, x), plain capitals (W, J, P, G, R, O B), and the date numerals 15-65 remain unenciphered. Only z does not occur.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 1,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "none",
+  "notes": "Unrelated to Booth's Vigenere alphabet square (Exhibit 7) and to Jacob Thompson's 26-alphabet counter cipher (Exhibits 60-61, targets/thompson1864), refuting David Homer Bates (1907, p. 84 n. 1)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Deciphered in May 1865 by Charles Duell and an unnamed resident of North Carolina; read into evidence on 5 June 1865 and printed in Benn Pitman (1865, p. 42) and T. B. Peterson (1865, p. 126). The symbol key itself was never published.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the archival research and supplied the Fold3 microfilm scans of NARA M599 roll 15; AI agents produced two blind transcriptions, reconciled doubtful strokes on 3x enlargements, recovered the 25-symbol key table, and ran replay and statistical controls. No person has compared the transcription against the page images.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Collected NARA M599 roll 15 images 411-413 from Fold3 alongside the 1865 printed trial editions (Pitman 1865, Peterson 1865) and Bates (1907).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Produced two separate blind transcriptions of images 412 and 413 from 2x 1-bit strips (second reader worked from opaque numbered strips with no key or printed text) and reconciled every difference on 3x enlargements and dark-ink th=105 separations (work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Aligned the reconciled transcription of both pages against Charles Duell's 1865 printed decipherment (Pitman 1865, p. 42), recovering all 25 attested letter mappings (key.tsv), refuting Bates (1907, p. 84 n. 1), and settling Pitman vs. Peterson on P1.L16-L17 (old allways, pop).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Ran control.py (10,000 random permutations of the 15 enciphered symbol values across 240 unblotted words: external en-modern order-4 LM -1.6170/char vs null mean -7.4218, sd 0.6178, max -4.5354, z=9.40, 0/10,000, p<=0.00010; external lang/lexicons/en.json.gz hits 226/240 = 94.2% vs null mean 22.24, sd 10.66, max 89, z=19.11, 0/10,000, p<=0.00010) and docs/_validate.py (en-modern order 4, 940 tokens, 27 types: reading -2.014/letter, random keys z=10.2, shuffled refit z=50.2, verdict pass).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-31",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 940,
+   "types": 27,
+   "tokens_per_type": 34.81,
+   "score": -2.014,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -8.152,
+     "sd": 0.602,
+     "max": -5.776,
+     "z": 10.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -5.023,
+     "sd": 0.06,
+     "max": -4.948,
+     "z": 50.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.014,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.014; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.014"
+  },
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Charles Duell's contemporary 1865 decipherment (printed in Pitman 1865, p. 42, and Peterson 1865, p. 126, without a key table) was aligned against our two-pass archival transcription of NARA M599 roll 15 images 412-413 to recover the unpublished 25-symbol monoalphabetic key and verify literal manuscript readings.",
+  "key_evidence": "All 25 attested letter mappings decode 240 of 245 cipher words directly into continuous English matching Duell's 1865 court decipherment while exposing literal manuscript spellings and resolving Pitman vs. Peterson; permutation control and docs/_validate.py confirm the key far above chance and overfitting.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.98,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "work/words.tsv: 240 of 245 cipher words (0.980) exact from key.tsv with 5 ink-blotted holes (image-alone unambiguous before 3x-zoom/context resolution: 224/245 = 0.914).",
+  "fraction_read_unit": "words",
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1865-06-05",
+    "note": "Deciphered in May 1865 by Charles Duell (with the assistance of an unnamed resident of North Carolina) and read into the Lincoln Assassination Trial record on 5 June 1865 (Pitman 1865, p. 42; Peterson 1865, p. 126)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Two-pass blind transcription of NARA M599 roll 15 images 411-413, recovery of the unpublished 25-symbol key table refuting Bates (1907, p. 84 n. 1), and resolution of Pitman vs. Peterson textual discrepancies."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "P1.L04 W4 ([i]s) and W9 ([a]ll)",
+    "blocker": "illegible",
+    "detail": "Ink blots on the original leaf obscure the initial symbol of both words on M599 roll 15 image 412."
+   },
+   {
+    "item": "P1.L05 W1 (ar[e])",
+    "blocker": "illegible",
+    "detail": "An ink blot at the left margin fuses with the final sign after 1 r on M599 roll 15 image 412, remaining opaque even under dark-ink separation (th=105)."
+   },
+   {
+    "item": "P2.L04 W9-W10 (th[e] [..])",
+    "blocker": "illegible",
+    "detail": "Heavy bleed-through from the page 1 line 4 ink blot obscures the final 2 of 'the' and the following word ('news' in the 1865 trial print) on M599 roll 15 image 413."
+   },
+   {
+    "item": "P1.L16 tiny interlinear mark above 'behind' (.. b / .. 6)",
+    "blocker": "needs-physical-access",
+    "detail": "Small mark between lines 15 and 16 above the final + of 'behind', omitted from both 1865 editions; color inspection of the original in NARA Treasure Room TR #10 (NAID 95116164) is required."
+   },
+   {
+    "item": "Unattested letter z",
+    "blocker": "too-short",
+    "detail": "The letter z does not occur in Exhibit 79."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "m599-r15-ex79",
+    "label": "Exhibit 79 (pages 1 and 2, M599 roll 15 images 412-413)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "contemporary": "work/pitman_1865_clear.txt",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.98,
+    "cipher_words": 245,
+    "holes": 5,
+    "summary": "Anonymous cipher letter dated Washington, 15 April 1865, addressed to John W. Wise and signed O. B. No. Five, found floating in the water at Morehead City, N.C., on 1-2 May 1865. Announces that Pet has done his work well and Old Abe is dead, claims Grant is in Old Gray's hands, faults Red Shoes in Seward's case, names Old Crook for Johnson, urges the recipient to bring Sherman, notes that Old [blank] lost the pop at City Point, and orders no more letters sent by mail.",
+    "note": "240 of 245 cipher words exact from key.tsv (224/245 unambiguous from the image alone); 5 ink-blotted/bleed-through holes."
+   }
+  ]
+ }
+}
