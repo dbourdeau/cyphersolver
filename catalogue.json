@@ -524718,17 +524718,25 @@
    "folio_note": "One telegram, catalogued as an item; no image online.",
    "cls": "C",
    "importance": 4,
-   "solvability": 2,
-   "difficulty": 4,
-   "status": "Known from the archive description only.",
+   "solvability": 4,
+   "difficulty": 2,
+   "status": "Known from the archive description only; the clear text is probably known from Costa's own copy.",
    "why": "A private code message from the leading republican in exile to the president, in the week a new government was formed.",
-   "score_note": "Length unknown until seen.",
-   "verify": "Ask first whether a reading is filed beside it. Neighbouring item CX043/0034 should be checked with it.",
+   "score_note": "Length unknown until seen. Rescored 30 Dec 2026: a probable clear text is known.",
+   "verify": "Compare the telegram with Costa's copy (record 129238). If they match, the pair gives code values to test against the Foreign Ministry values of 1920 (research/hunt_2026-12-24/mpr2/keys_1920.json).",
    "source": "Museu da Presidência da República, Lisbon, Museu da Presidência da República, PT/MPR/AAJA/CX043/0036",
    "links": [
     {
      "label": "Museum archive record",
      "href": "https://www.arquivo.museu.presidencia.pt/details?id=59103"
+    },
+    {
+     "label": "Costa's copy of his reply, in clear (record 129238)",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=129238&recordType=Description"
+    },
+    {
+     "label": "The president's telegram, in clear (record 59102)",
+     "href": "https://www.arquivo.museu.presidencia.pt/viewer?id=59102&recordType=Description"
     }
    ],
    "access": "archive",
@@ -524753,7 +524761,7 @@
      "edition": "Afonso Costa’s printed correspondence was not checked.",
      "literature": "General pages on Afonso Costa and the presidency; none gives the telegram."
     },
-    "key_check": "No key identified. Glossed telegrams to the president of July 1922 (records 134465, 134466) are in a number code; not compared.",
+    "key_check": "No key identified. Glossed telegrams to the president of July 1922 (records 134465, 134466) are in a number code; not compared. 30 Dec 2026: the Foreign Ministry code of 1920 (273 values held) is a candidate; it cannot be tested without the groups.",
     "duplicates": "known.py \"CX043/0036\": no hits.",
     "searches": [
      {
@@ -524763,11 +524771,17 @@
      {
       "query": "Web, 21 Dec 2026: Afonso Costa telegrama António José de Almeida 4 fevereiro 1922",
       "result": "No text of the telegram found."
+     },
+     {
+      "query": "Records 59102 and 129238 opened on the scans, record 59103 asked for images, 30 Dec 2026",
+      "result": "Clear copy of the probable text found; no image of 59103 online."
      }
     ]
    },
    "hunt_lane": "iberia_latam",
-   "repository": "mpr"
+   "repository": "mpr",
+   "known": "Probable clear text. Costa copied his reply to the president, headed Paris, 3 February, into his letter of 4 February 1922 to Manuel Teixeira Gomes (PT/MPR/ATG/CX010/0090, record 129238, pages 3 and 4, seen on the scan 30 Dec 2026). He declines to form a government. The text is in research/hunt_2026-12-24/mpr2/attach.json. It answers the president's telegram drafted on 1 February (CX043/0035, record 59102), which is marked as sent on 2 February in cipher by the Foreign Ministry.",
+   "open": "The telegram itself has not been seen, so it is not proved that it is this reply: the link rests on sender, addressee and date (3 February in the letter, 4 February in the archive). The code is not identified; the Foreign Ministry's is likely, because the president's telegram went in it."
   },
   {
    "id": 11660,
