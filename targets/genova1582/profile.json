@@ -126,6 +126,7 @@
   "contribution": [
    "transcription"
   ],
+  "gaps": [{"item": "code words without a published value, and the inflected forms 48^=, va|, fal| (P1-P3)", "blocker": "open-codes", "detail": "Proposals are in reading.md and are not counted."}, {"item": "five words where the two readers differ: auiso, hombre, Blasio, uaria, cesara", "blocker": "illegible", "detail": "The signs do not spell the word that the sense asks for."}, {"item": "images 03-04 of 1416,153", "blocker": "workable", "detail": "Not opened; they may hold the rest of the letter or a note on a decipherment."}],
   "fraction_read": 0.912,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
@@ -185,20 +186,21 @@
   ],
   "texts": [
    {
-    "doc": "ags_est_1416_153",
+    "doc": "ags_est_1416_153", "reading_review": {"grade": "B", "by": "PR review of #5547 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Whole passage read against our own decode: the sense is clear in most sentences, but open code words and places where the readers differ leave holes in every block. The author counts 292 of 320 words by sense; the sign counts (470 and 496 of 536) were reproduced."},
     "label": "AGS Estado 1416,153, images 01-02",
     "transcription": [
      "copies/final/P1.txt",
      "copies/final/P2.txt",
      "copies/final/P3.txt"
     ],
+    "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
     "read_share": 0.912,
     "cipher_words": 320,
-    "note": "Consensus of two independent model readers: 292 of 320 cipher words by sense, 266 certain for both; code words counted as words. No raw decryption file is published; reading.md marks code words with a value published before, and those without."
+    "note": "Consensus of two independent model readers: 292 of 320 cipher words by sense, 266 certain for both; code words counted as words. decryption.txt was written in the review; reading.md marks code words with a value published before, and those without."
    }
   ]
  }

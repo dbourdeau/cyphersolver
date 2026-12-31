@@ -88,23 +88,23 @@ Cancelled signs are included. The rest of nos. 79, 80 and 83 has one copyist, wh
 
 - 79, 1.01 `18e^,` (*Nauers*) - read: 18e with a mark above and one below; checked: image, decode; the order of s and r is not given by the sign; probable
 - 79, 1.04 `14|` (*Esta*) - read: not cancelled; checked: image, decode, transcription; the mark above is taken for a blot; probable
-- 79, 1.05 `61=.,` (*embaxador*) - read: 61 underlined with a point; checked: image, transcription; the second copy has 6 and v; the underline runs under both figures
-- 79, 1.06 `xal` (*Rey*) - read: xal; checked: image, transcription; the last letter has a loop and may be an e; probable
+- 79, 1.05 `61=.,` (*embaxador*) - read: 61 underlined with a point; checked: image, decode, transcription; the second copy has 6 and v; the underline runs under both figures
+- 79, 1.06 `xal` (*Rey*) - read: xal; checked: image, decode, transcription; the last letter has a loop and may be an e; probable
 - 79, 1.14 `v.'` (*Borbon*) - read: a cursive v or r; checked: image, decode, transcription; the key gives Borton; probable
 - 80, 1.08 `14e` (*tenia*) - read: 14e; checked: image, decode, transcription; the first figure is written over and may be a 2; the second copy has 24e; probable
 - 80, 1.11 `4@` (*pudiese*) - read: 4@, first copied as 9@; checked: image, decode, transcription; the key gives hudiese; probable
-- 83, 1.06 `34|'^` (*transferido*) - read: n and s above; checked: image, transcription; the second copy has l and s; probable
+- 83, 1.06 `34|'^` (*transferido*) - read: n and s above; checked: image, decode, transcription; the second copy has l and s; probable
 - 83, 2.26 `hom` (*Su Santidad*) - read: hom, the sign for Su Alteza; checked: image, decode; the sense needs Su Santidad, `hem`; probable
 - 46, 04 `9^?` (*España*) - read: not settled; checked: image, decode, transcription; the second copy has 8^
 - 46, 04 `11+` (*conuenia*) - read: 11+, first copied as 11|; checked: image, decode, transcription; the bar runs beyond the stroke
-- 145, 03 `ee` (*de*) - read: ee; checked: image, transcription; the second copy has 6e; probable
-- 145, 08 `14+` (*platica*, continued in line 09) - read: 14+; checked: image, transcription; the second copy has 14|; probable
+- 145, 03 `ee` (*de*) - read: ee; checked: image, decode, transcription; the second copy has 6e; probable
+- 145, 08 `14+` (*platica*, continued in line 09) - read: 14+; checked: image, decode, transcription; the second copy has 14|; probable
 - 145, 10 `16 6@ 11.^` (*diz algunos*) - read: 16 and 6@ as two signs; checked: image, decode, transcription; the second copy has one sign, 16@; not understood
 - 145, 13 `6` (*aduertido*) - read: 6, first copied as the letter e; checked: image, decode, transcription; the key gives aenuertido; probable
 
 Short strokes after the last sign of a line are read as line fillers, and a tick on 8 at a line end as a flourish. The name we give to the sign for -mente (`Si`) is not settled: the second copies have 8|. Its value does not depend on it.
 
-Places where the words are clear and the sense is not: "era platicable" (80), where a negative is expected; "en que sobre [?paño]" (80); "a estado aqui" (80), singular; the *Uerzeli* who presses the pope in no. 83 after the letter has said that Cardinal *Berceli* died; V.Md. written twice at the start of a passage of no. 83, once in clear and once in cipher; "con todo que sepa" (145).
+Places where the words are clear and the sense is not: "era platicable" (80), where a negative is expected; "en que sobre [?paño]" (80); "a estado aqui" (80), singular; V.Md. written twice at the start of a passage of no. 83, once in clear and once in cipher; "con todo que sepa" (145).
 
 ## Remaining gaps
 

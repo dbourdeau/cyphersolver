@@ -1,6 +1,6 @@
 # genova1582: Pedro de Mendoza to Philip II, Genoa, 28 November 1582 (AGS Estado 1416, no. 153)
 
-Status: **read in part** with Philip II's general cipher Cg.12, the key published in `targets/sfondrati1583`, used unchanged. By sense, 292 of 320 cipher words (91.2 %); certain for both readers, 266 (83.1 %). This is under the 95 % needed to say "read", so it is not called read, and never "solved". The class and the state in `profile.json` are our proposal, for the maintainers to set.
+Status: in progress. **Read in part** with Philip II's general cipher Cg.12, the key published in `targets/sfondrati1583`, used unchanged. By sense, 292 of 320 cipher words (91.2 %); certain for both readers, 266 (83.1 %). This is under the 95 % needed to say "read", so it is not called read, and never "solved". The class and the state in `profile.json` are our proposal, for the maintainers to set.
 
 Origen de los datos: Ministerio de Cultura (PARES). No image, crop or strip is in this folder, only transcriptions of signs.
 
@@ -48,6 +48,22 @@ A man who embarked at Nice carries money and papers; he goes so that the fleet m
 - The hashes were made on one machine, with no outside time stamp.
 - Deviations from the protocol: (1) the first freeze was redone before any copy, three code extracts having been lost by the shell; (2) AMENDMENT-1, before decoding: closing punctuation and brackets of the copies dropped; (3) the strips cut the initial of P1 L01 (`Lime` for `P.ime`), no effect on cipher signs, and `Primero` was restored by eye after the reading; (4) the frozen code list had 48= *dinero* and 23= *cosa* without their plurals, so those count as restored; (5) one script crashed once before writing (an import), repaired, no value changed.
 - Kept locally and not in this folder: the first and second copies, the arbiter's decisions, the decoder and measure scripts, both readers' files, the images and strips. Hashes of the published files are in `SHA256SUMS`; the copies' hashes frozen before decoding are repeated there.
+
+## Transcription doubts
+- words where the readers differ (*auiso*, *hombre* in P1 L01; *Blasio* in P2 L02; *uaria*, *cesara* in P3 L02) - read: as in the merged blind copy; checked: image (two blind copies, a third for the differences), decode; the key gives auis, lombre, a blasio, uiria, cetara; not counted as read
+
+## Remaining gaps
+- code words without a published value, and the inflected forms `48^=`, `va|`, `fal|` - blocker: open-codes; proposals are in reading.md and are not counted
+- *auiso*, *hombre*, *Blasio*, *uaria*, *cesara* - blocker: illegible; the signs do not spell the word that the sense asks for
+- images 03-04 of the letter - blocker: workable; not opened, they may hold the rest of the letter or a note on a decipherment
+
+## Escalation
+- [ ] siblings: not done. targets/olivares1585, targets/genova1418 and targets/sfondrati1583 use the same key; no. 152, no. 154 and the other letters of late 1582 were not opened.
+- [x] clear-pages: nothing on images 01-02 is in clear above the cipher.
+- [x] known-keys: the published Cg.12 key opens the text; Cp.30 does not.
+- [ ] print: not done. CODOIN and Devos (1950) were not consulted.
+- [ ] key-rebuild: open; the values proposed in targets/olivares1585 (`hi` hombre, `lim` tiempo, `cim` Señoria) agree with the readers' proposals here.
+- [ ] retry: open.
 
 ## Sources and credits
 - tttzqw (with Gemini 4 Carbon): the Cg.12 key and decoder, `targets/sfondrati1583`. Brice Dudout: its addendum of 1 December 2026.

@@ -21,6 +21,8 @@ After the conspiracy in Genoa, Ambrosio Espíndola has Agustín Satis arrested. 
 
 The Genoa 1577 table, reconstructed by Brice Dudout (targets/perez1578, targets/idiaquez1577). WAINUT applied it to 1410,115 in targets/idiaquez1577. Many code words, some signs and the finding that the code words are in alphabetical order inside each series are by coforfe (issue #5492). key.tsv gives a source for every value.
 
+This table and Cp.30, as used in targets/genova1580 and targets/mendoza1581, are the same cipher (found in the review of this folder, PR #5544): all 57 consonant and vowel signs that both key files hold have the same value, 28 code words are in both, and none differs. Eight values added here are confirmed by it (`1x` particular, `Ox` parte, `98x` sospecha, `42` agora, `ra` diligencia, `bul` embaxador, `quol` galera, `fum` lugar).
+
 Status in key.tsv: P = published before, in this repository or in issue #5492 and not marked "?" there; A = added in this folder; A1 = added in this folder and seen at one place only; T = tentative; U = not read. Two sources are not in the repository: an earlier table by Brice Dudout from the pair EST,LEG,1410,134/136 (136 is the decipherment of 1577), and an earlier copy of EST,LEG,1413,9.
 
 Added from the sense, between their neighbours in the order: amigo, bueno, camino, causa, propósito, quieto, secreto, sospech-, resolución, culpa, diligencia, consideración, galera, ministro, Nápoles, and 14 = j. The order was looked at after the word was found, and this check was not sealed: it is support, not a separate proof.
