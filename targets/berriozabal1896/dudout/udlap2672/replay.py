@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py on udlap_villar1910 (folio 2672)."""
+"""Adapter for docs/_replay.py on berriozabal1896/dudout/udlap2672 (UDLAP folio 2672)."""
 import os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -9,8 +9,8 @@ DIVIDED = False
 POLYPHONY = {}
 SOURCES = {
     "key": "key.tsv",
-    "transcription": "texts/2672_transcription.txt",
-    "reading": "words.tsv (set into texts/2672_reading.md)",
+    "transcription": "../../texts/2672_transcription.txt",
+    "reading": "words.tsv (set into ../../texts/2672_reading.md)",
 }
 
 

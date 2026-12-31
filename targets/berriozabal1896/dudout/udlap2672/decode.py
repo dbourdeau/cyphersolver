@@ -1,14 +1,16 @@
 """Apply key.tsv to folio 2672 and check the word division.
 
 Usage:
-    python decode.py           write texts/2672_decryption.txt and texts/2672_reading.md
+    python decode.py           write ../../texts/2672_decryption.txt and ../../texts/2672_reading.md
     python decode.py --check   verify key, decryption, reading and words.tsv; print the counts
 """
 import csv, pathlib, re, sys, unicodedata
 
 H = pathlib.Path(__file__).resolve().parent
+TEXTS = "../../texts"      # targets/berriozabal1896/texts
 DOC = "2672"
-SENSE = {"pro[y]ectado", "[v]ia[g]e", "[h]asta", "[y]o"}
+# words with letters the key does not give; the clear minute (UDLAP folio 2649) has all four words
+MINUTE = {"pro[y]ectado", "[v]ia[g]e", "[h]asta", "[y]o"}
 
 
 def text(p):
@@ -24,7 +26,7 @@ def key():
 
 
 def tokens():
-    s = " ".join(l for l in text(f"texts/{DOC}_transcription.txt").splitlines() if not re.match(r"#( |$)", l))
+    s = " ".join(l for l in text(f"{TEXTS}/{DOC}_transcription.txt").splitlines() if not re.match(r"#( |$)", l))
     out = []
     for t in re.findall(r"\{[^}]*\}|\S+", s):
         if t[0] == "{":
@@ -73,7 +75,8 @@ def reading():
         left -= 1
     assert not left and i == len(W)
     return ("# President Porfirio Díaz to General Lauro Villar, Matamoros, 27 July 1910 (folio 2672)\n\n"
-            "Bold = written in cipher. Letters in [ ] do not come from the key: the sense of the sentence suggests them.\n\n"
+            "Bold = written in cipher. Letters in [ ] do not come from the key. The sense of the sentence suggested them first; "
+            "the clear minute of the same telegram (UDLAP folio 2649) has the same words.\n\n"
             + " ".join(out).replace("** **", " ").replace(" =", ".") + "\n\n"
             "English, with the same marks: I have received your letter of this month. As a special favour, I shall be grateful if you will kindly "
             "suspend for now your pro[j]ected [j]ourney [u]ntil [I] let you know.\n")
@@ -81,24 +84,24 @@ def reading():
 
 def check():
     K, W, U = key(), rows("words.tsv"), units()
-    assert text(f"texts/{DOC}_decryption.txt") == decryption(), "decryption differs"
-    assert text(f"texts/{DOC}_reading.md") == reading(), "reading differs"
+    assert text(f"{TEXTS}/{DOC}_decryption.txt") == decryption(), "decryption differs"
+    assert text(f"{TEXTS}/{DOC}_reading.md") == reading(), "reading differs"
     assert [bare(u) for w in W for u in w["cipher"].split()] == U, "words.tsv does not cover the groups"
     for w in W:
         o, r = "".join(K.get(bare(u), "?") for u in w["cipher"].split()), w["reading"]
         if w["status"] == "key":
             assert o == fold(r) and "[" not in r, w
         else:
-            assert w["status"] == "marked" and r in SENSE and o == re.sub(r"\[[a-z]\]", "?", r), (w, o)
+            assert w["status"] == "marked" and r in MINUTE and o == re.sub(r"\[[a-z]\]", "?", r), (w, o)
     n = sum(w["status"] == "key" for w in W)
     print(f"decode.py --check: {sum(u in K for u in U)} of {len(U)} groups have a value; {n} of {len(W)} cipher words straight from the key, "
-          f"{len(W) - n} with letters set by the sense; {sum(w['measured'] == 'yes' for w in W)} of {len(W)} from the table as measured")
+          f"{len(W) - n} completed with the clear minute (folio 2649); {sum(w['measured'] == 'yes' for w in W)} of {len(W)} from the table as measured")
 
 
 if __name__ == "__main__":
     if "--check" in sys.argv:
         check()
     else:
-        (H / f"texts/{DOC}_decryption.txt").write_text(decryption(), encoding="utf-8")
-        (H / f"texts/{DOC}_reading.md").write_text(reading(), encoding="utf-8")
+        (H / f"{TEXTS}/{DOC}_decryption.txt").write_text(decryption(), encoding="utf-8")
+        (H / f"{TEXTS}/{DOC}_reading.md").write_text(reading(), encoding="utf-8")
         print("wrote decryption and reading")

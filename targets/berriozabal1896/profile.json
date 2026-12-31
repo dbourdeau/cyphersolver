@@ -35,6 +35,41 @@
     "image_quality": "good",
     "notes": "First transcription by Feng-Yi (Hamilton) Wang (PR #2588); all 125 numbers compared with the scans in review."
    }
+  },
+  {
+   "id": "2672",
+   "read": "read",
+   "shelfmark": "Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales, Archivo Porfirio Díaz, Telegramas 1910, folio 2672",
+   "date": "1910-07-27",
+   "year": 1910,
+   "country": "Mexico",
+   "route": "President Porfirio Díaz, Mexico City -> General Lauro Villar, Matamoros",
+   "places": {
+    "from": "Mexico City",
+    "to": "Matamoros"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear minute of the same telegram: UDLAP folio 2649, 27 July 1910, to Treviño and Villar; cited in trevino1910 (Andrew Beling, PR #5221) as the draft of folio 2671. No gloss on 2672 itself."
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 35,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/2672_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=2672&period=1910-07",
+    "image_quality": "good",
+    "notes": "Two copies by AI agents that did not see each other: 59 of 59 groups identical. One blotted group, one retouched. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -65,9 +100,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "where": "The archive marks it without translation. Nothing in DECODE (catalogue check of 19 Dec 2026), in this repository or on the web. Narváez 2019 not checked.",
+   "exists": "in archive",
+   "found": "after reading",
+   "where": "Folio 2672 (1910): clear minute of the same telegram, UDLAP folio 2649, cited in trevino1910 (Andrew Beling, PR #5221); found after the reading, then used to complete the count. Telegram of 1896: no earlier reading found. The archive marks it without translation. Nothing in DECODE (catalogue check of 19 Dec 2026), in this repository or on the web. Narváez 2019 not checked.",
    "used": false
   },
   "inputs": [
@@ -81,7 +116,7 @@
    "Claude Opus 5.6, Dec 2026: transcription, key, reading, translation"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-24"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -113,7 +148,49 @@
    ]
   },
   {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 125 tokens, 34 types, es-modern order 4: reading -2.139 per letter; random keys -5.939 (z 7.4); key annealed onto shuffled ciphertext best -2.662 (mean -2.759, z 7.9); annealer on the real text -2.664. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of huerta1901, cardenas1903 and escudero1890, applied to the numbers. None gives Spanish.", "result": "failed"}
+  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of huerta1901, cardenas1903 and escudero1890, applied to the numbers. None gives Spanish.", "result": "failed"},
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Folio 2672 (1910). 2672 (59 groups) and 4448 (77 groups, 75 with a pencil letter) copied by two agents separately: no difference in groups or letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Folio 2672 (1910). Single measurement, criterion hashed locally beforehand: table of the 4448 glosses only (34 numbers), last two lines of 2672. S = 0.0000 for 0.85 required; best of 200 shuffled tables 0.1923. Whole sheet 0.1356, best shuffled 0.2203.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Folio 2672 (1910). Table compared with the key tables of the repository, after the measurement: 25 of 25 numbers in common with berriozabal1896 have the same letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Folio 2672 (1910). After the measurement: 22 reread as h by a third agent (medium to low confidence), and 24, 29, 44, 60 taken from berriozabal1896. 8 of 12 cipher words come straight from the key, 54 of 59 groups have a value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Folio 2672 (1910). Clear minute found after the reading, UDLAP folio 2649: same words in the same order. Not blind, not a held-out test. It completes the four words with a number outside the table: 12 of 12 cipher words. 19 = g comes from folios 4516 (PR #5666) and 3796 (PR #5667).",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 125, "types": 34, "tokens_per_type": 3.68, "score": -2.139, "nulls": {"random keys": {"n": 200, "mean": -5.939, "sd": 0.515, "max": -4.755, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.759, "sd": 0.079, "max": -2.662, "z": 7.9, "p": 0.1429}}, "power": -2.664, "verdict": "pass", "notes": "claimed per-occurrence score -2.139; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.664"}, 
   "class": "read",
@@ -127,7 +204,10 @@
   ],
   "verification": ["statistical test", "historical consistency"],
   "provenance": "contributed",
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "dudout/udlap2672/key.tsv"
+  ],
   "first_break": true,
   "fraction_read": 0.964,
   "fraction_read_method": "measured",
@@ -152,9 +232,43 @@
     "note": "second copy made before opening this folder: 125 of 125 numbers agree; letters fit the boxes of form No. 11; made by Claude Sonnet 5.6 agents for Brice Dudout; no person compared the figures (issue #4063)",
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4063"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1910",
+    "note": "Pencil letters under the groups of folio 4448.",
+    "covers": "UDLAP folio 2672, 27 July 1910"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "With Claude agents: transcription, table from the glosses, measurement.",
+    "covers": "UDLAP folio 2672, 27 July 1910",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5656"
+   },
+   {
+    "who": "ajbeling",
+    "role": "pointer",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5221",
+    "covers": "UDLAP folio 2672, 27 July 1910",
+    "note": "Folio 2649 identified as the clear draft of folio 2671, the same telegram sent to Treviño (trevino1910)."
    }
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "folio 2672: 16 = y, 17 = y, 23 = h",
+    "blocker": "workable",
+    "detail": "Supported by the clear minute (folio 2649) only, each number seen once. 19 = g is given by folios 4516 (PR #5666) and 3796 (PR #5667)."
+   },
+   {
+    "item": "folio 2672: blotted group, line 5",
+    "blocker": "illegible",
+    "detail": "First digit 6; probably struck out by the clerk. The minute gives the word."
+   }
+  ],
   "texts": [
    {
     "doc": "4925",
@@ -177,6 +291,23 @@
      "date": "2026-12-24",
      "note": "A complete Spanish order that joins the clear words on the form without a break. Numbers compared with the scan."
     }
+   },
+   {
+    "doc": "2672",
+    "label": "27 July 1910: Díaz to Villar (folio 2672)",
+    "state": "read",
+    "language": "es",
+    "transcription": "texts/2672_transcription.txt",
+    "decryption": "texts/2672_decryption.txt",
+    "reading": "texts/2672_reading.md",
+    "summary": "Díaz asks Villar, as a special favour, to put off a planned journey until he lets him know.",
+    "cipher_words": 12,
+    "cipher_markup": "**",
+    "translation": "texts/2672_translation.md",
+    "contemporary": "texts/2672_contemporary.txt",
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "12 of 12: 8 by the key alone (dudout/udlap2672/key.tsv), 4 completed with the clear minute, UDLAP folio 2649 (issue #4889). Letters in [ ] do not come from the key."
    }
   ]
  }
