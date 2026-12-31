@@ -145,6 +145,18 @@
    "kind": "verification",
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): transcription.txt; the clear text printed by Parke (1798) in print/parke1798_v1_p310-311.txt and the run-by-run alignment.tsv as decryption.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib", "technique": ["manual reconstruction", "plaintext matching"],
+   "what": "Key table reconstructed from the printed copy (key.tsv, our proposal; Claude agents for Brice Dudout): each group of the 59 runs with a printed counterpart given a string of letters. Table built on 39 units, 19 held out by a rule hashed beforehand; the held-out units had been seen by the same reader but gave nothing to the table. 79 groups attested at least twice without a counter-example, 140 seen once, 5 contradictory, 16 not settled, 2 with a lost figure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Held-out units: 49 of the 49 groups with a value attested in the training part take their place in the printed words, in order; 1000 random permutations of the values reach at most 22 (mean 13.3). Whole set, circular: 236 of 239 (key_from_print/check.py).",
+   "result": "worked"
   }
  ],
  "outcome": {
