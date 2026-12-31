@@ -499,7 +499,7 @@
   {"id": "k-sambir-prop-1948", "label": "Line/letter fractions of the Sambir report, 1948: 95 values", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang, with Gemini; first here on 22 December 2026", "year": 1948, "note": "From the ciphertext; the key text is not known. targets/sambir_prop_1948/key.tsv."},
   {"id": "k-stanislaviv1945-154", "label": "Date key 21.8.1945 of the Stanislaviv report", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang, with Gemini; first here on 23 December 2026", "year": 1945, "note": "The date of the paper as a running shift. targets/stanislaviv1945_154/key.tsv."},
   {"id": "k-halaida1945", "label": "Line/letter fractions of Halaida II, 1945: 28 values", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang, with Gemini; first here on 22 December 2026", "year": 1945, "note": "From the ciphertext; the key text is not known. targets/halaida1945/key.tsv."},
-  {"id": "k-matsevko1948", "label": "Running shift 2-5-1-5-1-2 of Mykhailo Matsevko, 1948", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang, with Gemini; first here on 23 December 2026", "year": 1948, "note": "From the name in the archive’s title. targets/matsevko1948/key.tsv."},
+  {"id": "k-monomakh1948", "label": "Running shift 2-5-1-5-1-2 of M. M. (“Monomakh”), 1948", "kind": "rebuilt here", "by": "Feng-Yi (Hamilton) Wang, with Gemini; first here on 23 December 2026", "year": 1948, "note": "From the name in the archive’s title. targets/monomakh1948/key.tsv."},
   {"id": "k-bercsenyi1711", "label": "Bercsényi’s numbers to Ebeczky, 1711: 46 signs", "kind": "rebuilt here", "by": "Daniel Bourdeau with Claude, 23 December 2026; Brice Dudout with Claude agents", "year": 1711, "note": "From the ciphertext; ten values occur once. targets/bercsenyi1711/key.tsv."},
   {"id": "k-spartak20", "label": "“Spartak” no. 20: table of the Polish cipher section, 1920", "kind": "archive key", "by": "Polish cipher section (Lieutenant Kowalewski)", "year": 1920, "note": "CAW-WBH I.301.8.631 part 5, PDF p. 16; the rule of the two tables by Lance Skarada. targets/spartak1920/key.tsv."},
   {"id": "k-maurice1618", "label": "Maurice of Nassau’s cipher with Vosbergen, 1618: 47 signs", "kind": "rebuilt here", "by": "Daniel Bourdeau with Claude, 22 December 2026; last signs by Vincent Johansson", "year": 1618, "note": "From the ciphertext; G and Q open. targets/maurice1618/key.tsv."},
@@ -1631,7 +1631,7 @@
    "found": 1906,
    "year": 1547
   },
-  {"id": "k-genova1580", "label": "Philip II’s cipher Cp.30", "kind": "scholar's key", "by": "S. Tomokiyo, after Devos", "year": 1580, "note": "Cryptiana, spanish3.htm. targets/genova1580/key.tsv; codes for words in targets/genova1580/mendoza1581/key-additions.tsv. The Genoa table of 1577 (key K_P2 is its variant) is the same cipher: 57 of 57 shared signs."},
+  {"id": "k-genova1580", "label": "Philip II’s cipher Cp.30", "kind": "scholar's key", "by": "S. Tomokiyo, after Devos", "year": 1580, "note": "Cryptiana, spanish3.htm, after Devos. targets/genova1580/key.tsv; codes for words in mendoza1581/key-additions.tsv, idiaquez1577/doria1577/key.tsv and farnese1580/key.tsv. The same cipher was rebuilt here twice from decipherments of the time: the Genoa table of 1577 by Brice Dudout (with Claude; K_P2 is that table with the values of Antonio Pérez, among them 8 = g; perez1578/key.tsv) and the key of the letter of Alcañices by Carlos Ortega (alcanices1580/key.tsv)."},
   {
    "id": "k-gonzaga-medici1439",
    "label": "Gonzaga-Medici cipher of 1439 (invented signs, homophones, person numbers), rebuilt from the glosses of MAP XI 691-693",
@@ -2185,15 +2185,6 @@
    "year": 1662,
    "found": 2026,
    "note": "Simple substitution in which each letter is a group of three or four strokes; recovered by annealing on the front of the letter and frozen before the held-out reverse was decoded (targets/asang1662/key.tsv)."
-  },
-  {
-   "id": "k-dudout-perez1578-kp2",
-   "label": "Spanish chancery numerical syllabary of 1577 as used by Antonio Perez (key K_P2), rebuilt by Brice Dudout",
-   "kind": "scholar's key",
-   "by": "Brice Dudout (with Claude)",
-   "year": 1577,
-   "found": 2026,
-   "note": "Number = consonant, mark after it = vowel, superscripts = final n, s, r, l; a variant of the table of the Genoa embassy, rebuilt on cipher and descifrada pairs of AGS Estado 1410 with five values learnt on Perez's own lines (targets/perez1578/key.tsv)."
   },
   {"id": "k-wesselwrapper1771", "label": "Address to Wessel, 1771: letter alphabet", "kind": "rebuilt here", "by": "Vincent Johansson (OrjanLax345, with Google Gemini)", "year": 1771, "note": "13 letters occur; six values shared with forbes1760. targets/wesselwrapper1771/key.tsv."},
   {
@@ -11259,7 +11250,6 @@
   {"key": "k-brook1841", "target": "brook1841", "how": "read unchanged", "note": "162 of 168 words."},
   {"key": "k-doria1572", "target": "doria1572", "how": "rebuilt from", "note": "110 of 116 words; completed with the letter of 10 December 1571, EST,LEG,1401,106."},
   {"key": "k-elliberal1909", "target": "elliberal1908", "how": "rebuilt from", "note": "H. de A., 36 notices, 1909–1910; 365 of 433 words in 32 of them, four more decoded, not read."},
-  {"key": "k-genova1580", "target": "farnese1580", "how": "read unchanged", "note": "860 of 898 words; about thirty code words added."},
   {"key": "k-oviedo1571", "target": "oviedo1571", "how": "rebuilt from", "note": "158 of 161 words."},
   {"key": "k-abrahamgonzalez1913", "target": "abrahamgonzalez1913", "how": "rebuilt from", "note": "4 of 4 cipher words from the key."},
   {"key": "k-aduana1917", "target": "aduana1917", "how": "rebuilt from", "note": "9 of 9 cipher words from the key."},
@@ -11669,7 +11659,7 @@
   {"key": "k-sambir-prop-1948", "target": "upa1945", "how": "rebuilt from", "note": "190 of 218 words exact."},
   {"key": "k-stanislaviv1945-154", "target": "upa1945", "how": "rebuilt from", "note": "205 of 207 letters."},
   {"key": "k-halaida1945", "target": "upa1945", "how": "rebuilt from", "note": "45 of 48 words exact."},
-  {"key": "k-matsevko1948", "target": "upa1945", "how": "rebuilt from", "note": "94 of 94 letters."},
+  {"key": "k-monomakh1948", "target": "upa1945", "how": "rebuilt from", "note": "94 of 94 letters."},
   {"key": "k-bercsenyi1711", "target": "bercsenyi1711", "how": "rebuilt from", "note": "From the two passages; 44 of 46 words. The preset test failed."},
   {"key": "k-spartak20", "target": "spartak1920", "how": "adapted", "note": "The sheet’s syllables split into two tables; seven values from the sense."},
   {"key": "k-maurice1618", "target": "maurice1618", "how": "rebuilt from", "note": "From the letter and its enclosure; 171 of 187 words exact."},
@@ -11903,12 +11893,6 @@
    "target": "leon1922",
    "how": "rebuilt from",
    "note": "From 254 glossed pairs in three of the letters; tested on two others."
-  },
-  {
-   "key": "k-dudout-perez1578-kp2",
-   "target": "idiaquez1577",
-   "how": "read unchanged",
-   "note": "The values of the Genoa letters (8 = b, without the values found only in the hand of Pérez), fixed before this letter was deciphered; 640 of 703 words, 650 with two tested rules for small marks. Three letters of Juan Andrea Doria, September 1577: 713 of 722 words, with code words added there."
   },
   {
    "key": "k-gobernacion1873dec10",
@@ -12612,7 +12596,7 @@
    "how": "read unchanged",
    "note": "matched to the 14 Oct 1547 copy by Yassin En Naimi (issue #2706); 19 of 19 cipher words"
   },
-  {"key": "k-genova1580", "target": "genova1580", "how": "adapted", "note": "7,702 of 7,919 cipher words in twenty letters; one value corrected on the letter of 1580, codes for words added from the letters of 1581."},
+  {"key": "k-genova1580", "target": "genova1580", "how": "adapted", "note": "10,893 of 11,259 cipher words in twenty-eight letters of 1577 to 1581, with codes for words added from the letters; one letter more rests on its decipherment of the time, and the letter of Alcañices gave the same key back from its own."},
   {
    "key": "k-gonzaga-medici1439",
    "target": "gonzaga1439",
@@ -13045,12 +13029,6 @@
    "target": "asang1662",
    "how": "rebuilt from",
    "note": "recovered from the ciphertext of the front of the letter alone, no crib; frozen and tested on the held-out reverse"
-  },
-  {
-   "key": "k-dudout-perez1578-kp2",
-   "target": "perez1578",
-   "how": "rebuilt from",
-   "note": "the 1577 Genoa embassy table rebuilt on AGS Estado 1410 cipher/descifrada pairs, adapted to Perez's variant and frozen before the fresh pair 1410,65-66 was opened"
   },
   {
    "key": "k-sega1591-lasry",
@@ -19424,7 +19402,7 @@
   {"source": "s-cyphersolver", "key": "k-sambir-prop-1948"},
   {"source": "s-cyphersolver", "key": "k-stanislaviv1945-154"},
   {"source": "s-cyphersolver", "key": "k-halaida1945"},
-  {"source": "s-cyphersolver", "key": "k-matsevko1948"},
+  {"source": "s-cyphersolver", "key": "k-monomakh1948"},
   {"source": "s-cyphersolver", "key": "k-bercsenyi1711"},
   {"source": "s-cyphersolver", "key": "k-maurice1618"},
   {"source": "s-cyphersolver", "key": "k-montereul1646"},

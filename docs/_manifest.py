@@ -344,7 +344,6 @@ PAGES = [
          blurb='Eight telegrams of 1865 to 1867 in the War Department code "New California": the secret question what Alaska is worth, the transfer at Sitka, a bomb sent to Justice Field. Contributed by Joshua Farrow.',
          quote='your estimate of the value to the Government of the Russian Possessions',
          rights='Ledger image: Huntington Library, San Marino, via the Huntington Digital Library; telegrams, key and readings by Joshua Farrow, CC BY 4.0'),
-    dict(slug='farnese1580', label='Farnese to Philip II 1580', year='7 June 1580', y=1580.43, place='Mons &rarr; Philip II', st='solved', stt='known key applied', title='Alexander Farnese to Philip II, Mons, 7 June 1580', blurb='Farnese warns the king that the baron of H&egrave;ze means to hand Armenti&egrave;res to the Duke of Alen&ccedil;on. Three pages in Philip II&rsquo;s cipher Cp.30, with about thirty new code words. Contributed by Carlos Ortega.', quote='&ldquo;ni le dexen de d&iacute;a ni de noche&rdquo;', rights='Archivo General de Simancas, PARES 3579214 (linked, not shown); texts by Carlos Ortega, CC BY 4.0'),
     dict(slug='ferdinando1700', footer_date='December 2026', label="Ferdinando de' Medici 1700", year='1700-1701', y=1700.4, place='Florence → Vienna', st='partial', stt='key recovered based on adjacent plaintext',
          title='A sister, a brother and his gambling: words in cipher from the Prince of Tuscany, 1700',
          blurb="The Prince of Tuscany writes to Vienna about his sister's health, a match, and the money his brother has lost. Those words are in cipher. The key comes from words written over some of them. Contributed by Tarruck Wheeler.",
@@ -3364,11 +3363,11 @@ PAGES = [
          blurb='Under the end of the <i>Trojan Women</i> a 15th-century hand wrote two lines of doubled Greek numerals. The catalogue of 1988 named the system but not the sense. Each pair adds up to a letter: &ldquo;Ananias, monk&rdquo;. No person has checked the reading.',
          quote='Ananias, monk',
          rights='Biblioteca Apostolica Vaticana, Vat. gr. 909 (scan linked, not reproduced)'),
-    dict(slug='genova1580', footer_date='December 2026', label='Mendoza to Philip II 1580-81', year='27 November 1580 to 31 December 1581', y=1580.91, place='Genoa &rarr; Spain', st='solved', stt='read with a published key',
-         title='Pedro de Mendoza to Philip II, Genoa, 1580 and 1581',
-         blurb='Twenty letters of the king&rsquo;s ambassador in Genoa, in cipher Cp.30. French troops gather at Saluzzo, a Frenchman tries to raise money on jewels, the Duke of Savoy buys his way to the sea, and Genoa banishes the king&rsquo;s postmaster and takes him back. 7,702 of 7,919 cipher words with the published key; all had been deciphered at the time. Contributed by Brice Dudout and Andrew Aymeloglu.',
+    dict(slug='genova1580', footer_date='December 2026', label='Philip II&rsquo;s cipher Cp.30 1577-81', year='August 1577 to December 1581', y=1580.91, place='Genoa, Mons, Madrid, Turin &rarr; Philip II and his men', st='partial', stt='known key applied, partial',
+         title='One cipher of Philip II, thirty letters, 1577 to 1581',
+         blurb='The king&rsquo;s men in Italy and the Netherlands wrote in one cipher, Cp.30. Genoa condemns plotters who did not come to court, the Council of Finance has not a single real, a colonel means to hand over Armenti&egrave;res, and the Pope is asked about a landing in England. 10,893 of 11,259 cipher words with the published key or a table rebuilt from other letters. Contributed by Brice Dudout, Andrew Aymeloglu, Carlos Ortega and WAINUT.',
          quote='they have food for many months and a safe way out for their villainies',
-         rights='Archivo General de Simancas, EST,LEG,1413,183 and EST,LEG,1414, via PARES (scans linked, not reproduced); key table by S. Tomokiyo; transcriptions and readings by Brice Dudout and Andrew Aymeloglu'),
+         rights='Image: Real Academia de la Historia, 2/Ms Caja 8 no. 4 (Public Domain Mark 1.0); the scans of Simancas and of the Biblioteca Nacional are linked, not shown; key table by S. Tomokiyo; transcriptions and readings by Brice Dudout, Andrew Aymeloglu, Carlos Ortega (CC BY 4.0) and WAINUT'),
     dict(slug='gonzaga1439', label='Gonzaga to Cosimo 1439', year='1439', y=1439.07, place='Sablo &rarr; Florence', st='solved', stt='read',
          title='Gianfrancesco Gonzaga to Cosimo de&rsquo; Medici, 24 January 1439',
          blurb='A letter of the Marquis of Mantua to Cosimo de&rsquo; Medici, eighteen lines of clear Italian and invented cipher signs (Mediceo avanti il Principato XI, c. 215). A sister letter of 31 December 1439 in the same signs carries a decipherment written between its lines at the time; its glosses gave the key, a letter substitution with homophones and numbers for persons. 106 of the 111 cipher words read as sure: the Duke of Milan is better disposed every day, and the report that he would send &ldquo;66&rdquo; against Florence is trifles and lies. Three words are doubtful, one is unread and code 66 is open.',
@@ -7935,11 +7934,6 @@ PAGES = [
          blurb='Two intelligence letters from Rudolf II&rsquo;s court, in clear French with short runs of figures. AngusRobinson recovered the key from the ciphertext with the probable word <i>l&rsquo;empereur</i>: a homophonic figure substitution with 6 as the word space. Checked here against the images and a shuffle control, all 31 runs read, 534 of 536 tokens.',
          quote='&ldquo;mais plusieurs ne pleureroient s&rsquo;il n&rsquo;y retournoit jamais&rdquo;',
          rights='Biblioth&egrave;que nationale de France, via Gallica'),
-    dict(slug='idiaquez1577', footer_date='December 2026', label='Genoa to Philip II 1577', year='24 November 1577', y=1577.9, place='Genoa &rarr; Spain', st='partial', stt='known key applied, partial',
-         title='Rumours of a plot: the ambassadors at Genoa to Philip II, 1577',
-         blurb='Juan de Idi&aacute;quez and Pedro de Mendoza report on the conspiracy at Genoa: the absent condemned to death, three judges in trouble, and people who say that the King knew of it. The embassy&rsquo;s key of 1577, rebuilt by Brice Dudout from other letters, gives 640 of 703 words without any change; two tested rules for small marks make it 650. Images 1&ndash;2 by WAINUT, images 3&ndash;6 by Brice Dudout. Three letters of Juan Andrea Doria of September 1577 tell of the arrests before it (713 of 722 words, Brice Dudout). Some small marks are still open.',
-         quote='&ldquo;Estas sospechas tales han sembrado maliciosamente algunos atrebidos apasionados&rdquo;',
-         rights='No image of the letter is shown; transcriptions and texts by WAINUT (PR #510) and Brice Dudout (PR #3286), with AI agents'),
     dict(slug='ancel1577', label='Ancel, Vienna 1577', year='1577', y=1577.85, place='Vienna &rarr; France', st='partial', stt='read in part',
          title='Ancel&rsquo;s cipher, Vienna 1577: Archduke Matthias leaves for the Low Countries',
          blurb='Four letters of October&ndash;December 1577 from Guillaume Ancel, French resident at the Imperial court, carry cipher passages with no contemporary decipherment (BnF Cinq Cents de Colbert 398). Harumi-Matsuba transcribed them with AI and applied Satoshi Tomokiyo&rsquo;s reconstructed Vulcob&ndash;Ancel key; the text reports Matthias&rsquo;s flight to the Low Countries and the Emperor&rsquo;s double game with Spain. Measured here: 98.4% of tokens take a value and the decode scores as French; three lines agree with the images, but no person has checked the whole transcription.',
@@ -7950,12 +7944,6 @@ PAGES = [
          blurb='A field report from Walhain with six passages in numbers (WVO 6179; catalogue 11564), left blank in the edition of 1839. The numbers are counted forward or backward from the key word DOMINUS, recovered from the ciphertext alone. The commanders can be trusted; Lalaing needs a letter in Orange&rsquo;s own hand. 35 of 37 cipher words. Transcription not checked on the scan. Contributed by Jakub Fr&#261;ckiewicz.',
          quote='&ldquo;de sa main quelque bonne leitre&rdquo;',
          rights='Text only: the scan of the Koninklijk Huisarchief (WVO 6179) is linked, not reproduced; transcription, key, reading and translation by Jakub Fr&#261;ckiewicz with Gemini (PR #3434)'),
-    dict(slug='perez1578', label='Antonio P&eacute;rez to Don John of Austria 1578', year='1578', y=1578.63, place='Madrid &rarr; Netherlands', st='partial', stt='known key, in part',
-         title='Antonio P&eacute;rez to Don John of Austria, Madrid, 19 August 1578',
-         blurb='An autograph letter of Philip II&rsquo;s Secretary of State to his half-brother in the Netherlands, with four cipher passages (RAH, Fern&aacute;ndez San Rom&aacute;n collection). Brice Dudout recognised the numerical syllabary of the Spanish chancery of 1577, adapted the key of the Genoa embassy to P&eacute;rez&rsquo;s variant, tested it on a fresh cipher and decipherment pair, and read 62 of the 70 cipher words with certainty and eight more as probable (88.6% sure): the Council of Finance has &ldquo;not a single real&rdquo;.',
-         quote='&ldquo;por no aver un real y tantas cosas que proveer&rdquo;',
-         author='Brice Dudout',
-         rights='Real Academia de la Historia, Biblioteca Digital (Public Domain Mark 1.0)'),
     dict(slug='bl32305', label='Paris 1719', year='1719', y=1719.1, place='Paris &rarr; England', st='stuck', stt='two-part code, too short',
          title='Paris 1719 code letters, BL Add MS 32305',
          blurb='Two letters from Paris of 7 and 10 February 1719, clear French with runs of a three-figure code, kept in an English codebreaker&rsquo;s file of intercepts. The decipherer of the time glossed about a dozen common values; they are not in alphabetical order, so the code is two-part, and the rest cannot be recovered from this little ciphertext. Not solved.',
@@ -9157,7 +9145,6 @@ IMAGES['moctezuma1844'] = None
 IMAGES['sanguszko445'] = ('sanguszko445_cipher.jpg', 'P1, lines 1.14&ndash;1.19: two-digit pairs with the clear words upewniwszy, do, &#380;&#261;da abym y sam, do prestania', 'Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 406/1 (image P1), via DECODE R7531')
 IMAGES['asang1662'] = ('asang1662_cipher.jpg', 'The first lines of the front: groups of three or four strokes, no word division', 'Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 134/8 (front), via DECODE R7513')
 IMAGES['sega1590'] = ('sega1590_cipher.jpg', 'The enciphered passage on f. 17r: digit pairs with vowel signs', 'Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32 f. 17r, via DECODE R5612')
-IMAGES['perez1578'] = ('perez1578_cipher.jpg', 'The second cipher passage on image 2: numbers with marks and superscripts', 'Real Academia de la Historia, 2/Ms Caja 8 no. 4, image 2, via the RAH Biblioteca Digital')
 IMAGES['stade1710'] = ('stade1710_f85r.jpg', 'Fol. 85r, the copy for the envoys: the account of the Danish defeat in clear, then the letter&rsquo;s number groups', 'Nieders&auml;chsisches Landesarchiv, Abt. Stade, Rep. 5a Nr. 670 fol. 85r (image 0086), via Archivportal-D')
 IMAGES['vilaflor1663'] = ('vilaflor1663_26may.jpg', 'The letter of 26 May 1663: the greeting in clear, then the order to relieve &Eacute;vora in cipher', 'Arquivo Nacional Torre do Tombo, Lu&iacute;s de Miranda Pereira liv. 2 (PT/TT/LMP/0002), image m0037, via DigitArq')
 IMAGES['onate1648'] = ('onate1648_f152.jpg', 'Frame 152: the last clear line and the first seven cipher lines', 'Archivo Hist&oacute;rico de la Nobleza, OSUNA,CT.8,D.5 frame 152, via PARES 3939460')
@@ -9390,7 +9377,7 @@ IMAGES['navarro1911'] = None
 
 IMAGES['musty1864'] = None
 IMAGES['gonzaga1439'] = ('gonzaga1439_lead.jpg', 'c. 215, the first lines: clear Italian and cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XI, c. 215, via the archive\'s digital image (A0000432)')
-IMAGES['genova1580'] = None
+IMAGES['genova1580'] = ('perez1578_cipher.jpg', 'Antonio P&eacute;rez, 1578, the second cipher passage: numbers with marks and superscripts', 'Real Academia de la Historia, 2/Ms Caja 8 no. 4, image 2, via the RAH Biblioteca Digital')
 IMAGES['medici1521'] = ('medici1521_lead.jpg', 'c. 742r, the salutation and the first three lines of the cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, c. 742r, via the archive\'s digital image')
 IMAGES['medici733'] = ('medici733_cipher.jpg', 'c. 741v, cipher lines 2-4, with in scriptis on the third line', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 733, c. 741v (image A0001670), via the archive\'s digital images')
 IMAGES['amherst1759'] = None
@@ -9898,7 +9885,6 @@ IMAGES['cahir1921'] = None
 IMAGES['carrasco1937'] = None
 IMAGES['eckertsent1864'] = ('eckertsent1864_p353.jpg', 'Ledger page 353, 5 June 1865: a prisoner from the Florida coast, one word to a column', 'Huntington Library, San Marino, Thomas T. Eckert Papers, mssEC 19 p. 353, via the Huntington Digital Library')
 IMAGES['elphin1921'] = None
-IMAGES['idiaquez1577'] = None
 IMAGES['linhares1811'] = ('linhares1811_slip.jpg', 'The two messages, each number a page, a column and a place in the dictionary', 'Arquivo Nacional da Torre do Tombo, Condes de Linhares, PT/TT/CLNH/0086/11, image 2, via DigitArq; CC BY-SA 4.0, cropped')
 IMAGES['lizaso1937'] = None
 IMAGES['mullinahone1921'] = None
@@ -10028,7 +10014,6 @@ IMAGES['devonport1915'] = ('devonport1915_lead.jpg', 'The German copy of the sig
 IMAGES['dominguez1915'] = None
 IMAGES['doria1572'] = None
 IMAGES['eckertnewcalifornia'] = ('eckertnewcalifornia_lead.jpg', 'The Alaska telegram of 14 March 1867 in the ledger', 'Huntington Library, San Marino, Thomas T. Eckert Papers, mssEC 20 p. 24, via the Huntington Digital Library')
-IMAGES['farnese1580'] = None
 IMAGES['ferdinando1700'] = None
 IMAGES['galvan1880'] = None
 IMAGES['gazo1461'] = None
