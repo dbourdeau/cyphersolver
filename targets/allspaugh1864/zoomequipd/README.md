@@ -4,12 +4,46 @@ By zoomequipd, with Claude (Anthropic) AI agents. Worked out 26-27 December 2026
 
 Andrew Beling deciphered this diary first (22 December 2026, `../NOTES.md`). We were working on the same pages, got our key on 26 December without having opened that entry, and only read it to prepare this folder. It adds:
 
-1. **A method**: a solver that recovers such a key with no crib, no guessed word and no dictionary, from uncertain copies.
+1. **A method**: how the later strokes were taken off and the signs cut out, and a solver that recovers such a key with no crib, no guessed word and no dictionary, from uncertain copies.
 2. **A check of the key** by that different route. The two keys agree on every letter they share.
 3. **Evidence that Allspaugh's cipher was covered up afterwards**: the purple strokes hide the text; they do not correct it. The purple is probably the diarist's own.
 4. **Ten further lines**, and one letter where our blind key supports Beling against our own reading.
 
-## 1. The technique
+## 1. From the page to the signs
+
+### Taking the purple off
+
+![The purple lifted off the line of 10 February 1864](purple-lifted-1.jpg)
+
+![The same for back page 48 of the 1865 diary](purple-lifted-2.jpg)
+
+Each strip shows the line as it is, the purple alone, the pencil alone, and then every sign with and without the purple. A dash marks a purple stroke with no pencil sign under it.
+
+The purple is told from the pencil by colour. For each point we divide out the paper and ask how much light is taken away in red, green and blue. Grey pencil takes about the same of each; purple takes most from the green and least from the blue. `purple_layer.py` does this for any scan.
+
+Where purple crosses pencil, what lies under it is lost. The gaps in the "without purple" row are real, and those signs were judged from the strokes that stick out. This is why some letters stay marked as doubtful.
+
+### Cutting a line into signs
+
+![Two lines cut into signs](cutting.jpg)
+
+Letters here are loose strokes, so the first question is which strokes belong together. The cutter takes away the printed rules and underlines, finds the separate pieces of pencil, and fits the whole line of signs to the whole line of writing at once, using the usual width of each sign. Only signs that really touch are cut apart.
+
+This took most of the work. The first cutter slipped wherever a printed rule joined a whole line into one piece. Signs that failed a check were cut again over several rounds, and some faults were found only by a person looking at the sheets.
+
+### Sorting the shapes
+
+![The same letter cut from different lines](letters.jpg)
+
+Readers described each sign by its strokes, without knowing any letter. Signs in look-alike families were then cut out at one scale and sorted blind by two more readers: 1,044 tiles. To see how far to trust the checkers, wrongly labelled signs were mixed in. They caught nearly all of those, but they also doubted some good ones, so their doubts were kept as weights and not treated as errors.
+
+The sheet shows why. N and S are both pairs of slashes, G is a taller A, and M is drawn in several ways. A method that needs one fixed shape for each letter would fail here. The solver does not need that.
+
+The readers, sorters and checkers were separate runs of AI vision models.
+
+*Pictures from the Iowa Digital Library, pages 19652, 768166, 258589, 623597 and, for single signs, the other pages in `reading.md`.*
+
+## 2. The technique: solving it
 
 The signs are simple but the page is not: many differ by one stroke, some are drawn over, and any copy has mistakes. Methods that give each sign one letter failed for us. Our likely explanation, not tested, is that one wrongly split or merged sign class spoils the whole key.
 
@@ -27,7 +61,7 @@ After that the lines were read by eye with the key, and sense settled some signs
 
 **How to use it on another cipher.** It suits one sign per letter, about 700 signs or more, shaky sign classes and a known language. Build `lines` as described in `solver.py` and call `solve`.
 
-## 2. Tests of the key
+## 3. Tests of the key
 
 **Can be rerun from this folder**
 
@@ -43,7 +77,7 @@ After that the lines were read by eye with the key, and sense settled some signs
 
 **Where Beling was right and we were not.** On back page 48 we had read "I havent any", by sense. The third letter of the word is a single slash, which is D. Our own blind key, learnt on the other pages, also gives D. "I hadent any", as in `../reading/passages.md`, is what he wrote.
 
-## 3. The covered-up writing
+## 4. The covered-up writing
 
 ![First strokes in grey, later strokes in purple](purple-strokes.jpg)
 
@@ -73,7 +107,7 @@ So the likeliest story is that he returned to the diary later, with others in mi
 
 **For anyone reading on:** copy the first strokes, record the added ones apart, and do not let them into the key.
 
-## 4. Lines shown, and lines held back
+## 5. Lines shown, and lines held back
 
 `signs.tsv` has the 17 lines sign by sign, `decryption.txt` the unedited output of the key, `reading.md` the text with every supplied letter marked. Of these, "Chalk line", "Putnam", "The night of wine", "My ... letters" and "I hadent any" are already in `../reading/passages.md`; the others are new here. They are read in part, not claimed as read.
 
@@ -89,7 +123,8 @@ We worked on 65 lines and read 63 of them, some with gaps. **48 are held back**,
 | `key.tsv`, `blind_key.tsv` | the key, with the names used in `../key.tsv`; the table learnt blind from the 48 lines |
 | `letter_triples.npz` | letter-triple counts from four novels (Austen, Edgeworth, Melville, Bryant; NLTK's Gutenberg texts) |
 | `decryption.txt`, `reading.md` | output of the key; the reading |
-| `purple-strokes.jpg` | the picture above |
+| `purple_layer.py` | takes the purple off a scan |
+| `purple-lifted-1.jpg`, `purple-lifted-2.jpg`, `cutting.jpg`, `letters.jpg`, `purple-strokes.jpg` | the pictures |
 
 Sign names: a base shape, then in brackets the marks the copyist saw on it (`S2[xm]`: two slashes crossed in the middle). `key.tsv` describes the shapes.
 
