@@ -77,3 +77,11 @@ So the letter reports a codebook compromised through a servant or a forced desk,
   copy has "zyn Cyffer" twice and "een nieuw Cyffer" near the end, at matching places in the text (about a quarter,
   about three fifths, near the end). That makes `927+` = Cyffer and `237:` = zyn likely; no other value is proposed.
 - The closing formula on fol. 294v reads "Heil en respect" on the archive's scan.
+
+## 31 Dec 2026: a partial key (`dudout/key-3112/`, Brice Dudout)
+
+The groups were aligned to the clear copy with the Berlin table of `targets/bourdeaux1799` (letters of 1799-1800, R1944 not among them).
+66 of the 115 groups have a value: 29 codes sure, 21 probable, 9 fixed once; 47 codes stay open. The clear copy remains the source of the text.
+Held-out test on fol. 294v, rule hashed first: 11 of 12 valued groups at their place (0.917), best of 200 shuffled keys 0.500. It passes
+with no margin, and it is not blind for the Berlin codes, whose output on this letter had been seen on 7 December. Made by AI agents; no person
+has checked it. Doubts and conflicts are in the README of that folder.
