@@ -4,4 +4,4 @@ Translation of 7060_reading.md (catalogue 7060, disp. 7264/III, 4 Jul 1920). Squ
 
 ## Translation
 
-Ukrainian Front Command [orders] the defence of Równo […] until the […] of the [1st] and 18· divisions. The […]yjny order of [Ukrainian] Front Command. On the way.
+Ukrainian Front Command [orders] the defence of Równo […] until the arrival of the [1st] and 18· divisions. The operational order of [Ukrainian] Front Command. On the way.

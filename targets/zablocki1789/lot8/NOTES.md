@@ -1,6 +1,6 @@
 # Lot 8: Zabłocki, Berlin 1780–1785 (ZbPop 20)
 
-**Status: decoded, not read.** One AI reader made the transcriptions. There is no blind second copy, and no person has checked anything. No share of words read is given. Full French readings and English translations are **not** made for this lot; there are line-by-line decryptions and Polish summaries of every despatch.
+**Status: decoded, not read.** One AI reader made the transcriptions. There is no blind second copy, and no person has checked anything. No share of words read is given. Three despatches have a full French reading and an English translation (No 32 of 14 October 1780, No 47 of 30 December 1780, No 2 of 13 January 1781: `texts-french.md`, `texts-english.md`). For the others there are only line-by-line decryptions and Polish summaries.
 
 * Source: AGAD Warszawa, Zbiór Popielów 20, 352 scans (`scan-links.tsv`). Catalogue 422. Bernard Zabłocki, Polish resident in Berlin, to the minister in Warsaw ("Monsieur", from late 1780 "Monseigneur"); in 1785 several despatches go to the King ("Sire").
 * 163 cipher despatches: 1780 (Nos 13–47; Nos 27, 35, 36, 45 are not in the volume), 1781 (Nos 2–63), 1783, 1784, 1785, and one stray despatch of 20 December 1788. The AGAD inventory gives "163 sztuk" for this unit, the same number.
@@ -21,10 +21,10 @@ Blind historical queries (questions only, no deciphered text) were answered from
 - 19 Sept 1780: "on Saturday count Reuss, grand marshal, died aged 69": Heinrich IX Reuss died Saturday 16 Sept 1780, aged 69. This sentence stands in clear in the despatch, so it confirms the date and not the key.
 - Nov 1780, on "De la littérature allemande": the phrase the King gave to Heineccius was really by "Eberti"; L. Geiger's edition shows it was by Adolf Ebert. Hertzberg's objection about Thomasius, refused by the King: Rödenbeck III 241–242.
 - Dec 1780: on the first news of Maria Theresa's death the King invited the Prince of Prussia to dinner "on Sunday": the first, premature news reached the King on Saturday 2 Dec (PC 45, 75).
-- 1780: the King angry that Russian troops leave Poland (PC 44, 487, 544); resident Axt neglecting his work and recalled (PC 44, 517–518); Hertzberg's haemorrhage, late Nov (PC 45, 63).
+- 1780: the King angry that Russian troops leave Poland (PC 44, 487, 544); resident Axt neglecting his work and recalled (PC 44, 517–518); Hertzberg's haemorrhage, late Nov (PC 45, 63; this stands in clear, so it does not test the key).
 - 1783: the Prussian envoy at Constantinople working against Russia (Gaffron affair, Dohm II 42–44); 3751 = Panin, death reported 29 April 1783.
 - 1785: the King's night attack 18/19 Sept (Rödenbeck III 336); the Black Eagle for the Duke of Courland reported early in October, then called false, granted 26 Oct.
-Dependent matches (Warsaw repeating Zabłocki): the white lady of January 1781 (Deboli 1781, 49–50) and the household dismissals of Dec 1780 (ibid. 31).
+Dependent matches (Warsaw repeating Zabłocki): the white lady of January 1781 (Deboli 1781, 49–50) and the household dismissals of Dec 1780 (ibid. 31). These two come from the answer to a blind query. The contributor has not seen the pages of the edition, so the quotations are not verified.
 
 ## Doubts and disagreements
 - 615 is "vienne" in key B, but in 1780 No 39 (postscript) and No 40 it must be "vous" (615_a = vou-). Not put in the values file, because that would override the key elsewhere.
@@ -39,6 +39,7 @@ Dependent matches (Warsaw repeating Zabłocki): the white lady of January 1781 (
 - `transcriptions/DATE.txt`: one line per cipher line, `sNNNL01` = scan NNN, left/right page, line 01.
 - `decryptions/DATE.txt`: unedited decryption, same line ids.
 - `summaries-polish/odczyt-YEAR.md`: Polish summary of each despatch.
+- `texts-french.md`, `texts-english.md`: three despatches read in full.
 - `added-values-zbpop20.tsv`, `scan-links.tsv`.
 
 ## Test table

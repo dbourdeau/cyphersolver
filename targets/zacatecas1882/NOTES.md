@@ -139,3 +139,29 @@ By the contributor:
 ## Credit
 
 tox5tox5, with Claude Opus 5.6 (issue #4623, CC BY 4.0): the telegrams, the copies, the keys and the Spanish readings. English texts and counts: the review (AI agent).
+
+## A telegram of January 1879 in key D (issue #5576)
+
+Added on 31 December 2026 from issue #5576 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_11965.md) · [English](translation_11965.md) · [numbers](transcription_11965.txt) · [word by word](words_11965.tsv) · [check](decode_11965.py) · [new cells](key_11965.tsv)
+
+Juan Manuel Flores used key D of 1882 already in January 1879. Six cells are new: 11 ñ, 60 g, 64 h, 66 b, 68 j, 80 z. key_11965.tsv is key D of key.tsv with these six.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11965 p. 26](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=26) | Juan Manuel Flores | Durango, 1879-01-19 | p. 27 | 77 | 14 | 13 | 1 | 0 |
+
+Together: 77 numbers, 14 cipher words, 13 from the key, 1 more from the clear copies, 0 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11965 p. 26: *Rivera* (ridera)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11965.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 11965 p. 26: all 77 numbers and the clear copy.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+- The telegram of 15 January that he answers is not in the file.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5576): the find, the copies and the readings.

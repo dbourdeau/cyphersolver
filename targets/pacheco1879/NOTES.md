@@ -110,3 +110,28 @@ Checks:
 - A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
 
 Credit: Tarruck Wheeler (github.com/Tarrucks), with Claude (Anthropic) (issue #5408): the find, the copies and the readings.
+
+## One more telegram, 22 February 1879 (issue #5578)
+
+Added on 31 December 2026 from issue #5578 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_9925.md) · [English](translation_9925.md) · [numbers](transcription_9925.txt) · [word by word](words_9925.tsv) · [check](decode_9925.py) · [new cells](key_9925.tsv)
+
+It speaks of the same colonel as the telegram of 31 January 1879. One cell is new: 46 d.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [9925 p. 40](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=40) | Carlos Pacheco | Cuernavaca, 1879-02-22 | p. 41 | 40 | 6 | 4 | 2 | 0 |
+
+Together: 40 numbers, 6 cipher words, 4 from the key, 2 more from the clear copies, 0 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 9925 p. 40: *Donaciano* (dnnacilno), *González* (eonzalez)
+
+Checks:
+
+- The key was run over all the signs by script (decode_9925.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 9925 p. 40: all 40 numbers and the clear copy.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5578): the find, the copies and the readings.

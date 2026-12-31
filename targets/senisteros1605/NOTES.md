@@ -1,67 +1,67 @@
-# Juan Gara de Senisteros to Juan de la Peña, Alcalá 23 Dec 1605 (NA 3.01.14 inv. 2442)
+# Dr Juan García de Ceniceros to his bishop, Alcalá, 23 December 1605 (NA 3.01.14 inv. 2442)
 
-Status: read (key recovered from ciphertext-only, ~97% of cipher words read, 23 Oct 2026)
+Status: read (key recovered from ciphertext-only; 1,267 of 1,271 cipher words, 99.7%; 23 October and 30 December 2026)
 
 ## Source
 
-- Nationaal Archief, The Hague, 3.01.14 (Johan van Oldenbarnevelt), inv. 2442: "Missive van Don Juan Gara de
-  Senisteros aan Juan de la Pena van 23 december 1605; afschrift (begin 17e eeuw)". 11 scans online through IIIF
-  (`inv2442.json` lists them; `img/` and `crops/` are git-ignored). Folios numbered 54-57+ in the volume.
-- A Spanish letter, apparently intercepted and copied for Oldenbarnevelt. Clear Spanish text mixed with long
-  enciphered passages. No interlinear or marginal decipherment is visible.
+- Nationaal Archief, The Hague, 3.01.14 (Johan van Oldenbarnevelt), inv. 2442: "Missive van Don Juan Gara de Senisteros aan
+  Juan de la Pena van 23 december 1605; afschrift (begin 17e eeuw)". 11 scans, 16 written pages, free through IIIF (`inv2442.json`).
+- Spanish, clear and cipher mixed. Cipher on nine pages (1, 2 right, 4 left, 4 right, 5, 6, 7 left, 7 right, 10 right) and one word on
+  scan 8. No decipherment on the sheets. How the letter came to Oldenbarnevelt is not known.
 - Found by the Nationaal Archief sweep (`research/nationaal_archief/`, lead 13).
+
+## Who solved it
+
+- 23 October 2026, here: key from the first cipher line, pages 1-4 left copied, the rest read directly; about 97%.
+- 30 December 2026, issue #5573, Jacob Houtrouw (writing as Jake Tschakka), with Claude, CC BY 4.0: a complete copy of all sixteen
+  pages, the key found again on its own, a complete reading and translation, and the addressee. The files below are his.
+- The two keys are the same.
+
+## Writer and addressee
+
+- Signed "D.or Ju.o Gar.a de Senizeros": García is the name, not "Gara".
+- The addressee is a bishop: "obispo mi señor" stands at the foot of page 1 (seen on the scan). Juan de la Peña, the archive's
+  addressee, is in the postscript only: he has passed through and is going to the court.
+- The contributor concludes that it is Francisco Martínez de Cenicero, Bishop of the Canary Islands 1597-1607: the letter speaks of a
+  visitation with many crossings, a letter from Tenerife, a man left in Madeira, and "the Regent", who gives up a canonry at Alcalá.
+  The letter does not name him. The pages he cites (Catholic-Hierarchy, Álamo Martell 2016, Domínguez Ortiz 1964) were not
+  opened by us; Catholic-Hierarchy refused our request.
+- Our October text took de la Peña for the addressee and so said that Gara forged de la Peña's signature. It was the bishop's.
 
 ## Prior work
 
-- Not in Haak & Veenendaal, *Bescheiden betreffende Johan van Oldenbarnevelt* (RGP 1934-67): the online OCR
-  (resources.huygens.knaw.nl/retroboeken/oldenbarnevelt) has no hit for Senisteros, Gara or Alcala (23 Oct 2026).
-- No web hit for the names with 1605/cifra. Not on DECODE (the Dutch-held DECODE list has no 3.01.14 record).
+- Not in Haak & Veenendaal, *Bescheiden betreffende Johan van Oldenbarnevelt* (online OCR searched 23 Oct 2026). No web hit, not on
+  DECODE. The contributor's web searches found no print either.
 
 ## The cipher
 
-Consonants are left in clear and the vowels are replaced, mostly by digits: 4=a, 8=e, 3=i/y, 7=o, 2=u, read off
-p01 ("l4s m3sm4s p4l4br4s qu8 s7n p4rt3c2l4r8s" = las mismas palabras que son particulares). Also 5 = s, 6 = b/v,
-and a looped sign (`{G}` in the transcription) = l in the standalone words lo and los, but t inside words (tiempos, todos, estremos, Doctor, otras); the transcriber's legend says it may be a scribal variant of t. One word, `{G}guie` (l. 15), is left unresolved. The l/t split is read from context and not checked against the images; `decoded_A.txt` (corrected 7 Dec 2026, after the audit in #1444) follows it. Word division is kept; a few clear
-glosses are written above cipher words. No nomenclator.
+Five figures for the five vowels: 4=a, 8=e (open at the top), 3=i/y, 7=o, 2=u/v (`key.tsv`). Consonants in clear, word division kept,
+no nulls, no code words. "2s.a" is vuestra señoría. Our October notes had also 5=s, 6=b/v and a looped sign for l or t (`{G}`):
+on the scans these are the hand's own s, b, l and t.
 
-## Side lead
+## What was checked (30 December 2026, an AI agent)
 
-The Oldenbarnevelt edition notes other cipher letters with unsolved passages, e.g. vol. 1 p. 377 ("the key to the
-solution of the cipher in this letter is missing") and p. 397 ("this cipher is not solved"). Worth a later look.
+- `decode.py`: the key gives the contributor's printed output in all 147 lines. `docs/_replay.py`: 1,271 words, one marked (tra[t]ado).
+- All 120 keys against the 886 different words written in clear (ours, by script): 577 of 867 cipher words of three letters or more; next best 290.
+- Scans 1, 4 right and 10 right (service.archief.nl, 1,800 pixels wide) read against `transcription.txt`: the cipher agrees.
+- Not checked: the other scans, the English by a person who reads Spanish, the outside pages on the persons.
 
 ## Files
 
-- `transcription_A.txt`: literal transcription of pp. 1-4L (subagent), legend at the end.
-- `decoded_A.txt`: the key applied by script to those lines.
-- `reading_B.md`: pp. 4R-11 read directly with the key, cipher passages in braces.
+- `transcription.txt`, `key.tsv`, `decode.py` -> `decryption.txt`; `reading.md` (passages in cipher), `passages.tsv` (where they begin and
+  end), `translation.md` (whole letter); `replay.py`, `replay.json`, `replay.tsv`.
+- Older, kept as the first copy: `transcription_A.txt`, `decoded_A.txt`, `reading_B.md`, `key.md`. Where they differ, the new files stand.
 
-## What the letter says
+## Transcription doubts
 
-A long private report from Juan Gara de Senisteros, now rector of a college at Alcalá and newly a canon, to his
-patron Juan de la Peña. The cipher hides the parts he wanted kept secret:
-- the provision of the see of Sigüenza (to Fr. Mateo de Burgos) and of Pamplona (to Antonio Venegas), and the
-  rumour that money changed hands;
-- how he got his canonry and rectorship: he **forged de la Peña's signature** on a blank sheet and had a servant
-  write a letter "from" him to the Cardinal of Toledo, and another to the abbot, to win the electors;
-- the regent's resignation of his canonry, the Lerma collegiate church, money trouble with the student Chaves
-  (the manteo and forty reales);
-- on p10R, a limpieza-de-sangre matter: the Inquisitor Salcedo's grandmother was said to be the daughter of a
-  cleric and a married woman whose husband, a smith, was reputed a converso; he asks before acting on it.
-
-## Measurement
-
-Cipher words: 454 on pp. 1-4L (decoded_A.txt), 993 on pp. 4R-10R (inside braces in reading_B.md); words left
-uncertain: 14 and 32. About 97% read. Counted by script on 23 Oct 2026.
+- Scan 7 left, line 8, "h4r34": r under a blot. read: haria. checked: image (contributor, full size), decode (haria); not seen by us.
+- Scan 7 left, line 9, "q28" and "C7n 23n38ss8": written over. read: que conuiniesse. checked: image (contributor, full size), decode (que, conuiniesse); not seen by us.
+- Scan 10 right, line 10, "tr4⬛4d7": t under a blot. read: tra[t]ado. checked: image (scan 10 right, seen by us), decode (tra[t]ado).
 
 ## Remaining gaps
 
-- About 46 words marked `[?]` or `(?)`, scattered, mostly where the copyist's hand is cramped (p04R ll. 5-6,
-  p07L superscript, p10R last lines).
-- pp. 4R-11 were read directly; there is no glyph-level transcription of them.
+- The four words above. Blocker: illegible (ink over the letter); the sense supplies them, so they are not counted.
 
 ## Escalation
 
-- Key: complete, nothing to rebuild. The gaps are reading gaps, not key gaps.
-- Retry: the uncertain words can be re-read at full IIIF resolution (`img/` has the max-size spreads);
-  not yet done for every `[?]`.
-- Siblings: none known; the volume (3.01.14) may hold other Peña correspondence worth a look.
+- Key: complete. Retry: every cipher word has been read. Siblings: none known in 3.01.14.
