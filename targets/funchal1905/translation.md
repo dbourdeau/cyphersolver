@@ -30,9 +30,9 @@ Holes as in reading.md: `[?word]` translates a book entry that does not fit the 
 
 **Doc 14, 21 Nov 1905 (clear).** I stay until early December; awaiting orders. Carlos Barros, Civil Governor.
 
-**Doc 15, 24 Feb 1906, to the Prime Minister.** Councillor Vieira and the acting Governor ask for the immediate appointment of Caetano Barbeito [?...] as accountant of the Funchal district court. I add my strongest plea: for election reasons [?...] it should be granted with the greatest urgency. I ask a new extension of the voluntary payment period for general taxes, because of the wine crisis; the Treasury delegate says it can run to 30 September, as last year.
+**Doc 15, 24 Feb 1906, to the Prime Minister.** Councillor Vieira and the acting Governor ask for the immediate appointment of Caetano Barbeito [?...] as accountant of the Funchal district court. I add my strongest plea: for election reasons it should be granted with the greatest urgency. I ask a new extension of the voluntary payment period for general taxes, because of the wine crisis; the Treasury delegate says it can run to 30 September, as last year.
 
-**Doc 16, 28 Feb 1906, to the Foreign Minister.** *Pereira* spoke [?to the King, D.] who undertook to *give* an *answer* [?...] tomorrow, *supposing* it will not be *favourable*.
+**Doc 16, 28 Feb 1906, to the Foreign Minister.** *Pereira* spoke [?to the King, D.] who undertook to *give* an *answer* *the day after* tomorrow, *supposing* it will not be *favourable*.
 
 **Doc 17, 2 Mar 1906, to the Prime Minister.** Hinton asks your intervention with the Bank of Portugal to raise his credit at the branch here by 150 contos de réis, to pay cash for the producers' sugar cane. The branch director told me there is no objection; I think it very objectionable if the cane is paid on credit.
 

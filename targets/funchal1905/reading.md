@@ -43,7 +43,7 @@ m0015: Politico s daqui fazem grande Pressão sobre Mim para que admitta a Matri
 m0016: de 30 de dezembro de 1895 a Fabrica denominada do Ribeiro [?Seguimento] com o pretexto de que não se fizeram as Intimar s a que se refere o regulamento
 m0017: de 24 de dezembro de 1903 parece me ser uma grave Illegalidade o deferimento d esta pretencão aggravada com prejuizo de terceiros e com menos
 m0018: prezo da lei de 24 de novembro de 1904 sobre este assumpto ouvi Directôr Alfandega que e do meu parecer pelo motivo de não se achar ha
-m0019: annos em Laboração a referida Fabrica preciso conhecer com a maxima urgencia hoje mesmo se for possivel opinião de V.Exa informo que sei que a [?Chamejante] [?ta] [?Forneci] não e extranha a este negocio porque pretenderam Extorquir a Hinton dono da Grande Fabrica de Assucar um Conto e Quinhentos = Marquez governador civil
+m0019: annos em Laboração a referida Fabrica preciso conhecer com a maxima urgencia hoje mesmo se for possivel opinião de V.Exa informo que sei que a [?chan] [?ta] [?Forneci] não e extranha a este negocio porque pretenderam Extorquir a Hinton dono da Grande Fabrica de Assucar um Conto e Quinhentos = Marquez governador civil
 
 ### Doc 7 (m0020–m0021), 31 MAR 1905, Funchal -> Exmo Presidente do Conselho de Ministros, Lisboa (n.º 187, 50 p., Base +0):
 
@@ -91,12 +91,12 @@ m0038: Recebi telegramma ainda me demoro ate principios Dezembro sendo preciso a
 ### Doc 15 (m0039–m0041), 24 FEV 1906, Funchal -> Ex Snr Presidente do Concelho, Lisboa (n.º 222, 80 p., Additive +11200):
 
 m0039: Cons.ro Vieira e Gov. C.l substituto sollicitam V Exa nomeacao immediata Caetano Barbeito [?Baccarat] [?to] para contador comarca funchal sendo despacho legal Junto minha maior instancia a este pedido que eleitoralmente
-m0040: [?Mente] convinha fosse satisfeito com maxima urgencia. Peco nova prorogacao praso cobranca voluntaria contribuicoes geraes fundamentada na crise vinicola dizendo Delegado Thesouro poder ser até trinta setembro como
+m0040: Mente convinha fosse satisfeito com maxima urgencia. Peco nova prorogacao praso cobranca voluntaria contribuicoes geraes fundamentada na crise vinicola dizendo Delegado Thesouro poder ser até trinta setembro como
 m0041: anno passado parece me justa e indispensavel prorogacao e muito conveniente ate praso indicado = Governador Civil
 
 ### Doc 16 (m0042), 28 FEV 1906, Funchal -> Exmo Ministro dos Estrangeiros, Lbon (n.º 171, 22 p., UNDECIPHERED, Additive +11200):
 
-m0042: Pereira fallou [?rei] [?D] que ficou Dar Resposta [?Tem importancia] de Amanhã Suppondo não sera Favoravel = Governador civil
+m0042: Pereira fallou [?rei] [?D] que ficou Dar Resposta Depois de Amanhã Suppondo não sera Favoravel = Governador civil
 
 ### Doc 17 (m0043–m0046), 2 MAR 1906, Funchal -> Lapa [Presidente do Conselho], Lisboa (45 p., Additive +11200):
 

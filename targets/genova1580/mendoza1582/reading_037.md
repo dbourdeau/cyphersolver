@@ -1,0 +1,11 @@
+# Pedro de Mendoza to Philip II, Genoa, 24 March 1582 (AGS, EST,LEG,1416, no. 37): reading, Spanish
+
+{clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_037.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+
+Con la ocasión del Abad de San Bast di cuenta a V. Md. de todo lo que aquí se ofrecía. Después esta república me ha [hecho] entender que el Duque de Saboya tiene ojo a unos lugares que al presente posee el señor de Mónago, en los quales procediendo de [hecho], como se [sospecha] de unas pláticas que [trae], será muy dificultosso después sacárselos, y gran perjuycio, según dizen, a esta república, que pretende derecho a los dichos lugares. Y assí desean que [V. Md.], como tan interesado en sus cosas y por su real servicio, lo [tenga] entendido, y considere lo que puede resultar desto y de yrse ensanchando el dicho Duque por esta rivera de la manera que haze. Respondíles la razón que tenían de estar tan confiados de protectión de V. Md., y la que ay para que V. Md. tenga por proprias todas sus cosas, y que no me puedo persuadir que el Duque con la fuerça quiera hazerse de su mano justicia, confiando, como dize, tenerla tan cumplida. Todavía que era bien le tuviessen cuenta con lo que yva haziendo en este negocio, y que de todo daría yo cuenta, como lo hago, a V. Md.
+
+{The Bishop of Novara made his entry yesterday for the visitation of this church.}
+
+De dos cremascos, uno dellos [ingeniero], he tenido noticia que han estado en Saona y tomado el [diseño] del [castillo], y que entramos vinieron después a esta ciudad, de que [advirtiendo] dello a los 5 que tienen cargo de las cosas de [estado], y hecho sus deligencias, hallaron que uno destos se ha visto junto a la muralla del dicho castillo de Saona escrivir en uno destos librillos de memoria. Dizen que podría ser que [fuesse] por otra cosa, o por [curiosidad], que ha mi [parescer], y assí lo he dicho, es [sospechosa] curiosidad, y no se deve consentir a nadie.
+
+{The lord of Monaco will not free Captain Pedro Paulo Vassallo until his dues are paid. Those who were to provide the 50,000 ducats for Niccolò Spinola Cornelio are making excuses.}

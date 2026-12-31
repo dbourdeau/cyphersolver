@@ -1,0 +1,7 @@
+# Pedro de Mendoza to Philip II, Genoa, 1 April 1582 (AGS, EST,LEG,1416, no. 45): reading, Spanish
+
+{clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_045.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+
+{A courier from Antwerp says that Alençon has sent to raise 5,000 horse in Germany. A ship that came from Tabarca in eight days brings Filippo Lomellini word that Algiers expects Luchali this summer with over a hundred galleys, and Lomellini has come to protest that he wants to give up} a Tabarca, a do piensa embiar una nabe para recoger y poner en cobro la ropa que allá tiene. Hele respondido que mire lo que haze, porque se le cargará todo el daño que del averla desamparado [resultare], y que no será pagado de lo que pretende alcançar de lo pasado, y que está obligado a entregarme juntamente a Macacares, pues una vez cobrado se sabe que le ha buelto a entregar a franceses. Y a este tono le he ydo diziendo lo que me ha parecido porque no dexe por este año a Tabarca. Mas no confío que lo hará con este aviso, porque diz que es mucho el dano y la costa muy grande. Mandará V. Md. lo que es servido que se haga en caso que me apriete.
+
+{On the money remitted by Baltasar Cattaneo, and on the Grand Duke's galleys, which are about to leave Livorno.}

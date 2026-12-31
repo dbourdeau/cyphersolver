@@ -1,0 +1,9 @@
+# Pedro de Mendoza to Philip II, Genoa, 6 August 1581 (AGS, EST,LEG,1414, no. 95): reading, Spanish
+
+{clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_095.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+
+[Varón] [Esfrondrato] me ha escrito una carta, de la qual será con ésta una copia. Y en lo que toca a Tabarca, he dado ya aviso a V. Md. de como los que la tienen por arendamiento piensan renunciarla en llegando su [plazo], que será por Navidad; con que no tengo que añadir a lo dicho en este particular, más de que aguardaré lo que V. Md. resolviere que conviene, añadiendo [sólo] que de aquel puesto resciben los cristianos que están presos en Argel muchas commodidades, y V. Md. algún servicio, no aviendo otro por allí.
+
+{On the Empress's departure from Prague, and the search for money for the ships and for Marcelo Doria's galleys.}
+
+He visto una carta de un [portugués] que dizen que anda cerca la persona del Conde de Vimioso, en que escrive que yva el dicho Conde a verse con Don Antonio a Calés, adonde [le] hallaría de buelta de Inglaterra, y que juntos vernían a verse con la Reyna Madre. Cuyo parescer es que ya que no se fue derecho a la Ysla Tercera, que era lo más acertado, y ado le acudieran todos de mejor gana por verle en puesto seguro y de provecho, que procuren de darse priessa, y con la gente, pertrechos y bastimentos que pudieren juntar se vaya Don Antonio a la dicha ysla, y que el dicho Conde se quede para yrle enbiando socoros y lo que fuere menester. Y lo demás de la carta son fieros y prometerse mucho de franceses y de sus esperanças, concluyendo con que entre Alançón y Don Antonio harán grandes cosas.

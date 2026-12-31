@@ -1,7 +1,7 @@
 # funchal1905: telegrams of the Civil Governor of Funchal (Madeira), 1905-1906
 
-Status: read in part, open avenues. 301 of 317 code groups read (95.0%): 234 from the Lisbon clerks' decodes, 67 from the
-printed code book; 16 holes. 13 of 16 coded telegrams read; telegrams 6 (20 of 24), 15 (23 of 26) and 16 (6 of 9) read in part.
+Status: read in part, open avenues. 303 of 317 code groups read (95.6%): 234 from the Lisbon clerks' decodes, 69 from the
+printed code book; 14 holes. 13 of 16 coded telegrams read; telegrams 6 (20 of 24), 15 (24 of 26) and 16 (7 of 9) read in part.
 Method: read from existing decipherment (the clerks' decodes) and the printed code book, at page and row, for the rest.
 Reworked after the maintainers' review (31 Dec 2026), who identified the book and its page rule: the "additives" of the
 first version were this office's page numbering, not a second encipherment.
@@ -47,7 +47,7 @@ counts. `--check` also verifies every page and row in codebook.tsv against the r
 - 76 groups with a clerk's decode have their page and row in the tables of the other targets that use the book: the entry agrees
   with the clerk in all but two, familia (12965 as first read) and vexame (23683), both misread figures, now 12765 and 23636.
 - The 49 open page-rows of the undecoded telegrams were looked up on Google Books by Claude (31 Dec 2026), each page found by its
-  printed number or by a known entry on it; they read as sentences (telegrams 2, 4, 5, 6, 9; see reading.md), except the 16 holes.
+  printed number or by a known entry on it; they read as sentences (telegrams 2, 4, 5, 6, 9; see reading.md), except the 14 holes.
 - The maintainers' table: 19185 Policia, 12673 Fabrica, 20969 Ribeiro, 04852 Assucar, 18347 Pagamento, 17087 Mim, 22331 ta,
   33341 Ponto final: all agree.
 
@@ -95,7 +95,7 @@ First transcription by Google Gemini; every page compared with the scan by Claud
   amanhã": perhaps El-Rei D. ...; not settled.
 
 ## Remaining gaps
-- The 16 holes above (they leave telegrams 6, 15 and 16 read in part) - blocker: workable; a zoom check of each group's figures
+- The 14 holes above (they leave telegrams 6, 15 and 16 read in part) - blocker: workable; a zoom check of each group's figures
 
 ## Escalation
 - [x] siblings - the decoded telegrams of the same file
@@ -106,5 +106,14 @@ First transcription by Google Gemini; every page compared with the scan by Claud
 - [x] retry - every group without a clerk's decode read again with the printed book (31 Dec 2026); 16 regraded as holes
 
 ## Open avenues
-1. Zoom check of the figures of the 16 holes on the scans; several are probably misread figures.
+1. Zoom check of the figures of the 14 holes on the scans; several are probably misread figures.
 2. Read catalogue entries 402-405 and 407 (JLC telegrams 1904-06) with the same book and rule.
+
+## Second round, after the merge (31 Dec 2026)
+Zoom checks of three hole groups on the scans (Claude), pages checked on Google Books by their printed numbers:
+- m0042: the group read 25773 is 20773 (the second figure is a 0 with a blot): page 69, row 73, "Depois". The sentence now reads
+  "que ficou dar resposta depois de amanhã" (telegram 16, 7 of 9).
+- m0039: 28138 is the "-mente" of "eleitoralmente" (the clerk wrote the whole word over the preceding group); counted as read,
+  not a hole (telegram 15, 24 of 26).
+- m0019: 07161 reads 07164 at zoom (last figure 4): page 45, row 64, the syllable "chan". The name it begins ([?chan] [?ta]
+  [?Forneci]) is still open, so the group stays a hole.
