@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv and checks key.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv and pairs-second.tsv and checks key.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -231,4 +231,21 @@ with open(HERE / "key.tsv", encoding="utf-8") as h:
 bad = [r for r in key if (r["agree"] == "yes") != any(RULES[r["code"]](int(n)) == r["group"] for n in r["public_numbers"].split())]
 check("key.tsv: rows where the column agree is wrong", len(bad), 0)
 check("key.tsv: status", dict(Counter(r["status"] for r in key)), {"exploratory": 440, "measured": 41, "measured, differs": 9})
+print("--- second round: new copies of 067 and 105, first count of 106 and 108")
+SECOND = defaultdict(list)
+with open(HERE / "pairs-second.tsv", encoding="utf-8") as h:
+    for r in csv.DictReader(h, delimiter="\t"):
+        NUM[r["character"]] = [int(x) for x in r["public_numbers"].split()]
+        if r["part"] == "body" and r["first"] != "-":
+            SECOND[r["item"]] += [r] * int(r["places"])
+BODY.clear()
+BODY.update(SECOND)
+for item, name, want in (("067", "東密", ((72, 81), 0.049, "passed")), ("105", "戰密", ((62, 74), 0.054, "failed")), ("105", "東密", ((0, 74), 0.014, "failed")),
+                         ("106", "師密", ((44, 56), 0.071, "failed")), ("108", "public code", ((62, 65), 0.062, "passed"))):
+    check(f"{item}, {name}", fixed(RULES[name], item), want)
+for item, name in (("106", "師密"), ("108", "public code")):
+    others = {k: f for k, f in RULES.items() if k != name}
+    if serie.exists():
+        others.update({"rule " + k: f for k, f in twenty.items() if k != name})
+    check(f"{item}, most characters under another rule tried here", max(score(f, firsts(BODY[item]))[0] for f in others.values()) <= 1, True)
 sys.exit(bool(failed))
