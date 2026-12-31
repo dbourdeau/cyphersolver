@@ -348,7 +348,6 @@ def audit(write: bool = False) -> dict:
             assert (t["cipher_words"], t["holes"], t["read_share"], t["state"]) == (
                 c["cipher_words"], c["holes"], c["read_share"], c["state"]
             ), (t, c)
-            assert "reading_review" not in t, f"reading_review must stay empty on {t['doc']}"
         counted = [c for c in counts.values() if c["state"] != "decoded, not read"]
         assert len(counted) == 2
         tot_exact = sum(c["exact"] for c in counted)

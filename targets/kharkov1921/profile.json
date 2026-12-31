@@ -72,7 +72,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=117",
         "image_quality": "fair",
-        "notes": "Blind two-pass transcription of the 219 six-figure body groups on Copy 1 (pp. 117-118), collated against Copy 2 (pp. 119-120, texts/657_1_p117/copy2_p119.txt), incorporating one 3x native RGB scan correction at g113 (618978, broken top stem dot of Szenajch's 6)."
+        "notes": "Blind two-pass transcription of the 219 six-figure body groups on Copy 1 (pp. 117-118), compared with Copy 2 (pp. 119-120, texts/657_1_p117/copy2_p119.txt; that file was corrected on 31 December 2026 after a check by Tarruck Wheeler, issue 5830), incorporating one 3x native RGB scan correction at g113 (618978, broken top stem dot of Szenajch's 6)."
       }
     },
     {
@@ -351,6 +351,14 @@
         "date": "2026-12-27",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/4516",
         "note": "Discovered the sliding-strip cipher system, the 29-number strip, 26 alphabet values, and the first ten row markers on catalogue 12236 (rak1921no98), with Claude (Anthropic)."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "verification",
+        "date": "2026-12-31",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5830",
+        "covers": "657_1_p117, second reception (PDF pp. 119-120)",
+        "note": "Compared texts/657_1_p117/copy2_p119.txt with the scan, found that its closing part repeated Copy 1's figures, and transcribed the whole of Copy 2, with Claude (Anthropic). CC BY 4.0."
       },
       {
         "who": "caw-wbh",
