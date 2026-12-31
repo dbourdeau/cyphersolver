@@ -202,7 +202,7 @@ Google Books was searched on 30 December 2026 for phrases and names of the lette
 
 ## Escalation
 
-- [x] siblings: genova1580, farnese1580 and idiaquez1577 were consulted for the key. No. 8 is the text of no. 4 enciphered again with other signs. No. 100 is the other copy of no. 93. No. 15 is the other copy of no. 16. Nos. 39, 45, 98 and 180 are the other copies of nos. 38, 46, 99 and 242. Nos. 89, 115, 167, 168 and 240, partly enciphered, are read below 95% and are not in this folder. Not tried here: legajo 1416 (1582).
+- [x] siblings: genova1580, farnese1580 and idiaquez1577 were consulted for the key. No. 8 is the text of no. 4 enciphered again with other signs. No. 100 is the other copy of no. 93. No. 15 is the other copy of no. 16. Nos. 39, 45, 98 and 180 are the other copies of nos. 38, 46, 99 and 242. Nos. 89, 115, 167, 168 and 240, partly enciphered, are read below 95% and are not in this folder. The letters of 1582 (legajo 1416) are in `../mendoza1582/`.
 - [x] clear-pages: the clerks' copies listed above were opened.
 - [x] known-keys: Cp.30 settles the letters.
 - [x] print: Google Books, no edition found.

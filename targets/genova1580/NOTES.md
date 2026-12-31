@@ -1,16 +1,18 @@
-# genova1580: Pedro de Mendoza to Philip II, Genoa, 27 November 1580 (AGS Estado 1413,183) and thirty-nine letters of 1581 (AGS Estado 1414)
+# genova1580: Pedro de Mendoza to Philip II, Genoa, 27 November 1580 (AGS Estado 1413,183), thirty-nine letters of 1581 (AGS Estado 1414) and eighteen of 1582 (AGS Estado 1416)
 
-Status: read with a published key. Forty letters, 11,957 of 12,307 cipher words (97.2 %). Decipherments of the time exist for all but one, no. 177 of 23 December 1581, for which none was found.
+Status: read with a published key. Fifty-eight letters, 16,331 of 16,838 cipher words (97.0 %). Decipherments of the time exist for all but one, no. 177 of 23 December 1581, for which none was found.
 
 | | cipher words | read | by |
 |---|---:|---:|---|
 | 27 November 1580, Estado 1413,183 | 389 | 382 (98.2 %, truncated) | Brice Dudout, PR #3986 |
 | nineteen letters, 7 January to 31 December 1581, Estado 1414 | 7,530 | 7,320 (97.2 %) | Andrew Aymeloglu, PR #5570 |
 | twenty letters partly in clear, 18 March to 23 December 1581, Estado 1414 | 4,388 | 4,255 (97.0 %) | Andrew Aymeloglu, PR #5570 |
+| eighteen letters, 30 January to 17 June 1582, Estado 1416 | 4,531 | 4,374 (96.5 %) | Andrew Aymeloglu |
 
 The letters of 1581 have their files and full notes in [`mendoza1581/`](mendoza1581/NOTES.md): table of the letters, count, transcription, the clerks' decipherments, doubts and gaps. They came as a folder of their own
 and were moved here on 31 December 2026, because they are in the same key (one key, one entry). `mendoza1581/profile_PR5570.json` is the profile as it came with the first nineteen; the current one is `profile.json` here.
-The rest of this page is about the letter of 1580, except where 1581 is named.
+The letters of 1582 are in [`mendoza1582/`](mendoza1582/NOTES.md), in the same key with some added codes.
+The rest of this page is about the letter of 1580, except where 1581 or 1582 is named.
 
 ## Document
 - Archivo General de Simancas, Estado, leg. 1413, no. 183 (PARES 3666002): "Carta de Pedro de Mendoza, embajador en Génova, a Felipe II, rey de España". Three written pages and the end of a fourth; 45 lines wholly or partly in cipher, in four blocks between clear paragraphs. No. 184 (PARES 6691484) is the duplicate; not seen.
@@ -62,6 +64,7 @@ Repeat it from the repository root: `python3 -I -B targets/genova1580/scripts/me
 - p2_22 `v+` (*va*) - read: va; could be `12+` (*ha*); checked: image (copyist B and a blind shape test differ), decode; left doubtful.
 - p4_03 *segura* - read: segura; the third sign is cramped, 22, r or 12; checked: image, decode; left doubtful.
 - letters of 1581, 453 signs where the blind readers differ - read: the sign two readers share, else the first reader's; checked: image, decode; listed sign by sign in `mendoza1581/doubts_NNN.tsv`, the special cases in `mendoza1581/NOTES.md`.
+- letters of 1582, 204 signs where the blind readers differ - read: by the same rule; checked: image, decode; listed sign by sign in `mendoza1582/doubts_NNN.tsv`, the special cases in `mendoza1582/NOTES.md`.
 - p4_05, a second `20e` lost at the join of two half-images - read: restored; checked: image (a blind reader confirms two), decode.
 
 ## Remaining gaps
@@ -70,12 +73,15 @@ Repeat it from the repository root: `python3 -I -B targets/genova1580/scripts/me
 - Letters of 1581, 61 words that read only with the sign of another blind reader - blocker: needs-physical-access; a sharper image
 - Letters of 1581, 271 words where the signs give another letter than the word needs, or have no value - blocker: illegible; slips of the encipherer or of the copy
 - Letters of 1581, 11 words whose code was understood only from a clerk's decipherment - blocker: open-codes; `143*` stays between *verdad* and *voluntad*
+- Letters of 1582, 4 words that read only with the sign of another blind reader - blocker: needs-physical-access; a sharper image
+- Letters of 1582, 147 words where the signs give another letter than the word needs, or have no value - blocker: illegible; slips of the encipherer or of the copy
+- Letters of 1582, 6 words whose sign was understood only from a clerk's decipherment - blocker: open-codes; `mendoza1582/NOTES.md`
 
 ## Escalation
 - [x] known-keys: Cp.30 settles the letter.
 - [x] retry: every doubtful sign looked at again, enlarged.
 - [x] prior art in this repository: the shelfmark was only in the PARES search lists (`research/pares_ags`, `research/sweep_2026-11_*`).
-- [x] siblings: thirty-nine letters of 1581 in the same key are read (`mendoza1581/`). Not tried: the duplicate, 1413,184; five partly enciphered letters of legajo 1414 (nos. 89, 115, 167, 168, 240) that are read below 95 % and named in `mendoza1581/NOTES.md`; legajo 1416 (1582).
+- [x] siblings: thirty-nine letters of 1581 in the same key and eighteen of 1582 are read (`mendoza1581/`, `mendoza1582/`). Not tried: the duplicate, 1413,184; five partly enciphered letters of legajo 1414 (nos. 89, 115, 167, 168, 240) that are read below 95 % and named in `mendoza1581/NOTES.md`; eight letters of legajo 1416 that are read below 95 % and named in `mendoza1582/NOTES.md`, and its no. 20.
 - [ ] clear-pages: 1413, 181-182, not seen. For 1581 the clerks' decipherments were opened after the readings; they are not transcribed.
 - [ ] print: no printed edition of the letter of 1580 was searched for beyond the repository and Cryptiana. For 1581: Google Books, no edition found; Carnicer and Marcos, *Espías de Felipe II* (2005), not seen in full.
 
@@ -87,4 +93,5 @@ As the letter names them; identifications not checked against other sources: Cou
 - `targets/idiaquez1577` (WAINUT; key by Brice Dudout), for the code V.Md.
 - Letter of 1580: work by Brice Dudout with Claude agents, 25 December 2026 (PR #3986).
 - Letters of 1581: work by Andrew Aymeloglu with Claude, 30 and 31 December 2026 (PR #5570, CC0).
+- Letters of 1582: work by Andrew Aymeloglu with Claude, 31 December 2026 (CC0).
 - No person has checked the transcriptions or the readings.
