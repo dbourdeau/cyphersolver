@@ -1,5 +1,7 @@
 # idiaquez1577: Juan de Idiáquez and Pedro de Mendoza to Philip II, Genoa, 24 November 1577 (catalogue 754, AGS Estado 1410,115), cipher read in part
 
+> Moved on 31 December 2026 from `targets/idiaquez1577` into `targets/genova1580/idiaquez1577` (one key, one entry: the Genoa table of 1577 is Cp.30). The entry in force, with its profile and page, is [`targets/genova1580`](../NOTES.md). The profile of this folder as it stood is kept as `profile_before_merge.json`. The notes below are the record of the work here.
+
 Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 23 Dec 2026. Images 3-6 (78 cipher lines) were transcribed on 23 Dec 2026 (`dudout/images_3_6/`); the whole cipher is read in part (650 of 703 words, 92.5 %: 640 by the frozen key alone, the rest with two sign rules tested on another letter, 27 Dec 2026). Two letters of August 1581 with the same table, EST,LEG,1414,101, are read (906 of 947 words, 95.7 %; Carlos Ortega, issue #5492, 30 Dec 2026; `sfondrato1581/`). Three letters of Juan Andrea Doria of September 1577, EST,LEG,1410,137-139, are read (713 of 722 words, 98.8 %; Brice Dudout, PR #5544, 31 Dec 2026; `doria1577/`). All these texts together: 2,269 of 2,372 words (95.7 %). The state stays read in part, because 1410,115 is under 95 %.
 
 ## Document
@@ -16,7 +18,7 @@ Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 
 
 ## System and key
 
-The 1577 Genoa embassy syllabary that Brice Dudout rebuilt for `targets/perez1578/` (K_P2, from cipher/"descifrada"
+The 1577 Genoa embassy syllabary that Brice Dudout rebuilt for `targets/genova1580/perez1578/` (K_P2, from cipher/"descifrada"
 pairs of AGS Estado 1410 and validated by him on the fresh pair 1410,65-66): a numeral is a consonant (6 d, 7 c, 8 b,
 11 g, 12 h, 15 l, 16 m, 17 n, 20 p, 21 qu, 22 r, 23 s, 24 t, 25 v, 28 y, 29 z, 33 fr, 35 pr...), a mark after it is the
 vowel (cross a, dot e, 6-loop i, hook o, stroke u), the bare numerals 10, 4, 2, 18, 1 are the vowels a, e, i, o, u,
@@ -93,7 +95,7 @@ on 23 Dec 2026, see the end of this page). An independent blind review (13 Nov 2
 ## Prior art (checked 12 Nov 2026)
 
 - Dan's repo (local origin/main 65445e3f8; live head 7dcbe3f68, 12 Nov 2026 17:56 UTC, checked by GitHub API and code search): no target folder for this letter; 1410 is cited only as the key
-  source in `targets/perez1578/`. No open PR or issue on Genoa, Mendoza, Idiáquez, Padilla, Binasco or leg. 1410/1414.
+  source in `targets/genova1580/perez1578/`. No open PR or issue on Genoa, Mendoza, Idiáquez, Padilla, Binasco or leg. 1410/1414.
 - Two web searches (Idiáquez, Mendoza, Génova 1577, carta cifrada, embajador francés, nobles nuevos/viejos): no edition
   or decipherment of this letter found; only catalogue records and general work on the Genoese nobility after the
   1576-1577 settlement. CODOIN and the Genoa volumes in Memorie digitali liguri were not searched in full.
@@ -105,7 +107,7 @@ on 23 Dec 2026, see the end of this page). An independent blind review (13 Nov 2
 An independent AI language-model agent, which did not make the solution, checked the folder. It read 4 lines of
 image 2 (img2 L11, L14, L18, L20; 68 signs) by shape from 3x-6x crops before opening the transcription: 64 of the 68
 signs agree with the transcription, and none of the 4 differences changes a word. It reran `check_marks.py`,
-`decrypt.py` and `heldout.py`, compared the frozen key line by line with `targets/perez1578/key.tsv` (no value learnt
+`decrypt.py` and `heldout.py`, compared the frozen key line by line with `targets/genova1580/perez1578/key.tsv` (no value learnt
 from this letter), and reran Dan's `docs/_check_reading.py` (clean share 0.727). Verdict: read in part, grade B.
 Changes made after it: the 11/14 shape above (two repairs became verbatim readings), and the English of the first
 sentence made to follow the reading's punctuation.
@@ -127,7 +129,7 @@ Why here (one key, one entry): `donjuan/key_frozen.json` is the Genoa table of t
 conventions and more code words. Of the 31 syllabary signs it shares with `key_frozen.tsv`, 30 have the same value
 (8 = b as in the Genoa table, not g as in Pérez's hand); the one that differs, 26 (v, from 1410,77), turned out to be
 *fi* in 1410,135 as in the Genoa table. Same legajo, same year, same correspondents in the other direction.
-`targets/perez1578` holds Antonio Pérez's variant of the table (5 of 69 shared values differ) and stays the published
+`targets/genova1580/perez1578` holds Antonio Pérez's variant of the table (5 of 69 shared values differ) and stays the published
 page for his letter. Precedent: claiborne1806 folded into morris1813 (14 Nov 2026).
 
 Key check on 1410,135 against 1410,110 (the contributor's one measurement, `donjuan/scripts/heldout.py`): 80.2% of
@@ -225,10 +227,10 @@ contributors only (PARES answered 429 to the checking sessions).
 
 - [x] siblings: the other items of catalogue 754 listed; 1414,4 (1581) opened, a later table on which K_P2 does not
   apply as it stands; images 7-8 of 1410,115 (address leaf, docket) opened; the 1410 cipher/decipherment pairs are the
-  key's source (targets/perez1578).
+  key's source (targets/genova1580/perez1578).
 - [x] clear-pages: the clear passages of images 1 and 6 read; no decipherment on any image of 1410,115 and none noted
   on PARES.
-- [x] known-keys: K_P2 (targets/perez1578), the known key of the 1577 Genoa embassy, applied frozen; no other key of
+- [x] known-keys: K_P2 (targets/genova1580/perez1578), the known key of the 1577 Genoa embassy, applied frozen; no other key of
   this series is in the repository; DECODE was not searched for another Genoa table.
 - [x] print: two web searches (12 Nov 2026), no edition found; CODOIN and Memorie digitali liguri not searched in full.
   For the letters of Doria: Vargas-Hidalgo (2002) not seen; one web search (31 Dec 2026) found no print of them.
@@ -258,14 +260,14 @@ Work by AI language-model agents for WAINUT (credit lccompany), from the images.
 
 - Reproduced exactly: `decrypt.py` (own decoder from `key_frozen.tsv` gives the same text; the file has CRLF line ends), `check_marks.py` (187 words, 173
   verbatim = 92.5%), `heldout.py` (0.970 characters, 0.910 of 122 words; 200 controls at most 0.922 and 0.746), `docs/_check_reading.py` (0.727, 16 of 22
-  sentences), `docs/_check_profile.py` (valid). `key_frozen.sha256` matches. The frozen key agrees with `targets/perez1578/key.tsv` (K_P2) except the changes
+  sentences), `docs/_check_profile.py` (valid). `key_frozen.sha256` matches. The frozen key agrees with `targets/genova1580/perez1578/key.tsv` (K_P2) except the changes
   the notes name (8 = b, 13 j, 26 fi); perez1578's NOTES confirm 8 = b in the Genoa table.
 - The held-out score compares the decryption with the contributor's own reading, so it is not independent of the key; the evidence that counts is that
   the mechanical decryption of 26 lines is fluent Spanish with a key made on other letters.
 - Figure: 92.5% verbatim of the transcribed part (the 4 code-group occurrences, 3 distinct groups, are counted verbatim by the contributor; without
   them 169 of 183). Of the whole cipher about 26 of 130 lines are transcribed (fraction 0.19). No page until images 3-6 are read.
 - Images not compared: PARES returned 429 to the checking session. The reviewer's 64 of 68 signs is the contributor's.
-- One key, one entry: K_P2 is `targets/perez1578`'s key; this is a different document, cross-referenced, no second key page.
+- One key, one entry: K_P2 is `targets/genova1580/perez1578`'s key; this is a different document, cross-referenced, no second key page.
 
 ## 14 Nov 2026 full-texts audit
 

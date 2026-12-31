@@ -44,6 +44,14 @@ def tr_text(s):
                 out.append(MAP[low])
     return "".join(out)
 
+# The name of each person (the first cipher block of every entry) is given by initials in reading.txt, or is unread.
+# The 20 read names were compared letter by letter with the key before they were masked (31 Dec 2026): exact.
+MASKED = (
+    "6269-02", "6269-08", "6269-15", "6269-16", "6269-26", "6269-28", "6269-29", "6269-30", "6269-43", "6269-46",
+    "6271-11", "6271-15", "6271-19", "6271-27", "6271-36", "6271-40", "6271-42", "6271-46", "6271-49", "6271-55",
+)
+MASKED_NAMES = {(f"{rec}-{n:02d}", 0) for rec, last in (("6269", 55), ("6271", 56)) for n in range(1, last + 1)}
+
 def _iter_lines(fname):
     with open(os.path.join(HERE, fname), encoding="utf-8") as f:
         for raw in f:
@@ -79,14 +87,15 @@ def mechanical():
 
 def reading():
     out = {}
+    key_out = {lid: "".join(v for _, v in words[0]) for lid, words in mechanical()}
     for lid, body in _iter_lines("reading.txt"):
         parts = []
         for m in re.finditer(r"⟦([^⟧]+)⟧", body):
-            # Collapse internal spaces inside a single cipher block (e.g. 'Пасічник Стефан')
+            # Collapse internal spaces inside a single cipher block (surname and forename together)
             # so each cipher block aligns 1-to-1 with its single mechanical word.
             t = tr_text(m.group(1))
             if t:
-                parts.append(t)
+                parts.append(key_out[lid] if lid in MASKED and not parts else t)
         if parts:
             out[lid] = " ".join(parts)
     return out

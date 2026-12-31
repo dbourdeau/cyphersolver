@@ -1,7 +1,7 @@
-"""Statistical null control for matsevko1948 (Catalogue #13074).
+"""Statistical null control for monomakh1948 (Catalogue #13074).
 
 Evaluates the period-6 Gronsfeld key [2, 5, 1, 5, 1, 2] over all 94 cipher letters
-of Mykhailo Matsevko's autobiography (acdvr-73-1-361) using a Ukrainian character
+of the autobiography of M. M., cover name Monomakh (acdvr-73-1-361) using a Ukrainian character
 bigram LM trained on disjoint Ukrainian text, against:
   1. 5,000 random period-6 digit keys (shifts 0..9)
   2. 5,000 random period-6 full-alphabet keys (shifts 0..31)
