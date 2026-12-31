@@ -1,0 +1,13 @@
+# Pedro de Mendoza to Philip II, Genoa, 12 November 1581 (AGS, EST,LEG,1414, no. 161): English translation
+
+{clear text}, read loosely or summarised. [word] = a hole in the Spanish, given here by the sense or the clerk's decipherment.
+
+Jean-Baptiste de Tassis wrote to me on the 26th of last month that Agostino Mortara, a citizen of this Republic, has offered him great things, and in particular to make his brother leave the service of Dom António and lend him no more money, and that he and his brother will serve the said Jean-Baptiste as spies, advising him of all that Dom António and the Count of Vimioso treat and negotiate; and so that he can do it with more [truth] he wishes me to obtain for him here a suspension of his lawsuits for that time.
+
+I answered that I would try to do so, and would help the said Agostino in good earnest in all that he may need, as long as he carries out what he says he wants to do; but that he should understand that he is a somewhat dangerous man, attached to France, very light and double, and in bad repute here. Not trusting the common opinion, I am assured of it by what Geronimo Assereto has now told me of his ways, a person without passion in this kind of [business] and very well intentioned to Your Majesty's service. So I have written to Jean-Baptiste de Tassis to go very warily in dealing with the said man, without pledging himself or placing in him any confidence that matters.
+
+In the first small council they will treat, among other things, of naming an ambassador to Rome on account of this wretched title, and of some differences that have arisen between the Signoria and the Archbishop, and other points of jurisdiction: matters to keep the said man busy there for a good many months. That no fixed term is [set] him gives the more suspicion of it, and of his being forgotten there. At the least it is an [occasion] of which those who want a change can very well make use. I have given notice of it to Abbot Briceño [and] to the Viceroy of Naples, so that they may help to have him [dispatched], and be on the watch in case they should treat of sending a nuncio here with the same dissimulation, which is the whole aim of those who are steering it this way. After all this Gian Andrea says that I should leave such precautions, that it gives him no concern, and so one can be easy.
+
+{In clear: this week the ceremony of the new Doge, and a sumptuary law on dress.}
+
+Baron Sfondrato writes to me that the Duke of Savoy has told him that the Most Christian King has declared the Duke of Mayenne Governor of Dauphiné, which will put us here in some concern, for the interest he has, for his own ends, in the affairs of this Republic.
