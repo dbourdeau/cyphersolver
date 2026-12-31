@@ -3,7 +3,8 @@
 Part of `targets/idiaquez1577` (same cipher, Cp.30). This folder is not a new key: it checks the published table on a pair and adds code words.
 
 Status: already read at the time (the decipherment is in the same legajo). Key state: known (Cp.30).
-The test fixed in advance was **missed**: agreement 0.834, for a threshold of 0.85 (best of 200 shuffled tables: 0.303).
+Both tests fixed in advance were **missed**: on the last 12 lines of this letter, agreement 0.834 for a threshold of 0.85 (best of 200 shuffled tables: 0.303);
+on a second letter, of 5 August 1581, 0.749 (0.315).
 
 ## The documents
 
@@ -14,6 +15,9 @@ Archivo General de Simancas, Estado, legajo 1415:
 | 43 | the letter: two lines in clear, then 38 lines of cipher (763 signs); on the back, a note that it was deciphered. One of the 30 letters of catalogue 745 | [6688267](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6688267) |
 | 38 | "Descifrada de copia de carta de Juan Andrea Doria al Comendador mayor de Castilla, a primero de Agosto 1581" | [3644268](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3644268), item "38-39" |
 | 39 | a second exemplar of the cipher, in the same PARES item | same |
+
+| 44 | the second letter: Doria to Philip II, Torriglia, 5 August 1581, duplicate; clear lines, then cipher. Used here: the first 40 cipher lines (876 signs) | [6688306](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6688306) |
+| 41 | its decipherment of the time; used here: pages 1-5 (no. 42, in the same item, is another exemplar of the cipher and was not used) | [3644279](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3644279) |
 
 Seen: the 4 images of no. 43 and 7 of the 8 images of nos. 38-39. The missing one is the sixth, the second page of no. 39. No image is republished here.
 Origen de los datos: Ministerio de Cultura.
@@ -28,8 +32,8 @@ The King wants the Turk to believe that the truce made by Juan Marliani in Const
 
 The cipher is Philip II's Cp.30, known from J. P. Devos and S. Tomokiyo (Cryptiana). In this repository: `perez1578`, `idiaquez1577` and `genova1580`
 (Brice Dudout), `idiaquez1577/sfondrato1581` and issue #5492 (Carlos Ortega, coforfe), `idiaquez1577/doria1577` (Brice Dudout, with WAINUT's work on 1410,115),
-`genova1580/mendoza1581` (Andrew Aymeloglu), `farnese1580`. We found no transcription or reading of nos. 38, 39 or 43 in the repository.
-We did not search printed editions for this letter.
+`genova1580/mendoza1581` (Andrew Aymeloglu), `farnese1580`. We found no transcription or reading of nos. 38, 39, 41, 42, 43 or 44 in the repository.
+We did not search printed editions for these letters.
 
 ## Method
 
@@ -53,6 +57,22 @@ have: mostly signs for whole words (*seguridad*, *Constantinopla*, *Genova*...),
 After the test, and only as a description: the **published** tables, unchanged, give 0.865 on all 38 lines (24 signs without value) and 0.851 on the 12
 lines (`compare.py`). Known limit of these figures: the decipherment leaves out a passage that is in the cipher (below).
 
+## The second letter
+
+`AMENDMENT-1.md`, hashed before any image of it was opened, fixed the use of a second pair: the table of the first letter, unchanged, on the first 40 cipher lines of no. 44.
+Copies as for the first letter: two blind copies (805 signs the same, 74 places to settle, doubts included), a blind arbiter, two copies of the decipherment. One run (`MEASURE2.txt`):
+
+| | |
+|---|---|
+| signs | 876, of which 795 with a value |
+| agreement in characters | **0.7486** (criterion: 0.85) |
+| best of 200 shuffled tables | 0.3148 (margin 0.434) |
+| strict / wide count | 0.7445 / 0.7522 |
+
+Missed again. The output is running Spanish that follows the decipherment, but 81 signs have no value, because 26 lines of one letter do not show them: `145*` *Vuestra Magestad* alone
+13 times, the base `29` (*z*) 8 times, and about thirty word signs. A table drawn from one short letter does not hold enough of this cipher. As a description, after the test, the **published** tables give 0.916 on the
+same lines, with 19 signs without value (`compare2.py`).
+
 ## Our table against the published ones
 
 `comparison.tsv`: 45 base signs (one of them the syllable group `{yim}`), 5 vowel marks, 7 marks above and 41 word signs from the training lines.
@@ -63,6 +83,11 @@ lines (`compare.py`). Known limit of these figures: the decipherment leaves out 
 - **Reserved lines, set down after the test** (`after_test.tsv`, one place each, not tested): `127*` turco, `85*` seguridad, `68_` reynos (published: `68*` reyno), `{ja}` Constantinopla, `{rol}` Génova.
 - **Different**: `{ja}`. The published value is *duque*, but `Ta` *duque* is also published, and capital J and T are close in these hands. Open.
 - **Open**: `1@`, once, where the decipherment has *ti* (*entienda*).
+
+**From the second letter**, set down after the second test, not tested (`after_test_44.tsv`, `comparison_44.tsv`): 21 of its word signs have the published value. `{jom}` merced (twice) is probably the `som` *merced* of `farnese1580`: j and long s are close. Not found published: `{pim}` muestra,
+`{rum}` necessario, `{lal}` fauor, and again `127*` turco and `{ja}` Constantinopla, which now stand in both letters. `{tim}` número, copied so in the first letter, was copied `{cim}` here: c and t are close.
+`45` *allá* and `46` *allí* return here, *allí* twice where the decipherment has it; at 44p1-L03 the sign is `45`, where the decipherment has *aquí*. Different from the published value: `{cul}`, here *empressa*
+(published: *ysla*), and `73*`, here *Berberia* (published: *Roma*); one place each, open. `24*` is open.
 
 Several of the added words fit the alphabetical order of the code (`{rol}` between *gente* and *genovés*, `{ja}` between *consideración* and *cosa*, `{zum}` *para que* next to
 `{zom}` *para*). We looked at the order after finding the words: support, not proof. Most of these values rest on one place.
@@ -82,13 +107,15 @@ Several of the added words fit the alphabetical order of the code (`{rol}` betwe
 - Item `8. 15e:` is entered as *be-llo*; the decipherment has *saberlo* (in the same way *emplea-llas*, *emplearlas*).
 - In this hand 6 and b have one shape. `6` is written everywhere.
 - The arbiter checked the difference between `+` and `|` only at the listed places.
-- `AMENDMENT-1.md` fixes the use of a second pair, EST,LEG,1415,44 with 41-42 (5 August 1581), before any image of it was opened. That pair has not been used or opened here;
-  the frozen table waits for it.
+- Second letter: the copyists were told at the start how to write 6/b and `+`/`|`, which the first two had not been. The agent who ran the test had seen the three cipher pages, for their layout, before the copies.
+  The end of the reference was chosen by best agreement, in the same way for the table and for each control, as the amendment says.
+- The two copies of each decipherment differ at 23 places (first letter) and 12 (second), mostly in how an abbreviation or an accent is written. Real doubts: *certa/cerca*, *Emperatriz/Imperatriz*, *V.S.I./V.S.*, *Borja/Borsa*, *empleadas/empleada*.
 
 ## Files
 
 `transcription.txt` (no. 43, settled), `doubts.tsv`, `copies/` (blind copies, arbiter), `SIGNES.md` (notation), `reference.txt` (decipherment, abbreviations written out),
 `pairs_train.txt`, `build_table.py`, `key_whole.tsv`, `key_parts.tsv`, `keylib.py`, `measure.py`, `MEASURE.txt`, `compare.py`, `comparison.tsv`, `after_test.tsv`.
-`python build_table.py` rebuilds the table (it rewrites the two key files with the same content); `python compare.py ../.. .` repeats the comparison; `measure.py` stops if `MEASURE.txt` exists.
+Second letter: `transcription_44.txt`, `doubts_44.tsv`, `reference_41.txt`, `measure2.py`, `MEASURE2.txt`, `compare2.py`, `comparison_44.tsv`, `after_test_44.tsv`.
+`python build_table.py` rebuilds the table (it rewrites the two key files with the same content); `python compare.py ../.. .` repeats the comparison; `measure.py` and `measure2.py` stop if their result file exists.
 
 Prepared with Claude agents, for Brice Dudout.
