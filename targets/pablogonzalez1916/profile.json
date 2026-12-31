@@ -103,10 +103,11 @@
   "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
   "models": [
    "OpenAI Codex (sign transcription, key fitting, readings and translations)",
-   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)",
+   "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -139,7 +140,8 @@
    "result": "worked"
   },
   {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 152 tokens, 53 types, es-modern order 4: reading -2.776 per letter; random keys -5.963 (z 6.7); key annealed onto shuffled ciphertext best -2.538 (mean -2.61, z -2.6); annealer on the real text -2.582. Verdict: underdetermined.", "result": "partial"},
-  {"date": "2026-12-11", "kind": "verification", "technique": ["contextual inference"], "what": "Write-up pass: compared the readings of 5755/5757 with the independent decode of 5762 in millan1916 (table ZFLH): Obregon's wire of 8 May reports Gonzalez's complaint that Topilejo and other places are still ungarrisoned and asks for them to be garrisoned against an enemy attack on the rear; 5755 says the same in table JKGM (Topilejo, enemigo, retaguardia). Agreement of content only, not a statistical test; both readings are by the same team. Also read the UNM rights record (CC BY-NC-ND 4.0) and published no crop; built the decipher-reveal from the whole cipher run of 5757 (69 signs).", "result": "partial"}
+  {"date": "2026-12-11", "kind": "verification", "technique": ["contextual inference"], "what": "Write-up pass: compared the readings of 5755/5757 with the independent decode of 5762 in millan1916 (table ZFLH): Obregon's wire of 8 May reports Gonzalez's complaint that Topilejo and other places are still ungarrisoned and asks for them to be garrisoned against an enemy attack on the rear; 5755 says the same in table JKGM (Topilejo, enemigo, retaguardia). Agreement of content only, not a statistical test; both readings are by the same team. Also read the UNM rights record (CC BY-NC-ND 4.0) and published no crop; built the decipher-reveal from the whole cipher run of 5757 (69 signs).", "result": "partial"},
+  {"date": "2026-12-31", "kind": "verification", "technique": ["manual reconstruction", "statistical test"], "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) from UNM FAPECFT item 504 PDF (SHA-256 3add9dac...a5831, pp. 33-34 and p. 54 at 300 DPI + 5x color/contrast zooms): 5755 matched 83/83 (100.0%) verbatim, remaining holes confirmed as typed slips on the scan. 5757 matched 65/69 (94.2%), uncovering 4 real transcription errors in both telegrams/5757/transcription.txt and frozen/transcriptions/5757.txt: tok #19 24 (g, exact Gral.) not 21 (d); tok #53 54 (h, exact cartuchos) not 34 (r); tok #58 77 (e) not 22 (e); tok #67 30 (n) not 60 (n). Once corrected, 5757 rises 8/12 -> 10/12 exact words and folder 16/24 -> 18/24 (147/152 exact units). Verified JKGM 100/100 formula, frozen LF SHA-256s (5/5), docs/_replay.py --check, and docs/_validate.py (underdetermined: reading -2.776, random z=6.7, shuffled refit z=-2.6). Existing contributor/frozen files left untouched pending follow-up correction PR.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 152, "types": 53, "tokens_per_type": 2.87, "score": -2.776, "nulls": {"random keys": {"n": 200, "mean": -5.963, "sd": 0.476, "max": -4.64, "z": 6.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.61, "sd": 0.063, "max": -2.538, "z": -2.6, "p": 1.0}}, "power": -2.582, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.776; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.582"}, 
   "class": "read in part",
@@ -155,7 +157,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "16 of 24 cipher words read, 8 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
-  "verification": ["key confirms", "matched control"],
+  "verification": ["key confirms", "matched control", "independent verification"],
   "key_evidence": "Fitted to 5755 and held out on 5757 (69 signs, 0 of 199 shuffles). The margin over the next row starts on the reserve is small (0.6 nats), so nearby settings are not excluded by the reserve alone; the reading of both telegrams in the table is the evidence. A blind second transcription of 5755 f.33 matched all 83 signs. 00 has no value.",
   "provenance": "contributed",
   "credits": [
@@ -164,6 +166,12 @@
     "role": "solution",
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-31",
+    "note": "independent blind verification of 5755 (PDF pp. 33-34: 83/83 exact) and 5757 (PDF p. 54: 65/69 exact, finding 4 misread digits: #19 24 not 21 -> Gral., #53 54 not 34 -> cartuchos, #58 77 not 22, #67 30 not 60); docs/_replay.py and docs/_validate.py rerun; existing files left untouched pending follow-up correction PR (with Gemini in Antigravity)"
    }
   ],
   "texts": [

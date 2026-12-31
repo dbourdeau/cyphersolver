@@ -75,3 +75,23 @@ Readings, translations and transcriptions by Craig Vander Galien, made with AI t
 - Images: the University of New Mexico rights record (item 504) gives the scans as CC BY-NC-ND 4.0, rights held by FAPECFT. That licence does not allow adapted copies, so the page publishes no crop and links the scans (decision of the write-up, 11 Dec 2026; the coordinator may decide otherwise).
 - Cross-check with a second table: Obregón's wire to Millán of 8 May (5762, in millan1916, table ZFLH) reports González's complaint that Topilejo and other places are still ungarrisoned and asks for them to be garrisoned against an enemy attack on the rear. 5755 (table JKGM) says the same: Topilejo, enemigo, retaguardia. This is agreement of content only, not a statistical test, and both readings are by the same team. It does not change the reading verdict (not established) or the label (read in part).
 - The decipher-reveal shows the whole cipher run of 5757 (69 signs).
+
+## Independent verification (31 December 2026)
+
+Performed a true-blind independent verification (kubafracek, with Google Gemini in Antigravity) against the UNM Digital Repository PDF for FAPECFT item 504 (`11,062,385` bytes, 55 pages, SHA-256 `3add9dac8f644bf8be4166a3cced6cfacf3bf57f76e5433ffc0b1f04036a5831`), rendering PDF pp. 33–34 (`5755`) and p. 54 (`5757`) at 300 DPI with contrast-enhanced strips and 4x–5x color/grayscale zooms.
+
+- **Blind transcription freeze & collation:** Transcribed all 83 tokens of `5755` and all 69 tokens of `5757` before opening any transcription, key, or reading file (`blind_transcription.txt` SHA-256 `d50ac2e96e2fa264092dd1f517797e0cb9de3a486c09b5aed948fdbc1b379ab7`).
+  - **`5755` (fols. 33–34):** **83/83 exact matches (100.0%)** against `telegrams/5755/transcription.txt`. Overlap on fol. 34 top (`18.45.96.64.60 …` across the masthead and `SUPLICANDOLE A VD. …`) confirmed as non-additional continuation overlap. Remaining holes confirmed as genuinely typed slips on the scan (`28` = `k` in `tokilejo`, `71` = `y` in `guarnecidy`, `73` = `a` in `atacdrnos`); `hombr` is simply followed by `ES` in clear at the start of the next line. Also noted cleartext typos `REITARAME` (for `REITERARME`, p. 33), `AYER.,,`, faint `Q` in `DE [Q]UE` (p. 33), and missing `Q` in `[Q]UE` (p. 34).
+  - **`5757` (fol. 54):** **65/69 exact matches (94.2%)** — **4 real transcription errors found** on 5x color and contrast-enhanced zooms in both `telegrams/5757/transcription.txt` and `frozen/transcriptions/5757.txt` (existing contributor/frozen files left untouched here, flagged for a follow-up correction PR):
+    1. **Token #19 (row 2):** scan clearly prints **`24`** (`JKGM/24 = g`), not `21` (`d`). Resolves hole `[dral|Gral.]` to exact **`Gral.`**
+    2. **Token #53 (row 4):** scan clearly prints **`54`** (`JKGM/54 = h`), not `34` (`r`). Resolves hole `[cartucros|cartuchos]` to exact **`cartuchos`**
+    3. **Token #58 (row 4):** scan clearly prints **`77`** (`JKGM/77 = e`), not `22` (`e`). Homophone; plaintext letter unchanged (`e`).
+    4. **Token #67 (row 4):** scan clearly prints **`30`** (`JKGM/30 = n`), not `60` (`n`). Homophone; plaintext letter unchanged (`n`).
+    - Remaining two holes confirmed as genuinely typed on the scan: `30.30` (`nn` in `cinnuenta`) and `01` (`j` in `jil`). Also noted cleartext `ORDENARX` and `CONTODO`.
+    - **Impact once corrected:** `5757` rises from `8/12` (`66.7%`) to **`10/12` (`83.3%`)** exact words; combined `pablogonzalez1916` rises from `16/24` (`66.7%`) to **`18/24` (`75.0%`)** exact words (`145/152` → **`147/152`**, `96.7%` exact units).
+- **Key, frozen hashes, replay & statistical validation (`python -B`):**
+  - `key.tsv` matches the pure 4-row wraparound `JKGM` table (`01–99`, `00=?`: **100/100** signs).
+  - `frozen/SHA256SUMS`: all 5/5 files match LF-normalized SHA-256 digests.
+  - `docs/_replay.py pablogonzalez1916 --check` (on untouched files): `16/24` words (`66.7%`), `145/152` units (`95.4%`), `8` marked words, `0` unmarked, `0` dropped, `0` unread (`reproduces (every difference marked)`).
+  - `docs/_validate.py pablogonzalez1916` (on untouched files) reproduced **`verdict: underdetermined`** verbatim: `152` read tokens (`53` types, `2.87` tokens/type, `149` letters, model `es-modern`), reading `-2.776` (polyphony `0.0`), random keys `-5.963` (`sd 0.476`, `max -4.640`, `z 6.7`, `p 0.005`, `n=200`), shuffled refit `-2.610` (`sd 0.063`, `max -2.538`, `z -2.6`, `p 1.0`, `n=6`), annealer power `-2.582`.
+  - `verify_controls_1861.py` was not re-run here (requires external Project Gutenberg texts).
