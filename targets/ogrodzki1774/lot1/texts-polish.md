@@ -1,6 +1,6 @@
 # Ogrodzki do Psarskiego, trzy listy z Warszawy, jesień 1774
 
-Trzy listy Jacka Ogrodzkiego, szefa gabinetu królewskiego, do Psarskiego, który jechał przez Akwizgran i Spa do Paryża, są przeczytane w całości: 8 października, 5 listopada i 23 listopada 1774. Miejsca niepewne i poprawione grupy są wypisane na końcu.
+Trzy listy Jacka Ogrodzkiego, szefa gabinetu królewskiego, do Psarskiego, który jechał przez Akwizgran i Spa do Paryża, są odczytane zdaniami: 8 października, 5 listopada i 23 listopada 1774. Sam klucz daje 1022 z 1139 słów szyfru; pozostałe mają poprawioną, dodaną albo niepewną literę. Miejsca niepewne i poprawione grupy są wypisane na końcu.
 
 AGAD, Zbiór Popielów 84, skany 584–590 (f. 579–584). Odczyt wykonało AI (Claude). Cyfry przepisano dwa razy, za drugim razem na ślepo, ale drugi czytelnik to też AI. Nie sprawdził tego jeszcze żaden człowiek.
 

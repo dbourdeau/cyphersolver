@@ -1,6 +1,6 @@
 # ridolfi1508: Giovanni Ridolfi to Piero Soderini, Blois, 20 January 1508 (catalogue lead 11291)
 
-Status: **in progress.** Key identified; pre-registered re-test on the glossed sister letter (22 Dec 2026): 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping (post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306). The target letter cc. 3r-4r is decoded, not read. BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820). Images: [BNCF Teca](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827) (public, no login; no image is reproduced here).
+Status: **in progress.** Key identified; pre-registered re-test on the glossed sister letter (22 Dec 2026): 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping (post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306). The target letter cc. 3r-4r is read since 30 Dec 2026: 730 of 743 cipher words (twocool, PR #3371, `twocool/`); the sections below on the earlier passes are kept as they were. BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820). Images: [BNCF Teca](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827) (public, no login; no image is reproduced here).
 
 Contributed by Brice Dudout. The key work, test, decode and 3r lines 1-9 were made by an AI agent (Claude Opus 5.5, Anthropic) on 19 December 2026; the transcription of 3r line 10 to 4r was made the same day by Claude Fable 5.2 (Anthropic, via API). Brice Dudout answered one review plate of 18 doubtful signs (two controls, both right). No person has compared the decode with the manuscript.
 
@@ -47,10 +47,18 @@ Two pull requests by KubaFracek (#2986 since merged), both of 21 December 2026, 
 
 Labels that only look contradictory (same letters used for different shapes): B, H, O and cc in #2986, q0 in #2990.
 
+## The reading of cc. 3r-4r (twocool, PR #3371) and the check with the other transcription
+`twocool/` has a new transcription of the 49 cipher lines (1,859 signs), the key with values added from the VI/82 sheets, the unedited decryption, the reading and an English
+translation. Count of the review: 730 of 743 cipher words by the key alone (98.3 %). The 13 others are the ten marked in the reading and three words where a doubled l is
+written once (`de l la`, `de l le`). The transcription is not blind.
+
+Mikael Hammarlind's transcription (`transcription2026/`, frozen before he saw a decode; second pass rebuilt in `pass2_rebuilt/`, #5556) was decoded with the same key by script in the
+review. It does not build sentences by itself, but 43 of its 49 lines are nearest to their own line of twocool's text, in the right order. This supports that the text is the one on the leaf; it
+does not check each sign.
+
 ## Remaining gaps
-- Re-transcribe cc. 3r-4r with the sign distinctions of `h3/key/KEY_UNIFIED.tsv` (the two existing passes use the merged labels) and read it - blocker: workable
-- 3r line 10 to 4r: a single machine transcription pass (about one sign in five may differ); signs told apart only by a small circle, dot or bar at the public resolution (821-865 px): n/pi, q/q0/9, 3/30/Ʒ/barred Ʒ, d/a0, C/G, g/q, the crossed strokes, th/con - blocker: illegible; a second, blind pass would help but the images stay at 821-865 px
-- Shapes with no label yet (y + raised 9 about 12 cases, y + circle, g + circle, a bar with two circles at 4r l5, l9 and 3v C02) and the value of 9 with a raised circle (3r l2), which is not in VI/82 - blocker: open-codes; no gloss or printed text for cc. 3r-4r
+- Code numbers [92] (twice) and [2] - blocker: no-key-material; 92 is not in the name list of VI/82 c. 3r as read by twocool
+- Comparison with the manuscript by a person; blotted and struck signs - blocker: needs-physical-access; the public images are about 830 px wide
 
 ## Escalation
 - [x] siblings: the sister letter cc. 1r-2r (Ridolfi to Soderini, 25 Nov 1507) in the same file carries a contemporary interlinear decipherment and gave the key; the sibling key `targets/machiavelli1510v134` applied

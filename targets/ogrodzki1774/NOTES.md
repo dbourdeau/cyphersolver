@@ -134,12 +134,12 @@ R4 pages 4 + 8 + 17 + 5 = 34; held-out 18 + 9 = 27.
 - No person has checked a passage against the images. Blocker: needs a person.
 - s584 (R4 61.9 %, later passes 94.89 % and 95.74 %; see the two sections at the end), s582L and the held-out s587L below the 65 % line in the R4 and R2 judging; the judge's NOT lists point to transcription and dash-rule
   questions. Blocker: none (re-look the images; any change is post-judge and must be labelled so).
-- No reading that builds sentences, so no read share (fraction_read "unknown"). Blocker: none (word division and a reading
-  of the passing pages, then a word count by the README read bar and a reading review).
+- The three letters are read in sentences (`lot1/`, 31 Dec 2026): 1,022 of 1,139 cipher words. The other 117 words have a corrected, supplied or
+  dropped letter, or a doubtful group; the corrected groups and doubtful places are listed in `lot1/NOTES.md` and `lot1/texts-polish.md`. Blocker: workable
+  (mark them in the running text and look at them on the image).
 - 688 and the 18 key rows still doubtful after comparison with the copy. Blocker: image quality; no second copy found.
 - No contemporary decipherment or clear copy found (ADJACENT_SEARCH.md). Blocker: none in AGAD inventory; Psarski family
   papers outside AGAD not searched.
-- s582 date. Blocker: none (clear passages).
 - Transcription doubts: 34 `?` groups on the R4 pages and 27 on the held-out pages are not settled on the image, and every
   transcription was made with the key known (see Transcription doubts). Blocker: none (a key-naive second transcriber).
 - Not in the 27 Nov 2026 `tools/holdout` format (Forking paths 8). Blocker: none (next test).
@@ -301,3 +301,20 @@ one-figure slip for 630c, {należy}. Page B now has **132 of 143 sure (0.923)**,
 (1019 79 109). Still under 95 % sure, so read in part. The contributor counts 145 words by adding "Hrabia de Vergennes" after the
 clear-coded "Hrabi de"; here the name is counted once. Key v5 unchanged.
 Brice Dudout's READING_s584_dudout.md and his transcription tx_s584_dudout.txt (dudout/) were left for him to update with these three groups. Nothing in his dudout/ folder was changed; the 132 of 143 count above is the 18 Dec review's recount of his count text with the three groups applied (Hrabi de counted once), and his count files will match it once he updates them.
+
+## The three letters read in sentences (31 Dec 2026, PR #5568, Krzysztof Atlasiewicz)
+`lot1/` has new transcriptions of all cipher pages (3,050 groups), the unedited decryptions with key v5, a continuous Polish reading with the
+clear text and an English translation. The undated page 585 (= 582) continues scan 584: the last cipher line of 584 ends "aby mu pokazał" and 585 begins
+"drogę". So it belongs to letter No 1 of 8 October 1774.
+
+| Letter | Cipher words | By the key alone | Holes | Share | State |
+|---|---:|---:|---:|---:|---|
+| No 1, 8 October 1774 | 457 | 416 | 41 | 91.0 % | read in part |
+| No 2, 5 November 1774 | 414 | 377 | 37 | 91.1 % | read in part |
+| No 3, 23 November 1774 | 268 | 229 | 39 | 85.4 % | read in part |
+| **All** | **1,139** | **1,022** | **117** | **89.7 %** | |
+
+Counted in the review: each cipher word of the reading against the unedited decryption, letter by letter; accents, y/i/j and u/v/w are not counted as
+differences. The 28 groups read otherwise than written are holes. The review looked at 586R lines 8-9 and 585R lines 11-13 on the scan: all 106 groups
+agree with the transcription, and 183 (for 153), 345 (for 341) and 451 (for 401) are written so. The other corrected groups were not looked at. The
+letter of the King to Monet (Mottaz 1897) and the treaty texts were not checked in the review.

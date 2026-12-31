@@ -66,7 +66,9 @@ Philip II's cipher Cp.30, after Devos and Tomokiyo. `key.tsv` is `targets/genova
 
 **For genova1580:** `88*` stands there too, at p2_05, "queda aduertida de mi esta [88*]", and is the open code of that letter. *Señoría* fits it. That folder is not changed here.
 
-**Open points.** `143*`, once, in no. 161: the clerk has *verdad*; the alphabetical order points to *voluntad* (137 is *virrey*, and in `farnese1580` *verdad* is 133). `xol` in the plural, in no. 67, where the other copy spells *hijos*: the order and no. 161 give *hermano*, so this copy probably has the wrong code.
+**The same cipher as the Genoa 1577 table.** The table of targets/idiaquez1577, as completed in PR #5544, is Cp.30 too: all 57 consonant and vowel signs that both key files hold have the same value, 28 code words are in both, and none differs (review of PR #5570).
+
+**Open points.** `143*`, once, in no. 161: the clerk has *verdad*; the alphabetical order points to *voluntad* (137 is *virrey*, and in `farnese1580` and `idiaquez1577` *verdad* is 133). `xol` in the plural, in no. 67, where the other copy spells *hijos*: the order and no. 161 give *hermano*, so this copy probably has the wrong code.
 
 ## Transcription
 
@@ -98,7 +100,7 @@ The hashes were made locally, with no outside time stamp. Gemini 4 Neon reviewed
 
 `python decode.py count` checks that `words_NNN.txt` is exactly the output of the key, that `reading_NNN.md` has the same words, and prints the counts. A word is read only when the key gives every letter of it from the frozen signs. The codes for *Vuestra Magestad* and *su Santidad* count as two words each. Clear text is not counted.
 
-210 words are holes. 54 of them read with the sign of another blind reader; they still count as holes. Seven are codes that were understood only from a clerk's decipherment; they count as holes too.
+210 words are holes. 54 of them read with the sign of another blind reader; they still count as holes. Seven are codes that were understood only from a clerk's decipherment; they count as holes too. `hum` *más* is a hole in no. 67, where the clerk gave it, and is counted as read once in no. 242; coforfe had the same value from other letters (issue #5492).
 
 157 of the words counted as read hold a sign on which the readers differ. The merge rule settled these signs without the text. If they are all taken as doubtful, 7,163 of 7,530 words are left (95.1%).
 

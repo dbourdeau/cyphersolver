@@ -1,6 +1,6 @@
 # Lot 1: Ogrodzki to Psarski, three letters of 1774 (ZbPop 84, scans 584-590), continuous reading
 
-**Proposed state: read in part, letter by letter, for your count.** One AI reader made the transcriptions, the readings and the translation. The first transcription was made with the key and the sense in view. A second, blind one was made by two separate AI readers. No person has checked anything.
+**State: read in part, letter by letter: 1,022 of 1,139 cipher words by the key alone (No 1 416 of 457, No 2 377 of 414, No 3 229 of 268; counted in the review of PR #5568).** One AI reader made the transcriptions, the readings and the translation. The first transcription was made with the key and the sense in view. A second, blind one was made by two separate AI readers. No person has checked anything.
 
 * Contributed by Krzysztof Atlasiewicz, with Claude (Anthropic). CC BY 4.0 for our files. Images are linked (`scan-links.tsv`), not included.
 * The key is not ours: `../key/key_spa_v5.tsv`, unchanged (matched by Malcolm McBratney, PR #1227; identified independently by Brice Dudout; first pointer by Andrew Aymeloglu, #1098). Scan 584 was already read in sentences by Brice Dudout, with three groups corrected by Vincent Johansson (#2635).
