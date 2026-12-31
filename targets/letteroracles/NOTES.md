@@ -55,6 +55,15 @@ In 2631b the starting cell is not chosen by finger: the letters of the question 
 
 Arabe 2710 f. 8r (Shumus al-anwar, 1164 H / 1750, btv1b110026019 view 9) and Arabe 5440 f. 7r (Segou, btv1b90655786 view 10): an 8 x 8 square that hides fifteen kinds of incense, names running in from both edges (`transcription_2710.txt`, `reading_2710.txt`, `transcription_5440.txt`). Not a letter table to count through, and not counted above. The solution is in print: Ibn al-Hajj al-Tilimsani, archive.org 20220918_20220918_1405 p. 9; read here first, list found afterwards. The two copies differ in 4 of 64 cells. Both copies say that whoever draws the names out "has reached the red sulphur (al-kibrit al-ahmar) in the secret of letters": a figure of speech for the rarest prize, not a book title.
 
+## Another related puzzle: two poets' tables in al-Jabarti's chronicle
+
+BnF Arabe 1863, ff. 176v-177r (btv1b11001028n view 180) and Arabe 1865, ff. 281v-283r (btv1b110025209 views 287-288): two copies of Abd al-Rahman al-Jabarti, *Aja'ib al-athar*, year 1204 H (1789-90), in the obituary of the poet Qasim b. Ata Allah al-Misri. Found 30 Dec 2026 (the classifier scored 1863 at 24.1; 1865 came up in the run for large cells).
+- Two tables of 12 x 12. The rule stands between them: "The way to draw the verses out of this table, in the manner of casting lots (al-muqara'a), is to put a finger on one of its cells, count from it to the fifth and write the sixth, to the end; twenty-four letters come out, and together they make one of these verses." Six verses, meant to fill 24 cells each (lam-alif counts as one), written in clear beside each table; as read, verse a2 has 25 letters and a6 has 23. So the same device as the oracles, used to pay a compliment; it tells no fortune, and is not counted among the 38.
+- Table a is by Qasim, to an Abd al-Qadir (his name ends the poem). Verse a6 is one letter short, so the last cell is spare: empty in 1863; in 1865 the whole name is written in it.
+- Table b is by Abd Allah al-Idkawi, who saw the first and made his own. Al-Jabarti lists his death under 1184 H (1770-71; online text), so both tables were made before that.
+- `transcription_1863a/b.txt`, `transcription_1865a/b.txt`, `reading_1863a/b.txt`, `translation_1863a/b.txt`, `poets.py`. The two copies agree in 284 of 288 cells and have the same wrong letter in 33 cells by the script's alignment (34 counted by hand), mostly dots and look-alikes, so the slips were copied, not made twice. Whether one copy comes from the other is not settled. Table 1863b, verse 5 is in the margin; it stands in the text of 1865. Verse b3 has "fi" in the clear copies and "an" in the table; the reading follows the table. Verse b6: 1865 and the table have "udhdhalihi"; the clear text of 1863 has "ghazalihi". A separate agent copied the tables afresh and checked the claims on 30 Dec 2026; its corrections (one cell, the spare cell, the counts, two translations) are in.
+- In print? Three machine-readable texts of the printed chronicle (OpenITI: JK000394, Shamela0011998, Shia003630Vols) have the obituary but stop before the poems, the tables and the rule. The printed volumes themselves, S. Moreh's edition from the manuscripts and the translations were not seen, so the passage may well be in print there. One web search found nothing on the tables.
+
 ## What the tables show about copying
 
 - 2631b, row 18: cells 13 and 14 have changed places (kaf and sin). As written, line 3 ends همكتعجلا and line 4 همومسقللا; exchanged, they read مستعجلا and همومك قللا.
@@ -92,6 +101,11 @@ Arabe 2710 f. 8r (Shumus al-anwar, 1164 H / 1750, btv1b110026019 view 9) and Ara
 
 - dhal in 4941, rows 2 and 3 - read: dhal; checked: image, decode, transcription; first copied as nun (هنا, "here"); the blind second copy read dhal, which gives هذا, "this"
 
+- table a, row 9, cell 7 in 1865 - read: ha; checked: image, decode; 1863 has kha, which the verse needs (khayr)
+- table b, row 3, cell 4 in 1865 - read: ?; checked: image, decode; a blotted sign; 1863 has nun, the verse needs tha
+- table b, row 1, cell 8 in 1863 - read: zay; checked: image, decode, transcription; first copied as dhal, but the stroke matches the zay of cell 5; 1865 has dhal, which the verse needs
+- verse a2, word after "muqbilan" - read: sinwan?; checked: image, decode, transcription; both copies show an extra tooth (1865 looks like s-n-t-w-a), the table has only s, w, a; left marked as uncertain in the reading and the translation
+
 ## Remaining gaps
 
 - one word in 2562b, answer 1 - blocker: illegible; the first column is hidden in the fold
@@ -114,6 +128,7 @@ Arabe 2710 f. 8r (Shumus al-anwar, 1164 H / 1750, btv1b110026019 view 9) and Ara
 - 28 Dec 2026, a separate AI agent of the same model, second round: every cell of 5437, 5440, 6919, 3571 and both tables of 2562, five of the 24 tables of 5097 with all headings and all 120 answers and translations, and the rule of f. 13v. Eight cells and several readings changed, one wrong verse number (7:40, not 7:36) corrected; grades A, 2562b B. The two tables of 2732 were not in this round; their readings rest on the clear copy.
 - 30 Dec 2026, a separate AI agent of the same model, given only the image of 4941 and not told what the table was: all 50 cells copied afresh. It agreed on 45 and read dhal for nun in the other five, which was right; the same answers and the same two corrections by the scribe.
 - No person who reads Arabic has checked the reading.
+- 30 Dec 2026, the two poets' tables, checked by a separate AI agent (tables copied afresh, page section against scans and online texts): one cell, the spare cell, two counts and two translations corrected. The printed volumes and the web search were not rechecked.
 
 ## English demonstration
 
