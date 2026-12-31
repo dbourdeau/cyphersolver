@@ -1,0 +1,22 @@
+# Page and row in the Diccionario Cryptographico (Lisbon, 1890; Google Books zNuWr_gIfCoC) for the 15 code groups of PT/MPR/AAJA/CX257/0039 (record 132177).
+# Rule (August-September 1911 Interior Ministry key, recovered from 152 glossed entries in research/hunt_2026-12-22/mpr/keys.json):
+#   For d1 d2 d3 d4 d5: row = 10*d5 + d1; d4d3 = 10*d4 + d3;
+#   seq_page = 4*d4d3 + OFF[d2], where OFF = {1:-38, 3:-37, 7:-36, 9:-35, 2:69, 4:70, 6:71, 8:72};
+#   printed_page = seq_page if seq_page <= 214 else seq_page + 2 (two unnumbered divider leaves before places p. 217).
+# Status: "book-verified" = exact printed entry confirmed on the 1890 Google Books scan; "slip-probable" = literal entry does not fit context; single-digit correction noted, counted strictly as a hole.
+group	page	row	entry	status	note
+97829	76	99	Devo	book-verified	Also glossed "devo" in research/hunt_2026-12-22/mpr/keys.json
+53014	3	45	Accrescentar	book-verified	Single occurrence in 132177; exact printed entry
+32114	113	43	Guarda-mór	book-verified	Single occurrence in 132177; exact printed entry
+44111	114	14	ha (syllaba)	book-verified	Used as verb "ha" ("ha dias"); printed as syllable on p. 114 r. 14
+69824	77	46	Dia	book-verified	Also glossed "dia" in research/hunt_2026-12-22/mpr/keys.json; clear "s" follows ("dias")
+61415	18	56	Arbitrariedade	book-verified	Single occurrence in 132177; exact printed entry
+34623	174	33	Quarentena	book-verified	Single occurrence in 132177; exact printed entry
+38431	208	13	Vapor	book-verified	Single occurrence in 132177; exact printed entry
+18048	234	81	Santa Anna	book-verified	Single occurrence in 132177; SS Santa Anna (Fabre Line)
+08631	218	10	America	book-verified	Single occurrence in 132177; exact printed entry (place section)
+11723	70	31	des (syllaba)	book-verified	Also glossed "des-" in research/hunt_2026-12-22/mpr/keys.json; combines with 87030 = "desembarque"
+87030	84	08	Embarque	book-verified	Single occurrence in 132177; combines with 11723 ("des") = "desembarque"
+06223	159	30	Parte	book-verified	Single occurrence in 132177; exact printed entry
+96227	159	79	Passageiro	book-verified	Single occurrence in 132177; clear "s" follows ("passageiros")
+48734	222	44	Chemnitz	slip-probable	Literal entry "Chemnitz" is geographically wrong after "destinados"; d3 7->8 gives 48834 (p. 226 r. 44 = "Horta"); kept strictly open
