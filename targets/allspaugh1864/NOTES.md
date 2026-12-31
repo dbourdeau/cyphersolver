@@ -76,6 +76,16 @@ A weaker support: back page 48 has *I hadent any*, every letter given by the sig
 - **Volunteers of the University of Iowa** transcribed the clear text of the diary. Where the cipher stands they mark code or leave it out; none of their pages that we saw gives a reading. The words in clear quoted here from back page 13 are theirs.
 - A web search on 21 December 2026 found no decipherment. The library was not asked.
 
+## Second decipherment, and the purple strokes (31 December 2026)
+
+Contributed by zoomequipd, with AI agents; files and full account in [`zoomequipd/`](zoomequipd/README.md).
+
+- **The key was found again by another route.** A hidden Markov model learnt it from the ciphertext alone, with no crib, guessed word or word list, before this entry had been opened. All 22 letters that both keys give are the same. A key learnt blind on 48 other lines gives 71% of the letters in 17 lines it had not seen (`zoomequipd/check.py`).
+- **The purple strokes cover the text; they do not correct it.** Under a key learnt only on lines without added strokes, the first strokes fit better on 16 of 19 purple signs (about 9 expected if the added strokes were the message). With the purple read in, the lines hold no second message. The grey strokes point the same way but are less certain.
+- **The purple is probably his own.** Back pages 11 to 13 of the 1865 volume are in purple pencil and signed "H. A." on page 12, and the colour on back page 48 matches them. This is not proved.
+- **Ten further lines** are given there in part. 48 are held back, for the reasons this entry gives for its own 37.
+- *I hadent any* (back page 48): the blind key gives D for the third letter too.
+
 ## Transcription doubts
 
 - H/I (inside the front cover, July 1864, [h]andbills) - read: [h]andbills; checked: image, decode, transcription; altered or covered, stays marked

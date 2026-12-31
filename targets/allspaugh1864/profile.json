@@ -137,7 +137,9 @@
    "what": "Volunteers' transcription and a web search: no decipherment found.",
    "result": "worked"
   },
-  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 210 tokens, 22 types, en-modern order 4: reading -2.425 per letter; random keys -7.264 (z 7.8); key annealed onto shuffled ciphertext best -3.394 (mean -3.965, z 4.9); annealer on the real text -3.326. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 210 tokens, 22 types, en-modern order 4: reading -2.425 per letter; random keys -7.264 (z 7.8); key annealed onto shuffled ciphertext best -3.394 (mean -3.965, z 4.9); annealer on the real text -3.326. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-26", "kind": "solver", "technique": ["EM alignment", "language-model scoring"], "what": "Independent second decipherment by zoomequipd with AI agents (zoomequipd/): hidden Markov model with letter triples, whole sign-by-letter table learnt from random starts, no crib or word list. Key learnt on 48 lines and applied unchanged to 17 others: 71% of letters as read, above 100 of 100 shuffles and 100 of 100 random keys. All 22 letters shared with key.tsv agree.", "result": "worked"},
+  {"date": "2026-12-26", "kind": "control", "technique": ["statistical test"], "what": "Added purple strokes (zoomequipd/): under a key learnt on lines without added strokes, the first strokes fit better on 16 of 19 purple signs; 12 of 15 in the part that can be rerun. They cover the text and do not correct it.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 210, "types": 22, "tokens_per_type": 9.55, "score": -2.425, "nulls": {"random keys": {"n": 200, "mean": -7.264, "sd": 0.62, "max": -5.018, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.965, "sd": 0.316, "max": -3.394, "z": 4.9, "p": 0.1429}}, "power": -3.326, "verdict": "pass", "notes": "claimed per-occurrence score -2.425; polyphony 0.0; 38 unread tokens left out; annealer on the real text from random keys reached -3.326"}, 
   "class": "read in part",
@@ -161,6 +163,12 @@
     "role": "new cipher with solution",
     "note": "Key recovered from the ciphertext, ten passages deciphered in part; with AI agents",
     "date": "2026-12-22"
+   },
+   {
+    "who": "zoomequipd",
+    "role": "verification",
+    "note": "Key recovered again independently with a hidden Markov model; evidence that the purple strokes cover the text; ten further lines in part; with AI agents",
+    "date": "2026-12-31"
    }
   ],
   "key_file": "key.tsv",
