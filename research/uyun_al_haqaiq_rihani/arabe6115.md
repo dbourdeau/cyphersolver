@@ -40,7 +40,7 @@ The margin gives the content in ordinary digits: no dot = units, one dot = tens,
 
 - Second strip: 6 1 30 2 50 30 80 10 1 30 9 70 1 40 = والبن[ج] في الطعام, "and henbane in the food". The sixth number has a dot, 30 (ل), where the word needs 3 (ج): taken as a slip.
 - The signs at the end of lines 4-5 of `arabe6115_v139_lines.jpg`: `B + J 8 -o TRI | -o o : I J (stroke with loop) 8 I o`. With the key: و ا ل ع ف ه/ص | ف م ي ا ل ? ع ا م.
-  Eleven of the margin's fourteen letters stand there in the same order (وال ... في الط عام), giving the stroke with a loop = ط. One o is left over. CAP_I = ا and COLON = ي are both supported.
+  Ten of the margin's fourteen letters stand there by the key, in the same order (وال ... في ال?عام); the gap gives a new value, the stroke with a loop = ط. One o is left over. CAP_I = ا and COLON = ي are both supported.
 - The noun differs: the margin says البنج (henbane), the signs by the key say العفص (gall nuts). Not explained.
 - First strip: 3 30 4 800 2 70 = جلد ضبع, "a hyena's skin", with Turkish *sırtlan*, hyena, beside it. The signs of line 1 end ل ض ب ع, "the hyena"; before that stand س ا and `<`.
   Perhaps [ل]سان الضبع, "the hyena's tongue", but that needs `<` = ن, while the key and view 137 have د.
@@ -51,7 +51,7 @@ The margin gives the content in ordinary digits: no dot = units, one dot = tens,
 |---|---|---|---|
 | B with two round bowls | و | 2 + 1 on v.139 | CAP_B: two shapes may have been taken as one |
 | B with a pointed left side | ق | 2 | CAP_B = ق. But the first sign of v.136 also looks pointed and is glossed و |
-| Triangle | ه | 5 | TRI_L: ه each time on views 136-137 |
+| Triangle | ه | 4 | TRI_L: ه each time on views 136-137 |
 | capital I with a hook, a dot or a loop at its right | د, ف, ل | 1 each | compare CAP_I and `CAP_I_2DOT` |
 | shape like open ح | ر | 6 | another sign for ر beside TWO |
 | shape like ح ending in a loop | ن | 2 | ن was missing from the table |
