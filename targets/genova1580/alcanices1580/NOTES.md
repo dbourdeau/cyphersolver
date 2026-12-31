@@ -1,5 +1,7 @@
 # alcanices1580: the Marquis of Alcañices, Rome, to Philip II, 3 October 1580
 
+> Moved on 31 December 2026 from `targets/alcanices1580` into `targets/genova1580/alcanices1580` (one key, one entry: the key rebuilt here is Cp.30). The entry in force, with its profile and page, is [`targets/genova1580`](../NOTES.md). The profile of this folder as it stood is kept as `profile_before_merge.json`.
+
 Status: already solved. The decipherment of the time lies beside the letter; new here are the key and the system.
 Found by Carlos Ortega (coforfe), with Claude (issue #4779, 28 December 2026), CC BY 4.0. Method: key recovered based on adjacent plaintext.
 Catalogue: none.
@@ -34,7 +36,7 @@ A group is a syllable of up to three parts:
 
 Numbers alone are vowels (3 and 4 e, 9 and 10 a, 18 o, 28 i). Whole words have a raised cross or letters: 62\* *resolución*, 72\* *Portugal*, 76\* *satisfación*, 137\* *virrey*, 89 *cardenal*, *bana* *Ingalaterra*. Example: 36+ 24+ 16b 4^ 24e = *tra ta mi en to*.
 
-`key.tsv` has 175 different groups; 19 of them (35 of 705 in the text) have no value. Each word sign stands once or twice, so its value rests on the clear text at one place. The key of Zúñiga's letter of 1573 ([zuniga1573](../zuniga1573/NOTES.md)) is built in a similar way but is another key; the contributor's key of another letter from Rome of 1573 (issue #4171) does not read this one either.
+`key.tsv` has 175 different groups; 19 of them (35 of 705 in the text) have no value. Each word sign stands once or twice, so its value rests on the clear text at one place. The key of Zúñiga's letter of 1573 ([zuniga1573](../../zuniga1573/NOTES.md)) is built in a similar way but is another key; the contributor's key of another letter from Rome of 1573 (issue #4171) does not read this one either.
 
 ## Tests
 

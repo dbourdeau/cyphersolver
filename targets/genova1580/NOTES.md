@@ -1,24 +1,63 @@
-# genova1580: Pedro de Mendoza to Philip II, Genoa, 27 November 1580 (AGS Estado 1413,183) and nineteen letters of 1581 (AGS Estado 1414)
+# genova1580: Philip II's cipher Cp.30, thirty-one letters of 1577-1581 to and from Genoa, Turin, Milan, Namur, Rome, Mons and Madrid
 
-Status: read with a published key. Twenty letters, 7,702 of 7,919 cipher words (97.3 %). None of the texts is new to the archive: decipherments of the time exist.
+Status: read in part, open avenues. 10,893 of 11,259 cipher words (96.7 %) in twenty-eight letters read with the key; two letters (1410,115 and Pérez) are under 95 %.
+Method: read with known key; for the letter of Alcañices, key recovered based on adjacent plaintext (`outcome.parts`).
 
-| | cipher words | read | by |
-|---|---:|---:|---|
-| 27 November 1580, Estado 1413,183 | 389 | 382 (98.2 %, truncated) | Brice Dudout, PR #3986 |
-| nineteen letters, 7 January to 31 December 1581, Estado 1414 | 7,530 | 7,320 (97.2 %) | Andrew Aymeloglu, PR #5570 |
+One key, one entry. Since 31 December 2026 this folder holds four others, each a complete working folder with its own notes, scripts and controls:
 
-The letters of 1581 have their files and full notes in [`mendoza1581/`](mendoza1581/NOTES.md): table of the letters, count, transcription, the clerks' decipherments, doubts and gaps. They came as a folder of their own
-and were moved here on 31 December 2026, because they are in the same key (one key, one entry). `mendoza1581/profile_PR5570.json` is the profile as it came; the current one is `profile.json` here.
-The rest of this page is about the letter of 1580, except where 1581 is named.
+| folder | formerly | notes |
+|---|---|---|
+| `mendoza1581/` | came as a folder of its own (PR #5570) | [notes](mendoza1581/NOTES.md) |
+| `idiaquez1577/` (with `donjuan/`, `sfondrato1581/`, `doria1577/`) | `targets/idiaquez1577` | [notes](idiaquez1577/NOTES.md) |
+| `perez1578/` | `targets/perez1578` | [notes](perez1578/NOTES.md) |
+| `farnese1580/` | `targets/farnese1580` | [notes](farnese1580/NOTES.md) |
+| `alcanices1580/` | `targets/alcanices1580` | [notes](alcanices1580/NOTES.md) |
 
-## Document
-- Archivo General de Simancas, Estado, leg. 1413, no. 183 (PARES 3666002): "Carta de Pedro de Mendoza, embajador en Génova, a Felipe II, rey de España". Three written pages and the end of a fourth; 45 lines wholly or partly in cipher, in four blocks between clear paragraphs. No. 184 (PARES 6691484) is the duplicate; not seen.
-- **The decipherment of the time**: the PARES notice says it is at Estado 1413, 181-182. It was not consulted, before or after the reading, and is not used here. Comparing it with this reading is the best check left.
-- Images: PARES, viewed on 25 December 2026. Not included here. Source: España, Ministerio de Cultura, Archivo General de Simancas.
+Their profiles are kept as they stood in `profile_before_merge.json` (`mendoza1581/profile_PR5570.json`); the profile in force is `profile.json` here. No transcription, reading or count was changed by the move.
+Frozen protocols, rule files and older research notes in this repository still name the folders by their former address.
+
+## The letters
+
+| date | letter | shelfmark | cipher words read | | text rests on | by | folder |
+|---|---|---|---:|---:|---|---|---|
+| 6 Aug 1577 | Don John of Austria, Namur, to the ambassadors at Genoa | AGS Estado 1410,77 | not counted | | the decipherment of the time, 1410,111; neither is transcribed here | Brice Dudout, PR #593 | `idiaquez1577/donjuan` |
+| 7 Aug 1577 | Don John to the same | Estado 1410,135 | 95 of 110 | 86.4% | the decipherment of the time, 1410,110; the figure is the key alone | Brice Dudout, PR #593 | `idiaquez1577/donjuan` |
+| 9 Sept 1577 | Juan Andrea Doria, Genoa, to Philip II | Estado 1410,137 | 194 of 198 | 98.0% | the key | Brice Dudout, PR #5544 | `idiaquez1577/doria1577` |
+| 11 Sept 1577 | the same | Estado 1410,138 | 237 of 240 | 98.8% | the key | the same | the same |
+| 19 Sept 1577 | the same | Estado 1410,139 | 282 of 284 | 99.3% | the key | the same | the same |
+| 24 Nov 1577 | Juan de Idiáquez and Pedro de Mendoza, Genoa, to Philip II | Estado 1410,115 | 650 of 703 | 92.5% | the key | WAINUT, PR #510 (images 1-2); Brice Dudout, PRs #3286 and #4559 (images 3-6, two sign rules) | `idiaquez1577` |
+| 19 Aug 1578 | Antonio Pérez, Madrid, to Don John | RAH 2/Ms Caja 8 no. 4 | 62 of 70 | 88.6% | the key; eight more words are probable | Brice Dudout, PR #3242 | `perez1578` |
+| 7 June 1580 | Alexander Farnese, Mons, to Philip II | Estado 1416,225 | 860 of 898 | 95.8% | the key | Carlos Ortega, issue #5445 | `farnese1580` |
+| 3 Oct 1580 | the Marquis of Alcañices, Rome, to Philip II | BNE MSS/18181, ff. 36-39 | 402 of 408 | 98.5% | the decipherment of the time, ff. 37r-37v; the key rebuilt from it gives 298 by itself | Carlos Ortega, issue #4779 | `alcanices1580` |
+| 27 Nov 1580 | Pedro de Mendoza, Genoa, to Philip II | Estado 1413,183 | 382 of 389 | 98.2% | the key | Brice Dudout, PR #3986 | this folder |
+| 7 January 1581 | the same | Estado 1414,4 | 405 of 418 | 96.9% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 22 January 1581 | the same | Estado 1414,16 | 530 of 547 | 96.9% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 3 February 1581 | the same | Estado 1414,22 | 494 of 502 | 98.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 9 February 1581 | the same | Estado 1414,26 | 412 of 422 | 97.6% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 3 March 1581 | the same | Estado 1414,32 | 421 of 427 | 98.6% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 6 March 1581 | the same | Estado 1414,38 | 61 of 62 | 98.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 10 March 1581 | the same | Estado 1414,40 | 557 of 571 | 97.5% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 22 March 1581 | the same | Estado 1414,46 | 325 of 342 | 95.0% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 2 April 1581 | the same | Estado 1414,49 | 161 of 167 | 96.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 29 April 1581 | the same | Estado 1414,54 | 314 of 317 | 99.1% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 31 May 1581 | the same | Estado 1414,67 | 368 of 382 | 96.3% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 28 July 1581 | the same | Estado 1414,85 | 380 of 397 | 95.7% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 4 August 1581 | the same | Estado 1414,93 | 878 of 907 | 96.8% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 6 August 1581 | the same | Estado 1414,99 | 131 of 135 | 97.0% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 12 August 1581 | the same | Estado 1414,107 | 538 of 547 | 98.4% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 5 November 1581 | the same | Estado 1414,153 | 223 of 227 | 98.2% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 12 November 1581 | the same | Estado 1414,161 | 395 of 402 | 98.3% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 14 November 1581 | the same | Estado 1414,163 | 258 of 268 | 96.3% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 31 December 1581 | the same | Estado 1414,242 | 469 of 490 | 95.7% | the key | Andrew Aymeloglu, PR #5570 | `mendoza1581` |
+| 14 Aug 1581 | Baron Sfondrato, Turin, to Sancho de Padilla | Estado 1414,101 | 531 of 556 | 95.5% | the key | Carlos Ortega, issue #5492 | `idiaquez1577/sfondrato1581` |
+| Aug 1581 | Sancho de Padilla, Milan, reply | Estado 1414,101 | 375 of 391 | 95.9% | the key | the same | the same |
+
+Sums: Mendoza 7,702 of 7,919; `idiaquez1577` 2,269 of 2,372 (without Don John); Pérez 62 of 70; Farnese 860 of 898; together **10,893 of 11,259**. Don John's letter of 7 August and the letter of Alcañices rest on decipherments of the time and are left out of that figure; with them `outcome.texts` adds up to 11,390 of 11,777.
+Decipherments of the time are known for all the letters of Mendoza (Estado 1413, 181-182, by the PARES notice; for 1581 the clerks' copies), for the two of Don John, for Alcañices and, by its endorsement, for Farnese (not found). For the others none was found.
 
 ## The key
-Cipher Cp.30 of Philip II, as printed by S. Tomokiyo (Cryptiana, "Spanish Ciphers during the Reign of Philip II", after Devos), with his table of the same cipher from the letter of Juan de Borgia (1579). `key_frozen.tsv` is that table, copied before any image of this letter was opened, with three additions:
-- the code words of `targets/idiaquez1577/key.tsv` (the same embassy, 1577); only 145 with a cross, V.Md., occurs here;
+Cipher Cp.30 of Philip II, as printed by S. Tomokiyo (Cryptiana, "Spanish Ciphers during the Reign of Philip II", after Devos), with his table of the same cipher from the letter of Juan de Borgia (1579). `key_frozen.tsv` is that table, copied before any image of the letter of 1580 was opened, with three additions:
+- the code words of `idiaquez1577/key.tsv` (the same embassy, 1577); only 145 with a cross, V.Md., occurs here;
 - v = u, not r (learnt on lines p1_01 to p2_09 only: *Claudio*, *yua urdiendo*);
 - a small 2 over a sign marks a sign the clerk cancelled (six times; the right sign always follows).
 
@@ -27,11 +66,33 @@ How it works: a number or a letter is a consonant; a mark after it is the vowel 
 
 **Added from the letters of 1581** (`mendoza1581/key-additions.tsv`): `.7` ch, underlined 30 bl, crossed numbers for words, and syllable codes for words in alphabetical order. The values of `key.tsv` are used there unchanged.
 
-**One cipher with the Genoa table of 1577.** The table of `targets/idiaquez1577` (as completed in PR #5544, Doria 1577) and Cp.30 are the same cipher: all 57 consonant and vowel signs that both key files hold have the same value,
-28 code words are in both, and none differs (script comparison in the review of PR #5570). So the ordered list of codes in `mendoza1581/key-additions.tsv` can also help with the letters of 1577. The older frozen table of 1577 differs only in rare signs that later
-letters corrected (14, 26, 34, 2). Other folders with this cipher: `farnese1580`, `alcanices1580`, `perez1578` (a variant). They were not merged.
+Where the parts of the key are: `key.tsv` and `mendoza1581/key-additions.tsv` (letters of Mendoza); `idiaquez1577/key.tsv`, frozen as `key_frozen.tsv`, and `idiaquez1577/doria1577/key.tsv` (the same Genoa table, completed); `idiaquez1577/sfondrato1581/key.tsv`; `perez1578/key.tsv` (K_P2, the Genoa table with the values of Pérez); `farnese1580/key.tsv` and `alcanices1580/key.tsv` (whole written forms). They were not joined in one file: each is the key its count was made with.
 
-## The test
+## One key: the evidence
+
+Checked by script on 31 December 2026, before the folders were joined, from the transcriptions and key files. "Cp.30" is `key.tsv` with `mendoza1581/key-additions.tsv`.
+
+| folder | what was compared | same value |
+|---|---|---|
+| `idiaquez1577` (table as completed in `doria1577/key.tsv`) | signs and marks that both hold; code words that both hold | 67 of 67; 24 of 24 (one differs only by an accent) |
+| `farnese1580` | read from the start with the published Cp.30 | the frozen table gives the same syllables (review of 30 Dec 2026) |
+| `alcanices1580` | uses of a group that has a value in both | 628 of 655; best of 1,000 tables with shuffled consonants 186 |
+| `alcanices1580` with `farnese1580` | written forms that stand in both letters | 91 of 95; the other four are spelling or the cut between syllables |
+| `perez1578` | sign uses that have a value in both | 138 of 146; best of 1,000 shuffled tables 53 |
+
+The review of PR #5570 had counted 57 of 57 consonant and vowel signs and 28 code words for the Genoa table; it left the marks out and matched code words by another rule. The older frozen table of 1577 differs in four rare signs (2, 14, 26, 34) that later letters corrected.
+
+- **Alcañices.** This is the independent case: the contributor rebuilt the key from the decipherment beside the letter, without Cp.30. Most of the 27 differences are slips of that alignment. Code words agree too: 38 crossed, 42, 67, 76 crossed, 137 crossed. 62 crossed is *resolución* here and in Doria's letter of 1577. One does not: 72 crossed is *Portugal* here, 22 crossed in the letters of Mendoza; a 7 for a 2 is possible, the image was not seen.
+- **Farnese and Mendoza.** *rey* is 70 crossed for Farnese and 66 crossed in Mendoza's letters. Not settled.
+- **The doubt: Pérez.** Eight sign uses differ. Four are the sign 8, which is b in Cp.30 and must be g in his letter (*estragar* and three others). It is not proved why. On the published picture the sign has the shape of an 8. A letter g drawn like an 8 would explain it, since letters stand for themselves in Cp.30 and the blind readers of Mendoza's letters took g and 8 for each other three times (`mendoza1581/doubts_016.tsv`, `_026`, `_107`); but a private value is as possible. He also writes 8 with a small 2 for *ble*, where 8 is b. The "9" read as g is a plain letter g on the picture, and X is a letter r. The other four fit Cp.30 better than K_P2 (next line).
+- **What Cp.30 suggests for Pérez's probable words, not counted:** 14 is *i* in Cp.30, so *imposible* comes out as written; the slanted stroke above is *m*, so *cunplira* is *cumplirá*; two dots above double the consonant, so *esso* is exact; a barred 7 is *ch*, so *dicho* and *estrecho* fit. The count stays 62 of 70 until the signs are looked at again on the images.
+
+## Letter of 27 November 1580: document
+- Archivo General de Simancas, Estado, leg. 1413, no. 183 (PARES 3666002): "Carta de Pedro de Mendoza, embajador en Génova, a Felipe II, rey de España". Three written pages and the end of a fourth; 45 lines wholly or partly in cipher, in four blocks between clear paragraphs. No. 184 (PARES 6691484) is the duplicate; not seen.
+- **The decipherment of the time**: the PARES notice says it is at Estado 1413, 181-182. It was not consulted, before or after the reading, and is not used here. Comparing it with this reading is the best check left.
+- Images: PARES, viewed on 25 December 2026. Not included here. Source: España, Ministerio de Cultura, Archivo General de Simancas.
+
+## Letter of 27 November 1580: the test
 Two AI copyists transcribed the 45 lines without the key; they were told neither the language nor the subject, though two or three crops show a few clear words (`transcription_pass_A.txt`, `_B.txt`); a third settled their differences on the image, also without the key. The result was frozen (`transcription_frozen.txt`, SHA-256 f09b257f...) before anything was decoded. The table and the reading rules were settled on the first 15 lines and frozen (`key_frozen.tsv`, SHA-256 f8a41604...). The other 30 lines were then measured once (`heldout_result.txt`).
 
 Criterion, written before the images were opened: at least 80 % of the signs have a value; mean log-probability per letter (order-4 model of Don Quijote, `targets/esp318/lit/quijote.txt`) above 200 keys with shuffled consonants (C) and 200 with shuffled vowels and marks (V); z(C) at least 4; margin over the best V at least 0.30.
@@ -44,14 +105,18 @@ Criterion, written before the images were opened: at least 80 % of the signs hav
 | best of 200 V keys | -3.096 (margin 0.90) |
 | criterion | met |
 
-Limits: the hashes were made locally and were not published before the measurement. The AI agent that settled the reading rules had seen all the pages at reading size. Three other tables were tried on the first 15 lines and gave a value to fewer signs than Cp.30 (257 of 261): `targets/idiaquez1577/donjuan` 149, an unpublished table of ours for this embassy 194, Cg.12 (`targets/sfondrati1583`) 131.
+Limits: the hashes were made locally and were not published before the measurement. The AI agent that settled the reading rules had seen all the pages at reading size. Three other tables were tried on the first 15 lines and gave a value to fewer signs than Cp.30 (257 of 261): `idiaquez1577/donjuan` 149, an unpublished table of ours for this embassy 194, Cg.12 (`targets/sfondrati1583`) 131.
 Repeat it from the repository root: `python3 -I -B targets/genova1580/scripts/measure.py targets/genova1580 targets/esp318/lit/quijote.txt heldout`.
 
-## Reading and count
+## Letter of 27 November 1580: reading and count
 `reading.md`, `translation.md`; `decryption.txt` is the raw output of `key.tsv` on `transcription.txt`. `scripts/build.py` rebuilds both and counts the words (`COUNTS.txt`).
 - On the frozen blind transcription, before any correction: 351 of 389 words come out letter for letter (90.2 %).
 - After the corrections in `corrections.tsv`, each checked on the image but made **with the sense known**: 382 of 389 (98.2 %).
 - Main correction: the copyists wrote 22 (r) for a second shape, 12 (h). A further AI reader, given only the positions and the shapes, sorted all 50 signs concerned: it put all 18 signs corrected to 12 in the short-stem class, and none of the signs left as 22. Two more fell in that class, in *va* and *segura*; both words are counted as doubtful (`shape_test.txt`, `shape_answers.txt`; V = 12, Z = 22, X = r).
+
+The tests of the other letters are in their folders: `mendoza1581/NOTES.md` (blind copies, clerks' decipherments), `idiaquez1577/NOTES.md` (held-out test, rule tests on 1410,65-66 and 1410,69-70), `idiaquez1577/doria1577/NOTES.md` (shuffled tables), `perez1578/NOTES.md` (fresh pair 1410,65-66: 81.3 % of words, 200 controls at most 16.5 %), `farnese1580/NOTES.md`, `alcanices1580/NOTES.md`.
+
+`replay.py` replays the letters of 1581, Sfondrato, Padilla, Doria and Farnese together: 9,990 words, 9,706 exact, 284 marked, none unmarked, which is the sum of the replays of the three folders.
 
 ## Transcription doubts
 - p1_01 `24+` (*desbaratado*) - read: ta; the cross has an ink-filled loop and could be 24@ (ti); checked: image (enlarged, a blind reader saw both marks), decode; left doubtful.
@@ -62,28 +127,59 @@ Repeat it from the repository root: `python3 -I -B targets/genova1580/scripts/me
 - p4_03 *segura* - read: segura; the third sign is cramped, 22, r or 12; checked: image, decode; left doubtful.
 - letters of 1581, 278 signs where the blind readers differ - read: the sign two readers share, else the first reader's; checked: image, decode; listed sign by sign in `mendoza1581/doubts_NNN.tsv`, the special cases in `mendoza1581/NOTES.md`.
 - p4_05, a second `20e` lost at the join of two half-images - read: restored; checked: image (a blind reader confirms two), decode.
+- Pérez 1578, the sign 8 in *estragar* and three other places - read: g; checked: image (contributor, and the published picture of one passage), decode; Cp.30 has b; open.
+- Pérez 1578, 149 signs read again by two blind readers - read: as in `perez1578/transcription.txt`; checked: image, decode, transcription; each agrees on 141, seven of the eight differences are in words that are holes (`perez1578/second_reading_2212/`).
+- 1410,115, 1414,101 and Doria 1577 - read: as listed; checked: image, decode, transcription; ten entries in `idiaquez1577/NOTES.md`, "Transcription doubts".
+- Farnese 1580, seven signs with ? and the signs 9, q, g - read: as copied, by value; checked: image (contributor), decode; `farnese1580/NOTES.md`.
+- Alcañices 1580, 28 groups with ? - read: as given; checked: image, decode (contributor); `alcanices1580/NOTES.md`.
 
 ## Remaining gaps
-- One code, 88 with a cross above (p2_05): "queda aduertida de mi esta [88]". The feminine and the sense suggest *Señoria* or *Republica*; `idiaquez1577` has 8 with a hook and a cross for Señoria. In the letters of 1581 the code 88 with a cross is *señoría*, from the sense of other places, and that fits here. The word stays a hole in the count - blocker: no-key-material; the decipherment at Estado 1413, 181-182 should give it.
-- Six words with a slip of the clerk or a doubtful sign (listed above) - blocker: needs-physical-access; the decipherment of the time, or a sharper image.
-- Letters of 1581, 54 words that read only with the sign of another blind reader - blocker: needs-physical-access; a sharper image
-- Letters of 1581, 149 words where the signs give another letter than the word needs, or have no value - blocker: illegible; slips of the encipherer or of the copy
-- Letters of 1581, 7 words whose code was understood only from a clerk's decipherment - blocker: open-codes; `143*` stays between *verdad* and *voluntad*
+- Mendoza 1580: Code 88 with a cross above (p2_05) - blocker: no-key-material; The letters of 1581 have the same code and there it is señoría, which fits here too. The word still counts as a hole; the decipherment at Estado 1413, 181-182 would settle it.
+- Mendoza 1580: Six words with a slip of the clerk or a doubtful sign - blocker: needs-physical-access; The decipherment of the time, or a sharper image.
+- Mendoza 1581: 54 words that read only with the sign of another blind reader - blocker: needs-physical-access; A sharper image would settle the shapes.
+- Mendoza 1581: 149 words where the signs give another letter than the word needs, or have no value - blocker: illegible; Slips of the encipherer or of the copy; the clerks’ copies or the sentence give the word.
+- Mendoza 1581: 7 words whose code was understood only from a clerk’s decipherment - blocker: open-codes; The words are known; 143 crossed is verdad for the clerk and would be voluntad by the alphabetical order.
+- Images 3-6 of 1410,115: 31 words that need a sign rule not yet secure, 8 probable, 2 holes (code group 80, a crossed 4) - blocker: workable; two rules passed on 1410,69-70 and are counted (idiaquez1577/dudout/rule_test_1410_69/); tilde, underline, 2 = f and two dots = ll need a third glossed letter, such as 1410,72-73
+- 1410,115: Marks not in K_P2: tilde over 33, underline, small 2 above, dot after vowel 2, code 30. underlined - blocker: open-codes; Small 2 = cancelled passed on 1410,65-66 and 1410,69-70. Tilde = final r and underline = l passed on the first and missed the bar on the second; 2 with a vowel mark = f missed it. None is added to the key.
+- 1410,115: Guesses: Fiesco (signs fiesbo), inferiores (signs jn?riores), mucho (signs meco) - blocker: workable; Next: decide on the shape-plate proposal (idiaquez1577/dudout/PROPOSAL.md).
+- 1410,115: No blind transcription of images 1-2 - blocker: workable; Only the blind reviewer's 4 lines (68 signs) checked by a second reader; images 3-6 have one. No human palaeographer.
+- Don John's letters (idiaquez1577/donjuan/): 1410,77 and its decipherment 1410,111 not transcribed in the folder; pairings and the 1410,135 transcription not compared with the images by a second reader - blocker: workable; Read from the contemporary decipherments; PARES answered 429 to the checking session on 14 Nov 2026.
+- Don John's copyist: 3 with a loop above (tres), small 2 above 8, underlines - blocker: open-codes; Values from 1410,110 only, not added to the frozen key.
+- 1414,101: 32 words that rest on a code word that is only probable, such as te (Duke of Savoy) - blocker: needs-physical-access; the key of the time or a decipherment would settle them; none was found
+- 1414,101: 9 words with a slip, a torn sign or the unread code Tal - blocker: illegible; the paper is torn at the end of letter 1
+- Doria 1577: 3 code words: ti ("ministros del ti", 137 line 2.10), 32 with a cross and a stroke (principal, 137 line 1.03), di (compañero, 139 line 1.07) - blocker: open-codes; each stands once in these letters; two are restored from the sense, ti is not read
+- Doria 1577: 4 words whose letters are not the ones the word needs: hecho, créese (137), mostrado (138), yvan (139) - blocker: illegible; the key gives hacho, preese, mastrado, yuen; probably slips of the secretary; the words are clear from the sentence
+- Doria 1577: 2 words of 138 with a sign on which the two copies differ: concurrieron (line 1.04), apretar (line 1.09) - blocker: needs-physical-access; the mark on 7 is a stroke or a cross; the first sign of line 1.09 is a t or a crossed 6; the image does not settle them
+- Pérez 1578: {ir}, {esso}, {pueda}, {estragar}: four probable words (passages A and b) - blocker: illegible; read again blind on 22 Dec 2026: the first sign of {ir} is blotted and the two readers disagree; the key gives eso and pudi for {esso} and {pueda}; the doubt on {estragar} is its sense
+- Pérez 1578: {estrecho}, {dicho}: barred 7 + hook read as cho - blocker: no-key-material; sign attested nowhere else
+- Pérez 1578: {imposible} (sign 14 read as i) and {cunplira} (oblique stroke read as n) - blocker: too-short; one occurrence each in 153 symbols
+- Farnese 1580: 18 words with a slip of the encipherer, such as podos for todos - blocker: illegible; the cipher has another letter than the word; the words are clear from the sentence
+- Farnese 1580: 13 words with a doubtful sign, or with a code word that rests on this one place - blocker: needs-physical-access; a sharper image, or the decipherment of 1580 ("Descifrosse"), would settle them
+- Farnese 1580: 7 words: the codes quum, pum, sum, zol and dil, and the words cree and go - blocker: open-codes; each code stands once; none is in the published table
+- Alcañices 1580: 19 groups without a value - blocker: no-key-material
+- Alcañices 1580: six words of the decipherment of the time - blocker: illegible
 
 ## Escalation
-- [x] known-keys: Cp.30 settles the letter.
-- [x] retry: every doubtful sign looked at again, enlarged.
-- [x] prior art in this repository: the shelfmark was only in the PARES search lists (`research/pares_ags`, `research/sweep_2026-11_*`).
-- [x] siblings: nineteen letters of 1581 in the same key are read (`mendoza1581/`). Not tried: the duplicate, 1413,184; the partly enciphered letters of legajo 1414 listed in `mendoza1581/NOTES.md`; legajo 1416 (1582).
-- [ ] clear-pages: 1413, 181-182, not seen. For 1581 the clerks' decipherments were opened after the readings; they are not transcribed.
-- [ ] print: no printed edition of the letter of 1580 was searched for beyond the repository and Cryptiana. For 1581: Google Books, no edition found; Carnicer and Marcos, *Espías de Felipe II* (2005), not seen in full.
+- [x] siblings: thirty-one letters in this key are joined here. Not tried: the duplicate 1413,184; the partly enciphered letters of legajo 1414 listed in `mendoza1581/NOTES.md`; most other items of catalogue 745 and 754, for which Cp.30 is the first key to try.
+- [x] clear-pages: the decipherments of 1410,110 and of BNE MSS/18181 ff. 37r-37v are transcribed; the clerks' copies of 1581 were opened after the readings and are not transcribed. Not seen: 1413, 181-182; the decipherment of Farnese's letter; the originals of 1410,137 and 138.
+- [x] known-keys: Cp.30 settles every letter.
+- [x] print: no edition of any letter found. Not seen: Marañón, *Antonio Pérez* (1947); Vargas-Hidalgo (2002) for Doria; Carnicer and Marcos, *Espías de Felipe II* (2005), seen in extracts only; for the letter of 1580 nothing was searched beyond the repository and Cryptiana.
+- [ ] key-rebuild: the additions of the parts are not joined in one key, and the four sign rules under the bar (tilde, underline, 2 with a vowel mark, two dots) are not tried on the other letters, where the same marks are common.
+- [ ] retry: Pérez's eight probable words with the values of Cp.30, on the images; images 1-2 of 1410,115 with the rules learnt on images 3-6.
 
-## People and places
+## Open avenues
+1. Look at the sign 8 and at the marks of the eight probable words of Pérez on the images of the RAH, with Cp.30 at hand.
+2. Test the marks of 1410,115 on a third pair of cipher and decipherment (1410,72-73), or on the letters of 1581, where many places have the same marks.
+3. Transcribe 1410,77 and its decipherment 1410,111.
+4. Try Cp.30 on the other letters of catalogue 745, 753 and 754 of about 1577 to 1582.
+
+## Letter of 27 November 1580: people and places
 As the letter names them; identifications not checked against other sources: Count Claudio de Landi, holder of Bardi and Compiano; the Duke of Parma; the "Duke of Florence" and "gran duque", one and the same in the letter; "Anselmo", who held strongholds at Saluzzo.
 
 ## Sources and credits
-- S. Tomokiyo, https://cryptiana.web.fc2.com/code/spanish3.htm (Cp.30, and the cipher with Juan de Borgia, 1579).
-- `targets/idiaquez1577` (WAINUT; key by Brice Dudout), for the code V.Md.
-- Letter of 1580: work by Brice Dudout with Claude agents, 25 December 2026 (PR #3986).
-- Letters of 1581: work by Andrew Aymeloglu with Claude, 30 December 2026 (PR #5570, CC0).
+- S. Tomokiyo, https://cryptiana.web.fc2.com/code/spanish3.htm (Cp.30, after Devos, and the cipher with Juan de Borgia, 1579).
+- Brice Dudout, with Claude agents: the Genoa table of 1577 and K_P2; Mendoza 1580 (PR #3986); Pérez (29 October 2026, PR #3242); Don John (PR #593); images 3-6 of 1410,115 and the rule tests (PRs #3286, #4559); Doria (PR #5544); test of five code words (PR #5655).
+- Andrew Aymeloglu, with Claude: the nineteen letters of 1581 (PR #5570, CC0).
+- Carlos Ortega (coforfe), with Claude: Alcañices (issue #4779), Farnese (issue #5445), Sfondrato and Padilla (issue #5492), code words corrected (issue #5632); CC BY 4.0.
+- WAINUT (lccompany), with AI agents: images 1-2 of 1410,115 (PR #510).
 - No person has checked the transcriptions or the readings.

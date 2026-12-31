@@ -1,6 +1,6 @@
 # doria1577: Juan Andrea Doria to Philip II, Genoa, 9, 11 and 19 September 1577
 
-Part of `targets/idiaquez1577` (same table); the profile is there. The profile of PR #5544 is kept as `profile_PR5544.json`.
+Part of `targets/genova1580/idiaquez1577` (same table); the profile is there. The profile of PR #5544 is kept as `profile_PR5544.json`.
 
 Status: **read**, proposed for the three letters (713 of 722 cipher words, 98.8%; with the values published before alone, 666 of 722, 92.2%)
 Key state: known (the Genoa 1577 table), with new code words; three code words open
@@ -21,7 +21,7 @@ After the conspiracy in Genoa, Ambrosio Espíndola has Agustín Satis arrested. 
 
 ## The key
 
-The Genoa 1577 table, reconstructed by Brice Dudout (targets/perez1578, targets/idiaquez1577). WAINUT applied it to 1410,115 in targets/idiaquez1577. Many code words, some signs and the finding that the code words are in alphabetical order inside each series are by coforfe (issue #5492). key.tsv gives a source for every value.
+The Genoa 1577 table, reconstructed by Brice Dudout (targets/genova1580/perez1578, targets/genova1580/idiaquez1577). WAINUT applied it to 1410,115 in targets/genova1580/idiaquez1577. Many code words, some signs and the finding that the code words are in alphabetical order inside each series are by coforfe (issue #5492). key.tsv gives a source for every value.
 
 This table and Cp.30, as used in targets/genova1580 and targets/genova1580/mendoza1581, are the same cipher (found in the review of this folder, PR #5544): all 57 consonant and vowel signs that both key files hold have the same value, 28 code words are in both, and none differs. Eight values added here are confirmed by it (`1x` particular, `Ox` parte, `98x` sospecha, `42` agora, `ra` diligencia, `bul` embaxador, `quol` galera, `fum` lugar).
 

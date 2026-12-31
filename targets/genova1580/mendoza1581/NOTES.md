@@ -68,7 +68,7 @@ Philip II's cipher Cp.30, after Devos and Tomokiyo. `key.tsv` is `targets/genova
 
 **For genova1580:** `88*` stands there too, at p2_05, "queda aduertida de mi esta [88*]", and is the open code of that letter. *Señoría* fits it. The count of that letter is not changed.
 
-**The same cipher as the Genoa 1577 table.** The table of targets/idiaquez1577, as completed in PR #5544, is Cp.30 too: all 57 consonant and vowel signs that both key files hold have the same value, 28 code words are in both, and none differs (review of PR #5570).
+**The same cipher as the Genoa 1577 table.** The table of targets/genova1580/idiaquez1577, as completed in PR #5544, is Cp.30 too: all 57 consonant and vowel signs that both key files hold have the same value, 28 code words are in both, and none differs (review of PR #5570).
 
 **Open points.** `143*`, once, in no. 161: the clerk has *verdad*; the alphabetical order points to *voluntad* (137 is *virrey*, and in `farnese1580` and `idiaquez1577` *verdad* is 133). `xol` in the plural, in no. 67, where the other copy spells *hijos*: the order and no. 161 give *hermano*, so this copy probably has the wrong code.
 
