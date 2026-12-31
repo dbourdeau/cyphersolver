@@ -1,0 +1,308 @@
+{
+ "schema_version": 1,
+ "target": "doria1577",
+ "title": "Juan Andrea Doria to Philip II, Genoa, 9, 11 and 19 September 1577 (AGS, EST,LEG,1410,137-139), read with the Genoa 1577 table",
+ "documents": [
+  {
+   "id": "ags_est_1410_137",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1410,137 (PARES 3578963)",
+   "date": "9 September 1577",
+   "year": 1577,
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 348,
+    "distinct": 167,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_137.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578963",
+    "image_quality": "fair",
+    "notes": "One AI copyist, who knew the table; no second copy. One mark corrected on the image after the first decode (line 1.08). No person has compared it with the image."
+   },
+   "route": "Genoa → Spain"
+  },
+  {
+   "id": "ags_est_1410_138",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1410,138 (PARES 3578966)",
+   "date": "11 September 1577",
+   "year": 1577,
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 455,
+    "distinct": 201,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_138.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578966",
+    "image_quality": "fair",
+    "notes": "One AI copyist, who knew the table (455 signs); a blind second copy by an AI agent with the images and a list of shapes only (452 signs): same base sign 445 (97.8%), same sign or same value 437 (96.0%). The differences were looked at again on the image by an AI agent who knew the reading; two signs stay open and their words count as holes. No person has compared it with the image."
+   },
+   "route": "Genoa → Spain"
+  },
+  {
+   "id": "ags_est_1410_139",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1410,139 (PARES 3578970)",
+   "date": "19 September 1577",
+   "year": 1577,
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 511,
+    "distinct": 203,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_139.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578970",
+    "image_quality": "fair",
+    "notes": "One AI copyist, who knew the table; no second copy. No person has compared it with the image."
+   },
+   "route": "Genoa → Spain"
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The Genoa 1577 table: a number or letter is the consonant, the mark after it the vowel, the mark above it the last consonant; single vowels have their own signs; numbers with or without a cross and short letter groups are words.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 347,
+  "diacritics": {
+   "used": true,
+   "note": "cross a, point e, loop i, hook o, stroke u; above n, s, r, l, m; two dots double the consonant; a bar below turns r into l"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "targets/idiaquez1577 and targets/perez1578 (same table), used.",
+  "notes": "Distinct symbols are the different written forms, marks included. The code words are in alphabetical order inside each series (coforfe, issue #5492). A small figure or a short upright on a bar above cancels a sign."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment of the three letters is known to us, and none is in this repository. Not checked: Vargas-Hidalgo (2002), who prints the correspondence of Philip II and Doria; the originals of the duplicates 137 and 138; the PARES description pages of 137 and 139."
+  },
+  "attack": "sibling key",
+  "inputs": [
+   "images",
+   "sibling key",
+   "published key",
+   "cleartext context"
+  ],
+  "human_role": "Brice Dudout set the task and the rules. AI agents copied, decoded, read and wrote. No person has checked the transcription or the reading.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run for Brice Dudout"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "The three letters were copied sign by sign from the images by an AI agent who knew the table; the copies were frozen before the decode. One mark was corrected afterwards on the image (137, line 1.08).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The Genoa 1577 table, with the code words of issue #5492, was applied. With these published values alone 666 of 722 cipher words are sure (92.2%): 180 of 198, 225 of 240, 261 of 284.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "Code words were added from the earlier table of the pair 1410,134/136 (136 is the decipherment of 1577), from an earlier copy of 1413,9 and from the sense. Each new word was set between its neighbours in the alphabetical order of its series. This check was not sealed beforehand. With them 713 of 722 words are sure (98.8%); 703 (97.4%) without the ten words that rest on one place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "A blind second copy of 1410,138 by an AI agent with the images and a list of shapes only: same base sign 445 of 455 (97.8%), same sign or same value 437 of 455 (96.0%). Rule written before. Two words (concurrieron, apretar) became probable. 137 and 139 have no second copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Shuffled tables, rule written before (controls/CONTROLS-RULE.md): the decode without code words, scored on 4-letter sequences of other Spanish texts, against 200 shuffled tables for each letter. 138: -4.357, best shuffled -5.481. 137: -4.435, best -5.460. 139: -4.398, best -5.523. No shuffled table came near.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The Genoa 1577 table of targets/idiaquez1577 and targets/perez1578, with the code words of issue #5492, was applied; code words were added here.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.9875,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "713 of 722 cipher words (COUNT.txt, words_137.tsv, words_138.tsv, words_139.tsv, written by decode.py count). With the values published before alone: 666 of 722 (92.2%).",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "key_evidence": "The consonants, vowels and marks were published before these letters were read; on each letter the table scores above 200 shuffled tables (controls/SHUFFLED.txt). This does not test the code words.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "Transcription, new code words, reading and translation, with Claude agents."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-10-29",
+    "source": "targets/perez1578",
+    "note": "The Genoa 1577 table (targets/perez1578, targets/idiaquez1577)."
+   },
+   {
+    "who": "coforfe",
+    "role": "key or decipherment used",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5492",
+    "note": "Code words, some signs and the finding that the code words are in alphabetical order."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1577",
+    "note": "Decipherment EST,LEG,1410,136 of the letter 1410,134, from which part of the code words come."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "3 code words: ti (\"ministros del ti\", 137 line 2.10), 32 with a cross and a stroke (principal, 137 line 1.03), di (compañero, 139 line 1.07)",
+    "blocker": "open-codes",
+    "detail": "each stands once in these letters; two are restored from the sense, ti is not read"
+   },
+   {
+    "item": "4 words whose letters are not the ones the word needs: hecho, créese (137), mostrado (138), yvan (139)",
+    "blocker": "illegible",
+    "detail": "the key gives hacho, preese, mastrado, yuen; probably slips of the secretary; the words are clear from the sentence"
+   },
+   {
+    "item": "2 words of 138 with a sign on which the two copies differ: concurrieron (line 1.04), apretar (line 1.09)",
+    "blocker": "needs-physical-access",
+    "detail": "the mark on 7 is a stroke or a cross; the first sign of line 1.09 is a t or a crossed 6; the image does not settle them"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ags_est_1410_137",
+    "label": "Genoa, 9 September 1577 (EST,LEG,1410,137)",
+    "transcription": "transcription_137.txt",
+    "decryption": "decryption_137.txt",
+    "reading": "reading_137.md",
+    "translation": "translation_137.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 198,
+    "holes": 4,
+    "read_share": 0.9798,
+    "floor_used": false,
+    "cipher_markup": "**",
+    "summary": "Doria reports that Ambrosio Espíndola has had Agustín Satis arrested, the author of the past conspiracy in Genoa, and that there will be an attempt to replace the criminal judges, who are being softened by the accomplices.",
+    "note": "194 of 198 cipher words are sure with the values added in this folder (98.0%); with the values published before alone, 180 (90.9%); without the values added from one place, 192 (97.0%). COUNT.txt."
+   },
+   {
+    "doc": "ags_est_1410_138",
+    "label": "Genoa, 11 September 1577 (EST,LEG,1410,138)",
+    "transcription": "transcription_138.txt",
+    "decryption": "decryption_138.txt",
+    "reading": "reading_138.md",
+    "translation": "translation_138.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 240,
+    "holes": 3,
+    "read_share": 0.9875,
+    "floor_used": false,
+    "cipher_markup": "**",
+    "summary": "The two colleges of Genoa have resolved to change the criminal judges, by 16 votes of 22. Doria asks the king for letters of credence for the ambassadors, and reports that Bartolomeo Corona and almost all the others who had been set free have fled.",
+    "note": "237 of 240 cipher words are sure with the values added in this folder (98.8%); with the values published before alone, 225 (93.8%); without the values added from one place, 234 (97.5%). COUNT.txt."
+   },
+   {
+    "doc": "ags_est_1410_139",
+    "label": "Genoa, 19 September 1577 (EST,LEG,1410,139)",
+    "transcription": "transcription_139.txt",
+    "decryption": "decryption_139.txt",
+    "reading": "reading_139.md",
+    "translation": "translation_139.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 284,
+    "holes": 2,
+    "read_share": 0.993,
+    "floor_used": false,
+    "cipher_markup": "**",
+    "summary": "Three judges of the civil Rota sit until the new criminal judges come. Corona is on the way to Saluzzo. The 40 galleys from Naples, more than three months on the coast, make many Genoese fear for their freedom; Doria advises that the men embark or the galleys leave.",
+    "note": "282 of 284 cipher words are sure with the values added in this folder (99.3%); with the values published before alone, 261 (91.9%); without the values added from one place, 277 (97.5%). COUNT.txt."
+   }
+  ]
+ }
+}
