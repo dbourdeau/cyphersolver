@@ -1,6 +1,6 @@
 # "N." to Landgrave Philip of Hesse, Cracow, 20 December [1532]: a letter partly in cipher
 
-Status: read in part (state left to the maintainers). With the period glosses written over the cipher, 183 of 187 cipher words (0.979), see "Recount of 31 December 2026". From the image alone 102 of 187 cipher words (0.545); 140 (0.749) when a doubtful sign is settled by the sentence. **The whole letter was understood in 1532:** the solution is written above the lines, and the Hessian chancery made a clear copy (f. 66). The reading here is therefore complete; the count says how much of it the signs alone support.
+Status: read in part (state left to the maintainers). With the period glosses written over the cipher, 167 of 187 cipher words (0.893), or 183 (0.979) if one letter off is allowed; see "Recount of 31 December 2026". From the image alone 102 of 187 cipher words (0.545); 140 (0.749) when a doubtful sign is settled by the sentence. **The whole letter was understood in 1532:** the solution is written above the lines, and the Hessian chancery made a clear copy (f. 66). The reading here is therefore complete; the count says how much of it the signs alone support.
 
 New are the key, the transcription and the translation. The file is online; catalogue 562 says "Not digitised".
 
@@ -36,8 +36,8 @@ Daniel Bourdeau decided in PR #4889 that a word counts as read when it is writte
 | of 187 cipher words | | | holes |
 |---|---|---|---|
 | by the signs alone (`count.py`, as before) | 102 | 0.545 | 85 |
-| with the gloss, where the signs can give exactly that word | 167 | 0.893 | 20 |
-| with the gloss, one letter missing, too many or different in the cipher | **183** | **0.979** | **4** |
+| with the gloss, where the signs can give exactly that word (the count in `profile.json`) | **167** | **0.893** | **20** |
+| with the gloss, one letter missing, too many or different in the cipher | 183 | 0.979 | 4 |
 | the same, with the shapes of the blind copies 2 and 3 only | 176 | 0.941 | 11 |
 
 - **Still open (4).** *schmaltzen* (f64r.L03.2), *grenitz* (f64r.L22.1), *genitzhern* (f64r.L23.3) and *weysch* (f64r.L33.2): the signs, as read, are two letters or more away from the gloss.
