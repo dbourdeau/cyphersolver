@@ -79,9 +79,12 @@ before a commit that touches `catalogue.json`. The SessionStart audit (section L
   without a pull request or an issue is not seen by it: tell Daniel, so that he can write to George.
 - Everything on World War I ciphers or his website goes to ww1.ciphers@gmail.com, never to his own address (his request, 26 Dec
   2026). Never write `@` and his GitHub login in a World War I issue, pull request or comment: GitHub mails his own address.
-- `python tools/ww1_sync.py` compares our entries with his Undeciphered page (one request) and dates them; `--look N --write`
-  records what left the list, with his credit line. Run it before a batch of World War I work and before adding a case. Never
-  retrieve his message pages in bulk: his terms ask for written permission. Messages of his we do not hold are reported, not added.
+- `python tools/ww1_poll.py` keeps us in step with his site (his request of 31 Dec 2026; permission for automated comparison:
+  https://www.ww1ciphers.com/terms#cyphersolver, no AI training, no republication). `sync`, twice a week, lists where his readings
+  or credits are ahead of ours; `unsolved`, weekly, lists his unsolved messages we do not hold. The steps for an agent are in
+  `research/ww1_sync/README.md`. Run `sync` before a batch of World War I work. `ww1_sync.py` holds the shared wording only.
+- He calls a message deciphered when his page has a decryption section and more than 75% of the text is read. Our read bar stays 95%
+  of the words, measured. Where they differ, say both on the page: deciphered there, by whom, with the link, and what our own key reads.
 
 ## Outcome method and priorities
 
