@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""zarnica1920 — Five Cheka telegrams of May and June 1920 in the syllabic cipher "Zarnica"
+"""zarnica1920no3101 — six Soviet telegrams of May and June 1920 in the syllabic cipher "Zarnica", one key.
+9582 is telegram no. 3101 (files in this folder; CAW-WBH I.301.8.653/4). no1 to no9 are the five telegrams in texts/
 (CAW-WBH I.301.8.655/5, matched with the Polish Cipher Bureau's 1920 texts in I.301.8.649/6).
 
 Run directly:
@@ -18,16 +19,17 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-ORDER = ["no1", "no2", "no4", "no7", "no9"]
+FIVE = ["no1", "no2", "no4", "no7", "no9"]   # texts/, groups of four digits
+ORDER = ["9582"] + FIVE
 ALPHA = "абвгдежзийклмнопрстуфхцчшщыьэюя"
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {
-    "key": "key.tsv (95-pair cross-validated strict key; single-telegram 46, 76 and no. 3101 typed-text 36, 71 excluded from strict decode)",
-    "transcription": "texts/*/transcription.txt",
-    "reading": "texts/*/reading.md (from words.tsv)",
+    "key": "key.tsv (values from the interlinear or from another telegram; 36 and 71 rest on the typed text of no. 3101 and are not used)",
+    "transcription": "transcription.txt; texts/*/transcription.txt",
+    "reading": "reading.tsv; texts/*/reading.md (from words.tsv)",
 }
-EXCLUDED_FROM_SUMS = {"profile.json", "NOTES.md", "PRIOR_ART.md", "README.md", "SHA256SUMS.txt"}
+EXCLUDED_FROM_SUMS = {"profile.json", "NOTES.md", "PRIOR_ART.md", "SHA256SUMS.txt"}
 
 # Bijective 2-letter ASCII transport for docs/_replay.py (avoiding j and v which _replay.py folds)
 LATIN_ENC = {
@@ -72,13 +74,66 @@ def load_keys():
             full[p] = val
         else:
             assert p == "37" and r["value"] == "", r
-        if src in ("gloss_p23", "cross_telegram"):
+        if src in ("interlinear", "other telegrams"):
             strict[p] = val
     assert len(strict) == 95 and len(full) == 99
-    return strict, full
+    # For no. 3101 every value from another telegram counts, also 46 and 76; its own typed text (36, 71) does not.
+    k3101 = {r["pair"]: full[r["pair"]] for r in krows if r["source"] not in ("typed text", "open")}
+    assert len(k3101) == 97
+    return strict, full, k3101
 
 
-K_STRICT, K_FULL = load_keys()
+K_STRICT, K_FULL, K_3101 = load_keys()
+
+
+def parse_3101():
+    """Segments of digit pairs of no. 3101, five-digit groups; group 23098, sent twice running, is used once."""
+    segs, prev = [""], None
+    for line in read("transcription.txt").splitlines():
+        if line.startswith("#"):
+            continue
+        for t in re.findall(r"<[^>]*>|\S+", line):
+            if t[0] == "<":
+                if segs[-1]:
+                    segs.append("")
+            elif not (t == prev == "23098"):
+                segs[-1] += re.sub(r"[lf.]", "?", t)
+                prev = t
+    return [[s[i:i + 2] for i in range(0, len(s), 2)] for s in segs if s]
+
+
+# word spaces of no. 3101 received with a wrong or broken figure: (segment, pair number) -> pair as received
+DAMAGED_SPACES = {(1, 230): "95", (2, 36): "75", (3, 43): "86", (4, 43): "?5"}
+
+
+def words_3101():
+    """The 79 words of reading.tsv, each checked against the figures and the key: [(units, status, reading)]."""
+    segs = parse_3101()
+    rows = ["".join(K_3101.get(p, f"[{p}]") for p in s) for s in segs]
+    assert "\n".join(rows) + "\n" == read("decryption.txt"), "decryption.txt mismatch on 9582"
+    used = [set() for _ in segs]
+    out = []
+    rrows = list(csv.DictReader(read("reading.tsv").splitlines(), delimiter="\t"))
+    for idx, r in enumerate(rrows, 1):
+        assert int(r["no"]) == idx, r
+        s, a, b = int(r["segment"]) - 1, int(r["pairs_from"]) - 1, int(r["pairs_to"])
+        pairs = segs[s][a:b]
+        used[s].update(range(a, b))
+        assert " ".join(pairs) == r["received"], (idx, pairs, r)
+        assert "".join(K_3101.get(p, f"[{p}]") for p in pairs) == r["key_output"], (idx, r)
+        if r["status"] == "exact":
+            # a broken pair at the very end of a segment stands after the word, not in it (words 43 and 68)
+            while pairs[-1] not in K_3101:
+                pairs = pairs[:-1]
+            word = "".join(K_3101[p] for p in pairs)
+            assert word == r["reading"].replace(" […]", ""), (idx, word, r)
+        else:
+            assert r["status"] == "hole" and "[" in r["reading"], (idx, r)
+        out.append(([(p, K_3101[p].lower() if p in K_3101 else "?") for p in pairs], r["status"], r["reading"]))
+    for s, seg in enumerate(segs):
+        for i, p in enumerate(seg):
+            assert i in used[s] or p == "85" or DAMAGED_SPACES.get((s + 1, i + 1)) == p, (s + 1, i + 1, p)
+    return out
 
 
 def parse_transcription(doc_id: str):
@@ -147,8 +202,13 @@ def audit(write: bool = False) -> dict:
         by_doc[r["doc"]].append(r)
 
     counts = {}
+    w3101 = words_3101()
+    n = sum(st == "exact" for _, st, _ in w3101)
+    assert (n, len(w3101)) == (56, 79), (n, len(w3101))
+    counts["9582"] = {"cipher_words": 79, "exact_a": n, "holes_a": 79 - n, "share_a": round(n / 79, 6),
+                      "read_b": None, "state": "read in part"}
     all_holes = []
-    for doc_id in ORDER:
+    for doc_id in FIVE:
         segs, groups, units = parse_transcription(doc_id)
         exp_dec = expected_decryption(segs)
         assert read(f"texts/{doc_id}/decryption.txt") == exp_dec, f"decryption.txt mismatch on {doc_id}"
@@ -243,10 +303,9 @@ def audit(write: bool = False) -> dict:
                 assert (t["cipher_words"], t["holes"], t["read_share"], t["state"]) == (
                     c["cipher_words"], c["holes_a"], c["share_a"], c["state"]
                 ), (t, c)
-                assert "reading_review" not in t
             tot_a = sum(c["exact_a"] for c in counts.values())
             tot_w = sum(c["cipher_words"] for c in counts.values())
-            assert (tot_a, tot_w) == (415, 551)
+            assert (tot_a, tot_w) == (471, 630)
             assert out["fraction_read"] == round(tot_a / tot_w, 6)
 
         if (ROOT / "SHA256SUMS.txt").exists():
@@ -276,12 +335,16 @@ def audit(write: bool = False) -> dict:
 
 
 def mechanical():
-    out = []
-    for doc_id in ORDER:
+    out = [("9582", [[(p, transport(val)) for units, _, _ in words_3101() for p, val in units]])]
+    for doc_id in FIVE:
         _, _, units = parse_transcription(doc_id)
         m_units = [(p, transport(val)) for p, val in units]
         out.append((doc_id, [m_units]))
     return out
+
+
+def hole(mech: str) -> str:
+    return "[" + "".join("#" if ch == "?" else "#" * len(transport(ch)) for ch in mech) + "]"
 
 
 def reading():
@@ -290,15 +353,16 @@ def reading():
     by_doc = collections.defaultdict(list)
     for r in wrows:
         by_doc[r["doc"]].append(r)
-    res = {}
-    for doc_id in ORDER:
+    res = {"9582": " ".join(
+        transport("".join(v for _, v in units)) if st == "exact" else hole("".join(v for _, v in units))
+        for units, st, _ in words_3101())}
+    for doc_id in FIVE:
         toks = []
         for r in by_doc[doc_id]:
             if r["kind"] == "exact":
                 toks.append(transport(r["strict_reading"]))
             else:
-                parts = ["#" if ch == "?" else "#" * len(transport(ch)) for ch in r["mechanical"]]
-                toks.append("[" + "".join(parts) + "]")
+                toks.append(hole(r["mechanical"]))
         res[doc_id] = " ".join(toks)
     return res
 
@@ -308,8 +372,8 @@ if __name__ == "__main__":
     res = audit(write=write_mode)
     for d_id in ORDER:
         c = res[d_id]
-        print(
-            f"{d_id:4s}: (a) strict {c['exact_a']:3d}/{c['cipher_words']:3d} ({c['share_a']:.2%}) | "
-            f"(b) with contemp {c['read_b']:3d}/{c['cipher_words']:3d} ({c['share_b']:.2%}) -> {c['state']}"
-        )
-    print("zarnica1920 replay check: PASS ((a) strict 415/551 = 75.32%; (b) with contemporary text 424/551 = 76.95%)")
+        line = f"{d_id:4s}: (a) strict {c['exact_a']:3d}/{c['cipher_words']:3d} ({c['share_a']:.2%})"
+        if c["read_b"] is not None:
+            line += f" | (b) with the text of the time {c['read_b']:3d}/{c['cipher_words']:3d} ({c['share_b']:.2%})"
+        print(line + f" -> {c['state']}")
+    print("replay check: PASS (six telegrams, (a) strict 471/630 = 74.76%; the five in texts/: 415/551, (b) 424/551)")

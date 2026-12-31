@@ -1,10 +1,12 @@
-# Prior-Art Search — `zarnica1920` (CAW-WBH I.301.8.655/5 and I.301.8.649/6)
+# Prior-art search for the five telegrams in `texts/` (CAW-WBH I.301.8.655/5 and I.301.8.649/6)
+
+For no. 3101 (catalogue 9582) see `NOTES.md`.
 
 The Polish Cipher Bureau read these telegrams in 1920 and found the key; what is added is the cipher sheets, the parts its text leaves out or got wrong, and the added key values.
 
 ## Summary
 
-All five telegrams (`no1`, `no2`, `no4`, `no7`, `no9`) were deciphered in 1920 by the Polish Cipher Bureau (`CAW-WBH I.301.8.649, part 6`, PDF pp. 61-62, 64, 69, 71, 72; interlinear glosses on `I.301.8.655, part 5`, PDF pp. 19, 23, 25, 27-28, 30, 35, 37). In modern work, Daniel Bourdeau identified the pencil interlinear on `655/5 PDF p. 23` and matched `649/6 PDF p. 63` (Zarnica No. 8) to `653/4 PDF pp. 37-39` (`research/hunt_2026-12-23/wbh_z1`, catalogue `9582`), and Andrew Sabo with Claude transcribed and read no. 3101 (`targets/zarnica1920no3101`, issue `#3844`). No modern edition, catalogue entry or deposit was found to transcribe or match the cipher sheets of Zarnica Nos. 1, 2, 4, 7, or 9 (`655/5 pp. 16, 18-21, 23-30, 32-39`), the unglossed pages `p. 24`, `p. 25 L07-L28`, `p. 29`, `p. 36`, `p. 16`, `p. 38`, the unread sheet `p. 22`, the key corrections `07 = ЛУ` and `19 = ОБ`, or the 13 added syllabic pairs.
+All five telegrams (`no1`, `no2`, `no4`, `no7`, `no9`) were deciphered in 1920 by the Polish Cipher Bureau (`CAW-WBH I.301.8.649, part 6`, PDF pp. 61-62, 64, 69, 71, 72; interlinear glosses on `I.301.8.655, part 5`, PDF pp. 19, 23, 25, 27-28, 30, 35, 37). In modern work, Daniel Bourdeau identified the pencil interlinear on `655/5 PDF p. 23` and matched `649/6 PDF p. 63` (Zarnica No. 8) to `653/4 PDF pp. 37-39` (`research/hunt_2026-12-23/wbh_z1`, catalogue `9582`), and Andrew Sabo with Claude transcribed and read no. 3101 (this folder, issue `#3844`). No modern edition, catalogue entry or deposit was found to transcribe or match the cipher sheets of Zarnica Nos. 1, 2, 4, 7, or 9 (`655/5 pp. 16, 18-21, 23-30, 32-39`), the unglossed pages `p. 24`, `p. 25 L07-L28`, `p. 29`, `p. 36`, `p. 16`, `p. 38`, the unread sheet `p. 22`, the key corrections `07 = ЛУ` and `19 = ОБ`, or the 13 added syllabic pairs.
 
 ## Sources and queries checked (30 December 2026)
 

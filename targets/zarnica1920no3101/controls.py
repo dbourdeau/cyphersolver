@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Self-contained 200-shuffle control test for zarnica1920 (no external file paths).
+"""Self-contained 200-shuffle control test for the five telegrams in texts/ (no external file paths).
 Evaluates each of the five telegrams (full best reception and unglossed slice) plus the
 unread bonus sheet CAW I.301.8.655/5 p. 22 against 200 random shuffles of the key
 (85 fixed as word space), scored by a Laplace-smoothed Russian character 3-gram model
@@ -212,7 +212,7 @@ def main():
     krows = list(csv.DictReader((ROOT / "key.tsv").read_text(encoding="utf-8").splitlines(), delimiter="\t"))
     k_gloss = {"85": " "}
     for r in krows:
-        if r["source"] == "gloss_p23" and r["pair"] != "85":
+        if r["source"] == "interlinear" and r["pair"] != "85":
             k_gloss[r["pair"]] = r["value"]
 
     slices = [
