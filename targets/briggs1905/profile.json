@@ -148,11 +148,12 @@
   ],
   "models": [
    "OpenAI ChatGPT (GPT-6) (contributor)",
-   "claude-opus-5-5 (review)"
+   "claude-opus-5-5 (review)",
+   "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
   ],
   "sessions": 1,
   "first_date": "2026-12-10",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -218,6 +219,16 @@
    "kind": "reading",
    "what": "Counted 16 of 22 Ormond Beach words and 28 of 30 Paso Robles words as exact. Context-assisted wording is marked in the reading files.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "key matching"
+   ],
+   "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) across all three postcards: unresized HCPortal 1092 master JPEGs (3468x2298) for 5317 and Duke/Gessler scans for ormond1907 and paso1908. Blind transcription frozen prior to opening repo files; 2x-4x zooms confirmed L3 F457d crossbar vs L7 746, L5 1f6297447 cursive f, L8 6h292 (6 visible under watermark, trailing period on card), L9 64 (open cursive 4), L10 l4v2 and abraded trailing flourish, plus all flagged uncertainties on ormond1907 and paso1908. Both replay.py scripts exited 0 (5317: 34/34; family strict count 78/86).",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "the cipher replaces only nine letters and leaves the others in clear: the test refits one value per cipher sign over an all-cipher text and cannot hold the 48 clear letters fixed; the key replays on all 34 cipher words, and the contributor's pattern check against Norvig's word lists finds one joint key"}, 
@@ -251,7 +262,8 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "1905 reading.md: 34 of 34 cipher words (same measurement). Later cards: 16 of 22 Ormond Beach and 28 of 30 Paso Robles, using the strict counts in later_cards/word_counts.tsv and the per-card ciphertext files. Family total 78 of 86.",
   "verification": [
-   "key confirms"
+   "key confirms",
+   "independent verification"
   ],
   "provenance": "mixed",
   "notes": "The transcription is the contributor's AI-assisted one; it was compared with the scan on 11 Dec 2026 (issue #1878) and all ten lines agree. The key was fitted to the card it reads; it replays exactly.",
@@ -315,6 +327,12 @@
     "date": "2026-12-12",
     "note": "Read both later cards with AI agents by applying Yoon’s published 1905 key. Image and contextual uncertainties are marked.",
     "covers": "the 1907 Ormond Beach and 1908 Paso Robles postcards"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-31",
+    "note": "Independent blind verification of 1905 Great Barrington card (HCPortal 1092 master JPEGs, 3468x2298) and both Duke/Gessler later cards (ormond1907, paso1908) (with Gemini in Antigravity)"
    }
   ],
   "key_file": "key.json",
