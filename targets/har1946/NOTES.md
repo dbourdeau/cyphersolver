@@ -4,6 +4,8 @@
 
 > **Changed after the PR review, 29 December 2026 (#4711).** The scan was compared again. Four words were given as the key wants them, not as typed: `іщьріщдсь` (Гологор[а]х, not `іщьріщдї`), `ценштв` in entry 3 (згин[ув], not `ценшжд`), `іісбпи` in entry 4 (згин[у]в, not `іісбхи`), and the last letter of the transfer line (a blot without a breve, not `й`). The subtitle `Днхкі лнафи` was added as "Вик[а]з же[р]тв" (list of victims): 8 of 10 letters fit the key at phase 0, `к` stands for `о` and `а` (or a blot) for `д`. The count went from 44 to 40 of 51.
 
+> **The names.** The report is a page of a security-service file about private people, whose families may be living. Their surnames and forenames are given by initials, and their birth dates by the year, in every file of this folder (maintainers, 31 December 2026). Cover names are kept. The cipher signs are kept as they stand on the sheet; the masked words were exact before they were masked and are counted so.
+
 ## Document & Source
 - **Archive & shelfmark:** Sectoral State Archive of the Security Service of Ukraine (ГДА СБУ), Kyiv, f. 13, spr. 376, vol. 49, doc. 49-091, f. 312.
 - **Online scan:** Electronic Archive of the Ukrainian Liberation Movement (`avr.org.ua`), record [6487](https://avr.org.ua/viewDoc/6487) (1 typewritten carbon-copy leaf, faint/smudged in several lines).
@@ -18,10 +20,10 @@
 
 ## Decrypted Content
 - **Subtitle:** probably "List of victims" (`Днхкі лнафи` = `Вик[а]з же[р]тв`).
-- **Entry 1:** `[...] Mykhailo`, pseud. **Chavun** (`щжкжп`), born 7 May 1921 in **Ostrivchyk** (Krasne district, Lviv oblast), OUN member since 1941, UPA platoon leader and battalion gendarmerie (1944), from March 1945 co-worker (`співпра[...]м`) of the district SB cell (`окружного звена СБ`), **perished in the village of [...]** (`згинув в с. [...]`) in Brody district.
-- **Entry 2:** `[...] Yaroslav`, pseud. **Oleh**, born 6 July 1925 in **Holohory** (Krasne district), OUN member since 1941, **perished** as **super-district SB officer** (`Згинув надрайоновий СБ`) on 24 December 1945 in Novosilky.
-- **Entry 3:** **Stepan Zheliasko** (`Ийцмусщ` = `Желяско`, seamlessly continuing into `ефйюоп` = `Степан`), pseud. **Zenko** (`цжфхв`), born 12 September 1926 in **Holohirky** (`д т.лвнхлштсс` -> `в [с]. Гологірки`, clerk slip `т.` for `ш.`), Krasne district, OUN member since 1943, **district SB [officer], perished** (`районовий СБ згинув`, preceded by an overtyped false start on the carbon copy) on 9 March 1946 in Liashky Korolivski (Hlyniany district).
-- **Entry 4:** **Dmytro Romanyshyn**, born 28 October 1921 in **s. Yavora** (`у.еквтж`), pseud. **Malyi** (`ожцчл`), OUN member since 1941, **collaborator of the super-district SB cell; perished** (`Співробітник надрайонового звена СБ. Згинув`) in Brody district on 3 February 1946.
+- **Entry 1:** `[...] M.`, pseud. **Chavun** (`щжкжп`), born 1921 in **Ostrivchyk** (Krasne district, Lviv oblast), OUN member since 1941, UPA platoon leader and battalion gendarmerie (1944), from March 1945 co-worker (`співпра[...]м`) of the district SB cell (`окружного звена СБ`), **perished in the village of [...]** (`згинув в с. [...]`) in Brody district.
+- **Entry 2:** `[...] Ya.`, pseud. **Oleh**, born 1925 in **Holohory** (Krasne district), OUN member since 1941, **perished** as **super-district SB officer** (`Згинув надрайоновий СБ`) on 24 December 1945 in Novosilky.
+- **Entry 3:** **S. Zh.** (surname and forename run on without a break), pseud. **Zenko** (`цжфхв`), born 1926 in **Holohirky** (`д т.лвнхлштсс` -> `в [с]. Гологірки`, clerk slip `т.` for `ш.`), Krasne district, OUN member since 1943, **district SB [officer], perished** (`районовий СБ згинув`, preceded by an overtyped false start on the carbon copy) on 9 March 1946 in Liashky Korolivski (Hlyniany district).
+- **Entry 4:** **D. R.**, born 1921 in **s. Yavora** (`у.еквтж`), pseud. **Malyi** (`ожцчл`), OUN member since 1941, **collaborator of the super-district SB cell; perished** (`Співробітник надрайонового звена СБ. Згинув`) in Brody district on 3 February 1946.
 - **Transfer:** Transferred from district 25.VIII to district 20.VII: 1. **Chaban to [post of] district SB [referent]** (`Чабан на районового СБ`).
 
 ## Transcription Notes & Slips
@@ -33,9 +35,9 @@
 ## Remaining gaps
 - **Subtitle (2 words, `Днхкі лнафи.`):** "Вик[а]з же[р]тв" with two letters that do not fit; both words count as not exact (`ambiguous`).
 - **Slips and blots (5 words):** `т.` for `ш.` and `ценштв` in entry 3, `іщьріщдсь` in entry 2, `іісбпи` in entry 4, the last letter of the transfer line. The sense is clear; the words are bracketed.
-- **Entry 1 surname (1 word, `М?цйщ?амню`, 10 letters):** Medial letters are blurred by carbon bleed and do not give the surname letter by letter (`illegible`). Кульчицький would be `мюцнщнднмнф`; the sheet agrees with it in the clear letters at the start (`М`, `ю`, `ц`, `щ`) but is one letter shorter. This is a guess and is not in the reading.
+- **Entry 1 surname (1 word, `М?цйщ?амню`, 10 letters):** Medial letters are blurred by carbon bleed and do not give the surname letter by letter (`illegible`). A guess at the surname is not recorded here.
 - **Entry 1 line 4 medial tail (`і????х`, 6 letters) and line 5 Brody-district village (`о?????`, 6 letters) (2 words):** Heavily smeared carbon ink obscures the interior letters (`illegible`).
-- **Entry 2 surname (1 word, `Ахш?м`, 5 letters):** Fourth letter is blurred (`Ахшом`/`Ахшем`/`Ахшсм`); phase 0 gives `Яон?к`, phase 3 gives `Мус?я`, neither securely confirmed as the surname (`ambiguous`).
+- **Entry 2 surname (1 word, `Ахш?м`, 5 letters):** Fourth letter is blurred; neither phase 0 nor phase 3 gives a secure surname (`ambiguous`).
 
 ## Escalation
 - A higher-resolution scan or physical inspection of HDA SBU f. 13, spr. 376, vol. 49, f. 312 (or a ribbon copy in another OUN/UPA archive file) would resolve the smeared letters in Entry 1 (surname, `і????х`, Brody village) and Entry 2 (surname) and clarify the subtitle `Днхкі лнафи.`.

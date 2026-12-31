@@ -143,7 +143,7 @@
    "id": "s582L",
    "read": "read in part",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 582 (= 585), left page",
-   "date": "1774? (clear text cites the 6 Jul 1771 convention; not settled)",
+   "date": "8 Oct 1774 (letter No 1: the text runs on from scan 584)",
    "year": 1774,
    "country": "Poland-Lithuania",
    "route": "Warsaw -> Spa (Jacek Ogrodzki to Psarski)",
@@ -177,7 +177,7 @@
    "id": "s582R",
    "read": "read in part",
    "shelfmark": "AGAD Warszawa, Zbiór Popielów 84, scan 582 (= 585), right page",
-   "date": "1774? (as s582L)",
+   "date": "8 Oct 1774 (letter No 1, as s582L)",
    "year": 1774,
    "country": "Poland-Lithuania",
    "route": "Warsaw -> Spa (Jacek Ogrodzki to Psarski)",
@@ -593,21 +593,28 @@
    "kind": "verification",
    "what": "Issue #2635 (Vincent Johansson, OrjanLax345, AI-assisted): three of the four holes of page B (s584) closed with key v5 unchanged, checked on the _max scan at the round-14 review. L04 g8 is 1055 (Hrabia de Vergennes), not 1035 Prusacy: sure. L10 last group is 180 nie, not 1010 (the 8 is one two-humped sign, as in 684): {stanie}, the cut of 684 left out. L09 620c read as a slip for 630c: {należy}. Page B by words 132 of 143 sure (0.923), 140 with probable, one hole (1019 79 109). The contributor's 145-word count adds the name after the clear-coded 'Hrabi de' and is not used; his L05 hundreds-slip (139 111 138 for 339 311 338) is recorded, cas and possible stay restored.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "PR #5568 (Krzysztof Atlasiewicz, with Claude): the three letters transcribed again, copied a second time blind by AI, decoded with key v5 unchanged and read in sentences with an English translation. Review count: 1,022 of 1,139 cipher words (No 1 416 of 457, No 2 377 of 414, No 3 229 of 268); 28 of 3,050 groups are read otherwise than written and count as holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "the cabinet key given to Psarski on 12 Aug 1774, filed in ZbPop 454 (scans 22-26), was matched to Ogrodzki's 1774 letters in ZbPop 84 and applied; no reading builds sentences yet and no read share is measured; blind strict judges found groups in sense on six judged pages, three at or above the 65% line (s589L 367/495 = 74.1%, s587R 240/349 = 68.8%, s582R 195/289 = 67.5%) and three under it (s587L 90/141 = 63.8%, s584 218/352 = 61.9%, s582L 389/605 = 64.3%)",
+  "method_basis": "the cabinet key given to Psarski on 12 Aug 1774, filed in ZbPop 454 (scans 22-26), was matched to Ogrodzki's 1774 letters in ZbPop 84 and applied; the three letters are read in sentences in lot1/ (Krzysztof Atlasiewicz, PR #5568), 1,022 of 1,139 cipher words by the key alone; earlier, blind strict judges found groups in sense on six judged pages, three at or above the 65% line (s589L 367/495 = 74.1%, s587R 240/349 = 68.8%, s582R 195/289 = 67.5%) and three under it (s587L 90/141 = 63.8%, s584 218/352 = 61.9%, s582L 389/605 = 64.3%)",
   "contribution": [
    "transcription",
    "catalogue correction",
    "sender or date identified"
   ],
-  "fraction_read_source": "none: no read share has been measured. No reading file builds sentences yet (READING_R4_PL.md is the decode with the judge's NOT runs as holes, no word division restored), so there is nothing to count words from. The value filed until 4 Dec 2026, 1.0, was key coverage (1,595 of 1,595 non-null groups of decode/r4/dec_*.txt carry a key value), not a read share; key coverage is in codes_open. The blind judge's group share is fraction_coherent.",
+  "fraction_read_source": "lot1/: 1,022 of 1,139 cipher words of the three letters (No 1 416 of 457, No 2 377 of 414, No 3 229 of 268), counted in the review of PR #5568 against the unedited decryptions; corrected groups are holes. The entry s584 is part of No 1 and is not added. The value filed until 4 Dec 2026, 1.0, was key coverage (1,595 of 1,595 non-null groups of decode/r4/dec_*.txt carry a key value), not a read share; key coverage is in codes_open. The blind judge's group share is fraction_coherent.",
   "fraction_read_unit": "words",
-  "fraction_read": "unknown",
+  "fraction_read": 0.897,
+  "fraction_read_method": "measured",
   "fraction_coherent": 0.6533,
   "codes_open": {
    "open": 1,
@@ -666,9 +673,16 @@
     "note": "re-read three holes of page B (s584) on the scan: L04 1055 Vergennes, L10 180, L09 620c for 630c; 132 of 143 words sure",
     "date": "2026-12-17",
     "source": "issue #2635"
+   },
+   {
+    "who": "atlasiewicz",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "With Claude (Anthropic). Continuous reading and English translation of the three letters, transcription of all cipher pages with a second blind AI copy, order of the leaves (lot1/). Key v5 used unchanged.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5568"
    }
   ],
-  "notes": "AI work, not checked by a person. Class 'read in part' as ruled in #1239 (review round 6). The independent audit of PR #1227 (4 Dec 2026, after that snapshot) found that fraction_read 1.0 was key coverage, not a read share; fraction_read is now 'unknown'. The audit proposes class 'not read'; that is left for the maintainers to rule. fraction_coherent = blind judge R4 pooled 1042/1595 = 0.6533, a group share, not a word share. Per page, three of six judged pages fall under the 65% line (s587L 63.8%, s584 61.9%, s582L 64.3%) and three are at or above it (s589L 74.1%, s587R 68.8%, s582R 67.5%); of the four pre-registered R4 pages two pass and two fail. Forking paths disclosed in NOTES.md. The 'matched control' in verification is the R4 control (key shuffles stratified by band), pre-registered after three controls had failed on key shuffles (R1 scorer v1 rank 4,151 / 4,098; scorer v2 1,054 / 1,049; the pre-registered R1 word-coverage control 415 / 389); under unstratified key shuffles the pooled R4 rank is 12 / 8 (per page 65/47, 85/70, 11/8, 22/14). It shows the key beats shuffles that keep each band's values, not any shuffle of its values. Page B (s584 L02-L17) is recorded as read from 6 Dec 2026 by the owner's ruling that a result above 95% is read, at the blind judge's GROUP share 337/352 = 95.74% in the fresh full pass of PR #1325 (it is a share of groups judged sense, not a share of words; no reading file with word division or translation exists for it; the judge's 11 borderline SENSE groups taken out give 326/352 = 92.6%). The other seven documents stay read in part and the target stays read in part; fraction_read stays unknown because no word count exists.",
+  "notes": "AI work, not checked by a person. Class 'read in part' as ruled in #1239 (review round 6). The independent audit of PR #1227 (4 Dec 2026, after that snapshot) found that fraction_read 1.0 was key coverage, not a read share; fraction_read was then set to 'unknown'. The audit proposes class 'not read'; that is left for the maintainers to rule. fraction_coherent = blind judge R4 pooled 1042/1595 = 0.6533, a group share, not a word share. Per page, three of six judged pages fall under the 65% line (s587L 63.8%, s584 61.9%, s582L 64.3%) and three are at or above it (s589L 74.1%, s587R 68.8%, s582R 67.5%); of the four pre-registered R4 pages two pass and two fail. Forking paths disclosed in NOTES.md. The 'matched control' in verification is the R4 control (key shuffles stratified by band), pre-registered after three controls had failed on key shuffles (R1 scorer v1 rank 4,151 / 4,098; scorer v2 1,054 / 1,049; the pre-registered R1 word-coverage control 415 / 389); under unstratified key shuffles the pooled R4 rank is 12 / 8 (per page 65/47, 85/70, 11/8, 22/14). It shows the key beats shuffles that keep each band's values, not any shuffle of its values. Page B (s584 L02-L17) is recorded as read from 6 Dec 2026 by the owner's ruling that a result above 95% is read, at the blind judge's GROUP share 337/352 = 95.74% in the fresh full pass of PR #1325 (it is a share of groups judged sense, not a share of words; no reading file with word division or translation exists for it; the judge's 11 borderline SENSE groups taken out give 326/352 = 92.6%). The other seven documents stay read in part and the target stays read in part. Since PR #5568 fraction_read is a word count over the three letters (lot1/).",
   "first_break": "unpublished prior",
   "texts": [
    {
@@ -693,6 +707,114 @@
     },
     "summary": "Durand, French minister at St Petersburg, offers Psarski his friendship and a recommendation in Paris; Vergennes is well disposed; Psarski should meet Monet, the King's man in Paris, accredited to d'Aiguillon and still corresponding after his fall.",
     "note": "read_share is by words (README read bar), page B lines 2-17 only; key v5 and decode.py unchanged (--dash ignore: line-initial dashes read as line marks). The document's read status in documents[] (group share, owner's ruling of 6 Dec 2026) is not changed."
+   },
+   {
+    "doc": [
+     "s584",
+     "s582L",
+     "s582R"
+    ],
+    "label": "No 1, Warsaw, 8 October 1774 (scans 584, 585)",
+    "transcription": [
+     "lot1/transcriptions/s584.txt",
+     "lot1/transcriptions/s585L.txt",
+     "lot1/transcriptions/s585R.txt"
+    ],
+    "decryption": [
+     "lot1/decryptions/s584.txt",
+     "lot1/decryptions/s585L.txt",
+     "lot1/decryptions/s585R.txt"
+    ],
+    "reading": "lot1/texts-polish.md",
+    "translation": "lot1/texts-english.md",
+    "cipher_markup": "*",
+    "reading_section": "List nr 1",
+    "language": "pl",
+    "state": "read in part",
+    "cipher_words": 457,
+    "holes": 41,
+    "read_share": 0.91,
+    "summary": "Ogrodzki tells Psarski how to reach the French minister Vergennes in Paris, through Durand and Monet, speaking only as a private person. He reports the answers of the Austrian and Prussian envoys on the border maps and two conferences about the borders.",
+    "note": "Counted in the review of PR #5568: each cipher word of the reading was compared letter by letter with the unedited decryption; accents, y/i/j and u/v/w are not counted as differences. A word with a corrected group, a supplied or dropped letter, or a mark is a hole. The place where the cipher leaves out a verb is counted as one hole. Lines 1-17 are also the text of the entry s584, which is not counted a second time. Scan 585 is the same page as scan 582.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5568 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-30",
+     "note": "The whole decryption and reading were read: continuous Polish with a French sentence. 416 of 457 cipher words by the key alone. One verb is missing in the cipher and one supplied \"nie\" reverses a word."
+    }
+   },
+   {
+    "doc": [
+     "s586R",
+     "s587L",
+     "s587R"
+    ],
+    "label": "No 2, Warsaw, 5 November 1774 (scans 586 right, 587)",
+    "transcription": [
+     "lot1/transcriptions/s586R.txt",
+     "lot1/transcriptions/s587L.txt",
+     "lot1/transcriptions/s587R.txt"
+    ],
+    "decryption": [
+     "lot1/decryptions/s586R.txt",
+     "lot1/decryptions/s587L.txt",
+     "lot1/decryptions/s587R.txt"
+    ],
+    "reading": "lot1/texts-polish.md",
+    "translation": "lot1/texts-english.md",
+    "cipher_markup": "*",
+    "reading_section": "List nr 2",
+    "language": "pl",
+    "state": "read in part",
+    "cipher_words": 414,
+    "holes": 37,
+    "read_share": 0.911,
+    "summary": "The King has written to Monet that France's neglect of his warnings over ten years helped to cause Poland's misfortunes. The Hetman has brought 50,000 of 200,000 roubles for the Mohylew estates. Prussian troop movements look like a plan.",
+    "note": "Counted in the review of PR #5568: each cipher word of the reading was compared letter by letter with the unedited decryption; accents, y/i/j and u/v/w are not counted as differences. A word with a corrected group, a supplied or dropped letter, or a mark is a hole.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5568 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-30",
+     "note": "The whole decryption and reading were read: continuous Polish with scattered holes. 377 of 414 cipher words by the key alone."
+    }
+   },
+   {
+    "doc": [
+     "s589L",
+     "s589R"
+    ],
+    "label": "No 3, Warsaw, 23 November 1774 (scan 589)",
+    "transcription": [
+     "lot1/transcriptions/s589L.txt",
+     "lot1/transcriptions/s589R.txt"
+    ],
+    "decryption": [
+     "lot1/decryptions/s589L.txt",
+     "lot1/decryptions/s589R.txt"
+    ],
+    "reading": "lot1/texts-polish.md",
+    "translation": "lot1/texts-english.md",
+    "cipher_markup": "*",
+    "reading_section": "List nr 3",
+    "language": "pl",
+    "state": "read in part",
+    "cipher_words": 268,
+    "holes": 39,
+    "read_share": 0.854,
+    "summary": "The border commissioners are in dispute: the Austrians refuse the Polish full power and want the border on the Vistula, the Prussians want to start almost two miles beyond the Noteć. Ogrodzki quotes the treaties of 1773 against both.",
+    "note": "Counted in the review of PR #5568: each cipher word of the reading was compared letter by letter with the unedited decryption; accents, y/i/j and u/v/w are not counted as differences. A word with a corrected group, a supplied or dropped letter, or a mark is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5568 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-30",
+     "note": "The whole decryption and reading were read: the sentences hold, but the clerk of this letter makes more slips. 229 of 268 cipher words by the key alone."
+    }
    }
   ]
  }

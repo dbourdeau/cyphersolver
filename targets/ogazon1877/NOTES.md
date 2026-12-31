@@ -1,9 +1,9 @@
-# ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and seventeen telegrams (catalogue 11497, 11498, 11482, 11484 p. 36 and others)
+# ogazon1877: the word code of the Mexican War Ministry, 1877-1879, and eighteen telegrams (catalogue 11497, 11498, 11482, 11484 p. 36 and others)
 
-Status: in progress. Decoded, not read: 309 of 430 cipher words sure (71.9%) in seventeen telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
+Status: in progress. Decoded, not read: 345 of 464 cipher words sure (74.4%) in eighteen telegrams; the others are probable, by their place in an alphabetical list and by the sense, or open.
 The key itself rests on clear copies of the time. No person has checked the images or the texts.
 
-30 December 2026: 12075-9 set to read: 25 of 27 cipher words, 2 holes, so it needs the short-text floor (under 40 words). Four of the seventeen telegrams are now read; the class of the folder stays decoded, not read.
+30 December 2026: 12075-9 set to read: 25 of 27 cipher words, 2 holes, so it needs the short-text floor (under 40 words). Five of the eighteen telegrams are now read; the class of the folder stays decoded, not read.
 
 From issues #4237 and #4252 by Joshua Farrow (warrofua) with Anthropic Claude, and #4348 and #4349 by tox5tox5 with Claude, all of 26 Dec 2026, CC BY 4.0.
 
@@ -25,11 +25,12 @@ AHSEDENA, Fondo Operaciones Militares, on Memórica México. The scans are linke
 | 11836-242 | exp. XI/481.4/11836, [PDF p. 242](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11836.pdf#page=242) | 13 August 1877 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 23 of 29 |
 | 11836-255 | exp. XI/481.4/11836, [PDF p. 255](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11836.pdf#page=255) | 27 August 1877 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 13 of 23 |
 | 11836-296 | exp. XI/481.4/11836, [PDF p. 296](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11836.pdf#page=296) | 5 November 1877 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 12 of 18 |
-| 11837-34 | exp. XI/481.4/11837, [PDF p. 34](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=34) | 29 January 1878 | Miguel Cuesta, Veracruz, to the Minister of War | - | 61 of 78 |
-| 11837-60 | exp. XI/481.4/11837, [PDF p. 60](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=60) | 6 February 1878 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 18 of 38 |
+| 11837-34 | exp. XI/481.4/11837, [PDF p. 34](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=34) | 29 January 1878 | Miguel Cuesta, Veracruz, to the Minister of War | - | 62 of 78 |
+| 11837-60 | exp. XI/481.4/11837, [PDF p. 60](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11837.pdf#page=60) | 6 February 1878 | Luis Mier y Terán, Veracruz, to the Minister of War | - | 20 of 38 |
 | 11677-9 | exp. XI/481.4/11677, [PDF p. 9](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11677.pdf#page=9) | 13 July 1878 | Mauro F. de Córdova, Chilpancingo, to the Minister of War | - | 18 of 31 |
 | 11772-10 | exp. XI/481.4/11772, [PDF p. 10](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11772.pdf#page=10) | 27 June 1878 | Mauro F. de Córdova, Chilpancingo, to the Minister of War | - | 2 of 7 |
 | 11686-148 | exp. XI/481.4/11686, [PDF p. 148](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11686.pdf#page=148) | 13 June 1879 | J. A. Flores, Tampico, to the Minister of War | - | 3 of 3, decipherment on the telegram |
+| 12032-77 | exp. XI/481.4/12032, [PDF p. 77](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12032.pdf#page=77) | 30 August 1878 | Luis Mier y Terán, Veracruz, to General Porfirio Díaz | - | 33 of 34, with the clear copy on p. 79 |
 
 12075-9 repeats the telegram of 15 July 1878 (exp. 9920 p. 55, catalogue 11482), which the Minister found "incomprensible". A clerk deciphered it in pencil on 22 July 1878 and left two gaps; it is read from his text (24 of 27 words). One word more comes from the first sending (30 December 2026): where the repeat has 3919, a damaged number, the first sending has 3915 (copied by the contributor, issue #4252, and seen on the scan by an AI agent on 30 December 2026), and 3915 is *fuerza* by the key (grade A; the repeat has it twice more, both times deciphered by the clerk). So 25 of 27, and 24 without the first sending.
 The answer to 11826-108 (p. 109, 14 July 1877), with six pencil glosses of the time, is copied in `witness_11826-109.txt` (PR #4265).
@@ -64,6 +65,8 @@ tox5tox5 found eight more telegrams of 1879 with clear copies (exps. 11678 and 1
 On 28 December 2026 (issue #4505, tox5tox5) a sixteenth telegram was added, 11686-148, in the numbering of Flores (F). It has 5715 = *ser*, which stood in the key as computed only, and one new word, 604 = *atacar* (614 in F).
 
 On 29 December 2026 (issue #4954, tox5tox5) a seventeenth telegram was added, 11772-10, in the numbering of Guerrero (CH). Two of its seven cipher words are sure, *cree* and *tropa*. *Neri*, *salga* and *población* are probable; 4699 and 5373 are open. It adds no word to the key.
+
+On 31 December 2026 (issue #5574, tox5tox5) an eighteenth telegram was added, 12032-77, in the numbering of Mier y Terán (M), with its clear copy. 33 of its 34 cipher words are sure. It gives seven new words and proves *sierra* (5889). One of them, 6919 = *Oaxaca*, also stands in 11837-34, which now has 62 of 78 words: *1º, 3º, 4º Libres de Oaxaca*. *sierra* stands twice in 11837-60, now 20 of 38. `key.tsv` has 6947 for *Oaxaca*. An AI agent compared the telegram and the clear copy with the scans; no person has.
 
 ## How far to trust it
 
@@ -106,7 +109,7 @@ In the review an AI agent opened pp. 4, 9, 11, 46, 96 and 171 of 12075 and pp. 3
 
 ## Remaining gaps
 
-- 121 words known only by place and sense, with a changed figure, or without a value - blocker: workable; each needs a telegram with a clear copy that has the word (*parque*, *tiro*, *pieza*, *gobernador*, *castigar*, *justicia*, *rebelde* ...)
+- 119 words known only by place and sense, with a changed figure, or without a value - blocker: workable; each needs a telegram with a clear copy that has the word (*parque*, *tiro*, *pieza*, *gobernador*, *castigar*, *justicia*, *rebelde* ...)
 - López's telegram of 11 June 1878 (11484, p. 42) and Cuéllar's of 7 February 1878 (exp. 11676 p. 34) - blocker: workable; two more numberings, one short telegram each; the text proposed for Cuéllar is in issue #4252 and is not taken in
 
 ## Escalation

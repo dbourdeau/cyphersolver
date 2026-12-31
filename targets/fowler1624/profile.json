@@ -1,0 +1,316 @@
+{
+ "schema_version": 1,
+ "target": "fowler1624",
+ "title": "Recipes in Hebrew letters by Henry Fowler, Minchinhampton, between 1602 and 1641",
+ "documents": [
+  {
+   "id": "f17v",
+   "read": "read",
+   "shelfmark": "Wellcome Collection, London, MS.757, f. 17v",
+   "date": "between 1602 and 1641",
+   "year": 1624,
+   "country": "England",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.wellcomecollection.org/image/b19616417_MS_757_0038.JP2/full/max/0/default.jpg",
+    "notes": "Contributor's agent; every cipher word compared with the page image in the review (AI agent). No person has checked it.",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "f18r",
+   "read": "read",
+   "shelfmark": "Wellcome Collection, London, MS.757, f. 18r",
+   "date": "between 1602 and 1641",
+   "year": 1624,
+   "country": "England",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 5,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.wellcomecollection.org/image/b19616417_MS_757_0039.JP2/full/max/0/default.jpg",
+    "notes": "Contributor's agent; every cipher word compared with the page image in the review (AI agent). No person has checked it.",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "f51v",
+   "read": "read",
+   "shelfmark": "Wellcome Collection, London, MS.757, f. 51v",
+   "date": "1636-09-12",
+   "year": 1636,
+   "country": "England",
+   "language": "English, with one Latin word",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.wellcomecollection.org/image/b19616417_MS_757_0106.JP2/full/max/0/default.jpg",
+    "notes": "Contributor's agent; every cipher word compared with the page image in the review (AI agent). No person has checked it.",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "f53r",
+   "read": "read",
+   "shelfmark": "Wellcome Collection, London, MS.757, f. 53r",
+   "date": "between 1602 and 1641",
+   "year": 1624,
+   "country": "England",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 46,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.wellcomecollection.org/image/b19616417_MS_757_0109.JP2/full/max/0/default.jpg",
+    "notes": "Contributor's agent; every cipher word compared with the page image in the review (AI agent). No person has checked it.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "English and Latin words in Hebrew letters with vowel points, written from left to right, each letter with its usual sound.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading was found: the project’s files, and one web search (31 December 2026). By the contributor’s quotation, the catalogue of Moorat (1962), p. 556, says only that personal names are written in Hebrew letters; the catalogue was not opened in the review."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "The contributor read the Hebrew letters from left to right with their usual sounds and points.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Key run by script and words counted again; 22 of 24. All cipher words on ff. 17v, 18r, 51v and 53r compared with the page images. A word in the margin of f. 53r added.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Ordinary Hebrew letters with their usual values, read from left to right; no key or gloss was found in the volume by the contributor.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9167,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "22 of 24 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "not applicable",
+   "notes": "The letters have their usual values and the words complete the English sentences around them (and it shal … hele). The contributor’s control with random keys was not run again."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5555",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5555)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "f. 53r: the sign ♊ before ever",
+    "blocker": "too-short",
+    "detail": "a sign between colons that is clear on the page but occurs once in the cipher words, so its meaning cannot be tested"
+   },
+   {
+    "item": "f. 53r: the word deany in the margin",
+    "blocker": "too-short",
+    "detail": "the letters are clear; whether it is deny or a name is not known, because it stands alone"
+   },
+   {
+    "item": "outside the count: a name on f. 12r, a word on f. 165v and a word on f. 166r in Hebrew letters, and three short labels in another script on f. 163r",
+    "blocker": "illegible",
+    "detail": "cursive, faint or damaged letters; the three labels are too short for a key"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f17v",
+    "label": "f. 17v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 6,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5555 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "6 of 6 cipher words from the key; fits the English around it; compared with the page image. No person has checked it."
+    },
+    "summary": "Oil for a sore on the face."
+   },
+   {
+    "doc": "f18r",
+    "label": "f. 18r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5555 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "1 of 1 cipher words from the key; fits the English around it; compared with the page image. No person has checked it."
+    },
+    "summary": "Burn a mole and use the powder."
+   },
+   {
+    "doc": "f51v",
+    "label": "f. 51v",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 2,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5555 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "2 of 2 cipher words from the key; fits the English around it; compared with the page image. No person has checked it."
+    },
+    "summary": "The liver of a puppy or an otter for a boy who seems to have the falling sickness."
+   },
+   {
+    "doc": "f53r",
+    "label": "f. 53r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 15,
+    "holes": 2,
+    "read_share": 0.8667,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5555 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "13 of 15 cipher words from the key; fits the English around it; compared with the page image. No person has checked it."
+    },
+    "summary": "A charm: writing in blood under a woman’s head makes her tell who lay with her.",
+    "floor_used": true
+   }
+  ]
+ }
+}

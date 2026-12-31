@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "target": "mosse1870",
+ "title": "A whole page of 799 numbers: Rudolf Mosse's advertisement in Neueste Nachrichten, Munich, 27 January 1870",
+ "documents": [
+  {
+   "id": "1870-01-27",
+   "read": "read",
+   "shelfmark": "Neueste Nachrichten aus dem Gebiete der Politik (Munich), 27 January 1870, p. 16 (Bayerische Staatsbibliothek, bsb10541700, image 562)",
+   "year": 1870,
+   "date": "27 January 1870",
+   "country": "Germany (Kingdom of Bavaria)",
+   "route": "Rudolf Mosse, advertising agent -> manufacturers (public advertisement)",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 30 December 2026)."
+   },
+   "length": {
+    "tokens": 799,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1870-01-27.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10541700_00562/full/full/0/default.jpg",
+    "image_quality": "fair",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5584). The review compared the page line by line with the public image; the lines in heavy type can only be read with the help of the sense."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numbers for letters: a = 1, b = 2 and so on through an alphabet of 25 letters (i and j together), z = 25. Double letters are run together into one number: 1\" = ä, 145 = 14 and 5 = oe (ö), 205 = 20 and 5 = ue (ü), 1825 = 18 and 25 = sz (ß).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in the paper, on Klaus Schmeh's blog or by web search (30 December 2026). The review searched this repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of German newspapers (storytracer/German-PD-Newspapers and the German newspaper portal)",
+   "derive_key.py (this folder, written for the review)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5584)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Search of the machine text of German newspapers for runs of small numbers or shifted letters found the notice (contributor, issue #5584).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review compared the page line by line with the public image; the lines in heavy type can only be read with the help of the sense.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "The review looked for the key again from the cipher text alone (derive_key.py: every alphabet that runs in order, forwards or backwards, from any starting place, with up to four letters left out) and got the contributor's key (the kind of alphabet to try was chosen with the contributor's key known).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py: 107 of 109 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 799 tokens, 27 types, de-modern order 4: reading -2.346 per letter; random keys -7.685 (z 8.4); key annealed onto shuffled ciphertext best -4.995 (mean -5.045, z 68.4); annealer on the real text -2.346. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the numbers alone (contributor), and found again by the review with derive_key.py.",
+  "key_evidence": "107 of 109 cipher words give German with one key. Mosse announces the weekly advertising supplement to the Fliegende Blätter in clear in other papers of November 1869 to January 1870 (contributor; not opened by the review). None of them has this wording.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9817,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "107 of 109 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5584).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5584"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Hambur[g] and saemmtli[c]her: 2 words",
+    "blocker": "needs-physical-access",
+    "detail": "9 stands where 7 is needed, and a blotted figure that looks like 8 where 3 is needed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1870-01-27",
+    "label": "Neueste Nachrichten aus dem Gebiete der Politik (Munich), 27 January 1870, p. 16",
+    "transcription": "transcription_1870-01-27.txt",
+    "decryption": "decryption_1870-01-27.txt",
+    "reading": "reading_1870-01-27.md",
+    "translation": "translation_1870-01-27.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9817,
+    "cipher_words": 109,
+    "holes": 2,
+    "floor_used": false,
+    "summary": "Rudolf Mosse sells advertising space in a weekly supplement to the Fliegende Blätter, at 18 kreuzer the line, and recommends his agency.",
+    "note": "107 of 109 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5584 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A complete business advertisement in connected German; 107 of 109 cipher words, one wrong number each in Hamburg and sämmtlicher."
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 799,
+   "types": 27,
+   "tokens_per_type": 29.59,
+   "score": -2.346,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.685,
+     "sd": 0.638,
+     "max": -5.605,
+     "z": 8.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -5.045,
+     "sd": 0.039,
+     "max": -4.995,
+     "z": 68.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.346,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.346; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.346"
+  }
+ }
+}

@@ -4,7 +4,7 @@ Translation of 6432_reading.md (catalogue 6432, disp. 19892, 4 Jun 1920). Square
 
 ## Translation
 
-In reply to local […] […]2/2 […] […] [Major] [Fibich] (Fibich[…], not […]r[…] […] […]mano) and check whether [Fibich] remains in [Poland], […] […]a cipher (szyfroweego): [telegram] no. [14…7] enciphered in a [special] [cipher], that is, on […ym] […]ze. In correspondence to Supreme Command one should […] use this [cipher].
+In reply to local […] […]2/2 [read] [Major] [Fibich] (Fibich[…], not […]r[…] […] […]mano) and check whether [Fibich] remains in [Poland], […] […]a cipher (szyfroweego): [telegram] no. [14…7] enciphered in a [special] [cipher], that is, on […ym] […]ze. In correspondence to Supreme Command one should […] use this [cipher].
 
 ## Note
 

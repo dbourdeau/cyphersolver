@@ -56,6 +56,8 @@ The word, and in brackets what the key gives:
 
 - *villas* (46 32 35 21 44) and *espresadas* (26 44 44 45 26 44 62 23 59 44) - blocker: no-key-material; slips in the numbers, and the clear copy has a gap here
 
+- 9920 p. 24 (added 31 December 2026): 10 of 29 cipher words - blocker: no-key-material; wrong or unknown numbers and no clear copy
+
 ## Escalation
 
 - [x] siblings: the contributor went through the file; no other item in this key was found.
@@ -68,3 +70,29 @@ The word, and in brackets what the key gives:
 ## Credit
 
 tox5tox5, with Claude Opus 5.6 (issue #4505, CC BY 4.0): the telegram, the copies, the key and the Spanish readings. English texts and counts: the review (AI agent).
+
+## A telegram of 2 April 1878, decoded, not read (issue #5578)
+
+Added on 31 December 2026 from issue #5578 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_9920.md) · [English](translation_9920.md) · [numbers](transcription_9920.txt) · [word by word](words_9920.tsv) · [check](decode_9920.py) · [new cells](key_9920.tsv)
+
+Signed "Clave B Arriaga". Most of it comes from the key of November 1877, but there is no clear copy, and ten words have a wrong or unknown number.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [9920 p. 24](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=24) | R. Cuéllar | Matamoros, 1878-04-02 | none found | 157 | 29 | 19 | 0 | 10 |
+
+Together: 157 numbers, 29 cipher words, 19 from the key, 0 more from the clear copies, 10 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 9920 p. 24: *plaza* (pla?a), *Texas* (?f?as), *están* (est?n), *doscientos* (dosientos), *y* (?), *recibir* (dfrecibir), *órdenes* (orgenes), *completo* (compgeao), *Aguilar* (agsilar), *Escobedo* (cscobedo)
+
+Checks:
+
+- The key was run over all the signs by script (decode_9920.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 9920 p. 24: all 157 numbers.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+- The count of the folder (27 of 29) is that of the telegram of 1877; this one is not in it.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5578): the find, the copies and the readings.

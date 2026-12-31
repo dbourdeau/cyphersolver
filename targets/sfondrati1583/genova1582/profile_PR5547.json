@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "target": "genova1582",
+ "title": "Pedro de Mendoza, ambassador at Genoa, to Philip II, 28 November 1582 (AGS Estado 1416, no. 153): Cg.12 applied unchanged, read in part (our proposal, for the maintainers to set)",
+ "documents": [
+  {
+   "id": "ags_est_1416_153",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1416, no. 153 (PARES 6713199)",
+   "date": "1582-11-28",
+   "year": 1582,
+   "country": "Spain",
+   "route": "Pedro de Mendoza, Spanish ambassador at Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on images 01-02. The PARES notice was not consulted for one; images 03-04 were not seen."
+   },
+   "length": {
+    "tokens": 545,
+    "distinct": 208,
+    "unit": "symbols",
+    "measured": true,
+    "file": "copies/final/P1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES viewer JPEGs of images 01-02, about 985 x 1412 px, saved in Brice Dudout's browser (private, not included)",
+    "image_quality": "fair",
+    "notes": "Blind copies by model copyists (shapes only), two passes and a third blind copyist for 45 differing or doubtful spots; hashed before decoding (SHA256SUMS). Length: sum of copies/final/P1.txt, P2.txt and P3.txt (the file named holds the first block only); 26 cipher lines on images 01-02, clear text left out."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Philip II's general cipher Cg.12 of 1582: number = consonant, mark on its right = vowel, marks above or below = final n, s, r, l, m; cursive letters as substitutes for the letter before them; letter groups and underlined numbers as code words. Inline in clear Spanish.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "notes": "Key unchanged: targets/sfondrati1583/key.tsv + key_addendum_2026-12-01.tsv. The next-letter rule (K1) is from Tomokiyo's description. Code values proposed by the readers are not added to a key. 28 = fl is proposed in NOTES.md.",
+  "distinct_symbols": 208
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "1416,153 is not in catalogue.json, research/leads.json or targets/, and no PR or issue was found; it is only in the PARES sweep lists. DECODE, CODOIN, Devos 1950 and the PARES notice were not consulted, so nothing is claimed about novelty. One web search found nothing.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the task and the rules; AI model agents copied the signs blind, ran the hashed protocol and read; no human palaeographer checked the text.",
+  "tools": [
+   "PARES images (private, not committed)",
+   "scripts kept locally"
+  ],
+  "models": [
+   "Claude (Anthropic), for Brice Dudout: copyists, arbiter, readers and the run"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two blind copies of the 26 cipher lines; 45 differing or doubtful spots settled by a third blind copyist on the image; merged copy hashed before decoding.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "One run (MEASURE.txt), rule written first, published key unchanged: 87.6 % of signs valued, above all 200 + 200 shuffled keys (z 5.45, vowel margin 0.420).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Two independent model readers by sense; consensus 292 of 320 cipher words by sense (91.2 %), 266 certain (COUNT.txt). Open words are almost all code words.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "cyphersolver catalogue, leads, targets, issues and PRs; one web search. DECODE, CODOIN, Devos 1950 and the PARES notice not consulted; images 03-04 not seen.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "The published Cg.12 key (tttzqw with Gemini 4 Carbon; addendum by Brice Dudout) applied unchanged to blind copies; one run passes the rule written before it. Class and state are our proposal, for the maintainers to set.",
+  "contribution": [
+   "transcription"
+  ],
+  "gaps": [{"item": "code words without a published value, and the inflected forms 48^=, va|, fal| (P1-P3)", "blocker": "open-codes", "detail": "Proposals are in reading.md and are not counted."}, {"item": "five words where the two readers differ: auiso, hombre, Blasio, uaria, cesara", "blocker": "illegible", "detail": "The signs do not spell the word that the sense asks for."}, {"item": "images 03-04 of 1416,153", "blocker": "workable", "detail": "Not opened; they may hold the rest of the letter or a note on a decipherment."}],
+  "fraction_read": 0.912,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "COUNT.txt, consensus of two readers: 292 of 320 cipher words by sense (certain + probable; 19 code words with a value published before), 266 certain (83.1 %); 273 of 278 without code words. Images 01-02 only.",
+  "verification": [
+   "statistical test",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "mixed",
+  "validation": {
+   "date": "2026-12-30",
+   "file": "MEASURE.txt",
+   "verdict": "pass",
+   "notes": "Rule hashed before any sign was copied (PROTOCOL.md): at least 80 % of signs valued, above all 200 + 200 controls, consonant z >= 4, vowel margin >= 0.30. All 26 lines measured, no exploration portion. Local hashes only, no outside time stamp."
+  },
+  "credits": [
+   {
+    "who": "gemini4carbon",
+    "role": "key or decipherment used",
+    "note": "Cg.12 key and decoder (tttzqw), targets/sfondrati1583",
+    "date": "2026-11-26"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "Cg.12 addendum of 1 Dec 2026",
+    "date": "2026-12-01"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "note": "Cryptiana, spanish3.htm: description of Cg.12 and of its next-letter rule"
+   },
+   {
+    "who": "coforfe",
+    "role": "pointer",
+    "note": "issue #5498: code-word values and their alphabetical order, used by the readers"
+   },
+   {
+    "who": "vandergalien",
+    "role": "pointer",
+    "note": "issue #5493 (CraigVG): code-word values, used by the readers"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "genova1418 readers: 28 = fl proposed there from florentines; this letter adds enflaquecer",
+    "date": "2026-12-25"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "blind copies, hashed run and two independent readings, with Claude agents",
+    "date": "2026-12-30"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ags_est_1416_153", "reading_review": {"grade": "B", "by": "PR review of #5547 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Whole passage read against our own decode: the sense is clear in most sentences, but open code words and places where the readers differ leave holes in every block. The author counts 292 of 320 words by sense; the sign counts (470 and 496 of 536) were reproduced."},
+    "label": "AGS Estado 1416,153, images 01-02",
+    "transcription": [
+     "copies/final/P1.txt",
+     "copies/final/P2.txt",
+     "copies/final/P3.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.912,
+    "cipher_words": 320,
+    "note": "Consensus of two independent model readers: 292 of 320 cipher words by sense, 266 certain for both; code words counted as words. decryption.txt was written in the review; reading.md marks code words with a value published before, and those without."
+   }
+  ]
+ }
+}

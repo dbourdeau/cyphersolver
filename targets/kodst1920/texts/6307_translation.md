@@ -4,4 +4,4 @@ Translation of 6307_reading.md (catalogue 6307, disp. 53663, 22 Nov 1920). Squar
 
 ## Translation
 
-According to […] reports, […] Latvian […] near […] is the [result] of the Latvian–Lithuanian agreement […] that […] […]mu. The Lat[vians] […] the occupation of […], […] and […]skiej by […] thousand troops […] […] […]. The Lithuanians [inform] the Lat[vian] staff […] […]ie on the basis of [z…onych] [data]. It is necessary without delay to […]e czy[…] most[…] […j] […] […] about […] Polish intentions […]ł. Giving [her] all the explanations requested and […] […] […]ył […] […]da ą […]ę […ym] […] […], [they] seek […] from us.
+According to […] reports, […] Latvian […] near […] is the [result] of the Latvian–Lithuanian agreement […] that […] […]mu. The Lat[vians] […] the occupation of […], […] and […]skiej by […] thousand troops […] […] […]. The Lithuanians [inform] the Lat[vian] staff […] […]ie on the basis of [z…onych] [data]. It is necessary without delay [to deny] most[…] […j] […] […] about […] Polish intentions […]ł. Giving [her] all the explanations requested and […] […] […]ył […] […]da ą […]ę […ym] […] […], [they] seek […] from us.

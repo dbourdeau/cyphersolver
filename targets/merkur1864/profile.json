@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "target": "merkur1864",
+ "title": "From the Baboon to A. B. in D.: two number notices in Schwäbischer Merkur, 24 May and 5 July 1864",
+ "documents": [
+  {
+   "id": "1864-05-24",
+   "read": "read",
+   "shelfmark": "Schwäbischer Merkur (Stuttgart), 24 May 1864, p. 8 (Württembergische Landesbibliothek, kxp776859692)",
+   "year": 1864,
+   "date": "24 May 1864",
+   "country": "Germany (Kingdom of Württemberg)",
+   "route": "Pavian (Baboon) -> A. B. in D.",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 30 December 2026)."
+   },
+   "length": {
+    "tokens": 38,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1864-05-24.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digital.wlb-stuttgart.de/content/urn:nbn:de:bsz:24-digibib-kxp776859692-186405243/jpg/default/00000008.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5582). The review compared both notices with the library's page images: no difference."
+   }
+  },
+  {
+   "id": "1864-07-05",
+   "read": "read",
+   "shelfmark": "Schwäbischer Merkur (Stuttgart), 5 July 1864, p. 10 (Württembergische Landesbibliothek, kxp776859692)",
+   "year": 1864,
+   "date": "5 July 1864",
+   "country": "Germany (Kingdom of Württemberg)",
+   "route": "Paviano (Baboon) -> A. B. in D.",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 30 December 2026)."
+   },
+   "length": {
+    "tokens": 72,
+    "distinct": 21,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1864-07-05.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digital.wlb-stuttgart.de/content/urn:nbn:de:bsz:24-digibib-kxp776859692-186407053/jpg/default/00000010.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5582). The review compared both notices with the library's page images: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numbers for letters: The alphabet of 25 letters (no j) is counted backwards: a = 25, b = 24, ..., z = 1.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in the paper, on Klaus Schmeh's blog or by web search (30 December 2026). The review searched this repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of German newspapers (storytracer/German-PD-Newspapers and the German newspaper portal)",
+   "derive_key.py (this folder, written for the review)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5582)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Search of the machine text of German newspapers for runs of small numbers or shifted letters found the notices (contributor, issue #5582).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review compared both notices with the library's page images: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "The review looked for the key again from the cipher text alone (derive_key.py: every alphabet that runs in order, forwards or backwards, from any starting place, with up to four letters left out) and got the contributor's key (the kind of alphabet to try was chosen with the contributor's key known).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py: 23 of 23 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 110 tokens, 21 types, de-modern order 4: reading -2.096 per letter; random keys -7.233 (z 7.0); key annealed onto shuffled ciphertext best -3.713 (mean -3.915, z 11.9); annealer on the real text -3.343. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the numbers alone (contributor), and found again by the review with derive_key.py.",
+  "key_evidence": "23 of 23 cipher words give German with one key. ",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "23 of 23 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5582).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5582"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1864-05-24",
+    "label": "Schwäbischer Merkur (Stuttgart), 24 May 1864, p. 8",
+    "transcription": "transcription_1864-05-24.txt",
+    "decryption": "decryption_1864-05-24.txt",
+    "reading": "reading_1864-05-24.md",
+    "translation": "translation_1864-05-24.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 8,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "The Baboon (Pavian) tells A. B. in D.: a tear says I love you.",
+    "note": "8 of 8 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5582 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A line of love verse; 8 of 8 cipher words, no slip."
+    }
+   },
+   {
+    "doc": "1864-07-05",
+    "label": "Schwäbischer Merkur (Stuttgart), 5 July 1864, p. 10",
+    "transcription": "transcription_1864-07-05.txt",
+    "decryption": "decryption_1864-07-05.txt",
+    "reading": "reading_1864-07-05.md",
+    "translation": "translation_1864-07-05.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 15,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Paviano asks A. B. to think of him and be his light and comfort.",
+    "note": "15 of 15 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5582 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Love verse in full sentences; 15 of 15 cipher words, no slip (\"meins\" for meines)."
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 110,
+   "types": 21,
+   "tokens_per_type": 5.24,
+   "score": -2.096,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.233,
+     "sd": 0.734,
+     "max": -5.199,
+     "z": 7.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.915,
+     "sd": 0.153,
+     "max": -3.713,
+     "z": 11.9,
+     "p": 0.1429
+    }
+   },
+   "power": -3.343,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.096; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.343"
+  }
+ }
+}

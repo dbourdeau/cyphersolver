@@ -7265,6 +7265,12 @@
    ],
    "what": "Recounted under the PR #4889 / #4993 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). Twenty-eight words across five telegrams stand in the Polish General Staff outgoing drafts on disk (texts/{6731,6730,6806,6655,7020}_draft.txt), raising the folder from 4,379 of 8,524 cipher words (51.4%, 4,145 holes) by the key alone to 4,407 of 8,524 (51.7%, 4,117 holes): 6731 8/9 -> 9/9, 6730 11/13 -> 13/13, 6806 22/35 -> 35/35 (34/35 without pre-1936 delegacya), 6655 21/30 -> 30/30, and 7020 13/19 -> 16/19 (3 open). 6841 (8/9, provisional digit key margin 8.6 < 12 and omitted unit 3122) and 6732 (3/7, draft uses different opening wording) stay unchanged. The draft scans were not re-opened for this recount. Transcription, key, decryption, state, reading_review, and SHA256SUMS are unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "Second pass over the readings for places left open although the key has values of grade A or B: 70 places in 51 telegrams, found by script. 28 places give read words, 41 stay bracketed with known letters written in, one is unchanged. Two words of 6298 that were a wrong division are taken back. All 212 telegrams: 4,405 of 8,497 cipher words by the key alone (before: 4,379 of 8,524). The key, the transcriptions and the review grades are unchanged. The scans were not opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -7310,7 +7316,7 @@
   "fraction_read": 0.701,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule, >=60% reading total): 1,137 of 1,621 cipher words (70.1%, 484 holes) across the 44 telegrams at or above 60% that build sentences (1,109 of 1,621 = 68.4%, 512 holes by the key alone, plus 28 outgoing-draft-verified words across texts/{6731,6730,6806,6655,7020}_draft.txt in clear_words_2026-12-30.tsv: 6731 +1 to 9/9, 6730 +2 to 13/13, 6806 +13 to 35/35, 6655 +9 to 30/30, 7020 +3 to 16/19; 6841 unchanged). The other 168 (166 under 60%, including 6559 at 26/45 = 57.8% and 6732 at 3/7 = 42.9%; and 6264 and 6398, which pass 60% but build no sentences) hold 3,270 of 6,903 cipher words (47.4%, 3,633 holes), are marked decoded, not read, and are excluded from the reading total. Across all 212 sheets combined: 4,379 of 8,524 (51.4%, 4,145 holes) by the key alone and 4,407 of 8,524 (51.7%, 4,117 holes) with outgoing drafts.",
+  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule, >=60% reading total): 1,167 of 1,665 cipher words (70.1%, 498 holes) across the 46 telegrams at or above 60% that build sentences (1,139 of 1,665 = 68.4%, 526 holes by the key alone, plus 28 outgoing-draft-verified words across texts/{6731,6730,6806,6655,7020}_draft.txt in clear_words_2026-12-30.tsv: 6731 +1 to 9/9, 6730 +2 to 13/13, 6806 +13 to 35/35, 6655 +9 to 30/30, 7020 +3 to 16/19; 6841 unchanged). The other 166 (163 under 60%, including 6559 at 26/45 = 57.8% and 6732 at 3/7 = 42.9%; and 6264, 6398 and 6651, which pass 60% but build no sentences) hold 3,266 of 6,832 cipher words (47.8%, 3,566 holes), are marked decoded, not read, and are excluded from the reading total. Across all 212 sheets combined: 4,405 of 8,497 (51.8%, 4,092 holes) by the key alone and 4,433 of 8,497 (52.2%, 4,064 holes) with outgoing drafts.",
   "verification": [
    "matched control",
    "key confirms",
@@ -7485,7 +7491,14 @@
     "contemporary": "texts/6655_draft.txt"
    },
    {
-    "doc": "6756", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The enclosure on cipher St 3 goes to Bucharest on 14 February. Open: \"our\" and \"by officer courier\" are proposals. 10 of 13 cipher words read (76.9%)."},
+    "doc": "6756",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The enclosure on cipher St 3 goes to Bucharest on 14 February. Open: \"our\" and \"by officer courier\" are proposals. 10 of 13 cipher words read (76.9%)."
+    },
     "label": "6756 · Sz. No. 3842/II · Warsaw → Bucharest, 9 Feb 1920",
     "state": "read in part",
     "language": "pl",
@@ -7591,9 +7604,9 @@
     "reading": "texts/7168_reading.md",
     "translation": "texts/7168_translation.md",
     "summary": "Warsaw asks Bucharest to repeat its telegram No. 15[..] of July: from the word [Sevastopol] on, the text could not be read. No draft; read with the key alone.",
-    "cipher_words": 13,
-    "holes": 8,
-    "read_share": 0.385,
+    "cipher_words": 12,
+    "holes": 7,
+    "read_share": 0.417,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The adjective after nie (probably zrozumiała, four contexts) and the cut before the quotation are not read. sto and pol are set from the spelling of the name, here and in 6478. The lane tables grade se (0766) C, so [Sewastopol] is bracketed."
    },
    {
@@ -7656,7 +7669,14 @@
     "note": "Basis: the draft of order 279/II, item 3 (plaintext from an external source). Read with the draft of 279/II (630/1 PDF p. 79, item 3). First read in the GPT-6.3 Astra lane; reviewed by Claude Opus 5.5. [Fleissner], Hand[buch] and [Wien] rest on units set from this draft alone (grade C)."
    },
    {
-    "doc": "6258", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Ukrainians cannot be sent by the asked way in the present situation; they should go through Romania. Open: the destination, the date and the stem \"naddnieprzanskich\". 19 of 31 cipher words read (61.3%)."},
+    "doc": "6258",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Ukrainians cannot be sent by the asked way in the present situation; they should go through Romania. Open: the destination, the date and the stem \"naddnieprzanskich\". 19 of 31 cipher words read (61.3%)."
+    },
     "label": "6258 · 55458 · Warsaw → Budapest, 26 Nov 1920",
     "state": "read in part",
     "language": "pl",
@@ -7690,7 +7710,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The terminal digits stay on the sheet and in the decryption and are not counted. Według, wskutek, go, the ending of niemożliwem and the ending enie rest on grade C units, and the month unit 1016 is disputed; those words are bracketed."
    },
    {
-    "doc": "6419", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks Riga to check and repeat a telegram of December from a quoted passage to the end. Open: the number, the day and the quoted words. 12 of 17 cipher words read (70.6%)."},
+    "doc": "6419",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Asks Riga to check and repeat a telegram of December from a quoted passage to the end. Open: the number, the day and the quoted words. 12 of 17 cipher words read (70.6%)."
+    },
     "label": "6419 · 57352 · Warsaw → Riga for Matuszewski, 14 Dec 1920",
     "state": "read in part",
     "language": "pl",
@@ -7707,7 +7734,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The quotation (units 17-24, with the fragment szy … łączność) has unknown word division and counts as one hole; unit 2011 (ż, grade B in all three lane tables) is read after it, and the two grade C punctuation units after ż (0380, 5210) close the quotation and are not counted. The lane tables differed on 0634 (tam or tamt)."
    },
    {
-    "doc": "7039", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "No (probably Finnish) detachment fights on the Polish side on the Bolshevik front. Open: the reference number and \"Finnish\". 12 of 17 cipher words read (70.6%)."},
+    "doc": "7039",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "No (probably Finnish) detachment fights on the Polish side on the Bolshevik front. Open: the reference number and \"Finnish\". 12 of 17 cipher words read (70.6%)."
+    },
     "label": "7039 · 7499 · Warsaw → Helsinki, 1 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -7724,7 +7758,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Unresolved spans count at minimum extent. The related July message is not treated as an independent source."
    },
    {
-    "doc": "7034", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "No (probably Finnish) detachment fights on the Polish side; a remark on applying to it follows. Open: the number and the last word, so whether applying is possible or impossible is not read. 14 of 19 cipher words read (73.7%)."},
+    "doc": "7034",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "No (probably Finnish) detachment fights on the Polish side; a remark on applying to it follows. Open: the number and the last word, so whether applying is possible or impossible is not read. 14 of 19 cipher words read (73.7%)."
+    },
     "label": "7034 · 24729 · Warsaw → Helsinki, 2 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -7826,7 +7867,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The number answered begins with the grade C unit 9 and is not read. tekst, umow-, rozejm- and kurjerem rest on contexts only (the cross-provider review by GPT-6.3 Astra brackets them, and so does this reading); the date fits the armistice signed at Riga on 12 October 1920."
    },
    {
-    "doc": "6311", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "For lack of something not read, Division 2 is to send a sum of money to Riga for purchases. Open: what is lacking, the verb after \"ma\" and the things to be bought. 18 of 25 cipher words read (72.0%)."},
+    "doc": "6311",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "For lack of something not read, Division 2 is to send a sum of money to Riga for purchases. Open: what is lacking, the verb after \"ma\" and the things to be bought. 18 of 25 cipher words read (72.0%)."
+    },
     "label": "6311 · 45838 (51260/II) · Warsaw → Riga, 4 Nov 1920",
     "state": "read in part",
     "language": "pl",
@@ -7843,7 +7891,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. What is lacking (unit 3686), the verb after ma (5234, one occurrence) and the things to be bought (7093, 9712) are not read; kup- may be completed by the unread unit after it. ryga (6640) and the ending ę (4550) are valued differently by the lane tables before the decisions and are bracketed."
    },
    {
-    "doc": "7035", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Newspapers say that Romania declared a state of something after Bolshevik attacks on the Dniester; verify. Open: the kind of state (siege, war) and the first place. 15 of 22 cipher words read (68.2%)."},
+    "doc": "7035",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Newspapers say that Romania declared a state of something after Bolshevik attacks on the Dniester; verify. Open: the kind of state (siege, war) and the first place. 15 of 22 cipher words read (68.2%)."
+    },
     "label": "7035 · 27376 (27740/II) · Warsaw → Bucharest, 3 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -7911,7 +7966,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The name Nollet is spelled in syllables (no-l-le-ta) and bracketed as in the cross-provider review by GPT-6.3 Astra; zawiadomić rests on 0383 and an infinitive ending; the month is 9474, 10 by the decision of 12 December (grade C here). The terminal digit stays on the sheet and is not counted."
    },
    {
-    "doc": "6305", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A visa is not to be granted; Colonel Diekterew is to supply news of the (probably Soviet) army and the 13th division. Open: the verb of the second sentence and the end after \"Lid-\". 14 of 17 cipher words read (82.4%)."},
+    "doc": "6305",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A visa is not to be granted; Colonel Diekterew is to supply news of the (probably Soviet) army and the 13th division. Open: the verb of the second sentence and the end after \"Lid-\". 14 of 17 cipher words read (82.4%)."
+    },
     "label": "6305 · disp. 52823 · Warsaw → Belgrade, 17 Nov 1920",
     "state": "read in part",
     "language": "pl",
@@ -7938,14 +8000,21 @@
     "decryption": "texts/6378_decryption.txt",
     "reading": "texts/6378_reading.md",
     "translation": "texts/6378_translation.md",
-    "summary": "A Bolshevik press radio bulletin gives news of a [ra]id of [Red] cavalry by way of […]sk – Bolsh[oi] Takma[k] – [Gulyaipole] [and] of [great] […] [achieved] in it, and of the killing of […] […]abo[…] […]. Give the details [exactly] and [report] the matter of Wrangel's [latest] defeats […] No draft; read with the recovered key alone.",
-    "cipher_words": 35,
+    "summary": "A Bolshevik press radio bulletin gives news of a [ra]id of [Red] cavalry by way of […]sk – Bolsh[oi] Takma[k] – [Gulyaipole] [and] of [great] […] [achieved] in it, and of the killing of […] ataman bo[…] […]. Give the details [exactly] and [report] the matter of Wrangel's [latest] defeats […] No draft; read with the recovered key alone.",
+    "cipher_words": 36,
     "holes": 19,
-    "read_share": 0.457,
+    "read_share": 0.472,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"Cross-provider pass for the partial bulletin and request, with the route and names still bracketed.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6394", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Office reminder to settle a matter of the B.W. of September. Open: the matter itself, the number and the day; a formula text of 14 words. 9 of 14 cipher words read (64.3%)."},
+    "doc": "6394",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Office reminder to settle a matter of the B.W. of September. Open: the matter itself, the number and the day; a formula text of 14 words. 9 of 14 cipher words read (64.3%)."
+    },
     "label": "6394 · disp. 43967 · Warsaw → Riga, 2 Oct 1920",
     "state": "read in part",
     "language": "pl",
@@ -8006,10 +8075,10 @@
     "decryption": "texts/6478_decryption.txt",
     "reading": "texts/6478_reading.md",
     "translation": "texts/6478_translation.md",
-    "summary": "A colonel of the reserve […] at [Sevastopol], […]manski, […] has [applied], [in view of] the difficulties [made] by the [local] [command], to the Ministry of [Military] [Affairs] for […] […] to the home country. Examine the […] of the [above-named], [as] a [Pole] and an officer, and in the [event] of a […] […], take […]. No draft; read with the recovered key alone.",
+    "summary": "A colonel of the reserve […] at [Sevastopol], […]manski, […] has [applied], [in view of] the difficulties [made] by the [local] [command], to the Ministry of [Military] [Affairs] for […] return to the home country. Examine the […] of the [above-named], [as] a [Pole] and an officer, and in the [event] of a […] […], take […]. No draft; read with the recovered key alone.",
     "cipher_words": 40,
-    "holes": 22,
-    "read_share": 0.45,
+    "holes": 21,
+    "read_share": 0.475,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The reserve colonel's application replays, with the disputed prefix and proposed nationality bracketed.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8081,9 +8150,9 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The halted transport of 42 officers at Niepołokowce replays with the proposed intervention marked.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6588",
+    "doc": "6588", "reading_review": {"grade": "B", "by": "PR review of #5560 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole in Polish and English: the arrival of a captain with a detachment, passage through Danzig to Warsaw, a contract, and a request to report the day of departure. Sentences hold with many holes; 18 of 30 cipher words."},
     "label": "6588 · disp. 33513a · Warsaw → London, 6 Aug 1920",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "pl",
     "transcription": [
      "texts/6588_sheet.txt"
@@ -8091,10 +8160,10 @@
     "decryption": "texts/6588_decryption.txt",
     "reading": "texts/6588_reading.md",
     "translation": "texts/6588_translation.md",
-    "summary": "The High Command […]i się to the arrival of Captain […ludana] with the detachment. The passage through Gdańsk to [Warsaw] will be […]ony. [Terms] […]ia […] [contract] […] concluded in [Warsaw?]. [Notify] […] Division II of the day of […]u. No draft; read with the recovered key alone.",
+    "summary": "The High Command […]i się to the arrival of Captain […ludana] with the detachment. The passage through Gdańsk to [Warsaw] will be […]ony. [Terms] […]ia […] [contract] [will be] concluded in [Warsaw?]. [Notify] […] Division II of the day of departure. No draft; read with the recovered key alone.",
     "cipher_words": 30,
-    "holes": 13,
-    "read_share": 0.567,
+    "holes": 12,
+    "read_share": 0.6,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The transit notice replays with its overtyped group and incomplete contract clause visibly qualified.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8108,14 +8177,21 @@
     "decryption": "texts/6662_decryption.txt",
     "reading": "texts/6662_reading.md",
     "translation": "texts/6662_translation.md",
-    "summary": "[Report] and […] the [organisation], Makhno […] (Mach-no, read), of [Makhno] and his attitude to Wrangel. Whether [Makhno] […] [Wrangel's] [instru]ctors. […] […] whether a \"[sovieshchanie]\" [has been] […] in the Crimea […] so[wie]szcz[anie]). Give the name of the [chief] of the French [military] mission in the Crimea […]. No draft; read with the recovered key alone.",
-    "cipher_words": 35,
-    "holes": 19,
-    "read_share": 0.457,
+    "summary": "[Report] and […] the [organisation], Makhno […] (Mach-no, read), of [Makhno] and his attitude to Wrangel. Whether [Makhno] […] [Wrangel's] [instru]ctors. […] means […]an in the Crimea \"[sovieshchanie]\" […] so[wie]szcz[anie]). Give the name of the [chief] of the French [military] mission in the Crimea […]. No draft; read with the recovered key alone.",
+    "cipher_words": 34,
+    "holes": 18,
+    "read_share": 0.471,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The Makhno and French-mission inquiries replay with the disputed title bracketed.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7021", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks for the strength and make-up of Wrangel's forces and of the Bolsheviks on the Crimean front and in the Caucasus. Open: the full forms of \"strength\" and \"conducting\", and the adjective for the reply. 43 of 54 cipher words read (79.6%)."},
+    "doc": "7021",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Asks for the strength and make-up of Wrangel's forces and of the Bolsheviks on the Crimean front and in the Caucasus. Open: the full forms of \"strength\" and \"conducting\", and the adjective for the reply. 43 of 54 cipher words read (79.6%)."
+    },
     "label": "7021 · disp. 26206 · Warsaw → Sevastopol, 20 Jun 1920",
     "state": "read in part",
     "language": "pl",
@@ -8132,7 +8208,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The request for Wrangel's strength and Bolshevik troop information survives replay.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7024", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A captain is to report at once at the Supreme Command. Open: the captain's name and the reference numbers. 12 of 20 cipher words read (60.0%)."},
+    "doc": "7024",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A captain is to report at once at the Supreme Command. Open: the captain's name and the reference numbers. 12 of 20 cipher words read (60.0%)."
+    },
     "label": "7024 · disp. 17589a · Warsaw → Bucharest, 22 Jun 1920",
     "state": "read in part",
     "language": "pl",
@@ -8149,7 +8232,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The instruction to the captain to report immediately is supported by the repaired transcription.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7033", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Reminder of the order to send news on conditions inside Soviet Russia. Open: the beginning of the verb \"send\" and \"Soviet\". 7 of 11 cipher words read (63.6%)."},
+    "doc": "7033",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Reminder of the order to send news on conditions inside Soviet Russia. Open: the beginning of the verb \"send\" and \"Soviet\". 7 of 11 cipher words read (63.6%)."
+    },
     "label": "7033 · disp. 27336 · Warsaw → Reval, 1 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -8200,7 +8290,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The restored b2234 independently confirms rząd rumuński in the press report.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7160", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A Bredov transport was stopped for lack of a Romanian permit; intervene with the help of the Entente. Open: the place, the number and the words on further transports. 29 of 46 cipher words read (63.0%)."},
+    "doc": "7160",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A Bredov transport was stopped for lack of a Romanian permit; intervene with the help of the Entente. Open: the place, the number and the words on further transports. 29 of 46 cipher words read (63.0%)."
+    },
     "label": "7160 · disp. 28773 · Warsaw → Bucharest, 9 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -8217,7 +8314,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The stopped Bredov transport and request for intervention are supportable as a partial reading.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7161", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A general reports anti-Bolshevik risings in the Kuban and a second region; verify. Open: the general's name, the second region and the last question. 12 of 20 cipher words read (60.0%)."},
+    "doc": "7161",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A general reports anti-Bolshevik risings in the Kuban and a second region; verify. Open: the general's name, the second region and the last question. 12 of 20 cipher words read (60.0%)."
+    },
     "label": "7161 · disp. 28532 · Warsaw → Sevastopol, 8 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -8278,10 +8382,10 @@
     "decryption": "texts/6742_decryption.txt",
     "reading": "texts/6742_reading.md",
     "translation": "texts/6742_translation.md",
-    "summary": "On the 17th of January our [troops] […]y into the [territories] of […]u […]go granted to [Poland]. On the […]th […] on the front […] […] we [reached]: […]ts - to the […] […see] - Fordon - [north] of […]y - Nakło - Wissek 100 on the [front] […] […] […] […] […][… No draft; read with the recovered key alone.",
+    "summary": "On the 17th of January our [troops] […]y into the [territories] of the German […]u granted to [Poland]. On the 20th [Jan.] on the front […] […] we [reached]: […]ts - to the […] […see] - Fordon - [north] of […]y - Nakło - Wissek 100 on the [front] […] […] […] […] […][… No draft; read with the recovered key alone.",
     "cipher_words": 72,
-    "holes": 43,
-    "read_share": 0.403,
+    "holes": 41,
+    "read_share": 0.431,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The Pomeranian advance and the explanation of the Gniewkowo incident survive replay.\"). Words on open, grade C or disputed units and supplied letters are bracketed. Unit 5545 (zbro, grade B) is used in the reading: zbro-j-n before star-cie is zbrojn[e], with the final letter supplied."
    },
    {
@@ -8295,10 +8399,10 @@
     "decryption": "texts/6744_decryption.txt",
     "reading": "texts/6744_reading.md",
     "translation": "texts/6744_translation.md",
-    "summary": "Verify whether […]a from Riga to [Moscow] the delegation ł[…][…]a of the Red Cross […] [delegation] […] matters […] of prisoners is to […] […]ić peace negotiations. […] […]o in the [last] cipher telegrams […] […]ów. No draft; read with the recovered key alone.",
+    "summary": "Verify whether […]a from Riga to [Moscow] the delegation łot[…]a of the Red Cross […] [delegation] […] matters […] of prisoners is to […] conduct peace negotiations. […] […]o in the [last] cipher telegrams […] […]ów. No draft; read with the recovered key alone.",
     "cipher_words": 30,
-    "holes": 14,
-    "read_share": 0.533,
+    "holes": 13,
+    "read_share": 0.567,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The inquiry about the delegation and peace talks is internally consistent.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8312,14 +8416,21 @@
     "decryption": "texts/6747_decryption.txt",
     "reading": "texts/6747_reading.md",
     "translation": "texts/6747_translation.md",
-    "summary": "[Report] [at once?] whether the armistice between Estonia and the Bolsheviks holds, or whether it has been […]. If […] […] […] from [which] […]. No draft; read with the recovered key alone.",
-    "cipher_words": 17,
-    "holes": 8,
-    "read_share": 0.529,
+    "summary": "[Report] [at once?] whether the armistice between Estonia and the Bolsheviks holds, or whether it has been […]. If […]any […] from [which] […]. No draft; read with the recovered key alone.",
+    "cipher_words": 16,
+    "holes": 7,
+    "read_share": 0.562,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The question whether the Estonian–Bolshevik armistice still holds passes.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6795", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A radio report of Czech-Yugoslav talks on a military convention is to be verified. Open: the source of the radio and the object of the last clause. 16 of 23 cipher words read (69.6%)."},
+    "doc": "6795",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A radio report of Czech-Yugoslav talks on a military convention is to be verified. Open: the source of the radio and the object of the last clause. 16 of 23 cipher words read (69.6%)."
+    },
     "label": "6795 · Ew/3 6241/II · Warsaw → Belgrade, 10 Feb 1920",
     "state": "read in part",
     "language": "pl",
@@ -8336,7 +8447,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The reported negotiations and instruction to verify them survive with the disputed passages marked.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6807", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Examine closely the reports of a Russian army being formed in Yugoslavia and one other place, and report. Open: the first place, the number and the last words. 19 of 27 cipher words read (70.4%)."},
+    "doc": "6807",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Examine closely the reports of a Russian army being formed in Yugoslavia and one other place, and report. Open: the first place, the number and the last words. 19 of 27 cipher words read (70.4%)."
+    },
     "label": "6807 · Ew/4 8564/II · Warsaw → Belgrade, 3 Mar 1920",
     "state": "read in part",
     "language": "pl",
@@ -8353,7 +8471,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The order to investigate reports of a Russian army and report back survives replay.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6808", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Report to the Supreme Command all news of German, Czech and Russian action together against Poland. Open: the words before \"in telegram no.\" and the number. 18 of 25 cipher words read (72.0%)."},
+    "doc": "6808",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Report to the Supreme Command all news of German, Czech and Russian action together against Poland. Open: the words before \"in telegram no.\" and the number. 18 of 25 cipher words read (72.0%)."
+    },
     "label": "6808 · Ew/6 8576a/II · Warsaw → Copenhagen, 6 Mar 1920",
     "state": "read in part",
     "language": "pl",
@@ -8363,10 +8488,10 @@
     "decryption": "texts/6808_decryption.txt",
     "reading": "texts/6808_reading.md",
     "translation": "texts/6808_translation.md",
-    "summary": "Report to the Supreme Command all [held] information on the co-[…]y of Germany, the Czechs and [Russia] against [Poland] […] […] in telegram no. […] of 1 March. No draft; read with the recovered key alone.",
+    "summary": "Report to the Supreme Command all [held] information on the cooperation of Germany, the Czechs and [Russia] against [Poland] […] […] in telegram no. […] of 1 March. No draft; read with the recovered key alone.",
     "cipher_words": 25,
-    "holes": 7,
-    "read_share": 0.72,
+    "holes": 6,
+    "read_share": 0.76,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The request for information on action against Poland reads in part.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8449,9 +8574,9 @@
     "reading": "texts/6369_reading.md",
     "translation": "texts/6369_translation.md",
     "summary": "In reply to your no. […] […]. … No draft; read with the recovered key alone.",
-    "cipher_words": 31,
-    "holes": 18,
-    "read_share": 0.419,
+    "cipher_words": 29,
+    "holes": 16,
+    "read_share": 0.448,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The English marks [men] and preserves the jako clause and […]orazow fragment.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8465,10 +8590,10 @@
     "decryption": "texts/6370_decryption.txt",
     "reading": "texts/6370_reading.md",
     "translation": "texts/6370_translation.md",
-    "summary": "In reply to no. […] [64?]/e: you are instructed to continue to […] about […] and […] telegrams inform[…] […] for the information of the [military] [delegation] in Geneva. Please encipher (zaszyfrowwać) and odszyfrow[…] (decipher-[…]: the verb's ending is unread, so its form is open) the [delegation's] telegrams. A special cipher for […] […] (two unread units after dla) will not be […] No draft; read with the recovered key alone.",
-    "cipher_words": 41,
-    "holes": 20,
-    "read_share": 0.512,
+    "summary": "In reply to no. […] [64?]/e: you are instructed to continue to […] swoj[…] about […] agen[…] and [received] [informational] telegrams […] for the information of the [military] [delegation] in Geneva. Please encipher (zaszyfrowwać) and odszyfrow[…] (decipher-[…]: the verb's ending is unread, so its form is open) the [delegation's] telegrams. A special cipher for […] […] (two unread units after dla) will not be […] No draft; read with the recovered key alone.",
+    "cipher_words": 40,
+    "holes": 19,
+    "read_share": 0.525,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The English marks the incomplete deciphering verb and keeps two units open after dla.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8489,7 +8614,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The month is bracketed in English and the verb before the deadline remains open.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6381", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A general asks whether a mission from Wrangel is coming to Poland, because peace may soon be made. Open: the verb for the mission, the clause on its departure, and the closing address. 28 of 46 cipher words read (60.9%)."},
+    "doc": "6381",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A general asks whether a mission from Wrangel is coming to Poland, because peace may soon be made. Open: the verb for the mission, the clause on its departure, and the closing address. 28 of 46 cipher words read (60.9%)."
+    },
     "label": "6381 · disp. 45542 · Warsaw → Sevastopol for Lieutenant Michalski, 3 Oct 1920",
     "state": "read in part",
     "language": "pl",
@@ -8523,7 +8655,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The bracketed infinitive completion, omitted subject and unexpanded B.W. are preserved.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6480", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "War news for Danzig: Zbrucz and Styr lines held, enemy attacks near Grodno, coalition government formed. Open: the direction of the attack and what was captured. 25 of 38 cipher words read (65.8%)."},
+    "doc": "6480",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "War news for Danzig: Zbrucz and Styr lines held, enemy attacks near Grodno, coalition government formed. Open: the direction of the attack and what was captured. 25 of 38 cipher words read (65.8%)."
+    },
     "label": "6480 · disp. 31810 · Warsaw → Gdańsk, 24 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -8550,10 +8689,10 @@
     "decryption": "texts/6493_decryption.txt",
     "reading": "texts/6493_reading.md",
     "translation": "texts/6493_translation.md",
-    "summary": "In reply to [your] Nos. 15[..] and [...]: Colonel Smirnov is to [await] further orders, [...ing] the detachment further (dalej) (cz[ek]ać: the middle unit rests on this telegram alone, see Notes). [...] Polish [...] upkeep [...] from the funds of [the Legation?]. No draft; read with the recovered key alone.",
-    "cipher_words": 23,
-    "holes": 11,
-    "read_share": 0.522,
+    "summary": "In reply to [your] Nos. 15[..] and [...]: Colonel Smirnov is to [await] further orders, [...ing] the detachment further (dalej) (cz[ek]ać: the middle unit rests on this telegram alone, see Notes). [...] Polish [...] maintaining them [...] from the funds of [the Legation?]. No draft; read with the recovered key alone.",
+    "cipher_words": 24,
+    "holes": 10,
+    "read_share": 0.583,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The conjectural ek is bracketed and draft 269 is identified as another telegram.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8574,7 +8713,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"English preserves the with/from ambiguity and the detached final n.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6505", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Investigate at once the disarming and internment by the Czechs of (probably Ukrainian) officers and soldiers. Open: the second verb and its object, and the place; a weak B. 12 of 19 cipher words read (63.2%)."},
+    "doc": "6505",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Investigate at once the disarming and internment by the Czechs of (probably Ukrainian) officers and soldiers. Open: the second verb and its object, and the place; a weak B. 12 of 19 cipher words read (63.2%)."
+    },
     "label": "6505 · disp. 33764 · Warsaw → Budapest, 5 Aug 1920",
     "state": "read in part",
     "language": "pl",
@@ -8591,7 +8737,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The English retains the broken construction and Cribs identifies what supports the full czech stem.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6510", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "War news for Danzig: Przasnysz lost, retreat to the Bug, defence of Warsaw prepared, a turn expected. Open: the main verb of the first sentence and what was given up. 32 of 49 cipher words read (65.3%)."},
+    "doc": "6510",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "War news for Danzig: Przasnysz lost, retreat to the Bug, defence of Warsaw prepared, a turn expected. Open: the main verb of the first sentence and what was given up. 32 of 49 cipher words read (65.3%)."
+    },
     "label": "6510 · disp. 34299 · Warsaw → Gdańsk, 9 Aug 1920",
     "state": "read in part",
     "language": "pl",
@@ -8601,10 +8754,10 @@
     "decryption": "texts/6510_decryption.txt",
     "reading": "texts/6510_reading.md",
     "translation": "texts/6510_translation.md",
-    "summary": "The Bolsheviks, playing for time, […] […] […] […] […]u the note of the [Polish] government. The enemy has taken Przasnysz with cavalry and is moving with it on [Mława]; in the centre we have [withdrawn] to the line of the Bug, [giving up] […]. In the south, [f… No draft; read with the recovered key alone.",
-    "cipher_words": 49,
-    "holes": 17,
-    "read_share": 0.653,
+    "summary": "The Bolsheviks, playing for time, […] […] […]li […]u the note of the [Polish] government. The enemy has taken Przasnysz with cavalry and is moving with it on [Mława]; in the centre we have [withdrawn] to the line of the Bug, [giving up] […]. In the south, [f… No draft; read with the recovered key alone.",
+    "cipher_words": 48,
+    "holes": 16,
+    "read_share": 0.667,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The note or notes construction is open and inferred change is marked.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8635,10 +8788,10 @@
     "decryption": "texts/6789_decryption.txt",
     "reading": "texts/6789_reading.md",
     "translation": "texts/6789_translation.md",
-    "summary": "The [matter] of the […]u (an unread noun: wyjazd, przyjazd or przejazd, grade C) of [Sil…] […] - me[…]ya[…] is [still] not […]na. Give [further] details (dal[sze]: the unit dal, then szef cut to its first three letters, sze, by a prefix sign; szef is the disputed unit 9588, so \"further\" is a qualified reading). No draft; read with the recovered key alone.",
+    "summary": "The [matter] of the departure of [Sil…] […] - megaya[…] is [still] not […]na. Give [further] details (dal[sze]: the unit dal, then szef cut to its first three letters, sze, by a prefix sign; szef is the disputed unit 9588, so \"further\" is a qualified reading). No draft; read with the recovered key alone.",
     "cipher_words": 11,
-    "holes": 8,
-    "read_share": 0.273,
+    "holes": 7,
+    "read_share": 0.364,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"The pasted repeat is framed and collated, and further remains qualified in English.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8720,10 +8873,10 @@
     "decryption": "texts/6733_decryption.txt",
     "reading": "texts/6733_reading.md",
     "translation": "texts/6733_translation.md",
-    "summary": "In reply to telegram […]. […] […] się about the demand of [Italy] for [payment] of transport costs […] by telegram […] of the general. However, not knowing their […] and I [ask] for […] [of the same] and […] […] not […]y not […]nia […] and for the [further] execution of the transports, because […] […] in general […]zenia of troops to the front in view of […] […j] […]ej […]y with the Bolsheviks does not allow [delay]. No draft; read with the recovered key alone.",
-    "cipher_words": 58,
-    "holes": 25,
-    "read_share": 0.569,
+    "summary": "In reply to telegram […]. […] […] się about the demand of [Italy] for [payment] of transport costs […] by telegram […] of the general. However, not knowing their […] and I [ask] for […] [of the same] and […] […] not […]y not […]nia […] and for the [further] execution of the transports, because kry[…] in general […]zenia of troops to the front in view of […] […j] […]ej […]y with the Bolsheviks does not allow [delay]. No draft; read with the recovered key alone.",
+    "cipher_words": 57,
+    "holes": 24,
+    "read_share": 0.579,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"connected request about Italian payment for transports; scan, key, brackets and counts check out\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8771,10 +8924,10 @@
     "decryption": "texts/6750_decryption.txt",
     "reading": "texts/6750_reading.md",
     "translation": "texts/6750_translation.md",
-    "summary": "A [dispatch] from […]u of [25] 1 [reports] that […] […]a [notified] […]je […] Romanian[…], [that] […] [inter-Allied] commission for Romanian[…] affairs […][ła] […]ę, [that] in […]i [Bessarabia] […]a […] Romania; however, the Supreme […]a […] […]u to […ygnięcia] […]i of this […]i. No draft; read with the recovered key alone.",
+    "summary": "A [dispatch] from […]u of [25] 1 [reports] that […] […]a [notified] […]je […] Romanian, [that] […] [inter-Allied] commission for Romanian[…] affairs […][ła] […]ę, [that] in the future [Bessarabia] […]a […] Romania; however, the Supreme […]a […] […]u to […ygnięcia] […]i of this […]i. No draft; read with the recovered key alone.",
     "cipher_words": 39,
-    "holes": 27,
-    "read_share": 0.308,
+    "holes": 25,
+    "read_share": 0.359,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"thin but connected; every unbracketed word follows from A/B units; English matches\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8856,10 +9009,10 @@
     "decryption": "texts/6851_decryption.txt",
     "reading": "texts/6851_reading.md",
     "translation": "texts/6851_translation.md",
-    "summary": "Command of the […iego] front [reports] by telegram of […] w[…] March that […] […] […] all […] and […] […]ce to the [side] […] […] […] […], on the [railway] line [Sza]tmar [Nemeti] - […] […] […] are fighting with […]ami. […] […] […] […] east of [Marmarosziget] […] towards Szat[mar]n[e]meti. [Verify] and report. No draft; read with the recovered key alone.",
-    "cipher_words": 49,
-    "holes": 30,
-    "read_share": 0.388,
+    "summary": "Command of the […iego] front [reports] by telegram of […] w[…] March that […] […] […] all […] and […] […]ce to the [side] […] […] […] […], on the [railway] line [Sza]tmar [Nemeti] - […] […] […] are fighting with […]ami. […]ono […] […] east of [Marmarosziget] […] towards Szat[mar]n[e]meti. [Verify] and report. No draft; read with the recovered key alone.",
+    "cipher_words": 48,
+    "holes": 29,
+    "read_share": 0.396,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"connected front report with both place names confirmed by repetition; scan, key, brackets, counts and English check out\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -8874,13 +9027,20 @@
     "reading": "texts/6402_reading.md",
     "translation": "texts/6402_translation.md",
     "summary": "In reply to your no. […] […] of 14 [October] and in […] of our [46797/2]: the [dispatch] of the B[red]ov men and of their [material] is finished. Train 14 not […] […]. … No draft; read with the recovered key alone.",
-    "cipher_words": 45,
-    "holes": 24,
-    "read_share": 0.467,
+    "cipher_words": 44,
+    "holes": 23,
+    "read_share": 0.477,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The Russian Army attachment and the identity of the unsent item remain open.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6449", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Tells the Third Army which codes and ciphers to use with other commands and with divisions, and which to stop using. Open: the numbers of the army and of the code withdrawn. 30 of 44 cipher words read (68.2%)."},
+    "doc": "6449",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Tells the Third Army which codes and ciphers to use with other commands and with divisions, and which to stop using. Open: the numbers of the army and of the code withdrawn. 30 of 44 cipher words read (68.2%)."
+    },
     "label": "6449 · disp. 23951/II · Warsaw → Kyiv, Third Army command, 9 Jun 1920",
     "state": "read in part",
     "language": "pl",
@@ -8897,7 +9057,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The command and cipher names stay fragmentary and the St 2 normalization is explained.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6511", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks for the forces of General ...len, his relations with the Latvian government and the S.R.s, and what he can do. Open: the general's name (only \"len\" is read) and the start of the last question. 17 of 28 cipher words read (60.7%)."},
+    "doc": "6511",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Asks for the forces of General ...len, his relations with the Latvian government and the S.R.s, and what he can do. Open: the general's name (only \"len\" is read) and the start of the last question. 17 of 28 cipher words read (60.7%)."
+    },
     "label": "6511 · disp. 34955 · Warsaw → Riga, 10 Aug 1920",
     "state": "read in part",
     "language": "pl",
@@ -9050,7 +9217,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The newly supported middle of the major’s surname and relative stem are distinguished from supplied letters.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6799", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Verify the Reuter report of an armistice between Latvia and Russia. Open: the verbal noun before \"further military steps\", so stopping or taking them is not settled. 14 of 19 cipher words read (73.7%)."},
+    "doc": "6799",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Verify the Reuter report of an armistice between Latvia and Russia. Open: the verbal noun before \"further military steps\", so stopping or taking them is not settled. 14 of 19 cipher words read (73.7%)."
+    },
     "label": "6799 · Ew/6 7321/II · Warsaw → Riga, 16 Feb 1920",
     "state": "read in part",
     "language": "pl",
@@ -9128,10 +9302,10 @@
     "decryption": "texts/7013_decryption.txt",
     "reading": "texts/7013_reading.md",
     "translation": "texts/7013_translation.md",
-    "summary": "[Supplement] to No. [...]. Financial help is to be given on [condition?] that the insurgents destroy the [railway] [lines?] (a hypothesis: warunkiem and linij rest on grade C units) in the [province?] of […]skie[j] and [now…iej] (two adjectives of place, partly read). … No draft; read with the recovered key alone.",
+    "summary": "[Supplement] to No. [...]. Financial help is to be given on [condition?] that the insurgents destroy the [railway] [lines?] (a hypothesis: warunkiem and linij rest on grade C units) in the [province?] of Pskov and [now…iej]. … No draft; read with the recovered key alone.",
     "cipher_words": 24,
-    "holes": 13,
-    "read_share": 0.458,
+    "holes": 12,
+    "read_share": 0.5,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The decided report gloss is cited and its use in the damaged clause remains qualified.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9147,8 +9321,8 @@
     "translation": "texts/7022_translation.md",
     "summary": "The following telegram, po zmi[e]nianie [jej] [redakcj]i (literally \"after change-ing its [wording]\", as sent: zmian-ia-nie; the phrase is irregular and its sense, \"after its wording has been changed\", is our reading), is to be [handed] to the [chief] of the [Ukrainian] [military] mission in Bucharest, [General] Delvig: […] of the trade [mission] in Warsaw, Fesczenko Czop[…]ski (spelled f-e-s-cz-en-ko cz-op-[…]-ski; . … No draft; read with the recovered key alone.",
     "cipher_words": 48,
-    "holes": 32,
-    "read_share": 0.333,
+    "holes": 31,
+    "read_share": 0.354,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The decided dative ending now reads in Delvig’s title. The identity and signature qualifications remain.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9169,7 +9343,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The operational adjective distinguishes the decided ending from the conjectural stem.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7166", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Reminder for an answer on the numbers and positions of Wrangel's and the Bolshevik units and on transports from the Caucasus. Open: the reference numbers and the word after \"an answer\". 33 of 46 cipher words read (71.7%)."},
+    "doc": "7166",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Reminder for an answer on the numbers and positions of Wrangel's and the Bolshevik units and on transports from the Caucasus. Open: the reference numbers and the word after \"an answer\". 33 of 46 cipher words read (71.7%)."
+    },
     "label": "7166 · disp. 29172 · Warsaw → Sevastopol, 12 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -9186,7 +9367,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The wording now distinguishes radio transmission of the main news from details by report.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6376", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The arrival in Poland of General Szk... and the officers with him is not wanted. Open: the general's name, the participle and the city (Constantinople is a guess). 14 of 19 cipher words read (73.7%)."},
+    "doc": "6376",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The arrival in Poland of General Szk... and the officers with him is not wanted. Open: the general's name, the participle and the city (Constantinople is a guess). 14 of 19 cipher words read (73.7%)."
+    },
     "label": "6376 · disp. 44823 · Warsaw → Constantinople, 2 Oct 1920",
     "state": "read in part",
     "language": "pl",
@@ -9281,10 +9469,10 @@
     "decryption": "texts/6432_decryption.txt",
     "reading": "texts/6432_reading.md",
     "translation": "texts/6432_translation.md",
-    "summary": "In reply to local […] […]2/2 […] […] [Major] [Fibich] (Fibich[…], not […]r[…] […] […]mano) and check whether [Fibich] remains in [Poland], […] […]a cipher (szyfroweego): [telegram] no. [14…7] enciphered in a [special] [cipher], that is, on […ym] […]ze. In correspondence to Supreme Command one should […] use this [cipher]. No draft; read with the recovered key alone.",
-    "cipher_words": 43,
-    "holes": 22,
-    "read_share": 0.488,
+    "summary": "In reply to local […] […]2/2 [read] [Major] [Fibich] (Fibich[…], not […]r[…] […] […]mano) and check whether [Fibich] remains in [Poland], […] […]a cipher (szyfroweego): [telegram] no. [14…7] enciphered in a [special] [cipher], that is, on […ym] […]ze. In correspondence to Supreme Command one should […] use this [cipher]. No draft; read with the recovered key alone.",
+    "cipher_words": 42,
+    "holes": 21,
+    "read_share": 0.5,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: Scan agrees; tally `92-44`. Map refits (156.4/263.9). Fi-b-ich and F-i-b-ich support *Fi[b]ich*; the instruction on the special cipher replays. Optional nits: the English could keep *szyfrowego*; the scan has a typed `.-` between 7745 and 7617 and a *v* before 9791 that the transcription notes only in part.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9315,14 +9503,21 @@
     "decryption": "texts/7019_decryption.txt",
     "reading": "texts/7019_reading.md",
     "translation": "texts/7019_translation.md",
-    "summary": "[General] Kontkowski telegraphs from […]u […] […]ą 3 6 no. […] […]: […] [May] [departed] from […] with a transport of prisoners […] […] […] […] się […] […]. A request is made for […]owania [him] for the plebiscite to […]. No draft; read with the recovered key alone.",
+    "summary": "[General] Kontkowski telegraphs from […]u […] date 3 6 no. […] […]: […] [May] [departed] from […] with a transport of prisoners […] […] […] […] się […] […]. A request is made for […]owania [him] for the plebiscite to […]. No draft; read with the recovered key alone.",
     "cipher_words": 34,
-    "holes": 19,
-    "read_share": 0.441,
+    "holes": 18,
+    "read_share": 0.471,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: Scan agrees; tally `50-34` and the reading has 34 cipher words. Map refits (68.9/81.0). *Kontkowski* is kept as the literal kont-kow-ski with no identification; the plebiscite request and the prisoner-transport report replay.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7170", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Former German officers are leaving Danzig for the Bolshevik army; find out the names. Open: the lieutenant's name, the number of officers and the verbal noun. 15 of 23 cipher words read (65.2%)."},
+    "doc": "7170",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Former German officers are leaving Danzig for the Bolshevik army; find out the names. Open: the lieutenant's name, the number of officers and the verbal noun. 15 of 23 cipher words read (65.2%)."
+    },
     "label": "7170 · disp. 29232 · Warsaw → Gdańsk, 13 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -9366,10 +9561,10 @@
     "decryption": "texts/6314_decryption.txt",
     "reading": "texts/6314_reading.md",
     "translation": "texts/6314_translation.md",
-    "summary": "For […]owski. According to […] reports, […] are now [preparing] a [special] cipher which they will try to […] […] to the [Polish] [authorities]. With this [cipher] […] will accordingly s[…]owa[…] telegrams. […] yourselves [on guard?] (bacz[…]) […]. No draft; read with the recovered key alone.",
-    "cipher_words": 31,
-    "holes": 16,
-    "read_share": 0.484,
+    "summary": "For […]owski. According to […] reports, […] are now [preparing] a [special] cipher which they will try to […][ć] to the [Polish] [authorities]. With this [cipher] […] will accordingly s[…]owa[…] telegrams. […] yourselves [on guard?] (bacz[…]) […]. No draft; read with the recovered key alone.",
+    "cipher_words": 30,
+    "holes": 15,
+    "read_share": 0.5,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: \"will accordingly s[…]owa[…] telegrams\" is carried. \"[on guard?] (bacz[…])\" marks the supply.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -9417,14 +9612,21 @@
     "decryption": "texts/6403_decryption.txt",
     "reading": "texts/6403_reading.md",
     "translation": "texts/6403_translation.md",
-    "summary": "Please [notify] Captain […] […]go […] detain[…] […] by the Second Section. […]anowski. Send[…] the [courier]. […] oneself with […]iem […] […] […] and action[…] […]sko […]dy [new] […]. The arms question […] at present most important[…]. No draft; read with the recovered key alone.",
+    "summary": "Please [notify] Captain […] […]go […] detained […] by the Second Section. […]anowski. Send[…] the [courier]. […] oneself with […]iem […] […] […] and action[…] […]sko […]dy [new] […]. The arms question […] at present most important[…]. No draft; read with the recovered key alone.",
     "cipher_words": 31,
-    "holes": 21,
-    "read_share": 0.323,
+    "holes": 20,
+    "read_share": 0.355,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: The added \"concerning\" is gone. *zatrzym[…]* \"detain[…]\", *wysy[…]* \"Send[…]\", *akcj[…]* \"action[…]\" and *nowy* \"new\" are rendered.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6420", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The Supreme Command says that the Bolshevik information was wrong and confirms its instruction of 3 December; the Bolsheviks did not begin the withdrawal in time. Open: the content of the instruction (the clause after \"aby\"); a weak B. 41 of 65 cipher words read (63.1%)."},
+    "doc": "6420",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The Supreme Command says that the Bolshevik information was wrong and confirms its instruction of 3 December; the Bolsheviks did not begin the withdrawal in time. Open: the content of the instruction (the clause after \"aby\"); a weak B. 41 of 65 cipher words read (63.1%)."
+    },
     "label": "6420 · disp. 57553 · Warsaw → Matuszewski in Riga, 12 Dec 1920",
     "state": "read in part",
     "language": "pl",
@@ -9638,7 +9840,7 @@
     "decryption": "texts/6308_decryption.txt",
     "reading": "texts/6308_reading.md",
     "translation": "texts/6308_translation.md",
-    "summary": "According to reports [received], Latvi[…] […]ą […] [10] thousand troops in the area of […], transports […] through [Możejki]. Ukrainian [delegates] […] […]ka Tle and […] […] are concluding a convention with Latvia in [Riga]. The Lithuanians are trying to […]g[…] Ło[…] to an action […] [Żeligow…]. Please verify these reports immediately and [report]. No draft; read with the recovered key alone.",
+    "summary": "According to reports [received], [Latvians] […]ą […] [10] thousand troops in the area of […], transports […] through [Możejki]. Ukrainian [delegates] […] […]ka Tle and […] […] are concluding a convention with Latvia in [Riga]. The Lithuanians are trying to […]g[…] Ło[…] to an action […] [Żeligow…]. Please verify these reports immediately and [report]. No draft; read with the recovered key alone.",
     "cipher_words": 46,
     "holes": 22,
     "read_share": 0.522,
@@ -9842,14 +10044,21 @@
     "decryption": "texts/6476_decryption.txt",
     "reading": "texts/6476_reading.md",
     "translation": "texts/6476_translation.md",
-    "summary": "In reply to [your] no. […] […]. Telegram no. 27326 is repeated from the key change. Telegram […]8[…] was not sent, […] […]ka. Telegram. […] enemy attacks in [Polesia] [force] us to [leave] Mozyrz and […enkow…]. In the north the Bolsheviks [bring up] fresh forces and […] […] themselves for the […]ing […]a against Mołodeczno and Minsk. … No draft; read with the recovered key alone.",
-    "cipher_words": 65,
-    "holes": 28,
-    "read_share": 0.569,
+    "summary": "In reply to [your] no. […] […]. Telegram no. 27326 is repeated from the key change. Telegram […]8[…] was not sent, […] […]ka. Telegram. […] enemy attacks in [Polesia] [force] us to [leave] Mozyrz and […enkow…]. In the north the Bolsheviks [bring up] fresh forces and [mi]ują themselves for the […]ing […]a against Mołodeczno and Minsk. … No draft; read with the recovered key alone.",
+    "cipher_words": 64,
+    "holes": 27,
+    "read_share": 0.578,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: *bolszewicy pod[ciąg]ą now[e] siły* is rendered as \"the Bolsheviks [bring up] fresh forces\". The front line is carried in full (\"from the Berezina via Mozyrz – […]or[ć] – Rowno – […]ieetów […], […]pol\"). The number agrees in both languages. Phase 6: 8692 = 26 gives *27326*, matching the clear number on 640/4 p. 57. 7350 *mozyrz* (B) opens *Mozyrza* and *Mozyrz* in both languages. The C lead 3643 stays bracketed.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6649", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The first million tsarist roubles met difficulties; 168 thousand was sent for Witek and the million follows by courier on 14 September. Open: \"168\" and \"budget\" are uncertain and the noun after \"car\" is not finished. 15 of 21 cipher words read (71.4%)."},
+    "doc": "6649",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The first million tsarist roubles met difficulties; 168 thousand was sent for Witek and the million follows by courier on 14 September. Open: \"168\" and \"budget\" are uncertain and the noun after \"car\" is not finished. 15 of 21 cipher words read (71.4%)."
+    },
     "label": "6649 · disp. 41331 · Warsaw → Tallinn, 10 Sep 1920",
     "state": "read in part",
     "language": "pl",
@@ -9900,7 +10109,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: \"It is necessary to\" renders *Należy*. Both phase 6 C leads stay bracketed in both languages: 7250 (*amplifi[kat]orów*, \"amplifi[ers]\") and 5915 *het^3* (*[het]erodyn*, \"[het]erodynes\"). S.F.R., E.C. and M.R. stay unexpanded.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6683", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Captain Merian Cooper did not return from a flight on 13 July and nothing more is known of him. Open: the squadron's name and several bracketed words. 31 of 50 cipher words read (62.0%)."},
+    "doc": "6683",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Captain Merian Cooper did not return from a flight on 13 July and nothing more is known of him. Open: the squadron's name and several bracketed words. 31 of 50 cipher words read (62.0%)."
+    },
     "label": "6683 · disp. 3008/lot.pf. · Warsaw → Washington, 22 Sep 1920",
     "state": "read in part",
     "language": "pl",
@@ -9978,10 +10194,10 @@
     "decryption": "texts/6323_decryption.txt",
     "reading": "texts/6323_reading.md",
     "translation": "texts/6323_translation.md",
-    "summary": "In reply to no. […] […]. Start[ing] on 2 November, in accordance with […] peace[…], the presence on [Polish] [territory] of […] whose [aim] is [armed] struggle against the [Bolsheviks] is […] […]ed. The matter has […]nie […]i here concerning the […] representatives of Wrangel, […] a group of officers arrived[…] at […] […] cannot here. … No draft; read with the recovered key alone.",
-    "cipher_words": 79,
-    "holes": 36,
-    "read_share": 0.544,
+    "summary": "In reply to no. […] […]. Start[ing] on 2 November, in accordance with […] peace[…], the presence on [Polish] [territory] of […] whose [aim] is [armed] struggle against the [Bolsheviks] is […] […]ed. The matter has […]nie […]i here concerning the […] representatives of Wrangel, […] a group of officers przyjechał[…][ć] at […] cannot here. … No draft; read with the recovered key alone.",
+    "cipher_words": 78,
+    "holes": 35,
+    "read_share": 0.551,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"candidate: R5 fixes made: \"arrived[…] at […] […] cannot here\", \"Officer […] W.\", \"a Ukrain[ian] visa\", \"is […] […]ed\" and \"armed struggle\" (*walkę zbrojną*). Phase 6: 5545 *zbro* (B) opened as *zbrojną*, \"armed\" unbracketed; 3554 (21, C) stays a hole. **Fix:** the phase 5 English adds an unmarked noun. *mających za […] walkę zbrojną* has an unread unit where \"aim\" stands, so write \"whose [aim] is armed struggle\", or \"having […] armed struggle\". Also, the read *ma* before *rzecz* (\"[…]ony ma rzecz\") has no counterpart in \"The matter …\". Carry it, as \"has\" or as the literal *ma*. (the required fixes of the review applied exactly as written)\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10029,10 +10245,10 @@
     "decryption": "texts/6307_decryption.txt",
     "reading": "texts/6307_reading.md",
     "translation": "texts/6307_translation.md",
-    "summary": "According to […] reports, […] Latvian […] near […] is the [result] of the Latvian–Lithuanian agreement […] that […] […]mu. The Lat[vians] […] the occupation of […], […] and […]skiej by […] thousand troops […] […] […]. The Lithuanians [inform] the Lat[vian] staff […] […]ie on the basis of [z…onych] [data]. It is necessary without delay to […]e czy[…] most[…] […j] […] […] about […] Polish intentions […]ł. … No draft; read with the recovered key alone.",
-    "cipher_words": 75,
-    "holes": 43,
-    "read_share": 0.427,
+    "summary": "According to […] reports, […] Latvian […] near […] is the [result] of the Latvian–Lithuanian agreement […] that […] […]mu. The Lat[vians] […] the occupation of […], […] and […]skiej by […] thousand troops […] […] […]. The Lithuanians [inform] the Lat[vian] staff […] […]ie on the basis of [z…onych] [data]. It is necessary without delay [to deny] most[…] […j] […] […] about […] Polish intentions […]ł. … No draft; read with the recovered key alone.",
+    "cipher_words": 74,
+    "holes": 42,
+    "read_share": 0.432,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, fifth pass); cross-provider review by Claude Opus 5.5: \"vetted: -\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10048,8 +10264,8 @@
     "translation": "texts/6357_translation.md",
     "summary": "In reply to cipher […7] of 30 [10], attention [should] be drawn to the fact that Pol[and] […]ona […] [of recent times] […] […] […] […] […] […]nego […] […]ów [10] 2 and [10] [4] […] of V[e]rsailles, that Gdańsk’s […] position [to date] does not permit […] […]y […]e […]e […] […] […]ego […]a. … No draft; read with the recovered key alone.",
     "cipher_words": 62,
-    "holes": 41,
-    "read_share": 0.339,
+    "holes": 40,
+    "read_share": 0.355,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, fifth pass); cross-provider review by Claude Opus 5.5: \"vetted: -\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10070,7 +10286,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, fifth pass); cross-provider review by Claude Opus 5.5: \"vetted: -\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6411", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "To Matuszewski: his plan is spoken of, he should act if he can, and material will follow. Open: the aim of the action and the verb on the plan, so approval is likely but not read; a weak B. 27 of 45 cipher words read (60.0%)."},
+    "doc": "6411",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "To Matuszewski: his plan is spoken of, he should act if he can, and material will follow. Open: the aim of the action and the verb on the plan, so approval is likely but not read; a weak B. 27 of 45 cipher words read (60.0%)."
+    },
     "label": "6411 · disp. 60030 · Warsaw → Matuszewski in Riga, 31 Dec 1920",
     "state": "read in part",
     "language": "pl",
@@ -10285,9 +10508,9 @@
     "reading": "texts/6272_reading.md",
     "translation": "texts/6272_translation.md",
     "summary": "In supplement to our no. 51[…]/2 of […] November, […] […] […]kow[…] in view of […]s […] […] […][zańcich] was […] as a [result] of the […]y of the delegate […]. The Soviet division, with the 1st […]-Zelnin, with […] and the cons[ent] of the command of the 3rd […] Soviet [army], was ordered to [leave] […] […]kow[…] … No matching draft found. Read with the recovered key.",
-    "cipher_words": 90,
-    "holes": 49,
-    "read_share": 0.456,
+    "cipher_words": 89,
+    "holes": 48,
+    "read_share": 0.461,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10301,10 +10524,10 @@
     "decryption": "texts/6298_decryption.txt",
     "reading": "texts/6298_reading.md",
     "translation": "texts/6298_translation.md",
-    "summary": "In reply to [your] no. [12][…]. Conduct[…] […] the action for agreement despite our […] efforts has [so] [far] not […]a [konkr] […] […] [results]. Now under the impact of defeat, Wrangl[…]’s representatives […]ją for help […] […] […]nie actions p. [t]. […] Poland’s borders, […] […]ych in [Riga]. […] […] to […] […]go […], which […] […] […]ą also on relations with […]ów … No matching draft found. Read with the recovered key.",
-    "cipher_words": 69,
-    "holes": 38,
-    "read_share": 0.449,
+    "summary": "In reply to [your] no. [12][…]. Conduct[…] […] the action for agreement despite our […] efforts has [so] [far] not […]a [konkr] […] […] [results]. Now under the impact of defeat, Wrangl[…]’s representatives […]ją for help […] […] […]nie [accept] Poland’s borders, […] […]ych in [Riga]. […] […] to […] […]go […], which […] […] […]ą also on relations with […]ów … No matching draft found. Read with the recovered key.",
+    "cipher_words": 66,
+    "holes": 36,
+    "read_share": 0.455,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10386,7 +10609,7 @@
     "decryption": "texts/6417_decryption.txt",
     "reading": "texts/6417_reading.md",
     "translation": "texts/6417_translation.md",
-    "summary": "In reply to [your] no. […] […]/[…]. In the matter, [as] in […] the Bolsheviks […] […] a protest in Minsk. […]e […] not […]e. After […]ing the [data] (licz[…]) […][ch], [they] will likewise […] be communica[ted]. […]r[…]nski w [officially] [gave] [notice] of the […]ji of Bolshevik forces to the […] front … No matching draft found. Read with the recovered key.",
+    "summary": "In reply to [your] no. […] […]/[…]. In the matter, [as] in […] the Bolsheviks […] […] a protest in Minsk. […]e […] not […]e. After […]ing the [data] (licz[…]) […][ch], [they] will likewise […] be communica[ted]. Jor[…]nski w [officially] [gave] [notice] of the […]ji of Bolshevik forces to the […] front … No matching draft found. Read with the recovered key.",
     "cipher_words": 93,
     "holes": 52,
     "read_share": 0.441,
@@ -10403,10 +10626,10 @@
     "decryption": "texts/6425_decryption.txt",
     "reading": "texts/6425_reading.md",
     "translation": "texts/6425_translation.md",
-    "summary": "On 3 December […] […] Army [began] its withdrawal from the [neutral] belt, which 4 […] will be completely […]y. […] […]a Bolshevik detachments occup[ied] in […] […] [neutral] […]e: […] – Staryna – Litwi[…] ([…] […][j] […]wa) […] the [matter] […] […] in Minsk. 4 [10] 2 […] […] [left] for […], […]i him […] Hempel. Pawlen[…] and Bałachowicz […]ją to […], […] will be […][ięci] from here and [prze][…][ni] to […]i. No matching draft found. Read with the recovered key.",
+    "summary": "On 3 December […] […] Army [began] its withdrawal from the [neutral] belt, which 4 […] will be completely […]y. […] […]a Bolshevik detachments occup[ied] in […] […] [neutral] […]e: […] – Staryna – Litwiany ([…] […][j] […]wa) […] the [matter] […] […] in Minsk. 4 [10] 2 […] […] [left] for […], […]i him […] Hempel. Pawlen[…] and Bałachowicz […]ją to [Warsaw], […] will be […][ięci] from here and [prze][…][ni] to […]i. No matching draft found. Read with the recovered key.",
     "cipher_words": 61,
-    "holes": 36,
-    "read_share": 0.41,
+    "holes": 35,
+    "read_share": 0.426,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10461,7 +10684,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6581", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A courier brings 1 million tsarist roubles in September; report on conditions in Russia. Open: the day and the last sentence on the work of Za...cki. 17 of 26 cipher words read (65.4%)."},
+    "doc": "6581",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A courier brings 1 million tsarist roubles in September; report on conditions in Russia. Open: the day and the last sentence on the work of Za...cki. 17 of 26 cipher words read (65.4%)."
+    },
     "label": "6581 · disp. 39868 · Warsaw → Tallinn, 4 Sep 1920",
     "state": "read in part",
     "language": "pl",
@@ -10505,10 +10735,10 @@
     "decryption": "texts/6584_decryption.txt",
     "reading": "texts/6584_reading.md",
     "translation": "texts/6584_translation.md",
-    "summary": "In the [coming] [days] […]uje […] […] […]ie […] with […] […][m] from Gdańsk, about which immediately give […] […] [by telegraph] to […]. [Notify] the Latvian and Polish authorities in Li., pitid[…]cz[…] without a [Latvian] visa, prepare liskiej […] litres […] for the […] flight to Ry[…] […] […] necessity of […][ania]. In G[…] D[…] waits for a telegram […]ny […] to Gdańsk … No matching draft found. Read with the recovered key.",
-    "cipher_words": 67,
-    "holes": 33,
-    "read_share": 0.507,
+    "summary": "In the [coming] [days] […]uje […] […] […]ie […] with […] […][m] from Gdańsk, about which immediately give […][ć] [by telegraph] to […]. [Notify] the Latvian and Polish authorities in Li., pitid[…]cz[…] without a [Latvian] visa, prepare liskiej […] litres […] for the […] flight to Riga […] […] necessity of […][ania]. In G[…] D[…] waits for a telegram […]ny […] to Gdańsk … No matching draft found. Read with the recovered key.",
+    "cipher_words": 66,
+    "holes": 31,
+    "read_share": 0.53,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10522,10 +10752,10 @@
     "decryption": "texts/6653_decryption.txt",
     "reading": "texts/6653_reading.md",
     "translation": "texts/6653_translation.md",
-    "summary": "With reference to the [letter] of […] July no. […] […]. […] contained in the […][ej] […] do not […] […]ości. […] […] […] […] on the front [line] all brigades […], [7] and […] of the division. Of […][ch] […][anych] divisions […] was not […]ed to the Polish front, there were no […] [cases] of forces being [transferred] from the [Polish] front to […]. No matching draft found. Read with the recovered key.",
-    "cipher_words": 54,
-    "holes": 29,
-    "read_share": 0.463,
+    "summary": "With reference to the [letter] of […] July no. […] […]. […] contained in the […][ej] […] do not […] […]ości. […]ono […] […] on the front [line] all brigades […], [7] and […] of the division. Of […][ch] […][anych] divisions […] was not […]ed to the Polish front, there were no […] [cases] of forces being [transferred] from the [Polish] front to […]. No matching draft found. Read with the recovered key.",
+    "cipher_words": 53,
+    "holes": 28,
+    "read_share": 0.472,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10556,10 +10786,10 @@
     "decryption": "texts/6679_decryption.txt",
     "reading": "texts/6679_reading.md",
     "translation": "texts/6679_translation.md",
-    "summary": "A Latvian […] in […] refuses visas for […]ów of Section 2 of Supreme Command, [Tabor][…][go], […][usego], […]sk[i] and […] […]ski, being sent to [Riga] in accordance with [Mejerow][…]’[s] request. It is necessary to […] so that no obstacles are placed in the way of [those] [named] in obtaining[…] visas […]cie. […] to oneself […]ośc. [Telegraph] about […][cie] […]. No matching draft found. Read with the recovered key.",
+    "summary": "A Latvian […] in […] refuses visas for […]ów of Section 2 of Supreme Command, [Tabor][…][go], […][usego], […]sk[i] and […] […]ski, being sent to [Riga] in accordance with [Mejerow][…]’[s] request. It is necessary to […] so that no obstacles are placed in the way of [those] [named] in obtaining visas […]cie. […] to oneself […]ośc. [Telegraph] about […][cie] […]. No matching draft found. Read with the recovered key.",
     "cipher_words": 41,
-    "holes": 19,
-    "read_share": 0.537,
+    "holes": 18,
+    "read_share": 0.561,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10573,10 +10803,10 @@
     "decryption": "texts/6684_decryption.txt",
     "reading": "texts/6684_reading.md",
     "translation": "texts/6684_translation.md",
-    "summary": "For the purpose of [z][…][ania] […]iego, twice per […], a motor [connection] between [Reval] and [Riga] and […] […]o Ry. – Gdańsk, it is necessary to contact the military […][ami] […]skiej – [Riga], Gda[…] (liaison officer). The post […]a u[…]ić […]e [forwarding] news from […] and […]. No matching draft found. Read with the recovered key.",
-    "cipher_words": 36,
-    "holes": 19,
-    "read_share": 0.472,
+    "summary": "For the purpose of [z][…][ania] […]iego, twice per […], a motor [connection] between [Reval] and [Riga] and […]nego Ry. – Gdańsk, it is necessary to contact the military […][ami] […]skiej – [Riga], Gda[…] (liaison officer). The post […]a u[…]ić […]e [forwarding] news from […] and […]. No matching draft found. Read with the recovered key.",
+    "cipher_words": 35,
+    "holes": 18,
+    "read_share": 0.486,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10607,10 +10837,10 @@
     "decryption": "texts/6690_decryption.txt",
     "reading": "texts/6690_reading.md",
     "translation": "texts/6690_translation.md",
-    "summary": "[Notice] is [given] for the purpose of [informing] the Romanian staff. […] […] September the […] front was z[…] […]. The former commander of the […] front, Jegorow, ob[…] command of the [10] 2 Army. That day […] front […] with […]ibą in […][…]. Front command […] […] Frunze … No matching draft found. Read with the recovered key.",
-    "cipher_words": 73,
-    "holes": 34,
-    "read_share": 0.534,
+    "summary": "[Notice] is [given] for the purpose of [informing] the Romanian staff. […] […] September the […] front was z[…]any. The former commander of the […] front, Jegorow, ob[…] command of the [10] 2 Army. That day […] front […] with […]ibą in […][…]. Front command […] […] Frunze … No matching draft found. Read with the recovered key.",
+    "cipher_words": 72,
+    "holes": 33,
+    "read_share": 0.542,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10631,7 +10861,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7011", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks Riga whether the Latvian army command has grouped its units against a Bolshevik move on the Polish flank near Polotsk. Open: what the Bolsheviks do, the second place and the purpose clause. 43 of 64 cipher words read (67.2%)."},
+    "doc": "7011",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Asks Riga whether the Latvian army command has grouped its units against a Bolshevik move on the Polish flank near Polotsk. Open: what the Bolsheviks do, the second place and the purpose clause. 43 of 64 cipher words read (67.2%)."
+    },
     "label": "7011 · disp. 24853 · Warsaw → Riga, 16 Jun 1920",
     "state": "read in part",
     "language": "pl",
@@ -10641,7 +10878,7 @@
     "decryption": "texts/7011_decryption.txt",
     "reading": "texts/7011_reading.md",
     "translation": "texts/7011_translation.md",
-    "summary": "Supreme Command orders you to check and report whether, in view of the […]iego […]u of the Bolsheviks against our […] flank in the reg[ion] of Połock and […], the [Latvian] army command ordered the appropriate deployment of […] units on the […][ym] […], and whether this deployment is […] strong for […]ing a possible[…] intention to […] the […] front, in order to […] our […]go […]a, in […] case it is ordered to presen … No matching draft found. Read with the recovered key.",
+    "summary": "Supreme Command orders you to check and report whether, in view of the […]iego […]u of the Bolsheviks against our […] flank in the reg[ion] of Połock and […], the [Latvian] army command ordered the appropriate deployment of […] units on the […][ym] skrzy[…], and whether this deployment is […] strong for […]ing a possible[…] intention to […] the […] front, in order to […] our […]go […]a, in […] case it is ordered to presen … No matching draft found. Read with the recovered key.",
     "cipher_words": 64,
     "holes": 21,
     "read_share": 0.672,
@@ -10665,7 +10902,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6474", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The Supreme Command stops, for political and military reasons, further sending of Ukrainian groups; sent in two copies. Open: the noun \"re...etow\", the day and the destination. 28 of 40 cipher words read (70.0%)."},
+    "doc": "6474",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The Supreme Command stops, for political and military reasons, further sending of Ukrainian groups; sent in two copies. Open: the noun \"re...etow\", the day and the destination. 28 of 40 cipher words read (70.0%)."
+    },
     "label": "6474 · disp. 26057 · Warsaw → Budapest and Bucharest, 21 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -10693,13 +10937,20 @@
     "reading": "texts/6660_reading.md",
     "translation": "texts/6660_translation.md",
     "summary": "London. Supreme Command has information [that] at the […] of Lloyd George negotiations are being conducted with […] […]a of [Petlura] on […]nie […] […] […]ości of Ukraine and [granting] the [Ukrainian] government[…] help in the struggle against the [Bolsheviks]. The above matter must be investigated immediately and reported […]. // Bucharest and Budapest … No matching draft found. Read with the recovered key.",
-    "cipher_words": 91,
-    "holes": 45,
-    "read_share": 0.505,
+    "cipher_words": 90,
+    "holes": 44,
+    "read_share": 0.511,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6681", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Reval and Sevastopol are to verify news of the 2nd Bolshevik army near Minsk, the 30th division and divisions from Siberia; a courier travels back. Open: the army strengths, the line, the source and the destinations; the weakest B among the long texts. 73 of 106 cipher words read (68.9%)."},
+    "doc": "6681",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Reval and Sevastopol are to verify news of the 2nd Bolshevik army near Minsk, the 30th division and divisions from Siberia; a courier travels back. Open: the army strengths, the line, the source and the destinations; the weakest B among the long texts. 73 of 106 cipher words read (68.9%)."
+    },
     "label": "6681 · disp. 42820 · Warsaw → Tallinn and Sevastopol, 21 Sep 1920",
     "state": "read in part",
     "language": "pl",
@@ -10726,10 +10977,10 @@
     "decryption": "texts/6682_decryption.txt",
     "reading": "texts/6682_reading.md",
     "translation": "texts/6682_translation.md",
-    "summary": "Riga. Wiln[o] [is] now an [important] [press] […]. Please try to send […][ę] there about […] […] for […]e and […] […] [contact] with him. Main […] […] […] Bolshevik and Lithuanian–Bolshevik relations […] […]. […] send with a Latv[ian] [passport]. Report on the possible[…] […]ie […] […]u. […]. [Riga] Gdańsk. // Gdańsk. Wiln[o] [is] now an [important] [press] […] … No matching draft found. Read with the recovered key.",
-    "cipher_words": 98,
-    "holes": 56,
-    "read_share": 0.429,
+    "summary": "Riga. Wiln[o] [is] now an [important] [press] […]. Please try to send […][ę] there about […] […] for […]e and […][ć] [contact] with him. Main […] […] […] Bolshevik and Lithuanian–Bolshevik relations […] […]. […] send with a Latv[ian] [passport]. Report on the possible[…] […]ie […] […]u. […]. [Riga] Gdańsk. // Gdańsk. Wiln[o] [is] now an [important] [press] […] … No matching draft found. Read with the recovered key.",
+    "cipher_words": 96,
+    "holes": 53,
+    "read_share": 0.448,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10812,9 +11063,9 @@
     "reading": "texts/6295_reading.md",
     "translation": "texts/6295_translation.md",
     "summary": "In reply to telegram no. 4 of 14 […]a […] […]ie that […] not […] […]n [considerations] and not […][ięcie] of the [Ukrainian] [flank] […] that Soviet Russia [called] [up] […] after the armistice was concluded as many as [7] […] […]a of its armies to the […] front […] not […] […] […] […] […] our […]ej […]liwośc … No matching draft found. Read with the recovered key.",
-    "cipher_words": 108,
-    "holes": 59,
-    "read_share": 0.454,
+    "cipher_words": 107,
+    "holes": 58,
+    "read_share": 0.458,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10829,9 +11080,9 @@
     "reading": "texts/6324_reading.md",
     "translation": "texts/6324_translation.md",
     "summary": "In view of the […]ą [situation] […] […] […], Supreme Command appeals to […][…] with […]iem […] for the [most urgent] cooperation in the matter [connected] with the […]ą […]i from Romania to [Poland] [under] the [concluded] agreement between the [two] governments. In particular […]e it is ordered: 1)",
-    "cipher_words": 163,
-    "holes": 76,
-    "read_share": 0.534,
+    "cipher_words": 162,
+    "holes": 75,
+    "read_share": 0.537,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10869,7 +11120,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6442", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Long message to Paris on the Russian forces in Poland, the raid on Korosten, Balachowicz and the blockade; connected sense in all four parts. Open: many bracketed words, the name at the end of part 1, \"W...skiej front\"; an edition supplied plain text, so it is not an independent test. 185 of 261 cipher words read (70.9%)."},
+    "doc": "6442",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Long message to Paris on the Russian forces in Poland, the raid on Korosten, Balachowicz and the blockade; connected sense in all four parts. Open: many bracketed words, the name at the end of part 1, \"W...skiej front\"; an edition supplied plain text, so it is not an independent test. 185 of 261 cipher words read (70.9%)."
+    },
     "label": "6442 · disp. 47233 · Warsaw → Paris, 15 Oct 1920",
     "state": "read in part",
     "language": "pl",
@@ -10930,10 +11188,10 @@
     "decryption": "texts/6406_decryption.txt",
     "reading": "texts/6406_reading.md",
     "translation": "texts/6406_translation.md",
-    "summary": "In reply to nos. [4] and 13 […]. [General] […]kowski does not […]. Ob[…] the duties and […] się. Pogorski is to [immediately] [hand over] […] […]ę. No draft; read with the recovered key alone.",
+    "summary": "In reply to nos. [4] and 13 […]. [General] […]kowski does not […]. Ob[…] the duties and […] się. Pogorski is to [immediately] [hand over] […] duty. No draft; read with the recovered key alone.",
     "cipher_words": 20,
-    "holes": 12,
-    "read_share": 0.4,
+    "holes": 11,
+    "read_share": 0.45,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"vetted: none required; phase 8 fill 4161: […]ę -> służbę (Pogorski is to hand over the service), and shorten the cribs line that leaves the object open; 6407 has obej[…]muje służbę at the same post\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -10964,16 +11222,16 @@
     "decryption": "texts/6651_decryption.txt",
     "reading": "texts/6651_reading.md",
     "translation": "texts/6651_translation.md",
-    "summary": "[…]ę […]a is the report […] […] […] […]tiłowskie […] […] Russian […]ki […ują] guns and […]ie in what strength. […] concerning rifles […] ammunition. Did the division of Soviet […] (1-go) leave the Finnish front, and if so when and with what […]? No draft; read with the recovered key alone.",
-    "cipher_words": 40,
-    "holes": 17,
-    "read_share": 0.575,
+    "summary": "Niezbę[…]a is the report […] […] […] […]tiłowskie […] […] Russian factories […ują] guns and […]ie in what strength. […] concerning rifles […] ammunition. Did the division of Soviet […] (1-go) leave the Finnish front, and if so when and with what […]? No draft; read with the recovered key alone.",
+    "cipher_words": 39,
+    "holes": 15,
+    "read_share": 0.615,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"vetted: English nit: (1-go) -> the 1st; phase 8: Niezbędna jest wiadomość, rosyjskie fabryki\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "6661",
+    "doc": "6661", "reading_review": {"grade": "B", "by": "PR review of #5560 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: a man, probably Wojtkowski, is an officer of Section 2 and was sent officially to Budapest. Two short sentences that hold, the name is not sure; 9 of 15 cipher words."},
     "label": "6661 · disp. 42765 · Warsaw → Budapest, 15 Sep 1920",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "pl",
     "transcription": [
      "texts/6661_sheet.txt"
@@ -10981,10 +11239,10 @@
     "decryption": "texts/6661_decryption.txt",
     "reading": "texts/6661_reading.md",
     "translation": "texts/6661_translation.md",
-    "summary": "[Wojtkowski] […] is an officer […]y […]y Section 2 of Supreme Command in […]. He was sent […]owo to Budapest[…]. No draft; read with the recovered key alone.",
+    "summary": "[Wojtkowski] […] is an officer […]y […]y Section 2 of Supreme Command in […]. He was sent officially to Budapest[…]. No draft; read with the recovered key alone.",
     "cipher_words": 15,
-    "holes": 7,
-    "read_share": 0.533,
+    "holes": 6,
+    "read_share": 0.6,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"vetted: none required; struck 997 settled on the scan (x over each figure; tally 24); phase 8 fill 4161: […]owo -> służbowo\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -11005,7 +11263,14 @@
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"vetted: English nit: carry the read się; phase 8: Wyra[ża] -> Wyraża (Consent is expressed)\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
-    "doc": "7060", "reading_review": {"grade": "B", "by": "PR review of #5513 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The Ukrainian Front orders Rowno to be held until the 1st and 18th divisions come; an order is on the way. Open: the adjective of the order and the noun after \"until\". 12 of 20 cipher words read (60.0%)."},
+    "doc": "7060",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5513 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The Ukrainian Front orders Rowno to be held until the 1st and 18th divisions come; an order is on the way. Open: the adjective of the order and the noun after \"until\". 12 of 20 cipher words read (60.0%)."
+    },
     "label": "7060 · disp. 7264/III · Warsaw → Równe, 4 Jul 1920",
     "state": "read in part",
     "language": "pl",
@@ -11015,10 +11280,10 @@
     "decryption": "texts/7060_decryption.txt",
     "reading": "texts/7060_reading.md",
     "translation": "texts/7060_translation.md",
-    "summary": "Ukrainian Front Command [orders] the defence of Równo […] until the […] of the [1st] and 18· divisions. The […]yjny order of [Ukrainian] Front Command. On the way. No draft; read with the recovered key alone.",
+    "summary": "Ukrainian Front Command [orders] the defence of Równo […] until the arrival of the [1st] and 18· divisions. The operational order of [Ukrainian] Front Command. On the way. No draft; read with the recovered key alone.",
     "cipher_words": 20,
-    "holes": 8,
-    "read_share": 0.6,
+    "holes": 6,
+    "read_share": 0.7,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"vetted: English nit: 1-go and 18· -> the 1st and 18th; phase 8: rozkazuje, Rozkaz operacyjny\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -11032,10 +11297,10 @@
     "decryption": "texts/6371_decryption.txt",
     "reading": "texts/6371_reading.md",
     "translation": "texts/6371_translation.md",
-    "summary": "[…] […]i […]u p pa from Szczecin is to be transported away[…] to […]u. […]ki […]tiłowskie […] […] […] […]om [1/4] […]i. French [source]. […] […]. No draft; read with the recovered key alone.",
+    "summary": "[…] […]i […]u p pa from Szczecin is to be transported away[…] to […]u. Factories […]tiłowskie […] […] […] […]om [1/4] […]i. French [source]. […] […]. No draft; read with the recovered key alone.",
     "cipher_words": 24,
-    "holes": 16,
-    "read_share": 0.333,
+    "holes": 15,
+    "read_share": 0.375,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, sixth pass); cross-provider review by Claude Opus 5.5: \"candidate: Transcription: body group 33 reads 78330 on the scan (78?30), unit 41 = 4355 źródło (B): print \"Źródło francuskie\" in Polish and English (\"Source: French\"), recount; phase 8 fill 9567 (Fabryki […]tiłowskie) (the required fixes of the review applied exactly as written)\". Words on open, grade C or disputed units and supplied letters are bracketed."
    }
   ],
@@ -11145,12 +11410,12 @@
     "detail": "The quotation supplies the endings after front and Finland. 4539 was wystąpi in two lane tables and ja in the third before the decisions; draft 269/II supports 5559 as ć. The final unit has no value."
    },
    {
-    "item": "7168 15[…], […] (day), […] […] before [Sewastopol], nie[…]a",
+    "item": "7168 Depesz[a], 15[…], […], sło[…], [Sewastopol], treś[ć], nie[…]a",
     "blocker": "no-key-material",
     "detail": "Units 7821 and 8819 (a number and the day) have no value; 1235 with the five-letter sign and the quotation mark 5898 are unsure cuts; 0766 se is grade C in the lane tables before the decisions; 9786 is probably zrozumiał (depesz nie 9786 a, należy ją powtórzyć in 640/3 pp. 88-89) but has no plaintext. No draft of 29198/II was found."
    },
    {
-    "item": "7168 Depesz[a], treś[ć]",
+    "item": "7168 Depesz[a], 15[…], […], sło[…], [Sewastopol], treś[ć], nie[…]a",
     "blocker": "no-key-material",
     "detail": "The stems depesz- and treśc- (draft 269/II treśc-i) are sent without endings; the reader supplies them."
    },
@@ -11335,9 +11600,9 @@
     "detail": "Grade C here: 1190 (major), 7176 (zawiadamiam), 9515 (szk). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Myszkowskim]."
    },
    {
-    "item": "6588 […]i, […ludana], Warszaw[y], […]ony, Warunk[i], […]ia, […], [kontrakt], [Warszawie?], […]u, [zawiadomić]",
+    "item": "6588 […]i, […ludana], Warszaw[y], […]ony, Warunk[i], […]ia, […], [kontrakt], [będą], [Warszawie?], [zawiadomić]",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0109, 2110, 2398, 3544, 6834, 9170; grade C here: 0067 (lu), 0383 (zawiadomi), 2003 (poselstwo), 7373 (wyjazd), 8773 (warszawy). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […ludana], [kontrakt], [zawiadomić]."
+    "detail": "Units with no value: 0109, 2110, 2398, 3544, 9170; grade C here: 0067 (lu), 0383 (zawiadomi), 2003 (poselstwo). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […ludana], [kontrakt], [zawiadomić]."
    },
    {
     "item": "7021 [liczebność], prowadz[…], [na, [krymskim], [liczeb…], [bolszewickie], [znajdujące], [posiadanych], [danych], konieczn[ość], […włocznej]",
@@ -11390,7 +11655,7 @@
     "detail": "Units with no value: 0011, 2330, 9199; grade C here: 0383 (zawiadomi), 4769 (ne). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Zawiadomić], [wraz]."
    },
    {
-    "item": "6493 [tamt], 15[…], […], cz[ek]ać, […ując], […inie…], polsk[ich], utrzym[…]ich, [Poselstwa?]",
+    "item": "6493 [tamt], 15[…], […], cz[ek]ać, […ując], […inie…], polsk[ich], [Poselstwa?]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 3329, 3554, 3834, 4518, 4743, 8194, 8627; grade C here: 0634 (tam), 3197 (em), 6753 (posel), 7827 (ch). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tamt], […inie…]."
    },
@@ -11405,9 +11670,9 @@
     "detail": "Units with no value: 1414, 3099, 6657, 8676, 9132; grade C here: 2003 (poselstwo), 2215 (ch), 8106 (jon). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [ukraińskich]."
    },
    {
-    "item": "6510 […], […]u, [polskiego], Mław[ę], cof[nę]liśmy, [opuszczając], [walki], [obronę], Warszaw[y], [musi], nastąpi[ć], [zm]iana, …",
+    "item": "6510 […], […]li, […]u, [polskiego], Mław[ę], cof[nę]liśmy, [opuszczając], [walki], [obronę], Warszaw[y], [musi], nastąpi[ć], …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0590, 2599, 3339, 5247, 5321, 7676; grade C here: 1088 (zm), 1837 (musi), 4236 (ki), 4550 (ę), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [polskiego], [opuszczając], [walki], [obronę]."
+    "detail": "Units with no value: 0590, 3339, 5247, 5321, 7676; grade C here: 1088 (zm), 1837 (musi), 4236 (ki), 4550 (ę), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [polskiego], [opuszczając], [walki], [obronę]."
    },
    {
     "item": "6579 [Źródł]a, posuw[anie], [się], [Perekop], re[j]d, [czerwonej], arm[ji], Melito[p]ol, […]li[ć], […], [na, poda[niem], …",
@@ -11415,9 +11680,9 @@
     "detail": "Units with no value: 0027, 0352, 0649, 0853, 2095, 2108, 4839, 7371, 8060, 9421, 9803; grade C here: 0267 (ia), 0978 (się), 3693 (ować), 3779 (j), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [się], [Perekop], [czerwonej], [jego], [informować], [zmiania…]. Unit 7868 (czerwon) is grade B; [czerwonej] stays bracketed because 3779 (j) is grade C."
    },
    {
-    "item": "6789 [Sprawa], […]u, [Sil…], […], me[…]ya[…], dale[j], […]na, dal[sze]",
+    "item": "6789 [Sprawa], [Sil…], […], megaya[…], dale[j], […]na, dal[sze]",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 4055, 4216, 9171; grade C here: 1424 (le), 4002 (ga), 7373 (wyjazd). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Sprawa], [Sil…]."
+    "detail": "Units with no value: 4055, 4216, 9171. Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Sprawa], [Sil…]."
    },
    {
     "item": "6488 licz[ące], […], [otrzymaniu], [wyra…nych], inform[acj]i, [usunięciu], [przeszkód]",
@@ -11487,7 +11752,7 @@
    {
     "item": "7022 zmi[e]nianie, [jej], [redakcj]i, [przekazania], [szef]owi, mis[ji], [wojskowej], [ukraińskiej], Bukaresz[cie], [generałowi], […], [misji], …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0897, 2241, 2419, 2436, 3139, 5979, 6226, 8862, 9001, 9697; grade C here: 0927 (red), 1597 (amunicji), 2099 (20), 3314 (przekazania), 3693 (ować), 3779 (j), 3846 (an), 4497 (generał), 5072 (miljon), 7456 (ski), 7496 (wagonów), 7910 (enie), 9667 (m), 9808 (wysłać). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [jej], [wojskowej], [ukraińskiej], [generałowi], [20-go], [otrzymania], […enie], […ować], [mnie], [misji], [20]-go [wagonów], o […][enie]."
+    "detail": "Units with no value: 0897, 2241, 2419, 2436, 3139, 5979, 6226, 8862, 9001, 9697; grade C here: 0927 (red), 3314 (przekazania), 3693 (ować), 3779 (j), 3846 (an), 4497 (generał), 7496 (wagonów), 7910 (enie), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [jej], [wojskowej], [ukraińskiej], [generałowi], [20-go], [otrzymania], […enie], […ować], [mnie], [misji], [20]-go [wagonów], o […][enie]."
    },
    {
     "item": "7058 [tam], […], […]ia, [rejonie], [operacyjnym], Bek[…]wi, […]ić, So[…], […]ę, [Kijowa], polsk[ie], z[…]e, …",
@@ -11510,9 +11775,9 @@
     "detail": "Units with no value: 0143, 2127, 2860, 3115, 3928, 4968, 6133; grade C here: 3021 (7), 3945 (s). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [7]."
    },
    {
-    "item": "6808 posiadan[e], współ[…]y, Ros[ji], Polsc[e], […]",
+    "item": "6808 posiadan[e], Ros[ji], Polsc[e], […]",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 3548, 5654, 9603; grade C here: 2113 (prac)."
+    "detail": "Units with no value: 3548, 5654, 9603."
    },
    {
     "item": "6831 […], mar[ca], [specjalnego], […]o[sze]nia, przedstawiciel[i], [wojskowych], […]ić, [hr], [Skrzyński], [wyjazdem], [wstrzymać], [się], …",
@@ -11520,9 +11785,9 @@
     "detail": "Units with no value: 1181, 1701, 3601, 6133, 6686, 8713, 8819; grade C here: 2317 (delegac), 5143 (ński), 9659 (j), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [specjalnego], [hr], [Skrzyński], [się], [delegacji], [wojskowej], przedstawiciel[i], [wyjazdem]."
    },
    {
-    "item": "6370 [tam], […], [64?]/e, [się], […]ać, […]an, inform[…], [delegacji], wojskow[e]j, odszyfrow[…], [delegacj]i, […]y",
+    "item": "6370 [tam], […], [64?]/e, [się], […]ać, swoj[…], agen[…], otrzyman[e], inform[ac]yjne, [delegacji], wojskow[e]j, odszyfrow[…], …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 1773, 2822, 2930, 3266, 3656, 6405, 6523, 7057, 8675, 9100, 9843; grade C here: 0634 (tam), 0870 (64), 0978 (się), 2317 (delegac). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam], [się], [delegacji], [delegacj]i."
+    "detail": "Units with no value: 1773, 2822, 2930, 3266, 6405, 6523, 7057, 8675, 9100, 9843; grade C here: 0634 (tam), 0870 (64), 0978 (się), 2317 (delegac). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam], [się], [delegacji], [delegacj]i."
    },
    {
     "item": "6835 [pismo], 228[…], […], [generał], [przybył], [Szan]ghaju, […ch], [sprawach], [syberyjskich], [nim], [Łączność], […]e, …",
@@ -11540,14 +11805,14 @@
     "detail": "Units with no value: 5307, 7147, 7676, 9124; grade C here: 2413 (port), 3779 (j), 5538 (16), 7496 (wagonów), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [wszelkiego], [wysłanej], [16…], [odbioru], [odbior]u […] [wagonów]."
    },
    {
-    "item": "6733 […], Wło[ch], [zapłaty], [proszę], [tejże], […]y, […]nia, [dalszego], […]zenia, […j], […]ej, zw[lek]anie",
+    "item": "6733 […], Wło[ch], [zapłaty], [proszę], [tejże], […]y, […]nia, [dalszego], kry[…], […]zenia, […j], […]ej, …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 1464, 1861, 2677, 3016, 3355, 3618, 3927, 5248, 5654, 5662, 5701, 6517, 7139, 7681, 7890, 8182, 8386, 8607, 9065, 9904; grade C here: 3779 (j), 9659 (j), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zapłaty], [tejże], [dalszego], […j]."
    },
    {
-    "item": "6851 […iego], [donosi], […], w[…], […]ce, [stronę], [kolejowej], [Sza]tmar, [Nemeti], […]ami, [Marmarosziget], Szat[mar]n[e]meti, …",
+    "item": "6851 […iego], [donosi], […], w[…], […]ce, [stronę], [kolejowej], [Sza]tmar, [Nemeti], […]ami, […]ono, [Marmarosziget], …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0071, 0677, 0849, 1124, 1254, 1316, 1842, 2655, 3189, 3563, 3829, 4711, 4807, 5771, 5993, 6545, 6889, 7601, 7907, 8032, 8095, 8279, 9142, 9434, 9843; grade C here: 0908 (pułku), 2658 (t), 4550 (ę), 4769 (ne). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […iego], [stronę], [kolejowej], [Nemeti], [Marmarosziget]."
+    "detail": "Units with no value: 0071, 0677, 0849, 1124, 1254, 1316, 1842, 2655, 3189, 3563, 3829, 4711, 4807, 5771, 5993, 6889, 7601, 7907, 8032, 8095, 8279, 9142, 9434, 9843; grade C here: 0908 (pułku), 2658 (t), 4550 (ę), 4769 (ne). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […iego], [stronę], [kolejowej], [Nemeti], [Marmarosziget]."
    },
    {
     "item": "6796 [Należy], [natychmiast], ze[brać], i[lośc]i, [materja]łów, [kolejowych], […]ców, [można], […], [amerykańskim], [ministerstw]ie, [wojny], …",
@@ -11555,7 +11820,7 @@
     "detail": "Units with no value: 1253, 2986, 4607, 5956, 6997, 7301, 8621; grade C here: 2003 (poselstwo), 3109 (im), 6533 (amerykańsk), 7827 (ch), 8230 (natychmiast). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Należy], [kolejowych], [amerykańskim]."
    },
    {
-    "item": "7013 [Uzupełnienie], […], pomoc[y], [warunkiem?], [linij?], [kolejowych], [gubernji?], […]skie[j], [now…iej], [raport], akcj[i], […]ych",
+    "item": "7013 [Uzupełnienie], […], pomoc[y], [warunkiem?], [linij?], [kolejowych], [gubernji?], [now…iej], [raport], akcj[i], […]ych",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0711, 0902, 2603, 4968, 6360; grade C here: 0996 (nowo), 2215 (ch), 4218 (lin), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [kolejowych], [now…iej], [Uzupełnienie]."
    },
@@ -11585,9 +11850,9 @@
     "detail": "Units with no value: 0562, 3889, 6202, 7865, 7956, 9627, 9664, 9706, 9843, 9938; grade C here: 0240 (jako), 0383 (zawiadomi), 1016 (październik), 1750 (jak), 6337 (według), 6918 (4), 7827 (ch), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [4…/…], [wymienionego], [zawiadomić], [jako], [ukraiński], [według], [pokojowych]."
    },
    {
-    "item": "6432 […], […]2/2, [major], [Fibich], Fibich[…], […]r[…], […]mano, Polsc[e], […]a, depesz[a], [14…7], [szyfrem], …",
+    "item": "6432 […], […]2/2, czyta[ć], [major], [Fibich], Fibich[…], […]r[…], […]mano, Polsc[e], […]a, depesz[a], [14…7], …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 1916, 2379, 3367, 5592, 6406, 6462, 6560, 7821, 7896, 7986, 8305, 9466, 9650; grade C here: 0684 (m), 1190 (major), 1671 (fi), 1770 (czyta), 2215 (ch), 3021 (7), 7178 (szyfr), 7573 (fi), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [major], [Fibich], [Fibich], [14…7], [szyfrem], [specjalnym], […ym], [szyfru]."
+    "detail": "Units with no value: 1916, 2379, 3367, 5592, 6406, 6462, 6560, 7821, 7896, 7986, 8305, 9466; grade C here: 0684 (m), 1190 (major), 1671 (fi), 2215 (ch), 3021 (7), 7178 (szyfr), 7573 (fi), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [major], [Fibich], [Fibich], [14…7], [szyfrem], [specjalnym], […ym], [szyfru]."
    },
    {
     "item": "6578 [tam], […], […]e, warunk[i], […]anie, specjal[…]ę",
@@ -11595,9 +11860,9 @@
     "detail": "Units with no value: 3690, 4121, 4361, 4563, 8210, 8902, 9212; grade C here: 0634 (tam). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam]."
    },
    {
-    "item": "7019 [Generał], […]u, […], […]ą, [maja], [wyjechał], […]owania, [go]",
+    "item": "7019 [Generał], […]u, […], [maja], [wyjechał], […]owania, [go]",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0293, 0895, 1223, 1588, 2166, 2211, 2287, 3014, 5207, 6716, 7207, 7395, 8626, 9191, 9255, 9803; grade C here: 4497 (generał), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Generał], [maja], [wyjechał], [go]."
+    "detail": "Units with no value: 0293, 0895, 1223, 1588, 2166, 2211, 2287, 5207, 6716, 7207, 7395, 8626, 9191, 9255, 9803; grade C here: 4497 (generał), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Generał], [maja], [wyjechał], [go]."
    },
    {
     "item": "7170 […], komunikow[…]uje, [byłych], [niemieckich], […enia], arm[ji]",
@@ -11610,7 +11875,7 @@
     "detail": "Units with no value: 3918, 5785, 8603; grade C here: 3779 (j), 4355 (źródło), 8739 (12). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [12…], [źródło], […anej]."
    },
    {
-    "item": "6314 […]owski, […]ych, […], [przygotowują], [specjalny], stara[ć], [władzom], [polskim], [szyfrem], s[…]owa[…], bacz[…]",
+    "item": "6314 […]owski, […]ych, […], [przygotowują], [specjalny], stara[ć], […][ć], [władzom], [polskim], [szyfrem], s[…]owa[…], bacz[…]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 1496, 2075, 2248, 4282, 4351, 4831, 7339, 7439, 8386; grade C here: 6014 (ują), 6783 (om), 7178 (szyfr), 7212 (ny), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [przygotowują], [specjalny], [władzom], [polskim], [szyfrem]."
    },
@@ -11620,9 +11885,9 @@
     "detail": "Units with no value: 0329, 0805, 1813, 3452, 3494, 5453, 6048, 6369, 6427, 6826, 7586, 8837, 9349; grade C here: 0684 (m), 6640 (ryga), 7243 (79). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Ryga], […colm], [24…79]."
    },
    {
-    "item": "6403 [zawiadomić], […], […]go, zatrzym[…], […]anowski, [Kurjera], wysy[…], […iem], akcj[…], […]sko, […]dy, [nowy], …",
+    "item": "6403 [zawiadomić], […], […]go, […]anowski, [Kurjera], wysy[…], […iem], akcj[…], […]sko, […]dy, [nowy], najważniejs[…]",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 1453, 1537, 3482, 3618, 3789, 4108, 6171, 6708, 7629, 8196, 8321, 8533, 8579, 8839, 9246, 9421, 9612; grade C here: 0336 (kurjer), 0383 (zawiadomi), 9868 (iem). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zawiadomić], [Kurjera], […iem], [nowy]."
+    "detail": "Units with no value: 1453, 3482, 3618, 3789, 4108, 6171, 6708, 7629, 8196, 8321, 8533, 8579, 8839, 9246, 9421, 9612; grade C here: 0336 (kurjer), 0383 (zawiadomi), 9868 (iem). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zawiadomić], [Kurjera], […iem], [nowy]."
    },
    {
     "item": "6420 [4], niezgodn[e], […], instrukc[ję], […12…/2], [za…oda…], [informacje], […]o, […]ano, [tego], […]u, [pierwsi], …",
@@ -11675,9 +11940,9 @@
     "detail": "Units with no value: 3286, 4965, 5776, 5945, 6497, 6624, 9128; grade C here: 2215 (ch), 2246 (port), 2315 (nad), 5572 (skierowan), 5750 (ami), 8370 (iż), 9901 (oficersk). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [iż], […kich], [nadbałtyckich], [skierowane]."
    },
    {
-    "item": "6747 [Zawiadomić], [natychmiast?], […]y, […], [jakiej]",
+    "item": "6747 [Zawiadomić], [natychmiast?], […]y, […]any, […], [jakiej]",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0459, 1537, 3162, 9664, 9806; grade C here: 0383 (zawiadomi), 8230 (natychmiast), 9659 (j). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Zawiadomić], [jakiej]."
+    "detail": "Units with no value: 0459, 3162, 9664, 9806; grade C here: 0383 (zawiadomi), 8230 (natychmiast), 9659 (j). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Zawiadomić], [jakiej]."
    },
    {
     "item": "6491 polsk[i], [pokrywa], […]e, […], […]er[…]ów, […]yor[…], za[…]nia, […je], […]je, […]ów, [szeregowym], [10], …",
@@ -11695,7 +11960,7 @@
     "detail": "Units with no value: 0048, 9132, 9950; grade C here: 5652 (ch), 6524 (pułkownik), 6694 (strzela), 8692 (26). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [kijowskich], [26]."
    },
    {
-    "item": "6308 [otrzymanych], Łoty[…], […]ą, […], [10], re[j]onie, [Możejki], [Delegaci], […]ka, zawier[a]ją, [Ryga], [się], …",
+    "item": "6308 [otrzymanych], Łoty[sze], […]ą, […], [10], re[j]onie, [Możejki], [Delegaci], […]ka, zawier[a]ją, [Ryga], [się], …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0790, 1385, 2002, 2624, 2816, 3070, 3671, 4298, 4672, 7358, 7636, 7994, 9387; grade C here: 0978 (się), 2317 (delegac), 4236 (ki), 4604 (donieść), 6640 (ryga), 6642 (10), 7827 (ch), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [otrzymanych], [10], [Możejki], [Delegaci], [Ryga], [się], [Żeligow…], [donieść]."
    },
@@ -11767,7 +12032,7 @@
    {
     "item": "6323 […], Po[czyn]ając, […ami], pokoj[…], [zbrojną], [bolszewikami], [terytorjum], [polskim], […]ony, […]nie, […]i, […]ych, …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0001, 0429, 0438, 0562, 0797, 1443, 2982, 3069, 3209, 3330, 3549, 3553, 3554, 3829, 3977, 4876, 5153, 5695, 6365, 6412, 7091, 7161, 7449, 7464, 7814, 7865, 7949, 8094, 8227; grade C here: 0684 (m), 1923 (znajd), 3779 (j), 5545 (zbro), 5750 (ami), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […ami], [zbrojną], [bolszewikami], [terytorjum], [polskim], [znajduje], [ukraińskim]."
+    "detail": "Units with no value: 0001, 0429, 0438, 0562, 0797, 1443, 2982, 3069, 3209, 3330, 3549, 3553, 3554, 3829, 3977, 4876, 5153, 5695, 6365, 6412, 7091, 7161, 7449, 7464, 7814, 7865, 7949, 8094, 8227; grade C here: 0684 (m), 1923 (znajd), 3779 (j), 5750 (ami), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […ami], [zbrojną], [bolszewikami], [terytorjum], [polskim], [znajduje], [ukraińskim]."
    },
    {
     "item": "6360 [przekazania], De[lau]nay, [Belleville], […u…ne], […], L[…], [lokomotyw], [zdatnych], […]u, [dostarczonych], [Byłoby], [potrzebnych], …",
@@ -11782,12 +12047,12 @@
    {
     "item": "6307 […]ych, […], łotew[…], […]·, [skut…], […]mu, […]iają, […]skiej, [informują], ło[…], […]ie, podstaw[i]e, …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 1005, 1105, 1385, 2065, 2122, 2245, 2428, 2436, 2624, 2710, 2925, 3125, 3288, 3301, 3618, 3805, 4298, 4462, 5125, 5631, 5743, 5803, 6140, 6453, 6589, 7065, 7206, 7267, 7682, 8293, 8724, 8781, 9355; grade C here: 0555 (m), 3566 (ka), 3779 (j), 5652 (ch), 6014 (ują), 7827 (ch), 9659 (j), 9788 (skutek). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [skut…], [informują], [z…onych], [danych], […j], [jej], […ym]."
+    "detail": "Units with no value: 1005, 1105, 1385, 2065, 2122, 2245, 2428, 2436, 2624, 2710, 2925, 3125, 3288, 3301, 3618, 3805, 4298, 4462, 5125, 5631, 5743, 5803, 6140, 6453, 6589, 7065, 7206, 7267, 7682, 8293, 8724, 9355; grade C here: 0555 (m), 3566 (ka), 3779 (j), 5652 (ch), 6014 (ują), 7827 (ch), 9659 (j), 9788 (skutek). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [skut…], [informują], [z…onych], [danych], […j], [jej], […ym]."
    },
    {
     "item": "6357 […7], [10], [należy], Polsc[…]ona, […eniem], [ostatnich], [czasów], […], […]nego, […]ów, [4], W[e]rsalski, …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0428, 1123, 1682, 1979, 2260, 2776, 2787, 2882, 3028, 3058, 3339, 3659, 3848, 4045, 4593, 6422, 6591, 6893, 7439, 7519, 7635, 8582, 9157, 9803, 9887; grade C here: 0084 (tem), 0634 (tam), 0896 (oświadcz), 0988 (zupełn), 3021 (7), 3406 (10), 5342 (je), 6277 (co), 6642 (10), 6918 (4), 7047 (prędzej), 7479 (czas), 7827 (ch), 9474 (10), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […7], [10], [należy], […eniem], [ostatnich], [czasów], [4], [dotychczasowe], […rujemy], [tam]."
+    "detail": "Units with no value: 0428, 1123, 1682, 1979, 2260, 2776, 2787, 2882, 3028, 3058, 3339, 3659, 3848, 4045, 4593, 6422, 6591, 6893, 7439, 7519, 7635, 8582, 9157, 9803, 9887; grade C here: 0084 (tem), 0634 (tam), 0896 (oświadcz), 0988 (zupełn), 3021 (7), 3406 (10), 5342 (je), 6277 (co), 6642 (10), 6918 (4), 7479 (czas), 7827 (ch), 9474 (10), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […7], [10], [należy], […eniem], [ostatnich], [czasów], [4], [dotychczasowe], […rujemy], [tam]."
    },
    {
     "item": "6368 [7…], [Poczynić], […], [życz…m], po[…], wy[…]e, [powiadomić], [przygotowania], […]czeni, [opieki], [co], […]u, …",
@@ -11870,7 +12135,7 @@
     "detail": "Units with no value: 0224, 0229, 6124, 9132; grade C here: 0555 (m), 0684 (m), 4550 (ę), 8773 (warszaw). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [za…m], [wojskowym], [konferencję]."
    },
    {
-    "item": "6742 wojsk[a], […]y, [terytorja], […]u, […]go, [Polsce], […]-go, […], osiąg[…]liśmy, […]ts, […see], [północ], …",
+    "item": "6742 wojsk[a], […]y, [terytorja], […]u, [Polsce], stycz[nia], […], osiąg[…]liśmy, […]ts, […see], [północ], front[…], …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0814, 1171, 2176, 3034, 3877, 4282, 4965, 5302, 5339, 5926, 6011, 6591, 6622, 6658, 7450, 8586, 9081, 9306, 9321, 9454, 9561; grade C here: 0555 (m), 0684 (m), 0766 (se), 1114 (cie), 3842 (zabor), 4097 (traktat), 4468 (ły), 6014 (ują), 6852 (bydgoszcz), 7479 (czas), 9435 (ko), 9556 (wkrocz), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [terytorja], [Polsce], […see], [północ], [Gniewkowie], [czasie], [polskim], [niemieckim], [polskiego], [zachowują], przyznan[ą]. Unit 5545 (zbro, grade B) is used in the reading: zbro-j-n before star-cie is zbrojn[e], with the final letter supplied."
    },
@@ -11885,7 +12150,7 @@
     "detail": "Units with no value: 1893, 8327; grade C here: 0634 (tam), 2003 (poselstwo), 4177 (brak), 8370 (iż). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam], [do]."
    },
    {
-    "item": "6750 Depesz[a], […]u, [25-go], [donosi], […], […]a, [zawiadomiła], […]je, rumuńsk[…], [że], między[sojusznic]za, rumun[…], …",
+    "item": "6750 Depesz[a], […]u, [25-go], [donosi], […], […]a, [zawiadomiła], […]je, [że], między[sojusznic]za, rumun[…], […][ła], …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0355, 0942, 1290, 1681, 2041, 3151, 3957, 4208, 4696, 5193, 5771, 6991, 7493, 7845, 8358, 9171, 9707, 9721; grade C here: 0383 (zawiadomi), 7872 (besarab), 8370 (iż), 8771 (sa). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zawiadomiła], [iż], […ygnięcia], [25-go]."
    },
@@ -11930,7 +12195,7 @@
     "detail": "Units with no value: 8626; grade C here: 0267 (ia), 0978 (się), 1750 (jak), 4497 (generał), 5879 (śląsk), 9243 (ra). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [kiedy], [wyjechał], [generał], [Jak], [się], [przedstawia], [powrotu], [Towera]."
    },
    {
-    "item": "6476 [tamtejszy], […], Depesz[a], […]8[…], […]ka, [Polesiu], [zmusza]ją, [opuszczenia], […enkow…], pod[ciąg]ą, now[e], [mi…], …",
+    "item": "6476 [tamtejszy], […], Depesz[a], […]8[…], […]ka, [Polesiu], [zmusza]ją, [opuszczenia], […enkow…], pod[ciąg]ą, now[e], [mi]ują, …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0438, 0921, 1298, 1621, 1782, 1820, 2357, 3353, 3694, 5530, 5940, 5968, 7003, 8628, 8837, 8871, 8905, 9406, 9938; grade C here: 2265 (szy), 3643 (mi), 3779 (j), 4236 (ki), 4485 (ciąg), 7045 (tamt), 8500 (en). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tamtejszy], [27326], [Polesiu], [opuszczenia], […enkow…], [walki], [mi…]."
    },
@@ -11962,7 +12227,7 @@
    {
     "item": "6298 [tam], [12][…], Prowadz[…], […], […]ych, [dotychczas], […]a, [konkr], [wyników], Wrangl[…], […]ją, […]nie, …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 26, 93; units with no value: 0391, 0419, 0739, 1094, 1249, 1298, 1728, 2223, 2251, 2491, 2687, 2691, 3161, 3339, 3605, 3769, 4055, 4510, 4515, 4745, 7814, 8175, 8754, 8975, 9197, 9536; grade C or valued differently by the tables: 0634 (tam), 2658 (t), 6201 (wynik), 6640 (ryga), 8739 (12), 9474 (10), 9715 (29), 9940 (rozmow)."
+    "detail": "Illegible digits at units 26, 93; units with no value: 0391, 0419, 0739, 1094, 1249, 1298, 1728, 2251, 2491, 2687, 2691, 3161, 3339, 3605, 3769, 4055, 4510, 4515, 4745, 7814, 8175, 8754, 8975, 9197, 9536; grade C or valued differently by the tables: 0634 (tam), 2658 (t), 6201 (wynik), 6640 (ryga), 8739 (12), 9474 (10), 9715 (29), 9940 (rozmow)."
    },
    {
     "item": "6377 […], wy[…]ujące, […]i, [dotychczasowej], […]ki, […]iego, [październik]a, [pozostającego], […]ie, Wran[…]a, [jako], […]tor, …",
@@ -11985,14 +12250,14 @@
     "detail": "Illegible digits at units 10; units with no value: 0849, 4351, 5125, 5943, 6198, 8260; grade C or valued differently by the tables: 3102 (6), 9869 (go)."
    },
    {
-    "item": "6417 [tam], […], […]/[…], [jako], […]e, […]iu, [danych], licz[…], […][ch], zakomunik[owane], […]r[…]nski, [oficjalnie], …",
+    "item": "6417 [tam], […], […]/[…], [jako], […]e, [danych], licz[…], […][ch], zakomunik[owane], Jor[…]nski, [oficjalnie], [zawiadomił], …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 127, 128; units with no value: 0395, 0587, 0950, 1028, 1820, 1840, 2002, 2090, 2119, 2867, 2935, 3531, 4156, 4407, 4463, 4711, 4965, 5174, 5631, 6011, 6030, 6198, 6427, 6665, 6804, 6810, 7003, 7390, 8150, 8402, 8858, 8952, 9220, 9381, 9425, 9670, 9819, 9938; grade C or valued differently by the tables: 0240 (jako), 0383 (zawiadomi), 0555 (m), 0634 (tam), 0684 (m), 2215 (ch), 3846 (an), 4747 (świe), 5652 (ch), 5769 (złoż), 9024 (wschód), 9474 (10), 9667 (m), 9926 (linji)."
+    "detail": "Illegible digits at units 127, 128; units with no value: 0395, 0587, 0950, 1028, 1820, 1840, 2002, 2090, 2119, 2867, 2935, 3531, 4156, 4407, 4463, 4711, 4965, 5174, 5631, 6011, 6030, 6427, 6665, 6804, 6810, 7003, 7390, 8150, 8402, 8858, 8952, 9220, 9381, 9425, 9670, 9819, 9938; grade C or valued differently by the tables: 0240 (jako), 0383 (zawiadomi), 0555 (m), 0634 (tam), 0684 (m), 2215 (ch), 3846 (an), 4747 (świe), 5652 (ch), 5769 (złoż), 9024 (wschód), 9474 (10), 9667 (m), 9926 (linji)."
    },
    {
-    "item": "6425 […], rozpo[czę]ła, [neutralnego], […]y, […]a, zaję[…], [neutralnym], […]e, Litwi[…], […][j], […]wa, [sprawę], …",
+    "item": "6425 […], rozpo[czę]ła, [neutralnego], […]y, […]a, zaję[…], [neutralnym], […]e, […][j], […]wa, [sprawę], [10], …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 35; units with no value: 0345, 0915, 1537, 1989, 2348, 3609, 3929, 4012, 4013, 4208, 4463, 4616, 5705, 6935, 7207, 7221, 7425, 7475, 7979, 8102, 8175, 8626, 9087, 9306, 9693, 9729; grade C or valued differently by the tables: 0555 (m), 3102 (6), 3779 (j), 4550 (ę), 5002 (niesie), 5569 (trzyma), 5608 (bm), 8773 (warszaw), 9474 (10), 9869 (go), 9906 (prze)."
+    "detail": "Illegible digits at units 35; units with no value: 0345, 0915, 1989, 2348, 3609, 3929, 4012, 4013, 4208, 4463, 4616, 5705, 6935, 7207, 7221, 7425, 7475, 7979, 8102, 8175, 8626, 9087, 9306, 9693, 9729; grade C or valued differently by the tables: 0555 (m), 3102 (6), 3779 (j), 4550 (ę), 5002 (niesie), 5569 (trzyma), 5608 (bm), 9474 (10), 9869 (go), 9906 (prze)."
    },
    {
     "item": "6516 [naszego], […], […]y, […]ą, [Wrangela], [frontu], polsk[ie]go, [4], kawaler[ji], stanowi[…], [1], [armję], …",
@@ -12020,14 +12285,14 @@
     "detail": "Illegible digits at units 32, 47; units with no value: 1059, 1348, 2546, 3456, 4421, 4941, 6412, 8690; grade C or valued differently by the tables: 0870 (64), 4673 (8), 5652 (ch), 7827 (ch), 8561 (form), 9869 (go)."
    },
    {
-    "item": "6584 [najbliż][…][ch], [dniach], […]uje, […], […]ie, […][m], [telegraficznie], polsk[ie], [uprzedzić], pitid[…]cz[…], [łotewskiej], litrow[…]y, …",
+    "item": "6584 [najbliż][…][ch], [dniach], […]uje, […], […]ie, […][m], [telegraficznie], […][ć], polsk[ie], [uprzedzić], pitid[…]cz[…], [łotewskiej], …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 84; units with no value: 0681, 1443, 1820, 1977, 2049, 2357, 2603, 2624, 2925, 4216, 4298, 4798, 4941, 5354, 5491, 5722, 6174, 6452, 7052, 7305, 7387, 8933, 8940, 9688; grade C or valued differently by the tables: 0267 (ia), 0555 (m), 2215 (ch), 2265 (szy), 2589 (gi), 3779 (j), 3846 (an), 5245 (uprzedz), 5652 (ch), 7569 (ei), 8500 (en), 9098 (n), 9569 (ot), 9732 (telegraficznie)."
+    "detail": "Illegible digits at units 84; units with no value: 1443, 1820, 1977, 2049, 2357, 2603, 2624, 2925, 4216, 4298, 4798, 4941, 5354, 5491, 5722, 6174, 6452, 7052, 7305, 7387, 8933, 8940, 9688; grade C or valued differently by the tables: 0267 (ia), 0555 (m), 2215 (ch), 2265 (szy), 3779 (j), 3846 (an), 5245 (uprzedz), 5652 (ch), 7569 (ei), 8500 (en), 9098 (n), 9569 (ot), 9732 (telegraficznie)."
    },
    {
-    "item": "6653 [pismo], […], […][ej], […]ją, […]ości, [linji], front[…], [7], […][ch], […][anych], […]ana, polsk[i], …",
+    "item": "6653 [pismo], […], […][ej], […]ją, […]ości, […]ono, [linji], front[…], [7], […][ch], […][anych], […]ana, …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 14; units with no value: 0844, 1005, 1353, 2308, 2390, 3081, 3247, 3349, 3548, 4467, 5397, 6454, 6545, 6548, 6767, 7712, 8819, 9355, 9434; grade C or valued differently by the tables: 0601 (pismo), 2215 (ch), 3021 (7), 3779 (j), 5772 (nr), 6614 (wypad), 7827 (ch), 8500 (en), 9869 (go), 9926 (linji)."
+    "detail": "Illegible digits at units 14; units with no value: 0844, 1005, 1353, 2308, 2390, 3081, 3247, 3349, 3548, 4467, 5397, 6454, 6548, 6767, 7712, 8819, 9355, 9434; grade C or valued differently by the tables: 0601 (pismo), 2215 (ch), 3021 (7), 3779 (j), 5772 (nr), 6614 (wypad), 7827 (ch), 8500 (en), 9869 (go), 9926 (linji)."
    },
    {
     "item": "6666 […], […]ę, [niemieckich], […][owych], [które], […]ją, [eksport], [Rosji], [Fi][…], […]y, […]ien[…], […]t, …",
@@ -12035,14 +12300,14 @@
     "detail": "Illegible digits at units 80; units with no value: 1216, 1253, 1503, 2624, 2832, 3977, 4163, 4831, 6109, 6884, 7378, 7911, 8293, 9079, 9806; grade C or valued differently by the tables: 0267 (ia), 0978 (się), 1671 (fi), 2215 (ch), 2246 (port), 5652 (ch), 7573 (fi), 8911 (ona)."
    },
    {
-    "item": "6679 […], […]ów, [Tabor][…][go], […][usego], […]sk[ie]go, […]ski, [Ryga], [Mejerow][…], [wymieniononym], otrzyman[…], […]cie, […]ośc, …",
+    "item": "6679 […], […]ów, [Tabor][…][go], […][usego], […]sk[ie]go, […]ski, [Ryga], [Mejerow][…], [wymieniononym], […]cie, […]ośc, […][cie], …",
     "blocker": "no-key-material",
     "detail": "Illegible digits at units 7, 18; units with no value: 0413, 2819, 4611, 4842, 5017, 5376, 5528, 7171, 7477, 7865, 7879, 8606, 8617; grade C or valued differently by the tables: 0766 (se), 1114 (cie), 3197 (em), 3693 (ować), 6640 (ryga), 9667 (m), 9869 (go)."
    },
    {
-    "item": "6684 [z][…][ania], […]iego, […], [lin]ia, [Rewel], [Ryga], […]o, […][ami], wojskow[y]mi, […]skiej, Gda[…], […]a, …",
+    "item": "6684 [z][…][ania], […]iego, […], [lin]ia, [Rewel], [Ryga], […]nego, […][ami], wojskow[y]mi, […]skiej, Gda[…], […]a, …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 42; units with no value: 0339, 1093, 2921, 3075, 3612, 3631, 7025, 7091, 7311, 7917, 8066; grade C or valued differently by the tables: 2315 (nad), 3846 (an), 4218 (lin), 5750 (ami), 6640 (ryga)."
+    "detail": "Illegible digits at units 42; units with no value: 0339, 1093, 3075, 3612, 3631, 7025, 7091, 7311, 7917, 8066; grade C or valued differently by the tables: 2315 (nad), 3846 (an), 4218 (lin), 5750 (ami), 6640 (ryga)."
    },
    {
     "item": "6685 […]ną, […], [przybył], […]·, Wo[…]l, […]cia, generaln[…], […]ski, [celem], […]ia",
@@ -12050,9 +12315,9 @@
     "detail": "Illegible digits at units 3; units with no value: 0011, 0736, 0862, 1037, 1105, 4869, 4971, 5112, 6997, 7686, 7712; grade C or valued differently by the tables: 5042 (miar), 8157 (przybył)."
    },
    {
-    "item": "6690 [Zawiadamia], [się], [powiadomienia], […], z[…], […]ego, ob[…], [10], […]ibą, […][…], […]ą, [znajdujące], …",
+    "item": "6690 [Zawiadamia], [się], [powiadomienia], […], z[…]any, […]ego, ob[…], [10], […]ibą, […][…], […]ą, [znajdujące], …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 16; units with no value: 0438, 1395, 1486, 1537, 1820, 3247, 3964, 4407, 4466, 4558, 5174, 6011, 7605, 8018, 8729, 9318, 9891, 9938, 9950; grade C or valued differently by the tables: 0267 (ia), 0896 (oświadcz), 0978 (się), 0996 (nowo), 1923 (znajd), 6783 (om), 6828 (ienie), 8565 (icze), 9474 (10), 9667 (m)."
+    "detail": "Illegible digits at units 16; units with no value: 0438, 1395, 1486, 1820, 3247, 3964, 4407, 4466, 4558, 5174, 6011, 7605, 8018, 8729, 9318, 9891, 9938, 9950; grade C or valued differently by the tables: 0267 (ia), 0896 (oświadcz), 0978 (się), 0996 (nowo), 1923 (znajd), 6783 (om), 6828 (ienie), 8565 (icze), 9474 (10), 9667 (m)."
    },
    {
     "item": "7009 […]970/2, [12], [anuluje], [Smirnowy], […], […]/2, […]ając, [oficerski], podstaw[i]e, z[…]owania, […]any, [niezdatny]",
@@ -12060,7 +12325,7 @@
     "detail": "Illegible digits at units 30; units with no value: 0793, 1615, 4968, 6398, 7218, 7434, 7578, 7877, 8819, 9381, 9383; grade C or valued differently by the tables: 0780 (ul), 3846 (an), 7212 (ny), 7560 (zda), 8739 (12), 9901 (oficersk)."
    },
    {
-    "item": "7011 […]iego, […]u, […], re[jo]nie, [łotewskiej], […][ch], […][ym], […]nia, ewentualn[…]ego, […][ania], […]a, […]go, …",
+    "item": "7011 […]iego, […]u, […], re[jo]nie, [łotewskiej], […][ch], […][ym], skrzy[…], […]nia, ewentualn[…]ego, […][ania], […]a, …",
     "blocker": "no-key-material",
     "detail": "Illegible digits at units 83; units with no value: 2056, 2920, 3090, 4482, 5056, 5512, 5518, 7376, 7564, 7814, 7860, 8394; grade C or valued differently by the tables: 0402 (każd), 0555 (m), 2215 (ch), 3779 (j), 3846 (an), 9351 (piln), 9667 (m), 9869 (go)."
    },
@@ -12085,9 +12350,9 @@
     "detail": "Illegible digits at units 15, 71, 129; units with no value: 0702, 1395, 2173, 2757, 3247, 3866, 5174, 5392, 5818, 5968, 6405, 6429, 6808, 7459, 7791, 8376, 8858, 9540, 9862; grade C or valued differently by the tables: 0336 (kurjer), 3846 (an), 5652 (ch), 6640 (ryga), 7827 (ch)."
    },
    {
-    "item": "6682 Wiln[o], [jest], [ważnym], […]em, [prasowym], stara[ć], […][ę], […], […]e, [łączność], [paszportem], łotew[skim], …",
+    "item": "6682 Wiln[o], [jest], [ważnym], […]em, [prasowym], stara[ć], […][ę], […], […]e, […][ć], [łączność], [paszportem], …",
     "blocker": "no-key-material",
-    "detail": "Units with no value: 0211, 1044, 1313, 2385, 2982, 3163, 3612, 3659, 3776, 4045, 5661, 5934, 5967, 6220, 7082, 7311, 7349, 7806, 8414, 8621, 8731, 8758; grade C or valued differently by the tables: 0555 (m), 0684 (m), 2246 (port), 4550 (ę), 6276 (pasz), 6640 (ryga), 9329 (łączność), 9667 (m)."
+    "detail": "Units with no value: 0211, 1044, 1313, 2385, 2982, 3163, 3612, 3659, 3776, 4045, 5661, 5934, 5967, 6220, 7082, 7311, 7349, 7806, 8621, 8731, 8758; grade C or valued differently by the tables: 0555 (m), 0684 (m), 2246 (port), 4550 (ę), 6276 (pasz), 6640 (ryga), 9329 (łączność), 9667 (m)."
    },
    {
     "item": "6439 [tamt], [12][…], [7], [Planem], […], Ro[s]ją, związ[…], [federa][…][m], […]a, [ukraińskiej], [tego], [kontaktu], …",
@@ -12100,9 +12365,9 @@
     "detail": "Units with no value: 0182, 0895, 1443, 1820, 2049, 2218, 2460, 2635, 2676, 3228, 3286, 4129, 4199, 5056, 5993, 7541, 7766, 9269; grade C or valued differently by the tables: 3779 (j), 4497 (generał), 5569 (trzyma), 7047 (prędzej), 9641 (berl), 9659 (j)."
    },
    {
-    "item": "6289 cof[…], […], [źródeł], rozlok[…], […]·, [Lem][…][ie], […]ie, […]ów, […]i, [donosi], […]em, [Ryga]·, …",
+    "item": "6289 cof[…], […], [źródeł], rozlok[…], […]·, [Lem][…][ie], […]ie, […]ów, operac[j]i, [donosi], […]em, [Ryga]·, …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 49, 282; units with no value: 0226, 0933, 0950, 1507, 1820, 1853, 2074, 2108, 2272, 2284, 2372, 2585, 2701, 2729, 2889, 3031, 3094, 3110, 3112, 3307, 3490, 3618, 4188, 4323, 4372, 4681, 4711, 4923, 4965, 5269, 5389, 5551, 5631, 5753, 5771, 5814, 5944, 6187, 7082, 7311, 7518, 7772, 7778, 7791, 8049, 8125, 8241, 8263, 8396, 8586, 8640, 8905, 9001, 9199, 9366, 9381, 9462, 9528, 9612, 9843; grade C or valued differently by the tables: 0634 (tam), 0684 (m), 0778 (oile), 0896 (oświadcz), 2215 (ch), 3102 (6), 3109 (im), 3197 (em), 4550 (ę), 5652 (ch), 6277 (co), 6640 (ryga), 7479 (czas), 9351 (piln), 9473 (następując), 9659 (j), 9926 (linji)."
+    "detail": "Illegible digits at units 49, 282; units with no value: 0226, 0933, 0950, 1507, 1820, 1853, 2074, 2108, 2272, 2284, 2372, 2585, 2701, 2729, 2889, 3031, 3094, 3110, 3112, 3307, 3490, 3618, 4188, 4323, 4372, 4681, 4711, 4923, 4965, 5269, 5389, 5551, 5631, 5753, 5771, 5814, 5944, 6187, 7082, 7311, 7772, 7778, 7791, 8049, 8125, 8241, 8263, 8396, 8586, 8640, 8905, 9001, 9199, 9366, 9381, 9462, 9528, 9612, 9843; grade C or valued differently by the tables: 0634 (tam), 0684 (m), 0778 (oile), 0896 (oświadcz), 2215 (ch), 3102 (6), 3109 (im), 3197 (em), 4550 (ę), 5652 (ch), 6277 (co), 6640 (ryga), 7479 (czas), 9351 (piln), 9473 (następując), 9659 (j), 9926 (linji)."
    },
    {
     "item": "6290 [4], […], zarządz[on]e, rozpoczyn[a]ją, […]cie, […][a], […]-go, […]ie, [10], [rozpoczęto], [ewakuacja]·, [przyfrontowych], …",
@@ -12117,12 +12382,12 @@
    {
     "item": "6324 […]ą, sytuac[j]ę, […], […][…], […]iem, [najpilniejszej], [związańej], […]i, Polsk[i], [według], zawarte[j], [obydwoma], …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 262; units with no value: 0022, 0339, 0472, 0681, 0883, 1213, 1465, 1615, 1820, 2008, 2060, 2082, 2116, 2237, 2248, 2556, 2612, 2916, 2963, 3259, 3301, 3659, 3666, 4270, 4309, 4358, 4376, 4477, 4711, 4905, 5921, 6143, 6167, 6542, 6893, 7371, 7866, 8724, 8955, 9044, 9472, 9550, 9696, 9887; grade C or valued differently by the tables: 1388 (zań), 1904 (zu), 2215 (ch), 3303 (dołoży), 3693 (ować), 5652 (ch), 5752 (oby), 6337 (według), 6918 (4), 7496 (wagonów), 7827 (ch), 9173 (ił), 9569 (ot), 9667 (m), 9788 (skutek), 9869 (go)."
+    "detail": "Illegible digits at units 262; units with no value: 0022, 0339, 0472, 0883, 1213, 1465, 1615, 1820, 2008, 2060, 2082, 2116, 2237, 2248, 2556, 2612, 2916, 2963, 3259, 3301, 3659, 3666, 4270, 4309, 4358, 4376, 4477, 4711, 4905, 5921, 6143, 6167, 6542, 6893, 7371, 7866, 8724, 8955, 9044, 9472, 9550, 9696, 9887; grade C or valued differently by the tables: 1388 (zań), 2215 (ch), 3303 (dołoży), 3693 (ować), 5652 (ch), 5752 (oby), 6337 (według), 6918 (4), 7496 (wagonów), 7827 (ch), 9173 (ił), 9569 (ot), 9667 (m), 9788 (skutek), 9869 (go)."
    },
    {
     "item": "6418 [Delegaci], [Krawczenko], [wysledzeni], [iż], […]fali, […]ę, […], […]je, [skierowane], żołnierz[…], […][iłki], […][nię][…], …",
     "blocker": "no-key-material",
-    "detail": "Illegible digits at units 59, 195; units with no value: 0015, 0082, 0135, 0429, 0515, 0616, 0793, 1078, 1216, 1249, 1318, 1362, 1385, 1393, 1445, 1696, 1719, 1889, 1984, 2060, 2274, 2372, 2553, 2567, 2631, 2818, 2945, 3110, 3133, 3309, 3350, 3365, 3395, 3412, 3618, 3752, 3829, 4044, 4077, 4098, 4146, 4156, 4463, 4480, 4621, 5312, 5463, 5710, 5895, 6035, 6059, 6187, 6206, 6349, 6545, 6952, 7040, 7365, 7436, 7731, 7829, 7833, 8241, 8386, 8484, 8576, 8628, 8791, 8840, 8858, 9001, 9064, 9079, 9211, 9242, 9280, 9322, 9355, 9929, 9955, 9994; grade C or valued differently by the tables: 0610 (bu), 0896 (oświadcz), 0996 (nowo), 2317 (delegac), 2346 (le), 3080 (fa), 3102 (6), 3149 (1), 4236 (ki), 4550 (ę), 4769 (ne), 5002 (niesie), 5572 (skierowan), 5652 (ch), 5769 (złoż), 5871 (dość), 6201 (wynik), 6468 (cu), 7357 (a), 8370 (iż), 8565 (icze), 9098 (n), 9173 (ił), 9243 (ra), 9940 (rozmow)."
+    "detail": "Illegible digits at units 59, 195; units with no value: 0015, 0082, 0135, 0429, 0515, 0616, 0793, 1078, 1216, 1249, 1318, 1362, 1385, 1393, 1445, 1696, 1719, 1889, 1984, 2060, 2274, 2372, 2553, 2567, 2631, 2818, 2945, 3110, 3133, 3309, 3350, 3365, 3395, 3412, 3618, 3752, 3829, 4044, 4077, 4098, 4146, 4156, 4463, 4480, 4621, 5312, 5463, 5710, 5895, 6035, 6059, 6187, 6206, 6349, 6952, 7040, 7365, 7436, 7731, 7829, 7833, 8241, 8386, 8484, 8576, 8628, 8791, 8840, 8858, 9001, 9064, 9079, 9211, 9242, 9280, 9322, 9355, 9929, 9955, 9994; grade C or valued differently by the tables: 0610 (bu), 0896 (oświadcz), 0996 (nowo), 2317 (delegac), 2346 (le), 3080 (fa), 3102 (6), 3149 (1), 4236 (ki), 4550 (ę), 4769 (ne), 5002 (niesie), 5572 (skierowan), 5652 (ch), 5769 (złoż), 5871 (dość), 6201 (wynik), 6468 (cu), 7357 (a), 8370 (iż), 8565 (icze), 9098 (n), 9173 (ił), 9243 (ra), 9940 (rozmow)."
    },
    {
     "item": "6423 [Petlury], […], [7], [bag?neetów], [497], [ciężarowych], podawan[e], […]-go, odtransportowa[no], […]o, [nich], […]ł, …",
@@ -12160,7 +12425,7 @@
     "detail": "Units with no value: 0011, 0158, 0182, 0319, 0488, 0722, 1613, 2410, 4784, 4839, 5102, 5598, 5777, 5992, 6228, 7856, 8107, 8417, 8714, 9130, 9631, 9680, 9802; grade C here: 2215 (ch), 2658 (t), 3945 (ste), 5652 (ch), 7569 (ei), 7827 (ch), 8106 (jon), 8500 (en), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [deszyfrować], […szem], [Pacher], [ungarischen], [zuebergeben], [Mittwoch], [reist], [sichere], [Gelegenheit]."
    },
    {
-    "item": "6402 […], [październik]a, […]u, tutejsz[e]go, [46797/2], [wysył]ka, B[red]owców, [materjału], [powodu], trudnoś[c]i, any[ch], [w], …",
+    "item": "6402 […], [październik]a, […]u, tutejsz[e]go, [46797/2], [wysył]ka, B[red]owców, [materjału], [powodu], trudnoś[c]i, any[ch], operac[…], …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0570, 2570, 2582, 3554, 3675, 4069, 4150, 7541, 7609, 7931, 8060, 9319, 9977; grade C here: 0927 (red), 1016 (październik), 3021 (7), 3197 (em), 4843 (46), 7243 (79), 7827 (ch). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [46797/2], [powodu], […ch]."
    },
@@ -12170,7 +12435,7 @@
     "detail": "Units with no value: 0776, 0903, 1643, 3166, 6493, 7003, 7887, 9655; grade C here: 0634 (tam), 2215 (ch), 5652 (ch), 7212 (ny), 9659 (j). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam], [ewentualnych], [zbrojnych], [mięszan…], […yjnych]."
    },
    {
-    "item": "6369 […], [Wydawa]nie, [Rosjanom], szczególn[o]ści, [wojskowym], rosyjsk[im], [jako], [przyszłość], […]nie, […]ąg[nęcia], […]orazow, […]ji",
+    "item": "6369 […], [Wydawa]nie, [Rosjanom], szczególn[o]ści, [wojskowym], rosyjsk[im], [jako], [przyszłość], […]nie, […]ąg[nęcia], każdorazow[…], […]ji",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0883, 2176, 2248, 2308, 2409, 4519, 5410, 5943, 8788; grade C here: 0240 (jako), 0555 (m), 0684 (m), 9092 (ęcia), 9098 (n), 9231 (wydawa). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Rosjanom], [wojskowym], [jako]."
    },
@@ -12180,7 +12445,7 @@
     "detail": "Units with no value: 0165, 0367, 0897, 1317, 1465, 2176, 2405, 2867, 3371, 3649, 4171, 4335, 4819, 4850, 5386, 5592, 6089, 6716, 7877, 8749, 9915; grade C here: 2215 (ch), 2303 (dostarcz), 5569 (trzyma), 7109 (syjs), 7827 (ch), 7910 (enie). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Należy], [przed], [rządem], [rumuńskim], [udzielenie], [ukraińskiej], [trzy], [calowych], […ch], [armii]."
    },
    {
-    "item": "6406 [4], […], [Generał], […]kowski, Ob[…], [się], [natychmiast], [zdać], […]ę",
+    "item": "6406 [4], […], [Generał], […]kowski, Ob[…], [się], [natychmiast], [zdać]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 3042, 3663, 3757, 4434, 5399, 8838; grade C here: 0978 (się), 4497 (generał), 6918 (4), 7560 (zda), 8230 (natychmiast). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [4], [Generał], [się], [zdać], [natychmiast]."
    },
@@ -12190,12 +12455,12 @@
     "detail": "Units with no value: 0668, 3112, 3544, 3817, 5351, 5477, 6593, 9425; grade C here: 7045 (tamt), 7599 (lu). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tamtej], [koalicyjnej]."
    },
    {
-    "item": "6651 […]ę, […]a, […], […]tiłowskie, […]ki, […ują], [piln]ie, […]ów, finlandski[ego], jak[i]em, […m]?",
+    "item": "6651 Niezbę[…]a, […], […]tiłowskie, […ują], [piln]ie, […]ów, finlandski[ego], jak[i]em, […m]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0048, 1137, 1680, 3757, 3949, 4188, 4270, 5239, 6667, 7540, 9994; grade C here: 6014 (ują), 9047 (strzelc), 9351 (piln), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […ują], […m]?, [piln]ie."
    },
    {
-    "item": "6661 [Wojtkowski], […], […]y, […]owo, Budapeszt[…]",
+    "item": "6661 [Wojtkowski], […], […]y, Budapeszt[…]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0923, 4697, 5396, 7629, 8049. Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Wojtkowski]."
    },
@@ -12205,17 +12470,17 @@
     "detail": "Units with no value: 1738, 1938, 2867, 3133, 4780, 5532, 6226, 9188, 9434, 9627; grade C here: 0684 (m), 2265 (szy), 5353 (budżet), 7910 (enie), 9243 (ra), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Wyraża], [zastrzeżeniem], [najbliższym]."
    },
    {
-    "item": "7060 Ukraiński[ego], rozka[zu]je, broni[ć], […], […]ia, [1-go], […]yjny, [ukraińsk]",
+    "item": "7060 Ukraiński[ego], rozka[zu]je, broni[ć], […], [1-go], [ukraińsk]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 2804; grade C here: 0971 (ukraińsk), 3149 (1). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [1-go]."
    },
    {
-    "item": "6371 […], […]i, […]u, odtransport[…], […]ki, […]tiłowskie, […]om, [1/4], [Źródło]",
+    "item": "6371 […], […]i, […]u, odtransport[…], […]tiłowskie, […]om, [1/4], [Źródło]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0510, 2889, 3163, 4098, 4965, 5073, 6109, 7236, 8071, 8284, 8729, 9367, 9501; grade C here: 4355 (źródło), 6918 (4). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [1/4], [Źródło]."
    },
    {
-    "item": "6744 […]a, Moskw[y], ł[…][…]a, […], [delegacja], […]ić, […]o, [ostatnich], […]ów",
+    "item": "6744 […]a, Moskw[y], łot[…]a, […], [delegacja], […]o, [ostatnich], […]ów",
     "blocker": "no-key-material",
     "detail": "Units with no value: 1037, 1098, 3074, 3296, 3515, 5113, 7852, 8433, 8626; grade C here: 2215 (ch), 2317 (delegac), 4177 (brak). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [delegacja], [ostatnich]."
    },

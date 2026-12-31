@@ -1,6 +1,6 @@
 # tolentino1878: Francisco Tolentino, Guadalajara, to the Minister of War, 6 December 1878
 
-Status: attempted, open. Decoded, not read by the strict count: 10 of 13 cipher words straight from the key; the other three have one wrong number each. The sense of all 13 is clear.
+Status: read in part. 87 of 92 cipher words in six telegrams (94.6%): the telegram of 6 December 1878 has 10 of 13, decoded, not read by the strict count; five more, added on 31 December 2026, are read, 77 of 79, four of them with clear copies of the time.
 Found by tox5tox5 (issue #4350, 26 December 2026). Method: key recovered based on adjacent plaintext.
 
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv)
@@ -41,6 +41,9 @@ The six values taken from the words of this telegram (89 l, 37 i, 30 d, 65 u, 69
 
 - *Colima* (84 for o), *situacion* (84 for s, 48 turned round), *violenta* (86 for n) - blocker: needs-physical-access. Slips in the numbers; only the sender's draft could show more.
 
+- *queda* (11996 p. 83) - blocker: no-key-material; one wrong number and no clear copy
+- one word of 12067 pp. 41, 43 - blocker: no-key-material; the clear copy does not settle it
+
 ## Escalation
 
 - [x] siblings: the telegrams of December 1878 with clear copies in the same file.
@@ -53,3 +56,43 @@ The six values taken from the words of this telegram (89 l, 37 i, 30 d, 65 u, 69
 ## Credit
 
 tox5tox5, with Claude (CC BY 4.0).
+
+## Five more telegrams in this key, 1878 to 1880 (issues #5571, #5572 and #5578)
+
+Added on 31 December 2026 from issues #5571 and #5572 and #5578 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_later.md) · [English](translation_later.md) · [numbers](transcription_later.txt) · [word by word](words_later.tsv) · [check](decode_later.py) · [new cells](key_later.tsv)
+
+The key was in use from July 1878 to July 1880. Four telegrams are from Tolentino; in the fifth the War Ministry writes to him. Eight numbers are new (12 f, 59 l, 63 z, 77 q, 43 z, 93 z, 51 p, 80 m); each stands where the table leaves room.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11996 p. 35](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11996.pdf#page=35) | Francisco Tolentino | Guadalajara, 1878-07-29 | p. 36 | 58 | 10 | 5 | 5 | 0 |
+| [9925 p. 47](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=47) | Francisco Tolentino | Guadalajara, 1878-11-25 | p. 48 | 36 | 6 | 5 | 1 | 0 |
+| [11996 p. 71](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11996.pdf#page=71) | Francisco Tolentino | León, 1879-02-22 | p. 73 | 33 | 5 | 3 | 2 | 0 |
+| [11996 p. 83](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11996.pdf#page=83) | Francisco Tolentino | León, 1879-03-25 | none; the answer on the same sheet fits | 33 | 7 | 6 | 0 | 1 |
+| [12067 pp. 41, 43](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=41) | José Montesinos, War Ministry | Mexico City, 1880-07-08 | pp. 45, 44 | 214 | 51 | 34 | 16 | 1 |
+
+Together: 374 numbers, 79 cipher words, 53 from the key, 24 more from the clear copies, 2 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11996 p. 35: *Uso* (suo?), *permiso* (?ermiso), *capital* (ca??tal), *encargado* (encaogado), *Gral* (gra?)
+- 9925 p. 47: *rendidos* (reedidos)
+- 11996 p. 71: *Considerándolo* (concidirandolo), *esa* (isa)
+- 11996 p. 83: *queda* (iueda)
+- 12067 pp. 41, 43: *Pánuco* (p?nuco), *siguien* (sigui), *tomó* (tzmo), *p* (h), *mucha* (mucda), *noticia* (nmuici), *Reyes* (re?es), *por* (poo), *rumbo* (rulbo), *aca* (eci), *[?]* (?a), *concordia* (corcordia), *cerro* (sro), *esa* (esua), *taba* (tbba), *bati* (bali), *las* (pas)
+
+Checks:
+
+- The key was run over all the signs by script (decode_later.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 11996 p. 35: all 57 numbers and the clear copy.
+- Compared with the scan in the review by an AI agent: 9925 p. 47: all 36 numbers and the clear copy.
+- Compared with the scan in the review by an AI agent: 11996 p. 71: all 33 numbers and the clear copy.
+- Compared with the scan in the review by an AI agent: 11996 p. 83: all 33 numbers and the answer.
+- Compared with the scan in the review by an AI agent: 12067 pp. 41, 43: all numbers and the clear copy. The copy here is the agent's own.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+- On 11996 p. 35 a clerk wrote that the key of this telegram is not in the ministry; the clear copy came later (by the contributor).
+- 11996 p. 83 has no clear copy. *queda* has 17 for q (77) and is a hole; the answer of 26 March on the same sheet names Colonel Lojero.
+- 12067 pp. 41, 43: the clear copy is on pp. 45 and 44.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5571 and #5572 and #5578): the find, the copies and the readings.
