@@ -58,6 +58,21 @@ The v3 sweep scored letter A on `letter_A_1697.txt` at 0.5: the [groups = gloss]
 running text with each code run replaced by the contemporary interlinear gloss is `letter_A_reading.md`
 (`research/reading_audit/v3a_ilten.py`): 1.0 explicit-hole, plain 0.75. Keeps read.
 
+## 31 Dec 2026: key reconstructed from the interlinear gloss, our proposal
+
+`key.tsv` (Brice Dudout, with Claude agents). No key sheet of code A is known; every value comes from the glosses of this
+one letter. Code B (`targets/ilten1705/`) is a different code and was not used. The reading is unchanged.
+
+- **Coverage**: 57 groups. 13 confirmed (the same value in 2 places or more, no unexplained counter-example), 12 single
+  attestation with the gloss over that group alone, 29 single attestation cut by us from a longer gloss, 3 doubtful (70, 77, 347:
+  the cut between "gagner" and "l'amitié"). The confirmed values cover 30 of the 74 groups written.
+- **Test**, protocol fixed and hashed before any count (`targets/ilten1705/key_rebuild/PROTOCOL.md`): an automatic aligner
+  predicts each block of cipher from the others. 18 of 23 places agree; 200 shuffled keys give a median of 10 and a 95th
+  percentile of 13, and one of them reaches 18. The letter is short: this supports the key, it does not settle single values.
+- **Full set** (in sample, a consistency figure): 71 of the 74 groups carry a value that sits in the gloss, 3 are not placed.
+- **62 is e, not a null**, in our reading: mettr-e, amiti-é, aisé-e, its 3 places. The gloss then runs over the
+  boundary of the run in the first two, as it does in fai-re/ce-la (247.176.308) and et/Ba-r-fu-s (237.15.75.256.505).
+
 ## Remaining gaps
 
 None: all 74 groups carry a gloss.
@@ -69,7 +84,7 @@ None: all 74 groups carry a gloss.
 - [x] clear-pages: the decipherment is interlinear on the letter itself
 - [x] known-keys: the only key sheet Kalliope lists in the Ilten papers ("Chiffre-Tabelle", 1234:31,1 pp. 386-391) is the 1740s code, not code A
 - [n/a] print: not searched in depth; the letter was read at the time and every group is glossed
-- [n/a] key-rebuild: nothing unglossed
+- [x] key-rebuild: 31 Dec 2026, `key.tsv` from the glosses (13 of 57 groups confirmed), see the section above
 - [n/a] retry: nothing left
 
 ## Outcome

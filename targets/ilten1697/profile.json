@@ -137,6 +137,12 @@
    "technique": ["statistical test"],
    "what": "v3 verification: letter A scored 0.5 on the [groups = gloss] notation. Running text with the glosses in place (letter_A_reading.md, research/reading_audit/v3a_ilten.py): 1.0 explicit-hole, plain 0.75. Keeps read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Key of code A reconstructed from the interlinear glosses (key.tsv, proposal of Brice Dudout with Claude agents): 57 groups, 13 confirmed, 41 single attestation, 3 doubtful. Test fixed beforehand, each block predicted from the others: 18 of 23 places agree (200 shuffled keys: 95th percentile 13, one reaches 18). Group 62 reads e in its 3 places, not a null. Reading unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -145,13 +151,14 @@
   "contribution": [
    "transcription",
    "catalogue correction",
-   "sender or date identified"
+   "sender or date identified",
+   "key recovered"
   ],
   "class": "read",
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_source": "ciphertext_A.txt and letter_A_1697.txt: 74 code groups, all glossed (tables.py)",
-  "key": "none",
+  "key": "partial",
   "codes_open": {
    "open": 0,
    "total": 57,
@@ -163,7 +170,7 @@
    "key confirms"
   ],
   "gaps": [],
-  "notes": "Catalogue premise corrected: Kalliope's 'Dechiffrierter Brief' means deciphered. No key for code A. Split on 14 Oct 2026: code B (letters B-D) is ilten1705.",
+  "notes": "Catalogue premise corrected: Kalliope's 'Dechiffrierter Brief' means deciphered. No key sheet for code A is known; key.tsv is reconstructed from the glosses. Split on 14 Oct 2026: code B (letters B-D) is ilten1705.",
   "credits": [
    {
     "who": "contemporary",
