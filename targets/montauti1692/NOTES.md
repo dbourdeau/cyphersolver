@@ -104,7 +104,7 @@ Files: [transcription.txt](transcription.txt), [key.tsv](key.tsv), [reading.md](
 | Codex 535 ff. 63r and 63v, Florence, 26 August 1692 | 535 63r | 90 | 80 | 8 | 2 | read in part |
 | Codex 535 ff. 65r and 65v, Florence, 9 September 1692 | 535 65r | 10 | 9 | 1 | 0 | read |
 
-All: 373 of 442 words. Codex 533, in the Grand Duke's hand: 59 of 90 (before: 29 of 87). A word made of an article and a number (*l'[13]*) is one hole here. The contributor counts a little differently (61 of 94 for Codex 533, 125 of 139 for Codex 535, 61 of 63 for Codex 537).
+All: 373 of 442 words. Codex 533, in the Grand Duke's hand: 59 of 90 (before: 29 of 87). Since the later round of the same day all 13 pieces of Codex 533 are classed as decoded, not read, whatever the table says. A word made of an article and a number (*l'[13]*) is one hole here. The contributor counts a little differently (61 of 94 for Codex 533, 125 of 139 for Codex 535, 61 of 63 for Codex 537).
 
 **What was checked.** The key and the rules were run by script over all passages. The values agree with key v3 of this folder. An AI agent compared the first eight lines of f. 9r of Codex 537 with the scan: they agree, points included. The other scans were not compared, because the library's server broke off the downloads on 30 December 2026. The attached picture of the dates was not checked. No person has checked the copies.
 
