@@ -1,6 +1,6 @@
 # Odessa–Sevastopol–Moscow Five-Figure Cipher `13130` / `Proletarij` Base (Catalogue `12057`), May 1921
 
-- **Status:** read in part (`30` of `43` strict unedited cipher words read, `69.77%`, across `2` radiograms: `042-0868` `16/20 = 80.00%`, `660-5-p29` `14/23 = 60.87%`; key `partial`)
+- **Status:** read in part (`30` of `42` strict unedited cipher words read, `71.43%`, across `2` radiograms: `042-0868` `16/19 = 84.21%`, `660-5-p29` `14/23 = 60.87%`; key `partial`)
 - **Method:** `read after matching with key from external sources` (Polish Cipher Bureau solved-key sheets of 23 July 1921: [CAW-WBH I.301.8.631/4 p. 86](https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=86) and [I.301.8.631/3 p. 52](https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf#page=52))
 - **Archive:** NARA RG 59, microfilm `M316` Roll `042`, Frame `0868` (Nr `70`, c. 20 May 1921) and [CAW-WBH I.301.8.660/5 p. 29](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=29) (folio `588`, blue `3470`, Toruń Nr `780`, 19 May 1921)
 - **Correspondents:** Mikhailov / Leonidov (Odessa / Sevastopol) → Berg (`Denezhny 5`, Moscow) and station `rez`
@@ -33,7 +33,7 @@ Key cell audits against 4x native scans:
 
 ## Transcription doubts
 
-- `40271` (`042-0868`, M316 L01 g02) - read: `40271` (interlinear `17` over `71`); checked: image, decode; 4x zoom shows interlinear `I7` stands directly over digits 4–5 (`71`) of `40271` (giving `40217` = `кора`, whereas raw `40271` uses struck cell `41` -> `[41?]ра`); stays a hole either way (`alternatives.tsv`).
+- `40217` (`042-0868`, M316 L01 g02) - read: `40217` (interlinear `17` over `71` of typed `40271`); checked: image, decode; 4x zoom on the M316 scan confirms the typist typed interlinear `I7` directly over digits 4–5 (`71`) of `40271`. As pointed out in the maintainers' review of PR #5369, `40217` gives `ко-ра-и-не` = *крайне* (`[?крайне] нуждаемся в [?средствах]`, "we are in extreme need of funds"), merging the first two guessed words into one; it stays open as a hole because of the extra `о` (raw `40271` recorded in `alternatives.tsv`).
 - `d5 of 62931` (`660-5-p29`, L06 g03) - read: `1`; checked: image, decode; 4x native RGB zoom shows `d5` has no horizontal crossbar (matching uncrossed `1` in `46126`, `06941` and unlike every crossed `7` on the same line: `54671`, `72374`, `09174`, `85971`), giving `61=е, 29=т` (`может`; reading `7` would give `можст` and `13/23 = 56.5%`).
 - `d3 of 08?72` (`660-5-p29`, L07 g08) - read: `?`; checked: image, decode; handwritten `3` and `5` superimposed (`08372` = `рабо`, `08572` = `рани`), kept masked as `?` and counted as a hole (`[?работе]`).
 - `d1 of ?3342` (`660-5-p29`, L08 g01) - read: `?`; checked: image, decode; marginal digit is a vertical stroke with bottom hook (`1/5`), kept masked as `?`; cell `33` is blank on both Bureau sheets so `[?Михайлов]` stays a hole either way.
@@ -41,8 +41,8 @@ Key cell audits against 4x native scans:
 
 ## Remaining gaps
 
-- `Bureau table 13130 struck cell 41 and blank cell 33` - blocker: no-key-material; cell `41` (`~~ва~~`) is struck on `631/4` p. 86 and blank on `631/3` p. 52, and cell `33` is blank on both sheets, leaving opening `40271` (`042-0868`) and `[?Михайлов]` (`660-5-p29`) incomplete.
-- `042-0868, opening groups 40271 and 36821, missing т in средс[т]вах, and trailing group 76778 (ус)` - blocker: illegible; sender/reception errors on the unique M316 intercept leave 4 holes with no duplicate copy found in CAW.
+- `Bureau table 13130 blank cell 33` - blocker: no-key-material; cell `33` is blank on both `631/4` p. 86 and `631/3` p. 52, leaving `[?Михайлов]` (`660-5-p29`) incomplete (cell `41`, struck on `631/4` p. 86, is no longer entered once interlinear `17` corrects `40271` to `40217`).
+- `042-0868, opening 40217 36821 (кораине for крайне), missing т in средс[т]вах, and trailing group 76778 (ус)` - blocker: illegible; extra `о` in `ко-ра-и-не` (`[?крайне]`), omitted `т`, and trailing `ус` on the unique M316 intercept leave 3 holes with no duplicate copy found in CAW.
 - `660-5-p29, 4-digit group 7593, copying slips, two unparsed stretches (лужетна, халкешдое), and overstrikes 08?72 and ?3342` - blocker: illegible; unique handwritten Toruń intercept sheet carries multiple copying corruptions and no second reception was found in CAW.
 
 ## Escalation
@@ -67,4 +67,4 @@ PYTHONDONTWRITEBYTECODE=1 python3 docs/_check_profile.py proletarij1921
 PYTHONDONTWRITEBYTECODE=1 python3 docs/_check_reading.py proletarij1921
 ```
 
-AI disclosure: AI models (Claude, Gemini) were used for blind double-pass scan transcription, internal review, statistical controls, and packaging. Credits: Polish Cipher Bureau (`polish-cipher-bureau-1920`, July 1921 key table `13130` / `Proletarij` base); Craig Vander Galien (`vandergalien`, transcription and packaging); Daniel Bourdeau (`bourdeau`, Catalogue `12057` and `wbh_x3` key-book cross-reference).
+AI disclosure: AI models (Claude, Gemini) were used for blind double-pass scan transcription, internal review, statistical controls, and packaging. Credits: Polish Cipher Bureau (`polish-cipher-bureau-1920`, July 1921 key table `13130` / `Proletarij` base); Craig Vander Galien (`vandergalien`, transcription and packaging); Daniel Bourdeau (`bourdeau`, Catalogue `12057` and `wbh_x3` key-book cross-reference); maintainers' review of PR #5369 (identifying `40217` + `36821` -> `ко-ра-и-не` = *крайне* in `042-0868`).

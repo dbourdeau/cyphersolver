@@ -4,4 +4,4 @@ Translation of 6578_reading.md (catalogue 6578, disp. 38970, 2 Sep 1920). Square
 
 ## Translation
 
-In reply to [your] no. […] Supreme Command agrees in principle to […] conditions. […] on the spot by a special […]. Details by courier.
+In reply to [your] no. […] […] […] t. Supreme Command agrees in principle to […]e [conditions]. […] […] […]anie on the spot by a special[…]ę. Details by courier.

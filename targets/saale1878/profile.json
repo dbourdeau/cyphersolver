@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "target": "saale1878",
+ "title": "Saale-Zeitung (Halle an der Saale), 19 April 1878: reversed 25-letter numeric personal notice",
+ "documents": [
+  {
+   "id": "1878-04-19",
+   "read": "read",
+   "shelfmark": "Saale-Zeitung : allgemeine Zeitung für Mitteldeutschland ; Hallesche neueste Nachrichten (Halle an der Saale), Beilage, 19 April 1878, p. 3 (Martin-Luther-Universität Halle-Wittenberg, ZDB 3000029-4)",
+   "year": 1878,
+   "date": "19 April 1878",
+   "country": "Germany (Prussia, Province of Saxony)",
+   "route": "Th. -> Thekla (address via Restaurateur Sander, Ecke Albert-Windmuehlenstrasse)",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 149,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Martin-Luther-Universität Halle-Wittenberg, ULB Sachsen-Anhalt native IIIF scan 0003.jpg (7191 x 10792 px; notice crop 1520 x 1300 px, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from the native MLU Halle scan, the second completely blind (no key, no plaintext, no first copy; work/readers.tsv); 100% agreement on all 150 numeric tokens (149 cipher numbers plus clear numeral 1000)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reversed numeric substitution on the 25-letter German alphabet with i=j (z = 1, y = 2, ..., a = 25), dot-separated and grouped into 22 comma-delimited runs.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "doubled_letters": "written twice",
+  "notes": "Fixed reversed 25-letter numeric substitution (z=1..a=25, i=j=17); 22 of 25 codes occur (2=y, 3=x, 10=q absent). Only the numeral 1000 stands in clear."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, issues and pull requests, external cipher repositories, Saale-Zeitung (1877-1880), and the web on 30 December 2026; no earlier reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (blind second transcription, strict counts). AI agents searched Deutsches Zeitungsportal (DDB), fetched the native MLU Halle scan, transcribed, solved, checked and packaged. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Deutsches Zeitungsportal public Solr API (api.deutsche-digitale-bibliothek.de)",
+   "Martin-Luther-Universität Halle-Wittenberg IIIF image service (opendata2.uni-halle.de)",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text Deutsches Zeitungsportal (DDB) search for reversed 25-letter (i=j, z=1..a=25) numeric German personal-column words located the standalone 14-line notice in Saale-Zeitung (Beilage, 19 April 1878, p. 3). Follow-up searches of Saale-Zeitung (1877-1880) confirmed no sibling notices or contemporary solution.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Exhaustive ciphertext-only search (derive_key.py) over forward and reversed 25- and 26-letter numeric alphabets across all valid offsets using de-modern order-4 LM recovered de25_noj_rev_a1 uniquely (-2.9526 vs runner-up -7.0224).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from the native MLU Halle IIIF scan crop (1520 x 1300 px), the second completely blind (work/readers.tsv); 100% agreement across all 150 numeric tokens.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 25 of 26 cipher words (96.2%) and 149 of 149 printed cipher numbers (100.0%) match key.tsv, with 1 single-letter omission slip (s[t]eckt) and 0 unmarked differences; control.py (5,000 shuffled keys, de-modern order-4 LM) gives z=6.62 (0/5000).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 149 read tokens, 22 types, de-modern order 4: reading -2.953 per letter; random keys -7.543 (z 6.4, p 0.005); shuffled refit mean -4.085 (z 5.8); annealer power -4.065. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-30",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 149,
+   "types": 22,
+   "tokens_per_type": 6.77,
+   "score": -2.953,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.543,
+     "sd": 0.716,
+     "max": -5.735,
+     "z": 6.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.085,
+     "sd": 0.196,
+     "max": -3.887,
+     "z": 5.8,
+     "p": 0.1429
+    }
+   },
+   "power": -4.065,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.953; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.065"
+  },
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Fixed arithmetic reversed 25-letter (i=j) numeric substitution (z=1..a=25) recovered directly from the ciphertext without any key sheet or crib (derive_key.py).",
+  "key_evidence": "One parameterless rule yields connected 1878 Halle/Leipzig German across all 14 lines: 25 of 26 cipher words (96.2%) and 149 of 149 printed cipher numbers match key.tsv.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9615,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "25 of 26 cipher words (0.9615) and 149 of 149 printed cipher numbers (1.0000) match key.tsv straight from the native scan (decode.py --check, docs/_replay.py --check); 1 probable single-letter omission slip (s[t]eckt).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery in Deutsches Zeitungsportal (DDB / Martin-Luther-Universität Halle-Wittenberg), blind-checked transcription, ciphertext-only key recovery, reading and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "s[t]eckt (line 14, run 21, word 25): 1 word",
+    "blocker": "needs-physical-access",
+    "detail": "omitted cipher 7 (t) between 8 (s) and 21 (e) on the native MLU Halle scan (printed 8. 21. 23. 16. 7 -> seckt); only the original handwritten advertisement slip submitted to Saale-Zeitung (not known to survive) could distinguish writer omission from compositor slip"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1878-04-19", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "A lover answers a letter from Thekla and gives a new address for her letters. Connected German; 25 of 26 cipher words, one letter missing in s[t]eckt."},
+    "label": "Saale-Zeitung (Halle an der Saale), Beilage, 19 April 1878, p. 3",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "clear_markup": "{}",
+    "state": "read",
+    "read_share": 0.9615,
+    "cipher_words": 26,
+    "holes": 1,
+    "floor_used": false,
+    "summary": "Acknowledges a letter from Thekla, pledges fidelity, directs replies via Restaurateur Sander at the corner of Albert- and Windmuehlenstrasse, sends 1000 kisses (Th.), and asks to send a portfolio with a note tucked in the empty envelope.",
+    "note": "25 of 26 cipher words match key.tsv straight from the scan; 1 single-letter omission slip (s[t]eckt)."
+   }
+  ]
+ }
+}

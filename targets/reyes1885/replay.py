@@ -21,6 +21,7 @@ def _load_key():
         parts = line.split('\t')
         if len(parts) >= 3 and parts[2].strip() in ('high', 'medium', 'shift'):
             k[parts[0].strip()] = parts[1].strip()
+    k['N'] = 'N'  # the clear initial in 'lleva N. Davila para'
     return k
 
 

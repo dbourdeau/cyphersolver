@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "target": "boncambi1700",
+ "title": "The alchemical words in cipher in the book of Count Giulio Boncambi, Perugia 1700 (Wellcome MS.1295)",
+ "documents": [
+  {
+   "id": "ff324-329",
+   "read": "read in part",
+   "shelfmark": "Wellcome Collection, London, MS.1295, ff. 324r-329r",
+   "date": "1700",
+   "year": 1700,
+   "country": "Italy",
+   "language": "Italian",
+   "pages": 8,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 390,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://wellcomecollection.org/works/zukj4e8f",
+    "image_quality": "good",
+    "notes": "Contributor's agent; the cipher words on ff. 324r to 326r, 327r, 327v and 329r compared with the scans (canvases 675 to 679, 681, 682, 685) (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The consonants stay as they are. Only the five vowels are changed: x is a, y is e, z is i, a small cross is o, k is u. So xlchzmzx is alchimia and +r+ is oro. Many words use the common short form alchi.ª, also in cipher.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "during attempt",
+   "used": false,
+   "where": "Moorat’s catalogue (1973) gives the word Alchimia on f. 324v and says that it is in cipher; a gloss in the manuscript gives Segreto."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Only the vowels are changed, so the key follows from the words themselves; over the first of them a gloss gives the word in clear.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 49 of 52 words. Page images: the cipher words on ff. 324r to 326r, 327r, 327v and 329r compared with the scans (canvases 675 to 679, 681, 682, 685). ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Only the vowels are changed, so the key follows from the words themselves; over the first of them a gloss gives the word in clear.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9423,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "49 of 52 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "All 52 words are names of substances or terms that the sentence around them wants. Several are also written in clear nearby, and over the first cipher word a hand has written Segreto."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5528",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5528)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "three words with a slip in the last vowel: Segret[o], alchimi[a] twice",
+    "blocker": "illegible",
+    "detail": "the writer made a slip; there is no second copy"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ff324-329",
+    "label": "ff. 324r to 329r, 52 words",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "it",
+    "cipher_words": 52,
+    "holes": 3,
+    "read_share": 0.9423,
+    "summary": "An Italian version of a work ascribed to Ramon Llull: alchemy, gold and silver, and at last the raw material of the stone, urine.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5528 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "49 of 52 cipher words from the key; single words in clear Italian sentences. No person has checked it."
+    }
+   }
+  ]
+ }
+}

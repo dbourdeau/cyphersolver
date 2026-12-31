@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "idiaquez1577",
- "title": "Juan de Idiáquez and Pedro de Mendoza, Genoa, to Philip II, 24 November 1577 (catalogue 754, AGS Estado 1410,115): the 1577 Genoa embassy syllabary, key K_P2 applied frozen; whole cipher read in part (650 of 703 words)",
+ "title": "Juan de Idiáquez and Pedro de Mendoza, Genoa, to Philip II, 24 November 1577 (catalogue 754, AGS Estado 1410,115): the 1577 Genoa embassy syllabary, key K_P2 applied frozen; whole cipher read in part (650 of 703 words); and Baron Sfondrato (Turin) with Sancho de Padilla (Milan), August 1581 (EST,LEG,1414,101, catalogue 745), read with the same table",
  "documents": [
   {
    "id": "ags_est_1410_115",
@@ -107,6 +107,66 @@
     "image_quality": "fair",
     "notes": "Transcribed in full (84 lines, 1,713 units) by Brice Dudout's agents in Oct 2026; not included here because the letter is read from its contemporary decipherment. Used only as learning data for the key (lines 1-24 and page 3, lines 1-20, against 1410,111)."
    }
+  },
+  {
+   "id": "1414_101_sfondrato",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414,101, images 1-2 (PARES 3550891; catalogue 745)",
+   "date": "14 August 1581",
+   "year": 1581,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1017,
+    "distinct": 261,
+    "unit": "code groups",
+    "measured": true,
+    "file": "sfondrato1581/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891",
+    "image_quality": "fair",
+    "notes": "The first letter has one AI copyist, who knew the key; the reply was copied by two readers without the key, who agree on 506 of 509 signs (contributor’s figure). Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Turin → Milan"
+  },
+  {
+   "id": "1414_101_padilla",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414,101, image 3 (PARES 3550891; catalogue 745)",
+   "date": "August 1581 (day lost)",
+   "year": 1581,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 624,
+    "distinct": 223,
+    "unit": "code groups",
+    "measured": true,
+    "file": "sfondrato1581/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891",
+    "image_quality": "fair",
+    "notes": "The first letter has one AI copyist, who knew the key; the reply was copied by two readers without the key, who agree on 506 of 509 signs (contributor’s figure). Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Milan → Turin"
   }
  ],
  "system": {
@@ -156,7 +216,7 @@
    "Claude Opus 5.6 (Anthropic), for Brice Dudout: images 3-6"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -284,19 +344,45 @@
    "kind": "control",
    "what": "The sign rules tested on a second glossed letter (1410,69-70), criterion hashed beforehand, two transcriptions blind to key, rules and clear text (0.987 agreement). Small 2 above = cancelled (7 of 7) and dot before 7 = ch (7 of 7) pass; 2 + vowel mark = f (4 of 6), tilde = r (9 of 12), underline = l (7 of 9) and two dots = ll (8 of 11) miss the 80 % fixed beforehand. The two rules that passed are counted: 640 to 650 of 703 words.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "The Genoa table of 1577 was applied to EST,LEG,1414,101; code words were added from the first letter and the table was closed (Carlos Ortega, issue #5492).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Closed table on the reply, copied by two readers without the key: -2.018 and -2.033 per letter against -2.106 and -2.121 for the best shuffled tables (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: the table was typed again and run by our own script; it gives all 84 posted lines. 906 of 947 cipher words (95.7%): 531 of 556 and 375 of 391.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "Key K_P2, rebuilt by Brice Dudout from contemporary decipherments of other 1577 letters of the Genoa embassy (AGS Estado 1410), applied frozen to this letter, which has no decipherment.",
+  "method_basis": "Key K_P2, rebuilt by Brice Dudout from contemporary decipherments of other 1577 letters of the Genoa embassy (AGS Estado 1410), applied frozen to this letter, which has no decipherment. The same table, with added code words, reads EST,LEG,1414,101 of 1581.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.925,
+  "fraction_read": 0.943,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Whole cipher, images 1-6: 650 of 703 words (175 of 187 on images 1-2, 475 of 516 on images 3-6), by the frozen key and two sign rules that passed on other letters with period decipherments (dudout/rule_test_1410_69/). By the frozen key alone: 640.",
+  "fraction_read_source": "Whole cipher, images 1-6: 650 of 703 words (175 of 187 on images 1-2, 475 of 516 on images 3-6), by the frozen key and two sign rules that passed on other letters with period decipherments (dudout/rule_test_1410_69/). By the frozen key alone: 640. With EST,LEG,1414,101 (906 of 947 words, sfondrato1581/words.tsv): 1,556 of 1,650.",
   "verification": [
    "key confirms",
    "matched control",
@@ -346,6 +432,13 @@
     "role": "transcription",
     "note": "1410,69 and its period decipherment 1410,70 copied to test the sign rules, with Claude Opus agents",
     "date": "2026-12-27"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5492",
+    "note": "EST,LEG,1414,101 (Sfondrato and Padilla, 1581): copy, reading, translation and about fifty code words, with Claude; the code words follow the alphabet"
    }
   ],
   "texts": [
@@ -422,12 +515,57 @@
     "language": "es",
     "state": "not prose",
     "note": "No text here: the link is the PARES record of the decipherment of 1577 (1410,111), matched by the contributor on its first and last words and not transcribed in the folder. Not counted."
+   },
+   {
+    "doc": "1414_101_sfondrato",
+    "label": "EST,LEG,1414,101, Sfondrato to Padilla, Turin, 14 August 1581",
+    "transcription": "sfondrato1581/transcription.txt",
+    "decryption": "sfondrato1581/decryption.txt",
+    "reading": "sfondrato1581/reading.md",
+    "translation": "sfondrato1581/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 556,
+    "holes": 25,
+    "read_share": 0.955,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5492 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout. No person has checked it."
+    },
+    "summary": "Sfondrato reports a talk with the Duke of Savoy: for 60,000 escudos Lesdiguières would keep the war in France going for ten months, and Italy would be safe."
+   },
+   {
+    "doc": "1414_101_padilla",
+    "label": "EST,LEG,1414,101, Padilla’s reply, August 1581",
+    "transcription": "sfondrato1581/transcription.txt",
+    "decryption": "sfondrato1581/decryption.txt",
+    "reading": "sfondrato1581/reading.md",
+    "translation": "sfondrato1581/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 391,
+    "holes": 16,
+    "read_share": 0.9591,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5492 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout; one code word unread. No person has checked it."
+    },
+    "summary": "Padilla does not commit himself and leaves the matter to the King."
    }
   ],
   "key_file": [
    "key.tsv",
    "key_frozen.tsv",
-   "donjuan/key_frozen.json"
+   "donjuan/key_frozen.json",
+   "sfondrato1581/key.tsv"
   ],
   "gaps": [
    {
@@ -459,6 +597,16 @@
     "item": "Don John's copyist: 3 with a loop above (tres), small 2 above 8, underlines",
     "blocker": "open-codes",
     "detail": "Values from 1410,110 only, not added to the frozen key."
+   },
+   {
+    "item": "1414,101: 32 words that rest on a code word that is only probable, such as te (Duke of Savoy)",
+    "blocker": "needs-physical-access",
+    "detail": "the key of the time or a decipherment would settle them; none was found"
+   },
+   {
+    "item": "1414,101: 9 words with a slip, a torn sign or the unread code Tal",
+    "blocker": "illegible",
+    "detail": "the paper is torn at the end of letter 1"
    }
   ],
   "fraction_read_unit": "words",

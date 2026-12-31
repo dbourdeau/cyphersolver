@@ -1,6 +1,6 @@
 # psrnotebook1907: the enciphered address notebook "Б. О." of the Socialist Revolutionary Party, c. 1907
 
-Status: in progress. 37 of the notebook's images are deciphered in part: 597 of 862 enciphered words (69.3%) come out of the numbers with no letter corrected, supplied or doubtful. 27 images use six key pages rebuilt from the numbers (440 of 597 words, 73.7%); ten use six pages of the printed book (157 of 265, 59.2%; image 47 is decoded, not read). The other pages use other key pages and are to follow from the contributors.
+Status: in progress. 37 of the notebook's images are deciphered in part: 600 of 863 enciphered words (69.5%) come out of the numbers with no letter corrected, supplied or doubtful. 27 images use six key pages rebuilt from the numbers (443 of 598 words, 74.1%); ten use six pages of the printed book (157 of 265, 59.2%; image 47 is decoded, not read). The other pages use other key pages and are to follow from the contributors.
 Method: key recovered from ciphertext-only.
 Catalogue: 11847 (stays open for images 21, 22, 33, 34, 35 right, 36-38, 41-43, 46, 57, 64, 66-69, 71-74, 76-79, 81-84 and 86).
 
@@ -12,7 +12,7 @@ International Institute of Social History (IISG), Amsterdam, Partija Socialistov
 | 29, 30 | T | 84 | 377 | 58 | 34 (58.6%) | [numbers](transcription-t.txt), [key](key-t.tsv), [output](decryption-t.txt), [reading](reading-t.md), [English](translation-t.md) |
 | 31, 32, 44, 58, 59 | "318" | 93 | 797 | 109 | 88 (80.7%) | [numbers](transcription-318.txt), [key](key-318.tsv), [output](decryption-318.txt), [reading](reading-318.md), [English](translation-318.md) |
 | 39, 40 | K | 108 | 337 | 40 | 35 (87.5%) | [numbers](transcription-k.txt), [key](key-k.tsv), [output](decryption-k.txt), [reading](reading-k.md), [English](translation-k.md) |
-| 48-50, 53-56, 60 | X+1 | 128 | 968 | 145 | 93 (64.1%) | [numbers](transcription-x1.txt), [key](key-x1.tsv), [output](decryption-x1.txt), [reading](reading-x1.md), [English](translation-x1.md) |
+| 48-50, 53-56, 60 | X+1 | 128 | 968 | 146 | 96 (65.8%) | [numbers](transcription-x1.txt), [key](key-x1.tsv), [output](decryption-x1.txt), [reading](reading-x1.md), [English](translation-x1.md) |
 | 51, 52, 61-63 | X | 132 | 818 | 133 | 94 (70.7%) | [numbers](transcription-x.txt), [key](key-x.tsv), [output](decryption-x.txt), [reading](reading-x.md), [English](translation-x.md) |
 | 35 (left), 85, 87 (left), 87 (right) | p. 4 | printed page | 571 | 82 | 50 (61.0%) | [numbers](transcription-p4.txt), [key](key-p4.tsv), [output](decryption-p4.txt), [reading](reading-p4.md), [English](translation-p4.md) |
 | 80 | p. 19 | printed page | 200 | 26 | 17 (65.4%) | [numbers](transcription-p19.txt), [key](key-p19.tsv), [output](decryption-p19.txt), [reading](reading-p19.md), [English](translation-p19.md) |
@@ -52,16 +52,26 @@ The review of 25 December 2026 tested this with the texts on Wikisource ([Gorky]
 
 So the book is right, and X and K are one page. The printed pages were not seen: the line breaks are inferred, so a place that does not agree may be a wrong letter of the key or a wrong line break here. The lines settle some letters already: on A, 1/1 п, 14/1 э, 15/4 а (not ь), 16/9 б, 18/8 ж and 22/4 т, which gives *Павчинскому*, *Эльцен*, *3 бат.* and *Бужинскому*; on X+1, 1/7 is ъ, so "Крещатикъ" on image 56 has no extra letter; on X, 6/2 is о and 18/3 is у.
 
-The key files here are still the ones rebuilt from the numbers alone, and the counts above have not changed. PR #3969 (25 December 2026) added eleven printed pages as key files (4, 18, 19, 24, 25, 40, 94, 166, 186, 272, 318) and the readings of images 23, 35 (left), 45, 47, 65, 70, 75, 80, 85 and 87. No copy of the 1906 printing was seen: the pages were set out line by line from the digital texts, so a line break can be wrong. The review found 330 of the 360 lines letter for letter in the Wikisource texts (the others differ by spelling or by a gap in the text), and page 18 runs on into 19 and page 24 into 25. The rebuilt pages agree with them on 95 of 132 places (X, page 25), 89 of 108 (K, page 25), 92 of 128 (X+1, page 18), 53 of 84 (T, page 166), 76 of 93 ("318") and 62 of 75 (A, page 272). The readings of images 24-32, 39, 40, 44, 48-56 and 58-63 have not been done again with the printed pages; Jacob Houtrouw has these. The files are also in a Zenodo archive ([10.5281/zenodo.25622373](https://doi.org/10.5281/zenodo.25622373)).
+The key files here are still the ones rebuilt from the numbers alone, but for two places of X+1 (30 December 2026, below). PR #3969 (25 December 2026) added eleven printed pages as key files (4, 18, 19, 24, 25, 40, 94, 166, 186, 272, 318) and the readings of images 23, 35 (left), 45, 47, 65, 70, 75, 80, 85 and 87. No copy of the 1906 printing was seen: the pages were set out line by line from the digital texts, so a line break can be wrong. The review found 330 of the 360 lines letter for letter in the Wikisource texts (the others differ by spelling or by a gap in the text), and page 18 runs on into 19 and page 24 into 25. The rebuilt pages agree with them on 95 of 132 places (X, page 25), 89 of 108 (K, page 25), 92 of 128 (X+1, page 18), 53 of 84 (T, page 166), 76 of 93 ("318") and 62 of 75 (A, page 272). The readings of images 24-32, 39, 40, 44, 48-56 and 58-63 have not been done again with the printed pages; Jacob Houtrouw has these. The files are also in a Zenodo archive ([10.5281/zenodo.25622373](https://doi.org/10.5281/zenodo.25622373)).
 
 ## Checked in the review of issue #3611 (24 and 25 Dec 2026, an AI agent)
 
 - Every number looked up again in its key page: 4,071 numbers, 29 with no letter. The output is what the contributor prints under the numbers.
 - Every reading of parts 2 to 6 compared with the key output letter by letter. A word is a hole when a letter is corrected, supplied, left over or without a value, or when the contributor marks it (?). The key was rebuilt here, so the rule for one-digit slips does not apply.
-- Two differences on images 55 and 56 are not in the contributor's lists: "ба[т]." in "14 саперный бат." has 19/1 с, and an extra 1/7 о stands after "Крещатик".
+- Two differences on images 55 and 56 were not in the contributor's lists: "ба[т]." in "14 саперный бат." had 19/1 с, and an extra 1/7 о stood after "Крещатик". Both are settled, see the next section.
 - The contributor's own counts, with slips and omitted letters taken as read: 107, 42, 97, 39, 108 and 106.
 - Many of the words are surnames; the sense cannot confirm them.
 - Not checked: the scans (the institute's image server could not be opened, its certificate is not valid at present), the seals and timestamps, the solver runs, and the names against army lists.
+
+## Two places settled, 30 December 2026
+
+Jacob Houtrouw's helper, an AI model, looked at both numbers on the scans of images 55 and 56, with the first copy in view: 19/1 and 1/7 stand there. Printed page 18, as João Costa set it out, has т at 19/1 and ъ at 1/7. So the numbers are right and two letters of the rebuilt key were wrong. `key-x1.tsv` now has т and ъ.
+
+- 19/1 stands eight times in the numbers of X+1, and 1/7 three times. The output and the reading are changed at all eleven places.
+- Three more words are read: *бат.* (image 55), *Крещатикъ* (image 56) and *Трошин* (image 60). On image 60 the letters that gave "Педпшенко?о ксортрошин" are now "Педпшенко [д]октор Трошин", so two words became three. X+1 goes from 93 of 145 to 96 of 146.
+- *Тырсов* (image 53) is now *Тыртов*. The other seven places are in words that stay doubtful.
+- The scans were not opened in the review: the image server could not be reached on 30 December 2026.
+- X+1 still differs from printed page 18 at 34 places. They were not changed. The contributor is making a second, blind copy from the full-size scans, and one correction for the whole notebook will follow it.
 
 ## Prior art
 

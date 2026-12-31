@@ -4,4 +4,4 @@ Translation of 7008_reading.md (catalogue 7008, disp. 24601/II, 15 Jun 1920). Sq
 
 ## Translation
 
-Lieutenant [Kluge], […] a Latvian liaison officer, [left] for [First] Army Command on [12] 6.
+Lieutenant [Kluge], […] a Latvian [liaison] officer, […] to [1st] Army Command on [12] 6.

@@ -1,6 +1,6 @@
 # trevino1878: Generals Treviño and Naranjo, Monterrey, to the Minister of War, April to June 1878: four part-cipher telegrams in one key
 
-Status: read in part. 111 of 134 cipher words are sure (83 %). The key passed a held-out test. No person has checked the images or the readings.
+Status: read in part. 111 of 134 cipher words are sure (83 %) in the first four telegrams; eight more were added later (issues #5240 and #5525, below). The key passed a held-out test. No person has checked the images or the readings.
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México. The scans are linked,
 not copied. The Memórica records of files 9919 and 9922 give the licence « Uso educativo no comercial »; the licence of file 9920 was not noted.
@@ -145,3 +145,33 @@ Gaps of these telegrams:
 - 11891 pp. 204-205: 1 of 33 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5240): the find, the copies and the readings.
+
+## One more telegram, January 1879 (issue #5525, Tarruck Wheeler)
+
+The key was still in use seven months after the telegrams it was made from. The contributor read the telegram with it, unchanged, and by the issue committed the reading to a private repository before opening the clear copy (we have not seen that commit).
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11965 pp. 22-23](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=22) | F. Naranjo | Monterrey, 1879-01-15 | pp. 24-25 | 397 | 70 | 57 | 12 | 1 |
+
+Files: [reading](reading_11965.md) · [English](translation_11965.md) · [word by word](words_11965.tsv) · [check](decode_11965.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- *perturbadores* (perturbadora?), *elementos* (element?s), *temerse* (temersi), *atencion* (atenc?n), *Guanajuato* (gunajuato), *Caamaño* (caa?ano), *columna* (colemna), *de* (cha), *necesario* (necesar?), *tropas* (trop?s), *libertad* (nibertad), *elementos* (elementor)
+- Not settled: *larga* (lrga). The clear copy has *gran*.
+
+Numbers without a value in the key: 41 and 81, each where the copy has *io*; 52 (*m*, in *Caamaño*); 85 (*s*, in *perturbadores*). Each occurs once here, so the key is not changed. A sign written *si* stands twice inside the cipher, for *o* and for *a*.
+
+Checks:
+
+- The key was run over all the numbers by script (decode_11965.py --check): the counts are in the table.
+- An AI agent compared all 397 numbers with the scan in the review. One differs from the issue: 65 for 66 in *fijan* (the issue has *figan*). The clear copy was read on the scan too; it has *fijan*.
+- The clear copy has a blot over the word that the cipher gives as *así*.
+- No person has checked the images or the texts. Not searched: the printed literature and DECODE.
+
+Gap: *larga* - blocker: no-key-material; the copy has another word.
+
+Scans opened: 11965 pp. 22-25, 46 and 265-269 (Memórica México).
+
+Credit: Tarruck Wheeler (issue #5525): the find, the copy and the reading. The key is Brice Dudout's (#3213, #3327).

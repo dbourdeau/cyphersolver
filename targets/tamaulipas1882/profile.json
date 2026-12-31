@@ -290,6 +290,42 @@
     "image_quality": "good",
     "notes": "Copied once from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11965 pp. 265-268",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11965, PDF pp. 265-268",
+   "date": "1884-11-10",
+   "year": 1884,
+   "country": "Mexico",
+   "route": "Matamoros -> Mexico City",
+   "places": {
+    "from": "Matamoros",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11965 pp. 267 and 269.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 417,
+    "distinct": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=265",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. All 417 cipher numbers were compared with the scan in the review by an AI agent: no difference; one figure is doubtful (62 or 52 in salió). No person has checked it."
+   }
   }
  ],
  "system": {
@@ -374,6 +410,12 @@
    "kind": "verification",
    "what": "Recount under issue #4889: persecucion and aquellos at the end of the telegram of 14 October 1882 stand in the clear copy at the same place; 31 -> 33 of 35 words, 29 by the key alone.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram in key D, of 10 November 1884 (issue #5526), run through the key by script: 77 of 89 cipher words straight from the key, 11 more from the clear copy, 1 not settled. 29 and 99 are x, not d.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -424,7 +466,7 @@
   "fraction_read": 0.989,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 172 of 174 cipher words; 143 straight from the key, 29 with a slip from the clear copies, 2 not settled.",
+  "fraction_read_source": "decode.py --check: 260 of 263 cipher words; 220 straight from the key, 40 with a slip from the clear copies, 3 not settled.",
   "provenance": "contributed",
   "credits": [
    {
@@ -460,6 +502,13 @@
     "date": "2026-12-27",
     "note": "Copies of the telegrams. With Claude Opus 5.6; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4505"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Find, copy and reading of the telegram of 10 November 1884 in key D, and the value x of its last cell. No tool is named in the issue.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5526"
    }
   ],
   "texts": [
@@ -647,6 +696,29 @@
      "date": "2026-12-27",
      "note": "Read in Spanish: connected text, clear and cipher together. 40 of 42 cipher words straight from the key, 2 with a slip in the numbers from the clear copy. Not compared with the scan. No person has checked it."
     }
+   },
+   {
+    "doc": "11965 pp. 265-268",
+    "label": "10 November 1884, Gómez: a rising at China and Sabinas",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 10 November 1884, Gómez: a rising at China and Sabinas",
+    "translation": "translation.md",
+    "summary": "A band entered China with a plan of insurrection; rebels at Sabinas defeated the State's forces; the troops have had no pay.",
+    "cipher_words": 89,
+    "holes": 1,
+    "read_share": 0.989,
+    "note": "77 of 89 cipher words straight from the key, 11 with a slip in the numbers from the clear copy, 1 not settled (Dávila, which the copy leaves out).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5526 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish: connected text, clear and cipher together. The numbers and the clear copy were compared with the scan in the review by an AI agent. No person has checked it."
+    }
    }
   ],
   "notes": "No first reading is claimed: the telegrams were deciphered at the time.",
@@ -655,6 +727,11 @@
     "item": "fuerza, and persecucion the second time, 14 October 1882",
     "blocker": "no-key-material",
     "detail": "46, 99 and 17 occur only here, and some letters have no number. The clear copy has another word for fuerza and gives the repeated end once."
+   },
+   {
+    "item": "11965 pp. 265-268: Dávila (1 of 89 words) not settled",
+    "blocker": "no-key-material",
+    "detail": "The numbers give davioa; the clear copy of the time leaves the name out."
    }
   ]
  }
