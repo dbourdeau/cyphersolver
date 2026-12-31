@@ -98,3 +98,52 @@ Checks:
 - A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5249): the find, the copies and the readings.
+
+## A short telegram of April 1880 (issue #5530, Tarruck Wheeler)
+
+The latest telegram in this key so far. One run of 13 numbers in a clear text; no clear copy of the time was found in the file.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | not settled |
+|---|---|---|---|---|---|---|---|
+| [11965 p. 46](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=46) | Gerónimo Treviño | Monterrey, 1880-04-07 | none found | 13 | 3 | 2 | 1 |
+
+*Enterado de su mensaje de ayer relativo* **a Gral. [Escobedo]** *ya tomó conocimiento de su contenido el Gral. Naranjo.* The numbers give *agralescobcmo*: 83 (c) stands where the name needs e (81), and 49 (m) where it needs d (19, 39 or 89). So the name is not counted: 2 of 3 words, one hole, read by the floor for short texts. Which General Escobedo is meant was not looked up.
+
+An AI agent compared the 13 numbers with the scan in the review: no difference. No person has checked the image or the text.
+
+Files: [reading](reading_11965.md) · [English](translation_11965.md) · [word by word](words_11965.tsv) · [check](decode_11965.py)
+
+Gap: *Escobedo* - blocker: no-key-material; two wrong numbers and no clear copy.
+
+Credit: Tarruck Wheeler (issue #5530): the find, the copy and the reading.
+
+## Two more telegrams, April 1879 and April 1880 (issues #5576 and #5578)
+
+Added on 31 December 2026 from issues #5576 and #5578 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_later.md) · [English](translation_later.md) · [numbers](transcription_later.txt) · [word by word](words_later.tsv) · [check](decode_later.py)
+
+Both have clear copies. The key is key_11665.tsv, unchanged.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [9925 pp. 15-16](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=15) | Gerónimo Treviño | Monterrey, 1879-04-16 | p. 17 | 207 | 46 | 42 | 4 | 0 |
+| [11965 p. 49](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=49) | Gerónimo Treviño | Monterrey, 1880-04-17 | p. 48 | 93 | 22 | 19 | 3 | 0 |
+
+Together: 300 numbers, 68 cipher words, 61 from the key, 7 more from the clear copies, 0 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 9925 pp. 15-16: *cuerpo* (c?erpo), *caballería* (caballe?ia), *en* (pen), *a* (ad)
+- 11965 p. 49: *partida* (partiia), *le* (ll?), *facilite* (iaciqite)
+
+Checks:
+
+- The key was run over all the signs by script (decode_later.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 9925 pp. 15-16: all numbers and the clear copy.
+- Compared with the scan in the review by an AI agent: 11965 p. 49: all 93 numbers and the clear copy.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+- 9925 pp. 15-16: the cipher gives no number for the regiment on the Río Bravo, and the clear copy leaves a blank. The contributor proposes 54 r and 66 u from this telegram; each occurs once and is not used.
+- 9925 p. 15: 1 and 7 are much alike in this hand; one 77 may be 17.
+- 11965 p. 49: *suplico á Vd.* stands only in the cipher.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5576 and #5578): the find, the copies and the readings.

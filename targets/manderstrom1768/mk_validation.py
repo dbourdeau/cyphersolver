@@ -9,7 +9,7 @@ for l in open(H / 'key.tsv', encoding='utf-8'):
     c, v = l.rstrip('\n').split('\t')[:2]
     K[c] = v
 K['507'] = 'nn'
-DIA = {'817°': 'rå', '708¨': 'nä', '626¨': 'lö'}
+DIA = {'817°': 'rå', '708¨': 'nä', '626¨': 'lö', '909¨': 'vä'}
 out = ['# model: sv-modern', '# source: transcription.txt with key.tsv', '# note: separators -, person codes 121 C. and 125 B.H. read as c and bh']
 for l in open(H / 'transcription.txt', encoding='utf-8'):
     if l.startswith('#'): continue

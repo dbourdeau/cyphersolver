@@ -1,0 +1,21 @@
+ercole1559, letter of 28 May 1559, cipher of c. 50r. Holes and criterion, 30 December 2026.
+Written before the word-by-word alignment for this count. NOT blind: the gloss file and the folder's own table
+"Where the signs and the gloss differ" had been read before this rule was written.
+
+BASE: scripts/check_marks.py 50 at origin/main: 197 cipher words, 181 without a restored, changed or doubtful letter. Bar 188.
+
+HOLES (16): h[?a]<u>er | fatt<a> | attend<e>rui | p[?i]u | [?si] | p[?o]sono | d<a>re | s<a>ria | s<e> | [?l]le | [?haura] |
+dirm<i> | [?l]la | [?i]n | dep<e>ndente | risp<e>tti
+
+CRITERION. A hole counts as read from the gloss (issue #4889) only if all five hold:
+1. gloss_c50r_firstread.txt has the word itself; a trace that the notes call "not plain" is not the word;
+2. the nearest cipher word on each side stands next to it in the gloss too, equal but for spelling, an abbreviation or one letter.
+   At a row end the neighbour is the first word of the next gloss row. A neighbour missing in the gloss: the hole stays;
+3. every sign with a settled value gives a letter of the gloss word, in order. The gloss may have letters more (dropped by the clerk);
+4. every unsettled or blotted sign can stand for a letter of the gloss word. A sign left over: the hole stays;
+5. the word is not marked doubtful in the gloss file.
+In doubt the hole stays. The gloss never replaces a word that the signs give.
+
+CONTROL: the 181 other words in reading order, random.Random(3012).shuffle; the first 20 where the gloss has text at that place.
+Same = same word but for spelling (doubled letter, e/i or o/u ending, elision). Anything else is reported.
+Two counts are given: key alone; key or gloss.

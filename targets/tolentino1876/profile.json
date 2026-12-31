@@ -42,9 +42,9 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "1-to-1 monoalphabetic letter substitution using 20 single letters plus digraph rr = o (21 attested key symbols; 4 additional unmapped letters k, u, v, y occur as telegraph slips), with hyphens/commas marking most word divisions.",
+  "summary": "1-to-1 monoalphabetic letter substitution using 20 single letters plus digraph rr = o (22 attested key symbols; 4 additional unmapped letters k, u, v, y occur as telegraph slips), with hyphens/commas marking most word divisions.",
   "symbol_kind": "letters",
-  "distinct_symbols": 21,
+  "distinct_symbols": 22,
   "diacritics": {
    "used": false
   },
@@ -122,6 +122,12 @@
    "kind": "transcription",
    "what": "Review (AI agent, for the maintainers): compared all three pages with the scan: no certain difference in 493 signs. Class set to not read (each telegram under 60%).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Issue #5561 (Joshua Farrow): a second, independent solution gives the same key but for e = ll and c = j. Both checked on the scan and taken in; 55 of 103 words instead of 53.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -129,7 +135,7 @@
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 21 key symbols (including digraph rr=o) recovered from the three Tolentino telegrams (493 tokens, 485 mapped); 5,000-trial Spanish trigram permutation control Z = +15.72 (0/5000); heavy receiving-sheet slips leave 53/103 cipher words exact (51.5%) and 5 spans unread.",
+  "method_basis": "All key symbols (including digraph rr=o) recovered from the three Tolentino telegrams, twice on their own (issue #5561 gives the same key but for e = ll and c = j, which are taken in); permutation control Z = +7.54 (0/5000); heavy slips on the receiving sheets leave 55/103 cipher words exact (53.4%) and 5 spans unread.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -153,48 +159,55 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent re-solution, letter-by-letter transcription of all three telegrams (AHSEDENA XI/481.4/11632 pp. 12, 15, 17), 21-entry key table, bracketed Spanish readings, English translations, mechanical replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "Issue #5561: independent second solution of the three telegrams; e = ll and c = j; proposals for the garbled places of T1. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5561"
    }
   ],
-  "fraction_read": 0.515,
+  "fraction_read": 0.534,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "53 of 103 cipher words match the key output verbatim (51.5%), 45 marked, 0 unmarked, 5 unread (docs/_replay.py); 386/485 mapped units exact (79.6%).",
+  "fraction_read_source": "55 of 103 cipher words match the key output verbatim (53.4%), 43 marked, 0 unmarked, 5 unread (docs/_replay.py); 388/485 mapped units exact (80.0%). Before issue #5561: 53 of 103.",
   "verification": [
    "key confirms",
    "statistical test",
    "historical consistency"
   ],
   "validation": {
-   "date": "2026-12-28",
+   "date": "2026-12-31",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
    "tokens": 485,
-   "types": 21,
-   "tokens_per_type": 23.1,
-   "score": -9.1956,
+   "types": 22,
+   "tokens_per_type": 22.0,
+   "score": -8.2592,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -9.8033,
-     "sd": 0.0387,
-     "max": -9.6013,
-     "z": 15.72,
+     "mean": -12.1147,
+     "sd": 0.5113,
+     "max": -9.6761,
+     "z": 7.54,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 21 values in key.tsv on #13027 (485 mapped tokens): Z = +15.72, 0/5000."
+   "notes": "control.py with the 22 values of key.tsv: Z = +7.54, 0/5000. The run of 28 December (Z = +15.72) used another word model."
   },
   "gaps": [
    {
-    "item": "T1 (p. 17, 28 Feb 1876): 5 unread garbled telegraph spans (T1_L02-L03, T1_L09, T1_L13-L14) and 18 words with sheet slips",
+    "item": "T1 (p. 17, 28 Feb 1876): 5 unread garbled telegraph spans (T1_L02-L03, T1_L09, T1_L13-L14) and 17 words with sheet slips",
     "blocker": "illegible",
-    "detail": "Receiving-telegraph corruption on the sole surviving sheet (28/51 words exact, 54.9%)."
+    "detail": "Receiving-telegraph corruption on the sole surviving sheet (29/51 words exact, 56.9%)."
    },
    {
-    "item": "T2 (p. 12, 16 Mar 1876) and T3 (p. 15, 21/22 Mar 1876): 27 words with receiving/relay slips (11 in T2, 16 in T3)",
+    "item": "T2 (p. 12, 16 Mar 1876) and T3 (p. 15, 21/22 Mar 1876): 26 words with receiving/relay slips (11 in T2, 15 in T3)",
     "blocker": "illegible",
-    "detail": "Heavy telegraph slips on both the Mexico City receiving sheet (16/27 words exact, 59.3%) and the Leon relay copy (9/25 words exact, 36.0%), which may explain why the Ministry could not read the telegrams."
+    "detail": "Heavy telegraph slips on both the Mexico City receiving sheet (16/27 words exact, 59.3%) and the Leon relay copy (10/25 words exact, 40.0%), which may explain why the Ministry could not read the telegrams."
    }
   ],
   "key_evidence": "Decodes all three Tepic telegrams of Gen. Francisco Tolentino (28 Feb on Cruzada's request for 100 dragoons; 16 Mar and 21/22 Mar repeat on daily desertions for lack of pay).",
@@ -211,8 +224,8 @@
     "reading_section": "Telegram 1",
     "translation": "translation.md",
     "cipher_words": 51,
-    "holes": 23,
-    "read_share": 0.549,
+    "holes": 22,
+    "read_share": 0.569,
     "summary": "General Francisco Tolentino reports from Tepic on 28 February 1876 that Cruzada asks for 100 dragoons and begs the Ministry not to order troops out of the district before his secretary arrives, warning of far-reaching consequences."
    },
    {
@@ -241,8 +254,8 @@
     "reading_section": "Telegram 3",
     "translation": "translation.md",
     "cipher_words": 25,
-    "holes": 16,
-    "read_share": 0.36,
+    "holes": 15,
+    "read_share": 0.4,
     "summary": "Heavily garbled Leon relay repeat of the 16 March desertion warning, promising to mail the cipher key the next day; Minister Mejia endorses the sheet 'Espero clave'."
    }
   ]

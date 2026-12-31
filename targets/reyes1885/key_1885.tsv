@@ -1,11 +1,11 @@
 code	plain	confidence	evidence
 100	a	high	DLI.2.387.1 'a todo trance' and DLI.2.388.1 'a mano armada' (both have 100 before the word)
 110	al	high	DLI.2.283.2 parallel 'Villarreal' 366-250-310-312-110
-112	an	shift	1886 KEY_FROZEN 162 (syllable shift -50); confirmed in DLI.2.283.1 (tr-an-[c]e) and DLI.2.299.1 (an-[da])
+112	an	high	DLI.2.267.1 vs DLI.2.267.2 'alegando' 110-156-112-147; 1886 KEY_FROZEN 162 (-50)
 115	ar	high	DLI.2.387.1 'armados' 115-256-147-318
-133	lec	medium	DLI.2.388.1 same word (co-le-c-ti-va-men-te segmentation uncertain)
+133	c	high	DLI.2.388.1 'colectivamente' = 139-244-133-334-364-257-262-332 = co-le-c-ti-va-me-n-te (corrected from 'lec', issue #5520)
 134	ca	high	DLI.3.455.1: categoricamente 134-332-190-314-134-257-262-332
-135	e	high	DLI.2.300.1 'Cervantes' 242-135-310-364-262-332-318
+135	ce	high	DLI.2.300.1 'general Cervantes' = 186-264-311-242 135-310-364-262-332-318; 'trance' 337-112-135 (corrected from 'e', issue #5520)
 137	ci	high	DLI.3.455.1 'Garcia' 185-310-137-100; DLI.2.299.1 'Cisneros' 137-318-264-315-318
 139	co	high	DLI.2.388.1 'colectivamente' 139-244-133-334-364-257-262-332
 144	da	shift	1886 KEY_FROZEN 194 (syllable shift -50); confirmed in DLI.2.283.1 (N. Da-vi-la)
@@ -17,7 +17,7 @@ code	plain	confidence	evidence
 185	ga	high	DLI.3.455.1 'Garcia' 185-310-137-100
 187	gi	high	DLI.3.455.1 legitimamente
 190	go	high	DLI.3.455.1 categoricamente
-242	c	high	DLI.2.300.1 'Cervantes' 242-135-310-364-262-332-318
+242	l	high	DLI.2.300.1 the last letter of 'general' 186-264-311-242; between 243 la and the h syllables (corrected from 'c', issue #5520)
 243	la	high	DLI.2.387.1 'de la Union'
 244	le	high	DLI.3.455.1 legitimamente 244-187-334-256-257-262-332
 246	lo	shift	1886 KEY_FROZEN 296 (syllable shift -50); confirmed in DLI.2.292.1 ('Si lo cree conveniente')
@@ -26,7 +26,7 @@ code	plain	confidence	evidence
 255	m	shift	1886 KEY_FROZEN 305 (syllable shift -50); confirmed in DLI.2.299.1 (la-m-pa-zo-s)
 256	ma	high	DLI.3.455.1 legitimamente
 257	me	high	DLI.2.387.1 and DLI.2.388.1: 257-262-332 = -mente in 'colectivamente','categoricamente','legitimamente'
-259	que	high	earlier reading (2.283/2.292/2.293/2.400 translations)
+259	mo	high	DLI.2.400.1 'temo' = 332-259, numbers written over the words; DLI.3.572.1 'Ramos' 311-259-318 (corrected from 'que', issue #5520)
 262	n	medium	same; also 258-256-262-147 = mi-ma-n-do in DLI.2.306.1/3.455.1 (not verified)
 264	ne	high	DLI.2.299.1 'Cisneros' 137-318-264-315-318
 265	ni	high	DLI.2.387.1 Union = 340-265-284 and DLI.2.300.1 contenido = te-ni-do 332-265-147
@@ -48,13 +48,15 @@ code	plain	confidence	evidence
 385	y	high	DLI.2.387.1 three occurrences ('orden y', 'masa y armados', 'Union y'); DLI.2.388.1 'armada y le'
 395	zo	shift	1886 KEY_FROZEN 445 (syllable shift -50); confirmed in DLI.2.299.1 (la-m-pa-zo-s)
 441	acusado	high	earlier reading
+454	administracion	shift	1886 number 502 (a-shift -48) = 'Administracion' in DLI.17.3278.1 (issue #5520)
+571	animo	shift	1886 number 619 (a-shift -48) = 'animo' in DLI.21.4018.1 (issue #5520)
 629	armada	high	DLI.2.388.1 'a mano armada' (100-4274-629); also fits DLI.2.299.1 'Si trae 3122-629' = 'si trae gente armada'
 706	autoridad	medium	DLI.3.455.1 'Autoridad legal y legitimamente'
 956	bueno	medium	DLI.2.388.1 'sera bueno'
-1024	acabar	medium	DLI.2.299.1 draft: 'acabara' is written above the cipher number 1024/4783 in the margin
-1232	cerca	inferred	no parallel text; c-range; context 'a alguien 1232 de el'
+1024	caer	shift	1886 number 963 (c-shift +61) = 'caer' in DLI.12.2313.1 ('lleguen a caer en nuestras manos'); on DLI.2.299.1 'acabara' stands over the struck 4783, not over 1024 (corrected from 'acabar', issue #5520)
+1232	cerca	shift	1886 number 1171 (c-shift +61) = 'cerca' in DLI.11.2157.1 ('seguir mas de cerca sus pasos') (issue #5520)
 1300	coactivos	medium	DLI.2.388.1 '(coactivos)' (+qsqs plural)
-1446	conferencia	inferred	no clear parallel for exact word (DLI.2.283.2 has 'han arreglado'); alphabetical c-range below 1466 conforme
+1446	conferencia	shift	1886 number 1385 (c-shift +61) = 'conferencias' in DLI.12.2390.1 (issue #5520)
 1466	conforme	medium	DLI.2.300.1 same phrase; alphabetical position below 1499 conservar
 1487	conocimiento	high	newly_decoded: 1426 (conocimiento in 1886 KEY_FROZEN) + Δ_C(+61) = 1487; > 1486=conocer (DLI.3.423.1)
 1499	conservar	medium	DLI.2.388.1 'conserve' (+93 centavos marker)
@@ -70,11 +72,14 @@ code	plain	confidence	evidence
 2150	disposicion	medium	DLI.2.306.1 'a su disposicion'
 2185	documentos	high	DLI.3.535.1 'vienen 2185 qqs' vs Traduccion 'vienen documentos' (qqs = plural)
 2212	duda	medium	DLI.3.455.1 same phrase
+2311	efecto	shift	1886 number 2176 (e-shift +135) = 'efecto' in DLI.16.3034.1 (issue #5520)
 2327	eleccion	shift	1886 KEY_FROZEN 2192 (e-shift +135); confirmed in DLI.2.292.1 ('generales de eleccion')
 2330	elemento	high	DLI.2.283.2 parallel 'conservar sus elementos' (alphabetical e-range between 2212 and 2467; DLI.2.284.1 had argot 'partidario')
 2467	entender	high	DLI.2.387.1 and DLI.2.388.1 'haciendo/haga V entender'
 2476	entonces	high	earlier reading
 2481	entre	medium	DLI.2.388.1 'y entre tanto'
+2527	escandalo	shift	1886 number 2392 (e-shift +135) = 'escandalo' in DLI.37.7265.1 (issue #5520)
+2558	escrutinio	high	DLI.2.317.1, the clerk's 'escrutinio' over the number (issue #5520)
 2573	esos	high	DLI.2.387.1 'esos hechos' (+qsqs); 3216 hechos confirmed
 2620	Estado	high	DLI.2.306.1 'del Estado' + DLI.2.292.1 reading
 2635	estudiar	medium	DLI.2.388.1 'Se estudia el asunto' (+4 centavos marker)
@@ -88,18 +93,19 @@ code	plain	confidence	evidence
 3134	Gobernador	high	DLI.3.455.1 'El Gobernador me dirigio'
 3136	gobierno	medium	DLI.2.306.1 'bien Gobierno local' 3136-4136; alphabetical neighbour of 3134
 3139	golpe	medium	DLI.2.306.1 'un golpe'; alphabetical neighbour of 3134/3136
+3148	gran	shift	1886 number 2872 (g-shift +276) = 'gran' in DLI.17.3299.1 ('con un gran baile') (issue #5520)
 3173	guardar	shift	1886 KEY_FROZEN 2897 (g-shift +276); confirmed in DLI.2.283.1 ('convenido en guardar sus pocos elementos')
 3178	guarnicion	medium	DLI.3.452.1 cipher vs Traduccion 'la guarnicion suficiente'
 3215	hacer	medium	DLI.2.306.1 'la hara'; DLI.3.455.1 'lo que hago'
 3216	hecho	medium	DLI.3.455.1 'negar ese hecho'
 3258	hombre	shift	1886 KEY_FROZEN 2971 (h-shift +287); confirmed in DLI.2.292.1 ('reunirse ... hombre')
 3292	hoy	medium	DLI.2.306.1 'dar hoy'
-3537	indicaciones	medium	DLI.3.455.1 same phrase
+3537	indicacion	medium	DLI.3.455.1 same phrase
 3591	informe	high	DLI.3.455.1: appears twice
 3658	instrucciones	high	DLI.2.300.1 'conforme a las 3658 qsqs' vs Traduccion 'conforme a las instrucciones'; fits DLI.2.299.1 'habia dado 3658 qq.'
 3672	inteligencia	high	newly_decoded: 3301 (-1 before 3302=inteligente in 1886 KEY_FROZEN) + Δ_I(+371) = 3672
 3684	intereses	high	DLI.2.387.1 'a sus intereses' (+qsqs plural)
-3689	interino	inferred	no clear parallel for exact word (DLI.2.283.2 has 'entre como Gobernador'); alphabetical right after 3684 intereses
+3689	interino	shift	1886 number 3318 (i-shift +371) = 'interino' in DLI.13.2464.1 (issue #5520)
 3813	juez	high	earlier reading
 3836	juzgar	high	earlier reading
 4037	legal	high	DLI.3.455.1 same phrase
@@ -120,7 +126,7 @@ code	plain	confidence	evidence
 4478	momento	shift	1886 KEY_FROZEN 3889 (m-shift +589); confirmed in DLI.2.292.1 ('es el momento de obrar')
 4526	movimiento	medium	DLI.2.306.1 'ordenes para movimiento'; alphabetical m-range
 4542	multitud	high	newly_decoded: 4526=movimiento < 4530=mucho < 4542=multitud < 4562=muy (Δ_M = +589 -> 1886 3953)
-4548	lugar	doubtful	earlier reading; but 4262 mandar/4467 modificado/4526 movimiento put 4548 in the m-range, so alphabetical order disagrees with 'lugar'
+4548	municipio	shift	1886 number 3959 (m-shift +589) = 'Municipio' in DLI.29.5659.1; on DLI.2.292.1 '4548 qqs' is written over the struck clear word 'lugares' (corrected from 'lugar', issue #5520)
 4635	negar	medium	DLI.3.455.1 'negar ese hecho'
 4650	no	medium	DLI.2.387.1 'no pueden'; DLI.2.388.1 'que no pueden' (smudged)
 4656	nombrar	high	earlier reading
@@ -136,12 +142,14 @@ code	plain	confidence	evidence
 4940	para	medium	DLI.3.455.1 'para rendir informe'
 4944	parapetarme	medium	DLI.3.455.1 'parapetarme en la frase'
 4945	parapeto	inferred	DLI.2.284.1 argot draft has 'parapetados', DLI.2.283.1 reads 'estaran ellos en 4945'; alphabetical p-range near 4944 parapetarme
-4992	pasar	high	earlier reading
+4961	participar	high	DLI.2.300.1 'Participe su contenido' = 4961 43 cs; 1886 4244 participar + 717 (corrected from 42-61, issue #5520)
+4972	pasar	high	DLI.2.400.1, number written over 'pasar'; 1886 4255 pasar + 717 (corrected from 4992, issue #5520)
 5086	persona	high	newly_decoded: 4369 (persona in 1886 KEY_FROZEN) + Δ_P(+717) = 5086 (< 5088=personal on DLI.3.572.1)
 5089	personalmente	shift	1886 KEY_FROZEN 4372 (p-shift +717); confirmed in DLI.2.292.1 ('necesario que ... personalmente obrar')
-5143	poder	medium	DLI.3.455.1 'poder rendir'
+5173	poder	high	DLI.3.455.1 'para poder rendir' = 5173. 5977; 1886 4456 poder + 717 (corrected from 5143, issue #5520)
 5181	politica	high	DLI.2.283.2 parallel 'y su politica sera proponer'; alphabetical p-range
 5274	presentar	high	DLI.2.387.1 'presentarse'
+5280	presidencia	shift	1886 number 4563 (p-shift +717) = 'Presidencia' in DLI.17.3299.1 (issue #5520)
 5288	prestar	high	earlier reading
 5344	proceder	medium	DLI.2.300.1 'proceda conforme' (+43 centavos = subjunctive); context DLI.2.299.1 'por el 5344 de este'
 5420	proponer	high	DLI.2.283.2 parallel 'sera proponer a Villareal'; alphabetical p-range
@@ -156,7 +164,7 @@ code	plain	confidence	evidence
 5977	rendir	high	DLI.3.455.1: appears twice, 'rendir informe' / 'poder rendir el informe'
 5985	renunciar	high	earlier reading
 6015	representación	high	prior_art_issue_2445: 5985=renunciar < 6015=representación < 6054=reservado (Δ_R = +881 -> 1886 5134)
-6119	reunirse	high	earlier reading
+6119	reunir	high	DLI.2.400.1 'reunirse' = 6119 se
 6220	salida	medium	DLI.2.306.1 'sobre salida tropa'
 6221	salir	medium	DLI.2.306.1 'la hara salir del Estado'
 6302	Senado	high	prior_art_issue_2445: 5414 (senado in 1886 KEY_FROZEN) + Δ_S(+888) = 6302; attested 4x externally
@@ -175,9 +183,11 @@ code	plain	confidence	evidence
 6901	triunfo	shift	1886 KEY_FROZEN 5988 (t-shift +913); confirmed in DLI.2.292.1 ('donde consiguio triunfo la oposicion')
 6913	tropa	medium	DLI.2.306.1 same phrase
 7248	Villa	medium	DLI.3.455.1 'de Villa Garcia'
+9503	Linares	high	DLI.2.362.1, twice, p. 1 vs the clear text on p. 3 (issue #5520)
 11402	Cámara de Senadores	high	externally_proved: DLI.3.525.1 p.1->p.3 ('en la 11402' = 'en la Camara de Senados [Senadores]')
-11823	Trevino	high	DLI.2.283.2 parallel 'General Trevino y Gobernador' (11000+ proper-name range)
-242-135-310-364-262-332-318	Cervantes	high	DLI.2.300.1 'al Gral Cervantes' (contains confirmed va=364, n=262, te=332, s=318)
+11754	General Naranjo	high	DLI.2.267.1 vs Reyes's clear draft DLI.2.267.2 'General Naranjo hoy sale de aqui' (issue #5520)
+11823	General Trevino	high	DLI.2.267.1 vs Reyes's clear draft DLI.2.267.2; DLI.2.283.2 'General Trevino y Gobernador'
+12036	mil	high	DLI.2.362.1, twice, p. 1 vs '1000' in the clear text on p. 3 (issue #5520)
+135-310-364-262-332-318	Cervantes	high	DLI.2.300.1 'al Gral Cervantes'; the 242 before it is the l of general
 257-262-332	mente	high	DLI.3.455.1: categoricamente and legitimamente both end 257-262-332
 340-265-284	Union	high	DLI.2.387.1 'Gobierno de la Union' (3 tokens u-ni-on)
-42-61	particip-	medium	DLI.2.300.1 'Participe su contenido' (+43 centavos = subjunctive marker)

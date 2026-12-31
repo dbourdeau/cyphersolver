@@ -1,0 +1,29 @@
+# Simple substitution. The alphabet is cut into a-i, j-r and s-z, turned by 5, 5 and 2 places; a vowel in the result is printed as a digit (a 3, e 4, i 6, o 5, u 2).
+# rule = not seen in the notice, or not confirmed by the print.
+cipher	plain	basis
+f	a	seen
+g	b	seen
+h	c	seen
+6	d	seen
+3	e	seen
+b	f	seen
+c	g	seen
+d	h	seen
+4	i	seen
+5	j	rule
+p	k	seen
+q	l	seen
+r	m	seen
+j	n	seen
+k	o	seen
+l	p	seen
+m	q	rule
+n	r	seen
+2	s	seen
+v	t	seen
+w	u	seen
+x	v	rule
+y	w	seen
+z	x	seen
+s	y	seen
+t	z	rule

@@ -217,6 +217,113 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11965 p. 46",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11965, PDF p. 46",
+   "date": "1880-04-07",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 13,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11965.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=46",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. All 13 numbers were compared with the scan in the review by an AI agent: no difference. No person has checked it."
+   }
+  },
+  {
+   "id": "9925 pp. 15-16",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925, PDF pp. 15-16",
+   "date": "1879-04-16",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 9925 p. 17.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 207,
+    "distinct": 50,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_later.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=15",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent.  Compared with the public scan in the review by an AI agent: all numbers and the clear copy. No person has checked it."
+   }
+  },
+  {
+   "id": "11965 p. 49",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11965, PDF p. 49",
+   "date": "1880-04-17",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11965 p. 48.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 93,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_later.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=49",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent.  Compared with the public scan in the review by an AI agent: all 93 numbers and the clear copy. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -261,7 +368,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -301,6 +408,18 @@
    "date": "2026-12-30",
    "kind": "verification",
    "what": "1 more telegram (issue #5249) run through the key by script: 51 of 63 cipher words straight from the key, 12 more from the clear copies, 0 not settled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram, of April 1880 (issue #5530), run through the key by script: 2 of 3 cipher words, 11 of 13 letters; no clear copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issues #5576 and #5578) run through the key by script: 61 of 68 cipher words straight from the key, 7 more from the clear copies, 0 not settled.",
    "result": "worked"
   }
  ],
@@ -382,12 +501,57 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies of the time in the same files (11892 p. 140)."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Find, copy and reading of the telegram of 7 April 1880. No tool is named in the issue.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5530"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (9925 p. 17; 11965 p. 48)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "The telegram(s), the readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5576"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5576"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "The telegram(s), the readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
    }
   ],
   "gaps": [
    {
     "item": "3 words carry a slip or a letter restored by sense (in braces in the readings)",
     "blocker": "workable"
+   },
+   {
+    "item": "11965 p. 46: Escobedo (1 of 3 words) has two wrong numbers",
+    "blocker": "no-key-material",
+    "detail": "The numbers give escobcmo; no clear copy of the telegram was found in the file."
    }
   ],
   "texts": [
@@ -521,6 +685,76 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11965 p. 46",
+    "label": "7 April 1880, Treviño: about General Escobedo",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11965.txt",
+    "decryption": "decryption_11965.txt",
+    "reading": "reading_11965.md",
+    "reading_section": "## 7 April 1880, Treviño: about General Escobedo",
+    "translation": "translation_11965.md",
+    "summary": "Naranjo has taken note of the ministry's message about General Escobedo.",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.667,
+    "floor_used": true,
+    "note": "2 of 3 cipher words from the key; two letters of the name Escobedo are wrong. Short-text floor.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5530 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: a whole sentence. The name rests on two corrected letters and on the sense. The 13 numbers were compared with the scan in the review by an AI agent. No person has checked it."
+    }
+   },
+   {
+    "doc": "9925 pp. 15-16",
+    "label": "16 April 1879, Treviño: rebels in Durango",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_later.txt",
+    "decryption": "decryption_later.txt",
+    "reading": "reading_later.md",
+    "reading_section": "## 16 April 1879, Treviño: rebels in Durango",
+    "translation": "translation_later.md",
+    "summary": "A party of rebels has appeared in Durango; he proposes to send the 6th cavalry.",
+    "cipher_words": 46,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "42 of 46 cipher words straight from the key, 4 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5578 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: all numbers and the clear copy. No person has checked it."
+    }
+   },
+   {
+    "doc": "11965 p. 49",
+    "label": "17 April 1880, Treviño: a month's pay for fifty horse",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_later.txt",
+    "decryption": "decryption_later.txt",
+    "reading": "reading_later.md",
+    "reading_section": "## 17 April 1880, Treviño: a month's pay for fifty horse",
+    "translation": "translation_later.md",
+    "summary": "Fifty horse of the 2nd Regiment leave for the Río Bravo and need a month's pay.",
+    "cipher_words": 22,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "19 of 22 cipher words straight from the key, 3 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5576 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: all 93 numbers and the clear copy. No person has checked it."
     }
    }
   ],

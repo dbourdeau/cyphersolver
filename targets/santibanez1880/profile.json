@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "target": "santibanez1880",
+ "title": "General Manuel Santibáñez, San Carlos Yautepec, to the War Ministry, 30 July 1880: Petriz at Quisistlán",
+ "documents": [
+  {
+   "id": "12032 pp. 139-140",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12032, PDF pp. 139-140",
+   "date": "1880-07-30",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "San Carlos Yautepec -> Mexico City",
+   "places": {
+    "from": "San Carlos Yautepec",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 12032 p. 141.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 204,
+    "distinct": 32,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12032.pdf#page=139",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent.  Compared with the public scan in the review by an AI agent: all numbers and the clear copy. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A table of three rows on two figures; the first figure gives the row, the second the column.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 49,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear copies of the War Ministry are in the same files. Whether the telegrams are printed was not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "tox5tox5 directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: The numbers set against the clear copy of the ministry in the same file.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 37 of 45 cipher words straight from the key, 8 more from the clear copies, 0 not settled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 204 tokens, 32 types, es-modern order 4: reading -2.387 per letter; random keys -6.431 (z 5.8); key annealed onto shuffled ciphertext best -3.133 (mean -3.205, z 12.6); annealer on the real text -2.965. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-30",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 204,
+   "types": 32,
+   "tokens_per_type": 6.38,
+   "score": -2.387,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.431,
+     "sd": 0.702,
+     "max": -4.692,
+     "z": 5.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.205,
+     "sd": 0.065,
+     "max": -3.133,
+     "z": 12.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.965,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.387; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.965"
+  },
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The numbers set against the clear copy of the ministry in the same file.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the ministry (12032 p. 141).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 45 of 45 cipher words; 37 straight from the key, 8 more from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "The telegram(s), the readings and the key. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5574"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5574"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (12032 p. 141)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "12032 pp. 139-140",
+    "label": "30 July 1880, Santibáñez: Petriz leaves the forest",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 30 July 1880, Santibáñez: Petriz leaves the forest",
+    "translation": "translation.md",
+    "summary": "The political chief of Tehuantepec reports that Petriz has left the forest and taken money and rations at Quisistlán.",
+    "cipher_words": 45,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "37 of 45 cipher words straight from the key, 8 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5574 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: all numbers and the clear copy. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

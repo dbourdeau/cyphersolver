@@ -2,7 +2,8 @@
 
 Each group is six figures. Subtract the additive of its row (whole number, modulo 1,000,000) and read three pairs.
 `filler` is the number of closing figures that are padding: they and the same figures of the additive are cut first.
-A dot is a pair the table does not have, ··· a group that is not six figures as written."""
+A dot is a pair the table does not have, ··· a group that is not six figures as written.
+A ? in a group is a figure cut off at the edge of the scan: a pair is given only where every value of ? gives the same pair."""
 import csv
 import json
 import pathlib
@@ -19,10 +20,17 @@ def rows():
 
 def pairs(r):
     g, size = r['group'], 6 - int(r['filler'] or 0)
-    if not (g.isdigit() and len(g) == 6 and r['additive']):
+    if not (g.replace('?', '0').isdigit() and len(g) == 6 and r['additive']):
         return ['??'] * 3
-    s = '%0*d' % (size, (int(g[:size]) - int(r['additive'][:size])) % 10 ** size)
-    return [s[i:i + 2] for i in range(0, size, 2) if s[i:i + 2] != KEY.get('filler_pair')]
+    by_guess = []  # one entry, or all values of the figures cut off at the edge (?)
+    for v in range(10 ** g.count('?')):
+        fill = iter(str(v).zfill(g.count('?')))
+        h = ''.join(next(fill) if c == '?' else c for c in g)
+        s = '%0*d' % (size, (int(h[:size]) - int(r['additive'][:size])) % 10 ** size)
+        by_guess.append([s[i:i + 2] for i in range(0, size, 2)])
+    out = [p[0] if len(set(p)) == 1 else '??' for p in zip(*by_guess)]
+    filler = None if r['doc'].startswith('665/1 p.72') else KEY.get('filler_pair')  # no padding in that message
+    return [p for p in out if p != filler]
 
 
 def segments():

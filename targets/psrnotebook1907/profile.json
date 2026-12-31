@@ -431,7 +431,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -515,7 +515,15 @@
    "what": "Review: the 3,296 numbers of parts 2 to 6 looked up again in five key pages, same letters; 440 of 597 words on the 27 pages with no letter corrected, supplied or doubtful.",
    "result": "worked"
   },
-  {"date": "2026-12-25", "kind": "verification", "technique": ["key matching"], "what": "Issue #3871 names the printed book (Znanie miscellany, book XIII, 1906). Review: all six key pages slid along the texts of Gorky and Erastov on Wikisource; 484 of 620 places agree, scores 50 to 100 against 31 to 41 elsewhere.", "result": "worked"},
+  {
+   "date": "2026-12-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Issue #3871 names the printed book (Znanie miscellany, book XIII, 1906). Review: all six key pages slid along the texts of Gorky and Erastov on Wikisource; 484 of 620 places agree, scores 50 to 100 against 31 to 41 elsewhere.",
+   "result": "worked"
+  },
   {
    "date": "2026-12-25",
    "kind": "key from source",
@@ -523,6 +531,15 @@
     "key matching"
    ],
    "what": "PR #3969 (João Costa): eleven printed pages of the book set out line by line from the digital texts, and ten more images read with six of them. Review: 1,953 numbers looked up again, 157 of 265 words whole; 330 of 360 lines of the eleven pages stand in the Wikisource texts. The line breaks are inferred, no printed copy was seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: 19/1 (image 55) and 1/7 (image 56) stand on the scans; printed page 18 (issue #3871) has т and ъ there. Review: both letters changed in key-x1.tsv and at the eleven places in the reading; X+1 96 of 146 words (was 93 of 145). Scans not opened in the review.",
    "result": "worked"
   }
  ],
@@ -552,7 +569,12 @@
     "note": "Issue #3611, with Claude Opus 5.5 and 5.6: transcription, six key pages, reading and translation; CC BY 4.0.",
     "date": "2026-12-24"
    },
-   {"who": "joaocpst-code", "role": "key or decipherment used", "note": "Issue #3871, with Antigravity (Gemini): identified the printed key book, the Znanie miscellany, book XIII, 1906; CC BY 4.0.", "date": "2026-12-25"},
+   {
+    "who": "joaocpst-code",
+    "role": "key or decipherment used",
+    "note": "Issue #3871, with Antigravity (Gemini): identified the printed key book, the Znanie miscellany, book XIII, 1906; CC BY 4.0.",
+    "date": "2026-12-25"
+   },
    {
     "who": "joaocpst-code",
     "role": "solution",
@@ -631,9 +653,9 @@
     "translation": "translation-x1.md",
     "language": "ru",
     "state": "read in part",
-    "read_share": 0.641,
-    "cipher_words": 145,
-    "holes": 52,
+    "read_share": 0.658,
+    "cipher_words": 146,
+    "holes": 50,
     "summary": "Officers and addresses by town (among them Saratov, Petersburg, Kharkov, Kursk and Kiev), and a page of flats for meetings.",
     "reading_review": {
      "grade": "B",
@@ -827,10 +849,10 @@
     }
    }
   ],
-  "fraction_read": 0.693,
+  "fraction_read": 0.695,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "597 of 862 enciphered words of 37 images (440 of 597 on the six rebuilt key pages, 157 of 265 on the six printed pages of PR #3969): the decryption files against the reading files. The other pages of the notebook are not counted.",
+  "fraction_read_source": "600 of 863 enciphered words of 37 images (443 of 598 on the six rebuilt key pages, 157 of 265 on the six printed pages of PR #3969): the decryption files against the reading files. The other pages of the notebook are not counted.",
   "notes": "No image in the repository. The scans are linked; rights remain with the institute."
  }
 }

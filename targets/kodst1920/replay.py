@@ -182,21 +182,34 @@ def check():
         missing = [u for _, u in units(doc)[1] if '?' not in u and u not in K]
         if missing:
             bad.append(f'{doc}: units without a key value: {missing}')
-    # 3. counts against the profile
+    # 3. counts against the profile (key-alone + outgoing-draft clear_words_2026-12-30.tsv;
+    #    fraction_read counts only texts with state read or read in part, i.e. >= 60%)
     prof = json.loads(_read('profile.json'))
     texts = {t['doc']: t for t in prof['outcome']['texts']}
-    tw = th = 0
+    draft_added = {}
+    cw_path = os.path.join(HERE, 'clear_words_2026-12-30.tsv')
+    if os.path.exists(cw_path):
+        for r in _tsv('clear_words_2026-12-30.tsv'):
+            if r.get('decision') == 'counted':
+                d = r['place'].split(':', 1)[0]
+                draft_added[d] = draft_added.get(d, 0) + 1
+    tw = th = th_draft = rw = rh_draft = 0
     for doc in DOCS:
         w, h = count(reading_text(doc))
-        tw += w; th += h
+        hd = h - draft_added.get(doc, 0)
+        tw += w; th += h; th_draft += hd
         t = texts[doc]
-        print(f'{doc}: {w} words, {h} holes, read share {(w - h) / w:.3f} '
-              f'(profile: {t["cipher_words"]}, {t["holes"]}, {t["read_share"]})')
-        if (t['cipher_words'], t['holes']) != (w, h) or abs(t['read_share'] - round((w - h) / w, 3)) > 0.0005:
+        if t.get('state', 'read') in ('read', 'read in part'):
+            rw += w; rh_draft += hd
+        print(f'{doc}: {w} words, {h} key holes / {hd} with drafts, read share {(w - hd) / w:.3f} '
+              f'(profile: {t["cipher_words"]}, {t["holes"]}, {t["read_share"]}, {t.get("state")})')
+        if (t['cipher_words'], t['holes']) != (w, hd) or abs(t['read_share'] - round((w - hd) / w, 3)) > 0.0005:
             bad.append(f'{doc}: counts differ from profile.json')
-    fr = round((tw - th) / tw, 3)
-    print(f'all sheets: {tw} words, {th} holes, read share {fr} (profile fraction_read {prof["outcome"]["fraction_read"]})')
-    if abs(prof['outcome']['fraction_read'] - fr) > 0.0005:
+    fr_all = round((tw - th) / tw, 3)
+    fr_read = round((rw - rh_draft) / rw, 3) if rw else 0.0
+    print(f'all sheets: {tw} words, {th} key holes ({fr_all}) / {th_draft} with drafts; '
+          f'counted reading texts: {rw - rh_draft}/{rw} ({fr_read}, profile fraction_read {prof["outcome"]["fraction_read"]})')
+    if abs(prof['outcome']['fraction_read'] - fr_read) > 0.0005:
         bad.append('fraction_read differs from the counts')
     for b in bad:
         print('PROBLEM:', b)

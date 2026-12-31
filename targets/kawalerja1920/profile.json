@@ -92,6 +92,35 @@
         "image_quality": "fair",
         "notes": "Copied twice by the contributor's AI tool (issue #5402). The review did not see the scan."
       }
+    },
+    {
+      "id": "665/1 p.72",
+      "read": "not read",
+      "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.665/1, PDF p. 72 (folio 71) and I.301.8.664/1, PDF p. 137 (folio 136), two sheets of one message",
+      "date": "received 26 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "probably 11th Army; addressee not on the sheets",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 126,
+        "unit": "code groups",
+        "measured": true,
+        "file": "more_2026-12/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=72",
+        "image_quality": "fair",
+        "notes": "Copied by the contributor's AI tool (issue #5475). The review did not see the scan."
+      }
     }
   ],
   "system": {
@@ -211,6 +240,15 @@
       "technique": [
         "key matching"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "sibling key",
+      "what": "Two loose sheets (665/1 p. 72, 664/1 p. 137) joined and deciphered with the unchanged key (issue #5475). The review ran all 126 groups again: 29 of 54 cipher words exact.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -264,7 +302,7 @@
     "fraction_read": 0.960784,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "98 of 102 cipher words in the two counted messages: 55 of 58 (reading.md, telegram 3549) and 43 of 44 (more_2026-12/reading.md, catalogue 8531, seven of them from the Bureau's Russian text of the same message). 664/2 p. 27 is not counted.",
+    "fraction_read_source": "98 of 102 cipher words in the two counted messages: 55 of 58 (reading.md, telegram 3549) and 43 of 44 (more_2026-12/reading.md, catalogue 8531, seven of them from the Bureau's Russian text of the same message). 664/2 p. 27 and the sheets 665/1 p. 72 with 664/1 p. 137 are not counted.",
     "credits": [
       {
         "who": "polish-cipher-bureau-1920",
@@ -304,6 +342,13 @@
         "date": "2026-12-30",
         "note": "664/2 p. 27: found the sheet, transcription and reading (with Claude, Anthropic).",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/5402"
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "new cipher with solution",
+        "date": "2026-12-30",
+        "note": "665/1 p. 72 and 664/1 p. 137: joined the two sheets, transcription and reading (with Claude, Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5475"
       },
       {
         "who": "polish-cipher-bureau-1920",
@@ -390,6 +435,28 @@
           "date": "2026-12-30",
           "note": "The cipher words run on from the clear words and make one connected request; five words need a corrected figure."
         }
+      },
+      {
+        "doc": "665/1 p.72",
+        "label": "665/1 p. 72 and 664/1 p. 137 · Typhus in the troop trains · received 26 December 1920",
+        "language": "ru",
+        "transcription": "more_2026-12/transcription.tsv",
+        "decryption": "more_2026-12/decryption.txt",
+        "state": "decoded, not read",
+        "reading": "more_2026-12/reading.md",
+        "translation": "more_2026-12/translation.md",
+        "cipher_words": 54,
+        "holes": 25,
+        "read_share": 0.537037,
+        "summary": "A report, probably from the 11th Army, on an epidemic of typhus in the troop trains, weak control at the quarantine points and a request for orders.",
+        "note": "29 of 54 exact. Ten more need one corrected figure and are holes, because the table was rebuilt from the Bureau's workings. Not counted in the total.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5475 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The exact words make a connected report on typhus in troop trains; nearly half of the words have a wrong or lost figure."
+        }
       }
     ],
     "gaps": [
@@ -407,6 +474,11 @@
         "item": "664/2 p. 27: five words with a wrong or lost figure",
         "blocker": "illegible",
         "detail": "The contributor checked every group twice; the slips are in the reception and no second copy is known."
+      },
+      {
+        "item": "665/1 p. 72 and 664/1 p. 137: 25 words and the lost beginning",
+        "blocker": "illegible",
+        "detail": "Figures are wrong, lost or cut off at the edge on the only known copy."
       }
     ]
   }

@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "aachener1888",
+ "title": "H. E. to Gretchen: a number notice in Aachener Zeitung, 17 July 1888",
+ "documents": [
+  {
+   "id": "1888-07-17",
+   "read": "read",
+   "shelfmark": "Aachener Zeitung (Aachen), 17 July 1888, p. 4 (zeitpunkt.nrw)",
+   "year": 1888,
+   "date": "17 July 1888",
+   "country": "Germany (Prussia, Rhine Province)",
+   "route": "H. E. (Hubert) -> Gretchen",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 30 December 2026)."
+   },
+   "length": {
+    "tokens": 58,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1888-07-17.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/6458941/2920,1330,750,340/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5591). The review opened the public image of every notice and compared all signs: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numbers for letters: The even numbers run from a = 2 to m = 24, then the odd numbers from n = 1 (no j). z = 23 is known from the notice of 13 July; it leaves one place, 21, for x and y, which do not occur.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in the paper, on Klaus Schmeh's blog or by web search (30 December 2026). The review searched this repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of German newspapers (storytracer/German-PD-Newspapers and the German newspaper portal)",
+   "derive_key.py (this folder, written for the review)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5591)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Search of the machine text of German newspapers for runs of small numbers or shifted letters found the notice (contributor, issue #5591).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review opened the public image of every notice and compared all signs: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "The review looked for the key again from the cipher text alone (derive_key.py: simulated annealing over all one-to-one alphabets, with nothing given but the word divisions) and got the contributor's key, but for one to three letters.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py: 13 of 13 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 58 tokens, 16 types, de-modern order 4: reading -2.139 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the numbers alone (contributor), and found again by the review with derive_key.py.",
+  "key_evidence": "13 of 13 cipher words give German with one key. 17 July 1888 was a Tuesday, the day before the Wednesday of the visit. Kauschmann is the name of a music teacher at Aachen, Robert Kauschmann, who advertises in the Aachener Anzeiger (contributor; not opened by the review). 13 July is St Margaret's day, and the other notice in this key wishes Gretchen (Margarethe) joy on that day.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "13 of 13 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5591).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5591"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1888-07-17",
+    "label": "Aachener Zeitung (Aachen), 17 July 1888, p. 4",
+    "transcription": "transcription_1888-07-17.txt",
+    "decryption": "decryption_1888-07-17.txt",
+    "reading": "reading_1888-07-17.md",
+    "translation": "translation_1888-07-17.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 13,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "H. E. tells Gretchen to expect him at Kauschmann's on Wednesday at seven.",
+    "note": "13 of 13 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5591 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "One full sentence with day, hour and place; 13 of 13 cipher words, no slip."
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 58,
+   "types": 16,
+   "tokens_per_type": 3.62,
+   "score": -2.139,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.139; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}

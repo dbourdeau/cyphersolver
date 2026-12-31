@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ogazon1877",
- "title": "The word code of the Mexican War Ministry, 1877-1879: one alphabetical list in eight numberings, and seventeen telegrams of 1877 to 1879 (catalogue 11497, 11498, 11482, 11484 p. 36 and twelve others) [decoded, not read]",
+ "title": "The word code of the Mexican War Ministry, 1877-1879: one alphabetical list in eight numberings, and eighteen telegrams of 1877 to 1879 (catalogue 11497, 11498, 11482, 11484 p. 36 and twelve others) [decoded, not read]",
  "documents": [
   {
    "id": "11826-107",
@@ -599,6 +599,42 @@
     "image_quality": "good",
     "notes": "Copied by a Claude agent (Opus 5.6) for the contributor (issue #4954). Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
    }
+  },
+  {
+   "id": "12032-77",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12032, PDF p. 77",
+   "date": "30 Aug 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Luis Mier y Terán, Veracruz -> General Porfirio Díaz (Mexico City)",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 12032 p. 79.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 38,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12032-77.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12032.pdf#page=77",
+    "image_quality": "good",
+    "notes": "Copied by the contributor (issue #5574). Compared with the scan in the review by an AI agent: no difference in the numbers. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -749,6 +785,18 @@
    "kind": "verification",
    "what": "12075-9: one hole, fuerza, closed with the first sending of the same telegram (exp. 9920 p. 55): 3915 there, seen on the scan by an AI agent, for the damaged 3919. 24 -> 25 of 27 words. No person has checked it.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Issue #5476: the lists of the test of #4252 posted and recounted in the review. 71 words set by place and sense: 65 right, 3 half right, 3 wrong. 42 words of #4237 met again: 37 exact, 5 off by one or two. Exps. 12075 and 12076 looked through by the contributor: no more telegrams in this code.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Issue #5574: 12032-77 set against its clear copy: 33 of 34 cipher words, seven new words; 6919 = Oaxaca gives one more word in 11837-34, 5889 = sierra two in 11837-60.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -756,7 +804,7 @@
   "validation": {
    "date": "2026-12-26",
    "verdict": "weak",
-   "notes": "The key rests on clear copies of the time, but no pre-registered test was made here. Words found by place and sense are counted as holes; by the contributor's own count 65 of 71 of them proved right, 3 half right and 3 wrong."
+   "notes": "The key rests on clear copies of the time, but no pre-registered test was made here. Words found by place and sense are counted as holes; of 71 such words written down before a clear copy was opened, by the contributor's account, 65 proved right, 3 half right and 3 wrong (test_predictions.tsv, recounted in the review)."
   },
   "verification": [
    "contemporary decipherment",
@@ -828,20 +876,34 @@
     "date": "2026-12-29",
     "note": "Issue #4954: Córdova's telegram of 27 June 1878. With Claude Opus 5.6; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
+   },
+   {
+    "who": "warrofua",
+    "role": "verification",
+    "note": "Issue #5476: the lists of the test, and exps. 12075 and 12076 looked through, with Antigravity (Gemini). CC BY 4.0.",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5476"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Issue #5574: Mier y Terán's telegram of 30 August 1878 with its clear copy, and seven words. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5574"
    }
   ],
   "gaps": [
    {
-    "item": "121 words: known by place and sense only, with a changed figure, or without a value",
+    "item": "119 words: known by place and sense only, with a changed figure, or without a value",
     "blocker": "workable",
     "detail": "Each needs another telegram with a clear copy that has the word. Exp. 12076 and the second half of 12075 have not been opened."
    }
   ],
-  "notes": "In progress. 309 of 430 cipher words sure (71.9%). 12075-9 was deciphered in 1878 except two gaps; 11838-42 has a clear copy.",
-  "fraction_read": 0.719,
+  "notes": "In progress. 345 of 464 cipher words sure (74.4%). 12075-9 was deciphered in 1878 except two gaps; 11838-42 has a clear copy.",
+  "fraction_read": 0.744,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count of texts/reading_*.md: words by key, count, clerk, clear copy or answer, over all cipher words: 15/26 + 5/9 + 2/3 + 25/27 + 10/15 + 7/8 + 50/63 + 35/35 + 10/17 + 23/29 + 13/23 + 12/18 + 61/78 + 18/38 + 18/31 + 3/3 + 2/7",
+  "fraction_read_source": "Strict count of texts/reading_*.md: words by key, count, clerk, clear copy or answer, over all cipher words: 15/26 + 5/9 + 2/3 + 25/27 + 10/15 + 7/8 + 50/63 + 35/35 + 10/17 + 23/29 + 13/23 + 12/18 + 62/78 + 20/38 + 18/31 + 3/3 + 2/7 + 33/34",
   "key_file": [
    "key.tsv",
    "key_additions.tsv"
@@ -1059,12 +1121,12 @@
     "reading": "texts/reading_11837-34.md",
     "translation": "texts/translation_11837-34.md",
     "language": "es",
-    "summary": "Cuesta has sent 141 men with Colonel Nicolás Tuñón Cañedo and asks whether to send more to Tuxpan; yellow fever has thinned the garrison. 61 of 78 cipher words sure.",
+    "summary": "Cuesta has sent 141 men with Colonel Nicolás Tuñón Cañedo and asks whether to send more to Tuxpan; yellow fever has thinned the garrison. 62 of 78 cipher words sure.",
     "state": "decoded, not read",
     "clear_markup": "⟨⟩",
     "cipher_words": 78,
-    "holes": 17,
-    "read_share": 0.782
+    "holes": 16,
+    "read_share": 0.795
    },
    {
     "doc": "11837-60",
@@ -1074,12 +1136,12 @@
     "reading": "texts/reading_11837-60.md",
     "translation": "texts/translation_11837-60.md",
     "language": "es",
-    "summary": "Tuñón Cañedo reports five prisoners and the baggage of Dominguillo taken in the sierra. 18 of 38 cipher words sure.",
+    "summary": "Tuñón Cañedo reports five prisoners and the baggage of Dominguillo taken in the sierra. 20 of 38 cipher words sure.",
     "state": "decoded, not read",
     "clear_markup": "⟨⟩",
     "cipher_words": 38,
-    "holes": 20,
-    "read_share": 0.474
+    "holes": 18,
+    "read_share": 0.526
    },
    {
     "doc": "11677-9",
@@ -1134,6 +1196,29 @@
     "holes": 5,
     "read_share": 0.286,
     "note": "2 of 7 cipher words sure."
+   },
+   {
+    "doc": "12032-77",
+    "label": "30 August 1878, Mier y Terán: General Figueroa on his way to Oaxaca",
+    "transcription": "transcription_12032-77.txt",
+    "decryption": "texts/decryption_12032-77.txt",
+    "reading": "texts/reading_12032-77.md",
+    "translation": "texts/translation_12032-77.md",
+    "language": "es",
+    "summary": "News from Tehuacán: General Luis Figueroa has passed Miahuatlán on his way to the Sierra of Oaxaca.",
+    "state": "read",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 34,
+    "holes": 1,
+    "read_share": 0.971,
+    "note": "33 of 34 cipher words sure: 25 from the key as it was, 8 with the clear copy of the time.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5574 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences, as in the clear copy. Numbers and clear copy compared with the scans by an AI agent. No person has checked it."
+    }
    }
   ]
  }

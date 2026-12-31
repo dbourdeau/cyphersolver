@@ -4,4 +4,4 @@ Translation of 7024_reading.md (catalogue 7024, disp. 17589a, 22 Jun 1920). Squa
 
 ## Translation
 
-In reply to [your] no. […] and [further to?] [our?] no. [58…]/II: Captain […] is to report at once at the Supreme Command.
+In reply to [your] no. […] […] and in [supplement to] our [no.] [58] […]/2: Captain […mański] is to report at once at the Supreme Command.

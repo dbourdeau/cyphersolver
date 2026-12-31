@@ -30,8 +30,35 @@ The documents are Polish intercepts in the Central Military Archive, Warsaw (CAW
 | `8533-5` (Cat. 8533, St. 5) | `665/2 p. 106` | `decoded, not read` | **12 / 21 (57.1%)** | Second reception of 8533; prior Bureau translation in `I.301.8.632/9 p. 33`. |
 | `9559` (Astrakhan port) | `665/4 pp. 35–39` | `decoded, not read` | **141 / 377 (37.4%)** | Five-sheet port report (49 additional words exact, including `навигации`, `флота`, `рабочих`, `сокращен`, `освободившихся`, `Зоф`, `Помкоморси`, `Московском`, `отправить`, `не`, `Наморси`, `дробь`, `Григорьева`; three-houses clause `6/8`). |
 
+## Eight more messages (issue #5527, 30 December 2026)
+
+Tarruck Wheeler, with Claude, found eight messages in I.301.8.665 that were not in the catalogue and deciphered them with the
+table of 30 pairs, unchanged. Files: [more_2026-12](more_2026-12/reading.md). The review cut and decoded all of them again with its
+own script and got the same output. By the strict rule 55 of 142 words are exact (the contributor counts 54: in no. 106 the review
+counts 12 words, not 11). None reaches 60%, so all are *decoded, not read* and stay out of the total. The review did not see
+the sheets: on 30 December 2026 the archive's two addresses gave a bot check and a closed connection.
+
+| Radio | Sheet | Date | Exact words | Content |
+|---|---|---|---|---|
+| 1055 | part 3 pp. 139-140 | 5 Oct 1920 | 10 / 22 | appointment of Kiselev, Karamysh or a third man |
+| 106 | part 3 p. 12 | 25 Nov 1920 | 12 / 26 | when does the new commissar come |
+| 1430 | part 3 pp. 18-19 | 2 Dec 1920 | 4 / 17 | naval special department asks after a staff member |
+| 1435 | part 3 p. 20 | 2 Dec 1920 | 5 / 11 | an order to hand over poods of something |
+| 136 | part 1 p. 137 | 10 Dec 1920 | 5 / 10 | contact between Nizhny Novgorod and Batum |
+| 313 | part 1 p. 112 | 26 Dec 1920 | 2 / 11 | Yablonsky from Rostov, a packet |
+| 37 | part 2 p. 91 | 2 Jan 1921 | 10 / 25 | relief for the Voiskovoy, machine oil |
+| 48 | part 1 p. 127 | 3 Jan 1921 | 7 / 20 | sailing of the destroyer Dostoyny |
+
+Two notes for the table. In no. 1430 the pair 83 stands three times where о is wanted (морск83и, 83ждек, фл83т), but in no. 136 it stands
+where з is wanted (свя83ь); it stays open. In no. 48 the figure 66 08 is the day of the month, and the Polish station dates the sheet 3/I;
+this supports 66 08 = 3 ([figures.tsv](figures.tsv)), which has still no gloss of the Bureau.
+
+Two pointers of the contributor, not checked: part 1 p. 113 belongs to no. 1564 of 20 December (catalogue 9544), not to p. 109; no. 158 of
+27 December (part 1 pp. 136 and 140, part 2 p. 1) has a partial reading by the Bureau and is not in the catalogue.
+
 ## Transcription doubts
 
+- The eight messages of more_2026-12 - read: as in `more_2026-12/transcription.txt`. Checked: transcription, decode. A ? is a figure that the contributor's copies read differently and the scan does not settle.
 - 88, fields 2–3 (part 2 p. 3) - read: 87799 71998. Checked: image, decode, transcription. The sloped downstroke in field 2 favours 7 over 3. In field 3 the foot and upright resemble 1, with faint ink at left. The two internal passes had 87399 71998 and 87799 74998. All leave the office title damaged. Both pass with the same table.
 - 88, weak figures - read: 47143, 59827, 97199, 08519, 83591, 85229, 40155 and 52274. Checked: image, decode, transcription. The worn type leaves a short foot at 1. Both passes agree. The blank before 14594 carries no recoverable group.
 - 126, fields 29 and 61 (part 3 p. 29) - read: 66669 and ?4014. Checked: image, decode, transcription. The fourth loop at 29 follows the three preceding sixes. The other pass has 66659, giving an extra gap at the start of Казань. At 61 the long initial loop joins the 4. The two passes have 0 and 6. Leave the pair 6? open in the conjectured name.
@@ -116,6 +143,7 @@ Short or interference-gapped wires (`9546`, `9546-lwow` and `9563`) have fewer t
 - `126`, interrupted second city list and dates - blocker: too-short. Reception broke off at group 67 (`przestał grać`), leaving the second rating and continuation lost.
 - `9546-lwow`, `9562`, `9563` and `9579`, transmission slips and interference loss - blocker: illegible. `9563` lost roughly 23 groups to radio interference (`przeszkoda`) and carries dotted gaps and uncertain names (`[Blondin?]`, `[Romanov?]`); `9562` has two digits obscured by a stamp and signature; `9579` has one-digit slips in `л[е]достав`, `[н]авигации` and `[28?]`.
 - `61-II`, `109`, `162`, `88`, `8530` and `9559`, damaged spans and interruptions - blocker: needs-physical-access. Single-station slips and multi-group breaks of unknown extent cannot be restored without sender logs.
+- The eight messages of `more_2026-12`, 87 words - blocker: illegible; wrong, lost and uncertain figures in single receptions, no second reception known.
 
 ## Escalation
 

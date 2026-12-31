@@ -1,4 +1,4 @@
-Status: read in part, open avenues. 20 of 24 cipher words sure (83.3%), 3 probable, 1 open. Key and first seven words: Brice Dudout (PR #1591, 9 Dec 2026). Thirteen more words, 4 = i and the hook = a: Joshua Farrow (warrofua) with Claude, issue #4240, 26 Dec 2026, CC BY 4.0. No person has checked the reading.
+Status: read in part. 23 of 27 cipher words sure (85.2%), 3 probable, 1 open. Key and first seven words: Brice Dudout (PR #1591, 9 Dec 2026). Thirteen more words, 4 = i and the hook = a: Joshua Farrow (warrofua) with Claude, issue #4240, 26 Dec 2026, CC BY 4.0. Three more on ff. 158r and 172r: Joshua Farrow with Antigravity (Gemini), issue #5497, 30 Dec 2026. No person has checked the reading.
 
 # HM 64 (catalogue 835): astrological and medical compilation with cipher words
 
@@ -30,7 +30,7 @@ recipe books; no exact parallel with the same numbering (a=2 ... u=6) was checke
 
 | | words | share |
 |---|---|---|
-| sure | 20 | 83.3% |
+| sure | 23 | 85.2% |
 | probable (swewenge, maris, swiv[i]ng) | 3 | |
 | open (f. 143r) | 1 | |
 
@@ -45,15 +45,27 @@ The first list (9 Dec 2026, `transcription.txt` and `dudout/`) is kept as it was
 
 ## Evidence for the key
 
+- F. 72r b, in a Latin piece on reckoning, has the numerals 1 to 9 beside the Roman ones, in clear: 2 like a z, 3 with a tail, 4 a looped ribbon, 5 like an h, 6 like a G (found by Joshua Farrow, issue #5497; seen on the scan at review, 30 Dec 2026). So all five cipher signs are the numerals 2 to 6 of this book.
 - 4 = i: the loop with a tail is the scribe's own 4. It stands in the item numbers 24 (f. 49v) and 34 (f. 50r), and as "The 4the Experimente" on f. 143r (seen at review).
 - The hook = a gives a word in all three places: woman, maris, travelithe.
 - F. 111v has in clear, in the same hand, "ffor a woman that travelithe for childe" (contributor; not looked at in review).
 - F. 158r: the charm under the cipher heading is the one that f. 102v has under the clear heading "To staunche blode".
-- Control by the contributor: of the 120 ways to give a, e, i, o, u to the five numerals, this one gives all ten cipher words that also stand in clear in the book; the next best gives five. The script was not sent, so it was not run at review.
+- Control by the contributor: of the 120 ways to give a, e, i, o, u to the five numerals, this one gives all ten cipher words that also stand in clear in the book; the next best gives five. The script was not sent, so it was not run at review. A second count (issue #5497) has 12 words: this order gives all 12, the next best 7. Its script is in the issue; it was not run at review either.
 
 ## Checked at review (26 Dec 2026, AI agent for the maintainers)
 
 Pages 50r, 111r, 143r and 163r were compared with the Huntington images. The signs of the new sure words are as given. On f. 111r the first 6 is joined to the S and the i of "-ing" is not written. The 4 of "maris" is not clear.
+
+## Second look through the whole book (30 Dec 2026, issue #5497)
+
+Joshua Farrow, with Antigravity (Gemini), looked again at all 392 pages for words with only the looped 4. He found none. He found three words that both earlier passes had missed:
+
+- f. 158r b, in the text of the charm for bleeding: *cherme*.
+- f. 172r b, a leaf that the catalogue does not list: *ffox blode*, in a recipe for the stone.
+
+Both places were compared with the Huntington images at review (AI agent): the signs are as given, [f. 158r](https://cdm16003.contentdm.oclc.org/iiif/2/p16003coll14:1420/pct:38,58,44,25/1400,/0/default.jpg) and [f. 172r](https://cdm16003.contentdm.oclc.org/iiif/2/p16003coll14:1448/pct:40,42,45,28/1400,/0/default.jpg). The other 389 pages were not looked at again at review.
+
+Also from the issue, not checked at review: on f. 102v a the lower margin repeats *a m3sell* (not counted); the recipe with the open word on f. 143r begins on f. 142v b and is meant to keep one from lechery, so *baudry* is possible, but the fourth sign is not clear and the word stays open.
 
 ## The four open words read again (29 Dec 2026)
 
@@ -75,21 +87,19 @@ The Huntington's Verso commentary says that f. 163r swaps vowels for numbers; it
 - f. 111r b, swiv[i]ng - blocker: too-short; one i is not written
 - f. 50r a, swewenge - blocker: too-short; every sign has a value, but the spelling with e is not found elsewhere
 - f. 50r b, maris - blocker: illegible; on the full-size image the sign is a spiral without a tail or foot and does not look like the scribe's 4 (Brice Dudout, 29 Dec 2026)
-- words with only a 4 may have been missed in the page sweep, because the 4 looks like an e - blocker: workable
 
 ## Open avenues
 
-- A second sweep of the volume for words with the looped 4.
 - *swewenge* or *sweving* in other Middle English texts, and a clear parallel of the urine list for *maris*.
 
 ## Escalation
 
-- [x] siblings: whole volume swept once (392 images), eight pages looked at again
+- [x] siblings: whole volume swept twice (392 images; 9 and 30 Dec 2026)
 - [x] clear-pages: f. 111v and f. 49v have the same words in clear; f. 102v has the charm of f. 158r under a clear heading
 - [x] known-keys: the scribe's own numerals
 - [x] print: catalogue, DS9605, Verso commentary (system named, no table, no reading)
 - [x] key-rebuild: 4 and the hook added
-- [ ] retry: second sweep for the looped 4
+- [x] retry: second sweep for the looped 4 done (issue #5497): three more words, none with only a 4
 
 ## Transcription doubts
 
@@ -99,4 +109,4 @@ The Huntington's Verso commentary says that f. 163r swaps vowels for numbers; it
 
 ## Credit
 
-Key and first seven words: Brice Dudout, with AI agents. Further words, 4 = i and the hook: Joshua Farrow, with Claude. First pass (28 Oct 2026) located ff. 163r and 111r.
+Key and first seven words: Brice Dudout, with AI agents. Further words, 4 = i and the hook: Joshua Farrow, with Claude; the second look and the words of 30 Dec: Joshua Farrow, with Antigravity (Gemini), CC BY 4.0. First pass (28 Oct 2026) located ff. 163r and 111r.
