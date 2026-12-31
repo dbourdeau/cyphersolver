@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy.tsv and key.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy.tsv, pairs_bas.tsv and key.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -55,14 +55,14 @@ for r in rows(HERE / "key.tsv"):
     if got != r["written"]:
         check("key.tsv " + r["item"] + " " + r["part"] + " " + r["public"], got, r["written"])
 
-P, P2 = rows(HERE / "pairs.tsv"), rows(HERE / "pairs_second_copy.tsv")
+P, P2, LOW = rows(HERE / "pairs.tsv"), rows(HERE / "pairs_second_copy.tsv"), rows(HERE / "pairs_bas.tsv")
 public = defaultdict(set)
 for name in ("cn.csv", "tw.csv"):
     for r in rows(SUN / name, ","):
         public[r["character"]].update(int(x) for x in r["code"].split())
-for r in P + P2:
+for r in P + P2 + LOW:
     r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
-check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P + P2), True)
+check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P + P2 + LOW), True)
 fits = lambda g, w: w is not None and all(a in ("?", b) for a, b in zip(g, w))
 agrees = lambda r, f, numbers=None: any(fits(r["group"], f(n)) for n in (numbers or r["n"]))
 covered = lambda X, f: [r for r in X if any(f(n) for n in r["n"])]
@@ -126,4 +126,15 @@ for item, n in ((A, 170), (B, 104)):
         check(f"{item}, candidate, every place, {name}", places(Y, OWN[item]), want)
     for part, want in (("address", {A: (7, 8), B: (12, 12)}), ("signature", {A: (4, 4), B: (2, 2)})):
         check(f"{item}, public code, {part}", places([r for r in X if r["part"] == part and r["d"] >= 3], RULES["public code"]), want[item])
+
+# the bottoms of pages 4 and 5, copied later: alone, then with the second half
+for item, alone, every, totals in ((A, (9, 12), (15, 18), ((63, 74), (61, 74))), (B, (12, 13), (20, 22), ((41, 46), (38, 46)))):
+    X = [r for r in LOW if r["item"] == item and r["part"] == "body-added"]
+    new = [r for r in X if r["new_character"] == "1"]
+    test(f"{item}, candidate, added places alone, new characters", new, OWN[item], alone)
+    check(f"{item}, candidate, added places, every place", places([r for r in X if r["d"] >= 3], OWN[item]), every)
+    for Y, copy, want in ((P, "first copy", totals[0]), (P2, "second copy", totals[1])):
+        half = [r for r in Y if r["item"] == item and r["new_in_half_2"] == "1"]
+        seen = {r["character"] for r in covered(half, OWN[item])}
+        test(f"{item}, candidate, half 2 ({copy}) and added places", half + [r for r in new if r["character"] not in seen], OWN[item], want)
 sys.exit(bool(failed))

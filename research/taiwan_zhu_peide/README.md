@@ -86,6 +86,22 @@ Two AI readers (Claude) for each page copied separately, with no rule, no table,
 - **No person has checked the copies.** The readers are one model family and can share an error. The two copies share the same images: a digit hidden under the ink is hidden in both.
 - The writer of the rules saw both sheets while cropping them, with the notice of the site beside them (sender and a one-line summary), so the second halves were not unseen in the strict sense. No pair of a second half was noted before the rules were hashed.
 
+## Added later: the bottoms of pages 4 and 5
+
+The sections above were written when the last lines of pages 4 and 5 were missing from our captures. They have since been captured, and the two rules were counted once on them, **as frozen**. The plan (addendum 5) was hashed before the four new views were opened: `8713803a17ec7912012c10d9a8ea484767f00e9550fd02ee80d174ad03d0dddd`. Cases: characters absent from the first half, the one the rules were written from. Same bar.
+
+| new characters | 00008-008, 益密 | best shuffle | | 00008-011, 新軍密 | best shuffle | |
+|---|---|---|---|---|---|---|
+| **added places alone** | **9 of 12** (0.750) | 0.333 | **failed**, by two cases | **12 of 13** (0.923) | 0.231 | **passed, with no case to spare** |
+| second half, first copy, and added places | 63 of 74 (0.851) | 0.095 | reaches the bar, no case to spare | 41 of 46 (0.891) | 0.087 | reaches the bar, by one case |
+| second half, second copy, and added places | 61 of 74 (0.824) | 0.081 | below, by two cases | 38 of 46 (0.826) | 0.109 | below, by two cases |
+
+- **Only the first line is a test on new places.** The other two hold cases already counted above; they do not replace measure 2, which stays **not settled** for both sheets.
+- With 12 and 13 cases the first line is a small test: one case fewer would have failed on 00008-011, and there would be no verdict under 12.
+- All added places with three digits or more: 15 of 18 and 20 of 22. The misses: 1705 礎 (the rule gives 1805), 37?2 臆 (3902), 0058 亟 (0083) on 00008-008; ?989 現 (8909), 575? 亦 (5153) on 00008-011. Elsewhere on 00008-008, 0058 is 之, as the rule has it: the character copied here may be wrong. Nothing was corrected.
+- 20 and 33 places were added. After the signature of 00008-008 stand 950? 養 and 0075 亥, in the public code, probably the day (22) and the hour; they are not counted.
+- **Copy**: two new readers and a third for the differences, one copy only, planned so whatever the margin. Same group, `?` included, at 19 of 20 and 27 of 33 places; same character at 19 and 32; all 165 digits seen by both are equal. On 00008-011 one character is blacked out and left `?`. The writer had seen the new views while cropping them, after the plan was hashed. The mark of the archive and the mouse pointer cover a few places.
+
 ## What this does and does not say
 
 - Address and signature are in the public code: 7 of 8 and 4 of 4 places on 00008-008, 12 of 12 and 2 of 2 on 00008-011.
@@ -99,6 +115,7 @@ Protocol `4a3961efa2dd0a1f3301aee6ef38a167b2cb1f3f1fc656474c8279e9616ee15e`; add
 
 - `pairs.tsv`: the pairs of the first copy sorted by group within each part, at least two digits settled, `?` for a digit not settled. `case` marks the cases of measure 1, `new_in_half_2` those of measure 2. Common variant forms are written as one character.
 - `pairs_second_copy.tsv`: the same for the second copy of each second half.
+- `pairs_bas.tsv`: the pairs of the places added later (bottoms of pages 4 and 5), same form. `new_character` marks the cases counted for the added places alone. The three other tables were not changed.
 - `key.tsv`: the two candidate rules as frozen, with the places that agree with the written page or digit or differ from it. All exploratory.
 - `replay.py`: recounts the figures. 27 of the 33 frozen rules, the rules counted apart, the choice of the form learned by program and the comparison of the readers are not recounted.
 
