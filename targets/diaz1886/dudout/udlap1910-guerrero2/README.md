@@ -49,8 +49,9 @@ By telegram: [result.txt](result.txt). The control alone, computed first: [contr
 - A fourth agent, with no table, gave each number its word from the frozen copy, the sheet words and the UDLAP text: 60 from the sheet, 3 from the record, 1 without. One choice bears on the main count: *algun* (2374, before *a*) was kept as written and not turned into *alguno*.
 - The agent who wrote the rule knew the tables and the UDLAP texts, not the numbers of these sheets.
 - The UDLAP text may itself come from the words on the sheets, so the two are not independent. On 1902 the words are in pencil, in printed letters that look modern: they may be an archivist's.
-- 1965: the UDLAP text we were given is shortened.
-- 2716 (28 July) and its clear version 2681 were planned as a pair. The scans did not arrive.
+- The pairs were made with the UDLAP texts as first given to us ([record_texts.txt](record_texts.txt)); that of 1965 was shortened. The complete texts ([record_texts_full.txt](record_texts_full.txt)) came after the measurement and were read under a second hashed note ([ADDENDUM.md](ADDENDUM.md), SHA-256 c8bce31a...). Three are the same word for word. 1965 adds *Ayer*, *que refiérese* and *actual*: *Ayer* confirms the pairs *a*, *ye*, *r* made from the sheet. No pair changes, so nothing was counted again.
+- 1965: the frozen copy has the clear words as *refiere el*, UDLAP has *refiérese*, which two of the three readers had also seen. No number depends on it.
+- 2716 (28 July) and its clear version 2681 were planned as a pair. The scans had not arrived when this was written; their UDLAP texts have been read by the agent who wrote the rule.
 - The folios were not found in `targets/`, `research/`, `catalogue.json` or `leads.json`. DECODE, HCPortal, Cryptiana and printed work were not searched.
 - No person has checked the readings. The scans are not included.
 
