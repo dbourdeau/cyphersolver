@@ -1,46 +1,69 @@
 {
  "schema_version": 1,
  "target": "munozcordoba1521",
- "title": "Pedro Muñoz de Córdoba to the Duke of Arcos, April 1521 (AHNOB OSUNA,C.1635,D.131 and D.133; catalogue 7099): substitution cipher transcribed, key reconstructed from the recipient's gloss, decoded, hand reading in part (decoded, not read by the profile rule); key NOT validated (held-out test failed)",
+ "title": "Pedro Muñoz de Córdoba to the Duke of Arcos, April 1521, with a letter from Burgos in the same key",
  "documents": [
   {
    "id": "d133",
-   "read": "not read",
-   "shelfmark": "AHNOB, OSUNA,C.1635,D.133 (PARES 5608534, images 16-18; dateline image 19)",
-   "date": "April 1521 (dateline '... de abril de 1521')",
+   "read": "read",
+   "shelfmark": "AHNOB, OSUNA,C.1635,D.133 (PARES 5608534, images 16-18)",
+   "date": "April 1521",
    "year": 1521,
    "country": "Spain",
-   "route": "Pedro Muñoz de Córdoba -> Rodrigo Ponce de León, Duke of Arcos",
-   "places": {
-    "from": "Castile (not stated in the cipher)",
-    "to": "not stated"
-   },
+   "route": "Tordesillas -> the Duke of Arcos",
    "language": "Spanish",
    "pages": 3,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
      "none"
-    ],
-    "source": "No decipherment of the time for D.133."
+    ]
    },
    "length": {
-    "tokens": 1175,
-    "distinct": 29,
+    "tokens": 1100,
     "unit": "symbols",
     "measured": true,
-    "file": "ciphertext.txt"
+    "file": "transcription_ortega.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "PARES images (private study copies, not reproduced)",
+    "source": "https://github.com/coforfe/carta-munoz-cordoba-1521",
     "image_quality": "poor",
-    "notes": "Two independent blind passes (Claude Opus, T1 and T2, sign agreement 0.77-0.93 per image) on a frozen sign inventory; T1 arbitrated by Brice Dudout's shape plates MC2/MC3 (controls passed) and a blind model re-read of round signs. Signs 12-15 px on the images; long strokes cross the groups. Not checked by a human palaeographer. Token count includes D.164 (catalogue 7100, same sign set), not D.131."
+    "notes": "One copy by the contributor's AI agent in the PARES viewer. It agrees in length with the earlier copy of Brice Dudout (394, 469 and 234 signs against 394, 471 and 235), made separately. The images were not opened in the review."
+   }
+  },
+  {
+   "id": "d164",
+   "read": "read",
+   "shelfmark": "AHNOB, OSUNA,C.1635,D.164 (PARES 5612014, image 7)",
+   "date": "September 1520 or 1521",
+   "year": 1521,
+   "country": "Spain",
+   "route": "Burgos -> the Duke of Arcos",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 70,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_ortega.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://github.com/coforfe/carta-munoz-cordoba-1521",
+    "image_quality": "poor",
+    "notes": "One copy by the contributor's AI agent in the PARES viewer. It agrees in length with the earlier copy of Brice Dudout (394, 469 and 234 signs against 394, 471 and 235), made separately. The images were not opened in the review."
    }
   },
   {
    "id": "d131",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "AHNOB, OSUNA,C.1635,D.131 (PARES 5608534, image 06)",
    "date": "1521",
    "year": 1521,
@@ -77,53 +100,47 @@
  ],
  "system": {
   "types": [
-   "monoalphabetic",
-   "homophonic"
+   "monoalphabetic"
   ],
-  "summary": "Substitution of letters by about 25 signs (vertical strokes struck once, twice or not; disguised letters f, S, o, I struck, q, 3, 6, b-forms; a looped 8 in two variants; a barred circle) with a few homophones and several signs of ambiguous value; word division kept; a few dotted groups (probable sigla).",
+  "summary": "One sign for each letter, most of them crossed strokes, loops and disguised letters; two signs for r. Words are partly kept apart.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 29,
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
   "homophones": {
-   "used": true
+   "used": false
   },
   "nomenclator": {
    "present": false
   },
-  "word_division": "kept",
-  "notes": "The barred circle (p) and the plain circle (t) were first transcribed as one sign; Brice Dudout's shape plates separated them (amendment RB-1012). Same sign set in catalogue 7100 (D.164).",
-  "diacritics": {
-   "used": false
-  },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
-  "key_order": "unknown"
+  "key_order": "random",
+  "word_division": "partial"
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Catalogue 7099 vetted 8 Dec 2026 (open; edition, DECODE, Tomokiyo, Lasry: none); no target, no pull request (checked 10 Dec 2026).",
-   "found": "before attempt",
-   "used": false
+   "found": "not found",
+   "used": false,
+   "where": "No other reading found. Danvila's edition of papers of the Comunidades (Memorial Histórico Español 35-40) was not searched."
   },
+  "attack": "crib",
   "inputs": [
    "images",
-   "transcription",
-   "cleartext context"
+   "cleartext context",
+   "known plaintext"
   ],
-  "attack": "crib",
-  "human_role": "Brice Dudout answered three blind shape plates (MC1-MC3, controls passed) whose answers separated the barred circle (p) from the plain circle (t), set the protocol (pre-registration, timestamps, held-out test, bar 0.85 and +0.30) and asked for this partial reading to be filed. AI agents transcribed, built the key, measured and wrote it. No human palaeographer has checked the transcription.",
-  "tools": [
-   "scripts/dec_v3.py",
-   "scripts/measure.py (MC1 test)",
-   "scripts/measure_v3.py (V3 calibration)"
-  ],
+  "human_role": "Brice Dudout answered three blind plates of single signs (December 2026, PR #1687). Carlos Ortega directed the work of another AI agent on a new copy, key and reading. No person has checked the reading.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agent run by Brice Dudout",
-   "Claude Sonnet 5.5 (Anthropic), blind shape checks"
+   "Claude Sonnet 5.5 (Anthropic), blind shape checks",
+   "contributor's AI agent (named in the issue)"
   ],
   "first_date": "2026-12-10",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -172,78 +189,161 @@
    ],
    "what": "Maintainer review (round 33, PR #1687 by Brice Dudout): MC1 output re-run from the shipped held-out transcriptions; counts of reading.md checked; key fitted to its own text acknowledged (V3 calibration 0.841 on training text); the only held-out test failed. Status set to in progress, gaps reclassed workable (images online, more text of the hand unharvested).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "New copy by the contributor, with a new list of signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "what": "Full table from the gloss and image 16, fixed before images 17 and 18.",
+   "result": "worked",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Images 17 and 18: 81.0% against 24.2% for the best shuffled table.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The table was applied to the new copy: the letters are the contributor's in all four pages. Seven words of D.133 have a sign that he marks as doubtful, and two have a letter that does not fit (*lo dexasen* for *no*, *le guerra* for *la*); in D.164 *sa quexado* stands for *se*.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "partial",
+  "class": "read",
+  "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The recipient's interlinear gloss of 1521 on the D.131 line was the crib; the rest of the key comes from frequencies and context on D.133.",
-  "key_evidence": "Not validated. The only held-out test (MC1, pre-registered) failed: S 0.522/0.607 against best controls 0.304/0.393 (bar 0.85 and +0.30). V3 scores 0.841 on its own training text (calibration, not validation).",
-  "contribution": [
-   "transcription",
-   "decipherment with ambiguous key"
+  "method_basis": "The recipient wrote the solution over half of the cipher line of D.131. That gloss and thirteen lines of image 16 gave the whole table.",
+  "key_evidence": "The table was fixed before images 17 and 18 were opened. There 81.0% of 153 whole groups are words of Don Quixote, against 24.2% for the best of 300 shuffled tables (contributor's test; not fully blind, because he had read our notes with two values and some phrases).",
+  "key_file": [
+   "key_ortega.tsv"
   ],
-  "key_file": "key.tsv",
-  "provenance": "contributed",
-  "fraction_read": 0.643,
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9666,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md: 263 words, sure only (169); 14 probable, 5 restored and 75 unresolved not counted; 188 of 263 (71.5%) read as sense. D.164 not counted (not read).",
+  "fraction_read_source": "289 of 299 cipher words (replay.tsv; holes in square brackets in reading_ortega.md).",
   "verification": [
-   "none"
+   "statistical test",
+   "independent verification",
+   "key confirms"
   ],
-  "texts": [
-   {
-    "doc": "d133",
-    "label": "Muñoz de Córdoba, April 1521 (D.133 images 16-18, D.131 image 06)",
-    "transcription": "ciphertext.txt",
-    "decryption": "decryption.txt",
-    "reading": "reading.md",
-    "translation": "translation.md",
-    "language": "es",
-    "state": "decoded, not read",
-    "summary": "News sent to the Duke of Arcos during the Comunidades, spring 1521: the coming of the {Constable} held doubtful, people awaiting his reply, someone ({cardenal}, a conjecture) not to be let in, men ready to go to Torre Lobaton, {Figueroa} in {Palencia} (probable), couriers of the Duchess every day. Holes in most lines."
-   }
-  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "The older copy, made separately, was lined up with the new reading: 930 of 1,045 signs go to one letter for each sign name. The earlier key had failed its held-out test because several signs were run together."
+  },
+  "provenance": "contributed",
   "credits": [
    {
-    "who": "dudout",
+    "who": "coforfe",
     "role": "solution",
-    "note": "transcription, key from the D.131 gloss, decode and partial hand reading, run with AI agents; key not validated (PR #1687)",
-    "date": "2026-12-10",
-    "source": "https://github.com/dbourdeau/cyphersolver/pull/1687"
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5737",
+    "note": "Carlos Ortega (coforfe), with an AI agent: new transcription, full key, reading and translation."
    },
    {
     "who": "dudout",
-    "role": "transcription",
-    "note": "shape plates MC1-MC3 answered blind (controls passed); his answers found the barred circle ø = p, separate from the plain circle o = t",
-    "date": "2026-12-10"
+    "role": "solution",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1687",
+    "note": "Grouping of the three documents, use of the recipient's gloss, first transcription and partial key, the barred ring = p apart from the ring = t; 169 of 263 words read earlier."
    },
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "the recipient's interlinear gloss on OSUNA,C.1635,D.131 (image 06), the crib",
-    "date": "1521"
+    "note": "The recipient's gloss of 1521 on D.131."
    }
   ],
   "gaps": [
    {
-    "item": "validation of the key",
-    "blocker": "workable",
-    "detail": "the only held-out portion (about 190 signs) failed and is burned; the first 22 views of OSUNA,C.1635,D.165-193 hold no cipher of this hand; views 23-66 remain"
+    "item": "ten words with a doubtful or a wrong letter",
+    "blocker": "illegible",
+    "detail": "small signs crossed by long strokes"
    },
    {
-    "item": "value of q (t or g) and 6 6 in condestable; X signs of D.164",
+    "item": "date line of D.133 and signature of D.164",
     "blocker": "workable",
-    "detail": "no gloss or plain copy beyond D.131; more text of the same hand (views 23-66 of D.165-193, other Arcos bundles of 1520-21) could settle them"
-   },
-   {
-    "item": "independent transcription",
-    "blocker": "workable",
-    "detail": "one model transcription arbitrated by plates; small signs crossed by long strokes; the PARES images are online, so a second (human) transcription from them is still possible"
+    "detail": "a second look at the images"
    }
   ],
-  "notes": "Text state 'decoded, not read' under the profile rule: about 0.60 clean sentences are needed for 'read in part' and only 9 of 40 lines have no hole (lines used as a proxy for sentences); so no reading_review is given (the schema reserves it for read texts). The hand reading is in reading.md for whoever takes it further."
+  "texts": [
+   {
+    "doc": "d133",
+    "label": "D.133, Pedro Muñoz de Córdoba, April 1521",
+    "transcription": "transcription_ortega.txt",
+    "decryption": "decryption_ortega.txt",
+    "reading": "reading_ortega.md",
+    "translation": "translation_ortega.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 277,
+    "holes": 9,
+    "read_share": 0.9675,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5737 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Connected Spanish. No person has checked it."
+    },
+    "summary": "The Constable's coming is doubtful, the lords of the king's party quarrel, and a carter has said that troops stand ready to march on Torrelobatón."
+   },
+   {
+    "doc": "d164",
+    "label": "D.164, a letter from Burgos in another hand",
+    "transcription": "transcription_ortega.txt",
+    "decryption": "decryption_ortega.txt",
+    "reading": "reading_ortega.md",
+    "translation": "translation_ortega.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 22,
+    "holes": 1,
+    "read_share": 0.9545,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5737 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Two complete clauses. No person has checked it."
+    },
+    "summary": "The departure of the Duke and the Duchess; the Duchess is hurt and has complained much."
+   },
+   {
+    "doc": "d131",
+    "label": "D.131, one line with the recipient's gloss",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "summary": "One line, half of it explained between the lines by the recipient. It is the source of the key and is not counted. Files of Brice Dudout, December 2026.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5737 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "One clause; sense only together with the gloss of the recipient. One group is left open."
+    }
+   }
+  ],
+  "first_break": true
  }
 }

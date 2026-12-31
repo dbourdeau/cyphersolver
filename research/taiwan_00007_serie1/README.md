@@ -2,7 +2,7 @@
 
 國史館 / Academia Historica, Taipei, volume 002-090101-00007. This continues `research/taiwan_00007_1927/` (#5700). Seven of its eight items were copied again from scratch, with new captures that show the right edges and headings whole. Every renumbering rule written so far for telegrams of these years was then applied, without any adjustment.
 
-**In one line.** No table passes from one item to another, except between 007 and 008, where it looks shared but misses the bar (71 of 93 characters, 0.763). The seven private items all look like the public telegraph code with pages, tens and units renumbered, each with its own table. A rule learned on half of the item passed for 002 and 005 only. Item 013 is in the public code itself.
+**In one line.** No table passes from one item to another, except between 007 and 008, where it looks shared but misses the bar (71 of 93 characters, 0.763). The seven private items all look like the public telegraph code with pages, tens and units renumbered, each with its own table except 007 and 008, whose rule was later confirmed as that of 東密 on other telegrams (`research/taiwan_00002_wangjun`). A rule learned on half of the item passed for 002 and 005 only. Item 013 is in the public code itself.
 
 | item | catalogue: sender, date | code name in the address | rules written elsewhere | rule learned on its earlier half, new characters of the later half | conclusion |
 |---|---|---|---|---|---|

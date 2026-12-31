@@ -28,7 +28,7 @@ Simancas, Archivo General, Estado, legajo 1413. Nos. 172, 173, 235 and 239 are i
 | 237 | 23 December 1580 | [3666356](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3666356) | 370 | 188 | 185 (98.4%) | [no. 192](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3666050) |
 | 239 | 25 December 1580 | [3666370](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3666370) | 1,020 | 545 | 538 (98.7%) | none found |
 
-They are sixteen different letters. No. 173 and no. 172 are one letter, enciphered separately, and no. 187 is no. 185 enciphered again. Nos. 171 and 237 are duplicates of nos. 174 and 192, whose cipher the clerks crossed out or wrote over.
+They are sixteen different letters. No. 173 and no. 172 are one letter, enciphered separately, and no. 187 is no. 185 enciphered again. Nos. 171 and 237 are duplicates of nos. 174 and 192, whose cipher the clerks crossed out or wrote over. No. 237 is also the same letter as no. 177 of Estado 1414 (`../mendoza1581/`), which is dated 1581 there.
 
 Method: read with known key. The king's clerks had deciphered sixteen of them. For nos. 235 and 239 no decipherment was found.
 

@@ -62,7 +62,7 @@ Also planned, learning on one half of an item and measuring new characters of th
 - 20 of these 36 misses, 9 of 14 on 017 (first copy) and 3 of 7 on 014 are one digit away.
 - On 017, six new characters miss in both copies: 帛, 約, 中, 武, 並, 第. Nine places contradict each other between the two copies: 574? / 514? (之), 077? 達 / 蓬, 538? / 588? (俱), 52?? / 54?? (全), 513? 八 / 人, 5749 / 5149 (之), 817? 紅 / 江, 038? 賊 / 職, 57?? / 514? (之). 142 of 172 places are identical, hidden digits included.
 
-A further telegram named 新軍密, or a better image of these three, would be the real test. The rule is frozen here for that purpose.
+A further telegram named 新軍密, or a better image of these three, would be the real test. The rule is frozen here for that purpose. (Maintainers' note, 31 December 2026: the same rule was written separately from 00008-011 in `research/taiwan_zhu_peide` and from 00003-013 in `research/taiwan_li_zongren_3`. The rule of this folder gives 89 of 104 and 67 of 84 on those two sheets.)
 
 ## How it was copied
 

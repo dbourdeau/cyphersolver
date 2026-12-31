@@ -23,13 +23,13 @@ Not in the catalogue before issue #5199. Nuevo Mundo, an illustrated weekly of M
 - 9 December 1909, p. 38, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=a3757012-5726-4773-9b40-b3414a1096f3&page=38): 2 of 3 cipher words
 - 13 January 1910, p. 38, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=82b15ea0-fcfe-4d94-9bf3-e5ca63d46882&page=38): 1 of 1 cipher word
 - 31 March 1910, p. 32, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=8c5a70ee-5cd6-435e-8235-6c81b6370f1a&page=32): 5 of 6 cipher words
-- 5 May 1910, p. 34, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=5ab3da2b-65a4-4ad3-abf3-0a3ecd50b57a&page=34): 0 of 3 cipher words
+- 5 May 1910, p. 34, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=5ab3da2b-65a4-4ad3-abf3-0a3ecd50b57a&page=34): 1 of 3 cipher words
 - 28 July 1910, p. 38, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=445dd297-8039-4162-9d53-10f0316a4a3c&page=38): 1 of 1 cipher word
 - 5 January 1911, p. 34, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=bf2f1f7b-b547-4d8c-b6fc-abfc8208d22f&page=34): 4 of 5 cipher words
 - 19 January 1911, p. 34, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=5948cf92-894c-42cb-88a3-4a0cdeb49d14&page=34): 1 of 1 cipher word
 - 13 April 1911, p. 34, [page](https://hemerotecadigital.bne.es/hd/es/viewer?id=86a658ed-239b-4260-94ba-66f4dbb71e53&page=34): 1 of 1 cipher word
 
-55 of 62 cipher words come out exactly (88.7%). A word with a wrong or extra letter counts as not read. A text of fewer than 40 cipher words with at most two holes is read by the short-text floor. The contributor counted ten notices as complete and two (19 March 1908 and 9 December 1909) as read in part; the floor rule makes those two read. The notice of 5 May 1910 has three holes in three words, so it is not read: two words are one letter off and the third is not explained.
+56 of 62 cipher words come out exactly (90.3%). A word with a wrong or extra letter counts as not read. A text of fewer than 40 cipher words with at most two holes is read by the short-text floor. The contributor counted ten notices as complete and two (19 March 1908 and 9 December 1909) as read in part; the floor rule makes those two read. The notice of 5 May 1910 has one sure word in three (33%), under 60%, so it is decoded, not read: two words are one letter off. Its third word, `kukul`, is *mimín*, letter for letter by the key. No dictionary has it. Carlos Ortega (issue #5772, 31 December 2026) takes it as a pet name from *mimo* and *-ín*, like *mimosín*, *celosín* and *Nandín* in the same letters; that is an inference from the writer’s usage.
 
 Method: key recovered from ciphertext-only.
 
@@ -44,7 +44,7 @@ Vowels moved two places in a e i o u, consonants three places in an alphabet wit
 ## Why the key is right
 
 - Evidence comes from the clear sentences around the cipher words: *una señalita tan suplicada*, *un punto después del María de la firma*, *reclamo del semanario*.
-- One rule gives all 62 cipher words; 55 come out exactly.
+- One rule gives all 62 cipher words; 56 come out exactly.
 - Eleven notices sent on 30 December 2026 came in after the key was fixed. They give new words with the key unchanged: *iré*, *anónimo*, *central*, *rayitas*, *cinco*, *cuenta*, *Vejer*, *Aragón*. *Cinco* agrees with *veinticinco* of 23 January 1908.
 - By the contributor’s account the notices of 28 May and 30 July 1908 were set aside, and *punto*, *maría*, *firma*, *reclamo*, *semanario* came out with the key already fixed. We did not check that record.
 
@@ -80,7 +80,6 @@ The eleven notices added on that day were compared with the contributor's clippi
 - *liq[u]idación*, 31 March 1910 - blocker: illegible; the clipping has c where the key needs e; the notice was printed once
 - *felicitaci[ó]n*, 5 May 1910 - blocker: illegible; the page leaves out one letter; the notice was printed once
 - *señalit[a]s*, 5 May 1910 - blocker: illegible; the page has one letter too many; the notice was printed once
-- kukul, 5 May 1910 - blocker: too-short; the key gives mimin, a word we do not know; it stands once
 - *ci[n]co*, 5 January 1911 - blocker: illegible; the third letter of the cipher word is not clear in the clipping
 
 ## Escalation

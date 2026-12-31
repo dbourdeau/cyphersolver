@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Confederate cipher keys, 1863 and 1865</title>
+<meta name="description" content="Six Confederate telegrams in Vigen&egrave;re cipher from the National Archives, with two keys that are not in the lists known to us: WEMETBYCHANCE (Walker, Texas, 1865) and OURKENTUCKYHOME (Buckner, Tennessee, 1863).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">USG WXOB HVRAGCO HUZBTGQU<br>you send Forneys division<br>key: WEM ETBY CHANCEW EMETBYCH</div>
+  <p class="kicker">Texas and Tennessee &middot; Vigen&egrave;re cipher, two keywords &middot; August 1863 and March 1865</p>
+  <h1>Two Confederate keys: Walker in Texas, 1865, and Buckner in Tennessee, 1863</h1>
+  <p class="sub">A general in Houston plans the route of a division through flooded country, and another tells the garrison of Cumberland Gap to leave.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Keys recovered from the ciphertext &middot; 50 of 55 cipher words</span></p>
+<dl>
+  <dt>The telegrams</dt><dd>Four from Major General John G. Walker, Houston, 11 to 15 March 1865. Two from Major General Simon B. Buckner, Loudon, Tennessee, 30 August 1863. Most of each text is in clear.</dd>
+  <dt>Where</dt><dd>National Archives, RG 109, Chapter II, volume 137 (NAID 19085416) and volume 235 (NAID 24621771): the copybooks of telegrams sent.</dd>
+  <dt>The cipher</dt><dd>Vigen&egrave;re on the usual Confederate table. The key runs on through the cipher letters of each telegram.</dd>
+  <dt>How the keys were found</dt><dd>From the ciphertext. In Walker&rsquo;s first telegram a phrase repeats after 26 letters, twice the length of the key. Buckner&rsquo;s was found by lining up the word KENTUCKY, from the published key MYOLDKENTUCKYHOME, with his two telegrams.</dd>
+  <dt>Known before?</dt><dd>Buckner&rsquo;s two were printed in clear in the <i>Official Records</i>. No earlier reading of Walker&rsquo;s four was confirmed; an auction catalogue may quote the first of them (see section 03).</dd>
+  <dt>Still open</dt><dd>Five words of Walker&rsquo;s that the clerk wrote with one or two wrong letters. The sense is clear.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents (pull request <a href="https://github.com/dbourdeau/cyphersolver/pull/5340" rel="noopener">#5340</a>).</dd>
+</dl>
+</div>
+
+<h2 id="walker"><span class="num">01</span> Walker to Shreveport, March 1865</h2>
+<p>General Kirby Smith was moving Forney&rsquo;s division from Louisiana into Texas. Walker answers from Houston. Words in cipher are in bold; letters in brackets correct the clerk.</p>
+<blockquote><p>11 March, to Kirby Smith: Cypher dispatches received. On account of the swollen condition of the streams I recommend that <b>you send Forneys division via Milam Hemphil[l] and Jaspe[r] to Town Bluff</b>, to which point the <b>Angelina and Nec[h]es</b> are navigable for steamers. &hellip; If that route is decided upon, the troops could not reach Houston by the route proposed in six weeks.</p>
+<p>14 March, to Boggs: Will <b>Polignacs old brigade</b> come by <b>Hemphill and Jasper</b>?</p>
+<p>14 March, to Boggs: &hellip; If the two steamers now up the Sabine, with stores for Shreveport, return to Beaumont in time, I can <b>transpor[t] the whole of Forneys division by water</b>. If not the steamboats I have left will not be sufficient for more than <b>the heavy baggage, the sick, and perhaps the light batteries</b>.</p>
+<p>15 March, to Boggs: General Robertson reports <b>twenty [ei]ght hundred men</b> in camps, of which eight hundred and fifty are on duty at Dallas and Tyler.</p></blockquote>
+<table>
+<tr><th>Telegram</th><th>Cipher words exact</th></tr>
+<tr><td>No. 170, 11 March</td><td>19 of 22</td></tr>
+<tr><td>No. 174, 14 March</td><td>5 of 5</td></tr>
+<tr><td>No. 175, 14 March</td><td>16 of 17</td></tr>
+<tr><td>No. 177, 15 March</td><td>3 of 4</td></tr>
+</table>
+<p><b>The key</b> is WEMETBYCHANCE, thirteen letters. The contributor&rsquo;s notes take it from a parlour song, &ldquo;We Met by Chance&rdquo;. We did not find it in the lists of Confederate keys we know.</p>
+
+<h2 id="buckner"><span class="num">02</span> Buckner to Cumberland Gap, 30 August 1863</h2>
+<p>Union troops were marching on Knoxville. Buckner wrote twice on one day to Brigadier General John W. Frazer, who held the pass.</p>
+<blockquote><p>8 a.m.: <b>Hold the gap</b> according to my first instructions a week ago.</p>
+<p>11 p.m.: <b>Order was genuine</b>. I have sent your despatch to General Bragg and asked his further orders. If you receive nothing further from me by tomorrow afternoon carry out your order of <b>evacuation</b>. &hellip;</p></blockquote>
+<p>Frazer was told afterwards to stay, and the garrison was taken on 9 September. All seven cipher words come out.</p>
+<p><b>The key</b> is OURKENTUCKYHOME, fifteen letters. Satoshi Tomokiyo&rsquo;s survey of Confederate keys has MYOLDKENTUCKYHOME for Buckner in the same month; that key does not open these telegrams. On 22 August and 2 September Buckner asks in print for &ldquo;the new key&rdquo;, which may be this one. In June and July he had used <a href="johnston1863.html#seven">MANCHESTERBLUFF</a>.</p>
+
+<h2 id="check"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li>A second AI reader copied the signs without knowing the key. For Walker 253 of 266 letters came out at the first choice, and 260 after choosing between shapes that reader had noted as possible. For Buckner it was 34 and then 35 of 35.</li>
+<li>For Walker, 2,000 random keys, the wrong starting points and six known Confederate keys all score far worse.</li>
+<li><b>An auction lot not seen.</b> A search result describes a letter of Walker to Kirby Smith, 11 March 1865, sold by Heritage Auctions in 2022 (sale 6264, lot 60029), and seems to quote the text of no. 170 in clear. The page could not be opened. If it is right, that telegram was known before.</li>
+<li>In the review an AI agent ran the scripts again and read all six texts. It did not open the scans. No person has checked the letters.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>National Archives, RG 109, War Department Collection of Confederate Records, Chapter II: volume 137, frames 61 and 62 (<a href="https://catalog.archives.gov/id/19085416" rel="noopener">NAID 19085416</a>); volume 235, frame 155 (<a href="https://catalog.archives.gov/id/24621771" rel="noopener">NAID 24621771</a>).</li>
+<li><i>Official Records of the Union and Confederate Armies</i>, series I, vol. 30, part 4, pp. 568&ndash;572 (Buckner in clear); vol. 48, part 1, pp. 1419&ndash;1420 (Kirby Smith to Walker, 11 March 1865).</li>
+<li>S. Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/civilwar4.htm" rel="noopener">Confederate Ciphers during the Civil War: Various Vigen&egrave;re Keywords</a>.</li>
+</ul>
+<p class="muted">Transcriptions, keys, readings and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/walker1865">targets/walker1865</a> and <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/buckner1863kentucky">targets/buckner1863kentucky</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

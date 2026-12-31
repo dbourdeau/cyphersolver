@@ -205,8 +205,8 @@ Counted by `build.py`, cipher word by cipher word (`COUNTS.txt`). Only sure word
 | Wien 141 together | 268 | 233 | 27 | 3 | 5 | 0.869 | 0.970 |
 | Wien 163, 2 July 1726 (deciphered at the time) | 172 | 169 | 1 | 2 | 0 | 0.982 | 0.988 |
 
-- 6 December 1721: with this count the text passes the 95 percent bar, with no word to spare (31 words, one hole). 20 December 1721 and 7 February 1722: 12 words and one hole each, within the rule for texts under 40 words. We leave the state to you.
-- Lines of three letters of December 1721: two holes in 11 words, the most the rule for short texts allows.
+- 6 December 1721: with this count the text passes the 95 percent bar, with no word to spare (31 words, one hole). 20 December 1721 and 7 February 1722: 12 words and one hole each, within the rule for texts under 40 words. All three are "read".
+- Lines of three letters of December 1721: two holes in 11 words, the most the rule for short texts allows, so "read". The loose leaf (3 of 9) is "decoded, not read".
 - **13 July 1726 is below the 95 percent bar: 163 of 182, 0.895.** Our round before gave 168 of 176, with ten words of grade D counted as sure on the strength of the sheet of the time. Now the leaf on 105 right adds six sure words, the blind copy takes one away, and those ten words are counted as probable, because the sheet and the fair copy may be working papers of the legation. If both are taken as copies in clear of the same message, seven of the ten stand in them at their place (†): 170 of 182, 0.934. If the value they confirm is also used at the three other places (‡): 173 of 182, 0.950, with no word to spare. Which of the three counts is right is for you to say; the profile has the lowest.
 - The fair copy fills no other hole: the passages with {errichtet}, {wie}, {freind}, {I.K.M.}, 56? and 675 are left out of it.
 - 8 November 1721 is short of the bar by two words. The name spelled out twice there (*Blankhenh...*) is counted as supplied, because the end of the spelling is confused.

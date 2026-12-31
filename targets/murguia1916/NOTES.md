@@ -73,6 +73,8 @@ Readings, translations and transcriptions by Craig Vander Galien, made with AI t
 
 ## Independent verification (31 December 2026)
 
+(Maintainers' note: this section is the contributor's account. The file `blind_transcription.txt` was not submitted. In the review all 241 groups of fols. 30-31 were compared with the same PDF, not blind: all agree.)
+
 Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) against the UNM Digital Repository PDF for FAPECFT item 506 (`11,767,312` bytes, 83 pages, SHA-256 `8ef8e9c5fdde9293a59923a1d59c6064577c2de68e233118e7bfc29437a28d5f`, matching `source_pdf_sha256` in `telegrams/5767/control.json`), rendering fols. 30–31 (PDF pp. 30–31) at 300 DPI.
 
 - **Blind transcription freeze & collation:** Transcribed all 241 active 2-digit cipher groups and interspersed cleartext across fols. 30–31 before opening `telegrams/5767/transcription.txt`, `key.tsv`, or `reading.md` (`blind_transcription.txt` SHA-256 `66bc4f1783cfc57eba804003dcecf19639b53a89167c8408ec5ffaabb4468f41`). Comparison confirmed **240/241 exact matches (99.6%)**, with the single discrepancy at token #59 (run 2, `atropellos`, fol. 30 line 6), which the blind read had flagged as `84? [could be 34]`. Applying `OHQT` resolves it unambiguously to `34` (`o`, `atropellos`; `84` would give `y`, `atropyllos`). Both other signs corrected on 15 Dec 2026 (`39` and overstruck `05` on fol. 31 line 1) were read correctly on the blind pass. No change to transcription, key, or reading.

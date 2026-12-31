@@ -175,7 +175,7 @@
   },
   {
    "id": "wien141-6dec1721",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 141, image 042 right",
    "date": "6 Dec 1721",
    "year": 1721,
@@ -209,7 +209,7 @@
   },
   {
    "id": "wien141-dec1721-excerpts",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 037 right, 039 right, 041 left",
    "date": "Dec 1721 (13th, 17th, one day not clear)",
    "year": 1721,
@@ -243,7 +243,7 @@
   },
   {
    "id": "wien141-20dec1721",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 035 left and 036 right",
    "date": "20 Dec 1721",
    "year": 1721,
@@ -277,7 +277,7 @@
   },
   {
    "id": "wien141-dec1721-loose",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 035 right-036 left",
    "date": "undated, among drafts of Dec 1721",
    "year": 1721,
@@ -345,7 +345,7 @@
   },
   {
    "id": "wien141-7feb1722",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 028 right-029 right",
    "date": "7 Feb 1722",
    "year": 1722,
@@ -379,7 +379,7 @@
   },
   {
    "id": "wien141-oct1721-jan1722-lines",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 055 left, 056 left, 030 right",
    "date": "29 Oct 1721 and 28 Jan 1722",
    "year": 1721,
@@ -629,10 +629,10 @@
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.915,
+  "fraction_read": 0.913,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 1118/1221; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1683/1843 (Wien 158: 1118/1221, Wien 141 and 163: 565/622); probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "344 of 369 values from moermann1725b and torring1726; 25 new from the context, two of them (386, 825) since confirmed by words of the time in Wien 156 and 161.",
@@ -743,7 +743,7 @@
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien141-1nov1721",
+    "doc": "wien141-1nov1721", "reading_review": {"grade": "B", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 76 of 92 cipher words sure. Connected French, but 15 probable words, among them the subject of the letter (coadjutorie) and several names."},
     "label": "To Mallknecht, 1 November 1721",
     "transcription": "transcription/w141w163/wien141-1nov1721.txt",
     "decryption": "decryption/w141w163/wien141-1nov1721.txt",
@@ -759,7 +759,7 @@
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien141-8nov1721",
+    "doc": "wien141-8nov1721", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 69 of 74 cipher words sure. Connected French; five holes, two of them the name Blankenheim, spelled with a confused end."},
     "label": "To Mallknecht, 8 November 1721",
     "transcription": "transcription/w141w163/wien141-8nov1721.txt",
     "decryption": "decryption/w141w163/wien141-8nov1721.txt",
@@ -775,12 +775,12 @@
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien141-6dec1721",
+    "doc": "wien141-6dec1721", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 30 of 31 cipher words sure; connected French, one probable word (coadjutorie)."},
     "label": "To Mallknecht, 6 December 1721",
     "transcription": "transcription/w141w163/wien141-6dec1721.txt",
     "decryption": "decryption/w141w163/wien141-6dec1721.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/w141w163/wien141-6dec1721.md",
     "translation": "reading/w141w163/wien141-6dec1721_en.md",
     "summary": "Not to trust the court of Vienna with the {coadjutorship} before it is sure at Cologne; the marriage so much desired.",
@@ -791,34 +791,36 @@
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. One hole in 31 words: over 95 percent, with no word to spare. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien141-dec1721-excerpts",
+    "doc": "wien141-dec1721-excerpts", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 9 of 11 cipher words sure in three short extracts, each a sentence or part of one."},
     "label": "To Mallknecht, December 1721, lines of three letters",
     "transcription": "transcription/w141w163/wien141-dec1721-excerpts.txt",
     "decryption": "decryption/w141w163/wien141-dec1721-excerpts.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/w141w163/wien141-dec1721-excerpts.md",
     "translation": "reading/w141w163/wien141-dec1721-excerpts_en.md",
     "summary": "A few cipher words in three letters otherwise in clear.",
     "cipher_markup": "**",
     "cipher_words": 11,
     "holes": 2,
+    "floor_used": true,
     "read_share": 0.818,
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien141-20dec1721",
+    "doc": "wien141-20dec1721", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 11 of 12 cipher words sure; connected French, one probable word (coadjutorie)."},
     "label": "To Mallknecht, 20 December 1721",
     "transcription": "transcription/w141w163/wien141-20dec1721.txt",
     "decryption": "decryption/w141w163/wien141-20dec1721.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/w141w163/wien141-20dec1721.md",
     "translation": "reading/w141w163/wien141-20dec1721_en.md",
     "summary": "The Tsar arms on; the court of Vienna will not easily be brought into the affair of the {coadjutorship}.",
     "cipher_markup": "**",
     "cipher_words": 12,
     "holes": 1,
+    "floor_used": true,
     "read_share": 0.916,
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
@@ -828,7 +830,7 @@
     "transcription": "transcription/w141w163/wien141-dec1721-loose.txt",
     "decryption": "decryption/w141w163/wien141-dec1721-loose.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "decoded, not read",
     "reading": "reading/w141w163/wien141-dec1721-loose.md",
     "translation": "reading/w141w163/wien141-dec1721-loose_en.md",
     "summary": "The votes of the chapter of Cologne; the {Nuncio} helps under hand; 1002 not identified.",
@@ -839,7 +841,7 @@
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien141-jan1722",
+    "doc": "wien141-jan1722", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 21 of 24 cipher words sure; connected French, three holes."},
     "label": "To Mallknecht, January 1722",
     "transcription": "transcription/w141w163/wien141-jan1722.txt",
     "decryption": "decryption/w141w163/wien141-jan1722.txt",
@@ -855,28 +857,29 @@
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien141-7feb1722",
+    "doc": "wien141-7feb1722", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 11 of 12 cipher words sure; connected French, one probable word (coadjutorie)."},
     "label": "To Mallknecht, 7 February 1722",
     "transcription": "transcription/w141w163/wien141-7feb1722.txt",
     "decryption": "decryption/w141w163/wien141-7feb1722.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/w141w163/wien141-7feb1722.md",
     "translation": "reading/w141w163/wien141-7feb1722_en.md",
     "summary": "A letter that Blankenheim of Cologne wrote to his brother at Vienna on the {coadjutorship}: the Bishop of Münster is sure of the votes, the chapter wants its capitulation confirmed.",
     "cipher_markup": "**",
     "cipher_words": 12,
     "holes": 1,
+    "floor_used": true,
     "read_share": 0.916,
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien141-oct1721-jan1722-lines",
+    "doc": "wien141-oct1721-jan1722-lines", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 3 of 3 cipher words sure, three names inside clear French sentences."},
     "label": "To Mallknecht, lines of 29 October 1721 and 28 January 1722",
     "transcription": "transcription/w141w163/wien141-oct1721-jan1722-lines.txt",
     "decryption": "decryption/w141w163/wien141-oct1721-jan1722-lines.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/w141w163/wien141-oct1721-jan1722-lines.md",
     "translation": "reading/w141w163/wien141-oct1721-jan1722-lines_en.md",
     "summary": "The Emperor and the brief from Rome; a word of Prince Eugene; the affair of Cologne.",
@@ -887,7 +890,7 @@
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
-    "doc": "wien163-13jul1726",
+    "doc": "wien163-13jul1726", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 163 of 182 cipher words sure, 170 if the clear sheet and fair copy of the time are used at their place. Long connected chancery German with scattered holes."},
     "label": "To the Elector, 13 July 1726",
     "transcription": "transcription/w141w163/wien163-13jul1726.txt",
     "decryption": "decryption/w141w163/wien163-13jul1726.txt",
@@ -903,12 +906,12 @@
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer. Ten of the holes are words with a value of grade D that clear texts of the time in the same volume confirm, seven at their place, three elsewhere: with them 170 or 173 of 182. The lowest count is given because those papers may be minutes."
    },
    {
-    "doc": "wien163-2jul1726",
+    "doc": "wien163-2jul1726", "reading_review": {"grade": "A", "by": "PR review of #5759 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: 169 of 172 cipher words with the words written above the numbers at the time; a whole French letter."},
     "label": "Törring-Jettenbach, 2 July 1726, deciphered at the time",
     "transcription": "transcription/w141w163/wien163-2jul1726.txt",
     "decryption": "decryption/w141w163/wien163-2jul1726.txt",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "reading": "reading/w141w163/wien163-2jul1726.md",
     "translation": "reading/w141w163/wien163-2jul1726_en.md",
     "summary": "Points left undecided with the ministers of the Emperor; the accession called settled; the concert of the French ambassador; money for the Electors.",

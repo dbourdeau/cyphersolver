@@ -79,7 +79,7 @@
   <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Gemini: transcriptions, keys, readings and translations (pull requests <a href="https://github.com/dbourdeau/cyphersolver/pull/4694" rel="noopener">#4694</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/4710" rel="noopener">#4710</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/4665" rel="noopener">#4665</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/4673" rel="noopener">#4673</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/4702" rel="noopener">#4702</a>). The keys had come out here on 22 and 23 December 2026, in Daniel Bourdeau&rsquo;s screening of the archive; the middle of letter 2/50 was not read then and is read here first.</dd>
 </dl>
 </div>
-<p>The names of private people are given by initials on this page and in the files, and the birth villages in the two papers about one person are left out, because relatives may be living (31 December 2026). Public figures and cover names are kept. The masked words are counted as they were read. The keys and the cipher signs are published, so a determined reader could still work the names out.</p>
+<p>The names of private people are given by initials on this page and in the files, and their home villages are left out, with only the district or county given, because relatives may be living (31 December 2026). Public figures and cover names are kept. The masked words are counted as they were read. The keys and the cipher signs are published, so a determined reader could still work the names out.</p>
 <p>These papers are together because they come from the same movement, the same years and the same online archive. Their ciphers are not related: no key here opens another paper.</p>
 <table>
 <thead><tr><th>Paper</th><th>Date</th><th>Cipher words exact</th><th>Extent</th></tr></thead>
@@ -134,6 +134,7 @@
 <li><b>Sambir.</b> 28 words have a wrong, missing or extra letter, as the typist left them. The sign 9/2 occurs once and has no value. One item in the stores, <i>чертнрк</i>, is not a word. Finding the book behind the fractions would settle all of them.</li>
 <li><b>Halaida.</b> The torn and stained places need the paper itself.</li>
 <li><b>A sixth paper.</b> Name rolls from the Lemko region of 1946 (catalogue 13068) are only partly deciphered: 414 of 662 signs. They are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lemko_rolls_1946">targets/lemko_rolls_1946</a>.</li>
+<li><b>A roll of 1951, already deciphered at the time.</b> Soviet security took lists of young recruits of the OUN from a bunker near Novyi Yarychiv on 7 September 1951, with the poetry booklet that was the key, and translated this one five days later. The booklet is lost to us. Andrew Beling, with AI agents, copied the cipher of the seven entries and rebuilt most of the table: 156 of 197 words, in part (pull request <a href="https://github.com/dbourdeau/cyphersolver/pull/5789" rel="noopener">#5789</a>). Letters are fractions, as in the report from Sambir, and 748 is added to every number. The names and the home villages are left out of our files, because some of the seven may be living. <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/koniukhy1951">targets/koniukhy1951</a>; scans in the <a href="https://avr.org.ua/viewDoc/22227" rel="noopener">archive</a>.</li>
 </ul>
 
 <!-- texts:start -->
@@ -202,7 +203,7 @@ L250_L07	21 28 42 48 13 42 31 53 50 41 28 81 24
 L250_L08	29 12 52 62 73 51 54 55 12 15 16 12 10</pre></details>
 <details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kuk_fedun_1950/decryption.txt">decryption.txt</a></p><pre translate="no"># Unedited mechanical decryption of Catalogue #13066
 # &#x27;.&#x27; denotes a null group outside the valid range (outside 19..58 for avr-3284; outside 19..50 for letter 2/50).
-# &#x27;*&#x27; denotes a letter of a private person&#x27;s name, masked on 31 December 2026 (every one was exact).
+# &#x27;*&#x27; denotes a letter of a private person&#x27;s name or home village, masked on 31 December 2026 (every one was exact).
 
 === DOC avr-3284-cat13066 (non-wrapping 19..58, 600 valid / 116 nulls) ===
 f44_L01	...від.нов..итив	відновитив
@@ -242,15 +243,15 @@ f45_L07	са.мідат.и.актуа	самідатиактуа
 f45_L08	льнівлистопадіпе	льнівлистопадіпе
 f45_L09	ршаквіт.н.іітрав	ршаквітніітрав
 f45_L10	ніночфннрввв****	ніночфннрввв****
-f45_L11	****.*.*с.еловер	******селовер
-f45_L12	хнягорішнявойни.	хнягорішнявойни
+f45_L11	****.*.*с.ело***	******село***
+f45_L12	**********войни.	**********войни
 f45_L13	л.і.врн.ввв*****	ліврнввв*****
 f45_L14	***.***.*****сел	***********сел
-f45_L15	онегівцітогожр..	онегівцітогожр
+f45_L15	о*******тогожр..	о*******тогожр
 f45_L16	.нув.ввб.айракао	нувввбайракао
 f45_L17	крпровдро.г.обво	крпровдрогобво
 f45_L18	ст..ч.а.сввв	стчасввв
-STREAM	відновитиввльвіввулядвигивідтинокпершихдвохкамяницьзправогобокуякщойтивідгородецькдогжривчасннюіффннжовтнявгодннушуьнндоннушучннвзнакимойоиохлопцяввлівійруцітечказвистаючимкінцемгазетивправаруказаложеназабортмаринаркичиплащавручнийгодинникнаставленийточнонаннуфннгодввашзапитуєкотрагодвмійдивитьсянагодинниківідповідннуфннвашвідповідцегодвчорашньогоднявмійннхннвашннххннспосібзапаковуванняякминулрокувінструктажщодонормальноїповедінкивтісамідатиактуальнівлистопадіпершаквітніітравніночфннрввв**********селоверхнягорішнявойниліврнввв****************селонегівцітогожрнувввбайракаокрпровдрогобвостчасввв
+STREAM	відновитиввльвіввулядвигивідтинокпершихдвохкамяницьзправогобокуякщойтивідгородецькдогжривчасннюіффннжовтнявгодннушуьнндоннушучннвзнакимойоиохлопцяввлівійруцітечказвистаючимкінцемгазетивправаруказаложеназабортмаринаркичиплащавручнийгодинникнаставленийточнонаннуфннгодввашзапитуєкотрагодвмійдивитьсянагодинниківідповідннуфннвашвідповідцегодвчорашньогоднявмійннхннвашннххннспосібзапаковуванняякминулрокувінструктажщодонормальноїповедінкивтісамідатиактуальнівлистопадіпершаквітніітравніночфннрввв**********село*************войниліврнввв****************село*******тогожрнувввбайракаокрпровдрогобвостчасввв
 
 === DOC avr-3304-cat13066 (mod-32 wrapping 19..50, 73 valid / 40 nulls) ===
 L250_L01	..з.гром.енком.	згроменком
@@ -268,7 +269,7 @@ Conventions:
 - Single `в` in the mechanical stream marks a sentence/clause stop (`.`); `ввв` marks a section or item divider (`///`).
 - `нн ... нн` brackets numerals encoded by the last ten letters of the 32-letter Ukrainian alphabet (`у=1, ф=2, х=3, ц=4, ч=5, ш=6, щ=7, ю=8, я=9, ь=0`).
 - Square brackets `[...]` mark the three single-letter emendations of genuine original-document typist slips (all verified directly on the zoomed scans of `avr.org.ua` record 3284). Zero unread holes remain in either document.
-- `⟨n⟩` in the letter-aligned reading stands for a masked word of n letters: the name of a private person, read exactly and given above by initials (31 December 2026; see NOTES.md).
+- `⟨n⟩` in the letter-aligned reading stands for a masked word of n letters: the name of a private person, given above by initials, or of a home village, left out above; all were read exactly (31 December 2026; see NOTES.md).
 
 ## Document 1: Lviv Meeting Instructions and Personnel Notes (`avr-3284-cat13066`, HDA SBU f. 13, spr. 376, vol. 87, ff. 44–45)
 
@@ -276,14 +277,14 @@ Conventions:
 
 Відновити. Львів, вул. Ядвиги, відтинок перших двох кам&#x27;яниць з правого боку, якщо йти від Городецьк[ої] до г[о]ри. Час: 8 і 22 жовтня в год. 16.10 до 16.15. Знаки мой[ог]о хлопця: в лівій руці течка з вистаючим кінцем газети, права рука заложена за борт маринарки чи плаща, ручний годинник наставлений точно на 12 год. Ваш запитує: «Котра год.?» Мій дивиться на годинник і відповід[ає]: «12». Ваш відповід[ає]: «Це год. вчорашнього дня». Мій: «3». Ваш: «33». Спосіб запаковування — як минул[ого] року. Інструктаж щодо нормальної поведінки. Ті самі дати актуальні в листопаді, перша — [в] квітні і травні 52 р.
 
-/// Д. М., село Верхня Горішня, Войнилів[ський] р-н.
-/// Ч. Д., село Негівці того ж р-ну.
+/// Д. М., село (назву закрито), Войнилів[ський] р-н.
+/// Ч. Д., село (назву закрито) того ж р-ну.
 /// Байрака, окр. пров. Дрогоб[иччини] в ост. час. ///
 
 ### Letter-aligned cipher reading (for `replay.py`, preserving `в`/`ввв` stops and `нн...нн` numeral letters)
 
 &lt;!-- replay:avr-3284-cat13066 --&gt;
-відновити в в львів вул ядвиги відтинок перших двох камяниць з правого боку якщо йти від городецьк до г[о]ри в час нн ю і фф нн жовтня в год нн ушуь нн до нн ушуч нн в знаки мойо[г]о хлопця в в лівій руці течка з вистаючим кінцем газети в права рука заложена за борт маринарки чи плаща в ручний годинник наставлений точно на нн уф нн год в ваш запитує котра год в мій дивиться на годинник і відповід нн уф нн ваш відповід це год вчорашнього дня в мій нн х нн ваш нн хх нн спосіб запаковування як минул року в інструктаж щодо нормальної поведінки в ті самі дати актуальні в листопаді перша квітні і травні н[н] чф нн р ввв ⟨4⟩ ⟨6⟩ село верхня горішня войнилів р н ввв ⟨10⟩ ⟨6⟩ село негівці того ж р ну ввв байрака окр пров дрогоб в ост час ввв
+відновити в в львів вул ядвиги відтинок перших двох камяниць з правого боку якщо йти від городецьк до г[о]ри в час нн ю і фф нн жовтня в год нн ушуь нн до нн ушуч нн в знаки мойо[г]о хлопця в в лівій руці течка з вистаючим кінцем газети в права рука заложена за борт маринарки чи плаща в ручний годинник наставлений точно на нн уф нн год в ваш запитує котра год в мій дивиться на годинник і відповід нн уф нн ваш відповід це год вчорашнього дня в мій нн х нн ваш нн хх нн спосіб запаковування як минул року в інструктаж щодо нормальної поведінки в ті самі дати актуальні в листопаді перша квітні і травні н[н] чф нн р ввв ⟨4⟩ ⟨6⟩ село ⟨6⟩ ⟨7⟩ войнилів р н ввв ⟨10⟩ ⟨6⟩ село ⟨7⟩ того ж р ну ввв байрака окр пров дрогоб в ост час ввв
 &lt;!-- /replay:avr-3284-cat13066 --&gt;
 
 ## Document 2: Vasyl Kuk (&quot;Lemish&quot;) to Petro Fedun (&quot;Sever&quot;), Letter 2219 / 2/50 (`avr-3304-cat13066`, records 3304, 3305, 3313)
@@ -307,8 +308,8 @@ In the MGB Russian translation of letter 2219 / 2/50 (seized 3 October 1950), fi
 
 Renew [contact]. Lviv, Yadviha Street, the stretch of the first two tenement houses on the right side when walking uphill from Horodetska [Street]. Time: 8 and 22 October, from 16:10 to 16:15. Recognition signs of my courier (&quot;boy&quot;): in his left hand a briefcase with the end of a newspaper sticking out; right hand tucked into the lapel of his jacket or coat; wristwatch set accurately to 12 o&#x27;clock. Yours asks: &quot;What time is it?&quot; Mine looks at his watch and answers: &quot;12.&quot; Yours replies: &quot;That is yesterday&#x27;s time.&quot; Mine: &quot;3.&quot; Yours: &quot;33.&quot; Method of packing as last year. Briefing on normal conduct. The same dates apply in November; the first [i.e., the 8th] in April and May [19]52.
 
-/// M. D., village of Verkhnia Horishnia, Voinyliv district.
-/// D. Ch., village of Nehivtsi, same district.
+/// M. D., a village (name masked) of Voinyliv district.
+/// D. Ch., another village (name masked) of the same district.
 /// Bairaka, district leader of Drohobych [region] in recent times. ///
 
 ## Document 2: Vasyl Kuk (&quot;Lemish&quot;) to Petro Fedun (&quot;Sever&quot;), Letter 2219 / 2/50 (`avr-3304-cat13066`, records 3304, 3305, 3313)
@@ -383,7 +384,7 @@ L250_L07	21 28 42 48 13 42 31 53 50 41 28 81 24
 L250_L08	29 12 52 62 73 51 54 55 12 15 16 12 10</pre></details>
 <details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kuk_fedun_1950/decryption.txt">decryption.txt</a></p><pre translate="no"># Unedited mechanical decryption of Catalogue #13066
 # &#x27;.&#x27; denotes a null group outside the valid range (outside 19..58 for avr-3284; outside 19..50 for letter 2/50).
-# &#x27;*&#x27; denotes a letter of a private person&#x27;s name, masked on 31 December 2026 (every one was exact).
+# &#x27;*&#x27; denotes a letter of a private person&#x27;s name or home village, masked on 31 December 2026 (every one was exact).
 
 === DOC avr-3284-cat13066 (non-wrapping 19..58, 600 valid / 116 nulls) ===
 f44_L01	...від.нов..итив	відновитив
@@ -423,15 +424,15 @@ f45_L07	са.мідат.и.актуа	самідатиактуа
 f45_L08	льнівлистопадіпе	льнівлистопадіпе
 f45_L09	ршаквіт.н.іітрав	ршаквітніітрав
 f45_L10	ніночфннрввв****	ніночфннрввв****
-f45_L11	****.*.*с.еловер	******селовер
-f45_L12	хнягорішнявойни.	хнягорішнявойни
+f45_L11	****.*.*с.ело***	******село***
+f45_L12	**********войни.	**********войни
 f45_L13	л.і.врн.ввв*****	ліврнввв*****
 f45_L14	***.***.*****сел	***********сел
-f45_L15	онегівцітогожр..	онегівцітогожр
+f45_L15	о*******тогожр..	о*******тогожр
 f45_L16	.нув.ввб.айракао	нувввбайракао
 f45_L17	крпровдро.г.обво	крпровдрогобво
 f45_L18	ст..ч.а.сввв	стчасввв
-STREAM	відновитиввльвіввулядвигивідтинокпершихдвохкамяницьзправогобокуякщойтивідгородецькдогжривчасннюіффннжовтнявгодннушуьнндоннушучннвзнакимойоиохлопцяввлівійруцітечказвистаючимкінцемгазетивправаруказаложеназабортмаринаркичиплащавручнийгодинникнаставленийточнонаннуфннгодввашзапитуєкотрагодвмійдивитьсянагодинниківідповідннуфннвашвідповідцегодвчорашньогоднявмійннхннвашннххннспосібзапаковуванняякминулрокувінструктажщодонормальноїповедінкивтісамідатиактуальнівлистопадіпершаквітніітравніночфннрввв**********селоверхнягорішнявойниліврнввв****************селонегівцітогожрнувввбайракаокрпровдрогобвостчасввв
+STREAM	відновитиввльвіввулядвигивідтинокпершихдвохкамяницьзправогобокуякщойтивідгородецькдогжривчасннюіффннжовтнявгодннушуьнндоннушучннвзнакимойоиохлопцяввлівійруцітечказвистаючимкінцемгазетивправаруказаложеназабортмаринаркичиплащавручнийгодинникнаставленийточнонаннуфннгодввашзапитуєкотрагодвмійдивитьсянагодинниківідповідннуфннвашвідповідцегодвчорашньогоднявмійннхннвашннххннспосібзапаковуванняякминулрокувінструктажщодонормальноїповедінкивтісамідатиактуальнівлистопадіпершаквітніітравніночфннрввв**********село*************войниліврнввв****************село*******тогожрнувввбайракаокрпровдрогобвостчасввв
 
 === DOC avr-3304-cat13066 (mod-32 wrapping 19..50, 73 valid / 40 nulls) ===
 L250_L01	..з.гром.енком.	згроменком
@@ -449,7 +450,7 @@ Conventions:
 - Single `в` in the mechanical stream marks a sentence/clause stop (`.`); `ввв` marks a section or item divider (`///`).
 - `нн ... нн` brackets numerals encoded by the last ten letters of the 32-letter Ukrainian alphabet (`у=1, ф=2, х=3, ц=4, ч=5, ш=6, щ=7, ю=8, я=9, ь=0`).
 - Square brackets `[...]` mark the three single-letter emendations of genuine original-document typist slips (all verified directly on the zoomed scans of `avr.org.ua` record 3284). Zero unread holes remain in either document.
-- `⟨n⟩` in the letter-aligned reading stands for a masked word of n letters: the name of a private person, read exactly and given above by initials (31 December 2026; see NOTES.md).
+- `⟨n⟩` in the letter-aligned reading stands for a masked word of n letters: the name of a private person, given above by initials, or of a home village, left out above; all were read exactly (31 December 2026; see NOTES.md).
 
 ## Document 1: Lviv Meeting Instructions and Personnel Notes (`avr-3284-cat13066`, HDA SBU f. 13, spr. 376, vol. 87, ff. 44–45)
 
@@ -457,14 +458,14 @@ Conventions:
 
 Відновити. Львів, вул. Ядвиги, відтинок перших двох кам&#x27;яниць з правого боку, якщо йти від Городецьк[ої] до г[о]ри. Час: 8 і 22 жовтня в год. 16.10 до 16.15. Знаки мой[ог]о хлопця: в лівій руці течка з вистаючим кінцем газети, права рука заложена за борт маринарки чи плаща, ручний годинник наставлений точно на 12 год. Ваш запитує: «Котра год.?» Мій дивиться на годинник і відповід[ає]: «12». Ваш відповід[ає]: «Це год. вчорашнього дня». Мій: «3». Ваш: «33». Спосіб запаковування — як минул[ого] року. Інструктаж щодо нормальної поведінки. Ті самі дати актуальні в листопаді, перша — [в] квітні і травні 52 р.
 
-/// Д. М., село Верхня Горішня, Войнилів[ський] р-н.
-/// Ч. Д., село Негівці того ж р-ну.
+/// Д. М., село (назву закрито), Войнилів[ський] р-н.
+/// Ч. Д., село (назву закрито) того ж р-ну.
 /// Байрака, окр. пров. Дрогоб[иччини] в ост. час. ///
 
 ### Letter-aligned cipher reading (for `replay.py`, preserving `в`/`ввв` stops and `нн...нн` numeral letters)
 
 &lt;!-- replay:avr-3284-cat13066 --&gt;
-відновити в в львів вул ядвиги відтинок перших двох камяниць з правого боку якщо йти від городецьк до г[о]ри в час нн ю і фф нн жовтня в год нн ушуь нн до нн ушуч нн в знаки мойо[г]о хлопця в в лівій руці течка з вистаючим кінцем газети в права рука заложена за борт маринарки чи плаща в ручний годинник наставлений точно на нн уф нн год в ваш запитує котра год в мій дивиться на годинник і відповід нн уф нн ваш відповід це год вчорашнього дня в мій нн х нн ваш нн хх нн спосіб запаковування як минул року в інструктаж щодо нормальної поведінки в ті самі дати актуальні в листопаді перша квітні і травні н[н] чф нн р ввв ⟨4⟩ ⟨6⟩ село верхня горішня войнилів р н ввв ⟨10⟩ ⟨6⟩ село негівці того ж р ну ввв байрака окр пров дрогоб в ост час ввв
+відновити в в львів вул ядвиги відтинок перших двох камяниць з правого боку якщо йти від городецьк до г[о]ри в час нн ю і фф нн жовтня в год нн ушуь нн до нн ушуч нн в знаки мойо[г]о хлопця в в лівій руці течка з вистаючим кінцем газети в права рука заложена за борт маринарки чи плаща в ручний годинник наставлений точно на нн уф нн год в ваш запитує котра год в мій дивиться на годинник і відповід нн уф нн ваш відповід це год вчорашнього дня в мій нн х нн ваш нн хх нн спосіб запаковування як минул року в інструктаж щодо нормальної поведінки в ті самі дати актуальні в листопаді перша квітні і травні н[н] чф нн р ввв ⟨4⟩ ⟨6⟩ село ⟨6⟩ ⟨7⟩ войнилів р н ввв ⟨10⟩ ⟨6⟩ село ⟨7⟩ того ж р ну ввв байрака окр пров дрогоб в ост час ввв
 &lt;!-- /replay:avr-3284-cat13066 --&gt;
 
 ## Document 2: Vasyl Kuk (&quot;Lemish&quot;) to Petro Fedun (&quot;Sever&quot;), Letter 2219 / 2/50 (`avr-3304-cat13066`, records 3304, 3305, 3313)
@@ -488,8 +489,8 @@ In the MGB Russian translation of letter 2219 / 2/50 (seized 3 October 1950), fi
 
 Renew [contact]. Lviv, Yadviha Street, the stretch of the first two tenement houses on the right side when walking uphill from Horodetska [Street]. Time: 8 and 22 October, from 16:10 to 16:15. Recognition signs of my courier (&quot;boy&quot;): in his left hand a briefcase with the end of a newspaper sticking out; right hand tucked into the lapel of his jacket or coat; wristwatch set accurately to 12 o&#x27;clock. Yours asks: &quot;What time is it?&quot; Mine looks at his watch and answers: &quot;12.&quot; Yours replies: &quot;That is yesterday&#x27;s time.&quot; Mine: &quot;3.&quot; Yours: &quot;33.&quot; Method of packing as last year. Briefing on normal conduct. The same dates apply in November; the first [i.e., the 8th] in April and May [19]52.
 
-/// M. D., village of Verkhnia Horishnia, Voinyliv district.
-/// D. Ch., village of Nehivtsi, same district.
+/// M. D., a village (name masked) of Voinyliv district.
+/// D. Ch., another village (name masked) of the same district.
 /// Bairaka, district leader of Drohobych [region] in recent times. ///
 
 ## Document 2: Vasyl Kuk (&quot;Lemish&quot;) to Petro Fedun (&quot;Sever&quot;), Letter 2219 / 2/50 (`avr-3304-cat13066`, records 3304, 3305, 3313)

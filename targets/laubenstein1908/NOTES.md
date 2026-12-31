@@ -50,6 +50,8 @@ Transcription, key and reading: OrjanLax345, MIT License (`LICENSE`; issue #3296
 
 ## Independent verification (31 December 2026)
 
+(Maintainers' note: this section is the contributor's account. His own copy was not submitted. The address side also has a street line, "702. Derby St.", which the list below leaves out.)
+
 Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) from the unresized HCPortal master JPEGs before opening any repository transcription, key, reading, or notes files:
 
 - Scans inspected: `pc_hcp_180_pic.JPG` (1785 × 1175 RGB, 902,720 bytes; `https://api.hcportal.eu/media/4557/pc_hcp_180_pic.JPG`) and `pc_hcp_180_adr.JPG` (1785 × 1175 RGB, 956,965 bytes; `https://api.hcportal.eu/media/4558/pc_hcp_180_adr.JPG`), rotated 90° CCW for the cipher text and zoomed 4×–6× on subtle or overlapped glyphs.

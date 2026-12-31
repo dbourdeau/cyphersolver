@@ -78,7 +78,7 @@
   <dt>How it was deciphered</dt><dd>From the closing formula, <i>previa orden expresa de este Ministerio</i>.</dd>
   <dt>What it says</dt><dd>Do not give the federal courts the records of the trial of Segundo Flores Trevi&ntilde;o and associates without an order from this Ministry.</dd>
   <dt>Still open</dt><dd>Nothing in the text. One word has a number too many on the form.</dd>
-  <dt>Credit</dt><dd>Tarruck Wheeler, with Claude Opus 5.6: key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/3564" rel="noopener">issue #3564</a>, CC BY 4.0). Feng-Yi (Hamilton) Wang: first transcription (<a href="https://github.com/dbourdeau/cyphersolver/pull/2588" rel="noopener">PR #2588</a>). Brice Dudout, with Claude: second copy, and the test on two telegrams of 1910 (<a href="https://github.com/dbourdeau/cyphersolver/pull/5666" rel="noopener">PR #5666</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5667" rel="noopener">PR #5667</a>).</dd>
+  <dt>Credit</dt><dd>Tarruck Wheeler, with Claude Opus 5.6: key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/issues/3564" rel="noopener">issue #3564</a>, CC BY 4.0). Feng-Yi (Hamilton) Wang: first transcription (<a href="https://github.com/dbourdeau/cyphersolver/pull/2588" rel="noopener">PR #2588</a>). Brice Dudout, with Claude: second copy, and the tests on telegrams of 1910 (PRs <a href="https://github.com/dbourdeau/cyphersolver/pull/5656" rel="noopener">#5656</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5666" rel="noopener">#5666</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5667" rel="noopener">#5667</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/5681" rel="noopener">#5681</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/5689" rel="noopener">#5689</a>).</dd>
 </dl>
 </div>
 
@@ -105,12 +105,20 @@
 </ul>
 
 <h2 id="later"><span class="num">04</span> The key in 1910</h2>
-<p>Fourteen years later President Porfirio D&iacute;az used the same key with General Lauro Villar at Nuevo Laredo. Brice Dudout tried it on two telegrams from the weeks before the Revolution, in the Archivo Porfirio D&iacute;az of the Universidad de las Am&eacute;ricas Puebla (UDLAP). Their texts were already known: UDLAP prints them, and pencil letters of the time stand under the numbers. So this tests the key and gives no new reading.</p>
+<p>Fourteen years later President Porfirio D&iacute;az used the same key with General Lauro Villar at Nuevo Laredo and Matamoros. Brice Dudout first tried it on two telegrams from the weeks before the Revolution, in the Archivo Porfirio D&iacute;az of the Universidad de las Am&eacute;ricas Puebla (UDLAP). Their texts were already known: UDLAP prints them, and pencil letters of the time stand under the numbers. So this tests the key and gives no new reading.</p>
 <ul>
 <li><a href="https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=3796&amp;period=1910-10" rel="noopener">4 October 1910</a>: 46 of the 47 numbers with a value in the key agree with the text. The best of 200 shuffled keys reaches 0.32.</li>
 <li><a href="https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=4516&amp;period=1910-11" rel="noopener">18 November 1910</a>: 64 of 64 agree; the best shuffled key reaches 0.41. D&iacute;az writes of the watch over Ciudad Guerrero, a place that the revolutionaries are expected to attack.</li>
 </ul>
 <p>The key of 1896 has gaps, so alone it gives only 5 of 12 and 5 of 15 cipher words. The known texts add twelve numbers: 2 c, 5 b, 19 g, 25 f, 27 and 28 m, 32 and 33 u, 48 n, 49 and 50 q, 57 r. The f is weak: it stands once, and the pencil letter under it is unclear. The telegram of 1896 uses none of these.</p>
+
+<h3 id="villar">A third telegram: a journey put off, 27 July 1910</h3>
+<p>This one has no pencil letters. With the numbers added from another telegram that has them, the key gives 54 of its 59 numbers. That makes 8 of the 12 cipher words complete. The clear minute of the same telegram (<a href="https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=2649&amp;period=1910-07" rel="noopener">folio 2649</a>) has all twelve. Andrew Beling had already identified it as the draft of this telegram to General Trevi&ntilde;o (<a href="https://github.com/dbourdeau/cyphersolver/pull/5221" rel="noopener">PR #5221</a>).</p>
+<blockquote lang="es" translate="no"><p><a href="https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=2672&amp;period=1910-07" rel="noopener">Folio 2672</a>: Recibi la carta de Ud. de este mes. Como <b>favor especial</b> agradeceré á Ud se sirva <b>suspender por ahora su pro[y]ectado [v]ia[g]e [h]asta que [y]o le</b> avise.</p></blockquote>
+<blockquote><p>I have received your letter of this month. As a <b>special favour</b>, I shall be grateful if you will kindly <b>suspend for now your pro[j]ected [j]ourney [u]ntil [I]</b> let you know.</p></blockquote>
+<p>The test fixed beforehand for this telegram failed, and that result stands. It scored the last two lines with the numbers of the other telegram only, and the gaps there cut every longer word. What supports the table is that its 25 numbers shared with the key of 1896 all have the same letter. In the review an AI agent compared all 59 numbers with the scan and found no difference.</p>
+<h3>Not everybody had this key</h3>
+<p>Brice Dudout also tried it on three short telegrams of the same summer to other men: Governor Mu&ntilde;oz Ar&iacute;stegui of Yucat&aacute;n, Colonel Kosterlitzky in Sonora and General Bandala at San Juan Bautista. On the first none of 15 numbers agrees, so it is in another key. The other two are too short to tell. Their texts too are printed by UDLAP (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/berriozabal1896/dudout/udlap-short1910">notes</a>).</p>
 
 <h2 id="open"><span class="num">05</span> What is open</h2>
 <ul>
@@ -172,7 +180,7 @@ Berriozábal</pre></details>
 <ul>
 <li>CEHM-Carso, Fondo DLI (papers of General Bernardo Reyes), DLI.25.4925.1. The archive&rsquo;s images are linked, not shown.</li>
 <li>The printed key form: <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/24/4648/2/DLI.24.4648.2.0001.jpg" rel="noopener">DLI.24.4648.2</a>, key No. 11.</li>
-<li>UDLAP, Archivo Porfirio D&iacute;az, Telegramas 1910, folios 3796 and 4516 (linked above).</li>
+<li>UDLAP, Archivo Porfirio D&iacute;az, Telegramas 1910, folios 2649, 2672, 3796 and 4516 (linked above).</li>
 <li>Other telegrams from the same papers: <a href="escontria1902.html">Escontr&iacute;a 1902</a>, <a href="huerta1901.html">Reyes to Huerta 1901</a>, <a href="cardenas1903.html">Reyes to C&aacute;rdenas 1903</a>, each in its own key.</li>
 </ul>
 <p class="muted">Transcription, key, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/berriozabal1896">targets/berriozabal1896</a>.</p>

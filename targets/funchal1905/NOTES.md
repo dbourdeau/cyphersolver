@@ -81,17 +81,16 @@ First transcription by Google Gemini; every page compared with the scan by Claud
   readings of the undecoded groups from the printed book.
 - Book entries are given in their first form (Exonerar for Exoneração); the clerks' words keep their own form.
 
-## Holes (16 of 317 groups)
+## Holes (14 of 317 groups)
 - m0011 `21441` Secretaria da marinha: the twin telegram has 21448 Secretario; a slip.
 - m0016 `21485` Seguimento: the sense (the factory "do Ribeiro Secco") wants 21435 Secco; a slip.
-- m0019 `07161 22331 13260` Chamejante, ta, Forneci: "a ... não é extranha a este negocio": a name or body, perhaps in syllables
+- m0019 `07164 22331 13260` chan (first read 07161, Chamejante), ta, Forneci: "a ... não é extranha a este negocio": a name or body, perhaps in syllables
   or with misread figures.
 - m0024 `09230` dão (syllable): part of the candidate's name, José ... Mauricio Henriques.
 - m0026 `11574 22727` ep, to (syllables): after "seus adeptos"; no word.
 - m0029 `16737 07631` Marselhez, çol: both figures doubtful on the scan.
 - m0039 `16416 33927` Baccarat, to: after "Caetano Barbeito"; a second surname in syllables or misread figures.
-- m0040 `28138` Mente: the first word of the page ("... convinha").
-- m0042 `31817 20389` rei (syllable), D (letter); `25773` Tem importancia: "Pereira fallou ... que ficou dar resposta ... de
+- m0042 `31817 20389` rei (syllable), D (letter): "Pereira fallou ... que ficou dar resposta depois de
   amanhã": perhaps El-Rei D. ...; not settled.
 
 ## Remaining gaps

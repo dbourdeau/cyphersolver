@@ -46,6 +46,8 @@ Training-only diagnostics on Groups `G01-G21` (`N = 105`, `V = 19`, `IC = 0.0699
 
 ## Independent verification (31 December 2026)
 
+(Maintainers' note: this section is the contributor's account. The file `blind_transcription.txt` was not submitted. In the review the 28 groups of fol. 241 were compared with the same PDF, not blind: all agree.)
+
 Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) against the UNM Digital Repository PDF for FAPECFT item 6699 (`7,575,123` bytes, 48 pages, SHA-256 `be630d5c87a769e443de00d2443530e787905bdaf82ba2e87154646598ee04b1`), rendering fols. 241–243 (PDF pp. 43–45) at 300 DPI.
 
 - **Blind transcription freeze & collation:** Transcribed all 28 active cipher groups on fol. 241 (checked against carbon siblings fols. 242–243) before opening `transcription.txt`, `key.tsv`, or `reading.md` (`blind_transcription.txt` SHA-256 `deb2d088cb9c83c216c49326248d1145aa7831121282fe9c1511015d98d9163c`). Comparison confirmed **28/28 groups and 139/139 cipher letters (100.0%)** verbatim against `transcription.txt` and `cipher_chars.txt`. No change to transcription, key, or reading.

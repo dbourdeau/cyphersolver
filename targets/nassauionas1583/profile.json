@@ -1,0 +1,322 @@
+{
+ "schema_version": 1,
+ "target": "nassauionas1583",
+ "title": "Four trial pieces with the key word IONAS, about 1583",
+ "documents": [
+  {
+   "id": "A",
+   "read": "read",
+   "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 100 right",
+   "date": "about 1583",
+   "year": 1583,
+   "country": "Nassau",
+   "route": "not stated",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 10,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00100.jpg",
+    "image_quality": "fair",
+    "notes": "One copy by the contributor's AI agent. Scan 100 was opened in the review: the table and the pieces A, B and D are as given; C agrees as far as it could be read."
+   }
+  },
+  {
+   "id": "B",
+   "read": "read",
+   "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 100 right",
+   "date": "about 1583",
+   "year": 1583,
+   "country": "Nassau",
+   "route": "not stated",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 10,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00100.jpg",
+    "image_quality": "fair",
+    "notes": "One copy by the contributor's AI agent. Scan 100 was opened in the review: the table and the pieces A, B and D are as given; C agrees as far as it could be read."
+   }
+  },
+  {
+   "id": "C",
+   "read": "read",
+   "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 100 right",
+   "date": "about 1583",
+   "year": 1583,
+   "country": "Nassau",
+   "route": "not stated",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 53,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00100.jpg",
+    "image_quality": "fair",
+    "notes": "One copy by the contributor's AI agent. Scan 100 was opened in the review: the table and the pieces A, B and D are as given; C agrees as far as it could be read."
+   }
+  },
+  {
+   "id": "D",
+   "read": "not read",
+   "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 100 right",
+   "date": "about 1583",
+   "year": 1583,
+   "country": "Nassau",
+   "route": "not stated",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 8,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digitalisate-he.arcinsys.de/hhstaw/171/k_569/00100.jpg",
+    "image_quality": "fair",
+    "notes": "One copy by the contributor's AI agent. Scan 100 was opened in the review: the table and the pieces A, B and D are as given; C agrees as far as it could be read."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "A table of five shifted alphabets, chosen in turn by the letters of the key word IONAS; the count starts again with each piece.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found."
+  },
+  "attack": "key from archive",
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "human_role": "Jacob Houtrouw directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "The rows of the table taken in turn, one for each letter: piece B reads \"mein freind\".",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "The same rule reads A and C.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "Piece D: IONAS from every letter, backwards, and eight other names tried.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The four pieces were put through the key word: A, B and C come out as printed, D gives \"iqhanudn\". Scan 100 was opened: the table and the pieces A, B and D are as given. \"bruder\" has a letter f too many, so it is a hole: 13 of 15 and not 14.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The table stands above the pieces and says nothing of its use. The rows taken in turn, one for each letter, give \"mein freind\".",
+  "key_evidence": "The table on the page.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.8667,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "13 of 15 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "The rule found on piece B reads A and C unchanged; C has 52 letters in one run."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5748",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with an AI agent: transcription, the use of the table, reading and translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "source": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 100 right",
+    "note": "The table stands on the same page as the four pieces."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "piece D",
+    "blocker": "too-short",
+    "detail": "eight letters, no sense with this key"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "A",
+    "label": "Piece A",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 2,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5748 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A correct German opening of a letter, but no connected text. No person has checked it."
+    },
+    "summary": "The start of an address: To the Most Serene."
+   },
+   {
+    "doc": "B",
+    "label": "Piece B",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 2,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5748 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A correct German opening of a letter, but no connected text. No person has checked it."
+    },
+    "summary": "My friend."
+   },
+   {
+    "doc": "C",
+    "label": "Piece C",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 10,
+    "holes": 1,
+    "read_share": 0.9,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5748 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A correct German opening of a letter, but no connected text. No person has checked it."
+    },
+    "summary": "My gracious greeting, and all good before. Dear brother, let me know."
+   },
+   {
+    "doc": "D",
+    "label": "Piece D",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "decoded, not read",
+    "language": "de",
+    "cipher_words": 1,
+    "holes": 1,
+    "read_share": 0.0,
+    "summary": "One word; the key gives no sense."
+   }
+  ],
+  "first_break": true
+ }
+}

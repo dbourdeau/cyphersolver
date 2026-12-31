@@ -46,7 +46,7 @@ Nineteen of the letters are wholly in cipher and are items of catalogue 754 (19 
 | 163 | 14 November 1581 | [3551353](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551353) | 484 | 268 | 258 (96.3%) | deciphered at the time (no. 162) |
 | 165 | 18 November 1581 | [3551406](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551406) | 505 | 313 | 301 (96.2%) | deciphered at the time (no. 164) |
 | 176 | 16 December 1581 | [3546378](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3546378) | 630 | 379 | 369 (97.4%) | deciphered at the time (no. 175) |
-| 177 | 23 December 1581 | [3551520](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551520) | 377 | 190 | 187 (98.4%) | no decipherment found |
+| 177 | 23 December 1581 | [3551520](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551520) | 377 | 190 | 187 (98.4%) | same letter as no. 237 of Estado 1413, dated 23 December 1580 there, deciphered at the time (Estado 1413, no. 192) |
 | 242 | 31 December 1581 | [3552221](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552221) | 874 | 490 | 469 (95.7%) | deciphered at the time (no. 179) |
 
 Pedro de Mendoza was the king's ambassador in Genoa. Method: read with known key. Mendoza sent each letter in more than one copy, and the king's clerks wrote their decipherment on one of them. Each was read from a copy without a decipherment, and the clerk's was opened afterwards; the last two lines of no. 51 are the exception (see Transcription).
@@ -92,7 +92,7 @@ Five more letters of the year were read in the same way and are left out here be
 - **No. 163.** Filippo Lomellini wants to give up the fortress of Tabarca, and nobody will take it.
 - **No. 165.** Ambrosio de Negro is chosen for Rome; Pedro Brea sends word that the Sultan will keep the truce, and his brother asks for a cipher.
 - **No. 176.** Assereto has reached England with three ships from Terceira; his kinsman writes to win him over.
-- **No. 177.** The filling of the seminary, from which offices are drawn; Mendoza gets a captain of the Grand Duke of Tuscany out of prison.
+- **No. 177.** The filling of the seminary, from which offices are drawn; Mendoza gets a captain of the Grand Duke of Tuscany out of prison. It is another copy, enciphered separately, of no. 237 of Estado 1413 (`../mendoza1580/`), which is dated 23 December 1580. One of the two years is wrong, probably 1581; the dates were not checked on the images.
 - **No. 242.** The King of France urges Navarre towards Flanders and Portugal; the Duke of Savoy buys his way to Oneglia.
 
 ## The key

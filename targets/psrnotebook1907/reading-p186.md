@@ -1,5 +1,7 @@
 # Reading: image 23 (key page 186)
 
+> Note, 31 December 2026: the sign printed here as `пе` is to be read `пс` (посылки, parcels), by the first words of image 65 and Jacob Houtrouw, issue #3611. The translation "correspondence" is wrong there.
+
 From issue #3871 (João Costa / `joaocpst-code` with Antigravity Gemini Carbon, CC BY 4.0). Conventions match `reading-x.md`: square brackets `[ ]` = a letter corrected or supplied (not given by `decryption-p186.txt`); `{ }` = an extra letter in the output that the word does not need; `(?)` = doubtful word, uncertain surname/place, or unaligned stretch. Clear text on the manuscript page (numbers, `отъ`, `пе`, `п`, `пк`, etc.) is not bracketed and is excluded from the enciphered word count below.
 
 Printed page 186 of *Сборникъ товарищества «Знаніе»*, Кн. XIII (G. Erastov, *Отступленіе*, 10-pt; preamble indicator `83/103` → `83 + 103 = 186`).

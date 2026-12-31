@@ -1,0 +1,9 @@
+# English translation
+
+By Jacob Houtrouw (writing as Jake Tschakka), issue #5741, CC BY 4.0. Square brackets hold what is not read from the signs. No reader of the language has checked it.
+
+My lord,
+I last wrote to your Excellency yesterday evening, and this morning I received your letter of the 23rd of this month. The rumours that go about here are so various, and most of them false, that it seems quite reasonable to me to find out as well as one can before mentioning them, and not to put before my lord the Duke [of Cleves] anything one hasn't heard from some better quarter than common rumour. So I wished to speak here with Marshal Jemmeny, one of the chief and best-disposed men at this court, about the coming of the ambassador of Hesse, to decide how to go on by what I could draw from him. But since Jemmeny assured me of what I wrote to your Excellency about it (as did another of the council), I thought there was no need to speak of it to my lord the Duke; and I shall not dwell on it any longer, seeing that your Excellency commands me.
+
+This very instant there has arrived one of **those whom I had sent to Siegen, and he tells me that the Prince had freshly arrived at Dillen[b]urg from the [49]'s side, and assures me that he saw at Siegen** some six hundred Walloons, most of them arquebusiers, well armed, who are to march towards Friesland today or next Monday. And that they say there for certain that within a fortnight there are to arrive for the **said Prince**, from the Palatine's side as well as from the reiters who have crossed the Rhine hereabouts, up to seven thousand horse and thirteen thousand foot. And the plan is said to be to form the camp at Kerpen.
+The enemy are giving out two fresh victories here, one won on the borders of France, the other in Friesland. I hope they will turn out to be tall tales. And kissing your Excellency's hands most humbly, I pray God to keep you in health and good life. From Bensberg, 25 June 1568.

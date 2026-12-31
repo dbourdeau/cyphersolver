@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "cotta1453d",
+ "title": "Pietro Cotta to the Duke of Milan: a slip in cipher, no date (DECODE R5418)",
+ "documents": [
+  {
+   "id": "R5418",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Sforzesco, cart. 1597 no. 118 (DECODE R5418)",
+   "date": "undated; key of 8 March 1453",
+   "year": 1453,
+   "country": "Duchy of Milan",
+   "route": "Pietro Cotta (place not named) -> the Duke of Milan",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 324,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5418",
+    "image_quality": "fair",
+    "notes": "One copy by the contributor's AI agent from the DECODE image, fixed before the key was opened; six changes afterwards, listed in the issue. The image was not opened in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Pietro Cotta's key of 1453: several signs for each letter, signs for syllables and for words (la Signoria Vostra, Florentini, non, che, et).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 70,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found in the repository or on DECODE."
+  },
+  "attack": "key from archive",
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "human_role": "Mikael Hammarlind directed the work of an AI agent. No person has checked the signs or the reading.",
+  "models": [
+   "contributor's AI agent (named in the issue)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "324 signs copied and fixed before the key was opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "key from source",
+   "what": "Cotta's key sheet applied: 100 of 101 words.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The 101 words were counted again. 99 come straight from the key. *obserua* needs the second value of the sign 7, which has z and ob on the sheet; without it the count is 99 of 101.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The slip is signed by Pietro Cotta, and his key sheet of 8 March 1453 fits it. No value was changed.",
+  "key_evidence": "The contemporary key sheet.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9901,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "100 of 101 cipher words (replay.tsv; holes in square brackets in reading.md).",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "Trigram score per letter -7.466 against -8.913 for the best of 1000 shuffled keys (contributor's figures)."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5760",
+    "note": "Mikael Hammarlind, with an AI agent: transcription, reading and translation."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Key sheet of the Milanese chancery, Cremona, Biblioteca Statale, ms. Albertoni 97 f. 48r, 8 March 1453."
+   },
+   {
+    "who": "ajbeling",
+    "role": "pointer",
+    "date": "2026-12-14",
+    "note": "Matched Cotta's letters to this sheet and set out the key table (cotta1453)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the word after *zohane filipo* (3 X:, read det)",
+    "blocker": "illegible",
+    "detail": "no sense found"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R5418",
+    "label": "R5418",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "it",
+    "cipher_words": 101,
+    "holes": 1,
+    "read_share": 0.9901,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5760 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A short slip in connected Italian with one rough phrase. No person has checked it."
+    },
+    "summary": "The true reason why Cotta and the Florentine ambassador found the Doge an excuse for not entering the talks with Giovanni Filippo."
+   }
+  ],
+  "first_break": true
+ }
+}

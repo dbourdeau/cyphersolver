@@ -7,7 +7,7 @@
 ## What was known before
 
 - The 革密 rule is in `targets/gemi1927` (#5423).
-- The 新革密 formula was written on 30 December 2026 from 0049-007. In a separate change of ours (`targets/gemi1927/xingemi_rule`, not in this repository when this was written) it gives 172 of 197 pairs on 0048-015, -016, -017 and -046, and the 革密 rule gives 149 of 158 on 0048-040.
+- The 新革密 formula was written on 30 December 2026 from 0049-007. In a separate change of ours (`targets/gemi1927/xingemi_rule`, merged since this was written) it gives 172 of 197 pairs on 0048-015, -016, -017 and -046, and the 革密 rule gives 149 of 158 on 0048-040.
 - So for four of the five telegrams the answer was known before this work, and the additive key was expected to fail. It had not been tested.
 - 0048-030 had not been copied or measured. Its fair copy, 0048-029, names 革密; that is why 革密 was the rule chosen beforehand.
 

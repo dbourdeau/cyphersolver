@@ -1,0 +1,329 @@
+{
+ "schema_version": 1,
+ "target": "koelnische1870",
+ "title": "Kölnische Zeitung, May to September 1870: \"Stockfisch\" and \"Silencieuse\"",
+ "documents": [
+  {
+   "id": "1870-05-10",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 10 May 1870, p. 8 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1870,
+   "date": "10 May 1870",
+   "country": "Germany",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 10,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1870-05-10.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/9595325/4069,6430,1000,350/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5739). The review opened the scan of 12 September 1870: all numbers agree."
+   }
+  },
+  {
+   "id": "1870-07-13",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 13 July 1870, p. 6 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1870,
+   "date": "13 July 1870",
+   "country": "Germany",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 11,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1870-07-13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/9622105/4102,6116,1050,600/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5739). The review opened the scan of 12 September 1870: all numbers agree."
+   }
+  },
+  {
+   "id": "1870-09-12",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 12 September 1870, p. 6 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1870,
+   "date": "12 September 1870",
+   "country": "Germany",
+   "route": "private notice; see NOTES.md",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 31 December 2026)."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1870-09-12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/9622493/4264,6333,1050,450/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5739). The review opened the scan of 12 September 1870: all numbers agree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One number for one letter. The numbers rise with the letters, with gaps: a = 1, c = 5, d = 6, e = 7, f = 10, up to z = 29.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in this repository, on Klaus Schmeh's blog or by web search (31 December 2026). The review searched the repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of newspapers (contributor)",
+   "hill-climbing and ordered-alphabet searches (contributor)",
+   "decode.py (this folder)",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5739)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Search of the machine text of newspapers found the notices (contributor, issue #5739).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review opened the scan of 12 September 1870: all numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Key found by the contributor from the cipher text alone (issue #5739, \"How the key was obtained\"; quoted in NOTES.md). The solver runs were not repeated by the review.",
+   "result": "worked",
+   "technique": [
+    "hill climbing"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key was typed again from the issue and applied by script to every printed sign; decode.py --check and docs/_replay.py: 13 of 16 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 93 tokens, 21 types, de-modern order 4: reading -2.509 per letter; random keys -7.677 (z 7.2); key annealed onto shuffled ciphertext best -3.699 (mean -3.948, z 6.6); annealer on the real text -3.126. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the cipher text alone (contributor).",
+  "key_evidence": "13 of 16 cipher words give German with the key. ",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8125,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "13 of 16 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5739).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5739"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "F[r]ankfurt, Wie[n], Verzweiflun[g]: 3 words",
+    "blocker": "needs-physical-access",
+    "detail": "one wrong number each in the print"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1870-05-10",
+    "label": "Kölnische Zeitung (Cologne), 10 May 1870, p. 8",
+    "transcription": "transcription_1870-05-10.txt",
+    "decryption": "decryption_1870-05-10.txt",
+    "reading": "reading_1870-05-10.md",
+    "translation": "translation_1870-05-10.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.6667,
+    "cipher_words": 3,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Stockfish. Frankfurt am Main, for certain until the 15th of this month.",
+    "note": "2 of 3 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5739 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "full sentences with the clear text"
+    }
+   },
+   {
+    "doc": "1870-07-13",
+    "label": "Kölnische Zeitung (Cologne), 13 July 1870, p. 6",
+    "transcription": "transcription_1870-07-13.txt",
+    "decryption": "decryption_1870-07-13.txt",
+    "reading": "reading_1870-07-13.md",
+    "translation": "translation_1870-07-13.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.6667,
+    "cipher_words": 3,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Silencieuse! \"Euch\" in the telegram: a big misprint. All lies again as usual; I must speak to you by Friday, and I expect your news at the old address.",
+    "note": "2 of 3 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5739 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "full sentences with the clear text"
+    }
+   },
+   {
+    "doc": "1870-09-12",
+    "label": "Kölnische Zeitung (Cologne), 12 September 1870, p. 6",
+    "transcription": "transcription_1870-09-12.txt",
+    "decryption": "decryption_1870-09-12.txt",
+    "reading": "reading_1870-09-12.md",
+    "translation": "translation_1870-09-12.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9,
+    "cipher_words": 10,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Silencieuse! The early rendezvous you promised, when? For certain expect full particulars by the 15th, Wiener Hof, Cologne; otherwise I will find you and murder you — despair is now master of my soul.",
+    "note": "9 of 10 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5739 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "full sentences with the clear text"
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 93,
+   "types": 21,
+   "tokens_per_type": 4.43,
+   "score": -2.509,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.677,
+     "sd": 0.722,
+     "max": -6.124,
+     "z": 7.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.948,
+     "sd": 0.219,
+     "max": -3.699,
+     "z": 6.6,
+     "p": 0.1429
+    }
+   },
+   "power": -3.126,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.509; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.126"
+  }
+ }
+}

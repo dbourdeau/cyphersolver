@@ -253,7 +253,7 @@ Counted by `build.py`, cipher word by cipher word (`COUNTS.txt`). Shares are cut
 | the twelve texts without words above | 384 | 328 | 45 | 7 | 4 | 0.854 | 0.971 |
 | the two deciphered at the time | 20 | 20 | 0 | 0 | 0 | 1.000 | 1.000 |
 
-- **5 April:** five cipher words, all sure. With this count the text passes the 95 percent bar; we leave the state to you. It is only a few words in a clear letter. No other draft passes.
+- **5 April:** five cipher words, all sure. With this count the text passes the 95 percent bar. It is only a few words in a clear letter. The drafts of 19 and 22 April have two holes each and are "read" by the rule for texts under 40 cipher words; the draft of 17 May (4 of 7) is "decoded, not read".
 - The two texts deciphered at the time join the words of the time; they are controls, not a result of this work.
 - 385 *beichtvatter* and 383 *bischof* are grade D in `key.tsv`. Both have the word above them in this volume, so they count as sure here. The two rows were not changed.
 - A single letter in cipher after a clear word (*nache***r**) counts as a word, as in the other folders.

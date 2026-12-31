@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Light and Cloisters: two private ciphers in the British press, 1892</title>
+<meta name="description" content="Three private notices in cipher of 1892: RED LIGHT in The Morning Post, London, and CLOISTERS in The North Star, Darlington, with their keys and readings.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Lww estd hppv slgp wzyrpo<br>All this week have longed<br>l = a &middot; w = l &middot; e = t</div>
+  <p class="kicker">London and Darlington &middot; three newspaper notices, two shifted alphabets &middot; 1892</p>
+  <h1>Red Light and Cloisters: two private ciphers in the British press, 1892</h1>
+  <p class="sub">On New Year&rsquo;s Day somebody announces a voyage to Australia; eleven months later the same heading says &ldquo;returned&rdquo;, and asks for a letter.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Keys recovered from the ciphertext alone &middot; 49 of 55 cipher words</span></p>
+<dl>
+  <dt>The notices</dt><dd>Three private messages in English. The heading is in clear and the rest in cipher. The writers are not known.</dd>
+  <dt>Where</dt><dd><i>The Morning Post</i>, London, 15 March 1892; <i>The North Star</i>, Darlington, 1 January and 1 December 1892.</dd>
+  <dt>The ciphers</dt><dd>Each letter is moved along the alphabet by a fixed number of places: eleven forward for Red Light, eight back for Cloisters.</dd>
+  <dt>How sure</dt><dd>The key gives 49 of 55 printed cipher words exactly. The others are misprints, or one word printed as two. An AI agent ran the key again; nobody but the contributor&rsquo;s agents compared the scans.</dd>
+  <dt>Known before?</dt><dd>No earlier reading was found. Jean Palmer&rsquo;s book on ciphers in the personal columns was not checked.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents (pull request <a href="https://github.com/dbourdeau/cyphersolver/pull/5767" rel="noopener">#5767</a>).</dd>
+</dl>
+</div>
+
+<h2 id="cloisters"><span class="num">01</span> Cloisters: to Australia and back</h2>
+<p>Two notices stand first under &ldquo;Special Notices&rdquo; in <i>The North Star</i>, eleven months apart.</p>
+<p class="ct" translate="no">{CLOISTERS.&mdash;}A Rlsjl xgj Smk!jsdas gf xajkl xwtjmsjq yggvtqw eq dgnw oadd qgm fgl ojalw lg ew.</p>
+<blockquote><p>1 January 1892 (14 of 16 words): {Cloisters.} I [S]tart for Aus[t]ralia on first february goodbye my love will you not write to me.</p></blockquote>
+<p class="ct" translate="no">{CLOISTERS.&mdash;}Twlmjfwv Wfydsfy gfdq qwklwjvsq dgfyafy lg zwsj fwok gx qgm ojalw lg ew eq gof vsjdafy.</p>
+<blockquote><p>1 December 1892 (14 of 16 words): {Cloisters.} [R]eturned Englan[d] only yesterday longing to hear news of you write to me my own darling.</p></blockquote>
+<p>The letters in brackets correct four misprints. In one of them the printer set an exclamation mark for an l.</p>
+
+<h2 id="redlight"><span class="num">02</span> Red Light: the same place on Tuesday</h2>
+<p>This one stands at the top of the personal column of <i>The Morning Post</i>, a Tuesday.</p>
+<p class="ct" translate="no">{RED LIGHT.&mdash;}Lww estd hppv slgp wzyrpo&mdash;oz hctep&mdash;tq oz yze dpp jzf xzyolj dslww mp dlxp awl np efpdolj jzf vyzh xj qppwtyrd.</p>
+<blockquote><p>15 March 1892 (21 of 23 words): {Red Light.} All this week have longed &mdash; do write &mdash; if do not see you monday shall be same [pla ce] tuesday you know my feelings.</p></blockquote>
+<p>The two open words are the halves of <i>place</i>, printed with a space. All 87 letters fit.</p>
+
+<h2 id="check"><span class="num">03</span> What was checked</h2>
+<ul>
+<li>All 25 shifts were tried on each cipher, and backward alphabets too. The right one stands far ahead of the next.</li>
+<li>The signs were copied twice by the contributor&rsquo;s agents, the second time without seeing the first copy. A few worn letters were settled by the key.</li>
+<li>The review ran the keys again and read the three texts. It did not open the scans. No person has checked the copies.</li>
+</ul>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li><i>The North Star</i>, Darlington, 1 January 1892, no. 3,420, p. 1, col. 2: <a href="https://www.newspapers.com/image/810574797/" rel="noopener">Newspapers.com 810574797</a>; 1 December 1892, no. 3,706, p. 1, col. 2: <a href="https://www.newspapers.com/image/810588434/" rel="noopener">810588434</a>.</li>
+<li><i>The Morning Post</i>, London, 15 March 1892, no. 37,364, p. 1, col. 2: <a href="https://www.newspapers.com/image/409951452/" rel="noopener">Newspapers.com 409951452</a>.</li>
+<li>The scans are linked, not shown.</li>
+</ul>
+<p class="muted">Transcriptions, keys, readings and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/northstar1892cloisters">targets/northstar1892cloisters</a> and <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/morningpost1892redlight">targets/morningpost1892redlight</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

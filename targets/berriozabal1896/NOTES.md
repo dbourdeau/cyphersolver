@@ -88,6 +88,8 @@ The pairs give twelve more values, now in `key.tsv` with their source: 2 c, 5 b,
 
 In the review by an AI agent the two scripts were run again and gave the same figures, and all numbers of both telegrams were compared with the full-size scans: no difference. Not checked: folio 3112, which the name of the second folder mentions. No person has checked the images.
 
-Details: [dudout/udlap4516](dudout/udlap4516/README.md), [dudout/udlap3796-3112](dudout/udlap3796-3112/README.md). Pull request #5656 reports more telegrams of 1910 in this key; it is still open, and nothing is taken from it here.
+Details: [dudout/udlap4516](dudout/udlap4516/README.md), [dudout/udlap3796-3112](dudout/udlap3796-3112/README.md). Pull request #5656 (merged 31 December 2026) is folio 2672, above.
+
+Three short telegrams of 1910 to other men (UDLAP folios 1838, 2445 and 2822, pull requests #5681 and #5689) serve as a control: on 2822 none of 15 numbers agrees, so that one is in another key; the other two are too short to judge. [dudout/udlap-short1910](dudout/udlap-short1910/README.md).
 
 Credit: Brice Dudout, with Claude (PRs #5666 and #5667): the copies, the test and the twelve values. UDLAP: the texts and the scans. The key is Tarruck Wheeler's (issue #3564).

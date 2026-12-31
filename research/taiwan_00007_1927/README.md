@@ -2,7 +2,7 @@
 
 國史館 / Academia Historica, Taipei, volume 002-090101-00007 (蔣中正總統文物). On each form somebody wrote a character beside every four-digit group, so the sheets carry both the groups and their plaintext. Here are the pairs, the tests made on them, and the rules they suggest.
 
-**In one line.** The additive key we were looking for is **not** there (item 005: 19 of 79 groups, test failed). Another rule is: in 005 the last two digits of the public number are kept and the first two are replaced through a table, which foretold **28 of 30** groups of characters not seen before. The other private items look like the same family with other tables, and no table passes from one correspondent to another.
+**In one line.** The additive key we were looking for is **not** there (item 005: 19 of 79 groups, test failed). Another rule is: in 005 the last two digits of the public number are kept and the first two are replaced through a table, which foretold **28 of 30** groups of characters not seen before. The other private items look like the same family with other tables, and among these eight items no table passes from one correspondent to another. (Later work in this series: the table of 007 and 008 is the code 東密, which also fits telegrams of other senders; see `research/taiwan_00002_wangjun` and `research/taiwan_xue_yue`.)
 
 | item | catalogue: sender, date | code name in the address | places on the forms | pairs settled in the body |
 |---|---|---|---|---|

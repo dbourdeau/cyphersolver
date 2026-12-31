@@ -4,6 +4,8 @@ Status: read in part. 149 of 156 cipher words are read (95.5%): 114 straight fro
 Method: key recovered based on adjacent plaintext.
 **The key is that of [reyes1901](../reyes1901/NOTES.md): not a new key.** Found by tox5tox5 (issue #4377, 26 December 2026; fourteen more telegrams in issue #4986, 29 December 2026).
 
+31 December 2026: 1 more telegram (issue #5685; 1 read), in the section "One more telegram, May 1879: the Treasury office at Chilpancingo".
+
 [Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [the key telegram](witness_9924-76.tsv)
 
 ## The telegrams
@@ -101,6 +103,30 @@ In brackets what the key gives:
 ## Transcription doubts
 
 - first number of telegram 2 (11678 p. 243) - read: 57; checked: image, decode; it can be 57 or 67, and both are n, so *Negrete* does not change.
+
+## One more telegram, May 1879: the Treasury office at Chilpancingo (issue #5685)
+
+Added on 31 December 2026 from issue #5685 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_5685.md) · [English](translation_5685.md) · [transcription](transcription_5685.txt) · [word by word](words_5685.tsv) · [check](decode_5685.py)
+
+F. Ogarrio, head of the Treasury office, wrote with the same table. The clear copy is on the next page.
+
+| page | from, to | place, date | clear text of the time | signs | cipher words | from the key | from the clear text | holes | state |
+|---|---|---|---|---|---|---|---|---|---|
+| [13161 p. 33](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_13161.pdf#page=33) | F. Ogarrio to the Minister of War | Chilpancingo, 1 May 1879 | p. 34 | 65 | 16 | 15 | 1 | 0 | read |
+
+Together: 65 signs, 16 cipher words, 15 from the key, 1 more from a clear text of the time, 0 holes (16 of 16, 100.0%).
+
+Words that the signs do not give exactly (in brackets what the key gives):
+
+- 13161 p. 33: *usted* (ustec)
+
+Checks:
+
+- The key was run over all the signs by script (decode_5685.py --check): the counts are in the table. A word with a wrong, missing or supplied letter is a hole, unless a clear text of the time gives it.
+- The scan was not compared in the review; the transcription is the contributor's.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched for these telegrams.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5685): the copies, the readings and the translations. Images: AHSEDENA, Memórica México (linked, not copied).
 
 ## Remaining gaps
 

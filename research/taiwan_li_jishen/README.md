@@ -23,7 +23,7 @@ The last column is descriptive: cases whose public page had no support on the fi
 **The 24 frozen rules** listed in measure 1 were run on each of the seven sheets as well: 2 agreements at most on any sheet, all failed (one has 11 cases on 00005-004, so no verdict there).
 
 - **Analysis.** The rule foretold most characters on five sheets it was not made from, over nine months. 勝密 is probably the public code renumbered, not a book with its own order; three of the six other sheets miss the bar, so this is not established. (With part 4: four of seven.)
-- **00002-011 is in another code**, and names another. It has only 26 cases and no rule here fits it.
+- **00002-011 is in another code**, and names another. It has only 26 cases and no rule here fits it. (Settled later: it is in 新軍密; the rule in `research/taiwan_li_zongren_3` and `research/taiwan_cheng_8` gives 23 of these 26 cases.)
 - **00002-053.** The number under the copied 騰 ends in 524, and 勝 is 0524 in the public code. We leave the character as copied. Of its 23 misses, 18 differ from the rule by one digit. This sheet has nearly all its digits visible and the two readers agree on 541 of 548 of them, so slips made before the sheet reached the decoder are a possible cause; this is a hypothesis.
 - **00002-038 names 勝密 and still fails.** Five of its ten misses differ by one digit, five by two or three. Its last digits are mostly under the ink. The rule may be the same and the copy poor; the measure does not show it.
 - **00005-004** is in faint pencil, and a second sheet pasted on it hides the right of nine lines. Neither address nor signature could be cut off by the program, so names may stand among its cases.

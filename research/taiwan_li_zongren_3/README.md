@@ -61,7 +61,7 @@ Example: 有 is 2589, so 2588: page 25 gives 76, tens 8 gives 3, units 8 gives 7
 - The margin of the first count was nil, so the protocol asked for a second copy by new readers: one count, no third copy, no merging.
 - On the second copy, 17 of 19 cases stand on pages that had no support in the half sheet used for writing the rule (14 of 16 on the first): there the rule could only be right by carrying its series on.
 - On 00002-011 none of the 40 frozen entries gives more than 1 agreement on the second copy.
-- Tried afterwards on 153 lists of pairs from this series, the rule fits no other sheet.
+- Tried afterwards on 153 lists of pairs from this series, the rule fits no other sheet. (Maintainers' note, 31 December 2026: that list did not include the sheets of #5810 and #5813. This rule, unchanged, also gives 89 of 104 on 00008-011, 72 of 83 on 00008-017, 83 of 109 on 00008-047 and 28 of 35 on 00008-014.)
 
 **Analysis.** 新軍密 looks like one more renumbering of the public telegraph code by page, tens and units. It seems to have served two senders, 李濟琛 in Canton and 李宗仁 in 黃州, three weeks apart. The tens table is that of 俊密; the units table is new among the rules above.
 

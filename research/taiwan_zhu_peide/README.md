@@ -69,7 +69,7 @@ Take the public number *n* of the character. Split *n* - 1 into page (two digits
 - **Over the whole body** the rule agrees at 238 of 264 places. Of the 26 misses, 12 differ by one digit, 8 by all four; the readers gave the same value for all but five of the 1,097 digits both saw. *Hypothesis*: slips of the clerk or of the operator, and characters set beside the wrong group. 贛 stands on 5871 three times, where the rule gives 5874.
 - **00008-011: the ink decides.** The character covers one to three digits of most groups. 116 of the 163 groups are the same in both copies, and seven cases of the first copy are not cases of the second. In the first copy the rule agrees at 136 of 153 places.
 
-A second telegram named 益密 or 新軍密 would be the real test. The rules are frozen here for that purpose.
+A second telegram named 益密 or 新軍密 would be the real test. The rules are frozen here for that purpose. (Maintainers' note, 31 December 2026: for 新軍密 it exists. The same rule was written separately in `research/taiwan_cheng_8` and `research/taiwan_li_zongren_3`; the rule of this folder gives 72 of 83 on 00008-017 and 23 of 26 on 00002-011. 益密 is still seen on one telegram only.)
 
 ## How it was copied
 
