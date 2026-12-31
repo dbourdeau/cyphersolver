@@ -45,3 +45,24 @@ Baseline-locked 14×24 template correlation with shifts of up to two pixels clas
 ## AI Disclosure
 
 Gemini and Claude assisted with the transcription, typewriter digit forensics, CEHM archival search, decipherment, and draft. Codex checked scan samples and ran separate controls. All model reviews were internal. No maintainer reading grade is supplied.
+
+## Independent verification (31 December 2026)
+
+Performed an independent blind verification directly from the native CEHM-Carso scan `DLI-1.39.19527.0001.jpg` (`1452×2066`, SHA-256 `0508c8990c48424eb331739b924637edb8ca3f8855c703f2c469005c74f6eccf`), plus sibling scans `DLI-1.40.19591.0001.jpg` (cover, SHA-256 `9903e0980ceb13232a6c76fc4f77b95ab20d416f1b512770105753bc4fb7f533`) and `DLI-1.40.19591.0002.jpg` (p. 2, SHA-256 `b636e1bb131cc47ed29d5f8a872bdfe915fe367f9cf6ace927c68473a1c7d5fb`). Background-subtracted high-contrast 2× horizontal strips were used to freeze `blind_transcription.txt` before opening any repository transcription, key, or reading file. All existing contributor files (`transcription_10748*.txt`, `key*.tsv`, `decryption_10748.txt`, `reading_10748.md`, `translation_10748.md`, `replay.*`, `FROZEN.sha256`, `SHA256SUMS.txt`, `validation.tsv`) were left untouched.
+
+- **Cipher transcription (`128/130` primary exact; `130/130` within blind alternatives):** All 130 tokens across 19 runs matched `transcription_10748.txt` within my blind bracketed alternatives (`100.0%`). The only two primary differences were both explicitly bracketed in the blind pass:
+  - `R01.6`: repo `38` vs. blind `33[38]` (faded top/bottom curve on `8` in `general`).
+  - `R14.3`: repo `43` vs. blind `48[43/46]` (smudged left curve of the second digit).
+- **4× background-subtracted zoom checks on disputed positions:**
+  - **`R11.7` (`55`):** Clearly shows a flat-topped `5` (`55`, matching `55` in `R15` and `R18`), confirming `detulom` on the sheet (`Tul[u]m` remains an emended hole).
+  - **`R14.3` (`43`):** Genuinely ambiguous between `43` and `48` on the faded letterpress copy; keeping `co[n]` as a hole is appropriate.
+  - **`R15.6` (`52`):** Shows the flat top bar of `5` followed by `2` (`52`, matching my blind primary reading); leaving `52` unmapped and `ot[r]os` as a hole is appropriate.
+  - **`R18.8` (`43`):** Clearly reads `43` (sharper than `R14.3`); leaving `[p]or` counted as a hole is appropriate.
+  - **`R11.1` & `R16.1` (`72`):** Both clearly legible as `72` (open nomenclator code).
+- **Manifest checksums & sibling corroboration:**
+  - Both `FROZEN.sha256` and `SHA256SUMS.txt` pass `5/5` (`key.tsv`, `key_frozen.tsv`, `transcription_10748_pass1.txt`, `transcription_10748.txt`, `validation.tsv`).
+  - Enhanced crop of `DLI-1.40.19591.0002.jpg` (13 December 1902, p. 2) independently confirms the clear-text mention *"Ya se resolvió la venida del General Ruiz y Teniente Coronel Nie[to], en vista de lo que Ud. me ha expresado sobre enfermedad del primero y conducta del segundo."* (Above it on the faint telegraph line, `Tulum` may also be faintly glimpsed, though too degraded to cite with certainty.)
+- **Replay re-runs (`python -B`):**
+  - `docs/_replay.py reyes1902`: exit `0` — `25` words: `22` exact (`88.0%`), `3` marked, `0` unmarked, `2` open codes; `127` units: `125` exact (`98.4%`), `2` marked, `0` unmarked, `3` open codes; `result: reproduces (every difference marked)`.
+  - `targets/reyes1902/replay.py`: exit `0`.
+- **Verdict:** **Independently verified.** Transcription (`128/130` exact, `130/130` within blind alternatives), manifest hashes (`5/5`), disputed-digit status (`55`, `43/48`, `52`, `72`), replay (`result: reproduces`), conservative `19/25 = 0.76` accounting, and sibling `General Ruiz` corroboration in `19591` all check out cleanly.

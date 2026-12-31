@@ -92,10 +92,11 @@
   "models": [
    "Gemini (Antigravity)",
    "Claude",
-   "Codex (internal review)"
+   "Codex (internal review)",
+   "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
   ],
   "first_date": "2026-12-14",
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -134,7 +135,16 @@
    "what": "Internal review verified docs/_replay.py --check cleanly with all three emended words (Tul[u]m, co[n], ot[r]os) and both occurrences of 72 bracketed as holes. The context-only [p]or is also a hole.",
    "result": "worked"
   },
-  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 127 tokens, 34 types, es-modern order 4: reading -2.504 per letter; random keys -5.902 (z 8.0); key annealed onto shuffled ciphertext best -2.748 (mean -2.858, z 3.5); annealer on the real text -2.573. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 127 tokens, 34 types, es-modern order 4: reading -2.504 per letter; random keys -5.902 (z 8.0); key annealed onto shuffled ciphertext best -2.748 (mean -2.858, z 3.5); annealer on the real text -2.573. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Independent blind verification from native CEHM scan DLI-1.39.19527.0001.jpg (1452x2066, SHA-256 0508c899...): 128/130 primary exact (130/130 within blind alternatives; only R01.6 38/33 and R14.3 43/48 differed in primary choice). 4x background-subtracted zooms confirmed R11.7=55, R15.6=52, R18.8=43, R11.1/R16.1=72, and ambiguous R14.3 (43/48). Verified 5/5 hashes in FROZEN.sha256 and SHA256SUMS.txt, General Ruiz in DLI-1.40.19591.0002.jpg, and clean replay (docs/_replay.py reyes1902 and replay.py, exit 0).",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-14", "model": "es-modern", "file": "validation.tsv", "tokens": 127, "types": 34, "tokens_per_type": 3.74, "score": -2.504, "nulls": {"random keys": {"n": 200, "mean": -5.902, "sd": 0.427, "max": -5.02, "z": 8.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.858, "sd": 0.102, "max": -2.748, "z": 3.5, "p": 0.1429}}, "power": -2.573, "verdict": "pass", "notes": "claimed per-occurrence score -2.504; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.573"},
   "class": "read in part",
@@ -150,7 +160,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["matched control", "historical consistency", "statistical test"],
+  "verification": ["matched control", "historical consistency", "statistical test", "independent verification"],
   "provenance": "contributed",
   "fraction_read": 0.76,
   "fraction_read_unit": "words",
@@ -168,6 +178,12 @@
     "role": "transcription",
     "date": "2026-12-14",
     "note": "Diplomatic transcription within Pass-1 alternatives verified on native CEHM scan with AI agents."
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-31",
+    "note": "Independent blind verification of native CEHM scan DLI-1.39.19527 (128/130 exact, 130/130 incl. blind alternatives), 4x disputed-digit zoom audit, sibling DLI-1.40.19591 General Ruiz check, SHA-256 manifest checks, and replay re-runs (with Gemini in Antigravity)."
    }
   ],
   "texts": [
