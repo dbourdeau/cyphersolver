@@ -414,7 +414,7 @@
   {
    "id": "wien163-13jul1726",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 163, images 095 right-104 right",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 163, images 095 right-106 left",
    "date": "13 Jul 1726",
    "year": 1726,
    "country": "Bavaria",
@@ -429,12 +429,12 @@
     "location": [
      "separate folio"
     ],
-    "source": "Sheet of the time, images 093 right-094 right, with the clear text of part of the cipher passages.",
+    "source": "Fair copy in clear, images 086 right-091 left, shortened, not signed; and a sheet, images 093 right-094 right, with the clear text of part of the cipher passages. Neither fills a hole that has no value; the words they confirm are counted as probable.",
     "partial": true
    },
    "length": {
-    "tokens": 334,
-    "distinct": 115,
+    "tokens": 346,
+    "distinct": 119,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/w141w163/wien163-13jul1726.txt"
@@ -443,7 +443,7 @@
     "by": "llm from images",
     "source": "BayHStA image, 2000 pixels wide; not in this repository",
     "image_quality": "good",
-    "notes": "Two copies by one Claude agent who knew the code, not blind; settled places in verification/w141w163/settled-places.tsv."
+    "notes": "Two copies by one Claude agent who knew the code, not blind; a blind copy by a new AI reader (images 095-103) in verification/w141w163/BLIND-COPY-REVIEW.md; settled places in verification/w141w163/settled-places.tsv."
    }
   },
   {
@@ -603,7 +603,7 @@
   {
    "date": "2026-12-31",
    "kind": "transcription",
-   "what": "Wien 141 (images 028-056) and Wien 163 (095-103): two copies by one agent who knew the code; they agree except at the places listed. Wien 163 images 005-008: one copy with the words of the time.",
+   "what": "Wien 141 (images 028-056) and Wien 163 (095-105): two copies by one agent who knew the code; they agree except at the places listed. Blind copy of four texts by a new AI reader without key or text: 408 of 413 numbers agree; three places looked at again by an agent who knew the values; no person. Wien 163 images 005-008: one copy with the words of the time.",
    "result": "worked"
   },
   {
@@ -623,7 +623,7 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "Nine texts of Wien 141: 268 cipher words, 233 sure. Wien 163, 13 July 1726: 176, 168 sure, ten of them by the clear text of the time on images 093-094 for values of grade D; 158 without it. outcome.fraction_read stays that of Wien 158.",
+   "what": "Nine texts of Wien 141: 268 cipher words, 233 sure. Wien 163, 13 July 1726: 182, 163 sure; 170 if the clear texts of the time (images 086-091 and 093-094) are taken at their place, 173 if the values they confirm are used at three other places. outcome.fraction_read stays that of Wien 158.",
    "result": "partial"
   }
  ],
@@ -897,10 +897,10 @@
     "translation": "reading/w141w163/wien163-13jul1726_en.md",
     "summary": "Saint-Saphorin on Gibraltar, on the Bavarian accession and its twelfth article, on a court of Vienna that will spin out the treaty, on money from Spain, and on the end of all {friend}ship between France and Bavaria.",
     "cipher_markup": "**",
-    "cipher_words": 176,
-    "holes": 8,
-    "read_share": 0.954,
-    "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer. Ten sure words have a value of grade D confirmed by the clear text of the time (images 093 right-094 right); without them 158 of 176."
+    "cipher_words": 182,
+    "holes": 19,
+    "read_share": 0.895,
+    "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer. Ten of the holes are words with a value of grade D that clear texts of the time in the same volume confirm, seven at their place, three elsewhere: with them 170 or 173 of 182. The lowest count is given because those papers may be minutes."
    },
    {
     "doc": "wien163-2jul1726",

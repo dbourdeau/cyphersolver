@@ -117,9 +117,9 @@ Images 067-073, and the volume outside 017-080. Words written above 583, 1100, 1
 Two more volumes of the same legation, read with the same code: catalogue entries 12903 and 12905. Everything above this line is about Wien 158 and is unchanged. New files are in the sub-folders `w141w163/` of `transcription/`, `decryption/`, `reading/` and `verification/`; they are kept out of the count of the whole code (`moermann1726c/verification/whole-code/recount.py`), which looks only at `reading/*.md`.
 
 - **Wien 141**, https://www.gda.bayern.de/mets/526ae8cc-789a-4e42-bbaf-57e37b3aae74, images 024-059: French drafts to "Mr le B. de Mallknecht", the latest first in the volume. Numbers stand on images 028, 030, 032-033, 035-037, 039, 041-042, 048-052, 055 and 056; the others are in clear. No words above the numbers.
-- **Wien 163**, https://www.gda.bayern.de/mets/d7e908ee-32b9-408a-9b69-a2126de596bb, images 005-008 (French letter with words of the time above the numbers) and 095-104 (German draft, none; a sheet of the time on images 093 right-094 right writes out part of its cipher). Images 009, 090-092 and 104 have no numbers.
+- **Wien 163**, https://www.gda.bayern.de/mets/d7e908ee-32b9-408a-9b69-a2126de596bb, images 005-008 (French letter with words of the time above the numbers) and 095-106 (German draft, none; the leaf on 105 right-106 left belongs after 096 left). A sheet of the time (093 right-094 right) writes out part of the cipher of the draft, and a fair copy in clear stands on 086 right-091 left. Images 009, 076-092, 104 and 106 have no numbers; 076-084 are the draft in clear of a report of 6 July 1726, and 106 right begins a paper of 17 July 1726.
 
-A first round used images 032-052, 006-008 and 095-099; images 024-031, 053-059, 005, 009, 090-094 and 100-104 were added later the same day, under `PROTOCOL-ADDENDUM.md`. The key was not changed.
+A first round used images 032-052, 006-008 and 095-099; images 024-031, 053-059, 005, 009, 090-094 and 100-104 were added later the same day, under `PROTOCOL-ADDENDUM.md`, and Wien 163 images 076-089, 105 and 106 after them, under `PROTOCOL-ADDENDUM-2.md`. The key was not changed.
 
 **Not fresh:** on 31 December 2026 the maintainers had already tried the key of this folder on Wien 141 image 049 and on Wien 163 images 007 and 097. Those pages are no test here.
 
@@ -127,7 +127,7 @@ A first round used images 032-052, 006-008 and 095-099; images 024-031, 053-059,
 
 - **Wien 141.** Each letter but one names Mallknecht and has a day. None is signed; the letters of 29 October 1721 to 4 March 1722 on the images added later are not signed either, and no answer of Mallknecht is among them. The writer represents the Elector of Bavaria in Vienna: he hands letters to the Emperor, visits the Nuncio and speaks of "ma Relation Allemande" and of a quarrel with the Count of Cifuentes. Both Mörmann and Count Törring are placed in Vienna in these years by the other folders (`moermann1720b`, `torring1721`); the letter of 29 October 1721 decides for itself: its writer keeps his "caractere d'Envoyé" and had himself announced to the Nuncio "sous le nom du Comte de Terring simplement" (image 057 left, margin, an insertion called for on image 056 left). So that letter is by a **Count Törring**; no first name is given. The letter of 1 November, three days later, goes on with the same affair to the same person; for it and the later ones the same writer is likely, not proved, and the hands change. One loose leaf (images 035 right-036 left) is in another, hurried hand, without address or date.
 - **Wien 163, 2 July 1726.** Signed "Le C. de Terring de Jettenpach", Munich, to "V. E.", the Bavarian envoy in Vienna.
-- **Wien 163, 13 July 1726.** Draft "an Ihro Churfrtl. Drtl. zu Bayrn", not signed on these images. Images 090 left-091 left hold the end of a clean copy in clear, "Wienn den 13. July 1726", with the same closing sentences; the cover on image 092 calls it a report to the Elector. The draft goes on in clear after image 104.
+- **Wien 163, 13 July 1726.** Draft "an Ihro Churfrtl. Drtl. zu Bayrn", not signed; it ends on image 105 left, "Wien d. 13. July 1726". The fair copy in clear on images 086 right-091 left has the same date and the cover "Bericht an Chur Bayern vom 13 July 1726"; it is not signed either.
 
 ### What they say
 
@@ -157,7 +157,11 @@ The other pieces of Wien 141 have fewer than 40 joins and are not tested alone. 
 
 ### Copies
 
-Both copies of each page were made by one agent, the second in the other order of pages and without looking back; that agent knew the code, so they are not blind. No person has checked them. The copies agree except at the places in `settled-places.tsv`. For the images added later the second copy has the numbers only. The sheet of the time was looked at before the numbers of images 100-103 were written down (not before those of 095-099), so there it is a control of the values, not of the copying. On image 052 left and in one place of 051 right the second copy was made with a word in mind, and every word that rests on such a number is in braces. For images 005-008 there is one copy; the words above the numbers are its check.
+Both copies of each page were made by one agent, the second in the other order of pages and without looking back; that agent knew the code, so they are not blind. No person has checked them.
+
+**Blind copy.** For the four texts that reached the bar with less than two words of margin (6 and 20 December 1721, 7 February 1722, 13 July 1726) a new AI reader, without the key and without the text, copied the cipher lines again, under a rule written first: 408 of 413 numbers agree, 411 if the order of three is left aside. Three differences were looked at again by an agent who knew the values; no person was involved. 18 on 100 left is kept; 56 on 097 right is now 56?; a number written over before 18 on 100 right (132?), which we had copied as cancelled, takes *errichtet* back to a hole. See `verification/w141w163/BLIND-COPY-REVIEW.md`. The leaf on 105 right was not part of it.
+
+Back to our own copies: The copies agree except at the places in `settled-places.tsv`. For the images added later the second copy has the numbers only. The sheet of the time was looked at before the numbers of images 100-103 were written down (not before those of 095-099), so there it is a control of the values, not of the copying. On image 052 left and in one place of 051 right the second copy was made with a word in mind, and every word that rests on such a number is in braces. For images 005-008 there is one copy; the words above the numbers are its check.
 
 ### Values added to `key.tsv`
 
@@ -178,7 +182,7 @@ The rows say Wien 141 or Wien 163 in the last column; `places_here` counts there
 | 1015 *reichsvicecanzler* | on 1 November 1015 speaks of the confirmation of Ratisbon; on 29 October the writer had raised that affair with the "vice chancelier de l'Empire" | agrees; stays D |
 | 831 *Nuntius* | the writer visits the Nuncio and means to speak to him (29 October); the number does not occur | nothing for or against |
 | 326, 563, 675, 677, 1002 | none occurs again | nothing for or against |
-| 353, 562, 656, 667, 1068, 1100 | written out in the sheet on images 093 right-094 right of Wien 163 (`verification/w141w163/period-clear-text.md`) | **confirmed by words of the time**; `key.tsv` still has D, for the maintainers to raise |
+| 353, 562, 656, 667, 1068, 1100 | written out in the sheet on images 093 right-094 right of Wien 163, and in the fair copy on 086 right-091 left (`verification/w141w163/period-clear-text.md`) | **confirmed by words of the time**; `key.tsv` still has D, for the maintainers to raise, and the words count as probable |
 
 **Open:** 326 (*Et-* in *Etting*, so {d'Etting}), 563 (a state whose envoy speaks for the Florentines), 675 (a German feminine noun after *guete*), 677, and 1002 on the loose leaf, whose third figure is open at the top (1082, *Sinzendorff* in the sister keys, is possible). 1150 stands where 115 *co* is wanted (*recommendations*), a slip.
 
@@ -197,12 +201,14 @@ Counted by `build.py`, cipher word by cipher word (`COUNTS.txt`). Only sure word
 | Wien 141, Jan 1722 | 24 | 21 | 2 | 0 | 1 | 0.875 | 0.958 |
 | Wien 141, 7 Feb 1722 | 12 | 11 | 1 | 0 | 0 | 0.916 | 1.000 |
 | Wien 141, lines of 29 Oct 1721 and 28 Jan 1722 | 3 | 3 | 0 | 0 | 0 | 1.000 | 1.000 |
-| Wien 163, 13 July 1726 | 176 | 168 | 4 | 2 | 2 | 0.954 | 0.977 |
+| Wien 163, 13 July 1726 | 182 | 163 | 15 | 2 | 2 | 0.895 | 0.978 |
 | Wien 141 together | 268 | 233 | 27 | 3 | 5 | 0.869 | 0.970 |
 | Wien 163, 2 July 1726 (deciphered at the time) | 172 | 169 | 1 | 2 | 0 | 0.982 | 0.988 |
 
 - 6 December 1721: with this count the text passes the 95 percent bar, with no word to spare (31 words, one hole). 20 December 1721 and 7 February 1722: 12 words and one hole each, within the rule for texts under 40 words. We leave the state to you.
-- 13 July 1726: with this count the text passes the 95 percent bar, with no word to spare, **and only thanks to the sheet of the time**: ten of its sure words (marked †) have a value of grade D in the key and are confirmed by that sheet; without them it is 158 of 176, 0.897. Seven of the ten were in braces in the first round (107 of 118). Still in braces: {freind} twice, {wie}, and one *I.K.M.* whose last figure is blotted. We leave the state to you.
+- Lines of three letters of December 1721: two holes in 11 words, the most the rule for short texts allows.
+- **13 July 1726 is below the 95 percent bar: 163 of 182, 0.895.** Our round before gave 168 of 176, with ten words of grade D counted as sure on the strength of the sheet of the time. Now the leaf on 105 right adds six sure words, the blind copy takes one away, and those ten words are counted as probable, because the sheet and the fair copy may be working papers of the legation. If both are taken as copies in clear of the same message, seven of the ten stand in them at their place (†): 170 of 182, 0.934. If the value they confirm is also used at the three other places (‡): 173 of 182, 0.950, with no word to spare. Which of the three counts is right is for you to say; the profile has the lowest.
+- The fair copy fills no other hole: the passages with {errichtet}, {wie}, {freind}, {I.K.M.}, 56? and 675 are left out of it.
 - 8 November 1721 is short of the bar by two words. The name spelled out twice there (*Blankhenh...*) is counted as supplied, because the end of the spelling is confused.
 - 2 July 1726 was deciphered at the time; the reading joins the words of the time and is not a result of this work.
 
@@ -210,6 +216,7 @@ Counted by `build.py`, cipher word by cipher word (`COUNTS.txt`). Only sure word
 
 - A cold reader, or a person, could settle on the images: 052 left, lines 18-19 (*nous rendre*, *grands*), line 7 (*argent*) and line 16 (*137*); 051 right, lines 9 and 11 (*les*, 811); 1002 or 1082 on 035 right and 036 left.
 - Words above the numbers in another volume for 462, 383, 811, 831, 1015 and 431 would close most holes of Wien 141.
-- In Wien 163, the images just before 090 should hold the clean copy in clear of the report of 13 July 1726: it could settle 56, 675, {freind} and {wie}. The draft also goes on after image 104. Neither was looked at.
+- In Wien 163, what the Elector received, or another copy with the passages left out of the fair copy, could settle 56?, 675, {freind}, {wie} and {errichtet}. Images after 106 were not looked at.
+- Whether the fair copy (086 right-091 left) is the text sent or a copy kept in Vienna: a person who knows these papers could say.
 - In Wien 141 the images before 024 and after 059 were not looked at. The clear pages of 024-031 and 053-059 were read for names only and are not copied in full.
 - The dispatches as received in Munich, and printed works on the coadjutorship of Cologne, were not consulted for these pages.
