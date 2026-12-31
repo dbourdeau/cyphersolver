@@ -89,3 +89,13 @@ this passage deciphered is not known.
 2. Compare BL Add MS 20819 or the Academia copy: another copy would show whether the copyist slipped in `5.z.x.d.12`.
 3. Every other cipher passage of this volume has its Decifrada (Gemini's full sweep, 30 Dec 2026); the four manuscript
    volumes of Brochado's letters at the Biblioteca Pública Municipal do Porto may hold more Key 2 passages.
+
+## Appendix pairs (added 31 Dec 2026, as asked in the review of #5645)
+
+`appendix_pairs.tsv` lists the 38 cipher passages of the appendix (m0280–m0294) with the clerk's "Decifrada" under each: Carta, image,
+cipher as written, Decifrada as written, and who checked it. All 38 were checked on the full-width scans (31 Dec 2026); m0295–m0296 are clear text only.
+- A first copy by another model (Gemini) was corrected in about 25 places, mostly "f" written for "ff" and single numbers (Carta 13 sign 2 is 4;
+  Carta 70 has 310; Carta 79 has 55.24). The page reads Carta 30 and Carta 58 where the first copy had 36 and 52.
+- Carta 74: single f and the long ff-like stroke are hard to tell apart; marked in the table.
+- Use: known plaintext for key.tsv, and a test of it. Run over the 24 pairs of m0287–m0294, the key gives each Decifrada except where a sign has no
+  value yet; the pairs suggest values for 25 (o), 28 (di), 107/108 (Rainha), 552 (Thesoureiro), 596 (Enviado), 521 (Hollanda). These are not yet in key.tsv.
