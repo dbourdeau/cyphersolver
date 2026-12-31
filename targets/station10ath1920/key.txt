@@ -1,0 +1,10 @@
+# Label keys of the Soviet radio-service code of 1920 (book = book.tsv).
+# A group is 4 digits: digit 1 = block, digits 2-3 = page, digit 4 = column.
+# Index in the book = 100*block + 10*page + column. Each list gives the labels in book order 0..9.
+# name	block	pages	columns	how obtained
+feb23-1920	4708921356	76 40 01 85 29 97 18 32 53 64	6942385107	ciphertext-only fit (this target; reports 107, 108, 109 of 28 Feb 1920)
+jan28-1920	0492813657	32 86 40 97 03 71 24 55 19 68	3720491586	bureau glosses, 654/1 pp. 40-48 and 654/4 pp. 63, 89-90 (2 Jan - 13 Feb 1920)
+jun-1920	9213678045	50 16 21 95 32 84 79 03 47 68	7425903168	bureau glosses, 654/2 pp. 1-16 (June - July 1920)
+sep-1920	2563047819	79 81 62 84 38 45 58 55 17 24	3254901687	bureau glosses, 654/1 pp. 34-38, 52-57 (16 Sep - 2 Oct 1920; the sheet of 9 Sep uses other labels)
+jan-1921	0359247861	43 60 12 86 35 97 71 28 54 09	8720961435	bureau glosses, 654/1 p. 33 (21 Jan 1921)
+aug-1920	7641259830	91 48 76 25 69 50 82 37 03 14	1842503679	ciphertext-only fit (catalogue 6976 and 12177 and one sheet of 651/2 p. 58; 2-7 Aug 1920), see ../sovcode-aug1920
