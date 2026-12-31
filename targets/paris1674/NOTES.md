@@ -75,7 +75,7 @@ Scans 0067-0068 had been set aside as a possible clear text. A rule was hashed b
 - **One is contradicted:** the numbers give *conn*, taken before as *connétable*; the leaf has "Comte" Wrangel. The reading now has *Comte*, from the leaf. In the cipher the word ends with a colon and may be an abbreviation.
 - The writer of the leaf put "29" over the b and "48" over the g of "Somberg". They fit 129 and 148 of the cipher.
 
-**Count with the leaf (31 December 2026).** By the answer to #4889 a word that stands in a clear copy of the same message counts as read. Slip 0076 then has 48 of 49 cipher words (97.9%), 37 by the key alone. *Comte* stays open, because the numbers give *conn*. The slip stays out of the count of new readings (178 of 207). Rule, word table and limits: `count_2026-12-31/README.md`.
+**Count with the leaf (31 December 2026).** By the answer to #4889 a word that stands in a clear copy of the same message counts as read. Slip 0076 then has 48 of 49 cipher words (97.9%), 37 by the key alone. *Comte* stays open, because the numbers give *conn*. A blind third copy of the leaf confirms the eleven words filled from it. The slip stays out of the count of new readings (178 of 207). Rule, word table and limits: `count_2026-12-31/README.md`.
 
 ### Values from context
 
