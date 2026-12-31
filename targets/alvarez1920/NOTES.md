@@ -41,3 +41,17 @@ The table is the one of martinez1920, in the copy addressed to Mastache on the s
 
 ## Credit
 Vincent Johansson (OrjanLax345), issue #3464, 24 December 2026, 00:01 UTC, MIT licence: transcription, the link with martinez1920, the two row numbers, and eleven words. tonyhdigital-hub, issue #3476, 01:30 UTC: the complete reading. That issue has no licence and its text is cut off, so nothing is copied from it; the reading here was made again from the numbers in the review. The table: William L. L. Williams V, martinez1920. Lead: catalogue 11827.
+
+## Independent verification (31 December 2026)
+
+Performed a true-blind independent verification (kubafracek, with Google Gemini in Antigravity) against UNM FAPECFT item 5842 (`item5842.pdf`, `15,074,616` bytes, 81 pages, SHA-256 `cc9ab9681e083810bb963e0f45c1db0e70f860926844af37206ba584a01a9c10`), rendering fol. 129 (PDF p. 49) at 300 DPI with contrast-enhanced horizontal strips and 3x–4x right-margin zooms, plus fol. 128 (PDF p. 48) and fol. 130 (PDF p. 50) at 150 DPI for context.
+
+- **Blind transcription freeze & collation:** Transcribed all cipher lines, erased trailing digits, and right-margin wraps before opening `transcription.txt`, `key.tsv`, or `reading.md` (`blind_transcription.txt` SHA-256 `5ce4be032c31a0b9ce56633c7ff6f43ee79d53f9a4efe2d1047ea47760f052ae`). Comparison confirmed **116/116 exact matches (100.0%)** against `transcription.txt`, including both clipped right-margin digits (`1?`, `3?`), the vertically wrapped `27 3?` below line 4, the margin `17` below line 7, and `33 11 16 31 15` (confirming the review correction over issue #3464's `3314163115`). No change to transcription, key, or reading.
+- **Palaeographic observations on fol. 129 (300 DPI + contrast-enhanced zooms):**
+  - **Faint erased repeat at end of line 2 (form line 1):** `11 17 37 15` is faintly visible at the right margin before being rewritten cleanly at the start of line 3 (not counted in the 116 numbers).
+  - **Margin-wrapped and clipped digits:** At the end of form line 2 (`Presidente`), `1?` shows a clear `1` with a clipped stroke consistent with `12` (`e`). Vertically down the right margin after form line 3 (`Obregonista`), `27` is followed by a clear `3` with a clipped bottom stroke consistent with `31` (`a`). At the right margin beside form line 7 (`quinientos`), `17` sits cleanly one line below `35`.
+  - **Genuine sender/clerk slips confirmed on the paper:** `31 25 35 15` above line 1 is unmistakably distinct from `22 35 -`; `35` at the start of *Presidente*, `25` at the end of *Román* (line 4), `33` in *Teloloapan* (`33 11 16 31 15`), and the 6-pair `35 26 12 22 15 17` (*ordens*, missing second `e`) are all written exactly as transcribed. On line 2, `28` (`x/y` in *México*) has a clear closed `8`.
+  - **Context leaves:** Fol. 128 (`martinez1920`) is on the same pink `Forma M-2`, dated `22 de Abril de 1920` from `Teloloapan` to `Lic Don Trinidad Mastache`. Fol. 130 (PDF p. 50) carries the typed clear reply `Número: 39.- Puede Ud. esperarme esa Ciudad.`
+- **Key & statistical replay (`python -B`):**
+  - `key.tsv` usage counts match `transcription.txt` with `0` mismatches (`21` complete distinct pairs + `1?` and `3?`).
+  - `verify.py lang/lexicons/es.json.gz` reproduced verbatim: `116 numbers, 22 groups; 20 words, 14 spelled by the key: en mexico puse asunto manos club martin estan vd quinientos hombres armados m roman`; `groups of 4 or more letters that can be a dictionary word: 9 of 16; 300 keys with the letters permuted: mean 0.1, best 2`.
