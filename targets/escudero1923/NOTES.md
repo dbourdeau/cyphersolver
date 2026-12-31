@@ -1,15 +1,17 @@
 # escudero1923: two letters signed Escudero to the circle of Félix Díaz, March and May 1923
 
-Status: **decoded, not read**. The key gives 194 of 215 cipher words letter for letter. Both letters were deciphered at the time, and the system was already known in this repository. An AI reviewer graded the texts at the merge, B and A (PR #4621); no person has checked them.
+Status: **decoded, not read**. The key alone gives 194 of 215 cipher words letter for letter. With the words on the slips of the time (rule of issue #4889, recount of 30 December 2026) the count is 93 of 98 for the letter of March, one word under the bar, and 116 of 117 for the letter of May. Both letters were deciphered at the time, and the system was already known in this repository. An AI reviewer graded the texts at the merge, B and A (PR #4621); no person has checked them.
+
+30 December 2026: the letter of May (DCXXI.9.858.1) set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 116 of 117; the words come from the slips of the time. The letter of March (93 of 98) is one word under the bar and keeps its state.
 
 CEHM-Carso, Mexico City, Fondo DCXXI (Archivo de Félix Díaz). Typed letters in clear; names and key words are in a letter cipher. Lead 12920. Years in square brackets are not on the letter.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [period slips](period_slips.tsv) · [checks](verification/) · readings and English in [texts/](texts/)
 
-| Letter | Date | To | Clean cipher words | State |
-|---|---|---|---|---|
-| [DCXXI.8.791.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/791/1/DCXXI.8.791.1.0001.jpg) | 18 March [1923] | "Señor D. W. R" | 86 of 98 | decoded, not read |
-| [DCXXI.9.858.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/9/858/1/DCXXI.9.858.1.0001.jpg) | 22 May [1923] | "Señor P. H. Suarez" (Félix Díaz) | 108 of 117 | decoded, not read |
+| Letter | Date | To | Key alone | Key, or word on the slip | State |
+|---|---|---|---|---|---|
+| [DCXXI.8.791.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/791/1/DCXXI.8.791.1.0001.jpg) | 18 March [1923] | "Señor D. W. R" | 86 of 98 | 93 of 98 | decoded, not read |
+| [DCXXI.9.858.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/9/858/1/DCXXI.9.858.1.0001.jpg) | 22 May [1923] | "Señor P. H. Suarez" (Félix Díaz) | 108 of 117 | 116 of 117 | read (30 December 2026) |
 
 ## Prior work
 - **The two letters were deciphered when they arrived.** Slips with the clear words are filed with both: 791 images .0003 to .0005, 858 images .0004 to .0006. They are copied in [period_slips.tsv](period_slips.tsv); they are not our reading. Lead 12920, which is ours, said "No reading seen" and links page 1 only.
@@ -62,6 +64,14 @@ Another agent of the same model family copied both letters in full without the k
 
 We keep the cipher. *Perez* is clear in the cipher but counted as a hole, because the slip has another name.
 
+## Count with the period slips (30 December 2026)
+A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). The slips are such a copy for the cipher words only. The 21 holes and the rule were hashed first; a hole counts only when the slip has the same word at the same place, with its neighbours. 15 of the 21 count; they carry ° in the readings. Of 20 clean words drawn at random, 20 are the same on the slips.
+
+- **791: 93 of 98 (0.949), one word under the bar.** *Comunicaciones* (p2.02) is on the slip, but the slip leaves out the next cipher word, so we did not count it. With it the letter would have 94 (0.959).
+- **858: 116 of 117 (0.991).** The hole left is *compañías* (p1.17), which the slip shortens to *Cias*.
+
+Table, rule and limits: [dudout/count-3012/](dudout/count-3012/). No second reader and no person has checked these decisions.
+
 ## What the cipher words say
 - **791.** A plan of Daniel Martínez Herrera and Ramón Díaz, with "Don Félix" as chief. Martínez Herrera is to rise in the oil region. In the capital the communications, light and power are to be cut, and Tampico is to be isolated.
 - **858.** The writer says a bomb was thrown at the American Embassy in the night "of the fourth to the fifth", with poor results, and that another device was then placed in the consulate. The letter also speaks of cutting off the city before the delegates leave, of attacks on the companies in Tampico, and of two bombs in churches.
@@ -77,7 +87,9 @@ This is what the letters say. We did not check any of it against other sources, 
 ## Remaining gaps
 - *Carsnas* (791, p2.03) - blocker: no-key-material; perhaps *Cárdenas*, a railway division, which is our guess
 - *Perez* or *Hernández* (791, p2.13) - blocker: no-key-material; cipher and slip differ
-- the typist's slips, marked in the readings - blocker: no-key-material; both copies have the same letters
+- *diviciones se* (791, p2.03) - blocker: no-key-material; perhaps *divisiones de*; the period slip leaves out the first word
+- *comunidaciones* (791, p2.02) and *compajias* (858, p1.17) - blocker: workable; *Comunicaciones* and *Cias* on the slips, for the maintainer to judge
+- the typist's other faults, marked in the readings - blocker: no-key-material; both copies have the same letters; the words are on the slips
 - no check by a person - blocker: workable; a person or another model that reads Spanish, with the images
 
 ## Escalation

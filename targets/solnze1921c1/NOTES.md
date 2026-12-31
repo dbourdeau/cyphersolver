@@ -22,7 +22,7 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 | S02 | [M316-042-0256.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0256.jpg) [M316-042-0257.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0257.jpg) | train | 28/56 | 28 | read in part | An address near a station and a wood used by insurgents. The beginning, several place names and the continuation are missing or uncertain. |
 | S03 | [M316-042-0260.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0260.jpg) [Warsaw](https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=65) | train | 18/32 | 14 | read in part | A brigade changes designation from 1 March. The unit abbreviation and district name are uncertain. |
 | S04 | [M316-042-0266.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0266.jpg) | heldout | 11/32 | 21 | read in part | An official, a possible contact with commanders and a request to acknowledge receipt. No continuous join to S02 is established. |
-| S06 | [M316-042-0618.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0618.jpg) | train | 3/8 | 5 | decoded, not read | Fragmentary. A decision is mentioned. Neither the subject nor the presumed name is secure. |
+| S06 | [M316-042-0618.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0618.jpg) | train | 4/9 | 5 | decoded, not read | Fragmentary. A decision about Martin is asked for (Мартина counted from 30 Dec 2026, key-verified with George Lasry's reading). The subject rests on emendation. |
 | S07 | [M316-042-0623.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0623.jpg) [M316-042-0624.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0624.jpg) | train | 15/31 | 16 | read in part | An address list mentions Sevastopol and a confectioner’s shop. Several names and the second town are doubtful. |
 | S10 | [M316-042-0872.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0872.jpg) | heldout | 19/34 | 15 | read in part | Lutovinov reports Ivan Andrukh in Kyiv. The alias differs from the Prague report. Thirteen may be a serial. |
 | S11 | [M316-042-0875.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0875.jpg) | train | 17/51 | 34 | read in part | Addresses in Petrograd and Poltava precede a request to check the information. The initials and several surnames remain doubtful. |
@@ -34,7 +34,7 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 | 9182 | [660/2 p. 21](https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=21) | known key | 4/11 | 7 | read in part | Moscow tells Brodowski his 29 June telegram was not deciphered and asks him to repeat it (linking 9048 and 9175). |
 | 9175 | [660/2 pp. 125–127](https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=125) [pp. 121–123](https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=121) | known key | 20/45 | 25 | read in part | Kopp’s fresh re-encipherment of 9048 (internal № 34) sent the day after 9182; pp. 125–127 retains the cover-name clause ([?Arimdkhin] Vasily) omitted on pp. 121–123. |
 
-Across the thirteen texts read in part **205 of 492 estimated cipher words** (41.7%), 287 holes. This includes strict occurrences inside fragments. The two texts decoded, not read (S06, V02; 27 words, 5 of them strict) are left out of both figures. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
+Across the thirteen texts read in part **205 of 492 estimated cipher words** (41.7%), 287 holes. This includes strict occurrences inside fragments. The two texts decoded, not read (S06, V02; 28 words, 6 of them strict) are left out of both figures. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
 
 ## Key and method
 
@@ -128,7 +128,7 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 - 9182 - blocker: illegible. Five-digit run-together 45268 and 9133 (ы for ю) obscure июня on the sole surviving sheet; opening three-group and closing one-group nulls remain unparsed.
 - 9175 - blocker: illegible. Primary copy pp. 125–127 omits eight groups (выехал к в) and carries eight single-group copyist slips plus cover surname literal аримдхин (no guess supplied); earlier copy pp. 121–123 omits the 28-group cover-name clause; opening three-group null block remains unparsed.
 - 9025 - blocker: illegible. The overstrike at 109 and the corrupt run after связь с leave the parties unidentified. No second reception settles the place or the intermediary.
-- S01, S02, S04 and S06 - blocker: illegible. Overstrikes and fades obscure the verb and date in S01, parts of two reports and the subject in S06. No intact parallel resolves them.
+- S01, S02, S04 and S06 - blocker: illegible. Overstrikes and fades obscure the verb and date in S01, parts of two reports and the subject in S06 (George Lasry's делу ликвидации is an emendation of дему миквадации; only Мартина is key-verified). No intact parallel resolves them.
 - S03, S07 and S11 - blocker: too-short. The abbreviated unit and address entries cannot securely identify the people, district or missing continuations.
 - S10 and S16 - blocker: no-key-material. The alias differs in the Prague report. No second text establishes Степанеко or restores the broken courier clause.
 - V02 and cell 34 - blocker: no-key-material. Both receptions end in 34. Neither supplies an internal occurrence or a key sheet to establish its value. The two receptions disagree within words and neither supplies a complete destination.
@@ -156,3 +156,22 @@ Human review: Craig Vander Galien reviewed the earlier edition (S01–S16, V02, 
 ## Write-up (15 Dec 2026)
 
 Page `docs/solnze1921c1.html` added. The images are crops of the NARA frames (US federal records); no CAW-WBH scan is reproduced, as its reuse terms are not known. The maintainer review added reading_review blocks to profile.json after the contributor sealed SHA256SUMS.txt, so replay.py stopped on profile.json. The digests for profile.json and NOTES.md were refreshed; no key, transcription or reading file changed. On 28 December 2026 `profile.json`, `NOTES.md` and `PRIOR_ART.md` were removed from `SHA256SUMS.txt` per repository policy so later maintainer review edits do not break `replay.py`.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- ww1ciphers m/2682: https://www.ww1ciphers.com/m/2682 (Groups read: site 231 of 268 (first reading in site commit 2ddd194d3 2026-12-29 15:31:11 ); Cyphersolver: CS 22/49 words (45%)). Credit asked: Craig Vander Galien (first reading, 28/29 Dec 2026); George Lasry (extended reading, 29 Dec 2026)
+- ww1ciphers m/15596: https://www.ww1ciphers.com/m/15596 (Groups read: site 203 of 233 (first reading in site commit 4dda27c82 2026-12-29 22:56:01 ); Cyphersolver: CS 20/45 words (44%)). Credit asked: Craig Vander Galien (first reading, 28/29 Dec 2026); George Lasry (extended reading, 29 Dec 2026)
+- NARA, RG 59, M316, roll 42, frame 0618, May 10, 1921 (ww1ciphers m9473): https://www.ww1ciphers.com/m/9473 (Groups read site/CS/total (estimate): 58/21/58). Credit asked: Craig Vander Galien and Daniel Bourdeau (Cyphersolver), with a reading by George Lasry, 27 December 2026
+- NARA, RG 59, M316, roll 42, frame 0868, May 16, 1921 (ww1ciphers m9512): https://www.ww1ciphers.com/m/9512 (Groups read site/CS/total (estimate): 135/63/135). Credit asked: Reading by George Lasry, following Craig Vander Galien and Daniel Bourdeau, 27 December 2026
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His readings of 9048, 9175, S06 and V02 were checked unit by unit against our transcription decoded with key.json
+under this folder's counting rule ([lasry_verification.md](lasry_verification.md),
+[lasry_verification.tsv](lasry_verification.tsv)). One unit is key-verified and now counted: S06 *Мартина* (every
+cell trained). After his reading, S06 *демумиквадации* is divided as *дему* + *миквадации*, so S06 is now 4/9. The
+rest of his fuller reading is single-letter emendation, bracketed restoration, or (9048 at nine slots, and 9175 from
+the pp. 121-123 copy) his own transcription where it differs from ours. 9048 stays 22/49, 9175 20/45 and V02 2/19.
+S06 stays decoded, not read. fraction_read is unchanged at 205/492 (0.416667), and the class stays read in part.

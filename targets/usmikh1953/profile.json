@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "target": "usmikh1953",
+  "title": "Two Letters from \"Usmikh\" (Myron Matvieiko) to ZCh OUN Leader Stepan Bandera, June–August 1953 (АЦДВР f. 10, acdvr-10-0-002 & acdvr-10-0-003)",
+  "documents": [
+    {
+      "id": "avr-11129-acdvr-10-0-002",
+      "read": "read in part",
+      "shelfmark": "АЦДВР (ЦДВР), Lviv, f. 10, acdvr-10-0-002.pdf (avr.org.ua record 11129)",
+      "date": "June–July 1953",
+      "year": 1953,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "Myron Matvieiko (\"Usmikh\") -> Stepan Bandera (\"Providnyk\", ZCh OUN)",
+      "language": "Ukrainian",
+      "pages": 11,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear typewritten Ukrainian prose surrounds 334 enciphered passages (3,657 line/letter fraction tokens); no contemporary decipherment appears on the eleven pages."
+      },
+      "length": {
+        "tokens": 3657,
+        "distinct": 227,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_11129.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/11129",
+        "image_quality": "fair",
+        "notes": "Transcribed directly from bleed-suppressed grayscale crops of all 11 pages of avr_11129.pdf with zoomed re-checks and a 305-token blind spot-audit across all 14 pages (334 cipher segments, 3,657 fraction tokens, 227 distinct signs)."
+      }
+    },
+    {
+      "id": "avr-11130-acdvr-10-0-003",
+      "read": "read in part",
+      "shelfmark": "АЦДВР (ЦДВР), Lviv, f. 10, acdvr-10-0-003.pdf (avr.org.ua record 11130)",
+      "date": "August 1953",
+      "year": 1953,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "Myron Matvieiko (\"Usmikh\") -> Stepan Bandera (\"Providnyk\", ZCh OUN)",
+      "language": "Ukrainian",
+      "pages": 3,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear typewritten Ukrainian prose surrounds 69 enciphered passages (1,061 line/letter fraction tokens: 1,038 complete legible tokens plus 23 margin-clipped, corner-folded, or crease-obscured tokens left strictly open); no contemporary decipherment appears on the three pages."
+      },
+      "length": {
+        "tokens": 1061,
+        "distinct": 197,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_11130.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/11130",
+        "image_quality": "fair",
+        "notes": "Transcribed directly from native 1240x1728 grayscale crops of all 3 pages of avr_11130.pdf with line-end, left-margin wrap, corner-fold, and clear-text verification (69 cipher segments, 1,061 fraction tokens: 1,038 complete legible tokens across 197 distinct complete signs plus 23 cut/folded/crease-obscured tokens marked with '?')."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Homophonic line/character fraction substitution (lines 1–44, columns 1–50) from an unidentified 44-line Ukrainian prose key text without word division; 240 distinct complete signs across 4,718 tokens in two letters (224 signs valued covering 4,678 of 4,718 all tokens = 99.15% and 4,678 of 4,695 complete legible tokens = 99.64%; 209 repeat signs >=2 covering 4,663 tokens = 98.83% all / 99.32% complete; 184 valued signs shared across both letters; 16 complete signs and 23 cut/folded/crease-obscured tokens in 11130 left open).",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 240,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Not listed in catalogue.json, existing targets, or open PRs; no prior decipherment found in published historiography (the archive catalogue misattributes both letters to Vasyl Kuk and misdates record 11129 to 1950).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling (ajbeling): directed archival search, review, and packaging",
+    "models": [
+      "AI agents"
+    ],
+    "tools": [
+      "Python mechanical decoder (decode.py), multi-document replay adapter (replay.py), and 5,000-trial disjoint clear-text bigram permutation and out-of-sample cross-validation controls (control.py)"
+    ],
+    "sessions": 2,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Downloaded avr.org.ua records 11129 (АЦДВР f. 10, acdvr-10-0-002.pdf, 11 pp.) and 11130 (acdvr-10-0-003.pdf, 3 pp.) and verified zero overlap with existing targets, catalogue entries, or open pull requests.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Generated grayscale crops across all 14 pages and visually transcribed all 403 cipher segments (334 in 11129 = 3,657 tokens; 69 in 11130 = 1,061 tokens including 23 right-margin-clipped, corner-folded, or crease-obscured tokens left strictly open with '?'; 4,718 tokens total), audited with a 305-token blind spot-check and native 1240x1728 line-end, left-margin wrap, and clear-text crops across all 3 pages of 11130.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Recovered 224 of 240 complete homophonic line/character fraction signs ciphertext-only across both letters (209 repeat signs covering 98.83% of all tokens / 99.32% of complete legible tokens; 184 valued signs shared across both documents), resolving three singletons in 11130 (21/14=б д. Скоба, 22/39=х, 28/16=т), setting 12/30=й, 38/16=в, and 41/22=ї (L41 c22–23 = їх), and proving both letters were authored by Myron Matvieiko (\"Usmikh\") in June–August 1953 rather than Vasyl Kuk in 1950/1953 (linking them to MGB Operation \"Zveno\" is an inference from Matvieiko's May 1951 capture date in secondary sources, which do not name these archival letters directly).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random homophonic key permutation controls (control.py) on a strictly disjoint clear-text Ukrainian bigram LM (4,323 words, 24,827 letters): all 218 letter signs z = 33.44 (0/5,000), repeat-only >=2 signs z = 33.98 (0/5,000), blind cross-validation 11130->11129 z = 31.41 (0/5,000), and blind cross-validation 11129->11130 z = 21.95 (0/5,000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "key_evidence": "Placing the 224 recovered complete values back at their (line, column) coordinates yields natural Ukrainian letter runs and word boundaries in the underlying 44-line key page, including L37 c15–19 ць[.]их (the adjectival suffix -цьких from four independently recovered homophones), L41 c22–23 їх (pronoun 'their/them'), L03 c29–30 ль, L04 c31–32 чу, L13 c10–11 нн, L13 c31–32 вє, L14 c25–26 уд, L14 c39–40 мі, L25 c14–15 ьк, L26 c13–14 ат, L28 c15–16 єт, L29 c04–05 бн, L32 c07–08 ий, L33 c15–16 ав, and L35 c03–04 ,у.",
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "Disjoint clear-text Ukrainian bigram LM (4,323 words, 24,827 letters outside ⟦...⟧, control.py): all 218 letter signs (4,650 tokens) z = 33.44 (0/5,000); repeat-only >=2 (205 signs, 4,634 tokens) z = 33.98 (0/5,000); blind cross-validation 11130->11129 (184 shared signs, 3,448 tokens) z = 31.41 (0/5,000); blind cross-validation 11129->11130 (184 shared signs, 1,018 tokens) z = 21.95 (0/5,000)."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "224 of 240 distinct complete homophonic line/character fraction signs recovered ciphertext-only across two letters (4,678 of 4,718 all tokens = 99.15%; 4,678 of 4,695 complete legible tokens = 99.64%; 209 repeat signs covering 98.83% all / 99.32% complete; 184 shared signs across both letters; 23 cut/folded/crease-obscured tokens in 11130 left strictly open), confirmed by 5,000-trial disjoint clear-text bigram permutation controls (z = 33.44 all, z = 33.98 repeat-only), bidirectional blind out-of-sample cross-validation (z = 31.41 and z = 21.95), and zero-unmarked key replay across all 403 passages (docs/_replay.py).",
+    "first_break": true,
+    "provenance": "contributed",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading_11129.md, reading_11130.md & replay.json: combined 756 of 850 cipher words exact from image alone (88.9%), 762 of 850 exact with 6 visually doubtful/overstruck/crease tokens settled in context (89.6%), 51 non-hole bracket-marked 1953 typist slips (813/850 = 95.6% read incl. marked slips), 37 open/cut [...] hole words (88 holes total); replay.json reports 774/820 (94.4%) exact over non-open-code words, 4,420/4,662 (94.8%) exact letter units, 0.0% unmarked",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.8965,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts_withheld": "The letters make accusations against real people and may have been written under the control of the secret police. The full texts are not shown on the site; the files stay in the folder (review of #5044, 30 Dec 2026).",
+    "texts": [
+      {
+        "doc": "avr-11129-acdvr-10-0-002", "reading_review": {"grade": "A", "by": "PR review of #5044 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole letter as Ukrainian sentences: 604 of 652 cipher words exact, 48 holes, all scattered."},
+        "label": "Enciphered letter from \"Usmikh\" (Myron Matvieiko) to Stepan Bandera, June–July 1953 (11 pp.)",
+        "transcription": "transcription_11129.txt",
+        "decryption": "decryption_11129.txt",
+        "reading": "reading_11129.md",
+        "translation": "translation_11129.md",
+        "state": "read in part",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.9264,
+        "cipher_words": 652,
+        "holes": 48,
+        "summary": "Eleven-page June 1953 Ukrainian letter (with July 1953 P.S. on Beria's arrest), misattributed in the archive catalogue to Vasyl Kuk in 1950 but signed three times \"Usmikh\" (Myron Matvieiko; linking the letter to MGB Operation \"Zveno\" is an inference from his May 1951 capture date in secondary sources, which do not name this document directly) to Stepan Bandera: attacks Vasyl Kuk (Lemish) and U.S.-parachuted emissary Pylyp, quotes a six-point 'Political Position of the U.S. Government' praising the ZP UHVR and Voice of America while condemning Bandera's ZCh OUN, reports the loss of courier Kobzar in Czechoslovakia with materials for the British, surveys Western Ukrainian moods after Stalin's death and Beria's arrest, and dispatches Yavoriv leader friend Skob; 600 of 652 cipher words exact from image alone (92.0%), 604 exact with 4 visually doubtful tokens settled in context (92.6%), 35 bracket-marked typist slips, 13 open-sign [...] words."
+      },
+      {
+        "doc": "avr-11130-acdvr-10-0-003", "reading_review": {"grade": "B", "by": "PR review of #5044 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole letter as Ukrainian sentences: 158 of 198 cipher words exact. The sense is clear; many of the 40 holes come from the cut margin of the scan."},
+        "label": "Enciphered letter from \"Usmikh\" (Myron Matvieiko) to Stepan Bandera, August 1953 (3 pp.)",
+        "transcription": "transcription_11130.txt",
+        "decryption": "decryption_11130.txt",
+        "reading": "reading_11130.md",
+        "translation": "translation_11130.md",
+        "state": "read in part",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.798,
+        "cipher_words": 198,
+        "holes": 40,
+        "summary": "Three-page August 1953 Ukrainian follow-up letter on the identical key, misattributed in the archive catalogue to Vasyl Kuk but signed \"Usmikh\" (Myron Matvieiko; any link to MGB Operation \"Zveno\" is an inference from secondary-source capture dates rather than a direct citation) to Stepan Bandera: refers directly back to the June 1953 letter (11129), praises Bandera's re-election at the Fourth ZCh OUN Conference, attacks Kuk (Lemish/Koval), Lebed, Hrynokh, the ZP UHVR, and Washington intelligence services, dispatches friend Skob (resolved from 11129), requests supplies and a generator, and notes invisible-ink intelligence via Askold; 156 of 198 cipher words exact from image alone (78.8%), 158 exact with 2 crease/faint tokens settled in context (79.8%), 16 non-hole bracket-marked typist slips, 24 open/cut [...] hole words (including 21 solely from right-margin cropping, a folded p. 3 corner, or the p. 1 crease)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-29",
+        "note": "Located avr.org.ua records 11129 and 11130 (АЦДВР f. 10, acdvr-10-0-002.pdf and acdvr-10-0-003.pdf, 14 pp.), transcribed all 403 cipher segments (4,718 fraction tokens, leaving 23 cut/folded/crease-obscured tokens in 11130 strictly open) from archival grayscale crops, recovered 224 of 240 complete homophonic line/character fraction signs ciphertext-only, corrected the archival attribution and dating from Vasyl Kuk (1950/1953) to Myron Matvieiko (\"Usmikh\", June–August 1953), and produced the Ukrainian readings, English translations, mechanical decoder, multi-document replay adapter, and 5,000-trial controls with bidirectional blind cross-validation (Andrew Beling (ajbeling), with AI agents)"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "23 right-margin-clipped, corner-folded, or crease-obscured cipher tokens in acdvr-10-0-003.pdf (11130, affecting 22 cipher words)",
+        "blocker": "needs-physical-access",
+        "detail": "The archival PDF crops the right margin across all three pages (18 tokens on p. 1, 1 on p. 2, 3 on p. 3), folds over the top-left corner of p. 3 (?/16), and pinches a horizontal crease on p. 1 (?/?); recovering the cut denominators and covered numerator requires an uncropped, unfolded archival rescan in АЦДВР Fond 10 (Lviv)."
+      },
+      {
+        "item": "16 open complete fraction signs across both letters (3/6, 28/21, 41/16 in 11130; 2/29, 6/26, 9/13, 13/35, 15/11, 16/29, 19/22, 29/19, 29/27, 30/3, 32/37, 35/16, 42/9 in 11129; 17 tokens of 4,718)",
+        "blocker": "no-key-material",
+        "detail": "Most of the 11129 singletons are verbatim 1953 single-digit typist slips off known homophones, while 3/6, 9/13, 28/21, 30/3, and 41/16 cannot be uniquely settled without locating the underlying 44-line Ukrainian key page or original clerk draft."
+      },
+      {
+        "item": "51 non-hole cipher words with bracket-marked 1953 typist slips (35 in 11129, 16 in 11130)",
+        "blocker": "no-key-material",
+        "detail": "Missing, doubled, or single-letter substituted fractions in the 1953 onion-skin typescripts; every emendation is bracket-marked and excluded from the exact word count, and mechanical confirmation would require the original clerk draft or key sheet."
+      },
+      {
+        "item": "One leaf apparently missing between p. 5 and p. 6 of acdvr-10-0-002.pdf (11129)",
+        "blocker": "needs-physical-access",
+        "detail": "Page 5 ends mid-sentence after M5_34 and the following scanned sheet is numbered - 6 - / - 7 - starting mid-word at M6_01; locating the missing leaf requires physical archival search in АЦДВР Fond 10 (Lviv)."
+      },
+      {
+        "item": "Scattered faded or physically creased clear-text links outside ⟦...⟧ on the onion-skin scans",
+        "blocker": "illegible",
+        "detail": "Reverse-side ink bleed-through obscures scattered clear-text connecting words on pp. 9–11 of 11129, and three brief physical crease/fold gaps remain in 11130 (p. 1 crease, p. 3 folded top-left corner, p. 3 crease pinch); physical or multi-spectral inspection at АЦДВР in Lviv would settle them."
+      }
+    ]
+  }
+}

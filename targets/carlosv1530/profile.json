@@ -60,7 +60,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 2316,
+    "tokens": 2323,
     "distinct": 44,
     "unit": "symbols",
     "measured": true,
@@ -70,7 +70,7 @@
     "by": "llm from images",
     "source": "https://bnedigital.bne.es/bd/es/card?id=12f2e5ee-9cc8-4d07-9702-3653c649a3ce",
     "image_quality": "good",
-    "notes": "One reader (a model)."
+    "notes": "One reader (a model). Compared with the page images on 2026-12-30 by two AI agents, one without the key (dudout/collation-3012)."
    }
   }
  ],
@@ -177,6 +177,15 @@
    ],
    "what": "Maintainers' review: one key applied to all 267 lines, 5,628 signs, gives the contributor's output; the reading compared with it letter by letter.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "The July signs copied again from the page images, twice, and compared with the transcription.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -188,10 +197,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.935,
+  "fraction_read": 0.938,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "1,230 of 1,315 cipher words: April 701 of 752, July 529 of 563. Every word with a supplied letter is a hole.",
+  "fraction_read_source": "1,234 of 1,315 cipher words: April 701 of 752, July 533 of 563. Every word with a supplied letter is a hole; so are four July words whose missing sign is partly visible at the margin (NOTES.md).",
   "verification": [
    "matched control",
    "key confirms",
@@ -216,13 +225,19 @@
     "note": "Transcription, key, reading and translation, with Claude Code; CC BY 4.0.",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4158"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "July signs compared with the page images: one sign corrected, eight cut signs added. By Claude agents for Brice Dudout, who checked the eight cut signs by shape and confirmed four.",
+    "date": "2026-12-30"
    }
   ],
   "gaps": [
    {
     "item": "letters at line ends lost in the inner margin, and slips",
     "blocker": "needs-physical-access",
-    "detail": "about 78 words, mostly one letter each; a photograph with the volume opened wider"
+    "detail": "about 74 words, mostly one letter each; a photograph with the volume opened wider"
    },
    {
     "item": "the signs for the King of France and the Empress (July)",
@@ -267,9 +282,9 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.94,
+    "read_share": 0.947,
     "cipher_words": 563,
-    "holes": 34,
+    "holes": 30,
     "floor_used": false,
     "summary": "The exchange of the princes should take place on the sands on the side of Fuenterrabía, but it must not fail over this point: if the French insist on the middle of the channel, the Constable and Praet may decide. The Emperor thanks him for news of troops on the French border.",
     "reading_review": {

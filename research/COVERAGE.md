@@ -578,6 +578,10 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - **Left, listed in the lane READMEs:** 20 Penn volumes (`penn4`); about 17 Fagel numbers and most of 2.01.08 (`nordic2`; inv. 269, 271 and 272 were paged in full and 249, 250 in part by Team CIARA, 24 Dec 2026, issue #3636; still open: 245-247, 268, 302-305, 314, 316, 327-331, 344, 356, 363A, 395, 417, 221-225, 306-308, 330-332 and 88-91; minimumnz, issue #4122, 26 Dec 2026, by small images: inv. 318 all scans, inv. 395 the pages with numbers, inv. 348 and 330 every 3rd to 6th scan with no pages of numbers seen, inv. 50, 52, 119 and 124 in part); DCXXI boxes 11-17 (`mexico5`).
 - **Not done:** US newspapers (Library of Congress refusals); the Italian state archives (closed to scripts).
 
+## Hunt of 24 Dec 2026 (`hunt_2026-12-24`)
+
+18 promoted (10 scan, 8 not online), one entry per key. The hunt was stopped before it was finished; each lane's README lists what it searched and what is left.
+
 ## BnF Greek manuscripts, 25 Dec 2026 (`sweep_2026-12-25_bnf_greek`)
 
 Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément grec 223 and 636), each with its own target; one row left open (Grec 2558 f. 42r, 22 signs).
@@ -606,6 +610,8 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 - **Inner pages seen on 28 Dec 2026** (contact sheets; a short line inside a full page, or a faint one, can be missed): Cairo films in three lists of about 100 each: 102 of 102 books whole; 93 of 101 whole; 101 of 102 whole. St Thomas, Mosul and St Mark's, Jerusalem: 116 of 146 whole. BnF Copte: 20 whole, 62 at the section ends only; 25 BnF Arabic books, first page and last openings. Vatican Coptic, Syriac and Arabic: 146 books or parts, about 1,010 selected views, none whole unless short. One new cipher: `cairobible218`.
 - **Inner pages, later the same day:** the 66 Cairo books seen in part, the 30 Mosul books, SMC 3.8, and BnF Copte 19, 61, 62, 91, 153 are now seen whole; no cipher. **Not seen:** BnF Copte 68 from view 24, the insides of Copte 78, 89, 92 and of the other books seen at the section ends only.
 - **First leaves of BnF Ethiopic books** (views 3-6): 193 of 200; the real first leaves of about 50 (README item 29 of the sweep) and all inner pages are not seen. One note written backwards (`abbadie59`), one lead in an unknown script (d'Abbadie 249).
+- **Ethiopic, 29 Dec 2026** (`sweep_2026-12-29_ethiopic_deep`): the whole Beta maṣāḥǝft data searched by program for text written backwards or with the ten-pair letter exchange; last and first leaves of 41 BnF books; seven books of charms or prayers read page by page (Princeton 42, 56, 60, 66, Cambridge Or. 1885, Hamburg Or. 403 and 413). **Still unswept:** the inside of the BnF Ethiopic books, above all the *däbtära* notebooks and charm collections, the end leaves of about 160 of them, the d'Abbadie books on medicine and divination, the EMML and EMIP films (vHMML), the EAP scrolls.
+- **Ethiopic, open image hosts, 29-30 Dec 2026** (`sweep_2026-12-29_ethiopic_wide`): about 2,300 images of charm and prayer books read (Hamburg Or. 401, 407, 411, 412, cod. in scrin. 225; Bodleian Aeth. f. 4, 10, 11; BnF d'Abbadie 4, 66 B, 82, 95, 147, 150, 174, 194 and Éthiopien 13-435, the folios the catalogue names; Vatican Borg. et. 24, Comb. O 24, Vat. et. 1-66, with the named folios); 1 hidden text, deciphered (Éthiopien 77 ff. 56r-56v, Hebrew letter names, `targets/ethiopien77`; the whole of that book read); Conti Rossini 1927 and Cohen 1939 found in print. **Still unswept:** d'Abbadie 235 ff. 23-24 (not found online); Vat. et. 8 f. 38v (image 43) and Vat. et. 118 (not digitised); the BnF Ethiopic books whose records name no charm; EAP, vHMML, Princeton, Berlin and Chester Beatty, which bar Claude's bot by robots.txt or refuse it.
 
 ## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
 
@@ -615,6 +621,7 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 ## BnF Arabe, Persan and Turc: catalogue terms (30 Nov 2026, re-run 25 Dec 2026, `sweep_2026-11-30_bnf_oriental`)
 
 - **Swept at catalogue level:** 17 transliterated and French cipher terms in Archives et manuscrits. The first run lost hits grouped under one heading; the re-run with the fixed `bnf_am.py` reads every hit and adds 13 Oriental rows. **0 candidates**, one more alphabet lead (Arabe 2595 ff. 136v-148v).
+- **Arabe, every page (Dec 2026, in progress):** about 6,560 of 7,128 volumes on Gallica scanned by detector and the flagged pages viewed; the unread finds were vetted on 30 Dec 2026 (`vetting_2026-12-30_bnf_arabe`): 4 entries (13164-13167), 1 lead (13168). The last volumes are still to do.
 - **Still unswept:** paging of Arabe 2680 ff. 16-47 and Arabe 2716 ff. 151v-167 (letter science, like Arabe 2698, whose index entry does not name its cipher page); the shelfmarks in 17 Vajda index rows that the adapter drops by rule.
 
 ## BnF Latin manuscripts, 10th to 13th century (25 Dec 2026, `sweep_2026-12-25_bnf_latin_pilot`)

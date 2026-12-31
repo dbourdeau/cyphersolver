@@ -4,4 +4,10 @@ Translation of 6474_reading.md (catalogue 6474, disp. 26057, 21 Jul 1920). Squar
 
 ## Translation
 
-Both copies. Supreme Command orders, in view of the current polit[ical] and military situation, a halt to the further sending of [Ukrainian] re[…]etów, in detail the last transport of Ukrainians on the […]th to […].
+Supreme Command orders, in view of the current [political] and military [situation], a halt to the further sending of [Ukrainian] re[…]etów, in detail the last transport of Ukrainians on the […]th to […].
+
+Supreme Command orders, in view of the current [political] and military [situation], a halt to the further sending of [Ukrainian] re[…]etów, in detail the last transport of Ukrainians on the […]th to […].
+
+## Note
+
+The sheet holds two identical transmissions; both are counted in the Polish reading and translated in full above.

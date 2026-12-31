@@ -90600,16 +90600,16 @@
    "counted": true,
    "year": 1922,
    "date": "1921-1922 (from the place in the series; dates not read piece by piece)",
-   "title": "Félix Díaz papers: seven letters of 1921-22 with cipher groups and no reading seen",
+   "title": "Félix Díaz papers: six letters of 1921-22 with cipher groups and no reading seen",
    "correspondents": "agents of the felicista movement",
    "place": "Mexico and the United States",
    "language": "Spanish",
    "region": "Americas",
    "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, Mexico City, Fondo DCXXI (Félix Díaz): DCXXI.4.331.1, DCXXI.4.408.2, DCXXI.5.516.2, DCXXI.5.528.1, DCXXI.6.551.1, DCXXI.6.623.1, DCXXI.6.624.2",
-   "folio_note": "Six carry only one or a few groups (4.331.1, 4.408.2, 5.516.2, 6.551.1, 6.623.1, 6.624.2). They were checked on reduced images: faint pencil may have been missed.",
+   "shelfmark": "CEHM-Carso, Mexico City, Fondo DCXXI (Félix Díaz): DCXXI.4.331.1, DCXXI.4.408.2, DCXXI.5.516.2, DCXXI.5.528.1, DCXXI.6.551.1, DCXXI.6.623.1",
+   "folio_note": "Five carry only one or a few groups (4.331.1, 4.408.2, 5.516.2, 6.551.1, 6.623.1). They were checked on reduced images: faint pencil may have been missed.",
    "cls": "B",
-   "status": "Not attempted. Two letters of this row were deciphered on 29 Dec 2026 and taken out: DCXXI.3.247.2 (targets/escudero1921) and DCXXI.6.539.2 (targets/mariscal1922/beling_date_rule).",
+   "status": "Not attempted. Two letters of this row were deciphered on 29 Dec 2026 and taken out: DCXXI.3.247.2 (targets/escudero1921) and DCXXI.6.539.2 (targets/mariscal1922/beling_date_rule). DCXXI.6.624.2 was taken out on 30 Dec 2026: read by George Lasry on The WWI Cipher Repository, re-read here in targets/escudero1922.",
    "why": "Same papers as servin1923, charles1922 and carlos1924; short, but the keys may already exist.",
    "importance": 2,
    "solvability": 3,
@@ -90640,10 +90640,6 @@
     {
      "label": "DCXXI.6.623.1, page 1",
      "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/623/1/DCXXI.6.623.1.0001.jpg"
-    },
-    {
-     "label": "DCXXI.6.624.2, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/624/2/DCXXI.6.624.2.0001.jpg"
     }
    ],
    "seen": "image",
@@ -90929,7 +90925,7 @@
    "shelfmark": "CEHM-Carso, Mexico City, Fondo DLI (Bernardo Reyes): DLI.3.567.1, DLI.13.2429.1, DLI.13.2582.1, DLI.35.6902.1",
    "folio_note": "3.567.1 (long): only a summary note, second page absent. 13.2429.1: one group string (\"2453.1cs1088\"). 13.2582.1: pencil note \"movimiento de fza\". 35.6902.1: cipher on pages 1-3, page 4 not opened, so a translation may be there.",
    "cls": "B",
-   "status": "Not attempted.",
+   "status": "Not attempted. DLI.35.6902.1 is read on The WWI Cipher Repository (https://www.ww1ciphers.com/m/3433; Modern decryption by George Lasry, December 2026, with the codebook of Jacob Houtrouw and Craig Vander Galien and the values of Feng-Yi Wang (Cyphersolver diaz1886 (https://github.com/dbourdeau/cyphersolver/tree/main/targets/diaz1886)); George Lasry's second file of 30 Dec 2026).",
    "why": "Neighbours of telegrams already read.",
    "importance": 1,
    "solvability": 3,
@@ -94264,7 +94260,7 @@
   },
   {
    "id": 13133,
-   "counted": true,
+   "counted": false,
    "year": 1901,
    "date": "1901-07-13 and 1901-07-28",
    "title": "Le Journal personal notice headed 1874., signed André, 1901-07-13",
@@ -94297,7 +94293,8 @@
    "source": "Bryce Adams, sweep of French newspapers, issue #4886 (CC BY 4.0)",
    "prior_art": "29 Dec 2026: page numbers searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana, GL and ww1ciphers were not searched for these notices.",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "outcome": "read (targets/andre1874journal1901): simple substitution, 29 of 30 words; João Costa, PR #5247"
   },
   {
    "id": 13134,
@@ -94644,6 +94641,158 @@
    "prior_art": "29 Dec 2026: catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and print were not searched.",
    "ark": "",
    "scored": "sweep"
+  },
+  {
+   "id": 13168,
+   "counted": true,
+   "shelfmark": "Paris, BnF, Département des Manuscrits, Arabe 5099, ff. 110-111",
+   "language": "Arabic",
+   "region": "Other",
+   "cls": "C",
+   "links": [
+    {
+     "label": "Gallica, Arabe 5099 (view 112)",
+     "href": "https://gallica.bnf.fr/ark:/12148/btv1b10031950d/f112.item"
+    },
+    {
+     "label": "IIIF image, Arabe 5099, view 112",
+     "href": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10031950d/f112/full/max/0/default.jpg"
+    },
+    {
+     "label": "BnF Archives et manuscrits notice",
+     "href": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc32717t"
+    }
+   ],
+   "seen": "image",
+   "source": "Page-by-page sweep of the BnF Arabe manuscripts, Dec 2026; vetted 30 Dec 2026",
+   "needs_archive_scan": "no",
+   "outcome": "attempted, open",
+   "access_note": "Scan free on Gallica; gallica.bnf.fr is 403 to scripts, the openapi.bnf.fr IIIF route works.",
+   "year": 1550,
+   "date": "16th-century copy of a much older text",
+   "title": "Line of 23 unexplained signs in Jabir ibn Hayyan's Kitab al-Hasil (Arabe 5099)",
+   "correspondents": "text under the name of Jabir ibn Hayyan",
+   "place": "unknown",
+   "period": "unknown",
+   "folio_note": "f. 111r, Gallica view 112, left page; scattered signs on f. 110.",
+   "status": "Unread, attempted. Printed by Kraus in 1935 without a reading. Not established that the signs are a cipher (they may be magic characters or key marks), so kept as a lead on 30 Dec 2026.",
+   "why": "Signs in the running text of a Jabirian alchemical work, passed over in silence by its editor.",
+   "importance": 3,
+   "solvability": 1,
+   "difficulty": 5,
+   "score_note": "Too short and too varied to solve alone.",
+   "verify": "Other copies: Istanbul, Jarullah 1641, ff. 91-119; Tehran, Majlis 734 (from Kraus no. 323; neither seen).",
+   "prior_art": "open (checked 30 Dec 2026: DECODE search, cryptiana unsolved.htm and GL.htm, BnF notice, web searches; no reading found)",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 13169,
+   "counted": true,
+   "year": 1864,
+   "date": "8 June 1864",
+   "title": "Pollaky's numerical notice in The Times, A. C. F., 8 June 1864",
+   "correspondents": "Ignatius Pollaky → unknown",
+   "place": "London",
+   "language": "English (expected)",
+   "region": "Britain",
+   "period": "1801-1900",
+   "shelfmark": "The Times (London), 8 June 1864, personal notices",
+   "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32829965; ? = a worn figure, / = a new line: A. C. F. ruined. Not expected to survive. Provided according to your instructions. D. P., 10th of May. S. left no alternative but to repudiate. G. d D. 78. 543,0. 124.05, 39. 70. by to-morrow. Pollaky",
+   "cls": "B",
+   "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
+   "why": "One more notice of the series 6174 and 8654-8676. It has the same run as 8656, two days later.",
+   "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
+   "links": [
+    {
+     "label": "Newspapers.com page image (subscription)",
+     "href": "https://www.newspapers.com/image/32829965"
+    }
+   ],
+   "seen": "transcription only",
+   "source": "Issue #5477 (Tarruck Wheeler, with Claude), 30 Dec 2026; found in the Ciphers of The Times corpus",
+   "prior_art": "Not in the catalogue or in targets/ (searched 30 Dec 2026). The contributor did not find it in Clay 1881."
+  },
+  {
+   "id": 13170,
+   "counted": true,
+   "year": 1867,
+   "date": "21 May 1867",
+   "title": "Pollaky's numerical notice in The Times, Telegram No. 33, 21 May 1867",
+   "correspondents": "Ignatius Pollaky → unknown",
+   "place": "London",
+   "language": "English (expected)",
+   "region": "Britain",
+   "period": "1801-1900",
+   "shelfmark": "The Times (London), 21 May 1867, personal notices",
+   "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 33010962; ? = a worn figure, / = a new line: E . . May 15th. Telegram No. 33, read a. f. / 5,36 . 2097 . . 2351? . . . 175632? . . . / 0, 7362?,510 . . . 1543,189? . 90 . . . . . 421? / 400?, 7112 . . . 5 . 0 5732? . 3540? / (I shall start on my return journey the 25th inst.) POLLAKY",
+   "cls": "B",
+   "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
+   "why": "One more notice of the series 6174 and 8654-8676.",
+   "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
+   "links": [
+    {
+     "label": "Newspapers.com page image (subscription)",
+     "href": "https://www.newspapers.com/image/33010962"
+    }
+   ],
+   "seen": "transcription only",
+   "source": "Issue #5477 (Tarruck Wheeler, with Claude), 30 Dec 2026; found in the Ciphers of The Times corpus",
+   "prior_art": "Not in the catalogue or in targets/ (searched 30 Dec 2026). The contributor did not find it in Clay 1881."
+  },
+  {
+   "id": 13171,
+   "counted": true,
+   "year": 1867,
+   "date": "19 September 1867",
+   "title": "Pollaky's numerical notice in The Times, Reserve 3, 19 September 1867",
+   "correspondents": "Ignatius Pollaky → unknown",
+   "place": "London",
+   "language": "English (expected)",
+   "region": "Britain",
+   "period": "1801-1900",
+   "shelfmark": "The Times (London), 19 September 1867, personal notices",
+   "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32981267; ? = a worn figure, / = a new line: RESERVE 3. (375.) 128. 31. . . , (910.). (13.492) / 14.76 0,762. 423., (260) . . . 130 . . . . read 7,307 instead 07317 in last telegram. POLLAKY",
+   "cls": "B",
+   "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
+   "why": "One more notice of the series 6174 and 8654-8676. It corrects a group of an earlier telegram to 7,307, a group that 8662 has too.",
+   "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
+   "links": [
+    {
+     "label": "Newspapers.com page image (subscription)",
+     "href": "https://www.newspapers.com/image/32981267"
+    }
+   ],
+   "seen": "transcription only",
+   "source": "Issue #5477 (Tarruck Wheeler, with Claude), 30 Dec 2026; found in the Ciphers of The Times corpus",
+   "prior_art": "Not in the catalogue or in targets/ (searched 30 Dec 2026). The contributor did not find it in Clay 1881."
+  },
+  {
+   "id": 13172,
+   "counted": true,
+   "year": 1867,
+   "date": "22 November 1867",
+   "title": "Pollaky's numerical notice in The Times, Telegram N. 20, 22 November 1867",
+   "correspondents": "Ignatius Pollaky → unknown",
+   "place": "London",
+   "language": "English (expected)",
+   "region": "Britain",
+   "period": "1801-1900",
+   "shelfmark": "The Times (London), 22 November 1867, personal notices",
+   "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32984199; ? = a worn figure, / = a new line: TELEGRAM N. 20. 11. 67. 365. 871 .1,0752. / 6721?. (33) 140. 7. 621 9261 17 . . . 0733. 41163. (2). 277. 86?. / 2562?. Pollaky",
+   "cls": "B",
+   "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
+   "why": "One more notice of the series 6174 and 8654-8676.",
+   "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
+   "links": [
+    {
+     "label": "Newspapers.com page image (subscription)",
+     "href": "https://www.newspapers.com/image/32984199"
+    }
+   ],
+   "seen": "transcription only",
+   "source": "Issue #5477 (Tarruck Wheeler, with Claude), 30 Dec 2026; found in the Ciphers of The Times corpus",
+   "prior_art": "Not in the catalogue or in targets/ (searched 30 Dec 2026). The contributor did not find it in Clay 1881."
   }
  ]
 }

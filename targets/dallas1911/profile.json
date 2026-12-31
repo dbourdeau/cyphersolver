@@ -37,6 +37,76 @@
     "image_quality": "fair",
     "notes": "69 runs, 681 bigrams (1,362 letters, measured). Typing B (carbon, pp. 5-7) has struck-out and retyped blocks. Integration (13 Nov 2026): runs 1-26 and 39-51 compared with CEHM pp. 5, 6 and 2, all agree; one variant (run 43, -lk in typing A, -lw in typing B). The contributor's full transcription with the clear text (base typing A, B and BNM variants) is contributor/transcription.txt (gist, fetched 13 Nov 2026); A p. 1 (10 lines) and the struck-out block of B p. 5 checked against the CEHM images. transcription.txt keeps the issue's runs, which take typing B in runs 21, 30, 49."
    }
+  },
+  {
+   "id": "AFIM-429338-45",
+   "read": "not read",
+   "shelfmark": "Archivo de Don Francisco I. Madero, A.F.I.M. SH. 429338/45, in print: Epistolario, t. II (INEHRM, 2021), pp. 2185-2186",
+   "date": "1910-12-15",
+   "year": 1910,
+   "country": "Mexico",
+   "route": "unknown -> San Antonio, Texas",
+   "places": {
+    "from": "unknown",
+    "to": "San Antonio, Texas"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known."
+   },
+   "length": {
+    "tokens": 27,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "wheeler_2026-12/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/download/afim-epistolario-t-2/page/n1043_w1400.jpg",
+    "image_quality": "fair",
+    "notes": "The two passages compared with the printed pages (archive.org) in the review by an AI agent: they agree. The manuscript was not seen. No person has checked it."
+   }
+  },
+  {
+   "id": "BNM-Ms.M-79",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de México, Archivo Francisco I. Madero, Ms.M/79",
+   "date": "1911-04-05",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Madera, Chihuahua -> Bustillos, Chihuahua",
+   "places": {
+    "from": "Madera, Chihuahua",
+    "to": "Bustillos, Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known."
+   },
+   "length": {
+    "tokens": 119,
+    "distinct": 58,
+    "unit": "symbols",
+    "measured": true,
+    "file": "wheeler_2026-12/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://repositorio.unam.mx/contenidos/910",
+    "image_quality": "fair",
+    "notes": "Two leaves in pencil, compared with the 500-px scan in the review by an AI agent: they agree within the five doubtful signs that the contributor lists. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -86,7 +156,7 @@
    "AI agents (contributor's harness)"
   ],
   "first_date": "2026-11-13",
-  "last_date": "2026-11-13"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -161,8 +231,25 @@
    ],
    "what": "Issue #520, Dudout's pointer: period key card CEHM CMXV.16.1557.1 scan 4 fetched (plain http), transcribed (key_card_1557-1.tsv) and compared with key.tsv by script: 67 of 67 shared bigrams agree (54 table values and the 13 row/context/single values je, tx, hk, vz, jw, ho, yo, ño, yu, ñu, lz, jx, ti); bk and the typo readings hb, uo, js are not on the card; the card adds 14 bigrams. Strict recount over decryption.txt with card values as period key: 91 of 114 cipher words (79.8%, was 67); none of the emended words decodes without its emendation.",
    "result": "worked"
-  },
-  {"date": "2026-11-24", "kind": "literature search", "technique": ["other"], "what": "Write-up pass (maintainers' integration agent): sibling escalation re-checked from the repository only. The Oct 2026 CEHM sweep hits (research/latam_mexico/cehm_hits.json) were searched for other letters in the clave de Dallas: the only Dallas hit is this letter's own record (1370.1); no new sibling. The CEHM catalogue-wide search for \"Clave: la de Dallas\" is still the next step; the target stays in progress, no page.", "result": "failed"}
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up pass (maintainers' integration agent): sibling escalation re-checked from the repository only. The Oct 2026 CEHM sweep hits (research/latam_mexico/cehm_hits.json) were searched for other letters in the clave de Dallas: the only Dallas hit is this letter's own record (1370.1); no new sibling. The CEHM catalogue-wide search for \"Clave: la de Dallas\" is still the next step; the target stays in progress, no page.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Issue #5407 (Tarruck Wheeler, with Claude): two more messages in the same card, Madero to his wife, 15 December 1910 (catalogue 7281), and José Garibaldi to Madero, 5 April 1911 (BNM Ms.M/79). Full of slips: 0 of 4 and 10 of 21 cipher words exact.",
+   "result": "partial"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -202,6 +289,20 @@
     "note": "pointed to the period key card CEHM CMXV.16.1557.1 scan 4 as the clave de Dallas (67 of 67 shared bigrams agree)",
     "date": "2026-11-13",
     "source": "issue #520 (dbourdeau/cyphersolver), comment of 13 Nov 2026"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "identification",
+    "date": "2026-12-30",
+    "note": "Two more messages matched to the key card and deciphered as far as they go (issue #5407), with Claude.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5407"
+   },
+   {
+    "who": "minimumnz",
+    "role": "identification",
+    "date": "2026-12-10",
+    "note": "Reported the letter of 15 December 1910 and backed Ojinaga from other letters (issue #1678), with OpenAI Codex.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1678"
    }
   ],
   "texts": [
@@ -223,6 +324,38 @@
      "note": "The Spanish reading reads as continuous sentences and matches the English translation; the cipher words fit their clear sentences. 23 of 114 cipher words are holes by the read bar (emendations, bk not on the key card, typing A only, one hole), so the reading is coherent but in part (14 Nov 2026, after the key card)."
     },
     "note": "The contributor's own files, kept unchanged: contributor/transcription.txt (the whole letter, clear text and cipher runs, typing A with B and BNM variants) and contributor/decryption.txt (per run: raw decode, reading, witness notes, reasons for each emendation); gists on issue #520, fetched 13 Nov 2026."
+   },
+   {
+    "doc": "AFIM-429338-45",
+    "label": "15 December 1910, Madero to his wife",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "wheeler_2026-12/transcription.txt",
+    "decryption": "wheeler_2026-12/decryption.txt",
+    "reading": "wheeler_2026-12/reading.md",
+    "reading_section": "## 15 December 1910, Madero to his wife",
+    "translation": "wheeler_2026-12/translation.md",
+    "summary": "He will go to Ojinaga as soon as he can; he asks for help with a word he cannot decipher, which gives the name Casimiro Montalvo, Mier.",
+    "cipher_words": 4,
+    "holes": 4,
+    "read_share": 0.0,
+    "note": "0 of 4 cipher words straight from the card."
+   },
+   {
+    "doc": "BNM-Ms.M-79",
+    "label": "5 April 1911, José Garibaldi to Madero",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "wheeler_2026-12/transcription.txt",
+    "decryption": "wheeler_2026-12/decryption.txt",
+    "reading": "wheeler_2026-12/reading.md",
+    "reading_section": "## 5 April 1911, José Garibaldi to Madero",
+    "translation": "wheeler_2026-12/translation.md",
+    "summary": "He leaves tomorrow and will wait at the place named; Creighton should go out to stop the trains towards Juárez and bring some of them back.",
+    "cipher_words": 21,
+    "holes": 11,
+    "read_share": 0.476,
+    "note": "10 of 21 cipher words straight from the card."
    }
   ],
   "key_file": [

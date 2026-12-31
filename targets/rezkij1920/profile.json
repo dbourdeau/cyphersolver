@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "rezkij1920",
+ "title": "Red 6th Army, places of the radio stations, 17 November 1920 (keyword РЕЗКИЙ)",
+ "documents": [
+  {
+   "id": "9537",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664/3 pp. 15-19 and 23-27; I.301.8.665/1 pp. 40-42 (no. 351)",
+   "date": "17 November 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "staff of the Red 6th Army, 14:20",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 191,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=23",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor with an AI tool (issue #5429). The review did not see the scans: on 30 December 2026 the archive's site did not resolve and the Internet Archive refused requests."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from the table of the keyword РЕЗКИЙ (Polish bureau's rule); two pairs to a group, each followed by a figure of a running count 1-9, 0; then the additives 164320 and 023461 in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No gloss on the sheets and no reading found by the contributor (repository, catalogue vetting, web), or in the repository by the review (30 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None: the contributor states that nobody has proofread the work.",
+  "models": [
+   "Antigravity / Gemini (Google)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "The pencil reception copied and compared with the telegraph copy and a relay; lost figures restored from the copy that has them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "statistics",
+   "what": "The third and sixth figures of a group found to be a running count; the additives 164320 and 023461 follow.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "3,304 keyword tables scored; РЕЗКИЙ first. The word also stands in clear on the sheets.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Review: РЕЗКИЙ ranks 1 of 17,649 keyword tables (z 9.6); shuffled pairs -3.62 against -2.59.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "The review rebuilt the table from the rule and decoded every group: same letters as in the issue.",
+   "result": "worked"
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 369 tokens, 29 types, ru-stomoniakov-wiki order 4: reading -3.199 per letter; random keys -6.353 (z 9.3); key annealed onto shuffled ciphertext best -4.259 (mean -4.359, z 15.7); annealer on the real text -3.898. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "ru-stomoniakov-wiki", "file": "validation.tsv", "tokens": 369, "types": 29, "tokens_per_type": 12.72, "score": -3.199, "nulls": {"random keys": {"n": 200, "mean": -6.353, "sd": 0.338, "max": -5.457, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.359, "sd": 0.074, "max": -4.259, "z": 15.7, "p": 0.1429}}, "power": -3.898, "verdict": "pass", "notes": "claimed per-occurrence score -3.199; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -3.898"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": "key.json",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Count figures, additives and keyword found from the figures; the additives were already known from bureau sheets on other traffic, and the keyword stands in clear in the heading.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": ["key confirms", "matched control", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Transcription and comparison of the copies, key, reading and translation, with Antigravity / Gemini; CC BY 4.0, scripts MIT.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5429"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "The keyword-table rule (I.301.8.631/1 p. 80) and the same additives on Majkop traffic."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-13",
+    "note": "Catalogue entry 9537."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9537",
+    "label": "Red 6th Army, places of the radio stations, 17 November 1920",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "read in part",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 59,
+    "holes": 22,
+    "read_share": 0.627119,
+    "summary": "The radio office of the 6th Army reports where the staffs of its divisions stand after the battle for the Crimea, and that reports are late because a station is silent and there is no wire.",
+    "note": "Counted on reading.md: a word with any bracketed letter is a hole.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5429 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A clear list of staffs and places, whole sentences at the end; 37 of 59 words exact, the other words one figure away."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "22 words with a wrong figure",
+    "blocker": "needs-physical-access",
+    "detail": "The four copies agree on the wrong figures; only the sender's own copy could settle them."
+   },
+   {
+    "item": "The word after латышской, and the full form of скарад",
+    "blocker": "too-short",
+    "detail": "No other message with them was found."
+   }
+  ],
+  "fraction_read": 0.627119,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "37 of 59 cipher words in reading.md come out exactly (review count, 30 Dec 2026)."
+ }
+}

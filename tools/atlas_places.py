@@ -15,6 +15,11 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Acapulco': [16.86, -99.88],
+    'Actopan': [20.27, -98.94],
+    'Colima': [19.24, -103.73],
+    'Ciudad Victoria': [23.73, -99.15],
+    'Zaragoza (Coahuila)': [28.5, -100.92],
     'Grocka': [44.67, 20.72],  # garachanine1876
     'Trabzon': [41.005, 39.72],  # alifuad1921d
     'Rehovot': [31.894, 34.812],  # bialik1929

@@ -85,7 +85,7 @@
     "source": "Period glosses in letters over the first two cipher lines and over a few words lower down (issue #5191)."
    },
    "length": {
-    "tokens": 1063,
+    "tokens": 1064,
     "unit": "symbols",
     "measured": true,
     "distinct": 82,
@@ -291,6 +291,12 @@
    "kind": "verification",
    "what": "Both decode as posted. The key tables were joined; the plain oval is h, which gives cheual on f. 151v. Five places of f. 54 are doubted and left as sent.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "f. 54: five places corrected (lequel, quilz twice, mal, monferrant, a struck a). Proposed by the review from the scans (four) and found by the contributor (the fifth); he agrees with all after a second look (issue #5191). 236 of 256 to 240 of 255 words.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -360,15 +366,15 @@
    {
     "who": "johansson",
     "role": "solution",
-    "note": "All four letters transcribed and read (1197 of 1263 words after review), the key joined and extended (z, x, h, f, ff signs, Mr, vous, nous, qui); assisted by Google Gemini; issues #4911, #4912, #5191 and #5192",
+    "note": "All four letters transcribed and read (1201 of 1262 words after review), the key joined and extended (z, x, h, f, ff signs, Mr, vous, nous, qui); assisted by Google Gemini; issues #4911, #4912, #5191 and #5192",
     "date": "2026-12-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5191"
    }
   ],
-  "fraction_read": 0.9477,
+  "fraction_read": 0.9517,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "johansson/replay.py: ff. 151r-152r 738 of 777, f. 24r 124 of 128, f. 54r-v 236 of 256, f. 85r 99 of 102 cipher words. Class read in part because ff. 151r-152r and f. 54 are under 95%.",
+  "fraction_read_source": "johansson/replay.py: ff. 151r-152r 738 of 777, f. 24r 124 of 128, f. 54r-v 240 of 255, f. 85r 99 of 102 cipher words. Class read in part because ff. 151r-152r and f. 54 are under 95%.",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -427,15 +433,15 @@
     "translation": "johansson/translation_f54.txt",
     "state": "read in part",
     "language": "fr",
-    "cipher_words": 256,
-    "holes": 20,
-    "read_share": 0.9219,
+    "cipher_words": 255,
+    "holes": 15,
+    "read_share": 0.9412,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5191 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "A connected report on Perigueux, La Rochefoucauld and Montauban with a few slips. 236 of 256 words exact; five places of the transcription are doubted (NOTES.md). No person has checked it."
+     "note": "A connected report on Perigueux, La Rochefoucauld and Montauban with a few slips. 240 of 255 words exact after the five corrections of 30 December 2026 (NOTES.md). No person has checked it."
     },
     "summary": "Matignon warns the King of an enterprise on Perigueux led by Brantome for the king of Navarre, and of a meeting of the churches at Montauban on 15 March."
    },
@@ -490,7 +496,7 @@
   ],
   "gaps": [
    {
-    "item": "f. 54r-v: the five places of \"Transcription doubts\", and the lines not compared with the scan",
+    "item": "f. 54r-v: the lines not compared with the scan by a second reader",
     "blocker": "workable",
     "detail": "a second reader compares the signs with Gallica views f60 and f61"
    },

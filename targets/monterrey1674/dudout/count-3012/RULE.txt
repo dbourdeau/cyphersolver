@@ -1,0 +1,16 @@
+monterrey1674, 30/12/2026. RULE, written before the systematic search below was run.
+Already seen before this rule was written, so not blind to it: the places of ~17 (307R l22, 290R l25), of ~z, ~11, ~46, 78, ~85, ~82.
+FACT: none of the five letters under the bar (9 May, 29 June, April f. 337, September f. 247, 29 April) has a clear of the time
+(NOTES.md, profile.json, Inventario VII, all 588 images paged). So no hole can be closed by "a clear of the same message" (#4889).
+The clear of another letter never gives a word here. It can only give the VALUE of a sign, as for the rest of the key.
+A hole is proposed as read by the key only if:
+ 1. the hole's word is spelled entirely by its own groups, all others with their key v6 value;
+ 2. the one sign with a new value stands in a letter of 1674 that has a clear of the time, where the readers of the cipher agree
+    on it without a doubt mark, and the groups on both sides are fixed by the clear with their key v6 values;
+ 3. no place seen without doubt contradicts the value;
+ 4. the sign in the hole itself is not in dispute between readers.
+A value taken from the sense of the letters without a clear (74 = x, ~e = i, 123 = campan-) is never enough.
+Signs judged on Brice Dudout's sheet MY1-3012 stay as they are. In doubt the hole stays.
+CONTROL (seed 3012): 20 codes with at least 4 aligned places and a key v6 value that is not null; one place of each drawn at random:
+is the value at that single place the key value? This measures how far a value seen at one place can be trusted.
+HOLES before: python3 -I scripts/judge.py ... --list, saved in HOLES.tsv.

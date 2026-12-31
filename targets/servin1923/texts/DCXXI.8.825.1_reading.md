@@ -24,7 +24,7 @@
 | p5.03 | y | ⟦financiero⟧ | no son más que uno |
 | p5.04 | señor | ⟦ocon⟧ | es a quien corresponden |
 | p5.05 | es a quien corresponden | ⟦las finanzas⟧ | ; y por otra parte |
-| p5.06 | desautorizaba Ud. al señor | ⟦{ocon/ocon}⟧ | para arre- |
+| p5.06 | desautorizaba Ud. al señor | ⟦ocon⟧ | para arre- |
 | p5.07 | glar | ⟦las finanzas⟧ | y que Ud. |
 | p6.01 | visita a su casa. El señor | ⟦garza⟧ | al |
 | p6.02 | al | ⟦dape me⟧ | preguntó desde luego por Ud. |
@@ -33,3 +33,5 @@
 | p7.02 | vez que se obtuvo algo de | ⟦eu⟧ | y eso con un elevadísimo rédito |
 | p9.01 | esperar el asunto del señor | ⟦ocon⟧ | que será resuelto |
 | p9.02 | pues el del señor | ⟦villar⟧ | caso de resolverse tardará |
+
+p5.06: the first figure of 33 is written over another; a person chose the shape 3 (30 Dec 2026). See the notes, "Six doubted figures compared by a person".

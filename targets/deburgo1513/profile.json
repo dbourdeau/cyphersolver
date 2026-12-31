@@ -1,8 +1,43 @@
 {
  "schema_version": 1,
  "target": "deburgo1513",
- "title": "Andrea de Burgo's cipher of 1513-1515 (HHStA RK Maximiliana 29-3-19 and 32-2-6): key from the clear copy of 33-2-29, decoded, not read",
+ "title": "Andrea de Burgo's cipher of 1513-1515 (HHStA RK Maximiliana 32-2-6 and 29-3-19): archival syllabary key (44-4-89 fol. 385r)",
  "documents": [
+  {
+   "id": "32-2-6",
+   "read": "read in part",
+   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 32-2-6 (AIS ID 4622394), view 16",
+   "date": "1514-08-02",
+   "year": 1514,
+   "country": "Italy",
+   "route": "Andrea de Burgo (Milan) -> Maximilian I",
+   "places": {
+    "from": "Milan",
+    "to": "unknown"
+   },
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear extract of the time on views 6-10; it stops before the last cipher passage (view 16).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 376,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/32-2-6_view16_fol385r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.archivinformationssystem.at/detail.aspx?ID=4622394",
+    "image_quality": "fair",
+    "notes": "Blind copy by Brice Dudout's agent (27 Dec 2026); reconciled against AIS scan 16 (SIZE=200) with fol. 385r open (29 Dec 2026, 43 diff rows in transcription/32-2-6_view16_diff.tsv), plus a second keyless blind copy (transcription/32-2-6_view16_blind2.txt). Conservative primary count uses only words strictly unchanged from the 27 Dec blind copy (69/102). No person has checked the images."
+   }
+  },
   {
    "id": "29-3-19",
    "read": "not read",
@@ -34,96 +69,70 @@
     "by": "llm from images",
     "source": "https://www.archivinformationssystem.at/detail.aspx?ID=4602080",
     "image_quality": "poor",
-    "notes": "Only ten lines of view 4 and the notes between the lines were copied, once, by agents without the key. No person has checked them."
-   }
-  },
-  {
-   "id": "32-2-6",
-   "read": "not read",
-   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 32-2-6 (AIS ID 4622394), view 16",
-   "date": "1514-08-02",
-   "year": 1514,
-   "country": "Italy",
-   "route": "Andrea de Burgo (Milan) -> Maximilian I",
-   "places": {
-    "from": "Milan",
-    "to": "unknown"
-   },
-   "language": "Latin",
-   "pages": 1,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "separate folio"
-    ],
-    "source": "Clear extract of the time on views 6-10; it stops before the last cipher passage (view 16).",
-    "partial": true
-   },
-   "length": {
-    "tokens": 376,
-    "unit": "symbols",
-    "measured": true,
-    "file": "transcription/32-2-6_view16.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://www.archivinformationssystem.at/detail.aspx?ID=4622394",
-    "image_quality": "fair",
-    "notes": "The 15 cipher lines of view 16 were copied once by an agent without the key; 20 signs unclear. No person has checked them."
+    "notes": "Only ten lines of view 4 and the notes between the lines were copied, once, by agents without the key (Brice Dudout, 27 Dec 2026). No person has checked them."
    }
   }
  ],
  "system": {
   "types": [
-   "homophonic"
+   "syllabic",
+   "homophonic",
+   "nomenclator"
   ],
-  "summary": "Arbitrary signs for letters, many signs for each letter, vowels often left out, a few signs for syllables and words, some code words in plain letters (alpha = the Swiss).",
+  "summary": "Full CV-syllabary (ba..tu, plus ter/tra/tre/tri/tur/ud/um) with single-letter homophones, doubled-consonant signs (cc..tt), nulls (nichts), and nomenclator signs and cover words (alpha = Helvetii, equum = Francie, boxplus = pro, lozenge = matrimonium, galli = pax, subtiliter = Galli), documented on HHStA RK Maximiliana 44-4-89 fol. 385r.",
   "symbol_kind": "symbols",
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 163,
   "homophones": {
    "used": true
   },
   "nomenclator": {
    "present": true,
-   "entries": "unknown",
+   "entries": 17,
    "kinds": [
     "names",
-    "word parts"
+    "word parts",
+    "titles"
    ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": true,
+   "count": 6
   },
   "key_order": "not applicable",
-  "word_division": "unknown",
+  "word_division": "partial",
   "diacritics": {
-   "used": "unknown"
+   "used": true,
+   "note": "Overbars, crossbars, dots, and tail strokes distinguish consonant homophones, doubled consonants, and CV syllables."
   }
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No reading found of 29-3-19 or of the last passage of 32-2-6 (searches in NOTES.md; DECODE not consulted). 33-2-29 and the rest of 32-2-6 have clear texts of the time.",
-   "found": "before attempt",
-   "used": false
+   "where": "No earlier reading found for 32-2-6 view 16 or 29-3-19 (searches in NOTES.md; DECODE not consulted). A 19th-century archival key sheet for de Burgo's cipher (reconstructed from his 25 Nov 1513 letter to Matthäus Lang) survives in HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312).",
+   "found": "during attempt",
+   "used": true
   },
   "inputs": [
    "images",
+   "key from archive",
    "known plaintext"
   ],
-  "attack": "known plaintext",
-  "human_role": "Brice Dudout chose the letters and set the rules; Claude agents copied the signs and the clear text, built the key and ran the tests. No person has checked the images.",
+  "attack": "key from archive",
+  "human_role": "Brice Dudout chose the 1513-1515 letters and set the initial rules (27 Dec 2026); Andrew Beling directed the archival key search, transcription of fol. 385r, reading of 32-2-6 view 16, and verification (29 Dec 2026). AI agents copied the signs, transcribed the archival key sheet, decoded, and ran all checks. No person has checked the images.",
   "tools": [
    "decode.py",
+   "scripts/decode_fol385r.py",
+   "scripts/count.py",
+   "replay.py",
    "tests/run.py",
    "tests/score.c",
    "tests/lm.py"
   ],
   "models": [
-   "claude-opus-5-6"
+   "AI agents"
   ],
   "first_date": "2026-12-27",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -132,7 +141,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "Key built from 33-2-29 views 2-3 against the clear copy of the time (view 13).",
+   "what": "Consonant-level partial key built from 33-2-29 views 2-3 against the clear copy of the time (view 13).",
    "result": "worked"
   },
   {
@@ -150,45 +159,124 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Test A, criterion written before: letter pairs on ten lines of 29-3-19 view 4; above all 200 shuffled keys, z 3.2 where 5 was required. Fail.",
+   "what": "Test A on 29-3-19 view 4 (z 3.2, 5 required) and Test 2 on 32-2-6 view 15 (0.834, 0.85 required) failed with the consonant-only key.",
    "result": "failed"
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Archival key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312, 156 entries, 25 Nov 1513) found and transcribed to key_fol385r.tsv (163 rows: 157 fol. 385r rows incl. l and 6 signs from the 33-2-29 / 32-2-6 view 15 clear copies in this folder), revealing the full CV-syllabary, nulls, and nomenclator.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
    "kind": "verification",
    "technique": [
     "statistical test"
    ],
-   "what": "Test 2, criterion written before: 32-2-6 view 15 against the clear extract of the time; 0.834 of 511 letters, best shuffled key 0.546; 0.85 was required. Fail.",
+   "what": "Held-out Test 1 (33-2-29 view 5 unmodified blind copy) with key_fol385r.tsv: 0.9199 on 537 decoded letters, best of 200 shuffled keys 0.5947 (margin +0.3252). Pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out Test 2 (32-2-6 view 15 unmodified 27 Dec blind copy) with key_fol385r.tsv: 0.8069 on 725 decoded letters, best of 200 shuffled keys 0.5974 (margin +0.2095). Fail (below both 0.85 bar and +0.30 margin).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied key_fol385r.tsv to 32-2-6 view 16: 69/102 (67.6%) strictly unchanged from the 27 Dec blind copy and unmarked (78/102 = 76.5% accepting verbatim ?(...) shape descriptions; 95/102 = 93.1% in the key-open reconciled copy), logging all 43 diff rows in transcription/32-2-6_view16_diff.tsv and adding a fresh keyless blind second copy in transcription/32-2-6_view16_blind2.txt.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Statistical validation (docs/_validate.py, model la-letters) passed on 32-2-6 view 16 (368 read tokens, 523 letters, 0.0% polyphony, z=7.9 random, z=6.7 shuffled refit). Key replay (docs/_replay.py --check) reproduces all 15 lines with 0 silent and 0 dropped differences (0.0% unmarked).",
+   "result": "worked"
   }
  ],
  "outcome": {
   "provenance": "contributed",
-  "class": "not read",
-  "key": "partial",
-  "key_file": "key.tsv",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key from the clear copy of the time in 33-2-29; it holds on another page of that letter. The letters of 1513 and 1514 decode in places but do not read as sentences.",
+  "class": "read in part",
+  "fraction_read": 0.6765,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/count.py: 69/102 (67.6%) cipher words strictly unchanged from Brice Dudout's 27 Dec 2026 blind copy and unmarked (33 holes: 7 strict holes + 26 words with diffs in 32-2-6_view16_diff.tsv). Accepting verbatim ?(...) blind descriptions gives 78/102 (76.5%); the key-open reconciled copy 32-2-6_view16_fol385r.txt gives 95/102 (93.1%, 7 strict holes).",
+  "key": "recovered",
+  "key_file": "key_fol385r.tsv",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Archival syllabary key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312, 19th-century reconstruction from Andrea de Burgo's 25 Nov 1513 letter to Matthäus Lang), corroborated by the contemporary clear copies of 33-2-29 and 32-2-6.",
+  "key_evidence": "Archival key table HHStA RK Maximiliana 44-4-89 fol. 385r (156 entries) plus held-out blind Test 1 on 33-2-29 view 5 (0.9199 on 537 letters vs 0.5947 control).",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": [
-   "contemporary decipherment"
+   "contemporary decipherment",
+   "statistical test"
   ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "pass",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 368,
+   "types": 81,
+   "tokens_per_type": 4.54,
+   "score": -2.156,
+   "nulls": {
+    "random_keys": {
+     "n": 200,
+     "mean": -4.523,
+     "sd": 0.299,
+     "max": -3.717,
+     "z": 7.9,
+     "p": 0.005
+    },
+    "shuffled_refit": {
+     "n": 6,
+     "mean": -2.607,
+     "sd": 0.067,
+     "max": -2.539,
+     "z": 6.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.473,
+   "notes": "32-2-6 view 16 decoded strictly with key_fol385r.tsv (368 read tokens, 8 unread, 81 types, 523 letters, 0.0% polyphony)."
+  },
   "credits": [
    {
     "who": "dudout",
     "role": "new cipher",
     "date": "2026-12-27",
-    "note": "First work on these letters here; the shelfmarks stood in leads 889 and 890."
+    "note": "First work on 33-2-29, 32-2-6, and 29-3-19 here; blind transcriptions, clear-text copies, and consonant-level key."
    },
    {
-    "who": "dudout",
-    "role": "transcription",
-    "date": "2026-12-27",
-    "note": "Copies of the signs and of the clear texts, key and tests, by Claude agents for Brice Dudout."
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-29",
+    "note": "Located archival syllabary key sheet HHStA RK Maximiliana 44-4-89 fol. 385r (AIS ID 1814312), transcribed key_fol385r.tsv, image-verified and read 32-2-6 view 16, and ran replay and statistical validation."
+   },
+   {
+    "who": "hhsta-archivist-19c",
+    "role": "key or decipherment used",
+    "date": "19th century",
+    "note": "19th-century archival syllabary key sheet in HHStA RK Maximiliana 44-4-89, fol. 385r (AIS ID 1814312), reconstructed from Andrea de Burgo's 25 November 1513 letter to Matthäus Lang."
    },
    {
     "who": "contemporary",
@@ -199,25 +287,51 @@
   ],
   "gaps": [
    {
+    "item": "32-2-6 view 16, 26 unmarked words differing from the 27 Dec 2026 blind copy (9 verbatim ?(...) descriptions + 17 relabellings/splits)",
+    "blocker": "illegible",
+    "detail": "Fine pairs (c/C:, x/Xlo, three/threeplus, ob/ib, sl/beta, qo/q=) were not reliably separated blind on the SIZE=200 scan (confirmed by transcription/32-2-6_view16_blind2.txt); higher-resolution scans and a trained visual-exemplar blind copy would settle them."
+   },
+   {
+    "item": "32-2-6 view 16, L1 [..]n[..]dia and L5 ce[..]tmoolomeo",
+    "blocker": "illegible",
+    "detail": "Horizontal fold crease (L1) and faded ink (L5); higher-resolution or raking-light imaging of the original leaf needed."
+   },
+   {
+    "item": "32-2-6 view 16, L6 acce[p]erunt",
+    "blocker": "illegible",
+    "detail": "Writer's own strikeout on the manuscript leaf."
+   },
+   {
+    "item": "32-2-6 view 16, L6 Co[l]omnam and pr[a]ticam",
+    "blocker": "open-codes",
+    "detail": "Omitted crossbar on 8- (scribal slip) and ox = pri used for pra (no pra row on fol. 385r); both kept honestly marked as strict holes."
+   },
+   {
+    "item": "32-2-6 view 16, L10 ?(st) and L12 ?(13)",
+    "blocker": "open-codes",
+    "detail": "Two signs not listed on fol. 385r; a glossed occurrence in another de Burgo dispatch would settle them."
+   },
+   {
     "item": "29-3-19, all cipher passages",
     "blocker": "illegible",
     "detail": "Stains and ink from the other side; the signs need two blind copies from better images."
-   },
-   {
-    "item": "32-2-6 view 16, last passage",
-    "blocker": "not-attempted",
-    "detail": "A second blind copy and a new test on view 14 against the clear extract."
    }
   ],
   "texts": [
    {
-    "doc": "32-2-6",
+    "doc": "32-2-6", "reading_review": {"grade": "B", "by": "PR review of #5180 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read all 15 lines: connected Latin sentences on the Crema expedition, Prospero Colonna and Renzo da Ceri. 69 of 102 words on the strict count from the blind copy, 95 of 102 in the copy made with the key."},
     "label": "2 August 1514, view 16, last cipher passage",
-    "state": "decoded, not read",
+    "state": "read in part",
     "language": "la",
-    "transcription": "transcription/32-2-6_view16.txt",
-    "decryption": "decryption.txt",
-    "note": "Word proposals in draft_words.md; none is graded sure."
+    "transcription": "transcription/32-2-6_view16_fol385r.txt",
+    "decryption": "decryption_fol385r.txt",
+    "reading": "reading_32-2-6_view16.md",
+    "translation": "translation_32-2-6_view16.md",
+    "read_share": 0.6765,
+    "cipher_words": 102,
+    "holes": 33,
+    "summary": "Andrea de Burgo reports to Maximilian I that after August pay for the army besieging Crema was raised, opponents tried to derail the expedition and a secret parley with Venetian commander Renzo da Ceri failed over distrust of imperial intentions, before Paulus de Laude's letters steadied affairs against Milanese 'evil spirits'.",
+    "note": "Conservative primary figure: 69 of 102 cipher words (67.6%, 33 holes) strictly unchanged from Brice Dudout's 27 Dec 2026 blind copy and unmarked; 78 of 102 (76.5%) accepting verbatim ?(...) blind descriptions; 95 of 102 (93.1%, 7 strict holes) in the key-open reconciled copy 32-2-6_view16_fol385r.txt (368/376 tokens mapped, 97.9%; docs/_validate.py pass z=7.9/6.7)."
    },
    {
     "doc": "29-3-19",
@@ -226,9 +340,9 @@
     "language": "la",
     "transcription": "transcription/29-3-19_view4.txt",
     "decryption": "decryption.txt",
-    "note": "Word proposals in draft_words.md; none is graded sure."
+    "note": "Brice Dudout's 27 Dec 2026 blind copy and consonant-level decode preserved unchanged; word proposals in draft_words.md, none graded sure."
    }
   ],
-  "notes": "The verification is of the key, on a held-out page of 33-2-29 against the clear copy of the time (pass). The same test on 32-2-6 view 15 failed (0.834, 0.85 required). No reading of 29-3-19 or 32-2-6 view 16 is claimed."
+  "notes": "Archival syllabary key HHStA RK Maximiliana 44-4-89 fol. 385r (key_fol385r.tsv) applied to 32-2-6 view 16: conservative primary count 69/102 (67.6%, 33 holes) strictly unchanged from the 27 Dec blind copy and unmarked (78/102 = 76.5% accepting verbatim ?(...) blind descriptions; 95/102 = 93.1% in the key-open reconciled copy 32-2-6_view16_fol385r.txt); docs/_validate.py pass (z=7.9 random, z=6.7 shuffled refit, 0.0% polyphony), docs/_replay.py --check pass (0 silent, 0 dropped, 0.0% unmarked). Held-out Test 1 passes (0.9199); Held-out Test 2 fails (0.8069 < 0.85, margin +0.2095 < 0.30). All 27 frozen files of Brice Dudout's MANIFEST.sha256 remain byte-identical; 29-3-19 stays decoded, not read."
  }
 }

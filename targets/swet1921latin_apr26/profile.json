@@ -66,10 +66,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "Listed as undeciphered by the WWI Cipher Repository (catalogue 12679). Order 059 was already in Russian SWET targets/swet1921/pool.tsv (not in targets/swet1921_latin/orders.tsv); the German table was in targets/swet1921_latin/key.tsv. David Oranchak has a transcript of the Polish copy (catalogue 9076, 21 Dec 2026) and lists it as not read."
+   "where": "Listed as undeciphered by the WWI Cipher Repository (catalogue 12679). Order 059 was already in Russian SWET targets/swet1921/pool.tsv (not in targets/swet1921_latin/orders.tsv); the German table was in targets/swet1921_latin/key.tsv. David Oranchak has a transcript of the Polish copy (catalogue 9076, 21 Dec 2026) and lists it as not read. George Lasry's German reading of no. 291 was on ww1ciphers.com (https://www.ww1ciphers.com/m/9413) on 27 December 2026 (site commit f17e5c9eb, 27 Dec 2026 09:30 UTC), before our pull request 4485, opened 27 Dec 2026 19:47 UTC; it was not used here."
   },
   "inputs": [
    "transcription",
@@ -133,12 +133,18 @@
    "kind": "transcription",
    "what": "Review: the Polish copy (catalogue 9076) found to be the same radiogram; eight groups taken from its transcript and one from the contributor's reading of the film. 72 instead of 65 of 84 words stand whole.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): our pull request 4485, opened 27 Dec 2026 19:47 UTC confirmed with gh; his ww1ciphers reading (f17e5c9eb, 27 Dec 2026 09:30 UTC) came first; credited as prior solution, first_break set to false.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
-  "first_break": true,
+  "first_break": false,
   "method": "read with known key",
   "method_basis": "Matched existing Russian SWET column order 059 (targets/swet1921/pool.tsv, first application to SWET-Latin) with the frozen SWET-Latin table (targets/swet1921_latin/key.tsv), resolved 2 surplus groups in Block 3, and supplied independent 2nd-witness confirmations for 62=fi and 93=x.",
   "key_file": "key.json",
@@ -192,6 +198,13 @@
     "date": "2026-12-21",
     "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/swet_open/transcripts/9076.txt",
     "note": "transcript of the Polish copy, CAW-WBH I.301.8.660/4 p. 34"
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12-27",
+    "source": "https://www.ww1ciphers.com/m/9413",
+    "note": "German reading of no. 291 on the WWI Cipher Repository (ww1ciphers.com), site commit f17e5c9eb, 27 Dec 2026 09:30 UTC as George Lasry gives it, before our pull request 4485, opened 27 Dec 2026 19:47 UTC. Not used in our reading. Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
    }
   ],
   "texts": [

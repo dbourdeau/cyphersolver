@@ -1,0 +1,12 @@
+doc	position	cipher_unit	our_value	his_value	verdict	basis
+10642	slots 1-5	пропу (91 14 87 36 88)	[?прошу]	про[ш]у	plausible	restores 36 = ш; key reads 36 = п at all 36 occurrences (купюры in this wire)
+10642	slots 6-14	немедлено	[?немедленно]	немедлен[н]о	plausible	inserts a letter the ciphertext lacks
+10642	slots 42-51	желателюно (65 = ю)	[?желательно]	желател[ь]но	plausible	restores 65 = ь; key reads 65 = ю at all 11 occurrences
+10642	slots 65-67	ачк (42 73 59)	[?так] [?как]	[т]чк (stop)	plausible	restores 42 = т; key reads 42 = а at all 46 occurrences; read differently from ours
+10642	slots 68-82	казна + деиствавча (71 = д)	казна […]	казна[ч]еиства в	plausible	restores 71 = ч (key д, 48 occurrences); final в is key-given but its word boundary rests on an unread run
+10642	slots 83-91	они мегети	[…] […]	[…] и	plausible	final и is key-given (24 = и) but its word boundary rests on an unread run
+10642	slots 97-106	шотрепаных (26 = ш)	[?потрепанных]	[п]отрепаных	plausible	restores 26 = п; key reads 26 = ш at all 17 occurrences
+10642	slots 112-121	произвесты (34 = ы)	[?произвести]	произвест[и]	plausible	restores 34 = и; key reads 34 = ы at all 24 occurrences
+10642	slots 122-126	нхгде (96 = х)	[?негде]	н[е]где	plausible	restores 96 = е; key reads 96 = х at all 18 occurrences
+10642	slots 131-136	посфму (83 = ф)	[?посему]	пос[е]му	plausible	restores 83 = е; key reads 83 = ф at all 8 occurrences
+10642	slots 154-158	тч??? (50 00 00)	. (service)	тч[к]	plausible	service word, not counted; 50 unvalued

@@ -1,0 +1,27 @@
+falces1680: rule for the count of 30 December 2026, written before the holes were decided one by one.
+
+Known beforehand. The folder had been read in full: the notes, the readings with their brackets, period.txt,
+second_copy.txt, insert_check.tsv and the original key sheet. This is a fixed criterion, not a blind one.
+
+Holes. The 64 words with a bracket in texts/*/reading.txt, listed with their signs in HOLES.tsv (27 + 10 + 27).
+The number of words (452, 246, 308) and the 942 words read by the table are kept as published by extended.py.
+
+(a) A hole is closed BY THE KEY when a sign of the word has, on the original sheet (original_key_agr2560), a value
+    marked "sure" that the reconstructed table lacks; the sign carries no question mark in cipher.txt and is not cut
+    at the edge; and the word is then a complete Spanish word that fits its place. A difference of spelling is allowed.
+(b) A hole is closed BY THE CLEAR COPY OF THE TIME (rule of Daniel Bourdeau, #4889) when all of this is true:
+    1. the office insert of the same letter has a word at that place, and the words next to it on both sides are the
+       same in cipher and insert (difference of spelling or abbreviation allowed);
+    2. copies A (period.txt) and B (second_copy.txt) agree on the word, or insert_check.tsv settled it on the image;
+    3. each binding sign fits: the letters it gives stand together, and in order, in the clear word. Folding: u v b;
+       i j y; c ç z; m n; doubled letters; h dropped. 70 (lla) counts as ll before a vowel sign, because neither the
+       sheet nor the table has a sign for llo.
+       NOT binding: a sign with a question mark in cipher.txt; the last sign of a line on the pages whose edge runs
+       into the binding (571L, 574L, 780L, 783L), which may be the visible part of a longer sign; and the sign
+       15 in j[u]ycio (574L23) and [una] (617R02), recorded as 15 or 17 in choices.tsv and NOTES.md before this count.
+(c) Otherwise the hole stays. A bracket for which the insert has no word stays a hole.
+
+Three counts, for each letter and in all: reconstructed table; original or reconstructed key; key or clear copy.
+Checked too: the words next to each hole; every place where the sheet contradicts the table; 20 words read by the
+table, drawn at random (Python random.Random(3012).sample over the 942 in reading order), against the insert.
+A word lost by these checks is reported as a loss.

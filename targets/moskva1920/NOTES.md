@@ -1,6 +1,6 @@
 # Catalogue 12220 · 14th Army order of 23 December 1920, keyword МОСКВА
 
-Status: in progress. Read in part, 279 of 403 words (69.2%); under the 80% needed for a write-up while gaps can still be worked. Key recovered by Tarruck Wheeler (issue #3606, PR #4003); full witness collation (Part 4 + Parts 5–7), marked Russian reading (`reading_2026-12-26.md`), English translation (`translation.md`), key replay (`replay.py`, `replay.json`, `replay.tsv`, `0.0%` unmarked), and 5,000-trial controls (`control.py`) completed on 26 December 2026 (`agp1p7`). Key replay reproduces **279 of 403 words exact (69.2%)** and **2,490 of 2,711 letter-units exact (91.8%)**, with 117 marked words, 7 unread words across 4 sized holes, 0 open codes, and 0 unmarked differences.
+Status: in progress. Read in part, 287 of 403 words (71.2%); under the 80% needed for a write-up while gaps can still be worked. Key recovered by Tarruck Wheeler (issue #3606, PR #4003); full witness collation (Part 4 + Parts 5–7), marked Russian reading (`reading_2026-12-26.md`), English translation (`translation.md`), key replay (`replay.py`, `replay.json`, `replay.tsv`, `0.0%` unmarked), and 5,000-trial controls (`control.py`) completed on 26 December 2026 (`agp1p7`). On 30 December 2026 Tarruck Wheeler sent the station 11 pencil reception of Part 4 (664/1 pp. 127-136), which makes eight more words exact. Key replay reproduces **287 of 403 words exact (71.2%)** and **2,500 of 2,711 letter-units exact (92.2%)**, with 109 marked words, 7 unread words across 4 sized holes, 0 open codes, and 0 unmarked differences.
 
 ## The documents
 
@@ -8,10 +8,12 @@ The Polish typed copies of the traffic of 5LCH and 5ZU to 7CO, CAW-WBH I.301.8.6
 no. 1651, 23 December, 16.05 to 19.30), 14 segments and 691 group positions in `transcription.tsv`. PR #4003 (25 Dec 2026) put
 back three typed rows (42 positions) and corrected 14 digits; `corrections.tsv` gives old group, new group, page and basis.
 `pencil_receptions.tsv` has the handwritten receptions of 664/2 pp. 2-7 and 16-20, group by group. S6 repeats groups of
-S1 to S3 and adds no text. Not yet transcribed: the pencil reception in 664/1 pp. 127-136.
+S1 to S3 and adds no text. `pencil_receptions_664_1.tsv` (30 Dec 2026) has the reception of station 11, 664/1 pp. 127-136,
+sheets 686/I to 686/X headed "4 czast", signed off on 23 December at 14.45: 347 entries, Part 4 again. Lined up with the 341
+groups of `P4a`-`P4e` by script, 198 are the same figure for figure.
 
 `alignment.tsv` (909 groups across 15 non-duplicated segments in order of the text) collates `transcription.tsv` and
-`pencil_receptions.tsv` verbatim without inventing any digits: Part 4 (`P4a`–`P4e`, pencil pp. 2–5, with `P4d_S5` collated
+`pencil_receptions.tsv` (and, for eight groups, `pencil_receptions_664_1.tsv`) verbatim without inventing any digits: Part 4 (`P4a`–`P4e`, pencil pp. 2–5, with `P4d_S5` collated
 against typed `S5` p. 41) followed by Parts 5–7 (`S1`–`S4`, `S7`–`S8`, `S13`, `S14` collated with `S9`, `S10`, and `S15`
 collated with `S11`).
 
@@ -70,8 +72,10 @@ In continuous order of its lettered/numbered clauses:
 Tarruck Wheeler's original passages (`contributor_passages.md`) and marked reading (`reading.txt`, 198/287 whole words
 on Parts 5–7 including S5) are preserved unchanged. The 26 December 2026 edition (`reading_2026-12-26.md`,
 `translation.md`, `alignment.tsv`, `replay.py`) verifies cleanly under `docs/_replay.py moskva1920 --check`:
-- **All 15 segments (Part 4 + Parts 5–7, 403 words)**: **279 / 403 words exact (69.2%)**, 117 marked, **7 unread**, **0 open codes**, **0 unmarked (0.0%)** (`2,490 / 2,711` letter-units exact = **91.8%**, 193 marked, 28 unread, 0 open codes); strict token tally in `replay.py`: **277 / 403 whole (68.7%)**, 119 marked, 7 unread.
-- **Like-for-like comparison on Parts 5–7 (without S5)**: `reading.txt` (excluding S5's 20 words: 11 whole, 6 marked, 3 unread) had **187 / 267 whole (70.0%)**, 51 marked, 29 unread; `reading_2026-12-26.md` (`S1`–`S4`, `S7`–`S8`, `S13`, `S14`, `S10`, `S15`) has **200 / 264 whole (75.8%)**, 57 marked, 7 unread. Including S5's 20-word overlap (`12 / 20` whole, 8 marked, 0 unread inside `P4d_S5`), Parts 5–7 + S5 moves from **198 / 287 (69.0%, 32 unread)** to **212 / 284 (74.6%, 7 unread)**.
+- **All 15 segments (Part 4 + Parts 5–7, 403 words)**: **287 / 403 words exact (71.2%)**, 109 marked, **7 unread**, **0 open codes**, **0 unmarked (0.0%)** (`2,500 / 2,711` letter-units exact = **92.2%**, 183 marked, 28 unread, 0 open codes); strict token tally in `replay.py`: **285 / 403 whole (70.7%)**, 111 marked, 7 unread. Before the station 11 copy it was 279 / 403 (69.2%).
+- **The eight words from station 11** (`source` = `pencil 664/1` in `alignment.tsv`): P4a/18 329323 for 229323 (запятая), P4a/24 329733 for 329723 (управлениями), P4c/13 250942 for 250952 (полном), P4c/15 329441 for 329541 (составе), P4c/28 329332 for 329322 (г, the letter of the clause), P4d_S5/19 340049 for 340609 (начбронечасти), P4d_S5/28 270041 for 210041 (инспекции), P4d_S5/76 410451 for 410541 (резерв). The whole group is taken from one copy each time.
+- **Not counted**: six more words (поезда, передаются, югзап, состоящую, в, комкорп) come out only when single figures are taken from one copy and the rest of the group from the other (P4c/6, P4c/9, P4c/25, P4c/74, P4d_S5/74, P4d_S5/104). No copy has those groups, so the letters stay marked.
+- **Counts of 26 December 2026, before the station 11 copy. Like-for-like comparison on Parts 5–7 (without S5)**: `reading.txt` (excluding S5's 20 words: 11 whole, 6 marked, 3 unread) had **187 / 267 whole (70.0%)**, 51 marked, 29 unread; `reading_2026-12-26.md` (`S1`–`S4`, `S7`–`S8`, `S13`, `S14`, `S10`, `S15`) has **200 / 264 whole (75.8%)**, 57 marked, 7 unread. Including S5's 20-word overlap (`12 / 20` whole, 8 marked, 0 unread inside `P4d_S5`), Parts 5–7 + S5 moves from **198 / 287 (69.0%, 32 unread)** to **212 / 284 (74.6%, 7 unread)**.
 - **Genuinely new Part 4 (outside S5)**: **65 / 119 whole (54.6%)**, 54 marked, 0 unread (plus 12 / 20 whole from the S5 overlap inside `P4d_S5`, making 77 / 139 whole in `P4a`–`P4e` total).
 - **Sized unread holes (7 estimated words across 4 stretches)**:
   - `S1` `[… 3]`: `поиюначинжю·зчапа` (17 cipher letters, ≈ 3 words; extent unknown; replaces 4 `…` in `reading.txt`, while the earlier 1 `…` is now read as `е с[к]оба`).
@@ -81,11 +85,11 @@ on Parts 5–7 including S5) are preserved unchanged. The 26 December 2026 editi
 
 ## Remaining gaps
 
-- 4 unread stretches (7 estimated words; extent unknown on `S1`, `S8`, `S13`) and bracketed letters — blocker: workable; the pencil reception in CAW-WBH I.301.8.664/1 pp. 127-136 is a further witness, not yet transcribed.
+- 4 unread stretches (7 estimated words; extent unknown on `S1`, `S8`, `S13`) and bracketed letters - blocker: workable; all known copies are now transcribed. Many slips of Part 4 stand in both copies (239149 in расформировать, 247138 and 229641), so they may have been in the broadcast.
 
 ## Escalation
 
-- [x] siblings - pencil receptions of 664/2 (including Part 4) collated into `alignment.tsv`; 664/1 pp. 127-136 remains untranscribed.
+- [x] siblings - pencil receptions of 664/2 (including Part 4) and of 664/1 pp. 127-136 (Part 4 again, station 11) collated into `alignment.tsv`.
 - [x] clear-pages - no gloss.
 - [x] known-keys - Kawalerja and Kursk tables fail.
 - [ ] print - not searched.
@@ -94,4 +98,9 @@ on Parts 5–7 including S5) are preserved unchanged. The 26 December 2026 editi
 
 ## Credit
 
-Tarruck Wheeler (`tarruckwheeler`, issue #3606, PR #4003, CC BY 4.0 for the transcription, reading and translation): keyword, transcription and initial reading, with Claude (Anthropic). Feng-Yi (Hamilton) Wang (`agp1p7`, 26 Dec 2026, with Gemini): witness collation including Part 4, marked Russian reading (`reading_2026-12-26.md`), English translation (`translation.md`), key replay (`replay.py`), and 5,000-trial controls (`control.py`). The Polish cipher bureau of 1920: additives and the table rule. CAW-WBH: the scans (not licensed with this folder).
+Tarruck Wheeler (`tarruckwheeler`, issue #3606, PR #4003, CC BY 4.0 for the transcription, reading and translation): keyword, transcription and initial reading, with Claude (Anthropic); 30 Dec 2026: the station 11 copy of Part 4 and the eight words it settles. Feng-Yi (Hamilton) Wang (`agp1p7`, 26 Dec 2026, with Gemini): witness collation including Part 4, marked Russian reading (`reading_2026-12-26.md`), English translation (`translation.md`), key replay (`replay.py`), and 5,000-trial controls (`control.py`). The Polish cipher bureau of 1920: additives and the table rule. CAW-WBH: the scans (not licensed with this folder).
+
+## Transcription doubts
+
+- 329323 (664/1 p. 127, group 18), fifth figure written over - read: 2; checked: decode; gives а in запятая. The review did not see the scan (the archive's server did not answer on 30 Dec 2026).
+- 299241 (664/1 p. 131, group 17), second figure may be a 3 - read: 9; checked: decode; the group is not used in the reading.

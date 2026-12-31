@@ -81,6 +81,53 @@ Page 77 was opened from the archived PDF. Its header gives 311/3549, 132 groups,
 
 The sheet was checked at the disputed places. The count above uses the figures on the wire.
 
+## Two more messages with the same key (30 December 2026)
+
+Tarruck Wheeler sent both, with Claude (issues #5420 and #5402). Files: [more_2026-12](more_2026-12/reading.md). The key is
+unchanged. The additives start again at 034251 at every cipher passage, whether or not a stop stands before it. The review
+decoded every group again and got the same letters. It did not see the scans: on 30 December 2026 the archive's site did
+not resolve and the Internet Archive refused requests.
+
+**Catalogue 8531, Arkhangelsk to the Solovetsky Islands, no. 380/op, 23 December 1920.** 95 groups in five passages on
+[665/1 p. 73](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=73) (station 14, receipt 1008); a Hughes relay of the same reception is on
+[664/1 p. 52](https://web.archive.org/web/20200703173143id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_1.pdf#page=52), with the Bureau's Russian reading in pencil between the lines, and its Polish
+translation on p. 51. The key alone gives 36 of 44 cipher words (81.8%). Seven of the other eight have wrong figures on the
+sheet and stand in the Bureau's reading of the same message, as the contributor read it on the scan: ратификациями,
+состоялся, эвакуации, о, введению, переходящей, границей. By the maintainers' rule of 28 December 2026 a word spoilt in
+the cipher counts when a clear text of the same message from the time gives it, so 43 of 44 words are read (97.7%). The
+hole is широта. The message was deciphered in 1920; no first decipherment is claimed. The contributor points out that the
+point 69 57, 31 58 and a half and chart 1279 agree with article 2 of the peace treaty of Tartu (14 October 1920), and that
+the ratifications were exchanged on 31 December 1920; the review did not open the treaty text.
+
+**UKR to SEW, no. 6/42, 17 December 1920.** 36 groups in eight passages between clear words on [664/2 p. 27](https://web.archive.org/web/20200703175823id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=27)
+(station A6). The sheet names the key in clear. 11 of 16 cipher words come out exactly (69%), three of them in the
+clerk's own spelling (палучим, заводав, маршута); the contributor, who leaves those out, counts 8. Decoded, not read, and
+not in the total. The Naval yard has no coal and asks for extreme measures.
+
+Transcription doubts of the two sheets - read: as in the note column of `more_2026-12/transcription.tsv`; checked:
+transcription, decode. Groups 10 and 30 of 8531 are short in both copies.
+
+Over the two counted messages 98 of 102 cipher words are read (96.1%). The class stays read in part, because telegram
+3549 is at 94.8%.
+
+## The sheets with the Bureau's numbers 143 and 143a (issue #5475, 30 December 2026)
+
+Tarruck Wheeler, with Claude, found that two loose sheets are one message: [665/1 p. 72](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=72) (radio platoon 7,
+L.dz. 3263, 127 groups announced, from station 5nc, received 26 December 1920 at 04.05, "początek brakuje", the beginning is
+missing) and [664/1 p. 137](https://web.archive.org/web/20200703173143id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_1.pdf#page=137). Sheet 1 ends in р асп; the next group must be оря, which is 047373 in the additive that is due, and sheet 2
+begins with 047373. The additives go on in turn over both sheets. It is not telegram 3549. Files: `more_2026-12/`.
+
+The review decoded all 126 groups again with the unchanged key and got the contributor's letters in every one. 29 of 54
+cipher words come out exactly (53.7%). The contributor counts 39 (72%), with ten words that need one corrected figure, under
+the one-digit rule. That rule asks for the surviving key of the period; the table here was rebuilt from the Bureau's
+workings, and in telegram 3549 of this folder such words are holes. So it is decoded, not read, and not in the total. The
+two sheets were not seen by the review: on 30 December 2026 the archive's site answered with a bot check.
+
+An officer (Vedenyaev) and the commissar Bogdanov, probably of the 11th Army, report typhus in the troop trains, blame weak
+control at the quarantine points and ask for orders. The addressee is not on the sheets.
+
+- 665/1 p. 72 and 664/1 p. 137 - read: as in the note column of `more_2026-12/transcription.tsv`. Checked: transcription, decode. A ? is a figure cut off at the edge.
+
 ## Transcription doubts
 
 - Station 14 address (665/1, p. 74) - read: 226653 056671 at A12–A13. Checked: image, decode, transcription. The descending stroke and loop of the third digit at A12 match the 6 beside it. The catalogue sample has 220653. Stations 5 and 11 both give 226653 (бла). Crossed strokes before A5 supply no extra group. Red ink crosses 33528? at A5 and the second digit of 3?4652 at A17 is ambiguous. Neither doubtful digit is supplied from the other copies.
@@ -104,6 +151,9 @@ The sheet was checked at the disputed places. The count above uses the figures o
 ## Remaining gaps
 
 - Те[р]области, Прими[т]е and ру[к]оводствуясь - blocker: needs-physical-access. The received figures share the slips. The Bureau's interlinear (p. 77) writes примите and руководствуясь; only a clear outgoing copy would show what was enciphered.
+- 8531, the word широта - blocker: illegible; two figures are wrong and the contributor could not read the Bureau's letters there.
+- 664/2 p. 27, five words with one wrong or lost figure - blocker: illegible; the contributor checked every group twice, the slips are in the reception, and no second copy is known.
+- 665/1 p. 72 and 664/1 p. 137, 25 words - blocker: illegible; figures are wrong, lost or cut off at the edge on the only copy, and the beginning is missing. A second reception or a new scan of the right margin would help.
 
 ## Escalation
 

@@ -1,0 +1,2 @@
+# AMENDMENT 1 (30 Dec 2026, after the copies, before anything was decoded)
+Copies, not rule, are concerned. Both copyists wrote the closing slash and dot of each block as `1.`, and the round brackets of P2 L03 as tokens. These are punctuation: scripts/merge.py drops them (3 x `1.`, 1 pair of brackets). Everything else in the merged copy is the agreed token or the arbiter's decision. PASS rule, keys, seed and measure.py unchanged.

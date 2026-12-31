@@ -231,9 +231,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -276,14 +276,20 @@
    "kind": "literature search",
    "what": "Repository files searched for Wien 161: nothing found. DECODE, Cryptiana and printed works were not consulted.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 825 niemahl, 857 obrist Camerer / grand chambellan. The one niemahl and the four places of 857 leave the braces; the second word of 857 had been counted as sure before by mistake. Now 465 sure, 21 probable, 7 supplied, 3 open of 496 cipher words; before: 460 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.927,
+  "fraction_read": 0.937,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 460/496; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 465/496; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "405 of 407 values from the sibling folders; one glossed here, one from the context.",
@@ -313,7 +319,7 @@
     "detail": "one place each"
    },
    {
-    "item": "values given from the context (freind, Befelch, ich, niemahls, kayserisch ...)",
+    "item": "values given from the context (freind, Befelch, ich, kayserisch ...)",
     "blocker": "workable",
     "detail": "other letters with words above the numbers may confirm them"
    },
@@ -381,8 +387,8 @@
     "summary": "Saint-Saphorin wants the conferences with the French ambassador and Mörmann kept more secret from the {Imperial} court. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 36,
-    "holes": 4,
-    "read_share": 0.888,
+    "holes": 3,
+    "read_share": 0.916,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -395,11 +401,11 @@
     "reading": "reading/wien161-no68-ps.md",
     "reading_review": {"grade": "B", "by": "PR review of #4033 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected German on Plettenberg; 133 of 150 words sure, open words in several sentences."},
     "translation": "reading/wien161-no68-ps_en.md",
-    "summary": "What Mörmann told Plettenberg, envoy of Cologne, about the talks with the {French} and English ministers; caution about the {grand chambellan} of Cologne; {neutrality} mentioned to Sinzendorff. Words in braces rest on context.",
+    "summary": "What Mörmann told Plettenberg, envoy of Cologne, about the talks with the {French} and English ministers; caution about the grand chamberlain of Cologne; {neutrality} mentioned to Sinzendorff. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 150,
-    "holes": 17,
-    "read_share": 0.886,
+    "holes": 14,
+    "read_share": 0.906,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    },
    {
@@ -415,8 +421,8 @@
     "summary": "Richelieu and Saint-Saphorin ask how a negotiation with the Emperor fits with the {friendship} for France and England. Mörmann will send a letter filled with cipher that means nothing. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 252,
-    "holes": 13,
-    "read_share": 0.948,
+    "holes": 12,
+    "read_share": 0.952,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole.  reading_review is left to the reviewer."
    }
   ],

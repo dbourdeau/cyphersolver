@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "aragon1677b558",
+ "title": "A letter in a second cipher in the papers of Cardinal Pascual de Aragón, about 1677 (BNE Mss/2043, f. 558r-v), with its clear copy of the time",
+ "documents": [
+  {
+   "id": "f558",
+   "read": "read in part",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, Mss/2043 (olim G. 85; BDH bdh0000042925), f. 558r-v",
+   "date": "undated; about early 1677 (inferred from the content)",
+   "year": 1677,
+   "country": "Spain",
+   "route": "not signed; probably Pedro Antonio de Aragón -> his brother Cardinal Pascual de Aragón (inferred from the address)",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time on ff. 556r-556v (it goes on to f. 557v, beyond the end of the leaf in cipher).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 188,
+    "distinct": 56,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae&page=561",
+    "image_quality": "fair",
+    "notes": "Screenshots of the viewer at 90 percent, not the full-size file. Two AI copies compared; the first reader knew the subject and a few pairs. Five places lost in the fold."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Syllables written with letters round the vowel (f- l, g- r, t-c d, ch- t, x- v, -x n, -p s), the numbers 28-32 for ma to mu, single signs for letters, and a few signs for whole words (rey, nuncio, señor, que).",
+  "symbol_kind": "digits and letters",
+  "word_division": "none",
+  "distinct_symbols": 56,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "notes": "Not the cipher S1 of aragon1676: 18 shared sign names, no value in common."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear copy of the time, ff. 556r-557v of the same volume.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Carlos Ortega found the pair (issue #5195). Brice Dudout directed the work; AI agents copied the signs and the clear copy, aligned them and ran the test. No person has checked the signs or the reading.",
+  "tools": [
+   "decode.py",
+   "test/measure.py"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Claude Sonnet"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Signs and clear words of f. 558r-v copied line by line and hashed, then copied again by shape by a second AI reader without the clear copy; the clear copy also copied twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Each cipher passage set beside the words at the same place in the clear copy; the clear words on both sides fix the place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Values from f. 558r tried on f. 558v: 0.761 against 0.369 for the best of 200 shuffled tables; the criterion of 0.85 is missed. On the passages where every sign has a value 0.946 against 0.471; with seven values foreseen from the rows 0.891 against 0.395. The reader had seen the alignment before the rule was written, so this shows consistency, not a blind prediction.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Values compared with both tables of aragon1676 (0 equal of 18 and of 17 shared signs) and with every key table of the repository that shares five or more sign names (best 4 of 21).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Compared by program with the key that coforfe made separately from the same pair (#5412, CC BY 4.0): 182 of 189 signs are the same in both copies, and no value differs among the 52 signs valued in both. Their copy, at a higher magnification, gave j apart from o, h and o in hijo, and four signs at the edge of the fold.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The clear copy of the time stands on ff. 556r-556v of the same volume.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "55 of 56 signs have a value: 30 sure, 18 probable, 7 seen once. A key made separately by coforfe (#5412) agrees on all 52 signs that have a value in both. Values from f. 558r give 0.761 of f. 558v (best of 200 shuffled tables 0.369), not blind and under the criterion of 0.85.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "independent clear copy"
+  ],
+  "fraction_read": 0.986,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --count: 68 of 69 cipher words by the key or by the clear copy of the same letter at the same place. By the key alone, each value supported at another place, 49 of 69 (71.0%).",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The text is known from the time; the held-out test is in NOTES.md."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Found that f. 558r-v is in a second cipher and that its text stands in clear on ff. 556r-557v; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5195"
+   },
+   {
+    "who": "coforfe",
+    "role": "verification",
+    "date": "2026-12-30",
+    "note": "A key made separately from the same pair, with a held-out reading of f. 558v (72 of 76 signs, their count). It corrected ours at the sign for j, at two signs of hijo and at four signs in the fold.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5412"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Brice Dudout, with Claude agents: transcription, and key taken from the clear copy."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copy of the time, ff. 556r-556v.",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae&page=561"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "five places lost in the fold on f. 558v",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "fep without a value",
+    "blocker": "too-short"
+   },
+   {
+    "item": "seven values seen once (18, 2, 39, B, m, 4x, 22) and the s of Juan on f. 558r",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f558", "reading_review": {"grade": "A", "by": "PR review of #5356 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole leaf in Spanish beside the clear copy: a coherent letter up to the place where it breaks off. 68 of 69 cipher words with the clear copy, 49 of 69 by the key alone."},
+    "label": "Letter to a cardinal, f. 558r-v, about 1677",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_copy.txt",
+    "reading": "reading.md",
+    "reading_section": "## F. 558r-v",
+    "translation": "translation.md",
+    "cipher_words": 69,
+    "holes": 1,
+    "read_share": 0.986,
+    "floor_used": false,
+    "summary": "The King will answer the Prior of the Escorial once Don Juan has come. The Nuncio brings a memorial on the immunity of the Church; the writer calls it the friars' fear and passes it to the Duke of Medina.",
+    "note": "Counted with the clear copy of the same letter at the same place. By the key alone 49 of 69 words."
+   }
+  ]
+ }
+}

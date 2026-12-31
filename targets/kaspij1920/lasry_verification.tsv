@@ -1,0 +1,15 @@
+# George Lasry's reading of CAW-WBH I.301.8.665/2 p. 88 (ww1ciphers m/15411, catalogue 9546) checked word by word, 30 Dec 2026.
+# Our only transcription of this radio is the station-5 witness 9546-5.txt (I.301.8.665/3 pp. 39-40), decoded with key.tsv (replay.key()).
+# position: word of his reading. '№ 125/оп' (number letters н р к ш к ж к х д р о б о п) is left out: numbers are not counted as words here.
+doc	position	cipher_unit	our_value	his_value	verdict	basis
+9546	1	66931 94047	[no reading]	Копия	plausible	groups not in our witness (station 5, 9546-5.txt); only his p. 88 transcription carries them
+9546	2	48229 9	[no reading]	штаб	plausible	not in our witness; 48 has no value in key.tsv (ш=1 observation)
+9546	3	(9)1282 78997 47199 3177	[no reading]	главраду	key	our witness 9128278997471993177, phase 1: г л а в р а д у all key.tsv values; our 91282 for his 91182
+9546	4	(3177)8 56648	[no reading]	С	plausible	8 and 56648 lost in our witness ("kilka gr. brak")
+9546	5	56648 66083	[no reading]	13	plausible	number letters not in our witness; 48 and 08 unvalued in key.tsv
+9546	6	66083 15966 9911? 14777	[no reading]	декабря	plausible	д lost in our witness; е к а б я key values on ours, р straddles our unread digit (9911? vs his 991?7)
+9546	7	14777 85229 95093 74785 95099	[no reading]	установлена	key	our witness: у с т а н о в л е н а all key.tsv values, same groups as his
+9546	8	19719 30950 99437	[no reading]	прочная	plausible	our witness 30950 99437 (his 30850 99478) gives п р о {09} н а {43}: our transcription differs; 08 ч unvalued in key
+9546	9	57447 23658 58559	[no reading]	связь	plausible	groups lost in our witness; 65 unvalued in key.tsv
+9546	10	58559	[no reading]	с	plausible	not in our witness
+9546	11	58559 74938 52293 19937 85915	[no reading]	Севастополем	plausible	first five letters lost in our witness; л е м on ours only after its skip (99437 85915)

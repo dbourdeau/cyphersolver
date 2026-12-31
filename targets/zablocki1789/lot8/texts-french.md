@@ -1,0 +1,36 @@
+# Lot 8: three despatches read in full (French)
+
+Reading of the decryptions in `decryptions/`, with spelling and punctuation modernised. One AI reader; no person has checked it. Marks: [?] unsure word, […] group(s) not read, [word] supplied by me. Null-like groups and syllable breaks are not shown. Line ids are given at the start of each paragraph.
+
+## 14 October 1780, No 32 (scans 322 right – 323 right; z = 13.6)
+
+`s322R01` M. de Goerne a été absent six semaines environ ; selon son dire et la commune croyance, il a eu permission de se rendre sur ses terres dans cette contrée et le [pays] de Magdebourg. La bienséance demandait de lui faire visite ; je lui parlai [et lui fis] des représentations pressantes regardant l'importation de nos productions dans la Silésie, aussi bien que les sujets mixtes, en observant que ces objets le re[gard]aient effectivement lui-même, étant possessionné chez nous, ce qui est dit dans ma dépêche au département. D'une personne distinguée c'est son langage [?] ; il y ajouta encore ce qui suit : « Croy[ez]-moi, si nous ne nous y opposions pas, M. Hertzberg et moi, il se ferait encore plus de choses peu justes ; ce que vous dites est bien véritable et m'intéresse, mais je le prendrai plus à cœur lorsque je pourrai dire, en […] de la prérogative que j'a[m]bitionne et qui m'est nécessaire : je vous appartiens. » `s323L08` La Diète en décidera, et j'ai l'espoir que Sa Majesté le Roi [3757], auquel j'ai tâché à toute occasion de témoigner mon res[pec]t et dévouement, appuiera mes [sou]haits de son autorité royale, et alors dans beaucoup d'occurrences je pourrai agir par de[voir ?].
+
+`s323L13` En même temps il se plaignit de M. Axt, qu'il n'observait pas exactement à notre cour ses intérêts, dont il jusqu'ici avait été chargé. J'observe en général qu'on le blâme ici de négligence dans sa fonction, et je crois que souvent il est vrai que les représentations que l'illustre Conseil remet […] ont encore été communiquées par lui au ministère de cette cour-ci lorsque je les renouvelle ici selon les [ordres ?] que j'en reçois.
+
+`s323R01` Selon ce que je viens d'apprendre [avec] certitude, le Roi de Prusse est fâché tout de bon que les troupes russes vont quitter notre pays ; on va même jusqu'à m'assurer que par ses soins le contraire arrivera, au moins en partie. M. Thum [?] a certainement mal débuté chez nous ; c'est […] tout à fait singulier et sans exemple, dont on plaisante bien fort ici sur son compte.
+
+Notes. 3757 is a variant code for a king; by context (the Diet, Goerne's wish for the Polish indigenat) the King of Poland may be meant, but this is not settled. 1062_d = cour (couronne less four letters).
+
+## 30 December 1780, No 47 (scans 350 right – 351 left; z = 10.2)
+
+`s350R01` Le Roi et le Prince de Prusse boudent ensemble [?]. Durant le temps que le dernier a fait le voyage de [Péte]rsbourg, le ménage de la Princesse […] a été fait aux frais du Roi. Le Roi de Prusse, ayant examiné lui-même [?] le total de la dé[pen]se faite peu de jours avant qu'il est venu ici, trouva les sommes exor[bi]tantes ; sans en pré[ven]ir le Prince, il a fait congédier sur-le-champ le maître d'hôtel et de cuisine, et le Prince même a eu des reproches qu'il n'observait point d'ordre dans sa maison. Cette procédure a causé beaucoup de ressentiment au Prince, et M. d'Arnstädt [?], maréchal de la maison de la Princesse, que le Roi de Prusse y a […] aussi, a demandé son congé.
+
+`s351L03` Le jour avant qu'il est parti de Potsdam, le Roi, étant revenu [?] par premier mouvement, a fait inviter le Prince de [dî]ner avec lui, mais il l'a refusé, faisant des excuses que sa maladie ne lui permettait pas de sortir ; le mécontentement des deux côtés y est resté.
+
+`s351L08` L'amitié qui subsiste aujourd'hui entre les cours de Berlin et de Dresde a été cimentée depuis que M. de Stutterheim a obtenu la direction des affaires étrangères ; je sais d'une bonne source que le crédit de ce ministre depuis peu de temps a beaucoup diminué, et on appréhende même que les […] de Dresde prendront toute une autre tournure. Si cela arrive, le Roi de Prusse perdra beaucoup […] alliance.
+
+Notes. "boudent [1147_b] semble": the Warsaw letter quoted below has "boudent ensemble", so 1147_b may give "en" (1147 has no value in key B). 403_d + n + 1111_b = pre-n-dro-nt = prendront.
+
+## 13 January 1781, No 2 (scans 150 left – 151 left; z = 12.5)
+
+`s150L01` Le Roi de Prusse se trouve indisposé depuis mardi dernier ; il s'est refroidi en assistant aux exercices du régiment qui montait la garde le même jour, ce qui lui a donné un nouvel accès de goutte et l'a empêché de paraître au cercle ordinaire du mercredi. On observe que c'est pour la première fois qu'il a fait faire ses excuses aux ministres étrangers qui s'y trouvaient assemblés, par le comte Finckenstein ; cependant il reçoit ceux qu'il veut des gens du pays dans son appartement.
+
+`s150L09` Je ne sais pas s'il est connu à Votre Excellence ce que feu le baron de Poellnitz dit dans ses mémoires au sujet de l'apparition d'une femme blanche dans les appartements du château de Berlin, dès qu'une des personnes régnantes de la maison de Brandebourg doit mourir. Il court un bruit dans toute la ville sur cette illusion : la Reine, il y a aujourd'hui dix jours, a vu pour la première [fois] cette femme blanche dans un des appartements vis-à-vis de son appartement, le trois de ce [mois], en plein jour, à midi ; elle a fait appeler toutes ses femmes, jusqu'au nombre de huit (entre autres aussi Marie de Viereck, qui a beaucoup d'esprit), qui l'ont vue aussi, et cette illusion n'a disparu que dans le moment que le châtelain a ouvert l'appartement, qui d'ailleurs était fermé. Aujourd'hui huit jours, la Reine a vu cette femme blanche pour la deuxième fois dans le même appartement, dont la clef depuis ce temps était restée entre les mains de Sa Majesté la Reine, qui en parle sans le cacher, et tout le monde en parle de même, de sorte que le bruit s'en est répandu généralement ; le Roi pourtant ne sait rien de tout ceci. Je m'y réfère au bruit commun, sans y porter aucun jugement.
+
+`s151L21` (In clear:) L'abbé Duval-Pyrau, natif de Liège, a été à Sa Majesté […]
+
+Notes. "la premier 90* cette": 90 is an added value (a month in the number table); here "fois" is wanted, so this group is doubtful. 2060 has no value; context gives "femme" (fe [2060] = fe-mme?).
+
+## A period paraphrase of No 47
+The King's secretary Cieciszowski wrote to Deboli in Petersburg on 8 January 1781 (Korespondencja polityczna Stanisława Augusta. Augustyn Deboli 1781, ed. E. Zielińska, A. Danilczyk, Warsaw 2015, p. 31, as quoted to us; the page is not yet seen by us): "Le roi et le prince de Prusse boudent ensemble […] le ménage de la princesse a été aux frais du roi. Mais Sa Majesté ayant trouvé la dépense exorbitante, sans en prévenir le prince a fait congédier le maître d'hôtel et de cuisine", and on Stutterheim "le crédit de ce ministre depuis peu de temps a beaucoup diminué". These are almost the words of our decryption of No 47, so Warsaw seems to have copied the deciphered despatch. It is not independent of Zabłocki, but it is a check of the reading by a period reader. The same letter collection is said to repeat the white lady story of No 2 (ibid., pp. 49–50; also from the answer to the query, not seen by us).

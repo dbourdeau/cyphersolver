@@ -1,7 +1,7 @@
 # Philip IV's key of 1624-1625 in the Santa Cruz papers: Juan de Ciriza to Santa Cruz, 17 October 1624, Philip IV to the Duke of Feria, 11 October 1625, and Philip IV to Santa Cruz, 4 May and 11 August 1625 (catalogue 5453, 5452, 5451, 5485, 5450)
 
-Status: read in part, open avenues (9 Dec 2026, round 32). Three documents read in one key of 1624-1625, 127 read of 142
-total cipher words (0.894): D.114 (copied chapter to Feria) 64 of 66 (0.970), D.116 (Ciriza) 4 of 4 (1.000),
+Status: read in part, open avenues (9 Dec 2026, round 32). Three documents read in one key of 1624-1625, 128 read of 142
+total cipher words (0.901): D.114 (copied chapter to Feria) 65 of 66 (0.985), D.116 (Ciriza) 4 of 4 (1.000),
 D.94 second paragraph (to Santa Cruz, 11 Aug 1625) 59 of 72 (0.819). D.94 is under the 95% bar, so the folder is read in
 part; its holes are signs with two values or none in the key, which more pairs of the unit could still settle (Remaining
 gaps). Two more letters in the key were found deciphered at the time: D.28 (4 May 1625) is the cipher of D.29, and D.86
@@ -44,7 +44,7 @@ and D.116; D.28 in PARES 12820500, D.86 in 12821088, D.94 (with D.90 and D.95) i
 
 | catalogue | shelfmark | date | from → to | frames | cipher symbols | cipher words | read |
 |---|---|---|---|---|---|---|---|
-| 5452 | C.49, D.114 | 11 Oct 1625 | Philip IV → the Duke of Feria (copied chapter, sent to Santa Cruz) | 13 (docket 14) | 146 | 66 | 64 (0.970) |
+| 5452 | C.49, D.114 | 11 Oct 1625 | Philip IV → the Duke of Feria (copied chapter, sent to Santa Cruz) | 13 (docket 14) | 146 | 66 | 65 (0.985) |
 | 5453 | C.49, D.116 | 17 Oct 1624 | Juan de Ciriza → the Marquis of Santa Cruz | 19 (docket 20) | 13 | 4 | 4 (1.000) |
 | 5451 | C.49, D.94, second paragraph | 11 Aug 1625 | Philip IV → the Marquis of Santa Cruz | 13 (12874290) | 142 | 72 | 59 (0.819) |
 | 5485 | C.49, D.28 | 4 May 1625 | Philip IV → the Marquis of Santa Cruz | 3 (12820500) | 447 | - | deciphered at the time (D.29) |
@@ -60,7 +60,7 @@ docket "para embiar al Sr Marques de Santa Cruz". D.116 is a clear letter of the
 enciphered clause.
 
 What they say. D.114: if the cavalry expected from Naples has not arrived, Feria is to send [Santa Cruz] at once 1,500
-horse of those he has, since he will need them; in their [?place] he may use those the Duke of Alba sends; and so in time
+horse of those he has, since he will need them; in their place he may use those the Duke of Alba sends; and so in time
 that his entry is not delayed for this or any [?other] cause (the Verrua campaign of 1625, context from the contributor's
 prior-art notes). D.116: Ciriza's previous courier acknowledged Santa Cruz's letters, this one carries the answer "en la
 materia segreta", to which he has nothing to add; the place to beach the Real and the Patrona galleys will be answered
@@ -180,21 +180,20 @@ Status.)
 
 ## Remaining gaps
 
-- D.94 *piezas*, *tiene* (9 = e or i) - blocker: workable; more pairs of the 1624-1626 unit with 9 in an unambiguous place.
+- D.94 *piezas*, *tiene* (9 = e or i) - blocker: workable; both values are confirmed in the pairs (30 Dec 2026, below).
 - D.94 *embío*, *recibir* (barred p, u or b) - blocker: workable; the same.
 - D.94 *vaya* (31 unvalued), *dar* (`f_` unvalued) - blocker: workable; signs not kept in K8 (fewer than two
   attestations); a further pair may value them.
-- D.94 *traiga* (`xi_` = el elsewhere) and *las* (cipher *la*) - blocker: workable; a slip of the encipherer or a misread
-  group, to be checked on a sharper image.
-- D.94 *España* (146) - blocker: workable; valued España in the contributor's working alignments of D.92/D.93 and
-  D.137/D.139, below K8's filter; a check of those two places would settle it.
-- D.94 ‹tes›, ‹47›, ‹cro›, *dos* (12 with an x above) - blocker: open-codes; no pair values them (‹cro› recurs in D.108,
-  which has no decipherment).
+- D.94 *traiga* (`xi_`, el or t) - blocker: workable; not a slip: `xi_` is t in 8 places of the pairs (30 Dec 2026,
+  below); one sign with two values, or two signs to be told apart on the image.
+- D.94 *las* (cipher *la*) - blocker: workable; to be checked on a sharper image.
+- D.94 *España* (146) - blocker: workable; España in D.92/D.93, españo- in *españoles* (`146 sen 37`) in D.112/D.113
+  (30 Dec 2026, below); D.137/D.139 is not transcribed and was not checked.
+- D.94 ‹tes›, ‹47›, ‹cro›, *dos* (12 with an x above) - blocker: open-codes; ‹tes› is *artillería* in its
+  only place in a pair (D.79/D.80), so probable; no pair values the others (‹cro› recurs in D.108, which has no decipherment).
 - D.86: the middle of the letter is not transcribed - blocker: workable; not needed for the identification.
 
-- D.114 *lugar* (13.05:13, `sun` unvalued: [sun] ga r) - blocker: workable; `sun` occurs in neither of Craig Vander
-  Galien's pairs, but K8 gives sun = lu (2 of 2 attestations in Brice Dudout's pairs). Once the two places are located and
-  checked, *lugar* reads and D.114 is 65 of 66.
+- D.114 *lugar* (13.05:13-15): resolved on 30 Dec 2026 (`sun` = lu, 3 of 3 places in three pairs; D.114 is 65 of 66; see below).
 - D.114 *ninguna* (13.09:12-13.10:1, final `na` unvalued: ni n gu [na]) - blocker: open-codes; the sign is in neither pair.
 
 ## Escalation
@@ -233,6 +232,7 @@ Rounds 31 (D.114, D.116):
 ## Files
 
 - `reading_D94.md`: the D.94 reading as recounted here, with the English translation.
+- `dudout/pair_checks.tsv`, `dudout/scripts/count_words.py`: the check of 30 Dec 2026 (below).
 - `dudout/`: Brice Dudout's files from PR #1631 as sent (transcriptions of D.28, D.86/D.92 opening and closing, D.94,
   key K8, decryption, reading, translation, scripts, the pre-registered held-out test), his NOTES as
   `NOTES_contributed.md` and his profile as `profile_contributed.json`; the run path in `validation/validation.txt` changed
@@ -246,3 +246,27 @@ Rounds 31 (D.114, D.116):
 ## D.116 blind visual check (24 Dec 2026)
 
 - `19.01:7` (*materia*): internal blind visual check of PARES 12874471 frame 19 confirms italic capital `D` (high confidence, matching Ciriza's own capital `D` in *Dios* on the same page and agreeing with the earlier internal blind transcription). With K8 `D = a` (40/52 in `dudout/key.tsv`) and Grade D `ta = ma`, `len = te`, `il = ri` (`5453/key_extensions.tsv`), *materia* reads mechanically, bringing D.116 to **4 of 4 (100%)** and the folder to **127 of 142 (89.4%)**.
+
+## Open signs checked against the pairs (30 Dec 2026)
+
+By Brice Dudout, with Claude Opus 5.6 agents. The rule and the list of values were written and hashed (SHA-256 2a474b59...)
+before the measurement, on this machine only (no outside time stamp). Rule: a value counts when at least two places in two
+pairs give it and no place gives another; one place is probable; a sign with two values stays a hole. 22 texts
+were searched: 19 of the 20 that K8 was built from (the short second piece of D.9/D.10 was left out), D.120/D.121 and
+D.140/D.142 (outside K8), and the held-out part of D.28/D.29. Each place is found by the K8 values of its neighbours, the tested sign left out. Every place cited is in
+`dudout/pair_checks.tsv`; `dudout/scripts/count_words.py` recounts the 142 words.
+
+| sign | word | places found | outcome |
+|---|---|---|---|
+| `sun` | D.114 *lugar* | lu 3 of 3: *Luys* de Morales (D.11/D.15), Cata*lu*ña (D.125/D.127), des*lu*cida (D.120/D.121, another hand, outside K8) | read |
+| 146 | D.94 *España* | *España* (D.92/D.93); *españo*-les (D.112/D.113, `146 sen 37`, placed by hand) | probable: the two endings differ |
+| `tes` | D.94 ‹tes› | *artillería*, one place (D.79/D.80) | probable; it would give *piezas de artillería de la que hay* |
+| `xi_` | D.94 *traiga* | t in 8 places, 7 of them before `al` or `ol`; el in most others | two values, hole |
+| 9 | D.94 *piezas*, *tiene* | e and i both frequent; e in 3 of 3 after `lin` | two values, hole |
+| barred p | D.94 *embío*, *recibir* | b and u both frequent; b in 18 of 18 between 80 and an i sign (*embi-*, *imbierno*), but u after 80 in *convendrá*; after 94, u 4 and b 1 | two values, hole |
+| 31, `f_`, `na`, 47, `cro` | five words | no usable place in a pair | hole |
+
+Limits: the pairs are Brice Dudout's transcriptions and were not looked at again on the images, so that `sun` in D.114 is
+the same drawn sign as `sun` in the pairs rests on the two transcribers' labels. One family of models did the work and no
+person has read the places. `sun` is entered in `vandergalien/5452/key_extensions.tsv`, not in `key.json`. For the maintainers: if every two-valued sign above were accepted from its context, with 146,
+the count would be 134 of 142, still one word under 95%.

@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "target": "standard1900junior",
+ "title": "Personal notice to JUNIOR signed K. H. D. in The Standard (London), 25 January 1900",
+ "documents": [
+  {
+   "id": "1900-01-25",
+   "read": "read",
+   "shelfmark": "The Standard (London), Thursday 25 January 1900, no. 23,582, p. 1, col. 2 (Newspapers.com image 409745828)",
+   "year": 1900,
+   "date": "25 January 1900",
+   "country": "United Kingdom",
+   "route": "personal notice (K. H. D. -> JUNIOR)",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 126,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1900-01-25.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 409745828 (3992 x 5307 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from 2x magnification crops, the second completely blind, plus 4x zoom verification of gpmmpx on line 4."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Forward Caesar shift by 1 (decoding shifts each cipher letter -1 mod 26), with full stops separating every cipher word; heading JUNIOR.— and signature —K. H. D. are clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, and web searches on 29 December 2026; no prior reading found. Not compared: J. Palmer (Tony Gaffney), The Agony Column Codes & Ciphers (2005), a printed book with over a thousand Victorian newspaper cipher notices.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, transcribed (including a blind second transcription), recovered the key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text search of Newspapers.com (1850-1910) for forward-shifted English personal-column words located this 25 January 1900 notice in The Standard (London).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over 26-letter shifts and reversed slides using the repository's general en-modern order-4 LM uniquely recovered shift_+25 (-1.8500 vs runner-up -6.4699).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a 2x crop of the native 3992 x 5307 px scan, the second completely blind, plus 4x zoom of line 4.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=8.32, p=0.0002), and docs/_replay.py --check confirm 28 of 28 words (100.0%) and 126 of 126 letters exact.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 126 tokens, 21 types, en-modern order 4: reading -1.850 per letter; random keys -7.269 (z 8.7); key annealed onto shuffled ciphertext best -3.850 (mean -3.965, z 22.7); annealer on the real text -3.196. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 126,
+   "types": 21,
+   "tokens_per_type": 6.0,
+   "score": -1.85,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.269,
+     "sd": 0.622,
+     "max": -5.658,
+     "z": 8.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.965,
+     "sd": 0.093,
+     "max": -3.85,
+     "z": 22.7,
+     "p": 0.1429
+    }
+   },
+   "power": -3.196,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.850; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.196"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Forward Caesar shift by 1 (cipher - 1 mod 26), recovered directly from the ciphertext without any key sheet or crib.",
+  "key_evidence": "One deterministic shift rule yields connected 1900 English across the whole notice: 28 of 28 words (100.0%) and 126 of 126 letters exact from the scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "28 of 28 cipher words (1.000) and 126 of 126 cipher letters (1.000) exact from the native scan alone (decode.py --check, docs/_replay.py --check).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1900-01-25", "reading_review": {"grade": "A", "by": "PR review of #5278 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 28 of 28 cipher words exact. The text makes whole sentences."},
+    "label": "The Standard, 25 January 1900 (JUNIOR)",
+    "transcription": "transcription_1900-01-25.txt",
+    "decryption": "decryption_1900-01-25.txt",
+    "reading": "reading_1900-01-25.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 28,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "K. H. D. tells JUNIOR that nothing stands in the way, his father will arrange the certificate, longer absence will only make things worse, and no one is authorized to follow him.",
+    "note": "28 of 28 cipher words (1.000) and 126 of 126 letters exact from the scan alone."
+   }
+  ]
+ }
+}

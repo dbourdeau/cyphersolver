@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 633 · class B · priority 5.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 633 · class B · priority 5.0 · attempted, open</p>
   <h1>Bazaine and Castelnau → Napoleon III, Mexico, French cipher cable of 373 cable words intercepted by Sheridan's telegrapher Charles A. Keefer, never deciphered</h1>
   <p class="sub">A rare surviving ciphertext of the French numeric diplomatic/army code at the end of the Mexican intervention, with a published plaintext: a known-plaintext rebuild of part of the code that could then read Keefer's other French intercepts of Dec 1866.</p>
   <dl class="facts">
@@ -90,19 +90,20 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: Weber (Masked Dispatches, 3rd ed. 2013, pp. 114-116 and n. 63): Keefer 'could not decipher it' and hoped for the plain text from a French newspaper; 'There is no evidence Keefer ever solved the French cipher.' The plain text was published in 1930, so the content is known; the French cipher system itself was never reconstructed. Not in the repo (known.py: Keefer, Bazaine no hits).
-  Outcome so far: not yet attempted by the project
+  Outcome so far: attempted, open: decoded, not read (targets/bazaine1866, PR #5405)
   Prior-art check: partly: plaintext printed by Girard 1930; no decipherment of the cipher found (checked 27 Oct 2026: Masked Dispatches notes, web search)
   Check first: Locate Keefer's 17 Dec 1866 letter (Seward Papers reel 98; check whether Papers of Ulysses S. Grant vol. 16 prints the cipher); get Girard 1930 pp. 117-118 for the plaintext; align.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/bazaine1866/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/bazaine1866/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/bazaine1866/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/bazaine1866/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+633&amp;target=catalogue+633
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,9 +162,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> Weber (Masked Dispatches, 3rd ed. 2013, pp. 114-116 and n. 63): Keefer 'could not decipher it' and hoped for the plain text from a French newspaper; 'There is no evidence Keefer ever solved the French cipher.' The plain text was published in 1930, so the content is known; the French cipher system itself was never reconstructed. Not in the repo (known.py: Keefer, Bazaine no hits).</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: partly: plaintext printed by Girard 1930; no decipherment of the cipher found (checked 27 Oct 2026: Masked Dispatches notes, web search).</p>
+<p><b>Outcome so far.</b> attempted, open: decoded, not read (targets/bazaine1866, PR #5405) Prior-art check: partly: plaintext printed by Girard 1930; no decipherment of the cipher found (checked 27 Oct 2026: Masked Dispatches notes, web search).</p>
 <p><b>Check first.</b> Locate Keefer's 17 Dec 1866 letter (Seward Papers reel 98; check whether Papers of Ulysses S. Grant vol. 16 prints the cipher); get Girard 1930 pp. 117-118 for the plaintext; align.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/bazaine1866/NOTES.md" rel="noopener">targets/bazaine1866/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bazaine1866" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=bebc3285"></script>
+<script src="catalogue-data.js?v=0ae76e22"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

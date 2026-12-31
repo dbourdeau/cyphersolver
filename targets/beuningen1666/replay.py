@@ -1,4 +1,4 @@
-"""Van Beuningen to De Witt, 15 January and 9 July 1666, as printed in Brieven ... Johan de Witt, vol. II (1723), pp. 167 and 305.
+"""Van Beuningen, Van Goch and Ysbrandts to De Witt, 1664 to 1666, from Brieven ... Johan de Witt (1723-25) and NA 3.01.17 inv. 1703.
 Each printed group is one cipher word; its signs are looked up one by one in key.tsv. Values marked "placed" in key.tsv (put in by
 order and sense, not attested) are NOT used: those signs come out as #. Run: python replay.py [--write]   (--write rewrites decryption_by_letter.txt)"""
 import csv

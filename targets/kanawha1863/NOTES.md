@@ -1,6 +1,6 @@
 # kanawha1863: Union route-cipher telegrams of the Kanawha district, West Virginia, 1-3 July 1863 (Gilder Lehrman GLC02414)
 
-Status: in progress (read in part, folder only, no page). Four of the five cipher telegrams were deciphered at the time
+Status: in progress (read in part, folder only, no page). Recounted 30 Dec 2026 under the clear-text rule (PR #4889): 260 of 270 grid cells (0.963) across the five telegrams with Scammon headquarters' 1863 decipherment grid GLC02414.114 for GLC02414.341 (.341 36 of 36, 1.000); strict image/key integration count unchanged at 256 of 270 (0.948; .341 32 of 36, .229 71 of 72, .344 54 of 54, .185 66 of 66, .339 33 of 42). Four of the five cipher telegrams were deciphered at the time
 by General Scammon's headquarters; our part is the route, the code-word values, a held-out test of them, and a partial
 reading of the fifth telegram, GLC02414.339, which has no decipherment of the time in the collection.
 Next step (write-up pass, 24 Nov 2026, still no page): open the rest of GLC02414 .100-.350 in the Adam Matthew edition for
@@ -189,6 +189,25 @@ Verified from the files by the integrating reader (an AI reader, not a person).
   transcriptions may be published in full under the edition's terms is for the owner and Andrew Beling to settle
   before a page is written.
 
+## Recount of 30 December 2026
+
+Under the rule settled on PR #4889, a cipher word hidden by damage or uncertain on the cipher image counts as read when it stands at the same place in a contemporary clear copy or decipherment of the same message. Nothing in the key, transcriptions or readings changes; the strict image/key count of 14 November 2026 stays beside the recounted figure.
+
+In GLC02414.341, all four cells counted as holes in the 14 November 2026 integration check stand at their exact coordinates in Scammon headquarters' 1863 decipherment grid (`contemporary/GLC02414.114.txt`, verified by `recount.py --check` against `clear_words_2026-12-30.tsv`):
+- Row 2, col 3 (`from`) and row 2, col 4 (`out`): hidden under a paper repair patch on `.341`, both written clearly in row 2 of `.114` (`reported we? from out post Mrs`).
+- Row 6, col 4 (`Truly`) and row 6, col 5 (`yours`): handwritten cipher words uncertain (`Italy`/`truly` and `Venus`/`Agnes`), both written clearly in row 6 of `.114` (`leave Lewisburg yesterday Truly yours White`). Neither word is added to the valued code-word count (`codewords.tsv` stays at 14 valued code words).
+
+| Telegram | Strict key/image (14 Nov 2026) | With `.114` clear grid (30 Dec 2026) | Notes |
+|---|---:|---:|---|
+| GLC02414.341 | 32/36 (0.889) | **36/36 (1.000)** | 4 cells in `contemporary/GLC02414.114.txt` (`clear_words_2026-12-30.tsv`) |
+| GLC02414.229 | 71/72 (0.986) | 71/72 (0.986) | already read; left at strict count |
+| GLC02414.344 | 54/54 (1.000) | 54/54 (1.000) | unchanged |
+| GLC02414.185 | 66/66 (1.000) | 66/66 (1.000) | unchanged |
+| GLC02414.339 | 33/42 (0.786) | 33/42 (0.786) | no decipherment of the time found; unchanged |
+| **All five** | **256/270 (0.948)** | **260/270 (0.963)** | reproduced by `python3 recount.py --check` |
+
+Reproduced on 30 December 2026 by AI agents working for Andrew Beling; no person has checked the images.
+
 ## Readings
 
 Sentences in `reading/`, grids in `decryption/` (written by `verify.py`). Holes are marked [ ].
@@ -306,6 +325,7 @@ The round 1 notes gave Pack's Ferry as p. 1031; the mention is on p. 1032 (and p
 - `freeze/round1/`, `freeze/round2/`: the two frozen keys, protocols, hashes and results (copied byte for byte).
 - `decryption/`: grids written by `verify.py`. `reading/`: the readings as sentences.
 - `verify.py`: checks the hashes, the crib, re-runs the held-out test and writes `decryption/`.
+- `clear_words_2026-12-30.tsv`, `recount.py`: lists the four `.341` cells verified in `contemporary/GLC02414.114.txt` and checks both counts against `profile.json` (`python3 recount.py --check`).
 
 ## Transcriptions and the edition's terms (owner decision, 14 Nov 2026)
 
@@ -321,10 +341,10 @@ rights holder objects, they are to be replaced by the group counts and the readi
 - .339: arrangement of the "&", the margin "when" and the interlined "not" chosen by sense, and the readings gaol/gave,
   nile/will, at/as, away/way - blocker: illegible; not settled on the image; whose hand added the words, and when,
   cannot be settled either.
-- .341: word 2 Venus/Agnes and word 14 Italy/truly - blocker: illegible; both readings kept, neither counted as a code word.
+- .341: word 2 Venus/Agnes and word 14 Italy/truly - cipher-image transcription uncertainty only (neither counted as a valued code word); the two cells themselves read `yours` and `Truly` in the 1863 decipherment grid `.114` (not reading holes since 30 Dec 2026).
 - The cipher book behind the route, commencement words and code words - blocker: no-key-material; Books 1, 2 and 9 do
   not fit, No. 12 and No. 10 were not seen.
-- .341: two words under the paper repair patch - blocker: needs-physical-access; supplied from .114.
+- Not reading holes (30 Dec 2026 recount): the two `.341` words under the paper repair patch (`from`, `out`) stand in `.114` and count as read under the PR #4889 rule; seeing the words under the patch itself would still need physical access.
 
 ## Escalation
 

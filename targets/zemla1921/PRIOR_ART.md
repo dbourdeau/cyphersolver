@@ -1,0 +1,32 @@
+# Prior-Art Search: ZEMLA / SATURN (`9520–9530`, `11224`)
+
+Checked on 28–29 December 2026 before and after breaking the `Zemla` / `SATURN` cipher system. No prior decipherment, key description, or printed text was found for any of the twelve telegrams (`9520–9530` and `11224`).
+
+## 1. Cyphersolver repository, sweeps, and catalogues
+
+- **`upstream/main` (`6d4110ae16bc3593f3f428138da44a669f989315`, 29 December 2026):**
+  - Searched all `targets/` folders, `docs/`, and `research/` trees by catalogue number (`9520` through `9530`, `11224`, plus open neighbours `9205–9207`, `11225`, `6348`), shelfmark (`I.301.8.653/1` p. 103, `I.301.8.653/4` pp. 40–50, `I.301.8.660/7` pp. 73–79), cipher names (`Zemla`, `Zemlja`, `Zemlia`, `Semlja`, `Zemlija`, `Zemlay`, `SATURN`, `SATURNUS`), and correspondents (`Aussem`, `Churgin`/`Khurgin`, `Szumski`/`Shumsky`, `Lewicki`/`Levytsky`, `Kociubinski`/`Kotsiubynsky`, `Nowakowski`, `Lomowski`, `Sijak`).
+  - All twelve items appear only as open unsolved challenges (`docs/solve/9520.html` .. `docs/solve/9530.html` and `docs/solve/11224.html`) originating from December 2026 archival sweeps (`research/sweep_2026-12-13_praguezemla`, `research/sweep_2026-12-13_warsawzemla`, `research/sweep_2026-12-12_aussemjune`). No target folder, open or closed issue, or pull request deciphers them.
+  - Checked all `held.json` and sweep files from the December 2026 archive hunts: zero matches for these ciphertexts or key rules.
+  - Checked `targets/radioservice1920` (`key_zvezda.tsv`) and all CAW `I.301.8.631` key tables: none uses embedded `g03/g07/g10` decimal complement indicators (`N+N'=1000`, `W+W'=100`, `K+K'=100`), cyclic step-`W` column placement, vertical `R|C` tens/units fractionation, or the 46-sign / 33-sign strip with running `pos % 10` counter.
+
+## 2. External cryptologic databases and repositories
+
+- **WWI Cipher Repository (`ww1ciphers.com`):** George Lasry's Undeciphered messages list (`https://www.ww1ciphers.com/messages/undeciphered`) was checked on **28 December 2026** after the readings were locked; every one of these groups is shown there as not deciphered.
+- **DECODE database (`de-crypt.org`), Satoshi Tomokiyo's Cryptiana (`cryptiana.web.fc2.com`), Zenodo, and GitHub:** Searched for `Zemla`, `Zemlja`, `SATURN`, `I.301.8.653`, `I.301.8.660`, `Poradukr`, `Churgin`, `Aussem`, and `Szumski`; zero prior keys, transcriptions, or solutions found.
+
+## 3. Archival volumes (CAW-WBH and TsDAVO Ukrainy)
+
+- **CAW-WBH `I.301.8.653` and `I.301.8.660`:** Inspected all twelve native scan pages and surrounding leaves in `653/1`, `653/4`, and `660/7`. The sheets bear only Polish intercept routing notes, underlined or boxed clear indicators, and occasional counting ticks, with no Polish Biuro Szyfrów worksheet, key table, or plaintext gloss.
+- **TsDAVO Ukrainy (Central State Archives of Supreme Bodies of Power and Government of Ukraine, Kyiv), Fond 4 (NKZS USRR), Opys 1, Sprava 549 (ARCHIUM viewer id `41046`):**
+  - Inspected all 49 digitized images (`1601090.jpg`–`1601138.jpg`) of file 549, titled *«Доповіді та шифровані телеграми Повноважного представника УСРР у Німеччині про проведену роботу»* (1921–1922, 45 leaves).
+  - Following the divider *«Берлин — Шифртел. 1921»* (image 39), the file holds two deciphered incoming Berlin–Kharkiv telegrams from V. Kh. Aussem written out on printed NKID UkrSSR *Shifrotdel* forms (*«ДЕПЕША, ПОЛУЧЕННАЯ ШИФРОМ»*):
+    1. Fol. 26 (image 40): Incoming No. 73 from Berlin, received by Shifrotdel on 24 November 1921 at 13:20 and deciphered on 26 November by Gordon, addressed to Rakovsky in Kharkiv (on Maltzan and Wirth negotiations).
+    2. Fol. 28–28v (images 42–43): Incoming No. 107 from Berlin (Aussem's No. 6007 of 28 December 1921, relayed from Warsaw on 29 December as No. 264 by Comrade Khurgin, *«Передано из Варшава 29.XII за № 264 тов. Хургиным»*), deciphered on 29 December by Gordon, addressed to Yakovlev in Kharkiv (on Krivoi Rog iron-ore concession talks and German candidate Stähler).
+  - **Answer on cipher naming:** Neither Shifrotdel sheet (nor any of the other 47 pages in `viewer id 41046`) names `Zemla` / `Земля`, `SATURN` / `Сатурн`, or any cipher code-name, key table, or indicator rule; the printed UkrSSR Shifrotdel blank has fields only for origin, incoming number, arrival timestamp, deciphering clerk/time, and delivery. None of our twelve intercepted telegrams (`9520–9530`, `11224`) overlaps the two November–December 1921 Berlin–Kharkiv texts in `viewer id 41046`, while fol. 28v independently confirms Khurgin's Warsaw relay role between Berlin and Kharkiv in late December 1921 (and fol. 8v, image 15, independently pairs Ukrainian trade officials Nowakowski and Lomowski).
+
+## 4. Printed diplomatic editions, Polish intelligence historiography, and plaintext phrase searches
+
+- **Polish intelligence monographs and `PRINT_INDEX.tsv`:** Checked `PRINT_INDEX.tsv` and searched Grzegorz Nowik (*Zanim złamano Enigmę*, *Zanim złamano Enigmę... rozszyfrowano Rewolucję*) and Andrzej Pepłoński (*Wywiad Polski na ZSRR 1921–1939*). While both authors discuss Polish monitoring of Soviet diplomatic missions after the March 1921 Treaty of Riga, neither prints these twelve 1921–1922 Ukrainian mission telegrams or describes the `Zemla` / `SATURN` cipher mechanism.
+- **Soviet and Ukrainian diplomatic collections:** Searched full texts of *Dokumenty vneshnei politiki SSSR* (DVP SSSR, vols. II–VI) and *Sovetsko-germanskie otnosheniia 1919–1922 / Moskva–Berlin*, plus public indices of *Ukrainska RSR na mizhnarodnii areni: Zbirnyk dokumentiv (1917–1923 rr.)*. Correspondents and subjects are historically attested (Shumsky's arrival in Warsaw, Kotsiubynsky in Vienna, Nowakowski in Prague/Berlin, Sijak on the 24 January 1922 Warsaw protocol, S. G. Bron in NKVT/Amtorg, V. Filipovich in the Ukrainian cooperative delegation, santonin exports, Zdolbunovo transit station), while zero passages match any of the twelve decoded telegrams.
+- **Decoded phrase searches (Russian and Ukrainian):** Searched distinctive plaintext phrases across local corpora and public web indices (`"мильонов польмарок"`, `"золотой заем 1906"`, `"пять паспортов"`, `"командировать Тура"`, `"маршрут сырья"`, `"Вукоспилка" "Шенкер"`, `"Нові шляхи" "Калюжного"`, `"Поддубного"`, `"цену сантонина" "Филипович"`, `"продленіи пребыванія"`, `"под чешским флагом" "Здолбуново"`, `"о моем отпуске" "Шумский"`, `"кандидатуру Лондон"`): zero prior hits for any of the twelve telegrams.

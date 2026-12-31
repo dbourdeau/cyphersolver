@@ -9,3 +9,26 @@
 **The Charles letters.** [key_charles.tsv](key_charles.tsv) was built from 3.320.1 and tried on 3.324.2 ([result_own_table.txt](result_own_table.txt)). Then the held key was found and applied unchanged ([key_berber_held.tsv](key_berber_held.tsv), [result_held_key_charles.txt](result_held_key_charles.txt)). 3.304.1 was added last: a rough machine reading had already matched it to the held key, and its clear stands on the page ([result_held_key_3.304.1.txt](result_held_key_3.304.1.txt)).
 
 The word list is `targets/ballesteros1908/verification/lexicon_es_v1.txt`, unchanged. The manifest also names the key files tried, which are those of `targets/` at 55ad7a9c7ca. In the frozen copy, R and G in 3.272.2 stand for blurred signs, later read as E and 8.
+
+## Criterion 3: DCXXI.3.305.1, 3.311.1 and 3.315.1 (30 Dec 2026)
+
+**Not blind.** The author of the criterion had seen the pages and knew the published key before writing it. The two copyists did not have the key; they knew that the text is Spanish and saw the clear around the numbers. The hashes were made on our own machine, with no outside timestamp. All are AI agents of one model; no person has checked the copy or the reading.
+
+Order: copies hashed; then the criterion, scripts, key, word list and merged copy hashed; then one run; then the results hashed ([FREEZE-3.txt](FREEZE-3.txt)). The files are the hashed bytes, in French, under other names:
+
+| here | name in FREEZE-3.txt |
+|---|---|
+| [PROTOCOL-3.md](PROTOCOL-3.md) | CRITERE.md |
+| [COPYISTS-3.md](COPYISTS-3.md) | transcriptions/CONSIGNE-COPISTE.md |
+| [copy_A_3.tsv](copy_A_3.tsv), [copy_B_3.tsv](copy_B_3.tsv) | transcriptions/copie_A.tsv, copie_B.tsv |
+| [transcription_3.tsv](transcription_3.tsv) | transcriptions/retenue.tsv |
+| [calibration_3.txt](calibration_3.txt) | entrees/etalonnage.txt |
+| [score_3.py](score_3.py), [measure_3.py](measure_3.py), [lexicon_3.py](lexicon_3.py) | scripts/score.py, mesure.py, lexique.py |
+| [result_criterion3.txt](result_criterion3.txt) | MESURE.txt |
+| ../key.tsv, unchanged | entrees/key_depot.tsv |
+
+The criterion in short: the share of decoded letters covered by the best division into words of the list (4 letters or more, or a fixed set of short function words). Shuffled keys: 200, seed 3012. Pass: at least 0.85, and at least 0.30 above the best shuffled key, on 3.311.1 and 3.315.1 together, in one run. The word list and the least length were set on 3.320.1 and 3.324.2, already read with this key. 3.305.1 is left out, because one file of the repository names it as a source of the key.
+
+Result: 0.9635 against 0.3837. Pass.
+
+[replay_3.py](replay_3.py) was written after the measure. It compares the two copies, rebuilds the merged copy and checks it against `../transcription.txt`. With the word list as an argument it also repeats the measure. The word list (LibreOffice es_MX, expanded by lexicon_3.py, joined with lexicon_es_v1.txt) is not in the repository because of its size and its own licence; its SHA-256 is in FREEZE-3.txt. The other files named there (captures, word sheet, working notes) are not included; the scans are linked, not copied. The word sheet counted 89 of 95 for 3.311.1; `scripts/decrypt.py` counts *ye* for *y de* as two words, so the folder gives 89 of 96.

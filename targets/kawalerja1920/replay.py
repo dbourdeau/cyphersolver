@@ -212,9 +212,9 @@ if __name__ == '__main__':
           count-holes, 'sure of', count, 'holes', holes, 'share', round(1-holes/count, 3))
     if '--write' not in sys.argv:
         out = json.loads(read('profile.json'))['outcome']
-        entry, = out['texts']
+        entry = out['texts'][0]  # telegram 3549; the messages of more_2026-12 have their own replay
         assert (entry['cipher_words'], entry['holes']) == (count, holes)  # NOTES and profile are not hashed
-        assert out['fraction_read'] == entry['read_share'] == round(1-holes/count, 3)
+        assert entry['read_share'] == round(1-holes/count, 3)
         for line in read('SHA256SUMS.txt').splitlines():
             sha, name = line.split('  ')
             assert hashlib.sha256((HERE/name).read_bytes().replace(b'\r', b'')).hexdigest() == sha, name

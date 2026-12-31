@@ -55,6 +55,12 @@ Dates in the table are as written. At Wedde, 28 August could be New Style or cor
 - Dots and word signs (8930 L02, L07, L10) - read: morgen tytlick het leste conuoi, Emlicamp?, viandt?. Checked: image, decode, transcription. The y has two points and the l has one. Compare the crossed A and paired curls with 075, 089 and 091. No numeral is assumed.
 - Right edge and postscripts (8930 L14, PS01–02) - read: synde[n?], so ueel. Checked: image, decode, transcription. The final cap runs into damage. Both left edges and the clear conclusion remain incomplete.
 
+## A check of the disputed signs (issue #5207, 30 December 2026)
+
+Vincent Johansson looked again at the signs of 8924, 8925, 8926 and 8928 on the scans, with both earlier transcriptions at hand. By this audit the four letters have 98 of 102, 78 of 81, 92 of 95 and 23 of 24 firm words, all over 95%.
+Most of the gain was already in the second transcription in [aaymeloglu/](aaymeloglu/NOTES.md). Files, count and the 20 places that decide it: [johansson/](johansson/NOTES.md).
+The review ran the key and the counts, not the scans (the image server refused). The counts above are therefore unchanged; if the 20 places hold on the scans, these four letters pass the bar.
+
 ## Remaining gaps
 
 - 8924 L07–10 blots and adjacent expressions - blocker: illegible. The blotted joins and possible final null obscure the sequence of places. The spelling and division of the surrounding words lack a clear parallel.

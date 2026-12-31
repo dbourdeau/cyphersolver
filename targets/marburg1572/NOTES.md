@@ -31,9 +31,13 @@ The row of characters on f. 118v is a charm and not this cipher.
 
 The writer of the table had the key. No reading of the words has been found; the catalogue of 2002 leaves them out (as reported).
 
+## Check by a second reader (30 December 2026)
+
+An AI agent for Brice Dudout copied the 25 cipher words of ff. 19r, 19v and 21r without our files open (issue #5434). 152 of 155 letter signs agree, and the three others are settled for our copy by the shapes. The old table inside the front cover ("Chiffre dieses Ms.", in a later hand) gives the same letters for its 19 signs. It has no Q and no K. In `decryption.txt` the end stroke `~` is written `(m)`; no *m* stands on the page there. The words listed as open were not part of the check, and we did not compare the images again.
+
 ## Transcription doubts
 
-- N and B, about ten words - read: by the word; checked: image (contributor), decode; the two signs look alike
+- N and B, about ten words - read: by the word; checked: image (contributor), decode; the two signs look alike. On ff. 19v and 21r the link stroke tells them apart: in N it rises from the foot of the stem, in B it leaves the top (issue #5434; not tried on the other pages)
 - f. 37v, otod - read: o or e at the start; checked: image (contributor), decode
 - f. 19r, porcini, sign 2 - read: o; checked: image, decode; its upright is double
 - f. 29r, sangbinem - read: b; checked: image (contributor), decode; n or u is needed (*sanguinem*)

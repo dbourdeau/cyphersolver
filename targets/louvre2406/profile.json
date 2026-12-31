@@ -10,7 +10,7 @@
    "year": 620,
    "country": "Egypt",
    "route": "unknown",
-   "language": "unknown",
+   "language": "Coptic (Sahidic)",
    "pages": 1,
    "cleartext_in_document": "none",
    "plaintext": {
@@ -20,43 +20,43 @@
     "source": "none known"
    },
    "length": {
-    "tokens": 179,
-    "distinct": 29,
+    "tokens": 180,
+    "distinct": 35,
     "unit": "symbols",
     "measured": true,
-    "file": "signs_only.txt"
+    "file": "transcription_upright.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Drawn facsimile, CRAI 15 (1871), pl. II, from the Persee page viewer",
     "image_quality": "good",
-    "notes": "Two independent readings agree in 178 of 183 places. The papyri were not seen."
+    "notes": "Two independent readings agree in 178 of 183 places. The papyri were not seen. Turned upright by the contributor of issue #5354, with the sign L split in two."
    },
    "read": "not read"
   }
  ],
  "system": {
   "types": [
-   "unknown"
+   "monoalphabetic"
   ],
   "symbol_kind": "symbols",
-  "distinct_symbols": 29,
+  "distinct_symbols": 25,
   "diacritics": {
    "used": "unknown"
   },
   "homophones": {
-   "used": "unknown"
+   "used": false
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": false
   },
   "nulls": {
    "present": "unknown"
   },
-  "key_order": "unknown",
+  "key_order": "random",
   "word_division": "none",
-  "summary": "Unknown signs, some like Coptic letters, some like strokes of Greek shorthand. Too many kinds for one sign per letter.",
-  "notes": "It is not certain that this is a cipher."
+  "summary": "Sahidic Coptic, one sign for one letter: plain, turned and altered Coptic letters.",
+  "notes": "The plate of 1871 shows three of the four fragments upside down."
  },
  "conditions": {
   "prior_solution": {
@@ -69,13 +69,13 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts; the work was done by Claude.",
+  "human_role": "Daniel Bourdeau asked for unsolved Coptic ciphertexts; the work was done by Claude. Tarruck Wheeler directed the solution (issue #5354) and answers for its claims.",
   "models": [
    "claude-opus-5-6"
   ],
   "sessions": 1,
   "first_date": "2026-12-27",
-  "last_date": "2026-12-27",
+  "last_date": "2026-12-30",
   "tools": [
    "Persee page viewer",
    "targets/louvre2406/run.js",
@@ -139,19 +139,84 @@
     "simulated annealing",
     "language-model scoring"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Contributor: with the plate turned by 180 degrees the solver gives Sahidic; reversed -505.1, as printed -554.4, best of 200 shuffles -540.0.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Contributor: key learned from some fragments and tried on the others: 0 of 5,000 shuffles as good. 20 of 20 control texts solved. Not repeated in the review.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: the key applied to the project's own copy of 27 December, read backwards, gives the same words.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Two transcriptions, statistics and solver runs in Sahidic, Bohairic and Greek; no key or text was found.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A solver on the signs alone, with the plate turned upright.",
   "contribution": [
-   "none"
+   "key recovered"
   ],
   "class": "not read",
-  "fraction_read": 0,
-  "grades": "unknown",
+  "fraction_read": 0.24,
   "verification": [
    "none"
+  ],
+  "key": "partial",
+  "key_file": "key_coptic.tsv",
+  "key_evidence": "The key gives the same Coptic words from two copies made apart; the contributor's controls on unseen fragments were not repeated.",
+  "provenance": "mixed",
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "The contributor's strict count: 12 of about 49 words exact. The word division is an estimate.",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "Plate turned upright, key and Sahidic text. AI-assisted research using Gemini Carbon, GPT Astra 6.3 and Opus 5.6.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5354"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "fragments-a-d",
+    "label": "Louvre N 2406, fragments A to D",
+    "state": "decoded, not read",
+    "language": "cop",
+    "transcription": "transcription_upright.txt",
+    "decryption": "decryption_upright.txt",
+    "reading": "reading.md",
+    "summary": "Broken lines, it seems of a letter: an arrogant man, a layman, a request to send for him and speak with him.",
+    "note": "The contributor's strict count is 12 of about 49 words. No Coptologist has checked it."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Words at the breaks, damaged signs",
+    "blocker": "needs-physical-access",
+    "detail": "The drawing of 1871 is the only image."
+   },
+   {
+    "item": "Sense and division of about half the words",
+    "blocker": "no-key-material",
+    "detail": "Needs a Coptologist."
+   }
   ]
  }
 }

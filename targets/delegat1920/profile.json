@@ -197,6 +197,21 @@
       "kind": "reading",
       "what": "Checked digit variants against enlarged images. The ledger charges every uncertain word as a hole.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Checked George Lasry's ww1ciphers reading of 10643 (m/15046) against our transcription and the curated key (cipher.py, offset 444). His 129 groups are ours; his text is our ru.txt with the same [?…] restorations except происходящую, which needs pair 24 = щ (not in the key; 24 recurs only in U136, where т is expected). 0 of 24 claimed units verified; 42/78 unchanged.",
+      "result": "failed",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -228,6 +243,14 @@
         "who": "bourdeau",
         "role": "identification",
         "note": "Catalogue entries and archive locators."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/15046",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): Document 10643 = ww1ciphers m/15046 (https://www.ww1ciphers.com/m/15046). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified on 30 Dec 2026 (lasry_verification.tsv): his reading of 10643 is ours word for word with the same [?…] restorations, except происходящую (needs unkeyed pair 24 = щ, a one-off); 0 of his units verified, so none are counted."
       }
     ],
     "texts": [
@@ -311,7 +334,7 @@
     "fraction_read": 0.538462,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "42 literal of 78 estimated cipher words in the two connected texts (10643 and U222); U136 and U247 are decoded, not read, and are not counted. See words.tsv. Copies, clear routing, service words and padding do not count.",
+    "fraction_read_source": "42 literal of 78 estimated cipher words in the two connected texts (10643 and U222); U136 and U247 are decoded, not read, and are not counted. See words.tsv. Copies, clear routing, service words and padding do not count. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included: none verified, so the count is unchanged.",
     "validation": {
       "date": "2026-12-14",
       "model": "ru-caw",

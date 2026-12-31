@@ -351,7 +351,23 @@
       "kind": "verification",
       "what": "The Russian adapter to docs/_validate.py (ru_validate.py) passed on all 1,776 assigned suffixes across six messages (-2.880, best of six shuffled refits -4.223, z=46.5). The artificial negative control scored -4.269 (fail).",
       "result": "worked"
-    }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "George Lasry's ww1ciphers reading of S13 checked word by word against our transcription decoded with key.json (replay.py, our counting rule). панафье (training 2), воен (11) and ниссель (5) key-verified and counted; франц key-verified but rare (training 1), not counted; интервенцию rests on his 0991 for our 0?01 (rejected); англиеи, поддерживают, Верхнеи are restorations. S13 now read in part, 9/17. fraction_read 102/237 -> 111/254.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {"date": "2026-12-30", "kind": "verification", "what": "Credit order (research/ww1ciphers_lasry_2026-12-30/credit_order.md): S13 was decoded here first (14 Dec 2026, commit 9ce267da4, key recovered, decoded with the sense of the whole message); George Lasry's reading on ww1ciphers is of 27 Dec 2026 and his site names Craig Vander Galien and Daniel Bourdeau before him. His credit for S13 changed from solution to verification (a later, fuller reading). Counts unchanged.", "result": "worked"}
   ],
   "outcome": {
     "method": "key recovered from ciphertext-only",
@@ -360,10 +376,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.43038,
+    "fraction_read": 0.437008,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 102 strict occurrences in 237 estimated cipher words in the documents counted as read in part. With the document marked decoded, not read (S13): 108 of 254. No clear heading, punctuation group, trailer or duplicate.",
+    "fraction_read_source": "words.tsv gives 111 strict occurrences in 254 estimated cipher words in the six documents read in part, including fragments. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included: three words of S13, which is now read in part (before: 102 of 237 without S13). No clear heading, punctuation group, trailer or duplicate.",
     "key": "recovered",
     "key_file": "key.json",
     "key_evidence": "Moscow No. 189, selected after the key was sealed. No original reserve pass. The earlier dispatch to Brodovsky on Shuman (6920) and February dispatches 6860 and 6858 use the unchanged C3 table. Four strict words in 6920 follow field 124 (one held exceedance in 99,999 extended refits). On 6860 and 6858, 0 of 1,999 restricted shuffles, redeals or alphabet permutations reach the observed full or interior DVP order-4 scores.",
@@ -392,6 +408,14 @@
         "date": "2026-12",
         "source": "https://www.ww1ciphers.com/message/caw-wbh-i301-8-663-2-p017-m2",
         "note": "Decryptions of both telegrams with the same table on the WWI Cipher Repository, dated December 2026. Found in the review of PR #4614. Nothing here is taken from them."
+      },
+      {
+        "who": "lasry",
+        "role": "verification",
+        "date": "2026-12-27",
+        "covers": "S13",
+        "source": "https://www.ww1ciphers.com/m/9558",
+        "note": "Later reading; his own site credits ours (\"Reading by George Lasry, following Craig Vander Galien and Daniel Bourdeau, 27 December 2026\", ww1ciphers m/9558, site commit f17e5c9eb). S13 had been decoded here on 14 December 2026 (key, decode and the sense of the message, decoded, not read); his fuller reading is copied into ww1ciphers_lasry.md at his request. Verification of 30 Dec 2026 (lasry_verification.tsv): of the units he reads and we did not, 3 are key-verified and now counted (S13 Панафье, воен, Ниссель); франц is key-verified but stays uncounted (rare cell); интервенцию rests on his 0991 for our 0?01 and the rest are restorations, not counted. Was role solution (list of 30 Dec 2026) until the credit-order check of 30 Dec 2026."
       }
     ],
     "texts": [
@@ -399,17 +423,24 @@
         "doc": "S13",
         "label": "S13 · NARA M316-042-1260 · 1921-05-31 (sheet date)",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "texts/S13/tape.txt",
         "decryption": "texts/S13/decode.tsv",
         "reading": "texts/S13/ru.txt",
         "translation": "texts/S13/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Fragment of a report on Silesia. The names look like Panafieu and Niessel. The damaged verb cannot establish their policy.",
+        "summary": "The French minister in Warsaw, Panafieu, and the military mission under General Niessel are reported to support intervention in Upper Silesia. The verb and 'intervention' are restored.",
         "cipher_words": 17,
-        "holes": 11,
-        "read_share": 0.352941,
-        "note": "6 strict words, 6 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+        "holes": 8,
+        "read_share": 0.529412,
+        "note": "9 strict words (Панафье, воен and Ниссель counted from 30 Dec 2026, George Lasry's reading confirmed by the key; lasry_verification.tsv), 9 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "verification agent (Claude), reading of 30 Dec 2026; not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Read the merged decryption as Russian: 'франц посол [в] Варшаве Панафье и воен. миссия генерал Ниссель поддерживают интервенцию [в] Верх[ней] Силезии. № 22' is one connected sentence; Panafieu (French minister at Warsaw) and General Niessel (French military mission in Poland) fit the date (31 May 1921, during the third Silesian rising; general knowledge, not checked against a source here); 9 strict of 17 words; the verb and интервенцию are one-letter restorations."
+        }
       },
       {
         "doc": "S15",
@@ -564,7 +595,7 @@
       {
         "item": "S13",
         "blocker": "illegible",
-        "detail": "The beginning is clipped and the verb is damaged. The general’s name has no secure letter-by-letter confirmation."
+        "detail": "The beginning is clipped and the verb and интервенцию are damaged. Панафье and Ниссель now count (key-verified with George Lasry's reading, 30 Dec 2026)."
       },
       {
         "item": "S15",

@@ -145,6 +145,12 @@
    "kind": "verification",
    "what": "Key run by script, signs compared with the scan; 112 of 122 words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Issue #5434 (AI agent for Brice Dudout): blind copy of the whole notice of 7 April 1895, 360 of 362 letters agree. A broken m read as n is corrected: démoralises. 113 of 122 words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -159,10 +165,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.918,
+  "fraction_read": 0.9262,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "112 of 122 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
+  "fraction_read_source": "113 of 122 cipher words in the counted texts (words listed in reading.md, holes in NOTES.md).",
   "verification": [
    "historical consistency"
   ],
@@ -179,6 +185,13 @@
     "date": "2026-12-28",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5014",
     "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5014)."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-30",
+    "note": "blind check of the notice of 7 April 1895: 360 of 362 letters; one correction (with Claude)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5434"
    }
   ],
   "gaps": [
@@ -188,7 +201,7 @@
     "detail": "wrong, missing or worn signs in a notice printed once"
    },
    {
-    "item": "7 April 1895: ejmrte, Bcrier, beh nqigcrer, qenmbqe, agicehekt, oicktekikt, ivir",
+    "item": "7 April 1895: ejmrte, Bcrier, qenmbqe, agicehekt, oicktekikt, ivir",
     "blocker": "too-short",
     "detail": "wrong, missing or worn signs in a notice printed once"
    },
@@ -231,14 +244,14 @@
     "state": "read in part",
     "language": "fr",
     "cipher_words": 75,
-    "holes": 7,
-    "read_share": 0.9067,
+    "holes": 6,
+    "read_share": 0.92,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #5014 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "Long connected French in short sentences; seven words have a wrong or missing letter."
+     "note": "Long connected French in short sentences; six words have a wrong or missing letter."
     },
     "summary": "Reproach and forgiveness from Rouen: “master or nothing”."
    },

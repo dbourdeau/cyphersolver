@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "target": "nyherald1874dc",
+ "title": "Personal notice from D to C in The New York Herald, 15 September 1874",
+ "documents": [
+  {
+   "id": "1874-09-15",
+   "read": "read",
+   "shelfmark": "The New York Herald (New York), Tuesday 15 September 1874, p. 1, col. 1 (PERSONAL. column, headed Q GB P.—; Newspapers.com image 1377367766)",
+   "year": 1874,
+   "date": "15 September 1874",
+   "country": "United States",
+   "route": "personal notice (D to C)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 107,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1874-09-15.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Newspapers.com Publisher Extra scan, image 1377367766 (2812 x 3903 px; sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from a cropped scan plus 6x zooms of disputed letters (SNC, sbhe, ynjlre, fnlf, ratynaq), the second completely blind."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "ROT13 (Caesar shift by 13: a <-> n, b <-> o, ..., m <-> z). Word division (with one missing space in jrrxfzl = weeks my), capitalization, and punctuation are preserved; numerals 7 and 8 stand in clear text.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets and catalogue, Newspapers.com follow-up issues, and web searches on 29 December 2026; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules and provided Newspapers.com access. AI agents searched, downloaded the native page scan, transcribed it (including a blind second transcription), recovered the ROT13 key from ciphertext alone, and ran all checks. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Newspapers.com Publisher Extra",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Full-text searches of Newspapers.com (The New York Herald, 1860-1899) for ROT13 words yrggre (letter) and rire lbhef (ever yours) located this four-line personal notice from D to C on 15 September 1874.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Non-circular exhaustive search (derive_key.py) over all 25 non-trivial Caesar shifts and 26 reversed-alphabet slides on en-modern order-4 LM uniquely recovered shift_+13 (-2.2948 vs runner-up revslide_9 -6.4856).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from a cropped native scan (2812 x 3903 px) plus 6x zooms of disputed letters (SNC, sbhe, ynjlre, fnlf, ratynaq), the second completely blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check, control.py (5,000 random-key trials, z=8.27, p=0.0002), and docs/_replay.py --check confirm 27 of 28 cipher words (96.4%) and 106 of 107 cipher units (99.1%) exact, with 1 single-letter slip (SNC -> FA[R]) marked and 0 unmarked differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 107 tokens, 21 types, en-modern order 4: reading -2.295 per letter; random keys -7.219 (z 7.9); key annealed onto shuffled ciphertext best -3.317 (mean -3.709, z 6.3); annealer on the real text -3.73. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "ROT13 (Caesar shift by 13), recovered directly from the ciphertext by exhaustive scoring over all 51 Caesar shifts and reversed-alphabet slides on en-modern order-4 LM without any key sheet or crib.",
+  "key_evidence": "One deterministic ROT13 involution yields a coherent 28-word New York Herald personal notice about an upcoming October trial and Allie's departure for England: 27 of 28 cipher words (96.4%) and 106 of 107 cipher units (99.1%) match verbatim from the scan alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9643,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "27 of 28 cipher words (0.964) and 106 of 107 cipher units (0.991) exact from the native scan alone (decode.py --check, docs/_replay.py --check); 1 single-letter slip (SNC -> FA[R]) is marked in slips.tsv, and jrrxfzl decodes verbatim letter for letter as weeksmy (missing word space between weeks and my).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: discovery on Newspapers.com, blind-checked transcription, ciphertext-only key recovery, reading and verification."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "One single-letter compositor slip (SNC -> FA[R], slips.tsv) and one missing word space in jrrxfzl (weeks my)",
+    "blocker": "needs-physical-access",
+    "detail": "The original handwritten advertisement copy submitted to The New York Herald does not survive."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1874-09-15", "reading_review": {"grade": "A", "by": "PR review of #5343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as English sentences: 27 of 28 cipher words exact. The text makes whole sentences."},
+    "label": "The New York Herald, 15 September 1874 (D to C)",
+    "transcription": "transcription_1874-09-15.txt",
+    "decryption": "decryption_1874-09-15.txt",
+    "reading": "reading_1874-09-15.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.9643,
+    "cipher_words": 28,
+    "holes": 1,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "D tells C that matters are a great success so far, reports that the trial is about 7 or 8 October (four weeks), adds that the lawyer says Allie may go away to England now, and refers C to a letter.",
+    "note": "27 of 28 cipher words (0.964) and 106 of 107 cipher units (0.991) exact from the scan alone; 1 slip (SNC -> FA[R]) marked in slips.tsv."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 107,
+   "types": 21,
+   "tokens_per_type": 5.1,
+   "score": -2.295,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.219,
+     "sd": 0.626,
+     "max": -5.643,
+     "z": 7.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.709,
+     "sd": 0.224,
+     "max": -3.317,
+     "z": 6.3,
+     "p": 0.1429
+    }
+   },
+   "power": -3.73,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.295; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.73"
+  }
+ }
+}

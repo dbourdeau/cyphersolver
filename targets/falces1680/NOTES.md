@@ -1,6 +1,11 @@
 # Falces to Villagarcía, Prague, Linz and Vienna, 1680–81
 
-Status: read in part, open avenues
+Status: read since 30 December 2026 (995 of 1,006 cipher words with the office inserts; 943 by the key alone)
+
+**Recount, 30 December 2026.** By Daniel Bourdeau's rule in #4889 a word that a clear copy of the same message gives
+counts as read. With the office inserts the three letters stand at 448 of 452, 242 of 246 and 305 of 308 words, 995 of
+1,006 in all (98.9%). By the key alone the count is 943 (93.7%): 942 by the table below and *avisos* by the original key
+sheet. See [dudout/count-3012](dudout/count-3012/README.md). The states were set before this count; the maintainers then set all three letters to read (30 December 2026).
 
 **Update, 25 December 2026.** fauxnatty's April table, extended, reads three letters in part: 942 of 1,006 cipher words
 (93.6%), counting only words the table gives in full. A frozen test on a page of the third letter, of 10 August 1681,

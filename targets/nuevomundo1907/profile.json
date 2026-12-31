@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "nuevomundo1907",
- "title": "C. in Nuevo Mundo, Madrid, 6 June and 4 July 1907 (two notices)",
+ "title": "C. in Nuevo Mundo, Madrid, 6 June, 4 July and 29 August 1907 (three notices)",
  "documents": [
   {
    "id": "1907-06-06",
@@ -58,6 +58,34 @@
     "image_quality": "fair",
     "notes": "By the contributor. Cipher words compared with the clipping in the review: no difference."
    }
+  },
+  {
+   "id": "1907-08-29",
+   "read": "read",
+   "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 29 August 1907, p. 27",
+   "date": "29 August 1907",
+   "year": 1907,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 51,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=4693374a-e893-4f4c-b878-62f2311e217b&page=27",
+    "image_quality": "fair",
+    "notes": "By the contributor. Cipher words compared with the clipping in the review: no difference."
+   }
   }
  ],
  "system": {
@@ -100,7 +128,7 @@
    "Claude"
   ],
   "first_date": "2026-12-29",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -124,6 +152,12 @@
    "kind": "verification",
    "what": "Rule typed into a separate script: 16 of 18 cipher words exact. Both notices were compared with the contributor’s clippings in the review: no difference. The pages of the library were not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "A third notice, 29 August 1907, read with the key unchanged: 9 of 9 cipher words exact. The clipping was compared with the copy in the review: no difference. The page of the library was not opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -138,10 +172,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8889,
+  "fraction_read": 0.9259,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "16 of 18 cipher words (reading.md, holes in square brackets).",
+  "fraction_read_source": "25 of 27 cipher words (reading.md, holes in square brackets).",
   "verification": [
    "key confirms"
   ],
@@ -157,7 +191,7 @@
     "role": "new cipher with solution",
     "date": "2026-12-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5199",
-    "note": "Copy of the notices, key, readings and translations, with Claude."
+    "note": "Copy of the notices, key, readings and translations, with Claude. The third notice was sent on 30 December 2026."
    }
   ],
   "gaps": [
@@ -216,6 +250,28 @@
      "note": "4 of 5 cipher words exact. The last sentence breaks off. No person has checked it."
     },
     "summary": "C. asks the reader not to be angry again."
+   },
+   {
+    "doc": "1907-08-29",
+    "label": "29 August 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5199 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "9 of 9 cipher words exact. The words fit their sentences. No person has checked it."
+    },
+    "summary": "C. does not stop thinking of the reader and is sole mistress of the reader’s love.",
+    "floor_used": true
    }
   ],
   "first_break": true

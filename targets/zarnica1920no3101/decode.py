@@ -1,9 +1,10 @@
-"""Apply key.tsv to transcription.txt and write or check decryption.txt; count reading.tsv.
-Only the values on the Bureau's interlinear are used; pairs set from the typed text print as [03] etc.
+"""Telegram no. 3101 only (replay.py checks all six). Apply key.tsv to transcription.txt and write or check decryption.txt; count reading.tsv.
+The values on the Bureau's interlinear and those shown by other telegrams (texts/) are used; pairs set from the
+typed text of this telegram (36, 71) print as [36] etc.
 A broken digit is ?. Group 23098, sent twice running, is used once. Usage: python decode.py [--write]"""
 import csv, pathlib, re, sys
 D = pathlib.Path(__file__).resolve().parent
-K = {r['pair']: r['value'] for r in csv.DictReader(open(D / 'key.tsv', encoding='utf8'), delimiter='\t') if r['source'] == 'interlinear'}
+K = {r['pair']: r['value'] for r in csv.DictReader(open(D / 'key.tsv', encoding='utf8'), delimiter='\t') if r['source'] not in ('typed text', 'open')}
 K['85'] = ' '
 segs, prev = [''], None
 for line in open(D / 'transcription.txt', encoding='utf8'):

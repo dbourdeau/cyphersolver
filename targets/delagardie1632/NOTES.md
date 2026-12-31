@@ -13,7 +13,7 @@ Status: read (from the contemporary decipherment of its duplicate, the 14 March 
   - Glossed sibling despatch of 14 March 1632 in the same volume: `R0000783_00195` (right page), `R0000783_00196` (right page), `R0000783_00197` (left page). No images are committed to git.
 - **100% page-by-page coverage:**
   - `197R` (fol. 195r): opening in clear Swedish, plus **Runs R1a–R1c** (lines 10–11, unglossed; previously unnoted in catalogue #2567).
-  - `198L` (fol. 195v): entirely clear Swedish (court-martial of Major Johan Hindersson and judicial business of *Rijgrätten*); zero cipher.
+  - `198L` (fol. 195v): entirely clear Swedish (court-martial of Major Johan Hindersson and judicial business of the *Krigzrätten*, the court-martial); zero cipher.
   - `198R` (fol. 196r): clear Swedish with **Runs R2–R5** (all unglossed).
   - `199L` (fol. 196v): entirely clear Swedish closing formula, date (`26 Martij Ao 1632`), and signature (`Jacobus de la Gardie`); zero cipher (correcting the catalogue note that Run 5 continued onto `199L`).
 
@@ -27,7 +27,7 @@ Status: read (from the contemporary decipherment of its duplicate, the 14 March 
 
 ## Historical Content
 
-Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign), Field Marshal Jakob De la Gardie reports the exact home-defence muster returns (`1,028` cavalry and `1,626` infantry under colonels, captains, and cavalry captains). He then warns the King of tidings from Germany that Christian IV of Denmark has taken the city of Stade under his protection and that Sweden cannot rely much on Danish friendship. Consequently, the Count Palatine (John Casimir) and the Council of the Realm have provisioned Älvsborg and Gothenburg with troops and ammunition against any threat (specifically against *Dünkirkarna* — the Dunkirk privateers — in the 14 March sibling), while keeping the remaining home forces at readiness in the hope that Sweden's neighbours will attempt nothing hostile.
+Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign), Field Marshal Jakob De la Gardie reports the exact home-defence muster returns (`1,028` cavalry and `1,626` infantry under colonels, captains, and cavalry captains). He then warns the King of tidings from Germany that Christian IV of Denmark has taken the city of Stade under his protection and that Sweden cannot rely much on Danish friendship. Consequently, the Count Palatine (John Casimir) and the Council of the Realm have provisioned Älvsborg and Gothenburg with troops and ammunition against any threat (specifically against *Dünkirkarna* — the Dunkirk privateers — in the 14 March sibling), while keeping the remaining home forces at readiness in the hope that Sweden's neighbours will undertake no mischief.
 
 ## Transcription doubts
 
@@ -41,7 +41,11 @@ Writing from Stockholm in March 1632 (during Gustav II Adolf's German campaign),
 
 - Blind copy: 62 of 62 numbers the same.
 - **3930½ is one code number.** The ½ stands inside the group in both letters, the gloss of the 14 March copy has "till häst" and no half, and `oxenstierna1633` has code numbers of the same kind (119 1/2 *Men*, 2170 1/2 *Landgrefwen*, 2278 1/2 *Lubeck*). So the strength is 1,028 horse, not 1,028 1/2.
-- Five clear words on scan 198 are read differently in the issue (*försöria*, *bewära*, *Will doch förhoppas*, *orådh*, *Krigzrätten*). Riksarkivet's image server did not answer on 25 December 2026 (error 503), so they are not changed here yet.
+- Five places in the clear text of scan 198 corrected on 31 December 2026, after the image was opened in review
+  (`https://lbiiif.riksarkivet.se/arkis!R0000783_00198/full/max/0/default.jpg`; it needs the header `Referer: https://sok.riksarkivet.se/`):
+  *försöria* (was *försee*), *bewära* (was *beställa*), *Will doch förhoppas* (was *och till des förhoppes*), *orådh* (was
+  *ondt*), and on the left page *Krigzrätten* (was *Rijgrätten*). *doch*, *försöria*, *bewära* and *orådh* are clear. *Will* begins with a
+  long flourish and could be taken for *till*; the sense decides. None of these words is in cipher; the count stays 30 of 32.
 
 ## Remaining gaps
 

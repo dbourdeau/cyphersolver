@@ -4,4 +4,4 @@ Translation of 6403_reading.md (catalogue 6403, disp. 47733, 14 Oct 1920). Squar
 
 ## Translation
 
-Please [notify] Captain […] […]go […] detain[…] […] by the Second Section. […]anowski. Send[…] the [courier]. […] oneself with […]iem […] […] […] and action[…] […]sko […]dy [new] […]. The arms question […] at present most important[…].
+Please [notify] Captain […] […]go […] detained […] by the Second Section. […]anowski. Send[…] the [courier]. […] oneself with […]iem […] […] […] and action[…] […]sko […]dy [new] […]. The arms question […] at present most important[…].

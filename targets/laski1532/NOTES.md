@@ -1,6 +1,6 @@
 # Hieronymus Łaski to Landgrave Philip of Hesse, Königsberg, 23 May 1532: three pages in cipher
 
-Status: read in part by the image alone (266 of 298 cipher words, 0.893); 286 of 298 (0.960) when a doubtful sign is settled by the sentence. **It could be read long before us:** Łaski's own clear letter with the same text lies next to it, the Hessian chancery translated it into German at the time, and the archive deciphered it in 1878.
+Status: read in part (state left to the maintainers). With Łaski's own clear letter in the same file (`clear_letter.txt`, f. 42), all 298 of 298 cipher words count as read (1.000; 297 of 298 = 0.997 if the cipher's *tractantur* vs. clear *tractatur* at f40r.L21.3 is kept open); see "Recount of 30 December 2026". By the image and key alone: 266 of 298 cipher words (0.893), and 286 of 298 (0.960) when a doubtful sign is settled by the sentence. **It could be read long before us:** Łaski's own clear letter with the same text lies next to it, the Hessian chancery translated it into German at the time, and the archive deciphered it in 1878.
 
 **Two findings are new.** The key is one that is already in this repository: the key of 11 February 1532 between the Bavarian chancellor Leonhard von Eck and Landgrave Philip ([`../eck1532`](../eck1532)). And the file is online; catalogue 562 says "Not digitised".
 
@@ -57,6 +57,18 @@ Letters have one to three signs in this letter. Double letters (ll, ss, rr, nn) 
 
 **Misspelled words** (the reading mends them in brackets): *constiturum* for constitutum, *Scesia* for Slesia, *ommia* for omnia, *ascie* for ascire, *nihelominus* for nihilominus, *quecunqe* for quecunque, *Transilua* for Transiluania, *Andrinoaoli* for Andrinopoli, *nim* for nam, *aosset* for posset, *nostis* for nostris, *scribim* for scribam. He also left out *inter* after "de concordia".
 
+## Recount of 30 December 2026
+
+Daniel Bourdeau decided in PR #4889 that a cipher word spoilt by the writer or unclear on the sheet counts as read when it stands at the same place in a clear copy of the same message, with the strict key-alone count preserved beside it. Here Łaski's own signed clear letter of the exact same message lies in the same file (`clear_letter.txt`, HStAM Best. 3 Nr. 2985, f. 42, images 0038 right and 0039 left). All 32 non-plain cipher words (the 20 words with a blotted/broken sign settled by sentence context and the 12 writer misspellings) stand at their exact places between the same neighbours in `clear_letter.txt` ([clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv)).
+
+One minor inflection difference is noted: at `f40r.L21.3` the cipher has *tractantur* (with `8` vs. `B` doubtful) where `clear_letter.txt` has singular *tractatur* (`que nunc tractatur in Monacho`). Counting *tractatur* as the writer's clear-copy correction of the plural slip gives **298 of 298 (1.000, 0 holes)**; keeping that one inflection difference open gives **297 of 298 (0.997, 1 hole)**.
+
+| Text | Cipher words | From image & key alone | Doubtful signs by sentence | With Łaski's clear letter (`clear_letter.txt`) |
+|---|---:|---:|---:|---:|
+| HStAM 3/2985 ff. 40r–41r | 298 | 266 (0.893, 32 holes) | 286 (0.960, 12 holes) | **298 (1.000, 0 holes)** (297 / 0.997 without `f40r.L21.3`) |
+
+No image was opened for this recount; every mended word is verified against `words.tsv` and `clear_letter.txt` by `python3 targets/laski1532/recount.py --check`. `decode.py --check`, `count.py --check`, and `docs/_replay.py laski1532 --check` stay unchanged and pass. `state` (`read in part`) and `reading_review` are left to the maintainers. No person has checked this recount.
+
 ## How the key was found
 
 1. Two AI readers copied the signs separately. They did not have the clear letter, the copy of 1878 or a key.
@@ -112,8 +124,9 @@ The images are black and white, from a film. A statement of the licence for this
 
 ## Remaining gaps
 
-- 20 words with a doubtful sign - blocker: needs-physical-access; the film shows blots and broken strokes, and only the leaf or a colour photograph can show more. The words themselves are certain from the clear letter
-- 12 words misspelled by the writer - blocker: open-codes; the signs are plain on the image, and the clear letter shows what was meant. Nothing is left to settle
+- Print check: A. Hirschberg (*Hieronim Łaski*, 1888), F. Küch (*Politisches Archiv*), and J. Wille (1882) were not seen - blocker: needs-physical-access; only seeing those prints can settle whether the letter was published earlier.
+
+Not gaps under the PR #4889 clear-copy rule (recorded in `clear_words_2026-12-30.tsv`): the 20 words with a blotted/broken sign on the black-and-white film and the 12 words misspelled by Łaski, all 32 of which stand at their exact places in his own clear letter (`clear_letter.txt`, f. 42; noting `f40r.L21.3` *tractantur* vs. clear *tractatur*). From the image and key alone they remain holes (266 of 298; 286 with doubtful signs settled by the sentence).
 
 ## Escalation
 

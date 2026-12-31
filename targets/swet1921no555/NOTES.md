@@ -67,3 +67,17 @@ Every group was checked directly on native scans of both `CAW-WBH I.301.8.660/2 
 - [x] prior art: Order `021` (`w = 28`) is absent from `pool.tsv`, `catalogue.tsv`, `orders.tsv`, all merged `targets/swet*`, and all open GitHub issues/PRs. David Oranchak's Dec 21, 2026 blog page listed `#9154`, `#9008`, and `#9098` with English summaries noting `new 021 (9154)`, together with the complete order, the transcribed groups and the undivided literal output, but without a word-divided Russian reading or a PR (disclosed honestly with `first_break: false`).
 - [x] siblings: collated primary witness `pp. 94–95` against second copy `pp. 99–100`; confirmed Order `021` blind on companions `#9008` (`z = +22.21`) and `#9098` (`z = +18.33`).
 - [x] film/scan check: all four pages `CAW-WBH I.301.8.660/2 pp. 94–95` and `pp. 99–100` visually inspected directly on native archival scans.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 59, M316, roll 41, frame 0875, April 16, 1921: https://www.ww1ciphers.com/m/9352 (Groups read: ww1ciphers 198, Cyphersolver -, total 198). Credit asked: Modern decryption by George Lasry, 27 December 2026, with the Latin SWET table of Craig Vander Galien
+
+## Verification of George Lasry's readings (30 December 2026)
+
+The message on his list for this folder (NARA M316-041-0875, no. 242 of 16 April 1921, German, Latin table, order
+021) is not no. 555 and is not part of this target. Only its first and last five groups are held here, and they
+agree with his. His full group list decrypted with order_021.txt and the Latin table gives his letters (99.1%), but
+nothing in this target is counted from it ([lasry_verification.md](lasry_verification.md)). fraction_read is
+unchanged (90/99).

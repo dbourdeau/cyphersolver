@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "DCXXI.4.382.1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "CEHM-Carso, Fondo DCXXI, DCXXI.4.382.1, pp. 1–3",
    "date": "27 February 1922",
    "year": 1922,
@@ -22,7 +22,8 @@
     "location": [
      "separate folio"
     ],
-    "partial": true
+    "partial": false,
+    "source": "Contemporary handwritten ink slip on p. 1 listing all 17 cipher runs (31 of 31 cipher words, confirming all four typist slips: el, Michoacan, estados, Marzo)."
    },
    "length": {
     "tokens": 179,
@@ -35,7 +36,7 @@
     "by": "llm from images",
     "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/382/1/DCXXI.4.382.1.0002.jpg",
     "image_quality": "good",
-    "notes": "17 numerical/digraph runs (179 tokens) on bare pp. 2–3 verified on full CEHM scans; p. 1 is a contemporary handwritten slip listing 14 terms."
+    "notes": "17 numerical/digraph runs (179 tokens) on bare pp. 2–3 verified on full CEHM scans; p. 1 is a contemporary handwritten slip covering all 17 runs (15 left-column lines and 2 right-column lines)."
    }
   },
   {
@@ -92,7 +93,8 @@
     "location": [
      "margin"
     ],
-    "partial": true
+    "partial": false,
+    "source": "Contemporary marginal pencil glosses on pp. 1–2 covering all 30 cipher runs, including Sn Anto and Dr Ibarra for the two typist slips."
    },
    "length": {
     "tokens": 236,
@@ -171,8 +173,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unpublished",
-   "where": "targets/carlos1924 (Brice Dudout published this 3x9 key and $=rr on 1924–1927 letters plus letter_1922-03-13); research/hunt_2026-12-23/mexico5/held.json also noted the 3-block grid on these four 1922 letters.",
+   "exists": "in archive",
+   "where": "Contemporary 1922 decipherments in CEHM-Carso Fondo DCXXI (handwritten slip on DCXXI.4.382.1 p. 1 covering all 17 runs; marginal/foot pencil glosses on 4.402.2, 5.528.2, and 6.539.1); targets/carlos1924 (Brice Dudout published this 3x9 key and $=rr on 1924–1927 letters plus letter_1922-03-13); research/hunt_2026-12-23/mexico5/held.json also noted the 3-block grid on these four 1922 letters.",
    "found": "before attempt",
    "used": false
   },
@@ -233,7 +235,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "first_break": false,
@@ -243,11 +245,12 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.936,
+  "fraction_read": 0.979,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check and docs/_replay.py: 88 of 94 cipher words exact (93.6%), 6 marked single-digit typist slips, 0 unmarked, 0 transcription doubts (image-alone = 88/94).",
+  "fraction_read_source": "92 of 94 cipher words: 88 by the key and four from the slip of the time filed with DCXXI.4.382.1 (rule of PR #4889). By the key alone, decode.py --check and docs/_replay.py: 88 of 94 cipher words exact (93.6%) by key alone, 6 marked single-digit typist slips, 0 unmarked, 0 transcription doubts (image-alone = 88/94). With the contemporary 1922 slip on DCXXI.4.382.1 p. 1 (confirming el, Michoacan, estados, Marzo -> 31/31 on 4.382.1) and marginal pencil glosses on 5.528.2 (confirming Sn Anto, Dr Ibarra -> 45/45), all 94 of 94 words are confirmed.",
   "verification": [
+   "contemporary decipherment",
    "historical consistency",
    "statistical test"
   ],
@@ -283,6 +286,13 @@
   },
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1922",
+    "published": false,
+    "note": "Contemporary 1922 decipherments in CEHM-Carso Fondo DCXXI: handwritten slip on DCXXI.4.382.1 p. 1 (all 17 runs, confirming all 4 typist slips -> 31/31) and marginal/foot pencil glosses on DCXXI.4.402.2, 5.528.2, and 6.539.1."
+   },
    {
     "who": "dudout",
     "role": "key or decipherment used",
@@ -320,14 +330,14 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.871,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 31,
-    "holes": 4,
+    "holes": 0,
     "floor_used": false,
     "clear_markup": "⟦⟧",
     "summary": "Reports Dr. Ibarra's dealings with Murguía and Montes near León and Berber's plans to launch the Michoacán rising on 8 March with Joaquín Méndez.",
-    "note": "27 of 31 cipher words exact (87.1%); 4 single-digit typist slips on bare pp. 2–3."
+    "note": "27 of 31 cipher words exact (87.1%) by key alone (4 single-digit typist slips on bare pp. 2–3); 31 of 31 (100.0%) with the contemporary handwritten slip on p. 1 (gives el, Michoacan, estados, Marzo)."
    },
    {
     "doc": "DCXXI.4.402.2",
@@ -345,7 +355,7 @@
     "floor_used": false,
     "clear_markup": "⟦⟧",
     "summary": "Complains that Don Pablo's counter-order paralyzed the movement and praises Berber's second-in-command Don Francisco López.",
-    "note": "9 of 9 cipher words exact (100.0%)."
+    "note": "9 of 9 cipher words exact (100.0%) by key alone; agrees with marginal pencil glosses."
    },
    {
     "doc": "DCXXI.5.528.2",
@@ -363,7 +373,7 @@
     "floor_used": false,
     "clear_markup": "⟦⟧",
     "summary": "Gives San Antonio cover address (E. del Moral, 506 Soledad St.), reports Salvador Álvarez ('Berber') killed by ley fuga in Celaya on 26 May blaming Dr. Ibarra, and gives contacts in Toluca and Guadalajara.",
-    "note": "43 of 45 cipher words exact (95.6%); 2 single-digit typist slips."
+    "note": "43 of 45 cipher words exact (95.6%) by key alone (2 single-digit typist slips); 45 of 45 (100.0%) with marginal pencil glosses on pp. 1–2 (confirming Sn Anto and Dr Ibarra)."
    },
    {
     "doc": "DCXXI.6.539.1",
@@ -381,7 +391,7 @@
     "floor_used": false,
     "clear_markup": "⟦⟧",
     "summary": "Inquires after a 10 May letter carried by Francisco González and repeats the San Antonio cover address for Don Víctor.",
-    "note": "9 of 9 cipher words exact (100.0%)."
+    "note": "9 of 9 cipher words exact (100.0%) by key alone; agrees with marginal and foot pencil glosses."
    }
   ]
  }

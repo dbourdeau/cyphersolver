@@ -456,6 +456,21 @@
       "kind": "verification",
       "what": "The Russian adapter to docs/_validate.py passed on all 1,547 assigned suffixes across 10 messages (-3.042, best of six shuffled refits -4.260, z=83.7). The artificial control scored -4.359 (underdetermined).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "George Lasry's ww1ciphers readings of S09 and S14 checked word by word against our transcription decoded with key.json (replay.py, our counting rule). S09: тов (training 8) and Янеля (training 10) key-verified and counted; кбкзавинформ divided as кбк + завинформ (завинформ key-verified, training 1, rare, not counted); S09 now read in part, 6/12. S14: none (котор?го rests on his 6481 for our 648?; весьма is an emendation). fraction_read 84/194 -> 90/206.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -465,10 +480,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.43299,
+    "fraction_read": 0.436893,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 84 strict occurrences in 194 estimated cipher words in the seven documents read in part, including fragments. The three marked decoded, not read (41 words, 14 strict) are left out of numerator and denominator. No clear heading, punctuation group, trailer or duplicate.",
+    "fraction_read_source": "words.tsv gives 90 strict occurrences in 206 estimated cipher words in the eight documents read in part, including fragments. The two marked decoded, not read (S14, 044-0821; 30 words, 10 strict) are left out of numerator and denominator. Verified values of George Lasry (lasry_verification.tsv, 30 Dec 2026) are included: two words of S09, which is now read in part. No clear heading, punctuation group, trailer or duplicate.",
     "key": "recovered",
     "key_file": "key.json",
     "key_evidence": "S18, DVP IV doc. 153 and the reciprocal exchange about request 409. On the unchanged C2 table with no refit, 9030 (8 strict) and 9004 (7 strict) each pass 0/200 shuffled-text and 0/200 random-key controls and independently confirm zero-training extrapolated cells 24=с, 38=ч, 39=ш and 45=к.",
@@ -496,6 +511,14 @@
         "date": "2026-12-28",
         "source": "https://www.ww1ciphers.com/messages/unidentified/x-moscow-berlin-radiograms-1921",
         "note": "Four SOLNZE tables 1–2 list pages on ww1ciphers.com checked 28 Dec 2026 (list CAW 660/4 p. 29, 660/3 p. 23 and NARA frames only; neither 9030 nor 9004)."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/9503",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 2 message(s): NARA, RG 59, M316, roll 42, frame 0864, May 17, 1921 (ww1ciphers m9503) (https://www.ww1ciphers.com/m/9503); NARA, RG 59, M316, roll 42, frame 1261, May 31, 1921 (ww1ciphers m9560) (https://www.ww1ciphers.com/m/9560). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verification of 30 Dec 2026 (lasry_verification.tsv): of the units he reads and we did not, 2 are key-verified and now counted (S09 тов, Янеля); завинформ is key-verified but stays uncounted (rare cell); his other values (S09 restorations, S14) are emendations or his transcription, not counted."
       }
     ],
     "texts": [
@@ -503,17 +526,24 @@
         "doc": "S09",
         "label": "S09 · NARA M316-042-0864 · 1921-05-17",
         "language": "ru",
-        "state": "decoded, not read",
+        "state": "read in part",
         "transcription": "texts/S09/tape.txt",
         "decryption": "texts/S09/decode.tsv",
         "reading": "texts/S09/ru.txt",
         "translation": "texts/S09/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Short request. The verb, name and posting are conjectural. Only прошу срочно and для работы have strict support.",
-        "cipher_words": 11,
-        "holes": 7,
-        "read_share": 0.363636,
-        "note": "4 strict words, 4 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+        "summary": "Request to send Comrade Yanel urgently for work as head of information (завинформ). The verb, как and the number twelve are restored by one letter each.",
+        "cipher_words": 12,
+        "holes": 6,
+        "read_share": 0.5,
+        "note": "6 strict words (тов and Янеля counted from 30 Dec 2026, George Lasry's reading confirmed by the key; lasry_verification.tsv), 7 selected literal. Estimated word boundaries; кбкзавинформ divided as кбк + завинформ after his reading (завинформ has a cell with training 1, so it is shown but not counted). Every restoration and uncertain word is a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "verification agent (Claude), reading of 30 Dec 2026; not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Read the merged decryption as Russian: '[…] Прошу срочно [?выслать] тов. Янеля для работы [?как] {завинформ}. № [?двенадцать]' is one connected request (send Comrade Yanel urgently to work as head of information, No. 12); 6 strict of 12 words, the three restorations change one letter each; Yanel is not identified."
+        }
       },
       {
         "doc": "S12",
@@ -669,7 +699,13 @@
       },
       {
         "doc": "9030",
-        "reading_review": {"grade": "B", "by": "PR review of #4944 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: a specimen of the half-verst map is wanted, the Staff refuses to take it before inspection, 10 June, no. 248, Berzin; 8 strict of 18 words, 15 of 19 outside the fillers without a changed letter. PDF p. 55 (21 groups) compared with the scan: one difference, 1357 looks like 1358 on the sheet, in the opening filler."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4944 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read the Russian as Russian: a specimen of the half-verst map is wanted, the Staff refuses to take it before inspection, 10 June, no. 248, Berzin; 8 strict of 18 words, 15 of 19 outside the fillers without a changed letter. PDF p. 55 (21 groups) compared with the scan: one difference, 1357 looks like 1358 on the sheet, in the opening filler."
+        },
         "label": "9030 · CAW I.301.8.660/5 pp. 55–56 · 1921-06-17",
         "language": "ru",
         "state": "read in part",
@@ -686,7 +722,13 @@
       },
       {
         "doc": "9004",
-        "reading_review": {"grade": "B", "by": "PR review of #4944 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-29", "note": "Read the Russian as Russian: one question (about which army are you asking, please answer urgently), no. 35; 7 strict of 17 words, 13 of 16 outside the fillers without a changed letter. PDF p. 43 of 660/2 looked at against the transcription; the ten 3/9 corrections agree with the typed copy where that copy is legible."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #4944 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-29",
+          "note": "Read the Russian as Russian: one question (about which army are you asking, please answer urgently), no. 35; 7 strict of 17 words, 13 of 16 outside the fillers without a changed letter. PDF p. 43 of 660/2 looked at against the transcription; the ten 3/9 corrections agree with the typed copy where that copy is legible."
+        },
         "label": "9004 · CAW I.301.8.660/2 p. 43 (+ 660/3 pp. 42–43) · 1921-06-30",
         "language": "ru",
         "state": "read in part",
@@ -736,7 +778,7 @@
       {
         "item": "S09 and S14",
         "blocker": "too-short",
-        "detail": "No longer copy resolves the name after выслать, the posting or the syntax around Sikorski and Unszlicht."
+        "detail": "No longer copy resolves the verb выслать, the word before завинформ or the syntax around Sikorski and Unszlicht. The name Янеля now counts (key-verified with George Lasry's reading, 30 Dec 2026) but is not identified."
       },
       {
         "item": "W2 and S12",

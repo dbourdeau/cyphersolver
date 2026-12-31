@@ -1,9 +1,11 @@
 # Coenraad van Beuningen to Gaspar Fagel, 23 May/2 June 1676
 
-Status: read in part. The full text of the letters of June, September and November 1674 is known from their period decipherments; the key alone gives 517 of the 547 cipher groups of 1674 (count below). The letter of June 1676 is read in part; **key recovered based on adjacent plaintext**. No earlier reading of
+Status: read in part. The full text of the letters of June, September and November 1674 is known from their period decipherments; 545 of the 547 cipher groups of 1674 count as read, 517 by the key alone (counts below). The five letters of 1674 are read; the letters of June and October 1676 are read in part; **key recovered based on adjacent plaintext**. No earlier reading of
 this letter was found in the sources checked, and it has no contemporary decipherment. The extent is **PARTIAL**: the
 reading does not meet the repository's bar unconditionally.
 Decipherment by **Feyseel Nur (with Claude and Codex)**; added 5 October 2026.
+
+30 December 2026: the letters of 19 June, 11 September and 27 November 1674 set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count).
 
 ## Document and key
 
@@ -255,6 +257,24 @@ same page, but Q.120 would rest on this one gloss, so it stays open. The letter 
 all six groups are written as transcribed, and its count does not change. A second AI agent copied the lines with these two signs, and
 others, from the image, without the key, the glosses or our reading. It read every 60 as 60, and after the 86 a raised apostrophe, with a colon or a
 comma below it that it could not tell apart. No person has checked the images.
+
+## Recount of the letters of 1674 (29 Dec 2026)
+
+Daniel Bourdeau decided in PR #4889 that a word spoilt in the cipher counts as read when it is written over the cipher or stands in a clear copy of the same message. The 30 groups that the key alone does not give are listed one by one in [letters1674/clear_words.tsv](letters1674/clear_words.tsv), with the word of the time and where it stands.
+
+| letter | by the key alone | with the words of the time | where they stand |
+|---|---:|---:|---|
+| June | 77 of 86 (0.895) | 86 of 86 | the clerk's clear copy of this letter, 26R and 27L |
+| 11 September | 97 of 103 (0.942) | 103 of 103 | the clerk's clear copy of this letter, 56R to 57L |
+| 17/27 November | 56 of 58 (0.966) | 58 of 58 | above the groups |
+| 27 November | 277 of 290 (0.955) | 288 of 290 (0.993) | above the groups |
+| December | 10 of 10 | 10 of 10 | none, and none needed |
+| together | 517 of 547 | 545 of 547 | |
+
+- **The clear copies are of the same letters.** They are bound beside them, and they have a word for each of the 86 and 103 groups, in order, within the same clear text (`period_readings.tsv`). One small difference is noted in the September reading (*voor*, in the copy only); it touches no counted group.
+- **Two groups of 27 November stay holes**, although a word stands above them. Over 79L.07 is *met*, but the figures spell *teiels* and our reading has *tegens*. Over T.171 on 79R is *favoriseren*, where the key has *traverseren*, glossed so on 79L; the word above may be a guess.
+- **The figure 60 and the apostrophe of 80L.04** ("Two more groups of 27 November" above) matter only for the count by the key alone. *Als*, *schriftelycke*, *een*, *d'een noch* and *t'* are written above their groups, so the second count does not depend on them.
+- No image was opened for the recount. `python3 targets/beuningen1676/letters1674/recount.py` makes both counts. The letters of 1676 have no words of the time and are not concerned.
 
 ## The 1676 letter, looked at again (25 Dec 2026)
 

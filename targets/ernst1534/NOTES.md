@@ -1,6 +1,8 @@
 # Duke Ernst of Brunswick-Lüneburg to Landgrave Philip of Hesse, Celle, 24 April 1534, and an undated slip: words in cipher
 
-Status: read in part by the image alone (42 of 48 cipher words, 0.875); 47 of 48 (0.979) when a doubtful sign is settled by the sentence. **Every cipher word was read at the time:** the solution is written above the signs, and the key sheet lies in the same file.
+Status: read since 30 December 2026: 48 of 48 cipher words with the notes of the time. By the image alone it is in part (42 of 48 cipher words, 0.875); 47 of 48 (0.979) when a doubtful sign is settled by the sentence. **Every cipher word was read at the time:** the solution is written above the signs, and the key sheet lies in the same file.
+
+30 December 2026: state set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count).
 
 New are the key sheet in usable form, the transcription and the translation. The file is online; catalogue 1625 says that the key in Nr. 1491 is not.
 
@@ -54,6 +56,33 @@ Each letter has one sign: figures (`11` b, `16` h, `19` s), letters with a bar (
 **Three copies.** Copies 1 and 2 were made with the notes in sight. For copy 3 each word was cut out, the note covered and the words put in random order; the reader saw neither the key nor any German text. All three are in `copies.tsv`; `decode.py` settles them by a fixed rule. Two words on which the copies agree were moved to doubtful after a check on the image (`judged.tsv`).
 
 In l. 8 of the slip the sign is *knechte*, foot soldiers, while the note above it says "reuter". The reading follows the sign, and the sentence speaks of the soldiers just named.
+
+## 30 Dec 2026: counted with the notes above the cipher
+
+The rule given in PR #4889 (29 Dec 2026): a cipher word counts as read when a clear text of the time gives it, written over the cipher or in a clear copy of the same message. All six open words are on the slip, and each has a note above its own signs. The count by the key alone stays beside the new one.
+
+| | cipher words | key alone | + notes above | read now |
+|---|---|---|---|---|
+| 24 April | 12 | 12 (1.000) | 0 | 12 |
+| slip | 36 | 30 (0.833) | 6 | 36 |
+| **all** | 48 | **42 (0.875)** | 6 | **48** |
+
+How the six notes agree with the reading, and the running total:
+
+| | words | total of 48 |
+|---|---|---|
+| same spelling | *bedancken, abspannen* | 44 (0.917) |
+| doubled s, or b for p | *buchsenmeister* ("buchssenmeister"), *gepraucht* ("gebraucht") | 46 (0.958) |
+| uf- for auf-, h for ch | *aufsechen* ("ufsehen") | 47 (0.979) |
+| shortened | *h. h. von braunschweig* ("h. heinrich") | 48 (1.000) |
+
+- 95 percent needs 46 words, so the first two rows only just reach it.
+- The key alone settles the word *aufsechen* two lines further down, and the note there has "uf sehen": the same two differences.
+- "h. heinrich" leaves out the house. The key sheet gives the sign *eee* to "h. h." of Brunswick. The reader who could not see the note read *rrr* (soldiers) here, so this word rests on the note.
+- The notes are not always right: in l. 8 "reuter" stands above the settled sign for *knechte* (see above).
+- The sense of the sentence adds nothing to this count, unlike the 47 above.
+- `recount_2026-12-30.py` checks the six places against `doubts.tsv`, `copies.tsv` and `reading.md` and prints the counts. The key, the transcription and the reading are unchanged; the six words keep their marks. The notes are taken as the folder has them: no image was opened for the recount, and no person has checked them.
+- The folder's `fraction_read` (0.875) stays the count by the key alone.
 
 ## Who wrote the slip?
 

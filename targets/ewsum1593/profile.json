@@ -329,6 +329,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2957 tokens, 47 types, nl-1600 order 4: reading -2.221 per letter; random keys -7.228 (z 6.8); key annealed onto shuffled ciphertext best -4.57 (mean -4.601, z 103.6); annealer on the real text -2.221. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Issue #5207 (Vincent Johansson with Gemini): the disputed signs of 8924, 8925, 8926 and 8928 looked at again on the scans, both earlier transcriptions known: 291 of 302 words firm. The review ran key and counts; the image server refused the scans, so the counts of the folder stay.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -402,6 +408,13 @@
     "who": "vandergalien",
     "role": "solution",
     "note": "Transcription, application of the period key and bilingual edition with AI assistance."
+   },
+   {
+    "who": "johansson",
+    "role": "verification",
+    "date": "2026-12-30",
+    "note": "A check of the disputed signs in four letters (issue #5207).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5207"
    }
   ],
   "gaps": [

@@ -407,7 +407,7 @@
   },
   {
    "id": "malmo_16790510",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9, R0003391 00195R-00196L",
    "date": "1679-05-10",
    "year": 1679,
@@ -440,7 +440,7 @@
   },
   {
    "id": "malmo_16790611",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9, R0003391 00215R-00216L",
    "date": "1679-06-11",
    "year": 1679,
@@ -473,7 +473,7 @@
   },
   {
    "id": "malmo_16790623",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9, R0003391 00220R-00222L",
    "date": "1679-06-23",
    "year": 1679,
@@ -695,9 +695,19 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1466 tokens, 225 types, sv-modern order 4: reading -2.808 per letter; random keys -5.211 (z 11.1); key annealed onto shuffled ciphertext best -3.117 (mean -3.161, z 15.3); annealer on the real text -3.035. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount of the letters of 10 May, 11 June and 23 June 1679 after Daniel Bourdeau's decision in PR #4889: a word that the chancery wrote over the cipher counts as read. 102 of 102 (96 by key v5 alone), 32 of 32 (27) and 58 of 58 (53). Helsingborg (347, twice) counts by its glosses on two other letters. No key value, transcription or reading changed; no image opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
+  "fraction_read_source": "905 of 928 cipher words in fifteen letters: 889 by key v5 alone (0.958) and sixteen in the letters of 10 May, 11 June and 23 June 1679, fourteen from the words the chancery wrote over the numbers and Helsingborg twice from glosses on two other letters (issue #4889; recount_2026-12-30.py).",
   "validation": {
    "date": "2026-12-22",
    "model": "sv-modern",
@@ -743,7 +753,7 @@
    "statistical test"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.958,
+  "fraction_read": 0.9752,
   "key_file": "key_sperling1679_v5.tsv",
   "credits": [
    {
@@ -1019,12 +1029,13 @@
     "reading": "texts/reading_16790510.md",
     "translation": "texts/translation_16790510.md",
     "language": "sv",
-    "state": "read in part",
-    "read_share": 0.941,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 102,
-    "holes": 6, "reading_review": {"grade": "A", "by": "PR review of #4145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 96 of 102 cipher words come whole from key v5. Letters or words in brackets count as holes. Not compared with the scan in this review. No person has checked the signs."},
+    "holes": 0, "reading_review": {"grade": "A", "by": "PR review of #4145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 96 of 102 cipher words come whole from key v5. Letters or words in brackets count as holes. Not compared with the scan in this review. No person has checked the signs."},
     "floor_used": false,
-    "summary": "News of a ship from Holland off Skanör; the enemy seeks a pretext to burn the country and stop the sowing; 300 more horsemen within three weeks could keep him shut in at Landskrona and Helsingborg."
+    "summary": "News of a ship from Holland off Skanör; the enemy seeks a pretext to burn the country and stop the sowing; 300 more horsemen within three weeks could keep him shut in at Landskrona and Helsingborg.",
+    "note": "102 of 102 (rule of PR #4889): 96 by key v5 alone (0.941), five words that the chancery wrote over the numbers of this letter (Skånör, Carlshamn, ruinera, möieligh, ryttare) and Helsingborg, 347, glossed on two other letters. recount_2026-12-30.py; no image opened for the recount."
    },
    {
     "doc": "malmo_16790611",
@@ -1034,12 +1045,13 @@
     "reading": "texts/reading_16790611.md",
     "translation": "texts/translation_16790611.md",
     "language": "sv",
-    "state": "read in part",
-    "read_share": 0.844,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 32,
-    "holes": 5, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 27 of 32 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
+    "holes": 0, "reading_review": {"grade": "A", "by": "PR review of #3984 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 27 of 32 cipher words come whole from the key; letters or words in brackets come from the chancery's decipherment or from a value confirmed elsewhere, and count as holes. Not compared with the scan. No person has checked the signs."},
     "floor_used": false,
-    "summary": "What is written from Helsingborg about the Danish fleet; Månstorp and Svaneholm should be occupied to keep the Danes from the country."
+    "summary": "What is written from Helsingborg about the Danish fleet; Månstorp and Svaneholm should be occupied to keep the Danes from the country.",
+    "note": "32 of 32 (rule of PR #4889): 27 by the key alone (0.844), four words that the chancery wrote over the numbers of this letter (drager, något, visar, hosliggiande) and Helsingborg, 347, glossed on two other letters. recount_2026-12-30.py; no image opened for the recount."
    },
    {
     "doc": "malmo_16790623",
@@ -1049,12 +1061,13 @@
     "reading": "texts/reading_16790623.md",
     "translation": "texts/translation_16790623.md",
     "language": "sv",
-    "state": "read in part",
-    "read_share": 0.914,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 58,
-    "holes": 5, "reading_review": {"grade": "A", "by": "PR review of #4145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 53 of 58 cipher words come whole from key v5. Letters or words in brackets count as holes. Not compared with the scan in this review. No person has checked the signs."},
+    "holes": 0, "reading_review": {"grade": "A", "by": "PR review of #4145 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read as sentences with the English: connected Swedish. 53 of 58 cipher words come whole from key v5. Letters or words in brackets count as holes. Not compared with the scan in this review. No person has checked the signs."},
     "floor_used": false,
-    "summary": "The road to Landskrona, the guns for the field army, and the need of provisions for the winter and money for the garrison."
+    "summary": "The road to Landskrona, the guns for the field army, and the need of provisions for the winter and money for the garrison.",
+    "note": "58 of 58 (rule of PR #4889): 53 by key v5 alone (0.914) and five words that the chancery wrote over the numbers of this letter (menagerades, allehanda, provision, guarnizonens, betalande). recount_2026-12-30.py; no image opened for the recount."
    }
   ]
  }

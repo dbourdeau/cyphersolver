@@ -99,6 +99,103 @@
     "image_quality": "good",
     "notes": "By the contributor of issue #4992 with an AI model, knowing the reading. Not blind and not checked by a person."
    }
+  },
+  {
+   "id": "apl-bartoszewicz-142-13may1771",
+   "read": "read in part",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/142, scans 35-37 (cipher on 35 and 36)",
+   "date": "13 May 1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "unknown (dated Dresden; to \"Monseigneur\"; signature not read)",
+   "language": "Polish with French passages",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A clear text of the time is written under every cipher line, so the passage was readable without the key.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 984,
+    "distinct": 28,
+    "unit": "symbols",
+    "measured": false,
+    "file": "dresden-1771-05-13/mesure/consensus.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl), not reproduced",
+    "image_quality": "fair",
+    "notes": "Two copies by two Claude Opus agents on the same line strips, equal at 979 of 984 places; the other five are '?'. Punctuation and end-of-clause marks are left out of the count. Not checked by a person."
+   }
+  },
+  {
+   "id": "wessel-16mar1771",
+   "read": "read",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Teki Wessla, 39/592/0/1.4/157, scan 47, left column",
+   "date": "headed 16 March 1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "Teodor Wessel -> Karol Gomoliński",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Pencil letters by an old hand over all 18 lines; a clear copy of the letter, not word for word, on scan 36 of the same unit."
+   },
+   "length": {
+    "tokens": 400,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/scan47.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl)",
+    "image_quality": "unknown",
+    "notes": "By the contributor of issue #4992 with an AI model, after the clear text had been seen. Not checked by a person."
+   }
+  },
+  {
+   "id": "gomolinski-27mar1771",
+   "read": "read",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Teki Wessla, 39/592/0/1.4/157, scan 47, right column",
+   "date": "headed 27 March 1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "Karol Gomoliński -> Teodor Wessel",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "A clear copy of the passage on scan 36 of the same unit; pencil letters over the first line only."
+   },
+   "length": {
+    "tokens": 79,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/scan47.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl)",
+    "image_quality": "unknown",
+    "notes": "By the contributor of issue #4992 with an AI model, after the clear text had been seen. Not checked by a person."
+   }
   }
  ],
  "system": {
@@ -146,11 +243,12 @@
   "models": [
    "Claude Opus 5.5 (Anthropic): transcription passes on the cipher column, reading",
    "Claude Sonnet 5.5 (Anthropic): crib-pair transcription of the right column, third targeted pass, coordination",
-   "Claude Opus 5.6 (Anthropic): blind fourth transcription, look at the disagreements, recount (23 Dec 2026)"
+   "Claude Opus 5.6 (Anthropic): blind fourth transcription, look at the disagreements, recount (23 Dec 2026)",
+   "Claude Opus agents (Anthropic): transcription of signs and clear line, key and count of the letter of 13 May 1771 (30 Dec 2026)"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-09",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -234,21 +332,64 @@
    "kind": "verification",
    "what": "Counted again by script: 257 of 316 and 466 of 485 words exact; 260 of 317 and 467 of 485 after the contributor corrected four signs on 29 December 2026. Silent corrections of the contributor marked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Letter of 13 May 1771 (scans 35-36): 984 signs copied twice by two agents from line strips with the clear line cut off (979 equal); the clear line under the signs copied twice. The whole pages had been seen before.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "The key of the letter of 24 March 1771 applied to the letter of 13 May: 252 of 1,088 aligned places equal the clear line (0.232, bar 0.85). Not the same key, against the earlier note in this folder.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "key matching"
+   ],
+   "what": "Second key learned by majority vote on scan 35 only, from 101 word pairs of signs and clear line: 25 values, and A* = z (probably ż). dresden-1771-05-13/key.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "That key measured once on scan 36, not used for it: 353 of 372 aligned places equal the clear line (0.949); best of 200 shuffled keys 0.278. Not blind (pages seen before the criterion); hashes local only, not published before the run.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Words of the letter of 13 May counted: 176 of 201 where signs and clear line agree; 185 by the signs alone, 189 with four signs settled on the image; the 12 others are in the clear line. The text was already in clear under the cipher.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Reading and translation of the two short letters on scan 47 added (issue #4992): 71 of 85 words by the signs, the other 14 by the clear text of the same letters.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines, gave the key; the three letters were not used for it, except that the signs for p (bare r) and f were set from the letter of 24 March itself.",
+  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines, gave the key; the letters counted here were not used for it, except that the signs for p (bare r) and f were set from the letter of 24 March itself.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8786,
+  "fraction_read": 0.8858,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict count over three letters: 926 of 1054 words exact (199/252, 260/317, 467/485); corrected and supplied words are holes.",
+  "fraction_read_source": "1187 of 1340 words over six texts: 176 of 201 in the Dresden letter of 13 May 1771 (another key; words where the signs and the clear line of the time agree) and 1011 of 1139 words (199/252, 260/317, 467/485 by the signs alone; 69/69 and 16/16 on scan 47, of which 56 and 15 by the signs alone and 14 by the clear text of the same letters). By the signs alone 997 of 1139. Corrected and supplied words are holes. Without the Dresden letter 0.8876.",
   "first_break": false,
   "verification": [
    "independent clear copy"
@@ -309,7 +450,7 @@
     "detail": "trzeba, trudnościami, powiedzieć, kłaniam, Proszę, pewny: check the signs on the full-resolution scans"
    },
    {
-    "item": "The reply of 10 April (right column) and the French letter on scans 35-37 are not read here",
+    "item": "The reply of 10 April (right column) is not read here. (Corrected 30 Dec 2026: this item also named \"the French letter on scans 35-37\"; the letter on scans 35-37 is the Dresden letter of 13 May 1771 and has another key.)",
     "blocker": "workable",
     "detail": "same key; the reply carries its own clear text"
    },
@@ -327,6 +468,16 @@
     "item": "clear French postscript, scans 61-62 (not transcribed), and scan 47 (transcribed and decoded, not read)",
     "blocker": "workable",
     "detail": "transcribe the postscript; write a reading and translation of scan 47"
+   },
+   {
+    "item": "Letter of 13 May 1771 (scans 35-36): 25 of 201 words on which signs and clear line do not agree, or that need the clear line",
+    "blocker": "workable",
+    "detail": "another key than the letter of 24 March (dresden-1771-05-13/key.tsv); a person's look at the signs would settle most"
+   },
+   {
+    "item": "Letter of 13 May 1771: clear passages (start of scan 35, scan 37) and signature",
+    "blocker": "not-attempted",
+    "detail": "in clear, not transcribed here"
    }
   ],
   "texts": [
@@ -393,10 +544,71 @@
      "note": "467 of 485 words exact; eight articles that answer the other letter point by point. No person has checked it."
     },
     "summary": "The answer, article by article: Pac refuses a new oath, the French legion must be formed first, Dumouriez cannot be approached."
+   },
+   {
+    "doc": "apl-bartoszewicz-142-13may1771", "reading_review": {"grade": "B", "by": "PR review of #5333 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "I read the whole text: coherent, and the clear line of the time stands under the cipher. 176 of 201 cipher words come from the key, so under 95%."},
+    "label": "13 May 1771, letter from Dresden (scans 35-36, cipher passage)",
+    "transcription": "dresden-1771-05-13/mesure/consensus.tsv",
+    "decryption": "dresden-1771-05-13/decryption.txt",
+    "reading": "dresden-1771-05-13/reading.md",
+    "contemporary": "dresden-1771-05-13/mesure/clair_final.tsv",
+    "translation": "dresden-1771-05-13/translation.md",
+    "language": "pl",
+    "state": "read in part",
+    "read_share": 0.876,
+    "cipher_words": 201,
+    "holes": 25,
+    "summary": "News from Dresden for a \"Monseigneur\": a rumour that someone is in the city incognito, two delegates back from Leipzig without success and leaving for Prague and Vienna, and an audience at court with the voivode of Wilno.",
+    "note": "The clear text of the time stands under every cipher line: this entry adds the key and the signs, not a new reading. 176 of 201 words where signs and clear line agree; 189 (0.940) by the signs alone, four signs settled on the image; the 12 others are in the clear line."
+   },
+   {
+    "doc": "wessel-16mar1771",
+    "label": "Wessel to Gomoliński, headed 16 March 1771, article 1",
+    "transcription": "transcriptions/scan47.txt",
+    "decryption": "decryption_scan47.txt",
+    "reading": "reading_1771-03-16-wessel.md",
+    "translation": "translation_1771-03-16-wessel.md",
+    "state": "read",
+    "language": "pl",
+    "cipher_words": 69,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "56 of 69 words come from the signs alone (81.2%); 13 are given by the pencil letters over the lines or by the clear copy of the same letter (scan 36).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4992 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Three connected sentences on keeping unity; the clear copy says the same. One word, zadufanym, has a doubtful sense."
+    },
+    "summary": "Wessel praises the efforts for unity, asks that good men be won over, and wants more goodwill shown to friends so that they fear no new connections."
+   },
+   {
+    "doc": "gomolinski-27mar1771",
+    "label": "Gomoliński to Wessel, headed 27 March 1771",
+    "transcription": "transcriptions/scan47.txt",
+    "decryption": "decryption_scan47.txt",
+    "reading": "reading_1771-03-27.md",
+    "translation": "translation_1771-03-27.md",
+    "state": "read",
+    "language": "pl",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "15 of 16 words come from the signs alone (93.8%); iuż is given by the clear copy (scan 36).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4992 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "One complete sentence, the same as the clear copy."
+    },
+    "summary": "He has already written where the disunity comes from and has nothing to add."
    }
   ],
   "key_file": [
-   "key.tsv"
+   "key.tsv",
+   "dresden-1771-05-13/key.tsv"
   ],
   "notes": "No image or crop in the repository. Piasecki letters of the same file (catalogue 4937-4939, 4980) are not pigpen: syllable transposition, not treated.",
   "key_evidence": "The key was learned from the clear Polish written beside the reply of 10 April 1771 in the same file, which is not among the counted texts. An old hand wrote the same letters over about 60 lines of the letter of 16 March."

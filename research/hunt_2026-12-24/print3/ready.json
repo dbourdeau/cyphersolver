@@ -1,0 +1,336 @@
+[
+ {
+  "title": "Imre Thököly to Du Vernay-Boucault, Kapos, 26 April 1682: Latin letter with about 130 number groups, key missing",
+  "year": 1682,
+  "date": "26 April 1682",
+  "correspondents": "Imre Thököly → Du Vernay-Boucault, French agent",
+  "place": "Kapos",
+  "language": "Latin",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Történelmi Tár, 'Thököly Imre és a franczia diplomatia', no. LXXXVIII, pp. 754-755; original in the French foreign ministry archive, Hongrie volumes (volume number not given on the page)",
+  "folio_note": "Numbers from 2 to 292 separated by points, set inside a clear Latin text.",
+  "cls": "C",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "Printed in figures with the note '(Eredeti. A megfejtés kulcsa hiányzik.)': original, key missing.",
+  "why": "The leader of the Hungarian revolt writes to his French contact a year before the siege of Vienna, about messengers and money from the king.",
+  "score_note": "About 130 groups in clear Latin context; numbers in the 40s and 50s and 217 recur as if they were letters. A key for the same correspondence was printed at the time.",
+  "verify": "First test the key printed in 'An Account of the secret services of Monsieur de Vernay ... with the cypher and key' (Wing L57; OTA A49695, unreachable on 24 Dec 2026), then the word pairs on BAV Vat. lat. 13153 (lead 1919). The cribs gratiam, suam and Budam above can control a key.",
+  "source": "Történelmi Tár, archive.org copy magyartrtnelmit02trgoog",
+  "links": [
+   {
+    "label": "Page 754 on archive.org",
+    "href": "https://archive.org/details/magyartrtnelmit02trgoog/page/n773/mode/1up"
+   },
+   {
+    "label": "Page 755",
+    "href": "https://archive.org/details/magyartrtnelmit02trgoog/page/n774/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane print3",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Printed ciphertext, images n773-n774 (pp. 754-755), opened 24 Dec 2026 by the lane and again by the second reader at full size",
+    "extent": "130 number groups (counted by the second reader from images n773-n774) in nine places, eleven runs counting the two broken by 'cum' and 'et'; 56 different values.",
+    "cipher": "Number groups such as '203. 7. 44. 211. 3. 164. 145'; the editor says the key is missing."
+   },
+   "prior_art": {
+    "decode": "Harvested DECODE dumps in the repo (views, list, batch and out files) searched for Thököly, Tököly, Tekeli, Boucault and Vernay: no line. The live site was not queried.",
+    "tomokiyo": "Cached unsolved list and pages searched for Thököly, Tököly, Tekeli, Boucault and Vernay: no line.",
+    "lasry": "GL.htm (cached) searched for Thököly, Tököly, Tekeli, Boucault and Vernay: no line.",
+    "edition": "The editor prints the figures and no reading. In the same series cipher passages that had a decipherment are printed in italics (note on p. 763: 'A dűlt betűkkel szedettek rejtelmesek'); the second reader saw this on p. 540 (8 March 1682) and in Faigel's letter of the same day (no. LXXXVII, pp. 753-754, same messenger Nemessány). The series ends in this volume with the letter of 6 August 1682 (p. 763) and has no key appendix. The Magyar Történelmi Tár volume of 1891 on archive.org (bub_gb_dJTzAAAAMAAJ) was searched for Boucault, Vernay, kulcs and megfejt: nothing on these letters. Gérin, Revue des questions historiques 39 (1886), pp. 117-118, quotes an intercepted Du Vernay letter of October 1682 in French without figures.",
+    "literature": "Benedek Láng's work on Hungarian ciphers was not checked for this letter."
+   },
+   "key_check": "No key held in the repo. The pamphlet 'An Account of the secret services of Monsieur de Vernay' (Wing L57, OTA A49695) could not be opened: on 24 Dec 2026 ota.bodleian.ox.ac.uk timed out and its successor repository llds.ling-phil.ox.ac.uk refused the connection (no terms page could be read either); untested. Lead 1919 (BAV Vat. lat. 13153, ff. 38v-40v) holds Du Vernay's letter to Thököly with a syllable or word written over each number group (146, 284, 340 ...): probably a fragment of the same correspondence's key, not opened here (DigiVatLib outside this lane's hosts). Second reader's bounded attempt, 24 Dec 2026, no reading: the context 'tanti regis [48 49 3 207 45 216 44] et [123 219 193 44] munificentissimam protectionem' fits 'gratiam' and 'suam' (48 g, 49 r, 3/216/193 a, 207 t, 45 i, 44 m, 123 s, 219 u), and 'invitor 292 44 usque' fits 'Budam' (Faigel's letter of the same day: the vizier of Buda invites Thököly to Buda). These are context guesses, untested against a control. A phrase repeats with two endings, 194 175 45 217 80 41 180 + '7 44' (after 'ad') and + '41 50' (after 'causa'), followed by 2 49/95 166 50 217 217 41: probably a name or title in two cases. With 56 values in 130 groups the system looks like a syllabic nomenclator; the key in the pamphlet or on Vat. lat. 13153 is the way in.",
+   "duplicates": "Lead 1919 is Du Vernay's own letter to Thököly (Vat. lat. 13153), read between the lines: another letter, possibly the same key. Catalogue 2480 is of 1704 and in signs. The Faigel letter of 3 February 1682 in the same volume uses other values and is a separate record.",
+   "searches": [
+    {
+     "query": "known.py: Boucault",
+     "result": "lead 1919 only"
+    },
+    {
+     "query": "Web: Thököly Imre Du Vernay-Boucault 1682 április 26 Kapos levél titkosírás számjegyek megfejtés",
+     "result": "no decipherment found"
+    },
+    {
+     "query": "Web: 'An account of the secret services of Monsieur de Vernay' cypher key",
+     "result": "library records of the pamphlet with key; no discussion of this letter"
+    },
+    {
+     "query": "archive.org title search: Teckeley, secret services, Du Vernay",
+     "result": "pamphlet not on archive.org under these titles"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Péter Faigel to Akakia, Kapos, 3 February 1682: Latin letter in number cipher",
+  "year": 1682,
+  "date": "3 February 1682",
+  "correspondents": "Péter Faigel (signs '57') → Akakia, French agent",
+  "place": "Kapos",
+  "language": "Latin",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Történelmi Tár, 'Thököly Imre és a franczia diplomatia', no. LXXIV, pp. 535-536; original in the French foreign ministry archive, Hongrie volumes (volume number not given on the page)",
+  "folio_note": "Values up to 352. A few figures are set in smaller type.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Printed in figures. The page gives no decipherment and does not comment on the key.",
+  "why": "A secret report from the Hungarian revolt to France, on resisting someone (number 100) who works by every means to win back another (62).",
+  "score_note": "About 55 groups, some standing for names. Other letters of Thököly and Faigel in the series are printed with deciphered words and give cribs.",
+  "verify": "Compare with the key in the 1682-83 pamphlet on Du Vernay (OTA A49695) and with the deciphered letters of the series, whose originals may show the figures.",
+  "source": "Történelmi Tár, archive.org copy magyartrtnelmit02trgoog",
+  "links": [
+   {
+    "label": "Page 536 on archive.org (the cipher; the letter begins on p. 535)",
+    "href": "https://archive.org/details/magyartrtnelmit02trgoog/page/n551/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane print3",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "Printed ciphertext, image n551 (p. 536), opened 24 Dec 2026 by the lane and again by the second reader",
+    "extent": "56 number groups counted by the second reader: 29 in the body and 2 more (100, 62) in clear context, 25 in the postscript, plus the signature 57. Figures 46, 48, 57, 58 and 62 are set in smaller type.",
+    "cipher": "'46. 352. 58. 166. 65. 12. 238. 140. 176 ...'; signature '57', which the editor identifies as Faigel by the hand."
+   },
+   "prior_art": {
+    "decode": "Harvested DECODE dumps in the repo (views, list, batch and out files) searched for Faigel, Fajgel and Thököly: no line. The live site was not queried.",
+    "tomokiyo": "Cached unsolved list and pages searched for Faigel, Fajgel and Thököly: no line.",
+    "lasry": "GL.htm (cached) searched for Faigel, Fajgel and Thököly: no line.",
+    "edition": "The edition prints figures only for this letter.",
+    "literature": "A web search on Faigel, Akakia and 1682 found no reading. Hungarian literature on Thököly's diplomacy was not read."
+   },
+   "key_check": "No key held. The pamphlet key (OTA A49695) could not be opened: OTA and its successor repository were unreachable on 24 Dec 2026; untested. No bounded solving attempt was made on this letter: 56 groups with values up to 352 and no crib that the context pins down.",
+   "duplicates": "Thököly's letter of 26 April 1682 in the same volume repeats other values, so the two are kept apart. The name Faigel in targets/teleki1678 comes from another key and correspondence.",
+   "searches": [
+    {
+     "query": "known.py: Faigel; Akakia",
+     "result": "only targets/teleki1678 and croissy1660, other letters"
+    },
+    {
+     "query": "Web: Akakia Peter Faigel Absolon 1682 Thököly rejtjelkulcs levelek megfejtése Láng",
+     "result": "no reading found"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Ernst Albrecht von Eberstein and Landgrave Georg II of Hesse-Darmstadt, 1645: letters with unresolved cipher",
+  "year": 1645,
+  "date": "27 January and 5 December 1645",
+  "correspondents": "Landgrave Georg II of Hesse-Darmstadt → Ernst Albrecht von Eberstein (second letter of 27 Jan 1645); Eberstein → Georg II (5 Dec 1645)",
+  "place": "Giessen and Darmstadt",
+  "language": "German",
+  "region": "Germany",
+  "period": "1611-1650",
+  "shelfmark": "Hessisches Staatsarchiv Darmstadt, as cited in 1865: Festung Giessen Conv. 18 (27 Jan. 1645) and Kriegsangelegenheiten Conv. 151 (5 Dec. 1645)",
+  "folio_note": "27 January: the landgrave's second letter of that day, entirely in cipher; it is cited in Eberstein's reply of 31 January (no. 660), footnote on p. 824. 5 December: Eberstein's letter no. 755, four lines, one further short place and two full pages, p. 934; its postscript, also in cipher, is printed from the decipherment that lies with it.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "The family history of 1865 says the cipher is unresolved in both letters and that the alphabet is lost.",
+  "why": "Letters between the landgrave and his commander during the Hessian war.",
+  "score_note": "More than two pages of cipher. Many letters of 1645-47 in the same exchange survive with their decipherment, among them the postscript to the letter of 5 December.",
+  "verify": "Ask Darmstadt for both letters and for the deciphered postscript, and rebuild the key from the pairs.",
+  "source": "Geschichte der Freiherren von Eberstein, vol. 3 (1865), pp. 824 and 934",
+  "links": [
+   {
+    "label": "Page 934 on archive.org",
+    "href": "https://archive.org/details/11842166bsb/page/n331/mode/1up"
+   },
+   {
+    "label": "Page 824",
+    "href": "https://archive.org/details/11842166bsb/page/n221/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane print3",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Page images of the 1865 edition, pp. 824 and 934, opened 24 Dec 2026; the cipher is not reproduced",
+    "extent": "One whole letter; four lines, one short place and two pages in the other.",
+    "cipher": "P. 934: '(folgen vier Zeilen in nicht aufgelösten Chiffern)' and '(folgen zwei Seiten in unaufgelösten Chiffern)'. P. 824: 'ganz in Chiffern geschrieben, die nicht aufgelöst sind'."
+   },
+   "prior_art": {
+    "decode": "Harvested DECODE dumps in the repo (views, list, batch and out files) searched for Eberstein: no line. The live site was not queried.",
+    "tomokiyo": "Cached unsolved list and pages searched for Eberstein: no line.",
+    "lasry": "GL.htm (cached) searched for Eberstein: no line.",
+    "edition": "The edition is the source and gives no reading of these places.",
+    "literature": "An archive description of Georg II's notes of 1644-45 mentioning a ciphered Eberstein letter is reported by the lane; the second reader did not see it (not checked). The studies of Hessian ciphers by Diehl (1912) and Becker (1907) were not checked. Whether the Darmstadt files survived the archive's war losses of 1944 was not checked."
+   },
+   "key_check": "The editor had no alphabet. The project's own work on Hessian letters of the 1640s (cobe1644, blaufeldt1646, erbach1653, malsburg1637) was not tested against it, as no ciphertext is online. The deciphered letters are the way in.",
+   "duplicates": "Catalogue 568 (Georg II, 1640), 2031 and 11630 (Fabricius and Gambs, 30 November 1645) are other correspondents. That both letters share one cipher is assumed from the correspondents and the year; the edition prints other letters of the exchange, 1645-47, deciphered, and the alphabet was renewed in 1656 (no. 862), so later keys differ.",
+   "searches": [
+    {
+     "query": "known.py: Eberstein",
+     "result": "no record of these letters"
+    },
+    {
+     "query": "Web: Ernst Albrecht von Eberstein Kommandant Giessen 1645 Landgraf Georg II chiffrierte Briefe",
+     "result": "no decipherment found"
+    },
+    {
+     "query": "Web: Eberstein Giessen Geheimschrift 1645 Kriegsangelegenheiten Conv. 151 Darmstadt Hessenkrieg",
+     "result": "an archive description mentioning such a letter; no reading"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Karl XI to Johan Gyllenstierna, 1677-1680: 36 private letters, some in unresolved cipher",
+  "year": 1677,
+  "date": "1677-1680",
+  "correspondents": "Karl XI of Sweden → Johan Göransson Gyllenstierna",
+  "place": "Sweden",
+  "language": "Swedish",
+  "region": "Sweden",
+  "period": "1651-1700",
+  "shelfmark": "Espelunda (Närke), Skytte-Gyllenstierna-Mörner manuscripts, E 5 II b in the list of 1881; present location not checked",
+  "folio_note": "Bundle II, 'Enskilda bref från diverse personer till Joh. Gyllenstjerna', item b. The list does not say which of the 36 letters have cipher.",
+  "cls": "B",
+  "importance": 4,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Listed in 1881-82 as partly in unresolved cipher.",
+  "why": "Private letters from the king to his chief minister, during the Scanian War and the peace with Denmark.",
+  "score_note": "Extent unknown. Swedish royal ciphers of these years may survive in the Riksarkivet.",
+  "verify": "Trace the Espelunda papers (Riksarkivet or the family), then compare with Karl XI's cipher letters to other commanders.",
+  "source": "'Förteckning på Handskriftsamlingen å Espelunda', supplement to Historisk tidskrift, first volume, p. 10",
+  "links": [
+   {
+    "label": "Page 10 of the list on archive.org",
+    "href": "https://archive.org/details/historisktidskr13frgoog/page/n498/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane print3",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Page image of the printed list, p. 10, opened 24 Dec 2026",
+    "extent": "Part of 36 letters.",
+    "cipher": "'36 privatbref från Karl XI 1677—1680, en del i oupplöst chiffer.'"
+   },
+   "prior_art": {
+    "decode": "Harvested DECODE dumps in the repo (views, list, batch and out files) searched for Gyllenstierna and Gyllenstjerna: no line. The live site was not queried.",
+    "tomokiyo": "Cached unsolved list and pages searched for Gyllenstierna and Gyllenstjerna: no line.",
+    "lasry": "GL.htm (cached) searched for Gyllenstierna and Gyllenstjerna: no line.",
+    "edition": "Whether the letters have since been printed or read was not settled. A search result (Project Runeberg contents page, not opened: outside this lane's hosts) shows that Handlingar rörande Skandinaviens historia, vol. 7 (1819), prints letters of Karl XI to Johan Gyllenstjerna; which letters, and whether cipher passages are among them, was not checked.",
+    "literature": "A web search found no edition. A Scandia article says no key was found in the Riksarkivet for Karl XI's cipher letters to Ascheberg, another correspondent."
+   },
+   "key_check": "No key held. Ascheberg's letters were usually deciphered by him, so they may give a key if the king used one cipher for both.",
+   "duplicates": "Not in the catalogue. The Berlin dispatch in the same bundle has another sender and is a separate record.",
+   "searches": [
+    {
+     "query": "known.py: Johan Gyllenst; Espelunda",
+     "result": "no hits"
+    },
+    {
+     "query": "Web: Karl XI brev till Johan Gyllenstierna 1677-1680 chiffer",
+     "result": "no edition or decipherment found"
+    },
+    {
+     "query": "Web: Espelunda arkiv Gyllenstierna Mörnerska samlingen Riksarkivet",
+     "result": "present location not found"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Dispatch in cipher from Berlin to Johan Gyllenstierna, 1679",
+  "year": 1679,
+  "date": "1679",
+  "correspondents": "Unnamed writer at Berlin → Johan Göransson Gyllenstierna",
+  "place": "Berlin",
+  "language": "Unknown",
+  "region": "Sweden",
+  "period": "1651-1700",
+  "shelfmark": "Espelunda (Närke), Skytte-Gyllenstierna-Mörner manuscripts, E 5 II g in the list of 1881; present location not checked",
+  "folio_note": "Same bundle as the letters of Karl XI. The list names no writer.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "Listed as a dispatch in cipher. The list mentions no decipherment.",
+  "why": "Sent in the year Brandenburg and Sweden made peace, to the minister who shaped Swedish policy.",
+  "score_note": "One dispatch; length, language and writer unknown.",
+  "verify": "Trace the bundle, then compare with the ciphers of Swedish agents at Berlin in the Riksarkivet.",
+  "source": "'Förteckning på Handskriftsamlingen å Espelunda', supplement to Historisk tidskrift, first volume, p. 10",
+  "links": [
+   {
+    "label": "Page 10 of the list on archive.org",
+    "href": "https://archive.org/details/historisktidskr13frgoog/page/n498/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane print3",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Page image of the printed list, p. 10, opened 24 Dec 2026",
+    "extent": "One dispatch.",
+    "cipher": "'1 depesch i chiffer från Berlin 1679.'"
+   },
+   "prior_art": {
+    "decode": "Harvested DECODE dumps in the repo (views, list, batch and out files) searched for Gyllenstierna and Gyllenstjerna: no line. The live site was not queried.",
+    "tomokiyo": "Cached unsolved list and pages searched for Gyllenstierna and Gyllenstjerna: no line.",
+    "lasry": "GL.htm (cached) searched for Gyllenstierna and Gyllenstjerna: no line.",
+    "edition": "No edition known to this lane.",
+    "literature": "The search on the Espelunda papers and the Berlin dispatch of 1679 returned general archive guides only."
+   },
+   "key_check": "No key held; the writer must be identified first.",
+   "duplicates": "Not in the catalogue. Separate from Karl XI's letters because the sender differs.",
+   "searches": [
+    {
+     "query": "known.py: Johan Gyllenst; Espelunda",
+     "result": "no hits"
+    },
+    {
+     "query": "Web: Johan Gyllenstierna 1679 Berlin depesch chiffer Espelunda",
+     "result": "nothing on the dispatch"
+    }
+   ]
+  }
+ }
+]

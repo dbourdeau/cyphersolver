@@ -1,0 +1,13 @@
+# Recount of santacruz1634 (Philip IV to the Marquis of Santa Cruz, 1634-1635; six letters) under PR #4889 / #4993.
+# Contemporary clear copy on disk: vandergalien/5484/D117/transcription.txt (AHNOB SANTA CRUZ, C.51, D.117, signed duplicate
+# of D.118 / catalogue 5484, 29 September 1634, PARES 12877672 frames 1-2). The other five letters (D.113, D.99, D.107, D.143,
+# D.145; 604 of 638 sure, 34 holes) have no contemporary clear copy and are unchanged.
+# Key alone: D.118 16 of 19 (84.2%, 3 holes); folder 620 of 657 (94.4%, 37 holes).
+# With duplicate D.117 (reviewed): D.118 18 of 19 (94.7%, 1 hole, meets <40-word floor); folder 622 of 657 (94.7%, 35 holes).
+# Withheld on D.118: word 10 (18 6 tt = y g s vs D.117 clear 'vras') because all three valued signs spell y g s.
+# Scan status: the D.117 duplicate transcription was not re-opened on the PARES scan for this recount.
+# Checked by recount.py --check.
+place	cipher_word	key_output	clear_word	source_line	context	decision	reason
+D.118:10 (3.03:18-3.03:20)	vuestras [18 6 tt]	y g s	vras	vandergalien/5484/D117/transcription.txt:5	CLEAR{y embiado traslado de vras cartas y relacion de}	open	withheld: all three signs (18, 6, tt) are valued in key.json and spell y g s, conflicting with vras/vuestras
+D.118:11 (3.03:21-3.03:22)	cartas [Vplain X]	[Vplain] s	cartas	vandergalien/5484/D117/transcription.txt:5	CLEAR{y embiado traslado de vras cartas y relacion de}	counted	exact match in clear passage of duplicate D.117 (line 1.03); Vplain unvalued in external siblings
+D.118:13 (3.04:2-3.04:2)	relacion [117]	relacion?	relacion	vandergalien/5484/D117/transcription.txt:5	CLEAR{y embiado traslado de vras cartas y relacion de}	counted	exact match in clear passage of duplicate D.117 (line 1.03); code 117 held as grade E self-derived in key.json

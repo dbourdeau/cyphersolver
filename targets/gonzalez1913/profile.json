@@ -176,7 +176,23 @@
    "kind": "verification",
    "what": "Decrypt audit (research/decrypt_audit, 16 Nov 2026): the audit reported 12 of 65 words of the reading departing from the decrypt, each an extra m. Cause: the run labels M01 to M16 in the reading's 'Coded runs' section are taken as the letter m; no key value is missing. An own decoder written from key.tsv reproduces the sixteen lines of the decryption file and of the reading's coded runs, with only the two marked exceptions ({eln/[?]} in M01, l{o/a}s in M15); with the labels removed from a scratch copy the audit gives 0 of 54 words departing. No file changed except NOTES and this step.",
    "result": "worked"
-  }
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 2 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "George Lasry's readings of LXVIII-1.2.56.1 and 1.2.75.1 (ww1ciphers m/3458, m/3459): no transcription or key of ours to apply; his runs aligned with his readings give 49 numbers, each with one letter. Nothing counted; fraction_read unchanged.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {"date": "2026-12-30", "kind": "verification", "what": "Correction (credit order, 30 Dec 2026): George Lasry's readings of LXVIII-1.2.56.1 and 1.2.75.1 (ww1ciphers m/3458, m/3459) are of the two letters of targets/cuatrocienegas1913, read first by the project's hunt of 23 December 2026. They were filed here by mistake from his list of 30 Dec 2026. His solution credit, ww1ciphers_lasry.md and lasry_verification.md/.tsv removed from this folder; his readings and credit (as a later reading) moved to cuatrocienegas1913 (research/ww1ciphers_lasry_2026-12-30/credit_order.md). Nothing of this target's reading changes.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",

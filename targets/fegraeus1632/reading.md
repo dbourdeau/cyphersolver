@@ -22,7 +22,7 @@ Dieses Ihrer Gnaden ich Untertänigst für mir nicht hab underlaßen können. Va
 
 ## Letter 2 — Helsingör, 21 July 1632 (1632_07_21, Clm 10406 n. 77, scan 289)
 
-Status: read in part (118 of 125 cipher words give sense)
+Status: read in part (120 of 125 cipher words, with *Gunter* and *Enhusen* as written over the cipher at the time; 118 by the key and the sense)
 
 Hier seind Zeitunge gekomen, wie **Chursaxen** solte haben **slagit sig von Ihrer Königlichen Majestät und accomodirt sig mit dem Keiser**. Da dann diverse discursen seind gefallen, undt hatt **man allhier** nicht viel wollen davon wissen, sondern allhier frigide geantwortet, **man wil nicht** vermuten. Prudentiores **und die wohl affectionirt sein** sagen außdrücklichen, wie **und** `[?ecknnhg]` **nicht zu dieselbe daß** `[?6]` **Conditiones tager sig sådant oråd** ursachen des verhandels **suasu und instinctu Regis Daniæ**, dadurch **sistera Ihrer Königlichen Majestät** lobliche **progresser behindern**, undt sonst zu dem ende allerwegen, wo sie hinkomen, **Ihrer Königlichen Majestät dissein feindlich heimlich** Contra**minirte**.
 

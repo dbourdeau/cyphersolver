@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "sinaigr817",
+ "title": "Sinai, St. Catherine's Monastery, gr. 817, f. 210r (added note in a 1258 Oktoechos): monastic address in Byzantine 9+9+9 cipher",
+ "documents": [
+  {
+   "id": "f210r",
+   "read": "read",
+   "shelfmark": "Sinai, St. Catherine's Monastery, gr. 817, f. 210r (Library of Congress microfilm 00271074499-ms, frame 0213)",
+   "date": "15th-16th century addition in a codex dated 13 August 1258 AD",
+   "year": 1500,
+   "country": "Ottoman Empire",
+   "route": "monastic flyleaf address at St. Catherine's Monastery, Mount Sinai",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The first eight words (ἀδελφοὶ καὶ πατέρες οἱ δυκί μας οἱ παλαιοί) follow immediately in plain Greek on Lines 2-3; the final two words (καὶ νέοι) appear only in cipher.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 47,
+    "distinct": 15,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Library of Congress Mount Sinai microfilm 00271074499-ms, frame 0213, full-resolution IIIF image",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "All 47 cipher letters transcribed from the full-resolution crop and checked blindly by a separate AI agent (43/47 = 91.5% unambiguous on image alone; 47/47 = 100.0% with constrained shapes settled by the key)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "not applicable",
+  "sibling_key": "sinaigr123",
+  "summary": "Standard 27-letter Byzantine 9+9+9 reciprocal substitution (with μ left unenciphered in μθω = μας), applied to phonetic post-Byzantine vernacular Greek.",
+  "notes": "Greek accents sit over several cipher vowels (έ, κ̀)."
+ },
+ "conditions": {
+  "attack": "published key",
+  "human_role": "Andrew Beling set the Mount Sinai Library of Congress microfilm search scope and evidence rules; AI agents located f. 210r, transcribed the full-resolution image, applied the published Byzantine 9+9+9 key, ran a blind second transcription, and executed the replay and statistical controls. No person has compared the transcriptions against the scans yet.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Gardthausen (1886, p. 177) noted the cryptographic addition and quoted only its opening three words ('Ἀδελφοὶ καὶ πατέρες, κ.τ.λ.'); no earlier full transcription or decipherment (including the cipher-only ending καὶ νέοι) was found.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Located Sinai gr. 817 in Gardthausen (1886, p. 177) and downloaded full-resolution Library of Congress microfilm frame 0213 (f. 210r) of 00271074499-ms.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Applied the standard 27-letter Byzantine 9+9+9 key (with μ unchanged): all 47 cipher letters decode to 'Ἀδελφοὶ καὶ πατέρες οἱ γεδικοί μας οἱ παλαιοὶ καὶ νέοι'.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "A separate blind AI agent given only the zoomed crop of f. 210r transcribed all 47 letters with shape shortlists, matching both squared stigmas (ϛ), distinguishing μ (μας) from ν (νέοι), and confirming all 12 koppas (ϟ).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic (20,000 random injective letter assignments): key -1.799/char vs random mean -7.652 (sd 1.454, median -7.730, best -3.299, z = +4.02, 0/20,000 at or above).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Published 27-letter Byzantine 9+9+9 key (with μ unchanged) applied to 47 cipher letters; verified statistically by control.py against 20,000 random letter assignments."
+  },
+  "class": "read",
+  "key": "recovered",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.txt and cipher.txt with key.tsv: 10 of 10 cipher words (100.0%, 0 holes); 47 of 47 cipher letters (100.0%) main, 43 of 47 letters (91.5%) unambiguous on the image alone",
+  "fraction_read_unit": "words",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "Standard 27-letter Byzantine 9+9+9 reciprocal substitution (Gardthausen 1913, II pp. 301-304; with μ unchanged) matches the eight clear words written immediately below and recovers the cipher-only continuation 'καὶ νέοι'.",
+  "gaps": [
+   {
+    "item": "review by a person",
+    "blocker": "workable",
+    "detail": "Transcribed and blind-checked by two separate AI agent sessions from the full-resolution microfilm; not yet checked by a person."
+   }
+  ],
+  "method": "read after matching with key from external sources",
+  "method_basis": "Standard 27-letter Byzantine 9+9+9 key (with μ unchanged) applied to the full-resolution microfilm of f. 210r; 47 of 47 letters decode cleanly, matching the partial plain-Greek continuation and recovering the unprinted cipher-only ending 'καὶ νέοι'.",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "standard 27-letter Byzantine 9+9+9 reciprocal substitution (Gardthausen 1913); Viktor Gardthausen (1886, p. 177) noted the cryptographic addition and printed only its opening three-word incipit ('Ἀδελφοὶ καὶ πατέρες, κ.τ.λ.'), without the ciphertext or the cipher-only ending 'καὶ νέοι'"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "located f. 210r on the Library of Congress Sinai microfilm, transcribed all 47 cipher letters from the full-resolution image, and decoded the full ten-word address with AI agents"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f210r", "reading_review": {"grade": "A", "by": "PR review of #5282 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole address to the brothers and fathers, old and young. 10 of 10 words; most of it is also in clear on the leaf."},
+    "label": "f. 210r monastic cipher address",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 10,
+    "holes": 0,
+    "floor_used": false,
+    "read_share": 1.0,
+    "summary": "A ten-word post-Byzantine monastic greeting ('Brothers and fathers, our own, the old and the young') in 27-letter Byzantine 9+9+9 cipher, extending Gardthausen's three-word notice and recovering the cipher-only ending 'καὶ νέοι'."
+   }
+  ],
+  "notes": "10 cipher words (47 letters), 0 holes, read_share 1.0 (meets the 95% read bar directly; short-text floor not needed). Token counts: 47/47 (100.0%) main; 43/47 (91.5%) unambiguous on the image alone."
+ }
+}

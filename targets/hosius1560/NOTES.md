@@ -50,7 +50,7 @@ breaks need the original. The T may stand for a crossed figure, as in the word s
 - **The polyphonic papal key of 1568** (George Lasry's, `targets/alessandrino1568`): no sense.
 - **The volume.**
   - Borromeo to Hosius, 13 January 1561 (no. 40, p. 187), names in cipher someone in France who was opposing the
-    council bull: *62670445258730347858369356021*. This is very probably the same correspondence key. The person is
+    council bull: *62670445258730347858369356021*, with dots over the 8th, 19th and 21st figures (see "Notes from a second attempt"). This is very probably the same correspondence key. The person is
     not identified in the edition. Not tried as a crib.
   - Borromeo, 6 March 1561 (appendix I, p. 343), has *32369613531116351365*. It is probably for Commendone's mission,
     so a different key.
@@ -115,7 +115,16 @@ The score now has a letter-frequency penalty and a penalty on triple repeats, so
 
 **Result.** A few runs beat their five shuffled controls by small margins (+0.02 to +0.05 per figure). These margins vanish on reseeding or against block-shuffled controls. Where a margin persists, every seed gives a different nonsense text. The margins probably come from the real repeats (628301 twice, 2830 four times, 630 five times), which figure shuffling destroys. The Meister test adds nothing beyond those repeats (best p 0.01 out of 48 configurations).
 
-No decipherment. The 29-figure Borromeo string of 13 January 1561 has not yet been tried as a crib.
+No decipherment. The 29-figure Borromeo string of 13 January 1561 was not tried as a crib in these runs.
+
+## Notes from a second attempt (issue #5378, 30 December 2026)
+
+By Claude (Anthropic), made on 26 December 2026 without knowing of the work above. Not a reading. No person has checked it.
+
+- **Three dots in the string of 13 January 1561.** In the edition (p. 187, note a, leaf n301) dots stand over the 8th, 19th and 21st of the 29 figures: `6267044(5)2587303478(5)8(3)69356021`. We looked at the page image and see the same. The archive.org text leaves them out. They may be letters: in the key for Canobio in Brussels, 1558-60 (Meister 1906, III no. 12, p. 229), a dot over a figure stands for an *r* before it, and a dot under it for an *n*. In other keys dots only tell two codes apart.
+- **The case of the name.** The string is the subject of *hoc sibi muneris desumpsisse*. If it is a name spelled out, a crib should be in the accusative: *regem*, not *rex*.
+- **The sign printed as T stands before an even figure all eight times** (T0, T8, T2, T4, T8, T8, T6, T8). 99 of the 157 figures are even, so chance does this about one time in 40. It would fit a crossed even figure used as a word sign. By the contributor the key for Gualtieri, nuncio in France from May 1560 (Meister IV no. 20, pp. 247-248), has such signs for *Guerra*, *Danari* and *Svizzeri*. We did not check those three on the page. That key gives no sense here.
+- **A polyphonic search** (each figure two letters, at most one a vowel, with or without one dummy figure; also three letters to a figure). It used the twelve runs of three or more figures, 126 in all, a five-letter model of Latin, and simulated annealing. Without a dummy it recovered three of three test passages (91-94% of the text), and the real figures scored well below them (-256 and -258 against -215 and -225). So this design is unlikely, if no codes stand inside the runs. With one dummy it recovered two of three, and the real figures scored about what a true key gets (-250 and -252 against -241 and -251), but no key gave sense. So that design is open. Runs with Italian, with Latin without *r* and *n*, and with the January string gave nothing. We did not repeat these runs; the scripts are not in the folder.
 
 ## Remaining gaps
 

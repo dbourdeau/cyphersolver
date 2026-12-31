@@ -2,6 +2,8 @@
 
 Status: in progress (write-up sweep, 9 Dec 2026: no write-up. The profile's fraction_read 0.996 is document A alone, 262 of 263 tokens of the 23 March letter to Meyercron. By document: 27 image-55 (K55) letters to Høeg and Meyercron read (their read_share is the decoder's token share, 0.976-1.000, not yet recounted by words); under the 95% bar: Gioë 12 Jan 44 of 49 words, the six minimumnz letters to Gioë and Schröder 0.796-0.940, Dudout's ten Gioë letters 451 of 515 and Schröder/Meyercrone 79 of 100, Reetz 24 June 203 of 237 (its own working key), Liliencron 2,474 of 3,017 (0.820, the contributor's ledger replayed; decoded, not read here); Gioë 9 March - 24 June and Schröder 30 Jan / 6 Feb not attempted; Lindenow, Gioë in Moscow, Lincker, Meyercron 2 Jan, Høeg and Lente 21 June keyless. The folder holds three keys (K55, the Reetz working key, the Liliencron key): before any write-up it has to be split by key (one key, one entry), the K55 letters being the candidate for a page.)
 
+30 December 2026: the letters to Gioë of 6 February (65 of 67 words) and 13 February 1675 (28 of 29) set to read, after a look at the scans (`image_check/`).
+
 Conrad Biermann's copybook of outgoing letters from the Danish German Chancery (Tyske Kancelli, Udenrigske
 Afdeling) to Danish envoys abroad, 1675: Rigsarkivet, TKUA Almindelig del, "Conrad Biermanns kopibog over
 udgående skrivelser til danske ministre i udlandet" (Daisy heid 2130515, unit S-1418). 255 images on
@@ -210,7 +212,7 @@ Chiffernøgler or the copybook drafts 1-130/1-131 would settle most). The target
 ## Remaining gaps
 
 - Letters under the image-55 key to Gioë in England and Schröder not yet read: Gioë 9 March, 27 April, 4 May, 15 May, 22 May, 1 June, 5 June, 11 June and 24 June (the survey lists cipher on most of them), Schröder 30 January (2 lines) and 6 February (3 lines) - blocker: not-attempted; every Høeg and Meyercron letter of this family is read (eleven here, 26 more in `dudout/`), the Gioë letters of 12, 23, 30 January, 6 and 13 February and the Schröder letters of 19 and 23 January are read in part (below), so these are what is left of it.
-- Codes 123, 163, 273, 419 and 279, `34?` (23 January Gioë, `bien`), `365?` (13 February Gioë), `?C` (6 February Gioë, *changement*) and the open square `sq`, the barred X and the `blot` - blocker: open-codes; probable values are proposed in `new_values.tsv` (123 the King of England, from six places; 163 the States of Holland; 273 the Spaniards; 419 *flotte*; 279 the Swedes) from one or two contexts each and none is on the sheet; the sheet as transcribed here (`key.tsv`) gives 279 as *Traktat? / Vertrag?* and Dudout's table as *Suédois (Svenske ?)*. They need a second source: the originals of the Gioë reports (Rigsarkivet received reports, box 63-57, and the legation copybook, 63-142, named by the contributor and not opened here) or further letters.
+- (279, `365?` and `?C` were settled on the scans on 30 Dec 2026, `image_check/README.md`.) Codes 123, 163, 273, 419 and 279, `34?` (23 January Gioë, `bien`), `365?` (13 February Gioë), `?C` (6 February Gioë, *changement*) and the open square `sq`, the barred X and the `blot` - blocker: open-codes; probable values are proposed in `new_values.tsv` (123 the King of England, from six places; 163 the States of Holland; 273 the Spaniards; 419 *flotte*; 279 the Swedes) from one or two contexts each and none is on the sheet; the sheet as transcribed here (`key.tsv`) gives 279 as *Traktat? / Vertrag?* and Dudout's table as *Suédois (Svenske ?)*. They need a second source: the originals of the Gioë reports (Rigsarkivet received reports, box 63-57, and the legation copybook, 63-142, named by the contributor and not opened here) or further letters.
 - The six letters of `minimumnz/`: the transcriptions are an AI model's from the public scans, checked by a second AI session (blind in four letters), with no person having looked at the scans; a person's check of the doubtful signs (`34?`, `365?`, `?C`, `sq`, `blot`, the 320 of the 23 January Schröder, the 579 of the 6 February Gioë) is open - blocker: not-attempted; a person has not looked at the scans.
 - Gioë, 12 January 1675: codes 123 and 488, the open square, 31, and an r that is not written in *par* - blocker: open-codes; 44 of 49 words sure. `new_values.tsv` proposes values for three of them; the other Gioë letters to England are the place to confirm them.
 - Reetz in Madrid, 24 June 1675 (`minimumnz/`): the groups 206, 241, 54, 658 18, 137, 201 and 435, the doubtful glyphs, the provisional values 619, 461, FRAMEDQ and 231 and the six values met once (PY, Csup, 21, 20, 600, 740) - blocker: open-codes; 203 of 237 cipher words sure (0.857). The meanings proposed for the unvalued groups (Hamburg, the States, Spain, the fleet, the ships) come from the Spanish treaty study and the Klingenberg letters of 24 and 28 June; for 201 (Spain, five places in the 8 May, 25 May and 24 June letters) and 435 (the fleet, six places) the contributor's later transcriptions of 8 and 25 May add second occurrences (`minimumnz/reetz_early/`, round 14), all by sense and none with a clear word beside the group, so they stay proposals (`proposed_values.tsv`) and the count stays 203 of 237 (205 if both were adopted, class unchanged); 206, 241, 54, 658 18 and 137 have no new evidence.
@@ -240,8 +242,11 @@ digit or letter, a supplied letter, a probable value and an unvalued code are ho
 | Gioë 23 Jan (#1287) | 163 | 51 | 46 | 0.902 |
 | Schröder 23 Jan (#1289) | 169 | 57 | 52 | 0.912 |
 | Gioë 30 Jan (#1292) | 134 | 49 | 39 | 0.796 |
-| Gioë 6 Feb (#1293) | 205 | 67 | 63 | 0.940 |
-| Gioë 13 Feb (#1296) | 90 | 30 | 27 | 0.900 |
+| Gioë 6 Feb (#1293) | 205 | 67 | 65 | 0.970 |
+| Gioë 13 Feb (#1296) | 89 | 29 | 28 | 0.966 |
+
+The last two rows were counted again on 30 Dec 2026 after a look at the scans (63 of 67 and 27 of 30 before):
+`image_check/README.md`. The text below is that of 5 Dec.
 
 All six are read in part. Differences from the contributors' own counts: #1289 (54 of 57 claimed: the 320 for 370 *du*
 in *duché* is a corrected digit and 279 *Suédois* rests on a value the sheet does not give as such, so two more
@@ -361,9 +366,9 @@ For the six letters of `minimumnz/` (issues #1286-#1296; read: as the contributo
 - 8 (Schröder 23 January, p26.04) - read: an isolated figure-eight, m on the sheet; the sense wants r (*intérêts*); hole [?intérêts]; see also the 8 slips in `new_values.tsv`.
 - 273 (Gioë 30 January, p33.09) - read: 273 by both readers, 276 *Espagnols* on the sheet one digit off; hole.
 - 18 (Gioë 30 January, p33.13) - read: 18 (c) by both readers, *partie* wants e; hole [?partie].
-- ?C (Gioë 6 February, p42v.6) - read: a C sign more curved than the sheet's; no value; hole [?changement].
-- 579 (Gioë 6 February, p42v.20, group 3) - read: 579 *po*, 576 *pa* wanted (*parlement*); hole p{+a}rlement.
-- 365? (Gioë 13 February, p51v.04) - read: 365 or 363, both readers prefer 365; neither on the sheet; hole.
+- ?C (Gioë 6 February, p42v.6) - read: the barred sign of the sheet's second row, c; checked: image, key sheet (30 Dec 2026, AI agent); *changement* read.
+- 579 (Gioë 6 February, p42v.20, group 3) - read: 579 *po*, 576 *pa* wanted (*parlement*); checked: image (30 Dec 2026, AI agent), a plain 579, so the slip is the clerk's; read under the rule of 14 Nov 2026, marked p{+a}rlement.
+- 365? (Gioë 13 February, p51v.04) - read: 368 *di*, last digit small; checked: image (30 Dec 2026, AI agent); the word (*disent*) is not finished; hole.
 
 For the Reetz letter of 24 June 1675 (issue #1303; read: as the contributor transcribed; checked: the contributor's fresh AI sessions on 251 left and 252 left, the contributor's image comparison of 534 and 18, not by a person, and not the images here); the full list is `minimumnz/1675-06-24_reetz_transcription_doubts.tsv`:
 

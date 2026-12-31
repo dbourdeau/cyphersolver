@@ -605,12 +605,12 @@
       "cleartext context",
       "crib"
     ],
-    "human_role": "Craig Vander Galien reviewed the earlier edition. The 24 December 2026 scan/second-copy updates, the separate extended table (extended_key.tsv, prepared with Google Gemini and Anthropic Claude), and the 28 December 2026 scan check of no. 684 (prepared with Google Gemini 4 Neon; internal adversarial review by Google Gemini 4 Carbon) have had internal model review only; no human review of the December 2026 updates has taken place yet. The same holds for nos. 742 and 753, added on 28 December 2026.",
+    "human_role": "Craig Vander Galien reviewed the earlier edition. The 24 December 2026 scan/second-copy updates, the separate extended table (extended_key.tsv, prepared with Google Gemini and Anthropic Claude), and the 28 December 2026 scan check of no. 684 (prepared with Google Gemini 4 Neon; internal adversarial review by Google Gemini 4 Carbon) have had internal model review only; no human review of the December 2026 updates has taken place yet. The same holds for nos. 742 and 753, added on 28 December 2026, and the 29 December 2026 three-figure scan check of nos. 742 and 753.",
     "models": [
       "OpenAI Codex",
       "Google Gemini"
     ],
-    "last_date": "2026-12-28"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -695,6 +695,12 @@
         "language-model scoring",
         "key-structure hypothesis"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Enlarged native-scan check of three figures noted in PR #4940 review on CAW I.301.8.660/1 pp. 122-124: no. 742 f51 77579 -> 77379 (pair 200 65=ge -> 63=in, making 'in' before [Zentrale] literal; uncounted 742 rises 18/82 -> 19/82 frozen, 19/82 -> 20/82 extended); no. 753 f81 25632 -> 29632 (pair 228 56=? -> 96=de, [Zentrale] stays a repair); no. 753 f98 14357 -> 14351 (pair 466 27=? -> 21=k in [Verantwortungslosigkeit], 1 gap remains; 753 stays 62/100). Noted the short '75.' between 69961 and 85617 on p. 124 (likely counter 00175 cut short) in NOTES.md. Counted total unchanged at 689/948; whole-body validate.py rerun (4,427 tokens, score -2.328, verdict pass). AI-assisted; no human review yet."
     }
   ],
   "outcome": {
@@ -1179,8 +1185,8 @@
         "clear_markup": "⟨⟩",
         "summary": "The first day of the same meeting. A motion of the Right is taken as covering up the Moscow decisions, and the Left asks for the immediate expulsion of the opposition. Most words are damaged.",
         "cipher_words": 82,
-        "holes": 64,
-        "read_share": 0.219512,
+        "holes": 63,
+        "read_share": 0.231707,
         "note": "Decoded, not read, and not counted. Seventeen groups are missing on the sheet. Estimated word boundaries. Uncertain and restored words count as holes."
       }
     ],
@@ -1189,32 +1195,32 @@
     "fraction_read_unit": "words",
     "fraction_read_source": "689/948 estimated cipher words in 13 whole bodies and both Latin endings. Nos. 347 and 742 are decoded, not read, and not counted. Doubtful and restored words count as holes. Excludes clear matter, Russian prefixes, the second reception of 649 and published 376.",
     "validation": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "model": "swet-de-fr",
       "file": "validation.tsv",
-      "tokens": 4425,
+      "tokens": 4427,
       "types": 79,
-      "tokens_per_type": 56.01,
+      "tokens_per_type": 56.04,
       "score": -2.328,
       "nulls": {
         "random keys": {
           "n": 200,
           "mean": -4.799,
-          "sd": 0.154,
+          "sd": 0.155,
           "max": -4.394,
           "z": 16.0,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.657,
-          "sd": 0.025,
-          "max": -3.624,
-          "z": 52.3,
+          "mean": -3.655,
+          "sd": 0.017,
+          "max": -3.637,
+          "z": 75.9,
           "p": 0.1429
         }
       },
-      "power": -3.274,
+      "power": -3.199,
       "verdict": "pass",
       "notes": "All Latin passages once with frozen 80-cell table. Fixed orders and edits. German and French period counts with Gutenberg wrappers removed. Run validate.py."
     },

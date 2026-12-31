@@ -1,0 +1,75 @@
+{
+  "indicator": "58466",
+  "system": "ELLA",
+  "length": 466,
+  "width": 24,
+  "order": [
+    1,
+    4,
+    7,
+    13,
+    19,
+    0,
+    12,
+    11,
+    20,
+    23,
+    16,
+    3,
+    9,
+    21,
+    5,
+    2,
+    6,
+    14,
+    8,
+    15,
+    17,
+    18,
+    10,
+    22
+  ],
+  "wire_block_for_each_plain_column_zero_based": [
+    5,
+    0,
+    15,
+    11,
+    1,
+    14,
+    16,
+    2,
+    18,
+    12,
+    22,
+    7,
+    6,
+    3,
+    17,
+    19,
+    10,
+    20,
+    21,
+    4,
+    8,
+    13,
+    23,
+    9
+  ],
+  "convention": "Write plaintext across rows of width 24 from left to right (last row ragged, 10 columns of length 20 and 14 of length 19). Transmit columns top to bottom in zero-based `order`.",
+  "pages": [
+    "transcription.txt"
+  ],
+  "alignment": {
+    "24": {
+      "before": [
+        "ijir.",
+        "ktios",
+        "kebsli"
+      ],
+      "after": [
+        "sli??"
+      ],
+      "note": "Removes 10-letter interference/repeat-request span (ijir. ktios) and 3-letter repeat restart (keb, repeating eb at end of oszeb), retains rows 2-4 of plain column 12 (sli from wavy-underlined kebsli), and inserts two missing cells (??) for rows 5-6 of column 12 to match indicator length 466."
+    }
+  }
+}

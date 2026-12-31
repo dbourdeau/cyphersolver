@@ -1,6 +1,8 @@
 # Dukes Ernst and Franz of Brunswick-Lüneburg to Elector John Frederick of Saxony and Landgrave Philip of Hesse, Celle, 14 and 16 April 1539: words in cipher
 
-Status: read in part by the image alone (128 of 140 cipher words, 0.914); 138 of 140 (0.986) when a doubtful figure is settled by the sentence. **All but one of the cipher words were read at the time:** the solution is written above the signs. The one without a note, *zuziehen* on image 14 right, has a note in three other places.
+Status: read since 30 December 2026: 140 of 140 cipher words with the notes of the time. By the image alone it is in part (128 of 140 cipher words, 0.914); 138 of 140 (0.986) when a doubtful figure is settled by the sentence. **All but one of the cipher words were read at the time:** the solution is written above the signs. The one without a note, *zuziehen* on image 14 right, has a note in three other places.
+
+30 December 2026: state set to read by the rule of issue #4889 (words written over the cipher at the time, or given by a clear copy of the same message, count).
 
 New are the key, the transcription of both letters in full, and the translation. No key sheet for this cipher is in the file.
 
@@ -57,6 +59,25 @@ Seven signs stand for whole words: *knechte* (soldiers, 13 times), *reutter* (ho
 - With the values shuffled 1000 times, no key gives more than 19 of the 128 words, and 1.1 on average (`count.py`). The 19 come from two word signs that fall right by chance: *knechte* occurs 13 times, *keiser* and *christliche stende* 6 times each.
 
 **The copies.** Two readers copied all 140 words. Both had the notes in sight; the second had not seen the first copy or the key. They agree on every figure. The only difference was one missing dot: 27 for 2.7 in *abschidt*, image 19 left, l. 11. The second reader called twelve figures doubtful. Each was then cut out alone and shown, among twelve clear ones, to a third reader who saw no note, no key and no German. That reader gave the twelve clear ones as we have them (`control_figures.tsv`), and one doubtful one, the 13 in *umb*. `decode.py` settles the rest by a fixed rule. The third reader saw only these 24 figures, not the whole text.
+
+## 30 Dec 2026: counted with the notes above the cipher
+
+The rule given in PR #4889 (29 Dec 2026): a cipher word counts as read when a clear text of the time gives it, written over the cipher or in a clear copy of the same message. All twelve open words have such a note above their own signs. The count by the key alone stays beside the new one.
+
+| | cipher words | key alone | + notes above | read now |
+|---|---|---|---|---|
+| 14 April | 64 | 58 (0.906) | 6 | 64 |
+| its slip | 21 | 20 (0.952) | 1 | 21 |
+| 16 April | 55 | 50 (0.909) | 5 | 55 |
+| **all** | 140 | **128 (0.914)** | 12 | **140** |
+
+- **Same spelling as the reading (7):** *wol, vier, anschlege, ander, landt, inen, hern*. With these alone the count is 135 of 140 (0.964).
+- **Another spelling (4):** *hilf* ("hilff"), *haubtman* ("hauptman"), *her* ("herr"), and *haptleuten* ("haupt- leuten"), where the writer left out a u.
+- **Shortened (1):** *bischof zu bremen* ("der Bisch. zu Bremen").
+- The sense of the sentence adds nothing to this count, unlike the 138 above.
+- The key was itself built from these notes, so they are not a second, independent witness to it.
+- `recount_2026-12-30.py` checks the list against `doubts.tsv`, `copies.tsv` and `reading.md` and prints the counts. The key, the transcription and the reading are unchanged; the twelve words keep their marks. The notes are taken as the two AI copies have them: no image was opened for the recount, and no person has checked them.
+- The folder's `fraction_read` (0.914) stays the count by the key alone.
 
 ## How the key was found
 

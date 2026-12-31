@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "sosa1554",
- "title": "Álvaro de Sosa, governor of Tierra Firme, to the officials at Seville, Nombre de Dios, 4 July 1554 (catalogue 2192, letter 1 of AGI Indiferente 737 N.171): key rebuilt from the clear copy in Panama 29 R.6 N.23 and tested on held-out paragraphs; decoded, not read",
+ "title": "Tierra Firme, 1554-1555: five cipher letters in AGI Indiferente 737 N.171 (catalogue 2192): key from the clear copy of letter 1, corrected and completed; letters 2, 3 and 5 read, letter 4 read in part, letter 1 decoded, not read",
  "documents": [
   {
    "id": "ind737_letter1",
@@ -37,36 +37,161 @@
     "image_quality": "fair",
     "notes": "Pass 1 of all 41 lines from half-line crops at 2.5x, made before the key; pass 2 of the held-out lines 1.29-2.06 from fresh crops at 2.8-3x (line starts of image 2 not re-read), differences settled on the image. Dots above and below are often hard to see at this size. Length: 1651 sign tokens, each sign with its marks one token, the word gaps and the paragraph marks + / // not counted (docs/_check_profile.py --measure counts 2097 with the word gaps); distinct counts each sign-and-mark combination separately; 7 tokens are unidentified. An independent blind spot-check of 4 lines agreed on roughly 85% of base shapes; the differences are listed in NOTES.md, Remaining gaps, and are not settled."
    }
+  },
+  {
+   "id": "letter2",
+   "read": "read",
+   "shelfmark": "Archivo General de Indias, Indiferente General 737, N.171, images 5-6 (PARES 300401)",
+   "date": "10 February 1555",
+   "year": 1555,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1581,
+    "distinct": 85,
+    "unit": "symbols",
+    "measured": true,
+    "file": "letters2-5/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401",
+    "image_quality": "fair",
+    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Seville -> the court (addressee not named)"
+  },
+  {
+   "id": "letter3",
+   "read": "read",
+   "shelfmark": "Archivo General de Indias, Indiferente General 737, N.171, images 9-11 (PARES 300401)",
+   "date": "about 26 February 1555",
+   "year": 1555,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Draft in clear of most of letter 3: Archivo General de Simancas, CCA,DIV,40,67 6 (PARES 2203706). Found by the contributor after the reading was saved. It lacks the last paragraph."
+   },
+   "length": {
+    "tokens": 2819,
+    "distinct": 109,
+    "unit": "symbols",
+    "measured": true,
+    "file": "letters2-5/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401",
+    "image_quality": "fair",
+    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Valladolid -> the Emperor (inferred)"
+  },
+  {
+   "id": "letter4",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Indias, Indiferente General 737, N.171, images 13-15 (PARES 300401)",
+   "date": "26 February 1555",
+   "year": 1555,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 2146,
+    "distinct": 105,
+    "unit": "symbols",
+    "measured": true,
+    "file": "letters2-5/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401",
+    "image_quality": "fair",
+    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Valladolid (addressee not named)"
+  },
+  {
+   "id": "letter5",
+   "read": "read",
+   "shelfmark": "Archivo General de Indias, Indiferente General 737, N.171, images 17-26 (PARES 300401)",
+   "date": "after 16 March 1555",
+   "year": 1555,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 10,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 7074,
+    "distinct": 125,
+    "unit": "symbols",
+    "measured": true,
+    "file": "letters2-5/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/300401",
+    "image_quality": "fair",
+    "notes": "One AI reader copied the signs, knowing the key; three other AI readers copied images 14, 20 and 23 from shape names alone, for the test. Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Seville / Valladolid -> the Emperor or the court (addressee not named)"
   }
  ],
  "system": {
   "types": [
    "homophonic"
   ],
-  "summary": "Letter substitution in Latin-looking signs, word gaps kept. A consonant sign takes a dot above for a following a and a dot below for a following e; other vowels have their own signs (e = s, i = a free dot, o = B/ah, u = o/w/3h, a = nh/g). D with a dot, above or below, is que. A few homophones (n = m/N, c = x/r, l = L/1). Numbers are written out in words.",
+  "summary": "Letter substitution in Latin-looking signs, with some signs for pairs of consonants and a few for words, word gaps kept. A consonant sign takes a dot above for a following a and a dot below for a following e; other vowels have their own signs (e = s, i = a free dot, o = B/ah, u = o/w/3h, a = nh/g). D with a dot, above or below, is que. A few homophones (n = m/N, c = x/r, l = L/1). Numbers are written out in words. Two dots above cancel a sign (corrected on letters 2-5, 2026-12-30).",
   "symbol_kind": "symbols",
   "distinct_symbols": 34,
   "diacritics": {
    "used": true,
-   "note": "dot above = following a, dot below = following e, two dots above = following a; D with a dot = que"
+   "note": "dot above = following a, dot below = following e; two dots above = the sign is cancelled (first taken as a following a); D with a dot = que"
   },
   "homophones": {
    "used": true
   },
   "nomenclator": {
-   "present": false
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles"
+   ]
   },
   "nulls": {
-   "present": false
+   "present": true
   },
   "key_order": "random",
   "word_division": "kept",
-  "notes": "distinct_symbols: the 34 identified base shapes in the transcription of letter 1 (marks not counted apart; ? and ?? left out). key_frozen.tsv has 36 entries plus the mark rules. Five shapes (2, b, d, e, p) have no value yet: 49 tokens, besides the 7 unidentified ones. No nulls or code words were found in letter 1; D' and D, = que is the only sign for a word. Letters 2-5 of the unit are in other hands; the second hand forms several signs differently."
+  "notes": "distinct_symbols: the 34 identified base shapes in the transcription of letter 1 (marks not counted apart; ? and ?? left out). key_frozen.tsv has 36 entries plus the mark rules. Five shapes (2, b, d, e, p) have no value yet: 49 tokens, besides the 7 unidentified ones. No nulls or code words were found in letter 1; D' and D, = que is the only sign for a word. Letters 2-5: letters2-5/key.tsv has the corrected and completed table; words are PARA para, VM V. M., DUC ducado, c a dicho."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "The contemporary clear copy of letter 1 in AGI Panama 29 R.6 N.23 (named in the PARES description of Indiferente 737 N.171); it gives the text, not the key. No edition or decipherment of the cipher found: catalogue vetting of 4 Nov 2026 (not on DECODE, nothing in Tomokiyo, no study of Indiferente 737 N.171) and one web search on 12 Nov 2026. Lohmann Villena, Cifras y claves indianas (1954), not checked.",
+   "where": "The contemporary clear copy of letter 1 in AGI Panama 29 R.6 N.23 (named in the PARES description of Indiferente 737 N.171); it gives the text, not the key. No edition or decipherment of the cipher found: catalogue vetting of 4 Nov 2026 (not on DECODE, nothing in Tomokiyo, no study of Indiferente 737 N.171) and one web search on 12 Nov 2026. Lohmann Villena, Cifras y claves indianas (1954), not checked. Letters 2-5: no decipherment found by the contributor or by one web search in the review; a draft in clear of most of letter 3 is in Simancas.",
    "found": "before attempt",
    "used": true
   },
@@ -75,16 +200,17 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "WAINUT set the task (catalogue 2192) and the rules; AI language-model agents transcribed, built and froze the key, decrypted and checked. No target-specific human intervention. No human palaeographer checked the text.",
+  "human_role": "WAINUT set the task (catalogue 2192) and the rules; AI language-model agents transcribed, built and froze the key, decrypted and checked. No target-specific human intervention. No human palaeographer checked the text. Letters 2-5: Carlos Ortega directed the work; no person has checked the readings.",
   "tools": [
    "PARES images of Indiferente 737 N.171 and Panama 29 R.6 N.23 at 864 px",
    "scripts in this folder (mechanical decryption, letter alignment and held-out score, marked reading and mark check)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "Claude"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-11-12"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -168,21 +294,72 @@
    ],
    "what": "Brice Dudout's report (PR #468 comment, 2 Dec 2026), not checked here: WAINUT's key_frozen.tsv, unchanged, tested on the first 7-9 lines of letters 2-5 (PARES 300401 images 6, 10, 13, 18; 1,354 tokens; four blind AI transcriptions; FreeTSA stamp 2 Dec 2026): lexical share 0.118 against 0.092 for the best of 200 shuffled keys, bar 0.85 and +0.30: fail. Letter 5 names (Rodrigo de Avila, pesos, marcos ...) seen after the measure. He puts the failure on sign naming and on the vowel dots at 864 px. Frozen files not pushed. Recorded in NOTES as his report (decision by Daniel Bourdeau, 3 Dec 2026); no change to the key or letter 1.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "Letters 2 and 3 read with the key of letter 1. The rule for two dots was wrong: they cancel the sign. 25 more signs were found from words that were almost readable, and the table was closed (Carlos Ortega, issue #5486).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Closed table on images 14, 20 and 23, copied by three readers without values: -2.312 per letter; best of 1,000 tables with vowels and marks shuffled -2.507, with consonants shuffled -3.068 (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Letter 3 against its draft in clear in Simancas, found afterwards: 0.975 of the letters agree, 0.994 without a line that the scribe skipped; best of 1,000 shuffled tables 0.898 (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Letters 4 and 5 read; three more signs found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: our own decoder over all signs of letters 2-5. 3,913 of 4,056 cipher words come out exactly (96.5%): letter 2 492 of 515, letter 3 880 of 895, letter 4 616 of 659, letter 5 1,925 of 1,987.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Review: the rule for two dots tried on letter 1. 1,509 of 1,901 letters match the clear copy against 1,524 of 1,948 before. About 27 signs are concerned, so this decides nothing.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ]
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "partial",
+  "class": "read in part",
+  "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Key built from paragraphs 1-2 of letter 1 (Indiferente 737 N.171) against the contemporary clear copy of the same letter filed in another bundle (Panama 29 R.6 N.23), frozen, and tested on held-out paragraphs 3-4 and on the heading.",
+  "method_basis": "Key built from paragraphs 1-2 of letter 1 (Indiferente 737 N.171) against the contemporary clear copy of the same letter filed in another bundle (Panama 29 R.6 N.23), frozen, and tested on held-out paragraphs 3-4 and on the heading. Letters 2-5: the same key, corrected (two dots cancel a sign) and completed from the letters themselves.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "verification": [
    "independent verification",
    "matched control",
-   "key confirms"
+   "key confirms",
+   "independent clear copy"
   ],
   "provenance": "contributed",
   "credits": [
@@ -210,6 +387,27 @@
     "role": "verification",
     "note": "one independent AI reader, blind on 4 lines; no human palaeographer",
     "date": "2026-11-12"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/468",
+    "note": "frozen test of the key of letter 1 on letters 2-5: failed, which showed that the key was not complete"
+   },
+   {
+    "who": "coforfe",
+    "role": "key corrected",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5486",
+    "note": "two dots cancel a sign; the missing signs and words added, with Claude"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5486",
+    "note": "letters 2-5 copied, read and translated, with Claude; the draft of letter 3 found in Simancas"
    }
   ],
   "texts": [
@@ -225,9 +423,100 @@
     "state": "decoded, not read",
     "summary": "The content is known from the clear copy: news of the Peru risings of Francisco Hernández (presumably Hernández Girón), a plot against the governor at Nombre de Dios that ended in executions, the merchants of the fleet who bought too dear, news of sixteen French ships, the general Cosme Rodríguez Farfán's haste to sail, and the money sent for the king. The cipher adds the key and its validation, not new content.",
     "note": "Words 409: 161 verbatim from the signs, 248 gloss-only (the mechanical output departs from the copy and the form in the reading is the copy's; many differ by one letter or a shifted word boundary). The mechanical text is recognisable Spanish but has broken words in every sentence: docs/_check_reading.py gives 0 clean sentences (40 auto-detected, hole rate 0.599; forced to Spanish, 37 sentences, hole rate 0.611). The translation is of the clear copy."
+   },
+   {
+    "doc": "letter2",
+    "label": "Letter 2, Seville, 10 February 1555",
+    "transcription": "letters2-5/transcription.txt",
+    "decryption": "letters2-5/decryption.txt",
+    "reading": "letters2-5/reading.md",
+    "translation": "letters2-5/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 515,
+    "holes": 23,
+    "read_share": 0.9553,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5486 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences. No person has checked it."
+    },
+    "summary": "The ships of the Tierra Firme fleet that carried the king’s gold and silver: what came to Seville, what is in Portugal, what is missing and what was lost at sea."
+   },
+   {
+    "doc": "letter3",
+    "label": "Letter 3, about 26 February 1555",
+    "transcription": "letters2-5/transcription.txt",
+    "decryption": "letters2-5/decryption.txt",
+    "reading": "letters2-5/reading.md",
+    "translation": "letters2-5/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 895,
+    "holes": 15,
+    "read_share": 0.9832,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5486 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences; most of the text agrees with a draft in clear. No person has checked it."
+    },
+    "summary": "A report on the fleet of Cosme Rodríguez Farfán: a ship aground near Tarifa, more than 150 drowned, one ship sunk, and what is to be done with the money. The last paragraph is known only from the cipher."
+   },
+   {
+    "doc": "letter4",
+    "label": "Letter 4, Valladolid, 26 February 1555",
+    "transcription": "letters2-5/transcription.txt",
+    "decryption": "letters2-5/decryption.txt",
+    "reading": "letters2-5/reading.md",
+    "translation": "letters2-5/translation.md",
+    "state": "read in part",
+    "language": "es",
+    "cipher_words": 659,
+    "holes": 43,
+    "read_share": 0.9347,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5486 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences; the notes in the margin are cut off. The sums are right. No person has checked it."
+    },
+    "summary": "What 53,809,875 maravedís of the fleet’s money were taken for: soldiers and ships, friars for the Indies, the viceroy of Peru. Signed in cipher by Juan Vázquez de Molina."
+   },
+   {
+    "doc": "letter5",
+    "label": "Letter 5, after 16 March 1555",
+    "transcription": "letters2-5/transcription.txt",
+    "decryption": "letters2-5/decryption.txt",
+    "reading": "letters2-5/reading.md",
+    "translation": "letters2-5/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 1987,
+    "holes": 62,
+    "read_share": 0.9688,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5486 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A list by name, and whole sentences at the end; surnames are doubtful in places. No person has checked it."
+    },
+    "summary": "102 lots of gold and silver of passengers and private persons, by name and ship, and part of a letter from the officials at Seville about the passengers who stayed in Portugal."
    }
   ],
-  "key_file": "key_frozen.tsv",
+  "key_file": [
+   "key_frozen.tsv",
+   "letters2-5/key.tsv"
+  ],
   "gaps": [
    {
     "item": "Sign readings at 864 px (dots above and below, o against s, N against m)",
@@ -236,29 +525,40 @@
    },
    {
     "item": "Second cipher copy of letter 1 (Panama 29 R.6 N.23, images 8-9)",
-    "blocker": "not-attempted",
-    "detail": "Not compared; the cheapest way to settle the doubtful dots."
+    "blocker": "workable",
+    "detail": "Not compared; the cheapest way to settle the doubtful dots of letter 1."
    },
    {
-    "item": "Signs without a value: 2, b, d, e, p (49 tokens) and 7 unidentified tokens",
-    "blocker": "not-attempted",
-    "detail": "Rare in letter 1; the other letters would give more places."
+    "item": "Letter 1 with the corrected key",
+    "blocker": "workable",
+    "detail": "The new signs and the rule for two dots were tried in the review without a gain; the signs of letter 1 have to be copied again with the shape list of letters 2-5."
    },
    {
-    "item": "Letter 2 (images 5-6, Relación de los navíos de la flota)",
-    "blocker": "not-attempted",
-    "detail": "Lines 1-8 of image 5 transcribed once; the heading decodes in part with the letter-1 key; the second hand's sign values are open. Not a decoded document."
+    "item": "Letters 2-5: 80 words with a slip, a cut margin or a doubtful surname",
+    "blocker": "workable",
+    "detail": "The places are in letters2-5/words.tsv; the largest group is the margin of letter 4, cut off on the paper."
    },
    {
-    "item": "Letters 3-5 (images 9-11, 13-15, 17-26)",
-    "blocker": "not-attempted",
-    "detail": "Not transcribed."
+    "item": "Letters 2-5: 63 words on a sign copied with doubt",
+    "blocker": "illegible",
+    "detail": "Every letter fits, but the shape is doubtful at the 864 px that PARES serves."
    },
    {
-    "item": "Prior art: Lohmann Villena, Cifras y claves indianas (1954)",
-    "blocker": "not-attempted",
-    "detail": "Not checked; may print this key or a related one."
+    "item": "Lohmann Villena, Cifras y claves indianas (1954)",
+    "blocker": "needs-physical-access",
+    "detail": "Not seen; may print this key or a related one."
    }
-  ]
+  ],
+  "fraction_read": 0.9647,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Letters 2-5: 3,913 of 4,056 cipher words (letters2-5/words.tsv, written by decode.py count). Letter 1 (161 of 409 words) is decoded, not read, and is not in this figure.",
+  "key_evidence": "The key was built on the clear copy of letter 1 and tested on held-out paragraphs. Corrected on letters 2 and 3, it was closed and tested on three pages set aside; most of letter 3 agrees with a draft in clear found afterwards in Simancas.",
+  "first_break": true,
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "pass",
+   "notes": "Letter 1: held-out paragraphs, 76.1% of the letters of the copy. Letters 2-5: the contributor’s closed table on three pages set aside, -2.312 per letter against -2.507 for the best of 1,000 shuffled tables (his record, not run again here); most of letter 3 agrees with a clear draft found afterwards."
+  }
  }
 }

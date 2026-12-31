@@ -2,6 +2,8 @@
 
 Marks: plain = given by the key (dictionary entry counted on the page, sheet 685, the letter and number tables, or a value that passed a frozen test); word* = value rests on context; [?] = one group not read; [NN] = unread entry NN of the numbered list of names; [word] = supplied or corrected by us, never counted; CAPITALS = spelled in the letter tables or sent in clear.
 
+° = name from the printed list of the time (AHE legajo 271-03, images 281-282), filled in on 30 December 2026 where a number in [ ] stood before; see vandergalien_2026-12/. The notes after a telegram are older and may still call that number unread. Values with * for list names and for the second letter alphabet are confirmed by the same sheets.
+
 ## T030 · 1937-03-01 · from GARCIA* (second alphabet) · to Aguirre, Bilbao; inside "Para CAMPSA*"
 <!-- typed sheet (outgoing copy), 1 Mar 1937 -->
 
@@ -80,7 +82,7 @@ Aumenta tensión internacional. Discurso MUSSOLINI hoy atacó personas Iglesia I
 ## T045 · 1937-03-24 · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 24/3/37 -->
 
-Reunióse ayer Comité No Intervención. Presidencia anteriormente celebró sábado reunión [?] representante RUSR, el cual accedió fuesen discutidas [en] reunión ayer simultáneamente asunto oro Gobierno y retirada voluntarios. Tal concesión hizo representante [74] [para] evitar excusa pusiera Italia [a] discusión retirada voluntarios sin discusión también [?]. Recordarás iniciación retirada todos voluntarios fue hecha por [?] nota enero. Actitud conde GRANDI, representante Italia [en] reunión, durante la cual declaró Italia no retirará un solo soldado mientras guerra dure, ha causado sensación mulato que postura Italia imposibilita trabajos futura Comisión, vista actitud INsincera [?]. Prensa inglesa unánime él* critica actitud Italia, y tono artículos y comentarios hacen resaltar no puede permitirse Italia seguir política hábil ABISINIA. Stop. Espero contestación telegramas anteriores. Saludos. LIZASO
+Reunióse ayer Comité No Intervención. Presidencia anteriormente celebró sábado reunión [?] representante RUSR, el cual accedió fuesen discutidas [en] reunión ayer simultáneamente asunto oro Gobierno y retirada voluntarios. Tal concesión hizo representante ruso° [para] evitar excusa pusiera Italia [a] discusión retirada voluntarios sin discusión también [?]. Recordarás iniciación retirada todos voluntarios fue hecha por [?] nota enero. Actitud conde GRANDI, representante Italia [en] reunión, durante la cual declaró Italia no retirará un solo soldado mientras guerra dure, ha causado sensación mulato que postura Italia imposibilita trabajos futura Comisión, vista actitud INsincera [?]. Prensa inglesa unánime él* critica actitud Italia, y tono artículos y comentarios hacen resaltar no puede permitirse Italia seguir política hábil ABISINIA. Stop. Espero contestación telegramas anteriores. Saludos. LIZASO
 
 ## T046 · 1937-03-24 · from no signature (for CAMPSA) · to EUZKADI LONDON
 <!-- Cable and Wireless form, Bilbao Presidencia PT 204, 80 words, ETAT; handed in 24 Mar 1937, 16:25 -->
@@ -95,7 +97,7 @@ Para CAMPSA. Recibido cable. GOBEO TO LIFT llegará Londres entre tres y cinco d
 ## T048 · 1937-03-25 · from Hacienda* ([17], signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, Bilbao Presidencia ORD 235, 104 words, ETAT; handed in 25 Mar 1937, 21:40 -->
 
-[29] me [dice]: Ministerio de Hacienda me ruega* le proporcione fórmula circunspección [para que] Gobierno pueda ayudar Banco de Bilbao Londres. Añade que vaguedad apoyo demandado impide adoptar proverbio* alguno. Desconoce procedimiento adecuado para justificar dentro ley ayuda solicitada para banco [de] dudosa solvencia, sobre todo después doble autorizado se debe aún. Ordenó pasar expediente Consejo Superior Banca pidiéndole informes. Me indica hable [con] sacristán para encontrar fórmula viaBLE. Espero sugiera V. E. S. Ruego contestación inmediata. Hacienda*
+Ministro Irujo° me [dice]: Ministerio de Hacienda me ruega* le proporcione fórmula circunspección [para que] Gobierno pueda ayudar Banco de Bilbao Londres. Añade que vaguedad apoyo demandado impide adoptar proverbio* alguno. Desconoce procedimiento adecuado para justificar dentro ley ayuda solicitada para banco [de] dudosa solvencia, sobre todo después doble autorizado se debe aún. Ordenó pasar expediente Consejo Superior Banca pidiéndole informes. Me indica hable [con] sacristán para encontrar fórmula viaBLE. Espero sugiera V. E. S. Ruego contestación inmediata. Hacienda*
 
 ## T049 · 1937-03-26 · from Lizaso (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- handwritten/typed sheet (outgoing copy), dated 26/3/37 -->
@@ -115,7 +117,7 @@ Dícennos y trasladamos noticia por si acaso: DOWLAIS CARDIFF, propietarios ORCO
 ## T052 · 1937-03-31 · from [?] (signature group 16437, not a list number) · to EUZKADI LONDRES; inside "Lizaso*"
 <!-- Cable and Wireless form, Bilbao Presidencia ORD 3, 94 words, ETAT; handed in 31 Mar 1937, 00:45 -->
 
-Lizaso*. Cuando [?] marchó Londres llevó encargo expreso este Presidente [de] covacha contrato casa BRIGHT propaganda. Me HA extrañado mucho que pagos* no se HAYAN verificado [?]. Con primer dinero exista Londres páguese primer plazo contrato, pues [69] necesita total fondos subsistencias [y] material guerra. Venga Bilbao [a] hablar asunto propaganda una vez cerrado contrato casa inglesa. Tu cuñado regresó sin novedad Bilbao. Atenderemos tus deseos. Saludos. [?]
+Lizaso*. Cuando [?] marchó Londres llevó encargo expreso este Presidente [de] covacha contrato casa BRIGHT propaganda. Me HA extrañado mucho que pagos* no se HAYAN verificado [?]. Con primer dinero exista Londres páguese primer plazo contrato, pues París° necesita total fondos subsistencias [y] material guerra. Venga Bilbao [a] hablar asunto propaganda una vez cerrado contrato casa inglesa. Tu cuñado regresó sin novedad Bilbao. Atenderemos tus deseos. Saludos. [?]
 
 ## T053 · 1937-03-31 · from [?] (signature 11102, not read) · to Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 31/3/37 -->

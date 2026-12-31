@@ -2,6 +2,8 @@
 
 Status (26 Dec 2026): read in part: 889 of 928 cipher words (95.8%) in fifteen texts, counted on key v5 alone (key v4 with five values glossed by the chancery on other letters; see "26 Dec 2026: key v5"); under the bar: catalogue 5973 (49 of 52), 10 May (96 of 102), 11 June (27 of 32) and 23 June 1679 (53 of 58); 12 February (the whole letter, 136 of 143) and 25 March (29 of 29) now pass. Before: 789 of 831 cipher words (94.9%) in fifteen letters, counted on key v4 alone (818 with the chancery's own words). Under the bar on the key alone: catalogue 5973 (49 of 52) and the letters of 12 February (43 of 46), 25 March (26 of 29), 10 May (93 of 102), 11 June (27 of 32) and 23 June 1679 (52 of 58). The six catalogued letters: 481 of 494 (97.4%). Written up 22 Dec 2026 (docs/sperling1679.html).
 
+30 December 2026: 10 May, 11 June and 23 June 1679 set to read by the rule of issue #4889 (words written over the cipher at the time count): 102 of 102, 32 of 32 and 58 of 58. All fifteen letters: 905 of 928 (97.5%), 889 by the key alone. Only 25 May 1679 (catalogue 5973, 49 of 52) stays read in part.
+
 Catalogue 5871, 5872, 5873, 5891, 5973, 5974.
 
 Stockholm, Riksarkivet, *Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t, Skåne,
@@ -413,3 +415,24 @@ The 10 May reading also lost a wrong mark (*h{+i}ndra*: 154 = hi gives it; it wa
 in passing: `texts/decryption_5891.txt` has *firmerrarat* where key v4 and v5 give *firmerarat* (00173L Lb).
 `RESULTS.md`, `results.json` and the page still give 789 of 831. Work by AI agents for Andrew Beling (ajbeling); counts and
 glosses checked by AI agents that did not build them; no person has checked the glosses.
+
+## 30 Dec 2026: 10 May, 11 June and 23 June 1679 counted with the chancery's words
+
+The rule given in PR #4889 (29 Dec 2026): a cipher word counts as read when it is written over the cipher or stands in a clear copy of the same
+message. In these three letters the chancery wrote its decipherment over the numbers of the leaves that were read (section of 25 Dec 2026), so the
+words that the key does not give whole count now. The count by the key alone stays beside it.
+
+| letter | key alone | + words over this letter | + value glossed on other letters | read now |
+|---|---|---|---|---|
+| 10 May 1679 | 96 of 102 (0.941) | 5: *Skånör, Carlshamn, ruinera, möieligh, ryttare* | 1: *Helsingborg* | **102 of 102** |
+| 11 June 1679 | 27 of 32 (0.844) | 4: *drager, något, visar, hosliggiande* | 1: *Helsingborg* | **32 of 32** |
+| 23 June 1679 | 53 of 58 (0.914) | 5: *menagerades, allehanda, provision, guarnizonens, betalande* | 0 | **58 of 58** |
+
+- `clear_words_2026-12-30.tsv` lists the sixteen words with their leaf, line and numbers and with what key v5 gives there; `recount_2026-12-30.py` checks
+  the list against the transcriptions and the readings and prints the counts.
+- *Helsingborg* is 347. Key v5 does not have it. It is glossed on two other letters, 00158L and 00158R (`hand_images_2312/second_batch/key_status.tsv`). The
+  record does not say that the chancery wrote it over 347 here, so we do not count it as such. Without it: 101 of 102 and 31 of 32.
+- The key, the transcriptions and the readings are unchanged. The words are those that Andrew Beling's agents reported from the leaves (PR #3984). We opened no
+  image for this recount, and no person has checked the glosses.
+- Catalogue 5973 stays at 49 of 52: it is a doublet without words above, and no glossed copy of it is known.
+- By the key alone the folder is 889 of 928 (0.958). With the sixteen words it is 905 of 928 (0.975), which is now its `fraction_read`.

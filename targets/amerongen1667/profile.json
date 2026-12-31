@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "amerongen1667",
+ "title": "Amerongen to Johan de Witt, Copenhagen, 3/13 August 1667",
+ "documents": [
+  {
+   "id": "1667-08-13",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Johan de Witt), inv. 1562, scan 29, left page (letter on scans 28-29 and 31-32)",
+   "date": "1667-08-13",
+   "year": 1667,
+   "country": "Denmark",
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 75,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.17/invnr/1562/file/NL-HaNA_3.01.17_1562_0029",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all numbers compared with the scan: no difference (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "code"
+  ],
+  "summary": "One table of numbers in alphabetical order: 2 is a, 9 is b, 10 is c and so on to 30 for y (i and j, u and v are one letter). Three-figure numbers stand for persons and states. The 33 at the start is no null: it names the table. In the letters of Johan Isbrants of 1665 the numbers 33 to 37 name five such tables, and Table 33 is this one.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading of this letter was found. The printed Brieven of De Witt (vol. VI, 1725) have letters of Amerongen of 14 and 28 June and 12, 23 and 30 July 1667; the volume ends before this one (searched in the machine text of the archive.org copy). isbrants1665 and beuningen1666 hold the word codes 262, 296, 367 and 514."
+  },
+  "attack": "sibling key",
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "The letter table is Table 33 of the key rebuilt by Craig Vander Galien from Isbrants’s letters (targets/isbrants1665/key.tsv). Bryce Adams rebuilt the same values from two glossed letters of Amerongen in the same volume.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 16 of 16 words. Page images: all numbers compared with the scan: no difference. ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The letter table is Table 33 of the key rebuilt by Craig Vander Galien from Isbrants’s letters (targets/isbrants1665/key.tsv). Bryce Adams rebuilt the same values from two glossed letters of Amerongen in the same volume.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "16 of 16 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The key was made from other letters, and it gives connected Dutch in all 16 places without a change. Table 33 of isbrants1665 has the same 23 values, and it was rebuilt by another person from another writer."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5419",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5419)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "note": "Rebuilt Table 33 and the word codes from the letters of Isbrants and Van Beuningen (isbrants1665, beuningen1666)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1667-08-13",
+    "label": "3/13 August 1667",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "nl",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "The French woo the King of Denmark, but in Copenhagen men trust the friendship of the States General more.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5419 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "16 of 16 cipher words from the key; connected Dutch, and the clear words before and after fit. No person has checked it."
+    }
+   }
+  ]
+ }
+}

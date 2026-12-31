@@ -2,6 +2,8 @@
 
 Status: already known in clear; the clear texts of the time are in the same file. New here: the letter table of the Mier y Terán telegram of 19 July 1879, which is not in the file, with a held-out test. The other two telegrams use tables already in this repository. No person has checked the images or the transcriptions; a blind second copy of T1 was made by another Claude reader (see Limits).
 
+30 December 2026: all three telegrams set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 98 of 99, 64 of 67 and 10 of 10; by the key alone 84, 49 and 7. T2 has no word to spare. The class stays already solved.
+
 Archivo Histórico de la Secretaría de la Defensa Nacional, exp. XI/481.4/9926, on Memórica México ([PDF](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9926.pdf), 28 pages). The scans are linked, not copied.
 
 | Telegram | Cipher | Clear copy | Numbers | Aligned and sure | Table |
@@ -43,11 +45,25 @@ To run it again: copy the `key.tsv` of mierteran1879, trevino1879 and pacheco187
 
 In T3, 46 = *d* is new and is what the table of pacheco1879 predicts. The second miss is 29 (*o*) where *Tello* needs *ll*. In T2, 60 = *p* and 6 = *i* are outside the published table, once each.
 
+## Texts and count in words
+
+Added 30 December 2026. Readings and translations: T1 [reading](texts/reading_t1.md), [translation](texts/translation_t1.md); T2 [reading](texts/reading_t2.md), [translation](texts/translation_t2.md); T3 [reading](texts/reading_t3.md), [translation](texts/translation_t3.md).
+
+| Telegram | Cipher words | Key alone | Key or clear copy (issue #4889) |
+|---|---|---|---|
+| T1 | 99 | 84 | 98 |
+| T2 | 67 | 49 | 64 |
+| T3 | 10 | 7 | 10 |
+
+The key of T1 was built from its clear copy, so its first count is not independent. T2 stands exactly on the 95 percent bar and has one copy only. Rule, table of words and open holes: [dudout/count-3012/README.md](dudout/count-3012/README.md).
+
 ## Where the clear copy differs from the cipher
 
 - T1: *quien dará informes*; the copy has *que dará informes*.
 - T2: *telégramas relativas*; the copy has *relativos*.
 - T2: *á que está cubriendo linea bravo y está en tan mal estado por falta de recursos que no puedo contar con ella*; the copy has *la que está al Estado; por falta de recursos no puedo contar con ella*. The cipher says that the cavalry covers the Bravo line and is in a bad state.
+- T1: *persona segura*; the copy has *personas seguras*.
+- T2: *en el estado en que me hallo*; the copy has *en el estado que me hallo*.
 
 ## Limits
 
@@ -60,3 +76,34 @@ In T3, 46 = *d* is new and is what the table of pacheco1879 predicts. The second
 ## Prior work
 
 Checked on 28 December 2026: catalogue.json, CATALOGUE.md, unsolved.htm, research/leads.json, targets/, pull requests and issues. The file 9926 is not in them. DECODE, Cryptiana and print were not searched. No claim of priority.
+
+## Three more telegrams, June 1879 (issue #5574): the steamer Libertad
+
+Added on 31 December 2026 from issue #5574 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_11997.md) · [English](translation_11997.md) · [numbers](transcription_11997.txt) · [word by word](words_11997.tsv) · [check](decode_11997.py) · [new cells](key_11997.tsv)
+
+Three telegrams of Mier y Terán in the table of T1, three to four weeks earlier than T1: the crew of the steamer *Libertad* has revolted. New numbers: 33, 53, 83 h; 29, 79 y; 61 q; 78 v; 91 rr; 66 is ll here, where key.tsv had a doubtful p.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11997 pp. 8, 13](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11997.pdf#page=8) | Luis Mier y Terán | Veracruz, 1879-06-24 | p. 17 | 323 | 66 | 57 | 9 | 0 |
+| [11997 p. 18](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11997.pdf#page=18) | Luis Mier y Terán | Veracruz, 1879-06-24 | p. 20 | 168 | 38 | 34 | 4 | 0 |
+| [11997 p. 36](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11997.pdf#page=36) | Luis Mier y Terán | Veracruz, 1879-06-28 | p. 37 | 115 | 27 | 27 | 0 | 0 |
+
+Together: 606 numbers, 131 cipher words, 118 from the key, 13 more from the clear copies, 0 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11997 pp. 8, 13: *Municipal* (mpal), *seis* (?eis), *pronunciado* (pronunciabo), *Alvarado* (alvaredo), *Tlacotalpan* (tlacotalpam), *vapor* (vaoor), *mientras* (mienrrras), *U* (v), *conveniente* (conv)
+- 11997 p. 18: *Libertad* (libcrtad), *He* (hc), *hombres* (hombles), *Jalapa* (balapa)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11997.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 11997 pp. 8, 13: all numbers and the clear copy.
+- Compared with the scan in the review by an AI agent: 11997 p. 18: all numbers and the clear copy.
+- Compared with the scan in the review by an AI agent: 11997 p. 36: all numbers and the clear copy.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+- 11997 pp. 8, 13: the cipher has *mandado* by Abelardo Pinto, the clear copy *armando*. 11997 p. 18: the cipher has *en* Jalapa, the clear copy *por*. The words of the cipher are kept.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5574): the find, the copies and the readings.

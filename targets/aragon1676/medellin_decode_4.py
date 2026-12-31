@@ -1,4 +1,4 @@
-"""Apply medellin_key.tsv to medellin_transcription_4.txt (twelve letters of 1675-1677). Standard library only. Writes medellin_decryption_4.txt.
+"""Apply medellin_key.tsv to medellin_transcription_4.txt (twelve letters of 1675-1677 and f. 660r). Standard library only. Writes medellin_decryption_4.txt.
 Nothing is corrected. (x) = value of a sign marked doubtful; … = lost in the fold; clear words stand between « »."""
 import pathlib
 import re
@@ -14,7 +14,7 @@ def letters():
     """-> [(letter, [(line, [(sign, value, sure)])])]; value None = lost in the fold, sign None = clear text."""
     K, out = key(), []
     for l in (H / 'medellin_transcription_4.txt').read_text(encoding='utf-8').splitlines():
-        m = re.match(r'# Letter (\d+)', l)
+        m = re.match(r'# (?:Letter|Paper) (\d+)', l)
         if m:
             out.append((m[1], []))
         if l.startswith('#') or not l:

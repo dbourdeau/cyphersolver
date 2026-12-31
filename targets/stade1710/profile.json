@@ -73,7 +73,7 @@
   },
   {
    "id": "stade-rep5a-670-f76-80",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Niedersächsisches Landesarchiv, Abt. Stade, Rep. 5a Nr. 670 (old shelfmark Fach 76 Nr. 38), fols. 76r–80v (aufn_0077–0082, fair copy; working draft in fols. 63r–72v, aufn_0064–0074)",
    "date": "6 November 1710",
    "year": 1710,
@@ -268,6 +268,12 @@
    "kind": "verification",
    "what": "Review round 18 (PR #2673, AI agent review): merge resolution repaired. key.tsv taken from the PR (356 entries) with main's 1049 = ⟨wil?⟩ line and its 16 Dec comment (issue #2510); the two Gyllenstierna text entries, dropped in the conflict resolution, restored; fraction_read 1,011/1,076 = 0.940 (Charles XII 26 Apr 1710 at 277/303 after #2510). verify_gyllenstierna_1710.py rerun: 2732/2744 groups, ledger 41/44 and 693/729, no mismatch. The catalogue-599 line in NOTES restored, narrowed. Grade B reading_review recorded on the two new texts.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "The King's letter of 6 Nov 1710 copied again from the images by AI agents, because fol. 79v of the first transcription does not match the page (groups differ on eight lines, one whole line missing) and one word was counted read with a code that had no value (735). 14 values taken from period decipherments of the same table (gyllenstierna_king_v2/key_additions.tsv). 723 of 748 cipher words, 25 holes; the first count, corrected, is 692 of 729. A second AI agent that saw only the image of fol. 79v read 540 of its 542 groups the same (gyllenstierna_king_v2/blind_reading_79v.txt); the other pages have no second reading, and no person has checked it.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -310,9 +316,9 @@
    "key recovered",
    "key extended or corrected"
   ],
-  "fraction_read": 0.943,
+  "fraction_read": 0.954,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only across all three dispatches in K1710: 281/303 (92.7%, 22 holes; recount of 27 Dec 2026, 277 before) in Charles XII 26 Apr 1710 (fols. 83–85, Brice Dudout), plus 41/44 (93.2%, 3 holes) in Gyllenstierna -> Müllern 6 Nov 1710 (fols. 100–101) and 693/729 (95.1%, 36 holes) in Gyllenstierna -> Charles XII 6 Nov 1710 (fols. 76–80, tabulated in word_ledger_gyllenstierna_1710.tsv and verified by verify_gyllenstierna_1710.py); combined 1,015/1,076 (94.3%).",
+  "fraction_read_source": "Cipher words only across all three dispatches in K1710: 281/303 (92.7%, 22 holes; recount of 27 Dec 2026, 277 before) in Charles XII 26 Apr 1710 (fols. 83–85, Brice Dudout), plus 41/44 (93.2%, 3 holes) in Gyllenstierna -> Müllern 6 Nov 1710 (fols. 100–101) and 723/748 (96.7%, 25 holes) in Gyllenstierna -> Charles XII 6 Nov 1710 (fols. 76–80, copied again from the images on 30 Dec 2026; gyllenstierna_king_v2/word_ledger.tsv, check_v2.py; first count 692/729); combined 1,045/1,095 (95.4%).",
   "first_break": true,
   "verification": [
    "matched control",
@@ -397,7 +403,7 @@
     "detail": "no table of this cipher survives; the Rådet's clear copy, probably in the Riksarkivet, was not consulted and its registers are not searchable online (notes of 27 Oct 2026)"
    },
    {
-    "item": "8 unattested K1710 code values in Gyllenstierna 6 Nov 1710 (214, 266, 275, 287, 735 [3x], 823 [2x], 857, 995)",
+    "item": "K1710 codes without a proved value in Gyllenstierna 6 Nov 1710 to the King (214, 385, 412, 430, 444 [2x], 498, 787, 823 [2x], 837)",
     "blocker": "no-key-material",
     "detail": "no K1710 key table survives in Rep. 5a Nr. 670"
    },
@@ -407,9 +413,9 @@
     "detail": "clerk's miswritten code numbers confirmed on 4x zoom; kept literally as holes rather than silently amended"
    },
    {
-    "item": "25 garbled or tentative cipher words in reading_gyllenstierna_king.md (marked in angle brackets and tabulated in word_ledger_gyllenstierna_1710.tsv)",
+    "item": "14 cipher words of the King's letter with a clerk's slip or an incomplete spelling (gyllenstierna_king_v2/word_ledger.tsv)",
     "blocker": "illegible",
-    "detail": "fast chancery hand, scribal slips, or compressed syllable groups on fols. 77v–80v; marked honestly as holes"
+    "detail": "the wrong number stands on the sheet, for most of them in the working draft too; kept as holes"
    }
   ],
   "texts": [
@@ -455,15 +461,15 @@
    {
     "doc": "stade-rep5a-670-f76-80",
     "label": "Nils Gyllenstierna to King Charles XII, Stade, 6 November 1710 (fols. 76r–80v)",
-    "transcription": "transcription_gyllenstierna_king.txt",
-    "decryption": "decryption_gyllenstierna_king.txt",
-    "reading": "reading_gyllenstierna_king.md",
-    "translation": "translation_gyllenstierna_king.md",
+    "transcription": "gyllenstierna_king_v2/transcription.txt",
+    "decryption": "gyllenstierna_king_v2/decryption.txt",
+    "reading": "gyllenstierna_king_v2/reading.md",
+    "translation": "gyllenstierna_king_v2/translation.md",
     "language": "de",
-    "state": "read in part",
-    "read_share": 0.951,
-    "cipher_words": 729,
-    "holes": 36,
+    "state": "read",
+    "read_share": 0.967,
+    "cipher_words": 748,
+    "holes": 25,
     "summary": "Ten-page strategic crisis report sent via Meyerfeldt warning that Bremen-Verden and Pomerania are exhausted, detailing King Stanislaus's secret peace counsel via General Poniatowski (favoring a reasonable peace with Augustus and Denmark if Ottoman-Russian war breaks out, or peace with Russia through Ottoman mediation if not), reporting that plague has forced the Royal Family and Senate to evacuate Stockholm, and explaining how Hanover and the Hague Neutrality powers block any Swedish breakthrough.",
     "reading_review": {
      "grade": "B",

@@ -1,0 +1,56 @@
+## DCXXI.8.791.1 98 words; slip words 109
+replace p1.06 ['don'] | slip: ['Dn']
+replace p1.07 ['don'] | slip: ['Dn']
+replace p1.08 ['controlados'] | slip: ['Contratados']
+insert p1.10 [] | slip: ['se']
+insert p1.11 [] | slip: ['a']
+insert p1.15 [] | slip: ['y']
+insert p1.18 [] | slip: ['de']
+replace p1.18 ['defenensas'] | slip: ['Defenzas', 'en']
+insert p1.20 [] | slip: ['y']
+replace p1.22 ['juchitan'] | slip: ['en', '[?]']
+insert p1.24 [] | slip: ['en']
+replace p2.01 ['westrop'] | slip: ['Westroup']
+delete p2.03 ['diviciones'] | slip: []
+replace p2.03 ['carsnas'] | slip: ['Carsnat', 'y']
+insert p2.08 [] | slip: ['en', 'la']
+replace p2.08 ['zacamistle'] | slip: ['Zacamixtle']
+replace p2.13 ['perez'] | slip: ['Hernández']
+insert p2.19 [] | slip: ['la']
+replace p2.22 ['wesdrop'] | slip: ['Westroup']
+## DCXXI.9.858.1 117 words; slip words 123
+replace p1.02 ['martinez'] | slip: ['Mtz']
+replace p1.04 ['gral'] | slip: ['General']
+replace p1.05 ['cuatro'] | slip: ['4']
+replace p1.05 ['cinco'] | slip: ['5', 'se']
+insert p1.10 [] | slip: ['Mejor']
+insert p1.11 [] | slip: ['de', 'la', 'misma']
+replace p1.17 ['compajias'] | slip: ['Cias']
+replace p2.01 ['vollarreal'] | slip: ['Villareal']
+insert p3.02 [] | slip: ['y']
+replace p3.05 ['monterrey'] | slip: ['Monterey']
+replace p3.08 ['al'] | slip: ['el']
+194 clean
+DCXXI.9.858.1	p3.09	goteras	| slip:	goteras
+DCXXI.8.791.1	p1.24	cruz	| slip:	Cruz
+DCXXI.9.858.1	p2.03	rubio	| slip:	Rubio
+DCXXI.9.858.1	p2.01	gral	| slip:	Gral.
+DCXXI.9.858.1	p3.06	sentenciado	| slip:	sentenciado
+DCXXI.8.791.1	p2.06	mando	| slip:	Mando
+DCXXI.9.858.1	p3.04	flores	| slip:	Flores
+DCXXI.8.791.1	p1.19	puebla	| slip:	Puebla
+DCXXI.9.858.1	p3.08	que	| slip:	que
+DCXXI.9.858.1	p1.12	salida	| slip:	salida
+DCXXI.9.858.1	p1.20	de	| slip:	de
+DCXXI.9.858.1	p1.20	los	| slip:	los
+DCXXI.8.791.1	p1.11	facilitar	| slip:	facilitár
+DCXXI.8.791.1	p2.04	del	| slip:	del
+DCXXI.8.791.1	p2.22	federico	| slip:	Federico
+DCXXI.9.858.1	p2.01	del	| slip:	del
+DCXXI.9.858.1	p2.07	en	| slip:	en
+DCXXI.9.858.1	p1.03	de	| slip:	de
+DCXXI.9.858.1	p3.10	ciudad	| slip:	Ciudad
+DCXXI.9.858.1	p3.02	san	| slip:	San
+## counts: key alone | key, or word on the slip
+DCXXI.8.791.1: 86 of 98 (0.878) | 93 of 98 (0.949), holes: 5; 95% needs 94
+DCXXI.9.858.1: 108 of 117 (0.923) | 116 of 117 (0.991), holes: 1; 95% needs 112

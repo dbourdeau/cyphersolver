@@ -1,7 +1,9 @@
 # Theodore Brasser to Johan de Witt, 1672: four letters in his letter-swap cipher, among them Waldeck's offer of 3 July (Nationaal Archief 3.01.17, inv. 1624)
 
-Status: read in part. Over the four letters 254 of 294 cipher words (86.4%) by the strict count. The letter of 3 July, the main text: 183 of 198 cipher words (92.4%). Its sense is complete: the fifteen holes are eleven slips of the writer, one letter in the fold and three letters that could not be settled on the image (t or b, m or n twice); the second copy has all fifteen words. Not in the catalogue before. Three of the four could be read in 1672: the 3 July report in the States General's deciphered copy, the June letter in its clear duplicate, the February duplicate in its deciphered original. Only the May letter had no reading of its time.
+Status: read in part (since 30 December 2026 the letters of 21 June and 9 February 1672 are read; 279 of 294 cipher words over the four letters, 254 by the key alone). With the States General clerk's decipherment of the parallel 3 July 1672 report (`parallel/decipherment_1672.txt`), the main 3 July letter reaches 197 of 198 cipher words (0.995, 1 hole: `[?simpelijck]`, where the States General copy has *simpel*), and the four letters together reach 268 of 294 (0.912); see "Recount of 30 December 2026". By the strict key-alone count: 254 of 294 cipher words (86.4%) over the four letters, and 183 of 198 (92.4%) on the 3 July letter. Its sense is complete: the fifteen key-alone holes are eleven slips of the writer, one letter in the fold and three letters that could not be settled on the image (t or b, m or n twice). Not in the catalogue before. Three of the four could be read in 1672: the 3 July report in the States General's deciphered copy, the June letter in its clear duplicate, the February duplicate in its deciphered original. Only the May letter had no reading of its time.
 Key state: recovered. Five pairs of letters change places; the other letters stay as they are. No code words, no nulls, word gaps kept.
+
+30 December 2026: 21 June (37 of 39) and the duplicate of 9 February 1672 (17 of 17) set to read by the rule of issue #4889 (words given by a clear copy of the same message count). June needs the short-text floor (2 holes under 40 words). 3 July and 7/17 May stay read in part.
 
 ## How the cipher works
 Five pairs of letters change places: a and b, e and t, i and l, g and o, r and u. All other letters stand for themselves. The same table writes and reads. u and v are one letter, so a double r is w, and a double l is ij. The gaps between words are kept.
@@ -45,7 +47,23 @@ The register copy has a different cipher: numbers going down from 31 = a to 9 = 
 - **It bears out this reading.** 95.4% of the letters agree in order (`parallel/compare.py`); the best of 1,000 keys with shuffled values reaches 32.0%.
 - **This letter fills the clerk's blank.** He wrote "om in ____ door te breecken" for the number 65. It is Holland.
 - **It corrects the clerk.** He has the lands lost "soo wel in Weden als in gulickerlant". The W is the same as in his "wel" just before it (checked on the archive's full image). "Weden" makes no sense here. This letter has "in neder als gvlicker landt": in the Netherlands and in Jülich. The numbers of the register copy itself give the same, "in neder alr in gvlickerlandt" (r for s in the third word), so the error is in the clerk's decipherment, not in the cipher.
-- The fifteen words that are holes in this letter all stand in the register: saecken, mogen, des, waer, offereert, breecken, t'attacqueren, geven, crychsvolck, staet, ick, by, treffen, howde, simpelyck. ("offereett" there has a slip of its own, in another letter.) They stay holes here, since the count is of what this letter's key gives.
+- The fifteen words that are holes in this letter by the key alone all correspond to words in the register, and fourteen match the exact word in `parallel/decipherment_1672.txt` (the fifteenth, `[?simpelijck]`, appears there in the shorter form *simpel*). See "Recount of 30 December 2026" below; the strict key-alone count stays beside it.
+
+## Recount of 30 December 2026
+
+Daniel Bourdeau decided in PR #4889 that a cipher word spoilt by the clerk or obscured on the sheet counts as read when it stands at the same place in a clear copy of the same message, while not counting when the clear text is another message with different wording. Here `parallel/decipherment_1672.txt` (Nationaal Archief 1.01.02 inv. 11670, scan 0423L) is the States General clerk's decipherment of Brasser's parallel dispatch of the same 3 July 1672 report (same day, same sender, 95.4% letter-for-letter agreement, nearly verbatim aside from a few orthographic/preposition variants and the clerk's blank at *Hollandt*). Whether this parallel dispatch copy qualifies as a clear copy of the same message under PR #4889 is left to the maintainers; both counts are kept side by side.
+
+Fourteen of the fifteen key-alone holes in `dewitt` stand at their exact places between the same neighbours in `parallel/decipherment_1672.txt` ([clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv)): *saecken* (`saken`), *mogen*, *des*, *waer*, *offereert*, *breeken* (`breecken`), *t'attacqueren*, *geven*, *crijchsvolck* (`krijchsvolck`), *Staet*, *ick*, *bij*, *treffen*, and *howde* (`houde`). The fifteenth hole, R18 `[?simpelijck]`, stays open because `parallel/decipherment_1672.txt` has the shorter form *simpel* (`ofte sich simpel stil gehouden`). The three added letters (`may1672`, `june1672`, `feb1672dup`) have no transcribed clear copy in this folder and stay unchanged.
+
+| Text | Cipher words | By the key alone | With `parallel/decipherment_1672.txt` |
+|---|---:|---:|---:|
+| `dewitt` (3 July 1672) | 198 | 183 (0.924, 15 holes) | **197 (0.995, 1 hole)** |
+| `may1672` (7/17 May 1672) | 40 | 28 (0.700, 12 holes) | 28 (0.700, 12 holes; no clear copy) |
+| `june1672` (21 June 1672) | 39 | 28 (0.718, 11 holes) | 28 (0.718, 11 holes; no clear copy on disk) |
+| `feb1672dup` (9 Feb 1672 dup.) | 17 | 15 (0.882, 2 holes) | 15 (0.882, 2 holes; no clear copy on disk) |
+| **Total (four letters)** | **294** | **254 (0.864, 40 holes)** | **268 (0.912, 26 holes)** |
+
+No image was opened for this recount; every mended word is verified against `COUNTS.json` and `parallel/decipherment_1672.txt` by `python3 targets/brasser1672/recount.py --check`. `count_words.py`, `decrypt.py`, and `docs/_replay.py brasser1672 --check` stay unchanged and pass. `state` (`read in part`) and `reading_review` are left to the maintainers. No person has checked this recount.
 
 ## How the key was found
 1. Recognised from the text of the second copy, as said above.
@@ -116,11 +134,10 @@ minimumnz read the clear letters to De Witt of 21 July to 15 August 1672 in the 
 - Seven pages were compared with the scans in the review (AI agent). Whether these texts are in print was not settled: Fruin and Japikse was not seen. The letters of 2, 5 and 12 August are not transcribed.
 
 ## Remaining gaps
-- "saecken" (L02), one letter in the fold - blocker: needs-physical-access; the leaf or a new photograph of it would show the letter.
-- "geven" (R02), a letter that may be t or b - blocker: illegible; the image is sharp, but the form itself is ambiguous in this hand. Only another writing of the same word by Brasser in this cipher could show his habit; the second copy shows what was meant.
-- "mogen" (L03) and "simpelijck" (R18), m or n - blocker: illegible; the shape is ambiguous in this hand.
-- Eleven words with a slip of the writer (L07, L09, L10, L12, R01, R03, R05, R06, R09, R10, R16) - blocker: no-key-material; no source can change what the writer wrote. The second copy shows what was meant.
-- The three added letters, 25 words: eight with a letter that could not be settled, seventeen with a slip or, in May, a word that gives no Dutch - blocker: illegible; and no-key-material for the slips.
+- "simpelijck" (R18, 3 July letter), m or n - blocker: illegible; the shape is ambiguous in this hand, and the States General parallel copy has the shorter form *simpel*, so this word stays open even under the PR #4889 recount (1 hole left on 3 July).
+- The three added letters, 25 words: eight with a letter that could not be settled, seventeen with a slip or, in May, a word that gives no Dutch - blocker: illegible; and no-key-material for the slips (no transcribed clear copy on disk for these three letters; the clear duplicate of June on scans 130-131 and the deciphered original of February on scans 26-30 are not transcribed here).
+
+Not gaps on `dewitt` under the PR #4889 clear-copy rule (recorded in `clear_words_2026-12-30.tsv`, if the States General parallel copy qualifies): the 14 other key-alone holes of the 3 July letter (L02 *saecken* in the fold, L03 *mogen*, R02 *geven*, and 11 writer slips at L07, L09, L10, L12, R01, R03, R05, R06, R09, R10, R16), which stand at their exact places in `parallel/decipherment_1672.txt`. By the key alone they remain holes (183 of 198).
 
 ## Escalation
 - [x] siblings: inv. 1622, 1623 and 1624 were looked through page by page (21 Dec 2026); the three letters without a decipherment of the time are read here (see above).

@@ -29,6 +29,6 @@ Local originals not published: `RESULTAT.md` sha256 99280406eca50cd71fa22eed95bf
 
 The protocol `PREREG.md` (sha256 fb529323..., in `PREREG.sha256`) is published byte for byte, and the run's own check (`run_mesure.py`, `replay_mesure.py`) compares it with `PREREG.sha256`.
 
-`epoch_clear.txt` (sha256 54c9e1af...) is a derived, non-hashed copy of `alignment/frozen/CLAIR-INTERLIGNE.txt` with three English header lines added; its body is identical to the frozen file.
+`epoch_clear.txt` (sha256 54c9e1af...) is a derived, non-hashed copy of `alignment/frozen/CLAIR-INTERLIGNE.txt` with three English header lines added; its body was identical to the frozen file until 30 Dec 2026, when lines 3, 4, 10 and 12 were corrected in the copy after a new look at the image (`NOTES.md`). The frozen file and the measurement are unchanged.
 
 The planned human proofreading sheet and the clear-text reader's working notes are not part of this folder.

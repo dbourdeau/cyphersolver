@@ -1,6 +1,6 @@
 # Vienna, September 1731 (BayHStA, Gesandtschaft Wien 196/1): the small Bavarian code of 1719-1726 still in use; five drafts, a postscript and a leaf read in part with the published key
 
-Status: in progress; read in part. No page yet. 1,066 numbers on 23 images, none with words written above them. The key already published in this repository for 1719-1726 fits: score -2.473 on 778 pairs of neighbouring numbers, against -3.464 for the best of 200 shuffled keys. 489 cipher words: 382 sure (0.781), 85 probable, 4 supplied, 18 open. This is a reading with a known key, not a broken cipher.
+Status: in progress; read in part. No page yet. 1,066 numbers on 23 images, none with words written above them. The key already published in this repository for 1719-1726 fits: score -2.473 on 778 pairs of neighbouring numbers, against -3.464 for the best of 200 shuffled keys. 489 cipher words: 384 sure (0.785), 83 probable, 4 supplied, 18 open. This is a reading with a known key, not a broken cipher.
 
 Contributed by Brice Dudout, with a Claude agent. No person has checked the copy against the images.
 
@@ -75,6 +75,8 @@ Required: at least 40 pairs, and the key above all 400 shuffled keys. The other 
 
 **Values carried over on 28 December 2026.** 72 is *ss* (`moermann1725b`, PR #4510): *Massa*, 161 left. 386 *Buol* (the same) and 558 *frau* (`moermann1726d`, PR #4433) are no longer weak; they do not stand here. No count changes.
 
+**Counted again on 29 December 2026: 384 of 489 cipher words sure (0.785), before 382 (0.781).** 102 is *z*, 825 *niemahl* and 857 *obrist Camerer*; none is weak now. One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). *condolenz* and one *allianz* of 19 September leave the braces; the second *allianz*, on 157 right, is written with 83 and stays. The first counts in `verification/` are unchanged.
+
 ## Readings
 
 | Piece | Cipher words | Sure | Probable | Supplied | Open | Share sure |
@@ -83,10 +85,10 @@ Required: at least 40 pairs, and the key above all 400 shuffled keys. The other 
 | 12 September | 58 | 53 | 4 | 0 | 1 | 0.913 |
 | postscript | 37 | 25 | 6 | 0 | 6 | 0.675 |
 | 15 September | 49 | 43 | 6 | 0 | 0 | 0.877 |
-| 19 September | 158 | 112 | 39 | 1 | 6 | 0.708 |
+| 19 September | 158 | 114 | 37 | 1 | 6 | 0.721 |
 | 22 September | 153 | 126 | 25 | 1 | 1 | 0.823 |
 | leaf | 19 | 12 | 4 | 2 | 1 | 0.631 |
-| together | 489 | 382 | 85 | 4 | 18 | 0.781 |
+| together | 489 | 384 | 83 | 4 | 18 | 0.785 |
 
 Every probable, supplied or open word counts as a hole. "Sure" means that every number of the word has a grade A or B value in a published folder and that the word is understood in its place. It does not mean that a person has checked it. 14 numbers that only add an ending to a clear word are not counted. A few sure words lack a letter as written (*votheil*, *garatie*); the reading gives the usual form. `verification/tools/build.py` checks that the readings use every number of the copy, in order (run it with `verification/key-frozen.tsv`; `key.tsv` has other columns).
 
@@ -108,7 +110,7 @@ Every probable, supplied or open word counts as a hole. "Sure" means that every 
 - values given from the context, and weak published values - blocker: workable; a page of 1731 with words above the numbers would confirm them. Brice Dudout reports one, Wien 195 image 040 (comment on #4416, 27 Dec 2026); it is not yet copied here.
 - a second, blind copy - blocker: workable.
 - the rest of Wien 196/1 - blocker: workable; outside images 128-170 only one image in four was looked at.
-- Wien 194, 195, 196/2 and 197 (March to December 1731) - blocker: workable; cipher without words above it was seen in all four, in this code and in the larger French one of `moermann1735`. **Since 28 December 2026** the drafts of Wien 196/2 and 197 in this code are decoded, not read: 728 of 866 cipher words sure, see [NOTES-late-1731.md](NOTES-late-1731.md).
+- Wien 194, 195, 196/2 and 197 (March to December 1731) - blocker: workable; cipher without words above it was seen in all four, in this code and in the larger French one of `moermann1735`. **Since 28 December 2026** the drafts of Wien 196/2 and 197 in this code are decoded, not read: 730 of 866 cipher words sure, see [NOTES-late-1731.md](NOTES-late-1731.md).
 - letters as received in Munich - blocker: needs-physical-access; may carry a decipherment.
 
 ## Escalation

@@ -1,6 +1,8 @@
 # Coenraad van Beuningen to Johan de Witt, 2 December 1653 (Nationaal Archief 3.01.17, inv. 2011)
 
-Status: read in part (contributed by Chen-Yu Chu, issue #1206, recorded 5 Dec 2026; write-up page owed)
+Status: read in part (contributed by Chen-Yu Chu, issue #1206, recorded 5 Dec 2026). 438 of 464 cipher words over thirty-nine letters (94.4%), 31 of them read
+
+30 December 2026: the letters of 22 February 1653 (25 of 27) and 20 March 1654 (12 of 13) set to read by the short-text floor: at most 2 holes in a text under 40 cipher words.
 
 Three lines of number cipher in a letter of Coenraad van Beuningen, Dutch envoy in Sweden, to Johan de Witt, Uppsala,
 2 December 1653, with two short comparison passages from letters of 18 October and 16 December 1653. The reading, the
@@ -209,7 +211,7 @@ By Brice Dudout, with Claude agents. Three passages in number cipher without a g
 
 | Letter | Shelfmark | Numbers | Words sure | State we propose |
 |---|---|---:|---:|---|
-| Stockholm, 22 February 1653, "Mijn Heer" | 3.01.17 inv. 2007, view 23 right | 142 | 24 of 27 (88.9%) | read in part |
+| Stockholm, 22 February 1653, "Mijn Heer" | 3.01.17 inv. 2007, view 23 right | 142 | 25 of 27 (92.6%; 24 before 30 December 2026) | read |
 | Uppsala, 9 January 1654, States of Holland | 3.01.17 inv. 2008, view 13 left | 21 | 5 of 5 | read |
 | undated, received 11 February 1654, States of Holland | 3.01.17 inv. 2008, view 28 right | 22 | 4 of 4 | read |
 
@@ -228,6 +230,21 @@ By Brice Dudout, with Claude agents. Three passages in number cipher without a g
   reading of these passages in this repository, its pull requests or its issues (by name, shelfmark and date).
 - **The folder's count.** With the 36 words, 404 of 428 becomes 437 of 464 (94.2%), counted as in the sections above (sure words only); 95% needs 441. `key.tsv`, the state
   and the grade of each letter are for the maintainers.
+
+### 30 December 2026: *zeeofficiren* counted in the letter of 22 February 1653
+
+We had left *zeeofficiren* (65,15,18,39,20,21,27,11,27,48,17,38) out of the count because 65 = z has no gloss. The folder already counts the same two values elsewhere:
+65 in *oost zee* (`40,50,52; 65,15,16`, Van Beuningen from Stockholm, 26 October 1652) and 66 in *zont* (`66,39,37,52`, 4 January 1653), both in
+`keyser_1652_1653/`. We count it here in the same way.
+
+| count of the letter of 22 February 1653 | words |
+|---|---|
+| only values with a gloss of the time | 24 of 27 (88.9%) |
+| with 65 = z, as in the rest of the folder | **25 of 27** (92.6%) |
+
+- Two holes stay: *haee* (a clear 18 where *haer* needs 48) and *ken* (for *kent*). The sense gives them, not the numbers.
+- The value 65 = z rests on the order of the alphabet after 64 = y and on these two words in the same correspondence. No gloss of it is known, and no clear copy of this letter.
+- The folder's count goes from 437 to 438 of 464 (94.4%). `decode.py` in `states_holland_1653_1654/` still prints the strict count.
 
 ## Prior art
 

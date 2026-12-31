@@ -24,7 +24,7 @@
 | p5.03 | financial |
 | p5.04 | Ocón |
 | p5.05 | the finances |
-| p5.06 | [Ocón] |
+| p5.06 | Ocón |
 | p5.07 | the finances |
 | p6.01 | Garza |
 | p6.02 | (Al)dape (asked) me |

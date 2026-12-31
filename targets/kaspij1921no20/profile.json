@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "kaspij1921no20",
+ "title": "Kaspij radio no. 20, Nizhny Novgorod to Baku, 22 January 1921 (CAW-WBH, catalogue 9564)",
+ "documents": [
+  {
+   "id": "9564",
+   "read": "not read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.665, part 1, PDF p. 115 (receipt no. 122)",
+   "date": "22 January 1921",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "Nizhny Novgorod (ASA) to Baku (BAK)",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "partial": false,
+    "source": "Polish translation no. 1369, 24 January 1921, CAW-WBH I.301.8.632 part 8, PDF p. 53"
+   },
+   "length": {
+    "tokens": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=115",
+    "image_quality": "fair",
+    "notes": "Two copies by the contributor's AI tool (issue #5311). The review did not see the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Russian letters as two-figure numbers from the Kaspij table (30 pairs known, а, р and с with two numbers each), sent in five-figure groups that run on.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "targets/kaspij1920 with the five pairs of targets/kaspij1920no1850"
+ },
+ "conditions": {
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30",
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Polish Cipher Bureau translation no. 1369 of 24 January 1921 (I.301.8.632/8 p. 53); also a reading by George Lasry, ww1ciphers.com/m/15687, December 2026.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "None: the contributor states that no person has checked the figures.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "The contributor's tool copied the 55 groups twice; the copies agree without doubt on 52.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "Kaspij table applied; the review ran it again from the issue text and got the same letters.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "The contributor's control: 2,000 shuffled tables scored against a Russian word list, z = 4.3, none as good. The review did not run it again.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "method": "read with known key",
+  "method_basis": "Kaspij table of targets/kaspij1920 with the five pairs added in targets/kaspij1920no1850; nothing changed.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "first_break": false,
+  "fraction_read": 0.4,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md against decryption.txt (docs/_replay.py): 8 of 20 cipher words exact.",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "Transcription, reading with the Kaspij table and translation (issue #5311, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5311"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "date": "2026-12",
+    "note": "Kaspij table (targets/kaspij1920)."
+   },
+   {
+    "who": "agp1p7",
+    "role": "key or decipherment used",
+    "date": "2026-12",
+    "note": "Five pairs added to the table (targets/kaspij1920no1850)."
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "prior solution",
+    "date": "1921",
+    "note": "Translation no. 1369 of 24 January 1921 (I.301.8.632/8 p. 53)."
+   },
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12",
+    "note": "Reading on the WWI Cipher Repository, m/15687, as reported in issue #5311."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-12",
+    "note": "Catalogued the sheet and found the 1921 translation."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "9564",
+    "label": "catalogue 9564",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "decoded, not read",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 20,
+    "holes": 12,
+    "read_share": 0.4,
+    "summary": "The Nizhny Novgorod radio station answers to the naval staff only for operations; the December and early January report will be very late.",
+    "note": "Counted on reading.md; the clear words are left out.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5311 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Two clear sentences, but 12 of 20 cipher words carry a corrected letter or are lost. The 1921 Polish translation has the same sense."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Eleven words with corrected letters and one lost word",
+    "blocker": "workable",
+    "detail": "Reception slips and pairs missing from the table."
+   }
+  ]
+ }
+}

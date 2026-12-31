@@ -8,9 +8,9 @@ ROOT = Path(__file__).resolve().parent
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {
-    'key': 'supplement_2026-12-27/key.tsv',
+    'key': 'supplement_2026-12-30/key.tsv',
     'transcription': 'supplement_2026-12-24/cipher.txt',
-    'reading': 'supplement_2026-12-27/reading_fr_diplomatic.md',
+    'reading': 'supplement_2026-12-30/reading_fr_diplomatic.md',
 }
 # Period-witnessed unequal-length polyphones (264 fro/ci; 676 francois/france).
 COMBINATIONS = {
@@ -77,7 +77,7 @@ def mechanical(legacy=False):
                 group = re.split(r'[_{]', raw, maxsplit=1)[0]
                 val = SHORTENED.get(raw, key.get(group) if legacy else key.get(raw, key.get(group)))
                 paragraph.append((raw, val))
-                if not legacy and 'supplement_2026-12-2' in str(SOURCES['key']):
+                if not legacy and 'supplement_2026-12-' in str(SOURCES['key']):
                     for seq, (idx, alt) in COMBINATIONS.items():
                         if len(paragraph) >= len(seq) and tuple(re.split(r'[_{]', g, maxsplit=1)[0] for g, _ in paragraph[-len(seq):]) == seq:
                             paragraph[idx - len(seq)] = (paragraph[idx - len(seq)][0], alt)

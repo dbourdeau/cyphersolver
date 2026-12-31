@@ -20,8 +20,8 @@ WORDS = {'P01': [13, 1, 1], 'P02': [1, 3, 1], 'P03': [1], 'P04': [4], 'P05': [1]
 READING = {
     'P01': 'Versammeelung von Holland', 'P02': 'dass diese #', 'P03': 'Equipage', 'P04': 'dieser', 'P05': 'Staat',
     'P06': 'in des # und dero Reiche', 'P07': 'Ich', 'P08': 'mitt den', 'P09': 'Ambassadeur von Franckreich',
-    'P10': 'Destradeu', 'P11': '# seiner', 'P12': '# des Koenigvonfranckreichs', 'P13': 'dass der #',
-    'P14': 'von den Koenigvonfranckreich', 'P15': 'assistirt', 'P16': '# den Koenigvonfranckreich EKM',
+    'P10': 'Destradeu', 'P11': 'bey seiner', 'P12': '# des Koenigvonfranckreichs', 'P13': 'dass der KoenigvonDaenemark',
+    'P14': 'von den Koenigvonfranckreich', 'P15': 'assistirt', 'P16': 'bey den Koenigvonfranckreich EKM',
 }
 
 
