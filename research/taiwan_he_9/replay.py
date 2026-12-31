@@ -2,7 +2,8 @@
 
     python replay.py
 
-Five of the 33 frozen rules are written below. The other 28, the number-to-character tables and the split of item 022
+Items 022 and 032 are counted twice: as first copied (copy 1), then with the last row of page 4, which was hidden in the
+first images and copied later (copy 1b). Five of the 33 frozen rules are written below. The other 28, the number-to-character tables and the split of item 022
 into halves are not recounted. The shuffles use their own seed, so the best one can differ a little from the figure of
 the measure.
 """
@@ -56,16 +57,26 @@ for name in ("cn.csv", "tw.csv"):
 check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P), True)
 
 places = lambda X, f=ZHAN: (sum(r["k"] for r in X if agrees(r, f)), sum(r["k"] for r in X))
+def after(item):
+    """Copy 1 with the added row. The row stands before page 5, so its case replaces the later case of the same character."""
+    extra = [r for r in P if (r["item"], r["copy"]) == (item, "1b")]
+    moved = {r["character"] for r in extra if r["case"] == "1"}
+    old = [dict(r, case="0") if r["character"] in moved else r for r in P if (r["item"], r["copy"]) == (item, "1")]
+    return old + extra
+
+
 WANT = {  # cases: public code, 東密, 師密, 戰密, 希密; then all places and whole groups under 戰密; misses by digits in conflict
     ("032", "1"): (123, (0, 0, 0, 110, 0), (201, 224), (186, 207), {1: 18, 2: 2, 3: 2, 4: 1}),
     ("023", "1"): (42, (0, 0, 1, 36, 0), (51, 60), (25, 30), {1: 5, 2: 2, 3: 2}),
     ("023", "2"): (49, (0, 0, 0, 40, 0), (59, 70), (32, 40), {1: 8, 3: 2, 4: 1}),
     ("022", "1"): (136, (1, 0, 0, 103, 0), (162, 209), (72, 98), {1: 26, 2: 7, 3: 7, 4: 7}),
+    ("032", "1 with 1b"): (124, (0, 0, 0, 111, 0), (208, 232), (193, 215), {1: 19, 2: 2, 3: 2, 4: 1}),
+    ("022", "1 with 1b"): (139, (1, 0, 0, 105, 0), (164, 213), (74, 102), {1: 28, 2: 7, 3: 7, 4: 7}),
     ("037", "1"): (36, (0, 0, 0, 34, 0), (52, 56), (19, 20), {1: 3, 2: 1}),
 }
 for (item, copy), (size, counts, every, whole, off) in WANT.items():
     name = f"{item}, copy {copy}"
-    X = [r for r in P if (r["item"], r["copy"]) == (item, copy)]
+    X = after(item) if copy == "1 with 1b" else [r for r in P if (r["item"], r["copy"]) == (item, copy)]
     body = [r for r in X if r["part"] == "body" and r["d"] >= 3]
     cases = [r for r in X if r["case"] == "1"]
     check(f"{name}, characters, one case each", (len(cases), len({r["character"] for r in cases})), (size, size))
@@ -87,6 +98,8 @@ one, two = ({r["character"]: r for r in P if (r["item"], r["copy"], r["case"]) =
 both = one.keys() & two.keys()
 check("023, characters counted in both copies: copy 1, copy 2, number", (sum(agrees(one[c], ZHAN) for c in both), sum(agrees(two[c], ZHAN) for c in both), len(both)), (35, 35, 41))
 check("023, counted only in copy 1, only in copy 2", tuple((sum(agrees(a[c], ZHAN) for c in a.keys() - both), len(a.keys() - both)) for a in (one, two)), ((1, 1), (5, 8)))
+for item, want in (("032", (7, 8)), ("022", (2, 4))):
+    check(f"{item}, added row alone, places", places([r for r in P if (r["item"], r["copy"]) == (item, "1b")]), want)
 first = [r for r in P if r["copy"] == "1"]
 for part, want in (("address", (23, 24)), ("signature", (5, 6))):
     check(f"public code, {part}, first copies, three digits or more", places([r for r in first if r["part"] == part and r["d"] >= 3], RULES["public code"]), want)
