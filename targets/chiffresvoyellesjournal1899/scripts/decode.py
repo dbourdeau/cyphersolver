@@ -8,5 +8,4 @@ toks = re.findall(r'[A-Za-z0-9]+', body)
 print('tokens:', len(toks))
 for t in toks:
     lit = ''.join(KEY.get(c, c) for c in t.lower())
-    alt = ''.join(KEY.get(c, c) if c != '3' else '(i|s)' for c in t.lower())
-    print(f'{t:14} {lit:14} {alt}')
+    print(f'{t:14} {lit}')

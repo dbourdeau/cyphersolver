@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "target": "journal1899r",
+ "target": "chiffresvoyellesjournal1899",
  "title": "Le Journal, notice headed \"R.\", 6 May 1899",
  "documents": [
   {
    "id": "journal-1899-05-06-r",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Le Journal (Paris), 6 May 1899, p. 4, Petite correspondance (BnF ark:/12148/bpt6k7619179n, view f6)",
    "date": "6 May 1899",
    "year": 1899,
@@ -26,7 +26,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/bpt6k7619179n/f6/pct:63,62.6,18,2.7/max/0/default.jpg",
-    "notes": "No person has checked it. The dataset OCR reads dl3 and lp925 where the scan has d13 and 1p925."
+    "notes": "Compared again with the full-size scan on 31 December 2026 by the AI agent, which knew the text: every sign as printed. No person has checked it independently. The dataset OCR reads dl3 and lp925 where the scan has d13 and 1p925."
    }
   }
  ],
@@ -34,7 +34,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Nine letters written as figures (1 a, 2 e, 3 i and s, 4 o, 5 u, 6 l, 7 m, 8 n, 9 r); all other letters plain.",
+  "summary": "Nine letters written as figures (1 a, 2 e, 3 i, 4 o, 5 u, 6 l, 7 m, 8 n, 9 r); all other letters, s among them, plain.",
   "symbol_kind": "digits and letters",
   "distinct_symbols": 9,
   "diacritics": {
@@ -50,7 +50,7 @@
    "present": false
   },
   "word_division": "kept",
-  "notes": "Groups separated by dashes. Same key as targets/chiffresvoyellesgilblas1894 (issue #4972), where s is always plain; here s is plain twice and printed as 3 five times. Three other figures are slips of the press (5 and 8 for 3, 9 for 8).",
+  "notes": "Groups separated by dashes. Same key as targets/chiffresvoyellesgilblas1894 (issue #4972). Here s is plain twice, and in 8 places a figure stands where the word needs s (3 six times, 5 once, 8 once). They are taken as an s misprinted as a figure, not as a second value of 3, and the words count as holes; see NOTES.md, The letter s.",
   "key_order": "alphabetical"
  },
  "conditions": {
@@ -118,9 +118,9 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.8,
+  "fraction_read": 0.55,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt: 16 of 20 groups firm; 2 with a slip of the press and 2 proposed (j'ai mis) are not counted",
+  "fraction_read_source": "reading.txt: 11 of 20 groups straight from the key; 7 corrected words (s printed as a figure) and 2 proposed (j'ai mis) are holes. With 3 allowed to stand for s it would be 16 of 20.",
   "fraction_read_unit": "words",
   "verification": [
    "key confirms"
@@ -137,7 +137,12 @@
    {
     "item": "groups d13 and 731",
     "blocker": "too-short",
-    "detail": "Read j'ai mis, assuming two slips of the press. A second notice in the same system would settle it."
+    "detail": "Proposed as j'ai mis, assuming two slips of the press. A second notice in the same system would settle it."
+   },
+   {
+    "item": "the 7 words with an s printed as a figure",
+    "blocker": "too-short",
+    "detail": "A second notice by the same writer would show whether 3 stood for s in the key."
    }
   ],
   "texts": [
@@ -147,13 +152,17 @@
     "decryption": "decode.txt",
     "reading": "reading.txt",
     "translation": "translation_en.txt",
-    "state": "read",
+    "state": "read in part",
     "language": "fr",
-    "summary": "A married man reports a recovery, says a system is safe and that he has put in a few words about the addressee and his wife; arrangements to follow."
+    "summary": "A married man reports a recovery, says a system is safe and that he has put in a few words about the addressee and his wife; arrangements to follow.",
+    "cipher_words": 20,
+    "holes": 9,
+    "read_share": 0.55
    }
   ],
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
-  "class": "read"
+  "class": "read in part",
+  "key": "recovered"
  }
 }
