@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "137-0061-170",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 137 (NAID 19085416), frame 0061, MS p. 116, Telegram #170",
    "date": "11 Mar 1865",
    "year": 1865,
@@ -20,10 +20,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "separate collection"
+     "none"
     ],
-    "source": "Heritage Auctions (ha.com), 30 Nov 2022 Texana / Civil War auction, Lot #60029 (Walker to E. Kirby Smith, Houston, 11 Mar 1865): catalogue transcript (checked via web search; auction photograph not opened) prints the clear text verbatim including Hemphill, Jasper, and Neches: 'Cypher dispatches received. On account of the swolen [sic] condition of the streams I recommend that you send Forney's Division via Milam, Hemphill and Jasper to Town Bluff, to which point the Angelina and Neches are navigable for steamers.' Not found in Official Records Ser. I Vol. 48 Pt. 1.",
-    "partial": true
+    "source": "Not found in Official Records Ser. I Vol. 48 Pt. 1 (warofrebellion481unit). An unchecked web-search lead points to Heritage Auctions Auction 6264 Lot #60029 (30 Nov 2022, https://historical.ha.com/itm/autographs/military-figures/-civil-war-confederate-general-john-g-walker-autograph-letter-signed/a/6264-60029.s), but direct HTTP retrieval returned HTTP 403 behind an anti-bot gate, so the page was not opened and is not used in the count (see NOTES.md)."
    },
    "length": {
     "tokens": 119,
@@ -171,9 +170,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "A contemporary clear/recipient copy of Telegram #170 (11 Mar 1865, omitting the closing sentence on Houston) was offered by Heritage Auctions (ha.com). No print of any of the four telegrams was found in Official Records Ser. I Vol. 48 Pt. 1 (warofrebellion481unit), and no prior reading of #174, #175, or #177 or publication of the keyword WEMETBYCHANCE was found.",
-   "found": "after reading",
+   "exists": "no",
+   "where": "No print of any of the four telegrams was found in Official Records Ser. I Vol. 48 Pt. 1 (warofrebellion481unit), and no verified prior reading of #170, #174, #175, or #177 or publication of the keyword WEMETBYCHANCE was found. An unchecked web-search lead for a contemporary clear copy of #170 (Heritage Auctions Auction 6264 Lot #60029, 30 Nov 2022; page returned HTTP 403 anti-bot gate and was not opened) is recorded in NOTES.md.",
+   "found": "not found",
    "used": false
   },
   "inputs": [
@@ -229,13 +228,13 @@
   {
    "date": "2026-12-29",
    "kind": "literature search",
-   "what": "Searched Official Records Ser. I Vol. 48 Pt. 1 (Archive.org warofrebellion481unit) full text: prints Kirby Smith's incoming 11 March 1865 telegram to Walker on pp. 1419-1420 ordering Forney's division from Natchitoches to Huntsville despite high water, and omits all four Walker cipher telegrams. Found a Heritage Auctions listing for a contemporary clear copy of #170; no prior reading found for #174, #175, #177 or the keyword WEMETBYCHANCE.",
+   "what": "Searched Official Records Ser. I Vol. 48 Pt. 1 (Archive.org warofrebellion481unit) full text: prints Kirby Smith's incoming 11 March 1865 telegram to Walker on pp. 1419-1420 ordering Forney's division from Natchitoches to Huntsville despite high water, and omits all four Walker cipher telegrams. Web search pointed to a Heritage Auctions listing (Auction 6264 Lot #60029, 30 Nov 2022) for a contemporary clear copy of #170, but the lot page returned HTTP 403 behind an anti-bot gate and could not be opened directly; it is kept in NOTES.md as an unchecked lead and excluded from the count. No prior reading was found for #174, #175, #177 or the keyword WEMETBYCHANCE.",
    "result": "worked"
   }
  ],
  "outcome": {
   "provenance": "contributed",
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "key_file": "key.tsv",
   "method": "key recovered from ciphertext-only",
@@ -255,15 +254,20 @@
    "verdict": "not applicable",
    "notes": "Polyalphabetic Vigenere cipher (WEMETBYCHANCE, period 13) has no single-value monoalphabetic key K for docs/_validate.py; matched controls in control.py (en-modern order 4, spaces=True) score -2.3844 nats/char, beating all 12 wrong offsets, six published Confederate keywords, and 2,000 random 13-letter keys (z = 22.71, 0/2000)."
   },
-  "fraction_read": 0.958,
+  "fraction_read": 0.896,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py, replay.json, and work/readers.tsv: 46 of 48 cipher words (0.958, 2 holes) read under the strict rule with the Heritage Auctions Lot #60029 clear copy of #170 confirming Hemphill, Jasper, and Neches (#170: 22/22, #174: 5/5, #175: 16/17 with short-text floor, #177: 3/4 with short-text floor); 43 of 48 cipher words (0.896, 5 holes: #170 19/22 read in part) from the NARA RG 109 copybook alone without the auction copy. At letter level: 260 of 266 cipher letters (0.977) exact mechanically after settling 7 blind-listed ink alternatives (253 of 266 = 0.951 from blind first-choice shapes alone).",
+  "fraction_read_source": "decode.py, replay.json, and work/readers.tsv: 43 of 48 cipher words (0.896, 5 holes) read exact from the NARA RG 109 copybook alone under the strict rule (#170: 19/22 = 0.864, 3 holes, read in part; #174: 5/5 = 1.0, read; #175: 16/17 = 0.941, 1 hole, read with short-text floor; #177: 3/4 = 0.750, 1 hole, read with short-text floor). At letter level: 260 of 266 cipher letters (0.977) exact mechanically after settling 7 blind-listed ink alternatives (253 of 266 = 0.951 from blind first-choice shapes alone).",
   "gaps": [
    {
-    "item": "Six single-letter clerk slips (#170 G07/G09/G15, #175 G01, #177 G02)",
+    "item": "Three single-letter clerk slips in #170 (G07 Hemphil[l], G09 Jaspe[r], G15 Nec[h]es)",
     "blocker": "needs-physical-access",
-    "detail": "Both readers confirm the written letters in NARA RG 109 Ch. II Vol. 137; receiving-office sheets in Shreveport / Trans-Mississippi headquarters papers would show whether the slips occurred at encipherment or copybook entry."
+    "detail": "Both visual readers confirm the written letters W, F, O in NARA RG 109 Ch. II Vol. 137 frame 0061; inspecting the receiving-office sheet in Shreveport / Trans-Mississippi headquarters papers or an opened scan of the unchecked Heritage Auctions Auction 6264 Lot #60029 lead (page behind HTTP 403 anti-bot gate) is needed to confirm the clear words directly."
+   },
+   {
+    "item": "Two clerk slips in #175 and #177 (#175 G01 transpor[t], #177 G02 [ei]ght)",
+    "blocker": "needs-physical-access",
+    "detail": "Both visual readers confirm the written letters H in #175 G01 and ER in #177 G02 on NARA RG 109 Ch. II Vol. 137 frame 0062; receiving-office sheets in Shreveport / Trans-Mississippi headquarters papers would show whether the slips occurred at encipherment or copybook entry."
    }
   ],
   "credits": [
@@ -272,13 +276,6 @@
     "role": "new cipher with solution",
     "note": "Andrew Beling, with AI agents: located frames 0061-0062 in NARA RG 109 NAID 19085416, transcribed twice (second blind), recovered the previously unrecorded 13-letter Confederate keyword WEMETBYCHANCE from ciphertext alone, and verified all four telegrams",
     "date": "2026-12-29"
-   },
-   {
-    "who": "contemporary",
-    "role": "prior solution",
-    "covers": "contemporary clear copy of telegram #170 (11 Mar 1865), Heritage Auctions Lot #60029 (30 Nov 2022)",
-    "note": "Heritage Auctions, 30 Nov 2022, Lot #60029: contemporary clear copy of #170 whose catalogue transcript shows Hemphill, Jasper, and Neches in clear (checked via web search, image not opened); does not cover #174, #175, #177, or the keyword WEMETBYCHANCE",
-    "source": "https://www.ha.com"
    }
   ],
   "texts": [
@@ -290,12 +287,12 @@
     "reading": "reading/137-0061-170.md",
     "translation": "translation/137-0061-170.md",
     "language": "en",
-    "state": "read",
-    "read_share": 1.0,
+    "state": "read in part",
+    "read_share": 0.864,
     "cipher_words": 22,
-    "holes": 0,
+    "holes": 3,
     "summary": "Walker recommends routing Forney's division via Milam, Hemphill, and Jasper to Town Bluff on the Neches River because streams are swollen, noting his corn depot at Jasper and steamer access to Beaumont, and warning the proposed route would take over six weeks to reach Houston.",
-    "note": "22 of 22 cipher words (100.0%, 0 holes) with the contemporary clear copy of #170 in Heritage Auctions Lot #60029 (30 Nov 2022; catalogue transcript checked via web search, image not opened), which shows Hemphill, Jasper, and Neches in clear (see NOTES.md). From the NARA RG 109 copybook alone without the auction copy: 19 of 22 (86.4%, 3 holes, read in part)."
+    "note": "19 of 22 cipher words exact (86.4%, 3 holes for single-letter clerk slips in Hemphil[l], Jaspe[r], and Nec[h]es) from the NARA RG 109 copybook alone, without counting the unchecked Heritage Auctions Lot #60029 lead (see NOTES.md); read in part."
    },
    {
     "doc": "137-0062-174",
