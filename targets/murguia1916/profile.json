@@ -76,10 +76,11 @@
   "models": [
    "OpenAI Codex (sign transcription, key fitting, readings and translations)",
    "Anthropic Claude (checks against the images, regrouping by key, hole counts)",
-   "Claude (write-up session, 15 Dec 2026: check of the doubtful words against the page images)"
+   "Claude (write-up session, 15 Dec 2026: check of the doubtful words against the page images)",
+   "Google Gemini in Antigravity (independent blind verification, 31 Dec 2026)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-15"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -125,6 +126,16 @@
    "date": "2026-12-15",
    "kind": "transcription",
    "what": "Checked the four unread words against the page images. Three signs had been copied wrongly (page 30 has 34, not 84; page 31 has 39, not 89, and 05 typed over another digit, not 06), and the fragment 'sa' is the plural s of the clear word 'llegada' followed by 'a'. All 44 cipher words now come straight out of the OHQT table.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "statistical test"
+   ],
+   "what": "Independent blind verification (kubafracek, with Google Gemini in Antigravity) from UNM FAPECFT item 506 PDF (SHA-256 8ef8e9c5...8d5f, fols. 30-31 at 300 DPI): blind transcript matched 240/241 tokens verbatim; token #59 (flagged 84?/34 on the diagonal watermark edge) resolved to 34 by OHQT (atropellos), and both 39 and overstruck 05 confirmed blindly. Noted unrecorded struck-out group in run 5 (fol. 30 L12), heavily overstruck 2-digit group before run 6 (fol. 30 L13), overstruck 4 in 94 (run 1), and cleartext typos. Verified OHQT 100/100 formula, 8/8 runs, frozen LF SHA-256 digests, docs/_replay.py --check (45/45 words, 241/241 units), and docs/_validate.py (pass: reading -1.942, random z=14.2, shuffled refit z=20.6); no change to transcription, key, or reading.",
    "result": "worked"
   }
  ],
@@ -175,7 +186,8 @@
   "verification": [
    "key confirms",
    "matched control",
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "key_evidence": "Fitted to the training signs of 5767 alone (155 signs) by an exhaustive search of all 456,976 row starts; OHQT led the next row starts by 91 nats, and the 86 reserved signs scored 0 of 199 shuffles. 00 is the 100th sign.",
   "provenance": "contributed",
@@ -185,6 +197,12 @@
     "role": "solution",
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-31",
+    "note": "independent blind verification of fols. 30-31 (UNM item 506, PDF pp. 30-31; 240/241 exact blind match, token #59 flagged 84?/34 and resolved to 34 by OHQT), key/decode replay, and docs/_validate.py rerun; no change to key or reading (with Gemini in Antigravity)"
    }
   ],
   "texts": [
