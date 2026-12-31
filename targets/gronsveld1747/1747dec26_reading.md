@@ -9,7 +9,7 @@ Wel Edelen Gestrenge Heer,
 
 ⟦Het geen ik bij mijne twee voorgaande aan U Wel Edele Gestrenge gemeld hebbe is niet meer tw[ij]ffelagtig, en U Wel Edele Gestrenge kan vast staat maken dat alle bedenkelike toestel tot het nemen van de bewuste parti gemaakt werd.⟧
 
-⟦De tijden der omstandigheden laten niet toe heden meerder te zeggen, als dat ik gezien, gehoort en gelezen hebbe, bij gevolge volkomen overtuigd zijn moet van het geen ik aan U Wel Edele Gestrenge melde; dog [alzo] het minste verdagt in deze coniuncturen nog groter onheilen zoude kunnen veroorzaken, bid[d]e en smeeke ik U Wel Edele Gestrenge de zaken zo te dirigeren dat men uit de dispositien van Staat niet moge kunnen besluiten van waar de na[r]igt gekomen is.⟧
+⟦De tijden der omstandigheden laten niet toe heden meerder te zeggen, als dat ik gezien, gehoort en gelezen hebbe, bij gevolge volkomen overtuigd zijn moet van het geen ik aan U Wel Edele Gestrenge melde; dog [alzo] het minste verdagt in deze coniuncturen nog groter onheilen zoude kunnen veroorzaken, bidde en smeeke ik U Wel Edele Gestrenge de zaken zo te dirigeren dat men uit de dispositien van Staat niet moge kunnen besluiten van waar de na[r]igt gekomen is.⟧
 
 ⟦[Het] toeleg is van dezen kant op Weenen los te gaan, terwijl Frans Leger Maestrigt wegneemt, van welke plaats het plan hier van daan aan den Koning van Vrankrijk gezonden is; U Wel Edele Gestrenge moet hier op bedagt zijn dat wij meester blijven van beide oevers van de Maze.⟧
 
@@ -17,4 +17,4 @@ Wel Edelen Gestrenge Heer,
 
 ⟦Keizerlijke Hof werd geadverteert als mede dat van St. Petersburg. En ik gaan in alles met de Ministers van gemelde twee hoven de concert.⟧
 
-⟦De Generaal van dewelke mijne voorige spreekt heeft mij geluisterd (met verzoek hier van de nodige waarschouwing in behoorlike secretesse te doen) dat de Graaf van Saxen de onderneming op Zeeland zekerlik zoude doen gelukken, ten ware wij daar tegen van onze kant [een] sterke tegenweer in het werk steld[en], en door middel van veele praamen en geleijen het dessein verijdelden.⟧
+⟦De Generaal van dewelke mijne voorige spreekt heeft mij geluisterd (met verzoek hier van de nodige waarschouwing in behoorlike secretesse te doen) dat de Graaf van Saxen de onderneming op Zeeland zekerlik zoude doen gelukken, ten ware wij daar tegen van onze kant [een] sterke tegenweer in het werk stelden, en door middel van veele praamen en geleijen het dessein verijdelden.⟧

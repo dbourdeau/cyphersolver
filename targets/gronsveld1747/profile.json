@@ -27,7 +27,7 @@
    },
    "length": {
     "tokens": 672,
-    "distinct": 216,
+    "distinct": 215,
     "unit": "code groups",
     "measured": true,
     "file": "1747oct28_transcription.txt"
@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans",
     "image_quality": "good",
-    "notes": "Sheet 1 (11R-12L) used in training split; Sheet 2 (14R-15L, bound one leaf later) was initially transcribed and decoded blind with the pre-audit frozen key_train.tsv before checking the clear copy, then re-copied blind at 3600 px and reconciled on zoomed crops (work/readers.tsv)."
+    "notes": "Sheet 1 (11R-12L) used in training split; Sheet 2 (14R-15L, bound one leaf later) was initially transcribed and decoded blind with the pre-audit frozen key_train.tsv before checking the clear copy, then re-copied blind at 3600 px (work/blind_second_copy_3600px.txt) and reconciled on zoomed crops (work/readers.tsv; 15L.03 65/67 marked doubtful)."
    }
   },
   {
@@ -63,7 +63,7 @@
    },
    "length": {
     "tokens": 548,
-    "distinct": 180,
+    "distinct": 179,
     "unit": "code groups",
     "measured": true,
     "file": "1747dec12_transcription.txt"
@@ -72,12 +72,12 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans",
     "image_quality": "good",
-    "notes": "Held-out split dispatch: initially transcribed and decoded blind with the pre-audit frozen key_train.tsv before opening the clear copy, then re-copied blind at 3600 px across 17R, 18L, and 20R and reconciled on zoomed crops (work/readers.tsv)."
+    "notes": "Held-out split dispatch: initially transcribed and decoded blind with the pre-audit frozen key_train.tsv before opening the clear copy, then re-copied blind at 3600 px across 17R, 18L, and 20R (work/blind_second_copy_3600px.txt) and reconciled on zoomed crops (work/readers.tsv; 18L.04 73 and 20R.02 17 confirmed)."
    }
   },
   {
    "id": "gronsveld-1747dec19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief, The Hague, 1.10.29 (Fagel papers), inv. 3940, scans 21 right and 22 left",
    "date": "19 Dec 1747",
    "year": 1747,
@@ -108,7 +108,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans",
     "image_quality": "good",
-    "notes": "Held-out split dispatch: initially transcribed and decoded blind with the pre-audit frozen key_train.tsv before opening the clear copy, then re-copied blind at 3600 px and reconciled on zoomed crops (work/readers.tsv), uncovering 13 verified ink corrections (including genuine clerk slips and ^400 / 749)."
+    "notes": "Held-out split dispatch: initially transcribed and decoded blind with the pre-audit frozen key_train.tsv before opening the clear copy, then re-copied blind at 3600 px (work/blind_second_copy_3600px.txt) and reconciled on zoomed crops (work/readers.tsv): 9 ink corrections retained (including 3 doubtful spots: 21R.08 45/46, 22L.12 ^374/^344, 22L.17 ^400/^410), and 4 earlier readings confirmed and restored (21R.01 ^178, 21R.02 ^249, 21R.04 54, 22L.17 743)."
    }
   },
   {
@@ -144,7 +144,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans",
     "image_quality": "good",
-    "notes": "Used in training split; 25R audited against review (^18 extraneous caret on 25R.05) and 26L re-copied blind at 3600 px (374 de Vereenigde Nederlanden on 26L.06), preserving writer slips verbatim (work/readers.tsv)."
+    "notes": "Used in training split; 25R audited against review (^18 extraneous caret on 25R.05) and 26L re-copied blind at 3600 px (work/blind_second_copy_3600px.txt; 374 de Vereenigde Nederlanden on 26L.06), preserving writer slips verbatim (work/readers.tsv)."
    }
   },
   {
@@ -180,7 +180,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans",
     "image_quality": "good",
-    "notes": "Used in training split; all three pages re-copied blind at 3600 px and reconciled on zoomed crops (work/readers.tsv), confirming interlinear 89 on 28R.10, 70 on 28R.13, omitted caret 85 on 28R.10, 23 (oock) on 29L.04, ^505 (nog) on 29L.09, 164 (w) on 31R.01, and 86 on 31R.08."
+    "notes": "Used in training split; all three pages re-copied blind at 3600 px (work/blind_second_copy_3600px.txt) and reconciled on zoomed crops (work/readers.tsv), confirming interlinear 89 and omitted caret 85 on 28R.10, 23 (oock) on 29L.04, ^505 (nog) on 29L.09, and 164 (w) on 31R.01, while keeping earlier 76 on 28R.13 and 66 on 31R.08."
    }
   },
   {
@@ -216,7 +216,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief scans",
     "image_quality": "good",
-    "notes": "Held-out split dispatch: initially transcribed and decoded blind with the pre-audit frozen key_train.tsv before checking the clear copy; 42L and 43L-43R audited against maintainer reviews at 3600 px and 41R/42R re-copied blind at 3600 px (work/readers.tsv), recovering hostile on 43L.09 across a paper tear on 0040R, _262 as even, ^52 (allen) completing uitvallen on 42R.19, and ^832 on 43R.03."
+    "notes": "Held-out split dispatch: initially transcribed and decoded blind with the pre-audit frozen key_train.tsv before checking the clear copy; 42L and 43L-43R audited against maintainer reviews at 3600 px and 41R/42R re-copied blind at 3600 px (work/blind_second_copy_3600px.txt, work/readers.tsv), recovering hostile on 43L.09 across a paper tear on 0040R, _262 as even, ^52 (allen) completing uitvallen on 42R.19, and ^832 on 43R.03, while confirming 40 on 41R.12."
    }
   }
  ],
@@ -233,7 +233,7 @@
    "width": "1-3",
    "separation": "dots"
   },
-  "distinct_symbols": 480,
+  "distinct_symbols": 476,
   "diacritics": {
    "used": true,
    "note": "A caret (^) above a number selects the alphabetical word/syllable list (^2-^733, plus uniquely underlined _262 = even), numerals (^737-^773), ^778 (geenen), and Imperial/German entities (^735, ^791-^978); unmarked 1-200 are letters/digraphs and unmarked 367-938 are non-German political entities."
@@ -252,7 +252,7 @@
     "places",
     "titles"
    ],
-   "unread_groups": 16
+   "unread_groups": 12
   },
   "nulls": {
    "present": false
@@ -273,7 +273,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Andrew Beling directed the archival search; AI agents transcribed all 19 scans, reconstructed the 464 key values used by these letters, ran split-key and permutation controls, and performed a blind second copy of all 15 remaining cipher pages at 3600-px resolution with scan verification of every difference. No person has compared the numbers with the images (AI-drafted maintainer reviews spot-checked scans 17R, 0042, 0043, and 25R).",
+  "human_role": "Andrew Beling directed the archival search; AI agents transcribed all 19 scans, reconstructed the 464 key values used by these letters, ran split-key and permutation controls, and performed a blind second copy of all 15 remaining cipher pages at 3600-px resolution (work/blind_second_copy_3600px.txt) with scan verification of every difference (work/readers.tsv). No person has compared the numbers with the images (AI-drafted maintainer reviews spot-checked scans 17R, 0042, 0043, 25R, and the blind-copy differences across the remaining pages).",
   "tools": [
    "decode.py",
    "count.py",
@@ -283,7 +283,7 @@
   "models": [
    "AI agents (model not named)"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-12-29",
   "last_date": "2026-12-31"
  },
@@ -325,7 +325,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Andrew Beling, with AI agents: ran seeded 500-trial permutation controls (control.py) on the four held-out texts both on the initial pre-audit frozen split (commit 47fa881: letter z = +24.07 to +31.90, caret z = +6.83 to +9.81, joint z = +10.21 to +14.64; concordance 0.9877, z = +24.86) and on the post-audit revised key_train.tsv and re-audited transcriptions (control_results.txt: letter z = +21.75 to +32.41, caret z = +6.65 to +10.22, joint z = +10.36 to +15.76; concordance 0.9903, z = +24.44); all p < 0.0020.",
+   "what": "Andrew Beling, with AI agents: ran seeded 500-trial permutation controls (control.py) on the four held-out texts both on the initial pre-audit frozen split (commit 47fa881: letter z = +24.07 to +31.90, caret z = +6.83 to +9.81, joint z = +10.21 to +14.64; concordance 0.9877, z = +24.86) and on the post-audit revised key_train.tsv and re-audited transcriptions (control_results.txt: letter z = +24.27 to +32.43, caret z = +6.73 to +10.30, joint z = +11.19 to +15.87; concordance 0.9903, z = +24.44); all p < 0.0020.",
    "result": "worked"
   },
   {
@@ -343,7 +343,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Andrew Beling, with AI agents: verified and applied all 8 review fixes on scans 0043 and 25R, upgraded scan 0020 to 3600 px (all 17 cipher scans at 3600 px), produced a blind second copy of the numbers alone across all 15 remaining pages (3,226 tokens, 240 raw diffs), checked every difference on 3600-px crops (36 additional ink fixes, 44 total, logged in work/readers.tsv), rebuilt key.tsv (464 entries, zero unused), key_train.tsv (304 entries), slips.tsv, readings, control_results.txt, and replay, and confirmed decode.py --check, count.py --check (1,696 of 1,760 cipher words = 0.964), and docs/_replay.py --check (0 silent departures, 0 dropped words).",
+   "what": "Andrew Beling, with AI agents: verified and applied all 8 review fixes on scans 0043 and 25R, upgraded scan 0020 to 3600 px (all 17 cipher scans at 3600 px), produced a full blind second copy of the numbers alone across all 15 remaining pages (3,226 tokens, 240 raw diffs; archived in work/blind_second_copy_3600px.txt), reconciled every difference against follow-up scan review (30 ink fixes retained, 4 doubtful spots marked in NOTES.md and work/readers.tsv, 14 earlier readings confirmed and restored including 20R.02 = 17 on 3x zoom and 22L.17 = 743), rebuilt key.tsv (464 entries, zero unused), key_train.tsv (304 entries), slips.tsv (48 rows), readings, control_results.txt, and replay, and confirmed decode.py --check, count.py --check (1,708 of 1,760 cipher words = 0.970, all six letters >= 0.960), and docs/_replay.py --check (0 silent departures, 0 dropped words).",
    "result": "worked"
   }
  ],
@@ -357,21 +357,21 @@
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.964,
+  "fraction_read": 0.97,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py: 1696 of 1760 cipher words across six dispatches decoded mechanically from key.tsv with zero silent departures (64 clerk-slip, omitted-caret, extraneous-caret, and open-code words counted as holes).",
+  "fraction_read_source": "count.py: 1708 of 1760 cipher words across six dispatches decoded mechanically from key.tsv with zero silent departures (52 clerk-slip, omitted-caret, extraneous-caret, and open-code words counted as holes).",
   "codes_open": {
-   "open": 16,
-   "total": 480,
-   "tokens_open": 18
+   "open": 12,
+   "total": 476,
+   "tokens_open": 14
   },
   "verification": [
    "contemporary decipherment",
    "matched control"
   ],
   "provenance": "contributed",
-  "key_evidence": "Pre-audit frozen training key (commit 47fa881, 317 entries) predicted all four unseen held-out texts at z = +24.07 to +31.90 (shuffled letter null) and z = +6.83 to +9.81 (shuffled caret null), p < 0.002; post-audit revised key_train.tsv (304 entries) on the re-audited transcriptions yields z = +21.75 to +32.41 (letter) and z = +6.65 to +10.22 (caret), p < 0.002 (500 trials; control.py). Word-list entries ^2-^733 (including _262 = even) show 0.9903 alphabetical concordance (z = +24.44, p < 0.002).",
+  "key_evidence": "Pre-audit frozen training key (commit 47fa881, 317 entries) predicted all four unseen held-out texts at z = +24.07 to +31.90 (shuffled letter null) and z = +6.83 to +9.81 (shuffled caret null), p < 0.002; post-audit revised key_train.tsv (304 entries) on the re-audited transcriptions yields z = +24.27 to +32.43 (letter) and z = +6.73 to +10.30 (caret), p < 0.002 (500 trials; control.py). Word-list entries ^2-^733 (including _262 = even) show 0.9903 alphabetical concordance (z = +24.44, p < 0.002).",
   "key_file": [
    "key.tsv"
   ],
@@ -403,14 +403,14 @@
   ],
   "gaps": [
    {
-    "item": "10 unvalued single-occurrence codes (^88 on 18L.15, 179 on 42L.12, 291 on 41R.15, unmarked 312 on 15L.05, ^567 on 42R.10, ^347 on 14R.08, ^170 on 21R.01, ^240 on 21R.02, extraneous-caret ^54 on 21R.04, extraneous-caret ^18 on 25R.05)",
+    "item": "6 unvalued single-occurrence codes (^88 on 18L.15, 179 on 42L.12, 291 on 41R.15, unmarked 312 on 15L.05, ^567 on 42R.10, extraneous-caret ^18 on 25R.05)",
     "blocker": "open-codes",
     "detail": "Each occurs once; the contemporary clear copies supply the intended words, but the original 1747 key sheet is absent and single-occurrence or slipped caret codes are left unvalued in key.tsv."
    },
    {
-    "item": "6 caret-series codes written without carets (8 open tokens: 206, 236, 337, 388, 396, 455 x3), 3 omitted-caret letter collisions (2, 64, 85), and 43 other bracketed slip words across the six dispatches (slips.tsv)",
+    "item": "6 caret-series codes written without carets (8 open tokens: 206, 236, 337, 388, 396, 455 x3), 3 omitted-caret letter collisions (2, 64, 85), and 34 other bracketed slip words across the six dispatches (52 holes total, 48 rows in slips.tsv)",
     "blocker": "open-codes",
-    "detail": "The written digits and absent or extra carets are preserved verbatim from the 3600-px scans; all are bracketed in *_reading.md and counted strictly as holes."
+    "detail": "The written digits and absent or extra carets are preserved verbatim from the 3600-px scans (with 4 doubtful signs logged in NOTES.md and work/readers.tsv); all are bracketed in *_reading.md and counted strictly as holes."
    },
    {
     "item": "Undated clear office copy concerning Count von Podewils (inv. 3940, scans 33R-34L)",
@@ -429,12 +429,12 @@
     "translation": "1747oct28_translation.md",
     "language": "nl",
     "state": "read",
-    "read_share": 0.968,
+    "read_share": 0.984,
     "cipher_words": 249,
-    "holes": 8,
+    "holes": 4,
     "cipher_markup": "⟦⟧",
     "summary": "Gronsveld recommends dismissed Prussian cuirassier captain van der Dollen (a nephew of Field Marshal Schwerin) and officer van Pletz for Dutch service so they can reveal Prussian cavalry methods.",
-    "note": "Contemporary clear copy survives in inv. 3940; decoded mechanically from reconstructed key.tsv (8 bracketed clerk-slip and omitted-caret holes listed in slips.tsv)."
+    "note": "Contemporary clear copy survives in inv. 3940; decoded mechanically from reconstructed key.tsv (4 bracketed clerk-slip and omitted-caret holes listed in slips.tsv; 15L.03 65/67 marked doubtful)."
    },
    {
     "doc": "gronsveld-1747dec12",
@@ -446,12 +446,12 @@
     "translation": "1747dec12_translation.md",
     "language": "nl",
     "state": "read",
-    "read_share": 0.955,
+    "read_share": 0.964,
     "cipher_words": 224,
-    "holes": 10,
+    "holes": 8,
     "cipher_markup": "⟦⟧",
     "summary": "Palatine and Bavarian moves to block Russian auxiliary troops through the Empire, Saxony's warning against hindering the Empress, Frederick's mood, and Count Podewils's illness after harsh words over the Uitlegger affair.",
-    "note": "Held-out validation dispatch; contemporary clear copy survives in inv. 3940; decoded mechanically from reconstructed key.tsv (10 bracketed clerk-slip, omitted-caret, and open-code holes)."
+    "note": "Held-out validation dispatch; contemporary clear copy survives in inv. 3940; decoded mechanically from reconstructed key.tsv (8 bracketed clerk-slip, omitted-caret, and open-code holes)."
    },
    {
     "doc": "gronsveld-1747dec19",
@@ -462,13 +462,13 @@
     "contemporary": "1747dec19_clear_copy.txt",
     "translation": "1747dec19_translation.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.947,
+    "state": "read",
+    "read_share": 0.96,
     "cipher_words": 247,
-    "holes": 13,
+    "holes": 10,
     "cipher_markup": "⟦⟧",
     "summary": "Headed with a warning for a trusted decipherer only; reports Frederick's guarded reception and the pro-French party pushing him toward a closer French alliance, urging urgent Anglo-Dutch action.",
-    "note": "Held-out validation dispatch; contemporary clear copy survives in inv. 3940; decoded mechanically from reconstructed key.tsv (13 bracketed clerk-slip, omitted-caret, extraneous-caret, and open-code holes preserved verbatim from the 3600-px scans)."
+    "note": "Held-out validation dispatch; contemporary clear copy survives in inv. 3940; decoded mechanically from reconstructed key.tsv (10 bracketed clerk-slip and omitted-caret holes preserved verbatim from the 3600-px scans; 21R.08 45/46, 22L.12 ^374/^344, and 22L.17 ^400/^410 marked doubtful)."
    },
    {
     "doc": "gronsveld-1747dec23",
@@ -497,12 +497,12 @@
     "translation": "1747dec26_translation.md",
     "language": "nl",
     "state": "read",
-    "read_share": 0.966,
+    "read_share": 0.972,
     "cipher_words": 323,
-    "holes": 11,
+    "holes": 9,
     "cipher_markup": "⟦⟧",
     "summary": "Prussia intends to strike Vienna while the French army takes Maastricht using plans sent from Berlin; a Prussian general whispers that Marshal Saxe will take Zeeland unless defended with flatboats and galleys.",
-    "note": "Contemporary clear copy survives in inv. 3940; decoded mechanically from reconstructed key.tsv (11 bracketed clerk-slip and omitted-caret holes; 29L.04 oock verified exact)."
+    "note": "Contemporary clear copy survives in inv. 3940; decoded mechanically from reconstructed key.tsv (9 bracketed clerk-slip and omitted-caret holes; 29L.04 oock verified exact)."
    },
    {
     "doc": "gronsveld-1747dec28",
@@ -514,12 +514,12 @@
     "translation": "1747dec28_translation.md",
     "language": "nl",
     "state": "read",
-    "read_share": 0.971,
+    "read_share": 0.973,
     "cipher_words": 557,
-    "holes": 16,
+    "holes": 15,
     "cipher_markup": "⟦⟧",
     "summary": "Detailed Prussian three-army war plan (Berlin, Prussia, Neisse), Schmettau's 1741 Vienna map, Keith's map of Finland, Walrave's Maastricht plan, and Russian and Austrian counter-proposals by Keyserling, Golowkin, and Bernes.",
-    "note": "Held-out validation dispatch; contemporary clear copy survives in inv. 3940; recovers hostile on 43L.09 across a physical paper tear on scan 0040R, resolves _262 as even, and completes commando (43L.02) and uitvallen (42R.19 ^52) (16 bracketed clerk-slip, omitted-caret, and open-code holes)."
+    "note": "Held-out validation dispatch; contemporary clear copy survives in inv. 3940; recovers hostile on 43L.09 across a physical paper tear on scan 0040R, resolves _262 as even, and completes commando (43L.02) and uitvallen (42R.19 ^52) (15 bracketed clerk-slip, omitted-caret, and open-code holes)."
    }
   ],
   "notes": "No images are included; all scans are open public-domain images at the Nationaal Archief (1.10.29 inv. 3940), with exact 3600-px (all 17 cipher scans) and 1600-px (clear-only scans) IIIF URLs, pixel sizes, and SHA-256 hashes recorded in sources.tsv and SHA256SUMS.txt."

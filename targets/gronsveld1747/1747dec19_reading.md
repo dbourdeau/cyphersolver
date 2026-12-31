@@ -8,7 +8,7 @@ B. den 19. Dec: 1747.
 P. S.
 Neme de vrijheyd U.W.E.D.Gestr: te verzoeken dit navolgende niet anders als door een vertrouwd persoon te laten ontcijfferen.
 
-⟦Kan niet nalaten U Wel Edele Gestrenge te adverteren [dat] ik een groot onderscheijd tusschen mijne eerst [en] tweede receptie verspeurt hebbe, zijnde Sijne Koninglijke Majesteit mij tegenwoordig heel gecompasseert voorge[k]omen.⟧
+⟦Kan niet nalaten U Wel Edele Gestrenge te adverteren dat ik een groot onderscheijd tusschen mijne eerst en tweede receptie verspeurt hebbe, zijnde Sijne Koninglijke Majesteit mij tegenwoordig heel gecompasseert voorgekomen.⟧
 
 ⟦Ik laa[t] de particulariteiten daar die zo bij dezen korte zamenspraak als ook bij andere occas[i]en zijn voorgevallen, omdat dezelve geen ligt kunnen geven aan gene Sijne Koninglijke Majesteit van persoon niet kennen, en contentere mijne met U Wel Edele Gestrenge te verzekeren dat de tegenpartij sterk arbeijd om den Koning op nieuw in het harnas te iagen, en daar [gesecondeerd] werd door het grootste gedeelte der geenen die om des Konings persoon zig bevinden, zodat deze partij niet is zonder apparentie van succes, en ik U Wel Edele Gestrenge bezweeren moet het daar toe [te] willen brengen, dat geen tijd verzuijmt maar ter contrarie alles aangewend werde wat van de kant der Zee-Mogentheden aan te wenden is om Sijne Koninglijke Majesteit van een nieuwen intimer[e alliantie] met Vrankrijk a[f] te houden.⟧
 

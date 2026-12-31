@@ -6,7 +6,7 @@
 
 ⟦Men formeert drie Leegers, een bij Berlin, het welke eigentlik een cantonnement wezen, en bestaan zal uit dertig bataillons, en Cavallerije na proportie. Het tweede in Pruijssen van omtrent twintig a vijf twintig duisend man. Het derde bij Neisse van veertig duisend man.⟧
 
-⟦In gemelde vesting bevind zig meer artillerije en kr[ij]gsbehoeftens als tot de belegering van Weenen vereijscht werd. Men wil Olmu[t]z verrassen, Brunn tot een capitulatie brengen, en zoo na [Weenen] gaan, van dewelke stad Schmettau het plan met zijn aanmerkingen van den iare duisend seven honderd een veertig [en] overgegeven heeft. Na deze expeditie wil men Russe Troupes, [indien] zij daar nog komen, afwagten, en met de Zweeden dreigen.⟧
+⟦In gemelde vesting bevind zig meer artillerije en kr[ij]gsbehoeftens als tot de belegering van Weenen vereijscht werd. Men wil Olmutz verrassen, Brunn tot een capitulatie brengen, en zoo na [Weenen] gaan, van dewelke stad Schmettau het plan met zijn aanmerkingen van den iare duisend seven honderd een veertig [en] overgegeven heeft. Na deze expeditie wil men Russe Troupes, [indien] zij daar nog komen, afwagten, en met de Zweeden dreigen.⟧
 
 ⟦Keith heeft aan Koning van Pruijssen gegeven de kaart van de frontieren in Finland, en het zwak van Rusland aangetoont, waer van men hoopt gebruik te maken.⟧
 

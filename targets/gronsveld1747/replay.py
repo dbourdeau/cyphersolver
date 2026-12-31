@@ -4,7 +4,7 @@ The cipher does not mark word division (DIVIDED = False). Plain numbers 1-200
 encode letters and digraphs (en, ij); caret numbers ^2-^733 (plus underlined
 _262) encode an alphabetical word/syllable list; ^735-^978 encode Zee-Mogentheden,
 numerals (^737-^773), ^778 (geenen), and Imperial/German courts, armies, and
-places (^791-^978); unmarked 3-digit numbers 367-974 encode non-German powers
+places (^791-^978); unmarked 3-digit numbers 367-938 encode non-German powers
 (Dutch Republic, France, Great Britain, Sweden/Finland, Russia). Unvalued codes
 and omitted-caret tokens are emitted as open units (value None) and matched to
 bracketed emendations or [...] holes in reading().
