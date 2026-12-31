@@ -4,4 +4,4 @@ Translation of 6406_reading.md (catalogue 6406, disp. 48405, 23 Oct 1920). Squar
 
 ## Translation
 
-In reply to nos. [4] and 13 […]. [General] […]kowski does not […]. Ob[…] the duties and […] się. Pogorski is to [immediately] [hand over] […] […]ę.
+In reply to nos. [4] and 13 […]. [General] […]kowski does not […]. Ob[…] the duties and […] się. Pogorski is to [immediately] [hand over] […] duty.

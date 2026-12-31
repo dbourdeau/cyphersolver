@@ -4,4 +4,4 @@ Translation of 6357_reading.md (catalogue 6357, disp. 50948, 5 Nov 1920). Square
 
 ## Translation
 
-In reply to cipher […7] of 30 [10], attention [should] be drawn to the fact that Pol[and] […]ona […] [of recent times] […] […] […] […] […] […]nego […] […]ów [10] 2 and [10] [4] […] of V[e]rsailles, that Gdańsk’s […] position [to date] does not permit […] […]y […]e […]e […] […] […]ego […]a. […] the Marshal that we are […ing] two divisions […] […] […] to […], because Supreme Command […] […] prepared [there] for […] […].
+In reply to cipher […7] of 30 [10], attention [should] be drawn to the fact that Pol[and] […]ona […] [of recent times] […] […] […] […] […] […]nego […] […]ów [10] 2 and [10] [4] […] of V[e]rsailles, that Gdańsk’s […] position [to date] does not permit […] […]y […]e […]e […] […] […]ego […]a. […] the Marshal that we are […ing] two divisions [as] quickly […] to […], because Supreme Command […] […] prepared [there] for […] […].

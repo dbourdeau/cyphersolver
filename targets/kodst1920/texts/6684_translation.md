@@ -4,4 +4,4 @@ Translation of 6684_reading.md (catalogue 6684, disp. 43943, 22 Sep 1920). Squar
 
 ## Translation
 
-For the purpose of [z][…][ania] […]iego, twice per […], a motor [connection] between [Reval] and [Riga] and […] […]o Ry. – Gdańsk, it is necessary to contact the military […][ami] […]skiej – [Riga], Gda[…] (liaison officer). The post […]a u[…]ić […]e [forwarding] news from […] and Moscow.
+For the purpose of [z][…][ania] […]iego, twice per […], a motor [connection] between [Reval] and [Riga] and […]nego Ry. – Gdańsk, it is necessary to contact the military […][ami] […]skiej – [Riga], Gda[…] (liaison officer). The post […]a u[…]ić […]e [forwarding] news from […] and Moscow.

@@ -2,4 +2,4 @@
 
 ## Reading
 
-Podać do wiadomości NaczDow wszystkie posiadan[e] wiadomości o współ[…]y Niemiec, Czech i Ros[ji] przeciw Polsc[e] […] […] w depeszy nr […] z dnia 1-go marca
+Podać do wiadomości NaczDow wszystkie posiadan[e] wiadomości o współpracy Niemiec, Czech i Ros[ji] przeciw Polsc[e] […] […] w depeszy nr […] z dnia 1-go marca
