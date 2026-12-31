@@ -126,6 +126,24 @@ The quotations in plain English are from the diary pages at the Iowa Digital Lib
 
 We worked on 65 lines and read 63 of them, some with gaps. **48 are held back**, following the practice of this entry: they are coarse or intimate, concern private persons, or do not read. Figures that rest on them are marked above as not rerunnable. Some cipher pages were set aside unread and are not in any count.
 
+## For the site page
+
+`docs/allspaugh1864.html` shows no picture, because Iowa's pages could not be fetched when it was made. `lead.jpg` can fill that place: it is a crop of the diary itself, with the later purple strokes above and without them below.
+
+![A line of the diary with the purple strokes, and with them taken off](lead.jpg)
+
+- **Caption**: The cipher line of 10 February 1864. Above, as it is on the page, with purple strokes drawn over the signs later; below, the same line with the purple taken off by its colour.
+- **Credit**: University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library, page 19652 (public domain); purple removed by zoomequipd
+- **In one sentence**: Someone, probably the diarist himself, went back over some of the cipher in purple pencil to hide it, and the text under the purple can still be read in part.
+
+The manifest line, once the picture is copied to `docs/`:
+
+```python
+'allspaugh1864': ('allspaugh1864_lead.jpg', 'The cipher line of 10 February 1864. Above, as it is on the page, with purple strokes drawn over the signs later; below, the same line with the purple taken off by its colour.', 'University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library, page 19652 (public domain); purple removed by zoomequipd'),
+```
+
+The entry's `rights` line would then need to say that this crop is reproduced.
+
 ## Files
 
 | File | What it is |
@@ -138,6 +156,7 @@ We worked on 65 lines and read 63 of them, some with gaps. **48 are held back**,
 | `decryption.txt`, `reading.md` | output of the key; the reading |
 | `purple_layer.py` | takes the purple off a scan |
 | `purple-lifted-1.jpg`, `purple-lifted-2.jpg`, `cutting.jpg`, `letters.jpg`, `purple-strokes.jpg` | the pictures |
+| `lead.jpg` | a lead picture for the site page |
 
 Sign names: a base shape, then in brackets the marks the copyist saw on it (`S2[xm]`: two slashes crossed in the middle). `key.tsv` describes the shapes.
 
