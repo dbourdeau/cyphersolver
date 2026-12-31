@@ -26,7 +26,6 @@ CYR_TO_ASCII = {
 }
 
 def cyr_to_ascii(s):
-    s = re.sub(r"\[\.\.\]", "#", s)
     out = []
     for ch in s.lower():
         if ch in CYR_TO_ASCII:
@@ -77,18 +76,19 @@ def mechanical():
     return out
 
 def reading():
+    """reading.md gives each surname by its initial and "n of m signs" (private people, masked 31 Dec 2026). The reading was
+    the plain key output, with a hole for each open sign, and is rebuilt here so; the counts in reading.md are checked."""
     with open(os.path.join(HERE, SOURCES["reading"]), encoding="utf-8") as fh:
         text = fh.read()
-    order, _ = _load_sheets()
     out = {}
-    for sh in order:
-        m = re.search(rf"<!-- replay:{re.escape(sh)} -->(.*?)<!-- /replay:{re.escape(sh)} -->", text, re.S)
+    for sh, words in mechanical():
+        tag = re.escape(sh)
+        m = re.search(rf"<!-- replay:{tag} -->(.*?)<!-- /replay:{tag} -->", text, re.S)
         assert m, f"Missing replay block for {sh}"
-        words = []
-        for line in m.group(1).strip().splitlines():
-            line = line.strip()
-            if line.startswith("- `"):
-                _, val = line.split(":", 1)
-                words.append(cyr_to_ascii(val.strip()))
-        out[sh] = " ".join(words)
+        counts = [(int(a), int(b)) for a, b in re.findall(r"\((\d+) of (\d+) signs\)", m.group(1))]
+        assert counts == [(sum(v is not None for _, v in w), len(w)) for w in words], f"Counts differ in {sh}"
+        out[sh] = " ".join("".join("#" if v is None else v for _, v in w) for w in words)
     return out
+
+
+MASKED_NAMES = tuple(_load_sheets()[0])      # every enciphered word is a surname

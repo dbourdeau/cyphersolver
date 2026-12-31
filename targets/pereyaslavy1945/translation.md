@@ -12,7 +12,7 @@ Sergeant-Major Pevnyi. Commander Bryl.
 
 Sub-unit Pereyaslavy I, No. IV-b, for the period 25.XI – 10.XII.45. Billet 10.XII.45.
 
-1) Pseudonym: Verhun; given name and surname: ⟦Volodymyr⟧ ⟦Duda⟧; rank/role: rifleman (*strilets*); year of birth: 1923; birthplace: ⟦Cherchyk⟧; date and place of death: 30.XI.45, ⟦Mel[y]nyky⟧, accident; place of burial: ⟦Nakonechne⟧; family notified: Yes.
+1) Pseudonym: Verhun; given name and surname: ⟦V.⟧ ⟦D.⟧; rank/role: rifleman (*strilets*); year of birth: 1923; birthplace: ⟦Cherchyk⟧; date and place of death: 30.XI.45, ⟦Mel[y]nyky⟧, accident; place of burial: ⟦Nakonechne⟧; family notified: Yes.
 
 Sergeant-Major Pevnyi. Commander Bryl.
 
@@ -50,7 +50,7 @@ Acting Sergeant-Major, Corporal (*vistun*) Dzvin. Commander Bryl.
 
 Sub-unit P. 1, No. IV-b. Billet 25.I.46.
 
-1. Pseudonym: Kat; surname and given name: ⟦[...]⟧ ⟦Ostap⟧; rank/role: rifleman; year of birth: 1922; birthplace: ⟦Cherchyk⟧; date and place of death: 16.I.46, ⟦Cherchyk⟧; place of burial: ⟦Cherchyk⟧, at the cemetery; family notified: yes; remark: finished himself off.
+1. Pseudonym: Kat; surname and given name: ⟦[...]⟧ ⟦O.⟧; rank/role: rifleman; year of birth: 1922; birthplace: ⟦Cherchyk⟧; date and place of death: 16.I.46, ⟦Cherchyk⟧; place of burial: ⟦Cherchyk⟧, at the cemetery; family notified: yes; remark: finished himself off.
 
 Acting Sergeant-Major, Corporal (*vistun*) Dzvin. Commander Bryl.
 
@@ -58,7 +58,7 @@ Acting Sergeant-Major, Corporal (*vistun*) Dzvin. Commander Bryl.
 
 Sub-unit P. 1, No. IV-b, for the period 10.II to 25.II.1946. Billet 26.II.1946.
 
-1. Pseudonym: Medvedko; surname and given name: ⟦[...]⟧ ⟦Mykhailo⟧; rank/role: squad leader (*roiovyi*); year of birth: 1921; birthplace: ⟦Rohizno⟧; date and place of death: 19.II.46 in a raid on the fields of the village of Rohizno; place of burial: Yavoriv, at the cemetery; family notified: no.
+1. Pseudonym: Medvedko; surname and given name: ⟦[...]⟧ ⟦M.⟧; rank/role: squad leader (*roiovyi*); year of birth: 1921; birthplace: ⟦Rohizno⟧; date and place of death: 19.II.46 in a raid on the fields of the village of Rohizno; place of burial: Yavoriv, at the cemetery; family notified: no.
 
 Sergeant-Major Dzvin. Commander Bryl.
 
@@ -67,7 +67,7 @@ Sergeant-Major Dzvin. Commander Bryl.
 Sub-unit P. 1, No. IV-b, for the period 25.II to 10.III.1946. Billet 11.III.1946.
 
 1. Pseudonym: Pevnyi; surname and given name: ⟦[...]⟧ ⟦[...]⟧; rank/role: sergeant-major (*bunchuzhnyi*); year of birth: 1907; birthplace: ⟦Yavori[v]⟧; date and place of death: 7.III.46 in a raid in the forest near Lishcheshne; place of burial: Sudova Vyshnia; family notified: no.
-2. Pseudonym: Kruk; surname and given name: ⟦Ivanytskyi⟧ ⟦I[v]an⟧; rank/role: squad leader (*roiovyi*); year of birth: 1919; birthplace: ⟦Yavori[v]⟧; date and place of death: 7.III.46 in a raid on the fields of the village of Vilka Rosnivska; place of burial: Krakovets — at the cemetery; family notified: no.
+2. Pseudonym: Kruk; surname and given name: ⟦I.⟧ ⟦I.[v]⟧; rank/role: squad leader (*roiovyi*); year of birth: 1919; birthplace: ⟦Yavori[v]⟧; date and place of death: 7.III.46 in a raid on the fields of the village of Vilka Rosnivska; place of burial: Krakovets — at the cemetery; family notified: no.
 
 Sergeant-Major Dzvin. Commander Bryl.
 
@@ -75,8 +75,8 @@ Sergeant-Major Dzvin. Commander Bryl.
 
 Sub-unit P. 1, No. IV-b, for 25.III – 10.IV.46. Billet 11.IV.46.
 
-1. Pseudonym: Tyhr; surname and given name: ⟦Vynar⟧ ⟦Ivan⟧; rank/role: rifleman armorer (*stril. zbroiar*); year of birth: 1918; birthplace: ⟦Cherchyk⟧; date and place of death: 27.III.46 caught in a bunker; place of burial: Prylbychi; family notified: no.
-2. Pseudonym: Soroka; surname and given name: ⟦Vus⟧ ⟦Antin⟧; rank/role: rifleman; year of birth: 1923; birthplace: ⟦Cherchyk⟧; date and place of death: 27.III.46 caught in a bunker; place of burial: Prylbychi; family notified: no.
-3. Pseudonym: Lisovyk; surname and given name: ⟦Poko[r]a⟧ ⟦Stepan⟧; rank/role: rifleman; year of birth: 1906; birthplace: ⟦Cherchyk⟧; date and place of death: 27.III.46 caught in a bunker; place of burial: Prylbychi; family notified: no.
+1. Pseudonym: Tyhr; surname and given name: ⟦V.⟧ ⟦I.⟧; rank/role: rifleman armorer (*stril. zbroiar*); year of birth: 1918; birthplace: ⟦Cherchyk⟧; date and place of death: 27.III.46 caught in a bunker; place of burial: Prylbychi; family notified: no.
+2. Pseudonym: Soroka; surname and given name: ⟦V.⟧ ⟦A.⟧; rank/role: rifleman; year of birth: 1923; birthplace: ⟦Cherchyk⟧; date and place of death: 27.III.46 caught in a bunker; place of burial: Prylbychi; family notified: no.
+3. Pseudonym: Lisovyk; surname and given name: ⟦P.[r]⟧ ⟦S.⟧; rank/role: rifleman; year of birth: 1906; birthplace: ⟦Cherchyk⟧; date and place of death: 27.III.46 caught in a bunker; place of burial: Prylbychi; family notified: no.
 
 Sergeant-Major Dzvin. Commander Bryl.

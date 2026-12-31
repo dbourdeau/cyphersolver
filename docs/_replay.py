@@ -15,6 +15,9 @@ Each target supplies `targets/<folder>/replay.py` with:
     mechanical() -> [(label, [word, ...])], word = [(unit, value), ...]
                value is the key's value for the unit, None when the key has none (an open code).
                unit None marks clear text in the document, kept only to anchor the alignment.
+    MASKED_NAMES  optional (DIVIDED targets only): labels, or (label, word index) pairs, of the words that carry the
+               name of a private person. They are compared and counted like any other word; replay.tsv says
+               "(name masked)" in place of the key output and the reading.
     reading()  -> {label: text}. In the text `[abc]` is a marked emendation, `[..]`, `[…]` and `#` an unread hole.
 
 Comparison is on letters only: case, accents and punctuation are dropped, u/v and i/j are folded (the signs do not
@@ -36,6 +39,7 @@ import os, sys, re, json, unicodedata, importlib.util, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOLE = '#'
+NAME = '(name masked)'
 CLASSES = ('exact', 'i/y', 'polyphony', 'marked', 'silent', 'dropped', 'unread', 'no-value', 'added')
 
 
@@ -116,7 +120,7 @@ def align(mech, read, dcost):
     return out[::-1]
 
 
-def compare(label, words, text, poly, divided):
+def compare(label, words, text, poly, divided, masked=()):
     mech, cu, units = build_mech(words)
     read, marked, widx, rwords = parse_reading(text)
     pairs = align(mech, read, [1.0 if units[u]['unit'] is not None else 3.0 for u in cu])
@@ -233,7 +237,10 @@ def compare(label, words, text, poly, divided):
                     st = 'dropped'
             W[st] += 1
             if st != 'exact':
-                rows.append((label, show(ids, ''), val(ids), ' '.join(rwords[x] for x in rws), st))
+                v, rd = val(ids), ' '.join(rwords[x] for x in rws)
+                if label in masked or (label, w) in masked:
+                    v, rd = NAME, rd if set(rd) <= set('[.…]# ') else NAME
+                rows.append((label, show(ids, ''), v, rd, st))
         for wi in added:
             W['added'] += 1
             rows.append((label, '', '', rwords[wi], 'added'))
@@ -293,6 +300,7 @@ def run(folder, write=True):
     ad = importlib.util.module_from_spec(spec); sys.path.insert(0, tdir); spec.loader.exec_module(ad)
     sys.path.pop(0)
     R = ad.reading(); poly = getattr(ad, 'POLYPHONY', {})
+    masked = getattr(ad, 'MASKED_NAMES', ())
     rows, W, U, seen = [], collections.Counter(), collections.Counter(), collections.defaultdict(collections.Counter)
     missing = []
     labels = set()
@@ -300,7 +308,7 @@ def run(folder, write=True):
         labels.add(label)
         if label not in R:
             missing.append(label); continue
-        r, w, u, s = compare(label, words, R[label], poly, ad.DIVIDED)
+        r, w, u, s = compare(label, words, R[label], poly, ad.DIVIDED, masked)
         rows += r; W += w; U += u
         for k, c in s.items():
             seen[k] += c

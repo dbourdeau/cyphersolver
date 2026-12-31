@@ -32,6 +32,30 @@ def tr_text(s):
             out.append(MAP[ch.lower()])
     return "".join(out)
 
+# Words 1 and 2 of every card are the name of a private person: given by initials in reading.txt, or unread. The read
+# ones were compared letter by letter with the key before they were masked (31 Dec 2026): exact. In 28409.2 the first
+# nine letters were read and the rest was left open.
+MASKED = {
+    "28408.1": None,
+    "28408.2": None,
+    "28409.1": None,
+    "28409.2": 9,
+    "28411.1": None,
+    "28411.2": None,
+    "28413.1": None,
+    "28415.2": None,
+    "28417.1": None,
+    "28417.2": None,
+    "28418.1": None,
+    "28423.1": None,
+    "28423.2": None,
+    "28424.1": None,
+    "28425.1": None,
+    "28426.1": None,
+    "28505.2": None,
+}
+MASKED_NAMES = {f"{card}.{w}" for card in range(28406, 28509) for w in (1, 2)}
+
 def _iter_lines(fname):
     with open(os.path.join(HERE, fname), encoding="utf-8") as f:
         for raw in f:
@@ -66,11 +90,16 @@ def mechanical():
 
 def reading():
     out = {}
+    key_out = {lab: [v for _, v in words[0]] for lab, words in mechanical()}
     for lid, body in _iter_lines("reading.txt"):
         wi = 0
         for m in re.finditer(r"⟦([^⟧]+)⟧", body):
             t = tr_text(m.group(1))
             if t:
                 wi += 1
-                out[f"{lid}.{wi}"] = t
+                lab = f"{lid}.{wi}"
+                if lab in MASKED:
+                    n = MASKED[lab]
+                    t = "".join(key_out[lab][:n]) + ("[...]" if n else "")
+                out[lab] = t
     return out

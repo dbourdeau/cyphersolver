@@ -74,12 +74,28 @@ def mechanical():
         out.append((doc_id, [units]))
     return out
 
+def unmask(text, values):
+    """The names of two private people stand in the reading as <n> (n letters). They were compared letter by letter with
+    the key before they were masked (31 Dec 2026): exact. The letters are taken from the key output at that place."""
+    out, pos = [], 0
+    for part in re.split(r"(⟨\d+⟩)", text):
+        if part.startswith("⟨"):
+            n = int(part[1:-1])
+            out.append("".join(values[pos:pos + n]))
+            pos += n
+        else:
+            out.append(cyr_to_ascii(part))
+            pos += sum(c in CYR_TO_ASCII for c in part.lower())
+    assert pos == len(values), f"{pos} letters in the reading, {len(values)} in the key output"
+    return "".join(out)
+
 def reading():
     with open(os.path.join(HERE, SOURCES["reading"]), encoding="utf-8") as fh:
         text = fh.read()
     out = {}
+    key_out = {d: [v for _, v in words[0]] for d, words in mechanical()}
     for doc_id in ("avr-3284-cat13066", "avr-3304-cat13066"):
         m = re.search(rf"<!-- replay:{re.escape(doc_id)} -->(.*?)<!-- /replay:{re.escape(doc_id)} -->", text, re.S)
         assert m, f"Missing replay block for {doc_id}"
-        out[doc_id] = cyr_to_ascii(m.group(1).strip())
+        out[doc_id] = unmask(m.group(1).strip(), key_out[doc_id])
     return out

@@ -23,6 +23,15 @@ SOURCES = {
     "reading": "reading.md",
 }
 
+# Words that carry the name of a private person stand in reading.md by initials only. Each was compared letter by letter
+# with the key before it was masked (31 Dec 2026). None: every letter agreed; in the other two a "*" is one letter that
+# agreed and is taken from the key output, and the bracketed slip stands as it was.
+MASKED = {
+    "S07": None, "S08": None, "S31": None, "S36": None, "S41": None, "S42": "*[в]**", "S44": None, "S45": None,
+    "S47": None, "S48": None, "S50": "****[р]*", "S51": None,
+}
+MASKED_NAMES = tuple(MASKED) + ("S01", "S02", "S30", "S35", "S38", "S39")      # and the unread name words
+
 CYR_TO_ASCII = {
     "а": "a", "б": "b", "в": "w", "г": "h", "ґ": "g", "д": "d",
     "е": "e", "є": "qe", "ж": "zh", "з": "z", "и": "y", "і": "i",
@@ -113,6 +122,19 @@ def reading():
     r_spans = _load_reading_spans()
     assert len(spans) == len(r_spans), f"Span count mismatch: {len(spans)} vs {len(r_spans)}"
     out = {}
+    key_out = {sid: [v for _, v in words[0]] for sid, words in mechanical()}
     for (sid, _, _, _, _), rtxt in zip(spans, r_spans):
+        if sid in MASKED:
+            vals = key_out[sid]
+            i, parts = 0, []
+            for c in MASKED[sid] or "*" * len(vals):
+                if c == "*":
+                    parts.append(vals[i])
+                    i += 1
+                else:
+                    parts.append(encode_ascii(c))
+                    i += c not in "[]"
+            out[sid] = "".join(parts)
+            continue
         out[sid] = encode_ascii(rtxt)
     return out
