@@ -20,7 +20,7 @@
    "cleartext_in_document": "none",
    "length": {
     "tokens": 405,
-    "distinct": 182,
+    "distinct": 184,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/famars1701.txt"
@@ -30,7 +30,7 @@
     "source": "Nationaal Archief NL-HaNA 1.01.02 inv. 4105 scan 396 (5000 px wide source), read from narrow horizontal strips with zoomed verification crops",
     "corrections": 6,
     "image_quality": "good",
-    "notes": "Six readings corrected on zoomed verification crops: 158->158b and 233->233b (L5), 82->81 (L22), 49->44 (L27), 54->59 (L28), 58->53 (L32). Scribe typo 201 (for 101) and L34-L35 dittography 220b 220b preserved verbatim."
+    "notes": "Readings verified on zoomed crops including 118 (L27, men), 228b (L33, hier in hem hierin), and 201 (L31, verified at 5x zoom as curved-top flat-footed 2, clerk slip for 101 -> t in engagementen; cf. straight-vertical 1 in genuine 101 on L5). Previous 6 crop corrections: 158b, 233b, 81, 44, 59, 53."
    },
    "plaintext": {
     "location": [
@@ -52,7 +52,7 @@
    "width": "1-3",
    "separation": "commas"
   },
-  "distinct_symbols": 186,
+  "distinct_symbols": 188,
   "diacritics": {
    "used": true,
    "note": "Flat overbar (b) selects the alphabetical Dutch word list (5b-398b); double-tick/wavy mark (t) selects common words (1t-39t) and proper names/places (135t-234t)."
@@ -64,7 +64,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 72,
+   "entries": 73,
    "kinds": [
     "common words",
     "names",
@@ -79,7 +79,7 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "doubled_letters": "written twice",
-  "notes": "distinct_symbols = 24 shift indicators + 90 observed plain letter numbers (4 unobserved slots 103, 106, 107, 118 in 1..120) + 60 overbar word codes + 12 double-mark/tilde codes = 186 key entries (plus 1 scribe typo 201 for 101 in the text). Evens 2-98 give 3 numbers per letter descending from z(23) to l(11) plus 98=n(12); odds 1-79 give n(12) to y(22); odds 81-101 give 1 each wrapping around."
+  "notes": "distinct_symbols = 24 shift indicators + 91 observed plain letter numbers (3 unobserved slots 103, 106, 107 in 1..120; 118 verified on L27) + 61 overbar word codes (incl. 228b hier) + 12 double-mark/tilde codes = 188 key entries (plus 1 clerk typo 201 for 101 in the text). Evens 2-98 give 3 numbers per letter descending from z(23) to l(11) plus 98=n(12); odds 1-79 give n(12) to y(22); odds 81-101 give 1 each wrapping around."
  },
  "conditions": {
   "prior_solution": {
@@ -103,7 +103,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-31",
-  "last_date": "2027-01-01"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -129,13 +129,13 @@
    "result": "worked"
   },
   {
-   "date": "2027-01-01",
+   "date": "2026-12-31",
    "kind": "verification",
-   "what": "Zoom-verified 6 key readings (158b, 233b, 81, 44, 59, 53) and confirmed the session date Sabbathi den 23 Aprill 1701 on 4610_216R (continuous through 219L).",
+   "what": "Zoom-verified readings (158b, 233b, 81, 44, 59, 53, plus review checks 118 on L27, 228b on L33, 238b on L32, and 201 vs 101 on L31/L5) and confirmed the session date Sabbathi den 23 Aprill 1701 on 4610_216R.",
    "result": "worked"
   },
   {
-   "date": "2027-01-01",
+   "date": "2026-12-31",
    "kind": "control",
    "technique": [
     "statistical test"
@@ -149,7 +149,7 @@
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Aligned the 405 cipher tokens of NL-HaNA 1.01.02 inv. 4105 scan 396R against the independent clear register entry in inv. 4610 scan 219R (23 April 1701).",
-  "key_evidence": "Recovered 24-letter shifted table reproduces 273/283 plain letters verbatim (remaining 10 are documented scribe slips plus 201 for 101); overbar and double-mark word codes align in strict alphabetical order; independent phrasing variants (sijn vs wesen, rescriberen vs overschrijven) confirm separate composition.",
+  "key_evidence": "Recovered 24-letter shifted table reproduces 274/284 plain letters verbatim (remaining 10 are documented clerk slips incl. 201 for 101); overbar and double-mark word codes align in strict alphabetical order; independent phrasing variants (sijn vs wesen, rescriberen vs overschrijven) confirm separate composition.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -164,7 +164,7 @@
    {
     "who": "agp1p7",
     "role": "solution",
-    "date": "2027-01-01",
+    "date": "2026-12-31",
     "note": "archival match to inv. 4610 scan 219R, transcription, full polyalphabetic + nomenclator key recovery, reading, translation, and non-circular statistical control"
    },
    {
@@ -182,14 +182,14 @@
   ],
   "gaps": [
    {
-    "item": "four unobserved plain letter numbers (103, 106, 107, 118)",
+    "item": "three unobserved plain letter numbers (103, 106, 107)",
     "blocker": "no-key-material",
-    "detail": "These four non-5k slots in 1..120 do not occur in inv. 4105 scan 396R."
+    "detail": "These three non-5k slots in 1..120 do not occur in inv. 4105 scan 396R (118 is observed on L27 = BASE 21)."
    },
    {
     "item": "unseen entries of the overbar (b) and double-mark/tilde (t) word lists",
     "blocker": "no-key-material",
-    "detail": "Only the 60 overbar codes and 12 double-mark/tilde codes occurring in this single resolution are recovered."
+    "detail": "Only the 61 overbar codes and 12 double-mark/tilde codes occurring in this single resolution are recovered."
    }
   ],
   "texts": [
@@ -202,9 +202,16 @@
     "translation": "translation.md",
     "language": "nl",
     "state": "read",
-    "summary": "Instructs Resident Famars in Lisbon to investigate rumors of a French-Spanish-Portuguese alliance closing Portuguese ports to English and Dutch shipping, maintain King Peter II's goodwill, and sound out defensive engagements with the States General."
+    "summary": "Instructs Resident Famars in Lisbon to investigate rumors of a French-Spanish-Portuguese alliance closing Portuguese ports to English and Dutch shipping, maintain King Peter II's goodwill, and sound out defensive engagements with the States General.",
+    "read_share": 1.0,
+    "cipher_words": 146,
+    "holes": 0
    }
   ],
-  "key_file": "key.tsv"
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "146/146 words read (138/146 = 94.5% exact mechanical replay; 8 marked clerk slips restored from the matching clear register copy inv. 4610 scan 219R, including 201 for 101; 372/381 = 97.6% exact units, 0.0% unmarked). Per maintainer rule, a clerk slip counts as read where the clear copy of the same letter gives the word."
  }
 }

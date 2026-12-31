@@ -20,7 +20,7 @@ code	value	category	grade	count	notes
 95	<SHIFT=19>	shift_indicator	A	1	sets Caesar shift k=19 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
 100	<SHIFT=20>	shift_indicator	A	1	sets Caesar shift k=20 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
 105	<SHIFT=21>	shift_indicator	A	1	sets Caesar shift k=21 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
-110	<SHIFT=22>	shift_indicator	A	2	sets Caesar shift k=22 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
+110	<SHIFT=22>	shift_indicator	A	1	sets Caesar shift k=22 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
 115	<SHIFT=23>	shift_indicator	A	1	sets Caesar shift k=23 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
 120	<SHIFT=24>	shift_indicator	A	1	sets Caesar shift k=24 mod 24 on ALPH=abcdefghiklmnopqrstuwxyz
 1	BASE=12	letter_base	A	4	ALPH[(BASE+k) mod 24]; base=n
@@ -114,6 +114,7 @@ code	value	category	grade	count	notes
 114	BASE=18	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=t
 116	BASE=19	letter_base	A	2	ALPH[(BASE+k) mod 24]; base=u
 117	BASE=20	letter_base	A	3	ALPH[(BASE+k) mod 24]; base=w
+118	BASE=21	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=x; verified on scan 396R (L27, men)
 119	BASE=22	letter_base	A	1	ALPH[(BASE+k) mod 24]; base=y
 5b	aen	overbar_word	A	1	overbar word list
 15b	alle	overbar_word	A	1	overbar word list; alphabetical anomaly (15b alle before 18b aldaer, verified vz6_15_18.png)
@@ -142,13 +143,14 @@ code	value	category	grade	count	notes
 166b	en	overbar_word	A	1	overbar word list
 177b	gaen	overbar_word	A	1	overbar word list
 210b	hebben	overbar_word	A	1	overbar word list
-220b	hem	overbar_word	A	3	overbar word list; dittography 220b 220b across L34-L35 break
+220b	hem	overbar_word	A	2	overbar word list
 224b	het	overbar_word	A	1	overbar word list
+228b	hier	overbar_word	A	1	overbar word list; verified on scan 396R (L33, hem hierin)
 233b	Portugael	overbar_word	N	1	overbar word list; flat overbar drawn on L5 for Portugael (same code as 233t on L8)
 237b	haerHoMo	overbar_word	A	1	overbar word list; formula haer Ho: Mo: (clear copy: haer Ho: Mo:)
-238b	haerHoMo	overbar_word	A	1	overbar word list; formula haer Hoogh Mog: (clear copy: aen haer Hoogh Mog:)
+238b	aenhaerHoMo	overbar_word	A	1	overbar word list; formula aen haer Ho: Mo: (clear copy: aen haer Hoogh Mog:)
 242b	hij	overbar_word	A	3	overbar word list
-246b	in	overbar_word	A	2	overbar word list; used for in (dagger) and hierin (L35)
+246b	in	overbar_word	A	2	overbar word list; used for in (dagger, L6) and hierin (L33 after 228b hier)
 247b	in	overbar_word	A	1	overbar word list
 285b	met	overbar_word	A	1	overbar word list
 295b	mogen	overbar_word	A	2	overbar word list
@@ -187,4 +189,4 @@ code	value	category	grade	count	notes
 205t	Spaignen	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t)
 233t	Portugael	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t); same number as 233b on L5
 234t	denConinghvanPortugael	tilde_word	N	1	double-mark/tilde; proper names/places sub-list (135t-234t)
-201		scribe_typo	U	1	verbatim on L32; apparent scribe slip for 101 (t in engagementen)
+201		scribe_typo	U	1	verbatim on L31; verified visually at 5x zoom as clerk slip 201 for 101 (t in engagementen)
