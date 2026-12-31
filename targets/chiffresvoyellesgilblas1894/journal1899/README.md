@@ -1,5 +1,7 @@
 # Le Journal, notice headed "R.", 6 May 1899 (figures for vowels and l m n r)
 
+This is the contributor's own folder (chikchikchak, PR #5618), sent in as `targets/chiffresvoyellesjournal1899`. We moved it here on 31 December 2026, because the key is the one of this folder and one key has one entry. Run the scripts from this subfolder.
+
 Status: read in part, 31 December 2026: 11 of the 20 groups (55 %) come straight from the key. 7 are clear words in which an s is printed as a figure, and 2 (*j'ai mis*) are proposed; these 9 count as holes.
 
 A one-off notice in the *Petite correspondance* of *Le Journal* (Paris), 6 May 1899, printed page 4 (Gallica view 6), fifth column, between "M. S. … — G." and "L. M. 1893". It is written in groups of letters and figures separated by dashes. No other notice in this system was found in the 244 issues of *Le Journal* from 1 March to 31 October 1899 held in the dataset (see Remaining gaps).
@@ -39,7 +41,7 @@ Nine letters are written as figures; every other letter is left as it is:
 
 The vowels come first in their usual order, then the four consonants l m n r in alphabetical order. The whole key is in `key.tsv`; `scripts/decode.py` prints the decoding of every group.
 
-The key is not new. The project already has it from two *Gil Blas* notices of 1894 (`targets/chiffresvoyellesgilblas1894`, issue #4972, bryceadams), which also points to later *Le Journal* notices in the same digits. I worked it out again from this notice before noticing that, so the two agree independently. In those notices s is always left plain.
+The key is not new. The project already has it from two *Gil Blas* notices of 1894 (the folder above this one, issue #4972, bryceadams), which also points to later *Le Journal* notices in the same digits. I worked it out again from this notice before noticing that, so the two agree independently. In those notices s is always left plain.
 
 ## The letter s
 
@@ -86,7 +88,7 @@ The print is clear at high zoom: `d13`, `731`. With the key they give *dai* and 
 
 ## Escalation
 
-- [x] siblings: chiffresvoyellesgilblas1894 has the same key; Le Journal of March to October 1899 has no other notice of this kind.
+- [x] siblings: the two Gil Blas notices of 1894 have the same key; Le Journal of March to October 1899 has no other notice of this kind.
 - [n/a] clear-pages: no clear copy of a newspaper notice is known.
 - [x] known-keys: the key is the one of the two Gil Blas notices of 1894.
 - [x] print: this project already had the key (issue #4972); no earlier reading of this notice is known here.

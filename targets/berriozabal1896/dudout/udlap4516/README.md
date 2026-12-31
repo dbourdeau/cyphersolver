@@ -61,3 +61,5 @@ Fifteen words are in cipher (`words.tsv`).
 The text is UDLAP's. The key is by Tarruck Wheeler (#3564). PR #5656 (Brice Dudout, open on 31 December 2026) found the key in use between Díaz and Villar in 1910. Andrew Beling's UDLAP series (#5173, #5221) covers other correspondents; its `trevino1910` cites folio 4974 of 24 November, also about Ciudad Guerrero. Folio 4516 was searched for in the issues, the pull requests and the 1910 and 1911 folders of this repository and was not found. DECODE, HCPortal, Cryptiana and printed work were not searched.
 
 Prepared with Claude agents, for Brice Dudout.
+
+*Note of the maintainers, 31 December 2026: the new values are now in `../../key.tsv`. The key of 34 numbers, as it was tested here, is kept as `../../key_1896.tsv`. To run the test again: `python measure.py ../../key_1896.tsv transcription.txt record_text.txt`.*

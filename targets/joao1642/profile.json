@@ -32,7 +32,7 @@
         "image_quality": "poor",
         "notes": "164 cipher words (707 letters) as measured; the transcription file counts 158 words because it joins words split at line ends."
       },
-      "read": "read in part"
+      "read": "read"
     },
     {
       "id": "MSLIV1017-00013",
@@ -51,17 +51,17 @@
         "source": "'Carta inclusa', the same letter in clear, m0025-m0026."
       },
       "length": {
-        "tokens": 1501,
-        "distinct": 23,
+        "tokens": 1504,
+        "distinct": 25,
         "unit": "letters",
         "measured": true,
         "file": "cipher_l13.txt"
       },
       "transcription": {
         "by": "llm from images",
-        "source": "DigitArq scans m0024-m0026",
+        "source": "DigitArq scans m0024-m0026, fetched again 31 Dec 2026",
         "image_quality": "poor",
-        "notes": "Whole letter transcribed: runs A-C on m0024 and run D on m0025 ll. 1-22, re-transcribed 20 Dec 2026 from autocontrast crops (the 27 Oct file had left half of run D out as faint). 328 cipher units, 1,501 letters measured (cipher_l13.txt)."
+        "notes": "Whole letter copied again on 31 Dec 2026: a blind copy from the scans at 4-9x (blind_l13_2026-12-31.txt), then compared with the older copy, which departed from the scan, and settled on it (transcription_l13.txt). 317 cipher groups; m0024 ll. 19-32 and m0025 ll. 1-23."
       },
       "read": "read in part"
     },
@@ -330,13 +330,13 @@
       "result": "worked"
     },
     {
-      "date": "2026-10-27",
+      "date": "2026-12-31",
       "kind": "verification",
       "technique": [
         "statistical test",
         "language-model scoring"
       ],
-      "what": "Statistical validation (docs/_validate.py): 1164 tokens, 20 types, pt-modern order 4: reading -2.508 per letter; random keys -7.09 (z 6.9); key annealed onto shuffled ciphertext best -4.213 (mean -4.283, z 27.7); annealer on the real text -2.472. Verdict: pass.",
+      "what": "Statistical validation (docs/_validate.py): 1973 tokens, 20 types, pt-modern order 4: reading -2.883 per letter; random keys -7.091 (z 6.6); key annealed onto shuffled ciphertext best -4.379 (mean -4.436, z 36.0); annealer on the real text -2.836. Verdict: pass.",
       "result": "worked"
     },
     {
@@ -431,40 +431,52 @@
     {
       "date": "2026-12-31",
       "kind": "verification",
-      "what": "Letter 9 counted under #4889: 18 of its 23 holes stand at the same place in the clear copy of the same letter (m0021, read again on the scan). 135 -> 153 of 158 cipher words, 135 by the key alone; five stay open. The rule was written before the scan was opened; not blind, one AI reader, no person has checked it (dudout/count-3112/). Letter 13 not recounted: its transcription departs from the scan of m0024.",
+      "what": "Letter 9 counted under #4889: 18 of its 23 holes stand at the same place in the clear copy of the same letter (m0021, read again on the scan). 135 -> 153 of 158 cipher words, 135 by the key alone; five stay open. The rule was written before the scan was opened; not blind, one AI reader, no person has checked it (dudout/count-3112/). Letter 13 not recounted there: its transcription departed from the scan of m0024.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "transcription",
+      "what": "Letter 13 copied again from the scans of m0024 and m0025 at 4-9x before the older copy, the key or the reading was opened (blind_l13_2026-12-31.txt; the first twelve lines of the clear copy, on the same page, had been seen). The key gives running Portuguese from it at once. All the departures reported by Brice Dudout are confirmed: six groups of the older copy were clear words ('eq no caso de', 'q procureis'), one ('zu') is not on the scan, a phrase of eight groups was copied twice, and the last line of m0024 read 'para me advertirdes delle' where the scan has 'para lhe averem de defirir'. Differing places settled on the scan (not blind), transcription_l13.txt.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "what": "Letter 13 recounted from the new copy (recount_l13/count_l13.py): 317 cipher groups, 241 (76.0%) by the key alone, 308 (97.2%) with the clear copy, 9 open; 293 (92.4%) without the 15 words from the copy that stand on a doubtful sign. Before: 260 of 328. The clear copy was also copied again (m0025-m0026). The letter passes the count of 302 but is kept 'read in part' because the margin rests on doubtful signs read by one AI reader; no person has checked it.",
       "result": "worked"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-10-27",
+      "date": "2026-12-31",
       "model": "pt-modern",
       "file": "validation.tsv",
-      "tokens": 1164,
+      "tokens": 1973,
       "types": 20,
-      "tokens_per_type": 58.2,
-      "score": -2.508,
+      "tokens_per_type": 98.65,
+      "score": -2.883,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -7.09,
-          "sd": 0.661,
-          "max": -5.137,
-          "z": 6.9,
+          "mean": -7.091,
+          "sd": 0.64,
+          "max": -5.236,
+          "z": 6.6,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.283,
-          "sd": 0.064,
-          "max": -4.213,
-          "z": 27.7,
+          "mean": -4.436,
+          "sd": 0.043,
+          "max": -4.379,
+          "z": 36.0,
           "p": 0.1429
         }
       },
-      "power": -2.472,
+      "power": -2.836,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.508; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.472"
+      "notes": "claimed per-occurrence score -2.883; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.836"
     },
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Both alphabets rebuilt from clear text in the same letter-book: the clear copies of letters 8, 9 and 13 (alphabet A) and the volume's list of deciphered passages for two 1645 siblings (alphabet B); the same list also deciphers letter 56's passage in alphabet B.",
@@ -475,10 +487,10 @@
     ],
     "class": "read in part",
     "key": "recovered",
-    "fraction_read": 0.822,
+    "fraction_read": 0.913,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Strict count of 20 Dec 2026 over every cipher word of the six letters (outcome.texts cipher_words/holes): 9: 135/158; 13: 260/328; 44: 11/17; 49: 80/101; 56: 3/4; 153: 19/32; 508 of 640. Probable, corrected and miswritten words, doubtful signs and values attested in one letter only are holes. On 31 Dec 2026 18 holes of letter 9 were counted from the clear copy of the same letter (#4889): 9: 153/158; 526 of 640 (dudout/count-3112/).",
+    "fraction_read_source": "Strict count over every cipher word of the six letters (outcome.texts cipher_words/holes), with the clear copies of letters 9 and 13 counted (#4889; owner's decision of 31 Dec 2026): 9: 153/158; 13: 308/317; 44: 11/17; 49: 80/101; 56: 3/4; 153: 19/32; 574 of 629. By the key alone 9: 135; 13: 241; together 489 of 629 (77.7%). Letter 13 counted on its new copy of 31 Dec 2026 (recount_l13/): 15 of its 67 words from the clear copy stand on a group with a doubtful sign; without them it is 293/317 (92.4%) and the total 559/629 (88.9%).",
     "verification": [
       "statistical test",
       "independent verification"
@@ -490,14 +502,14 @@
     },
     "gaps": [
       {
-        "item": "letters 9 and 13 (runs A-C): words the scribe miswrote or with a doubtful sign (23 in letter 9, 12 in runs A-C of letter 13)",
+        "item": "letter 9, five words (zox, gut, urfe, half of troco, a blotted name); letter 13, nine groups: mandarem, muitas, the two unread signs and the large sign for 'os Franceses', a blot on m0025 l. 15, composicam, cessacam, intentos, defirir",
         "blocker": "needs-physical-access",
-        "detail": "the clear copies give every word, but as written the cipher does not; whether a sign is the scribe's slip or a misreading at 1060 px needs a better image from ANTT"
+        "detail": "Letter 13 was copied again from the scan on 31 Dec 2026 (one AI reader, blind first copy). Four of its nine open groups are blotted, smeared or worn; one is a sign that is not in the key; four are legible but too far from the word, or the clear copy has another word there. 15 further words counted from the clear copy stand on a group with a doubtful sign. Whether these are the scribe's slips or misreadings at 1060 px needs a better image from ANTT."
       },
       {
-        "item": "letter 13 run D (m0025), 56 holes clustered in ll. 13-22; letter 49, 21 holes (the goods list of ll. 11-12); letter 44, 6 holes",
+        "item": "letter 49, 21 holes (the goods list of ll. 11-12); letter 44, 6 holes",
         "blocker": "illegible",
-        "detail": "rubbed, show-through and joined signs at 1060 px, the only size DigitArq serves; letters 44 and 49 have no clear copy, and the Carta inclusa only gives the sense of run D"
+        "detail": "rubbed, show-through and joined signs at 1060 px, the only size DigitArq serves; letters 44 and 49 have no clear copy"
       },
       {
         "item": "letter 153: 5 holes with a value found in this letter only (do: v = d; alguma: v = l; pessoa: t = p; que, advertir: Z = e)",
@@ -531,6 +543,14 @@
         "date": "2026-10-27",
         "source": "https://bdudout.github.io/europe-chiffree/en/documents.html#nisa-1644",
         "published": true
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "counted letter 9 with its clear copy (153 of 158) and reported that the transcription of letter 13 departed from the scan; the new copy of 31 Dec 2026 confirms it",
+        "date": "2026-12-31",
+        "source": "pull request #5601",
+        "published": true
       }
     ],
     "notes": "Letters 9 and 13 have contemporary clear copies and letter 56's passage is deciphered on m0276, so their content was known; the new reading is letter 153 in alphabet B, and letters 44 and 49, which have no decipherment.",
@@ -543,16 +563,16 @@
         "contemporary": "clearcopy_l09.txt",
         "summary": "The release of the Infante D. Duarte: the French king's letters to Prince Thomas and Longueville to intercept his escort to Milan, Spanish prisoners of rank to be exchanged for him, force or flight too dangerous for his life, secrecy essential.",
         "read_share": 0.968,
-        "state": "read in part",
+        "state": "read",
         "translation": "translation_l09.txt",
         "language": "pt",
         "reading_review": {
-         "grade": "A",
-         "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
-         "reader_kind": "model",
-         "independent": true,
-         "date": "2026-12-23",
-         "note": "Reads as coherent Portuguese; checked against the clear copy. Images not compared."
+          "grade": "A",
+          "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-23",
+          "note": "Reads as coherent Portuguese; checked against the clear copy. Images not compared."
         },
         "reading": "reading_l09.txt",
         "cipher_words": 158,
@@ -564,20 +584,22 @@
         "transcription": "cipher_l13.txt",
         "decryption": "decryption_l13.txt",
         "contemporary": "clearcopy_l13.txt",
-        "summary": "French ships licensed for Madagascar; Richelieu reported dead, the man who most fomented the war with Castile; Nisa to penetrate the secrets of Castile and of the French court; São Lourenço belongs to the Portuguese crown, no foreigner may trade or build forts there, and the French court is to be told so without revealing that Nisa reported it.",
-        "read_share": 0.793,
+        "summary": "French ships licensed for Madagascar; Richelieu reported dead, the man who most fomented the war with Castile; Nisa to penetrate the intentions of Castile and the mind of the French court; São Lourenço belongs to the Portuguese crown, no foreigner may trade or build forts there, and Nisa is to oppose it as if on his own account, without revealing that he had reported it or been answered.",
+        "read_share": 0.972,
         "state": "read in part",
         "translation": "translation_l13.txt",
         "language": "pt",
         "reading_review": {
           "grade": "B",
-          "by": "Claude Opus 5.5 (model reader)",
-          "date": "2026-12-20",
-          "note": "Runs A-C coherent with scattered holes; run D (m0025, re-transcribed 20 Dec 2026) builds the sentences of the Carta inclusa but its holes cluster in ll. 13-22."
+          "by": "PR review of #5601 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-31",
+          "note": "The new text of 31 Dec 2026, read whole with its translation and clear copy: runs A, C and D join the clear words into continuous Portuguese sentences, and run B breaks once, where the scribe passes from 'vos' to 'que mais fomentava' and leaves out a clause of the clear copy; nine words stay open. Images not compared."
         },
         "reading": "reading_l13.txt",
-        "cipher_words": 328,
-        "holes": 68
+        "cipher_words": 317,
+        "holes": 9
       },
       {
         "doc": "MSLIV1017-00044",

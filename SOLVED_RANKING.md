@@ -2035,7 +2035,7 @@ Ranked by how firmly the negative is established and how prominent the item was.
 
 **Prospero Santa Croce (nuncio in France) → Cardinal del Monte (1553; catalogue 245)**: read at the time and printed deciphered (Lestocquoy 1972, ANG 9); Lasry's key on DECODE reproduces it. Only R9's cancelled postscript cipher is read here. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/santacroce1552.html).
 
-**Etienne Bourdeaux (Berlin) → Maarten van der Goes (1801; catalogue 228)** — read from the ministry’s contemporary clear copy, which DECODE had imaged under the neighbouring record R1946; no cryptanalysis, the code groups not aligned. Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/r1944.html).
+**Etienne Bourdeaux (Berlin) → Maarten van der Goes (1801; catalogue 228)** — read from the ministry’s contemporary clear copy, which DECODE had imaged under the neighbouring record R1946; no cryptanalysis; part of the key was rebuilt from that copy on 31 December 2026 (PR #5612). Ranked as source identification, not as a solve. [Write-up](https://cyphersolver.com/r1944.html).
 
 **Sir Nicholas Throckmorton (Greenwich) → the Regent Moray (1569; catalogue 83)**: read at the time (interlinear, Bain no. 1103, Tomokiyo's key); the stain-faded passages read again from the cipher with the published key. Ranked as source identification and text recovery, not as a solve. [Write-up](https://cyphersolver.com/throck1569.html).
 

@@ -1,79 +1,31 @@
-# R5505: reading (pass 3), one cipher line per line; { } clear text, « » nulls and unvalued signs, [ ] unread, < > conjecture (<reading: key output>; a capital in the key output is a sign the reading skips), [·] a sign not read
-{Ill.me princeps et ex.me domine domine mi sing.me} {quando} «2 o» «P» [·] acio la vostra signoria sia de tuto avisata el di
-<d«w»«u»e: dCe> capo d'ano iunsi «BYG» su quelo de la Marandola dove ho trovato ser <C«D1»ristoforo: cAristoforo> can«k»celaro de-
--l «m» [e] «c» conte Iacomo «st» [bedn]«w»[do] «olo» el qua«P»le fa
-{La mia Ill.ma Sig.ria} per sua pa«od»rte me ha fato
-molte <offerte: orerte> [aoi] me conforta per modo alcuno [·]
-{che senza fallo me pare impossibile a l'altro} «c X» torni [dal]
-«2 o» che [a] «phi» che io [·] «c X» voglia <far avere: favere> <freta: freta> «st» «od» de <alcuni: acuni> arme [·] «c u c» esendo [amario] el fine de <la: lASa> [sa] «olo» [fir]
-{quando} e [·] «u» «P» ma l'uno per l'a«c»ltro trovara megliore condicione {quelli poveretti prego La mia}
-{Ill.ma Sig.ria se digni haver racomandati} e che quelo fara per lui [·] «w» «2 o» fara per <mi: mADDEd> «st» [dded] [be] «olo»
-dice me e cio [d] che se l me pare se tore la impresa de queste <sue: suETe> [tem] «BYG»
-{quando} e intenden«m»«c»do de
-con queli da {inviata como in loco bisognava, ho altre volte scritto a La mia S.ria}
-«Eb» [core] io e metendome in-
--seme con loro <che: SB=che> oltra lo favore <che: SB=che> me dara de «k» «P» «Oc» [i] gente che me vole donare lo <marchesato: marc?esato> <da: da…> [perigranoli]
-ho risposto che questa [·] «c X» e «od» impresa da tore [iddi] «phi» che «Rb» «olo» cusi legiermente [·] «c u c» prima«od»mente
-voi haviti «olo» «BYG» «c» [trodolongdladenti] <poi: pOAoc> «a u c» ritrovandome [v] a Cremona io la «od» [ie] sentito che <cercava: cerciva>
-<che: SB=che> ha meso lo <acordo: a?ordo> «P» «c X» mancava se [·] «c X» per voi per [·] la [elal] cosa [·] «c X» me pareria <metermene: mefermene…> [losle]
-[masi] {Et atto mai se trovara che io fosse sentito ne fatto per alcuno de li amici}
-«BYG» «c» ne poterme fidare de loro e questo ho dito e usato a bon fine da se me poi che questo [·] «c X» ma pare
-la se io voleva tore la impresa de [nm] <che: SB=che> «c X» me «olo» «od» mancaria ut supra
-{quando} li ho risposto «od» [n]
-[den] dicendo <che: SB=che> [cao] che io fo «u» «P» [to] a fine de [sanlitignoraa] per fare <cosa: cosa…> [lipaaeia] [eecianaa]
-per t«m»raerlo de tan«Eb»to periculo dove me pare <che: SB=che> se ritrovi mostrandoli quelo che de <a esperare?: aespera>
-<che: SB=che> «X8» [re] mai stando cusi risposeme «phi» diseme {quando} {Et non senza fallo a li cosi honesti et debiti ...}
-{et la indubitatamente} conclusivamente che l havea terminato de [·] «c X» <usare: usarEDIEe> [dieeira] e <ordine: ordie> con
-chi [i] me pare se che [l] dove se tore parti-
-{quando} -to cusi faria {volunteri ...}
-[i] «olo» io la ho fato rispondere per lo dito suo <cancelero: cancelaero> con bisogna atendero a sua «k»
-«m» «X8» <rispo«u»sta: raspoCsta> che la quale esendo de la natura che costui me ha per sua parte {dio sa}
-{L... andato} <r«u»eferito: rCeferito> me faro poi un paso piu <inanci: anancIEi> [eipal] con me parera mesuratamente
-basti «X8» «P» «od» signore se le cose deno andare bene siano governate secretamente e a perdona-
--re voglianse parlo [·] «u» «Eb» prosuntuosamente [n] «a u c» la fede che vi porto me fa havere ques-
--ta <securta: securt?> questi fuorusiti de [t] dicono havere lo fato loro in ordine [ie] {in modo che}
-{rasonevolmente} <offeriscono: eoferiscono> me farmene signore ma per volere «c» <non: n> fare che la cosa habian [boi]
-{quando} <che: SB=che> «P» [o] efeto per eser molto <distanti: distano> e stando qui da la impresa {La ... i quali menino}
-{... et dishonore} bisogna che intra in Cento [m] forsa in San Zovane e che va core per esar [·]
-«od» «u» «Eb» piu [nev] propinquo [iai] «c X» <fallo: fauo> dubio alcuno <per: per…> [ingaloo] [foreia] de obtenere
-per litera [·] «c X» e posibile «P» «od» posa chiarire la nostra mente circa cio di me <i pensieri: ipansera>
-e desegni [·] «n» heri me ne [a] mandome ser Andrea Gualengo suo <oratore: oratare> capitanio de <Modena: modeni>
-{Et e cosa bonissima vista et rasonevole} per le casone vederiti per questa
-inclusa per l ultima <parte: pirte>
-{quando} poditi intendere con me v«BYG»«c»oleva ligare [ae] e «m»
-«od» obligare onde per la <mia: mii> <risposta: riosposta> vederiti como me [so] {tutte le mie gente d'arme}
-«X8» che governata e [gra] mandato da <mi Iacomo da: miiacomoda> Cesena «od» suo famio [n] «2 o» «olo» con <letere: latere> de <credenzia: credenzica> <me: mEe> [efpo-]
-[-stan] tre cose la prima <che: SB=che> de ogni mio honore e bene [·] «c» «u» «Eb» sempre e <voria: voeria> contento e <similiter: similater> de [lmole]
-el contrario [l] che l voglia a lasare la casone de la mia partita {non haveria mai creduto che la ... mente de la mia Sig.ria fosse possuto}
-«m» «c» da «dd» de a questo l ho <ringraciato: rigraciata> e avisato de la <casone: casona>
-{Intendando che grandemente} la secunda <che: SB=che> l voglia avisare del mio pensero [isero] animo de ritor-
--nare cum la «dd» «st» [mlaeoaoeep] «olo» «k» <li: li…> ho risposto <che: SB=che> l mio pensero e de <acostarme: acostarme…> [ea] «u» [iiegl]
-io me fara [·] «u» ma con e la «dd» «c X» [·] e mio pensero de ritornare e la «Dt» «P» da po
-[lateria]
-se io ho animo de aquistare nido verso Romagna a l <che: SB=che> ho «P» risposto de [·] «c X» per <esere: eser> servidore e
-amico de q«m»uanti dominano in q-
-{quando} -uele parte poi esendo se ne a <alcuno: avcvno…> [apoeaono] se [an] faria per
-mi fate queste risposte me da [sese] dando me <ricetto: ricet> e aita et favore de gente con [otole] se la impre-
--sa contra «phi» como {quando}
-co«BYG»«c»mo de liberta e <che: SB=che> con aquista se «od» fose <de: dEe> [eg] «X8» «c» li risposi <de: dENe> [ne-]
-[-an]
-{pero et La mia Ill.ma Sig.ria grandemente} qualunche <altro: autrOUTCo> [ltco] «Eb» «u» [liaare] [sud] a le tene de la «dd» in
--fuora pero <che: chee…> «st» [oaaqsee] «olo» aperta fo aprile so obligato
-{quando} «m» per <capitoli: capiouli> «c X» li
-«BYG» «c» <offendere: ofendere> risposeme <che: SB=che> esendo costui como <de: dEOCUe> «X8» «a u c» [leit] lega con esa «st» «olo» se io restese per «Eb»
-questo de tore la <impresa: impres> che la [diside] «c X» «c u c» li mei capitula «c X» [sistendo] [na] «od» «c» «X8» se [·] «c X» verso «m»
-lo suo «w» «ct» sta«P»to e soi adherenti ma questo [·] «c X» e suo adherente e con questo heri partida mi aten-
--do a subita risposta {quando}
-«k» piu [e] a li scrivere una <litera: uiferANa> [na] «n» «BYG» «c» «P» voglia <opera«u»re: operaCre> [m] «od»
-que conduce a li vostri servicia [·] «c u c» quela se rende certisima «c X» «Eb» «P» [usi] {quando}
-ho de lo [sai] <coman-: coman…>
-[-amen] [n] «c» [atane] faro se [·] «c X» quelo vo che ha la sua «P» «od» signoria <ricomandome: ri?omandome> sempre a la vostra «P»
-s«od»ignoria [e] [e] Fosa <tercia: ter[n]«2 o»«X8»[e]cia>
-«u» ianuaria «od» «m» la copia de [·] «n» «P» dove <aveni-: aveni>
-«ct» <-re: re> <inclusi: inclus> «st» [qusensn] «m» «olo» [aon] quest«od»a ser«BYG»«c»a <inclusa: incdvea…> <in: in…> <una: uIma>
-{quando} [dl]
-«2 o» [ia] «u» [nbo] «Eb» [no] «st» «olo» [n] «u» [no] «P» [nui]
-{quando} [maooaiglaate] se «P» «c X» [glae] «BYG» «c» e la <mio: mio…> [sqs] «olo»
-[igal] «Eb» [o] «u» [oa] «P» «ct»
-«st» [uaneapia] «olo» <ser«k»«P»vi«Eb»to«od»r: servitor…> «u» [toaa-]
-[-berte] «X8» [as] <Brandolinus: bra«P»«st»ndo«k»[n]lin«m»«od»«Eb»us> «c» [aa] «Eb»
+# DECODE R5505: Tiberto Brandolini to Francesco Sforza, Fossa, 3 January [1453]: reading
+
+Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 31. Reading by Mikael Hammarlind, with Claude (issue #5668, 31 December 2026, CC BY 4.0), in the marks of this folder.
+
+**Marks.** `{clear}`: written in clear in the letter. `[word]`: a word sign of the key sheet (one word). `<reading: key output>`: a word where the reading differs from the key; `<...: key output>`: not understood; `<·: key output>`: signs that the reading leaves out. All these, and words with `(?)`, are holes. `?` in a key output is a sign that is lost or not read. What stands between the two signs that the sheet defines as "means nothing" is left out. Word division, v/u, punctuation, accents and capitals are the reader's.
+
+**783 of 810 cipher words are the output of the key (96.7%); 27 holes.**
+
+## Reading
+
+{Illustrissime princeps et excellentissime domine, domine mi singularissime.} Aciò la vostra signoria sia de tutto avisata: el dì de capo d'anno zunsi su quelo de la <Mirandola: marandola>, dove ho trovato ser Cristoforo, cancelero del conte Iacomo, el quale {...} per sua parte me ha fato <molte: malte> offerte, poi me [con]forta per modo alcuno {...} [non] torni <dal: dil> <a: a?>, [che] io [non] voglia <far havere: fauere> fretta de acunzarme; [perché], essendo a marzo el fine de la sua ferma, <l'uno: la uno> per l'altro trovarà megliore [con]dicione {...}, et [che] quelo farà per lui, farà per mi. Dice me eciam [che], se 'l me paresse tore la impresa de queste sue terre, intendendome [con] queli da Corezi {...} et mettendome inseme [con] loro, [che], oltra lo favore [che] me darà de [denari] et gente, [che] me vole donare lo marchesato da Perigranoli(?).
+
+Ho risposto [che] questa [non] è impresa da tore cusì legiermente, [perché] primamente voi haviti troppo longo la <dente: denti>; poi, [perché], ritrovandome a Cremona, io vii et sentitti [che] cercavano cum esso lo accordo, et [non] mancava se [non] per voi, per la qual cosa [non] me pareria mettermene le sue mani {...}, ne poterme fidare de loro. Et questo ho ditto et usato a bon fine da sse. Me poi [che] questo [non] me pare(?), va(?), se io voleva tore la impresa de [Bologna], [che] [non] me mancaria ut supra.
+
+Li ho risposto <...: denn> dicendo [che] ciò [che] io fo, fo a fine de <farli: sarli> signoria, per fare cosa li piaza, et eciam per trarlo de tanto periculo dove me pare [che] se ritrovi, mostrandoli quelo [che] deve sperare, mai stando cusì. Risposeme et disseme {...} [con]clusivamente [che] l'havea terminato de [non] <usare: usire> di mei raccordi, et [con] chi me paresse [che] 'l dovesse tore partito, cusì faria {...}. Io la ho fatto rispondere per lo ditto suo canceliero [quanto] bisogna. Attenderò a sua risposta, la quale, essendo de la natura [che] costui me ha per sua parte {...} refferito, me farò poi un passo più inanci, et [tanto] più [quanto] me parerà, mesuratamente.
+
+Basti, signore: se le cose denno andare bene, siano governate secretamente; et a perdonare vaglia se parlo prosuntuosamente, [perché] la fede [che] vi porto me fa havere questa securtà.
+
+Questi fuorusiti de [Bologna] dicono havere lo fatto loro in ordine, et {...} offeriscono me farmene signore; ma per volere fare [che] la cosa habia bono effetto, per esser <molto: malto> distante, stando qui, da la impresa {...}, bisogna [che] intri in Cento, et forsa in San Zuane et Crevacore, per esser più propinquo; <...: ioi> [non] fanno dubio alcuno, per inganno o forza, de obtenere. Per littera [non] è possibile possa chiarire la vostra mente circa ciò, di mei penseri et desegni.
+
+[Duca de Modena] heri me mandò meser Andrea Gualengo, suo oratore, capitanio de <Modena: modeni> {...}; per le casone vederiti per questa inclusa. Per l'ultima parte porriti intendere [quanto] me voleva ligare et obligare; unde per la mia risposta vederiti como me so {...} governata.
+
+E gha mandato da mi Iacomo da Cesena, suo famio, [con] littere de credenzia. Ha me exposto tre cose. La prima, [che] de ogni mio honore et bene sempre el seria [con]tento, et similiter del male el [con]trario; et [che] 'l voglia avisare la casone de la mia partita da [Signoria de Venetia]. De questo l'ho rigraciato et avisato de la casone. {...} La secunda, [che] 'l voglia avisare del mio pensero, et se ho animo de ritornare cum la [Signoria de Venetia]. Li ho risposto [che] 'l mio pensero è de accostarme a chi meglio me farà, ma [con] la [Signoria de Venetia] [non] è mio <pensero: penseri> de ritornare de la da Po. La terza, se io ho animo de aquistare nido verso Romagna. Al [che] ho risposto de [non], per esser servidore et amico de quanti dominano in quele parte; poi, essendo senza alcuno apozo, [non] faria per mi. Fatte queste risposte, me disse, se, dandome <ricetto: riceto> et aita e favore de gente, io tolesse la impresa [con]tra <[sign not on the sheet]: _> como homo de libertà, et [che] [quanto] aquistasse fosse de [Sigismondo Pandolfo]. Li risposi de <non: nnon>, [perché] qualunche altro loco li paresse da le terre de la [Signoria de Venetia] in fuora, però [che] per tutto aprile so obligato per capituli [non] li offendere. Risposeme [che], essendo costui <homo: homa> de [Re de Aragona], [perché] l'è in lega [con] essa, se io restesse per questo de tore la impresa. Li dissi de [non], [perché] li mei capituli [non] <sistendono: sistendona> se [non] verso lo suo stato et soi adherenti, ma questo [non] è suo adherente. Et [con] questo heri partì da mi. Attendo a subita risposta.
+
+Piazavi scrivere una littera a [duca de Modena], voglia operare me [con]duca a li vostri <servicii: seruicio>, [perché], quela se rende certissima, [non] usirò de li soi <comandamenti: comandamento>, ne farò se [non] quelo vorà la sua signoria. Riccomandome sempre a la vostra signoria. Ex Fossa, tercia ianuarii. La copia de [duca de Modena], dove avenire(?), inclusa in questa serà inclusa in una de Zanbono. [Non] vi maravigliate se [non] gli è el mio <sigilo: sigalo>. Servitor Tibertus Brandolinus.
+
+## Notes
+
+- **Yes or no?** M11-M12: *Li risposi de <non: nnon>* is not settled. In the contributor's signs the place gives *nn* and *on*, and he reads *de non, perché*. The blind copy (`dudout/r5505-p2-3112/`) has the sign *Si* of the sheet there: *li risposi de si, et*. The words that follow, "any other place he liked except the lands of Venice", seem to fit *si*. The image has to decide; it was not seen here.
+- M11: a ring with a cross in it, after *contra*, is not on the sheet in this form. It may be the sheet's *Federicus de Urbino* (Dudout, "probable"). It stays a hole.
+- Of uncertain sense: *troppo longo la dente*, *a fine de farli signoria*, *dove avenire*. *Perigranoli* is not identified.

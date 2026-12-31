@@ -1,29 +1,33 @@
-"""The notices of H. de A., El Liberal, Madrid, 1909: nine figures and two odd signs for eleven letters, the rest plain, some words backwards. Standard library only.
+"""The notices of H. de A., El Liberal, Madrid, 1909-1910: figures, figures in brackets and the fraction 1/2 for eleven or twelve letters, the rest plain, some words of 1909 backwards. Standard library only.
+key.tsv has one column for 1909 and one for 1910: in 1910 the consonants n, s, d, c are figures in brackets and the bare 6 is b.
 python decode.py          writes decryption.txt: key.tsv over transcription.txt, nothing corrected
 python decode.py count    also sets every cipher word of reading.md against that output, writes words.tsv and prints the strict count
 transcription.txt: line, tab, signs; {clear text}; ? after a sign = doubtful. < = a group read from right to left.
-reading.md: {clear text}; [word] = a wrong, missing or unread letter; [word*] = every letter fits, but a sign is doubtful;
-[+word] = left out by the writer. All of these are holes. A word outside the marks must be given whole by the key. i and y count as one letter, and so do n and ñ."""
+reading.md: {clear text}; [word] = a wrong, missing or unread letter; [word*] = every letter fits, but a sign is doubtful or the sense is not clear;
+[+word] = left out by the writer. All of these are holes. A word outside the marks must be given whole by the key. i and y count as one letter, and so do n and ñ, and b and v (in 1910 the sign 6 stands for both)."""
 import re
 import sys
 import unicodedata
 from pathlib import Path
 
 H = Path(__file__).resolve().parent
-SAME = {'y': 'i', 'ñ': 'n'}
+SAME = {'y': 'i', 'ñ': 'n', 'v': 'b'}
 WEAK = set()
 
 
-def key():
-    return dict(l.split('\t')[:2] for l in (H / 'key.tsv').read_text(encoding='utf8').splitlines() if l and l[0] != '#' and not l.startswith('sign\t'))
+def key(year):
+    rows = [l.split('\t') for l in (H / 'key.tsv').read_text(encoding='utf8').splitlines() if l and l[0] != '#']
+    c = rows[0].index(year)
+    return {r[0]: r[c] for r in rows[1:]}
 
 
 def texts():
     """{document: [(line, [(sign, value, sure?)])]}; {clear} parts as ('{clear}', None, True). Value '' = null, '?' = no value."""
-    k, out, doc = key(), {}, 'letter'
+    k, out, doc = {}, {}, 'letter'
     for l in (H / 'transcription.txt').read_text(encoding='utf8').splitlines():
         if l.startswith('## '):
             doc = l[3:].split(' ')[0]
+            k = key(doc[:4])
         if not l or l[0] == '#':
             continue
         n, body = l.split('\t')
@@ -33,7 +37,7 @@ def texts():
                 row.append((t, None, True))
                 continue
             back, g = t[0] == '<', []
-            for s, q in re.findall(r'(\(1\)|1¦2|[a-z1-9])(\??)', t):
+            for s, q in re.findall(r'(\([12679]\)|1¦2|[a-z1-9])(\??)', t):
                 g.append((s, k.get(s, '?'), not q))
             row += g[::-1] if back else g
         out.setdefault(doc, []).append((n, row))
@@ -117,15 +121,19 @@ if __name__ == '__main__':
         o += [n + '\t' + ' '.join(s if v is None else v or '-' for s, v, _ in row) for n, row in rows]
     (H / 'decryption.txt').write_text('\n'.join(o) + '\n', encoding='utf8', newline='\n')
     if sys.argv[1:] == ['count']:
-        out, all_ = ['document\tkey_gives\treading\tstatus'], [0, 0, 0]
+        out, all_, low = ['document\tkey_gives\treading\tstatus'], [0, 0, 0], [0, 0, 0]
         for d, sec in sections().items():
             ws, c = words(sec), [0, 0, 0]
             for (w, mk), (g, s) in zip(ws, status(d, ws)):
-                if s and s != mk and mk != 'x' or mk == '*' and s != '*':
+                if s and s != mk and mk != 'x' or mk == '*' and s == 'x':
                     print('mark differs:', d, w, repr(mk), repr(s), g)
                 c[{'': 0, '*': 1}.get(mk or s, 2)] += 1
                 out.append(f"{d}\t{g}\t{w}\t{mk or s or '='}")
             all_ = [a + b for a, b in zip(all_, c)]
+            if c[0] < 0.6 * sum(c) and c[1] + c[2] > 2:  # decoded, not read
+                low = [a + b for a, b in zip(low, c)]
             print(f'{d}: {c[0]} of {sum(c)} cipher words ({c[0] / sum(c):.1%}); {c[1]} on a doubtful sign, {c[2]} other holes')
         print(f'all: {all_[0]} of {sum(all_)} ({all_[0] / sum(all_):.1%})')
+        n = [a - b for a, b in zip(all_, low)]
+        print(f'without the notices under 60%: {n[0]} of {sum(n)} ({n[0] / sum(n):.1%})')
         (H / 'words.tsv').write_text('\n'.join(out) + '\n', encoding='utf8', newline='\n')

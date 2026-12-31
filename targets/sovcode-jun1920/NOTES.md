@@ -75,6 +75,14 @@ of the two times of sending, 20:30 and 13:15.
 
 Not tried: a search of other volumes for second copies of these messages or for more glossed sheets.
 
+## Prior work
+
+George Lasry gives readings of four of these messages on the WWI Cipher Repository (December 2026; his list of 30 December 2026): 6975 (21 of 27
+groups by his count), 6987 (64 of 72), 6996 (44 of 50) and 6997 (46 of 52). He uses the same code book, which he calls "Soviet Kod 8", form B. They were
+not used here, and which came first is not known. Copied into `ww1ciphers_lasry.md` at his request. The two agree on most groups. In 6996
+he leaves 1034, 7841, 6039 and 6844 open (here добуд, обход, мое, лошад), and has "отк" for 8502 (here repaired to отправ) and "когда" for 6165 (here ко).
+He also reads catalogue 6998 (29 May 1920) with this book; that message is not in this folder.
+
 ## Files
 
 `transcription.txt` and `repairs.tsv` (input), `decode.py` (writes `decryption.txt` and the transcription and decryption of each message in `texts/`),

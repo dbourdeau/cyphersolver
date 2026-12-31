@@ -1296,6 +1296,78 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "12149 pp. 205-206, 209-210",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12149, PDF pp. 205-206, 209-210",
+   "date": "1881-09-20",
+   "year": 1881,
+   "country": "Mexico",
+   "route": "Mazatlán -> Mexico City",
+   "places": {
+    "from": "Mazatlán",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "12149 p. 211 (the part in cipher).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 27,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12149-50.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12149.pdf#page=205",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the cipher on p. 210 and the clear copy. No person has checked it."
+   }
+  },
+  {
+   "id": "12150 pp. 34-35",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12150, PDF pp. 34-35",
+   "date": "1882-08-03",
+   "year": 1882,
+   "country": "Mexico",
+   "route": "Mazatlán -> Mexico City",
+   "places": {
+    "from": "Mazatlán",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "12150 p. 36.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 123,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12149-50.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12150.pdf#page=34",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -1388,6 +1460,12 @@
    "kind": "verification",
    "what": "20 more telegrams (issue #5408 and #5409) run through the key by script: 436 of 525 cipher words straight from the key, 87 more from the clear copies, 2 not settled.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "2 more telegram(s) (issue #5638) run through the key by script: 22 of 31 cipher words straight from the key, 9 more from the clear copies, 0 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1411,10 +1489,10 @@
    "verdict": "too short",
    "notes": "24 numbers are too few for a language test. The key comes from other texts."
   },
-  "fraction_read": 0.987,
+  "fraction_read": 0.9874,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "672 of 681 cipher words: 149 of 156 before, 523 of 525 in the 20 telegrams of issue #5408 and #5409 (436 from the key, 87 more from the clear copies). Before: decode.py --check: 149 of 156 cipher words in sixteen telegrams; 114 straight from the key, 35 with a slip from the clear copies, 7 not settled.",
+  "fraction_read_source": "703 of 712 cipher words: 149 of 156 in the first sixteen telegrams, 523 of 525 in the 20 telegrams of issues #5408 and #5409, 31 of 31 in the two of issue #5638 (22 from the key, 9 more from the clear copies).",
   "provenance": "contributed",
   "credits": [
    {
@@ -1501,6 +1579,25 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies of the time in the same files (11677 p. 106; 11677 p. 108; 11677 p. 58; 11677 p. 63; 11678 p. 104; 11678 p. 105; 11678 p. 112; 11678 p. 146; 11678 p. 151-152; 11678 p. 155; 11678 p. 192-193; 11678 p. 247; 11678 p. 266; 11678 p. 290; 11678 p. 297; 11678 p. 4; 11678 p. 56; 11678 p. 59; 11678 p. 72; 11678 p. 81)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "The telegram(s) and the readings. Images: AHSEDENA, Memórica México (linked, not copied). With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5638"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5638"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies or solutions of the time in the same files (12149 p. 211; 12150 p. 36)."
    }
   ],
   "texts": [
@@ -2324,6 +2421,52 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "12149 pp. 205-206, 209-210",
+    "label": "20 September 1881, Reyes: a grave charge",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12149-50.txt",
+    "decryption": "decryption_12149-50.txt",
+    "reading": "reading_12149-50.md",
+    "reading_section": "## 20 September 1881, Reyes: a grave charge",
+    "translation": "translation_12149-50.md",
+    "summary": "He asks to be relieved of the grave charge that was made against him over the 13th battalion.",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "3 of 7 cipher words straight from the key, 4 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5638 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: the cipher on p. 210 and the clear copy. No person has checked it."
+    }
+   },
+   {
+    "doc": "12150 pp. 34-35",
+    "label": "3 August 1882, Carbó: cavalry for Sonora",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12149-50.txt",
+    "decryption": "decryption_12149-50.txt",
+    "reading": "reading_12149-50.md",
+    "reading_section": "## 3 August 1882, Carbó: cavalry for Sonora",
+    "translation": "translation_12149-50.md",
+    "summary": "He has sent a squadron to Sonora and asks for the rest of the 6th regiment.",
+    "cipher_words": 24,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "19 of 24 cipher words straight from the key, 5 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5638 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
     }
    }
   ],

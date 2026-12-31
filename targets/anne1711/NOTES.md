@@ -44,7 +44,7 @@ All 61 runs fall at the right places in the print, in order, and the recurring g
 30, 55, 61), 839 = *you* (17, 31, 55, 57), 2101 = *Turin* (60), 2089 = *Saxony* (5). Two runs have no counterpart word in the print: 8 (`91`, between *Rome and* and *the
 infinite*) and 39 (`261`, *affairs 261 bring*); nulls or small differences between the draft and the fair copy.
 
-The code is heavy with nulls: 414 groups for 232 printed words (1.8 per word). *his* is written 328.333.388.467 in
+(Superseded on the nulls and on the order by the section of 31 Dec 2026 below: most of the extra groups spell the word.) The code is heavy with nulls: 414 groups for 232 printed words (1.8 per word). *his* is written 328.333.388.467 in
 run 37 and *him* 326.332.349.467.2269 in runs 48–49, so a word's real group is padded with dummies, and several words
 have more than one group (*Prince* 1076/2211, *Rome* 1369/519.488, *him* 894/326...). Groups are not in
 alphabetical order (466 *he* < 609 *his* < 894 *him* < 981 *your*), so it is a two-part or shuffled table, not the

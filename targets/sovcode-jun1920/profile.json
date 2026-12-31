@@ -329,8 +329,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found"
+   "exists": "partial",
+   "found": "after reading",
+   "used": false,
+   "where": "George Lasry gives readings of 6975, 6987, 6996 and 6997 on the WWI Cipher Repository (ww1ciphers.com/m/3011, /m/15416, /m/15412, /m/15413, December 2026), known here from his list of 30 December 2026. They were not used; which came first is not known. No reading of the other five entries was found."
   },
   "inputs": [
    "images",
@@ -383,7 +385,6 @@
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Book and labels rebuilt from the bureau's glosses on other sheets.",
   "key_evidence": "The labels come from glosses on 654/2 pp. 1-16, not from these messages.",
-  "first_break": true,
   "contribution": [
    "transcription",
    "key recovered",
@@ -403,6 +404,14 @@
     "role": "solution",
     "note": "code book rebuilt from the glosses, labels, readings",
     "date": "2026-12-28"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "source": "https://www.ww1ciphers.com/m/15416",
+    "covers": "ww1ciphers readings of 6975, 6987, 6996 and 6997, list of 30 Dec 2026",
+    "note": "Readings on the WWI Cipher Repository with the same code book (his name for it: Soviet Kod 8, form B): 21 of 27, 64 of 72, 44 of 50 and 46 of 52 groups by his count. Copied into ww1ciphers_lasry.md at his request. Which came first is not known; the reading here did not use them."
    },
    {
     "who": "contemporary",
@@ -440,7 +449,14 @@
   ],
   "texts": [
    {
-    "doc": "6975", "reading_review": {"grade": "B", "by": "PR review of #4619 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: a coherent Russian service message with one phrase not understood. 20 of 27 groups sure, 7 holes. Scan not compared."},
+    "doc": "6975",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4619 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: a coherent Russian service message with one phrase not understood. 20 of 27 groups sure, 7 holes. Scan not compared."
+    },
     "label": "6975, 16 Jul 1920",
     "transcription": "texts/6975_transcription.txt",
     "decryption": "texts/6975_decryption.txt",
@@ -468,7 +484,14 @@
     "holes": 9
    },
    {
-    "doc": "6987", "reading_review": {"grade": "B", "by": "PR review of #4619 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Russian sentences with scattered holes. 60 of 71 groups sure, 11 holes. Scan not compared."},
+    "doc": "6987",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4619 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Russian sentences with scattered holes. 60 of 71 groups sure, 11 holes. Scan not compared."
+    },
     "label": "6987, 12 Jul 1920",
     "transcription": "texts/6987_transcription.txt",
     "decryption": "texts/6987_decryption.txt",
@@ -549,7 +572,14 @@
     "holes": 17
    },
    {
-    "doc": "6996", "reading_review": {"grade": "B", "by": "PR review of #4619 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Russian with damaged names and scattered holes. 41 of 50 groups sure, 9 holes. Scan not compared."},
+    "doc": "6996",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4619 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: coherent Russian with damaged names and scattered holes. 41 of 50 groups sure, 9 holes. Scan not compared."
+    },
     "label": "6996, 24 May 1920",
     "transcription": "texts/6996_transcription.txt",
     "decryption": "texts/6996_decryption.txt",
@@ -563,7 +593,14 @@
     "holes": 9
    },
    {
-    "doc": "6997", "reading_review": {"grade": "B", "by": "PR review of #4619 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: the sense can be followed, but names and several words are open. 36 of 52 groups sure, 16 holes. Scan not compared."},
+    "doc": "6997",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4619 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read whole: the sense can be followed, but names and several words are open. 36 of 52 groups sure, 16 holes. Scan not compared."
+    },
     "label": "6997, 24 May 1920",
     "transcription": "texts/6997_transcription.txt",
     "decryption": "texts/6997_decryption.txt",

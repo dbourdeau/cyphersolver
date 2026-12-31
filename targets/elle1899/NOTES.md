@@ -54,6 +54,10 @@ The slips are letters that look alike in handwriting (o and k, d and a, u and n,
 - `scripts/check.py` tries every shift of the 25- and the 26-letter alphabet. This key turns 49 of the 72 words of four letters or more into French words. The next best is the same shift in 26 letters (7 words); all the others give 0.
 - "Dimanche 28" in the notice of 24 May 1899: 28 May 1899 was a Sunday.
 
+## Transcription doubts
+
+- none: the contributor's agent compared all seven notices with the scans at full size and found every letter printed clearly; the wrong letters listed under Remaining gaps are in the print.
+
 ## Remaining gaps
 
 - 15 misprinted words, in [ ] above - blocker: illegible; the wrong letters are on the sheet, and each notice is printed once.

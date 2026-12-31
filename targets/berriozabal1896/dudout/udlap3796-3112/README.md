@@ -66,3 +66,5 @@ Looked up on 31 December 2026 (main at a89f48747d3) and in the issues and pull r
 1896 key between Díaz and Villar was reported in PR #5656 (25 numbers in common, 25 equal letters). Not checked: DECODE, HCPortal, Cryptiana, Narváez (2019), newspapers.
 
 Credit: the clerk of 1910 for the pencil letters; UDLAP for the scan and the text; Tarruck Wheeler for the key.
+
+*Note of the maintainers, 31 December 2026: the new values are now in `../../key.tsv`. The key of 34 numbers, as it was tested here, is kept as `../../key_1896.tsv`. To run the test again: `python3 -I -B mesure.py ../../key_1896.tsv groups.txt clear.txt`.*

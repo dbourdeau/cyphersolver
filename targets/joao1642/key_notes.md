@@ -76,3 +76,10 @@ Checked as a second witness; it contradicts nothing and adds no value:
 - The duke's name in letter 9 run 3 (`u[..]o`, copy reads like 'Oria') is blotted on the scan; neither witness settles it.
 - Letter 13's m0025 half-page is too faint for a letter-exact transcription of lines 3-5 and 12-16; the plaintext
   there is known from the clear copy on m0026, so nothing is lost for the reading, but the cipher text is not recorded.
+
+## Correction, 31 Dec 2026 (letter 13 copied again)
+
+Letter 13 was copied again from the scan (`transcription_l13.txt`). No key value changes. These points above rested on the older
+copy and no longer hold: `cs` = 'e q(ue)' is clear text ('e q no caso de'), not cipher; `ofxctnatfcr` (advertirdes) and `fcppc` are
+not on the scan (`pbc axctez fc fabEatct`, 'lhe averem de defirir'); `auzctecu` and `octno` were misread (`euxcteau`, `ectno`);
+`zx` is followed by a smear, so it is not a sure abbreviation; the m0025 half-page is legible enough and is transcribed whole.

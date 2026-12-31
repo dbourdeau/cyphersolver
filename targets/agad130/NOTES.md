@@ -148,7 +148,7 @@ Every marked cell, with the reading kept and the ground. A = pass A, B = pass B,
   - blocker: illegible; nothing on the leaf supplies it; a lost sheet is possible.
 - The order 0, 2, 1, 3 of the positions - blocker: no-key-material; found by the score, not explained.
 - The year of the heading ("17?2" against a content of 1766-67) - blocker: illegible.
-- No. 128: 11 of 71 words with a marked letter - blocker: illegible (slips and look-alike signs; the old sheet confirms the words).
+- No. 128: 3 of 71 words (*contente*, *Bialystok*, *Rosen*) - blocker: illegible (slips and look-alike signs; the old sheet does not settle them). By the grille alone 11 words are open.
 - No. 143: 22 of 134 words with a marked letter, and the closing figures - blocker: workable (a second blind copy from the scan).
 
 ## Not in this target (open)

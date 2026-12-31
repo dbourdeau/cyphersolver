@@ -259,6 +259,7 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "results/compare.txt: 65 of 82 cipher words straight from the key; 15 words with a wrong or missing letter in the print and 2 proposed words are holes",
   "fraction_read_unit": "words",
+  "validation": {"date": "2026-12-31", "verdict": "not applicable", "notes": "One shift of the alphabet: scripts/check.py tries every shift of the 25- and 26-letter alphabets; this one makes 49 of 72 long words French, the next best 7."},
   "verification": [
    "key confirms"
   ],

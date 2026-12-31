@@ -1,6 +1,6 @@
 # Jean du Bellay (London) to Montmorency, 1529 — BnF fr. 3077 and fr. 3078 (catalogue item 4)
 
-Status: in progress. The 22 Oct 1529 opening is in print (Scheurer, snippet view only); it was read here from the leaf in part on 23 Oct 2026 and throughout on 31 Dec 2026 (last section). The 30 June 1529 letter was transcribed and read from the leaf on 31 Dec 2026.
+Status: already in print (Le Grand 1688, Scheurer 1969), written up (docs/dubellay.html). The 22 Oct 1529 opening is in Scheurer (photographs of the pages seen by chikchikchak on 31 Dec 2026); it was read here from the leaf in part on 23 Oct 2026 and throughout on 31 Dec 2026 (last section). The 30 June 1529 letter was transcribed and read from the leaf on 31 Dec 2026.
 
 **22 Oct 2026, reading audit** (George Lasry's test): the 22 Oct 1529 entry is *decoded, not read*: the repository has only Le Grand's clear part; the ciphered opening is Scheurer's (Google Books snippets). The leaf fr. 3005 f. 165 is now reachable through the Gallica IIIF, so the opening can be deciphered here with the 1529 key.
 
