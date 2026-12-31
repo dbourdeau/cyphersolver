@@ -53,6 +53,12 @@ The OCR is poor in Devanagari, so a zero is weak where the note would be in Sans
 
 The image server answers. `scripts/bod_sheets.py` took the last two pages of all 62 books in the collection "Sanskrit manuscripts (Clay)", looked at by eye at small size. About half showed only blank endleaves, a drawing or a binding, so their colophons were **not** seen. The rest (among them Ind. Inst. Sansk. 30, 38, 42, 45, 46, 53, 109 and 113, mostly Jain, 16th-19th c.) show ordinary script and no cipher signs. In Ind. Inst. Sansk. 109 (1596) f. 116 a line of the colophon is blacked out: a deletion, not a cipher. A short note in odd signs could be missed at this size.
 
+A second pass (`scripts/bod_written.py`, the last three pages that are not binding or endleaf) reached the written pages of most of the others: Devanagari, Sharada, Bengali, Telugu or Kannada, Nepalese, Tibetan and Mongolian, all
+ordinary script. A slip in MS. Sansk. c. 34 (f. 114r) is a pen trial of the digits 1 to 10. **Not seen:** MSS. Mill 111 and 112; MSS. Sansk. a. 1, b. 28, c. 32, c. 34, c. 37, d. 22, d. 76, d. 88 and d. 346, where the labels lead to edges and blank leaves.
+
+**Poona (BORI) descriptive catalogues**, 44 scans on archive.org: vols. XIII 1-2, XIV, XVI 1, XVII 1-4, XVIII 1, XIX 1 and the old vol. I (1916) have readable English and were searched for the same terms: notes on damage and bad
+handwriting only. The other volumes tried (I 2-3, II, III, IV, VII, IX, XII, XIII 3, XVI 2, XVII 5, XIX 2) were scanned as if in Devanagari, so their English cannot be searched: **not covered**.
+
 ## Second pass over catalogues
 
 Peterson's reports 2 to 5 and the detailed report, *Jinaratnakoṣa* I (two scans), and 14 volumes of the *Notices of Sanskrit MSS.* (Mitra and Haraprasad Shastri),
@@ -61,6 +67,6 @@ or a story hero. The first series vols. 1-10 are covered but for vol. 6 (read in
 
 ## Left
 
-- From here: the last written pages of the Bodleian books whose images ended in blank leaves (below). The BORI catalogues were not tried.
+- From here: the eleven Bodleian books and the Poona (BORI) volumes named above.
 - Not found on archive.org under the words tried: Punyavijaya's *Bhāratīya Jain Śramaṇa Saṃskṛti ane Lekhanakaḷā*, Kapadia, his new Jaisalmer catalogue.
 - Closed or not allowed: cudl.lib.cam.ac.uk (403; its image server still answered), iiif.archive.org (403), jainqq.org, jainpedia.org (Balbir's British Library catalogue), library.oapen.org, jainworld.jainworld.com; degruyterbrill.com answered 405.

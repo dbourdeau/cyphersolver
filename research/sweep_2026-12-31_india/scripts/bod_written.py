@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""bod_written.py OUTDIR COLLECTION: last three WRITTEN pages of each Bodleian book (ink measured on thumbnails of the last 14 images),
+"""bod_written.py OUTDIR COLLECTION: last three WRITTEN pages of each Bodleian book (ink measured on thumbnails of the last 18 images, bindings and flyleaves skipped by label),
 on sheets of 9. Second pass after bod_sheets.py, whose last two images were often blank leaves."""
 import sys,json,re,os; sys.path.insert(0,'/tmp/claude-0/s/285542918479/scratchpad/tool'); from pf import get
 from PIL import Image,ImageDraw,ImageFilter,ImageChops,ImageStat
@@ -9,10 +9,10 @@ def ink(p):
     return ImageStat.Stat(e).mean[0]
 for m in json.load(open(get('https://iiif.bodleian.ox.ac.uk/iiif/collection/'+col)))['manifests']:
     try:
-        cs=json.load(open(get(m['@id'])))['sequences'][0]['canvases'][-14:]; L=[]
+        cs=json.load(open(get(m['@id'])))['sequences'][0]['canvases'][-18:]; L=[]
         for c in cs:
             u=c['images'][0]['resource']['service']['@id']; q=get(u+'/full/400,/0/default.jpg')
-            if q: L.append((ink(q),c['label'],u))
+            if q and not re.search(r'edge|head|tail|board|spine|flyleaf|stitched|cover|slip',c['label'],re.I): L.append((ink(q),c['label'],u))
         top=max(x[0] for x in L); W=[x for x in L if x[0]>.45*top][-3:]
         print(m['label'][17:],[(round(a,1),b) for a,b,_ in L],flush=True)
         for _,l,u in W:
