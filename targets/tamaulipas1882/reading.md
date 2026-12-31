@@ -41,3 +41,11 @@ The cipher spells *nesecitava*.
 ## 29 July 1879, Flores: the rising at Presas put down
 
 **Movimiento en presas** favor de **negrete sofocado muertos° los cabecillas°** = No hay novedad. J. A. Flores
+
+## 10 November 1884, Gómez: a rising at China and Sabinas
+
+By Tarruck Wheeler (issue #5526).
+
+El Gobernador interino de Tamaulipas participa que **el de N. Leon le comunica que una gran° partida de bandidos entró á China** el dia 5 reunió al vecindario mandó **leer proclama° y plan de insurreccion contra el Gobierno General exijió auxilios y salió° el seis aumentada con** 10 **mas rumbo° al rio de Conchas°** [A]caba de comunicar **telegrafista de Villaldama que continúa insurreccion en Sabinas y motineros derrotaron fuerzas°** del Estado **al mando Coronel Rangel° este herido y prisionero° muertos° Lic. José Ma. Garza [Dávila] y otros** lo que tengo el honor de participar á U. para su superior conocimiento manifestandole que **las fuerzas de esta zona no° han recibido° ni un centavo en el presente mes ni se consigue para alimento de tropa** E. G. A. Gómez
+
+The numbers give *davioa* for *[Dávila]*; the clear copy leaves the name out.

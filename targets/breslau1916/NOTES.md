@@ -43,6 +43,19 @@ Checked:
 
 Not checked: the 109 weaker values one by one, frames 53 to 61, 63, 66 and 67, and the contributor's own random tests. The text "U 33 hat versenkt ..." belongs to No. 1, not No. 2, by the contributor's reading of frame 22; that frame was not opened, and `held.json` still has it under No. 2.
 
+## Places of open groups, 30 December 2026, evening
+
+The contributor used the letter order to place the open groups of messages 31 to 34: [places.tsv](places.tsv). These are places in the book, **not readings**; no group has a new value and no message is deciphered.
+
+- Made again in the review by script: each group falls between the words that the contributor names. Most of the neighbours are weaker values, seen in one message only.
+- *Message 31*: *mdeg* falls between Einfahrt and eingetroffen, where *eingelaufen* would stand. It is also the last group of No. 3, whose clear text is "U 33 Trapezunt eingelaufen" by the contributor. If that is right, 31 reports an arrival, and the clear text about UB-7 (*ausgelaufen*) speaks against the match. The match stays open.
+- *Message 34*: *yübt* and *mkyz* fall where *soll* and *gestern* would stand, both words of the clear text. *töpw*, *mcpw*, *möxw* and *mapv* fall on no word of it.
+- *Messages 32 and 33*: nothing falls on a known text.
+- With *mheg* for *mdeg* the place in our order is between etwa and feindlich(e); the contributor names Feuer and früher. Neither fits an arrival.
+- With *tkuc* the contributor now puts q before u. The pairs that stay wrong are the two of *von*, and Sure against Trapezunt and Breslau against Goeben, which our test leaves out because they are names.
+
+Not checked: the group *mdeg* in No. 3 and the other groups on the scans.
+
 ## Checked in the review (29 December 2026)
 
 An AI agent opened frames 214, 215 and 216 of roll 185 at the National Archives. All four clear texts and their times are there. The cipher groups were not read again on roll 380. The WWI Cipher Repository was not consulted. No person who reads German naval hands has checked this.

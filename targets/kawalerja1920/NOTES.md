@@ -110,6 +110,24 @@ transcription, decode. Groups 10 and 30 of 8531 are short in both copies.
 Over the two counted messages 98 of 102 cipher words are read (96.1%). The class stays read in part, because telegram
 3549 is at 94.8%.
 
+## The sheets with the Bureau's numbers 143 and 143a (issue #5475, 30 December 2026)
+
+Tarruck Wheeler, with Claude, found that two loose sheets are one message: [665/1 p. 72](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=72) (radio platoon 7,
+L.dz. 3263, 127 groups announced, from station 5nc, received 26 December 1920 at 04.05, "początek brakuje", the beginning is
+missing) and [664/1 p. 137](https://web.archive.org/web/20200703173143id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_1.pdf#page=137). Sheet 1 ends in р асп; the next group must be оря, which is 047373 in the additive that is due, and sheet 2
+begins with 047373. The additives go on in turn over both sheets. It is not telegram 3549. Files: `more_2026-12/`.
+
+The review decoded all 126 groups again with the unchanged key and got the contributor's letters in every one. 29 of 54
+cipher words come out exactly (53.7%). The contributor counts 39 (72%), with ten words that need one corrected figure, under
+the one-digit rule. That rule asks for the surviving key of the period; the table here was rebuilt from the Bureau's
+workings, and in telegram 3549 of this folder such words are holes. So it is decoded, not read, and not in the total. The
+two sheets were not seen by the review: on 30 December 2026 the archive's site answered with a bot check.
+
+An officer (Vedenyaev) and the commissar Bogdanov, probably of the 11th Army, report typhus in the troop trains, blame weak
+control at the quarantine points and ask for orders. The addressee is not on the sheets.
+
+- 665/1 p. 72 and 664/1 p. 137 - read: as in the note column of `more_2026-12/transcription.tsv`. Checked: transcription, decode. A ? is a figure cut off at the edge.
+
 ## Transcription doubts
 
 - Station 14 address (665/1, p. 74) - read: 226653 056671 at A12–A13. Checked: image, decode, transcription. The descending stroke and loop of the third digit at A12 match the 6 beside it. The catalogue sample has 220653. Stations 5 and 11 both give 226653 (бла). Crossed strokes before A5 supply no extra group. Red ink crosses 33528? at A5 and the second digit of 3?4652 at A17 is ambiguous. Neither doubtful digit is supplied from the other copies.
@@ -135,6 +153,7 @@ Over the two counted messages 98 of 102 cipher words are read (96.1%). The class
 - Те[р]области, Прими[т]е and ру[к]оводствуясь - blocker: needs-physical-access. The received figures share the slips. The Bureau's interlinear (p. 77) writes примите and руководствуясь; only a clear outgoing copy would show what was enciphered.
 - 8531, the word широта - blocker: illegible; two figures are wrong and the contributor could not read the Bureau's letters there.
 - 664/2 p. 27, five words with one wrong or lost figure - blocker: illegible; the contributor checked every group twice, the slips are in the reception, and no second copy is known.
+- 665/1 p. 72 and 664/1 p. 137, 25 words - blocker: illegible; figures are wrong, lost or cut off at the edge on the only copy, and the beginning is missing. A second reception or a new scan of the right margin would help.
 
 ## Escalation
 

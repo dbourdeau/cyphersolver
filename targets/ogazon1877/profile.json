@@ -749,6 +749,12 @@
    "kind": "verification",
    "what": "12075-9: one hole, fuerza, closed with the first sending of the same telegram (exp. 9920 p. 55): 3915 there, seen on the scan by an AI agent, for the damaged 3919. 24 -> 25 of 27 words. No person has checked it.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Issue #5476: the lists of the test of #4252 posted and recounted in the review. 71 words set by place and sense: 65 right, 3 half right, 3 wrong. 42 words of #4237 met again: 37 exact, 5 off by one or two. Exps. 12075 and 12076 looked through by the contributor: no more telegrams in this code.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -756,7 +762,7 @@
   "validation": {
    "date": "2026-12-26",
    "verdict": "weak",
-   "notes": "The key rests on clear copies of the time, but no pre-registered test was made here. Words found by place and sense are counted as holes; by the contributor's own count 65 of 71 of them proved right, 3 half right and 3 wrong."
+   "notes": "The key rests on clear copies of the time, but no pre-registered test was made here. Words found by place and sense are counted as holes; of 71 such words written down before a clear copy was opened, by the contributor's account, 65 proved right, 3 half right and 3 wrong (test_predictions.tsv, recounted in the review)."
   },
   "verification": [
    "contemporary decipherment",
@@ -828,6 +834,13 @@
     "date": "2026-12-29",
     "note": "Issue #4954: Córdova's telegram of 27 June 1878. With Claude Opus 5.6; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4954"
+   },
+   {
+    "who": "warrofua",
+    "role": "verification",
+    "note": "Issue #5476: the lists of the test, and exps. 12075 and 12076 looked through, with Antigravity (Gemini). CC BY 4.0.",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5476"
    }
   ],
   "gaps": [

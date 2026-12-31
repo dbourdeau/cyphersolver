@@ -1,0 +1,6 @@
+kind	index	value	shift	notes
+alphabet	0	ABCDEFGHIJKLMNOPQRSTUVWXYZ	0	Standard 26-letter A-Z Vigenere tableau (Bureau of Navigation cipher letter of December 22, 1873)
+key_position	0	E	4	Position i mod 4 == 0: C = (P + 4) mod 26
+key_position	1	V	21	Position i mod 4 == 1: C = (P + 21) mod 26
+key_position	2	O	14	Position i mod 4 == 2: C = (P + 14) mod 26
+key_position	3	J	9	Position i mod 4 == 3: C = (P + 9) mod 26

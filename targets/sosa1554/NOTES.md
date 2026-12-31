@@ -4,10 +4,9 @@ Work by WAINUT (lccompany), 12 Nov 2026, with AI language-model agents viewing t
 checked the text. An independent AI language-model agent reviewed the work blind on 12 Nov 2026 (see "Independent
 review"); the changes made after it are listed there.
 
-Status: in progress (not written up). Letter 1 is **decoded, not read**: the key is rebuilt from the clear copy and
-validated on held-out paragraphs, but the mechanical text does not build clean sentences. Letter 2 is an attempt on its
-heading only; letters 3-5 are not started here (Brice Dudout's frozen-key test on letters 2-5, 2 Dec 2026, failed; his report,
-section "Letters 2-5" below).
+Status: **read in part, open avenues** (letters 2-5: 3,913 of 4,056 cipher words, 96.5%, strict count, 30 Dec 2026). Letters 2, 3 and 5 are read, letter 4 is
+read in part. Letter 1 is **decoded, not read**: the key is rebuilt from the clear copy and validated on held-out paragraphs, but the
+mechanical text does not build clean sentences. Letters 2-5 are the work of Carlos Ortega (coforfe, issue #5486); see "Letters 2-5" below.
 
 ## Documents
 
@@ -28,7 +27,7 @@ for a following *a* and a dot below for a following *e* (`c'` = da, `c,` = de, `
 `r'` = ca, `N'` = ma, `g'` = ha). Other vowels have their own signs: e = `s`, i = a free dot, o = `B`/`ah`, u =
 `o`/`w`/`3h`, a = `nh`/`g`. `D` with a dot, above or below, is *que*. There are some homophones (n = `m`/`N`,
 c = `x`/`r`, l = `L`/`1`). No nulls or code words were found in this letter. The cipher writes numbers out in words where
-the copy uses numerals. Five shapes (`2`, `b`, `d`, `e`, `p`; 49 tokens) have no value yet, and 7 tokens are unidentified.
+the copy uses numerals. Five shapes (`2`, `b`, `d`, `e`, `p`; 49 tokens) had no value when letter 1 was worked, and 7 tokens are unidentified. Letters 2-5 give more values, and two dots cancel a sign (see "Letters 2-5" of 30 Dec 2026).
 
 ## Key and held-out test
 
@@ -128,39 +127,58 @@ Not checked here: his frozen files (pre-registration, transcriptions, scorer, ti
 pushed, so the stamp and the figures rest on his statement; the PARES images were not looked at. Recorded as his report
 (decision by Daniel Bourdeau, 3 Dec 2026); WAINUT's key and letter 1 do not change.
 
+## Letters 2-5: key corrected and completed, letters read (Carlos Ortega, issue #5486, 30 Dec 2026)
+
+Files in `letters2-5/`: transcription.txt (signs of images 5-6, 9-11, 13-15 and 17-26), key.tsv, decode.py, decryption.txt, reading.md, words.tsv,
+edition.md (the contributor's Spanish with modern punctuation) and translation.md.
+
+- **Corrected rule:** two dots above cancel a sign. They had been taken for a following *a*. One exception: `c:` before `R` is *da*, three times out of three.
+- **New signs:** 25 found before the contributor's test, 3 after it. Some stand for two consonants (`t` tr, `P` pl, `F` fr, `T` pr). Words: `PARA` para, `VM` V. M., `DUC` ducado, `c a` dicho.
+- **Why the test of 2 Dec 2026 failed:** the key lacked these signs, and the two dots gave stray syllables.
+
+| Letter | Images | Date | Cipher words | State |
+|---|---|---|---|---|
+| 2 | 5-6 | Seville, 10 Feb 1555 | 492 of 515 (95.5%) | read |
+| 3 | 9-11 | about 26 Feb 1555 | 880 of 895 (98.3%) | read |
+| 4 | 13-15 | Valladolid, 26 Feb 1555 | 616 of 659 (93.5%) | read in part; the notes in the margin are cut off |
+| 5 | 17-26 | after 16 Mar 1555 | 1,925 of 1,987 (96.9%) | read |
+
+`python letters2-5/decode.py count` prints the count. A word is a hole if the key does not give every letter (80 words), or if one of its signs was copied with doubt (63 words).
+The contributor counts more than 99% as read, because he keeps the sense.
+
+A draft in clear of most of letter 3 is in the Archivo General de Simancas, CCA,DIV,40,67 6 (PARES 2203706). The contributor found it after he had saved the reading.
+By his count 0.975 of the letters agree. The last paragraph is not in the draft.
+
+Checked in the review (30 Dec 2026): our own decoder over all signs gives the posted text; the commits of the contributor's repository stand in the order he states
+(protocol, table, copies of the test pages, test); `docs/_replay.py` reproduces letters 2-5. The new rule for two dots was tried on letter 1: 1,509 of 1,901 letters match
+against 1,524 of 1,948 before, which decides nothing.
+Not checked: the photographs (PARES answered 403 to one plain request, and we stopped); the Simancas draft; the contributor's tests, which we read but did not run. No person has checked the readings.
+
+## Transcription doubts
+
+- letter 1, 1.06 `i u, o` or `i w o`, `g r a" c q` or `a" a, q` - read: both kept; checked: image (two readers), decode
+- letter 1, 1.21 `D' D N | c B 1` or `D N c B | 1`, `s o s y,` or `w o s y` - read: both kept; checked: image (two readers), decode
+- letter 1, 2.07 (6th line of image 2) `/` after `c r` or a dotted i, `e' q` or `c' q` - read: both kept; checked: image (two readers), decode
+- letters 2-5, 63 words with a doubtful sign, `[word*]` in letters2-5/reading.md - read: as copied; checked: image (contributor), decode
+- letters 2-5, 5.11 "tillos" or "cillos" for Granillo; 13.08 and 13.12 Pejón; 18.03, 20.23, 23.05 Alellia; 19.05 Albañir; 21.16 Noldero; 22.25 Butillo; 24.10 Segrira - read: as copied, counted as holes; checked: image (contributor), decode
+
 ## Remaining gaps
 
-- Sign readings at 864 px, letter 1 - blocker: illegible; dots above and below are hard to see, and lines 1.01-1.28 and
-  2.07-2.10 had one pass only. The blind reviewer read these places differently, and both readings are kept open until
-  they are checked on a better image or on the second cipher copy:
-  - 1.06: transcription `i u, o`, reviewer `i w o`; transcription `g r a" c q`, reviewer `a" a, q`.
-  - 1.21: transcription `D' D N | c B 1`, reviewer one D, `D N c B | 1`; transcription `s o s y,`, reviewer `w o s y`.
-  - 2.07: transcription `/` after `c r`, reviewer a dotted i; transcription `e' q`, reviewer `c' q`.
-  (2.07 is the 6th line of image 2; the file numbers image 2 from 2.02.)
-- Second cipher copy of letter 1, Panama 29 R.6 N.23 images 8-9 - blocker: not-attempted; not compared; the cheapest way
-  to settle the doubtful dots.
-- Shapes without a value (`2`, `b`, `d`, `e`, `p`; 49 tokens) and 7 unidentified tokens - blocker: not-attempted; rare
-  in letter 1.
-- The "mil" of the sum in P4 - blocker: illegible; rests on a partly unread word.
-- Letter 2 (images 5-6) - blocker: illegible; everything after line 8 of image 5 and the second hand's sign values; Brice
-  Dudout's frozen-key test on the first lines of image 6 (2 Dec 2026, his report) failed at 0.118, which he puts on the
-  transcription conventions and the vowel dots at 864 px.
-- Letters 3-5 (images 9-11, 13-15, 17-26) - blocker: illegible; attempted only in Brice Dudout's frozen-key test on the first
-  7-9 lines of images 10, 13 and 18 (2 Dec 2026, his report): failed at 0.118 against 0.092 for shuffled keys; sign naming
-  and the vowel dots at the 864 px PARES maximum.
-- Prior art: Lohmann Villena, "Cifras y claves indianas" (1954) - blocker: not-attempted; may print this key or a
-  related one.
+- Sign readings at 864 px, letter 1 - blocker: illegible; dots above and below are hard to see, and lines 1.01-1.28 and 2.07-2.10 had one pass only. The blind reviewer read these places differently, and both readings are kept open (listed under Transcription doubts)
+- Second cipher copy of letter 1, Panama 29 R.6 N.23 images 8-9 - blocker: workable; not compared; the cheapest way to settle the doubtful dots
+- Letter 1 with the corrected key - blocker: workable; the signs have to be copied again with the shape list of letters 2-5
+- Letters 2-5: 80 words with a slip, a cut margin or a doubtful surname - blocker: workable; listed in letters2-5/words.tsv
+- Letters 2-5: 63 words on a sign copied with doubt - blocker: illegible; every letter fits
+- Lohmann Villena, "Cifras y claves indianas" (1954) - blocker: needs-physical-access; may print this key or a related one
 
 ## Escalation
 
-- [x] siblings: the clear copy in Panama 29 R.6 N.23 gave the key; letter 2 of the same unit tried with it (heading only)
-- [x] clear-pages: Panama 29 images 1-2 used as the crib; image 5 (second clear copy) not used
-- [ ] known-keys: no other key of the Tierra Firme correspondence of the 1550s tried
-- [ ] print: one web search only; Lohmann Villena (1954) not checked
-- [ ] key-rebuild: the five shapes without a value and the second hand's values not rebuilt
-- [ ] retry: doubtful signs not retried against the second cipher copy (Panama 29 images 8-9)
-- [ ] siblings (letters 2-5): Brice Dudout's frozen-key test of 2 Dec 2026 failed (0.118, his report); next a shape table shared
-  by all readers (the 2-shape, B / D / N, the dots), then fresh lines transcribed blind with it and the key tested again
+- [x] siblings: letters 2-5 are read with the key of letter 1, corrected and completed.
+- [x] clear-pages: the clear copy of letter 1 gave the key; the Simancas draft confirms letter 3.
+- [x] known-keys: not needed once the key of letter 1 was corrected.
+- [x] print: no print found by web searches of 12 Nov and 30 Dec 2026; Lohmann Villena (1954) not seen.
+- [x] key-rebuild: letters2-5/key.tsv.
+- [ ] retry: letter 1 against the second cipher copy, with the shape list of letters 2-5.
 
 ## Prior art (checked 12 Nov 2026)
 

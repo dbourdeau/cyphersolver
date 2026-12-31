@@ -1,223 +1,223 @@
 # Kod St I, the Polish General Staff code of 1919-1920: two hundred and twelve outgoing telegrams, January to December 1920
 
-Status: read in part. The two hundred and twelve messages yield 4377 of 8525 cipher words (51.3%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. Across the **44 telegrams at or above 60% that build sentences**, the folder yields 1,109 of 1,621 cipher words (68.4%, 512 holes) by the key alone and **1,137 of 1,621 (70.1%, 484 holes)** when recounted under PR #4889 with the outgoing transmission drafts on disk (see the Clear-copy recount section at the end; both counts stay side by side). The other **168 telegrams** (3,270 of 6,903 cipher words, 47.4%, 3,633 holes; 166 under 60%, including 6559 at 57.8% and 6732 at 42.9%, and 6264 and 6398, which pass 60% but build no sentences) are marked **decoded, not read** and excluded from the reading total. Across all 212 sheets combined: 4,379 of 8,524 cipher words (51.4%, 4,145 holes) by the key alone and 4,407 of 8,524 (51.7%, 4,117 holes) with outgoing drafts. Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The text of 6442, the order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 
 | Telegram | Register | Date | Warsaw to | Cipher words | Holes | Read | State | English |
 |---|---|---|---|---:|---:|---:|---|---|
 | [6731](texts/6731_reading.md) | 228/II | 7 Jan 1920 | military attaché, Helsinki | 9 | 1 | 88.9% | read (floor) | [English](texts/6731_translation.md) |
-| [6730](texts/6730_reading.md) | 222a/II | 6 Jan 1920 | military attaché, Copenhagen | 13 | 2 | 84.6% | read in part | [English](texts/6730_translation.md) |
-| [6806](texts/6806_reading.md) | 8563/II | 27/28 Feb 1920 | Capt. Myszkowski, Riga | 35 | 13 | 62.9% | read in part | [English](texts/6806_translation.md) |
+| [6730](texts/6730_reading.md) | 222a/II | 6 Jan 1920 | military attaché, Copenhagen | 13 | 2 | 84.6% | read (all words with the draft, see the recount section) | [English](texts/6730_translation.md) |
+| [6806](texts/6806_reading.md) | 8563/II | 27/28 Feb 1920 | Capt. Myszkowski, Riga | 35 | 13 | 62.9% | read (all words with the draft, see the recount section) | [English](texts/6806_translation.md) |
 | [6841](texts/6841_reading.md) | 11794A/II | 8 Feb 1920 | military plenipotentiary, Constantinople | 9 | 1 | 88.9% | read in part | [English](texts/6841_translation.md) |
-| [6655](texts/6655_reading.md) | 41748/II | 16 Sep 1920 | Reval (Tallinn) | 30 | 9 | 70.0% | read in part | [English](texts/6655_translation.md) |
+| [6655](texts/6655_reading.md) | 41748/II | 16 Sep 1920 | Reval (Tallinn) | 30 | 9 | 70.0% | read (all words with the draft, see the recount section) | [English](texts/6655_translation.md) |
 | [6756](texts/6756_reading.md) | 3842/II | 9 Feb 1920 | Bucharest | 13 | 3 | 76.9% | read in part | [English](texts/6756_translation.md) |
 | [7020](texts/7020_reading.md) | 25400a/II | 18 Jun 1920 | First Army Command | 19 | 6 | 68.4% | read in part | [English](texts/7020_translation.md) |
-| [6559](texts/6559_reading.md) | 38555/II | 26 Aug 1920 | Helsinki | 45 | 19 | 57.8% | read in part | [English](texts/6559_translation.md) |
+| [6559](texts/6559_reading.md) | 38555/II | 26 Aug 1920 | Helsinki | 45 | 19 | 57.8% | decoded, not read | [English](texts/6559_translation.md) |
 | [7169](texts/7169_reading.md) | 7401/III | 12 Jul 1920 | Lida | 76 | 21 | 72.4% | read in part | [English](texts/7169_translation.md) |
 | [6258](texts/6258_reading.md) | 53984/II | 26 Nov 1920 | Budapest | 31 | 12 | 61.3% | read in part | [English](texts/6258_translation.md) |
-| [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 24 | 10 | 58.3% | read in part | [English](texts/6408_translation.md) |
+| [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 24 | 10 | 58.3% | decoded, not read | [English](texts/6408_translation.md) |
 | [6419](texts/6419_reading.md) | 57352/II | 14 Dec 1920 | Riga for Matuszewski | 17 | 5 | 70.6% | read in part | [English](texts/6419_translation.md) |
 | [7039](texts/7039_reading.md) | 28161/II | 1 Jul 1920 | Helsinki | 17 | 5 | 70.6% | read in part | [English](texts/7039_translation.md) |
 | [7034](texts/7034_reading.md) | 27717/II | 2 Jul 1920 | Helsinki | 19 | 5 | 73.7% | read in part | [English](texts/7034_translation.md) |
-| [6678](texts/6678_reading.md) | 43030/II | 21 Sep 1920 | Helsinki | 18 | 8 | 55.6% | read in part | [English](texts/6678_translation.md) |
-| [7168](texts/7168_reading.md) | 29198/II | 12 Jul 1920 | Bucharest | 13 | 8 | 38.5% | read in part | [English](texts/7168_translation.md) |
-| [6850](texts/6850_reading.md) | Ew/4 12480/II | 30 Mar 1920 | Belgrade | 17 | 7 | 58.8% | read in part | [English](texts/6850_translation.md) |
-| [6843](texts/6843_reading.md) | Ew/5 11970/II | 21 Mar 1920 | Bucharest | 29 | 14 | 51.7% | read in part | [English](texts/6843_translation.md) |
-| [6732](texts/6732_reading.md) | 279/II | 21 Jan 1920 | Vienna (sheet of 279/II) | 7 | 4 | 42.9% | read in part | [English](texts/6732_translation.md) |
-| [6405](texts/6405_reading.md) | 46925/II | 13 Oct 1920 | Bucharest (Hughes) and Sevastopol (radio) | 52 | 22 | 57.7% | read in part | [English](texts/6405_translation.md) |
-| [6388](texts/6388_reading.md) | 46929/II | 15 Oct 1920 | Belgrade | 30 | 15 | 50.0% | read in part | [English](texts/6388_translation.md) |
-| [6367](texts/6367_reading.md) | 58935 | 22 Dec 1920 | Belgrade | 19 | 9 | 52.6% | read in part | [English](texts/6367_translation.md) |
-| [6396](texts/6396_reading.md) | 46977/II | 19 Oct 1920 | military plenipotentiary, Washington | 10 | 5 | 50.0% | read in part | [English](texts/6396_translation.md) |
+| [6678](texts/6678_reading.md) | 43030/II | 21 Sep 1920 | Helsinki | 18 | 8 | 55.6% | decoded, not read | [English](texts/6678_translation.md) |
+| [7168](texts/7168_reading.md) | 29198/II | 12 Jul 1920 | Bucharest | 13 | 8 | 38.5% | decoded, not read | [English](texts/7168_translation.md) |
+| [6850](texts/6850_reading.md) | Ew/4 12480/II | 30 Mar 1920 | Belgrade | 17 | 7 | 58.8% | decoded, not read | [English](texts/6850_translation.md) |
+| [6843](texts/6843_reading.md) | Ew/5 11970/II | 21 Mar 1920 | Bucharest | 29 | 14 | 51.7% | decoded, not read | [English](texts/6843_translation.md) |
+| [6732](texts/6732_reading.md) | 279/II | 21 Jan 1920 | Vienna (sheet of 279/II) | 7 | 4 | 42.9% | decoded, not read | [English](texts/6732_translation.md) |
+| [6405](texts/6405_reading.md) | 46925/II | 13 Oct 1920 | Bucharest (Hughes) and Sevastopol (radio) | 52 | 22 | 57.7% | decoded, not read | [English](texts/6405_translation.md) |
+| [6388](texts/6388_reading.md) | 46929/II | 15 Oct 1920 | Belgrade | 30 | 15 | 50.0% | decoded, not read | [English](texts/6388_translation.md) |
+| [6367](texts/6367_reading.md) | 58935 | 22 Dec 1920 | Belgrade | 19 | 9 | 52.6% | decoded, not read | [English](texts/6367_translation.md) |
+| [6396](texts/6396_reading.md) | 46977/II | 19 Oct 1920 | military plenipotentiary, Washington | 10 | 5 | 50.0% | decoded, not read | [English](texts/6396_translation.md) |
 | [6311](texts/6311_reading.md) | 51260/II | 4 Nov 1920 | military attaché, Riga | 25 | 7 | 72.0% | read in part | [English](texts/6311_translation.md) |
 | [7035](texts/7035_reading.md) | 27740/II | 3 Jul 1920 | military attaché, Bucharest | 22 | 7 | 68.2% | read in part | [English](texts/7035_translation.md) |
-| [6435](texts/6435_reading.md) | 23919/II | 8 Jun 1920 | military attaché, Budapest | 24 | 11 | 54.2% | read in part | [English](texts/6435_translation.md) |
-| [6481](texts/6481_reading.md) | 31739/II | 24 Jul 1920 | military attaché, Brussels | 15 | 9 | 40.0% | read in part | [English](texts/6481_translation.md) |
-| [6410](texts/6410_reading.md) | 47000/II | 23 Oct 1920 | Polish mission, Paris, for Morstin | 18 | 8 | 55.6% | read in part | [English](texts/6410_translation.md) |
+| [6435](texts/6435_reading.md) | 23919/II | 8 Jun 1920 | military attaché, Budapest | 24 | 11 | 54.2% | decoded, not read | [English](texts/6435_translation.md) |
+| [6481](texts/6481_reading.md) | 31739/II | 24 Jul 1920 | military attaché, Brussels | 15 | 9 | 40.0% | decoded, not read | [English](texts/6481_translation.md) |
+| [6410](texts/6410_reading.md) | 47000/II | 23 Oct 1920 | Polish mission, Paris, for Morstin | 18 | 8 | 55.6% | decoded, not read | [English](texts/6410_translation.md) |
 | [6305](texts/6305_reading.md) | disp. 52823 | 17 Nov 1920 | Belgrade | 17 | 3 | 82.4% | read in part | [English](texts/6305_translation.md) |
-| [6378](texts/6378_reading.md) | disp. 48444 | 25 Oct 1920 | Sevastopol | 35 | 19 | 45.7% | read in part | [English](texts/6378_translation.md) |
+| [6378](texts/6378_reading.md) | disp. 48444 | 25 Oct 1920 | Sevastopol | 35 | 19 | 45.7% | decoded, not read | [English](texts/6378_translation.md) |
 | [6394](texts/6394_reading.md) | disp. 43967 | 2 Oct 1920 | Riga | 14 | 5 | 64.3% | read in part | [English](texts/6394_translation.md) |
-| [6434](texts/6434_reading.md) | disp. 22607 | 7 Jun 1920 | Reval for Captain Bogusławski | 13 | 6 | 53.8% | read in part | [English](texts/6434_translation.md) |
-| [6444](texts/6444_reading.md) | disp. 46387 | 12 Oct 1920 | Paris | 14 | 9 | 35.7% | read in part | [English](texts/6444_translation.md) |
-| [6478](texts/6478_reading.md) | disp. 30866 | 24 Jul 1920 | Sevastopol | 40 | 22 | 45.0% | read in part | [English](texts/6478_translation.md) |
-| [6488](texts/6488_reading.md) | disp. 32313 | 26 Jul 1920 | Bucharest | 16 | 7 | 56.2% | read in part | [English](texts/6488_translation.md) |
-| [6494](texts/6494_reading.md) | disp. 31859 | 29 Jul 1920 | Sevastopol | 11 | 5 | 54.5% | read in part | [English](texts/6494_translation.md) |
-| [6497](texts/6497_reading.md) | disp. 31885 | 30 Jul 1920 | Helsinki | 16 | 7 | 56.2% | read in part | [English](texts/6497_translation.md) |
-| [6553](texts/6553_reading.md) | disp. 37503 | 21 Aug 1920 | Bucharest | 24 | 12 | 50.0% | read in part | [English](texts/6553_translation.md) |
-| [6588](texts/6588_reading.md) | disp. 33513a | 6 Aug 1920 | London | 30 | 13 | 56.7% | read in part | [English](texts/6588_translation.md) |
-| [6662](texts/6662_reading.md) | disp. 42966 | 16 Sep 1920 | Sevastopol | 35 | 19 | 45.7% | read in part | [English](texts/6662_translation.md) |
+| [6434](texts/6434_reading.md) | disp. 22607 | 7 Jun 1920 | Reval for Captain Bogusławski | 13 | 6 | 53.8% | decoded, not read | [English](texts/6434_translation.md) |
+| [6444](texts/6444_reading.md) | disp. 46387 | 12 Oct 1920 | Paris | 14 | 9 | 35.7% | decoded, not read | [English](texts/6444_translation.md) |
+| [6478](texts/6478_reading.md) | disp. 30866 | 24 Jul 1920 | Sevastopol | 40 | 22 | 45.0% | decoded, not read | [English](texts/6478_translation.md) |
+| [6488](texts/6488_reading.md) | disp. 32313 | 26 Jul 1920 | Bucharest | 16 | 7 | 56.2% | decoded, not read | [English](texts/6488_translation.md) |
+| [6494](texts/6494_reading.md) | disp. 31859 | 29 Jul 1920 | Sevastopol | 11 | 5 | 54.5% | decoded, not read | [English](texts/6494_translation.md) |
+| [6497](texts/6497_reading.md) | disp. 31885 | 30 Jul 1920 | Helsinki | 16 | 7 | 56.2% | decoded, not read | [English](texts/6497_translation.md) |
+| [6553](texts/6553_reading.md) | disp. 37503 | 21 Aug 1920 | Bucharest | 24 | 12 | 50.0% | decoded, not read | [English](texts/6553_translation.md) |
+| [6588](texts/6588_reading.md) | disp. 33513a | 6 Aug 1920 | London | 30 | 13 | 56.7% | decoded, not read | [English](texts/6588_translation.md) |
+| [6662](texts/6662_reading.md) | disp. 42966 | 16 Sep 1920 | Sevastopol | 35 | 19 | 45.7% | decoded, not read | [English](texts/6662_translation.md) |
 | [7021](texts/7021_reading.md) | disp. 26206 | 20 Jun 1920 | Sevastopol | 54 | 11 | 79.6% | read in part | [English](texts/7021_translation.md) |
 | [7024](texts/7024_reading.md) | disp. 17589a | 22 Jun 1920 | Bucharest | 20 | 8 | 60.0% | read in part | [English](texts/7024_translation.md) |
 | [7033](texts/7033_reading.md) | disp. 27336 | 1 Jul 1920 | Reval | 11 | 4 | 63.6% | read in part | [English](texts/7033_translation.md) |
-| [7037](texts/7037_reading.md) | disp. 27388 | 4 Jul 1920 | Sevastopol | 20 | 12 | 40.0% | read in part | [English](texts/7037_translation.md) |
-| [7057](texts/7057_reading.md) | disp. 27363 | 2 Jul 1920 | Bucharest | 39 | 23 | 41.0% | read in part | [English](texts/7057_translation.md) |
+| [7037](texts/7037_reading.md) | disp. 27388 | 4 Jul 1920 | Sevastopol | 20 | 12 | 40.0% | decoded, not read | [English](texts/7037_translation.md) |
+| [7057](texts/7057_reading.md) | disp. 27363 | 2 Jul 1920 | Bucharest | 39 | 23 | 41.0% | decoded, not read | [English](texts/7057_translation.md) |
 | [7160](texts/7160_reading.md) | disp. 28773 | 9 Jul 1920 | Bucharest | 46 | 17 | 63.0% | read in part | [English](texts/7160_translation.md) |
 | [7161](texts/7161_reading.md) | disp. 28532 | 8 Jul 1920 | Sevastopol | 20 | 8 | 60.0% | read in part | [English](texts/7161_translation.md) |
-| [7172](texts/7172_reading.md) | disp. 24703 | 16 Jun 1920 | Bucharest | 13 | 7 | 46.2% | read in part | [English](texts/7172_translation.md) |
-| [6736](texts/6736_reading.md) | 501/II | 3 Jan 1920 | Bucharest | 16 | 9 | 43.8% | read in part | [English](texts/6736_translation.md) |
-| [6742](texts/6742_reading.md) | 1343/II | 22 Jan 1920 | Riga | 73 | 44 | 39.7% | read in part | [English](texts/6742_translation.md) |
-| [6744](texts/6744_reading.md) | Ew/6 1355 | 22 Jan 1920 | Riga | 30 | 16 | 46.7% | read in part | [English](texts/6744_translation.md) |
-| [6747](texts/6747_reading.md) | Ew/6 2658/II | 14 Jan 1920 | Riga | 17 | 8 | 52.9% | read in part | [English](texts/6747_translation.md) |
+| [7172](texts/7172_reading.md) | disp. 24703 | 16 Jun 1920 | Bucharest | 13 | 7 | 46.2% | decoded, not read | [English](texts/7172_translation.md) |
+| [6736](texts/6736_reading.md) | 501/II | 3 Jan 1920 | Bucharest | 16 | 9 | 43.8% | decoded, not read | [English](texts/6736_translation.md) |
+| [6742](texts/6742_reading.md) | 1343/II | 22 Jan 1920 | Riga | 72 | 43 | 40.3% | decoded, not read | [English](texts/6742_translation.md) |
+| [6744](texts/6744_reading.md) | Ew/6 1355 | 22 Jan 1920 | Riga | 30 | 14 | 53.3% | decoded, not read | [English](texts/6744_translation.md) |
+| [6747](texts/6747_reading.md) | Ew/6 2658/II | 14 Jan 1920 | Riga | 17 | 8 | 52.9% | decoded, not read | [English](texts/6747_translation.md) |
 | [6795](texts/6795_reading.md) | Ew/3 6241/II | 10 Feb 1920 | Belgrade | 23 | 7 | 69.6% | read in part | [English](texts/6795_translation.md) |
 | [6807](texts/6807_reading.md) | Ew/4 8564/II | 3 Mar 1920 | Belgrade | 27 | 8 | 70.4% | read in part | [English](texts/6807_translation.md) |
 | [6808](texts/6808_reading.md) | Ew/6 8576a/II | 6 Mar 1920 | Copenhagen | 25 | 7 | 72.0% | read in part | [English](texts/6808_translation.md) |
-| [6830](texts/6830_reading.md) | Ew/6 9152/II | 29 Feb 1920 | Bucharest | 20 | 10 | 50.0% | read in part | [English](texts/6830_translation.md) |
-| [6831](texts/6831_reading.md) | Ew/4 10060/II | 6 Mar 1920 | Bucharest | 34 | 19 | 44.1% | read in part | [English](texts/6831_translation.md) |
-| [6309](texts/6309_reading.md) | disp. 53355 | 16 Nov 1920 | Riga | 17 | 9 | 47.1% | read in part | [English](texts/6309_translation.md) |
-| [6358](texts/6358_reading.md) | disp. 53664 | 23 Nov 1920 | Paris | 19 | 11 | 42.1% | read in part | [English](texts/6358_translation.md) |
-| [6369](texts/6369_reading.md) | disp. 57532 | 10 Dec 1920 | Constantinople | 31 | 18 | 41.9% | read in part | [English](texts/6369_translation.md) |
-| [6370](texts/6370_reading.md) | disp. 56073 | 8 Dec 1920 | Bern | 41 | 20 | 51.2% | read in part | [English](texts/6370_translation.md) |
-| [6375](texts/6375_reading.md) | disp. 44128 | 1 Oct 1920 | Helsinki | 20 | 10 | 50.0% | read in part | [English](texts/6375_translation.md) |
+| [6830](texts/6830_reading.md) | Ew/6 9152/II | 29 Feb 1920 | Bucharest | 20 | 10 | 50.0% | decoded, not read | [English](texts/6830_translation.md) |
+| [6831](texts/6831_reading.md) | Ew/4 10060/II | 6 Mar 1920 | Bucharest | 34 | 19 | 44.1% | decoded, not read | [English](texts/6831_translation.md) |
+| [6309](texts/6309_reading.md) | disp. 53355 | 16 Nov 1920 | Riga | 17 | 9 | 47.1% | decoded, not read | [English](texts/6309_translation.md) |
+| [6358](texts/6358_reading.md) | disp. 53664 | 23 Nov 1920 | Paris | 19 | 11 | 42.1% | decoded, not read | [English](texts/6358_translation.md) |
+| [6369](texts/6369_reading.md) | disp. 57532 | 10 Dec 1920 | Constantinople | 31 | 18 | 41.9% | decoded, not read | [English](texts/6369_translation.md) |
+| [6370](texts/6370_reading.md) | disp. 56073 | 8 Dec 1920 | Bern | 41 | 20 | 51.2% | decoded, not read | [English](texts/6370_translation.md) |
+| [6375](texts/6375_reading.md) | disp. 44128 | 1 Oct 1920 | Helsinki | 20 | 10 | 50.0% | decoded, not read | [English](texts/6375_translation.md) |
 | [6381](texts/6381_reading.md) | disp. 45542 | 3 Oct 1920 | Sevastopol for Lieutenant Michalski | 46 | 18 | 60.9% | read in part | [English](texts/6381_translation.md) |
-| [6391](texts/6391_reading.md) | disp. 49433 | 29 Oct 1920 | Riga | 13 | 7 | 46.2% | read in part | [English](texts/6391_translation.md) |
+| [6391](texts/6391_reading.md) | disp. 49433 | 29 Oct 1920 | Riga | 13 | 7 | 46.2% | decoded, not read | [English](texts/6391_translation.md) |
 | [6480](texts/6480_reading.md) | disp. 31810 | 24 Jul 1920 | Gdańsk | 38 | 13 | 65.8% | read in part | [English](texts/6480_translation.md) |
-| [6493](texts/6493_reading.md) | disp. 31746 | 28 Jul 1920 | Riga | 23 | 11 | 52.2% | read in part | [English](texts/6493_translation.md) |
-| [6496](texts/6496_reading.md) | disp. 31889 | 30 Jul 1920 | Constantinople | 15 | 9 | 40.0% | read in part | [English](texts/6496_translation.md) |
+| [6493](texts/6493_reading.md) | disp. 31746 | 28 Jul 1920 | Riga | 23 | 11 | 52.2% | decoded, not read | [English](texts/6493_translation.md) |
+| [6496](texts/6496_reading.md) | disp. 31889 | 30 Jul 1920 | Constantinople | 15 | 9 | 40.0% | decoded, not read | [English](texts/6496_translation.md) |
 | [6505](texts/6505_reading.md) | disp. 33764 | 5 Aug 1920 | Budapest | 19 | 7 | 63.2% | read in part | [English](texts/6505_translation.md) |
 | [6510](texts/6510_reading.md) | disp. 34299 | 9 Aug 1920 | Gdańsk | 49 | 17 | 65.3% | read in part | [English](texts/6510_translation.md) |
-| [6579](texts/6579_reading.md) | disp. 39688 | 3 Sep 1920 | Sevastopol | 47 | 21 | 55.3% | read in part | [English](texts/6579_translation.md) |
-| [6789](texts/6789_reading.md) | Ew/4 3852/II | 4 Feb 1920 | Budapest | 11 | 8 | 27.3% | read in part | [English](texts/6789_translation.md) |
-| [6802](texts/6802_reading.md) | Ew/6 8085/II | 25 Feb 1920 | Helsinki and Riga | 47 | 19 | 59.6% | read in part | [English](texts/6802_translation.md) |
-| [6809](texts/6809_reading.md) | 8720/II | 27 Feb 1920 | Riga | 57 | 25 | 56.1% | read in part | [English](texts/6809_translation.md) |
-| [6849](texts/6849_reading.md) | Ew/8 12372/II | 23 Mar 1920 | Bucharest | 22 | 12 | 45.5% | read in part | [English](texts/6849_translation.md) |
-| [7032](texts/7032_reading.md) | disp. 27067 | 30 Jun 1920 | Sevastopol | 28 | 15 | 46.4% | read in part | [English](texts/7032_translation.md) |
-| [6733](texts/6733_reading.md) | 438/II W.M.20 | 20 Jan 1920 | Rome | 58 | 25 | 56.9% | read in part | [English](texts/6733_translation.md) |
-| [6739](texts/6739_reading.md) | Ew/3 1127/II | 13 Jan 1920 | Vienna | 42 | 25 | 40.5% | read in part | [English](texts/6739_translation.md) |
-| [6745](texts/6745_reading.md) | Ew/2 1910/II | 12 Jan 1920 | Gdańsk | 28 | 17 | 39.3% | read in part | [English](texts/6745_translation.md) |
-| [6750](texts/6750_reading.md) | Ew/4 2877/II | 30 Jan 1920 | Bucharest | 39 | 27 | 30.8% | read in part | [English](texts/6750_translation.md) |
-| [6752](texts/6752_reading.md) | Ew/4 3179/II | 21 Jan 1920 | Belgrade | 23 | 14 | 39.1% | read in part | [English](texts/6752_translation.md) |
-| [6754](texts/6754_reading.md) | Ew/1 3312/II | 21 Jan 1920 | Stockholm | 29 | 16 | 44.8% | read in part | [English](texts/6754_translation.md) |
-| [6835](texts/6835_reading.md) | Ew/7 10797/II | 20 Mar 1920 | Washington, DC | 36 | 16 | 55.6% | read in part | [English](texts/6835_translation.md) |
-| [6846](texts/6846_reading.md) | Ew/7 12189/II | 2 Apr 1920 | Washington, DC | 28 | 18 | 35.7% | read in part | [English](texts/6846_translation.md) |
-| [6851](texts/6851_reading.md) | Ew/4 12711/II | 26 Mar 1920 | Budapest and Bucharest | 49 | 30 | 38.8% | read in part | [English](texts/6851_translation.md) |
-| [6402](texts/6402_reading.md) | disp. 46948 | 19 Oct 1920 | Bucharest | 45 | 24 | 46.7% | read in part | [English](texts/6402_translation.md) |
+| [6579](texts/6579_reading.md) | disp. 39688 | 3 Sep 1920 | Sevastopol | 47 | 21 | 55.3% | decoded, not read | [English](texts/6579_translation.md) |
+| [6789](texts/6789_reading.md) | Ew/4 3852/II | 4 Feb 1920 | Budapest | 11 | 8 | 27.3% | decoded, not read | [English](texts/6789_translation.md) |
+| [6802](texts/6802_reading.md) | Ew/6 8085/II | 25 Feb 1920 | Helsinki and Riga | 47 | 19 | 59.6% | decoded, not read | [English](texts/6802_translation.md) |
+| [6809](texts/6809_reading.md) | 8720/II | 27 Feb 1920 | Riga | 57 | 25 | 56.1% | decoded, not read | [English](texts/6809_translation.md) |
+| [6849](texts/6849_reading.md) | Ew/8 12372/II | 23 Mar 1920 | Bucharest | 22 | 12 | 45.5% | decoded, not read | [English](texts/6849_translation.md) |
+| [7032](texts/7032_reading.md) | disp. 27067 | 30 Jun 1920 | Sevastopol | 28 | 15 | 46.4% | decoded, not read | [English](texts/7032_translation.md) |
+| [6733](texts/6733_reading.md) | 438/II W.M.20 | 20 Jan 1920 | Rome | 58 | 25 | 56.9% | decoded, not read | [English](texts/6733_translation.md) |
+| [6739](texts/6739_reading.md) | Ew/3 1127/II | 13 Jan 1920 | Vienna | 42 | 25 | 40.5% | decoded, not read | [English](texts/6739_translation.md) |
+| [6745](texts/6745_reading.md) | Ew/2 1910/II | 12 Jan 1920 | Gdańsk | 28 | 17 | 39.3% | decoded, not read | [English](texts/6745_translation.md) |
+| [6750](texts/6750_reading.md) | Ew/4 2877/II | 30 Jan 1920 | Bucharest | 39 | 27 | 30.8% | decoded, not read | [English](texts/6750_translation.md) |
+| [6752](texts/6752_reading.md) | Ew/4 3179/II | 21 Jan 1920 | Belgrade | 23 | 14 | 39.1% | decoded, not read | [English](texts/6752_translation.md) |
+| [6754](texts/6754_reading.md) | Ew/1 3312/II | 21 Jan 1920 | Stockholm | 29 | 16 | 44.8% | decoded, not read | [English](texts/6754_translation.md) |
+| [6835](texts/6835_reading.md) | Ew/7 10797/II | 20 Mar 1920 | Washington, DC | 36 | 16 | 55.6% | decoded, not read | [English](texts/6835_translation.md) |
+| [6846](texts/6846_reading.md) | Ew/7 12189/II | 2 Apr 1920 | Washington, DC | 28 | 18 | 35.7% | decoded, not read | [English](texts/6846_translation.md) |
+| [6851](texts/6851_reading.md) | Ew/4 12711/II | 26 Mar 1920 | Budapest and Bucharest | 49 | 30 | 38.8% | decoded, not read | [English](texts/6851_translation.md) |
+| [6402](texts/6402_reading.md) | disp. 46948 | 19 Oct 1920 | Bucharest | 45 | 24 | 46.7% | decoded, not read | [English](texts/6402_translation.md) |
 | [6449](texts/6449_reading.md) | disp. 23951/II | 9 Jun 1920 | Kyiv, Third Army command | 44 | 14 | 68.2% | read in part | [English](texts/6449_translation.md) |
 | [6511](texts/6511_reading.md) | disp. 34955 | 10 Aug 1920 | Riga | 28 | 11 | 60.7% | read in part | [English](texts/6511_translation.md) |
-| [6551](texts/6551_reading.md) | disp. 36671 | 19 Aug 1920 | Helsinki | 14 | 9 | 35.7% | read in part | [English](texts/6551_translation.md) |
-| [6560](texts/6560_reading.md) | disp. 37904 | 22 Aug 1920 | Bucharest | 64 | 30 | 53.1% | read in part | [English](texts/6560_translation.md) |
-| [6573](texts/6573_reading.md) | disp. 38935b | 30 Aug 1920 | Washington | 22 | 12 | 45.5% | read in part | [English](texts/6573_translation.md) |
-| [6659](texts/6659_reading.md) | disp. 41259 | 15 Sep 1920 | Bucharest | 69 | 31 | 55.1% | read in part | [English](texts/6659_translation.md) |
-| [6725](texts/6725_reading.md) | Ew/4 15/II | 10 Jan 1920 | Budapest | 37 | 27 | 27.0% | read in part | [English](texts/6725_translation.md) |
-| [6749](texts/6749_reading.md) | Ew/4 2676/II | 31 Jan 1920 | Constantinople | 34 | 20 | 41.2% | read in part | [English](texts/6749_translation.md) |
-| [6796](texts/6796_reading.md) | Ew/7 6401/II | 12 Apr 1920 | Washington | 26 | 13 | 50.0% | read in part | [English](texts/6796_translation.md) |
-| [6798](texts/6798_reading.md) | Ew. 6817/II | 19 Feb 1920 | Belgrade | 12 | 7 | 41.7% | read in part | [English](texts/6798_translation.md) |
+| [6551](texts/6551_reading.md) | disp. 36671 | 19 Aug 1920 | Helsinki | 14 | 9 | 35.7% | decoded, not read | [English](texts/6551_translation.md) |
+| [6560](texts/6560_reading.md) | disp. 37904 | 22 Aug 1920 | Bucharest | 64 | 30 | 53.1% | decoded, not read | [English](texts/6560_translation.md) |
+| [6573](texts/6573_reading.md) | disp. 38935b | 30 Aug 1920 | Washington | 22 | 12 | 45.5% | decoded, not read | [English](texts/6573_translation.md) |
+| [6659](texts/6659_reading.md) | disp. 41259 | 15 Sep 1920 | Bucharest | 69 | 31 | 55.1% | decoded, not read | [English](texts/6659_translation.md) |
+| [6725](texts/6725_reading.md) | Ew/4 15/II | 10 Jan 1920 | Budapest | 37 | 27 | 27.0% | decoded, not read | [English](texts/6725_translation.md) |
+| [6749](texts/6749_reading.md) | Ew/4 2676/II | 31 Jan 1920 | Constantinople | 34 | 20 | 41.2% | decoded, not read | [English](texts/6749_translation.md) |
+| [6796](texts/6796_reading.md) | Ew/7 6401/II | 12 Apr 1920 | Washington | 26 | 13 | 50.0% | decoded, not read | [English](texts/6796_translation.md) |
+| [6798](texts/6798_reading.md) | Ew. 6817/II | 19 Feb 1920 | Belgrade | 12 | 7 | 41.7% | decoded, not read | [English](texts/6798_translation.md) |
 | [6799](texts/6799_reading.md) | Ew/6 7321/II | 16 Feb 1920 | Riga | 19 | 5 | 73.7% | read in part | [English](texts/6799_translation.md) |
-| [6800](texts/6800_reading.md) | Ew/4 7618/II | 19 Feb 1920 | Bucharest | 43 | 22 | 48.8% | read in part | [English](texts/6800_translation.md) |
-| [6844](texts/6844_reading.md) | Ew/M 11972/II | 21 Mar 1920 | Constantinople and Riga via Dźwińsk | 45 | 27 | 40.0% | read in part | [English](texts/6844_translation.md) |
-| [7005](texts/7005_reading.md) | disp. 24833 | 14 Jun 1920 | Constantinople | 20 | 10 | 50.0% | read in part | [English](texts/7005_translation.md) |
-| [7013](texts/7013_reading.md) | disp. 24219 | 17 Jun 1920 | Reval | 24 | 13 | 45.8% | read in part | [English](texts/7013_translation.md) |
-| [7022](texts/7022_reading.md) | disp. 25873 | 21 Jun 1920 | Bucharest | 48 | 32 | 33.3% | read in part | [English](texts/7022_translation.md) |
-| [7058](texts/7058_reading.md) | disp. 27069 | 2 Jul 1920 | Sevastopol | 40 | 20 | 50.0% | read in part | [English](texts/7058_translation.md) |
+| [6800](texts/6800_reading.md) | Ew/4 7618/II | 19 Feb 1920 | Bucharest | 43 | 22 | 48.8% | decoded, not read | [English](texts/6800_translation.md) |
+| [6844](texts/6844_reading.md) | Ew/M 11972/II | 21 Mar 1920 | Constantinople and Riga via Dźwińsk | 45 | 27 | 40.0% | decoded, not read | [English](texts/6844_translation.md) |
+| [7005](texts/7005_reading.md) | disp. 24833 | 14 Jun 1920 | Constantinople | 20 | 10 | 50.0% | decoded, not read | [English](texts/7005_translation.md) |
+| [7013](texts/7013_reading.md) | disp. 24219 | 17 Jun 1920 | Reval | 24 | 13 | 45.8% | decoded, not read | [English](texts/7013_translation.md) |
+| [7022](texts/7022_reading.md) | disp. 25873 | 21 Jun 1920 | Bucharest | 48 | 32 | 33.3% | decoded, not read | [English](texts/7022_translation.md) |
+| [7058](texts/7058_reading.md) | disp. 27069 | 2 Jul 1920 | Sevastopol | 40 | 20 | 50.0% | decoded, not read | [English](texts/7058_translation.md) |
 | [7166](texts/7166_reading.md) | disp. 29172 | 12 Jul 1920 | Sevastopol | 46 | 13 | 71.7% | read in part | [English](texts/7166_translation.md) |
 | [6376](texts/6376_reading.md) | disp. 44823 | 2 Oct 1920 | Constantinople | 19 | 5 | 73.7% | read in part | [English](texts/6376_translation.md) |
-| [6753](texts/6753_reading.md) | Ew/4 3240/II | 23 Jan 1920 | Bucharest | 36 | 16 | 55.6% | read in part | [English](texts/6753_translation.md) |
-| [6303](texts/6303_reading.md) | disp. 51293 | 12 Nov 1920 | Copenhagen | 25 | 13 | 48.0% | read in part | [English](texts/6303_translation.md) |
-| [6312](texts/6312_reading.md) | disp. 54460 | 30 Nov 1920 | Washington | 15 | 7 | 53.3% | read in part | [English](texts/6312_translation.md) |
-| [6397](texts/6397_reading.md) | disp. 48448 | 27 Oct 1920 | Vienna | 37 | 17 | 54.1% | read in part | [English](texts/6397_translation.md) |
-| [6432](texts/6432_reading.md) | disp. 19892 | 4 Jun 1920 | Washington | 43 | 22 | 48.8% | read in part | [English](texts/6432_translation.md) |
-| [6578](texts/6578_reading.md) | disp. 38970 | 2 Sep 1920 | Vienna | 23 | 10 | 56.5% | read in part | [English](texts/6578_translation.md) |
-| [7019](texts/7019_reading.md) | disp. 25018 | 12 Jun 1920 | Kraków | 34 | 19 | 44.1% | read in part | [English](texts/7019_translation.md) |
+| [6753](texts/6753_reading.md) | Ew/4 3240/II | 23 Jan 1920 | Bucharest | 36 | 16 | 55.6% | decoded, not read | [English](texts/6753_translation.md) |
+| [6303](texts/6303_reading.md) | disp. 51293 | 12 Nov 1920 | Copenhagen | 25 | 13 | 48.0% | decoded, not read | [English](texts/6303_translation.md) |
+| [6312](texts/6312_reading.md) | disp. 54460 | 30 Nov 1920 | Washington | 15 | 7 | 53.3% | decoded, not read | [English](texts/6312_translation.md) |
+| [6397](texts/6397_reading.md) | disp. 48448 | 27 Oct 1920 | Vienna | 37 | 17 | 54.1% | decoded, not read | [English](texts/6397_translation.md) |
+| [6432](texts/6432_reading.md) | disp. 19892 | 4 Jun 1920 | Washington | 43 | 22 | 48.8% | decoded, not read | [English](texts/6432_translation.md) |
+| [6578](texts/6578_reading.md) | disp. 38970 | 2 Sep 1920 | Vienna | 23 | 10 | 56.5% | decoded, not read | [English](texts/6578_translation.md) |
+| [7019](texts/7019_reading.md) | disp. 25018 | 12 Jun 1920 | Kraków | 34 | 19 | 44.1% | decoded, not read | [English](texts/7019_translation.md) |
 | [7170](texts/7170_reading.md) | disp. 29232 | 13 Jul 1920 | Gdańsk | 23 | 8 | 65.2% | read in part | [English](texts/7170_translation.md) |
-| [6270](texts/6270_reading.md) | disp. 53094 | 20 Nov 1920 | Helsingfors | 13 | 6 | 53.8% | read in part | [English](texts/6270_translation.md) |
-| [6314](texts/6314_reading.md) | disp. 55131 | 29 Nov 1920 | Vienna | 31 | 16 | 48.4% | read in part | [English](texts/6314_translation.md) |
-| [6363](texts/6363_reading.md) | disp. 57344 | 17 Dec 1920 | Bucharest | 52 | 33 | 36.5% | read in part | [English](texts/6363_translation.md) |
-| [6393](texts/6393_reading.md) | disp. 45760 | 5 Oct 1920 | Riga | 32 | 15 | 53.1% | read in part | [English](texts/6393_translation.md) |
-| [6403](texts/6403_reading.md) | disp. 47733 | 14 Oct 1920 | Bucharest | 31 | 21 | 32.3% | read in part | [English](texts/6403_translation.md) |
+| [6270](texts/6270_reading.md) | disp. 53094 | 20 Nov 1920 | Helsingfors | 13 | 6 | 53.8% | decoded, not read | [English](texts/6270_translation.md) |
+| [6314](texts/6314_reading.md) | disp. 55131 | 29 Nov 1920 | Vienna | 31 | 16 | 48.4% | decoded, not read | [English](texts/6314_translation.md) |
+| [6363](texts/6363_reading.md) | disp. 57344 | 17 Dec 1920 | Bucharest | 52 | 33 | 36.5% | decoded, not read | [English](texts/6363_translation.md) |
+| [6393](texts/6393_reading.md) | disp. 45760 | 5 Oct 1920 | Riga | 32 | 15 | 53.1% | decoded, not read | [English](texts/6393_translation.md) |
+| [6403](texts/6403_reading.md) | disp. 47733 | 14 Oct 1920 | Bucharest | 31 | 21 | 32.3% | decoded, not read | [English](texts/6403_translation.md) |
 | [6420](texts/6420_reading.md) | disp. 57553 | 12 Dec 1920 | Matuszewski in Riga | 65 | 24 | 63.1% | read in part | [English](texts/6420_translation.md) |
-| [6467](texts/6467_reading.md) | disp. 29412 | 16 Jul 1920 | Riga | 40 | 21 | 47.5% | read in part | [English](texts/6467_translation.md) |
-| [6504](texts/6504_reading.md) | disp. 33568 | 4 Aug 1920 | Gdańsk | 31 | 18 | 41.9% | read in part | [English](texts/6504_translation.md) |
-| [6566](texts/6566_reading.md) | disp. 38259a | 29 Aug 1920 | Riga | 43 | 19 | 55.8% | read in part | [English](texts/6566_translation.md) |
-| [6587](texts/6587_reading.md) | disp. 28071 | 1 Aug 1920 | London | 25 | 11 | 56.0% | read in part | [English](texts/6587_translation.md) |
-| [6686](texts/6686_reading.md) | disp. 44341 | 26 Sep 1920 | Washington | 18 | 11 | 38.9% | read in part | [English](texts/6686_translation.md) |
-| [6691](texts/6691_reading.md) | disp. 44098 | 30 Sep 1920 | Sevastopol | 43 | 19 | 55.8% | read in part | [English](texts/6691_translation.md) |
-| [7014](texts/7014_reading.md) | disp. 24730 | 18 Jun 1920 | Helsinki | 13 | 8 | 38.5% | read in part | [English](texts/7014_translation.md) |
-| [7016](texts/7016_reading.md) | disp. 24882 | 19 Jun 1920 | Sevastopol | 27 | 13 | 51.9% | read in part | [English](texts/7016_translation.md) |
-| [6491](texts/6491_reading.md) | disp. 17610 | 27 Jul 1920 | Washington | 35 | 18 | 48.6% | read in part | [English](texts/6491_translation.md) |
-| [6267](texts/6267_reading.md) | disp. 51860 | 8 Nov 1920 | Reval | 26 | 15 | 42.3% | read in part | [English](texts/6267_translation.md) |
-| [6306](texts/6306_reading.md) | disp. 53252 | 23 Nov 1920 | Riga | 15 | 9 | 40.0% | read in part | [English](texts/6306_translation.md) |
-| [6308](texts/6308_reading.md) | disp. 53091 | 20 Nov 1920 | Riga | 46 | 22 | 52.2% | read in part | [English](texts/6308_translation.md) |
-| [6317](texts/6317_reading.md) | disp. 51297 | 8 Nov 1920 | Vienna | 19 | 12 | 36.8% | read in part | [English](texts/6317_translation.md) |
-| [6359](texts/6359_reading.md) | disp. 54587 | 29 Nov 1920 | Paris | 29 | 14 | 51.7% | read in part | [English](texts/6359_translation.md) |
-| [6361](texts/6361_reading.md) | disp. 57147 | 12 Dec 1920 | Paris | 21 | 13 | 38.1% | read in part | [English](texts/6361_translation.md) |
-| [6390](texts/6390_reading.md) | disp. 49478 | 29 Oct 1920 | Riga | 47 | 24 | 48.9% | read in part | [English](texts/6390_translation.md) |
-| [6399](texts/6399_reading.md) | disp. 45996 | 10 Oct 1920 | Vienna | 32 | 16 | 50.0% | read in part | [English](texts/6399_translation.md) |
-| [6401](texts/6401_reading.md) | disp. 49891 | 26 Oct 1920 | Bucharest | 47 | 23 | 51.1% | read in part | [English](texts/6401_translation.md) |
-| [6412](texts/6412_reading.md) | disp. 60038 | 31 Dec 1920 | Matuszewski in Riga | 47 | 21 | 55.3% | read in part | [English](texts/6412_translation.md) |
-| [6429](texts/6429_reading.md) | disp. 2174 | 2 Jun 1920 | Reval for Captain Bogusławski | 75 | 33 | 56.0% | read in part | [English](texts/6429_translation.md) |
-| [6437](texts/6437_reading.md) | disp. 23569 | 8 Jun 1920 | Riga | 22 | 9 | 59.1% | read in part | [English](texts/6437_translation.md) |
-| [6443](texts/6443_reading.md) | disp. 46800 | 12 Oct 1920 | Paris | 16 | 10 | 37.5% | read in part | [English](texts/6443_translation.md) |
-| [6465](texts/6465_reading.md) | disp. 28068 | 14 Jul 1920 | Riga | 60 | 26 | 56.7% | read in part | [English](texts/6465_translation.md) |
-| [6476](texts/6476_reading.md) | disp. 31164 | 23 Jul 1920 | Riga | 65 | 28 | 56.9% | read in part | [English](texts/6476_translation.md) |
+| [6467](texts/6467_reading.md) | disp. 29412 | 16 Jul 1920 | Riga | 40 | 21 | 47.5% | decoded, not read | [English](texts/6467_translation.md) |
+| [6504](texts/6504_reading.md) | disp. 33568 | 4 Aug 1920 | Gdańsk | 31 | 18 | 41.9% | decoded, not read | [English](texts/6504_translation.md) |
+| [6566](texts/6566_reading.md) | disp. 38259a | 29 Aug 1920 | Riga | 43 | 19 | 55.8% | decoded, not read | [English](texts/6566_translation.md) |
+| [6587](texts/6587_reading.md) | disp. 28071 | 1 Aug 1920 | London | 25 | 11 | 56.0% | decoded, not read | [English](texts/6587_translation.md) |
+| [6686](texts/6686_reading.md) | disp. 44341 | 26 Sep 1920 | Washington | 18 | 11 | 38.9% | decoded, not read | [English](texts/6686_translation.md) |
+| [6691](texts/6691_reading.md) | disp. 44098 | 30 Sep 1920 | Sevastopol | 43 | 19 | 55.8% | decoded, not read | [English](texts/6691_translation.md) |
+| [7014](texts/7014_reading.md) | disp. 24730 | 18 Jun 1920 | Helsinki | 13 | 8 | 38.5% | decoded, not read | [English](texts/7014_translation.md) |
+| [7016](texts/7016_reading.md) | disp. 24882 | 19 Jun 1920 | Sevastopol | 27 | 13 | 51.9% | decoded, not read | [English](texts/7016_translation.md) |
+| [6491](texts/6491_reading.md) | disp. 17610 | 27 Jul 1920 | Washington | 35 | 18 | 48.6% | decoded, not read | [English](texts/6491_translation.md) |
+| [6267](texts/6267_reading.md) | disp. 51860 | 8 Nov 1920 | Reval | 26 | 15 | 42.3% | decoded, not read | [English](texts/6267_translation.md) |
+| [6306](texts/6306_reading.md) | disp. 53252 | 23 Nov 1920 | Riga | 15 | 9 | 40.0% | decoded, not read | [English](texts/6306_translation.md) |
+| [6308](texts/6308_reading.md) | disp. 53091 | 20 Nov 1920 | Riga | 46 | 22 | 52.2% | decoded, not read | [English](texts/6308_translation.md) |
+| [6317](texts/6317_reading.md) | disp. 51297 | 8 Nov 1920 | Vienna | 19 | 12 | 36.8% | decoded, not read | [English](texts/6317_translation.md) |
+| [6359](texts/6359_reading.md) | disp. 54587 | 29 Nov 1920 | Paris | 29 | 14 | 51.7% | decoded, not read | [English](texts/6359_translation.md) |
+| [6361](texts/6361_reading.md) | disp. 57147 | 12 Dec 1920 | Paris | 21 | 13 | 38.1% | decoded, not read | [English](texts/6361_translation.md) |
+| [6390](texts/6390_reading.md) | disp. 49478 | 29 Oct 1920 | Riga | 47 | 24 | 48.9% | decoded, not read | [English](texts/6390_translation.md) |
+| [6399](texts/6399_reading.md) | disp. 45996 | 10 Oct 1920 | Vienna | 32 | 16 | 50.0% | decoded, not read | [English](texts/6399_translation.md) |
+| [6401](texts/6401_reading.md) | disp. 49891 | 26 Oct 1920 | Bucharest | 47 | 23 | 51.1% | decoded, not read | [English](texts/6401_translation.md) |
+| [6412](texts/6412_reading.md) | disp. 60038 | 31 Dec 1920 | Matuszewski in Riga | 47 | 21 | 55.3% | decoded, not read | [English](texts/6412_translation.md) |
+| [6429](texts/6429_reading.md) | disp. 2174 | 2 Jun 1920 | Reval for Captain Bogusławski | 75 | 33 | 56.0% | decoded, not read | [English](texts/6429_translation.md) |
+| [6437](texts/6437_reading.md) | disp. 23569 | 8 Jun 1920 | Riga | 22 | 9 | 59.1% | decoded, not read | [English](texts/6437_translation.md) |
+| [6443](texts/6443_reading.md) | disp. 46800 | 12 Oct 1920 | Paris | 16 | 10 | 37.5% | decoded, not read | [English](texts/6443_translation.md) |
+| [6465](texts/6465_reading.md) | disp. 28068 | 14 Jul 1920 | Riga | 60 | 26 | 56.7% | decoded, not read | [English](texts/6465_translation.md) |
+| [6476](texts/6476_reading.md) | disp. 31164 | 23 Jul 1920 | Riga | 65 | 28 | 56.9% | decoded, not read | [English](texts/6476_translation.md) |
 | [6649](texts/6649_reading.md) | disp. 41331 | 10 Sep 1920 | Tallinn | 21 | 6 | 71.4% | read in part | [English](texts/6649_translation.md) |
-| [6656](texts/6656_reading.md) | disp. 41758 | 17 Sep 1920 | Riga | 64 | 29 | 54.7% | read in part | [English](texts/6656_translation.md) |
-| [6657](texts/6657_reading.md) | disp. 16348/20/I | 18 Sep 1920 | Paris | 29 | 17 | 41.4% | read in part | [English](texts/6657_translation.md) |
+| [6656](texts/6656_reading.md) | disp. 41758 | 17 Sep 1920 | Riga | 64 | 29 | 54.7% | decoded, not read | [English](texts/6656_translation.md) |
+| [6657](texts/6657_reading.md) | disp. 16348/20/I | 18 Sep 1920 | Paris | 29 | 17 | 41.4% | decoded, not read | [English](texts/6657_translation.md) |
 | [6683](texts/6683_reading.md) | disp. 3008/lot.pf. | 22 Sep 1920 | Washington | 50 | 19 | 62.0% | read in part | [English](texts/6683_translation.md) |
-| [7008](texts/7008_reading.md) | disp. 24601/II | 15 Jun 1920 | First Army command | 13 | 6 | 53.8% | read in part | [English](texts/7008_translation.md) |
-| [7010](texts/7010_reading.md) | disp. 1072 | 16 Jun 1920 | Washington | 29 | 15 | 48.3% | read in part | [English](texts/7010_translation.md) |
-| [7025](texts/7025_reading.md) | disp. 26246 | 24 Jun 1920 | Reval | 27 | 14 | 48.1% | read in part | [English](texts/7025_translation.md) |
-| [6323](texts/6323_reading.md) | disp. 50947 | 3 Nov 1920 | Bucharest | 79 | 36 | 54.4% | read in part | [English](texts/6323_translation.md) |
-| [6360](texts/6360_reading.md) | disp. 57332 | 11 Dec 1920 | Paris | 79 | 39 | 50.6% | read in part | [English](texts/6360_translation.md) |
-| [6264](texts/6264_reading.md) | disp. 53381 | 24 Nov 1920 | Reval | 21 | 8 | 61.9% | read in part | [English](texts/6264_translation.md) |
-| [6307](texts/6307_reading.md) | disp. 53663 | 22 Nov 1920 | Riga | 75 | 43 | 42.7% | read in part | [English](texts/6307_translation.md) |
-| [6357](texts/6357_reading.md) | disp. 50948 | 5 Nov 1920 | Paris | 62 | 41 | 33.9% | read in part | [English](texts/6357_translation.md) |
-| [6368](texts/6368_reading.md) | disp. 53668 | 6 Dec 1920 | Constantinople | 26 | 16 | 38.5% | read in part | [English](texts/6368_translation.md) |
+| [7008](texts/7008_reading.md) | disp. 24601/II | 15 Jun 1920 | First Army command | 13 | 6 | 53.8% | decoded, not read | [English](texts/7008_translation.md) |
+| [7010](texts/7010_reading.md) | disp. 1072 | 16 Jun 1920 | Washington | 29 | 15 | 48.3% | decoded, not read | [English](texts/7010_translation.md) |
+| [7025](texts/7025_reading.md) | disp. 26246 | 24 Jun 1920 | Reval | 27 | 14 | 48.1% | decoded, not read | [English](texts/7025_translation.md) |
+| [6323](texts/6323_reading.md) | disp. 50947 | 3 Nov 1920 | Bucharest | 79 | 36 | 54.4% | decoded, not read | [English](texts/6323_translation.md) |
+| [6360](texts/6360_reading.md) | disp. 57332 | 11 Dec 1920 | Paris | 79 | 39 | 50.6% | decoded, not read | [English](texts/6360_translation.md) |
+| [6264](texts/6264_reading.md) | disp. 53381 | 24 Nov 1920 | Reval | 21 | 8 | 61.9% | decoded, not read | [English](texts/6264_translation.md) |
+| [6307](texts/6307_reading.md) | disp. 53663 | 22 Nov 1920 | Riga | 75 | 43 | 42.7% | decoded, not read | [English](texts/6307_translation.md) |
+| [6357](texts/6357_reading.md) | disp. 50948 | 5 Nov 1920 | Paris | 62 | 41 | 33.9% | decoded, not read | [English](texts/6357_translation.md) |
+| [6368](texts/6368_reading.md) | disp. 53668 | 6 Dec 1920 | Constantinople | 26 | 16 | 38.5% | decoded, not read | [English](texts/6368_translation.md) |
 | [6411](texts/6411_reading.md) | disp. 60030 | 31 Dec 1920 | Matuszewski in Riga | 45 | 18 | 60.0% | read in part | [English](texts/6411_translation.md) |
-| [6426](texts/6426_reading.md) | disp. 48142 | 21 Oct 1920 | Paris | 40 | 21 | 47.5% | read in part | [English](texts/6426_translation.md) |
-| [6447](texts/6447_reading.md) | disp. 38570 | 6 Oct 1920 | Paris | 21 | 14 | 33.3% | read in part | [English](texts/6447_translation.md) |
-| [6500](texts/6500_reading.md) | disp. 31886 | 31 Jul 1920 | Bucharest | 12 | 6 | 50.0% | read in part | [English](texts/6500_translation.md) |
-| [6555](texts/6555_reading.md) | disp. 37441 | 22 Aug 1920 | Helsinki | 19 | 10 | 47.4% | read in part | [English](texts/6555_translation.md) |
-| [6557](texts/6557_reading.md) | disp. 37943 | 25 Aug 1920 | Budapest | 22 | 9 | 59.1% | read in part | [English](texts/6557_translation.md) |
-| [6652](texts/6652_reading.md) | disp. 41733 | 13 Sep 1920 | Washington | 33 | 20 | 39.4% | read in part | [English](texts/6652_translation.md) |
-| [6658](texts/6658_reading.md) | disp. 40905 | 18 Sep 1920 | Rome | 29 | 17 | 41.4% | read in part | [English](texts/6658_translation.md) |
-| [6668](texts/6668_reading.md) | disp. 42967 | 18 Sep 1920 | Copenhagen | 73 | 39 | 46.6% | read in part | [English](texts/6668_translation.md) |
-| [6687](texts/6687_reading.md) | disp. 44072 | 27 Sep 1920 | Gdańsk | 19 | 10 | 47.4% | read in part | [English](texts/6687_translation.md) |
-| [7163](texts/7163_reading.md) | disp. 28706 | 9 Jul 1920 | London | 31 | 14 | 54.8% | read in part | [English](texts/7163_translation.md) |
-| [6265](texts/6265_reading.md) | disp. 51284 | 12 Nov 1920 | Reval | 40 | 21 | 47.5% | read in part | [English](texts/6265_translation.md) |
-| [6272](texts/6272_reading.md) | disp. 54481 | 30 Nov 1920 | the Polish mission in Riga | 90 | 49 | 45.6% | read in part | [English](texts/6272_translation.md) |
-| [6298](texts/6298_reading.md) | disp. 52146 | 14 Nov 1920 | Sevastopol | 69 | 38 | 44.9% | read in part | [English](texts/6298_translation.md) |
-| [6377](texts/6377_reading.md) | disp. 48433 | 26 Oct 1920 | Sevastopol | 37 | 19 | 48.6% | read in part | [English](texts/6377_translation.md) |
-| [6389](texts/6389_reading.md) | disp. 50144 | 28 Oct 1920 | Riga | 61 | 37 | 39.3% | read in part | [English](texts/6389_translation.md) |
-| [6395](texts/6395_reading.md) | disp. 47586 | 19 Oct 1920 | Washington | 57 | 36 | 36.8% | read in part | [English](texts/6395_translation.md) |
-| [6398](texts/6398_reading.md) | disp. 49166 | 26 Oct 1920 | Vienna | 23 | 8 | 65.2% | read in part | [English](texts/6398_translation.md) |
-| [6417](texts/6417_reading.md) | disp. 58409 | 18 Dec 1920 | Matuszewski in Riga | 93 | 52 | 44.1% | read in part | [English](texts/6417_translation.md) |
-| [6425](texts/6425_reading.md) | disp. 55460 | 5 Dec 1920 | Matuszewski in Riga | 61 | 36 | 41.0% | read in part | [English](texts/6425_translation.md) |
-| [6516](texts/6516_reading.md) | disp. 35933 | 13 Aug 1920 | Sevastopol | 83 | 44 | 47.0% | read in part | [English](texts/6516_translation.md) |
-| [6550](texts/6550_reading.md) | disp. 36957 | 19 Aug 1920 | Bucharest | 30 | 17 | 43.3% | read in part | [English](texts/6550_translation.md) |
-| [6576](texts/6576_reading.md) | disp. 38963 | 2 Sep 1920 | Tallinn | 52 | 35 | 32.7% | read in part | [English](texts/6576_translation.md) |
+| [6426](texts/6426_reading.md) | disp. 48142 | 21 Oct 1920 | Paris | 40 | 21 | 47.5% | decoded, not read | [English](texts/6426_translation.md) |
+| [6447](texts/6447_reading.md) | disp. 38570 | 6 Oct 1920 | Paris | 21 | 14 | 33.3% | decoded, not read | [English](texts/6447_translation.md) |
+| [6500](texts/6500_reading.md) | disp. 31886 | 31 Jul 1920 | Bucharest | 12 | 6 | 50.0% | decoded, not read | [English](texts/6500_translation.md) |
+| [6555](texts/6555_reading.md) | disp. 37441 | 22 Aug 1920 | Helsinki | 19 | 10 | 47.4% | decoded, not read | [English](texts/6555_translation.md) |
+| [6557](texts/6557_reading.md) | disp. 37943 | 25 Aug 1920 | Budapest | 22 | 9 | 59.1% | decoded, not read | [English](texts/6557_translation.md) |
+| [6652](texts/6652_reading.md) | disp. 41733 | 13 Sep 1920 | Washington | 33 | 20 | 39.4% | decoded, not read | [English](texts/6652_translation.md) |
+| [6658](texts/6658_reading.md) | disp. 40905 | 18 Sep 1920 | Rome | 29 | 17 | 41.4% | decoded, not read | [English](texts/6658_translation.md) |
+| [6668](texts/6668_reading.md) | disp. 42967 | 18 Sep 1920 | Copenhagen | 73 | 39 | 46.6% | decoded, not read | [English](texts/6668_translation.md) |
+| [6687](texts/6687_reading.md) | disp. 44072 | 27 Sep 1920 | Gdańsk | 19 | 10 | 47.4% | decoded, not read | [English](texts/6687_translation.md) |
+| [7163](texts/7163_reading.md) | disp. 28706 | 9 Jul 1920 | London | 31 | 14 | 54.8% | decoded, not read | [English](texts/7163_translation.md) |
+| [6265](texts/6265_reading.md) | disp. 51284 | 12 Nov 1920 | Reval | 40 | 21 | 47.5% | decoded, not read | [English](texts/6265_translation.md) |
+| [6272](texts/6272_reading.md) | disp. 54481 | 30 Nov 1920 | the Polish mission in Riga | 90 | 49 | 45.6% | decoded, not read | [English](texts/6272_translation.md) |
+| [6298](texts/6298_reading.md) | disp. 52146 | 14 Nov 1920 | Sevastopol | 69 | 38 | 44.9% | decoded, not read | [English](texts/6298_translation.md) |
+| [6377](texts/6377_reading.md) | disp. 48433 | 26 Oct 1920 | Sevastopol | 37 | 19 | 48.6% | decoded, not read | [English](texts/6377_translation.md) |
+| [6389](texts/6389_reading.md) | disp. 50144 | 28 Oct 1920 | Riga | 61 | 37 | 39.3% | decoded, not read | [English](texts/6389_translation.md) |
+| [6395](texts/6395_reading.md) | disp. 47586 | 19 Oct 1920 | Washington | 57 | 36 | 36.8% | decoded, not read | [English](texts/6395_translation.md) |
+| [6398](texts/6398_reading.md) | disp. 49166 | 26 Oct 1920 | Vienna | 23 | 8 | 65.2% | decoded, not read | [English](texts/6398_translation.md) |
+| [6417](texts/6417_reading.md) | disp. 58409 | 18 Dec 1920 | Matuszewski in Riga | 93 | 52 | 44.1% | decoded, not read | [English](texts/6417_translation.md) |
+| [6425](texts/6425_reading.md) | disp. 55460 | 5 Dec 1920 | Matuszewski in Riga | 61 | 36 | 41.0% | decoded, not read | [English](texts/6425_translation.md) |
+| [6516](texts/6516_reading.md) | disp. 35933 | 13 Aug 1920 | Sevastopol | 83 | 44 | 47.0% | decoded, not read | [English](texts/6516_translation.md) |
+| [6550](texts/6550_reading.md) | disp. 36957 | 19 Aug 1920 | Bucharest | 30 | 17 | 43.3% | decoded, not read | [English](texts/6550_translation.md) |
+| [6576](texts/6576_reading.md) | disp. 38963 | 2 Sep 1920 | Tallinn | 52 | 35 | 32.7% | decoded, not read | [English](texts/6576_translation.md) |
 | [6581](texts/6581_reading.md) | disp. 39868 | 4 Sep 1920 | Tallinn | 26 | 9 | 65.4% | read in part | [English](texts/6581_translation.md) |
-| [6583](texts/6583_reading.md) | disp. 39903a | 4 Sep 1920 | Rome | 40 | 17 | 57.5% | read in part | [English](texts/6583_translation.md) |
-| [6584](texts/6584_reading.md) | disp. 39478 | 4 Sep 1920 | Riga | 67 | 33 | 50.7% | read in part | [English](texts/6584_translation.md) |
-| [6653](texts/6653_reading.md) | disp. 43261 | 21 Sep 1920 | Sevastopol | 54 | 29 | 46.3% | read in part | [English](texts/6653_translation.md) |
-| [6666](texts/6666_reading.md) | disp. 43355 | 17 Sep 1920 | Helsinki | 51 | 22 | 56.9% | read in part | [English](texts/6666_translation.md) |
-| [6679](texts/6679_reading.md) | disp. 43967 | 22 Sep 1920 | Riga | 41 | 19 | 53.7% | read in part | [English](texts/6679_translation.md) |
-| [6684](texts/6684_reading.md) | disp. 43943 | 22 Sep 1920 | Riga and Tallinn | 36 | 19 | 47.2% | read in part | [English](texts/6684_translation.md) |
-| [6685](texts/6685_reading.md) | disp. 42791 | 25 Sep 1920 | Tallinn | 25 | 15 | 40.0% | read in part | [English](texts/6685_translation.md) |
-| [6690](texts/6690_reading.md) | disp. 44130 | 29 Sep 1920 | Bucharest | 73 | 34 | 53.4% | read in part | [English](texts/6690_translation.md) |
-| [7009](texts/7009_reading.md) | disp. 24845 | 15 Jun 1920 | Reval | 39 | 18 | 53.8% | read in part | [English](texts/7009_translation.md) |
+| [6583](texts/6583_reading.md) | disp. 39903a | 4 Sep 1920 | Rome | 40 | 17 | 57.5% | decoded, not read | [English](texts/6583_translation.md) |
+| [6584](texts/6584_reading.md) | disp. 39478 | 4 Sep 1920 | Riga | 67 | 33 | 50.7% | decoded, not read | [English](texts/6584_translation.md) |
+| [6653](texts/6653_reading.md) | disp. 43261 | 21 Sep 1920 | Sevastopol | 54 | 29 | 46.3% | decoded, not read | [English](texts/6653_translation.md) |
+| [6666](texts/6666_reading.md) | disp. 43355 | 17 Sep 1920 | Helsinki | 51 | 22 | 56.9% | decoded, not read | [English](texts/6666_translation.md) |
+| [6679](texts/6679_reading.md) | disp. 43967 | 22 Sep 1920 | Riga | 41 | 19 | 53.7% | decoded, not read | [English](texts/6679_translation.md) |
+| [6684](texts/6684_reading.md) | disp. 43943 | 22 Sep 1920 | Riga and Tallinn | 36 | 19 | 47.2% | decoded, not read | [English](texts/6684_translation.md) |
+| [6685](texts/6685_reading.md) | disp. 42791 | 25 Sep 1920 | Tallinn | 25 | 15 | 40.0% | decoded, not read | [English](texts/6685_translation.md) |
+| [6690](texts/6690_reading.md) | disp. 44130 | 29 Sep 1920 | Bucharest | 73 | 34 | 53.4% | decoded, not read | [English](texts/6690_translation.md) |
+| [7009](texts/7009_reading.md) | disp. 24845 | 15 Jun 1920 | Reval | 39 | 18 | 53.8% | decoded, not read | [English](texts/7009_translation.md) |
 | [7011](texts/7011_reading.md) | disp. 24853 | 16 Jun 1920 | Riga | 64 | 21 | 67.2% | read in part | [English](texts/7011_translation.md) |
-| [7029](texts/7029_reading.md) | disp. 26602 | 27 Jun 1920 | Vienna | 27 | 13 | 51.9% | read in part | [English](texts/7029_translation.md) |
+| [7029](texts/7029_reading.md) | disp. 26602 | 27 Jun 1920 | Vienna | 27 | 13 | 51.9% | decoded, not read | [English](texts/7029_translation.md) |
 | [6474](texts/6474_reading.md) | disp. 26057 | 21 Jul 1920 | Budapest and Bucharest | 40 | 12 | 70.0% | read in part | [English](texts/6474_translation.md) |
-| [6660](texts/6660_reading.md) | disp. 41261 | 15 Sep 1920 | Bucharest, Budapest and London | 91 | 45 | 50.5% | read in part | [English](texts/6660_translation.md) |
+| [6660](texts/6660_reading.md) | disp. 41261 | 15 Sep 1920 | Bucharest, Budapest and London | 91 | 45 | 50.5% | decoded, not read | [English](texts/6660_translation.md) |
 | [6681](texts/6681_reading.md) | disp. 42820 | 21 Sep 1920 | Tallinn and Sevastopol | 106 | 33 | 68.9% | read in part | [English](texts/6681_translation.md) |
-| [6682](texts/6682_reading.md) | disp. 42828 | 21 Sep 1920 | Riga and Gdańsk | 98 | 56 | 42.9% | read in part | [English](texts/6682_translation.md) |
-| [6439](texts/6439_reading.md) | disp. 24805 | 14 Jun 1920 | Bucharest | 59 | 28 | 52.5% | read in part | [English](texts/6439_translation.md) |
-| [7030](texts/7030_reading.md) | disp. 27303 | 30 Jun 1920 | Paris | 46 | 32 | 30.4% | read in part | [English](texts/7030_translation.md) |
-| [6289](texts/6289_reading.md) | disp. 54363 | 24 Nov 1920 | Riga | 192 | 87 | 54.7% | read in part | [English](texts/6289_translation.md) |
-| [6290](texts/6290_reading.md) | disp. 53380 | 20 Nov 1920 | Riga | 135 | 69 | 48.9% | read in part | [English](texts/6290_translation.md) |
-| [6295](texts/6295_reading.md) | disp. 53009 | 15 Nov 1920 | Riga | 108 | 59 | 45.4% | read in part | [English](texts/6295_translation.md) |
-| [6324](texts/6324_reading.md) | disp. 52413/Int | 1 Nov 1920 | Bucharest | 163 | 76 | 53.4% | read in part | [English](texts/6324_translation.md) |
-| [6418](texts/6418_reading.md) | disp. 57592 | 14 Dec 1920 | Matuszewski in Riga | 187 | 120 | 35.8% | read in part | [English](texts/6418_translation.md) |
-| [6423](texts/6423_reading.md) | disp. 57524 | 8 Dec 1920 | Matuszewski in Riga | 159 | 86 | 45.9% | read in part | [English](texts/6423_translation.md) |
+| [6682](texts/6682_reading.md) | disp. 42828 | 21 Sep 1920 | Riga and Gdańsk | 98 | 56 | 42.9% | decoded, not read | [English](texts/6682_translation.md) |
+| [6439](texts/6439_reading.md) | disp. 24805 | 14 Jun 1920 | Bucharest | 59 | 28 | 52.5% | decoded, not read | [English](texts/6439_translation.md) |
+| [7030](texts/7030_reading.md) | disp. 27303 | 30 Jun 1920 | Paris | 46 | 32 | 30.4% | decoded, not read | [English](texts/7030_translation.md) |
+| [6289](texts/6289_reading.md) | disp. 54363 | 24 Nov 1920 | Riga | 192 | 87 | 54.7% | decoded, not read | [English](texts/6289_translation.md) |
+| [6290](texts/6290_reading.md) | disp. 53380 | 20 Nov 1920 | Riga | 135 | 69 | 48.9% | decoded, not read | [English](texts/6290_translation.md) |
+| [6295](texts/6295_reading.md) | disp. 53009 | 15 Nov 1920 | Riga | 108 | 59 | 45.4% | decoded, not read | [English](texts/6295_translation.md) |
+| [6324](texts/6324_reading.md) | disp. 52413/Int | 1 Nov 1920 | Bucharest | 163 | 76 | 53.4% | decoded, not read | [English](texts/6324_translation.md) |
+| [6418](texts/6418_reading.md) | disp. 57592 | 14 Dec 1920 | Matuszewski in Riga | 187 | 120 | 35.8% | decoded, not read | [English](texts/6418_translation.md) |
+| [6423](texts/6423_reading.md) | disp. 57524 | 8 Dec 1920 | Matuszewski in Riga | 159 | 86 | 45.9% | decoded, not read | [English](texts/6423_translation.md) |
 | [6442](texts/6442_reading.md) | disp. 47233 | 15 Oct 1920 | Paris | 261 | 76 | 70.9% | read in part | [English](texts/6442_translation.md) |
-| [7162](texts/7162_reading.md) | disp. 28569 | 8 Jul 1920 | Paris | 226 | 130 | 42.5% | read in part | [English](texts/7162_translation.md) |
-| [6400](texts/6400_reading.md) | disp. 50322 | 29 Oct 1920 | Bucharest | 45 | 32 | 28.9% | read in part | [English](texts/6400_translation.md) |
-| [6406](texts/6406_reading.md) | disp. 48405 | 23 Oct 1920 | Rome | 20 | 12 | 40.0% | read in part | [English](texts/6406_translation.md) |
-| [6548](texts/6548_reading.md) | disp. 35346 | 14 Aug 1920 | Gdańsk | 25 | 13 | 48.0% | read in part | [English](texts/6548_translation.md) |
-| [6651](texts/6651_reading.md) | disp. 41528 | 10 Sep 1920 | Helsinki and Tallinn | 40 | 17 | 57.5% | read in part | [English](texts/6651_translation.md) |
-| [6661](texts/6661_reading.md) | disp. 42765 | 15 Sep 1920 | Budapest | 15 | 7 | 53.3% | read in part | [English](texts/6661_translation.md) |
-| [6680](texts/6680_reading.md) | disp. 43550 | 22 Sep 1920 | Vienna | 22 | 12 | 45.5% | read in part | [English](texts/6680_translation.md) |
+| [7162](texts/7162_reading.md) | disp. 28569 | 8 Jul 1920 | Paris | 226 | 130 | 42.5% | decoded, not read | [English](texts/7162_translation.md) |
+| [6400](texts/6400_reading.md) | disp. 50322 | 29 Oct 1920 | Bucharest | 45 | 32 | 28.9% | decoded, not read | [English](texts/6400_translation.md) |
+| [6406](texts/6406_reading.md) | disp. 48405 | 23 Oct 1920 | Rome | 20 | 12 | 40.0% | decoded, not read | [English](texts/6406_translation.md) |
+| [6548](texts/6548_reading.md) | disp. 35346 | 14 Aug 1920 | Gdańsk | 25 | 13 | 48.0% | decoded, not read | [English](texts/6548_translation.md) |
+| [6651](texts/6651_reading.md) | disp. 41528 | 10 Sep 1920 | Helsinki and Tallinn | 40 | 17 | 57.5% | decoded, not read | [English](texts/6651_translation.md) |
+| [6661](texts/6661_reading.md) | disp. 42765 | 15 Sep 1920 | Budapest | 15 | 7 | 53.3% | decoded, not read | [English](texts/6661_translation.md) |
+| [6680](texts/6680_reading.md) | disp. 43550 | 22 Sep 1920 | Vienna | 22 | 12 | 45.5% | decoded, not read | [English](texts/6680_translation.md) |
 | [7060](texts/7060_reading.md) | disp. 7264/III | 4 Jul 1920 | Równe | 20 | 8 | 60.0% | read in part | [English](texts/7060_translation.md) |
-| [6371](texts/6371_reading.md) | disp. 57639 | 17 Dec 1920 | Helsinki and Tallinn | 24 | 16 | 33.3% | read in part | [English](texts/6371_translation.md) |
+| [6371](texts/6371_reading.md) | disp. 57639 | 17 Dec 1920 | Helsinki and Tallinn | 24 | 16 | 33.3% | decoded, not read | [English](texts/6371_translation.md) |
 
 Method: key recovered based on plaintext from external sources, in two parts. (1) Digit layer, ciphertext-only: the
 digit substitution of each part was recovered from code-vocabulary counts in other telegrams, with no plaintext
@@ -518,7 +518,7 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6396, Washington, 19 October.** [The text of the armistice agreement] will be sent by [courier].
 
-- **6311, Riga, 4 November.** For lack of […], Division 2 of the Staff of the Ministry of Military Affairs is to […] a suitable sum of money to [Riga] at the attaché's disposal, for [buying] […] and […].
+- **6311, Riga, 4 November.** For lack of […], Division 2 of the Staff of the Ministry of Military Affairs is to […] a suitable sum of money to [Riga] at the attaché's disposal, for kup[…]y and […]ów.
 
 - **7035, Bucharest, 3 July.** The [local] newspapers [report] that, in view of Bolshevik attacks on the Dniester line, the Romanian government [has declared] a state of […] in […] and in [Bessarabia]; Bucharest is to verify.
 
@@ -548,15 +548,15 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6553, Bucharest, 21 August.** The Romanian authorities [have] stopped at [Niepołokowce] a transport [of] 42 [former] officers of Wrangel's army, of [Polish] […], […] to the country. [Intervene] so that it is […] [as] [quickly] as possible. Details by post
 
-- **6588, London, 6 August.** The High Command [agrees] to the arrival of Captain […ludana] with the detachment. The passage through Gdańsk to Warsaw will be […]. The terms […] the [contract] […] concluded in [Warsaw?]. [Notify] […] Division II of the day of […]
+- **6588, London, 6 August.** The High Command […]i się to the arrival of Captain […ludana] with the detachment. The passage through Gdańsk to [Warsaw] will be […]ony. [Terms] […]ia […] [contract] […] concluded in [Warsaw?]. [Notify] […] Division II of the day of […]u.
 
 - **6662, Sevastopol, 16 September.** [Report] and […] the [organisation], Makhno […] (Mach-no, read), of [Makhno] and his attitude to Wrangel. Whether [Makhno] […] [Wrangel's] [instru]ctors. […] […] whether a "[sovieshchanie]" [has been] […] in the Crimea […] so[wie]szcz[anie]). Give the name of the [chief] of the French [military] mission in the Crimea […].
 
 - **7021, Sevastopol, 20 June.** Report at once: the [strength] and composition of Wrangel's forces [conducting] the offensive, and of the reserves with their disposition. The Bolshevik forces [on] the [Crimean] [front] by [strength] and numbers of units. The [Bolshevik] forces [present] now in the Caucasus according to the [data] [in hand]. Obtain further information urgently and pass it on quickly; report also the news about Bolshevik transports from the Caucasus. The need for an […] reply is stressed
 
-- **7024, Bucharest, 22 June.** In reply to [your] no. […] and [further to?] [our?] no. [58…]/II: Captain […] is to report at once at the Supreme Command.
+- **7024, Bucharest, 22 June.** In reply to [your] no. […] […] and in [supplement to] our [no.] [58] […]/2: Captain […mański] is to report at once at the Supreme Command.
 
-- **7033, Reval, 1 July.** Reminder of the order [to send] information on the internal situation in [Soviet] Russia
+- **7033, Reval, 1 July.** Reminder of the order […]łania of information on the [internal] situation in [Soviet] [Russia].
 
 - **7037, Sevastopol, 4 July.** […] […] […] visas are not to be [granted] to the [Galicians]. They can be […] into [Wrangel's] army, […] not in […] […] […]
 
@@ -570,9 +570,9 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6736, Bucharest, 3 January.** To the […] [tel.] no. [7] […]: the High Command refuses to grant a visa to […]o-Slo. […] […] […] to […]
 
-- **6742, Riga, 22 January.** On the 17th of January our troops […] into the [territories] of the […] […] […] granted to [Poland]. On the […]th […] on the […] […] front we reached: […]ts - to the […] […see] - Fordon - [north] of […] - Nakło - Wissek […] on the […] front […] […] […] […] the frontier [granted] by the […]. An [armed] […] clash at [Gniewkowo] ([Argenau]) […] because of the difference between [Polish] and [German] [time]. The incident has been cleared up and […]. […] […] of a [Polish] soldier […] […] […] […]. […] […] are [behaving] calmly.
+- **6742, Riga, 22 January.** On the 17th of January our [troops] […]y into the [territories] of […]u […]go granted to [Poland]. On the […]th […] on the front […] […] we [reached]: […]ts - to the […] […see] - Fordon - [north] of […]y - Nakło - Wissek 100 on the [front] […] […] […] […] […][j][…] […] the frontier [granted] by […]em. [Armed] clash at [Gniewkowo] ([Argenau]) […] because of the difference in [Polish] and [German] [time]. The incident was cleared up and z[…]any. […] […] of a [Polish] soldier […] […] […]a de[…] […]. […] […] are [behaving] calmly.
 
-- **6744, Riga, 22 January.** Verify whether the Latvian […] […] delegation has […] from Riga to Moscow, [and whether] the [delegation], [besides] the matter of […] of prisoners, is to […] conduct peace negotiations. […] […] in the [last] cipher telegrams […] […].
+- **6744, Riga, 22 January.** Verify whether […]a from Riga to [Moscow] the delegation ł[…][…]a of the Red Cross […] [delegation] […] matters […] of prisoners is to […] […]ić peace negotiations. […] […]o in the [last] cipher telegrams […] […]ów.
 
 - **6747, Riga, 14 January.** [Report] [at once?] whether the armistice between Estonia and the Bolsheviks holds, or whether it has been […]. If […] […] […] from [which] […].
 
@@ -580,7 +580,7 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6807, Belgrade, 3 March.** To your no. […] of […] February: the reports about the forming of a Russian army in […] and [Yugoslavia] are to be examined closely, and the [result] of the inquiry reported to the High Command, [concrete] […]
 
-- **6808, Copenhagen, 6 March.** Report to the Supreme Command all the information you hold on the co-[operation] of Germany, the Czechs and Russia against Poland […] […] in telegram no. […] of 1 March.
+- **6808, Copenhagen, 6 March.** Report to the Supreme Command all [held] information on the co-[…]y of Germany, the Czechs and [Russia] against [Poland] […] […] in telegram no. […] of 1 March.
 
 - **6830, Bucharest, 29 February.** [Come] to [Warsaw] with a […] [military] [delegate] of the Romanian government for the [conference] to be held in Warsaw on the […] of [March]
 
@@ -596,39 +596,39 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6375, Helsinki, 1 October.** [Rank?][...] [a name ending -cka, genitive] [...] to the home country. He is assigned to the disposal of Division 2 of the Supreme Command. […]y […]e […]ić (an unread verb in the infinitive; its subject and voice are open) by 15 [October] (the month is the disputed unit 1016). The successor [...] [...].
 
-- **6381, Sevastopol for Lieutenant Michalski, 3 October.** [General] […]wski asks to be [informed] whether a mission from General Wrangel is […] for Poland. If so, then [its] [departure] […], since peace may be concluded in the next few [days] and the [whole] plan will then not be able [to come] [about]. Send the reply without delay to […] […]e, przez […]ki [major] (literally "through/by […]ki", then "major"; the attachment of the rank is open: after przez a governed rank would be majora, so "major" may be a detached title or the signature rather than part of the phrase).
+- **6381, Sevastopol for Lieutenant Michalski, 3 October.** [General] […]wski asks to be [informed] whether a mission from General Wrangel is […era] się for [Poland]. If so, then [its] [departure] […], since [peace] may be concluded in these [days] and the [whole] plan will not be able [to come] [about]. [Send] the reply without delay to […] […]e, through […]ki [major].
 
 - **6391, Riga, 29 October.** [Inform] Ni[…]pol: ma […] [wraz] […] ("is to […] [together with] […]"; the subject of ma is not expressed). The [necessary?] costs [are to be cover]ed from the account of the B.W. (B.W. is left unexpanded.)
 
-- **6480, Gdańsk, 24 July.** The lines of the Zbrucz and the Styr are held. All the fierce attacks of the Bolsheviks were repulsed. In the Grodno area the enemy, exploit[ing] […] […] [success], is attacking in the direction of […] […] (a three-letter prefix sign and one more unit: the place is not read); our counter-action is in progress. Near [Grodno?] (pod grod-n-[e]m: 5317 grod is grade C) we [captured] […]o[…ne] […] […]a. The coalition government has been formed
+- **6480, Gdańsk, 24 July.** The lines of the Zbrucz and the Styr are [held]. All the fierce attacks of the Bolsheviks were repulsed. In the Grodno area the enemy, [exploiting] […] […] [success], is [attacking] in the direction of […] […]; our counter-action is in progress. Near [Grodno?] we [captured] […]o[…ne] […] […]a. The coalition government has been formed.
 
 - **6493, Riga, 28 July.** In reply to [your] Nos. 15[..] and [...]: Colonel Smirnov is to [await] further orders, [...ing] the detachment further (dalej) (cz[ek]ać: the middle unit rests on this telegram alone, see Notes). [...] Polish [...] upkeep [...] from the funds of [the Legation?].
 
 - **6496, Constantinople, 30 July.** […] z […]ski[m] (with or from […]ski: z takes both senses, and the case ending is supplied) has [so far] not arrived. Answer our no. […] [15] […]/2: [when] […]n (an unread unit, then the letter n, which ends the text)
 
-- **6505, Budapest, 5 August.** […] investigate at once and […]e […] […] […] (the words after "and" are unread: a word in -e and three units, one of them the grade C poselstwo) the disarming and internment w […]nie (at a place: two unread units, then nie) by the Czechs of [Ukrainian] officers and soldiers
+- **6505, Budapest, 5 August.** […] investigate at once and […]e […] […] […] the disarming and internment in […]nie by the Czechs of [Ukrainian] officers and soldiers.
 
-- **6510, Gdańsk, 9 August.** The Bolsheviks, playing for time, […] […] […] li […] […]u the note[s] of the [Polish] government (five unread units with li among them, then […]u: the verb and the grammar before noty are unread, and noty may be genitive singular or plural). The enemy has taken Przasnysz with cavalry and is moving with it on Mława; in the centre we have withdrawn to the line of the Bug, [giving up] […]. In the south, [fighting] on the Seret and the Strypa. We are energetically preparing the [defence] of Warsaw. There a turn [must] come, and a complete [ch]ange of the situation ([zm]iana: the first unit is unread; "change" is inferred from the ending -iana and the context).
+- **6510, Gdańsk, 9 August.** The Bolsheviks, playing for time, […] […] […] […] […]u the note of the [Polish] government. The enemy has taken Przasnysz with cavalry and is moving with it on [Mława]; in the centre we have [withdrawn] to the line of the Bug, [giving up] […]. In the south, [fighting] on the Seret and the Strypa. We are energetically preparing the [defence] of [Warsaw]. There a turn [must] [come], and a complete [change] of the [situation].
 
 - **6579, Sevastopol, 3 September.** Bolshevik [sources] report an [advance] on [Perekop] and a [raid] of the 2nd cavalry [Red] army on Melito[p]ol. […] and […] the state of things [on] Wrangel's [front], giving [his] intentions. Give the Bolshevik groupings […] Crimean […]. For the [future], […] and quickly [report] [changes …] in the situation and in the grouping wskiej (literally w + skiej, "in" and an adjective ending -skiej whose stem is not sent or not read; left untranslated) and […] Crimean […]
 
 - **6789, Budapest, 4 February.** The [matter] of the […]u (an unread noun: wyjazd, przyjazd or przejazd, grade C) of [Sil…] […] - me[…]ya[…] is [still] not […]na. Give [further] details (dal[sze]: the unit dal, then szef cut to its first three letters, sze, by a prefix sign; szef is the disputed unit 9588, so "further" is a qualified reading).
 
-- **6802, Helsinki and Riga, 25 February.** The Supreme Command has information [that] on 2 February […]y (an unread verb) from […]ci-na (a port, not read: Szczecin would fit) on 2 […] […]ki with German officers and pod[…]ami (a noun in pod-, unread) […] […]mi to Russia. (That two vessels sailed for Russia carrying German officers is our reconstruction of this damaged sentence: the verb, the port and the vessels are not read.) Reports of the transport of [German] (niemiec-kich: the stem niemiec is read, the ending kich is grade C) officers and soldiers to Russia keep recurring. Investigate whether such detachments were […] […] in the […] of the [Baltic] states and [where] they were [directed].
+- **6802, Helsinki and Riga, 25 February.** The Supreme Command has information [that] on 2 February […]y from […]ci na 2 […] […]ki with [German] [officers] and pod[…]ami, […] […]mi to [Russia]. Reports of the transport of [German] officers and soldiers to [Russia] keep [recurring]. Investigate whether such detachments were not […] in the […]ach of the [Baltic] states and […] were [directed].
 
-- **6809, Riga, 27 February.** On the […] sector […] […] a [raiding action], in order to […] destroy the Bolshevik […]. On the […] front […] […] enemy attacks along the new […] line were repulsed with […] […] for him. Press reports of […] [clashes] of the Romanians with the Bolsheviks and of a Latvian-Bolshevik peace […] not […]. On […] February the Bolsheviks occupied […]. Denikin has [again] taken [Rostov-on-Don] (Ro[stów] nad [Donem]: the units spell ro-etów, so the town is a historical restoration; nad Don- is read).
+- **6809, Riga, 27 February.** On the […im] sector […] […] […] [raiding], in order to […]ego destroy the Bolshevik […]i. On the front […] […] zaj[…] […] enemy attacks along the [new] […]owe line were repulsed with […]mi […]mi for him. Press reports of […]jny[ch] [clashes] of the Romanians with the Bolsheviks and of a Latvian-Bolshevik peace not […]. […] […] February the Bolsheviks occupied […]. Denikin […] took [Rostov] [on] [the Don].
 
 - **6849, Bucharest, 23 March.** Give [every] [support] to the mission [sent] on [16] March by General [Sos]nkowski to Saljonikk ([Salonika?]: the units give sal-jon-ik-k, with a doubled ending; the identification is ours) and the [port], in order to [take over] […] [wagons] of French [ammunition?] […] (the quantity is unread; "wagons" is the grade C value of the unit)
 
 - **7032, Sevastopol, 30 June.** From [your] telegram no. […]3 (8[…][)] of the […]th […], check and repeat the last [20?] [(][20?]) groups (the number and its repetition in a parenthesis stand in unread or grade C units: twenty is a conjecture, and the number of groups on this sheet is no evidence for it). [Proper] [names] of [persons], [place names] and Russian [expressions] are to be [enciphered] [twice] in [future]
 
-- **6733, Rome, 20 January.** In reply to the telegram […]. […] about the [Italian] demand for [payment] of transport costs […] by the general's telegram. Not knowing their […] I [ask] for […] and for the [further] execution of the transports, because […] bringing troops to the front […] with the Bolsheviks does not allow [delay].
+- **6733, Rome, 20 January.** In reply to telegram […]. […] […] się about the demand of [Italy] for [payment] of transport costs […] by telegram […] of the general. However, not knowing their […] and I [ask] for […] [of the same] and […] […] not […]y not […]nia […] and for the [further] execution of the transports, because […] […] in general […]zenia of troops to the front in view of […] […j] […]ej […]y with the Bolsheviks does not allow [delay].
 
-- **6739, Vienna, 13 January.** […] news […] [General] [Hennocque] k[…] commander of the [10th] division and [former commander-in-chief] […] was […] with […] officers of his staff […]. Please investigate this [matter] and [inform] the Supreme Command.
+- **6739, Vienna, 13 January.** […] news […] [General] [Hennocque] k[…] commander of the [10th] division and [former] [commander-in-chief] […] on […]ej […]ie was […] at the [end] […] […] [owany] with […]ma officers of his staff for not […] […] […] legation[…]y […]owe. Please investigate [this] [matter] and [inform] the Supreme Command.
 
-- **6745, Gdańsk, 12 January.** In reply to [your] no. [4…] […] [Jakobsohn?] K[…] and […] are sent by the Press Bureau of the Supreme Command [as] […].
+- **6745, Gdańsk, 12 January.** In reply to [your] no. [4…] […] […] się […] […] [Jakobsohn…] K[…] and […] […] […] […] are sent by the Press Bureau of the Supreme Command [as] […]a […] for […] […].
 
-- **6750, Bucharest, 30 January.** A dispatch from […] of [25] January [reports] that […] [notified] […] Romanian […] [that] […] [inter-Allied] commission for Romanian affairs […] [that] in […] [Bessarabia] […] Romania, […] Supreme […].
+- **6750, Bucharest, 30 January.** A [dispatch] from […]u of [25] 1 [reports] that […] […]a [notified] […]je […] Romanian[…], [that] […] [inter-Allied] commission for Romanian[…] affairs […][ła] […]ę, [that] in […]i [Bessarabia] […]a […] Romania; however, the Supreme […]a […] […]u to […ygnięcia] […]i of this […]i.
 
 - **6752, Belgrade, 21 January.** Send no. […] of […] "… …" […] against the attaché [in] [Vienna], [which] […] [your] telegram no. [10] of 15 January 1920.
 
@@ -636,15 +636,15 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6835, Washington, DC, 20 March.** In reply to [letter] no. 228[…]. […]. Notice is given that [General] Baranowski [arrived] in [Shan]ghai and that in […] [Siberian] [matters] one should communicate with [him]. [Communication] with him is […] […]. Reports from [Siberia] [should] continue to be [sent].
 
-- **6846, Washington, DC, 2 April.** [The commission] […] [inter-Allied] in […] gives assurances that Polish troops in [Siberia] will be […] together with the Allies. […] [repatriation] of those troops.
+- **6846, Washington, DC, 2 April.** [Commission] […] […] […] [inter-Allied] in […] gives assurances that [Polish] [troops] in [Siberia] will be […]on[…] together with the [Allies]. The [Red] Cross [of Geneva] […] […]ie […]cia [się] [repatriation] of these troops.
 
-- **6851, Budapest and Bucharest, 26 March.** Command of the […] front [reports] by telegram […] March that […] all […] to the [side] of […], on the [railway] [Sza]tmar [Nemeti] – […] fighting with […]. […] east of [Marmarosziget] […] towards Szat[mar]n[e]meti. [Verify] and report.
+- **6851, Budapest and Bucharest, 26 March.** Command of the […iego] front [reports] by telegram of […] w[…] March that […] […] […] all […] and […] […]ce to the [side] […] […] […] […], on the [railway] line [Sza]tmar [Nemeti] - […] […] […] are fighting with […]ami. […] […] […] […] east of [Marmarosziget] […] towards Szat[mar]n[e]meti. [Verify] and report.
 
 - **6402, Bucharest, 19 October.** In reply to your no. […] […] of 14 [October] and in […] of our [46797/2]: the [dispatch] of the B[red]ov men and of their [material] is finished. Train 14 not […] […]. […] […] […], [because of] difficulties […] […] […] […], was not sent and, [in] connection with [Makhrov], will be assigned na 3 armj[i] rosyjskiej (literally "on/for 3 army-[…] Russian-iej": the units are na, 3, armj, rosyjsk, iej; rosyjskiej is genitive, dative or locative and does not fit na with an accusative of destination, so "to the 3rd Russian Army" is our conjecture for an irregular or shortened construction) Literal note: the first sentence reports the [dispatch] of the B[red]ov men and their [material] as finished (ukończona). The later subject of "nie została wysłana" (feminine, was not sent) is unread; whether it is part of that dispatch or something else is open.
 
-- **6449, Kyiv, Third Army command, 9 June.** With the command of the […]. army […] z […]mi Dow-mi […]ji (with […] commands of […]: the abbreviation Dow- with the ending -mi; "other" would be a guess for the unread unit) and with […] […] please [communicate] in code "St 1" and cipher "St 3". With the division [commands] […] communication [is to be] in code St 2 (Polish "kod St 2", with no instrumental ending on kod: "in code" is our normalisation) and [cipher] Jota 1 (the name of this cipher is read only in part: jo is grade C, the next unit is ta). Code St […] and cipher Jota 2 are no longer [to be] used
+- **6449, Kyiv, Third Army command, 9 June.** With the command of the […] army […] with […]mi Commands […]ji and with […] […] please [communicate] in code "St 1" and cipher "St 3". With the division [commands] […] [should] [communicate] in code St 2 and [cipher] Jota 1. Code St […] and cipher Jota 2 are no longer [to be] used.
 
-- **6511, Riga, 10 August.** [Report?] by return: the forces which [General] [Pa?]len [has at his disposal] (siły którymi dysponuje; of the name only -len is read, and Pahlen is a guess), his relation to the Latvian government, the relation to the S.R.s (eserowców), [his] influence and part in [insurgent] [actions], […] what possibilities of [diversionary] actions he has (działa[ń] dywerzyjnych: the cipher spells dywersyjnych with z, dyw-e-r-z-yjny-ch).
+- **6511, Riga, 10 August.** [Report?] by return: the forces which [General] [Pa?]len [has at his disposal], his relation to the [Latvian] government, the relation to the S.R.s, [his] influence and part in [insurgent] [actions], […] what possibilities of [diversionary] [actions] he has.
 
 - **6551, Helsinki, 19 August.** [...] [...]. [If] the Legation cannot [...] [...] [these?] [...], I agree.
 
@@ -654,19 +654,19 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6659, Bucharest, 15 September.** […] of [7] [September] under no. 18 […] is [communicated]: in connection with our offensive on the Zbrucz a new plan has […]ł (an unread verb) of […]-ing the [Ukrainian] army: by way of […]e offensive to [cross] na […] ukraińsk (onto […] Ukrainian […]: the noun after na is unread, and [przej]ść, "to cross", rests on a value of the 652 lane) in the direction of Ode[ssa], that is along the Dniester and the railway line, in order to develop [there] […] […] for action against the [Bolsheviks]. [However], na [wypadek] nie[powod]ze[ń] [ukraińskich] (in [case] of [Ukrainian] [reverses]: the condition is mostly supplied), it is necessary [to continue] to [trakt]ować (a proposed verb, "to negotiate": only the ending ować is read) [with] the Romanian [government] o przetransport[…] [wojsk] […] (about the transport[ing] of the […] troops: the ending of the verbal noun and the word after wojsk are unread). Through Romania to U. Literal note: the first part proposes the offensive of the Ukrainian army towards Odessa; the second, conditional part (in case of reverses) is a separate instruction to keep negotiating with Romania about a transit.
 
-- **6725, Budapest, 10 January.** [Decipher] the following German dispatch and […] […]ritz “[…] ([Pacher]) in the [Hungarian] delegat[i]on [to be handed over], [at the latest] […]day [in the evening]. [Wednesday] morning [travels] [from] […] a [secure] [opportunity] [to] Warsaw. […]
+- **6725, Budapest, 10 January.** [Decipher] the following German dispatch and […] h[…] […szem] KK […]ritz: “[…]te sil[…] […] [sch][…]en, […] […]ons[…] […]er ([Pacher]) [to be handed over] in the [Hungarian] [delegation], [at the latest] […]d[…]sta[g] [in the evening]. [Wednesday] early [travels] [from] […] [secure] [opportunity] [to] Warsaw. […]”
 
 - **6749, Constantinople, 31 January.** In the […] […] 3 [couriers] [left] for Constantinople (konstantynopol-a; the place-name unit has its own contexts in other sheets, see Cribs); […] [of whom] not one has [so far] […] (the verb is unread, so what has or has not happened to the couriers is open). The [reason] [of this] is [probably] difficulties [made] in […] […]. Investigate [the same] and report it to the High Command, and [report] where […] […] […] (the rest of the question is unread: whether it asks where the couriers are is not read)
 
-- **6796, Washington, 12 April.** [One should] [immediately collect] information on forces and [quantities] of [railway] [materials] and […] that [can be] […] in the [American Ministry of War] and report on this without delay […].
+- **6796, Washington, 12 April.** [One should] [immediately] [collect] information on forces and [quantities] of [railway] [materials] and […]ców that [can] […] in the [American] [Ministry] of [War] and report on this without delay [to the legation].
 
 - **6798, Belgrade, 19 February.** Report [urgently] [by telegraph] on the state of the case of [Major] [Pro]chazka (the Polish has [Pro]chazki, of which cha-z-ki is read and the first unit is not; Prochazka is a conjectural identification), from [whom] (od któriego, as sent, for którego) [explanations] were [demanded] (the end of the sentence is editorial: only ą and en-ia are read)
 
-- **6799, Riga, 16 February.** Verify the report, given by the […]skie Reuter agency, of the conclusion of an armistice between [Latvia] and Russia and of the […]chaniu of further [military] steps (a verbal noun in -chaniu whose first unit is unread, so whether further military steps are being halted or taken is open).
+- **6799, Riga, 16 February.** Verify the report, given by the […]skie Reuter agency, of the conclusion of an armistice between [Latvia] and [Russia] and of the […]chaniu of further [military] steps.
 
 - **6800, Bucharest, 19 February.** [Clear up]: 1) the news [given] by the Warsaw dailies of Bolshevik attacks [carried out] with [larger] forces on Romanian troops […] […]. 2) the matter of the troops of General [Schilli]ng, whether they crossed the [border], at [which] place, and [how] they were […]. […], […] […] […] […] [in] […] - [Lieutenant] […]kowski
 
-- **6844, Constantinople and Riga via Dźwińsk, 21 March.** Along the […] front and in the [Polesie] sector the Bolsheviks began an offensive. All attacks were repulsed. [The head] of state [was appointed] […] first […] Marshal of Poland. In Finland […] and […] Erich's cabinet. On the [front] against [Denikin's forces] the Bolsheviks took […], [Pyatigorsk] and […].
+- **6844, Constantinople and Riga via Dźwińsk, 21 March.** Along the [entire] [front] […m] and in the [Polesie] sector the Bolsheviks [began] an offensive. All attacks were repulsed. [The head] of state [was appointed] by […]ę nim[…] […]ą […] [first] […] [Marshal] of [Poland]. In [Finland] […]ony […] and […] Erich's cabinet. On the [front] against [Denikin's forces] the Bolshevik[…]y took […ę] […ne] […], [Pyatigorsk] and […]or[gi][…].
 
 - **7005, Constantinople, 14 June.** Check with the Polish [military] [circles] […] and […] of the [11]th [Bolshevik] army, which is [heading] […] for our front. Communicate the [result] at once
 
@@ -678,21 +678,21 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **7166, Sevastopol, 12 July.** An answer is urged, […], to our no. […] […]. [26] [20] […]/2 [about] the numbers, [strength] and dislocation of the units of Wrangel and of the Bolsheviks on the Crimean and the Caucasian front. Give also news of transports from the Caucasus to the Polish front. The main news is to be given [at once] by radio, the details by report
 
-- **6376, Constantinople, 2 October.** In reply to no. […]3 of 20 September. The arrival in Poland of General [Shk…] and of the officers [brought?] by him from [Constantinople?] is not desired
+- **6376, Constantinople, 2 October.** In reply to no. […]3 of 20 September. The arrival in [Poland] of General [Shk…] and of the officers […]n[ch] by him from [Constantinople?] is not desired.
 
 - **6753, Bucharest, 23 January.** In reply to [your] report of 14/1 1920 in […] of the [departure] of a Romanian liaison officer to […], to […] [further] and the character of [the same], after which instructions will be sent; at present the [liaison] officer [at] […] is [Major] Cont[…]ine[sc]u. O jego wy[…] […] […] wiadomości (information about his wy[…], with the object incomplete).
 
 - **6303, Copenhagen, 12 November.** In reply to no. […] The report concerning […] near […] did not […]. In that […] there were […] local […] involving Lithuanians and Żeligowski’s [detachments].
 
-- **6312, Washington, 30 November.** In connection with […] report on […] relations of the [United] States with the [Soviets], […] [plans].
+- **6312, Washington, 30 November.** In connection with […m] report on […]owo-[…] […ch] relations of the [United] States with the [Soviets], [urgent] [plans].
 
 - **6397, Vienna, 27 October.** […] [October] no. [4…/…]. Supreme Command raises no objection to [his] arrival. [Tell] him […] that on 2 November he will not be able to […] [as] a [Ukrainian] officer, only [as] […] [under] […] [peace] […].
 
-- **6432, Washington, 4 June.** In reply to local […]2/2 […] [Major] [Fibich] (Fibich […], not […]). Check whether [Fibich] remains in Poland. […] Telegram no. [14…7] was enciphered in a [special] [cipher] […]. In correspondence with Supreme Command one should […] use this [cipher].
+- **6432, Washington, 4 June.** In reply to local […] […]2/2 […] […] [Major] [Fibich] (Fibich[…], not […]r[…] […] […]mano) and check whether [Fibich] remains in [Poland], […] […]a cipher (szyfroweego): [telegram] no. [14…7] enciphered in a [special] [cipher], that is, on […ym] […]ze. In correspondence to Supreme Command one should […] use this [cipher].
 
-- **6578, Vienna, 2 September.** In reply to [your] no. […] Supreme Command agrees in principle to […] conditions. […] on the spot by a special […]. Details by courier.
+- **6578, Vienna, 2 September.** In reply to [your] no. […] […] […] t. Supreme Command agrees in principle to […]e [conditions]. […] […] […]anie on the spot by a special[…]ę. Details by courier.
 
-- **7019, Kraków, 12 June.** [General] Kontkowski telegraphs from […] 3 June no. […]. On […] [May] [someone] [left] […] with a transport of prisoners […]. A request is made to […] [him] to the plebiscite at […].
+- **7019, Kraków, 12 June.** [General] Kontkowski telegraphs from […]u […] […]ą 3 6 no. […] […]: […] [May] [departed] from […] with a transport of prisoners […] […] […] […] się […] […]. A request is made for […]owania [him] for the plebiscite to […].
 
 - **7170, Gdańsk, 13 July.** For Lieutenant […] […]. The representative in Gdańsk reports that […] [former] [German] officers are leaving to […] the Bolshevik army. Trace the names and report them.
 
@@ -756,7 +756,7 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6476, Riga, 23 July.** In reply to [your] no. […] […]. Telegram no. 27326 is repeated from the key change. Telegram […]8[…] was not sent, […] […]ka. Telegram. […] enemy attacks in [Polesia] [force] us to [leave] Mozyrz and […enkow…]. In the north the Bolsheviks [bring up] fresh forces and […] […] themselves for the […]ing […]a against Mołodeczno and Minsk. Fierce [fighting] continues on the line from the Berezina via Mozyrz – […]or[ć] – Rowno – […]ieetów […], […]pol, […] […] […].
 
-- **6649, Tallinn, 10 September.** There were difficulties sending the first million in tsarist [currency]. [168] thousand car[…] (tsar[…]) [were] sent [as] Witek’s September [budget]. The million will be sent by courier on 14 September.
+- **6649, Tallinn, 10 September.** Sending the 1st million in tsarist roubles encountered difficulties. [168] thousand car[…] [were] [sent] [as] Witek’s [September] [budget]. The million will be sent by courier on 14 September.
 
 - **6656, Riga, 17 September.** In reply to [your] no. […] […] of 24/[8] […]a in connection with Supreme Command: […]h Len[…] under […ni] […] of the Russian committee in Poland […] […]go by B. Sawinkow. […]e receives from [him], […]e is […]e of [his] detachment to the Russian detachments [being formed] in Poland. In [matters] [connected] with this […] to [Riga] de[…]ta L., [whom] I ask you to assist if necessary. […]e de[…] […] has.
 
@@ -764,7 +764,7 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6683, Washington, 22 September.** In reply to [your] telegram […] 19 […] that Captain Merian Cooper of the squadron t[…]ej “[…] […] […]” did not [return] on 13 July [from] [a flight] [over] the enemy. All efforts to obtain [further] details of his [fate] […] remain [unsuccessful]. As soon as [any] [definite] [information] is received, it will be communicated.
 
-- **7008, First Army command, 15 June.** Lieutenant [Kluge], […] a Latvian liaison officer, [left] for [First] Army Command on [12] 6.
+- **7008, First Army command, 15 June.** Lieutenant [Kluge], […] a Latvian [liaison] officer, […] to [1st] Army Command on [12] 6.
 
 - **7010, Washington, 16 June.** In reply to [your…] telegram no. […]0. Captain […] Corsi, […] […] Harmon D [Rorison] and [Chess] with the [7th] [air] squadron [named for] […] Kości[uszk]i. [All] [well]. Lieutenant Nobl[e], Edwin, is wounded.
 
@@ -852,11 +852,11 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **7029, Vienna, 27 June.** [As] of 8 July you are to report at […] 13 […] infantry, command of [which] you […] […] […]. [Hand] [over] the duties to […] […]k[…] […][emu], who will return by 3 July. No matching draft found. Read with the recovered key.
 
-- **6474, Budapest and Bucharest, 21 July.** Both copies. Supreme Command orders, in view of the current polit[ical] and military situation, a halt to the further sending of [Ukrainian] re[…]etów, in detail the last transport of Ukrainians on the […]th to […]. No matching draft found. Read with the recovered key.
+- **6474, Budapest and Bucharest, 21 July.** Supreme Command orders, in view of the current [political] and military [situation], a halt to the further sending of [Ukrainian] re[…]etów, in detail the last transport of Ukrainians on the […]th to […]. // Supreme Command orders, in view of the current [political] and military [situation], a halt to the further sending of [Ukrainian] re[…]etów, in detail the last transport of Ukrainians on the […]th to […]. No matching draft found. Read with the recovered key.
 
 - **6660, Bucharest, Budapest and London, 15 September.** London. Supreme Command has information [that] at the […] of Lloyd George negotiations are being conducted with […] […]a of [Petlura] on […]nie […] […] […]ości of Ukraine and [granting] the [Ukrainian] government[…] help in the struggle against the [Bolsheviks]. The above matter must be investigated immediately and reported […]. // Bucharest and Budapest. Supreme Command received information […] […] […] […]zki, [General] […] […] and […] are [newly] forming on […][ech] an Ukrain[ian] army of [Ukrainian] prisoners […] Russian [prisoners] in Germany. Sko their […] on te[…]ę […]e from the [German] and Hungarian government[s]. With the [Romanian] […] […]ski […] […]e about the [movement] (prze[…]enie) of this army through Romania to […] […]. No matching draft found. Read with the recovered key.
 
-- **6681, Tallinn and Sevastopol, 21 September.** Reval. For Wittek. According to the [available] [data], in the [area] of Minsk the 2nd Bolshevik Army is to be [s][…][ana] with a strength of about […] thousand men, on the line […] Pskov – […] […]i – […] […] Army with a strength of about […] thousand men. From a […] source, the 30th Bolshevik Division, after r[e]organisation in […]u, sent to […] [Russia]. All Bolshevik divisions from Siberia […] […] division […]e to […] [Russia]. Verify the above reports. On 20 September a [female] [courier] from Reval leaves via [Riga], z powrot […] (return […]). // Sevastopol. According to […] from a […]iego source, the 30th Bolshevik Division after reorganisation in […] was sent to the […] front. All divisions of […]ów from Siberia […] […]th division were withdrawn to […] [Russia]. Verify the above reports. No matching draft found. Read with the recovered key.
+- **6681, Tallinn and Sevastopol, 21 September.** For Wittek. According to the [available] [data], in the [area] of Minsk the 2nd Bolshevik Army is to be [s][…][ana] with a strength of about […] thousand men, on the line […] Pskov – […] […]i – […] […] Army with a strength of about […] thousand men. From a […]iego source, the 30th Bolshevik Division, after [reorganisation] in […]u, sent to […]ej [Russia]. All Bolshevik divisions from Siberia […] […] division […]e to […]iej [Russia]. Verify the above reports. On 20 September a [female courier] from Reval leaves via [Riga] on return […]. // According to […][nych] from a […]iego source, the 30th Bolshevik Division after reorganisation in […] was sent to the […] front. All divisions of […]ów from Siberia […] […]th division were withdrawn to […]iej [Russia]. Verify the above reports. No matching draft found. Read with the recovered key.
 
 - **6682, Riga and Gdańsk, 21 September.** Riga. Wiln[o] [is] now an [important] [press] […]. Please try to send […][ę] there about […] […] for […]e and […] […] [contact] with him. Main […] […] […] Bolshevik and Lithuanian–Bolshevik relations […] […]. […] send with a Latv[ian] [passport]. Report on the possible[…] […]ie […] […]u. […]. [Riga] Gdańsk. // Gdańsk. Wiln[o] [is] now an [important] [press] […]. Please try to send […][ę] there about […] […] for […]e and […] […] [contact] with him. Main […] […] […] Bolshevik and Lithuanian–Bolshevik relations […] […]. […] send with a Gdańsk[…] […] [German] [passport]. Report on the possible[…] […]ie […] […]u. […]. [Riga] Gdańsk. No matching draft found. Read with the recovered key.
 
@@ -866,17 +866,17 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6289, Riga, 24 November.** According to the press Wrangel is withdraw[ing] up to […] thousand soldiers. From Polish [sources], W.’s […] will be quarter[ed] in […] and Greece, the main […] on [Lem][…][ie], […] may be used […] by […]s for […] in the Caucasus. The […] army [reports] that the […] granted […] in [Riga] […] […] […]ji of sugar, [insofar] [as] […] […], do not […] […] [any] advantage for us, […] these [sugar refineries] are […] […] […]u […] and wy[…]any […] which we […] […]. The more import[ant] […] [sugar] [refineries] of Podolia […]e […] we […]. The command of the […] army […]o […]c […] in order to u[…]ienia particularly Podolia […] negotiations must be conducted in this […]u. // Concerning the Bolsheviks’ […]i […] [we] do not […] to 15 kilometres west of the state borders, notice is given of […] of Polish troops on [this] line after reach[ing] the border. I also request […] from the Soviets […] of the deadline by which peace will be concluded. If it is impossible to obtain […] […]owskij for the […]ośc of the Polish state, […] it is necessary […] to try to have this […] assigned […] […]ce […] […] for 30 years for […]atacii. During that [time] we […] [there] […]ą […] […][ę] and […]ę po[…]or[…] and ptycz. The march to the state border is proceeding in accordance with the telegram of […] November without [any] local fric[tion]. No matching draft found. Read with the recovered key.
 
-- **6290, Riga, 20 November.** The withdrawal of the 2nd, [4th] and […] armies was ordered on 19 November, with the 2nd, 4th and […] army to begin at […]cie on 20 […][a]. The […]th army finishes […]ing by 1 December. On 20 [10] 1 the [evacuation] of […] […] [near] [the] [front] […] of the army [began]. In the [following] [days] the army withdraws [according] [to] [plan] by […]mi as far as the state border. Command [10] 2 […] […] 2nd [Soviet] ar[my] [notified], [specifying] respect for the 15-kilometre [neutral] zone for […] [time]. // […] of the withdrawal could not be […]y by […]em mutual [agreement] […] the Soviet delegates’ failure to […] for the […] of the pod[…]i in […][m]. The orders and the plan for […] […]ia of the […] armies were given in [telegrams] no. […] […] […] of […] November, no. […]0[…] of 18 […] and no. […] […]24 of 19 [10] 1. Colonel […] […] […] […] for the information of the Soviet […]i in Minsk. Repeat telegram no. […] […] […]/2 […]. No matching draft found. Read with the recovered key.
+- **6290, Riga, 20 November.** The withdrawal of the 2nd, [4th] and […] armies was [ordered] on 19 November, with the 2nd, 4th and […] army [beginning] at […]cie on 20 […][a]. The […]th army finishes […]ie się by 1 December; on 20 [10] 1 [was begun] [evacuation]· […] […] [near-front] […]. Of the army. In the [following] [days] the army [withdraws] [according to plan] by […]mi as far as the state border. Command [10] 2 […] […] 2nd [Soviet] ar[…] za[…]one, [specifying] respe[…]ing for […] [time] the 15-kilometre [neutral] zone. // […] of the withdrawal could not be […]y by […]em [agreement] [się] […] failure of the Soviet[…] delegates to […]enia się for […]enie pod[…]i in […][m]. The orders and the plan for […] […]ia się of the […]ych armies were given in [telegrams] no. […] […] […] of […] [November], no. […]0[…] of 18 […] and no. […] […]24 of 19 [10] 1. Colonel […] […] […] […] for the information of the Soviet[…]j […]i in Minsk. Telegram no. […] […] […]/2 repeat[…] […]. No matching draft found. Read with the recovered key.
 
 - **6295, Riga, 15 November.** In reply to telegram no. 4 of 14 […]a […] […]ie that […] not […] […]n [considerations] and not […][ięcie] of the [Ukrainian] [flank] […] that Soviet Russia [called] [up] […] after the armistice was concluded as many as [7] […] […]a of its armies to the […] front […] not […] […] […] […] […] our […]ej […]liwośc. // Pol[and] […]a proofs of [peaceful] intentions because […] […] […] of the armistice she began demobilisation, zwa[…]ing star[…] […]i. She is ready […] […] her troops from the armistice line […] […]ie […] […] whether we can […] […] peace and […] […]ję that […]y peace […] […]y […] […]. The Soviets set […] a deadline for concluding the armistice, so [we] […] […] a deadline for concluding peace […] […]i. No matching draft found. Read with the recovered key.
 
-- **6324, Bucharest, 1 November.** In view of the […] situation […] […] […], Supreme Command appeals to […][…] with a […] […] for the [most] [urgent] cooperation in the matter [connected] with the […]ą […]i from Romania to Poland [under] the agreement concluded between the [two] governments. In particular […]e it is ordered: 1) […]l [new] not, so that […]owe transports for Poland od[…]y and bie […]ną […]ie […] 2) Polish[…] […] […] […]ych […][iło] for the above purposes 25 […] with […]ą […]ną and to […]j lo[…] […]y wy, 30 [freight] [wagons] each. It is necessary to [do][…][ować], […] our railway material was not […] […]ty for […] purposes. The Romanian government itself […] […] an effort, […] […] in the […][ch] […][ed] by the agreement was concentrated. Lotos // [Polish] railway […]u must not be used for […] purpose. Our trains […] […] from […]ów […][yjnych] to Poland. [4]) […]e through the Polish[…] MS […] […]y are in […] [condition]. Care must be taken that these […]y are not exchanged. Supreme Command is […]e that […] in Bucharest[…] […]y […] [efforts] […] an action so important for wy[…]ie […] soldier […]a […] and […] [result]. No matching draft found. Read with the recovered key.
+- **6324, Bucharest, 1 November.** In view of the […]ą [situation] […] […] […], Supreme Command appeals to […][…] with […]iem […] for the [most urgent] cooperation in the matter [connected] with the […]ą […]i from Romania to [Poland] [under] the [concluded] agreement between the [two] governments. In particular […]e it is ordered: 1) […]l [new] not, so that […]owe transports for [Poland] od[…]y and run […]ie […] 2) Polish[…] […] […] […]ych […][iło] for the above purposes 25 […] with […]ą […]ną and to […]j lo[…] […]y wy, 30 [freight] [wagons] each. It is necessary to [do][…][ować], […] our [railway] material was not […] […]ty for […] purposes. The Romanian government itself […] […] an effort, […] […] in the […][ch] […][onych] by the agreement was concentrated. Lotos // [Polish] railway […]u must not be used for […] purpose. Our trains […] […] from […]ów […][yjnych] to [Poland]. [4]) […]e through Polish[…] MS […] […]y are in […][m] condition. Care must be taken that these […]y are not exchanged. Supreme Command is […]e that […] in Bucharest[…] […]y […][ch] efforts […] an action so important for wy[…]ie […] soldier […]a […] and […] [result]. No matching draft found. Read with the recovered key.
 
 - **6418, Matuszewski in Riga, 14 December.** The [delegates] of the 58th Soviet division, Kan and [Krawczenko], were [found] [to] [have] […]fali […]ę […] soldiers ([…]je, newspapers [directed] […] the command and officers) and […] […] soldier[…] […][iłki] […][nię][…] […], […] army […] Minsk. A protest was [lodged] in Minsk. […] […] their […] recall. […] 51263 and 51[…] it is reported […] [sent] […] from the […] sugar refineries […]ru in […] […]. […] […] Płoskirów […] […]nia Wa[…]i […] […] […]etów […] […] […] from Polsk[…]gu K[…]bowi and [Szepeetówki] […] […] […] […] […] […] thousand, from [Nowo][…][łki] […] […]30[…]0. Total […] […]no 19[…] […] […]s of [su]gar. // There remained at the [sugar refineries] […]ich, […], […]niow[…] and Płoskirów 15[…], […] […] […] […], […] […] […] […] […] 40 thousand, [Bucniewo] 14 thousand, raz 30 40 […] […] […]s. It is [necessary] […] to make efforts so that the Bolsheviks […]li […] […] […] leave it […] [su]gar. [Unofficial] […]i […]o […] […] in this direction by the command of the […] [army]. It [follows] from the attachés’ […]s […] the Bolsheviks are conducting a vigorous […] campaign […] in favour of […]em […]sko-Russian. And the Bolsheviks buy[…] […]s in Haw[…] for [1] and […] million […]s […] relations […] […] of the Soviets with […] […] also […] […]e and [trade] […] […] amounts to 2 million […]s […]ie. No matching draft found. Read with the recovered key.
 
 - **6423, Matuszewski in Riga, 8 December.** By 2 December the following had been transported from [Petlura’s] army to the […] of the country. […] […] officers, […] […] soldiers, also: […] […] rifles, 40 […] machine guns, […] guns, 4 […] […] [7] 20 [bayonets]? ([bag?neetów]), [497] sabres, 19 [lorries] and 2 armoured [vehicles]. Further figures will be given. From the 2nd and […]th divisions of Bałachowicz there were transport[ed]: […] […] officers and […] […] […] soldiers, […] […]o from [them], […] […]ł 30 […]ów and […]0 […]. Femina // On [4] December Bałachowi[cz]’s 1st Division […]a the border, consisting of […]0 officers, [16][…] soldiers, 4 […] […] and […] guns. Disarm[ament] [completion]. The Sovie[t] delegation in Minsk […]yła […] [10] 2 protest […] […]mu […]ing and the [appointment] of Soviet[…] liaison delegates as well as not […] […] […] […]ów […] and […] “instructions for [liaison] [officers]”, […]ing on […] […] […], […] […]nie […] and […]u and on the […] […]ing of delegates by military personnel and […] […]ą. Supreme Command wy[…]o to the army […] […]iego […] […][egania] […]ów […] and [7] and the conduct of investigations in […] [cases]. The [result] […] […] […] will be [reported]. No matching draft found. Read with the recovered key.
 
-- **6442, Paris, 15 October.** In reply to no. 3[…]/a. It must be pointed out at the marshal’s headquarters [that] despite the armistice [coming] [into] [force], the Polish military authorities [are] [working] [on] the further organisation and [equipment] of Russian [armed] forces in Poland. The Polish government is trying to bring about a [Russian–Ukrainian] agreement, which on [Warsaw] [ground][…] [seems] to be on the [best] [possible] course. It [would] [be] desirable for the [French] to [support] the position taken here towards the Ukrainians, Savinkov, Gorlov and Machrov at Wrangel’s headquarters. [Meta][…] // The [intended] Russian [action] is to [consist] in breaking through jointly with the [Ukrainian] troops to Kyiv – Odesa. The greatest difficulty in the Ukrainian–R[ussian] [negotiations] was the presence of Markotun in [Sevastopol]. To ensure the success of the march of [Ukrainian]–Russian troops from the [area] of Równo – Płoskirów, and to [impede] the transport of Bolshevik troops to the W[…]skiej front, Supreme Command ordered a [raid] by [our] cavalry corps on [Korosteń] for the purpose of demolishing bridges [and] railway [installations]. Navitas // [Koro][ste]n was occupied on [10] [10] and is now being counterattacked by the 58th, 25th, 44th and [7th] Soviet divisions, [in which connection] the [25]th was brought up from the reserve in the [area] of Kyiv. Our cavalry is to [return] to Zwiahl on 14 [October]. For your information and use if necessary, it is reported that General Bałachowi[cz]’s detachments, numbering about [12] thousand men, remain in front of the [Polish] front [and] [will undertake] action against Mozyrz, thence towards Żłobin or Owrucz, depending on the situation. Paro // As to the condition of the Bolsheviks, it must be stated that only the continuation of the blockade and the systematic [destruction] of the means of [transport] which Supreme Command is carrying out and [intends] to [continue] can creat[e] circumstances [sufficiently] strong to undermine [the Bolsheviks] from within. [Lifting] the blockade will strengthen them [unquestionably] [very] quickly. Of particular [importance] (i, “and”) here is the [factor] of the [op]ening of transit through Finland, where considerable German [stocks], especially of [transport] matériel ([lorries]), are ready for import into Sovie[t] Ru[s]sia. The 1964 printed edition helped reconstruct the key.
+- **6442, Paris, 15 October.** In reply to no. 3[…]/a. It must be pointed out at the marshal’s headquarters [that] despite the armistice [coming] [into] [force], the [Polish] [military] [authorities] [are] [working] [on] the further organisation and [equipment] of Russian [armed] forces in [Poland]. The [Polish] government is trying [to] bring about a [Russian–Ukrainian] agreement, which on [Warsaw] [ground][…] [seems] to be on the [best] [possible] course. It [would] [be] desirable for the [French] to [support] the position taken here towards the Ukrainians, Savinkov, Gorlov and Machrov at Wrangel’s headquarters. [Meta][…] // The [intended] Russian [action] is to [consist] in breaking through jointly with the [Ukrainian] [troops] to Kyiv – Odesa. The greatest difficulty in the Ukrainian–[Russian] [negotiations] was the presence of Markotun in [Sevastopol]. To ensure the success of the march of [Ukrainian]–Russian troops from the [area] of Równo – Płoskirów, and to [impede] the transport of Bolshevik troops to the W[…]skiej front, Supreme Command ordered a [raid] by [our] cavalry corps on [Korosteń] for the purpose of demolishing bridges [and] railway [installations]. Navitas // [Korosteń] was occupied on [10] [10] and is now being counterattacked by the 58th, 25th, 44th and [7th] Soviet divisions, [in which connection] the [25th] was brought up from the reserve in the [area] of Kyiv. Our cavalry is to [return] to Zwiahl on 14 [October]. For [your] information and use if necessary, it is reported that General [Bałachowicz]’s detachments, numbering about [12] thousand men, remain in front of the [Polish] front [and] [will undertake] action against Mozyrz, thence towards Żłobin or Owrucz, depending on the [situation]. Paro // As to the condition of the Bolsheviks, it must be stated that only the continuation of the blockade and the systematic [destruction] of the means of [transport] which Supreme Command is carrying out and [intends] to [continue] can [create] circumstances [sufficiently] strong to undermine [the Bolsheviks] from within. [Lifting] the blockade will strengthen them [unquestionably] [very] quickly. Of particular [importance] and here is the [factor] of the [opening] of transit through [Finland], where considerable German [stocks], especially of [transport] matériel ([lorries]), are ready for import into [Soviet] [Russia]. The 1964 printed edition helped reconstruct the key.
 
 - **7162, Paris, 8 July.** According to […]ych […][nych] from the Polish [mission], […] and […] have in [wartime] […][kach] […]ą strength […][…]. These trains are to be of […][ch] […]ów. [1] […] heavy […]e with guns […] and […] […]la – / […]ie with guns […]e 3 […] […]ie […]e […] […]ła […] […]ów. […] to […]cji the mission could not give an explanation whether these trains […]ją […] […] ([…], […]nica) or […] […]an through […]y to […] p n. […]rta // For the purchase one [must] allocate[…] […] […] […]cji. […] action […][ch] is […]a on […][ch] and […] […][dowanych] […][ch] […] is […] […] […] so that their […] should be [as] […] as possible, […] strong and concentrat[ed], so that they should be […]liw[…] and have the possibility of […] turns […] […] […]ce […] […]). Guns and machine guns […]y […] […] […] […] in armoured […][ycach] […][owych] with the legation […] […] or […] […]0 [stoni]. […] possibility lok[…] […] and not only on […]ach […] and on the way […] […] […] […]aną. [Talus] // The above information […]sza się to the […]iego train and the […]iego […]u […]by […], […] or […] has […] armoured trains […]ing […] in part […] [indicated] […][m]. One must immediately buy [10] […] […]u […]iego and [10] […]iego if the [range] ([porte]) of the guns […] […] […] thousand […], strength […]unków to […] […]ów, [10] thousand each per […]. Costs […] […] part of [paragraph] […]th […] of the [railway] troops, section 2 […] […]ego […][jum] […] […]go. Acknowledge receipt [by telegraph]. No matching draft found. Read with the recovered key.
 
@@ -892,7 +892,7 @@ A summary names its draft or printed text where one exists. For every other tele
 
 - **6680, Vienna, 22 September.** Consent [is expressed] n[…] concerning supplement no. 3 […]/[…], [subject to] […]enia […]ości. […]e […] […] by the [next] courier. Also for [the budget] […]y.
 
-- **7060, Równe, 4 July.** Ukrainian Front Command [orders] the defence of Równo […] until the […] of the [1-go] and 18· divisions. The […]yjny order of [Ukrainian] Front Command. On the way.
+- **7060, Równe, 4 July.** Ukrainian Front Command [orders] the defence of Równo […] until the […] of the [1st] and 18· divisions. The […]yjny order of [Ukrainian] Front Command. On the way.
 
 - **6371, Helsinki and Tallinn, 17 December.** […] […]i […]u p pa from Szczecin is to be transported away[…] to […]u. […]ki […]tiłowskie […] […] […] […]om [1/4] […]i. French [source]. […] […].
 
@@ -1571,7 +1571,7 @@ The telegrams in the bullets below were added on 11-12 December; none has a draf
   6308 ends *sprawdzić i [donieść]* (the grade C value of 4604 given in the bracket, where the reviewed reading has a hole).
 
 - 6476, 6649, 6656, 6657, 6683, 7008, 7010, 7025, 6323 and 6360: reviewed by Claude Opus 5.5.
-  6476 reads *siły i [mi…] […] się* (the grade C value of 3643 given in the bracket); 7025 reads *[przyj]ez[…]ych* (the head *przyjazd*, stored uncut here, is cut to five letters by the sign 3818; the guessed *dn* of the open unit 5239 is dropped) and *Ros[ji]*; 6649 *wrześni[owy]* (3198 is stored as the date form *września*); 7008 *łotewski, […]* (the English keeps *[left]*); 6360 *mis[ji]*.
+  6476 reads *siły i [mi…] […] się* (the grade C value of 3643 given in the bracket); 7025 reads *[przyj]ez[…]ych* (the head *przyjazd*, stored uncut here, is cut to five letters by the sign 3818; the guessed *dn* of the open unit 5239 is dropped) and *Ros[ji]*; 6649 *wrześni[owy]* (3198 is stored as the date form *września*); 7008 *łotewski, […]* (the English leaves `[…]` open); 6360 *mis[ji]*.
 
 - 6264, 6307, 6357, 6368, 6411, 6426, 6447, 6500, 6555, 6557, 6652, 6658, 6668 and 6687: reviewed by Claude Opus 5.5.
 
@@ -1701,7 +1701,7 @@ No draft was found for any telegram whose entry does not name one: the drafts of
 - 7021 [liczebność], prowadz[…], [na, [krymskim], [liczeb…], [bolszewickie], [znajdujące], [posiadanych], [danych], konieczn[ość], […włocznej] - blocker: no-key-material; Units with no value: 2270, 6446, 7371, 7660, 9973; grade C here: 0538 (ość), 0684 (m), 1923 (znajd), 2215 (ch), 3779 (j), 3920 (liczebność), 5652 (ch). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […włocznej], [bolszewickie], [danych], [krymskim], [posiadanych], [znajdujące].
 - 7024 [tamt], […], [uzupełnieniu], [nr], [58], […]/2, […mański] - blocker: no-key-material; Units with no value: 0400, 0546, 6406, 8819; grade C here: 0634 (tam), 5143 (ński), 5772 (nr), 8349 (58). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […mański], [tamt].
 - 7037 […], [Galicjanom], [udzielać], […]eni, arm[ji], [Wrangla], […kach] - blocker: no-key-material; Units with no value: 1133, 2395, 4011, 6202, 6398, 7481, 8091, 8324, 8490; grade C here: 0518 (ukraiń), 0684 (m), 7827 (ch). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Galicjanom], [Wrangla], […kach].
-- 7057 [tutejsz]e, [donoszą], […]iu, [Francji], […], Rumunj[a], […]ła, [zbrojnie], Polsk[i], Rosj[ą], [Sowiecką], [Donoszą], … - blocker: no-key-material; Units with no value: 1615, 3690, 3925, 4901, 6079, 6493, 7172, 8902, 9336, 9528; grade C here: 0555 (m), 0619 (pro), 3779 (j), 3846 (an), 5545 (zbro), 9217 (tutejsz). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zbrojnie], [Sowiecką], [również], [rokowania], [samym].
+- 7057 [tutejsz]e, [donoszą], […]iu, [Francji], […], Rumunj[a], […]ła, [zbrojnie], Polsk[i], Rosj[ą], [Sowiecką], [Donoszą], … - blocker: no-key-material; Units with no value: 1615, 3690, 3925, 4901, 6079, 6493, 7172, 8902, 9336, 9528; grade C here: 0555 (m), 0619 (pro), 3779 (j), 3846 (an), 9217 (tutejsz). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zbrojnie], [Sowiecką], [również], [rokowania], [samym]. Unit 5545 (zbro) is grade B; [zbrojnie] stays bracketed because 3779 (j) is grade C.
 - 7161 [Generał], […cki], [powstaniach], Kuba[n], Te[…]u, […], [jakich], […]ach - blocker: no-key-material; Units with no value: 2895, 5760, 6051, 8700, 9803; grade C here: 2215 (ch), 4497 (generał), 7827 (ch), 9098 (n). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Generał], [powstaniach], [jakich].
 - 7172 [tamt], […], [łączność], Bukareszt[em] - blocker: no-key-material; Units with no value: 0249, 4441, 7182, 8142; grade C here: 0634 (tam), 9329 (łączność). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tamt], [łączność].
 - 6358 [Zawiadomić], […]a, [żadn…], wojsk[a], […], […]u, [plebiscytowego], [wile?ńskiiego], [zgody], Środkowe[j], st[…] - blocker: no-key-material; Units with no value: 0223, 3273, 3843, 7218; grade C here: 0383 (zawiadomi), 5143 (ński), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Zawiadomić], [żadn…], [plebiscytowego], [wile?ńskiiego], [zgody].
@@ -1712,7 +1712,7 @@ No draft was found for any telegram whose entry does not name one: the drafts of
 - 6496 […], […]ski[m], [dotychczas], Odpowiedzi[e]ć, [15], […]/2, [kiedy], […]n - blocker: no-key-material; Units with no value: 1980, 3253, 3339, 3355, 4968, 5857, 8819; grade C here: 3491 (15).
 - 6505 […], […]e, […]nie, [ukraińskich] - blocker: no-key-material; Units with no value: 1414, 3099, 6657, 8676, 9132; grade C here: 2003 (poselstwo), 2215 (ch), 8106 (jon). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [ukraińskich].
 - 6510 […], […]u, [polskiego], Mław[ę], cof[nę]liśmy, [opuszczając], [walki], [obronę], Warszaw[y], [musi], nastąpi[ć], [zm]iana, … - blocker: no-key-material; Units with no value: 0590, 2599, 3339, 5247, 5321, 7676; grade C here: 1088 (zm), 1837 (musi), 4236 (ki), 4550 (ę), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [polskiego], [opuszczając], [walki], [obronę].
-- 6579 [Źródł]a, posuw[anie], [się], [Perekop], re[j]d, [czerwonej], arm[ji], Melito[p]ol, […]li[ć], […], [na, poda[niem], … - blocker: no-key-material; Units with no value: 0027, 0352, 0649, 0853, 2095, 2108, 4839, 7371, 7868, 8060, 9421, 9803; grade C here: 0267 (ia), 0978 (się), 3693 (ować), 3779 (j), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [się], [Perekop], [czerwonej], [jego], [informować], [zmiania…].
+- 6579 [Źródł]a, posuw[anie], [się], [Perekop], re[j]d, [czerwonej], arm[ji], Melito[p]ol, […]li[ć], […], [na, poda[niem], … - blocker: no-key-material; Units with no value: 0027, 0352, 0649, 0853, 2095, 2108, 4839, 7371, 8060, 9421, 9803; grade C here: 0267 (ia), 0978 (się), 3693 (ować), 3779 (j), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [się], [Perekop], [czerwonej], [jego], [informować], [zmiania…]. Unit 7868 (czerwon) is grade B; [czerwonej] stays bracketed because 3779 (j) is grade C.
 - 6789 [Sprawa], […]u, [Sil…], […], me[…]ya[…], dale[j], […]na, dal[sze] - blocker: no-key-material; Units with no value: 4055, 4216, 9171; grade C here: 1424 (le), 4002 (ga), 7373 (wyjazd). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Sprawa], [Sil…].
 - 6488 licz[ące], […], [otrzymaniu], [wyra…nych], inform[acj]i, [usunięciu], [przeszkód] - blocker: no-key-material; Units with no value: 1445, 3016, 3517, 4428, 4616, 7390, 7403; grade C here: 3846 (an), 4550 (ę), 7827 (ch). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [otrzymaniu], [usunięciu], [wyra…nych].
 - 6553 zatrzym[ały], [Niepołokowcach], licz[ący], [byłych], arm[ji], […i], [polskiej], […]ych, [Interwenjować], [jak], [szyb]szego, […]szczenia - blocker: no-key-material; Units with no value: 1104, 1166, 1233, 2250, 2546, 2748, 6497, 7477, 8055; grade C here: 1750 (jak), 5652 (ch), 7827 (ch). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […i], [byłych], [jak], [Niepołokowcach].
@@ -1804,11 +1804,11 @@ No draft was found for any telegram whose entry does not name one: the drafts of
 - 6795 […]u, [Czechami], [Jugosławją], [rokowania], stara[ć], […] - blocker: no-key-material; Units with no value: 0910, 5497, 7651, 9761; grade C here: 3846 (an), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Jugosławją], [rokowania].
 - 6807 […], [Jugosławji], [wyniku], bada[ń], [konk]retne - blocker: no-key-material; Units with no value: 2418, 3769, 8861, 9482, 9597; grade C here: 1038 (jugosławji), 6201 (wynik). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [wyniku].
 - 6830 [Przyby…], [Warszawy], [za…m], [delegat]em, [wojskowym], odby[ć], […]go, [marca], [konferencję], Warszaw[ie] - blocker: no-key-material; Units with no value: 0224, 0229, 6124, 9132; grade C here: 0555 (m), 0684 (m), 4550 (ę), 8773 (warszaw). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [za…m], [wojskowym], [konferencję].
-- 6742 wojsk[a], […]y, [terytorja], […]u, […]go, [Polsce], […]-go, […], osiąg[…]liśmy, […]ts, […see], [północ], … - blocker: no-key-material; Units with no value: 0814, 1171, 2176, 3034, 3877, 4282, 4965, 5302, 5339, 5926, 6011, 6591, 6622, 6658, 7450, 8586, 9081, 9306, 9321, 9454, 9561; grade C here: 0555 (m), 0684 (m), 0766 (se), 1114 (cie), 3842 (zabor), 4097 (traktat), 4468 (ły), 6014 (ują), 6852 (bydgoszcz), 7479 (czas), 9435 (ko), 9556 (wkrocz), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [terytorja], [Polsce], […see], [północ], [Gniewkowie], [czasie], [polskim], [niemieckim], [polskiego], [zachowują], przyznan[ą].
+- 6742 wojsk[a], […]y, [terytorja], […]u, […]go, [Polsce], […]-go, […], osiąg[…]liśmy, […]ts, […see], [północ], … - blocker: no-key-material; Units with no value: 0814, 1171, 2176, 3034, 3877, 4282, 4965, 5302, 5339, 5926, 6011, 6591, 6622, 6658, 7450, 8586, 9081, 9306, 9321, 9454, 9561; grade C here: 0555 (m), 0684 (m), 0766 (se), 1114 (cie), 3842 (zabor), 4097 (traktat), 4468 (ły), 6014 (ują), 6852 (bydgoszcz), 7479 (czas), 9435 (ko), 9556 (wkrocz), 9869 (go). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [terytorja], [Polsce], […see], [północ], [Gniewkowie], [czasie], [polskim], [niemieckim], [polskiego], [zachowują], przyznan[ą]. Unit 5545 (zbro, grade B) is used in the reading: zbro-j-n before star-cie is zbrojn[e], with the final letter supplied.
 - 6480 utrzyman[e], wykorzy[stując], […], [powodzenie], atak[u]je, [Grodnem?], [zdobyliśmy], […]o[…ne], […]a - blocker: no-key-material; Units with no value: 0513, 4350, 5399, 6421, 6591, 6746, 8461, 9603; grade C here: 0820 (my), 4769 (ne), 5317 (grod), 7910 (enie), 8514 (stu), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [powodzenie], [Grodnem?], [zdobyliśmy], […]o[…ne], [został].
 - 6309 [tam], 26[…], listopad[a], [brak], [słów?], [iż?], […], [do], [końc?]a - blocker: no-key-material; Units with no value: 1893, 8327; grade C here: 0634 (tam), 2003 (poselstwo), 4177 (brak), 8370 (iż). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam], [do].
 - 6750 Depesz[a], […]u, [25-go], [donosi], […], […]a, [zawiadomiła], […]je, rumuńsk[…], [że], między[sojusznic]za, rumun[…], … - blocker: no-key-material; Units with no value: 0355, 0942, 1290, 1681, 2041, 3151, 3957, 4208, 4696, 5193, 5771, 6991, 7493, 7845, 8358, 9171, 9707, 9721; grade C here: 0383 (zawiadomi), 7872 (besarab), 8370 (iż), 8771 (sa). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zawiadomiła], [iż], […ygnięcia], [25-go].
-- 6846 [Komisja], […], między[sojusznic]za, polsk[ie], wojsk[a], [Syberji], aljan[tam]i, […]on[…], […]ony, gen[…]wski, […]ie, […]cia, … - blocker: no-key-material; Units with no value: 0208, 0557, 0891, 2334, 2338, 4477, 5087, 5193, 7079, 7417, 8393, 9273. Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [się].
+- 6846 [Komisja], […], między[sojusznic]za, polsk[ie], wojsk[a], [Syberji], aljan[tam]i, […]on[…], [czerwony], gen[e]wski, […]ie, […]cia, … - blocker: no-key-material; Units with no value: 0208, 0557, 0891, 2334, 2338, 4477, 5087, 5193, 7079, 7417, 8393, 9273. Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [się]. Unit 7868 (czerwon, grade B) is used in the reading: czerwon-ony gives [czerwony], bracketed because the units give one syllable too many.
 - 6449 […], […]mi, […]ji, [porozumieewać], [dowództwami], [należy], porozumieni[…]wać, [szyfr]em - blocker: no-key-material; Units with no value: 4270, 4646, 4956, 5755, 5944, 5993, 7814, 8819; grade C here: 3102 (6), 5750 (ami), 7178 (szyfr), 9758 (ewakuacj). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [porozumieewać], [dowództwami], [należy].
 - 6659 […], [7], [września], [komunikuje], […]ł, […]enia, [ukraińskiemu], […]e, [przej]ść, Ode[ssę], [tam], [bolszewikom], … - blocker: no-key-material; Units with no value: 1626, 1688, 1701, 2176, 2722, 3139, 4303, 4850, 4997, 5316, 6202, 7141, 8108, 8417, 9157, 9663; grade C here: 0634 (tam), 0684 (m), 0971 (ukraińsk), 2829 (ę), 3021 (7), 6783 (om). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [7], [komunikuje], [ukraińskiemu], [tam], [bolszewikom], [na], [dalszym], [z], [wojsk].
 - 6800 Wy[świe]tli[ć], [podawaną], [przeprowadzonych], [większy]mi, sił[a]mi, […], 2[)], [Schili]nga, [granicę], [którym], [jak], […ono], … - blocker: no-key-material; Units with no value: 0431, 0438, 1595, 2002, 2566, 5742, 6545, 6574, 6954, 7033, 7089, 7907; grade C here: 0555 (m), 1750 (jak), 2215 (ch), 3283 (zdro), 3846 (an), 4550 (ę), 4747 (świe). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [podawaną], [przeprowadzonych], [granicę], [którym], [jak], [w].
@@ -1873,7 +1873,7 @@ No draft was found for any telegram whose entry does not name one: the drafts of
 - 6680 [Wyraża], n[…], […]/[…], [zastrzeżeniem], […]enia, […]ości, […]e, […], [najbliższym], [budżet], […]y - blocker: no-key-material; Units with no value: 1738, 1938, 2867, 3133, 4780, 5532, 6226, 9188, 9434, 9627; grade C here: 0684 (m), 2265 (szy), 5353 (budżet), 7910 (enie), 9243 (ra), 9667 (m). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Wyraża], [zastrzeżeniem], [najbliższym].
 - 7060 Ukraiński[ego], rozka[zu]je, broni[ć], […], […]ia, [1-go], […]yjny, [ukraińsk] - blocker: no-key-material; Units with no value: 2804; grade C here: 0971 (ukraińsk), 3149 (1). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [1-go].
 - 6371 […], […]i, […]u, odtransport[…], […]ki, […]tiłowskie, […]om, [1/4], [Źródło] - blocker: no-key-material; Units with no value: 0510, 2889, 3163, 4098, 4965, 5073, 6109, 7236, 8071, 8284, 8729, 9367, 9501; grade C here: 4355 (źródło), 6918 (4). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [1/4], [Źródło].
-- 6744 […]a, Moskw[y], ł[…][…]a, […]ego, […], [delegacja], […]ić, […]o, [ostatnich], […]ów - blocker: no-key-material; Units with no value: 1037, 1098, 3074, 3296, 3515, 5113, 7852, 8433, 8626; grade C here: 2215 (ch), 2317 (delegac), 4177 (brak). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [delegacja], [ostatnich].
+- 6744 […]a, Moskw[y], ł[…][…]a, […], [delegacja], […]ić, […]o, [ostatnich], […]ów - blocker: no-key-material; Units with no value: 1037, 1098, 3074, 3296, 3515, 5113, 7852, 8433, 8626; grade C here: 2215 (ch), 2317 (delegac), 4177 (brak). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [delegacja], [ostatnich].
 - 7025 [Należy], […łać], [jak], […]iu, [wewnętrznym], Ros[ji], […]i, [pokryte], […], […]ysta[ć], [przyj]ez[…]ych, Moskw[y] - blocker: no-key-material; Units with no value: 2102, 2696, 3022, 4685, 5239, 6001, 6129, 9011; grade C here: 1750 (jak), 9667 (m).
 
 ## Escalation
@@ -2030,3 +2030,32 @@ characterised the digit layer of the 1920 telegrams, prepared the original four 
 worker reviewed the tables, the controls and the readings. Astra also checked the eleven additional sheets against the scans and prepared their texts and counts; Claude Opus 5.5 rechecked 6678, 7034 and 7039 before they were added. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. Claude Opus 5.5 also reviewed 6405, 6388 and 6367 (first read by GPT-6.3 Astra) and prepared their files. Claude Opus 5.5 also prepared 6396 and 6311 (read by Claude Fable 5.2, reviewed by GPT-6.3 Astra and Gemini 4 Carbon) and 7035 (read by GPT-6.3 Astra, reviewed by Claude Opus 5.5 and Gemini 4 Carbon), and 6435, 6481 and 6410 (read by Claude Fable 5.2, reviewed by GPT-6.3 Astra and Gemini 4 Carbon). Google's Gemini 4 Neon and OpenAI's GPT 6.2 Sol made the
 two independent transcriptions the work started from. Texts added on 11-12 December came from the lab's folders. Each was vetted by a cross-provider review (a model from another provider than the reader) against the scan, the lab's table of record and the bracket rule, and Claude Opus 5.5 packaged them. The texts 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024 and 7033: first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane), read by Claude Fable 5.2 (Baltic lane) and read by Claude Fable 5.2 (main lane); reviewed by OpenAI GPT-6.2 Sol (Codex). The texts 7037, 7057, 7160, 7161, 7172, 6736, 6742, 6744, 6747, 6795, 6807, 6808, 6830 and 6831: first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane) and read by Claude Fable 5.2 (Baltic lane); reviewed by OpenAI GPT-6.2 Sol (Codex). The texts 6309, 6358, 6369, 6370, 6375, 6381, 6391, 6480, 6493, 6496, 6505, 6510, 6579 and 6789: first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane), read by Claude Fable 5.2 (Baltic lane) and read by Claude Fable 5.2 (main lane); reviewed by OpenAI GPT-6.2 Sol (Codex). The texts 6802, 6809, 6849, 7032, 6733, 6739, 6745, 6750, 6752, 6754, 6835, 6846 and 6851: first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane), read by Claude Fable 5.2 (Baltic lane) and read by GPT-6.3 Astra (Codex lane); reviewed by Claude Opus 5.5 or OpenAI GPT-6.2 Sol (Codex). The texts 6402, 6449, 6511, 6551, 6560, 6573, 6659, 6725, 6749, 6796, 6798, 6799, 6800, 6844 and 7005: first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane), read by Claude Fable 5.2 (Baltic lane), read by Claude Fable 5.2 (main lane) and read by GPT-6.3 Astra (Codex lane); reviewed by Claude Opus 5.5 or OpenAI GPT-6.2 Sol (Codex). The texts 7013, 7022, 7058 and 7166: first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane) and read by Claude Fable 5.2 (Baltic lane); reviewed by OpenAI GPT-6.2 Sol (Codex). The texts 6376 and 6753: first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane) and read by Claude Fable 5.2 (main lane); reviewed by OpenAI GPT-6.2 Sol (Codex). The texts 6303, 6312, 6397, 6432, 6578, 7019 and 7170: read by GPT-6.3 Astra (Codex lane, test A); reviewed by Claude Opus 5.5. The texts 6270, 6314, 6363, 6393, 6403, 6420, 6467, 6504, 6566, 6587, 6686, 6691, 7014 and 7016: read by GPT-6.3 Astra (Codex lane, test A); reviewed by Claude Opus 5.5. The texts 6491, 6267, 6306, 6308, 6317, 6359, 6361, 6390, 6399, 6401, 6412, 6429, 6437, 6443 and 6465: read by GPT-6.3 Astra (Codex lane, test A); reviewed by Claude Opus 5.5. The texts 6476, 6649, 6656, 6657, 6683, 7008, 7010, 7025, 6323 and 6360: read by GPT-6.3 Astra (Codex lane, test A); reviewed by Claude Opus 5.5. The texts 6264, 6307, 6357, 6368, 6411, 6426, 6447, 6500, 6555, 6557, 6652, 6658, 6668 and 6687: read by GPT-6.3 Astra (Codex lane, fifth pass); reviewed by Claude Opus 5.5. The texts 7163: read by GPT-6.3 Astra (Codex lane, test A); reviewed by Claude Opus 5.5. GPT-6.3 Astra prepared the part transcriptions and replay, using readings reviewed by Claude Opus 5.5 where indicated. The texts 6400, 6406, 6548, 6651, 6661, 6680, 7060 and 6371: read by GPT-6.3 Astra (Codex lane, sixth pass); reviewed by Claude Opus 5.5. No person outside this workflow has checked the readings; the
 maintainers' review is pending. Responsibility for the readings rests with Craig Vander Galien.
+
+## Clear-copy recount and maintainer-review corrections (30 December 2026)
+
+Under the clear-copy rule (PR #4889 / #4993), [clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv) and [recount.py](recount.py) recount all 36 key-alone holes across the seven telegrams that have Polish General Staff outgoing drafts (*koncepty*) on disk (`texts/{6731,6730,6806,6841,6655,7020,6732}_draft.txt`). The other 205 telegrams (4,293 of 8,402 sure, 4,109 holes) have no contemporary clear draft and keep their key-alone counts.
+
+Following the maintainers' review of PR #5363 (30 December 2026):
+
+- **Sub-60% threshold:** all 166 telegrams under 60% read share (including `6559` at 26/45 = 57.8% and `6732` at 3/7 = 42.9%) are marked `decoded, not read` in `profile.json` and the table above, and excluded from the folder's reading total. `reading_review` entries are left untouched for the maintainers.
+- **Translations:** all 21 translations named in the review (bracketed guesses/editing notes in `6588`, `7008`, `6809`, `6744`, `6802`, `6290`, `6742`; untranslated Polish words in `6324`, `6796`, `6846`, `6844`, `6739`, `6750`, `6312`, `6432`; shortened translations in `6733`, `6851`, `7019`, `6725` with a note naming its German passage, `6745`, `6578`) and 17 further `>= 60%` translations with shortened text, mismatched brackets, or inline editing notes (`6474`, `6649`, `7024`, `6311`, `7033`, `6808`, `6376`, `6381`, `6480`, `6505`, `6510`, `6449`, `6511`, `6799`, `6681`, `6442`, `6419`) have been corrected against the Polish readings.
+- **Grade B key values now used:** `7868` (`czerwon`) in `6846` (`[czerwony] krzyż gen[e]wski`, "the [Red] Cross [of Geneva]") and in `6744` (`czerwonego krzyża`, "of the Red Cross", two more words read), and `5545` (`zbro`) in `6742` (`zbrojn[e] starcie`, "[armed] clash"). No unit stands between `zbrojn` and `starcie`, so the open word that stood there is gone and the folder has 8,524 words, not 8,525. The key is unchanged. The review entries in `profile.json` still quote the older totals (8,525 words). Stale gap notes listing `7868` as unvalued in `6579` and `5545` as grade C in `7057` are corrected.
+
+| Telegram / Group | Cipher words | By the key alone | With outgoing draft | +Counted | Kept open | State / Notes |
+|---|---:|---:|---:|---:|---:|---|
+| `6731` | 9 | 8 (88.9%) | **9 (100.0%)** | +1 | 0 | `read` (floor); now 100% |
+| `6730` | 13 | 11 (84.6%) | **13 (100.0%)** | +2 | 0 | `read` |
+| `6806` | 35 | 22 (62.9%) | **35 (100.0%)** | +13 | 0 | `read` (34/35 without pre-1936 *delegacyą*) |
+| `6841` | 9 | 8 (88.9%) | 8 (88.9%) | 0 | 1 | `read in part` (`6841:9` withheld: provisional digit key and omitted `3122`) |
+| `6655` | 30 | 21 (70.0%) | **30 (100.0%)** | +9 | 0 | `read` |
+| `7020` | 19 | 13 (68.4%) | **16 (84.2%)** | +3 | 3 | `read in part` (`7020:7`, `7020:8`, `7020:19` kept open) |
+| Other 38 at >= 60% | 1,506 | 1,026 (68.1%) | 1,026 (68.1%) | 0 | 480 | `read in part`; no draft on disk |
+| **Counted reading total (44)** | **1,621** | **1,109 (68.4%)** | **1,137 (70.1%)** | **+28** | **484** | **folder `fraction_read = 0.701`** |
+| `6559` (under 60%) | 45 | 26 (57.8%) | 26 (57.8%) | 0 | 19 | `decoded, not read` (excluded from reading total) |
+| `6732` (under 60%) | 7 | 3 (42.9%) | 3 (42.9%) | 0 | 4 | `decoded, not read` (draft `279/II` item 3 differs; excluded) |
+| `6264`, `6398` (over 60%, no sentences) | 44 | 28 (63.6%) | 28 (63.6%) | 0 | 16 | `decoded, not read` (excluded from reading total) |
+| Other 164 under 60% | 6,808 | 3,211 (47.2%) | 3,211 (47.2%) | 0 | 3,597 | `decoded, not read` (excluded from reading total) |
+| **Excluded (`decoded, not read`, 168)** | **6,903** | **3,270 (47.4%)** | **3,270 (47.4%)** | **0** | **3,633** | out of folder reading total |
+| **All 212 sheets combined** | **8,524** | **4,379 (51.4%)** | **4,407 (51.7%)** | **+28** | **4,117** | folder stays `read in part` |
+
+The draft scans were not re-opened for this recount; every counted word is verified in context against `texts/*_draft.txt` on disk by `python3 targets/kodst1920/recount.py --check`. Both `python3 targets/kodst1920/replay.py` and `python3 targets/kodst1920/recount.py --check` verify the key-alone counts, draft-recounted totals, the 44-text reading total (`1,137/1,621 = 0.701`), and `SHA256SUMS`.

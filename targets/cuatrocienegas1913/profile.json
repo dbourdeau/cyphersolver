@@ -144,7 +144,8 @@
    "what": "Repeated in the review by script: 56 of 60 cipher words straight from the key, 0 more from a clear text of the time, 4 holes.",
    "result": "worked"
   },
-  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 267 tokens, 61 types, es-modern order 4: reading -2.025 per letter; random keys -5.723 (z 11.8); key annealed onto shuffled ciphertext best -2.821 (mean -2.958, z 12.2); annealer on the real text -2.904. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 267 tokens, 61 types, es-modern order 4: reading -2.025 per letter; random keys -5.723 (z 11.8); key annealed onto shuffled ciphertext best -2.821 (mean -2.958, z 12.2); annealer on the real text -2.904. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-30", "kind": "literature search", "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md) reads both letters on The WWI Cipher Repository (m/3458, m/3459), filed by mistake under gonzalez1913. Cross-checked by archive reference: they are this target's two letters. His readings and credit lines moved here (ww1ciphers_lasry.md); credited as a later reading (verification), the hunt of 23 December 2026 having come first. Compared run by run with our transcription and key (lasry_verification.md): every cipher word agrees; three numbers copied differently, ours giving the letters he restores; 21 he reads j (exijir), our key g. Nothing counted; fraction_read unchanged.", "result": "worked", "technique": ["key matching"]}
  ],
  "outcome": {"validation": {"date": "2026-12-30", "model": "es-modern", "file": "validation.tsv", "tokens": 267, "types": 61, "tokens_per_type": 4.38, "score": -2.025, "nulls": {"random keys": {"n": 200, "mean": -5.723, "sd": 0.314, "max": -5.059, "z": 11.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.958, "sd": 0.077, "max": -2.821, "z": 12.2, "p": 0.1429}}, "power": -2.904, "verdict": "pass", "notes": "claimed per-occurrence score -2.025; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.904"}, 
   "class": "read",
@@ -184,7 +185,8 @@
     "date": "2026-12-23",
     "note": "The project's hunt of 23 December 2026 read both letters from the numbers alone (research note, not published on the site).",
     "source": "research/hunt_2026-12-23/mexico3/attach.json"
-   }
+   },
+   {"who": "lasry", "role": "verification", "date": "2026-12", "source": "https://www.ww1ciphers.com/m/3458", "note": "Later reading; his own site credits ours. Both letters read on The WWI Cipher Repository (LXVIII-1.2.56.1 https://www.ww1ciphers.com/m/3458, LXVIII-1.2.75.1 https://www.ww1ciphers.com/m/3459), December 2026, after the project's hunt of 23 December 2026. Every cipher word agrees with ours (lasry_verification.md); copied into ww1ciphers_lasry.md at his request."}
   ],
   "texts": [
    {

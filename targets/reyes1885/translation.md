@@ -1,42 +1,42 @@
 # English Translation: reyes1885 (CEHM-Carso Fondo DLI, catalogues 1446 & 10747)
 
-English translation of the four 1885 Reyes–Díaz telegrams (71/98 cipher words read = 72.4% under `key_1885.tsv`), with unread code groups marked `[code]`.
+English translation of the four 1885 Reyes–Díaz telegrams (84/95 cipher words read = 88.4%). `[number]` = a hole; `[number ?word]` = a word that fits by the order of the alphabet only, not counted.
 
-## 1. DLI.2.283.1 (10 Nov 1885 — 12/19 cipher words read; read in part)
+## 1. DLI.2.283.1 (10 Nov 1885: 16/19 cipher words read; read in part)
 
 > Monterrey, November 10, 1885. Mr. President of the Republic, Mexico.
 >
-> I refer to the correspondence that `[lle-va-N-da-vi-la-pa-ra]` to you.
+> I refer to the letters that **N. Dávila is carrying to** you.
 >
-> Yesterday **Treviño** and this **Governor** held a long `[1446]`, and agreed to **keep** their few **elements** at all **costs** *(trane = trance)*. They are going to that capital and their **policy** will be to **propose** **Villarreal** so that with the status of `[3689]` he may continue as `[11448]`; but they will count on all the `[454]`, and moreover **behind** the `[6369]` enjoyed by **Villarreal**, they will stand in `[4945]` avoiding the **blows** of the **opposition**.
+> Yesterday **General Treviño** and this **Governor** had a long **conference**, and agreed to **keep** their few **resources** at all **costs**. They are going to the capital, and their **policy** will be to **propose** **Villarreal**, so that he goes on as `[11448]` on an **interim** footing; but they will count on the whole **administration**, and besides, **behind** the `[6369 ?goodwill]` that **Villarreal** enjoys, they will be in `[4945 ?entrenched]`, avoiding the **blows** of the **opposition**.
 
-## 2. DLI.2.292.1 (12 Nov 1885 — 21/33 cipher words read; read in part)
+## 2. DLI.2.292.1 (12 Nov 1885: 28/33 cipher words read; read in part)
 
 > Monterrey, November 12, 1885. Mr. President of the Republic, Mexico.
 >
-> The State Government addresses a protest to me because there were patrols on election day. I respectfully rejected the charge.
+> The Government of the State sends me a protest because there were patrols on election day. I respectfully rejected the charge.
 >
-> As I announced to you, `[11400]` of the **State**, by **decree** of **today**, orders to **suspend** `[2558]` **general** of **election** in the `[4548]` where the **opposition** won **victory**.
+> As I told you, `[11400]` of the **State**, by a **decree** of **today**, orders the **general** **counts** of the **election** **suspended** in the **municipalities** where the **opposition** won.
 >
-> The `[571]` are full of `[2657]` and there is `[5335]` of a `[3148]` `[2527]`.
+> **Tempers** are full of `[2657 ?excitement]` and there is `[5335 ?a likelihood]` of a **great** **scandal**.
 >
-> If you deem **it** **convenient**, it is the **moment** to **act**, according to **the** **indications** I made **in** the `[5280]`. Should [I] **let** [them] **act**?
+> If you think **it** **fitting**, this is the **moment** to **act**, as **I suggested** **at** the **presidency**. **Shall I let** them **act**?
 >
-> It is not absolutely necessary that `[11725]` **personally** **act**.
+> It is not absolutely necessary that `[11725]` **act** **in person**.
 >
-> `[7261]` `[12036]` **men** can **assemble**. The General.
+> **A thousand** **men** can be **gathered** `[7261 ?by force]`. The General.
 
-## 3. DLI.2.299.1 (13 Nov 1885 — 25/33 cipher words read; read in part)
+## 3. DLI.2.299.1 (13 Nov 1885: 27/30 cipher words read; read in part)
 
 > November 13, 1885. Mr. President:
 >
-> In my letter dated the 9th I told you that `[11754]` had given **instructions** to a **general** = **Cisneros**, and that from his **conduct** one would deduce the **instructions** given by the **other**. Well then, I have **news** that `[ci-s-164-ro-s]` *[= Cisneros]* **an** `[1144]` preparing a `[4061]` and already **sent** `[1232]` to him. If he brings **armed people**, I shall proceed **immediately** **against** **him**.
+> In my letter of the 9th I told you that **General Naranjo** had given **instructions** to a **general**, **Cisneros**, and that from the latter's **conduct** one could judge the **instructions** given by the **other**. Well then, I have **news** that `[ci-s-164-ro-s ?Cisneros]` **is** preparing a `[4061 ?rising]`, and I am already **sending** someone **close** to him. If he brings **armed** **men**, I will proceed **against** **him** **at once**.
 >
-> In `[9503]` the **opposition** intend to `[1900]` the **authority**. If allowed, this **opposition** will **finish** this **government**.
+> In **Linares** the **opposition** mean to `[1900 ?disown]` the **authority**. If it is allowed to **fall**, this **Government** will be finished.
 >
-> I **judge** it **bad** `[2311]` to proceed **fully** against the **people** **ne** of **Lampazos**.
+> I **judge** it would have a **bad** **effect** to proceed **in full** against the **people** of **Lampazos**.
 >
-> I await your kind reply to yesterday's telegram.
+> I am waiting for you to be so good as to answer yesterday's telegram.
 
 ## 4. DLI.3.409.1 (27 Nov 1885, catalogue 10747 — 13/13 cipher words read; read)
 

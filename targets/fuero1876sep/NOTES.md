@@ -1,37 +1,83 @@
-# fuero1876sep: General Carlos Fuero, Saltillo and Monterrey, to the Minister of War, September–October 1876 (Catalogue #13031)
+# fuero1876sep: General Carlos Fuero, Saltillo and Monterrey, to the Minister of War, September–October 1876 (catalogue 13031)
 
-Status: **in progress** (decoded, not read: under 60%; 455/456 cipher tokens mapped across five telegrams; 43/83 = 51.8% cipher words read cleanly with 40 holes [29 marked words with telegraph/clerk slips + 11 unread garbled spans], `0.0%` unmarked diff in `docs/_replay.py`; 5,000-trial Spanish trigram permutation control: `Z = +16.85`, `0/5000`, `p < 0.00020`).
+Status: **in progress** (decoded, not read: 49 of 93 cipher words, 52.7 %, over five telegrams). No page: under 60 %.
 
-## Provenance & Image Conditions
-- **Archive:** Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, `exp. XI/481.4/11631`, PDF pp. 74, 77–78, 96; `exp. XI/481.4/11510`, PDF pp. 165, 175, via Memórica México.
-- **Image conditions:** Crisp 220 DPI renders and zoomed crops of all six pages; linked by URL and SHA-256 in `sources.tsv`, not copied into this repository.
+30 December 2026: Joshua Farrow (issue #5538) found the rule of the key. It corrects four letters of the table and gives most of the words that were garbled here before. The count by words is about the same (43 of 83 before), because many words still have a wrong letter on the only sheets we have.
 
-## Cipher System, Prior Work & Comparison with `targets/fuero1876`
-- **Earlier project note (23 Dec 2026):** The project (`bourdeau`) noted this key on 23 December 2026 (`catalogue.json` `#13031`, `vetting.key_held`, partial screening draft); `first_break` is `false`.
-- **System:** Semi-ordered 1-to-1 monoalphabetic letter substitution (`24` attested letters: `a=t, b=u, c=x, d=y, e=e, f=c, g=z, h=a, i=b, j=q, l=d, m=g, n=h, ñ=i, o=o, p=f, q=l, r=r, s=m, t=n, v=v, x=p, y=j, z=s`), with `e, o, r, v` fixed and consecutive runs (`a->h/b->i`, `g->m/h->n/i->ñ`, `l->q/m->s/n->t`, `t->a/u->b`), without word divisions.
-- **Distinct from `targets/fuero1876` (`#11500`):** General Fuero's earlier 1 January 1876 telegram (`targets/fuero1876`) used a purely numerical substitution (`1..98`); by September–October 1876 he had switched to this alphabetical letter substitution key.
+[Reading](reading.md) · [English](translation.md) · [key](key.tsv) · [word by word](words.tsv) · [count](count.py)
 
-## Clerk Slips, Telegraph Garbles & Open Spans
-- All five telegrams were re-checked strictly letter-by-letter against the scans without key bias, keeping all sheet letters verbatim in `transcription.txt` (p. 175 `n j j e b t` on L22, `l j j ñ e t e o y b c s` on L23, and `z x e o j n o z h` on L29).
-- The review compared all five again with the scans (29 December 2026) and corrected signs in eight lines: L2 `t c l`, L11 `h f r f f ñ f h r`, L12 `h f ñ o t` (*situación* is whole), L14 `l e b z`, L20 `z a e` (*este* is whole), L22 `j e l a o`, L28 `b a ñ g` (*uti[l]izarlo*), L29 `a b g a`. The long letter stands for *c* with and without a cross stroke; it is entered as `f` in L11 and L12. Doubtful: L4 `r c e` may be `r l e`; L19 `ñ l h` has a bar over the `l` and may be `t` (*China*).
-- `11510 p. 165` carries a contemporary pencil annotation *"Se está rectificando"* acknowledging severe telegraphic transmission errors on that sheet (notably L17).
-- Unsupported guesses from the earlier draft (`[Naranjo]` for L18 `vaha`, `[se declare el]` for L20 `sedtr`, and `[juicio]` for L26 `fuiqio`) have been removed and left open as `[...]` in the prose reading and translation.
-- Core operational clauses across all five telegrams decode cleanly (*"ha sucedido lo mismo para no contar con ellas"*, *"se hayan desnudas y agobiad[a]s ... situación del gobierno ... por las grandes simpa[tía]s ... tengo a sacr[if]icar ... salvar a la situación"*, *"apoderarse ... ca[p]i[tal] de[l e]st[ado] ... e[x]i[g]irle ... rescat[e]"*, *"Trevi[ñ]o y [...] ... Chi[n]a el otro ... [a]podere[n]"*, *"Gua[n]a[j]ua[to] ... [...] se ha [fo]rmado ... uti[l]izarlo ... sospe[ch]osa"*).
+## Provenance and images
+- Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11631, PDF pp. 74, 77-78 and 96; exp. XI/481.4/11510, PDF pp. 165 and 175, with the draft answer on p. 176. On Memórica México; linked in [sources.tsv](sources.tsv), not copied.
 
-## Statistical Control (`control.py`)
-- 5,000 random permutations of the 24 plaintext values in `key.tsv` evaluated on the 455 mapped tokens of `#13031`: real = `-9.3210`, null = `-9.8214 ± 0.0297` (max `-9.6307`), **`Z = +16.85`**, **`0/5000`** (`p < 0.00020`).
+| telegram | place, date | sheet | letters | cipher words | from the key |
+|---|---|---|---|---|---|
+| 1 | Saltillo, 1876-09-08 | 11631 p. 74 | 102 | 26 | 18 |
+| 2 | Saltillo, 1876-09-12 | 11631 p. 78 | 142 | 31 | 18 |
+| 3 | Monterrey, 1876-10-16 | 11631 p. 96 | 38 | 6 | 3 |
+| 4 | Monterrey, 1876-10-16 | 11510 p. 165 | 64 | 13 | 5 |
+| 5 | Monterrey, 1876-10-24 | 11510 p. 175 | 104 | 17 | 5 |
+| all | | | 450 | 93 | 49 |
+
+A word counts only when the key gives it with no wrong, missing or extra letter.
+
+## The key
+
+One letter for one letter, 25 letters (no *k*, no *w*). The letters of FUERO, with *u* written *v* (*e, f, o, r, v*), stand for themselves. The other 20 move five places on in the alphabet:
+
+| clear | a | b | c | d | e | f | g | h | i | j | l | m | n | ñ | o | p | q | r | s | t | u | v | x | y | z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cipher | h | i | j | l | e | f | m | n | ñ | p | q | s | t | u | o | x | y | r | z | a | b | v | c | d | g |
+
+The table of 28 December 2026 had *f = c, j = q, p = f, y = j* and no *u*. The cause was the copy: a letter like a long *f* without a cross stroke was entered as *f*. It is a *j*. On 11510 p. 175 the *j* has its dot, and a crossed *f* stands beside it. Four values (*c, g, u, y*) rest on the rule: they occur only in words with another slip.
+
+That *e, f, o, r, v* spell FUERO is the contributor's reading of the rule. The sheets do not say so.
+
+The number key of Fuero's telegram of 1 January 1876 (targets/fuero1876, catalogue 11500) is another one.
+
+## What changed in the reading
+
+- Telegram 3: *para apoderarse de la fami[li]a de usted* (to seize your family), not *capital del estado*.
+- Telegram 5: *[?] Yg[l]esias para Gua[n]ajua[to] de acuerdo con Antillon que juicio se ha f[o]rmado V. de él*; *Conducta de [B]uz[o] sospechosa tambien*.
+- *Buzo* is supported from outside the cipher: Escobedo's draft answer on the next sheet (p. 176) says *Buso se fué bien*. It also names Bustillos.
+- *v d e* (11510 p. 175) and *c o n* (p. 165) are clear words and were taken out of the cipher.
+
+## Slips
+
+Many letters are wrong on the sheets, *l* for *t* and *j* for *ñ* more than others. The contributor explains several by the signs of American Morse. We did not test that. 11510 p. 165 has the pencil note *Se está rectificando*.
+
+## Transcription doubts
+
+- 11510 p. 165, *China*, fourth letter - read: t; checked: image, decode; an *l* with a bar above it.
+- 11510 p. 165, *este*, last letter - read: e; checked: image, decode; could be *l*, as the contributor has it.
+- 11510 p. 175, first letter of *Buzo* - read: a; checked: image, decode; a letter with a mark above, *a* or *i* (*i* would give *b*).
+- 11510 p. 175, *Guanajuato*, fourth letter - read: f; checked: image, decode; could be *t*, which would be right.
+- 11510 p. 175, *diciendo* - read: l j j ñ e t e o; checked: image; the contributor has an *r* after the *e*, which is not on the sheet.
+- 11631 p. 78, second letter of the first run - read: f; checked: image; *f* or *p*.
+- 11631 p. 78, *del gobierno* - read: l i q; checked: image; the second letter could be *e*.
+- 11631 p. 74, *de* before *una* - read: l; checked: image, decode; written over in thick ink.
+
+## Statistical control
+- `control.py`, 5,000 random permutations of the key's plaintext letters, Spanish trigrams (lang/lexicons/es.json.gz): real -9.1036, mean of the others -12.4690 ± 0.4168, best -10.8662; none as high.
+
+## What was checked
+- docs/_replay.py reproduces the reading with every difference marked. It counts each unread letter as a word of its own, so its word count (115) is not ours.
+- 30 December 2026 (review, AI agent): the rule gives all 25 values of the contributor's table; all six sheets and p. 176 seen on the scans and compared with both copies; the counts made again by script. The contributor counts 48 of 93: *este* is whole in our copy.
+- The five telegrams were compared with the scans before, on 29 December 2026. That comparison entered the *j* as *f*.
+- No person has checked the images or the text.
 
 ## Remaining gaps
-- eleven garbled passages (`11631 p. 74` L1, L4; `11510 p. 165` L17, L18, L20; `11510 p. 175` L22-L24, L26, L27, L29) - blocker: workable; the sheet of p. 165 has the note *Se está rectificando*, so a corrected copy may exist.
-- 29 words with a wrong, missing or extra letter - blocker: illegible; the slips stand on the only copies.
+- eight passages with no reading (11631 p. 74: after *callendo*; p. 78: *sñrñe*, *jsh*; 11510 p. 165: *c*, *vhnh*, *zelar*; p. 175: *hñhze*, *hahppche*) and small words that are guessed - blocker: workable; the sheet of p. 165 has the note *Se está rectificando*, so a corrected copy may exist.
+- the other words with a wrong, missing or extra letter - blocker: illegible; the slips stand on the only copies.
 
 ## Escalation
 - [x] siblings: fuero1876 (1 January 1876) has another key, in figures.
-- [x] clear-pages: no decipherment on the sheets; the clear words around the cipher fit.
+- [x] clear-pages: no decipherment on the sheets; the draft answer to telegram 5 (11510 p. 176) gives two names.
 - [x] known-keys: compared with the key tables of the Mexican folders (review, 28 December 2026): none is the same.
 - [x] print: Narváez, Historia Mexicana 65/2 (2015), checked (PRIOR_ART.md); his book of 2019 (SRE) not checked.
-- [x] key-rebuild: n/a, every sign that recurs has a value.
-- [ ] retry: the garbled passages; search expediente 11510 for the corrected copy of p. 165.
-- [x] Checked `dbourdeau/cyphersolver` `catalogue.json`, `targets/fuero1876`, PRs, and issues (confirmed distinct from `targets/fuero1876` numerical key; noted the project's 23 Dec 2026 key, `first_break: false`).
-- [x] Re-checked all five telegrams letter-by-letter on the scans without key bias (correcting p. 78 L11–L12 and p. 175 L22, L23, L29) and removed unsupported conjectures (`[Naranjo]`, `[se declare el]`, `[juicio]`).
-- [x] Verified mechanical replay (`docs/_replay.py --check`, `0.0%` unmarked diff) and 5,000-trial Spanish trigram permutation control (`Z = +16.85`, `0/5000`).
+- [x] key-rebuild: the rule gives every letter.
+- [ ] retry: search expediente 11510 for the corrected copy of p. 165.
+
+## Credit
+- Feng-Yi (Hamilton) Wang, with Gemini (28 December 2026): first copy, the table without the rule, first reading.
+- Joshua Farrow (issue #5538, 30 December 2026; CC BY 4.0): second copy, the rule of the key, the new reading, the answer on p. 176.
+- The project had noted the key on 23 December 2026 (catalogue 13031, `vetting.key_held`), without publishing it.

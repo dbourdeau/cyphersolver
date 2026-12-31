@@ -98,3 +98,21 @@ Checks:
 - A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5249): the find, the copies and the readings.
+
+## A short telegram of April 1880 (issue #5530, Tarruck Wheeler)
+
+The latest telegram in this key so far. One run of 13 numbers in a clear text; no clear copy of the time was found in the file.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | not settled |
+|---|---|---|---|---|---|---|---|
+| [11965 p. 46](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=46) | Gerónimo Treviño | Monterrey, 1880-04-07 | none found | 13 | 3 | 2 | 1 |
+
+*Enterado de su mensaje de ayer relativo* **a Gral. [Escobedo]** *ya tomó conocimiento de su contenido el Gral. Naranjo.* The numbers give *agralescobcmo*: 83 (c) stands where the name needs e (81), and 49 (m) where it needs d (19, 39 or 89). So the name is not counted: 2 of 3 words, one hole, read by the floor for short texts. Which General Escobedo is meant was not looked up.
+
+An AI agent compared the 13 numbers with the scan in the review: no difference. No person has checked the image or the text.
+
+Files: [reading](reading_11965.md) · [English](translation_11965.md) · [word by word](words_11965.tsv) · [check](decode_11965.py)
+
+Gap: *Escobedo* - blocker: no-key-material; two wrong numbers and no clear copy.
+
+Credit: Tarruck Wheeler (issue #5530): the find, the copy and the reading.

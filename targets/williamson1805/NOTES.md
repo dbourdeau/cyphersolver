@@ -2,7 +2,7 @@
 
 Status: in progress (attempted 2 Dec 2026, unread; the dictionary is not identified)
 
-Photos: `research/newberry_visit_2026-12-02/1_ayer_ms_1006/b10_f794/` (local only; image permission not settled).
+Photos: `research/newberry_visit_2026-12-02/1_ayer_ms_1006/b10_f794/` (local only; publication confirmed by the Newberry, December 2026).
 Prior art: `research/newberry_visit_2026-12-02/PRIOR_ART_794.md`. Transcription: `ciphertext.txt` (doubtful: 41^43, 155^2, 119^20, "&c").
 
 ## System (inferred)

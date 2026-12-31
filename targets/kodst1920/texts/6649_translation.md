@@ -4,4 +4,8 @@ Translation of 6649_reading.md (catalogue 6649, disp. 41331, 10 Sep 1920). Squar
 
 ## Translation
 
-There were difficulties sending the first million in tsarist [currency]. [168] thousand car[…] (tsar[…]) [were] sent [as] Witek’s September [budget]. The million will be sent by courier on 14 September.
+Sending the 1st million in tsarist roubles encountered difficulties. [168] thousand car[…] [were] [sent] [as] Witek’s [September] [budget]. The million will be sent by courier on 14 September.
+
+## Note
+
+Polish *carskich* ('tsarist') elliptically refers to tsarist roubles; *car[…]* in the second sentence is the same stem with an open ending.

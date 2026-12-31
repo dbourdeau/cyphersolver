@@ -1,0 +1,16 @@
+# Mechanical group-aligned Vigenere decode for bangkok-1877-01-31
+# Alphabet: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+# Keyword: EVOJ (period-4 shifts [4, 21, 14, 9]; group g starts at phase (5*g) mod 4)
+# Received text: 35 groups, 171 visible letters + 2 gutter-clipped slots (173 slots)
+
+== Group-by-group decode
+Gjbby->CONSU  Ggjen->LSAAS  Grhn->SIDS  Bibce->SEGOV  Nibvi->JNNME
+Ihgen->NTXAS  Bxxms->NOTRE  Lidjn->CEIVE  Hafry->DFRIU  Bceim->GOVER
+Bviih->NMENT  Drdhn->UNITE  Hnhjx->DSTAT  Zgjgf->ESACK  Bxags->NOWLE
+Mkhsw->DGMEN  Xjtjg->TOFAC  Xsyxv->CEPTA  ?lijt->?CEOF  Lsgzn->COLLE
+Gowxr->CTION  Vtem->AFVI  Sgldp->EXHIB  ?xdew->?TIQN  Ejlgun->AOXXQS
+Oswrd->TENNI  Ourjf->ALNOR  Jgfbx->ACKNO  Agsmk->WLEDG  Hswxj->MENTO
+Tjgks->FACPE  Yxvbl->PTANC  Iacai->EFORE  Svrfd->XHIBI  Hrsi->TION
+
+== Continuous decoded stream (fixed 5-letter group phase)
+CONSULSAASSIDSSEGOVJNNMENTXASNOTRECEIVEDFRIUGOVERNMENTUNITEDSTATESACKNOWLEDGMENTOFACCEPTA?CEOFCOLLECTIONAFVIEXHIB?TIQNAOXXQSTENNIALNORACKNOWLEDGMENTOFACPEPTANCEFOREXHIBITION

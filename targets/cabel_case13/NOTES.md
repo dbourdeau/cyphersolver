@@ -2,7 +2,7 @@
 
 Status: in progress (2 Dec 2026, read in part, tentative)
 
-Photos: `research/newberry_visit_2026-12-02/4_case_ms_13/` 080-084, 105-107 (local only; permission not recorded).
+Photos: `research/newberry_visit_2026-12-02/4_case_ms_13/` 080-084, 105-107 (local only; publication confirmed by the Newberry, December 2026).
 Newberry catalogue and DS18245: "inscription in cipher by Cabel on fol. 125". Web searches found no reading.
 Saenger 1989, Google Books excerpt: 'inscription in cipher by Cabel on f. 125', no reading; full entry not seen.
 

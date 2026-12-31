@@ -16,9 +16,13 @@ George Lasry's list of 30 December 2026 gives one telegram of this target, ww1ci
   with the same meaning in another decrypted message of his site: 10043 accusative plural (twice), 28959 *ähnlich*,
   19879 *Panama*, 24025 *Vereinigte Staaten*, 23483 *tru*, 64368 *unsere Truppen*, 54464 *nach Norden*, 15901 *Holland*
   (twice), 28693 *10.*, 67168 *10000*, 62935 *südwärts*, 19078 *Niederlande*, 29848 *100*, 13900 *e*, 29659 *im
-  Anschluß*, 10040 nominative plural. **They are not counted**: a count should not rest on pages the site asks AI agents
-  not to use. If the maintainer, or George Lasry, accepts this check (or gives the values another way), these 18 would
-  take the telegram from 59 to 77 of 95 groups (0.811). The harvest was deleted.
+  Anschluß*, 10040 nominative plural. They were first left uncounted, since the site reserved text and data mining, and
+  the harvest was deleted.
+- **Counted, 31 Dec 2026.** George Lasry then gave written leave (email of 31 Dec 2026; ww1ciphers.com/terms#cyphersolver)
+  for this repository to retrieve his pages by automated means to compare readings and credits, and allowed these
+  matches. The VB pages were fetched again for this check. All 18 values recur with the same meaning in other decrypted
+  messages (the message ids are in `lasry_verification.tsv`; 19879 *Panama* is in m/14008 and 64368 *unsere Truppen* in
+  m/8563, both laid out with letter code words). They are counted as **consistency**: 59 to 77 of 95 groups (0.811).
 
 ## Result
 
@@ -27,7 +31,7 @@ George Lasry's list of 30 December 2026 gives one telegram of this target, ww1ci
 | Ours before (K or B) | 59 of 95 |
 | His claim | 94 of 95 |
 | Units he reads that we leave C or unread | 35 (44875 is unread on both sides) |
-| Verified and counted | 0 |
-| Plausible | 35 (18 of them attested elsewhere on his site, see above; 55089 *Hafen*, 66522 *auf*, 42952 *Munition*, 52451 *Meter* are his own words from context) |
+| Verified and counted | 18 (consistency, 31 Dec 2026) |
+| Plausible | 17 ( 55089 *Hafen*, 66522 *auf*, 42952 *Munition*, 52451 *Meter* are his own words from context) |
 | Read differently from our B word | 1 (48, 43622: ours *Grenze*, his *holländisch*; ours kept) |
-| Ours after | 59 of 95 (0.621), unchanged |
+| Ours after | 77 of 95 (0.811) |

@@ -366,7 +366,8 @@
       "technique": [
         "key matching"
       ]
-    }
+    },
+    {"date": "2026-12-30", "kind": "verification", "what": "Credit order (research/ww1ciphers_lasry_2026-12-30/credit_order.md): S13 was decoded here first (14 Dec 2026, commit 9ce267da4, key recovered, decoded with the sense of the whole message); George Lasry's reading on ww1ciphers is of 27 Dec 2026 and his site names Craig Vander Galien and Daniel Bourdeau before him. His credit for S13 changed from solution to verification (a later, fuller reading). Counts unchanged.", "result": "worked"}
   ],
   "outcome": {
     "method": "key recovered from ciphertext-only",
@@ -410,11 +411,11 @@
       },
       {
         "who": "lasry",
-        "role": "solution",
-        "date": "2026-12",
-        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "role": "verification",
+        "date": "2026-12-27",
+        "covers": "S13",
         "source": "https://www.ww1ciphers.com/m/9558",
-        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): NARA, RG 59, M316, roll 42, frame 1260, May 31, 1921 (ww1ciphers m9558) (https://www.ww1ciphers.com/m/9558). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verification of 30 Dec 2026 (lasry_verification.tsv): of the units he reads and we did not, 3 are key-verified and now counted (S13 Панафье, воен, Ниссель); франц is key-verified but stays uncounted (rare cell); интервенцию rests on his 0991 for our 0?01 and the rest are restorations, not counted."
+        "note": "Later reading; his own site credits ours (\"Reading by George Lasry, following Craig Vander Galien and Daniel Bourdeau, 27 December 2026\", ww1ciphers m/9558, site commit f17e5c9eb). S13 had been decoded here on 14 December 2026 (key, decode and the sense of the message, decoded, not read); his fuller reading is copied into ww1ciphers_lasry.md at his request. Verification of 30 Dec 2026 (lasry_verification.tsv): of the units he reads and we did not, 3 are key-verified and now counted (S13 Панафье, воен, Ниссель); франц is key-verified but stays uncounted (rare cell); интервенцию rests on his 0991 for our 0?01 and the rest are restorations, not counted. Was role solution (list of 30 Dec 2026) until the credit-order check of 30 Dec 2026."
       }
     ],
     "texts": [
