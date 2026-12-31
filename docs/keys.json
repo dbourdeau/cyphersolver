@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-anne1711", "label": "British number code of 1711, instructions printed by Parke in 1798: partial table", "kind": "rebuilt here", "by": "Brice Dudout (with Claude agents)", "year": 1711, "note": "Rebuilt from the printed clear text; partial. targets/anne1711/key_from_print/."},
   {"id": "k-elle1899", "label": "Elle: alphabet without w moved six places, 1899", "kind": "rebuilt here", "by": "chikchikchak (with an AI agent)", "year": 1899, "note": "targets/elle1899/key.tsv."},
   {"id": "k-forlivio1459", "label": "Stefano de Forlivio with the Milan chancery, May 1459", "kind": "rebuilt here", "by": "Mikael Hammarlind, with Claude (issue #5599)", "year": 1459, "note": "Homophonic letters, word and name signs, two nulls; targets/forlivio1459/key.tsv. The sheet: Cremona, Albertoni 97, DECODE R2853 P107 left."},
   {"id": "k-juanjose1650", "label": "Don Juan José de Austria, 1650, and Luis de Haro, 1653: syllables with a changed consonant, numbers in rows of five", "kind": "rebuilt here", "by": "Carlos Ortega (with Claude)", "year": 1650, "note": "123 signs. Same kind of table as albornoz1646, other values. targets/juanjose1650/key.tsv."},
@@ -11081,6 +11082,8 @@
   }
  ],
  "links": [
+  {"key": "k-anne1711", "target": "anne1711", "how": "rebuilt from", "note": "From the text printed in 1798. Partial."},
+  {"key": "k-bourdeaux1799", "target": "r1944", "how": "partial", "note": "Berlin table applied to the clear copy: 66 of 115 groups have a value, 29 codes sure. Held-out test: 11 of 12 groups at their place."},
   {"key": "k-elle1899", "target": "elle1899", "how": "rebuilt from", "note": "Elle; 6.; 13.; 24., 12 April to 26 July 1899; 65 of 82 words."},
   {"key": "k-forlivio1459", "target": "forlivio1459", "how": "rebuilt from", "note": "99 of 125 words. No agreement on ten other pieces of cart. 1597-1598 under the existing sign names (Brice Dudout)."},
   {"key": "k-diccionario-1890", "target": "funchal1905", "how": "adapted", "note": "row = last two figures; page = first three less 26 (1905), 138 (February and March 1906) or 167 (later in 1906), 2 more over 214; 67 groups beside the 234 the clerks deciphered"},
@@ -18991,6 +18994,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-anne1711"},
   {"source": "s-cyphersolver", "key": "k-elle1899"},
   {"source": "s-cyphersolver", "key": "k-forlivio1459"},
   {"source": "s-cyphersolver", "key": "k-juanjose1650"},

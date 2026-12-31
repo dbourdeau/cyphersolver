@@ -24,13 +24,12 @@ The key was run by script (check.py) and the words were counted again. An AI age
 
 ## Transcription doubts
 
-- 2 October 1892, `ekj1lmg` - read: voudrai; first copied `ekjllmg`; corrected from a blind copy of the scan by an AI agent for Brice Dudout (issue #5628), not looked at again by the maintainers; checked: decode
-- 12 October 1892, `nknmllp` (twice) - read: Cocar[d]e; `nknm1lp` would give Cocarde, but nobody has looked at the page for this; checked: decode
+- 2 October 1892, `ekj1lmg` - read: voudrai; first copied `ekjllmg`; corrected from a blind copy of the scan by an AI agent for Brice Dudout (issue #5628), not looked at again by the maintainers; checked: image (by that agent), decode
 
 ## Remaining gaps
 
 - 2 October 1892: souv[e]nirs, [m]er, [r]épète, [tc] - blocker: illegible; the signs are clear on the page, but wrong, missing or not understood (issue #5628); the notice was printed once, so nothing can prove the correction
-- 12 October 1892: Cocar[d]e, prome[s]se, Réuni[s], da[n]s, Cocar[d]e, deux[iè]me - blocker: illegible; wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction
+- 12 October 1892: Cocar[d]e, prome[s]se, Réuni[s], da[n]s, Cocar[d]e, deux[iè]me - blocker: illegible; wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction. `nknmllp` stands twice for Cocar[d]e; `nknm1lp` would give Cocarde, and nobody has looked at the page for this
 
 ## Escalation
 
