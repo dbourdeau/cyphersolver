@@ -84,3 +84,6 @@ it. What opened the rest was the sign table: two nulls that look like words, two
 | 166r 3-5 | Car le regrossant les biens que la on [a] afection […], pitié [?regnent], bon jugement […] tourne | parler, cognoissant tresbien que la ou affection et pitié regnen[t], bon jugement ne demoure |
 
 Count: 484 words, 9 marked places (3 doubtful, 6 with a letter or word supplied) = 0.981. Before: 0.922.
+
+Recount, 31 Dec 2026, after Brice Dudout's review of PR 5647: cipher words only, every slip marked: 442 words, 14 marked = 0.968 (`python check_marks.py 22oct1529`). The signs for ff, ll, mm, nn and uu are now
+given their double value (NOTES.md, last section).

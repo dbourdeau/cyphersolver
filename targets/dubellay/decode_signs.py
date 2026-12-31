@@ -12,7 +12,7 @@ for l in open(os.path.join(D,'texts',NAME+'_transcription.txt'),encoding='utf8')
     if l.startswith('#') or not l.strip(): continue
     lab,rest=l.rstrip('\n').split(' ',1); out=''
     for t in re.findall(r'\[[^\]]*\]|\S+',rest):
-        if t[0]=='[': out+=' '+t[1:-1].upper()+' '; continue
+        if t[0]=='[': out+=' '+t+' '; continue
         if t=='|': out+=' '; continue
         if t.endswith('^'):
             lost+=1; t=t[:-1]
@@ -20,6 +20,6 @@ for l in open(os.path.join(D,'texts',NAME+'_transcription.txt'),encoding='utf8')
         if b not in key: bad.append((lab,t)); continue
         v=key[b]
         if v.startswith('{'): unk+=1
-        out+=(' '+v+' ') if len(v)>2 else v
+        out+=' <'+v+'> ' if b.isupper() and len(b)>2 and v else v
     print(lab, re.sub(' +',' ',out).strip())
 print(f'\nsigns {n}, doubtful {doubt}, unidentified {unk}, of these taken from the copy or cut at the margin {lost}; labels not in table: {bad}')

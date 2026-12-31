@@ -181,7 +181,7 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "doubled_letters": "unknown",
+  "doubled_letters": "yes: one sign each for ff, ll, mm, nn, rr, ss, uu (and pp, one place)",
   "sibling_key": "Tomokiyo's table of Bayonne's cipher (from Clair. 333, June 1530) and Friedmann's reconstruction (NAF 4206, not seen); Tomokiyo's table used and extended.",
   "notes": "No k/v/w; u = v. Max homophones from the NOTES table (a has five signs, s and u/v four). unread_groups = three signs on p. 21 not seen on pp. 25-27. key_order 'random' is inferred from the sign table, not stated in NOTES."
  },
@@ -455,15 +455,7 @@
     "note": "Scheurer's edition (1969) is a modern publication, linked (Google Books snippet view), not copied. 31 Dec 2026: the last open signs are nulls; every sign has a value.",
     "language": "fr",
     "translation": "texts/16jun1529_en.md",
-    "read_share": 1.0,
-    "reading_review": {
-     "reader_kind": "model",
-     "independent": false,
-     "grade": "A",
-     "by": "claude-opus-5-6",
-     "date": "2026-12-31",
-     "note": "The block is one coherent sentence and agrees with Scheurer (1969) no. 12. Not an independent check."
-    }
+    "read_share": 1.0
    },
    {
     "doc": "22jun1529",
@@ -475,63 +467,39 @@
     "language": "fr",
     "reading": "texts/22jun1529_reading.md",
     "translation": "texts/22jun1529_en.md",
-    "read_share": 0.998,
-    "reading_review": {
-     "reader_kind": "model",
-     "independent": false,
-     "grade": "A",
-     "by": "claude-opus-5-6 (the model that made the reading)",
-     "date": "2026-12-31",
-     "note": "The sentences hold together; doubtful and supplied places are marked. Not an independent check."
-    }
+    "read_share": 0.998
    },
    {
     "doc": "17oct1529",
     "label": "17 Oct 1529, fr. 3078 pp. 113-117 (Le Grand III pp. 369-375)",
     "transcription": "texts/17oct1529_transcription.txt",
-    "decryption": "texts/17oct1529_reading.md",
+    "decryption": "texts/17oct1529_decode.txt",
     "summary": "Du Bellay to Montmorency from London, 17 Oct 1529, on Wolsey's fall (\"j'ay esté veoir le cardinal en ses ennuiz\"); printed by Le Grand III pp. 369-375 from a deciphered copy (Clair. 330 f. 71). All the cipher was read here from the leaf: it has words Le Grand lost (\"luy ay couppé la broche\", already in Scheurer 1969 p. 108) and fills his one blank (l'empereur); Scheurer (1969) pp. 108-111 already prints both.",
     "note": "31 Dec 2026: 2243 signs, all with a value. The clear opening and close are still Le Grand's text. Differences are listed in the reading. Compared afterwards with Scheurer t. I (1969) pp. 108-111: they agree throughout.",
     "language": "fr",
     "reading": "texts/17oct1529_reading.md",
     "translation": "texts/17oct1529_en.md",
-    "read_share": 0.997,
-    "cipher_words": 592,
-    "holes": 2,
-    "reading_review": {
-     "reader_kind": "model",
-     "independent": false,
-     "grade": "A",
-     "by": "claude-opus-5-6 (the model that made the reading)",
-     "date": "2026-12-31",
-     "note": "The sentences hold together; doubtful and supplied places are marked. Not an independent check."
-    }
+    "read_share": 0.99,
+    "cipher_words": 582,
+    "holes": 6
    },
    {
     "doc": "30jun1529",
     "label": "30 June 1529, fr. 3040 f. 68 (R4229; Le Grand III pp. 333 ff.)",
-    "decryption": "texts/30jun1529_reading.md",
+    "decryption": "texts/30jun1529_decode.txt",
     "summary": "Du Bellay to Montmorency from London, 30 June 1529: Suffolk's mission to France, Henry VIII \"quelque peu amoureux\" and afraid that the Pope will revoke the commission, Wolsey's attempt to stop the embassy, and a plan to delay the English letters to Rome by blaming a courier's broken foot. Printed in clear by Le Grand III pp. 333 ff. (with blanks) and summarised in L&P IV 5742; read here from the leaf.",
-    "note": "31 Dec 2026: transcribed from the original (842 signs, 18 of them from the sign-by-sign copy Clair. 329 f. 139); replaces the text taken from Le Grand 1688. Compared with Scheurer t. I (1969) pp. 58-59, who already prints \"amoureux\"; he has Anne Boleyn where L&P IV 5742 has Norfolk.",
+    "note": "31 Dec 2026: transcribed from the original (842 signs, 18 of them from the sign-by-sign copy Clair. 329 f. 139); replaces the text taken from Le Grand 1688. Compared with Scheurer t. I (1969) pp. 58-59, who already prints \"amoureux\"; he has Anne Boleyn where L&P IV 5742 has Norfolk. 193 cipher words, 2 marked (Norfolk's sign, vo[y]aige).",
     "language": "fr",
     "reading": "texts/30jun1529_reading.md",
     "translation": "texts/30jun1529_en.md",
-    "read_share": 0.995,
+    "read_share": 0.99,
     "transcription": "texts/30jun1529_transcription.txt",
-    "cipher_words": 199,
-    "holes": 1,
-    "reading_review": {
-     "reader_kind": "model",
-     "independent": false,
-     "grade": "A",
-     "by": "claude-opus-5-6 (the model that made the reading)",
-     "date": "2026-12-31",
-     "note": "The sentences hold together; doubtful and supplied places are marked. Not an independent check."
-    }
+    "cipher_words": 193,
+    "holes": 2
    },
    {
     "doc": "22oct1529",
-    "note": "Read in part 23 Oct 2026 (b26), corrected 14 Nov 2026 (Brice Dudout), read throughout 31 Dec 2026 (chikchikchak): 484 words counted over the whole opening, clear words included. Compared afterwards with Scheurer t. I (1969) pp. 111-112, who prints it: same text, two small differences and one clear word corrected.",
+    "note": "Read in part 23 Oct 2026 (b26), corrected 14 Nov 2026 (Brice Dudout), read throughout 31 Dec 2026 (chikchikchak). 442 words with enciphered letters, 14 marked (letters missing, wrong or too many in the cipher): 0.968. Kept \"decoded, not read\" until a reviewer records a reading_review. Compared afterwards with Scheurer t. I (1969) pp. 111-112, who prints it: same text, two small differences and one clear word corrected.",
     "label": "22 Oct 1529, fr. 3005 f. 165 (Scheurer t. I pp. 111-112; Le Grand III pp. 377-379)",
     "decryption": [
      "texts/22oct1529_reading.md",
@@ -543,20 +511,16 @@
     "transcription": "texts/22oct1529_transcription.txt",
     "translation": "texts/22oct1529_en.md",
     "reading": "texts/22oct1529_reading.md",
-    "read_share": 0.988,
-    "cipher_words": 484,
-    "holes": 6,
-    "reading_review": {
-     "reader_kind": "model",
-     "independent": false,
-     "grade": "A",
-     "by": "claude-opus-5-6 (the model that made the reading)",
-     "date": "2026-12-31",
-     "note": "The sentences hold together; doubtful and supplied places are marked. Not an independent check."
-    }
+    "read_share": 0.968,
+    "cipher_words": 442,
+    "holes": 14,
+    "state": "decoded, not read"
    }
   ],
-  "key_file": "key_p21.tsv",
+  "key_file": [
+   "key_p21.tsv",
+   "texts/30jun1529_signs.tsv"
+  ],
   "gaps": [
    {
     "item": "30 June 1529: one person sign, Norfolk (L&P IV 5742) or Anne Boleyn (Scheurer 1969 p. 58)",

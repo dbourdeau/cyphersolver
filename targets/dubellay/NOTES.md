@@ -330,7 +330,7 @@ is not a decipherment, as Tomokiyo's list was understood here, but an 18th-centu
 - "a la Haye" (Le Grand; L&P repeats it) is *a haste*, in clear on the leaf. The other differences are listed in `texts/30jun1529_reading.md`.
 - Letters: the double epsilon has two forms, two loops = u (*trouvant*, 22 Oct) and three loops = rr (*courrier*, *arrivant*, *verroient*, *arrivee*).
 
-**22 October 1529.** `texts/22oct1529_reading.md` now builds sentences throughout: 484 words, 9 marked places, 0.981 (0.922 before). The changes and
+**22 October 1529.** `texts/22oct1529_reading.md` now builds sentences throughout: 442 cipher words, 14 marked places, 0.968 (0.922 before, on all words). It stays "decoded, not read" until a reviewer records a review. The changes and
 their evidence are in the log and in the corrections file.
 
 **17 October 1529, one blank.** Le Grand prints "ce Roy ne vivra gueres plus que [...], auquel". On the leaf (fr. 3078, view 117) the blank is the double-u
@@ -359,7 +359,29 @@ i-u-ll-e-t; before "la medecine" it is probably *julep*, not the month (a sugges
 r l. 7), and the decipherer passes over each. They are nulls. The boxed cross of p. 21 and the Cardinal's sign of p. 113 are different signs.
 
 **30 June 1529 against Scheurer.** A photograph of Scheurer t. I pp. 58-59 shows that he had *amoureux* in 1969. He prints *Anne Boleyn* where L&P has Norfolk. The table is at
-the end of `texts/30jun1529_reading.md`. Our *euvre faicte* is replaced by his *eu refaicte*.
+the end of `texts/30jun1529_reading.md`. He divides *eu refaicte*; the double u (below) gives *euvre faicte*.
 
 **Scheurer pp. 41, 108-112 (photographs, 31 Dec 2026).** 22 October: the reading made here from the leaf agrees with his, *juges* and *non* are confirmed, *me desplaise* is corrected to *me deusse*. 17 October: his pp. 108-111 agree throughout and already have *couppé la broche*, *l'Empereur*, *rechercher* and *cas*, so none of the corrections of Le Grand is new. 16 June: his notes 2 and 3 report an undeciphered sign twice. The first is four signs, all nulls elsewhere; the second stays unread (`texts/16jun1529_decryption.md`).
 Copies of 17 October named by Scheurer p. 111: BnF fr. 5499 ff. 147v-150, fr. 20456 pp. 293-298, Clairambault 330 ff. 71-72.
+
+## 31 Dec 2026, after Brice Dudout's review of PR 5647: signs for double letters
+
+He asked that every change between the key output and the reading be marked, for instance *baile* > *baillé*. Checking that showed that some values were wrong, not the readings. **The cipher has one sign for each of
+these doubled letters:**
+
+| Sign | Was | Is | Evidence |
+|---|---|---|---|
+| x with a diamond head | l | **ll** | 19 of 19 places on 30 June and 17 October (telle, malle, recullé, aller, elles ...); *aller*, *avaller* under the 22 June gloss; *allée* on 16 June |
+| dash and cup | n | **nn** | 10 of 10 (ennuiz, ennemys, bonne, donnassent ...); *honnestes*, *tiennent* under the gloss |
+| bar with an arch | m | **mm** | 2 of 2 (commission); *homme*, 22 October |
+| double epsilon, two loops | u | **uu** | *trouué* twice, *trouuant*, *trouuez*, *nouuelles* (gloss), *euure* |
+| h with a barred stem; tall hook with a loop; double epsilon, three loops | ff, ss, rr | same | as before |
+| H | p | **pp**, probably | one place, *apporter* under the 22 June gloss |
+
+Tomokiyo's table sets six of these signs apart in its last row (under f, l, m/n, s and u) without saying why. Outside check: with ll and uu in `key_p21.tsv`, Brice Dudout's decoder (`verify_dudout_20261114.py`) gives *trouuez* and
+*allee* on 16 June, where it used to miss a letter in each.
+
+On 30 June the sign is the uu one in "que j'eusse e-uu-r-e faicte": *euvre faicte*, not Scheurer's *eu refaicte*.
+
+New files: `texts/30jun1529_decode.txt` and `texts/17oct1529_decode.txt` (key output, unedited), `check_marks.py` (compares a reading with the key output and counts the cipher words and the marks). The `reading_review`
+blocks written by the author of the readings are removed.
