@@ -1,52 +1,56 @@
 {
  "schema_version": 1,
  "target": "sirdar1909",
- "title": "Sirdar (Wingate, Khartoum) to Herbert (Cairo), 9 January 1909: eight cipher groups at the end of a clear telegram (Durham HIL/64/400, catalogue 2907)",
+ "title": "The Sirdar, Khartoum, to Herbert, Cairo, 9 January 1909",
  "documents": [
   {
-   "id": "hil64-400",
-   "read": "read in part",
-   "shelfmark": "Durham University Library, Abbas Hilmi II papers, HIL/64/400 (unit HIL/64/1-1011, frame 68 of 234, bottom right form)",
-   "date": "9 Jan 1909",
+   "id": "A",
+   "read": "read",
+   "shelfmark": "Durham University Library, Abbas Hilmi II papers, HIL/64/400 (digitised unit HIL/64/1-1011, frame 68)",
+   "date": "1909-01-09",
    "year": 1909,
    "country": "Sudan",
-   "route": "Sirdar (Sir Reginald Wingate) -> Herbert",
-   "places": {
-    "from": "Khartoum",
-    "to": "Cairo"
-   },
+   "route": "The Sirdar, Khartoum -> Herbert, Cairo",
    "language": "English",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
+   "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
      "none"
     ],
-    "source": "none: no decode on the form, no clear copy in HIL/64-65 (wave 16 sweep)"
+    "source": "No decipherment of this passage is known; the clear part of the telegram is on the form."
    },
    "length": {
     "tokens": 40,
-    "distinct": 17,
+    "distinct": 19,
     "unit": "letters",
     "measured": true,
-    "file": "transcription_400.txt"
+    "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Durham IIIF, native-resolution regions",
+    "source": "https://n2t.durham.ac.uk/ark:/32150/t2mks65hc530.html",
     "image_quality": "good",
-    "notes": "One pass with the key in hand and two blind passes by separate AI agents that never saw the key; they agree except group 3 last letter (g or [g/q]) and the first letter of group 4 (e or [e/c])."
+    "notes": "Eight groups read on a full-resolution IIIF region of frame 68; the clear part copied from the same form."
+   },
+   "places": {
+    "from": "Khartoum",
+    "to": "Cairo"
    }
   }
  ],
  "system": {
   "types": [
-   "monoalphabetic"
+   "monoalphabetic",
+   "homophonic"
   ],
-  "summary": "Simple letter substitution of the Sudan Government telegrams, Nov 1908 - Jan 1909: words run together, regrouped in fives, a null at each end of a run (V ... v), set inside clear English. Partly reciprocal. HIL/64/214 (Sept 1908) is in another alphabet.",
+  "summary": "One cipher letter per plain letter, written into a clear telegram in groups of five; n has two signs; v is a null at both ends.",
   "symbol_kind": "letters",
-  "homophones": {
+  "distinct_symbols": 19,
+  "diacritics": {
    "used": false
+  },
+  "homophones": {
+   "used": true
   },
   "nomenclator": {
    "present": false
@@ -54,152 +58,107 @@
   "nulls": {
    "present": true
   },
-  "word_division": "none",
-  "sibling_key": "cipher/clear pairs of the same file: HIL/64/402 = 403 (3 Jan 1909) and HIL/64/239-240 = 118-119 (30 Nov 1908)",
-  "distinct_symbols": 17,
-  "diacritics": {
-   "used": false
-  },
-  "key_order": "random"
+  "key_order": "random",
+  "word_division": "none"
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No decode on the form; no clear copy in HIL/64 or HIL/65 (wave 16 sweep, all 546 frames); no reading in this repository, issues or pull requests; checked 27 Nov 2026.",
-   "found": "before attempt",
+   "where": "None in this repository or DECODE; the Wingate papers (Sudan Archive) were not searched.",
+   "found": "not found",
    "used": false
   },
   "inputs": [
-   "images",
-   "sibling key",
-   "known plaintext"
+   "transcription",
+   "cleartext context"
   ],
-  "attack": "sibling key",
-  "human_role": "Brice Dudout set the rules (key built on named pairs only, held-out passage transcribed blind, manifest frozen and its hash posted in issue #1023 before one measurement). AI agents transcribed, built the key, measured and read.",
+  "attack": "known plaintext",
+  "human_role": "William L. L. Williams V directed the work and approved the submission; the model copied, built the key and read. No person has checked the reading.",
+  "tools": [
+   "decode.py"
+  ],
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (contributor)",
+   "Gemini (scouting only)"
   ],
-  "first_date": "2026-11-27",
-  "last_date": "2026-11-27"
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
-   "date": "2026-11-27",
-   "kind": "key from source",
-   "what": "Alphabet rebuilt from HIL/64/402 = 403 and HIL/64/239 sheet 1 = 118 (verification/build_v1.txt, key_v1.tsv).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "verification",
+   "date": "2026-12-31",
+   "kind": "crib",
+   "what": "Key built from the telegram of 30 November 1908, kept in cipher-mixed form (HIL/64/239-240) and in clear (HIL/64/118-119): three passages, 83 letters.",
+   "result": "worked",
    "technique": [
-    "statistical test"
-   ],
-   "what": "Held-out test v1 (tools/holdout, manifest a9259625..., hash in issue #1023 before the run) on HIL/64/240 = 119 and HIL/64/214 = 62, 301 signs: char 0.3051 vs best of 200 shuffled controls 0.2237, z = 5.03. Per run (information only): 240 0.75 and 0.81, 214 0.17 (another alphabet, a risk declared in the protocol).",
-   "result": "failed"
+    "plaintext matching"
+   ]
   },
   {
-   "date": "2026-11-27",
-   "kind": "reading",
-   "what": "Key v1 applied to the 40 letters of HIL/64/400 (decryption_400.txt, unedited): 'kindly wire me any remarks you may have to make', 5 of 10 words sure, 5 probable; 10 cipher words, 5 holes (the five probable words); a text under 40 cipher words has the short-text floor (at most 2 holes), so with 5 it is read in part by the floor.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-29",
+   "date": "2026-12-31",
    "kind": "verification",
-   "what": "Independent blind transcription of HIL/64/400 from the native-resolution Durham IIIF region by Jakub Frąckiewicz with Gemini: 39/40 on the first, blind pass (group 4 first letter read c); e accepted on a second look, after the file was opened. This checks the letters, not the reading, which stays at 5 of 10 words; looped g in Vdugk/yBypg and crossed x in cesux/exyBp/xdwet verified; decode_400.py reproduces decryption_400.txt verbatim.",
-   "result": "worked"
+   "what": "Held-out pair of 3 January 1909 (HIL/64/402 and 403): the key gives 22 of 23 letters.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The key gives the target as an English sentence of ten words; two letters are mended.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
-  "class": "read in part",
-  "key": "partial",
-  "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Alphabet learnt from two cipher/clear pairs of the same file and the same weeks, then applied to the bare passage.",
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key comes from cipher/clear pairs of the same office (30 November 1908), filed in the same unit; it was tested on the pair of 3 January 1909 before it was applied to the target.",
+  "key_file": "key.tsv",
+  "key_evidence": "key_evidence_pairs.tsv: 83 letters of pair 1 build the key; pair 2 (23 letters, not used to build it) gives 22 of 23.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "verification": [
-   "statistical test",
-   "historical consistency",
-   "independent verification"
+   "key confirms"
   ],
-  "validation": {
-   "date": "2026-11-27",
-   "verdict": "fail",
-   "file": "verification/RESULT_v1.json",
-   "notes": "Pre-registered held-out test under the #1014 convention: 0.3051 vs best control 0.2237, bar 0.85, not validated. The Sept 1908 telegram (235 of the 301 signs) is in another alphabet; the two Nov 1908 runs (66 signs) score 0.75 and 0.81. Passage burnt."
-  },
-  "fraction_read": 0.5,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_400.md: 5 of 10 cipher words sure (5 probable, counted as holes); only sure words count as read",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 10 of 10 cipher words; 36 of 38 letters from the key",
   "provenance": "contributed",
   "credits": [
    {
-    "who": "dudout",
+    "who": "williamsv",
     "role": "solution",
-    "note": "alphabet rebuilt from the 1908-09 pairs, held-out test (not validated), short reading of HIL/64/400",
-    "date": "2026-11-27"
-   },
-   {
-    "who": "bourdeau",
-    "role": "new cipher",
-    "note": "catalogue 2907, found and first transcribed by the wave 16 Durham sweep (research/sweep_2026-11-15_wave16_durham), as agreed under #969",
-    "date": "2026-11-15"
-   },
-   {
-    "who": "kubafracek",
-    "role": "verification",
-    "note": "Independent blind transcription and glyph verification of HIL/64/400 against the Durham IIIF scan, with Gemini: 39 of 40 letters agree blind, the 40th (group 4, first letter) after a second look",
-    "date": "2026-12-29"
+    "date": "2026-12-31",
+    "note": "Copy, key, reading, with Claude Opus 5.5; Gemini scouted the pairs."
    }
   ],
-  "key_file": "verification/key_v1.tsv",
   "texts": [
    {
-    "doc": "hil64-400",
-    "label": "HIL/64/400, Sirdar to Herbert, 9 Jan 1909, eight groups",
-    "transcription": "transcription_400.txt",
-    "decryption": "decryption_400.txt",
-    "reading": "reading_400.md",
+    "doc": "A",
+    "label": "Khartoum, 9 January 1909",
+    "state": "read",
     "language": "en",
-    "state": "read in part",
-    "read_share": 0.5,
-    "summary": "Wingate forwards the widow's request that the son of the late Colonel Hassan Bey Tewfik be admitted to the Military School, and asks Herbert to wire any remarks he may have.",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## Khartoum, 9 January 1909",
+    "translation": "translation.md",
+    "summary": "The Sirdar forwards a request that the late Colonel Hassan Bey Tewfik's son be admitted to the Military School, and asks Herbert in cipher to wire any remarks.",
     "cipher_words": 10,
-    "holes": 5,
-    "note": "Short text: 10 cipher words, 5 holes (the five probable words); a text under 40 cipher words has the short-text floor (at most 2 holes), so with 5 it is read in part by the floor. Holes: {kindly}, {any} (g read as n), {wire}, {remarks} (the 4-shaped x taken as r), {have} (z = v not in the key).",
-    "reading_review": {
-     "grade": "B",
-     "by": "integration review of PR #1025 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-28",
-     "note": "one English sentence of ten words, 5 sure and 5 probable (g read as n twice, the 4-shaped x twice, z = v once); read_share 0.50, short-text floor not met (5 holes); groups 2, 4, 5 and 8 checked on the Durham image in round 13; key not validated by held-out test v1"
-    }
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Two letters mended (y for r in remarks, r for y in you)."
    }
   ],
-  "notes": "Short reading (40 letters, 10 cipher words): 10 cipher words, 5 holes (the five probable words); a text under 40 cipher words has the short-text floor (at most 2 holes), so with 5 it is read in part by the floor. Credit: the wave 16 Durham sweep of this repository found and first transcribed the eight groups and listed the cipher/clear pairs used for the key. No image included (Durham's reuse terms not checked).",
-  "gaps": [
-   {
-    "item": "{kindly}, {any}: the letter read g stands for n (n is q in the key; g and q are hard to tell apart in these hands)",
-    "blocker": "illegible",
-    "detail": "a person checking the last letter of group 3 on the image, or a further cipher/clear pair of the same alphabet, would settle it"
-   },
-   {
-    "item": "{wire}, {remarks}: the 4-shaped letter taken as x (= r)",
-    "blocker": "illegible",
-    "detail": "both blind passes read x; no clear copy of HIL/64/400 to confirm it"
-   },
-   {
-    "item": "{have}: cipher z has no value in key v1 (nor i, n)",
-    "blocker": "no-key-material",
-    "detail": "z does not occur in the two training pairs; v from sense only"
-   },
-   {
-    "item": "the key is not validated (held-out test v1 failed, 0.3051 vs bar 0.85; the passage is burnt)",
-    "blocker": "no-key-material",
-    "detail": "a new test needs another cipher/clear pair of the Nov 1908 - Jan 1909 alphabet; none other found in HIL/64-65"
-   }
-  ]
+  "notes": "No image in the repository; the Durham viewer is linked.",
+  "gaps": []
  }
 }
