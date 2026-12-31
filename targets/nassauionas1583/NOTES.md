@@ -1,6 +1,6 @@
 # nassauionas1583: Four trial pieces with the key word IONAS, about 1583
 
-Status: **read**
+Status: **read in part**
 Key state: recovered
 Method: read with known key.
 
@@ -11,7 +11,7 @@ Not in the catalogue. Somebody designs a cipher and tries it on the openings of 
 - Piece C, Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 100 right: 9 of 10 cipher words, read (rule for short texts)
 - Piece D, Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 171 Nr. K 569, scan 100 right: 0 of 1 cipher words, decoded, not read
 
-13 of 15 cipher words (86.7%), 81 signs. The four pieces are counted together: two holes in 15 words, read by the rule for short texts.
+13 of 15 cipher words (86.7%), 81 signs. Pieces A, B and C read. Piece D gives no sense with this key, so the entry as a whole is read in part.
 
 ## The key
 
