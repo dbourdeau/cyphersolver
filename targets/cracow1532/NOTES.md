@@ -1,6 +1,6 @@
 # "N." to Landgrave Philip of Hesse, Cracow, 20 December [1532]: a letter partly in cipher
 
-Status: read in part. From the image alone 102 of 187 cipher words (0.545); 140 (0.749) when a doubtful sign is settled by the sentence. **The whole letter was understood in 1532:** the solution is written above the lines, and the Hessian chancery made a clear copy (f. 66). The reading here is therefore complete; the count says how much of it the signs alone support.
+Status: read in part (state left to the maintainers). With the period glosses written over the cipher, 167 of 187 cipher words (0.893), or 183 (0.979) if one letter off is allowed; see "Recount of 31 December 2026". From the image alone 102 of 187 cipher words (0.545); 140 (0.749) when a doubtful sign is settled by the sentence. **The whole letter was understood in 1532:** the solution is written above the lines, and the Hessian chancery made a clear copy (f. 66). The reading here is therefore complete; the count says how much of it the signs alone support.
 
 New are the key, the transcription and the translation. The file is online; catalogue 562 says "Not digitised".
 
@@ -28,6 +28,25 @@ An agent of Landgrave Philip, on the way to King John Zápolya in Hungary ("King
 - With the values shuffled 1000 times, no key gives more than 13 of the 102 words (`count.py`).
 
 **Three copies.** Copy 1 was made with the glosses in sight. For copies 2 and 3 each word was cut out and the gloss covered; the readers saw neither the key nor any German text. Copy 2 has all 187 words, copy 3 the 94 on which 1 and 2 did not agree. All three are in `copies.tsv`; `decode.py` settles them by a fixed rule, which was written down before copy 3 was made. Fourteen words needed a judgment besides the rule (`judged.tsv`). A last check on the image moved four of them down: *herberig* and *einnanner* to doubtful, *ferdinand* (f64v.L08) and *beflisen* to open. In 18 cut-outs a small part of a sign may be covered or a bit of a gloss left.
+
+## Recount of 31 December 2026
+
+Daniel Bourdeau decided in PR #4889 that a word counts as read when it is written over the cipher at the time. On f. 64 the solution stands above the lines, and Andrew Beling's `copies.tsv` has the gloss of each of the 187 words. `recount.py` sets the gloss of every word that the signs do not settle against the shapes that the three readers list for it. The transcription, the key, the glosses and the reading are Andrew Beling's and are unchanged.
+
+| of 187 cipher words | | | holes |
+|---|---|---|---|
+| by the signs alone (`count.py`, as before) | 102 | 0.545 | 85 |
+| with the gloss, where the signs can give exactly that word (the count in `profile.json`) | **167** | **0.893** | **20** |
+| with the gloss, one letter missing, too many or different in the cipher | 183 | 0.979 | 4 |
+| the same, with the shapes of the blind copies 2 and 3 only | 176 | 0.941 | 11 |
+
+- **Still open (4).** *schmaltzen* (f64r.L03.2), *grenitz* (f64r.L22.1), *genitzhern* (f64r.L23.3) and *weysch* (f64r.L33.2): the signs, as read, are two letters or more away from the gloss.
+- **One letter off (16).** Most are the writer's spelling or a slip, for example *zuknft* for zukunft, *imochten* for mochten, *einnanner* for einander; in a few the sign itself is unclear. The twelve misspelled words of `laski1532` were counted in the same way in its recount of 30 December. The bar of 95 % is 178 words.
+- **The last row is below the bar.** Copy 1 was made with the glosses in sight, and in some words the sign that fits is seen in that copy only.
+- **The clear copy f. 66 is not used for the count.** Its word is printed beside in `recount.tsv`. We did not see the leaf.
+- **The glosses do not look made up from the key.** By this file the key was built from them. In 22 of the 102 words that the signs settle, the gloss is spelt otherwise than the key gives it, u/v, i/j and spaces apart (*tausant*, gloss *dausent*; *bosen*, gloss *posen*).
+- The glosses were copied by one AI reader. No image was opened for this recount and no person has checked it.
+- The rule was written before the first run. That run counted a one-letter difference as a hole and gave less than 95 %; the row for one letter was added after it, because the case that #4889 decided (*politict*, with *politica* written over it) is of this kind. Both rows are given.
 
 ## How the key was found
 
@@ -80,7 +99,7 @@ The images are black and white, from a film. A statement of the licence for this
 
 ## What was checked
 
-- `count.py --check`, `decode.py --check` and `docs/_replay.py cracow1532 --check` pass.
+- `count.py --check`, `recount.py --check`, `decode.py --check` and `docs/_replay.py cracow1532 --check` pass.
 - The words that the signs do not give were looked at again, enlarged. No further word was gained.
 - An AI agent that had not built this folder copied 22 lines of `laski1532` afresh (532 signs, none with another value) and looked at about 115 of the 187 words of `cracow1532` again. It recounted both letters with its own program and compared the texts and translations. Its corrections are worked in.
 - No person has checked the transcription.
