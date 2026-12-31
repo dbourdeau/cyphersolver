@@ -574596,6 +574596,410 @@
    "repository": "unidentified"
   },
   {
+   "id": 12902,
+   "counted": true,
+   "year": 1718,
+   "date": "1718",
+   "title": "Munich letters to Törring, Bavarian envoy in Vienna, 1718: French with number passages, about 1,300 groups",
+   "correspondents": "Munich court (de Wilhelm; letters of the Elector Max Emanuel in the same volume) → Törring (Vienna), with drafts from Vienna",
+   "place": "Vienna",
+   "language": "French",
+   "region": "Germany",
+   "period": "1701-1800",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv, Munich, Gesandtschaft Wien 130",
+   "folio_note": "195 views, all looked at on contact sheets. About 1,300 groups, estimated by eye.",
+   "cls": "B",
+   "status": "Not read as a whole. The held table of torring1718 opens the one page tried (view 107, 81 of 87 groups, 31 Dec 2026).",
+   "why": "The first volume of the run whose 1719-1722 volumes are already targets (torring1718 and neighbours).",
+   "importance": 2,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored by the finder from the views opened; no key tested.",
+   "verify": "Transcribe the cipher pages (about views 106-131 first) and apply targets/torring1718/key.tsv; check each page at full size for words above the numbers.",
+   "links": [
+    {
+     "label": "METS of the volume (all images), Wien 130",
+     "href": "https://www.gda.bayern.de/mets/042a9b4c-ee7e-49db-9629-d260309761a6"
+    }
+   ],
+   "seen": "image",
+   "source": "Visual sweep (TAMIS), Brice Dudout",
+   "prior_art": "Vetted 31 Dec 2026; see the vetting block.",
+   "needs_archive_scan": "no",
+   "access_note": "Open images; view numbers are positions in the METS file.",
+   "credit": "dudout",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "BayHStA, Gesandtschaft Wien 130, https://www.gda.bayern.de/mets/042a9b4c-ee7e-49db-9629-d260309761a6",
+     "extent": "All 195 views looked at on contact sheets; views 107, 111 and 126 fetched at 2000 px and view 107 read. Number passages mostly in the letters of autumn 1718 (about views 106-131); many other views are in clear",
+     "cipher": "Three-digit groups, about 100 to 770, inside French letters. No words above the numbers on view 107, and none visible on the contact sheets; not every cipher page was opened at full size"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Gesandtschaft, Mörmann and Törring: no Bavarian Vienna record",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Mörmann, Törring, Bayer and Bavari: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Mörmann, Törring, Bayer and Bavari: nothing",
+     "edition": "No printed edition found by a web search for Mörmann, Törring, Malknecht and Wien; the catalogues of the great libraries were not searched",
+     "literature": "One web search (31 Dec 2026) gave only finding-aid records of the archive; no study of this cipher found"
+    },
+    "key_check": "Tried the table of targets/torring1718 on view 107: 81 of 87 groups have a value and the text reads as French (for example 353.341.538.586.369.619, \"l'irresolution de l'Empereur\")",
+    "duplicates": "known.py on \"Gesandtschaft Wien 130\": only this lead and the sweep that found it",
+    "key_held": "targets/torring1718/key.tsv, made from glossed letters of 1718 in Wien 129; tested on view 107 only, 81 of 87 groups",
+    "verdict": "open"
+   },
+   "repository": "bayhsta"
+  },
+  {
+   "id": 12903,
+   "counted": true,
+   "year": 1721,
+   "date": "1721-1722",
+   "title": "Bavarian legation in Vienna to Malknecht, 1721-1722: French drafts with number groups, no words above",
+   "correspondents": "Bavarian legation, Vienna (writer not named on the views read) → Malknecht",
+   "place": "Vienna",
+   "language": "French",
+   "region": "Germany",
+   "period": "1701-1800",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv, Munich, Gesandtschaft Wien 141",
+   "folio_note": "59 views, about 800 groups; view 049 read at 2000 px: no words above the numbers. Values mostly below 500, so probably another table than Wien 139-140.",
+   "cls": "C",
+   "status": "Not read as a whole. The held Mörmann table opens the one page tried (view 49, 97 of 99 groups, 31 Dec 2026).",
+   "why": "Drafts in the Mörmann code of 1719-1726, on the bishoprics of the Bavarian princes and the prevoté of Etting.",
+   "importance": 2,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored by the finder from the views opened; no key tested.",
+   "verify": "Transcribe views 32-52 and apply targets/moermann1726/key.tsv; settle who wrote the drafts.",
+   "links": [
+    {
+     "label": "METS of the volume (all images), Wien 141",
+     "href": "https://www.gda.bayern.de/mets/526ae8cc-789a-4e42-bbaf-57e37b3aae74"
+    }
+   ],
+   "seen": "image",
+   "source": "Visual sweep (TAMIS), Brice Dudout",
+   "prior_art": "Vetted 31 Dec 2026; see the vetting block.",
+   "needs_archive_scan": "no",
+   "access_note": "Open images; view numbers are positions in the METS file.",
+   "credit": "dudout",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "BayHStA, Gesandtschaft Wien 141, https://www.gda.bayern.de/mets/526ae8cc-789a-4e42-bbaf-57e37b3aae74",
+     "extent": "All 59 views looked at; views 49 and 52 read at 2000 px. Number passages at about views 32-33, 35-36, 39, 42 and 47-52, drafts of 1721-1722; the letters of Malknecht beside them are in clear",
+     "cipher": "Groups 10 to 1173 inside French drafts, corrected by the writer in clear. No words above the numbers on views 49 and 52"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Gesandtschaft, Mörmann and Törring: no Bavarian Vienna record",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Mörmann, Törring, Bayer and Bavari: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Mörmann, Törring, Bayer and Bavari: nothing",
+     "edition": "No printed edition found by a web search for Mörmann, Törring, Malknecht and Wien; the catalogues of the great libraries were not searched",
+     "literature": "One web search (31 Dec 2026) gave only finding-aid records of the archive; no study of this cipher found"
+    },
+    "key_check": "Tried the table of targets/moermann1726 on view 49: 97 of 99 groups have a value and the text reads as French (\"disposer de la prevote d'Etting\", \"le cardinal Spinola\"). The neighbouring moermann tables give nearly the same; torring1721 gives 40 of 99 and no sense",
+    "duplicates": "known.py on \"Gesandtschaft Wien 141\": only this lead and the sweep that found it",
+    "key_held": "targets/moermann1726/key.tsv (same system as moermann1719, moermann1724 and torring1726); tested on view 49 only, 97 of 99 groups",
+    "verdict": "open"
+   },
+   "repository": "bayhsta"
+  },
+  {
+   "id": 12904,
+   "counted": true,
+   "year": 1724,
+   "date": "1724",
+   "title": "Bavarian legation in Vienna: German drafts of 1724 in number groups, no words above",
+   "correspondents": "Mörmann legation (Vienna) → Munich",
+   "place": "Vienna",
+   "language": "German",
+   "region": "Germany",
+   "period": "1701-1800",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv, Munich, Gesandtschaft Wien 148",
+   "folio_note": "116 views, one view in six looked at; view 031 at 2000 px: no words above the numbers.",
+   "cls": "B",
+   "status": "Not read as a whole. The held Mörmann table opens the one page tried (view 31, 48 of 51 groups, 31 Dec 2026).",
+   "why": "Fills the gap between two volumes already read.",
+   "importance": 2,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored by the finder from the views opened; no key tested.",
+   "verify": "Look at every view, transcribe the cipher pages and apply targets/moermann1726/key.tsv.",
+   "links": [
+    {
+     "label": "METS of the volume (all images), Wien 148",
+     "href": "https://www.gda.bayern.de/mets/312ead6d-f2dd-4a8d-8643-b65f36be0727"
+    }
+   ],
+   "seen": "image",
+   "source": "Visual sweep (TAMIS), Brice Dudout",
+   "prior_art": "Vetted 31 Dec 2026; see the vetting block.",
+   "needs_archive_scan": "no",
+   "access_note": "Open images; view numbers are positions in the METS file.",
+   "credit": "dudout",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "BayHStA, Gesandtschaft Wien 148, https://www.gda.bayern.de/mets/312ead6d-f2dd-4a8d-8643-b65f36be0727",
+     "extent": "View 31 seen at 2000 px, about 50 groups after clear text. The rest of the volume (116 views) was only sampled by the finder, one view in six",
+     "cipher": "Groups 11 to 1125 inside a German page. No words above the numbers on view 31"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Gesandtschaft, Mörmann and Törring: no Bavarian Vienna record",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Mörmann, Törring, Bayer and Bavari: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Mörmann, Törring, Bayer and Bavari: nothing",
+     "edition": "No printed edition found by a web search for Mörmann, Törring, Malknecht and Wien; the catalogues of the great libraries were not searched",
+     "literature": "One web search (31 Dec 2026) gave only finding-aid records of the archive; no study of this cipher found"
+    },
+    "key_check": "Tried the table of targets/moermann1726 on view 31: 48 of 51 groups have a value and the text reads as German (\"wolte dieselbige zu dem hof zu münchen kommen\")",
+    "duplicates": "known.py on \"Gesandtschaft Wien 148\": only this lead and the sweep that found it",
+    "key_held": "targets/moermann1726/key.tsv; tested on view 31 only, 48 of 51 groups",
+    "verdict": "open"
+   },
+   "repository": "bayhsta"
+  },
+  {
+   "id": 12905,
+   "counted": true,
+   "year": 1726,
+   "date": "1726",
+   "title": "Bavarian legation in Vienna 1726: German draft with a few lines in number groups, no words above (view 097)",
+   "correspondents": "Bavarian legation in Vienna",
+   "place": "Vienna",
+   "language": "German",
+   "region": "Germany",
+   "period": "1701-1800",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv, Munich, Gesandtschaft Wien 163",
+   "folio_note": "View 097 only, about 58 groups. View 007, a French piece, has its decipherment above the numbers and is not counted. 286 views, one view in six looked at by the finder.",
+   "cls": "B",
+   "status": "Not written up. The held Mörmann table gives a value for every group of view 97 (31 Dec 2026).",
+   "why": "Small; belongs to the Mörmann run of 1726.",
+   "importance": 1,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored by the finder from the views opened; no key tested.",
+   "verify": "Look at the other views; transcribe view 97 and apply targets/moermann1726/key.tsv.",
+   "links": [
+    {
+     "label": "METS of the volume (all images), Wien 163",
+     "href": "https://www.gda.bayern.de/mets/d7e908ee-32b9-408a-9b69-a2126de596bb"
+    }
+   ],
+   "seen": "image",
+   "source": "Visual sweep (TAMIS), Brice Dudout",
+   "prior_art": "Vetted 31 Dec 2026; see the vetting block.",
+   "needs_archive_scan": "no",
+   "access_note": "Open images; view numbers are positions in the METS file.",
+   "credit": "dudout",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "BayHStA, Gesandtschaft Wien 163, https://www.gda.bayern.de/mets/d7e908ee-32b9-408a-9b69-a2126de596bb",
+     "extent": "Views 7 and 97 seen at 2000 px. View 7 (French) has its decipherment written above the numbers; view 97 (German draft) has none, about 58 groups. The rest of the volume (286 views) was only sampled by the finder, one view in six",
+     "cipher": "Groups 16 to 1121 inside a German draft on view 97, bare"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Gesandtschaft, Mörmann and Törring: no Bavarian Vienna record",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Mörmann, Törring, Bayer and Bavari: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Mörmann, Törring, Bayer and Bavari: nothing",
+     "edition": "No printed edition found by a web search for Mörmann, Törring, Malknecht and Wien; the catalogues of the great libraries were not searched",
+     "literature": "One web search (31 Dec 2026) gave only finding-aid records of the archive; no study of this cipher found"
+    },
+    "key_check": "Tried the table of targets/moermann1726 on view 97: all 58 groups have a value and the text reads as German (\"französischer Pottschafter\", \"Saint-Saphorin\", \"zwelften articel\")",
+    "duplicates": "known.py on \"Gesandtschaft Wien 163\": only this lead and the sweep that found it",
+    "key_held": "targets/moermann1726/key.tsv; tested on view 97 (58 of 58 groups) and on the glossed view 7 (51 of 54)",
+    "verdict": "open",
+    "key_in_volume": "The words written above the numbers on view 7 give values in the same table; they were compared with the held table, not made into a key"
+   },
+   "repository": "bayhsta"
+  },
+  {
+   "id": 12916,
+   "counted": true,
+   "year": 1701,
+   "date": "March-April 1701 (from the inventory unit)",
+   "title": "States General, secret resolution on writing to the resident Famars, March-April 1701: one page in numbers",
+   "correspondents": "States General, The Hague → resident Famars (minute of a resolution, not the letter)",
+   "place": "The Hague",
+   "language": "Dutch",
+   "region": "Low Countries",
+   "period": "1701-1800",
+   "shelfmark": "Nationaal Archief, States General, NL-HaNA 1.01.02 inv. 4105, scan 396",
+   "folio_note": "One page, about 36 lines with a marginal insertion. The marks above the numbers are bars and signs, not words.",
+   "cls": "C",
+   "status": "Not attempted. A clear copy was not found, but the bundles were not searched.",
+   "why": "An outgoing despatch on the eve of the War of the Spanish Succession.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored by the finder from the views opened; no key tested.",
+   "verify": "Open the secret resolutions of 1701 (inv. 4611; index in 1.01.02) for a clear copy; look for the key of the legation in Portugal.",
+   "links": [
+    {
+     "label": "Scan 396",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/4105/file/NL-HaNA_1.01.02_4105_0396"
+    }
+   ],
+   "seen": "image",
+   "source": "Visual sweep (TAMIS), Brice Dudout",
+   "prior_art": "Vetted 31 Dec 2026; see the vetting block.",
+   "needs_archive_scan": "no",
+   "access_note": "",
+   "credit": "dudout",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Nationaal Archief, NL-HaNA 1.01.02 inv. 4105, scan 396 (and 395, 397)",
+     "extent": "One page: about 36 lines of numbers and a marginal insertion; scans 395 and 397 carry no cipher",
+     "cipher": "Numbers 1 to 398 with commas, many with a bar or mark above. Opens in clear Dutch: \"Is naer voorgaende deliberatie goedgevonden ende verstaen, dat den resident Famars sal werden aengeschreven\". No words above the numbers"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for 1.01.02, Famars and inventory 4105: other States General numbers only, not this one",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Famars: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Famars: nothing",
+     "edition": "No edition found. The register of secret resolutions of 1701 (inv. 4611) is online and may hold the same resolution in clear; it was not opened",
+     "literature": "One web search (31 Dec 2026) found index pages of the secret resolutions of 1701 that name Famars under Portugal, no reading of this page"
+    },
+    "key_check": "No key looked for in the archive; no held Dutch table of 1701 was tried",
+    "duplicates": "known.py on \"Famars\" and \"inv. 4105\": only this lead and the sweep that found it",
+    "verdict": "open"
+   },
+   "repository": "nanl"
+  },
+  {
+   "id": 12917,
+   "counted": true,
+   "year": 1691,
+   "date": "14 January 1691 (received 17 January)",
+   "title": "Prince of Waldeck to the States General, Maastricht, 14 January 1691: half a page in cipher",
+   "correspondents": "Prince of Waldeck and the States General",
+   "place": "The Hague",
+   "language": "Dutch or French (not settled)",
+   "region": "Low Countries",
+   "period": "1651-1700",
+   "shelfmark": "Nationaal Archief, States General, NL-HaNA 1.01.02 inv. 4048, scan 131",
+   "folio_note": "Half a page, about 17 lines. Scans 124-138 opened by the finder; only 131 carries cipher.",
+   "cls": "B",
+   "status": "Not attempted. Clear copies of Waldeck letters of 3, 5, 12, 16 and 19 January 1691 are in inv. 11689, scans 4-13; none has been matched to this page.",
+   "why": "A clear text may exist, which would give the key.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored by the finder from the views opened; no key tested.",
+   "verify": "Match the page to the clear copies in inv. 11689 first. waldeck1655 is another cipher.",
+   "links": [
+    {
+     "label": "Scan 131",
+     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/4048/file/NL-HaNA_1.01.02_4048_0131"
+    }
+   ],
+   "seen": "image",
+   "source": "Visual sweep (TAMIS), Brice Dudout",
+   "prior_art": "Vetted 31 Dec 2026; see the vetting block.",
+   "needs_archive_scan": "no",
+   "access_note": "",
+   "credit": "dudout",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Nationaal Archief, NL-HaNA 1.01.02 inv. 4048, scan 131 (and 129, 130, 132)",
+     "extent": "Half a page, about 17 lines of numbers; scans 129, 130 and 132 carry no cipher",
+     "cipher": "Numbers up to 968 with marks above some of them; no words above the numbers. The cover reads \"Secreet, Mercurij den 17 January 1691, Missive Prins van Waldeck\"; scan 129 notes a missive of the Prince written at Maastricht on the 14th"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Waldeck, 1.01.02 and inventory 4048: no such record",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Waldeck: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Waldeck: nothing",
+     "edition": "No edition with this missive found by a web search; the printed Waldeck and Heinsius correspondences were not opened",
+     "literature": "One web search (31 Dec 2026): other Waldeck letters of 1689-1692 are listed, none of 14 January 1691 and no reading"
+    },
+    "key_check": "No key found. Clear copies of Waldeck letters of 12 and 16 January 1691 are in inv. 11689, scans 4-13 (finder); none is matched to this page",
+    "duplicates": "known.py on \"Waldeck\" and \"inv. 4048\": the only Waldeck cipher in the catalogue is of 1744, another prince and code",
+    "verdict": "open"
+   },
+   "repository": "nanl"
+  },
+  {
+   "id": 12932,
+   "counted": true,
+   "year": 1516,
+   "date": "14 December 1516",
+   "title": "Thomas Spinelly to Wolsey, Brussels, 14 December 1516: seven lines in signs, undeciphered in the calendar",
+   "correspondents": "Thomas Spinelly → Thomas Wolsey",
+   "place": "Brussels",
+   "language": "English",
+   "region": "England",
+   "period": "1497-1559",
+   "shelfmark": "British Library, Cotton MS Galba B VI, f. 102r (old f. 84)",
+   "folio_note": "Seven lines at the head of f. 102r; the letter begins on the leaf before. The scan is view 219.",
+   "cls": "A",
+   "status": "Not read. Brewer left the passage undeciphered; the alphabet of spinelly1516 looks like the same one.",
+   "why": "The one passage of this volume that the calendar gives as undeciphered, by a writer whose alphabet is held.",
+   "importance": 3,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored by the finder from the views opened; no key tested.",
+   "verify": "Transcribe the seven lines and apply the alphabet of targets/spinelly1516.",
+   "links": [
+    {
+     "label": "British Library archives catalogue",
+     "href": "https://searcharchives.bl.uk/"
+    }
+   ],
+   "seen": "image",
+   "source": "Visual sweep (TAMIS), Brice Dudout",
+   "prior_art": "Vetted 31 Dec 2026; see the vetting block.",
+   "needs_archive_scan": "no",
+   "access_note": "Images seen online for private study; the link is to the library catalogue, not to the leaf.",
+   "credit": "dudout",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "British Library, Cotton MS Galba B VI, f. 102r (old f. 84), view 219 of the IIIF manifest vdc_100176987055.0x000001",
+     "extent": "Seven lines of cipher at the head of the page, the rest of the letter in clear English; seen at 1000 px. Views 285-288, 399-400 and 409 were opened too and are read already",
+     "cipher": "Invented signs with word division, a few word signs. No words between the lines"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Galba: records for B III and B V (Spinelly, Tunstall), none for B VI",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Galba and Spinel: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Galba and Spinel: nothing on this volume",
+     "edition": "Letters and Papers of Henry VIII, vol. II, no. 2672 (Galba B VI 83, 14 Dec 1516) prints a summary and says \"one passage in cipher, undeciphered\"",
+     "literature": "One web search (31 Dec 2026) and the printed calendar; no later reading found. The biography of Spinelly was not searched for"
+    },
+    "key_check": "The alphabet of targets/spinelly1516 fits words tried by eye: \"and\", \"the\", \"how\". The passage was not transcribed",
+    "duplicates": "Shelfmark known only from targets/schiner1516, which mentions it. The other passages first listed here are taken out: ff. 134-135 is Tunstal, 11 Jan 1517 (L&P II 2765, deciphered by Tuke); ff. 189v-190 is Spinelly, 19 June 1520 (L&P III 879, deciphered by Tuke); f. 194v is Spinelly, 27 June 1520 (L&P III 883, the cipher paragraph is printed)",
+    "key_held": "targets/spinelly1516, the alphabet of his letter of 1 February 1517; a few words tried by eye, not a full test",
+    "verdict": "open"
+   },
+   "repository": "bl"
+  },
+  {
    "id": 12974,
    "counted": true,
    "period": "unknown",
@@ -577571,6 +577975,616 @@
    "repository": "unidentified"
   },
   {
+   "id": 13131,
+   "counted": true,
+   "year": 1899,
+   "date": "1899-09-13",
+   "title": "Le Journal personal notice headed 10., 1899-09-13",
+   "correspondents": "Unidentified; headed 10.",
+   "place": "Paris, France",
+   "language": "unknown, probably French",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), BnF JOD-220, 1899-09-13, p. 4 (bpt6k7622617c)",
+   "folio_note": "Ad niml mooomj dmlljm lmk ja jra imifl lm nxmljik. Dada lilgjm htmkimm rieiak.",
+   "cls": "C",
+   "status": "No reading known. Bryce Adams with Antigravity (Gemini) ran solvers for shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); those runs were not repeated here.",
+   "why": "Unread private notice in a newspaper column that was not swept before.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "63 letters, 16 different.",
+   "verify": "A second reader should compare the letters with the page.",
+   "links": [
+    {
+     "label": "Gallica, 1899-09-13",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7622617c/f4.item"
+    }
+   ],
+   "seen": "image",
+   "source": "Bryce Adams, sweep of French newspapers, issue #4886 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: page numbers searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana, GL and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica, Le Journal (Paris), BnF JOD-220, 1899-09-13, p. 4 (bpt6k7622617c)",
+     "extent": "One notice, 63 letters, 16 different; text compared with the page image on 31 Dec 2026",
+     "cipher": "Private notice in one letter alphabet, words divided. No decipherment on the page"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Le Journal: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search on ciphered notices in Le Journal (31 Dec 2026) found studies of Le Figaro and Le Temps only, nothing on this notice"
+    },
+    "key_check": "No key found. The finder ran shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); not repeated here",
+    "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
+    "verdict": "open"
+   },
+   "repository": "bnf"
+  },
+  {
+   "id": 13132,
+   "counted": true,
+   "year": 1899,
+   "date": "1899-10-04",
+   "title": "Le Journal personal notice headed Rr., 1899-10-04",
+   "correspondents": "Unidentified; headed Rr.",
+   "place": "Paris, France",
+   "language": "unknown, probably French",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), BnF JOD-220, 1899-10-04, p. 4 (bpt6k7622638j)",
+   "folio_note": "V. amie faei3t4 : ufdp. Fcp. fz5geta4i2 Vc1x6pdz 4cfbee3. R4doz71tp2da4g.",
+   "cls": "C",
+   "status": "No reading known. Bryce Adams with Antigravity (Gemini) ran solvers for shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); those runs were not repeated here.",
+   "why": "Unread private notice in a newspaper column that was not swept before.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "53 letters and figures, 23 different; the last figure of the first line is cut at the margin.",
+   "verify": "A second reader should compare the letters with the page.",
+   "links": [
+    {
+     "label": "Gallica, 1899-10-04",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7622638j/f4.item"
+    }
+   ],
+   "seen": "image",
+   "source": "Bryce Adams, sweep of French newspapers, issue #4886 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: page numbers searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana, GL and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica, Le Journal (Paris), BnF JOD-220, 1899-10-04, p. 4 (bpt6k7622638j)",
+     "extent": "One notice, 53 letters and figures, 23 different; text compared with the page image on 31 Dec 2026",
+     "cipher": "Private notice in letters mixed with figures; the last figure of the first line is cut at the margin and doubtful. No decipherment on the page"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Le Journal: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search on ciphered notices in Le Journal (31 Dec 2026) found studies of Le Figaro and Le Temps only, nothing on this notice"
+    },
+    "key_check": "No key found. The finder ran shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); not repeated here",
+    "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
+    "verdict": "open"
+   },
+   "repository": "bnf"
+  },
+  {
+   "id": 13134,
+   "counted": true,
+   "year": 1899,
+   "date": "1899-11-08",
+   "title": "Le Journal personal notice headed 7., 1899-11-08",
+   "correspondents": "Unidentified; headed 7.",
+   "place": "Paris, France",
+   "language": "unknown, probably French",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), BnF JOD-220, 1899-11-08, p. 4 (bpt6k76226730)",
+   "folio_note": "Jheflo scfefnodj omhsh k L. sdsygfp kfjho odshesj jkneho do fodio gkk jo holesl is kseo.",
+   "cls": "C",
+   "status": "No reading known. Bryce Adams with Antigravity (Gemini) ran solvers for shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); those runs were not repeated here.",
+   "why": "Unread private notice in a newspaper column that was not swept before.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "71 letters. The contributor joins it with 17 of 18 November; the letter counts differ (o often here, t often there), so one key is not shown.",
+   "verify": "A second reader should compare the letters with the page.",
+   "links": [
+    {
+     "label": "Gallica, 1899-11-08",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76226730/f4.item"
+    }
+   ],
+   "seen": "image",
+   "source": "Bryce Adams, sweep of French newspapers, issue #4886 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: page numbers searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana, GL and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica, Le Journal (Paris), BnF JOD-220, 1899-11-08, p. 4 (bpt6k76226730)",
+     "extent": "One notice, 71 letters. The contributor joins it with 17 of 18 November; text compared with the page image on 31 Dec 2026",
+     "cipher": "Private notice in letters, words divided. No decipherment on the page"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Le Journal: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search on ciphered notices in Le Journal (31 Dec 2026) found studies of Le Figaro and Le Temps only, nothing on this notice"
+    },
+    "key_check": "No key found. The finder ran shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); not repeated here",
+    "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
+    "verdict": "open"
+   },
+   "repository": "bnf"
+  },
+  {
+   "id": 13135,
+   "counted": true,
+   "year": 1899,
+   "date": "1899-11-18",
+   "title": "Le Journal personal notice headed 17, 1899-11-18",
+   "correspondents": "Unidentified; headed 17",
+   "place": "Paris, France",
+   "language": "unknown, probably French",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), BnF JOD-220, 1899-11-18, p. 4 (bpt6k7622683c)",
+   "folio_note": "ct hms pvtkki vs us hklst veff kfhk vtjjco tekhi lsty begqi dkyi jes omhsd dekltdj us rtkhofit jt vsct jkseht.",
+   "cls": "C",
+   "status": "No reading known. Bryce Adams with Antigravity (Gemini) ran solvers for shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); those runs were not repeated here.",
+   "why": "Unread private notice in a newspaper column that was not swept before.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 4,
+   "score_note": "89 letters. See the lead for 7.",
+   "verify": "A second reader should compare the letters with the page.",
+   "links": [
+    {
+     "label": "Gallica, 1899-11-18",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7622683c/f4.item"
+    }
+   ],
+   "seen": "image",
+   "source": "Bryce Adams, sweep of French newspapers, issue #4886 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: page numbers searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana, GL and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica, Le Journal (Paris), BnF JOD-220, 1899-11-18, p. 4 (bpt6k7622683c)",
+     "extent": "One notice, 89 letters. See the lead for 7; text compared with the page image on 31 Dec 2026",
+     "cipher": "Private notice in letters, words divided. No decipherment on the page"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Le Journal: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search on ciphered notices in Le Journal (31 Dec 2026) found studies of Le Figaro and Le Temps only, nothing on this notice"
+    },
+    "key_check": "No key found. The finder ran shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); not repeated here",
+    "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
+    "verdict": "open"
+   },
+   "repository": "bnf"
+  },
+  {
+   "id": 13136,
+   "counted": true,
+   "year": 1899,
+   "date": "1899-12-06",
+   "title": "Le Journal personal notice headed 2., 1899-12-06",
+   "correspondents": "Unidentified; headed 2.",
+   "place": "Paris, France",
+   "language": "unknown, probably French",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), BnF JOD-220, 1899-12-06, p. 4 (bpt6k7622701v)",
+   "folio_note": "Bpgnttdoapoaudtpgpnjapiiojeajhltypcpchdtselhta pjghtyegjopcipngtgpilgmph(1)mlthpgtdj.",
+   "cls": "C",
+   "status": "No reading known. Bryce Adams with Antigravity (Gemini) ran solvers for shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); those runs were not repeated here.",
+   "why": "Unread private notice in a newspaper column that was not swept before.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "About 80 letters without word breaks.",
+   "verify": "A second reader should compare the letters with the page.",
+   "links": [
+    {
+     "label": "Gallica, 1899-12-06",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7622701v/f4.item"
+    }
+   ],
+   "seen": "image",
+   "source": "Bryce Adams, sweep of French newspapers, issue #4886 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: page numbers searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana, GL and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica, Le Journal (Paris), BnF JOD-220, 1899-12-06, p. 4 (bpt6k7622701v)",
+     "extent": "One notice, About 80 letters without word breaks; text compared with the page image on 31 Dec 2026",
+     "cipher": "Private notice in letters run together, one figure in brackets. No decipherment on the page"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Le Journal: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search on ciphered notices in Le Journal (31 Dec 2026) found studies of Le Figaro and Le Temps only, nothing on this notice"
+    },
+    "key_check": "No key found. The finder ran shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); not repeated here",
+    "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
+    "verdict": "open"
+   },
+   "repository": "bnf"
+  },
+  {
+   "id": 13137,
+   "counted": true,
+   "year": 1900,
+   "date": "1900-01-31",
+   "title": "Le Journal personal notice headed 28, 1900-01-31",
+   "correspondents": "Unidentified; headed 28",
+   "place": "Paris, France",
+   "language": "unknown, probably French",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), BnF JOD-220, 1900-01-31, p. 6 (bpt6k76252101)",
+   "folio_note": "furafqpiuaeiuqhqqofug man hfquadcfhhmahfmjcui cirg hmyqhgfqnmugqfscipqhmyu.",
+   "cls": "C",
+   "status": "No reading known. Bryce Adams with Antigravity (Gemini) ran solvers for shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); those runs were not repeated here.",
+   "why": "Unread private notice in a newspaper column that was not swept before.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "About 70 letters; the letter counts are close to French moved by a shift, so a transposition with a shift is possible.",
+   "verify": "A second reader should compare the letters with the page.",
+   "links": [
+    {
+     "label": "Gallica, 1900-01-31",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76252101/f6.item"
+    }
+   ],
+   "seen": "image",
+   "source": "Bryce Adams, sweep of French newspapers, issue #4886 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: page numbers searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana, GL and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica, Le Journal (Paris), BnF JOD-220, 1900-01-31, p. 6 (bpt6k76252101)",
+     "extent": "One notice, About 70 letters; text compared with the page image on 31 Dec 2026",
+     "cipher": "Private notice in letters in long groups. No decipherment on the page"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Le Journal: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Le Journal: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search on ciphered notices in Le Journal (31 Dec 2026) found studies of Le Figaro and Le Temps only, nothing on this notice"
+    },
+    "key_check": "No key found. The finder ran shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); not repeated here",
+    "duplicates": "The words of the notice searched in the repository: only this lead and the two candidate files it came from",
+    "verdict": "open"
+   },
+   "repository": "bnf"
+  },
+  {
+   "id": 13139,
+   "counted": true,
+   "year": 1902,
+   "date": "1902-06-12 and 1902-06-14",
+   "title": "La Lanterne personal notice headed M-37989778, signed Arpx, 1902-06-12",
+   "correspondents": "Unidentified; headed M-37989778, signed Arpx",
+   "place": "Paris, France",
+   "language": "unknown, probably French",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "La Lanterne (Paris), BnF JOD-54, 1902-06-12, p. 4 (bpt6k7508243j) and 1902-06-14, p. 4 (bpt6k7508244z)",
+   "folio_note": "Arerert xan Karet beryc ditema qrzae gtfxz mpjo sopi df ertjst ef nzpo obxert ripi. Arpx.",
+   "cls": "C",
+   "status": "No reading known. Bryce Adams with Antigravity (Gemini) ran solvers for shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); those runs were not repeated here.",
+   "why": "Unread private notice in a newspaper column that was not swept before.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "72 letters, printed twice.",
+   "verify": "A second reader should compare the letters with the page.",
+   "links": [
+    {
+     "label": "Gallica, 1902-06-12",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7508243j/f4.item"
+    },
+    {
+     "label": "Gallica, 1902-06-14",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7508244z/f4.item"
+    }
+   ],
+   "seen": "image",
+   "source": "Bryce Adams, sweep of French newspapers, issue #4886 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: page numbers searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana, GL and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica, La Lanterne (Paris), BnF JOD-54, 1902-06-12, p. 4 (bpt6k7508243j) and 1902-06-14, p. 4 (bpt6k7508244z)",
+     "extent": "One notice printed twice. The text of 12 June was compared with the page; on 14 June only the left part was opened (heading, first and last words), and it agrees",
+     "cipher": "Private notice in letters, words divided, signed Arpx. No decipherment on the page"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Lanterne: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Lanterne: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Lanterne: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search on ciphered notices in the French press (31 Dec 2026) found nothing on La Lanterne"
+    },
+    "key_check": "No key found. The finder ran shifts, one-letter keys, periodic keys and transpositions without result (issue #4886); not repeated here",
+    "duplicates": "The words of the notice searched in the repository: only this lead and the candidate files it came from",
+    "verdict": "open"
+   },
+   "repository": "bnf"
+  },
+  {
+   "id": 13141,
+   "counted": true,
+   "place": "Gothenburg, Sweden",
+   "region": "Scandinavia",
+   "period": "1801-1900",
+   "cls": "C",
+   "seen": "image",
+   "year": 1876,
+   "date": "1876-11-04, 1876-11-17 and 1876-12-07",
+   "title": "Göteborgsposten personal notices headed \"99!\", signed \"80.\", November and December 1876",
+   "correspondents": "Unidentified; \"99\" and \"80.\"",
+   "language": "unknown, probably Swedish",
+   "shelfmark": "Göteborgsposten, Kungliga biblioteket: 1876-11-04, p. 3 (dark-7064829); 1876-11-17, p. 4 (dark-7064819); 1876-12-07, p. 3 (dark-7064800)",
+   "folio_note": "4 Nov: 4.29.5. - 10.21.31. - 1.80.7. - 7.1.6. - Gf. - 1.1.6. - 1.23.5. - 7.3 7. - 3.5.25. - 5.1.9. - 10.78.13. 421.30, 1.1.5. - 10.1.3. - 1.1.6. - 4.1.7. 8.1.9. - å. - 2.5 19. - 7.8.7. - 3.5.19. The two longer notices are in issue #5123.",
+   "status": "No reading known. Groups of three numbers, about 175 in three notices.",
+   "why": "The shape of the groups suggests a book cipher (this is a guess). The signature 80. is also a code number in the notices of Hjalmar and Dea in the same newspaper (deagoteborg1876a, deagoteborg1876b); this is a hint, not a proof.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "If it is a book cipher, the book must be found; 4,2,5 stands six times and 7,1,7 five times.",
+   "verify": "The notice of 4 November 1876 was compared with the page by an AI agent and agrees. The two longer notices were not compared.",
+   "links": [
+    {
+     "label": "KB, 1876-11-04",
+     "href": "https://data.kb.se/dark-7064829/part/1/page/3"
+    },
+    {
+     "label": "KB, 1876-11-17",
+     "href": "https://data.kb.se/dark-7064819/part/1/page/4"
+    },
+    {
+     "label": "KB, 1876-12-07",
+     "href": "https://data.kb.se/dark-7064800/part/1/page/3"
+    }
+   ],
+   "source": "Bryce Adams, issue #5123",
+   "prior_art": "29 Dec 2026: the newspaper name and the notice were searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Kungliga biblioteket, data.kb.se, 1876-11-04, p. 3 (dark-7064829); 1876-11-17, p. 4 (dark-7064819); 1876-12-07, p. 3 (dark-7064800)",
+     "extent": "Three notices, about 175 groups; all three compared with the page images on 31 Dec 2026",
+     "cipher": "Groups of three numbers with points, a few letters among them. No decipherment on the pages"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Göteborg: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Göteborg: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Göteborg: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "Not searched on the web beyond the Swedish query made for Öresundsposten (31 Dec 2026), which gave nothing on these notices"
+    },
+    "key_check": "No key found. The form (three numbers) suggests a book or a dictionary; no book tried",
+    "duplicates": "The newspaper name searched in the repository: only this lead and the candidate file it came from",
+    "verdict": "open"
+   },
+   "repository": "kb-se"
+  },
+  {
+   "id": 13142,
+   "counted": true,
+   "place": "Helsingborg, Sweden",
+   "region": "Scandinavia",
+   "period": "1801-1900",
+   "cls": "C",
+   "seen": "image",
+   "year": 1851,
+   "date": "1851-01-04 and 1851-03-29",
+   "title": "Öresundsposten, two notices of the society Broderenigheten in cipher, 1851",
+   "correspondents": "Sällskapet Broderenigheten, Helsingborg, to its members",
+   "language": "unknown, probably Swedish",
+   "shelfmark": "Öresundsposten, Kungliga biblioteket: 1851-01-04, no. 1, p. 4 (dark-15084562); 1851-03-29, no. 21, p. 4 (dark-15084567)",
+   "folio_note": "4 Jan: TAEMOGOLHAECTABEUOAKHAXND6ENTSRMÖKAINMTSÅ. / 29 Mar: ESRÄNOSFNEEPAÖDARTMSMLASVTOSEÄTMUTPOSTLRHTISRKSLA",
+   "status": "No reading known. The contributor tried a list of methods without result (issue #5146); those runs were not repeated here.",
+   "why": "A club cipher that the Swedish press wrote about at the time (Post- och inrikes tidningar, 4 April 1851; Bore, 7 April 1851; reported by the contributor). The notice of 28 December 1850 is only written backwards.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "41 and 49 signs. The letter counts look like Swedish, so a change of letter order is likely. Such short texts can give many false answers: a solution must explain both with one rule.",
+   "verify": "The notice of 4 January 1851 was compared with the page by an AI agent and agrees, with the figure 6. The notice of 29 March was not compared.",
+   "links": [
+    {
+     "label": "KB, 1851-01-04",
+     "href": "https://data.kb.se/dark-15084562/part/1/page/4"
+    },
+    {
+     "label": "KB, 1851-03-29",
+     "href": "https://data.kb.se/dark-15084567/part/1/page/4"
+    }
+   ],
+   "source": "Bryce Adams, issue #5146",
+   "prior_art": "29 Dec 2026: the newspaper name and the notice were searched in catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and ww1ciphers were not searched for these notices.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "scan",
+     "where": "Kungliga biblioteket, data.kb.se, 1851-01-04, no. 1, p. 4 (dark-15084562); 1851-03-29, no. 21, p. 4 (dark-15084567)",
+     "extent": "Two notices, about 40 and 48 letters; both compared with the page images on 31 Dec 2026",
+     "cipher": "Capital letters run together, with Å, Ä and Ö. No decipherment on the pages"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for resund: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for resund: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for resund: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search for Broderenigheten and Helsingborg (31 Dec 2026) found nothing. Issue #5146 cites a reprint in Post- och inrikes tidningar, 4 Apr 1851, and remarks in Bore, 7 Apr 1851, with no solution"
+    },
+    "key_check": "No key found. The letter counts look like Swedish in changed order; the methods of issue #5146 gave no reading and were not repeated",
+    "duplicates": "known.py on \"Broderenigheten\": only this lead and the sweep it came from",
+    "verdict": "open"
+   },
+   "repository": "kb-se"
+  },
+  {
+   "id": 13144,
+   "counted": true,
+   "year": 1908,
+   "date": "9 January 1908",
+   "title": "C. in Nuevo Mundo, 9 January 1908, p. 30: twelve cipher groups, then \"conseguiremos. Siempre—C.\"",
+   "correspondents": "not known",
+   "place": "Madrid (magazine)",
+   "language": "Spanish",
+   "region": "Spain",
+   "period": "1901-1950",
+   "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 9 January 1908, p. 30",
+   "folio_note": "Ermnñ arsizi foimr biproz dujra rsrmn iarllo, rñdzj pndll ñnllz ipjiz llimi conseguiremos. Siempre—C.",
+   "cls": "C",
+   "status": "Not opened by the keys of C. (1907) or Radamés, nor by the simple keys the finder tried.",
+   "why": "The same page of this magazine carried two other ciphers that are now deciphered (targets/nuevomundo1907, targets/nuevomundo1908).",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Short text; one notice.",
+   "verify": "Look for more notices of the same writer in Nuevo Mundo, 1907 to 1909.",
+   "links": [
+    {
+     "label": "Nuevo Mundo (Madrid), 9 January 1908, p. 30",
+     "href": "https://hemerotecadigital.bne.es/hd/es/viewer?id=532fc843-2a2c-45f0-9e38-78c030341561&page=30"
+    }
+   ],
+   "seen": "image",
+   "source": "Carlos Ortega (coforfe), issue #5199 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and print were not searched.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "facsimile",
+     "where": "Clipping of the page made by the contributor from BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 9 January 1908, p. 30",
+     "extent": "One notice; its text compared with the clipping on 31 Dec 2026. The page itself could not be opened: the library site was behind a security check",
+     "cipher": "Groups of letters with ñ; ends in clear \"conseguiremos. Siempre—C.\". No decipherment on the clipping"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Nuevo Mundo: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Nuevo Mundo: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Nuevo Mundo: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search for ciphered notices in Nuevo Mundo, 1908 (31 Dec 2026), found nothing"
+    },
+    "key_check": "The keys held for C. (1907) and Radamés do not open it, nor the simple keys the finder tried",
+    "duplicates": "known.py on \"Nuevo Mundo\": other notices of the paper, none with this text",
+    "verdict": "open"
+   },
+   "repository": "bne"
+  },
+  {
+   "id": 13145,
+   "counted": true,
+   "year": 1908,
+   "date": "23 January 1908",
+   "title": "Unsigned notice in Nuevo Mundo, 23 January 1908, p. 30: fifteen cipher groups",
+   "correspondents": "not known",
+   "place": "Madrid (magazine)",
+   "language": "Spanish (presumed)",
+   "region": "Spain",
+   "period": "1901-1950",
+   "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 23 January 1908, p. 30",
+   "folio_note": "Rñpnr oadsi orpru jrerg izaü(?) zqdñn izifo nozdñ dydñl ldzrd zirñs orñnd llmra jpion xdtuc.",
+   "cls": "C",
+   "status": "Not opened by the keys of C. (1907) or Radamés, nor by the simple keys the finder tried. The last letter of izaü may be ü or ñ.",
+   "why": "The same page of this magazine carried two other ciphers that are now deciphered (targets/nuevomundo1907, targets/nuevomundo1908).",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Short text; one notice.",
+   "verify": "Look for more notices of the same writer in Nuevo Mundo, 1907 to 1909.",
+   "links": [
+    {
+     "label": "Nuevo Mundo (Madrid), 23 January 1908, p. 30",
+     "href": "https://hemerotecadigital.bne.es/hd/es/viewer?id=f1bfdede-d348-4c2b-af0e-d7f4eeeb4654&page=30"
+    }
+   ],
+   "seen": "image",
+   "source": "Carlos Ortega (coforfe), issue #5199 (CC BY 4.0)",
+   "prior_art": "29 Dec 2026: catalogue.json, leads.json, targets/ and research/ of this repository; no entry. DECODE, Cryptiana and print were not searched.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "facsimile",
+     "where": "Clipping of the page made by the contributor from BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 23 January 1908, p. 30",
+     "extent": "One notice; its text compared with the clipping on 31 Dec 2026. The page itself could not be opened: the library site was behind a security check",
+     "cipher": "Groups of letters with ñ; the last letter of \"izaü\" may be ü or ñ. No decipherment on the clipping"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Nuevo Mundo: no newspaper record of this kind",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Nuevo Mundo: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Nuevo Mundo: nothing",
+     "edition": "No solution or explanation printed beside the notice; later issues of the paper were not read through",
+     "literature": "One web search for ciphered notices in Nuevo Mundo, 1908 (31 Dec 2026), found nothing"
+    },
+    "key_check": "The keys held for C. (1907) and Radamés do not open it, nor the simple keys the finder tried",
+    "duplicates": "known.py on \"Nuevo Mundo\": other notices of the paper, none with this text",
+    "verdict": "open"
+   },
+   "repository": "bne"
+  },
+  {
    "id": 13146,
    "title": "Telegram from Horta to the Minister of the Interior, 5 August 1911, on the American school ship Itasca, with a coded ending",
    "year": 1911,
@@ -579235,6 +580249,218 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf"
+  },
+  {
+   "id": 13169,
+   "counted": true,
+   "year": 1864,
+   "date": "8 June 1864",
+   "title": "Pollaky's numerical notice in The Times, A. C. F., 8 June 1864",
+   "correspondents": "Ignatius Pollaky → unknown",
+   "place": "London",
+   "language": "English (expected)",
+   "region": "Britain",
+   "period": "1801-1900",
+   "shelfmark": "The Times (London), 8 June 1864, personal notices",
+   "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32829965; ? = a worn figure, / = a new line: A. C. F. ruined. Not expected to survive. Provided according to your instructions. D. P., 10th of May. S. left no alternative but to repudiate. G. d D. 78. 543,0. 124.05, 39. 70. by to-morrow. Pollaky",
+   "cls": "B",
+   "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
+   "why": "One more notice of the series 6174 and 8654-8676. It has the same run as 8656, two days later.",
+   "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
+   "links": [
+    {
+     "label": "Newspapers.com page image (subscription)",
+     "href": "https://www.newspapers.com/image/32829965"
+    },
+    {
+     "label": "Ciphers of The Times, OCR corpus",
+     "href": "https://libraryponders.github.io/resources.html"
+    }
+   ],
+   "seen": "image",
+   "source": "Issue #5477 (Tarruck Wheeler, with Claude), 30 Dec 2026; found in the Ciphers of The Times corpus",
+   "prior_art": "Not in the catalogue or in targets/ (searched 30 Dec 2026). The contributor did not find it in Clay 1881.",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://www.newspapers.com/image/32829965; compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1864-JUN08-001.txt",
+     "extent": "One notice, transcribed by the contributor from the page. Second text from the OCR corpus: the figures agree. No image opened by us",
+     "cipher": "Numerical notice signed Pollaky; \"A. C. F.\" is a clear message with figures at the end. Neither text carries a reading"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Pollaky and Times: nothing",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Pollaky: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Pollaky: nothing",
+     "edition": "Not in Clay, The Agony Column of the Times (1881, Gutenberg 54658), searched by its words and figures",
+     "literature": "Two web searches (31 Dec 2026): Schmeh says he knows of no break of a Pollaky notice. Palmer, The Agony Column Codes and Ciphers, not seen"
+    },
+    "key_check": "No key known for any Pollaky notice; none tried",
+    "duplicates": "Compared by date and figures with the Pollaky notices in the catalogue (8656, 8662 and others): a different day and text",
+    "verdict": "open"
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 13170,
+   "counted": true,
+   "year": 1867,
+   "date": "21 May 1867",
+   "title": "Pollaky's numerical notice in The Times, Telegram No. 33, 21 May 1867",
+   "correspondents": "Ignatius Pollaky → unknown",
+   "place": "London",
+   "language": "English (expected)",
+   "region": "Britain",
+   "period": "1801-1900",
+   "shelfmark": "The Times (London), 21 May 1867, personal notices",
+   "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 33010962; ? = a worn figure, / = a new line: E . . May 15th. Telegram No. 33, read a. f. / 5,36 . 2097 . . 2351? . . . 175632? . . . / 0, 7362?,510 . . . 1543,189? . 90 . . . . . 421? / 400?, 7112 . . . 5 . 0 5732? . 3540? / (I shall start on my return journey the 25th inst.) POLLAKY",
+   "cls": "B",
+   "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
+   "why": "One more notice of the series 6174 and 8654-8676.",
+   "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
+   "links": [
+    {
+     "label": "Newspapers.com page image (subscription)",
+     "href": "https://www.newspapers.com/image/33010962"
+    },
+    {
+     "label": "Ciphers of The Times, OCR corpus",
+     "href": "https://libraryponders.github.io/resources.html"
+    }
+   ],
+   "seen": "image",
+   "source": "Issue #5477 (Tarruck Wheeler, with Claude), 30 Dec 2026; found in the Ciphers of The Times corpus",
+   "prior_art": "Not in the catalogue or in targets/ (searched 30 Dec 2026). The contributor did not find it in Clay 1881.",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://www.newspapers.com/image/33010962; compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1867-MAY21-001.txt",
+     "extent": "One notice, transcribed by the contributor from the page. Second text from the OCR corpus: the first and last lines agree; the OCR loses much of the middle. No image opened by us",
+     "cipher": "Numerical notice signed Pollaky; many figures are worn and marked ?. Neither text carries a reading"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Pollaky and Times: nothing",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Pollaky: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Pollaky: nothing",
+     "edition": "Not in Clay, The Agony Column of the Times (1881, Gutenberg 54658), searched by its words and figures",
+     "literature": "Two web searches (31 Dec 2026): Schmeh says he knows of no break of a Pollaky notice. Palmer, The Agony Column Codes and Ciphers, not seen"
+    },
+    "key_check": "No key known for any Pollaky notice; none tried",
+    "duplicates": "Compared by date and figures with the Pollaky notices in the catalogue (8656, 8662 and others): a different day and text",
+    "verdict": "open"
+   },
+   "repository": "unidentified",
+   "scored": "vetted"
+  },
+  {
+   "id": 13171,
+   "counted": true,
+   "year": 1867,
+   "date": "19 September 1867",
+   "title": "Pollaky's numerical notice in The Times, Reserve 3, 19 September 1867",
+   "correspondents": "Ignatius Pollaky → unknown",
+   "place": "London",
+   "language": "English (expected)",
+   "region": "Britain",
+   "period": "1801-1900",
+   "shelfmark": "The Times (London), 19 September 1867, personal notices",
+   "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32981267; ? = a worn figure, / = a new line: RESERVE 3. (375.) 128. 31. . . , (910.). (13.492) / 14.76 0,762. 423., (260) . . . 130 . . . . read 7,307 instead 07317 in last telegram. POLLAKY",
+   "cls": "B",
+   "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
+   "why": "One more notice of the series 6174 and 8654-8676. It corrects a group of an earlier telegram to 7,307, a group that 8662 has too.",
+   "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
+   "links": [
+    {
+     "label": "Newspapers.com page image (subscription)",
+     "href": "https://www.newspapers.com/image/32981267"
+    },
+    {
+     "label": "Ciphers of The Times, OCR corpus",
+     "href": "https://libraryponders.github.io/resources.html"
+    }
+   ],
+   "seen": "image",
+   "source": "Issue #5477 (Tarruck Wheeler, with Claude), 30 Dec 2026; found in the Ciphers of The Times corpus",
+   "prior_art": "Not in the catalogue or in targets/ (searched 30 Dec 2026). The contributor did not find it in Clay 1881.",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://www.newspapers.com/image/32981267; compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1867-SEP19-001.txt",
+     "extent": "One notice, transcribed by the contributor from the page. Second text from the OCR corpus: agrees but for 010 against 910, 2600 against (260) 130, and 77317 against 07317. No image opened by us",
+     "cipher": "Numerical notice signed Pollaky; short, with a correction of an earlier telegram. Neither text carries a reading"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Pollaky and Times: nothing",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Pollaky: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Pollaky: nothing",
+     "edition": "Not in Clay, The Agony Column of the Times (1881, Gutenberg 54658), searched by its words and figures",
+     "literature": "Two web searches (31 Dec 2026): Schmeh says he knows of no break of a Pollaky notice. Palmer, The Agony Column Codes and Ciphers, not seen"
+    },
+    "key_check": "No key known for any Pollaky notice; none tried",
+    "duplicates": "Compared by date and figures with the Pollaky notices in the catalogue (8656, 8662 and others): a different day and text",
+    "verdict": "open"
+   },
+   "repository": "unidentified",
+   "scored": "vetted"
+  },
+  {
+   "id": 13172,
+   "counted": true,
+   "year": 1867,
+   "date": "22 November 1867",
+   "title": "Pollaky's numerical notice in The Times, Telegram N. 20, 22 November 1867",
+   "correspondents": "Ignatius Pollaky → unknown",
+   "place": "London",
+   "language": "English (expected)",
+   "region": "Britain",
+   "period": "1801-1900",
+   "shelfmark": "The Times (London), 22 November 1867, personal notices",
+   "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32984199; ? = a worn figure, / = a new line: TELEGRAM N. 20. 11. 67. 365. 871 .1,0752. / 6721?. (33) 140. 7. 621 9261 17 . . . 0733. 41163. (2). 277. 86?. / 2562?. Pollaky",
+   "cls": "B",
+   "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
+   "why": "One more notice of the series 6174 and 8654-8676.",
+   "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
+   "links": [
+    {
+     "label": "Newspapers.com page image (subscription)",
+     "href": "https://www.newspapers.com/image/32984199"
+    },
+    {
+     "label": "Ciphers of The Times, OCR corpus",
+     "href": "https://libraryponders.github.io/resources.html"
+    }
+   ],
+   "seen": "image",
+   "source": "Issue #5477 (Tarruck Wheeler, with Claude), 30 Dec 2026; found in the Ciphers of The Times corpus",
+   "prior_art": "Not in the catalogue or in targets/ (searched 30 Dec 2026). The contributor did not find it in Clay 1881.",
+   "vetting": {
+    "date": "2026-12-31",
+    "by": "dbourdeau with Claude Code (claude-opus-5-6)",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://www.newspapers.com/image/32984199; compared with the Ciphers of The Times OCR corpus, Newspapers/0FFO-1867-NOV22-001.txt",
+     "extent": "One notice, transcribed by the contributor from the page. Second text from the OCR corpus: agrees but for faint marks. No image opened by us",
+     "cipher": "Numerical notice signed Pollaky; short, no clear words. Neither text carries a reading"
+    },
+    "prior_art": {
+     "decode": "DECODE record list (10,106 records, copy of 30 Oct 2026) searched for Pollaky and Times: nothing",
+     "tomokiyo": "Tomokiyo's list of unsolved ciphers (fetched 31 Dec 2026) searched for Pollaky: nothing",
+     "lasry": "Lasry's GL list on Cryptiana (fetched 31 Dec 2026) searched for Pollaky: nothing",
+     "edition": "Not in Clay, The Agony Column of the Times (1881, Gutenberg 54658), searched by its words and figures",
+     "literature": "Two web searches (31 Dec 2026): Schmeh says he knows of no break of a Pollaky notice. Palmer, The Agony Column Codes and Ciphers, not seen"
+    },
+    "key_check": "No key known for any Pollaky notice; none tried",
+    "duplicates": "Compared by date and figures with the Pollaky notices in the catalogue (8656, 8662 and others): a different day and text",
+    "verdict": "open"
+   },
+   "repository": "unidentified",
+   "scored": "vetted"
   }
  ]
 }
