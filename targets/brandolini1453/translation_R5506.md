@@ -1,33 +1,15 @@
-# R5506: English
+# DECODE R5506: Tiberto Brandolini to Francesco Sforza, Fossa, 7 January [1453]: English translation
 
-(Close and literal; [...] = unread; words from < > conjectures given as read; «B6» left as a sign, a party noun.)
+Working translation by Mikael Hammarlind, with Claude (issue #5648, CC BY 4.0). `[...]`: lost or not read. `(?)`: sense not sure. Other words in `[ ]` are supplied, or stand in clear in the letter. The year is not written. No person who reads the Italian of the time is known to have checked it.
 
-Most illustrious prince and most excellent lord, my most singular lord, that ... for the ... it seems to «B6» to have
-received, for my part ..., for the ... of count Giacomo [Piccinino], for [this] reason, with every insistence he seeks to
-supply himself with men-at-arms; and this so that, wanting the count ... [clear: with every insistence ... my most
-illustrious Lordship, who, being most certain ...]. I, to this end, ... of his ... to bring himself [over], I report
-... services and ... despoiled, where he would be strong enough to make him adhere and stay patient to his every will,
-and also ... well the rest. If ... [it] is to be supplied with men so as to be able to handle it better, [and] to keep
-[them] under. [Clear: That your Lordship will always be able, largely and copiously, and] ... for ... «B6» to be able
-to have soldiers; and in the Marches there is Braccio Baglioni, and he seeks to lure me away, Guido ..., to confer on
-him the condotta of four hundred horse, and ... more he could lure away from me .... [Clear: I do not believe, however,
-that your most illustrious Lordship ...] ... to bring Braccio Baglioni, beyond the plan of «B6», must ... yield ... to
-a noble ... because of the kinship [we] have together, and to be stronger in men who follow his ... to «B6» ...,
-having brought count Carlo to a will like his own [clear: but so that he would wish ... because] never lose ....
-[Clear: This morning I send] ... to count Giacomo this ser Cristoforo, his chancellor [clear: he will send his answer
-... this morning ser ... my knight to Bersana ... the Lordship of the duke of Modena wishes] to seek to come to terms
-with .... [Clear: And when] ... it should seem [good], he should pass with ... with the camps ...; it seems to him
-too ... of his opinion ..., fear of what will become of me ... [clear: although] and he will like it; I have from him
-also some other commissions that matter little ..., and this lord of Carpi yesterday sent, and here, Damiano his
-chancellor, who ... on his part ... that I would become his soldier ... or his ally ... [clear: ... done, it seems to
-me also, and] I shall arrive at Fosa free; he said it seems to him that I should stay ... in arms ... under [him] in
-this form, and that he [would] ... me ... to attack them, a good and honourable enterprise ..., which ... [clear:
-although] ... brought to the ... with ..., I asking whether I shall displease any of the parties ...; and he answered,
-I shall do a thing that displeases you and «B6» ... placed ... that he take it .... [Clear: How much ... still my
-most illustrious Lordship ... I beg the same likewise] ... I believe Your Lordship knows of ... ought better and to
-... make clear. [Clear: Of what follows your most illustrious Lordship will be informed] and since «B6» has taken
-from me all my horses I had there, which were more than a hundred and fifty, and has wanted to lure your company
-away, it seems to me «B6» can believe he has a mind to do me still worse; so in this I ask [clear: for the mercy of
-God] to take my sons away from there, and that ... of mine .... Answering one of yours, I say that I shall be with
-... and shall confer with him. It will be necessary .... Fosa, the seventh of January. Your servant Tibertus
-Brandolinus.
+Most illustrious prince and most excellent lord. For the harm the Signoria of Venice thinks it has received through my departure, and for the doubt it has of count Iacomo for the same cause, it seeks with every insistence to provide itself with men-at-arms. This is so that, if count Iacomo, at the end of his contract, will not re-engage in its service and leaves, it is not left naked and stripped; or else to be strong enough to make him hold to it and bear its every will. And even if he stays with it, it will want to be furnished with men so as to handle him better and keep him under. To this end(?) the Signoria of Venice hopes to have soldiers, in the Marche, of Cotrona(?) and Braccio Baglione. It is trying to draw Guido Benzone from me, offering him a contract of four hundred horse, and as many more as he could draw away of mine.
+
+[Do not believe that] the hiring of Braccio Baglione [comes about lightly]: besides the Signoria's own intent, it must proceed from Gentile(?), for the kinship they have together, and to be stronger in men who follow its appetite, having brought count Carlo to a like will. [Would to God it had many such, for] you would never lose by it.
+
+This morning I send to count Iacomo this ser Cristoforo, his chancellor; I shall await his answer. This morning I sent ser Francesco, my chancellor, to Ferrara, [to learn whether] the duke of Modena will try to settle me with the Pope. If that did not seem good to him, or he could not with the Pope, then with whom it pleases and seems good to him. I shall [not?] depart from his views, and of me nothing will be but what pleases him.
+
+There are also some other commissions of little weight. This lord of Carpi yesterday sent here Damiano, his chancellor, who on his behalf asked me whether I am a free soldier or bound to others. I told him I am free. He says it does not seem right to him that I should stay here eating the straw from under me in this way; and that, if I will attend to it, he will put a good and honourable enterprise in my hands, by which money will be given and brought to me by the shovelful. When I asked whether I should displease any of the parties, he answered: "I will do nothing that displeases you, the Signoria of Venice or the duke of Modena." I answered yes, and that I will gladly take it. I believe it is the one of Bologna; he is to explain it to me better and in full. Of what follows I shall keep your lordship informed.
+
+Since the Signoria of Venice has taken all my horses that I had over there, more than a hundred and fifty, and has tried to draw my company from me, I think I may believe it has a mind to do me still worse. So I ask for this: to get my sons away from there, and whatever more of mine may seem fit(?).
+
+In answer to a letter of yours, I say that I shall be with Zanbono and shall confer with him on what is needed. From Fossa, 7 January [1453]. Your servant Tiberto Brandolini.

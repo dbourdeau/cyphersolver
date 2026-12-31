@@ -1,37 +1,38 @@
-# R5517: reading (pass 3), one cipher line per line; { } clear text, « » nulls and unvalued signs, [ ] unread, < > conjecture (<reading: key output>; a capital in the key output is a sign the reading skips), [·] a sign not read
-{Illustrissime princeps et ex.me domine mi(?)} «2 o» [miebn] «Xd» [ua] «w» {benche in verita non lo creda} [iian] «P ct 2 o»
-[ae] et «w» ha proveduto che «ct» [corngaapuuia] <e arese lo: earese lo> «Xd» che «ct w» e parme «P m»
-la impresa «ct» se debia <comengare: comengare…> {benche} [acoreg] «P» e «w» per eser {quando} a piu <debile: debilEe> «2 o u»
-[ualuaco] e anco {cum} «w ct» conmodamente e legiermente se la fortificara lo «ct» {benche} lo-
--gamento in «w» {quare} <con: coNGn> [gneeegei] {nec non} {cum} che «P w» [straimaanoornaicisona] «m»
-da alcuno canto «ct» salvo che el «P» [l] <teritorio: teritoCrio> de [x] e «P» apreso e «w» <propinq«P»ua: propinqLAma> [mai]
-[so] «m P» se togliendo ne se pese cosa lo dispiacese «w ct» el che «ct» <lasero: lasro> a la vostra de-
--liberacione bisognara a questa impresa con almanco setemila [ag] <persone: ?rsone> <tra: trAa> [·] {cum ꝗ}
-«TT» {Spero pure che sera tanta la benignita et clementia de la V.ra Ill.ma Sig.ria} «P m»
-«u» e guastatori bombarde con municione «w» necesarie e <victuarie: gictuarie> «star» {non solum che}
-{dio lo sa(?) benche} «ct» [nbgae] «m w u» [ar] {dicto(?)} «w» comandato ser Francesco
-mio canceliero da li «P w» conte Iacomo <asieme: aeseme> con ser <Cristoforo: cristoforOBo> [botms] lo can-
--celiero e «m» con loro e andato «w ct Xd» [atricano] da <Canedo: canedo> lo per narar li [n] «P» la-
--facenda de [mmaio] li ho [o] mandato a dire per dito mio canceliero «c» [i] credo cosa <che: chELe> [l] «ct»
-«P 2 o» [ie] dica {cum} tengono lo <piede: pieda> in doe scarpe e che per la via de [frano] praticati
-[a] «y°» praticano questa cosa e «w» n'ha dato a <lo: lOTo> [tou] li regimenti de [m] «ct» in modo che «P»
-sendo loro como sono de cio de cio auisato «w» me pare tempo [n] «P» perduto a dare o- «m»
--rechie a sue parole spero un dara in <fumo: fvmo…> [esenetodaguso] {benche quando} «star m» [ea]
-[tbee] «P c» [esuee] «w» [edr] «olo» tengo in «P» tempo questo «ct» meso <de: dEe> [eg] per «ct Xd» <non: n> fa-
--re con [merauito] mandato a dire e eciam {cum} uenendo el mio <canceliero: canceleero> con «w P»
-risposta che l «ct» conte Iacomo uolese atendere a la impresa de Urbino [·] «w u» posa
-delibera«ct»re la <vostra: uostro> <signoria: signora> <ha: ha> a quelo «P» che li <pare: pare…> «ct» [ra] «star» [ulalesubaoo] «u m»
-ritornato sia el mio canceliero de tuto sera auisata a la quale <me rico-: merieom>
-<-mando: undo> «Xd» [neae] «u» fosa «m» <quinto: quintno> «2 o» «Xd» <f«SS»ebruari: febrlari…> «ct w» [aaii]
-{salvo ... La V.ra Ill.ma Sig.ria} <quando: quan?o> io fose [mf] che «ct» [sr] senga [pentiera] <io: iERAEo>
-no«Xd»n e [fs] «olo u P w» [a] «w m k star» [ia] {cum} «ct» [f] «+:» {fn amo(?)} [napentgagea]
-[n] «olo» [n] «ct» per questo mio canceliero ho mandato a persuader [n] la «ct P» <conte: conaate> [ia] <compagnia: compaoglia>
-[n] io star se a uoi e con <vostro: uootro> [sndato] <adoperarse: adoaerarse> [onerone] se e li sento [naetu] pure questo [l] «m»
-«c» [i] li para che [·] «<» uostro provisionato <pigli la: piggilo> impresa de <Urbino: erbino> [e] «P» [naeorebia]
-«ct» caso <ue preso o: uepresoo> risponderme de sua
-intencione loro auisato che cusi «c star» po-
--so <pauura: paudura> «P» [r] «ct» [n] «w star» [bebe] «m»
-aura [ud] «w» [nesgprena] «u w»
-«P Xd» <se«SS»r«ct u»ui«w»t«w»o«m»r: schervitor…> [ott] «star» [nseo] «m»
-[nioom] «ct» [segp] «SS» [ofr] «w» [eooen] «ct»
-«D1 P w m ct»
+# DECODE R5517: Tiberto Brandolini to Francesco Sforza, Fossa, 5 February [1453]: reading
+
+Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 43. Reading by Mikael Hammarlind, with Claude (issue #5625, Zenodo 25830723, 31 December 2026, CC BY 4.0), in the marks of this folder.
+
+**Marks.** `{clear}`: written in clear in the letter. `[word]`: a word sign of the key sheet (one word). `<reading: key output>`: a word where the reading differs from the key; `<...: key output>`: not understood; `<·: key output>`: signs that the reading leaves out. All these, and words with `(?)`, are holes. `?` in a key output is a sign that is lost or not read. What stands between the two signs that the sheet defines as "means nothing" is left out. Word division, v/u, punctuation, accents and capitals are the reader's.
+
+**320 of 328 cipher words are the output of the key (97.6%); 8 holes.**
+
+## Reading
+
+{Illustrissime princeps et excellentissime domine mi, etc.}
+Ho proveduto che Corezo, Puuia et Breselo che et parme la impresa se debia comenzare a Corezo, per esser più debile luoco, et anco
+perché conmodamente et legiermente se li fortificarà lo lozamento; strami intorno non ci sonno da alcuno canto, salvo che <el: rrl>
+lteritorio de [duca de Modena], et è apresso et propinquo; ma non so, se togliendone, se pesse cosa li dispiacesse: el che <lassaro: lass?ro> a la
+vostra deliberacione. Bisognarà a questa impresa al manco sette milia <persone: p?rsone> fra [cavalli] et [fanti]
+{Spero pure che serà tanta la benignità et clementia de la V.ra Ill.ma Sig.ria}
+et guastatori, bombarde con municione necessarie et victuarie.
+Ho mandato ser Francesco mio canceliero da li conte Iacomo inseme con ser Christoforo Botto <·: s>: lo canceliero et con loro è andato
+a Tricano da Canedolo per nararli la facenda de [Bologna]. Ma io li ho mandato a dire per ditto mio canceliero non creda cosa che <lui: u>
+glie dica, perché tengono lo piedi in doe scarpe, et che per la via de [Signoria de Venetia] <hanno: ranno> praticati et praticano questa cosa,
+et [Signoria de Venetia] n'ch'a dato aviso a li regimenti de [Bologna]; in modo che, essendo loro como sonno de ciò de ciò avisato, me pare tempo perduto
+a dare orechie a sue parole. Spero andarà in fumo et se ne torrà zuso.
+Tengo in tempo questo messo de [Sigismondo Pandolfo] per fare conme haviti mandato a dire; et eciam perché, venendo el mio canceliero con
+risposta che 'l conte Iacomo volesse attendere a la impresa de Urbino, possa deliberare la vostra Signoria quelo che li parerà.
+La quale, subito ritornato sia el mio canceliero, de tutto serà avisata; a la quale me riccomando.
+Ex Fossa, quinto februarii.
+
+
+Per questo mio canceliero ho mandato a persuadere lo conte Iacomo voglia accostarse a voi et como vostro soudato
+adoperarse in Veronese et Visentina; <et si: ettu> pure questo non li para, che como vostro provisionato pigli la impresa de Urbino, et azò hebia
+casone presto risponderme de sua intencione, lo ho avisato che cusì non posso più durare ne stare.
+Servitor [Tibertus de Brandolinis].
+
+## Notes
+
+- *s* after *Botto* (L12): one sign with no place in the sentence, a hole.
+- Odd but exact: *Puuia*, *et parme*, *pesse cosa*, *n'ch'a*, *de ciò de ciò*, *lteritorio*.
+- A star without a closing sign (L05, L22) and a closing sign without a star (L13) are single nulls. *p* without a bar is not on the sheet; it is taken as *l* in two words (*el mio*, L20 and L23). The second part, from *Per questo mio canceliero*, stands under the date.

@@ -186,3 +186,30 @@ Gaps of these telegrams:
 - 11678 p. 265: 1 of 34 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
 
 Credit: Tarruck Wheeler (github.com/Tarrucks), with Claude (Anthropic) (issue #5408 and #5409): the find, the copies and the readings.
+
+## Two more telegrams, Reyes 1881 and Carbó 1882 (issue #5638)
+
+Added on 31 December 2026 from issue #5638 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_12149-50.md) · [English](translation_12149-50.md) · [numbers](transcription_12149-50.txt) · [word by word](words_12149-50.tsv) · [check](decode_12149-50.py)
+
+The table gives both without a new cell. Four of the eight slips are a 6 written for an 8 (46, 66 for 48, 68; 96 for 98). The figures are clear on the forms, so the slips were made before or during sending. Reyes put into cipher only the seven words about the charge made against him.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12149 pp. 205-206, 209-210](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12149.pdf#page=205) | Bernardo Reyes | Mazatlán, 1881-09-20 | p. 211 (the part in cipher) | 27 | 7 | 3 | 4 | 0 |
+| [12150 pp. 34-35](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12150.pdf#page=34) | José G. Carbó | Mazatlán, 1882-08-03 | p. 36 | 123 | 24 | 19 | 5 | 0 |
+
+Together: 150 numbers, 31 cipher words, 22 from the key, 9 more from the clear copies, 0 not settled.
+
+Words that the key does not give exactly (in brackets what the key gives):
+
+- 12149 pp. 205-206, 209-210: *me* (pe), *releve* (repeve), *grave* (gra?e), *hecho* (hacho)
+- 12150 pp. 34-35: *regimiento* (recimiento), *mas* (pas), *fuerza* (fterza), *que* (qu), *regimiento* (regipiento)
+
+Checks:
+
+- The key was run over all the signs by script (decode_12149-50.py --check): the counts are in the table.
+- 12149 pp. 205-206, 209-210: compared with the scan in the review by an AI agent: the cipher on p. 210 and the clear copy. Clear copy: p. 211 (the part in cipher).
+- 12150 pp. 34-35: compared with the scan in the review by an AI agent: both pages and the clear copy. Clear copy: p. 36.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5638): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).

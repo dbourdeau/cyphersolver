@@ -1,10 +1,11 @@
 """Write validation.tsv: one cipher letter per line with its reading under key.py (first value), taken from the
-NORMALISED lines of transcription_l09.txt and transcription_l13.txt (letters read against their clear copies)."""
+NORMALISED lines of transcription_l09.txt (read against its clear copy) and, since 31 Dec 2026, from the groups of letter 13
+as written on the scan (cipher_l13.txt; groups with a doubtful or unread sign left out)."""
 import re
 from key import CIPHER
-out = ['# model: pt-modern', '# source: transcription_l09.txt, transcription_l13.txt (NORMALISED lines)',
+out = ['# model: pt-modern', '# source: transcription_l09.txt (NORMALISED lines), cipher_l13.txt (as written)',
        '# note: system A letters; code word ft, symbol (+) and unread [..] left out']
-for f in ('transcription_l09.txt', 'transcription_l13.txt'):
+for f in ('transcription_l09.txt',):
     block = False
     for line in open(f, encoding='utf8'):
         if line.startswith('NORMALISED'):
@@ -19,5 +20,12 @@ for f in ('transcription_l09.txt', 'transcription_l13.txt'):
             for ch in w:
                 if ch in CIPHER:
                     out.append(f'{ch}\t{CIPHER[ch][0]}')
-open('validation.tsv', 'w', encoding='utf8').write('\n'.join(out) + '\n')
+text = ' '.join(l.split(': ', 1)[1].strip() for l in open('cipher_l13.txt', encoding='utf8') if not l.startswith('#'))
+for w in text.replace('| ', '').split():
+    if w in ('ft', '(+)') or not re.fullmatch(r'[A-Za-z]+', w):
+        continue
+    for ch in w:
+        if ch in CIPHER:
+            out.append(f'{ch}\t{CIPHER[ch][0]}')
+open('validation.tsv', 'w', encoding='utf8', newline='\n').write('\n'.join(out) + '\n')
 print(len(out) - 3, 'tokens')

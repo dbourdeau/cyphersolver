@@ -4,7 +4,7 @@ By Bryce Adams with Antigravity (Gemini), issue #5141, CC BY 4.0. {Braces} = pri
 
 ## 2 October 1892 <!-- 1892-10-02 -->
 
-Petite femme adorée, je rentre à Paris le coeur bien gros laisser souv[e]nirs de la [m]er, mais je vais travailler afin être réuni à toi seule pour pour toujours. Je te jure que je meurs loin de toi. Écris moi et [r]épète que tu partiras quand je vou[d]rai. Embrasse tout ce qui est [tc] moi seul pour toujours. Écris moi.
+Petite femme adorée, je rentre à Paris le coeur bien gros laisser souv[e]nirs de la [m]er, mais je vais travailler afin être réuni à toi seule pour pour toujours. Je te jure que je meurs loin de toi. Écris moi et [r]épète que tu partiras quand je voudrai. Embrasse tout ce qui est [tc] moi seul pour toujours. Écris moi.
 
 ## 12 October 1892 <!-- 1892-10-12 -->
 

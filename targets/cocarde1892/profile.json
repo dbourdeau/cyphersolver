@@ -129,10 +129,10 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.8981,
+  "fraction_read": 0.9074,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "97 of 108 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "fraction_read_source": "98 of 108 cipher words in the counted texts (reading.md, holes in square brackets).",
   "verification": [
    "historical consistency"
   ],
@@ -144,6 +144,13 @@
   "provenance": "contributed",
   "credits": [
    {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5628",
+    "note": "blind copy of the notices by an AI agent; ekj1lmg, voudrai"
+   },
+   {
     "who": "bryceadams",
     "role": "new cipher with solution",
     "date": "2026-12-29",
@@ -153,7 +160,7 @@
   ],
   "gaps": [
    {
-    "item": "2 October 1892: souv[e]nirs, [m]er, [r]épète, vou[d]rai, [tc]",
+    "item": "2 October 1892: souv[e]nirs, [m]er, [r]épète, [tc]",
     "blocker": "illegible",
     "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
    },
@@ -174,14 +181,14 @@
     "state": "read in part",
     "language": "fr",
     "cipher_words": 60,
-    "holes": 5,
-    "read_share": 0.9167,
+    "holes": 4,
+    "read_share": 0.9333,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #5141 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
-     "note": "55 of 60 cipher words from the key; connected French sentences. No person has checked it."
+     "note": "56 of 60 cipher words from the key; connected French sentences. No person has checked it."
     },
     "summary": "He goes back to Paris and promises to work for their life together."
    },

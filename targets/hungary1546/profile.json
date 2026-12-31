@@ -1,0 +1,261 @@
+{
+ "schema_version": 1,
+ "target": "hungary1546",
+ "title": "A letter to Mary of Hungary with two cipher passages, Nördlingen, October 1546 (BNE MSS/7909/178)",
+ "documents": [
+  {
+   "id": "passage1",
+   "read": "read",
+   "shelfmark": "BNE, MSS/7909/178, image 4",
+   "date": "October 1546 (30 October 1546 noted on the leaf)",
+   "year": 1546,
+   "country": "Holy Roman Empire",
+   "route": "unnamed writer in the train of Charles V -> Mary of Hungary",
+   "places": {
+    "from": "Nördlingen",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 58,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=c421e085-d0ee-4a83-ab62-96106037c8d3&page=4",
+    "image_quality": "good",
+    "notes": "One copy, made with the margin in view."
+   }
+  },
+  {
+   "id": "passage2",
+   "read": "read",
+   "shelfmark": "BNE, MSS/7909/178, image 5",
+   "date": "October 1546 (30 October 1546 noted on the leaf)",
+   "year": 1546,
+   "country": "Holy Roman Empire",
+   "route": "unnamed writer in the train of Charles V -> Mary of Hungary",
+   "places": {
+    "from": "Nördlingen",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "partial": true
+   },
+   "length": {
+    "tokens": 80,
+    "distinct": 20,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=c421e085-d0ee-4a83-ab62-96106037c8d3&page=4",
+    "image_quality": "good",
+    "notes": "One copy, made after the table was closed, with the margin in view."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "One sign for each letter, two for some; two signs probably without meaning.",
+  "symbol_kind": "digits and symbols",
+  "word_division": "none",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time in the margin, not complete.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Carlos Ortega directed the work and posted it (issue #5640); no person has checked the signs.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Contributor: one copy of the first passage and of the margin.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: table from the first passage and its margin.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor, run again in the review: the table of passage 1 on the 80 signs of passage 2 agrees with the margin for 0.812 (limit 0.80 set before); best of 1,000 shuffled tables 0.450.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "21 of 23 words; the cipher has entendre, les and probably icy where the margin differs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "Review: Reales Pérez 2025 rebuilds a cipher of Mary of Hungary of June 1546; the article was not seen, so the tables are not compared.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The table was made from the decipherment of the time in the margin.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "The table of passage 1 gives 0.812 of passage 2; shuffled tables at most 0.450.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "fraction_read": 0.913,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 21 of 23 words are the output of key.tsv (9 of 9 and 12 of 14).",
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "not applicable",
+   "notes": "The text is known from the margin, apart from single words."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher",
+    "date": "2026-12-31",
+    "note": "The copy, the table and the second passage, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5640"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The decipherment in the margin.",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=c421e085-d0ee-4a83-ab62-96106037c8d3&page=4"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the two signs of icy",
+    "blocker": "too-short",
+    "detail": "once each; the margin leaves the word out"
+   },
+   {
+    "item": "comparison with the cipher in Reales Pérez 2025",
+    "blocker": "not-attempted",
+    "detail": "the article is needed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "passage1",
+    "label": "First passage, image 4",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "period_text.txt",
+    "state": "read",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "The emperor holds back the couriers so that they do not leave without good news.",
+    "note": "Known from the margin.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5640 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A correct French sentence. The image was not opened."
+    }
+   },
+   {
+    "doc": "passage2",
+    "label": "Second passage, image 5",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "period_text.txt",
+    "state": "read",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 14,
+    "holes": 2,
+    "read_share": 0.857,
+    "floor_used": true,
+    "summary": "The queen will understand the anxiety of the good servants there.",
+    "note": "Known from the margin, apart from entendre, les and icy.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5640 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "A correct French sentence. The image was not opened."
+    }
+   }
+  ]
+ }
+}

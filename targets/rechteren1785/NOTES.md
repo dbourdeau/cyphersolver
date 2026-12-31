@@ -47,3 +47,11 @@ and has per-digit mark transcription on DECODE. Aligning it is the next step for
 - `decode/` — DECODE page, images (git-ignored) and `DOC_R1039_D3590_3590.txt` transcription.
 - `R1039_groups.tsv` — cipher groups parsed from the DECODE transcription (image 5451 + 5452; raw, base, marks).
 - `R1039_decipherment.txt` — the contemporary decipherment, transcribed.
+
+## Alignment attempt, 31 Dec 2026 (negative)
+
+A hashed-protocol, single-measurement beam-search alignment of R1039 against the decipherment (jointly with R2052 and R2032)
+met its first threshold (masked occurrence recovered 10/116, best control 5) but not its second (no case unanimous on both
+sides, 0 of the 10 needed). Result: 0 attested, 0 probable, 2 single-attestation groups (the first and the last); no key
+is published, and the existing lines above are unchanged. Sources, protocol, hashes and scores are in
+`alignment_try_3112/` (see its `README.md`); readings are by Claude models, with no human review.

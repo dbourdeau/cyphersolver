@@ -89,7 +89,7 @@ those crops had not come; they must be read again from the crops.
 ## Remaining gaps
 
 - the whole cipher (f. 7r about 32 lines, f. 7v 12 lines, about 1,380 signs) - workable: the glosses give word
-  cribs for f. 7r lines 9-32; key not yet rebuilt; f. 7v and lines 22-28 to be re-read from the sharp crops; lines 29-32 need sharp crops (BnF refused on 28 Dec).
+  cribs for f. 7r lines 9-32; key rebuilt on 31 Dec 2026 (`dudout/key-3112/`), no edited reading yet; f. 7v and lines 22-28 to be re-read from the sharp crops; lines 29-32 need sharp crops (BnF refused on 28 Dec).
 
 ## Escalation
 
@@ -97,4 +97,4 @@ those crops had not come; they must be read again from the crops.
   fr. 2976 views 8-14. Not yet: the rest of fr. 2976 (views 15-19 deferred after BnF refusals).
 - known keys: Raince 1526 and 1529 (no fit), Calvimont 1525 (no fit, bayard1526).
 - print: not yet searched for this letter (Champollion-Figeac 1847 printed the Toledo letter without its cipher).
-- key rebuild: in progress (above).
+- key rebuild: done on 31 Dec 2026 (`dudout/key-3112/`): 0.932 agreement on f. 7v, best shuffled key 0.302.

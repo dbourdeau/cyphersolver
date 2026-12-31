@@ -160,6 +160,15 @@
    ],
    "what": "Compared Raince's 1529 key (Tomokiyo, targets/raince/img/francis_Raince1529.png; same correspondence, word-signs for pour, par, que ...). Different alphabet: only the word-sign for 'et' looks like the Malines rc sign.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key rebuilt from the glossed words of f. 7r and measured once on f. 7v by a rule hashed first (dudout/key-3112/, PR #5609): 0.932 agreement with the gloss (18 edits in 264 letters), best of 200 shuffled keys 0.302. 42 signs sure, 9 probable, 7 seen once, 3 open. Not blind.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -169,6 +178,8 @@
    "transcription"
   ],
   "class": "not read",
+  "key": "partial",
+  "key_file": "dudout/key-3112/data/key-full.tsv",
   "fraction_read": 0,
   "verification": [],
   "notes": "In progress.",
