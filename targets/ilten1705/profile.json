@@ -201,6 +201,12 @@
    "technique": ["statistical test"],
    "what": "v3 verification: letters B and C scored 0.531 on the shared file with the [groups = gloss] notation. Running texts with the glosses in place (letter_B_reading.md 0.926, letter_C_reading.md 1.0 explicit-hole; plain 0.852, 0.739). Both keep read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Key of code B reconstructed from the interlinear glosses (key.tsv, proposal of Brice Dudout with Claude agents): 205 groups, 79 confirmed, 115 single attestation, 8 doubtful, 3 never glossed. Held-out test fixed beforehand, trained on letters B and D, measured once on letter C: 30 of 34 places agree for values met twice or more (200 shuffled keys: maximum 16), 9 of 22 for values met once. Group 91 reads n in its 8 places, not a null. Readings unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -209,13 +215,14 @@
   "contribution": [
    "transcription",
    "catalogue correction",
-   "sender or date identified"
+   "sender or date identified",
+   "key recovered"
   ],
   "class": "read",
   "fraction_read": 0.983,
   "fraction_read_method": "measured",
   "fraction_read_source": "ciphertext_B-D.txt: 418 code groups; 7 unglossed (B 419; C 709, 276, 78?, 626, 728, 36?) counted unread; 91 counted read as a null",
-  "key": "none",
+  "key": "partial",
   "codes_open": {
    "open": 7,
    "total": 215,
@@ -240,7 +247,7 @@
     "blocker": "needs-physical-access"
    }
   ],
-  "notes": "Catalogue premise corrected: Kalliope's 'Dechiffrierter Brief' means deciphered; the sender of D is Georg Ludwig, not Georg Wilhelm. No key for code B. Split on 14 Oct 2026 from ilten1697 (code A).",
+  "notes": "Catalogue premise corrected: Kalliope's 'Dechiffrierter Brief' means deciphered; the sender of D is Georg Ludwig, not Georg Wilhelm. No key sheet for code B is known; key.tsv is reconstructed from the glosses. Split on 14 Oct 2026 from ilten1697 (code A).",
   "credits": [
    {
     "who": "contemporary",
