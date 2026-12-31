@@ -16,6 +16,8 @@ Amerongen was envoy with the Elector of Brandenburg. These letters stood in `cro
 
 The two letters under 60% are not counted. Their sense is known from the clear words.
 
+**Count with the clear words (31 December 2026).** By the answer to #4889 a word written beside its numbers on the same sheet counts as read. The letter of 20 February 1673 then has 205 of 206 cipher words (161 by the key alone) and that of 23 February 1673 has 85 of 85 (37 by the key alone). The letters of 4 and 13 October 1672 keep the count above, because their clear text is a draft. Rule, word table and limits: `count_2026-12-31/README.md`.
+
 ## How the cipher works
 
 A capital letter in clear sets a 24-letter alphabet (i = j, u = v): 25 stands for that letter, 26 for the next, and so on; 49 and 73 begin the second and third runs. The setting holds until the next capital. Numbers above 96 are words; from about 390 up the list is alphabetical. `key.tsv` has the rule (the rows of `../crommon1672/key.tsv`, unchanged) and the 66 word codes.
