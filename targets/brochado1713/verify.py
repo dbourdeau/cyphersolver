@@ -1,5 +1,6 @@
 """Decode Carta 134's enciphered passage with key.tsv and count the words read.
-A group counts as read when the key's value for every sign gives the word (any listed value of a sign may be used).
+A word counts as read when the FIRST value of every sign gives it. A word that needs a second value of a sign
+(20 = d, e = u) is reported as "second value" and counted as a hole, as the README asks.
 Run: python verify.py"""
 import csv, itertools, os
 here = os.path.dirname(os.path.abspath(__file__))
@@ -19,8 +20,11 @@ read = 0; total = 0
 for grp, words in groups:
     for g, w in zip(grp.split('|'), words):
         total += 1
-        ok = w in readings(g)
+        lit = ''.join(key[s][0] for s in g.split('.'))
+        first = lit.replace('v', 'u') == w.replace('v', 'u')   # u/v are one letter
+        ok = first
         read += ok
-        lit = '-'.join(key[s][0] for s in g.split('.'))
-        print(f'{g:28} {lit:22} {w:12} {"read" if ok else "HOLE"}')
+        state = 'read' if first else ('HOLE (second value)' if w in readings(g) else 'HOLE')
+        shown = '-'.join(key[s][0] for s in g.split('.'))
+        print(f'{g:28} {shown:22} {w:12} {state}')
 print(f'{read} of {total} enciphered words read ({read/total:.0%})')

@@ -1,6 +1,8 @@
 # brochado1713: José da Cunha Brochado to D. Luís da Cunha, London, 22 December 1713 (Carta 134)
 
-Status: read in part, open avenues. 14 of 15 enciphered words read (93%); one word (*ceder*?) not read.
+Status: decoded, not read. 11 of 15 enciphered words come straight from the key's first values (73%); four words need
+a second value of a sign or a correction (*ceder*, *do*, *seu*, *tallento*). Recounted after review (31 Dec 2026): the
+first count (14 of 15) took second values as read, which the README does not allow.
 Method: key recovered based on plaintext from external sources (the "Decifrada" pairs in the same volume's appendix
 and the deciphered copy of Carta 123), applied to a passage the volume leaves undeciphered.
 Found in the Torre do Tombo sweep (Gemini, 30 Dec 2026); new to the repository (issues, catalogue, leads, research and
@@ -38,7 +40,8 @@ m0294-m0296): 11 = p, 25 = o, r = z (Paz), ff = s (desejão). Four values used h
 - d = o: 36 of 37 uses in the volume (Gemini's count, wave J); never e.
 
 ## Test
-`python verify.py` decodes each group with key.tsv and checks it against the word of the reading: 14 of 15 words read.
+`python verify.py` decodes each group with the first value of every sign in key.tsv and checks it against the word of
+the reading: 11 of 15 words read; three more need a second value (reported as such) and one a correction.
 The passage is short, so the statistical validation cannot run (`_validate.py --na`); the evidence is that every
 value used has its own deciphered occurrence elsewhere in the volume (key.tsv).
 
@@ -51,14 +54,20 @@ the same as in intelligencia (m0290).
 
 ## Limits
 - Read by Claude with one reader's check sheets; not blind (the context of the letter was known).
-- *do* rests on one occurrence of 20 = d (Carta 79); *seu* on e = u (11 occurrences).
+- *do* rests on one occurrence of 20 = d (Carta 79); *seu* on e = u (11 occurrences); *tallento* on tt = l, which the
+  double sign has nowhere else (it is ll in intelligencia; the single crossed t is l).
 
-## Holes (1 of 15 enciphered words)
+## Holes (4 of 15 enciphered words)
 - *ceder*? `5.z.x.d.12`: the key gives c-e-d-o-r. The d-sign is o in all 36 other places in the volume, so the writer or
   copyist probably slipped; counted as a hole.
+- *do seu* `20.25.f.24.e`: first values give l-o s-e-g; *do* needs 20 = d (once, Carta 79), *seu* needs e = u
+  (11 times, Carta 123 and others). Second values, so two holes.
+- *tallento* `3.17.20.tt.19.m.a.d`: tt = ll gives talllento; read with tt = l (second value), so a hole.
 
 ## Remaining gaps
 - *ceder* (`5.z.x.d.12`) - blocker: workable; the key gives "cedor"; another copy of the letter would settle it
+- *do seu* (`20.25.f.24.e`) - blocker: workable; second values 20 = d and e = u; another copy, or more Key 2 text, would settle it
+- *tallento* (`3.17.20.tt.19.m.a.d`) - blocker: workable; tt read as l, a second value
 
 ## Escalation
 - [x] siblings - the appendix pairs and the cipher copy of Carta 123 in the same volume
