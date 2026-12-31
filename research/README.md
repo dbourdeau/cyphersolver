@@ -1948,7 +1948,7 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`issue_leads_2026-12-29_barblat5713/`](issue_leads_2026-12-29_barblat5713/) | 1 | Lead from issue #4887: Vatican, Barb. lat. 5713, f. 134r (20 November 1558), and what was looked at in Barb. lat. (29 Dec 2026) |
 | [`issue_leads_2026-12-29_journal1899/`](issue_leads_2026-12-29_journal1899/) | 1 | Lead from issue #4934: two notices with letters and digits, Le Journal, 1899 (29 Dec 2026) |
 | [`issue_leads_2026-12-29_round48/`](issue_leads_2026-12-29_round48/) | 5 | Leads from issues #5123, #5146, #5195 and #5199 (29 Dec 2026) |
-| [`sweep_2026-12-29_antt_csv5/`](sweep_2026-12-29_antt_csv5/) | 0 | Torre do Tombo, Colecção de São Vicente: ten volumes (liv. 3, 5, 8, 10, 12, 13, 17, 19, 22, 23), 2026-12-29 |
+| [`sweep_2026-12-29_antt_csv5/`](sweep_2026-12-29_antt_csv5/) | 0 | Torre do Tombo, Colecção de São Vicente: thirteen volumes (liv. 3, 5, 8, 10, 12, 13, 15, 17, 18, 19, 22, 23, 24), 2026-12-29 |
 | [`sweep_2026-12-29_australia_bryceadams/`](sweep_2026-12-29_australia_bryceadams/) | 3 | Australian newspapers and libraries, sweep by Bryce Adams (29 Dec 2026) |
 | [`sweep_2026-12-29_ethiopic_deep/`](sweep_2026-12-29_ethiopic_deep/) | 2 | Ethiopic manuscripts: hidden writing, a deeper search (29 Dec 2026) |
 | [`sweep_2026-12-29_ethiopic_wide/`](sweep_2026-12-29_ethiopic_wide/) | 2 | Ethiopic manuscripts: hidden writing, the open image hosts (29-30 Dec 2026) |
