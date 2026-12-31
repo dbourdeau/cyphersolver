@@ -17,7 +17,7 @@ Status: in progress; two minutes **read in part**. Four letters from Munich carr
 
 In bold the figure in `profile.json`, same convention as before for each text. The answer to the minute of 19 January was found too. None of the persons 757, 727, 728, 733, 736 and 756 has a legible gloss. See "Letters of 1719".
 
-**Added 31 Dec 2026: letters of December 1718 from the volume in between (Wien 130, catalogue entry 12902)**, signed de Wilhelm, no words over the numbers. The key, unchanged, passes the test on them. **208 of 233 enciphered words are sure (0.893)**; without the 40 numbers for persons 186 of 193 (0.964). See "Letters of December 1718". **The rest of the volume** has thirteen more pieces with enciphered words, June to November: 261 of 338 sure (0.772); clear letters name 785 (Count Nesselrot) and 789 (Count Sinzendorf). See "The rest of Wien 130".
+**Added 31 Dec 2026: letters of December 1718 from the volume in between (Wien 130, catalogue entry 12902)**, signed de Wilhelm, no words over the numbers. The key, unchanged, passes the test on them. **208 of 233 enciphered words are sure (0.893)**; without the 40 numbers for persons 186 of 193 (0.964). See "Letters of December 1718". **The rest of the volume** has thirteen more pieces with enciphered words, June to November: 262 of 338 sure (0.775); clear letters name 785 (Count Nesselrot) and 789 (Count Sinzendorf). See "The rest of Wien 130".
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images.
 
@@ -175,20 +175,20 @@ All 195 views were looked at: `verification/wien130-1718/suite/INVENTORY.md`. **
 | Draft to de Wilhelm, 11 June | 78R-81L | 125 | 84 | 70 | 3 | 4 | 7 | 0.833 | 56 of 63 |
 | De Wilhelm, 14 June | 66R, 67L | 11 | 7 | 6 | 0 | 0 | 1 | 0.857 | 3 of 3 |
 | Draft to de Wilhelm, 22 June | 63 | 41 | 26 | 20 | 3 | 1 | 2 | 0.769 | 20 of 24 |
-| De Wilhelm, 23 August | 27R, 28L | 17 | 11 | 10 | 1 | 0 | 0 | 0.909 | 6 of 7 |
+| De Wilhelm, 23 August | 27R, 28L | 17 | 11 | 11 | 0 | 0 | 0 | **1.000** | 6 of 6 |
 | Draft to de Wilhelm, September | 11R, 12R | 24 | 22 | 20 | 1 | 0 | 1 | 0.909 | 14 of 15 |
 | De Wilhelm, 27 September | 24L-25L | 36 | 22 | 17 | 2 | 0 | 3 | 0.773 | 10 of 12 |
 | Draft to the Electoral Prince, 9 November | 189 | 33 | 21 | 18 | 2 | 0 | 1 | 0.857 | 15 of 17 |
 | De Wilhelm, 11 November | 145L-146L | 22 | 19 | 13 | 0 | 0 | 6 | 0.684 | 8 of 8 |
 | De Wilhelm, 17 November | 135R, 136L | 32 | 17 | 14 | 0 | 0 | 3 | 0.824 | 11 of 11 |
 | De Wilhelm, 25 November | 134 | 19 | 14 | 10 | 0 | 0 | 4 | 0.714 | 6 of 6 |
-| All |  | 496 | 338 | 261 | 30 | 6 | 41 | 0.772 | 191 of 227 |
+| All |  | 496 | 338 | 262 | 29 | 6 | 41 | 0.775 | 191 of 226 |
 
-Same key and same classes as for December. All the words not read are numbers for persons. These are passages: persons on other pages of the same pieces are not counted. No piece reaches 95%.
+Same key and same classes as for December. All the words not read are numbers for persons. These are passages: persons on other pages of the same pieces are not counted. Only the short letter of 23 August is above 95%, with all its 11 enciphered words; we leave its state open.
 
 **Test.** Second protocol and both copies hashed first (`suite/PROTOCOLE-2.md`, `suite/GEL.txt`), one run: **-2.499 against -2.808 for the best of 5,000 permuted keys, 185 junctions (60 required): passed.**
 
-**Copies.** Two, by one agent who knew the key; the envoy's drafts are hastily written and some are very pale. They differ, or one of them is in doubt, in 20 numbers: 24R 247, 538; 63L 468; 63R 387, 499; 78R 309; 79L 312; 80R 38; 87R 648, 677; 88L 626; 91L 407 three times, 177 and 98; 189L 764; 189R 611, 108, 278. A word that rests on one of them is at best probable. The settled copy is `suite/copies/final.txt`, written by `mkfinal.py`, which holds the list. A last look, after the test, found four numbers that both copies had left out (92L 764, 67, 789; 12R 764; 28L 761) and one that is not legible (11R): never counted as sure.
+**Copies.** Two, by one agent who knew the key; the envoy's drafts are hastily written and some are very pale. They differ, or one of them is in doubt, in 20 numbers: 24R 247, 538; 63L 468; 63R 387, 499; 78R 309; 79L 312; 80R 38; 87R 648, 677; 88L 626; 91L 407 three times, 177 and 98; 189L 764; 189R 611, 108, 278. A word that rests on one of them is at best probable. The settled copy is `suite/copies/final.txt`, written by `mkfinal.py`, which holds the list. A last look, after the test, found five numbers that both copies had left out (92L 764, 67, 789; 12R 764; 28L 761) and one that is not legible (11R). Only 761 is counted as sure, since a blind copy confirmed it (below); the others are not.
 
 **What they say.** In June the envoy prepares the visit of the Electoral Prince, who travels incognito to the war in Hungary: a garden, a town house to be rented from 780 to please her, a chimney-piece for her, and four rivals to be compared, the Electoral Prince, Duke Ferdinand, the Prince of Saxony and the one of Sulzbach. In August Munich hopes for "a secret assurance" from the Emperor. In November the declaration is put off as long as the Emperor has no archduke, and Munich fears that it will go to Saxony with the Polish crown.
 
@@ -219,6 +219,8 @@ The first three are in `suite/persons.tsv` and count as read here. The names 785
 - 78R, 309 *Hongrie*, and 91L, 98 *Baviere*: only in the table, and the figures are doubtful.
 
 **Blind copy of the letter of 23 December.** Another Claude agent, without the key, the text or our copy, copied its 72 numbers: **72 of 72 the same** (`verification/wien130-1718/blind-23dec/`). Three last figures were marked doubtful (163, 403, 683); an agent who knew the values looked at them again on the image and kept the 3.
+
+**Blind copy of the letter of 23 August.** Made in the same way by another Claude agent: **17 of 17 numbers the same**, 761 without a doubt mark (`suite/blind-23aug/`). No rule was hashed before this one. It marked three numbers "?" (206 twice, 572); an agent who knew the values looked at them again on the image and kept them. No person has checked it.
 
 ## The code
 

@@ -38,7 +38,7 @@ BayHStA, Gesandtschaft Wien 130, thirteen pieces outside views 104-132: letters 
 
 ## De Wilhelm, Nymphenburg, 23 August 1718 (views 27-28)
 
-[27 right] J'ay vû avec plaisir, que Votre Excellence croit come moy, que nous aurons encore avant le depart de #735 de Vienne **une asseurance secrete de** #723, et qu'il tardera autant qu'il pourra à le declarer à cause des raisons d'Etat, que les Espagnols continuent à forger. J'ay vû aussi par la Lettre de V. E. du 17, que #764 soutient son premier langage de [28 left] contenter tous les deux Serenissimes Rivaux. Pourveû qu'à present nous ayons **l'asseurance secrete**, nous pourrons nous tranquiliser, et #735 ne sera pas obligé de souffrir les contraintes de la Cour, ou Vous étez. Le contretemps de la maladie du {#761} est un accident bien facheux [...]
+[27 right] J'ay vû avec plaisir, que Votre Excellence croit come moy, que nous aurons encore avant le depart de #735 de Vienne **une asseurance secrete de** #723, et qu'il tardera autant qu'il pourra à le declarer à cause des raisons d'Etat, que les Espagnols continuent à forger. J'ay vû aussi par la Lettre de V. E. du 17, que #764 soutient son premier langage de [28 left] contenter tous les deux Serenissimes Rivaux. Pourveû qu'à present nous ayons **l'asseurance secrete**, nous pourrons nous tranquiliser, et #735 ne sera pas obligé de souffrir les contraintes de la Cour, ou Vous étez. Le contretemps de la maladie du #761 est un accident bien facheux [...]
 
 ## Draft to de Wilhelm, September 1718, day left blank (views 11-12)
 

@@ -36,7 +36,7 @@ H. S. E. H. approves the two compliments paid to #726 **and** #725, and will giv
 
 ## De Wilhelm, Nymphenburg, 23 August 1718 (views 27-28)
 
-I have seen with pleasure that Y. E. believes, as I do, that before the departure of #735 from Vienna we shall still have **a secret assurance from** #723, and that he will put off declaring it as long as he can, because of the reasons of state that the Spaniards go on forging. I have also seen from Y. E.'s letter of the 17th that #764 keeps to his first language of contenting both the Most Serene Rivals. Provided that we now have **the secret assurance**, we can be calm, and #735 will not be obliged to suffer the constraints of the court where you are. The mishap of the illness of {#761} is a very unfortunate accident [...]
+I have seen with pleasure that Y. E. believes, as I do, that before the departure of #735 from Vienna we shall still have **a secret assurance from** #723, and that he will put off declaring it as long as he can, because of the reasons of state that the Spaniards go on forging. I have also seen from Y. E.'s letter of the 17th that #764 keeps to his first language of contenting both the Most Serene Rivals. Provided that we now have **the secret assurance**, we can be calm, and #735 will not be obliged to suffer the constraints of the court where you are. The mishap of the illness of #761 is a very unfortunate accident [...]
 
 ## Draft to de Wilhelm, September 1718, day left blank (views 11-12)
 
