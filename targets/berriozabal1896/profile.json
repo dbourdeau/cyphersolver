@@ -112,20 +112,79 @@
     "key matching"
    ]
   },
-  {"date": "2026-12-24", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 125 tokens, 34 types, es-modern order 4: reading -2.139 per letter; random keys -5.939 (z 7.4); key annealed onto shuffled ciphertext best -2.662 (mean -2.759, z 7.9); annealer on the real text -2.664. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-24", "kind": "sibling key", "technique": ["key matching"], "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of huerta1901, cardenas1903 and escudero1890, applied to the numbers. None gives Spanish.", "result": "failed"}
+  {
+   "date": "2026-12-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 125 tokens, 34 types, es-modern order 4: reading -2.139 per letter; random keys -5.939 (z 7.4); key annealed onto shuffled ciphertext best -2.662 (mean -2.759, z 7.9); annealer on the real text -2.664. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Write-up check: the held keys reyes1886, reyes1890, reyes1902, escontria1902 and escudero1891, and the new ones of huerta1901, cardenas1903 and escudero1890, applied to the numbers. None gives Spanish.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key applied to two telegrams of 1910 whose texts were known (Díaz to Villar, UDLAP folios 3796 and 4516; Brice Dudout, PRs #5667 and #5666): 46 of 47 and 64 of 64 numbers agree, best shuffled key 0.319 and 0.406. Twelve values added to key.tsv.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-24", "model": "es-modern", "file": "validation.tsv", "tokens": 125, "types": 34, "tokens_per_type": 3.68, "score": -2.139, "nulls": {"random keys": {"n": 200, "mean": -5.939, "sd": 0.515, "max": -4.755, "z": 7.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.759, "sd": 0.079, "max": -2.662, "z": 7.9, "p": 0.1429}}, "power": -2.664, "verdict": "pass", "notes": "claimed per-occurrence score -2.139; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.664"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-24",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 125,
+   "types": 34,
+   "tokens_per_type": 3.68,
+   "score": -2.139,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.939,
+     "sd": 0.515,
+     "max": -4.755,
+     "z": 7.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.759,
+     "sd": 0.079,
+     "max": -2.662,
+     "z": 7.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.664,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.139; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.664"
+  },
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Rebuilt from the cipher alone, starting from the closing formula next to clear words.",
-  "key_evidence": "Printed boxes of the surviving key form No. 11; no clash in 91 repeats; the name is on the archive cards.",
+  "key_evidence": "Printed boxes of the surviving key form No. 11; no clash in 91 repeats; the name is on the archive cards. The key was also in use in 1910: 110 of 111 numbers of two telegrams with known texts agree.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "verification": ["statistical test", "historical consistency"],
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,
@@ -152,6 +211,20 @@
     "note": "second copy made before opening this folder: 125 of 125 numbers agree; letters fit the boxes of form No. 11; made by Claude Sonnet 5.6 agents for Brice Dudout; no person compared the figures (issue #4063)",
     "date": "2026-12-25",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4063"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "The key tested on UDLAP folio 4516 (18 November 1910), whose text was known: 64 of 64 numbers agree. New values for the key. With Claude agents.",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5666"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "The key tested on UDLAP folio 3796 (4 October 1910), whose text was known: 46 of 47 numbers agree. New values for the key. With Claude agents.",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5667"
    }
   ],
   "gaps": [],

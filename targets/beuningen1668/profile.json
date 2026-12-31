@@ -110,7 +110,7 @@
    "Anthropic Claude Sonnet (blind reading of the numbers)"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -190,6 +190,15 @@
    ],
    "what": "Decoded words against the note in the margin: 14 of 19 margin words found; at most 3 with any of 1000 shuffled alphabets.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter of 6 April 1668 counted again under #4889 with the note in the margin, after a new blind reading of it (controls 17 of 17; 9 of 13 word codes confirmed): 23 -> 31 of 36 words, 32 with the first 914; the first figure is by the numbers alone. The bar is 34. No person has checked it (count_2026-12-31/).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -217,10 +226,10 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.661,
+  "fraction_read": 0.784,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "43 of 65 cipher words in two letters, from the numbers alone (66.1%). 9 March: 20 of 29. 6 April: 23 of 36; 12 word codes whose word comes only from the note in the margin are holes, and one code is not settled. With the margin: 55 of 65.",
+  "fraction_read_source": "51 of 65 cipher words in two letters (78.4%). 9 March: 20 of 29 from the numbers alone. 6 April: 31 of 36 with the note in the margin (count_2026-12-31/), 23 by the numbers alone; five word codes are holes. By the numbers alone in both: 43 of 65 (66.1%).",
   "gaps": [
    {
     "item": "Eight words with doubtful numbers",
@@ -266,10 +275,10 @@
     "language": "nl",
     "state": "read in part",
     "cipher_words": 36,
-    "holes": 13,
-    "read_share": 0.638,
+    "holes": 5,
+    "read_share": 0.861,
     "summary": "Trevor is ready to meet Louis XIV's wishes if the States give Van Beuningen the same instruction; the Emperor's resident thinks Spain should settle.",
-    "note": "23 of 36 words are spelled by the numbers. 13 word codes are holes: 12 have their word only from the note in the margin, one (the first 914) is not settled."
+    "note": "23 of 36 words are spelled by the numbers. 13 are word codes: 12 have their word only from the note in the margin, one (the first 914) is not settled. Count with the margin after a blind reading (#4889, count_2026-12-31/): 31 of 36, or 32 with the first 914."
    }
   ]
  }

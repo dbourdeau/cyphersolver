@@ -124,6 +124,15 @@
    "kind": "verification",
    "what": "Review: Kervyn de Lettenhove, Les Huguenots et les Gueux VI (1885), pp. 30-32, tells the same plot from other letters of Farnese: the French captain who warned Montigny, Alençon, Orange, Aire, Armentières, Cambrai, Richebourg and the letters.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "ril changed from infantería to gente at three places (issue #5632, PR #5655). Decipherments of the time of other letters in this cipher give gente. The count stays 860 of 898. som = merced is doubtful (perhaps Jom) and unchanged until the image is seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -173,6 +182,20 @@
     "date": "2026-12-25",
     "source": "targets/genova1580",
     "note": "First use of Cp.30 in this repository."
+   },
+   {
+    "who": "coforfe",
+    "role": "key corrected",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5632",
+    "note": "ril = gente, from the decipherment of 1577 of another letter in this cipher"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5655",
+    "note": "test of ril and four other code words with the sign left blank"
    }
   ],
   "gaps": [

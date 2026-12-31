@@ -65,7 +65,8 @@
   {"date": "2026-09-21", "kind": "solver", "technique": ["key matching"], "what": "Applied the provisional R2051 and R2052 Rechteren-family keys (marks dropped) to the 424 groups.", "result": "failed"},
   {"date": "2026-09-21", "kind": "reading", "what": "Read images 5448-5449 from the scans: headed 'Ont cyfferde Missive', same dates and Secreet as the cipher; transcribed the 310-word decipherment.", "result": "worked"},
   {"date": "2026-09-21", "kind": "verification", "what": "Margin numbers of the decipherment (688, 107, 94.., 34..) match the last groups of cipher rows 1-4.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): the cipher groups parsed from DECODE's transcription (R1039_cipher_groups.txt, R1039_groups.tsv, the DECODE file) and the contemporary decipherment transcribed from the scans (R1039_decipherment.txt)", "result": "worked"}
+  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): the cipher groups parsed from DECODE's transcription (R1039_cipher_groups.txt, R1039_groups.tsv, the DECODE file) and the contemporary decipherment transcribed from the scans (R1039_decipherment.txt)", "result": "worked"},
+  {"date": "2026-12-31", "kind": "solver", "technique": ["plaintext matching"], "what": "Group-by-group alignment of R1039 with the decipherment by beam search, jointly with R2052 and R2032, protocol hashed first (alignment_try_3112/, PR #5620): 10 of 116 masked groups recovered (best control 5), 0 cases for the second test, which needed 10. No key.", "result": "failed"}
  ],
  "outcome": {
   "method": "read from existing decipherment",

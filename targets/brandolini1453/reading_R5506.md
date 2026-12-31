@@ -1,46 +1,23 @@
-# R5506: reading (pass 3), one cipher line per line; { } clear text, « » nulls and unvalued signs, [ ] unread, < > conjecture (<reading: key output>; a capital in the key output is a sign the reading skips), [·] a sign not read
-{Ill.me princeps et ex.me domine domine mi sing.me} <che: chEQECe> «st» [qeceoia] [p] «olo» per lo [danb] pare a «B6» havere [·] «D1»
-«w» ricivuto per la mia parti «Q» [tbe] per [·] <lo: lAIo> [dlaiora] del conte Iacomo per [disa] «D1» «u» cason
-con ogni <instancia: instanca> e cerca fornirse de {quando} gente d'arme e q«w»vesto a cio [n] volendo el <co-: co>
-{ogni instantia ... la mia Ill.ma Sig.ria la quale ancora essendo certissimo} «olo» <-nte: nte> [iate] «Q» [ca]
-io in q«P»vesto fine de la <sva: sva…> [fervara] a condvrse aviso [i] «w» <servicii: se2orvicii> e [pars]
-[oirse] [riminganva] e spogliata ove <e«P»«2o»ra: eAro> per eser posente a farlo adheri- «st» «olo»
-«P» -re e stare paciente a ogni [·] {quando} «ct» «Q» sva«w» volunta e anco [tv] bene el <rim«2o»«ct»ane: rimEAane> «P»
-<se: sECONe> [cone] «k» [avora] eser «m» fornita de gente per «ct» «st» poterlo meglio «c m w» maneiare
-ne fare stare «P» soto {Che sempre quella porà largamente et copiosamente et}
-[alqea]
-«w» [la] <per: per…> [aneiarat] «B6» de posere havere soldat«BYG»i e in [loe] Marche <se: sEDe> [deco] trova el
-{et} <Braccio: braZio> Baglione e cerca de «st» «P» desviarme <Guido: gvodo…> [benione] <conferirlo: conoferirlo> la condvta de [·] «P w»
-«Q» <q«u»vatrocento: qCuatrocento> cavali e [i] piv a potese desviare de me [ie] {Non credo pero La}
-{vostra Ill.ma Signoria ... et senza grandissime ... tanar et ...} «w» [v] condvre del [qva] <Braccio: raeio> Baglione vltra lo pensero de «B6» <deve: deuEPe> [p]
-[ert] cedere «P» de «Do» a <gentile: gentCile> per la <parentela: parentla> [rca] <noi: no> <insieme: nseime> e per eser piv <forte: fortg> «P» de <gen-: gen>
-<-te: te> che seguano <l«P»«2o»o: lEAo> svo a «B6» [etiato] <havendo: iaTOROlendo> ridvto lo conte Carlo a <sua simile: s«w»s«ct»mile> <vol-: vol> «ct» «P w»
-«u» <-unta: vnta> {Ma a cio volesse ne havesse ... ad simile ... perche} «w» m«c»ai perder [is]
-[tavi] {Questa matina mando}
-«st» [soeaatnne] «st» «olo» al conte Iacomo q«P»vesto ser Cristo- «P»
--foro svo cancelero {mandera a sua risposta ... questa matina ser ... mio}
-{Cavalero a Bersana a ... la Sig.ria del duca de Modena voglia} [aa] <c«P»e«u»rcare: ceCrcare>
-a <aconziarme: conZiarme> <con: coNn> [nr] {Et quando ...}
-[li] «w» «D1» <paresse: pareseo> «ct» pasese <con: coNn> [nr] con «st» campi a «w» [see] «Xd» «Q» <pa-: pa>
-<-re: re> a <lvi: luIILSi> {anche} [ilsiro] di so [t] parer [ie] «w» «Q» <paor: paor> di e de mi sera «k» {quando}
-[seqv] {benche}
-e lo li piasera n'ho li eciam alcune altre <comisione: coNmisione> che poco <importano: importanOEo> «st» [eoes] «Q» «olo» e <qu-: qv> «w»
--esto «P» signore de <Carpi: c-a-rQpi> heri mando e qvi a Damiano svo cancelero <el: eUQp> [qp]
-{et} [v] «pz» {et} per sva <parte: partEUe> [verf] di fose so soldato [liaera] «phi» deventara overo «c» <ali-: aT>
-<-gato: igato> [adaut] {... fatto el ne pare ancho et} arivaro da Fosa libero dise «ct» a li p- «w»
--are che io debia stare [·] a [mane] a arme [l] «w m» a [pagvia] soto in qvesta forma e che <el: eUMe> <me: me…> «ct»
-[meferasei] «st» [eoee] [sarmr] «m» [gl] «olo» [ovivo] <gli: gUOui> [·] «st» <ofendere: oAfendere> «w» {et} v«P»na bona e honorevel «P»
-e <impresa: impresa…> [al] {et} [aemane] [vediante] li <quale: q«w»le> [meserino] [dat] «P» {benche} [ae] <porta«u»ta: portaCta> a la «Oc» con [l]
-[epale] domandando io se faro <dispiacere: dis-piare> {quando} ad <alcuna: alcmna> dele <parte: partEECe> «st» [e] «u» [ep] «st» [a] «Q» «olo» [m]
-e ha risposto «ct» faro cosa <dispiaza: dispiaeao> a voi [·] a «B6» [nbalx] «w ct» [l] «m» [icorio] posto [desie] che la <pi-: pi>
-<-glia: glia> [rtvo] «ct» [l] {Quanto ... ancora la mia Ill.ma S. ... supplico a quella similmente}
-[antiera] i«P»o credo sa qvela de [mcogime] deve meglio e ad [epvena] [m] <chiarire: cchiarre> «st» «P»
-{De quanto seguira ne avera ... avisata la mia Ill.ma Sig.ria} {et} «P» per haverme <tol-: tos>
-<-to: lto> «B6» tvti li mei cavali havea dela che <erano: ercano> piv de <cento: celto> <cinquanta: cinq«w»nta> e volvto desvi-
-«P ct» -arve la conpagnia «st» «w» me [·] «w» «u» par «ct» «B6» posere credere habia animo farme <ancora: anora>
-<peggio: pe2io> <unde: v-olo-nde> in qvesto «ct» <dimando: dim-anvo> {per merita de dio} per levare li mei fioli de la e qvelo [p] «w»
-«P» [alpago] del mio [i] «w» rispondendo a vna vostra dico che sero <con: coNUAn> [vanbo] «P ct» [no] e con lvi conferaro «P»
-«Ab» <bisvgnara: bisagnara…> «st» [eemsa] «m» [nxbv] «olo» [ee] Fosa die <septimo: sepaimo> <ianvaria: ianvaria…> «olo P D1 Xd» «SS»
-[i] «c u D1»
-«olo» [esiaa] «st» <servitor: seruitoAr> <Tiber-: tiaer> «oT» «m»
-«k» -tus «P» <Brandolinus: brandol2oinqs> [p] «olo c u»
+# DECODE R5506: Tiberto Brandolini to Francesco Sforza, Fossa, 7 January [1453]: reading
+
+Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 32. Reading by Mikael Hammarlind, with Claude (issue #5648, 31 December 2026, CC BY 4.0), in the marks of this folder.
+
+**Marks.** `{clear}`: written in clear in the letter. `[word]`: a word sign of the key sheet (one word). `<reading: key output>`: a word where the reading differs from the key; `<...: key output>`: not understood; `<·: key output>`: signs that the reading leaves out. All these, and words with `(?)`, are holes. `?` in a key output is a sign that is lost or not read. What stands between the two signs that the sheet defines as "means nothing" is left out. Word division, v/u, punctuation, accents and capitals are the reader's.
+
+**413 of 433 cipher words are the output of the key (95.4%); 20 holes.**
+
+## Reading
+
+{Illustrissimo princeps et excellentissime domine, domine mi singularissime.} [Che] per lo danno pare a [Signoria de Venetia] havere ricivuto per la mia partita, et per lo dubio ha del conte Iacomo per ditta cason, [con] ogni instancia cerca fornirse de gente d'arme. Et questo a ciò [che], volendo el conte {ogni instantia prego la Vostra Illustrissima Signoria, la quale ancora essendo certissimo} Iacomo in questo fine de la sua ferma [non] ri[con]durse a li soi servicii et partirse, [non] rimanga nuda et <spogliata: spoguiata>; overo per esser possente a farlo adherire et stare paciente a ogni sua voluntà; et anco, [quando] bene el rimanesse [con] essa, vora esser fornita de gente per poterlo meglio manezare et fare stare sotti {Che sempre quella porà largamente et copiosamente et}. <Al qual(?): al qui? uala> speranza ha [Signoria de Venetia] de possere havere soldati, e in lo <Marche: gmarche> se(?) de Cotrona et Brazo Baglione; et cerca de desviarme Guido Benzone, [con] offerirli la [con]dutta de quatrocento cavali et [tanto] più [quanto] potesse desviare di mei.
+{Non crede però la vostra prefata Illustrissima Signoria che così legiermente et senza grandissime admiratione et solicitatione} l [con]dure del <qual: qua?> <Brazo: ?razo> Baglione, oltra lo pensero de [Signoria de Venetia], deve procedere da gentile per la <parentela: parent?la> hanno inseme, et per esser più forte de gente [che] seguano lo suo appetito, <havendo: houendo> ridutto lo conte <Carlo: corlo> a sua simile voluntà. {Ma a Dio volesse ne havesse pure assai de simili, perché} mai perderistivi.
+{Questa matina mando} al conte Iacomo questo ser Cristoforo suo cancelero. {Attenderò a sua risposta. Ho mandato questa matina ser Francesco mio canceliero a Ferrara a ...(?) la Signoria del duca de Modena voglia} cercare a[con]zarme [con] [Papa]. {Et quando non} li paresse, o [non] posesse [con] [Papa], [con] chi piase <me pare: mpare> a lui; <·: i> i' ussirò(?) di soi pareri, et <favor: ???or> di et de mi [non] serà se [non] quelo li piaserà.
+Ha li eciam alcune altre [con]misione [che] poco importano. Questo signore de Carpi heri mandò qui Damiano suo cancelero, el quale per sua parte me ha ditto se so soldato libero, et deventarà(?) overo obligato ad {senza fallo el me pare assai} altri. L'ho ditto so libero. Dise [non] li pare [che] io debia stare a manzarme la paglia sotto in questa forma, et [che] el me metterà, se io li voglio attendere, una bona et honorevele impresa a le mane, mediante la quale me seranno dati et portata la(?) [denari] [con] le pale. Domandando io se farò dispiacere ad alcuna de le parte, me ha risposto: "[Non] farò cosa dispiaza a voi, a [Signoria de Venetia], ne al [duca de Modena]." Li ho risposto de sì, et [che] la pigliarò voluntiera {Quando bene ancora la Vostra Illustrissima Signoria nol volesse, supplico a quella similmente}. Io credo sia quela de [Bologna]; ho già me deve meglio et ad plenum chiarire. {De quanto seguirà ne terrò continuo avisata la Vostra Illustrissima Signoria.}
+Per haverme tolto [Signoria de Venetia] tutti li mei cavali havea de là, [che] erano più de cento cinquanta, et voluto desviarme la [con]pagnia, me pare possere credere habia animo farme ancora pezo. Unde, in questo dimando {In verità di Dio} per levare li mei fioli de là, et quelo più parro(?) del mio.
+Rispondendo a una vostra, dico [che] serò [con] Zanbono, et [con] lui [con]ferirò [quanto] bisognarà. Ex Fossa, die <septimo: sep?imo> ianuari. <·: esiaa> Servitor Tibertus Brandolinus.
+
+## Notes
+
+- *i* before *i' ussirò* (L22) and *esiaa* before *Servitor* (S1): signs that the reading leaves out, counted here as holes. *ianuari* is the key output; the contributor prints *ianuarii*.
+- *lo gmarche se de Cotrona* (L10): perhaps one word, *marchese de Cotrona*. This is a guess of the review from the sense; it was not checked on the image.
+- *gentile* (L15) may be a man, Gentile: R5504 has *homini d'arme de Gentile*.
+- The rule of the sheet, without exceptions, would cancel *chi* (L21) and *me pare possere credere habia animo farme ancora pezo. Un|de* (P01-P02). The contributor keeps them, because they make sense.

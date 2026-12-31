@@ -37,6 +37,41 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent.  Compared with the public scan in the review by an AI agent: all 127 numbers and the answer on p. 63. No person has checked it."
    }
+  },
+  {
+   "id": "12380 p. 4",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12380, PDF p. 4",
+   "date": "1878-01-27",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Querétaro -> Mexico City",
+   "places": {
+    "from": "Querétaro",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 27,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12380.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12380.pdf#page=4",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: all 27 numbers. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -113,6 +148,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 127 tokens, 28 types, es-modern order 4: reading -1.983 per letter; random keys -5.933 (z 6.0); key annealed onto shuffled ciphertext best -2.94 (mean -3.099, z 8.2); annealer on the real text -2.857. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5660) run through the key by script: 6 of 6 cipher words straight from the key, 0 more from the clear copies, 0 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -163,7 +204,7 @@
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 19 of 19 cipher words; 19 straight from the key, 0 more from the clear copies, 0 not settled.",
+  "fraction_read_source": "decode.py and decode_12380.py --check: 25 of 25 cipher words in two telegrams, all straight from the key (one new cell, 64 y), 0 not settled.",
   "provenance": "contributed",
   "credits": [
    {
@@ -179,6 +220,20 @@
     "date": "2026-12-30",
     "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "The telegram(s) and the readings. Images: AHSEDENA, Memórica México (linked, not copied). With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5660"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5660"
    }
   ],
   "texts": [
@@ -203,6 +258,29 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: all 127 numbers and the answer on p. 63. No person has checked it."
+    }
+   },
+   {
+    "doc": "12380 p. 4",
+    "label": "27 January 1878, Gayón: received",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12380.txt",
+    "decryption": "decryption_12380.txt",
+    "reading": "reading_12380.md",
+    "reading_section": "## 27 January 1878, Gayón: received",
+    "translation": "translation_12380.md",
+    "summary": "He has the telegram of the day before.",
+    "cipher_words": 6,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "6 of 6 cipher words straight from the key, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5660 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: all 27 numbers. No person has checked it."
     }
    }
   ],

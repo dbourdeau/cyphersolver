@@ -1,6 +1,6 @@
 # Jean du Bellay (London) to Montmorency, 1529 — BnF fr. 3077 and fr. 3078 (catalogue item 4)
 
-Status: in progress. The 22 Oct 1529 opening is in print (Scheurer, snippet view only); the leaf was read here in part on 23 Oct 2026 (partial reading, below the reading bar).
+Status: already in print (Le Grand 1688, Scheurer 1969), written up (docs/dubellay.html). The 22 Oct 1529 opening is in Scheurer (photographs of the pages seen by chikchikchak on 31 Dec 2026); it was read here from the leaf in part on 23 Oct 2026 and throughout on 31 Dec 2026 (last section). The 30 June 1529 letter was transcribed and read from the leaf on 31 Dec 2026.
 
 **22 Oct 2026, reading audit** (George Lasry's test): the 22 Oct 1529 entry is *decoded, not read*: the repository has only Le Grand's clear part; the ciphered opening is Scheurer's (Google Books snippets). The leaf fr. 3005 f. 165 is now reachable through the Gallica IIIF, so the opening can be deciphered here with the 1529 key.
 
@@ -271,10 +271,8 @@ this reading.) Still open on those lines: v30 after "ont mais", w2 after "ce que
 
 ## Remaining gaps
 
-- p. 21 line 7: two signs (ρ with a triangle foot, a small x) between *lieu* and *ou* have no value (the smudged sign
-  before *roy* is the a cup, 14 Nov 2026). blocker: too short; isolated signs with no counterpart in the print, probably nulls or a slip.
-- Scheurer t. I seen only through Google Books snippets. blocker: externally blocked; snippet view only.
-- 22 Oct 1529 opening (fr. 3005 ff. 165r-166r): read in part 23 Oct 2026 (texts/22oct1529_reading.md); f. 165v ll. 21-35 and f. 166r ll. 1-5 in part (ll. 24-25, 29 and f. 166r l. 1 closed 14 Nov 2026 by Brice Dudout) and the word signs ꝑ, ℋ, ꝏ, # left open - blocker: needs-physical-access; Scheurer t. I (1969) prints the whole opening (snippet view only) and Friedmann's key NAF 4206 no. 5 is not imaged
+- 16 June 1529: one sign after "quelque mot a", in the clear text below the block; undeciphered in Scheurer p. 41 n. 3 too. blocker: too-short; it occurs once.
+- 30 June 1529 (fr. 3040 f. 68): one person sign, *Norfolk* (L&P IV 5742) or *Anne Boleyn* (Scheurer 1969 p. 58). blocker: too-short; the sign occurs once, and it is not Anne's sign of 17 October.
 
 ## Escalation
 
@@ -318,3 +316,72 @@ The audit asks for the cipher as written beside each decryption.
   IIIF route) or a logged-in fetch of R4229 unblocks it.
 - No change to class, method, states or fraction_read.
 
+## 31 Dec 2026, chikchikchak (with Claude Opus 5.6): 30 June transcribed, 22 October read through
+
+**30 June 1529.** fr. 3040 is Gallica `btv1b9059870w`; f. 68r-69v = views 110-113. All the cipher was transcribed sign by sign:
+`texts/30jun1529_transcription.txt` (842 signs, 5 marked doubtful), values in `texts/30jun1529_signs.tsv`; `python decode_signs.py` prints the
+decode. 18 signs are hidden in the binding today. They come from Clairambault 329 f. 139 (`btv1b9000762t`, views 125-126): that copy
+is not a decipherment, as Tomokiyo's list was understood here, but an 18th-century copy of the cipher itself, sign by sign.
+
+- Le Grand's "[...] et [...]" is one person sign after two nulls. *Letters and Papers* IV 5742 (1875, in `ref/`) already has "du duc de Norfolc", from a
+  transcript. So the name is not new.
+- Le Grand's "quelque peu paoureux" is *quelque peu amoureux* in the cipher. The m is one of the signs taken from the copy; the a before it is
+  visible on the original. **Not new:** Scheurer (1969) p. 58 already prints *amoureux* (seen the same day, see below).
+- "a la Haye" (Le Grand; L&P repeats it) is *a haste*, in clear on the leaf. The other differences are listed in `texts/30jun1529_reading.md`.
+- Letters: the double epsilon has two forms, two loops = u (*trouvant*, 22 Oct) and three loops = rr (*courrier*, *arrivant*, *verroient*, *arrivee*).
+
+**22 October 1529.** `texts/22oct1529_reading.md` now builds sentences throughout: 442 cipher words, 14 marked places, 0.968 (0.922 before, on all words). It counts as read since the review of PR #5647 (31 Dec 2026). The changes and
+their evidence are in the log and in the corrections file.
+
+**17 October 1529, one blank.** Le Grand prints "ce Roy ne vivra gueres plus que [...], auquel". On the leaf (fr. 3078, view 117) the blank is the double-u
+sign, which is *l'Empereur* on 30 June and fits on 22 October. Proposed; `texts/17oct1529_reading.md` was not changed.
+
+**What this is not.** Both texts were in print before (Le Grand, L&P, Scheurer), so nothing here is a first decipherment. The readings are one AI
+pass, made with the printed text or the earlier reading at hand, and no person has checked them.
+
+**Lead for the print check.** Scheurer t. I can be borrowed at https://archive.org/details/correspondancedu0000remy (an account is needed; the
+search inside refuses scripts).
+
+## 31 Dec 2026, chikchikchak (with Claude Opus 5.6): 17 October, 22 June p. 3 and 16 June line 7
+
+**17 October 1529, all the cipher.** `texts/17oct1529_transcription.txt`: 2243 signs, 582 cipher words, 9 signs marked doubtful, 13 cut at the inner margin and supplied; every sign has a
+value (`python decode_signs.py 17oct1529`). The reading now follows the leaf from "Au demourant" to "d'en avoir pitié". Le Grand's print holds, with these corrections:
+
+- "de la plus grant partie *luy ay couppé la broche*, voyant qu'il ne touchoit au bien des affaires du roy qu'on luy accordast": on most of Wolsey's requests du Bellay cut him short. Le
+  Grand lost the words and ran two sentences together; L&P IV 6011 lacks them too. **Not new:** Scheurer (1969) p. 108 prints them.
+- "qu'il *ne* seroyt ja besoing que je misse en chiffre" (clear on the leaf; Le Grand drops *ne*, L&P has the sense).
+- "faict *rechercher*" for *requerir*, "le pis de son *cas*" for *mal*, and smaller ones listed in the reading. The blank after "plus que" is the double-u sign, *l'empereur* (so Scheurer p. 110).
+
+**22 June 1529, view 27.** The nine cipher lines are transcribed (168 signs) and agree with the decipherer and with Le Grand. "Ung bon *juillet* preparatif" is enciphered
+i-u-ll-e-t; before "la medecine" it is probably *julep*, not the month (a suggestion).
+
+**16 June 1529, line 7: closed.** The three signs without value between *lieu* and *ou* occur on view 27 of the 22 June letter (ρ with a triangle foot l. 6, the barred sign l. 4, the small
+r l. 7), and the decipherer passes over each. They are nulls. The boxed cross of p. 21 and the Cardinal's sign of p. 113 are different signs.
+
+**30 June 1529 against Scheurer.** A photograph of Scheurer t. I pp. 58-59 shows that he had *amoureux* in 1969. He prints *Anne Boleyn* where L&P has Norfolk. The table is at
+the end of `texts/30jun1529_reading.md`. He divides *eu refaicte*; the double u (below) gives *euvre faicte*.
+
+**Scheurer pp. 41, 108-112 (photographs, 31 Dec 2026).** 22 October: the reading made here from the leaf agrees with his, *juges* and *non* are confirmed, *me desplaise* is corrected to *me deusse*. 17 October: his pp. 108-111 agree throughout and already have *couppé la broche*, *l'Empereur*, *rechercher* and *cas*, so none of the corrections of Le Grand is new. 16 June: his notes 2 and 3 report an undeciphered sign twice. The first is four signs, all nulls elsewhere; the second stays unread (`texts/16jun1529_decryption.md`).
+Copies of 17 October named by Scheurer p. 111: BnF fr. 5499 ff. 147v-150, fr. 20456 pp. 293-298, Clairambault 330 ff. 71-72.
+
+## 31 Dec 2026, after Brice Dudout's review of PR 5647: signs for double letters
+
+He asked that every change between the key output and the reading be marked, for instance *baile* > *baillé*. Checking that showed that some values were wrong, not the readings. **The cipher has one sign for each of
+these doubled letters:**
+
+| Sign | Was | Is | Evidence |
+|---|---|---|---|
+| x with a diamond head | l | **ll** | 19 of 19 places on 30 June and 17 October (telle, malle, recullé, aller, elles ...); *aller*, *avaller* under the 22 June gloss; *allée* on 16 June |
+| dash and cup | n | **nn** | 10 of 10 (ennuiz, ennemys, bonne, donnassent ...); *honnestes*, *tiennent* under the gloss |
+| bar with an arch | m | **mm** | 2 of 2 (commission); *homme*, 22 October |
+| double epsilon, two loops | u | **uu** | *trouué* twice, *trouuant*, *trouuez*, *nouuelles* (gloss), *euure* |
+| h with a barred stem; tall hook with a loop; double epsilon, three loops | ff, ss, rr | same | as before |
+| H | p | **pp**, probably | one place, *apporter* under the 22 June gloss |
+
+Tomokiyo's table sets six of these signs apart in its last row (under f, l, m/n, s and u) without saying why. Outside check: with ll and uu in `key_p21.tsv`, Brice Dudout's decoder (`verify_dudout_20261114.py`) gives *trouuez* and
+*allee* on 16 June, where it used to miss a letter in each.
+
+On 30 June the sign is the uu one in "que j'eusse e-uu-r-e faicte": *euvre faicte*, not Scheurer's *eu refaicte*.
+
+New files: `texts/30jun1529_decode.txt` and `texts/17oct1529_decode.txt` (key output, unedited), `check_marks.py` (compares a reading with the key output and counts the cipher words and the marks). The `reading_review`
+blocks written by the author of the readings are removed.

@@ -96,3 +96,7 @@ and "Monsignore", 5 words read and 2 doubtful (the cramped gloss "di Livorni").
 
 The target stays "already solved" (no write-up): the reading is the Roman office's own decipherment, and the gloss
 "di Livorni" can only be settled on the leaf.
+
+## R60: the see is probably Lyon (31 Dec 2026)
+
+The second figure run of R60, `5333916705502`, gives *lione* with the Biermann-Bosbach key (5 null, 33 l, 39 i, 16 o, 70 ne, 5 5 null, then the closing flourish), where the cramped gloss had been read "di Livorni" with doubt. The count stays 5 of 7, with other words open: *Il* (the key has *a*) and *di*. Two holes is what the floor for short texts allows. It rests on one copy of the digits; the gloss on the leaf can settle it. See `count-3112/README.md`.

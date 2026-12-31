@@ -514,6 +514,16 @@
    "kind": "verification",
    "what": "Review of PR #5544: the count (713 of 722) and both controls were run again with the same result, and the three letters were read in full. By script, the table as completed in doria1577/key.tsv and Cp.30 (genova1580/mendoza1581) agree on all 57 shared consonant and vowel signs and on 28 shared code words; the older key_frozen.tsv differs in the rare signs 14, 26, 34 and 2. The images were not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Five code words of the table corrected by coforfe (issue #5632) and tested by Brice Dudout (PR #5655): two AI readers chose a word for the blank sign; pam 8 for and 0 against of 10, som 4 of 4, fom 7 of 8, ril 6 of 6, Tam 2 of 2, under the three places asked for. The frozen key is not changed. No count changes: pam and som do not occur in the letters read with it here.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -598,6 +608,20 @@
     "date": "1577",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/5544",
     "note": "decipherment EST,LEG,1410,136 of the letter 1410,134, from which part of the code words for the letters of Doria come"
+   },
+   {
+    "who": "coforfe",
+    "role": "key corrected",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5632",
+    "note": "pam mucho, som ninguno, fom luego, ril gente, Tam nuestro, from the letter 1410,77 and its decipherment 1410,111 and from the alphabetical order"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5655",
+    "note": "test of the five values at 48 places with the sign left blank: four supported, Tam open"
    }
   ],
   "texts": [

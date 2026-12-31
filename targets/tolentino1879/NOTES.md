@@ -1,6 +1,6 @@
 # tolentino1879: General Francisco Tolentino, Guadalajara, to the Secretary of War, seven telegrams about Colima, November 1879 to June 1880
 
-Status: already solved. The clear copies of the time are in the same files. This folder adds the key and the copies. Key alone: 136 of 150 cipher words; with the clear copies 149. Eleven more telegrams were added on 31 December 2026 (below): 353 of 448 from the key, 429 with the clear copies.
+Status: already solved. The clear copies of the time are in the same files. This folder adds the key and the copies. Key alone: 136 of 150 cipher words; with the clear copies 149. Eleven more telegrams were added on 31 December 2026 (below): 353 of 448 from the key, 429 with the clear copies. One more, of 9 December 1881, was added the same day (last section): 15 of 17.
 Found by Tarruck Wheeler (github.com/Tarrucks) (issue #5406, December 2026). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 
@@ -138,3 +138,29 @@ Checks:
 - 12067 p. 51: the last line and the edge of the sheet are cut or folded.
 
 Credit: tox5tox5, with Claude (Anthropic) (issues #5571 and #5572): the find, the copies and the readings.
+
+## A telegram of December 1881 (issue #5638)
+
+Added on 31 December 2026 from issue #5638 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_12077.md) · [English](translation_12077.md) · [numbers](transcription_12077.txt) · [word by word](words_12077.tsv) · [check](decode_12077.py) · [new values](key_12077.tsv)
+
+A year and a half after the telegrams above, Tolentino still uses the same letters. Eleven of the fifteen cover words are new. The sheet has *herzago vino* after *alarma y*; the clear copy has nothing against these two words, and they stay open.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12077 p. 184](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12077.pdf#page=184) | Francisco Tolentino | Guadalajara, 1881-12-09 | p. 185 | 3 | 17 | 15 | 0 | 2 |
+
+Together: 3 numbers, 17 cipher words, 15 from the key, 0 more from the clear copies, 2 not settled.
+
+Words that the key does not give exactly (in brackets the signs):
+
+- 12077 p. 184: *(no word)* (herzago) - not settled, *(no word)* (vino) - not settled
+
+Checks:
+
+- The key was run over all the signs by script (decode_12077.py --check): the counts are in the table.
+- 12077 p. 184: compared with the scan in the review by an AI agent: the numbers and the clear copy. Clear copy: p. 185.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched.
+- *Heages* is copied as written; the word meant is perhaps *herrajes*.
+- The ministry noted on 12 December: "Noted, and publish it" (p. 185).
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5638): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).
