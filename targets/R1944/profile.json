@@ -66,8 +66,8 @@
   "key_order": "unknown",
   "word_division": "unknown",
   "doubled_letters": "unknown",
-  "sibling_key": "unknown",
-  "notes": "Key not identified; groups not aligned to the clear copy."
+  "sibling_key": "Berlin code of the same envoy, targets/bourdeaux1799 (dudout/berlin-table/, 1799-1800): held-out test on fol. 294v passed with no margin on 31 Dec 2026 (dudout/key-3112/).",
+  "notes": "Partial key in dudout/key-3112/key.tsv: 66 of 115 groups have a value, from the clear copy and the Berlin table of targets/bourdeaux1799."
  },
  "conditions": {
   "prior_solution": {
@@ -134,6 +134,12 @@
    "kind": "transcription",
    "what": "Transcribed the code groups line by line from the full-size Nationaal Archief scans, with the mark over each group (texts/R1944_transcription.txt): 115 groups in 11 lines, 5 marked doubtful. No key, so no decoding check; the pair 237: 927+ recurs where the clear copy has 'zyn Cyffer' twice, and 927+ again near the end where it has 'nieuw Cyffer'. By Claude (session of 14 Nov 2026), not checked by a person.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "sibling key",
+   "what": "Aligned the 115 groups to the clear copy with the Berlin table of targets/bourdeaux1799 (dudout/key-3112/): 66 groups with a value, 29 codes sure, 21 probable, 9 fixed once, 47 open. Rule hashed first; key built on fol. 294r and run once on fol. 294v: 11 of 12 valued groups at their place (0.917), best of 200 shuffled keys 0.500; no margin, and not blind for the Berlin codes. By Claude Opus 5.6 agents run by Brice Dudout, not checked by a person.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -141,6 +147,8 @@
   "method_basis": "The ministry's contemporary clear copy of the despatch (fol. 295, N. 16, Berlin 31 Jan 1801) was found misfiled as image 3 of DECODE R1946 and transcribed; the code groups were not decoded.",
   "contribution": ["catalogue correction"],
   "class": "already solved",
+  "key": "partial",
+  "key_file": "dudout/key-3112/key.tsv",
   "fraction_read": "unknown",
   "grades": "unknown",
   "verification": [
