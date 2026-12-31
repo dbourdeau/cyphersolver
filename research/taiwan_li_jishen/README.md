@@ -1,4 +1,4 @@
-# Eight telegrams of 李濟琛, August 1926 to May 1927: the code 勝密 renumbers the public telegraph code; a rule written on one sheet passes unchanged on three others
+# Eight telegrams of 李濟琛, August 1926 to May 1927: the code 勝密 looks like a renumbering of the public telegraph code; a rule written on one sheet passes unchanged on three others and misses the bar on three
 
 國史館 / Academia Historica, Taipei, series 革命文獻, volumes 002-020100-00002, -00005 and -00026. The catalogue gives 李濟琛 as sender. A decoder of the time wrote Chinese characters on or beside the four-digit groups, so the sheets hold both the cipher and its plaintext.
 
@@ -22,7 +22,7 @@ The last column is descriptive: cases whose public page had no support on the fi
 
 **The 24 frozen rules** listed in measure 1 were run on each of the seven sheets as well: 2 agreements at most on any sheet, all failed (one has 11 cases on 00005-004, so no verdict there).
 
-- **Analysis.** The rule foretold most characters on five sheets it was not made from, over nine months. 勝密 is the public code renumbered, not a book with its own order.
+- **Analysis.** The rule foretold most characters on five sheets it was not made from, over nine months. 勝密 is probably the public code renumbered, not a book with its own order; three of the six other sheets miss the bar, so this is not established.
 - **00002-011 is in another code**, and names another. It has only 26 cases and no rule here fits it.
 - **00002-053.** The number under the copied 騰 ends in 524, and 勝 is 0524 in the public code. We leave the character as copied. Of its 23 misses, 18 differ from the rule by one digit. This sheet has nearly all its digits visible and the two readers agree on 541 of 548 of them, so slips made before the sheet reached the decoder are a possible cause; this is a hypothesis.
 - **00002-038 names 勝密 and still fails.** Five of its ten misses differ by one digit, five by two or three. Its last digits are mostly under the ink. The rule may be the same and the copy poor; the measure does not show it.
