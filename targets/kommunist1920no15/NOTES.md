@@ -48,9 +48,14 @@ Because these April 1921 messages use distinct cipher systems and carry Bureau r
 
 ## Remaining gaps
 
-- **5 open digit runs in `g47–g63`**: stray `6`, `66`, `6`, `0058` (possibly truncated `158 = м` for `предлагае[м]`), and `73` (context `28 = д` for `еже[д]невны[е]`).
-- **Missing groups `70–275`**: header states 275 five-digit groups, but only part 1 (`g01–g69`) survives on p. 97 of `I.301.8.664/5`.
+- **5 open digit runs in `g47–g63`**: stray `6`, `66`, `6`, `0058` (possibly truncated `158 = м` for `предлагае[м]`), and `73` (context `28 = д` for `еже[д]невны[е]`) - blocker: illegible (digits lost or added in reception).
+- **Missing groups `70–275`**: header states 275 five-digit groups, but only part 1 (`g01–g69`) survives on p. 97 of `I.301.8.664/5` - blocker: needs-physical-access.
 
 ## Escalation
 
-- Check `CAW I.301.8.664/4` (next archival file to inspect for parts 2–4, groups `70–275`, of `nr 15`) and any duplicate reception copies that resolve `g47–g63`.
+- [x] siblings - the other `komunist` telegrams of the file (pp. 96, 99-108) use other ciphers
+- [x] known-keys - the table follows the rule of krasnyj1920, pechatkino1920 and klub1920
+- [x] retry - groups 47-69 read again at 4x zoom
+- [ ] clear-pages - not recorded
+- [ ] print - not recorded
+- [ ] physical - `CAW I.301.8.664/4` is the next file to look in for groups 70-275 and for a second copy that settles groups 47-63

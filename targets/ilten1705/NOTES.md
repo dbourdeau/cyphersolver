@@ -48,8 +48,8 @@ Transcriptions: `letters_BC_1705_1706.txt` (B, C) and `letter_D_1706.txt` (D), c
 
 - Code B is one code for all three letters and for both languages: 977 King of Prussia, 988 Gr.
   Chambellan / Ober-Cammerherr, 609 Princesse / Princessin, 665 Roy / König, 476 mariage, 224 de, 405.709.543
-  in-si-nu- ("insinuer", "n'insinuiés", "insinuationes"). **91 is a null** (per-son-[91]-ne,
-  de-man-[91]-de-r, and twice in D). The same group carries the same gloss wherever it recurs (`tables.py`).
+  in-si-nu- ("insinuer", "n'insinuiés", "insinuationes"). **91 was first taken for a null** (per-son-[91]-ne,
+  de-man-[91]-de-r, and in D); it is n, see the section of 31 Dec 2026. The same group carries the same gloss wherever it recurs (`tables.py`).
 - No gloss contradicts another occurrence of its group. The glosses read as sense throughout.
 
 ## 23 Oct 2026: verification 3 (explicit-hole score)
@@ -91,7 +91,7 @@ letters B, C and D. The readings, their files and their grades are unchanged.
 - B f. 201v: group 419 after "à" (463 written above it) - blocker: no-key-material; no gloss and no key; the sense
   ("rendu justice à Madame la Princesse") is complete without it
 - C f. 288r-v: 709.276 before "juger", 78? before "trouve", 626 after "choque", 728.36? after "on" (6 tokens) -
-  blocker: no-key-material; unglossed by the interliner, code B has no key; each sits in a sentence that reads
+  blocker: no-key-material; unglossed by the interliner; the key rebuilt on 31 Dec 2026 proposes values for all but 626 (see that section); each sits in a sentence that reads
 - B/C/D: several groups at the right margin run into the binding (70?, 5?, 50?, 9?, 112?, 36?, 124?, 6?, 74?) -
   blocker: needs-physical-access; the glosses over them are legible, so the reading does not depend on them
 
@@ -109,5 +109,4 @@ letters B, C and D. The readings, their files and their grades are unchanged.
 
 Read from existing decipherment: the letters were deciphered in 1705-06 and the decipherments are on the pages.
 Contribution here: found the images, corrected the catalogue premise and the sender of D, transcribed the three
-letters with their glosses, checked every gloss against the recurrence of its groups, and identified code B (with
-its null 91).
+letters with their glosses, checked every gloss against the recurrence of its groups, and identified code B.

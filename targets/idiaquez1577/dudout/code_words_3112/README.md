@@ -14,6 +14,18 @@ An addendum to issue [#5632](https://github.com/dbourdeau/cyphersolver/issues/56
 
 Of the eight places *for* `pam`, four have the ending -a: `pam+` = mucha stands on 1414,101 (line 2.26), 1414,67 (twice) and 1416,219 (image 5).
 
+## Update, 31 December 2026 (coforfe, #5632, after this test)
+
+coforfe opened the images again, knowing the proposed values (so not a blind check):
+
+- 1410,134 image 2 line 5: the sign is `pam+`, and the decipherment 1410,136 has *mucha*, not *mitad*. The counter-example below goes away.
+- 1410,134 image 3: the sign is `som+`, with the cross, opposite *ninguna*.
+- 1410,77 image 3 lines 2 and 18: `zom`, *para*, both times, not `som`.
+- 1410,134 image 1 line 1: `Jom`, *merced*, not `som`. The second `Jom` was not looked at.
+- `xil` and `ril` in 1410,77 are two different signs. Why both stand for *gente* is still open.
+
+The table above and the hashed files keep the result as it was before this update.
+
 ## Where the frozen values came from
 
 - `pam`: our table of 28 October 2026 had mucha, from 1416,17 against its decipherment 1416,16 ("mucha quantidad"); our copy of those cipher lines was not kept. On 14 November we changed it to nuestro, from 1410,77 against 1410,111.

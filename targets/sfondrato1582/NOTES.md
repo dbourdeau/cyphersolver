@@ -73,6 +73,7 @@ Code values proposed by both readers, independently (hypotheses only, not in the
 - 220/221: 58= = Duque; rum = V.Md.; xal = Rey; xel = Reyna; yu = negocio; 74= = España; 78= = estado; 92= = Flandes; ful = para; lol = porque; hil = pero; xa = muy; 95 = como.
 - One clash with the frozen key: `pam` is *nuestro* in the key, but both readers need *mucho* in 219.
   Update, 31 Dec 2026: coforfe proposed `pam` = mucho (#5492, #5498); the alphabetical order of the Genoa table supports it (15.7 % of inversions against 26.7 %). The value is recorded in `key_addendum_pam.tsv`; `reading/CODES.md` stays as given to the readers.
+  The same list also had `som` = luego. It is *ninguno*, and `fom` is *luego* (#5632, #5655). So in `reading_219.md` read *mucha* for *nuestra* at image 3 L20 and L26, *ningun* for *luego* at image 4 L10, and *luego* for {presto} in 218 and 219. The files and the counts stay as they were: of these places only image 4 L10 was counted as certain. Two more points from coforfe, on the image (#5632, not checked by us): 219 image 1 L10 `lo som+` is "cosa ninguna" (not read here), and at image 4 L10 the sign after `som` is 32 with a cross, *principe*, where our copy has `3†`.
 
 ### Content (summary in `translation_21x.md`)
 

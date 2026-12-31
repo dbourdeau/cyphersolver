@@ -1,5 +1,7 @@
 # R5505, page 1: a blind copy of the signs under the period key sheet
 
+**Status of this folder:** a blind check copy. The reading of record of the letter is `reading_R5505.md` in the target folder; the counts here belong to the check copy and do not set the state of the letter. A full reading with the same key sheet is issue #5668.
+
 R5505 (ASMi, Carteggio Sforzesco, cart. 1598 no. 31; Tiberto Brandolini to Francesco Sforza, January [1453]) is already read
 in part in this folder: 2,525 of 3,398 letters (74.3 %) on both pages, with the key recovered from ciphertext alone. This
 folder tests page 1 with the sheet "Cum d. T. ex Cremona xxi decembr. 1452" (DECODE R2853, P58), brought into the series by

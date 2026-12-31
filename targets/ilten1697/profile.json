@@ -42,7 +42,7 @@
    "nomenclator",
    "code"
   ],
-  "summary": "A numeric syllabic nomenclator, code A (groups 15 to about 505), with homophones (et = 237/238) and a null (62).",
+  "summary": "A numeric syllabic nomenclator, code A (groups 15 to about 505), with homophones (et = 237/238).",
   "symbol_kind": "digits",
   "distinct_symbols": "unknown",
   "diacritics": {
@@ -61,7 +61,7 @@
    ]
   },
   "nulls": {
-   "present": true
+   "present": false
   },
   "key_order": "unknown",
   "word_division": "kept",
@@ -159,6 +159,7 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "ciphertext_A.txt and letter_A_1697.txt: 74 code groups, all glossed (tables.py)",
   "key": "partial",
+  "key_file": "key.tsv",
   "codes_open": {
    "open": 0,
    "total": 57,
@@ -172,6 +173,12 @@
   "gaps": [],
   "notes": "Catalogue premise corrected: Kalliope's 'Dechiffrierter Brief' means deciphered. No key sheet for code A is known; key.tsv is reconstructed from the glosses. Split on 14 Oct 2026: code B (letters B-D) is ilten1705.",
   "credits": [
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "key table reconstructed from the interlinear glosses (PR #5619)",
+    "date": "2026-12-31"
+   },
    {
     "who": "contemporary",
     "role": "key or decipherment used",

@@ -330,7 +330,7 @@ is not a decipherment, as Tomokiyo's list was understood here, but an 18th-centu
 - "a la Haye" (Le Grand; L&P repeats it) is *a haste*, in clear on the leaf. The other differences are listed in `texts/30jun1529_reading.md`.
 - Letters: the double epsilon has two forms, two loops = u (*trouvant*, 22 Oct) and three loops = rr (*courrier*, *arrivant*, *verroient*, *arrivee*).
 
-**22 October 1529.** `texts/22oct1529_reading.md` now builds sentences throughout: 442 cipher words, 14 marked places, 0.968 (0.922 before, on all words). It stays "decoded, not read" until a reviewer records a review. The changes and
+**22 October 1529.** `texts/22oct1529_reading.md` now builds sentences throughout: 442 cipher words, 14 marked places, 0.968 (0.922 before, on all words). It counts as read since the review of PR #5647 (31 Dec 2026). The changes and
 their evidence are in the log and in the corrections file.
 
 **17 October 1529, one blank.** Le Grand prints "ce Roy ne vivra gueres plus que [...], auquel". On the leaf (fr. 3078, view 117) the blank is the double-u
@@ -344,7 +344,7 @@ search inside refuses scripts).
 
 ## 31 Dec 2026, chikchikchak (with Claude Opus 5.6): 17 October, 22 June p. 3 and 16 June line 7
 
-**17 October 1529, all the cipher.** `texts/17oct1529_transcription.txt`: 2243 signs, 592 cipher words, 9 signs marked doubtful, 13 cut at the inner margin and supplied; every sign has a
+**17 October 1529, all the cipher.** `texts/17oct1529_transcription.txt`: 2243 signs, 582 cipher words, 9 signs marked doubtful, 13 cut at the inner margin and supplied; every sign has a
 value (`python decode_signs.py 17oct1529`). The reading now follows the leaf from "Au demourant" to "d'en avoir pitié". Le Grand's print holds, with these corrections:
 
 - "de la plus grant partie *luy ay couppé la broche*, voyant qu'il ne touchoit au bien des affaires du roy qu'on luy accordast": on most of Wolsey's requests du Bellay cut him short. Le

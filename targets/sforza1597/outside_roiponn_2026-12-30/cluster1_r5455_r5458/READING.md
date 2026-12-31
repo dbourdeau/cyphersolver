@@ -19,7 +19,7 @@
 ## Historical Context & Summary
 Two sister intelligence dispatches encrypted with the exact same homophonic Sforza key:
 - **`R5455`** reports on the internal political and military situation in **Genoa**: dismissing rumors that `[STAR]` (the Genoese Doge/lord) sleeps inside the **Castelletto** fortress while his wife and sons retreat to a galley at night, noting his financial strain, the hostility of the **Adorno** faction's popular supporters, the backing of the **Doria** and **Fregoso** factions, and his garrison of retainers, infantry, and arquebusiers (*sciopeteri*) plus two galleys kept ready.
-- **`R5458`** reports the clandestine arrival (probably in disguise) of **Francesco** (probably of **Valdesturlo** and probably trumpeter of **Bartolomeo Colleoni**, *Bartolomeo Cogione*), carrying letters from the **Signoria of Venice**, stating that Colleoni claims to be thwarting the plans of `[CC]`, and describing an agent aged 36, short in stature, associated with **Conte Iacomo** (Jacopo Piccinino).
+- **`R5458`** reports the clandestine arrival (probably in disguise) of **Francesco** (probably of **Valdesturlo** and probably trumpeter of **Bartolomeo Colleoni**, *Bartolomeo Cogione*), carrying letters from the **Signoria of Venice**, stating that Colleoni claims to be thwarting the plans of `[CC]`, and describing an agent aged 36, short in stature, associated with **Iacomo** (probably *Conte* Iacomo, perhaps Jacopo Piccinino).
 
 ---
 

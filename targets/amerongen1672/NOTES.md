@@ -1,6 +1,6 @@
 # Amerongen to the Prince of Orange, October 1672 to February 1673: four letters with cipher (Nationaal Archief 1.01.02, inv. 8564)
 
-Status: no write-up (the texts were known at the time). Read in part: by the letter rule of `crommon1672` and the word codes known before each letter: 168 of 215 cipher words (78.1%) in the two letters counted. The texts were already known: the clear words of the time stand beside the numbers, or in a draft on the facing scan. This is no first reading.
+Status: no write-up (the texts were known at the time). Read in part: by the letter rule of `crommon1672` and the word codes known before each letter: 168 of 215 cipher words (78.1%) in two letters. With the clear words that stand beside the numbers (31 December 2026) the two letters of February 1673 are read: 205 of 206 and 85 of 85. The texts were already known: the clear words of the time stand beside the numbers, or in a draft on the facing scan. This is no first reading.
 Key state: partial. The letter rule is complete; 66 word codes are known, all from the clear words.
 
 Amerongen was envoy with the Elector of Brandenburg. These letters stood in `crommon1672` until 27 December 2026. They have a folder of their own because they use another word list: *van* is 750 here and 573 in the Maastricht letter, *doen* 469 and 371, *trouppes* 738 and 564. The letter rule is the same.
@@ -11,10 +11,10 @@ Amerongen was envoy with the Elector of Brandenburg. These letters stood in `cro
 |---|---|---:|---:|---|---|
 | Tresen, 4 October 1672, draft | 191 right, 192 | 9 | 7 (77.8%) | read in part | `addition_2026-12-26/` |
 | Frankfurt, 13 October 1672 | 226 right; draft in clear 225 left | 50 | 19 (38.0%), by the rule alone | decoded, not read | `addition_2026-12-23/` |
-| [Bielefeld], 20 February 1673, wholly in cipher | 670 right to 671 right | 206 | 161 (78.2%) | read in part | `addition_2026-12-26/` |
-| Bielefeld, 23 February 1673 | 686 right, 687 left, 688 right | 85 | 37 (43.5%) | decoded, not read | `addition_2026-12-26/` |
+| [Bielefeld], 20 February 1673, wholly in cipher | 670 right to 671 right | 206 | 161 (78.2%); 205 with the clear words | read | `addition_2026-12-26/` |
+| Bielefeld, 23 February 1673 | 686 right, 687 left, 688 right | 85 | 37 (43.5%); 85 with the clear words | read | `addition_2026-12-26/` |
 
-The two letters under 60% are not counted. Their sense is known from the clear words.
+By the key alone two letters are under 60%. Their sense is known from the clear words.
 
 **Count with the clear words (31 December 2026).** By the answer to #4889 a word written beside its numbers on the same sheet counts as read. The letter of 20 February 1673 then has 205 of 206 cipher words (161 by the key alone) and that of 23 February 1673 has 85 of 85 (37 by the key alone). The letters of 4 and 13 October 1672 keep the count above, because their clear text is a draft. Rule, word table and limits: `count_2026-12-31/README.md`.
 

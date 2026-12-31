@@ -61,9 +61,21 @@ The slips are letters that look alike in handwriting (o and k, d and a, u and n,
 - `rubr` (26 July) gives *Loul*, probably a name or a pet name - blocker: no-key-material; it occurs once, and no outside source was searched for it.
 - The end of the 19 July notice and the middle of the 26 July one are clear word by word, but their sense is not ("ami mange 3 amis", "mangera jolie") - blocker: too-short; no other notice explains them.
 - The writer and the addressee - blocker: no-key-material; the notices give no name but perhaps *Loul*.
-- Other notices of the series - blocker: workable; only March to October 1899 was searched, by OCR, and a badly garbled notice could have been missed.
+
+## Other notices
+
+Only March to October 1899 was searched, by OCR, and a badly garbled notice could have been missed.
 
 ## Escalation
+
+- [x] siblings: Le Journal of March to October 1899 was searched by OCR with this key; the seven notices are what was found.
+- [n/a] clear-pages: no clear copy of a newspaper notice is known.
+- [x] known-keys: the shift is the one of the notice A. E. F. T. Q. M. of 1901 (journalshifts1899), another heading and year.
+- [x] print: this project's list of 13 December 2026 has five of the seven (see Found before).
+- [x] key-rebuild: the key is complete, one shift.
+- [x] retry: the 17 words that count as holes were looked at again on the scans by the contributor's agent.
+
+Could still be done:
 
 - Search *Le Journal* before March and after October 1899 for the same key (`hgozkyz` = baisers, `nkbykz` = heures).
 - A person who has not seen the text should copy the notices from the scans.

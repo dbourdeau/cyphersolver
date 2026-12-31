@@ -49,7 +49,7 @@ group with every gloss it carries.
 
 - Every code run was aligned with its gloss. Code A is a small syllabary (ses = 445.71, affaires = 124.73,
   mettre = 331.107.484, Barfus = 75.256.505, vous = 500.505) with homophones (et = 237/238, la = 308/309) and
-  62 as a null (`62.308... = la discorde`, `62.204... = de l'un des`, `128.445.62 = aisée`).
+  62, first taken for a null (`62.308... = la discorde`, `62.204... = de l'un des`, `128.445.62 = aisée`); it is e, see the section of 31 Dec 2026.
 - No gloss contradicts another occurrence of its group (`tables.py`: 74 groups, 57 distinct, 0 unglossed).
 
 ## 23 Oct 2026: verification 3 (explicit-hole score)
@@ -91,4 +91,4 @@ None: all 74 groups carry a gloss.
 
 Read from existing decipherment: the letter was deciphered in 1697 and the decipherment is on the page.
 Contribution here: found the images, corrected the catalogue premise, transcribed the letter with its glosses,
-checked every gloss against the recurrence of its groups, and identified code A (with its null 62).
+checked every gloss against the recurrence of its groups, and identified code A.

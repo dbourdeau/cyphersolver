@@ -1353,8 +1353,8 @@
      "target": "**La Cocarde**, two personal notices in La Cocarde, Paris, BnF GR FOL-LC2-4538 (not in the catalogue; contributed by Bryce Adams, issue #5141)",
      "date": "2 Oct and 12 Oct 1892",
      "landed": "29 Dec 2026",
-     "extent": "partial (97 of 108 cipher words, 89.8%)",
-     "result": "**Key recovered from ciphertext-only**, partial: letters and figures, mostly in no order. A lover goes back to Paris and promises to work for their life together. No earlier reading found. An AI agent compared 1 of the 2 notices with the scans. No person has checked the reading. Open: eleven misprinted words, such as *cocarre* for *Cocarde* (twice), *vourrai* for *voudrai* and *tc*, where we expect *à*.",
+     "extent": "partial (98 of 108 cipher words, 90.7%)",
+     "result": "**Key recovered from ciphertext-only**, partial: letters and figures, mostly in no order. A lover goes back to Paris and promises to work for their life together. No earlier reading found. An AI agent compared 1 of the 2 notices with the scans. No person has checked the reading. Open: ten misprinted words, such as *cocarre* for *Cocarde* (twice) and *tc*, where we expect *à*.",
      "where": "[`targets/cocarde1892/`](targets/cocarde1892/) · [write-up](https://cyphersolver.com/cocarde1892.html)"
     },
     {
@@ -8391,7 +8391,7 @@
      "target": "**An agent who signs “N.” (Cracow) → Landgrave Philip of Hesse**, Hessisches Staatsarchiv Marburg, Best. 3 Nr. 2985, f. 64r–v (one piece of catalogue 562; contributed by Andrew Beling, PR #4280)",
      "date": "20 Dec [1532]",
      "landed": "26 Dec 2026",
-     "extent": "partial (102 of 187 cipher words, 54.5%)",
+     "extent": "complete (183 of 187 cipher words, 97.9%, with the solution written over the cipher; 102 of 187, 54.5%, by the signs alone)",
      "result": "**Key recovered based on adjacent plaintext; already deciphered at the time**: the key was rebuilt from the Hessian chancery’s solution above the signs; a key from 109 words gives 37 of 54 others exactly (best of 200 shuffled keys: 1). On the road to King John Zápolya the agent reports where Zápolya, Gritti and Ferdinand’s captain Katzianer lie, and that Ferdinand’s party is strongest at the Polish court. 140 of 187 words with doubtful signs settled by the sentence; 47 are known only from the solution or the clear copy of 1532. Open: the filled signs on the film, and who “N.” was. No person has checked the signs.",
      "where": "[`targets/cracow1532/`](targets/cracow1532/) · [write-up](https://cyphersolver.com/cracow1532.html)"
     },
@@ -18461,7 +18461,7 @@
      "date": "7 Nov 1697",
      "landed": "24 Sept 2026",
      "extent": "complete",
-     "result": "**Read at the time: every code run carries its interlinear decipherment.** The catalogue's \"not deciphered\" misread Kalliope's *Dechiffrierter Brief*, and the volume is online in the GWLB digital library. Transcribed with its glosses (74 code groups, all glossed), each gloss checked against the recurrence of its group. Code A: a small syllabary with homophones and null 62. Kolbe and Barfus at Berlin. The 1705–06 letters, in code B, have their own row (split 14 Oct 2026).",
+     "result": "**Read at the time: every code run carries its interlinear decipherment.** The catalogue's \"not deciphered\" misread Kalliope's *Dechiffrierter Brief*, and the volume is online in the GWLB digital library. Transcribed with its glosses (74 code groups, all glossed), each gloss checked against the recurrence of its group. Code A: a small syllabary with homophones; key rebuilt in part from the glosses (PR #5619). Kolbe and Barfus at Berlin. The 1705–06 letters, in code B, have their own row (split 14 Oct 2026).",
      "where": "[`targets/ilten1697/`](targets/ilten1697/) · [write-up](https://cyphersolver.com/ilten1697.html)"
     },
     {
@@ -18469,7 +18469,7 @@
      "date": "1705–1706",
      "landed": "24 Sept 2026",
      "extent": "complete",
-     "result": "**Read at the time: every code run carries its interlinear decipherment.** Three letters transcribed with their glosses (418 code groups, 7 unglossed: 411/418), each gloss checked against the recurrence of its group. Code B (groups 47–1010), one code for French and German, null 91. The Prussian marriage of Sophia Dorothea. Sender of the 1706 German letter corrected to Georg Ludwig (Kalliope: Georg Wilhelm). Split from ilten1697 (code A) on 14 Oct 2026.",
+     "result": "**Read at the time: every code run carries its interlinear decipherment.** Three letters transcribed with their glosses (418 code groups, 7 unglossed: 411/418), each gloss checked against the recurrence of its group. Code B (groups 47–1010), one code for French and German; key rebuilt in part from the glosses (PR #5619). The Prussian marriage of Sophia Dorothea. Sender of the 1706 German letter corrected to Georg Ludwig (Kalliope: Georg Wilhelm). Split from ilten1697 (code A) on 14 Oct 2026.",
      "where": "[`targets/ilten1705/`](targets/ilten1705/) · [write-up](https://cyphersolver.com/ilten1705.html)"
     },
     {
@@ -18789,7 +18789,7 @@
      "date": "22 Feb 1711/12",
      "landed": "21 Sept 2026",
      "extent": "complete",
-     "result": "Solved earlier by **Printed in full in Parke, *Letters and Correspondence of Bolingbroke* (1798) i 310–311**, from the office draft. The signed original is clear English with 61 code runs (414 groups, 242 distinct, heavy with nulls); every run aligned to the print, recurring groups constant (534 = to ×8, 678 the, 839 you, 894 him, 609 his, 1373 religion, 1219.563 Protestant, 2101 Turin). Content: not the Turin embassy but a secret mission to keep the Electoral Prince of Saxony from abjuring in Rome, and to rescue him to a Protestant country if he wished. No key on DECODE (155 British keys tested); code table not rebuilt.",
+     "result": "Solved earlier by **Printed in full in Parke, *Letters and Correspondence of Bolingbroke* (1798) i 310–311**, from the office draft. The signed original is clear English with 61 code runs (414 groups, 242 distinct, with nulls); every run aligned to the print, recurring groups constant (534 = to ×8, 678 the, 839 you, 894 him, 609 his, 1373 religion, 1219.563 Protestant, 2101 Turin). Content: not the Turin embassy but a secret mission to keep the Electoral Prince of Saxony from abjuring in Rome, and to rescue him to a Protestant country if he wished. No key on DECODE (155 British keys tested); code table rebuilt in part (PR #5607): 79 values seen at least twice, 140 once.",
      "where": "[`targets/anne1711/`](targets/anne1711/) · [write-up](https://cyphersolver.com/anne1711.html)"
     },
     {
@@ -18853,7 +18853,7 @@
      "date": "31 Jan 1801",
      "landed": "20 Sept 2026",
      "extent": "complete",
-     "result": "Solved earlier by **Read from the contemporary clear copy, misfiled under DECODE R1946.** Image 3 of R1946 is the clear sheet “N°. 16, Berlyn 31 January 1801, (get.) Bourdeaux”, fol. 295, directly after R1944’s cipher on fol. 294. Rosenkrantz, sent away from Petersburg, supposes a servant copied his cipher; Lusi reports the desk holding it was forced; hence Schuer was to carry a new cipher. Open: the ~110 marked groups are not aligned and the Croiset key is not identified.",
+     "result": "Solved earlier by **Read from the contemporary clear copy, misfiled under DECODE R1946.** Image 3 of R1946 is the clear sheet “N°. 16, Berlyn 31 January 1801, (get.) Bourdeaux”, fol. 295, directly after R1944’s cipher on fol. 294. Rosenkrantz, sent away from Petersburg, supposes a servant copied his cipher; Lusi reports the desk holding it was forced; hence Schuer was to carry a new cipher. A partial key was rebuilt from the clear copy (PR #5612): the Berlin code of bourdeaux1799, 66 of 115 groups. Open: the other 49 groups; no key sheet found.",
      "where": "[`targets/R1944/`](targets/R1944/) · [write-up](https://cyphersolver.com/r1944.html)"
     },
     {

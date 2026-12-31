@@ -155,10 +155,10 @@
    "catalogue correction"
   ],
   "first_break": false,
-  "fraction_read": 0.893,
+  "fraction_read": 0.979,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "recount.py --check (31 Dec 2026, PR #4889 rule): 167 of 187 cipher words (20 holes) with the period glosses written over the cipher on f. 64, where the signs can give exactly the word of the gloss; 183 (0.979, 4 holes) if one letter off is allowed; 176 (0.941) with the shapes of the two blind copies only. By the signs alone, count.py: 102 of 187 cipher words with every sign settled on the image by at least two of three copies; 140 (0.749) with 38 words in which only one of the possible shapes of a doubtful sign makes sense; 47 known only from the period gloss or clear copy.",
+  "fraction_read_source": "recount.py --check (31 Dec 2026, PR #4889 rule): 183 of 187 cipher words (4 holes) with the period glosses written over the cipher on f. 64, one letter off allowed as in the other recounts under this rule; 167 (0.893) where the signs can give exactly the word of the gloss; 176 (0.941) with the shapes of the two blind copies only. By the signs alone, count.py: 102 of 187 cipher words with every sign settled on the image by at least two of three copies; 140 (0.749) with 38 words in which only one of the possible shapes of a doubtful sign makes sense; 47 known only from the period gloss or clear copy.",
   "verification": [
    "contemporary decipherment",
    "matched control"
@@ -220,13 +220,13 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "de",
-    "state": "read in part",
-    "read_share": 0.893,
+    "state": "read",
+    "read_share": 0.979,
     "cipher_words": 187,
-    "holes": 20,
+    "holes": 4,
     "cipher_markup": "⟦⟧",
     "summary": "The agent joins a man of Łaski's for the road to King Hans in Hungary. He reports where the armies of Zápolya, Gritti and Ferdinand lie, and that the King of Poland wants to make peace but has a court on Ferdinand's side.",
-    "note": "Could be read at the time. 167 of 187 (0.893, 20 holes) with the period glosses written over the cipher (recount.py, recount.tsv), 183 (0.979) if one letter off is allowed; 102 of 187 (0.545) by the signs alone. In that count from the image alone the holes are 38 words with a doubtful sign and 47 that only the gloss or the clear copy gives. With the doubtful signs settled by the sentence it is 140 of 187 (0.749).",
+    "note": "Could be read at the time. 183 of 187 (0.979, 4 holes) with the period glosses written over the cipher, one letter off allowed (recount.py, recount.tsv); 167 (0.893) where the signs can give exactly the word; 102 of 187 (0.545) by the signs alone. In that count from the image alone the holes are 38 words with a doubtful sign and 47 that only the gloss or the clear copy gives. With the doubtful signs settled by the sentence it is 140 of 187 (0.749).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4280 (AI agent, for the maintainers); not a person",

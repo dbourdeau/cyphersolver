@@ -1,5 +1,7 @@
 # R5504, page 2: held-out check and fuller reading with the Cremona key sheet
 
+**Status of this folder:** a blind check copy. The reading of record of the letter is `reading_R5504.md` in the target folder; the counts here belong to the check copy and do not set the state of the letter. A full reading with the same key sheet is issue #5664.
+
 R5504 (ASMi, Carteggio Sforzesco, cart. 1598 no. 30, Tiberto Brandolini to Francesco Sforza) is read in part in this project: 60.5 % of
 the letters over both pages, with a key recovered from the ciphertext alone. Page 1 was reread in `../r5504-3112/` (#5659). This folder
 does the same for **page 2**, an opening of 34 lines on the left (G01-G34) and 21 on the right (D01-D21), with the same key file, unchanged.

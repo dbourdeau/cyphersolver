@@ -78,10 +78,22 @@ The print is clear at high zoom: `d13`, `731`. With the key they give *dai* and 
 
 - Groups `d13` and `731`, proposed as *j'ai mis* - blocker: too-short; two assumed slips, and only one notice.
 - The 7 words with an s printed as a figure - blocker: too-short; a second notice by the same writer would show whether 3 stood for s in the key.
+
+## Not known
+
 - What the writer "put", and where, is not said; nor who the writer and "R." are, nor what the "system" is.
 - Sibling notices: none from 1 March to 31 October 1899. The OCR text of 242 issues was searched for runs of groups mixing letters and figures; the other two (26 May and 2 August) were looked at on the page images. A notice whose OCR is badly garbled could have been missed, and the months before and after were not searched.
 
 ## Escalation
+
+- [x] siblings: chiffresvoyellesgilblas1894 has the same key; Le Journal of March to October 1899 has no other notice of this kind.
+- [n/a] clear-pages: no clear copy of a newspaper notice is known.
+- [x] known-keys: the key is the one of the two Gil Blas notices of 1894.
+- [x] print: this project already had the key (issue #4972); no earlier reading of this notice is known here.
+- [x] key-rebuild: all nine figures have a value; all 362,880 orders were tried.
+- [x] retry: the nine words that count as holes were looked at again on the scan by the contributor's agent.
+
+Could still be done:
 
 - A second notice in the same system, before March or after October 1899, would settle *j'ai mis*.
 - A person who has not seen the text should copy the notice from the scan.

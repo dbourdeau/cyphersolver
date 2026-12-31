@@ -5,10 +5,10 @@ Key state: recovered
 
 Not in the catalogue. La Cocarde (Paris), personal notices, BnF GR FOL-LC2-4538. No image is kept here.
 
-- 2 October 1892, p. 3: [bpt6k1669739b](https://gallica.bnf.fr/ark:/12148/bpt6k1669739b/f3.item); 245 signs; 55 of 60 cipher words (91.7%): read in part
+- 2 October 1892, p. 3: [bpt6k1669739b](https://gallica.bnf.fr/ark:/12148/bpt6k1669739b/f3.item); 245 signs; 56 of 60 cipher words (93.3%): read in part
 - 12 October 1892, p. 3: [bpt6k1669749q](https://gallica.bnf.fr/ark:/12148/bpt6k1669749q/f3.item); 260 signs; 42 of 48 cipher words (87.5%): read in part
 
-Together 97 of 108 cipher words (89.8%). Words printed in clear are not counted. A word counts only when the key gives it exactly; a word with a wrong, missing or supplied letter is a hole. A text of fewer than 40 cipher words with at most two holes is read by the short-text floor. Method: key recovered from ciphertext-only.
+Together 98 of 108 cipher words (90.7%). Words printed in clear are not counted. A word counts only when the key gives it exactly; a word with a wrong, missing or supplied letter is a hole. A text of fewer than 40 cipher words with at most two holes is read by the short-text floor. Method: key recovered from ciphertext-only.
 
 ## The key
 
@@ -20,15 +20,16 @@ The figures 1 to 9 stand for D B F G H J L M N, nearly in the order of the alpha
 
 ## Checked in the review (29 December 2026)
 
-The key was run by script (check.py) and the words were counted again. An AI agent compared the signs of the notice of 2 October 1892 with the BnF scan. No difference was found. The other notice of 12 October 1892 was not compared with the page, because the BnF server asked us to stop (error 429). No person has checked the signs or the reading.
+The key was run by script (check.py) and the words were counted again. An AI agent compared the signs of the notice of 2 October 1892 with the BnF scan. No difference was found then. On 31 December 2026 a blind copy by an AI agent for Brice Dudout (issue #5628), from a larger crop, read `ekj1lmg` where we had `ekjllmg`; the key then gives *voudrai*, and the word now counts. The maintainers did not open the page again. The other notice of 12 October 1892 was not compared with the page, because the BnF server asked us to stop (error 429). No person has checked the signs or the reading.
 
 ## Transcription doubts
 
-- none beyond the misprinted words listed below - read: as printed; checked: decode
+- 2 October 1892, `ekj1lmg` - read: voudrai; first copied `ekjllmg`; corrected from a blind copy of the scan by an AI agent for Brice Dudout (issue #5628), not looked at again by the maintainers; checked: decode
+- 12 October 1892, `nknmllp` (twice) - read: Cocar[d]e; `nknm1lp` would give Cocarde, but nobody has looked at the page for this; checked: decode
 
 ## Remaining gaps
 
-- 2 October 1892: souv[e]nirs, [m]er, [r]épète, vou[d]rai, [tc] - blocker: illegible; wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction
+- 2 October 1892: souv[e]nirs, [m]er, [r]épète, [tc] - blocker: illegible; the signs are clear on the page, but wrong, missing or not understood (issue #5628); the notice was printed once, so nothing can prove the correction
 - 12 October 1892: Cocar[d]e, prome[s]se, Réuni[s], da[n]s, Cocar[d]e, deux[iè]me - blocker: illegible; wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction
 
 ## Escalation

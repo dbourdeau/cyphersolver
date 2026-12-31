@@ -52,6 +52,11 @@ Measure 1 covers 62 of the 160 settled places. The two misses of measure 3 are �
 - The hashes are local, with no outside timestamp. The captures are small (630 x 776 pixels). The public code is a modern table, not an edition of 1927.
 - The rules of the archive (國史館館藏檔案史料開放應用要點, 2017) ask whoever quotes or publishes to name the source: 國史館 / Academia Historica, Taipei. The sheets were opened with Brice Dudout's own reader's account.
 
+## Remaining gaps
+
+- The brush text is not transcribed as sentences and not translated - blocker: workable
+- Public numbers above 8000: none was met, the rule for them is an extension - blocker: no-key-material
+
 ## Files
 
 `key.tsv` (group, character, public number, places on each half, whether the rule agrees), `rule.py`, `replay.py`, `verification/frozen/` (protocol, addendum, rule and output as hashed, in French; hashes in `verification/SHA256.txt`).

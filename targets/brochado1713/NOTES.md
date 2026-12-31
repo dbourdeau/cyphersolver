@@ -75,7 +75,7 @@ the same as in intelligencia (m0290).
 - [x] known-keys - Key 2 of the same volume, rebuilt from the appendix
 - [x] print - see Prior art: editions exist, none with text online
 - [x] key-rebuild - every sign used has its evidence in key.tsv
-- [ ] retry - the one gap above
+- [ ] retry - the three groups above (four words)
 
 ## Prior art
 Not cleared. Brochado's letters to D. Luís da Cunha were partly printed in O Investigador Portuguez em Inglaterra

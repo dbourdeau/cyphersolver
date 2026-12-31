@@ -44,6 +44,8 @@ Status: in progress (so far read in part: `11 / 17 = 64.71%` exact cipher words 
 
 ## Period decipherment comparison
 
+Word count by a written rule (31 Dec 2026, `count_2026-12-31/`): 11 of 17 words by key alone, 14 of 17 (82.4 %) with this decipherment, 3 holes. The rule was written after the comparison had been read. The state is unchanged. The number `кикз` is 80 by `targets/kaspij1920/figures.tsv` (66 40 = 8, 66 23 = 0, from the Bureau's translations), not 90 as proposed at the head of these notes.
+
 Contemporary Polish Cipher Bureau Russian interlinear pencil decipherments exist on **CAW-WBH I.301.8.665/1, PDF p. 120** (partial opening, folio `100` / `56/19`, header `bak de ruez = sledite nr 90 50 gr 12/11 13000 45= kospij =`) and **PDF p. 123** (complete interlinear decipherment, folio `122` / `102`, `Lwów DOS 14/XI 19-20`, header `bak iz ruez nr 90 50 gr 12/11 20 45- beku kaspij`).
 
 ### Verbatim Pencil Transcriptions

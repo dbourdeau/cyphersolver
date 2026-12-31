@@ -106,7 +106,7 @@
    "nomenclator",
    "code"
   ],
-  "summary": "A numeric syllabic nomenclator, code B (groups 47-1010), with homophones and a null (91), used for French and German.",
+  "summary": "A numeric syllabic nomenclator, code B (groups 47-1010), with homophones, used for French and German.",
   "symbol_kind": "digits",
   "distinct_symbols": "unknown",
   "diacritics": {
@@ -125,7 +125,7 @@
    ]
   },
   "nulls": {
-   "present": true
+   "present": false
   },
   "key_order": "unknown",
   "word_division": "kept",
@@ -221,8 +221,9 @@
   "class": "read",
   "fraction_read": 0.983,
   "fraction_read_method": "measured",
-  "fraction_read_source": "ciphertext_B-D.txt: 418 code groups; 7 unglossed (B 419; C 709, 276, 78?, 626, 728, 36?) counted unread; 91 counted read as a null",
+  "fraction_read_source": "ciphertext_B-D.txt: 418 code groups; 7 unglossed (B 419; C 709, 276, 78?, 626, 728, 36?) counted unread; 91, once taken for a null, is n (key.tsv)",
   "key": "partial",
+  "key_file": "key.tsv",
   "codes_open": {
    "open": 7,
    "total": 215,
@@ -249,6 +250,12 @@
   ],
   "notes": "Catalogue premise corrected: Kalliope's 'Dechiffrierter Brief' means deciphered; the sender of D is Georg Ludwig, not Georg Wilhelm. No key sheet for code B is known; key.tsv is reconstructed from the glosses. Split on 14 Oct 2026 from ilten1697 (code A).",
   "credits": [
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "key table reconstructed from the interlinear glosses (PR #5619)",
+    "date": "2026-12-31"
+   },
    {
     "who": "contemporary",
     "role": "key or decipherment used",

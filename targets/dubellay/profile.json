@@ -402,7 +402,7 @@
    "contemporary decipherment",
    "independent clear copy"
   ],
-  "notes": "16 June 1529 block: 194 signs, all with an established value since 31 Dec 2026 (192 on 14 Nov 2026), all plaintext words read and matching Scheurer; three signs of line 7 are nulls, which the 22 June interlinear skips. Catalogue item found already solved; R4229 (30 June 1529) also in print. The boxed cross with loops of p. 21 ('madame Marguerite', Scheurer) and the box on a crossed stem of p. 113 ('le Cardinal') are two different signs (seen side by side, 31 Dec 2026). 22 Oct 2026, reading audit: the 22 Oct 1529 entry is decoded, not read (its ciphered opening is not in the repository); class kept: Scheurer prints it.",
+  "notes": "16 June 1529 block: 194 signs, all with an established value since 31 Dec 2026 (192 on 14 Nov 2026), all plaintext words read and matching Scheurer; three signs of line 7 are nulls, which the 22 June interlinear skips. Catalogue item found already solved; R4229 (30 June 1529) also in print. The boxed cross with loops of p. 21 ('madame Marguerite', Scheurer) and the box on a crossed stem of p. 113 ('le Cardinal') are two different signs (seen side by side, 31 Dec 2026). 22 Oct 2026, reading audit: the 22 Oct 1529 entry is decoded, not read (its ciphered opening was not in the repository then); it is read since 31 Dec 2026 (PR #5647). Class kept: Scheurer prints it.",
   "fraction_read_method": "measured",
   "fraction_read_source": "p21_signs.txt (194 of 194 signs with an established value; the 16 June block only). 31 Dec 2026: the three open signs of line 7 are nulls (22 June interlinear); 192 of 194 on 14 Nov 2026.",
   "credits": [
@@ -470,7 +470,7 @@
     "read_share": 0.998
    },
    {
-    "doc": "17oct1529",
+    "doc": "17oct1529", "reading_review": {"grade": "A", "by": "PR review of #5647 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: connected French; the same text is in Le Grand (1688). 576 of 582 cipher words, 6 slips of the clerk marked. Leaf not compared in this review."},
     "label": "17 Oct 1529, fr. 3078 pp. 113-117 (Le Grand III pp. 369-375)",
     "transcription": "texts/17oct1529_transcription.txt",
     "decryption": "texts/17oct1529_decode.txt",
@@ -484,7 +484,7 @@
     "holes": 6
    },
    {
-    "doc": "30jun1529",
+    "doc": "30jun1529", "reading_review": {"grade": "A", "by": "PR review of #5647 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: connected French of 1529 from start to end; the English follows it. 191 of 193 cipher words, one person sign open. The key output and the reading agree in every run. Leaf not compared in this review."},
     "label": "30 June 1529, fr. 3040 f. 68 (R4229; Le Grand III pp. 333 ff.)",
     "decryption": "texts/30jun1529_decode.txt",
     "summary": "Du Bellay to Montmorency from London, 30 June 1529: Suffolk's mission to France, Henry VIII \"quelque peu amoureux\" and afraid that the Pope will revoke the commission, Wolsey's attempt to stop the embassy, and a plan to delay the English letters to Rome by blaming a courier's broken foot. Printed in clear by Le Grand III pp. 333 ff. (with blanks) and summarised in L&P IV 5742; read here from the leaf.",
@@ -498,8 +498,8 @@
     "holes": 2
    },
    {
-    "doc": "22oct1529",
-    "note": "Read in part 23 Oct 2026 (b26), corrected 14 Nov 2026 (Brice Dudout), read throughout 31 Dec 2026 (chikchikchak). 442 words with enciphered letters, 14 marked (letters missing, wrong or too many in the cipher): 0.968. Kept \"decoded, not read\" until a reviewer records a reading_review. Compared afterwards with Scheurer t. I (1969) pp. 111-112, who prints it: same text, two small differences and one clear word corrected.",
+    "doc": "22oct1529", "reading_review": {"grade": "A", "by": "PR review of #5647 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: connected French from the first word to the last; the English follows it. 428 of 442 cipher words (0.968), 14 slips marked. Leaf and Scheurer's pages not compared in this review."},
+    "note": "Read in part 23 Oct 2026 (b26), corrected 14 Nov 2026 (Brice Dudout), read throughout 31 Dec 2026 (chikchikchak). 442 words with enciphered letters, 14 marked (letters missing, wrong or too many in the cipher): 0.968. Read: graded in the review of PR #5647. Compared afterwards with Scheurer t. I (1969) pp. 111-112, who prints it: same text, two small differences and one clear word corrected.",
     "label": "22 Oct 1529, fr. 3005 f. 165 (Scheurer t. I pp. 111-112; Le Grand III pp. 377-379)",
     "decryption": [
      "texts/22oct1529_reading.md",
@@ -513,8 +513,7 @@
     "reading": "texts/22oct1529_reading.md",
     "read_share": 0.968,
     "cipher_words": 442,
-    "holes": 14,
-    "state": "decoded, not read"
+    "holes": 14
    }
   ],
   "key_file": [

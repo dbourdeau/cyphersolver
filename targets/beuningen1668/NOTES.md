@@ -1,6 +1,6 @@
 # Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March and 6 April 1668 (not in the catalogue): two letters in a shifting number alphabet
 
-Status: in progress (read in part). 9 March: 20 of 29 cipher words are sure (68.9%, cut to 68%). 6 April: 23 of 36 (63.8%) from the numbers alone; the note in the margin gives 12 more words. No first reading is claimed: notes in the margins of both pages give most of the text in clear.
+Status: in progress (read in part). 9 March: 20 of 29 cipher words are sure (68.9%, cut to 68%). 6 April: 31 of 36 (86.1%) with the note in the margin, 23 (63.8%) from the numbers alone. No first reading is claimed: notes in the margins of both pages give most of the text in clear.
 
 ## What it is
 

@@ -157,7 +157,7 @@ https://github.com/coforfe/carta-sfondrato-1581, texts CC BY 4.0). Files: transc
 - New signs: 34 gr, 37 vr, 19 o, a reversed accent for m, consonants written as letters, and about fifty code words. key.tsv says where each value comes from.
 - **The code words follow the alphabet** in five series: plain numbers, numbers with a cross, syllables, syllable + l, syllable + m. By the contributor's count 212 of 244 pairs of Dudout's
   own values are in order. This helps with every letter in this table.
-- Three values differ from the key of 1577: `pam` mucho, `Tam` nuestro, `fom` luego, `som` ninguno, and gente is written `ril`. They are used here only; the frozen key is unchanged.
+- Five code words differ from the frozen key of 1577 or are not in it: `pam` mucho (frozen: nuestro), `som` ninguno (frozen: luego), and `Tam` nuestro, `fom` luego, `ril` gente. Issue #5632 (coforfe, on the decipherment of 1577) and PR #5655 (Brice Dudout) agree on the first two and on `fom` and `ril`; `Tam` stands opposite *nuestro* or *nuestra* at four places of 1410,77, but the capital T there is so far read on the image by coforfe only. Use these values for new letters. The frozen key is hashed and stays as it was; `pam` and `som` do not occur in the transcriptions it was measured on here. See `dudout/code_words_3112/`.
 - Checked in the review (30 Dec 2026): the table, typed again from the issue, gives all 84 posted lines; `docs/_replay.py` reproduces the two letters (the older texts are not in replay.py).
   Not checked: the photographs (PARES answered 403 to one plain request, and we stopped); the contributor's tests, which we read but did not run; the English report of 1581 that he cites. No person has checked the reading.
 

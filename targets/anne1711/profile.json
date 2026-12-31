@@ -171,7 +171,10 @@
    "historical consistency"
   ],
   "notes": "Every code run is matched to the printed clear text; two runs (91, 261) have no printed word. The code table itself is not rebuilt.",
+  "key": "partial",
+  "key_file": "key.tsv",
   "credits": [
+    {"who": "dudout", "role": "key corrected", "note": "key table reconstructed from the printed copy (PR #5607)", "date": "2026-12-31"},
     {"who": "parke", "role": "key or decipherment used", "note": "clear text of the instructions printed from the office draft; all 61 code runs aligned to it", "date": "1798", "source": "Parke, Letters and Correspondence of Bolingbroke (1798) i 310-311"}
   ],
   "texts": [
