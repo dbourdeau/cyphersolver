@@ -37,6 +37,8 @@ exact de tout ce qu'il a vu et entendu a Bialystok sans omettre les plus petites
 au grand general mais j'ignore encore quel effet son refus a fait sur les esprits violents qui pretendent qu'on leur sacrifie jusqu'a_l'honneur""".split()
 HOLES = 'volre lres cotante Xosen comipion comple vus ßiaTystok omelre esprit leurs'.split()   # nr128_reading.md
 
+DOUBTED = ['Xosen']   # Rosen on the sheet: marked as doubtful by the blind copy (blind_copy.txt), so not filled (RULE.md, 2)
+
 # the words above must be exactly the output of the grille, and exactly the sheet
 bare = lambda s: ''.join(c for c in s if c.isalpha())
 raw = ''.join(l.split(':', 1)[1] for l in (T / 'nr128_decryption.txt').read_text(encoding='utf-8').splitlines() if re.match(r'r\d\d:', l))
@@ -50,7 +52,7 @@ for i, (c, s) in enumerate(zip(CELLS, SHEET), 1):
     d = ''
     if c not in HOLES: st = 'key'; key += 1
     else:
-        d = dist(fold(c), fold(s)); st = 'clear' if d <= 1 else 'hole'; clear += d <= 1; wide += 1
+        d = dist(fold(c), fold(s)); ok = d <= 1 and c not in DOUBTED; st = 'clear' if ok else 'hole'; clear += ok; wide += 1
     rows.append((i, c, s, d, st))
 with open(H / 'words.tsv', 'w', encoding='utf-8', newline='\n') as f:
     f.write('word\tcells\tsheet\tletters_apart\tstate\n' + ''.join('\t'.join(map(str, r)) + '\n' for r in rows))
