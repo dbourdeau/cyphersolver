@@ -1,0 +1,7 @@
+# Pedro de Mendoza to Philip II, Genoa, 22 August 1581 (AGS, EST,LEG,1414, no. 111): reading, Spanish
+
+{clear text}, read loosely or summarised, and not counted. [word] = a hole: the key gives something else there (words_111.txt), and the word is the one the sense or the clerk's decipherment wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+
+[Blasio] Acereto, [ciudadano] deste lugar, partió los meses pasados con dos naves cargadas de vino y armas para las yslas por orden del Conde de Bimioso. Y descontentos sus hermanos y deudos aquí de lo que ha hecho, an venido a mí con mucho sentimiento a darme quenta del negocio y a pedirme que, ya que el dicho Biasio su hermano [ha caydo] sin [mirar] lo que hazía en una cosa tan contraria a su voluntad dellos, quiera yo admitir su sentimiento dellos y el arepentimiento del dicho Biasio; que se obligan a que me servirá allá en lo que yo le mandare muy fielmente.
+
+Díxeles que me pesava que, siendo todos ellos tan honbres de bien, procediesse su hermano dessa manera; mas pues ellos conoscían lo mal que lo avía hecho y se lo avían afeado, y el otro está arepentido, que yo aceto la disculpa, con que la enmienda sea como ellos [ofrescen], y que vaya dando aviso de lo que fuere entendiendo del dicho Conde y Don Antonio, pues dize que podrá saver lo íntimo; que según se governare yo terné quenta con él. An me [ofrescido] grandes cosas. Estaré a ver, y de todo avisaré a V. Md.
