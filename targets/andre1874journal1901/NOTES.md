@@ -52,7 +52,7 @@ Both notices were visually verified at 3x zoom against the native full-resolutio
 - [x] known-keys: checked against all French newspaper keys in `targets/` and `research/`.
 - [x] print: checked `targets/`, `catalogue.json`, `research/`, Müller's *Le Figaro* list, open GitHub issues/PRs, and web search.
 - [x] key-rebuild: all 20 occurring letters are bijectively determined.
-- [x] retry: verified every word against the 3x BnF scans; `bt lcd ebeigfpb` reads cleanly as *revi[ens]-en vit[e] m'embrase[r]*.
+- [x] retry: verified every word against the 3x BnF scans; `gblc. bt lcd ebeigfpb` gives *revi. en vit membrase*, that is *reviens vite m'embrasser* (*reviens* printed as two words with a stop).
 
 ## Credit
 

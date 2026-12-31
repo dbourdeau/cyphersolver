@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "132177",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Museu da Presidência da República, Lisbon, PT/MPR/AAJA/CX257/0039",
    "date": "5 August 1911",
    "year": 1911,
@@ -92,7 +92,7 @@
    "verdict": "not applicable",
    "notes": "Values come directly from the printed 1890 Diccionario Cryptographico; page rule validated by control.py against the 152-entry Aug-Sep 1911 gloss table (13/13 unambiguous cross-target exact hits; alphabetical order control p < 0.0005)."
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "The code book is the printed Diccionario Cryptographico (Lisbon, 1890), already identified in this repository for sibling keys (issues #3314, #3315, #3318, #3695). The August-September 1911 Interior Ministry page rule was newly recovered here from the glossed values in research/hunt_2026-12-22/mpr/keys.json.",
@@ -145,21 +145,22 @@
   ],
   "texts": [
    {
-    "doc": "132177",
+    "doc": "132177", "reading_review": {"grade": "A", "by": "PR review of #5594 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read in full by the reviewer: connected Portuguese telegram style on the port health officer and two ships. 14 of 15 code groups are read as written; one place name is a hole and the last sheet is lost."},
     "label": "Horta -> Lisbon, 5 August 1911 (sheets 1-2 of 3)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "pt",
-    "state": "read in part",
+    "state": "read",
     "read_share": 0.933,
     "cipher_words": 15,
     "holes": 1,
+    "floor_used": true,
     "summary": "Protesting that the Horta health officer denied free pratique to the USRC Itasca, the sender adds that days earlier the same officer arbitrarily quarantined the SS Santa Anna from America while allowing some passengers bound for [?Horta] to land."
    }
   ],
-  "notes": "No archive image is committed; scans are linked via Museu da Presidência da República. Do not confuse with funchal1905 (PR #5569), which uses a different, unprinted one-part alphabetical code with +11200/+14100 additives."
+  "notes": "No archive image is committed; scans are linked via Museu da Presidência da República. The Funchal telegrams of 1905-06 (PR #5569) use the same printed book with another page rule (found in the review of 31 December 2026)."
  },
  "system": {
   "types": [

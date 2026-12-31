@@ -1,6 +1,6 @@
 # Telegram from Horta to the Minister of the Interior, 5 August 1911 (catalogue #13146)
 
-Status: **read in part** (strict count: **14 of 15** code groups read verbatim, 93.3%, below the 95% bar). The 15th group (`48734`) maps literally to *Chemnitz* (p. 222, r. 44), which is geographically wrong after *passageiros destinados*; changing a single digit (`d3`: 7 -> 8) gives `48834` = *Horta* (p. 226, r. 44), the sending port. It is kept strictly as a hole. Sheet 3 of the 3-sheet telegram (continuing after *fazendo* and carrying the signature) is missing from the record.
+Status: **read** by the floor for short texts (strict count: **14 of 15** code groups read as written, 93.3%; one hole in a text of fewer than 40 groups). The third sheet is lost. The 15th group (`48734`) maps literally to *Chemnitz* (p. 222, r. 44), which is geographically wrong after *passageiros destinados*; changing a single digit (`d3`: 7 -> 8) gives `48834` = *Horta* (p. 226, r. 44), the sending port. It is kept strictly as a hole. Sheet 3 of the 3-sheet telegram (continuing after *fazendo* and carrying the signature) is missing from the record.
 
 Key state: **recovered** — the August-September 1911 Interior Ministry page rule for the printed *Diccionario Cryptographico especialmente coordenado para a correspondencia official* (Lisbon, 1890; [Google Books](https://books.google.com/books?id=zNuWr_gIfCoC)).
 
@@ -13,7 +13,7 @@ Key state: **recovered** — the August-September 1911 Interior Ministry page ru
 
 ## The key (August-September 1911 Interior Ministry rule)
 
-The codebook is the 1890 *Diccionario Cryptographico* (100 rows numbered `00`-`99` per page; words pp. 1-214; two unnumbered divider leaves; places pp. 217-238). It is **not** the Funchal 1905-06 code (PR `#5569`, a different one-part alphabetical code with `+11200`/`+14100` additives), and uses a different page rule from June 1911 (`interior1911`, catalogue `11999`) and 1913 (`evora1913`).
+The codebook is the 1890 *Diccionario Cryptographico* (100 rows numbered `00`-`99` per page; words pp. 1-214; two unnumbered divider leaves; places pp. 217-238). The page rule differs from June 1911 (`interior1911`, catalogue `11999`), 1913 (`evora1913`) and the Funchal telegrams of 1905-06 (PR `#5569`), which use the same book with a running page number (found in the review of 31 December 2026).
 
 For a five-digit group `d1 d2 d3 d4 d5`:
 - `row = 10 * d5 + d1` (`00`-`99`)
@@ -25,7 +25,7 @@ Notice the clean two-half structure: the four odd `d2` digits `{1, 3, 7, 9}` map
 
 ### How it was found and verified
 
-1. Testing PR `#5569` (`funchal1905` codebook, additives `0`, `+11200`, `+14100`) and all other Portuguese key tables in the repo gave zero hits except the three groups already glossed in `research/hunt_2026-12-22/mpr/keys.json` (`interior_aug_sept_1911`: `97829` *devo*, `69824` *dia*, `11723` *des-*).
+1. Testing the groups directly against PR `#5569` (`funchal1905` codebook, additives `0`, `+11200`, `+14100`: same book, other page numbers) and all other Portuguese key tables in the repo gave zero hits except the three groups already glossed in `research/hunt_2026-12-22/mpr/keys.json` (`interior_aug_sept_1911`: `97829` *devo*, `69824` *dia*, `11723` *des-*).
 2. Permutation search across the 122 single-word entries of `interior_aug_sept_1911` immediately exposed `d2d4d3d5d1` (`106/121` raw adjacent pairs in order), proving `row = d5d1` and `page = f(d4, d3, d2)`.
 3. Cross-matching `interior_aug_sept_1911` against known 1890 *Diccionario Cryptographico* coordinates from `targets/interior1911/key.tsv` and `targets/evora1913/key.tsv` yielded 14 exact `(word, row=d5d1)` anchors spanning pp. 18-230, uniquely determining `OFF = {1:-38, 3:-37, 7:-36, 9:-35, 2:69, 4:70, 6:71, 8:72}`.
 4. Direct visual inspection of Google Books `zNuWr_gIfCoC` scans verified every one of the 15 lookups on record `132177` (plus pre-1911 orthographic checks on `Hespanhol` p. 115 r. 47, `Hontem` p. 116 r. 24, `Kilometro` p. 130 r. 79, `Mostrado` p. 147 r. 63, `Quinhentos` p. 175 r. 49, `Vem` p. 211 r. 72, `Dinheiro` p. 78 r. 56, `Gente` p. 110 r. 59).
