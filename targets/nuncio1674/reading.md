@@ -1,6 +1,6 @@
 # Reading: the nuncio in Lisbon to the Sacred Congregation (of the Holy Office), 1 October 1674
 
-Cipher copy, Torre do Tombo, PT/TT/TSO-CG/027/0007/002575, images 3-4. The writer enciphered most words and left
+Cipher copy, Torre do Tombo, PT/TT/TSO-CG/027/0007/002575, images 3-5. The writer enciphered most words and left
 some in clear; the clear words are given here as in the clear copy of the same letter (images 1-2), the enciphered
 ones as the key gives them (decryption.txt). Spelling as written (Nũcio, ocazião, Inquizidores, provelos), with
 accents, capitals and punctuation supplied. `[?word]` is a word the key does not give cleanly and the clear copy
@@ -33,8 +33,21 @@ supplies (it is counted as a hole); `[...]` is a group not read. Every hole is l
 > prudencia; e que, se elle padre havia de [?fallar] brevemente com o Principe, que esperava que me
 > [?communicasse] todo o seu sentimento com toda a liberdade, porque eu do mesmo modo, com toda a sinceridade do meu
 > animo, lhe representaria tudo aquillo que fosse mais conveniente nesta materia. A isto me respondeo o padre
-> Fernandes que Sua Alteza se (continues on f. 2r, not in this target)
+> Fernandes que Sua Alteza se
+
+## Image 5 (f. 2r)
+
+> não podia explicar mais, e que [?havia] fazer observar tudo quanto a Santa Se determinasse. Eu lhe insistei que era
+> bem que Sua Alteza mo dissesse isto, para poder escrever que o ouvira da sua boca, para maior consolação do Papa,
+> supposto não desejava maior certeza que [?a] [?que] elle confessor me dava, e a grande piedade de S.A. Ficou o padre de
+> procurar que S.A. me fallasse nesta materia na primeira audiencia, que foi em 22 do passado, e Sua Alteza me não
+> fallou palavra nesta materia, e na mesma casa a audiencia stava o secretario de estado; e tambem não houve occasião
+> para que eu fallasse na dita materia. E assi eu me confirmo no primeiro conceito que tenho feito, e he que, se bem o
+> Principe tenha vontade de mortificar aquelles que lhe não tiverão o devido respeito nas cortes, mas que conhece que
+> tão pouco pode declarar presentemente.
+
+(The cipher ends here; the rest of the page, on a brief the Inquisitors have accepted, is in clear.)
 
 ## Holes
 
-20 of 185 enciphered words; each is listed with its group and what the key gives in NOTES.md, "Remaining gaps" and "Holes".
+23 of 268 enciphered words; each is listed with its group and what the key gives in NOTES.md, "Remaining gaps" and "Holes".

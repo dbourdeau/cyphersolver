@@ -35,7 +35,7 @@
     "by": "mixed",
     "source": "https://digitarq.arquivos.pt/documentDetails/1cf541b8c9004563a4378a54fb871ddc (DigitArq scan, 1,350 px)",
     "image_quality": "fair",
-    "notes": "Letter groups read by Anthropic Claude on enlarged crops; 30 doubtful signs settled by William L. L. Williams V on seven check sheets (30 Dec 2026), each sign against known signs of the same hand. Stains and one ink blot cover a few groups. Not blind: read with the clear copy at hand."
+    "notes": "Letter groups read by Anthropic Claude on enlarged crops; 34 doubtful signs settled by William L. L. Williams V on eight check sheets (30 Dec 2026), each sign against known signs of the same hand. Stains and one ink blot cover a few groups. Not blind: read with the clear copy at hand."
    }
   },
   {
@@ -70,7 +70,42 @@
     "by": "mixed",
     "source": "https://digitarq.arquivos.pt/documentDetails/1cf541b8c9004563a4378a54fb871ddc (DigitArq scan, 1,350 px)",
     "image_quality": "fair",
-    "notes": "Letter groups read by Anthropic Claude on enlarged crops; 30 doubtful signs settled by William L. L. Williams V on seven check sheets (30 Dec 2026), each sign against known signs of the same hand. Stains and one ink blot cover a few groups. Not blind: read with the clear copy at hand."
+    "notes": "Letter groups read by Anthropic Claude on enlarged crops; 34 doubtful signs settled by William L. L. Williams V on eight check sheets (30 Dec 2026), each sign against known signs of the same hand. Stains and one ink blot cover a few groups. Not blind: read with the clear copy at hand."
+   }
+  },
+  {
+   "id": "f2r",
+   "read": "read",
+   "shelfmark": "Torre do Tombo, Tribunal do Santo Ofício, Conselho Geral, PT/TT/TSO-CG/027/0007/002575, image 5 (f. 2r of the cipher copy)",
+   "date": "1 October 1674",
+   "year": 1674,
+   "country": "Portugal",
+   "route": "Lisbon -> Rome",
+   "places": {
+    "from": "Lisbon",
+    "to": "Rome"
+   },
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Clear copy of the same letter in the same file, images 1-2 (f. 40), with the formerly enciphered words underlined; word for word the same text, abbreviated in places."
+   },
+   "length": {
+    "tokens": 82,
+    "unit": "mixed",
+    "measured": true,
+    "file": "alignment.tsv"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://digitarq.arquivos.pt/documentDetails/1cf541b8c9004563a4378a54fb871ddc (DigitArq scan, 1,350 px)",
+    "image_quality": "fair",
+    "notes": "Letter groups read by Anthropic Claude on enlarged crops; 34 doubtful signs settled by William L. L. Williams V on eight check sheets (30 Dec 2026), each sign against known signs of the same hand. Stains and one ink blot cover a few groups. Not blind: read with the clear copy at hand."
    }
   }
  ],
@@ -147,7 +182,7 @@
     "plaintext matching",
     "manual reconstruction"
    ],
-   "what": "All 183 groups of images 3-4 aligned with the clear copy; key of 25 signs (key.tsv).",
+   "what": "All 265 groups of images 3-5 aligned with the clear copy; key of 26 signs (key.tsv).",
    "result": "worked"
   },
   {
@@ -156,11 +191,12 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Seven check sheets (30 doubtful signs) answered by William L. L. Williams V; 160 of 183 groups give the clear-copy word exactly, against 9.5 on average and 26 at most for 300 shuffled keys (verify.py).",
+   "what": "Eight check sheets (34 doubtful signs) answered by William L. L. Williams V; 237 of 265 groups give the clear-copy word exactly, against 17.7 on average and 46 at most for 300 shuffled keys (verify.py).",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1002 tokens, 26 types, pt-modern order 4: reading -2.098 per letter; random keys -5.72 (z 6.7); key annealed onto shuffled ciphertext best -3.377 (mean -3.435, z 23.8); annealer on the real text -2.078. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-30", "model": "pt-modern", "file": "validation.tsv", "tokens": 1002, "types": 26, "tokens_per_type": 38.54, "score": -2.098, "nulls": {"random keys": {"n": 200, "mean": -5.72, "sd": 0.538, "max": -4.443, "z": 6.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.435, "sd": 0.056, "max": -3.377, "z": 23.8, "p": 0.1429}}, "power": -2.078, "verdict": "pass", "notes": "claimed per-occurrence score -2.095; polyphony 0.006; 139 unread tokens left out; annealer on the real text from random keys reached -2.078"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
@@ -169,22 +205,24 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "independent clear copy",
-   "matched control"
-  ],
+  "verification": ["independent clear copy", "matched control", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
     "who": "williamsv",
     "role": "new cipher with solution",
-    "note": "found in the Torre do Tombo sweep (TSO Conselho Geral) and read with Anthropic Claude; doubtful signs settled by him on seven check sheets",
+    "note": "found in the Torre do Tombo sweep (TSO Conselho Geral) and read with Anthropic Claude; doubtful signs settled by him on eight check sheets",
     "date": "2026-12-30"
    }
   ],
   "key_file": "key.tsv",
-  "key_evidence": "The clear copy of the same letter (images 1-2) gives each enciphered word; the key reproduces 160 of 183 groups exactly.",
+  "key_evidence": "The clear copy of the same letter (images 1-2) gives each enciphered word; the key reproduces 237 of 265 groups exactly.",
   "gaps": [
+   {
+    "item": "havia, a que (f. 2r)",
+    "blocker": "workable",
+    "detail": "An unknown sign in havia; a two-sign group that gives se where the clear copy has 'a q'."
+   },
    {
     "item": "Sagrada, comigo, governa, Portugal, elegesse, congregação",
     "blocker": "workable",
@@ -234,12 +272,26 @@
     "cipher_words": 108,
     "holes": 9,
     "summary": "The confessor wanted Frei Domingos de Santo Tomás put on the council and excommunication, reserved to Rome, for any appeal by the New Christians; the nuncio told him to keep quiet, Rome would act with justice, and asked to hear all he learned from the Prince."
+   },
+   {
+    "doc": "f2r",
+    "label": "Image 5 (f. 2r): the confessor's reply and the audience",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.964,
+    "cipher_words": 83,
+    "holes": 3,
+    "summary": "The confessor says the Prince can say no more and will enforce whatever Rome decides; the nuncio asks to hear it from the Prince, but at the audience of the 22nd the Prince says nothing, with the Secretary of State present; the nuncio concludes the Prince wants to humble those who slighted him in the Cortes but cannot say so now."
    }
   ],
-  "notes": "No image in the repository; the DigitArq scans are linked. In the clear copy the confessor is only 'P.e Fr.'; the cipher copy spells him out as 'padre Fernandes' (Manuel Fernandes SJ, confessor of the Prince Regent Pedro). f. 2r (image 5) continues the letter in cipher and is not yet in this target.",
-  "fraction_read": 0.892,
+  "notes": "No image in the repository; the DigitArq scans are linked. In the clear copy the confessor is only 'P.e Fr.'; the cipher copy spells him out as 'padre Fernandes' (Manuel Fernandes SJ, confessor of the Prince Regent Pedro).",
+  "fraction_read": 0.914,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "verify.py: 165 of 185 enciphered words read on images 3-4 (66 of 77 and 99 of 108); g/n doubts, short forms not fully spelled, stains and slips counted as holes."
+  "fraction_read_source": "verify.py: 245 of 268 enciphered words read on images 3-5 (66 of 77, 99 of 108, 80 of 83); g/n doubts, short forms not fully spelled, stains and slips counted as holes."
  }
 }

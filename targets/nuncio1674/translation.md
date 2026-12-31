@@ -28,4 +28,15 @@ I heard the said Father out and answered that he should [?stay] quiet, because i
 the greatest justice and prudence; and that, if he was to [?speak] with the Prince soon, I hoped he would
 [?tell] me all his opinion with complete freedom, because I, in the same way and with all the sincerity of my
 heart, would put to him everything that was most fitting in this matter. To this Father Fernandes answered me that
-His Highness (the letter goes on, f. 2r).
+His Highness
+
+## Image 5 (f. 2r)
+
+could not explain himself further, and that he [?would] have everything the Holy See decided observed. I urged him that
+it would be good for His Highness to tell me this himself, so that I could write that I had heard it from his own mouth,
+for the Pope's greater comfort, although I wanted no greater certainty than [?what] the Confessor himself gave me, and
+the great piety of His Highness. The Father undertook to see that His Highness spoke to me on this matter at the first
+audience, which was on the 22nd of last month; and His Highness did not say a word to me on this matter, and the
+Secretary of State was in the same room at the audience; nor was there any occasion for me to speak of the said matter.
+And so I hold to my first opinion, which is that although the Prince wishes to humble those who did not show him due
+respect in the Cortes, he knows that he cannot declare it at present either.
