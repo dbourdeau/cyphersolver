@@ -2,6 +2,8 @@
 
 Marks: plain = given by the key (dictionary entry counted on the page, sheet 685, the letter and number tables, or a value that passed a frozen test); word* = value rests on context; [?] = one group not read; [NN] = unread entry NN of the numbered list of names; [word] = supplied or corrected by us, never counted; CAPITALS = spelled in the letter tables or sent in clear.
 
+° = name from the printed list of the time (AHE legajo 271-03, images 281-282), filled in on 30 December 2026 where a number in [ ] stood before; see vandergalien_2026-12/. The notes after a telegram are older and may still call that number unread. Values with * for list names and for the second letter alphabet are confirmed by the same sheets.
+
 ## T054 · 1937-04-01 · from Departamento Industria (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, Bilbao Presidencia ORD 2, 163/158 words, ETAT; handed in 1 Apr 1937, 00:40 -->
 
@@ -58,16 +60,16 @@ For the Ambassador. Take care to obtain, by working on the political circles of 
 
 <!-- notes: Sent forty minutes after T060, to the Ambassador, with "tardarán" and "solicitan" where T060 has "tardan" and "solicitamos". 47404 conducir: page 474 not in the scan, context. The 25 of 68525 in line 1 is overprinted by the machine. -->
 
-## T062 · 1937-04-30 · from [37] Presidente (signature) · to EUZKADI LONDRES; inside "Para [11] y Embajador"
+## T062 · 1937-04-30 · from [37] Presidente (signature) · to EUZKADI LONDRES; inside "Para the Euzkadi delegation in London° y Embajador"
 <!-- Cable and Wireless form, Central Station; Bilbao Presidencia ORD 250, 121 words, ETAT; handed in 30 Apr 1937, 22:10; received 11.30 [p.m.]; number 4730 -->
 
-For [11] and the Ambassador. Mr[s] MANNING has arrived, representing a plan to move four thousand children. The Government is deeply grateful. Please support the contents of the telegram that Mr[s] MANN[?]G is sending, so as to make transport easier, obtaining quickly the charter of a British ship able to house these four thousand children, and enough adult persons to look after them. At the same time please press the campaign for the evacuation of women and young children with the utmost urgency, answering me on the progress of the steps, which must be taken as quickly as possible. Get [10] and [12] also to pursue the same steps, to obtain the evacuation of the largest possible number of the civil population. President
+For the Euzkadi delegation in London° and the Ambassador. Mr[s] MANNING has arrived, representing a plan to move four thousand children. The Government is deeply grateful. Please support the contents of the telegram that Mr[s] MANN[?]G is sending, so as to make transport easier, obtaining quickly the charter of a British ship able to house these four thousand children, and enough adult persons to look after them. At the same time please press the campaign for the evacuation of women and young children with the utmost urgency, answering me on the progress of the steps, which must be taken as quickly as possible. Get the Euzkadi delegation in Paris° and the Spanish Embassy in Paris° also to pursue the same steps, to obtain the evacuation of the largest possible number of the civil population. President
 
 <!-- notes: The decipherer corrected two groups in pencil on image 079R: a 2 above 85318 (as sent Rana, as corrected 85328 Rapidez) and a 3 above 93022 (as sent Tétrico, as corrected 93032 Tiempo); the corrected words are read and counted as the 1937 reading. Señor and señora share entry 89714; the feminine is ours. MANNING is spelled in the two-letter table; the second time 24780 stands for 24786 (IN), open. 75816 is Mas ("but"), used for más. 76413 Mentado is the suffix -mente: profund-, rápida-mente. Leah Manning's papers (Carlisle Archive Centre, transcribed by Gerald Hoare, basquechildren.org) describe a cable she was present at, the President asking Azcárate for a large vessel for 4,000 children: this is very probably that cable, not proved. -->
 
-## T063 · undated (between 1937-04-30 and 1937-05-05, by file order) · from Marino (signature; Marino de Gamboa is likely, not shown) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao; inside "Para [21]"
+## T063 · undated (between 1937-04-30 and 1937-05-05, by file order) · from Marino (signature; Marino de Gamboa is likely, not shown) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao; inside "Para Jacinto°"
 <!-- typed sheet (outgoing copy), no date, no hour -->
 
-For [21]. Risco my family [?] subjected to surveillance [and] humiliation on the part of the police. I consider such a measure an injustice and an affront to those who [?] devoted themselves at every moment to the homeland, carrying out this [?] very recent[ly] in connection with the Banco de Bilbao, blackmailing proposals of enemies that implied a fortune, with no other thought than to go on serving Euzkadi. An elementary duty of justice prompts me to bring it to your knowledge. Marino
+For Jacinto°. Risco my family [?] subjected to surveillance [and] humiliation on the part of the police. I consider such a measure an injustice and an affront to those who [?] devoted themselves at every moment to the homeland, carrying out this [?] very recent[ly] in connection with the Banco de Bilbao, blackmailing proposals of enemies that implied a fortune, with no other thought than to go on serving Euzkadi. An elementary duty of justice prompts me to bring it to your knowledge. Marino
 
 <!-- notes: 88210 is Risco (crag) by the key and fits nothing; left as sent. The group after "familia" is typed with four figures (1102), not read. Two groups in line 5 are typed over with X; they are not counted. 76412 is Menta, probably a slip for 76413 (-mente); "reciente[mente]" is ours. 39814 is Bao, used for Bilbao (as the clerk does elsewhere). CHANTAGISTAS (from French chantage) is spelled in the two-letter table. -->

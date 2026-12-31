@@ -1,0 +1,79 @@
+{
+  "target": "glaz1920",
+  "table_id": "Głaz (№ 51)",
+  "bureau_sheets": [
+    "CAW-WBH I.301.8.631/2 p. 32 (folio 132, 'Глаз' / 'Głaz', form printed 23.10.19)",
+    "CAW-WBH I.301.8.631/5 p. 47 (folio 447, 'Глаз [Wtóra] № 51, Odszyf. por. Kowalewski', fair-copy register form printed 30.VII.21)"
+  ],
+  "bureau_translation": "CAW-WBH I.301.8.639/4 p. 81 (folio 447, SZYFR № 26352/II, deciphered 28 June 1920 by Rupniewski, signed Kowalewski)",
+  "packing": "continuous_dinome_pairs_reset_at_clear_breaks",
+  "cell_48_note": "Both Bureau sheets ink 48=ы; the encoder uses cell 48 for ы, и, and й throughout Cat. 7068. Both strict 48=ы (16/35 = 45.71%) and merged 48=ы/и/й (24/35 = 68.57%) counts are reported.",
+  "order": [
+    "7068"
+  ],
+  "wires": {
+    "7068": {
+      "catalogue": "7068",
+      "shelfmark": "CAW-WBH, NDWP Oddział II, I.301.8.628, part 4, PDF pp. 91–92 (folios 389–390, Polish Field Station No. 6, kopja wtora, 27 June 1920); Bureau Polish translation on I.301.8.639/4 p. 81 (28 June 1920)",
+      "iso_date": "1920-06-23",
+      "relay_date": "1920-06-27",
+      "bureau_read_date": "1920-06-28",
+      "route": "First Cavalry Army Staff (Krapiwna) to Southwestern Front Staff",
+      "indicator": "glaz",
+      "total_tokens": 90,
+      "runs": [
+        {
+          "id": "Run0",
+          "n_groups": 4,
+          "phase": 0,
+          "trailing_pad_digits": 4,
+          "note": "After clear 'chewczenko glaz ='; ends in 00 00 zero-padding inside 20000 before clear dateline."
+        },
+        {
+          "id": "Run1",
+          "n_groups": 12,
+          "phase": 1,
+          "trailing_pad_digits": 0,
+          "note": "After clear 'kazbek 23./6. ='; opens with 4-digit truncated group 2612 (1 leading digit lost on wire -> ph=1)."
+        },
+        {
+          "id": "Run2",
+          "n_groups": 6,
+          "phase": 0,
+          "trailing_pad_digits": 0,
+          "note": "After clear 'zpt czto 38 werst -----'."
+        },
+        {
+          "id": "Run3",
+          "n_groups": 12,
+          "phase": 0,
+          "trailing_pad_digits": 0,
+          "note": "After clear 'tczk zwezda'."
+        },
+        {
+          "id": "Run4",
+          "n_groups": 27,
+          "phase": 0,
+          "trailing_pad_digits": 1,
+          "note": "After clear 'tczk almaz'; spans p.91 -> p.92 10200 (1 trailing zero pad before clear 'zpt')."
+        },
+        {
+          "id": "Run5a",
+          "n_groups": 25,
+          "phase": 0,
+          "trailing_pad_digits": 0,
+          "midrun_slip_group_idx": 25,
+          "midrun_slip_pos": 0,
+          "note": "After clear 'zpt' on p.92; unshown 1-digit drop inside group 25 (34427: '3' dropped before 44 27)."
+        },
+        {
+          "id": "Run5b",
+          "n_groups": 4,
+          "phase": 0,
+          "trailing_pad_digits": 0,
+          "note": "Final 4 groups (12331 72412 25383 21313) preceded by '27' carried from 34427; truncated before '= 18. = iz prima = stop'."
+        }
+      ]
+    }
+  }
+}

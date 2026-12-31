@@ -1,0 +1,138 @@
+[
+ {
+  "title": "Diogo da Silva to King João III, Trent, 31 March 1552: number-cipher passage the editors could not read with any known cipher",
+  "year": 1552,
+  "date": "31 March 1552",
+  "correspondents": "Diogo da Silva, Portuguese envoy at the Council of Trent → João III of Portugal",
+  "place": "Trent",
+  "language": "Portuguese",
+  "region": "Portugal",
+  "period": "1497-1559",
+  "shelfmark": "Lisbon, Arquivo Nacional da Torre do Tombo, Gavetas, Gaveta 2, maço 5, n.º 48",
+  "folio_note": "Printed in Corpo diplomatico portuguez VII (Lisbon, 1884), p. 130, at the end of the letter (which begins on p. 127), before the closing. Opening groups: 92920215019 26349 8721 451 29329; closing: 54 6346963538 2832. Spacing as printed.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Printed in cipher; editors' note 1: 'Por nenhuma das cifras que conhecemos podemos traduzir esta passagem.'",
+  "why": "Report from the first Trent period, just before the council was suspended. The cipher passage follows news of the Turkish fleet (Juan de Vega's report from Sicily) and the war in Germany.",
+  "score_note": "142 printed digits in 27 groups (measured from the page image). The editors knew other ciphers of the time ('nenhuma das cifras que conhecemos') and none read this one.",
+  "verify": "Compare the print with the original in the Torre do Tombo (Gaveta 2, maço 5, n.º 48) and look for a key among the Gavetas and the Colecção de S. Vicente.",
+  "source": "Corpo diplomatico portuguez, vol. VII (Academia Real das Sciencias, Lisbon, 1884), pp. 127-130",
+  "links": [
+   {
+    "label": "Corpo diplomatico portuguez VII, p. 130 (archive.org leaf n141)",
+    "href": "https://archive.org/details/corpodiplomtic07acaduoft/page/n141/mode/1up"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane print5",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "archive.org corpodiplomtic07acaduoft, leaf n141 (p. 130), page image opened at 1000 px by the lane and at 2000 px by the second reader, 24 Dec 2026",
+    "extent": "27 number groups, 142 digits, three printed lines (p. 130)",
+    "cipher": "92920215019 26349 8721 451 29329 495970 21514 724 20832 68638 30963 21514 9432304 6385963 20832 2151463 87519638 4063840863 54 64 4 9 308308 20513228 54 6346963538 2832"
+   },
+   "prior_art": {
+    "decode": "Stored DECODE dumps (research/catalogue_harvest/decode) grepped for Diogo da Silva, Torre do Tombo and Portug: no record of this letter.",
+    "tomokiyo": "Not checked on Cryptiana.",
+    "lasry": "No Portuguese 1550s cipher in targets/ or the repo's Lasry files (grep for Torre do Tombo, João III).",
+    "edition": "The edition itself says no known cipher reads it. The other volumes downloaded (I-XV, archive.org acaduoft scans) were searched for 'cifra' notes: no later decipherment of this passage. Second reader: vols VI, VIII and IX OCR grepped for 'cifra'/'decifr': only instructions handing envoys a cipher, no decipherment; vol. VII errata (p. after the index) list nothing on pp. 127-130.",
+    "literature": "Web search for Corpo diplomatico, Diogo da Silva, Trento 1552 found nothing on the cipher passage (no titles recorded in the lane README)."
+   },
+   "key_check": "No key held by the project for Portuguese diplomatic ciphers of the 1550s; none tested. Not solved here (lane rule of 24 Dec).",
+   "duplicates": "known.py on 'Corpo diplomatico', 'Diogo da Silva', '1552': no match; catalogue and leads have no Corpo diplomatico record.",
+   "searches": [
+    {
+     "query": "known.py: Corpo diplomatico / Diogo da Silva / 1552",
+     "result": "no match"
+    },
+    {
+     "query": "Web: \"Corpo diplomatico portuguez\" cifra Diogo da Silva Trento 1552",
+     "result": "nothing on the cipher passage"
+    },
+    {
+     "query": "grep of Corpo diplomatico I-XV OCR for 'esta cifra', 'cifras que conhecemos', 'percebemos'",
+     "result": "only the three notes of vol. VII (this record and the Lencastre record)"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Afonso de Lencastre, comendador-mor and ambassador in Rome, to João III, 18 November 1553 and 10 January 1554: number-cipher passages the editors could not read",
+  "year": 1553,
+  "date": "18 November 1553; 10 January 1554",
+  "correspondents": "D. Afonso de Lencastre, comendador-mor (signs 'O comendador mor dom Affonso'; the literature gives the Order of Christ), Portuguese ambassador in Rome → João III of Portugal",
+  "place": "Rome",
+  "language": "Portuguese",
+  "region": "Portugal",
+  "period": "1497-1559",
+  "shelfmark": "Lisbon, Arquivo Nacional da Torre do Tombo, Corpo Cronológico, Parte I, maço 91, docs 48 (18 Nov 1553) and 84 (10 Jan 1554)",
+  "folio_note": "Corpo diplomatico portuguez VII pp. 276-278 (letter of 18 Nov 1553, cipher on p. 277; note 'Não percebemos esta cifra') and 305-311 (letter of 10 Jan 1554, three cipher passages all on p. 305; note 'Não entendemos esta cifra'; source note on p. 311). 18 Nov opens 53 835 46672234141 and ends 174 91073451; 10 Jan opens 1247 12223924 46 and ends 311784 461722108. The 10 Jan letter also has passages printed in italics on pp. 307-309, and so has the letter of 11 Nov 1553 (doc. 41, pp. 273-276), with the note 'As palavras em itálico estão em cifra no original': those cipher passages were read (the note does not say whether by the editors or from a decipherment on the original). The 18 Nov letter has no italic passages.",
+  "cls": "A",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Printed in cipher; editors' notes: 'Não percebemos esta cifra' (1553) and 'Não entendemos esta cifra' (1554).",
+  "why": "Rome reports on the dispensation for Philip's marriage to Mary Tudor, the creation of cardinals, the French party at the curia, and news from the Levant on the Indies route.",
+  "score_note": "Four passages, 835 printed digits (157 + 243 + 250 + 185, measured). The two letters share the groups 53, 88, 161012, 174, 76 and 32 (3412, 1724 and 15172234 recur only within the 10 Jan letter): grouped as one system. Diogo da Silva's 1552 passage is kept apart: other writer and post, no group in common, and a different digit profile (1 is the commonest digit in Lencastre's passages, 196 of 835, and among the rarest in da Silva's, 10 of 142).",
+  "verify": "Check the print against Corpo Cronológico I-91-48 and I-91-84 (look between the lines for a decipherment) and look in the same maço for the comendador-mor's other cipher and a second key.",
+  "source": "Corpo diplomatico portuguez, vol. VII (Academia Real das Sciencias, Lisbon, 1884), pp. 276-278 and 305-311",
+  "links": [
+   {
+    "label": "Corpo diplomatico portuguez VII, p. 277 (archive.org leaf n288)",
+    "href": "https://archive.org/details/corpodiplomtic07acaduoft/page/n288/mode/1up"
+   },
+   {
+    "label": "Corpo diplomatico portuguez VII, p. 305 (archive.org leaf n316)",
+    "href": "https://archive.org/details/corpodiplomtic07acaduoft/page/n316/mode/1up"
+   },
+   {
+    "label": "Corpo diplomatico portuguez VII, p. 311 (archive.org leaf n322)",
+    "href": "https://archive.org/details/corpodiplomtic07acaduoft/page/n322/mode/1up"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane print5",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "archive.org corpodiplomtic07acaduoft, leaves n287-n289 (pp. 276-278), n316-n322 (pp. 305-311), opened at 1000 px by the lane and at 2000 px by the second reader, 24 Dec 2026",
+    "extent": "Four passages: 25 groups, 157 digits (18 Nov 1553); 10 Jan 1554: 243, 250 and 185 digits (about 39, 39 and 28 groups; several tightly set runs split by eye, so group counts are approximate)",
+    "cipher": "53 835 46672234141 287 469107 3416141 24 341646121822 1310148 1918463 88 92212 161012 34103161174 144631430174 17481711547946 76 32 92412 12101491 22129711746 346 34181 174 91073451"
+   },
+   "prior_art": {
+    "decode": "Stored DECODE dumps grepped for Lencastre, Alencastre, Torre do Tombo: no record.",
+    "tomokiyo": "Not checked on Cryptiana.",
+    "lasry": "No matching target or key in targets/ (grep Torre do Tombo, João III).",
+    "edition": "The italic passages of the 10 Jan 1554 and 11 Nov 1553 letters are printed read; the notes say these number passages could not be read. Vols VIII-XV (lane) and VI, VIII, IX (second reader) searched for cipher notes: no decipherment of these. Vol. VII errata list nothing on these pages.",
+    "literature": "Web search (Afonso de Lencastre, embaixador Roma, cifra 1554) found studies of his embassy (USP thesis by R. H. D. Barroso 2022, Portuguese journal articles) with no mention of the cipher or a decipherment; not opened in full."
+   },
+   "key_check": "No key printed in the edition; no project key; none tested. Not solved here (lane rule of 24 Dec). Torre do Tombo DigitArq has item records for Corpo Cronológico I-91 (seen only as web search results, not opened); the originals may show a decipherment between the lines: not checked.",
+   "duplicates": "known.py and a catalogue/leads grep for Lencastre, Alencastre, comendador, Corpo diplomatico: no match (only unrelated Requesens and Lope de Soria records).",
+   "searches": [
+    {
+     "query": "catalogue/leads grep: Lencastre, Alencastre, comendador, Corpo diplom",
+     "result": "no match for this correspondence"
+    },
+    {
+     "query": "Web: \"Afonso de Lencastre\" embaixador Roma cifra 1554",
+     "result": "embassy studies, nothing on the cipher"
+    }
+   ]
+  }
+ }
+]

@@ -1,6 +1,6 @@
 # farnese1547: the French ambassador's letter from Rome, 10 August 1547 (c. 76r/79r), and Cardinal Alessandro Farnese's letter, late July 1547 (c. 78r, catalogue 2339), in ASF Mediceo del Principato 384
 
-Status: read in part (`c. 76r`: read by frozen `key_76r.tsv` `79.0%`, 131 certain, 61 probable, 51 restored from contemporary decipherment `c. 79r`, 0 unresolved, of 243 words; held-out `L14-L18` `0.695` vs `0.218`, Brice Dudout, 9 Nov 2026; `c. 78r`, catalogue **2339**: read in part `70.1%`, `read_share = 0.701`, 251 sure cipher words and 107 holes of 358 cipher words with `clear_markup=⟨⟩`, `1,288/1,337 = 96.3%` cipher tokens mapped mechanically by strictly witness-attested `key_mdp384_witness.tsv` built from `c. 76r/79r`, `c. 77r`, and `c. 147r/148r`, `tttzqw (with Gemini 4 Carbon)`, 19–28 Nov 2026).
+Status: read in part, open avenues (`c. 76r`: read by frozen `key_76r.tsv` `79.0%`, 131 certain, 61 probable, 51 restored from contemporary decipherment `c. 79r`, 0 unresolved, of 243 words; held-out `L14-L18` `0.695` vs `0.218`, Brice Dudout, 9 Nov 2026; `c. 78r`, catalogue **2339**: read in part `70.1%`, `read_share = 0.701`, 251 sure cipher words and 107 holes of 358 cipher words with `clear_markup=⟨⟩`, `1,288/1,337 = 96.3%` cipher tokens mapped mechanically by strictly witness-attested `key_mdp384_witness.tsv` built from `c. 76r/79r`, `c. 77r`, and `c. 147r/148r`, `tttzqw (with Gemini 4 Carbon)`, 19–28 Nov 2026). **30 Dec 2026: c. 78r with the table of DECODE R6047: 347 of 364 cipher words (95.3%), Yassin En Naimi, issue #5507 (`c78r_r6047/`). It stays read in part until about 100 doubtful figures are settled on the image. Read in part, open avenues: 539 of 607 words in both letters.**
 
 Lead: catalogue **2339**, found and vetted by Daniel Bourdeau (second ASF Florence pass, 6 Nov 2026), whose `"verify"` asked to *"read cc. 70-71 and 76-79 to see which systems the chancery had broken"*. Initial `c. 76r/79r` key and held-out protocol contributed by Brice Dudout (*L'Europe chiffrée*, with Claude Opus 5.5 agents, 9 Nov 2026); `c. 77r` and `c. 147r/148r` witness extension and `c. 78r` decipherment contributed by `tttzqw (with Gemini 4 Carbon)` (Gemini 4 Carbon orchestrating Gemini 4 Neon and Hydrogen worker agents, with pre-PR adversarial checks via OpenAI Codex `gpt-6.2-astra` and GPT Pro 6).
 
@@ -22,6 +22,22 @@ A homophonic substitution with a **prefix code**: unmarked `6`, `8`, and `9` sta
 - **c. 76r frozen partial key (`key_76r.tsv`):** Learned by Brice Dudout on `c. 76r L01-L13` only (`0.695` vs `0.218` on held-out `L14-L18`, `validation.txt`). Under Dudout's pre-registered protocol (`0.60-0.85` = partial), `key_76r.tsv` was not applied to `c. 78r`, and Klee (`targets/vatican5`, `0.098`) and Meister 1906 pp. 176-177 tables no. 1 and no. 2 (`targets/farnese1541`, `0.174` and `0.183`) tested negative on `c. 78r`.
 - **Extended 3-witness key (`key_mdp384_witness.tsv`, `witness_alignment.tsv`):** Built strictly from the three bilingual/deciphered witnesses in MdP 384 (`c. 76r/79r`, `c. 77r`, `c. 147r/148r` — `69` entries, **zero** values derived from `c. 78r`, with every entry's witness locus aligned in `witness_alignment.tsv`). Because `c. 77r` is a dispatch from Cosimo I's ambassador in France and all four leaves sit together in MdP 384, the shared system points to a Florentine intelligence context rather than a Papal/Farnese key, explaining why `vatican5`, `farnese1541`, and an exploratory local check of 23 digitized Meister Chigi M II 49 tables tested negative.
 - **Target-only extensions kept separate (`key_78r_extensions.tsv`):** Recurring `c. 78r`-only homophones (`20=i`, `55=p`, `36=pe`, `08=l`, `00=o`, `57=d`, `30=s`) and single-sheet contextual hypotheses (`41̄=[?Svizzeri]`, `4^3=[?principe]`, `1^9=[?ancora]`, `9^2=[?Ambasciatore]`, `8^7` before `de Riens`, etc.) are excluded from `key_mdp384_witness.tsv` and bracketed as holes in `reading_78r.md`.
+
+## c. 78r with DECODE R6047 (`c78r_r6047/`, Yassin En Naimi, issue #5507, 30 Dec 2026)
+
+[DECODE R6047](https://de-crypt.org/decrypt-web/RecordsView/6047) (ASFi_SIVol3_52, headed "Vescovo di Forlì", 1547-1549) is a table in the volume that Pietro Domenico Gabbrielli put together in 1865 from the keys of Cosimo I.
+It is not the original key sheet. Yassin En Naimi, with Claude, matched it to c. 78r and read the leaf. DECODE allows single key values and short extracts to be published, by the contributor's statement; key.tsv has only the values used on c. 78r.
+
+- Strict count on the contributor's copy: 347 of 364 cipher words (95.3%). He counts 344 of 355.
+- The cipher opens with its own heading: a letter of Cardinal Farnese to the Duke of Piacenza, Rome, July 1547. The day stands as a barred 22.
+- By his count the same table gives 85% of the letters of c. 79r (from c. 76r), 91% of the clear text on c. 77r and 91% of c. 148r (from c. 147r). So it is the table of this group of leaves.
+- **The copy.** The contributor compared his copy with `transcription_78r.txt` and looked again where the two differed. He says that where the shape did not decide, he took the figure that the text asks for.
+  In the review the two copies agree on 1,213 of 1,341 groups (90.5%). About 100 places differ, mostly look-alikes: 70 and 20 (eleven times), 8 and 6, 51 and 52, 45 and 47, 01 and 02.
+  On the independent copy the same table gives 260 of 366 of the same words exactly; with the letters of the table shuffled 20 times, 67 at most. So the key is right. The figures are not settled.
+- **State.** Read in part, although the count is above 95%, until a reader without the key settles the differing groups on the image.
+- Not checked: the image (we do not fetch from the Archivio di Stato by script); the contributor's test with 1,000 shuffled tables; DECODE itself, which needs a login. No person has checked the reading.
+
+The older files (`reading_78r.md`, `decryption_78r.txt`, `holes_78r.md`) stay as they were: 251 of 358 words with the witness key.
 
 ## Validation (`validation.txt`, `validate_c78r.py`, `validation_78r.txt`, `segment_suite.py`, `mcmc_solver.py`, `independent_check/`)
 
@@ -47,11 +63,13 @@ A homophonic substitution with a **prefix code**: unmarked `6`, `8`, and `9` sta
 - `8^7` (c. 78r L19) - read: `8^7` (bracketed `[87]`); checked: image, decode; second digit clearly looks like `7` rather than `9`, kept distinct from witness `8^9 = Vescovo` (L25) and left open.
 - `n[ost]ra` (c. 78r L24, inline clear) - read: `consolation' nostra`; checked: image, decode; abbreviated possessive matches `n[ost]ra` rather than earlier proposed `mia`.
 
+- 100 or so groups of c. 78r where the two copies differ (70 or 20, 8 or 6, 51 or 52, 45 or 47, 01 or 02) - read: as in c78r_r6047/transcription.txt; checked: image (contributor, with the key), decode, transcription; open, see above.
+
 ## Remaining gaps
 
 - **c. 76r: 51 of 243 words restored from `c. 79r` under frozen `key_76r.tsv`** - blocker: open-codes; `key_76r.tsv` is kept frozen at its pre-registered measurement, while `key_mdp384_witness.tsv` accounts for the previously missing `L14-L18` nomenclators (`55̄=Francia`, `53̄=Italia`, `58̄=Inghilterra`, `9^3=Ambasciatore`, `2^7=più`, `2^4=detto`).
-- **c. 78r (catalogue 2339): 37 open hapax codes and contextual hypotheses (`[76]`, `[47]`, `[84]`, `[65]`, `[61]`, `[18]`, `[87]`, standalone `[55]`, `[80]`, `[?Svizzeri]`, `[?principe]`, `[?ancora]`, `[?Ambasciatore]`, `[?il]`, etc.)** - blocker: open-codes; unattested in the three online bilingual witnesses, and the archival Medici cipher books (ASF *Cifrari II serie*, 1536–1573) are not digitized online.
-- **c. 78r (catalogue 2339): 70 words affected by target-only homophones (`20=i`, `55=p`, `36=pe`), model-settled `L10 [ferrara]`, `L13` extra `6=e`, scribal slips, and disputed `L15-L17` figures** - blocker: no-key-material; all 70 words are bracketed as holes in `reading_78r.md` pending additional bilingual leaves in MdP 384 or a human palaeographer's check on the scan.
+- **c. 78r: the figures of about 100 groups** - blocker: workable; the contributor's copy and transcription_78r.txt differ there. Next step: a reader without the key settles them on the image.
+- **c. 78r: 17 words** - blocker: illegible; slips, a smeared place on L14, two day numbers whose signs the table gives as titles, and *ne*, *hone*, *ofitiu*. Listed in `c78r_r6047/words.tsv`.
 
 ## Escalation
 
@@ -61,3 +79,5 @@ A homophonic substitution with a **prefix code**: unmarked `6`, `8`, and `9` sta
 - [x] print: Comelli (2022) vol. II checked in full text (corroborates four historical threads, no edition of `c. 78r`); ASFi inventory III p. 103, Affò, Odorici, Ronchini, DECODE, Cryptiana, and Lasry negative.
 - [x] key-rebuild: 69-entry strictly witness-attested `key_mdp384_witness.tsv` applied mechanically to `c. 78r` without modifying frozen `key_76r.tsv`; blind simulated annealing (`mcmc_solver.py`) also recovered real Italian independently.
 - [x] retry: pre-PR adversarial model checks (`independent_check/VALIDATION.md`, `replay.py`) and maintainer review fixes applied (`L10 [ferrara]` bracketed -> `251/358 = 0.701`, witness leaves and scripts packaged).
+- [x] known-keys (30 Dec 2026): DECODE R6047 fits (issue #5507).
+- [ ] retry (30 Dec 2026): settle the differing groups of the two copies of c. 78r on the image, without the key.

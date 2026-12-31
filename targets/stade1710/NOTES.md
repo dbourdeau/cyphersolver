@@ -1,6 +1,8 @@
 # Charles XII to the Council of the Realm and to his envoys, Bender, 26 April 1710 (catalogue 599)
 
-Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%; with the two Gyllenstierna dispatches of 6 Nov 1710 added on 20 Dec 2026, the target was 1,011 of 1,076 cipher words, 94.0%; with PR #4378, 27 Dec 2026, it is 281 of 303, 92.7%, and 1,015 of 1,076, 94.3%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
+Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%; with the two Gyllenstierna dispatches of 6 Nov 1710 added on 20 Dec 2026, the target was 1,011 of 1,076 cipher words, 94.0%; with PR #4378, 27 Dec 2026, it is 281 of 303, 92.7%, and 1,015 of 1,076, 94.3%; with the King's letter of 6 Nov 1710 copied again, 30 Dec 2026, it is 1,045 of 1,095, 95.4%; that letter is read, the two others read in part). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
+
+30 December 2026: the King's letter of 6 November 1710 (fols. 76-80) set to read: 723 of 748 cipher words (96.7%), after the new copy from the images.
 
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#stade-1710
@@ -232,3 +234,30 @@ Statä{r}herrorna already was one.
 
 The first correction alone would put the target over the 95% bar; both apply, so it stays under it. Gyllenstierna's two
 letters (Viktor Kvant) are not touched. No image was opened.
+
+## The King's letter of 6 Nov 1710 copied again from the images (30 Dec 2026)
+
+Folder: `gyllenstierna_king_v2/`. The first reading is Viktor Kvant's; his files stay as they were, except one ledger row.
+
+**Why.** Row K79v_30 of `word_ledger_gyllenstierna_1710.tsv` counted `Un<735>het` as read although 735 had no value: the first count was 692 of 729 (94.9%), not 693. The row and `verify_gyllenstierna_1710.py` are corrected. While looking at 735 on the image we saw that the first transcription of fol. 79v does not match the page: groups differ on lines 3, 8, 12, 13, 18, 29, 30 and 32, and one whole line in cipher is missing (`180 181 79 60 81 120 86 149 130 488` ... *wiewol ungerne jedoch*). So the whole letter was copied again. On the other pages only single numbers change.
+
+**Rules**, in `PREREG.md`. They were written before the images were opened, but after the evidence for 735 had been seen; the addendum on the new copy was written after the first cuts of fol. 79v.
+- A code gets a value only when a period decipherment of the same table shows it writing the same word at two places or more. The sources are `stenbock1714/gloss_count/words.tsv`, the 1713 petition and the 1712 glosses in corpus D of bender1712. The list is in `key_additions.tsv`.
+- A blotted or cut number is settled by the working draft (fols. 63r-72v) at the same place.
+- A clerk's slip that stands on the sheet stays a hole, also when the word is plain.
+
+| | read | cipher words | |
+|---|---:|---:|---|
+| first count, corrected | 692 | 729 | 94.9% |
+| version 2 | **723** | **748** | **96.7%**, 25 holes |
+| if the 12 words that rest on values set from this letter's context (249, 332, 455, 472, 581, 745, 915) are refused | 711 | 748 | 95.1% |
+
+There are more words because of the missing line and the words that stood hidden in garbled runs.
+
+- **Values.** 735 = *möglich* (*omöjelig* 178V, *möjeligit* 204H) gives *unmöglich* twice and *Unmöglichheit*. 717 is *min*, not *minder*. 900 is *Senat*: the 906 of the first transcription is a misreading, and so is 450 for 430. The entries 450 and 906 of `key.tsv` rest on those two misreadings and should be looked at again; `key.tsv` is not changed here.
+- **Left as holes.** Codes without a proved value: 214, 385, 412, 430, 444, 498, 787, 823 (twice), 837. The others are slips or incomplete words; `word_ledger.tsv` gives the reason for each.
+- **What changes in the sense.** On fol. 79v the Senate asks for a transport of the three national regiments, not of cavalry; the sum of the loan is open (787 hundred thousand Reichsdaler, not five hundred thousand); the plague is not named there (385 has no value).
+- **Blind check of fol. 79v.** A second AI agent, which saw only the image of that page, read 542 groups; 540 are the same as in version 2, and 483 agree with the first transcription (`gyllenstierna_king_v2/blind_reading_79v.txt`). The two that differ are blotted (179 or 172 in *wenig*, 128 or 120 in *thun*); without these two words the count is 721 of 748.
+- **Not done.** The other pages of version 2 have no second independent reading, and no person has checked any of it. The clear text is a working reading, shortened in places.
+
+Check: `python3 targets/stade1710/gyllenstierna_king_v2/check_v2.py`.

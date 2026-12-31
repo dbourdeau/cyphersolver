@@ -1,0 +1,10 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+046-0258b	gap 06 13 16 05 19	{gap}aaalapanbc	[alaaalapanbc]	marked
+046-0258b	15 12 13	aoakal	[aoakalapamaaafacbaalakbe]	marked
+046-0258b	02 06 13 16 03 17 17 gap gap gap	araaalapacbaba{gap}{gap}{gap}	araaalapacba#####	unread
+046-0258b	18 gap 13	bb{gap}al	[bbbgal]	marked
+046-0258b	15 06 23	aoaabg	[aoaabgaaambmaoakal]	marked
+046-0258b	03 18 16 02	acbbapar	[acbbaparapadap]	marked
+046-0258b	16 09 06	apaeaa	[apbbaeafamaa]	marked
+046-0258b	16 02	apar	[aoar]	marked

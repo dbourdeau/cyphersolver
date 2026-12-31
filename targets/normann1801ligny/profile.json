@@ -135,7 +135,7 @@
   },
   {
    "id": "dispatch6",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "HStA Stuttgart, A 16 a Bü 710, views 18-23 (No 6)",
    "date": "4 Nov 1801",
    "year": 1801,
@@ -151,7 +151,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "clear of the time, \"ad No 6\", views 24 to 30; beginning and end used, 25-29 not seen"
+    "source": "clear of the time, \"ad No 6\", views 24 to 30, copied whole on 30 Dec 2026"
    },
    "length": {
     "tokens": 5642,
@@ -397,6 +397,12 @@
    "kind": "verification",
    "what": "Second, blind copy of the clears of No 3, of the ends of Nos 4 and 5 and of the parts at hand of Nos 6 and 7: at most 42 of 1364 words differ, nearly all in spelling; no key value changes. Replay of the measure: 304 of 315, 380 of 410, 113 of 122, 108 of 113.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "No 6 compared with its whole clear of the time (views 24-30, copied by an AI agent that had not seen the cipher), and its cipher checked against the images (november1801/no6_v2). Key of commit a6ad0401 against views 25-29, which had not been seen before: 2951 of 3090 letters from numbers agree (95.5%, best of 100 shuffled keys 45.1%), 133 of 218 letters of code words (61.0%, best 53.9%). Words: 858 of 1,006 by the key with the first copy, 909 of 1,004 by the key with version 2, 990 of 1,004 with the clear. A second AI agent copied one page of eleven from the images alone: 547 of 552 ciphered groups are the same. No person has checked version 2.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -421,7 +427,7 @@
   "fraction_read": 0.99,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. No 6 is read in part: a letter alignment of the reading with the decryption (review of PR #3596) finds about 923 cipher words, 80 of them with a letter corrected in the reading and 25 with a group without a value or a doubtful word, so 0.89; 5471 of 5642 groups have a value (0.97). The other November dispatches are decoded, not read: 4224 of 4595 groups have a value.",
+  "fraction_read_source": "decryption.txt (No 1): 631 of 633 groups have a value in key.tsv. No 6 is read (30 Dec 2026). First count: a letter alignment of the reading with the decryption (review of PR #3596) finds about 923 cipher words, 80 of them with a letter corrected in the reading and 25 with a group without a value or a doubtful word, so 0.89; compared on 30 Dec 2026 with the whole clear of the time (november1801/no6_v2), 909 of 1,004 words by the key alone (0.905) and 990 of 1,004 with the clear (0.986); 5471 of 5642 groups have a value (0.97). The other November dispatches are decoded, not read: 4224 of 4595 groups have a value.",
   "codes_open": {
    "open": 2,
    "total": 204,
@@ -462,7 +468,7 @@
     "blocker": "open-codes"
    },
    {
-    "item": "dispatches of Bü 710 after view 53 and between views 33 and 50 not copied; views 25-29 and 33 (clears of No 6 and No 7) not seen",
+    "item": "dispatches of Bü 710 after view 53 and between views 33 and 50 not copied; view 33 (clear of No 7) not seen",
     "blocker": "not-attempted"
    }
   ],
@@ -516,19 +522,19 @@
    {
     "doc": "dispatch6",
     "label": "Dispatch No 6, Paris, 4 Nov 1801: conversation with Talleyrand",
-    "transcription": "november1801/no6_no7/frozen/Nr6-chiffre.txt",
-    "decryption": "november1801/no6_no7/decryption_nr6.txt",
-    "reading": "november1801/no6_no7/reading_nr6.md",
-    "translation": "november1801/no6_no7/translation_nr6.md",
-    "contemporary": "november1801/no6_no7/frozen/Nr6-clair.txt",
+    "transcription": "november1801/no6_v2/Nr6-chiffre-v2.txt",
+    "decryption": "november1801/no6_v2/decryption.txt",
+    "reading": "november1801/no6_v2/reading.md",
+    "translation": "november1801/no6_v2/translation.md",
+    "contemporary": "november1801/no6_v2/clear_views24-30.txt",
     "language": "fr",
-    "state": "read in part",
-    "read_share": 0.886,
-    "cipher_words": 923,
-    "holes": 105,
+    "state": "read",
+    "read_share": 0.986,
+    "cipher_words": 1004,
+    "holes": 14,
     "reading_review": {"grade": "A", "by": "PR review of #3596 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "A connected conversation in good French, with a German opening and close. The beginning and end agree with the clear of the time; the middle was not compared with it. About 80 words have a letter corrected against the key without a mark in the text, and 21 groups have no value; these count as holes. decode4.py rerun, same output. Not compared with the scan."},
     "summary": "Normann reports his talk with Talleyrand: the released state prisoners, the officer Wolff, whether France guarantees the constitution of Württemberg against the Duke, the full compensation for the Duke that France has promised to Russia, and his presentation to the First Consul.",
-    "note": "Already known in clear; the middle of the clear of the time was not seen."
+    "note": "Already known in clear. 990 of 1,004 words with the clear of the time at the same place; 909 of 1,004 (0.905) by the key alone. First count, about 818 of 923. The reading_review was made on the first version."
    },
    {
     "doc": "dispatch7",

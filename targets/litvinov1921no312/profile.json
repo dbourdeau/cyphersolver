@@ -83,10 +83,11 @@
     "attack": "sibling key",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "models": [
-      "Gemini (Google), 23 Dec 2026: transcribed 57 groups from I_301_8_660_2.pdf pp. 24, aligned 25-group counters and dual SWET decimal indicators, applied 19-column SWET Order 086 permutation [1, 12, 15, 6, 9, 8, 14, 18, 2, 10, 17, 3, 4, 5, 7, 11, 16, 0, 13] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+      "Gemini (Google), 23 Dec 2026: transcribed 57 groups from I_301_8_660_2.pdf pp. 24, aligned 25-group counters and dual SWET decimal indicators, applied 19-column SWET Order 086 permutation [1, 12, 15, 6, 9, 8, 14, 18, 2, 10, 17, 3, 4, 5, 7, 11, 16, 0, 13] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls.",
+      "Gemini (Google), 29 Dec 2026: added replace_raw_groups repair in key.json swapping raw 9 and 10 (34874 34260 -> 34260 34874; transcription.txt kept as inked, key.tsv and Order 086 unchanged), restoring early indicator 086/248 and updating reading/replay (19/29 -> 22/29) (issue #4946)."
     ],
     "first_date": "2026-12-23",
-    "last_date": "2026-12-23"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -121,13 +122,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "reading",
+      "what": "Recorded adjacent-group swap repair in key.json replace_raw_groups (raw 9 <-> 10: 34874 34260 -> 34260 34874; transcription.txt kept verbatim as inked), restoring early length indicator 086/262 -> 086/248 (= late 248 = payload 248) and raising docs/_replay.py exact words from 19/29 (65.5%) to 22/29 (75.9%; 118/124 exact pairs = 95.2%, 0.0% unmarked; control.py z = 4.89 / 5.48 / 5.55, 0/5000 on 955-word disjoint NOTES.md snapshot) (issue #4946).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 19-column SWET Order 086 permutation [1, 12, 15, 6, 9, 8, 14, 18, 2, 10, 17, 3, 4, 5, 7, 11, 16, 0, 13]; 19 of 29 cipher words are exact (65.52%, 114/123 scored pairs exact = 92.7%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 19-column SWET Order 086 permutation [1, 12, 15, 6, 9, 8, 14, 18, 2, 10, 17, 3, 4, 5, 7, 11, 16, 0, 13] and the raw 9 <-> 10 swap repair in key.json; 22 of 29 cipher words are exact (75.9%, 118/124 scored pairs exact = 95.2%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +147,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-23",
+      "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (19/29 exact words = 65.5%, 114/123 exact pairs = 92.7%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.33 / 5.99 / 6.16, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (22/29 exact words = 75.9%, 118/124 exact pairs = 95.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 4.89 / 5.48 / 5.55, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -172,19 +179,26 @@
         "role": "prior solution",
         "date": "2026-12-21",
         "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key corrected",
+        "date": "2026-12-29",
+        "source": "issue #4946",
+        "note": "Adjacent-group swap repair in key.json replace_raw_groups (raw 9 <-> 10: 34874 34260 -> 34260 34874; transcription.txt kept verbatim, key.tsv and Order 086 unchanged), restoring indicator 086/248 and updating reading/replay (19/29 -> 22/29) (AI-assisted)."
       }
     ],
     "gaps": [
       {
-        "item": "10 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "item": "7 bracketed word(s) affected by single-digit wireless reception slips in Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 24 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.6552,
+    "fraction_read": 0.7586,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 19-column Order 086: 19 of 29 cipher words exact (65.52%), 10 marked, 0 unread, 0 unmarked (114/123 scored pairs exact = 92.7%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 19-column Order 086 (with raw 9 <-> 10 swap repair in key.json): 22 of 29 cipher words exact (75.9%), 7 marked, 0 unread, 0 unmarked (118/124 scored pairs exact = 95.2%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -202,9 +216,9 @@
         "language": "Russian",
         "state": "read in part",
         "reading_review": {"grade": "B", "by": "PR review of #3153 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Russian on the note to the Netherlands about Jung; small repairs. 19 of 29 words exact, the rest repaired in brackets."},
-        "read_share": 0.655172,
+        "read_share": 0.758621,
         "cipher_words": 29,
-        "holes": 10,
+        "holes": 7,
         "summary": "Moscow-to-Berlin SWET Radiogram Nr 312 of 6 July 1921 (outgoing No. 4058/s) from Deputy Foreign Commissar Maxim Litvinov to Viktor Kopp (CAW-WBH I.301.8.660/2 p. 24): reports sending a formal diplomatic note to the Dutch government warning against extraditing Jung (claimed as a Russian citizen) to Germany, while noting candidly that Soviet Russia holds no Dutch nationals and therefore lacks retaliatory leverage."
       }
     ]

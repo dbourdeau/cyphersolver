@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "target": "methodius1647",
+  "title": "Archpriest Methodius of Kashira, Stikharal colophons and Kokiznik-Soglasnik in Simple Litoreia, 1647 (RSL Fond 299 No. 154)",
+  "documents": [
+    {
+      "id": "colophons_f761v_762r",
+      "read": "read in part",
+      "shelfmark": "Russian State Library (Moscow), Fond 299 (N. S. Tikhonravov Collection), No. 154, ff. 761v-762r",
+      "date": "7155 [1647]",
+      "year": 1647,
+      "country": "Tsardom of Russia (Kashira)",
+      "route": "Archpriest Methodius of Kashira, autograph chant book colophons and key table",
+      "language": "Church Slavonic",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Z. M. Guseinova, 'Tainopisnye zapisi v pevcheskoi rukopisi kashirskogo protopopa Mefodiia (1647 g.)', Vestnik PSTGU, Ser. V, 2017, vol. 26, pp. 96-108 (deciphered the short colophons and table banner on ff. 761v-762r; Fragments 3, 5, 7, 8, 9).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 193,
+        "distinct": 28,
+        "unit": "letters",
+        "measured": true,
+        "file": "cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Color scan (4288x2848 px) of opening 765 (ff. 761v-762r) via lib-fond.ru (https://lib-fond.ru/lib-rgb/299/f-299-154/pages); not committed",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Strict 1:1 ink-only transcription from the native-resolution color scan of ff. 761v-762r. 32 of 36 cipher words (88.9%) replay mechanically without edits; 4 words are preserved verbatim and marked in brackets (1 scribal vowel slip 'резацеи' -> 'меф[о]деи' in C01, 2 words with unenciphered plain-text titlo superscripts 'т, т, г' in C02, and 1 omitted fita in Tab 5 'ащуте' -> 'а[з]буке' in C03). Plain-text numeral '҂з' (7000) in C02 and the key-table alphabet row on f. 762r are noted in NOTES.md."
+      }
+    },
+    {
+      "id": "kokiznik_f766r_771v",
+      "read": "read in part",
+      "shelfmark": "Russian State Library (Moscow), Fond 299 (N. S. Tikhonravov Collection), No. 154, ff. 766r-771v",
+      "date": "7155 [1647]",
+      "year": 1647,
+      "country": "Tsardom of Russia (Kashira)",
+      "route": "Archpriest Methodius of Kashira, 12-page Kokiznik-Soglasnik chant-formula manual (Modes 1-6) and f. 771r right-margin inscription",
+      "language": "Church Slavonic",
+      "pages": 12,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate collection"
+        ],
+        "source": "Elder Bogolep's 1628 plaintext Kokiznik-Soglasnik (RSL Fond 37 No. 93, ff. 645r-652v; cited by Guseinova 2017, p. 103) preserves a parallel non-enciphered version of many of the same pre-Nikonian chant incipits; no earlier transcription or decipherment of Methodius's enciphered ff. 766r-771v was found.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 1278,
+        "distinct": 33,
+        "unit": "letters",
+        "measured": true,
+        "file": "cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Color scans (4288x2848 px) of openings 769-775 (ff. 766r-771v) via lib-fond.ru (https://lib-fond.ru/lib-rgb/299/f-299-154/pages); not committed",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Strict 1:1 ink-only transcription from native-pixel and 2x crops of all 12 pages (80 chant-formula passages K01-K80 across Modes 1-6 plus vertical right-margin inscription M01 on f. 771r; 1,274 decoded cipher letters plus 4 binding-gutter clips '?' on K71, K73, K76, K80). Plain-text red and black popevka headings (including trailing 'єѵпихїо' after K66) and musical neumes sit outside cipher.txt. 188 of 217 words (86.6%) replay mechanically with zero edits; 13 single-word scribal slips, 4 binding-gutter clips, and 12 lexically opaque or garbled words are marked explicitly."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "symbol_kind": "letters",
+    "distinct_symbols": 34,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "partial",
+    "doubled_letters": "written twice",
+    "sibling_key": "none",
+    "summary": "Church Slavonic Simple Litoreia (prostaia litoreia), a reciprocal 10-pair consonant involution (б<->щ, в<->ш, г<->ч, д<->ц, ж<->х, з<->ф with fita ѳ allograph of ф, к<->т, л<->с, м<->р, н<->п) drawn by Methodius himself on f. 762r, leaving all vowels and jers unchanged."
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "human_role": "Andrew Beling directed the early-centuries Slavonic campaign; AI agents retrieved open color scans of RSL Fond 299 No. 154, checked prior scholarship (Guseinova 2017) and the parallel liturgical witness (RSL Fond 37 No. 93), performed a strict 1:1 ink-only transcription of all 14 enciphered pages from native-pixel crops, applied Methodius's f. 762r key table, and checked the key via blind ciphertext-only recovery and 20,000-trial permutation controls.",
+    "tools": [
+      "decode.py",
+      "derive_key.py",
+      "control.py",
+      "docs/_replay.py"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29",
+    "models": [
+      "AI agents"
+    ],
+    "sessions": 1,
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Z. M. Guseinova (Vestnik PSTGU, Ser. V, 2017, vol. 26, pp. 96-108) deciphered the short colophons and litoreia table banner on ff. 761v-762r (Fragments 3, 5, 7, 8, 9), while leaving the 12-page Kokiznik-Soglasnik (ff. 766r-771v, 80 chant incipits and f. 771r margin) untranscribed and unread. No earlier reading of ff. 766r-771v was found.",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "key from archive"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "literature search",
+      "what": "Checked Z. M. Guseinova (Vestnik PSTGU, Ser. V, 2017, vol. 26, pp. 96-108), confirming she deciphered the short colophons on ff. 761v-762r but left the 12-page enciphered Kokiznik-Soglasnik (ff. 766r-771v) untranscribed and unread; no earlier reading of ff. 766r-771v was found.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Downloaded native-resolution 4288x2848 color scans of RSL Fond 299 No. 154 openings 765 (ff. 761v-762r) and 769-775 (ff. 766r-771v), plus the 1628 plaintext parallel witness RSL Fond 37 No. 93 (Elder Bogolep) via lib-fond.ru.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Performed a strict 1:1 ink-only transcription of all 4 colophons/mottos (C01-C04, ff. 761v-762r, 193 cipher letters), all 80 Kokiznik-Soglasnik chant-formula passages (K01-K80, ff. 766r-771v), and the vertical right-margin inscription on f. 771r (M01; 1,274 decoded letters plus 4 binding-gutter clips '?') directly from native-pixel and 2x crops.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "key from source",
+      "what": "Applied Archpriest Methodius's own Simple Litoreia key table drawn in red and black on f. 762r (10-pair consonant involution plus fita allograph ѳ->з, vowels unchanged) via decode.py and docs/_replay.py.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "solver",
+      "what": "Verified with blind ciphertext-only simulated annealing + 2-opt polish (derive_key.py) on K01-K80 + M01 alone using embedded 3-gram counts from an external 141,564-letter Russian/Church Slavonic Wikipedia corpus (zero overlap with RSL F. 299 No. 154 or Guseinova 2017): recovered all 10/10 consonant pairs (650/650 = 100.0% of consonant occurrences) without consulting Methodius's f. 762r key table.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "hill climbing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "what": "Ran standalone control.py (20,000 trials each on K01-K80 + M01, seed=20261229): key -2.9539 nats/char vs random 10-pair consonant involutions median -4.0191 (best -3.3942, z = +7.87, 0/20,000) and random 20-consonant bijections median -4.0141 (best -3.4314, z = +8.23, 0/20,000).",
+      "result": "worked",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "score": -2.9539,
+      "tokens": 1274,
+      "types": 33,
+      "notes": "Two 20,000-trial permutation controls on the 12-page Kokiznik + f. 771r margin (K01-K80, M01) using standalone control.py (embedded 3-gram counts from an external 141,564-letter Russian/Church Slavonic corpus, SHA-256 5df4e58ce162bd3d...): random 10-pair consonant involutions z = +7.87 (0/20,000); random 20-consonant bijections z = +8.23 (0/20,000). Blind ciphertext-only solver (derive_key.py) recovers 10/10 pairs (650/650 = 100.0%) without Methodius's f. 762r key table."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.87,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Strict 1:1 ink-only mechanical replay (cipher.txt with key.tsv via docs/_replay.py, 0 silent, 0 dropped): 220 of 253 total reading words exact (87.0%; 237/253 = 93.7% including 17 marked scribal slips and unenciphered titlo superscripts; 1,353/1,467 = 92.2% of decoded letters exact). Per document: colophons_f761v_762r 32/36 (88.9%); kokiznik_f766r_771v 188/217 (86.6%).",
+    "fraction_read_unit": "words",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Four marked words in colophons_f761v_762r (C01 'меф[о]деи', C02 'пѧ[т]десѧ[т]' and 'пѧто[г]', C03 Tab 5 'а[з]буке')",
+        "blocker": "illegible",
+        "detail": "Physical scribal slips and unenciphered Church Slavonic titlo superscripts ('т, т, г') in the manuscript ink itself, preserved verbatim in cipher.txt and marked in reading.txt."
+      },
+      {
+        "item": "Thirteen marked single-word scribal slips in kokiznik_f766r_771v (K04, K05, K08, K14, K15 x2, K27, K34, K44, K45, K75, K79, M01 'шохие')",
+        "blocker": "illegible",
+        "detail": "Physical scribal errors in Methodius's ink (single-letter substitutions, transposed 'кл' in K15, omitted 'о' in K27, tailless 'ш' in K75, and edge-trimmed 'ш' in M01), preserved verbatim in cipher.txt and marked in brackets in reading.txt."
+      },
+      {
+        "item": "Four binding-gutter-clipped words on f. 771v (K71 'щоу?', K73 'чсущ?', K76 'шоф?' + wrapped 'ц', K80 'нѣлпер?')",
+        "blocker": "illegible",
+        "detail": "Word endings disappear into the tight inner binding fold of f. 771v in the digitized spread; direct inspection of the bound volume in Moscow is required."
+      },
+      {
+        "item": "Twelve lexically opaque or garbled words in kokiznik_f766r_771v (K06, K12 x4, K13 x2, K40, K49, K51, K63, M01 'лнса')",
+        "blocker": "needs-physical-access",
+        "detail": "Individual Cyrillic skoropis letters are legible on the scan, but the mechanical decodes ('невънаноу', 'втокеловъ кчопроца во доую', 'табѧ ... ритае', 'разиошисѧ', 'воухывоноую', 'закноно', 'ликакою', 'спла') are scribal garblings or rare pre-Nikonian khomonia forms requiring specialist comparison against other unphotographed 17th-century Russian kokizniki."
+      }
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied Archpriest Methodius's own Simple Litoreia key table drawn on f. 762r of RSL Fond 299 No. 154, and checked by blind ciphertext-only involution recovery (10/10 pairs exact) on the 12-page Kokiznik and f. 771r margin.",
+    "parts": [
+      {
+        "label": "Kokiznik-Soglasnik and f. 771r margin (ff. 766r-771v, 12 pages, 80 chant incipits + M01; no earlier reading found)",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "Strict 1:1 ink-only transcription from native color scans decoded with Methodius's f. 762r Simple Litoreia table (188/217 words = 86.6% exact mechanically; 201/217 = 92.6% including 13 marked scribal slips; blind solver recovers 10/10 pairs)."
+      },
+      {
+        "label": "Colophons and litoreia motto (ff. 761v-762r; previously deciphered by Guseinova 2017)",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "Checked directly against the native color scan of opening 765 (32/36 words = 88.9% exact mechanically; 36/36 semantically clear including 4 marked scribal slips/plain superscripts); prior decipherment by Z. M. Guseinova (2017, pp. 97-98, 102-103) credited."
+      }
+    ],
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1647",
+        "note": "Archpriest Methodius's Simple Litoreia key table on f. 762r of RSL Fond 299 No. 154"
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-29",
+        "note": "transcribed and deciphered the 12-page Kokiznik-Soglasnik and f. 771r marginal inscription (ff. 766r-771v, 80 chant incipits + M01; no earlier reading found) and checked the ff. 761v-762r colophons (previously deciphered by Guseinova 2017), with AI agents"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "colophons_f761v_762r", "reading_review": {"grade": "A", "by": "PR review of #5228 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the four colophon lines: complete Church Slavonic statements by the scribe. 32 of 36 words strict (88.9%); already read by Guseinova in 2017."},
+        "label": "Colophons and Simple Litoreia motto (ff. 761v-762r, C01-C04; prior reading by Guseinova 2017)",
+        "transcription": "cipher.txt",
+        "decryption": "decrypt.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "state": "read in part",
+        "language": "cu",
+        "cipher_words": 36,
+        "holes": 4,
+        "floor_used": false,
+        "read_share": 0.889,
+        "summary": "Archpriest Methodius of the Church of the Mother of God in Kashira signs his chant book with his own hand in the year 7155 (AD 1647) and frames his Simple Litoreia key table on f. 762r with a motto stating that the alphabet is 'not wise' (simple litoreia) and is taught only to friends (32/36 words exact mechanically; 4 marked scribal slips and plain-text titlo superscripts)."
+      },
+      {
+        "doc": "kokiznik_f766r_771v", "reading_review": {"grade": "B", "by": "PR review of #5228 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read all 81 short entries: known chant openings, most of them clear phrases. 188 of 217 words strict (86.6%); a few entries stay open."},
+        "label": "Kokiznik-Soglasnik chant-formula manual and f. 771r margin (ff. 766r-771v, 12 pages, Modes 1-6, K01-K80 + M01; no earlier reading found)",
+        "transcription": "cipher.txt",
+        "decryption": "decrypt.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "state": "read in part",
+        "language": "cu",
+        "cipher_words": 217,
+        "holes": 29,
+        "floor_used": false,
+        "read_share": 0.866,
+        "summary": "Twelve pages of enciphered Church Slavonic chant-formula incipits (80 passages across Modes 1-6 plus a vertical right-margin inscription on f. 771r) written in pre-Nikonian khomonia beneath musical neumes, quoting Orthodox stichera, hirmoi, and troparia (188/217 words exact mechanically; 13 marked scribal slips, 4 binding-gutter clips, 12 opaque/garbled words)."
+      }
+    ],
+    "notes": "Strict 1:1 ink-only transcription and mechanical Simple Litoreia decipherment of all 14 Simple Litoreia pages in Archpriest Methodius's 1647 chant book (RSL Fond 299 No. 154). Z. M. Guseinova (2017) previously deciphered the short colophons on ff. 761v-762r (32/36 = 88.9% exact mechanically here); no earlier reading was found for the 12-page Kokiznik-Soglasnik and f. 771r margin on ff. 766r-771v (188/217 = 86.6% exact mechanically here). Combined mechanical replay: 220/253 reading words exact (87.0%; 237/253 = 93.7% including 17 marked scribal slips/plain superscripts; 1,353/1,467 = 92.2% of decoded letters exact; 0 silent, 0 dropped). Every remaining gap has a named external blocker (illegible or needs-physical-access). An unrelated 8-character non-litoreia note on f. 761v uses a different unknown script and is excluded from this single-key folder."
+  }
+}

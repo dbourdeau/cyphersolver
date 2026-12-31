@@ -1,0 +1,17 @@
+# Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 1329, f. 19v (Silesia, c. 1430, Latin)
+# Alchemical recipe "Ad album" in reversed vowel-substituted words
+# Source: https://digi.vatlib.it/view/MSS_Pal.lat.1329
+# Space-separated cipher signs for all 9 enciphered words, written left-to-right as they appear on the leaf
+# (each enciphered word is reversed right-to-left before applying key.tsv).
+# Vowel o does not occur in the 9 enciphered words. '?' marks two unclear/garbled left-hand signs in 19v-04b.
+#
+# id	line	context	signs	notes
+19v-01	Title	Ad ...	m q~ b l p^	trailing decorative flourish after p^
+19v-02	L01a	Recipe ...	m q~ c x n f s r p^	small internal gap after x; interpunct dot after p^
+19v-03	L01b	... unam libram	m q~ t p^ m x l b q~ s	small internal gap after t
+19v-04	L02-03	quinque libras ... crudi	s x r f n f q~	line break with hyphen = after s x r
+19v-04b	L04	cum ... transit	? f ? n f q~	right end n f q~ matches ueneris/uenerem; left half shows looped f flanked by two hookless q-like descenders colliding with L3 descenders rather than clean f r f
+19v-05	L05a	j libra / ...	s t l p^ s	sign 2 is t lacking diagonal stroke of x (i), yielding salts for sal[i]s; interpunct dot after final s
+19v-06	L05b-06	... / et sic immerge	x t p^ x n q~ m r p^	line break with hyphen = after q~; followed by virgule / and Tironian et
+19v-07	L07a	& . ... . / et permittas	q= c x n f s r p^	q= carries a horizontal medieval nasal bar abbreviating u[m]
+19v-08	L07b-08	et permittas ... stare	m f r f n f q~	line break with hyphen = after n

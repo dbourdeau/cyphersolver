@@ -1,14 +1,12 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
 S09	83 64 64 67 86	acananaqaf	##########	unread
-S09	83 78 32 63 81 93 90 92 53 83 70 52 41 63 70	acbmbaamaabcblbbapacboaoafambo	##############	unread
-S09	83 78 32 63 81 93 90 92 53 83 70 52 41 63 70	acbmbaamaabcblbbapacboaoafambo	######	unread
-S09	83 78 32 63 81 93 90 92 53 83 70 52 41 63 70	acbmbaamaabcblbbapacboaoafambo	##########	unread
-S09	16 82 80 14 81 83 15 48 59 66 68 51 03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	alabalahaaacakaobdaparanaoaraeanafaoaaaebfaabbblbkaeaqaobk	########################	unread
-S09	16 82 80 14 81 83 15 48 59 66 68 51 03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	alabalahaaacakaobdaparanaoaraeanafaoaaaebfaabbblbkaeaqaobk	####	unread
-S09	16 82 80 14 81 83 15 48 59 66 68 51 03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	alabalahaaacakaobdaparanaoaraeanafaoaaaebfaabbblbkaeaqaobk	####################	unread
-S09	16 82 80 14 81 83 15 48 59 66 68 51 03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	alabalahaaacakaobdaparanaoaraeanafaoaaaebfaabbblbkaeaqaobk	########	unread
-S09	16 82 80 14 81 83 15 48 59 66 68 51 03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	alabalahaaacakaobdaparanaoaraeanafaoaaaebfaabbblbkaeaqaobk	###	unread
+S09	83 78 32 63 81 93 90	acbmbaamaabcbl	##############	unread
+S09	16 82 80	alabal	######	unread
+S09	03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	aoaraeanafaoaaaebfaabbblbkaeaqaobk	####	unread
+S09	03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	aoaraeanafaoaaaebfaabbblbkaeaqaobk	####################	unread
+S09	03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	aoaraeanafaoaaaebfaabbblbkaeaqaobk	########	unread
+S09	03 06 85 64 86 52 81 85 37 81 92 77 76 85 54 65 99	aoaraeanafaoaaaebfaabbblbkaeaqaobk	###	unread
 S12	gap	{gap}	#########	no-value
 S12	52 57 30 85 22 31 55 75 26 91 98 66 97 65 21 55 81 88 70 32 52 61 92 77	aobbbkaeaqararbhbcbabhapbgaoaparaaahbobaaoakbbbl	##########	unread
 S12	52 57 30 85 22 31 55 75 26 91 98 66 97 65 21 55 81 88 70 32 52 61 92 77	aobbbkaeaqararbhbcbabhapbgaoaparaaahbobaaoakbbbl	############	unread

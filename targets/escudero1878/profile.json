@@ -650,6 +650,42 @@
     "image_quality": "good",
     "notes": "Copied once from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11678 pp. 33-34",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11678, PDF pp. 33-34",
+   "date": "1879-01-21",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Tepic -> Mexico City",
+   "places": {
+    "from": "Tepic",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11678 p. 36.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 316,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11678.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=33",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -719,7 +755,22 @@
    "what": "Review: decoded again by script, 327 of 388 cipher words straight from the key; p. 322 compared with the scan, no difference in 172 numbers; compared with 671 key files of the repository, none fits.",
    "result": "worked"
   },
-  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2306 tokens, 72 types, es-modern order 4: reading -2.287 per letter; random keys -7.44 (z 12.5); key annealed onto shuffled ciphertext best -4.282 (mean -4.349, z 38.3); annealer on the real text -2.49. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2306 tokens, 72 types, es-modern order 4: reading -2.287 per letter; random keys -7.44 (z 12.5); key annealed onto shuffled ciphertext best -4.282 (mean -4.349, z 38.3); annealer on the real text -2.49. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram (issue #5408) run through the key by script: 54 of 74 cipher words straight from the key, 20 more from the clear copies, 0 not settled.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "already solved",
@@ -732,12 +783,44 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["contemporary decipherment", "statistical test"],
-  "validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 2306, "types": 72, "tokens_per_type": 32.03, "score": -2.287, "nulls": {"random keys": {"n": 200, "mean": -7.44, "sd": 0.411, "max": -6.454, "z": 12.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.349, "sd": 0.054, "max": -4.282, "z": 38.3, "p": 0.1429}}, "power": -2.49, "verdict": "pass", "notes": "claimed per-occurrence score -2.287; polyphony 0.0; 11 unread tokens left out; annealer on the real text from random keys reached -2.49"},
-  "fraction_read": 0.972,
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-27",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 2306,
+   "types": 72,
+   "tokens_per_type": 32.03,
+   "score": -2.287,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.44,
+     "sd": 0.411,
+     "max": -6.454,
+     "z": 12.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.349,
+     "sd": 0.054,
+     "max": -4.282,
+     "z": 38.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.49,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.287; polyphony 0.0; 11 unread tokens left out; annealer on the real text from random keys reached -2.49"
+  },
+  "fraction_read": 0.976,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 377 of 388 cipher words; 327 straight from the key, 50 with a slip from the clear copies, 11 not settled.",
+  "fraction_read_source": "451 of 462 cipher words: 377 of 388 before, 74 of 74 in the 1 telegram of issue #5408 (54 from the key, 20 more from the clear copies). Before: decode.py --check: 377 of 388 cipher words; 327 straight from the key, 50 with a slip from the clear copies, 11 not settled.",
   "provenance": "contributed",
   "credits": [
    {
@@ -759,6 +842,25 @@
     "role": "key or decipherment used",
     "note": "Clear copies of all eighteen telegrams (exp. 11826).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11826.pdf#page=287"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5408"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5408"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (11678 p. 36)."
    }
   ],
   "gaps": [
@@ -1188,6 +1290,29 @@
      "reader_kind": "model",
      "date": "2026-12-27",
      "note": "Read in Spanish: connected text, clear and cipher together. 33 of 38 cipher words straight from the key, 5 with a slip in the numbers from the clear copy. Not compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11678 pp. 33-34",
+    "label": "21 January 1879, Escudero: the Tenth has no horses",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11678.txt",
+    "decryption": "decryption_11678.txt",
+    "reading": "reading_11678.md",
+    "reading_section": "## 21 January 1879, Escudero: the Tenth has no horses",
+    "translation": "translation_11678.md",
+    "summary": "He asks that the Tenth, which has no horses, be relieved by the Eleventh; attacks on La Labor.",
+    "cipher_words": 74,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "54 of 74 cipher words straight from the key, 20 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5408 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ],

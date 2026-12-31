@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "pallat1329",
+ "title": "Alchemical recipe Ad album in reversed vowel-substituted words, Vatican Library, Pal. lat. 1329, f. 19v",
+ "documents": [
+  {
+   "id": "f19v",
+   "read": "read in part",
+   "shelfmark": "Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 1329, f. 19v",
+   "date": "about 1430 (Silesia)",
+   "year": 1430,
+   "country": "Silesia",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "L. Schuba, Die medizinischen Handschriften der Codices Palatini Latini (1981), pp. 438-444 prints only the 3-word decoded incipit (Ad album. Recipe arsenicum sublimatum); no earlier reading found for the remaining 6 cipher words.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 66,
+    "distinct": 14,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.vatlib.it/view/MSS_Pal.lat.1329",
+    "image_quality": "good",
+    "notes": "9 enciphered words (66 signs: 64 mapped across 13 distinct tokens plus 2 unclear signs '?' in Line 4 19v-04b) transcribed from DigiVatLib scans, checked against a second blind AI pass, and re-copied on Lines 3-6 after review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "transposition"
+  ],
+  "summary": "Each enciphered word is written reversed (right-to-left) with plain consonants unchanged and vowels substituted (p^=a, f=e, x=i, q~=u, and q= with horizontal nasal bar for u[m]; o does not occur).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 13,
+  "diacritics": {
+   "used": true,
+   "note": "Arch ^ over p marks a, curved hook ~ over q marks u/v, horizontal nasal bar = over q marks u[m]."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "L. Schuba, Die medizinischen Handschriften der Codices Palatini Latini in der Vatikanischen Bibliothek (Wiesbaden, 1981), pp. 438-444 prints the 3-word decoded incipit (Ad album, arsenicum sublimatum) without giving the cipher rule or the remaining 6 cipher words.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules. AI agents transcribed the DigiVatLib scan, recovered the reversed-word vowel-substitution rule, checked the transcription with a second blind AI pass, and ran mechanical replay and controls. No person has checked the images or the reading.",
+  "tools": [
+   "targets/pallat1329/decode.py",
+   "targets/pallat1329/control.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Transcribed all 9 enciphered words (66 signs) on Pal. lat. 1329, f. 19v from DigiVatLib scans, checked against a second blind AI pass, and re-copied Lines 3-6 after review (adding the missed 9th cipher word 19v-04b '? f ? n f q~' = '[uenere]' after cum before transit and correcting the clear Latin to 'immergendo in forno fusus' and 'et sic immerge ut prius scriptum est').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Identified right-to-left word reversal combined with four vowel substitutions (p^=a, f=e, x=i, q~=u) and plain consonants across all 9 reagent and metal words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "decode.py --check verifies 6 of 9 cipher words verbatim from key.tsv (66.7%, 3 holes: [uenere], sal[i]s, arsenicu[m], exceeding the <=2-hole short-text floor so state is read in part; 7 of 9 = 77.8% counting the medieval nasal bar q= for -um). docs/_replay.py pallat1329 --check confirms 0 unmarked differences.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Reversed-word four-vowel substitution recovered from the 9 enciphered reagent words and plain Latin recipe text on f. 19v.",
+  "key_file": "key.tsv",
+  "key_evidence": "All four occurring vowel signs (p^, f, x, q~) recur 6 to 9 times across multiple words, matching the three incipit words noted in Schuba 1981 and reading the six unread body words into standard medieval alchemical Latin.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "too short",
+   "notes": "Too short for docs/_validate.py: 66 cipher signs total (47 tokens in the 6 exact straight-read words, below the 80-letter minimum)."
+  },
+  "provenance": "contributed",
+  "fraction_read": 0.667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 6 of 9 cipher words (66.7%) verbatim from the single-letter key (3 holes: [uenere] on L4, sal[i]s on L5, arsenicu[m] on L7 — exceeding the <=2-hole short-text floor, so state is read in part; 7 of 9 = 77.8% counting the medieval nasal bar on q=).",
+  "parts": [
+   {
+    "label": "Incipit (album, arsenicum, sublimatum)",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Decoded incipit printed in Schuba 1981, pp. 438-444; key rule recovered here"
+   },
+   {
+    "label": "Recipe body (ueneris, [uenere], sal[i]s, armuniati, arsenicu[m], uenerem)",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "No earlier reading found; 3 of 6 exact verbatim plus 1 unclear/garbled left half ([uenere] on L4), 1 single-sign slip (sal[i]s), and 1 medieval nasal bar (arsenicu[m])"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: transcription from DigiVatLib scans, recovery of the reversed-word vowel-substitution rule, reading of the 6 unread body words, mechanical replay, and translation."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "[uenere] (19v-04b, ? f ? n f q~ -> uen?e?)",
+    "blocker": "illegible",
+    "detail": "9th cipher word after cum before transit on Line 4; right half n f q~ matches ueneris/uenerem, while left half collides with Line 3 descenders and shows looped f flanked by two hookless q-like descenders rather than clean f r f."
+   },
+   {
+    "item": "sal[i]s (19v-05, s t l p^ s -> salts)",
+    "blocker": "needs-physical-access",
+    "detail": "scribal omission of the diagonal stroke of x (i), or Germanized salts for Latin salis on the only witness."
+   },
+   {
+    "item": "arsenicu[m] (19v-07, q= c x n f s r p^ -> arsenicu)",
+    "blocker": "needs-physical-access",
+    "detail": "standard medieval horizontal nasal bar over q= abbreviating final -m on the only witness."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f19v", "reading_review": {"grade": "B", "by": "PR review of #5225 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Short but connected Latin recipe. 6 of 9 cipher words exact, 3 marked, one of them partly illegible."},
+    "label": "Alchemical recipe Ad album (f. 19v)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.667,
+    "cipher_words": 9,
+    "holes": 3,
+    "floor_used": false,
+    "cipher_markup": "⟦⟧",
+    "summary": "A 15th-century Latin alchemical recipe for whitening copper with sublimated arsenic and sal ammoniac."
+   }
+  ]
+ }
+}

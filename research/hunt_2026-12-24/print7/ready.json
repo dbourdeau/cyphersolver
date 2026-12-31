@@ -1,0 +1,76 @@
+[
+ {
+  "title": "Charles I, letter 'To our trusty and well beloved', Oxford, 26 April 1644: all in cipher, Nicholas's duplicate, no clue found by the editor",
+  "year": 1644,
+  "date": "26 April 1644",
+  "correspondents": "Charles I (duplicate made by Secretary Sir Edward Nicholas to be kept as a copy) → an unnamed recipient ('our trusty and well beloved')",
+  "place": "Oxford",
+  "language": "English",
+  "region": "England",
+  "period": "1611-1650",
+  "shelfmark": "Kew, The National Archives, SP 16/501, no. 96 (State Papers Domestic, Charles I, vol. DI, as cited by the calendar)",
+  "folio_note": "Calendar of State Papers, Domestic Series, Charles I, 1644 (ed. W. D. Hamilton, London 1888), vol. DI no. 96, p. 136 (checked on the page image, archive.org calendarofstatep0000will leaf n191): margin 'April 26. At our Court at Oxford'; entry '96. Letter from the King \"To our trusty and well beloved.\" This is a duplicate of the King's letter made by Sir Edward Nicholas to be kept as a copy.' Editor's note in italics: 'It is all in cipher, and no clue has been found to aid in deciphering it; should one subsequently be met with, the letter will be deciphered and printed at full in the Appendix at the end of the reign.' The cipher is not printed. The Addenda volume 1625-1649 (1897, archive.org cu31924091770341) was searched in its OCR for every cipher passage: it does not print this letter (it deciphers a different letter, Williams to Digby, p. 690, lead 2803).",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "Not printed; the calendar says the whole letter is in cipher and that no clue to it was found; the promised appendix decipherment does not appear in the 1897 Addenda (OCR search). No later decipherment found.",
+  "why": "A whole letter in the King's cipher from the Oxford court in the spring of 1644, kept as Nicholas's file copy; the calendar gives only the superscription 'To our trusty and well beloved', with no name, so the recipient is not known from the print. Royalist ciphers of 1644-46 are well studied (Digby, Culpeper, Rupert), so the key family may be identifiable.",
+  "score_note": "Length not stated ('all in cipher'). Royalist keys of 1644-45 held by the project (targets/rupert1645, targets/rupert key 118 / R8655, targets/sp106r931 and Lasry's SP 106 keys) were not tried (vet-only rule; no ciphertext seen).",
+  "verify": "Order or view SP 16/501/96 at TNA; transcribe the figures; compare with the Charles I / Nicholas / Digby / Rupert keys of 1644 (key 118 / R8655, Add MS 18983, Egerton 2550, Lasry's SP 106 keys) and with the June 1644 King's-household-to-Rupert key described by Macadam and Roy (The Seventeenth Century 36/4, 2021, doi 10.1080/0268117X.2020.1792337, not read) before treating it as unkeyed.",
+  "source": "Calendar of State Papers, Domestic Series, of the reign of Charles I, 1644 (ed. William Douglas Hamilton, London 1888)",
+  "links": [
+   {
+    "label": "CSP Dom. Charles I 1644, p. 136 (archive.org leaf n191)",
+    "href": "https://archive.org/details/calendarofstatep0000will/page/n191/mode/1up"
+   },
+   {
+    "label": "Second scan of the same volume (cu31924091770309)",
+    "href": "https://archive.org/details/cu31924091770309"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-25",
+   "by": "Claude Opus 5.5 swarm, lane print7",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "CSP Dom. Charles I 1644, p. 136, opened as a full page image (leaf n191) by the lane and again by the second reader at 2258x3526 px on 25 Dec 2026; archive.org item public (collection internetarchivebooks, not access-restricted). Same note in the Cornell scan cu31924091770309 (OCR). The TNA original is not online.",
+    "extent": "whole letter in cipher (editor's word); length not given; not printed",
+    "cipher": "Editor's note: 'It is all in cipher, and no clue has been found to aid in deciphering it'"
+   },
+   "prior_art": {
+    "decode": "Local DECODE dumps (research/catalogue_harvest/decode: list.json, views*.jsonl) grepped for 'SP 16': no record; Charles I/Nicholas records there are BL Egerton 2550 (1646-58), other documents.",
+    "tomokiyo": "Not checked directly; one web search returned the Cryptiana post 'Cipher letters to Charles I of England' (2023) as a title only, not opened (host outside this lane).",
+    "lasry": "Lasry's SP 106 1645-46 keys are in targets/sp106r931; not tried on this letter (no ciphertext seen).",
+    "edition": "The calendar prints no decipherment and promises one 'in the Appendix at the end of the reign'; the Addenda March 1625-Jan. 1649 (1897, cu31924091770341) does not carry it: its 1644 section (nos. 174-202) has no April 26 entry, and its preface names only the Williams-Digby letter (p. 690) as a cipher it deciphered (checked by the second reader on the OCR). The 1648-49 volume was not checked.",
+    "literature": "Web searches (lane: Charles I cipher letter 27 [sic] April 1644 Oxford, trusty and well beloved, Nicholas duplicate, SP 16/501; second reader 25 Dec: 'SP 16/501' cipher King Oxford April 1644; Charles I cipher 26 April 1644 Nicholas duplicate deciphered; Tomokiyo Charles I's Cipher 1644) found nothing on this letter. Related only: Macadam and Roy, \"'Wilmot's blots' and Cavalier plots, June 1644\", The Seventeenth Century 36/4 (2021), on two June 1644 cipher letters to Rupert whose key was recently broken (abstract seen, article not read; whether it touches SP 16/501 no. 96 not checked)."
+   },
+   "key_check": "No key held for this letter; royalist keys of 1644-45 exist (key 118 / R8655 in targets/rupert, targets/rupert1645, SP 106, Add MS 18983, Egerton 2550) but no ciphertext was seen to test (vet-only rule).",
+   "duplicates": "known.py 'SP 16/501', 'trusty and well', 'Nicholas to be kept': no hit outside this lane's README (rerun by the second reader). Nearest catalogue entries are Charles I to Ormond in Carte (905, 965, 966), other letters and archives.",
+   "searches": [
+    {
+     "query": "OCR of CSP Dom. Charles I volumes for undeciphered-cipher notes (lane cue pass)",
+     "result": "this note, in both scans of the 1644 volume"
+    },
+    {
+     "query": "OCR of CSP Dom. Addenda 1625-49 for every 'cipher'",
+     "result": "no appendix decipherment of this letter"
+    },
+    {
+     "query": "known.py SP 16/501; Charles I 1644",
+     "result": "no match"
+    },
+    {
+     "query": "Web: Charles I cipher letter 27 April 1644 Oxford trusty and well beloved Nicholas duplicate SP 16/501 undeciphered",
+     "result": "TNA SP 16/501 piece record, Folger and Cryptiana pages on 1645 ciphers; nothing on this letter"
+    }
+   ]
+  }
+ }
+]

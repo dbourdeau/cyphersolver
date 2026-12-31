@@ -49,16 +49,16 @@ Doubtful words: 22 and 43. Unread stretches: 16 and 23. Unknown codes: 6 and 10.
 
 Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera G, Gonzaga, Ercole (cardinale), sfasc. I, cc. 113-120. Each of the seven pieces starts on a fresh recto, in cipher from the first sign. No leaf has a docket, address, signature, date or clear word. cc. 113v-116v, 118v and 119v show only show-through and the library stamp.
 
-**Five of the seven are decoded, not read, and no reading is claimed for them; letter 2 (c. 114r) and letter 5 (cc. 117r-118r) are read in part, each in its own section below.** The counts below are WAINUT's, made before that second transcription. Parts make sense, but almost no sentence is free of holes: **only 1 of 51 sentence blocks has no hole**, the heading of c. 113r ("Copia di auisi della duchessa di Castro al conte di Pitigliano suo fratello di sette di nouembre"). This folder holds the transcriptions and decryptions. The working block-by-block readings behind the counts below are not finished and are not included.
+**Three of the seven are decoded, not read, and no reading is claimed for them; letters 1 and 6 (cc. 113r, 119r; `smadrigalb_c113_c119/`), letter 2 (c. 114r) and letter 5 (cc. 117r-118r) are read in part.** The counts below are WAINUT's, made before that second transcription. Parts make sense, but almost no sentence is free of holes: **only 1 of 51 sentence blocks has no hole**, the heading of c. 113r ("Copia di auisi della duchessa di Castro al conte di Pitigliano suo fratello di sette di nouembre"). This folder holds the transcriptions and decryptions. The working block-by-block readings behind the counts below are not finished and are not included.
 
 | letter | leaf | signs | words (est.) | plain words, ceiling | in runs of 8+ between holes or doubts | holes and codes | status |
 |---|---|---|---|---|---|---|---|
-| 1 | c. 113r | 1,216 | 327 | 220 (67%) | 67 (20%) | 29 | decoded, not read |
+| 1 | c. 113r | 1,216 | 327 | 220 (67%) | 67 (20%) | 29 | read in part (smadrigalb_c113_c119/: 235 of 313 words sure, 75.1%; WAINUT's counts here predate it) |
 | 2 | c. 114r | 422 | 117 | 77 (66%) | 25 (21%) | 15 | read in part (Dudout: 50 of 117 words sure, 42.7%; WAINUT's counts here predate it) |
 | 3 | c. 115r | 753 | 189 | 69 (37%) | 22 (12%) | 17 | decoded, not read |
 | 4 | c. 116r | 601 | 171 | 75 (44%) | 0 | 18 | decoded, not read |
 | 5 | cc. 117r-118r | 2,919 | 787 | 342 (43%) | 115 (15%) | 74 | read in part (opus56_c117/: 470 of 764 word units sure, 61.5%; WAINUT's counts here predate it) |
-| 6 | c. 119r | 648 | 159 | 110 (69%) | 34 (21%) | 18 | decoded, not read |
+| 6 | c. 119r | 648 | 159 | 110 (69%) | 34 (21%) | 18 | read in part (smadrigalb_c113_c119/: 125 of 159 words sure, 78.6%; WAINUT's counts here predate it) |
 | 7 | cc. 120r-v | 1,740 | 474 | 289 (61%) | 92 (19%) | 47 | decoded, not read |
 | all | | 8,299 | 2,224 | 1,182 (53%) | 355 (16%) | 218 | |
 

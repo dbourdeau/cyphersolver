@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "dominguez1915",
+ "title": "Lt. Col. M. E. Domínguez, Veracruz, to Col. Carlos Tejada, 29 March 1915",
+ "documents": [
+  {
+   "id": "XXI.33.3538.1",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo XXI, XXI.33.3538.1",
+   "date": "1915-03-29",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "Veracruz -> Tehuacán",
+   "places": {
+    "from": "Veracruz",
+    "to": "Tehuacán"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/33/3538/1/XXI.33.3538.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. All 48 numbers compared with the public scan in the review by an AI agent: they agree. The last number of the fourth run is read 43; its 4 is drawn open. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers for letters; the last figure is fixed for a letter, the first varies.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. The catalogue lists the telegram as unread; the hunt of 21 December 2026 in this project found it. A short web search only.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied and read the sheet. No person has checked the text.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "language-model scoring"
+   ],
+   "what": "Contributor: a search over Spanish words for the four short runs with one last figure for each letter; the two long runs then read with the values found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: the same search with the numbers shuffled, 20 times: no sentence.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 6 of 7 cipher words straight from the key, 0 more from a clear text of the time, 1 holes.",
+   "result": "worked"
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 48 tokens, 28 types, es-modern order 4: reading -2.047 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "es-modern", "file": "validation.tsv", "tokens": 48, "types": 28, "tokens_per_type": 1.71, "score": -2.047, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.047; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No decipherment on the sheet. The contributor searched Spanish words for the short runs with the rule that all numbers of a letter share their last figure.",
+  "key_file": "key.tsv",
+  "key_evidence": "No number takes two letters. The words of the two long runs reuse the values of the four short ones: Villaseñor the a, e, ñ and o, Rosendo Márquez the r, e, m, a, u and o. By the contributor's report the same search on shuffled numbers, 20 times, gives only word salad.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["historical consistency"],
+  "fraction_read": 0.857,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 6 of 7 cipher words; 6 straight from the key, 0 more from a clear text of the time, 1 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "the key, the copy and the reading. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5472"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5472"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "XXI.33.3538.1",
+    "label": "29 March 1915, Domínguez to Tejada: General Villaseñor, at Rosendo Márquez, for reinforcement",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 29 March 1915, Domínguez to Tejada: General Villaseñor, at Rosendo Márquez, for reinforcement",
+    "translation": "translation.md",
+    "summary": "Telegrams will be given out tomorrow; he waits for their share and for funds; Tejada should ask General Villaseñor, at Rosendo Márquez, for reinforcement.",
+    "cipher_words": 7,
+    "holes": 1,
+    "read_share": 0.857,
+    "floor_used": true,
+    "note": "6 of 7 cipher words straight from the key, 0 more from a clear text of the time, 1 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5472 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. One letter of a name supplied."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "Márque[z]: the last number is 64 (a) where z is 34",
+    "blocker": "no-key-material",
+    "detail": "A slip of the sender or the clerk; no clear copy is known."
+   }
+  ]
+ }
+}

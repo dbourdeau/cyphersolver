@@ -129,6 +129,15 @@
    "kind": "literature search",
    "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "George Lasry's reading listed for this target (ww1ciphers m/9352, NARA M316-041-0875, no. 242 of 16 April 1921) checked: it is a different message from no. 555 (CAW 660/2 pp. 94-95, 22 June 1921). Our repository holds only its first and last five groups, which match his. His full group list, decrypted here with order 021 (order_021.txt) and the Latin table (targets/swet1921_latin/key.tsv), gives his letters (99.1% character agreement). Nothing counted in this target; fraction_read unchanged.",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -194,7 +203,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/9352",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): NARA, RG 59, M316, roll 41, frame 0875, April 16, 1921 (https://www.ww1ciphers.com/m/9352). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): NARA, RG 59, M316, roll 41, frame 0875, April 16, 1921 (https://www.ww1ciphers.com/m/9352). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verification of 30 Dec 2026 (lasry_verification.md): the message on his list (NARA M316 roll 41 frame 0875, no. 242 of 16 April 1921, German, Latin table) is not no. 555 and not in this target; this repository has only its first and last five groups (research/hunt_2026-12-22/nara_other/messages.json). 0 units counted here. His groups decode to his letters with order 021 and the Latin table (99% agreement)."
    }
   ],
   "texts": [

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "DLI.34.6727.1",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.34.6727.1",
       "date": "28 Jan 1902",
       "year": 1902,
@@ -99,7 +99,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-21",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-30"
   },
   "solution": [
     {
@@ -137,10 +137,16 @@
       "kind": "verification",
       "what": "Review round 21 (PR #3012, AI agent review): both scans opened and all 174 groups compared with the form: no difference except the doubtful L15 group 2 (57 or 51), which stays unsettled; replay (24 of 27 words) and control (z = 5.68) reproduce. Status line added to NOTES.md; reading review grade B.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Recount under issue #4889. The three open words were listed and hashed, then the typed clear copy DLI.34.6728.1 was opened again: it is the same telegram and has mostrarle, Distrito and dispuesto between the same neighbours. 24 of 27 words from the key alone, 27 of 27 with the clear copy.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read from existing decipherment",
     "first_break": false,
@@ -152,8 +158,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "replay.json: word-exact mechanical share on frozen blind transcription (24/27 = 0.889; 172/174 = 98.9% unit-exact; 0 open codes)",
-    "fraction_read": 0.889,
+    "fraction_read_source": "27 of 27 cipher words: 24 from the key alone (replay.json, 24/27 = 0.889; 172/174 = 98.9% unit-exact; 0 open codes), 3 with a slip or a doubtful group given by the typed clear copy of the same telegram, DLI.34.6728.1 (issue #4889; clear_words_2026-12-30.tsv)",
+    "fraction_read": 1.0,
     "codes_open": {
       "open": 0,
       "total": 44,
@@ -188,12 +194,12 @@
       {
         "item": "[d]ispuesto (L15, group 2: 57 or 51)",
         "blocker": "illegible",
-        "detail": "the last digit cannot be told on the image"
+        "detail": "the last digit cannot be told on the image; the word is in the clear copy"
       },
       {
         "item": "mos[t]rarle (L02) and Distr[i]to (L03-L04)",
         "blocker": "needs-physical-access",
-        "detail": "slips on the received form; the sender's draft is not known"
+        "detail": "slips on the received form; the sender's draft is not known; the words are in the clear copy"
       }
     ],
     "texts": [
@@ -206,11 +212,12 @@
         "reading": "reading.md",
         "reading_section": "Text",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
         "language": "Spanish",
         "cipher_words": 27,
-        "holes": 3,
-        "read_share": 0.889,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "24 of 27 cipher words from the key alone; 3 with a slip or a doubtful group given by the typed clear copy of the same telegram, DLI.34.6728.1.",
         "summary": "Governor Blas Escontría reports to Minister of War Bernardo Reyes that he replied to President Díaz after showing the District Judge Reyes's telegram about a printing press; the Judge knew of no press or newspaper, while the public prosecutor offered to aid the investigation."
       }
     ],

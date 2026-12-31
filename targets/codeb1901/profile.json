@@ -583,6 +583,15 @@
    "kind": "literature search",
    "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Checked George Lasry's reading of image 66 (ww1ciphers.com/m/11002, list of 30 Dec 2026) against our transcription and key.tsv: the 17 groups agree; his 18th group 06[?]5 = 共 is only in his transcription, one figure unread, and is not counted. lasry_verification.tsv.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -602,7 +611,7 @@
   "fraction_read": 0.9684,
   "fraction_read_unit": "tokens",
   "fraction_read_method": "measured",
-  "fraction_read_source": "classes.txt: 2,237 of 2,310 groups; 2,099 without a printed text and 138 only with one.",
+  "fraction_read_source": "classes.txt: 2,237 of 2,310 groups; 2,099 without a printed text and 138 only with one. George Lasry's reading of image 66 (list of 30 Dec 2026) was checked (lasry_verification.tsv): nothing to add.",
   "verification": [
    "independent clear copy",
    "matched control",
@@ -655,7 +664,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/11002",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): PAAA RZ 201/18444, image 66, May 29, 1901 (received in Berlin) — paaa-rz201-18444-img066 (https://www.ww1ciphers.com/m/11002). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): PAAA RZ 201/18444, image 66, May 29, 1901 (received in Berlin) — paaa-rz201-18444-img066 (https://www.ww1ciphers.com/m/11002). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings were not changed by them before the verification of 30 Dec 2026. Verification of 30 Dec 2026: his reading of image 66 agrees with ours on all 17 groups of our transcription; his 18th group (06[?]5 = 共) is only in his transcription and is not counted (lasry_verification.tsv); 0 units added."
    }
   ],
   "provenance": "contributed",

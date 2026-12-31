@@ -1,6 +1,6 @@
 # gradi1461: letters of Blasio de Gradi, the Duke of Milan's agent in Genoa (DECODE R5391, R5568 first slip, R5574, and the unsigned slips R5459, R5460), read with the key "Cum nobili Blasio de Gradi" in Cremona, ms. Albertoni 97 (catalogue 2641 in part, 2408 in part, 2404)
 
-Status: read (written up 17 Dec 2026, docs/gradi1461.html). Method: key recovered based on adjacent plaintext, for the three signed letters; read after matching with key from external sources, for R5459 and R5460. 604 cipher words, 1 hole (99.8%). Contributed: the sign lists, key tables, readings and translations are by Jakub Frąckiewicz (issues #2572, #2573 and #2580, 17 Dec 2026), made with one AI-assisted reader (Claude); there is no blind second transcription of any letter. Folded in here on 17 Dec 2026 by an intake agent for the maintainers. The year in the folder name is inferred: the key is of 22 Nov 1458; R5574 fits March 1461 to January 1463, R5459 and R5460 1459 or 1460.
+Status: read (written up 17 Dec 2026, docs/gradi1461.html). Method: key recovered based on adjacent plaintext, for the three signed letters; read after matching with key from external sources, for R5459 and R5460. Six letters, 744 cipher words, 4 holes (99.5%). R5414 (image 2) was added on 30 Dec 2026 by Mikael Hammarlind (issue #5411), who recovered the key again from its ciphertext. Contributed: for the first five letters the sign lists, key tables, readings and translations are by Jakub Frąckiewicz (issues #2572, #2573 and #2580, 17 Dec 2026), made with one AI-assisted reader (Claude); there is no blind second transcription of any letter. Folded in here on 17 Dec 2026 by an intake agent for the maintainers. The year in the folder name is inferred: the key is of 22 Nov 1458; R5574 fits March 1461 to January 1463, R5459 and R5460 1459 or 1460.
 
 **Result first.**
 - **Reading.** Five texts in connected, Genoese-coloured Italian with English. Measured on our reading files (`reading_r*.md`, clear words left out): R5391 85 cipher words, 0 holes; R5568 first slip 166, 0; R5574 224, 1; R5459 47, 0; R5460 82, 0. Together 604 words, 1 hole.
@@ -16,6 +16,16 @@ Status: read (written up 17 Dec 2026, docs/gradi1461.html). Method: key recovere
 - **R5459** (cart. 1597 no. 159): Genoa, 21 December: the galleys left on the 10th; Scarinchio and "the Florentine" have gone raiding with those of Provence; 6 rows; unsigned.
 - **R5460** (cart. 1597 no. 160; the leaf is marked 153): Genoa, 20 December: the galleys of Genoa and Provence back from the Kingdom, six parted by a storm; the King of Sicily at Capua; a clear postscript "soto p(ro)misione de la fede che retornera de qui a uno meise" on the son of lord Tiberto; 11 rows. Address leaf of both slips: the Duke *in manibus magnifici domini Cicchi* (Cicco Simonetta), as he reads it. The slips also use the sheet's nulls and its word signs *Galee*, *Zenoa*, *Re de Sicilia*.
 - **Correction to our own earlier notes** (`targets/sforza1597/NOTES.md`, 6 Nov 2026, and catalogue 2404): the R5460 postscript reads *promisione de la fede ... meise*, not *pretensione de la fera ... mese* (the issue review checked it on the full-resolution image), and R5460 is cart. 1597 no. 160 (leaf marked 153), not "cart. 153".
+
+## R5414, image 2: a sixth letter (30 December 2026, issue #5411)
+Mikael Hammarlind, with Claude, sent the sign list, key, reading and translation of the cipher letter on image 2 of DECODE R5414 (cart. 1597 no. 114, pencil 117), signed *Blasius*, no place or date. DECODE has the record as a key; this image is a letter.
+- **What it says.** The doge wants money and secretly bargains to give the castle to the artisans. The archbishop heard of it and wants to threaten the go-between; Blasio talked him out of it. Ibietto and the other Fregosi are against the bargain.
+- **Count.** 137 of 140 cipher words (97.9%); 581 signs, 33 signs with a value and one null. `decryption_r5414.txt` is the unedited output. Holes: *duce*, twice (its *c* is a sign that is not in our copy of the register sheet, and it stands only in this word), and the signature, which the signs give as *bladius*. An *a* is written twice.
+- **How the key was found.** He says that his solver found it from the ciphertext alone, that he corrected the rest from the sense, and only then compared it with `key_albertoni97_gradi.tsv`. We did not run his solver. The table was on this site before (17 December 2026).
+- **Check.** Our script applied his key to his signs: the result is his printed decryption, row by row. His 32 signs that can be compared with the table all have its value (`key_labels_r5414.tsv`; the null h too). The signs were paired by their descriptions, not on an image.
+- **Not checked.** The DECODE image, which needs a login. His SHA-256 of the transcription agrees after his own correction in the thread.
+- **Doubts.** *di che* could be divided in another way (*di qui*, *dice che*); *vedata* is taken as *vietata*, prevented; *perstat* and *se soprastato* stand as written.
+- **Date.** The doge, an archbishop who is not doge, and Fregosi against the bargain fit the time of R5574 (March 1461 to January 1463). This is an inference.
 
 ## How it was done (outside, then checked here)
 1. Nov 2026: this project's sign reader and a CTTS run on R5460 gave a weak signal, no reading (`targets/sforza1597`). prabal-rje recovered a ciphertext-only key for R5574 and published fragmentary rows (PR 825; `targets/sforza1598/outside_prabal-rje_2026-11-19/key/R5574_p1_decode.txt`), which already show the archbishop, Savona and the French.
@@ -42,6 +52,7 @@ The signs the contributor marked doubtful (`?` in his sign lists), with the valu
 - `b+` (R5574 row 15) - read: f; checked: image, decode; the sign stands at the edge of the hole in the leaf, its upper part lost; f gives the word; mark kept
 
 ## Remaining gaps
+- R5414: *duce* (twice) needs a sign that is not in our copy of the sheet; the signature reads *bladius* - blocker: too-short; the sign has only these two examples, and the letter is complete
 - R5574 rows 16-17: one word lost in the hole of the leaf, supplied as *[et]* from the sense (*de ordine [et] consentimento*) and counted as the one hole - blocker: illegible; the paper is gone, no image can restore it
 
 ## Open checks (not unread pieces)

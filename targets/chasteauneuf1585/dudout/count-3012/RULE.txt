@@ -1,0 +1,23 @@
+RULE, chasteauneuf1585, six-line block (view 41), written 30 December 2026.
+Honest limit: written AFTER reading the folder's NOTES.md, profile.json, compare_block.py and slip_fr.txt
+(so the words and holes were known), but BEFORE opening the images f40/f41 and before any decision or count in words.
+
+1. WORDS. One word = one item between spaces in slip_fr.txt from "Chose" to "du Roy." An elided word stays with its
+   host (n'estre, n'y, qu'il, d'Angleterre, l'on, qu'ilz = one word each). "&" is a word. Second figure: elided
+   words split at the apostrophe. A sign standing for several words counts for each of them.
+2. SIGNS WITH NOTHING ON THE SLIP (6.28-30): each sign counts as one hole (main figure). Second figure: the run as
+   one hole. Third: left out as pen marks, given only as a remark.
+3. KEY ALONE. A word is read when every one of its signs is "count" in compare_block.py, unchanged.
+4. KEY OR SLIP. A hole is filled only if all hold:
+   a. the word stands on the slip (same message), confirmed on the image f40;
+   b. it falls at the place of the hole: the word before and the word after are read by the key, or the gap between
+      two such words holds exactly one sign per missing word (or one sign for one phrase);
+      at the end of the slip the next anchor may be a sign with a second matching use in the dispatch;
+   c. no sign of the word carries an established value that contradicts the slip word (a sign whose form is the one
+      read elsewhere with another value contradicts it, unless the folder has already shown the form is different);
+   d. in doubt the hole stays. A word spoilt by its neighbour (division of signs not settled) stays a hole.
+5. HOLES (key alone): je 1.7; bien 1.14; poinct, et 1.27-28; jamais (1.32); n'y (2.7); fort (2.32); Royne,
+   d'Angleterre 3.13; l'on, dict (4.29); qu'ilz (4.31); pour 5.29; maintenir (6.3); du, Roy 6.26-27; 6.28-30.
+6. CONTROL. 20 words drawn from those read by the key, python random.Random(15851016).sample, in reading order;
+   the slip word is read on f40 and compared with the letters given by the signs. Spelling variants are named.
+7. BAR: 95 percent. The slip was used to build the key and the alignment; this is always stated beside the count.

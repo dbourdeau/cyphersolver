@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "f178",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF, MS Français 3983, no. 86, f. 178r (Gallica btv1b9059406b f310, address f311)",
    "date": "24 March 1593",
    "year": 1593,
@@ -63,7 +63,7 @@
   },
   {
    "id": "f79",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BnF, MS Français 3988, f. 79r (Gallica btv1b9060634t f169)",
    "date": "19 December 1593",
    "year": 1593,
@@ -215,10 +215,10 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.852,
+  "fraction_read": 0.933,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Cipher words given whole by the key sheet: 127 of 149 (f178 99 of 109, f189 8 of 16, f79 20 of 24). Not counted: words with a doubtful sign or a sign not on the sheet, 'dd', 'dmnde e ples' in f189, and nine words where the writer left out a letter and the reading supplies it (pusse, fass, resol, l; negtiation, d, lmbassade, draiz; dcy). The gloss of the time supports most of the 22.",
+  "fraction_read_source": "Recount of 30 Dec 2026 with the gloss between the lines: 139 of 149 (f178 108 of 109, f189 8 of 16, f79 23 of 24). By the key sheet alone 127 of 149 (0.852). Cipher words given whole by the key sheet: 127 of 149 (f178 99 of 109, f189 8 of 16, f79 20 of 24). Not counted: words with a doubtful sign or a sign not on the sheet, 'dd', 'dmnde e ples' in f189, and nine words where the writer left out a letter and the reading supplies it (pusse, fass, resol, l; negtiation, d, lmbassade, draiz; dcy). The gloss of the time supports most of the 22.",
   "verification": [
    "key confirms",
    "matched control"
@@ -272,10 +272,11 @@
     "decryption": "decryption_f178.txt",
     "reading": "reading_f178.md",
     "translation": "translation_f178.md",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 109,
-    "holes": 10,
-    "read_share": 0.908,
+    "holes": 1,
+    "note": "Recount of 30 Dec 2026, with the words of the gloss between the lines (the maintainers' answer in #4889): 108 of 109, 1 hole (the lone l before Legat, where the gloss has only legat). By the key sheet alone: 99 of 109.",
+    "read_share": 0.991,
     "reading_review": {"grade": "A", "by": "PR review of #3985 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full as French against the English: connected and clear. 99 of 109 cipher words come whole from the key sheet; the gloss of the time agrees. Decode and gloss read in the files, not on the image."},
     "summary": "Retz warns that the Pope is persuaded the King will never be a Catholic and that peace will not come from Rome."
    },
@@ -302,10 +303,11 @@
     "decryption": "decryption_f79.txt",
     "reading": "reading_f79.md",
     "translation": "translation_f79.md",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 24,
-    "holes": 4,
-    "read_share": 0.833,
+    "holes": 1,
+    "note": "Recount of 30 Dec 2026, with the words of the gloss between the lines (the maintainers' answer in #4889): 23 of 24, 1 hole (12:?, probably nous, which has no gloss). By the key sheet alone: 20 of 24.",
+    "read_share": 0.958,
     "reading_review": {"grade": "B", "by": "PR review of #3985 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read in full as French against the English: connected; some words at the edge and in the postscript are not read. 20 of 24 cipher words come whole from the key sheet. Not compared with the image."},
     "summary": "The King will be in Champagne and has ordered Retz to bring him all he expects from Switzerland; news of Lyon, Mayenne and Nemours."
    }

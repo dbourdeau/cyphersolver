@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "egloff1519",
+ "title": "Jacob Egloff's calligraphic cipher alphabet and motto in München, BSB, Cgm 4200, f. 23r (c. 1519)",
+ "documents": [
+  {
+   "id": "f23r",
+   "read": "read",
+   "shelfmark": "München, Bayerische Staatsbibliothek, Cgm 4200, f. 23r",
+   "year": 1519,
+   "date": "c. 1519 (1st quarter 16th century; Vienna watermark 1519)",
+   "country": "Germany",
+   "route": "Bavaria-Austria (chancery writing manual)",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "23-glyph cipher alphabet with Latin key letters directly above the 6-word cipher motto on f. 23r, plus a faint later pencil transcription in the right margin and printed reading in Karin Schneider's BSB catalogue."
+   },
+   "length": {
+    "tokens": 30,
+    "distinct": 16,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Bayerische Staatsbibliothek München open IIIF (urn:nbn:de:bvb:12-bsb00130106-1, image bsb00130106_00051, 1400 x 1890 px).",
+    "image_quality": "good",
+    "notes": "Zoomed grayscale crop of the 23-glyph calligraphic key chart and the 6-word, 30-sign German motto and signature directly below it on f. 23r."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Custom 23-glyph invented calligraphic monoalphabetic substitution alphabet (a-z excluding j, x, y) drawn by chancery writing master Jacob Egloff directly above a 6-word, 30-sign German motto and signature.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "All 23 key glyphs are attested in the two-row chart on f. 23r; 16 distinct glyphs appear across the 30 signs of the motto and signature with zero contradictions."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Key chart written directly above the ciphertext on München, BSB, Cgm 4200, f. 23r (with faint later pencil gloss in the right margin), and printed in Karin Schneider's BSB Munich catalogue ('Rechte treu ist selzam. Jacob Egloff.').",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "published reading"
+  ],
+  "attack": "key from archive",
+  "human_role": "No person has compared this reading against the images. Andrew Beling directed the work; AI agents inspected the BSB Munich facsimile of f. 23r, transcribed the full 23-glyph key chart and all 30 cipher signs of the motto and signature, built the decoder, replay adapter, and statistical control, and prepared the package.",
+  "tools": [
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "replay.py (this folder)"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed the full 23-glyph calligraphic key alphabet and all 30 cipher signs across 6 space-delimited German words on München, BSB, Cgm 4200, f. 23r from enlarged grayscale crops.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Extracted all 23 symbol-to-letter mappings directly from Jacob Egloff's labelled two-row key table above the motto on f. 23r.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Tested the 16 attested motto/signature glyphs (30 signs) against 2,000 random 16-letter bijections in control.py: repo lang/lm (de-1500s) spaced score -2.6623 vs random mean -7.0762, sd 0.7399 (z = +5.97, p = 0.0005, 0/2,000 beat it; continuous z = +4.53, p = 0.0005, 0/2,000); standalone disjoint German bigram fallback spaced z = +2.42, p = 0.0030.",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Verified exact mechanical replay across all 6 words (30/30 signs = 100.0%, 0 unmarked differences) with decode.py --check and docs/_replay.py --check.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Key chart written directly above the 6-word motto on f. 23r and reading printed in Karin Schneider's BSB Munich catalogue ('Rechte treu ist selzam. Jacob Egloff.'); here re-transcribed glyph by glyph from the image (all 23 chart glyphs and 30 motto signs) and verified mechanically and statistically (z = +5.97, p = 0.0005).",
+  "key_evidence": "All 30 signs reproduce the Early New High German proverb and scribe's signature directly from the adjacent 23-glyph key chart on f. 23r with 0 contradictions, beating all 2,000 random 16-letter bijections on both spaced (z = +5.97) and continuous (z = +4.53) 16th-century German 4-grams in control.py.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "All 6 words (30 of 30 cipher signs = 100.0%) reproduce mechanically as 'Rechte treu ist selzam / Iacob Egloff'.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Key chart present directly on f. 23r above the 6-word, 30-sign German motto and signature (16 distinct classes in text). In control.py against 2,000 random 16-letter bijections: repo lang/lm (de-1500s) spaced score -2.6623 vs random mean -7.0762, sd 0.7399 (z = +5.97, p = 0.0005, 0/2,000 beat it; continuous z = +4.53, p = 0.0005, 0/2,000); standalone disjoint German bigram fallback spaced z = +2.42, p = 0.0030 (5/2,000)."
+  },
+  "provenance": "contributed",
+  "first_break": false,
+  "credits": [
+   {
+    "who": "bsb-catalogue",
+    "role": "prior solution",
+    "covers": "f. 23r motto and signature",
+    "note": "Key alphabet written directly on f. 23r by Jacob Egloff (c. 1519) with a later marginal pencil gloss, and reading printed in Karin Schneider's BSB Munich catalogue (Cgm 4200)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: brought München, BSB, Cgm 4200 f. 23r into the ledger with full 23-glyph key table, sign-level transcription, deterministic decoder, replay adapter, and statistical control (z = +5.97, p = 0.0005)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling with AI agents: image-verified transcription of all 23 calligraphic key glyphs and 30 ciphertext signs."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "f23r", "reading_review": {"grade": "A", "by": "PR review of #5308 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the motto and the name Jacob Egloff. 6 of 6 words, as in the printed catalogue."},
+    "label": "München, BSB, Cgm 4200, f. 23r (c. 1519)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 6,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Early 16th-century chancery writing master Jacob Egloff's 23-glyph calligraphic cipher alphabet followed by his 6-word enciphered German motto and signature ('Rechte treu ist selzam. Iacob Egloff.')."
+   }
+  ]
+ }
+}

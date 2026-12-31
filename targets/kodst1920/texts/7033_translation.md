@@ -4,4 +4,4 @@ Translation of 7033_reading.md (catalogue 7033, disp. 27336, 1 Jul 1920). Square
 
 ## Translation
 
-Reminder of the order [to send] information on the internal situation in [Soviet] Russia
+Reminder of the order […]łania of information on the [internal] situation in [Soviet] [Russia].

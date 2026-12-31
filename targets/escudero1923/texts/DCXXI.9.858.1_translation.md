@@ -1,6 +1,6 @@
 # DCXXI.9.858.1, Escudero -> "Señor P. H. Suarez" (Félix Díaz), 22 May [1923]: English of the cipher words
 
-[ ] marks a word not sure.
+[ ] marks a word not sure. Eight words rest on the period slips, not on the key alone: cut off, his, representatives, companies (p1.20), Villarreal, arms, from (p3.07), and "set on it" (empeño).
 
 | run | English |
 |---|---|

@@ -33,3 +33,9 @@ Yesterday I sent a detachment to Presas, and the service of this town is left ve
 ## 29 July 1879, Flores: the rising at Presas put down
 
 Movement at Presas in favour of Negrete put down; the leaders dead. Nothing else to report. J. A. Flores
+
+## 10 November 1884, Gómez: a rising at China and Sabinas
+
+By Tarruck Wheeler (issue #5526), with small changes in the review.
+
+The acting Governor of Tamaulipas reports that the Governor of Nuevo León tells him that a large band of bandits entered China on the 5th, gathered the townspeople and had a proclamation and a plan of insurrection against the General Government read out. It demanded supplies and left on the sixth, increased by 10 more, towards the river of Conchas. The telegraphist at Villaldama has just reported that the insurrection goes on at Sabinas, and that the mutineers defeated forces of the State under Colonel Rangel, who is wounded and a prisoner; Lic. José Ma. Garza [Dávila] and others are dead. I have the honour to report this to you for your superior knowledge, and I inform you that the forces of this zone have not received one cent this month, nor is there any to be had for the food of the troops. E. G. A. Gómez

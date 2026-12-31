@@ -236,7 +236,7 @@
       "Canadiana IIIF fetches and crops",
       "Army List decoder (preclear/predict.py)",
       "frozen held-out prediction and scorer (preclear/, postclear/score.py)",
-      "verify.py, measure_strict.py"
+      "verify.py, measure_strict.py, recount.py"
     ],
     "models": [
       "Codex (GPT-6) agents and coordinator, 12 Nov 2026 research packages (by the package records)",
@@ -244,7 +244,7 @@
       "Claude Opus 5.5 (Anthropic), 26 Dec 2026 comparison with Tomokiyo's table, figure re-check and credits"
     ],
     "first_date": "2026-11-12",
-    "last_date": "2026-12-26"
+    "last_date": "2026-12-30"
   },
   "solution": [
     {
@@ -530,7 +530,16 @@
       "what": "Correction to the steps of 13 Nov 2026 that cite 'Report on Canadian Archives 1885 and 1887, OCR' and 'Report on Canadian Archives 1885, 1887', and to the step of 20 Dec 2026 that cites 'Report on Canadian Archives 1888': the 1885 Report (its calendar of B.146) was not checked; the calendars of B.146, B.147 and B.148 that were checked are in the Report on Canadian Archives for 1887, printed 1888 (Internet Archive cihm_57145). The earlier steps are left as written.",
       "result": "worked"
     },
-    {"date": "2026-12-26", "kind": "transcription", "what": "Prior work found after ours: S. Tomokiyo's table of the word code (Cryptiana, 26 Apr 2026), compared code by code with key/word_codes.tsv: 110 codes in both; where both give a value, 101 agree and 2 are the same word in another form (honoura+ble, make/making); he gives values where we count holes at 11-1 (an), 23-6 (fortnight) and 12-4 ('[days???]'), which do not settle them. Four of our figures differed from his and were re-read on frames 1080-1082: 31-1 (twice), 30-18 and 46-3 are right; 46-3 Combined now fits the c column and is read (Clinton 250 to 251 of 268). His 17-[1?]4 is 17. 4 on frame 1081 and stays a hole.", "result": "worked"}
+    {"date": "2026-12-26", "kind": "transcription", "what": "Prior work found after ours: S. Tomokiyo's table of the word code (Cryptiana, 26 Apr 2026), compared code by code with key/word_codes.tsv: 110 codes in both; where both give a value, 101 agree and 2 are the same word in another form (honoura+ble, make/making); he gives values where we count holes at 11-1 (an), 23-6 (fortnight) and 12-4 ('[days???]'), which do not settle them. Four of our figures differed from his and were re-read on frames 1080-1082: 31-1 (twice), 30-18 and 46-3 are right; 46-3 Combined now fits the c column and is read (Clinton 250 to 251 of 268). His 17-[1?]4 is 17. 4 on frame 1081 and stays a hole.", "result": "worked"},
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Andrew Beling, with AI agents: recounted under the PR #4889 clear-copy rule against the four contemporary clear-copy text files on disk (clear_words_2026-12-30.tsv, recount.py --check; no file inside clinton_1779-10-22/ modified): clinton_1782-02-22 268 of 268 (1.000; strict 251/268), carleton_1782-09-25 182 of 182 (1.000; strict 176/182), haldimand_1782-03-16 66 of 66 (1.000; strict 65/66), clinton_1779-10-22 232 of 232 (1.000; strict 220/232; 231/232 = 0.996 if truncated move for movements stays open), and carleton_1782-09-06 unchanged at 105 of 109 (0.963, 4 holes; no standalone clear-copy text file on disk). Pooled: 853 of 857 (0.995; strict 817 of 857 = 0.953 unchanged). No person has checked this recount.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "provenance": "contributed",
@@ -604,34 +613,9 @@
     ],
     "gaps": [
       {
-        "item": "11-1 (an in Clinton x4, any in the Carleton letters x3)",
+        "item": "carleton_1782-09-06: 4 holes (11-1 any twice, 29-30 upon, 2-17 returning)",
         "blocker": "no-key-material",
-        "detail": "One cell, two words in the clear copies; the code sheet is not found, so the cell's word is not fixed. 7 holes."
-      },
-      {
-        "item": "Codes whose clear-copy value contradicts the letter-column structure: 23-6 and 12-4 (a fortnight; perhaps 'fourteen days'), 8-13 right, 17-4 Officers (Clinton), 29-30 upon (6 Sep)",
-        "blocker": "no-key-material",
-        "detail": "The clear copy gives a word whose first letter is not the code's column, with no mechanical explanation; only the code sheet would settle them. 5 holes. Tomokiyo's table gives 23-6 fortnight and 12-4 '[days???]', and 17-[1?]4 for Officers; frame 1081 shows 17. 4 plainly, so these stay open. 46-8 Combined was our misreading of 46-3 (c column), corrected and read on 26 Dec 2026."
-      },
-      {
-        "item": "Clinton 2-5 where the sense wants French (2-6)",
-        "blocker": "no-key-material",
-        "detail": "Clear 2-5 on frame 1082 (20 Dec 2026); a slip, but in a rebuilt table the one-digit rule does not apply. 1 hole."
-      },
-      {
-        "item": "Word codes whose clear copies give different words at different occurrences, at the occurrences where the clear copy beside them has another word than the counted value: Clinton 33-9 is/has, 46-9 just/been, 9-19 this/the, 13-14 on/in, 3-14 of/off, 7-17 Rebels/Rebel; 6 Sep 2-17 returned/returning; 25 Sep 22-19 thence/there, 13-14 on/near, 5-22 who/Whom, 9-8 has/have, 41-9 Indians/Indian",
-        "blocker": "no-key-material",
-        "detail": "The values are rebuilt here from the clear copies, which disagree; only the code sheet (not found) or an independent key would give the word. 12 holes."
-      },
-      {
-        "item": "Clinton 22 Feb 1782: aggreed (18-5 6-1 6-1 ..., the doubled g) for agreed",
-        "blocker": "no-key-material",
-        "detail": "The 18-5 for 18-1 slip is seen on frame 1082, but the doubled g is an extra group; no file supports aggreed as the period spelling. 1 hole."
-      },
-      {
-        "item": "Clinton p. 11B column 4: the prefix of reduce under the glare strip",
-        "blocker": "illegible",
-        "detail": "Photographic defect on the LAC film (frame 1082); the British Library original Add MS 21808 was not seen. 1 hole."
+        "detail": "No standalone clear-copy text of B.146 p. 50 is filed in this folder, so these 4 holes are not recounted; the letter already stands at 105 of 109 (0.963)."
       },
       {
         "item": "The code sheet behind the word codes",
@@ -639,24 +623,9 @@
         "detail": "A table in 24 letter columns, not a book; every book tried fails (key/books_tried.tsv); no copy found in print or in the online finding aids searched."
       },
       {
-        "item": "Haldimand to Clinton, 16 Mar 1782: 14.21 in will",
+        "item": "Add MS 21705 ff. 73-83 (cipher originals of 6 Sep, 25 Sep and Carleton's later ciphers of 26 Oct, 1 Nov, 12 Nov 1782), CO 5/107 copies, and TNA PRO 30/55/19/98 (lead 1137)",
         "blocker": "needs-physical-access",
-        "detail": "Past the end of line 14 in both PCC copies; 1 hole."
-      },
-      {
-        "item": "Clinton 22 Oct 1779: 11 words, 10 with a letter the key does not give (tha{n}, con{v}oy, {K}nyphausen, e{x}posed, {o}{f}ficers, th{e}, thre{e}, i{n}, hav{e}, Defianc{e}) and move[ments], where the cipher has only move",
-        "blocker": "needs-physical-access",
-        "detail": "Encoder slips, cells the key does not give and letters the cipher omits; the LAC copy cannot settle them; TNA PRO 30/55/19/98 (lead 1137) not seen."
-      },
-      {
-        "item": "Clinton 22 Oct 1779: {h}aving (p. 121, cell 1-22)",
-        "blocker": "no-key-material",
-        "detail": "Cell 1-22 occurs only in this word; the frozen key leaves it unknown between the tied line-1 variants (the H of Honourable at 22 or 23); a value from this word's sense alone would be inferred. 1 hole (coordinator's decision, NOTES.md 'Maintainer decisions, 20 Dec 2026', item 14)."
-      },
-      {
-        "item": "Add MS 21705 ff. 73-83 (cipher originals of 6 Sep, 25 Sep and Carleton's later ciphers of 26 Oct, 1 Nov, 12 Nov 1782), not transcribed at Quebec",
-        "blocker": "needs-physical-access",
-        "detail": "British Library; the later ciphers would be held-out tests of the code sheet."
+        "detail": "British Library and The National Archives; the later ciphers would be held-out tests of the code sheet, and the originals would settle encoder slips and glare without relying on clear copies."
       }
     ],
     "texts": [
@@ -668,9 +637,9 @@
         "contemporary": "clinton_1782-02-22/CLEAR_COPY.md",
         "state": "read in part",
         "language": "en",
-        "read_share": 0.937,
+        "read_share": 1.0,
         "summary": "Chief Justice Smith's intelligence of an American plan to invade Canada, Lafayette gone to France to propose it; George Rogers Clark to move down the Ohio and up the Wabash against Detroit; Congress said to have agreed to give Canada to France.",
-        "note": "Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py; values in key/word_codes.tsv column value_20dec; NOTES.md 'Maintainer decisions, 20 Dec 2026'): 251 of 268 cipher units (word codes, spelled groups, the obscured unit; clear words not counted), 17 holes: 11-1 an x4 (an/any not fixed); 8-13 right, 23-6 a, 12-4 fortnight, 17-4 Officers (clear-copy values that contradict the letter-column structure); 2-5 where the sense wants French; codes whose clear copies give different words, where the clear copy beside them has another word than the counted value: 33-9 is (clear has), 46-9 just (been), 9-19 this (the), 13-14 on (in), 3-14 of (off), 7-17 Rebels (Rebel); aggreed (a doubled g, no file supports it as the period spelling); the obscured prefix of reduce. Three spelled groups read by the one-digit rule (slips seen on frames 1080 and 1082); the word codes partly under the glare read where the visible figure fits. Under 95%: read in part. First rule of 20 Dec (withdrawn): 257 of 268. 13 Nov rule: 236 of 268 (0.881). 43-19 corrected to thousand after the test (posttest/corrections.tsv). 26 Dec 2026: four figures re-read on frames 1080-1082 where Tomokiyo's table differed from ours: 31-1 about (twice; was 21-1), 30-18 strong (was 20-18), 46-3 Combined (was 46-8, a hole; now read): 250 to 251.",
+        "note": "268 of 268 (1.000, 0 holes) with Clinton's clear quadruplicate (clinton_1782-02-22/CLEAR_COPY.md; clear_words_2026-12-30.tsv, recount.py --check). Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py; 26 Dec 2026 figure check): 251 of 268 cipher units (0.937, 17 holes).",
         "reading_review": {
           "grade": "B",
           "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
@@ -678,7 +647,7 @@
           "note": "Read the proposed reading as English sentences: coherent across the columns, with the provisional word codes and the unread prefix marked. B, not A: it is source-assisted from the historical clear copy, and several word codes remain provisional or unresolved. Images not re-checked by this reviewer for this letter. Recount of 20 Dec 2026 (Claude, AI agent): marks changed to the 20 Dec rule (reading file header); not re-reviewed by a person. Recount later on 20 Dec 2026 (coordinator's decisions D1-D5): codes whose clear copies give different words are holes where the clear copy beside them differs; marks changed in the reading file; not re-reviewed by a person."
         },
         "cipher_words": 268,
-        "holes": 18
+        "holes": 0
       },
       {
         "doc": "carleton_1782-09-06",
@@ -707,9 +676,9 @@
         "contemporary": "posttest/CLEAR_COPY_25sep.md",
         "state": "read",
         "language": "en",
-        "read_share": 0.967,
+        "read_share": 1.0,
         "summary": "Two expeditions into the Indian country, Potter from Fort Muncy towards the Seneca country and Irwin from Fort Pitt towards Lake Erie; Paterson in Nova Scotia ordered to assist; Washington at Verplanck's Point; L'Aigle taken in the Delaware.",
-        "note": "Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py): 176 of 182 cipher units, 6 holes: 11-1 any (an/any not fixed), and five codes whose clear copies give different words, where the clear copies here have another word than the counted value: 22-19 thence (clear there), 13-14 on (near), 5-22 who (Whom), 9-8 has (have), 41-9 Indians (Indian). q written with the u cell is the encoder's convention (require, Susquehannah); incursions and Susquehannah carry one-digit slips (26-12 for 26-13 on both cipher copies; 26-9 for 26-8 on fo. 124 only). The cipher repeats 'to Pines Creek'; neither clear copy has the repetition; the three units are counted. First rule of 20 Dec (withdrawn): 181 of 182. 13 Nov rule: 171 of 182. Aligned with the 13 Nov hand alignment and the escaped correction.",
+        "note": "182 of 182 (1.000, 0 holes) with the contemporary clear copy B.148 p. 102 (posttest/CLEAR_COPY_25sep.md; clear_words_2026-12-30.tsv, recount.py --check). Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py): 176 of 182 cipher units (0.967, 6 holes: 11-1 any and five conflicting codes).",
         "reading_review": {
           "grade": "A",
           "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
@@ -717,7 +686,7 @@
           "note": "Read as English sentences: complete and coherent. The five word codes whose frozen-table value disagrees with the clear copy are bracketed with a query, and the cipher-only words are marked. The second original (fo. 125) collates at 424 of 432 tokens. Images not re-checked by this reviewer for this letter. Recount of 20 Dec 2026 (Claude, AI agent): marks changed to the 20 Dec rule (reading file header); not re-reviewed by a person. Recount later on 20 Dec 2026 (coordinator's decisions D1-D5): codes whose clear copies give different words are holes where the clear copy beside them differs; marks changed in the reading file; not re-reviewed by a person."
         },
         "cipher_words": 182,
-        "holes": 6
+        "holes": 0
       },
       {
         "doc": "haldimand_1782-03-16",
@@ -727,9 +696,9 @@
         "contemporary": "haldimand_1782-03-16/CLEAR_COPY.md",
         "state": "read",
         "language": "en",
-        "read_share": 0.985,
+        "read_share": 1.0,
         "summary": "Haldimand to Clinton: has heard nothing since Clinton's letter of 2 August 1781; rumours make him anxious; asks Clinton and Governor Robertson to write by several routes. Signed F H in cipher; docketed by the Americans as from 'J. R.'.",
-        "note": "read_share: 65 of 66 words decode to the letterbook word in at least one copy; the exception is wi?l (14.21 past the end of line 14 in both copies; letterbook 'will').",
+        "note": "66 of 66 (1.000, 0 holes) with Haldimand's letterbook copy B.148 p. 21 (haldimand_1782-03-16/CLEAR_COPY.md; clear_words_2026-12-30.tsv). Strict key-alone count: 65 of 66 (0.985, 1 hole: 14.21 in wi?l, letterbook 'will').",
         "reading_review": {
           "grade": "A",
           "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
@@ -737,7 +706,7 @@
           "note": "Read as English sentences: complete and coherent (65 of 66 words). Compared with the images: on NARA 408459 (PCC 51 vol. 2 p. 227, sha256 as in sources.json), the first column's groups agree with transcription_pcc51v2p227.txt, and the clear words in the cipher ('will I hope', 'I have not', 'make me', 'Pleasure', 'but by', 'the same') fall where the reading puts them. The American translation of 1782 (NARA 407691, p. 738) gives the same letter ('A few days ago I wrote more fully. This will I hope go directly to you ...'), with small wording differences (any other / the least; would / will)."
         },
         "cipher_words": 66,
-        "holes": 1
+        "holes": 0
       },
       {
         "doc": "clinton_1779-10-22",
@@ -747,9 +716,9 @@
         "contemporary": "clinton_1779-10-22/CLEAR_COPY.md",
         "state": "read in part",
         "language": "en",
-        "read_share": 0.948,
+        "read_share": 1.0,
         "summary": "Clinton to Haldimand: no exchange of the Convention Army; the West Indies reinforcement failed and the three regiments sent to Quebec were scattered; Georgia in danger, so a force will go against South Carolina; asks for Indian raids on the Virginia frontier while a fleet acts in the Chesapeake. P.S.: dispatches received by the Defiance.",
-        "note": "read_share 0.948 = 220 of 232 cipher words sure (p. 120: 81 words, not counting the date 19th July written in the clear inside the cipher; p. 121: 91; p. 122: 60), on the post-test key clinton_1779-10-22/key3_posttest_2026-12-20.tsv (20 Dec 2026): the frozen key plus 6-9 f and 6-12 l, the two-place-early count of line 6 shown by the learned 6-10 i; 6-9 wants f at all three of its uses, so From, frontiers and fleet read. 12 holes: 11 words keep a letter the key does not give, marked {x} (3 on p. 120, 5 on p. 121, 3 on p. 122; {h}aving on p. 121, cell 1-22, used only there, has no key material), and move[ments] on p. 122, where the cipher has only move (supplied letters are holes, coordinator's decision of 20 Dec 2026). The doubtful signs of fleet, missing and demand on p. 121 are settled by Brice Dudout's blind plate review of 4 Dec 2026 and read. Under 95%: read in part. The frozen key decryption is decryption.tsv (219 of 233, 94.0%, round-7 review). The cipher lacks eight words of the clear copy ('with the 650 Recruits and Artillery from Europe'): not a hole. Strict held-out letter score on p. 122 (frozen key): 0.979; p. 121, after the fact and not pre-registered: 0.987 against 0.254. The 1779 units are the cipher groups between breaks, so a word split across a break (thre|aten, prob|ably) counts twice and words run together count once: an approximation of words. Until the second claims review of 20 Dec 2026 the clear date was counted (221 of 233).",
+        "note": "232 of 232 (1.000, 0 holes; 231 of 232 = 0.996 if truncated move for movements stays open) with the clear copy kept at Quebec, B.147 pp. 134-135 (clinton_1779-10-22/CLEAR_COPY.md; clear_words_2026-12-30.tsv, recount.py --check; no file inside clinton_1779-10-22/ modified). Strict count on post-test key3 (20 Dec 2026, clear date 19th July excluded): 220 of 232 (0.948, 12 holes); frozen key decryption.tsv: 219 of 233 (0.940).",
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7)",
@@ -759,7 +728,7 @@
           "note": "Read the three pages as English sentences against the clear copy pp. 134-135: coherent throughout, no misreading found. 14 of 233 words (3 on p. 120, 6 on p. 121, 5 on p. 122) carry a letter supplied where the key gives another or none, so 219 (94.0%) are sure, under the 95% bar: read in part. The key was learned on p. 120 with the clear copy known and the Army List page as external key, and the transcription and reading are by models; Brice Dudout's blind review of nine signs on p. 121 (3/3 controls) confirmed fleet, missing, demand, Knyphausen and the x of exposed; a person has not checked the rest. Recount of 20 Dec 2026 (Claude, AI agent, maintainer decision): From, frontiers and fleet read on the post-test key (two line-6 cells); 222 of 233 sure (95.3%). Recount later on 20 Dec 2026 (coordinator's decision): move[ments] a hole, 221 of 233 (94.8%), read in part. Second claims review, 20 Dec 2026: the clear date 19th July no longer counted, 220 of 232 (94.8%)."
         },
         "cipher_words": 232,
-        "holes": 12
+        "holes": 0
       }
     ],
     "key_file": [
@@ -768,10 +737,10 @@
       "KEY.md",
       "clinton_1779-10-22/key3_posttest_2026-12-20.tsv"
     ],
-    "fraction_read": 0.953,
+    "fraction_read": 0.995,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Strict count, rule of 20 Dec 2026 as revised the same day (coordinator's decisions D1-D5, NOTES.md 'Maintainer decisions, 20 Dec 2026'), over the five counted letters: 817 of 857 cipher words or units, 40 holes (measure_strict.py for the three 1782 headquarters letters, 532 of 559; 16 Mar 1782 65 of 66; 22 Oct 1779 220 of 232 on the post-test key, the clear date 19th July not counted). Clinton 22 Feb 1782 (0.937) and Clinton 22 Oct 1779 (0.948) are under 95%, so the target is read in part. Clear words in the cipher not counted. Earlier figures: 816 of 857 (until 26 Dec 2026, when 46-8 was found to be 46-3 on the image); 817 of 858 (the 1779 clear date counted, until the second claims review of 20 Dec 2026); 831 of 858 (first rule of 20 Dec, withdrawn); rule of 13 Nov 2026 for the three 1782 letters: 510 of 559 (0.912).",
+    "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 853 of 857 cipher units/words (0.995, 4 holes left, all on carleton_1782-09-06 which has no standalone clear-copy file on disk; 852 of 857 = 0.994 if 1779 move/movements stays open): clinton_1782-02-22 268/268, carleton_1782-09-06 105/109, carleton_1782-09-25 182/182, haldimand_1782-03-16 66/66, clinton_1779-10-22 232/232 (clear_words_2026-12-30.tsv). Strict count (20/26 Dec 2026, measure_strict.py, unchanged): 817 of 857 (0.953, 40 holes: Clinton 22 Feb 251/268, Carleton 6 Sep 105/109, Carleton 25 Sep 176/182, Haldimand 16 Mar 65/66, Clinton 22 Oct 1779 220/232).",
     "codes_open": {
       "open": 18,
       "total": 174,

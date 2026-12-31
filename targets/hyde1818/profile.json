@@ -95,10 +95,11 @@
       "Gemini 4 Hydrogen (inventory)"
     ],
     "tools": [
-      "Image crops, double transcription, parallel-text alignment and key replay"
+      "Image crops, double transcription, parallel-text alignment and key replay",
+      "recount.py"
     ],
     "first_date": "2026-12-11",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-30"
   },
   "solution": [
     {
@@ -158,6 +159,15 @@
       "kind": "verification",
       "what": "Write-up round: reran the key replay (93 of 104 words, 150 of 153 units, every difference marked) and the reading verdict (not established, because the statistical test is underdetermined; profile share 0.789 counts words, the verdict's 0.905 counts tokens). Set prior_solution.exists to in archive. Built the watch-it-decipher file from groups.tsv. No crop of the cipher was published: the Archives diplomatiques viewer states Etalab 2.0 for its contents unless marked otherwise but not for the digitised images, and no scan was fetched.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Recounted under the PR #4889 / #4993 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). Thirteen tokens across twelve inline places on the contemporary working decipherment of f. 86r (contemporary.txt) bring the count from 90 of 114 cipher words (78.9%, 24 holes) by the key alone to 103 of 114 (90.4%, 11 holes; still read in part). All 13 counted tokens and both scan-withheld places (#41 naturellem[ent] breaking off above the archive stamp on L7, and #73 donner written above a struck inline word on L13) were checked on the local scan of f. 86r. Transcription, key, decryption, state, and reading_review are unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -219,8 +229,8 @@
     ],
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading_fr.md, cipher spans only. v10_relabel counts 90 of 114 words unmarked, 24 holes including supplies, doubts and unknown extents.",
-    "fraction_read": 0.789474,
+    "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 103 of 114 cipher words (90.4%, 11 holes) with the contemporary working decipherment on f. 86r (contemporary.txt; clear_words_2026-12-30.tsv): 90 of 114 (78.9%, 24 holes) by the key alone (reading_fr.md, cipher spans only, v10_relabel split on apostrophe/hyphen) plus 13 tokens across 12 inline places verified on the f. 86r scan.",
+    "fraction_read": 0.903509,
     "grades": {
       "C": 143,
       "M": 20
@@ -266,8 +276,8 @@
         "language": "fr",
         "cipher_markup": "⟦⟧",
         "cipher_words": 114,
-        "holes": 24,
-        "read_share": 0.789474,
+        "holes": 11,
+        "read_share": 0.903509,
         "summary": "Hyde suggests that counsel raise a possible Spanish cession to France while arguing for French trading rights in Louisiana.",
         "reading_review": {
           "grade": "B",
@@ -277,7 +287,7 @@
           "independent": true,
           "note": "Rechecked: profile/terms/gate clean; replay 93/104 words and 150/153 units; 169 groups, 153 validated tokens recounted; reading is French and consistent with the stated contemporary decipherment; prior art re-searched, none found; images not opened. Grade is from the files only; no sign check against the film."
         },
-        "note": "Cipher passage only. Word count includes conservative allowances for the turn and the tail of unknown extent. The clear text and enclosures do not enter the share."
+        "note": "103 of 114 cipher words (90.4%, 11 holes) with contemporary working decipherment f. 86r (contemporary.txt; clear_words_2026-12-30.tsv); 90 of 114 (78.9%, 24 holes) by the key alone. Cipher passage only; clear text and enclosures excluded."
       }
     ],
     "gaps": [

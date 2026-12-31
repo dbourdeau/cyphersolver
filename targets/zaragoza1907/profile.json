@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "target": "zaragoza1907",
+ "title": "\"Zaragoza\" in Nuevo Mundo, Madrid, 24 October 1907 (one notice)",
+ "documents": [
+  {
+   "id": "1907-10-24",
+   "read": "read",
+   "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 24 October 1907, p. 31",
+   "date": "24 October 1907",
+   "year": 1907,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 158,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=14b67c42-f4b8-46c0-bb50-def32a385b91&page=31",
+    "image_quality": "fair",
+    "notes": "By the contributor. Compared with the clipping in the review: one word corrected."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Vowels written as the figures 5 to 9; the figures 1 to 4 are padding; consonants in clear.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Nothing in the repository; two web searches by the contributor found nothing."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Carlos Ortega directed the work. No person has checked the readings.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "The contributor searched the library for common Spanish words with figures for vowels; c5rt5 (carta) brought up this notice. The key was fixed on eight words.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Rule typed into a separate script: 19 of 20 cipher words exact. The clipping was compared with the copy in the review: one word corrected (7nv5r75b2l6). The page of the library was not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was worked out from the cipher words of the notice alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.95,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "19 of 20 cipher words (reading.md, hole in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The twelve words read after the key was fixed had been seen before, by the contributor’s own account, so they are not a held-out test."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5260",
+    "note": "Find, copy, key, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*[q]uererte*",
+    "blocker": "illegible",
+    "detail": "the page has 9 where the word needs q; the notice was printed once"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1907-10-24",
+    "label": "24 October 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 20,
+    "holes": 1,
+    "read_share": 0.95,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5260 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "19 of 20 cipher words exact. Whole sentences from first to last. No person has checked it."
+    },
+    "summary": "He has her letter and her portrait at last, longs to see her, and has a slight cold.",
+    "floor_used": true
+   }
+  ],
+  "first_break": true
+ }
+}

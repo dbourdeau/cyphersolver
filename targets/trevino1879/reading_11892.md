@@ -1,0 +1,7 @@
+# Reading of the telegrams of issue #5249
+
+Cipher words in bold, by tox5tox5 (issue #5249); the rest is in clear on the sheets. ° = the numbers have a slip in this word and the clear copy of the time gives it. [ ] = the numbers do not give the word exactly and no clear copy settles it. [?] = not read.
+
+## 15 October 1878, Treviño: to confer with General Ord
+
+Antier llegué á esta con la columna de las tres armas sin novedad y marcho hoy con el batallon 26 y una seccion de artilleria á Piedras Negras, en **cuyo punto o paso** del **aguila** espero **conferenciar con gral ord** á **efecto** de **combinar°** mejor **las operaciones** para **la campaña sobre yndios** = Daré á U aviso del resultado = Segun últimas noticias **jefe° de hacienda°** de **nuevo leon** no **tiene fondos** la **corta cantidad°** de **veintiun° mil pesos** que se recibieron la inverti en mover fuezas de Monterey á Sí como ministrar algunas cantidades á Gefes para organizacion de fuerzas auxiliares = **lo que° me tiene sin recursos** y **en situacion° muy° dificil** y **puede entorpecer° combinacion°** de **campaña** = Espero que sirviendose U hacer presente lo espuesto al Sr Presidente de la República se disponga lo conveniente con **la urgencia del caso demanda para evitar las gravisimas consecuencias** que **causaria no tener** que **comer estas fuerzas°** en estos **lugares incapaces** de **proporcionar elementos°** = G. Treviño

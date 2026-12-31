@@ -1,7 +1,8 @@
 """Replay the Series G square and check every counted span. Use --write to refresh tables.
 
 Run from the repository root:  python3 targets/seriesg1922/replay.py
-Also measures each telegram's cipher words and holes (measure()), which must match profile.json."""
+Also measures each telegram's cipher words and holes (measure()), which must match profile.json. The exact words are
+those of strict_words.tsv and, since 30 Dec 2026, the verified words of George Lasry's readings (lasry_words.tsv)."""
 import csv
 import json
 import re
@@ -53,9 +54,11 @@ def edition(doc):
     streams['body'] = body
     return streams, '\n'.join(lines) + '\n'
 
-def check_words(path, streams):
-    occupied = set()
+def check_words(path, streams, occupied=None):
+    occupied = set() if occupied is None else occupied
     count = 0
+    if not path.is_file():
+        return 0
     with path.open() as handle:
         for record in csv.DictReader(handle, delimiter='\t'):
             stream = record['stream']
@@ -67,12 +70,15 @@ def check_words(path, streams):
             count += 1
     return count
 
-def measure(streams, path):
+def measure(streams, paths):
     """(cipher words, holes) over the streams that carry the telegram's exact words. Each exact word is one read word.
     Letters outside the exact words count as one hole per L letters in each run, rounded (at least one), where L is the
     mean length of the exact words. The divider э is not counted as a letter."""
-    with path.open() as handle:
-        words = list(csv.DictReader(handle, delimiter='\t'))
+    words = []
+    for path in paths if isinstance(paths, (list, tuple)) else [paths]:
+        if path.is_file():
+            with path.open() as handle:
+                words += list(csv.DictReader(handle, delimiter='\t'))
     covered = {(w['stream'], i) for w in words for i in range(int(w['start']), int(w['end']))}
     mean = sum(int(w['end']) - int(w['start']) for w in words) / len(words)
     holes = 0
@@ -110,7 +116,11 @@ def main():
         if '--write' in sys.argv:
             path.write_text(alignment)
         assert alignment == path.read_text()
-        count = check_words(folder / 'strict_words.tsv', streams)
+        occupied = set()
+        count = check_words(folder / 'strict_words.tsv', streams, occupied)
+        # George Lasry's words of 30 Dec 2026 that our transcription and the square give letter for letter
+        # (lasry_verification.tsv, verdict "key"); disjoint from ours.
+        extra = check_words(folder / 'lasry_words.tsv', streams, occupied)
         last = {6959:'73', 6960:'82', 6962:'110', 6963:'120'}[doc]
         passage = streams[last]
         if doc == 6963:
@@ -118,8 +128,8 @@ def main():
         phrase = {6959:'прошусрочнагоответапорадио', 6960:'последнимценам',
                   6962:'червоннагоказачестваимени', 6963:'одинпятьзпткоемупрошусделать'}[doc]
         assert phrase in passage
-        print(doc, count, 'exact lexical tokens;', 'reserve contains', phrase)
-        measured[str(doc)] = measure(streams, folder / 'strict_words.tsv')
+        print(doc, count, 'exact lexical tokens +', extra, "verified of George Lasry's;", 'reserve contains', phrase)
+        measured[str(doc)] = measure(streams, [folder / 'strict_words.tsv', folder / 'lasry_words.tsv'])
     profile = json.loads((TARGET / 'profile.json').read_text())
     read = total = 0
     for t in profile['outcome']['texts']:

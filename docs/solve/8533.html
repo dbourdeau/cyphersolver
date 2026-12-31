@@ -95,15 +95,16 @@ WHAT IS KNOWN
   Outcome so far: not yet attempted by the project
   Check first: Collate 19719 34877 against parallel intercepts and Polish solution files. Verify the overwritten group beside the stamp. Compare the uncertain Kaspij marker with receipt 966 and the clear signature before selecting a codebook. No matching numerical key identified. No key tested.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1920/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kaspij1920/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kaspij1920/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kaspij1920/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+8533&amp;target=catalogue+8533
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -164,7 +165,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><b>Status and prior art.</b> The heading gives 78 groups and 17:00. Nizhny Novgorod and 28 December 1920 precede Kaspij and the five-digit grid. The close gives no. 141 and a station time of 20:00. No interlinear reading or paired clear copy identified for Nizhny Novgorod to Baku, Station 14 receipt 1025 on the inspected sheets. The nearby worksheets show that Polish analysts worked on numerical traffic. A contemporary solution could survive separately. Hunt of 23 Dec 2026, outside plaintext found, reading not entered (research/hunt_2026-12-23/wbh_y1/cribs.json): page I.301.8.632 part 9, PDF p. 33 (folio 1071), translation no. 1238, Sz. 59125: Confirmed by decipherment: 8533 is radio 159 of 28 December 1920, Nizhny Novgorod dateline, Baku address, closing with no. 141 (78 groups); the translation is Nizhny Novgorod 28.XII.1920, 17.00, to the commissar of the .</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Collate 19719 34877 against parallel intercepts and Polish solution files. Verify the overwritten group beside the stamp. Compare the uncertain Kaspij marker with receipt 966 and the clear signature before selecting a codebook. No matching numerical key identified. No key tested.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kaspij1920/NOTES.md" rel="noopener">targets/kaspij1920/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kaspij1920" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=864f471d"></script>
+<script src="catalogue-data.js?v=e20ad827"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # idiaquez1577: Juan de Idiáquez and Pedro de Mendoza to Philip II, Genoa, 24 November 1577 (catalogue 754, AGS Estado 1410,115), cipher read in part
 
-Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 23 Dec 2026. Images 3-6 (78 cipher lines) were transcribed on 23 Dec 2026 (`dudout/images_3_6/`); the whole cipher is read in part (650 of 703 words, 92.5 %: 640 by the frozen key alone, the rest with two sign rules tested on another letter, 27 Dec 2026).
+Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 23 Dec 2026. Images 3-6 (78 cipher lines) were transcribed on 23 Dec 2026 (`dudout/images_3_6/`); the whole cipher is read in part (650 of 703 words, 92.5 %: 640 by the frozen key alone, the rest with two sign rules tested on another letter, 27 Dec 2026). Two letters of August 1581 with the same table, EST,LEG,1414,101, are read (906 of 947 words, 95.7 %; Carlos Ortega, issue #5492, 30 Dec 2026; `sfondrato1581/`).
 
 ## Document
 
@@ -143,8 +143,24 @@ Not checked: the images (PARES answered 429 to the checking session, twice; not 
 transcription of 1410,135 nor the pairing 1410,77 / 1410,111 was seen on the source; the derivation of the added key
 values cannot be rerun, because the 1410,77 transcription it used is not in the folder.
 
+## Sfondrato and Padilla, August 1581 (`sfondrato1581/`, issue #5492, 30 Dec 2026)
+
+EST,LEG,1414,101, [PARES 3550891](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891), one of the 30 letters of catalogue 745: a copy of a letter of Baron Sfondrato (Turin, 14 August 1581) to Sancho de Padilla,
+governor of Milan, and of Padilla's reply. Carlos Ortega (coforfe), with Claude, read both with the Genoa table of 1577 rebuilt by Brice Dudout (issue #5492,
+https://github.com/coforfe/carta-sfondrato-1581, texts CC BY 4.0). Files: transcription.txt, key.tsv, decode.py, decryption.txt, reading.md, words.tsv, translation.md.
+
+- Strict count: letter 1 531 of 556 cipher words (95.5%), reply 375 of 391 (95.9%), both read. The contributor counts 919 of 942.
+- New signs: 34 gr, 37 vr, 19 o, a reversed accent for m, consonants written as letters, and about fifty code words. key.tsv says where each value comes from.
+- **The code words follow the alphabet** in five series: plain numbers, numbers with a cross, syllables, syllable + l, syllable + m. By the contributor's count 212 of 244 pairs of Dudout's
+  own values are in order. This helps with every letter in this table.
+- Three values differ from the key of 1577: `pam` mucho, `Tam` nuestro, `fom` luego, `som` ninguno, and gente is written `ril`. They are used here only; the frozen key is unchanged.
+- Checked in the review (30 Dec 2026): the table, typed again from the issue, gives all 84 posted lines; `docs/_replay.py` reproduces the two letters (the older texts are not in replay.py).
+  Not checked: the photographs (PARES answered 403 to one plain request, and we stopped); the contributor's tests, which we read but did not run; the English report of 1581 that he cites. No person has checked the reading.
+
 ## Remaining gaps
 
+- 1414,101: 32 words that rest on a code word that is only probable (such as `te`, the Duke of Savoy) - blocker: needs-physical-access; the key of the time or a decipherment would settle them.
+- 1414,101: 9 words with a slip, a torn sign or the unread code `Tal` - blocker: illegible; the paper is torn at the end of letter 1.
 - Images 3-6: 31 words that need a sign rule not yet secure, 8 probable, 2 holes - blocker: workable; of the rules tested on two glossed
   letters, two are counted (small 2, dot before 7); the others need a third letter, such as 1410,72-73 (`dudout/rule_test_1410_69/`).
 - Unidentified marks - blocker: open-codes; tilde over 33; underline (3 times); small 2 over 7+ (L08) and over
@@ -168,6 +184,7 @@ values cannot be rerun, because the 1410,77 transcription it used is not in the 
 From RECONCILE.md, the blind review, `dudout/PROPOSAL.md` and `dudout/images_3_6/README.md`. The images were seen by the
 contributors only (PARES answered 429 to the checking sessions).
 
+- 1414,101, the torn last word *hará* of letter 1, and `42` *agora* or *allá* in the reply - read: as in sfondrato1581/reading.md, counted as holes; checked: image (contributor), decode.
 - 1 or crossed 4 (L12, L15, L21, L24) - read: 11; checked: image, decode, transcription; the blind reviewer saw one shape in all four places, the values of 11 give *agora*, *algun*, *negocio*, *averiguacion* without repair, and the shape plate of 25 Nov 2026 (Brice Dudout, no values shown) says 1.
 - numeral in *Fiesco* (L04) - read: 8, counted as a guess; checked: image, decode, transcription; the shape plate says 7, which gives *fiesco*; proposal not applied, open.
 - mark over 18 in *ordinario* (L02) - read: caret, counted as a repair; checked: image, decode, transcription; the shape plate says check (r), which gives the word; proposal not applied, open.

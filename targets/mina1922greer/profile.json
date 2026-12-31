@@ -1,0 +1,225 @@
+{
+ "schema_version": 1,
+ "target": "mina1922greer",
+ "title": "J. Mina to R. W. Greer [Félix Díaz], Mexico, 21 March 1922: the Tampico plan, in the Mina key (CEHM-Carso DCXXI.4.420.2)",
+ "documents": [
+  {
+   "id": "DCXXI.4.420.2",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.4.420.2",
+   "date": "21 March 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "J. Mina (Mexico City) -> Mr. R. W. Greer [Félix Díaz], New Orleans",
+   "places": {
+    "from": "Mexico City",
+    "to": "New Orleans"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [],
+    "partial": true,
+    "source": "No period decipherment on the page."
+   },
+   "length": {
+    "tokens": 42,
+    "distinct": 42,
+    "unit": "mixed",
+    "measured": true,
+    "file": "words_DCXXI.4.420.2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/420/2/DCXXI.4.420.2.0001.jpg",
+    "image_quality": "good",
+    "notes": "Our transcription, before his groups were opened: 18 runs, 249 signs; word division ours."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "summary": "The Mina key: runs of numbers (33-37 = a-e, 9..1 = f-n, 11-22 = o-z, 04-09 = i-n) and capital letters read backwards (E..A = a..e, Z = o ... T = u), hyphenated, names run together.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": 39
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "George Lasry, The WWI Cipher Repository, message 15782, December 2026; given in his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b). Used only for the comparison, after our transcription and decryption."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "published reading"
+  ],
+  "attack": "sibling key",
+  "human_role": "Daniel Bourdeau set the task (targets from George Lasry's file, read with keys the repository holds). No person checked the transcription or the reading.",
+  "tools": [
+   "decode.py",
+   "compare.py",
+   "PIL crops"
+  ],
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5), a subagent of the session"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "what": "Scans 0001-0002 of DCXXI.4.420.2 fetched by curl from the CEHM visor until 404, 2 s apart; 0002 is a second image of the same sheet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "249 signs in 18 runs transcribed at 2-4x before his groups were opened; clogged 6/8/0 told apart by shape; pencil ticks set aside.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key of targets/mina1922 with the ariza_letters additions applied: 36 of 42 words read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Three values taken from the runs of the key itself (03 = h, 0 = ñ, T = u; key_extension.tsv): 40 of 42 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Comparison with George Lasry's 241 groups: 232 agree, 5 transcription differs, 9 ours only, 4 his only, 0 key differs; re-checked at 4x: 13 ours, 1 unresolved, 3 his only (figure values), none his.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Spanish set in the clear sentences and translated (reading.md).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "method": "read from existing decipherment",
+  "method_basis": "George Lasry read this letter first (Dec 2026). Here it is re-read from our own transcription with the mina1922 key, held before his file arrived, and three values from that key's own structure; his groups were used only for the comparison.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key": "recovered",
+  "fraction_read": 0.952,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decryption.txt column 5 and reading.md: 40 of 42 cipher words (36 by the held key alone); run 05 (dates) and Tierr[e] (typing slip) are holes",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "grades": "unknown",
+  "verification": [
+   "independent verification",
+   "key confirms"
+  ],
+  "first_break": false,
+  "notes": "No write-up: read by others first.",
+  "key_file": "key_extension.tsv",
+  "gaps": [
+   {
+    "item": "run 05, the dates (figures 24-28)",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "run 17, Tierr[e] (37 typed for a)",
+    "blocker": "no-key-material"
+   }
+  ],
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "prior solution",
+    "date": "2026-12",
+    "note": "First modern reading of these letters, on The WWI Cipher Repository, with his transcription, groups and translation.",
+    "source": "WWI Cipher Repository; his file of 30 Dec 2026 (research/ww1ciphers_lasry_2026-12-30b)",
+    "published": true
+   },
+   {
+    "who": "agp1p7",
+    "role": "key or decipherment used",
+    "date": "2026-12-20",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2860",
+    "note": "The Mina key (targets/mina1922/key.tsv)."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "Values added to the Mina key in targets/mina1922/ariza_letters (B = d, D = b, C = c and the full blocks), with Claude agents."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-12-21",
+    "note": "research/hunt_2026-12-21/cehm/held.json lists DCXXI.4.420.2 with the Mina 1922 key."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.4.420.2",
+    "label": "DCXXI.4.420.2, 21 March 1922",
+    "reading_review": {
+     "grade": "B",
+     "by": "the agent that made the reading (Claude Opus 5.5); not a person, and not a second reader",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Connected sentences; names fit their places; two holes (dates, one slip)."
+    },
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.952,
+    "cipher_words": 42,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "Through Gral. Félix López it is arranged that Col. Severino Leal, second in command at Tampico, will take the commander prisoner and seize the port in Díaz's name; named backers; Don Pancho for the railways; a proclamation based on the Plan of Tierra Colorada sent to Panuncio."
+   }
+  ]
+ }
+}

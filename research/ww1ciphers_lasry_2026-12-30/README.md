@@ -24,6 +24,10 @@ no reading. Prilep and WAINUT credits stay as they are (his words). Messages aft
 - research/hunt_2026-12-22/nara_242/held.json: entries 11, 44 and 52 carry `pairing_corrected` (his pairing with the
   diary text).
 - Nothing went to decode_updates/queue.json: no message of the list is a DECODE record.
+- [credit_order.md](credit_order.md) (30 Dec 2026, after his note that earlier solutions must be credited as such): the messages of
+  the list that one of our targets read first, matched by archive reference and groups. His two 1913 letters
+  (CEHM LXVIII-1.2.56.1, 2.75.1) moved from gonzalez1913 to cuatrocienegas1913, where they are read, and his credit
+  there, on solnze1921c3 (S13) and on five NARA M316 targets of Brice Dudout is now verification (a later reading).
 
 ## Count
 
@@ -45,7 +49,7 @@ no reading. Prilep and WAINUT credits stay as they are (his words). Messages aft
 | targets/chicherin1920no7424 | 2 |
 | targets/kopp1920no467 | 2 |
 | targets/swet1921 | 2 |
-| targets/gonzalez1913 | 2 |
+| targets/cuatrocienegas1913 | 2 |
 | targets/noetzlin1907 | 2 |
 | targets/qing1909t331 | 2 |
 | targets/solnze1921c2 | 2 |
@@ -283,8 +287,8 @@ no reading. Prilep and WAINUT credits stay as they are (his words). Messages aft
 | CEHM, DLXXIII.1.29.12-30, 1913 (file) | https://www.ww1ciphers.com/m/3444 | targets/tellez1913/ww1ciphers_lasry.md |
 | CEHM, DLXXIII.1.32.3-41, 8 October 1913 | https://www.ww1ciphers.com/m/3449 | targets/tellez1913/ww1ciphers_lasry.md |
 | CEHM, DLXXIII.1.30.17-49, 19 July 1913 | https://www.ww1ciphers.com/m/3446 | targets/tellez1913/ww1ciphers_lasry.md |
-| CEHM, LXVIII-1.2.56.1, 27 January 1913 | https://www.ww1ciphers.com/m/3458 | targets/gonzalez1913/ww1ciphers_lasry.md |
-| CEHM, LXVIII-1.2.75.1, 28 February 1913 | https://www.ww1ciphers.com/m/3459 | targets/gonzalez1913/ww1ciphers_lasry.md |
+| CEHM, LXVIII-1.2.56.1, 27 January 1913 | https://www.ww1ciphers.com/m/3458 | targets/cuatrocienegas1913/ww1ciphers_lasry.md |
+| CEHM, LXVIII-1.2.75.1, 28 February 1913 | https://www.ww1ciphers.com/m/3459 | targets/cuatrocienegas1913/ww1ciphers_lasry.md |
 | CEHM, Fondo MXV, leaf 2, 27 April 1917 | https://www.ww1ciphers.com/m/3465 | not in the catalogue or a target: listed here |
 | CEHM, DCXXI.3.256.2, 2 November 1921 | https://www.ww1ciphers.com/m/3384 | catalogue 1445: noted in status |
 | CEHM, DCXXI.3.263.1, 8 November 1921 | https://www.ww1ciphers.com/m/3385 | catalogue 1445: noted in status |

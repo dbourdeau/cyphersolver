@@ -69,3 +69,32 @@ Two independent blind AI vision passes transcribed all three pages (`pp. 56–58
 - [x] retry: the 35-code key was replayed on both telegrams (361 of 361 groups mapped); the last word of T2 stays garbled.
 - [x] blind-holdout: froze `key_v1.tsv` + `holdout_v1.txt` (T1, 279 tokens) before inspecting or decoding T1; measured once (`z = +12.78`, `0/200`, `lex = 0.4247` vs bar `0.55`, reported honestly as `NOT VALIDATED`).
 - [x] image-check: adjudicated all 361 cipher groups across `pp. 56–58` against 200 DPI scans (AI vision only).
+
+## One more telegram (issue #5240, tox5tox5)
+
+The published key gives it. No clear copy was found; six of the 31 words have a slip, so the telegram is read in part. The sense is plain in all of them.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11891 p. 203](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=203) | Carlos Díez Gutiérrez | San Luis Potosí, 1878-07-24 | none found | 166 | 31 | 25 | 0 | 6 |
+
+Together: 166 numbers, 31 cipher words, 25 from the key, 0 more from the clear copies, 6 not settled.
+
+Files: [reading](reading_11891.md) · [English](translation_11891.md) · [word by word](words_11891.tsv) · [check](decode_11891.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11891 p. 203: Not settled: *llegaron* (28 14 15 22 27 8 36 = llefaron), *sublevados* (39 35 41 26 24 41 22 17 10 39 = suvlevados), *tengo* (31 14 36 15 10 = tenfo), *gefes* (15 34 13 14 39 = feges), *fuerza* (13 35 14 27 54 22 = guerza), *perseguirlos* (23 14 27 14 15 33 5 27 26 8 39 = perefuirlos)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11891.py --check): the counts are in the table.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11891 p. 203: 6 of 31 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5240): the find, the copies and the readings.

@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "target": "solnze1921f0951b",
+ "title": "Soviet SOLNZE radiogram on frame 0951 (message b), Moscow to Lutovinov (Berlin), 23 May 1921 (Catalogue 669)",
+ "documents": [
+  {
+   "id": "669",
+   "read": "not read",
+   "date": "1921-05-23",
+   "year": 1921,
+   "shelfmark": "NARA RG 59, CDF 861.00, M316 roll 42, frame 0951, message b",
+   "country": "Soviet Russia",
+   "route": "Moscow -> Lutovinov (Berlin)",
+   "places": {
+    "from": "Moscow",
+    "to": "Berlin"
+   },
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 126,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0951.jpg",
+    "image_quality": "good",
+    "notes": "126 groups. Two agent copies give the same preferred digits on 126; 0 flat contradictions. 0 of 124 text groups give no single letter. Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "SOLNZE 1921, table C2: the last two digits of each four-digit group give one Russian letter. The use of the other two digits is not known.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "sibling_key": "Table of targets/solnze1921c2, used unchanged."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Yes: research/hunt_2026-12-22/nara_other/held.json in this repository (Daniel Bourdeau, 22 December 2026), a draft reading. Its text was not opened before the measurement, but the table for this message was taken from the same hunt. Printed editions: not verified."
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work. Claude agents transcribed, decoded and read the message; no person has checked the transcription or the reading.",
+  "models": [
+   "Claude"
+  ],
+  "tools": [
+   "replay.py",
+   "measure.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two agents copied the image separately; the preferred digits agree on 126 of 126 groups. 0 doubtful digits were looked at again; those still open are kept open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the published table C2 unchanged. Coverage of this message 0.968 against 0.694 for its best control; the hashed criterion for table C2 failed (lead 0.254, 0.30 required).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement on the second half of each message of table C2, criterion hashed before the decode: coverage 0.847 against 0.593 for the best of 200 control tables. Required: 0.85 and a lead of 0.30; the lead is 0.254.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "One agent divided and read the decode. 11 of 24 words are sure.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Published table C2 (targets/solnze1921c2), unchanged. The text is decoded, not read: the criterion set before the decode failed.",
+  "key_evidence": "Coverage of this message 0.968 against 0.694 for its best control; the hashed criterion for table C2 failed (lead 0.254, 0.30 required).",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "mixed",
+  "fraction_read": 0.4583,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "words.tsv: 11 of 24 words sure; words on a rare cell, probable, restored and short words and open stretches (one word each) counted unread.",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "Russian word list targets/solnze1921no62/lexicon.txt",
+   "file": "transcription.txt",
+   "tokens": 126,
+   "nulls": {
+    "control_tables": {
+     "n": 200,
+     "mean": 0.3419,
+     "max": 0.5933
+    }
+   },
+   "verdict": "fail",
+   "notes": "measure.py. Coverage of the decoded letters by Russian words, second half of each message, all messages of table C2 pooled: 0.8470. Required: 0.85 and a lead of 0.30 over the best control; the lead is 0.2537. This message alone: 0.968 against 0.694."
+  },
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "solution",
+    "date": "2026-12-22",
+    "source": "research/hunt_2026-12-22/nara_other/held.json",
+    "note": "First read by Daniel Bourdeau, 22 December 2026 (held.json)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "SOLNZE table C2, targets/solnze1921c2/key.json, unchanged."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Brice Dudout, with Claude agents: transcription, replayable decode and contribution to the reading."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "open stretches at places 1-5, 120-124",
+    "blocker": "workable",
+    "detail": "Doubtful digits on the image, gaps, or letters that make no word we can defend; left as holes."
+   },
+   {
+    "item": "2 restored and 0 probable words",
+    "blocker": "workable",
+    "detail": "A check of the image by a person, or a second reception, could settle them."
+   }
+  ],
+  "key_file": [
+   "key.json",
+   "../solnze1921c2/key.json"
+  ],
+  "texts": [
+   {
+    "doc": "669",
+    "label": "SOLNZE radiogram on frame 0951 (message b), Moscow to Lutovinov (Berlin), 23 May 1921",
+    "state": "decoded, not read",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "Russian",
+    "read_share": 0.4583,
+    "cipher_words": 24,
+    "holes": 13,
+    "summary": "Concerning 270: buy a full set for the districts one, two and three. 21 May, no. 420, Berzin. What the set is, is not said in the part that is read. 11 of 24 words sure."
+   }
+  ]
+ }
+}

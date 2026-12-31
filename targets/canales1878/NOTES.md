@@ -265,3 +265,34 @@ Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and aske
 - Claims review of the page (24 Dec 2026) applied: the review credit of 23 Dec is a verification, not the
   transcription (Brice Dudout's); the vowels take three numbers each; the run of 27 April is underlined from its
   second group; the 24 Dec escalation pass is credited; the two telegram summaries count "by the key alone".
+
+## One more telegram (issue #5240, tox5tox5)
+
+One more telegram, sent to Porfirio Díaz, and one clear copy.
+
+**The clear copy of telegram H (13 July 1878)** is in exp. 11891, PDF pp. 201-202 (tox5tox5, issue #5240). It had been noted as not found. By the contributor it bears out the 11 words of that telegram that are marked as probable in this folder. In the review an AI agent saw p. 201 and found the text there; the 11 words were not gone through one by one, so the count of that telegram is left as it was.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11889 p. 155](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11889.pdf#page=155) | Servando Canales, to Porfirio Díaz | Matamoros, 1877-08-02 | none found | 48 | 9 | 7 | 0 | 2 |
+
+Together: 48 numbers, 9 cipher words, 7 from the key, 0 more from the clear copies, 2 not settled.
+
+Files: [reading](reading_11889.md) · [English](translation_11889.md) · [word by word](words_11889.tsv) · [check](decode_11889.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11889 p. 155: Not settled: *estar* (8 32 13 5 30 = esiar), *campaña* (17 5 25 28 6 2 7 7 = campaoaa)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11889.py --check): the counts are in the table.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11889 p. 155: 2 of 9 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5240): the find, the copies and the readings.

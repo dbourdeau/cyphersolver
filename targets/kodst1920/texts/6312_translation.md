@@ -4,4 +4,4 @@ Translation of 6312_reading.md (catalogue 6312, disp. 54460, 30 Nov 1920). Squar
 
 ## Translation
 
-In connection with […] report on […] relations of the [United] States with the [Soviets], […] [plans].
+In connection with […m] report on […]owo-[…] […ch] relations of the [United] States with the [Soviets], [urgent] [plans].

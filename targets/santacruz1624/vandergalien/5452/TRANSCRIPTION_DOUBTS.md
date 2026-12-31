@@ -8,7 +8,7 @@ At 13.04:2, the closed o and top join match son at 13.04:12, not san at 13.01:12
 
 | Uncredited reading | Manuscript location | Cipher groups | Literal values | Words |
 |---|---|---|---|---:|
-| lugar | 13.05:13–13.05:15 | `sun za 36` | `[sun] ga r` | 1 |
+| lugar | 13.05:13–13.05:15 | `sun za 36` | `lu ga r`; read since 30 Dec 2026, sun = lu (`../../dudout/pair_checks.tsv`) | 0 |
 | ninguna | 13.09:12–13.10:1 | `id Cbig qu na` | `ni n gu [na]` | 1 |
 
 Clear text is excluded; unknown extents are counted at a minimum of one word.

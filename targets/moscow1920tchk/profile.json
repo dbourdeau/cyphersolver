@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "moscow1920tchk",
- "title": "Moscow to Tashkent, five-figure telegram on foreign policy, spring 1920 (CAW-WBH I.301.8.657, catalogue 12166)",
+ "title": "Moscow to Tashkent, Chicherin to Eliava, 11 April 1920 (radio no. 677)",
  "documents": [
   {
    "id": "telegram",
    "read": "read in part",
-   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.657, part 2, PDF pp. 118 and 130-135",
-   "date": "undated; spring 1920 by the content",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.657, part 2, PDF pp. 118 and 130-135; sheet 1: I.301.8.654, part 2, PDF p. 51",
+   "date": "11 April 1920",
    "year": 1920,
    "country": "Soviet Russia",
-   "route": "Moscow (MSK) to Tashkent (TCHK)",
+   "route": "Moscow, G. V. Chicherin, to Tashkent, Sh. Z. Eliava",
    "language": "Russian",
    "cleartext_in_document": "none",
    "plaintext": {
@@ -20,7 +20,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 750,
+    "tokens": 770,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -60,12 +60,12 @@
  },
  "conditions": {
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26",
+  "last_date": "2026-12-30",
   "prior_solution": {
-   "exists": "partial",
-   "found": "before attempt",
-   "where": "The Polish bureau wrote the letters over sheet 8 (p. 135) at the time; no reading of sheets 2-7 is known.",
-   "used": true
+   "exists": "in archive",
+   "found": "after reading",
+   "used": false,
+   "where": "The Polish cipher bureau deciphered the whole message in 1920: typed Russian text, CAW-WBH I.301.8.649/6 pp. 56-57 (found by Craig Vander Galien, issue #5398). Its pencil letters over sheet 8 (657/2 p. 135) were known from the start and used."
   },
   "inputs": [
    "images",
@@ -119,6 +119,21 @@
    ],
    "what": "Contributor: the groups under the 96 words in brackets read again on the scans: four figures corrected, one broken-off sending left out; 231 of 322 words exact (recounted in the review).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "Sheet 1 (I.301.8.654/2 p. 51, 20 groups) decoded with the same table: all 50 pairs have a value and the text joins sheet 2 in the middle of a word.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Compared with the bureau's Russian text of August 1920 as quoted in issue #5398: 58 damaged words settled, three supplied words dropped.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -137,10 +152,10 @@
    "matched control",
    "contemporary decipherment"
   ],
-  "fraction_read": 0.7174,
+  "fraction_read": 0.882,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 231 of 322 words exact in the output of the key.",
+  "fraction_read_source": "reading.md: 226 of 322 words exact in the output of the key, 58 more given by the bureau's Russian text of the same message.",
   "key_evidence": "The values from the glossed sheet 8 read the six sheets without a gloss.",
   "provenance": "contributed",
   "credits": [
@@ -156,6 +171,19 @@
     "note": "Transcription, key, reading and translation, with Google Gemini; MIT licence.",
     "date": "2026-12-26",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4288"
+   },
+   {
+    "who": "vandergalien",
+    "role": "identification",
+    "date": "2026-12-30",
+    "note": "Found sheet 1 and the bureau's Russian text, and compared them with the reading (with Google Gemini and Claude).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5398"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Letters over sheet 8; typed Russian text of the whole message, August 1920."
    }
   ],
   "texts": [
@@ -163,7 +191,7 @@
     "doc": [
      "telegram"
     ],
-    "label": "Sheets 2 to 8",
+    "label": "Sheets 1 to 8",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
@@ -171,24 +199,25 @@
     "language": "ru",
     "state": "read in part",
     "cipher_words": 322,
-    "holes": 91,
-    "read_share": 0.7174,
+    "holes": 38,
+    "read_share": 0.882,
     "floor_used": false,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4288 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-26",
-     "note": "Connected Russian from the first sheet to the last; the sense of nearly every sentence is clear. Three words in ten carry a wrong or missing letter, mostly one. Pairs formed again from the groups; scans not compared."
+     "note": "Connected Russian from the first sheet to the last; the sense of nearly every sentence is clear. Three words in ten carry a wrong or missing letter, mostly one. Pairs formed again from the groups; scans not compared. Recounted 30 Dec 2026 with sheet 1 and the bureau's text."
     },
-    "summary": "Moscow reproves Tashkent for a foreign policy of its own in Persia, Khiva, Afghanistan and towards England, and orders it to carry out the policy of the centre. The Viceroy of India is the example."
+    "summary": "Moscow reproves Tashkent for a foreign policy of its own in Persia, Khiva, Afghanistan and towards England, and orders it to carry out the policy of the centre. The Viceroy of India is the example.",
+    "note": "226 words exact by the key, 58 more given by the bureau's text of the same message, as quoted in issue #5398."
    }
   ],
   "gaps": [
    {
-    "item": "91 words with a wrong or missing letter",
+    "item": "38 words with a wrong or missing letter",
     "blocker": "illegible",
-    "detail": "slips of the sender or the operator, confirmed on the scans by the contributor"
+    "detail": "slips of the sender or the operator, in places the bureau's text leaves out"
    },
    {
     "item": "groups with a figure missed by the operator",
@@ -196,9 +225,9 @@
     "detail": "one reception known"
    },
    {
-    "item": "sheet 1",
-    "blocker": "needs-physical-access",
-    "detail": "not in this file"
+    "item": "the end of the message, after group 770",
+    "blocker": "illegible",
+    "detail": "not received; the bureau's text has it"
    }
   ],
   "notes": "No image in the repository. The scans are linked. No person has checked the reading."

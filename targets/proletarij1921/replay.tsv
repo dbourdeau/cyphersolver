@@ -1,0 +1,14 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+042-0868	c47 c02 c31 c68	alaparaaakaoaf	[##############]	unread
+042-0868	c67 c52 c27 c67 c88 c22	baarafaebaacaabe	[################]	unread
+042-0868	c78 c67	bcba	[####]	unread
+660-5-p29	c04 c40 c99 c81 c31 c16	aoaaaralapbeaaakaqap	[#####################]	unread
+660-5-p29	c57 c61 c31	ambcafak	[########]	unread
+660-5-p29	c72 c52 c27 c73 c43 c14 c03 c59 c23 c86 c32	aqarafaeamaaadaabgaaanaaambbbmacakaobc	[####################]	unread
+660-5-p29	c72 c52 c27 c73 c43 c14 c03 c59 c23 c86 c32	aqarafaeamaaadaabgaaanaaambbbmacakaobc	[##################]	unread
+660-5-p29	c57 c46 c61 c29 c04	ambcagafbbaoaa	[##############]	unread
+660-5-p29	c81 c59 c10 c77 c39 c61 c78 c67 c57 c78 c35	beaaamalafbhaeapafbcbaambcbcbb	[##################]	unread
+660-5-p29	c81 c59 c10 c77 c39 c61 c78 c67 c57 c78 c35	beaaamalafbhaeapafbcbaambcbcbb	[############]	unread
+660-5-p29	c02	araa	[#####]	unread
+660-5-p29	gap	{gap}	[##############]	no-value

@@ -406,6 +406,16 @@
       "kind": "verification",
       "what": "Review of issue #2170 (AI agent, for the maintainers): the groups of the issue decoded with the frozen table at shift 3, 162 of 178 pairs, letters equal the issue's. Folder build: pp. 39-40 of the PDF (hash equal to sources.tsv) compared tape by tape with the issue's groups (equal; the contributor's ? stand at 5/6 blends); replay.py extended with 6979 (shift 3); with the frozen table alone 10 exact words, 42 cipher words, 32 holes. The 17 opening groups were not tried against any table.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "reading",
+      "what": "Fuller texts of seven telegrams (issue #5355) with 58 = х and 13 = ф and a pair-cutting rule that restarts after a lost figure. The review ran them again: 175 of the 351 printed words stand in the key output (fuller_2026-12-30/check.py). The frozen table and the counted figure are unchanged.",
+      "result": "partial",
+      "technique": [
+        "beam/DP decoding",
+        "contextual inference"
+      ]
     }
   ],
   "outcome": {
@@ -490,6 +500,20 @@
         "date": "2026-12-13",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/2170",
         "note": "The 75 main groups with the 5/6 blends and the lost digit marked"
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "solution",
+        "date": "2026-12-30",
+        "note": "Fuller texts of 6979, 6980, 6991, 6993, 6999, 7000 and 7001 and the values 58 = х and 13 = ф (with Claude, Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5355"
+      },
+      {
+        "who": "lasry",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "His table for this cipher already has 58 = х and 13 = ф (reported in issue #5355; which came first is not known).",
+        "source": "https://www.ww1ciphers.com/code/soviet-natisk"
       }
     ],
     "texts": [

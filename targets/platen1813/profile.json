@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "target": "platen1813",
+ "title": "August von Platen, “Meines Lebens Kalender”, 1813 to 1816",
+ "documents": [
+  {
+   "id": "calendar",
+   "read": "read in part",
+   "shelfmark": "Bayerische Staatsbibliothek, Munich, Plateniana 64,b (bsb00107775), scans 1-49",
+   "date": "1813-1816",
+   "year": 1813,
+   "country": "Germany",
+   "language": "German",
+   "pages": 49,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1207,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.digitale-sammlungen.de/en/view/bsb00107775?page=3",
+    "image_quality": "good",
+    "notes": "Contributor's agent; every entry copied anew from the page images (36 scans) (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The alphabet backwards, with i and j as one letter: a is z, b is y, c is x, and so on; n stays n. Because it is the same in both directions, Platen often forgot to change a letter. Then he put a small stroke under it: read this letter as it stands. A stroke above a letter means: leave it out.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "during attempt",
+   "used": false,
+   "where": "A slip of the Munich library of about 1903 in the volume (scan 53) has the pairs A to H and the rule of the strokes, without a deciphered word. No reading in print or online was found (30 December 2026)."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "The contributor found the key on the calendar pages. A slip of the library at the end of the volume, of about 1903, gives the first eight letter pairs and the rule of the small strokes; it was found afterwards.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 189 of 199 words. Page images: every entry copied anew from the page images (36 scans). ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor found the key on the calendar pages. A slip of the library at the end of the volume, of about 1903, gives the first eight letter pairs and the rule of the small strokes; it was found afterwards.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9497,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "189 of 199 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "Fifty-one entries give plain German (one French), and the printed diaries of Platen confirm several of them: the news of Prince Wallerstein’s death on 3 November 1813, the acquaintance with Messerschmid, the English verses of October 1814. On 22 October 1813 the diary puts Platen in Ansbach with the prince, and so does the calendar."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5474",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5474)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "ten words with a slip of the pen: kalende[r], e[i]nen, Wiederseh[e]n, bewe[i]nte, ic[h], Bek[a]nntschaft, Sc[h]loss, Abre[i]se, nov[e]mber, Decembe[r]",
+    "blocker": "illegible",
+    "detail": "the sense is clear; the writer made the slip and there is no second copy"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "calendar",
+    "label": "the calendar, 51 entries",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "de",
+    "cipher_words": 199,
+    "holes": 10,
+    "read_share": 0.9497,
+    "summary": "Dates that mattered to the young Platen: first sight and last sight of friends, visits, deaths, his birthday, his first English verses.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5474 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "189 of 199 cipher words from the key; short complete German entries, one in French. No person has checked it."
+    }
+   }
+  ],
+  "first_break": "unpublished prior"
+ }
+}

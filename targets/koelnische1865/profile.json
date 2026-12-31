@@ -1,0 +1,359 @@
+{
+ "schema_version": 1,
+ "target": "koelnische1865",
+ "title": "Ludwig: four shifted 25-letter numeric personal notices in Kölnische Zeitung, November to December 1865",
+ "documents": [
+  {
+   "id": "1865-11-12",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 12 November 1865, p. 8 (ALTO9466732, ULB Bonn / zeitpunkt.nrw, ZDB 2719361-5)",
+   "year": 1865,
+   "date": "12 November 1865",
+   "country": "Germany (Prussia, Rhine Province)",
+   "route": "Ludwig -> unnamed recipient",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1865-11-12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ULB Bonn, zeitpunkt.nrw native IIIF crop (1121 x 854 px, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from the native zeitpunkt.nrw scan, the second completely blind (work/readers.tsv); 100% agreement on all 29 cipher numbers."
+   }
+  },
+  {
+   "id": "1865-11-13",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 13 November 1865, p. 6 (ALTO9466740, ULB Bonn / zeitpunkt.nrw, ZDB 2719361-5)",
+   "year": 1865,
+   "date": "13 November 1865",
+   "country": "Germany (Prussia, Rhine Province)",
+   "route": "L. (Ludwig) -> unnamed recipient",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 12,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1865-11-13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ULB Bonn, zeitpunkt.nrw native IIIF crop (826 x 983 px, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from the native zeitpunkt.nrw scan, the second completely blind (work/readers.tsv); 100% agreement on all 22 cipher numbers."
+   }
+  },
+  {
+   "id": "1865-12-07",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 7 December 1865, p. 6 (ALTO9466902, ULB Bonn / zeitpunkt.nrw, ZDB 2719361-5)",
+   "year": 1865,
+   "date": "7 December 1865",
+   "country": "Germany (Prussia, Rhine Province)",
+   "route": "Ludwig -> unnamed recipient",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 86,
+    "distinct": 21,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1865-12-07.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ULB Bonn, zeitpunkt.nrw native IIIF crop (940 x 840 px, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from the unclipped native zeitpunkt.nrw scan, the second completely blind (work/readers.tsv); 100% agreement on all 86 cipher numbers."
+   }
+  },
+  {
+   "id": "1865-12-12",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 12 December 1865, p. 8 (ALTO9466940, ULB Bonn / zeitpunkt.nrw, ZDB 2719361-5)",
+   "year": 1865,
+   "date": "12 December 1865",
+   "country": "Germany (Prussia, Rhine Province)",
+   "route": "Ludwig -> unnamed recipient",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or found elsewhere."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 14,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1865-12-12.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ULB Bonn, zeitpunkt.nrw native IIIF crop (1247 x 1173 px, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from the native zeitpunkt.nrw scan, the second completely blind (work/readers.tsv); 100% agreement on all 23 cipher numbers."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Linear shifted numeric substitution on the 25-letter German alphabet with i=j (a = 5, b = 6, ..., w = 26, ..., z = 29), dot-separated with em-dash word boundaries.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice",
+  "notes": "Non-cyclic linear shift +4 over the 25-letter German alphabet (a=5..z=29, i=j=13); 21 of 25 codes occur across the four pure-ciphertext notices."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, issues and pull requests, external cipher repositories, Kölnische Zeitung (1850-1875), and the web on 30 December 2026; no earlier reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (blind second transcription, strict counts). AI agents searched Deutsches Zeitungsportal (DDB), fetched native ULB Bonn zeitpunkt.nrw scans, transcribed, solved, checked and packaged. No person has compared the letters with the scan yet.",
+  "tools": [
+   "Deutsches Zeitungsportal public Solr API (api.deutsche-digitale-bibliothek.de)",
+   "ULB Bonn IIIF image service (zeitpunkt.nrw)",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents (search, first transcription, blind second transcription, ciphertext-only key recovery, reading and verification)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Full-text Deutsches Zeitungsportal (DDB) sweep for shifted 25-letter (i=j) numeric German personal notices located 12 November 1865 in Kölnische Zeitung; targeted sibling sweeps across 1850-1875 located 13 November, 7 December, and 12 December 1865.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Exhaustive ciphertext-only search (derive_key.py) over forward and reversed 25- and 26-letter arithmetic numeric alphabets across offsets 0..25 using de-modern order-4 LM recovered de25_noj_fwd_a5 uniquely (-2.2365 vs runner-up -6.5545).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI transcriptions from the four native zeitpunkt.nrw IIIF crops, the second completely blind (work/readers.tsv); 100% agreement across all 160 cipher numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 28 of 29 cipher words (96.6%) and 160 of 160 printed cipher numbers (100.0%) match key.tsv, with 1 single-letter omission (So[nn]tag) and 0 unmarked differences; control.py (5,000 shuffled keys, de-modern order-4 LM) gives z=8.43 (0/5000).",
+   "result": "worked",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 160 read tokens, 21 types, de-modern order 4: reading -2.236 per letter; random keys -7.380 (z 8.1, p 0.005); shuffled refit mean -4.251 (z 23.9); annealer power -4.073. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-30",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 160,
+   "types": 21,
+   "tokens_per_type": 7.62,
+   "score": -2.236,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.38,
+     "sd": 0.636,
+     "max": -5.782,
+     "z": 8.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.251,
+     "sd": 0.084,
+     "max": -4.137,
+     "z": 23.9,
+     "p": 0.1429
+    }
+   },
+   "power": -4.073,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.236; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.073"
+  },
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Fixed linear shifted 25-letter (i=j) numeric substitution (a=5..z=29) recovered directly from the ciphertext without any key sheet or crib (derive_key.py).",
+  "key_evidence": "One parameterless rule yields connected 1865 Cologne German across all four pure-ciphertext notices: 28 of 29 cipher words (96.6%) and 160 of 160 printed cipher numbers match key.tsv.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9655,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "28 of 29 cipher words (0.9655) and 160 of 160 printed cipher numbers (1.0000) match key.tsv straight from the native scans (decode.py --check, docs/_replay.py --check); 1 single-letter omission (So[nn]tag on 7 Dec 1865).",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Andrew Beling, with AI agents: discovery in Deutsches Zeitungsportal (DDB / ULB Bonn zeitpunkt.nrw), blind-checked transcription of all four notices, ciphertext-only key recovery, readings and translations."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "So[nn]tag (7 December 1865, word 6): 1 word",
+    "blocker": "needs-physical-access",
+    "detail": "printed with a single 17 (n) on the native zeitpunkt.nrw scan (22. 18. 17. 23. 5. 11 -> Sontag); only the original handwritten advertisement slip submitted to Kölnische Zeitung (not known to survive) could distinguish writer spelling from compositor omission"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1865-11-12", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Greeting from Ludwig. 5 of 5 cipher words."},
+    "label": "Kölnische Zeitung, 12 November 1865 (p. 8)",
+    "transcription": "transcription_1865-11-12.txt",
+    "decryption": "decryption_1865-11-12.txt",
+    "reading": "reading_1865-11-12.md",
+    "translation": "translation_1865-11-12.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Sends warm greetings signed formally from your Ludwig.",
+    "note": "5 of 5 cipher words (29 numbers) match key.tsv; 0 slips."
+   },
+   {
+    "doc": "1865-11-13", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks why no letter comes. 5 of 5 cipher words."},
+    "label": "Kölnische Zeitung, 13 November 1865 (p. 6)",
+    "transcription": "transcription_1865-11-13.txt",
+    "decryption": "decryption_1865-11-13.txt",
+    "reading": "reading_1865-11-13.md",
+    "translation": "translation_1865-11-13.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Asks whether he is receiving no letter, signed L.",
+    "note": "5 of 5 cipher words (22 numbers) match key.tsv; 0 slips."
+   },
+   {
+    "doc": "1865-12-07", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Plan for the theatre and a sign at the window. Full sentences; 14 of 15 cipher words, one letter missing (floor)."},
+    "label": "Kölnische Zeitung, 7 December 1865 (p. 6)",
+    "transcription": "transcription_1865-12-07.txt",
+    "decryption": "decryption_1865-12-07.txt",
+    "reading": "reading_1865-12-07.md",
+    "translation": "translation_1865-12-07.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.9333,
+    "cipher_words": 15,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "Reports everything is arranged at Fraeulein Schulz's, asks about Sunday theater, and instructs to nod yes or shake no at the window (Dein Ludwig).",
+    "note": "14 of 15 cipher words (86 numbers) match key.tsv; 1 omission slip (So[nn]tag, short-text floor)."
+   },
+   {
+    "doc": "1865-12-12", "reading_review": {"grade": "A", "by": "PR review of #5499 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Asks if the letter arrived. 4 of 4 cipher words."},
+    "label": "Kölnische Zeitung, 12 December 1865 (p. 8)",
+    "transcription": "transcription_1865-12-12.txt",
+    "decryption": "decryption_1865-12-12.txt",
+    "reading": "reading_1865-12-12.md",
+    "translation": "translation_1865-12-12.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Asks whether a letter was received, signed Dein Ludwig.",
+    "note": "4 of 4 cipher words (23 numbers) match key.tsv; 0 slips."
+   }
+  ]
+ }
+}

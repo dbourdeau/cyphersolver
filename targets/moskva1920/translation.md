@@ -16,7 +16,7 @@ Translation of `reading_2026-12-26.md` (`agp1p7`, 26 December 2026), covering al
 
 ### P4c
 The aviation units, bases, and trains are transferred in full complement to the subordination of the Chief of the Air Fleet of the Southwestern Front.
-(d) (enciphered `м` for `г`) The Directorate of the Army Armoured Department is to be disbanded by order of the Chief of Armoured Units; personnel and property are to enter as reinforcements into the company attached to the Directorate of Armoured Units of the Front.
+(d) The Directorate of the Army Armoured Department is to be disbanded by order of the Chief of Armoured Units; personnel and property are to enter as reinforcements into the company attached to the Directorate of Armoured Units of the Front.
 
 ### P4d_S5
 The army's armoured trains and armoured-car detachments are to be transferred to the disposal of the Chief of the Front Armoured Department.

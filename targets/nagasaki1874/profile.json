@@ -185,14 +185,15 @@
       "known plaintext"
     ],
     "attack": "published key",
-    "human_role": "Andrew Beling directed the work and checked upstream overlap. Sol transcribed, read and translated the four documents. A separate Sol session verified the images independently.",
+    "human_role": "Andrew Beling directed the work and checked upstream overlap. AI agents transcribed, read and translated the four documents, and a separate AI session verified the images independently. No person has checked the readings against the images.",
     "models": [
       "Sol (high)"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-30",
     "tools": [
-      "replay.py"
+      "replay.py",
+      "recount.py"
     ]
   },
   "solution": [
@@ -228,6 +229,15 @@
       ],
       "what": "The clear version of no. 49 and the two near-parallel Sanjō wires establish the readings alongside the differences left by the key.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Recount after Daniel Bourdeau's decisions in PR #4889 and PR #4993: a word spoilt by the clerk counts as read when a contemporary gloss beside the cipher or a clear copy of the same message gives it. All three held words (saigo49 groups 1–6 and 7–11; sanjo6_to_okuma groups 20–24) stand in the contemporary kana glosses (clear_words_2026-12-30.tsv, recount.py --check): 34 of 34 cipher words (1.000), 31 of 34 (0.912) by the key alone.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -240,10 +250,10 @@
     "contribution": [
       "transcription"
     ],
-    "fraction_read": 0.911765,
+    "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "words.tsv and replay.py: 31 of 34 cipher words. Three words needing period glosses are held out of the numerator. Alternate no. 49 copy excluded.",
+    "fraction_read_source": "recount.py --check: 34 of 34 cipher words across the four primary witnesses (1.000): 31 of 34 (0.912) exact from key.tsv alone (words.tsv, replay.py) and 3 words given by the contemporary kana glosses beside the cipher pairs (clear_words_2026-12-30.tsv). Alternate no. 49 copy excluded.",
     "provenance": "mixed",
     "verification": [
       "key confirms",
@@ -312,10 +322,11 @@
         "language": "ja",
         "state": "read in part",
         "summary": "Saigō asks for two merchant vessels in addition to the Ōsaka Maru and a prompt answer if unavailable.",
-        "read_share": 0.5,
+        "read_share": 1.0,
         "cipher_words": 4,
-        "holes": 2,
-        "cipher_markup": "⟦⟧"
+        "holes": 0,
+        "cipher_markup": "⟦⟧",
+        "note": "4 of 4: 2 of 4 (0.500) by key.tsv alone, and 2 words (ヲフサカマル, シヤウセン) by the contemporary kana glosses on frame 1 and clear copy on frame 2 (clear_words_2026-12-30.tsv)."
       },
       {
         "doc": "sanjo_to_okubo",
@@ -360,10 +371,11 @@
         "language": "ja",
         "state": "read in part",
         "summary": "Sanjō relays much the same request to Ōkuma. The period gloss and the earlier wire clarify a mismatch in the digits.",
-        "read_share": 0.909091,
+        "read_share": 1.0,
         "cipher_words": 11,
-        "holes": 1,
-        "cipher_markup": "⟦⟧"
+        "holes": 0,
+        "cipher_markup": "⟦⟧",
+        "note": "11 of 11: 10 of 11 (0.909) by key.tsv alone, and 1 word (チチヤクノ) by the contemporary kana gloss on frame 8 (clear_words_2026-12-30.tsv)."
       },
       {
         "doc": "okuma127",
@@ -392,12 +404,9 @@
     ],
     "gaps": [
       {
-        "item": "The compact group 10 in the primary no. 49 is provisionally 56. Both witnesses have 66 at group 3. The origin of the differences with the glosses is open.",
-        "blocker": "workable"
-      },
-      {
-        "item": "No. 6 retains a repeated 18 and the anomalous 39. The transmitted form has not been located.",
-        "blocker": "workable"
+        "item": "Origin of the three digit slips in the office copies (no. 49 groups 3 and 10; no. 6 repeated 18 and anomalous 39)",
+        "blocker": "needs-physical-access",
+        "detail": "The transmitted telegraph forms have not been located. All three words themselves are given by the contemporary kana glosses beside the cipher pairs (clear_words_2026-12-30.tsv)."
       }
     ],
     "key_evidence": "Yanagiwara Sakimitsu’s independent April grid (Waseda i14_a0133) and Ōno’s published edition supply the code values. The period glosses and the frame 2 clear copy supply separate comparison evidence."

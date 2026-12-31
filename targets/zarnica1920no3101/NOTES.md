@@ -1,6 +1,6 @@
 # Odesa Cheka to Stalin, Rakovsky, Mantsev, Dzerzhinsky and Chicherin, ZARNICA telegram no. 3101, 3 May 1920
 
-Status: in progress. Read in part from the decipherment made by the Polish Cipher Bureau in 1920: 52 of 79 words (65.8%) stand whole in the cipher as received.
+Status: in progress. Read in part from the decipherment made by the Polish Cipher Bureau in 1920: 56 of 79 words (70.9%) stand whole in the cipher as received.
 
 ## The document
 
@@ -14,9 +14,11 @@ addressees; the end in clear gives the date, no. 3101 and "redeus" (Stanislav Re
 ## Key
 
 `key.tsv`: two digits for a letter or a syllable, 85 for a space. The Bureau's own values, from its pencil interlinear on
-another telegram, ZARNICA no. 9, I.301.8.655, part 5, [PDF p. 23](https://web.archive.org/web/20200704035623id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_5.pdf#page=23). Five values are not on that page and were set from
-the typed text of this telegram: 03 ча, 07 ш, 36 ба, 71 ии, 95 бе. `python decode.py` applies only the interlinear values
-and checks `decryption.txt`.
+another telegram, ZARNICA no. 9, I.301.8.655, part 5, [PDF p. 23](https://web.archive.org/web/20200704035623id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_5.pdf#page=23). Two values rest on the typed text of this telegram alone: 36 ба, 71 ии.
+Five other telegrams (issue #5488 and pull request #5487, 30 December 2026) confirm 03 ча and 95 бе, correct 07 to лу (it was
+set as ш from one word here, ПРО[07]У, where 67 was received as 07) and 19 to об (the interlinear has к over an 18
+received as 19), and add 13 values; 46 and 76 stand in one of them only. 37 is open. `python decode.py` applies all values
+but 36 and 71 and checks `decryption.txt`.
 
 ## Reading
 
@@ -24,8 +26,11 @@ and checks `decryption.txt`.
 
 | Count | Words |
 |---|---|
-| As received, values from the interlinear only (the count used here) | 52 of 79 (65.8%) |
-| Holes: a damaged group or word space, one of the five values set from the typed text, or lost letters | 27 |
+| As received, values from the interlinear or from other telegrams (the count used here) | 56 of 79 (70.9%) |
+| As received, values from the interlinear only (the count before issue #5488) | 52 of 79 (65.8%) |
+| Holes: a damaged group or word space, one of the two values set from the typed text, or lost letters | 23 |
+
+The four added words are НАЧАЛЬНИК (twice), БЕРЕГОВЫХ and ЧАСА.
 
 The contributor compares 76 words: 55 as received, 62 with the five values, 76 after ten repaired groups. The review ran
 the contributor's script and got the same figures. The three words of difference from 55 are ТРИ, sent twice as РИ, and ПРИКАЗ(Ы), whose last digit is lost: holes here.
@@ -44,13 +49,13 @@ Ochakov; whether it is the same event is open. The review has not checked that l
 
 ## Remaining gaps
 
-- Five key values (03, 07, 36, 71, 95) rest on the typed text of this telegram - blocker: workable; look for them in the other ZARNICA telegrams and worksheets.
+- Two key values (36, 71) rest on the typed text of this telegram - blocker: no-key-material; the five other telegrams of pull request #5487 have no whole word with them.
 - Repaired groups and broken digits - blocker: workable; the review compared sheet 2 (PDF p. 38) with the transcription: every group agrees, so the five repaired groups there are errors of the strips. Sheets 1 and 3 are not compared.
 - About three groups lost to interference, and two broken pairs before ДИВИЗИИ - blocker: illegible; no second reception known.
 
 ## Escalation
 
-- [x] siblings - the interlinear on ZARNICA no. 9 gives the key; other ZARNICA telegrams not yet used for the five values.
+- [x] siblings - the interlinear on ZARNICA no. 9 gives the key; five other ZARNICA telegrams used for the values (issue #5488).
 - [x] clear-pages - heading and end in clear transcribed.
 - [x] known-keys - the Bureau's table.
 - [ ] print - no publication found by the contributor on the web; printed Soviet collections not checked.
@@ -61,5 +66,6 @@ Ochakov; whether it is the same event is open. The review has not checked that l
 
 The Polish Cipher Bureau, 1920: key and decipherment (typed text signed by Lt Kowalewski). Andrew Sabo (Sydney), with
 Claude: transcription, decode, comparison, reading and translation (issue #3844, 25 December 2026; text CC BY 4.0, code
-MIT). Daniel Bourdeau and Cyphersolver: catalogue entry, and the match of cipher, key and typed text on 23 December 2026
+MIT). Craig Vander Galien, with Gemini and Claude: key
+corrected (issue #5488, 30 December 2026). Daniel Bourdeau and Cyphersolver: catalogue entry, and the match of cipher, key and typed text on 23 December 2026
 (`research/hunt_2026-12-23/wbh_z1`). The scans belong to the archive and are not licensed with this folder.

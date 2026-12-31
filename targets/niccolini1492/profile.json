@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "target": "niccolini1492",
+ "title": "Angelo Niccolini to Piero de’ Medici, Pavia and Vigevano, August 1492 to January 1493",
+ "documents": [
+  {
+   "id": "doc42",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP), LXXIV, doc. 42, c. 90r",
+   "date": "1492-08-03",
+   "year": 1492,
+   "country": "Italy",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 94,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=81477",
+    "notes": "Contributor's agent; not compared with the image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "doc49",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP), LXXIV, doc. 49, c. 104r",
+   "date": "1492-08-20",
+   "year": 1492,
+   "country": "Italy",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=81503",
+    "notes": "Contributor's agent; not compared with the image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "doc81",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP), LXXIV, doc. 81, c. 177r",
+   "date": "1492-12-21",
+   "year": 1492,
+   "country": "Italy",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 37,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=81651",
+    "notes": "Contributor's agent; not compared with the image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "doc90",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato (MAP), LXXIV, doc. 90, c. 200r",
+   "date": "1493-01",
+   "year": 1493,
+   "country": "Italy",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=81697",
+    "notes": "Contributor's agent; not compared with the image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Letters and small figures, each for one letter; most letters have two or three signs. Three signs stand for et, che and per, four signs mean nothing (one of them is three strokes with a bar), and numbers stand for persons. The alphabet is that of the Milan key sheet of 1494 (milan1494), but the person numbers differ: here 22 is Lord Ludovico (Sforza), in 1494 it is the lord of Pesaro.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in print was found. Malcolm McBratney read these passages in part with the key of 1494 (el re di Francia ... dal governo [22] ... e apto ad governare lui per non), and withdrew his readings after a strict blind test (PR #797). Brice Dudout tested another key on Niccolini’s glossed letters (PR #830); it failed."
+  },
+  "attack": "known plaintext",
+  "inputs": [
+   "transcription",
+   "known plaintext",
+   "cleartext context",
+   "images"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Key built by the contributor from words that Niccolini’s own letter MAP LXXIV doc. 72 has written over the signs, and compared by the contributor with the key sheet MAP LXXII doc. 183.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 39 of 45 words. Page images: We did not open the images of the archive in Florence, because its terms do not allow automatic access. The signs were compared with Malcolm McBratney’s blind copy of November 2026 (targets/milan1494/niccolini/blind): it agrees in nearly every sign; the differences that change a word are counted as holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key built by the contributor from words that Niccolini’s own letter MAP LXXIV doc. 72 has written over the signs, and compared by the contributor with the key sheet MAP LXXII doc. 183.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8667,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "39 of 45 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The key was built from another letter and gives connected Italian in doc. 42. Malcolm McBratney’s blind copy of the four passages (November 2026, milan1494/niccolini/blind/) was made without this key: sign for sign it gives nearly the same text."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5389",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5389)."
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "date": "2026-11-19",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/797",
+    "note": "Blind copy of the four passages and a first partial decode with the key of 1494."
+   },
+   {
+    "who": "dudout",
+    "role": "historical research",
+    "date": "2026-11-20",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/830",
+    "note": "Tested key no. 25 of Gabbrielli on the glossed letters."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "historical research",
+    "date": "2026-11",
+    "note": "Work on the Milan key sheet of 1494 (milan1494), which has the same alphabet."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "doc. 42: number 9, a person",
+    "blocker": "open-codes",
+    "detail": "perhaps King Ferrante of Naples; it is also in docs. 35 and 72, but without a sure clear word"
+   },
+   {
+    "item": "doc. 42: number 20, a person",
+    "blocker": "open-codes",
+    "detail": "by the sense Duke Gian Galeazzo Sforza"
+   },
+   {
+    "item": "apto twice, messer, Ponzo: one sign each",
+    "blocker": "illegible",
+    "detail": "the images online are 1272 pixels wide; the original or a larger image would settle the bar of the p"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "doc42",
+    "label": "3 August 1492 (doc. 42)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "it",
+    "cipher_words": 30,
+    "holes": 4,
+    "read_share": 0.8667,
+    "summary": "Someone urges the King of France to remove Ludovico Sforza from the government of Milan; the King wants to know first whether [20] can govern by himself.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5389 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "26 of 30 cipher words from the key; connected Italian; two persons are open and one letter is missing twice. No person has checked it."
+    }
+   },
+   {
+    "doc": "doc49",
+    "label": "20 August 1492 (doc. 49)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "it",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.6667,
+    "summary": "Messer Giovan Angelo came to see the envoy.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5389 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "2 of 3 cipher words from the key; a name in a clear sentence; one sign of messer is disputed. No person has checked it."
+    }
+   },
+   {
+    "doc": "doc81",
+    "label": "21 December 1492 (doc. 81)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "it",
+    "cipher_words": 8,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Ludovico Sforza has less part in the embassy of obedience to the Pope than it seems.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5389 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "8 of 8 cipher words from the key; a clear short sentence. No person has checked it."
+    }
+   },
+   {
+    "doc": "doc90",
+    "label": "January 1493 (doc. 90)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "it",
+    "cipher_words": 4,
+    "holes": 1,
+    "read_share": 0.75,
+    "summary": "A name: Brother Domenico da Ponzo, the preacher.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5389 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "3 of 4 cipher words from the key; a name of a known preacher; its first sign is disputed. No person has checked it."
+    }
+   }
+  ]
+ }
+}

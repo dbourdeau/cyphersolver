@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "target": "wintermaerchen1885",
+ "title": "Wintermärchen: a number notice in the Fremden-Blatt, Vienna, 10 October 1885",
+ "documents": [
+  {
+   "id": "1885-10-10",
+   "read": "read",
+   "shelfmark": "Österreichische Nationalbibliothek, ANNO, Fremden-Blatt (Vienna), 10 October 1885, p. 24",
+   "date": "10 October 1885",
+   "year": 1885,
+   "country": "Austria-Hungary",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 72,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://data.onb.ac.at/ANNO/fdb18851010?seite=24",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numbers in no order; 25 is ST and 26 is CH.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository and none in it for these headings; a short web search on 30 December 2026 found none."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Key found by the contributor: Numbers in no order; 25 is ST and 26 is CH.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 16 of 17 words. 0 of 1 notice(s) compared with the page image.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone. The same 20 values give two whole German sentences. Kommen and kommt, liebenden and Liebling share their numbers, and the two dates in clear fit.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9412,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "16 of 17 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The same 20 values give two whole German sentences. Kommen and kommt, liebenden and Liebling share their numbers, and the two dates in clear fit."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5540",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5540)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "10 October 1885: Kü[ss]e",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1885-10-10",
+    "label": "10 October 1885",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 17,
+    "holes": 1,
+    "read_share": 0.9412,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5540 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "16 of 17 cipher words from the key; connected German sentences. No person has checked it."
+    },
+    "summary": "He cannot come on the 16th; the boss is due on the 20th."
+   }
+  ]
+ }
+}

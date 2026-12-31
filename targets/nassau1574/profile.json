@@ -363,51 +363,70 @@
    ],
    "what": "Original contemporary Key B key sheet located in Hessisches Hauptstaatsarchiv Wiesbaden (HHStAW Abt. 171 Nr. K 569, S. 11-13; also S. 16; full transcription in k569_key_b_pp11_13_16.txt), resolving 271 = Gueldres and attesting 291 = Nurnberg on S. 12 (marked [?Nurnberg] as a hole in 5549_ps due to the naval context, possibly a scribal slip for 241 Zelande or interference from Key A 291 Strasburgk). WVO 5549_ps rises from 47/50 (94.0%) to 48/50 (96.0%, read).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The key sheet of the time that Kosuke Hatai found (HHStAW Abt. 171 Nr. K 569, S. 12-13) applied to the open names of Louis's letters: 170 le duc Casimir, 184 Schomberg, 205 pais bas (4610), 204 Italie (4611), 279 Liège, 314 chasteau (4612). 175 is on it too, but in 4611 its last figure is under a stain and the word stays a hole. Counts: 4610 253 of 265, 4611 238 of 240, 4612 279 of 280, 4616 unchanged. No scan opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 3322 tokens, 166 types, fr-1600-letters order 4: reading -2.047 per letter; random keys -5.735 (z 17.2); key annealed onto shuffled ciphertext best -3.523 (mean -3.554, z 52.3); annealer on the real text -3.1. Verdict: pass.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "model": "fr-1600-letters",
    "file": "validation.tsv",
-   "tokens": 3318,
-   "types": 162,
-   "tokens_per_type": 20.48,
-   "score": -2.04,
+   "tokens": 3322,
+   "types": 166,
+   "tokens_per_type": 20.01,
+   "score": -2.047,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -5.753,
-     "sd": 0.24,
-     "max": -5.153,
-     "z": 15.5,
+     "mean": -5.735,
+     "sd": 0.214,
+     "max": -4.949,
+     "z": 17.2,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.579,
-     "sd": 0.019,
-     "max": -3.565,
-     "z": 82.1,
+     "mean": -3.554,
+     "sd": 0.029,
+     "max": -3.523,
+     "z": 52.3,
      "p": 0.1429
     }
    },
-   "power": -2.961,
+   "power": -3.1,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.039; polyphony 0.001; 17 unread tokens left out; covers 4610, 4611 and 4616, not 4612"
+   "notes": "claimed per-occurrence score -2.046; polyphony 0.001; 13 unread tokens left out; covers 4610, 4611 and 4616, not 4612; annealer on the real text from random keys reached -3.1"
   },
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "A known key rebuilt from letters of the same brothers that were deciphered at the time; not a break. The solution is Gustav Fagerlind's (issue #3100); the texts of 4610, 4611 and 4616 are an independent second reading, that of 4612 is his own. Every word counted comes from that key. The letters of 2 July 1573 (237 of 240 words) and 6 March 1574 (275 of 280) are read; the other two are at 94.3% and 93.8%.",
+  "method_basis": "A known key rebuilt from letters of the same brothers that were deciphered at the time; not a break. The solution is Gustav Fagerlind's (issue #3100); the texts of 4610, 4611 and 4616 are an independent second reading, that of 4612 is his own. Every word counted comes from that key. The letters of 2 July 1573 (238 of 240 words) and 6 March 1574 (279 of 280) are read; that of 3 June 1573 is at 95.5% since the key sheet gave three names (30 Dec 2026), that of 12 April 1574 at 93.8%.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.968,
+  "fraction_read": 0.977,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "877 of 906 cipher words by count_words.py (COUNTS.json: 548/570), check_4612.py (COUNTS_4612.json: 275/280), and check_11563.py (COUNTS_11563.json: 6/6 in 5551, 48/50 in 5549_ps); a word with a lost, wrong or inferred part is a hole.",
+  "fraction_read_source": "885 of 906 cipher words by count_words.py (COUNTS.json: 552/570), check_4612.py (COUNTS_4612.json: 279/280), and check_11563.py (COUNTS_11563.json: 6/6 in 5551, 48/50 in 5549_ps); a word with a lost, wrong or inferred part is a hole.",
   "verification": [
    "key confirms",
    "statistical test",
@@ -415,12 +434,12 @@
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
-  "key_evidence": "One table for both readings, key.tsv: source, evidence, certainty and supplier of each value. 170, 175 and 184 are probable, 204 and 205 open; none of the five is used in the counts. Orange's answer of 17 June 1573 (Groen IV, 157) repeats the cipher words of the letter of 3 June almost word for word.",
+  "key_evidence": "One table for both readings, key.tsv: source, evidence, certainty and supplier of each value. 170, 175, 184, 204, 205, 279 and 314 come from the key sheet of the time (HHStAW Abt. 171 Nr. K 569, read by an AI agent, not checked by a person); all seven had been proposed from the sense, in these notes, before the sheet was found. Orange's answer of 17 June 1573 (Groen IV, 157) repeats the cipher words of the letter of 3 June almost word for word.",
   "gaps": [
    {
-    "item": "5 name numbers: 170, 184, 205 in 4610; 17[5], 204 in 4611",
-    "blocker": "no-key-material",
-    "detail": "No clear decipherment for them in any letter seen: the gloss over 175 (WVO 4497) is cut off, the note over 184 (5552) is pale, undated and has another first name. The key sheet or another deciphered letter would settle them."
+    "item": "4611: 17[5], a name number with its last figure under a stain",
+    "blocker": "needs-physical-access",
+    "detail": "The key sheet has 175 conte de Schwartzenburg, which fits; the figure itself cannot be read. The original or a better scan."
    },
    {
     "item": "4610: 8 words at a fold, a hole or under a paper flap",
@@ -441,11 +460,6 @@
     "item": "5 words with a slip of the writer: [p]rinces, [t]ravail[l]e, guerr[e], [r]eligion (4610), nou[s] (4616)",
     "blocker": "needs-physical-access",
     "detail": "Only another copy of the letter could show them right."
-   },
-   {
-    "item": "2 name numbers in 4612: 279 (three times), 314",
-    "blocker": "no-key-material",
-    "detail": "No decipherment seen. The sense gives Liege and chasteau; the key sheet or another deciphered letter would settle them."
    },
    {
     "item": "4612: ma[r]cher, a doubtful figure",
@@ -502,9 +516,9 @@
     "translation": "translation_4610.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.943,
+    "read_share": 0.955,
     "cipher_words": 265,
-    "holes": 15,
+    "holes": 12,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #3304 (AI agent, for the maintainers); not a person",
@@ -512,7 +526,7 @@
      "date": "2026-12-23",
      "note": "Read in full: connected French, with the open words marked; 250 of 265 words by the count rerun. English follows. Scan not opened."
     },
-    "summary": "The French offer as Fregoso tells it: money, with no obligation asked of Orange or the country, if the Elector Palatine will press Queen Elizabeth to marry the duke of Alençon and let a prince, by inference Duke John Casimir, enter French service. The Landgrave's work for a peace through the Emperor, the election in Poland, and offers of troops for Holland.",
+    "summary": "The French offer as Fregoso tells it: money, with no obligation asked of Orange or the country, if the Elector Palatine will press Queen Elizabeth to marry the duke of Alençon and let Duke John Casimir enter French service. The Landgrave's work for a peace through the Emperor, the election in Poland, and offers of troops for Holland.",
     "clear_markup": "{}"
    },
    {
@@ -524,9 +538,9 @@
     "translation": "translation_4611.md",
     "language": "fr",
     "state": "read",
-    "read_share": 0.988,
+    "read_share": 0.992,
     "cipher_words": 240,
-    "holes": 3,
+    "holes": 2,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3304 (AI agent, for the maintainers); not a person",
@@ -546,9 +560,9 @@
     "translation": "translation_4612.md",
     "language": "fr",
     "state": "read",
-    "read_share": 0.982,
+    "read_share": 0.996,
     "cipher_words": 280,
-    "holes": 5,
+    "holes": 1,
     "reading_review": {
      "grade": "A",
      "by": "PR review of #3329 (AI agent, for the maintainers); not a person",

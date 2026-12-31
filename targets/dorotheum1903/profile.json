@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "wien-museum-304524",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Wien Museum 304524 (online object 2812336; Bonartes PKdM_2024.11.29)",
       "date": "15 Jun 1903",
       "year": 1903,
@@ -160,7 +160,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Decade-marked A1Z26 numerical key (base 1-10 + 10*n_x) recovered from Margin 1 Training slice alone (94 tokens), frozen, and validated on the unseen 31-token Margins 2-3 holdout.",
@@ -237,7 +237,8 @@
         "reading_section": "Recto Margins",
         "translation": "translation.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "read_share": 0.905,
         "cipher_words": 21,
         "holes": 2,

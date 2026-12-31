@@ -14,7 +14,7 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 
 | ID | Scans | Use | Strict / words | Holes | State | Subject |
 |---|---|---|---:|---:|---|---|
-| S09 | [M316-042-0864.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0864.jpg) | train | 4/11 | 7 | decoded, not read | Short request. The verb, name and posting are conjectural. Only прошу срочно and для работы have strict support. |
+| S09 | [M316-042-0864.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0864.jpg) | train | 6/12 | 6 | read in part | Request to send Comrade Yanel urgently for work as head of information (завинформ). тов and Янеля counted from 30 Dec 2026 (key-verified with George Lasry's reading); the verb, как and the number are one-letter restorations. |
 | S12 | [M316-042-0961.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0961.jpg) | train | 6/16 | 10 | read in part | The reply quotes 409 and distinguishes establishment from strength. The exact wording of the question is damaged. |
 | S14 | [M316-042-1261.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1261.jpg) | train | 5/14 | 9 | decoded, not read | Short fragment. Sikorski and Unszlicht occur, but their relationship in this sentence is unclear. |
 | S17 | [M316-043-0431.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-043/M316-043-0431.jpg) [M316-043-0432.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-043/M316-043-0432.jpg) | train | 27/56 | 29 | read in part | A report on Polish policy, groups in Kovno and a four-month dissolution of the Sejm. Vilna and Piłsudski are tentative. |
@@ -25,7 +25,7 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 | 9030 | [660/5 pp. 55–56](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=55) | known key | 8/18 | 10 | read in part | Berzin (10 June, № 248) asks Lutovinov for a specimen of half-verst maps because the Staff refuses to accept them beforehand. |
 | 9004 | [660/2 p. 43](https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=43) [660/3 pp. 42–43](https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=42) | known key | 7/17 | 10 | read in part | Brodowski (internal № 35) asks urgently which army Moscow’s telegram 494 is inquiring about. |
 
-Across the seven texts read in part **84 of 194 estimated cipher words** (43.3%), 110 holes. This includes strict occurrences inside fragments. The three texts decoded, not read (S09, S14, 044-0821; 41 words, 14 of them strict) are left out of both figures. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
+Across the eight texts read in part **90 of 206 estimated cipher words** (43.7%), 116 holes (84 of 194 in seven texts before S09 was read in part on 30 Dec 2026). This includes strict occurrences inside fragments. The two texts decoded, not read (S14, 044-0821; 30 words, 10 of them strict) are left out of both figures. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
 
 ## Key and method
 
@@ -104,7 +104,7 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 
 - 9030 - blocker: illegible. Five single-group reception or copyist slips on the sole surviving copy obscure four words, and three-digit 709. lies inside the unparsed five-group closing null block.
 - 9004 - blocker: illegible. Both copies transmit 8679 (четюре); primary p. 43 transmits 5415 1564 (имкои) where typed 660/3 p. 42 transmits 5416 7581 (какои) but has edge tears and omits 8685; opening five-group and closing four-group null blocks remain unparsed.
-- S09 and S14 - blocker: too-short. No longer copy resolves the name after выслать, the posting or the syntax around Sikorski and Unszlicht.
+- S09 and S14 - blocker: too-short. No longer copy resolves the verb выслать, the word before завинформ or the syntax around Sikorski and Unszlicht. The name Янеля now counts (key-verified, 30 Dec 2026) but is not identified.
 - W2 and S12 - blocker: illegible. The request lacks a final soft sign. The reply has an overstrike and a damaged alternative before численность. No verbatim parallel survives in the material checked.
 - S17 and S18 - blocker: illegible. A truncated beginning, punched fields and overwritten groups affect names, dates and numbers. The protest note supplies no missing troop figure.
 - 044-0193 - blocker: illegible. The name and the final number have no secure expansion. The sheet does not supply a currency.
@@ -139,3 +139,13 @@ George Lasry reads these messages further than this target does, or where it had
 
 - NARA, RG 59, M316, roll 42, frame 0864, May 17, 1921 (ww1ciphers m9503): https://www.ww1ciphers.com/m/9503 (Groups read site/CS/total (estimate): 69/23/69). Credit asked: Craig Vander Galien and Daniel Bourdeau (Cyphersolver), with a reading by George Lasry, 27 December 2026
 - NARA, RG 59, M316, roll 42, frame 1261, May 31, 1921 (ww1ciphers m9560): https://www.ww1ciphers.com/m/9560 (Groups read site/CS/total (estimate): 81/51/81). Credit asked: Reading by George Lasry, 27 December 2026 using the SOLNZE material published by Craig Vander Galien and Daniel Bourdeau.
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His readings of S09 and S14 were checked unit by unit against our transcription decoded with key.json under this
+folder's counting rule ([lasry_verification.md](lasry_verification.md), [lasry_verification.tsv](lasry_verification.tsv)).
+Two units are key-verified and now counted: S09 *тов* and *Янеля*. *завинформ*, divided from *кбкзавинформ* after
+his reading, is key-verified, but one of its cells has a training count of 1, so it is shown as {завинформ} and not
+counted. S09 is now read in part (6/12, grade B from the verification agent, a model). S14 adds nothing: *котор?го*
+rests on his 6481 for our 648?, and *весьма* is an emendation. fraction_read goes from 84/194 (0.43299) to 90/206
+(0.436893). The class stays read in part.

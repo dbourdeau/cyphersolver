@@ -3,6 +3,8 @@
 ## Overview
 Two diplomatic dispatches from Johan Fegraeus (ennobled three days later as Strömfelt, 24 July 1632), Swedish resident at Helsingör, to Ludwig Camerarius in The Hague, dated 11 July 1632 (`Clm 10406`, n. 74, MDZ `bsb00116454` scans 283–284) and 21 July 1632 (`Clm 10406`, n. 77, scan 289; scan 290 is blank).
 
+30 December 2026: `1632_07_21` set to read (120 of 125 cipher words, 0.960) by the rule of issue #4889 (words written over the cipher at the time count). `1632_07_11` (40 of 46) stays read in part.
+
 Recipient Ludwig Camerarius wrote contemporary interlinear German glosses above `203` of the `404` active cipher tokens (`50.2%`), leaving **`201` tokens (`49.8%`) completely bare (unglossed)**. Although the host letters and Camerarius's glosses are written in German (with Latin phrases), Fegraeus systematically enciphered spelled-out words in **17th-century Swedish** (e.g. *erbodig wåga*, *delibererat och slutit*, *tager sig sådant oråd*, *blef diit skickat*, *en rätt och fast förhopningh*, *för sine sönner*, *Gudh ... segeren*, *meckta*).
 
 ## Shared 1632–1633 Swedish Chancery Cipher System
@@ -15,6 +17,24 @@ Cross-checking the harvested key against `origin/main` confirms that `fegraeus16
 ## Validation
 - **Dual blind transcription:** Two independent AI vision sessions (`transcription_passA.txt`, `transcription_passB.txt`) transcribed `clm10406_p284.jpg` and `clm10406_p289.jpg` strictly from zoomed crops without deciphering or reading each other's output (`374/406 = 92.12%` exact raw token agreement across cramped microfilm lines with tangled interlinear glosses). All `31` raw disagreements were adjudicated against 5× zoomed strip crops.
 - **Deterministic replay & bare-run matched control:** `verify_replay.py` replays `key.tsv` deterministically across both letters (`397/404 = 98.27%` tokens mapped; `103/108 = 95.37%` on Letter 1, `294/296 = 99.32%` on Letter 2) and runs a matched-control test on the **completely bare (unglossed) spelled runs** (`112` bare two-digit letter tokens forming unglossed Swedish words like *erbodig*, *wåga*, *tager sig sådant*, *sistera*, *förena*, *blef diit skickat*, *en rätt ... fast förhopningh*, *Gudh*, *segeren*, *iu*) against `lang/lexicons/sv.json.gz` and 200 shuffled-key controls. Note: because the `12–83` matrix is already present on `origin/main` in `targets/oxenstierna1633`, this matched control verifies key fit on the unglossed passages of `fegraeus1632` rather than a blind key discovery from scratch.
+
+## Recount of the letter of 21 July with the words over the cipher (30 Dec 2026)
+
+Proposed by Brice Dudout, with Claude agents; the transcription, key and first reading are kvant's (PR #4318). The maintainers' answer in issue #4889: a word counts as read when it is written over the cipher at the time. The seven holes were looked at on scan 289 (`bsb00116454`), enlarged, by a model agent that knew the key's letters. No person has checked it.
+
+| Place | Cipher | Key | Written over it | Counted |
+|---|---|---|---|---|
+| L23 | `77.62.79.8?.26.31` | *gunter* | *Gunter*, the whole word | read |
+| L25 | `25.79.67.62.15.24.80` | *enhusen* | *Enhusen*, the whole word | read |
+| L25 | before *Holstein* | *kricks* | nothing | hole |
+| L14 | | *ecknnhg* | nothing that fits | hole |
+| L14 | `6` | no value | *die* may stand here ("daß die ... Conditiones"), its place is not sure | hole |
+| L26-27 | | *wglllediniagh* | nothing | hole |
+| L39 | the sign before `77` | no value | nothing | hole |
+
+**120 of 125 (0.960)**, against 118 of 125 (0.944) by the key and the sense. Gunter and Enhusen had their letters from the key already and were held back because they gave no sense; the writer over the lines read the same two words. What or who they are is not settled.
+
+In the letter of 11 July (40 of 46) the words over the lines are a free rendering and do not cover the six holes: no change.
 
 ## Transcription doubts
 All transcriptions and 5× crop adjudications were performed by AI vision sessions on MDZ 2400px microfilm scans (`bsb00116454`); **no human palaeographer has independently eye-checked the microfilm**.

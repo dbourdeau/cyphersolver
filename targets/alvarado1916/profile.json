@@ -234,6 +234,15 @@
    "kind": "literature search",
    "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "George Lasry's reading of 5661 (ww1ciphers.com/m/15279) aligned group by group with transcription_5661.txt (506 of his 521 groups the same as ours; 15 differ or are open, and 2 of ours are not in his). The best phase path through his letters has five changes, at the same places as our phase_search.py (penalty 25); with it the key on our groups gives 19 words he reads that we had not; 19 holes remain. Merged reading reading_5661_lasry.md; 5661 59/96 -> 79/98.",
+   "result": "partial",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -281,10 +290,10 @@
    "matched control",
    "statistical test"
   ],
-  "fraction_read": 0.6515,
-  "fraction_read_method": "estimated",
+  "fraction_read": 0.791,
+  "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_<id>.md cipher spans, counts.py: 10/17, 59/96 and 17/19, 86 of 132; 25 of the 96 words of 5661 are akmathes's estimate for its unread stretches, all holes.",
+  "fraction_read_source": "reading cipher spans, counts.py: 10/17 (reading_5652.md), 79/98 (reading_5661_lasry.md) and 17/19 (reading_5761.md), 106 of 134. 5661 is the merged reading of 30 Dec 2026, which includes verified values of George Lasry (lasry_verification.tsv): words the key gives on our groups with the five phase changes of phase_search_5661.txt. Until then 5661 counted 59/96, with 25 estimated gap words.",
   "provenance": "contributed",
   "credits": [
    {
@@ -301,7 +310,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/15279",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): https://www.ww1ciphers.com/m/15279 (5 May 1916) (https://www.ww1ciphers.com/m/15279). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): https://www.ww1ciphers.com/m/15279 (5 May 1916) (https://www.ww1ciphers.com/m/15279). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them. Verified 30 Dec 2026 (lasry_verification.tsv): of the words he reads that we did not, 19 are given letter for letter by keys/marte.json on our groups with the five phase changes our phase search had found, and are now counted (5661: 59/96 -> 79/98, with organización from our own groups); 15 rest on his corrected letters and 5 on groups where his transcription differs from ours."
    }
   ],
   "key_file": "keys/marte.json",
@@ -336,22 +345,21 @@
     "state": "read in part",
     "language": "es",
     "transcription": "transcription_5661.txt",
-    "decryption": "decryption_5661.txt",
-    "reading": "reading_5661.md",
-    "translation": "translation_5661.md",
+    "decryption": "decryption_5661_phase.txt",
+    "reading": "reading_5661_lasry.md",
+    "translation": "translation_5661_lasry.md",
     "cipher_markup": "⟦⟧",
     "summary": "Relays reports of a threatened attack on Tapachula and violence along the Suchiate.",
-    "note": "The name reads CIRLOS PINEIBO mechanically. Pinero in 5651 is a different witness and does not settle the name here. Large gaps have unknown word extent. The phase choices on ff. 38–39 are editorial hypotheses. Cipher-word denominator is estimated as described in NOTES.md. Counted by counts.py.",
-    "cipher_words": 96,
-    "holes": 37,
-    "read_share": 0.6146,
+    "note": "Merged reading of 30 Dec 2026: our groups, keys/marte.json and five keyword-phase changes found both by phase_search.py (17 Dec 2026) and by George Lasry's reading (ww1ciphers.com/m/15279); his values are counted only where the key gives them on our groups (lasry_verification.tsv). 19 holes: his corrected or restored letters, two words where his groups differ from ours, the doubled e of guatemalteco and the surname Pinei[r]o. Counted by counts.py; no estimated gap words left. The earlier reading without phase changes is reading_5661.md.",
+    "cipher_words": 98,
+    "holes": 19,
+    "read_share": 0.8061,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-17",
+     "by": "verification agent (Claude), reading of 30 Dec 2026; not a person",
      "reader_kind": "model",
-     "independent": true,
-     "note": "Read as Spanish sentences: the first sentence (Estrada Cabrera, the agent Carlos Pine..., the planned attack on Tapachula) and the second (hostile stance along the Suchiate, civilians killed near the river) are coherent with scattered repairs; the closing stretch on f. 39 is fragmentary and its gaps are counted as estimated holes. Raw unspaced literal normalised in the reading. Scan not opened by the reviewer."
+     "date": "2026-12-30",
+     "note": "Reads as Spanish sentences from sé que to la frontera: Estrada Cabrera's agent, the planned attack on Tapachula with Guatemalan forces, killings along the Suchiate, alarm at a new Villista or Felicista group. 79 of 98 cipher words letter for letter from the key on our groups with five phase changes; the 19 holes are single-letter repairs, the open surname, desde hace (his groups differ) and the place name Czaqerepeque. Scan not opened."
     }
    },
    {
@@ -397,9 +405,9 @@
     "detail": "decoded pineibo; no parallel settles it"
    },
    {
-    "item": "5661: ff. 38-39 stretches that do not decode to sense (25 estimated words) and 12 repaired words",
+    "item": "5661: 19 words of the merged reading with repaired letters (ff. 37-39)",
     "blocker": "workable",
-    "detail": "a group-by-group phase search (17 Dec 2026, phase_search.py) gives sense in most of them; reading, replay and counts to be redone from it, and the El Colegio de Mexico copy compared"
+    "detail": "the phase changes of phase_search.py are adopted in reading_5661_lasry.md (30 Dec 2026), confirmed by George Lasry's reading; the 25 estimated words are now read or measured; left: his corrected letters (C(a)rlos, ho(s)til, don(d)e ...), desde hace where his groups differ from ours, and Czaqerepeque; the El Colegio de Mexico copy not compared"
    },
    {
     "item": "5661: unread ?? on f. 38",

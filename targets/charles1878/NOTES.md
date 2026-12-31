@@ -75,3 +75,36 @@ keys of trevino1878, canales1878, diezgutierrez1878, diezgutierrez1878b, patino1
 ## Credit
 
 Daniel Bourdeau: the telegrams, the rule of the key and the first words. dudout (Brice Dudout, with Claude agents): transcription, full key, test, reading.
+
+## 4 more telegrams (issue #5240, tox5tox5)
+
+The published key gives them. The telegram of 13 July 1878 (p. 191) has no clear copy; three of its words have slips.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11891 p. 157](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=157) | Hipólito Charles | Saltillo, 1878-06-22 | p. 156 | 62 | 9 | 9 | 0 | 0 |
+| [11891 p. 159](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=159) | Hipólito Charles | Saltillo, 1878-06-24 | p. 159 | 76 | 13 | 12 | 1 | 0 |
+| [11891 p. 164](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=164) | Hipólito Charles | Saltillo, 1878-06-25 | p. 166 | 30 | 3 | 3 | 0 | 0 |
+| [11891 p. 191](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11891.pdf#page=191) | Hipólito Charles | Saltillo, 1878-07-13 | none found | 68 | 11 | 8 | 0 | 3 |
+
+Together: 236 numbers, 36 cipher words, 32 from the key, 1 more from the clear copies, 3 not settled.
+
+Files: [reading](reading_11891.md) · [English](translation_11891.md) · [word by word](words_11891.tsv) · [check](decode_11891.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11891 p. 159: *quinientos* (vuinientos)
+- 11891 p. 191: Not settled: *esplorador* (19 47 14 39 45 11 17 39 45 = es?orador), *columna* (15 39 41 51 33 35 11 = copumna), *pretesto* (41 45 19 49 19 47 19 47 49 39 = pretesesto)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11891.py --check): the counts are in the table.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11891 p. 191: 3 of 11 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5240): the find, the copies and the readings.

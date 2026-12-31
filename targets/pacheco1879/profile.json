@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "t1",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11800, PDF p. 43",
    "date": "22 Jan 1879",
    "year": 1879,
@@ -40,7 +40,7 @@
   },
   {
    "id": "t2",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11800, PDF p. 51",
    "date": "31 Jan 1879",
    "year": 1879,
@@ -75,7 +75,7 @@
   },
   {
    "id": "t3",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11800, PDF p. 65-66",
    "date": "30 Jun 1879",
    "year": 1879,
@@ -110,7 +110,7 @@
   },
   {
    "id": "t4",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11800, PDF p. 71",
    "date": "1 Jul 1879",
    "year": 1879,
@@ -178,6 +178,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11678 p. 283",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11678, PDF p. 283",
+   "date": "1879-09-01",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Cuernavaca -> Mexico City",
+   "places": {
+    "from": "Cuernavaca",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11678 p. 284.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 76,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11678.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=283",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -222,7 +258,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-25",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -260,6 +296,18 @@
    "date": "2026-12-29",
    "kind": "verification",
    "what": "Issue #4986: a fifth telegram, 3 April 1879 (exp. 11869), with its clear copy. The key, unchanged: 4 of 5 cipher words straight from the key, 1 with a slip in the numbers from the clear copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Recount under issue #4889. The seven open words were listed and hashed, then the clear texts were opened again: five stand there between the same neighbours, two (esto, fuerzas) do not. 70 of 78 words from the numbers alone, 76 with the clear texts.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram (issue #5408) run through the key by script: 10 of 14 cipher words straight from the key, 4 more from the clear copies, 0 not settled.",
    "result": "worked"
   }
  ],
@@ -322,20 +370,39 @@
     "role": "key or decipherment used",
     "note": "Clear copies of the time: 11869 p. 37.",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11869.pdf#page=37"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5408"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5408"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (11678 p. 284)."
    }
   ],
   "gaps": [
    {
-    "item": "seven cipher words with a slip or a doubtful number",
+    "item": "esto and fuerzas, 30 June 1879",
     "blocker": "illegible",
-    "detail": "valer, con, esto, fuerzas, mañana, hombres, infantería: plain from the clear text of 1879; the full scan may settle some of the numbers."
+    "detail": "One wrong or doubtful number each, and the clear text of 1879 has another wording there; the full scan may settle fuerzas."
    }
   ],
   "notes": "Texts already known in clear. No image in the repository; the scans are linked.",
-  "fraction_read": 0.897,
+  "fraction_read": 0.978,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "66 of 73 cipher words of the four telegrams of exp. 11800 are given by the numbers without a slip; in the fifth 4 of 5: 70 of 78 (89.7%). The clear texts of the time give the other eight. The values come from the clear texts of the time, so this measures the key, not a new reading.",
+  "fraction_read_source": "90 of 92 cipher words of six telegrams. The telegram of issue #5408: 14 of 14 (10 from the key, 4 more from the clear copies). The other five: 76 of 78: 70 (89.7%) given by the numbers without a slip, 6 by the clear texts of the time at the same place (issue #4889; clear_words_2026-12-30.tsv). The key values come from the clear texts too, so this measures how much of the text is known, not a new reading.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -347,10 +414,10 @@
     "reading": "texts/reading_t1.md",
     "translation": "texts/translation_t1.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.938,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 16,
-    "holes": 1,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "reading_review": {
      "grade": "A",
@@ -360,7 +427,7 @@
      "note": "Read as sentences with the translation: coherent Spanish telegram, and the English follows it. The clear text of 1879 in the same file says the same. Holes are single letters in scattered words. Images not opened in the review."
     },
     "summary": "Vicente Llemas has been sent to him by order of the Minister. There is nothing to hold him for: what should be done with him? Already known in clear in 1879.",
-    "note": "The clear text of 1879 is in the same file."
+    "note": "15 of 16 cipher words from the numbers alone; 1 more given by the clear text of 1879 in the same file, at the same place."
    },
    {
     "doc": "t2",
@@ -371,10 +438,10 @@
     "reading": "texts/reading_t2.md",
     "translation": "texts/translation_t2.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.917,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 12,
-    "holes": 1,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "reading_review": {
      "grade": "A",
@@ -384,7 +451,7 @@
      "note": "Read as sentences with the translation: coherent Spanish telegram, and the English follows it. The clear text of 1879 in the same file says the same. Holes are single letters in scattered words. Images not opened in the review."
     },
     "summary": "He asks what the Minister wants done about Colonel Donaciano González, whose relations with the Indians of the Jonacatepec villages cause gossip and alarm. Already known in clear in 1879.",
-    "note": "The clear text of 1879 is in the same file."
+    "note": "11 of 12 cipher words from the numbers alone; 1 more given by the clear text of 1879 in the same file, at the same place."
    },
    {
     "doc": "t3",
@@ -395,10 +462,10 @@
     "reading": "texts/reading_t3.md",
     "translation": "texts/translation_t3.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.897,
+    "state": "read",
+    "read_share": 0.931,
     "cipher_words": 29,
-    "holes": 3,
+    "holes": 2,
     "cipher_markup": "⟦⟧",
     "reading_review": {
      "grade": "A",
@@ -408,7 +475,8 @@
      "note": "Read as sentences with the translation: coherent Spanish telegram, and the English follows it. The clear text of 1879 in the same file says the same. Holes are single letters in scattered words. Images not opened in the review."
     },
     "summary": "He doubts the report on Negrete and Huautla. Carreón and Rubio are at Ecatzingo, district of Chalco, with thirty or forty men; he sends forces after them, even outside his State, and asks for help for them. Already known in clear in 1879.",
-    "note": "The clear text of 1879 is in the same file."
+    "note": "26 of 29 cipher words from the numbers alone; 1 more given by the clear text of 1879 in the same file, at the same place. Holes: esto and fuerzas, where the clear text has another wording. Two holes in a text of 29 words: within the short-text floor.",
+    "floor_used": true
    },
    {
     "doc": "t4",
@@ -419,10 +487,10 @@
     "reading": "texts/reading_t4.md",
     "translation": "texts/translation_t4.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.875,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 16,
-    "holes": 2,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "reading_review": {
      "grade": "A",
@@ -432,7 +500,7 @@
      "note": "Read as sentences with the translation: coherent Spanish telegram, and the English follows it. The clear text of 1879 in the same file says the same. Holes are single letters in scattered words. Images not opened in the review."
     },
     "summary": "Fifty infantry and twenty cavalry have been sent against Carreón and Rubio, acting separately in combination; he reports it to avoid confusion between forces. Already known in clear in 1879.",
-    "note": "The clear text of 1879 is in the same file."
+    "note": "14 of 16 cipher words from the numbers alone; 2 more given by the clear text of 1879 in the same file, at the same place."
    },
    {
     "doc": "11869 p. 36",
@@ -446,16 +514,38 @@
     "translation": "translation_pairs.md",
     "summary": "Pacheco asks whether General Carbó has died, in a rising of the Eighth or after the duel.",
     "cipher_words": 5,
-    "holes": 1,
-    "read_share": 0.8,
-    "floor_used": true,
-    "note": "4 of 5 cipher words straight from the key; 1 has a slip in the numbers and is given only by the clear copy. A text of five words with one hole, read by the short-text floor (README Conventions, 19 Nov 2026).",
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 5 cipher words straight from the key; 1 (pronunciamiento) has a slip in the numbers and is given by the clear copy.",
     "reading_review": {
      "grade": "A",
      "by": "PR review of #4986 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-29",
      "note": "Read in Spanish, clear and cipher words together. 4 of 5 cipher words straight from the key, 1 with a slip in the numbers from the clear copy. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11678 p. 283",
+    "label": "1 September 1879, Pacheco: Tello is to be searched",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11678.txt",
+    "decryption": "decryption_11678.txt",
+    "reading": "reading_11678.md",
+    "reading_section": "## 1 September 1879, Pacheco: Tello is to be searched",
+    "translation": "translation_11678.md",
+    "summary": "Tello leaves tomorrow and will be searched; is he to be held?",
+    "cipher_words": 14,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "10 of 14 cipher words straight from the key, 4 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5408 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
     }
    }
   ]

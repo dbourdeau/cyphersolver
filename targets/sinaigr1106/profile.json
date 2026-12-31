@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "target": "sinaigr1106",
+ "title": "Sinai, St. Catherine's Monastery, gr. 1106, f. 189v (7 August 1478): dated Typikon colophon of Dionysios Maidos of Corinth in Byzantine 9+9+9 cipher",
+ "documents": [
+  {
+   "id": "f189v",
+   "read": "read",
+   "shelfmark": "Sinai, St. Catherine's Monastery, gr. 1106, f. 189v (Library of Congress microfilm 00271076459-ms, frame 0193)",
+   "date": "7 August 1478 (Byzantine AM 6986, month of August day 7)",
+   "year": 1478,
+   "country": "Ottoman Empire",
+   "route": "dated scribal colophon of Dionysios Maidos of Corinth, preserved at St. Catherine's Monastery, Mount Sinai",
+   "language": "Greek",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "A ten-line plain-Greek colophon by Dionysios Maidos stands directly above on f. 189v, but no clear copy of the three-line enciphered prayer exists on the leaf.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 53,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Library of Congress Mount Sinai microfilm 00271076459-ms, frame 0193, full-resolution IIIF image (4236x3027)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "53 alphabetical cipher tokens (20 distinct Greek cipher signs) transcribed from full-resolution crops and verified by a separate blind AI paleographical audit plus 4x calligraphic comparison crops. 12/13 cipher words (92.3%, 1 hole: scribal omitted ν in γράψα[ν]τος); 53/53 tokens decoded; 45/53 (84.9%) unambiguous in the initial blind shortlist before 4x calligraphic comparison."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "kept",
+  "sibling_key": "sinaigr712",
+  "summary": "Standard 27-letter Byzantine 9+9+9 reciprocal substitution (units α↔θ with stigma ϛ, tens ι↔ϟ with koppa, hundreds ρ↔ϡ with sampi; ε, ν, φ fixed), applied to a dated 1478 colophon with word spaces, accents, and overbarred nomina sacra preserved.",
+  "notes": "Uses closed-top omega-shaped pi (ϖ = π), squared flat-topped stigma (ϛ = δ), tall-stemmed h-shaped koppa (ϟ = ι), and curved three-barred sampi (ϡ = ρ); doubled λ in καλλῶν is enciphered as doubled ο (πθοοσν)."
+ },
+ "conditions": {
+  "attack": "published key",
+  "human_role": "Andrew Beling set the Mount Sinai Library of Congress microfilm search scope and evidence rules; AI agents located f. 189v, transcribed the full-resolution image, ran a blind paleographical audit and 4x calligraphic comparison, and executed the derivation, replay, and statistical controls. No person has compared the transcriptions against the scans yet.",
+  "tools": [
+   "derive_key.py",
+   "decode.py",
+   "control.py",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29",
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Viktor Gardthausen, Catalogus codicum graecorum Sinaiticorum (Oxford, 1886), p. 233 (printed the decoded Greek without any ciphertext glyphs).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "access",
+   "what": "Located Sinai gr. 1106 in Gardthausen (1886, p. 233) and downloaded full-resolution Library of Congress microfilm frame 0193 (f. 189v, 4236x3027) of 00271076459-ms.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "key from source",
+   "what": "Derived the 27-letter Byzantine 9+9+9 reciprocal key (derive_key.py --check) and applied it unchanged to the 53-letter transcription: 53/53 letters (12/13 words without holes) decode mechanically to Dionysios Maidos's 1478 prayer.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "A separate blind AI paleographical audit inspected cropped full-resolution ink strips (cropped to hide the plain colophon) and recovered all 53 signs; 4x comparison crops settled squared stigma (ϛ), closed-top pi (ϖ), h-shaped koppa (ϟ), and compact ε.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "what": "Ran control.py with el-phonetic (20,000 random injective letter assignments, spaced): key -2.485/char vs random mean -7.472 (sd 0.814, median -7.501, best -3.921, z = +6.13, 0/20,000 at or above).",
+   "result": "worked",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Standard 27-letter Byzantine 9+9+9 key applied unchanged; all 53 letters verified by replay (0 unmarked diffs) and 20,000-trial el-phonetic control."
+  },
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.923,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md and cipher.txt with key.tsv: 12 of 13 cipher words read without holes (92.3%, 1 hole: scribal omitted ν in γράψα[ν]τος); 53 of 53 alphabetical tokens (100.0%) decoded; 45 of 53 (84.9%) unambiguous in the initial blind shortlist before 4x calligraphic comparison",
+  "fraction_read_unit": "words",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "Standard 27-letter Byzantine 9+9+9 reciprocal substitution (Gardthausen 1913, II pp. 301-304) decodes all 53 letters to Dionysios Maidos's formulaic scribal prayer echoing the plain-Greek verse above it.",
+  "gaps": [
+   {
+    "item": "scribal omitted ν in Line 2 Word 3 (γραψατοσ -> γράψα[ν]τος)",
+    "blocker": "illegible",
+    "detail": "The scribe omitted ν on the 1478 leaf, with no clear copy of the cipher prayer in the manuscript; bracketed and counted strictly as 1 hole."
+   },
+   {
+    "item": "review by a person",
+    "blocker": "workable",
+    "detail": "Transcribed and blind-checked by separate AI agent sessions from the full-resolution microfilm; not yet checked by a person."
+   }
+  ],
+  "method": "read with known key",
+  "method_basis": "Standard published 27-letter Byzantine 9+9+9 reciprocal key applied unchanged to the full-resolution microfilm image of f. 189v; 53/53 letters (12/13 words without holes) decode cleanly with 0/20,000 random keys matching its el-phonetic score (z = +6.13).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "standard 27-letter Byzantine 9+9+9 reciprocal substitution (Gardthausen 1913); Viktor Gardthausen (1886, p. 233) published the decoded Greek without the ciphertext"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "located f. 189v on the Library of Congress Sinai microfilm, verified the scribal omission in γράψα[ν]τος and overbarred nomina sacra, and built formal key derivation, replay, and statistical controls with AI agents"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "first full-resolution 53-letter ciphertext transcription from f. 189v with blind AI paleographical audit"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f189v", "reading_review": {"grade": "A", "by": "PR review of #5282 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole request for prayer. 12 of 13 words, one letter left out by the scribe; printed by Gardthausen in 1886."},
+    "label": "f. 189v dated 1478 cipher colophon of Dionysios Maidos",
+    "transcription": "cipher.txt",
+    "decryption": "decrypt.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "Greek",
+    "cipher_words": 13,
+    "holes": 1,
+    "floor_used": true,
+    "read_share": 0.923,
+    "summary": "A dated 7 August 1478 Byzantine 9+9+9 scribal prayer by Dionysios Maidos of Corinth thanking God and asking readers to pray for the scribe."
+   }
+  ],
+  "notes": "13 cipher words (53 letter tokens, 20 distinct Greek cipher signs), 1 hole (scribal omitted ν in γράψα[ν]τος), read_share 0.923: read under the short-text floor (< 40 words, <= 2 holes). Token counts: 53/53 (100.0%) decoded; 45/53 (84.9%) unambiguous in the initial blind shortlist before 4x calligraphic comparison."
+ }
+}

@@ -177,3 +177,27 @@ One line per open piece, with its blocker type.
 - [x] key-rebuild: 17 values added from row structure and context; 13 of them confirmed by the period card (bk and the
   three typo readings are not on it)
 - [ ] retry: the 22 emended or bk words not retried, waiting on further letters in the key (the card's 14 new bigrams resolve none of them)
+
+## Two more messages in this key, 30 December 2026 (issue #5407, Tarruck Wheeler)
+
+[Transcription in pairs](wheeler_2026-12/transcription.txt) · [words](wheeler_2026-12/words.tsv) · [output](wheeler_2026-12/decryption.txt) · [reading](wheeler_2026-12/reading.md) · [English](wheeler_2026-12/translation.md)
+
+| message | cipher words | exact | class |
+|---|---|---|---|
+| Madero to his wife Sara Pérez, 15 December 1910 (catalogue 7281), A.F.I.M. SH. 429338/45, known in print only | 4 | 0 | decoded, not read |
+| José Garibaldi to Madero, Madera to Bustillos, 5 April 1911, [BNM Ms.M/79](https://repositorio.unam.mx/contenidos/910) | 21 | 10 | decoded, not read |
+
+Tarruck Wheeler, with Claude, tried the period card (scan 4 of CMXV.16.1557.1) on both. By letters it fits: 21 of 27 and 105 of 120 by the contributor's
+count, where the best of 20,000 and of 4,000 shuffled cards gets 14 and 42. By whole words both stay under 60%, because of slips in the print, the
+sheet or the sender's work. The sense is still plain: Madero wants to go to *Ojinaga*, and the word he could not decipher is a name, *Casimiro Montalvo, Mier*.
+Garibaldi will wait at the place named and wants *Creighton* sent out to stop the trains towards Juárez.
+
+Three signs of Garibaldi's sheet are doubtful in a way that matters: *hilor* or *hilov*, *jtwto* or *itwto*, *qkvcya* or *qkveya*. With the second form of each,
+three more words are exact and the share is 13 of 21 (62%). The last sign of *hilor* does look like the clerk's v. The lower number is kept.
+
+Earlier work on the letter of 15 December: the editor, R. R. Narváez, suggested Ojinaga with a question mark; minimumnz, with OpenAI Codex, backed it from other
+letters (issue #1678). The card was pointed out by Brice Dudout, and the key first rebuilt by SeldomPhooey (issue #520).
+The pair `li` = y is on the card and not in `key.tsv`; Garibaldi's sheet has it twice.
+
+These messages do not change the count of the main letter. They do show the typing and copying slips that its 22 open words suppose. The review compared both
+printed passages and both leaves (500-px scan) with the transcription, by an AI agent. No person has checked them.

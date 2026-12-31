@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "1635-01",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 4563, scans 0266-0271; second copy inv. 3907, scans 0359-0361",
    "date": "1635-01",
    "year": 1635,
@@ -41,7 +41,7 @@
   },
   {
    "id": "1635-06-19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief (The Hague), States General, NL-HaNA 1.01.02 inv. 4563, scans 0355 (right) - 0357 (left)",
    "date": "19 Jun 1635, postscript 21 Jun 1635",
    "year": 1635,
@@ -211,8 +211,8 @@
   "gaps": [
    {
     "item": "Second copy, inv. 3907",
-    "blocker": "not-attempted",
-    "detail": "Not collated number by number."
+    "blocker": "workable",
+    "detail": "Compared at the slips only (recount of 30 Dec 2026); not collated number by number."
    }
   ],
   "texts": [
@@ -223,13 +223,13 @@
     "reading": "reading_fr.md",
     "translation": "translation_en.md",
     "language": "fr",
-    "state": "read in part",
-    "read_share": 0.943,
+    "state": "read",
+    "read_share": 0.9974,
     "cipher_words": 770,
-    "holes": 44,
+    "holes": 2,
     "cipher_markup": "*",
     "reading_review": {"grade": "A", "by": "PR review of #3341 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the French as sentences with its English: connected throughout, and it agrees with the treaty text of the time and the print of 1726-31. The 21 clerk's slips are marked. 25 lines of inv. 4563 scan 268 (left) compared with the image: no difference."},
-    "note": "Frozen key alone: 21 words with a slip of the clerk and 23 signs or number codes without a value count as holes. The clear copies of the time settle all of them. No person has read it against the image.",
+    "note": "Frozen key alone: 21 words with a slip of the clerk and 23 signs or number codes without a value count as holes. The clear copies of the time settle all of them. No person has read it against the image. Recount of 30 Dec 2026, words of the time counted (issue #4889): 768 of 770, 2 hole(s); the figures before it are by the key alone.",
     "summary": "Draft articles of the Franco-Dutch alliance of 1635: two armies of 25,000 foot and 5,000 horse, their joint command and watchword, and no peace or truce with Spain except together."
    },
    {
@@ -240,13 +240,13 @@
     "reading": "letter_1635-06-19/reading_nl.md",
     "translation": "letter_1635-06-19/translation_en.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.733,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 195,
-    "holes": 52,
+    "holes": 0,
     "reading_review": {"grade": "B", "by": "PR review of #3543 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Connected Dutch that agrees with the clear text of the register. Values known only from the clear text are marked with a plus sign. score.py rerun, same output: 143 of 195 words exact with the frozen key. Scan 0357 left compared with the transcription: no difference seen."},
     "cipher_markup": "*",
-    "note": "Already known in clear: the register has the whole text beside the cipher. Count of the frozen key on scans 0356-0357 only, strict: a code without a value, a value contradicted by the clear text, a slip and a difference of spelling are all holes. The clear text settles every one of them.",
+    "note": "Already known in clear: the register has the whole text beside the cipher. Count of the frozen key on scans 0356-0357 only, strict: a code without a value, a value contradicted by the clear text, a slip and a difference of spelling are all holes. The clear text settles every one of them. Recount of 30 Dec 2026, words of the time counted (issue #4889): 195 of 195, 0 hole(s); the figures before it are by the key alone.",
     "summary": "Thirty companies of Count Willem of Nassau are to go down to the Vlack before Rammekens to open the Scheldt for the \"second design\"; a postscript of 21 June revokes the order because De Knuyt and Hauterive report the design is not feasible."
    }
   ],

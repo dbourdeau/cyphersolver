@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "mansfeld1594",
+ "title": "An agent of Mansfeld to Monsieur de Fay, about 1594",
+ "documents": [
+  {
+   "id": "scan18",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.14 (Johan van Oldenbarnevelt), inv. 3429, scan 18; address on scan 19",
+   "date": "1594",
+   "year": 1594,
+   "country": "Spanish Netherlands",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 81,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.14/invnr/3429/file/NL-HaNA_3.01.14_3429_0018",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all signs compared with the scan (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Fifteen letters and figures stood for sixteen letters in the contributor’s copy, with one sign for both l and t. On the scan these are two signs: l is a d with a plain loop (written ∂ here), t is the same d with a small stroke to the right (written ð). So each of the sixteen signs has one value: 3 a, c c, n d, 9 e, m f, x g, 7 i, ∂ l, t m, 8 n, 2 o, h p, g r, s s, ð t, p u.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading and no print was found, here or on the web. The volume has no decipherment."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "The contributor found the key with an automatic search on the cipher words alone; there is no clear text of the time.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 14 of 15 words. Page images: all signs compared with the scan. ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor found the key with an automatic search on the cipher words alone; there is no clear text of the time.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9333,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "14 of 15 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "Sixteen signs give fourteen exact French words that carry on the clear sentences. Outside the cipher the writer uses the same spellings: arme without s, fidel."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5361",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5361)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "donner[o]it: one letter missing",
+    "blocker": "illegible",
+    "detail": "a slip of the writer; there is no second copy"
+   },
+   {
+    "item": "the names of the writer and of the lord",
+    "blocker": "no-key-material",
+    "detail": "they are not in the cipher; Mansfeld is the contributor’s proposal, from the other papers of the volume"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "scan18",
+    "label": "undated, about 1594",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 15,
+    "holes": 1,
+    "read_share": 0.9333,
+    "summary": "Mansfeld wants the Order of the Golden Fleece, but not in the company of men who once bore arms against the King.",
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5361 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "14 of 15 cipher words from the key; connected French that carries on the clear sentences. No person has checked it."
+    }
+   }
+  ]
+ }
+}

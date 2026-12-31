@@ -1,0 +1,45 @@
+saintromain1668, Saint-Romain to Colbert, 20 October 1668. Holes and criterion, 30 December 2026.
+Written before the glossed original (BnF Melanges de Colbert 149, ff. 126v-127r, Gallica f208-f209) was opened by us.
+NOT blind: the reading, the key (itself taken from that gloss) and NOTES.md had been read, so the expected words are known.
+
+BASE. Counted text: the bare duplicate, ff. 116v-117r (f191-f192). docs/_replay.py: 167 cipher words, 149 exactly as the key gives them. Bar (95%): 159.
+
+HOLES (18). place = line:sign of transcription.txt | signs | key gives | word proposed
+A. one letter apart (10)
+ 3   f191_L01:7-13          25' d- t 96: d q- 7-                      monsieus      monsieur
+ 54  f191_L08:13-18         24' d- 6 0 7- s                           lombse        l'ombre
+ 57  f191_L09:2-9           6 mt t 23' 31' 7- 7 q                     minissre      ministre
+ 60  f191_L09:15            23'                                       i             il
+ 61  f191_L09:16-19         46: 7 d- 23'                              auroi         auroit
+ 75  f191_L11:21-L12:7      f 21' t 96: 18' q 90: 0 63:               cgnsiderable  considerable
+ 129 f192_L03:11-15         19' c s 7= 31'                            edets         effets (or efets)
+ 158 f192_L07:6-12          19' 31' 7= mt 23' q 7                     estiier       estimer
+ 160 f192_L07:15-19         a 27' 33' d 7-                            loues         louer
+ 167 f192_L08:13-15         z- 30' d                                  yre           gre
+B. sign t (= n) where -ez is expected (3), reported apart
+ 27  f191_L04:12-14         62: 106: t                                laven         l'avez
+ 41  f191_L06:10-20         17' y t 7- mt c q 30' dr d t              considerien   consideriez
+ 150 f192_L05:10-19         15' 20' d 17' 7= 23' d- t 73: t           afectionnen   afectionnez
+C. sign dr (= i, also o) (5), reported apart
+ 46  f191_L07:7-10          46: dr dr 32'                             auiit         avoit
+ 52  f191_L08:5-10          7 dr mt m q- 68:                          riiaume       roiaume
+ 89  f191_L14:9-14          17' dr t 84: 7- 103:                      cinquestes    conquestes
+ 123 f192_L02:15-17         dr t 32'                                  int           ont
+ 154 f192_L06:5-13          r dr p- q- y mt q t 7=                    piuuoient     pouvoient
+
+CRITERION. A hole counts as read from the period decipherment (#4889) only if all five hold:
+1. the word stands in the gloss, written out, at the place of the hole, and every letter that decides is legible on the scan;
+2. it is a correct French word. Period spelling is admitted (u/v, i/j, y, single or double consonants, no accents).
+   If the clerk copied the slip of the cipher (monsieus, lombse, auiit ...) the word is not read;
+3. the words on both sides in the duplicate stand on both sides in the gloss too, equal but for spelling;
+4. all the other signs of the word give the letters of the gloss word, in order. Only the one sign already marked
+   (or a letter left out at the marked place; for dr the two places of avoit) may differ;
+5. nothing in the gloss at that place is struck out, corrected or added in a later hand so that two readings are possible.
+In doubt the hole stays. The gloss never replaces a word that the key gives. If a word given by the key turns out to be
+something else in the gloss, that is reported, also when the count goes down.
+
+COUNTS. key alone; key or gloss with A only; with A+B; with A+C; with A+B+C.
+
+CONTROL. 20 of the 149 words given by the key, random.Random(20261230).sample over their numbers in reading order:
+30 47 56 67 73 78 84 96 97 100 102 121 122 131 133 155 156 159 161 163.
+Same = same word but for spelling. The key was taken from this gloss, so the control tests our alignment and our copy of the gloss, not the key.

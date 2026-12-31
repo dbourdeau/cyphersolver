@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "rafaelhernandez1911",
+ "title": "Francisco I. Madero, Ciudad Juárez, to Rafael L. Hernández, Minister of Justice, 28 May 1911",
+ "documents": [
+  {
+   "id": "Ms.M/T.1709 c.16",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Nacional de México (UNAM), Archivo Francisco I. Madero, Ms.M/T.1709 c.16",
+   "date": "1911-05-28",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Ciudad Juárez -> Mexico City",
+   "places": {
+    "from": "Ciudad Juárez",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 146,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000075762",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent from the library's large scan. Compared with the scan in the review by an AI agent: it agrees. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift of 4 on an alphabet of 27 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. The contributor searched this repository; the review made a short web search on 30 December 2026. The printed letters of Madero for 1911 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied the sheets, found the key and read them. No person has checked the text.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Contributor: every shift on 128 alphabets; the best one gives Spanish.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 15 of 23 cipher words straight from the key, 0 more from a clear text of the time, 8 holes.",
+   "result": "worked"
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 146 tokens, 23 types, es-modern order 4: reading -2.955 per letter; random keys -7.228 (z 6.5); key annealed onto shuffled ciphertext best -3.651 (mean -3.963, z 5.1); annealer on the real text -2.886. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "es-modern", "file": "validation.tsv", "tokens": 146, "types": 23, "tokens_per_type": 6.35, "score": -2.955, "nulls": {"random keys": {"n": 200, "mean": -7.228, "sd": 0.659, "max": -5.798, "z": 6.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.963, "sd": 0.199, "max": -3.651, "z": 5.1, "p": 0.1429}}, "power": -2.886, "verdict": "pass", "notes": "claimed per-occurrence score -2.955; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.886"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor worked the shift out from the cipher words themselves. The clear words around them helped to choose between alphabets.",
+  "key_file": "key.tsv",
+  "key_evidence": "By the contributor's report, every shift was tried on 128 alphabets (with and without k, v, w, ñ, ll, ch and rr), and this one fits best. The review ran the key over the signs and got the same words.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["historical consistency", "statistical test"],
+  "fraction_read": 0.652,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 15 of 23 cipher words; 15 straight from the key, 0 more from a clear text of the time, 8 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "the find, the copy, the key and the reading. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5461"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5461"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "Ms.M/T.1709 c.16",
+    "label": "28 May 1911, Madero to Hernández: agents came to bribe Orozco",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 28 May 1911, Madero to Hernández: agents came to bribe Orozco",
+    "translation": "translation.md",
+    "summary": "Agents of Pineda and Garza Galán tried to bribe Orozco and Viljoen; Dunne should be tried away from Monterrey.",
+    "cipher_words": 23,
+    "holes": 8,
+    "read_share": 0.652,
+    "note": "15 of 23 cipher words straight from the key, 0 more from a clear text of the time, 8 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5461 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences; the r is wrong in the same way each time."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "Ms.M/T.1709 c.16: Galán, sobornar, importantes, arrestado, Monterrey, adversas, Garza, Galán",
+    "blocker": "needs-physical-access",
+    "detail": "The slips stand on the only sheet known; the sender's form or a clear copy would settle them."
+   }
+  ]
+ }
+}

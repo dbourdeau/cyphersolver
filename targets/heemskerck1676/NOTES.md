@@ -8,6 +8,10 @@ It says that the Dutch cannot pay the subsidies of the allies. If the King canno
 
 State of the text `1677-05-05`: read since 29 December 2026 (56 of 58 cipher words, 96.6%). No person has checked it.
 
+State of the text `1676-04-06`: read since 30 December 2026. 107 of 108 cipher words count as read (99.1%), 101 (93.5%) by the key alone; see "Recount of 29 December 2026". No person has checked it.
+
+30 December 2026: `1676-04-06` set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
+
 ## System
 
 One number per letter, several numbers for each letter, a stop after most words. No nulls and no code words in this passage. The numbers run in blocks:
@@ -63,7 +67,20 @@ Chièze says that the 40,000 florins a month cover only the bread wagons and tha
 
 **Not lost either.** The next leaf has a Dutch translation of the time, and Heemskerck's report has the Spanish text in clear (1.01.02 inv. 8585, no. 103). We saw the nature of the Dutch leaf before the decode, and read it only afterwards. The Spanish copy was found after the freeze.
 
-The key above was used unchanged. 100 of 108 cipher words come straight from it. One more, *hazar*, follows since 29 December 2026 from 76 = z, which another letter of Chièze has under a period gloss (*alliez*, `targets/chieze1676_1678`, 0014R 17): 101 of 108. The other seven are listed in `1676-04-06/uncertain_words.md`: slips of the pen and two numbers on which the two transcriptions differ. The clear copy settles all seven. By our 95% rule the state is "read in part" (93.5%). On 29 December we looked at the doubtful numbers again on the full-size image, and a third AI agent copied them without the key or the reading; none of the seven could be closed.
+The key above was used unchanged. 100 of 108 cipher words come straight from it. One more, *hazar*, follows since 29 December 2026 from 76 = z, which another letter of Chièze has under a period gloss (*alliez*, `targets/chieze1676_1678`, 0014R 17): 101 of 108. The other seven are listed in `1676-04-06/uncertain_words.md`: slips of the pen and two numbers on which the two transcriptions differ. The clear copy settles all seven; six of them count as read since the recount below. The state "read in part" was set on the count by the key alone (93.5%); it is read since 30 December 2026. On 29 December we looked at the doubtful numbers again on the full-size image, and a third AI agent copied them without the key or the reading; none of the seven could be closed.
+
+**Recount of 29 December 2026.** Daniel Bourdeau decided in PR #4889 that a word spoilt in the cipher counts as read when a clear copy of the same message gives it, and not when the clear text is another message with other wording.
+
+| text | by the key alone | with the clear copy of the same message |
+|---|---:|---:|
+| 15 February 1676 | 76 of 76 | 76 of 76 |
+| 6 April 1676 | 101 of 108 (93.5%) | 107 of 108 (99.1%) |
+| 5 May 1677 | 56 of 58 (96.6%) | not recounted |
+
+- **6 April 1676.** No. 103 of inv. 8585 is this memorial: same language, same date (Madrid, 6 April 1676), signed Chieze, and the same words from end to end but for a few small variants (*la carga* for *les la carga*, *a una* for *en una*, *hazer* for *hazar*). It gives *possibilidad, nuevamente, instancia, perdida, los, aprietos*, listed in [1676-04-06/clear_words.tsv](1676-04-06/clear_words.tsv). *Quarenta* stays a hole: the copy has the figure 40 there, not the word.
+- **5 May 1677.** The two clear copies are of Chièze's letter in the first person; the cipher is a version in the third person (*avis qu'il avoit veu de ses yeux* for *que j'ay veu de mes yeux*). Whether that is the same message or other wording is open, so *sont* and *Italie*, which both copies have at the place, are not counted. The text is read without them.
+
+No image was opened for the recount.
 
 True key -7.563 per letter on Spanish trigrams, best of 200 shuffled keys -9.877. A second agent transcribed the numbers blind: 476 of 478 the same.
 

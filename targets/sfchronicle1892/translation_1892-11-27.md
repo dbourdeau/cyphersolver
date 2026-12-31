@@ -1,0 +1,3 @@
+# English translation: San Francisco Chronicle, 27 November 1892
+
+For a long time I have received no letter from you. Do not worry about it. I am content. The unexpected return of Don F. has upset our plans. I was already beginning to get ready, waiting impatiently for the first of the year to open that matter and put into effect what was agreed. Now I do not know what to do nor what decision to take. Should I wait, or what should I do? I cannot do anything without knowing your opinion. If you want me to speak here, write it to me with moderation and firmness, telling me so. I am ready for everything I offered you. But you know what suits us best. Keep well.
