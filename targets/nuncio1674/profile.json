@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "target": "nuncio1674",
+ "title": "The papal nuncio in Lisbon to the Sacred Congregation, 1 October 1674: the cipher copy with its clear copy (Torre do Tombo, Conselho Geral do Santo Ofício, 2575)",
+ "documents": [
+  {
+   "id": "f1r",
+   "read": "read in part",
+   "shelfmark": "Torre do Tombo, Tribunal do Santo Ofício, Conselho Geral, PT/TT/TSO-CG/027/0007/002575, image 3 (f. 1r of the cipher copy)",
+   "date": "1 October 1674",
+   "year": 1674,
+   "country": "Portugal",
+   "route": "Lisbon -> Rome",
+   "places": {
+    "from": "Lisbon",
+    "to": "Rome"
+   },
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Clear copy of the same letter in the same file, images 1-2 (f. 40), with the formerly enciphered words underlined; word for word the same text, abbreviated in places."
+   },
+   "length": {
+    "tokens": 76,
+    "unit": "mixed",
+    "measured": true,
+    "file": "alignment.tsv"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://digitarq.arquivos.pt/documentDetails/1cf541b8c9004563a4378a54fb871ddc (DigitArq scan, 1,350 px)",
+    "image_quality": "fair",
+    "notes": "Letter groups read by Anthropic Claude on enlarged crops; 30 doubtful signs settled by William L. L. Williams V on seven check sheets (30 Dec 2026), each sign against known signs of the same hand. Stains and one ink blot cover a few groups. Not blind: read with the clear copy at hand."
+   }
+  },
+  {
+   "id": "f1v",
+   "read": "read in part",
+   "shelfmark": "Torre do Tombo, Tribunal do Santo Ofício, Conselho Geral, PT/TT/TSO-CG/027/0007/002575, image 4 (f. 1v of the cipher copy)",
+   "date": "1 October 1674",
+   "year": 1674,
+   "country": "Portugal",
+   "route": "Lisbon -> Rome",
+   "places": {
+    "from": "Lisbon",
+    "to": "Rome"
+   },
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Clear copy of the same letter in the same file, images 1-2 (f. 40), with the formerly enciphered words underlined; word for word the same text, abbreviated in places."
+   },
+   "length": {
+    "tokens": 107,
+    "unit": "mixed",
+    "measured": true,
+    "file": "alignment.tsv"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://digitarq.arquivos.pt/documentDetails/1cf541b8c9004563a4378a54fb871ddc (DigitArq scan, 1,350 px)",
+    "image_quality": "fair",
+    "notes": "Letter groups read by Anthropic Claude on enlarged crops; 30 doubtful signs settled by William L. L. Williams V on seven check sheets (30 Dec 2026), each sign against known signs of the same hand. Stains and one ink blot cover a few groups. Not blind: read with the clear copy at hand."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "monoalphabetic"
+  ],
+  "summary": "Letters for letters, one alphabet, four signs for e and one sign (n) for que/qu; u and v share a sign, and f and v; separate signs for capital R and A. Words are kept apart and many short or harmless words are left in clear.",
+  "symbol_kind": "letters",
+  "word_division": "kept",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear copy in the same file (images 1-2) gives the text; no edition or study of this letter found (repo search: issues, catalogue, leads, research, 30 Dec 2026; web search on the nuncio, the confessor Manuel Fernandes and the 1674 suspension).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "William L. L. Williams V found the file in the Torre do Tombo sweep with Anthropic Claude, chose the target and settled 30 doubtful signs on seven check sheets. Claude transcribed, aligned and wrote this up.",
+  "tools": [
+   "Python (verify.py)",
+   "check sheets of enlarged signs"
+  ],
+  "models": [
+   "Anthropic Claude (Opus 5.5)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "The file found in DigitArq: clear copy (images 1-2) and cipher copy (images 3-5) of the same letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "crib testing"
+   ],
+   "what": "The heading and first line of the cipher copy aligned with the clear copy (Depois = Xpifda, de = xy, cifra = udsot): a letter-for-letter key with several e-signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "All 183 groups of images 3-4 aligned with the clear copy; key of 25 signs (key.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Seven check sheets (30 doubtful signs) answered by William L. L. Williams V; 160 of 183 groups give the clear-copy word exactly, against 9.5 on average and 26 at most for 300 shuffled keys (verify.py).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The clear copy of the same letter in the same file gives the plaintext word for word.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "independent clear copy",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "new cipher with solution",
+    "note": "found in the Torre do Tombo sweep (TSO Conselho Geral) and read with Anthropic Claude; doubtful signs settled by him on seven check sheets",
+    "date": "2026-12-30"
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the same letter (images 1-2) gives each enciphered word; the key reproduces 160 of 183 groups exactly.",
+  "gaps": [
+   {
+    "item": "Sagrada, comigo, governa, Portugal, elegesse, congregação",
+    "blocker": "workable",
+    "detail": "g-sign and n-sign not split by eye on the scan; a check sheet or a better image would settle them."
+   },
+   {
+    "item": "setembro (line 3), group in line 10, santo (f. 1v line 13)",
+    "blocker": "illegible",
+    "detail": "Under stains or an ink blot."
+   },
+   {
+    "item": "Inquisição (line 12, first), Inquisição (line 6), Inquisidor (short form), xy in line 7",
+    "blocker": "workable",
+    "detail": "One sign not told (sheet 7), the m-sign where q is wanted, a short form, a word with no clear-copy partner."
+   },
+   {
+    "item": "senão meter, ou, excommunhão, vivesse, fallar, communicasse",
+    "blocker": "workable",
+    "detail": "The key gives a near spelling (se nolo mneor, o, ebcmunhão, vivesseq, fallr, cummunicasse): a writer's slip or my reading; to look at again."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f1r",
+    "label": "Image 3 (f. 1r): heading and first paragraph",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read in part",
+    "read_share": 0.857,
+    "cipher_words": 77,
+    "holes": 11,
+    "summary": "The nuncio reports that the Prince's confessor, Father Fernandes, came to him about the New Christians: vacant seats on the Inquisition's General Council should be filled by the Pope or by the Prince, and an old member retired to make room."
+   },
+   {
+    "doc": "f1v",
+    "label": "Image 4 (f. 1v): the confessor's plan and the nuncio's answer",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read in part",
+    "read_share": 0.917,
+    "cipher_words": 108,
+    "holes": 9,
+    "summary": "The confessor wanted Frei Domingos de Santo Tomás put on the council and excommunication, reserved to Rome, for any appeal by the New Christians; the nuncio told him to keep quiet, Rome would act with justice, and asked to hear all he learned from the Prince."
+   }
+  ],
+  "notes": "No image in the repository; the DigitArq scans are linked. In the clear copy the confessor is only 'P.e Fr.'; the cipher copy spells him out as 'padre Fernandes' (Manuel Fernandes SJ, confessor of the Prince Regent Pedro). f. 2r (image 5) continues the letter in cipher and is not yet in this target.",
+  "fraction_read": 0.892,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "verify.py: 165 of 185 enciphered words read on images 3-4 (66 of 77 and 99 of 108); g/n doubts, short forms not fully spelled, stains and slips counted as holes."
+ }
+}
