@@ -1,6 +1,6 @@
-# Torre do Tombo, Colecção de São Vicente: ten volumes (liv. 3, 5, 8, 10, 12, 13, 17, 19, 22, 23), 2026-12-29
+# Torre do Tombo, Colecção de São Vicente: thirteen volumes (liv. 3, 5, 8, 10, 12, 13, 15, 17, 18, 19, 22, 23, 24), 2026-12-29
 
-Run by William L. L. Williams V (willwilliams111) with Claude Opus 5.5 (Anthropic) and Gemini, 29 Dec 2026. Ten volumes, paged in full (liv. 12, 13, 17, 19, 22 and 23 by Gemini).
+Run by William L. L. Williams V (willwilliams111) with Claude Opus 5.5 (Anthropic) and Gemini, 29-30 Dec 2026. Thirteen volumes, paged in full (liv. 12, 13, 15, 17, 18, 19, 22, 23 and 24 by Gemini).
 It follows `research/sweep_2026-12-11_antt_csv1/` (liv. 1), which found that the collection's summaries never say whether
 a letter is in cipher, so its ciphers can only be found by paging. **No cipher seen on any of the 1,081 images of liv. 5, the 700 of liv. 3, the 913 of liv. 10, the 473 of liv. 8 or the 301 of liv. 13**;
 `candidates.json` is `[]`.
@@ -123,6 +123,18 @@ where enciphered replies should be looked for:
 - 1668, Conde de Miranda, ambassador to Castile: CSV/22 image 465 (f. 232r), cap. 20; he is to be given the ciphers of
   the posts in Holland, France, England and Rome.
 
+## Liv. 15, 18 and 24 (paged by Gemini, checked by Claude on 30 Dec)
+
+Gemini paged these on 29 Dec the same way. On 30 Dec Claude re-read each scan list (948, 1,376 and 70 images, the
+same counts Gemini gave), looked at all 70 images of liv. 24 and at 29 and 28 images spread through liv. 15 and 18,
+and found Gemini's descriptions right. No cipher seen.
+
+| Volume | Images | Holds |
+|---|---|---|
+| [CSV/15](https://digitarq.arquivos.pt/documentDetails/2515540d5e25401780b4a967e25acc6c) | 948 | Literary, genealogical and geographical miscellany, 16th-17th c.: treatises on nobility (Frei Francisco Barreiros, Severim de Faria), extracts of Barros, lives of St Teotónio, roteiros and a plan of the bar of Damão |
+| [CSV/18](https://digitarq.arquivos.pt/documentDetails/9dca6f40d98349c2899a5c00aed93490) | 1,376 | Philip III's signed letters to the viceroys of Portugal, January-June 1617, with dispatch lists |
+| [CSV/24](https://digitarq.arquivos.pt/documentDetails/b9b6e4217b3f4a9fa88c2b8a9356c537) | 70 | Water-damaged microfilm of a register of royal grants and appointments, 1681-1684; most openings are filmed twice |
+
 ## Limits
 
 - Sheets at about 900 px a page: a few cipher words inside a dense cursive page could be missed; whole cipher passages,
@@ -133,5 +145,5 @@ where enciphered replies should be looked for:
 ## What is left
 
 - Colecção de São Vicente liv. 2, 4 and 6-26: liv. 7, 8, 9, 10, 12, 13, 15, 17-24 have images on DigitArq (liv. 2,
-  4, 6, 14, 16, 25, 26 do not). Liv. 3, 8, 10, 12, 13, 17, 19, 22 and 23 are now done.
+  4, 6, 14, 16, 25, 26 do not). Liv. 3, 5, 8, 10, 12, 13, 15, 17, 18, 19, 22, 23 and 24 are now done.
 - Manuel de Melo's own reports from the Emperor's court, 1555-1556 (Corpo Cronológico or Gavetas).

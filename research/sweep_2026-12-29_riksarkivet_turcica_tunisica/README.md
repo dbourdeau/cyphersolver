@@ -51,30 +51,28 @@ one page with figures looked at again at about 1600 px.
   the 1736 peace and trade treaty (articles I-XXIV); papers on the Tunis presents, 1739-1764 (Molinari, Khalil
   Efendi, consul Axel Ferner); and Italian consular papers of Carlo Tulin and Frumerie, 1799-1808. All clear.
 
-## Wachschlager 1698 (images 1-311, 315, 317 and 321 seen; 312-447 still to do)
+## Wachschlager 1698 (all 447 images)
 
 [SE/RA/2115/I/22/108](https://lbiiif.riksarkivet.se/arkis!R0003742/manifest), Diplomatica Polonica, "Residenten
-Georg Wachschlagers bref ufur Warsaw 1698": the Swedish resident's reports to Karl XII from Warsaw, January-August
-1698, with their enclosures. Same IIIF route as above (!1400 px), one request at a time; 12 requests dropped by our
-own proxy and were fetched again; no 403, 429 or 503; about 315 requests. Every image was looked at on sheets of eight.
+Georg Wachschlagers bref ufur Warsaw 1698": the Swedish resident's reports to Karl XII from Warsaw and the Polish
+camps, January 1698 to early January 1699, with their enclosures. Same IIIF route as above (!1400 px), one request at
+a time. Images 1-300 on 30 Dec UTC from 00:05Z (about 315 requests). Images 301-447 later the same UTC day, at the
+contributor's request: the server slowed to 30-45 s an image from about 13:50Z, many requests timed out (no 403, 429
+or 503), so we paused from 15:02Z to 21:37Z and finished at 22:34Z. About 540 requests to this host that UTC day in
+all, over the ~300 we budget; timed-out images were fetched again until every one opened whole. Every image was
+looked at on sheets of eight or sixteen.
 
 What it holds: the fight between the Cardinal Primate Radziejowski and August II after the 1697 election; the
-Rokosz and the Łowicz treaty of 5 May 1698 (French copy, images 225-238); the Sapieha-Ogiński war in Lithuania; the
+Rokosz and the Lowicz treaty of 5 May 1698 (French copy, images 225-238); the Sapieha-Oginski war in Lithuania; the
 Pacification Sejm diary (images 182-204); Brandenburg's Baron Hoverbeck as mediator; the Danish and Swedish alliance
-talks; copies in Latin, French and Italian (papal briefs of Innocent XII, Lord Paget's report from Adrianople,
-Mavrocordato's letters). No cipher on images 1-300: the reports are in clear German throughout, and the enclosures are
-clear copies.
-
-Images 301-326 were asked for later the same UTC day (30 Dec, from 13:47Z), at the contributor's request, which took
-the day's total for this host to about 375 requests, over the ~300 we budget per host and day. From image 312 the
-server slowed to about 40 seconds an image and most requests timed out (no 403, 429 or 503), so we stopped at 15:02Z.
-Images 301-311, 315, 317 and 321 came through and were looked at: reports and enclosures of August and September 1698
-(the Lemberg camp, the Danish alliance, a French news letter, the start of a "Diarium" of Lemberg), all in clear. The
-coverage record is marked "part"; images 312-447 (except 315, 317, 321) are left for another day.
+talks; the Lemberg camp and the winter quarters of the Saxon army (troop tables, e.g. images 389 and 424); the Elbing
+affair of October-December 1698 (Brandenburg's seizure, the Senate's and the Elector's letters, images 359-447);
+copies in Latin, French and Italian (papal briefs of Innocent XII, Lord Paget's report from Adrianople,
+Mavrocordato's letters, the Cardinal Primate's letters to the King). No cipher anywhere: the reports are in clear
+German, the enclosures are clear copies, and the number tables are troop strengths.
 
 ## What is left
 
-- Wachschlager (SE/RA/2115/I/22/108): images 312-447, except 315, 317 and 321.
 - Riksarkivet `--next`, larger volumes not reached today: SE/RA/2115/II/3/248 (Johan Kock, 1650-1653, R0003217, 399 images), and the Ulrika Eleonora series K 228-256
   (SE/RA/710003/02/007/d/2).
 - The two Funck volumes (I/6/11 and I/6/12) have no images on IIIF; they need the reading room or a later scan.
