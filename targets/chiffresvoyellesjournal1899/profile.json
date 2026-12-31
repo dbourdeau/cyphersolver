@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "target": "chiffresvoyellesjournal1899",
+ "title": "Le Journal, notice headed \"R.\", 6 May 1899",
+ "documents": [
+  {
+   "id": "journal-1899-05-06-r",
+   "read": "read in part",
+   "shelfmark": "Le Journal (Paris), 6 May 1899, p. 4, Petite correspondance (BnF ark:/12148/bpt6k7619179n, view f6)",
+   "date": "6 May 1899",
+   "year": 1899,
+   "country": "France",
+   "language": "fr",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known before 31 December 2026."
+   },
+   "length": {
+    "tokens": 20,
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/bpt6k7619179n/f6/pct:63,62.6,18,2.7/max/0/default.jpg",
+    "notes": "Compared again with the full-size scan on 31 December 2026 by the AI agent, which knew the text: every sign as printed. No person has checked it independently. The dataset OCR reads dl3 and lp925 where the scan has d13 and 1p925."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Nine letters written as figures (1 a, 2 e, 3 i, 4 o, 5 u, 6 l, 7 m, 8 n, 9 r); all other letters, s among them, plain.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "word_division": "kept",
+  "notes": "Groups separated by dashes. Same key as targets/chiffresvoyellesgilblas1894 (issue #4972). Here s is plain twice, and in 8 places a figure stands where the word needs s (3 six times, 5 once, 8 once). They are taken as an s misprinted as a figure, not as a second value of 3, and the words count as holes; see NOTES.md, The letter s.",
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no"
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "An AI agent did the work on the contributor's behalf. No person has checked it.",
+  "tools": [
+   "decode.py",
+   "check.py",
+   "pairs.py"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Notice found by a scan of Le Journal (March-October 1899) in the PleIAs/French-PD-Newspapers OCR, then read from the BnF image. 242 issues searched as text and 2 as images; no other notice in this system.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "Word-pattern search with the plain letters fixed and each figure standing for one letter; the key follows from systeme, femme, prendre, maladie, emotion. The same key had already been recovered on the project from other notices (issue #4972); it was noticed only afterwards.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "All 362,880 assignments of a e i o u l m n r to the figures 1-9: only the key makes 11 of 20 groups French words (next best 9).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "exhaustive search"
+   ],
+   "what": "Groups d13 and 731: of 22,596 French word pairs found before a word of number, only 'ai mis' and 'as mis' need as few as two changed signs. Proposed reading: j'ai mis.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "first_break": true,
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.55,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.txt: 11 of 20 groups straight from the key; 7 corrected words (s printed as a figure) and 2 proposed (j'ai mis) are holes. With 3 allowed to stand for s it would be 16 of 20.",
+  "fraction_read_unit": "words",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "date": "2026-12-31"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "groups d13 and 731",
+    "blocker": "too-short",
+    "detail": "Proposed as j'ai mis, assuming two slips of the press. A second notice in the same system would settle it."
+   },
+   {
+    "item": "the 7 words with an s printed as a figure",
+    "blocker": "too-short",
+    "detail": "A second notice by the same writer would show whether 3 stood for s in the key."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "journal-1899-05-06-r",
+    "transcription": "cipher.txt",
+    "decryption": "decode.txt",
+    "reading": "reading.txt",
+    "translation": "translation_en.txt",
+    "state": "read in part",
+    "language": "fr",
+    "summary": "A married man reports a recovery, says a system is safe and that he has put in a few words about the addressee and his wife; arrangements to follow.",
+    "cipher_words": 20,
+    "holes": 9,
+    "read_share": 0.55
+   }
+  ],
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "class": "read in part",
+  "key": "recovered"
+ }
+}
