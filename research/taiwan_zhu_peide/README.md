@@ -101,6 +101,7 @@ The sections above were written when the last lines of pages 4 and 5 were missin
 - All added places with three digits or more: 15 of 18 and 20 of 22. The misses: 1705 礎 (the rule gives 1805), 37?2 臆 (3902), 0058 亟 (0083) on 00008-008; ?989 現 (8909), 575? 亦 (5153) on 00008-011. Elsewhere on 00008-008, 0058 is 之, as the rule has it: the character copied here may be wrong. Nothing was corrected.
 - 20 and 33 places were added. After the signature of 00008-008 stand 950? 養 and 0075 亥, in the public code, probably the day (22) and the hour; they are not counted.
 - **Copy**: two new readers and a third for the differences, one copy only, planned so whatever the margin. Same group, `?` included, at 19 of 20 and 27 of 33 places; same character at 19 and 32; all 165 digits seen by both are equal. On 00008-011 one character is blacked out and left `?`. The writer had seen the new views while cropping them, after the plan was hashed. The mark of the archive and the mouse pointer cover a few places.
+- **Second blind copy of the added places of 00008-011**, asked for after the first count because it passed with no case to spare, so outside the plan above; two new readers and a new third, same views, one recount, no third copy. Added places alone, same rule: **first copy 12 of 13, second copy 14 of 15** (0.933, best shuffle 0.267; 13 were needed, so one case to spare). **Both copies pass this small test.** The two counts share their 13 first cases and are not added together; the two new cases, 鄉 and 擬, had only two digits settled before. Every place: 22 of 24. The misses are again 現 (99?9 here) and 亦 (575?). Same group between the two new readers at 23 of 33 places, same character at 31, all 90 digits seen by both equal. The writer already knew the views, the first copy and its misses; the new readers did not. Measure 2 stays **not settled**. Addendum 6, hashed before this second copy but after the views had been opened: `5c0b82df112298284bc1e3c95a267c4a372645303e711a3bebf1a095d23d61f3`.
 
 ## What this does and does not say
 
@@ -116,6 +117,7 @@ Protocol `4a3961efa2dd0a1f3301aee6ef38a167b2cb1f3f1fc656474c8279e9616ee15e`; add
 - `pairs.tsv`: the pairs of the first copy sorted by group within each part, at least two digits settled, `?` for a digit not settled. `case` marks the cases of measure 1, `new_in_half_2` those of measure 2. Common variant forms are written as one character.
 - `pairs_second_copy.tsv`: the same for the second copy of each second half.
 - `pairs_bas.tsv`: the pairs of the places added later (bottoms of pages 4 and 5), same form. `new_character` marks the cases counted for the added places alone. The three other tables were not changed.
+- `pairs_bas_second_copy.tsv`: the same for the second copy of the added places of 00008-011.
 - `key.tsv`: the two candidate rules as frozen, with the places that agree with the written page or digit or differ from it. All exploratory.
 - `replay.py`: recounts the figures. 27 of the 33 frozen rules, the rules counted apart, the choice of the form learned by program and the comparison of the readers are not recounted.
 

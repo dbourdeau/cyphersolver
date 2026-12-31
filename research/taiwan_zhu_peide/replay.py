@@ -1,4 +1,5 @@
-"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy.tsv, pairs_bas.tsv and key.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy.tsv, pairs_bas.tsv,
+pairs_bas_second_copy.tsv and key.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -56,13 +57,14 @@ for r in rows(HERE / "key.tsv"):
         check("key.tsv " + r["item"] + " " + r["part"] + " " + r["public"], got, r["written"])
 
 P, P2, LOW = rows(HERE / "pairs.tsv"), rows(HERE / "pairs_second_copy.tsv"), rows(HERE / "pairs_bas.tsv")
+LOW2 = rows(HERE / "pairs_bas_second_copy.tsv")
 public = defaultdict(set)
 for name in ("cn.csv", "tw.csv"):
     for r in rows(SUN / name, ","):
         public[r["character"]].update(int(x) for x in r["code"].split())
-for r in P + P2 + LOW:
+for r in P + P2 + LOW + LOW2:
     r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
-check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P + P2 + LOW), True)
+check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P + P2 + LOW + LOW2), True)
 fits = lambda g, w: w is not None and all(a in ("?", b) for a, b in zip(g, w))
 agrees = lambda r, f, numbers=None: any(fits(r["group"], f(n)) for n in (numbers or r["n"]))
 covered = lambda X, f: [r for r in X if any(f(n) for n in r["n"])]
@@ -137,4 +139,8 @@ for item, alone, every, totals in ((A, (9, 12), (15, 18), ((63, 74), (61, 74))),
         half = [r for r in Y if r["item"] == item and r["new_in_half_2"] == "1"]
         seen = {r["character"] for r in covered(half, OWN[item])}
         test(f"{item}, candidate, half 2 ({copy}) and added places", half + [r for r in new if r["character"] not in seen], OWN[item], want)
+
+# the second blind copy of the added places of 00008-011, alone
+test(f"{B}, candidate, added places alone, new characters, second copy", [r for r in LOW2 if r["new_character"] == "1"], OWN[B], (14, 15))
+check(f"{B}, candidate, added places, every place, second copy", places([r for r in LOW2 if r["d"] >= 3], OWN[B]), (22, 24))
 sys.exit(bool(failed))
