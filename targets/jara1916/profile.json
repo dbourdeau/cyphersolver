@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "target": "jara1916",
+ "title": "Two cipher telegrams of Gen. Heriberto Jara to Gen. Cándido Aguilar, 4 and 6 May 1916 (CEHM CC.3.1): clave 43, deciphered at the time; two key values corrected, six added",
+ "documents": [
+  {
+   "id": "a",
+   "read": "read in part",
+   "shelfmark": "Centro de Estudios de Historia de México Carso (CEHM), fondo CC, CC.3.1, images 3-12",
+   "date": "4 May 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Gen. Heriberto Jara (Orizaba) -> Gen. Cándido Aguilar, Minister of Foreign Relations (Mexico City)",
+   "places": {
+    "from": "Orizaba",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 9,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "Deciphered between the lines at the time; typed clear copy on images 25-29."
+   },
+   "length": {
+    "tokens": 1450,
+    "distinct": 64,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CC/3/1/CC.3.1.0003.jpg",
+    "image_quality": "fair",
+    "notes": "Images 3 and 5-7 copied twice, 8-12 once; four numbers covered by ink. One reader. No person has checked it."
+   }
+  },
+  {
+   "id": "b",
+   "read": "read in part",
+   "shelfmark": "Centro de Estudios de Historia de México Carso (CEHM), fondo CC, CC.3.1, images 17-20",
+   "date": "6 May 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Gen. Heriberto Jara (Orizaba) -> Gen. Cándido Aguilar, Minister of Foreign Relations (Mexico City)",
+   "places": {
+    "from": "Orizaba",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "Deciphered in part between the lines at the time; typed clear copy on image 16."
+   },
+   "length": {
+    "tokens": 925,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CC/3/1/CC.3.1.0017.jpg",
+    "image_quality": "fair",
+    "notes": "Copied twice, no difference. One reader. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Clave 43: homophonic two-figure numbers, two to seven for a common letter, with numbers for con (44, 84), que (47, 87), para (43, 83) and ll (13, 23), mixed with words in clear.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 67,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Both telegrams were deciphered at the time, in the file itself: glosses on images 3-12, 17, 19 and 20, clear copies on images 16 and 25-29."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work; Claude agents copied, measured and wrote it up. No person has read the images or the texts.",
+  "tools": [
+   "targets/jara1916/count_words.py",
+   "targets/jara1916/decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "The 2,375 numbers of the two telegrams; images 3, 5-7 and 17-20 copied twice without a difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Table of clave 43 (columbus1916, lopezmanzano1916) hashed before the images were opened, one run for each telegram against 200 shuffled tables: A -2.234, best control -4.212, z 10.1; B -2.201, best control -4.247, z 10.3. Not blind: the glosses lie over the numbers.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Eight values from the gloss and the clear copies: 43 and 83 = para (before: o and y), 41 and 81 = x, 25 = ñ, 21 = j, 23 = ll, 52 = q.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key taken from telegram A alone, applied to B: 920 of 925 numbers have a value, 197 of 215 cipher words exact. Made after the test.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table of clave 43 from columbus1916 and lopezmanzano1916 fits both telegrams; the gloss and the clear copies of 1916 give the other values.",
+  "key_evidence": "A key taken from telegram A alone gives 197 of the 215 cipher words of telegram B exactly; the clear copies on images 16 and 25-29 say the same text.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.928,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "count_words.py: exact cipher words by key.tsv alone, 262 of 283 (A) and 200 of 215 (B). With the gloss and clear copies of 1916: 279 and 212.",
+  "verification": [
+   "contemporary decipherment",
+   "independent clear copy",
+   "key confirms"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1916",
+    "note": "Glosses and typed clear copies in CC.3.1."
+   },
+   {
+    "who": "agp1p7",
+    "role": "key or decipherment used",
+    "date": "2026-12-28",
+    "note": "Table of clave 43 in targets/lopezmanzano1916 (PR #4703), part of the table tested here."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-11-02",
+    "note": "Lead 1455, CEHM CC.3.1."
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "date": "2026-12-31",
+    "note": "Transcription, test and eight values of clave 43, with Claude agents."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "a",
+    "label": "4 May 1916: Jara to Aguilar, against Nafarrate's command in the Huasteca",
+    "transcription": "transcription.tsv",
+    "decryption": "texts/decryption_a.txt",
+    "reading": "texts/reading_a.md",
+    "translation": "texts/translation_a.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.926,
+    "cipher_words": 283,
+    "holes": 21,
+    "cipher_markup": "⟦⟧",
+    "summary": "Jara passes on his answer to Carranza: he asks him to reconsider the naming of General Nafarrate in the Huasteca, whose forces protected oil drilling without authority, and asks Aguilar for help.",
+    "note": "Deciphered at the time; not a new reading. 262 of 283 cipher words exact by the key alone; 19 not exact, 2 doubtful in sense (Quintanalgea). Sheet 1 is missing and is taken from the clear copy."
+   },
+   {
+    "doc": "b",
+    "label": "6 May 1916: Jara to Aguilar, oil contracts at Pánuco",
+    "transcription": "transcription.tsv",
+    "decryption": "texts/decryption_b.txt",
+    "reading": "texts/reading_b.md",
+    "translation": "texts/translation_b.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.93,
+    "cipher_words": 215,
+    "holes": 15,
+    "cipher_markup": "⟦⟧",
+    "summary": "Jara says that the First Chief has been taken by surprise, that illegal oil contracts are protected by the chief of arms of Pánuco, and asks that the decision be revoked and an officer of his own division sent.",
+    "note": "Deciphered at the time; not a new reading. 200 of 215 cipher words exact by the key alone."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "images 8-12",
+    "blocker": "workable",
+    "detail": "Copied once only; a second copy is needed."
+   },
+   {
+    "item": "covered numbers",
+    "blocker": "illegible",
+    "detail": "Four numbers under ink: image 9 line 6 (one), image 10 lines 12 (one) and 13 (two)."
+   },
+   {
+    "item": "Quintanalgea",
+    "blocker": "workable",
+    "detail": "The cipher has it twice; the clear copy has Quintana, telegram B Quintanar."
+   }
+  ],
+  "notes": "No image in the repository; the scans are on the CEHM viewer."
+ }
+}

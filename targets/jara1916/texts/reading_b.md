@@ -1,0 +1,16 @@
+# Reading, telegram B, 6 May 1916: General Heriberto Jara (Orizaba) to General Cándido Aguilar, Minister of Foreign Relations
+
+Images 17-20 of CC.3.1, clave 43. Part of it is deciphered between the lines (image 17 top, image 19 bottom, image 20); over the rest the clerk only ticked the numbers off. A typed clear copy of the time is on image 16. Not a new reading. ⟦ ⟧ = words in cipher; [..] = a word where the numbers do not give the word exactly and which is taken from the clear copy, the gloss or the sense; (?) = doubtful. Capitals, accents and punctuation are ours.
+
+18 [or 16], Orizaba, Ver., 6 mayo, Off., D. 12.20 pm, R. 1.10 pm. Gral. Cándido Aguilar, Ministro Relaciones. Muy urgente.
+
+Los ⟦enemigos [parece] que han conseguido sorprender a nuestro Primer Jefe. [Ahora] resulta que⟧ ni siquiera ⟦Nafarrate va a los [cantones] del Norte a encargarse de⟧ la Comandancia Militar, sino que ⟦va el Gral. [ex] (?) felicista Juan N. Guerra⟧, subalterno de aquél. Si antes, teniendo ⟦fuerzas de Tamaulipas solamente en Pánuco, los contratos y trampas petrolíferos estaban a la⟧ orden del día. Acaba de venir de Tampico una persona ⟦y me dice que aquello es un escándalo, [ahí] (?) se registran [contratos] en contra de los decretos relativos⟧ expedidos en este Estado, siendo ⟦apoyados estos malos actos por⟧ el jefe de armas de ⟦Pánuco, que es de las fuerzas [de] Nafarrate, y pasa sobre las⟧ autoridades civiles. Vd. considerará ⟦que ahora, con las nuevas atribuciones, si el Jefe no revoca su acuerdo, lo que constituye [un] [despojo] para⟧ el Estado, ⟦va a llegar al máximun. Yo sabía que varios [petroleros] de mala ley venían haciendo [estos] trabajos en vista de la resistencia que [encuentran] en⟧ este Gobierno de mi cargo ⟦para evitar contratos leoninos, etc., y como no pudieron vencer aquí debido a que por fortuna todavía no claudico ante Su Magestad el Oro, es por eso⟧ por lo que han puesto ⟦en juego todas sus mañas e [influencias] para sustraerse a la acción de⟧ este Gobierno ⟦e ir a buscar apoyo en el [vecino]⟧ Estado de Tamaulipas. Así pues, ⟦es de imperiosa necesidad que Ud. haga todo esfuerzo para conseguir que sea revocada la disposición⟧, advirtiéndole que se ⟦puede mandar un jefe de esta [División], como Alemán o Palacios, que son honrados y creo que pueden dominar la situación, que creo⟧ no se ha agravado, supuesto que ahora tenemos controlado mucho más de esa zona. ⟦Y Peláez y Quintanar⟧ están en tratos para rendirse y así lo comuniqué a Secretaría de Guerra. Espero sus buenas noticias y salúdo a Ud. con todo afecto. El Gob. y C. M. del Edo., Gral. Heriberto Jara.
+
+## Where the clear copy differs from the cipher
+
+- *el Gral. [ex] felicista Juan N. Guerra*: the numbers give *e y*, 82 (y) where 81 (x) would give *ex*; the clear copy has "el felixista, hoy Gral. Juan N. Guerra". Our *ex* is a guess.
+- *[ahí] se registran*: numbers *a e i*; the clear copy has "y se registran con frecuencia"; "con frecuencia" is not in the cipher.
+- *decretos relativos*: "relativos" is not in the clear copy.
+- *contratos leoninos, etc.*: "etc." is not in the clear copy.
+- *en el [vecino] Estado de Tamaulipas*: numbers *veeino*; the clear copy has "en el Gobierno del Estado de Tamaulipas".
+- *conseguir*: the gloss writes s where the numbers have 83 = para.
