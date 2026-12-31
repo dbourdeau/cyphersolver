@@ -24,16 +24,17 @@
     "source": "No decipherment or edition found (Desjardins II: no Ridolfi dispatch of Nov 1507-Jan 1508). The sister letter cc. 1r-2r (25 Nov 1507) carries a contemporary interlinear decipherment."
    },
    "length": {
-    "tokens": 1994,
-    "distinct": 70,
+    "tokens": 1859,
+    "distinct": 120,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription/C_3r_l10-4r_fable.txt"
+    "file": "twocool/transcription_3r-4r.txt"
    },
    "transcription": {
-    "by": "mixed",
+    "by": "llm from images",
+    "source": "BNCF Teca, idr=BNCF0003826832 to 0003826834",
     "image_quality": "poor",
-    "notes": "3r lines 1-9: one pass by Claude Opus 5.5 with one review plate answered by Brice Dudout (transcription/C_3r_l1-9.txt). 3r line 10 to 4r: one pass by Claude Fable 5.2 via API from line strips of the BNCF Teca images (821-865 px), agreement 0.80 with our pass on 3r lines 6-9 (transcription/C_3r_l10-4r_fable.txt). No second pass; not compared with the manuscript by a person. Tokens counted on both files. 70 distinct labels, unidentified signs excluded."
+    "notes": "The transcription read is by twocool with Claude, 22 Dec 2026, from 4x crops of the public images (about 830 px wide); not blind, the reader followed the decode. 1,859 labels in 49 cipher lines, 120 different (doubt marks dropped). Two earlier passes of 19 Dec 2026 (transcription/) agree with it at 0.89 of 1,808 signs. Independent transcription: Mikael Hammarlind (transcription2026/), first pass frozen before a decode was seen. No person has compared any of them with the manuscript."
    },
    "read": "read"
   }
@@ -61,7 +62,7 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "machiavelli1510v134 (key/KEY.tsv)",
-  "distinct_symbols": 70
+  "distinct_symbols": 120
  },
  "conditions": {
   "prior_solution": {
@@ -81,16 +82,18 @@
    "label decoder (key/decode.py)",
    "protocol/measure.py",
    "Claude Fable 5.2 via API (transcription)",
-   "h3/tools/measure.py"
+   "h3/tools/measure.py",
+   "twocool/decode.py"
   ],
   "sessions": 2,
   "first_date": "2026-12-19",
-  "last_date": "2026-12-22",
-  "human_role": "Brice Dudout set the rules (pre-registration, frozen key, one held-out test) and answered one review plate of doubtful signs; AI agents transcribed, decoded, measured and wrote up.",
+  "last_date": "2026-12-30",
+  "human_role": "Brice Dudout set the rules (pre-registration, frozen key, one held-out test) and answered one review plate of doubtful signs; AI agents transcribed, decoded, measured and wrote up. twocool and Mikael Hammarlind each worked with Claude on their own transcription.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
    "Claude Fable 5.2 (Anthropic), via API, transcription of 3r line 10 to 4r",
-   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout, unified key and re-test of 22 Dec 2026"
+   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout, unified key and re-test of 22 Dec 2026",
+   "Claude Opus 5.6 (Anthropic), agent run by twocool, transcription and reading; a first partial pass with Claude Opus 5.5"
   ]
  },
  "solution": [
@@ -135,13 +138,43 @@
    "kind": "verification",
    "what": "Review round 22 (PR #3031, AI agent review): every hash verifies and the re-test replays exactly (0.937, best of 200 controls 0.320; 0.881 without the five additions). The comparison announced in the pre-registration was run: KEY_1508b on the same cipher gives 0.743 (best control 0.292), a rough comparison because its labels are the older, merged ones. The gloss of c. 1v lines 1-6 reads on the BNCF image as transcribed. The key is supported, not validated.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "Mikael Hammarlind: KEY_UNIFIED on his own transcription, with a rule fixed before the run (common Florentine words found in the decode): 0.569, below the best of 200 controls (0.712). Bar not met. The rule cannot tell this undivided text from controls; some Italian fragments, no whole line.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "twocool: new transcription of all 49 cipher lines from 4x crops, going back to the image where the sense failed; values on the VI/82 sheets that KEY_UNIFIED leaves out were added (b, vi, z, tempo, nulls, names 31, 38, 43).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "twocool: the whole letter and the copy of 17 January read as continuous Italian. 730 of 743 cipher words by the key alone (count of the review of PR #3371; the contributor counts 733).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "twocool: log-probability per letter -1.705 against -2.672 for the best of 200 permuted keys. Made after the reading, so not a held-out test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review of PRs #3371 and #5556: Mikael Hammarlind's transcription, decoded with twocool's key, was compared by script with twocool's text: 43 of its 49 lines are nearest to their own line; his first pass, frozen before he saw a decode, gives nearly the same.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
    "date": "2026-12-22",
    "verdict": "not applicable",
-   "notes": "docs/_validate.py not run: no reading is claimed. Pre-registered re-test (h3/protocol/MESURE_H3.txt): 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping; post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306. First test (protocol/MESURE_H.txt): 0.546 against 0.314, bar not met. Neither freeze was published before the measurement."
+   "notes": "docs/_validate.py not run on the reading: its transcription followed the decode, so a score would not be a test. The support is the period key, the test on the glossed sister letter and the comparison with an independent transcription. Pre-registered re-test (h3/protocol/MESURE_H3.txt): 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping; post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306. First test (protocol/MESURE_H.txt): 0.546 against 0.314, bar not met. Neither freeze was published before the measurement."
   },
   "class": "read",
   "key": "partial",
@@ -157,16 +190,21 @@
   "fraction_read": 0.983,
   "key_file": "twocool/KEY_3r-4r.tsv",
   "gaps": [
-    {
-     "item": "code numbers [92] (twice) and [2]",
-     "blocker": "no-key-material",
-     "detail": "92 is not in the name list of VI/82 c. 3r as read by twocool; no other key or gloss known."
-    },
-    {
-     "item": "comparison with the manuscript by a person; blotted and struck signs",
-     "blocker": "needs-physical-access",
-     "detail": "The public images are about 830 px wide."
-    }
+   {
+    "item": "code numbers [92] (twice) and [2]",
+    "blocker": "no-key-material",
+    "detail": "92 is not in the name list of VI/82 c. 3r as read by twocool; no other key or gloss known."
+   },
+   {
+    "item": "seven words with a letter that the key does not give or with a doubtful sign; three with a doubled l written once in the reading",
+    "blocker": "illegible",
+    "detail": "Slips of the writer or signs with two values; listed in twocool/README.md."
+   },
+   {
+    "item": "comparison with the manuscript by a person; blotted and struck signs",
+    "blocker": "needs-physical-access",
+    "detail": "The public images are about 830 px wide."
+   }
   ],
   "texts": [
    {

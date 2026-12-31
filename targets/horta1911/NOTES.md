@@ -33,10 +33,10 @@ Notice the clean two-half structure: the four odd `d2` digits `{1, 3, 7, 9}` map
 
 ## Transcription doubts
 
-- `87030` — read: `87030` (checked at 2x zoom and decoded); earlier `mpr2` flagged the last digit as doubtful. At p. 84 r. 08 it decodes to *Embarque*, completing `11723` (*des*) + `87030` (*embarque*) = *desembarque*, decisively confirming `0`.
-- `48734` — read: `48734` (clearly written on the Lisbon receiving form). Maps literally to p. 222 r. 44 (*Chemnitz*), which does not fit *passageiros destinados*. Changing one digit (`d3`: 7 -> 8) gives `48834` = p. 226 r. 44 (*Horta*), the port of dispatch. Counted strictly as a hole.
+- `87030` (sheet 2) - read: `87030`; checked: image, decode; by the contributor at 2x zoom; an earlier copy (`mpr2`) flagged the last digit as doubtful. At p. 84 r. 08 it decodes to *Embarque*, completing `11723` (*des*) + `87030` (*embarque*) = *desembarque*, decisively confirming `0`.
+- `48734` (sheet 2) - read: `48734`; checked: image, decode; clearly written on the Lisbon receiving form, by the contributor. Maps literally to p. 222 r. 44 (*Chemnitz*), which does not fit *passageiros destinados*. Changing one digit (`d3`: 7 -> 8) gives `48834` = p. 226 r. 44 (*Horta*), the port of dispatch. Counted strictly as a hole.
 
 ## Remaining gaps
 
-- `48734` — probable single-digit telegraph/encoding slip for `48834` (*Horta*); kept strictly open.
-- Missing sheet 3 — record `132177` stops after *fazendo*; neighbouring records `132173`-`132185` were checked and do not contain sheet 3.
+- `48734` - blocker: illegible; as written *Chemnitz*, probably a single-digit slip for `48834` (*Horta*); kept strictly open.
+- Missing sheet 3 - blocker: needs-physical-access; record `132177` stops after *fazendo*; neighbouring records `132173`-`132185` were checked and do not contain sheet 3.

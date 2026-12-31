@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Come back quickly: two cipher notices of Andr&eacute; in Le Journal, July 1901</title>
+<meta name="description" content="Two personal notices in the Paris newspaper Le Journal, headed 1874. and signed Andr&eacute;. He writes to the woman he loves, in cipher and by ear. The key was found from the cipher alone; 29 of 30 words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">Vb dfceb ecrtytb<br>je taime mignone<br>v = j &middot; b = e &middot; d = t &middot; f = a &middot; c = i</div>
+  <p class="kicker">Le Journal, Paris &middot; simple substitution &middot; 13 and 28 July 1901 &middot; key recovered from the cipher alone</p>
+  <h1>Come back quickly: two cipher notices of Andr&eacute; in Le Journal, July 1901</h1>
+  <p class="sub">Andr&eacute; writes to the woman he loves in the small notices of a Paris newspaper. He spells by ear.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete (29 of 30 words)</span></p>
+<dl>
+  <dt>The notices</dt><dd>Two short personal notices in the <i>Petite Correspondance</i> of Le Journal. Both begin with 1874. and end with Andr&eacute;. in clear. Who he and the reader were is not known.</dd>
+  <dt>Where</dt><dd>Biblioth&egrave;que nationale de France, JOD-220: <a href="https://gallica.bnf.fr/ark:/12148/bpt6k7624127n/f8.item" rel="noopener">13 July 1901, p. 8</a>, and <a href="https://gallica.bnf.fr/ark:/12148/bpt6k7624142b/f6.item" rel="noopener">28 July 1901, p. 6</a>.</dd>
+  <dt>The cipher</dt><dd>Each letter always has the same other letter. The breaks between words are kept.</dd>
+  <dt>How the key was found</dt><dd>From the cipher alone, by a computer search on both notices together.</dd>
+  <dt>What they say</dt><dd>I love you; write, and come back quickly.</dd>
+  <dt>Still open</dt><dd>One word, printed with a letter too many.</dd>
+  <dt>Credit</dt><dd>Jo&atilde;o Costa (joaocpst-code), with Antigravity (Gemini Neon): key, reading and translation (<a href="https://github.com/dbourdeau/cyphersolver/pull/5247" rel="noopener">PR #5247</a>). Bryce Adams found the notices (<a href="https://github.com/dbourdeau/cyphersolver/issues/4886" rel="noopener">issue #4886</a>).</dd>
+</dl>
+</div>
+
+<h2 id="notices"><span class="num">01</span> The two notices</h2>
+<figure class="creveal" data-src="reveal/andre1874journal1901.json"></figure>
+<h3>13 July 1901</h3>
+<p class="ct" translate="no">1874. Vb dfceb ecrtytb bd pyakgb mb dyc gblcbbt lcdb mytbg dbp ublgb. Andr&eacute;.</p>
+<blockquote lang="fr" translate="no"><p>Je t&rsquo;aime mignonne et souffre de toi [reviens] vite donner tes l&egrave;vres. Andr&eacute;.</p></blockquote>
+<p>&ldquo;I love you, darling, and suffer from missing you; come back quickly to give me your lips.&rdquo;</p>
+<h3>28 July 1901</h3>
+<p class="ct" translate="no">1874. Dya ebp qbtpb lyt lbg dyc b vb dbeb ef ibu zhbgc bzgc b. gblc. bt lcd ebeigfpb, Andr&eacute;.</p>
+<blockquote lang="fr" translate="no"><p>Tous mes pens&eacute;es vont vers toi et je t&rsquo;aime, ma belle ch&eacute;rie ; &eacute;cris et reviens vite m&rsquo;embrasser, Andr&eacute;.</p></blockquote>
+<p>&ldquo;All my thoughts go towards you and I love you, my fair darling; write and come back quickly to kiss me.&rdquo;</p>
+<p>The French here is put into normal spelling. The key gives <i>tou mes pense von ver toi e je teme</i>: Andr&eacute; leaves out letters that nobody hears. In the second notice <i>reviens</i> is printed as two words with a stop between them, <i>revi. en</i>.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<table>
+<tbody>
+<tr><th>Clear</th><td class="c" translate="no">a b c d e f g h i j l m n o p r s t u v</td></tr>
+<tr><th>Cipher</th><td class="c" translate="no">f i z m b k r h c v u e t y q g p d a l</td></tr>
+</tbody>
+</table>
+<p>The letters k, q, w, x, y and z do not occur in the clear text. The commonest cipher letter is b, for <i>e</i>: 30 of 110 letters. It was first thought that b might stand for several vowels, because so many words end in it. It does not.</p>
+
+<h2 id="checks"><span class="num">03</span> How sure it is</h2>
+<ul>
+<li><b>One key for both.</b> The same twenty letters turn both notices into French. We applied the key by hand and got the same text: 11 of 12 words and 18 of 18.</li>
+<li><b>False keys.</b> By the contributor&rsquo;s test, none of 2,000 random keys gives text that looks as French as this. The same search on 25 made-up texts without meaning did not come near it. We read the script of this test but did not run it.</li>
+<li><b>Other keys.</b> We compared the key with the keys of the other folders of this project that have one in the same form. None is the same.</li>
+<li><b>Not checked.</b> The contributor compared the letters with the scans and corrected one letter of the first copy. We did not open the scans, and no person on our side has.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<p>In the first notice <span class="c">gblcbbt</span> gives <i>revieen</i>. The word is <i>reviens</i>, written by ear as <i>revien</i>, with one <i>e</i> too many. We count it as open. No earlier solution was found, but not every list of such notices was searched.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Le Journal (Paris), 13 July 1901, p. 8, and 28 July 1901, p. 6, on Gallica. The pages are linked, not shown.</li>
+<li>Jo&atilde;o Costa, archive of the work, <a href="https://doi.org/10.5281/zenodo.25771989" rel="noopener">Zenodo</a> (texts CC BY 4.0, code MIT).</li>
+<li>Other cipher notices of Paris newspapers on this site: <a href="elbiar31journal1900.html">El Biar 31 and 34 others, 1894 to 1902</a>, <a href="bl244journal1902.html">thirteen notices in five ciphers, 1892 to 1902</a>, <a href="lejournal1899vb.html">V. B. to S. O. R., 1899</a>. They have other keys.</li>
+</ul>
+<p class="muted">Copy, key, tests and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/andre1874journal1901">targets/andre1874journal1901</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -23,6 +23,10 @@ vowel (cross a, dot e, 6-loop i, hook o, stroke u), the bare numerals 10, 4, 2, 
 and marks above add n (caret), s (bar), r (check) or l (tick). Code groups carry a small cross above: 145 = V.Md.,
 8 + hook = Señoria, 6 + hook = republica.
 
+**This table is Cp.30** (added 31 December 2026). The Genoa table of 1577, as completed in PR #5544 (Doria, 1577), and the cipher Cp.30 of `targets/genova1580` are one cipher: all 57 consonant and vowel signs that both key files hold have the
+same value, 28 code words are in both, and none differs (script comparison in the review of PR #5570). `targets/genova1580/mendoza1581/key-additions.tsv` has more codes for words, in alphabetical order; they were not tried on the letters of
+this folder. The older `key_frozen.tsv` here differs only in rare signs that later letters corrected (14, 26, 34, 2).
+
 `key_frozen.tsv` is K_P2 as published on origin/main, with only the changes his own notes give for the Genoa table
 (8 = b, not g as in Pérez's hand; Pérez-only values dropped). It was frozen (SHA-256 in `key_frozen.sha256`) before
 this letter was decrypted, and nothing in it was learnt from this letter. `key.tsv` = `key_frozen.tsv` (no values were

@@ -41,6 +41,14 @@ Both notices were visually verified at 3x zoom against the native full-resolutio
 - 13 July 1901: `dyo` -> `dyc` (clearly printed `c`, decoding to *toi* in *et soufre de toi*).
 - 28 July 1901: trailing stop after `ebeigfpb` is a comma (`ebeigfpb,`), not a period.
 
+## Transcription doubts
+
+- `dyc` (13 July) - read: dyc, where the first copy (issue #4886) had `dyo`; checked: image, decode; the contributor's reading at 3x zoom, *toi*
+- comma after `ebeigfpb` (28 July) - read: a comma, where the first copy had a stop; checked: image, decode; no letter changes
+- `gblcbbt` (13 July) - read: gblcbbt, *revieen*; checked: image, decode; a letter too many as printed, a hole
+
+The scans were compared by the contributor only; the review did not open them.
+
 ## Remaining gaps
 
 - *gblcbbt* (*revieen* for *reviens*) in 13 July 1901 — blocker: misprint / writer doubling of `b` (`e`) in the printed notice.
