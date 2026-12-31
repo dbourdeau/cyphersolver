@@ -18,6 +18,8 @@
 ## Transcription Verification & Copy Comparison (28227 vs 28228)
 **Corrected in the PR review, 29 December 2026 (#4715):** `III-а` 4в `77365`, `III-б` 4г `9103`, `III-в` 58 `7213`, `III-д` 2а `2763`, `III-д` 13г `7687` (first figure hard to read), `IV-а` 4 `26710`, `V` 2а `5783`. Only `III-д` 2а (3, not 4) and `V` 2а (3, not 8) change a value.
 
+**Two doubtful cells (31 December 2026, #5564):** a second reading of both copies by Joshua Farrow agrees with ours in 102 of 104 cells. `III-в` 32а (we have `3997`, 7) and `III-б` 16а (we have `6317`, 7) end in a figure that can be 4 or 7 on the zoomed scan. No sum controls these cells, so both stay doubtful.
+
 All 52 uncontrolled single-row cells (tables `III-в`, `III-б` cols. 7–29, `IV-а`, `III-г`, and `V`) were re-inspected on zoomed crops of both `doc_28227_p01.png` (copy 1) and `doc_28228_p01.png` (copy 2):
 - **Table `III-в`:** All entries stand in row `а` (including cols. 32–42). Col. 33 (`3303`, true value `3`) is clipped by the vertical fold on copy 1 (`330[...]`) and fully legible as `3303` on copy 2. Col. 38 shows `9091` over `630` (`9091630` -> `1630`) on both copies. Col. 40 reads `765100` (`100`) on copy 1 (first digit slightly curved on copy 2, same `100`). Col. 63 (not 62) reads `3331` on copy 1 and `3531` on copy 2 (dummy prefix differs in the 2nd digit; same true value `1`).
 - **Table `III-б` (cols. 7–29, row `а`):** Col. 7 reads `93722` (`22`) clearly on copy 2 (penultimate digit slightly looped on copy 1). Col. 10 is `2793` (`3`), col. 15 is `73925` (`25`), col. 17 is `29818` (`18`), and col. 29 is `4307` (`7`) on both copies. Col. 28 reads `8972` (`2`) clearly on copy 2 (curled final digit on copy 1 can resemble `3`).

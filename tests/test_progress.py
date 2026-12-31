@@ -162,8 +162,8 @@ class ProgressTests(unittest.TestCase):
         self.assertEqual(credited, set(data['messages']))
         html = (root / 'index.html').read_text(encoding='utf8')
         self.assertIn('href="profile-audit.csv"', html)
-        self.assertIn(f"≈{len(credited):,}</b> cryptograms deciphered", html)
-        self.assertGreaterEqual(html.count(f"{data['totals']['complete']:,} complete · "
-                                          f"{data['totals']['partial']:,} partial"), 2)
+        self.assertIn(f"≈{len(credited):,}</b> messages deciphered", html)
+        self.assertGreaterEqual(html.count(f"{data['totals']['complete']:,} read in full · "
+                                          f"{data['totals']['partial']:,} read in part"), 2)
         for metric, counts in data['breakdown'].items():
             self.assertEqual(sum(counts.values()), len(data[metric]))

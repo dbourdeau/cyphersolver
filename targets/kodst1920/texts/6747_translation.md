@@ -4,4 +4,4 @@ Translation of 6747_reading.md (catalogue 6747, Ew/6 2658/II, 14 Jan 1920). Squa
 
 ## Translation
 
-[Report] [at once?] whether the armistice between Estonia and the Bolsheviks holds, or whether it has been […]. If […] […] […] from [which] […].
+[Report] [at once?] whether the armistice between Estonia and the Bolsheviks holds, or whether it has been […]. If […]any […] from [which] […].

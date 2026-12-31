@@ -1,6 +1,6 @@
 # tolentino1879: General Francisco Tolentino, Guadalajara, to the Secretary of War, seven telegrams about Colima, November 1879 to June 1880
 
-Status: already solved. The clear copies of the time are in the same files. This folder adds the key and the copies. Key alone: 136 of 150 cipher words; with the clear copies 149.
+Status: already solved. The clear copies of the time are in the same files. This folder adds the key and the copies. Key alone: 136 of 150 cipher words; with the clear copies 149. Eleven more telegrams were added on 31 December 2026 (below): 353 of 448 from the key, 429 with the clear copies.
 Found by Tarruck Wheeler (github.com/Tarrucks) (issue #5406, December 2026). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 
@@ -64,6 +64,8 @@ The word, and in brackets what the key gives:
 
 - 11793 p. 47: 1 of 37 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
 
+- 19 words in five telegrams of July 1880 (12067) - blocker: no-key-material; the clear copies have a blank there or do not follow the cipher
+
 ## Escalation
 
 - [x] siblings: the contributor went through the files; the telegrams found in this key are those of the table.
@@ -76,3 +78,63 @@ The word, and in brackets what the key gives:
 ## Credit
 
 Tarruck Wheeler (github.com/Tarrucks), with Claude (Anthropic) (issue #5406): the telegrams, the copies, the key and the readings. KubaFracek: the word book (plata1879). tox5tox5: that Tolentino uses it (issue #4376). Counts and checks: the review (AI agent).
+
+## Eleven more telegrams, June 1879 and July 1880 (issues #5571 and #5572)
+
+Added on 31 December 2026 from issues #5571 and #5572 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_later.md) · [English](translation_later.md) · [numbers](transcription_later.txt) · [word by word](words_later.tsv) · [check](decode_later.py) · [new cells](key_later.tsv)
+
+One telegram is from Tolentino himself (11996 p. 84). In ten the War Ministry writes to him with the same cover words, in July 1880, when he was sent against General Ramírez, who had taken Mazatlán. Tolentino's staff wrote the clear texts below them. Three letters are new (152 x, 156 b, 145 q). The cover words are in key_later.tsv.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11996 p. 84](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11996.pdf#page=84) | Francisco Tolentino | Guadalajara, 1879-06-30 | p. 87 | 2 | 12 | 10 | 2 | 0 |
+| [12067 pp. 63-64](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=63) | José Montesinos, War Ministry | Mexico City, 1880-07-01 | p. 64 | 104 | 56 | 44 | 8 | 4 |
+| [12067 p. 65](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=65) | José Montesinos, War Ministry | Mexico City, 1880-07-01 | p. 65 | 42 | 32 | 24 | 8 | 0 |
+| [12067 p. 67](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=67) | José Montesinos, War Ministry | Mexico City, 1880-07-01 | p. 67 | 56 | 18 | 13 | 4 | 1 |
+| [12067 pp. 61-62](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=61) | José Montesinos, War Ministry | Mexico City, 1880-07-01 | pp. 59-60 | 312 | 131 | 105 | 22 | 4 |
+| [12067 p. 57](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=57) | José Montesinos, War Ministry | Mexico City, 1880-07-03 | pp. 57-58 | 88 | 60 | 41 | 14 | 5 |
+| [12067 p. 111](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=111) | José Montesinos, War Ministry | Mexico City, 1880-07-05 | p. 112 | 11 | 20 | 19 | 1 | 0 |
+| [12067 p. 119](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=119) | José Montesinos, War Ministry | Mexico City, 1880-07-06 | p. 119 | 35 | 7 | 5 | 2 | 0 |
+| [12067 pp. 111-112](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=111) | José Montesinos, War Ministry | Mexico City, 1880-07-08 | p. 112 | 39 | 25 | 21 | 4 | 0 |
+| [12067 pp. 51-52](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=51) | José Montesinos, War Ministry | Mexico City, 1880-07-10 | p. 53 | 100 | 73 | 58 | 10 | 5 |
+| [12067 p. 109](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12067.pdf#page=109) | José Montesinos, War Ministry | Mexico City, 1880-07-18 | p. 109 | 21 | 14 | 13 | 1 | 0 |
+
+Together: 810 numbers, 448 cipher words, 353 from the key, 76 more from the clear copies, 19 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11996 p. 84: *ascensos* (?), *Bandala* (?)
+- 12067 pp. 63-64: *fuerzas* (fuerza), *[?]* (?), *la* (la), *guarnecida* (?uarnecida), *corresponda* (correspon?a), *Hernández* (hernaneef), *las* (?), *Hacienda para* (??), *suficientes* (sufmciente?), *la fuerza* (??), *[?]* (?), *[?]* (sardrey)
+- 12067 p. 65: *últimos* (?), *s* (es), *tienen* (???), *luego* (?), *marcha* (?), *de* (que), *procure* (procqre), *partes* (?)
+- 12067 p. 67: *Bernardo* (berncrdo), *[?]* (?), *se* (qe), *uniera* (unira), *pronunciado* (pro?nunciado)
+- 12067 pp. 61-62: *[?]* (?), *[?]* (matabacaoteroferroto), *[?]* (?), *Márquez* (marq?z), *huyendo* (huyende), *Romano* (pomano), *que* (?), *confusión* (confucion), *las* (la), *exactos* (exact?s), *trasmítalos* (trasmi?alo?), *[?]* (?), *Rosario* (roqarii?o), *avance* (ava?ce), *dan* (??), *Bibiano* (biyiano), *plaza* (flaza), *de guerra* (?), *mercante* (merca?te), *proveerse* (nroveerse), *o* (conflicto), *violentamente* (violenramente), *auxilio* (auxil?o), *conservará* (conserara), *lo que ocurra* (??), *concentre* (concn?re)
+- 12067 p. 57: *equivocados* (??), *sido* (s), *difícil* (ifisil), *[?]* (?), *claridad* (?laridad), *marcha* (?), *contestado* (??), *[?]* (que), *salió* (saio), *para* (?), *5º* (?), *[?]* (?), *en* (on), *[?]* (ojoen), *Ramírez* (r?mirez), *Ministerio Hacienda* (?), *le trasmití* (??), *[?]* (?), *último* (?)
+- 12067 p. 111, M6: *anteriores* (?ntetiotes)
+- 12067 p. 119: *este* (esme), *Ministerio* (toisuesio)
+- 12067 pp. 111-112, M8: *contestado* (conntestado), *recibido* (???), *procure* (cure), *plaza* (paza)
+- 12067 pp. 51-52: *línea* (l?nea), *la* (?), *[?]* (?), *Romano* (roromano), *po* (p?), *sale* (sal?), *salido* (?alido), *[?]* (y), *[?]* (a), *prudente* (pr?dente), *provocar* (provoca?), *un* (?n), *[?]* (ficto), *salga* (salg?), *[?]* (??)
+- 12067 p. 109: *emprendió* (emrrendio)
+
+Checks:
+
+- The key was run over all the signs by script (decode_later.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 11996 p. 84: the sheet and the clear copy.
+- Compared with the scan in the review by an AI agent: 12067 pp. 63-64: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 p. 65: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 p. 67: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 pp. 61-62: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 p. 57: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 p. 111, M6: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 p. 119: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 pp. 111-112, M8: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 pp. 51-52: the numbers and the clear copy. The copy here is the agent's own.
+- Compared with the scan in the review by an AI agent: 12067 p. 109: the numbers and the clear copy. The copy here is the agent's own.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+- 12067: the review copied the sheets again. The contributor's list of numbers follows the clear words and differs from the sheets in places.
+- 12067 p. 57 came a second time (p. 93), and 12067 p. 119 too (p. 56), with other mistakes; only the first copies are used here.
+- 12067 p. 63: *S y Bibiano* is sent twice.
+- 12067 pp. 61-62: the staff gave up on the end of the first sentence (*matabacaoteroferroto*). The contributor reads *Otero derrotó á Márquez* in it; it is counted as a hole.
+- 12067 p. 51: the last line and the edge of the sheet are cut or folded.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5571 and #5572): the find, the copies and the readings.

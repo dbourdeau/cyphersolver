@@ -4,7 +4,7 @@
  "title": "Alcalá, 23 December 1605: the first cipher lines",
  "caption": "Page 1 of NA 3.01.14 inv. 2442, from 'el secretario Francisco Gonçalez' to 'las mismas palabras que son particulares'. Consonants stand in clear; only the vowel digits are deciphered.",
  "unit": "vowel signs",
- "key_note": "4=a, 8=e, 3=i/y, 7=o, 2=u; 5=s, 6=b; the looped sign is the copyist's l.",
+ "key_note": "4=a, 8=e, 3=i/y, 7=o, 2=u/v; every consonant is in clear.",
  "tokens": [
   {
    "g": "8",
@@ -54,8 +54,7 @@
   {
    "g": "",
    "p": " fr",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "4",
@@ -82,8 +81,7 @@
   {
    "g": "",
    "p": " G",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "7",
@@ -91,7 +89,16 @@
   },
   {
    "g": "",
-   "p": "ncal",
+   "p": "nc",
+   "cls": "plain"
+  },
+  {
+   "g": "4",
+   "p": "a"
+  },
+  {
+   "g": "",
+   "p": "l",
    "cls": "plain"
   },
   {
@@ -110,8 +117,7 @@
   {
    "g": "",
    "p": " h",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "4",
@@ -119,9 +125,8 @@
   },
   {
    "g": "",
-   "p": "d",
-   "cls": "plain",
-   "w": 1
+   "p": " d",
+   "cls": "plain"
   },
   {
    "g": "4",
@@ -139,8 +144,7 @@
   {
    "g": "",
    "p": " m",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "2",
@@ -151,8 +155,9 @@
    "p": "i"
   },
   {
-   "g": "6",
-   "p": "b"
+   "g": "",
+   "p": " b",
+   "cls": "plain"
   },
   {
    "g": "2",
@@ -178,8 +183,7 @@
   },
   {
    "g": "8",
-   "p": "e",
-   "w": 1
+   "p": "e"
   },
   {
    "g": "",
@@ -229,8 +233,7 @@
   {
    "g": "",
    "p": ". d",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "8",
@@ -265,8 +268,7 @@
   {
    "g": "",
    "p": " s",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "4",
@@ -287,14 +289,8 @@
   },
   {
    "g": "",
-   "p": " ",
+   "p": " l",
    "cls": "plain"
-  },
-  {
-   "g": "{G}",
-   "p": "l",
-   "cls": "unc",
-   "w": 1
   },
   {
    "g": "7",
@@ -303,8 +299,7 @@
   {
    "g": "",
    "p": " d",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "8",
@@ -312,7 +307,7 @@
   },
   {
    "g": "",
-   "p": "s",
+   "p": " s",
    "cls": "plain"
   },
   {
@@ -334,9 +329,8 @@
   },
   {
    "g": "",
-   "p": "nc",
-   "cls": "plain",
-   "w": 1
+   "p": "nç",
+   "cls": "plain"
   },
   {
    "g": "4",
@@ -354,8 +348,7 @@
   {
    "g": "",
    "p": " n",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "7",
@@ -364,8 +357,7 @@
   {
    "g": "",
    "p": " h",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "8",
@@ -374,8 +366,7 @@
   {
    "g": "",
    "p": " p",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "7",
@@ -406,12 +397,38 @@
   },
   {
    "g": "4",
-   "p": "a",
-   "w": 1
+   "p": "a"
   },
   {
    "g": "",
-   "p": "llar la cart",
+   "p": "ll",
+   "cls": "plain"
+  },
+  {
+   "g": "4",
+   "p": "a"
+  },
+  {
+   "g": "",
+   "p": "r l",
+   "cls": "plain"
+  },
+  {
+   "g": "4",
+   "p": "a"
+  },
+  {
+   "g": "",
+   "p": " c",
+   "cls": "plain"
+  },
+  {
+   "g": "4",
+   "p": "a"
+  },
+  {
+   "g": "",
+   "p": "rt",
    "cls": "plain"
   },
   {
@@ -421,8 +438,7 @@
   {
    "g": "",
    "p": " p",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "4",
@@ -444,13 +460,16 @@
   },
   {
    "g": "8",
-   "p": "e",
-   "w": 1
+   "p": "e"
   },
   {
    "g": "",
-   "p": "nz",
+   "p": "n",
    "cls": "plain"
+  },
+  {
+   "g": "2",
+   "p": "u"
   },
   {
    "g": "3",
@@ -467,14 +486,30 @@
   },
   {
    "g": "4",
-   "p": "a",
-   "w": 1
+   "p": "a"
   },
   {
    "g": "",
-   "p": " vs. las m",
-   "cls": "plain",
-   "w": 1
+   "p": " ",
+   "cls": "plain"
+  },
+  {
+   "g": "2",
+   "p": "u"
+  },
+  {
+   "g": "",
+   "p": "s.a l",
+   "cls": "plain"
+  },
+  {
+   "g": "4",
+   "p": "a"
+  },
+  {
+   "g": "",
+   "p": "s m",
+   "cls": "plain"
   },
   {
    "g": "3",
@@ -532,8 +567,7 @@
   {
    "g": "",
    "p": " s",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "7",
@@ -591,14 +625,12 @@
   },
   {
    "g": "3",
-   "p": "i",
-   "w": 1
+   "p": "i"
   },
   {
    "g": "",
    "p": " m",
-   "cls": "plain",
-   "w": 1
+   "cls": "plain"
   },
   {
    "g": "4",

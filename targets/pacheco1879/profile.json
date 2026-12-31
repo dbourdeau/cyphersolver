@@ -214,6 +214,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "9925 p. 40",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925, PDF p. 40",
+   "date": "1879-02-22",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Cuernavaca -> Mexico City",
+   "places": {
+    "from": "Cuernavaca",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 9925 p. 41.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 23,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9925.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=40",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent.  Compared with the public scan in the review by an AI agent: all 40 numbers and the clear copy. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -309,6 +345,12 @@
    "kind": "verification",
    "what": "1 more telegram (issue #5408) run through the key by script: 10 of 14 cipher words straight from the key, 4 more from the clear copies, 0 not settled.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5578) run through the key by script: 4 of 6 cipher words straight from the key, 2 more from the clear copies, 0 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -389,6 +431,25 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies of the time in the same files (11678 p. 284)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (9925 p. 41)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "The telegram(s), the readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
    }
   ],
   "gaps": [
@@ -399,10 +460,10 @@
    }
   ],
   "notes": "Texts already known in clear. No image in the repository; the scans are linked.",
-  "fraction_read": 0.978,
+  "fraction_read": 0.98,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "90 of 92 cipher words of six telegrams. The telegram of issue #5408: 14 of 14 (10 from the key, 4 more from the clear copies). The other five: 76 of 78: 70 (89.7%) given by the numbers without a slip, 6 by the clear texts of the time at the same place (issue #4889; clear_words_2026-12-30.tsv). The key values come from the clear texts too, so this measures how much of the text is known, not a new reading.",
+  "fraction_read_source": "96 of 98 cipher words: 90 of 92 in the six telegrams before, and 6 of 6 in that of 22 February 1879 (decode_9925.py --check; 4 straight from the key, 2 more from the clear copy).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -546,6 +607,29 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "9925 p. 40",
+    "label": "22 February 1879, Pacheco: Colonel González must not stay",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_9925.txt",
+    "decryption": "decryption_9925.txt",
+    "reading": "reading_9925.md",
+    "reading_section": "## 22 February 1879, Pacheco: Colonel González must not stay",
+    "translation": "translation_9925.md",
+    "summary": "He asks the minister to refuse Colonel Donaciano González three more months at Jonacatepec.",
+    "cipher_words": 6,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "4 of 6 cipher words straight from the key, 2 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5578 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: all 40 numbers and the clear copy. No person has checked it."
     }
    }
   ]

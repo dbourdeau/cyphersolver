@@ -76,3 +76,34 @@ The key of T1 was built from its clear copy, so its first count is not independe
 ## Prior work
 
 Checked on 28 December 2026: catalogue.json, CATALOGUE.md, unsolved.htm, research/leads.json, targets/, pull requests and issues. The file 9926 is not in them. DECODE, Cryptiana and print were not searched. No claim of priority.
+
+## Three more telegrams, June 1879 (issue #5574): the steamer Libertad
+
+Added on 31 December 2026 from issue #5574 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_11997.md) · [English](translation_11997.md) · [numbers](transcription_11997.txt) · [word by word](words_11997.tsv) · [check](decode_11997.py) · [new cells](key_11997.tsv)
+
+Three telegrams of Mier y Terán in the table of T1, three to four weeks earlier than T1: the crew of the steamer *Libertad* has revolted. New numbers: 33, 53, 83 h; 29, 79 y; 61 q; 78 v; 91 rr; 66 is ll here, where key.tsv had a doubtful p.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11997 pp. 8, 13](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11997.pdf#page=8) | Luis Mier y Terán | Veracruz, 1879-06-24 | p. 17 | 323 | 66 | 57 | 9 | 0 |
+| [11997 p. 18](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11997.pdf#page=18) | Luis Mier y Terán | Veracruz, 1879-06-24 | p. 20 | 168 | 38 | 34 | 4 | 0 |
+| [11997 p. 36](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11997.pdf#page=36) | Luis Mier y Terán | Veracruz, 1879-06-28 | p. 37 | 115 | 27 | 27 | 0 | 0 |
+
+Together: 606 numbers, 131 cipher words, 118 from the key, 13 more from the clear copies, 0 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11997 pp. 8, 13: *Municipal* (mpal), *seis* (?eis), *pronunciado* (pronunciabo), *Alvarado* (alvaredo), *Tlacotalpan* (tlacotalpam), *vapor* (vaoor), *mientras* (mienrrras), *U* (v), *conveniente* (conv)
+- 11997 p. 18: *Libertad* (libcrtad), *He* (hc), *hombres* (hombles), *Jalapa* (balapa)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11997.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 11997 pp. 8, 13: all numbers and the clear copy.
+- Compared with the scan in the review by an AI agent: 11997 p. 18: all numbers and the clear copy.
+- Compared with the scan in the review by an AI agent: 11997 p. 36: all numbers and the clear copy.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+- 11997 pp. 8, 13: the cipher has *mandado* by Abelardo Pinto, the clear copy *armando*. 11997 p. 18: the cipher has *en* Jalapa, the clear copy *por*. The words of the cipher are kept.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5574): the find, the copies and the readings.
