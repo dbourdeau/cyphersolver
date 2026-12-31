@@ -67,3 +67,28 @@ from the clear context.
 
 R4878: status Decrypted (clear text printed, Parke 1798 i 310–311); date 22 Feb 1711/12 O.S. = 1712; subject is the
 mission to the Electoral Prince of Saxony, not the Turin embassy; cipher type nomenclator (code with nulls).
+
+## Key reconstructed from the printed copy, our proposal (31 Dec 2026)
+
+Work by Claude agents for Brice Dudout. The reading above and its status are unchanged; the text comes from Parke. `key.tsv` gives
+the value of each group as far as the print fixes it; `key_from_print/segmentation.tsv` shows every run cut group by group.
+
+- **Coverage, 242 distinct groups:** 79 attested at least twice with no counter-example (243 of the 414 groups written),
+  140 seen once (single attestation), 5 contradictory (309, 385, 446, 523, 1384), 16 not settled, 2 with a lost figure.
+- **Held-out check:** protocol written and hashed before the segmentation (`key_from_print/protocol.md`). The table was built
+  on 39 units; in the other 19, the 49 groups with an attested value all take their place in the printed words, in order;
+  1000 random permutations of the values reach at most 22. The held-out runs were kept out of the table, but the same
+  reader had seen the alignment before: this is not a blind test. Whole set (circular): 236 of 239; the 3 misses
+  are runs 10, 33 and 55, where the aligned phrase and the coded stretch do not begin or end at the same word.
+- **Structure:** mostly a syllabic code, so most of the extra groups counted above as nulls spell words:
+  435.823.755 *co-us-in*, 516.738.486.1384 *re-for-ma-tion*, 328.333.388 *h-i-s*, 326.332.349 *h-i-m*. Single letters run
+  in alphabetical order from 279 *a* to 413 *y*, with several numbers each (*h* 323-328, *s* 381-388); syllables follow
+  from 421 (*ac, ab, ad, ba, be, ca* ... *we, wo*), then a mixed series of words. Out of place: 480 *u*; 412 is *i* or *y* in *said*.
+- **Nulls:** 18 groups, 15 of them below 280 (among them 91 and 261, the two runs with no printed word), and 467, 787, 2269.
+  Only 79 and 467 occur twice; the others rest on one place.
+- **Doubtful:** 1384 *tion* also stands in *suspicion*, 446 *ed* in *steady*, 309 *e* in *attendance*: spelling of the manuscript
+  may explain them. 523 is *se* twice but stands in *said*; 385 is *s* or *ds*. *Our Secretarie(s)* (1521.562) and *princi-pl-es*
+  (1358.649) are not divided for certain. The print comes from the office draft, not from this copy, so small
+  differences of wording can hide behind single attestations. The figures were not checked again on the images.
+
+`python3 key_from_print/check.py` recomputes these counts.
