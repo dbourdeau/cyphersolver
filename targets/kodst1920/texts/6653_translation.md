@@ -4,4 +4,4 @@ Translation of 6653_reading.md (catalogue 6653, disp. 43261, 21 Sep 1920). Squar
 
 ## Translation
 
-With reference to the [letter] of […] July no. […] […]. […] contained in the […][ej] […] do not […] […]ości. […] […] […] […] on the front [line] all brigades […], [7] and […] of the division. Of […][ch] […][anych] divisions […] was not […]ed to the Polish front, there were no […] [cases] of forces being [transferred] from the [Polish] front to […].
+With reference to the [letter] of […] July no. […] […]. […] contained in the […][ej] […] do not […] […]ości. […]ono […] […] on the front [line] all brigades […], [7] and […] of the division. Of […][ch] […][anych] divisions […] was not […]ed to the Polish front, there were no […] [cases] of forces being [transferred] from the [Polish] front to […].

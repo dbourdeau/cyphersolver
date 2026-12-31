@@ -4,4 +4,4 @@ Translation of 6744_reading.md (catalogue 6744, Ew/6 1355, 22 Jan 1920). Square 
 
 ## Translation
 
-Verify whether […]a from Riga to [Moscow] the delegation ł[…][…]a of the Red Cross […] [delegation] […] matters […] of prisoners is to […] […]ić peace negotiations. […] […]o in the [last] cipher telegrams […] […]ów.
+Verify whether […]a from Riga to [Moscow] the delegation łot[…]a of the Red Cross […] [delegation] […] matters […] of prisoners is to […] conduct peace negotiations. […] […]o in the [last] cipher telegrams […] […]ów.

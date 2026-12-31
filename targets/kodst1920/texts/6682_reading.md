@@ -4,6 +4,6 @@ The two paragraphs follow the two transmissions in sheet order. Both count.
 
 ## Reading
 
-Wiln[o] [jest] obecnie [ważnym] […]em [prasowym]. Proszę stara[ć] się wysłać tam […][ę] o […] […] na […]e i […] […] z nim [łączność]. Główne […] […] […] bolszewicki oraz stosunki litewsko bolszewicy […] […]. […] wysyłać za [paszportem] łotew[skim]. Donieść o możliw[…] […]ie […] […]u. […]: [Ryga] Gdańsk
+Wiln[o] [jest] obecnie [ważnym] […]em [prasowym]. Proszę stara[ć] się wysłać tam […][ę] o […] […] na […]e i […][ć] z nim [łączność]. Główne […] […] […] bolszewicki oraz stosunki litewsko bolszewicy […] […]. […] wysyłać za [paszportem] łotew[skim]. Donieść o możliw[…] […]ie […] […]u. […]: [Ryga] Gdańsk
 
-Wiln[o] [jest] obecnie [ważnym] […]em [prasowym]. Proszę stara[ć] się wysłać tam […][ę] o […] […] na […]e i […] […] z nim [łączność]. Główne […] […] […] bolszewicki oraz stosunki litewsko bolszewicy […] […]. […] wysyłać za [paszportem] gdańsk[…] […] [niemieckim]. Donieść o możliw[…] […]ie […] […]u. […]: [Ryga] Gdańsk
+Wiln[o] [jest] obecnie [ważnym] […]em [prasowym]. Proszę stara[ć] się wysłać tam […][ę] o […] […] na […]e i […][ć] z nim [łączność]. Główne […] […] […] bolszewicki oraz stosunki litewsko bolszewicy […] […]. […] wysyłać za [paszportem] gdańskim […] [niemieckim]. Donieść o możliw[…] […]ie […] […]u. […]: [Ryga] Gdańsk
