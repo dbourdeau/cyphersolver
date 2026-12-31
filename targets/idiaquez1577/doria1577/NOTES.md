@@ -1,5 +1,7 @@
 # doria1577: Juan Andrea Doria to Philip II, Genoa, 9, 11 and 19 September 1577
 
+Part of `targets/idiaquez1577` (same table); the profile is there. The profile of PR #5544 is kept as `profile_PR5544.json`.
+
 Status: **read**, proposed for the three letters (713 of 722 cipher words, 98.8%; with the values published before alone, 666 of 722, 92.2%)
 Key state: known (the Genoa 1577 table), with new code words; three code words open
 
@@ -21,7 +23,7 @@ After the conspiracy in Genoa, Ambrosio Espíndola has Agustín Satis arrested. 
 
 The Genoa 1577 table, reconstructed by Brice Dudout (targets/perez1578, targets/idiaquez1577). WAINUT applied it to 1410,115 in targets/idiaquez1577. Many code words, some signs and the finding that the code words are in alphabetical order inside each series are by coforfe (issue #5492). key.tsv gives a source for every value.
 
-This table and Cp.30, as used in targets/genova1580 and targets/mendoza1581, are the same cipher (found in the review of this folder, PR #5544): all 57 consonant and vowel signs that both key files hold have the same value, 28 code words are in both, and none differs. Eight values added here are confirmed by it (`1x` particular, `Ox` parte, `98x` sospecha, `42` agora, `ra` diligencia, `bul` embaxador, `quol` galera, `fum` lugar).
+This table and Cp.30, as used in targets/genova1580 and targets/genova1580/mendoza1581, are the same cipher (found in the review of this folder, PR #5544): all 57 consonant and vowel signs that both key files hold have the same value, 28 code words are in both, and none differs. Eight values added here are confirmed by it (`1x` particular, `Ox` parte, `98x` sospecha, `42` agora, `ra` diligencia, `bul` embaxador, `quol` galera, `fum` lugar).
 
 Status in key.tsv: P = published before, in this repository or in issue #5492 and not marked "?" there; A = added in this folder; A1 = added in this folder and seen at one place only; T = tentative; U = not read. Two sources are not in the repository: an earlier table by Brice Dudout from the pair EST,LEG,1410,134/136 (136 is the decipherment of 1577), and an earlier copy of EST,LEG,1413,9.
 
@@ -79,7 +81,7 @@ The rule was written before either was run: controls/CONTROLS-RULE.md.
 - [x] siblings: idiaquez1577, perez1578 and sfondrato1582 use the same table.
 - [x] clear-pages: the clear words of the letters were used for the sense; they do not repeat the cipher.
 - [x] known-keys: the Genoa 1577 table settles the letters.
-- [ ] print: not done. Vargas-Hidalgo (2002) prints the correspondence of Philip II and Doria. It was not consulted, so the text may already be in print, and we claim no first break.
+- [ ] print: not done. Vargas-Hidalgo (2002) prints the correspondence of Philip II and Doria. It was not consulted, so the text may already be in print, and we claim no first break. One web search in the write-up (31 December 2026) found no print of the letters.
 - [x] key-rebuild: the new code words are in key.tsv.
 - [x] retry: the doubtful signs were looked at again on the image.
 

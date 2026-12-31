@@ -1,6 +1,6 @@
 # idiaquez1577: Juan de Idiáquez and Pedro de Mendoza to Philip II, Genoa, 24 November 1577 (catalogue 754, AGS Estado 1410,115), cipher read in part
 
-Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 23 Dec 2026. Images 3-6 (78 cipher lines) were transcribed on 23 Dec 2026 (`dudout/images_3_6/`); the whole cipher is read in part (650 of 703 words, 92.5 %: 640 by the frozen key alone, the rest with two sign rules tested on another letter, 27 Dec 2026). Two letters of August 1581 with the same table, EST,LEG,1414,101, are read (906 of 947 words, 95.7 %; Carlos Ortega, issue #5492, 30 Dec 2026; `sfondrato1581/`).
+Status: read in part, open avenues. Folder integrated 13 Nov 2026; page written 23 Dec 2026. Images 3-6 (78 cipher lines) were transcribed on 23 Dec 2026 (`dudout/images_3_6/`); the whole cipher is read in part (650 of 703 words, 92.5 %: 640 by the frozen key alone, the rest with two sign rules tested on another letter, 27 Dec 2026). Two letters of August 1581 with the same table, EST,LEG,1414,101, are read (906 of 947 words, 95.7 %; Carlos Ortega, issue #5492, 30 Dec 2026; `sfondrato1581/`). Three letters of Juan Andrea Doria of September 1577, EST,LEG,1410,137-139, are read (713 of 722 words, 98.8 %; Brice Dudout, PR #5544, 31 Dec 2026; `doria1577/`). All these texts together: 2,269 of 2,372 words (95.7 %). The state stays read in part, because 1410,115 is under 95 %.
 
 ## Document
 
@@ -161,8 +161,30 @@ https://github.com/coforfe/carta-sfondrato-1581, texts CC BY 4.0). Files: transc
 - Checked in the review (30 Dec 2026): the table, typed again from the issue, gives all 84 posted lines; `docs/_replay.py` reproduces the two letters (the older texts are not in replay.py).
   Not checked: the photographs (PARES answered 403 to one plain request, and we stopped); the contributor's tests, which we read but did not run; the English report of 1581 that he cites. No person has checked the reading.
 
+## Juan Andrea Doria to Philip II, September 1577 (`doria1577/`, Brice Dudout, PR #5544, 31 Dec 2026)
+
+Three letters from Genoa in the same legajo, read with the table of this folder. Full notes: [`doria1577/NOTES.md`](doria1577/NOTES.md). The profile of the pull request is kept
+as `doria1577/profile_PR5544.json`; the entries in force are in `profile.json` here.
+
+| EST,LEG,1410 | Date | Cipher words | Sure | With the values published before only |
+|---|---|---:|---:|---:|
+| 137, duplicate ([PARES 3578963](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578963)) | 9 September 1577 | 198 | 194 (98.0 %) | 180 (90.9 %) |
+| 138, duplicate ([PARES 3578966](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578966)), of catalogue 745 | 11 September 1577 | 240 | 237 (98.8 %) | 225 (93.8 %) |
+| 139 ([PARES 3578970](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578970)) | 19 September 1577 | 284 | 282 (99.3 %) | 261 (91.9 %) |
+| All | | 722 | 713 (98.8 %) | 666 (92.2 %) |
+
+- All three are read, but only with the code words added in `doria1577/key.tsv`. These rest on the sense and on the alphabetical order of the code words. Eight of them (particular, parte, sospecha, agora,
+  diligencia, embaxador, galera, lugar) stand with the same value in the key of Mendoza's letters of 1581 (`targets/genova1580/mendoza1581`), made by another contributor. The added values are used there only; the frozen key is unchanged.
+- No. 138 has a blind second copy (445 of 455 base signs agree); nos. 137 and 139 have one copyist, who knew the table. On each letter the table scores above 200 shuffled tables. Both controls were run again in the review, with the same result.
+- The letters bear on 1410,115: they tell of the change of the criminal judges ten weeks before the ambassadors write about three dismissed judges.
+- Recounted on 31 Dec 2026 with `doria1577/decode.py` in a copy: same files, same numbers. `replay.py` here now covers these letters too.
+- Not checked: the images; Vargas-Hidalgo (2002), who prints the correspondence of Philip II with the Dorias (one web search on 31 Dec 2026 did not show whether these letters are in it); the originals of nos. 137 and 138. No person has checked the reading.
+
 ## Remaining gaps
 
+- doria1577: 3 code words, `ti` (137, not read), `32+'` *principal* (137), `di` *compañero* (139) - blocker: open-codes; each stands once in these letters
+- doria1577: 4 words whose letters are not the ones needed, *hecho*, *créese* (137), *mostrado* (138), *yvan* (139) - blocker: illegible; probably slips of the secretary
+- doria1577: 2 words with a sign on which the two copies differ, *concurrieron*, *apretar* (138) - blocker: needs-physical-access; the image does not settle them
 - 1414,101: 32 words that rest on a code word that is only probable (such as `te`, the Duke of Savoy) - blocker: needs-physical-access; the key of the time or a decipherment would settle them.
 - 1414,101: 9 words with a slip, a torn sign or the unread code `Tal` - blocker: illegible; the paper is torn at the end of letter 1.
 - Images 3-6: 31 words that need a sign rule not yet secure, 8 probable, 2 holes - blocker: workable; of the rules tested on two glossed
@@ -188,6 +210,8 @@ https://github.com/coforfe/carta-sfondrato-1581, texts CC BY 4.0). Files: transc
 From RECONCILE.md, the blind review, `dudout/PROPOSAL.md` and `dudout/images_3_6/README.md`. The images were seen by the
 contributors only (PARES answered 429 to the checking sessions).
 
+- doria1577, `7|` *concurrieron* and `t+v` *apretar* (138) - read: as in the first copy, counted as holes; checked: image (contributor), decode, transcription; the blind second copy has other marks; open.
+- doria1577, `7|` *descubierto*, `32+'` *principal*, `15.` *levantado* (137) and `36+†` *mostrado*, `de` (138) - read: as in doria1577/NOTES.md; checked: image (contributor), decode; *principal* and *mostrado* are holes.
 - 1414,101, the torn last word *hará* of letter 1, and `42` *agora* or *allá* in the reply - read: as in sfondrato1581/reading.md, counted as holes; checked: image (contributor), decode.
 - 1 or crossed 4 (L12, L15, L21, L24) - read: 11; checked: image, decode, transcription; the blind reviewer saw one shape in all four places, the values of 11 give *agora*, *algun*, *negocio*, *averiguacion* without repair, and the shape plate of 25 Nov 2026 (Brice Dudout, no values shown) says 1.
 - numeral in *Fiesco* (L04) - read: 8, counted as a guess; checked: image, decode, transcription; the shape plate says 7, which gives *fiesco*; proposal not applied, open.
@@ -207,6 +231,7 @@ contributors only (PARES answered 429 to the checking sessions).
 - [x] known-keys: K_P2 (targets/perez1578), the known key of the 1577 Genoa embassy, applied frozen; no other key of
   this series is in the repository; DECODE was not searched for another Genoa table.
 - [x] print: two web searches (12 Nov 2026), no edition found; CODOIN and Memorie digitali liguri not searched in full.
+  For the letters of Doria: Vargas-Hidalgo (2002) not seen; one web search (31 Dec 2026) found no print of them.
 - [ ] key-rebuild: not done; the key was kept frozen for the held-out test, and the proposed values (35 + hook pri,
   underline r -> l) are marked in the reading, not added.
 - [ ] retry: not done; images 3-6 are now transcribed, and the guesses and holes of images 1-2 can be tried again with them.

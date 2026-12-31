@@ -1,6 +1,8 @@
 # genova1582: Pedro de Mendoza to Philip II, Genoa, 28 November 1582 (AGS Estado 1416, no. 153)
 
-Status: in progress. **Read in part** with Philip II's general cipher Cg.12, the key published in `targets/sfondrati1583`, used unchanged. By sense, 292 of 320 cipher words (91.2 %); certain for both readers, 266 (83.1 %). This is under the 95 % needed to say "read", so it is not called read, and never "solved". The class and the state in `profile.json` are our proposal, for the maintainers to set.
+Part of `targets/sfondrati1583` (same key); the profile is there. The profile of PR #5547 is kept as `profile_PR5547.json`. The parent folder counts 285 of 320 words (89.1 %), because there a probable word is a hole.
+
+Status: **Read in part** with Philip II's general cipher Cg.12, the key published in `targets/sfondrati1583`, used unchanged. By sense, 292 of 320 cipher words (91.2 %); certain for both readers, 266 (83.1 %). This is under the 95 % needed to say "read", so it is not called read, and never "solved". The class and the state in `profile.json` are our proposal, for the maintainers to set.
 
 Origen de los datos: Ministerio de Cultura (PARES). No image, crop or strip is in this folder, only transcriptions of signs.
 
@@ -58,11 +60,11 @@ A man who embarked at Nice carries money and papers; he goes so that the fleet m
 - images 03-04 of the letter - blocker: workable; not opened, they may hold the rest of the letter or a note on a decipherment
 
 ## Escalation
-- [ ] siblings: not done. targets/olivares1585, targets/genova1418 and targets/sfondrati1583 use the same key; no. 152, no. 154 and the other letters of late 1582 were not opened.
+- [ ] siblings: not done. targets/sfondrati1583/olivares1585, targets/genova1418 and targets/sfondrati1583 use the same key; no. 152, no. 154 and the other letters of late 1582 were not opened.
 - [x] clear-pages: nothing on images 01-02 is in clear above the cipher.
 - [x] known-keys: the published Cg.12 key opens the text; Cp.30 does not.
 - [ ] print: not done. CODOIN and Devos (1950) were not consulted.
-- [ ] key-rebuild: open; the values proposed in targets/olivares1585 (`hi` hombre, `lim` tiempo, `cim` Señoria) agree with the readers' proposals here.
+- [ ] key-rebuild: open; the values proposed in targets/sfondrati1583/olivares1585 (`hi` hombre, `lim` tiempo, `cim` Señoria) agree with the readers' proposals here.
 - [ ] retry: open.
 
 ## Sources and credits

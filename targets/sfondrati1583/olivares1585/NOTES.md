@@ -1,6 +1,8 @@
 # olivares1585: three letters of the Count of Olivares, Rome, 17 May 1585, and two of Juan Andrea Doria, Genoa, 1585 and 1586, to Philip II
 
-Status: in progress. Three letters **read**, proposed (nos. 79, 80 and 83: 97.9%, 98.3% and 97.8% of the cipher words); two **read in part** (no. 46, 94.5%; no. 145, 89.7%). These counts use the published key and the code words published before. With the published key and the letter rule alone they are 87.5%, 88.9%, 89.3%, 89.9% and 81.4%.
+Part of `targets/sfondrati1583` (same key); the profile is there. The profile of PR #5546 is kept as `profile_PR5546.json`.
+
+Status: read in part (see the parent folder). Three letters **read**, proposed (nos. 79, 80 and 83: 97.9%, 98.3% and 97.8% of the cipher words); two **read in part** (no. 46, 94.5%; no. 145, 89.7%). These counts use the published key and the code words published before. With the published key and the letter rule alone they are 87.5%, 88.9%, 89.3%, 89.9% and 81.4%.
 Key state: known (Cg.12, targets/sfondrati1583), with published code words; the code words proposed here stay probable
 
 Simancas, Archivo General, all five duplicates:
@@ -119,7 +121,7 @@ Places where the words are clear and the sense is not: "era platicable" (80), wh
 - [x] siblings: targets/sfondrati1583 and targets/genova1418 use the same key.
 - [x] clear-pages: the clear words of the letters were used for the sense; they do not repeat the cipher.
 - [x] known-keys: the published Cg.12 key opens the five letters.
-- [ ] print: not done. Vargas-Hidalgo (2002), who prints correspondence of Philip II with the Dorias, Devos (1950) and the editions of Olivares's letters were not consulted. The texts may already be in print.
+- [x] print: Hübner, *Sixte-Quint* (1870), searched in the write-up on 31 December 2026 (machine-read text of the three volumes, Internet Archive): it prints letters of Olivares from 30 May 1585 on, none of 17 May. Vargas-Hidalgo (2002), who prints correspondence of Philip II with the Dorias, Devos (1950) and the editions of Olivares's letters were not consulted. The texts may already be in print.
 - [x] key-rebuild: not needed; the proposed values are in key.tsv, marked P.
 - [x] retry: the doubtful signs were looked at again on the image.
 
