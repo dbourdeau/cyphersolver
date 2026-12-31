@@ -9,20 +9,20 @@ also covers Firkovich books: four rows in `sweep_2026-12-31_geniza_text`.
 
 | Volume | Views seen | What is there |
 |---|---|---|
-| Hébreu 633 | 6-579, the whole book but view 44, which would not load | prayers, poems, lists of readings and calendar tables; divine names in prayers on ff. 211 and 222-224, the 42-letter name among them. View 513 is upside down: an order of poems for New Year and a remedy. **View 535 is a page of cipher keys**, see below; f. 263r beside it (view 536) is a damaged leaf, written sideways, with rhyming magic words of the kind אטופה קטופה (not tried). No enciphered text |
+| Hébreu 633 | 6-579, the whole book | prayers, poems, lists of readings and calendar tables; divine names in prayers on ff. 211 and 222-224, the 42-letter name among them. View 513 is upside down: an order of poems for New Year and a remedy. **View 535 is a page of cipher keys**, see below; f. 263r beside it (view 536) is a damaged leaf, written sideways, with rhyming magic words of the kind אטופה קטופה (not tried). No enciphered text |
 | Hébreu 326 | 270-310, all (ff. 133-153) | f. 143r, the charm against a thief: **a Latin prayer in vowelled Hebrew letters** ("omnipotens sempiterne Deus, qui ..."), not a cipher. The rest is law and chronicle |
 | Hébreu 763 | 45-75 (ff. 19-34) | kabbalah; the letter circles of ff. 26v-28r are Abulafia's permutations, labelled by the author |
 | Hébreu 394 | 1-535, the whole book | lists of tractates, law and Talmud in ordinary cursive, blank leaves at the end. **F. 175r is a ring-letter alphabet**; ff. 179r-180v divine names, see below |
 | Hébreu 851 | 1-187, the whole book but one view | kabbalah, the 42- and 72-letter names, sefirot tables, amulets and recipes. Rows of ring-letter signs on ff. 9r, 23v and 24r, given as charms to copy. Shrinking triangles of letters; an amulet against Lilith on f. 75 (view 158). View 159: 39 three-letter names, see below |
 | Hébreu 1165 | 300 to the binding, all (from f. 130; writing ends about f. 171) | surgery, then recipes in ordinary script, some in the vernacular in Hebrew letters; late notes in a Latin hand |
-| Hébreu 1456 | 270-330, all but 310 (ff. 131-161) | sermons; **f. 136r is a table of eight substitution alphabets**, see below |
+| Hébreu 1456 | 270-330 (ff. 131-161) | sermons; **f. 136r is a table of eight substitution alphabets**, see below |
 | Hébreu 632 | 1-315, 310 views loaded | festival prayers, ordinary Hebrew; Latin pen trials upside down on ff. 120r and 125v |
-| Hébreu 1103 | 1-237, the whole book but views 203, 205 and 226; the last four, after the binding, would not load | geomancy in Judaeo-Arabic. The dots are the sixteen geomantic figures, not a cipher |
+| Hébreu 1103 | 1-237, the whole book; the last four, after the binding, would not load | geomancy in Judaeo-Arabic. The dots are the sixteen geomantic figures, not a cipher |
 | Hébreu 1421 | 1-173, the whole book; the last four, after blank leaves, would not load | amulets and recipes in Judaeo-Arabic. Ring-letter signs given as charms to copy (among them views 17, 25-29, 48-51, 77, 96, 100, 113), shrinking words, and squares of number-like signs (views 74, 78, 102, 120). No running text in signs. Not tried |
 | Hébreu 1443 | 1-72, all | a pocket book in cursive: recipes, notes and accounts, all in ordinary letters |
 | Hébreu 1479 | 1-47, all but 30-33 | only its pieces 6 and 7 are online here: rules for a school in Italy, and a printed menorah amulet with the 42-letter name. No signs |
 
-2,360 images. A name in atbash would look like ordinary Hebrew at this size: the pages were screened for signs and for odd passages, not read.
+2,365 images. A name in atbash would look like ordinary Hebrew at this size: the pages were screened for signs and for odd passages, not read.
 
 **Key table, Hébreu 1456 f. 136r (view 280):** neighbour pairs (א-ב, ג-ד), atbash, albam, az-bu (א-ז, ב-ו), atbah, ayak-bakhar, ahas-beta, ar-bak (א-ר, ב-ק). The writer uses them to derive the 42-letter
 name from the first verses of Genesis and cites Rav Hai Gaon. Three of the eight were not in our scan; they were added to `sweep_2026-12-31_geniza_text/scripts/fastscan.cpp` and run on both text sets.
@@ -58,6 +58,6 @@ Geniza (catalogue 3757 and its family). The full list, with links, is in
 
 ## What is left
 
-1. The nine written or possibly written views that would not load after four tries: Hébreu 633 view 44, 1103 views 203, 205 and 226, 1456 view 310, 1479 views 30-33.
+1. Four views that would not load after repeated tries: Hébreu 1479 views 30-33.
 2. (Closed: Hébreu 1103, 1421, 1443 and 1479 were paged, see the table.)
 3. Colophons of dated books: SfarData or the National Library of Israel's catalogue, by a person.

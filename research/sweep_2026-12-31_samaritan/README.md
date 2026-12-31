@@ -12,7 +12,7 @@ apart so that they read downwards as a scribe's note. Work by Claude Code.
   resists.
 - No Samaritan letter-substitution cipher was found in the printed literature reached. One amulet of Gaster's has rows of letters that we
   could not explain (see "Ciphers proper").
-- **The modern catalogue that decides prior art is blocked to us** (Halle, `samaritana.theologie.uni-halle.de`). Every
+- **The modern catalogue that decides prior art could not be opened** (Halle, `samaritana.theologie.uni-halle.de`). Every
   "unread" below means "unread in von Gall", not "unread today".
 
 ## Tashqil by manuscript
@@ -65,8 +65,8 @@ reversal, all 21 shifts and the value (94). None gives an answer. One web search
 | Manuscript | Seen | Result |
 |---|---|---|
 | Cambridge Add. 1846 (`images.lib.cam.ac.uk`) | the whole codex, images 3-457 | No tashqil. Plain notes after Genesis, Exodus, Leviticus and Numbers; the first two are already described on the library's page |
-| Vatican, Barb. or. 1 (`digi.vatlib.it`, 586 pages) | 41 pages, with every page von Gall cites for a note | No tashqil. The date is written out in plain lines below the text columns: ff. 124r and 218r (old hand, 624 / 1226) and f. 264v (Jacob b. Joseph, 887 / 1482). F. 123v is a plain deed of sale (858 / 1454). All are printed by von Gall, pp. XV-XVII. The pages between were not looked at |
-| Vatican, Vat. sam. 2 (282 pages, Targum) | 24 images: the first and last ones, and the opening of Deuteronomy (230-237) | No tashqil. The whole scribe's note stands in a narrow column at the end (image 280), see below |
+| Vatican, Barb. or. 1 (`digi.vatlib.it`, 586 pages) | the whole book | No tashqil. The date is written out in plain lines below the text columns: ff. 124r and 218r (old hand, 624 / 1226) and f. 264v (Jacob b. Joseph, 887 / 1482). F. 123v is a plain deed of sale (858 / 1454), and f. 124r has plain sale notes in the margins. All but the margins of f. 124r, not checked against him, are printed by von Gall, pp. XV-XVII |
+| Vatican, Vat. sam. 2 (282 images, Targum) | the whole book | No tashqil. The gaps in the columns are the Song of the Sea, the tribe list and the desert stations of Numbers 33, laid out as usual. The whole scribe's note stands in a narrow column at the end, see below |
 | Gottheil's article (archive.org) | pp. 31-45 | All its tashqils are read |
 
 - **The note of Vat. sam. 2, read from the image.** It is plain writing with most words cut short (`העבד הע׳ הצ׳ המס׳`), not a cipher. The
@@ -74,7 +74,7 @@ reversal, all 21 shifts and the value (94). None gives an answer. One web search
   "the year twenty and nine hundred of the rule of Ishmael", 10 Elul: AH 920 / 1514. The long run of cut-off words is the usual list of
   honours; those were not expanded one by one. **Check:** Nutt (*Sketch of Samaritan History*, 1874, p. 112) gives 1514 for this manuscript and says that
   Assemani describes it fully (*Bibl. Vatican. Catal.* I.i, p. 464). So this is not a new reading. Of Assemani, only volumes II and III are on archive.org; volume I was not found.
-- Since this note already gives scribe, buyer, place and date, a tashqil elsewhere in Vat. sam. 2 is unlikely, but not excluded.
+- The pages of both Vatican books were looked at small, on contact sheets, with the odd ones enlarged; single marked letters would not show at that size.
 - The Cambridge pages were looked at on contact sheets about 230 pixels a page. A column opened for a tashqil shows at that
   size; single letters marked with a dot would not.
 - A University of Pretoria guide (seen as a search snippet) puts the Exodus 16 tashqil of Abraham ha-Nasi in Add. 1846. It
@@ -97,15 +97,17 @@ Gaster's essay "Samaritan Phylacteries and Amulets" (*PSBA* 1915-17; *Studies an
   (I, pp. 396-402 and his note on lines 299-312): letters of the divine names run together, groups of three letters from Ex. 14:19-21 (76 for the
   Samaritans, 72 for the Jews), and Bible verses cut to their first letters. No cipher message.
 - He says that Samaritan writers also exchanged letters by atbash and albam, but only to vary the name of God (p. 396). He gives no enciphered text.
-- He points to one amulet "written wholly in this mystical alphabet", from the Sabbatian sect of Salonica, published with a reading by
-  Danon in the *Journal asiatique*, 1910, pp. 331-341. Not opened; an alphabet worth copying for other amulets.
+- He points to one amulet "written wholly in this mystical alphabet", from the Sabbatian sect of Salonica: Danon, "Amulettes sabbatiennes", *Journal asiatique*, 10th series, vol. 15 (March-April 1910), pp. 331-341
+  (archive.org `10journalasiatique15sociuoft`, read in OCR; the signs do not survive OCR). 22 lines in 22 or so invented signs, **solved by Danon himself**, who prints the alphabet on p. 340: plain Hebrew with verses from Numbers. Several of the signs resemble
+  Old Hebrew and Samaritan letters. He left two single signs open (lines 1 and 10) and most of a group of six signs above the last lines, and asked specialists for help. A modern amulet, after 1666, so outside this sweep; not tried.
 
 Cambridge Add. 1899,
 fragment 6 (a specimen of secret writing) is already in `research/sweep_2026-11-15_wave15_arabic2/`.
 
 ## Blocked
 
-- Not allowed by our network: Halle Samaritan database, Qalamos and Leipzig (same records), Manchester (Rylands), Biblissima,
+- Halle Samaritan database: allowed since 31 Dec 2026, but its server answers with the certificate of another site (`admin.opencast.uni-halle.de`), so no safe connection can be made; plain http gives no answer. Web searches confined to it show records of St Petersburg Sam. IIA 178 and 179, none of the rolls.
+- Not allowed by our network: Qalamos and Leipzig (same records), Manchester (Rylands), Biblissima,
   `library.up.ac.za`.
 - Closed with 403: Cambridge Digital Library pages, Gallica, `iiif.archive.org` (so von Gall's Hebrew could not be checked
   on the page), New York Public Library.
@@ -120,5 +122,3 @@ fragment 6 (a specimen of secret writing) is already in `research/sweep_2026-11-
 2. If roll 17 is still unread there, ask the National Library of Russia for an ultraviolet or infrared photograph of column 2.
    Von Gall quotes the shelfmark as Φ I 4. The water damage makes an ordinary photograph of little use: he had already
    enlarged one.
-3. Danon's article of 1910, for its alphabet.
-4. The pages of Barb. or. 1 and Vat. sam. 2 not seen: unlikely to give anything, for the reasons above.

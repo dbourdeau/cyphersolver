@@ -1,6 +1,6 @@
 # India sweep (31 Dec 2026)
 
-By Claude Code. No new unread text found. The key tables of the Indian scribal ciphers were collected, and lead 2903 was tested against them; it stays unread.
+By Claude Code. No new unread text found; one line written backwards in a Poona manuscript was turned round (see "Scribes' notes written backwards"). The key tables of the Indian scribal ciphers were collected, and lead 2903 was tested against them; it stays unread.
 
 ## Lead 2903: Cambridge, Add. 2255, f. 19v (samvat 1650, 1593/94)
 
@@ -59,7 +59,23 @@ eleven left over (Mill 111 and 112; Sansk. a. 1, b. 28, c. 32, c. 34, c. 37, d. 
 on black leaves, with ordinary closing lines. C. 37 is an English version of Shakuntala. The palm leaves were seen small, with the last written ones enlarged; none was read through. No cipher.
 
 **Poona (BORI) descriptive catalogues**, 44 scans on archive.org: vols. XIII 1-2, XIV, XVI 1, XVII 1-4, XVIII 1, XIX 1 and the old vol. I (1916) have readable English and were searched for the same terms: notes on damage and bad
-handwriting only. The other volumes tried (I 2-3, II, III, IV, VII, IX, XII, XIII 3, XVI 2, XVII 5, XIX 2) were scanned as if in Devanagari, so their English descriptions cannot be searched: **not covered**. Their Sanskrit was searched in the 27 Devanagari-read scans for the words for secret writing (मूलदेव, पल्लवी, गूढलेख and others): only a poet Mūladeva (XIII 1) and the plant sahadevī (XVI 2), no cipher.
+handwriting only. The other 27 scans (I 2-3, II, III, IV, VII, IX, XII, XIII 3, XVI 2,
+XVII 5, XIX 2 among them) were scanned as if in Devanagari, so their English was read again here from the page images (12,148 pages, tesseract) and searched for the same terms. Damage, bad handwriting, word-numerals and mystic
+syllables, and one real find, below. The archive's own Sanskrit text of these scans has only a poet Mūladeva (XIII 1) and the plant sahadevī (XVI 2) for the words for secret writing (मूलदेव, पल्लवी, गूढलेख and others).
+
+### Scribes' notes written backwards
+
+Two colophons turn a line round syllable by syllable. This is the simplest hiding there is; neither is an open cipher.
+
+| Manuscript | As written (catalogue print) | Turned round | Known? |
+|---|---|---|---|
+| Poona 303 of 1884-87, *Gāyatrī-Vasiṣṭhakalpa*, Śaka 1685 (1763/64), f. 33v; cat. XVI 2 no. 129, p. 149 | तंखिलि नणेयराना कमनापरोकडेखां | खांडेकरोपनामकनारायणेन लिखितं, "written by Nārāyaṇa, surnamed Khāṇḍekar" | yes, the catalogue explains it |
+| Poona 62 of 1884-87, *Somapaddhati* of Nārāyaṇa, "old", f. 66v; cat. IV 1 no. 432, p. 397 | दंइस्यणयरानाकंस्तपुस्यख्यल्लाल | लल्लाख्यस्य पुस्तकं नारायणस्य इदं, "this is the book of Nārāyaṇa, called Lalla" | printed without a word of explanation; **turned round here** |
+
+- **Check on the second:** the verse right after it, in plain Sanskrit, names the author as Nārāyaṇa, son of Hari, called Lalla, a Chitpavan (चित्तपावनज्ञातिस्थो लल्लाख्यहरिसूनुना नारायणेन). Both names come out of the turned line.
+  The words after it, श्रीनमः गुरवे नयस्म्य, are not explained: the last one gives no word either way round. Read from the print, not from the manuscript. One web search found no earlier notice of the line.
+- **Search for more:** the page images of 40 of the 43 scans were read again in Sanskrit (17,430 pages) and searched for common colophon words turned round (`scripts/reversed.py`, then with looser spelling, `--loose`). Only these two came up. The machine misread
+  the first of them (तखिदि), so it was found only with the loose spelling: other cases can have been missed. Volumes I (1916), XVII 2 and XVII 3 could not be downloaded for this and were searched in their English text only.
 
 ## Second pass over catalogues
 
@@ -69,6 +85,7 @@ or a story hero. The first series vols. 1-10 are covered but for vol. 6 (read in
 
 ## Left
 
-- From here: the English text of the Poona (BORI) volumes named above, which needs a fresh OCR; the archive.org page files are blocked by our network.
+- Lines written backwards are easy to search for: the same search on other Sanskrit catalogues that print colophons (Tanjore, Madras, India Office, Nepal) would very likely give more. Trivial to read, so of interest for the custom, not as ciphers.
+- The Sanskrit of Poona volumes I (1916), XVII 2 and XVII 3, for the same search.
 - Not found on archive.org under the words tried: Punyavijaya's *Bhāratīya Jain Śramaṇa Saṃskṛti ane Lekhanakaḷā*, Kapadia, his new Jaisalmer catalogue.
 - Closed or not allowed: cudl.lib.cam.ac.uk (403; its image server still answered), iiif.archive.org (403), jainqq.org, jainpedia.org (Balbir's British Library catalogue), library.oapen.org, jainworld.jainworld.com; degruyterbrill.com answered 405.

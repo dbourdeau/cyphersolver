@@ -616,7 +616,7 @@ Five texts found and deciphered (Grec 1038, Grec 2228, Coislin 126, Supplément 
 ## BnF Hebrew manuscripts (25 Dec 2026, `sweep_2026-12-25_bnf_hebrew`)
 
 - **Swept at catalogue level:** Hébreu and Samaritain, through Zotenberg 1866 (full text, two scans) and 60-odd terms in Archives et manuscrits. **0 candidates.** The only running cipher named is Hébreu 881, 882 and 1294 (c. 1600), already `targets/hebreu881-882`; the "alphabet crypté" of Hébreu 603 ff. 124-126 is seven angel seals (images seen).
-- **Paged on 31 Dec 2026** (`sweep_2026-12-31_hebrew_colophons`): the named leaves of Hébreu 326, 763, 1165 and 1456, and the whole of 394, 632, 633, 851, 1103, 1421, 1443 and 1479 but nine views that would not load, 2,360 images. No enciphered text. Keys: Hébreu 1456 f. 136r and Hébreu 633 view 535 (letter swaps, key sentences), Hébreu 394 f. 175r (Alphabet of Metatron).
+- **Paged on 31 Dec 2026** (`sweep_2026-12-31_hebrew_colophons`): the named leaves of Hébreu 326, 763, 1165 and 1456, and the whole of 394, 632, 633, 851, 1103, 1421, 1443 and 1479 but four views of 1479 that would not load, 2,365 images. No enciphered text. Keys: Hébreu 1456 f. 136r and Hébreu 633 view 535 (letter swaps, key sentences), Hébreu 394 f. 175r (Alphabet of Metatron).
 - **Still unswept:** colophons and flyleaves of the dated volumes; Hebrew-language terms.
 
 ## BnF Arabe, Persan and Turc: catalogue terms (30 Nov 2026, re-run 25 Dec 2026, `sweep_2026-11-30_bnf_oriental`)
@@ -712,6 +712,6 @@ Thirty-five folders over about eight hours, oldest material first. Library books
 - **Hebrew books** (`hebrew_colophons`, 0): Paris volumes above; 1,737 Bodleian records. **Left:** SfarData and the Israeli catalogue, by a person.
 - **Geniza and Firkovich text** (`geniza_text`, 4 rows): machine transcription of the National Library of Israel's images, 20 letter systems. **Left:** images of the four finds, by a person at Ktiv. Unsolved Hebrew (13183, 13184, 13185) is left for George Lasry, not to be solved here.
 - **South Slavic** (`south_slavic`, 6 rows, all after 1400): **Left:** Kostić 1913, Yatsimirskij 1921, Conev II.
-- **Syriac** (`syriac`, 1 row) and **Samaritan** (`samaritan`, 1 row): **Left:** the Halle Samaritan database, and an ultraviolet photograph of St Petersburg roll 17.
+- **Syriac** (`syriac`, 1 row) and **Samaritan** (`samaritan`, 1 row): Barb. or. 1 and Vat. sam. 2 seen whole. **Left:** the Halle Samaritan database (its server answers with another site's certificate), and an ultraviolet photograph of St Petersburg roll 17.
 - **Chanceries before c. 1410** (`chanceries14`, 0): 166 volumes of printed registers and journals; every cipher found has its key. **Left:** Bock 1934 (John XXII); six archive letters drafted, not sent.
-- **India** (`india`, 0): key tables and one unread lead (2903) tested without result; the end of the writing in 62 Bodleian books. **Left:** the English text of twelve or so Poona (BORI) catalogue volumes, badly scanned.
+- **India** (`india`, 0): key tables and one unread lead (2903) tested without result; the end of the writing in 62 Bodleian books. 44 scans of the Poona (BORI) catalogues searched; two scribes' notes written backwards, one turned round here. **Left:** the same search on other catalogues that print colophons.
