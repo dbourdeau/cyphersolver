@@ -16,7 +16,7 @@
 - A case is one character, at its first place in the body with three digits or more settled. It agrees when every settled digit is the one the rule gives. Bar: at least 0.85, and at least the best of 200 shuffles + 0.30, on 12 cases or more.
 - Address and signature are in the public code: 13 of 13 and 3 of 4 on 00026-026, 5 of 6 and 4 of 5 on 00005-039.
 
-**Out-of-sample test of 師密.** The rule was written on 00002-003 and had given 83 of 88 on 00010-053 (譚延闓, #5761) and 57 of 66 on 00010-047 (何應欽, in a folder not yet published). Here it meets another sender again. The distance from the shuffles leaves little doubt that the sheet is in this code; the bar was not reached all the same, and we do not move it.
+**Out-of-sample test of 師密.** The rule was written on 00002-003 and had given 83 of 88 on 00010-053 (譚延闓, #5761). Here it meets another sender again. The distance from the shuffles leaves little doubt that the sheet is in this code; the bar was not reached all the same, and we do not move it.
 
 **Not the only sheet of this sender.** 002-090101-00007-039 (20 June 1927, #5734) is also from 李宗仁. Its rule was among those tried: 0 on both sheets.
 
