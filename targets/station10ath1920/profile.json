@@ -1,0 +1,300 @@
+{
+ "schema_version": 1,
+ "target": "station10ath1920",
+ "title": "Station 10 reports to ATH, 28 February 1920, and the Soviet radio code book of 1920",
+ "documents": [
+  {
+   "id": "107",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw-Rembertow (CAW-WBH), I.301.8.653, part 3, PDF pp. 54-55",
+   "date": "28 Feb 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "language": "ru",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this message found."
+   },
+   "length": {
+    "tokens": 37,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf",
+    "image_quality": "fair",
+    "notes": "One transcription from the images. No person has checked it."
+   }
+  },
+  {
+   "id": "108",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw-Rembertow (CAW-WBH), I.301.8.653, part 3, PDF p. 54",
+   "date": "28 Feb 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "language": "ru",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this message found."
+   },
+   "length": {
+    "tokens": 85,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf",
+    "image_quality": "fair",
+    "notes": "One transcription from the images. No person has checked it."
+   }
+  },
+  {
+   "id": "109",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw-Rembertow (CAW-WBH), I.301.8.653, part 3, PDF p. 55",
+   "date": "28 Feb 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "language": "ru",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this message found."
+   },
+   "length": {
+    "tokens": 80,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf",
+    "image_quality": "fair",
+    "notes": "One transcription from the images. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Four-digit code of the Soviet radio service: 1,000 alphabetical entries, a group = block (1 digit), page (2 digits, ten labels), column (1 digit).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 145,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "One code book for all of 1920 (targets/station10ath1920/book.tsv); only the labels change."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found"
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Approved the posts. An AI agent did the work; no person has checked the readings.",
+  "tools": [
+   "search/ann.cpp",
+   "search/prep.py",
+   "search/make_tests.py",
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Reports 107, 108 and 109 transcribed from the images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "statistics",
+   "what": "The middle pair of digits takes ten values only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "key from source",
+   "what": "Book of 1,000 entries rebuilt from the glosses of the Polish cipher bureau on 654/1, 654/2 and 654/4.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Labels of the day fitted to the ciphertext with the book: 148.1; all six best restarts agree.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "Two real messages left out of the training and one text enciphered with random labels: exact key each time. With a first, smaller book one of them (F47) failed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "Six shuffled copies of the target: no key (-9.0 and below).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "One-digit repairs from the page table and the parallel report.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Book rebuilt from the bureau's glosses on other sheets; the labels of the day were fitted to the ciphertext alone.",
+  "key_evidence": "The book comes from other sheets and reads messages of May to July 1920 with labels that were not fitted to them.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.618,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decryption.txt, last count of each line, reports 108 and 109: 102 of 165 groups; repairs, conjectures and book words settled from running text are holes",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "note": "code book rebuilt from the glosses, labels, readings",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "interlinear glosses of the Polish cipher bureau on other sheets (I.301.8.654)",
+    "date": "1920-1921"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "book entries 123, 140, 241, 514, 549, 597, 659, 738, 750, 770, 903, 999",
+    "blocker": "open-codes",
+    "detail": "The words are not known. A glossed sheet of any date in 1920 that has them would give them."
+   },
+   {
+    "item": "damaged groups marked [nnnn] in decryption.txt",
+    "blocker": "illegible",
+    "detail": "Digits lost in weak reception on 28 February 1920; not repairable from the parallel report."
+   },
+   {
+    "item": "the signature, Magnushevsk-",
+    "blocker": "no-key-material",
+    "detail": "Read in both reports, but the person is not identified."
+   },
+   {
+    "item": "8329 9322 .097, taken as insp[ra]dio",
+    "blocker": "illegible",
+    "detail": "Rests on catalogue 6992; the syllable \"ra\" is not in the groups."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "107",
+    "label": "Report 107 (lower grid = catalogue 10628)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Fragments.",
+    "read_share": 0.568,
+    "cipher_words": 37,
+    "holes": 16
+   },
+   {
+    "doc": "108",
+    "label": "Report 108 (catalogue 10629)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "To the 8th to 11th Armies and the Cavalry, 17 February; an order to hold groups. Most sentences have holes.",
+    "read_share": 0.612,
+    "cipher_words": 85,
+    "holes": 33,
+    "translation": "translation.md"
+   },
+   {
+    "doc": "109",
+    "label": "Report 109 (catalogue 10629)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Same address, date and close as 108, another text: asks for a report about a radio station. Most sentences have holes.",
+    "read_share": 0.625,
+    "cipher_words": 80,
+    "holes": 30,
+    "translation": "translation.md"
+   }
+  ],
+  "key_file": [
+   "key.txt",
+   "book.tsv"
+  ]
+ }
+}

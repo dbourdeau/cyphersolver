@@ -208,7 +208,7 @@
     },
     {
       "id": "slip-0076",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 417, scan 0076, slip (undated; year estimated)",
       "year": 1674,
       "country": "Netherlands",
@@ -383,6 +383,12 @@
         "statistical test"
       ],
       "what": "Issue #3859 (Jacob Houtrouw with Claude Opus 5.6): a classifier trained on 1,873 sure figures separates the writer's 5 from the open 8; tested on scans 0007 and 0076 against their clear texts. 23 more words: 178 of 207. The PR review recomputed letters and count, not the classifier.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "what": "Slip 0076 counted again under #4889 with its clear text on scan 0067: 37 -> 48 of 49 cipher words; the first figure is by the key alone. Rule written before the script, not blind; no scan opened, no person has checked it (count_2026-12-31/).",
       "result": "worked"
     }
   ],
@@ -573,12 +579,12 @@
         "reading": "reading_fr.md",
         "translation": "translation_en.md",
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
         "cipher_markup": "*",
-        "read_share": 0.755,
+        "read_share": 0.979,
         "cipher_words": 49,
-        "holes": 12,
-        "note": "Known in clear at the time (scan 0067); not counted as a new reading. 37 of 49 cipher words certain, all confirmed by the clear text; 'Comte' is taken from it.",
+        "holes": 1,
+        "note": "Known in clear at the time (scan 0067); not counted as a new reading. 37 of 49 cipher words certain, all confirmed by the clear text; 'Comte' is taken from it. With the clear text 48 of 49 (#4889, count_2026-12-31/); Comte stays open.",
         "summary": "A million sent to Sweden, the Swedish resident often at court, and a letter to be forwarded by a friend in England.",
         "contemporary": "verification/clair-0067.txt"
       }

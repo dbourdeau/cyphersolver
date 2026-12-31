@@ -324,6 +324,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "12749 pp. 10-11",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12749, PDF pp. 10-11",
+   "date": "1877-12-18",
+   "year": 1877,
+   "country": "Mexico",
+   "route": "San Luis Potosí -> Mexico City",
+   "places": {
+    "from": "San Luis Potosí",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "12749 pp. 12-13, a clear telegram of Naranjo, 15 December, that quotes the same message of the Governor in full; the cipher repeats it word for word, shortened.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 348,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12749.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12749.pdf#page=10",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: both pages, and the clear telegram on pp. 12-13. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -406,6 +442,12 @@
    "kind": "verification",
    "what": "6 more telegrams (issue #5240) run through the key by script: 232 of 281 cipher words straight from the key, 38 more from the clear copies, 11 not settled.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5671) run through the key by script: 61 of 69 cipher words straight from the key, 5 more from the clear copies, 3 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -478,6 +520,25 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies of the time in the same files (11890 p. 124-127; 11891 p. 69; 11891 p. 72)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "The telegram(s) and the readings. Images: AHSEDENA, Memórica México (linked, not copied). With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5671"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5671"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies or solutions of the time in the same files (12749 pp. 12-13)."
    }
   ],
   "gaps": [
@@ -505,14 +566,19 @@
     "item": "11890 p. 240: 1 of 21 words not settled",
     "blocker": "no-key-material",
     "detail": "No clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value."
+   },
+   {
+    "item": "12749 pp. 10-11: ó, dispuesto, the second Gral",
+    "blocker": "no-key-material",
+    "detail": "15 has no value in the key; the other two have a wrong number. The clear telegram of 15 December gives Naranjo's answer in other words, so it does not settle them."
    }
   ],
   "key_evidence": "The clear copy of the time of Naranjo's telegram of 10 November 1877 (PDF p. 103-104) gives 15 of the 24 values.",
   "notes": "The first two telegrams: 40 of 53 cipher words sure (75.5%).",
-  "fraction_read": 0.942,
+  "fraction_read": 0.9439,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "388 of 412 cipher words: 118 of 131 before, 270 of 281 in the 6 telegrams of issue #5240 (232 from the key, 38 more from the clear copies). Before: 118 of 131 cipher words: 40 of 53 in the first two telegrams (strict count of texts/reading_*.md), 78 of 78 in that of 9 November (issue #4505, clear copy).",
+  "fraction_read_source": "454 of 481 cipher words: 118 of 131 in the first three telegrams, 270 of 281 in the 6 of issue #5240, 66 of 69 in that of issue #5671 (61 from the key, 5 more from a clear telegram with the same message).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -719,6 +785,29 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "12749 pp. 10-11",
+    "label": "18 December 1877, Treviño: a mutiny at Sabinas",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12749.txt",
+    "decryption": "decryption_12749.txt",
+    "reading": "reading_12749.md",
+    "reading_section": "## 18 December 1877, Treviño: a mutiny at Sabinas",
+    "translation": "translation_12749.md",
+    "summary": "The Governor of Coahuila reports a mutiny over the municipal elections; federal troops may not take part.",
+    "cipher_words": 69,
+    "holes": 3,
+    "read_share": 0.957,
+    "note": "61 of 69 cipher words straight from the key, 5 more from the clear copy of the time, 3 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5671 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: both pages, and the clear telegram on pp. 12-13. No person has checked it."
     }
    }
   ]

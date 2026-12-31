@@ -148,7 +148,7 @@ Every marked cell, with the reading kept and the ground. A = pass A, B = pass B,
   - blocker: illegible; nothing on the leaf supplies it; a lost sheet is possible.
 - The order 0, 2, 1, 3 of the positions - blocker: no-key-material; found by the score, not explained.
 - The year of the heading ("17?2" against a content of 1766-67) - blocker: illegible.
-- No. 128: 11 of 71 words with a marked letter - blocker: illegible (slips and look-alike signs; the old sheet confirms the words).
+- No. 128: 3 of 71 words (*contente*, *Bialystok*, *Rosen*) - blocker: illegible (slips and look-alike signs; the old sheet does not settle them). By the grille alone 11 words are open.
 - No. 143: 22 of 134 words with a marked letter, and the closing figures - blocker: workable (a second blind copy from the scan).
 
 ## Not in this target (open)
@@ -257,6 +257,8 @@ The author's test with a trigram model gives the same result (-2.38 against -3.2
 **No. 128 was already deciphered in its time.** The author reports that page 3 of the unit, a separate sheet in another hand, is a full
 decipherment of page 1. The author saw it only after the reading was made and posted. So this is not a first reading, and the sheet is an independent check: 309 of
 the 326 letters of the output stand in it in the same order (recounted by the review from the author's copy of the sheet). Two places differ: the cipher has "Mr de Rosen" and "ses esprits", the sheet "Mr Rosen" and "les esprits".
+
+**No. 128, count with the old sheet (31 December 2026).** By the answer to #4889 a word that stands in a clear copy of the same message counts as read. With the sheet on page 3, 68 of 71 words are read (95.8%), 60 by the grille alone. *contente* and *Bialystok* stay open (two letters differ), and *Rosen*, which a blind copy of the sheet marks as doubtful. Rule, word table and limits: `count_2026-12-31/README.md`.
 
 **No. 128, what it says.** The writer, a woman, was very pleased with the news; Mr de Rosen has told the commission all that he saw at Białystok; reasonable people
 side with the Grand General. Undated. The author thinks that the writer is Maria Radziwiłłowa, niece of Hetman Jan Klemens Branicki, from a comparison by eye with letters

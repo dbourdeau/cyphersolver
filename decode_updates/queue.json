@@ -21346,84 +21346,102 @@
   "brandolini1453": {
    "writeup": "https://cyphersolver.com/brandolini1453.html",
    "key": {
-    "file": "targets/brandolini1453/key.json",
+    "file": "targets/brandolini1453/key_sheet.tsv",
     "lang": "it",
-    "how": "homophonic key with word signs and nulls, recovered here from the ciphertext of R5518 alone (CTTS annealing) and applied out of sample to the eight sibling letters"
+    "how": "homophonic key with word signs, name signs and nulls: recovered from the ciphertext of R5518 alone (CTTS), then found as the key sheet of the time, Cremona, Biblioteca Statale, ms. Albertoni 97 (DECODE R2853, image P58, right page), Cum d. T. ex Cremona xxi decembr. 1452"
    },
-   "cite": null,
+   "cite": "Mikael Hammarlind, with Claude (cyphersolver issues #5622-#5668, CC BY 4.0)",
    "fields": {
     "plaintext_language": "Italian",
     "cipher_type": "homophonic substitution with nomenclator elements (word signs) and nulls",
     "sender": "Tiberto Brandolini",
     "recipient": "Francesco Sforza",
-    "place": "Fosa (Fossa, near the Mirandola)",
+    "place": "Fossa (near the Mirandola?)",
     "year": "1453"
    },
    "records": {
     "R5505": {
      "decode_status": "N/A",
-     "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [3] January [1453], Fosa. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5505.txt",
+     "proposed": "Decrypted",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 3 January [1453] (the year from the date of the key sheet and his biography). 783 of 810 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5505.md",
+     "transcription": "targets/brandolini1453/transcription_R5505.txt",
+     "sent": false
+    },
+    "R5503": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 5 January [1453] (the year from the date of the key sheet and his biography). 337 of 343 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5503.md",
+     "transcription": "targets/brandolini1453/transcription_R5503.txt",
      "sent": false
     },
     "R5506": {
      "decode_status": "N/A",
-     "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [7] January [1453], Fosa. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5506.txt",
+     "proposed": "Decrypted",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 7 January [1453] (the year from the date of the key sheet and his biography). 413 of 433 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5506.md",
+     "transcription": "targets/brandolini1453/transcription_R5506.txt",
      "sent": false
     },
     "R5504": {
      "decode_status": "N/A",
      "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [10] January [1453]. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5504.txt",
-     "sent": false
-    },
-    "R5514": {
-     "decode_status": "N/A",
-     "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, penultimate day of January [1453], Fosa. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5514.txt",
-     "sent": false
-    },
-    "R5517": {
-     "decode_status": "N/A",
-     "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [5] February [1453], Fosa. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5517.txt",
-     "sent": false
-    },
-    "R5515": {
-     "decode_status": "N/A",
-     "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, 13 February [1453], Fose. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5515.txt",
-     "sent": false
-    },
-    "R5518": {
-     "decode_status": "N/A",
-     "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, 27 February [1453], Fosa(?). Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5518.txt",
-     "sent": false
-    },
-    "R5503": {
-     "decode_status": "N/A",
-     "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, [day not read] January [1453]. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5503.txt",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 18 January [1453] (the year from the date of the key sheet and his biography). 930 of 1002 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5504.md",
+     "transcription": "targets/brandolini1453/transcription_R5504.txt",
      "sent": false
     },
     "R5502": {
      "decode_status": "N/A",
      "proposed": "Partially decrypted",
-     "note": "Read in part with a key recovered from the ciphertext alone (family C of cart. 1598, nine letters); Italian, Tiberto Brandolini to Francesco Sforza from Fosa near the Mirandola, not read [Jan-Feb 1453]. Sender: Tiberto Brandolini (signed in cipher); recipient: Francesco Sforza; year 1453 (from the DBI dates of his refuge at the Mirandola).",
-     "reading": "decode_updates/decryptions/R5502.txt",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 22 January [1453] (the year from the date of the key sheet and his biography). 430 of 454 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5502.md",
+     "transcription": "targets/brandolini1453/transcription_R5502.txt",
+     "sent": false
+    },
+    "R5514": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 30 January [1453] (the year from the date of the key sheet and his biography). 392 of 402 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5514.md",
+     "transcription": "targets/brandolini1453/transcription_R5514.txt",
+     "sent": false
+    },
+    "R5517": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 5 February [1453] (the year from the date of the key sheet and his biography). 320 of 328 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5517.md",
+     "transcription": "targets/brandolini1453/transcription_R5517.txt",
+     "sent": false
+    },
+    "R5422": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 6 February [1453] (the year from the date of the key sheet and his biography). 174 of 180 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5422.md",
+     "transcription": "targets/brandolini1453/transcription_R5422.txt",
+     "sent": false
+    },
+    "R5515": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 13 February [1453] (the year from the date of the key sheet and his biography). 343 of 356 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5515.md",
+     "transcription": "targets/brandolini1453/transcription_R5515.txt",
+     "sent": false
+    },
+    "R5518": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Italian, clear and cipher mixed. Tiberto Brandolini to Francesco Sforza, Fossa, 27 February [1453] (the year from the date of the key sheet and his biography). 100 of 103 cipher words are the output of the key of 21 December 1452 (R2853 P58). One key for ten letters: R5422, R5502-R5506, R5514, R5515, R5517, R5518.",
+     "reading": "targets/brandolini1453/reading_R5518.md",
+     "transcription": "targets/brandolini1453/transcription_R5518.txt",
      "sent": false
     }
-   }
+   },
+   "note": "HOLD: do not send until Mikael Hammarlind agrees (issues #5622-#5668)."
   },
   "diaz1888": {
    "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Jacob Houtrouw, issue #3855).",
@@ -24918,7 +24936,7 @@
   },
   "sfondrati1583": {
    "writeup": "https://cyphersolver.com/sfondrati1583.html",
-   "skip": "No entry sent yet. The key and the texts may go once Craig Vander Galien, Carlos Ortega and, for PRs #5546 and #5547, Brice Dudout agree. HOLD: do not send until the contributor agrees (#5493, CraigVG)."
+   "skip": "No entry sent yet. The key and the texts may go once Craig Vander Galien, Carlos Ortega and, for PRs #5546, #5547, #5642, #5643 and #5644, Brice Dudout agree. HOLD: do not send until the contributor agrees (#5493, CraigVG)."
   },
   "sh11wien1906": {
    "writeup": "https://cyphersolver.com/dwwien1913.html",
@@ -25113,6 +25131,70 @@
   "times1872cojsst": {
    "writeup": "https://cyphersolver.com/times1872cojsst.html",
    "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#3469, lessoteric)."
+  },
+  "bayard1530": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "beuningen1668": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "brochado1713": {
+   "skip": "No DECODE record is named in the notes for PT/TT/MSLIV/0638, and DECODE was not searched. HOLD: do not send until the contributor agrees (#5645, willwilliams111)."
+  },
+  "chiffresvoyellesgilblas1894": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#5618, chikchikchak)."
+  },
+  "elle1899": {
+   "writeup": "https://cyphersolver.com/elle1899.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (chikchikchak)."
+  },
+  "forlivio1459": {
+   "writeup": "https://cyphersolver.com/forlivio1459.html",
+   "skip": "HOLD: do not send until the contributor agrees (#5599, mikaelhammarlind)."
+  },
+  "funchal1905": {
+   "writeup": "https://cyphersolver.com/funchal1905.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (William L. L. Williams V)."
+  },
+  "hungary1546": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#5640, coforfe)."
+  },
+  "ilten1697": {
+   "writeup": "https://cyphersolver.com/ilten1697.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "ilten1705": {
+   "writeup": "https://cyphersolver.com/ilten1705.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "jimi1927": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched."
+  },
+  "juanjose1650": {
+   "writeup": "https://cyphersolver.com/juanjose1650.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#5629, coforfe)."
+  },
+  "kommunist1920no15": {
+   "writeup": "https://cyphersolver.com/klub1920.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (agp1p7)."
+  },
+  "savoia1555": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#5639, coforfe)."
+  },
+  "sovcode-aug1920": {
+   "writeup": "https://cyphersolver.com/sovcode1920.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#4619, chikchikchak)."
+  },
+  "sovcode-jun1920": {
+   "writeup": "https://cyphersolver.com/sovcode1920.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#4619, chikchikchak)."
+  },
+  "station10ath1920": {
+   "writeup": "https://cyphersolver.com/sovcode1920.html",
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#4619, chikchikchak)."
+  },
+  "trevino1878b": {
+   "skip": "No DECODE record is named in the notes, and DECODE was not searched. HOLD: do not send until the contributor agrees (#5660, tox5tox5)."
   }
  }
 }

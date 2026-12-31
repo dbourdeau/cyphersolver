@@ -39,7 +39,6 @@ def cyr_to_ascii(s):
 
 SPAN_READINGS = {
     "S_title": "вик[а]зже[р]тв",
-    "E1_name": "Михайло",
     "E1_ps": "пс",
     "E1_psval": "Чавун",
     "E1_vil": "всострівчик",
@@ -48,23 +47,24 @@ SPAN_READINGS = {
     "E1_cell": "звенасб",
     "E1_die": "згинув",
     "E1_vs": "вс",
-    "E2_name": "Ярослав",
     "E2_ps": "псолег",
     "E2_vil": "вгологор[а]х",
     "E2_bio": "згинувнадрайоновийсб",
-    "E3_name": "ЖеляскоСтепан",
     "E3_ps": "пс",
     "E3_psval": "Зенко",
     "E3_vil": "в[с]гологірки",
     "E3_role": "районовийсб",
     "E3_die": "згин[ув]",
-    "E4_name": "РоманишинДмитро",
     "E4_vil": "сявора",
     "E4_ps": "пс",
     "E4_psval": "Малий",
     "E4_bio": "співробітникнадрайоновогозвенасбзгин[у]в",
     "E5_tr": "чабаннарайоновогос[б]",
 }
+
+# The four spans that name private people stand in reading.md by initials only.
+# Each was compared letter by letter with the key before it was masked (31 Dec 2026): exact.
+MASKED = ("E1_name", "E2_name", "E3_name", "E4_name")
 
 def _load_spans():
     spans = []
@@ -89,4 +89,8 @@ def mechanical():
     return out
 
 def reading():
-    return {sid: cyr_to_ascii(txt) for sid, txt in SPAN_READINGS.items()}
+    out = {sid: cyr_to_ascii(txt) for sid, txt in SPAN_READINGS.items()}
+    for sid, lines in mechanical():
+        if sid in MASKED:
+            out[sid] = "".join(v for units in lines for _, v in units)
+    return out

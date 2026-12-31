@@ -1,6 +1,132 @@
-# fr. 3078 p. 113 (DECODE R3691), 17 Oct 1529: the first cipher lines only, sign by sign, with the reading.
-# Copied verbatim from NOTES.md section 5. The rest of the four cipher pages (pp. 113-117) is not transcribed.
-
-    —o ∪ π | ω ◇₊ ✚̂ | 8 ✗ 3 o— □ | ⊞ | en ses | ω …          → j'ay est[é] veoir [le Cardinal] en ses e[nnuis]
-    3 8 | ⊤ ℓ ω | △ o— ∪ π | ✧̂ □ ε ξ ω | △ ω | λ ⧋ ℓ o— | ρ □ ∪ ◇+ ✧̂ | exemple
-                                                            → ou que l'y ay trouvé le plus grant exemple
+# BnF fr. 3078 no. 17 (Gallica btv1b9060311s, views 113-117; DECODE R3691): Jean du Bellay to Montmorency, London, 17 October 1529.
+# All the cipher, sign by sign, transcribed 31 Dec 2026 from the IIIF images. One AI pass (Claude Opus 5.6) with Le Grand's text at hand; not checked by a person.
+# Sign labels: texts/30jun1529_signs.tsv. Decode: python decode_signs.py 17oct1529
+# view.line of cipher  tokens; [words] are in clear on the leaf (abbreviations resolved); [x] struck sign or word; | word break added by the reader;
+# ? doubtful sign; ^ sign cut or hidden at the inner margin, supplied from the word. Clear lines without cipher are left out.
+113.1 [au demourant] i1 a2 y1 | e1 s2 t1 e2 | u1 e3 o1 i2 r2 | CARD [en ses] e1 n3 u2 i1
+113.2 z1 | o1 u1 | q1 u2 e1 | l1 i1 | a2 y2 | t2 r2 o2 u4 e1 | l1 e1 | p2 l2 u2 s1 | g1 r1 a1 n1 t1 [exemple]
+113.3 d1 e1 | f1 o1 r2 t1 u1 n1 e2 | q2 u1 | o1 n1 | s1 c1 a3 u1 r1 o1 i1 t1 | u2 e2 o2 i2 r1 | i1 l1
+113.4 [ma] r1 e1 m1 o1 n1 s1 t1 r1 e1 | s1 o1 n1 | c1 a5 s1 [en la plus mauvaise]
+113.5 [rethorique que je vy jamais car] c1 u1 e1 u2 r1 | e2 t1 | p1 a2 r2 o1 l3 e3
+113.6 l1 u1 y2 | f1 a2 i1 l3 o1 y1 n1 t1 [entierement] i1 l1 | a2 | BIEN | p2 l2 e1 u1 r1 e1 | e2 t1
+113.7 p1 r1 y1 e2 | q1 u1 e1 | ROY | e2 t1 | MADAME [voulsissent avoir] p1 i2 t1 i2 e1 | d1 e2
+113.8 l1 u1 x1 [silz avoyent] t1 r1 o1 u4 e2 | q1 u1 i1 l1 | l2 e1 u1 r1 | e2 u3 s1 t1 | g1 u1
+113.9 a2 r1 d1 e1 | p2 r1 o1 m1 e2 ss [de leur estre] b2 o1 n1 | s1 e1 r1 u1 i2 t2 e1 u1 r2
+113.10 [autant] q1 u1 e1 | s1 o1 n1 | h1 o1 n3 e2 r1 | e1 t1 | p1 o2 u1 o1 i2 r1 | s1 e1 | y2 | e1 s1
+113.11 t1 | p1 o2 u1 | e2 s1 t1 e2 n1 d1 r1 e1 [mais] i1 l1 | m2 a1 | a2 | l1 a3 | f1 i2 n1
+113.12 [laisse sans] m1 e1 | p1 o1 u1 i1 r1 | d1 i1 r2 e1 | a2 u1 t1 r1 e1 | c1 h1 o2 s1 e2
+113.13 q1 u1 i2 | u2 a2 l3 i2 s1 t1 | m2 y2 e1 u1 l1 x1 | q2 u1 e1 | s1 o1 n1 | u1 i1 s2 a2 i2
+113.14 g1 e1 [qui est bien] d1 e1 s1 c1 h1 e2 u1 t1? [de la moictie de juste pris]
+113.15 [et vous promectz monseigneur que] s1 a2 | f1 o1 r1 t1 u1 n1 e1 | e2 s2 t1 | t2 e1
+113.16 [x] l3 e1 | q1 u1 e3 | s1 e1 s2 | e2 n3 e3 m1 y2 s1 [encores quilz soyent]
+113.17 a2 n1 g1 l1 o1 y2 s1 | n1 e1 | s2 e3 | s1 c1 a2 u1 r1 o1 y1 e1 n1 t1 | g1 u1 a2 r1 d1 e1 r1
+114.1 [den avoir] p1 i2 t1 i1 e1 [ce nonobstant ne laisseront de] l1 e1
+114.2 p2 o1 u1 r1 s1 u2 y1 u2 r1 e1 | i1 u1 s1 q1 u2 e2 s1 | a2 u3 | b2 o2 u1 t1 [et ne voyt]
+114.3 p1 l1 u1 s1 | d1 e1 | m1 o1 y1 e2 n1 [de son] s1 a2 l1 u1 t1 [aussi ne] f1 a2 i1^
+114.4 z1 | i1 e1 [sinon quil] p1 l1 a2 i2 s1 e1 | a1 | ROY | e1 t1 | MADAME | d1 e1 | l1 a2 y2 d1^
+114.5 e2 r1 | d1 e1 | l1 e2 g1 a2 t1 i2 o1 n1 | d1 e2 | s2 e1 a2 u1 [dauctorite] d1 e2 c1^
+114.6 r1 e2 d1 i2 t1 | i1 l1 | n1 e1 n1 | d1 e1 m1 a2 n1 d1 e3 [poinct] i1 l1 | e1 s1 t1^
+114.7 p1 r1 e1 s1 t1 [de laysser] t1 o1 u1 t2 | i1 u2 s1 q1 u1 e1 s2 | a3 | l2 a2 | c1 h1 e1
+114.8 m2 i2 s2 e1 | e2 t2 | q1 u1 o1 n2 | l1 e1 | l2 a2 i1 ss e2 | u1 i1 u2 r1 e1 | e3 n1 | u1 n1
+114.9 g1 | h1 e1 r1 m1 i2 t1 a2 i1 g1 e1 | n1 e1 | l1 e2 | t1 e1 n1 a4 n2 t1 | ROYA | e1 n1
+114.10 s1 a2 | m2 a5 l3 e1 | g1 r1 a4 c1 e1 [je] l1 a2 y1 | r1 e1 c1 o1 n1 f1 o1 r1 t1 e1^
+114.11 a2 u1 | m1 y2 e1 u2 l1 x1 | q1 u1 e1 | i1 a2 y2 | p1 e1 u1 [mais je ny ay sceu]
+114.12 [faire grant chose depuys] p1 a2 r1 | u1 n1 g1 | e1 n1 | q2 u1 i2 | i2 l1 | s2 e1^
+114.13 f1 y2 e1 | i2 l1 | m1 a2 | m2 a3 n1 d1 e1 [ce quil vouldroyt] q1 u1 o1 n1
+114.14 f1 e1 i1 s1 t2 | p1 o1 u1 r1 | l1 u3 y2 [de la plus grant partie] l2 u1 y2^
+114.15 a2 y1 | c1 o1 u1 p1 p2 e1 | l1 a2 | b1 r1 o2 c1? h1 e1 [voyant quil ne touchoit]
+114.16 [au bien des affaires du roy quon] l1 u1 y1 | a2 c1 c2 o1 r1 d1 a2 s2 t1
+114.17 [la plus raisonnable chose] q1 u2 i2 l1 | d1 e1 m1 a2 n1 d1 e1 | c1 e2 s1^ t1^
+114.18 q1 u1 e1 | ROY | e2 s2 c1 r1 i1 p2 u1 i2 s1 t1 | a2 | ROYA [quil est ung grant]
+114.19 [bruyt de par dela] q1 u1 i2 l1 | l2 a2 i2 t1 | r2 e1 c1 u2 l3 e2 [dautour] R9
+114.20 d1 e1 | l1 u1 y2 | e1 t1 [x] f1 o1 r1 t2 [eslongne] d1 e1 | s1 a2 | b2 o1
+114.21 n3 e2 | g1 r1 a2 c1 e2 [en sorte quon dict] q1 u1 i2 l1 | d1 o1 i1 b2 u1 e1 | e1^
+114.22 s1 t1 r1 e1 | d1 e2 s2 t1 r1 u3 i2 c1 t1 [ce quil ne pense totalement]
+114.23 [estre comme on le dict toutesfoiz] p1 o1 u1 r1 | l1 a2 | b2 o1 n3 e3 | f1 r1 a2^
+114.24 t1 e1 r1 n1 i2 t1 e1 [quilz] o2 n1 t2 | e2 n1 s1 e1 m1 b2 l2 e1 [et si]
+114.25 [grant communication de tous] l1 e1 u1 r1 s1 | p1 l2 u2 s1 | g1 r1 a5 n1 d1? s1
+114.26 a2 ff a5 i2 r1 e1 s2 [la bien voulu] p1 r1 y2 e1 r1 | d1 e1 | y2 | a2 u1 o1
+114.27 i2 r2 | e1 s2 g1 u2 a3 r2 d1 [affin quil nen entre souldainement]
+114.28 [quelque mauvaise fantasie envers] c1 [x] e1 u1 l1 x1 | q1 u1 i1^
+114.29 o1 n1 t1 | u2 e1 u3 [quen si grant solemnite] e1 t1 | a2 u1 c1 t1 o2 r1 i1
+114.30 t1 e1 | i2 l1 | a2 y2 t1 | s2 e1 r1 u1 y2 | d1 i2 n1 s1 t1 r1 u1 m1 e2 n1 t1 [en ceste]
+114.31 p1 e1 r1 p2 e2 t1 u1 e1 l3 e2 | a2 m2 y2 t2 i2 e1 [tant renommee par toute]
+114.32 [la chrestiente et que si dadventure] i1 l1 | e1 s1 t1 o1 i1 t2 | e1 n1
+114.33 t1 r1 e1 | e2 n1 [quelque] m1 [x] a2 l1 | c1 o1 n1 t1 e1 n1 t2 e2 m1 e1 n1 t1
+115.1 d1 e1 | l1 u1 y2 | i1 l1 | u1 u2 e1 i2 l3 e1 | u2 n1 | p2 e1 u1 | m1 o1 d1 e2 r1 e2 r2
+115.2 s1 o1 n1 [affection comme il est bien seur que luy vouldront]
+115.5 [voyla monseigneur] l1 a2 | p1 l2 u1 s1 | r1 a2 i1
+115.6 s2 o1 n3 a2 b2 l1 e1 [de toutes] s1 e1 s2 | d1 e1 m1 a2 n1 d1 e1 s1 [en]
+115.7 l1 a2 q1 u1 e1 l3 e2 | n1 e1 | m1 e3 | u1 e1 u3 l1 x1 [ingerer] d1 e2 | d1 i1 r1 e1
+115.8 m1 o1 n1 | a2 d1 u1 i1 s1 | s2 i2 | d1 i1 r1 a2 y2 | i1 e1 | BIEN [quil ny a personne]
+115.9 [icy qui deust prendre] a2 | m1 a3 l1 | t1 e1 l3 e2 | l1 e1 c1 t1 r1 e1 [et]
+115.11 [quilz sont] f1 o1 r1 c1 e3 z1 | d1 e2 | p2 r1 e1 n1 d1 r2 e2 | e3 t1 | t2 e1 n1 i1
+115.12 r1 [plus que jamais] u1 o1 s1 t1 r1 e1 | p2 a2 r1 t1 y2 [et davantage]
+115.13 [asseureray] BIEN | q1 u1 e1 | l1 a2 [plus grant] p1 r1 i2 n1 s1 e1 [quilz ayent]
+115.14 p1 e1 u1 | a2 u1 o1 i1 r1 | s1 u2 z1 | l1 u1 y2 [du commencement et qui plus]
+115.15 l1 e1 r1 | a2 | s1 e1 r1 u1 y2 | a2 | l1 e2 | b2 r1 o1 u2 i1 l3 e1 r1 [envers] ROYA
+115.16 [a este] q2 u1 i1 l1 [declara] a2 | m1 a3 | u1 e1 n1 u2 e2 [deca] t1 r1 o1 p2 [ouvertement]
+115.17 d1 e2 | u2 o1 u3 l2 o2 i1 r1 | a1 l3 e1 r2 | a5 | c1 a4 m1 b2 r1 a2 y2 [car les]
+115.18 a2 u1 t1 r1 e1 s1 | p2 e1 r1 s1 u1 a2 d1 e3 r1 e1 n1 t1 | a2 u1 | m1 a2 i1 s1 t1 r1? e1
+115.19 [que cestoyt seulement pour eviter] R9 a2 | l1 e1 x1 p2 e2 d1 i2 t1 i1
+115.20 o1 n1 | d1 u2 | m1 a2 r1 i1 a2 i2 g1 e1 [et oultre cela vous promectz]
+115.21 [que] s1 a4 n1 s1 | l2 u1 y2 | l1 e1 s2 | a4 u1 t1 r1 e1 s2 [mectoynt] c1 e1
+115.22 r1 [x] o1 y2 [en ung terrible] t1 r1 a2 i1 n1 | d1 e1 | r1 o1 m1 p2 r1 e1 | l1 a1
+115.23 p2 r1 a2 t1 i2 q1 u1 e1 [de] p2 a2 i1 x1 [dont vous] e1 s1 c1 r1 i1 p2 u2
+115.24 i2 z1 [quelque] m1 o1 t1 | e1 n1 | c1 e3 | t1 e1 m2 p1 s2 | l1 a2 [mais jen]
+115.25 [laissay dix] f1 o1 i1 x1 | p2 l1 u1 s1 | e3 n1 | l2 a2 | p2 l2 u1 m2 e2 [voyant]
+115.26 [que tout estoyt] b2 i2 e1 n1 | r1 a2 b2 i2 l3 e1 [je les vous diray]
+115.27 e1 s1 t1 a2? n1 t1 | l1 a2 [et je suys seur que] l1 e1 | t1 r1 o1 u2 u3 e1
+115.28 r1 e2 z1 | f1 o1 r1 t2 | e1 s1 t1 r1 a1 n1 g1 e1 [il me semble monseigneur]
+115.30 [de vous mesmes] o1 n1 | d1 o1 i1 b2 t1 | a2 u1 o2 i1 r1 | q1 u1 e1 l1 q2 u2 e1
+115.31 e1 s1 g1 u1 a2 r1 d1 [vous donnerez sil vous plaist] a2 d1 u1 i1 s2
+115.32 a2 | ROY | e1 t1 | a4 | MADAME | d1 e1 | t1 o1 u2 t2 | c1 e1 c1 y2 [affin] q1 u1 i1 l1 z1 | a2 d1 u2 i1
+115.33 s1 e2 n1 t1 | c1 e1 | q2 u1 i1 l1 | l2 e1 u3 r1 | p2 l2 a2 i1 r1 a2 | e1 n1 | f1 a3? i1 r2 e1
+116.1 [silz pensent] n1 e1 m1 p2 i2 r1 e1 r2 | p1 a2 r1 | c1 e1 l1 a1 [leurs]
+116.3 c1 h1 a2 r1 i1 t1 e1 [ilz vouldront quon congnoisse quilz ayent]
+116.4 r1 e1 t1 i2 r1 e1 | u2 n1 g1 | l1 e2 u1 r1 | a2 ff e1 c1 t1 i1 o1 n3 e3 | s1 e1 r1 u1
+116.5 i2 t1 e1 u1 r1 [et tenu] t1 e1 l1 | p1 a2 r2 | c1 h1 e1 s2 c1 u1 n1 | d1 e2 s1
+116.6 p2 o1 r1 t2 e1 s1 | d1 e2 n1 f1 e1 r1 [mais sur tout monseigneur] i1 l1 | d1 e1
+116.7 s1 i1 r1 e1 [que] ROYA | n1 e1 | c1 o1 g1 n1 o2 i1 ss e3 [quilz en ayent]
+116.8 [x] e2 s1 t1 e3 z1 | r1 e1 q1 u2 i1 s1 | n2 e2 | q1 u1 i1 l1 | l2 e1 s1 | e3 n1 | a2 y1
+116.9 t1 | f1 a5 i1 c1 t1 | r1 e1 [x] c1 h1 e1 r1 c1 h1 e3 r2 [en facon du monde]
+116.10 [cela] l1 a2 c1 h1 e1 u2 e2 r1 o1 y2 t1 | d1 a2 ff o1 l3 e1 r1 [car pour vous]
+116.11 [dire le vray et] h1 o1 r1 s1 m1 y2 s2 | t1 o1 u1 t2 e1 | a2 ff e1 c1 t1 i1 o1 n1
+116.12 [je vous asseure que la plus grant] p2? r1 i2 n1 s1 e1 | q1 u1 e1
+116.13 s1 e3 s1 | e1 n3 e3 m1 y2 s2 | a2 y1 e3 n1 t1 | e1 u1 e2 | s1 u1 z1 | l1 u2 y1
+116.14 [oultre celle du] m2 a2 r1 i1 [x] a2 i2 g1 e1 | c1 e3 | a1 | e1 s1 t1 e1 | d1 e2
+116.15 [persuader] ROYA | q1 u1 i1 l1 | a2 u1 o1 i1 t1 | t2 o1 u2 s1 i1 o2 u1 r1 s2 | e1 u2 | e2
+116.16 n1 | t1 e1 m2 p2 s2 | d1 e1 | p1 a2 i1 x1 [et de guerre] i1 n1 t1 e1 l3 i1^
+116.17 g1 e1 n1 c1 e3 s2 e1 | c1 r1 e1 t1 t2 e1 | a1 | MADAME [de laquelle ladicte]
+116.18 [guerre] d1 u1 r1 a1 n1 t1 | i1 l1 | a2 u1 o1 i2 t1 | e1 u3 | d1 e1 | g1 r1 a2 n1 s1
+116.19 p2 r1 e2 s1 e3 n1 s2 [qui furent cause que] SUFF [estant a] m1 o1 n1
+116.20 t1 d1 i1 d1 i2 e1 r1 | i1 l1 | n1 e1 | l1 e1 | s1 e2 c1 o1 u1 r1 u2 t1 | d1 a2 r1 g1
+116.21 e1 n1 t1 [comme] i1 l2 | d1 e1 b2 u3 o1 i1 t1 [dont advint] q1 u1 i1 l1 | n1 e1
+116.22 p2 r1 i2 n1 t1 | p2 a2 r1 i1 s1 [mais] i1 l1 z1 | p2 a2 r1 l1 e1 n1 t1 | e2 n1
+116.23 [loreille de ce propoz] a2 f1 i2 n1 | q1 u1 e1 | i1 e3 | n1 e1 n2 | s1 o1 y2
+116.24 e1 [x] | a2 d1 u1 e1 r1 t1 y2 [quant ausdictz] p2 r1 e1 s1 e3 n1 s2 | i1 l1 [espere]
+116.25 [que] MADAME | n1 e1 | l1 u1 y1 | n1 u1 y2 r1 a2 | o1 u2 | i1 l1 | e1 n1 | s1 e1 r1 a2 | p2 a2
+116.26 r1 l2 e1 [de toutes aultres choses] i1 l1 | s1 e1 n1 | r1 e1 c1 o1 m1 m2 a2
+116.27 n1 d1 e1 | e2 n1 | s1 a2 [bonne] g1 r1 a2 c1 e1 R9 R9 [la fantasie de]
+116.28 c1 e1 s1 | s2 e1 i1 g1 n1 e2 u2 r1 s1 | e2 s2 t1 | q1 u1 e1 | l1 u2 y2 | m1 o1 r1 t1
+116.29 o1 u1 | r1 u1 i1 n1 e2 | i1 l2 z1 [defferont incontinent] i1 c1 y2 | l2 e1 s1 t1 a2
+116.30 t2 | d1 e1 | l1 e2 g1 l1 i1 s1 e1 | e2 t1 | p2 r1 e1 n1 d1 r2 o2 n2 t1 [tous]
+116.31 l1 e1 u2 r1 s1 | b2 i1 e1 n1 s2 [quil ne seroyt ja besoing que je]
+116.32 [misse en chiffre car] R9 i1 l1 z1 | l2 e1 | c1 r1 y2 e1 n1 t1 | e3 n1 | p2 l1
+116.33 a2 i1 n1 e1 | t1 a2 b2 l2 e1 [je croy] q1 u1 i1 l1 z1 | f1 e1 r1 o1 n1 t1 | d1 e1
+116.34 b2 e1 a2 u1 l1 x1 | m1 i1 r1 a3 c1 l1 e1 s1 [si ma dict vostre grant]
+117.1 [prophette au visaige bronse que] ROYA | n1 e1 | u1 i1 u2 r1 a2
+117.2 [guerez] p2 l2 u1 s1 | q1 u1 e1 | EMP [auquel comme vous scavez]
+117.6 f1 a2 i1 r1 e1 | q1 u1 e1 l1 q2 u1 e1 | c1 h1 o1 s1 e1 | p2 o1 u1 r1 | CARD | i1 l1
+117.7 f1 a2 u1 l1 d1 r1 o2 y2 t1 | s1 e3 | h1 a2 s2 t1 e1 r1 [encores] n1 e1 | s2 e3
+117.8 r1 o1 n1 t1 | i1 a2 m1 a5 i1 s1 | i1 c1 y2 | l2 e1 s1 | l1 e1 c1 t1 r1 e2 s2
+117.9 q1 u1 i1 l1 | n1 a2 y2 t2 | p2 e2 r1 d1 u2 | l1 e1 | s2 e1 a2 u1 [toutesfoiz] i1 l1
+117.10 n1 e1 [pense] p2 l1 u1 s1 | a2 | c1 e1 l1 a4 | e2 l3 e1 s1 | s2 e1? r1 u2 i1 r1 o1 n1
+117.11 t1 [pour le demourant aussi venant icy mon successeur]
+117.12 [comme chascun sattend quil viendra dedans peu de jours] i1 l1 z1
+117.13 l1 u1 y2 | d1 o1 n3 a2? ss e1 n1 t1 | c1 h1 a4 r1 g1 e1 | d1 e3 n1 | p2 a2 r1 l1
+117.14 e2 r1 | l1 e1 | p2 i1 s1 | d1 e2 | s2 o1 n1 | c1 a4 s2 | e3 s1 t1 [que] ANNE | a2 | f1
+117.15 a2 i1 c1 t1 [promettre] a2 | s1 o1 n1 | a1 m1 y2 | q1 u1 i1 l1 | n1 e2 | l2
+117.16 e2 s1 c1 o1 u2 t1 e1 r1 a4 | i2 a1 m2 a2 i1 s1 | p2 a1 r1 p2 e1 r1 | c1 a2 r2
+117.17 e1 l3 e2 | p2 e1 n1 s2 e1 | BIEN | q2 u1 i1 l1 | n2 e1 | s1 e2 | p1 o1 u1 r1 r2 o2 y2 t1
+117.18 g1 u1 a2 r1 d1 e1 r2 | d1 e1 n1 | a2 u1 o1 i1 r1 | p1 i2 t1 i1 e1

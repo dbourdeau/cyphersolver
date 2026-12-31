@@ -1,31 +1,23 @@
-# R5514: reading (pass 3), one cipher line per line; { } clear text, « » nulls and unvalued signs, [ ] unread, < > conjecture (<reading: key output>; a capital in the key output is a sign the reading skips), [·] a sign not read
-{Illustrissime princeps et ex.mi domine, benche} (D1) (w) (st) [eianeoii] {non solamente} [c] (k P m olo) inteso per [manbiean] con che <bisogna: bioogna> (P)
-[dacon] (c) da poi la cosa de [ita] (w) {quando} [n] per (w) quela via va in fumo [uc] (D1) la aviso (m) che con le spale (k c)
-[uai] de la [t] (w) [ede] (u) (P) questa [to] <ha usati: hausati> de lo [antra] che <al ritorno: alratorno> de ser Antonio (P inside) da <Pesaro: pesars…> [tuerade] (D1) [t]
-[ratepuee] (c) [iieccienosaut] (P) (olo) secundo in questo di ho inteso [n] di eser (k) [malaote] se trata la morte (ct) (P)
-(st) de meser <che: chEe> [esanti] per <mezanita: mezanita…> (2 o) (w) (w) [damal] <venia: uenia> [l] <che: chESe> [seua] pare (m) {benche} <provedito: pronedito> con <presteza: prestega> (m)
-<che: chee…> (c) (2 o) (st) {che merita, possendo io fare cosa alcuna che fosse grata a la V.ra Ill.ma Sig.ria, semp(re) stara apparechiato a ogni piacer de quella}
-[colaesr] (c) [itnmaei] (olo) meser Giberto (c) <quarto> [dieseabtio] con mi (m) mandato
-(P) [dai] (c) [ee] <rendome: rendome> cinquecento lance [n] altri (w) tan (w) ti [i] tanti che [e] riconduce se me con esa {quando} <rispuseli: raspuseli> {benche}
-volere <diemilia: diemilia> cavali [emale] tanti <cinquanta: conquanta> ducato per la [nega] (c) [i] scrivere mi (c) fare <mostra: mostrAEOTa> (P) [eotare] (P)
-a provisione (c) mando subito [ai] aspeto ne risposta <usato: usato> el che forsi ne seguira <qual: qval…> [ng] (2 o) [uapneilie]
-(olo) ho mandato a provedere in <questo: qvesto…> [dicongaonbonimedase] nelo <paese: paese…> [cupemoe] per (P) persone inteligente [alri]
-torno [serito] avisato ripigliato uno mio homo darme chiama [t] Tomasino da Castrocaro el quale a posta de (w) [me] (m)
-desviava la <compagnia: conpagnia…> [al] (P) (ct) [oiiabcaro] agli [dooeneoarotese] [lerete] che fa lo simile in pregovi voglia [to] su-
--tilmente intervenire chi ha dato aviso [·] a [lu] (w) [nnuacunera] con voi in [ha] civita di [nora] a Cremona e quanti (P c)
-e la <conduta: condutAUREa> (st) [ureadui] {La qual cosa prego cum ogni instantia a mi possibile la V.ra Ill.ma Sig.ria ch(e)}
-[ni] (w) (olo)
-la quale cosa grandemente me sta al core dole [u] pesa (c w) per ben del vostro <stato: statu> (m inside) [ocbaii] (c) [i] po eser de imputa-
--cione alcuna per eser [·] <li: li…> [aleroimoia] che li vostro secreti sia notati palesi (P w) [uo] po ben eser danoso (m)
-[iuemo] habia tuti <quelo: quelo> [nhonamaneemata] questa cosa nele mani piacendoli {et quando} li <mandaro: mandaro…> [guaelioc]
-mio canceliero che solo [elto] dal canto mio e trovandose in <defecto: detecto> <per: per…> [dittatalamagnarealicaniaiolotena]
-[iara] con le [mae] ma <nientedimeno: ninoentedimeno> ho colorata la cosa in modo che a d'altri pare (st) sia piu tosto stata vostra arte
-che a la verita e con (w) e con altri (P) {quando} con chi e bisognato [i] fingere e colorare (st) [l] {La qual cosa racordo}
-(olo) (D1) <semper: se_per> lo condure a li <vostri: vostri…> [oerlicoiui] ha risposto o scrito [tatili] per eso [o] risposta che l conclu-
--da [n] rimanga pero la cosa (P) {benche} (c) secreta che spero ne faro seguire bon fruto al {tn (tamen?) prego a la}
-{V.ra Ill.ma S.ria volere che} <stato: ttato> vostro me ricomando [eiet] Fosa penultimo ianuario (P c D1) {quando}
-(st) <non: nrn> <solamente: solamenta> [ralosa] <in: iNAn> [anos] (c) [aqaoind] (olo) (st) <che: chee…> (w) [a] (c P) (2 o) [c] {benche} (st) [o] (P) [ian] (olo) (D1) (st) [ia] (2 o) [uiaio] (c)
-vada per le banche fare butare nel fuoco tuto quelo vi ho <scrito: scrito…> [eschuoen] (P st) [eiiuaici] [c] (olo)
-(D1) (w)
-(SS?) [n] <servitor: sevarvitor> (c P k m w inside) (MM) [c] (D1) [n] (w) (st)
-[iumioaaain] (u) [uoinoia] (olo) (Xd) [n] (u m) [au] (P)
+# DECODE R5514: Tiberto Brandolini to Francesco Sforza, Fossa, 30 January [1453]: reading
+
+Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 40. Reading by Mikael Hammarlind, with Claude (issue #5641, Zenodo 25837952, 31 December 2026, CC BY 4.0), in the marks of this folder.
+
+**Marks.** `{clear}`: written in clear in the letter. `[word]`: a word sign of the key sheet (one word). `<reading: key output>`: a word where the reading differs from the key; `<...: key output>`: not understood; `<·: key output>`: signs that the reading leaves out. All these, and words with `(?)`, are holes. `?` in a key output is a sign that is lost or not read. What stands between the two signs that the sheet defines as "means nothing" is left out. Word division, v/u, punctuation, accents and capitals are the reader's.
+
+**392 of 402 cipher words are the output of the key (97.5%); 10 holes.**
+
+## Reading
+
+{Illustrissime princeps et excellentissime domine mi.} Inteso per Zanbon [quanto] [che] bisogna, dico [che], da poi la cosa de [Bologna] [pratica]ta per quela via va in fumo, la aviso [che] [con] le spale de la [Signoria de Venetia] et de [Re de Aragona] questi foraussiti denno intrare al ritorno de ser Antonio da Pesaro, overo de frate Puezo(?). Et secundo in questo dì ho inteso da messer <Galaotto: galaott?>, se tratta la morte de messer Santi per mezanità di Malvecci; al [che], se vi pare, provediti con presteza, [che](?) messer Giberto quarto dì e' se aboccò [con] mi, mandato da [Signoria de Venetia], offerendome cinquecento lance et altri tanti fanti [che], et(?) riconducesse me [con] essa. Rispuseli volere doemilia cavali et mile fanti, cinquanta ducati per lanza, [non] scrivere et [non] fare mostra, et stare a provisione. Mando subito a [Venetia]; aspetto ne risposta, sotto el [che] forsi ne seguirà qual[che] gran bene.
+Ho mandato a provedere in questo di [quanto] Zanbon me disse nelo paese Corregese per persone inteligente; al ritorno seriti avisato. Ho pigliato uno mio homo d'arme, <chiamato: chiamat?> Tomasino da Castrocaro, el quale a posta de [Signoria de Venetia] me desviava la [con]pagnia; a lo impicarò. A <Guidorenzo(?): guido?enzo?> ho tese le rete, [che] fa lo simile.
+I' pregovi vogliati sutilmente intervenire chi ha dato aviso a la [Signoria de Venetia] [che] <io acunzo: ia ?acunzo> [con] voi, et [che] riciuitti dinari a Cremona, et quanti, et la [con]dutta; la quale cosa grandemente me sta al core, dole et pesa per ben del vostro stato, [perché] a mi [non] po esser de imputacione alcuna per esser liale homo; ma [che] li vostri secreti siano fatti palesi vi po ben esser dannoso. Et azò habia tutti queli [che] hanno manezata questa cosa nele mani, piacendoli li mandarò Guielmo mio canceliero, [che] solo el sa dal canto mio. Et trovandose in deffecto, per Dio, fatilo magnare a li cani, o io lo tenaiarò [con] le mie mani.
+Nientedimeno ho colorata la cosa in modo [che] ad altri <pare: pare?> sia più tosto stata vostra arte [che] a la verità; et [con] [Signoria de Venetia] et [con] altri [con] chi è bisognato fingere et colorare.
+Se [duca de Modena], per lo [con]dure a li vostri servicii, vi ha risposto o scritto, fatili presto risposta [che] [con]cluda; et rimanga però la cosa secreta, [che] spero ne farò seguuire bon frutto al stato vostro. Me ricomando. Ex Fossa, penultimo ianuarii.
+Piazavi, azò vada per le banche(?), fare buttare nel fuoco tutto quelo vi ho scritto et scrivo.
+Servitor [Tibertus de Brandolinis].
+
+## Notes
+
+- *Re de Aragona* (L03): version 1 had the sign of Florence here; corrected by the contributor in version 2. The sign of Florence does not occur in this letter.
+- *messer Santi* as Sante Bentivoglio of Bologna and *Malvecci* as the Malvezzi family are inferences from the context.
+- Two long clear passages (L06-L07, L15) stand between the star and the closing sign, so by the rule of the sheet they mean nothing.

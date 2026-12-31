@@ -398,6 +398,113 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "12358 pp. 107-108",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12358, PDF pp. 107-108",
+   "date": "1878-08-14",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "12358 p. 109, two words underlined as doubtful.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 24,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12358-12749.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=107",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
+   }
+  },
+  {
+   "id": "12749 p. 58",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12749, PDF p. 58",
+   "date": "1878-07-06",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 6,
+    "distinct": 6,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12358-12749.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12749.pdf#page=58",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: all the numbers. No person has checked it."
+   }
+  },
+  {
+   "id": "12749 p. 123",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12749, PDF p. 123",
+   "date": "1880-04-05",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "12749 p. 127, the solution of the time, one passage underlined.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12358-12749.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12749.pdf#page=123",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: all the numbers and the solution of the time. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -499,6 +606,12 @@
    "kind": "verification",
    "what": "8 more telegrams (issue #5240 and #5249) run through the key by script: 424 of 485 cipher words straight from the key, 48 more from the clear copies, 13 not settled.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "3 more telegram(s) (issues #5660 and #5671) run through the key by script: 51 of 57 cipher words straight from the key, 1 more from the clear copies, 5 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -572,6 +685,39 @@
     "who": "warrofua",
     "role": "key or decipherment used",
     "note": "The rule of the word code and the computed values (ogazon1877, issues #4237 and #4252)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "The telegram(s) and the readings. Images: AHSEDENA, Memórica México (linked, not copied). With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5660"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5660"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "The telegram(s) and the readings. Images: AHSEDENA, Memórica México (linked, not copied). With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5671"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5671"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies or solutions of the time in the same files (12358 p. 109; 12749 p. 127)."
    }
   ],
   "gaps": [
@@ -594,13 +740,28 @@
     "item": "11892 p. 81: 5 of 36 words not settled",
     "blocker": "no-key-material",
     "detail": "The clear copy of the time has a blank here or does not settle them."
+   },
+   {
+    "item": "12358 pp. 107-108: 3303 and 2691",
+    "blocker": "no-key-material",
+    "detail": "The clerk of 1878 wrote inexorable and fallo, which give no sense."
+   },
+   {
+    "item": "12749 p. 58: 5042 with 7 centavos",
+    "blocker": "no-key-material",
+    "detail": "The number is in no clear copy."
+   },
+   {
+    "item": "12749 p. 123: sitio, porque",
+    "blocker": "no-key-material",
+    "detail": "A proposal that needs two corrected numbers; the solution of the time gives no sense here."
    }
   ],
   "notes": "Texts already known in clear. No image in the repository; the scans are linked.",
-  "fraction_read": 0.972,
+  "fraction_read": 0.9669,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "620 of 638 cipher words in all. The eight telegrams of issues #5240 and #5249: 472 of 485 (424 straight from the key, 48 more from the clear copies). The first texts: 148 of 153 cipher words (102 of 104 and 46 of 49), the two sendings of the first text counted once: 138 given by the numbers without a slip (96 and 42), 10 with a slip or only a stem from the decipherments of the time at the same place (issue #4889); dudout/count-3012/. The key values come from the same decipherments, so this is not a new reading.",
+  "fraction_read_source": "672 of 695 cipher words in all: 620 of 638 before, 52 of 57 in the three telegrams of issues #5660 and #5671 (51 straight from the key, 1 more from the clear copy). Before: 472 of 485 in the eight telegrams of issues #5240 and #5249; 148 of 153 in the first texts (102 of 104 and 46 of 49), the two sendings of the first text counted once (issue #4889, dudout/count-3012/). Most key values come from the decipherments of the time, so this is not a new reading.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -843,6 +1004,78 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: the sentences hold together, with holes; read in part. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "12358 pp. 107-108",
+    "label": "14 August 1878, Treviño: no commander for Durango",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12358-12749.txt",
+    "decryption": "decryption_12358-12749.txt",
+    "reading": "reading_12358-12749.md",
+    "reading_section": "## 14 August 1878, Treviño: no commander for Durango",
+    "translation": "translation_12358-12749.md",
+    "summary": "He does not want a commander of arms for Durango; he will change the garrison there and leaves the next day.",
+    "cipher_words": 22,
+    "holes": 2,
+    "read_share": 0.909,
+    "floor_used": true,
+    "note": "19 of 22 cipher words straight from the key, 1 more from the clear copy of the time, 2 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5660 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
+    }
+   },
+   {
+    "doc": "12749 p. 58",
+    "label": "6 July 1878, Treviño: troops to Saltillo",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12358-12749.txt",
+    "decryption": "decryption_12358-12749.txt",
+    "reading": "reading_12358-12749.md",
+    "reading_section": "## 6 July 1878, Treviño: troops to Saltillo",
+    "translation": "translation_12358-12749.md",
+    "summary": "Troops have left for Saltillo; he will follow.",
+    "cipher_words": 6,
+    "holes": 1,
+    "read_share": 0.833,
+    "floor_used": true,
+    "note": "5 of 6 cipher words straight from the key, 1 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5671 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: all the numbers. No person has checked it."
+    }
+   },
+   {
+    "doc": "12749 p. 123",
+    "label": "5 April 1880, Treviño: Coahuila without money",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12358-12749.txt",
+    "decryption": "decryption_12358-12749.txt",
+    "reading": "reading_12358-12749.md",
+    "reading_section": "## 5 April 1880, Treviño: Coahuila without money",
+    "translation": "translation_12358-12749.md",
+    "summary": "The court of Coahuila has closed for want of money; the people may ask for a state of siege, if a proposed reading is right.",
+    "cipher_words": 29,
+    "holes": 2,
+    "read_share": 0.931,
+    "floor_used": true,
+    "note": "27 of 29 cipher words straight from the key, 2 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5671 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: all the numbers and the solution of the time. No person has checked it."
     }
    }
   ]
