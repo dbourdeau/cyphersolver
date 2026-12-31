@@ -1,6 +1,6 @@
 # Jean du Bellay (London) to Montmorency, 1529 — BnF fr. 3077 and fr. 3078 (catalogue item 4)
 
-Status: in progress. The 22 Oct 1529 opening is in print (Scheurer, snippet view only); the leaf was read here in part on 23 Oct 2026 (partial reading, below the reading bar).
+Status: in progress. The 22 Oct 1529 opening is in print (Scheurer, snippet view only); it was read here from the leaf in part on 23 Oct 2026 and throughout on 31 Dec 2026 (last section). The 30 June 1529 letter was transcribed and read from the leaf on 31 Dec 2026.
 
 **22 Oct 2026, reading audit** (George Lasry's test): the 22 Oct 1529 entry is *decoded, not read*: the repository has only Le Grand's clear part; the ciphered opening is Scheurer's (Google Books snippets). The leaf fr. 3005 f. 165 is now reachable through the Gallica IIIF, so the opening can be deciphered here with the 1529 key.
 
@@ -274,7 +274,9 @@ this reading.) Still open on those lines: v30 after "ont mais", w2 after "ce que
 - p. 21 line 7: two signs (ρ with a triangle foot, a small x) between *lieu* and *ou* have no value (the smudged sign
   before *roy* is the a cup, 14 Nov 2026). blocker: too short; isolated signs with no counterpart in the print, probably nulls or a slip.
 - Scheurer t. I seen only through Google Books snippets. blocker: externally blocked; snippet view only.
-- 22 Oct 1529 opening (fr. 3005 ff. 165r-166r): read in part 23 Oct 2026 (texts/22oct1529_reading.md); f. 165v ll. 21-35 and f. 166r ll. 1-5 in part (ll. 24-25, 29 and f. 166r l. 1 closed 14 Nov 2026 by Brice Dudout) and the word signs ꝑ, ℋ, ꝏ, # left open - blocker: needs-physical-access; Scheurer t. I (1969) prints the whole opening (snippet view only) and Friedmann's key NAF 4206 no. 5 is not imaged
+- 22 Oct 1529 opening (fr. 3005 ff. 165r-166r): three doubtful places left (*juges*, *non*, a small overwritten sign on f. 165r l. 30). blocker: needs-physical-access; Scheurer t. I (1969) pp. 111-112 prints the passage and was not seen in full.
+- 30 June 1529 (fr. 3040 f. 68): *euvre* doubtful; the sign for the Duke of Norfolk occurs once and its value rests on *Letters and Papers* IV 5742. blocker: needs-physical-access; Scheurer t. I (1969) was not seen, and must be checked for *amoureux* before that reading is called new.
+- 22 June 1529, third page (fr. 3078, view 27): nine cipher lines not transcribed. blocker: workable; the image is reachable and carries the decipherer's reading.
 
 ## Escalation
 
@@ -318,3 +320,28 @@ The audit asks for the cipher as written beside each decryption.
   IIIF route) or a logged-in fetch of R4229 unblocks it.
 - No change to class, method, states or fraction_read.
 
+## 31 Dec 2026, chikchikchak (with Claude Opus 5.6): 30 June transcribed, 22 October read through
+
+**30 June 1529.** fr. 3040 is Gallica `btv1b9059870w`; f. 68r-69v = views 110-113. All the cipher was transcribed sign by sign:
+`texts/30jun1529_transcription.txt` (842 signs, 5 marked doubtful), values in `texts/30jun1529_signs.tsv`; `python decode_30jun1529.py` prints the
+decode. 18 signs are hidden in the binding today. They come from Clairambault 329 f. 139 (`btv1b9000762t`, views 125-126): that copy
+is not a decipherment, as Tomokiyo's list was understood here, but an 18th-century copy of the cipher itself, sign by sign.
+
+- Le Grand's "[...] et [...]" is one person sign after two nulls. *Letters and Papers* IV 5742 (1875, in `ref/`) already has "du duc de Norfolc", from a
+  transcript. So the name is not new.
+- Le Grand's "quelque peu paoureux" is *quelque peu amoureux* in the cipher. The m is one of the signs taken from the copy; the a before it is
+  visible on the original. Not found in print so far, but Scheurer was not seen.
+- "a la Haye" (Le Grand; L&P repeats it) is *a haste*, in clear on the leaf. The other differences are listed in `texts/30jun1529_reading.md`.
+- Letters: the double epsilon has two forms, two loops = u (*trouvant*, 22 Oct) and three loops = rr (*courrier*, *arrivant*, *verroient*, *arrivee*).
+
+**22 October 1529.** `texts/22oct1529_reading.md` now builds sentences throughout: 484 words, 9 marked places, 0.981 (0.922 before). The changes and
+their evidence are in the log and in the corrections file.
+
+**17 October 1529, one blank.** Le Grand prints "ce Roy ne vivra gueres plus que [...], auquel". On the leaf (fr. 3078, view 117) the blank is the double-u
+sign, which is *l'Empereur* on 30 June and fits on 22 October. Proposed; `texts/17oct1529_reading.md` was not changed.
+
+**What this is not.** Both texts were in print before (Le Grand, L&P, Scheurer), so nothing here is a first decipherment. The readings are one AI
+pass, made with the printed text or the earlier reading at hand, and no person has checked them.
+
+**Lead for the print check.** Scheurer t. I can be borrowed at https://archive.org/details/correspondancedu0000remy (an account is needed; the
+search inside refuses scripts).

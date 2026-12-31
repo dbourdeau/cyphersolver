@@ -59,3 +59,28 @@ Not read by the bar: score 0.51 (0.69 explicit holes) and the last two paragraph
   blocker **needs-physical-access**: Scheurer t. I (1969) prints the whole opening; only snippets are reachable
   (snippet view, in copyright); a copy of the volume would settle the open signs and the doubtful words.
 - Friedmann's key (NAF 4206 no. 5, DECODE R9467): **needs-physical-access** (no image on DECODE, not on Gallica).
+
+# Second re-reading, 31 Dec 2026 (chikchikchak, with Claude Opus 5.6)
+
+Views 259-261 fetched again from openapi.bnf.fr and read in strips. It started from the reading of 23 Oct and 14 Nov 2026, so it is not independent of
+it. What opened the rest was the sign table: two nulls that look like words, two king signs glossed on 27 Oct 1529, and clear words misread.
+
+| Leaf line | Before | Now |
+|---|---|---|
+| 165r 6-7 | demanderay a entendre [?comme] | donneray a entendre (r9r = null) |
+| 165r 23 | du [?Roy] [?complaine] […] si chauldement | du roy, estant manyé si chauldement |
+| 165r 32 | sont la les pilleries | sont les pilleries |
+| 165r 34 | ilz [?pressent] pour [ꝏ] lese maieste | ilz prennent pour lese maiesté |
+| 165v 1 | qu'il […] de la legation | qu'il ayt guardé la legation |
+| 165v 8-9 | nullement, du dict sieur; et quant […] depuys | pareillement dudict sieur; et qu'encores depuys |
+| 165v 12 | Somme, ilz pretendent | comme ilz pretendent |
+| 165v 15 | Je pourroys bien | Il pourroyt bien |
+| 165v 20-21 | qui vous suppliera le plus […] de ce moyens | ce que vous escripviz le xvij[e] de ce moys |
+| 165v 22-23 | ne […] osera cognoistre | ne donner a cognoistre |
+| 165v 28 | [?asseurance] par ce moyen | d'estre cause par ce moyen |
+| 165v 30-31 | tranportes ont mais […] a pouvre vieillesse | transporté son maistre, ne tire sa pouvre vieillesse |
+| 165v 32-33 | et si [?miserable] fin ... il voit si prochaine | et miserable fin ... il voit prochaine |
+| 166r 1-2 | si avant des deux, son advis, ce que […] | si avant d'en dire mon advis, ce que [?non] si |
+| 166r 3-5 | Car le regrossant les biens que la on [a] afection […], pitié [?regnent], bon jugement […] tourne | parler, cognoissant tresbien que la ou affection et pitié regnen[t], bon jugement ne demoure |
+
+Count: 484 words, 9 marked places (3 doubtful, 6 with a letter or word supplied) = 0.981. Before: 0.922.
