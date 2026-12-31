@@ -18,3 +18,6 @@ Rule, written and hashed before recounting, but after we had looked at the lette
 5. The frozen key and the measurement do not change.
 
 Result: 225 sure, 28 probable, 11 restored, 13 unread (before: 222, 35, 7, 13).
+
+# Third count, after the blind copy
+Rule and review in `blind/`. Result: 223 sure, 30 probable, 11 restored, 13 unread. The transcription, the frozen key and the measurement did not change.

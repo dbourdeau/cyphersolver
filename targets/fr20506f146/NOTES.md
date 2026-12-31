@@ -32,8 +32,11 @@ That is the plan of f. 146: the nobles' peace, and the writer's journey to Scotl
 
 Neither letter was found in Thorpe's *Calendar of State Papers relating to Scotland*, in the *Hatfield Calendar*, vol. 3, or in the *Spanish Calendar*, vol. 3, by keyword and by date. The *Calendar of Scottish Papers*, vol. 7, for April 1584 is behind a paywall and was not read; nor was the *Foreign Calendar*, vol. 18.
 
+## Blind copy
+Another agent, given only line images and a sheet of sign shapes, agreed with our copy on 1,085 of 1,110 signs (97.7%), every doubt counted as a disagreement. Seven places stay open on the image, and two words went down to probable because of them. Rule, copy and review are in `blind/`.
+
 ## Unread
 The first four signs; `m` (18); `=:` and `t:` (21), perhaps persons who are to intercede with "your auin frendis"; `$` (23), blotted, but also present in the sister letter; the five struck signs at the end.
 
 ## Places on the image worth a second reader
-4 or = at 3.26 and 4.10 (monet4e, t4e); the blotted 34.31 (realme); 8.22-8.24 (axiome); `=:` and `t:` at 21.
+4 or = at 3.26 and 4.10 (monet4e, t4e); 8.22-8.24 (axiome); `=:` and `t:` at 21. From the blind copy, ranks as in `blind/`: 9.34 (abld or able: the sign is cut by the edge of the leaf), 13.7 (that), 33.4 (declar), 34.31 (realme, blotted), 21.4 and the struck signs of line 36.
