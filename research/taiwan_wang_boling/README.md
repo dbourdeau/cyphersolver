@@ -54,7 +54,7 @@ Example: 一 is 0001, so 0000: page 00 gives 99, tens 0 gives 0, units 0 gives 1
 
 - **Fact.** At the end of the address the sheet has 勝, 師, 密 on 0524, 1597, 1378. These are the public numbers of the three characters. Both readers copied all three characters alike. Both marked 師, very cursive, as unsure, and also the last digits of the three numbers, which are under the ink. Two of the three readings of 0524 give the last digit; one left it open.
 - **Fact.** Two groups before 勝, 6874 and 7003, carry no character.
-- **Analysis.** 勝師密 is not 勝密 (#5794): that rule gives 0. The name is the one copied on item 00008-035 of the same volume, sender 王俊, dated nine days later in the catalogue (#5763). There the rule of 師密 gave 22 of 28 places, a count made after the measure and under the bar.
+- **Analysis.** 勝師密 is not 勝密 (#5794): that rule gives 0. The name is the one copied on item 00008-035 of the same volume, sender 王俊, dated nine days later in the catalogue (#5763). There the rule of 師密 gave 22 of 28 places, a count made after the measure and under the bar; a second blind copy of that sheet, posted as a comment on #5763, gave 14 of 19 on the planned measure, also under the bar.
 - **Hypothesis.** 勝師密 and 師密 are one code, and 勝 is a word added to its name. One sheet passes and the other falls short, so this is likely, not settled.
 
 ## This is not the first test of the rule
