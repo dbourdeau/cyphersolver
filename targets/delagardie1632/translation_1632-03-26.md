@@ -14,8 +14,8 @@ And since we have here the tidings out of Germany *that the King of Denmark take
 
 ## Passage 3 — Image 198R (fol. 196r, line 11; Run R4)
 
-Moreover, so that Älvsborg as well as the city of Gothenburg may in every event be secured against *[2090]*, His Princely Grace the Count Palatine, together with the entire Council of the Realm, has caused that place to be adequately supplied with men and ammunition, so that if beyond expectation anything unforeseen should be attempted against it, there shall with God's help be no danger therein.
+Moreover, so that Älvsborg as well as the city of Gothenburg may in every event be secured against *[2090]*, His Princely Grace the Count Palatine, together with the entire Council of the Realm, has caused that place to be supplied as needed with men and ammunition, so that if beyond expectation anything unforeseen should be attempted against it, there shall with God's help be no danger therein.
 
 ## Passage 4 — Image 198R (fol. 196r, lines 16–17; Run R5)
 
-I have also otherwise arranged the other troops who remain at home in the country in such a way that they can always be ready whenever and wherever Your Royal Majesty may need their service; and until then it is hoped that *our neighbours* will undertake nothing hostile.
+I have also otherwise had the other troops who remain at home in the country armed, so that they can always be ready whenever and wherever Your Royal Majesty may need their service; I do hope, though, that *our neighbours* will undertake no mischief.

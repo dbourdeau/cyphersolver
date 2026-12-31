@@ -122,7 +122,7 @@ def load():
 # The three lanes of the chart and the three columns of its key: (key, methods in stacking order from the axis, name)
 FAMILIES = [('key', ('ct', 'extpt', 'adjpt'), 'Key recovered'),
             ('ext', ('extkey', 'known', 'deciph'), 'Existing key or decipherment used'),
-            ('no', ('notsolved', 'active', 'na'), 'Not solved, open or not a cipher')]
+            ('no', ('notsolved', 'active', 'na'), 'Other entries')]
 ORDER = [c for _, cats, _ in FAMILIES for c in cats]
 LANE = {c: k for k, cats, _ in FAMILIES for c in cats}
 # The axis is even in steps, not in years: a step is a century to 1300 and a decade from there on, so the
@@ -340,8 +340,8 @@ def build(items):
     import _catalogue_page as C
     hero, details = _progress.render(items, _PROFILES, sum(map(C.is_open, C.DATA["entries"])))
     lines.append(details)
-    lines.append('<h3 id="by-method">Results by method</h3>')
-    lines.append(f'<p class="sb-lede">Of {attacked:,} entries attempted, {sum(n[c] for c in FAMILIES[0][1]):,} had their key recovered, {sum(n[c] for c in FAMILIES[1][1]):,} used an existing key or decipherment and {n["notsolved"]:,} are not solved. '
+    lines.append('<h3 id="by-method">Ledger entries by method</h3>')
+    lines.append(f'<p class="sb-lede">One entry can cover several messages or keys, so these numbers do not match the totals above. Of {attacked:,} entries attempted, {sum(n[c] for c in FAMILIES[0][1]):,} had their key recovered, {sum(n[c] for c in FAMILIES[1][1]):,} used an existing key or decipherment and {n["notsolved"]:,} are not solved. '
                  'The methods are defined in the <a href="glossary.html">glossary</a>. Choose any to filter the chart.</p>')
     lines.append('<div class="sb-chart">')      # a phone puts the drawing above the key
     lines.append(method_key(items, attacked))

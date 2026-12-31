@@ -15,8 +15,8 @@ three-digit groups with the decipherment written under every line in another han
   has U-syllables (101 Up, 106 ut) and two person codes (121 C., 125 B.H.). His Kendall tau 0.9922 (z = +10.16) for the
   alphabetical order; one value out of order (521 ick, between 514 ja and 604 in).
 - Word separators 000, 0x0, x0x, xxx (one between every word).
-- å, ä, ö written as a ring or two dots over the group (817° rå, 708¨ nä, 626¨ lö); elsewhere the cipher drops them
-  (420 817 706 *från* without the ring).
+- å, ä, ö written as a ring or two dots over the group (817° rå, 708¨ nä, 626¨ lö); every such
+  group on the page has its mark (817° four times, 708¨, 909¨, 626¨; checked on the scan 31 Dec 2026, issue #3821).
 - Two writer's slips in his reading: 507 where *henne* wants 707 (nn), 818 (re) where *korset* wants 815 (r). Both are in
   the gloss as *henne* and *korset*, so they are not holes.
 
@@ -26,15 +26,27 @@ three-digit groups with the decipherment written under every line in another han
   `transcription.txt` and `contemporary_gloss.txt`; the struck-out group in line 10 between 817 and 706 is left out, as he
   has it; line 11 begins with 319 (blotted, his reader B saw 399).
 - `decryption.txt` is the table applied to the transcription, unedited: it gives the gloss word for word up to spelling
-  (raka/råka, fran/från, namde/nämde, glommer/glömmer, van/vänn, koreset/korset, henn*e/henne).
+  (the marks over the groups are not applied: raka/råka, fran/från, namde/nämde, glommer/glömmer, van/vänn; koreset/korset, henn*e/henne).
 - 48 cipher words, all given by the gloss. `docs/_replay.py`: the key reproduces the reading with 909 declared as va or
-  wa (*Wanoch*) and two marked letters, *ko[r]set* (the writer's 818, re, where the gloss has r) and *de[t]* (827, see
-  Transcription doubts); `reading.txt` spells *til*
-  and *vän* as the cipher does (the gloss has *till*, *vänn*). Read share 0.958, 46 of 48 words by
-  `research/reading_audit/v10_relabel.py` (the marks "a. C." and "a. D. u" declared as clear markup and not counted), the
-  two marked letters counted as holes although the gloss gives both words.
+  wa (*Wanoch*) and one marked letter, *ko[r]set* (the writer's 818, re, where the gloss has r); `reading.txt` spells *til*
+  and *vän* as the cipher does (the gloss has *till*, *vänn*). Read share 0.979, 47 of 48 words by
+  `research/reading_audit/v10_relabel.py` (the marks "a. C." and "a. C. D. u" declared as clear markup and not counted), the
+  marked letter counted as a hole although the gloss gives the word.
 - Statistical test (`docs/_validate.py`, sv-modern): underdetermined (162 tokens, 2.7 per type); a syllabary this short
   cannot be told from a fitted key by a letter model. The gloss is the verification.
+
+## Check by Jacob Houtrouw (issue #3821, 25 Dec 2026)
+
+Blind copy, twice: 161 of 162 groups the same as the transcription here. His differences were looked at in review on
+31 December 2026 on the full image of 00040 (address under Sources) and all hold:
+
+- line 9, *det*: 829, not 827. The tail of the last figure runs far below the line, as in the 9 of 319 before it and of
+  829 in *korset*; the 7s of 427 and 817 are short. Round 28 had read a 7 here, wrongly.
+- the ring stands over 817 also in line 3 and twice in line 10 (filled with ink or open, close under the gloss above),
+  and two dots stand over 909 in line 11 (*vän*).
+- line 12 ends "a. C. D. u": a large C with a flourish, written over something, before the D.
+
+He cuts *skickade* as ki + ck where the table has k + ick (615, 521); the page cannot decide it.
 
 Outcome: **read from existing decipherment**, class read, key recovered (rebuilt from the gloss), codes open 0.
 
@@ -46,8 +58,8 @@ checked here.
 
 ## Remaining gaps
 
-- the marks "a. C." (line 8) and "a. D. u" (line 12) among the numbers - blocker: too-short; not numbers of the table,
-  each once, left as written
+- the marks "a. C." (line 8) and "a. C. D. u" (line 12) among the numbers - blocker: too-short; not numbers of the table,
+  left as written
 
 ## Escalation
 
@@ -63,15 +75,13 @@ checked here.
 - 507 (line 6) - read: 507; checked: image, decode, transcription (his reader B: "unmistakably 507"); a writer's slip for 707, the gloss has *henne*
 - 818 (line 7) - read: 818; checked: image, decode; the gloss has *korset*, a writer's slip
 - 319 (line 11, first group) - read: 319; checked: image, decode, transcription (B saw 399, blotted); *frånvarande* wants de = 319
-- 827 (line 9, in *det*) - read: 827; checked: image, decode, transcription (his two readers: 829); on a full-resolution
-  crop (round 28) the last figure is a 7 like the 7s of 817 and 707, not a 9; 319 827 decodes de? where the gloss has *det*.
-  827 is not in the table and occurs once, so it is read de[t], marked, a hole. `transcription.txt` and `decryption.txt`
-  corrected to 827.
+- 829 (line 9, in *det*) - read: 829; checked: image, decode, transcription (both his readers, and the blind copy of issue #3821); round 28 had read 827
 - struck group (line 10, after 817) - read: left out; checked: image, decode (420 817 706 gives fran, the gloss *från*, with nothing missing); inked out by the writer
 
 ## Credits
 
 Viktor Kvant (Precatio), with AI agents: found the letter, transcription, table rebuilt from the gloss, translation.
+Jacob Houtrouw, with an AI agent (issue #3821): blind copy; 829 in line 9, the marks over 817 and 909, the C in line 12.
 
 ## Sources
 

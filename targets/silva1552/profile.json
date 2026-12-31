@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "silva1552",
+ "title": "Diogo da Silva, Trent, to João III, 31 March 1552",
+ "documents": [
+  {
+   "id": "A",
+   "read": "read",
+   "shelfmark": "Lisbon, Torre do Tombo, Gaveta 2, maço 5, n.º 48",
+   "date": "1552-03-31",
+   "year": 1552,
+   "country": "Portugal",
+   "route": "Diogo da Silva, envoy at the Council of Trent -> João III of Portugal",
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of these passages is known."
+   },
+   "length": {
+    "tokens": 101,
+    "distinct": 19,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/corpodiplomtic07acaduoft/page/n141/mode/1up",
+    "image_quality": "good",
+    "notes": "Copied from the print, checked by the contributor on the manuscript. In the review all figures were compared with the print and with manuscript image 0007."
+   },
+   "places": {
+    "from": "Trent",
+    "to": "Lisbon"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One or two figures for a letter, written together inside a word without a sign between them; almost every letter has one number.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found by the contributor; the editors of 1884 could not read it, and the edition of 1960 prints bare figures.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Dragynrain directed the work and posted it; the model copied and deciphered. No person has checked the text.",
+  "tools": [
+   "contributor's solver (not run here)",
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "what": "Contributor: a program looked for the letter values and the cutting of the figures together, scored against Portuguese of the same volume.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)",
+    "language-model scoring",
+    "beam/DP decoding"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Contributor: better than all 30 shuffled versions; 32 of 40 made-up messages of the same length were read at 95% or better. Not repeated in the review.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Review: all 143 figures compared with the manuscript image and the 142 of the print; the key gives the decryption by script.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 100 tokens, 18 types, pt-modern order 4: reading -2.582 per letter; random keys -6.909 (z 5.2); key annealed onto shuffled ciphertext best -2.997 (mean -3.277, z 3.1); annealer on the real text -2.557. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "pt-modern", "file": "validation.tsv", "tokens": 100, "types": 18, "tokens_per_type": 5.56, "score": -2.582, "nulls": {"random keys": {"n": 200, "mean": -6.909, "sd": 0.835, "max": -4.523, "z": 5.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.277, "sd": 0.227, "max": -2.997, "z": 3.1, "p": 0.1429}}, "power": -2.557, "verdict": "pass", "notes": "claimed per-occurrence score -2.582; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.557"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No decipherment and no key are known.",
+  "key_file": "key.tsv",
+  "key_evidence": "One key reads 26 of 27 words as plain Portuguese, and the sense fits the clear letter and the suspension of the Council four weeks later.",
+  "contribution": [
+   "key recovered"
+  ],
+  "verification": ["statistical test"],
+  "fraction_read": 0.963,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 26 of 27 cipher words",
+  "codes_open": {
+   "open": 1,
+   "total": 19,
+   "tokens_open": 1
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dragynrain",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "Copy, key, reading and translation, with Claude Opus 5.6.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5579"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "A",
+    "label": "Trent, 31 March 1552",
+    "state": "read",
+    "language": "pt",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## Trent, 31 March 1552",
+    "translation": "translation.md",
+    "summary": "The Council will not go ahead: the Emperor does not want to deal with faith now, nor the Pope ever with reform.",
+    "cipher_words": 27,
+    "holes": 1,
+    "read_share": 0.963,
+    "note": "26 of 27 words from the key; todo[s] ends in 70, which has no value.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5579 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Portuguese: one whole, clear sentence."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scan (DigitArq, CC BY-SA 4.0) is linked.",
+  "gaps": [
+   {
+    "item": "70, the last number of todo[s]",
+    "blocker": "too-short",
+    "detail": "Occurs once; s is 72 elsewhere."
+   }
+  ]
+ }
+}

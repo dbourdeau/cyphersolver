@@ -182,6 +182,41 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
    }
+  },
+  {
+   "id": "9925 pp. 57-58",
+   "read": "read in part",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9925, PDF pp. 57-58",
+   "date": "1878-11-17",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Veracruz -> Mexico City",
+   "places": {
+    "from": "Veracruz",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 529,
+    "distinct": 52,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9925.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=57",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent.  Compared with the public scan in the review by an AI agent: a sample of the struck-out numbers of both pages, and the answer on p. 58. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -265,10 +300,16 @@
    "kind": "verification",
    "what": "Issue #4569, repeated by script: the key as it stood gives 169 of 174 numbers of the telegram of 15 November 1878; the clear copy adds 80 = h.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5578) run through the key by script: 63 of 78 cipher words straight from the key, 0 more from the clear copies, 15 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "The key of targets/mierteran1879 gives both texts. The contributor found it again without it, from clear copies of August 1878 and from the words.",
@@ -288,10 +329,10 @@
    "verdict": "too short",
    "notes": "The key comes from other texts; see mierteran1879 for its tests."
   },
-  "fraction_read": 0.968,
+  "fraction_read": 0.9064,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "121 of 125 cipher words: 22 of 25 in the telegrams of August 1878, 67 of 68 in those of May 1879 (issue #4425), 32 of 32 in that of 15 November 1878 (issue #4569; 28 straight from the key, 4 from the clear copy).",
+  "fraction_read_source": "184 of 203 cipher words: 121 of 125 in the five telegrams before, and 63 of 78 in that of 17 November 1878 (issue #5578; no clear copy).",
   "provenance": "contributed",
   "credits": [
    {
@@ -353,6 +394,20 @@
     "role": "key or decipherment used",
     "note": "Clear copy in the same files (11915 p. 121).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11915.pdf#page=121"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "The telegram(s), the readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
    }
   ],
   "texts": [
@@ -471,6 +526,29 @@
      "date": "2026-12-28",
      "note": "Read in Spanish: clear and cipher together. 28 of 32 cipher words straight from the key, 4 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
     }
+   },
+   {
+    "doc": "9925 pp. 57-58",
+    "label": "17 November 1878, Mier y Terán: leave the officers of the Independencia alone",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_9925.txt",
+    "decryption": "decryption_9925.txt",
+    "reading": "reading_9925.md",
+    "reading_section": "## 17 November 1878, Mier y Terán: leave the officers of the Independencia alone",
+    "translation": "translation_9925.md",
+    "summary": "He begs the ministry not to put a foreign pilot in place of Miguel Ascuénega, second in command of the steamer Independencia.",
+    "cipher_words": 78,
+    "holes": 15,
+    "read_share": 0.808,
+    "note": "63 of 78 cipher words straight from the key, 15 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5578 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: a sample of the struck-out numbers of both pages, and the answer on p. 58. No person has checked it."
+    }
    }
   ],
   "notes": "Same key as mierteran1879, not a new key.",
@@ -484,6 +562,11 @@
     "item": "tomaron (9 May 1879, second telegram)",
     "blocker": "no-key-material",
     "detail": "The last letters have no number; the clear copy gives the word."
+   },
+   {
+    "item": "9925 pp. 57-58: 15 of 78 cipher words",
+    "blocker": "no-key-material",
+    "detail": "one or two wrong numbers in each and no clear copy; the sense gives most of them."
    }
   ]
  }

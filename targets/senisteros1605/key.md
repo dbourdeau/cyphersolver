@@ -1,4 +1,6 @@
-# Key
+# Key (October 2026)
+
+Superseded by `key.tsv`: 5, 6 and the looped sign are the hand's own s, b and l or t in clear, not cipher signs.
 
 Vowel substitution, consonants in clear, word division kept.
 

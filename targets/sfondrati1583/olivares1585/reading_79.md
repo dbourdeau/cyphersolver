@@ -1,0 +1,13 @@
+# Count of Olivares to Philip II, Rome, 17 May 1585 (EST,LEG,1418,79): reading, Spanish
+
+Made with Claude agents for Brice Dudout. No person has checked it. **Bold** = in cipher; the rest is in clear in the letter. [?word] = probable: a doubtful sign, letters other than the word needs, or a value proposed in this folder; letters in brackets inside a word = supplied. All are holes. Points, capitals and paragraphs are ours; the spelling is that of the cipher (corespondido, ofrescido). ñ is written nn in the cipher, and one sign stands for c and z. V.Md. = Vuestra Magestad and Su Santidad are one sign each and count as one word.
+
+## 1418,79
+
+**Al Duque de [?Nauers] a mandado Su Santidad uenir aqui como el deseaua, aunque no fu[e] por breue, sino por carta que lleuo Escipion Gonzaga, hermano del General de San Francisco, para hazer mayor boz del llamamiento.**
+
+**[?Esta] hasta agora Su Santidad muy bien dispuesto en estos negocios con el officio que escriui a V.Md. que hauia hecho con el, y e entendido que a hecho al embaxador de Francia y Cardenal de Este una gran brauata, diziendoles que auisen al [?Rey] que no se junte con Bandoma ni piense yntroduzirle en el reyno, porque si lo haze a el tambien le priuara.**
+
+**El Arçobispo de Nazaret a llegado aqui llamado de Su Santidad, y hasta agora no saue el efepto; es muy ueresimil que sea para embialle a Francia, en que, como escriui a V.Md., yua disponiendo que hauiendose de embiar fuese a el. Hele hablado en la materia, y tiene por gran herror que passados estos principios se haga cabeza el Cardenal de [?Borbon], porque dize que en señoreandose descartara de los de Gissa y yntroduzira a los sobrinos, a quien el tiene por sospechosos, ayudandole a creer esto que todas [?quantas] personas tiene cerca de si el Cardenal son dependientes de Bandoma y de Conde, que le an de lleuar a esto; y asi se ynclina a que el Papa y todos ayudasen a que rreynase el Duque de Gissa.**
+
+**Dize tambien que no se pudiendo consegir aquesto, ni quietar la Reyna madre por lo mal que quiere al Duque de Gissa, se le podria anteponer el de Lorena, que hauiendole de subceder su nieto se esforzaria el de quietarle, y tambien al Duque de Gissa que se contentase desto, asi por ser su cabeza el de Lorena, como porque el acomodaria los primos con parte del reyno. Yo no le e aprouado ni rreprouado ninguna destas opiniones, sino dexadole discurrir. He querido dar a V.Md. [?auiso] dello, como de mano en mano lo yre haciendo de lo que mas se ofresciere, para que pueda proueer en todo lo que mas combiniere a su seruicio.** g. N. Sr por mui largos años

@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "target": "koelnische1857",
+ "title": "\"Kameel!\": a number notice in Kölnische Zeitung, 25 July 1857",
+ "documents": [
+  {
+   "id": "1857-07-25",
+   "read": "read",
+   "shelfmark": "Kölnische Zeitung (Cologne), 25 July 1857, p. 8 (ULB Bonn, zeitpunkt.nrw)",
+   "year": 1857,
+   "date": "25 July 1857",
+   "country": "Germany (Prussia, Rhine Province)",
+   "route": "unnamed sender -> unnamed recipient",
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 30 December 2026)."
+   },
+   "length": {
+    "tokens": 45,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1857-07-25.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://zeitpunkt.nrw/i3f/v21/9182980/3900,5540,857,240/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5587). The review opened the public image of every notice and compared all signs: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numbers for letters: a = 1, b = 2 and so on through the alphabet of 25 letters (no j), z = 25.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in the paper, on Klaus Schmeh's blog or by web search (30 December 2026). The review searched this repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of German newspapers (storytracer/German-PD-Newspapers and the German newspaper portal)",
+   "derive_key.py (this folder, written for the review)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5587)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Search of the machine text of German newspapers for runs of small numbers or shifted letters found the notice (contributor, issue #5587).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The review opened the public image of every notice and compared all signs: no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "The review looked for the key again from the cipher text alone (derive_key.py: every alphabet that runs in order, forwards or backwards, from any starting place, with up to four letters left out) and got the contributor's key (the kind of alphabet to try was chosen with the contributor's key known).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py: 5 of 5 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 45 tokens, 13 types, de-modern order 4: reading -2.483 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the numbers alone (contributor), and found again by the review with derive_key.py.",
+  "key_evidence": "5 of 5 cipher words give German with one key. ",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 5 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5587).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5587"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "1857-07-25",
+    "label": "Kölnische Zeitung (Cologne), 25 July 1857, p. 8",
+    "transcription": "transcription_1857-07-25.txt",
+    "decryption": "decryption_1857-07-25.txt",
+    "reading": "reading_1857-07-25.md",
+    "translation": "translation_1857-07-25.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 5,
+    "holes": 0,
+    "floor_used": false,
+    "summary": "Calls someone a camel and mocks a feeble, melancholy raving.",
+    "note": "5 of 5 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5587 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "A mocking outburst in good German; 5 of 5 cipher words, no slip."
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 45,
+   "types": 13,
+   "tokens_per_type": 3.46,
+   "score": -2.483,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.483; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}
