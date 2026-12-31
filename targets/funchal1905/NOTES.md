@@ -1,44 +1,55 @@
 # funchal1905: telegrams of the Civil Governor of Funchal (Madeira), 1905-1906
 
-Status: read in part, open avenues. The telegrams with the Lisbon clerks' decodes read: 234 of 245 code groups decoded on the
-forms (95.5%); the six telegrams nobody decoded are "decoded, not read": 17 of their 73 groups read from the rebuilt code book,
-the rest only placed alphabetically.
-Method: read from existing decipherment (the interlinear decodes), with the code book rebuilt from them and two additives found.
+Status: read in part, open avenues. 301 of 317 code groups read (95.0%): 234 from the Lisbon clerks' decodes, 67 from the
+printed code book; 16 holes. 13 of 16 coded telegrams read; telegrams 6 (20 of 24), 15 (23 of 26) and 16 (6 of 9) read in part.
+Method: read from existing decipherment (the clerks' decodes) and the printed code book, at page and row, for the rest.
+Reworked after the maintainers' review (31 Dec 2026), who identified the book and its page rule: the "additives" of the
+first version were this office's page numbering, not a second encipherment.
 New to the repository (issues, catalogue, leads, research and sweep records searched for the reference and DigitArq id, 30 Dec 2026).
-Related catalogue entries in the same papers: 402-405, 407 (JLC telegrams of 1904-1906), not checked against this code yet.
 
 Torre do Tombo, José Luciano de Castro papers, PT/TT/JLC/005/00083,
 [DigitArq](https://digitarq.arquivos.pt/documentDetails/366f4be5ae0c4519b3917395a06958bc): 49 images, 19 telegrams from the Civil
 Governor of Funchal (the Marquez; in 1906 his successors) to the Prime Minister José Luciano de Castro and other ministers. Scans
 linked, not copied.
 
-[Transcription](transcription.txt) · [code book](codebook.tsv) · [values](decryption.txt) · [Portuguese](reading.md) ·
-[English](translation.md) · [check](verify.py)
+[Transcription](transcription.txt) · [book values](codebook.tsv) · [groups by page and row](decryption.txt) ·
+[Portuguese](reading.md) · [English](translation.md) · [decode script](verify.py)
 
 ## What it says
 Madeira politics in the Progressive government of 1904-06. The Governor fights his own party's local boss, Deputy Pereira, whose
-election is annulled and who, with the acting Governor and the Funchal Administrator, works to push the Governor out (Docs 7-13:
-"quem de nós deverá ser sacrificado", "Sahirei de aqui com minha familia no vapor"). Favours and posts: a clerk accused of robbing
-the Treasury, a vacancy wanted "for a friend", a clerk-interpreter for the telegraph station, the Encarnação convent for the
-Bishop's seminary. In the telegrams nobody decoded: the dismissal of the [?secretary] of the [?emigration police] "as agreed on
-15 November" with the Prime Minister and Pereira (Docs 4-5), and pressure to register a disused sugar [?factory] "do [?Ribeiro]
-[?Secco]" under the 1895 sugar decree, a grave [?illegality] in the Governor's view, tied to an attempt on William Hinton, owner
-of the [?great] sugar factory (Doc 6). In 1906 Hinton asks for 150 contos of credit from the Bank of Portugal to pay the cane
-growers (Doc 17).
+election is annulled and who, with the acting Governor and the Funchal Administrator, works to push the Governor out (telegrams
+7-13: "quem de nós deverá ser sacrificado", "Sahirei de aqui com minha familia no vapor"). Favours and posts: a clerk accused of
+robbing the Treasury, whose post is wanted "para um amigo que nos tem prestado relevantes serviços" (telegram 2), the Encarnação
+convent for the Bishop's seminary, a clerk-interpreter for the telegraph station. The telegrams nobody decoded, now read from the
+book: the dismissal of Vasco Gonçalves Marques, secretary of the emigration police, "conforme ficou assente em 15 de novembro" with
+the Prime Minister and Deputy Pereira (telegrams 4-5); politicians pressing the Governor to register a disused sugar factory "do
+Ribeiro [Secco]" under the 1895 decree, which he and the customs director think a grave illegality, and an attempt to extort a
+conto and five hundred (1,500,000 réis) from Hinton, owner of the great sugar factory (telegram 6); in 1906 Pereira's talk with
+[?...] and an answer expected to be unfavourable (telegram 16). In 1906 Hinton asks for 150 contos of credit from the Bank of
+Portugal to pay the cane growers (telegram 17).
 
 ## The code
-A one-part code: five-figure groups for words and phrases in alphabetical order (03042 actos ... 23683 vexame), place names after
-24900 (Funchal 24919, Lisboa 25194, Madeira 25265, Ponta do Sol 25718, Portugal 25758). Verb forms stand under their head word
-(ser 21615: será 21628, seja 21634, fosse 21637, for 21640; vou 15321 under ir). The 1905 telegrams use the book as it is. Google
-Gemini found that the 1906 telegrams add a fixed number: 11200 (Feb-Mar 1906) and 14100 (later 1906): minha 17105 = 28305 - 11200,
-eleição 10943 = 25043 - 14100. `verify.py` lists the ten words decoded under two additives: all give the same base group.
-The Macete code of the royal family (targets/carlos1903) is a different, two-part code.
+A printed one-part code book: *Diccionario Cryptographico especialmente coordenado para a correspondencia official* (Lisbon,
+1890), [on Google Books](https://books.google.com/books?id=zNuWr_gIfCoC), 100 numbered rows on a page, words on pp. 1-214,
+places on pp. 217-238 (the same book as evora1913, interior1911, hintze1903, sabugosa1910). A group is a page and a row: the last
+two figures are the row; the figures before them, less an amount set by the office, are the page (the pages carry no printed
+numbers that the offices used). Here: less 26 in 1905, 138 in February-March 1906, 167 later in 1906; a result over 214 adds 2.
+Example: 21615 = page 190, row 15, Ser. The rule was found by the maintainers (review of 31 Dec 2026); the first version of this
+target had rebuilt the book's order from the clerks' decodes and taken the 1906 shifts for additives (Gemini's 11200 and 14100 =
+138 - 26 and 167 - 26 pages).
+
+Syllables and letters are entries too (hin, ton, ta, rei, D): two syllable groups spell Hinton (m0019; m0043, where the clerk wrote
+"Hinton" over the first).
 
 ## Test
-`python verify.py`: 158 of 177 neighbouring base groups are in alphabetical order. The 19 breaks are head-word entries (ser,
-pedir, ir, Governador / Gov. Civil, ministro ...), phrases filed under a later word ("com o maior empenho" under empenho, "a prazo"
-under prazo), and six to check: contador/Cons.ro, Fazenda Nacional/familia, Magalhães, paga, seminario/sellos, and 34802 "do"
-on m0048 (34802 - 14100 = 20702, in the r's: the clerk's "do" is probably wrong).
+`python verify.py` applies the rule to every group, writes decryption.txt (page, row, book entry, clerk's word) and reading.md, and
+counts. `--check` also verifies every page and row in codebook.tsv against the rule. Checks made:
+- 76 groups with a clerk's decode have their page and row in the tables of the other targets that use the book: the entry agrees
+  with the clerk in all but two, familia (12965 as first read) and vexame (23683), both misread figures, now 12765 and 23636.
+- The 49 open page-rows of the undecoded telegrams were looked up on Google Books by Claude (31 Dec 2026), each page found by its
+  printed number or by a known entry on it; they read as sentences (telegrams 2, 4, 5, 6, 9; see reading.md), except the 16 holes.
+- The maintainers' table: 19185 Policia, 12673 Fabrica, 20969 Ribeiro, 04852 Assucar, 18347 Pagamento, 17087 Mim, 22331 ta,
+  33341 Ponto final: all agree.
 
 ## Transcription doubts
 First transcription by Google Gemini; every page compared with the scan by Claude at 900 px, the numbers below at 2x.
@@ -54,32 +65,46 @@ First transcription by Google Gemini; every page compared with the scan by Claud
 - `25194` m0035 Lisboa - read: 25194; checked: image, decode; Gemini had 25154
 - `19615` m0036 pretexto - read: 19615; checked: image, decode; Gemini had 19575
 - `16575` m0039 Barbeito - read: 16575; checked: image, decode; Gemini had 16545
-- `33972` m0043 - read: 33972, no decode over it ("sollicita" is clear text); checked: image, decode (minus 11200 = 22772, the group after Hinton on m0019 too); Gemini had 33172 = sollicita
+- `33972` m0043 - read: 33972, no decode over it ("sollicita" is clear text); checked: image, decode (page 201, row 72, ton: the second syllable of Hinton, as 22772 on m0019); Gemini had 33172 = sollicita
 - `21510` m0048 circulo - read: 21510; checked: image, decode (minus 14100 = 07410, after Centro); Gemini had 26781 "intento?"
-- `34802` m0048 do - read: 34802; checked: image, decode (minus 14100 = 20702, not in the d's: the clerk's "do" is doubtful)
+- `24802` m0048 do - read: 24802 (first read 34802); checked: image (maintainers' review), decode (page 81, row 02, Do)
+- `12765` m0032, m0035 familia - read: 12765 (first read 12965); checked: image, decode (page 101, row 65, Familia)
+- `23636` m0035 vexame - read: 23636 (first read 23683); checked: image (the fourth figure is 3, the last under the clerk's stroke), decode (page 210, row 36, Vexame)
+- `21485` m0016 - read: 21485 (clear on the scan); checked: image, decode (Seguimento; the sense wants Secco, 21435: a slip, a hole)
+- `21441` m0011 - read: 21441; checked: image, decode (Secretaria da marinha; the twin telegram m0012 has 21448 Secretario: a slip, a hole)
 - `33341` m0048 - read: 33341, no decode; checked: image, decode
 - `24778` m0048 divulgado - read: 24778; checked: image, decode (minus 14100 = 10678, between dignidade and dominio); Gemini had 24718
-- other groups - read: as Gemini transcribed; checked: image (900 px), decode (alphabetical order, verify.py); small figures (1/7, 3/5, 0/6) not each re-checked at zoom
+- other groups - read: as Gemini transcribed; checked: image (900 px), decode (the book entry at page and row, verify.py); small figures (1/7, 3/5, 0/6) not each re-checked at zoom
 
 ## Limits
-- The readings of decoded telegrams are the clerks' (a contemporary decipherment); this target adds the transcription, the code
-  book, the additives and the partial reading of the undecoded telegrams.
-- Words in `[?word]` are guesses from alphabetical position, not decodes.
+- The readings of decoded telegrams are the clerks' (a contemporary decipherment); this target adds the transcription and the
+  readings of the undecoded groups from the printed book.
+- Book entries are given in their first form (Exonerar for Exoneração); the clerks' words keep their own form.
+
+## Holes (16 of 317 groups)
+- m0011 `21441` Secretaria da marinha: the twin telegram has 21448 Secretario; a slip.
+- m0016 `21485` Seguimento: the sense (the factory "do Ribeiro Secco") wants 21435 Secco; a slip.
+- m0019 `07161 22331 13260` Chamejante, ta, Forneci: "a ... não é extranha a este negocio": a name or body, perhaps in syllables
+  or with misread figures.
+- m0024 `09230` dão (syllable): part of the candidate's name, José ... Mauricio Henriques.
+- m0026 `11574 22727` ep, to (syllables): after "seus adeptos"; no word.
+- m0029 `16737 07631` Marselhez, çol: both figures doubtful on the scan.
+- m0039 `16416 33927` Baccarat, to: after "Caetano Barbeito"; a second surname in syllables or misread figures.
+- m0040 `28138` Mente: the first word of the page ("... convinha").
+- m0042 `31817 20389` rei (syllable), D (letter); `25773` Tem importancia: "Pereira fallou ... que ficou dar resposta ... de
+  amanhã": perhaps El-Rei D. ...; not settled.
 
 ## Remaining gaps
-- Docs 4, 5, 6, 9, 16 and m0007 (56 groups) - blocker: workable; more of the same code book (catalogue 402-407 telegrams, or the printed code) would place them
-- 11 groups with no decode on decoded forms (e.g. 11574 22727 on m0026, 16416 33927 on m0039) - blocker: workable
-- six order breaks listed under Test - blocker: workable; a zoom check of the figures
+- The 16 holes above (they leave telegrams 6, 15 and 16 read in part) - blocker: workable; a zoom check of each group's figures
 
 ## Escalation
-- [x] siblings - the decoded telegrams of the same file give the code book
+- [x] siblings - the decoded telegrams of the same file
 - [x] clear-pages - clear telegrams m0001-0005, m0038, m0047 read
-- [x] known-keys - not the Macete code (carlos1903)
-- [x] print - no printed Portuguese government code of c. 1905 found on the web (30 Dec 2026)
-- [ ] key-rebuild - partial: 184 base groups
-- [ ] retry - the undecoded telegrams
+- [x] known-keys - the printed Diccionario Cryptographico (maintainers' review)
+- [x] print - the book is on Google Books; every open page-row looked up
+- [x] key-rebuild - the book itself is the key (codebook.tsv)
+- [x] retry - every group without a clerk's decode read again with the printed book (31 Dec 2026); 16 regraded as holes
 
 ## Open avenues
-1. Read catalogue entries 402-405 and 407 (JLC telegrams 1904-06) with this code book, with and without the additives.
-2. Find the printed code (Portuguese government telegraph code, c. 1900).
-3. Zoom check of the six order breaks.
+1. Zoom check of the figures of the 16 holes on the scans; several are probably misread figures.
+2. Read catalogue entries 402-405 and 407 (JLC telegrams 1904-06) with the same book and rule.
