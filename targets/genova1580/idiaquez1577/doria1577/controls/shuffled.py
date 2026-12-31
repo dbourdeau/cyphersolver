@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Control 2 of CONTROLS-RULE.md: the table against 200 shuffled tables for each letter. Standard library, seeded.
 
-    python shuffled.py ../key.tsv ../.. ../transcription_138.txt ../transcription_137.txt ../transcription_139.txt > SHUFFLED.txt
+    python shuffled.py ../key.tsv ../../../.. ../transcription_138.txt ../transcription_137.txt ../transcription_139.txt > SHUFFLED.txt
 
 KEY = key.tsv; TARGETS = the targets/ folder of dbourdeau/cyphersolver (for the Spanish texts, none from these letters);
 TRANSCRIPTION = the copies of the letters.
@@ -75,11 +75,12 @@ def grams(parts):
 
 
 def spanish():
-    a = (targets / 'farnese1580/reading.md').read_text(encoding='utf-8').split('\n## ')[1:]
+    # the folders named here moved into genova1580 on 31 Dec 2026; the names printed are the old ones
+    a = (targets / 'genova1580/farnese1580/reading.md').read_text(encoding='utf-8').split('\n## ')[1:]
     a = ' '.join(x.split('\n\n', 1)[1] for x in a)
     a = [norm(x) for x in re.split(r'\[[^\]]*\]|\{[^}]*\}', a)]
-    b = [norm(''.join(l for l in open(targets / 'idiaquez1577/donjuan/plaintext_1410_110.txt', encoding='utf-8') if l[0] != '#'))]
-    c = [norm(''.join(l.split('\t', 1)[1] for l in open(targets / 'idiaquez1577/dudout/rule_test_1410_69/clear_1410_70.txt', encoding='utf-8')
+    b = [norm(''.join(l for l in open(targets / 'genova1580/idiaquez1577/donjuan/plaintext_1410_110.txt', encoding='utf-8') if l[0] != '#'))]
+    c = [norm(''.join(l.split('\t', 1)[1] for l in open(targets / 'genova1580/idiaquez1577/dudout/rule_test_1410_69/clear_1410_70.txt', encoding='utf-8')
                       if l.strip() and l[0] != '#'))]
     return [('farnese1580/reading.md (Farnese, 7 June 1580; holes left out)', a),
             ('idiaquez1577/donjuan/plaintext_1410_110.txt (decipherment of 1577)', b),

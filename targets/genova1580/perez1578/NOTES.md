@@ -1,5 +1,7 @@
 # Pérez 1578: Antonio Pérez to Don John of Austria, Madrid, 19 August 1578 (RAH 2/Ms Caja 8 no. 4), four cipher passages
 
+> Moved on 31 December 2026 from `targets/perez1578` into `targets/genova1580/perez1578` (one key, one entry: the table is Cp.30; the evidence and the doubt about the sign 8 are in [`targets/genova1580`](../NOTES.md)). The profile of this folder as it stood is kept as `profile_before_merge.json`. The notes below are the record of the work here.
+
 Status: in progress, read in part (22 Dec 2026: 62 of 70 cipher words certain, 88.6%, after a blind second reading of the signs; 60 of 70 before; Brice Dudout, 29 Oct 2026).
 
 Contributed by Brice Dudout (Europe chiffrée), 29 Oct 2026. Write-up (to be published when the account is restored):
@@ -83,4 +85,4 @@ Closed on 22 Dec 2026: *ningun*; the signs are `17:6^ 11:1^`, nin-gun.
 
 ## Update, 31 Dec 2026
 
-`key.tsv` had `pam` = mucha. It is *mucho*; only `pam+` is *mucha* (coforfe, issue #5632; PR #5655). The code does not occur in this letter, so nothing else changes. The other corrections to the Genoa table (`som`, `fom`, `ril`, `Tam`) are in `targets/idiaquez1577/dudout/code_words_3112/`.
+`key.tsv` had `pam` = mucha. It is *mucho*; only `pam+` is *mucha* (coforfe, issue #5632; PR #5655). The code does not occur in this letter, so nothing else changes. The other corrections to the Genoa table (`som`, `fom`, `ril`, `Tam`) are in `targets/genova1580/idiaquez1577/dudout/code_words_3112/`.

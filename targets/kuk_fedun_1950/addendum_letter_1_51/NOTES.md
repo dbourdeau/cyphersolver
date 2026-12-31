@@ -9,7 +9,7 @@
 
 ## Historical & Documentary Context
 
-In the MGB archival memo (`3314` p. 5, dated 17 April 1951, signed by Sr. Operational Officer of Directorate 2-N MGB USSR, Lt. Cherniavskyi), Letter `1/51` is attributed to OUN underground commander in western UkrSSR **"Лемиш"** (Vasyl Kuk; also referenced as "Барсук", numeric alias `9650`, encoded date `4524`, signed `С.У.`) addressed to Central Provid member **"Север"** (Petro Fedun), intercepted on **16 April 1951** via an operational agent combination. The MGB memo explicitly states: `Текст цифровых записей расшифровке не поддается.` ("The text of the numeric entries does not lend itself to decryption.")
+In the MGB archival memo (`3314` p. 5, dated 17 April 1951, signed by Sr. Operational Officer of Directorate 2-N MGB USSR, Lt. Ch.), Letter `1/51` is attributed to OUN underground commander in western UkrSSR **"Лемиш"** (Vasyl Kuk; also referenced as "Барсук", numeric alias `9650`, encoded date `4524`, signed `С.У.`) addressed to Central Provid member **"Север"** (Petro Fedun), intercepted on **16 April 1951** via an operational agent combination. The MGB memo explicitly states: `Текст цифровых записей расшифровке не поддается.` ("The text of the numeric entries does not lend itself to decryption.")
 
 The 27 two-digit groups appear in the postscript (`3316` p. 3):
 

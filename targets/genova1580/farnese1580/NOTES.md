@@ -1,5 +1,7 @@
 # farnese1580: Alexander Farnese to Philip II, Mons, 7 June 1580
 
+> Moved on 31 December 2026 from `targets/farnese1580` into `targets/genova1580/farnese1580` (one key, one entry). The entry in force, with its profile and page, is [`targets/genova1580`](../NOTES.md). The profile of this folder as it stood is kept as `profile_before_merge.json`.
+
 Status: **read** (860 of 898 cipher words, 95.8%, strict count)
 Key state: known (Cp.30), with new code words; five codes open
 
@@ -13,7 +15,7 @@ Philip II's cipher Cp.30, after Devos and Tomokiyo, as in targets/genova1580/key
 
 New here are the code words. With a cross: 6 pero, 7 persona, 11 plaça, 12 plática, 21 porque, 38 prudencia, 41 cual, 44 cuando, 58 remedio, 70 rey, 87 señor, 95 soldado, 113 también, 117 término, 118 tiempo, 133 verdad. Without: 52 antes, 66 aun, 82 campaña, 98 caballo. They come from the sense, and their numbers run in alphabetical order, together with 123 trato and 145 V.Md., which were known, and 45 cantidad (we found no record of where this value comes from). In letters: lo cosa, pa designio, ra diligencia, re dinero, r' Dios, ta duque, ful francés, ril infantería, zel infante, ham manera, hom marqués, som merced. These have no order to support them. **Changed on 31 December 2026:** `ril` is *gente*, not *infantería* (Carlos Ortega, issue #5632; test by Brice Dudout, PR #5655). *gente* is given for `ril` by the decipherments of the time of other letters in this cipher (targets/genova1580/mendoza1581; issue #5632), and it fits the alphabetical order of the code words, which *infantería* does not. It stands three times here (3.22, 4.18, 4.21), and both words fit the sentences. key.tsv, decryption.txt, reading.md, translation.md and words.tsv are changed; the count stays 860 of 898. `som` = *merced* is also doubtful: elsewhere `som` is *ninguno* and *merced* is `Jom`, so the sign at 4.02 and 5.11 may be a `Jom` miscopied. The image has to be looked at, so *merced* is not changed. The table of 1577 also has `pum` *municiones* and `sum` *novedad*, two of the codes that are open here; not tried.
 
-The key of targets/alcanices1580 is Cp.30 too, as the contributor now says.
+The key of targets/genova1580/alcanices1580 is Cp.30 too, as the contributor now says.
 
 ## Count
 
