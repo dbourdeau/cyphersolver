@@ -114,4 +114,41 @@ Q = [r for r in rows(HERE / "key_refined.tsv") if r["part"] == "page"]
 check("key_refined.tsv: the frozen pages, plus 46 -> 90", {int(r["public"]): int(r["written"]) for r in Q} == {**PAGE, 46: 90}, True)
 check("key_refined.tsv: extrapolated on the first sheet, seen since, still not seen",
       (len(PAGE) - len(SEEN), sum(int(r["public"]) not in SEEN and r["places_agree"] != "0" for r in Q if r["public"] != "46"), sum(r["places_agree"] == "0" for r in Q)), (43, 30, 13))
+
+# part 3: three later sheets, which name other codes
+T = rows(HERE / "pairs_tests_2.tsv")
+for r in T:
+    r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
+check("public numbers of the three later sheets", all(public[r["character"]] <= set(r["n"]) for r in T), True)
+X2 = defaultdict(dict)
+for r in rows(HERE / "key_exploratory.tsv"):
+    X2[r["code"], r["part"]][int(r["public"])] = r["written"]
+
+
+def exploratory(code):
+    page, tens = X2[code, "page"], X2[code, "tens"]
+
+    def f(n):
+        p, t, u = (n - 1) // 100, (n - 1) // 10 % 10, (n - 1) % 10
+        if code == "新捷密":
+            return page[p] + X2[code, "units"][u] + tens[t]
+        return page[p] + tens[t] + X2[code, "units on odd pages" if p % 2 else "units on even pages"][u]
+    return f
+
+
+NEW = {c: exploratory(c) for c in ("深密", "新捷密")}
+for c, f in NEW.items():
+    check(f"{c}, 10,000 numbers, distinct groups", len({f(n) for n in range(1, 10001)}), 10000)
+for item, cases, sheng, zhan, own in (("00002-035", 106, (0, 106), (0, 106), ("深密", (85, 106))),
+                                      ("00011-013", 123, (0, 122), (0, 123), ("新捷密", (109, 123))),
+                                      ("00011-017", 132, (0, 131), (91, 132), None)):
+    X = [r for r in T if r["item"] == item and r["case"] == "1"]
+    check(f"{item}, characters", len(X), cases)
+    test(f"{item}, the rule of 勝密", [r for r in X if any(RULE(n) for n in r["n"])], RULE, sheng)
+    test(f"{item}, the rule of 戰密", [r for r in X if any(RULES["戰密"](n) for n in r["n"])], RULES["戰密"], zhan)
+    for name in ("public code", "東密", "師密", "希密"):
+        if (k := sum(agrees(r, RULES[name]) for r in X)) > 1:
+            check(f"{item}, frozen rule {name}, at most 1", k, 1)
+    if own:
+        test(f"{item}, the rule of {own[0]} on the sheet it was made from (a fit, not a test)", X, NEW[own[0]], own[1])
 sys.exit(bool(failed))
