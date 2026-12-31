@@ -26,10 +26,18 @@ Every example that Wright prints and that was read here in OCR has his solution 
 
 ## Vatican images
 
-`scripts/vat_sheets.py` takes the last six folio pages of each book from digi.vatlib.it. Seen on 31 December: Vat. sir. **13, 19, 21, 104, 110, 111, 112, 137, 138, 142, 143** (11 books, about 60 pages, at 1,000 px). No cipher. Three pages were looked at twice:
+`scripts/vat_sheets.py` takes the last five folio pages of each book from digi.vatlib.it (six in the first run). Seen on 31 December, by eye at 1,000 px: 29 books, about 155 images. No cipher.
+
+- First run: Vat. sir. **13, 19, 21, 104, 110, 111, 112, 137, 138, 142, 143**.
+- Second run, dates from Hatch (OCR): **160** (473), **140** (528), **12** (548), **122** (769), **92** (823), **116** (857), **268** (858-9), **1** (928-9), **14** (956), **152** (979-80), **147** (1234), **22** (1301). Then **157, 173, 174, 91, 117, 118**.
+- Weaker checks: 157, 173, 174 and 91 are online only as black-and-white film. In 174, four of the five images show no text page. In 147, the last images online stop inside the text. In 268, two pages are shown twice, so only three were seen. 116 f. 43v has three worn lines that could not be read.
+
+Five pages were looked at twice:
 
 - 104 f. 87v, about 18 lines that look like a strange script: ordinary Syriac written upside down.
 - 13 f. 338r, a line in large letters under the colophon: ordinary Estrangela.
+- 152 f. 206r, two framed lines of words set apart by dots: an ordinary doxology.
+- 22 f. 94v, a line in large outlined letters: "blessed is God".
 - 137 f. 161v, red Greek capitals with a name beginning ΑΒΡΑ: plain Greek, badly worn.
 
 At this size a line of a few small signs in a margin could be missed. Pages in the body of the books were not seen.
@@ -53,5 +61,11 @@ The Kirkuk catalogue (Arabic) was downloaded and not searched. `NouveauxManuscri
 
 ## Left
 
-- From here: Vat. sir. 160, 152, 92, 126, 147, 157, 173, 174, 22, 268, 20, 91, 94 and the rest of the dated books. The site's 10-second rule, shared by several lanes, made one book take up to seven minutes. Also the key page in Vat. sir. 96, and Scher's page for Borg. sir. 63 when the image host opens.
+- Unswept, dated books in Hatch: Vat. sir. 16, 18, 20, 28, 37, 103, 108, 123, 135, 136, 145, 161, 163, 168; Borg. sir. 13, 118, 148 (online).
+- No manifest on digi.vatlib.it (404): Vat. sir. 33, 78, 80, 94, 126; Borg. sir. 1, 63.
+- Also from here: the key page in Vat. sir. 96, and Scher's page for Borg. sir. 63 when the image host opens.
 - Not reachable: vhmml.org, gallica.bnf.fr, iiif.archive.org (closed after 403); British Library leaves (no online images found).
+
+## Bodleian
+
+The image server answers. Its Syriac collection holds seven items: MS. Syr. e. 7 (10th or 11th c.), Pococke 404 (1640-41), Syriac c. 9 (1726), c. 13 (1904), two papyri of about 300, and St John's College 70 (16th c.). The last six pages of Syr. e. 7 were seen: no cipher; f. 190v is too worn to judge. The later books and the papyri were not opened.

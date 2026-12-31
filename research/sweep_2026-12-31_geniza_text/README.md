@@ -42,3 +42,16 @@ only; no image has been seen, because the Library's site and image server refuse
   there is no control for that case. The page test is only a rough substitute for looking.
 - T-S 13J18.19 (Coptic numerals in a letter of 1139) was located by its text; the page test does **not** flag it. Short number passages are missed.
 
+
+## Letters looked at (`results/letter_screen.md`)
+
+471 letters with no transcription, chosen from the Princeton descriptions by word (India trade, Coptic numerals, secrecy, Ibn Ezra and the like; `scripts/letters.py`), were
+fetched from Cambridge. 458 letters (953 images at 760 px, at most two sides each) were viewed. **One is in cipher, T-S NS 70.1, and it is the known one** (solved by Gideon Bohak in
+2025, publication forthcoming); the viewer found it unprompted. 32 other flags were enlarged and turned: all ordinary Arabic, Hebrew, Coptic or numerals.
+
+## What is left
+
+1. **Images of the four rows**, by a person at the Library's site (Ktiv): 990000854790205171 images 47-48; 990051205960205171, the page of the colophon; 990001525320205171 image 50;
+   990001603480205171 image 5. They settle the names, the dates and the shelfmarks, and may show that a cataloguer has already read them.
+2. Letters outside the word list, and outside Cambridge, by eye. The machine text covers them for letter ciphers, not for signs.
+3. 13 selected letters with no image (listed in `results/letter_screen.md`).

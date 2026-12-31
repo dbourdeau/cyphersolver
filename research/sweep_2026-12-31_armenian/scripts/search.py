@@ -6,6 +6,12 @@ binp,files=sys.argv[1],sys.argv[2:]
 IX={c:i for i,c in enumerate(A)}
 t=''.join(open(f,errors='replace').read() for f in files).lower().replace('և','եւ').replace('օ','աւ').replace('ֆ','փ')
 t=''.join(c for c in t if c in IX)
+# the volumes print these cipher texts: take them out of the corpus, or a text would match itself
+TX={'1028 line 2':'իխնդրասկրաեդսպոսղազիսենադթկրադիէ','6201 last line':'վշադպմբջիդէիրաա','6201 with note':'վշադպմբջիդէիրաաադգս','6201 rods':'սշծջմգջնդլրտգած',
+ '470 f.116a':'ժձշխմստրհձ','470 f.85a':'աժմչպյսհշրրոբենմկէէ','470 f.95b':'սիաեավրգ','6208 end':'ռռմմճհչ','Julfa end':'բզլսչի','Zile end':'ցռռիծիծին','945':'յթկլծծկծծծյկթ'}
+for s in TX.values():
+    n=min(6,len(s))
+    for g in {s[i:i+n] for i in range(len(s)-n+1)}: t=re.sub('.{0,20}'+g+'.{0,20}','',t)
 fh=tempfile.NamedTemporaryFile(delete=False); fh.write(bytes(IX[c] for c in t)); fh.close()
 C3=collections.Counter(t[i:i+3] for i in range(len(t)-2)); C2=collections.Counter(t[i:i+2] for i in range(len(t)-1))
 lp=lambda a,b,c: math.log((C3[a+b+c]+.05)/(C2[a+b]+1.8))
@@ -35,8 +41,6 @@ def phrase(rows,W):
     for l in subprocess.run([binp,fh.name,str(W)],input=q,capture_output=True,text=True).stdout.split('\n'):
         if l: i,s,b,at=l.split(); out[i].append((int(b),int(s),int(at)))
     return out
-TX={'1028 line 2':'իխնդրասկրաեդսպոսղազիսենադթկրադիէ','6201 last line':'վշադպմբջիդէիրաա','6201 with note':'վշադպմբջիդէիրաաադգս','6201 rods':'սշծջմգջնդլրտգած',
- '470 f.116a':'ժձշխմստրհձ','470 f.85a':'աժմչպյսհշրրոբենմկէէ','470 f.95b':'սիաեավրգ','6208 end':'ռռմմճհչ','Julfa end':'բզլսչի','Zile end':'ցռռիծիծին','945':'յթկլծծկծծծյկթ'}
 if __name__=='__main__':
     random.seed(3); NS=300
     for n,s in TX.items():

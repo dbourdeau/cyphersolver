@@ -5,7 +5,8 @@ By Claude Code. No manuscript was seen: every text below comes from a printed pa
 ## Routes
 
 - Speranskij, *Tajnopis' v jugo-slavjanskich i russkich pamjatnikach pis'ma* (1929), `1929_20241229`: pp. 10, 18, 52-55 seen as images, the rest as OCR.
-- Stojanović, *Stari srpski zapisi i natpisi*, I-IV (`184366152I`, `184442689III` = vol. II, `184442689III_201806` = vol. III, `184445121IV`): OCR of all; IV pp. 26, 49, 50, 52, 71 seen. Vols V and VI are not on archive.org under the searches made.
+- Stojanović, *Stari srpski zapisi i natpisi*, I-IV (`184366152I`, `184442689III` = vol. II, `184442689III_201806` = vol. III, `184445121IV`): OCR of all; IV pp. 26, 49, 50, 52, 71 seen. A second set (`1929_20210331`) has I-IV again, with the *Rodoslovi i letopisi* (1927) and *Povelje i pisma* (1929): the last two have no hit for тајн- + буквиц-/пис-, криптог-. Vols V and VI are not on archive.org under the searches made.
+- Conev, *Opis* II (1923), `bulgaria-q.-016.091-so-2-o-v.-2`: the text there has only front matter and lists (31,815 characters). The descriptions with the cipher notes (pp. 8, 25, 66, 121) are not in it.
 - Yatsimirskij 1905, the Romanian libraries (`sbornikotdelenijarusskogojazykaislovesno4`): OCR; pp. 313, 404, 406 seen. Two more SORJaS volumes (`...19`, `...26`): OCR.
 - Hilandarski zbornik 1-9 (item `hilandarski_zbornik_1983_no_05`), Starine 00, 02, 03, 06, 09, 11, 12, 14 (`starinenasvietiNNumjegoog`), Zbornik za istoriju 1902, Spomenik 1907, Leonid's description of Hilandar (`istoricheskoeopisanieserbskojtsarskojlav39`): OCR.
 
@@ -22,14 +23,14 @@ By Claude Code. No manuscript was seen: every text below comes from a printed pa
 
 ## Read here, or read better
 
-- **Berlin slav. 22 (Wuk 49), f. 275v**, 17th-c. note in a Typikon of 1331. Speranskij had only "попъ", with doubt. `л̇ з̇ к̇ ѕ̣ т к̣ | ѯ̈ п̣ ȯ ъ | з̇ ѡ а̇ п̇ ѕ̣ т ѳ̣ ћ ъ` = **Милеті попъ Иѡвчетићъ** (Mileti, priest Jovčetić). Rule: a dot above adds one unit of the letter's own rank, a dot below takes one away (л 30+10 = м; ѕ 6−1 = е; two dots over ѯ, 60+20 = п). All letters follow it. Control (`scripts/berlin22.py`): with the same marks shuffled among the letters, "поп" comes out in 2.0% and "поп" with "тић" in 0.8% of 100,000 runs. A web search found no earlier reading. The name rests on the printed dots.
-- **Sofia NB 548, f. 74v** (16th c.): Greek reversal with е and н swapped. Speranskij read "бисть" and "ѿ злаго извода". New: "велика(?) млъва бисть" (there was a great tumult), and "ѿ агаренъ" (from the Hagarenes) if two slips are assumed. Partial, no control run.
+- **Berlin slav. 22 (Wuk 49), f. 275v**, 17th-c. note in a Typikon of 1331. Speranskij had only "попъ", with doubt. Now **милеті попъ иѡвчетићъ** (Mileti, priest, Jovčetić): a dot above adds one unit of the letter's rank, a dot below takes one away. One mark is an arch, not a dot, and one letter is ambiguous in the type. Full record: `data/berlin22.md`. No earlier reading found, but Kostić 1913 and Matthes were not seen.
+- **Sofia NB 548, f. 74v** (16th c.): **the reading "велика(?) млъва бисть" given here earlier is withdrawn.** "млъва" needed a letter that the key does not give (ч = м). With one letter left free like that, random four-letter strings drawn from the note give a corpus word in 16% of cases if the first letter is free, and in 37% if any one may be (`scripts/sofia548_control.py`; words found 5 times or more). "млъва" itself does not occur in the corpus. "велика" and "ѿ агаренъ" rested on the same kind of repair and are withdrawn too. What stands is Speranskij's: "бисть", "ѿ злаго извода" (the key plus one free letter gives 3 corpus words; 1,000 shuffled keys on the same terms never more than 2). Speranskij p. 53 n. 1 gives another proposal of Conev's, "патнхъ".
 - **Sofia NB 613**, binding, `в к д р р а в к н н а а̄ а̄ а̄ а`: Kostić read "драга". Adding neighbouring numerals gives "иса Драга", so "[п]иса Драга" (Draga wrote), if the printed к is в both times. A proposal.
 - **Zograf 101**, cross of ф, с, п, т: perhaps "поп Стеф(ан)". A proposal.
 
 ## Rows (candidates.json)
 
-Zograf 94 (1653), Ljubljana Lyceum 8 f. 267v (1599), Vienna slav. 127 f. 219 (1604), Sofia NB 548 f. 74v, Zograf 24 (1544, riddle). None is before 1400.
+Zograf 94 (1653), Ljubljana Lyceum 8 f. 267v (1599), Vienna slav. 127 f. 219 (1604; Yatsimirskij p. 173 proposes "париндиюл (= priest) гкь (?)", which Speranskij doubts), Sofia NB 548 f. 74v, Zograf 24 (1544, riddle). None is before 1400.
 
 ## Unread, too short or too doubtful for a row
 
@@ -43,5 +44,5 @@ Zograf 94 (1653), Ljubljana Lyceum 8 f. 267v (1599), Vienna slav. 127 f. 219 (16
 ## What is left
 
 - From here: Starine X; the rest of the Rad volumes on archive.org; adding Starine and Hilandarski zbornik to the word scan. Štefanić, Milčetić, Kopitar and the Hilandar catalogues of Bogdanović and Matejić were not found or not opened.
-- Not online by these routes: Kostić, Glas 92 (1913); Conev II (1923); Yatsimirskij 1921; Stojanović V-VI. They come first for every row above.
+- Not online by these routes: Kostić, Glas 92 (1913); Conev II (1923), except its lists; Yatsimirskij 1921; Stojanović V-VI. They come first for every row above.
 - Host not allowed: palaeobulgarica.eu, scripta-bulgarica.eu.

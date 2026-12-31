@@ -1,0 +1,16 @@
+{
+ "shelfmark": "Yerevan, Matenadaran, MS 1028 (Mashtots, 1296, scribe Anania, village Barbanj, Antsit)",
+ "source": "A. S. Matevosyan, Colophons of Armenian Manuscripts, 13th c. (Yerevan, 1984), no. 626, p. 786, footnote; page image on archive.org, item Matevosyan1303, leaf 127, checked 31 Dec 2026. The manuscript was not seen.",
+ "editor_note": "At the end there are two lines of cipher, which could not be read",
+ "ciphertext_as_printed": "իխնակւդդրս-նաևդուիաշասրաաջի՞քըկլզրղյշյ ի խնդրասկրաեդսպո սղազիսենադթկրադիէ",
+ "key": "Two-line writing: each line of the note is two halves. Take one letter from the first half, one from the second, in turn. No letter is replaced.",
+ "lines": [
+  {"line": 1, "ciphertext_letters": "իխնակւդդրսնաևդուիաշասրաաջիքըկլզրղյշյ", "decoded_as_printed": "իշխանսարկաւադջդիրքսընկալևզդրողւյիշայ",
+   "plaintext": "Իշխան սարկաւագ, զգիրքս ընկալ և զգրողս յիշայ", "translation": "Deacon Ishkhan, receive this book and remember the scribe",
+   "letters_changed": "g printed as d (3 times), z as j (once), s as yiwn (once)", "state": "read"},
+  {"line": 2, "ciphertext_letters": "իխնդրասկրաեդսպոսղազիսենադթկրադիէ", "decoded_as_printed": "իղխանզդիրսաեսնկարդաթեկդրսապդոիսէ",
+   "plaintext": "Իշխան, զգիրս [վ]ա[ ]սն կարդա... [թեկդրսապդոիսէ unread]", "translation": "Ishkhan, the book for reading (?) ...",
+   "letters_changed": "sh printed as gh, g as d; 'vasn' (for) is a guess from the phrase corpus, with v missing and one letter too many", "state": "beginning read, middle guessed, last 13 letters unread"}
+ ],
+ "controls": "scripts/check_1028.py (line 1: 0 of 200,000 shuffles give the name and title); scripts/phrase_1028.py (line 2: fits the colophon phrases better than all 40 shuffles, and better than five other reading orders)"
+}

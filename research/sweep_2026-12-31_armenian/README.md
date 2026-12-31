@@ -8,13 +8,17 @@ Eight rows are in `candidates.json`. No manuscript was seen: "seen" means the pa
 **Yerevan, Matenadaran 1028, Mashtots, 1296, line 1** (Matevosyan no. 626, p. 786, editor: "could not be read").
 Cut the line in two halves and take a letter from each in turn:
 
-- printed: `իխնակւդդրսնաևդուի | աշասրաաջիքըկլզրղյշյ` (the cut falls at letter 18 of 36)
+- printed: `իխնակւդդրսնաևդուիա | շասրաաջիքըկլզրղյշյ` (18 letters and 18)
 - read: `Իշխան սարկաւա[գ] [զգ]իրքս ընկալ և զ[գ]րող[ս] յիշա`, "Deacon Ishkhan, receive this book and remember the scribe"
-- The print has դ or ջ where the sense needs գ or զ. The open colophon names the patron as the deacon Ishkhan.
-- Control: 200,000 shuffles, read the same way, never gave `իշխանսարկաւա`; `իշխան` alone came 12 times.
-- A letter model of the colophons agrees for line 1 (0 of 20,000 shuffles score as well) but not for line 2 (597 of 20,000,
-  and worse than the unread text), so line 2 is only partly right.
-- Line 2 starts `ի[շ]խան զ[գ]իրս ... կարդա...` ("Ishkhan, this book ... read ..."). The rest is not understood.
+- The print has դ, ջ and ւ where the sense needs գ, զ and ս (five letters). The open colophon names the patron as the deacon Ishkhan.
+- Control: 200,000 shuffles, read the same way, never gave `իշխանսարկաւա`; `իշխան` alone came 12 to 18 times.
+- **Line 2, partly.** The same order gives `իղխանզդիրսաեսնկարդաթեկդրսապդոիսէ`: `Ի[շ]խան, զ[գ]իրս` ("Ishkhan, the book"), then `կարդա`
+  ("read"). The letters between may be `վասն`, "for reading": the closest phrase in the corpus is `զսա վասն կարդալոյ կամ
+  աւրինակելոյ`. That is a guess. The last 13 letters, `թեկդրսապդոիսէ`, are unread.
+- Control for line 2: windows of 8, 10, 12 and 16 letters were compared with the colophon volumes, with and without look-alike
+  letters. The real text beat all 40 shuffles each time. It also beat five other reading orders and the unchanged text.
+- A plain letter model does not support line 2 (597 of 20,000 shuffles do as well), so the print probably has errors in it.
+- Data, key and control: `yerevan1028_1296.json`, `scripts/check_1028.py`, `scripts/phrase_1028.py`.
 
 **New Julfa 478, Commentary on the Liturgy, 1295** (Matevosyan no. 608, p. 763, printed without comment).
 Swap units with tens and hundreds with thousands (a table in Abrahamyan 1959):
@@ -24,19 +28,62 @@ Swap units with tens and hundreds with thousands (a table in Abrahamyan 1959):
 - The open colophon says the book was written in the monastery called Saint Gregory.
 - Control: in 200,000 shuffles, any of the eight tables gave `գրիգոր` 7 times. By the letter model 91 of 20,000 shuffles score as
   well as the uncorrected reading. The three corrections are ours.
+- `գիրս այս`, "this book", is an ordinary phrase: 8 times in the colophon volumes.
+- The last six letters give `իկգմւբ`. All tables, look-alike letters and sums were tried; nothing beats its control. `այսիկ. ամէն` would
+  need three changed letters out of four, so it is only a guess.
 
 **Smaller steps.** Yerevan 8956 line 2 is the sum cipher and ends the scribe's name Martiros. The first group at Zile
 (1465) gives "Grigir" by neighbour pairs. Yerevan 6862 (1485) is letter value times dots and gives "Abr[a]ham" but for
 two letters; the editor had read most of it, so it has no row.
 
-Was there an earlier reading? None in known.py, DECODE, Abrahamyan 1959 (by keyword) or three web searches (for 1028,
-Julfa 478 and Yerevan 6201). The others had no web search. Abrahamyan's 1978 book is the place to check first.
+Was there an earlier reading? None in known.py, DECODE, Abrahamyan 1959 (cipher chapter read in full) or web searches by shelfmark
+and scribe for all eight rows. Two places remain: Abrahamyan's 1978 book, and a 2025 article, "Two new-found cryptograms",
+in the Bulletin of the Matenadaran. Neither was available.
 
 ## Tried without result
 
-`scripts/arm_tables.py` applies three rank swaps, neighbour pairs, next and previous letter, two reversals, the two-line
-reading and letter values. Yerevan 470 (ff. 85a, 116a), 6201, 6208 and the rest of Zile gave no sense.
-`scripts/control.py` and `scripts/control_words.py` are the controls.
+Systems: three rank swaps, neighbour pairs, letter or neighbour, any rank swap letter by letter, two reversals, sums.
+Orders: forward, backward, two halves (three ways), odd then even. Each text has 54 trials, scored by a letter model of the
+colophons, and 300 shuffles put through the same trials (`scripts/search.py`, `scripts/sums.py`).
+
+| Text | Letters | Shuffles as good as the best trial |
+|---|---|---|
+| Yerevan 6201, last line | 15 | 233 of 300 |
+| Yerevan 6201, last line with the bracketed letters | 19 | 208 of 300 |
+| Yerevan 6201, rods turned into letters | 15 | 296 of 300 |
+| Yerevan 470, f. 85a | 19 | 187 of 300 |
+| Yerevan 470, f. 95b | 8 | 69 of 300 |
+| Yerevan 470, f. 116a | 10 | 8 of 300, but no sense |
+| Yerevan 6208, end | 7 | 60 of 300 |
+| Zile, last group | 9 | 35 of 300 |
+| New Julfa 478, end | 6 | 107 of 300 |
+| Gospel of 945 | 13 | 252 of 300 |
+
+The long phrase search was run on MS 1028 only: the other texts gave no candidate reading to test. No sum cipher shows in any
+of them. These texts are too short, or too badly printed, to settle without images.
+
+## Abrahamyan 1959, chapter IX, read in full (from the scan text)
+
+He reads every example he prints. One reading is provisional. Shelfmarks are of the Yerevan Matenadaran unless named.
+
+| Kind | Examples | Read by |
+|---|---|---|
+| Rods and dots | 763 (1408), 2939, 2000, 6273, Galatia 30 | Khachikyan (763), Abrahamyan |
+| | Shatakh Gospel (1339), left by Lalayan and partly by Khachikyan | Abrahamyan |
+| | Treasure note of Bishop Trdat Palian, two keys | Abrahamyan; also Mesrop Grigoryan |
+| Letters with dots | Grigor Tuteordi (1154), 193, 6644 | Alishan, Abrahamyan |
+| | Venice 234 and 5198, both left unread before | Abrahamyan |
+| Rings, fractions, staves, claws, numerals | 8716, 2001, 2370, 3404, 7104, Etchmiadzin 47, Galatia 249, Brosset's texts | Abrahamyan and earlier |
+| Rank swap | Avan inscription (7th c.), Vienna 7 (1439), 1548, 6644 (1532), 817 (1414), 4107 (1420) | Ghafadaryan (Avan), Abrahamyan |
+| | 8587 (1373), left by Adjarian and Khachikyan: "this book is Hakob's" | Abrahamyan |
+| | **Ankara 164: `Ter Paghtesar, of Tokat`; he says it needs review** | Abrahamyan, provisional |
+| Neighbour letter | Pirghalemian's note (1313), Galatia 265, Sargisian's word, 6644 (1527) | Khachikyan, Abrahamyan |
+| Sums | 1866 key, Surmeyan's and Conybeare's texts, Tashian p. 997, 193, letter of 1727 | Abrahamyan |
+| Sums with rank swap | 1424 (1620) | Abrahamyan |
+| Triads | Oxford, Bodleian (two texts), "Surb Mesrop" | Abrahamyan, Adjarian |
+| Medical signs | Berlin Or. 805, 6644, 6731, Cyprus 16, Ankara 138 | Baramian, Abrahamyan |
+| Mirror, syllable, square, Greek letters | Sevan (1448), Haghpat, Anania's problems, 1242, Jerusalem 1297 (1163), Zmmar 2 (1178) | Ter-Mkrtchian, Abrahamyan |
+| Date and name riddles, acrostics | 3507, 1864, 2311, 545, 8636, 4163, 2190, 2370, 3082, Jerusalem 371, Vienna 321 | Abrahamyan |
 
 ## Printed volumes searched (scan text, for the Armenian cipher words in old and new spelling)
 
@@ -45,8 +92,7 @@ reading and letter values. Yerevan 470 (ff. 85a, 116a), 6201, 6208 and the rest 
 - Nothing unread: Khachikyan 14th c. (2 parts), Caesarea, Gagean, Vrastani, Gherla, Armenopolis, two United States lists,
   Kostaneants' inscriptions, Joannissiany, Brosset's Ejmiatsin list, Kurdian, Chester Beatty, Paris, Bodleian.
 - Harutyunyan 2023 on inscriptions, searched by keyword: every inscription it cites is read.
-- Abrahamyan 1959, chapter IX, searched by keyword and not line by line: the examples others left unread are read there.
-  One reading he marks as needing review: Ankara 164.
+- Abrahamyan 1959, chapter IX: read in full, see above.
 - Scan text useless for Armenian, so not searched: Vienna, Munich, Berlin, Erzurum. Hovhannisyan 1880 on the Ani and
   Horomos colophons is also badly scanned; it explains date and name riddles.
 
@@ -65,4 +111,5 @@ iiif.archive.org closed with a 403 late in the work, so MS 6208's number could n
 ## Left
 
 1. Images of Yerevan 1028, 6201, 5554 (f. 7a), 470, 8956, 6208 from the Matenadaran, and of New Julfa 478.
-2. From here: line 2 of MS 1028 and the last six letters of Julfa 478; Abrahamyan's chapter line by line.
+2. Print to consult: Abrahamyan 1978; Ter-Avetisyan 1970, pp. 744-746, for the letters of Julfa 478; the 2025 article.
+3. From here: nothing more without new images or those books. www.matenadaran.am is not allowed by our network.

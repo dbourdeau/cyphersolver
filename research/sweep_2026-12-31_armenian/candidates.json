@@ -11,13 +11,13 @@
   "shelfmark": "Yerevan, Matenadaran, MS 1028",
   "folio_note": "Matevosyan no. 626, p. 786 note; 68 letters as printed: իխնակւդդրսնաևդուիաշասրաաջիքըկլզրղյշյ / իխնդրասկրաեդսպոսղազիսենադթկրադիէ",
   "cls": "C",
-  "status": "Editor (Matevosyan 1984): \"could not be read\". Read in part in this sweep. Each line is written as two halves whose letters alternate. Line 1 (36 letters) gives իշխանսարկաւադջդիրքսընկալևզդրողւյիշայ, that is \"Deacon Ishkhan, receive this book and remember the scribe\", with դ for գ and ջ for զ. Line 2 (32 letters) gives իղխանզդիրսաեսնկարդաթեկդրսապդոիսէ: \"Ishkhan, this book ... read ...\"; the end is not understood",
+  "status": "Editor (Matevosyan 1984): \"could not be read\". Line 1 is read in this sweep: each line is two halves whose letters alternate. It gives իշխանսարկաւադջդիրքսընկալևզդրողւյիշայ, \"Deacon Ishkhan, receive this book and remember the scribe\" (three դ for գ, one ջ for զ, one ւ for ս). Line 2 gives իղխանզդիրսաեսնկարդաթեկդրսապդոիսէ: \"Ishkhan, the book ... read ...\"; the middle may be \"vasn\", \"for reading\"; the last 13 letters are unread",
   "why": "The patron is named in the open colophon, which confirms line 1. The end of line 2 is still open",
   "importance": 3,
   "solvability": 4,
   "difficulty": 2,
-  "score_note": "Control: 200,000 shuffles of line 1 read the same way never gave the name and title.",
-  "verify": "Get an image of the last leaf of MS 1028 to correct the printed letters of line 2",
+  "score_note": "Line 1: 200,000 shuffles never gave the name and title. Line 2: the same reading order fits a phrase corpus of 12 colophon volumes better than all 40 shuffles and better than five other orders.",
+  "verify": "Image of the last leaf of MS 1028, to correct the printed letters of line 2. Data file: yerevan1028_1296.json",
   "links": [
    {
     "label": "Matevosyan, Colophons, 13th c., vol. 3",
@@ -26,7 +26,7 @@
   ],
   "seen": "image",
   "source": "Armenian sweep (31 Dec 2026)",
-  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, searched by keyword, does not treat it; web search found no reading. Abrahamyan 1978 was not available.",
+  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, cipher chapter read in full, does not treat it; web search found no reading. Abrahamyan 1978 was not available. A 2025 article, \"Two new-found cryptograms\" (Bulletin of the Matenadaran), was not available.",
   "needs_archive_scan": "yes",
   "access_note": "The manuscript was not seen. \"Image\" means the page of the printed colophon volume on archive.org."
  },
@@ -47,8 +47,8 @@
   "importance": 3,
   "solvability": 4,
   "difficulty": 2,
-  "score_note": "Control: shuffles of the 27 letters give the name Grigor under any of the eight tables 7 times in 200,000.",
-  "verify": "Check the letters in Ter-Avetisyan, then in the manuscript; read the last six",
+  "score_note": "Control: shuffles of the 27 letters give the name Grigor under any of the eight tables 7 times in 200,000. \"գիրս այս\" (this book) is an ordinary colophon phrase, 8 times in the corpus. The last six letters were tried with all tables, look-alike letters and sums: nothing beats its control. \"ayssik. amen\" would need three changed letters in four and is only a guess.",
+  "verify": "Check the letters in Ter-Avetisyan's 1970 catalogue (Google Books lists it without full view), then in the manuscript",
   "links": [
    {
     "label": "Matevosyan, Colophons, 13th c., vol. 3",
@@ -57,7 +57,7 @@
   ],
   "seen": "image",
   "source": "Armenian sweep (31 Dec 2026)",
-  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, searched by keyword, does not treat it; web search found no reading. Abrahamyan 1978 was not available.",
+  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, cipher chapter read in full, does not treat it; web search found no reading. Abrahamyan 1978 was not available. A 2025 article, \"Two new-found cryptograms\" (Bulletin of the Matenadaran), was not available.",
   "needs_archive_scan": "yes",
   "access_note": "The manuscript was not seen. \"Image\" means the page of the printed colophon volume on archive.org."
  },
@@ -88,7 +88,7 @@
   ],
   "seen": "image",
   "source": "Armenian sweep (31 Dec 2026)",
-  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, searched by keyword, does not treat it. No web search was made for this item, and Abrahamyan 1978 was not available.",
+  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, cipher chapter read in full, does not treat it. Abrahamyan 1978 was not available. An extended web search by shelfmark and scribe (31 Dec 2026) found no reading. A 2025 article, \"Two new-found cryptograms\" (Bulletin of the Matenadaran), was not available.",
   "needs_archive_scan": "yes",
   "access_note": "The manuscript was not seen. \"Image\" means the page of the printed colophon volume on archive.org."
  },
@@ -109,7 +109,7 @@
   "importance": 2,
   "solvability": 2,
   "difficulty": 4,
-  "score_note": "The eight known tables, the two-line reading and reversal gave no sense on ff. 85a and 116a. Very short; they may be letter values.",
+  "score_note": "The eight known tables, the two-line reading and reversal gave no sense on ff. 85a and 116a. Very short; they may be letter values. Also tried with a letter model and mixed systems (letter or neighbour, any rank swap), six reading orders and sums; the best result is no better than that of shuffled letters. F. 116a came closest (8 of 300 shuffles as good), but the text it gives is not sense.",
   "verify": "Images of the three folios; look at the text beside the notes",
   "links": [
    {
@@ -119,7 +119,7 @@
   ],
   "seen": "image",
   "source": "Armenian sweep (31 Dec 2026)",
-  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, searched by keyword, does not treat it. No web search was made for this item, and Abrahamyan 1978 was not available.",
+  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, cipher chapter read in full, does not treat it. Abrahamyan 1978 was not available. An extended web search by shelfmark and scribe (31 Dec 2026) found no reading. A 2025 article, \"Two new-found cryptograms\" (Bulletin of the Matenadaran), was not available. Bulletin of the Matenadaran 36 describes Vardan and MS 470; its host is not allowed here.",
   "needs_archive_scan": "yes",
   "access_note": "The manuscript was not seen. \"Image\" means the page of the printed colophon volume on archive.org."
  },
@@ -140,7 +140,7 @@
   "importance": 3,
   "solvability": 3,
   "difficulty": 3,
-  "score_note": "The rods were turned into letters with the known key (rods = rank, dots = digit), then tried by hand with the three rank swaps and the neighbour pairs, and the last line by script with all eight tables: no sense. The printed dots are uncertain.",
+  "score_note": "The rods were turned into letters with the known key (rods = rank, dots = digit), then tried by hand with the three rank swaps and the neighbour pairs, and the last line by script with all eight tables: no sense. The printed dots are uncertain. Also tried with a letter model and mixed systems (letter or neighbour, any rank swap), six reading orders and sums; the best result is no better than that of shuffled letters.",
   "verify": "Image of the folio; the number of rods and dots must come from the manuscript",
   "links": [
    {
@@ -150,7 +150,7 @@
   ],
   "seen": "image",
   "source": "Armenian sweep (31 Dec 2026)",
-  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, searched by keyword, does not treat it; web search found no reading. Abrahamyan 1978 was not available.",
+  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, cipher chapter read in full, does not treat it; web search found no reading. Abrahamyan 1978 was not available. A second, extended search also found none. A 2025 article, \"Two new-found cryptograms\" (Bulletin of the Matenadaran), was not available.",
   "needs_archive_scan": "yes",
   "access_note": "The manuscript was not seen. \"Image\" means the page of the printed colophon volume on archive.org."
  },
@@ -171,7 +171,7 @@
   "importance": 2,
   "solvability": 3,
   "difficulty": 3,
-  "score_note": "Seven letters read by one table with one vowel wrong is weak evidence.",
+  "score_note": "Seven letters read by one table with one vowel wrong is weak evidence. Also tried with a letter model and mixed systems (letter or neighbour, any rank swap), six reading orders and sums; the best result is no better than that of shuffled letters.",
   "verify": "Srvandztiants' first print; find where the manuscript is now",
   "links": [
    {
@@ -181,7 +181,7 @@
   ],
   "seen": "image",
   "source": "Armenian sweep (31 Dec 2026)",
-  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, searched by keyword, does not treat it. No web search was made for this item, and Abrahamyan 1978 was not available.",
+  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, cipher chapter read in full, does not treat it. Abrahamyan 1978 was not available. An extended web search by shelfmark and scribe (31 Dec 2026) found no reading. A 2025 article, \"Two new-found cryptograms\" (Bulletin of the Matenadaran), was not available.",
   "needs_archive_scan": "yes",
   "access_note": "The manuscript was not seen. \"Image\" means the page of the printed colophon volume on archive.org."
  },
@@ -202,8 +202,8 @@
   "importance": 2,
   "solvability": 3,
   "difficulty": 3,
-  "score_note": "ռռմմ and ճհչֆ were tried by script with all tables: no sense. They may be letter values.",
-  "verify": "Image of the colophon",
+  "score_note": "ռռմմ and ճհչֆ were tried by script with all tables: no sense. They may be letter values. Also tried with a letter model and mixed systems (letter or neighbour, any rank swap), six reading orders and sums; the best result is no better than that of shuffled letters.",
+  "verify": "Image of the colophon. Sanjian 1969 (1474 no. 1, p. for Vayots Dzor) names a scribe Zakeos beside the same book and does not mention the cipher",
   "links": [
    {
     "label": "Khachikyan, Colophons, 15th c., part 2 (second half)",
@@ -212,7 +212,7 @@
   ],
   "seen": "image",
   "source": "Armenian sweep (31 Dec 2026)",
-  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, searched by keyword, does not treat it. No web search was made for this item, and Abrahamyan 1978 was not available.",
+  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, cipher chapter read in full, does not treat it. Abrahamyan 1978 was not available. An extended web search by shelfmark and scribe (31 Dec 2026) found no reading. A 2025 article, \"Two new-found cryptograms\" (Bulletin of the Matenadaran), was not available.",
   "needs_archive_scan": "yes",
   "access_note": "The manuscript was not seen. \"Image\" means the page of the printed colophon volume on archive.org."
  },
@@ -243,7 +243,7 @@
   ],
   "seen": "image",
   "source": "Armenian sweep (31 Dec 2026)",
-  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, searched by keyword, does not treat it. No web search was made for this item, and Abrahamyan 1978 was not available.",
+  "prior_art": "Checked 31 Dec 2026: known.py and DECODE (search \"Armen\") have nothing; Abrahamyan 1959, cipher chapter read in full, does not treat it. Abrahamyan 1978 was not available. An extended web search by shelfmark and scribe (31 Dec 2026) found no reading. A 2025 article, \"Two new-found cryptograms\" (Bulletin of the Matenadaran), was not available.",
   "needs_archive_scan": "yes",
   "access_note": "The manuscript was not seen. \"Image\" means the page of the printed colophon volume on archive.org."
  }

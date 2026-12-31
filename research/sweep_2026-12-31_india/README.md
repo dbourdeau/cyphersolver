@@ -49,8 +49,12 @@ Terms: cipher, cypher, cryptic, crypto-, secret, undeciphered, pallav-; in Germa
 
 The OCR is poor in Devanagari, so a zero is weak where the note would be in Sanskrit or Gujarati. English and German descriptions are readable.
 
+## Bodleian images
+
+The image server answers. `scripts/bod_sheets.py` took the last two pages of all 62 books in the collection "Sanskrit manuscripts (Clay)", looked at by eye at small size. About half showed only blank endleaves, a drawing or a binding, so their colophons were **not** seen. The rest (among them Ind. Inst. Sansk. 30, 38, 42, 45, 46, 53, 109 and 113, mostly Jain, 16th-19th c.) show ordinary script and no cipher signs. In Ind. Inst. Sansk. 109 (1596) f. 116 a line of the colophon is blacked out: a deletion, not a cipher. A short note in odd signs could be missed at this size.
+
 ## Left
 
-- From here: Peterson reports 2 and 4, *Jinaratnakoṣa*, the BORI and Mitra catalogues; Bodleian images (digital.bodleian.ox.ac.uk was not tried).
+- From here: Peterson reports 2 and 4, *Jinaratnakoṣa*, the BORI and Mitra catalogues; the last written pages of the Bodleian books whose images ended in blank leaves (below).
 - Not found on archive.org under the words tried: Punyavijaya's *Bhāratīya Jain Śramaṇa Saṃskṛti ane Lekhanakaḷā*, Kapadia, his new Jaisalmer catalogue.
 - Closed or not allowed: cudl.lib.cam.ac.uk (403; its image server still answered), iiif.archive.org (403), jainqq.org, jainpedia.org (Balbir's British Library catalogue), library.oapen.org, jainworld.jainworld.com; degruyterbrill.com answered 405.

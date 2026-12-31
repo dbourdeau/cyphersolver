@@ -10,7 +10,8 @@ apart so that they read downwards as a scribe's note. Work by Claude Code.
 - August von Gall (*Der hebräische Pentateuch der Samaritaner*, 1914-18) gives a transcription for nearly every
   tashqil he describes. What is missing is missing because the parchment is rotten, faded or cut, not because a cipher
   resists.
-- No Samaritan letter-substitution cipher was found in the printed literature reached.
+- No Samaritan letter-substitution cipher was found in the printed literature reached. One amulet of Gaster's has rows of letters that we
+  could not explain (see "Ciphers proper").
 - **The modern catalogue that decides prior art is blocked to us** (Halle, `samaritana.theologie.uni-halle.de`). Every
   "unread" below means "unread in von Gall", not "unread today".
 
@@ -27,10 +28,10 @@ Hebrew is garbled, so the wording of the tashqils was not checked). AH / AD.
 | Paris, BnF Samaritain 3 (D10) | 577 / 1181 | read in part; the note stops short | rest of the note, f. 244 ff. |
 | St Petersburg roll 13 (von Gall 13) | 599 / 1202 | read with gaps | damaged places |
 | St Petersburg triglot leaves, no. 178 (s) | 601 / 1204 | a plain note, read | - |
-| St Petersburg roll 10 (θ3, 83 in the OCR) | 605 / 1208 | read; the patron's father's name is broken | one name |
+| St Petersburg roll 10 (θ³) | 605 / 1208 | read; the patron's father's name is broken | one name |
 | Cambridge Add. 713 | before 610 / 1213 | read | - |
 | Cambridge Add. 714 | 616 / 1219 | read | - |
-| Vatican, Barb. or. 1 | 624 / 1226 | none by the old hand; short name in the modern leaves ff. 166-167, read | - |
+| Vatican, Barb. or. 1 | 624 / 1226 | none by the old hand: the date is in plain notes, ff. 124r and 218r; short name in the modern leaves ff. 166-167, read | - |
 | New York, NYPL (Abraham ha-Nasi) | 629 / 1232 | read | - |
 | Oxford, Bodleian Pocock 5 | 721 / 1321 | read | - |
 | London, BL (V, bought 1902) | 740 / 1339 | read | - |
@@ -51,7 +52,7 @@ Hebrew is garbled, so the wording of the tashqils was not checked). AH / AD.
 - The many codices after 1400 are read in full, except the old leaf at Deut. 11:2 in the codex von Gall calls O (small, 10 x 8
   cm): scraps, no date.
 - No tashqil in Deuteronomy, by von Gall: Paris Samaritain 1, and W, Z, D1, D9.
-- Not examined by von Gall: Ambrosiana (K) and Vat. sam. (L).
+- Not examined by von Gall: Ambrosiana (K) and Vat. sam. (L). He does not describe Vat. sam. 2, so he gives no folios for it.
 - Fixed notes that many copies share (Ex. 14:19; Ex. 31:12, "blessed is he who keeps the holy Sabbath"; Lev. 7:11, "half of the
   Law"; Lev. 27:11; Num. 6:10; Num. 10:10; Deut. 32:49) are all read, von Gall p. LXVII.
 
@@ -63,11 +64,17 @@ reversal, all 21 shifts and the value (94). None gives an answer. One web search
 
 | Manuscript | Seen | Result |
 |---|---|---|
-| Cambridge Add. 1846 (`images.lib.cam.ac.uk`) | @@CAM@@ | No tashqil. Plain ownership notes after Genesis, Exodus and Numbers, the first two already described on the library's page |
-| Vatican, Barb. or. 1 (`digi.vatlib.it`, 586 pages) | 32 pages | No tashqil in any of the three columns on those pages. The rest was not looked at |
-| Vatican, Vat. sam. 2 (282 pages, Targum) | 14 pages, with the last ones | No tashqil. A plain note in a narrow column at the end (image 280), not transcribed |
+| Cambridge Add. 1846 (`images.lib.cam.ac.uk`) | the whole codex, images 3-457 | No tashqil. Plain notes after Genesis, Exodus, Leviticus and Numbers; the first two are already described on the library's page |
+| Vatican, Barb. or. 1 (`digi.vatlib.it`, 586 pages) | 41 pages, with every page von Gall cites for a note | No tashqil. The date is written out in plain lines below the text columns: ff. 124r and 218r (old hand, 624 / 1226) and f. 264v (Jacob b. Joseph, 887 / 1482). F. 123v is a plain deed of sale (858 / 1454). All are printed by von Gall, pp. XV-XVII. The pages between were not looked at |
+| Vatican, Vat. sam. 2 (282 pages, Targum) | 24 images: the first and last ones, and the opening of Deuteronomy (230-237) | No tashqil. The whole scribe's note stands in a narrow column at the end (image 280), see below |
 | Gottheil's article (archive.org) | pp. 31-45 | All its tashqils are read |
 
+- **The note of Vat. sam. 2, read from the image.** It is plain writing with most words cut short (`העבד הע׳ הצ׳ המס׳`), not a cipher. The
+  scribe is Joseph b. Zedaqa b. Jo[seph], a priest, in Damascus. He wrote it for an Abraham, of the family Matar (`דמבני מטר`). The date is
+  "the year twenty and nine hundred of the rule of Ishmael", 10 Elul: AH 920 / 1514. The long run of cut-off words is the usual list of
+  honours; those were not expanded one by one. **Check:** Nutt (*Sketch of Samaritan History*, 1874, p. 112) gives 1514 for this manuscript and says that
+  Assemani describes it fully (*Bibl. Vatican. Catal.* I.i, p. 464). So this is not a new reading. Of Assemani, only volumes II and III are on archive.org; volume I was not found.
+- Since this note already gives scribe, buyer, place and date, a tashqil elsewhere in Vat. sam. 2 is unlikely, but not excluded.
 - The Cambridge pages were looked at on contact sheets about 230 pixels a page. A column opened for a tashqil shows at that
   size; single letters marked with a dot would not.
 - A University of Pretoria guide (seen as a search snippet) puts the Exodus 16 tashqil of Abraham ha-Nasi in Add. 1846. It
@@ -76,8 +83,21 @@ reversal, all 21 shifts and the value (94). None gives an answer. One web search
 ## Ciphers proper
 
 Searched for number alphabets and letter substitution on amulets: two web searches, and the texts of Gaster's *Studies and Texts* II-III,
-Cowley's *Samaritan Liturgy*, Nutt, Barton and the Leipzig Islamic catalogue. Nothing was found; Barton's "cipher" is the
-Abisha tashqil. Gaster's essay on Samaritan amulets (*PSBA* 1915-17) was not reached, so this is an incomplete check. Cambridge Add. 1899,
+Cowley's *Samaritan Liturgy*, Nutt, Barton and the Leipzig Islamic catalogue. No substitution cipher was found; Barton's "cipher" is the
+Abisha tashqil.
+
+Gaster's essay "Samaritan Phylacteries and Amulets" (*PSBA* 1915-17; *Studies and Texts* I, p. 387 ff.): the English part was not
+reached. Archive.org has volumes II and III; volume I is only in a copy of 1971 without open text, and *PSBA* 37-39 was not found.
+**The Hebrew text of the amulet is in volume III** (`studiestextsinfo31gast`, reprinted from *PSBA*, March 1916), and was read in OCR:
+
+- Bible verses, divine names and prayers in plain Hebrew and Aramaic.
+- The 72 names of three letters (`והו ילי סיט עלם` ...), the known series from Ex. 14:19-21.
+- Ex. 15:16 written with its words in reverse order, a known practice in amulets.
+- The alphabet, whole, in pieces and growing by one letter at a time.
+- Five or so rows of letters without word division on the amulet's pp. 20-21, for example `יהיהאשאהיהבלכבאיבבנונהבאהב` (OCR). **Not explained here.** They may be
+  first letters of verses, parts of the divine name or filler. No Hebrew Bible text could be reached to test that, and Gaster may explain them
+  in the English part. So they are no find.
+Cambridge Add. 1899,
 fragment 6 (a specimen of secret writing) is already in `research/sweep_2026-11-15_wave15_arabic2/`.
 
 ## Blocked
@@ -97,5 +117,5 @@ fragment 6 (a specimen of secret writing) is already in `research/sweep_2026-11-
 2. If roll 17 is still unread there, ask the National Library of Russia for an ultraviolet or infrared photograph of column 2.
    Von Gall quotes the shelfmark as Φ I 4. The water damage makes an ordinary photograph of little use: he had already
    enlarged one.
-3. From here: the other pages of Barb. or. 1 and Vat. sam. 2, slow (one page every ten seconds) and unlikely to give anything, since
-   von Gall reports no tashqil by the old hand in the first.
+3. Read *Studies and Texts* I, p. 387 ff., for Gaster's account of the letter rows, and test them against the first letters of Pentateuch verses.
+4. The pages of Barb. or. 1 and Vat. sam. 2 not seen: unlikely to give anything, for the reasons above.

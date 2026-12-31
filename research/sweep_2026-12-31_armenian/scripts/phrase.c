@@ -8,6 +8,7 @@
 int main(int c,char**v){FILE*f=fopen(v[1],"rb");fseek(f,0,2);long n=ftell(f);rewind(f);unsigned char*t=malloc(n);if(fread(t,1,n,f)!=n)return 1;
 int W=atoi(v[2]);static char L[1<<16];while(fgets(L,sizeof L,stdin)){char*p=strtok(L," \n");char id[64];strncpy(id,p,63);id[63]=0;uint64_t m[256];int k=0;
 while((p=strtok(0," \n")))m[k++]=strtoull(p,0,16);
-for(int s=0;s+W<=k;s++){int d[65];for(int i=0;i<=W;i++)d[i]=i;int b=99;long at=0;
-for(long j=0;j<n;j++){int pr=d[0];uint64_t bit=1ULL<<t[j];for(int i=1;i<=W;i++){int o=d[i];int x=pr+!(m[s+i-1]&bit);if(o+1<x)x=o+1;if(d[i-1]+1<x)x=d[i-1]+1;d[i]=x;pr=o;}
-if(d[W]<b){b=d[W];at=j;}}printf("%s %d %d %ld\n",id,s,b,at);}}}
+for(int s=0;s+W<=k;s++){ /* Myers 1999 bit-parallel edit distance, W<=60 */
+uint64_t E[36]={0},P=~0ULL,M=0,top=1ULL<<(W-1);for(int a=0;a<36;a++)for(int i=0;i<W;i++)if(m[s+i]>>a&1)E[a]|=1ULL<<i;
+int sc=W,b=99;long at=0;for(long j=0;j<n;j++){uint64_t e=E[t[j]],X=e|M,D=(((e&P)+P)^P)|e,H=M|~(D|P),N=P&D;
+if(H&top)sc++;if(N&top)sc--;H<<=1;N<<=1;P=N|~(X|H);M=H&X;if(sc<b){b=sc;at=j;}}printf("%s %d %d %ld\n",id,s,b,at);}}}

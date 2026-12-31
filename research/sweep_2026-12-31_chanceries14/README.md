@@ -8,7 +8,8 @@ Work by Claude Code. It continues the vocabulary sweep of the same period, which
 - **No unread cipher text was found.** `candidates.json` is empty.
 - **No letter was matched to the Pisan (1325), Navarrese (c. 1394-1406) or Lavinde (1379) keys.** The printed sources reached
   do not mention one. If such letters exist they are in the archives: see `archive_requests.md`.
-- Four keys or sign lists turned up that the repository did not hold or only named in passing (next section).
+- Four keys or sign lists turned up that the repository did not hold or only named in passing (next section and
+  `key_leads.json`).
 - The oldest texts in cipher found in print, three versions of a Milanese letter of June 1397, are explained by the
   chronicler who copied them.
 
@@ -41,13 +42,15 @@ Strozziane CXXV f. 31 and Signori, Responsive originali VIII f. 130, 23 April 14
 
 ## Routes and terms
 
-- Archive.org: 55 title searches (`scripts/queries.txt`) gave 166 volumes not searched before. The 95 most useful were taken, and
-  five more. **84 had text (138 million characters); 16 had none.** List with hit counts: `volumes.tsv`.
+- Archive.org: 55 title searches (`scripts/queries.txt`) gave 166 volumes not searched before. **All 166 were tried: 131
+  had text (199 million characters), 35 had none.** List with hit counts: `volumes.tsv`.
+- The last 66 were run in a second round. Many are further copies of works already searched (Davidsohn, Yanguas, Verci, the *Négociations
+  avec la Toscane*, Theiner, the *Chronique de la Pucelle*, the *Vatikanische Akten*). They were run too, since another copy has other
+  OCR errors. They gave no cipher before 1410.
 - Terms: cifra, zifra, cyfr-, xifra, chiffre, Ziffer, cipher, cypher, Geheimschrift, cryptogra-, alphabetum, secret or hidden letters
-  and signs, conventional names (the full pattern is in `scripts/collect.py`). 620 hits, among them cifra 162, cifre 104, chiffre 21.
-  Nearly all are numbers, dates and unrelated words (sfera, sfrenata). The hits with a cipher sense were read in context.
+  and signs, conventional names (the full pattern is in `scripts/collect.py`). 885 hits. Nearly all are numbers, dates and unrelated words (sfera, sfrenata). The hits with a cipher sense were read in context.
 - German books in black letter have a long s that the first pattern misses. A second pass (`scripts/fraktur.py`) covered the
-  German, Hanseatic, papal and French volumes; it found the Voigt passage and nothing else.
+  German, Hanseatic, papal and French volumes of both rounds; it found the Voigt passage and nothing else.
 - A volume with no hit is not proof: OCR of these books is poor.
 
 ## Excluded
@@ -55,21 +58,25 @@ Strozziane CXXV f. 31 and Signori, Responsive originali VIII f. 130, 23 April 14
 - Osio II (1428) and III (1447): short passages left in cipher by the editor. After 1410 and already in
   `research/oldest/scan_2026-09-23/`.
 - *Archivio storico sardo* and the Neapolitan and Tuscan journals: ciphers of the 16th to 18th centuries.
+- *Négociations diplomatiques de la France avec la Toscane*: despatches in cipher of 1493-94, printed deciphered. Two notes say "chiffre
+  non déchiffré": the instructions and letters of 1514 (vol. II, just before p. 656) and a sign for a person about the 1590s (vol. V, p. 175).
+  Too late for this sweep; vol. V, pp. 173-176, is already in `catalogue.json`. The 1514 place was not followed up.
 - Secousse: "chiffre" in the trial of 1378 means the sign "&c."
 
 ## Blocked
 
 - Bock, "Die Geheimschrift in der Kanzlei Johanns XXII." (*Römische Quartalschrift* 42, 1934): `roemischequartalschrift.digitheo.de`
-  dropped the connection four times. **The John XXII question stays open.**
+  dropped the connection again on two more tries ten minutes apart. No other copy was reached. **The John XXII question stays open.**
 - Not allowed by our network: `deputazionestoriapatriasardegna.it`, `publicacions.iec.cat`, `web.unica.it`, `pdf.core.ac.uk`,
   `culturanavarra.es`, `www.spaetmittelalter.uni-hamburg.de` (Hamburg register of Teutonic Order letters), `voynich.ninja`.
 - Closed with 403: Gallica, `iiif.archive.org`, Persée. PARES was not tried, as instructed.
-- No text on archive.org: five volumes of *Archivio veneto*, six of the *Bibliothèque de l'École des chartes*, three of the
+- No text on archive.org, first round: five volumes of *Archivio veneto*, six of the *Bibliothèque de l'École des chartes*, three of the
   *Mittheilungen* of the Vienna institute, one of *Archivio storico lombardo*, one of *Giornale ligustico*.
 
 ## What is left
 
-- From here: the 66 volumes in the search result that were not taken (duplicates and general histories mostly).
+- From here: nothing. The 19 volumes without text in the second round are mostly further copies or off the subject. Two are not:
+  *Boletín de la Real Academia de la Historia* 29 and a third copy of the *Scriptores rerum Prussicarum*.
 - From a machine with an open network: Bock 1934, D'Arienzo 2005, Serrano Larráyoz 1998, and the page image of Sercambi I,
   pp. 408-410, to copy the three alphabets and check the second and third letters against the first.
 - By request: `archive_requests.md`.

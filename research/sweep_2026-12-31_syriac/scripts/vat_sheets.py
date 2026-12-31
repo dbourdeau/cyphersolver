@@ -9,10 +9,12 @@ for n in sys.argv[2].split(','):
         if os.path.exists(f'{o}/s{n}.jpg'): continue
         p=get(f'https://digi.vatlib.it/iiif/MSS_Vat.sir.{n}/manifest.json',f'{o}/m{n}.json')
         if not p: print(n,'no manifest',flush=True); continue
-        cs=json.load(open(p))['sequences'][0]['canvases']; f=[c for c in cs if re.match(r'^\d+[a-z]*\.?[rv]',c['label'].strip())]
+        cs=json.load(open(p))['sequences'][0]['canvases']; f=[c for c in cs if re.match(r'^\d+[a-z]*\.?[rv]',c['label'].strip()) and '.[' not in c['label']]
+        g=[c for c in cs if re.match(r'^\d+$',c['label'].strip())]  # paged, not foliated
+        if len(g)>len(f): f=g
         if not f: f=cs[4:-10]
         num=lambda c:int(re.match(r'\d+',c['label'].strip()).group())
-        if re.match(r'\d',f[0]['label'].strip()): i=max(range(len(f)),key=lambda j:(num(f[j]),j)); sel=f[max(0,i-4):i+1]
+        if re.match(r'\d',f[0]['label'].strip()): i=max((j for j in range(len(f)) if num(f[j])<=2*len(f)),key=lambda j:(num(f[j]),j)); sel=f[max(0,i-4):i+1]
         else: sel=f[-5:]
         W=1000; ims=[]
         for c in sel:
