@@ -75,16 +75,17 @@ Checked by script on 31 December 2026, before the folders were joined, from the 
 | folder | what was compared | same value |
 |---|---|---|
 | `idiaquez1577` (table as completed in `doria1577/key.tsv`) | signs and marks that both hold; code words that both hold | 67 of 67; 24 of 24 (one differs only by an accent) |
-| `farnese1580` | read from the start with the published Cp.30 | the frozen table gives the same syllables (review of 30 Dec 2026) |
+| `farnese1580` | begun with the contributor's key of Alcañices, which fitted; Cp.30 was recognised afterwards | the frozen table of Cp.30 gives the same syllables (review of 30 Dec 2026) |
 | `alcanices1580` | uses of a group that has a value in both | 628 of 655; best of 1,000 tables with shuffled consonants 186 |
 | `alcanices1580` with `farnese1580` | written forms that stand in both letters | 91 of 95; the other four are spelling or the cut between syllables |
-| `perez1578` | sign uses that have a value in both | 138 of 146; best of 1,000 shuffled tables 53 |
+| `perez1578` | sign uses that have a value in both | 138 of 146; best of 1,000 tables with shuffled consonants 53 (with shuffled marks only, 124) |
 
 The review of PR #5570 had counted 57 of 57 consonant and vowel signs and 28 code words for the Genoa table; it left the marks out and matched code words by another rule. The older frozen table of 1577 differs in four rare signs (2, 14, 26, 34) that later letters corrected.
 
-- **Alcañices.** This is the independent case: the contributor rebuilt the key from the decipherment beside the letter, without Cp.30. Most of the 27 differences are slips of that alignment. Code words agree too: 38 crossed, 42, 67, 76 crossed, 137 crossed. 62 crossed is *resolución* here and in Doria's letter of 1577. One does not: 72 crossed is *Portugal* here, 22 crossed in the letters of Mendoza; a 7 for a 2 is possible, the image was not seen.
-- **Farnese and Mendoza.** *rey* is 70 crossed for Farnese and 66 crossed in Mendoza's letters. Not settled.
-- **The doubt: Pérez.** Eight sign uses differ. Four are the sign 8, which is b in Cp.30 and must be g in his letter (*estragar* and three others). It is not proved why. On the published picture the sign has the shape of an 8. A letter g drawn like an 8 would explain it, since letters stand for themselves in Cp.30 and the blind readers of Mendoza's letters took g and 8 for each other three times (`mendoza1581/doubts_016.tsv`, `_026`, `_107`); but a private value is as possible. He also writes 8 with a small 2 for *ble*, where 8 is b. The "9" read as g is a plain letter g on the picture, and X is a letter r. The other four fit Cp.30 better than K_P2 (next line).
+- **Alcañices.** This is the independent case: the contributor rebuilt the key from the decipherment beside the letter, without Cp.30. Most of the 27 differences are slips of that alignment. Code words agree too: 76 crossed and 137 crossed. Five of the 19 groups that have no value in his key have one in Cp.30, and for four of them it is the word that the old decipherment has at that place: 42 *agora* (three times), 67 *aunque* (twice), 107 crossed *su santidad* (three times), *sem* *negocio* (once). The fifth, 38 (once, not crossed), would be *acá*, which the old text does not have. 62 crossed is *resolución* here and in Doria's letter of 1577. One does not: 72 crossed is *Portugal* here, 22 crossed in the letters of Mendoza; a 7 for a 2 is possible, the image was not seen.
+- **Farnese and Mendoza.** *rey* is 70 crossed for Farnese and 66 crossed in Mendoza's letters and Sfondrato's; 66 fits the alphabetical order. *verdad* is 133 crossed for Farnese and in the Genoa table, but 143 crossed once in Mendoza's letters (no. 161, from the clerk), where Sfondrato's table has *voluntad*. Not settled.
+- **Farnese, to look at.** `ful` is given as *francés* (4.13, 5.02), but the other tables have `pal` for it, the order puts `ful` between *entonces* and *estado*, and `idiaquez1577/donjuan/key_frozen.json` has *españoles* for a group written `efulx`. *español* is possible; Kervyn's French captain speaks for *francés* at 5.02. Nothing is changed. If both words were doubtful the count would be 858 of 898 (95.5%).
+- **The doubt: Pérez.** Eight sign uses differ. Four are the sign 8, which is b in Cp.30 and must be g in his letter (*estragar* and three others). It is not proved why. On the published picture the sign has the shape of an 8. A letter g drawn like an 8 would explain it, since letters stand for themselves in Cp.30 and the blind readers of Mendoza's letters took g and 8 for each other three times (`mendoza1581/doubts_016.tsv`, `_026`, `_107`); but a private value is as possible. He also writes 8 with a small 2 for *ble*, where 8 is b. The "9" read as g is a plain letter g on the picture, and X is a letter r. Of the other four, 14 and the barred 7 fit Cp.30 better than K_P2 (next line), and 26 in *dificultad* fits only if it is a 2 with the 6-loop, *fi*.
 - **What Cp.30 suggests for Pérez's probable words, not counted:** 14 is *i* in Cp.30, so *imposible* comes out as written; the slanted stroke above is *m*, so *cunplira* is *cumplirá*; two dots above double the consonant, so *esso* is exact; a barred 7 is *ch*, so *dicho* and *estrecho* fit. The count stays 62 of 70 until the signs are looked at again on the images.
 
 ## Letter of 27 November 1580: document
@@ -171,7 +172,7 @@ The tests of the other letters are in their folders: `mendoza1581/NOTES.md` (bli
 1. Look at the sign 8 and at the marks of the eight probable words of Pérez on the images of the RAH, with Cp.30 at hand.
 2. Test the marks of 1410,115 on a third pair of cipher and decipherment (1410,72-73), or on the letters of 1581, where many places have the same marks.
 3. Transcribe 1410,77 and its decipherment 1410,111.
-4. Try Cp.30 on the other letters of catalogue 745, 753 and 754 of about 1577 to 1582.
+4. Try Cp.30 on the other letters of catalogue 745 and 754 of about 1577 to 1582.
 
 ## Letter of 27 November 1580: people and places
 As the letter names them; identifications not checked against other sources: Count Claudio de Landi, holder of Bardi and Compiano; the Duke of Parma; the "Duke of Florence" and "gran duque", one and the same in the letter; "Anselmo", who held strongholds at Saluzzo.
