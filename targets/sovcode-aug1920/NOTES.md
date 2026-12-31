@@ -1,7 +1,13 @@
 # Soviet four-figure code messages of August 1920 (catalogue 6976, 12177, and a sheet of 651/2 p. 58)
 
-Status: **partial**. The key of early August 1920 is recovered from the ciphertext. Read, repairs included: the sheet of 651/2 p. 58 87% of 39
-groups, 6976 72% of 32, 12177 69% of 48.
+Status: read in part (the sheet of 651/2 p. 58); 6976 and 12177 are decoded, not read. Key partial; the labels of early August 1920 are recovered from the
+ciphertext. The strict count is used in `profile.json`; repaired groups and conjectures are holes in both counts.
+
+| Entry | Date | Groups | Straight from the book | Strict: also without words settled from running text | State |
+|---|---|---|---|---|---|
+| 651/2 p. 58 | 5 August | 39 | 34 (87%) | 32 (82%) | read in part |
+| 6976 | 2 August | 32 | 22 (69%) | 21 (66%) | decoded, not read |
+| 12177 | 7 August | 48 | 31 (65%) | 30 (62%) | decoded, not read |
 
 - Documents: CAW-WBH I.301.8.670 part 2 PDF p. 55 (6976); I.301.8.651 part 2 PDF p. 58, lower message; I.301.8.650 part 2 PDF p. 23 (12177).
 - Images: https://web.archive.org/web/2020id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf, `..._651_2.pdf`, `..._650_2.pdf`.
@@ -34,6 +40,26 @@ middle pairs. No plaintext, crib or gloss of this period was used: **ciphertext-
 
 ## Remaining gaps
 
-Entries 002, 074, 182, 215, 247, 346, 621, 656, 682, 738, 787, 847, 852, 922, 964, 981, 992 and the damaged groups in `decryption.txt`.
+- Book entries not known: 002, 074, 182, 215, 247, 346, 621, 656, 682, 738, 787, 847, 852, 922, 964, 981, 992 - blocker: open-codes; a glossed sheet of any
+  date in 1920 that has them would give them.
+- Conjectures marked `[?]`, among them 115 "вас" and 434 "крат" - blocker: open-codes; no gloss supports them.
+- Damaged groups, `[1234]` in `decryption.txt`: 5 in 12177, 1 in 6976 - blocker: illegible; no second copy.
 
-Work done by an AI agent (Claude Code, Claude Opus 5.6) on behalf of chikchikchak, 28 December 2026.
+## Escalation
+
+- [x] siblings: the three sheets of 650/2, 651/2 and 670/2 were found and used together.
+- [ ] clear-pages: done only for the pages transcribed here. The volumes were not searched page by page for a clear copy of these messages.
+- [x] known-keys: no known label key has the ten middle pairs of these sheets.
+- [ ] print: in part. The project checked DECODE, Cryptiana and the Lasry list on 13 December 2026; two web searches on the groups on 28 December. The
+  printed literature on the Polish cipher bureau was not searched.
+- [x] key-rebuild: labels fitted again after the correction of the book; same key, higher score.
+- [x] retry: all three sheets decoded again with the corrected book.
+
+Not tried: a search of other volumes for more traffic of early August 1920.
+
+## Files
+
+`transcription.txt` and `repairs.tsv` (input), `decode.py` (writes `decryption.txt` and the transcription and decryption of each message in `texts/`),
+`texts/<entry>_reading.md`, `texts/<entry>_translation.md` (6976 and the 651/2 sheet), `profile.json`, `WORKLOG.md`.
+
+Work done by an AI agent (Claude Code, Claude Opus 5.6) on behalf of chikchikchak, 28 and 31 December 2026. No person has checked the readings.

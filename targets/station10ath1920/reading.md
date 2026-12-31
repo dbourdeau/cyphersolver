@@ -1,6 +1,6 @@
 # Reading: station 10 reports 108 and 109 to ATH, 28 February 1920
 
-Partial. `[?]` = conjecture, `[...]` = not read, numbers in brackets = book entries whose word is not known.
+Decoded, not read: 112 of 165 groups (68%) straight from the book, and most sentences have holes. `[?]` = conjecture, `[...]` = not read, numbers in brackets = book entries whose word is not known.
 Spelling joined from syllables; group-by-group version in `decryption.txt`.
 
 **Report 108** (85 groups, header "2302 7015")

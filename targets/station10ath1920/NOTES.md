@@ -1,8 +1,8 @@
 # Station 10 reports 108 and 109, four-figure traffic to ATH, 28 February 1920 (catalogue 10629)
 
-Status: **partial**. The system and the label key of the day are recovered. Of the 165 groups of the two reports, 112 (68%) are read
-straight from the rebuilt code book, 23 more (82% together) after repairing damaged digits; 13 are valid groups whose word is not known,
-17 are damaged beyond repair. The bar for "complete" (95%) is not met.
+Status: decoded, not read; key partial (labels of the day recovered, code book rebuilt in part). Of the 165 groups of the two reports, 112 (68%) are
+read straight from the rebuilt code book. 23 more (82% together) are read after repairing damaged digits; under the project's rule these count as holes.
+13 are valid groups whose word is not known, 17 are damaged beyond repair. Most sentences have holes, so this is not counted as a reading.
 
 - Document: Central Military Archive, Warsaw-Rembertów (CAW-WBH), I.301.8.653 part 3, PDF pp. 54-55.
 - Images: https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf (SHA-256
@@ -61,10 +61,24 @@ So: ciphertext-only break of the daily labels, on a code book taken from adjacen
 
 ## Remaining gaps
 
-- Unknown entries, with their alphabetical neighbours: 123, 140, 241, 514, 549 (begins with о), 597, 659, 738, 750, 770, 903, 999.
-- After "представител-" the reports have 8329 9322 .097 and 7329 3322 0977. 8329 = ин and 3322 = 773 are taken, because catalogue 6992 has
-  "ин - 773 - рад" and 773 lies between "сообщите" and "срочн": "инсп[ра]дио". "ра" itself is not in the groups.
-- More glossed sheets of any date in 1920 would fill these, since the book does not change.
+- Book entries not known, with their alphabetical neighbours in `decryption.txt`: 123, 140, 241, 514, 549 (begins with о), 597, 659, 738, 750, 770, 903,
+  999 - blocker: open-codes; more glossed sheets of any date in 1920 would fill them, since the book does not change.
+- 17 damaged groups, `[1234]` in `decryption.txt` - blocker: illegible; digits lost in weak reception, and the parallel report does not help there.
+- "инсп[ра]дио" - blocker: illegible; after "представител-" the reports have 8329 9322 .097 and 7329 3322 0977. 8329 = ин and 3322 = 773 are taken,
+  because catalogue 6992 has "ин - 773 - рад" and 773 lies between "сообщите" and "срочн". "ра" itself is not in the groups.
+- The signature "Магнушевск-" - blocker: no-key-material; read in both reports, but no source found for the person.
+
+## Escalation
+
+- [x] siblings: volumes 654/1, 654/2 and 654/4 searched for glossed sheets; report 107 (with catalogue 10628) is in the same key.
+- [ ] clear-pages: done only for the pages transcribed here. The volumes were not searched page by page for a clear copy of these messages.
+- [x] known-keys: the labels of January, June, September 1920 and January 1921 do not fit: their ten middle pairs are others.
+- [ ] print: in part. The project checked DECODE, Cryptiana and the Lasry list on 13 December 2026; two web searches on the groups on 28 December. The
+  printed literature on the Polish cipher bureau was not searched.
+- [x] key-rebuild: book extended from the glosses of September 1920 and January 1921 and from other messages; solver and controls run again.
+- [x] retry: all groups decoded again with the corrected book; one-digit repairs made where the page table or the parallel report allows them.
+
+Not tried: a search of other volumes of the series for more glossed sheets of 1920.
 
 ## Transcription doubts
 
@@ -73,9 +87,9 @@ copy and 6975 in the second; 0975 is used. The first group of that line is `644.
 
 ## Files
 
-`transcription.txt`, `repairs.tsv`, `key.txt`, `book.tsv`, `decode.py` (writes `decryption.txt`), `reading.md`, `translation.md`, `search/`
-(solver, controls, the training messages), `WORKLOG.md`. Other messages of 1920 read with the same book: `targets/sovcode-may1920/`,
-`targets/sovcode-july1920/`, `targets/sovcode-aug1920/`.
+`profile.json`, `transcription.txt`, `repairs.tsv`, `key.txt`, `book.tsv`, `decode.py` (writes `decryption.txt`), `reading.md`, `translation.md`, `search/`
+(solver, controls, the training messages), `WORKLOG.md`. Other messages of 1920 read with the same book: `targets/sovcode-jun1920/`
+(May to July) and `targets/sovcode-aug1920/`.
 
 ## Prior work
 

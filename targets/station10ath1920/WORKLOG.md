@@ -1,4 +1,4 @@
-# Work log, all steps 28 December 2026
+# Work log
 
 - 2026-12-28 Checked claims: no issue or pull request names 10629. No claim posted (held for the account owner's approval).
 - 2026-12-28 Prior art: two web searches on the groups, code search in the project: no reading.
@@ -21,3 +21,5 @@
 - 2026-12-28 Tried and failed: the first two groups; the signature. Web search for a staff at Millerovo: nothing.
 - 2026-12-28 Second pass on the book with more glossed sheets: two September page labels were swapped; corrected, about 60 entries changed or added.
   All decodes and controls run again. Target 82% of 165 groups with repairs (was 76%).
+- 2026-12-31 After the maintainer's review of pull request #4619: status set to "decoded, not read" (repairs are holes, most sentences have holes),
+  profile.json, blockers and Escalation added. No reading was changed.

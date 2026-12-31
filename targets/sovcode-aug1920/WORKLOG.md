@@ -5,3 +5,5 @@
 - 2026-12-28 All three (118 groups): one key at 76.1, next 55.9. First decode made no sense because I read the solver's output the wrong way round
   (it gives book positions by label, not labels by position). Inverted, it reads.
 - 2026-12-28 Found the swapped September labels in the book, corrected it, ran again: same key, 86.5, next 51.7. Controls and shuffles as in NOTES.md.
+- 2026-12-31 After the maintainer's review of pull request #4619: second count added, statuses changed, texts split by message, profile.json,
+  blockers and Escalation added. No reading was changed.
