@@ -258,6 +258,8 @@ The author's test with a trigram model gives the same result (-2.38 against -3.2
 decipherment of page 1. The author saw it only after the reading was made and posted. So this is not a first reading, and the sheet is an independent check: 309 of
 the 326 letters of the output stand in it in the same order (recounted by the review from the author's copy of the sheet). Two places differ: the cipher has "Mr de Rosen" and "ses esprits", the sheet "Mr Rosen" and "les esprits".
 
+**No. 128, count with the old sheet (31 December 2026).** By the answer to #4889 a word that stands in a clear copy of the same message counts as read. With the sheet on page 3, 69 of 71 words are read (97.1%), 60 by the grille alone. *contente* and *Bialystok* stay open: two letters differ. Rule, word table and limits: `count_2026-12-31/README.md`.
+
 **No. 128, what it says.** The writer, a woman, was very pleased with the news; Mr de Rosen has told the commission all that he saw at Białystok; reasonable people
 side with the Grand General. Undated. The author thinks that the writer is Maria Radziwiłłowa, niece of Hetman Jan Klemens Branicki, from a comparison by eye with letters
 1/338/0/1/1964 and 1965, which the archive gives to her; probable only, not checked here. The clear pages 2 and 3 and the author's grounds are in `nr128_clear_pages.md`.
