@@ -43,3 +43,21 @@ Training-only diagnostics on Groups `G01-G21` (`N = 105`, `V = 19`, `IC = 0.0699
 - Full-dossier scan (PDF pp. 1-48) for cleartext or companion 5-letter telegrams: done (none found).
 - 3-witness independent Pass A/B transcription and 12x audit plate: done (139/139 agreement).
 - Training-only monoalphabetic cryptanalysis and unseen Holdout + `_validate.py` verification: done (100.0% verbatim read, 0 remaining gaps).
+
+## Independent verification (31 December 2026)
+
+Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) against the UNM Digital Repository PDF for FAPECFT item 6699 (`7,575,123` bytes, 48 pages, SHA-256 `be630d5c87a769e443de00d2443530e787905bdaf82ba2e87154646598ee04b1`), rendering fols. 241–243 (PDF pp. 43–45) at 300 DPI.
+
+- **Blind transcription freeze & collation:** Transcribed all 28 active cipher groups on fol. 241 (checked against carbon siblings fols. 242–243) before opening `transcription.txt`, `key.tsv`, or `reading.md` (`blind_transcription.txt` SHA-256 `deb2d088cb9c83c216c49326248d1145aa7831121282fe9c1511015d98d9163c`). Comparison confirmed **28/28 groups and 139/139 cipher letters (100.0%)** verbatim against `transcription.txt` and `cipher_chars.txt`. No change to transcription, key, or reading.
+- **Palaeographic observations on the scans (300 DPI + 4x crops):**
+  - **Group 22 (`jgnvf`, line 3, char 1):** Heavily overstruck initial letter on all three copies; reads `j` (`e` in `Estado`), with the underlying glyph illegible. A faint reddish ink speck appears at the bottom hook of `j` on `fol. 241` (PDF p. 43) only, absent on carbons `fols. 242–243`.
+  - **Cancelled 5-character block (between G26 `xtjkp` and G27 `cfjsz`):** Solidly obliterated across all three copies by repeated vertical-bar/rectangular strikeover (resembling `H`/`M`/`=`, rather than diagonal `X`s as worded in `reading.md`); underlying letters illegible.
+  - **Typewriter `£` glyph outside the cipher stream:** Confirmed in **two** places on **all three carbon witnesses (`fols. 241–243`)**: immediately after `Gra. F.R. Serrano` (`Gra. F.R. Serrano£`, where `transcription.txt` normalizes to a period) and directly below `Afectuosamente.`. Because both marks replicate identically across the two carbon copies, they came from the original single typing strike; meaning unknown.
+  - **Other cleartext details:** Extra space inside `Afectuo samente.` across all three witnesses; `Nota:.-Repetida en clave de Saenz porque no supieron desci` ends line 1 with an underlined `i` (line-break mark) continuing `frarla en -Do-` (`-Do-` = Durango).
+- **Key, coverage, and statistical replay:**
+  - `key.tsv` is a 20-letter bijection covering all 20 attested cipher types (`IC = 0.06944`, 4 singletons `i->v, r->z, u->y, x->b`, 1 doubleton `d->p`). Six cipher letters (`b, e, l, m, o, w`) and six plaintext letters (`f, h, j, k, w, x`) are unattested.
+  - Mechanical decode matches `decryption.txt` (139/139) and the `⟦...⟧` span in `reading.md` (26/26 words, 139/139 letters after accent/case/punctuation folding).
+  - `holdout_v1.txt` (34 chars) decoded with the 19-letter `key_v1.tsv` yields `estadosurgieroncongo[x?]iernodelmismo`, uniquely attesting `x->b` in Holdout (`gobierno`).
+  - `docs/_replay.py obregon1923` passed: `26/26` words (`100.0%`), `139/139` units (`100.0%`), `0` marked, `0` unmarked, `0` dropped, `0` unread (`reproduces (every difference marked)`).
+  - `docs/_validate.py obregon1923` reproduced **`verdict: pass`**: `139` read tokens (`20` types, `6.95` tokens/type, `136` letters, model `es-modern`), reading `-1.991` (polyphony `0.0`), random keys `-7.300` (`sd 0.758`, `max -4.563`, `z 7.0`, `p 0.005`, `n=200`), shuffled refit `-3.791` (`sd 0.114`, `max -3.681`, `z 15.8`, `p 0.1429`, `n=6`), annealer power `-2.732`.
+  - Integrity checks (LF-normalized): `SHA256SUMS.txt` verified `32/32` files; `verification/MANIFEST_v1.sha256` (`4/4`) and `MANIFEST_v2.sha256` (`4/4`) verified; `RESULT_v2.json` frozen file hashes confirmed (`verdict: NOT VALIDATED` stands because best control `0.5455` > real `0.5152`). Note: `verify_5510.py` stops at its CRLF check on this Windows checkout (`core.autocrlf`), `tools/holdout/check.py` is excluded from this sparse worktree, and `openssl` is unavailable here to re-verify the `.tsr` timestamps.
