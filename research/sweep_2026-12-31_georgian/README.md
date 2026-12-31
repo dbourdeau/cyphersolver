@@ -25,10 +25,11 @@ Aim: Georgian writing hidden by cipher that nobody has read, best before 1400. W
 - archive.org titles and authors: 24 queries (Garitte, Tsagareli, Marr, Zhordania, Blake, Peradze, Takaishvili, Tarchnishvili, Brosset
   and others). Garitte's Sinai catalogue is a loan; Marr's Sinai catalogue, Zhordania and Takaishvili's lists were not found. The Revue de l'Orient chretien is there in full and was not searched
   volume by volume.
-- Images: **Vat. iber. 1** (Gospels, 11th c.), 69 of 626 images: the first 24, the last 33 (ff. 290-305 and the end), and 12
-  spread between them. Ff. 301-305 have single red letters over the page. Two pages were enlarged: the red letters are
+- Images: **Vat. iber. 1** (Gospels, 11th c.), all 626 images. Ff. 301-305 have single red letters over the page. Two pages were enlarged: the red letters are
   initials, the same few cues come back and the word goes on in black. They are service rubrics. Ff. 292-299 are a list of
   lessons with red headings in regular order. The other pages have painted initials and section numbers. No cipher was seen.
+  Later notes by other hands on ff. 92v, 93r, 141v, 144v, 210v, 221r, 222v and 289r were enlarged: ordinary church script or cursive, some of it upside down,
+  with the usual marks of abbreviation; no odd signs.
   The pages were viewed small, and the plain notes were not read.
 - **Vat. iber. 4** (10 leaves, palimpsest under Georgian script), all 54 images, in natural light and ultraviolet, viewed
   small: running text with red headings and quire marks. No cipher was seen. The erased lower text was not read.
