@@ -5,7 +5,7 @@ Runs two reproducible, seeded (500-trial) controls using only files in this fold
   1. Split-key cross-dispatch prediction: applies key_train.tsv (derived from
      28 Oct Sheet 1, 23 Dec, and 26 Dec, and revised after the 19-page ink
      re-audit) to the four held-out texts (28 Oct Sheet 2, 12 Dec, 19 Dec,
-     28 Dec) and scores character-level similarity against their independent
+     28 Dec) and scores character-level similarity against their separate
      contemporary clear copies, compared against:
        (a) 500 random permutations of the letter/digraph key values;
        (b) 500 random permutations of the caret nomenclator word values.
@@ -164,7 +164,7 @@ def main():
     lines.append("   see NOTES.md for the earlier pre-audit frozen figures from commit 47fa881).")
     lines.append("   Training split: 1747oct28 Sheet 1, 1747dec23, 1747dec26")
     lines.append("   Held-out split: 1747oct28 Sheet 2, 1747dec12, 1747dec19, 1747dec28")
-    lines.append("   Metric: 4-gram character cosine similarity + exact SequenceMatcher ratio against independent clear copy\n")
+    lines.append("   Metric: 4-gram character cosine similarity + exact SequenceMatcher ratio against separate clear copy\n")
 
     p_keys = sorted(plain_train.keys())
     p_vals = [plain_train[k] for k in p_keys]

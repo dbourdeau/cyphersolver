@@ -6,7 +6,7 @@
 
 Berlin le 23. Dec: 1747.
 
-⟦De Veltmarchalk Graaf van Schwerin is gistren op ordr[e] van den Koning hier gekomen, en heeft dezelve avont bij Majesteit moeten eeten.⟧ Die de omstandigheeden weet, ⟦gelijk de Heer Horst dezelven kan verhalen, en het geen nog onlangs bij de laaste aanwesenheijt van gemelde Graaf is voorgevallen, kan [on]mogelijk anders oordelen, als dat de Koning vresende dezen Generaal binnen korten nodig te kunnen hebben de reconciliatie heeft willen laten vooraf.⟧
+⟦De Veltmarchalk Graaf van Schwerin is gistren op ordr[e] van den Koning hier gekomen, en heeft dezelve avont bij Majesteit moeten eeten.⟧ Die de omstandigheeden weet, ⟦gelijk de Heer Horst dezelve[n] kan verhalen, en het geen nog onlangs bij de laaste aanwesenheijt van gemelde Graaf is voorgevallen, kan [on]mogelijk anders oordelen, als dat de Koning vresende dezen Generaal binnen korten nodig te kunnen hebben de reconciliatie heeft willen laten vooraf.⟧
 
 ⟦Het gelaat van Majesteit toont nog gedurig aan dat hoezeer hij alle divertissementen bijwoont, dezelve nogtans niet in staat zijn de grillen uit zijn hooft te verdreijven.⟧
 
