@@ -37,7 +37,7 @@ sur le dos de la Lettre est escript: A Monseigneur, Monseigneur le grant Maistre
 | Le Grand | Leaf | Remark |
 |---|---|---|
 | ce qu'il vouldroit qu'on feist pour luy de la plus grant partie, luy voïant qu'il ne touchoit au bien des affaires du Roy qu'on luy accordast la plus raisonnable chose qu'il demande | de la plus grant partie **luy ay couppé la broche**, voyant qu'il ne touchoit au bien des affaires du roy qu'on luy accordast. La plus raisonnable chose qu'il demande, c'est … | cipher, view 114 lines 14-15: "I cut him short on most of it". Le Grand lost the words and ran two sentences together; *Letters and Papers* IV 6011 (1875) lacks them too. **Scheurer (1969) p. 108 already prints them.** *Couper broche à une affaire* = to stop it (Académie, 1694) |
-| ce Roy ne vivra gueres plus que […] | plus que **<l'empereur>** | one sign, the double u; the same as on 30 June. The value is proposed |
+| ce Roy ne vivra gueres plus que […] | plus que **<l'empereur>** | one sign, the double u; the same as on 30 June. Scheurer p. 110 prints *l'Empereur* |
 | qu'il seroit ja besoing que je misse en chiffre | qu'il **ne** seroyt ja besoing | in clear; the 1688 text says the opposite. L&P has it right ("hardly needful") |
 | et que il les en ayt fait requerir | **ne** qu'il les en ayt faict **rechercher** | cipher; *requerir* was begun and struck |
 | Le pis de son mal | le pis de son **cas** | cipher |
@@ -49,8 +49,13 @@ sur le dos de la Lettre est escript: A Monseigneur, Monseigneur le grant Maistre
 
 Slips of the cipher clerk, corrected above: *ler* for *leur* (view 115 line 15), *parper* for *parler* (view 117 line 16), *honer*, *pou*.
 
-## Compared with Scheurer (1969), I p. 108 (seen 31 Dec 2026, photograph)
+## Compared with Scheurer (1969), I pp. 108-111 (seen 31 Dec 2026, photographs)
 
-The page runs from the opening to "le Roy escripvist au roy d'Angleterre". It agrees with the reading above; "ouquel j'ay trouvé" is his word division, adopted here (first divided "ou que l'i ay"). He
-prints "Madame de l'ayder de delegation de seau d'auctorité: de credit il n'en demande poinct"; the cipher has d-e-l-e-g-a-t-i-o-n after a colon, "de l'ayder: de legation, de seau, d'auctorité, de
-credit il n'en demande poinct", as in Le Grand. Pages 109-110, with the rest of the letter, were not seen.
+The reading was made from the leaf before these pages were seen. The two agree throughout, and **Scheurer already has every correction of Le Grand in the table above** that touches the cipher: *luy ay couppé la broche*, *plus
+que l'Empereur*, *rechercher*, *cas*, *plus de moyen*, *bien rabillé*; also *qu'il ne seroyt ja besoing*. "Ouquel j'ay trouvé" is his word division, adopted here (first divided "ou que l'i ay"). Differences:
+
+| Leaf | Scheurer | Remark |
+|---|---|---|
+| de l'ayder: de legation, de seau, d'auctorité, de credit il n'en demande poinct | de l'ayder de delegation de seau d'auctorité: de credit il n'en demande poinct | d-e-l-e-g-a-t-i-o-n after a colon in the cipher; as in Le Grand |
+| envers <ce roy> | envers le Roy | the crossed P, the King of England |
+| <mademoiselle de Boulen> | la Demoiselle | the cross with four dots; one sign, so the wording is the editor's |
