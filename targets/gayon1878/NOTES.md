@@ -35,7 +35,7 @@ Evidence: All 127 numbers have one value each and give Spanish throughout. The m
 
 ## Test
 
-127 numbers, 25 different. docs/_validate.py was run on them (validation.tsv), result in profile.json.
+127 numbers, 28 different. docs/_validate.py was run on them (validation.tsv), result in profile.json.
 
 The minister answered the next day: Gayón is to tell General Olvera that whoever the person may be, if there is ground to arrest him, he is to be sent to the capital with every security and guarantee. A note under it asks Mr. Vega to put it into cipher.
 

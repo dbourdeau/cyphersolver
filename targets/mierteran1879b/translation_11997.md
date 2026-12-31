@@ -5,7 +5,7 @@ By tox5tox5 (issue #5574, CC BY 4.0), with small changes in the review.
 
 ## 24 June 1879, Mier y Terán: the Libertad has revolted
 
-News received from the mayor of Alvarado at 7:46 in the evening: he tells me that the steamer Libertad, commanded by Emilio Caula, has revolted and gone out over the bar of Alvarado. General Eulalio Vela leaves tonight for Tlacotalpan to bring to this port the steamer Independencia, which is being armed there by Abelardo Pinto, while you decide what is suitable.
+News received from the mayor of Alvarado at 7:46 in the evening: he tells me that the steamer Libertad, commanded by Emilio Caula, has revolted and gone out over the bar of Alvarado. General Eulalio Vela leaves tonight for Tlacotalpan to bring to this port the steamer Independencia, which is there under the command of Abelardo Pinto, while you decide what is suitable.
 
 ## 24 June 1879, Mier y Terán: she steers for Campeche
 
