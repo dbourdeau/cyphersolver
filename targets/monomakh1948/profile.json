@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "target": "matsevko1948",
-  "title": "Autobiography of Mykhailo Matsevko (\"Monomakh\" / \"Mil\") with Names, Birthplace, and Post in Cipher, 27 November 1948 (ЦДВР acdvr-73-1-361, catalogue #13074)",
+  "target": "monomakh1948",
+  "title": "Autobiography of M. M., Cover Name Monomakh, with Names, Birthplace, and Post in Cipher, 27 November 1948 (ЦДВР acdvr-73-1-361, catalogue #13074)",
   "documents": [
     {
       "id": "avr-24959-cat13074",
@@ -10,7 +10,7 @@
       "date": "27 Nov 1948",
       "year": 1948,
       "country": "Ukraine (OUN/UPA)",
-      "route": "Mykhailo Matsevko (\"Monomakh\" / \"Mil\") -> OUN/UPA personnel file",
+      "route": "M. M. (\"Monomakh\" / \"Mil\") -> OUN/UPA personnel file",
       "language": "Ukrainian",
       "pages": 7,
       "cleartext_in_document": "mostly clear",
@@ -91,7 +91,7 @@
         "crib testing",
         "key-structure hypothesis"
       ],
-      "what": "Matched the archive's author attribution (Mykhailo Matsevko) against span 1 to confirm the period-6 shift [2, 5, 1, 5, 1, 2] over the pre-1990 32-letter Ukrainian alphabet, which decrypted all remaining spans (birthplace, county, pseudonyms, and Remark 2 post) 100.0% cleanly.",
+      "what": "Matched the author's name in the archive's catalogue against span 1 to confirm the period-6 shift [2, 5, 1, 5, 1, 2] over the pre-1990 32-letter Ukrainian alphabet, which decrypted all remaining spans (birthplace, county, pseudonyms, and Remark 2 post) 100.0% cleanly.",
       "result": "worked"
     },
     {
@@ -109,7 +109,7 @@
     "class": "read",
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
-    "method_basis": "Period-6 Gronsfeld key [2, 5, 1, 5, 1, 2] anchored by the archive catalogue's author name (Mykhailo Matsevko) reproduces 94/94 cipher letters (100.0%) and 14/14 cipher words across all 6 spans with zero emendations.",
+    "method_basis": "Period-6 Gronsfeld key [2, 5, 1, 5, 1, 2] anchored by the author's name in the archive's catalogue reproduces 94/94 cipher letters (100.0%) and 14/14 cipher words across all 6 spans with zero emendations.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -138,7 +138,7 @@
         "cipher_markup": "⟦⟧",
         "read_share": 1.0,
         "reading_review": {"grade": "A", "by": "PR review of #4702 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with the scan (avr.org.ua 24959, pages 1 and 7): all six spans agree letter for letter. Clear Ukrainian."},
-        "summary": "Autobiography of UPA/OUN member Mykhailo Matsevko (born 1909 in Korovytsia Lisova, Liubachiv county; pseudonyms Monomakh and Mil), dated 27 November 1948, with all 6 cipher spans (including Remark 2 naming him chief of the technical unit at Super-district 78) read 100.0%."
+        "summary": "Autobiography of UPA/OUN member M. M. (born 1909 in a village of Liubachiv county; pseudonyms Monomakh and Mil), dated 27 November 1948, with all 6 cipher spans (including Remark 2 naming him chief of the technical unit at Super-district 78) read 100.0%."
       }
     ],
     "credits": [

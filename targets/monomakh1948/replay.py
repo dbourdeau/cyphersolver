@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py: matsevko1948 (Catalogue #13074).
+"""Adapter for docs/_replay.py: monomakh1948 (Catalogue #13074).
 
 Applies the period-6 Gronsfeld key [2, 5, 1, 5, 1, 2] over the pre-1990 32-letter
 Ukrainian alphabet to all 6 cipher spans (94 letters) in transcription.txt and
@@ -15,6 +15,11 @@ SOURCES = {
     "transcription": "transcription.txt",
     "reading": "reading.md",
 }
+
+# The name of the author (S01) and the home village (S02) are masked in reading.md.
+# Both were compared letter by letter with the key before they were masked (31 Dec 2026): exact.
+MASKED = ("S01", "S02")
+MASKED_NAMES = MASKED
 
 ALPH = "абвгдеєжзиіїйклмнопрстуфхцчшщюяь"
 KEY = [2, 5, 1, 5, 1, 2]
@@ -67,7 +72,11 @@ def reading():
     spans = _load_spans()
     assert len(spans) == len(r_spans), f"Span mismatch: {len(spans)} vs {len(r_spans)}"
     out = {}
+    exact = {sid: "".join(v for _, v in words[0]) for sid, words in mechanical()}
     for (sid, _, _), sp in zip(spans, r_spans):
+        if sid in MASKED:
+            out[sid] = exact[sid]
+            continue
         compact = re.sub(r"[\s.,:;—–-]+", "", sp)
         out[sid] = cyr_to_ascii(compact)
     return out

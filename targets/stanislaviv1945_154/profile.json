@@ -104,7 +104,7 @@
     }
   ],
   "outcome": {
-    "validation": {"date": "2026-12-28", "verdict": "pass", "notes": "Bigram score -2.587; 5,000 random shifts of 0 to 9: mean -4.097, z = 9.3, none as high; 5,000 random shifts of 0 to 31: z = 11.0, none as high (control.py, run again for the write-up, 28 December 2026)."},
+    "validation": {"date": "2026-12-28", "verdict": "pass", "notes": "Bigram score -2.587; 5,000 random shifts of 0 to 9: mean -4.097, z = 9.3, none as high; 5,000 random shifts of 0 to 31: z = 11.0, none as high (control.py, run again for the write-up, 28 December 2026). The control learns from the clear text of reading.md; since names in it were masked (31 December 2026) it gives -2.591, mean -4.089, z = 9.3 and z = 10.9."},
     "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
@@ -140,7 +140,7 @@
         "cipher_words": 30,
         "holes": 2,
         "reading_review": {"grade": "A", "by": "PR review of #4665 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with the scan (avr.org.ua 6796), all 22 passages: the letters agree. Continuous Ukrainian."},
-        "summary": "OUN Security Service report of 21 August 1945 (agent \"154\") on district leader Vasyl Vorona (\"Ihor\", born 1914 in Komariv, Halych district), documenting embezzlement, breaches of conspiracy, and contacts with a Soviet informer.",
+        "summary": "OUN Security Service report of 21 August 1945 (agent \"154\") on district leader V. V. (\"Ihor\", born 1914 in a village of Halych district), documenting embezzlement, breaches of conspiracy, and contacts with a Soviet informer.",
         "note": "Short-text floor applies: 30 cipher words (< 40) with 2 single-letter typist slips (205/207 cipher letters exact = 99.03%)."
       }
     ],
