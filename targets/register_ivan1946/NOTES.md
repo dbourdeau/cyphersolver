@@ -7,6 +7,13 @@
 - **Online scan:** Electronic Archive of the Ukrainian Liberation Movement (`avr.org.ua`), record [28346](https://avr.org.ua/viewDoc/28346) (open public PDF `acdvr-31-14-005.pdf`, 21 typewritten pages, 952 numbered entries; 2560 × 3420 px embedded page scans).
 - **Date & author:** Covering 15 May 1945 to 15 July 1946 (`Реєстр впавших за час від 15.5.1945 р. — 15.7.1946 р.`), dated 1 August 1946 (`Постій 1.8.1946 р.`), signed `"Іван"`.
 
+> **The names.** Most of the dead stand in the register by cover name only, and these are kept. In 106 rows the clear name
+> column has a person's own name (a surname with a forename, or a plain surname). These are private people whose families
+> may be living, so the name is given by initials in every file of this folder (maintainers, 31 December 2026). The rule for a
+> single word: masked when it has the form of a surname and is not a common cover name; doubtful cases in `-ський`, `-ук`
+> and `-ич` were masked. Village names are kept: it is a list of hundreds of people. The cipher signs are untouched and no
+> count changes, since only the villages are enciphered. The names can still be seen on the scan in the public archive.
+
 ## Prior Work
 - **Daniel Bourdeau** (`bourdeau`) noted the key first on 22 December 2026 in `research/hunt_2026-12-22/ukraine_russia/held.json` (catalogue #13065).
 - **Feng-Yi (Hamilton) Wang** (`agp1p7`) independently re-solved the cipher and transcribed pages 1–6 (PR #4726, 28 December 2026; corrected 29 December 2026).

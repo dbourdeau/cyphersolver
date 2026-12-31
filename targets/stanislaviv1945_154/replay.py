@@ -18,6 +18,16 @@ SOURCES = {
     "reading": "reading.md",
 }
 
+# Spans that name private people or their villages: masked in reading.md. Each was compared letter by letter with the
+# key before it was masked (31 Dec 2026). A "*" is one letter that agreed with the key output and is taken from it;
+# the other letters are the reading as it stood, with its marked slips (S03, S12). None: every letter agreed.
+MASKED = {
+    "S01": None, "S02": None, "S03": "********гал[и]чського", "S04": None, "S05": None, "S06": None, "S07": None,
+    "S08": None, "S09": None, "S10": None, "S11": None, "S12": "*******[а]", "S13": None, "S14": None, "S15": None,
+    "S17": None, "S22": None,
+}
+MASKED_NAMES = tuple(MASKED)
+
 ALPH = "абвгдеєжзиіїйклмнопрстуфхцчшщюяь"
 KEY = [2, 1, 8, 1, 9, 4, 5]
 N = len(ALPH)
@@ -76,7 +86,20 @@ def reading():
     r_spans = _load_reading_spans()
     assert len(spans) == len(r_spans), f"Span count mismatch: {len(spans)} vs {len(r_spans)}"
     out = {}
+    key_out = {sid: [v for _, v in words[0]] for sid, words in mechanical()}
     for (sid, _, _, _), rtxt in zip(spans, r_spans):
+        if sid in MASKED:
+            vals = key_out[sid]
+            i, parts = 0, []
+            for c in MASKED[sid] or "*" * len(vals):
+                if c == "*":
+                    parts.append(vals[i])
+                    i += 1
+                else:
+                    parts.append(cyr_to_ascii(c))
+                    i += c not in "[]"
+            out[sid] = "".join(parts)
+            continue
         # Remove spaces inside a single continuous cipher span so word boundaries match
         r_compact = re.sub(r"[\s.,:;!?—–-]+", "", rtxt)
         out[sid] = cyr_to_ascii(r_compact)

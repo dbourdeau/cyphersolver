@@ -7,6 +7,12 @@
 - **Status:** in progress (`read in part`: 30 core homophonic fraction signs recovered across the 5 sharpest sheets [101 surnames, 662 tokens; 414/662 = 62.5% tokens valued, 10 full surnames confirmed]; 68 low-frequency/ambiguous signs and 8 fainter sheets remain open)
 - **Not a first break:** Daniel Bourdeau (22 December 2026) recovered this key and noted a draft reading in `research/hunt_2026-12-22/avr2/held.json` (part of the key), with a transcription of all thirteen sheets in `research/hunt_2026-12-22/avr2/readings/rolls.txt`. The key here differs from it in 15 signs and gives better names. The work in this folder was done without it.
 
+> **The names.** Everything enciphered here is the surname of a private person, whose family may be living. In every file of
+> this folder a surname is given by its initial (where the first sign has a value) and the number of its signs that have a
+> value (maintainers, 31 December 2026). Cover names at the head of the sheets are kept. The cipher signs and the key are
+> kept as they were, and `replay.py` still applies the one to the other, so the counts are the same as before; for the same
+> reason a determined reader could still work the names out.
+
 ## Cipher System
 
 Homophonic book/key-text fraction substitution (`line/letter`) over an unidentified 13-line Ukrainian key text (`1/1`..`13/10`, up to ~20 characters per line). All 13 platoon roll sheets share the same key text, confirmed by the identical `-ський` (`-skyi`) surname endings (`1/6 1/7 1/4 2/3`, `1/10 1/7 1/4 2/3`, `1/6 1/7 1/4 7/19`, `1/10 1/7 1/4 7/19`) appearing across multiple sheets.
@@ -44,7 +50,7 @@ Partially reconstructed key-text fragments from the 30 confirmed core signs:
 ## Remaining gaps
 
 - **68 open fraction signs on the 5 sharpest sheets (`p11, p14, p17, p20, p41`):** Most occur only 1–4 times inside isolated 5–8 letter surnames with no running prose context, making them mathematically underdetermined without the underlying 13-line Ukrainian key text.
-- **8 remaining sheets (`p05, p08, p23, p26, p29, p32, p35, p38`):** not transcribed here (workable). A transcription of all thirteen sheets (240 names, 1,565 signs), made on 22 December 2026, is in `research/hunt_2026-12-22/avr2/readings/rolls.txt`; 87 of the 101 names here have the same signs there. With the key of this folder its other rows give names such as `борик`, `козрик`, `кройник`, `сирко`, `рибок`, `коник`, `лис`.
+- **8 remaining sheets (`p05, p08, p23, p26, p29, p32, p35, p38`):** not transcribed here (workable). A transcription of all thirteen sheets (240 names, 1,565 signs), made on 22 December 2026, is in `research/hunt_2026-12-22/avr2/readings/rolls.txt`; 87 of the 101 names here have the same signs there. With the key of this folder its other rows give more surnames that read as such.
 
 ## Escalation
 

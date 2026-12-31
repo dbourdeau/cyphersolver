@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "target": "monomakh1948",
+  "title": "Autobiography of M. M., Cover Name Monomakh, with Names, Birthplace, and Post in Cipher, 27 November 1948 (ЦДВР acdvr-73-1-361, catalogue #13074)",
+  "documents": [
+    {
+      "id": "avr-24959-cat13074",
+      "read": "read",
+      "shelfmark": "Centre for Research of the Liberation Movement (ЦДВР), Lviv, acdvr-73-1-361",
+      "date": "27 Nov 1948",
+      "year": 1948,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "M. M. (\"Monomakh\" / \"Mil\") -> OUN/UPA personnel file",
+      "language": "Ukrainian",
+      "pages": 7,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Pages 1–7 are clear Ukrainian prose; 6 all-caps cipher spans on pp. 1 and 7 conceal the author's real name, birthplace, pseudonyms, and current underground post."
+      },
+      "length": {
+        "tokens": 94,
+        "distinct": 27,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/24959",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 220-DPI archival PDF renders and 2x zoomed crops of pp. 1 and 7 of ЦДВР acdvr-73-1-361 (avr.org.ua record 24959)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Period-6 Gronsfeld shift [2, 5, 1, 5, 1, 2] over the pre-1990 32-letter Ukrainian alphabet (абвгдеєжзиіїйклмнопрстуфхцчшщюяь).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 32,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unpublished",
+      "where": "Daniel Bourdeau's key recovery and draft reading of 23 December 2026 (research/hunt_2026-12-23/east_db/held.json; catalogue entry 13074). No other earlier reading was found.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "crib",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 28 Dec 2026: transcribed all 6 cipher spans (94 letters) from avr.org.ua record 24959, verified the period-6 Gronsfeld key [2, 5, 1, 5, 1, 2] over the pre-1990 32-letter Ukrainian alphabet, produced full reading and translation, and ran replay and 5,000-trial null controls."
+    ],
+    "first_date": "2026-12-28",
+    "last_date": "2026-12-28"
+  },
+  "solution": [
+    {
+      "date": "2026-12-28",
+      "kind": "transcription",
+      "what": "Downloaded avr.org.ua record 24959 (7 pages), inspected all 7 pages, and transcribed all 6 spaced all-caps cipher spans (94 letters) on pp. 1 and 7.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ],
+      "what": "Matched the author's name in the archive's catalogue against span 1 to confirm the period-6 shift [2, 5, 1, 5, 1, 2] over the pre-1990 32-letter Ukrainian alphabet, which decrypted all remaining spans (birthplace, county, pseudonyms, and Remark 2 post) 100.0% cleanly.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial period-6 digit key (0..9) and 5,000-trial full-alphabet (0..31) controls using a disjoint Ukrainian character bigram LM.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {"date": "2026-12-28", "verdict": "pass", "notes": "Bigram score -2.832; 5,000 random shifts of 0 to 9: mean -3.927, z = 9.2, none as high; 5,000 random shifts of 0 to 31: z = 10.8, none as high (control.py, run again for the write-up, 28 December 2026)."},
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "Period-6 Gronsfeld key [2, 5, 1, 5, 1, 2] anchored by the author's name in the archive's catalogue reproduces 94/94 cipher letters (100.0%) and 14/14 cipher words across all 6 spans with zero emendations.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md: 14 cipher words inside ⟦⟧, 0 holes",
+    "fraction_read_unit": "words",
+    "fraction_read": 1.0,
+    "first_break": false,
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "avr-24959-cat13074",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 1.0,
+        "reading_review": {"grade": "A", "by": "PR review of #4702 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Decrypted again with key.tsv and compared with the scan (avr.org.ua 24959, pages 1 and 7): all six spans agree letter for letter. Clear Ukrainian."},
+        "summary": "Autobiography of UPA/OUN member M. M. (born 1909 in a village of Liubachiv county; pseudonyms Monomakh and Mil), dated 27 November 1948, with all 6 cipher spans (including Remark 2 naming him chief of the technical unit at Super-district 78) read 100.0%."
+      }
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #13074 (avr.org.ua record 24959)"
+      },
+      {
+        "who": "bourdeau",
+        "role": "prior solution",
+        "date": "2026-12-23",
+        "source": "research/hunt_2026-12-23/east_db/held.json",
+        "note": "Recovered the key and noted a draft reading on 23 December 2026."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-28",
+        "note": "Transcribed all 6 cipher spans from avr.org.ua record 24959, recovered the period-6 Gronsfeld key [2, 5, 1, 5, 1, 2] and decrypted all 94 cipher letters (100.0% exact), produced reading and translation, and built replay and 5,000-trial null controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

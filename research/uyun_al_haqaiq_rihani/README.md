@@ -58,6 +58,10 @@ Isolated single-line strips of `f82_r2` (`L2`, `L3`) alongside `f82_r1` and `f82
 | **`•I•` (`CAP_I_2DOT`)** | `f82_r2` L2 and `f82_margin` (pos. 2) | Two flanking dots left and right, distinct from undotted `I` on the same pages (`f82_r1` L2, `f82_margin` pos. 5, `f17` L2). |
 | **`V J` bigram** (`V_DOT` + `HOOK_J`) | `f82_r1` L3 (`... V J 9`) and `f82_r2` L3 (`واتل عليه V J T ...`) | Pairs open `V/γ` with confirmed `ل` (`HOOK_J`). |
 
+## Supplement: BnF `Arabe 6115` (added 31 Dec 2026)
+
+A further witness has the plain letters written under its signs, and gives the clear parallel for `Arabe 2685` `f.17` asked for in Next Steps 1: see `arabe6115.md` (sign table `arabe6115_tokens.tsv`, check `arabe6115_check.py`). The key and the figures above are unchanged.
+
 ## Why This Stays Under `research/`
 
 Only `14/33` (`42.4%`) of the counted BnF tokens are `confirmed` (`15/33` = `45.5%` `confirmed + probable`), no out-of-sample passage has been tested yet, and the manuscript images have not yet been audited by a second human reader.
