@@ -12,7 +12,13 @@ DECODE record 3688 (BNF_Français_3078_021), status "Non-decrypted" (checked 17 
 not in Letters and Papers IV, not in Bourrilly 1905 (the notice's "no. 3, lettre chiffrée, XVIe de juing").
 Key: see NOTES.md §2 (derived from the interlinear decipherment of the 22 June letter, pp. 25–27).
 
-## Clear text (first reading, 17 Sept 2026, to be corrected on the leaf)
+## Corrections to the clear text (31 Dec 2026, on the leaf, with Scheurer p. 41)
+
+saichant que *communiqueriez* mes lectres au roy et a madame; aussi que si *certainement n'estoye* adverty de la menee; car je n'ay que faire de *chercher sa malle grace*; si *trouveroye je fort* estrange que
+*soubz umbre* que ledict [four nulls] est ung peu son *parent*, il vint manger le pain; ce qu'il vous semble que j'en *doibz faire*, car je suys entierement deliberé de *n'en faire plus* avant ne plus arriere. PS: l'autre a si grant
+envye d'estre evesque qu'il *prenne* mon evesché le cas *advenant* de l'autre, et qu'il ne *empesche* poinct, et j'en seray content.
+
+## Clear text (first reading, 17 Sept 2026, corrected above)
 
 Monseigneur, par ma derniere et penultieme depesches vous ay si amplement escript des affaires du roy que pour
 cest heure ne vous en feray redicte, veu mesmes que depuys n'est riens icy survenu de nouveau, et si quelque chose

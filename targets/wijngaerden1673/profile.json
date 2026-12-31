@@ -41,7 +41,7 @@
   },
   {
    "id": "1673-10-31",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 346, scan 0155 (right page)",
    "date": "1673-10-31",
    "year": 1673,
@@ -113,7 +113,7 @@
   },
   {
    "id": "1673-12-09",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 346, scan 0173 (left page)",
    "date": "1673-12-09",
    "year": 1673,
@@ -277,7 +277,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-23",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -317,6 +317,12 @@
    "date": "2026-12-23",
    "kind": "control",
    "what": "Dutch trigram score on scan 0155: true key -3.120, best of 200 shuffled keys -4.654. Run after the clear copies were found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Three letters counted again under #4889 with the register copies; the first figure is by the key alone. 31 Oct 1673: 40 -> 44 of 46 words; 4 Nov: 17 -> 19 of 22; 9 Dec: 11 -> 14 of 14. All pages of the three letters looked at: one more code, 137, on scan 0159. Not blind, no person has checked it (count_2026-12-31/).",
    "result": "worked"
   }
  ],
@@ -368,12 +374,12 @@
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.87,
+    "state": "read",
+    "read_share": 0.956,
     "cipher_words": 46,
-    "holes": 6,
+    "holes": 2,
     "cipher_markup": "*",
-    "note": "Frozen key alone: 42 words in letters, 3 clerk's slips; 4 name codes, 1 known before the clear copy. The clear copy settles every slip and code. No person has read it against the image.",
+    "note": "Frozen key alone: 42 words in letters, 3 clerk's slips; 4 name codes, 1 known before the clear copy. The clear copy settles every slip and code. No person has read it against the image. Count under #4889 (count_2026-12-31/): 40 of 46 words by the key alone, 44 with the register.",
     "summary": "Paying a quarter of the Danish claim to certain persons would serve the States better than paying the King; without this they will never satisfy Denmark."
    },
    {
@@ -385,11 +391,11 @@
     "translation": "translation_en.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.81,
-    "cipher_words": 21,
-    "holes": 4,
+    "read_share": 0.863,
+    "cipher_words": 22,
+    "holes": 3,
     "cipher_markup": "*",
-    "note": "Frozen key alone: 17 words in letters, 0 clerk's slips; 4 name codes, 0 known before the clear copy. The clear copy settles every slip and code. No person has read it against the image.",
+    "note": "Frozen key alone: 17 words in letters, 0 clerk's slips; 4 name codes, 0 known before the clear copy. The clear copy settles every slip and code. No person has read it against the image. Count under #4889 (count_2026-12-31/): 17 of 22 words by the key alone, 19 with the register; the 22nd word is a code 137 that the transcription leaves out.",
     "summary": "The King of France offers the King of Denmark a large sum to sit still; the ministers there like the idea."
    },
    {
@@ -400,12 +406,12 @@
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "language": "nl",
-    "state": "read in part",
-    "read_share": 0.786,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 14,
-    "holes": 3,
+    "holes": 0,
     "cipher_markup": "*",
-    "note": "Frozen key alone: 12 words in letters, 1 clerk's slips; 2 name codes, 0 known before the clear copy. The clear copy settles every slip and code. No person has read it against the image.",
+    "note": "Frozen key alone: 12 words in letters, 1 clerk's slips; 2 name codes, 0 known before the clear copy. The clear copy settles every slip and code. No person has read it against the image. Count under #4889 (count_2026-12-31/): 11 of 14 words by the key alone, 14 with the register.",
     "summary": "The new minister stands highest in the King's favour, who defers most to his opinions."
    },
    {

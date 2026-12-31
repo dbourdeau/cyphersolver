@@ -1,0 +1,8 @@
+# Copying task (shapes only)
+Your strip folder holds blocks a, b, c, d of one handwritten letter. Each block is one page, cut from top to bottom into strips s01, s02 ...; each strip has a left half _L and a right half _R that overlap by a few signs. Consecutive strips overlap too: do not copy a line twice, do not skip one. The number of lines of each block is given in your brief (a short last line of a paragraph counts as a line).
+Read SIGNS.md first: it gives the notation. Copy every block, line by line: `L01<TAB>tokens` (a real tab), numbered from 01 within each block. One line of the page = one line of the file. Join left and right halves of the same line. Words in ordinary handwriting go between < and >. Lines wholly in ordinary handwriting at the top or bottom of a block are not copied and not counted.
+A small cursive y- or j-like sign (often with a dot, tick or hat above) is written y or j as you see it, with its marks; an angular 7 is written 7.
+Look at every strip at full size, one by one; use the strip where the line is not cut. Then go through each block a second time from the top, checking every sign, its right mark, the marks above and below, the small rings and the underlines.
+Judge shapes only. Do not try to work out what the signs mean, and do not make signs regular. Doubt = `?` after the token. Never complete from an idea of the meaning.
+Rules: open only SIGNS.md, this file and your own strip folder. No web, no other folder, no sub-agents, no image tools, no shell. Never delete, move or overwrite anything. Write only the output files named in your brief (Write tool, once each).
+Report in three lines at most: number of lines, number of tokens, doubtful places. Do not paste the copy.

@@ -1,0 +1,2 @@
+# ADDENDUM 2 (31/12/2026) : début du corps de 0048-040
+La première exécution de la mesure G n'a mesuré AUCUNE paire : le repère « groupe 1378 lu 密 » n'existe pas, la feuille porte 7245 1398 (deux copies). Repère remplacé par « premier caractère 密 de la pièce », groupe quelconque. Rien d'autre ne change : règle, seuils, témoins, exclusions. Vu avant : les huit premières cases de la ligne 4 et l'adresse.

@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "savoia1555",
+ "title": "Antonio Maria di Savoia to the bishop of Arras, London, 11 January 1555 (BNE MSS/20214/58)",
+ "documents": [
+  {
+   "id": "letter",
+   "read": "read",
+   "shelfmark": "BNE, MSS/20214/58 (old mark Mss/7913/107-109), image 2",
+   "date": "11 January 1555",
+   "year": 1555,
+   "country": "England",
+   "route": "Antonio Maria di Savoia -> Antoine Perrenot de Granvelle, bishop of Arras",
+   "places": {
+    "from": "London",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "margin"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 87,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=314d610a-37b4-4537-b7a3-0aa2254cefb2&page=2",
+    "image_quality": "good",
+    "notes": "One copy, made with the old decipherment in view."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One or two signs for each letter, signs for four names or titles, and any sign with a breve above as a null.",
+  "symbol_kind": "digits and symbols",
+  "word_division": "none",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time between the lines and in the margin.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Carlos Ortega directed the work and posted it (issue #5639); no person has checked the signs.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Contributor: one copy of six lines, 87 signs, and of the old decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: signs set beside the old decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor, run again in the review: one line left out, 61 of 61 letters; shuffled letters at most 0.279.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "20 of 21 words are the key's output; amititia corrects the militia of earlier notes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "first_break": false,
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The table was made from the decipherment of the time on the same page.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "Each line deciphered with the signs of the others: 61 of 61 letters, shuffled at most 0.279.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "fraction_read": 0.952,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 20 of 21 words are the output of key.tsv.",
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "not applicable",
+   "notes": "The text is known from the time."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher",
+    "date": "2026-12-31",
+    "note": "The copy, the key and the corrected word, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5639"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The decipherment of the time.",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=314d610a-37b4-4537-b7a3-0aa2254cefb2&page=2"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Saw on 29 October 2026 that the letter carries its decipherment, as issue #5639 says; the note itself was not found in the files.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5639"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "hisse or bisse, a name",
+    "blocker": "open-codes",
+    "detail": "the gloss can be read either way"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter",
+    "label": "Antonio Maria di Savoia to the bishop of Arras, 11 January 1555",
+    "language": "it",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "period_text.txt",
+    "state": "read",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 21,
+    "holes": 1,
+    "read_share": 0.952,
+    "floor_used": false,
+    "summary": "A lord who has just left London tried to make the Duke of Savoy give up Granvelle's friendship.",
+    "note": "The text is known from the decipherment of the time.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5639 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Clear Italian; one slip of the writer, one unknown name. The image was not opened."
+    }
+   }
+  ]
+ }
+}

@@ -1,25 +1,22 @@
-# R5503: English
+# DECODE R5503: Tiberto Brandolini to Francesco Sforza, Fossa, 5 January [1453]: English translation
 
-Most illustrious prince and most excellent lord, my most singular lord: although, when yesterday evening someone came from
-Legnago, sent by [...] the provveditore of that place, and he has made very great offers <to Guido(?)> [...], that is, to
-give him four hundred horse. [Clear: ... Lordship, that in my opinion, and with my chancellor staying,] of the condotta
-[...] he could <no> longer turn [him] aside from me. And likewise the one trying, and those of the others, who in truth are
-very much in the wrong [...], and show very great ingratitude. Further, they have forbidden however many horses [...], and
-my company are on the side of the [...] for the merit of the good services they have received from me. I must sleep [so
-written] to see to my affairs, [clear: ... they force me with every effort ...] this man, who [...] certainly takes counsel
-in the service [...]; and this, besides strengthening himself with other troops, in order to make two camps, one against
-Your Most Illustrious Lordship, to whom [clear: what need to say more words on this matter?] [...] that will be that <of a
-league> with some <condottieri> [...] place [...], who have [...] to pay out a good six hundred thousand ducats to play the
-devil on the plain; and he says he has decided to give battle with you so as, by temporising, to wear you out. [Clear: as
-mine to him, who answered at length and copiously,] and they want to take the field before you <in campaign> to break
-[out]; base designs. But if it pleases him, I would have the heart to play a [...] to deceive them, if they were [...],
-that he wanted to <arrange> his [...] above. Several days ago I wrote about the matter of [...] <Zoan?> [...]: I have never
-had an answer; he waits. [Clear: I believe first that Your Illustrious Lordship would not want] that I, with every art, in
-the matter of Count Iacomo [Piccinino], and of whatever I shall have, I will <always> give it to [...]. [Clear: as I have
-said in summary,] they have resolved to go into the Bresciano and lay siege to Castiglione and Medole of [...] with five
-thousand useful men; whence, to break them off from these designs and [...] not doing [...] <to remember> the enterprise of
-Rivolta and the bastions: from the weakness of the place and the bridge, the bastions would be very easy to take, and a
-great benefit to your state and a disturbance of every plan of your enemies, to which [...]. [Clear: ... do it:] the sign
-written below and apart gives my name; have it noted on the cipher. And as my letters are sealed with my seal, you wonder:
-they will be sealed with a small targa [shield seal] with one. [Clear: When my Illustrious Lordship ... well informed] [...]
-and [vice] versa. [...] <Fossa?> [...]. [And] January. Servant [...] Tiberto <Brandolini>.
+Working translation by Mikael Hammarlind, with Claude (issue #5633, CC BY 4.0). `[...]`: lost or not read. `(?)`: sense not sure. Other words in `[ ]` are supplied, or stand in clear in the letter. The year is not written. No person who reads the Italian of the time is known to have checked it.
+
+Most illustrious prince, my most excellent and singular lord. Yesterday evening a man came from Legnago, sent by the provveditore of that place, and has made very large
+offers to Guido Benzone: to give him a contract of four hundred horse, and so much more if he could draw him away from me. They are likewise tempting others, who in truth are
+greatly in the wrong and show very great ingratitude. Further, they have seized(?) all the horses of my company that are on the far side, as a reward for the good services they have
+had from me. I must not sleep in seeing to my affairs.
+This man says that the Signoria of Venice is certainly taking Sigismondo Pandolfo into its service. This, besides strengthening itself with other troops, is in order to make
+two camps: one against your most illustrious lordship, and the other, which will be Sigismondo's, with some condottieri, against the marquis of Mantua. They have found a good six
+hundred thousand ducats to spend, to play the devil on the plain. And he says that the Signoria has decided not to give you battle, so as to wear you out by delay, and that they
+mean to take the field before you, to break base designs(?). But if it seemed good to him(?), I should have the heart to trip up whoever wants to deceive you, if it were true that he
+wished to come to terms [...] above. Some days ago I wrote to you about the matter of Zanbono and have never had an answer.
+I shall attend with every art to the matter of count Iacomo, and of whatever I have I will always send you word. I hear that they have resolved to go into the Bresciano and besiege Castiglione and
+Medole, of the marquis of Mantua, with five thousand good men. So, to break off these designs and tricks of theirs, I would call to mind the enterprise of Rivolta and the bastions, which,
+from the weakness of the place, the bridge and the bastions, would be very easy to take, a great benefit to your state and a disturbance of every plan of your enemies.
+The sign written below, standing apart, means my name: have it noted on the cipher. And do not wonder if my letters are not sealed with my seal: they will be sealed with a small
+shield with a bend(?).
+From Fossa, 5 January [1453].
+[sign] Your servant Tiberto Brandolini.
+
+The clear passages are mostly left out here: four of them interrupt a cipher word, so at least these are padding. The year is not written.

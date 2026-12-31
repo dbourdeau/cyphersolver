@@ -2,7 +2,7 @@
 
 ## 2 October 1892
 
-Adored little wife, I go back to Paris with a heavy heart, leaving memories of the sea, but I am going to work so as to be reunited with you alone for ever. I swear to you that I am dying far from you. Write to me and repeat that you will leave when I want it. I kiss all that is mine alone for ever. Write to me.
+Adored little wife, I go back to Paris with a heavy heart, leaving memories of the sea, but I am going to work so as to be reunited with you alone for ever. I swear to you that I am dying far from you. Write to me and repeat that you will leave when I want it. I kiss all that is [tc] mine alone for ever. Write to me.
 
 ## 12 October 1892
 

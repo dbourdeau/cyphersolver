@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "jimi1927",
+ "title": "The 集密 code of a telegram from He Jian to Tang Shengzhi, September 1927 (國史館 / Academia Historica, Taipei): rule recovered from the brush plaintext; decoded, not read",
+ "documents": [
+  {
+   "id": "0048-047",
+   "read": "not read",
+   "shelfmark": "國史館 / Academia Historica, Taipei, 118-010100-0048-047",
+   "date": "6 September 1927",
+   "year": 1927,
+   "country": "China",
+   "route": "He Jian -> Tang Shengzhi",
+   "places": {
+    "from": "Wuxue",
+    "to": "Hankou"
+   },
+   "language": "Chinese",
+   "cleartext_in_document": "unknown",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Characters written in brush beside the groups, apparently at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 348,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent copies by AI agents, hashed before comparison, a third reader for the differences. No image and no table of positions in this folder.",
+    "image_quality": "fair",
+    "notes": "Count is the cells of the body, a few struck out or empty; 331 have a settled group and character."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Four-digit groups, one Chinese character each. The group is the public telegraph number less one, with its hundreds counted down by tens and its last two digits replaced through two fixed orders (rule.py).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 208,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "sibling_key": "The public telegraph code (targets/sunyatsen, tw.csv and cn.csv). 革密 and 新革密 (targets/gemi1927) and 平密 (targets/pingmi1926) are other tables of the same family.",
+  "notes": "Address, code name and signature are in the public code. Public numbers above 8000 were not met; the rule is extended to them."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Plaintext written in brush on the telegram, apparently at the time. Printed editions, the full text of Kuzuoglu 2018 and DECODE were not consulted.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout opened the images in his own browser and directed the work; AI agents copied, aligned, found the rule and measured it. No person checked the readings.",
+  "tools": [
+   "replay.py"
+  ],
+  "models": [
+   "Claude Opus (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Two blind copies of the groups and characters, each by two agents who saw one half only; a third reader for the differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "Table of pages 1-2 on pages 3-4, protocol hashed before the transcription: 62 of 62 covered places, best of 200 shuffles 0.097.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "what": "Rule found on pages 1-2 against the public code, hashed before pages 3-4 were compared.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "control",
+   "what": "The rule on the characters of pages 3-4 that pages 1-2 do not have: 76 of 78 whole groups, best of 200 shuffles 0.090.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Groups paired with the characters written beside them; a rule found on two pages and tested on the two others. One telegram only.",
+  "key_evidence": "Held-out pages 3-4: table 62 of 62 covered places, rule 76 of 78 pairs with a character not seen before; best of 200 shuffles 0.097 and 0.090.",
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "pass",
+   "notes": "Contributor's own protocol, hashed locally before the transcription, no outside timestamp, not tools/holdout."
+  },
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Plaintext written in brush on the telegram, apparently at the time",
+    "date": "1927"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "copies, table, rule and tests, prepared with Claude agents",
+    "date": "2026-12-31"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "public telegraph code tables in targets/sunyatsen (tw.csv, cn.csv, Unihan data)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The telegram as sentences",
+    "blocker": "workable",
+    "detail": "The brush text is not transcribed as sentences and not translated."
+   },
+   {
+    "item": "Public numbers above 8000",
+    "blocker": "no-key-material"
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "rule.py"
+  ],
+  "notes": "Class and state are a proposal. The pairs published are sorted by group; the full copy is not given."
+ }
+}

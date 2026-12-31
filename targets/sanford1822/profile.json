@@ -44,7 +44,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Ten letters written as digits (a e i o u y t n r s = 1-9 and 0 in that order: 1=a ... 6=y, 7=t, 8=n, 9=s, 0=r); every other letter written as itself; word division kept.",
+  "summary": "Ten letters written as digits (a e i o u y t n s r = 1-9 and 0 in that order: 1=a ... 6=y, 7=t, 8=n, 9=s, 0=r); every other letter written as itself; word division kept.",
   "symbol_kind": "digits and letters",
   "distinct_symbols": 29,
   "diacritics": {
@@ -171,6 +171,13 @@
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5628",
+    "note": "blind second reading by an AI agent; order of the digits in the profile, the mark after D"
+   },
    {
     "who": "williamsv",
     "role": "new cipher with solution",

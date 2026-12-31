@@ -1,6 +1,6 @@
 # sfondrati1583: Carlo d'Aragona Tagliavia, Duke of Terranova (Governor of Milan) to Baron Paolo Sfondrati (Ambassador in Savoy), Aug-Oct 1583 (BYU Vault MSS 771, catalogue 2077, and Vault MSS 518 f. 3 item 2, catalogue 2518)
 
-Status: read in part, open avenues (all texts together 5,205 of 6,161 cipher words, 84.5%, 31 Dec 2026). (`#2077`: `read_share = 0.719`, 1,272 sure cipher words and 496 explicit holes of 1,768 cipher words with `clear_markup=⟨⟩`; companion `#2518`: `read_share = 0.653`, 128 sure cipher words and 68 explicit holes of 196 cipher words; combined `1,400/1,964 = 0.713`, measured identically by `word_audit.py` and `research/reading_audit/v10_relabel.py`). The factored syllabary and short-word layer of this 1583 Spanish Milanese chancery cipher were recovered from the ciphertext of `#2077` (`2,874/3,116 = 92.23%` mapped) and confirmed on held-out companion `#2518` (`286/323 = 88.54%` pre-revision transfer; `288/323 = 89.16%` revised joint `key.tsv`), while unglossed semantic nomenclators, literal numerals, Grade-3 singletons, and editorial repairs remain explicitly bracketed. **30 Dec 2026:** six more letters of MSS 771 are read in part (1,234 of 1,519 words, `items_5493/`, issue #5493), and Doria's letter of 21 December 1585 is read (545 of 565 words, `doria1585/`, issue #5498); with the first edition 3,179 of 4,048 (78.5%). **31 Dec 2026:** six more letters from Simancas by Brice Dudout. Three of the Count of Olivares, Rome, 17 May 1585, are read (1,479 of 1,508 words) and two of Juan Andrea Doria are read in part (262 of 285; `olivares1585/`, PR #5546). One of Pedro de Mendoza, Genoa, 28 November 1582, is read in part (285 of 320; `genova1582/`, PR #5547).
+Status: read in part, open avenues (all texts together 6,894 of 8,085 cipher words, 85.3%, 31 Dec 2026). (`#2077`: `read_share = 0.719`, 1,272 sure cipher words and 496 explicit holes of 1,768 cipher words with `clear_markup=⟨⟩`; companion `#2518`: `read_share = 0.653`, 128 sure cipher words and 68 explicit holes of 196 cipher words; combined `1,400/1,964 = 0.713`, measured identically by `word_audit.py` and `research/reading_audit/v10_relabel.py`). The factored syllabary and short-word layer of this 1583 Spanish Milanese chancery cipher were recovered from the ciphertext of `#2077` (`2,874/3,116 = 92.23%` mapped) and confirmed on held-out companion `#2518` (`286/323 = 88.54%` pre-revision transfer; `288/323 = 89.16%` revised joint `key.tsv`), while unglossed semantic nomenclators, literal numerals, Grade-3 singletons, and editorial repairs remain explicitly bracketed. **30 Dec 2026:** six more letters of MSS 771 are read in part (1,234 of 1,519 words, `items_5493/`, issue #5493), and Doria's letter of 21 December 1585 is read (545 of 565 words, `doria1585/`, issue #5498); with the first edition 3,179 of 4,048 (78.5%). **31 Dec 2026:** six more letters from Simancas by Brice Dudout. Three of the Count of Olivares, Rome, 17 May 1585, are read (1,479 of 1,508 words) and two of Juan Andrea Doria are read in part (262 of 285; `olivares1585/`, PR #5546). One of Pedro de Mendoza, Genoa, 28 November 1582, is read in part (285 of 320; `genova1582/`, PR #5547). The same day, four more messages of 1582 by Brice Dudout: Mendoza, 1 December, read beside its clear copy (642 of 663; `genova1416_161/`, PR #5642); Mendoza, 19 December and 28 November, in part (407 of 506 and 37 of 49; `genova1582_171_172/`, PR #5643); Doria, 29 October, in part (550 of 649; `doria1582/`, PR #5644).
 
 Leads: catalogue **2077** (`BYU Vault MSS 771`, vetted 3 Nov 2026) and companion catalogue **2518** (`BYU Vault MSS 518`, Folder 3, Item 2, vetted 11 Nov 2026 with the note *"it belongs with catalogue 2077 and should be worked with it"*). No manuscript images are committed; full studio color IIIF scans are public on BYU CONTENTdm (`https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/50211` for `#2077` Item 6, and `https://cdm15999.contentdm.oclc.org/digital/collection/SCMisc/id/53906` for `#2518`).
 
@@ -32,6 +32,9 @@ Described directly from `#2077` and `#2518` (and matching Satoshi Tomokiyo's sec
 - items_5493, words where the key gives another letter than the reading - read: as copied, bracketed; checked: image (contributor, with the decoded text at hand), decode.
 - olivares1585, fifteen signs listed in olivares1585/NOTES.md - read: as listed there; checked: image (contributor), decode, transcription (blind second copies of part of the pages); where the image does not settle the sign, the word is a hole.
 - genova1582, *auiso*, *hombre*, *Blasio*, *uaria*, *cesara* - read: as in the merged blind copy; checked: image (two blind copies, a third for the differences), decode; the signs give other letters; holes.
+- genova1416_161, the number 11, *hermano*, *Aumena*, *que*, *dizes* in the clear copy; a sign copied as 4 that stands for p - read: as copied, holes; checked: image (two blind copies, a third for the differences), decode.
+- genova1582_171_172, *diz que* (copied *dia que*; the sign is a cursive a = z) and 14 signs with `?` - read: *diz*, probable, a hole; checked: image (blind copies), decode, the second encipherment.
+- doria1582, `2?` (p1 L09, probably `{` = y), `18|`/`18+` (p1 L04), and `19@`, `19.`, `14|` that look like slips - read: as copied; checked: image (blind copies), decode, the duplicate no. 191.
 - doria1585, `Jim` or `Jum` (también or tanto) and the badly written signs of page 1 - read: as copied; checked: image (contributor), decode.
 
 ## Validation (`validate.py`, `validation.txt`)
@@ -89,6 +92,12 @@ No prior decipherment or edition of `BYU Vault MSS 771` (`#2077`) or `Vault MSS 
 - **genova1582: 23 code words without a published value, or in an inflected form, 7 words that are only probable** - blocker: open-codes; proposals are in genova1582/reading.md.
 - **genova1582: *auiso*, *hombre*, *Blasio*, *uaria*, *cesara*** - blocker: illegible; the signs do not spell the word that the sense asks for.
 - **genova1582: images 3 and 4** - blocker: workable; not opened.
+- **genova1416_161: 21 words of no. 161 and 4 of no. 160** - blocker: illegible; doubtful in the clear copy, variants, or only in no. 161; the sense is known.
+- **genova1582_171_172: code words, and the run of eight words at 171b L20** - blocker: open-codes; the run looks like filling.
+- **doria1582: code words without a published value, or in an inflected form** - blocker: open-codes; the proposals are in doria1582/NOTES.md.
+- **doria1582: Doria's other letter of the same day, no. 183, and the decipherment noted on the back of no. 190** - blocker: workable; not looked for.
+- **A key addendum for Cg.12 from the letters of 1582** - blocker: workable; values with a clear text stand in genova1416_161.
+- **EST,LEG,1419,5 (21 June 1587)** - blocker: workable; tested only, needs new copies and a new test on lines not used yet.
 
 ## Catalogue 2077 follow-up
 
@@ -164,6 +173,30 @@ the profile of the pull request is kept as `genova1582/profile_PR5547.json`.
 - *hombre*, *tiempo* and *Señoria* for `hi`, `lim` and `cim` were proposed here and in `olivares1585/` on the same day by the same contributor. They still count as holes.
 - Not checked: the images; the contributor's test with shuffled keys; the files of the two readers, which are not in the folder. No person has checked the reading.
 
+## Four more messages of 1582 (Brice Dudout, 31 Dec 2026)
+
+All from EST,LEG,1416, with the key unchanged and the next-letter rule. Each folder has its own full notes.
+
+| Folder | EST,LEG,1416 | From, date | Cipher words | Counted | State |
+|---|---|---|---:|---:|---|
+| [`genova1416_161/`](genova1416_161/README.md), PR #5642 | 161 ([PARES 6713921](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6713921)) | Mendoza, Genoa, 1 December 1582 | 663 | 642 (96.8%) | read, known in clear at the time |
+| same | 160 ([PARES 3578849](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578849)), nine struck passages | same letter | 57 | 53 (92.9%) | read in part, known in clear at the time |
+| [`genova1582_171_172/`](genova1582_171_172/README.md), PR #5643 | 171 and 172 ([PARES 3578918](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578918), [3578922](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578922)) | Mendoza, Genoa, 19 December 1582 | 506 | 407 (80.4%) | read in part |
+| same | 158 ([PARES 6713522](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6713522)), passages | Mendoza, Genoa, 28 November 1582 | 49 | 37 (75.5%) | read in part |
+| [`doria1582/`](doria1582/NOTES.md), PR #5644 | 190 and 191 ([PARES 3579006](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3579006), [3579013](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3579013)) | Juan Andrea Doria, Genoa, 29 October 1582 | 649 | 550 (84.7%) | read in part |
+| All | | | 1,924 | 1,689 (87.8%) | |
+
+- **No. 161** is a duplicate of no. 160, which has the same message in ordinary writing. A clear copy of the same message gives the word (#4889). By the published key and code words alone it is 539 of the 655 words that both letters have (82.2%). The 11 cipher words that only no. 161 has are holes.
+  So this is no new text, but a test of the key: on a reserved paragraph the decode agrees with the clear copy at 0.904, best of 200 shuffled keys 0.375 (published key alone 0.750).
+- **Nos. 171 and 172** are one message enciphered twice, with other signs. Each scores above 400 shuffled keys. The second half of the rule, the agreement of the two, was not met: 37 of 74 places (50%), 60% asked. It was not run again.
+- **The two ways of counting.** In `genova1582_171_172` and `doria1582` only words that are certain for both AI readers count; a code word with a value published before is a hole. In `olivares1585` and `genova1582` such a word counts. Counted that way the new figures would be 460 of 506, 46 of 49 and 594 of 649, and the sum of the folder 7,000 of 8,085. No state would change.
+- **Values for the key, with a clear text beside them** (`genova1416_161/key-additions.tsv`, `key-after-measure.tsv`): go *hermano*, hi *hombre*, 28= *cuenta*, 92= *Flandes*, bum *seguridad*, nem *turco*, Ji *importancia*, lim *tiempo*, cim *Señoria* and others; 30 = *gl*.
+  The three pull requests agree wherever two of them give the same sign. 35 stands for *vr* in `deurian` and for *br* in *Ginebra* and *sabra*, where the key has y. Nothing is added to `key.tsv` yet. No. 153 (`genova1582/`) has about nine of these words and could then be counted again.
+- Written in the review: `genova1416_161/decode.py`, `decryption_161.txt`, `decryption_160.txt`, `reading_160.md` and `translation_160.md`.
+- No. 160 has no grade from the review of the pull request, because it is nine short passages and not a text. The grade B in the profile is from the write-up stage.
+- Checked in the review: hashes, counts, `doria1582/decode.py`; the readings and translations read in full. Not checked: the images (PARES answered 403 to one plain request, and we stopped); the measures, whose word lists or scripts are not in the folders; the files of the two readers of `doria1582`, which are not there; DECODE, CODOIN, Devos (1950). No person has checked the readings.
+- **A test, not a reading:** EST,LEG,1419,5 (Mendoza, 21 June 1587, catalogue 754; `dudout/mendoza1587_1419_5/`, PR #5665). None of six published keys passes the hashed rule. Cg.12 comes nearest (0.800 for 0.85) and gives plain Spanish in places, so it is probably the key. Not counted anywhere.
+
 ## Signs missing from the key: Brice Dudout's tests after the merge (29 Nov 2026)
 
 Brice Dudout (with Claude), two comments on PR #1017 after the merge (29 Nov 2026,
@@ -237,4 +270,7 @@ manifests and scripts (`followup_dudout/`) are not in the repository. The N, bar
 - [ ] key-rebuild: test the marked forms of the small loop sign on a portion where they occur; re-check on the images the `11e` tokens that need a contextual *me* (possible N).
 - [ ] siblings (31 Dec 2026): open images 3 and 4 of EST,LEG,1416,153, and nos. 152 and 154 beside it; the letters of `targets/genova1418` are in the same key and stay in their folder.
 - [ ] key-rebuild (31 Dec 2026): decide on 28 = *fl* and on *hombre*, *tiempo*, *Señoria* (`hi`, `lim`, `cim`), which fit in letters of two writers.
+- [x] clear-pages (31 Dec 2026): no. 160 of leg. 1416 is a clear copy of no. 161; read beside it (`genova1416_161/`).
+- [ ] key-rebuild (31 Dec 2026): make the addendum from nos. 160 and 161, then count no. 153 again.
+- [ ] siblings (31 Dec 2026): 1416,183 and Doria's other letter of 29 October 1582; a new test on 1419,5 or its duplicate 1419,7.
 - [ ] key-rebuild (30 Dec 2026): put the 26 code words and the alphabetical order of issue #5498 into the readings of items 6, 16, 19, 21 and of #2518, and recount.

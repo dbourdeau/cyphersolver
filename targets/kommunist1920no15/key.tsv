@@ -1,0 +1,37 @@
+# Kommunist 1920 cipher table (CAW I.301.8.664/5, p. 97, f. 656; no. 15, 25 October [1920 or 1921]).
+# Same Polish Cipher Bureau 29-letter column-transposition rule as krasnyj1920, pechatkino1920, and klub1920.
+# Alphabet (29 letters, omitting ё й ъ э): абвгдежзиклмнопрстуфхцчшщьыюя
+# Indicator: коммунист (deduplicated: комунист, width 8, starts [1, 8, 15, 22, 29, 21, 14, 7]).
+# Columns read alternately from the outside inward: col 0 down, col 7 up, col 1 down, col 6 up, col 2 down, col 5 up, col 3 down, col 4 up.
+# Framing: XXN triplets across five-digit fields; the third digit N is a variable null (0-9).
+# Status: confirmed = 2+ occurrences on p. 97; probable = 1 occurrence on p. 97; inferred = 0 occurrences on p. 97 (fixed by the table rule).
+code	cyrillic	latin	count	status	note
+01	к	k	2	confirmed	вчк (g46); also check g54 note
+02	а	a	6	confirmed	рацию, оперативная, два (x2), предлагает
+03	л	l	4	confirmed	нл[на], могилев, ноль, предлагает
+04	щ	sch	0	inferred	not attested on p. 97; fixed by коммунист W=8 rule
+05	ш	sh	0	inferred	not attested on p. 97; fixed by коммунист W=8 rule
+06	з	z	0	inferred	not attested on p. 97; fixed by коммунист W=8 rule
+07	т	t	10	confirmed	пять (x3), четыре, девять (x2), опертивная, т, состояния
+08	о	o	5	confirmed	опертивная, могилев, ноль, состояния (x2)
+09	б	b	0	inferred	not attested on p. 97; fixed by коммунист W=8 rule
+10	п	p	6	confirmed	пять (x3), опертивная, предлагает (x2)
+11	ь	j	7	confirmed	пять (x3), девять (x2), ноль, семь
+12	ч	ch	5	confirmed	четыре (x2), вчк, семьч, ч (g54 unframed)
+13	ж	zh	1	probable	ежедневны (g61-g62)
+14	с	s	3	confirmed	семь, состояния (x2)
+15	м	m	2	confirmed	могилев, семь
+16	в	v	8	confirmed	девять (x2), опертивная, могилев, два (x2), вчк, ежедневны
+17	р	r	6	confirmed	рацию, нр, четыре (x2), опертивная, предлагает
+18	ы	y	3	confirmed	четыре (x2), ежедневны
+19	ц	ts	1	probable	рацию (g03)
+20	е	e	14	confirmed	девять (x2), четыре (x2), опертивная, могилев, семь, предлагает (x2), ежедневны (x3)
+21	и	i	6	confirmed	рацию, и, опертивная, могилев, дид, и (g52)
+22	у	u	0	inferred	not attested on p. 97; fixed by коммунист W=8 rule
+23	г	g	2	confirmed	могилев, предлагает
+24	ф	f	0	inferred	not attested on p. 97; fixed by коммунист W=8 rule
+25	ю	yu	1	probable	рацию (g04)
+26	я	ya	7	confirmed	пять (x3), девять (x2), опертивная, состояния
+27	х	kh	0	inferred	not attested on p. 97; fixed by коммунист W=8 rule
+28	д	d	7	confirmed	девять (x2), два (x2), дид (x2), предлагает
+29	н	n	6	confirmed	нл, нр, опертивная, ноль, ежедневны (x2)

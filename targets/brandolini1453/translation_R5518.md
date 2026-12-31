@@ -1,10 +1,9 @@
-# R5518: English
+# DECODE R5518: Tiberto Brandolini to Francesco Sforza, Fossa, 27 February [1453]: English translation
 
-Most illustrious prince and most excellent lord, I have [...] what <Piero has given> [...] from the [...] for [...], {when
-... Your Most Illustrious Lordship} [...] bring the matter to a <due> conclusion, and I [...] await them [...]. I will give
-[...] case [...] for [...] to be able to stay any longer in this country, for the dearth of straw and of every other
-<thing>, and for the grievous mishaps and dangers which I know could [...] me. I pray you that it may <please> you to make
-the <choice> of the place where I am to withdraw, so as to put myself in order and conveniently supply the necessary
-things, and so that I may exert myself more usefully for the benefit of your state; and please inform me of it at once.
-Yesterday I sent etc. [...] Fossa(?), the twenty-seventh of February [...].
-Your servant / [...]
+Working translation by Mikael Hammarlind, with Claude (issue #5631, CC BY 4.0). `[...]`: lost or not read. `(?)`: sense not sure. Other words in `[ ]` are supplied, or stand in clear in the letter. The year is not written. No person who reads the Italian of the time is known to have checked it.
+
+Most illustrious prince and my most excellent lord, etc.
+
+I have sent Piero Polo and Zorgino to the friend to bring the matter to its due conclusion. I expect them on Thursday, and will give you further word of everything. As I can no longer stay in this country, for the dearth of fodder and of everything else, and for the mishaps and dangers which I know could befall me, I pray you to choose a place where I may withdraw, to put myself in order and conveniently provide the things I need, so that I can serve your state more usefully; and please let me know of this at once. I commend myself, etc. From Fossa, 27 February [1453]. Your servant Tiberto Brandolini.
+
+"Zobia" is read as Thursday (northern form of giovedi). "The friend" is not named; R5422 (6 February) also has a "lo amico" to be re-engaged.

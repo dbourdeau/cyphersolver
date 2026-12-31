@@ -91,7 +91,7 @@
         "key-structure hypothesis",
         "crib testing"
       ],
-      "what": "Recovered the period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, reading 44/51 (86.3%) cipher words exact including Zheliasko Stepan (Zenko), Mykhailo (Chavun), Yaroslav (Oleh), Dmytro Romanyshyn (s. Yavora, Malyi), Chaban, Ostrivchyk, Holohory, Holohirky, and all SB role/fatality phrases.",
+      "what": "Recovered the period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet, reading 44/51 (86.3%) cipher words exact including four names (masked here), the cover names Zenko, Chavun, Oleh, Malyi and Chaban, the villages Yavora, Ostrivchyk, Holohory, Holohirky, and all SB role/fatality phrases.",
       "result": "worked"
     },
     {
@@ -116,7 +116,7 @@
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Period-4 shift [2, 7, 11, 17] over the pre-1990 32-letter Ukrainian alphabet; 40 of 51 cipher words exact (78.4%), 7 with a bracketed slip or blot, 4 not legible.",
-    "key_evidence": "The single 4-step key [2, 7, 11, 17] independently decrypts all 5 entries (40 exact words across 26 spans including Zheliasko Stepan 'Zenko', Mykhailo 'Chavun', Dmytro Romanyshyn from s. Yavora 'Malyi', and full SB sentences), corroborated by a 5,000-trial null control (z = 13.40, 0/5000).",
+    "key_evidence": "The single 4-step key [2, 7, 11, 17] independently decrypts all 5 entries (40 exact words across 26 spans including the cover names 'Zenko', 'Chavun' and 'Malyi', the village of Yavora, and full SB sentences), corroborated by a 5,000-trial null control (z = 13.40, 0/5000).",
     "contribution": [
       "transcription",
       "key recovered"
@@ -146,7 +146,7 @@
       {
         "item": "Entry 2 surname (Ахш?м, 1 word)",
         "blocker": "illegible",
-        "detail": "Fourth letter is blurred on the carbon copy; neither phase 0 (Яон?к) nor phase 3 (Мус?я) securely identifies the surname."
+        "detail": "Fourth letter is blurred on the carbon copy; neither phase 0 nor phase 3 securely identifies the surname."
       },
       {
         "item": "Five words with a typed slip or a blot (entry 2 village, entry 3 с. and згинув, entry 4 згинув, transfer СБ)",
@@ -167,7 +167,7 @@
         "read_share": 0.7843,
         "cipher_words": 51,
         "holes": 11,
-        "summary": "OUN Security Service personnel report of 4 June 1946 signed \"Har\", listing four fallen underground members (Mykhailo \"Chavun\" from Ostrivchyk, Yaroslav \"Oleh\" from Holohory, Stepan Zheliasko \"Zenko\" from Holohirky, and Dmytro Romanyshyn \"Malyi\" from Yavora) and the transfer of Chaban to district SB referent; 4 words remain unread and 7 have a bracketed letter.",
+        "summary": "OUN Security Service personnel report of 4 June 1946 signed \"Har\", listing four fallen underground members (\"Chavun\" from Ostrivchyk, \"Oleh\" from Holohory, \"Zenko\" from Holohirky and \"Malyi\" from Yavora; names masked) and the transfer of Chaban to district SB referent; 4 words remain unread and 7 have a bracketed letter.",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #4711 (AI agent, for the maintainers); not a person",

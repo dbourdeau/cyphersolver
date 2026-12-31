@@ -15,7 +15,7 @@ According to the contributor, the archive's cards say that Flores Treviño was n
 
 ## The key
 
-A letter owns a box of neighbouring numbers, any of which may stand for it (`key.tsv`, 20 letters). The way in was the closing formula *previa orden expresa de este Ministerio*. The 34 numbers come back 91 times and each keeps its letter.
+A letter owns a box of neighbouring numbers, any of which may stand for it (`key_1896.tsv`, 20 letters; `key.tsv` has twelve more numbers of 1910, see below). The way in was the closing formula *previa orden expresa de este Ministerio*. The 34 numbers come back 91 times and each keeps its letter.
 
 Evidence from outside the text: [Key No. 11](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/24/4648/2/DLI.24.4648.2.0001.jpg) (DLI.24.4648.2), a printed form with the letters written in by hand, has the numbers in boxes: 1 2 3, 4, 5 6, 7, 8 9 10, 11 12 and so on. The letters differ from those here, but every letter of this key stays inside one printed box and no box holds two of them. The contributor saw the sheet after the key was done. We compared the two on the scan. The name Segundo Flores Treviño stands on the archive's cards, which the contributor opened after reading it.
 
@@ -72,3 +72,22 @@ No reading found. The archive's card says *Legajo sin traducción* (contributor'
 ## Provenance and licence
 
 Licence: Tarruck Wheeler's transcription, key table, reading and translation are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), stated in issue #3564. This does not cover the archive's images; none are in this folder. The work was made with Claude (Anthropic, Opus 5.6). No person has checked it.
+
+## The key in 1910 (PRs #5666 and #5667)
+
+President Porfirio Díaz used this key fourteen years later with General Lauro Villar at Nuevo Laredo. Brice Dudout tested it on two telegrams in the Archivo Porfirio Díaz of the Universidad de las Américas Puebla (UDLAP), Telegramas 1910. Both texts were known: UDLAP prints them in its records, and pencil letters of the time stand under the numbers. So this is a test of the key, not a new reading.
+
+| telegram | numbers | with a value in the 1896 key | agree with the known text | best of 200 shuffled keys | words by the 1896 key alone |
+|---|---|---|---|---|---|
+| [folio 3796](https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=3796&period=1910-10), 4 October 1910 | 61 | 47 | 46 (in the part that decided the test, 30 of 31) | 0.319 (0.387) | 5 of 12 |
+| [folio 4516](https://catarina.udlap.mx/xmLibris/projects/telegramas/browse/item.jsp?key=4516&period=1910-11), 18 November 1910 | 82 | 64 | 64 | 0.406 | 5 of 15 |
+
+The one number that does not agree is 10 (i) for an e in *darme*, probably a slip of the clerk.
+
+The pairs give twelve more values, now in `key.tsv` with their source: 2 c, 5 b, 19 g, 25 f, 27 m, 28 m, 32 u, 33 u, 48 n, 49 q, 50 q, 57 r. 25 = f is weak: it stands once, and the pencil letter under it looks like a p. 28 and 50 also stand once. All keep the order of the boxes. `key_1896.tsv` is the key of 34 numbers as it was tested. The reading of 1896 does not use the new values and does not change.
+
+In the review by an AI agent the two scripts were run again and gave the same figures, and all numbers of both telegrams were compared with the full-size scans: no difference. Not checked: folio 3112, which the name of the second folder mentions. No person has checked the images.
+
+Details: [dudout/udlap4516](dudout/udlap4516/README.md), [dudout/udlap3796-3112](dudout/udlap3796-3112/README.md). Pull request #5656 reports more telegrams of 1910 in this key; it is still open, and nothing is taken from it here.
+
+Credit: Brice Dudout, with Claude (PRs #5666 and #5667): the copies, the test and the twelve values. UDLAP: the texts and the scans. The key is Tarruck Wheeler's (issue #3564).

@@ -1,0 +1,276 @@
+{
+ "schema_version": 1,
+ "target": "sovcode-aug1920",
+ "title": "Soviet radio code, labels of early August 1920",
+ "documents": [
+  {
+   "id": "6976",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw-Rembertow (CAW-WBH), I.301.8.670, part 2, PDF p. 55",
+   "date": "2 Aug 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "language": "ru",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this message found."
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6976_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/2020id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf",
+    "image_quality": "fair",
+    "notes": "One transcription from the images. No person has checked it."
+   }
+  },
+  {
+   "id": "651p58",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive, Warsaw-Rembertow (CAW-WBH), I.301.8.651, part 2, PDF p. 58, lower message",
+   "date": "5 Aug 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "language": "ru",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this message found."
+   },
+   "length": {
+    "tokens": 39,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/651p58_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/2020id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_651_2.pdf",
+    "image_quality": "fair",
+    "notes": "One transcription from the images. No person has checked it."
+   }
+  },
+  {
+   "id": "12177",
+   "read": "not read",
+   "shelfmark": "Central Military Archive, Warsaw-Rembertow (CAW-WBH), I.301.8.650, part 2, PDF p. 23",
+   "date": "7 Aug 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "language": "ru",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this message found."
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/12177_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/2020id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_650_2.pdf",
+    "image_quality": "fair",
+    "notes": "One transcription from the images. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Four-digit code of the Soviet radio service: 1,000 alphabetical entries, a group = block (1 digit), page (2 digits, ten labels), column (1 digit).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 92,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "One code book for all of 1920 (targets/station10ath1920/book.tsv); only the labels change."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found"
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Approved the posts. An AI agent did the work; no person has checked the readings.",
+  "tools": [
+   "decode.py",
+   "../station10ath1920/search/ann.cpp"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-28",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "Three sheets transcribed from the images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "solver",
+   "what": "Labels fitted to all three sheets (118 groups) with the book of 1920: 86.5, next different key 51.7. 12177 alone, and 12177 with 6976, gave wrong keys.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "what": "First 118 groups of F47, left out of the training: true key found (130.3). Three shuffled orders of the sheets: 47.9, 63.1, 57.0.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "reading",
+   "what": "Key applied to the three sheets.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-31", "verdict": "not applicable", "notes": "The key is a code book of 1,000 entries built from the cipher bureau's own words on other sheets; most entries occur once here, so a permuted key cannot be compared by letters. The controls of the label solver are in the NOTES of sovcode-aug1920 and station10ath1920."}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Book rebuilt from the bureau's glosses on sheets of other dates; the August labels were fitted to the ciphertext of these three sheets.",
+  "key_evidence": "The book comes from other sheets; the labels rest on these sheets alone.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.697,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "decryption.txt, last count of each line: 83 of 119 groups; repairs, conjectures and book words settled from running text are holes",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "note": "code book rebuilt from the glosses, labels, readings",
+    "date": "2026-12-28"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "interlinear glosses of the Polish cipher bureau on other sheets (I.301.8.654)",
+    "date": "1920-1921"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "book entries 002, 074, 182, 215, 247, 346, 621, 656, 682, 738, 787, 847, 852, 922, 964, 981, 992",
+    "blocker": "open-codes",
+    "detail": "The words are not known. A glossed sheet of any date in 1920 that has them would give them."
+   },
+   {
+    "item": "conjectures 115 vas, 434 krat and the others marked [?]",
+    "blocker": "open-codes",
+    "detail": "They fit the alphabet and the sense, but no gloss supports them."
+   },
+   {
+    "item": "damaged groups marked [nnnn] in decryption.txt",
+    "blocker": "illegible",
+    "detail": "Digits lost or wrong in the 1920 reception or writing; no second copy."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6976",
+    "label": "6976, 2 Aug 1920",
+    "transcription": "texts/6976_transcription.txt",
+    "decryption": "texts/6976_decryption.txt",
+    "reading": "texts/6976_reading.md",
+    "translation": "texts/6976_translation.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Asks for the place of a station; says that it is always heard. Fragments.",
+    "read_share": 0.656,
+    "cipher_words": 32,
+    "holes": 11
+   },
+   {
+    "doc": "651p58", "reading_review": {"grade": "B", "by": "PR review of #4619 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: coherent Russian with scattered holes. 32 of 39 groups sure, 7 holes. Scan not compared."},
+    "label": "I.301.8.651/2 p. 58, 5 Aug 1920",
+    "transcription": "texts/651p58_transcription.txt",
+    "decryption": "texts/651p58_decryption.txt",
+    "reading": "texts/651p58_reading.md",
+    "translation": "texts/651p58_translation.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Radio head 472 is asked to report his position and a short summary of the situation.",
+    "read_share": 0.821,
+    "cipher_words": 39,
+    "holes": 7
+   },
+   {
+    "doc": "12177",
+    "label": "12177, 7 Aug 1920",
+    "transcription": "texts/12177_transcription.txt",
+    "decryption": "texts/12177_decryption.txt",
+    "reading": "texts/12177_reading.md",
+    "state": "decoded, not read",
+    "language": "ru",
+    "summary": "Fragments; Ostrog may be named twice.",
+    "read_share": 0.625,
+    "cipher_words": 48,
+    "holes": 18
+   }
+  ],
+  "key_file": [
+   "../station10ath1920/key.txt",
+   "../station10ath1920/book.tsv"
+  ]
+ }
+}

@@ -1,38 +1,21 @@
-# R5505: English
+# DECODE R5505: Tiberto Brandolini to Francesco Sforza, Fossa, 3 January [1453]: English translation
 
-Changes from read2 only; the rest of read2's English stands.
-- P1 L04b: "[that it is impossible for the other one] to return [...]" ("torni"; "dal" unread).
-- P1 L05: "esendo [...] el fine de la [...]": "the end of the [...]" is now read ("fine" with E = f on the image).
-- P1 L07/L08a: "what you do for him you do for me. He tells me [...] that, if I see fit, I should take up the enterprise
-  of these his [lands?] [...]" ("queste sue", then [tem] unread).
-- P1 L11-L12: "I answered that this is an enterprise to be taken up [...] so lightly; at first you had [...]; then,
-  finding myself [...] at Cremona, I heard [...]" ("voi haviti", "poi").
-- P1 L13: "it would seem to me [right] to put myself into it [...]" ("metermene").
-- P1 L26: "[...] gone, [and] reported, I will then take a step further [...] with me it will seem measured" ("referito,
-  me farò poi un passo più inanzi").
-- P1 L27-L28: "let things be handled secretly, and let them be willing to forgive. I speak presumptuously [...] the
-  faith I bear you makes me have this assurance" ("perdonare", "me fa havere").
-- P1 L29: "These exiles of [...] say they have their affair in order".
-- P1 L30-L31: "{reasonably} they offer to make me lord of it, but for wanting not to let the thing have [...] effect,
-  being very far away, and staying here away from the enterprise" ("offeriscono", "efeto", "e stando").
-- P1 L32: "it is needed that he enter Cento [...] perhaps San Giovanni [in Persiceto], and that runs [...] to be nearer"
-  ("intra in Cento", "in San Zovane"; Cento and San Giovanni in Persiceto are neighbouring towns between Bologna and
-  Ferrara, not checked against any other source here).
-- P1 L37b-L38: "you can understand with me [he?] wanted to bind [...] and oblige; whence by my answer you will see how I
-  [...]" ("voleva ligare ... e obligare onde").
-- P2 L01 (18 Dec 2026, issue #2687): "[...] sent by me [Iacomo?] da Cesena, his servant [...]" (token 32 read 6 = o on the
-  image, not S: "mi iacomo da"; name and syntax a conjecture, the person not identified).
-- P2 L01: "with letters of credence" ("credenzia" with the Z-sign; one extra c-sign left in the conjecture).
-- P2 L05: "the second, that he wants to inform [...] of my thought" ("che 'l voglia", the crossed sign is p, not Q:
-  read2's "non" is gone).
-- P2 L06: "I answered him that my thought is to draw near [to ...]" ("e de acostarme").
-- P2 L10-L11a: "help and favour of troops with [...], if the enterprise against [...] as ..." ("se la impre-sa contra").
-- P2 L12b-L13a: "any other [...] in the camp of the [...], except that I am bound by the articles, open in April"
-  ("in-fuora", except).
-- P2 L14-L15: "he answered me that, this man being as of [...] league with it, [...] not to offend; if I stayed for
-  this, to take up the enterprise" ("offendere", "per questo").
-- P2 L16-L17a: "towards his state and his adherents; but this man and his adherent, and with this one I left
-  yesterday; I await a prompt answer" ("lo suo stato", "mi atendo a subita risposta").
-- P2 L17b: "[...] to write you a letter".
-- P2 L18a: "which leads to your services" ("que conduce a li vostri servicia").
-- P2 L20a: "Fosa" (Fossa) is read on the image (the barred o under the blot).
+Working translation by Mikael Hammarlind, with Claude (issue #5668, CC BY 4.0). `[...]`: lost or not read. `(?)`: sense not sure. Other words in `[ ]` are supplied, or stand in clear in the letter. The year is not written. No person who reads the Italian of the time is known to have checked it.
+
+Most illustrious prince and most excellent lord. So that your lordship may be told of everything: on New Year's day I reached the territory of la Mirandola, where I found ser Cristoforo, chancellor of count Iacomo, who on his behalf has made me many offers. He then urges me by no means to go back(?), and not to be in haste to come to terms; for, as his contract ends in March, each will find better conditions through the other, and what he does for himself he will do for me. He also tells me that if I were willing to take up the enterprise of these lands of his(?), coming to an understanding with those of Correggio and joining with them, then, besides the favour of money and men that he will give me, he is willing to give me the marquisate of Perigranoli(?).
+
+I answered that this is not an enterprise to be taken up so lightly: first, because you have too long a tooth; and then because, being at Cremona, I saw and heard that they were seeking an agreement with you(?), and that nothing was lacking but for you; so I should not think it right to put my hands into it, nor to trust them. I said this and used it to a good end. But then, since this does not seem right to me(?), if I wished to take up the enterprise of Bologna, I should not lack what is said above.
+
+I answered him that what I do, I do in order to make him a lord(?), to do what pleases him, and also to draw him out of the great danger in which he seems to me to be, showing him what he has to hope for if he stays like this for ever. He answered me, in conclusion, that he had resolved not to depart from(?) my counsels, and with whomever I thought he should take sides, so he would do. I have had him answered through his said chancellor, as is needed. I shall await his answer; if it is of the nature that this man has reported to me on his behalf, I shall then go one step further, and as much further as seems right to me, with measure.
+
+Enough, lord: if these things are to go well, let them be handled secretly. And let it be forgiven if I speak presumptuously, for the faith I bear you gives me this confidence.
+
+These exiles of Bologna say that they have their affair in order, and offer to make me lord of it. But to give the thing good effect, since I am too far from the enterprise while I stay here, I must enter Cento, and perhaps San Giovanni and Crevalcore, to be nearer; they have no doubt of getting them, by trick or by force. By letter I cannot make your mind clear about this, about my thoughts and designs.
+
+Yesterday the duke of Modena sent me messer Andrea Gualengo, his envoy, captain of Modena; for what reasons you will see from the enclosed. From the last part you will be able to understand how much he wanted to tie and bind me; and from my answer you will see how I have conducted myself.
+
+He has also sent me Iacomo da Cesena, his servant, with letters of credence, who set out three things. The first: that he would always be glad of any honour and good of mine, and of any ill the contrary; and that I should tell him the reason why I left the Signoria of Venice. For this I thanked him and told him the reason. The second: that I should tell him my mind, and whether I intend to return to the Signoria of Venice. I answered that my mind is to join whoever does best by me, but that it is not my mind to return to the Signoria of Venice, beyond the Po. The third: whether I have a mind to gain a nest towards Romagna. To this I answered no, being servant and friend of all who rule in those parts; and besides, being without any support, it would not serve me. After these answers he asked whether, if he gave me shelter and help and the favour of men, I would take up the enterprise against [unread word sign] as a free man, whatever I gained to be Sigismondo Pandolfo's. I answered him no [or yes: see the note]; for [I would take] any other place he liked except the lands of the Signoria of Venice, since for the whole of April I am bound by my articles not to attack them. He answered: this man being a man of the king of Aragon, who is in league with it [Venice], would I hold back from the enterprise for that? I told him no, for my articles extend only to its state and its adherents, and this man is not its adherent. And with this he left me yesterday. I expect a prompt answer.
+
+Please write a letter to the duke of Modena, that he may act to bring me into your service; for you may be most certain that I shall not depart from his commands, nor do anything but what his lordship wishes. I commend myself always to your lordship. From Fossa, 3 January [1453]. The copy from the duke of Modena [...](?) is enclosed in this, enclosed in one from Zanbono. Do not wonder if my seal is not on it. Your servant Tiberto Brandolini.
+
+**Note.** "No" or "yes" in the answer about the enterprise is open. The contributor reads *de non, perché*, and adds "I would take" to make sense of it. The blind copy of Brice Dudout has *de si, et*, which would give: "I answered him yes, and any other place he liked except the lands of the Signoria of Venice". The image was not seen here.
