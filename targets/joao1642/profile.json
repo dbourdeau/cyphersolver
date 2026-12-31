@@ -241,7 +241,7 @@
     ],
     "sessions": 2,
     "first_date": "2026-10-27",
-    "last_date": "2026-12-20"
+    "last_date": "2026-12-31"
   },
   "solution": [
     {
@@ -427,6 +427,12 @@
       ],
       "what": "m0190 l. 18 aligned with m0276's clear text ('porq este neg.o não q.ro q saiba mais q vós, e Luís P.ra') to look for a second occurrence of the values letter 153 lacks (v = d, v = l, t = p, Z = e). The sure groups (por, este, não, mais, Pereira) use only values already in KEY_B; the two spellings of 'que' (Six, tzx-) are unsure and do not use letter 153's S v Z. No new value; letter 153 stays 19 of 32, the total 508 of 640.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "what": "Letter 9 counted under #4889: 18 of its 23 holes stand at the same place in the clear copy of the same letter (m0021, read again on the scan). 135 -> 153 of 158 cipher words, 135 by the key alone; five stay open. The rule was written before the scan was opened; not blind, one AI reader, no person has checked it (dudout/count-3112/). Letter 13 not recounted: its transcription departs from the scan of m0024.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -469,10 +475,10 @@
     ],
     "class": "read in part",
     "key": "recovered",
-    "fraction_read": 0.794,
+    "fraction_read": 0.822,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Strict count of 20 Dec 2026 over every cipher word of the six letters (outcome.texts cipher_words/holes): 9: 135/158; 13: 260/328; 44: 11/17; 49: 80/101; 56: 3/4; 153: 19/32; 508 of 640. Probable, corrected and miswritten words, doubtful signs and values attested in one letter only are holes.",
+    "fraction_read_source": "Strict count of 20 Dec 2026 over every cipher word of the six letters (outcome.texts cipher_words/holes): 9: 135/158; 13: 260/328; 44: 11/17; 49: 80/101; 56: 3/4; 153: 19/32; 508 of 640. Probable, corrected and miswritten words, doubtful signs and values attested in one letter only are holes. On 31 Dec 2026 18 holes of letter 9 were counted from the clear copy of the same letter (#4889): 9: 153/158; 526 of 640 (dudout/count-3112/).",
     "verification": [
       "statistical test",
       "independent verification"
@@ -536,7 +542,7 @@
         "decryption": "decryption_l09.txt",
         "contemporary": "clearcopy_l09.txt",
         "summary": "The release of the Infante D. Duarte: the French king's letters to Prince Thomas and Longueville to intercept his escort to Milan, Spanish prisoners of rank to be exchanged for him, force or flight too dangerous for his life, secrecy essential.",
-        "read_share": 0.854,
+        "read_share": 0.968,
         "state": "read in part",
         "translation": "translation_l09.txt",
         "language": "pt",
@@ -550,7 +556,7 @@
         },
         "reading": "reading_l09.txt",
         "cipher_words": 158,
-        "holes": 23
+        "holes": 5
       },
       {
         "doc": "MSLIV1017-00013",
