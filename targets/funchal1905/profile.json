@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "target": "funchal1905",
+ "title": "Telegrams of the Civil Governor of Funchal (Madeira) to José Luciano de Castro and his ministers, 1905-1906: a one-part code with two additives (Torre do Tombo, JLC/005/00083)",
+ "documents": [
+  {
+   "id": "decoded",
+   "read": "read in part",
+   "shelfmark": "Torre do Tombo, José Luciano de Castro papers, PT/TT/JLC/005/00083, images m0006, m0008-0010, m0020-0022, m0024-0037, m0039-0041, m0043-0045, m0048",
+   "date": "Feb 1905 - 1906",
+   "year": 1905,
+   "country": "Portugal",
+   "route": "Funchal -> Lisbon",
+   "places": {
+    "from": "Funchal",
+    "to": "Lisbon"
+   },
+   "language": "Portuguese",
+   "pages": 26,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "The Lisbon clerks wrote the word over most code groups."
+   },
+   "length": {
+    "tokens": 245,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://digitarq.arquivos.pt/documentDetails/366f4be5ae0c4519b3917395a06958bc",
+    "image_quality": "good",
+    "notes": "First transcription by Google Gemini; each page compared with the scan by Anthropic Claude, 14 numbers corrected (NOTES.md)."
+   }
+  },
+  {
+   "id": "undecoded",
+   "read": "not read",
+   "shelfmark": "Torre do Tombo, José Luciano de Castro papers, PT/TT/JLC/005/00083, images m0007, m0011-0019, m0023, m0042",
+   "date": "Feb 1905 - 1906",
+   "year": 1905,
+   "country": "Portugal",
+   "route": "Funchal -> Lisbon",
+   "places": {
+    "from": "Funchal",
+    "to": "Lisbon"
+   },
+   "language": "Portuguese",
+   "pages": 12,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No decode on these forms."
+   },
+   "length": {
+    "tokens": 73,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://digitarq.arquivos.pt/documentDetails/366f4be5ae0c4519b3917395a06958bc",
+    "image_quality": "good",
+    "notes": "First transcription by Google Gemini; each page compared with the scan by Anthropic Claude, 14 numbers corrected (NOTES.md)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "summary": "One-part code of five-figure groups in alphabetical order, place names after 24900; in 1906 a fixed additive (11200, then 14100) is added to every group.",
+  "symbol_kind": "digits",
+  "word_division": "kept",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Interlinear decodes by the Lisbon clerks on most forms of the same file.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "William L. L. Williams V chose the Torre do Tombo sweep in which Google Gemini found the file; Gemini transcribed it and found the additives; Anthropic Claude checked every page against the scans and wrote it up.",
+  "tools": [
+   "Python (verify.py)"
+  ],
+  "models": [
+   "Google Gemini",
+   "Anthropic Claude (Opus 5.5)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "File found by Gemini in the Torre do Tombo sweep; all 49 images paged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Code book rebuilt from the clerks' interlinear decodes: 184 base groups, alphabetical.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "Gemini: the 1906 telegrams add 11200 or 14100; ten words decoded under two additives give the same base group (verify.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Undecoded telegrams: 17 of 73 groups read from the code book, the rest placed alphabetically between known groups.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "verdict": "not applicable", "notes": "a code read from the clerks' decodes; the letter n-gram test does not apply to code groups"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The clerks' interlinear decodes; the code book rebuilt from them reads 17 groups of the undecoded telegrams.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the interlinear decodes written over the code groups by the telegraph clerks in Lisbon, 1905-1906",
+    "date": "1905-1906",
+    "source": "https://digitarq.arquivos.pt/documentDetails/366f4be5ae0c4519b3917395a06958bc"
+   },
+   {
+    "who": "williamsv",
+    "role": "new cipher",
+    "note": "found in his Torre do Tombo sweep with Google Gemini; Gemini's transcription and the additives of 1906, checked by Anthropic Claude",
+    "date": "2026-12-30"
+   }
+  ],
+  "key_file": "codebook.tsv",
+  "key_evidence": "The clerks' decodes on the forms; the additives hold for every word decoded in two years.",
+  "gaps": [
+   {
+    "item": "Docs 4, 5, 6, 9, 16 and m0007",
+    "blocker": "workable",
+    "detail": "56 groups only placed alphabetically; more of the code book would read them."
+   },
+   {
+    "item": "11 groups with no decode on decoded forms",
+    "blocker": "workable",
+    "detail": "e.g. 11574 22727 (m0026), 16416 33927 (m0039)."
+   },
+   {
+    "item": "six order breaks",
+    "blocker": "workable",
+    "detail": "listed in NOTES.md, Test."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "decoded",
+    "label": "Telegrams decoded on the forms (Docs 2-3, 7-8, 10-13, 15, 17, 19)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.955,
+    "cipher_words": 245,
+    "holes": 11,
+    "summary": "The Governor of Madeira's fight with Deputy Pereira and his own subordinates, favours and posts, the 1905 by-election, and Hinton's request for Bank of Portugal credit to pay the cane growers."
+   },
+   {
+    "doc": "undecoded",
+    "label": "Telegrams not decoded (Docs 4, 5, 6, 9, 16 and m0007)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "decoded, not read",
+    "read_share": 0.233,
+    "cipher_words": 73,
+    "holes": 56,
+    "summary": "Probably: the dismissal of the secretary of the emigration police as agreed with the Prime Minister, and pressure to register a disused sugar factory under the 1895 decree, against Hinton's interests."
+   }
+  ],
+  "notes": "No image in the repository; the DigitArq scans are linked.",
+  "fraction_read": 0.955,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decryption.txt: 234 of 245 groups on the decoded forms carry a clerk's decode; the undecoded telegrams (17 of 73) are left out as decoded, not read."
+ }
+}
