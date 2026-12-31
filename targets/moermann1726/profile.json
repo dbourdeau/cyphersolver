@@ -108,7 +108,7 @@
   {
    "id": "wien141-1nov1721",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 051 right-052 right",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 051 right-053 right",
    "date": "1 Nov 1721",
    "year": 1721,
    "country": "Bavaria",
@@ -344,9 +344,77 @@
    }
   },
   {
+   "id": "wien141-7feb1722",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 028 right-029 right",
+   "date": "7 Feb 1722",
+   "year": 1722,
+   "country": "Bavaria",
+   "route": "Bavarian envoy in Vienna (not named) -> Baron Mallknecht",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 12,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/w141w163/wien141-7feb1722.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by one Claude agent who knew the code, not blind; settled places in verification/w141w163/settled-places.tsv."
+   }
+  },
+  {
+   "id": "wien141-oct1721-jan1722-lines",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 141, images 055 left, 056 left, 030 right",
+   "date": "29 Oct 1721 and 28 Jan 1722",
+   "year": 1721,
+   "country": "Bavaria",
+   "route": "Count Törring (29 Oct 1721), Bavarian envoy in Vienna -> Baron Mallknecht",
+   "places": {
+    "from": "Vienna",
+    "to": "Munich"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 3,
+    "distinct": 3,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/w141w163/wien141-oct1721-jan1722-lines.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA image, 2000 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two copies by one Claude agent who knew the code, not blind; settled places in verification/w141w163/settled-places.tsv."
+   }
+  },
+  {
    "id": "wien163-13jul1726",
    "read": "read in part",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 163, images 095 right-099 right",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 163, images 095 right-104 right",
    "date": "13 Jul 1726",
    "year": 1726,
    "country": "Bavaria",
@@ -359,13 +427,14 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "partial": false
+    "source": "Sheet of the time, images 093 right-094 right, with the clear text of part of the cipher passages.",
+    "partial": true
    },
    "length": {
-    "tokens": 221,
-    "distinct": 94,
+    "tokens": 334,
+    "distinct": 115,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/w141w163/wien163-13jul1726.txt"
@@ -380,7 +449,7 @@
   {
    "id": "wien163-2jul1726",
    "read": "not applicable",
-   "shelfmark": "BayHStA, Gesandtschaft Wien 163, images 006 left-008 right",
+   "shelfmark": "BayHStA, Gesandtschaft Wien 163, images 005 right-008 right",
    "date": "2 Jul 1726",
    "year": 1726,
    "country": "Bavaria",
@@ -399,8 +468,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 357,
-    "distinct": 110,
+    "tokens": 452,
+    "distinct": 115,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/w141w163/wien163-2jul1726.txt"
@@ -534,7 +603,7 @@
   {
    "date": "2026-12-31",
    "kind": "transcription",
-   "what": "Wien 141 (images 032-052) and Wien 163 (095-099): two copies by one agent who knew the code; they agree except at the places listed. Wien 163 images 006-008: one copy with the words of the time.",
+   "what": "Wien 141 (images 028-056) and Wien 163 (095-103): two copies by one agent who knew the code; they agree except at the places listed. Wien 163 images 005-008: one copy with the words of the time.",
    "result": "worked"
   },
   {
@@ -545,7 +614,7 @@
     "language-model scoring",
     "statistical test"
    ],
-   "what": "Wien 141 without image 049, key of moermann1720b frozen before the images were opened: score -2.707 on 256 pairs of neighbours (best of 200 shuffled keys -3.515, of equal length -3.458). The letter of 8 November alone does not pass (-3.216 on 63 pairs; -3.019). Wien 163 images 095, 096, 098, 099, key of this folder: -2.413 on 109 pairs (-3.169).",
+   "what": "Wien 141 without image 049, key of moermann1720b frozen before the images were opened: score -2.707 on 256 pairs of neighbours (best of 200 shuffled keys -3.515, of equal length -3.458). The letter of 8 November alone does not pass (-3.216 on 63 pairs; -3.019). Wien 163 images 095, 096, 098, 099, key of this folder: -2.413 on 109 pairs (-3.169). Images 100-103, added later: -2.323 on 78 pairs (-3.152).",
    "result": "worked"
   },
   {
@@ -554,7 +623,7 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "Seven texts of Wien 141: 253 cipher words, 219 sure. Wien 163, 13 July 1726: 118, 107 sure. outcome.fraction_read stays that of Wien 158.",
+   "what": "Nine texts of Wien 141: 268 cipher words, 233 sure. Wien 163, 13 July 1726: 176, 168 sure, ten of them by the clear text of the time on images 093-094 for values of grade D; 158 without it. outcome.fraction_read stays that of Wien 158.",
    "result": "partial"
   }
  ],
@@ -786,6 +855,38 @@
     "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
+    "doc": "wien141-7feb1722",
+    "label": "To Mallknecht, 7 February 1722",
+    "transcription": "transcription/w141w163/wien141-7feb1722.txt",
+    "decryption": "decryption/w141w163/wien141-7feb1722.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/w141w163/wien141-7feb1722.md",
+    "translation": "reading/w141w163/wien141-7feb1722_en.md",
+    "summary": "A letter that Blankenheim of Cologne wrote to his brother at Vienna on the {coadjutorship}: the Bishop of Münster is sure of the votes, the chapter wants its capitulation confirmed.",
+    "cipher_markup": "**",
+    "cipher_words": 12,
+    "holes": 1,
+    "read_share": 0.916,
+    "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
+    "doc": "wien141-oct1721-jan1722-lines",
+    "label": "To Mallknecht, lines of 29 October 1721 and 28 January 1722",
+    "transcription": "transcription/w141w163/wien141-oct1721-jan1722-lines.txt",
+    "decryption": "decryption/w141w163/wien141-oct1721-jan1722-lines.txt",
+    "language": "fr",
+    "state": "read in part",
+    "reading": "reading/w141w163/wien141-oct1721-jan1722-lines.md",
+    "translation": "reading/w141w163/wien141-oct1721-jan1722-lines_en.md",
+    "summary": "The Emperor and the brief from Rome; a word of Prince Eugene; the affair of Cologne.",
+    "cipher_markup": "**",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+   },
+   {
     "doc": "wien163-13jul1726",
     "label": "To the Elector, 13 July 1726",
     "transcription": "transcription/w141w163/wien163-13jul1726.txt",
@@ -794,12 +895,12 @@
     "state": "read in part",
     "reading": "reading/w141w163/wien163-13jul1726.md",
     "translation": "reading/w141w163/wien163-13jul1726_en.md",
-    "summary": "Saint-Saphorin on Gibraltar, on the Bavarian accession and its twelfth article, and on a court of Vienna that will spin out the treaty.",
+    "summary": "Saint-Saphorin on Gibraltar, on the Bavarian accession and its twelfth article, on a court of Vienna that will spin out the treaty, on money from Spain, and on the end of all {friend}ship between France and Bavaria.",
     "cipher_markup": "**",
-    "cipher_words": 118,
-    "holes": 11,
-    "read_share": 0.906,
-    "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer."
+    "cipher_words": 176,
+    "holes": 8,
+    "read_share": 0.954,
+    "note": "Every word that needs a value given from the context, rests on a figure that is not clear, is supplied or is open counts as a hole. reading_review is left to the reviewer. Ten sure words have a value of grade D confirmed by the clear text of the time (images 093 right-094 right); without them 158 of 176."
    },
    {
     "doc": "wien163-2jul1726",
@@ -810,11 +911,11 @@
     "state": "read in part",
     "reading": "reading/w141w163/wien163-2jul1726.md",
     "translation": "reading/w141w163/wien163-2jul1726_en.md",
-    "summary": "The accession called settled; the concert of the French ambassador; money for the Electors.",
+    "summary": "Points left undecided with the ministers of the Emperor; the accession called settled; the concert of the French ambassador; money for the Electors.",
     "cipher_markup": "**",
-    "cipher_words": 139,
+    "cipher_words": 172,
     "holes": 3,
-    "read_share": 0.978,
+    "read_share": 0.982,
     "note": "The words written above the numbers at the time, joined into sentences; not a reading of this project. reading_review is left to the reviewer."
    }
   ],

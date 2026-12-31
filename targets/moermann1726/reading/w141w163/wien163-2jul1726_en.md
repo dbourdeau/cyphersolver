@@ -1,6 +1,8 @@
-# Count Törring-Jettenbach to the Bavarian envoy in Vienna, Munich, 2 July 1726 (BayHStA, Gesandtschaft Wien 163, images 006 left-008 right), in English
+# Count Törring-Jettenbach to the Bavarian envoy in Vienna, Munich, 2 July 1726 (BayHStA, Gesandtschaft Wien 163, images 005 right-008 right), in English
 
 Working translation by a Claude agent of the text as deciphered at the time. **Bold** = in cipher. {word} = the word above the number is not clear. [word] = corrected. S.A.E. = His Electoral Highness.
+
+As soon as I received the letter Your Excellency did me the honour to write on 29 June, with the dispatch for Mr d'Unertl, I sent the latter to that minister; and Your Excellency should receive H.E.H.'s orders on it, as well as on the other dispatch brought by the courier from Cologne, **and his resolution touching the points that remained undecided in the conferences Your Excellency had with the Emperor's ministers**. I wish with all my heart that Your Excellency **may conclude without longer delay**, but I foresee that **this will still meet with difficulties**.
 
 By my letters from Madrid and The Hague the ministers **of the Emperor** have already declared there that **H.E.H.'s accession to the treaty of Vienna was settled and that the signature would be made at once. Our friends** in that country thought that **the house of Bavaria** was going too fast on this occasion **and that it would do better to temporise**, so as to be able to profit by the conjunctures that time may still bring.
 
