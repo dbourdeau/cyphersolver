@@ -151,4 +151,24 @@ for item, cases, sheng, zhan, own in (("00002-035", 106, (0, 106), (0, 106), ("�
             check(f"{item}, frozen rule {name}, at most 1", k, 1)
     if own:
         test(f"{item}, the rule of {own[0]} on the sheet it was made from (a fit, not a test)", X, NEW[own[0]], own[1])
+
+# part 4: one more sheet that names 勝密, and the missing line of 00011-017
+U = rows(HERE / "pairs_tests_3.tsv")
+for r in U:
+    r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
+check("public numbers of part 4", all(public[r["character"]] <= set(r["n"]) for r in U), True)
+X = [r for r in U if r["item"] == "00003-014" and r["case"] == "1"]
+test("00003-014, the rule of 勝密", X, RULE, (30, 39))
+E = [r for r in X if all((n - 1) // 100 not in SEEN for n in r["n"])]
+check("00003-014, on extrapolated pages", (sum(agrees(r, RULE) for r in E), len(E)), (10, 15))
+for name in ("public code", "東密", "師密", "戰密", "希密"):
+    check(f"00003-014, frozen rule {name}", sum(agrees(r, RULES[name]) for r in X), 0)
+for c, f in NEW.items():
+    check(f"00003-014, exploratory rule of {c}", sum(agrees(r, f) for r in X), 0)
+ADDED = [r for r in U if r["item"] == "00011-017 line 13"]
+OLD = [r for r in T if r["item"] == "00011-017" and r["part"] == "body"]
+test("00011-017 with the added line, the rule of 戰密", [r for r in OLD + ADDED if r["case"] == "1"], RULES["戰密"], (93, 135))
+for what, X, want in (("before", OLD, (131, 178)), ("the added line alone", ADDED, (6, 7)), ("after", OLD + ADDED, (137, 185))):
+    X = [r for r in X if r["d"] >= 3]
+    check(f"00011-017, 戰密, places with three digits or more, {what}", (sum(r["k"] for r in X if agrees(r, RULES["戰密"])), sum(r["k"] for r in X)), want)
 sys.exit(bool(failed))
