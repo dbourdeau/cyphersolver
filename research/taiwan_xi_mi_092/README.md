@@ -24,6 +24,22 @@ Protocol hashed before any image was opened. Bar: at least 0.85, and at least th
 - Table number → character of 希密 from #5761: on 087, 25 of 26 numbers in common have the same character (passed). On the others 11 of 11, 3 of 3, 3 of 3 and 2 of 2, too few for a verdict.
 - The 25 other rules, none adjusted: the public code, 師密, 戰密, 東密, 和密 (two forms of its page table), 新和密, 革密, 新革密, 相密, 帷密, 集密, 平密, 參密, 京密, 達密, a candidate for 中密, and the rules of items 00007-002, -006, -009, -010, -019, -020, -023 and -039.
 
+## A second copy of the two near misses
+
+00005-020 failed by one character and 00002-087 by three. Both were copied again from the images by new readers, under an addendum hashed beforehand: same rule, same cases, same bar, one run each, no third copy. **They were chosen because they had failed; the two sheets that passed were not copied again.** The second copy stands beside the first and does not replace it.
+
+| item | first copy | second copy | misses in both copies | first only | second only |
+|---|---|---|---|---|---|
+| 002-020100-00005-020 | 27 of 32 (0.844), **failed** | 26 of 32 (0.812), best shuffle 0.125, **failed** | 5 | none | 茲 |
+| 002-090101-00002-087 | 156 of 187 (0.834), **failed** | 157 of 188 (0.835), best shuffle 0.021, **failed** | 28 | 先 法 事 | 鬥 政 索 |
+
+- **No verdict changes.** The 25 other rules give 2 characters at most here too.
+- The settled copies differ at 1 place of 73 on 00005-020 (0517, 前 then 茲) and at 23 of 333 on 00002-087. Of these 23, 14 differ in digits only, 6 in the character only, 3 in both:
+  - digits, first then second copy: 總 41?0, 4120; 夏 1065, 106?; 衢 ?940, 5940; 步 2885, 288?; 除 7050, ?050; 學 ???7, ??7?; 得 1429, 1?29; 入 0202, 0204; 屬 21?6, 215?; 因 087?, 0878; 張 1??8, 1688; 事 6107, 0107; without a character 0703, 0203 and 0303, 0?03;
+  - character: 0278 先, 兄; 3064 法, ?; 6632 鄧, ?; 4223 ?, 索; 4224 ?, 票; 8220 ?, 潮;
+  - both: 7645 鬪, 7?45 鬥; 4??5 眄, 6??5 ?; 0451 功, ?451 政.
+- **Analysis:** 33 of the 36 misses of the first copy come back. They are then mostly on the forms, or in a habit that all our readers share; new readers of the same model family cannot tell the two apart. A person's eye could.
+
 ## Why the three tests miss (written after the measures, exploratory)
 
 Over all the bodies, 483 of 566 places agree and 2041 of the 2164 settled digits are the ones the rule gives.
@@ -70,11 +86,15 @@ For each lot two AI readers (Claude) copied separately, with no rule, no table, 
 | 00026-003 | 48 | 24 | 47 | 125 of 125 | 18 |
 | 00026-002 | 62 | 40 | 62 | 181 of 184 | 28 |
 | 00005-020 | 73 | 73 | 71 | 168 of 168 | 42 |
+| second copy: 00005-020 | 73 | 73 | 71 | 168 of 168 | 42 |
+| second copy: 00002-087, p. 2-3 | 199 | 189 | 193 | 715 of 718 | 167 |
+| second copy: 00002-087, p. 4-5 | 134 | 131 | 134 | 531 of 532 | 131 |
 
 - **No person has checked the copies.** The readers are one model family, can share an error, and may know parts of the public code; they were told not to use it.
 - The character stands on the number or beside it, so the numbers were not copied blind to the characters.
 - On the forms written in lines (092, 023, 003, 002) the ink often hides the last digits. A place with three digits settled is an easier case than one with four.
-- The working folder given to the readers had the code name in Latin letters and "092" in its name, and an archive's pencil number is visible on some sheets. They were told to draw nothing from folder names.
+- For the first copy, the working folder given to the readers was named "xi-mi-092" (the code name in Latin letters and an item number), and an archive's pencil number was visible on some sheets. They were told to draw nothing from folder names. For the second copy the folder had a neutral name and the pencil page numbers, stamps and headings were cropped away; a faint modern watermark stayed on the images.
+- One third reader of the first copy created an empty file, `arb_x.py`, outside the working folder, against the instructions. It holds nothing, was left where it is, and played no part in the measures.
 - The images are screen captures of small size.
 
 ## Order of events
@@ -85,6 +105,8 @@ The protocol first covered one item. The others were pointed out while the work 
 2. Addendum 1, adds 00005-023: `a8dab2553060f102bbab06e8bd82bf6d02ab1c795b9ccdfcf86470d60c39952b`.
 3. Addendum 2, joins 00005-023, 00026-003 and 00026-002 in one test, and closes the list: `7e90b03e3557fb7c5fb0c119cd88edb83259032f6cd32ece30490e4a61154af2`.
 4. Addendum 3, opens the list again for 00005-020 alone, as a fifth test: `471f8e1d8e15e2319f800862c941ba7e7890597874bac34ec2f5496ed3a48d6a`.
+
+5. Addendum 4, after the measures and after the first commit, orders the second copy of 00005-020 and 00002-087: `796c5d9de52e7a0d039bf5d88b1cf485958569558dbda9a6b78049de2f4e6cd3`.
 
 These are local hashes with no outside timestamp. The writer opened some of the images to crop them, after the hash of each item, and saw the catalogue's summaries on the captures. He did not copy anything himself.
 
@@ -100,8 +122,9 @@ These are local hashes with no outside timestamp. The writer opened some of the 
 
 - `pairs.tsv`: the pairs sorted by group within each sheet, at least two digits settled, `?` for a digit not settled. `counted` marks the cases of the measures. Common variant forms are written as one character.
 - `key.tsv`: number → character for 希密, whole groups of the body only, 305 rows. **measured** (83 rows): pairs that fit the rule and occur on 092 or 019, the two tests that passed. **exploratory** (222 rows): all the rest, 67 of which do not fit the rule.
-- `replay.py`: recounts the figures of 希密, 戰密, 師密, 東密 and the public code, the misses and the pages. The other rules are not recounted.
+- `pairs_second_copy.tsv`: the same for the second copy of 00002-087 and 00005-020. `key.tsv`, the pages and the counts of misses use the first copy only.
+- `replay.py`: recounts the figures of 希密, 戰密, 師密, 東密 and the public code, the misses, the pages and the second copy. The other rules are not recounted.
 
-The public numbers are those of `targets/sunyatsen/cn.csv` and `tw.csv`, a modern edition. The rule and the first table of 希密 come from #5761, 師密 and 東密 from #5754; neither was on the main branch when this was written, and nothing here needs them to run. The rules of the archive ask whoever quotes to name the source: 國史館 / Academia Historica, Taipei. The sheets were opened with Brice Dudout's own reader's account. No image is included. `research/README.md` is generated and was not rebuilt here.
+The public numbers are those of `targets/sunyatsen/cn.csv` and `tw.csv`, a modern edition. The rule and the first table of 希密 come from #5761, where they were written on 002-020100-00010-008 alone. 師密 and 東密 come from #5754; 東密 is tried further in #5763 and #5764. The code 俊密 of #5763 was not among the rules tried here. None of these was on the main branch when this was written, and nothing here needs them to run. The rules of the archive ask whoever quotes to name the source: 國史館 / Academia Historica, Taipei. The sheets were opened with Brice Dudout's own reader's account. No image is included. `research/README.md` is generated and was not rebuilt here.
 
 Prepared with Claude agents, for Brice Dudout.

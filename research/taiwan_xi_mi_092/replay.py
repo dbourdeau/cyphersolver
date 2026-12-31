@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv and key.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy.tsv and key.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -103,4 +103,17 @@ K = rows(HERE / "key.tsv")
 check("key.tsv: rule_agrees", all((r["rule_agrees"] == "yes") == any(XI(int(n)) == r["group"] for n in r["public_numbers"].split()) for r in K), True)
 print("     key.tsv:", len(K), "rows", dict(Counter((r["rule_agrees"], r["status"]) for r in K)))
 check("key.tsv: measured rows agree with the rule", all(r["rule_agrees"] == "yes" for r in K if r["status"] == "measured"), True)
+
+# the second copy of 087 and 020, made after the failures of the first: beside it, not in its place
+S = rows(HERE / "pairs_second_copy.tsv")
+for r in S:
+    r["n"] = [int(x) for x in r["public_numbers"].split()]
+for test, want, shared, only1, only2 in (("020", (26, 32), 5, "", "茲"), ("087", (157, 188), 28, "事先法", "政索鬥")):
+    X = [r for r in S if r["test"] == test and r["counted"] == "1"]
+    check(f"second copy, {test}, 希密", (sum(map(agrees, X)), len(X)), want)
+    check(f"second copy, {test}: below the bar", sum(map(agrees, X)) / len(X) < 0.85, True)
+    m1 = {r["character"] for r in P if r["test"] == test and r["counted"] == "1" and not agrees(r)}
+    m2 = {r["character"] for r in X if not agrees(r)}
+    check(f"{test}: characters that miss in both copies, in the first only, in the second only",
+          (len(m1 & m2), "".join(sorted(m1 - m2)), "".join(sorted(m2 - m1))), (shared, "".join(sorted(only1)), "".join(sorted(only2))))
 sys.exit(bool(failed))
