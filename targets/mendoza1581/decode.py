@@ -3,14 +3,15 @@ python decode.py          writes decryption_NNN.txt, the key's output line by li
 python decode.py count    checks words_NNN.txt against the key's output and against reading_NNN.md, and prints the counts
 transcription_NNN.txt: line, tab, signs; <...> clear text; / punctuation.
 words_NNN.txt: the key's output cut into words; ? = a hole; ^ = a hole that reads with the sign of another blind reader (doubts_NNN.tsv).
-reading_NNN.md: {clear text}; [word] = a hole: the key gives something else, and the word is the one the sense wants; [107] = a code with no value."""
+{...} in a transcription is a syllable code, such as {fom} or {xul}.
+reading_NNN.md: {clear text}; [word] = a hole: the key gives something else, and the word is the one the sense or the clerk's decipherment wants."""
 import re
 import sys
 import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-LETTERS = ('004', '054', '093')
+LETTERS = ('004', '016', '022', '026', '032', '038', '040', '046', '049', '054', '067', '085', '093', '099', '107', '153', '161', '163', '242')
 SIGN = re.compile(r"^(\.?\d+|[a-zA-Z]|/|\\|-)([+.@e|]?)((?:~v|[`'^v_:])*)(=?)$")
 
 
@@ -26,15 +27,17 @@ def load_key():
 
 def value(t, k):
     """Letters for one sign; '' for clear text or punctuation; None when the key has no value."""
-    if t in ('/', '//') or '~2' in t or t[0] == '<':
+    if t in ('/', '//') or '~2' in t or '~3' in t or t[0] == '<':
         return ''
     if t in k['code']:
         return k['code'][t]
+    if re.match(r'^\d+&$', t):   # a looped bar: the figure itself
+        return t[:-1]
     m = SIGN.match(t)
     if not m:
         return None
     b, line, above, under = m.groups()
-    v = k['base'].get(b + under) or k['base'].get(b)
+    v = k['base'].get(b + under)
     if v is None:
         return None
     if ':' in above:
@@ -74,7 +77,7 @@ def count(n):
     doubts = {tuple(l.split('\t')[:2]) for l in (HERE / f'doubts_{n}.tsv').read_text(encoding='utf8').splitlines()[1:]}
     for name, row in lines(n):
         for i, (t, v) in enumerate(row, 1):
-            v = '_' if v is None else v
+            v = '_' if v is None else v.replace(' ', '')
             spans.append((len(stream), len(stream) + len(v), (name, str(i)) in doubts))
             stream += v
     ws, rd, at = words(n), reading(n), 0
@@ -82,7 +85,7 @@ def count(n):
     assert len(ws) == len(rd), (n, len(ws), len(rd))
     tot = holes = second = disputed = 0
     for w, (r, hole) in zip(ws, rd):
-        raw, size = w.lstrip('?^'), 2 if w == 'V.Md.' else 1    # the code 145* is two words, Vuestra Magestad
+        raw, size = w.lstrip('?^'), 2 if w in ('V.Md.', 'susantidad') else 1    # the codes 145* and 107* are two words each
         assert hole == (raw != w), (n, w, r)
         assert hole or fold(raw) == fold(r), (n, w, r)
         tot += size

@@ -1,6 +1,6 @@
-"""Replay for docs/_replay.py: key.tsv and key-additions.tsv over the three transcriptions, against reading_NNN.md.
+"""Replay for docs/_replay.py: key.tsv and key-additions.tsv over the fourteen transcriptions, against reading_NNN.md.
 decode.py count has already set every word of the reading against the key's output, so a hole is passed as the letters that the key gives there
-and a w: it counts as marked, and the words beside it stay in step. The code 107 has no value and is passed as an unread hole."""
+and a w: it counts as marked, and the words beside it stay in step. A sign with no value is passed as an unread hole."""
 import importlib.util
 from pathlib import Path
 

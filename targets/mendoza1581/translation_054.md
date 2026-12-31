@@ -1,6 +1,6 @@
 # Pedro de Mendoza to Philip II, Genoa, 29 April 1581 (AGS, EST,LEG,1414, no. 54): English translation
 
-{clear text}. [word] = a hole in the Spanish, given here by the sense; [107] = a code with no value.
+{clear text}. [word] = a hole in the Spanish, given here by the sense.
 
 {Since I wrote to Your Majesty on the 18th of this month, the Holy Office carried out the auto it had resolved to hold on the 24th in the church of San Domenico, with a great crowd of people and the attendance of the Signoria, and mine with it, which has given much authority and honour to the business.}
 

@@ -1,6 +1,6 @@
 # Pedro de Mendoza to Philip II, Genoa, 7 January 1581 (AGS, EST,LEG,1414, no. 4): English translation
 
-{clear text}. [word] = a hole in the Spanish, given here by the sense; [107] = a code with no value.
+{clear text}. [word] = a hole in the Spanish, given here by the sense.
 
 A Frenchman has [arrived] here who, with [much] [dissimulation] and diligence, has tried to raise money on [jewels], and has also tried to strike some bargain, offering sureties in Lyon and Venice. He has spoken with two persons of this place. One of [them] has told me in confidence what passed with him. He says the man is Alençon's, and very much in his favour; that he [serves] him in money matters and other business of quality; and that he has been in England several times to give good words to that Queen, to keep her in devotion [to the] [King] his brother and very contrary to Your Majesty's affairs.
 

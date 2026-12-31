@@ -1,6 +1,6 @@
 # Pedro de Mendoza to Philip II, Genoa, 29 April 1581 (AGS, EST,LEG,1414, no. 54): reading, Spanish
 
-{clear text}, read loosely and not counted. [word] = a hole: the key gives something else there (words_054.txt), and the word is the one the sense wants; [107] = a code with no value. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
+{clear text}, read loosely and not counted. [word] = a hole: the key gives something else there (words_054.txt), and the word is the one the sense wants. The spelling is the cipher's; punctuation, capitals, accents, v, j, ç and ñ are added.
 
 {Después de scripto a V. Md. a los 18 deste, puso por obra el Santo Officio el auto que tenía determinado de hazer a los xxiiijº deste en la yglesia de Santo Domingo, con gran concurso de gente y la assistencia de la Señoría, y yo con ella, que ha dado mucha authoridad y honra al negocio.}
 
