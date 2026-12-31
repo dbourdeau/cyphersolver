@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy.tsv and second_copy_differences.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -84,4 +84,29 @@ check("師密, whole groups", count("body", SHI, lambda d: d == 4), (65, 85))
 check("public code, address, three digits or more", count("address", PLAIN, lambda d: d >= 3), (15, 17))
 T = [r for r in P if r["part"] == "body" and r["d"] == 4 and r["table_5761"]]
 check("table of 師密 made from item 00010-053", (sum(r["k"] for r in T if r["character"] in r["table_5761"]), sum(r["k"] for r in T)), (15, 17))
+
+print("second copy")
+Q = rows(HERE / "pairs_second_copy.tsv")
+for r in Q:
+    r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
+F = [r for r in Q if r["case"] == "1"]
+for name, f in RULES.items():
+    check(f"second copy, {name}", (sum(distance(r["group"], r["n"], f) == 0 for r in F), len(F)), (71 if name == "師密" else 0, 95))
+numbers, best = [r["n"] for r in F], 0
+for _ in range(200):
+    rnd.shuffle(numbers)
+    best = max(best, sum(distance(r["group"], n, SHI) == 0 for r, n in zip(F, numbers)))
+print(f"     師密: best of 200 shuffles {best} of {len(F)}")
+three = [r for r in Q if r["part"] == "body" and r["d"] >= 3]
+for what, X, want in (("every place, three digits or more", three, (87, 113)), ("whole groups", [r for r in three if r["d"] == 4], (61, 77))):
+    check(f"second copy, 師密, {what}", (sum(r["k"] for r in X if distance(r["group"], r["n"], SHI) == 0), sum(r["k"] for r in X)), want)
+check("second copy, digits that differ, cases", sorted(Counter(distance(r["group"], r["n"], SHI) for r in F).items()), [(0, 71), (1, 18), (2, 2), (3, 3), (4, 1)])
+T = [r for r in Q if r["part"] == "body" and r["d"] == 4 and r["table_5761"]]
+check("second copy, table of 師密 made from item 00010-053", (sum(r["k"] for r in T if r["character"] in r["table_5761"]), sum(r["k"] for r in T)), (14, 15))
+no_signature = [r for r in E if (r["group"], r["character"]) not in (("088?", "唐"), ("4932", "生"))]
+check("first copy without the two groups of the signature", (sum(distance(r["group"], r["n"], SHI) == 0 for r in no_signature), len(no_signature)), (72, 97))
+V = rows(HERE / "second_copy_differences.tsv")
+check("places that differ between the copies", len(V), 19)
+move = [sum(r[f"agrees_{c}"] in v for r in V) for c in (1, 2) for v in (("yes",), ("yes", "no"))]
+check("they account for the change of the count (88 of 116 to 87 of 113, every place, signature left out)", (88 - move[0] + move[2], 116 - move[1] + move[3]), (87, 113))
 sys.exit(bool(failed))
