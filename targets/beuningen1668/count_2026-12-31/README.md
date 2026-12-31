@@ -1,17 +1,24 @@
-# Letter of 6 April 1668: provisional count with the margin (31 December 2026)
-
-**Provisional.** Words that decide the bar wait for a new blind reader of the margin.
+# Letter of 6 April 1668: count with the margin (31 December 2026)
 
 | 36 cipher words | | |
 |---|---|---|
 | numbers alone (as filed) | 23 | 63.8% |
-| **with the margin, provisional (in `profile.json`)** | **33** | **91.6%** |
+| **with the margin (in `profile.json`)** | **31** | **86.1%** |
+| with the margin and the first 914 | 32 | 88.8% |
 | bar (at most two holes under 40 words) | 34 | |
 
-By the answers to #4889 and #4993 a word counts as read when a clear text of the time gives it on the same sheet. On 26 December, before those answers, the maintainers counted 23 of 36. `RULE.md` was written before the script was run, but with the words known.
+**The text does not pass the 95 percent bar.** By the answers to #4889 and #4993 a word counts as read when a clear text of the time gives it on the same sheet. On 26 December, before those answers, the maintainers had set 23 of 36.
 
-- **Filled (10 word codes):** 510, 1128, 1073, 926 twice, 1028, 270, 1166, 213, 584. Where two codes stand together (1128 1073; 1166 213) the margin gives the words, and the split is ours.
-- **Open (3):** 818, *daer* in one copy and *dat* in the other; the second 914, *heer* or *den?*; the first 914, *Heer* in both copies, but left out by the plan of 26 December.
-- **Same message.** The note stands beside the numbers, word by word, with a dash wherever the letter has clear words. It is not a summary.
-- **Next step.** A new reader without key or text copies 27 word crops and 7 number crops in mixed order, 17 of them controls. The rule (sha256 ce9120dd597d8e19f58cddba9a1b61fd2b0815ce536a9ed0e9a33fb429fdd141) and the list of places (sha256 c9e0ece87a27a4d90c4d799ef6610d2627186cac69f63c032bbbfbbe19ab5f0e) are fixed. The crops are private and not in this folder.
-- **Limits.** AI readers only; no person has checked this. The letter of 9 March is not counted again.
+**A blind reading decides.** A new AI reader, without key or text, copied 27 word crops of the margin and 7 number crops in mixed order, once (`blind_reading.tsv`). The rule was fixed before (sha256 ce9120dd597d8e19f58cddba9a1b61fd2b0815ce536a9ed0e9a33fb429fdd141):
+- the reading is valid if at least 11 of the 13 control words (one letter off at most) and all 4 control numbers are right. All 17 were;
+- a word code counts only if the reader gives the word on file with no doubt mark, and its number, where shown, is read right. Otherwise it is a hole, also if we had counted it before.
+
+**Confirmed (9):** 510 *de koning*, 1073 *resolutelijck*, the second 926 *hij*, 818 *daer*, 270 *haer Ho: Mo:*, 1166 *van de*, 213 *keijser*, 584 *Spanjen*, and the first 914 *heer*. The first 914 is not in the lower figure, because the plan of 26 December left it out.
+
+**Open by the rule (4):** 1128 (*sijn E?d?*), the first 926 (*h?ij*), 1028 (*ondren?*, on file *ordres*), and the second 914 (the word was read *heer*, but the number *91?4*). Some of these doubts are small; the rule was fixed before the reading, so we keep them as holes.
+
+**Files.** `RULE.md` was written before the first run of the script, with the words known. That first count, before the blind reading, was 33 of 36. `count_words.py` reads the margin copies and `blind_reading.tsv`, and writes `words.tsv`.
+
+**Same message.** The note stands beside the numbers, word by word, with a dash wherever the letter has clear words. It is not a summary. Where two codes stand together (1128 1073; 1166 213) the split is ours.
+
+**Limits.** The crops come from the same views as the two copies on file, not from a new photograph; they are private and not in this folder. AI readers only; no person has checked this. The letter of 9 March is not counted again.
