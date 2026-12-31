@@ -7,8 +7,9 @@ Andrew Beling deciphered this diary first (22 December 2026, `../NOTES.md`). We 
 1. **A method**: how the later strokes were taken off and the signs cut out, and a solver that recovers such a key with no crib, no guessed word and no dictionary, from uncertain copies.
 2. **A check of the key** by that different route. The two keys agree on every letter they share.
 3. **Evidence that Allspaugh's cipher was covered up afterwards**: the purple strokes hide the text; they do not correct it. The purple is probably the diarist's own.
-4. **What the diary itself shows** about how and when he used the cipher.
-5. **Ten further lines**, and one letter where our blind key supports Beling against our own reading.
+4. **How the cipher changed**: a different, unread set of signs in 1863, then one key from February 1864 into 1865 with some signs drawn differently as time went on.
+5. **What the diary itself shows** about how and when he used the cipher.
+6. **Ten further lines**, and one letter where our blind key supports Beling against our own reading.
 
 ## 1. From the page to the signs
 
@@ -18,11 +19,13 @@ Andrew Beling deciphered this diary first (22 December 2026, `../NOTES.md`). We 
 
 ![The same for back page 48 of the 1865 diary](purple-lifted-2.jpg)
 
-Each strip shows the line as it is, the purple alone, the pencil alone, and then every sign with and without the purple. A dash marks a purple stroke with no pencil sign under it.
+The top strip of each picture is the library's scan, not altered. The black and purple strips under it are our drawings, worked out from the colours in the scan: the line as it is now, then without the purple, with the letters below.
 
-The purple is told from the pencil by colour. For each point we divide out the paper and ask how much light is taken away in red, green and blue. Grey pencil takes about the same of each; purple takes most from the green and least from the blue. `purple_layer.py` does this for any scan.
+The purple is told from the pencil by colour. For each point we divide out the paper and ask how much light is taken away in red, green and blue. Grey pencil takes about the same of each; purple takes most from the green.
 
-Where purple crosses pencil, what lies under it is lost. The gaps in the "without purple" row are real, and those signs were judged from the strokes that stick out. This is why some letters stay marked as doubtful.
+Where the two cross, a point holds both. There the light taken away is split into so much grey and so much purple, using the two pencil colours measured on the same page, and the grey part is kept. Nothing is filled in from the neighbouring strokes; only loose specks left inside a removed stroke are dropped. `purple_layer.py` does the split for any scan.
+
+It has limits. Where the purple is faint, a little of it stays behind, as on the left of the N in "hadent". Where it is heavy, the pencil under it comes out pale, as in the S and N of the first line. Printed pink rules look like purple to this method.
 
 ### Cutting a line into signs
 
@@ -80,9 +83,11 @@ After that the lines were read by eye with the key, and sense settled some signs
 
 ## 4. The covered-up writing
 
-![First strokes in grey, later strokes in purple](purple-strokes.jpg)
+The first two pictures in section 1 show the purple on two cipher lines. Here it crosses out ordinary writing:
 
-*Iowa Digital Library, pages 19652 and 768166, colours strengthened. "Material in the public domain. No restrictions on use."*
+![The same purple crosses out a line of ordinary writing](purple-strokes.jpg)
+
+*Iowa Digital Library, page 768166, not altered. "Material in the public domain. No restrictions on use."*
 
 On the 25 cipher pages we worked on, 67 of 967 signs carry strokes added on top: 49 in purple, 18 in grey. The purple is on five pages, two of them shown here; the lines on the other three are held back. (`../NOTES.md` counts 421 altered signs of 1,827. The pages and the way of counting differ, and we have not reconciled the two.)
 
@@ -93,7 +98,7 @@ Are the added strokes corrections, a second message, or covering?
 - *Test without any reading.* A key was learnt blind on lines with no added strokes at all. Each altered sign was then scored in its line twice, by its first strokes and by the shape it has with the added ones. The first strokes fit better on **16 of 19** purple signs. About 9 would be expected if the added strokes were the message and about 17 if the first strokes are; simulated p about 0.00003, treating the signs as independent.
 - *A smaller version that can be rerun* is part 2 of `check.py`: 12 of 15 on the lines shown here. Read with the purple included, the lines turn to nonsense: they hold no second message.
 - *No correction found.* No purple stroke mends a word in any line we could read. Some stand alone between letters, where they only add a false sign.
-- *The same purple crosses out a line of ordinary writing* on page 768166 (row 3 of the picture).
+- *The same purple crosses out a line of ordinary writing* on page 768166 (the picture above).
 
 **The grey ones are less certain.** They act the same way where they can be tested (7 of 9 signs, 4 expected if they were the message, p about 0.04), but they could be the same pencil in the same sitting, and at least one is a true slip, struck out and rewritten.
 
@@ -108,19 +113,28 @@ So the likeliest story is that he returned to the diary later, with others in mi
 
 **For anyone reading on:** copy the first strokes, record the added ones apart, and do not let them into the key.
 
-## 5. What the diary around the cipher tells us
+## 5. How the cipher changed
+
+![The signs of 1863, and the signs for T and G in 1864 and 1865](changes.jpg)
+
+- **1863: another set of signs.** The entry of 20 February 1863 ([148014](https://digital.lib.uiowa.edu/node/148014)) has three short lines, about 25 signs, a year before the first line we read. Several are letter-like (B, A, M, J, d) and are not in the later cipher. A few look like later signs (a cross, a single stroke, a bar with marks above and below), but we cannot say that they mean the same. The lines are too short for us to read. They may be an earlier attempt or a separate cipher.
+- **February 1864 into 1865: one key.** The letters keep the same signs. A key learnt blind on the pages of 1864 alone, then applied unchanged to those of 1865, scored above all 200 shuffles of the signs (z about 7). The other way round, a key learnt on the pages from July 1864 on scored above all 200 on those of February to June 1864 (z about 9.6). Both tests use lines that are held back, so they cannot be rerun here. Beling found the same: the values do not change (`../NOTES.md`).
+- **The drawing changes.** In the lines shown here T is mostly a capital I from February to June 1864, and from October 1864 a stem with only the top bar, like a 7. One T of 5 February 1864 already looks like a 7. G has a small bar or hook at the top in February and April 1864, and none from October. Both later forms take fewer strokes. Without its bar G is nearly the same as A, which is one reason the later lines are harder to read.
+
+So a copyist should not expect one fixed shape for each letter over the whole diary.
+
+## 6. What the diary around the cipher tells us
 
 Most of the diary is in plain English: marches, weather, mail, visits, camp jokes. The cipher comes in short asides, often straight after a plain sentence that it finishes or answers.
 
 - **It gathers around the furlough.** The first lines shown here come from February 1864, when he was home in Ohio on veteran's furlough and the days were full of visits and parties: "Supper at Whites", then in cipher "White played"; "A gay time in the evening", then "Chalk line". On 7 March 1865, on the march in the Carolinas, he looks back in plain words, "One year ago today we left home on return from Veteran Furlough", and goes on in cipher: "that what a time we had".
 - **It was quick to write.** One simple sign for each letter, no numbers and no table to look up. He drops letters ("nigt") and spells by ear ("hadent"). That fits a man writing from memory, though it is our inference.
-- **He may have tried another cipher first.** The entry of 20 February 1863 ([148014](https://digital.lib.uiowa.edu/node/148014)) has three short lines in a different set of signs, a year earlier. It is too short for us to read, and more of it would be welcome.
 - **He told one joke twice.** On back page 48 a soldier takes an old lady's last fruit and says, in cipher, "I hadent any". On back page 13 he tells it in plain English, in purple pencil: a soldier opens "the mouth of his lean haversack" under a woman's last apples and says "I havn't any".
 - **He came back to the diary as an editor.** Notes at the back are lettered A, B, C and so on, with the heading "Refer to letters through book for explanation, place & date". Beside a report of a battle he adds in purple that "This was as we got reports". Covering up some of the cipher fits with that: he seems to have been getting the diary ready for other eyes.
 
 The quotations in plain English are from the diary pages at the Iowa Digital Library, read by AI agents and checked against the library's volunteer transcription where there is one.
 
-## 6. Lines shown, and lines held back
+## 7. Lines shown, and lines held back
 
 `signs.tsv` has the 17 lines sign by sign, `decryption.txt` the unedited output of the key, `reading.md` the text with every supplied letter marked. Of these, "Chalk line", "Putnam", "The night of wine", "My ... letters" and "I hadent any" are already in `../reading/passages.md`; the others are new here. They are read in part, not claimed as read.
 
@@ -128,18 +142,18 @@ We worked on 65 lines and read 63 of them, some with gaps. **48 are held back**,
 
 ## For the site page
 
-`docs/allspaugh1864.html` shows no picture, because Iowa's pages could not be fetched when it was made. `lead.jpg` can fill that place: it is a crop of the diary itself, with the later purple strokes above and without them below.
+`docs/allspaugh1864.html` shows no picture, because Iowa's pages could not be fetched when it was made. `lead.jpg` can fill that place: it is a crop of the diary itself, with our drawing of it under the scan.
 
-![A line of the diary with the purple strokes, and with them taken off](lead.jpg)
+![A line of the diary, and our drawing of it without the purple](lead.jpg)
 
-- **Caption**: The cipher line of 10 February 1864. Above, as it is on the page, with purple strokes drawn over the signs later; below, the same line with the purple taken off by its colour.
-- **Credit**: University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library, page 19652 (public domain); purple removed by zoomequipd
+- **Caption**: The cipher line of 10 February 1864. Above, the scan, with purple strokes drawn over the signs later; below, our drawing of the same line without the purple, and the letters.
+- **Credit**: University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library, page 19652 (public domain); drawing by zoomequipd
 - **In one sentence**: Someone, probably the diarist himself, went back over some of the cipher in purple pencil to hide it, and the text under the purple can still be read in part.
 
 The manifest line, once the picture is copied to `docs/`:
 
 ```python
-'allspaugh1864': ('allspaugh1864_lead.jpg', 'The cipher line of 10 February 1864. Above, as it is on the page, with purple strokes drawn over the signs later; below, the same line with the purple taken off by its colour.', 'University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library, page 19652 (public domain); purple removed by zoomequipd'),
+'allspaugh1864': ('allspaugh1864_lead.jpg', 'The cipher line of 10 February 1864. Above, the scan, with purple strokes drawn over the signs later; below, our drawing of the same line without the purple, and the letters.', 'University of Iowa Libraries, Special Collections, MsC0008, Iowa Digital Library, page 19652 (public domain); drawing by zoomequipd'),
 ```
 
 The entry's `rights` line would then need to say that this crop is reproduced.
@@ -154,8 +168,8 @@ The entry's `rights` line would then need to say that this crop is reproduced.
 | `key.tsv`, `blind_key.tsv` | the key, with the names used in `../key.tsv`; the table learnt blind from the 48 lines |
 | `letter_triples.npz` | letter-triple counts from four novels (Austen, Edgeworth, Melville, Bryant; NLTK's Gutenberg texts) |
 | `decryption.txt`, `reading.md` | output of the key; the reading |
-| `purple_layer.py` | takes the purple off a scan |
-| `purple-lifted-1.jpg`, `purple-lifted-2.jpg`, `cutting.jpg`, `letters.jpg`, `purple-strokes.jpg` | the pictures |
+| `purple_layer.py` | splits a scan into grey pencil and purple, also where they cross |
+| `purple-lifted-1.jpg`, `purple-lifted-2.jpg`, `cutting.jpg`, `letters.jpg`, `purple-strokes.jpg`, `changes.jpg` | the pictures |
 | `lead.jpg` | a lead picture for the site page |
 
 Sign names: a base shape, then in brackets the marks the copyist saw on it (`S2[xm]`: two slashes crossed in the middle). `key.tsv` describes the shapes.
