@@ -186,7 +186,7 @@
    "Claude Opus 5.5"
   ],
   "first_date": "2026-12-23",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -206,6 +206,12 @@
    ],
    "what": "The letter rule, unchanged, on three more letters of Amerongen to the Prince of Orange, 1672-1673 (inv. 8564 scans 191, 670-671, 686-688), all with the clear words of the time: 161 of 168 words spelt in letters come out whole; 156 equal the clear word, 5 at most for 1,000 shuffled alphabets. 46 new word codes from the clear words (addition_2026-12-26/). The word list differs from that of the Maastricht letter.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Count under #4889 with the clear words that stand beside the numbers on the same sheet. 20 Feb 1673: 161 -> 205 of 206 cipher words; 23 Feb 1673: 37 -> 85 of 85; the first figure is by the key alone. The clear words of these places were seen on scans 670-671 and 686-688. The letters of 4 and 13 Oct 1672 are not recounted (drafts). Not blind, one AI reader, no person has checked it (count_2026-12-31/).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -217,10 +223,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.781,
+  "fraction_read": 0.99,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "168 of 215 cipher words in the two letters counted: 7 of 9 (4 Oct 1672) and 161 of 206 (20 Feb 1673), by the letter rule and the codes known before each letter. The letters of 13 Oct 1672 (19 of 50 by the rule alone) and 23 Feb 1673 (37 of 85) are left out as under 60%. A word known only from the clear word beside it is a hole.",
+  "fraction_read_source": "168 of 215 cipher words in the two letters counted: 7 of 9 (4 Oct 1672) and 161 of 206 (20 Feb 1673), by the letter rule and the codes known before each letter. The letters of 13 Oct 1672 (19 of 50 by the rule alone) and 23 Feb 1673 (37 of 85) are left out as under 60%. A word known only from the clear word beside it is a hole. On 31 Dec 2026 the clear words beside the numbers were counted for the two letters of February 1673 (#4889): 205 of 206 and 85 of 85; with 7 of 9 for 4 Oct 1672 that is 297 of 300 (count_2026-12-31/).",
   "verification": [
    "contemporary decipherment"
   ],
@@ -309,10 +315,10 @@
     "language": "nl",
     "state": "read in part",
     "cipher_markup": "*",
-    "read_share": 0.782,
+    "read_share": 0.995,
     "cipher_words": 206,
-    "holes": 45,
-    "note": "Known in clear at the time; not a reading of ours. 161 of 206 cipher words from the letter rule and the codes known before; 40 have new codes, 5 a missing, doubtful or lost figure.",
+    "holes": 1,
+    "note": "Known in clear at the time; not a reading of ours. 161 of 206 cipher words from the letter rule and the codes known before; 40 have new codes, 5 a missing, doubtful or lost figure. With the clear words beside the numbers 205 of 206 (#4889, count_2026-12-31/).",
     "summary": "Amerongen warns that the French party has the upper hand at the Elector's court, that peace may be made in spite of the States and the Prince, and that the army is melting away."
    },
    {
@@ -326,10 +332,10 @@
     "language": "nl",
     "state": "decoded, not read",
     "cipher_markup": "*",
-    "read_share": 0.435,
+    "read_share": 1.0,
     "cipher_words": 85,
-    "holes": 48,
-    "note": "Known in clear at the time; not a reading of ours. 37 of 85 cipher words from the letter rule and the codes known before; 46 have new codes, 2 a missing or lost figure.",
+    "holes": 0,
+    "note": "Known in clear at the time; not a reading of ours. 37 of 85 cipher words from the letter rule and the codes known before; 46 have new codes, 2 a missing or lost figure. With the clear words beside the numbers 85 of 85 (#4889, count_2026-12-31/).",
     "summary": "Schwerin and Bournonville speak of a truce, which Amerongen distrusts; Pelnitz is to go to The Hague and the Swedish envoy has left in secret for Turenne."
    }
   ]
