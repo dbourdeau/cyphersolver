@@ -61,7 +61,8 @@ The Kirkuk catalogue (Arabic) was downloaded and not searched. `NouveauxManuscri
 
 ## Left
 
-- Unswept, dated books in Hatch: Vat. sir. 16, 18, 20, 28, 37, 103, 108, 123, 135, 136, 145, 161, 163, 168; Borg. sir. 13, 118, 148 (online).
+- Second pass over the dated books in Hatch: the last pages of Vat. sir. 16, 18, 37, 108, 123, 135, 136, 145 and 161 seen on contact sheets: ordinary Syriac, no cipher signs (f. 201r of Vat. sir. 37 is a list with letter numerals).
+  Vat. sir. 163 and Borg. sir. 13: the last images are blank leaves, so their text was not seen. No manifest: Vat. sir. 20, 28, 103, 168. Borg. sir. 118 and 148: see the end of this file.
 - No manifest on digi.vatlib.it (404): Vat. sir. 33, 78, 80, 94, 126; Borg. sir. 1, 63.
 - Also from here: the key page in Vat. sir. 96, and Scher's page for Borg. sir. 63 when the image host opens.
 - Not reachable: vhmml.org, gallica.bnf.fr, iiif.archive.org (closed after 403); British Library leaves (no online images found).

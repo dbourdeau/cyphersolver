@@ -86,17 +86,20 @@ Searched for number alphabets and letter substitution on amulets: two web search
 Cowley's *Samaritan Liturgy*, Nutt, Barton and the Leipzig Islamic catalogue. No substitution cipher was found; Barton's "cipher" is the
 Abisha tashqil.
 
-Gaster's essay "Samaritan Phylacteries and Amulets" (*PSBA* 1915-17; *Studies and Texts* I, p. 387 ff.): the English part was not
-reached. Archive.org has volumes II and III; volume I is only in a copy of 1971 without open text, and *PSBA* 37-39 was not found.
+Gaster's essay "Samaritan Phylacteries and Amulets" (*PSBA* 1915-17; *Studies and Texts* I, p. 387 ff., `studiestextsinfo11gast`) was read in OCR after the first pass.
 **The Hebrew text of the amulet is in volume III** (`studiestextsinfo31gast`, reprinted from *PSBA*, March 1916), and was read in OCR:
 
 - Bible verses, divine names and prayers in plain Hebrew and Aramaic.
 - The 72 names of three letters (`והו ילי סיט עלם` ...), the known series from Ex. 14:19-21.
 - Ex. 15:16 written with its words in reverse order, a known practice in amulets.
 - The alphabet, whole, in pieces and growing by one letter at a time.
-- Five or so rows of letters without word division on the amulet's pp. 20-21, for example `יהיהאשאהיהבלכבאיבבנונהבאהב` (OCR). **Not explained here.** They may be
-  first letters of verses, parts of the divine name or filler. No Hebrew Bible text could be reached to test that, and Gaster may explain them
-  in the English part. So they are no find.
+- Five or so rows of letters without word division on the amulet's pp. 20-21, for example `יהיהאשאהיהבלכבאיבבנונהבאהב` (OCR). **Gaster explains them**
+  (I, pp. 396-402 and his note on lines 299-312): letters of the divine names run together, groups of three letters from Ex. 14:19-21 (76 for the
+  Samaritans, 72 for the Jews), and Bible verses cut to their first letters. No cipher message.
+- He says that Samaritan writers also exchanged letters by atbash and albam, but only to vary the name of God (p. 396). He gives no enciphered text.
+- He points to one amulet "written wholly in this mystical alphabet", from the Sabbatian sect of Salonica, published with a reading by
+  Danon in the *Journal asiatique*, 1910, pp. 331-341. Not opened; an alphabet worth copying for other amulets.
+
 Cambridge Add. 1899,
 fragment 6 (a specimen of secret writing) is already in `research/sweep_2026-11-15_wave15_arabic2/`.
 
@@ -117,5 +120,5 @@ fragment 6 (a specimen of secret writing) is already in `research/sweep_2026-11-
 2. If roll 17 is still unread there, ask the National Library of Russia for an ultraviolet or infrared photograph of column 2.
    Von Gall quotes the shelfmark as Φ I 4. The water damage makes an ordinary photograph of little use: he had already
    enlarged one.
-3. Read *Studies and Texts* I, p. 387 ff., for Gaster's account of the letter rows, and test them against the first letters of Pentateuch verses.
+3. Danon's article of 1910, for its alphabet.
 4. The pages of Barb. or. 1 and Vat. sam. 2 not seen: unlikely to give anything, for the reasons above.

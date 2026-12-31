@@ -43,6 +43,9 @@ Zograf 94 (1653), Ljubljana Lyceum 8 f. 267v (1599), Vienna slav. 127 f. 219 (16
 
 ## What is left
 
-- From here: Starine X; the rest of the Rad volumes on archive.org; adding Starine and Hilandarski zbornik to the word scan. Štefanić, Milčetić, Kopitar and the Hilandar catalogues of Bogdanović and Matejić were not found or not opened.
+- Second pass: all 16 Starine files on archive.org (volume X included) and about 85 texts of the *Rad* (most volumes 1-270) were searched for tajnopis, tajna bukvica, kriptogr-, šifra and like words. New hits:
+  a secret note in a Slavonic miscellany, f. 103b, printed in Starine IX with Daničić's reading (Glasnik XI 172); a secret word in manuscript A of a chronicle, printed as signs there and treated in Glasnik XI and XXV;
+  ciphered dispatches of Girolamo Lando (1622, Starine 10) and of Castaldo to King Ferdinand (1551, Rad 49-54), printed or cited in clear. **No unread cipher.** The OCR of these volumes has no Cyrillic letters at all, so the word scan cannot be run on them.
+- Štefanić, Milčetić, Kopitar and the Hilandar catalogues of Bogdanović and Matejić were not found or not opened.
 - Not online by these routes: Kostić, Glas 92 (1913); Conev II (1923), except its lists; Yatsimirskij 1921; Stojanović V-VI. They come first for every row above.
 - Host not allowed: palaeobulgarica.eu, scripta-bulgarica.eu.
