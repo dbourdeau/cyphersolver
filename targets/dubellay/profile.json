@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "DECODE R3688 crop IMG_R3688_I22625_P2 (p21_signs.txt)",
     "image_quality": "good",
-    "notes": "194 signs measured with _check_profile.py --measure --drop-first (lines labelled L0-L7); 191 with an established value. A first count of 167 skipped line 6, which opens with the sign '='."
+    "notes": "194 signs measured with _check_profile.py --measure --drop-first (lines labelled L0-L7); 191 with an established value. A first count of 167 skipped line 6, which opens with the sign '='. 31 Dec 2026: all 194 have a value; the three open signs of line 7 are nulls, skipped by the decipherer of 22 June."
    }
   },
   {
@@ -52,14 +52,14 @@
     "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 420,
     "unit": "symbols"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Gallica fr. 3078 pp. 25-27",
     "image_quality": "fair",
-    "notes": "Used only to align signs with the interlinear reading to re-derive the key."
+    "notes": "Pages 1-2 transcribed 14 Nov 2026 (252 signs), page 3 on 31 Dec 2026 (168 signs), with the decipherer's interlinear in view; not checked by a person."
    }
   },
   {
@@ -81,14 +81,14 @@
     "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 2243,
     "unit": "symbols"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Gallica fr. 3078 pp. 113-117",
-    "image_quality": "fair",
-    "notes": "Only the first cipher lines of p. 113 read sign by sign, as an independent check."
+    "image_quality": "good",
+    "notes": "31 Dec 2026: all the cipher of the four pages. One AI pass, with Le Grand's text at hand; not checked by a person."
    }
   },
   {
@@ -396,15 +396,15 @@
    "transcription"
   ],
   "class": "already solved",
-  "fraction_read": 0.99,
+  "fraction_read": 1.0,
   "grades": "unknown",
   "verification": [
    "contemporary decipherment",
    "independent clear copy"
   ],
-  "notes": "16 June 1529 block: 194 signs, 192 with an established value (99.0%; 191 of 194, 98.5%, before the smudged sign of line 7 was taken as the a cup on 14 Nov 2026), all plaintext words read and matching Scheurer; in line 7 two signs have no value and one is a probable null. Catalogue item found already solved; R4229 (30 June 1529) also in print. Open question: the boxed cross is 'madame Marguerite' on p. 21 (Scheurer) but lined up with 'le Cardinal' on p. 113; one sign or two not settled. 22 Oct 2026, reading audit: the 22 Oct 1529 entry is decoded, not read (its ciphered opening is not in the repository); class kept: Scheurer prints it.",
+  "notes": "16 June 1529 block: 194 signs, all with an established value since 31 Dec 2026 (192 on 14 Nov 2026), all plaintext words read and matching Scheurer; three signs of line 7 are nulls, which the 22 June interlinear skips. Catalogue item found already solved; R4229 (30 June 1529) also in print. The boxed cross with loops of p. 21 ('madame Marguerite', Scheurer) and the box on a crossed stem of p. 113 ('le Cardinal') are two different signs (seen side by side, 31 Dec 2026). 22 Oct 2026, reading audit: the 22 Oct 1529 entry is decoded, not read (its ciphered opening is not in the repository); class kept: Scheurer prints it.",
   "fraction_read_method": "measured",
-  "fraction_read_source": "p21_signs.txt (192 of 194 signs with an established value, 0.990; the 16 June block only). Recounted 14 Nov 2026 after the smudged sign of line 7 was adopted as a; 191 of 194 (0.985) before.",
+  "fraction_read_source": "p21_signs.txt (194 of 194 signs with an established value; the 16 June block only). 31 Dec 2026: the three open signs of line 7 are nulls (22 June interlinear); 192 of 194 on 14 Nov 2026.",
   "credits": [
    {
     "who": "legrand",
@@ -415,7 +415,7 @@
    {
     "who": "scheurer",
     "role": "key or decipherment used",
-    "note": "Correspondance du cardinal Jean du Bellay t. I (1969): 16 June 1529 block p. 41 and 22 Oct 1529 opening pp. 111-112; confirmed and completed the reading",
+    "note": "Correspondance du cardinal Jean du Bellay t. I (1969): 16 June 1529 block p. 41 and 22 Oct 1529 opening pp. 111-112; confirmed and completed the reading; pp. 58-59 (30 June) already prints amoureux",
     "date": "1969"
    },
    {
@@ -437,7 +437,7 @@
    {
     "who": "chikchikchak",
     "role": "verification",
-    "note": "30 June 1529 transcribed and read from the leaf; 22 Oct 1529 opening read through (with Claude Opus 5.6)",
+    "note": "16, 22 and 30 June, 17 Oct 1529 transcribed in full and read from the leaf; 22 Oct 1529 opening read through (with Claude Opus 5.6)",
     "date": "2026-12-31"
    }
   ],
@@ -452,10 +452,18 @@
      "https://books.google.com/books?id=eNw8AAAAIAAJ"
     ],
     "summary": "Jean du Bellay, bishop of Bayonne, to Montmorency from London, 16 June 1529: the clear text is about the bishopric he hoped for and a move against him; the cipher block advises, if his earlier counsel is followed (to pretend that Madame had not gone to conclude, and that Margaret of Austria, being there, had by importunity had a power sent for), to have that power dated from that time and from the place where the King will be (the Cambrai peace negotiation). Deciphered here from the leaf; Scheurer (1969) prints the same text.",
-    "note": "Scheurer's edition (1969) is a modern publication, linked (Google Books snippet view), not copied.",
+    "note": "Scheurer's edition (1969) is a modern publication, linked (Google Books snippet view), not copied. 31 Dec 2026: the last open signs are nulls; every sign has a value.",
     "language": "fr",
     "translation": "texts/16jun1529_en.md",
-    "read_share": 0.989
+    "read_share": 1.0,
+    "reading_review": {
+     "reader_kind": "model",
+     "independent": false,
+     "grade": "A",
+     "by": "claude-opus-5-6",
+     "date": "2026-12-31",
+     "note": "The block is one coherent sentence and agrees with Scheurer (1969) no. 12. Not an independent check."
+    }
    },
    {
     "doc": "22jun1529",
@@ -463,37 +471,55 @@
     "label": "22 June 1529, fr. 3078 leaves numbered 23-25, Gallica views 25-27 (Le Grand III pp. 327-332)",
     "decryption": "ref/legrand3_p318_330.txt",
     "summary": "Du Bellay to Montmorency from London, 22 June 1529, with the Court decipherer's word-by-word interlinear reading on the leaf; printed by Le Grand, Histoire du divorce III (1688) pp. 327-332, and used here to re-derive the key.",
-    "note": "Decryption = OCR of Le Grand 1688 (the letter is at pp. 327-332 of the file, which holds other letters too). 14 Nov 2026: texts/22jun1529_transcription.txt transcribes the cipher passages of the first two pages only (Gallica views 25-26, 16 lines, 252 signs; a single AI transcription, not checked by a person, made with the decipherer's interlinear in view); the nine cipher lines of the third page (view 27) are not transcribed.",
+    "note": "14 Nov and 31 Dec 2026: texts/22jun1529_transcription.txt transcribes all the cipher passages (420 signs; AI transcription, not checked by a person, made with the decipherer's interlinear in view). The reading is Le Grand's text; the nine cipher lines of the third page were compared with the leaf and agree.",
     "language": "fr",
     "reading": "texts/22jun1529_reading.md",
     "translation": "texts/22jun1529_en.md",
-    "read_share": 0.998
+    "read_share": 0.998,
+    "reading_review": {
+     "reader_kind": "model",
+     "independent": false,
+     "grade": "A",
+     "by": "claude-opus-5-6 (the model that made the reading)",
+     "date": "2026-12-31",
+     "note": "The sentences hold together; doubtful and supplied places are marked. Not an independent check."
+    }
    },
    {
     "doc": "17oct1529",
     "label": "17 Oct 1529, fr. 3078 pp. 113-117 (Le Grand III pp. 369-375)",
     "transcription": "texts/17oct1529_transcription.txt",
-    "decryption": "ref/legrand3_p330_400.txt",
-    "summary": "Du Bellay to Montmorency from London, 17 Oct 1529, on Wolsey's fall (\"j'ay esté voir le Cardinal en ses ennuis\"); printed by Le Grand III pp. 369-375 from a deciphered copy (Clair. 330 f. 71); the first cipher lines were deciphered here on the leaf as a check of the key.",
-    "note": "Transcription covers only the first cipher lines of p. 113 (NOTES section 5); the rest of the four pages is not transcribed (project work). Decryption = OCR of Le Grand 1688, pp. 369-375 of the file.",
+    "decryption": "texts/17oct1529_reading.md",
+    "summary": "Du Bellay to Montmorency from London, 17 Oct 1529, on Wolsey's fall (\"j'ay esté veoir le cardinal en ses ennuiz\"); printed by Le Grand III pp. 369-375 from a deciphered copy (Clair. 330 f. 71). All the cipher was read here from the leaf: it restores words Le Grand lost (\"luy ay couppé la broche\") and fills his one blank (l'empereur, proposed).",
+    "note": "31 Dec 2026: 2243 signs, all with a value. The clear opening and close are still Le Grand's text. Differences are listed in the reading. Scheurer t. I (1969) not seen for this letter.",
     "language": "fr",
     "reading": "texts/17oct1529_reading.md",
     "translation": "texts/17oct1529_en.md",
-    "read_share": 0.999
+    "read_share": 0.997,
+    "cipher_words": 592,
+    "holes": 2,
+    "reading_review": {
+     "reader_kind": "model",
+     "independent": false,
+     "grade": "A",
+     "by": "claude-opus-5-6 (the model that made the reading)",
+     "date": "2026-12-31",
+     "note": "The sentences hold together; doubtful and supplied places are marked. Not an independent check."
+    }
    },
    {
     "doc": "30jun1529",
     "label": "30 June 1529, fr. 3040 f. 68 (R4229; Le Grand III pp. 333 ff.)",
     "decryption": "texts/30jun1529_reading.md",
     "summary": "Du Bellay to Montmorency from London, 30 June 1529: Suffolk's mission to France, Henry VIII \"quelque peu amoureux\" and afraid that the Pope will revoke the commission, Wolsey's attempt to stop the embassy, and a plan to delay the English letters to Rome by blaming a courier's broken foot. Printed in clear by Le Grand III pp. 333 ff. (with blanks) and summarised in L&P IV 5742; read here from the leaf.",
-    "note": "31 Dec 2026: transcribed from the original (842 signs, 18 of them from the sign-by-sign copy Clair. 329 f. 139); replaces the text taken from Le Grand 1688. Differences from Le Grand are listed in the reading. Scheurer t. I (1969) not seen.",
+    "note": "31 Dec 2026: transcribed from the original (842 signs, 18 of them from the sign-by-sign copy Clair. 329 f. 139); replaces the text taken from Le Grand 1688. Compared with Scheurer t. I (1969) pp. 58-59, who already prints \"amoureux\"; he has Anne Boleyn where L&P IV 5742 has Norfolk.",
     "language": "fr",
     "reading": "texts/30jun1529_reading.md",
     "translation": "texts/30jun1529_en.md",
-    "read_share": 0.99,
+    "read_share": 0.995,
     "transcription": "texts/30jun1529_transcription.txt",
     "cipher_words": 199,
-    "holes": 2,
+    "holes": 1,
     "reading_review": {
      "reader_kind": "model",
      "independent": false,
@@ -538,14 +564,9 @@
     "detail": "Scheurer t. I (1969) pp. 111-112 prints the passage; not seen in full."
    },
    {
-    "item": "30 June 1529: euvre doubtful; Norfolk's sign rests on L&P IV 5742; amoureux to be compared with Scheurer",
-    "blocker": "needs-physical-access",
-    "detail": "Scheurer t. I (1969) not seen; it can be borrowed on archive.org (correspondancedu0000remy) with an account."
-   },
-   {
-    "item": "22 June 1529, third page (fr. 3078 view 27): nine cipher lines not transcribed",
-    "blocker": "workable",
-    "detail": "The image is reachable and carries the decipherer's interlinear reading."
+    "item": "30 June 1529: one person sign, Norfolk (L&P IV 5742) or Anne Boleyn (Scheurer 1969 p. 58)",
+    "blocker": "too-short",
+    "detail": "The sign occurs once; it differs from Anne's sign of 17 Oct 1529. A second occurrence in another letter of this cipher would settle it."
    }
   ]
  }
