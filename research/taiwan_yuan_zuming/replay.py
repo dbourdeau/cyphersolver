@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv and key.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy.tsv and key.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -53,14 +53,14 @@ FROZEN = lambda n: None if ((n - 1) // 100 % 2, (n - 1) % 10) in LATE else FULL(
 
 fits = lambda g, w: w is not None and all(a in ("?", b) for a, b in zip(g, w))
 agrees = lambda r, f, numbers=None: any(fits(r["group"], f(n)) for n in (numbers or r["n"]))
-P = rows(HERE / "pairs.tsv")
-for r in P:
+P, P2 = rows(HERE / "pairs.tsv"), rows(HERE / "pairs_second_copy.tsv")
+for r in P + P2:
     r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
 public = defaultdict(set)
 for name in ("cn.csv", "tw.csv"):
     for r in rows(SUN / name, ","):
         public[r["character"]].update(int(x) for x in r["code"].split())
-check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P), True)
+check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P + P2), True)
 
 rnd = random.Random(1)
 
@@ -93,6 +93,17 @@ for r in body:
 check("misses by digits in conflict", sorted(clash.items()), [(1, 14), (2, 2), (3, 1), (4, 4)])
 for part, want in (("address", (16, 21)), ("signature", (5, 6))):
     check(f"public code, {part}, two digits or more", places([r for r in P if r["part"] == part], RULES["public code"]), want)
+
+# the second copy of the second half
+learned = {r["character"] for r in half(1)}
+new = lambda X: [r for r in X if r["new_in_half_2"] == "1"]
+check("no case of either copy is a character of the first half", learned & {r["character"] for r in new(P) + new(P2)}, set())
+check("same characters counted in both copies", {r["character"] for r in new(P)} == {r["character"] for r in new(P2)}, True)
+test("second copy: candidate, new characters of the second half", new(P2), FROZEN, (36, 39))
+check("second copy: candidate as frozen, all places", places([r for r in P2 if any(FROZEN(n) for n in r["n"])], FROZEN), (49, 55))
+check("second copy: with its last units digits, all places", places(P2, FULL), (60, 68))
+tally = lambda X: Counter({(r["group"], r["character"]): sum(q["k"] for q in X if (q["group"], q["character"]) == (r["group"], r["character"])) for r in X})
+check("places that differ between the copies", sum((tally(half(2)) - tally(P2)).values()), 5)
 
 K = rows(HERE / "key.tsv")
 table = {(r["part"], int(r["public"])): r["written"] for r in K}

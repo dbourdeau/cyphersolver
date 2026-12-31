@@ -1,8 +1,8 @@
-# Telegram 002-020100-00002-046 (袁祖銘, 20 November 1926, 學密): no known rule fits; a new renumbering, written on one half, just passes on the other
+# Telegram 002-020100-00002-046 (袁祖銘, 20 November 1926, 學密): no known rule fits; a new renumbering, written on one half, passes on the other in two copies (34 and 36 of 39)
 
 國史館 / Academia Historica, Taipei, volume 002-020100-00002 (series 革命文獻). The catalogue gives 袁祖銘 as sender, 蔣中正 as addressee, 20 November 1926. The form announces 180 words. On its two pages of groups (3 and 4) a decoder of the time wrote one Chinese character on or beside each four-digit group, so the sheet holds both the cipher and its plaintext.
 
-**In one line.** Thirty rules written earlier for other telegrams, frozen and applied without adjustment, all **fail**: at best 1 of 106 characters. A new rule, written on the first half of the sheet and counted once on the second, gives **34 of 39** new characters (0.872; best of 200 shuffles 0.077; bar 0.85). It passes **with less than one case to spare**, 33 of 39 would have failed, and the test is exploratory. It is given as a candidate, to be tried on another telegram.
+**In one line.** Thirty rules written earlier for other telegrams, frozen and applied without adjustment, all **fail**: at best 1 of 106 characters. A new rule, written on the first half of the sheet and counted once on the second, gives **34 of 39** new characters (0.872; best of 200 shuffles 0.077; bar 0.85). It passes **with less than one case to spare**: 33 of 39 would have failed. A second blind copy of that half gives **36 of 39** (0.923). The test is exploratory. The rule is given as a candidate, to be tried on another telegram.
 
 ## The name of the code
 
@@ -37,9 +37,36 @@ Planned in the protocol for the case where every frozen rule fails. The body was
 | tables filled by program, no formula for the pages | 17 of 25 (0.680) | 0.040 | **failed** |
 | candidate rule, hashed before its count | **34 of 39** (0.872) | 0.077 | **passed, by less than one case** |
 
-- **The second half was used twice**, first by the program, then by the rule. The writer knew the score 17 of 25 before writing the rule, not the cases.
-- The writer had seen the whole images while cropping them, and remembered one pair of page 4 (省, 1713). 省 stands in the first half too, so it is not among the 39 cases.
+- **The second half was used twice**, first by the program, then by the rule. The writer knew the score 17 of 25 before writing the rule, not the cases. The second copy below counts the same half again.
+- The writer had seen the whole images while cropping them, **with the notice of the archive site beside them** (sender, and a one-line summary of the message). So the subject of the text was known before the rule was written. The writer also remembered one pair of page 4 (省, 1713). 省 stands in the first half too, so it is not among the 39 cases.
 - All places of the second half that the rule covers: 47 of 55 (0.855).
+
+## Second blind copy of the second half
+
+The rule had passed by less than one case, so the half it was counted on was copied again. The protocol had said no second copy; this departs from it, after the result was known. Addendum 2, hashed before the images were opened again: `dfd54a6ae6c4d03e1534f39dd3f18b844ac1809a4a2e745f4c8078b6c45535a7`. Three fresh readers, same rule, same bar, one recount, no third copy. The second half stands wholly on page 4 (68 places), so page 3 was not copied again; the characters of the first half are those of the first copy.
+
+| new characters of the second half | first copy | best shuffle | second copy | best shuffle |
+|---|---|---|---|---|
+| **rule as frozen, without the six late digits** | **34 of 39** (0.872) | 0.077 | **36 of 39** (0.923) | 0.103 |
+| verdict | passed, by less than one case | | **passed, with two cases to spare** | |
+| with the six units digits added after the measure (not a test: they come from this half) | 44 of 51 (0.863) | 0.078 | 46 of 51 (0.902) | 0.078 |
+| all places the frozen rule covers, no verdict | 47 of 55 | | 49 of 55 | |
+
+The same 39 characters are counted in both. Five places of 68 differ:
+
+| first copy | agrees | second copy | agrees |
+|---|---|---|---|
+| 5274 革 | no | 8274 革 | yes |
+| 1716 盼 | no | 171? 盼 | yes |
+| 3853 我 | units digit not covered | 385? 我 | units digit not covered |
+| 512? 唐 | yes, not a case | 5122 唐 | yes, not a case |
+| 5779 何 | no, not a case | 5779 行 | no, not a case |
+
+- **盼 is not a confirmation**: it agrees now because its last digit is no longer settled. Without it the second copy gives 35 of 39, which also passes.
+- 革 turns on one digit, 5 or 8, which the third reader called ambiguous.
+- 周 5770, 防 8047 and 總 3811 miss in both copies.
+- Neither copy was corrected from the other or from the rule. `key.tsv` and the figures of the other sections stay those of the first copy.
+- The two copies share the same images and the same family of models. They are not independent evidence.
 
 ## The candidate rule
 
@@ -89,7 +116,10 @@ Two AI readers (Claude) for each page copied separately, with no rule, no table,
 
 - The character often covers the last digit of its group. In the body 90 places have a whole group settled, and 130 have three digits or more; one of these has 粵, which is not in the public tables used here.
 - The character stands on its number, so the numbers were not copied blind to the characters. Some characters were recognised partly from the sense.
-- The signature on the sheet gives the sender's name, so the readers of page 4 saw it there.
+- Second copy, page 4 only, 74 places outside the signature: same group 67, same character 70, whole groups in both copies identical 55 of 56, 9 places read by the third.
+- The signature on the sheet gives the sender's name, so the readers of page 4 saw it there in the first copy. In the second it was covered.
+- The folder given to the readers of the first copy was named `taiwan-copie-k7`: no sender and no item number, but the word Taiwan. The second had a neutral name.
+- A pale watermark with the name of the account holder runs across the images. It could not be removed without touching the digits; the readers were told to ignore it.
 - 並, 并, 併 and similar variant forms are treated as one character with several public numbers, which gives that character more than one chance.
 - **No person has checked the copies.** The readers are one model family, can share an error, and may know parts of the public code; they were told not to use it.
 
@@ -105,6 +135,7 @@ Protocol `469bc4e5b14ce3df9f453e6a1ac5d909288652e3feb17fce75e60423acdb5bbe`; not
 ## Files
 
 - `pairs.tsv`: the pairs sorted by group within each part, at least two digits settled, `?` for a digit not settled. `case` marks the 106 cases of measure 1, `new_in_half_2` the 39 of measure 2. Common variant forms are written as one character.
+- `pairs_second_copy.tsv`: the second half in the second copy, in the same form.
 - `key.tsv`: the candidate rule, with the places that support each line. Everything in it is exploratory.
 - `replay.py`: recounts the figures. Twenty-five of the 30 frozen rules, the rule learned by program and the trial on other folders are not recounted.
 
