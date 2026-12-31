@@ -70,3 +70,22 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 ## Credit and AI disclosure
 
 Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
+
+## Independent verification (31 December 2026)
+
+Performed an independent blind verification (kubafracek, with Google Gemini in Antigravity) against the UNM Digital Repository PDF for FAPECFT item 506 (`11,767,312` bytes, 83 pages, SHA-256 `8ef8e9c5fdde9293a59923a1d59c6064577c2de68e233118e7bfc29437a28d5f`, matching `source_pdf_sha256` in `telegrams/5767/control.json`), rendering fols. 30–31 (PDF pp. 30–31) at 300 DPI.
+
+- **Blind transcription freeze & collation:** Transcribed all 241 active 2-digit cipher groups and interspersed cleartext across fols. 30–31 before opening `telegrams/5767/transcription.txt`, `key.tsv`, or `reading.md` (`blind_transcription.txt` SHA-256 `66bc4f1783cfc57eba804003dcecf19639b53a89167c8408ec5ffaabb4468f41`). Comparison confirmed **240/241 exact matches (99.6%)**, with the single discrepancy at token #59 (run 2, `atropellos`, fol. 30 line 6), which the blind read had flagged as `84? [could be 34]`. Applying `OHQT` resolves it unambiguously to `34` (`o`, `atropellos`; `84` would give `y`, `atropyllos`). Both other signs corrected on 15 Dec 2026 (`39` and overstruck `05` on fol. 31 line 1) were read correctly on the blind pass. No change to transcription, key, or reading.
+- **Palaeographic observations on the scans (300 DPI + 4x crops):**
+  - **Run 2, token #59 (`34`, fol. 30 line 6, `atropellos`):** Rather than simply "clearly typed" as noted above, the left side of the `3` crosses the diagonal edge of the FAPECFT watermark and appears faint, explaining why both the first pass and the unkeyed blind pass flagged `84`/`34`.
+  - **Run 5, struck-out group (fol. 30 line 12):** Between `34` and `54` (`inmediato remedio`), an earlier 2-digit group (possibly `54`) is cancelled with two diagonal slashes/parentheses across it; omitted from the active cipher stream.
+  - **Run 6, heavily overstruck group (fol. 30 line 13):** Immediately after `de donde` and before `93 13` (`han tenido`), a heavily overstruck 2-digit group (showing flat-bottomed `2`s over rounded `8`/`9` strokes, illegible) precedes the active run.
+  - **Run 1, first token `94` (fol. 30 line 2):** The `4` is struck over another digit (resembling `7` or `1`); a faint dot also follows `26` (`26.`).
+  - **Fol. 30 cleartext details:** Punch hole partially obscures `de` in `C. Juárez, mayo 9 [de?] 1916.`; aborted mistyped word `[hi/hn]` before `han` in `estos hechos [hn] han` (line 9); overstruck `p` with two dots over `a` in `pära` (line 11).
+  - **Fol. 31 line 1:** Small brown foxing speck between `50` and `74` (not a period).
+- **Key, decode, replay, and statistical verification:**
+  - `key.tsv` matches the pure 4-row wraparound `OHQT` table (`01–26`, `27–52`, `53–78`, `79–99/00`: **100/100** signs). All 8 runs (`241/241` tokens, `71` distinct types, `44/44` cipher words) decode verbatim to `telegrams/5767/decryption.tsv` and `reading.md`.
+  - `telegrams/5767/frozen/SHA256SUMS`: both `TRANSCRIPTION.txt` and `FITTED.json` match LF-normalized SHA-256 digests (target `replay.py` trips on its raw hash check because this Windows checkout uses CRLF).
+  - `docs/_replay.py murguia1916 --check` passed: `45/45` words (`100.0%`, counting `+s` of `llegada+s` separately from the 44 cipher words), `241/241` units (`100.0%`), `0` marked, `0` unmarked, `0` dropped, `0` unread (`reproduces (every difference marked)`).
+  - `docs/_validate.py murguia1916` reproduced **`verdict: pass`**: `241` read tokens (`71` types, `3.39` tokens/type, `238` letters, model `es-modern`), reading `-1.942` (polyphony `0.0`), random keys `-7.050` (`sd 0.360`, `max -6.016`, `z 14.2`, `p 0.005`, `n=200`), shuffled refit `-3.113` (`sd 0.057`, `max -3.018`, `z 20.6`, `p 0.1429`, `n=6`), annealer power `-2.966`.
+  - `verify_controls.py` was not re-run here (requires external Project Gutenberg texts); `control.json` confirms `train=155`, `reserve=86`, `OHQT` leading by `91.81` nats, `0/199` choice-adjusted exceedances.
