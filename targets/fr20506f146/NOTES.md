@@ -3,24 +3,37 @@
 Gallica ark:/12148/btv1b525047581, view 295. Source gallica.bnf.fr / BnF. The image is not included here.
 
 ## What was known
-- **The cipher is not a new break.** Torbjörn Andersson solved it in 2017 on BnF Français 2988, f. 1 (Klaus Schmeh's blog, https://scienceblogs.de/klausis-krypto-kolumne/2016/05/17/wer-loest-diesen-verschluesselten-brief-aus-dem-franzoesischen-nationalarchiv/).
-- Satoshi Tomokiyo printed that letter, dated 20 April, and wrote that "Another letter in the same cipher is found in BnF fr.20506, f.146" (https://cryptiana.web.fc2.com/code/misplaced.htm). He suggested Mary, Queen of Scots, as the possible recipient.
+- **The cipher is not a new break.** Torbjörn Andersson solved it in 2017 on BnF Français 2988, f. 1 (comment on Klaus Schmeh's blog, https://scienceblogs.de/klausis-krypto-kolumne/2016/05/17/wer-loest-diesen-verschluesselten-brief-aus-dem-franzoesischen-nationalarchiv/).
+- Satoshi Tomokiyo printed that letter, dated 20 April, completed the key, and wrote that "Another letter in the same cipher is found in BnF fr.20506, f.146" (https://cryptiana.web.fc2.com/code/misplaced.htm). He suggested Mary, Queen of Scots, as the possible recipient.
 - We found these pages only after our own key had been frozen and measured. We found no published reading of f. 146. The article by Lasry, Biermann and Tomokiyo (Cryptologia, 2023) could not be opened, so a reading there is not ruled out.
 
-## Key
-The nine letter values given in the 2017 comment that we could compare (a, b, d, e, i, n, r, s, y) agree with ours. The sister letter supports four word signs:
-- `a:` the person addressed ("Majesty" in both readings).
-- `i:` "your sone i:" there, so the King, son of the person addressed.
-- `B`, the crossed square, the writer. It closes the date in both letters.
-- `5`, there the man who has promised to inform the Queen; here he "uil declar" more, so perhaps the bearer.
+## Key against the sister letter
+`sister_letter.tsv` compares every value. The twenty letters of Andersson's key all agree with ours. Tomokiyo's additions, checked by us on the image of that letter, settle three points (he gives the first two with a question mark):
+- T is q and also b: "be" is a regular reading.
+- The open omega is i and also a: "sal" and "mai" are regular readings, not slips.
+- The sign at 8.23 is x, not c as in our frozen key: "axtiome", still with a letter too many.
 
-N (with) and P (quhilk) are read by sense, with help from the same page. T is q before u and b in two words, as Tomokiyo saw in the other letter.
+The person addressed (`a:`), that person's son (`i:`) and the writer (the crossed square) have the same functions in both letters. The words themselves (Majesty, King, I) remain probable. In the sister letter the crossed square takes third-person verbs, so "the writer" may be nearer than "I". `quhilk` and `with` fit two places each there; for `with` a third place is unclear. The sister letter says nothing about `=:`, `t:`, `m` and the first two unread drawn signs.
 
-## Who and when
-The text itself says that the person addressed has a realm, that the King is her or his son, that the nobles rose about 1 April, and that some nobles are already abroad. Mary, Queen of Scots, writing after her son became king in July 1567 and before her death in February 1587, fits this. The writer is not named. The year is not established. April 1584, when Scottish lords rose in the name of the King's freedom, is worth testing, but we have no proof; the news would then have to concern the days before the seizure of Stirling later that month.
+## Same writer, same affair
+By eye the hand is the same, and so is the plan: gather in France the nobles who are banished or about to be, then make their peace with the son. On 20 April the writer says that he was refused leave to kiss the hand of the person addressed, that he has asked her pardon in public, and that enemies work against her son "under colour of religion". He speaks of "this realme" in a way that suggests he was in England. So the two letters are very probably eight days apart.
+
+## Year and writer: a hypothesis, not an attribution
+**For April 1584 and Archibald Douglas, then in London.** Two letters of Mary to the French ambassador Castelnau de Mauvissière are in print (Labanoff, *Lettres, instructions et mémoires de Marie Stuart*, vol. 5, letters of 26 and 30 April 1584):
+- 26 April: she does not want Douglas to go to Scotland now; the overtures he made to the ambassador in favour of the rebels come too late; she is content with his declaration of innocence.
+- 30 April: Douglas had proposed to deal with the earls of Angus, Mar and Gowrie to win them back to her; against her advice he persists in going to Scotland.
+
+That is the plan of f. 146: the nobles' peace, and the writer's journey to Scotland. The ambassador would suit the person who informs her (`5`). The writer's wish that the King should send him "hither" would also suit Douglas, later the King's envoy in London.
+
+**Against, or open.**
+- Neither letter names its writer, a noble or a place other than Scotland and France, and we have not compared the hand with a letter by Douglas.
+- Printed calendars put the open rising later than "about the first of this moneth": Gowrie was taken in mid-April and Stirling seized after that. Labanoff does mention an assembly called at St Johnston (Perth) for the end of March.
+- Other years were weighed only in summaries: 1578 (Morton's fall, with Stirling taken in late April) and 1583 (the King in the hands of the Ruthven lords, hardly "strongar partie") fit less well; we found no rising in April 1585.
+
+Neither letter was found in Thorpe's *Calendar of State Papers relating to Scotland*, in the *Hatfield Calendar*, vol. 3, or in the *Spanish Calendar*, vol. 3, by keyword and by date. The *Calendar of Scottish Papers*, vol. 7, for April 1584 is behind a paywall and was not read; nor was the *Foreign Calendar*, vol. 18.
 
 ## Unread
-The first four signs; `m` (18); `=:` and `t:` (21), perhaps persons who are to intercede with "your auin frendis"; `$` (23), blotted; the five struck signs at the end.
+The first four signs; `m` (18); `=:` and `t:` (21), perhaps persons who are to intercede with "your auin frendis"; `$` (23), blotted, but also present in the sister letter; the five struck signs at the end.
 
 ## Places on the image worth a second reader
-4 or = at 3.26 and 4.10 (monet4e, t4e); T at 9.28 and 12.26; the blotted 34.31 (realme); 8.23 (axiome); w at 31.7; 25.29, where sal is written sil.
+4 or = at 3.26 and 4.10 (monet4e, t4e); the blotted 34.31 (realme); 8.22-8.24 (axiome); `=:` and `t:` at 21.

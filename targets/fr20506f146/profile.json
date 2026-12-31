@@ -7,7 +7,7 @@
    "id": "fr20506_f146r",
    "read": "read in part",
    "shelfmark": "Paris, Bibliothèque nationale de France, Français 20506, f. 146r (Gallica btv1b525047581, view 295)",
-   "date": "12 April, no year; between 1568 and 1586 if the person addressed is Mary, Queen of Scots",
+   "date": "12 April, no year; perhaps 1584 (hypothesis, see NOTES.md)",
    "year": "unknown",
    "country": "unknown",
    "route": "not named -> perhaps Mary, Queen of Scots",
@@ -41,7 +41,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Key: Torbjörn Andersson, 2017, on Français 2988, f. 1; Tomokiyo, Cryptiana, misplaced.htm, names f. 146 as the same cipher. No reading of f. 146 found.",
+   "where": "Key: Torbjörn Andersson, 2017, on Français 2988, f. 1, completed by Satoshi Tomokiyo, Cryptiana, misplaced.htm, who names f. 146 as the same cipher. No reading of f. 146 found.",
    "found": "after reading",
    "used": true
   },
@@ -59,7 +59,7 @@
   {"date": "2026-12-31", "kind": "solver", "technique": ["simulated annealing", "language-model scoring"], "what": "Lines 1-26 with Italian, French, Spanish and Latin models.", "result": "failed"},
   {"date": "2026-12-31", "kind": "solver", "technique": ["simulated annealing", "language-model scoring", "contextual inference"], "what": "Lines 1-26 with an English model, added after the four others failed: running Scots at once; a few values then adjusted by sense on the same lines.", "result": "worked"},
   {"date": "2026-12-31", "kind": "control", "technique": ["statistical test"], "what": "Key frozen, lines 27-36 deciphered once: -2.660 per letter against -5.009 for the best of 200 shuffled keys.", "result": "worked"},
-  {"date": "2026-12-31", "kind": "verification", "technique": ["key matching"], "what": "Comparison with the letter in the same cipher printed by Tomokiyo: nine letter values agree; the word signs for the person addressed, the King, the writer and perhaps the bearer behave alike.", "result": "worked"}
+  {"date": "2026-12-31", "kind": "verification", "technique": ["key matching"], "what": "Comparison of every value with the letter in the same cipher (Français 2988, f. 1; Andersson 2017, Tomokiyo 2021): twenty letters agree; T = b and open omega = a are established; our c at 8.23 is corrected to x. The person addressed, the son and the writer have the same signs.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -67,23 +67,23 @@
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key came out of lines 1-26 alone. The 2017 solution of the same cipher was found only afterwards; it then helped with the word signs.",
   "contribution": ["transcription"],
-  "fraction_read": 0.801,
+  "fraction_read": 0.812,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "count.py on reading_words.txt: 222 of 277 words sure; 35 probable, 7 restored and 13 unread are not counted",
+  "fraction_read_source": "count.py on reading_words.txt: 225 of 277 words sure, three of them through the sister letter; 28 probable, 11 restored and 13 unread are not counted",
   "first_break": false,
   "verification": ["key confirms", "historical consistency"],
   "credits": [
-   {"who": "tomokiyo", "role": "prior solution", "note": "printed the sister letter with Torbjörn Andersson's 2017 solution and saw that f. 146 is in the same cipher", "date": "2021-03-24"},
+   {"who": "tomokiyo", "role": "prior solution", "note": "printed the sister letter with Torbjörn Andersson's 2017 solution, completed the key (T = b, open omega = a, x) and saw that f. 146 is in the same cipher", "date": "2021-03-24"},
    {"who": "dudout", "role": "solution", "note": "transcription, independent key and reading of f. 146 (with Claude agents)", "date": "2026-12-31"}
   ],
   "gaps": [
    {"item": "line 21, two word signs (=: and t:)", "blocker": "workable", "detail": "persons who are to intercede; a third letter in this cipher could settle them"},
    {"item": "first four and last five signs", "blocker": "workable", "detail": "perhaps nulls; the last five are struck through"},
-   {"item": "signs m and $", "blocker": "workable", "detail": "once each"}
+   {"item": "signs m and $", "blocker": "workable", "detail": "once each here; $ also stands once in the sister letter"}
   ],
   "texts": [
-   {"doc": "fr20506_f146r", "label": "Letter of 12 April, f. 146r", "transcription": "transcription.txt", "decryption": "decryption.txt", "reading": "reading.md", "translation": "translation.md", "language": "sco", "state": "read in part", "cipher_words": 277, "holes": 13, "read_share": 0.801}
+   {"doc": "fr20506_f146r", "label": "Letter of 12 April, f. 146r", "transcription": "transcription.txt", "decryption": "decryption.txt", "reading": "reading.md", "translation": "translation.md", "language": "sco", "state": "read in part", "cipher_words": 277, "holes": 13, "read_share": 0.812}
   ],
   "key_file": "key.tsv",
   "provenance": "mixed"
