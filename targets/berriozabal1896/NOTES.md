@@ -35,9 +35,20 @@ A second copy, made before this folder was opened, agrees in all 125 numbers. Th
 
 Copy and check: Brice Dudout, with Claude agents. No person has compared the numbers with the scans.
 
+## The same key in 1910: UDLAP folio 2672
+
+Status of this telegram: read. 12 cipher words, 0 holes: 8 by the key alone, 4 completed with the clear minute of the time (rule of issue #4889).
+
+President Porfirio Díaz to General Lauro Villar, Matamoros, 27 July 1910 (Universidad de las Américas Puebla, *Archivo Porfirio Díaz, Telegramas 1910*, folio 2672). Díaz asks
+Villar to put off a journey until further notice. The table comes from the pencil letters of folio 4448, and its 25 numbers in common with `key.tsv` all have the same letter.
+The clear minute is folio 2649, already cited in [trevino1910](../trevino1910/NOTES.md) (Andrew Beling, PR #5221) as the draft of folio 2671. The test fixed beforehand failed.
+Table, test, doubts, gaps and escalation: [dudout/udlap2672/NOTES.md](dudout/udlap2672/NOTES.md). Texts: `texts/2672_*`. Work by Brice Dudout, with Claude agents (PR #5656); `key.tsv` is not changed.
+
 ## Transcription doubts
 
 - p1l6, the first 47 - read: 47; checked: image, decode; clear on the form, one number too many.
+- `##` (folio 2672, line 5, place 10) - read: no value; checked: image, decode; blotted, probably struck out, first digit 6
+- 9? (folio 2672, line 5, place 11) - read: i; checked: image, decode; retouched, 7 possible
 
 ## Who read it before
 
@@ -46,6 +57,8 @@ No reading found. The archive's card says *Legajo sin traducción* (contributor'
 ## Remaining gaps
 
 - None in the text; one superfluous number on the form.
+- Folio 2672, 16 = y, 17 = y and 23 = h - blocker: workable; supported by the clear minute only, each seen once. 19 = g is given by folios 4516 (PR #5666) and 3796 (PR #5667)
+- Folio 2672, the blotted group - blocker: illegible; no word depends on it once the minute is counted
 
 ## Escalation
 
