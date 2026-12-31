@@ -71,7 +71,7 @@ def rows(data=None):
                             cells=[r.get(f, '') for f in fields(cols)], line=line_of(sec, r),
                             slugs=set(re.findall(SITE_RE + r'([a-z0-9_-]+)\.html', where)),
                             folders=re.findall(r'targets/([\w.-]+)/', where),
-                            dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
+                            dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/-]+?)/\)', where))))
     return out
 
 

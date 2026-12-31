@@ -1,21 +1,13 @@
-# R5515: English
+# DECODE R5515: Tiberto Brandolini to Francesco Sforza, Fossa, 13 February [1453]: English translation
 
-Most illustrious prince and most excellent lord, ... ser Cristoforo [...], ser Francesco, my chancellor, came back this
-past night from the friend, who, to settle [things with] messer Francesco [...], has with full commission [the] money to
-bring [...] finished. [In answer] one of my servants has come [...] with him, to give [...]. From all I see it seems
-needful to find a way to live [...] with very great danger to himself [...], where they tell me the whole country has
-finished [...] in the end [...]. As for going on the Urbino enterprise, of those words of the [...]. [He] will
-understand, but to be able to have your backing and favour generously [...] I can [stay] little time in this country
-for want of fodder [...] done with [...] for me the company; though I am sending ser Francesco back to understand
-[...]; he will have [...] with messer Francesco. He was out on the return, from whom I believe I shall have full [...]
-sent by him, so that, being [...], you should come back [...] to your presence. To conclude openly, it will be
-necessary, having this thing [clear], it seems to me. To make [...] servant [...] a treaty, though first to put [them]
-into decline. Your enemies [...] will bring lord Guglielmo to your wishes [...] those [...] was [...] of that [...]
-raving with [...]. As [...] I write [I believe I] have foundation [...] with your [...]. And yet to punish them [...]
-to them [...] time, to do everything to help [...] to limit and set their [...] in the end in the place where [...]
-your state, to rest myself [...]. Italy [...] little secure [...] lord [...] complains of it [...] to great relief
-[...] gives a sign [...] the decision [...] which more [...] a year more [...] importance, it seems to me, the
-father-in-law [...] it will please you, and to result in great [...] the exaltation of your state [...] by letters
-[...]; it seems to me [right] to tell you. I shall wait for my coming [...], but openly [...] to clear it up. I hope
-it will have good effect, following the business of the friend [...]. I send to Your Lordship. [...] the villa of
-Fossa, 13 February [1453]. [...] (Signature in cipher, not read.)
+Working translation by Mikael Hammarlind, with Claude (issue #5636, CC BY 4.0). `[...]`: lost or not read. `(?)`: sense not sure. Other words in `[ ]` are supplied, or stand in clear in the letter. The year is not written. No person who reads the Italian of the time is known to have checked it.
+
+Most illustrious prince and most excellent lord. Ser Cristoforo Botto and ser Francesco, my chancellor, came back last night from the friend. He is waiting for messer Francesco Zorzo, who is on his way with full commission to re-engage both him and me, and so has not given me a settled(?) answer; he has kept one of my servants with him, to let me know everything at once. Yet, since he knows that he lives in very great danger by staying there, they tell me that he has wholly resolved to break away and join with me, to go on the enterprise of Urbino and of those parts, provided he hears that he can count amply on your backing and favour and that of the Signoria of Florence.
+
+I cannot bide my time in this country, for want of fodder and because of the constant pressing to break up my company. So I am sending ser Francesco back to learn what he will have negotiated with messer Francesco Zorzo; on his return I believe I shall have a full mandate from him. That being so, I shall come openly into your presence to conclude whatever is needed.
+
+If this succeeds, I think I do you three services at one stroke. First, it puts your enemies into decline; lord Guielmo will be brought back(?) from Venice to your wishes; and likewise those of Correggio. I am not raving about this: when I speak with you, you will see how well founded what I write is.
+
+And if your appetite were nonetheless to punish them, put it off to another time, and do everything to turn away the big dog; for if this succeeds, now is the time to limit him and set his borders in such a place that not only will Lombardy rest under your state, but all Italy could live secure.
+
+Lord, I have in mind a very fine, great and outstanding design and course; the more I examine it, the more important it seems to me. It will surely please you, as it will bring greatness and exaltation to your state and to the Signoria of Florence. But I do not think it right to tell it by letter. I shall wait until I come to you(?), and make it plain to you openly. I hope it will have good effect, following the friend's affair. I commend myself to your lordship. From the villa of Fossa, 13 February [1453]. Your servant Tiberto Brandolini.

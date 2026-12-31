@@ -165,4 +165,6 @@ A second blind pass at the viewer's maximum zoom, with the rules hashed before e
 
 - `xiangmi_039/`: 0005-039 is in the code 相密 and 0005-038 is its clear copy: 248 pairs (205 established) and a table of pages. The key measure on a held-out part failed on coverage. Not a reading.
 - `zhanmi_018/`: 0005-018 is in the code 戰密. A formula gives a character for 77 of 85 body groups. A first check ended in a tie, which counts as a failure; a second one passed. A proposal, not a reading.
-- `check_fair_copies/`: the 革密 rule against the fair copies of 0049-058, -059, -060 and -062: 90 to 97 % of the comparable places agree. No text is read there.
+- `check_fair_copies/`: the 革密 rule against the fair copies of 0049-058, -059, -060 and -062: 90 to 97 % of the comparable places agree. No text is read there. A blind re-reading, which did not reach its 95 % bar, is in `ADDENDUM-blind-reread.md` there.
+- `xingemi_rule/`: a rule for the code 新革密 (172 of 197 counted places), and the 革密 rule on 0048-040 (149 of 158). For 0005-037 it gives a proposal, not a reading.
+- `telegrams_0041/`: 0041-031 follows the 革密 rule in 46 of 53 pairs. The test of the second half of 0041-022 in the public code failed (5 of 52); the 新革密 formula with digits 3 and 4 exchanged gives 73 of 84 there, seen only afterwards.

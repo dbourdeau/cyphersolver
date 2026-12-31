@@ -31,7 +31,7 @@ General Alfredo Ricaut, Nuevo Laredo, to Carranza, Veracruz, 9 January 1915: AHS
 - **The key is the one Prabal Gupta found from the telegrams of 17 May 1915 to Nuevo Laredo** (rows starting Y, U, A, Q). The office sheet played no part in finding it, so it is an outside check: 242 of 255 numbers give the letter the office wrote. Of the 13 others, 7 are letters the office left out or spelled otherwise (three of them *oro*) and 6 are slips of the sender or the telegraphist, listed in [words_ricaut_1915-01-09.tsv](words_ricaut_1915-01-09.tsv).
 - **The key was in use by 9 January 1915**, four months before the telegrams it was found from. The Laredo cable of 4 January names it, as received, "clav cicular Ricaut".
 - **50 is r** in five clear places here; a sixth, cramped at a line end, could be 50 or 30, and r fits the word (*hacer*). This settles the one number on which the two readings of the Laredo cable differ (issue #3298).
-- **Count: 36 of 40 cipher words straight from the key (90%).** *mill[ó]n, urgent[e], re[c]hasados* and *entrad[a]s* each need a mended letter. The office sheet has the first three words, which makes 39 of 40 with it. Read in part.
+- **Count: 36 of 40 cipher words straight from the key (90%).** *mill[ó]n, urgent[e], re[c]hasados* and *entrad[a]s* each need a mended letter. The office sheet has the first three words, which made 39 of 40 with it. Under the rule of `count-3112/` (at most two letters off) it is 38 of 40 (95.0%), and *urgent[e]* and *entrad[a]s* stay holes. Read.
 - **The office left out one cipher word.** Its text ends "carece de entrada"; the telegram goes on 17 20 17, *oro*: the customs house has no income in gold.
 
 [Reading](reading_ricaut_1915-01-09.md) · [English](translation_ricaut_1915-01-09.md) · [output of the key](decryption_ricaut_1915-01-09.txt) · [numbers](transcription_ricaut_1915-01-09.txt) · [office sheet](office_copy_ricaut_1915-01-09.txt) · `python decode_ricaut.py --check`
@@ -216,3 +216,16 @@ Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools 
 | `*_denegri_1915-05*`, `decryption_1.32.1_1915-05-18.txt`, `decode_denegri.py` | Denegri's cable of 15 May 1915: letters, output of the key, word table, reading, English, the office sheet; 1.32.1 with the eleven pairs; and the script that checks them |
 | `*_obregon_1915-04*`, `decode_obregon.py` | the two telegrams of Obregón of 23 and 30 April 1915: numbers, output of the key, word table, readings, English, the office sheets, and the script that checks them |
 | `*_ricaut_1915-01-09.*`, `decode_ricaut.py` | the telegram of 9 January 1915: numbers, output of the key, word table, reading, English, the office sheet, and the script that checks them |
+
+## Four telegrams counted with their office decipherments (31 Dec 2026)
+
+By the answer to #4889 (29 Dec 2026) a word spoilt by the cipher clerk counts as read when it stands in a clear copy of the same message. The office sheets are the decipherments of these four telegrams, typed in 1915. Rule, holes, script and table: [count-3112/](count-3112/README.md). The counts by the key alone, in the sections above, stand.
+
+| Telegram | Cipher words | Key alone | Key or office sheet | Holes left |
+|---|---:|---:|---:|---|
+| Ricaut, 9 January | 40 | 36 (90%) | 38 (95.0%) | urgente, entradas |
+| Obregón, 23 April | 10 | 7 (70%) | 10 (100%) | |
+| Obregón, 30 April | 36 | 28 (78%) | 34 (94.4%) | situación, solucionarse |
+| Denegri, 15 May | 11 | 8 (73%) | 11 (100%) | |
+
+The figures for the ten telegrams of Fondo CDLXXX do not change: no decipherment of the time is known for them.

@@ -108,3 +108,30 @@ Gaps of these telegrams:
 - 11891 p. 191: 3 of 11 words not settled - blocker: no-key-material; no clear copy of the telegram was found in the file, so nothing settles the slips or the numbers without a value.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5240): the find, the copies and the readings.
+
+## A second telegram of 6 April 1878 (issue #5671)
+
+Added on 31 December 2026 from issue #5671 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_12749.md) · [English](translation_12749.md) · [numbers](transcription_12749.txt) · [word by word](words_12749.tsv) · [check](decode_12749.py)
+
+Another text than the long telegram of the same day above: 32 numbers. The clear copy (p. 44) agrees, but it has *amaga* where the numbers give *amehaza*. Both mean "threatens". *Amenaza* with one wrong number (25 for 35) is likely, but it is counted as not settled.
+
+The answer of the ministry, 9 April, stands on the same page and on p. 46.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12749 p. 45](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12749.pdf#page=45) | Hipólito Charles | Saltillo, 1878-04-06 | p. 44 | 32 | 6 | 5 | 0 | 1 |
+
+Together: 32 numbers, 6 cipher words, 5 from the key, 0 more from the clear copies, 1 not settled.
+
+Words that the key does not give exactly (in brackets what the key gives):
+
+- 12749 p. 45: *amenaza* (amehaza) - not settled
+
+Checks:
+
+- The key was run over all the signs by script (decode_12749.py --check): the counts are in the table.
+- 12749 p. 45: compared with the scan in the review by an AI agent: all 32 numbers and the clear copy. Clear copy: p. 44.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched.
+- Page 46 was not opened in the review.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5671): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).

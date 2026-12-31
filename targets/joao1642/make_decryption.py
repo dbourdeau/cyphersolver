@@ -17,7 +17,7 @@ def run(src, dst, pick, dec, head):
         for t in text.split():
             toks.append(t if t.startswith('[') or t in ('ft', '(+)', '⊕', '|') else dec(t.strip('|?,.;')))
         out.append(f'{label}: ' + ' '.join(toks))
-    open(dst, 'w', encoding='utf8').write('\n'.join(out) + '\n')
+    open(dst, 'w', encoding='utf8', newline='\n').write('\n'.join(out) + '\n')
     print(dst, len(out) - 2, 'lines')
 
 def tagged(line):   # 'L<n>:' lines (letters 44, 49, 56, 153)
@@ -26,8 +26,9 @@ def tagged(line):   # 'L<n>:' lines (letters 44, 49, 56, 153)
 
 run('cipher_l09.txt', 'decryption_l09.txt', lambda l: None if l.startswith('#') or not l.strip() else ('N', l),
     decode, 'Letter 9 (m0020): decryption of the NORMALISED cipher word lists')
-run('cipher_l13.txt', 'decryption_l13.txt', lambda l: (lambda m: (m.group(1), m.group(2)) if m else None)(
-    re.match(r'^([ABC]|D\d\d): (.*)$', l)), decode, 'Letter 13 (m0024-m0025): runs A-C and run D (lines D01-D22)')
+# letter 13 (31 Dec 2026): one line per manuscript line; ? (doubtful) dropped, an unread sign (.) shown as *
+run('cipher_l13.txt', 'decryption_l13.txt', lambda l: (lambda m: (m.group(1), m.group(2).replace('?', '').replace('.', '*')) if m else None)(
+    re.match(r'^([ABCD]\d\d): (.*)$', l)), decode, 'Letter 13 (m0024-m0025): lines A01-C14 and D01-D23')
 run('transcription_l44.txt', 'decryption_l44.txt', tagged, decode, 'Letter 44 (m0066)')
 run('transcription_l49.txt', 'decryption_l49.txt', tagged, decode, 'Letter 49 (m0068)')
 run('transcription_l56.txt', 'decryption_l56.txt', tagged, decode_b_all, 'Letter 56 (m0085), alphabet B')

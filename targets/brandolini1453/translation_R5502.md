@@ -1,28 +1,15 @@
-# R5502: English
+# DECODE R5502: Tiberto Brandolini to Francesco Sforza, Fossa, 22 January [1453]: English translation
 
-Most illustrious prince and most excellent lord, my most singular lord, and ... most true(?) ... [who?] has written it(?),
-let him intervene to bring me to them. And your servant ...: when on this day he sent [someone] from me most warmly to
-persuade me of this ..., may Your Most Illustrious Lordship know that I answered: I am content that he dispose of my
-affair as he pleases, but let him come quickly to the conclusion; for my staying like this is dangerous ..., since he
-wanted to turn me aside ... company, and I have continually shown him how hated and little loved he is by ..., [and] shown
-them. How many times and by how many ways and means have I thought ... and ordered(?) his undoing, and I have ..., which I
-remind Your Most Illustrious Lordship of, who knows well how and when; also ... think, and now against him, and by which
-way ...: [I have] sought to take from him ... the state ... under cover of(?) the brothers, by which the one and the other
-of them would remain .... When I reminded him that now ... to come out(?) of subjection ... with your backing, with many
-most evident(?) reasons ..., and he will surely be the victor, answering me quickly that he has this intention; because
-before Count Iacomo takes another course, hearing that he has this thought, I assure him, I will bring him from there ...
-to our side ...; the answer, and you will be informed of it, sincerely, Your Most Illustrious Lordship. And many disputes
-[were] made ... arguments; it seems to me they remained the stronger ... Perhaps the matter is not as it was put to me,
-and I beg Your Most Illustrious Lordship not to make any judgement of my mind from it, the mind for ... Yesterday he wrote
-to me that he was ... at Ferrara, to go from there, and if I wanted to command anything else ..., that it was all mine; I
-answered him, as you will see by the enclosed copy, to have [it]. When, having withdrawn yesterday as far as Bondeno to
-speak with one Lodovico Pisano (margin: of the ... will?), who goes to the Mirandola(?), ... I found with him; about ... a
-treaty .... When ... that the proveditori(?), and it seems to you ... of seeking, who has handled the treaty ..., that for
-... to bring me to ... service, for the execution of which ..., to bring onto this enterprise the brothers of ..., to have
-it, then I leave it aside(?) .... When ... colour(?) ... to put back ... question ... house ... from Ioane(?) still ... by
-the way of ... will have(?) for the return of ser Cristoforo ...; who, to understand everything, I have sent ... informed
-.... ... your will, which God grant, for your good and his ... of all Italy ... and Forlì(?) at once will be, will come of
-it ... Spada(?) ... and also came to me [someone], whom I await from hour to hour to conclude and adapt the plot. And be it
-as it may, that never ... will bear fruit, where I stand with Your Most Illustrious Lordship; I send you copies, one of
-..., one of the(?) count ... with Giacomo, ... one of messer Benedetto above(?) ... all this I understand ..., I send to
-Your Lordship ... according to ... a various(?) ... when perhaps(?) ... where ... Iacomo ... of the ... [signature unread].
+Working translation by Mikael Hammarlind, with Claude (issue #5652, CC BY 4.0). `[...]`: lost or not read. `(?)`: sense not sure. Other words in `[ ]` are supplied, or stand in clear in the letter. The year is not written. No person who reads the Italian of the time is known to have checked it.
+
+Most illustrious prince and most excellent lord. The lord to whom you wrote that he should act to bring me into your service has today sent to me most warmly to persuade me of it. I answered that I am content for him to dispose of my affairs as he likes; so let it come soon to a conclusion, for my staying like this is dangerous, since they have tried to draw my company from me.
+
+I have continually shown him how hated and little loved he is by Venice, and shown him how many times, and by how many ways and means, they have thought of, sought and planned his undoing. And I have told him the truth, and also what the king of Aragon intends against him, and in what way it has been planned and sought to take his state from him, above all under the cover of his brothers, by which both of them would be left on the sandbanks of Barbary. I have reminded him that now is the time to come out of subjection and fear, with your backing. With many very clear reasons I also make him certain that he will win, if he soon answers me that he has this intent; so that, before count Iacomo takes another side, if he hears that he has this thought, I assure him that I will bring him over to our side. I await his answer, and you will be informed of it. After many disputations it seems to me that my arguments have come out above those of frate Puzo(?).
+
+Yesterday he wrote to me that he had reached Ferrara, on his way to the king of Aragon, and that if I wished to command anything else, he was wholly mine. I answered him as you will see from the enclosed copy. Yesterday he had gone(?) as far as Bondeno to speak with one Lodovico, a Pisan, who is here at Mirandola, and with him he is seeking a plot in Pisa; provide for that as you see fit.
+
+Then he is seeking the plot of Bologna, and on behalf of the king of Aragon he tries to bring me into his service to carry it out. The aim is to bring into this enterprise the brothers of the duke of Modena, so as then to have him between the door and the hinges, under this colour of putting these men back in their homes, and to do harm to the Signoria of Florence, and to you too, by way of Parma and on this side of the Po.
+
+Of what I learn on the return of ser Cristoforo Botto, whom I have sent to find out everything, you will be informed. If the duke of Modena follows your will, which God grant for your good and his and that of all Italy, Ravenna and Forlì will be had at once without a blow of the sword.
+
+Messer Galeotto(?) has not yet come to me; I expect him from hour to hour to conclude and fit the plot together. I send you copies: one from the Signoria of Venice, one from count Iacomo and one from messer Benedetto on this. I understand everything(?). I commend myself to your lordship. From Fossa, 22 January [1453]. Tiberto Brandolini, your servant.

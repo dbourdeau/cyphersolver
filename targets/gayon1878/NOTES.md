@@ -1,6 +1,6 @@
 # gayon1878: Governor Antonio Gayón, Querétaro, to the War Ministry, 7 July 1878
 
-Status: read. All 19 cipher words come straight from the key, which was found from the cipher alone. No clear copy is in the file; the answer of the minister fits.
+Status: read. All 19 cipher words come straight from the key, which was found from the cipher alone. No clear copy is in the file; the answer of the minister fits. A short telegram of January 1878 in the same key was added on 31 December 2026 (below): 6 of 6.
 Found by tox5tox5 (issue #5578, December 2026). Method: key recovered from ciphertext-only.
 Catalogue: none.
 
@@ -74,3 +74,27 @@ The word, and in brackets what the key gives:
 ## Credit
 
 tox5tox5, with Claude (Anthropic) (issue #5578, CC BY 4.0): the telegram, the copies, the key and the readings. Counts and checks: the review (AI agent).
+
+## A telegram of January 1878 (issue #5660)
+
+Added on 31 December 2026 from issue #5660 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_12380.md) · [English](translation_12380.md) · [numbers](transcription_12380.txt) · [word by word](words_12380.tsv) · [check](decode_12380.py) · [new values](key_12380.tsv)
+
+Six words, no clear copy. The key above was found from the cipher of July 1878 alone. It gives whole words here with one new cell, 64 = y in *ayer*. So this telegram is a small independent test of the key: 26 of 27 numbers have a value, and all of them fit.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12380 p. 4](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12380.pdf#page=4) | Antonio Gayón | Querétaro, 1878-01-27 | none | 27 | 6 | 6 | 0 | 0 |
+
+Together: 27 numbers, 6 cipher words, 6 from the key, 0 more from the clear copies, 0 not settled.
+
+Words that the key does not give exactly (in brackets what the key gives):
+
+- none
+
+Checks:
+
+- The key was run over all the signs by script (decode_12380.py --check): the counts are in the table.
+- 12380 p. 4: compared with the scan in the review by an AI agent: all 27 numbers. Clear copy: none.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5660): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).

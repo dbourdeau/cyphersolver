@@ -167,3 +167,37 @@ Gaps of these telegrams:
 - 11892 p. 81: 5 of 36 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5240 and #5249): the find, the copies and the readings.
+
+## Three more telegrams, 1878 and 1880 (issues #5660 and #5671)
+
+Added on 31 December 2026 from issues #5660 and #5671 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_12358-12749.md) · [English](translation_12358-12749.md) · [numbers](transcription_12358-12749.txt) · [word by word](words_12358-12749.tsv) · [check](decode_12358-12749.py) · [new values](key_additions_12358-12749.tsv)
+
+Treviño still used this code in April 1880. The ministry's solution of that telegram gives new values and confirms numbers that had only been computed in the word table of [ogazon1877](../ogazon1877/NOTES.md) (issue #4252). They are in [key_additions_12358-12749.tsv](key_additions_12358-12749.tsv).
+
+On 10 April 1880 the ministry asked in which key the telegram of 5 April was written. Treviño answered: "Mensage del dia 5 de este ha sido en clave del Sr. Presidente", it was in the President's key (12749 p. 126, seen in the review). So this is the code that he used with President Díaz.
+
+**A state of siege?** In the telegram of 5 April 1880 the clerk wrote *y Estado si á valimiento portador Gobernador dispone* and underlined it: it gives no sense. The numbers are 2530 75 {á} 64 28 4708. tox5tox5 proposes *Estado [de] sitio, porque*: "will ask for a state of siege, because the Governor alone disposes of the funds". 75 *si* and 64 *ti* are in the key. It needs 128 for 28 and 4707 for 4708. The sense is good, but no other copy confirms it, so *sitio* and *porque* are counted as not settled.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12358 pp. 107-108](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=107) | Gerónimo Treviño | Monterrey, 1878-08-14 | p. 109, two words underlined as doubtful | 25 | 22 | 19 | 1 | 2 |
+| [12749 p. 58](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12749.pdf#page=58) | Gerónimo Treviño | Monterrey, 1878-07-06 | none | 6 | 6 | 5 | 0 | 1 |
+| [12749 p. 123](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12749.pdf#page=123) | Gerónimo Treviño | Monterrey, 1880-04-05 | p. 127, the solution of the time, one passage underlined | 40 | 29 | 27 | 0 | 2 |
+
+Together: 71 numbers, 57 cipher words, 51 from the key, 1 more from the clear copies, 5 not settled.
+
+Words that the key does not give exactly (in brackets the signs):
+
+- 12358 pp. 107-108: *inexorable* (3303) - not settled, *fallo* (2691) - not settled, *por* (470?)
+- 12749 p. 58: *(no word)* (5042 7cs) - not settled
+- 12749 p. 123: *sitio* (75 64 28) - not settled, *porque* (4708) - not settled
+
+Checks:
+
+- The key was run over all the signs by script (decode_12358-12749.py --check): the counts are in the table.
+- 12358 pp. 107-108: compared with the scan in the review by an AI agent: both pages and the clear copy. Clear copy: p. 109, two words underlined as doubtful.
+- 12749 p. 58: compared with the scan in the review by an AI agent: all the numbers. Clear copy: none.
+- 12749 p. 123: compared with the scan in the review by an AI agent: all the numbers and the solution of the time. Clear copy: p. 127, the solution of the time, one passage underlined.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5660 and #5671): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).

@@ -650,6 +650,42 @@
     "image_quality": "good",
     "notes": "Copied in the review by an AI agent from the scan; the contributor's copy differs in places. Compared with the public scan in the review by an AI agent: the numbers and the clear copy. No person has checked it."
    }
+  },
+  {
+   "id": "12077 p. 184",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12077, PDF p. 184",
+   "date": "1881-12-09",
+   "year": 1881,
+   "country": "Mexico",
+   "route": "Guadalajara -> Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "12077 p. 185.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 20,
+    "distinct": 20,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12077.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12077.pdf#page=184",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the numbers and the clear copy. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -720,6 +756,12 @@
    "kind": "verification",
    "what": "11 more telegram(s) (issues #5571 and #5572) run through the key by script: 353 of 448 cipher words straight from the key, 76 more from the clear copies, 19 not settled.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5638) run through the key by script: 15 of 17 cipher words straight from the key, 0 more from the clear copies, 2 not settled.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -741,10 +783,10 @@
   "verification": [
    "contemporary decipherment"
   ],
-  "fraction_read": 0.9666,
+  "fraction_read": 0.9642,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py and decode_later.py --check: 578 of 598 cipher words in eighteen telegrams; 489 straight from the keys, 89 more from the clear copies, 20 not settled.",
+  "fraction_read_source": "decode.py, decode_later.py and decode_12077.py --check: 593 of 615 cipher words in nineteen telegrams; 504 straight from the keys, 89 more from the clear copies, 22 not settled.",
   "provenance": "contributed",
   "credits": [
    {
@@ -809,6 +851,25 @@
     "date": "2026-12-30",
     "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/5572"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "The telegram(s) and the readings. Images: AHSEDENA, Memórica México (linked, not copied). With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5638"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5638"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies or solutions of the time in the same files (12077 p. 185)."
    }
   ],
   "texts": [
@@ -1226,6 +1287,30 @@
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: the numbers and the clear copy. No person has checked it."
     }
+   },
+   {
+    "doc": "12077 p. 184",
+    "label": "9 December 1881, Tolentino: prisoners have escaped",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12077.txt",
+    "decryption": "decryption_12077.txt",
+    "reading": "reading_12077.md",
+    "reading_section": "## 9 December 1881, Tolentino: prisoners have escaped",
+    "translation": "translation_12077.md",
+    "summary": "Prisoners have escaped from Guadalajara, Sayula, Autlán and another town; he has taken his measures.",
+    "cipher_words": 17,
+    "holes": 2,
+    "read_share": 0.882,
+    "floor_used": true,
+    "note": "15 of 17 cipher words straight from the key, 2 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5638 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: the numbers and the clear copy. No person has checked it."
+    }
    }
   ],
   "notes": "No image in the repository; the scans are linked.",
@@ -1239,6 +1324,11 @@
     "item": "19 words in five telegrams of July 1880 (12067)",
     "blocker": "no-key-material",
     "detail": "the clear copies have a blank there or do not follow the cipher; at the edge of p. 51 the sheet is folded."
+   },
+   {
+    "item": "12077 p. 184: herzago and vino",
+    "blocker": "no-key-material",
+    "detail": "The clear copy of the time has nothing against these two cover words."
    }
   ]
  }

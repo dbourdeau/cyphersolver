@@ -1,6 +1,6 @@
-# zacatecas1882: nine telegrams about Zacatecas to the War Ministry, 1882 to 1886, in six keys
+# zacatecas1882: fifteen telegrams about Zacatecas and Durango to the War Ministry, 1879 to 1886, in six keys
 
-Status: already solved. The War Ministry deciphered the telegrams, and its clear copies are in the same files. This folder adds the keys and the copies.
+Status: already solved. The War Ministry deciphered the telegrams, and its clear copies are in the same files. This folder adds the keys and the copies. Six more telegrams of Governor Flores in key D, 1879 and 1880, were added in December 2026 (below).
 Found by tox5tox5 (issue #4623, 28 December 2026). Method: key recovered based on adjacent plaintext.
 Catalogue: none.
 
@@ -165,3 +165,44 @@ Checks:
 - The telegram of 15 January that he answers is not in the file.
 
 Credit: tox5tox5, with Claude (Anthropic) (issue #5576): the find, the copies and the readings.
+
+## Five telegrams of Governor Flores, 1879 and 1880, in key D (issue #5660)
+
+Added on 31 December 2026 from issue #5660 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_12358-59.md) · [English](translation_12358-59.md) · [numbers](transcription_12358-59.txt) · [word by word](words_12358-59.tsv) · [check](decode_12358-59.py) · [new values](key_12358-59.tsv)
+
+Key D of 1882 was in use in Durango from June 1879. The letter *v*, open until now, is 77, 87 or 97. The other new cells in [key_12358-59.tsv](key_12358-59.tsv) follow from the pattern of the table, in which the first figures 1-3, 4-6 and 7-9 go together. They were not in our key file; these telegrams now show all but 31.
+
+About one number in ten is wrong in Flores's telegrams. The figures are clear on the forms.
+
+In the telegram of 25 September 1879 the cipher has a passage of 22 numbers that the ministry's clear copy leaves out: *hechura de Juan Hernández*, "a creature of Juan Hernández".
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12358 p. 129](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=129) | Juan Manuel Flores | Durango, 1879-06-09 | p. 131 | 88 | 13 | 11 | 2 | 0 |
+| [12358 pp. 146-147](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=146) | Juan Manuel Flores | Durango, 1879-08-16 | p. 148 | 359 | 72 | 39 | 33 | 0 |
+| [12358 pp. 172-173](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=172) | Juan Manuel Flores | Durango, 1879-09-15 | p. 174 | 198 | 39 | 23 | 16 | 0 |
+| [12358 pp. 195-196](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=195) | Juan Manuel Flores | Durango, 1879-09-25 | pp. 197-198 | 103 | 24 | 15 | 8 | 1 |
+| [12359 p. 56](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12359.pdf#page=56) | Juan Manuel Flores | Durango, 1880-07-23 | p. 57 | 124 | 27 | 17 | 10 | 0 |
+
+Together: 872 numbers, 175 cipher words, 105 from the key, 69 more from the clear copies, 1 not settled.
+
+Words that the key does not give exactly (in brackets what the key gives):
+
+- 12358 p. 129: *comisionado* (czmisionadg), *establecido* (establncid)
+- 12358 pp. 146-147: *notan* (notun), *movimientos* (movimienbos), *revolucionarios* (revolucqonarqos), *todo* (tomo), *Estado* (essado), *Laguna* (lgma), *derrotada* (derrtaia), *gavilla* (gavilllla), *otra* (ota), *Chalchihuites* (chalchihuitcs), *los* (dj), *también* (tambain), *partidas* (partfdas), *Indé* (fnde), *Mezquital* (mesquftal), *en* (e?), *secciones* (seccfones), *fuerza* (ñuerza), *de* (??), *Ortiz* (orliz), *Estado* (estddo), *ya* (ya?), *disponer* (diponer), *demas* (dematmc?), *fuerza* (ñue?za), *Gefatura* (?jeñatura), *lo* (lg), *produce* (produz), *el* (ca), *Orrantía* (orrante), *murió* (muril), *Chalchihuites* (challlhifrllgtes), *despacho* (desllajho)
+- 12358 pp. 172-173: *dieron* (d?eron), *plan* (ppan), *desconocen* (desconoeen), *poderes* (podercs), *aceptando* (acpta?fo), *adhieran* (aieieran), *que* (ou?), *General* (geerjjl), *Carrillo* (carrillllo), *Machorro* (ñschorro), *aprehenderlo* (gprenderlo), *avisaré* (avisaare), *usted* (usaed), *resultado* (resutado), *firma* (firm?), *plan* (??an)
+- 12358 pp. 195-196: *las* (as), *órdenes* (ordenens), *Hernández* (hjrnandez) - not settled, *comprar* (comprbr), *fuerzas* (fuellzas), *golpe* (golme), *ciudad* (ci?dad), *ya* (yaa), *negocio* (negcio)
+- 12359 p. 56: *va* (m), *a* (q), *mover* (movervi), *Mazatlán* (opentlan), *Garcia* (narcia), *de* (ve), *esta* (estees), *y* (ya), *momentos* (momgmentos), *guarnición* (guarnqcion)
+
+Checks:
+
+- The key was run over all the signs by script (decode_12358-59.py --check): the counts are in the table.
+- 12358 p. 129: compared with the scan in the review by an AI agent: the last seven lines of the cipher and the clear copy. Clear copy: p. 131.
+- 12358 pp. 146-147: compared with the scan in the review by an AI agent: both pages and the clear copy. Clear copy: p. 148.
+- 12358 pp. 172-173: compared with the scan in the review by an AI agent: both pages and the clear copy. Clear copy: p. 174.
+- 12358 pp. 195-196: compared with the scan in the review by an AI agent: all 103 numbers and the clear copy. Clear copy: pp. 197-198.
+- 12359 p. 56: compared with the scan in the review by an AI agent: the page and the clear copy. Clear copy: p. 57.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched.
+- Two figures of the contributor's copy of 12358 pp. 195-196 were corrected against the scan: p. 195, last line, sixth number, 66 and not 65; p. 196, second line, last number, 47 and not 27.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5660): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).
