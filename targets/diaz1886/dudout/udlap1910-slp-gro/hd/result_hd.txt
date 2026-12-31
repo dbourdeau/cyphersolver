@@ -1,0 +1,128 @@
+{
+ "offset_SLP": 961,
+ "primer_2790": [
+  7,
+  7,
+  17
+ ],
+ "offset_GRO": 1706,
+ "primer_3887": [
+  9,
+  9,
+  12
+ ],
+ "table_rows": 651,
+ "heldout_4976_5087": {
+  "equal": 10,
+  "valued": 11,
+  "all": 26,
+  "S": 0.9091,
+  "best_of_200": 0.8,
+  "strict": 0.3846,
+  "best_strict_of_200": 0.1538,
+  "most_equal_of_200": 4
+ },
+ "heldout_unseen": {
+  "equal": 8,
+  "valued": 9,
+  "all": 23,
+  "S": 0.8889,
+  "best_of_200": 0.75,
+  "strict": 0.3478,
+  "best_strict_of_200": 0.1739,
+  "most_equal_of_200": 4
+ },
+ "rest_3887": {
+  "equal": 5,
+  "valued": 6,
+  "all": 13,
+  "S": 0.8333,
+  "best_of_200": 1.0,
+  "strict": 0.3846,
+  "best_strict_of_200": 0.2308,
+  "most_equal_of_200": 3
+ },
+ "rest_3887_unseen": {
+  "equal": 2,
+  "valued": 3,
+  "all": 10,
+  "S": 0.6667,
+  "best_of_200": 1.0,
+  "strict": 0.2,
+  "best_strict_of_200": 0.1,
+  "most_equal_of_200": 1
+ },
+ "power": true,
+ "reached": false
+}
+marks [('2790', '25c', '-'), ('4976', '43$', '-'), ('4976', '1c', '-'), ('4976', '3$', '-'), ('3887', '49c', '-'), ('3887', '3c', '-')]
+2790 5578=- 4559=- 2365=- 1333=se+ 1334=si+ 1321=r+ 1375=va+ 1373=- 4128=- 1268=me+ 5506=- 1156=de+ 3764=- 7106=- 3429=esta+ 3428=- 7065=-
+4976+5087 1267=ma+ 1275=ne+ 1239=je+ 1257=lo+ 7007=- 2260=- 6321=- 5407=pliego 2534=- 5745=- 4532=- 2385=- 7007=- 4722=- 5745=- 1399=- 5545=- 5190=- 1395=- 1156=de+ 1172=el+ 1219=ig+ 1226=io+ 1341=- 1307=p+ 1213=ia+
+3887 head 7449=tener+ 7578=- 1917=el+ 7272=- 1874=- 2068=re+ 2001=li+ 1868=an+ 2026=o+ 1952=he+ 2066=r+ 2019=na+
+3887 rest 2018=n+ 1901=de+ 2157=- 2151=zo 1917=el+ 4083=- 6148=- 7891=- 4501=- 2002=lo+ 2374=- 1856=a+ 6360=-
+--- steps
+governor	number	plain	number_1886	difference	table
+GRO	1856	a	150	1706	frozen
+GRO	1868	a	150	1718	frozen
+GRO	1901	de	1646	255	frozen
+GRO	1901	de	195	1706	frozen
+GRO	1917	el	2188	-271	frozen
+GRO	1917	el	211	1706	frozen
+GRO	1952	he	246	1706	frozen
+GRO	2001	li	295	1706	frozen
+GRO	2002	lo	3572	-1570	frozen
+GRO	2002	lo	296	1706	frozen
+GRO	2018	n	319	1699	frozen
+GRO	2018	n	312	1706	frozen
+GRO	2019	na	313	1706	frozen
+GRO	2026	no	4024	-1998	frozen
+GRO	2026	no	316	1710	frozen
+GRO	2066	r	360	1706	frozen
+GRO	2068	re	362	1706	frozen
+GRO	2151	y	435	1716	frozen
+GRO	2157	z	441	1716	frozen
+GRO	2374	algun	558	1816	frozen
+GRO	7272	señor	5437	1835	frozen
+GRO	7449	sueldo	5614	1835	frozen
+GRO	7578	tener	5743	1835	frozen
+GRO	7891	usted	6056	1835	frozen
+SLP	1156	de	1646	-490	frozen
+SLP	1156	de	195	961	frozen
+SLP	1239	je	278	961	frozen
+SLP	1257	lo	3572	-2315	frozen
+SLP	1257	lo	296	961	frozen
+SLP	1267	ma	306	961	frozen
+SLP	1268	me	307	961	frozen
+SLP	1275	ne	314	961	frozen
+SLP	1321	r	360	961	frozen
+SLP	1333	se	5370	-4037	frozen
+SLP	1333	se	372	961	frozen
+SLP	1334	si	5464	-4130	frozen
+SLP	1334	si	373	961	frozen
+SLP	1373	u	390	983	frozen
+SLP	1375	va	414	961	frozen
+SLP	1395	y	435	960	frozen
+SLP	1399	yo	6284	-4885	frozen
+SLP	1399	yo	439	960	frozen
+SLP	2260	como	1300	960	frozen
+SLP	2534	creer	1574	960	frozen
+SLP	3428	esta	2468	960	frozen
+SLP	3429	este	2469	960	frozen
+SLP	3764	fuerza	2804	960	later
+SLP	4128	indicar	3168	960	frozen
+SLP	4532	lo	3572	960	frozen
+SLP	4532	lo	296	4236	frozen
+SLP	4559	luego	3599	960	frozen
+SLP	4722	mejor	3762	960	frozen
+SLP	5407	poder	4456	951	frozen
+SLP	5506	presencia	4555	951	later
+SLP	5545	primer	4594	951	frozen
+SLP	5578	proceder	4627	951	frozen
+SLP	5745	que	4794	951	frozen
+SLP	6321	se	5370	951	frozen
+SLP	6321	se	372	5949	frozen
+SLP	7007	usted	6056	951	frozen
+SLP	7106	ver	6155	951	frozen
+# no entry in the 1886 tables: GRO:1874=au GRO:4083=empleo GRO:4501=favorecer GRO:6148=pensar GRO:6360=prefectura SLP:2365=conforme SLP:2385=conmover SLP:5190=párrafo SLP:7065=vecinos
+# SLP pairs with an entry 30 explained by 3 constants (29, [(960, 11), (961, 10), (951, 8)]) best of 200 shuffles 6
+# GRO pairs with an entry 19 explained by 3 constants (16, [(1706, 10), (1835, 4), (1716, 2)]) best of 200 shuffles 6
