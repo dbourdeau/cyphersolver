@@ -164,19 +164,29 @@ The entry's `rights` line would then need to say that this crop is reproduced.
 
 ## Files
 
-| File | What it is |
-|---|---|
-| `solver.py`, `demo.py` | the solver, and a trial on a cipher with a known answer |
-| `check.py` | the two tests on the lines shown; writes `decryption.txt` |
-| `signs.tsv` | the 17 lines, sign by sign: first strokes, other choices, shape with added strokes, pencil, letter read (`?` open) |
-| `key.tsv`, `blind_key.tsv` | the key, with the names used in `../key.tsv`; the table learnt blind from the 48 lines |
-| `letter_triples.npz` | letter-triple counts from four novels (Austen, Edgeworth, Melville, Bryant; NLTK's Gutenberg texts) |
-| `decryption.txt`, `reading.md` | output of the key; the reading |
-| `purple_layer.py` | splits a scan into grey pencil and purple, also where they cross |
-| `purple-lifted-1.jpg`, `purple-lifted-2.jpg`, `cutting.jpg`, `letters.jpg`, `purple-strokes.jpg`, `changes.jpg` | the pictures |
-| `lead.jpg` | a lead picture for the site page |
+**To read**
 
-Two of these files are made for the scripts and use codes. A line such as `23419_L1` is line 1 on the library's image 23419. A sign such as `S2[xm]` is a shape, then in brackets the extra marks on it: here two slashes, crossed in the middle. `key.tsv` describes every shape in words; "ag" in its second column means that the shape can be A or G.
+| File | What it is for |
+|---|---|
+| [`reading.md`](reading.md) | What the 17 lines say, with dates and links to the diary pages. Start here. |
+| `purple-lifted-1.jpg`, `purple-lifted-2.jpg`, `purple-strokes.jpg`, `cutting.jpg`, `letters.jpg`, `changes.jpg` | The pictures used on this page. |
+| `lead.jpg` | A picture offered for the diary's page on the cyphersolver site. |
+
+**To check or reuse the work**
+
+| File | What it is for |
+|---|---|
+| `solver.py` | The program that works out the key from the signs alone. It can be used on other ciphers of this kind. |
+| `demo.py` | Tries the solver on a made-up cipher whose answer is known, to show how much it gets right. |
+| `letter_triples.npz` | Teaches the solver what English looks like: how often each run of three letters turns up, such as THE often and TQX never. It was counted from four old novels and story books (by Austen, Edgeworth, Melville and Bryant, from Project Gutenberg). It holds only the counts, with no text from the books or the diary. |
+| `signs.tsv` | The 17 lines copied sign by sign: the shape as first written, the shape with the later strokes, and the letter we read (`?` where we could not). |
+| `key.tsv` | The key: which sign stands for which letter. It also gives the name each sign has in Beling's `../key.tsv`. |
+| `blind_key.tsv` | The key as the computer worked it out from 48 other lines, without being shown any reading. It is used to test the key on the 17 lines. |
+| `check.py` | Runs the two tests on the 17 lines, and writes `decryption.txt`. |
+| `decryption.txt` | The letters exactly as the key gives them, before anyone tidied them into words. |
+| `purple_layer.py` | Takes the purple pencil off a scan and keeps the grey pencil, also where they cross. |
+
+The `.tsv` files are made for the scripts and use codes. A line such as `23419_L1` is line 1 on the library's image 23419. A sign such as `S2[xm]` is a shape, then in brackets the extra marks on it: here two slashes, crossed in the middle. `key.tsv` describes every shape in words; "ag" in its second column means that the shape can be A or G.
 
 ## Signs we are not sure of
 
