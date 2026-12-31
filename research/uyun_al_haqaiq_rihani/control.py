@@ -1,16 +1,28 @@
-"""Deterministic statistical control for research/uyun_al_haqaiq_rihani/ (v2).
+"""Deterministic self-check for research/uyun_al_haqaiq_rihani/ (v3).
 
 No network access. Reconfigures stdout to UTF-8. Fixed seed 13166.
 
 Checks:
   1. Verifies pure LF UTF-8 without BOM across core text files in this directory.
-  2. Permutation test (5,000 random shuffles of the recovered glyph->letter mapping)
-     on the core Wellcome MS Arabic 506 / Toronto MS Arabic 00142 Rosetta anchor strings.
-  3. Honest decoding coverage report on the safe BnF Arabe 2685 (#13166) passages
-     (f82_r1, f82_margin, f17_L2_L3, plus Stage 2 glyph-variant audit of f82_r2_L2/L3).
+  2. Verifies every glyph ID referenced in rosetta_attestations.tsv exists in key.tsv.
+  3. IN-SAMPLE Rosetta anchor consistency check (5,000 random shuffles of assigned
+     glyph equivalence sets). NOTE: Because the anchor substrings are the exact
+     aligned stretches from which the glyph values were proposed, this check
+     confirms internal table consistency only — it is NOT an out-of-sample test
+     of the key. A held-out passage fixed before reading would be required for
+     independent validation.
+  4. Tiered coverage report on the three counted safe BnF Arabe 2685 (#13166)
+     passages (f82_r1, f82_margin, f17_L2_L3; 33 tokens total):
+       - confirmed only
+       - confirmed + probable (single values, excluding disputed)
+       - confirmed + probable + disputed (strict, separating RING_SLASH / CAP_I_2DOT)
+       - confirmed + probable + disputed (coarse, grouping RING_SLASH / CAP_I_2DOT)
+     (f82_r2 L2/L3 are documented qualitatively in rosetta_attestations.tsv and are
+     NOT included in the 33-token counts below.)
 """
 import csv
 import random
+import re
 import sys
 from pathlib import Path
 
@@ -51,8 +63,23 @@ def check_encoding():
     print(f'[OK] Encoding check passed (pure LF UTF-8 no-BOM) for {len(files)} text files.')
 
 
-# Benign Rosetta anchor tuples: (label, glyph_id_list, expected_arabic_letters)
-# Allows declared homograph/shared-rasm equivalence sets (e.g., ح/خ for H_BAR, ه/ص for TRI_L, ق/ه for CAP_B).
+def check_attestation_ids(statuses):
+    missing = []
+    with (HERE / 'rosetta_attestations.tsv').open(encoding='utf-8', newline='') as f:
+        for row in csv.DictReader(f, delimiter='\t'):
+            seq = row['cipher_rtl'].strip()
+            if seq in ('', 'none'):
+                continue
+            for tok in re.split(r'[\s|]+', seq):
+                if tok in ('', '...', '[ون]', '[ن]'):
+                    continue
+                if tok not in statuses:
+                    missing.append((row['id'], tok))
+    assert not missing, f'Glyph IDs in rosetta_attestations.tsv missing from key.tsv: {missing}'
+    print('[OK] All glyph IDs in rosetta_attestations.tsv are defined in key.tsv.')
+
+
+# In-sample Rosetta anchor stretches used to derive the proposed table:
 ANCHORS = [
     ('W21L_L1 ضفدع', ['BOX', 'F_LOOP', 'LT', 'FIG8'], 'ضفدع'),
     ('W21L_L1 كبير', ['BRK_R', 'DAL_CURVE', 'SAD_Y', 'TWO'], 'كبىر'),
@@ -70,7 +97,7 @@ ANCHORS = [
     ('W46_SUGAR يض', ['COLON', 'BOX'], 'يض'),
 ]
 
-# Safe BnF Arabe 2685 (#13166) cipher token lists (distinguishing Stage 2 RING_SLASH and CAP_I_2DOT)
+# Counted safe BnF Arabe 2685 (#13166) cipher token lists (33 tokens total; f82_r2 excluded from counts)
 BNF_SAFE = {
     'f82_r1': ['CAP_I', 'RING_SLASH', 'V_DOT', 'ZIGZAG', 'RING', 'FIG8', 'V_DOT', 'HOOK_J', 'NINE'],
     'f82_margin': ['TWO', 'CAP_I_2DOT', 'COLON', 'TWO', 'CAP_I', 'FIG8', 'V_DOT'],
@@ -81,7 +108,6 @@ BNF_SAFE = {
     ],
 }
 
-# Coarse Stage 1 token list (before separating RING_SLASH / CAP_I_2DOT from RING / CAP_I)
 BNF_SAFE_COARSE = {
     'f82_r1': ['CAP_I', 'RING', 'V_DOT', 'ZIGZAG', 'RING', 'FIG8', 'V_DOT', 'HOOK_J', 'NINE'],
     'f82_margin': ['TWO', 'CAP_I', 'COLON', 'TWO', 'CAP_I', 'FIG8', 'V_DOT'],
@@ -99,8 +125,7 @@ def score_anchors(mapping, alt_sets=None):
                 if e in alt_sets[g]:
                     hits += 1
             else:
-                v = mapping.get(g)
-                if v == e:
+                if mapping.get(g) == e:
                     hits += 1
     return hits, total
 
@@ -108,6 +133,7 @@ def score_anchors(mapping, alt_sets=None):
 def main():
     check_encoding()
     key, alts, statuses = load_key()
+    check_attestation_ids(statuses)
 
     obs_hits, total = score_anchors(key, alts)
     print(f'\n=== 1. Key Status Summary (key.tsv, total={len(statuses)}) ===')
@@ -117,7 +143,6 @@ def main():
     for k in ('confirmed', 'probable', 'disputed', 'open'):
         print(f'  {k:10s}: {counts.get(k, 0)}')
 
-    # Distinct Arabic letters covered (including secondary homograph values)
     letters = set()
     for s in alts.values():
         for ch in s:
@@ -128,7 +153,7 @@ def main():
     print(f'  Arabic letters covered: {len(covered)}/28 -> {" ".join(covered)}')
     print(f'  Arabic letters missing: {len(missing)}/28 -> {" ".join(missing)}')
 
-    # Strict permutation control: shuffle assigned Arabic equivalence sets across glyph keys
+    # In-sample permutation consistency check
     g_keys = list(key.keys())
     g_sets = [alts[k] for k in g_keys]
     n_runs = 5000
@@ -143,36 +168,36 @@ def main():
         if s >= obs_hits:
             ge += 1
     p_val = ge / n_runs
-    print(f'\n=== 2. Rosetta Anchor Permutation Control ({n_runs} permutations, seed=13166) ===')
+    print(f'\n=== 2. IN-SAMPLE Anchor Consistency Check ({n_runs} permutations, seed=13166) ===')
+    print('  NOTE: In-sample only (not a held-out test of the key).')
     print(f'  Observed exact letter matches: {obs_hits}/{total} ({obs_hits/total:.3f})')
     print(f'  Null distribution: mean={sum(scores)/n_runs:.2f}, max={max(scores)}, p={p_val:.6f}')
-    assert obs_hits == total, f'Expected exact anchor agreement, got {obs_hits}/{total}'
-    assert p_val == 0.0, f'Expected p=0.0 across {n_runs} permutations, got {p_val}'
+    assert obs_hits == total, f'Expected exact in-sample anchor agreement, got {obs_hits}/{total}'
 
-    # Honest BnF Arabe 2685 (#13166) coverage report
-    print(f'\n=== 3a. Coarse Token Coverage (grouping RING_SLASH/CAP_I_2DOT with base forms) ===')
-    tot_c = 0
-    cov_c = 0
-    for name, toks in BNF_SAFE_COARSE.items():
-        c = sum(1 for t in toks if statuses.get(t) in ('confirmed', 'probable', 'disputed'))
-        tot_c += len(toks)
-        cov_c += c
-        print(f'  {name:11s}: {c:2d}/{len(toks):2d} ({c/len(toks):.1%})')
-    print(f'  TOTAL      : {cov_c:2d}/{tot_c:2d} ({cov_c/tot_c:.1%})')
+    print('\n=== 3. Tiered Coverage on Safe BnF Arabe 2685 (#13166) Passages (33 tokens) ===')
+    tot_b = sum(len(v) for v in BNF_SAFE.values())
+    for label, allowed, data in [
+        ('confirmed only', {'confirmed'}, BNF_SAFE),
+        ('confirmed + probable (excl. disputed)', {'confirmed', 'probable'}, BNF_SAFE),
+        ('all assigned (strict, sep. θ & •I•)', {'confirmed', 'probable', 'disputed'}, BNF_SAFE),
+        ('all assigned (coarse, base forms)', {'confirmed', 'probable', 'disputed'}, BNF_SAFE_COARSE),
+    ]:
+        cov = sum(1 for toks in data.values() for t in toks if statuses.get(t) in allowed)
+        print(f'  {label:40s}: {cov:2d}/{tot_b} ({cov/tot_b:.1%})')
 
-    print(f'\n=== 3b. Strict Coverage (separating BnF RING_SLASH θ and CAP_I_2DOT •I•) ===')
-    tot_b = 0
-    cov_b = 0
+    print('\n  Per-passage strict breakdown (including disputed):')
     for name, toks in BNF_SAFE.items():
-        c = sum(1 for t in toks if statuses.get(t) in ('confirmed', 'probable', 'disputed'))
-        tot_b += len(toks)
-        cov_b += c
+        c_conf = sum(1 for t in toks if statuses.get(t) == 'confirmed')
+        c_cp = sum(1 for t in toks if statuses.get(t) in ('confirmed', 'probable'))
+        c_all = sum(1 for t in toks if statuses.get(t) in ('confirmed', 'probable', 'disputed'))
         dec = ' '.join(
             ('/'.join(sorted(alts[t])) if t in alts and len(alts[t]) > 1 else key.get(t, f'[{t}]'))
             for t in toks
         )
-        print(f'  {name:11s}: {c:2d}/{len(toks):2d} ({c/len(toks):.1%}) mapped -> {dec}')
-    print(f'  TOTAL      : {cov_b:2d}/{tot_b:2d} ({cov_b/tot_b:.1%}) mapped')
+        print(f'    {name:11s}: conf={c_conf}, conf+prob={c_cp}, all={c_all}/{len(toks)} -> {dec}')
+
+    tri_l_f17 = BNF_SAFE['f17_L2_L3'].count('TRI_L')
+    print(f'\n  TRI_L occurrences in f17_L2_L3: {tri_l_f17}/{len(BNF_SAFE["f17_L2_L3"])} (4/14 in L3 cipher tokens)')
     print('\nPASS')
 
 
