@@ -1,0 +1,121 @@
+{
+ "decode_score_2026.py, rebuilt pass 2": {
+  "lines": 49,
+  "clear_lines_skipped": 9,
+  "signs": 2267,
+  "valued_signs": 2119,
+  "coverage": 0.9347154830172033,
+  "unvalued": 148,
+  "dual_candidates": 17,
+  "score_S": 0.5792497465359919,
+  "matched_letters": 1714,
+  "decoded_letters": 2959,
+  "vowel_proportion": 0.46873943899966203,
+  "control_max": 0.7138386648122392,
+  "control_mean": 0.5459935158523473,
+  "control_p95": 0.6601685114819098,
+  "bar_met": false
+ },
+ "ngram_test.py, pass 1": {
+  "signs": 2267,
+  "letters": 2857,
+  "consonant runs >=4": 44,
+  "free control": {
+   "3-gram log-prob per letter": {
+    "key": -3.114,
+    "control mean": -2.894,
+    "control best": -2.456,
+    "z": -1.01,
+    "p": 0.836
+   },
+   "4-gram log-prob per letter": {
+    "key": -3.434,
+    "control mean": -3.1,
+    "control best": -2.424,
+    "z": -1.1,
+    "p": 0.871
+   },
+   "consonant runs >=4 per 1000": {
+    "key": 15.401,
+    "control mean": 9.782,
+    "control best": 1.067,
+    "z": 0.94,
+    "p": 0.821
+   }
+  },
+  "same length control": {
+   "3-gram log-prob per letter": {
+    "key": -3.114,
+    "control mean": -3.848,
+    "control best": -3.317,
+    "z": 3.18,
+    "p": 0.005
+   },
+   "4-gram log-prob per letter": {
+    "key": -3.434,
+    "control mean": -4.353,
+    "control best": -3.703,
+    "z": 3.56,
+    "p": 0.005
+   },
+   "consonant runs >=4 per 1000": {
+    "key": 15.401,
+    "control mean": 26.425,
+    "control best": 7.0,
+    "z": -1.27,
+    "p": 0.109
+   }
+  }
+ },
+ "ngram_test.py, rebuilt pass 2": {
+  "signs": 2267,
+  "letters": 2928,
+  "consonant runs >=4": 48,
+  "free control": {
+   "3-gram log-prob per letter": {
+    "key": -3.097,
+    "control mean": -2.897,
+    "control best": -2.442,
+    "z": -0.92,
+    "p": 0.806
+   },
+   "4-gram log-prob per letter": {
+    "key": -3.415,
+    "control mean": -3.111,
+    "control best": -2.407,
+    "z": -1.0,
+    "p": 0.811
+   },
+   "consonant runs >=4 per 1000": {
+    "key": 16.393,
+    "control mean": 9.908,
+    "control best": 1.596,
+    "z": 1.09,
+    "p": 0.871
+   }
+  },
+  "same length control": {
+   "3-gram log-prob per letter": {
+    "key": -3.097,
+    "control mean": -3.845,
+    "control best": -3.308,
+    "z": 3.26,
+    "p": 0.005
+   },
+   "4-gram log-prob per letter": {
+    "key": -3.415,
+    "control mean": -4.367,
+    "control best": -3.705,
+    "z": 3.67,
+    "p": 0.005
+   },
+   "consonant runs >=4 per 1000": {
+    "key": 16.393,
+    "control mean": 26.581,
+    "control best": 7.514,
+    "z": -1.17,
+    "p": 0.119
+   }
+  }
+ }
+}
