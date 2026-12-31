@@ -14,7 +14,7 @@ By the answer to #4889 a word counts as read when it stands in a clear copy of t
 - *sodbnig*, three letters from *soodanich*;
 - the second 182: the register has only "Denemarcken" there. If the value from the first 182 is accepted, the count is 45.
 
-The count is exactly on the bar: no word to spare.
+The count is exactly on the bar: no word to spare. So the numbers of scan 0155 were copied once more from the public scan by new AI agents that had seen neither our copy nor the text. Every two-figure number is the same as in `transcription.txt` (one line was cut in the first set of images and was copied again whole). The blotted code is read "157 or 137"; we keep 137. The clear words have two earlier copies (`verification/`).
 
 **4 November.** Filled: 182 and 126 (*Wolffenbuttel*). Open:
 - **137, a word that our transcription leaves out:** scan 0159, line 13, "tot effective actie tegens 137 sal treeden". The register has a number there as well, "105." (scan 0580). So the letter has 22 cipher words, not 21. The sense fits *Haer Ho: Mo:*, the value of 137 on 31 October.
