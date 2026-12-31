@@ -1,0 +1,86 @@
+[
+ {
+  "language": "Irish (presumed)",
+  "region": "Other",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "access_note": "Images open on Irish Script on Screen; its terms do not allow the photograph to be reproduced",
+  "source": "Irish Script on Screen sweep (30 Dec 2026)",
+  "score_note": "Scored during the 30 Dec 2026 Irish sweep; page image viewed",
+  "cls": "C",
+  "correspondents": "unknown scribe",
+  "year": 1600,
+  "date": "undated; ISOS dates the book to the 17th c.",
+  "title": "Cryptic line at the foot of a page in an Irish medical manuscript",
+  "place": "Ireland",
+  "period": "unknown",
+  "shelfmark": "Trinity College Dublin, MS 1435 (E.3.30), p. 273",
+  "folio_note": "One line, about 70 letters in some 13 groups, with abbreviation marks, foot of the page",
+  "status": "Abbott and Gwynn 1921 (p. 311) and ISOS: \"a cryptic note\", perhaps the signature of the scribe. Viewed at 2,400 px: ordinary Irish letter shapes, several altered or turned; the groups do not read as words to the viewer. Heavy abbreviation is not excluded. DECODE: none.",
+  "why": "A scribe's hidden signature or remark in a book whose hands are all unnamed.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "verify": "Transcribe the line; have a reader of early modern Irish rule out plain abbreviation; read the Leigheas project page on MS 1435 (not reachable from here)",
+  "links": [
+   {
+    "label": "ISOS, TCD MS 1435",
+    "href": "https://www.isos.dias.ie/TCD/TCD_MS_1435.html"
+   }
+  ],
+  "prior_art": "open as far as checked (30 Dec 2026: known.py, DECODE, one web search; Leigheas page on the manuscript found but not opened)",
+  "unvetted": "30 Dec 2026: held back. Seen at high resolution. Not shown to be cipher: the letters are ordinary Irish forms with suspension marks above and below, and the line opens with what look like Irish word shapes, so dense abbreviation is at least as likely. DECODE, Cryptiana and one web search: no reading. Needs a reader of early modern Irish hands, and the Leigheas project page on the manuscript (host not reachable from here)."
+ },
+ {
+  "language": "Irish (presumed)",
+  "region": "Other",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "access_note": "Images open on Irish Script on Screen; its terms do not allow the photograph to be reproduced",
+  "source": "Irish Script on Screen sweep (30 Dec 2026)",
+  "score_note": "Scored during the 30 Dec 2026 Irish sweep; page image viewed",
+  "cls": "C",
+  "correspondents": "unknown scribe",
+  "year": 1650,
+  "date": "undated; the book is composite, 14th (?), 17th and 18th c.",
+  "title": "Marginal note with letter groups about the \"Lebor Clainni\" and \"Lebor Irisi\"",
+  "place": "Ireland",
+  "period": "unknown",
+  "shelfmark": "Royal Irish Academy, MS D i 3, f. [1]v, top margin",
+  "folio_note": "One note of about three lines with groups .p.i.b.p., .s.t.c., .l.d.t.e.",
+  "status": "RIA catalogue on ISOS: \"a curious marginal note, which the present cataloguer has been unable to decipher\". Viewed: the words between the groups are plain Irish; the groups may be initials or abbreviations and not cipher.",
+  "why": "It seems to say where certain named books were kept and what they were worth or lent for.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "verify": "Test whether the groups are abbreviated words (initials); search the literature on the lost books it names",
+  "links": [
+   {
+    "label": "ISOS, RIA MS D i 3",
+    "href": "https://www.isos.dias.ie/RIA/RIA_MS_D_i_3.html"
+   }
+  ],
+  "prior_art": "open as far as checked (30 Dec 2026: known.py, DECODE, one web search)",
+  "vetting": {
+   "date": "2026-12-30",
+   "by": "Daniel Bourdeau, with Claude",
+   "seen": {
+    "kind": "scan",
+    "where": "ISOS, RIA MS D i 3, f. [1]v, top margin, at 2,400 px",
+    "extent": "one long line and a short one; seven groups of single letters",
+    "cipher": "Single letters between points among plain Irish words. The main text on the same page writes words the same way, as single letters between points, so these are most likely ordinary suspensions or initials."
+   },
+   "prior_art": {
+    "decode": "No record for the manuscript or the Royal Irish Academy.",
+    "tomokiyo": "Italian and Schism pages read for the other leads; an Irish note was not looked for beyond the index page.",
+    "lasry": "known.py: nothing.",
+    "edition": "RIA catalogue: \"unable to decipher\"; transcribed there with expansions.",
+    "literature": "One web search: nothing."
+   },
+   "key_check": "No key applies: the letter groups do not look enciphered.",
+   "duplicates": "known.py \"D i 3\": only our own sweep of 27 Dec 2026.",
+   "verdict": "not_cipher",
+   "closed": "Probably abbreviations: a note on which parts of certain books were with Muirgius and Lochlann. The expansion is not solved, and a specialist could reopen it."
+  }
+ }
+]
