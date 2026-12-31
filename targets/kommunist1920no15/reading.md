@@ -16,10 +16,10 @@ n[a] raciyu nr pyatj pyatj devyatj i pyatj chetyre devyatj oper[a]tivnaya mogile
 
 ## Honest word-level count
 
-- **32 word-slots** (`24` exact + `8` holes = **`75.0%`**):
-  - **24 exact words**: `raciyu nr pyatj pyatj devyatj i pyatj chetyre devyatj mogilev dva chetyre dva nolj k vchk d i d semj ch i tch p`.
-  - **8 holes**: `n[a]`, `oper[a]tivnaya`, `predlagae[m]` (plus `0058`), `ezhe[d]nevny[e]` (plus `73`), `sostoya[niya]`, and the three free-standing stray digit runs `[?6]`, `[?66]`, `[?6]`.
-- If the four isolated single-letter fragments (`d`, `d`, `ch`, `p`) are excluded as not sure words, the stricter count is **`20/32` (`62.5%`)**.
+- **32 word-slots** (**`20/32 = 62.5%`** sure exact words, `12` holes — matching `profile.json`):
+  - **20 sure exact words**: `raciyu nr pyatj pyatj devyatj i pyatj chetyre devyatj mogilev dva chetyre dva nolj k vchk i semj i tch`.
+  - **12 holes**: `n[a]`, `oper[a]tivnaya`, `predlagae[m]` (plus `0058`), `ezhe[d]nevny[e]` (plus `73`), `sostoya[..]`, the three free-standing stray digit runs `[?6]`, `[?66]`, `[?6]`, and the four isolated single-letter fragments (`d`, `d`, `ch`, `p`).
+- Counting the four isolated single-letter fragments gives **`24/32` (`75.0%`)**.
 
 ## Notes on minor slips and open digit runs
 

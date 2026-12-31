@@ -111,10 +111,10 @@
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,
-  "fraction_read": 0.75,
+  "fraction_read": 0.625,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "24 exact words out of 32 word-slots (75.0%; 8 holes: n[a], oper[a]tivnaya, predlagae[m]/0058, ezhe[d]nevny[e]/73, sostoya[niya], and stray digit runs 6, 66, 6). Excluding the four isolated single-letter fragments (d, d, ch, p) yields a stricter 20/32 (62.5%). Groups 70-275 missing from I.301.8.664/5.",
+  "fraction_read_source": "20 sure exact words out of 32 word-slots (62.5%; 12 holes: n[a], oper[a]tivnaya, predlagae[m]/0058, ezhe[d]nevny[e]/73, sostoya[..], stray digit runs 6, 66, 6, and the four isolated single-letter fragments д, д, ч, п). Counting those four single-letter fragments gives 24/32 (75.0%). Groups 70-275 missing from I.301.8.664/5.",
   "gaps": [
    {
     "item": "p97: g47-g53 stray digits (6, 66, 6)",
@@ -156,9 +156,9 @@
     "translation": "translation.md",
     "language": "ru",
     "state": "read in part",
-    "read_share": 0.75,
+    "read_share": 0.625,
     "cipher_words": 32,
-    "holes": 8,
+    "holes": 12,
     "summary": "Operational message to VChK referencing radiograms 559 and 549 and Mogilev (2420), proposing daily situation reports."
    }
   ],

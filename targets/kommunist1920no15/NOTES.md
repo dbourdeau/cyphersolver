@@ -1,6 +1,6 @@
 # Notes — `kommunist1920no15` (CAW I.301.8.664/5, p. 97, f. 656)
 
-Status: **read in part** (**24 of 32 word-slots exact, 75.0%**: 8 holes = `n[a]`, `oper[a]tivnaya`, `predlagae[m]`/`0058`, `ezhe[d]nevny[e]`/`73`, `sostoya[niya]`, and stray digit runs `6`, `66`, `6`; excluding single-letter fragments `д, д, ч, п` gives a stricter **20/32 = 62.5%**; groups 70–275 absent from CAW I.301.8.664/5).
+Status: **read in part** (**20 of 32 word-slots sure exact, 62.5%**: 12 holes = `n[a]`, `oper[a]tivnaya`, `predlagae[m]`/`0058`, `ezhe[d]nevny[e]`/`73`, `sostoya[..]`, stray digit runs `6`, `66`, `6`, and the four isolated single-letter fragments `д, д, ч, п`; counting those four fragments gives **24/32 = 75.0%**; groups 70–275 absent from CAW I.301.8.664/5).
 
 Scan: [CAW I.301.8.664/5 via Wayback Machine](https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf), p. 97 (f. 656). The catalogue leaves the year open (**1920 or 1921**), and the indicator header reads `1 čast = kommunist tok` ("part 1"; handwritten `1 čast` resembles `10ast`).
 
