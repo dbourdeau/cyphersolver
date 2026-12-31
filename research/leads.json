@@ -9947,7 +9947,7 @@
   },
   {
    "id": 1266,
-   "counted": true,
+   "counted": false,
    "seen": "catalogue",
    "source": "BNE/Hispana sweep",
    "prior_art": "possible key: Reales Pérez reconstructed Mary of Hungary's 1546 cipher from French letters to Granvelle; Pich-Ponce 2023 give PP3 (Perrenot) and PP1 (checked 28 Oct 2026: Tomokiyo spanish2C.htm (key list), repo known.py; BDH viewer returned HTTP 403 to script, not viewed)",
@@ -9964,7 +9964,7 @@
    "shelfmark": "Madrid, Biblioteca Nacional de España, Gayangos Granvela series; BDH bdh0000173419",
    "folio_note": "ten letters, 'una de las cartas con texto cifrado'",
    "cls": "C",
-   "status": "BNE catalogue: one of ten letters has ciphered text. No decipherment noted. Not on DECODE. Checked 28 Oct 2026: Mary's ciphers to Granvelle have published reconstructions (Reales Pérez; Pich-Ponce PP3), so this letter may be readable with an existing key; no reading of this letter itself found.",
+   "status": "MSS/7909/178, noted 30 October 1546, has two cipher passages (viewer images 4 and 5), not one. By the contributor's copy the letter is addressed to Mary of Hungary (\"Madame\", \"Vostre Majesté\"); it is not from her. Writer not named. Not compared yet with the cipher of Mary of Hungary in Reales Pérez 2025 (doi 10.6018/ER.614131).",
    "why": "The regent's own cipher to her chief minister during the Schmalkaldic War; a French-language sample.",
    "importance": 3,
    "solvability": 4,
@@ -9989,7 +9989,8 @@
     "verdict": "partly_read",
     "closed": "Only one of ten letters is ciphered: MSS/7909/178 (Mary of Hungary, 30 Oct 1546) has a short passage of about 75 signs in three lines, partly glossed in the left margin ('pour les faire partir sans quelque advertissement'), so it is a contemporary partial decipherment, and the passage is too short to stand as a target.",
     "date": "2026-11-04"
-   }
+   },
+   "outcome": "already solved (targets/hungary1546): both cipher passages of MSS/7909/178 were deciphered in the margin at the time; key rebuilt by Carlos Ortega (issue #5640), 21 of 23 words"
   },
   {
    "id": 1267,
@@ -73719,7 +73720,7 @@
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 28, 29, 30, 31, 32, 40, 41, 43, 44 (DECODE R5502-R5506, R5514, R5515, R5517, R5518)",
    "folio_note": "Nine letters of 1-2 pages in one hand (numerals 4/6/8, crosses, inverted T), clear Italian salutation and phrases between runs",
    "cls": "A",
-   "status": "Already worked here: targets/brandolini1453 (read in part, key from ciphertext, image-checked passes of 7-8 Dec 2026). Not re-viewed in this sweep; the repository work (14-15 Nov and 7-8 Dec 2026) is on the same DECODE PDFs and found no decipherment on the leaves.",
+   "status": "31 Dec 2026: the key sheet of 21 December 1452 (Albertoni 97, DECODE R2853 P58) was matched by Mikael Hammarlind; seven of these nine letters are read, R5504 and R5502 in part, and R5422 (cart. 1597 no. 122) is a tenth letter in the same key. Before that: Already worked here: targets/brandolini1453 (read in part, key from ciphertext, image-checked passes of 7-8 Dec 2026). Not re-viewed in this sweep; the repository work (14-15 Nov and 7-8 Dec 2026) is on the same DECODE PDFs and found no decipherment on the leaves.",
    "why": "Already worked here: targets/brandolini1453 (read in part, key from ciphertext, image-checked passes of 7-8 Dec 2026). Not re-viewed in this sweep; the repository work (14-15 Nov and 7-8 Dec 2026) is on the same DECODE PDFs and found no decipherment on the leaves.",
    "importance": 1,
    "solvability": 4,
@@ -91021,15 +91022,15 @@
    "region": "Spain",
    "period": "1651-1700",
    "shelfmark": "Archivo Histórico de la Nobleza, Toledo, OSUNA,CT.17,D.1(1-36)",
-   "folio_note": "162 views, a few opened. Views 3, 20 and 100 are pages of number cipher without words above. The notice announces letters \"cifradas y descifradas\", duplicates, and loose deciphered fragments.",
+   "folio_note": "162 views. Pairs of cipher letter and clear sheet, by Carlos Ortega from the beginnings only (targets/juanjose1650/letters_1652-1653.md): 128-133 = 134; 68-72 = 73-76; 138-139 = 136-137; 82-86 = 144-148; 28-29 = 157-158; 10-13 = 159-162; 52-56 = 57-58; probable: 45 and 49-50 = 46-47; by the subject: 61-63 = 64-65, 120-121 or 140-141 = 122-123. No clear sheet found so far for 2-4, 14-16, 18-20, 33-37, 39-43, 77-80, 125-126 and 142-143. Views 90-105 seem to be in another cipher.",
    "cls": "A",
-   "status": "Not attempted. Cipher sheets and clear copies have not been paired, so an unread letter is possible, not shown.",
+   "status": "Open. One of the 36 letters is known: 12 December 1653 (views 128-133, three originals; the decipherment of the time is view 134), deciphered with the key of targets/juanjose1650 (Carlos Ortega, issue #5654). Its key was made from a letter of Don Juan José de Austria of 1650; by Carlos Ortega's account the first lines of six more letters come out with it (views 68-72, 138-139, 82-86, 28-29, 10-13, 52-56).",
    "why": "Cipher and clear in one file: a key for the Haro correspondence.",
    "importance": 3,
-   "solvability": 4,
+   "solvability": 5,
    "difficulty": 2,
    "score_note": "Scored by the finder from the views opened; no key tested.",
-   "verify": "Pair the 36 letters first; compare with albornoz1648.",
+   "verify": "Start with a letter without a clear sheet (views 2-4, 14-16 or 18-20) and the key targets/juanjose1650/key.tsv. The sign 208 is open.",
    "links": [
     {
      "label": "PARES 3939370",

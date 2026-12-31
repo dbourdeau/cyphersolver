@@ -1,42 +1,42 @@
-<!-- Reading of Jean du Bellay to Montmorency (the Grand Maître), London, last day of June 1529 (BnF fr. 3040 f. 68, DECODE R4229) (Claude Opus 5.5, 23 Oct 2026): the text printed by Joachim Le Grand, Histoire du divorce de Henry VIII, t. III (1688) pp. 333-336, taken from the OCR in ref/legrand3_p330_400.txt (only this letter). Le Grand's margin note, interleaved by the OCR, says the letter is "toute écrite en chiffres" (vol. 1042 f. 68); the text is his decipherment. The OCR's misread letters are restored to the printed word (f for s, eufle = eusse, laiſſera = laisseray, ferviteur = serviteur, ayer = ayt, falſe = fasse, fauſſeré = fausseté, faffent = fassent, affeurant = asseurant, expitez = expirez, luing = Juing, Lertres = Lettres), the long s printed as s, line-end hyphens joined, margin notes and running heads left out. Le Grand's own omission marks ".... & ..." and "..." are kept as […]; "ung *" (a reference mark) as [*]. A word I cannot restore with certainty is [?word]. Spelling as printed. -->
+<!-- Reading of Jean du Bellay to Montmorency, London, 30 June 1529, from the signed original, BnF fr. 3040 ff. 68r-69v (Gallica btv1b9059870w, views 110-113), 31 Dec 2026 (chikchikchak, with Claude Opus 5.6). It replaces the text taken from Le Grand 1688. Cipher sign by sign: 30jun1529_transcription.txt; values: 30jun1529_signs.tsv; decoder: ../decode_signs.py. The signs now hidden in the binding are taken from the sign-by-sign copy Clairambault 329 f. 139 (btv1b9000762t, views 125-126). Made with Le Grand's text at hand: not a blind reading. No person has checked it. The first page (f. 68r, all in clear, on church affairs) is not given, except its last sentence. Marks: [?word] doubtful, [x] supplied, {x} a letter too many in the cipher, <...> one sign for a person. Punctuation and apostrophes are editorial. -->
 
-# Jean du Bellay, Bishop of Bayonne, to the Grand Maître (Montmorency), London, last day of June 1529
+# Jean du Bellay, Bishop of Bayonne, to Montmorency, London, 30 June 1529
 
 ## Reading
 
-Monseigneur, vous verrez par les Letres du Roy partie de ce que dernier vous saurois mander, si n'est vous bien asseurer
-que si le Duc de Soffolck a eu visaige de marbre, le Roy le a eu de albastre, voyant que vouliez avancer; mais ce n'a esté
-sans parler. Toutesfois je luy pardonne, à mon avis, qu'il est quelque peu paoureux, et non seulement craint, mais meurt
-de peur que, venant l'Empereur en Italie, le Pape ne revoque sa commission; qui disoit que j'eusse œuvre faite, quand je
-suis avec luy, auroit grand envie de mentir. Je laisseray ces propos; ils ne serviroient de riens pour ceste heure. Bien
-vous puis dire que, quand il ne fera rien de ce que vouldrez, il ne tiendra au Cardinal, qui est plus saige que luy, ny
-serviteur qu'il ayt. Advisez un peu comme il vous maine ses gens: c'estoit de la menée de […] et […] que le Duc de
-Suffolch estoit allé vers vous, pensant ung [*] à Amiens quant j'arrivay icy […]. Le Cardinal voulut rompre leur voyage,
-et aller incontinent à Cambray; il veist que ce Roy le trouvoit mauvais, il plia, mais il rendit leur commission digne
-de Maistre Bryan, puis par bon moyen les a revoqués pour n'estre à ceste Assemblée; et ne pensez pas qu'il soit le plus
-marry du monde si tout sera conclu avant l'arrivée de ceux qui y vont, quelque mine qu'il fasse, pourveu qu'il ne se
-fasse riens au prejudice de ce Roy pour retourner au mariage.
+Au demourant, Monseigneur, vous verrez par les lectres du roy partie de ce que vous sçauroye mander, si n'est vous bien asseurer que si <le duc de Suffolk> a eu visaige de marbre, <le roy d'Angleterre> l'a eu de albastre, voyant que vouliez vous avancer; mais ce n'a esté sans parler. Toutesfoiz je le luy pardonne: a mon advis qu'il est quelque peu amoureux, et non seulement craint, mais meurt de peur que, venant <l'Empereur> en Italie, <le Pape> revoque sa commission. Et qui disoyt que j'eusse euvre faicte quant suys avec luy, il auroyt grant envye de mentir. Je laisseray ses propoz; ilz ne serviroyent de riens pour ceste heure. Bien vous puys dire que, quant il ne fera partie de ce que vouldrez, il ne tiendra a <le cardinal d'York>, qui est plus saige que luy, ne serviteur qu'il ayt. Advisez ung peu, monseigneur, comme il vous maine ses gens: c'estoyt de la menée de [?le duc de Norfolk] que <le duc de Suffolk> estoyt allé vers vous, pensant luy faire faire ung <cardinal d'York> a Amyens. Quant j'arrivay icy, <le cardinal d'York> voulut rompre leur vo[y]aige et aller incontinent a ceste assemblée; il veyt que <ce roy> l'i trouvoyt mauvais, il plya, mais il rendit leur commission digne de maistre Bryant, puys par bon moyen les a revoquez pour n'estre a ceste assemblée; et ne pensez pas qu'il soyt le plus marry du monde si tout sera conclut avant l'arrivée de ceulx qui y vont, quelque myne qu'il facze, moyennant qu'il ne se face riens au prejudice de <ce roy>.
 
-Je vous avois écrit qu'il y auroit grant longueur, mais je voy que depuis la venuë de Stephen et Briant, aportant, comme
-je pense certainement, de la fausseté du brief, le Campege est demy vaincu d'abreger, pour plusieurs raisons longues à
-deduire, si n'est que le Pape se hastast de revoquer la commission; et ne pense pas que ce ne soit fait dans ung mois, si
-autre chose ne survient, et plustost par advanture; et si riens en empesche le Cardinal Campeige, sera à mon avis la
-crainte qu'il aura, sans occasion toutesfois, que le Roy et l'Empereur s'accordent et fassent amis, laissant celui-cy un
-peu derriere, et par consequent luy aussi. Je fais en cela bon office, toutesfois sans m'y mectre trop avant: j'ay prié
-de la part du Roy d'y entendre et accelerer avec force bonnes paroles, disant avoir Lectre, et cela leur a déja servi. A
-ce propos, Monsieur le Cardinal suplie le Roy tres humblement et tres affectionnement qu'il écrive un mot de sa main
-audict Campege, le priant de l'expedition de cette affaire, et l'asseurant bien que là où il feroit quelque chose en son
-bien, il le tiendra comme fait à luy-même, et luy en souviendra en tems et lieu, avec autres telles paroles ou
-semblables. Pour vous dire verité, Monseigneur, je ne voy pour cette heure chose quelle quelle soit plus pour servir à
-leur matiere, laquelle venant à fin ne vous peut estre que merveilleusement à propos; car outre l'amitié que le Roy porte
-au Roy son bon frere, sera un moyen pour l'advenir de vous faire tomber ce Roy à genoux. Par adventure ne seroit-il
-besoing que le Roy écrivist si apertement: Lectre demoure, et si n'y faudroit date, mais remettre le demourant sur ce que
-luy en auray dit dernierement, suivant ce qu'en avois dechargé par mes Lectres.
+Pour retourner au mariage, je vous avoye escript qu'il y auroyt grant longueur. Je voy que, depuys la venue de Stephen et Bryant, apportans la verification, comme je pense certainement, de la faulceté du brief, le Campege est demy vaincu d'abreger, pour plusieurs raisons longues a desduyre, si n'est que le pape se hastast de revoquer la commission; et ne pense pas que ce ne soyt faict dedens ung moys, si aultre chose ne survient, et plustost par adventure; et si riens en empesche le cardinal Campege, sera a mon advis la craincte qu'il aura, sans occasion toutesfoiz, que le roy et l'empereur s'accordent et facent amys, laissans cestuicy ung peu derriere, et par consequent luy aussi. Je faiz en cela bon office, toutsfoiz sans m'y mectre trop avant. Bien l'ay pryé de la part du roy d'y entendre et accelerer, avec force bonnes parolles, disant en avoir lectres, et cela leur a desia servy.
 
-Vos Ambassadeurs partiront Vendredy, et iront à grandes journées: j'espere que ce sera le retour de matines. Je n'ay voulu
-vous envoyer Courrier exprés, afin que, vous arrivant le pacquet, les dix jours soient expirez. Envoyant au Docteur Benet
-les Lettres de Monsieur le Legat, faites faire excuse de la longueur, que mon Courrier s'est rompu ung pied en chemin et
-a baillé le paquet à ung autre; il les croiront, car j'ay pourveu à cela; autrement ils verroient que j'aurois tout exprés
-mis cette longueur. Monseigneur, je me recommanderay à tant humblement en vôtre bonne grace, et prieray notre Seigneur
-vous donner bonne vie et longue. De Londres le dernier de Juing. A la Haye je n'écris à Madame, esperant que les Lettres
-du Roy et vostres luy serviront; je ne luy remetrois que redites.
+Et a ce propoz, monsieur le cardinal supplye le roy tres humblement et tres affectionnement qu'il escripve ung mot de sa main audict Campege, le pryant de l'expedition de cest affaire, et l'asseurant bien que la ou il fera quelque chose a son bien, il le tiendra comme faict a luy mesmes, et luy en souviendra en temps et lieu, avec aultres telles parolles ou semblables. Pour vous dire verité, monseigneur, je ne voy pour ceste heure chose, quelle qu'elle soyt, plus servir a leur matiere, laquelle venant a fin ne vous peult qu'estre merveilleusement a propoz; car, oultre la grant amytié que le roy porte au roy son bon frere, sera ung moyen pour a l'advenir vous faire tomber <ce roy> a genoulz. Par adventure ne seroyt il beesoing que le roy escripvist si apertement: lectre demoure, et si n'y fauldroyt date, mais remectre le demourant sus ce que luy en auray dict dernierement, suyvant ce qu'en avoye de charge par mes lectres.
+
+Voz ambassadeurs partiront vendredy et iront a grans journées; j'espere que ce sera le retour de matines. Je n'ay voulu vous envoyer courrier expres, affin que, vous arrivant le paacquet, les dix jours que sçavez fussent expirez. Envoyant au docteur Benet les lectres de monsieur le legat, faictes faire l'excuse de la longueur que mon courrier s'est rompu ung pied en chemin et a baillé le pacquet a ung aultre: ilz le croiront, car j'ay pourveu a cela. Aultrement, monseigneur, ilz verroient bien que j'auroye tout expres faict ceste longueur.
+
+Monseigneur, je me recommanderay a tant humblement en vostre bonne grace, et prieray nostre Seigneur vous donner bonne vie et longue. De Londres, le dernier de juing, a haste. Je n'escriptz a madame, esperant que les lectres du roy et vostres luy serviront; je ne luy mectroye que redictes.
+
+## Where the leaf differs from Le Grand (1688, III pp. 333-336)
+
+| Le Grand | Leaf | Remark |
+|---|---|---|
+| quelque peu paoureux | quelque peu **amoureux** | signs a, m, o, u, r, e, u, x. The m is at the end of f. 68v l. 4, hidden in the binding; it stands in the copy, Clair. 329 f. 139. The a before it is visible in the original, so *paoureux* does not fit |
+| la menée de […] et […] | two nulls and **one** person sign | *Letters and Papers* IV 5742 has "du duc de Norfolc", from a transcript |
+| pensant ung [*] à Amiens | pensant luy faire faire ung <cardinal d'York> a Amyens | L&P: "un Carsal (Cardinal ?) Dyort" |
+| aller incontinent à Cambray | aller incontinent a ceste assemblée | |
+| rien de ce que vouldrez | partie de ce que vouldrez | |
+| pourveu qu'il | moyennant qu'il | |
+| au prejudice de ce Roy pour retourner au mariage. | au prejudice de ce roy. Pour retourner au mariage, … | new paragraph on the leaf |
+| de la fausseté du brief | la verification … de la faulceté du brief | |
+| les dix jours soient expirez | les dix jours que sçavez fussent expirez | |
+| mis cette longueur | faict ceste longueur | |
+| à la Haye je n'écris | (juing) **a haste**. Je n'escriptz | "in haste", in clear; not The Hague |
+
+## Compared with Scheurer (1969), I pp. 58-59 (seen 31 Dec 2026, photograph of the two pages)
+
+Scheurer prints the deciphered words in italics. He **already has *amoureux***, so that correction of Le Grand is his, not ours. He also prints "ilz ne serviroyent de riens. Pour ceste heure, bien vous
+puys dire", and agrees with the reading above in *partie*, *moyennant*, *a ceste assemblee*, *sçavez fussent expirez*, *faict ceste longueur*. Where the two differ:
+
+| Here | Scheurer | Remark |
+|---|---|---|
+| la menée de [?le duc de Norfolk] | la menee de *Anne Boleyn* | open. The sign (a box to the left of a crossed stem) occurs once. It is not the sign that stands for Mlle de Boulen on 17 October (a cross with four dots). *Letters and Papers* IV 5742 has Norfolk |
+| que j'eusse euvre faicte | que j'eusse *eu refaicte* | the second sign is the double u of *trouué*, *trouuez*, *nouuelles*: e-uu-r-e, "euvre faicte" (the work done) |
+| docteur Benet | docteur Kenit (William Knight) | in clear on the leaf; Le Grand has Benet |

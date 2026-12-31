@@ -502,7 +502,7 @@ Requests of George Lasry, 31 December 2026 ([requests.md](requests.md)). Shares 
 | R448 | [Polish General Staff circular to 12 addressees, 6 February 1920 (No. 5622/II)](https://www.ww1ciphers.com/m/2201) | catalogue 6793 | Status and link, held by a target. |
 | R449 | [Warsaw to Copenhagen, 20 February 1920 (No. 7676/II)](https://www.ww1ciphers.com/m/2220) | catalogue 6801 | Read elsewhere, in part. |
 | R450 | [Warsaw to General Karnicki via Constantinople, 28 February 1920 (No. 8738/II)](https://www.ww1ciphers.com/m/2246) | catalogue 11073 | Read elsewhere, in part. |
-| R451 | [CAW-WBH, I.301.8.653/3, p. 54, intercept 108 and 109, 28 February 1920](https://www.ww1ciphers.com/m/15436) | catalogue 10629 | Read elsewhere, in part. |
+| R451 | [CAW-WBH, I.301.8.653/3, p. 54, intercept 108 and 109, 28 February 1920](https://www.ww1ciphers.com/m/15436) | catalogue 10629 | Status and link, held by a target. |
 | R452 | [Station PTG to Lithuanian legation, Riga, March 1920](https://www.ww1ciphers.com/m/2340) | catalogue 10635 | Read elsewhere. |
 | R453 | [Warsaw to General Karnicki via Constantinople, 4 March 1920 (No. 8566/II)](https://www.ww1ciphers.com/m/2240) | catalogue 11072 | Read elsewhere. |
 | R454 | [Warsaw to Belgrade and Bucharest, 6 March 1920 (No. 10168/II)](https://www.ww1ciphers.com/m/2262) | catalogue 6833 | Read elsewhere, in part. |
@@ -510,8 +510,8 @@ Requests of George Lasry, 31 December 2026 ([requests.md](requests.md)). Shares 
 | R456 | [Warsaw to Budapest, 17 March 1920 (No. 11245/II)](https://www.ww1ciphers.com/m/2275) | catalogue 6839 | Read elsewhere, in part. |
 | R457 | [Warsaw to Belgrade, 21 March 1920 (No. 10289A/II)](https://www.ww1ciphers.com/m/2266) | catalogue 6834 | Read elsewhere, in part. |
 | R458 | [Warsaw to Budapest, 2 April 1920 (No. 12199/II)](https://www.ww1ciphers.com/m/2290) | catalogue 6847 | Read elsewhere, in part. |
-| R459 | [Station NG to Station KP, 2 August 1920](https://www.ww1ciphers.com/m/3012) | catalogue 6976 | Read elsewhere, in part. |
-| R460 | [CAW-WBH, I.301.8.650/2, p. 23, 7 August 1920](https://www.ww1ciphers.com/m/2113) | catalogue 12177 | Read elsewhere, in part. |
+| R459 | [Station NG to Station KP, 2 August 1920](https://www.ww1ciphers.com/m/3012) | catalogue 6976 | Status and link, held by a target. |
+| R460 | [CAW-WBH, I.301.8.650/2, p. 23, 7 August 1920](https://www.ww1ciphers.com/m/2113) | catalogue 12177 | Status and link, held by a target. |
 | R461 | [Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 8 November 1920](https://www.ww1ciphers.com/m/15636) | catalogue 6697, 6698 | Under half read, stays open; status and link, held by a target. |
 | R462 | [Moscow to Gopner, Tashkent, 8 December 1920](https://www.ww1ciphers.com/m/15480) | catalogue 6532 | Read elsewhere. |
 | R463 | [Berlin to Georgy Chicherin, Moscow, 3 January 1921](https://www.ww1ciphers.com/m/15560) | catalogue 9585 | Read elsewhere, in part. |

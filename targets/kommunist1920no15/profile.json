@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "target": "kommunist1920no15",
+ "title": "Soviet radiotelegram no. 15 (part 1, key Kommunist), 25 October [1920 or 1921]",
+ "documents": [
+  {
+   "id": "p97",
+   "read": "read in part",
+   "shelfmark": "CAW I.301.8.664/5, p. 97 (f. 656)",
+   "date": "25 October [1920 or 1921]",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "2oi -> 2üm, 10f (intercepted by Polish 4th Army, Oddział II, no. 447/II Rw)",
+   "language": "Russian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No Polish Cipher Bureau decryption on p. 97 (f. 656) or verso p. 98 (f. 657); later April 1921 telegrams on pp. 99-108 use different cipher keys."
+   },
+   "length": {
+    "tokens": 69,
+    "distinct": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Centralne Archiwum Wojskowe (WBH), I.301.8.664/5, p. 97 (f. 656), via Wayback Machine (https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf), rendered at 250 DPI with 4x zoom on g46-g69.",
+    "image_quality": "good",
+    "notes": "All 69 surviving five-digit groups (345 digits) of the 275-group message transcribed from the 250 DPI scan. Remaining groups 70-275 are not in I.301.8.664/5."
+   }
+  }
+ ],
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading on p. 97 or verso p. 98; pp. 99-108 hold different April 1921 komunist telegrams (3981, 3989) using different cipher tables.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Directed the attack. All 69 five-digit groups and the derived table were verified directly against the 250 DPI scan.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "replay.py"
+  ],
+  "models": [
+   "Gemini (Antigravity)"
+  ],
+  "first_date": "2026-12-31",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Rendered I.301.8.664/5 pp. 95-109 at 250 DPI and transcribed all 69 surviving five-digit groups of no. 15 on p. 97 (f. 656), zooming 4x on g46-g69.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Tested XXN triplet framing (variable null digit d3) across the 345-digit stream: 100/115 raw offset-0 pairs fall in [01..29] (77/77 in g01-g46, exact binomial p < 10^-41; IC = 0.05400).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "key matching"
+   ],
+   "what": "Screened 3,836 Russian keywords under the exact Polish Cipher Bureau outside-in alternating-column transposition rule (same rule as krasnyj1920, pechatkino1920, klub1920); single hit коммунист (deduplicated комунист, width 8) recovered the plaintext immediately. (The exploratory keyword-screen script is not bundled; control.py tests the resulting table non-circularly.)",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "what": "Decoded all 112 valid XXN triplets in g01-g69 verbatim (77 consecutive in g01-g46 plus 35 in g47-g69); kept the 5 localized framing/transmission anomalies in g47-g63 (stray 6, 66, 6, 0058, 73) explicitly marked as open.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-31",
+   "verdict": "not applicable",
+   "notes": "Table derived by exact keyword transposition (коммунист, W=8) identical to sibling targets krasnyj1920, pechatkino1920, and klub1920. control.py verifies XXN framing (p < 10^-41), IC (0.05400), and non-circular Russian unigram/top-50-bigram scores against 2,000 random permutations."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key sheet or reading survives on p. 97. The indicator 'kommunist' is written on the form, and the exact Polish Cipher Bureau 29-letter column-transposition rule (identical to krasnyj1920, pechatkino1920, klub1920) applied to коммунист (width 8) recovers the full Russian text.",
+  "key_evidence": "All 77 consecutive triplets of g01-g46 decode without a single gap to grammatical Russian referencing radio messages 559 and 549, operational, Mogilev, 2420, and VChK; after the stray 6s in g47-g53, g54-g69 cleanly resume with 'предлагае[м] еже[д]невны[е] состоя[ния]'. 19 table entries occur 2+ times (confirmed), 3 occur once (probable), and 7 unattested rare letters are fixed by the rule (inferred).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "fraction_read": 0.625,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "20 sure exact words out of 32 word-slots (62.5%; 12 holes: n[a], oper[a]tivnaya, predlagae[m]/0058, ezhe[d]nevny[e]/73, sostoya[..], stray digit runs 6, 66, 6, and the four isolated single-letter fragments д, д, ч, п). Counting those four single-letter fragments gives 24/32 (75.0%). Groups 70-275 missing from I.301.8.664/5.",
+  "gaps": [
+   {
+    "item": "p97: g47-g53 stray digits (6, 66, 6)",
+    "blocker": "illegible",
+    "detail": "Four stray 6 digits break XXN framing after 018 (к), 129 (ч), and 214 (и); intervening triplets cleanly read дидсемьч ... и ... т."
+   },
+   {
+    "item": "p97: g60-g63 (0058, 73)",
+    "blocker": "illegible",
+    "detail": "0058 (00 filler plus possible truncated 158 = м completing предлагаем) and 73 (context requires 28 = д for ежедневные)."
+   },
+   {
+    "item": "p97: groups 70-275",
+    "blocker": "needs-physical-access",
+    "detail": "Header states 275 groups, but only part 1 (groups 1-69) survives on p. 97; remaining sheets are not in I.301.8.664/5."
+   }
+  ],
+  "credits": [
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "Transcribed all 69 surviving groups of p. 97, recovered the exact коммунист (W=8) substitution table, verified g47-g69 anomalies at 4x zoom, and translated part 1."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-30",
+    "note": "Catalogue 13160: record located in CAW I.301.8.664/5."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "p97", "reading_review": {"grade": "B", "by": "PR review of #5596 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: the address and references in groups 1-46 are good Russian; the broken end gives only a few words. 20 of 32 words sure, 12 holes. Scan not compared."},
+    "label": "Radiotelegram nr 15 (part 1, 69/275 groups), 25 October [1920 or 1921]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read in part",
+    "read_share": 0.625,
+    "cipher_words": 32,
+    "holes": 12,
+    "summary": "Operational message to VChK referencing radiograms 559 and 549 and Mogilev (2420), proposing something daily; the text breaks off there."
+   }
+  ],
+  "notes": "Catalogue leaves the year open (1920 or 1921); header reads '1 čast = kommunist tok' (part 1). Do not confuse with April 1921 telegrams 3981 (pp. 99-101, even two-digit codes 02-56) and 3989 (pp. 102, 107-108) in the same file, which carry the indicator komunist (single m) but use different cipher tables."
+ },
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Two-digit numeric substitution (01-29) generated from the keyword коммунист (width 8, outside-in alternating columns) over a 29-letter Cyrillic alphabet, padded with a variable null digit N into XXN triplets transmitted in five-digit groups.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "5",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 10
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "sibling_key": "Same Polish Cipher Bureau 29-letter column-transposition rule as krasnyj1920, pechatkino1920, and klub1920."
+ }
+}

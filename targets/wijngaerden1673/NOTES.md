@@ -33,6 +33,16 @@ Mean log10 score of Dutch letter trigrams. The 200 control keys keep the blocks 
 
 A second Claude agent transcribed the seven passages blind: every number is the same.
 
+**Count with the register (31 December 2026).** By the answer to #4889 a word that stands in a clear copy of the same message counts as read. Rule, word table and limits: `count_2026-12-31/README.md`.
+
+| letter | cipher words | key alone | with the register |
+|---|---|---|---|
+| 31 October 1673 | 46 | 40 | 44 (95.6%) |
+| 4 November 1673 | 22 | 17 | 19 (86.3%) |
+| 9 December 1673 | 14 | 11 | 14 (100%) |
+
+The letter of 4 November has one more code than we copied: 137 on scan 0159, line 13 ("tegens 137 sal treeden"). The register has a number there too, 105 (inv. 11671 scan 0580).
+
 ## What the comparison shows
 
 | cipher letter | clear copy | date |

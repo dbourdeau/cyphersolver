@@ -20360,7 +20360,7 @@
     "verdict": "open"
    },
    "repository": "ags",
-   "outcome": "attempted, open: read in part (targets/farnese1580, targets/doria1572, targets/idiaquez1577, targets/sfondrati1583, targets/sfondrato1582). Read: EST,LEG,1416,225; 1414,101; 1410,138; 1418,77, 79, 80 and 83. Read in part: 1402,259; 1418,46 (122 of 129 words) and 145 (140 of 156). In progress: 1416,218 to 221. Taken out of the list on 31 Dec 2026: 1410,138 and 1418,79, 80 and 83 (Brice Dudout, PRs #5544 and #5546). Two ciphers cover all the letters read so far from 1577 on: Cp.30, which is the Genoa table of 1577, and Cg.12 from 1582. Try them first on the rest."
+   "outcome": "attempted, open: read in part (targets/farnese1580, targets/doria1572, targets/idiaquez1577, targets/sfondrati1583, targets/sfondrato1582). Read: EST,LEG,1416,225; 1414,101; 1410,138; 1418,77, 79, 80 and 83. Read in part: 1402,259; 1418,46 (122 of 129 words) and 145 (140 of 156); 1416,190 and 191, one letter of Doria (550 of 649; targets/sfondrati1583/doria1582, Brice Dudout, PR #5644). In progress: 1416,218 to 221. Taken out of the list on 31 Dec 2026: 1410,138 and 1418,79, 80 and 83 (Brice Dudout, PRs #5544 and #5546). Two ciphers cover all the letters read so far from 1577 on: Cp.30, which is the Genoa table of 1577, and Cg.12 from 1582. Try them first on the rest."
   },
   {
    "id": 749,
@@ -20659,7 +20659,7 @@
     "by": "claude frame check p02"
    },
    "repository": "ags",
-   "outcome": "attempted, open: read in part (targets/oviedo1571, targets/idiaquez1577, targets/genova1580). 31 Dec 2026: nineteen letters of 1581 are read with Cp.30 (targets/genova1580/mendoza1581, Andrew Aymeloglu, PR #5570) and taken out of the list: EST,LEG,1414, nos. 4, 16, 22, 26, 32, 38, 40, 46, 49, 54, 67, 85, 93, 99, 107, 153, 161, 163 and 242. Nos. 8, 15, 39, 98 and 100 stay in the list but are other copies of nos. 4, 16, 38, 99 and 93, so their text is known. Cp.30 is the first key to try on the items of 1416 (1582)."
+   "outcome": "attempted, open: read in part (targets/oviedo1571, targets/idiaquez1577, targets/genova1580, targets/sfondrati1583). 31 Dec 2026: nineteen letters of 1581 are read with Cp.30 (targets/genova1580/mendoza1581, Andrew Aymeloglu, PR #5570) and taken out of the list: EST,LEG,1414, nos. 4, 16, 22, 26, 32, 38, 40, 46, 49, 54, 67, 85, 93, 99, 107, 153, 161, 163 and 242. Nos. 8, 15, 39, 98 and 100 stay in the list but are other copies of nos. 4, 16, 38, 99 and 93, so their text is known. EST,LEG,1416,171 and 172 (Pedro de Mendoza, 1582) are read in part with Cg.12: 407 of 506 words (targets/sfondrati1583/genova1582_171_172, Brice Dudout, PR #5643). They stay in the list. EST,LEG,1419,5 was tested only (PR #5665): Cg.12 came nearest of six keys, but the test was not passed. For the items of 1416 of October to December 1582 Cg.12 is the first key to try; for earlier items, Cp.30."
   },
   {
    "id": 756,
@@ -46906,7 +46906,7 @@
    "shelfmark": "AGAD, zesp. 338, 1/338/0/1/128, 130, 143 (no decipherment noted); 131 read in part (targets/agad131/); siblings 129, 132-136, 138, 140-142 (solved)",
    "folio_note": "scans online",
    "cls": "A",
-   "status": "29 Dec 2026 (issue #4499, Krzysztof Atlasiewicz): no. 128 p. 1 (60 of 71 words) and no. 143 scan 3 (112 of 134 words) read in part with the grilles of targets/agad130; no. 128 has an old decipherment on page 3 of its unit. 10 Nov 2026: no. 131 read in part by Prabal Gupta with the key of letter 446 applied unchanged (issue #331, targets/agad131/): about 435 of some 460 cipher words read. Earlier: Catalogue: nos. 135-142 'z interlinearnem rozwiązaniem', 129 'szyfr rozwiązany', 132 'z rozwiązaniem szyfru'; 131 'nierozszyfrowany', 143 'częściowo szyfr nierozwiązany'.",
+   "status": "29 Dec 2026 (issue #4499, Krzysztof Atlasiewicz): no. 128 p. 1 (60 of 71 words by the grille alone) and no. 143 scan 3 (112 of 134 words) deciphered with the grilles of targets/agad130. No. 128 has an old decipherment on page 3 of its unit; with it 68 of 71 words are read, and no. 128 p. 1 counts as read (Brice Dudout, 31 Dec 2026). No. 143 stays read in part. 10 Nov 2026: no. 131 read in part by Prabal Gupta with the key of letter 446 applied unchanged (issue #331, targets/agad131/): about 435 of some 460 cipher words read. Earlier: Catalogue: nos. 135-142 'z interlinearnem rozwiązaniem', 129 'szyfr rozwiązany', 132 'z rozwiązaniem szyfru'; 131 'nierozszyfrowany', 143 'częściowo szyfr nierozwiązany'.",
    "why": "Interlinear siblings give a key directly, which may read the unsolved letters and the Branicki family ciphers.",
    "importance": 3,
    "solvability": 5,
@@ -46971,7 +46971,7 @@
    "repository": "agad",
    "outcome": "attempted, open",
    "known": "No. 131 is read in part in targets/agad131/ (agad131.html, read after matching with the key of letter 446 from branicki1757, Prabal Gupta): 576 French cipher words with 22 holes (96.3%), held at read in part because three cipher signs and code 190 are unread and the two transcription passes are not settled on the scans. Nos. 129, 132-136, 138 and 140-142 carry a decipherment of the time (catalogue description; not checked here).",
-   "open": "Nos. 128, 130 and 143 (143 'częściowo szyfr nierozwiązany'): no decipherment noted, scans online. No. 128 p. 1 attempted by Jakub Frąckiewicz (issue #2732, 12 Dec 2026, with Grok 4.7): 17 lines, 312 letters, French letter statistics (IC 0.069); simple substitution, keyed columnar widths 15-18, rail fence 2-8 and the 17 x 17 grille of 129 negative with matched controls, and the 18 x 18 grille of targets/agad130 negative (round-18 review); a grille on the real cell layout of the page is the open route; recorded in targets/agad130/NOTES.md (his transcription not filed yet; the vetting counted about 13 lines on 128 p. 1 against his 17). No. 143 p. 3: his provisional 378-letter reading of 12 of 18 lines (not filed) rejects the 446 key, as targets/agad130 did. No. 130 is read in part in targets/agad130 (scans 5-6). Nos. 137 and 139 are in neither list. In no. 131: code 190, three cipher signs, the conjectures 185 and 275.",
+   "open": "Nos. 130 and 143 (143 'częściowo szyfr nierozwiązany'): no decipherment noted, scans online. No. 128 p. 1 is deciphered since (see status); first attempted by Jakub Frąckiewicz (issue #2732, 12 Dec 2026, with Grok 4.7): 17 lines, 312 letters, French letter statistics (IC 0.069); simple substitution, keyed columnar widths 15-18, rail fence 2-8 and the 17 x 17 grille of 129 negative with matched controls, and the 18 x 18 grille of targets/agad130 negative (round-18 review); a grille on the real cell layout of the page is the open route; recorded in targets/agad130/NOTES.md (his transcription not filed yet; the vetting counted about 13 lines on 128 p. 1 against his 17). No. 143 p. 3: his provisional 378-letter reading of 12 of 18 lines (not filed) rejects the 446 key, as targets/agad130 did. No. 130 is read in part in targets/agad130 (scans 5-6). Nos. 137 and 139 are in neither list. In no. 131: code 190, three cipher signs, the conjectures 185 and 275.",
    "as_of": "2026-12-20"
   },
   {
@@ -71195,16 +71195,16 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family G (9 records)",
+   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family G (7 records)",
    "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 122, 136, 142, 146, 152, 161, 172, 173, 174 (DECODE R5422, R5436, R5442, R5446, R5452, R5461, R5472, R5473, R5474)",
-   "folio_note": "Sign hand: letters in clear Italian with cipher passages in several sign hands (letters-and-numerals in R5442; geometric signs in R5461; letters-and-numerals in R5472-R5474); clear text around the signs gives running cribs, and R5436 carries a clear text marked \"da cifra\". R5436 is a clear leaf headed as a decipherment; R5472-R5474 are multi-page (3-4 pp.), the last two bound as register openings.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 136, 146, 152, 161, 172, 173, 174 (DECODE R5436, R5446, R5452, R5461, R5472, R5473, R5474)",
+   "folio_note": "Sign hand: letters in clear Italian with cipher passages in several sign hands (geometric signs in R5461; letters-and-numerals in R5472-R5474); clear text around the signs gives running cribs, and R5436 carries a clear text marked \"da cifra\". R5436 is a clear leaf headed as a decipherment; R5472-R5474 are multi-page (3-4 pp.), the last two bound as register openings.",
    "cls": "A",
-   "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves. 30 Dec 2026: R5451 (no. 151), formerly in this entry, is read in targets/gazo1461 with the key of Antonio Gazo, 13 January 1461 (Albertoni 97, DECODE R2853 P125 right; issue #5439). Try this key on R5461 first. 31 Dec 2026: R5440 (no. 140) is read in targets/antici1458 (issue #5549, Mikael Hammarlind): Bartolomeo Antici da Recanati to Francesco Sforza, [30 August 1458], in print from the chancery's decipherment (Senatore 2004, no. 36). By his tests the key of R5440 reads none of R5422, R5442, R5446, R5452, R5472, R5473 and R5474, and the Gazo key does not read R5461: the family is not one cipher.",
+   "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves. 30 Dec 2026: R5451 (no. 151), formerly in this entry, is read in targets/gazo1461 with the key of Antonio Gazo, 13 January 1461 (Albertoni 97, DECODE R2853 P125 right; issue #5439). Try this key on R5461 first. 31 Dec 2026: R5440 (no. 140) is read in targets/antici1458 (issue #5549, Mikael Hammarlind): Bartolomeo Antici da Recanati to Francesco Sforza, [30 August 1458], in print from the chancery's decipherment (Senatore 2004, no. 36). By his tests the key of R5440 reads none of R5422, R5442, R5446, R5452, R5472, R5473 and R5474, and the Gazo key does not read R5461: the family is not one cipher. 31 Dec 2026: R5422 (no. 122) is in targets/brandolini1453: Tiberto Brandolini to Francesco Sforza, 6 February [1453], key of 21 December 1452 (Albertoni 97, DECODE R2853 P58; issue #5622, Mikael Hammarlind). R5442 (no. 142) is in targets/forlivio1459: key of Stefano de Forlivio, May 1459 (R2853 P107; issue #5599, Mikael Hammarlind). By Brice Dudout's tests the Forlivio key gives no agreement on ten other pieces under the existing sign names.",
    "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
    "importance": 4,
    "solvability": 4,
@@ -71213,25 +71213,15 @@
    "verify": "Decide for each passage which sign family it belongs to, then use the clear text as cribs; test R5436 against its cipher twin. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
    "links": [
     {
-     "label": "DECODE R5422",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5422"
-    },
-    {
      "label": "DECODE R5436",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5436"
-    },
-    {
-     "label": "DECODE R5442",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5442"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
    "decode_ids": [
-    5422,
     5436,
-    5442,
     5446,
     5452,
     5461,
@@ -139379,7 +139369,7 @@
   },
   {
    "id": 4412,
-   "counted": true,
+   "counted": false,
    "year": 1818,
    "date": "30 April 1818",
    "title": "Juan Ruiz de Apodaca to José García de León, cipher passages in dispatch no. 48, 30 April 1818",
@@ -139389,24 +139379,32 @@
    "region": "Americas",
    "period": "1801-1900",
    "shelfmark": "Archivo General de Indias, ESTADO,32,N.10 (ES.41091.AGI/14.2.13//ESTADO,32,N.10), PARES 64073, dispatch no. 48",
-   "folio_note": "PARES lists 26 folios for the complete unit including copies of enclosures. Cipher folio numbers were not independently located.",
+   "folio_note": "Cipher only on image 7 of the 60 (by the contributor's look at all of them): 14 lines, 130 numbers.",
    "cls": "C",
-   "status": "Official finding aid explicitly identifies cipher in the April dispatch. No full reading of the exact dispatch located.",
+   "status": "Already deciphered at the time. The only cipher in the unit is on image 7, with the letter written above every number.",
    "why": "Viceroy’s report on the Napoleonic expatriate enterprise linked to Charles and Henri Lallemand and Galveston.",
    "importance": 4,
    "solvability": 4,
    "difficulty": 2,
-   "score_note": "A key is known for separate 1818 Apodaca traffic. The April 30 dispatch and its possible key remain to be compared at image level.",
-   "verify": "Identify the cipher in the digitized dispatch separately from its copied enclosures. Check the April 1818 correspondence and Narváez chapter I, section 3 for a matching key or previously published plaintext.",
+   "score_note": "Closed on 31 December 2026: the letters of the time stand above every number.",
+   "verify": "Compare the 20 values with Narváez (2019), ch. I, sect. 3, and with Lohmann's alphabet for dispatch no. 414.",
    "source": "Archivo General de Indias, Secretaría de Estado y del Despacho de Estado, PARES",
    "seen": "catalogue",
-   "access": "archive",
-   "access_note": "PARES metadata identifies unrestricted online scans. The image viewer could not be opened in this pass.",
-   "needs_archive_scan": "yes",
+   "access": "online",
+   "access_note": "Open images on PARES 64073.",
+   "needs_archive_scan": "no",
    "links": [
     {
-     "label": "Official AGI item description with cipher notation",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/64073"
+     "label": "PARES 64073",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/64073"
+    },
+    {
+     "label": "Narváez, Historia Mexicana 71-3 (2022), note 28",
+     "href": "https://doi.org/10.24201/hm.v71i3.4365"
+    },
+    {
+     "label": "Carlos Ortega, copy and table",
+     "href": "https://github.com/coforfe/carta-apodaca-1818"
     },
     {
      "label": "Published Lallemand documentary edition, other letters and ciphered reports",
@@ -139421,9 +139419,9 @@
     "date": "2026-12-06",
     "by": "dbourdeau with Codex",
     "seen": {
-     "kind": "not online",
-     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/64073",
-     "extent": "One exact identified dispatch no. 48; the 26 folios listed include other enclosures. Unrestricted scans listed, but browser and archive tool could not open them to locate the exact passages.",
+     "kind": "transcription",
+     "where": "Carlos Ortega's copy of image 7, https://github.com/coforfe/carta-apodaca-1818, issue #5663; our review did not open the image.",
+     "extent": "Image 7 of 60: 14 lines, 130 numbers, by the contributor's copy.",
      "cipher": "AGI item description says ‘Parte de la carta va cifrada’ for dispatch no. 48 and lists its enclosures separately."
     },
     "prior_art": {
@@ -139445,7 +139443,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "agi"
+   "repository": "agi",
+   "outcome": "contemporary translation found: a hand of the time wrote the letters above the numbers, on image 7 of the same unit (Roberto Narváez 2022, note 28, for the leaf; Carlos Ortega, issue #5663, for the copy)",
+   "known": "Image 7 has 14 lines of cipher, 130 numbers with 20 values, one number for each letter, and the letters of the time above them: \"con tantos gastos, recelos y cuidados, el hacernos dueños de Nueva Orleans y toda la Luisiana, ya por convenios políticos o por vía de armas, por ser aquel Estado\" (29 words, no hole). The viceroy proposes to take New Orleans and all Louisiana, by treaty or by arms. Roberto Narváez had pointed to this leaf before: Historia Mexicana 71-3 (2022), doi 10.24201/hm.v71i3.4365, note 28, which assigns its numbers to a simple substitution system prepared in 1817; the system is treated in Criptografía diplomática, política y militar en México, 1813-1926 (2019), ch. I, sect. 3. Copy, table and check by Carlos Ortega (coforfe) with Claude, issue #5663, https://github.com/coforfe/carta-apodaca-1818 (CC BY 4.0). Our own note of 9 November 2026 (research/sweep_2026-11_pares_diversos_19c/README.md) had already left this unit out for the same reason; it was promoted by mistake on 6 December, when the images were not opened.",
+   "open": "Whether the book of Narváez (2019) prints the text or the key, and whether Lohmann's alphabet for Apodaca's no. 414 is the same. Our review saw neither the image nor the two publications of Narváez.",
+   "as_of": "2026-12-31"
   },
   {
    "id": 4413,
@@ -285308,12 +285310,12 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
+   "outcome": "read in part: 20 of 27 groups by the strict count (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html). George Lasry also reads it on The WWI Cipher Repository (https://www.ww1ciphers.com/m/3011, December 2026); which came first is not known.",
    "note": "Read on George Lasry's WWI Cipher Repository (his list of 30 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
   },
   {
    "id": 6976,
-   "counted": false,
+   "counted": true,
    "year": 1920,
    "date": "1920-08-02",
    "title": "Four-digit Soviet transmission forwarded in Chełm relay 239, 2 August 1920",
@@ -285325,7 +285327,7 @@
    "shelfmark": "CAW–WBH, NDWP Division II, I.301.8.670, part 2, f. 193, Chełm relay no. 239",
    "folio_note": "PDF p. 55 upper only, dated 2 August at 20:00 in the received strip, copied at 07:00 and forwarded from Chełm at 09:25 on 3 August. The heading contains `gr 81`, while 32 four-digit groups are visible before the service figures and footer. Catalogue only the observed four-digit portion; what the heading count includes is uncertain.",
    "cls": "B",
-   "status": "Modern decryption by George Lasry, December 2026, with the code book of 1920 and the page labels of August 1920 (Cyphersolver pull request 4619) (about 82% of the words of his text without brackets), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/3012; George Lasry's requests of 31 Dec 2026, research/ww1ciphers_lasry_2026-12-31). Earlier: Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.",
+   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked. On The WWI Cipher Repository: Modern decryption by George Lasry, December 2026, with the code book of 1920 and the page labels of August 1920 (Cyphersolver pull request 4619) (about 82% of the words of his text without brackets) (https://www.ww1ciphers.com/m/3012; George Lasry's requests of 31 Dec 2026).",
    "why": "The lower five-digit body starts 18655 38476 43628 17059 and carries green historical plaintext. Its plain end is a separate transmission; the upper numeric segment ends in a service line credited to Banaszkiewicz. No running interlinear reading is visible across the upper four-digit portion.",
    "importance": 3,
    "solvability": 2,
@@ -285379,8 +285381,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in part, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
-   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 31 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
+   "outcome": "decoded, not read: 21 of 32 groups (targets/sovcode-aug1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html)."
   },
   {
    "id": 6979,
@@ -285666,7 +285667,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "decoded, not read: 11 of 20 groups (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html)."
   },
   {
    "id": 6984,
@@ -285955,7 +285957,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
+   "outcome": "read in part: 60 of 71 groups by the strict count (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html). George Lasry also reads it on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15416, December 2026); which came first is not known.",
    "note": "Read on George Lasry's WWI Cipher Repository (his list of 30 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
   },
   {
@@ -286025,7 +286027,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "decoded, not read: 24 of 35 groups of one copy, 30 of 40 of the other (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html)."
   },
   {
    "id": 6989,
@@ -286094,7 +286097,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "decoded, not read: 22 of 30 groups (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html)."
   },
   {
    "id": 6990,
@@ -286159,7 +286163,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "decoded, not read: 5 of 13 groups (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html)."
   },
   {
    "id": 6992,
@@ -286228,7 +286233,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "decoded, not read: 21 of 38 groups (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html)."
   },
   {
    "id": 6993,
@@ -286518,7 +286524,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
+   "outcome": "read in part: 41 of 50 groups by the strict count (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html). George Lasry also reads it on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15412, December 2026); which came first is not known.",
    "note": "Read on George Lasry's WWI Cipher Repository (his list of 30 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
   },
   {
@@ -286601,7 +286607,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
+   "outcome": "read in part: 36 of 52 groups by the strict count (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html). George Lasry also reads it on The WWI Cipher Repository (https://www.ww1ciphers.com/m/15413, December 2026); which came first is not known.",
    "note": "Read on George Lasry's WWI Cipher Repository (his list of 30 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
   },
   {
@@ -466027,14 +466033,15 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "decoded, not read: report 107 is in the same key, 21 of 37 groups (targets/station10ath1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html)."
   },
   {
    "id": 10629,
-   "counted": false,
+   "counted": true,
    "year": 1920,
    "date": "1920-02-28",
-   "title": "Station 10 reports 108 and 109, repeated numeric transmission to ATH, 28 February 1920",
+   "title": "Station 10 reports 108 and 109, two numeric transmissions to ATH, 28 February 1920",
    "correspondents": "4FO → ATH (station readings tentative)",
    "place": "Polish field radio station 10 (intercept)",
    "language": "Undetermined, four-digit groups",
@@ -466043,8 +466050,8 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 3, PDF p. 54, station 10 report 108",
    "folio_note": "PDF pp. 54–55, pencil leaves 313–314. Begin at report 108 below report 107. The second copy, report 109 at 06:10, supplies the circuit and date. Both copies contain uncertain digits. The first has extra or repeated lines.",
    "cls": "C",
-   "status": "Modern decryption by George Lasry, December 2026, with the code book of 1920 and the page labels of February 1920 (74 of 94 groups), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/15436; George Lasry's requests of 31 Dec 2026, research/ww1ciphers_lasry_2026-12-31). Earlier: Large four-digit grids share 4850 3011 5400 and 8184 9018 2017. The first repeats a line ending 3017 2403 3850. Both have 2295 8648 1299 later in the body and 9971 4975 near the end. No plaintext gloss visible. No matching reading for Station 10 reports 108 and 109, repeated numeric transmission to ATH, 28 February 1920 located in dated web searches or the HistoCrypt and Cryptologia indexes.",
-   "why": "The long matches at multiple positions support treating the two reports as witnesses of one transmission. Report 107 has a separate closing and a different body. No other matching catalogue item or open claim found.",
+   "status": "Large four-digit grids share 4850 3011 5400 and 8184 9018 2017. The first repeats a line ending 3017 2403 3850. Both have 2295 8648 1299 later in the body and 9971 4975 near the end. No plaintext gloss visible. No matching reading for Station 10 reports 108 and 109, two numeric transmissions to ATH, 28 February 1920 located in dated web searches or the HistoCrypt and Cryptologia indexes. On The WWI Cipher Repository: Modern decryption by George Lasry, December 2026, with the code book of 1920 and the page labels of February 1920 (74 of 94 groups) (https://www.ww1ciphers.com/m/15436; George Lasry's requests of 31 Dec 2026).",
+   "why": "The two reports have the same address, date and signature but different texts: they are two messages in one code. Report 107 has a separate closing and a different body. No other matching catalogue item or open claim found.",
    "importance": 2,
    "solvability": 2,
    "difficulty": 3,
@@ -466083,10 +466090,10 @@
      "tomokiyo": "No matching Cryptiana listing for 4850 3011 5400, 8184 9018 2017, 3017 2403 3850.",
      "lasry": "No matching Lasry entry for 4850 3011 5400, 8184 9018 2017, 3017 2403 3850.",
      "edition": "Inspected the archived form at Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 3, PDF p. 54, station 10 report 108. Large four-digit grids share 4850 3011 5400 and 8184 9018 2017. The first repeats a line ending 3017 2403 3850. Both have 2295 8648 1299 later in the body and 9971 4975 near the end. No plaintext gloss visible.",
-     "literature": "No matching reading for Station 10 reports 108 and 109, repeated numeric transmission to ATH, 28 February 1920 located in dated web searches or the HistoCrypt and Cryptologia indexes."
+     "literature": "No matching reading for Station 10 reports 108 and 109, two numeric transmissions to ATH, 28 February 1920 located in dated web searches or the HistoCrypt and Cryptologia indexes."
     },
     "key_check": "No key identified on the forms or in the checked holdings and literature. The two copies can support collation but neither is a reading. No key tested.",
-    "duplicates": "The long matches at multiple positions support treating the two reports as witnesses of one transmission. Report 107 has a separate closing and a different body. No other matching catalogue item or open claim found.",
+    "duplicates": "The two reports have the same address, date and signature but different texts: they are two messages in one code. Report 107 has a separate closing and a different body. No other matching catalogue item or open claim found.",
     "searches": [
      {
       "query": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=54 / PDF pp. 54–55, pencil leaves 313–314. Begin at report 108 below report 107",
@@ -466102,7 +466109,7 @@
      },
      {
       "query": "Project, leads, targets and GitHub open claims / 4850 3011 5400, 8184 9018 2017, 3017 2403 3850",
-      "result": "The long matches at multiple positions support treating the two reports as witnesses of one transmission. Report 107 has a separate closing and a different body. No other matching catalogue item or open claim found."
+      "result": "The two reports have the same address, date and signature but different texts: they are two messages in one code. Report 107 has a separate closing and a different body. No other matching catalogue item or open claim found."
      },
      {
       "query": "\"4850 3011 5400\" \"8184\" cryptogram 1920 telegram",
@@ -466128,8 +466135,7 @@
    },
    "repository": "unidentified",
    "scored": "vetted",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in part, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
-   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 31 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
+   "outcome": "decoded, not read: 102 of 165 groups (targets/station10ath1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html). Reports 108 and 109 are two messages with the same address, date and signature, not one message sent twice."
   },
   {
    "id": 10630,
@@ -553702,7 +553708,7 @@
   },
   {
    "id": 12177,
-   "counted": false,
+   "counted": true,
    "language": "Russian expected",
    "region": "Central Europe",
    "period": "1901-1950",
@@ -553722,7 +553728,7 @@
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
-   "status": "Modern decryption by chikchikchak (Cyphersolver pull request 4619), December 2026; further words by George Lasry, December 2026 (38 of 49 groups), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/2113; George Lasry's requests of 31 Dec 2026, research/ww1ciphers_lasry_2026-12-31). Earlier: Open as far as checked. No reading on the sheet or on the sheets before and after it.",
+   "status": "Open as far as checked. No reading on the sheet or on the sheets before and after it. On The WWI Cipher Repository: Modern decryption by chikchikchak (Cyphersolver pull request 4619), December 2026; further words by George Lasry, December 2026 (38 of 49 groups) (https://www.ww1ciphers.com/m/2113; George Lasry's requests of 31 Dec 2026).",
    "why": "A complete four-digit message, sent during the Soviet advance on Warsaw. The bureau solved the five-digit NATISK message above it on the same sheet and left this one blank.",
    "score_note": "48 legible groups with internal repeats (8489 8489 twice, 0824 twice, 0764 twice). Groups 9149, 6145, 1824 and 0824 also stand in the unread message of 2 August 1920, catalogue 6976, so the two can be attacked together.",
    "verify": "Compare with the four-digit address groups that open NATISK messages in the same file: PDF pp. 21-22 begin 8693 9149 7256 2377 4197 and leave those five groups without a gloss.",
@@ -553768,8 +553774,7 @@
    },
    "hunt_lane": "wbh_d",
    "repository": "unidentified",
-   "outcome": "read elsewhere: a modern decryption by George Lasry, in part, in George Lasry's WWI Cipher Repository (read from existing decipherment)",
-   "note": "Read on George Lasry's WWI Cipher Repository (George Lasry's requests of 31 Dec 2026). Not counted; the reading is his, or the named solver's, and is linked, not copied."
+   "outcome": "decoded, not read: 30 of 48 groups (targets/sovcode-aug1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html)."
   },
   {
    "id": 12178,
@@ -580032,7 +580037,8 @@
     ]
    },
    "hunt_lane": "wbh_w1",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "read in part: 20 of 32 words (targets/kommunist1920no15, contributed by Feng-Yi (Hamilton) Wang, PR #5596; section on https://cyphersolver.com/klub1920.html). Groups 70-275 are not in the file."
   },
   {
    "id": 13161,
@@ -580575,6 +580581,10 @@
    "shelfmark": "The Times (London), 8 June 1864, personal notices",
    "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32829965; ? = a worn figure, / = a new line: A. C. F. ruined. Not expected to survive. Provided according to your instructions. D. P., 10th of May. S. left no alternative but to repudiate. G. d D. 78. 543,0. 124.05, 39. 70. by to-morrow. Pollaky",
    "cls": "B",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored like its siblings 8654-8670: related notices permit comparison; short groups and uncertain punctuation limit independent analysis.",
    "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
    "why": "One more notice of the series 6174 and 8654-8676. It has the same run as 8656, two days later.",
    "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
@@ -580628,6 +580638,10 @@
    "shelfmark": "The Times (London), 21 May 1867, personal notices",
    "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 33010962; ? = a worn figure, / = a new line: E . . May 15th. Telegram No. 33, read a. f. / 5,36 . 2097 . . 2351? . . . 175632? . . . / 0, 7362?,510 . . . 1543,189? . 90 . . . . . 421? / 400?, 7112 . . . 5 . 0 5732? . 3540? / (I shall start on my return journey the 25th inst.) POLLAKY",
    "cls": "B",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored like its siblings 8654-8670: related notices permit comparison; short groups and uncertain punctuation limit independent analysis.",
    "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
    "why": "One more notice of the series 6174 and 8654-8676.",
    "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
@@ -580681,6 +580695,10 @@
    "shelfmark": "The Times (London), 19 September 1867, personal notices",
    "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32981267; ? = a worn figure, / = a new line: RESERVE 3. (375.) 128. 31. . . , (910.). (13.492) / 14.76 0,762. 423., (260) . . . 130 . . . . read 7,307 instead 07317 in last telegram. POLLAKY",
    "cls": "B",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored like its siblings 8654-8670: related notices permit comparison; short groups and uncertain punctuation limit independent analysis.",
    "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
    "why": "One more notice of the series 6174 and 8654-8676. It corrects a group of an earlier telegram to 7,307, a group that 8662 has too.",
    "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",
@@ -580734,6 +580752,10 @@
    "shelfmark": "The Times (London), 22 November 1867, personal notices",
    "folio_note": "Text as read by Tarruck Wheeler with Claude on Newspapers.com, image 32984199; ? = a worn figure, / = a new line: TELEGRAM N. 20. 11. 67. 365. 871 .1,0752. / 6721?. (33) 140. 7. 621 9261 17 . . . 0733. 41163. (2). 277. 86?. / 2562?. Pollaky",
    "cls": "B",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored like its siblings 8654-8670: related notices permit comparison; short groups and uncertain punctuation limit independent analysis.",
    "status": "Unread. No reading known to the contributor; Jean Palmer's book was not seen.",
    "why": "One more notice of the series 6174 and 8654-8676.",
    "verify": "Compare the figures with the page image of The Times; the text is an AI reading of a worn print (issue #5477).",

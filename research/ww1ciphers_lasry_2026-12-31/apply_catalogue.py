@@ -36,10 +36,11 @@ for r in R.values():
         e = cat[i]
         if MARK in (e.get('status') or ''): done[r['id']] = 'already done'; continue
         link(e, u); st = f'{ln}{cover}, first on The WWI Cipher Repository in December 2026 ({u}; {MARK}, {FOLDER}).'
-        if i in OURS:
-            o, s = OURS[i]; e['status'] = (e.get('status') or '').replace('Listed as undeciphered by the WWI Cipher Repository.', '').strip(); e['status'] = f'{e["status"]} {s} On The WWI Cipher Repository: {ln}{cover} ({u}; {MARK}).'.strip()
+        if i in OURS or (e.get('outcome') and not e['outcome'].startswith('read elsewhere')):      # held here: sentence only
+            o, s = OURS.get(i, ('', '')); e['status'] = (e.get('status') or '').replace('Listed as undeciphered by the WWI Cipher Repository.', '').strip(); e['status'] = f'{e["status"]} {s} On The WWI Cipher Repository: {ln}{cover} ({u}; {MARK}).'.replace('  ', ' ').strip()
             if o: e['outcome'] = o
             done[r['id']] += f'{i}: status and link, held by a target; '
+        elif (e.get('outcome') or '').startswith('read elsewhere'): done[r['id']] += f'{i}: already read elsewhere, link added; '
         elif sh < .5 and not re.match('contemporary', ln, re.I):
             e['status'] = f'Read in part, less than half: {st} The rest is open.' + ('' if W1.STOCK.match(e.get('status') or '') else ' Earlier: ' + (e.get('status') or '')); done[r['id']] += f'{i}: under half read, stays open; '
         else:

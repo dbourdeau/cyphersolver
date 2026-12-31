@@ -1,14 +1,23 @@
-# R5518: reading (pass 3), one cipher line per line; { } clear text, « » nulls and unvalued signs, [ ] unread, < > conjecture (<reading: key output>; a capital in the key output is a sign the reading skips), [·] a sign not read
-{Illustrissime princeps et ex.me domine mi(?)} «Q Xd ct» [·] ho [ean] «P w» che «m» <a dato: adato> <Piero: piero…> «ct w 2 o» [polbeeo] «c» [r] «ct star Q»
-[gino] da <la: lAMa> [maco] per «P star» [i] che {quando ... la V.ra Ill.ma Sig.ria} <lo: lo…> «w» [poeeo] «2 o olo» ri-
--dure la cosa a <debita: debr_a> conclusione e io [baa] li aspecto [editlieetua]
-«w 2 o» daro a [u] caso «ct w P» [ael] «u» che [ofnrius] per «c» [itfg] «c P» posere [·] «c u» pi- [·]
--u «2 o» stare in questo paese per carestia de strami e de ogni altra <cosa: cosia>
-e per li <sinestri: sinestrAn> «Q» e periculi conosco me poriano in [modere] prego vi li «2 o»
-<piacer: piaver> fare <electione: elecaione> <del: de> luoco dove me habia a ridure per meterme «w»
-in ordine e conmodamente fornire de le cose necesara e a cio posa piu utel-
--mente adoperarme in beneficio del vostro stato e subito <voglia: logliATa> [ta]
-de cio avisarme ieri io mando e cetera [et] fosa vigesimo sep-
--timo <februari: febrvarn…> [b] «ct u star» [afcloveefcarst] «Q olo ct w 2 o»
-«m» <servitor: serAuitEAor> «SS ct m ct»
-«star» [qvmiiaeeee] [che] «bb k m» [a] «Xd» [aa]
+# DECODE R5518: Tiberto Brandolini to Francesco Sforza, Fossa, 27 February [1453]: reading
+
+Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 44. Reading by Mikael Hammarlind, with Claude (issue #5631, 31 December 2026, CC BY 4.0), in the marks of this folder.
+
+**Marks.** `{clear}`: written in clear in the letter. `[word]`: a word sign of the key sheet (one word). `<reading: key output>`: a word where the reading differs from the key; `<...: key output>`: not understood; `<·: key output>`: signs that the reading leaves out. All these, and words with `(?)`, are holes. `?` in a key output is a sign that is lost or not read. What stands between the two signs that the sheet defines as "means nothing" is left out. Word division, v/u, punctuation, accents and capitals are the reader's.
+
+**100 of 103 cipher words are the output of the key (97.1%); 3 holes.**
+
+## Reading
+
+{Illustrissime princeps et excellentissime domine mi, etc.}
+Ho mandato Piero Polo et Zorgino da l'amico per ridure la cosa a <debita: deb??a> conclusione. Zobia li aspecto, et di tutto vi darò
+aviso ulterius. Per non possere più stare in questo paese per carestia de strami et de ogni altra cosa, et per li sinestri et periculi
+<conosco: conasco> me poriano incorrere, prego vi vi piaza fare <electione: elecaione> de luoco dove me habia a ridure per metterme in ordine et
+conmodamente fornire de le cose necessarie, a ciò possa più utelmente adoperarme in beneficio del vostro stato; et subito vogliati de ciò
+avisarme. Me riccomando, etcetera.
+Ex Fossa, vigesimo septimo februarii.
+Servitor [Tibertus de Brandolinis].
+
+## Notes
+
+- The last star has no closing sign; it is taken to cancel everything to the end. This is a choice.
+- *Zobia* is taken as Thursday (*giovedì*).

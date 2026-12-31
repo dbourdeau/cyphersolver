@@ -80,3 +80,7 @@ Closed on 22 Dec 2026: *ningun*; the signs are `17:6^ 11:1^`, nin-gun.
 - ‹ningun›. The signs give u-cin-gan (or nin-gan if 1 and 7 form 17). “ningun otro” is expected, but gan contradicts the u: we leave the word unresolved.
 - {estragar}. The letters s-t-ra-ga-r are certain (8 = g in Pérez’s hand); the exact sense of the verb in the sentence remains uncertain.
 - Prior work. Checked: Daniel Bourdeau’s cyphersolver repository, Cryptoole/Cryptiana (S. Tomokiyo), F. Mignet (1845), the CODOIN (full text, Internet Archive), P. Ávila Seoane (Vegueta, 2024, on Don John’s autographs in the same collection). Not checked: G. Marañón, Antonio Pérez (1947), whose appendices print many of Pérez’s letters; if the letter is edited there, the present reading becomes an independent check of it.
+
+## Update, 31 Dec 2026
+
+`key.tsv` had `pam` = mucha. It is *mucho*; only `pam+` is *mucha* (coforfe, issue #5632; PR #5655). The code does not occur in this letter, so nothing else changes. The other corrections to the Genoa table (`som`, `fom`, `ril`, `Tam`) are in `targets/idiaquez1577/dudout/code_words_3112/`.

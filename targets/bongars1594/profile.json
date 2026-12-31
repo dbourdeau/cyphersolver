@@ -122,6 +122,12 @@
       "kind": "verification",
       "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (141/144 words exact = 97.9%, 144/147 units exact = 98.0%, 3 marked, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -2.2125 vs null mean -2.5965, z = +5.13, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, z = +4.4 vs random keys p = 0.005; verdict: underdetermined on shuffled refit due to low 2.45 tokens/type ratio with multi-word nomenclator phrases).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "sibling key",
+      "what": "Second letter with this key, Sancy to Bongars, Chartres, 7 March 1594, BnF fr. 7126 f. 22 (f22_3112/, PR #5623): 110 of 125 cipher words (88.0%), read in part. 18 sign values come from the gloss of f. 21. Both agreement tests against the gloss of f. 21 failed (0.549 and 0.667, bar 0.85); that leaf has another wording.",
+      "result": "partial"
     }
   ],
   "outcome": {

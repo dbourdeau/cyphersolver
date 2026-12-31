@@ -147,3 +147,43 @@ Checks:
 - 11965 p. 49: *suplico á Vd.* stands only in the cipher.
 
 Credit: tox5tox5, with Claude (Anthropic) (issues #5576 and #5578): the find, the copies and the readings.
+
+## Six more telegrams, 1879 and 1880 (issues #5660 and #5671)
+
+Added on 31 December 2026 from issues #5660 and #5671 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_12358-12749.md) · [English](translation_12358-12749.md) · [numbers](transcription_12358-12749.txt) · [word by word](words_12358-12749.tsv) · [check](decode_12358-12749.py)
+
+Four of Treviño, one of Servando Canales that passes on a telegram of Treviño, and one of Francisco Naranjo. All have clear copies. Two cells are new: 69 = v and 67 = z. In the telegram of 27 September 1879 *v* is 91, 91 and 51; these are taken as slips for 99 and 59, and not as a second value.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12358 p. 186](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=186) | Gerónimo Treviño | Saltillo, 1879-09-22 | p. 187 | 101 | 24 | 18 | 6 | 0 |
+| [12358 p. 191](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=191) | Gerónimo Treviño | Monterrey, September 1879 | p. 193 | 127 | 27 | 22 | 5 | 0 |
+| [12358 p. 204](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=204) | Gerónimo Treviño | Parras, 1879-09-27 | p. 203 | 45 | 8 | 4 | 4 | 0 |
+| [12358 p. 242](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12358.pdf#page=242) | Gerónimo Treviño | Durango, 1879-10-17 | p. 244 | 90 | 16 | 11 | 5 | 0 |
+| [12359 p. 29](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12359.pdf#page=29) | Servando Canales | Matamoros, 1880-05-17 | p. 30 | 13 | 3 | 3 | 0 | 0 |
+| [12749 pp. 136-137](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12749.pdf#page=136) | Francisco Naranjo | Lampazos, 1880-06-28 | pp. 134-135 | 201 | 38 | 30 | 8 | 0 |
+
+Together: 577 numbers, 116 cipher words, 88 from the key, 28 more from the clear copies, 0 not settled.
+
+Words that the key does not give exactly (in brackets what the key gives):
+
+- 12358 p. 186: *yo* (so), *marcha* (marchj), *columna* (cumna), *va* (v), *Durango* (durando), *Nuevo* (nuevg)
+- 12358 p. 191: *gavillas* (gavills), *salga* (salgan), *ocupe* (ocume), *también* (tamiam), *mañana* (msñana)
+- 12358 p. 204: *plan* (hlan), *revolucionario* (rexobucionario), *Valdespino* (xaldespino), *voy* (xoy)
+- 12358 p. 242: *aún* (acn), *pero* (hero), *negocios* (negollis), *inclinar* (incrinar), *que* (quc)
+- 12749 pp. 136-137: *revolucionario* (revñlucionarqo), *el* (els), *suficiente* (kuficiente), *contrarrestar* (contrarestar), *regimiento* (regimientog), *marcha* (maqcpa), *de* (??), *dicha* (aicha)
+
+Checks:
+
+- The key was run over all the signs by script (decode_12358-12749.py --check): the counts are in the table.
+- 12358 p. 186: compared with the scan in the review by an AI agent: the numbers and the clear copy. Clear copy: p. 187.
+- 12358 p. 191: compared with the scan in the review by an AI agent: the numbers and the clear copy. Clear copy: p. 193.
+- 12358 p. 204: compared with the scan in the review by an AI agent: the numbers and the clear copy. Clear copy: p. 203.
+- 12358 p. 242: compared with the scan in the review by an AI agent: the numbers and the clear copy. Clear copy: p. 244.
+- 12359 p. 29: compared with the scan in the review by an AI agent: the numbers and the clear copy. Clear copy: p. 30.
+- 12749 pp. 136-137: compared with the scan in the review by an AI agent: both pages and the clear copy. Clear copy: pp. 134-135.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched.
+- The copy in issue #5671 has 198 numbers for the telegram of Naranjo. The sheet has 82 28 12 a second time (12749 p. 136, last line, to p. 137, first line); it is added here.
+- These telegrams do not change the count or the test of the telegram of June 1879.
+
+Credit: tox5tox5, with Claude (Anthropic) (issues #5660 and #5671): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).

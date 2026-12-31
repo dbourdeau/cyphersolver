@@ -1,0 +1,22 @@
+# Damaged groups and what they are taken for. table = only one group fits the missing digit, because only ten middle pairs exist;
+# near = one wrong or missing digit, and the result makes sense; parallel = another message has the group at this place; clear = not a code group
+# message	position	as received	taken for	basis
+6987	3	?509	0509	near
+6975	3	?009	0509	parallel
+6975	13	?689	1689	near
+6990	2	4175	4165	parallel
+6990	3	?009	0509	parallel
+6990	4	3892	3792	parallel
+6996	4	5827	5847	near
+6996	5	7473	6473	near
+6997	1	6742	6842	parallel
+6997	4	4847	5847	near
+6997	5	647?	6473	near
+6997	12	3082	3032	near
+6997	13	0679	0689	near
+6997	14	?471	6471	near
+6996	34	8502	8503	near
+6996	47	0084	clear	number after the word "number"; 08 is not one of the ten middle pairs
+6996	50	7792	7794	near
+6997	50	6163	6165	parallel
+6997	49	0078	clear	number after the word "number"; 07 is not one of the ten middle pairs

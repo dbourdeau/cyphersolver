@@ -67,6 +67,11 @@ transcribed in full.
 
 Removed from the catalogue 21 Sept 2026 (id 247).
 
+## 31 Dec 2026: the cipher transcribed (`read_3112/`, Brice Dudout, PR #5627)
+
+The 60 cipher lines (1,346 signs) and the key sheet of f. 211r are now transcribed. 292 of 295 cipher words are read with the decipherment of the time (99.0%), 261 (88.5%) by the key and the signs alone. Open: *usar(?)* at the hole, and *miserable* and *ympresa*, restored from the sense.
+On pages 3-4 the decoded signs agree with the gloss in 0.926 of the letters (best of 200 shuffled keys 0.255). `plaintext.txt`, and so `plaintext_en.md`, differs from the page in about a dozen places; `read_3112/README.md` lists them. The two files are not corrected yet. All copies are by Claude models; no person has checked them. The section below is older.
+
 ## 14 Nov 2026: the cipher has no transcription, and why (audit section I, "no transcription file")
 
 - In the folder: `plaintext.txt` is the contemporary interlinear decipherment, not the cipher. No file holds the figures.
