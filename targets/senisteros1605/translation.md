@@ -1,104 +1,113 @@
-# English translation of the cipher passages (NA 3.01.14 inv. 2442)
+# English translation of the whole letter (NA 3.01.14 inv. 2442)
 
-Translated from `decoded_A.txt` (pp. 1–4L) and `reading_B.md` (pp. 4R–10R). Clear passages are summarised in
-[brackets]. `[?]` marks words not read.
+By Jacob Houtrouw, with Claude (Anthropic), issue #5573, 30 December 2026, CC BY 4.0. ⟨ ⟩ = in cipher on the sheet. Not checked by a person who reads Spanish.
 
-## p01
+## Scan 1
 
-[With great pleasure I received Your Lordship's letter of 22 October, glad you are well and that the visitation
-and journeys are over; God grant it ends soon, as I wish and hope.] The secretary Francisco Gonçalez has given me
-very good hopes of this. Since the Sigüenza business came out I have not been able to find the letter to send to
-Your Lordship with the very words, which are particular, and more for his character; for being [?] I tore it up.
-From which I have gathered that when the see of Sigüenza was filled, the Duke [of Lerma] would say something
-about this, discussing Your Lordship and the consultations. God guide it as may best serve Him and suit us.
+It was with very great pleasure that I received your Lordship's letter dated 22 October, to know that your Lordship is in good health and that the chief and greatest labours are over, which will be those of the visitation and of so many crossings. May our Lord be pleased that with one crossing more it may end, and that as soon as I wish and hope. ⟨The secretary Francisco González has given me very good hopes of this since the matter of Sigüenza came out, and I have not been able to find the letter, to send your Lordship his very words, which are remarkable, and more so for a man of his temper; being such, I must have torn it up. I gathered from it that when Sigüenza was filled the Duke perhaps said something to him about this, speaking of your Lordship and of the recommendations. God guide it as shall best serve Him and best suit us.⟩
 
-## p02R
+My journey to the benefices was not enough to save me from lawsuits: they have now brought one against me over the benefice of Colinas and order me to produce the titles I hold. I have sent someone there with them. With these, and with a letter that the secretary did me the favour of writing to the judge, I think it will stop; and if not, I shall try to bring the case here, since under new bulls that Dr Pedro Miguel has sent, the lord vicars-general can try cases of benefices and of marriage.
 
-[...] Her favour can be of importance, and I have told her that I wish to see Your Lordship here and she wishes it
-greatly, and she laments much to see the times that run, and she sent me [?] about Sigüenza, because she had
-given me very good hopes; and many times they cannot, and other times they dare not speak to the Duke about it,
-because all have their own claims and go about displeased, and his own [relatives] many times dare not say
-anything to him; and so there is nothing for it but patience, and to do what we can as the times allow.
+## Scan 2 left
 
-## p04L
+The settlement of the chaplaincy suit is made, except that, to avoid the scruple of simony your Lordship speaks of, and so that the people of the village of Navianos do not start a new suit against me, we are looking for some suitable way and means.
 
-[...] I owe the acknowledgement that is due. Afterwards I went to visit Agustín Mexía, the regent's
-brother-in-law, and gave him the letters and told him what had been done and how the Cardinal had shown me
-favour; and when he heard it he went to the devil, saying the canonry was to go to Doctor Cetina or to Doctor
-Sosa, his relative, and that he did not know how these powers had come into my hands, making great show of it.
-I softened him as best I could, and fearing that he would undo it or give me some trouble, I would not speak to
-him or give him the letters until my business was done, as it was; and if it had not been so well contrived, no
-doubt he would have [done] some harm.
+I was very glad that the master of the ship who left Juan Andrés behind in Madeira has come to pay for it, for he deserves any punishment for the harm he has done us and the losses that grew from it. I do believe that if Juan Andrés had had the good sense to know how to manage him, much could have been done; but for what is past there is only patience, and mending what can be mended. Juan Andrés is still at home, finishing the business he came for. He says he would do it by this Christmas, and would get all the certificates of the money that has been paid off, to send them to your Lordship so that the order be carried out to the letter; so he will send the papers I speak of and give satisfaction, and I should like him to have succeeded in pleasing your Lordship. By his diligence your Lordship will see whether he has met his obligation and your Lordship's commands; from here I can write nothing of these last steps, only that there at home nobody will hinder him in any of them, but will rather help to have what your Lordship commands carried out to the letter. As for the quarrels your Lordship says he has with Diego Muñez, the papers and receipts must tell, as your Lordship says; so it can soon be settled which of them is right, if they have any.
 
-## p04R
+## Scan 2 right
 
-And it is that the first time I went to Toledo, Doctor García asked me whether I brought a letter from Your
-Lordship for the Cardinal, and I answered that it had not arrived. On the other side Horacio Doria asked me the
-same and I gave the same answer, and he told me it would matter a great deal that it should arrive, because,
-speaking to me as a friend and in secret, he did not fear [?] — unless the Cardinal and Garai should hesitate
-whether it was right, having made the inquiry into his nephew, and so as to give nothing to talk about; and for
-the same reason, since Doctor Capata had been rector that year and some had begun to talk when he sought the
-curacy [...], nobody but a middling man [was chosen] to stop the talk; but that reason was secret and for me
-alone. So it mattered a great deal that Your Lordship's letter should arrive, so that it would be understood
-that it was done for Your Lordship and not for [?]. And I found myself so pressed that, thinking it would please
-Your Lordship, I made a signature of Your Lordship's on a sheet of paper as best I could, and had a trusted
-servant of mine write the substance of the letter, saying that Your Lordship had left me some signatures in
-blank
+The three boys your Lordship asks for cannot go now, because, though I have sent for them, their people have never got round to sending them; but they are now warned, and so will set out without fail by the end of February. As it is now the depth of winter, the licentiate Diego Núñez thought it better to put it off until then, and then I shall send one or two young scribes. One of them is here in the house, a boy of thirteen from La Mancha, very able, who writes very well, though his hand is not yet quick; and if we find no other better suited this one will go, for he will do, at the price of a little trouble until he loosens his hand, which with the practice there is over there he will soon do. Mari Ruiz's boy too has been three months in Biscay, learning.
 
-## p05
+My lady the Marchioness does me many favours, and not only for my own affairs (which are those that trouble me least) but for others more weighty ⟨her favour may matter. I have already told her that all I wish is to see your Lordship here, and she wishes it greatly, and laments much to see the times we live in; and she sent me her condolences over Sigüenza, because she had had very good hopes of it. Often they cannot, and at other times they dare not, speak to the Duke in earnest, because they all have their own suits and turn with the wind of his pleasure; and his own sons often do not dare to say anything to him. So there is nothing for it but patience, and to do what we can as the times allow⟩
 
-I took care that the letter should be in Your Lordship's style, and it only said, to remove every objection, that
-the regent, thinking he could not freely come to reside in his canonry, had decided to resign it into the hands
-of His Most Illustrious Lordship [...]; and that Your Lordship begged him that, as I was there to serve him in it,
-he would do me the favour, which Your Lordship would value as the greatest. [Then came my brief from Rome to hold
-the rectorship with the canonry ... the visitors of the college, the abbot and the vice-chancellor are the
-electors ... I asked Francisco Gonçalez for two letters to the abbot and one to the vice-chancellor, which he
-wrote at once and very pressingly.] And so, seeing myself so well placed at this time, it seemed to me that I
-should make another letter in Your Lordship's name for the abbot, saying that I had written to Your Lordship of
-the favour he did me, and that on his advice the brief had been sent so that I could hold the canonry with the
-rectorship without any disability, and that Your Lordship was most grateful
+## Scan 3 left
 
-## p06
+and the occasions we see.
 
-for it and kissed his hands. These things I have done because they were so fitting on this occasion, and I think
-Your Lordship will approve; and if not, forgive me, I beg Your Lordship to pardon me; whoever tells it to Your
-Lordship when he could keep silent — Your Lordship will see the truth with which I act and with what desire to
-serve Your Lordship and please you in everything. [The Cardinal said he would answer from the road ... the see of
-Sigüenza was given to Fr. Mateo de Burgos, and Pamplona, which he held, to don Antonio Venegas of the Supreme
-Council of the Inquisition.] And though I do not believe, nor is it to be believed, as Your Lordship says, that
-they used bad means such as people say, I much fear that some occasion must have been given for the rumour; and
-some, I think, hold that by [?] and good diligence of the minister one can be given whatever seems just, and this
-road has been made so wide by those who know little that they [?] suffer.
+The Regent's powers of attorney arrived, both copies, and now others that were no longer needed. As soon as I received these papers with your Lordship's letter from Tenerife, which were the first to reach my hands, I went to Toledo to be beforehand, and was very well received by his most illustrious Lordship, who did me particular favour and kindness, telling me great things about this matter. As it was the month of October the resignation was not made, because that month is not his; nor did he want me to give him the letters until the resignation had been made, so as to have no scruple. So I did not give the letters and powers to señor Agustín Mexía and the licentiate Gómara either until I went back in the month of November; and in this interval I never said anything, but kept it very secret. [In the margin: So that your Lordship need not read this part with anxiety: the lord Cardinal has now granted me the canonry.]
 
-## p07L
+But the lord Vicar here, Dr Cetina, who is my friend, had, through his friendship with Dr Garay, a letter from the Regent telling how he was sending the powers and to whom; and so, thinking that he alone knew of it, he sent a man to Toledo and made every effort, without knowing anything of me. He wrote to the licentiate Gómara and to Agustín Mexía, sending them the Regent's letter to see, and trying by it to persuade them that the Regent's pleasure was that the canonry be vacated so as to be given to him; and he likewise sent this letter to Dr Garay for the same end. But as Dr Garay was already warned, and is my friend, though he is also very much his, and knew that I had the powers, he wrote and answered his letter, without my knowing anything until the end, that he should not think he was the only one who had word of this vacancy; that another person had it too, without saying that it was I, into whose hand and power
 
-[I wrote to the secretary that ... he and I had in mind] to aim at the abbacy of Lerma, where the Duke is now
-founding a collegiate church; only that we should try to bring in the [?]. He answered that he thought it good,
-and that when the time came [?] — truly his favour to us is a particular thing, and what we owe him.
+## Scan 3 right
 
-## p07R
+the powers had come; that it was to be believed he would not use them until he had done his own business; and so that he saw little hope in what he might wish.
 
-[On the students:] Chaves, his long gown being over there [and his travelling cloak], and one without it, so it
-has been necessary to make him a gown like the others, because he says he made [?] of the cloak, and the rest
-[?], and he made a little cassock of black woollen cloth, and he asked me not to write to Your Lordship that I was
-making him more than a cassock because it was summer, and that for the cloak I should put up the money until his
-mother had money. Then he told me, when it came to counting the money he brought, that he had taken from the bag
-forty reales for some boots and other things, and that he would send them to her; and that I should also tell
-his mother. These are trifles that have annoyed me a little, though I have not let him see it in any way, for it
-is enough that he is the nephew of whom he is, and the good turn the Regent has done us in this matter of the
-canonry, that we should do what we can for his affairs. So Your Lordship will see what you order to be done about
-recovering from [?] the cost of the cloak and the forty reales; given that he does not know that Your Lordship
-knows it, he even asked me not to write it, as he wanted to [do it himself].
+I knew nothing of this until I went back to Toledo. Seeing me, Dr Garay told me that he knew the Regent had written to another person, though he had not sent him the powers, and that he did not want to tell me anything of it until I had the canonry, and would tell me afterwards, as he did; and that I could well make the resignation, and should do so at once, because the Cardinal was leaving next day for a country house called Ventosilla. So I made haste, and brought the resignation ready drawn, and the notary with me; and Dr Horacio Doria and I went to speak to the licentiate Gómara, as he is his friend, for him to make it, and to have him nearer to hand, as he lodged close by, and if we did not find him at home he would be in church. As soon as I had kissed his hands and given him the letters and told him the business, as he had already been told and spoken to on Dr Cetina's part, he said that this canonry was for Dr Cetina, and that it was for him that it was to be vacated, and other things to that effect. Dr Horacio took him aside and spoke to him pressingly, telling him that the Regent wanted this canonry to be vacated freely into the hands of his most illustrious Lordship, for him to bestow on whomever he should order, without telling him that the Regent wished for anyone, as he had seen by the letters; that he would do very wrong if he went beyond this order; and that it was easy to see that the Regent's wish was rather that it be given to me than to Dr Cetina, since he had
 
-## p10R
+## Scan 4 left
 
-[...] the man from La Poveda would have arranged it if he had had an answer from Your Lordship on a particular
-point I wrote about, which I dare not decide myself: it is that this lady and the Inquisitor Salcedo have for
-grandmother a daughter of a cleric and of a woman married to a smith, who is reputed a converso; and since it has
-been proved so clearly that the smith was away when the cleric fathered her on the woman, and that the cleric kept
-her in his house and raised her as his daughter, they must have made the inquisitor a collegial at Oviedo and then
-inquisitor; and since then brothers of gentlemen who have been collegials have married into these people, and now
-I am told that don García de Medrano, collegial of Santiago and Salamanca, a native of Soria, of the habit of
-Santiago and of the Royal Council, has married an elder brother of his to a sister of this young lady; and an
-oidor of the Chancery has married, because she was a rich woman; and with all this, since the smith's wife was a
-married woman and so many things about it are said so plainly, I dare do nothing without Your Lordship's opinion.
+done me the favour of sending the powers into my own hands. With these and other reasons, and their friendship, he convinced him; and so he made the resignation freely into the hands of his most illustrious Lordship, for him to bestow it on whom he pleased, without naming anything in particular. I went off with my resignation to the Cardinal's house, and it did not seem to me then that I had done little. I handed it to the secretary, and within two hours it was accepted by the Cardinal, and I went in to beg him to grant it me, and he did; and I went in to kiss his hands for it, the Cardinal showing very great pleasure, and great love and goodwill for other things of more weight. That same afternoon the appointment and the despatch were done, giving in everything signs of the great pleasure with which it was done. So for this, as for the favour the lord Regent has done us, I feel the gratitude that is due.
+
+⟨Afterwards I went to visit Agustín Mexía, the Regent's brother-in-law, and gave him the letters and told him what had been done and how the Cardinal had granted it to me. When he heard it he gave himself to the devil, saying that the canonry was to have been for Doctor Cetina, or for Doctor Sossa his kinsman, and that he did not know how these powers had come into my hands, and carried on greatly about it; and I soothed him as best I could. And because I feared that this man would block it or cause me some trouble, I had not wished to speak to him or give him the letters until I had done my business, as I did; and had I not used so good a plan, no doubt I should have been given some
+
+## Scan 4 right
+
+trouble, at the least by delay⟩; and so our Lord was pleased to guide it with His own hand. Tomorrow I take possession. May His Divine Majesty grant that I serve Him well in it.
+
+But in this business, and in the course of it, I have had to do one thing, believing that your Lordship would think it good and well judged and necessary; and it is ⟨that the first time I went to Toledo Doctor Garay asked me whether I had brought a letter from your Lordship for the Cardinal. I answered that it was coming in another duplicate, which had not arrived. Separately, Horacio Doria said and asked the same, and I gave the same answer; and he told me it would matter much that it should come, because, speaking to me as a friend and in secret, he was not afraid that this canonry could slip from me, unless perhaps the Cardinal and Garay should begin to doubt whether it would be fitting, as I had made the inquiry into his nephew's descent, and so as not to give people cause to talk. And that for the same reason, because Doctor Zapata had been Rector that year, and some had taken to saying, when he was after the parish, that he was sure of the best one, he afterwards gave him none of the best, to stop the talk, but a middling one; though this reason was secret and was for me alone. So it mattered much that your Lordship's letter should come in time, so that it should be understood that he did it for your Lordship and not to repay me for my good wishes. I found myself so hard pressed in this that, believing it would be your Lordship's pleasure, I made a signature of your Lordship's on a sheet of paper as best I could, and had a trusted servant of mine write the substance of the letter, telling him that your Lordship had left me some signatures in blank⟩
+
+## Scan 5
+
+for such occasions, and that in this one I was making use of the favour your Lordship had done me in placing this trust in me. ⟨I took care that the letter should be in keeping with your Lordship's style, and it said only, to take away any kind of doubt, that the Regent, finding that he could not come and reside in his canonry, had thought fit to vacate it freely into the hands of his most illustrious Lordship⟩, and that ⟨for⟩ this he was sending powers, and into my hands, for the licentiate Gómara or Agustín Mexía his brother-in-law to make the resignation; and so that ⟨your Lordship begged him, if he found in me the parts to serve him in it, to do me this favour, which your Lordship would hold as a very great one.⟩
+
+Afterwards my brief came from Rome, which I told your Lordship I had sent for on the advice of the lord Abbot, so as to be able to hold this rectorate together with the canonry; and as, after I had the canonry, I saw that it was late, I sent to the Nuncio for another, and so I now have two, the one from Rome and the other from the Nuncio. This has mattered much to me, as has having as friends the visitors of this college, and the lord Abbot Major and the Vicar, who are electors; for as soon as it was known that I was a canon there were great suitors and canvassing. Seeing this, I wrote to the secretary Francisco González to write two letters to the lord Abbot and another to the Vicar, and he did so at once, very pressingly, doing me particular favour in them. ⟨And so, seeing myself also in this strait, I made another letter in your Lordship's name, for the Abbot, saying how I had written to your Lordship of the favour he did me, and how on his advice a brief had been sent for, so as to hold canonry and chair together with the rectorate, and that your Lordship was very
+
+## Scan 6
+
+grateful to him for it and kissed his hands. These two things I have done because they were so fitting on this occasion, and because I thought your Lordship would approve. If it is not so, I beg your Lordship to forgive me; for by my telling your Lordship of it when I could have kept silent, your Lordship will see with what truth I act, and with how great a wish to succeed in serving your Lordship and pleasing you in everything.⟩
+
+The Cardinal told me that he would answer your Lordship; that he could not do it then, as he was about to set out, and that the good answer was to have done what your Lordship commanded; and so your Lordship will be pleased to send him thanks for the favour he has done me. The Abbot is not here, and for that reason does not write to your Lordship, though he told me he meant to; I think he will come tomorrow and be at my taking possession. For now this matter of my rectorate is safe, unless some storm should blow up unlooked for by some out-of-the-way road; and I am guarding against all I can imagine, for what may come.
+
+The bishopric of Sigüenza: it is true that it was given to fray Mateo de Burgos, and that of Pamplona, which he had, to don Antonio Venegas of the Supreme Council of the Inquisition. ⟨And although I do not believe, nor is it to be believed, as your Lordship says, that they used bad means such as are talked of, I much fear that some occasion must have been given for the rumour that has gone up; and some, I believe, go by the opinion that for the work and good offices of the minister he may be given what seems just; and those who do not know much must be making this road so broad that they go over the edge.⟩
+
+## Scan 7 left
+
+As soon as they gave me the canonry I wrote to the secretary, both for my despatches and to say that, as I now had something to live on here, if he agreed we should not pursue anything for me (because he and I had been talking of trying for the Abbacy of Lerma, where the Duke is now founding a collegiate church), ⟨but should work only to bring home those who are cut off on the islands. He answered that it seemed good to him, and that when the occasion came what was fitting would be done⟩; and certainly the favour he does us, and what we owe him, are a thing apart.
+
+The letters your Lordship says you sent by the last ship, and send in this one, for the Archbishop of Burgos have not reached my hands, nor did they come in the packet.
+
+About the physician, I am glad that one has already gone from Seville, because the one from Yepes would not go, and hereabouts there was nobody suitable: the good and experienced ones would not go without a salary of a thousand ducats, and the bad ones I would not send even for nothing; and so I had decided to send a good student, even if he were one of those who are being made doctors this year. But I am glad it has been put right, and better, as it will be if they have managed to send a suitable person.
+
+Sebastián de Chaves and these boys and Luis de Casares arrived well, and are well, and I have settled them in their little house with a housekeeper to wash and cook for them and a servant; for with the housekeeper their own and for them alone, of which your Lordship says nothing in your letter, it seems they can manage with one servant; but if your Lordship wishes them to have another, it is easily mended;
+
+## Scan 7 right
+
+for this year, with everything so dear, they will get by like this. It is a bad time now to fit out the house for them, but what can be done will be done. They are being put in proper order, according to what your Lordship orders in your letter, and so it will follow that a good deal of money will be spent. ⟨Chaves sold his long gown over there, and his travelling cape, and came without them, and so it has been necessary to have clothes made for him too, as for the others. For he says that he made a short cloak out of the mantle and sold the rest, and made a light cassock which he wears, of new thin wool; and so he asked me not to write to your Lordship that I was having more made for him than a cassock, because his own was a summer one; and that I should lay out the money for the mantle until his mother sold wine and sent it to him, as she had none now. Afterwards he told me in secret, when it came to counting the money they brought, that he had taken from the bag he was carrying forty reales, at Toledo, for some boots and other things, and that he would write and ask his mother for these too. These are small things that have vexed me a little, though I have not let him notice it in any way, for it is enough that he is the nephew of the man he is, and the good friendship the Regent has shown us over the canonry, for us to show the same to what is his in all we can. And so your Lordship will see what you command to be done, as to whether I am to recover from Chaves the cost of the mantle and the forty reales, given that he does not know that your Lordship knows of it; rather, he asked me not to write of it, for he meant⟩
+
+## Scan 8
+
+to put it right, so that your Lordship should not be vexed. So, this being so, there seems to be no harm in taking them if he gives them; for if not, we are not going to distrain on him.
+
+They brought six hundred ducats in reales, less 96 reales that they took out on the road, which they say they were short for its expenses, over and above what the licentiate Diego Martínez had given them; and less the forty that I say ⟨Chaves⟩ took, and sixteen that were missing from the count, and a doubt about another Portuguese escudo, whether it is a single or a double one; and with these shortages the rest was handed over to me. And besides, Casares's hundred gold escudos, less a hundred reales that he took out of them for small things, which he said were his own, that his father gave him for sweets. And besides, another hundred ducats that will be sent now, as Diego Martínez tells me, because they could not bring them now, as the bill had not been accepted and the person on whom it was drawn was at Sanlúcar. We shall go on setting them in order, and shall see what money is left over for the ordinary expense, according to your Lordship's order, and I shall report on everything.
+
+Your Lordship's decision has been very well thought of here, and your good spirit, that although you are not yet clear of debt you have it for things so honourable; for no prelate in Spain does it in this way, but gives them so much a year and lets them manage. But here the case is different, and so the plan that has been given, and that your Lordship gives, is good, and will be kept.
+
+As to Juan Andrés in particular, I too think it better that he come here, and I should be very glad to be able to give him the chaplaincy your Lordship speaks of, to save a part of the expense; but the chaplain who is to be put in depends on the going of a sacristan who holds the prebend,
+
+## Scan 9
+
+and I meant to make it a chaplaincy and to make some other arrangements, reforming some things and making others new. But this is a very long business, for the sacristan shows no sign of going, as he is a cleric and I do not know where to place him, and the prebend is for life; and as to making new statutes or changing them, though in this there is general agreement, in other things there is so little, with the collegians each trying to pull his own way, that things will have to stay as they are, at least for now; and so I do not know where I can place Juan Andrés for now. And since he is to live at your Lordship's expense, I do not know how it can be avoided that he be with the others, because he would be much ashamed, and it looks like giving people to understand that it is done for some fault of his. And it seems to me that, if he should be somewhat careless in his conduct, he would not dare to be so in front of the others, nor to give the others occasion to be harmed by his company; although, with his temper, I do not know how well he would get on, for his roughness, because the four who are here now are such friends, and all so well agreed, that it is a thing to see. I have written to Juan Andrés that for this year, as it is late, he can keep his terms at Oñate or Irache until next year; if he does so, meanwhile your Lordship will see what you command, or perhaps some way will offer.
+
+## Scan 10 left
+
+Until now these gentlemen have not called on the lord Abbot nor on the lord Rector, who will receive them very gladly, because he is Dr Juan Sánchez, who was a collegian of Lugo and is much your Lordship's servant; he says it was on your advice that he stayed here, and Dr Yerro and I made him a collegian. This year they will have our Dr Ximénez as their master; afterwards each will choose the branch of learning he likes. It seems that, except for Casares, the rest lean towards canon law. Your Lordship should see whether, if one of them should lean towards arts, we shall make him a collegian.
+
+I have not written to your Lordship since I did so by Diego Barruelo, because on coming back from Toledo I took to my bed, where I have been with a slight fever for twenty days. I am well now, by God's goodness, though weak in the head; it is tired by now, and your Lordship will be too, of so long a letter.
+
+Here we have news, and very steady, that the court is coming in the spring, resting on the sicknesses that have been and are about in Valladolid, and the very great discomforts there are there, and on houses being bought in Madrid by some personages of importance: by Franqueza those of don Pedro de Médicis, by don Enrique de Guzmán those of Dr Alfaro for 13,800 ducats, which have been bought just lately. But as they have fooled us so many times, I do not believe it until I see it.
+
+Francisco García has a great wish to marry,
+
+## Scan 10 right
+
+because he thinks his time is passing. I send herewith a memorandum of marriages, of which master Lamparero, going about to make inquiries into descent, has sought out news; and I should much like your Lordship to be pleased to tell me, of all these, which seem to you best, marking them in order, so that if one should come to nothing another may be tried; for I much wish not to follow my own opinion alone, above all in a thing of such weight, and so I beg your Lordship to have me answered on this point at once.
+
+⟨That of la Poveda I would have treated of, if I had had an answer from your Lordship on a particular I wrote of, which I do not dare to settle myself: and it is that this lady's father and the inquisitor Salcedo had for grandmother a daughter of a cleric and of a woman married to a blacksmith, who is reputed a converso; and because it was so clearly proved that, the blacksmith being away, the cleric had her by this woman, and that the cleric kept her as his daughter in his house and brought her up and dowered her to be married, they must have made the inquisitor a collegian at Oviedo and afterwards inquisitor. Since then I have seen brothers of gentlemen who have been collegians marry into such matters as these; and now they tell me that don García de Medrano, collegian of Salamanca, a native of Soria, of the habit of Santiago and of the Royal Council, has married an elder brother of his, heir to the entail, to a sister of this young lady who is to be married; and not long ago a judge of the Chancery married another. With all this, as that woman was the blacksmith's married wife, and as one sees so many clear things in the world twisted by misunderstandings, I dare do nothing without⟩ your Lordship's ⟨opinion⟩, both in this and in the rest of the memorandum.
+
+## Scan 11
+
+May your Lordship have as good and happy a Christmas, with as much health and contentment, as I wish. From Alcalá, 23 December 1605. [Signed:] Dr Juan García de Ceniceros.
+
+[Postscript:] Juan de la Peña has been here, and within three days leaves Madrid for the court; and he has promised me that when he gets there he will have the business of that church, which your Lordship so much desires, despatched.
+
+[At the foot of the first page: To the Bishop, my lord.]

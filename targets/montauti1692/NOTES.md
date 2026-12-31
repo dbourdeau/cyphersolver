@@ -1,13 +1,64 @@
 # montauti1692: Cosimo III's autograph letter cipher in his letters to Montauti (Penn Ms. Codex 533), key rebuilt from the interlined despatches of Codex 534
 
-Status: in progress (folder only, no page; contributed by Andrew Beling, with AI agents; fuller readings by Tarruck Wheeler, 30 Dec 2026, see the round of that date)
+Status: read in part, open avenues (contributed by Andrew Beling, with AI agents; fuller readings by Tarruck Wheeler, 30 Dec 2026)
 
-Next step (write-up check 24 Nov 2026; two pages done on 30 Dec 2026): decode the bare System B pages of Codex 534 ff. 1-113 (bare/bare_passages.md) with key.tsv; they are online and not attempted, so no page yet.
+1,395 of 1,522 cipher words (91.7%) in the 42 counted texts; 26 of them are read. The 13 pieces of Codex 533 (59 of 90 words) are decoded, not read. Page: docs/montauti1692.html.
 
 Holder: University of Pennsylvania Libraries, Kislak Center for Special Collections. Ms. Codex 533 (36 autograph letters
 of Cosimo III, Grand Duke of Tuscany, to his envoy Anton Francesco Montauti, 80 leaves); Oversize Ms. Codex 534 (279
 despatches of the Florentine secretariat to Montauti, 1689-1699, signed "Il gran duca di Toscana"); Oversize Ms. Codex
 531 and Ms. Codex 536 as context. All online with IIIF (`sources.md`).
+
+## Second round of 30 December 2026: the bare pages of Codex 534 and twelve letters of Codex 535
+
+Contributed by Tarruck Wheeler, with Claude (Anthropic) (issues #5548, #5553). No value of the key was changed. Files as in the round below.
+
+**Copies.** The contributor's agents copied each page twice; the second reader saw neither the first copy nor a reading. For Codex 534 the two copies have 8,502 and 8,499 figures, 8,482 of them the same. Images: OPenn, `https://openn.library.upenn.edu/Data/0002/mscodex534/data/web/2519_NNNN_web.jpg` and `.../mscodex535/data/web/2520_NNNN_web.jpg` (NNNN = twice the folio for a recto, one more for a verso, in Codex 534; in Codex 535 f. 79r = 0160, 85r = 0172, 123r = 0248, 184v = 0371).
+
+| letter | cipher words | from the key | class |
+|---|---|---|---|
+| Codex 534 f. 51r, Florence, 29 December 1691 | 6 | 4 | read in part |
+| Codex 534 f. 57v, Pisa, 21 January 1692 (1691 ab Inc.) | 25 | 22 | read in part |
+| Codex 534 ff. 63r and 63v, Pisa, 22 January 1692 (1691 ab Inc.) | 43 | 40 | read in part |
+| Codex 534 ff. 33r to 34v, Florence, 29 November 1692 | 133 | 121 | read in part |
+| Codex 534 f. 42r, Florence, 29 November 1692, second letter | 17 | 15 | read (short text) |
+| Codex 534 ff. 48r and 48v, Florence, 27 December 1692 | 28 | 27 | read |
+| Codex 534 ff. 54r and 54v, Florence, 13 January 1693 (1692 ab Inc.) | 90 | 86 | read |
+| Codex 534 ff. 65r and 65v, Pisa, 30 January 1693 (1692 ab Inc.) | 37 | 34 | read in part |
+| Codex 534 ff. 66r to 67v, Pisa, 9 February 1693 (1692 ab Inc.) | 153 | 146 | read |
+| Codex 534 f. 73v, Florence, 1 August 1693 | 23 | 22 | read |
+| Codex 534 ff. 77r and 77v, Florence, 15 August 1693 | 55 | 48 | read in part |
+| Codex 534 ff. 78r and 78v, Florence, 22 August 1693 | 62 | 57 | read in part |
+| Codex 534 f. 81v, Florence, 12 September 1693 | 3 | 2 | read (short text) |
+| Codex 534 f. 87r, Florence, 26 September 1693 | 3 | 3 | read |
+| Codex 534 f. 88v, Florence, 3 October 1693 | 7 | 7 | read |
+| Codex 534 f. 98v, Ambrogiana, 31 October 1693 | 37 | 31 | read in part |
+| Codex 534 ff. 99r to 100r, Florence, 7 November 1693 | 202 | 196 | read |
+| Codex 534 ff. 102r and 103v, Florence, 28 November 1693 | 52 | 49 | read in part |
+| Codex 535 f. 79r, Dall'Ambrogiana, 25 October 1692 | 7 | 5 | read (short text) |
+| Codex 535 ff. 84r and 84v, Dall'Ambrogiana, 1 November 1692 | 17 | 15 | read (short text) |
+| Codex 535 f. 85r, Florence, 8 November 1692 | 50 | 46 | read in part |
+| Codex 535 ff. 93r and 93v, Florence, 13 December 1692 | 11 | 10 | read (short text) |
+| Codex 535 f. 95r, Florence, 27 December 1692 | 12 | 11 | read (short text) |
+| Codex 535 f. 101r, Pisa, 6 February 1692 ab Inc. (1693) | 1 | 1 | read |
+| Codex 535 f. 102r, Pisa, 13 February 1692 ab Inc. (1693) | 1 | 1 | read |
+| Codex 535 ff. 123r and 123v, Dal Poggio Imperiale, 13 June 1693 | 43 | 35 | read in part |
+| Codex 535 f. 154r, Florence, 10 October 1693 | 26 | 23 | read in part |
+| Codex 535 f. 157v, Dall'Ambrogiana, 31 October 1693 | 17 | 15 | read (short text) |
+| Codex 535 f. 158r, Florence, 7 November 1693 | 5 | 5 | read |
+| Codex 535 f. 184v, Pisa, 19 February 1693 ab Inc. (1694) | 4 | 4 | read |
+
+By our count 1,081 of 1,170 words. The contributor counts 914 of 948 for Codex 534 and 172 of 193 for Codex 535: numbers for persons are not words in that count. Here a number is a hole, and an article with a number (*dell'[13]*) is one hole; *de/lla* across ff. 66v and 67r is one word.
+
+**What the letters say.** The Emperor's ministers want war money from Tuscany. The Grand Duke bargains, sends rings and a gift, and pays 50,000 thalers in February 1693, 20,000 more than the first payment of the year before; to have it known could be his ruin (*la mia rouina*). Later letters speak of Modena, of a league for Italy, of the battle in Piedmont, of King William's need of English money, and of who will follow Count Stratman. Bassetti asks for a portrait of each minister: can he be bought, what rules him, who stands well with the Emperor and who with the Jesuits (13 June 1693). Matters of the Palatine court and of the Grand Duke's daughter belong in a separate letter (10 October 1693).
+
+**Numbers for persons, by the sense.** 13 the Emperor, as before (*la maestà dell'[13]*). 14 has a feminine article (*con la [14]*), which fits the Empress. 35 a minister in Vienna who defends Tuscany, not Caraffa and not Hamilton, who stand beside him. 104 a friend and adviser in Vienna, not Caraffa and not Stratman. 26 the ambassador in Rome. 12 perhaps the Pope (*romper col [12]*, next to quarters in the state of the Church). 106 someone who gives orders. 17, 25, 34 and 37 are not known. 70 means nothing, like the other tens.
+
+**Checks from outside, by the contributor (not repeated here).** Count Strattman died on 25 October 1693; the letter of 7 November still wishes him health and that of 28 November speaks of his death. The battle of Piedmont fits Marsaglia, 4 October 1693. *Buzzoleni* is probably Julius Friedrich Bucellini, *Abbate Grimani* probably Vincenzo Grimani, the *principe di Fondi* probably Heinrich Franz von Mansfeld. General Antonio Carafa died on 6 March 1693; he is named up to 13 February.
+
+**What was checked in the review.** A script decoded every run: the text is the contributor's, letter for letter. An AI agent compared all cipher lines of ff. 66v and 67r of Codex 534 and of f. 123r of Codex 535 with the scans: they agree, points included. Some lines of ff. 78r, 98v and 100r (534) and 85r (535) were looked at too. In seven words the scan has 17 or 27 where the sense wants 11 or 21 (*tornar, portarsi, romper, sconcertare, suddetto, stretta, Prainer*); they stay as written and are holes. On f. 67r the contributor's list doubled the a of *rileuante*; the scan has one point there, which only shows that the 1 is read twice, and it was corrected. The other pages were not compared. No person has checked the copies.
+
+**Vol. 2 of Codex 535** is a later copy of the same letters, with the cipher. The contributor's table (vol. 1 = vol. 2): 16v = 11r, 48v = 29v, 54r = 33r, 63r-v = 38r-v, 65v = 40v, 79r = 49r, 84r-v = 50r-v, 85r = 51r-v, 93r = 57r, 95r = 59r, 101r = 63r, 102r = 64r, 123r-v = 77r-v, 154r = 96r, 157v = 101v, 158r = 102r-v, 184v = 118v.
 
 ## Round of 30 December 2026: the eleventh sign is an 8, and three more volumes
 
@@ -57,7 +108,7 @@ All: 373 of 442 words. Codex 533, in the Grand Duke's hand: 59 of 90 (before: 29
 
 **What was checked.** The key and the rules were run by script over all passages. The values agree with key v3 of this folder. An AI agent compared the first eight lines of f. 9r of Codex 537 with the scan: they agree, points included. The other scans were not compared, because the library's server broke off the downloads on 30 December 2026. The attached picture of the dates was not checked. No person has checked the copies.
 
-**What is left.** The other bare pages of Codex 534 (ff. 33r-103v, about 320 lines) and further leaves of Codex 535 (84r-85r, 93r-93v, 95r, 101r, 123r-123v, 154r, 157v, 158r, 184v) can be copied and read with this key. The two test pages (ff. 24v and 100v) show that it works there: 38 of 39 words. For this reason the folder stays in progress and has no page.
+**What was left then** (the bare pages of Codex 534 and twelve letters of Codex 535) was done later on the same day: see the round above.
 
 ## Result
 
@@ -295,8 +346,7 @@ maintainers did this; no person has checked the transcriptions or the readings.
   `research/medici_bia/README.md` looked at Codex 531 only and did not keep it; a cross-reference is added there.
 - **Credit.** The contributor's role is now "new cipher with solution": Codex 533 was in no ledger.
 - The ten short pieces of Codex 533 that were "read in part" are now "decoded, not read": the reviewer gave these fragments no grade (30 Dec 2026). The counts do not change.
-- The folder stays `Status: in progress` with no page: the bare pages of Codex 534 are not attempted and Penn
-  Ms. Coll. 180 Folder 114 is not seen.
+- The folder had no page until the second round of 30 December 2026. Penn Ms. Coll. 180 Folder 114 is not seen.
 
 ## Limits
 
@@ -359,10 +409,19 @@ word as sure, against its own rule. It is now `supplied`:
 - 26r c block of eight groups (13 14 19 25 34 39 36 37) - blocker: no-key-material; probably another table (System A) or code numbers
 - Clear text of 1r lines 5-6 and 11-13, 1v lines 1 and 3 - blocker: illegible; needs a palaeographer
 - 35v line 0.635 signs 21-30 - blocker: illegible; the two passes and the image check leave both readings open
-- About 50 pages of bare System B in Codex 534 ff. 1-113 (listed in bare/bare_passages.md) - blocker: not-attempted; out of this package's scope, readable with key v3
+- Blotted and doubtful figures of Codex 535, vol. 1, and TRO on f. 123v - blocker: workable; vol. 2 is a later copy with the figures and was used at some places only
+- Short cipher runs on other leaves of Codex 534 and 535 - blocker: workable; two leaves with a few words (79r, 102r) were missed by the first survey, so others may be
+- Numbers 9, 12, 14, 15, 17, 19, 25, 26, 34, 35, 36, 37, 39, 93 for persons - blocker: open-codes; the sense gives a role for some of them only
+- Words with a slip in Codex 534 (17 or 27 for 11 or 21, a wrong or missing figure, a missing point) - blocker: no-key-material; no second copy known
 - Clear text around the runs of 25r, 26r, 28v, 56r-57r, 63r, 70v (transcribed 16 Nov 2026, most words doubtful) - blocker: illegible; needs a palaeographer before those entries can be read
 
 ## Transcription doubts
+- 17 or 27 for 11 or 21 (534 ff. 77r, 78r, 98v twice, 100r, 102r, 103v) - read: as written, holes; checked: image, decode; the scan has a figure with a hook like the small 7 of the clerk
+- FIERESSE and RDCEREFFE (534 f. 51r) - read: not read; checked: image (by the contributor's agents only), decode; heavily written over, open
+- [35] before [104] (534 f. 33r) - read: 35; checked: image (by the contributor's agents only), decode (a number for a person, so no letters to test); blotted, open
+- blotted, corrected or overwritten figures (534 ff. 77r, 77v, 78r; 535 ff. 79r, 84v, 85r, 93r, 95r, 123r, 123v, 154r, 157v) - read: as the sense wants, in [ ] in the reading; checked: image (by the contributor's agents only), decode; vol. 2 used at some of them
+- points too many or not seen (534 ff. 42r, 48v, 54r, 78v, 99v; 535 ff. 85r, 154r, 158r) - read: holes where the word needs the point; checked: image (by the contributor's agents only), decode; open
+- a stray 0 and 1 after a word (534 ff. 67r, 77r) - read: no letter; checked: image, decode; open
 - points over the 84 before 13 and over the 84 of *in Liege* (534 f. 114r) - read: not explained; checked: image (by the contributor's agent only), decode; open
 - 31 in *Amilton* (533 f. 28v) - read: i; checked: image (by the contributor's agent only), decode
 Clear words around the runs of 25r, 26r, 28v, 56r-57r, 63r and 70v (two AI passes of 16 Nov 2026, pass A not blind
@@ -406,7 +465,7 @@ is committed. The full images stay with Penn; folio numbers and manifests are in
 
 ## Credits
 
-- Round of 30 Dec 2026 (issues #5380, #5381, #5382): Tarruck Wheeler, with Claude (Anthropic). The match of Codex 535 and 537 with this key is from this project's hunt of 23 December 2026.
+- Rounds of 30 Dec 2026 (issues #5380, #5381, #5382, #5548, #5553): Tarruck Wheeler, with Claude (Anthropic). The match of Codex 535 and 537 with this key is from this project's hunt of 23 December 2026.
 Andrew Beling, with AI agents (Claude): the key rebuilt from the Codex 534 interlines, the tests, the two transcriptions
 of Codex 533, the reading. The first letter was checked by a second AI agent of ours that read it blind from the images
 first. The recipient's interlinear decipherments in Codex 534 (Montauti or his secretary, 1690) supply the key.

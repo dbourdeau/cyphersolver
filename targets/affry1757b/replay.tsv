@@ -1,0 +1,255 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+1	901 841	atten	atten[s]	marked
+1	983 1118 450 1100 1005 471	secenderf	Sec[k]end[o]rf;	marked
+1	883 720	feai	fe[r]ai	marked
+1	843	des	[le]	marked
+1	988	ce	[s]e[s]	marked
+1	499	offre	offre[s]	marked
+1	590	ron	[au]ron[t]	marked
+1	338	raison	raison[s]	marked
+1	848 867	détaille	[détailler]	marked
+1	735 968	été	ête[s]	marked
+1	217	tou	tou[te]	marked
+1	1191 598 696 791	réponraj'	répon[d]rai	marked
+1	298	un	un[e]	marked
+1	88	voulu	voulu[t]	marked
+1	124 807	accédr	[accéder]	marked
+1	275	au	au[x]	marked
+1	499	offre	offre[s]	marked
+1	983 1118 450 1100 1005 471	secenderf	Sec[k]end[o]rf,	marked
+1	499	offre	offre[s]	marked
+1	218	l	l[a]	marked
+1	833 217	surtou	surtou[t]	marked
+1	408 861 257 450	aileseuen	ail[l]eu[rs]	marked
+1	923 73	jamet	jam[ais]	marked
+1	218	l	l[a]	marked
+1	704	sujet	sujet[s].	marked
+1	869 945 976	dissention	dissention[s]	marked
+1	625 807 1194	garni	garni[son]	marked
+1	717 234 450	emdeen	Em[bd]en,	marked
+1	747	il	il[s]	marked
+1	862	arme	[a]rme[s]	marked
+1	705 1007 240	rgies	r[é]gie	marked
+1	298	un	un[e]	marked
+1	496	avoir	avoi[t]	marked
+1	414 712 530	dabode	abo[rd]	marked
+1	762	étoit	ét[é]	marked
+1	1191 351	régard	regard[ée]	marked
+1	264	qu	qu[e]	marked
+1	326	pacifi	pacif[i][cation].	marked
+2	218	l	L[a]	marked
+2			[l]	added
+2			[d]	added
+2	217	tou	tou[t]	marked
+2	769	état	état[s]	marked
+2	913	avec	[avez]	marked
+2	264	qu	qu[e]	marked
+2	275 825	aure	aure[z]	marked
+2	757	parl	parl[é]	marked
+2	255	devoi	devoi[s]	marked
+2	329 585 938	méteses	met[t]e[z]	marked
+3			[d	added
+3	275 172 827	auvemon	Auvet]	marked
+3	496	avoir	avoi[s]	marked
+3	1091 749	ier	[h]ier	marked
+3	264	qu	qu[e]	marked
+3	229 956 220 644	voiinnes	voi[s][i]nes	marked
+3	957	fort	fort[es]	marked
+3	338	raison	raison[s]	marked
+3	410	crois	croi[re]	marked
+3	408	ai	ai[lleurs]	marked
+3	608	aussi	[encore]	marked
+3	696 1188 947	rapasse	[repassé]	marked
+3	882 450 1118 1005 94	duencerque	Du[n][k]erque,	marked
+3	806 749 262 702 976	interuption	inte[r]ruption;	marked
+3	813 217	partou	partou[t]	marked
+3	1159 176 693	plasier	pla[i]si[r]	marked
+3	862	arme	arm[é]e	marked
+3	586	soi	soi[t]	marked
+3			[d]	added
+3	80	détermin	détermin[e]	marked
+3	176 779 829 495	sistemsé	s[y]stèm[e]	i/y
+3	134 1128 696 947	debarase	déba[r]ra[s]se[r]	marked
+3	710	ministre	[ministres]	marked
+3	582 347 220	terreçune	[terminé]	marked
+4	218	l	l[a]	marked
+4	423	le	[fille]	marked
+4			[d]	added
+4	804 654 1071 693 218 450 411	cumberlend	Cumberl[a]nd,	marked
+4	229	voi	voi[t]	marked
+4	218	l	l[a]	marked
+4	769	état	état[s]	marked
+4	717 888 988	emsce	em[bra][s]s[é]e	marked
+4	845 1153 450	chagren	chagr[i]n,	marked
+4	671	d'un	un[e]	marked
+4	641	{641}	#	no-value
+4	455	ni	[y]	i/y
+4	218	l	l[a]	marked
+4	530 1091 672	deiver	[h]iver,	marked
+4	380 805 1002 983	osfrise	Os[t]frise,	marked
+4	107	quelque	quelque[s]	marked
+4	437 172	cleve	Clève[s].	marked
+4	956 816 776 968	insulteté	insulté[s],	marked
+4	415	caractère	caractère[s];	marked
+4	207	cours	cour[ent]	marked
+4			[à]	added
+4	80 394	déterminns	détermin[e]n[t]	marked
+4	269 807	donnr	donn[e]r	marked
+4	882	du	#	unread
+4	477	{477}	#	no-value
+4	1091 749	ier	[h]ier	marked
+4	298	un	un[e]	marked
+4	712 532 530	bocarde	Bo[c]card,	marked
+4	266	di	di[t]	marked
+4	107	quelque	quelque[s]	marked
+4	1006 450 864 779	joennes	[jeunes]	marked
+4	495	é	[avoir]	marked
+4	825 821 123 817 517 514	repéctable	re[s]pectable[s]	marked
+4	218	l	l[a]	marked
+4	973 6	pala	pa[s]	marked
+4	6	la	[l]	marked
+4	490	son	#	unread
+4	264 176	qusi	qu[e],	marked
+4	176	si	[s]	marked
+4	938 15	esprit	esprit[s]	marked
+4	516 804 945	accusen	[accusent]	marked
+4	397	leur	leur[s]	marked
+4	773	apré	aprè[s]	marked
+5	1091 749	ier	[h]ier	marked
+5	298	un	un[e]	marked
+5	808 211 111 968	stafetté	[e]stafette	marked
+5	298	un	un[e]	marked
+5	853 280	chiffre	chiffr[é]e	marked
+5	853	chiffr	chiffr[e],	marked
+5	947 240	sees	se[r]e[z]	marked
+5	266	di	di[s].	marked
+5	873	lettre	lettre[s]	marked
+6	347	reçu	rec[e]v[oir]	marked
+6	615	courrier	courrier[s]	marked
+6	298	un	un[e]	marked
+6	1071 807 1194 779	brnis	B[e]rnis	marked
+6	148	peu	[puis]	marked
+6	298	un	un[e]	marked
+6	646 321	trésor	trésor[s]	marked
+6	825 945 460 970	resenirois	re[s]sen[t]irois	marked
+6	224 308	tresor	trésor[s]	marked
+6			[à]	added
+6	819 849 696 885	tacheraé	tachera[i]	marked
+6	200 176	instruisi	instrui[re].	marked
+6	176	si	[S]	marked
+6	1181 705 450 859 690	hérenhaus	He[r]renhaus;	marked
+6	264	qu	qu[e]	marked
+6	723	ca	ca[s]	marked
+6	279 945	connoissen	connoissen[t]	marked
+6	344	paroi	paroi[t]	marked
+6	720	ai	ai[t]	marked
+6	301	somme	somme[s]	marked
+6	533 582 705 735	enterré	enterr[é]e[s]	marked
+6	456 1054	lieu{1054}	lieu[x]	marked
+6	107 507	quelque{507}	l[à].	marked
+7	901 841 676	attendon	attendon[s]	marked
+7	218	l	l[a]	marked
+7	773 1168 555	aprénois	a[p]prenois	marked
+7	264	qu	qu[e]	marked
+7	538	{538}	#	no-value
+7	537 970	envoyerois	env[er]rois	marked
+7	845 458 339	chamchar	cham[p]	marked
+7	339	char	#	unread
+7	1188 947	passe	passe[r]	marked
+7	410	crois	croi[re]	marked
+7	61 1139 322 533	degoûten	dégoûten[t]	marked
+7	242	angleterre	Angl[ois].	marked
+8	923	jam	jam[ais]	marked
+8	73 523	et{523}	[cru]	marked
+8	957	fort	fort[es]	marked
+8	336	sous	[raisons]	marked
+8	410	crois	croi[re]	marked
+8	382 670 735	navié	avié[s]	marked
+8	1128 1148	batu	ba[t]tu	marked
+8	804 784 1071 693 218 450 411	cumberlend	Cumberl[a]nd,	marked
+8	843 1113 220	destine	destin[é]e	marked
+8	629	{629}	#	no-value
+8	938 15	esprit	esprit[s]	marked
+8	259	{259}	#	no-value
+8	973 239	pati	#	unread
+8	255	devoi	devoi[t]	marked
+8	269 807	donnr	donn[e]r	marked
+8	713	age	[après]	marked
+8	273 807	donnr	donn[e]r	marked
+8	769	état	état[s]	marked
+8	392 603 818	separen	séparen[t]	marked
+8	773	apré	aprè[s]	marked
+8	344 945	paroisen	paroi[s]sen[t]	marked
+8	211 883 342	affemi	affe[r]mi[s]	marked
+9	89	{89}	#	no-value
+9	271	doit	doi[ven]t	marked
+9	218	l	l[a]	marked
+9	1171 382 394	linans	L[y]nan[t]	marked
+9	888 43 968	ssansté	[pressante].	marked
+9	264	qu	qu[e]	marked
+9	298	un	un[e]	marked
+9	670 1199	vielle	vie[i]lle	marked
+9	1056 791 355 298 816	exj'{355}unsul	[exiger]	marked
+9	816	sul	u[n]	marked
+9	779	s	#	unread
+9	30 757	pourparl	pourparl[ers],	marked
+9	973	pa	[p]a[s]	marked
+9	907	{907}	#	no-value
+10	147	nouvelle	nouvelle[s]	marked
+10	949 394	marquens	marquen[t]	marked
+10	229	voi	voi[r]	marked
+11	846 821 423	appéle	appe[l]le	marked
+11	781	es	es[t]	marked
+11	218	l	l[a]	marked
+11	813 533	paren	paren[t]	marked
+11	128	gentil	#	unread
+11	340	{340}	#	no-value
+11	70	préten	préten[d]	marked
+11	869 433 1032 864	discipline	disciplin[e]	marked
+11	864 262	neu	[et]	marked
+11	37 921	roi de prussenos	[Prussiens].	marked
+11	165	servi	servi[ce]	marked
+11	218	l	l[a]	marked
+11	357 827 582	quimonter	[quitter];	marked
+11	855	che	che[z]	marked
+11	862	arme	arm[é]e	marked
+11	862	arme	arm[é]e.	marked
+11	748 456 776	solieute	[souhaite]	marked
+11	218	l	l[a]	marked
+11	896 836	{896}{836}	[ration]	marked
+11	676	don	don[t]	marked
+11	1006 670 779 945	jovissen	jouissen[t]	marked
+11	1006 956	join	join[s]	marked
+11	517	abl	#	unread
+11	988	ce	[s]e[s]	marked
+11	165	servi	servi[ces].	marked
+11	676	don	don[t]	marked
+11	225 240	poures	pou[r]re[z]	marked
+11	636	tiré	ti[re]r	marked
+11	636 608	tiréaussi	[encore]	marked
+11	107	quelque	quelque[s]	marked
+11	702 821	ppé	[prens]	marked
+11	218	l	l[a]	marked
+11	601	vous	vou[s]	marked
+11	601 152 763	vous{152}ver	[observer]	marked
+11	113 1196	ave	ave[c]	marked
+11	1056 460 718 807	exigenr	[exigent]	marked
+11	836	{836}	#	no-value
+11	672 825	verre	verre[z]	marked
+11	433 1006 826	cijores	[ci-joint]	marked
+11	174 250 1194	uoudni	[voudroit]	marked
+12	592 394	portens	porten[t]	marked
+12	1046 784 1071 807	tombr	tomb[e]r	marked
+12	954 791 533	orj'en	Orien[t]	marked
+12	338	raison	raison[s]	marked
+12	410	crois	croi[re]	marked
+12	901 819 855 590	attacheron	attacheron[t]	marked
+12	776	te	[cet]te	marked
+12	218	l	l[a]	marked
+12	1196 1181 198	vehément	véhémen[s]	marked
+12	447 394	euxns	eu[ss][e]n[t]	marked
+12	630	engag	engag[és]	marked
+12	1184	{1184}	#	no-value
+12	525	{525}	#	no-value
+12	105	{105}	#	no-value
