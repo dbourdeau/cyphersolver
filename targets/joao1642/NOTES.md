@@ -180,3 +180,7 @@ verdicts and doubtful signs), `decryption_*.txt` (unedited key output, `make_dec
 ## Letter 00153 read in parallel by Brice Dudout (27 Oct 2026)
 
 Frozen before comparison with this folder; agrees on P1-P2 and reads the open words of P3-P4: "as que vos {tenho} [mandado] advertir". See `dudout/README.md`.
+
+## Letter 9 counted with its clear copy (31 Dec 2026)
+
+By the answer to #4889 (29 Dec 2026) a word that stands in a clear copy of the same message counts as read; this replaces, for letter 9, the decision of 20 Dec that a miswritten word is a hole even where the clear copy gives it. Letter 9: 153 of 158 cipher words (96.8%) by the key or the clear copy on m0021, 135 (85.4%) by the key alone. The six letters together: 526 of 640 (82.2%), 508 by the key alone. The table above keeps the count by the key alone. Letter 13 is not recounted: its transcription departs from the scan of m0024 and needs to be made again. Rule, table, script and limits: `dudout/count-3112/README.md`.
