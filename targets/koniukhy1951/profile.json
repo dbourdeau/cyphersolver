@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "target": "koniukhy1951",
+  "title": "Novyi Yarychiv OUN Youth-Recruit Roll Seized in the Koniukhy Tract, September 1951 (HDA SBU f. 13, spr. 372, t. 26, ff. 154-156)",
+  "documents": [
+    {
+      "id": "avr-22227-hdasbu-13-0-372-26-027",
+      "read": "read in part",
+      "shelfmark": "HDA SBU (Kyiv), f. 13, spr. 372, t. 26, ff. 154-156 (hdasbu-13-0-372-26-027.pdf; avr.org.ua record 22227)",
+      "date": "1951 (seized 7 Sep 1951)",
+      "year": 1951,
+      "country": "Ukraine (OUN/UPA)",
+      "route": "Zhovkva nadraion OUN leadership (Novyi Yarychiv raion) -> internal OUN youth-recruit register (seized by MGB in Koniukhy tract, 7 Sep 1951)",
+      "language": "Ukrainian",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "partial": true,
+        "source": "Period MGB Russian translation/decipherment of all seven Novyi Yarychiv raion entries by Sr. Lt. Malanchuk (12 Sep 1951) survives on adjacent ff. 157-158 (avr.org.ua record 22228), accompanied by cover note f. 153 (record 22226) naming the key booklet 'Чорноморець — Збірка поезій'. The Russian translation leaves Entry 2's pigeon-breed reply blank, omits Entry 6's village qualifier and school type and Entry 7's grade/village epithet, and differs on several birth years, education figures, and trades."
+      },
+      "length": {
+        "tokens": 920,
+        "distinct": 110,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://avr.org.ua/viewDoc/22227",
+        "image_quality": "good",
+        "notes": "Transcribed verbatim sign by sign from 280-DPI renders and 1-bit Otsu verification zooms of all three handwritten pages (ff. 154-156), with the 124 fraction signs encoding the surnames, first names, and father's names of the seven 1930-1932 recruits redacted as '[name: N signs]' for privacy: 920 unredacted vertical line/column fraction tokens across 110 distinct ink signs (1,044 total fraction tokens across 115 signs on the scans), plus 17 numerals shifted by +748."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "other"
+    ],
+    "summary": "Homophonic line/character fraction substitution (lines 1-24, columns 1-46) drawn from the underground OUN poetry brochure 'Чорноморець — Збірка поезій', combined with an additive constant (+748) disguising all 17 numerals (birth years, school grades, and numeric passwords).",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 110,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Adjacent archival folios ff. 157-158 (HDA SBU f. 13, spr. 372, t. 26; avr.org.ua/viewDoc/22228), period MGB Russian translation by Sr. Lt. Malanchuk dated 12 September 1951.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Andrew Beling (ajbeling): directed archival search and packaging; no person has compared the transcription or reading against the scans",
+    "models": [
+      "AI agents"
+    ],
+    "tools": [
+      "Python mechanical decoder (decode.py), key-replay adapter (replay.py), and 5,000-trial disjoint Ukrainian bigram permutation and cross-folio controls (control.py)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-31"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Located untitled 3-page fraction ciphertext avr.org.ua/viewDoc/22227 (HDA SBU f. 13, spr. 372, t. 26, ff. 154-156, SHA-256 99725af566067128f369bff83337375f72ecc7dd013dcd99bc2f20097fd5b45e) and its archival companion folios f. 153 (22226, seizure cover note naming the key booklet) and ff. 157-158 (22228, 12 Sep 1951 MGB Russian translation by Sr. Lt. Malanchuk).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "transcription",
+      "what": "Rendered 280-DPI strips and 1-bit Otsu zooms for all 3 pages and completed a full sign-by-sign verbatim ink audit across ff. 154-156 (including a dedicated pass on every crossed 7, 2, and 4), then redacted the 124 personal-name signs of the seven 1930-1932 recruits as '[name: N signs]', leaving 920 unredacted fraction tokens across 110 distinct signs, 17 shifted numerals, and the 1951 scribe's Ukrainian erratum note on f. 155.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Aligned the seven enciphered Ukrainian profiles against the adjacent 1951 Russian translation (22228), recovering 87 of 110 unredacted homophonic fraction signs (71 repeat-confirmed >=2 occurrences covering 877/920 tokens = 95.33%; 16 context/gloss singletons; 23 open signs covering 27 tokens left unvalued, including conflicting 1/6 and 6/4 and crossed-7 1/17) and the exact +748 additive offset across all 17 numerals, while counting all 41 unredacted words containing clerk slips or open signs as holes (156/197 = 79.2% exact; 139/180 = 77.2% excl. numerals; tabulated in slips.tsv).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000-trial random homophonic key permutation controls (control.py) on the 920 unredacted body tokens using a strictly disjoint external Ukrainian character bigram LM: all 83 valued letter signs z = 10.02 (0/5,000), repeat-only >=2 signs z = 9.59 (0/5,000), >=3-occ signs z = 9.43 (0/5,000), cross-folio ff. 154-155 -> f. 156 z = 8.63 (0/5,000), f. 156 -> ff. 154-155 z = 8.15 (0/5,000), plus 17/17 exact -748 numeral check.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "key_evidence": "Placing the 87 unredacted recovered (line, col) coordinates back onto the key page of 'Чорноморець — Збірка поезій' recovers consecutive Ukrainian verse runs including L01 c10-14 'голкв' (5 consecutive), L02 c06-12 'миверхо' (7 consecutive), L03 c01-09 'пор[я]дком.' (8 of 9 consecutive), and L04 c06-12 'яив.вер' (7 consecutive incl. 4/9 = '.'), independently corroborated by cross-folio blind scoring (z = 8.63 and z = 8.15, 0/5,000) and the adjacent 1951 MGB translation (22228).",
+    "validation": {
+      "date": "2026-12-31",
+      "verdict": "pass",
+      "notes": "Disjoint external Ukrainian bigram LM on the 920 unredacted body tokens (control.py): all_valued (83 letter signs, 852 toks) z = 10.02 (0/5,000); repeat_only_ge2 (67 signs, 828 toks) z = 9.59 (0/5,000); repeat_only_ge3 (57 signs, 801 toks) z = 9.43 (0/5,000); cross-folio ff. 154-155 -> f. 156 (47 shared signs, 364 toks) z = 8.63 (0/5,000); f. 156 -> ff. 154-155 (47 shared signs, 385 toks) z = 8.15 (0/5,000); num_offset_748 17/17 exact."
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "87 of 110 unredacted homophonic line/column fraction signs (71 repeat-confirmed >=2 occurrences covering 95.33% of 920 unredacted tokens, 16 singletons supported by Ukrainian context and the 12 Sep 1951 MGB Russian translation on adjacent ff. 157-158, avr.org.ua/viewDoc/22228; 23 open signs covering 27 tokens left unvalued) plus the +748 numeral offset (17/17 exact), confirmed by consecutive key-page runs ('голкв', 'миверхо', 'пор.дком.', 'яив.вер'), 5,000-trial disjoint bigram permutation controls (z = 10.02 all, z = 9.59 repeat-only, z = 8.63/8.15 cross-folio), and zero-unmarked key replay (docs/_replay.py); classified 'read in part' because counting all 41 unredacted words with clerk slips or open signs as holes gives 156/197 = 79.2% exact words (20 personal-name words across 124 signs redacted for privacy).",
+    "first_break": false,
+    "provenance": "contributed",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md & slips.tsv: strict unredacted lexical word count (excluding 20 redacted name words across 124 signs, joining 5 line-wrapped words, every clerk slip and open sign counted as a hole): 156 of 197 unredacted cipher words+numerals exact (79.2%, 41 holes); 139 of 180 unredacted fraction words exact excluding 17 shifted numerals (77.2%); 161 of 202 unjoined per-line tokens exact (79.7%). Token/replay level: 893 of 920 unredacted fraction tokens valued (97.07%), 869 of 888 letter units exact in replay.json (97.9%), 17 of 17 shifted numerals exact (100.0%), 0 silent, 0 dropped, 0.0% unmarked.",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.7919,
+    "gaps": [
+      {
+        "item": "23 unvalued open fraction signs (27/920 unredacted tokens = 2.93%, affecting 25 words in slips.tsv)",
+        "blocker": "no-key-material",
+        "detail": "Singletons or conflicting clerk slips (1/6 across 4 letters, 6/4 across 2 letters, plus crossed-7 1/17 and 20 other singletons); requires a surviving copy of the underground OUN poetry brochure 'Чорноморець — Збірка поезій' (named in avr.org.ua/viewDoc/22226) or additional enciphered raion rolls from the 7 Sep 1951 Koniukhy seizure."
+      },
+      {
+        "item": "16 additional unredacted words with 1951 clerk slips on valued signs (41 hole words total in slips.tsv)",
+        "blocker": "no-key-material",
+        "detail": "Verified verbatim in ink on the unique surviving witness (avr.org.ua/viewDoc/22227); without the archival key sheet or a second copy, every word containing a corrected slip counts as a hole."
+      }
+    ],
+    "verification": [
+      "matched control",
+      "contemporary decipherment",
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "avr-22227-hdasbu-13-0-372-26-027",
+        "label": "Novyi Yarychiv raion OUN youth-recruit roll (7 profiles, ff. 154-156, seized 7 Sep 1951; personal names redacted)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "uk",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.7919,
+        "cipher_words": 197,
+        "holes": 41,
+        "summary": "Three-page handwritten homophonic fraction ciphertext (920 unredacted fraction tokens across 110 distinct ink signs + 124 redacted personal-name signs + 17 numerals shifted by +748) containing seven Novyi Yarychiv raion OUN youth-recruit profiles (surnames, given names, and patronymics redacted for privacy; underground pseudonyms 'Nechai', 'Bystryi', 'Chumak', 'Ostap', 'Orest', 'Ihor', 'Vasylko') seized on 7 September 1951 in the Koniukhy tract bunker of the Zhovkva nadraion OUN leadership and enciphered via the underground poetry brochure 'Чорноморець — Збірка поезій'; recovers 87 of 110 unredacted signs (893/920 = 97.07% tokens valued, 869/888 = 97.9% exact letter units, 17/17 numerals exact, 156/197 = 79.2% strict unredacted lexical words exact with 41 clerk-slip/open-sign holes tabulated in slips.tsv, 0.0% unmarked replay differences) and resolves blanks, omissions, and date/trade discrepancies in the adjacent 12 September 1951 MGB Russian translation (avr.org.ua/viewDoc/22228)."
+      }
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-29",
+        "note": "Identified untitled avr.org.ua record 22227 alongside cover note 22226 and MGB translation 22228, transcribed all 3 pages verbatim from 280-DPI scans and 1-bit Otsu verification zooms (redacting 124 personal-name signs of the 7 recruits born 1930-1932 for privacy), rebuilt 87 unredacted homophonic fraction signs and the +748 numeric offset, recovered partial verse runs of the lost key brochure 'Чорноморець — Збірка поезій', resolved blanks and discrepancies in 22228, tabulated all 41 unredacted slip/open holes in slips.tsv, and built replay and 5,000-trial controls (with AI agents)."
+      }
+    ]
+  }
+}
