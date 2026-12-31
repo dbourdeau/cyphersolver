@@ -76,5 +76,5 @@ def reading():
     if not m:
         raise ValueError('Transliteration block not found in reading.md')
     line = ' '.join(m.group(1).split())
-    # Align reading hole for g60+1..g61+0: 'predlagae[m] [..]' keeps [m] marked and [..] as the open run
+    # Bracketed restorations (n[a], oper[a]tivnaya, predlagae[m], ezhe[d]nevny[e], sostoya[niya]) stay marked in reading.md
     return {'p97': line}

@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "kommunist1920no15",
- "title": "Soviet radiotelegram no. 15 (part 1, key Kommunist), 25 October [1920]",
+ "title": "Soviet radiotelegram no. 15 (part 1, key Kommunist), 25 October [1920 or 1921]",
  "documents": [
   {
    "id": "p97",
    "read": "read in part",
    "shelfmark": "CAW I.301.8.664/5, p. 97 (f. 656)",
-   "date": "25 October [1920]",
+   "date": "25 October [1920 or 1921]",
    "year": 1920,
    "country": "Soviet Russia",
    "route": "2oi -> 2üm, 10f (intercepted by Polish 4th Army, Oddział II, no. 447/II Rw)",
@@ -21,14 +21,14 @@
    },
    "length": {
     "tokens": 69,
-    "distinct": 66,
+    "distinct": 67,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Centralne Archiwum Wojskowe (WBH), I.301.8.664/5, p. 97 (f. 656), rendered at 250 DPI with 4x zoom on g46-g69.",
+    "source": "Centralne Archiwum Wojskowe (WBH), I.301.8.664/5, p. 97 (f. 656), via Wayback Machine (https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf), rendered at 250 DPI with 4x zoom on g46-g69.",
     "image_quality": "good",
     "notes": "All 69 surviving five-digit groups (345 digits) of the 275-group message transcribed from the 250 DPI scan. Remaining groups 70-275 are not in I.301.8.664/5."
    }
@@ -80,7 +80,7 @@
     "exhaustive search",
     "key matching"
    ],
-   "what": "Screened 3,836 Russian keywords under the exact Polish Cipher Bureau outside-in alternating-column transposition rule (same rule as krasnyj1920, pechatkino1920, klub1920); single hit коммунист (deduplicated комунист, width 8) recovered the plaintext immediately.",
+   "what": "Screened 3,836 Russian keywords under the exact Polish Cipher Bureau outside-in alternating-column transposition rule (same rule as krasnyj1920, pechatkino1920, klub1920); single hit коммунист (deduplicated комунист, width 8) recovered the plaintext immediately. (The exploratory keyword-screen script is not bundled; control.py tests the resulting table non-circularly.)",
    "result": "worked"
   },
   {
@@ -94,7 +94,7 @@
   "validation": {
    "date": "2026-12-31",
    "verdict": "not applicable",
-   "notes": "Table derived by exact keyword transposition (коммунист, W=8) identical to sibling targets krasnyj1920, pechatkino1920, and klub1920. control.py verifies XXN framing (p < 10^-41), IC (0.05400), and Russian word-hit/letter-frequency control against 2,000 random permutations (p < 0.0005)."
+   "notes": "Table derived by exact keyword transposition (коммунист, W=8) identical to sibling targets krasnyj1920, pechatkino1920, and klub1920. control.py verifies XXN framing (p < 10^-41), IC (0.05400), and non-circular Russian unigram/top-50-bigram scores against 2,000 random permutations."
   },
   "class": "read in part",
   "key": "recovered",
@@ -111,10 +111,10 @@
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,
-  "fraction_read": 0.8,
+  "fraction_read": 0.75,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "28 exact words out of 35 word-slots (docs/_replay.py counts 30 words: 28 exact, 2 marked [на, оперативная], plus 5 open unframed/corrupted digit runs counted as holes; 111/112 valid triplets exact; groups 70-275 missing from I.301.8.664/5).",
+  "fraction_read_source": "24 exact words out of 32 word-slots (75.0%; 8 holes: n[a], oper[a]tivnaya, predlagae[m]/0058, ezhe[d]nevny[e]/73, sostoya[niya], and stray digit runs 6, 66, 6). Excluding the four isolated single-letter fragments (d, d, ch, p) yields a stricter 20/32 (62.5%). Groups 70-275 missing from I.301.8.664/5.",
   "gaps": [
    {
     "item": "p97: g47-g53 stray digits (6, 66, 6)",
@@ -149,20 +149,20 @@
   "texts": [
    {
     "doc": "p97",
-    "label": "Radiotelegram nr 15 (part 1, 69/275 groups), 25 October [1920]",
+    "label": "Radiotelegram nr 15 (part 1, 69/275 groups), 25 October [1920 or 1921]",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "ru",
     "state": "read in part",
-    "read_share": 0.8,
-    "cipher_words": 35,
-    "holes": 7,
+    "read_share": 0.75,
+    "cipher_words": 32,
+    "holes": 8,
     "summary": "Operational message to VChK referencing radiograms 559 and 549 and Mogilev (2420), proposing daily situation reports."
    }
   ],
-  "notes": "Do not confuse with April 1921 telegrams 3981 (pp. 99-101, even two-digit codes 02-56) and 3989 (pp. 102, 107-108) in the same file, which carry the indicator komunist (single m) but use different cipher tables."
+  "notes": "Catalogue leaves the year open (1920 or 1921); header reads '1 čast = kommunist tok' (part 1). Do not confuse with April 1921 telegrams 3981 (pp. 99-101, even two-digit codes 02-56) and 3989 (pp. 102, 107-108) in the same file, which carry the indicator komunist (single m) but use different cipher tables."
  },
  "system": {
   "types": [
@@ -174,7 +174,7 @@
    "width": "5",
    "separation": "spaces"
   },
-  "distinct_symbols": 21,
+  "distinct_symbols": 22,
   "diacritics": {
    "used": false
   },

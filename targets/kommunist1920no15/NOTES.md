@@ -1,13 +1,15 @@
 # Notes — `kommunist1920no15` (CAW I.301.8.664/5, p. 97, f. 656)
 
-Status: **read in part** (28 of 35 word-slots exact, 80.0%: 28 of 30 replay words exact, 2 marked, plus 5 open digit runs; groups 70–275 absent from CAW I.301.8.664/5).
+Status: **read in part** (**24 of 32 word-slots exact, 75.0%**: 8 holes = `n[a]`, `oper[a]tivnaya`, `predlagae[m]`/`0058`, `ezhe[d]nevny[e]`/`73`, `sostoya[niya]`, and stray digit runs `6`, `66`, `6`; excluding single-letter fragments `д, д, ч, п` gives a stricter **20/32 = 62.5%**; groups 70–275 absent from CAW I.301.8.664/5).
+
+Scan: [CAW I.301.8.664/5 via Wayback Machine](https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf), p. 97 (f. 656). The catalogue leaves the year open (**1920 or 1921**), and the indicator header reads `1 čast = kommunist tok` ("part 1"; handwritten `1 čast` resembles `10ast`).
 
 ## Cipher system
 
 `kommunist1920no15` uses the exact same Polish Cipher Bureau 29-letter column-transposition substitution family as `krasnyj1920`, `pechatkino1920`, and `klub1920`:
 
 - **Alphabet (29 letters, omitting `ё й ъ э`):** `абвгдежзиклмнопрстуфхцчшщьыюя`
-- **Indicator:** `коммунист` (deduplicated `комунист`, width **8**), written row-by-row into a 4×8 grid:
+- **Indicator:** `коммунист` (deduplicated `комунист`, width **8**; the exploratory 3,836-keyword screen script used to find it is not bundled in this folder, while `control.py` checks the table non-circularly against general Russian unigram/bigram frequencies), written row-by-row into a 4×8 grid:
 
 ```
 к(01) о(08) м(15) у(22) н(29) и(21) с(14) т(07)
@@ -19,6 +21,7 @@ Status: **read in part** (28 of 35 word-slots exact, 80.0%: 28 of 30 replay word
 - **Column read order (outside-in, alternating down/up):** col 0 down (`01–04`), col 7 up (`05–07`), col 1 down (`08–11`), col 6 up (`12–14`), col 2 down (`15–18`), col 5 up (`19–21`), col 3 down (`22–25`), col 4 up (`26–29`).
 - **Starts:** `[1, 8, 15, 22, 29, 21, 14, 7]` (exact match to the `krasnyj1920` / `pechatkino1920` / `klub1920` rule).
 - **Framing:** continuous stream of `XXN` triplets across five-digit telegraph groups, where `XX` ∈ `[01..29]` is the letter code and `N` (`0–9`) is a variable null digit.
+- **69 five-digit groups (67 distinct), 22 distinct two-digit codes attested** (`key.tsv` counts: `19` confirmed [2+×], `3` probable [1×], `7` inferred [0×]).
 
 ## Framing anomalies in groups 47–69
 
