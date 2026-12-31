@@ -21,7 +21,7 @@ Example: 軍 is 6511, so 6510 gives **8696**. Nothing is predicted for numbers a
 
 ## Results by sheet
 
-A case is a place in the body with four settled digits and a settled character that has a public number up to 7900. Bar, for each sheet and for rule and table separately: at least 0.85, and at least the best of 200 shuffles + 0.30, on 12 cases or more. Each sheet was measured once.
+A case is a place in the body with four settled digits and a settled character that has a public number up to 7900. Bar, for each sheet and for rule and table separately: at least 0.85, and at least the best of 200 shuffles + 0.30, on 12 cases or more. Each sheet was measured once; two of them were then copied and counted a second time, see below.
 
 | item | catalogue date | code name copied | rule | best shuffle | result | table |
 |---|---|---|---|---|---|---|
@@ -62,10 +62,31 @@ With three visible digits or more, the four sheets without a verdict give 32 of 
 
 - **00010-009 is the same message as 00002-001**, one of the earlier seven: 104 of its 113 characters stand in common runs of four or more. It repeats a known text and is not new evidence. The totals are given without it as well.
 - **00002-104.** The table, learned elsewhere, agrees at 41 of 43 places, so the code does look the same (analysis). None of the other rules we tried does better than 2 of 129. Of the 17 misses, 8 differ from the rule by one digit; the other 9 differ by two or more, where a miscopied character is one possible cause. We have not checked this, and the result stays a failure.
-- **00002-099.** One agreement fewer would have been 0.849, a failure. The catalogue date, 2 January 1926, does not fit: the form appears to have 2/12, and the code and the places are those of December 1926. We think 2 December 1926. This is a hypothesis for the archive to judge.
+- **00002-099.** One agreement fewer would have been 0.849, a failure; the second copy below gives 95 of 107. The catalogue date, 2 January 1926, does not fit: the form appears to have 2/12, and the code and the places are those of December 1926. We think 2 December 1926. This is a hypothesis for the archive to judge.
 - **00013-037 is not enciphered**: 48 of 53 places with two visible digits or more are plain public code.
 - **00010-102** was added after the sixteen had been copied and before anything was measured, because its code name had been noticed. We first took it for a telegram of 王俊; the catalogue gives 何應欽. It is kept out of the totals for 王俊. It suggests that 東密 served more than one sender. The fifteen cases are nine different pairs.
 - On several sheets the word 職 before the signature is in public code (5120) and falls inside the body as our program cuts it. It counts as a miss there, once each on 00010-009, 00002-099 and 00002-104 among the whole groups. This was not corrected.
+
+## A second copy of two sheets
+
+Because 00002-099 passed by a single agreement and 00002-104 failed, both were copied again by readers who had not worked here before: two and a third per sheet, with the same instructions and the same images. They were not told that a first copy existed. The rule, the table, the program, the shuffles and the bar were unchanged. The plan was hashed after the first results and before the second copy: one recount per sheet, no third copy whatever came out, and both counts published. The second does not replace the first.
+
+| | first copy | best shuffle | second copy | best shuffle | |
+|---|---|---|---|---|---|
+| 00002-099, rule | 91 of 106 (0.858) | 0.057 | **95 of 107** (0.888) | 0.065 | **passed twice** |
+| 00002-104, rule | 73 of 90 (0.811) | 0.056 | **81 of 101** (0.802) | 0.050 | **failed twice** |
+| 00002-099, table | 63 of 66 | 0.106 | 65 of 67 | 0.104 | passed twice |
+| 00002-104, table | 41 of 43 | 0.186 | 44 of 45 | 0.156 | passed twice |
+| 00002-099, characters absent from the earlier telegrams | 16 of 18 | 0.167 | 17 of 19 | 0.263 | passed twice |
+| 00002-104, the same | 9 of 17 | 0.176 | 13 of 22 | 0.136 | failed twice |
+
+- No verdict changed. The totals above still use the first copy.
+- `second_copy_differences.tsv` lists the places where the two copies differ and at least one is a case: 17 on 00002-099 and 26 on 00002-104, with both copies and the value of the rule. Most are a digit settled in one copy and `?` in the other.
+- On 00002-104, 67 places agree with the rule in both copies and 14 disagree in both. Two that missed in the first copy fit in the second (6685, copied 華 then 等; 波, 5952 then 5953), and three that fitted now miss. So the failure is not explained by the slips of one copy. What causes the 14 is open: slips of the clerk, characters misread in both copies, or places where the code departs from the rule.
+- The two copies come from the same screen captures and the same family of models. They are not two independent proofs. No person has checked either.
+- The copies of 00002-104 numbered the lines of the first page differently, since one left out the address. The lines were shifted by one to align them, on the counts alone.
+
+Second plan: `d9d32f654ef89bd34f6418d3b22f552996b77f42cbdc8364fc60e3d1a6ed3373`, a local hash.
 
 ## Exploratory, after the measure
 
@@ -126,7 +147,8 @@ Prior mention: at commit 58df6d3324e neither these volumes nor 王俊, 東密, �
 ## Files
 
 - `pairs.tsv`: the pairs sorted by item and group, at least two digits settled. `frozen_table` is the character that the frozen table gives for the group; `new_character` marks the cases of that count. Common variant forms are written as one character.
-- `results.tsv`: the figures of the single run.
+- `results.tsv`: the figures of the run, then those of the second copy (`second_copy_...`).
+- `pairs_second_copy.tsv`, `second_copy_differences.tsv`: the second copy of 00002-099 and -104, and where it differs from the first.
 - `replay.py`: recounts them from the pairs.
 
 The public numbers are those of `targets/sunyatsen/cn.csv` and `tw.csv`, a modern edition. The rules of the archive ask whoever quotes to name the source: 國史館 / Academia Historica, Taipei. The sheets were opened with Brice Dudout's own reader's account. No image and no table of positions is included. `research/README.md` is generated and was not rebuilt here.

@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv and results.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy.tsv and results.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -109,4 +109,26 @@ clear = [r for r in P if r["item"] == "002-080200-00013-037" and r["n"]]
 check("00013-037, public code without key, two digits or more", count(clear, lambda r: agrees(r, lambda n: f"{n:04d}")), (48, 53))
 new = {(r["group"], r["character"]): agrees(r, dong) for r in P if r["code_name"] == "東密" and r["part"] == "body" and r["d"] == 4 and any(map(dong, r["n"])) and not r["frozen_table"]}
 check("groups absent from the frozen table: fit the rule, do not", (sum(new.values()), len(new) - sum(new.values())), (103, 47))
+
+print("second copy of two sheets")
+Q = rows(HERE / "pairs_second_copy.tsv")
+for r in Q:
+    r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
+for item in ("002-090101-00002-099", "002-090101-00002-104"):
+    B = [r for r in Q if r["item"] == item and r["part"] == "body"]
+    three = [r for r in B if r["d"] >= 3 and any(map(dong, r["n"]))]
+    whole = [r for r in three if r["d"] == 4]
+    fresh = [r for r in B if r["new_character"] == "1"]
+    got = {"rule": count(whole, lambda r: agrees(r, dong)), "table": count([r for r in B if r["frozen_table"]], lambda r: r["frozen_table"] == r["character"]),
+           "rule_new_characters": (sum(agrees(r, dong) for r in fresh), len(fresh)), "rule_three_digits_or_more": count(three, lambda r: agrees(r, dong))}
+    for test, value in got.items():
+        w = want[item, "second_copy_" + test]
+        check(f"{item} second copy, {test}", value, (int(w["agree"]), int(w["cases"])))
+    b, (k, n) = best(whole, dong), got["rule"]
+    check(f"{item} second copy, verdict (best shuffle here {b:.3f})", "passed" if k / n >= .85 and k / n >= b + .30 else "failed", want[item, "second_copy_rule"]["result"])
+X = rows(HERE / "second_copy_differences.tsv")
+for item, w1, w2 in (("002-090101-00002-099", (91, 106), (95, 107)), ("002-090101-00002-104", (73, 90), (81, 101))):
+    d = [r for r in X if r["item"] == item]
+    gain = [sum(r["rule_agrees_second"] in v for r in d) - sum(r["rule_agrees_first"] in v for r in d) for v in (("yes",), ("yes", "no"))]
+    check(f"{item} differing places account for the change of the count", gain, [w2[0] - w1[0], w2[1] - w1[1]])
 sys.exit(bool(failed))
