@@ -22,6 +22,190 @@
      "where": "[`targets/arabe44/`](targets/arabe44/) · [write-up](https://cyphersolver.com/arabe44.html)"
     },
     {
+     "target": "**C.O.J.S.S.T.**, personal notice, The Times (London), 22 June 1872, p. 1, col. 2 (catalogue 10610, class C, removed; contributed by Andrew Sabo, issue #3469)",
+     "date": "22 June 1872",
+     "landed": "31 Dec 2026",
+     "extent": "partial (21 of 26 words, 80.8%)",
+     "result": "**Key recovered from ciphertext-only** (Andrew Sabo, with Claude, 24 Dec 2026): simple substitution, the alphabet cut into a-i, j-r and s-z and turned by 5, 5 and 2 places, figures for vowels. \"My dearest one, many thanks for both. Do write [immediately] if my [coming] up on twenty fourth will do, when Oxford plays [Cambridge].\" The match was on 24 and 25 June 1872. Open: four words with letters that the print does not show clearly, and the signature. The print was not seen here; Palmer 2005 not compared.",
+     "where": "[`targets/times1872cojsst/`](targets/times1872cojsst/) · [write-up](https://cyphersolver.com/times1872cojsst.html)"
+    },
+    {
+     "target": "**The spy (Spion)**, two personal notices in shifted letters, Münsterischer Anzeiger, Münster (not in the catalogue; contributed by Jacob Houtrouw, issue #5588)",
+     "date": "6 and 9 September 1891",
+     "landed": "31 Dec 2026",
+     "extent": "complete (14 of 16 cipher words, 87.5%; short-text floor)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): letters moved four places forward in the alphabet without j. A meeting is put off; a stranger who signs *Spion* answers in the cipher that the key is far too easy to find. No plain text was printed. No earlier printed reading found. An AI agent compared all notices with the scans and found no difference. No person has checked the reading. Open: two words with wrong letters.",
+     "where": "[`targets/muenster1891/`](targets/muenster1891/) · [write-up](https://cyphersolver.com/saale1891.html)"
+    },
+    {
+     "target": "**Itzi to Luise**, thirteen personal notices in numbers, Saale-Zeitung, Halle (not in the catalogue; contributed by Jacob Houtrouw, issue #5589)",
+     "date": "24 January to 30 April 1891",
+     "landed": "31 Dec 2026",
+     "extent": "complete (90 of 97 cipher words, 92.8%; short-text floor)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): one number for each letter, 1 to 12 dealt out from k to both sides, the rest mixed. Letters wait poste restante under K. G.; at last he asks what she really means by him. No earlier printed reading found. The scan could not be opened for the review (server error), so the numbers were not compared. No person has checked the reading. Open: six words with wrong or missing numbers, and *Essel*.",
+     "where": "[`targets/saale1891/`](targets/saale1891/) · [write-up](https://cyphersolver.com/saale1891.html)"
+    },
+    {
+     "target": "**H. E. to Gretchen**, personal notice in numbers, Aachener Zeitung, Aachen (not in the catalogue; contributed by Jacob Houtrouw, issue #5591)",
+     "date": "17 July 1888",
+     "landed": "31 Dec 2026",
+     "extent": "complete (13 of 13 cipher words, 100%)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for letters, the even numbers from a = 2 to m = 24, then the odd numbers from n = 1. He will come to Kauschmann's on Wednesday at seven. No earlier printed reading found. An AI agent compared the notice with the scan and found no difference. No person has checked the reading.",
+     "where": "[`targets/aachener1888/`](targets/aachener1888/) · [write-up](https://cyphersolver.com/saale1891.html)"
+    },
+    {
+     "target": "**Peter, N. and p.**, eight personal notices in numbers, Bürgermeistereiblatt and Düsseldorfer Volkszeitung, Düsseldorf (not in the catalogue; contributed by Jacob Houtrouw, issue #5583)",
+     "date": "17 February 1871 to 9 January 1872",
+     "landed": "31 Dec 2026",
+     "extent": "complete (129 of 136 cipher words, 94.9%; short-text floor)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for 25 letters, a = 21, after 25 comes 1. Love and faithfulness, a visit \"as your brother\", a betrayal, forgiveness, and letters that N. must fetch. No earlier printed reading found. An AI agent compared all notices with the scans and found no difference. No person has checked the reading. Open: six words with a wrong number and one damaged; three more notices in the key are not counted.",
+     "where": "[`targets/duesseldorf1871/`](targets/duesseldorf1871/) · [write-up](https://cyphersolver.com/saale1891.html)"
+    },
+    {
+     "target": "**“I can't today”, signed F.**, personal notice in numbers, Hallesches Tageblatt, Halle (not in the catalogue; contributed by Jacob Houtrouw, issue #5593)",
+     "date": "16 June 1868",
+     "landed": "31 Dec 2026",
+     "extent": "complete (5 of 6 cipher words, 83.3%; short-text floor)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): one number for each letter, in no visible order. \"I can't today, [tomorrow] evening.\" No earlier printed reading found. The scan could not be opened for the review (server error), so the numbers were not compared. No person has checked the reading. Open: *morgen*, whose first four letters occur nowhere else.",
+     "where": "[`targets/hallesches1868/`](targets/hallesches1868/) · [write-up](https://cyphersolver.com/saale1891.html)"
+    },
+    {
+     "target": "**The Baboon (Pavian) to A. B. in D.**, two personal notices in numbers, Schwäbischer Merkur, Stuttgart (not in the catalogue; contributed by Jacob Houtrouw, issue #5582)",
+     "date": "24 May and 5 July 1864",
+     "landed": "31 Dec 2026",
+     "extent": "complete (23 of 23 cipher words, 100%)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for 25 letters backwards, a = 25 to z = 1. Two lines of love verse. No earlier printed reading found. An AI agent compared all notices with the scans and found no difference. No person has checked the reading.",
+     "where": "[`targets/merkur1864/`](targets/merkur1864/) · [write-up](https://cyphersolver.com/saale1891.html)"
+    },
+    {
+     "target": "**Sympathie. P.**, five personal notices in Neues Wiener Tagblatt, Vienna, ÖNB ANNO (not in the catalogue; contributed by Bryce Adams, issue #5552)",
+     "date": "23 May to 26 Jul 1878",
+     "landed": "31 Dec 2026",
+     "extent": "partial (89 of 97 cipher words, 91.8%)",
+     "result": "**Key recovered from ciphertext-only**, partial: numbers for letters in no order. A man offers himself to a lady; two months later he writes of betrayal. No earlier reading found. The notices were not compared with the scans. No person has checked the reading. Open: eight words, four of them on 23 May 1878, where numbers run together.",
+     "where": "[`targets/sympathiewien1878/`](targets/sympathiewien1878/) · [write-up](https://cyphersolver.com/roselwien1877.html)"
+    },
+    {
+     "target": "**Rosel and Pips**, thirteen personal notices in Neues Wiener Tagblatt, Vienna, ÖNB ANNO (not in the catalogue; contributed by Bryce Adams, issue #5550)",
+     "date": "3 Jun 1877 to 28 Sep 1878",
+     "landed": "31 Dec 2026",
+     "extent": "complete (218 of 227 cipher words, 96.0%)",
+     "result": "**Key recovered from ciphertext-only**: numbers for letters in no order. Pips writes to his Rosel, and others seem to answer in the same numbers, one with lines of Heine. No earlier reading found. The notices were not compared with the scans. No person has checked the reading. Open: nine words with a wrong or missing number.",
+     "where": "[`targets/roselwien1877/`](targets/roselwien1877/) · [write-up](https://cyphersolver.com/roselwien1877.html)"
+    },
+    {
+     "target": "**Rudolf Mosse**, whole-page advertisement in 799 numbers, Neueste Nachrichten, Munich (not in the catalogue; contributed by Jacob Houtrouw, issue #5584)",
+     "date": "27 January 1870",
+     "landed": "31 Dec 2026",
+     "extent": "complete (107 of 109 cipher words, 98.2%)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for 25 letters, a = 1 to z = 25. He sells advertising space in a weekly supplement to the *Fliegende Blätter*. No earlier printed reading found. An AI agent compared the page with the scan. No person has checked the reading. Open: *Hamburg* and *sämmtlicher*, one wrong number each.",
+     "where": "[`targets/mosse1870/`](targets/mosse1870/) · [write-up](https://cyphersolver.com/mosse1870.html)"
+    },
+    {
+     "target": "**Diogo da Silva (Trent) → João III of Portugal**, passage in figures, Torre do Tombo GAV/2/5/48 (catalogue 13154; contributed by Dragynrain, issue #5579)",
+     "date": "31 Mar 1552",
+     "landed": "31 Dec 2026",
+     "extent": "complete (26 of 27 cipher words, 96.3%)",
+     "result": "**Key recovered from ciphertext-only**: one or two figures for a letter. The Council will not go ahead: the Emperor does not want to deal with faith now, nor the Pope ever with reform. Compared with the manuscript. No person has checked the reading.",
+     "where": "[`targets/silva1552/`](targets/silva1552/) · [write-up](https://cyphersolver.com/lencastre1553.html)"
+    },
+    {
+     "target": "**Afonso de Lencastre (Rome) → João III of Portugal**, three letters with passages in figures, Torre do Tombo CC/1/91/48, CC/1/91/84 and GAV/2/2/55 (catalogue 13155 for the first two; contributed by Dragynrain, issue #5579)",
+     "date": "18 Nov 1553, 10 Jan 1554, 18 June 1555",
+     "landed": "31 Dec 2026",
+     "extent": "partial (224 of 249 cipher words, 90.0%; 1553 and 1554 read, 1555 read in part)",
+     "result": "**Key recovered from ciphertext-only**: one or two figures for a letter, run together inside a word. A clerk's decipherment of other passages confirms the key: 28 of 28 words in the review. A Cretan spy for Turkey, the marriage of Mary Tudor, Cardinal Farnese between France and the Emperor. No person has checked the reading.",
+     "where": "[`targets/lencastre1553/`](targets/lencastre1553/) · [write-up](https://cyphersolver.com/lencastre1553.html)"
+    },
+    {
+     "target": "**R. and the Rococo girl**, two personal notices in numbers, Kölnische Zeitung, Cologne (not in the catalogue; contributed by Jacob Houtrouw, issue #5585)",
+     "date": "28 September and 6 December 1868",
+     "landed": "31 Dec 2026",
+     "extent": "complete (17 of 21 cipher words, 81%; short-text floor)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for 25 letters, a = 10, after 25 comes 1. Joy, thanks to the Rococo girl, and a meeting on Monday the seventh at five on the Münsterplatz. No earlier printed reading found. An AI agent compared all notices with the scans and found no difference. No person has checked the reading. Open: four words with one wrong number each.",
+     "where": "[`targets/koelnische1868r/`](targets/koelnische1868r/) · [write-up](https://cyphersolver.com/koelnische1846.html)"
+    },
+    {
+     "target": "**Tille**, two personal notices in numbers, Kölnische Zeitung, Cologne (not in the catalogue; contributed by Jacob Houtrouw, issue #5586)",
+     "date": "30 November and 22 December 1866",
+     "landed": "31 Dec 2026",
+     "extent": "complete (31 of 33 cipher words, 93.9%; short-text floor)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for 25 letters, a = 13, after 25 comes 1. Tille thanks for a letter and a goose. The writer cuts many words to their first letters; how they go on is only proposed. No earlier printed reading found. An AI agent compared all notices with the scans and found no difference. No person has checked the reading. Open: the two cut words \"O: e. U:\" at the start of the first notice.",
+     "where": "[`targets/koelnische1866/`](targets/koelnische1866/) · [write-up](https://cyphersolver.com/koelnische1846.html)"
+    },
+    {
+     "target": "**I. to “Liebe F.”**, two personal notices partly in numbers, Kölnische Zeitung, Cologne (not in the catalogue; contributed by Jacob Houtrouw, issue #5581)",
+     "date": "17 June and 27 November 1861",
+     "landed": "31 Dec 2026",
+     "extent": "complete (18 of 18 cipher words, 100%)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for letters, backwards, a = 23 and then a = 3. The writer, who signs the second time as husband, asks for a few lines to Middendorf's in Mülheim an der Ruhr. No earlier printed reading found. An AI agent compared all notices with the scans and found no difference. No person has checked the reading.",
+     "where": "[`targets/koelnische1861/`](targets/koelnische1861/) · [write-up](https://cyphersolver.com/koelnische1846.html)"
+    },
+    {
+     "target": "**“Kameel!”**, personal notice in numbers, Kölnische Zeitung, Cologne (not in the catalogue; contributed by Jacob Houtrouw, issue #5587)",
+     "date": "25 July 1857",
+     "landed": "31 Dec 2026",
+     "extent": "complete (5 of 5 cipher words, 100%)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for 25 letters, a = 1 to z = 25. Five words of scorn about a feeble, melancholy raving. No earlier printed reading found. An AI agent compared the notice with the scan and found no difference. No person has checked the reading.",
+     "where": "[`targets/koelnische1857/`](targets/koelnische1857/) · [write-up](https://cyphersolver.com/koelnische1846.html)"
+    },
+    {
+     "target": "**F. Henckel in Cassel**, business notice in numbers, Kölnische Zeitung, Cologne (not in the catalogue; contributed by Jacob Houtrouw, issue #5592)",
+     "date": "22 May 1855",
+     "landed": "31 Dec 2026",
+     "extent": "complete (7 of 7 cipher words, 100%)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for 25 letters, a = 2, with i set in front as 1. It names the machine works of F. Henckel in Cassel and an offer by letter. The firm advertises in clear in the same paper. No earlier printed reading found. An AI agent compared the notice with the scan and found no difference. No person has checked the reading.",
+     "where": "[`targets/koelnische1855/`](targets/koelnische1855/) · [write-up](https://cyphersolver.com/koelnische1846.html)"
+    },
+    {
+     "target": "**v. d. A., and the stranger who broke the cipher**, two personal notices in numbers, Kölnische Zeitung, Cologne (not in the catalogue; contributed by Jacob Houtrouw, issue #5590)",
+     "date": "17 April and 12 May 1846",
+     "landed": "31 Dec 2026",
+     "extent": "complete (48 of 48 cipher words, 100%)",
+     "result": "**Key recovered from ciphertext-only** (Jacob Houtrouw, with Claude): numbers for 25 letters, the odd numbers down from a = 25, then the even numbers up. The first writer excuses himself or herself for not coming; a stranger answers in the same cipher that Cleve should cure the illness. So a reader broke it in 1846; no plain text was printed. No earlier printed reading found. An AI agent compared all notices with the scans and found no difference. No person has checked the reading. Open: the signature of the answer.",
+     "where": "[`targets/koelnische1846/`](targets/koelnische1846/) · [write-up](https://cyphersolver.com/koelnische1846.html)"
+    },
+    {
+     "target": "**Two Czech agent radio messages**, 19 January 1950, 06:23 and 11:21, HCPortal 885 and 886 (catalogue 7468 and 7469; contributed by Bryce Adams, issues #5567 and #5575)",
+     "date": "19 Jan 1950",
+     "landed": "31 Dec 2026",
+     "extent": "partial (22 of 34 cipher words, 64.7%)",
+     "result": "**Key recovered from ciphertext-only**, partial: table of 7 by 7, with the columns in another order in the second message. Agents are to cross the border near a hill called Buchberg; a second message, five hours later, says that agents have crossed and have lodging. No earlier reading found. Our own search over all orders of rows and columns of this table finds the same order for the second message. No person has checked the reading. Open: groups of numbers, probably figures and codes.",
+     "where": "[`targets/jozka1950/`](targets/jozka1950/) · [write-up](https://cyphersolver.com/jozka1950.html)"
+    },
+    {
+     "target": "**Governor Antonio Gayón (Querétaro) → the Minister of War**, telegram, AHSEDENA XI/481.4/9920, PDF p. 64 (not in the catalogue; contributed by tox5tox5, issue #5578)",
+     "date": "7 Jul 1878",
+     "landed": "31 Dec 2026",
+     "extent": "complete (19 of 19 cipher words)",
+     "result": "**Key recovered from ciphertext-only** (tox5tox5, with Claude): numbers for letters, up to four for a vowel; all 127 numbers fit and the statistical test passes. By courier General Olvera says that he will soon arrest a person of note, perhaps Escobedo; what is to be done with him? No clear copy was found; the minister’s answer of 8 July (p. 63) agrees, so the ministry could read it. All numbers compared with the scan by an AI reviewer. The printed Díaz archive was not searched. No person has checked the texts.",
+     "where": "[`targets/gayon1878/`](targets/gayon1878/) · [write-up](https://cyphersolver.com/gayon1878.html)"
+    },
+    {
+     "target": "**Henry Fowler, rector of Minchinhampton**, recipes in Hebrew letters, Wellcome Collection MS.757, ff. 17v, 18r, 51v, 53r (not in the catalogue; contributed by Bryce Adams, issue #5555)",
+     "date": "between 1602 and 1641",
+     "landed": "31 Dec 2026",
+     "extent": "complete (22 of 24 cipher words, 91.7%, short-text floor)",
+     "result": "**Key recovered from ciphertext-only**: English words in Hebrew letters with vowel points, read from left to right. The hidden words of three recipes (a puppy, an otter, a mole) and of a charm to make a woman talk. No earlier reading found. All cipher words compared with the scans. No person has checked the reading. Open: a sign and a word in the margin; outside the count, three words on other pages and three labels in another script.",
+     "where": "[`targets/fowler1624/`](targets/fowler1624/) · [write-up](https://cyphersolver.com/fowler1624.html)"
+    },
+    {
+     "target": "**Bartolomeo Antici da Recanati → Francesco Sforza, Duke of Milan**, Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1597 no. 140 (DECODE R5440; catalogue 2405 in part; contributed by Mikael Hammarlind, issue #5549)",
+     "date": "[30 August 1458]",
+     "landed": "31 Dec 2026",
+     "extent": "complete (328 of 336 cipher words, 97.6%)",
+     "result": "**Key recovered based on ciphertext-only**, an independent re-solution: homophonic cipher of 1,469 signs. The text was afterwards found in print, from a decipherment of the Milan chancery (F. Senatore, *Dispacci sforzeschi da Napoli* II, 2004, no. 36); it settles the eight words the key does not give. The barons of Naples leave King Ferrante's court, because he gives the offices to Catalans.",
+     "where": "[`targets/antici1458/`](targets/antici1458/) · [write-up](https://cyphersolver.com/antici1458.html)"
+    },
+    {
+     "target": "**André**, two personal notices headed 1874., Le Journal (Paris), BnF JOD-220 (lead 13133, not a catalogue entry; contributed by João Costa, PR #5247, found by Bryce Adams, issue #4886)",
+     "date": "13 and 28 July 1901",
+     "landed": "31 Dec 2026",
+     "extent": "complete (29 of 30 words, 96.7%)",
+     "result": "**Key recovered from ciphertext-only** (João Costa, with Antigravity (Gemini Neon)): simple substitution, 20 letters, French spelled by ear. \"I love you, darling, and suffer from missing you; come back quickly to give me your lips.\" One key gives both notices; none of 2,000 random keys scores as well (contributor’s test, not run again). Open: one word printed with a letter too many. The scans were not opened in the review.",
+     "where": "[`targets/andre1874journal1901/`](targets/andre1874journal1901/); [write-up](https://cyphersolver.com/andre1874journal1901.html)"
+    },
+    {
      "target": "**War Department route telegrams, 1872–1877**, 41 outgoing telegrams of Belknap, Sherman and Townsend, NARA RG 107, M473, rolls 35, 36, 37, 92 and 94 (not in the catalogue; contributed by Andrew Beling, PR #5304)",
      "date": "15 March 1872 to 22 May 1877",
      "landed": "31 Dec 2026",
@@ -958,11 +1142,11 @@
      "where": "[`targets/stavanger1878/`](targets/stavanger1878/) · [write-up](https://cyphersolver.com/deagoteborg1876a.html)"
     },
     {
-     "target": "**Sobald ich über die Brücke gehe**, personal notice in Tagespost, Graz, ÖNB ANNO (not in the catalogue; contributed by Bryce Adams, issue #5198)",
-     "date": "20 Dec 1875",
+     "target": "**Sobald ich über die Brücke gehe**, seven personal notices in Tagespost, Graz, ÖNB ANNO (not in the catalogue; contributed by Bryce Adams, issues #5198 and #5551)",
+     "date": "20 Dec 1875 to 18 Dec 1877",
      "landed": "29 Dec 2026",
-     "extent": "partial (35 of 42 cipher words, 83.3%)",
-     "result": "**Key recovered from ciphertext-only**, partial: numbers 1 to 24 in no order. A note is to be hidden in a newspaper near a bridge. No earlier reading found. The notice was not compared with the scan. No person has checked the reading. Open: seven words with a wrong or missing number. The notice breaks off after *mit ewieger*.",
+     "extent": "partial (75 of 84 cipher words, 89.3%)",
+     "result": "**Key recovered from ciphertext-only**, partial: numbers 1 to 24 in no order. A note is to be hidden in a newspaper near a bridge; in 1877 a handkerchief is to show whether the writing is still safe. The key was found twice, on the notice of 1875 and on those of 1877. No earlier reading found. The notices were not compared with the scans. No person has checked the reading. Open: nine words with a wrong or missing number. The notice of 1875 breaks off after *mit ewieger*.",
      "where": "[`targets/sobaldgraz1875/`](targets/sobaldgraz1875/) · [write-up](https://cyphersolver.com/carmenteplitz1883.html)"
     },
     {
@@ -5439,10 +5623,10 @@
     },
     {
      "target": "**Terranova to Paolo Sfondrati**, Milan",
-     "date": "1583",
+     "date": "1582–1586",
      "landed": "28 Nov 2026",
-     "extent": "partial (3,179 of 4,048 cipher words, 78.5%)",
-     "result": "3,179 of 4,048 cipher words. First edition 1,400 of 1,964; six more letters of MSS 771 1,234 of 1,519 (Craig Vander Galien, issue #5493, 30 Dec 2026); Juan Andrea Doria to Philip II, 21 December 1585, EST,LEG,1418,77, read, 545 of 565 (Carlos Ortega, issue #5498). The governor of Milan sent Paolo Sfondrati news and instructions about Turin, Asti and negotiations involving French noblemen. An October companion letter tests how far the cipher key travels.",
+     "extent": "partial (5,205 of 6,161 cipher words, 84.5%; read in part, open avenues)",
+     "result": "5,205 of 6,161 cipher words. First edition 1,400 of 1,964; six more letters of MSS 771 1,234 of 1,519 (Craig Vander Galien, issue #5493, 30 Dec 2026); Juan Andrea Doria to Philip II, 21 December 1585, EST,LEG,1418,77, read, 545 of 565 (Carlos Ortega, issue #5498). Added 31 Dec 2026 (Brice Dudout): three letters of the Count of Olivares, Rome, 17 May 1585, EST,LEG,1418,79, 80 and 83, read, 1,479 of 1,508; two of Doria, 1418,46 and 145, in part, 262 of 285 (PR #5546); Pedro de Mendoza, Genoa, 28 November 1582, EST,LEG,1416,153, in part, 285 of 320 (PR #5547). The governor of Milan sent Paolo Sfondrati news and instructions about Turin, Asti and negotiations involving French noblemen. An October companion letter tests how far the cipher key travels.",
      "where": "[`targets/sfondrati1583/`](targets/sfondrati1583/) · [write-up](https://cyphersolver.com/sfondrati1583.html)"
     },
     {
@@ -5806,11 +5990,11 @@
      "where": "[`targets/mountflorence1801/`](targets/mountflorence1801/) · [write-up](https://cyphersolver.com/mountflorence1801.html)"
     },
     {
-     "target": "**Juan Gara de Senisteros → Juan de la Peña**, Alcalá, Nationaal Archief 3.01.14 (Oldenbarnevelt) inv. 2442, early-17th-c. copy (found by the Nationaal Archief sweep, lead 13)",
+     "target": "**Dr Juan García de Ceniceros → his bishop, probably Francisco Martínez de Cenicero of the Canary Islands** (archive title: Juan Gara de Senisteros → Juan de la Peña), Alcalá, Nationaal Archief 3.01.14 (Oldenbarnevelt) inv. 2442, early-17th-c. copy",
      "date": "23 Dec 1605",
      "landed": "23 Oct 2026",
-     "extent": "complete",
-     "result": "Key recovered from ciphertext-only: vowels written as digits (4=a, 8=e, 3=i, 7=o, 2=u), consonants in clear, read off the first cipher line. About 97% of 1,447 cipher words read: the writer forged his patron's signature to win a canonry and rectorship; the sees of Sigüenza and Pamplona; a rumour about the Inquisitor Salcedo's ancestry. Open: ~46 scattered uncertain words",
+     "extent": "complete (1,267 of 1,271 cipher words, 99.7%)",
+     "result": "Key recovered from ciphertext-only: vowels written as digits (4=a, 8=e, 3=i, 7=o, 2=u), consonants in clear. 1,267 of 1,271 cipher words (99.7%); four have a letter under ink. The writer forged his bishop's signature to win a canonry; the talk about money for sees; a family's descent. First solved 23 Oct 2026; complete transcription, reading, translation and the addressee by Jacob Houtrouw, with Claude (issue #5573, 30 Dec 2026)",
      "where": "[`targets/senisteros1605/`](targets/senisteros1605/) · [write-up](https://cyphersolver.com/senisteros1605.html)"
     },
     {
@@ -6468,6 +6652,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Comte d'Affry (French minister, The Hague) → Marshals d'Estrées and Richelieu and the comte de Clermont**, ten letters, Nationaal Archief 1.10.29 (Fagel) inv. 5186–5187 (not a catalogue entry; contributed by Jacob Houtrouw, issue #5577)",
+     "date": "25 July 1757 – 28 April 1758",
+     "landed": "31 Dec 2026",
+     "extent": "partial (1,136 of 1,307 cipher words, 86.9%)",
+     "result": "**Key recovered based on plaintext from external sources**: a code of about 1,200 numbers in no order, rebuilt from d'Affry's own clear letters to Bernis of the same days in the same registers. The fleet at Portsmouth and its target, the treasure of Hanover, Dutch neutrality. Not the code of his letters to the ministers (affry1757). Open: 60 guessed numbers and 24 without a value.",
+     "where": "[`targets/affry1757b/`](targets/affry1757b/) · [write-up](https://cyphersolver.com/affry1757b.html)"
+    },
     {
      "target": "**Schofield to H. Z. Curtis, 10 August 1863**, route-cipher telegram, St. Louis to Fort Leavenworth, NARA RG 94, P2282, roll 120, Fold3 657753670 (not in the catalogue; contributed by Andrew Beling, PR #5306)",
      "date": "10 August 1863",
@@ -7420,11 +7612,67 @@
    ],
    "rows": [
     {
-     "target": "**Giorgio Bolognetti (Saint-Germain) → Cardinal Francesco Barberini**, cipher letter, BAV Barb. lat. 8175, f. 24r-v (not in the catalogue; contributed by Bryce Adams, issue #5534)",
-     "date": "14 Jan 1638",
+     "target": "**Imre Thököly (Kapos) → Du Vernay-Boucault, French agent**, Latin letter with 130 numbers, Történelmi Tár no. LXXXVIII, pp. 754-755 (catalogue 13148; contributed by Dragynrain, issue #5559)",
+     "date": "26 Apr 1682",
+     "landed": "31 Dec 2026",
+     "extent": "partial (19 of 26 cipher words, 73.1%)",
+     "result": "**Key recovered based on adjacent plaintext**: numbers for letters and syllables in alphabetical order, found from the clear Latin around them. Thököly has set aside all other offers; an envoy of the vizier of Buda came before he could end the armistice. Open: four names and three single numbers. No person has checked the reading.",
+     "where": "[`targets/thokoly1682kapos/`](targets/thokoly1682kapos/) · [write-up](https://cyphersolver.com/thokoly1682kapos.html)"
+    },
+    {
+     "target": "**General Manuel González → General Francisco Tolentino**, five telegrams, AHSEDENA XI/481.4/12067, PDF pp. 33–34, 70, 95, 149 and 184 (not in the catalogue; contributed by tox5tox5, issue #5572)",
+     "date": "1 to 29 Jul 1880",
+     "landed": "31 Dec 2026",
+     "extent": "partial (already solved at the time; 128 of 142 cipher words, 107 from the key; four of the five telegrams complete)",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies in the same file. Cover words of the word book of plata1879 (KubaFracek), a third set of González. He sends Tolentino to Mazatlán and finds that numbers make telegrams unintelligible. Open: 14 words of 1 July. No test is possible. Copied again from the scans by an AI reviewer. No person has checked the texts.",
+     "where": "[`targets/gonzalez1880b/`](targets/gonzalez1880b/) · [write-up](https://cyphersolver.com/romano1880.html)"
+    },
+    {
+     "target": "**General L. Romano (Tepic) → General Francisco Tolentino, for the War Ministry**, telegram, AHSEDENA XI/481.4/12067, PDF pp. 174 and 172 (not in the catalogue; contributed by tox5tox5, issue #5572)",
+     "date": "29 Jun 1880",
+     "landed": "31 Dec 2026",
+     "extent": "complete (already solved at the time; 88 of 94 cipher words from the key, 94%)",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies in the same file. A new table, three first figures to a row, with ten numbers for whole words; the statistical test passes. The 8th battalion has risen at Mazatlán with the forces of Ramírez, and officials have escaped to San Blas. Copied again from the scan by an AI reviewer. No person has checked the texts.",
+     "where": "[`targets/romano1880/`](targets/romano1880/) · [write-up](https://cyphersolver.com/romano1880.html)"
+    },
+    {
+     "target": "**General Manuel Santibáñez (San Carlos Yautepec) → the War Ministry**, telegram, AHSEDENA XI/481.4/12032, PDF pp. 139–140 (not in the catalogue; contributed by tox5tox5, issue #5574)",
+     "date": "30 Jul 1880",
+     "landed": "31 Dec 2026",
+     "extent": "complete (already solved at the time; 37 of 45 cipher words from the key, 82%)",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies in the same file. A new table with the columns of aguirre1880; the statistical test passes. Petriz has left the forest, asked Quisistlán for money and rations, and gone back. The clear copy settles 6 more words and the sense 2. All numbers compared with the scan by an AI reviewer. No person has checked the texts.",
+     "where": "[`targets/santibanez1880/`](targets/santibanez1880/) · [write-up](https://cyphersolver.com/montesinos1879.html)"
+    },
+    {
+     "target": "**Ignacio Montesinos (Veracruz) → the Secretary of War**, three telegrams, AHSEDENA XI/481.4/11997, PDF pp. 187–189, 193–195 and 198 (not in the catalogue; contributed by tox5tox5, issue #5574)",
+     "date": "18 to 28 Aug 1879",
+     "landed": "31 Dec 2026",
+     "extent": "complete (already solved at the time; 85 of 109 cipher words from the key, 78%)",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies in the same file. A new table of nine columns; the statistical test passes. The inquiry into the revolt of the steamer *Libertad* has stopped, and a prisoner at Ulúa has not been questioned. The clear copies settle 24 more words with slips. All numbers compared with the scans by an AI reviewer. No person has checked the texts.",
+     "where": "[`targets/montesinos1879/`](targets/montesinos1879/) · [write-up](https://cyphersolver.com/montesinos1879.html)"
+    },
+    {
+     "target": "**Cosimo III and his secretaries → Anton Francesco Montauti**, 42 letters and passages, University of Pennsylvania Ms. Codex 531, 534, 535 and 537 (not a catalogue entry; contributed by Andrew Beling, PR #665, and Tarruck Wheeler, issues #5380, #5382, #5548, #5553)",
+     "date": "May 1691 – July 1694",
+     "landed": "31 Dec 2026",
+     "extent": "partial (1,395 of 1,522 cipher words, 91.7%)",
+     "result": "**Key recovered based on adjacent plaintext**: two figures for a letter, in alphabetical order, rebuilt from the recipient’s notes over four letters of Codex 534; a first form was tested on one of them before that letter was used. War money for the Emperor, gifts for his ministers, the league of Italy, the Palatine court. 26 of the 42 texts are read. Thirteen short pieces in the Grand Duke’s own hand (59 of 90 words) are decoded, not read. Open: 22 numbers for persons, blotted figures.",
+     "where": "[`targets/montauti1692/`](targets/montauti1692/) · [write-up](https://cyphersolver.com/montauti1692.html)"
+    },
+    {
+     "target": "**Guzmán (San Luis Potosí) → the War Ministry**, telegram with four words in cipher, AHSEDENA XI/481.4/9925, PDF p. 12 (not in the catalogue; contributed by tox5tox5, issue #5578)",
+     "date": "19 Apr 1879",
+     "landed": "31 Dec 2026",
+     "extent": "complete (already solved at the time; 4 cipher words, 2 from the key)",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: the decipherment stands on the sheet. “I have police among them.” 21 numbers, too short for a test; not one of the two known keys of General Díez Gutiérrez. Compared with the scan by an AI reviewer. No person has checked the texts.",
+     "where": "[`targets/guzman1879/`](targets/guzman1879/) · [write-up](https://cyphersolver.com/gayon1878.html)"
+    },
+    {
+     "target": "**Giorgio Bolognetti (Saint-Germain and Paris) → Cardinal Francesco Barberini**, two cipher letters, BAV Barb. lat. 8175, f. 24r-v, and Barb. lat. 8178, f. 32r (not in the catalogue; contributed by Bryce Adams, issues #5534 and #5545)",
+     "date": "14 Jan and 30 Jul 1638",
      "landed": "30 Dec 2026",
-     "extent": "complete (160 of 168 cipher words, 95.2%)",
-     "result": "**Key recovered from adjacent plaintext**: two-figure numbers for letters and small words, three-figure codes, nulls; key built from the letters of Barb. lat. 8175 and 8178 that have a decipherment of the time. Richelieu complains that Rome will not let him head the Cistercians, and sends a paper with his arguments. Marked “Manca il decifrato” in Rome; no decipherment found. No person has checked the reading. Open: two blots, code 162, three slips.",
+     "extent": "complete (231 of 242 cipher words, 95.5%)",
+     "result": "**Key recovered from adjacent plaintext**: two-figure numbers for letters and small words, three-figure codes, nulls; key built from the letters of Barb. lat. 8175 and 8178 that have a decipherment of the time. Richelieu complains that Rome will not let him head the Cistercians, and sends a paper with his arguments; six months later the Queen asks for an indulgence for medals. Both marked “Manca il decifrato” in Rome; no decipherment found. No person has checked the reading. Open: two blots, code 162, three slips, and three words of the second letter.",
      "where": "[`targets/bolognetti1638/`](targets/bolognetti1638/) · [write-up](https://cyphersolver.com/bolognetti1638.html)"
     },
     {
@@ -7540,11 +7788,11 @@
      "where": "[`targets/gonzalez1880/`](targets/gonzalez1880/) · [write-up](https://cyphersolver.com/galvan1880.html)"
     },
     {
-     "target": "**General Francisco Tolentino (Guadalajara) → the Secretary of War**, seven telegrams, AHSEDENA XI/481.4/11793, PDF pp. 35–47, and 11794, pp. 27–55 (not in the catalogue; contributed by Tarruck Wheeler, issue #5406)",
-     "date": "11 Nov 1879 to 17 Jun 1880",
+     "target": "**General Francisco Tolentino (Guadalajara) → the Secretary of War**, eighteen telegrams in his word book, ten of them to him from the War Ministry, AHSEDENA XI/481.4/11793, PDF pp. 35–47, 11794, pp. 27–55, 11996, p. 84, and 12067, pp. 51–119 (not in the catalogue; contributed by Tarruck Wheeler, issue #5406, and tox5tox5, issues #5571 and #5572)",
+     "date": "30 Jun 1879 to 18 Jul 1880",
      "landed": "30 Dec 2026",
-     "extent": "complete (already solved at the time; 136 of 150 cipher words from the key, 91%; 1 open)",
-     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies in the same files. The word book of plata1879 (KubaFracek) in his own numbering, seen by tox5tox5 (#4376). Governor Doroteo López of Colima, his legislature and his arms. One sheet compared with the scan by an AI reviewer. No person has checked the texts.",
+     "extent": "complete (already solved at the time; 578 of 598 cipher words, 489 from the key, 82%; 20 open)",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies in the same files. The word book of plata1879 (KubaFracek) in his own numbering, seen by tox5tox5 (#4376). Governor Doroteo López of Colima, his legislature and his arms; and the orders to march on Mazatlán in July 1880 ([page](https://cyphersolver.com/romano1880.html)). Three of those ten orders are partial. One sheet of 1879–80 and all of the later eleven compared with the scans by an AI reviewer. No person has checked the texts.",
      "where": "[`targets/tolentino1879/`](targets/tolentino1879/) · [write-up](https://cyphersolver.com/galvan1880.html)"
     },
     {
@@ -7812,19 +8060,19 @@
      "where": "[`targets/beltran1915aug12/`](targets/beltran1915aug12/)"
     },
     {
-     "target": "**Mier y Terán (Veracruz), Treviño and Pacheco → the War Ministry**, three telegrams, AHSEDENA XI/481.4/9926, PDF pp. 2–3, 14–15 and 21 (not in the catalogue; found and contributed by Brice Dudout, PR #4639)",
+     "target": "**Mier y Terán (Veracruz), Treviño and Pacheco → the War Ministry**, six telegrams, AHSEDENA XI/481.4/9926, PDF pp. 2–3, 14–15 and 21, and 11997, pp. 8–13, 18 and 36 (not in the catalogue; found and contributed by Brice Dudout, PR #4639, and tox5tox5, issue #5574)",
      "date": "20 Jun to 2 Sep 1879",
      "landed": "28 Dec 2026",
-     "extent": "known at the time (clear texts in the file); key rebuilt, 234 of 249 held-out numbers",
-     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies of the three telegrams are in the same file. New is the letter table of Mier y Terán’s telegram of 19 July 1879, partial, with 64 numbers: made from the first half, it gives 234 of the 249 numbers of the second (best of 200 shuffled keys 0.173). It is not the table of mierteran1878, which gives none of its 501 numbers. The other two telegrams use known tables, unchanged: `trevino1879` gives 243 of 260 numbers and `pacheco1879` 36 of 38. Two copies of the first telegram by AI agents agree on 508 of 509 numbers. The scan was not opened in the review; no person has checked the transcriptions. No page.",
+     "extent": "known at the time (clear texts in the file); key rebuilt, 234 of 249 held-out numbers; 303 of 307 cipher words",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies of the three telegrams are in the same file. New is the letter table of Mier y Terán’s telegram of 19 July 1879, partial, with 64 numbers: made from the first half, it gives 234 of the 249 numbers of the second (best of 200 shuffled keys 0.173). It is not the table of mierteran1878, which gives none of its 501 numbers. The other two telegrams use known tables, unchanged: `trevino1879` gives 243 of 260 numbers and `pacheco1879` 36 of 38. Two copies of the first telegram by AI agents agree on 508 of 509 numbers. The scan was not opened in the review; no person has checked the transcriptions. Three telegrams of June 1879 on the revolt of the steamer *Libertad* (tox5tox5, 31 December 2026) use the same table: 118 of 131 words from the key, the rest from clear copies ([page](https://cyphersolver.com/montesinos1879.html)). No page for the first three.",
      "where": "[`targets/mierteran1879b/`](targets/mierteran1879b/)"
     },
     {
-     "target": "**Altamirano, Tolentino, Aréchiga, Flores, Reyes and Fuero → the War Ministry, on Zacatecas**, nine telegrams, AHSEDENA XI/481.4/11738, PDF pp. 57–173, and 11739, p. 144 (not in the catalogue; contributed by tox5tox5, issue #4623)",
-     "date": "11 Feb 1882 to 26 Oct 1886",
+     "target": "**Altamirano, Tolentino, Aréchiga, Flores, Reyes and Fuero → the War Ministry, on Zacatecas**, ten telegrams, AHSEDENA XI/481.4/11738, PDF pp. 57–173, 11739, p. 144, and 11965, p. 26 (not in the catalogue; contributed by tox5tox5, issues #4623 and #5576)",
+     "date": "19 Jan 1879 to 26 Oct 1886",
      "landed": "28 Dec 2026",
-     "extent": "complete (already solved in 1882-86; 130 of 151 cipher words from the keys, 86%)",
-     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies of the ministry are in the same files. Six keys: five number tables, and General Tolentino’s word code with ten numbers for letters. Three tables serve two telegrams each, and each gives the other telegram with at most two wrong numbers. Horses for the 11th Regiment, a squadron to Teocaltiche, Governor Aréchiga answering for the quiet of the state, trouble over the nickel coins in 1884, the hunt for García de la Cadena in 1886. The clear copies settle 19 more words with slips; 2 are open. The statistical test passes for two keys and is underdetermined for one; two were too short to run. Not compared with the scans by the reviewer; no person has checked the texts. No page.",
+     "extent": "complete (already solved in 1879-86; 143 of 165 cipher words from the keys, 87%)",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: clear copies of the ministry are in the same files. Six keys: five number tables, and General Tolentino’s word code with ten numbers for letters. Three tables serve two telegrams each, and each gives the other telegram with at most two wrong numbers. Horses for the 11th Regiment, a squadron to Teocaltiche, Governor Aréchiga answering for the quiet of the state, trouble over the nickel coins in 1884, the hunt for García de la Cadena in 1886; and a plot of January 1879 in the key of Flores (added 31 December 2026). The clear copies settle 20 more words with slips; 2 are open. The statistical test passes for two keys and is underdetermined for one; two were too short to run. Not compared with the scans by the reviewer; no person has checked the texts. No page.",
      "where": "[`targets/zacatecas1882/`](targets/zacatecas1882/)"
     },
     {
@@ -7872,7 +8120,7 @@
      "date": "3 Nov 1877",
      "landed": "28 Dec 2026",
      "extent": "complete (already solved in 1877; 25 of 29 cipher words from the key, 86%; two open, floor for short texts)",
-     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: the clear copy is in the same file. A new key, one to four numbers for a letter, roughly in the order of the alphabet. Twenty men under José María Cisneros take the authorities of a town prisoner and rob the customs guard’s office. Each half of the telegram gives most of the other (71 right, 5 wrong; 63 right, 2 wrong), and the statistical test passes. The clear copy settles 2 more words; *villas* and *espresadas* are open. An AI reviewer compared all 155 numbers with the scan; no person has checked the text.",
+     "result": "**Key recovered based on adjacent plaintext; already solved at the time**: the clear copy is in the same file. A new key, one to four numbers for a letter, roughly in the order of the alphabet. Twenty men under José María Cisneros take the authorities of a town prisoner and rob the customs guard’s office. Each half of the telegram gives most of the other (71 right, 5 wrong; 63 right, 2 wrong), and the statistical test passes. The clear copy settles 2 more words; *villas* and *espresadas* are open. An AI reviewer compared all 155 numbers with the scan; no person has checked the text. A second telegram in this key, 2 April 1878 (9920, p. 24; issue #5578), has no clear copy and stays decoded, not read: 19 of 29 words.",
      "where": "[`targets/cuellar1877/`](targets/cuellar1877/) · [write-up](https://cyphersolver.com/cuellar1877.html)"
     },
     {
@@ -8020,11 +8268,11 @@
      "where": "[`targets/wrangel1648/`](targets/wrangel1648/) · [write-up](https://cyphersolver.com/wrangel1648.html)"
     },
     {
-     "target": "**Francisco Tolentino (Guadalajara) → the Minister of War**, telegram, AHSEDENA XI/481.4/12075, PDF p. 152 (not in the catalogue; contributed by tox5tox5, issue #4350)",
-     "date": "6 Dec 1878",
+     "target": "**Francisco Tolentino (Guadalajara) → the Minister of War**, six telegrams in his key, one of them to him from the War Ministry, AHSEDENA XI/481.4/12075, PDF p. 152, 11996, 9925 and 12067 (not in the catalogue; contributed by tox5tox5, issues #4350, #5571, #5572 and #5578)",
+     "date": "29 Jul 1878 to 8 Jul 1880",
      "landed": "26 Dec 2026",
-     "extent": "none (key recovered in part, text decoded, not read: 10 of 13 cipher words)",
-     "result": "**Key recovered based on adjacent plaintext**: two telegrams of Tolentino in the same file with clear copies; a table of three rows, 45 values. He asks the minister to watch the affair of Colima and Tepic. *Colima*, *situacion* and *violenta* have one wrong number each, so the text misses the floor for short texts by one word; the sense of all 13 is clear. An AI reviewer compared the page with the scan; no person has.",
+     "extent": "partial (87 of 92 cipher words: 63 from the key, 24 with the clear copies; five telegrams complete, that of 6 Dec 1878 decoded, not read: 10 of 13)",
+     "result": "**Key recovered based on adjacent plaintext**: two telegrams of Tolentino in the same file with clear copies; a table of three rows, 45 values. He asks the minister to watch the affair of Colima and Tepic. *Colima*, *situacion* and *violenta* have one wrong number each, so the text misses the floor for short texts by one word; the sense of all 13 is clear. Five more telegrams, added on 31 December 2026: twenty-seven men killed at Autlán, pay for General Chacón, news of Mazatlán in 1880. An AI reviewer compared the pages with the scans; no person has.",
      "where": "[`targets/tolentino1878/`](targets/tolentino1878/) · [write-up](https://cyphersolver.com/mierteran1878.html)"
     },
     {
@@ -8348,11 +8596,11 @@
      "where": "[`targets/paris1674/`](targets/paris1674/) · [write-up](https://cyphersolver.com/paris1674.html)"
     },
     {
-     "target": "**General Carlos Pacheco (Cuernavaca) → Minister of War**, five telegrams partly in cipher, AHSEDENA, Operaciones Militares, exp. XI/481.4/11800, and 11869, PDF p. 36 (not in the catalogue; contributed by Brice Dudout, PR #3914, and tox5tox5, issue #4986)",
-     "date": "22 Jan – 1 July 1879",
+     "target": "**General Carlos Pacheco (Cuernavaca) → Minister of War**, seven telegrams partly in cipher, AHSEDENA, Operaciones Militares, exp. XI/481.4/11800, 11678, PDF p. 283, 11869, p. 36, and 9925, p. 40 (not in the catalogue; contributed by Brice Dudout, PR #3914, tox5tox5, issues #4986 and #5578, and Tarruck Wheeler, issue #5408)",
+     "date": "22 Jan – 1 Sept 1879",
      "landed": "25 Dec 2026",
-     "extent": "known at the time (clear texts in the file); key rebuilt, 76 of 78 cipher words read, 70 by the numbers alone",
-     "result": "**Key recovered based on adjacent plaintext**: two-figure numbers, three for each letter, 30 apart, from the clear texts of 1879 in the same file. The texts are not new, the key is. Test on a telegram kept back: 134 of 151 numbers (88.7%), best of 2,000 shuffled keys 25.8%. A man sent without a charge, a colonel in the villages of Jonacatepec, and the pursuit of Carreón and Rubio. A telegram of 3 April (tox5tox5) asks whether General Carbó is dead: 4 of 5 words with the key unchanged. Open: eight words with a slip. DECODE and Cryptiana not searched; scans not opened in the review; AI review only.",
+     "extent": "known at the time (clear texts in the file); key rebuilt, 96 of 98 cipher words read, 84 by the numbers alone",
+     "result": "**Key recovered based on adjacent plaintext**: two-figure numbers, three for each letter, 30 apart, from the clear texts of 1879 in the same file. The texts are not new, the key is. Test on a telegram kept back: 134 of 151 numbers (88.7%), best of 2,000 shuffled keys 25.8%. A man sent without a charge, a colonel in the villages of Jonacatepec, and the pursuit of Carreón and Rubio. A telegram of 3 April (tox5tox5) asks whether General Carbó is dead: 4 of 5 words with the key unchanged. One of 22 February (tox5tox5) wants Colonel Donaciano González refused a longer leave: 4 of 6 words. Open: eight words with a slip. DECODE and Cryptiana not searched; scans not opened in the review; AI review only.",
      "where": "[`targets/pacheco1879/`](targets/pacheco1879/) · [write-up](https://cyphersolver.com/pacheco1879.html)"
     },
     {
@@ -10723,6 +10971,22 @@
    ],
    "rows": [
     {
+     "target": "**Giovanni Ridolfi (Blois) → Piero Soderini, Florence**, BNCF, Ginori Conti 29.111, cc. 3r–4r (catalogue 11291, class C, removed; contributed by twocool, PR #3371, Brice Dudout, PRs #2789 and #3031, and Mikael Hammarlind, issue #2922, PRs #3546 and #5556)",
+     "date": "20 January 1508",
+     "landed": "31 Dec 2026",
+     "extent": "complete (730 of 743 cipher words, 98.3%)",
+     "result": "**Read after matching with key from external sources**: the Florentine chancery key in Machiavelli’s papers (Carte Machiavelli VI/82), matched through the period decipherment of Ridolfi’s letter of 25 November 1507 in the same file. The lord of Carpi says that Pisa’s envoy asked the Legate to have Louis XII take Pisa; Ridolfi has given 300 gold écus to a friend at court, by the wording the secretary Robertet. The key’s first test on the older letter failed (0.546, bar 0.85), a second gave 0.937 on lines partly seen before. Decoded with the same key, 43 of the 49 lines of an independent transcription are nearest to their own line of this text. Open: thirteen words, among them the numbers 92 and 2. No person has compared it with the manuscript.",
+     "where": "[`targets/ridolfi1508/`](targets/ridolfi1508/); [write-up](https://cyphersolver.com/ridolfi1508.html)"
+    },
+    {
+     "target": "**Horta (sender’s name lost) → António José de Almeida, Minister of the Interior**, Museu da Presidência da República, PT/MPR/AAJA/CX257/0039 (catalogue 13146, class B, removed; contributed by agp1p7, PR #5594)",
+     "date": "5 August 1911",
+     "landed": "31 Dec 2026",
+     "extent": "complete (14 of 15 code groups, 93.3%)",
+     "result": "**Read after matching with key from external sources**: the printed Diccionario Cryptographico (Lisbon, 1890) with a page rule for August and September 1911, found from 152 glossed groups on other telegrams. A health officer refuses entry to the American school ship Itasca; the coded end adds that he had put the steamer Santa Anna in quarantine but let some passengers land. In our test against other folders with the same book, 41 of 42 comparable groups give the same word. Read by the rule for short texts. Open: one group (Chemnitz as sent, probably Horta) and the lost third sheet. Scans and book pages were not opened in the review.",
+     "where": "[`targets/horta1911/`](targets/horta1911/); [write-up](https://cyphersolver.com/horta1911.html)"
+    },
+    {
      "target": "**Louis de Marteville (Stockholm) → Elbert de Hochepied (Constantinople)**, Nationaal Archief 1.02.20 inv. 227 (not in the catalogue; contributed by Jacob Houtrouw, issue #5524)",
      "date": "8 Oct 1754",
      "landed": "30 Dec 2026",
@@ -13010,11 +13274,11 @@
      "where": "[`targets/moctezuma1844/`](targets/moctezuma1844/) · [write-up](https://cyphersolver.com/moctezuma1844.html)"
     },
     {
-     "target": "**Luis Mier y Terán (Veracruz) → the Minister of War**, five telegrams, AHSEDENA XI/481.4/11838, PDF pp. 77 and 119, 11915, p. 120, and 11850, pp. 62–65 and 68–69 (not in the catalogue; contributed by tox5tox5, issues #4350, #4425 and #4569)",
+     "target": "**Luis Mier y Terán (Veracruz) → the Minister of War**, six telegrams, AHSEDENA XI/481.4/11838, PDF pp. 77 and 119, 11915, p. 120, 9925, pp. 57–58, and 11850, pp. 62–65 and 68–69 (not in the catalogue; contributed by tox5tox5, issues #4350, #4425, #4569 and #5578)",
      "date": "22 Aug 1878 to 9 May 1879",
      "landed": "26 Dec 2026",
-     "extent": "complete (121 of 125 cipher words: 112 from the key, 9 with the clear copies)",
-     "result": "**Read with known key**: the table of his telegrams of 1879 (`mierteran1879`), applied unchanged but for 43 = u and two new values, 35 = ñ and 80 = h. The contributor had found most of the values again from clear copies of August 1878. The troops of Puebla at Teziutlán should come down on Tlapacoyam; the steamer *Libertad* leaves the next day. On 15 November 1878 he passes on word of a rising in four cities and does not believe it (clear copy of the time; 28 of 32 words from the key). The two telegrams of 9 May 1879, deciphered at the time, are about rebels at Paso de Buey; the key gives 376 of their 389 letters. Open: *Gobierno*, *Estado* and *determinado*, with slips on the sheets, and *tomaron*. An AI reviewer compared the two pages of August 1878 with the scans, not the others; no person has.",
+     "extent": "partial (184 of 203 cipher words; five telegrams complete, that of 17 Nov 1878 63 of 78, 80.8%)",
+     "result": "**Read with known key**: the table of his telegrams of 1879 (`mierteran1879`), applied unchanged but for 43 = u and two new values, 35 = ñ and 80 = h. The contributor had found most of the values again from clear copies of August 1878. The troops of Puebla at Teziutlán should come down on Tlapacoyam; the steamer *Libertad* leaves the next day. On 15 November 1878 he passes on word of a rising in four cities and does not believe it (clear copy of the time; 28 of 32 words from the key). The two telegrams of 9 May 1879, deciphered at the time, are about rebels at Paso de Buey; the key gives 376 of their 389 letters. On 17 November 1878 he asks the ministry not to put a foreign pilot over the crew of the *Independencia*; no clear copy, 15 words with slips. Also open: *Gobierno*, *Estado* and *determinado*, with slips on the sheets, and *tomaron*. An AI reviewer compared the two pages of August 1878 with the scans, not the others; no person has.",
      "where": "[`targets/mierteran1878/`](targets/mierteran1878/) · [write-up](https://cyphersolver.com/mierteran1878.html)"
     },
     {
@@ -13146,11 +13410,11 @@
      "where": "[`targets/hard1678/`](targets/hard1678/) · [write-up](https://cyphersolver.com/hard1678.html)"
     },
     {
-     "target": "**Pedro de Mendoza (Genoa) → Philip II**, AGS, Estado, leg. 1413, no. 183, PARES 3666002 (in catalogue 754; contributed by Brice Dudout, PR #3986)",
-     "date": "27 November 1580",
+     "target": "**Pedro de Mendoza (Genoa) → Philip II**, twenty letters, AGS, Estado, leg. 1413, no. 183, and leg. 1414, nineteen numbers (in catalogue 754; contributed by Brice Dudout, PR #3986, and Andrew Aymeloglu, PR #5570)",
+     "date": "27 November 1580 – 31 December 1581",
      "landed": "26 Dec 2026",
-     "extent": "complete (382 of 389 cipher words, 98.2%)",
-     "result": "**Read with known key**: Philip II’s cipher Cp.30, as published by S. Tomokiyo. On 30 lines kept apart the key scores −2.19 against −3.10 for the best of 400 shuffled keys; 351 of 389 words on the untouched blind copy, 382 after 39 signs were corrected on the image. French troops gather at Saluzzo; the Duke of Parma accuses Count Claudio de Landi of a plot; the Duke of Florence puts men into Bardi and Compiano. A decipherment of the time exists at Estado 1413, 181–182 and was not consulted. Open: the code 88 with a cross, six words. Checked by an AI review, not a person.",
+     "extent": "complete (7,702 of 7,919 cipher words, 97.3%)",
+     "result": "**Read with known key**: Philip II’s cipher Cp.30, as published by S. Tomokiyo after Devos. The letter of 1580: 382 of 389 words; on 30 lines kept apart the key scores −2.19 against −3.10 for the best of 400 shuffled keys. The nineteen letters of 1581 (added 31 Dec 2026): 7,320 of 7,530 words, with codes for words added from the letters. French troops at Saluzzo; agents of Alençon and of Dom António look for money; the Duke of Savoy wants a road to Oneglia; Genoa banishes the king’s postmaster and takes him back two hours after the ambassador’s protest. The Genoa table of 1577 is the same cipher (57 of 57 shared signs). All twenty letters had been deciphered at the time; for 1581 the clerks’ copies were opened after the readings. Open: 217 words. Checked by an AI review, not a person; the scans were not opened in the review.",
      "where": "[`targets/genova1580/`](targets/genova1580/) · [write-up](https://cyphersolver.com/genova1580.html)"
     },
     {
@@ -13499,10 +13763,10 @@
     },
     {
      "target": "**Juan de Idiáquez and Pedro de Mendoza (Genoa) → Philip II**, AGS Estado 1410,115 (part of catalogue 754; images 1-2 by WAINUT, PR #510; images 3-6 by Brice Dudout, PR #3286, with the key Brice Dudout rebuilt in targets/perez1578)",
-     "date": "24 Nov 1577",
+     "date": "24 Nov 1577; also Sept 1577 and Aug 1581",
      "landed": "23 Dec 2026",
-     "extent": "partial (1,556 of 1,650 cipher words, 94.3%; read in part, open avenues)",
-     "result": "**Read with known key**: the 1577 key of the Genoa embassy, rebuilt by Brice Dudout from letters with decipherments of the time (targets/perez1578), applied unchanged: 640 words. Two rules for small marks, tested on another letter with its decipherment (1410,69-70, PR #4559), give ten more. The conspiracy at Genoa: a possible French ambassador, the absent condemned to death, three dismissed judges, and the rumour that the King knew of the plot. Images 1-2: 175 of 187 words; images 3-6: 475 of 516. 31 words need rules for small marks that are not secure yet. The scans were not opened for this project. Also in the folder: Don John's letter of 7 August 1577 (1410,135), read from its decipherment of 1577 (1410,110). Two letters of August 1581 with the same table, Baron Sfondrato (Turin) and Sancho de Padilla (Milan), EST,LEG,1414,101 (catalogue 745), are read: 906 of 947 words (Carlos Ortega, issue #5492). The other items of catalogue 754 stay open.",
+     "extent": "partial (2,269 of 2,372 cipher words, 95.7%; read in part, open avenues)",
+     "result": "**Read with known key**: the 1577 key of the Genoa embassy, rebuilt by Brice Dudout from letters with decipherments of the time (targets/perez1578), applied unchanged: 640 words. Two rules for small marks, tested on another letter with its decipherment (1410,69-70, PR #4559), give ten more. The conspiracy at Genoa: a possible French ambassador, the absent condemned to death, three dismissed judges, and the rumour that the King knew of the plot. Images 1-2: 175 of 187 words; images 3-6: 475 of 516. 31 words need rules for small marks that are not secure yet. The scans were not opened for this project. Also in the folder: Don John's letter of 7 August 1577 (1410,135), read from its decipherment of 1577 (1410,110). Two letters of August 1581 with the same table, Baron Sfondrato (Turin) and Sancho de Padilla (Milan), EST,LEG,1414,101 (catalogue 745), are read: 906 of 947 words (Carlos Ortega, issue #5492). Three letters of Juan Andrea Doria to Philip II, Genoa, 9, 11 and 19 September 1577, EST,LEG,1410,137-139 (138 in catalogue 745), are read with the same table and code words added there: 713 of 722 words, 666 with the values published before (Brice Dudout, PR #5544). The class stays partial because 1410,115 is at 92.5%. The other items of catalogue 754 stay open.",
      "where": "[`targets/idiaquez1577/`](targets/idiaquez1577/) · [write-up](https://cyphersolver.com/idiaquez1577.html)"
     },
     {
@@ -17844,8 +18108,8 @@
      "target": "**Christopher Manderström (Stockholm) → Duke Karl**, syllabary cipher postscript with its interlinear gloss, Riksarkivet, Kungliga arkiv, Hertig Karl d.y., SE/RA/710003/03/010/K 370 (A0073765), images 00039-00040 (not in the catalogue; contributed by Viktor Kvant, issue #1556; not found on DECODE by the contributor)",
      "date": "27 Oct 1768",
      "landed": "9 Dec 2026",
-     "extent": "complete (0.958, 46 of 48 cipher words)",
-     "result": "**Read from the existing decipherment**: the gloss of the time is written under every cipher line; Viktor Kvant (with AI agents) rebuilt the 55-value syllable table from it (three-digit values, row 1-9 and column 01-29, in alphabetical order; separators between words). Replayed here on every group, every difference marked; checked on the scan, one group corrected (827 in *det*, not in the table). A letter sent to \"B.H.\" with a cross and a star \"from an absent friend\". Open: two marked letters; the marks \"a. C.\" and \"a. D. u\" left as written.",
+     "extent": "complete (0.979, 47 of 48 cipher words)",
+     "result": "**Read from the existing decipherment**: the gloss of the time is written under every cipher line; Viktor Kvant (with AI agents) rebuilt the 55-value syllable table from it (three-digit values, row 1-9 and column 01-29, in alphabetical order; separators between words). Replayed here on every group, every difference marked; checked on the scan, compared again after a blind copy by Jacob Houtrouw (issue #3821). A letter sent to \"B.H.\" with a cross and a star \"from an absent friend\". Open: one marked letter; the marks \"a. C.\" and \"a. C. D. u\" left as written.",
      "where": "[`targets/manderstrom1768/`](targets/manderstrom1768/) · [write-up](https://cyphersolver.com/manderstrom1768.html)"
     },
     {
@@ -19828,12 +20092,6 @@
     "Where"
    ],
    "rows": [
-    {
-     "target": "**Grand Duke Cosimo III and his secretaries → Anton Francesco Montauti**, letter cipher, Penn Ms. Codex 531, 533, 534, 535, 537 (contributed by Andrew Beling, PR #665; fuller readings by Tarruck Wheeler, issues #5380, #5381, #5382)",
-     "date": "1690-1694",
-     "state": "Key complete. 373 of 442 cipher words in 25 letters and passages. About 50 pages of Codex 534 and some leaves of Codex 535 are still to be copied.",
-     "where": "[`targets/montauti1692/`](targets/montauti1692/)"
-    },
     {
      "target": "**Four papyrus fragments in secret signs**, Louvre N 2406, fragments A-D (catalogue 12974; contributed by Tarruck Wheeler, issue #5354)",
      "date": "7th century",

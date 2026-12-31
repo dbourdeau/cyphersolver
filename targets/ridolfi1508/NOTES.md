@@ -1,6 +1,13 @@
 # ridolfi1508: Giovanni Ridolfi to Piero Soderini, Blois, 20 January 1508 (catalogue lead 11291)
 
-Status: **in progress.** Key identified; pre-registered re-test on the glossed sister letter (22 Dec 2026): 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping (post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306). The target letter cc. 3r-4r is decoded, not read. BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820). Images: [BNCF Teca](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827) (public, no login; no image is reproduced here).
+Status: **read.** 730 of 743 cipher words (98.3 %) by the key alone, in one letter of 49 cipher lines with its copy of the letter of 17 January.
+Key state: known period key (BNCF, Carte Machiavelli VI/82), matched to this letter by its glossed sister letter, with values added.
+
+BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820). Images: [BNCF Teca](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827) (public, no login; no image is reproduced here). Page: docs/ridolfi1508.html.
+
+Who did what: Brice Dudout matched the key and tested it; KubaFracek had read the same key sheets for other letters just before; twocool transcribed and read the letter (PR #3371); Mikael Hammarlind made an independent transcription that serves as a check (PRs #3546, #5556).
+
+The sections on the key, the tests and the first passes were written before the letter was read and are kept as they were. The reading has its own section below and its files in `twocool/`.
 
 Contributed by Brice Dudout. The key work, test, decode and 3r lines 1-9 were made by an AI agent (Claude Opus 5.5, Anthropic) on 19 December 2026; the transcription of 3r line 10 to 4r was made the same day by Claude Fable 5.2 (Anthropic, via API). Brice Dudout answered one review plate of 18 doubtful signs (two controls, both right). No person has compared the decode with the manuscript.
 
@@ -13,11 +20,11 @@ So the 1510 key of the orators in France was already in use in November 1507. Tw
 The French pre-registration (SHA-256 40956e5c…, `protocol/PREREG.sha256`, original kept byte for byte in `protocol/PREREG.md`; English summary in `protocol/PREREG_en.md`) was hashed before any key work; key and held-out cipher were frozen (`protocol/GEL-1.sha256`) before the held-out glosses were read. Held out: the last cipher block of c. 1v and the cipher lines of c. 2r, 379 letters of gloss. Result (`protocol/MESURE_H.txt`): **character agreement 0.546; 200 permuted-key controls max 0.314, mean 0.175. The pre-set bar (0.85 and best control + 0.30) is not met.** 6 of 58 gloss words of three letters or more come out whole. Departures: one transcription pass only; the held-out crops showed part of the neighbouring gloss; the freeze was not published before the measurement (local hashes only). The held-out portion is spent.
 After the measurement three labelling errors were found and are corrected only in `key/KEY_1508b.tsv` (not measured): the barred Ʒ is pe, not pu; the 8 of the "vostra" group is uo; d + large X is le.
 
-## The target letter
+## The target letter: first passes (19 December 2026, superseded)
 About 50 cipher lines (3r 22 lines; 3v 8 lines and a copy of the letter of 17 January, 5 lines; 4r 14 lines).
 - 3r lines 1-9: one pass by an AI agent (Claude Opus 5.5), with the review plate (`transcription/C_3r_l1-9.txt`). Of about 95 words, 6 are sure and 7 probable (`reading/3r_l1-9_reading_in_part.md`).
 - 3r lines 10-22, 3v, the Copia and 4r (added 19 Dec 2026): one pass by Claude Fable 5.2 (Anthropic, via API) from line strips of the public images (`transcription/C_3r_l10-4r_fable.txt`). Fable proposed the signs from the shape labels only; the decode with `key/KEY_1508b.tsv` is ours, unchanged (`reading/3r_l10-4r_decoded_raw.txt`). Agreement with our own pass on 3r lines 6-9: 0.80 of 175 signs. Of about 523 words, 137 are sure and 21 probable, about 30 % (`reading/3r_l10-4r_reading_in_part.md`, per-line counts in `reading/3r_l10-4r_word_counts.tsv`). These are mostly function words and the "vostra Excellentia" formula; a few phrases come out ("et in particolare", "generali", "che io spero", "et di vostra Excellentia et di … la casa", "per lettere", "circa"). No sentence reads.
-- Whole letter, about 618 words: 143 sure and 28 probable, about 23 % sure and 28 % with probables. Status unchanged: decoded, not read.
+- Whole letter, about 618 words: 143 sure and 28 probable, about 23 % sure and 28 % with probables. Status at that time: decoded, not read.
 - No new measurement was made: H is spent and no fresh portion had been reserved before the Fable run.
 
 ## Unified key and pre-registered re-test on c. 1v (22 Dec 2026)
@@ -47,18 +54,52 @@ Two pull requests by KubaFracek (#2986 since merged), both of 21 December 2026, 
 
 Labels that only look contradictory (same letters used for different shapes): B, H, O and cc in #2986, q0 in #2990.
 
+## The reading of cc. 3r-4r (twocool, PR #3371) and the check with the other transcription
+`twocool/` has a new transcription of the 49 cipher lines (1,859 signs), the key with values added from the VI/82 sheets, the unedited decryption, the reading and an English
+translation. Count of the review: 730 of 743 cipher words by the key alone (98.3 %). The 13 others are the ten marked in the reading and three words where a doubled l is
+written once (`de l la`, `de l le`). The transcription is not blind.
+
+Mikael Hammarlind's transcription (`transcription2026/`, frozen before he saw a decode; second pass rebuilt in `pass2_rebuilt/`, #5556) was decoded with the same key by script in the
+review. It does not build sentences by itself, but 43 of its 49 lines are nearest to their own line of twocool's text, in the right order. This supports that the text is the one on the leaf; it
+does not check each sign.
+
+His own test of 22 December (`test2026/`), with the unified key on his transcription and a rule fixed beforehand, did not pass: 0.569, below the best of 200 controls (0.712). The rule looks for common words in a text without word breaks,
+and wrong keys score high on it too. It speaks neither for nor against the reading.
+
+The replay (`replay.py`, `docs/_replay.py ridolfi1508`) reproduces the reading from key and transcription with every difference marked.
+
+## What the letter says
+Ridolfi tells the gonfaloniere what he keeps vague in his letters to the Ten. The lord of Carpi told him that the Pisan envoy had asked the Legate to have the King take Pisa, and that the Legate had refused. He has put 300 gold crowns
+into the hand of a friend at court: by the wording, Robertet, the King's secretary. The money came on letters of Tommaso Guadagni through a merchant of Blois. The Pisans suffer because they cannot sow. The généraux of finance have not yet named a sum.
+That the friend is Robertet rests on the syntax of the passage and on the sister letter; the copy of 17 January says only "l'amico". The people were identified by twocool (`twocool/README.md`); not checked in the review.
+
+## Transcription doubts
+The signs twocool was unsure of (`twocool/README.md`), as listed there; the review did not open the images.
+- 38 (3rL21) - read: Pisa; checked: image, decode; after "alli" the sense is Pisani, 42 on the sheet; a hole
+- 92 (3rL20, 3vL01) - read: [92]; checked: image, decode, key sheet; no such number on VI/82 c. 3r; unresolved
+- 2 (4rL08) - read: [2]; checked: image, decode; the plain number or the entry "Roano 2" of VI/82 c. 3r; unresolved
+- blotted sign after "quel" (3vL01) - read: li; checked: image, decode; [?quelli]
+- triangle (3rL16, twice) - read: cc; checked: image, decode; same shape as d, cc is its second value on the sheet; holes
+- "a pp ri ss i" (3rL15) - read: app{a}rissi; checked: image, decode; no sign for the second a; a hole
+- 14 (4rL11, L12) - read: 14; checked: image, decode; the 4 has the form of the sign for q
+- n-like sign with looped tail (3rL07, L15) - read: null; checked: image, decode, key sheet; shape not matched on the sheet
+- first sign of 3rL01 - read: null; checked: image, decode, key sheet; be would fit the shape, not the sense
+- overwritten signs (4rL07 "intorno") - read: to r; checked: image, decode
+- last sign of 3vL06 - read: i, surplus; checked: image, decode; not explained
+- struck signs (3vC03, 4rL05) - read: nothing; checked: image, decode; the sense runs on without them
+
 ## Remaining gaps
-- Re-transcribe cc. 3r-4r with the sign distinctions of `h3/key/KEY_UNIFIED.tsv` (the two existing passes use the merged labels) and read it - blocker: workable
-- 3r line 10 to 4r: a single machine transcription pass (about one sign in five may differ); signs told apart only by a small circle, dot or bar at the public resolution (821-865 px): n/pi, q/q0/9, 3/30/Ʒ/barred Ʒ, d/a0, C/G, g/q, the crossed strokes, th/con - blocker: illegible; a second, blind pass would help but the images stay at 821-865 px
-- Shapes with no label yet (y + raised 9 about 12 cases, y + circle, g + circle, a bar with two circles at 4r l5, l9 and 3v C02) and the value of 9 with a raised circle (3r l2), which is not in VI/82 - blocker: open-codes; no gloss or printed text for cc. 3r-4r
+- Code numbers [92] (twice) and [2] - blocker: no-key-material; 92 is not in the name list of VI/82 c. 3r as read by twocool
+- Seven words with a letter that the key does not give or with a doubtful sign, and three with a doubled l that the reading writes once - blocker: illegible; slips of the writer or signs with two values, listed in `twocool/README.md`
+- Comparison with the manuscript by a person; blotted and struck signs - blocker: needs-physical-access; the public images are about 830 px wide
 
 ## Escalation
 - [x] siblings: the sister letter cc. 1r-2r (Ridolfi to Soderini, 25 Nov 1507) in the same file carries a contemporary interlinear decipherment and gave the key; the sibling key `targets/machiavelli1510v134` applied
 - [x] clear-pages: no gloss or clear copy found for cc. 3r-4r; only cc. 1r-2r are glossed
 - [x] known-keys: Carte Machiavelli VI/82 c. 2r ("Cifera a li Oratori di Francia et Roma") fits the glosses and is applied; no other key of the series tried
-- [x] print: Desjardins II has no Ridolfi dispatch of Nov 1507-Jan 1508; no other edition searched
+- [x] print: Desjardins II has no Ridolfi dispatch of Nov 1507-Jan 1508; a web search for the letters (18 Dec 2026) found nothing; no other edition searched
 - [x] key-rebuild: done 22 Dec 2026 from all three VI/82 sheets and the glosses of c. 1r; pre-registered re-test: 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping; post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306; see `h3/`
-- [ ] retry: not done; the target letter must be re-transcribed with the new sign distinctions first
+- [x] retry: the letter was transcribed again twice with the new sign distinctions (twocool, Mikael Hammarlind) and read
 
 ## Files
-Frozen files are kept byte for byte, so their comment lines stay in French: `key/KEY_1508.tsv`, `transcription/H_chiffre.txt` (hashes in `protocol/GEL-1.sha256`, paths relative to `protocol/`; `transcription/LEGENDE.md` is the French frozen legend and `transcription/C_3r_l1-4.txt` the first four-line pass, both hashed before the test), and, added after the test, `transcription/H_glose.txt` and `protocol/MESURE_H.txt`. `key/KEY_1508b.tsv` = the frozen key plus the corrections made after the test. `transcription/LEGEND.md` is the English version of the frozen legend. Decoder: `python3 key/decode.py key/KEY_1508b.tsv transcription/C_3r_l1-9.txt` (same for `transcription/C_3r_l10-4r_fable.txt`). A key replay (docs/_replay.py) does not apply: there is no reading to replay.
+Frozen files are kept byte for byte, so their comment lines stay in French: `key/KEY_1508.tsv`, `transcription/H_chiffre.txt` (hashes in `protocol/GEL-1.sha256`, paths relative to `protocol/`; `transcription/LEGENDE.md` is the French frozen legend and `transcription/C_3r_l1-4.txt` the first four-line pass, both hashed before the test), and, added after the test, `transcription/H_glose.txt` and `protocol/MESURE_H.txt`. `key/KEY_1508b.tsv` = the frozen key plus the corrections made after the test. `transcription/LEGEND.md` is the English version of the frozen legend. Decoder: `python3 key/decode.py key/KEY_1508b.tsv transcription/C_3r_l1-9.txt` (same for `transcription/C_3r_l10-4r_fable.txt`). These are the first passes; the reading is replayed by `replay.py`.

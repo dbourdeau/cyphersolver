@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "antici1458",
+ "title": "Bartolomeo Antici da Recanati to Francesco Sforza, [30 August 1458], Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 140 (DECODE R5440)",
+ "documents": [
+  {
+   "id": "R5440",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 140, pencil 133-134 (DECODE R5440; catalogue 2405 in part)",
+   "date": "[30 August 1458] (by the edition)",
+   "year": 1458,
+   "country": "Italy",
+   "route": "Bartolomeo Antici da Recanati, Naples -> Francesco Sforza, Duke of Milan",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate collection",
+     "printed edition"
+    ],
+    "source": "Undated decipherment by the Milan chancery, ASMi, Sforzesco, Potenze Estere, Napoli 1250, ff. 48-49, printed as F. Senatore, Dispacci sforzeschi da Napoli, II (Salerno 2004), no. 36; online at Mezzogiorno medievale (Federico II, Naples), ar63-1-36.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1469,
+    "distinct": 51,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5440 images, read by Mikael Hammarlind with Claude (issue #5549); with his eight corrections of 31 December 2026",
+    "image_quality": "unknown",
+    "notes": "1,469 cipher signs in 58 rows, clear words in braces. The contributor reported a second AI check of all signs against the images (1,464 of 1,465 agree, one doubtful). It missed errors: on 31 December 2026 he looked at the 14 marked places again and corrected eight places. The maintainers did not see the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic alphabet (one to three signs a letter), signs for che, qua, que, per, for the king's name and the king's majesty, and eight nulls.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 51,
+  "diacritics": {
+   "used": true,
+   "note": "bars, loops and cross strokes tell signs apart"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 6,
+   "kinds": [
+    "names",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "none known; tried without result on seven other records of catalogue 2405 (contributor)"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "F. Senatore, Dispacci sforzeschi da Napoli, II (Salerno 2004), no. 36; online at Mezzogiorno medievale (Federico II, Naples), ar63-1-36, from the chancery's decipherment (the edition calls the ciphered original lost)",
+   "found": "after reading",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Mikael Hammarlind directed the work and posted it; the model copied the signs and read the letter. No person is known to have checked the text.",
+  "tools": [
+   "simulated annealing solver of the contributor (not in the repository)",
+   "replay.py"
+  ],
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Contributor: rows S01-S29 and R01-R20 copied from the DECODE images before any key was tried.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Contributor: homophonic solver, Italian five-letter model, clear words as fixed context: the same key in 15 of 16 restarts (score -3617).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: the same signs in shuffled order gave no text (best -5067).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Contributor: the key was frozen and nine more rows (161 signs) were copied and decoded with it: -2.31 a four-letter group against -3.47 for the best of 5,000 shuffled keys. The same reader copied both parts, so the test is not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Contributor: the letter was then found in print, from a decipherment of the Milan chancery. It settled 14 words and the signs LO, f and N.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Contributor: the key was tried unchanged on R5422, R5442, R5446, R5452, R5472, R5473 and R5474. It reads none of them.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review (AI agent): key.tsv on the sign list gives the printed decryption in all 58 rows, the SHA-256 is the one stated, and the printed chancery text (open data of the edition) was compared with the reading: same letter, sentence by sentence. Images not seen, solver not run.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1457 tokens, 48 types, it-cinquecento order 4: reading -2.128 per letter; random keys -4.458 (z 6.5); key annealed onto shuffled ciphertext best -2.959 (mean -2.98, z 42.0); annealer on the real text -2.148. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Contributor: the 14 marked places looked at again on the DECODE images at high magnification. Eight places of the transcription corrected (S01, S02 twice, S04 twice, R07 twice, R21) and one sign added to the key (double X = per). Six of the 14 words now follow from the key. He knew the expected text, so this is a check and not a blind reading; the other rows were not looked at again.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Review (AI agent), corrected rows: the key gives the stated word at each of the eight places; every departure of the reading is marked; 328 of 336 cipher words by script. Statistical validation again (docs/_validate.py): 1461 tokens, 49 types, it-cinquecento order 4: reading -2.121 per letter; random keys -4.438 (z 7.2); key annealed onto shuffled ciphertext best -2.975 (mean -3.001, z 36.8); annealer on the real text -2.117. Verdict: pass. Images not seen.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": false,
+  "method_basis": "By the contributor, the letter values came from a solver on the ciphertext with the clear words as context. The printed text was found afterwards. It corrected N and f and gave the meaning of LO. The sign for per was added last, from the image, with the text known. An independent re-solution of a text known in print.",
+  "key_file": "key.tsv",
+  "key_evidence": "The chancery's own decipherment, in print, agrees with the output of the key: 1,346 of 1,425 letters by the contributor, before the correction of 31 December 2026, most of the rest spelling.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "fraction_read": 0.9762,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "328 of 336 cipher words, counted by script from reading.md; the eight marked places are holes. docs/_replay.py: every difference marked.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "hammarlind",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "sign list, key, reading and translation, with Claude; the printed text was identified with ChatGPT (CC BY 4.0)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5549",
+    "published": true
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "decipherment of the letter by the Milan chancery (Sforzesco, Potenze Estere, Napoli 1250, ff. 48-49), printed by F. Senatore, 2004; used for the marked words and for the signs LO, f and N"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "images of the letter (DECODE record 5440, Milan State Archives), published by the DECODE project (Beata Megyesi and the DECODE team)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R5440",
+    "label": "R5440, Bartolomeo Antici to Francesco Sforza, [30 August 1458]",
+    "state": "read",
+    "language": "it",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "summary": "The barons of Naples have left King Ferrante's court angry, because he gives the offices to Catalans. The Duke of Milan should write to the king himself.",
+    "cipher_words": 336,
+    "holes": 8,
+    "read_share": 0.9762,
+    "clear_markup": "{}",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5549 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Connected Italian; cipher and clear words run into each other in every row, and the chancery's text in print has the same sentences. 31 Dec 2026: grade kept after the correction of eight places; six words that were marked now come from the key, and the sense is the same."
+    }
+   }
+  ],
+  "notes": "No image in the repository: DECODE needs a login.",
+  "gaps": [
+   {
+    "item": "Bucino: the key gives nccdino; the name rests on the chancery text",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "the exact words behind LO (the king's majesty)",
+    "blocker": "no-key-material"
+   }
+  ],
+  "validation": {
+   "date": "2026-12-31",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 1461,
+   "types": 49,
+   "tokens_per_type": 29.82,
+   "score": -2.121,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.438,
+     "sd": 0.321,
+     "max": -3.763,
+     "z": 7.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.001,
+     "sd": 0.024,
+     "max": -2.975,
+     "z": 36.8,
+     "p": 0.1429
+    }
+   },
+   "power": -2.117,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.121; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.117"
+  }
+ }
+}

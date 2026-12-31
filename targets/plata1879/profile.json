@@ -248,6 +248,16 @@
    "kind": "reading",
    "what": "The shift + 4 applied to Tolentino's telegram of 3 June 1879 (catalogue 11503): 2 of 9 cipher words (Capitán, Nuño).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Issue #5571: letters from Tolentino's telegram of 30 June 1879 and its clear copy give joksgs pljlxgc = cubrir vacante; probable, not counted.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -311,6 +321,13 @@
     "date": "2026-12-26",
     "note": "The common codebook of three generals, the shifts, and the telegram of Tolentino (catalogue 11503). With Claude; CC BY 4.0.",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/4376"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "Proposal for two words of catalogue 11503, 'cubrir vacante', from a telegram of 30 June 1879 with its clear copy. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5571"
    }
   ],
   "fraction_read": 0.476,
@@ -347,7 +364,7 @@
    {
     "item": "Tolentino, 3 June 1879: 64, 668, 308, pavoroso, joksgs, pljlxgc, Gsgav",
     "blocker": "workable",
-    "detail": "More telegrams of Plata, Tolentino or Canales with clear copies can give the four code groups; the system of the three words in letters is not known."
+    "detail": "More telegrams of Plata, Tolentino or Canales with clear copies can give the four code groups. joksgs pljlxgc is probably 'cubrir vacante' (issue #5571), not counted; Gsgav is open."
    }
   ],
   "texts": [

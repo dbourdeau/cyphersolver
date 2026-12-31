@@ -162,25 +162,28 @@ def render(items, profiles, open_ciphers):
     (HERE / 'progress.json').write_text(json.dumps(data, ensure_ascii=False, sort_keys=True,
         separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
     t = data['totals']
-    labels = dict(messages='cryptograms deciphered', keys='distinct keys recovered',
-                  solutions='ciphertext-only solves')
+    labels = dict(messages='messages deciphered', keys='distinct keys recovered',
+                  solutions='cases solved from ciphertext alone')
+    # "full" and "part" speak of the text; "whole" and "partial" of the key (issue #5566)
+    words = dict(messages=('read in full', 'read in part'), keys=('whole keys', 'partial keys'),
+                 solutions=('read in full', 'read in part'))
     cards, summaries = [], []
     for metric, label in labels.items():
         counts = data['breakdown'][metric]
         total = t[metric]
         full, partial = counts['complete'], counts['partial']
-        split = f'{full:,} complete · {partial:,} partial'
+        split = f'{full:,} {words[metric][0]} · {partial:,} {words[metric][1]}'
         if counts.get('unknown'):
             split += f" · {counts['unknown']} unclassified"
         cards.append(f'<a href="#scoreboard"><b>≈{total:,}</b> {label}<small>{split}</small></a>')
         summaries.append(f'<h3>About {total:,} {label}</h3>'
                          f'<meter min="0" max="{max(1, total)}" value="{full}" '
-                         f'aria-label="Complete share of {label}"></meter><p>{split}</p>')
+                         f'aria-label="{label}: share of {words[metric][0]}"></meter><p>{split}</p>')
         if metric == 'solutions':
             summaries.append(
                 '<p>A solve counts when someone recovers a key from the encrypted text alone '
-                'and reads at least part of a message with it. Complete and partial describe '
-                'how much of the text was read.</p>'
+                'and reads at least part of a message with it. Read in full and read in part '
+                'describe how much of the text was read, not how much of the key was found.</p>'
                 f'<p>{C.bridge_text(bridge)}</p>')
     hero = f'''<p class="herostats">
 {''.join(cards)}
@@ -190,9 +193,9 @@ def render(items, profiles, open_ciphers):
 {''.join(summaries)}
 <details><summary>How we count and why some totals are estimates</summary>
 <p>We count letters and telegrams separately where the records identify them. We include messages read with known keys. We leave out transcriptions of earlier solutions. We merge copies and pages of the same message and exclude mechanical decodes with no readable text. Some collections have only a group score or unclear message boundaries, so the count and breakdown are estimates. <a href="message-audit.csv">Review individual messages (CSV)</a> or <a href="profile-audit.csv">trace all {len(data["profiles"]):,} profiles and exclusions (CSV)</a>.</p>
-<p><strong>Keys.</strong> We count a reused key once. If a message uses two separately recovered keys, we count both. We assume one key per case unless the records show otherwise. Complete replaces partial for the same key. Unclassified keys have evidence of recovery but no reliable extent. We include credited contributors. <a href="recovery-audit.csv">Trace all {len(rows):,} ledger entries (CSV)</a>.</p>
-<p><strong>Ciphertext-only solves.</strong> We usually count one solve per case. When a case mixes methods, we count it only after a review, and only if the key itself came from the ciphertext. A fresh solve of a previously deciphered message counts if it starts from the ciphertext alone.</p>
-<p>The three totals overlap. For example, the eight Sarzana letters count as eight partial readings, one complete key and one partial ciphertext-only solve.</p>
+<p><strong>Keys.</strong> We count a reused key once. If a message uses two separately recovered keys, we count both. We assume one key per case unless the records show otherwise. A whole key replaces a partial one. Unclassified keys have evidence of recovery but no reliable extent. We include credited contributors. <a href="recovery-audit.csv">Trace all {len(rows):,} ledger entries (CSV)</a>.</p>
+<p><strong>Cases solved from ciphertext alone</strong> (ciphertext-only solves). We usually count one solve per case. When a case mixes methods, we count it only after a review, and only if the key itself came from the ciphertext. A fresh solve of a previously deciphered message counts if it starts from the ciphertext alone.</p>
+<p>The three totals overlap. For example, the eight Sarzana letters count as eight partial readings, one whole key and one case solved from ciphertext alone, read in part.</p>
 <p><a href="progress.json">Download the counts and source IDs (JSON)</a> · <a href="https://github.com/dbourdeau/cyphersolver/blob/main/PROGRESS.md">Counting rules</a></p>
 </details></div>'''
     return hero, details

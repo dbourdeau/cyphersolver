@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "zarnica1920no3101",
- "title": "Odesa Cheka to Stalin, Rakovsky, Mantsev, Dzerzhinsky and Chicherin, ZARNICA telegram no. 3101, 3 May 1920 (catalogue 9582)",
+ "title": "Six Soviet telegrams in the cipher ZARNICA, May and June 1920: Odesa Cheka to Stalin, Rakovsky, Mantsev, Dzerzhinsky and Chicherin, no. 3101, 3 May 1920 (catalogue 9582), and five telegrams from and to Mykolaiv",
  "documents": [
   {
    "id": "9582",
@@ -35,15 +35,200 @@
     "image_quality": "fair",
     "notes": "By Andrew Sabo with Claude (issue #3844). Tokens are two-digit pairs after the repeated group 23098 is dropped once."
    }
+  },
+  {
+   "id": "no1",
+   "country": "Soviet Ukraine",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Polish Cipher Bureau interlinear on PDF p. 28 (PDF p. 29 unglossed) and Russian text 'Zarnica 1' in CAW-WBH I.301.8.649/6, PDF p. 72 (Sz. Nr 34160/II, Warsaw, 5 Aug 1920)."
+   },
+   "read": "read in part",
+   "date": "May 1920 (station receptions May 1920; Bureau text misdated 17 July 1920)",
+   "year": 1920,
+   "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.655, part 5, PDF pp. 28-29 (Station No. 6; second reception PDF p. 32, Station No. 23; third reception PDF pp. 33-34, Station No. 24)",
+   "route": "Nikolaev / Sevastopol link to Kharkov and Moscow (RVS South-Western Front Berezin, OO Mantsev, VChK Dzerzhinsky)",
+   "places": {
+    "from": "Nikolaev",
+    "to": "Kharkov and Moscow"
+   },
+   "pages": 5,
+   "length": {
+    "tokens": 136,
+    "distinct": 110,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/no1/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704035623id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_5.pdf#page=28",
+    "image_quality": "good",
+    "notes": "Two-pass blind transcription of best reception (PDF pp. 28-29, 136 four-digit cipher groups excluding <...> inline clear words), audited by a second model blind on p. 28 (0 digit differences)."
+   }
+  },
+  {
+   "id": "no2",
+   "country": "Soviet Ukraine",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Polish Cipher Bureau interlinear on PDF p. 30 and Russian text 'Zar. 2' in CAW-WBH I.301.8.649/6, PDF p. 71 (Sz. Nr 34169/II)."
+   },
+   "read": "read in part",
+   "date": "1920-05-22",
+   "year": 1920,
+   "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.655, part 5, PDF p. 30 (Lwów No. 411; second reception PDF p. 21, Station No. 10)",
+   "route": "Nikolaev to Kharkov (Chief of Special Department of South-Western Front Mantsev)",
+   "places": {
+    "from": "Nikolaev",
+    "to": "Kharkov"
+   },
+   "pages": 2,
+   "length": {
+    "tokens": 60,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/no2/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704035623id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_5.pdf#page=30",
+    "image_quality": "good",
+    "notes": "Two-pass blind transcription of best reception (PDF p. 30, 60 four-digit cipher groups excluding <...> clear words), audited blind on all 9 lines by a second model (0 digit differences)."
+   }
+  },
+  {
+   "id": "no4",
+   "country": "Soviet Ukraine",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Polish Cipher Bureau interlinear on PDF p. 27 (L01-L10) and PDF p. 35 (L01-L03), plus Russian text 'Zarnica No. 4' in CAW-WBH I.301.8.649/6, PDF p. 69 (Nr 34199)."
+   },
+   "read": "read in part",
+   "date": "1920-06-27 / 1920-06-28",
+   "year": 1920,
+   "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.655, part 5, PDF pp. 27, 35, 36, 16 (Lwów + Station No. 22; second reception PDF pp. 26, 18-20, Toruń)",
+   "route": "Nikolaev to Kharkov (RVS South-Western Front, Front Commander Egorov, Comrade Stalin)",
+   "places": {
+    "from": "Nikolaev",
+    "to": "Kharkov"
+   },
+   "pages": 8,
+   "length": {
+    "tokens": 397,
+    "distinct": 266,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/no4/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704035623id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_5.pdf#page=27",
+    "image_quality": "good",
+    "notes": "Two-pass blind transcription of best reception (PDF pp. 27, 35, 36, 16; 398 four-digit cipher group slots excluding <...> clear passages), with scan fixes p. 35 L03 5285 and p. 36 L06 6519 verified on enlarged images."
+   }
+  },
+  {
+   "id": "no7",
+   "country": "Soviet Russia",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Polish Cipher Bureau interlinear on PDF p. 37 (L03-L08) and Russian text 'Zarnica No. 7' in CAW-WBH I.301.8.649/6, PDF p. 64 (Nr 34424, Warsaw, 7 Aug 1920)."
+   },
+   "read": "read",
+   "date": "1920-06-24",
+   "year": 1920,
+   "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.655, part 5, PDF pp. 37-38 (verso docket PDF p. 39, Station No. 22)",
+   "route": "Moscow to Nikolaev (Chairman of Provincial Cheka Burov)",
+   "places": {
+    "from": "Moscow",
+    "to": "Nikolaev"
+   },
+   "pages": 3,
+   "length": {
+    "tokens": 76,
+    "distinct": 65,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/no7/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704035623id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_5.pdf#page=37",
+    "image_quality": "good",
+    "notes": "Two-pass blind transcription of PDF pp. 37-38 (76 four-digit cipher groups interspersed with clear clauses), audited blind on all 10 rows of p. 38 by a second model (0 cipher digit differences)."
+   }
+  },
+  {
+   "id": "no9",
+   "country": "Soviet Ukraine",
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": true,
+    "source": "Polish Cipher Bureau pencil interlinear on PDF p. 23 and PDF p. 25 (L01-L06; PDF p. 24 and p. 25 L07-L28 unglossed), plus abridged Russian text 'Zarnica No. 9' in CAW-WBH I.301.8.649/6, PDF pp. 61-62 (Nr 34426, Warsaw, 8 Aug 1920, stopping at p. 25 L17)."
+   },
+   "read": "read in part",
+   "date": "1920-05-29",
+   "year": 1920,
+   "shelfmark": "Warsaw, CAW-WBH, Oddział II NDWP, I.301.8.655, part 5, PDF pp. 23-25 (Lwów)",
+   "route": "Nikolaev to Moscow (VChK Ksenofontov, via Tver / Kharkov radio link)",
+   "places": {
+    "from": "Nikolaev",
+    "to": "Moscow"
+   },
+   "pages": 3,
+   "length": {
+    "tokens": 762,
+    "distinct": 487,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/no9/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704035623id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_5.pdf#page=23",
+    "image_quality": "good",
+    "notes": "Two-pass blind transcription of PDF pp. 23-25 (762 four-digit cipher group slots excluding <...> clear words), audited blind by a second model on p. 23 L01-L12, p. 24 all, and p. 25 L17-L28 (1 overstruck digit on p. 24 L03 marked 4?22)."
+   }
   }
  ],
  "system": {
   "types": [
    "syllabic"
   ],
-  "summary": "ZARNICA: two digits for a letter or syllable, 85 for a space, sent in groups of five digits.",
+  "summary": "ZARNICA: two digits for a letter or a syllable, 85 for a space; sent in groups of five digits (no. 3101) or four (the five others). 99 of 100 pairs known, no value twice.",
   "symbol_kind": "digits",
-  "distinct_symbols": 73,
+  "distinct_symbols": 100,
   "digit_groups": {
    "separation": "spaces"
   },
@@ -51,7 +236,7 @@
    "used": false
   },
   "homophones": {
-   "used": true
+   "used": false
   },
   "nomenclator": {
    "present": false
@@ -65,15 +250,17 @@
  "conditions": {
   "first_date": "2026-12-23",
   "last_date": "2026-12-30",
-  "human_role": "Andrew Sabo directed the work with Claude. The review (AI agent) compared the groups of PDF p. 38 with the scan.",
+  "human_role": "Andrew Sabo directed the work with Claude. The review (AI agent) compared the groups of PDF p. 38 with the scan. Craig Vander Galien directed the AI workflow for the five telegrams in texts/; no person has checked their figures or readings.",
   "models": [
-   "Claude (Anthropic), version not stated by the contributor"
+   "Claude (Anthropic), version not stated by the contributor",
+   "Google Gemini (two-pass blind scan transcriptions, key audit and extension, 200-shuffle controls, internal second-model blind review, and packaging)",
+   "Anthropic Claude (task orchestration)"
   ],
   "prior_solution": {
    "exists": "in archive",
    "found": "before attempt",
    "used": true,
-   "where": "Polish Cipher Bureau, typed text of 9 August 1920, CAW-WBH I.301.8.649 part 6, PDF p. 63."
+   "where": "Polish Cipher Bureau, 1920: typed text of no. 3101 of 9 August 1920, CAW-WBH I.301.8.649 part 6, PDF p. 63; Russian texts of the five others there, PDF pp. 61-62, 64, 69, 71, 72; interlinears on I.301.8.655 part 5, PDF pp. 19, 23, 25, 27-28, 30, 35, 37."
   },
   "attack": "archive decipherment",
   "inputs": [
@@ -82,6 +269,8 @@
    "known plaintext"
   ],
   "tools": [
+   "replay.py",
+   "controls.py",
    "decode.py",
    "reproduce.py of issue #3844"
   ]
@@ -122,6 +311,27 @@
    ],
    "what": "Issue #5488 (Craig Vander Galien, with Gemini and Claude): five other ZARNICA telegrams confirm 03 and 95, correct 07 and 19 and add 13 values. Count here 56 of 79 instead of 52.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two-pass blind transcription of all 21 Zarnica cipher pages in CAW-WBH I.301.8.655/5 (pp. 16, 18-25, 26-30, 32-38) prior to applying the key, followed by a blind two-pass audit of seven sheets by a second AI model.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Matched the five cipher receptions in 655/5 to the Bureau's Russian texts in 649/6, corrected 07 = ЛУ (not Ш) and 19 = ОБ (not К), confirmed 03 = ЧА and 95 = БЕ across telegrams, and established 11 cross-telegram and 2 single-telegram pairs (99 of 100 pairs known; 37 open).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Applied the 95-pair cross-validated strict key to all five telegrams, recovering passages omitted or misread in 649/6 (including 10 unglossed lines at the end of no. 9) and tabulating strict vs contemporary-text word counts and all 125 figure-vs-Bureau conflicts.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -129,26 +339,27 @@
   "key": "recovered",
   "first_break": false,
   "method": "read from existing decipherment",
-  "method_basis": "The Polish Cipher Bureau deciphered the telegram in 1920. Its table and typed text are in the archive.",
+  "method_basis": "The Polish Cipher Bureau deciphered all six telegrams in 1920. Its table and typed texts are in the archive.",
   "key_file": [
    "key.tsv"
   ],
-  "key_evidence": "67 values and the space come from the Bureau's interlinear on another telegram. 03 and 95 are confirmed, 07 corrected and 86 added from five other telegrams (issue #5488, pull request #5487). 36 and 71 rest on the typed text of this one.",
+  "key_evidence": "80 values, with the space, come from the Bureau's interlinear on ZARNICA no. 9 (I.301.8.655/5 p. 23); 15 are shown by two or more of the other telegrams and 2 (46, 76) by one; 36 and 71 rest on the typed text of no. 3101; 37 is open. For each of the five telegrams in texts/, 0 of 200 shuffled keys reach the score of the real key (controls.tsv).",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.708861,
+  "fraction_read": 0.747619,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.tsv: 56 of 79 words whole with the values of the interlinear and of other telegrams and the groups as received (52 with the interlinear alone).",
+  "fraction_read_source": "replay.py: 471 of 630 cipher words whole in the figures as received (no. 3101: 56 of 79, reading.tsv; the five others: 415 of 551, words.tsv). With the text of the time the five others have 424 of 551.",
   "verification": [
-   "contemporary decipherment"
+   "contemporary decipherment",
+   "matched control"
   ],
   "validation": {
-   "date": "2026-12-25",
+   "date": "2026-12-30",
    "verdict": "not applicable",
-   "notes": "The key and the text are the Bureau's; no fitted key to test."
+   "notes": "The key and the texts are the Bureau's; no fitted key to test. Cyphersolver lang.lm has no built-in Russian character model for docs/_validate.py; 200-shuffle controls are provided in controls.py and controls.tsv (1/201 on every telegram and unglossed slice)."
   },
   "credits": [
    {
@@ -178,24 +389,57 @@
     "date": "2026-12-23",
     "note": "Catalogue 9582, and the match of cipher, key and typed text.",
     "source": "research/hunt_2026-12-23/wbh_z1"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Polish Cipher Bureau (Rupniewski, Lt Jan Kowalewski): interlinear glosses on CAW-WBH I.301.8.655/5 and Russian texts of Zarnica Nos. 1, 2, 4, 7, 9 in I.301.8.649/6, PDF pp. 61-62, 64, 69, 71, 72.",
+    "source": "https://web.archive.org/web/20200703172739id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_649_6.pdf#page=61"
+   },
+   {
+    "who": "vandergalien",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "AI-assisted transcriptions of the five Zarnica cipher telegrams in CAW-WBH I.301.8.655/5, match to I.301.8.649/6, correction of pairs 07 and 19, and recovery of 13 added pairs (directed workflow; not a human reading check)."
    }
   ],
   "provenance": "mixed",
   "gaps": [
    {
-    "item": "Two key values rest on the typed text of this telegram",
+    "item": "Two key values (36, 71) rest on the typed text of no. 3101",
     "blocker": "no-key-material",
-    "detail": "36 and 71; the five other telegrams of pull request #5487 have no whole word with them."
+    "detail": "36 and 71; the five other telegrams in texts/ have no whole word with them."
    },
    {
-    "item": "Repaired groups and broken digits",
+    "item": "No. 3101: repaired groups and broken digits",
     "blocker": "workable",
     "detail": "PDF p. 38 agrees with the transcription; compare pp. 37 and 39 of I.301.8.653 part 4."
    },
    {
-    "item": "Groups lost to interference and two broken pairs",
+    "item": "No. 3101: groups lost to interference and two broken pairs",
     "blocker": "illegible",
     "detail": "No second reception known."
+   },
+   {
+    "item": "Pair 37 (sole remaining open cell of the 100-pair Zarnica table)",
+    "blocker": "no-key-material",
+    "detail": "Occurs only twice in the surviving 655/5 corpus, both on p. 25 (ВЫЕ[37]ЕТ and КРЕМЕН[37]АЧУГГ, omitted or repaired in 649/6); no second reception or other Zarnica sheet in 121 indexed CAW volumes attests 37."
+   },
+   {
+    "item": "Single-telegram pairs 46 (ПИ on no. 9) and 76 (Э on no. 4)",
+    "blocker": "no-key-material",
+    "detail": "46 and 76 are glossed by the Bureau on p. 25 L01 ('ка пи') and p. 19 L10 ('Э то') respectively, but each stands in exact words on one telegram only and is kept out of the strict cross-telegram count."
+   },
+   {
+    "item": "Clipped radio openings on nos. 1, 2, 4, 9 and transmission garbles in received cipher groups (136 strict holes)",
+    "blocker": "illegible",
+    "detail": "Polish monitoring stations began recording mid-message on nos. 1, 2, 4, 9 and logged radio interference (przeszkody); all surviving receptions in 655/5 are transcribed and every figure disagreement with 649/6 is listed in conflicts.tsv."
+   },
+   {
+    "item": "Short unglossed Zarnica wire on CAW-WBH I.301.8.655/5 PDF p. 22 (2 May 1920, Odessa nr 0106)",
+    "blocker": "too-short",
+    "detail": "48 ungrouped pairs with parity damage and no Bureau text in 649/6; yields isolated words (ДОСТИГЛИ, ПЕРВЫМ) but ranks 3/201 against random key shuffles and is recorded in NOTES.md as unread."
    }
   ],
   "texts": [
@@ -222,6 +466,95 @@
      "date": "2026-12-25",
      "note": "Connected Russian from start to end, and it agrees in substance with the Bureau's typed text of 1920. 56 of 79 words stand as received (52 before issue #5488)."
     }
+   },
+   {
+    "doc": "no1", "reading_review": {"grade": "B", "by": "PR review of #5487 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole in Russian and English: Burov asks for Fomin as head of the Special Department. The sentences hold with several holes; 40 of 55 cipher words by the figures alone."},
+    "label": "Zarnica No. 1 (CAW 655/5 pp. 28-29; Bureau text 649/6 p. 72)",
+    "transcription": [
+     "texts/no1/transcription.txt",
+     "texts/no1/reception2_p32.txt",
+     "texts/no1/reception3_p33_34.txt"
+    ],
+    "decryption": "texts/no1/decryption.txt",
+    "reading": "texts/no1/reading.md",
+    "translation": "texts/no1/translation_en.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Nikolaev Provincial Cheka Chairman Burov asks RVS South-Western Front, Mantsev, and VChK Dzerzhinsky to appoint Fomin (formerly Shikevich's assistant in the VChK) to head the Special Department of the Naval Forces, leaving Ratsiborzhinsky as assistant.",
+    "cipher_words": 55,
+    "holes": 15,
+    "read_share": 0.727273,
+    "note": "Counts: (a) strict 40/55 (72.7%); (b) with contemporary text 40/55 (72.7%). Corrects Bureau date 17/VII.1920 on 649/6 p. 72 to May 1920 (nr 72/a maj 1920 on all three station sheets)."
+   },
+   {
+    "doc": "no2", "reading_review": {"grade": "B", "by": "PR review of #5487 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: a conflict over the handing over of files, and a request for an order to Izmailov. The beginning is lost; 20 of 25 cipher words by the figures alone."},
+    "label": "Zarnica No. 2 (CAW 655/5 p. 30; Bureau text 649/6 p. 71)",
+    "transcription": [
+     "texts/no2/transcription.txt",
+     "texts/no2/reception2_p21.txt"
+    ],
+    "decryption": "texts/no2/decryption.txt",
+    "reading": "texts/no2/reading.md",
+    "translation": "texts/no2/translation_en.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Burov reports to Mantsev in Kharkov on 22 May 1920 (no. 71/a) that refusal to hand over files risks a conflict because staff obey the incumbent, and asks for an order through the RVS South-Western Front to Izmailov.",
+    "cipher_words": 25,
+    "holes": 5,
+    "read_share": 0.8,
+    "note": "Counts: (a) strict 20/25 (80.0%); (b) with contemporary text 20/25 (80.0%)."
+   },
+   {
+    "doc": "no4", "reading_review": {"grade": "A", "by": "PR review of #5487 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: the Internal Guard units on the lower Dnieper lack guns, shells and cavalry. Connected Russian with scattered holes; 115 of 146 cipher words by the figures alone."},
+    "label": "Zarnica No. 4 (CAW 655/5 pp. 27, 35, 36, 16; Bureau text 649/6 p. 69)",
+    "transcription": [
+     "texts/no4/transcription.txt",
+     "texts/no4/reception2_p26_18_20.txt"
+    ],
+    "decryption": "texts/no4/decryption.txt",
+    "reading": "texts/no4/reading.md",
+    "translation": "texts/no4/translation_en.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Provincial Executive Committee Chairman Zalutsky warns South-Western Front, Egorov, and Stalin (27-28 June 1920, no. 462/3462) that VOKhR units holding the right bank of the Dnieper lack regular artillery, shells, cavalry, rations, and command for Petrenko's proposed left-bank incursion toward Perekop, and are fit only for partisan or auxiliary tasks.",
+    "cipher_words": 146,
+    "holes": 31,
+    "read_share": 0.787671,
+    "note": "Counts: (a) strict 115/146 (78.8%); (b) with contemporary text 123/146 (84.2%), closing 8 damaged-digit or single-telegram (76=Э) holes where figures do not disagree with 649/6 p. 69 or p. 19 gloss."
+   },
+   {
+    "doc": "no7", "reading_review": {"grade": "A", "by": "PR review of #5487 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: the order to try Izmailov for slander if his charges are not proved. Connected Russian, 23 of 24 cipher words by the figures alone."},
+    "label": "Zarnica No. 7 (CAW 655/5 pp. 37-38; Bureau text 649/6 p. 64)",
+    "transcription": [
+     "texts/no7/transcription.txt"
+    ],
+    "decryption": "texts/no7/decryption.txt",
+    "reading": "texts/no7/reading.md",
+    "translation": "texts/no7/translation_en.md",
+    "state": "read",
+    "language": "ru",
+    "summary": "VChK Special Department Deputy Chief Menzhinsky and Naval Forces Chief of Staff Gailis order Burov (24 June 1920, no. 1889 ch/22453) to commit Izmailov to the Revolutionary Military Tribunal for slander against Comrade Sevei if undocumented, and to send both Izmailov and Sevei to Moscow.",
+    "cipher_words": 24,
+    "holes": 1,
+    "read_share": 0.958333,
+    "note": "Counts: (a) strict 23/24 (95.8%); (b) with contemporary text 23/24 (95.8%). Cipher figures read СЕВЕЙ (87 52 25) twice, correcting 649/6 p. 64 СЕВЕСА."
+   },
+   {
+    "doc": "no9", "reading_review": {"grade": "B", "by": "PR review of #5487 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: report on captured couriers of Wrangel. Most sentences hold, but many names and some clauses are open; 217 of 301 cipher words by the figures alone."},
+    "label": "Zarnica No. 9 (CAW 655/5 pp. 23-25; Bureau text 649/6 pp. 61-62)",
+    "transcription": [
+     "texts/no9/transcription.txt"
+    ],
+    "decryption": "texts/no9/decryption.txt",
+    "reading": "texts/no9/reading.md",
+    "translation": "texts/no9/translation_en.md",
+    "state": "read in part",
+    "language": "ru",
+    "summary": "Burov reports to Ksenofontov at the VChK in Moscow (29 May 1920, no. 283/s) on interrogated Wrangel naval-intelligence couriers sent toward Petliura, Moscow, Kharkov, and Ekaterinoslav (Vladychenko, Vladkes, Klimenko, Kolomiets, Yakimovich, Kozhelyako, Tsyganenko, Puchkov), and in 10 unglossed closing lines absent from 649/6 warns of uprising plots via Galatz-Warsaw and a 20-man landing near Odessa aiming at Aleshki.",
+    "cipher_words": 301,
+    "holes": 84,
+    "read_share": 0.72093,
+    "note": "Counts: (a) strict 217/301 (72.1%); (b) with contemporary text 218/301 (72.4%). Restores biographies omitted on p. 24 and 10 unglossed closing lines on p. 25 past the end of 649/6 p. 62."
    }
   ]
  }

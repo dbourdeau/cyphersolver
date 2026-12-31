@@ -326,6 +326,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the image in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11965 p. 26",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11965, PDF p. 26",
+   "date": "1879-01-19",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Durango -> Mexico City",
+   "places": {
+    "from": "Durango",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11965 p. 27.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 77,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11965.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=26",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent.  Compared with the public scan in the review by an AI agent: all 77 numbers and the clear copy. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -396,8 +432,31 @@
    "what": "Repeated in the review by script: the tables give the decoded letters of the issue for every number, and the numbers learned in one telegram of a pair cover the other as the contributor states. The scans were not compared.",
    "result": "worked"
   },
-  {"date": "2026-12-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 295 tokens, 60 types, es-modern order 4: reading -2.342 per letter; random keys -6.844 (z 10.2); key annealed onto shuffled ciphertext best -3.279 (mean -3.37, z 14.0); annealer on the real text -2.998. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-29", "kind": "hypothesis", "technique": ["key matching"], "what": "Contributor (issue #4623, 28 December): 85 centavos and 1 centavos on p. 97 are verb marks, the participle (85cs, diaz1886) and the first person singular present (plata1879): recibido and hago. coms and cua re-read on the scans, numbers sure; for coms a gap in sending is proposed. Review: words.tsv merged, decode.py --check gives 130 of 151 cipher words from the keys, 19 from the clear copies, 2 open.", "result": "worked"}
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 295 tokens, 60 types, es-modern order 4: reading -2.342 per letter; random keys -6.844 (z 10.2); key annealed onto shuffled ciphertext best -3.279 (mean -3.37, z 14.0); annealer on the real text -2.998. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor (issue #4623, 28 December): 85 centavos and 1 centavos on p. 97 are verb marks, the participle (85cs, diaz1886) and the first person singular present (plata1879): recibido and hago. coms and cua re-read on the scans, numbers sure; for coms a gap in sending is proposed. Review: words.tsv merged, decode.py --check gives 130 of 151 cipher words from the keys, 19 from the clear copies, 2 open.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5576) run through the key by script: 13 of 14 cipher words straight from the key, 1 more from the clear copies, 0 not settled.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "already solved",
@@ -410,12 +469,44 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["contemporary decipherment", "statistical test"],
-  "validation": {"date": "2026-12-28", "model": "es-modern", "file": "validation_B.tsv", "tokens": 295, "types": 60, "tokens_per_type": 4.92, "score": -2.342, "nulls": {"random keys": {"n": 200, "mean": -6.844, "sd": 0.44, "max": -5.548, "z": 10.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.37, "sd": 0.073, "max": -3.279, "z": 14.0, "p": 0.1429}}, "power": -2.998, "verdict": "pass", "notes": "claimed per-occurrence score -2.342; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.998"},
-  "fraction_read": 0.9868,
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-28",
+   "model": "es-modern",
+   "file": "validation_B.tsv",
+   "tokens": 295,
+   "types": 60,
+   "tokens_per_type": 4.92,
+   "score": -2.342,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.844,
+     "sd": 0.44,
+     "max": -5.548,
+     "z": 10.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.37,
+     "sd": 0.073,
+     "max": -3.279,
+     "z": 14.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.998,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.342; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.998"
+  },
+  "fraction_read": 0.9879,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 149 of 151 cipher words; 130 straight from the key, 19 with a slip from the clear copies, 2 not settled.",
+  "fraction_read_source": "decode.py --check: 149 of 151 cipher words (130 straight from the key, 19 with a slip from the clear copies), and decode_11965.py: 14 of 14 (13 and 1): 163 of 165.",
   "provenance": "contributed",
   "credits": [
    {
@@ -437,6 +528,25 @@
     "role": "key or decipherment used",
     "note": "Clear copies of the ministry (11738 p. 59, 11738 p. 63, 11738 p. 98, 11738 p. 101, 11738 p. 111, 11738 p. 115, 11738 p. 132, 11738 pp. 174-175, 11739 p. 145).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11738.pdf#page=59"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (11965 p. 27)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "The telegram(s), the readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5576"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5576"
    }
   ],
   "texts": [
@@ -646,6 +756,29 @@
      "reader_kind": "model",
      "date": "2026-12-28",
      "note": "Read in Spanish: clear and cipher together. 8 of 9 cipher words straight from the key, 1 with a slip in the numbers from the clear copy, 0 not settled. Not compared with the scan. No person has checked it."
+    }
+   },
+   {
+    "doc": "11965 p. 26",
+    "label": "19 January 1879, Flores: who is in the plot",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11965.txt",
+    "decryption": "decryption_11965.txt",
+    "reading": "reading_11965.md",
+    "reading_section": "## 19 January 1879, Flores: who is in the plot",
+    "translation": "translation_11965.md",
+    "summary": "He will take precautions; he thinks that Tomás Borrego is in agreement with Caamaño and Sánchez Rivera.",
+    "cipher_words": 14,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "13 of 14 cipher words straight from the key, 1 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5576 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: all 77 numbers and the clear copy. No person has checked it."
     }
    }
   ],

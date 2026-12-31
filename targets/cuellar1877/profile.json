@@ -38,6 +38,41 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Compared with the scan in the review: no difference. No person has checked it."
    }
+  },
+  {
+   "id": "9920 p. 24",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF p. 24",
+   "date": "1878-04-02",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Matamoros -> Mexico City",
+   "places": {
+    "from": "Matamoros",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 157,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_9920.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=24",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent.  Compared with the public scan in the review by an AI agent: all 157 numbers. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -101,9 +136,54 @@
    "what": "Repeated in the review by script: 25 of 29 cipher words straight from the key, 2 with a slip settled by the clear copies, 2 not settled. Compared with 1757 key files of the repository, none fits. All numbers compared with the scan (11685 pp. 87-88): no difference.",
    "result": "worked"
   },
-  {"date": "2026-12-27", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 154 tokens, 29 types, es-modern order 4: reading -2.446 per letter; random keys -6.364 (z 5.9); key annealed onto shuffled ciphertext best -2.957 (mean -3.142, z 4.1); annealer on the real text -2.899. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-27",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 154 tokens, 29 types, es-modern order 4: reading -2.446 per letter; random keys -6.364 (z 5.9); key annealed onto shuffled ciphertext best -2.957 (mean -3.142, z 4.1); annealer on the real text -2.899. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5578) run through the key by script: 19 of 29 cipher words straight from the key, 0 more from the clear copies, 10 not settled.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-27", "model": "es-modern", "file": "validation.tsv", "tokens": 154, "types": 29, "tokens_per_type": 5.31, "score": -2.446, "nulls": {"random keys": {"n": 200, "mean": -6.364, "sd": 0.66, "max": -4.436, "z": 5.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.142, "sd": 0.169, "max": -2.957, "z": 4.1, "p": 0.1429}}, "power": -2.899, "verdict": "pass", "notes": "claimed per-occurrence score -2.446; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.899"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-27",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 154,
+   "types": 29,
+   "tokens_per_type": 5.31,
+   "score": -2.446,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.364,
+     "sd": 0.66,
+     "max": -4.436,
+     "z": 5.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.142,
+     "sd": 0.169,
+     "max": -2.957,
+     "z": 4.1,
+     "p": 0.1429
+    }
+   },
+   "power": -2.899,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.446; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.899"
+  },
   "class": "already solved",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -114,7 +194,10 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["contemporary decipherment", "statistical test"],
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
   "fraction_read": 0.931,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -140,6 +223,20 @@
     "role": "key or decipherment used",
     "note": "Clear copy in the same files (11685 p. 89).",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11685.pdf#page=89"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "The telegram(s), the readings. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5578"
    }
   ],
   "texts": [
@@ -166,6 +263,29 @@
      "date": "2026-12-28",
      "note": "Read in Spanish: clear and cipher together. 25 of 29 cipher words straight from the key, 2 with a slip in the numbers from the clear copy, 2 not settled. Compared with the scan by an AI agent: no difference. No person has checked it."
     }
+   },
+   {
+    "doc": "9920 p. 24",
+    "label": "2 April 1878, Cuéllar: the Restorers will cross the river",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription_9920.txt",
+    "decryption": "decryption_9920.txt",
+    "reading": "reading_9920.md",
+    "reading_section": "## 2 April 1878, Cuéllar: the Restorers will cross the river",
+    "translation": "translation_9920.md",
+    "summary": "Two hundred Lerdists on Texan ground are about to cross; he needs horses and orders.",
+    "cipher_words": 29,
+    "holes": 10,
+    "read_share": 0.655,
+    "note": "19 of 29 cipher words straight from the key, 10 not settled.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5578 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: the sense is clear, with gaps or doubtful words. Compared with the public scan in the review by an AI agent: all 157 numbers. No person has checked it."
+    }
    }
   ],
   "notes": "No image in the repository; the scans are linked.",
@@ -174,6 +294,11 @@
     "item": "villas espresadas",
     "blocker": "no-key-material",
     "detail": "Slips in the numbers; the clear copy has a gap here. The sense gives the words."
+   },
+   {
+    "item": "9920 p. 24: 10 of 29 cipher words",
+    "blocker": "no-key-material",
+    "detail": "one or two wrong or unknown numbers in each and no clear copy; the sense gives most of them."
    }
   ]
  }

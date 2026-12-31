@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "target": "hallesches1868",
+ "title": "\"I can't today\": a number notice signed F. in Hallesches Tageblatt, 16 June 1868",
+ "documents": [
+  {
+   "id": "1868-06-16",
+   "read": "read",
+   "shelfmark": "Hallesches Tageblatt (Halle an der Saale), 16 June 1868, p. 3 (Universitäts- und Landesbibliothek Sachsen-Anhalt, Halle)",
+   "year": 1868,
+   "date": "16 June 1868",
+   "country": "Germany (Prussia, Province of Saxony)",
+   "route": "F. -> unnamed recipient",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice, and none found elsewhere (contributor's search, 30 December 2026)."
+   },
+   "length": {
+    "tokens": 28,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1868-06-16.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://opendata2.uni-halle.de/iiif-imgsrv/e648576a-c112-4945-ab18-a91924b50397/!2!12!75!44!127544161008700519307565568144525464546/1880,2860,1080,260/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by AI agents of the contributor, the second without key or text (issue #5593). The image server of the library (opendata2.uni-halle.de) gave error 502 at every try on 30 December 2026, so the review could not compare the numbers with the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Numbers for letters: Each number stands for one letter, in no order that can be seen. Fifteen letters occur.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "separator symbol",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The contributor found no reading in the paper, on Klaus Schmeh's blog or by web search (30 December 2026). The review searched this repository and the web briefly and found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jacob Houtrouw set the task and sent the result; AI agents searched, copied, solved and wrote it up. No person has compared the reading with the scan.",
+  "tools": [
+   "search of machine text of German newspapers (storytracer/German-PD-Newspapers and the German newspaper portal)",
+   "derive_key.py (this folder, written for the review)",
+   "decode.py (this folder)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (contributor, as stated in issue #5593)",
+   "AI agent (review for the maintainers)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Search of the machine text of German newspapers for runs of small numbers or shifted letters found the notice (contributor, issue #5593).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Copied twice from the scans by AI agents of the contributor. The image server of the library (opendata2.uni-halle.de) gave error 502 at every try on 30 December 2026, so the review could not compare the numbers with the scan.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "The review looked for the key again from the cipher text alone (derive_key.py: simulated annealing over all one-to-one alphabets, with nothing given but the word divisions) and got the contributor's key, but for one to three letters.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py: 5 of 6 cipher words exactly as the key gives them, every other word marked.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 28 tokens, 15 types, de-modern order 4: reading -1.683 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "first_break": true,
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the numbers alone (contributor), and found again by the review with derive_key.py.",
+  "key_evidence": "5 of 6 cipher words give German with one key. ",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8333,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 6 cipher words match the key (decode.py --check).",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "houtrouw",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "Jacob Houtrouw (writing as Jake Tschakka), with Claude Opus 5.6: search, transcription, key, reading and translation (issue #5593).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5593"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "morgen: 1 word",
+    "blocker": "too-short",
+    "detail": "its first four letters (18, 22, 23, 17) occur nowhere else; the pattern also fits other words, and only the sense gives \"morgen\""
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1868-06-16",
+    "label": "Hallesches Tageblatt (Halle an der Saale), 16 June 1868, p. 3",
+    "transcription": "transcription_1868-06-16.txt",
+    "decryption": "decryption_1868-06-16.txt",
+    "reading": "reading_1868-06-16.md",
+    "translation": "translation_1868-06-16.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.8333,
+    "cipher_words": 6,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "F. cannot come today, but tomorrow evening.",
+    "note": "5 of 6 cipher words exactly as the key gives them.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5593 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "One short sentence that such notices say. Five of six words are fixed by the numbers; \"morgen\" has four letters that occur nowhere else and is counted as a hole (floor used)."
+    }
+   }
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "model": "de-modern",
+   "file": "validation.tsv",
+   "tokens": 28,
+   "types": 15,
+   "tokens_per_type": 1.87,
+   "score": -1.683,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.683; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}
