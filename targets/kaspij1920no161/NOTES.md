@@ -34,3 +34,9 @@ Status: decoded, not read (`6 / 11 = 54.5%` exact words under published `targets
 - [x] key-rebuild: Kept the published `kaspij1920` key unchanged; additional values are withheld pending a separate evidence-backed proposal to `targets/kaspij1920/`.
 - [x] retry: Re-verified all cipher groups against the published table with `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Companion Polish Cipher Bureau translation files (`I.301.8.655/1-3`, `I.301.8.632`) and physical archive inspection remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [CAW-WBH, I.301.8.665/2, p. 64, 30 December 1920](https://www.ww1ciphers.com/m/15214) (his count: 28 of 28 (deciphered)). 100% of his words stand without brackets; our key on our transcription gives 60% letter for letter. The folder has a stricter count of its own (a word on a rare, probable or corrected cell is a hole), which its replay holds the profile to. State kept (decoded, not read).

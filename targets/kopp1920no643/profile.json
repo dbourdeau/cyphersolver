@@ -116,6 +116,12 @@
       ],
       "what": "Verified bidirectional cell replay (docs/_replay.py --check, 0 unmarked differences), 100-trial equal-budget SA refit control (z = 61.85, 0/100), and 2,000-permutation Russian diplomatic lexicon control (0/2000).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -173,7 +179,13 @@
         "doc": "11179",
         "label": "Catalogue 11179 · 1920-12-03 · Viktor Kopp / Zinovii Grzhebin / Jakob Reich (Berlin via Nauen) → Georgy Chicherin (Moscow)",
         "state": "read in part",
-        "reading_review": {"grade": "B", "by": "PR review of #2928 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-24", "note": "Three connected Russian messages (Grzhebin, Kopp, Reich). 50 of 77 words exact, the rest repaired in brackets."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2928 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-24",
+          "note": "Three connected Russian messages (Grzhebin, Kopp, Reich). 50 of 77 words exact, the rest repaired in brackets."
+        },
         "clear_markup": ">",
         "language": "ru",
         "transcription": [
@@ -196,6 +208,14 @@
         "role": "solution",
         "date": "2026-12-19",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/2616",
+        "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): Kopp, Berlin, to Chicherin, Moscow, 3 December 1920 (https://www.ww1ciphers.com/m/2616): \"Modern decryption by Feng-Yi Wang ([Cyphersolver pull request 2928]) and George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ]
   }

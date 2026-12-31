@@ -102,3 +102,9 @@ shasum -a 256 -c SHA256SUMS.txt
 Craig Vander Galien, key match and proposed reading. Daniel Bourdeau located the document and the parallel to 974. Credit to TsDAHOU for the scans, to the compilers of Елена and the unidentified contemporary decipherer of 974, to the previous Kyiv transcribers, and to tttzqw, Gemini 4 Carbon and Wikipedia contributors for the Russian sample in stomoniakov1921. The adapter and Cyrillic escapes follow kravtsov1919, kwadrat1921, kubaniec1920 and trud1920.
 
 AI disclosure. OpenAI Codex transcribed the images, compared keys, interpreted the texts, translated the reading and ran the tests. Google Gemini supplied a blind transcription, the archival lookup audit and matched controls. All model reviews were internal.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Cavalry division headquarters to Organizational Bureau of the Central Committee, Moscow, 10 November 1919](https://www.ww1ciphers.com/m/4022) (his count: deciphered). 44% of his words stand without brackets; our key on our transcription gives 44% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

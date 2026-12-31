@@ -114,3 +114,9 @@ Transcription, key, readings and translation by tox5tox5, with Claude Opus, CC B
 CEHM's public viewer, no login; linked, not copied: [15130](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/3/15130/CDLIV.2a.1900.3.15130.0001.jpg) (pages 1 to 4), [15131](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1900/3/15131/CDLIV.2a.1900.3.15131.0001.jpg). 1906: [98](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/98/CDLIV.2a.1906.3.98.0001.jpg), [99](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/99/CDLIV.2a.1906.3.99.0001.jpg), [101](https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1906/3/101/CDLIV.2a.1906.3.101.0001.jpg). The others are in `profile.json`.
 
 `profile.json` says `mixed`: `_check_profile.py` refuses `contributed` when our only credit is the transcription (precedent `baluze1709`). If that puts the folder in the wrong place in the paper data, please change it.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [José Y. Limantour to General Bernardo Reyes, 14 August 1900](https://www.ww1ciphers.com/m/4182) (his count: 81 of 83 (deciphered)). All but one of his words come out of our decryption, but 13 of the 32 cipher words rest on values taken from the context of this same telegram, and 507 and 551 are open. Read in part is kept.

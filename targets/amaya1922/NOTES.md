@@ -76,3 +76,9 @@ This is what the letters say; it was not checked against other sources.
 
 ## Images
 CEHM's public viewer, no login. The page says "Todos los derechos reservados". The scans are linked, not copied; no image is in the repository.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Arturo A. Amaya, Havana to Guillermo Rosas jr., New Orleans, 5 July 1922](https://www.ww1ciphers.com/m/15769) (his count: deciphered). 100% of his words stand without brackets; our key on our transcription gives 28% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

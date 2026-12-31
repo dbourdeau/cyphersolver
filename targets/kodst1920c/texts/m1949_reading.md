@@ -1,0 +1,7 @@
+# Warsaw to Gdańsk and Berne, 28 September 1920 (Gdańsk), 6 October 1920 (Berne) (No. 44901)
+
+Wobec nowych [...] zgłoszonych przez bolszewików w [Rydze] należy [...] w […ach] […ych] wobec przedstawicieli wszystkich państw stanowisko następujące: 1) [Warunki] te są […n…] [nie…] […pe…k…] […ą] […ch] u wojennego [sowietów]. 2) […ienie] [jakichkolwiek] [...], [mające] [...] [ważność] tylko na dni 10, jest bezczelnym i [nie…owanym] [...] [na…] szantażem. Inops [...] uzupełniającym wyraźnie, że o […nym] pokoju, a zwłaszcza pokoju porozumienia z [sowietami], […y] być nie może. [Z…emną] [...] [...] z [jak…] [cof…y] się Sowiety ze [swoich] warunków mińskich, […ją] [...] możność wycofania [...] po dniach 10 z [...] [w…ych] obecnie. Stanowisko tego […u] jest […niane] przez Naczdow jako uniemożliwiające [...] poważne rokowania. Mutina. 3) [Należy] atakować na [...] linji zachowania się przedstawicieli [sowietów], […ując] nasze […e] i [...] jednak [...] [...] [...] [...] w Mińsku jak i w [Rydze], oraz [cy…ne] [zmian…] […n] od powodzenia […nego] strony [zależej]. [2…tując] powyższem, proszę podawać w wątpliwość [...] [...] [osiągniętego] w tych […ach] w […ju].
+
+## Source
+
+https://www.ww1ciphers.com/m/1949. Modern decryption by George Lasry, December 2026, with the code table of Craig Vander Galien (Cyphersolver kodst1920). [ ] = open, supplied, or not confirmed by the check described in NOTES.md. 

@@ -27,3 +27,9 @@ Status: attempted, open. Decoded, not read, under unchanged frozen 25-column SAL
 - [x] siblings: `salambo1920no462` (same key) compared.
 - [ ] retry: a second reading of the groups on PDF pp. 98-99 against the scan, above all rows 1-7.
 - [ ] print: British HW 12 or another Polish reception of radiogram 700 not searched.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Viktor Kopp, Berlin, to Georgy Chicherin, Moscow, 9 December 1920](https://www.ww1ciphers.com/m/15303) (his count: 117 of 117 (deciphered)). 38% of his words stand without brackets; our key on our transcription gives 19% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

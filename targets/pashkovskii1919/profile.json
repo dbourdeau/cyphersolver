@@ -138,6 +138,12 @@
       "kind": "verification",
       "what": "Statistical validation (docs/_validate.py) with the Russian adapter, all proposals and all positions. The whole-letter score beats all six shuffled refits. The fabricated control was underdetermined.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 1 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -203,6 +209,14 @@
         "role": "key or decipherment used",
         "date": "2026-12-14",
         "note": "The Russian corpus (Wikipedia contributors and tttzqw / Gemini 4 Carbon) used to fit and score the key."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/4294",
+        "note": "First or fuller readings on the WWI Cipher Repository of 1 message(s): P. Pashkovskii to Rozan and Drobin, 1919 (https://www.ww1ciphers.com/m/4294): \"Modern decryption by Craig Vander Galien ([Cyphersolver pashkovskii1919], 14 December 2026); reading completed by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "fraction_read": 0.428571,

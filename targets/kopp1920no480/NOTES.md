@@ -42,3 +42,9 @@ Run `python3 targets/kopp1920no480/replay.py`, `python3 docs/_replay.py kopp1920
 - [x] key-rebuild: verified mechanical replay (`replay.py`, `docs/_replay.py kopp1920no480 --check`) and fixed-order permutation control (`control.py`); column-by-column refinement remains `workable`.
 - [x] retry: re-checked overstruck groups and alignment edits on CAW-WBH I.301.8.660 part 1, PDF p. 19; remaining open spans marked `workable` and status set to `decoded, not read`.
 - [ ] physical: archival Moscow/Berlin file copy not consulted (`workable` stream and column-order checks take priority).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 12 November 1920](https://www.ww1ciphers.com/m/15184) (his count: 89 of 89 (deciphered)). 32% of his words stand without brackets; our key on our transcription gives 20% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

@@ -33,3 +33,9 @@ The editorial ledger contains **18 direct, one restored and one open lexical spa
 ## Credit
 
 Daniel Bourdeau’s catalogue project identified the exact witness and its clear routing. Polish interception staff preserved the Warsaw copy. Andrew Beling with AI agents contributed the frozen manuscript transcriptions, the ciphertext-only rank, and the bilingual provisional edition. The name and trade context have parallels in other Lezhava traffic. [Earlier work and scope](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Chicherin, Moscow, to Kopp, Berlin, 3 November 1920](https://www.ww1ciphers.com/m/2756) (his count: deciphered). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).

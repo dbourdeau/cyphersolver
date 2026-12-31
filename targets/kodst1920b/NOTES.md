@@ -96,3 +96,7 @@ At 60% or more but still decoded, not read: 7028 (three of its four sentences br
 | 6421 | R148 | [m/1463](https://www.ww1ciphers.com/m/1463) | 66 / 130 | 75 / 125 (0.600) | read in part |
 
 The requests for his other Kod St I telegrams that raised nothing by this count, and the reason for each, are in `research/ww1ciphers_lasry_2026-12-31/ledger.md`.
+
+## More messages from George Lasry's requests of 31 December 2026
+
+The 181 Kod St I telegrams of that list that neither this folder nor its sibling holds are in [targets/kodst1920c](../kodst1920c/NOTES.md), in George Lasry's reading, with every value compared with `targets/kodst1920/key.tsv`. They are not counted here.

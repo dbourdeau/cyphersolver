@@ -47,3 +47,9 @@ Run `python -B targets/kopp1920no551/replay.py` to reconstruct the stream from t
 ## Credit
 
 Andrew Beling, with AI agents, directed the transcription and partial decipherment. Sol high produced the fit and the source work. A separate Sol high reader froze the Russian segmentation and then checked its projection and selected image positions. Daniel Bourdeau and Cyphersolver identified and catalogued this dispatch. The reception form names Swoboda and Wolfówna in service roles. Those names on the form supply no evidence of a period decipherment. Marek Grajek documented the collection, and Michael Peterson described the historical system. Craig Vander Galien and collaborators read separate Kopp witnesses, which contributed comparison orders and example texts. The Stomoniakov work by tttzqw with Gemini 4 Carbon supplied the solver precedent, frozen Russian Wikipedia material and transliteration model. [Prior art and source credits](PRIOR_ART.md)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 23 November 1920](https://www.ww1ciphers.com/m/2764) (his count: deciphered). 61% of his words stand without brackets; our key on our transcription gives 61% letter for letter. State kept (read in part).

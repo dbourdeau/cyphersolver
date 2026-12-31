@@ -79,3 +79,9 @@ With the exact words of our provisional readings, 58 of an estimated 163 words o
 sentences throughout. profile.json records the counts; the class is unchanged. His reading, made independently on a
 1,000-cell frame for 467 and a 993-cell frame for 313, agrees with ours wherever both are exact. That supports the
 order but not the 990-cell layout of 313. [Verification](lasry_verification.md) · [Rows](lasry_verification.tsv)
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 11 November 1920](https://www.ww1ciphers.com/m/15316) (his count: 199 of 199 (deciphered)). 42% of his words stand without brackets; our key on our transcription gives 32% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

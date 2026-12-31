@@ -47,3 +47,9 @@ The edition credits **13 direct words of 38** in the fitted reading. The 22 rest
 - [x] print — Reviewed the existing exact-serial catalogue vetting and recorded its limits in [Prior art](PRIOR_ART.md).
 - [x] key-rebuild — Compared both body hypotheses, screened widths, and extended the conditional fit with matched shuffled controls.
 - [x] retry — Replayed the separately collated stream and checked word-level alternatives without promoting contextual repairs to exact words.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Kopp, Berlin, to Chicherin, Moscow, 7 December 1920](https://www.ww1ciphers.com/m/2767) (his count: deciphered). 40% of his words stand without brackets; our key on our transcription gives 40% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

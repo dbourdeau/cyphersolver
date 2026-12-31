@@ -207,22 +207,35 @@
   {
    "date": "2026-12-23",
    "kind": "sibling key",
-   "technique": ["plaintext matching", "key matching"],
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
    "what": "joaocpst-code (issue #3316): telegrams of March to May 1910 in the same code (PT/TT/CAM/M05, M07, M08) have the words written above the groups; 358 values, of which 29 of the 83 five-figure groups here take one.",
    "result": "partial"
   },
   {
    "date": "2026-12-23",
    "kind": "verification",
-   "technique": ["key matching"],
+   "technique": [
+    "key matching"
+   ],
    "what": "Maintainers' review: 17 of the 22 values used here seen on images of M05 and M07. 109 of 113 neighbouring pairs on one page of the table share the first letter, against at most 16 in 300 shuffles. 29773 corrected to 27773.",
    "result": "worked"
   },
   {
    "date": "2026-12-24",
    "kind": "verification",
-   "technique": ["key matching"],
+   "technique": [
+    "key matching"
+   ],
    "what": "joaocpst-code confirmed three corrections of the review on the images of M07: 60548 subdividir, 04025 talvez conheça, 35508 confidencial (new). 359 values; 109 of 114 neighbouring pairs share the first letter; still 29 of 83 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
    "result": "worked"
   }
  ],
@@ -246,7 +259,7 @@
   "credits": [
    {
     "who": "lccompany",
-    "role": "solution",
+    "role": "historical research",
     "note": "attempt recorded: telegrams transcribed and analysed (repeats, shared groups, Sabugosa's code tried); no reading",
     "date": "2026-10-27"
    },
@@ -267,6 +280,22 @@
     "role": "key or decipherment used",
     "note": "359 code values from glossed telegrams of 1910 in PT/TT/CAM/M05, M07 and M08 (issue #3316)",
     "date": "2026-12-23"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/4218",
+    "note": "First or fuller readings on the WWI Cipher Repository of 2 message(s): Bussaco to Pena, Sintra, 2 August 1910 (https://www.ww1ciphers.com/m/4218): \"Partial modern decryption by João Costa, with his table of code values ([Cyphersolver issue 3316], 23 December 2026); further groups read by George Lasry, December 2026\"; Bussaco to Pena, Sintra, 8 August 1910 (https://www.ww1ciphers.com/m/4216): \"Partial decoding by João Costa, with his table of code values ([Cyphersolver issue 3316], 23 December 2026); further groups read by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-23",
+    "covers": "m0021 and m0015, partial decoding",
+    "source": "issue #3316",
+    "note": "Partial decoding with his table of code values; further groups read by George Lasry."
    }
   ],
   "gaps": [

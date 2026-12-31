@@ -41,3 +41,9 @@ Transmitted by Viktor Kopp in Berlin to Georgy Chicherin in Moscow (14 December 
 - [x] key-rebuild — Verified exact ragged column heights (`divmod(533, 15)`) and zero-modification transfer of `[6, 8, 0, 4, 1, 10, 11, 12, 3, 7, 13, 9, 14, 5, 2]` across two 5,000-trial controls (`z = 9.87` and `z = 10.69`).
 - [x] retry — Re-inspected high-resolution 2.0x page renders line-by-line to verify short groups, line-break joins, Kurrent diacritics, and overstrikes without promoting contextual restorations to exact words.
 - [ ] physical — Outgoing/incoming Moscow NKID file copies (AVP RF / RGASPI) and TNA HW 12 intercepts remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Viktor Kopp to Georgy Chicherin, 14 December 1920](https://www.ww1ciphers.com/m/15178) (his count: 107 of 107 (deciphered)). 28% of his words stand without brackets; our key on our transcription gives 28% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

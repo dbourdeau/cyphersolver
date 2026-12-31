@@ -54,3 +54,9 @@ Key of the letters and reading: Brice Dudout (PR #3176). Key of the figures: Tar
 - Image 104, "from 4-5": with the figure key it is "from 4 to 3". Either hours are in plain figures or the place is misread - blocker: workable; a look at the scan.
 - Boat numbers on images 96 and 139 are not matched to known boats - blocker: workable.
 - Images 132 and 139: three lines and one figure that the contributor of issue #5175 sees on the scans are not in `transcription.txt` - blocker: workable; the IISG image server did not answer on 29 December 2026.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [IISG, ARCH01038, inventory 743, names and addresses, December 1907](https://www.ww1ciphers.com/m/5305) (his count: 470 of 533 (deciphered)). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).

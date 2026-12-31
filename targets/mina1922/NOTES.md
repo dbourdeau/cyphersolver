@@ -52,3 +52,9 @@ Pablo Ariza, as "Juan Espinosa", to Félix Díaz, 16 November 1922 to 2 June 192
 - [x] key-rebuild: recovered all 31 attested symbol values directly from ciphertext-only contextual cribs (`la Junta`, `jefe de aviacion`, `movimiento armado`, `felicistas`) and verified zero unassigned codes
 - [x] retry: re-checked both 1-token encipherer slips (`L12 ca[t]olicos` and `L13 Crisoforo [O]campo`) on zoomed crops (zoomed crop p2_spans_L11_L15.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)), keeping both explicitly marked (`unmarked 0 (0.0%)`)
 - [n/a] physical: the high-resolution CEHM-Carso typewritten scans are sharp and fully legible throughout
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Pablo Ariza, Mexico City, to J. Jackson, New Orleans, 2 November 1921](https://www.ww1ciphers.com/m/3384) (his count: none given). Not held here before. His reading, copied; it is not replayed here, not a document of profile.json and not in our counts.

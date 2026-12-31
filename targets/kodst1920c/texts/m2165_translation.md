@@ -1,0 +1,7 @@
+# Warsaw to Helsingfors, 25 January 1920 (No. 1361/II): English
+
+For the information of the minister […] […]: the present line […] […] […] by our troops runs: east of […], between […] Łodzi and […] […], Ta[…]gina, Kukuzi[…], […] […], Szeregozele, Szyrwinty, Stok[…]ki, […]ara. […] This line was recognised by the […] as the line […] […] on the basis of the agreement concluded on 26/7 by General […]za-[…] […] with the Lithuanian command. […] The […] line could not be accepted by the Supreme Command […] […] the line Wilno–Dźwińsk, which is indispensable to us in view of the operations against the Bolsheviks on the Dvina. Since 1 January the Lithuanians […] constantly […] attacks on our outposts, also on this line; larger […] were carried out on 12/1 by a detachment of […] […] […] men against our outpost at Owanty – […] […] Plauwucianach. Dirus. On 15/1 against the outpost at Stok[…]ki – […] […] the outpost. On 19/1 a delegation of […] […] […] […] for help because of […] by Lithuanian […] in the area […] […] against the Polish population. […] […] the whole […] […] […] […]. In addition the Supreme Command receives reports of […] large […] forces in the […] […] […]ar–Pol[…]–[…]a. […] Cula. […] of the Lithuanian troops is being made […] […] to war with the Poles for the capture of Wilno. This must be […] as […] cooperation with the Bolsheviks and the Germans.
+
+## Source
+
+https://www.ww1ciphers.com/m/2165. The translation is of the full text there; it also renders words that stand in square brackets in our copy of the reading.

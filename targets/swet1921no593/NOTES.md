@@ -86,3 +86,9 @@ Every group was checked directly on zoomed native crops of `CAW-WBH I.301.8.660/
 - [x] prior art: Order `028` is absent from `pool.tsv`, `catalogue.tsv`, `orders.tsv`, and all open GitHub issues/PRs. David Oranchak's Dec 21, 2026 blog page listed `#9173` as `read` under `new 028 (9173)` with an English summary, together with the complete order, the transcribed groups and the undivided literal output, but without a word-divided Russian reading or a PR (disclosed honestly with `first_break: false`). Cross-referenced against `targets/brodowski1921no582` (`..., 5, 2` variant) and our companion `targets/swet1921no725` (`#12697` / `#9187`, `..., 2, 5` variant).
 - [x] siblings: directly continues dispatch `592` (`#6253`) and shares exact Order `028` `(..., 2, 5)` with `targets/swet1921no725` (`#12697` / `#9187`).
 - [x] film/scan check: every group directly audited on zoomed native crops of `CAW-WBH I.301.8.660/1 p. 34`, identifying visual correction `L04 g10 = 71173`.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Stefan Brodowski, Berlin, to Georgy Chicherin, Moscow, 1 July 1921](https://www.ww1ciphers.com/m/2630) (his count: deciphered). 78% of his words stand without brackets; our key on our transcription gives 60% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (read in part).

@@ -34,3 +34,9 @@ Status: decoded, not read (`10 / 31 = 32.3%` exact words under published `target
 - [x] key-rebuild: Kept the published `kaspij1920` key unchanged; additional values are withheld pending a separate evidence-backed proposal to `targets/kaspij1920/`.
 - [x] retry: Re-verified all cipher groups against the published table with `0.0%` unmarked differences on `docs/_replay.py --check`.
 - [ ] physical: Companion Polish Cipher Bureau translation files (`I.301.8.655/1-3`, `I.301.8.632`) and physical archive inspection remain unconsulted offline.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Sobolew and Commissar Aweczin, CAW-WBH, I.301.8.665/3, p. 99, 3 December 1920](https://www.ww1ciphers.com/m/2984) (his count: 80 of 91 (deciphered)). 78% of his words stand without brackets; our key on our transcription gives 47% letter for letter. The rest depends on corrections or values we do not have from our own copy. State kept (decoded, not read).

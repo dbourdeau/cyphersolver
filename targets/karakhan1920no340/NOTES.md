@@ -48,3 +48,9 @@ Re-collating all 156 groups against 6000×9300 px renders of `I_301_8_660_6.pdf`
 - **Barred `ū` (`u`) vs unbarred `n`**: the clerk places a macron over `u` (`bviku`, `iskus`, `bruii`, `mngtu`, `uioey`, `truer`, `lpaut`, `dsdui`, `auvbe`, `xaput`, `etgtu`, `vaxun`) while writing unbarred `n` (`eaixm`, `lrenv`, `evtnh`, `elnmy`, `nnsoe`, `nxtov`, `onusn`, `nlreq`, `nsxoi`, `spnns`, `dotnn`, `bdsrn`, `xlepn`, `nhnea`, `todns`, `nlpei`, `oxnot`, `nixyn`, `ucacn`, `iipnn`, `nrrot`, `akpen`, `nnore`, `nttom`, `enhxi`, `nbmtb`, `nrezo`, `teona`, `ntpsy`, `ogxnq`, `rnlap`, `oiozn`).
 - **Open-arch cursive `h` vs closed `b`, cursive `k`/`l`, 3-hump `m`, unlooped `c`, tailed `q`**: resolved `edioh`, `evtnh`, `aphmo`, `htmoe`, `atceo`, `anetc`, `imtry`, `ilvoh`, `bxhis`, `oethi`, `byhsr`, `pchse`, `tbxlh`, `honga`, `ycrbe`, `kaoie`, `ltzqs`, `totoh`, `enhxi`, `mibbt`, `kkote`, `bimma`, and tailed `q` (`nlreq`, `aqorj`, `dkqjk`, `ltzqs`, `xikzq`, `ogxnq`). Ambiguous or genuinely ink-attested slips (e.g. barred `xapūt`, unlooped `cepgi`) were left faithful to the ink.
 - **Verified improvement**: exact words, x separators not counted, `24/118 (20.3%)` → **`48/118 (40.7%)`**; the class stays `not read`; exact scored letter cells `552/779 (70.9%)` → **`608/779 (78.0%)`**; disjoint 5,000-trial 3-gram controls `z = 9.57 / 9.79` → **`z = 14.48 / 15.09`** (`real_3gram_ll = -3.298548`, `0/5,000` exceedances).
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Lev Karakhan to Viktor Kopp, 14 November 1920](https://www.ww1ciphers.com/m/15185) (his count: 156 of 156 (deciphered)). 43% of his words stand without brackets; our key on our transcription gives 42% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).

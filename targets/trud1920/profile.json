@@ -124,6 +124,12 @@
       "kind": "key from source",
       "what": "Adopted the contemporary 29-letter Polish Cipher Bureau TRUD base chart (CAW I.301.8.631/2 pp. 30 and 66; Trud III p. 15; Trud IV p. 16) in frozen/key_667.json (chart_631), setting 53 = х and 77 = ж (independently confirmed in targets/trud1920no39) and retiring blank cells 23 and 27 plus 19 spurious p. 45 gloss cells while leaving frozen/key.json untouched. Corrected 6957 primary copy p. 122 group 87786 to 87486 (июля, confirmed blindly) and collated contemporary 1920 Bureau translations (CAW 632/3 p. 30, 633/1 pp. 36–37, 639/4 pp. 34 and 36).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "literature search",
+      "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+      "result": "worked"
     }
   ],
   "documents": [
@@ -315,6 +321,14 @@
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "The Polish Cipher Bureau pencilled the decipherment on 6986 and ц over 83 on .667/2 p. 17. Grzegorz Nowik (2004) quotes earlier translations. Grzegorz Nowik and Juliusz S. Tym edited Bitwa o Ukrainę, including the Polish text of 6986."
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/4422",
+        "note": "First or fuller readings on the WWI Cipher Repository of 2 message(s): Station Ovu to 8da, part 1, July 1920 (https://www.ww1ciphers.com/m/4422): \"Modern decryption by Craig Vander Galien ([Cyphersolver trud1920]), December 2026; reading revised by George Lasry, December 2026\"; Station 3ga to Station Ovu, part 3, 3 July 1920 (https://www.ww1ciphers.com/m/4420): \"Modern decryption by Craig Vander Galien ([Cyphersolver trud1920]), December 2026; reading revised by George Lasry, December 2026\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
       }
     ],
     "fraction_read": 0.714286,

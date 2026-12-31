@@ -175,6 +175,12 @@
    ],
    "what": "Telegrams 354, 368/369 and 1235 (June-July 1918) and catalogue 12072 (1921) were run the same way, with and without the two solved telegrams as a prior: no key stands out (best 105 against about 80 for wrong orders). Not read.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "literature search",
+   "what": "George Lasry's requests of 31 December 2026 (research/ww1ciphers_lasry_2026-12-31/requests.md): 2 record(s) of this target copied into ww1ciphers_lasry.md with their credit lines and measured against our own decryption where we have one.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -214,6 +220,14 @@
     "role": "transcription",
     "note": "Letters of the 1916 telegram, from the WWI Cipher Repository",
     "source": "https://www.ww1ciphers.com/message/paaa-rz201-1755-238-persian-berlin-bucharest"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, requests of 31 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/12078",
+    "note": "First or fuller readings on the WWI Cipher Repository of 2 message(s): Persian minister, Berlin, to Persian chargé d’affaires, Petrograd, 3 July 1918 (https://www.ww1ciphers.com/m/12078): \"Modern decryption by George Lasry, December 2026, who recovered the letter table; code book identified by William L. L. Williams V ([pull request 4629])\"; Mohamed Ali, Persian chargé d'affaires, Moscow, to Persian minister, Berlin, for Teheran, 2 June 1921 (https://www.ww1ciphers.com/m/9563): \"Modern decryption by George Lasry, December 2026, who recovered the letter table; code book identified by William L. L. Williams V ([pull request 4629])\". Copied into ww1ciphers_lasry.md; our counts are not raised by them unless a document says so."
    }
   ],
   "key_file": "key.tsv",
@@ -254,7 +268,13 @@
     "cipher_words": 166,
     "holes": 19,
     "read_share": 0.886,
-    "reading_review": {"grade": "B", "by": "PR review of #4629 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Connected Persian with 19 holes in 166 words; the opening lines are loose, the rest runs in sentences. The translation needs a reader of Qajar Persian."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4629 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Persian with 19 holes in 166 words; the opening lines are loose, the rest runs in sentences. The translation needs a reader of Qajar Persian."
+    },
     "summary": "Hussein Kuli Khan in Berlin corrects hostile reports about Germany: prices, calm, end of recruiting, the surrender of Qara[...] (Montenegro, inferred), failed Russian attacks on the Austrian front, Ottoman troops freed at the Straits."
    },
    {
@@ -271,7 +291,13 @@
     "cipher_words": 201,
     "holes": 27,
     "read_share": 0.866,
-    "reading_review": {"grade": "B", "by": "PR review of #4629 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "Connected Persian with 27 holes in 201 words, most of them in lines 3-12; the second half runs in full sentences. The translation needs a reader of Qajar Persian."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #4629 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Persian with 27 holes in 201 words, most of them in lines 3-12; the second half runs in full sentences. The translation needs a reader of Qajar Persian."
+    },
     "summary": "Why the Persian government is careful with Bravin, the first Soviet envoy in Tehran: Russian troops and consuls still follow Etter, the British hold Hamadan and Qazvin; Persia gave Bravin a house, guards and leave to fly the red flag, and asks the Bolsheviks not to press it."
    }
   ]

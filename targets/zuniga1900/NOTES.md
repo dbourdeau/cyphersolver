@@ -66,3 +66,9 @@ No claim of priority. The CEHM records of the glossed telegrams give the period 
 
 ## Images
 CEHM's public viewer, no login. The scans are linked in `profile.json`, not copied.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Y. G. Zúñiga to Vicente Luengas, Finance Ministry, 12 March 1900](https://www.ww1ciphers.com/m/4439) (his count: 122 of 124 (deciphered)). State raised on this list: see the reading named in profile.json (words our key does not give letter for letter stay in brackets).

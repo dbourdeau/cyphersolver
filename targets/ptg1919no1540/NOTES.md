@@ -38,3 +38,9 @@ Counting rule as in kopp1920no745: a word is received (L) when every letter stan
 ## Credit
 
 Lance Skarada with Antigravity (Gemini): transcription, alignment, reading and translation (issue #4633, CC BY 4.0). Craig Vander Galien: the order (chicherin1919no1499). Brice Dudout: replay. Daniel Bourdeau: catalogue 8528.
+
+## Readings on ww1ciphers.com, from George Lasry's requests of 31 December 2026
+
+His records are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md) with their credit lines. Measure: `research/ww1ciphers_lasry_2026-12-31/measure.py`.
+
+- [Station PTG to Station OXE, 11 December 1919](https://www.ww1ciphers.com/m/15682) (his count: deciphered). 31% of his words stand without brackets; our key on our transcription gives 30% letter for letter. Under the 60% of sure words that "read in part" needs. State kept (decoded, not read).
