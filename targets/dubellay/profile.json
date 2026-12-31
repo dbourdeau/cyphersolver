@@ -490,8 +490,8 @@
     "label": "17 Oct 1529, fr. 3078 pp. 113-117 (Le Grand III pp. 369-375)",
     "transcription": "texts/17oct1529_transcription.txt",
     "decryption": "texts/17oct1529_reading.md",
-    "summary": "Du Bellay to Montmorency from London, 17 Oct 1529, on Wolsey's fall (\"j'ay esté veoir le cardinal en ses ennuiz\"); printed by Le Grand III pp. 369-375 from a deciphered copy (Clair. 330 f. 71). All the cipher was read here from the leaf: it restores words Le Grand lost (\"luy ay couppé la broche\") and fills his one blank (l'empereur, proposed).",
-    "note": "31 Dec 2026: 2243 signs, all with a value. The clear opening and close are still Le Grand's text. Differences are listed in the reading. Scheurer t. I (1969) not seen for this letter.",
+    "summary": "Du Bellay to Montmorency from London, 17 Oct 1529, on Wolsey's fall (\"j'ay esté veoir le cardinal en ses ennuiz\"); printed by Le Grand III pp. 369-375 from a deciphered copy (Clair. 330 f. 71). All the cipher was read here from the leaf: it has words Le Grand lost (\"luy ay couppé la broche\", already in Scheurer 1969 p. 108) and fills his one blank (l'empereur, proposed).",
+    "note": "31 Dec 2026: 2243 signs, all with a value. The clear opening and close are still Le Grand's text. Differences are listed in the reading. Scheurer t. I (1969) p. 108 seen and in agreement; pp. 109-110 not seen.",
     "language": "fr",
     "reading": "texts/17oct1529_reading.md",
     "translation": "texts/17oct1529_en.md",
@@ -531,7 +531,7 @@
    },
    {
     "doc": "22oct1529",
-    "note": "Read in part 23 Oct 2026 (b26), corrected 14 Nov 2026 (Brice Dudout), read throughout 31 Dec 2026 (chikchikchak): 484 words counted over the whole opening, clear words included, 9 marked places. In print in Scheurer t. I (1969) pp. 111-112, seen only in snippets.",
+    "note": "Read in part 23 Oct 2026 (b26), corrected 14 Nov 2026 (Brice Dudout), read throughout 31 Dec 2026 (chikchikchak): 484 words counted over the whole opening, clear words included. Compared afterwards with Scheurer t. I (1969) pp. 111-112, who prints it: same text, two small differences and one clear word corrected.",
     "label": "22 Oct 1529, fr. 3005 f. 165 (Scheurer t. I pp. 111-112; Le Grand III pp. 377-379)",
     "decryption": [
      "texts/22oct1529_reading.md",
@@ -543,9 +543,9 @@
     "transcription": "texts/22oct1529_transcription.txt",
     "translation": "texts/22oct1529_en.md",
     "reading": "texts/22oct1529_reading.md",
-    "read_share": 0.981,
+    "read_share": 0.988,
     "cipher_words": 484,
-    "holes": 9,
+    "holes": 6,
     "reading_review": {
      "reader_kind": "model",
      "independent": false,
@@ -559,14 +559,14 @@
   "key_file": "key_p21.tsv",
   "gaps": [
    {
-    "item": "22 Oct 1529 opening: juges, non, and a small overwritten sign on f. 165r l. 30",
-    "blocker": "needs-physical-access",
-    "detail": "Scheurer t. I (1969) pp. 111-112 prints the passage; not seen in full."
-   },
-   {
     "item": "30 June 1529: one person sign, Norfolk (L&P IV 5742) or Anne Boleyn (Scheurer 1969 p. 58)",
     "blocker": "too-short",
     "detail": "The sign occurs once; it differs from Anne's sign of 17 Oct 1529. A second occurrence in another letter of this cipher would settle it."
+   },
+   {
+    "item": "16 June 1529: one sign after \"quelque mot a\", in the clear text below the block",
+    "blocker": "too-short",
+    "detail": "A person, by the sense. Undeciphered in Scheurer (1969) p. 41 n. 3; it occurs once."
    }
   ]
  }

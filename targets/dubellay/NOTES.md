@@ -271,8 +271,8 @@ this reading.) Still open on those lines: v30 after "ont mais", w2 after "ce que
 
 ## Remaining gaps
 
-- Scheurer t. I seen only through Google Books snippets and a photograph of pp. 58-59. blocker: externally blocked; snippet view only.
-- 22 Oct 1529 opening (fr. 3005 ff. 165r-166r): three doubtful places left (*juges*, *non*, a small overwritten sign on f. 165r l. 30). blocker: needs-physical-access; Scheurer t. I (1969) pp. 111-112 prints the passage and was not seen in full.
+- 16 June 1529: one sign after "quelque mot a", in the clear text below the block; undeciphered in Scheurer p. 41 n. 3 too. blocker: too-short; it occurs once.
+- 17 October 1529: Scheurer t. I pp. 109-110 not seen, so *cas*, *rechercher* and *l'empereur* are not compared with him. blocker: needs-physical-access; the book is on loan at archive.org.
 - 30 June 1529 (fr. 3040 f. 68): one person sign, *Norfolk* (L&P IV 5742) or *Anne Boleyn* (Scheurer 1969 p. 58). blocker: too-short; the sign occurs once, and it is not Anne's sign of 17 October.
 
 ## Escalation
@@ -349,7 +349,7 @@ search inside refuses scripts).
 value (`python decode_signs.py 17oct1529`). The reading now follows the leaf from "Au demourant" to "d'en avoir pitié". Le Grand's print holds, with these corrections:
 
 - "de la plus grant partie *luy ay couppé la broche*, voyant qu'il ne touchoit au bien des affaires du roy qu'on luy accordast": on most of Wolsey's requests du Bellay cut him short. Le
-  Grand lost the words and ran two sentences together; L&P IV 6011 lacks them too. Scheurer was not seen for this letter, so they are not called new.
+  Grand lost the words and ran two sentences together; L&P IV 6011 lacks them too. **Not new:** Scheurer (1969) p. 108 prints them.
 - "qu'il *ne* seroyt ja besoing que je misse en chiffre" (clear on the leaf; Le Grand drops *ne*, L&P has the sense).
 - "faict *rechercher*" for *requerir*, "le pis de son *cas*" for *mal*, and smaller ones listed in the reading. The blank after "plus que" is the double-u sign, *l'empereur* (proposed).
 
@@ -361,3 +361,7 @@ r l. 7), and the decipherer passes over each. They are nulls. The boxed cross of
 
 **30 June 1529 against Scheurer.** A photograph of Scheurer t. I pp. 58-59 shows that he had *amoureux* in 1969. He prints *Anne Boleyn* where L&P has Norfolk. The table is at
 the end of `texts/30jun1529_reading.md`. Our *euvre faicte* is replaced by his *eu refaicte*.
+
+**Scheurer pp. 41, 108, 111-112 (photographs, 31 Dec 2026).** 22 October: the reading made here from the leaf agrees with his, *juges* and *non* are confirmed, *me desplaise* is corrected to *me deusse*. 17 October: his p. 108 agrees and
+already has *couppé la broche*. 16 June: his notes 2 and 3 report an undeciphered sign twice. The first is four signs, all nulls elsewhere; the second stays unread (`texts/16jun1529_decryption.md`).
+Copies of 17 October named by Scheurer p. 111: BnF fr. 5499 ff. 147v-150, fr. 20456 pp. 293-298, Clairambault 330 ff. 71-72.

@@ -4,8 +4,7 @@ Rests on: the cipher read sign by sign on the Gallica leaves (BnF fr. 3005, ark 
 165v, 166r) with the 1529 Bayonne key (`key_p21.tsv`, Tomokiyo's table) and the values in `22oct1529_corrections.tsv`.
 Transcription by line: `22oct1529_transcription.txt`. First read in part on 23 Oct 2026 and corrected on 14 Nov 2026 (Brice
 Dudout). Revised on 31 Dec 2026 (chikchikchak, with Claude Opus 5.6): the parts left unread then are now read; what changed is
-in `22oct1529_reread_log.md`. No person has checked it. Scheurer, *Correspondance du cardinal Jean du Bellay* t. I (1969) pp.
-111-112 prints this opening; only snippets were seen. The clear part of the letter (from "Escripvant ceste lectre", f. 166r) is
+in `22oct1529_reread_log.md`. No person has checked it. Scheurer, *Correspondance du cardinal Jean du Bellay* t. I (1969) pp. 111-112 prints this opening; the two pages were seen on 31 Dec 2026, after this reading was made (see the last section). The clear part of the letter (from "Escripvant ceste lectre", f. 166r) is
 in Le Grand III pp. 377-379 and is not repeated.
 
 Marks: `[?word]` doubtful, `[x]` supplied (not in the cipher), `<...>` one sign for a person. Spelling as enciphered; apostrophes
@@ -21,7 +20,7 @@ Mardi luy fut osté le seau, faict inventaire de tous ses biens jusques a ung es
 manié quelque chose de luy depuys vingt ans de rendre compte de tout, dont ilz sont bien empeschez, car, ne se trouvant la
 sixiesme partie de ce qu'on esperoit, ilz sont bien aseurez d'avoir maint tour de corde. Puys luy fut baillé choix de
 respondre devant <le roy d'Angleterre> ou le parlement. Il print <le roy d'Angleterre>, pensant, ce qui est vray, que les
-seigneurs auroyent mys [?juges] au parlement a leur poste; toutesfoiz qu'il n'espere de la misericorde du <roy d'Angleterre>,
+seigneurs auroyent mys juges au parlement a leur poste; toutesfoiz qu'il n'espere de la misericorde du <roy d'Angleterre>,
 estant manyé si chauldement qu'il est, non plus que riens; en sorte qu'il n'actend mains, apres perte de tous biens et
 honeurs, sinon pour tout le myeulx rigoreuse et perpetuelle prison, confermée par parlement et par ce irrevocable, ne par roy
 ne par autre.
@@ -41,7 +40,7 @@ passion de Dieu, d'estre cause par ce moyen que la fureur de ses ennemys, qui lu
 sa pouvre vieillesse a la plus honteuse et miserable fin qui jamais advint a homme, laquelle il voit prochaine et devant ses
 yeulx, s'ilz n'ont pitié de luy.
 
-Quant a moy, encores que je me desplaise [de] ingerer si avant d'en dire mon advis, ce que [?non], si vous en vouldroye je
+Quant a moy, encores que je me deusse ingerer si avant d'en dire mon advis, ce que non, si vous en vouldroye je
 peu parler, cognoissant tresbien que la ou affection et pitié regnen[t], bon jugement ne demoure en son entier.
 
 ## Notes
@@ -55,7 +54,16 @@ peu parler, cognoissant tresbien que la ou affection et pitié regnen[t], bon ju
 - *d'estre* stands twice in clear: struck out on f. 165v l. 27, then written again on l. 28 with *cause*.
 - Slips of the encipherer, corrected in the reading: *perpetuele* with l for p, *entier* with m for t, *particulariser* with n for s,
   and a t left out in the words that carry `[t]`.
-- Still open: the first sign of *juges* (a u); a small overwritten sign before *par ce irrevocable* (f. 165r l. 30); whether
-  *non si* on f. 166r l. 2 is one word or two.
+- *juges* is written with a u for its first sign. Still unexplained: a small overwritten sign before *par ce irrevocable* (f. 165r l. 30), where the sentence is complete without it.
 - The clear part names "Mademoiselle Anne" (Le Grand) with a single sign, a cross with four dots (f. 166r). The same sign is
   "Mademoiselle de Boulen" on 17 Oct 1529 (fr. 3078, view 117).
+
+## Compared with Scheurer (1969), I pp. 111-112 (seen 31 Dec 2026, photographs)
+
+The reading above was made from the leaf before these pages were seen in full, and the two agree sentence by sentence. Scheurer confirms the two words that were doubtful here, *juges* and *non*. He also corrected
+one clear word: "encores que je me *deusse* ingerer" (first read here as *desplaise*; checked on the leaf, f. 165v l. 35). He supplies [ne] before *me*, which the leaf does not have.
+
+| Leaf | Scheurer | Remark |
+|---|---|---|
+| en grant dangier **d'y** demourer (*de y*) | en grant dangier de *ne* demourer | the sign is π = y |
+| voyla ce que **j'en entendz**. La dessus il demande | voyla ce que je (n')entendz la dessuz. Il demande | the signs i-e-n-e-n-t-e-n-d-z give *j'en entendz* without a correction |
