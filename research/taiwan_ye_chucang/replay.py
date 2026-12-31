@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv and pairs_second_copy.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -46,35 +46,41 @@ RULES = {
 fits = lambda g, w: w is not None and all(a in ("?", b) for a, b in zip(g, w))
 agrees = lambda g, numbers, f: any(fits(g, f(n)) for n in numbers)
 
-P = rows(HERE / "pairs.tsv")
-for r in P:
-    r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
 public = defaultdict(set)
 for name in ("cn.csv", "tw.csv"):
     for r in rows(SUN / name, ","):
         public[r["character"]].update(int(x) for x in r["code"].split())
-check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P), True)
 plain = RULES["public code"]
-check("public_code_agrees", all((r["public_code_agrees"] == "yes") == agrees(r["group"], r["n"], plain) for r in P), True)
-
-E = [r for r in P if r["case"] == "1"]
-for name, f in RULES.items():
-    check(f"main measure, {name}", (sum(agrees(r["group"], r["n"], f) for r in E), len(E)), (31 if name == "public code" else 0, 37))
-numbers, best, rnd = [r["n"] for r in E], 0, random.Random(1)
-for _ in range(200):
-    rnd.shuffle(numbers)
-    best = max(best, sum(agrees(r["group"], n, plain) for r, n in zip(E, numbers)))
-print(f"     public code: best of 200 shuffles {best} of {len(E)}")
-check("the public code reaches the bar of 0.85", 31 / 37 >= .85, False)
 
 
-def count(part, test):
+def count(P, part, test):
     X = [r for r in P if r["part"] == part and test(r["d"])]
     return sum(r["k"] for r in X if agrees(r["group"], r["n"], plain)), sum(r["k"] for r in X)
 
 
-check("public code, every place, three digits or more", count("body", lambda d: d >= 3), (38, 44))
-check("public code, whole groups", count("body", lambda d: d == 4), (9, 12))
-check("public code, two digits only", count("body", lambda d: d == 2), (10, 12))
-check("public code, signature, three digits", count("signature", lambda d: d >= 3), (3, 3))
+def recount(copy, name, main, passes, places, whole, two, signature):
+    P = rows(HERE / name)
+    for r in P:
+        r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
+    check(f"{copy}: public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P), True)
+    check(f"{copy}: public_code_agrees", all((r["public_code_agrees"] == "yes") == agrees(r["group"], r["n"], plain) for r in P), True)
+    E = [r for r in P if r["case"] == "1"]
+    for rule, f in RULES.items():
+        check(f"{copy}: main measure, {rule}", (sum(agrees(r["group"], r["n"], f) for r in E), len(E)), main if rule == "public code" else (0, main[1]))
+    numbers, best, rnd = [r["n"] for r in E], 0, random.Random(1)
+    for _ in range(200):
+        rnd.shuffle(numbers)
+        best = max(best, sum(agrees(r["group"], n, plain) for r, n in zip(E, numbers)))
+    print(f"     {copy}: public code, best of 200 shuffles {best} of {len(E)}")
+    rate = sum(agrees(r["group"], r["n"], plain) for r in E) / len(E)
+    check(f"{copy}: the public code passes the bar", rate >= .85 and rate >= best / len(E) + .30, passes)
+    check(f"{copy}: public code, every place, three digits or more", count(P, "body", lambda d: d >= 3), places)
+    check(f"{copy}: public code, whole groups", count(P, "body", lambda d: d == 4), whole)
+    if two:
+        check(f"{copy}: public code, two digits only", count(P, "body", lambda d: d == 2), two)
+    check(f"{copy}: public code, signature, three digits", count(P, "signature", lambda d: d >= 3), signature)
+
+
+recount("first copy", "pairs.tsv", (31, 37), False, (38, 44), (9, 12), (10, 12), (3, 3))
+recount("second copy", "pairs_second_copy.tsv", (36, 42), True, (46, 52), (25, 28), None, (3, 3))
 sys.exit(bool(failed))
