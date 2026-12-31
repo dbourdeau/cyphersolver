@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv and key.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv, pairs_second_copy_044.tsv and key.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -44,15 +44,15 @@ RULES = {
     "東密": make(lambda p: None if p > 79 else DONG[p // 10] + (p % 10 if p // 10 % 2 == 0 else -(p % 10)), "0975324681", "6853914027"),
     "public code": lambda n: f"{n:04d}",
 }
-P = rows(HERE / "pairs.tsv")
-for r in P:
+P, S = rows(HERE / "pairs.tsv"), rows(HERE / "pairs_second_copy_044.tsv")
+for r in P + S:
     r["n"], r["k"] = [int(x) for x in r["public_numbers"].split()], int(r["places"])
     r["d"] = 4 - r["group"].count("?")
 public = defaultdict(set)
 for name in ("cn.csv", "tw.csv"):
     for r in rows(SUN / name, ","):
         public[r["character"]].update(int(x) for x in r["code"].split())
-check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P), True)
+check("public numbers found in the public tables", all(public[r["character"]] <= set(r["n"]) for r in P + S), True)
 
 
 def agrees(group, numbers, rule):
@@ -90,6 +90,11 @@ for item, n in SIZE.items():
         check(f"{item}, {code}", got, (FIT.get((code, item), 0), n))
 measure("戰密 on 00026-020", cases(["00026-020"]), RULES["戰密"], (31, 32))
 measure("師密 on 00002-044", cases(["00002-044"]), RULES["師密"], (12, 15))
+second = [r for r in S if r["counted"] == "1"]
+measure("師密 on 00002-044, second copy", second, RULES["師密"], (10, 12))
+for code, rule in RULES.items():
+    if code != "師密":
+        check(f"00002-044, second copy, {code}", sum(agrees(r["group"], r["n"], rule) for r in second), 0)
 for items, want in ((OTHERS[:1], (33, 38)), (OTHERS[:2], (38, 45)), (OTHERS[2:3], (12, 20)), (OTHERS[:3], (47, 62)), (OTHERS[3:], (39, 49)), (OTHERS, (83, 106))):
     measure("傑密, characters not in 00003-009: " + " ".join(items), cases(items, old), JIE, want)
 
