@@ -111,3 +111,86 @@ Taken from the lists of settled places under `verification/`; the key was known 
 ## What remains
 
 Images 067-073, and the volume outside 017-080. Words written above 583, 1100, 1083, 386 or 562 in another volume of 1725-1726 would settle most of the probable words.
+
+## Wien 141 (November 1721 to January 1722) and Wien 163 (July 1726), added on 31 December 2026
+
+Two more volumes of the same legation, read with the same code: catalogue entries 12903 and 12905. Everything above this line is about Wien 158 and is unchanged. New files are in the sub-folders `w141w163/` of `transcription/`, `decryption/`, `reading/` and `verification/`; they are kept out of the count of the whole code (`moermann1726c/verification/whole-code/recount.py`), which looks only at `reading/*.md`.
+
+- **Wien 141**, https://www.gda.bayern.de/mets/526ae8cc-789a-4e42-bbaf-57e37b3aae74, images 032-052: French drafts to "Mr le B. de Mallknecht". No words above the numbers.
+- **Wien 163**, https://www.gda.bayern.de/mets/d7e908ee-32b9-408a-9b69-a2126de596bb, images 006-008 (French letter with words of the time above the numbers) and 095-099 (German draft, none).
+
+**Not fresh:** on 31 December 2026 the maintainers had already tried the key of this folder on Wien 141 image 049 and on Wien 163 images 007 and 097. Those pages are no test here.
+
+### Who writes, to whom
+
+- **Wien 141.** Each letter but one names Mallknecht and has a day. None is signed. The writer represents the Elector of Bavaria in Vienna: he hands letters to the Emperor, visits the Nuncio and speaks of "ma Relation Allemande" and of a quarrel with the Count of Cifuentes. Both Mörmann and Count Törring are placed in Vienna in these years by the other folders (`moermann1720b`, `torring1721`); nothing on these pages decides between them. One loose leaf (images 035 right-036 left) is in another, hurried hand, without address or date.
+- **Wien 163, 2 July 1726.** Signed "Le C. de Terring de Jettenpach", Munich, to "V. E.", the Bavarian envoy in Vienna.
+- **Wien 163, 13 July 1726.** Draft "an Ihro Churfrtl. Drtl. zu Bayrn", from Vienna, not signed on these images; it breaks off at the end of image 099.
+
+### What they say
+
+These are the views of the writers, not established facts.
+
+- **Wien 141.** The affair of 462, read from the context as a {coadjutorship} at Cologne. The writer counts on Count Blankenheim, distrusts the court of Vienna, regards the {Bishop} of Tournai as a dangerous rival, and waits for a brief of eligibility from Rome, where the Abbé de Scarlati acts and Cardinal Spinola is blamed. The provostship of Etting could buy Blankenheim's services. In January 1722 the ministers have softened. There is also talk of a hoped-for marriage, and of the Tsar after the peace of Nystad.
+- **2 July 1726.** The accession to the treaty of Vienna is called settled; friends advise to temporise. The French ambassador did not invite the envoy to a concert. Cologne would ask 500 000 florins for each Elector.
+- **13 July 1726.** Saint-Saphorin returns a visit: Gibraltar and Port Mahon, a French-Spanish reconciliation, and the Bavarian accession, held up on the twelfth article of the peace. He says that the court of Vienna will spin out the treaty with Bavaria and not conclude it.
+
+### Test
+
+Protocol and keys were hashed before any image was opened, the copies before the test (`GEL-0.txt`, `GEL-1.txt`; local hashes, no outside time stamp). For Wien 141 the frozen key is that of `moermann1720b`, the nearest in date; for Wien 163 the key of this folder. Values of the sister keys are listed apart, with source and grade (`key-141-added.tsv`, `key-163-added.tsv`). Grade D is left out. Programs of `verification/tools` unchanged. Required: above all of 200 shuffled keys and 200 of equal length.
+
+| Pages | Key, letter model | Joins | Score | Best of 200 shuffled | 200, equal length | |
+|---|---|---|---|---|---|---|
+| Wien 141 without 049 (the decisive test) | base, French | 256 | **-2.707** | -3.515 | -3.458 | passes |
+| the same | base, German | 256 | -3.175 | -3.090 | -3.439 | does not pass; the pages are French |
+| the same | with added values, French | 293 | **-2.646** | -3.488 | -3.742 | passes |
+| letter of 1 November | base, French | 106 | **-2.651** | -3.462 | -3.176 | passes |
+| letter of 8 November without 049 | base, French | 63 | -3.216 | -3.202 | -3.019 | **does not pass** |
+| Wien 163, images 095, 096, 098, 099 | base, German | 109 | **-2.413** | -3.169 | -3.526 | passes |
+
+The other pieces of Wien 141 have fewer than 40 joins and are not tested alone. The letter of 8 November fails alone: a long name with a confused end (Blankenheim, twice) and short words fill its few joins. The row for Wien 163 was added after the protocol, which had planned no test there. All outputs, those of the pages that are not fresh too, are in `MEASURES.txt`.
+
+**Second control, the words of the time on Wien 163 images 006-008.** Of 357 numbers with a word above them, 334 have the value of the key. The other 23 are French words for a German word of the key (*Empereur* / *kaiser*, *mais* / *aber*), spelling (*ce* / *c*), three slips (35 for *g*; 11 for *c* in *Plettenberg*; 377 *ur*, where 337 is meant) and two numbers new to the key, 55 and 788.
+
+### Copies
+
+Both copies of each page were made by one agent, the second in the other order of pages and without looking back; that agent knew the code, so they are not blind. No person has checked them. The copies agree except at the places in `settled-places.tsv`. On image 052 left and in one place of 051 right the second copy was made with a word in mind, and every word that rests on such a number is in braces. For images 006-008 there is one copy; the words above the numbers are its check.
+
+### Values added to `key.tsv`
+
+The rows say Wien 141 or Wien 163 in the last column; `places_here` counts there the places in the new texts.
+
+- 418 *Blankenheim*, grade B: the letter of 8 November 1721 says "que nous marquerons à l'avenir par le chiffre de 418" right after the name spelled out.
+- 55 *q*, grade A, from *cinq* on image 008. 788 *Mad.* on the same image, grade D because the end of the word is not clear.
+- 462 *coadjutorie*, 811 *Münster*, 831 *Nuntius*: grade D, from the context only. For 811 one figure is also not clear on image 051.
+- 272, 320, 322, 1158: from the sister keys, with their grade.
+
+**Open:** 326 (*Et-* in *Etting*, so {d'Etting}), 563 (a state whose envoy speaks for the Florentines), 675 (a German feminine noun after *guete*), 677, and 1002 on the loose leaf, whose third figure is open at the top (1082, *Sinzendorff* in the sister keys, is possible). 1150 stands where 115 *co* is wanted (*recommendations*), a slip.
+
+### Readings
+
+Counted by `build.py`, cipher word by cipher word (`COUNTS.txt`). Only sure words count as read; shares are cut, not rounded.
+
+| Text | Cipher words | Sure | Probable | Supplied | Open | Share sure | With the probable ones |
+|---|---|---|---|---|---|---|---|
+| Wien 141, 1 Nov 1721 | 92 | 76 | 15 | 1 | 0 | 0.826 | 0.989 |
+| Wien 141, 8 Nov 1721 | 74 | 69 | 1 | 2 | 2 | 0.932 | 0.945 |
+| Wien 141, 6 Dec 1721 | 31 | 30 | 1 | 0 | 0 | 0.967 | 1.000 |
+| Wien 141, lines of three letters of Dec 1721 | 11 | 9 | 2 | 0 | 0 | 0.818 | 1.000 |
+| Wien 141, 20 Dec 1721 | 12 | 11 | 1 | 0 | 0 | 0.916 | 1.000 |
+| Wien 141, loose leaf | 9 | 3 | 4 | 0 | 2 | 0.333 | 0.777 |
+| Wien 141, Jan 1722 | 24 | 21 | 2 | 0 | 1 | 0.875 | 0.958 |
+| Wien 163, 13 July 1726 | 118 | 107 | 8 | 1 | 2 | 0.906 | 0.974 |
+| Wien 141 together | 253 | 219 | 26 | 3 | 5 | 0.865 | 0.968 |
+| Wien 163, 2 July 1726 (deciphered at the time) | 139 | 136 | 1 | 2 | 0 | 0.978 | 0.985 |
+
+- 6 December 1721: with this count the text passes the 95 percent bar, with no word to spare (31 words, one hole). 20 December 1721: 12 words, one hole, within the rule for texts under 40 words. We leave the state to you.
+- 8 November 1721 is short of the bar by two words. The name spelled out twice there (*Blankhenh...*) is counted as supplied, because the end of the spelling is confused.
+- 2 July 1726 was deciphered at the time; the reading joins the words of the time and is not a result of this work.
+
+### What remains in these volumes
+
+- A cold reader, or a person, could settle on the images: 052 left, lines 18-19 (*nous rendre*, *grands*), line 7 (*argent*) and line 16 (*137*); 051 right, lines 9 and 11 (*les*, 811); 1002 or 1082 on 035 right and 036 left.
+- Words above the numbers in another volume for 462, 383, 811, 831, 1015 and 431 would close most holes of Wien 141.
+- The end of the letter of 1 November 1721, after image 052 of Wien 141, and of the draft of 13 July 1726, after image 099 of Wien 163, was not looked at. In Wien 163 only images 006-008 and 095-099 were copied.
+- The dispatches as received in Munich, and printed works on the coadjutorship of Cologne, were not consulted for these pages.
