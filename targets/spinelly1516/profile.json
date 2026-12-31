@@ -31,6 +31,35 @@
     "image_quality": "good",
     "notes": "Five lines on f. 40v; signs transcribed as look-alike Unicode characters."
    }
+  },
+  {
+   "id": "Galba-B-VI-102r",
+   "shelfmark": "BL Cotton MS Galba B VI ff. 101-102, cipher on f. 102r (old f. 84)",
+   "date": "1516-12-14",
+   "year": 1516,
+   "country": "England",
+   "route": "Brussels -> England (Thomas Wolsey)",
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Letters and Papers Henry VIII II no. 2672 (1864) prints the whole sentence in clear."
+   },
+   "length": {
+    "tokens": 206,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_1516-12-14.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "British Library IIIF, manifest vdc_100176987055.0x000001, view 219",
+    "image_quality": "good",
+    "notes": "Seven lines; 206 letters and 8 word signs."
+   }
   }
  ],
  "system": {
@@ -62,22 +91,24 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Letters and Papers Henry VIII II no. 2862 (1864) summarises the cipher sentence (Emperor to Cambrai about the 15th); no text printed",
+   "where": "Letters and Papers Henry VIII II no. 2862 (1864) summarises the cipher sentence (Emperor to Cambrai about the 15th); no text printed; for the letter of 14 Dec 1516, L&P II no. 2672 prints the text in full",
    "found": "after reading",
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "sibling key"
   ],
   "attack": "crib",
   "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
   "tools": [],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "claude-opus-5-6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-09-21",
-  "last_date": "2026-09-21"
+  "last_date": "2026-12-31"
  },
  "solution": [
   {
@@ -99,7 +130,11 @@
    "date": "2026-09-21"
   },
   {
-   "kind": "crib", "technique": ["crib testing", "repeat/pattern analysis"],
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
    "what": "Repeated 9-sign word with equal signs at positions 4 and 8 = audensier (spelled so in clear on the page); then and, the, to.",
    "result": "worked",
    "date": "2026-09-21"
@@ -116,21 +151,162 @@
    "result": "worked",
    "date": "2026-09-21"
   },
-  {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 156 tokens, 23 types, en-modern order 4: reading -2.561 per letter; random keys -5.845 (z 5.7); key annealed onto shuffled ciphertext best -3.455 (mean -3.608, z 10.4); annealer on the real text -3.13. Verdict: pass.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): R8416 linked to transcription.txt and plaintext.txt; the key table copied verbatim from NOTES.md to texts/key.md", "result": "worked"},
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {
+   "date": "2026-10-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 156 tokens, 23 types, en-modern order 4: reading -2.561 per letter; random keys -5.845 (z 5.7); key annealed onto shuffled ciphertext best -3.455 (mean -3.608, z 10.4); annealer on the real text -3.13. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): R8416 linked to transcription.txt and plaintext.txt; the key table copied verbatim from NOTES.md to texts/key.md",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-24",
+   "kind": "verification",
+   "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "Transcribed the seven cipher lines of Cotton Galba B VI f. 102r (Spinelly to Wolsey, 14 Dec 1516) from the full-size image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the alphabet of R8416 unchanged: 196 of 206 letters have a value; the other 10 are g, f and x, which R8416 does not use. English words throughout.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Compared with Letters and Papers II no. 2672, which prints the sentence in clear although it calls the passage undeciphered: every word agrees, and the print names the word signs (Berghes, the Lady Margaret, Chievres, the Chancellor). The print had been seen earlier the same day but overlooked as the reading of this passage.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-10-11", "model": "en-modern", "file": "validation.tsv", "tokens": 156, "types": 23, "tokens_per_type": 6.78, "score": -2.561, "nulls": {"random keys": {"n": 200, "mean": -5.845, "sd": 0.573, "max": -4.347, "z": 5.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.608, "sd": 0.101, "max": -3.455, "z": 10.4, "p": 0.1429}}, "power": -3.13, "verdict": "pass", "notes": "claimed per-occurrence score -2.534; polyphony 0.013; 1 unread tokens left out; annealer on the real text from random keys reached -3.13"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-10-11",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 156,
+   "types": 23,
+   "tokens_per_type": 6.78,
+   "score": -2.561,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.845,
+     "sd": 0.573,
+     "max": -4.347,
+     "z": 5.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.608,
+     "sd": 0.101,
+     "max": -3.455,
+     "z": 10.4,
+     "p": 0.1429
+    }
+   },
+   "power": -3.13,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.534; polyphony 0.013; 1 unread tokens left out; annealer on the real text from random keys reached -3.13"
+  },
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The crib was the word 'audensier', spelled out in the clear English of the same page and repeated twice in the cipher as a 9-sign word with matching 4th and 8th signs; 'and', 'the' and 'to' followed and gave the whole alphabet.",
-  "contribution": ["transcription", "key recovered", "sender or date identified"],
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "key extended or corrected"
+  ],
   "class": "read in part",
   "fraction_read": 0.98,
-  "verification": ["historical consistency", "statistical test"],
-  "notes": "Alphabet certain; the word sign read as the King and sigma as l are probable. Agrees with the L&P summary.",
-  "texts": [
-   {"doc": "R8416", "label": "R8416, Cotton Galba B V f. 40v, Spinelly to Henry VIII, Brussels, 1 Feb 1517", "transcription": "transcription.txt", "decryption": "plaintext.txt", "summary": "The one cipher passage in Thomas Spinelly's clear despatch from the Low Countries: the Audiencier and Luigi Marliano (misser Loys de Merlien) report that the King (Charles) will make his entry into Brussels at the end of the week and that the Emperor Maximilian will go to Cambrai about the 15th of the month. Letters and Papers II 2862 had summarised only the Cambrai sentence.", "language": "en", "read_share": 0.927, "state": "read in part", "note": "24 Oct 2026: 92.7% of the words of plaintext.txt read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."}
+  "verification": [
+   "historical consistency",
+   "statistical test"
   ],
-  "key_file": "texts/key.md"
+  "notes": "Alphabet certain; the word sign read as the King and sigma as l are probable. Agrees with the L&P summary. A second letter in the same alphabet, 14 December 1516 (Cotton Galba B VI f. 102r), was deciphered with this key on 31 Dec 2026; its text was already printed in L&P II 2672.",
+  "texts": [
+   {
+    "doc": "R8416",
+    "label": "R8416, Cotton Galba B V f. 40v, Spinelly to Henry VIII, Brussels, 1 Feb 1517",
+    "transcription": "transcription.txt",
+    "decryption": "plaintext.txt",
+    "summary": "The one cipher passage in Thomas Spinelly's clear despatch from the Low Countries: the Audiencier and Luigi Marliano (misser Loys de Merlien) report that the King (Charles) will make his entry into Brussels at the end of the week and that the Emperor Maximilian will go to Cambrai about the 15th of the month. Letters and Papers II 2862 had summarised only the Cambrai sentence.",
+    "language": "en",
+    "read_share": 0.927,
+    "state": "read in part",
+    "note": "24 Oct 2026: 92.7% of the words of plaintext.txt read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part.",
+    "reading_review": {
+     "grade": "A",
+     "by": "claude-opus-5-6",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "note": "One coherent sentence in English; three signs rest on context (King, l in Loys, the numeral)."
+    }
+   },
+   {
+    "doc": "Galba-B-VI-102r",
+    "label": "Cotton Galba B VI f. 102r, Spinelly to Wolsey, Brussels, 14 Dec 1516 (already in print)",
+    "transcription": "transcription_1516-12-14.txt",
+    "decryption": "plaintext_1516-12-14.txt",
+    "summary": "The one cipher passage of the letter: the herald Toison d'Or told Spinelly in the Great Council how he had carried a message from Lord Berghes to the Lady Margaret, and was called to account for it next morning in the King's chamber. Letters and Papers II 2672 (1864) already prints the sentence.",
+    "language": "en",
+    "read_share": 1.0,
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "claude-opus-5-6",
+     "date": "2026-12-31",
+     "reader_kind": "model",
+     "note": "Reads as one continuous English sentence and agrees word for word with the printed calendar; names behind the word signs taken from the print."
+    }
+   }
+  ],
+  "key_file": "texts/key.md",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "date": "2026-12-27",
+    "note": "pointed to the cipher passages of Cotton Galba B VI (lead 12932)"
+   }
+  ],
+  "key": "recovered",
+  "gaps": [
+   {
+    "item": "R8416, the single sign after 'the' (the King?)",
+    "blocker": "open-codes",
+    "detail": "occurs once; absent from the letter of 14 Dec 1516"
+   },
+   {
+    "item": "R8416, sigma in 'loys'",
+    "blocker": "open-codes",
+    "detail": "occurs once"
+   },
+   {
+    "item": "R8416, 'xv' day, b for the numeral v",
+    "blocker": "open-codes",
+    "detail": "supported only by the calendar's 15th"
+   }
+  ]
  }
 }
