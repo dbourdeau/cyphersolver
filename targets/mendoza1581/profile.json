@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "target": "mendoza1581",
+ "title": "Pedro de Mendoza to Philip II, Genoa, January to August 1581 (AGS, EST,LEG,1414, nos. 4, 54 and 93), read with Cp.30",
+ "documents": [
+  {
+   "id": "1414-004",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 4 (PARES 3549587)",
+   "date": "7 January 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 7 (PARES 3549613), a clear copy headed \"descifrada\". Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 778,
+    "distinct": 193,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_004.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549587",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. doubts_004.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-054",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 54 (PARES 3550149)",
+   "date": "29 April 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The margin of AGS Estado 1414, no. 55 (PARES 3550155), a second enciphered copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 614,
+    "distinct": 193,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_054.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550149",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. doubts_054.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-093",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 93 (PARES 3550453)",
+   "date": "4 August 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1738,
+    "distinct": 275,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_093.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550453",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. doubts_093.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Philip II’s cipher Cp.30: a number or letter is the consonant or a vowel, the mark after it the vowel that follows, the mark above it the last consonant; numbers with a barred cross are words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 355,
+  "diacritics": {
+   "used": true,
+   "note": "After the sign: cross a, dot e, 6-loop i, hook o, stroke u. Above: caret n, bar s, breve r, tick l, two dots double the consonant."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "titles",
+    "common words"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "two dots above",
+  "sibling_key": "targets/genova1580 (same ambassador, 1580)"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "No. 4: AGS Estado 1414, no. 7, a clear copy headed \"descifrada\". No. 54: the margin of no. 55, a second enciphered copy. No. 93: none found on its images or in nos. 90 to 94.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Aymeloglu set the task and directed the work. AI agents transcribed, decoded, read and wrote. No person has checked the transcription or the reading.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Gemini 4 Neon"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two AI readers copied all 189 lines without the key or the text; a third read 73 lines. Merged by a fixed rule and frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "The key of genova1580, unchanged, gives 95.0%, 96.8% and 93.8% of the cipher words of nos. 4, 54 and 93.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Six values were added from the sense: .7 ch, 30 underlined bl, 60* república, 88* señoría, and the figures 8 and 3.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "The decipherments of the time of nos. 4 and 54 (no. 7 and the margin of no. 55) were opened after the readings. They agree apart from spelling and two small words, and give the word supplied at every hole. One word of no. 4 that had passed as read became a hole.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Gemini 4 Neon read twelve signs on the images before opening the transcription and agreed at eleven; its review turned three words into holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Cp.30 as published by Tomokiyo after Devos and used in genova1580; six values added.",
+  "key_file": [
+   "key.tsv",
+   "key-additions.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.9714,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "1,594 of 1,641 cipher words (python decode.py count).",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "historical consistency"
+  ],
+  "key_evidence": "Clerks’ decipherments of nos. 4 and 54, opened after the readings, agree with them. No. 94, the enclosure no. 93 announces, is in clear and concerns the same ban on Nicolò Fabiano.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "aymeloglu",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/mendoza-1581",
+    "note": "Transcription, use of the key, six added values, reading and translation, with Claude. Nos. 4 and 54 had been deciphered at the time."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "source": "targets/genova1580",
+    "note": "key.tsv, used unchanged."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "source": "https://cryptiana.web.fc2.com/code/spanish3.htm",
+    "note": "Table of Cp.30, after J. P. Devos."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Decipherments of nos. 4 and 54 at Estado 1414, no. 7 and no. 55 (margin), consulted after the readings."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "21 words that read only with the sign of another blind reader",
+    "blocker": "needs-physical-access",
+    "detail": "A sharper image would settle the shapes."
+   },
+   {
+    "item": "25 words where the signs give another letter than the word needs",
+    "blocker": "illegible",
+    "detail": "Slips of the encipherer or of the copy; the words are clear from the sentence."
+   },
+   {
+    "item": "The code 107 in no. 93",
+    "blocker": "open-codes",
+    "detail": "It stands once; su santidad would fit."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1414-004",
+    "label": "Pedro de Mendoza to Philip II, 7 January 1581 (no. 4)",
+    "transcription": "transcription_004.txt",
+    "decryption": "decryption_004.txt",
+    "reading": "reading_004.md",
+    "translation": "translation_004.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 418,
+    "holes": 13,
+    "read_share": 0.9689,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "An agent of Alençon tries to raise money in Genoa on jewels, and says that Alençon wants war and that the king his brother holds him back."
+   },
+   {
+    "doc": "1414-054",
+    "label": "Pedro de Mendoza to Philip II, 29 April 1581 (no. 54)",
+    "transcription": "transcription_054.txt",
+    "decryption": "decryption_054.txt",
+    "reading": "reading_054.md",
+    "translation": "translation_054.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 317,
+    "holes": 3,
+    "read_share": 0.9905,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Dom António’s credit collapses in Genoa; a man of the Grand Duke of Tuscany inspects the city and coast in secret; the Signoria undoes the criminal Rota."
+   },
+   {
+    "doc": "1414-093",
+    "label": "Pedro de Mendoza to Philip II, 4 August 1581 (no. 93)",
+    "transcription": "transcription_093.txt",
+    "decryption": "decryption_093.txt",
+    "reading": "reading_093.md",
+    "translation": "translation_093.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 906,
+    "holes": 31,
+    "read_share": 0.9658,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Genoa banishes Nicolò Fabiano, the king’s postmaster; Mendoza protests and the Senate lifts the banishment two hours later."
+   }
+  ]
+ }
+}
