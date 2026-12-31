@@ -96,7 +96,9 @@ MORE = {"036 copy 2": ("東密", 49, 63, (58, 77), (28, 40)), "047 copy 2": ("�
         "081": ("師密", 84, 108, (138, 171), (74, 91)), "082": ("東密", 0, 136, (0, 195), (0, 93)),
         "087": ("東密", 0, 105, (0, 187), (0, 160)), "088": ("師密", 122, 156, (229, 269), (156, 180)),
         "00002-042": ("戰密", 20, 28, (23, 33), (2, 5)), "00002-045": ("戰密", 1, 2, (1, 2), (0, 0)),
-        "00002-047": ("戰密", 28, 38, (29, 40), (2, 4)), "00002-051": ("戰密", 32, 33, (34, 35), (19, 20))}
+        "00002-047": ("戰密", 28, 38, (29, 40), (2, 4)), "00002-051": ("戰密", 32, 33, (34, 35), (19, 20)),
+        "00002-042 copy 2": ("戰密", 23, 34, (26, 39), (8, 12)), "00002-045 copy 2": ("戰密", 4, 6, (4, 6), (0, 0)),
+        "00002-047 copy 2": ("戰密", 33, 43, (36, 47), (6, 8))}
 for item, (code, hits, cases, three, four) in MORE.items():
     E = [r for r in P2 if r["item"] == item and r["case"] == "1"]
     f, numbers, best, rnd = RULES[code], [r["n"] for r in E], 0, random.Random(1)
@@ -118,11 +120,11 @@ for item, want in (("081", (14, 15)), ("088", (33, 34))):
     X = [r for r in P2 if r["item"] == item and r["part"] == "body" and r["d"] == 4 and r["group"] in table]
     check(f"same number, same character, 047 to {item}",
           (sum(r["k"] for r in X if table[r["group"]] == r["character"]), sum(r["k"] for r in X)), want)
-check("second_copies.tsv: places that differ", Counter(r["item"] for r in rows(HERE / "second_copies.tsv")), {"036": 38, "047": 15})
+check("second_copies.tsv: places that differ", Counter(r["item"] for r in rows(HERE / "second_copies.tsv")), {"036": 38, "047": 15, "00002-042": 41, "00002-045": 61, "00002-047": 27})
 
 K = rows(HERE / "key.tsv")
 check("key.tsv: rows by code and status", dict(Counter((r["code"], r["status"]) for r in K)),
-      {("東密", "measured"): 180, ("東密", "exploratory"): 56, ("戰密", "measured"): 44, ("戰密", "exploratory"): 14,
+      {("東密", "measured"): 180, ("東密", "exploratory"): 56, ("戰密", "measured"): 44, ("戰密", "exploratory"): 24,
        ("師密", "exploratory"): 205})
 check("key.tsv: rule_agrees", all((r["rule_agrees"] == "yes") == agrees(r["group"], [int(n) for n in r["public_numbers"].split()],
       RULES[r["code"]]) for r in K), True)

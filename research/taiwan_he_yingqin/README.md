@@ -8,6 +8,7 @@
 - **One is not settled:** 師密 on -047 passes on a first copy (57 of 66) and fails on a second (56 of 66).
 - **Seven fail.** On five of them the rule named on the sheet is the only one above chance, but short of the bar: -036, -081, -088, 00002-042, 00002-047. On -082 and -087, which name 競密 and 統密, no rule fits.
 - **One has too few legible digits for a verdict:** 00002-045.
+- **Larger captures change none of this:** 00002-042 and 00002-047 fail again on a second copy (23 of 34, 33 of 43) and 00002-045 still has too few cases (4 of 6).
 
 ## The first six telegrams
 
@@ -65,7 +66,7 @@ Same 22 rules, same programs, same bar, one run for each telegram. The main rule
 | 00002-047 | 31 Jan 1927 | 戰密 | 戰密 | 28 of 38 (0.737) | 0.105 | **failed** |
 | 00002-051 | 12 Feb 1927 | 戰密 | 戰密 | **32 of 33** (0.970) | 0.121 | passed |
 
-First series (081, 082, 087, 088): none of four passes. Second series (volume 00002): one of four passes. No secondary rule passes anywhere; the best give 1 of 14 and 2 of 38. No verdict here rests on two characters or fewer.
+First series (081, 082, 087, 088): none of four passes. Second series (volume 00002): one of four passes. No secondary rule passes anywhere; the best give 1 of 14 and 2 of 38. No verdict here rests on two characters or fewer. These are first copies; those of 00002-042, -045 and -047 were made on small captures, see "Larger captures" below.
 
 | all places of the body | three digits or more | whole groups |
 |---|---|---|
@@ -83,6 +84,30 @@ First series (081, 082, 087, 088): none of four passes. Second series (volume 00
 **競密 and 統密 are two codes that none of the 22 rules explains.** -082 and -087 give 195 and 187 places with three digits or more, 93 and 160 of them whole groups; they are in `pairs2.tsv`. No new rule was looked for here, as the addendum required. A code also called 統密 is described in `targets/wangqinquan1933`, for 1933, as a substitution of digits; it was not tried.
 
 **A likely wrong character.** On -047 the group 9561 stands four times, copied 赴; the rule of 師密 gives 9561 for 到. The two look alike in cursive. Nothing was corrected.
+
+## Larger captures of 00002-042, -045 and -047
+
+These three were first copied on small screen captures, where only 0 to 5 groups of the body could be read whole. New captures were taken, 1568 pixels wide against 1254, that is 1.25 times larger each way. Three new readers for each telegram copied them without the first copy or the rule, and were not told the code name. Addendum 8 was hashed before any of these images was opened: same rule of 戰密, same programs, same bar, one run each, and a further copy only if the verdict hung on one character. None did, so there is no third copy. The first copies stand; the new ones do not replace them.
+
+| item | first copy, small captures | second copy, larger captures | best shuffle (second) | conclusion |
+|---|---|---|---|---|
+| 00002-042 | 20 of 28 (0.714), failed | 23 of 34 (0.676), **failed** | 0.176 | failed on both; 29 were needed |
+| 00002-045 | 1 of 2, no verdict | 4 of 6 (0.667), **no verdict** | 0.250 | too few cases on both |
+| 00002-047 | 28 of 38 (0.737), failed | 33 of 43 (0.767), **failed** | 0.093 | failed on both; 37 were needed |
+
+All three sheets name 戰密 again. The 21 other rules give 0 on every telegram, but for one agreement in 43 on 00002-047.
+
+| all places of the body, 戰密 | three digits or more, first | second | whole groups, first | second |
+|---|---|---|---|---|
+| 00002-042 | 23 of 33 | 26 of 39 | 2 of 5 | 8 of 12 |
+| 00002-045 | 1 of 2 | 4 of 6 | none | none |
+| 00002-047 | 29 of 40 | 36 of 47 | 2 of 4 | 6 of 8 |
+
+**The larger captures helped little.** The body has 260 settled digits of 428 on 00002-042 (235 before), 148 of 392 on 00002-045 (112 of 436 before) and 233 of 368 on 00002-047 (221 before). The readers report that the ink of the characters covers the last digits, and that enlarging does not bring them out.
+
+**The two copies agree with each other.** Where both settle a digit it is the same one at 230 of 231 places on 00002-042, 103 of 105 on 00002-045 and 210 of 213 on 00002-047. Of the places that miss the rule on the second copy, 10 of 13 on 00002-042 and 7 of 11 on 00002-047 miss it on the first too. 11 of the 13 and 6 of the 11 differ from the rule by one digit.
+
+**Analysis.** The misses are therefore mostly stable, and not a slip of one reader. **Hypothesis, not tested:** some of them stand on the sheet itself (slips of the clerk or on the wire); the others come from strokes that readers of the same model family misread in the same way. We cannot separate the two. That these telegrams are in 戰密 remains our reading of the results, not something the measure shows.
 
 ## The three rules
 
@@ -131,6 +156,9 @@ For each telegram two AI readers (Claude) copied the sheet separately, with no t
 | 00002-045 | 134 | 80 | 108 | 4 of 4 | 0 |
 | 00002-047 | 111 | 62 | 110 | 3 of 4 | 5 |
 | 00002-051 | 58 | 45 | 53 | 20 of 20 | 28 |
+| 00002-042, copy 2 | 133 | 101 | 120 | 13 of 13 | 15 |
+| 00002-045, copy 2 | 124 | 88 | 121 | 5 of 5 | 1 |
+| 00002-047, copy 2 | 113 | 84 | 107 | 5 of 5 | 10 |
 
 In this table, "same group" includes groups that both readers left partly unread in the same way.
 
@@ -142,15 +170,15 @@ In this table, "same group" includes groups that both readers left partly unread
 - The name on -027 was copied 高, on a group read 7??9. By the rule we expect 東 (2639). It is left as copied.
 - The bottom of -027 page 5 and of -050 page 3 is missing or half hidden in our images, and so is the top of several pages.
 - **A departure from the protocol.** On one image of -027 (page 5) and one of -050 (page 3) a banner showing the item number stayed visible to the readers. The path of every working folder also contained "he-yingqin". Neither gives a number, a code or a rule.
-- For the later telegrams the banner was cut off or its text masked. For 00002-045 the last lines were seen only at half size.
-- Some readers opened the first lines of a general project guide with no bearing on these telegrams. One reader of -081 reported that a public number of the address had come to mind; it was not used.
+- For the later telegrams the banner was cut off or its text masked. For 00002-045 the last lines were seen only at half size in the first copy. For the second copies of the volume 00002 items the item number was cut off or masked, and the working folder had a neutral name. The writer had seen the images, not the readers' values, before the count.
+- Some readers opened the first lines of a general project guide with no bearing on these telegrams. One reader of -081 reported that a public number of the address had come to mind; it was not used. The third reader of the second copy of 00002-042 reported the same for one group of the address; the hidden digit was left `?`.
 
 ## The table
 
-`key.tsv` has 499 rows, code + number → character, whole groups of the body only: 236 for 東密, 58 for 戰密, 205 for 師密. The second copies, -082 and -087 are not in it.
+`key.tsv` has 509 rows, code + number → character, whole groups of the body only: 236 for 東密, 68 for 戰密, 205 for 師密. The second copies of -036 and -047, and -082 and -087, are not in it. Those of 00002-042 and 00002-047 are, as `00002-042-copy2` and `00002-047-copy2`; a pair found in both copies of a telegram is counted once in `places`.
 
 - **measured** (224 rows): the pair fits the frozen rule and stands on a telegram where that rule passed.
-- **exploratory** (275 rows): the pair does not fit the rule, or stands only on telegrams that failed or are not settled. All rows of 師密 are here, including 48 of -047 that a first version of this table called measured.
+- **exploratory** (285 rows): the pair does not fit the rule, or stands only on telegrams that failed or are not settled. All rows of 師密 are here, including 48 of -047 that a first version of this table called measured.
 
 162 of the 234 numbers for 東密 are not in the table of #5754.
 
@@ -158,7 +186,7 @@ In this table, "same group" includes groups that both readers left partly unread
 
 The sender, dates, lengths and places were known to the writer from the request; the code names were not. The first protocol covered -004 alone. The five others were announced later, while the images were being prepared and -004 was being copied; they were added by two hashed addenda, before the writer opened any image or copy and before anything was measured. Two more telegrams (-081 and -082) were set aside unopened for a later test. That test, with -087 and -088, is addendum 5. The telegrams of volume 00002 were announced later still and form a series of their own, addenda 6 and 7; addendum 7, for 00002-051, was written while the first series was being measured, before its images were opened.
 
-Protocol `f2514c3668f4c46a12b504df90caf6120c0ae440784b41e6093ab5ae53ff6f05`; addendum 1 `3e36740e237443b449b5e46a1b5d4cc4adb70f45d11b1fd697c8bb687253de89`; addendum 2 `81d62a4b97bfa6f08fce26ed68607e31c98fff8595b12daf065ffe4921f3ebbb`; note 3 `12324f5417be1a02d71e885fe373afe69032207703938c88815b79c1e4b03ad7`; addendum 4 `65b8374886c943ca8fee00118c919925ec7dfbfcf956f6990ac3f5e45f5b1403`; addendum 5 `b0c0cc5bd39dde173ea725ea2a906eb2f7a9253e67af30d2b277dfc74cbde593`; addendum 6 `c98f402de6770a0be7b0912c192c5d5f958e7946a2c5e97a4e07bab8abc62ec9`; addendum 7 `07f5d4e387ee037e58cbfbea086605ab6a46b910603714684f60f2b4f3b53fd5`. These are local hashes with no outside timestamp.
+Protocol `f2514c3668f4c46a12b504df90caf6120c0ae440784b41e6093ab5ae53ff6f05`; addendum 1 `3e36740e237443b449b5e46a1b5d4cc4adb70f45d11b1fd697c8bb687253de89`; addendum 2 `81d62a4b97bfa6f08fce26ed68607e31c98fff8595b12daf065ffe4921f3ebbb`; note 3 `12324f5417be1a02d71e885fe373afe69032207703938c88815b79c1e4b03ad7`; addendum 4 `65b8374886c943ca8fee00118c919925ec7dfbfcf956f6990ac3f5e45f5b1403`; addendum 5 `b0c0cc5bd39dde173ea725ea2a906eb2f7a9253e67af30d2b277dfc74cbde593`; addendum 6 `c98f402de6770a0be7b0912c192c5d5f958e7946a2c5e97a4e07bab8abc62ec9`; addendum 7 `07f5d4e387ee037e58cbfbea086605ab6a46b910603714684f60f2b4f3b53fd5`; addendum 8, for the larger captures, written after the first version of this folder was committed, `2daabe3d4e3b86c504e70a167fc136dac22eb435f402f3ceece9d489cf7638c8`. These are local hashes with no outside timestamp.
 
 Prior mention: at commit 99e3e8e4a50 none of the fourteen item numbers occurs in `targets/`, `research/` (with `leads.json`) or `catalogue.json`. 何應欽 occurs there in archive notices about other items and in a file on Tokyo 1932. The printed literature was not searched. The messages could be understood without this work, since the plaintext stands on the sheets. The running text is not given.
 
@@ -166,7 +194,7 @@ Prior mention: at commit 99e3e8e4a50 none of the fourteen item numbers occurs in
 
 - `pairs.tsv`: the pairs sorted by group, at least two digits read, `?` for a digit not settled; `case` = 1 marks the pair counted for its character in the main measure. Common variant forms are written as one character.
 - `pairs2.tsv`: the same for the second copies (`copy 2`) and the eight later telegrams.
-- `second_copies.tsv`: the places where the two copies of -036 and -047 differ, sorted by group; `fits` says whether each fits the rule (`out`: fewer than three digits, or no character).
+- `second_copies.tsv`: the places where the two copies of -036, -047, 00002-042, 00002-045 and 00002-047 differ (38, 15, 41, 61 and 27 places), sorted by group; `fits` says whether each fits the rule (`out`: fewer than three digits, or no character).
 - `key.tsv`: see above.
 - `replay.py`: recounts the figures, with the three rules above. The 19 other rules and the split of -036 are not recounted.
 
