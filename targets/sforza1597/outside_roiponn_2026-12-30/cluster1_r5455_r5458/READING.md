@@ -19,7 +19,7 @@
 ## Historical Context & Summary
 Two sister intelligence dispatches encrypted with the exact same homophonic Sforza key:
 - **`R5455`** reports on the internal political and military situation in **Genoa**: dismissing rumors that `[STAR]` (the Genoese Doge/lord) sleeps inside the **Castelletto** fortress while his wife and sons retreat to a galley at night, noting his financial strain, the hostility of the **Adorno** faction's popular supporters, the backing of the **Doria** and **Fregoso** factions, and his garrison of retainers, infantry, and arquebusiers (*sciopeteri*) plus two galleys kept ready.
-- **`R5458`** reports the clandestine arrival in disguise of **Francesco de Valdesturlo**, trumpeter of **Bartolomeo Colleoni** (*Bartolomeo Cogione*), carrying letters from the **Signoria of Venice**, stating that Colleoni claims to be thwarting the plans of `[CC]`, and describing an agent aged 36, short in stature, associated with **Conte Iacomo** (Jacopo Piccinino).
+- **`R5458`** reports the clandestine arrival (probably in disguise) of **Francesco** (probably of **Valdesturlo** and probably trumpeter of **Bartolomeo Colleoni**, *Bartolomeo Cogione*), carrying letters from the **Signoria of Venice**, stating that Colleoni claims to be thwarting the plans of `[CC]`, and describing an agent aged 36, short in stature, associated with **Conte Iacomo** (Jacopo Piccinino).
 
 ---
 
@@ -32,7 +32,8 @@ Two sister intelligence dispatches encrypted with the exact same homophonic Sfor
 ---
 
 ## R5458 — Normalized Italian Text
-> **[...] è venuto qui Francesco de [...], [...] de Bartolomeo Cogione, [...] [...] secreto, et ha dito a [...] da [...] [...] Comino [...] del `[STAR]` ed ha portato letere dela Signoria de Venecia, ed e esso [...] el [...] dice rompere tuti disegni di `[CC]`. Intendo ritornare [...] per [...]; se ella [...] potrà intendere tuto [...]. È de trentasei anni, picolo et [...] [...] [...] col [...] Iacomo.**
+> **[...] è venuto qui Francesco de [...], [...] de Bartolomeo Cogione, [...] [...] secreto, et ha dito a [...] da [...] [...] Comino [...] del `[STAR]` ed ha portato letere dela Signoria de Venecia, ed e esso [...] el [...] dice romp[e]r[e] tuti dise[g]ni di `[CC]`. Intendo ritornare [...] per [...]; se ella [...] potrà intendere tuto [...]. È de trentasei anni, picolo et [...] [...] [...] col [...] Iacomo.**
+> *(Bracketed letters mark editorial normalizations over the raw key output: `romp[e]r[e]` ← raw `rompara`, `dise[g]ni` ← raw `disecni` with `H=c/g`.)*
 
 ## R5458 — English Translation (with identical holes)
 > **[...] Francesco of [...], [...] of Bartolomeo Colleoni (*Cogione*), came here [...] [...] in secret, and spoke to [...] of [...] [...] Comino [...] of `[STAR]` and brought letters from the Signoria of Venice; and it is that same [...] who [...] says he will thwart all the plans of `[CC]`. I intend to return [...] via [...]; if she [...] she will be able to learn all [...]. He is thirty-six years old, short in stature, and [...] [...] [...] with [...] Iacomo.**
