@@ -1,0 +1,22 @@
+# MAIN: 24 numbers of #5680, all pieces together
+{"table": "T24", "groups": 64, "with_word": 63, "cases": 12, "distinct_numbers": 7, "in_table_without_word": 0, "best_of_200": 0.25, "median_of_200": 0.0, "agree": 12, "S": 1.0, "verdict": "met", "differ": []}
+# exploratory
+{"table": "T24, sheet words only", "groups": 60, "with_word": 60, "cases": 12, "distinct_numbers": 7, "in_table_without_word": 0, "best_of_200": 0.25, "median_of_200": 0.0, "agree": 12, "S": 1.0, "differ": []}
+{"table": "T140", "groups": 64, "with_word": 63, "cases": 32, "distinct_numbers": 23, "in_table_without_word": 0, "best_of_200": 0.1562, "median_of_200": 0.0312, "agree": 30, "S": 0.9375, "differ": [["1902", 5274, "las", ["la"]], ["4713", 1951, "haber", ["ha"]]]}
+{"table": "T140, sheet words only", "groups": 60, "with_word": 60, "cases": 30, "distinct_numbers": 21, "in_table_without_word": 0, "best_of_200": 0.1667, "median_of_200": 0.0333, "agree": 28, "S": 0.9333, "differ": [["1902", 5274, "las", ["la"]], ["4713", 1951, "haber", ["ha"]]]}
+{"table": "116 values of lot 1 only", "groups": 64, "with_word": 63, "cases": 20, "distinct_numbers": 16, "in_table_without_word": 0, "best_of_200": 0.15, "median_of_200": 0.0, "agree": 18, "S": 0.9, "differ": [["1902", 5274, "las", ["la"]], ["4713", 1951, "haber", ["ha"]]]}
+{"table": "constants 1706/1835", "groups": 64, "with_word": 63, "cases": 49, "distinct_numbers": 40, "in_table_without_word": 1, "best_of_200": 0.1429, "median_of_200": 0.0204, "agree": 46, "S": 0.9388, "differ": [["1902", 5274, "las", ["la"]], ["2094", 2062, "pue", ["pu"]], ["4713", 1951, "haber", ["ha"]]]}
+{"table": "constants, numbers outside T140", "groups": 64, "with_word": 63, "cases": 22, "distinct_numbers": 20, "in_table_without_word": 1, "best_of_200": 0.1818, "median_of_200": 0.0, "agree": 21, "S": 0.9545, "differ": [["2094", 2062, "pue", ["pu"]]]}
+# by piece
+{"table": "1902 T24", "groups": 11, "with_word": 11, "cases": 2, "distinct_numbers": 2, "in_table_without_word": 0, "best_of_200": 1.0, "median_of_200": 0.0, "agree": 2, "S": 1.0, "differ": []}
+{"table": "1902 T140", "groups": 11, "with_word": 11, "cases": 5, "distinct_numbers": 5, "in_table_without_word": 0, "best_of_200": 0.6, "median_of_200": 0.0, "agree": 4, "S": 0.8, "differ": [["1902", 5274, "las", ["la"]]]}
+{"table": "1902 constants", "groups": 11, "with_word": 11, "cases": 9, "distinct_numbers": 9, "in_table_without_word": 0, "best_of_200": 0.3333, "median_of_200": 0.1111, "agree": 8, "S": 0.8889, "differ": [["1902", 5274, "las", ["la"]]]}
+{"table": "1965 T24", "groups": 9, "with_word": 9, "cases": 4, "distinct_numbers": 4, "in_table_without_word": 0, "best_of_200": 0.5, "median_of_200": 0.0, "agree": 4, "S": 1.0, "differ": []}
+{"table": "1965 T140", "groups": 9, "with_word": 9, "cases": 5, "distinct_numbers": 5, "in_table_without_word": 0, "best_of_200": 0.6, "median_of_200": 0.0, "agree": 5, "S": 1.0, "differ": []}
+{"table": "1965 constants", "groups": 9, "with_word": 9, "cases": 6, "distinct_numbers": 6, "in_table_without_word": 0, "best_of_200": 0.5, "median_of_200": 0.1667, "agree": 6, "S": 1.0, "differ": []}
+{"table": "2094 T24", "groups": 26, "with_word": 26, "cases": 2, "distinct_numbers": 2, "in_table_without_word": 0, "best_of_200": 1.0, "median_of_200": 0.0, "agree": 2, "S": 1.0, "differ": []}
+{"table": "2094 T140", "groups": 26, "with_word": 26, "cases": 9, "distinct_numbers": 7, "in_table_without_word": 0, "best_of_200": 0.3333, "median_of_200": 0.0, "agree": 9, "S": 1.0, "differ": []}
+{"table": "2094 constants", "groups": 26, "with_word": 26, "cases": 22, "distinct_numbers": 20, "in_table_without_word": 0, "best_of_200": 0.1818, "median_of_200": 0.0455, "agree": 21, "S": 0.9545, "differ": [["2094", 2062, "pue", ["pu"]]]}
+{"table": "4713 T24", "groups": 18, "with_word": 17, "cases": 4, "distinct_numbers": 4, "in_table_without_word": 0, "best_of_200": 0.75, "median_of_200": 0.0, "agree": 4, "S": 1.0, "differ": []}
+{"table": "4713 T140", "groups": 18, "with_word": 17, "cases": 13, "distinct_numbers": 13, "in_table_without_word": 0, "best_of_200": 0.3077, "median_of_200": 0.0, "agree": 12, "S": 0.9231, "differ": [["4713", 1951, "haber", ["ha"]]]}
+{"table": "4713 constants", "groups": 18, "with_word": 17, "cases": 12, "distinct_numbers": 12, "in_table_without_word": 1, "best_of_200": 0.3333, "median_of_200": 0.0, "agree": 11, "S": 0.9167, "differ": [["4713", 1951, "haber", ["ha"]]]}
