@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv and checks key.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from pairs.tsv and pairs_second_copy.tsv, and checks key.tsv. Exit code 1 if one differs.
 
     python replay.py
 
@@ -48,12 +48,20 @@ def check(what, got, want):
     print("ok  " if got == want else "DIFF", what, got if got == want else f"{got}, expected {want}")
 
 
-NUM, BODY = {}, defaultdict(list)
-with open(HERE / "pairs.tsv", encoding="utf-8") as h:
-    for r in csv.DictReader(h, delimiter="\t"):
-        NUM[r["character"]] = [int(x) for x in r["public_numbers"].split()]
-        if r["part"] == "body":
-            BODY[r["item"]].append(r)
+NUM = {}
+
+
+def read(name):
+    body = defaultdict(list)
+    with open(HERE / name, encoding="utf-8") as h:
+        for r in csv.DictReader(h, delimiter="\t"):
+            NUM[r["character"]] = [int(x) for x in r["public_numbers"].split()]
+            if r["part"] == "body":
+                body[r["item"]].append(r)
+    return body
+
+
+BODY = read("pairs.tsv")
 HEMI = ("00005-045", "00005-041", "00005-042")
 XIN = "00002-092"
 
@@ -153,6 +161,17 @@ check("00005-041, table learned on the earlier half", halves("00005-041"), (("sa
 check("00002-092, formula written afterwards", score(formula_092, once(BODY[XIN], "first_in_item")), (94, 104))
 pages = [page_092(p) for p in range(81)]
 check("00002-092, formula: two pages never share a written page", len(set(pages)), 81)
+
+# the second copy of the three items headed 和密; 00002-092 keeps its first copy
+SECOND = read("pairs_second_copy.tsv")
+pool2 = [r for i in HEMI for r in SECOND[i]]
+seen = {r["character"] for r in pool2}
+check("second copy: the three items headed 和密", fixed(table_005, once(pool2, "first_in_pool"), pool2), ((52, 61), 0.066, "passed"))
+rest = [r for r in once(BODY[XIN], "first_in_item") if r["character"] not in seen]
+check("second copy: all four items", fixed(table_005, once(pool2, "first_in_pool") + rest, pool2 + BODY[XIN]), ((52, 131), 0.031, "failed"))
+for i, want in (("00005-045", ((20, 22), 0.227, "passed")), ("00005-041", ((22, 27), 0.148, "failed")), ("00005-042", ((17, 19), 0.211, "passed"))):
+    check(f"second copy: table of 005 on {i}", fixed(table_005, once(SECOND[i], "first_in_item"), SECOND[i]), want)
+check("usable places, first and second copy", [(len(BODY[i]), len(SECOND[i])) for i in HEMI], [(32, 30), (36, 39), (18, 21)])
 
 other = HERE.parent / "taiwan_00007_serie1" / "rules.py"
 if other.exists():
