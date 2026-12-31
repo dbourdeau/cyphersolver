@@ -23,3 +23,5 @@
   All decodes and controls run again. Target 82% of 165 groups with repairs (was 76%).
 - 2026-12-31 After the maintainer's review of pull request #4619: status set to "decoded, not read" (repairs are holes, most sentences have holes),
   profile.json, blockers and Escalation added. No reading was changed.
+- 2026-12-31 After the second review of pull request #4619: the strict count of the other two folders is used here too (`decode.py`, last count):
+  102 of 165 groups instead of 112. No reading was changed.

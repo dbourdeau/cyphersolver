@@ -23,3 +23,4 @@ The messages of May and of July 1920 were first in two folders; joined on 31 Dec
 
 - 2026-12-31 After the maintainer's review of pull request #4619: folders joined, second count added (without words taken from running text),
   statuses changed, texts split by message, profile.json, blockers and Escalation added. No reading was changed.
+- 2026-12-31 After the second review of pull request #4619: the four `reading_review` entries removed (they are for the reviewer to write). No reading was changed.

@@ -1,8 +1,9 @@
 # Station 10 reports 108 and 109, four-figure traffic to ATH, 28 February 1920 (catalogue 10629)
 
-Status: decoded, not read; key partial (labels of the day recovered, code book rebuilt in part). Of the 165 groups of the two reports, 112 (68%) are
-read straight from the rebuilt code book. 23 more (82% together) are read after repairing damaged digits; under the project's rule these count as holes.
-13 are valid groups whose word is not known, 17 are damaged beyond repair. Most sentences have holes, so this is not counted as a reading.
+Status: decoded, not read; key partial (labels of the day recovered, code book rebuilt in part). Of the 165 groups of the two reports, 102 (62%) are
+read from words the bureau itself glossed on other sheets: 52 of 85 in report 108, 50 of 80 in report 109. This is the count in `profile.json`, the same one as
+in `../sovcode-jun1920` and `../sovcode-aug1920`. 10 more groups (112, 68%) are book words settled from running text, and 23 more (82% together) are read after
+repairing damaged digits; both kinds count as holes. 13 are valid groups whose word is not known, 17 are damaged beyond repair. Most sentences have holes, so this is not counted as a reading.
 
 - Document: Central Military Archive, Warsaw-Rembertów (CAW-WBH), I.301.8.653 part 3, PDF pp. 54-55.
 - Images: https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf (SHA-256
@@ -56,7 +57,7 @@ So: ciphertext-only break of the daily labels, on a code book taken from adjacen
 
 - 108 and 109 are **not one message sent twice**. Without the line 108 received twice they have 85 and 80 groups, which are the counts in their
   own headers. Address, date and close agree; the middles differ.
-- Catalogue 10628 (lower grid of report 107) is in the same key; 68% of report 107 reads.
+- Catalogue 10628 (lower grid of report 107) is in the same key; 21 of the 37 groups of report 107 (57%) read by the strict count, 25 (68%) with the words settled from running text.
 - ATH is not shown to be Athens. ATH no. 57 of 13 February (654/1 p. 40) opens "начрад Астрахан...", which points to Astrakhan.
 
 ## Remaining gaps

@@ -20,7 +20,7 @@ middle pairs. No plaintext, crib or gloss of this period was used: **ciphertext-
 
 | Text | Best score | Next different key |
 |---|---|---|
-| all three sheets, 118 groups (24 restarts) | 86.5 | 51.7 |
+| all three sheets, 119 groups (24 restarts) | 86.5 | 51.7 |
 | 12177 and the 651/2 sheet | 67.6, the same key | 51.0 |
 | 6976 and the 651/2 sheet | 67.3, the same key but for two page labels | 52.2 |
 | the three sheets with the order of the groups shuffled, 3 times | 47.9, 63.1, 57.0 | |
