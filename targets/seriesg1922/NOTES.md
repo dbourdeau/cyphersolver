@@ -82,3 +82,7 @@ telegrams/<doc>/reading_lasry.md (with translation_lasry.md).
 fraction_read 0.414 -> 0.538; class stays "read in part" (no telegram reaches 95%). The verified words are counted
 through telegrams/<doc>/lasry_words.tsv, which replay.py now reads beside strict_words.tsv. Most of what he reads and
 we do not rests on digits where his transcription differs from ours; those words were not counted (Remaining gaps).
+
+## Reported, not checked (issue #4163, 26 December 2026)
+
+syberfisherman reports 113 digit corrections on 6959, 6960, 6962 and 6963 and a share of 67.2% with them (41.4% before). The report's DOI did not open on 26 or 30 December. Needed: the table of corrections with what the scan shows, the list of the 498 words counted without corrections, and the script of the controls. Nothing of it is counted here. The issue was closed for want of a reply and can be reopened.

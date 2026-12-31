@@ -1,6 +1,6 @@
 # Chef des Admiralstabs to Ludendorff, 17 December 1917 (catalogue 12036)
 
-Status: in progress. Decoded in part, not read. 59 of 95 code groups (62.1%) have a word with some support, 26 an uncertain word, 10 none.
+Status: in progress. Decoded in part, not read. 77 of 95 code groups (81.1%) have a word with some support (18 of them George Lasry's values, counted 31 Dec 2026), 26 an uncertain word, 10 none.
 Key state: partial. The change inside the groups is known; of the code book only two numbers are known entries.
 
 NARA RG 242, microfilm T1022, roll 948, frames 787-789 ([catalogue](https://catalog.archives.gov/id/336699062?objectPage=787)), K.Z. 75811, B 43721 B IV. German clear text with 95 five-figure groups for the important words. The images are linked, not copied.
@@ -64,7 +64,14 @@ George Lasry reads these messages further than this target does, or where it had
 
 His 35 values for the groups we left uncertain or unread were checked (`lasry_verification.tsv`,
 `lasry_verification.md`): none is given by a key held here or stands in a second telegram of ours, so none is counted
-(ours before / his claim / verified: 59 / 94 / 0; fraction_read stays 0.621). A harvest of his VB message pages found 18
+(ours before / his claim / verified: 59 / 94 / 0 on 30 Dec; 18 counted on 31 Dec 2026, below). A harvest of his VB message pages found 18
 of them with the same meaning in other decrypted messages of his site, which would give 77 of 95; they are not counted
 because his robots.txt asks AI agents not to use the site (`ai-input=no`), seen only after the harvest. One B word of
 ours (43622 *Grenze*) he reads as *holländisch*; ours kept.
+
+### Counted, 31 December 2026
+
+George Lasry gave written leave on 31 Dec 2026 (ww1ciphers.com/terms#cyphersolver) for this repository to retrieve his
+pages by automated means to compare readings and credits, and allowed these matches. The VB message pages were fetched
+again: all 18 values recur with the same meaning in other decrypted messages (ids in `lasry_verification.tsv`). They are
+counted as consistency: 77 of 95 groups (0.811). The telegram stays decoded, not read.

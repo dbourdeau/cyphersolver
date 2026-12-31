@@ -511,6 +511,15 @@ outside the sample, are printed in whole or in part.
 The other 56 were not found in the texts listed in `SOURCES.tsv`, which does not mean unpublished. *The Papers of Ulysses S. Grant* could
 not be checked, so no telegram is called new. References: `addition_2026-12-23/COLLATION.md`. The telegrams to Baldwin (Dec 1865) and Dealy (Fort Monroe) need another key.
 
+## 30 Dec 2026: Three Fort Monroe route-cipher telegrams in Cipher Book No. 1, NARA M504 roll 415 (Andrew Beling, with AI agents)
+
+Folder [`addition_2026-12-30/`](addition_2026-12-30/README.md). Method: **read with known key** (Union Cipher Book No. 1, Huntington `mssEC 43`, via `key_book1_mssEC43.tsv`).
+
+- **Three Fort Monroe telegrams** sent or relayed by operator Geo. D. Sheldon on NARA RG 107 M504 roll 415 (`NAID 295701063`, frames 0403-0404, 0363, 0362), transcribed twice from public NARA scans (second reader blind; `addition_2026-12-30/work/readers.tsv`). All **198 of 198 cipher words (100%)** and all **50 of 50 Book No. 1 code-word occurrences** are placed and decoded (`python3 targets/eckert1862/addition_2026-12-30/decode.py --check`; route control `control.py` beats 1,000 random routes, combined word-bigram `z = 5.00`, `0/1000`). Counting `banden`, `pesant`, overwritten `unity`, and initial slip `V` strictly as unnormalized gives **194 of 198 (98.0%)** from blind first-choice shapes alone (`415-0403` 89/90, `415-0363` 69/72, `415-0362` 36/36).
+- **`415-0363` (6-7 Apr 1865, Bvt. Brig. Gen. D. C. McCallum to Grant, `Local` 9x7, 72 cipher words) and `415-0362` (15 May 1865, Col. Henry Brewerton to Halleck, `Kind` 9x3, 36 cipher words):** newly read (credited `"new cipher with solution"` for these two only). McCallum asks Grant whether to proceed with Sherman's 3 April order to restore the Seaboard and Roanoke Railroad to Weldon after Richmond's fall; Brewerton reports four days before Jefferson Davis's arrival that ten casemates at Fort Monroe will be prepared without delay.
+- **`415-0403` (16 Jan 1865, Capt. H. C. Robinett to Lt. Col. T. S. Bowers, `Native` 10x8, 90 cipher words):** the NARA M504 received route-cipher witness of the ledger telegram already decoded in `decoded/mssEC25.txt` (`mssEC 25`, p. 329 no. 3), retained as the route-transposed witness without claiming a new reading.
+- **Remaining gaps (30 Dec 2026):** clipped header date on frame 0403 (confirmed as `Jan 16 / 65` by `mssEC 25` p. 329 no. 3) and overwritten tens digit on frame 0362 (`May 15`; blocker: `illegible`); minor clerk spellings `banden`/`pesant` in `415-0363` (blocker: `needs-physical-access`, receiving office fair copy not filed on roll 415); no person has collated the scans yet (`needs-human-review`).
+
 ## Transcription doubts
 
 - whole (mssEC 01 p. 83, 23 Feb 1862; also mssEC 01 pp. 117-118 and its copy mssEC 02 p. 17, 21 Mar) - read: Whole [?Whale]; checked: image (p. 83 only), decode, print; the image has a capitalised pencil word W-h-?-l-e, third letter o or a, in "one Company of Whole & two companies of sixteenth United States Infty", where "whole" makes no sense; the Official Records have "cavalry" at all three places and Whale = cavalry in 7 telegrams. Stays doubtful. (6 Dec 2026)
@@ -529,3 +538,6 @@ not be checked, so no telegram is called new. References: `addition_2026-12-23/C
 - Mar 30 1866 (mssEC 21 p. [24], heading of 21-56) - read: Nov 30 1866; checked: image, print; the month is a hasty pencil word that can be read Nov, the entry stands between 20 Oct and 17 Dec 1866, and H. Ex. Doc. 39-8 p. 3 prints the telegram under 30 Nov 1866, 4 p.m. The image was read knowing the print. (23 Dec 2026)
 - 2 grieve (mssEC 21 p. [40], 13 Jul 1867) - read: V grieve; checked: image, decode. (23 Dec 2026)
 - visions (mssEC 21 p. [31], 15 May 1867) - read: views; checked: image, sense. (23 Dec 2026)
+- unity (NARA M504 roll 415, frame 0363, L5 W8, 6-7 Apr 1865) - read: unity (Book No. 1 Period); checked: image, decode, transcription; baseline word crossed out and replaced interlinearly; blind second reader listed unity/upity/urity/usity/wity, only unity is in Book No. 1. (30 Dec 2026)
+- banden, pesant (NARA M504 roll 415, frame 0363, L7 W5 and L8 W2) - read: Baden (Roanoke) and Peasant (By the way of); checked: image, decode, transcription; single-letter clerk spellings. (30 Dec 2026)
+- V in H. V. Robinett (NARA M504 roll 415, frame 0403, P1 L10 W6, 16 Jan 1865) - read: V (telegraphic slip for H. C. Robinett); checked: image, decode, mssEC 25 p. 329 no. 3 (which also reads H V. Robinett). (30 Dec 2026)

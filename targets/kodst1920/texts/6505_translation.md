@@ -4,4 +4,8 @@ Translation of 6505_reading.md (catalogue 6505, disp. 33764, 5 Aug 1920). Square
 
 ## Translation
 
-[…] investigate at once and […]e […] […] […] (the words after "and" are unread: a word in -e and three units, one of them the grade C poselstwo) the disarming and internment w […]nie (at a place: two unread units, then nie) by the Czechs of [Ukrainian] officers and soldiers
+[…] investigate at once and […]e […] […] […] the disarming and internment in […]nie by the Czechs of [Ukrainian] officers and soldiers.
+
+## Note
+
+After 'and', the text has a word ending in *-e* and three unread units (one of them grade-C *poselstwo*); *w […]nie* is a place name of two unread units followed by *-nie*.

@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "target": "vatlat3102",
+ "title": "Quaestiones Bernardi cum suis responsibus: alchemical questions and answers in a vowel-displacement cipher, Vatican Library, Vat. lat. 3102, ff. 28r-28v",
+ "documents": [
+  {
+   "id": "f28r-28v",
+   "read": "read in part",
+   "shelfmark": "Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3102, ff. 28r (col. b) - 28v (old ff. 27r-27v)",
+   "date": "14th century",
+   "year": 1350,
+   "country": "unknown",
+   "language": "Latin",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary clear copy on the manuscript. W. R. Newbold, The Cipher of Roger Bacon (1928, archive.org bwb_P8-BYE-831), Ch. XVI, pp. 144-165 reproduces ff. 28r-28v (old 27r-27v), calls the cipher words 'meaningless letter-groups', and does not read them; J. M. Manly, Speculum 6 (1931), pp. 345-391 is paywalled on JSTOR and could not be checked in full."
+   },
+   "length": {
+    "tokens": 296,
+    "distinct": 19,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.vatlib.it/view/MSS_Vat.lat.3102",
+    "image_quality": "good",
+    "notes": "43 enciphered Latin words (296 signs: 18 distinct mapped signs plus 1 unresolved '?') transcribed from native-resolution DigiVatLib scans and checked against a second blind AI pass."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "18-sign vowel-displacement monoalphabetic substitution: vowels a,e,i,o,u/v become c,d,l,r,8; displaced consonants c,d,l,r,s take distinct graphic signs J,z,3,R,y; remaining consonants stay plain.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Bischoff, MIÖG 62 (1954), p. 6, no. 18 notes the cipher ('mit Zeichen für c, d, r') and cites W. R. Newbold, The Cipher of Roger Bacon (1928, archive.org bwb_P8-BYE-831), Ch. XVI, pp. 144-165, Plates XXVII-XXVIII, and J. M. Manly, Speculum 6 (1931), pp. 345-391. Verified on archive.org that Newbold calls the cipher words 'meaningless letter-groups' and does not read them; Manly (1931) is paywalled on JSTOR and could not be opened in full to check whether he gave the substitution key.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules. AI agents transcribed the DigiVatLib scans, recovered the 18-sign key, checked the transcription with a second blind AI pass, and ran mechanical replay and statistical controls. No person has checked the images or the reading.",
+  "tools": [
+   "targets/vatlat3102/decode.py",
+   "targets/vatlat3102/control.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Transcribed all 43 enciphered words (296 signs) on Vat. lat. 3102, ff. 28r-28v from native-resolution DigiVatLib scans, then reconciled against a second blind AI pass that recovered the same 18-sign key and caught one missed word (distillat) and five scribal omissions/slips.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference",
+    "repeat/pattern analysis"
+   ],
+   "what": "Identified the vowel-displacement structure (a,e,i,o,u -> c,d,l,r,8) and the five displaced consonant signs (J=c, z=d, 3=l, R=r, y=s) alongside unchanged plain consonants across repeated allegorical terms (galine/galli, ouum, uitellum, aqua, pullus, ianiperus).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "decode.py --check verifies 35 of 43 cipher words verbatim from key.tsv (81.4%, 247 signs in exact words; 295 of 296 signs mapped). docs/_replay.py vatlat3102 --check confirms 0 unmarked differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 247 tokens, 18 types, la-letters order 4: reading -2.100 per letter; random keys -6.585 (z 5.6); key annealed onto shuffled ciphertext best -3.568 (mean -3.697, z 15.9); annealer on the real text -2.358. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-29",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 247,
+   "types": 18,
+   "tokens_per_type": 13.72,
+   "score": -2.1,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.585,
+     "sd": 0.803,
+     "max": -4.48,
+     "z": 5.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.697,
+     "sd": 0.101,
+     "max": -3.568,
+     "z": 15.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.358,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.100; polyphony 0.0; 92 unread tokens left out; annealer on the real text from random keys reached -2.358"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "18-sign vowel-displacement substitution recovered directly from the 43 enciphered Latin words and their plain prose context on ff. 28r-28v.",
+  "key_file": "key.tsv",
+  "key_evidence": "All 18 signs recur across 2 to 36 occurrences in the 43 cipher words, producing coherent 14th-century alchemical Latin that fits the surrounding plain questions and answers.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "fraction_read": 0.814,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 35 of 43 cipher words (81.4%) verbatim from key.tsv; 33 of 43 (76.7%) from image shapes alone before settling two context-disambiguated signs (or 32 of 43, 74.4%, if the expuncted h correction in 28v-01 is also treated as doubtful). The 8 holes are 5 scribal slips/omissions, 1 suspended abbreviation, 1 uncertain 4-sign word (sies), and 1 unresolved 6-sign word.",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: transcription from DigiVatLib scans, 18-sign key recovery, mechanical replay, statistical validation, reading, and translation."
+   },
+   {
+    "who": "bischoff",
+    "role": "pointer",
+    "date": "1954",
+    "note": "MIÖG 62 (1954), p. 6, no. 18 (catalogued the cipher on ff. 27r-27v, citing Newbold 1928 and Manly 1931)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "a[l]bugo (28r-12), arb[o]ris (28r-14), genera[t]ur (28r-21, 28r-24), [a]lbus (28r-23)",
+    "blocker": "needs-physical-access",
+    "detail": "five scribal omissions or single-sign slips on the only consulted witness; a second manuscript witness of Quaestiones Bernardi is needed."
+   },
+   {
+    "item": "[?] (28v-09, g 3 t ? d l)",
+    "blocker": "illegible",
+    "detail": "unresolved 6-sign word after alchemical symbol # with ambiguous 4th sign (f/l); needs a second manuscript witness."
+   },
+   {
+    "item": "s[c]ies (28v-12, y l d y) and sereniss[ima] (28v-14, y d R d n l y y)",
+    "blocker": "needs-physical-access",
+    "detail": "uncertain 4-sign form (sies for scies or subjunctive sies) and suspended medieval abbreviation on the only consulted witness."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f28r-28v", "reading_review": {"grade": "B", "by": "PR review of #5225 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read all twelve questions and the answers; connected Latin. 35 of 43 cipher words exact, one word (28v-09) unread."},
+    "label": "Quaestiones Bernardi cum suis responsibus (ff. 28r-28v)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.814,
+    "cipher_words": 43,
+    "holes": 8,
+    "cipher_markup": "⟦⟧",
+    "summary": "Twelve alchemical questions attributed to blessed Bernard and his answers, describing the philosophical egg, hen, distillation of aqua vitae and aqua serenissima, and incubation in juniper coals and ashes."
+   }
+  ]
+ }
+}

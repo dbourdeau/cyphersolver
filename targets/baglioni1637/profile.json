@@ -1,0 +1,278 @@
+{
+ "schema_version": 1,
+ "target": "baglioni1637",
+ "title": "Malatesta Baglioni, nuncio in Vienna, to Cardinal Francesco Barberini, 14 November 1637",
+ "documents": [
+  {
+   "id": "f45r",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 7004, f. 45r",
+   "date": "1637-11-14",
+   "year": 1637,
+   "country": "Austria",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 535,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.vatlib.it/view/MSS_Barb.lat.7004/0057",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all 14 lines compared with the scan, doubtful places enlarged (AI agent). No person has checked it."
+   }
+  },
+  {
+   "id": "f46r",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 7004, f. 46r",
+   "date": "1637-11-14",
+   "year": 1637,
+   "country": "Austria",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 411,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.vatlib.it/view/MSS_Barb.lat.7004/0058",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all 11 lines compared with the scan, doubtful places enlarged (AI agent). No person has checked it."
+   }
+  },
+  {
+   "id": "f47r",
+   "read": "read",
+   "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 7004, f. 47r",
+   "date": "1637-11-14",
+   "year": 1637,
+   "country": "Austria",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 161,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://digi.vatlib.it/view/MSS_Barb.lat.7004/0059",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all four lines compared with the scan (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "A key of numbers written without a break. Two figures stand for a letter (most letters have two or three numbers) or for a small word such as che, di or il; three figures stand for longer words and names. The figure 6 alone and the numbers 40 to 49 and 95 mean nothing. The sheets belong to a series headed In proprio (his own cipher, by the contributor).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 106,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment was found: the project’s own files, and a web search (30 December 2026). The words Senza decifrato (without decipherment) stand on ff. 45r and 46r. The Nuntiaturberichte (section IV) end with 1635. The British Library has letter-books of Baglioni with a register of ciphers, by its catalogue; they were not opened and may hold a clear copy. The contributor looked through the four volumes in Rome and found no decipherment of these three sheets."
+  },
+  "attack": "known plaintext",
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Key built by the contributor from other letters of the nuncio in Barb. lat. 7004 to 7007 that have a decipherment of the time.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 261 of 278 words. Page images: f. 45r: all 14 lines compared with the scan, doubtful places enlarged; f. 46r: all 11 lines compared with the scan, doubtful places enlarged; f. 47r: all four lines compared with the scan. ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key built by the contributor from other letters of the nuncio in Barb. lat. 7004 to 7007 that have a decipherment of the time.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9388,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "261 of 278 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The review tested the key on f. 93r of the same volume, which has a decipherment on f. 92r: the numbers give si degna dirmi con la cifera delli quatordici nouembre circa la pretensi…, as the old decipherment does. That letter, deciphered on 24 December 1637, goes on with the claim of the Cardinal."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5502",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5502)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1637-1638",
+    "published": false,
+    "note": "Decipherments made in Rome at the time, bound in the same series of volumes; the key was built from them."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "111, 135 (twice), 139, 239, 775 and 787",
+    "blocker": "open-codes",
+    "detail": "the key of the time is alphabetical in parts, but the letters with a decipherment do not have these numbers (by the contributor)"
+   },
+   {
+    "item": "155 for quanto, 12 for che, 19 for nel, l[u]i, [r]isposta, se[n]tito, 11 (non) where in is needed, 19 (p) twice, and the name rech",
+    "blocker": "illegible",
+    "detail": "slips of the writer, or a short form; there is no second copy in the volume (by the contributor)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f45r",
+    "label": "f. 45r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "it",
+    "cipher_words": 149,
+    "holes": 10,
+    "read_share": 0.9329,
+    "summary": "The Cardinal comes back from Rome with nothing; Count Slavata mocks his wish for a seat in a Congregation.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5502 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "139 of 149 cipher words from the key; connected Italian; four open numbers (111, 135 twice, 139) and six slips. No person has checked it."
+    }
+   },
+   {
+    "doc": "f46r",
+    "label": "f. 46r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "it",
+    "cipher_words": 95,
+    "holes": 7,
+    "read_share": 0.9263,
+    "summary": "The Bishop is anxious about something he hopes to get from Rome.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5502 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "88 of 95 cipher words from the key; connected Italian; three open numbers and a few slips. No person has checked it."
+    }
+   },
+   {
+    "doc": "f47r",
+    "label": "f. 47r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "it",
+    "cipher_words": 34,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "No news about the elections at Besançon and Esztergom.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5502 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "34 of 34 cipher words from the key; two connected sentences. No person has checked it."
+    }
+   }
+  ]
+ }
+}

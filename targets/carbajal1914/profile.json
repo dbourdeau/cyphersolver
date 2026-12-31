@@ -24,11 +24,11 @@
     ]
    },
    "length": {
-    "tokens": 46,
+    "tokens": 40,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt",
-    "distinct": 36
+    "distinct": 35
    },
    "transcription": {
     "by": "llm from images",
@@ -42,9 +42,9 @@
   "types": [
    "code"
   ],
-  "summary": "Word code inside clear text: two alphabetical lists side by side; the code word stands a little before the plain word in the alphabet.",
+  "summary": "Word code inside clear text: the code word is a dictionary headword that stands about 260 to 860 headwords before the plain word. The mark cero dos stands after some code words.",
   "symbol_kind": "letters",
-  "distinct_symbols": 36,
+  "distinct_symbols": 35,
   "diacritics": {
    "used": false
   },
@@ -58,7 +58,7 @@
     "names",
     "titles"
    ],
-   "unread_groups": 4
+   "unread_groups": 7
   },
   "nulls": {
    "present": false
@@ -85,7 +85,7 @@
    "Claude Fable 5.2, run by Seth McIntyre"
   ],
   "first_date": "2026-12-18",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -106,13 +106,31 @@
    ],
    "what": "Maintainers' review: text compared with the image, order of the 32 pairs checked, words counted.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Issue #5496 (Seth McIntyre): the plain word stands a nearly constant number of headwords after the code word; cerodos is a mark (cero dos), not a word; seven new values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Review: the distances of the eight values that were doubtful on 19 December, foretold from the 19 sure pairs, are wrong by 4 to 61 places of 87,397; random words of the same first letter reach at most 5 of 8 so near in 200,000 trials. The eight are taken as sure. The seven values chosen with the rule in view stay probable. 32 of 40 code words.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-25",
-   "verdict": "not applicable",
-   "notes": "The alphabetical order holds for all 32 pairs, but the values were chosen with this order in view."
+   "date": "2026-12-30",
+   "verdict": "pass",
+   "notes": "Eight values posted as doubtful on 19 December, before the distance rule was known: their distances foretold from the 19 sure pairs are wrong by 4 to 61 places in a list of 87,397 words; random words of the same first letter give 0.3 of 8 on average and at most 5 of 8 in 200,000 trials. The seven newest values are not covered by this test."
   },
   "class": "read in part",
   "key": "partial",
@@ -127,20 +145,20 @@
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
-  "fraction_read": 0.522,
+  "fraction_read": 0.8,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "24 of 46 code words sure; 18 doubtful and 4 open are holes",
+  "fraction_read_source": "32 of 40 code words sure; 8 have a probable value and are holes. The mark cerodos (6 times) is not counted as a code word.",
   "gaps": [
    {
-    "item": "12 doubtful code words, cerodos six times among them",
+    "item": "turin (twice), duquesnes, escandalara, custodia, sobreverterse, contender, durable",
     "blocker": "workable",
-    "detail": "ciudadano to be tried for cerodos; the plain original to be looked for in legajo 35."
+    "detail": "Probable values; the dictionary or the four sister telegrams can prove them."
    },
    {
-    "item": "custodia, sobreverterse, contender, durable",
+    "item": "the marks cero dos, cero cuatro, cero seis, cero ocho",
     "blocker": "workable",
-    "detail": "No value; the alphabetical order gives limits."
+    "detail": "Use not known."
    }
   ],
   "credits": [
@@ -150,6 +168,13 @@
     "note": "Issue #2813, with Claude Fable 5.2: transcription, code words and reading in part.",
     "date": "2026-12-19",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2813"
+   },
+   {
+    "who": "mcintyre",
+    "role": "key corrected",
+    "note": "Issue #5496, with Claude Fable 5.2: the distance rule, the mark cero dos, new values, four sister telegrams. CC BY 4.0.",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5496"
    },
    {
     "who": "bourdeau",
@@ -167,16 +192,16 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.522,
-    "cipher_words": 46,
-    "holes": 22,
-    "summary": "Villa's offer to the President through Consul Hernández; General Felipe Ángeles as second choice; the lives of soldiers and civilians to be respected.",
+    "read_share": 0.8,
+    "cipher_words": 40,
+    "holes": 8,
+    "summary": "Villa's offer to the President through Consul Hernández: he does not recognise Carranza, gives the President the supreme command of the army, and names General Felipe Ángeles as second choice; the lives of soldiers and civilians to be respected.",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #2813 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #2813 and #5496 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-25",
-     "note": "The beginning and the end are connected Spanish. The middle clause rests on doubtful words and does not read as a sentence. The typed text was compared with the image and agrees."
+     "date": "2026-12-30",
+     "note": "Connected Spanish from beginning to end; the offer itself (support, elections, the man elected) rests on eight probable words, which are holes. The typed text was compared with the image and agrees."
     }
    }
   ],

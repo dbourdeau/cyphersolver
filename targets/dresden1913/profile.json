@@ -197,6 +197,15 @@
    ],
    "what": "Checked George Lasry's four values for the open groups (ww1ciphers.com/m/8354, list of 30 Dec 2026): all fit our brackets, none stands in a second telegram of ours or a clear copy; none counted. A harvest of his VB pages found 28355 = 1 in 17 other messages; not counted because the site's robots.txt signals ai-input=no (seen after the harvest). lasry_verification.tsv.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "George Lasry's leave of 31 Dec 2026 to retrieve his pages for comparison: the VB message pages of ww1ciphers.com fetched again (page API, 1 request a second); 28355 = 1 in 18 other decrypted messages, 12 of them contemporary decryptions. Counted as consistency: 5 of 8 groups (0.625). Our ab- guess for group 2 was wrong.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -252,7 +261,7 @@
    {
     "who": "lasry",
     "role": "key or decipherment used",
-    "note": "The WWI Cipher Repository: the old Stamm/End table values, the Default slider and the Verkehrsbuch groups attested in its decrypted messages, from which the stems, ends and bracketing entries were taken.",
+    "note": "The WWI Cipher Repository: the old Stamm/End table values, the Default slider and the Verkehrsbuch groups attested in its decrypted messages, from which the stems, ends and bracketing entries were taken. 31 Dec 2026: his value 28355 = 1 is counted, confirmed in 18 other decrypted VB messages (12 contemporary) fetched with his written leave of 31 Dec 2026.",
     "source": "https://www.ww1ciphers.com/code/vb",
     "published": true
    },
@@ -262,7 +271,7 @@
     "date": "2026-12",
     "covers": "ww1ciphers readings, list of 30 Dec 2026",
     "source": "https://www.ww1ciphers.com/m/8354",
-    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): NARA, RG 242, T1022, roll 1126, frame 0041, April 12, 1913 (https://www.ww1ciphers.com/m/8354). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings were not changed by them before the verification of 30 Dec 2026. Verification of 30 Dec 2026: his four values for the open groups fit our brackets but none is verified from material held here, so none is counted; 28355 = 1 is attested elsewhere on his site, which the maintainer may accept (lasry_verification.tsv)."
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): NARA, RG 242, T1022, roll 1126, frame 0041, April 12, 1913 (https://www.ww1ciphers.com/m/8354). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings were not changed by them before the verification of 30 Dec 2026. Verification of 30 Dec 2026: his four values for the open groups fit our brackets but none is verified from material held here, so none is counted; 28355 = 1 is attested elsewhere on his site, which the maintainer may accept (lasry_verification.tsv). 31 Dec 2026: his value 28355 = 1 is counted, confirmed in 18 other decrypted VB messages (12 contemporary) fetched with his written leave of 31 Dec 2026."
    }
   ],
   "texts": [
@@ -276,13 +285,13 @@
     "language": "de",
     "state": "read in part",
     "cipher_words": 8,
-    "holes": 4,
-    "read_share": 0.5,
+    "holes": 3,
+    "read_share": 0.625,
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
      "date": "2026-12-13",
-     "note": "Four groups give Dresden, Mittelländisches Meer and Mittelmeer-Division; the four holes are bracketed in reading.md (a Telegramm phrase, an ab- word, a Schiff phrase, unterst-) and give a coherent conjectured sentence that is not counted."
+     "note": "Four groups give Dresden, Mittelländisches Meer and Mittelmeer-Division; the holes are bracketed in reading.md (a Telegramm phrase, an ab- word, a Schiff phrase, unterst-) and give a coherent conjectured sentence that is not counted. 31 Dec 2026: group 2, 28355, now read as 1 (18 other decrypted VB messages, 12 contemporary); three holes left."
     },
     "summary": "On her way from Kiel to the Adriatic, the cruiser Dresden radios the Admiralstab under its cover address Pugio; the readable groups give the ship’s name, the Mediterranean Sea and the Mediterranean Division, which she was to join. The Admiralstab complained that the cover address was now compromised."
    }

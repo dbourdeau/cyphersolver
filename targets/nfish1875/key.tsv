@@ -1,0 +1,8 @@
+kind	index	value	shift	rule	source
+alphabet	0..25	WKFMHGONEVIDTUZSRPXBLAJQCY	0	26-letter mixed Quagmire III slider alphabet (shared plaintext/ciphertext order)	NARA RG 59 T1171 roll 1 (NAID 417267710, fr. 576-577, 1876 Red Code Spelling Code p. 579)
+indicator	0	J	22	Index letter on plaintext slider (POS['J'] = 22); first letter of 6-letter keyword JASMIN	Recovered ciphertext-only from berlin-1875-12-07
+key_position	0	A	25	C = ALPH[(POS[P] + 25) mod 26], P = ALPH[(POS[C] - 25) mod 26] (POS['A'] - POS['J'] = -1 = 25)	Recovered ciphertext-only (period-5 IC = 0.0692 + en-modern LM ascent)
+key_position	1	S	19	C = ALPH[(POS[P] + 19) mod 26], P = ALPH[(POS[C] - 19) mod 26] (POS['S'] - POS['J'] = -7 = 19)	Recovered ciphertext-only
+key_position	2	M	7	C = ALPH[(POS[P] + 7) mod 26], P = ALPH[(POS[C] - 7) mod 26] (POS['M'] - POS['J'] = -19 = 7)	Recovered ciphertext-only
+key_position	3	I	14	C = ALPH[(POS[P] + 14) mod 26], P = ALPH[(POS[C] - 14) mod 26] (POS['I'] - POS['J'] = -12 = 14)	Recovered ciphertext-only
+key_position	4	N	11	C = ALPH[(POS[P] + 11) mod 26], P = ALPH[(POS[C] - 11) mod 26] (POS['N'] - POS['J'] = -15 = 11)	Recovered ciphertext-only

@@ -1,0 +1,261 @@
+{
+ "schema_version": 1,
+ "target": "pariswien1913",
+ "title": "Paris: three number notices in the Fremden-Blatt, Vienna, June 1913 to May 1914",
+ "documents": [
+  {
+   "id": "1913-06-04",
+   "read": "read",
+   "shelfmark": "Österreichische Nationalbibliothek, ANNO, Fremden-Blatt (Vienna), 4 June 1913, p. 28",
+   "date": "4 June 1913",
+   "year": 1913,
+   "country": "Austria-Hungary",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 68,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://data.onb.ac.at/ANNO/fdb19130604?seite=28",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1914-03-07",
+   "read": "read",
+   "shelfmark": "Österreichische Nationalbibliothek, ANNO, Fremden-Blatt (Vienna), 7 March 1914, p. 27",
+   "date": "7 March 1914",
+   "year": 1914,
+   "country": "Austria-Hungary",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 58,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://data.onb.ac.at/ANNO/fdb19140307?seite=27",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  },
+  {
+   "id": "1914-05-03",
+   "read": "read",
+   "shelfmark": "Österreichische Nationalbibliothek, ANNO, Fremden-Blatt (Vienna), 3 May 1914, p. 58",
+   "date": "3 May 1914",
+   "year": 1914,
+   "country": "Austria-Hungary",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 68,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://data.onb.ac.at/ANNO/fdb19140503?seite=58",
+    "notes": "Contributor's agent; not compared with the page image in the review. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The alphabet numbered backwards from A, 23, to X, 1. Z is a plus sign.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository and none in it for these headings; a short web search on 30 December 2026 found none."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "Key found by the contributor: The alphabet numbered backwards from A, 23, to X, 1. Z is a plus sign.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 29 of 32 words. 0 of 3 notice(s) compared with the page image.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone. The numbers follow the alphabet without a gap, and three notices of eleven months give connected German with the same rule.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9062,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "29 of 32 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The numbers follow the alphabet without a gap, and three notices of eleven months give connected German with the same rule."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5542",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5542)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "4 June 1913: gr[o]ssen, mi[t]",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   },
+   {
+    "item": "3 May 1914: Glü[c]kwünsche",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1913-06-04",
+    "label": "4 June 1913",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 12,
+    "holes": 2,
+    "read_share": 0.8333,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5542 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "10 of 12 cipher words from the key; connected German sentences. No person has checked it."
+    },
+    "summary": "He shares in a great sorrow."
+   },
+   {
+    "doc": "1914-03-07",
+    "label": "7 March 1914",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 10,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5542 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "10 of 10 cipher words from the key; connected German sentences. No person has checked it."
+    },
+    "summary": "Back in Vienna on 26 March."
+   },
+   {
+    "doc": "1914-05-03",
+    "label": "3 May 1914",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "de",
+    "cipher_words": 10,
+    "holes": 1,
+    "read_share": 0.9,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5542 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "9 of 10 cipher words from the key; connected German sentences. No person has checked it."
+    },
+    "summary": "Meeting is not possible for now."
+   }
+  ]
+ }
+}

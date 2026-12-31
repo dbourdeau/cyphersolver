@@ -1,28 +1,31 @@
-# Monoalphabetic letter substitution key (Gen. Carlos Fuero, Saltillo & Monterrey -> Minister of War, Sept-Oct 1876)
-# Distinct from the numerical key (1..98) of Gen. Fuero's 1 January 1876 telegram (targets/fuero1876, #11500).
-# Semi-ordered Spanish alphabet mapping with e=e, o=o, r=r, v=v fixed and consecutive runs a->h/b->i, g->m/h->n/i->ñ, l->q/m->s/n->t, t->a/u->b.
+# Letter key of General Carlos Fuero, Saltillo and Monterrey, to the Minister of War, September-October 1876 (catalogue 13031)
+# Not the number key (1..98) of his telegram of 1 January 1876 (targets/fuero1876, catalogue 11500).
+# Rule (Joshua Farrow, issue #5538): alphabet of 25 letters without k and w; e, f, o, r, v (FUERO, with u written v) stand for themselves; the other 20 letters move five places on.
+# First recovery of the table, without the rule: Feng-Yi (Hamilton) Wang, 28 December 2026. The rule changed f = c to f = f, j = q to j = c, p = f to p = j, y = j to y = q, and added u = ñ.
+# source: words that the key gives with no wrong letter. "by the rule" = no such word has the letter.
 cipher	plain	source
-a	t	11631 p.74 (contar), p.78 (tropas, ejercito, situacion, tengo), p.96 (rescate); 11510 p.165, p.175
-b	u	11631 p.74 (sucedido), p.78 (desnudas, situacion); 11510 p.175 (Guanajuato, utilizarlo)
-c	x	11631 p.96 (exigirle: e c ñ m ñ r q e)
-d	y	11631 p.74 (cayendo), p.78 (hayan, y agobiadas); 11510 p.165 (y)
-e	e	11631 p.74 (he, orden, sucedido, ella), p.78 (ejercito, desnudas, gobierno), p.96 (apoderarse, rescate)
-f	c	11631 p.74 (cayendo, sucedido, contar, con), p.78 (ejercito, situacion, sacrificar), p.96 (capital, rescate); 11510 p.165 (China), p.175 (sospechosa)
-g	z	11510 p.175 (utilizarlo, on the sheet b a ñ g ñ g h r q o)
-h	a	11631 p.74 (cayendo, ha, para, contar, ella), p.78 (tropas, hayan, agobiadas, situacion, salvar), p.96 (apoderarse, capital, rescate); 11510 p.165, p.175
-i	b	11631 p.78 (agobiadas, gobierno, deber)
-j	q	11631 p.78 (que)
-l	d	11631 p.74 (cayendo, orden, sucedido), p.78 (desnudas, agobiadas, del, grandes), p.96 (apoderarse, del)
-m	g	11631 p.78 (agobiadas, gobierno, grandes, tengo); 11510 p.175 (Guanajuato)
-n	h	11631 p.74 (he, ha), p.78 (hayan); 11510 p.165 (China), p.175 (sospechosa)
-ñ	i	11631 p.74 (sucedido, mismo), p.78 (ejercito, agobiadas, situacion, gobierno, simpatias), p.96 (exigirle); 11510 p.165, p.175
-o	o	11631 p.74 (cayendo, sucedido, lo, mismo, no, contar, con), p.78 (tropas, ejercito, gobierno), p.96 (apoderarse); 11510 p.165, p.175
-p	f	11631 p.78 (sacrificar)
-q	l	11631 p.74 (cayendo/callendo, lo, ella), p.78 (del, las, salvar, la), p.96 (exigirle); 11510 p.165 (el), p.175 (utilizarlo)
-r	r	11631 p.74 (orden, por, para, contar), p.78 (tropas, ejercito, gobierno, grandes, salvar), p.96 (apoderarse, exigirle, rescate); 11510 p.165, p.175
-s	m	11631 p.74 (mismo), p.78 (miseria, simpatias)
-t	n	11631 p.74 (cayendo, orden, no, contar, con), p.78 (desnudas, situacion, gobierno, grandes, tengo)
-v	v	11631 p.78 (salvar); 11510 p.165 (Treviño)
-x	p	11631 p.74 (pase, por, para), p.78 (tropas, por, simpatias), p.96 (apoderarse); 11510 p.165 (apoderen), p.175 (sospechosa)
-y	j	11631 p.78 (ejercito); 11510 p.175 (Guanajuato)
-z	s	11631 p.74 (se, pase, las, sucedido, mismo, ellas), p.78 (tropas, desnudas, situacion, grandes, salvar), p.96 (apoderarse, rescate); 11510 p.175 (sospechosa)
+a	t	contar, tropas, ejercito
+b	u	sucedido, desnudas, situacion
+c	x	by the rule
+d	y	hayan, y
+e	e	callendo, he, se
+f	f	falsa
+g	z	by the rule
+h	a	callendo, pase, las
+i	b	gobierno
+j	c	callendo, sucedido, contar
+l	d	callendo, sucedido, de
+m	g	gobierno, grandes, tengo
+n	h	he, ha, hayan
+ñ	i	sucedido, mismo, sin
+o	o	callendo, por, sucedido
+p	j	ejercito, juicio
+q	l	callendo, las, lo
+r	r	por, para, contar
+s	m	mismo, mi, me
+t	n	callendo, no, contar
+u	ñ	by the rule
+v	v	salvara
+x	p	pase, por, para
+y	q	by the rule
+z	s	se, pase, las

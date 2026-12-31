@@ -142,6 +142,8 @@ George Lasry reads these messages further than this target does, or where it had
 
 - NARA, RG 59, M316, roll 42, frame 1260, May 31, 1921 (ww1ciphers m9558): https://www.ww1ciphers.com/m/9558 (Groups read site/CS/total (estimate): 106/82/106). Credit asked: Reading by George Lasry, following Craig Vander Galien and Daniel Bourdeau, 27 December 2026
 
+Credit order (30 December 2026, research/ww1ciphers_lasry_2026-12-30/credit_order.md): S13 was decoded here first, on 14 December 2026 (key, decode and the sense of the message, then "decoded, not read"); his reading of 27 December is later and fuller, and his site names Craig Vander Galien and Daniel Bourdeau before him. profile.json credits him for S13 as verification (a later reading), no longer as solution.
+
 ## Verification of George Lasry's readings (30 December 2026)
 
 His reading of S13 was checked unit by unit against our transcription decoded with key.json under this folder's

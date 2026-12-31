@@ -4,4 +4,4 @@ Translation of 6742_reading.md (catalogue 6742, 1343/II, 22 Jan 1920). Square br
 
 ## Translation
 
-On the 17th of January our troops […] into the [territories] of the […] […] […] granted to [Poland]. On the […]th […] on the […] […] front we reached: […]ts - to the […] […see] - Fordon - [north] of […] - Nakło - Wissek […] on the […] front […] […] […] […] the frontier [granted] by the […]. An [armed] […] clash at [Gniewkowo] ([Argenau]) […] because of the difference between [Polish] and [German] [time]. The incident has been cleared up and […]. […] […] of a [Polish] soldier […] […] […] […]. […] […] are [behaving] calmly.
+On the 17th of January our [troops] […]y into the [territories] of […]u […]go granted to [Poland]. On the […]th […] on the front […] […] we [reached]: […]ts - to the […] […see] - Fordon - [north] of […]y - Nakło - Wissek 100 on the [front] […] […] […] […] […][j][…] […] the frontier [granted] by […]em. [Armed] clash at [Gniewkowo] ([Argenau]) […] because of the difference in [Polish] and [German] [time]. The incident was cleared up and z[…]any. […] […] of a [Polish] soldier […] […] […]a de[…] […]. […] […] are [behaving] calmly.

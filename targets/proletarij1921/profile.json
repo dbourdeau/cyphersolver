@@ -35,7 +35,7 @@
         "by": "llm from images",
         "image_quality": "good",
         "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0868.jpg",
-        "notes": "Two-pass blind transcription from native scan plus internal second-model blind audit. Interlinear '17' stands over digits 4-5 ('71') of 40271 (recorded in alternatives.tsv)."
+        "notes": "Two-pass blind transcription from native scan plus internal second-model blind audit. Interlinear '17' stands over digits 4-5 ('71') of typed 40271, correcting the group to 40217 (ко-ра-и-не = крайне, adopted following the maintainers' review of PR #5369; raw 40271 recorded in alternatives.tsv)."
       }
     },
     {
@@ -126,7 +126,7 @@
       "Gemini"
     ],
     "first_date": "2026-12-29",
-    "last_date": "2026-12-29"
+    "last_date": "2026-12-30"
   },
   "solution": [
     {
@@ -145,7 +145,7 @@
         "statistical test",
         "manual reconstruction"
       ],
-      "what": "Verified cell 46='ж' on both Bureau sheets (restoring strict нуждаемся, распоряжение, может), ran 200 shuffled-group and 200 random-key controls per wire (all 0/200), and ran whole-text Russian 4-gram validation (ru_validate.py: pass, score -2.808, z=10.3 vs random keys, z=4.2 vs shuffled refit).",
+      "what": "Verified cell 46='ж' on both Bureau sheets (restoring strict нуждаемся, распоряжение, может), ran 200 shuffled-group and 200 random-key controls per wire (all 0/200), and ran whole-text Russian 4-gram validation (ru_validate.py: score -2.805, z=9.6 vs random keys, underdetermined vs 6 shuffled refits on this short 175-token / 57-type external-key sample; negative --control verdict fail).",
       "result": "worked"
     }
   ],
@@ -158,10 +158,10 @@
     "contribution": [
       "transcription"
     ],
-    "fraction_read": 0.697674,
+    "fraction_read": 0.714286,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv and replay.py count 30 strict unedited words out of 43 cipher words (13 holes, 69.77%) across both telegrams (042-0868: 16/20 = 80.00%; 660-5-p29: 14/23 = 60.87%) using Polish Cipher Bureau cell values only.",
+    "fraction_read_source": "words.tsv and replay.py count 30 strict unedited words out of 42 cipher words (12 holes, 71.43%) across both telegrams (042-0868: 16/19 = 84.21%; 660-5-p29: 14/23 = 60.87%) using Polish Cipher Bureau cell values only.",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -172,34 +172,34 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 174,
-      "types": 56,
-      "tokens_per_type": 3.11,
-      "score": -2.808,
+      "tokens": 175,
+      "types": 57,
+      "tokens_per_type": 3.07,
+      "score": -2.805,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.694,
-          "sd": 0.184,
-          "max": -4.056,
-          "z": 10.3,
+          "mean": -4.693,
+          "sd": 0.197,
+          "max": -4.142,
+          "z": 9.6,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -2.89,
-          "sd": 0.019,
-          "max": -2.87,
-          "z": 4.2,
-          "p": 0.1429
+          "mean": -2.872,
+          "sd": 0.078,
+          "max": -2.784,
+          "z": 0.9,
+          "p": 0.4286
         }
       },
-      "power": -2.749,
-      "verdict": "pass",
-      "notes": "Russian 4-gram adapter to docs/_validate.py passed across all 174 extracted table-13130 cells (5 unread/gap cells excluded; score -2.808 vs best shuffled refit -2.870); negative --control run scored -2.986 (underdetermined)."
+      "power": -2.712,
+      "verdict": "underdetermined",
+      "notes": "Russian 4-gram adapter to docs/_validate.py across all 175 extracted table-13130 cells (4 unread/gap cells excluded; score -2.805 vs random keys -4.693, z=9.6, p=0.005; underdetermined against 6 shuffled refits at 3.07 tokens/type on this short external-key sample); negative --control run scored -2.887 (fail)."
     },
     "provenance": "contributed",
     "credits": [
@@ -234,10 +234,10 @@
         "translation": "texts/042-0868/en.txt",
         "clear_markup": "⟨⟩",
         "summary": "Mikhailov (signed Leonidov) requests urgent funds sent to Mikhailov by the first courier opportunity, or an instruction to Kazimir to issue money to him.",
-        "cipher_words": 20,
-        "holes": 4,
-        "read_share": 0.8,
-        "note": "16/20 strict words (80.0%) under the Bureau sheets (46=ж on both sheets validates нуждаемся and распоряжение; 68=не on 631/4 p. 86 validates мне and денег; 55550[2] 83171 67515 gives clean nominative Михайлов before trailing 76778=ус)."
+        "cipher_words": 19,
+        "holes": 3,
+        "read_share": 0.842105,
+        "note": "16/19 strict words (84.2%) under the Bureau sheets (interlinear '17' over '71' of 40271 -> 40217 gives ко-ра-и-не = [?крайне], staying open due to extra о, per the maintainers' review of PR #5369; 46=ж on both sheets validates нуждаемся and распоряжение; 68=не on 631/4 p. 86 validates мне and денег; 55550[2] 83171 67515 gives clean nominative Михайлов before trailing 76778=ус)."
       },
       {
         "doc": "660-5-p29", "reading_review": {"grade": "B", "by": "PR review of #5369 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "The whole text was read. The request to hand Malvina over to the Commissariat is clear, but only 14 of 23 words are exact and two stretches give no sense."},
@@ -258,14 +258,14 @@
     ],
     "gaps": [
       {
-        "item": "Bureau table 13130 struck cell 41 and blank cell 33",
+        "item": "Bureau table 13130 blank cell 33",
         "blocker": "no-key-material",
-        "detail": "Cell 41 ('ва') is struck out on 631/4 p. 86 and blank on 631/3 p. 52 (leaving opening 40271 in 042-0868 unread), and cell 33 is blank on both sheets (leaving [?Михайлов] in 660-5-p29 unread)."
+        "detail": "Cell 33 is blank on both 631/4 p. 86 and 631/3 p. 52 (leaving [?Михайлов] in 660-5-p29 unread). Struck cell 41 is no longer entered once interlinear '17' corrects 40271 to 40217 in 042-0868."
       },
       {
-        "item": "042-0868, opening 40271 (with interlinear '17') and 36821, missing 'т' in средс[т]вах, and trailing group 76778 (ус)",
+        "item": "042-0868, opening 40217 36821 (кораине for крайне), missing 'т' in средс[т]вах, and trailing group 76778 (ус)",
         "blocker": "illegible",
-        "detail": "Interlinear '17' sits over '71' of 40271 (giving 40217=кора), 36821 yields ине/иче, 65217..82218 lacks 'т', and trailing 76778 gives 'ус' after clean nominative Михайлов; no second copy exists in local CAW files."
+        "detail": "Interlinear '17' over '71' of typed 40271 gives 40217=кора, so 40217 36821 reads ко-ра-и-не ([?крайне], hole for extra о); 65217..82218 lacks 'т', and trailing 76778 gives 'ус' after clean nominative Михайлов; no second copy exists in local CAW files."
       },
       {
         "item": "660-5-p29, handwritten copying slips (4-digit 7593, 65747=луей, 41413, 28693), two unparsed stretches (лужетна, халкешдое), and overstrikes 08?72 and ?3342",

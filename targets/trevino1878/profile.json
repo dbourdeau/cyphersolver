@@ -394,6 +394,42 @@
     "image_quality": "good",
     "notes": "Copied from the image by the contributor's agent. Not compared with the scan in the review. No person has checked it."
    }
+  },
+  {
+   "id": "11965 pp. 22-23",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11965, PDF pp. 22-23",
+   "date": "1879-01-15",
+   "year": 1879,
+   "country": "Mexico",
+   "route": "Monterrey -> Mexico City",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11965 pp. 24-25.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 399,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_11965.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11965.pdf#page=22",
+    "image_quality": "good",
+    "notes": "Copied by the contributor. 397 numbers and twice a sign si. All were compared with the scan in the review by an AI agent; one was changed (65 for 66 in fijan). No person has checked it."
+   }
   }
  ],
  "system": {
@@ -440,7 +476,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -495,6 +531,12 @@
    "date": "2026-12-30",
    "kind": "verification",
    "what": "7 more telegrams (issue #5240) run through the key by script: 111 of 145 cipher words straight from the key, 21 more from the clear copies, 13 not settled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "1 more telegram, of January 1879 (issue #5525), run through the key by script: 57 of 70 cipher words straight from the key, 12 more from the clear copy, 1 not settled.",
    "result": "worked"
   }
  ],
@@ -556,6 +598,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Clear copies of the time in the same files (11891 p. 206; 11891 p. 267; 11891 p. 83; 11891 p. 86)."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Find, copy and reading of the telegram of 15 January 1879, read before the clear copy was opened. No tool is named in the issue.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5525"
    }
   ],
   "gaps": [
@@ -583,13 +632,18 @@
     "item": "11891 pp. 204-205: 1 of 33 words not settled",
     "blocker": "no-key-material",
     "detail": "The clear copy of the time has a blank here or does not settle them."
+   },
+   {
+    "item": "11965 pp. 22-23: larga (1 of 70 words) not settled",
+    "blocker": "no-key-material",
+    "detail": "The numbers give lrga; the clear copy of the time has another word, gran."
    }
   ],
   "notes": "No image in the repository; the scans are linked.",
-  "fraction_read": 0.871,
+  "fraction_read": 0.894,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "243 of 279 cipher words: 111 of 134 before, 132 of 145 in the 7 telegrams of issue #5240 (111 from the key, 21 more from the clear copies). Before: Strict count: words that the key gives with no wrong, missing or extra number, 111 of 134 over four telegrams.",
+  "fraction_read_source": "312 of 349 cipher words: 111 of 134 in the first four telegrams, 132 of 145 in the 7 of issue #5240, 69 of 70 in the one of issue #5525 (words given by a clear copy of the same telegram count). For the first four a strict count: words that the key gives with no wrong, missing or extra number.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -833,6 +887,29 @@
      "reader_kind": "model",
      "date": "2026-12-30",
      "note": "Read in Spanish, clear and cipher together: whole sentences. Not compared with the scan in the review. No person has checked it."
+    }
+   },
+   {
+    "doc": "11965 pp. 22-23",
+    "label": "15 January 1879, Naranjo: attempts at revolution",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_11965.txt",
+    "decryption": "decryption_11965.txt",
+    "reading": "reading_11965.md",
+    "reading_section": "## 15 January 1879, Naranjo: attempts at revolution",
+    "translation": "translation_11965.md",
+    "summary": "Naranjo distrusts the 29th Battalion, has no horses, and expects Caamaño in Durango and Chihuahua.",
+    "cipher_words": 70,
+    "holes": 1,
+    "read_share": 0.986,
+    "note": "57 of 70 cipher words straight from the key, 12 more from the clear copy of the time, 1 not settled (larga: the copy has gran).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5525 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. The numbers and the clear copy were compared with the scan in the review by an AI agent. No person has checked it."
     }
    }
   ]

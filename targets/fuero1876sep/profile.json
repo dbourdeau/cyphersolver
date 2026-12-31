@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "fuero1876sep",
- "title": "General Carlos Fuero, Saltillo and Monterrey, to the Minister of War: five telegrams in a semi-ordered letter cipher, September–October 1876 (catalogue 13031)",
+ "title": "General Carlos Fuero, Saltillo and Monterrey, to the Minister of War: five telegrams in a letter cipher, September–October 1876 (catalogue 13031)",
  "documents": [
   {
    "id": "13031",
@@ -22,10 +22,10 @@
     "location": [
      "none"
     ],
-    "source": "Recovered directly from ciphertext analysis across all five telegrams (distinct from the numerical key of targets/fuero1876)."
+    "source": "Recovered from the ciphertext. Escobedo's draft answer in clear (11510 p. 176) names Bustillos and Buso."
    },
    "length": {
-    "tokens": 456,
+    "tokens": 450,
     "distinct": 25,
     "unit": "symbols",
     "measured": true,
@@ -42,9 +42,9 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Semi-ordered 1-to-1 monoalphabetic letter substitution (24 attested letters with e, o, r, v fixed and consecutive shifted runs), distinct from the numerical key of Fuero's Jan 1876 telegram (targets/fuero1876), without word divisions.",
+  "summary": "One letter for one letter, 25 letters: e, f, o, r, v (FUERO) stand for themselves and the other 20 are shifted five places. Another key than the number key of Fuero's telegram of January 1876 (targets/fuero1876). No word divisions.",
   "symbol_kind": "letters",
-  "distinct_symbols": 24,
+  "distinct_symbols": 25,
   "diacritics": {
    "used": false
   },
@@ -71,7 +71,7 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11510 and 11631 from Memórica México, transcribed all five telegrams letter-by-letter from the scans, verified that targets/fuero1876's numerical key does not apply, recovered the 24-entry letter substitution key, and ran replay and 5,000-trial permutation controls.",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) directed archival decipherment and verification; AI collaborator (Gemini) downloaded AHSEDENA XI/481.4/11510 and 11631 from Memórica México, transcribed all five telegrams letter-by-letter from the scans, verified that targets/fuero1876's numerical key does not apply, recovered the 24-entry letter substitution key, and ran replay and 5,000-trial permutation controls. Joshua Farrow (warrofua) sent a second copy and the rule of the key (issue #5538), with an AI vision workflow.",
   "models": [
    "Gemini"
   ],
@@ -79,9 +79,9 @@
    "targets/fuero1876sep/replay.py",
    "targets/fuero1876sep/control.py"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -114,6 +114,15 @@
    "kind": "transcription",
    "what": "Review (AI agent, for the maintainers): compared all five telegrams with the scans: signs in eight lines corrected; recount 43/83 words, control Z = +16.85. Class set to not read (under 60%).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Issue #5538 (Joshua Farrow): the key is a rule, FUERO fixed and the other 20 letters shifted by five. j = c, p = j, y = q, f = f in place of f = c, p = f, y = j, j = q; the earlier copy had entered j as f. Checked on the scans in the review: 49 of 93 words with no wrong letter.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -121,7 +130,7 @@
   "key": "recovered",
   "first_break": false,
   "method": "key recovered from ciphertext-only",
-  "method_basis": "All 24 attested entries of Gen. Fuero's Sept–Oct 1876 letter substitution key were recovered across five telegrams (Z = +16.85, 0/5000; project noted key on 23 Dec 2026); 43/83 cipher words read cleanly, while telegraphically garbled spans (notably on 11510 p. 165 marked 'Se está rectificando' and 11510 p. 175) remain open as [...].",
+  "method_basis": "The table came from the ciphertext (Wang, 28 December 2026); its rule and four corrected letters from a second copy (Farrow, issue #5538). 49 of 93 cipher words come out with no wrong letter; the sheets have many slips.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -139,38 +148,45 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Independent letter-by-letter transcription of all five telegrams, 24-entry letter key recovery, Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-30",
+    "note": "The rule of the key, four corrected letters, a second copy of the five telegrams and a new reading. CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5538"
    }
   ],
-  "fraction_read": 0.5181,
+  "fraction_read": 0.5269,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "43 of 83 cipher words read cleanly (29 marked words with telegraph/clerk slips + 11 unread garbled spans left open as [...]; 0.0% unmarked diff in replay).",
+  "fraction_read_source": "count.py: 49 of 93 cipher words come from the key with no wrong, missing or extra letter; 44 holes.",
   "verification": [
    "statistical test",
    "historical consistency"
   ],
   "validation": {
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
-   "tokens": 456,
+   "tokens": 450,
    "types": 25,
-   "tokens_per_type": 18.24,
-   "score": -9.321,
+   "tokens_per_type": 18.0,
+   "score": -9.1036,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -9.8214,
-     "sd": 0.0297,
-     "max": -9.6307,
-     "z": 16.85,
-     "p": 0.0
+     "mean": -12.469,
+     "sd": 0.4168,
+     "max": -10.8662,
+     "z": 8.07,
+     "p": 0.0002
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 24 plaintext values in key.tsv on #13031: Z = +16.85, 0/5000 (embedded_es_corpus)."
+   "notes": "5,000 random permutations of the 25 plaintext values in key.tsv: 0 as high (lang/lexicons/es.json.gz)."
   },
-  "key_evidence": "Recovered 24-entry semi-ordered letter key decodes core clauses across all five Fuero telegrams (Z = +16.85, 0/5000).",
+  "key_evidence": "A regular table (one rule for 25 letters) that gives connected clauses in all five telegrams; 0 of 5,000 shuffled keys score as high.",
   "provenance": "contributed",
   "texts": [
    {
@@ -184,10 +200,10 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
-    "summary": "General Carlos Fuero reports from Saltillo and Monterrey (Sept–Oct 1876) on troop shortages and demoralization, revolutionary agents plotting to seize the state capital, movements of Treviño near El Toro and China, and suspicious conduct around Guanajuato and Antillón.",
-    "cipher_words": 83,
-    "holes": 40,
-    "read_share": 0.5181
+    "summary": "Fuero asks if the force of Zacatecas can be counted on, describes troops without clothes or pay, warns of a plan to seize the Minister's family, and reports on Treviño at El Toro, Bustillos and Buzo.",
+    "cipher_words": 93,
+    "holes": 44,
+    "read_share": 0.5269
    }
   ]
  }

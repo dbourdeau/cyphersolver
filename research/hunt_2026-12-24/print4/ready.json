@@ -1,0 +1,76 @@
+[
+ {
+  "title": "G. A. von Münchhausen to George II, Berlin, 10 June 1740: four lines of cipher left undeciphered at the end of his report (Hannover Des. 11 IV Berlin I Bestallungen Nr. 75, ff. 38v-39r)",
+  "year": 1740,
+  "date": "10 June 1740",
+  "correspondents": "Gerlach Adolf von Münchhausen (Hanoverian envoy) → George II, King of Great Britain and Elector of Hanover",
+  "place": "Berlin",
+  "language": "German",
+  "region": "Germany",
+  "period": "1701-1800",
+  "shelfmark": "Staatsarchiv Hannover, Des. 11 IV Berlin I Bestallungen Nr. 75 (Acta der Geh. Kanzlei: Absendung des G. A. v. Münchhausen nach Berlin 1740), ff. 38v bottom and 39r top; present NLA Hannover signature (Des. 11 = Calenberg Brief 11) not checked",
+  "folio_note": "Frensdorff prints the report and notes after its last sentence (p. 24 n. 2, checked on page image n117): 'Hierauf (Bl. 38b unten und Bl. 39a oben) folgen noch vier Zeilen in Chiffern, die unaufgelöst geblieben sind.' An earlier passage of the same report, from 'Inzwischen' on f. 36v (p. 23 n. 1, page image n116), is in cipher 'die Auflösung darüber geschrieben' and Frensdorff prints it in clear, so the same key is partly given on the leaves before.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "Not printed in figures; the editor says the four lines stayed undeciphered. Original in the Hannover state archive, not seen.",
+  "why": "The Hanoverian envoy's report from Berlin a week after Frederick the Great's accession, on the renewal of the 'foedus perpetuum' between Hanover and Prussia; the closing lines were put in cipher.",
+  "score_note": "About four manuscript lines of cipher (length in groups unknown). Interlinear decipherment of another cipher passage in the same report should give much of the key.",
+  "verify": "Order images of ff. 36v-39r of Des. 11 IV Berlin I Bestallungen Nr. 75 (NLA Hannover); rebuild the key from the passage with the decipherment written above it (f. 36v ff.) and apply it to the four lines on ff. 38v-39r. Check fascicle Nr. 7b (Münchhausen's returned private acta, ff. 1-38) for a key or a draft.",
+  "source": "F. Frensdorff, 'G. A. von Münchhausens Berichte über seine Mission nach Berlin im Juni 1740', Abhandlungen der K. Gesellschaft der Wissenschaften zu Göttingen, phil.-hist. Kl., N.F. 8, no. 2 (1905), p. 24 n. 2; archive.org copy AKGWG1905",
+  "links": [
+   {
+    "label": "Frensdorff 1905, p. 24, on archive.org",
+    "href": "https://archive.org/details/AKGWG1905/page/n117/mode/1up"
+   },
+   {
+    "label": "Source note with the archive fascicles, p. 10",
+    "href": "https://archive.org/details/AKGWG1905/page/n103/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane print4",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Printed edition, page image n117 of AKGWG1905 opened 24 Dec 2026 (footnote 2 on p. 24)",
+    "extent": "Four lines of cipher (editor's count), ff. 38v-39r",
+    "cipher": "Editor: 'folgen noch vier Zeilen in Chiffern, die unaufgelöst geblieben sind'. No ciphertext printed."
+   },
+   "prior_art": {
+    "decode": "DECODE dumps in research/catalogue_harvest/decode (views, list, batch, out) searched for Münchhausen/Munchhausen and Hannover/Hanover 1730s-40s: no line.",
+    "tomokiyo": "Cached unsolved.htm searched for Hanover, Hannover and Münchhausen: no line.",
+    "lasry": "Cached GL.htm (targets/esp318/lit/crypt/GL.htm) searched for the same names: no line.",
+    "edition": "Frensdorff 1905 prints the decipherment of the earlier cipher passage (as written above the cipher) and states the last four lines are unread; no later edition of the report was found.",
+    "literature": "A web search found the 2023 edition of a Münchhausen diary from the Reichstag (Schick and Ziegler, Historische Kommission München), a different text; nothing on this report's cipher. Second reader: Droysen, Koser, Politische Correspondenz and Hannover editions not checked beyond one web search."
+   },
+   "key_check": "No Hanoverian key of 1740 held in the repo. The same report's interlinear decipherment of an earlier passage (from 'Inzwischen' on f. 36v, per the editor's note 'Von hier ab Chiffreschrift, die Auflösung darüber geschrieben', p. 23 n. 1) is the key source; not tested, the original not being online.",
+   "duplicates": "known.py 'Münchhausen', 'Des. 11', '1740': only catalogue entries for Knörr's reports to Hieronymus von Münchhausen (NLA Wolfenbüttel 2 Alt 560-579), another correspondence. No entry for this report.",
+   "searches": [
+    {
+     "query": "archive.org full-text: \"Zeilen in Chiffern\"",
+     "result": "5 hits; this footnote in AKGWG1905 (and a copy, bwb_W9-CMT-618_8)"
+    },
+    {
+     "query": "known.py Münchhausen / Des. 11 / 1740",
+     "result": "no duplicate"
+    },
+    {
+     "query": "Web: Münchhausen Berlin Juni 1740 Bericht Chiffre Frensdorff Des. 11 Hannover Bestallungen",
+     "result": "no decipherment or discussion of the cipher"
+    },
+    {
+     "query": "Second reader 24 Dec: page images n116-n117 and n103 of AKGWG1905; web search 'Münchhausen Bericht Berlin 10. Juni 1740 Georg II Chiffre foedus perpetuum'",
+     "result": "footnote and folios confirmed (Bl. 38b unten, 39a oben); no print of the four lines found. Politische Correspondenz (Frederick's own letters), Droysen, Koser and Hannover editions not opened: not checked."
+    }
+   ]
+  }
+ }
+]
