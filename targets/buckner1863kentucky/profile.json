@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "target": "buckner1863kentucky",
+ "title": "Maj. Gen. S. B. Buckner to Brig. Gen. J. W. Frazer, Loudon, 30 August 1863: two Cumberland Gap Vigenere telegrams in newly recovered keyword OURKENTUCKYHOME (NARA RG 109, Ch. II Vol. 235, NAID 24621771, frame 0155)",
+ "documents": [
+  {
+   "id": "235-0155-8am",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 235 (NAID 24621771), frame 0155, MS p. 150 (bottom, 8 A.M.)",
+   "date": "30 Aug 1863",
+   "year": 1863,
+   "country": "Confederate States",
+   "route": "Loudon, Tennessee -> Cumberland Gap",
+   "places": {
+    "from": "Loudon, Tennessee",
+    "to": "Cumberland Gap"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 30, Part 4 (warofrebellion304unit), p. 571, prints the clear text without noting the cipher or keyword.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 10,
+    "distinct": 8,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/235-0155-8am.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan chapter-2-volume-235-0155.jpg (8585x3360 px)",
+    "image_quality": "good",
+    "notes": "Two visual transcriptions from zoomed native-resolution crop (second reader blind; work/readers.tsv). 10/10 cipher letters exact from blind first-choice shapes alone."
+   }
+  },
+  {
+   "id": "235-0155-11pm",
+   "read": "read",
+   "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 235 (NAID 24621771), frame 0155, MS p. 150 (top, 11 P.M.)",
+   "date": "30 Aug 1863",
+   "year": 1863,
+   "country": "Confederate States",
+   "route": "Loudon, Tennessee -> Cumberland Gap",
+   "places": {
+    "from": "Loudon, Tennessee",
+    "to": "Cumberland Gap"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 30, Part 4 (warofrebellion304unit), p. 568, prints the clear text without noting the cipher or keyword.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 19,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/235-0155-11pm.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan chapter-2-volume-235-0155.jpg (8585x3360 px)",
+    "image_quality": "good",
+    "notes": "Two visual transcriptions from zoomed native-resolution crop (second reader blind; work/readers.tsv). 24/25 letters exact from blind first-choice shapes alone; 25/25 (100%) exact after settling G04 pos 6 {W,N,M,U,TV}->N."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Confederate Army Vigenere cipher on the standard 26-letter tabula recta with the previously unrecorded 15-letter keyword OURKENTUCKYHOME (distinct from published MYOLDKENTUCKYHOME), starting at offset 0 for each telegram and advancing only on enciphered letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "Distinct key from the June-July 1863 MANCHESTERBLUFF telegrams in the same volume (targets/johnston1863/)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 30, Part 4 (warofrebellion304unit), pp. 568 and 571, prints both 30 August 1863 telegrams in clear without mentioning the cipher or keyword.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the search scope; AI agents located frame 0155 in NARA RG 109 NAID 24621771, made two visual transcriptions (the second blind), recovered the previously unrecorded 15-letter keyword OURKENTUCKYHOME, verified both telegrams against Official Records Ser. I Vol. 30 Pt. 4, and ran controls. No person has compared this reading against the source images yet.",
+  "tools": [
+   "decode.py",
+   "control.py",
+   "replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Two visual transcriptions of NARA RG 109 Ch. II Vol. 235 frame 0155 from native-resolution zoomed grayscale crops (second reader blind; work/readers.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "crib testing"
+   ],
+   "what": "Published MYOLDKENTUCKYHOME failed at all 17 offsets; aligning the shared KENTUCKY segment across the 8 A.M. and 11 P.M. telegrams recovered the exact 15-letter keyword OURKENTUCKYHOME, decoding all 35/35 cipher letters with zero errors.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Scored OURKENTUCKYHOME under lang/lm.py (en-modern, order 4, spaces=True) in control.py: -2.2087 nats/char, beating all 14 wrong offsets (mean -9.0781, max -8.3435), published Confederate keywords including MYOLDKENTUCKYHOME (best -4.4583) and OLDKENTUCKYHOME (best -3.0401), and all 2,000 random 15-letter keys (mean -9.0601 +/- 0.7791, max -6.2423, z = 8.79, 0/2000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "Checked Official Records Ser. I Vol. 30 Pt. 4 (Archive.org warofrebellion304unit): confirmed both 30 August 1863 telegrams are printed in clear on pp. 568 and 571 without mentioning the cipher or keyword.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "already solved",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "first_break": false,
+  "method_basis": "Clear text of both telegrams was printed in Official Records Ser. I Vol. 30 Pt. 4 (pp. 568, 571) without noting the cipher or keyword; this work transcribes the archival cipher originals from NARA RG 109 and recovers the previously unrecorded 15-letter keyword OURKENTUCKYHOME (distinct from MYOLDKENTUCKYHOME listed in Satoshi Tomokiyo, Cryptiana, 'Confederate Ciphers during the Civil War', and corroborated by Buckner's 22 Aug and 2 Sep 1863 dispatches asking for 'the new key').",
+  "key_evidence": "OURKENTUCKYHOME at offset 0 reproduces 34/35 letters (97.1%) from blind first-choice shapes alone and 35/35 letters (100.0%) after settling one blind-listed ink alternative across both telegrams, matching the OR Ser. I Vol. 30 Pt. 4 clear text verbatim and scoring -2.2087 nats/char under en-modern (order 4, spaces=True), beating MYOLDKENTUCKYHOME (best -4.4583), all 14 wrong offsets, and 2,000 random 15-letter keys (z = 8.79, 0/2000) in control.py.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py and work/readers.tsv: 35 of 35 cipher letters (1.000) and 7 of 7 cipher groups exact after settling 1 blind-listed ink alternative (235-0155-11pm G04 pos 6 {W,N,M,U,TV}->N); 34 of 35 cipher letters (0.971) exact from blind first-choice shapes alone.",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: transcribed both archival cipher originals from NARA RG 109 NAID 24621771 frame 0155 (second reader blind) and recovered the previously unrecorded 15-letter Confederate keyword OURKENTUCKYHOME",
+    "date": "2026-12-29"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Contemporary 1863 decipherment printed in clear in Official Records Ser. I Vol. 30 Pt. 4 (pp. 568 and 571)",
+    "source": "https://archive.org/details/warofrebellion304unit"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "235-0155-8am",
+    "label": "235-0155-8am: Buckner to Frazer, 30 Aug 1863, 8 A.M.",
+    "transcription": "transcription/235-0155-8am.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading/235-0155-8am.md",
+    "translation": "translation/235-0155-8am.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 3,
+    "holes": 0,
+    "summary": "Buckner orders Brig. Gen. Frazer to hold Cumberland Gap according to his first instructions of a week earlier."
+   },
+   {
+    "doc": "235-0155-11pm",
+    "label": "235-0155-11pm: Buckner to Frazer, 30 Aug 1863, 11 P.M.",
+    "transcription": "transcription/235-0155-11pm.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading/235-0155-11pm.md",
+    "translation": "translation/235-0155-11pm.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 4,
+    "holes": 0,
+    "summary": "Buckner confirms that the evacuation order was genuine, notes he has asked Gen. Bragg for further orders, and directs Frazer to carry out the evacuation by tomorrow afternoon unless countermanded."
+   }
+  ]
+ }
+}
