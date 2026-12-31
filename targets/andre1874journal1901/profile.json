@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "target": "andre1874journal1901",
+ "title": "1874. (signed André) in Le Journal, July 1901 (two notices)",
+ "documents": [
+  {
+   "id": "1901-07-13",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 13 July 1901, p. 8, Petite Correspondance (bpt6k7624127n)",
+   "date": "13 July 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 51,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624127n/f8.item",
+    "image_quality": "good",
+    "notes": "Verified at 3x zoom against the native BnF Gallica IIIF scan (3529x4904); corrects dyo -> dyc from issue #4886."
+   }
+  },
+  {
+   "id": "1901-07-28",
+   "read": "read",
+   "shelfmark": "BnF JOD-220, Le Journal (Paris), 28 July 1901, p. 6, Petite Correspondance (bpt6k7624142b)",
+   "date": "28 July 1901",
+   "year": 1901,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 59,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k7624142b/f6.item",
+    "image_quality": "good",
+    "notes": "Verified at 3x zoom against the native BnF Gallica IIIF scan (3538x4918); corrects trailing stop after ebeigfpb to a comma."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "20-letter 1-to-1 monoalphabetic substitution over phonetic French spelling (word division kept).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading found in this repository, on Didier Müller's Le Figaro list, in open GitHub issues/PRs, or on the web. Logged as unread in research/french_papers_2026-12-29/candidates.json (issue #4886)."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "João Costa directed the analysis, scan verification, and packaging with Antigravity (Gemini Neon).",
+  "models": [
+   "Antigravity (Gemini Neon)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "what": "Recovered the complete 20-letter monoalphabetic bijection from ciphertext-only using simulated annealing on fr-modern.o5.sp and verified both notices at 3x zoom against the native BnF IIIF scans.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Deterministic replay (check.py, docs/_replay.py --check: 29/30 exact words, 0 unmarked diffs) and statistical controls (control.py: Ctrl 1 z=+7.66, 0/2000; Ctrl 2 z=+10.93, 0/25 on fr-modern.o5.sp).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Single 20-letter 1-to-1 monoalphabetic bijection recovered from the two July 1901 notices together reads both into connected phonetic French (29/30 exact cipher words, 96.7%; 110 ciphertext letters across two issues).",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.9667,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "29 of 30 cipher words in the counted texts (reading.md, 1 marked misprint gblcbbt -> revieen).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "pass",
+   "notes": "Joint 20-letter bijection over 110 ciphertext letters (29/30 exact cipher words); Ctrl 1 (2000 random keys) z=+7.66 (0/2000) on fr-modern.o5.sp and z=+6.27 (0/2000) on fr-modern.o4.ns; Ctrl 2 (25 matched gibberish ciphertexts via SA) z=+10.93 (0/25) on fr-modern.o5.sp."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4886",
+    "note": "Initial unread lead logged in research/french_papers_2026-12-29/candidates.json (CC BY 4.0)."
+   },
+   {
+    "who": "joaocpst-code",
+    "role": "solution",
+    "date": "2026-12-29",
+    "source": "https://doi.org/10.5281/zenodo.25771989",
+    "note": "3x BnF scan verification, ciphertext-only key recovery, readings, translations, and statistical controls, with Antigravity (Gemini Neon); CC BY 4.0 (data/docs) / MIT (scripts).",
+    "published": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*gblcbbt* (revieen for reviens)",
+    "blocker": "illegible",
+    "detail": "doubled b (e) in the printed notice of 13 July 1901"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1901-07-13",
+    "label": "13 July 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 12,
+    "holes": 1,
+    "read_share": 0.9167,
+    "floor_used": true,
+    "summary": "I love you, darling, and suffer from missing you; come back quickly."
+   },
+   {
+    "doc": "1901-07-28",
+    "label": "28 July 1901",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 18,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "All my thoughts go to you; write and come back quickly to kiss me."
+   }
+  ],
+  "first_break": true
+ }
+}
