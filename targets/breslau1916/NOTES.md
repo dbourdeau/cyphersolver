@@ -52,6 +52,7 @@ The contributor used the letter order to place the open groups of messages 31 to
 - *Message 34*: *yübt* and *mkyz* fall where *soll* and *gestern* would stand, both words of the clear text. *töpw*, *mcpw*, *möxw* and *mapv* fall on no word of it.
 - *Messages 32 and 33*: nothing falls on a known text.
 - The d of *mdeg* was read in the review on 31 December on frames 55 (No. 3) and 60 (message 31) at full size, so *mheg* can be dropped.
+- Tarruck Wheeler, 31 December 2026 (issue #5179), not checked here: *mggv* in `words_weak.tsv` should be *mgqv* (frame 65), and its number 640 is not in the diary text of frame 27, so the value has no support. New idea, not tested: the groups *fva?*, *mna?* and *lbj?* stand for a full stop, comma or colon; by the contributor's matching all 19 places fall on a break in the diary text, but the pattern was found in the same messages.
 - *mdev* stands in Breslau 4 and in the 0325 message (frame 67). *einlaufen* for it is only a proposal. Against it: by the contributor's reading the diary text of Breslau 6 has *einlaufen* too, but Breslau 6 has no *mdev*; between *btkz* and *btoö* stand *gvba* and *mdrv*. No other message with a clear text has *mdev* or *mdeg*. No value was added and nothing is counted.
 - With *tkuc* the contributor now puts q before u. The pairs that stay wrong are the two of *von*, and Sure against Trapezunt and Breslau against Goeben, which our test leaves out because they are names.
 

@@ -1985,6 +1985,8 @@ Score = 0.25 D + 0.25 H + 0.20 N + 0.10 R + 0.10 F + 0.10 V. Equal scores share 
 
 ## Not ranked
 
+Not ranked: **Marcellus de Swart (St Petersburg) and Cornelis Calkoen (Dresden) ↔ the States General**, fourteen letters in the code of the “register of Mr Calkoen”, Nationaal Archief 1.10.29 inv. 3893, 3960, 4010, 4041, 4080 and 1.01.02 inv. 8756 (not in the catalogue; contributed by Andrew Beling, PRs #4127 and #5229) ([write-up](https://cyphersolver.com/deswart1745.html)): decoded, not read, so no difficulty score yet (31 Dec 2026).
+
 [Cairo Genizah recipe book (T-S K24.23 and ENA 3211.2)](https://cyphersolver.com/tsk2423.html). Partial reading with Bohak’s published key. The continuous recipe remains open.
 
 

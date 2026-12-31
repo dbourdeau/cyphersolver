@@ -4,21 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two Confederate cipher keys, 1863 and 1865</title>
-<meta name="description" content="Six Confederate telegrams in Vigen&egrave;re cipher from the National Archives, with two keys that are not in the lists known to us: WEMETBYCHANCE (Walker, Texas, 1865) and OURKENTUCKYHOME (Buckner, Tennessee, 1863).">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Six Confederate telegrams in Vigen&egrave;re cipher from the National Archives, with two keys that are not in the lists known to us: WEMETBYCHANCE (Walker, Texas, 1865) and OURKENTUCKYHOME (Buckner&hellip;" data-full="Six Confederate telegrams in Vigen&egrave;re cipher from the National Archives, with two keys that are not in the lists known to us: WEMETBYCHANCE (Walker, Texas, 1865) and OURKENTUCKYHOME (Buckner, Tennessee, 1863).">
+<link rel="stylesheet" href="style.css?v=9e65eb37">
+<meta name="date" content="2026-12-31">
+<meta name="last-modified" content="2026-12-31">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/walker1865.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/walker1865.html">
+<meta property="og:title" content="Two Confederate cipher keys, 1863 and 1865">
+<meta property="og:description" content="Six Confederate telegrams in Vigen&egrave;re cipher from the National Archives, with two keys that are not in the lists known to us: WEMETBYCHANCE (Walker, Texas, 1865) and OURKENTUCKYHOME (Buckner&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Two Confederate keys: Walker in Texas, 1865, and Buckner in Tennessee, 1863","description":"Six Confederate telegrams in Vigenère cipher from the National Archives, with two keys that are not in the lists known to us: WEMETBYCHANCE (Walker, Texas, 1865) and OURKENTUCKYHOME (Buckner…","url":"https://cyphersolver.com/walker1865.html","mainEntityOfPage":"https://cyphersolver.com/walker1865.html","inLanguage":"en","image":["https://cyphersolver.com/hero_poster.png"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Andrew Beling"}],"datePublished":"2026-12-31T22:32:03Z","dateModified":"2026-12-31"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Two Confederate keys 1863 and 1865","item":"https://cyphersolver.com/walker1865.html"}]}</script>
+<!-- social:end -->
 </head>
-<body>
-<!-- site:nav -->
-<section class="hero">
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Forty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="voynich-replicas.html"><b>Voynich replicas</b><span class="d">Twelve modern imitation pages: can you tell them from the real book?</span></a></li><li><a href="historians.html"><b>For historians</b><span class="d">Study a document and publish with us</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero op op-side"><!-- op --><div class="op-lead"><!-- /op -->
   <div class="cipherstrip" translate="no">USG WXOB HVRAGCO HUZBTGQU<br>you send Forneys division<br>key: WEM ETBY CHANCEW EMETBYCH</div>
   <p class="kicker">Texas and Tennessee &middot; Vigen&egrave;re cipher, two keywords &middot; August 1863 and March 1865</p>
-  <h1>Two Confederate keys: Walker in Texas, 1865, and Buckner in Tennessee, 1863</h1>
+  <h1>Two Confederate keys: Walker in Texas, 1865, and Buckner in Tennessee, 1863</h1><!-- op --><blockquote class="op-quote short" dir="auto" translate="no"><p>On account of the swollen condition of the streams</p></blockquote><!-- /op -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
   <p class="sub">A general in Houston plans the route of a division through flooded country, and another tells the garrison of Cumberland Gap to leave.</p>
-  <p class="meta">Daniel Bourdeau</p>
-</section>
+  <!-- op --><p class="op-verdict v-part"><b>Deciphered in part.</b> <a href="glossary.html#ct">The key was recovered from the ciphertext alone</a>.</p></div><figure class="op-fig op-cover" translate="no"><p dir="auto">USG WXOB HVRAGCO HUZBTGQU</p><figcaption>From the ciphertext, as transcribed. No image of the original is published here.</figcaption></figure><div class="op-record"><!-- /op --><p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-31">31 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial</p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#ajbeling">Andrew Beling</a> (new cipher with solution, solution) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (earlier solution)</p><!-- /credits -->
+<!-- op --></div><!-- /op --></section>
 <main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#walker">Walker to Shreveport, March 1865</a><a href="#buckner">Buckner to Cumberland Gap, 30 August 1863</a><a href="#check">How sure it is</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Keys recovered from the ciphertext &middot; 50 of 55 cipher words</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial</span></p>
 <dl>
   <dt>The telegrams</dt><dd>Four from Major General John G. Walker, Houston, 11 to 15 March 1865. Two from Major General Simon B. Buckner, Loudon, Tennessee, 30 August 1863. Most of each text is in clear.</dd>
   <dt>Where</dt><dd>National Archives, RG 109, Chapter II, volume 137 (NAID 19085416) and volume 235 (NAID 24621771): the copybooks of telegrams sent.</dd>
@@ -60,6 +110,266 @@
 <li>In the review an AI agent ran the scripts again and read all six texts. It did not open the scans. No person has checked the letters.</li>
 </ul>
 
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>137-0061-170: Walker to E. Kirby Smith, 11 Mar 1865 (#170) <span class="st partial">read in part</span></h3>
+<p>Walker recommends routing Forney&#x27;s division via Milam, Hemphill, and Jasper to Town Bluff on the Neches River because streams are swollen, noting his corn depot at Jasper and steamer access to Beaumont, and warning the proposed route would take over six weeks to reach Houston.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (86% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/transcription/137-0061-170.txt">137-0061-170.txt</a></p><pre translate="no"># NARA RG 109, Ch. II Vol. 137 (NAID 19085416), frame 0061, MS p. 116, Telegram #170
+# Houston, 11 March 1865 — Maj. Gen. J. G. Walker to Gen. E. Kirby Smith, Shreveport
+# Settled cipher groups (22 groups, 119 cipher letters); &#x27;=&#x27; word delimiters omitted.
+USG WXOB HVRAGCO HUZBTGQU VVC QEPMQ AFKROIYW EJH VELQCF AO GQAJ FXYYG
+YPNEYKRW EZH GFAOLS
+GQAJ FXYYG
+HCZPRT
+FAEGQHOR
+LHSCGV
+OXQEFFPU
+OOHUXKR</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/decryption.txt">decryption.txt</a></p><pre translate="no"># Mechanical Vigenere decryption for walker1865 (keyword: WEMETBYCHANCE, length 13)
+# Continuous keystream starting at offset 0 for each telegram; clear prose does not advance the key.
+
+== 137-0061-170 | Houston, Mch 11/65 — Maj. Gen. J. G. Walker to Gen. E. Kirby Smith, Shreveport (#170, MS p. 116) (22 groups, 119 cipher letters)
+CIPHER: USG WXOB HVRAGCO HUZBTGQU VVC QEPMQ AFKROIYW EJH VELQCF AO GQAJ FXYYG YPNEYKRW EZH GFAOLS GQAJ FXYYG HCZPRT FAEGQHOR LHSCGV OXQEFFPU OOHUXKR
+KEY   : WEM ETBY CHANCEW EMETBYCH ANC EWEME TBYCHANC EWE METBYC HA NCEW EMETB YCHANCEW EME TBYCHA NCEW EMETB YCHANC EWEMETBY CHANCE WEMETBYC HANCEWE
+PLAIN : YOU SEND FORNEYS DIVISION VIA MILAM HEMPHILU AND JASPED TO TOWN BLUFF ANGELINA AND NECMES TOWN BLUFF JASPER BEAUMONT JASPER STEAMERS HOUSTON
+TEXT  : Cypher dispatches received. On account of the swollen condition of the streams I recommend that YOU SEND FORNEYS DIVISION VIA MILAM HEMPHILU AND JASPED TO TOWN BLUFF to which point the ANGELINA AND NECMES are navigable for Steamers TOWN BLUFF is ten miles from JASPER and the latter seventy miles to BEAUMONT I have a corn depot at JASPER and can send other supplies by STEAMERS If that route is decided upon, the troops could not reach HOUSTON by the route proposed in six weeks.
+
+== 137-0062-174 | Houston, Mch 14/65 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs (#174, MS p. 118) (5 groups, 36 cipher letters)
+CIPHER: LSXMZOYEZOYF FNMSEWF FGTPUKPH EZH CBQRLR
+KEY   : WEMETBYCHANC EWEMETB YCHANCEW EME TBYCHA
+PLAIN : POLIGNACSOLD BRIGADE HEMPHILL AND JASPER
+TEXT  : Will POLIGNACSOLD BRIGADE come by HEMPHILL AND JASPER
+
+== 137-0062-175 | Houston, Mch 14th 1865 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Shreveport (#175, MS p. 118) (17 groups, 90 cipher letters)
+CIPHER: PVMRLQMTH TUG ADSXI HG DQYNRAW ZMHMLJMP IY JCXAV FLX ICCCYOCKCESI MIC UPCX CRZ TQVABNU AHR NMCLF FTURGYIRU
+KEY   : WEMETBYCH ANC EWEME TB YCHANCE WEMETBYC HA NCEWE MET BYCHANCEWEME TBY CHAN CEW EMETBYC HAN CEWEM ETBYCHANC
+PLAIN : TRANSPORA THE WHOLE OF FORNEYS DIVISION BY WATER THE HEAVYBAGGAGE THE SICK AND PERHAPS THE LIGHT BATTERIES
+TEXT  : Your cypher dispatch of to-day received. If the two steamers now up the Sabine, with stores for Shreveport, return to Beaumont in time, I can TRANSPORA THE WHOLE OF FORNEYS DIVISION BY WATER If not the steamboats I have left will not be sufficient for more than THE HEAVYBAGGAGE THE SICK AND PERHAPS THE LIGHT BATTERIES
+
+== 137-0062-177 | Houston, Mch 15th 1865 — Maj. Gen. J. G. Walker to Brig. Gen. Boggs, Shreveport (#177, MS p. 119) (4 groups, 21 cipher letters)
+CIPHER: PAQRMZ ERNHG JYJHDIW NCP
+KEY   : WEMETB YCHAN CEWEMET BYC
+PLAIN : TWENTY GPGHT HUNDRED MEN
+TEXT  : General Robertson reports TWENTY GPGHT HUNDRED MEN in camps, of which eight hundred and fifty are on duty at Dallas and Tyler.
+
+# Total: 4 telegrams, 48 cipher groups, 266 cipher letters.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/reading/137-0061-170.md">137-0061-170.md</a></p><pre translate="no"># Telegram #170: Maj. Gen. J. G. Walker to Gen. E. Kirby Smith, Houston, 11 March 1865
+# Source: NARA RG 109, Ch. II Vol. 137 (NAID 19085416), frame 0061, MS p. 116
+# Key: WEMETBYCHANCE (13-letter Vigenere, offset 0); brackets mark three single-letter clerk slips.
+
+## Reading
+
+Cypher dispatches received. On account of the swollen condition of the streams I recommend that you send Forneys division via Milam Hemphil[l] and Jaspe[r] to Town Bluff, to which point the Angelina and Nec[h]es are navigable for steamers. Town Bluff is ten miles from Jasper and the latter seventy miles to Beaumont. I have a corn depot at Jasper and can send other supplies by steamers. If that route is decided upon, the troops could not reach Houston by the route proposed in six weeks.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/translation/137-0061-170.md">137-0061-170.md</a></p><pre translate="no"># Telegram #170: Modernized English (11 March 1865)
+
+Cipher dispatches received. On account of the swollen condition of the streams, I recommend that you send Forney&#x27;s division via Milam, Hemphill, and Jasper to Town Bluff, to which point the Angelina and Neches are navigable for steamers. Town Bluff is ten miles from Jasper, and the latter seventy miles to Beaumont. I have a corn depot at Jasper and can send other supplies by steamers. If that route is decided upon, the troops could not reach Houston by the route proposed in six weeks.</pre></details>
+<h3>137-0062-174: Walker to W. R. Boggs, 14 Mar 1865 (#174)</h3>
+<p>Walker asks Boggs whether Polignac&#x27;s old brigade will come by Hemphill and Jasper.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/transcription/137-0062-174.txt">137-0062-174.txt</a></p><pre translate="no"># NARA RG 109, Ch. II Vol. 137 (NAID 19085416), frame 0062, MS p. 118, Telegram #174
+# Houston, 14 March 1865 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs
+# Settled cipher groups (5 groups, 36 cipher letters); &#x27;=&#x27; word delimiters omitted.
+LSXMZOYEZOYF FNMSEWF
+FGTPUKPH EZH CBQRLR</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/decryption.txt">decryption.txt</a></p><pre translate="no"># Mechanical Vigenere decryption for walker1865 (keyword: WEMETBYCHANCE, length 13)
+# Continuous keystream starting at offset 0 for each telegram; clear prose does not advance the key.
+
+== 137-0061-170 | Houston, Mch 11/65 — Maj. Gen. J. G. Walker to Gen. E. Kirby Smith, Shreveport (#170, MS p. 116) (22 groups, 119 cipher letters)
+CIPHER: USG WXOB HVRAGCO HUZBTGQU VVC QEPMQ AFKROIYW EJH VELQCF AO GQAJ FXYYG YPNEYKRW EZH GFAOLS GQAJ FXYYG HCZPRT FAEGQHOR LHSCGV OXQEFFPU OOHUXKR
+KEY   : WEM ETBY CHANCEW EMETBYCH ANC EWEME TBYCHANC EWE METBYC HA NCEW EMETB YCHANCEW EME TBYCHA NCEW EMETB YCHANC EWEMETBY CHANCE WEMETBYC HANCEWE
+PLAIN : YOU SEND FORNEYS DIVISION VIA MILAM HEMPHILU AND JASPED TO TOWN BLUFF ANGELINA AND NECMES TOWN BLUFF JASPER BEAUMONT JASPER STEAMERS HOUSTON
+TEXT  : Cypher dispatches received. On account of the swollen condition of the streams I recommend that YOU SEND FORNEYS DIVISION VIA MILAM HEMPHILU AND JASPED TO TOWN BLUFF to which point the ANGELINA AND NECMES are navigable for Steamers TOWN BLUFF is ten miles from JASPER and the latter seventy miles to BEAUMONT I have a corn depot at JASPER and can send other supplies by STEAMERS If that route is decided upon, the troops could not reach HOUSTON by the route proposed in six weeks.
+
+== 137-0062-174 | Houston, Mch 14/65 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs (#174, MS p. 118) (5 groups, 36 cipher letters)
+CIPHER: LSXMZOYEZOYF FNMSEWF FGTPUKPH EZH CBQRLR
+KEY   : WEMETBYCHANC EWEMETB YCHANCEW EME TBYCHA
+PLAIN : POLIGNACSOLD BRIGADE HEMPHILL AND JASPER
+TEXT  : Will POLIGNACSOLD BRIGADE come by HEMPHILL AND JASPER
+
+== 137-0062-175 | Houston, Mch 14th 1865 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Shreveport (#175, MS p. 118) (17 groups, 90 cipher letters)
+CIPHER: PVMRLQMTH TUG ADSXI HG DQYNRAW ZMHMLJMP IY JCXAV FLX ICCCYOCKCESI MIC UPCX CRZ TQVABNU AHR NMCLF FTURGYIRU
+KEY   : WEMETBYCH ANC EWEME TB YCHANCE WEMETBYC HA NCEWE MET BYCHANCEWEME TBY CHAN CEW EMETBYC HAN CEWEM ETBYCHANC
+PLAIN : TRANSPORA THE WHOLE OF FORNEYS DIVISION BY WATER THE HEAVYBAGGAGE THE SICK AND PERHAPS THE LIGHT BATTERIES
+TEXT  : Your cypher dispatch of to-day received. If the two steamers now up the Sabine, with stores for Shreveport, return to Beaumont in time, I can TRANSPORA THE WHOLE OF FORNEYS DIVISION BY WATER If not the steamboats I have left will not be sufficient for more than THE HEAVYBAGGAGE THE SICK AND PERHAPS THE LIGHT BATTERIES
+
+== 137-0062-177 | Houston, Mch 15th 1865 — Maj. Gen. J. G. Walker to Brig. Gen. Boggs, Shreveport (#177, MS p. 119) (4 groups, 21 cipher letters)
+CIPHER: PAQRMZ ERNHG JYJHDIW NCP
+KEY   : WEMETB YCHAN CEWEMET BYC
+PLAIN : TWENTY GPGHT HUNDRED MEN
+TEXT  : General Robertson reports TWENTY GPGHT HUNDRED MEN in camps, of which eight hundred and fifty are on duty at Dallas and Tyler.
+
+# Total: 4 telegrams, 48 cipher groups, 266 cipher letters.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/reading/137-0062-174.md">137-0062-174.md</a></p><pre translate="no"># Telegram #174: Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Houston, 14 March 1865
+# Source: NARA RG 109, Ch. II Vol. 137 (NAID 19085416), frame 0062, MS p. 118
+# Key: WEMETBYCHANCE (13-letter Vigenere, offset 0); all 36 letters exact after settling overwritten G05 pos 5.
+
+## Reading
+
+Will Polignacs old brigade come by Hemphill and Jasper?</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/translation/137-0062-174.md">137-0062-174.md</a></p><pre translate="no"># Telegram #174: Modernized English (14 March 1865)
+
+Will Polignac&#x27;s old brigade come by Hemphill and Jasper?</pre></details>
+<h3>137-0062-175: Walker to W. R. Boggs, 14 Mar 1865 (#175)</h3>
+<p>Walker reports he can transport the whole of Forney&#x27;s division by water if two Sabine River steamers return to Beaumont in time; otherwise remaining steamboats can carry only heavy baggage, the sick, and perhaps the light batteries.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/transcription/137-0062-175.txt">137-0062-175.txt</a></p><pre translate="no"># NARA RG 109, Ch. II Vol. 137 (NAID 19085416), frame 0062, MS p. 118, Telegram #175
+# Houston, 14 March 1865 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Shreveport
+# Settled cipher groups (17 groups, 90 cipher letters); &#x27;=&#x27; word delimiters omitted.
+PVMRLQMTH TUG ADSXI HG DQYNRAW ZMHMLJMP IY JCXAV
+FLX ICCCYOCKCESI MIC UPCX CRZ TQVABNU AHR NMCLF FTURGYIRU</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/decryption.txt">decryption.txt</a></p><pre translate="no"># Mechanical Vigenere decryption for walker1865 (keyword: WEMETBYCHANCE, length 13)
+# Continuous keystream starting at offset 0 for each telegram; clear prose does not advance the key.
+
+== 137-0061-170 | Houston, Mch 11/65 — Maj. Gen. J. G. Walker to Gen. E. Kirby Smith, Shreveport (#170, MS p. 116) (22 groups, 119 cipher letters)
+CIPHER: USG WXOB HVRAGCO HUZBTGQU VVC QEPMQ AFKROIYW EJH VELQCF AO GQAJ FXYYG YPNEYKRW EZH GFAOLS GQAJ FXYYG HCZPRT FAEGQHOR LHSCGV OXQEFFPU OOHUXKR
+KEY   : WEM ETBY CHANCEW EMETBYCH ANC EWEME TBYCHANC EWE METBYC HA NCEW EMETB YCHANCEW EME TBYCHA NCEW EMETB YCHANC EWEMETBY CHANCE WEMETBYC HANCEWE
+PLAIN : YOU SEND FORNEYS DIVISION VIA MILAM HEMPHILU AND JASPED TO TOWN BLUFF ANGELINA AND NECMES TOWN BLUFF JASPER BEAUMONT JASPER STEAMERS HOUSTON
+TEXT  : Cypher dispatches received. On account of the swollen condition of the streams I recommend that YOU SEND FORNEYS DIVISION VIA MILAM HEMPHILU AND JASPED TO TOWN BLUFF to which point the ANGELINA AND NECMES are navigable for Steamers TOWN BLUFF is ten miles from JASPER and the latter seventy miles to BEAUMONT I have a corn depot at JASPER and can send other supplies by STEAMERS If that route is decided upon, the troops could not reach HOUSTON by the route proposed in six weeks.
+
+== 137-0062-174 | Houston, Mch 14/65 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs (#174, MS p. 118) (5 groups, 36 cipher letters)
+CIPHER: LSXMZOYEZOYF FNMSEWF FGTPUKPH EZH CBQRLR
+KEY   : WEMETBYCHANC EWEMETB YCHANCEW EME TBYCHA
+PLAIN : POLIGNACSOLD BRIGADE HEMPHILL AND JASPER
+TEXT  : Will POLIGNACSOLD BRIGADE come by HEMPHILL AND JASPER
+
+== 137-0062-175 | Houston, Mch 14th 1865 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Shreveport (#175, MS p. 118) (17 groups, 90 cipher letters)
+CIPHER: PVMRLQMTH TUG ADSXI HG DQYNRAW ZMHMLJMP IY JCXAV FLX ICCCYOCKCESI MIC UPCX CRZ TQVABNU AHR NMCLF FTURGYIRU
+KEY   : WEMETBYCH ANC EWEME TB YCHANCE WEMETBYC HA NCEWE MET BYCHANCEWEME TBY CHAN CEW EMETBYC HAN CEWEM ETBYCHANC
+PLAIN : TRANSPORA THE WHOLE OF FORNEYS DIVISION BY WATER THE HEAVYBAGGAGE THE SICK AND PERHAPS THE LIGHT BATTERIES
+TEXT  : Your cypher dispatch of to-day received. If the two steamers now up the Sabine, with stores for Shreveport, return to Beaumont in time, I can TRANSPORA THE WHOLE OF FORNEYS DIVISION BY WATER If not the steamboats I have left will not be sufficient for more than THE HEAVYBAGGAGE THE SICK AND PERHAPS THE LIGHT BATTERIES
+
+== 137-0062-177 | Houston, Mch 15th 1865 — Maj. Gen. J. G. Walker to Brig. Gen. Boggs, Shreveport (#177, MS p. 119) (4 groups, 21 cipher letters)
+CIPHER: PAQRMZ ERNHG JYJHDIW NCP
+KEY   : WEMETB YCHAN CEWEMET BYC
+PLAIN : TWENTY GPGHT HUNDRED MEN
+TEXT  : General Robertson reports TWENTY GPGHT HUNDRED MEN in camps, of which eight hundred and fifty are on duty at Dallas and Tyler.
+
+# Total: 4 telegrams, 48 cipher groups, 266 cipher letters.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/reading/137-0062-175.md">137-0062-175.md</a></p><pre translate="no"># Telegram #175: Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Houston, 14 March 1865
+# Source: NARA RG 109, Ch. II Vol. 137 (NAID 19085416), frame 0062, MS p. 118
+# Key: WEMETBYCHANCE (13-letter Vigenere, offset 0); bracket marks one single-letter clerk slip.
+
+## Reading
+
+Your cypher dispatch of to-day received. If the two steamers now up the Sabine, with stores for Shreveport, return to Beaumont in time, I can transpor[t] the whole of Forneys division by water. If not the steamboats I have left will not be sufficient for more than the heavy baggage, the sick, and perhaps the light batteries.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/translation/137-0062-175.md">137-0062-175.md</a></p><pre translate="no"># Telegram #175: Modernized English (14 March 1865)
+
+Your cipher dispatch of today received. If the two steamers now up the Sabine, with stores for Shreveport, return to Beaumont in time, I can transport the whole of Forney&#x27;s division by water. If not, the steamboats I have left will not be sufficient for more than the heavy baggage, the sick, and perhaps the light batteries.</pre></details>
+<h3>137-0062-177: Walker to W. R. Boggs, 15 Mar 1865 (#177)</h3>
+<p>Walker reports Gen. Robertson has twenty-eight hundred men in camps, of whom 850 are on duty at Dallas and Tyler.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/transcription/137-0062-177.txt">137-0062-177.txt</a></p><pre translate="no"># NARA RG 109, Ch. II Vol. 137 (NAID 19085416), frame 0062, MS p. 119, Telegram #177
+# Houston, 15 March 1865 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Shreveport
+# Settled cipher groups (4 groups, 21 cipher letters); &#x27;=&#x27; word delimiters omitted.
+PAQRMZ ERNHG JYJHDIW NCP</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/decryption.txt">decryption.txt</a></p><pre translate="no"># Mechanical Vigenere decryption for walker1865 (keyword: WEMETBYCHANCE, length 13)
+# Continuous keystream starting at offset 0 for each telegram; clear prose does not advance the key.
+
+== 137-0061-170 | Houston, Mch 11/65 — Maj. Gen. J. G. Walker to Gen. E. Kirby Smith, Shreveport (#170, MS p. 116) (22 groups, 119 cipher letters)
+CIPHER: USG WXOB HVRAGCO HUZBTGQU VVC QEPMQ AFKROIYW EJH VELQCF AO GQAJ FXYYG YPNEYKRW EZH GFAOLS GQAJ FXYYG HCZPRT FAEGQHOR LHSCGV OXQEFFPU OOHUXKR
+KEY   : WEM ETBY CHANCEW EMETBYCH ANC EWEME TBYCHANC EWE METBYC HA NCEW EMETB YCHANCEW EME TBYCHA NCEW EMETB YCHANC EWEMETBY CHANCE WEMETBYC HANCEWE
+PLAIN : YOU SEND FORNEYS DIVISION VIA MILAM HEMPHILU AND JASPED TO TOWN BLUFF ANGELINA AND NECMES TOWN BLUFF JASPER BEAUMONT JASPER STEAMERS HOUSTON
+TEXT  : Cypher dispatches received. On account of the swollen condition of the streams I recommend that YOU SEND FORNEYS DIVISION VIA MILAM HEMPHILU AND JASPED TO TOWN BLUFF to which point the ANGELINA AND NECMES are navigable for Steamers TOWN BLUFF is ten miles from JASPER and the latter seventy miles to BEAUMONT I have a corn depot at JASPER and can send other supplies by STEAMERS If that route is decided upon, the troops could not reach HOUSTON by the route proposed in six weeks.
+
+== 137-0062-174 | Houston, Mch 14/65 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs (#174, MS p. 118) (5 groups, 36 cipher letters)
+CIPHER: LSXMZOYEZOYF FNMSEWF FGTPUKPH EZH CBQRLR
+KEY   : WEMETBYCHANC EWEMETB YCHANCEW EME TBYCHA
+PLAIN : POLIGNACSOLD BRIGADE HEMPHILL AND JASPER
+TEXT  : Will POLIGNACSOLD BRIGADE come by HEMPHILL AND JASPER
+
+== 137-0062-175 | Houston, Mch 14th 1865 — Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Shreveport (#175, MS p. 118) (17 groups, 90 cipher letters)
+CIPHER: PVMRLQMTH TUG ADSXI HG DQYNRAW ZMHMLJMP IY JCXAV FLX ICCCYOCKCESI MIC UPCX CRZ TQVABNU AHR NMCLF FTURGYIRU
+KEY   : WEMETBYCH ANC EWEME TB YCHANCE WEMETBYC HA NCEWE MET BYCHANCEWEME TBY CHAN CEW EMETBYC HAN CEWEM ETBYCHANC
+PLAIN : TRANSPORA THE WHOLE OF FORNEYS DIVISION BY WATER THE HEAVYBAGGAGE THE SICK AND PERHAPS THE LIGHT BATTERIES
+TEXT  : Your cypher dispatch of to-day received. If the two steamers now up the Sabine, with stores for Shreveport, return to Beaumont in time, I can TRANSPORA THE WHOLE OF FORNEYS DIVISION BY WATER If not the steamboats I have left will not be sufficient for more than THE HEAVYBAGGAGE THE SICK AND PERHAPS THE LIGHT BATTERIES
+
+== 137-0062-177 | Houston, Mch 15th 1865 — Maj. Gen. J. G. Walker to Brig. Gen. Boggs, Shreveport (#177, MS p. 119) (4 groups, 21 cipher letters)
+CIPHER: PAQRMZ ERNHG JYJHDIW NCP
+KEY   : WEMETB YCHAN CEWEMET BYC
+PLAIN : TWENTY GPGHT HUNDRED MEN
+TEXT  : General Robertson reports TWENTY GPGHT HUNDRED MEN in camps, of which eight hundred and fifty are on duty at Dallas and Tyler.
+
+# Total: 4 telegrams, 48 cipher groups, 266 cipher letters.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/reading/137-0062-177.md">137-0062-177.md</a></p><pre translate="no"># Telegram #177: Maj. Gen. J. G. Walker to Brig. Gen. W. R. Boggs, Houston, 15 March 1865
+# Source: NARA RG 109, Ch. II Vol. 137 (NAID 19085416), frame 0062, MS p. 119
+# Key: WEMETBYCHANCE (13-letter Vigenere, offset 0); bracket marks two-letter clerk slip ER for CK.
+
+## Reading
+
+General Robertson reports twenty [ei]ght hundred men in camps, of which eight hundred and fifty are on duty at Dallas and Tyler.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/translation/137-0062-177.md">137-0062-177.md</a></p><pre translate="no"># Telegram #177: Modernized English (15 March 1865)
+
+General Robertson reports twenty-eight hundred men in camps, of which eight hundred and fifty are on duty at Dallas and Tyler.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/walker1865/key.tsv">key.tsv</a></p>
+<h3>235-0155-8am: Buckner to Frazer, 30 Aug 1863, 8 A.M.</h3>
+<p>Buckner orders Brig. Gen. Frazer to hold Cumberland Gap according to his first instructions of a week earlier.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/transcription/235-0155-8am.txt">235-0155-8am.txt</a></p><pre translate="no"># NARA RG 109, Ch. II Vol. 235 (NAID 24621771), frame 0155, MS p. 150 (bottom)
+# Loudon, 30 August 1863, 8 A.M. — Maj. Gen. S. B. Buckner to Brig. Gen. J. W. Frazer, Cumberland Gap
+# Settled cipher groups (3 groups, 10 cipher letters).
+VICN XUX ACZ</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/decryption.txt">decryption.txt</a></p><pre translate="no"># Mechanical Vigenere decryption for buckner1863kentucky (keyword: OURKENTUCKYHOME, length 15)
+# Continuous keystream starting at offset 0 for each telegram; clear prose does not advance the key.
+
+== 235-0155-8am | Loudon, Aug 30 1863, 8 A.M. — Maj. Gen. S. B. Buckner to Brig. Gen. J. W. Frazer, Cumberland Gap (MS p. 150) (3 groups, 10 cipher letters)
+CIPHER: VICN XUX ACZ
+KEY   : OURK ENT UCK
+PLAIN : HOLD THE GAP
+TEXT  : HOLD THE GAP according to my first instructions a week ago.
+
+== 235-0155-11pm | Loudon, Aug 30 1863, 11 P.M. — Maj. Gen. S. B. Buckner to Brig. Gen. J. W. Frazer, Cumberland Gap (MS p. 150) (4 groups, 25 cipher letters)
+CIPHER: CLUOV JTM IOLBWZI SPRMYNMCQX
+KEY   : OURKE NTU CKYHOME OURKENTUCK
+PLAIN : ORDER WAS GENUINE EVACUATION
+TEXT  : ORDER WAS GENUINE I have sent your despatch to General Bragg and asked his further orders. If you receive nothing further from me by tomorrow afternoon carry out your order of EVACUATION The order which you have received was sent also by courier from Abingdon and Jonesboro. Bear this in mind should it be countermanded.
+
+# Total: 2 telegrams, 7 cipher groups, 35 cipher letters.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/reading/235-0155-8am.md">235-0155-8am.md</a></p><pre translate="no"># Loudon, 30 August 1863, 8 A.M. — Buckner to Frazer
+# Source: NARA RG 109, Ch. II Vol. 235 (NAID 24621771), frame 0155, MS p. 150 (bottom)
+# Key: OURKENTUCKYHOME (15-letter Vigenere, offset 0); 10/10 letters exact.
+
+## Reading
+
+Hold the gap according to my first instructions a week ago.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/translation/235-0155-8am.md">235-0155-8am.md</a></p><pre translate="no"># Modernized English — Loudon, 30 August 1863, 8 A.M.
+
+Hold the gap according to my first instructions a week ago.</pre></details>
+<h3>235-0155-11pm: Buckner to Frazer, 30 Aug 1863, 11 P.M.</h3>
+<p>Buckner confirms that the evacuation order was genuine, notes he has asked Gen. Bragg for further orders, and directs Frazer to carry out the evacuation by tomorrow afternoon unless countermanded.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/transcription/235-0155-11pm.txt">235-0155-11pm.txt</a></p><pre translate="no"># NARA RG 109, Ch. II Vol. 235 (NAID 24621771), frame 0155, MS p. 150 (top)
+# Loudon, 30 August 1863, 11 P.M. — Maj. Gen. S. B. Buckner to Brig. Gen. J. W. Frazer, Cumberland Gap
+# Settled cipher groups (4 groups, 25 cipher letters).
+CLUOV JTM IOLBWZI
+SPRMYNMCQX</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/decryption.txt">decryption.txt</a></p><pre translate="no"># Mechanical Vigenere decryption for buckner1863kentucky (keyword: OURKENTUCKYHOME, length 15)
+# Continuous keystream starting at offset 0 for each telegram; clear prose does not advance the key.
+
+== 235-0155-8am | Loudon, Aug 30 1863, 8 A.M. — Maj. Gen. S. B. Buckner to Brig. Gen. J. W. Frazer, Cumberland Gap (MS p. 150) (3 groups, 10 cipher letters)
+CIPHER: VICN XUX ACZ
+KEY   : OURK ENT UCK
+PLAIN : HOLD THE GAP
+TEXT  : HOLD THE GAP according to my first instructions a week ago.
+
+== 235-0155-11pm | Loudon, Aug 30 1863, 11 P.M. — Maj. Gen. S. B. Buckner to Brig. Gen. J. W. Frazer, Cumberland Gap (MS p. 150) (4 groups, 25 cipher letters)
+CIPHER: CLUOV JTM IOLBWZI SPRMYNMCQX
+KEY   : OURKE NTU CKYHOME OURKENTUCK
+PLAIN : ORDER WAS GENUINE EVACUATION
+TEXT  : ORDER WAS GENUINE I have sent your despatch to General Bragg and asked his further orders. If you receive nothing further from me by tomorrow afternoon carry out your order of EVACUATION The order which you have received was sent also by courier from Abingdon and Jonesboro. Bear this in mind should it be countermanded.
+
+# Total: 2 telegrams, 7 cipher groups, 35 cipher letters.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/reading/235-0155-11pm.md">235-0155-11pm.md</a></p><pre translate="no"># Loudon, 30 August 1863, 11 P.M. — Buckner to Frazer
+# Source: NARA RG 109, Ch. II Vol. 235 (NAID 24621771), frame 0155, MS p. 150 (top)
+# Key: OURKENTUCKYHOME (15-letter Vigenere, offset 0); 25/25 letters exact.
+
+## Reading
+
+Order was genuine. I have sent your despatch to General Bragg and asked his further orders. If you receive nothing further from me by tomorrow afternoon carry out your order of evacuation. The order which you have received was sent also by courier from Abingdon and Jonesboro. Bear this in mind should it be countermanded.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/translation/235-0155-11pm.md">235-0155-11pm.md</a></p><pre translate="no"># Modernized English — Loudon, 30 August 1863, 11 P.M.
+
+Order was genuine. I have sent your dispatch to General Bragg and asked his further orders. If you receive nothing further from me by tomorrow afternoon, carry out your order of evacuation. The order which you have received was sent also by courier from Abingdon and Jonesborough. Bear this in mind should it be countermanded.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/buckner1863kentucky/key.tsv">key.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/walker1865.json"></figure>
+<!-- replay:end -->
 <h2 id="sources"><span class="num">04</span> Sources</h2>
 <ul>
 <li>National Archives, RG 109, War Department Collection of Confederate Records, Chapter II: volume 137, frames 61 and 62 (<a href="https://catalog.archives.gov/id/19085416" rel="noopener">NAID 19085416</a>); volume 235, frame 155 (<a href="https://catalog.archives.gov/id/24621771" rel="noopener">NAID 24621771</a>).</li>
@@ -67,7 +377,25 @@
 <li>S. Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/civilwar4.htm" rel="noopener">Confederate Ciphers during the Civil War: Various Vigen&egrave;re Keywords</a>.</li>
 </ul>
 <p class="muted">Transcriptions, keys, readings and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/walker1865">targets/walker1865</a> and <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/buckner1863kentucky">targets/buckner1863kentucky</a>.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Andrew Beling, “Two Confederate keys: Walker in Texas, 1865, and Buckner in Tennessee, 1863”, Cyphersolver, posted 31 December 2026, repository commit e0389b99f5, https://cyphersolver.com/walker1865.html.</p>
+<p class="citebtns"><button type="button" data-copy="Andrew Beling, “Two Confederate keys: Walker in Texas, 1865, and Buckner in Tennessee, 1863”, Cyphersolver, posted 31 December 2026, repository commit e0389b99f5, https://cyphersolver.com/walker1865.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-walker1865,
+  author = {Andrew Beling},
+  title = {Two Confederate keys: Walker in Texas, 1865, and Buckner in Tennessee, 1863},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 31 December 2026, repository commit e0389b99f5},
+  url = {https://cyphersolver.com/walker1865.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
 </main>
-<!-- site:footer -->
+<footer><div class="in">
+  <span>Daniel Bourdeau, December 2026 &middot; Text released under CC BY 4.0 &middot; National Archives (NARA), RG 109, Chapter II, vols. 137 and 235; transcription, keys and readings by Andrew Beling, with AI agents (PR #5340)</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="eckertsent1865.html" rel="prev">&larr; War Department 1863&ndash;65 May 1863 to October 1865</a><a href="patino1866.html" rel="next">Pati&ntilde;o, Trinidad telegram 1866 3&ndash;4 January 1866 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+walker1865&amp;page=https%3A%2F%2Fcyphersolver.com%2Fwalker1865.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="solve-replay.js?v=9e65eb37" defer></script>
+<script src="site.js?v=9e65eb37"></script>
 </body>
 </html>
