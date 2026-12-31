@@ -61,11 +61,9 @@ So: ciphertext-only break of the daily labels, on a code book taken from adjacen
 
 ## Remaining gaps
 
-- Book entries not known, with their alphabetical neighbours in `decryption.txt`: 123, 140, 241, 514, 549 (begins with о), 597, 659, 738, 750, 770, 903,
-  999 - blocker: open-codes; more glossed sheets of any date in 1920 would fill them, since the book does not change.
+- Book entries not known, with their alphabetical neighbours in `decryption.txt`: 123, 140, 241, 514, 549 (begins with о), 597, 659, 738, 750, 770, 903, 999 - blocker: open-codes; more glossed sheets of any date in 1920 would fill them, since the book does not change.
 - 17 damaged groups, `[1234]` in `decryption.txt` - blocker: illegible; digits lost in weak reception, and the parallel report does not help there.
-- "инсп[ра]дио" - blocker: illegible; after "представител-" the reports have 8329 9322 .097 and 7329 3322 0977. 8329 = ин and 3322 = 773 are taken,
-  because catalogue 6992 has "ин - 773 - рад" and 773 lies between "сообщите" and "срочн". "ра" itself is not in the groups.
+- "инсп[ра]дио" - blocker: illegible; after "представител-" the reports have 8329 9322 .097 and 7329 3322 0977. 8329 = ин and 3322 = 773 are taken, because catalogue 6992 has "ин - 773 - рад" and 773 lies between "сообщите" and "срочн". "ра" itself is not in the groups.
 - The signature "Магнушевск-" - blocker: no-key-material; read in both reports, but no source found for the person.
 
 ## Escalation

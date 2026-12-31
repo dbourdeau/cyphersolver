@@ -40,8 +40,7 @@ middle pairs. No plaintext, crib or gloss of this period was used: **ciphertext-
 
 ## Remaining gaps
 
-- Book entries not known: 002, 074, 182, 215, 247, 346, 621, 656, 682, 738, 787, 847, 852, 922, 964, 981, 992 - blocker: open-codes; a glossed sheet of any
-  date in 1920 that has them would give them.
+- Book entries not known: 002, 074, 182, 215, 247, 346, 621, 656, 682, 738, 787, 847, 852, 922, 964, 981, 992 - blocker: open-codes; a glossed sheet of any date in 1920 that has them would give them.
 - Conjectures marked `[?]`, among them 115 "вас" and 434 "крат" - blocker: open-codes; no gloss supports them.
 - Damaged groups, `[1234]` in `decryption.txt`: 5 in 12177, 1 in 6976 - blocker: illegible; no second copy.
 

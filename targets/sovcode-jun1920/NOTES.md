@@ -57,11 +57,9 @@ of the two times of sending, 20:30 and 13:15.
 
 ## Remaining gaps
 
-- Book entries not known: 113, 182, 230, 298, 460, 501, 619, 639, 686, 688, 979, 981, 982, 992 - blocker: open-codes; a glossed sheet of any date in 1920
-  that has them would give them.
+- Book entries not known: 113, 182, 230, 298, 460, 501, 619, 639, 686, 688, 979, 981, 982, 992 - blocker: open-codes; a glossed sheet of any date in 1920 that has them would give them.
 - Conjectures marked `[?]`, among them 24 "ал(и)", 104 "бя", 117 "ваш", 248 "12-й", 282 "дош" - blocker: open-codes; no gloss supports them.
-- Damaged groups, `[1234]` in `decryption.txt`: 9 in 6992, 5 in 6983, 3 each in 6990 and 6997, 2 each in 6987 and in the copies of 6988, 1 each in 6975, 6989
-  and 6996 - blocker: illegible; digits lost or wrong in the 1920 traffic, and only 6988 has a second copy.
+- Damaged groups, `[1234]` in `decryption.txt`: 9 in 6992, 5 in 6983, 3 each in 6990 and 6997, 2 each in 6987 and in the copies of 6988, 1 each in 6975, 6989 and 6996 - blocker: illegible; digits lost or wrong in the 1920 traffic, and only 6988 has a second copy.
 - 6975, "с ме с ь ю" - blocker: no-key-material; the groups read clearly, the word is not understood.
 - The persons in 6996 and 6997 - blocker: no-key-material; no outside source found for them.
 
