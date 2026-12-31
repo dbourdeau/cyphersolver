@@ -18,4 +18,10 @@ search against the catalogue of 30 Dec (`final_checks.py`; the stored DECODE dum
 Not merged: lane `cehm6` (4 records of Manuel Garza Aldape, 1913, no second reader yet) and lane `avr3` (2 records, to be left out).
 Those lanes and the ones with nothing promoted are on the branch `hunt1000c`, not here.
 
-The notes on existing entries in `mpr2/attach.json` and `wbh_w1/attach.json` have not been applied to the catalogue.
+## Notes on existing entries
+
+- `mpr2/attach.json`, one dictionary for 11702, 11735-11744 and 12001: overtaken. All twelve were read on 25 Dec 2026 with the printed *Diccionario Cryptographico*
+  (Lisbon, 1890) and removed from the catalogue: `targets/rocha1916`, `targets/palma1916`, `targets/fazenda1917`. The book is one, as the lane found; each office numbered its pages its own way.
+  The conjectures in `mpr2/messages.json` are replaced by those readings.
+- `mpr2/attach.json`, 11657: both clear records were opened again on 30 Dec 2026 and the probable text is now noted on the entry, which stays listed because the telegram has not been seen.
+- `wbh_w1/attach.json`: not applied.

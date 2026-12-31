@@ -66,3 +66,50 @@ says "his magestye"'s entry was put off to await German princes, which may mean 
 4. Prior art checked afterwards: L&P II 2862, gist only.
 
 Removed from the catalogue 21 Sept 2026.
+
+## Second letter in the same alphabet: Spinelly to Wolsey, 14 December 1516 (Cotton Galba B VI ff. 101-102)
+
+Added 31 Dec 2026 (catalogue 12932, from Brice Dudout's sweep of the volume). **Not a first reading: the text is in
+print.** Letters and Papers II no. 2672 (Galba B VI 83, Brussels, 14 Dec 1516) quotes the whole sentence in clear,
+although it describes the letter as "Hol., one passage in cipher, undeciphered". The note can only mean that no
+decipherment stands on the leaf: ff. 101r, 101v and 102v were looked at and carry no other cipher.
+
+The seven lines at the head of f. 102r (view 219 of the British Library manifest vdc_100176987055.0x000001) were
+transcribed from the full-size image and the alphabet of R8416 was applied to them mechanically: 196 of 206 letters have a
+value in that table, and the other 10 are the three letters it lacks (g, f, x). The result gives English words throughout,
+apart from the word signs. The calendar text had been on screen earlier the same day, so this was not a blind test, but no
+sign value was changed to fit it. The comparison confirms every word and gives the names behind the word signs.
+
+> Toison d'Or shewed me in gret consaill that he was sent by the [Lord Berghes] unto the [Lady Margaret] with a certain
+> messagge, and how the next morning in the king's chambre he was kallid and declared to him [what] he hade at do with
+> suche besinesse, affermyng to me that all things been immediately knowen by the [Lord Chievres] and [the Chancellor].
+
+The calendar modernises the spelling and prints "with certain message". This is an independent check of the 1517 key: the
+values it gave on 21 Sept 2026 hold on a text of the same writer seven weeks earlier. It does not settle the open word
+signs of R8416 (the King, the Emperor), which do not occur here.
+
+Correction: when the lead was vetted earlier on 31 Dec 2026 the calendar's word "undeciphered" was taken at its face, and
+the entry said the passage was unread. That was wrong; the entry is out of the catalogue.
+
+## Transcription doubts
+
+- `{ꝁ}` (14 Dec 1516, line 6, before "knnowen") - read: a cancelled k; checked: image, decode; two long strokes cross it, and the next word begins with the cipher sign for k, so the writer had begun "knowen" in clear. In R8416 ꝁ is the word sign "this", which gives no sense here.
+- `q`-like loop (14 Dec 1516, lines 1 and 4, three times) - read: he; checked: image, decode, calendar; the same shape is p in R8416 ("present"), p gives no sense here.
+- `ß` (14 Dec 1516, line 1) - read: opening mark of the paragraph; checked: image, decode, calendar; the sentence is complete without it, and the calendar prints nothing for it.
+- σ (R8416, line 1) - read: l; checked: image, decode; gives "loys", but l is elsewhere the triangle sign, so it stays doubtful.
+- ʒ standing alone (R8416, end of line 2) - read: the King; checked: image, decode; as a letter it is d, which gives no sense. It stays doubtful.
+
+## Remaining gaps
+
+- R8416, the single sign ʒ after "the" (the King?) - blocker: open-codes; occurs once, and the letter of 14 December 1516 does not use it
+- R8416, σ in "loys" - blocker: open-codes; occurs once
+- R8416, "xv" day, b for the numeral v - blocker: open-codes; supported only by the calendar's "15th"
+
+## Escalation
+
+- [x] siblings: Spinelly to Wolsey, 14 Dec 1516 (Galba B VI f. 102r) deciphered 31 Dec 2026, same alphabet; it has none of the three open signs. The other Spinelly letters in Galba B V (DECODE R8409-R8427, marked decrypted there) were not opened for them
+- [x] clear-pages: the clear parts of both letters were read; neither carries a decipherment
+- [n/a] known-keys: the alphabet is already known
+- [x] print: Letters and Papers II nos. 2862 and 2672
+- [x] key-rebuild: g, f, x and six word signs added from the letter of 14 Dec 1516
+- [x] retry: the open signs of R8416 were compared again on 31 Dec 2026; no change
