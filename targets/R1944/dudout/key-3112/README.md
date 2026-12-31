@@ -1,7 +1,7 @@
 # R1944: a partial key from the clear copy and the Berlin table (31 December 2026)
 
 Contributed by Brice Dudout (L'Europe chiffrée). Alignment, key and measurement were made by AI agents (Claude Opus 5.6).
-No person has checked them, and no image was opened for this work.
+No person has checked them. The alignment and the test were made without opening an image; a blind copy of the groups was made afterwards.
 
 The text of this letter has been known since its own time: the ministry's clear copy stands on fol. 295. **What is added here
 is the key, not a reading.** The code is the Berlin code of the same envoy, rebuilt in `targets/bourdeaux1799`
@@ -38,9 +38,9 @@ What limits it:
   Eleven of the 12 valued groups are HIGH codes; the twelfth is 927+.
 - The part meant to be blind (MED codes alone) has one valued group on this page, not at its place. It says nothing either way.
 - 12 valued groups is exactly the minimum. One of the 11 placed is `29` (-a-), and the transcription in `targets/toulon1803` gives it a mark.
-  If that is right, 10 of 11 remain and the test falls under the minimum. With that whole transcription, run afterwards: 10 of 10,
+  If that were right, 10 of 11 would remain, under the minimum. The blind copy below has no mark on it. With that whole transcription, run afterwards: 10 of 10,
   best shuffled key 0.400 (`heldout/AFTER-THE-TEST.txt`).
-- The one miss is the second 669= (om), where the clear has "heeft". The table has 667= heeft, so a 7 read as a 9 is possible.
+- The one miss is the second 669= (om), where the clear has "heeft". The table has 667= heeft, but the blind copy also reads 669=.
 
 Run it again from the repository root:
 
@@ -66,5 +66,12 @@ In line L10 the order suggests 549: willen, 61~ naar, 29 with a mark Petersburg,
   twelve codes (237:, 927+, 480v, 953=, 185v, 283:, 981:, 875+, 148~, 595~, 736~, 58).
 - `targets/bourdeaux1799/dudout/berlin-table/r1944-hint/`: the unregistered run of 7 December.
 
-## Doubtful groups a blind reader could settle (fol. 294r-v; Nationaal Archief 2.01.08 inv. 257, scans 0432 and 0433)
-L10.8 29 (mark or none), L10.5 669= or 667=, L08.3 31 or 81, L03.10 545. or 515, L04.2 525v or 335v, L02.6 62v or 62+, L08.1 69: or 20:.
+## Blind copy of the groups, after the test (Nationaal Archief 2.01.08 inv. 257, scans 0432 and 0433)
+A new AI agent that had seen neither text nor key copied the eleven lines from the public scans. The question was fixed before: does the sign after 29 belong to 29? It read
+`29` without a mark, then two short oblique strokes standing alone after the dot, as after 348 in L11. So the test keeps its 12 groups. It was not run again.
+
+At the other doubtful places it reads 669= (L10.5), 31 with the 3 written over another figure (L08.3), 62v (L02.6) and 69: (L08.1), as our copy does. It differs from our copy at:
+- L04.2: 585v, where we have 525v and `toulon1803` has 335v. The value "van een" stands at this one place only, so the code is not settled.
+- L03.10: 545 without a dot above. L08.6: 556: with two dots. L05.8: 267=, the code of the table. L09.2: 354 without a mark, the code of the table.
+
+The key and the frozen files are not changed.
