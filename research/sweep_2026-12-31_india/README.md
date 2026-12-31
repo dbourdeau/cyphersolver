@@ -1,0 +1,56 @@
+# India sweep (31 Dec 2026)
+
+By Claude Code. No new unread text found. The key tables of the Indian scribal ciphers were collected, and lead 2903 was tested against them; it stays unread.
+
+## Lead 2903: Cambridge, Add. 2255, f. 19v (samvat 1650, 1593/94)
+
+Seen: the whole page and a crop at the server's largest size (images.lib.cam.ac.uk, page image 40). After "kalyāṇam astuḥ" and before "laṣitaṃ" stand 12 signs with dividers:
+
+`A B C || D E F | C X B B' | T A` laṣitaṃ
+
+A = a cup with a middle stroke and a hooked stem; B = like ४, open at the top (B' differs slightly); C = a stem with a loop at lower right; D and E = small cups with a heavy left side; F = like m; X = a cross; T = an upside-down T.
+
+- **Not ordinary numerals.** Only B has the form of a Devanagari digit (४).
+- **Compared by eye** with twelve Indian scripts (Brahmi, Grantha, Kaithi, Khojki, Khudawadi, Mahajani, Modi, Multani, Nandinagari, Sharada, Siddham, Takri; Noto fonts). None fits as a whole. Brahmi *ya, ma, na* resemble A, B, T, but the other signs do not follow, and nothing readable comes out. A resemblance, not a reading.
+- **Mūladevīya, Kauṭilīya, Sahadevī and Dātāsī** exchange ordinary letters. They do not give new sign shapes, so they do not apply as they stand.
+- **Aṅkapallavī** (three digits a syllable): 12 signs would be four syllables, but the dividers cut 3, 3, 4, 2. With the dividers ignored, 2,592 digit assignments fit and give 2,592 different readings (`scripts/add2255_pallavi.py`). Twelve signs cannot decide it.
+- What would settle it: Minkowski's two articles (below), Balbir's 2017 chapter on the Cambridge Jain manuscripts (De Gruyter; not reachable), or a second text in the same signs.
+
+## Literature
+
+- C. Minkowski, "An Omen Reader and a Cypher in Vedic Manuscripts", *Vāman Śāstrī Bhāgavat Felicitation Volume*, ed. S. Bhate, Poona 1994, 122-127. This is very probably the predecessor asked for.
+- C. Minkowski, "More Notes on the Cipher in Sanskrit Manuscripts", *Berliner Indologische Studien* 11/12 (1998), 159-171.
+- Both are known here only from the author's bibliography (Brill, in a search result). No text and no key was found online.
+
+## Key tables
+
+1. **Kauṭilīya** (Yaśodhara on Kāmasūtra 1.3, Chaukhamba 1929, pp. 34-35, OCR): the consonants from *ka* are exchanged with those from *da* to *kṣa*, short with long vowels, anusvāra with visarga. Satyendra calls it Cāṇakyī.
+2. **Mūladevīya** (same page): a-k, kh-g, gh-ṅ, c-ṭ, ñ-ṇ, t-p, n-m, y-ś, r-ṣ, l-s; the rest unchanged. The Mysore table in the 2 December sweep adds more pairs.
+3. **Gūḍhalekhya** (verse in Yaśodhara; explained by Satyendra p. 204): a class number, then the place in the class. 9 (*graha*) = a i u ṛ ḷ e ai o au; 2 (*nayana*) = the mark for a long vowel; 8 (*vasu*) = k kh g gh ṅ c ch j; 6 (*ṣaḍānana*) = jh ñ ṭ ṭh ḍ ḍh; *sāgara* = ṇ t th d dh n p; 7 (*muni*) = ph b bh m y r l; *jvalanāṅga* = v ś ṣ s h; then visarga and anusvāra. The numbers for *sāgara* and *jvalanāṅga* are uncertain in the OCR.
+4. **Aṅkapallavī** (Satyendra p. 204): three digits a syllable: class (1 vowels, 2 k, 3 c, 4 ṭ, 5 t, 6 p, 7 y r l v, 8 ś ṣ s h), letter, vowel. **Śūnyapallavī** and **rekhāpallavī** do the same with light and heavy circles, or with strokes.
+5. **Dātāsī** (Satyendra p. 205): 32 consonants replaced in the order of a memorised verse. "dātā dhaṇa kosa bhāva, bālā maha khaga ghaṭā / āśā pīṭha jaḍhe paṇḍe, caya riccha thana jhaphā" (OCR, doubtful in places). Vowels stay.
+6. **Sahadevī** (Satyendra p. 205): a-p, ph-b, bh-m, k-c, kh-ch, g-j, gh-jh(?), ṅ-ñ(?), ṭ-t, ṭh-th, ḍ-d, ḍh-dh, ṇ-n, h-y, ś-v, r-s, l-kṣ(?). Queried pairs are my repair of the OCR.
+7. **Bhūtamudrā** (Yaśodhara, p. 34): finger signs for class, letter and vowel.
+
+Satyendra = *Pāṇḍulipi-vijñāna* (1978), archive.org `wg1156`, pp. 203-205. All tables were read from OCR; the page images were not seen, because iiif.archive.org closed (403) during the work.
+
+## Catalogues searched (OCR, archive.org)
+
+Terms: cipher, cypher, cryptic, crypto-, secret, undeciphered, pallav-; in German Geheim-, Chiff-, unklar, Ziffern; in Hindi गुप्त, गूढ, अंकपल्ल-, मूलदेव-, संकेत.
+
+| Work | Item | Result |
+| --- | --- | --- |
+| Punyavijaya, Cambay palm leaves I-II | `in.ernet.dli.2015.495233`, `...325555` | 0 |
+| Dalal, Jesalmere (1923) | `DalalCatalogueOfManuscriptsAtJesalmere1923` | 0 |
+| Dalal and Gandhi, Pattan I (1937) | `in.ernet.dli.2015.367307` | 0 |
+| Weber, Berlin I and II 1-3 | `10501328bsb`, `10800015bsb`, `diehandschriften0501-0503preu` | no cipher; "unklar" often, always for damaged or doubtful plain text |
+| Peterson, reports 1, 3, 5, 6 | `india.history.resource.78778`, `...78779`, `...78248`, `b30094070` | no cipher |
+| Ojha, Prācīn Lipimālā (1918) | `in.ernet.dli.2015.350200` | no cipher tables |
+
+The OCR is poor in Devanagari, so a zero is weak where the note would be in Sanskrit or Gujarati. English and German descriptions are readable.
+
+## Left
+
+- From here: Peterson reports 2 and 4, *Jinaratnakoṣa*, the BORI and Mitra catalogues; Bodleian images (digital.bodleian.ox.ac.uk was not tried).
+- Not found on archive.org under the words tried: Punyavijaya's *Bhāratīya Jain Śramaṇa Saṃskṛti ane Lekhanakaḷā*, Kapadia, his new Jaisalmer catalogue.
+- Closed or not allowed: cudl.lib.cam.ac.uk (403; its image server still answered), iiif.archive.org (403), jainqq.org, jainpedia.org (Balbir's British Library catalogue), library.oapen.org, jainworld.jainworld.com; degruyterbrill.com answered 405.
