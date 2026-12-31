@@ -16,7 +16,10 @@ Cut the line in two halves and take a letter from each in turn:
   ("read"). The letters between may be `վասն`, "for reading": the closest phrase in the corpus is `զսա վասն կարդալոյ կամ
   աւրինակելոյ`. That is a guess. The last 13 letters, `թեկդրսապդոիսէ`, are unread.
 - Control for line 2: windows of 8, 10, 12 and 16 letters were compared with the colophon volumes, with and without look-alike
-  letters. The real text beat all 40 shuffles each time. It also beat five other reading orders and the unchanged text.
+  letters. The real text beat all 40 shuffles each time.
+- Other orders fit worse (wrong letters per 10-letter window, `scripts/orders_1028.py`): this order 2.87, backward 3.17, one half
+  backward 3.26 and 3.43, as printed 3.35, odd then even 3.61, cut one letter earlier 3.67, both lines as one text 3.60, one
+  letter from each line in turn 3.38. Line 1, which is read, scores 1.96.
 - A plain letter model does not support line 2 (597 of 20,000 shuffles do as well), so the print probably has errors in it.
 - Data, key and control: `yerevan1028_1296.json`, `scripts/check_1028.py`, `scripts/phrase_1028.py`.
 
@@ -59,12 +62,14 @@ colophons, and 300 shuffles put through the same trials (`scripts/search.py`, `s
 | New Julfa 478, end | 6 | 107 of 300 |
 | Gospel of 945 | 13 | 252 of 300 |
 
-The long phrase search was run on MS 1028 only: the other texts gave no candidate reading to test. No sum cipher shows in any
-of them. These texts are too short, or too badly printed, to settle without images.
+A phrase search then compared every single-table decode of these texts, in six reading orders, with the colophon volumes, from which
+the printed ciphers were removed (`scripts/phrase_short.py`, 40 shuffles each). For 470, 6208, Zile and Julfa all 40 shuffles do as
+well. The best is the last line of 6201: 4 of 40 shuffles do as well, and the matching phrase makes no sense. No text shows more
+sums that fall on a letter than its shuffles do. These texts are too short, or too badly printed, to settle without images.
 
 ## Abrahamyan 1959, chapter IX, read in full (from the scan text)
 
-He reads every example he prints. One reading is provisional. Shelfmarks are of the Yerevan Matenadaran unless named.
+Every example in the chapter is read, by him or by scholars he cites. One reading is provisional. Shelfmarks are of the Yerevan Matenadaran unless named.
 
 | Kind | Examples | Read by |
 |---|---|---|

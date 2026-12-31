@@ -20,7 +20,3 @@ if __name__=='__main__':
     t3=T['swap 1-10,100-1000']
     for c in ('բզլսչի',):
         print('Julfa end sets:',[''.join(t3[x] for x in CONF.get(q,q)) for q in c])
-    print('reading orders of line 2, letters as printed, window 10 (lower is better):')
-    od=dict(K.orders(l2)); od['cut one letter early']=''.join(x+y for x,y in zip(l2[:15],l2[15:30]))
-    for n,s in od.items():
-        r=K.phrase([('x',list(s))],10)['x']; print(f'    {n:26}{sum(b for b,_,_ in r)/len(r):.2f}')

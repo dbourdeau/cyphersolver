@@ -25,11 +25,15 @@ Aim: Georgian writing hidden by cipher that nobody has read, best before 1400. W
 - archive.org titles and authors: 24 queries (Garitte, Tsagareli, Marr, Zhordania, Blake, Peradze, Takaishvili, Tarchnishvili, Brosset
   and others). Garitte's Sinai catalogue is a loan; Marr's Sinai catalogue, Zhordania and Takaishvili's lists were not found. The Revue de l'Orient chretien is there in full and was not searched
   volume by volume.
-- Images: **Vat. iber. 1** (Gospels, 11th c.), 31 of 626 images, ff. 1-7 with the front leaves and ff. 300-305 with the back leaf. Ff. 301-305 have
-  single red letters over the page. Two pages were enlarged: the red letters are initials, the same few cues come back and
-  the word goes on in black. They are service rubrics. The other pages were not looked at. The plain notes were not read.
-- Vat. iber. 2 and 3 and Borg. georg. 1, 2 and 3 gave 404 at the addresses tried. Vat. iber. 4 is online and was not viewed.
-  The Bodleian search page gave no list. The Paris manuscripts were not tried.
+- Images: **Vat. iber. 1** (Gospels, 11th c.), 69 of 626 images: the first 24, the last 33 (ff. 290-305 and the end), and 12
+  spread between them. Ff. 301-305 have single red letters over the page. Two pages were enlarged: the red letters are
+  initials, the same few cues come back and the word goes on in black. They are service rubrics. Ff. 292-299 are a list of
+  lessons with red headings in regular order. The other pages have painted initials and section numbers. No cipher was seen.
+  The pages were viewed small, and the plain notes were not read.
+- **Vat. iber. 4** (10 leaves, palimpsest under Georgian script), all 54 images, in natural light and ultraviolet, viewed
+  small: running text with red headings and quire marks. No cipher was seen. The erased lower text was not read.
+- Vat. iber. 2 and 3 and Borg. georg. 1, 2 and 3 gave 404 at the addresses tried. No catalogue description with a list of
+  marginal notes was found for Vat. iber. 1 or 4. The Bodleian search page gave no list. The Paris manuscripts were not tried.
 
 ## Closed or not allowed
 
@@ -45,4 +49,4 @@ Aim: Georgian writing hidden by cipher that nobody has read, best before 1400. W
 1. A person can open the Library of Congress Sinai films: gr. 284, frame 0134 (two cursive lines under f. 131r), and the last
    pages of georg. 15, 20 and 60 (they look like plain dated colophons). See `sweep_2026-12-27_sinai_microfilm`.
 2. A library copy of Atanelishvili 1982 would settle which cryptograms are still unread, and would have the anchinuri table.
-3. From here: pp. 333-337 of the 1997 handbook if the image server opens again; Vat. iber. 1 (rest) and 4.
+3. From here: pp. 333-337 of the 1997 handbook if the image server opens again; the other 557 images of Vat. iber. 1 (low value).

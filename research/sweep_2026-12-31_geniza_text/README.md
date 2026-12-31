@@ -29,6 +29,7 @@ only; no image has been seen, because the Library's site and image server refuse
   the 1016 colophon and one letter (PGP 714) whose edition file has lines stored backwards.
 - `fastscan.cpp`, `rank.py`: the same systems on the machine text. Control on 12-26 letters: 92% found with clean text, 51% with one letter in ten wrong, 24% with two in ten.
   So a short signature in a badly read hand can still be missed. The six shift systems give the chance level (120-500 hits each); only atbash stands above it.
+- Three more alphabets (neighbour pairs, az-bu, ar-bak) from the key table in Paris, BnF, Hébreu 1456 f. 136r were added later and run on both text sets: control 92-93%, finds at chance level.
 - `names.py`: names and colophon words in every system, two to a line. This found three of the signatures.
 - `mono.py`: every run of at least two badly fitting lines with 80 or more letters (122,363 blocks), attacked as a simple substitution with an unknown key.
   Control: at 200 letters 73% solved clean and 38% with one letter in ten wrong; at 80 letters 32% and 8%. 8,361 blocks passed a loose score; the 40 best were read: verb tables, alphabets, Aramaic, German in Hebrew letters. Nothing.

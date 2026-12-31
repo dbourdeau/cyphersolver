@@ -1,6 +1,6 @@
 // fastscan BASE TEXT MODE [seed]  MODE: scan | control | pages
 // Letter 4-gram model (22 letters + space) from BASE; every window of 3..5 words in every line of TEXT is scored as written and after
-// 17 decodings. TEXT has "==> page <==" headers (MiDRASH) .
+// 20 decodings. TEXT has "==> page <==" headers (MiDRASH) .
 #include <bits/stdc++.h>
 using namespace std;
 typedef vector<int> V; static float LP[23*23*23*23]; const int SP=22;
@@ -26,6 +26,9 @@ int main(int c,char**v){
  for(int z=0;z<2;z++)addm(z?"aikbekar_prev":"aikbekar_next",[=](int i){for(auto&g:cy){int n=g[2]<0?2:3;for(int j=0;j<n;j++)if(g[j]==i)return g[(j+(z?n-1:1))%n];}return i;});
  addm("ahas_beta",[](int i){return i<14?i+7:(i<21?i-14:i);}); addm("ahas_beta_inv",[](int i){return i<7?i+14:(i<21?i-7:i);});
  for(int k:{1,2,3,21,20,19})addm("shift"+to_string(k>11?k-22:k),[k](int i){return (i+k)%22;});
+ // three more alphabets of the key table in Paris, BnF, Hebreu 1456, f. 136r (view 280)
+ addm("abgad",[](int i){return i^1;}); addm("arbaq",[](int i){return i<20?19-i:41-i;});
+ pr("azbu",{{0,6},{1,5},{2,4},{7,21},{8,20},{9,19},{10,18},{11,17},{12,16},{13,15},{3,14}});
  N.push_back("rev_words");N.push_back("atbash_rev"); int K=N.size(); string mode=v[3];
  auto join=[&](const vector<V>&w,int i,int k){V t;for(int j=i;j<i+k;j++){if(w[j].empty())return V();if(j>i)t.push_back(SP);t.insert(t.end(),w[j].begin(),w[j].end());}return t;};
  if(mode=="control"){ // encode real windows, add OCR-like noise, count detections

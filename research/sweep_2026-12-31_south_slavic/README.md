@@ -19,7 +19,7 @@ By Claude Code. No manuscript was seen: every text below comes from a printed pa
 
 ## A held entry with a published reading
 
-**Catalogue 2109, the Terter Gospel cryptogram (1322, Hilandar SMS 18) was read by Kostić.** Speranskij p. 10 (seen) reproduces it and gives the reading, "conjecturally", after Kostić p. 12: (ἡ βίβλος τοῦ) εὐσεβηεστάτου ἀνὰ Χ(ριστὸ)ν Γεωργίου, "(the book of) George, most pious in Christ": Greek in distorted uncials. Speranskij also cites a photograph of the whole page in Yatsimirskij, *Drevnosti*, Slav. Kom. III, 162. He uses the old number 7, which entry 2109 gives as the earlier number of SMS 18. The entry should be corrected; it was not touched here.
+**Catalogue 2109, the Terter Gospel cryptogram (1322, Hilandar SMS 18) was read by Kostić.** Speranskij p. 10 (seen) reproduces it and gives the reading, "conjecturally", after Kostić p. 12: (ἡ βίβλος τοῦ) εὐσεβηεστάτου ἀνὰ Χ(ριστὸ)ν Γεωργίου, "(the book of) George, most pious in Christ": Greek in distorted uncials. Speranskij also cites a photograph of the whole page in Yatsimirskij, *Drevnosti*, Slav. Kom. III, 162. He uses the old number 7, which entry 2109 gives as the earlier number of SMS 18. The entry was removed from the catalogue on 31 December 2026 (`CATALOGUE.md`).
 
 ## Read here, or read better
 
@@ -30,7 +30,7 @@ By Claude Code. No manuscript was seen: every text below comes from a printed pa
 
 ## Rows (candidates.json)
 
-Zograf 94 (1653), Ljubljana Lyceum 8 f. 267v (1599), Vienna slav. 127 f. 219 (1604; Yatsimirskij p. 173 proposes "париндиюл (= priest) гкь (?)", which Speranskij doubts), Sofia NB 548 f. 74v, Zograf 24 (1544, riddle). None is before 1400.
+Zograf 94 (1653), Ljubljana Lyceum 8 f. 267v (1599), Vienna slav. 127 f. 219 (1604; Yatsimirskij p. 173 proposes "париндиюл (= priest) гкь (?)", which Speranskij doubts), Sofia NB 548 f. 74v, Zograf 24 (1544, riddle), and Berlin slav. 22 (read here, unconfirmed). None is before 1400.
 
 ## Unread, too short or too doubtful for a row
 
