@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "target": "edenburg1900",
+ "title": "Intelligence, Parsons Force, Edenburg, to the Commandant, Jagersfontein Road Station, 9 December 1900 or 1901",
+ "documents": [
+  {
+   "id": "9-december",
+   "read": "read",
+   "shelfmark": "Private collection of Graham Bradbury; Anglo-Boer War forum, topic 28181; WWI Cipher Repository m/1289",
+   "date": "9 December 1900 or 1901",
+   "year": 1901,
+   "country": "South Africa",
+   "route": "Edenburg -> Jagersfontein Road Station",
+   "places": {
+    "from": "Edenburg",
+    "to": "Jagersfontein Road Station"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 11,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.angloboerwar.com/media/kunena/attachments/2609/image2.jpg",
+    "image_quality": "good",
+    "notes": "Contributor's copy; compared with the photograph by an AI agent. No person has checked it. The year is open."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal substitution: the alphabet with the key word DAUGHTER in front is folded on itself, first letter with last.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 7,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found in this repository or by a short web search. The contributor saw it as not deciphered in the WWI Cipher Repository and on the forum."
+  },
+  "attack": "crib",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Andrew Sabo directed the work with an AI model. No person has checked the reading.",
+  "models": [
+   "Fable (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Words expected from the clear text gave the first letter values; the values proved to be swaps, and the key word was seen last (issue #5535).",
+   "result": "worked",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: key applied by our own script, 1 of 1 cipher words; compared with the photograph.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Cribs from the clear words of the same telegram.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "1 of 1 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "too short",
+   "notes": "The word fixes seven values, without a contradiction. In our list of 29,657 English words DAUGHTER is the only key word that gives all seven; the contributor tried 289,023 words with the same result. The groups open with the first letter of the key word three times, DDD, as GGG does for GUNSMITH in carnarvon1901. Reddersburg is the next town to Edenburg. Only one word is in cipher. The value of the other letters (A-Y, H-V, C-N, F-M, I-L, K) follows from the rule and was never met."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5535",
+    "note": "Transcription, key and reading, checked by Fable; CC BY 4.0, code MIT (issue #5535)."
+   },
+   {
+    "who": "lasry",
+    "role": "new cipher",
+    "note": "Listed in his WWI Cipher Repository, m/1289.",
+    "source": "https://www.ww1ciphers.com/m/1289"
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "9-december",
+    "label": "9 December, Parsons Force",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "en",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5535 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The only cipher word, Reddersburg, comes straight from the key and names the next town to the place of sending."
+    },
+    "summary": "The force at Edenburg leaves at once for Reddersburg, so the other man can come through Edenburg.",
+    "floor_used": true
+   }
+  ]
+ }
+}

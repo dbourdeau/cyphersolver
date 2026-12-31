@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "kopp1921no596",
-  "title": "Berlin Plenipotentiary Representative (via Viktor Kopp) to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 596 on returning from Giessen, notifying Gustav Hilger and Adolf vonfeldt/Wiedenfeld, reception by Friedrich Rosen, and Politburo terms of appointment (CAW-WBH I.301.8.660/2 pp. 41-42, catalogue 9003)",
+  "title": "Berlin Plenipotentiary Representative (via Viktor Kopp) to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 596 on returning from Essen, notifying Gustav Hilger and Adolf vonfeldt/Wiedenfeld, reception by Friedrich Rosen, and Politburo terms of appointment (CAW-WBH I.301.8.660/2 pp. 41-42, catalogue 9003)",
   "documents": [
     {
       "id": "caw-660-2-p41-42-cat9003",
@@ -83,10 +83,11 @@
     "attack": "sibling key",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "models": [
-      "Gemini (Google), 22 Dec 2026: transcribed 162 groups from I_301_8_660_2.pdf pp. 41-42, aligned 25-group counters and dual SWET decimal indicators, applied 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+      "Gemini (Google), 22 Dec 2026: transcribed 162 groups from I_301_8_660_2.pdf pp. 41-42, aligned 25-group counters and dual SWET decimal indicators, applied 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls.",
+      "Gemini (Google), 29 Dec 2026: moved Block 0 lost-group placeholder in key.json from raw 8 to raw 11 (restoring early indicator 096/756; all cipher groups, key.tsv and Order 096 unchanged), updated reading/translation/replay (49/81 -> 57/82), and cited Moskva-Berlin vol. 1 Doc. 19 for Essen (issue #4946)."
     ],
     "first_date": "2026-12-22",
-    "last_date": "2026-12-22"
+    "last_date": "2026-12-29"
   },
   "solution": [
     {
@@ -121,13 +122,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "reading",
+      "what": "Moved Block 0 lost-group placeholder in key.json from raw 8 to raw 11 (before 15142), restoring early indicator 1920635566 (096/756), correcting [Е]ссена (Essen, corroborated by Moskva-Berlin vol. 1 Doc. 19, pp. 40-42) and д[в]а дев[я]ти июня (29 June), and raising docs/_replay.py exact words from 49/81 (60.5%) to 57/82 (69.5%, which includes bracketed дев[я]ти [mechanical девияти] under _replay.py's bracket-adjacent deletion rule, vs 56/82 without дев[я]ти and 55/82 zero-bracket words; 348/373 exact pairs = 93.3%, 0.0% unmarked; control.py z = 6.77 / 10.29 / 10.11, 0/5000 on 955-word disjoint NOTES.md snapshot) (issue #4946).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "not applicable",
     "method": "read with known key",
-    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]; 49 of 81 cipher words are exact (60.49%, 337/374 scored pairs exact = 90.1%, 0.0% unmarked differences).",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 21-column SWET Order 096 permutation [7, 9, 8, 11, 14, 19, 16, 13, 18, 0, 12, 15, 1, 5, 6, 10, 3, 20, 4, 17, 2]; 57 of 82 cipher words are exact on docs/_replay.py (69.5%, including bracketed дев[я]ти [mechanical девияти] via bracket-adjacent deletion, vs 56/82 without дев[я]ти and 55/82 zero-bracket words; 348/373 scored pairs exact = 93.3%, 0.0% unmarked differences).",
     "contribution": [
       "transcription",
       "sender or date identified"
@@ -140,9 +147,9 @@
       "historical consistency"
     ],
     "validation": {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "verdict": "pass",
-      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (49/81 exact words = 60.5%, 337/374 exact pairs = 90.1%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.06 / 11.69 / 11.51, 0/5000 exceedances)."
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (57/82 exact words = 69.5%, 348/373 exact pairs = 93.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 6.77 / 10.29 / 10.11, 0/5000 exceedances)."
     },
     "credits": [
       {
@@ -172,19 +179,26 @@
         "role": "prior solution",
         "date": "2026-12-21",
         "note": "David Oranchak published readings, transcripts, and column orders on 21 December 2026 (https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen, issue #3005); our independent transcription and solve did not use that page; some groups were corrected on 24-25 December 2026 after the maintainers compared the transcription with the one on that page."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key corrected",
+        "date": "2026-12-29",
+        "source": "issue #4946",
+        "note": "Block 0 framing correction in key.json (lost-group placeholder raw 8 -> 11; cipher groups, key.tsv and Order 096 unchanged), updated reading/translation/replay (49/81 -> 57/82), Essen/29 June corrections and Moskva-Berlin vol. 1 Doc. 19 citation (AI-assisted)."
       }
     ],
     "gaps": [
       {
-        "item": "32 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "item": "25 bracketed word(s) affected by single-digit wireless reception slips or the dropped Block 0 group in Polish intercept sheet",
         "blocker": "illegible",
         "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 41-42 with no parallel NARA M316 or Moscow outgoing copy staged"
       }
     ],
-    "fraction_read": 0.6049,
+    "fraction_read": 0.6951,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 096: 49 of 81 cipher words exact (60.49%), 32 marked, 0 unread, 0 unmarked (337/374 scored pairs exact = 90.1%).",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 21-column Order 096: 57 of 82 cipher words exact (69.5%; includes bracketed дев[я]ти [mechanical девияти] via _replay.py bracket-adjacent deletion, vs 56/82 without дев[я]ти and 55/82 zero-bracket words), 25 marked, 0 unread, 0 unmarked (348/373 scored pairs exact = 93.3%).",
     "key_file": [
       "key.tsv",
       "key.json"
@@ -192,7 +206,7 @@
     "texts": [
       {
         "doc": "caw-660-2-p41-42-cat9003",
-        "label": "Berlin Plenipotentiary Representative (via Viktor Kopp) to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 596 on returning from Giessen, notifying Gustav Hilger and Adolf vonfeldt/Wiedenfeld, reception by Friedrich Rosen, and Politburo terms of appointment (CAW-WBH I.301.8.660/2 pp. 41-42, catalogue 9003)",
+        "label": "Berlin Plenipotentiary Representative (via Viktor Kopp) to Georgy Chicherin, Berlin to Moscow, 4 July 1921: SWET Radiogram Nr 596 on returning from Essen, notifying Gustav Hilger and Adolf vonfeldt/Wiedenfeld, reception by Friedrich Rosen, and Politburo terms of appointment (CAW-WBH I.301.8.660/2 pp. 41-42, catalogue 9003)",
         "transcription": [
           "transcription.txt"
         ],
@@ -202,10 +216,10 @@
         "language": "Russian",
         "state": "read in part",
     "reading_review": {"grade": "B", "by": "PR review of #3146 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected text on the notice of the appointment to Hilger. 49 of 81 words exact, the rest repaired in brackets."},
-        "read_share": 0.604938,
-        "cipher_words": 81,
-        "holes": 32,
-        "summary": "Berlin-to-Moscow SWET Radiogram Nr 596 of 4 July 1921 (dated 3 July 1921; 21-column Order `096`, `756` payload digits): replying to Moscow Nr 300/3889 of 20 June, the newly arrived Soviet representative in Berlin (Stefan Brodowski / Nikolay Krestinsky's mission transition under the 6 May 1921 German-Soviet Provisional Agreement) reports assuming duties upon arriving from Hesse, asks NKID to formally notify Gustav Hilger of his appointment simultaneously with Moscow's agrément reply for German representative Kurt Wiedenfeld so he can secure reception by German Foreign Minister Friedrich Rosen, and requests clarification on the Politburo resolution characterizing his appointment as temporary."
+        "read_share": 0.695122,
+        "cipher_words": 82,
+        "holes": 25,
+        "summary": "Berlin-to-Moscow SWET Radiogram Nr 596 of 4 July 1921 (dated 3 July 1921; 21-column Order `096`, `756` payload digits): replying to Moscow Nr 300/3889 of 29 June, Viktor Kopp reports assuming duties upon arriving from Essen (corroborated by Moskva-Berlin, vol. 1, Doc. 19, pp. 40-42), asks NKID to formally notify Gustav Hilger of his appointment simultaneously with Moscow's agrément reply for German representative Kurt Wiedenfeld so he can secure reception by German Foreign Minister Friedrich Rosen, and requests clarification on the 25 June Politburo resolution (Doc. 18, p. 40) characterizing his appointment as temporary."
       }
     ]
   }

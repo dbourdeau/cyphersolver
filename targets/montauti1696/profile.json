@@ -532,7 +532,7 @@
   },
   {
    "id": "L18",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "University of Pennsylvania, Kislak Center, Oversize Ms. Codex 534, f. 343r-343v",
    "date": "2 June 1696",
    "year": 1696,
@@ -563,7 +563,7 @@
   },
   {
    "id": "L19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "University of Pennsylvania, Kislak Center, Oversize Ms. Codex 534, f. 339r-340v",
    "date": "May 1696",
    "year": 1696,
@@ -811,7 +811,7 @@
   },
   {
    "id": "L27",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "University of Pennsylvania, Kislak Center, Oversize Ms. Codex 534, f. 324r-325v",
    "date": "17 March [1696]",
    "year": 1696,
@@ -930,7 +930,7 @@
    "docs/_replay.py"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -1018,7 +1018,8 @@
    ],
    "what": "After an independent check: the date lines of all 28 texts read again on the images (letters 20, 23 and 24 corrected: 8 and 18 December 1696, 3 January 1699); the clear text of letters 12-28 copied again blind and every difference settled on the image (about 230 corrections); letters 1-11 sampled by fixed seed (40 lines, no error); every dot and doubtful single figure of letters 17-28 looked at again by readers without the key (40 changes where the ink is clear, 117 doubtful cases left and listed); ten disputed figure places read by a third reader without the key or either view (its answer decides; where it could not say, a hole); readings and English of letters 12-28 redone from the corrected text.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["manual reconstruction"], "what": "Letters 18, 19, 25 and 27 counted again. Words written over the figures at the time are counted where they stand over a hole (18 words, rule of issue #4889). A person, shown 14 doubtful places and six controls without the readings, got the controls right and confirmed 13 of our figures or dots (person_check.tsv); these count. Thirty-two places where a filed figure, dot, stop or clear ending looks different on Penn's image are listed in recount_2026-12-30/figures.tsv; they were first read by one AI agent that knew the sense. The transcriptions, the division and COUNTS.json are not changed.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -1037,10 +1038,10 @@
   ],
   "provenance": "contributed",
   "key_file": "key/key.tsv",
-  "fraction_read": 0.917,
+  "fraction_read": 0.921,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "6230 of 6797 cipher words of reading/letter_NN.md (COUNTS.json, scripts/divide.py): a word is read only if every letter of it comes from the key applied to the figures as transcribed, in the one division written out in decryption/letter_NN_numbers.tsv; codes without value, doubtful (†), supplied and not-given words are holes.",
+  "fraction_read_source": "6255 of 6790 cipher words. As filed, 6230 of 6797 by the key alone (COUNTS.json, scripts/divide.py). Added: the words of letters 18, 19 and 27 that are written over the figures in a hand of the time (recount_2026-12-30/gloss_words.tsv; rule of issue #4889), and 13 figures or dots of letters 18, 19 and 25 confirmed by a person (recount_2026-12-30/person_check.tsv; recount.py). By the key alone a word is read only if every letter of it comes from the key applied to the figures as transcribed, in the one division written out in decryption/letter_NN_numbers.tsv; codes without value, doubtful (†), supplied and not-given words are holes.",
   "codes_open": {
    "open": 10,
    "total": 43
@@ -1461,10 +1462,10 @@
     "reading": "reading/letter_18.md",
     "translation": "reading/letter_18_en.md",
     "language": "it",
-    "state": "read in part",
-    "read_share": 0.922,
+    "state": "read",
+    "read_share": 0.961,
     "cipher_words": 102,
-    "holes": 8,
+    "holes": 4,
     "cipher_markup": "‹›",
     "summary": "Since Montauti's secretary has returned, Cosimo suggests he check the widowed Princess's credits, revenues, goods and age through some trustworthy Bohemian or other means before the signed articles and the rings are exchanged, because once committed there is no turning back. He encloses what has been written to him on the matter in two letters."
    },
@@ -1482,10 +1483,10 @@
     "reading": "reading/letter_19.md",
     "translation": "reading/letter_19_en.md",
     "language": "it",
-    "state": "read in part",
-    "read_share": 0.947,
-    "cipher_words": 395,
-    "holes": 21,
+    "state": "read",
+    "read_share": 0.964,
+    "cipher_words": 393,
+    "holes": 14,
     "cipher_markup": "‹›",
     "summary": "Cosimo is glad the signed articles, the ring and the citrons arrived safely, approves keeping the matter from the Emperor and Empress until it is settled in secret, and is pleased the Princess's age and revenues are as reported; he gives instructions for sending the Princess's ring for Gian Gastone quietly by the ordinary Venice post (or by a discreet express if urgent), encloses a cipher copy from \"the usual place\" known to Montauti to be read and burned, and has Montauti tell Lizzau that the merchant's security he asks for is ready and the delay is not Cosimo's fault."
    },
@@ -1607,10 +1608,10 @@
     "reading": "reading/letter_25.md",
     "translation": "reading/letter_25_en.md",
     "language": "it",
-    "state": "read in part",
-    "read_share": 0.9497,
-    "cipher_words": 159,
-    "holes": 8,
+    "state": "read",
+    "read_share": 0.9935,
+    "cipher_words": 154,
+    "holes": 1,
     "cipher_markup": "‹›",
     "summary": "Two extracts of letters of the Electress Palatine from Düsseldorf, 5 and 12 May: Wiser has arrived and says the Empress is engaged in the affair; Vienna did not seem to be thinking of the widowed sister-in-law for Prince Charles; without the incolato the match would be no advantage for her brother, though she cannot believe the Empress would refuse it. She describes the widow's jewels at Neuburg and says the Elector has thanked the Empress for her good intention towards her brother."
    },
@@ -1649,10 +1650,10 @@
     "reading": "reading/letter_27.md",
     "translation": "reading/letter_27_en.md",
     "language": "it",
-    "state": "read in part",
-    "read_share": 0.911,
+    "state": "read",
+    "read_share": 0.963,
     "cipher_words": 269,
-    "holes": 24,
+    "holes": 10,
     "cipher_markup": "‹›",
     "summary": "Extracts of letters of the Electress Palatine (the second dated Düsseldorf, 17 March): the Elector has answered the widowed Princess, thanking her for saying she has no engagement with Darmstadt and reminding her of the proposal of Gian Gastone; Prince Charles joked when the Grand Master praised the Princess; Wiser says the Empress would be for them if she were not committed to Darmstadt. She adds that Prince Charles's words carry little weight, and that she cannot imagine the Emperor refusing the Bohemian indigenate."
    },
@@ -1677,6 +1678,6 @@
     "summary": "Copy of a letter of the Elector Palatine to his widowed sister-in-law, 14 March 1696: he has heard she may be engaged, or thinking of an engagement, with his cousin Prince George of Hesse-Darmstadt, urges that better matches are open to her, and asks her in strict secrecy what the business is and what her intention is. In a postscript the Electress commends herself and hopes to serve her at Düsseldorf soon."
    }
   ],
-  "notes": "Counts by one strict rule (fraction_read_source). The looser count of the earlier package (words minus codes and doubtful words) is in NOTES.md beside it."
+  "notes": "Counts by one strict rule (fraction_read_source). The looser count of the earlier package (words minus codes and doubtful words) is in NOTES.md beside it. Counts of letters 18, 19 and 27 include words written over the figures at the time, and those of 18, 19 and 25 include 13 figures or dots confirmed by a person (recount_2026-12-30/). By the key alone, as filed, they are 94 of 102 (18), 374 of 395 (19), 151 of 159 (25) and 245 of 269 (27); by the key alone with the confirmed figures, 97 of 102, 378 of 393 and 153 of 154. The transcriptions, the division and COUNTS.json keep the filed figures."
  }
 }

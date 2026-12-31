@@ -137,7 +137,7 @@
     },
     {
       "id": "0629",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 188; image 192 R",
       "date": "29 Jun 1674",
       "year": 1674,
@@ -929,8 +929,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Letters read by the key alone: the six bare letters judged word by word against key v6 by scripts/judge.py (unchanged), from the image alone: 751 strict words of 822 (0.914): 9 May 237/252, 29 Jun 43/46, April f. 337 125/146, September f. 247 277/304, 29 Apr (image 343 R) 37/42, May f. 332r 32/32 (python3 -I scripts/count_keyv6.py). Five of the 751 words rest on a value known only from the sense: four plain numbers marked with a caret, and dias (April, 341L l6). A second figure, not used here: at four more places the binding left one figure of a cut group and only one value fits, and one word has a sign on which the readers differed and only one shape makes sense; with these five 756 of 822 (0.920). Every group of a judged line belongs to a word; a word broken across a line end is judged with the groups on both sides. Shown separately and not in the share: 1,015 of 1,045 words read from clears of the time (16 Sep, 23 Sep copy 2, 1 Sep memorandum). Earlier: 607 of 784 with key v5 (22 Dec 2026).",
-    "fraction_read": 0.914,
+    "fraction_read_source": "752 of 822 cipher words since ~17 = je closes one hole of 29 June (44 of 46; dudout/count-3012/, 30 Dec 2026). Before it: Letters read by the key alone: the six bare letters judged word by word against key v6 by scripts/judge.py (unchanged), from the image alone: 751 strict words of 822 (0.914): 9 May 237/252, 29 Jun 43/46, April f. 337 125/146, September f. 247 277/304, 29 Apr (image 343 R) 37/42, May f. 332r 32/32 (python3 -I scripts/count_keyv6.py). Five of the 751 words rest on a value known only from the sense: four plain numbers marked with a caret, and dias (April, 341L l6). A second figure, not used here: at four more places the binding left one figure of a cut group and only one value fits, and one word has a sign on which the readers differed and only one shape makes sense; with these five 756 of 822 (0.920). Every group of a judged line belongs to a word; a word broken across a line end is judged with the groups on both sides. Shown separately and not in the share: 1,015 of 1,045 words read from clears of the time (16 Sep, 23 Sep copy 2, 1 Sep memorandum). Earlier: 607 of 784 with key v5 (22 Dec 2026).",
+    "fraction_read": 0.915,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -1103,12 +1103,12 @@
         "reading": "reading/0629_keyv6_reading.md",
         "translation": "translation/0629.md",
         "language": "es",
-        "state": "read in part",
-        "read_share": 0.935,
+        "state": "read",
+        "read_share": 0.9565,
         "summary": "The clear text says the enemy has marched to quarter at Cambron, and that Marignian's regiment at Ghent shall march towards a town. The cipher names it, Dixmude; the regiment there goes to Ypres. Marignian's regiment is replaced by the one at Dendermonde, where the Prince will put another of his army, and Villahermosa is to order the Count of \"Anape\" (not identified) to receive and quarter it.",
-        "note": "read_share = strict words 43 / 46 (3 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced.",
+        "note": "read_share = strict words 43 / 46 (3 holes), each word judged against key v6 by scripts/judge.py from the image alone (python3 -I scripts/count_keyv6.py). Transcription = the blind readings of 26 Dec 2026 joined with the earlier one by a written rule (transcription/reread_2026-12-26/README.md). No clear of the time is known; every counted word rests on our key. The reading_review below is of an earlier reading, since replaced. 30 Dec 2026: with ~17 = je (dudout/count-3012/, one place in one translated letter) 44 of 46, 2 holes.",
         "cipher_words": 46,
-        "holes": 3,
+        "holes": 2,
         "reading_review": {"grade": "B", "by": "PR review of #4343 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Read reading/0629_keyv6_reading.md in Spanish against the translation: one connected passage on the regiments at Diksmuide, Ypres and Dendermonde. 43 of 46 words by key v6 (count rerun). The name Anape is not identified and the code 56 has no meaning here. No person has checked it. Scan not compared (the library's site asks for a browser check)."}
       },
       {

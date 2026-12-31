@@ -1,7 +1,10 @@
-# Graphic letter alphabet + morphological articles reconstructed strictly from
-# Paul von Klingenberg's Journal A (Rigsarkivet TKUA Nederlandene unit 673416,
-# pp. 270, 685-686, 851-854, 886, 894-896, 946-947, 1086-1088, 1280, 1288-1289).
+# Graphic letter alphabet + numerical nomenclator reconstructed strictly from
+# Paul von Klingenberg & Peder Charisius's Dutch Embassy Journals (1665-1667):
+#   - Primary draft: Journal B (Rigsarkivet TKUA Nederlandene, he_12644463, Arkivalieronline unit 673415, interlinear glosses)
+#   - Fair copy: Journal A (Arkivalieronline unit 673416, marginal glosses; clerk systematically misread looped '8' as '0')
 # Zero parameters fitted on #2542 (Charisius 7 June).
+# Note: 145 is attested in Table-2 cardinal numerals as Zwanzig (Journal A 108L, 291L; Journal B p127R),
+# but omitted here because its Table-1 noun sense in #2542 P06 remains unattested.
 y	a
 XSIGN	b
 PLUS	c
@@ -23,26 +26,35 @@ q	t
 CURL	u
 WSIGN	w
 ZSIGN	z
-6	der
-10	die
-# Nomenclator codes attested in Klingenberg Journal A (unit 673416) training pages:
-01	Engelandt
-03	bey
-07	diesem
+# Primary-source numerical nomenclator (Journal B unit 673415 + Journal A unit 673416):
+# Journal A fair-copy 8->0 corruptions fixed: 8 (was 0), 81 (01), 83 (03), 86 (06), 87 (07),
+# 98 (90), 108 (100), 148 (140), 158 (150), 183 (103=Krieg / 183=bey), 184 (104), 248 (240),
+# 258 (250), 276 (246), 282 (202), 285 (205); also fixed 154=wie & 157=Stadt (was 154=Stadt).
 1	alhie
 3	EKM
 4	umb
 5	StatenGen
+6	der
 7	wir
+8	Daennemarck
+10	die
 11	auss
+12	Norwegen
 14	dass
+16	Oresund
+18	ihrer
 19	solte
 21	Holland
+22	ihm
 23	wol
+24	OstSee
 25	ich
 26	auch
 29	nach
-34	seyn
+34	sie
+35	alle
+37	sein
+41	meiner
 42	den
 43	Schweden
 45	ist
@@ -51,6 +63,7 @@ ZSIGN	z
 51	soll
 54	an
 55	ob
+58	sich
 59	wegen
 60	es
 61	KoenigvonFranckreich
@@ -60,48 +73,116 @@ ZSIGN	z
 70	KoenigvonEngelandt
 71	Spanien
 72	so
+73	grosse
 74	Franckreich
+75	StadtHamburg
 76	ein
+78	Spanien
+81	Engelandt
+83	bey
+86	Bremen
+87	diesem
+95	Haag
 96	auff
+98	Amerongen
+99	nach
 100	viel
+101	wan
 103	von
+104	Zwo
 105	sondern
+106	guth
+108	Drey
+109	OstIndCompag
 110	deWitt
+112	Vier
+113	thun
 114	muss
+116	Beuningen
+118	Sechs
 120	mitt
+121	fuer
 124	Ambassadeur
+125	Acht
 128	mitt
+132	wo
+133	mich
 134	zur
+135	FeldherrWrangel
 137	zu
+139	BischoffzuMuenster
 140	oder
+141	Zwoelff
+142	KoenigvonDaenemark
+143	Friede
 144	des
+146	Zoll
 147	keine
-150	noch
-154	Stadt
+148	Hundert
+152	Tausend
+154	wie
+155	Rthl
+157	Stadt
+158	noch
 160	HertzogzuHolstein
+161	Schiffe
 163	mehr
+165	Estat
 166	in
+168	Reichsschatzmeister
+169	aber
 172	werden
 179	man
+180	allein
+183	bey
+184	Alliance
+185	guter
+188	Achtzig
+190	bis
 195	fuer
 196	da
 201	Equipage
-202	bleiben
+203	Feinde
+204	weder
 205	Flotte
+206	worden
+207	garantie
+208	gar
+209	geben
+210	Geld
 216	kommen
+219	moechte
+220	Negotiation
 230	ordre
 232	RoemischeKayser
+233	Subsidien
 234	solche
 235	Staat
-240	ueber
+237	Secours
+238	Summa
 245	Tractaten
+248	ueber
+250	Viertzig
 251	welcher
 252	wirdt
 253	was
 255	wieder
+258	wuerde
 260	ver
+261	Inclusion
+266	Partey
+271	Ruptur
+274	Neutralitaet
+276	koennen
+277	schwer
+279	sehr
+282	bleiben
+283	wolte
+285	Mediation
+301	deLionne
 320	Hollaendischen
 322	Frantzoesischen
+331	Werck
 351	zwischen
 352	bald
 370	Koenig

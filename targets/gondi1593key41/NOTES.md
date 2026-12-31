@@ -2,7 +2,9 @@
 
 Status: no write-up. The key is a sheet of the time, Satoshi Tomokiyo had already paired it with these three letters, and all three carry a decipherment between the lines (25 Dec 2026).
 
-**State:** read in part. The cipher of all three letters was decoded with the key sheet and agrees with the gloss of the time: 543 signs, 149 cipher words, of which 127 (85.2%) come whole from the key sheet (f178 99 of 109, f189 8 of 16, f79 20 of 24). The first count, 136, also took nine words in which the writer left out a letter (recounted in the review of PR #3985). The gloss supports most of the other 22. Some of the clear text, mainly in f189, is a working reading. This is not a first break and not a decipherment without help: key, pairing and gloss all existed.
+**State:** read in part (f178 and f79 read, f189 read in part). The cipher of all three letters was decoded with the key sheet and agrees with the gloss of the time: 543 signs, 149 cipher words, of which 127 (85.2%) come whole from the key sheet (f178 99 of 109, f189 8 of 16, f79 20 of 24); with the gloss between the lines 139 (93.3%: 108, 8 and 23; recount of 30 Dec 2026 below). The first count, 136, also took nine words in which the writer left out a letter (recounted in the review of PR #3985). The gloss supports most of the other 22. Some of the clear text, mainly in f189, is a working reading. This is not a first break and not a decipherment without help: key, pairing and gloss all existed.
+
+30 December 2026: f178 and f79 set to read by the rule of issue #4889 (words written over the cipher at the time count). f189 (8 of 16) stays read in part.
 
 | Document | Where | Date | Cipher |
 |---|---|---|---|
@@ -59,6 +61,34 @@ Changed after the key was known: f178 "46?" to 76? (last line), "29" to 29:? and
 - the writer left out or miswrote a sign and the gloss put it right: "pusse", "fass", "resol", "dd" for "de", "reti[35]nt" (35 for a sign of e), "eommande" (75 for c), "dcy", "nouuel[8]e" (28 written 8). In "negtiation" the gloss does not supply the o either;
 - the gloss only spells differently: "Catoliques" of the sheet against "catolique" (three times), "aulcun", "debuez", "lattendes", "attent", "huict", "l Legat", "draiz", "lmbassade";
 - one real difference: the first sign of the March cipher, 32 with two dots, is "et" on the sheet, while the gloss has "que". Both make sense; the reading follows the sheet.
+
+## Recount with the gloss between the lines (30 Dec 2026)
+
+Proposed by Brice Dudout, with Claude agents; the transcription, the gloss record and the reading are KubaFracek's (PR #3985). The maintainers' answer in issue #4889: a word counts as read when it is written over the cipher at the time. The gloss words are taken from `units.tsv` and `comparison_gloss.tsv`. No image was opened for this recount.
+
+| Letter | Cipher words | By the key sheet | With the gloss | Holes left |
+|---|---|---|---|---|
+| f178 | 109 | 99 (0.908) | **108 (0.991)** | *l* before *Legat* |
+| f79 | 24 | 20 (0.833) | **23 (0.958)** | `12:?`, probably *nous* |
+| f189 | 16 | 8 (0.500) | 8 | the gloss is written letter by letter there and lacks letters too |
+| All | 149 | 127 (0.852) | **139 (0.933)** | |
+
+| Letter | Signs | By the key | Gloss | Counted |
+|---|---|---|---|---|
+| f178 | `29:?` | *fault*, dots not seen | *fault* | read |
+| f178 | `76? 28` | *il*, first sign doubtful | *il* | read |
+| f178 | `24 12 26 26 72` | *pusse* | *puisse* | read |
+| f178 | `30 87 26 26` | *fass* | *fasse* | read |
+| f178 | `42 72 26 46 28` | *resol* | *resolu* | read |
+| f178 | `32 32` | *dd* | *de* | read |
+| f178 | `28 22-` | *l* and *Legat* | *legat* | *Legat* read, *l* a hole |
+| f178 | `45 72 27 79 35 56 27` | *reti[35]nt* | *retient* | read |
+| f178 | `32 72?` | *de*, last sign doubtful | *de* | read |
+| f178 | `23 86 12 15 89 76? 26 75` | *mauuaise*, one sign doubtful | *mauuaise* | read |
+| f79 | `89-?` | *Champaigne*, bar not seen | *champaigne* | read |
+| f79 | `75? 47 23 23 89 58 32 75` | *eommande* | *commande* | read |
+| f79 | `32 33 21` | *dcy* | *dicy* | read |
+| f79 | `12:?` | *nous*, sign doubtful | none | hole |
 
 ## Control
 

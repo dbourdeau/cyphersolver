@@ -1,7 +1,7 @@
 # The Spanish ambassador in London to Olivares, 2 July 1624 (BNE Mss/9373)
 
-Status: in progress. Read in part: 287 of 363 words of the cipher passages are sure (79.1%), with the royal key of 1624-25 (27 Dec 2026).
-Key state: partial. 147 of 175 signs have a value; 28 (30 places) have none.
+Status: in progress. Read in part: 290 of 363 words of the cipher passages are sure (79.9%), with the royal key of 1624-25 (30 Dec 2026).
+Key state: partial. 149 of 175 signs have a value; 26 (27 places) have none.
 
 Catalogue 11987. Madrid, Biblioteca Nacional de España, Mss/9373, ff. 235-236v ([scan](https://bnedigital.bne.es/bd/card?oid=0000139724&site=bdh), images 238-240): 57 lines of cipher in a letter otherwise in clear. The library's record names the writer as Carlos Coloma; this was not checked further.
 
@@ -39,7 +39,7 @@ Carlos Ortega (coforfe), with Claude Code, from the signs alone, with a search r
 - The review applied the key to all 57 lines: 863 groups, 175 different, the same output as the contributor's.
 - Lines 235r.1-4 agree with a crop of the scan published by the contributor. The rest was not compared: the library's site refused the review's script.
 - 27 Dec 2026: the contributor's merged key gives the contributor's 57 lines again, without a difference, and all its quotations of K8 are
-  right. Words were divided here (`words_k8.txt`) and counted by rule (`decode_k8.py`): 287 of 363 sure, 79.1%. The contributor counts
+  right. Words were divided here (`words_k8.txt`) and counted by rule (`decode_k8.py`): 287 of 363 sure, 79.1% (290, 79.9%, since 30 Dec 2026). The contributor counts
   313 of 369 (84.8%), with the values that the first key calls probable, and without the words cut by the inner margin as holes.
 - With the first key 264 of 364 words had no mark (72.5%), but many of them made no sense.
 
@@ -51,11 +51,11 @@ No reading found by the contributor in a brief web search. Simancas and printed 
 
 ## Remaining gaps
 
-- 28 signs without a value, 30 places (`275` twice, `I` twice, the others once) - blocker: workable; more letters in this key
+- 26 signs without a value, 27 places (`I` twice, the others once) - blocker: workable; more letters in this key
 - 21 signs with a doubtful value (grade C or B-, or "probable" in the first key) - blocker: workable
 - line ends in the inner margin of f. 235v - blocker: illegible
 
-From the sense only, not used: `275` *rey* ("ofender al mayor [275]", "este [275] para dexarle en paz"); `t+` *i* ("no quiera Dios");
+From the sense only, not used: `_60_` *sospecha* ("[_60_]rse de la malicia") and `yul` *hijo* ("su [yul] y privado"), both proposed by Stuart Hind (issue #5314) and not found in the other letters; `t+` *i* ("no quiera Dios");
 `I` *e* ("el que acomete"); `228` *persona* as in K8 ("aun entre personas iguales").
 
 ## Escalation
@@ -72,3 +72,13 @@ From the sense only, not used: `275` *rey* ("ofender al mayor [275]", "este [275
 
 Transcription, key, decoded text and translation: Carlos Ortega (coforfe) with Claude Code, issue #3963, CC BY 4.0 (https://github.com/coforfe/carta-londres-1624).
 Identification of the key, merged key and new reading: Andrew Sabo (lessoteric) with Claude, issue #4449, CC BY 4.0. K8: Brice Dudout. Two values: Craig Vander Galien.
+
+## Two more values, 30 December 2026
+
+Stuart Hind (issue #5314, with Claude) proposed four values from the order of the word signs in K8: `275` *rey*, `gos:` *buena*, `_60_` *sospecha*,
+`yul` *hijo*. Brice Dudout looked for them in the letters with a decipherment of the time from which K8 was built. `275` stands once over *rey* (D.125/D.127),
+`gos` in 17 places over *buen-*, *buena* or *bueno*. The other two do not occur there. So the first two are used now (grade B) and the last two are not.
+In this letter `gos` is written with two dots after it; it is taken for the same sign. The count goes from 287 to 290 words of 363.
+
+He also names four signs at the inner margin of f. 235v that the binding may cut (`h` line 19, `pa` line 20, `2` line 21, `21` line 30). They stay as they are.
+The review did not see the image or the pairs of the other letters.

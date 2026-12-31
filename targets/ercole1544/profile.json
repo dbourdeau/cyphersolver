@@ -731,7 +731,7 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Aymeloglu's recount of 29 Nov 2026 (aymeloglu/README.md), second transcription: 1,001 of 1,340 word units sure on cc. 174r-175v and 601 of 779 on cc. 78r-79r, 1,602 of 2,119 together (75.6%); 406 more are probable and not counted. WAINUT's first reading (385 of 786 and 636 of 1,023 words in sentences with no [...]) is lower. The seven letters of catalogue 1554 are outside this figure: five are decoded, not read; c. 114r is read in part by Dudout (50 of 117 words sure) and cc. 117r-118r in part (470 of 764 word units sure, opus56_c117/).",
+  "fraction_read_source": "Aymeloglu's recount of 29 Nov 2026 (aymeloglu/README.md), second transcription: 1,001 of 1,340 word units sure on cc. 174r-175v and 601 of 779 on cc. 78r-79r, 1,602 of 2,119 together (75.6%); 406 more are probable and not counted. WAINUT's first reading (385 of 786 and 636 of 1,023 words in sentences with no [...]) is lower. The seven letters of catalogue 1554 are outside this figure: three are decoded, not read; c. 113r (235 of 313 words sure) and c. 119r (125 of 159) are read in part by smadrigalb, c. 114r by Dudout (50 of 117) and cc. 117r-118r in part (470 of 764 word units sure, opus56_c117/).",
   "fraction_read": 0.756,
   "verification": [
    "contemporary decipherment",
@@ -740,6 +740,12 @@
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "smadrigalb",
+    "role": "transcription",
+    "note": "catalogue 1554, letters 1 (c. 113r) and 6 (c. 119r): second transcription, readings and translations (PR #5346), with Antigravity / Gemini",
+    "date": "2026-12-30"
+   },
    {
     "who": "lccompany",
     "role": "solution",
@@ -1010,13 +1016,21 @@
     "summary": "Transcription job, not a break. The pair used for the held-out test."
    },
    {
-    "doc": "ercole-1554-c113",
+    "doc": "ercole-1554-c113", "reading_review": {"grade": "B", "by": "PR review of #5346 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Whole text read in Italian and English (smadrigalb_c113_c119): news of the duchess of Castro on the Orléans match, Parma, Piacenza and Milan, then news from France. Connected sentences; 287 of 313 words exact, 235 of them on signs both transcriptions agree on; open codes for the sovereigns."},
     "label": "Catalogue 1554, Letter 1, c. 113r: copy of news, duchess of Castro to the count of Pitigliano; news of France",
     "transcription": "transcription_0113r.txt",
-    "decryption": "decryption_0113r.txt",
+    "decryption": [
+     "decryption_0113r.txt",
+     "smadrigalb_c113_c119/decryption_0113r.txt"
+    ],
+    "reading": "smadrigalb_c113_c119/reading_0113r.md",
+    "translation": "smadrigalb_c113_c119/translation_0113r.md",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "A copy of news, not a letter. The heading is the one clear sentence. The rest seems to concern a match for the duchess's daughter, Parma and Piacenza and news of France of 24 Nov. Decoded, not read."
+    "state": "read in part",
+    "cipher_words": 313,
+    "holes": 78,
+    "read_share": 0.751,
+    "summary": "A copy of news from the duchess of Castro to her brother (7 November, probably 1543): the match of her daughter with the duke of Orléans, what the Pope asks for Parma and Piacenza, and the offer of Milan; then news from France of 24 November. Read in part (Sergio Madrigal Bermúdez, 30 Dec 2026): 235 of 313 words on signs that both transcriptions give, 287 from the second one."
    },
    {
     "doc": "ercole-1554-c114",
@@ -1083,13 +1097,21 @@
     "note": "470 of 764 word units sure (both transcriptions give the signs), 734 verbatim from the second, 19 repaired, 9 proposed, 2 open codes. The second transcription was not blind. No person has checked the reading; no reading_review is claimed."
    },
    {
-    "doc": "ercole-1554-c119",
+    "doc": "ercole-1554-c119", "reading_review": {"grade": "B", "by": "PR review of #5346 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Whole letter read in Italian and English (smadrigalb_c113_c119): the friar and the offer of Mirandola, then the peace negotiation and Salviati. Connected; 148 of 159 words exact, 125 on signs both transcriptions agree on; one gap of three words."},
     "label": "Catalogue 1554, Letter 6, c. 119r: a Dominican friar and the count of Mirandola",
     "transcription": "transcription_0119r.txt",
-    "decryption": "decryption_0119r.txt",
+    "decryption": [
+     "decryption_0119r.txt",
+     "smadrigalb_c113_c119/decryption_0119r.txt"
+    ],
+    "reading": "smadrigalb_c113_c119/reading_0119r.md",
+    "translation": "smadrigalb_c113_c119/translation_0119r.md",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "Seems to report a Dominican friar offering the count of Mirandola the investiture if he leaves the service of France. Five lines were corrected after the blind sample. Decoded, not read."
+    "state": "read in part",
+    "cipher_words": 159,
+    "holes": 34,
+    "read_share": 0.786,
+    "summary": "A Dominican friar offered the count of Mirandola the investiture if he left the service of France; the writer asks for an answer on the peace negotiation, for which Salviati waits. Read in part (Sergio Madrigal Bermúdez, 30 Dec 2026): 125 of 159 words on signs that both transcriptions give, 148 from the second one."
    },
    {
     "doc": "ercole-1554-c120",

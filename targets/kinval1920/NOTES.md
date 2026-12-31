@@ -14,7 +14,7 @@ The report describes a brigade clearing Ozeryany, Chernichi and Turov after a sh
 - [W2](W2.txt), [pp. 64–65](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=64), no. 31. The Hughes copy has 64 and 106 groups. After the first two groups of p. 65 it skips g66–74, counting from zero. Its platoon number and time agree with A. Agreement may reflect copying.
 - [W3](W3.txt), [p. 63](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=63), no. 30. The Bieniakonie relay 38 says 41 groups. Only 37 numeric groups are visible after the dashes. They align to g142–178 and differ from A at four digits.
 
-The first pass used W2 with nine groups restored from A and two readings shared by A and W3. That gave 38/85. A fresh transcription from the scans, made before consulting that pass, gives **45/85** on A. The seven gains are тысячу, оперативная, армии, короткаго, которые, оставлен and четвертаго. W3 gives **триста** at g152–154, hence **46/85** if that one variant is adopted. The edition counts A alone. The write-up page shows 45/85 (A alone, the profile figure); the 46/85 printed by `docs/_replay.py` takes the p. 63 variant (W3).
+The first pass used W2 with nine groups restored from A and two readings shared by A and W3. That gave 38/85. A fresh transcription from the scans, made before consulting that pass, gives **45/85** on A. The seven gains are тысячу, оперативная, армии, короткаго, которые, оставлен and четвертаго. W3 gives **триста** at g152–154, hence **46/85** if that one variant is adopted. The edition counts A alone. The full table of 30 December raises the two figures to 54/85 and 55/85 (see below).
 
 ## Alphabet and additive
 
@@ -24,11 +24,38 @@ The first additive leaves 44 69 19 as 28 26 −1. For Kinval II subtract **24 50
 
 The split is a diagnostic. No public freeze preceded the measurement. Beyond g124 the exact whole words are бригады, по, тире, Симоновичи, и, кавполк, д, тчк, нр, четыре, сек and начоперупрарм. W3 agrees throughout и, кавполк, д, тчк, нр, четыре and сек. The copies cannot verify the entire narrative or the personal names.
 
-## Code 26 and the count
+## The full table and the count
 
-The first working table tentatively assigned щ to 26. Neither relevant gloss has complete arithmetic. The **external table leaves 26 blank**. The proposed recovered value ц fits all 13 contexts on A, ten in the opening and three later. At zero-based pair offsets 14, 29, 65, 121, 145, 161, 244, 276, 332, 367, 377, 509 and 518 it falls in the proposed readings семнадцать, двадцать, двадцатого, двенадцатой, девятнадцатой, двадцать, балаховцев, границу, двадцать, ликвидации, балаховцев, шестнадцать and Ржечицкий. Several need other repairs. These are contextual matches, with repeated roots. None earns credit in the count.
+The worksheets of Kinval I leave 05, 13, 26 and 30 without a value. On 30 December 2026 Tarruck Wheeler (issue #5422)
+pointed to the Bureau's own solved table "Kinżał" in its key book, CAW I.301.8.631/1 p. 39 (no. 13 in the list on p. 5).
+It has all 29 letters, agrees with the 26 values here and adds **05 щ, 13 ф and 26 ц**. "Kinval" is the operators' spelling
+of КИНЖАЛ, dagger. The review checked this without the sheet: the Bureau's rule (631/1 p. 80) with the keyword КИНЖАЛ gives
+the same 26 values and the same three new ones (`replay.py`, `keyword_table`). The review did not see p. 39: on
+30 December 2026 the archive's site did not resolve and the Internet Archive refused requests.
 
-The word alignment covers all 537 pairs. Clear service text is quoted separately. Spelled punctuation and abbreviations count. Every bracket costs a word, including one estimated word of unknown extent in the serial. The bare ellipsis marks a grammatical break without cipher signs. Case, punctuation, spacing and и for й are editorial. The shared ASCII replay counts a matched prefix of the last name as exact. The strict Cyrillic comparison charges the whole word because the final н remains unexplained. Its 40 holes determine the profile.
+With 26 = ц nine more words of A are exact: семнадцать, двадцать (three times), двадцатого, двенадцатой, девятнадцатой and
+балаховцев (twice). A alone goes from 45 to **54 of 85** (63.5%). The four other words with 26 (границу, ликвидации,
+шестнадцать, Ржечицкий) have another wrong figure. With 13 = ф the gap in the serial gives инф, whose meaning is not
+known; it is not counted. The last group 426133 ends in 33. If that is padding, as in other Soviet messages of these weeks,
+the name is Носырев with nothing after it; this is not counted either.
+
+The word alignment covers all 537 pairs. Clear service text is quoted separately. Spelled punctuation and abbreviations count. Every bracket costs a word. The bare ellipsis marks a grammatical break without cipher signs. Case, punctuation, spacing and и for й are editorial. The shared ASCII replay counts a matched prefix of the last name, and the unexplained инф, as exact (56 of 85). The strict Cyrillic comparison charges the whole word because the final н remains unexplained. Its 31 holes determine the profile. Clear service text is quoted separately.
+
+## Kinval no. 2, radiogram no. 37 (30 November 1920)
+
+Tarruck Wheeler with Claude (issue #5421): [reading](no37_1920-11-30/reading.md), [translation](no37_1920-11-30/translation.md),
+[figures](no37_1920-11-30/transcription.tsv). [CAW I.301.8.664/2 p. 81](https://web.archive.org/web/20200703175823id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=81), 77 groups, heading
+`1gm ä 1ae`, `nr 37 r 77gr 3011 r 0410`, `Kinval nr 2`; platoon 8, 30 November, 18:05. Table and additives are those of
+Kinval II; the last group, 353333, holds one letter and padding. The review decoded all groups
+again with `key.json` and got the same letters. 34 of 45 cipher words are exact (75.6%). The 16th Army's staff tells
+Division 17 to report its front at once by radio. Rzhechitsky comes out letter for letter, and ф stands in фронте: the
+message was not used to find the three new values. The hunt of 23 December 2026 had listed the sheet as readable with this
+key (`research/hunt_2026-12-23/wbh_rest/held.json`). The review did not see the scan.
+
+Open there: теконт литер г, ноу and км, which the key gives and nobody has explained, and six words with a wrong figure.
+Group 27 - read: 367032; checked: transcription, decode; first copied as 367022.
+
+Over the two messages 88 of 130 cipher words are read (67.7%).
 
 ## Transcription doubts
 
@@ -40,7 +67,8 @@ The word alignment covers all 537 pairs. Clear service text is quoted separately
 
 ## Remaining gaps
 
-- Missing code values, including 26 - blocker: no-key-material. The two decipherments leave no secure full subtraction for these positions. Some other results are outside the range of the alphabet.
+- Results outside the alphabet (8 pairs) - blocker: illegible. The figures are wrong in the reception; the table itself is complete since 30 December 2026.
+- no. 37: теконт литер г, ноу, км, and six words with a wrong figure - blocker: too-short. The abbreviations stand once each; no second copy of the message is known.
 - Damaged ordinals, place names, wording before the border, serial and signatures - blocker: needs-physical-access. The copies share defects or disagree. No sending copy or Bureau text of this report was located. The preposition cannot be recovered from a separate group.
 
 ## Escalation
@@ -49,7 +77,7 @@ The word alignment covers all 537 pairs. Clear service text is quoted separately
 - [x] clear-pages — Checked pp. 55–75. The neighbouring Bureau clear texts refer to other messages.
 - [x] known-keys — Compared both Bureau examples in the file and the catalogue’s key search.
 - [x] print — Checked Polish and Russian collections, including the report on the Mozyr district. The search limits are in PRIOR_ART.md.
-- [x] key-rebuild — Required complete external subtractions, removed 26 and repeated the period fit.
+- [x] key-rebuild — Required complete external subtractions and repeated the period fit. The Bureau's full table (631/1 p. 39) closed the open values on 30 December 2026.
 - [x] retry — Replaced the relay composite with the full manuscript and compared the other copies sign by sign. An OCR screen of files 653, 660, 663 and 665 found no additional reading. Handwriting is poorly indexed.
 
 ## Reproduction and credit
@@ -63,6 +91,6 @@ python targets/kinval1920/validate_ru.py
 python targets/kinval1920/validate_ru.py --control
 ```
 
-The Russian adapter from kawalerja1920 supplies the missing Cyrillic model to docs/_validate.py. It uses the Russian Wikipedia extracts assembled by tttzqw with Gemini 4 Carbon for [Stomoniakov](../stomoniakov1921/NOTES.md), credit to Wikipedia contributors, CC BY-SA 4.0. The test covers all 537 pairs on A with 22 unknowns. All 26 verified codes occur. The full text passed. The shuffled control was underdetermined. This tests language structure after subtraction.
+The Russian adapter from kawalerja1920 supplies the missing Cyrillic model to docs/_validate.py. It uses the Russian Wikipedia extracts assembled by tttzqw with Gemini 4 Carbon for [Stomoniakov](../stomoniakov1921/NOTES.md), credit to Wikipedia contributors, CC BY-SA 4.0. The test covers all 537 pairs on A with 8 unknowns; it was run again on 30 December 2026 with the full table (28 of the 29 codes occur). The full text passed. The shuffled control was underdetermined. This tests language structure after subtraction.
 
-Daniel Bourdeau catalogued the copies. The Polish radio staff preserved them and the Polish Cipher Bureau supplied the two related decipherments. Craig Vander Galien directed the work and reviewed the reading. AI disclosure: OpenAI Codex transcribed, fitted the additive and prepared the edition. Google Gemini supplied a blind transcription and an internal review of the readings, controls and printed parallels.
+Daniel Bourdeau catalogued the copies. The Polish radio staff preserved them and the Polish Cipher Bureau supplied the two related decipherments. Craig Vander Galien directed the work and reviewed the reading. Tarruck Wheeler, with Claude, found the Bureau's full table and read no. 37 (issues #5422 and #5421). AI disclosure: OpenAI Codex transcribed, fitted the additive and prepared the edition. Google Gemini supplied a blind transcription and an internal review of the readings, controls and printed parallels.

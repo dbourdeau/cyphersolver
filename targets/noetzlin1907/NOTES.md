@@ -70,7 +70,7 @@ One more short cable in this code, of 19 March 1903 (no. 18, Paris, CDLIV.2a.190
 - cable 48 of 29 December 1907: its last sheet is not in files 1907.18.3-7; the text of that part is known from the list only - blocker: illegible; the sheet is missing. (The 1901 decoder is now done: see the 1900-1903 section; 10 of its 10 entries agree with the 1908 key.)
 - 5 of the 54 body words of the four 1900-1903 telegrams have no value (dynamite, Boulingrin, halali; accoler, beable); five others are given by a letter of 30 Dec 1903 (telegrams_1904/clears_in_letters.tsv), and pekin = 20 % is worked out (telegrams_1900_1903/reading_10775.md) - blocker: open-codes; the code book is not in the fund.
 - multi-word lines of the lists are misaligned in places - blocker: workable; a human re-reading of the list pages would fix the values.
-- telegram 204 (May 1907) has no decode list; the six others have one in CDLIV.2a.1907.18.2 (telegrams_1904/) - blocker: open-codes.
+- telegram 204 (May 1907) has no decode list; the six others have one in CDLIV.2a.1907.18.2 (telegrams_1904/) - blocker: open-codes; George Lasry's values checked on 30 Dec 2026 give 5 more of its words (23 of 29 now), and 6 stay open (massicot, goche, hecate, cabitals, campanile, anemometre).
 - images 35-49 of 1907.18.2 copied once only, and six cables of 1904 without a period clear (12 of 80 words open) - blocker: workable.
 
 ## Escalation
@@ -87,3 +87,18 @@ One more short cable in this code, of 19 March 1903 (no. 18, Paris, CDLIV.2a.190
 Telegram 204 of May 1907 has no list: apply the values of all the 1907 lists to it, and measure on a portion not used here, with a freeze pushed before the measure.
 
 Prepared with Claude agents.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- Telegram 204, Noetzlin, Paris, to Limantour, 21 May 1907 (CEHM-Carso CDLIV.2a.1907.18.7, image 2): https://www.ww1ciphers.com/m/4278 (Code words read: ww1ciphers 27 of 29; Cyphersolver 18 of 29 (+9 words, 31% of the telegram).). Credit asked: Brice Dudout, partial decoding with the 1908 decode lists (Cyphersolver, 19 Dec 2026); George Lasry, fuller reading (ww1ciphers, 28 Dec 2026).
+- Catalogue 10773, Absalon to Noetzlin, 15 Dec 1903 (CEHM-Carso CDLIV.2a.1903.11.129): https://www.ww1ciphers.com/m/4242 (Code words read: ww1ciphers 4 of 5; Cyphersolver 3 of 5 (+1 word, 20% of the telegram; Brice Dudout's note in `telegrams_1904/README.md` already calls the telegram a proposal to buy).). Credit asked: Vincent Johansson, partial decoding (Cyphersolver issue #2944, 21 Dec 2026); George Lasry, accoler = acheter (ww1ciphers, 29 Dec 2026).
+
+## Verification of George Lasry's readings (30 December 2026)
+
+Checked against key_1908.tsv, telegrams_1904/key_1904.tsv and telegrams_1904/lists_1907.txt (lasry_verification.tsv, lasry_verification.md; merged decoding of 204 in reading_204_lasry.md). His transcriptions are the same as ours.
+
+- Telegram 204 (m/4278): ours 18 of 29, his 27 of 29, verified 23 of 29. Four of his values need a one-letter correction of the code word, of a Morse kind, to meet a key entry: dofman → dolman (j'ai votre lettre du, 1904 key), defire → delire (je me), giques → gigues (questions), clumer → plumer (prendre); ressortir passes in clear in the 1907 lists. goche (préoccupé), cabitals (documents), campanile (détermination) and anemometre (avant l'arrivée de) have no key entry and occur once: plausible, not counted.
+- Catalogue 10773 (m/4242): accoler = acheter rests on the alphabet only (next to acclamer = acheter) and on the sense; plausible, not counted.
+- fraction_read 0.699 -> 0.713 (239 of 335 code words with a value). Class unchanged (not read).

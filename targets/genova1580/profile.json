@@ -1,8 +1,310 @@
 {
  "schema_version": 1,
  "target": "genova1580",
- "title": "Pedro de Mendoza to Philip II, Genoa, 27 November 1580 (AGS Estado 1413,183)",
+ "title": "Philip II’s cipher Cp.30: thirty-one letters of 1577-1581 to and from Genoa, Turin, Milan, Namur, Rome, Mons and Madrid (AGS Estado 1410, 1413, 1414 and 1416; RAH 2/Ms Caja 8 no. 4; BNE MSS/18181)",
  "documents": [
+  {
+   "id": "ags_est_1410_115",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1410, no. 115 (PARES 3577720)",
+   "date": "1577-11-24",
+   "year": 1577,
+   "country": "Spain",
+   "route": "Juan de Idiáquez and Pedro de Mendoza, Spanish ambassadors in Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 6,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the images and none noted on PARES. The key comes from other letters of the same legajo (K_P2, targets/genova1580/perez1578)."
+   },
+   "length": {
+    "tokens": 411,
+    "distinct": 104,
+    "unit": "symbols",
+    "measured": true,
+    "file": "idiaquez1577/transcription_1410_115.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES JPEGs at zoom 10 (about 1000x1420)",
+    "image_quality": "good",
+    "notes": "Sign conventions written first; two passes from different crops (2x-3x, the second with contrast stretch); 14 disagreements settled on 3x-4x zooms (RECONCILE.md); after the blind review one shape (upright 1 + crossed stroke) is transcribed 11 in all 4 places where it occurs. Images 1-2 only. Length: 411 cipher signs (104 distinct sign forms) in 26 cipher lines of about 130, 187 cipher words; counted on transcription_1410_115.txt without word gaps, line-end fillers and commas. Images 3-6 (23 Dec 2026, idiaquez1577/dudout/images_3_6/): 1,232 further signs in 78 lines, two independent model transcriptions (one blind), agreement 0.990. The length above is for images 1-2 only."
+   }
+  },
+  {
+   "id": "ags_est_1410_77",
+   "read": "read",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1410, no. 77 (PARES 3576845), \"Carta totalmente cifrada\"",
+   "date": "1577-08-06",
+   "year": 1577,
+   "country": "Spain",
+   "route": "Don John of Austria -> Juan de Idiáquez and Pedro de Mendoza, Spanish ambassadors in Genoa (cipher copy)",
+   "places": {
+    "from": "Namur",
+    "to": "Genoa"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "none",
+   "pages": 3,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1410,111 (PARES 3577649), \"Copia de carta descifrada del Sr don Juan para los embaxadores de Genova ... del castillo de Namur a 6 de agosto 1577\", 3 pp.; incipit \"Son tan varios los successos de por aca\", explicit \"de lo que sucediere les avisare\" = first and last words of 1410,77. Not linked by PARES."
+   },
+   "length": {
+    "tokens": 1713,
+    "distinct": "unknown",
+    "unit": "symbols",
+    "measured": false,
+    "file": "unknown"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES JPEGs (about 1011 px wide)",
+    "image_quality": "fair",
+    "notes": "Transcribed in full (84 lines, 1,713 units) by Brice Dudout's agents in Oct 2026; not included here because the letter is read from its contemporary decipherment. Used only as learning data for the key (lines 1-24 and page 3, lines 1-20, against 1410,111)."
+   }
+  },
+  {
+   "id": "ags_est_1410_135",
+   "read": "read in part",
+   "shelfmark": "Archivo General de Simancas, Estado, leg. 1410, no. 135 (PARES 3578951), \"Carta completamente cifrada\"",
+   "date": "1577-08-07",
+   "year": 1577,
+   "country": "Spain",
+   "route": "Don John of Austria, governor general of the Netherlands -> Juan de Idiáquez and Pedro de Mendoza, Spanish ambassadors in Genoa (cipher copy)",
+   "places": {
+    "from": "Namur",
+    "to": "Genoa"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "none",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1410,110 (PARES 3577630), \"Copia de carta de Juan de Austria ... sobre la toma de Charleroi\", Namur 7 Aug 1577: the contemporary decipherment, filed as a separate item and not linked to 1410,135 by PARES. Transcribed here as idiaquez1577/donjuan/plaintext_1410_110.txt."
+   },
+   "length": {
+    "tokens": 247,
+    "distinct": 86,
+    "unit": "symbols",
+    "measured": true,
+    "file": "idiaquez1577/donjuan/transcription_1410_135.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES JPEG, image 1 (993 x 1437 px)",
+    "image_quality": "fair",
+    "notes": "Cipher body only (15 lines; the 4-line cipher heading was decoded by eye to identify the letter and is left out). 247 syllabic units (number + vowel mark + finals), 86 distinct unit forms on 27 base numbers. Two passes (line crops at 2-3x; then half-line strips at 2.5x with contrast), settled on the image; 8 doubtful signs listed in the file header."
+   }
+  },
+  {
+   "id": "ags_est_1410_137",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1410,137 (PARES 3578963)",
+   "date": "9 September 1577",
+   "year": 1577,
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 348,
+    "distinct": 167,
+    "unit": "code groups",
+    "measured": true,
+    "file": "idiaquez1577/doria1577/transcription_137.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578963",
+    "image_quality": "fair",
+    "notes": "One AI copyist, who knew the table; no second copy. One mark corrected on the image after the first decode (line 1.08). No person has compared it with the image."
+   },
+   "route": "Juan Andrea Doria, Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   }
+  },
+  {
+   "id": "ags_est_1410_138",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1410,138 (PARES 3578966)",
+   "date": "11 September 1577",
+   "year": 1577,
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 455,
+    "distinct": 201,
+    "unit": "code groups",
+    "measured": true,
+    "file": "idiaquez1577/doria1577/transcription_138.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578966",
+    "image_quality": "fair",
+    "notes": "One AI copyist, who knew the table (455 signs); a blind second copy by an AI agent with the images and a list of shapes only (452 signs): same base sign 445 (97.8%), same sign or same value 437 (96.0%). The differences were looked at again on the image by an AI agent who knew the reading; two signs stay open and their words count as holes. No person has compared it with the image."
+   },
+   "route": "Juan Andrea Doria, Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   }
+  },
+  {
+   "id": "ags_est_1410_139",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1410,139 (PARES 3578970)",
+   "date": "19 September 1577",
+   "year": 1577,
+   "country": "Spain",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 511,
+    "distinct": 203,
+    "unit": "code groups",
+    "measured": true,
+    "file": "idiaquez1577/doria1577/transcription_139.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3578970",
+    "image_quality": "fair",
+    "notes": "One AI copyist, who knew the table; no second copy. No person has compared it with the image."
+   },
+   "route": "Juan Andrea Doria, Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   }
+  },
+  {
+   "id": "rah-2ms-caja8-n4",
+   "read": "read in part",
+   "shelfmark": "RAH, 2/Ms Caja 8 no. 4 (Fernández San Román collection)",
+   "date": "19 August 1578",
+   "year": 1578,
+   "country": "Spain",
+   "route": "Madrid -> the Netherlands",
+   "places": {
+    "from": "Madrid",
+    "to": "Netherlands (camp of Don John of Austria)"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Autograph letter, plain text with four cipher passages; no contemporary decipherment found."
+   },
+   "length": {
+    "tokens": 153,
+    "unit": "symbols",
+    "measured": true,
+    "file": "perez1578/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "RAH Biblioteca Digital, images 2-3",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "1416-225",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1416,225, images 3-5 (PARES 3579214)",
+   "date": "7 June 1580",
+   "year": 1580,
+   "country": "Belgium",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1644,
+    "distinct": 369,
+    "unit": "code groups",
+    "measured": true,
+    "file": "farnese1580/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3579214",
+    "image_quality": "fair",
+    "notes": "Two AI readers of the contributor agree on 1,522 of 1,705 groups; 73 differences were settled on the image and 11 by the sense, by a reader who knew the key. Not compared with the photographs in the review."
+   },
+   "route": "Mons → Spain"
+  },
+  {
+   "id": "bne-mss-18181-36",
+   "read": "read",
+   "shelfmark": "Madrid, Biblioteca Nacional de España, MSS/18181, ff. 36v and 38r",
+   "date": "3 October 1580",
+   "year": 1580,
+   "country": "Italy",
+   "route": "Álvaro de Borja, Marquis of Alcañices -> Philip II",
+   "places": {
+    "from": "Rome",
+    "to": "Badajoz"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 705,
+    "distinct": 175,
+    "unit": "code groups",
+    "measured": true,
+    "file": "alcanices1580/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=41",
+    "image_quality": "good",
+    "notes": "One reader (a model), before the decipherment of the time was read. Not compared with the scan in the review."
+   }
+  },
   {
    "id": "1413-183",
    "read": "read",
@@ -38,6 +340,731 @@
     "image_quality": "good",
     "notes": "Two blind AI copies and a blind arbitration, frozen before decoding; 39 later corrections, made with the sense known, are in corrections.tsv."
    }
+  },
+  {
+   "id": "1414-004",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 4 (PARES 3549587)",
+   "date": "7 January 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 7 (PARES 3549613), a clear copy headed \"descifrada\". Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 778,
+    "distinct": 193,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_004.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549587",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_004.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-016",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 16 (PARES 3549726)",
+   "date": "22 January 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 14 (PARES 3549702), a separate sheet. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 1047,
+    "distinct": 225,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_016.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549726",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_016.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-022",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 22 (PARES 3549781)",
+   "date": "3 February 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 20 (PARES 3549750), a separate sheet kept with the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 938,
+    "distinct": 232,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_022.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549781",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_022.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-026",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 26 (PARES 3549804)",
+   "date": "9 February 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, the margin of no. 23 (PARES 3549789), the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 848,
+    "distinct": 195,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_026.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549804",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_026.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-032",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 32 (PARES 3549873)",
+   "date": "3 March 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, the margin of no. 31 (PARES 3549863), the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 810,
+    "distinct": 216,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_032.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549873",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_032.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-038",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 38 (PARES 3549944)",
+   "date": "6 March 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 37 (PARES 3549933), a separate sheet. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 130,
+    "distinct": 73,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_038.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3549944",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_038.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-040",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 40 (PARES 3550229)",
+   "date": "10 March 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, between the lines of no. 41 (PARES 3549968), the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 1090,
+    "distinct": 216,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_040.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550229",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_040.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-046",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 46 (PARES 3550051)",
+   "date": "22 March 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 44 (PARES 3550032), a separate sheet kept with the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 651,
+    "distinct": 196,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_046.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550051",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_046.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-049",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 49 (PARES 3550086)",
+   "date": "2 April 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, between the lines of no. 48 (PARES 3550076), the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 299,
+    "distinct": 129,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_049.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550086",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_049.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-054",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 54 (PARES 3550149)",
+   "date": "29 April 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The margin of AGS Estado 1414, no. 55 (PARES 3550155), a second enciphered copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 614,
+    "distinct": 193,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_054.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550149",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_054.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-067",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 67 (PARES 3550310)",
+   "date": "31 May 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, between the lines of no. 66 (PARES 3550301), the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 638,
+    "distinct": 212,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_067.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550310",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_067.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-085",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 85 (PARES 3550485)",
+   "date": "28 July 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 83 (PARES 3550476), a separate sheet kept with the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 824,
+    "distinct": 233,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_085.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550485",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_085.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-093",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 93 (PARES 3550453)",
+   "date": "4 August 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 104 (PARES 3550928), a separate sheet made from no. 100 (PARES 3550877), the other copy, dated 6 August. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 1738,
+    "distinct": 275,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_093.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550453",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_093.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-099",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 99 (PARES 3550876)",
+   "date": "6 August 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 105 (PARES 3550932), a separate sheet. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 252,
+    "distinct": 134,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_099.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550876",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_099.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-107",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 107 (PARES 3550800)",
+   "date": "12 August 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, between the lines of no. 106 (PARES 3550948), the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 1084,
+    "distinct": 247,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_107.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550800",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_107.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-153",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 153 (PARES 3551255)",
+   "date": "5 November 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, between the lines of no. 152 (PARES 3551254), the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 393,
+    "distinct": 167,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_153.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551255",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_153.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-161",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 161 (PARES 3551277)",
+   "date": "12 November 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 159 (PARES 3551268), a separate sheet kept with the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 706,
+    "distinct": 226,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_161.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551277",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_161.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-163",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 163 (PARES 3551353)",
+   "date": "14 November 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, between the lines of no. 162 (PARES 3551378), the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 484,
+    "distinct": 166,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_163.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3551353",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_163.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414-242",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414, no. 242 (PARES 3552221)",
+   "date": "31 December 1581",
+   "year": 1581,
+   "country": "Italy",
+   "route": "Genoa -> Philip II",
+   "places": {
+    "from": "Genoa",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "AGS Estado 1414, no. 179 (PARES 3551644), a separate sheet kept with the other copy of the letter. Opened after the reading; not transcribed here."
+   },
+   "length": {
+    "tokens": 874,
+    "distinct": 236,
+    "unit": "code groups",
+    "measured": true,
+    "file": "mendoza1581/transcription_242.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3552221",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two blind AI readers, and a third on part of the lines; merged by a fixed rule and frozen, not edited afterwards. mendoza1581/doubts_242.tsv lists every sign on which they differ. No person has compared it with the images."
+   }
+  },
+  {
+   "id": "1414_101_sfondrato",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414,101, images 1-2 (PARES 3550891; catalogue 745)",
+   "date": "14 August 1581",
+   "year": 1581,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1017,
+    "distinct": 261,
+    "unit": "code groups",
+    "measured": true,
+    "file": "idiaquez1577/sfondrato1581/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891",
+    "image_quality": "fair",
+    "notes": "The first letter has one AI copyist, who knew the key; the reply was copied by two readers without the key, who agree on 506 of 509 signs (contributor’s figure). Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Turin → Milan"
+  },
+  {
+   "id": "1414_101_padilla",
+   "read": "read",
+   "shelfmark": "Simancas, Archivo General, EST,LEG,1414,101, image 3 (PARES 3550891; catalogue 745)",
+   "date": "August 1581 (day lost)",
+   "year": 1581,
+   "country": "Italy",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 624,
+    "distinct": 223,
+    "unit": "code groups",
+    "measured": true,
+    "file": "idiaquez1577/sfondrato1581/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3550891",
+    "image_quality": "fair",
+    "notes": "The first letter has one AI copyist, who knew the key; the reply was copied by two readers without the key, who agree on 506 of 509 signs (contributor’s figure). Not compared with the photographs in the review: PARES refused the request (403)."
+   },
+   "route": "Milan → Turin"
   }
  ],
  "system": {
@@ -46,74 +1073,282 @@
    "syllabic",
    "nomenclator"
   ],
-  "summary": "Philip II's cipher Cp.30: numbers or plain letters for consonants, a mark after the sign for the vowel, a mark above for a closing n, s, r or l.",
+  "summary": "Philip II’s cipher Cp.30: a number or letter is the consonant or a vowel, the mark after it the vowel that follows, the mark above it the last consonant; numbers and syllables are also codes for words, in alphabetical order. The Genoa table of 1577 (K_P2), the key of the letter of Alcañices and the key of the letter of Farnese are this cipher.",
   "symbol_kind": "digits and letters",
   "digit_groups": {
    "width": "1-3",
    "separation": "spaces"
   },
-  "distinct_symbols": 220,
+  "distinct_symbols": 849,
   "diacritics": {
    "used": true,
-   "note": "After the sign: cross a, dot e, 6-loop i, hook o, stroke u. Above: caret n, bar s, breve r, tick l, two dots double the consonant, small 2 cancels the sign, bar with cross marks a code word."
+   "note": "After the sign: cross a, dot e, 6-loop i, hook o, stroke u. Above: caret n, bar s, breve r, tick l, two dots double the consonant, small 2 cancels the sign, bar with cross marks a code word. An underline turns r into l; a dot before 7 makes ch."
   },
   "homophones": {
    "used": true
   },
   "nomenclator": {
    "present": true,
-   "entries": 2,
    "kinds": [
-    "titles"
+    "titles",
+    "common words",
+    "places",
+    "names"
    ],
    "unread_groups": 1
   },
   "nulls": {
-   "present": false
+   "present": true
   },
   "key_order": "alphabetical",
-  "word_division": "none",
+  "word_division": "partial",
   "doubled_letters": "two dots above",
-  "sibling_key": "targets/idiaquez1577 (same embassy, 1577)"
+  "notes": "distinct_symbols is the count for the letters of Mendoza. The other letters were copied in other notations: idiaquez1577 49 entries of the frozen key, farnese1580 369 and alcanices1580 175 written forms, perez1578 40 signs. Cancelled signs (a small 2 above) are the nulls. Evidence that it is one key: NOTES.md, 'One key'."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "AGS Estado 1413, 181-182, according to the PARES notice",
    "found": "before attempt",
-   "used": false
+   "used": true,
+   "where": "Mendoza, 1580: AGS Estado 1413, 181-182, according to the PARES notice, not consulted. Letters of 1581: decipherments of the time on other copies of the letters, all in AGS Estado 1414: no. 7 (of no. 4), 14 (of 16), 20 (22), 23 (26), 31 (32), 37 (38), 41 (40), 44 (46), 48 (49), 55 (54), 66 (67), 83 (85), 104 (93, made from its other copy, no. 100), 105 (99), 106 (107), 152 (153), 159 (161), 162 (163), 179 (242). They were opened after the readings. Don John of Austria, 7 August 1577: decipherment of the time, 1410,110, used for the text; that of 6 August is 1410,111. Alcañices: decipherment of the time on ff. 37r-37v of the same manuscript, known before the attempt and used: the key was rebuilt from it. Farnese: the back says \"Descifrosse\"; that text has not been found. Idiáquez and Mendoza 1577, Doria 1577, Sfondrato and Padilla 1581, Pérez 1578: no decipherment or edition found (searches in the NOTES of the folders)."
   },
   "inputs": [
    "images",
    "published key",
-   "sibling key"
+   "sibling key",
+   "cleartext context",
+   "transcription",
+   "known plaintext"
   ],
   "attack": "published key",
-  "human_role": "Brice Dudout saved the images from PARES and set the task and the rules. AI agents transcribed, decoded, read and wrote. No person has checked the transcription or the reading.",
+  "human_role": "Letters of Mendoza: Brice Dudout saved the images from PARES and set the task and the rules. AI agents transcribed, decoded, read and wrote. No person has checked the transcription or the reading. For the letters of 1581: Andrew Aymeloglu set the task and directed the work. AI agents transcribed, decoded, read and wrote. No person has checked the transcription or the reading. Idiáquez and Mendoza 1577: WAINUT set the task (catalogue 754) and the rules; AI language-model agents transcribed, applied the frozen key, read and checked. No human palaeographer checked the text. Pérez 1578: Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated. Farnese 1580: Carlos Ortega directed the work. No person has checked the readings. Alcañices 1580: Carlos Ortega directed the work and posted it (issue #4779); no person has checked the signs.",
   "tools": [
    "measure.py",
-   "build.py"
+   "build.py",
+   "mendoza1581/decode.py",
+   "idiaquez1577: PARES images, scripts in the folder (decryption, held-out test, mark check)",
+   "idiaquez1577/sfondrato1581/decode.py",
+   "idiaquez1577/doria1577/decode.py",
+   "farnese1580/decode.py",
+   "alcanices1580/decode.py"
   ],
   "models": [
-   "Claude Opus 5.6"
+   "Claude Opus 5.6",
+   "Gemini 4 Neon",
+   "AI language-model agents (WAINUT), viewing the images",
+   "Claude Opus 5.6 (Anthropic), for Brice Dudout: images 3-6",
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude"
   ],
-  "first_date": "2026-12-25",
-  "last_date": "2026-12-25"
+  "first_date": "2026-10-28",
+  "last_date": "2026-12-31"
  },
  "solution": [
+  {
+   "date": "2026-10-28",
+   "kind": "literature search",
+   "what": "[idiaquez1577] [Don John letters, PR #593] PARES full-text search \"copia de carta de Juan de Austria\": 1410,111 (decipherment of 1410,77, 6 Aug 1577) and 1410,110 (decipherment of the 7 Aug letter) found, neither linked to a cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "key from source",
+   "what": "[idiaquez1577] [Don John letters, PR #593] The Genoa 1577 key (K5, validated on the pair 1410,78/79: 87.3% words, 95.5% characters) adapted to the hand of 1410,77 on 1410,77 lines 1-24 against 1410,111; held-out 1410,77 page 3 against 1410,111 page 3: 57.9% words, 72.7% characters, 200 controls at most 27.1 / 49.2 (old transcription at 1011 px).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-29",
+   "kind": "sibling key",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "[perez1578] System recognised as the 1577 Genoa embassy syllabary; key K_P = Genoa K5 + 4 values from Pérez's exploration lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-29",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "[perez1578] Lexical coverage on held-out lines: not separated from controls (car3 0.764 < 0.781).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-10-29",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "[perez1578] Pair AGS Estado 1410,69-70: 72.4% words / 88.5% chars (controls <= 25.3 / 55.7), under the 75% word threshold.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-29",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "[perez1578] Fresh pair AGS Estado 1410,65-66 with K_P2 frozen: 81.3% words / 87.9% chars (controls <= 16.5 / 47.8).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-29",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "[perez1578] 70 words read: 60 certain, 9 probable, 1 unresolved.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "access",
+   "what": "[idiaquez1577] PARES record 3577720: viewer page, 8 images at zoom 10 and the description page; 1414,4 (3549587): viewer and 4 images. 15 requests, one at a time, 6-9 s apart, no 429.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "transcription",
+   "what": "[idiaquez1577] Sign conventions by shape; two independent passes of the 26 cipher lines of images 1-2; reconciled on zooms.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "key from source",
+   "what": "[idiaquez1577] K_P2 (Brice Dudout, from cipher/descifrada pairs of AGS Estado 1410) frozen with the Genoa-table value 8 = b before decryption (SHA-256 in key_frozen.sha256).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "[idiaquez1577] Whole passage held out from the key. Frozen key: 97.0% of characters and 91.0% of 122 words (3+ letters; 111 of 122) agree with the reading; 200 permuted-key controls at most 92.2% / 74.6% (mean 8.0% words). The reference is the reading itself, so the test is not independent of it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "reading",
+   "what": "[idiaquez1577] Mechanical decryption read as Spanish with every departure marked; check_marks.py passes. 187 cipher words: 173 verbatim, 3 repaired, 3 guesses, 8 holes. Dan's docs/_check_reading.py: reading_1410_115.md readable, clean share 0.727 (16 of 22 sentences).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "literature search",
+   "what": "[idiaquez1577] Two web searches on the letter, the ambassadors, Genoa 1577 and the French ambassador; no edition or decipherment found.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "verification",
+   "what": "[idiaquez1577] Independent blind review: 4 lines of image 2 (68 signs) read by shape before opening the transcription, 64 agree; mark check, decryption and held-out test rerun; state read in part confirmed, grade B. After it, one shape read 11 in all 4 places (two repairs became verbatim readings) and the English of the first sentence aligned with the reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "verification",
+   "what": "[idiaquez1577] Integration check (round 7): reran decrypt/check_marks/heldout (0.970 and 0.910 of 122 words, controls at most 0.922 and 0.746), _check_reading (0.727) and _check_profile; own second decoder from key_frozen.tsv gives an identical decryption; key_frozen hash matches and agrees with perez1578 K_P2 apart from the changes the notes give. PARES returned 429 to the checking session, so no image comparison. Status set to in progress: images 3-6 (about 105 cipher lines) are not transcribed, a workable gap.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "key from source",
+   "what": "[idiaquez1577] [Don John letters, PR #593] Key extended on the already-used 77/111 data only (xil gente, sim mente, pam nuestro, pam+ nuestra, yum+ otra, 26 = v, bare 6 = i) and frozen (idiaquez1577/donjuan/key_frozen.json, SHA-256 in idiaquez1577/donjuan/key_frozen.sha256) before 1410,135 was transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "transcription",
+   "what": "[idiaquez1577] [Don John letters, PR #593] 1410,135 found to be the cipher of 1410,110 from its cipher heading (\"copia de carta del señor [don Juan] para los embaxadores de Genova del castillo de Namur a 7 de agosto 1577\"). Body transcribed in two passes and frozen (SHA-256 3558ee69...) before 1410,110 was opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "[idiaquez1577] [Don John letters, PR #593] One measurement, idiaquez1577/donjuan/scripts/heldout.py: frozen key on 1410,135 against 1410,110 = 80.2% of 106 words, 89.2% of 437 characters; 200 controls (100 permuted consonant values, 100 shuffled unit orders) at most 18.9% / 47.8%. Criterion written beforehand (characters >= 0.85 and >= best control + 0.30): met.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "reading",
+   "what": "[idiaquez1577] [Don John letters, PR #593] The decryption follows 1410,110 word for word; the misses are signs of the copy (26 = fi here, 14 written with a cross, an+ for on) and words the cipher has and the decipherment drops (\"que cada dia\" before \"se ofrecen\").",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "what": "[idiaquez1577] Integration check of PR #593 and fold of targets/donjuan1577 into this folder as idiaquez1577/donjuan/ (one key, one entry): heldout.py rerun (0.802 words, 0.892 characters; 200 controls at most 0.189 / 0.478); both SHA-256 values match; own second decoder from idiaquez1577/donjuan/key_frozen.json identical to the contributor's decryption; the key agrees with this folder's key_frozen.tsv on 30 of 31 shared syllabary signs (26 differs) and with perez1578/key.tsv on 64 of 69. PARES returned 429, so no image comparison; the pairing 1410,77 / 1410,111 is by the contributor's record.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "reading",
+   "what": "[idiaquez1577] Full-texts audit: 1410,135 listed in outcome.texts (transcription, decryption, contemporary decipherment 1410,110, all already in idiaquez1577/donjuan/); the unspaced decode divided into words (idiaquez1577/donjuan/reading_1410_135.md, no letter changed) and translated (idiaquez1577/donjuan/translation_1410_135.md). 110 words: 95 as decoded, 14 with 1410,110 or the sense beside them, 1 hole.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "access",
+   "what": "[idiaquez1577] Full-texts audit: 1410,77 and its decipherment 1410,111 are not in the folder; PARES records 3576845 and 3577649 requested three times in this session, HTTP 429 each time. Neither a transcription nor a decryption of 1410,77 could be made; the document stays without texts.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "[perez1578] Read share recounted over cipher words only (README Conventions, 16 Nov 2026), sure words only, by hand from reading.md: 70 cipher words (18 + 35 + 17); 60 certain, 9 probable and 1 unresolved are holes: 60 of 70 = 0.857, under the 95% bar, so the letter is read in part (was 0.986 with the probable words counted as read). The plain Spanish marked <...> is outside the count. v10_relabel.py with clear_markup <> cannot reproduce it (it does not treat {x} as a hole).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "[perez1578] Retry of the probable words on the RAH images attempted: curl to bibliotecadigital.rah.es (catalogo_imagenes/grupo.do?path=1000503) answered HTTP 403 (bot check); no browser tool was available in the session, so no image was opened and no word was retried. The gaps for {ir}, {esso}, {manera}, {pueda}, {estragar} and ningun are recorded as not-attempted (workable).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "[perez1578] Blind second reading of the four passages by two AI readers (Claude Opus 5.6, for Brice Dudout) on full-resolution copies of RAH images 2-3, rule hashed before the readers were started, key unchanged: ningun (17:6^ 11:1^) and manera (X:+) now follow the key; 60 -> 62 of 70. No certain word lost.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "[idiaquez1577] Images 3-6 (78 cipher lines, 1,232 signs) transcribed twice, once blind (0.990 agreement), and decrypted with the frozen key unchanged. 516 words, 467 given by the key alone (90.5 %). Trigram measure -2.141 per letter against at most -3.028 for 200 permuted keys. Five sign rules proposed from this letter would bring 39 more words; they are not in the key or the count.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "what": "[idiaquez1577] Sign rules proposed on images 3-6 tested on another letter with its period decipherment (1410,65-66), criterion hashed beforehand, two transcriptions blind to key, rules and clear text. Small 2 above = cancelled (5 of 6), tilde = r (3 of 3) and underline = l (3 of 3) pass; 2 + vowel mark = f, dot before 7 = ch and two dots above 15 = ll not testable (fewer than 3 occurrences). The count of images 3-6 is unchanged.",
+   "result": "partial"
+  },
   {
    "date": "2026-12-25",
    "kind": "key from source",
    "technique": [
     "key matching"
    ],
-   "what": "Tomokiyo's table of Cp.30 copied and frozen before the images were opened.",
+   "what": "[Mendoza] Tomokiyo's table of Cp.30 copied and frozen before the images were opened.",
    "result": "worked"
   },
   {
    "date": "2026-12-25",
    "kind": "transcription",
-   "what": "Two blind copies and a blind arbitration of 45 lines, frozen before decoding.",
+   "what": "[Mendoza] Two blind copies and a blind arbitration of 45 lines, frozen before decoding.",
    "result": "worked"
   },
   {
@@ -122,7 +1357,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "On the first 15 lines Cp.30 gives a value to 257 of 261 signs, the 1577 table of idiaquez1577/donjuan to 149; v = u and the cancelling mark learnt there.",
+   "what": "[Mendoza] On the first 15 lines Cp.30 gives a value to 257 of 261 signs, the 1577 table of idiaquez1577/donjuan to 149; v = u and the cancelling mark learnt there.",
    "result": "worked"
   },
   {
@@ -131,50 +1366,407 @@
    "technique": [
     "statistical test"
    ],
-   "what": "One measurement on the 30 held-out lines: -2.187 per letter, against at best -3.226 and -3.096 for two families of 200 shuffled keys; 494 of 499 signs valued.",
+   "what": "[Mendoza] One measurement on the 30 held-out lines: -2.187 per letter, against at best -3.226 and -3.096 for two families of 200 shuffled keys; 494 of 499 signs valued.",
    "result": "worked"
   },
   {
    "date": "2026-12-25",
    "kind": "verification",
-   "what": "A blind AI reader sorted 50 signs by shape: all 18 signs corrected from 22 to 12 fell in the other class, none of those left as 22.",
+   "what": "[Mendoza] A blind AI reader sorted 50 signs by shape: all 18 signs corrected from 22 to 12 fell in the other class, none of those left as 22.",
    "result": "worked"
   },
   {
    "date": "2026-12-25",
    "kind": "reading",
-   "what": "382 of 389 cipher words; 351 on the frozen blind transcription.",
+   "what": "[Mendoza] 382 of 389 cipher words; 351 on the frozen blind transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "control",
+   "what": "[idiaquez1577] The sign rules tested on a second glossed letter (1410,69-70), criterion hashed beforehand, two transcriptions blind to key, rules and clear text (0.987 agreement). Small 2 above = cancelled (7 of 7) and dot before 7 = ch (7 of 7) pass; 2 + vowel mark = f (4 of 6), tilde = r (9 of 12), underline = l (7 of 9) and two dots = ll (8 of 11) miss the 80 % fixed beforehand. The two rules that passed are counted: 640 to 650 of 703 words.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "transcription",
+   "what": "[alcanices1580] 705 cipher groups copied, then the decipherment of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "sibling key",
+   "what": "[alcanices1580] The contributor's key of a letter from Rome of 1573: 0.074 of the letters, shuffled tables 0.085.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "[alcanices1580] Parts of the groups set against the decipherment by a program (alignment by repeated estimates).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "[alcanices1580] Contributor: key from three paragraphs gives 0.595 of the letters of the fourth; shuffled parts 0.165 at the 99th percentile; threshold 0.562 saved first.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "verification",
+   "what": "[alcanices1580] Review: key table built again from the edition and run over the signs: 298 of 408 words of the decipherment exact, 1,367 of 1,560 letters. The scan was not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "[Mendoza] Letters of 1581: Two AI readers copied all 798 lines without the key or the text; a third read 270 lines. Merged by a fixed rule and frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "[Mendoza] Letters of 1581: The key of genova1580, unchanged, gives 95.0%, 96.8% and 93.8% of the cipher words of nos. 4, 54 and 93.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "[Mendoza] Letters of 1581: Values were added from the sense: .7 ch, 30 underlined bl, crossed and plain numbers and syllable codes for words. The syllable codes run in alphabetical order, in three groups by ending (vowel, l, m), which placed five that occur once each and nine more in no. 242; the clerks have the same words.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "[Mendoza] Letters of 1581: The decipherments of the time were opened after each reading had been made. They have the word given here for nearly every code. They supplied six values that had been left open or misread (64, 85, 44, hum, vum, Pa) and differ on 143 crossed; words that needed them count as holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "[Mendoza] Letters of 1581: Gemini 4 Neon reviewed all nineteen letters against the images and the clerks’ copies. Its points turned words into holes, changed word divisions and corrected the translations.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "[idiaquez1577] The Genoa table of 1577 was applied to EST,LEG,1414,101; code words were added from the first letter and the table was closed (Carlos Ortega, issue #5492).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "[idiaquez1577] Closed table on the reply, copied by two readers without the key: -2.018 and -2.033 per letter against -2.106 and -2.121 for the best shuffled tables (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "[idiaquez1577] Review: the table was typed again and run by our own script; it gives all 84 posted lines. 906 of 947 cipher words (95.7%): 531 of 556 and 375 of 391.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "[idiaquez1577] [doria1577, PR #5544] The three letters were copied sign by sign from the images by an AI agent who knew the table; the copies were frozen before the decode. One mark was corrected afterwards on the image (137, line 1.08).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "[idiaquez1577] [doria1577, PR #5544] The Genoa 1577 table, with the code words of issue #5492, was applied. With these published values alone 666 of 722 cipher words are sure (92.2%): 180 of 198, 225 of 240, 261 of 284.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "[idiaquez1577] [doria1577, PR #5544] Code words were added from the earlier table of the pair 1410,134/136 (136 is the decipherment of 1577), from an earlier copy of 1413,9 and from the sense. Each new word was set between its neighbours in the alphabetical order of its series. This check was not sealed beforehand. With them 713 of 722 words are sure (98.8%); 703 (97.4%) without the ten words that rest on one place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "[idiaquez1577] [doria1577, PR #5544] A blind second copy of 1410,138 by an AI agent with the images and a list of shapes only: same base sign 445 of 455 (97.8%), same sign or same value 437 of 455 (96.0%). Rule written before. Two words (concurrieron, apretar) became probable. 137 and 139 have no second copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "[idiaquez1577] [doria1577, PR #5544] Shuffled tables, rule written before (idiaquez1577/doria1577/controls/CONTROLS-RULE.md): the decode without code words, scored on 4-letter sequences of other Spanish texts, against 200 shuffled tables for each letter. 138: -4.357, best shuffled -5.481. 137: -4.435, best -5.460. 139: -4.398, best -5.523. No shuffled table came near.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "[farnese1580] The partial key from the letter of Alcañices, Rome, 1580, was tried unchanged on images 4 and 5: -2.211 per letter against -2.580 for the best of 1,000 shuffled keys (contributor’s record, not run again here).",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "what": "[farnese1580] The table was completed from the sense of the letter and then found to be Cp.30, as in genova1580: 1,537 of 1,543 syllables have the same value.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "[farnese1580] Code words with a number were read from the sense; the numbers run in alphabetical order, which supports them.",
+   "result": "partial",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "[farnese1580] Review: the frozen table of genova1580 was applied to all groups by our own script. Every syllable has the value that the contributor gives, but for the sign he copies as g, which stands for three signs of the cipher (9, q, g). 860 of 898 words are sure (95.8%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "[farnese1580] Review: Kervyn de Lettenhove, Les Huguenots et les Gueux VI (1885), pp. 30-32, tells the same plot from other letters of Farnese: the French captain who warned Montigny, Alençon, Orange, Aire, Armentières, Cambrai, Richebourg and the letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "[Mendoza] Review of PR #5570: the count was run again (7,320 of 7,530 cipher words) and all nineteen Spanish readings were read. The Genoa table of 1577 (idiaquez1577, as completed in PR #5544) and Cp.30 are one cipher: 57 of 57 shared consonant and vowel signs equal, 28 code words in both, none different.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "[idiaquez1577] Review of PR #5544: the count (713 of 722) and both controls were run again with the same result, and the three letters were read in full. By script, the table as completed in idiaquez1577/doria1577/key.tsv and Cp.30 (genova1580/mendoza1581) agree on all 57 shared consonant and vowel signs and on 28 shared code words; the older key_frozen.tsv differs in the rare signs 14, 26, 34 and 2. The images were not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "[idiaquez1577] Five code words of the table corrected by coforfe (issue #5632) and tested by Brice Dudout (PR #5655): two AI readers chose a word for the blank sign; pam 8 for and 0 against of 10, som 4 of 4, fom 7 of 8, ril 6 of 6, Tam 2 of 2, under the three places asked for. The frozen key is not changed. No count changes: pam and som do not occur in the letters read with it here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "[farnese1580] ril changed from infantería to gente at three places (issue #5632, PR #5655). Decipherments of the time of other letters in this cipher give gente. The count stays 860 of 898. som = merced is doubtful (perhaps Jom) and unchanged until the image is seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Are the five folders in one key? Script over the transcriptions with genova1580/key.tsv and mendoza1581/key-additions.tsv. perez1578: 138 of 146 signs have the present value (best of 1,000 tables with shuffled consonants 53); four of the other eight are the sign 8 read as g. alcanices1580: 628 of 655 valued groups (best of 1,000 shuffled 186), most differences being slips of the alignment; 91 of 95 forms shared with farnese1580 are equal, and 62 crossed is resolucion in doria1577 too. idiaquez1577 (table completed for Doria): 67 of 67 shared signs and marks and 24 of 24 shared code words (the review of PR #5570, which left the marks out and matched code words by another rule, counted 57 and 28).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "The folders idiaquez1577, perez1578, farnese1580 and alcanices1580 were moved into this one (one key, one entry; the owner’s decision). No transcription, reading or count was changed.",
    "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "Tomokiyo's published table of Cp.30; one sign value and one mark learnt on the first 15 lines.",
+  "method_basis": "Tomokiyo's published table of Cp.30, after Devos, or the same table as rebuilt by Brice Dudout from decipherments of other letters of 1577; codes for words were added from the letters. Alcañices is the exception: its key was rebuilt from the decipherment beside it.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected",
+   "key recovered"
   ],
-  "fraction_read": 0.982,
+  "fraction_read": 0.9675,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "382 of 389 cipher words by scripts/build.py (COUNTS.txt), truncated; clear words not counted; 351 of 389 on the frozen blind transcription.",
+  "fraction_read_source": "10,893 of 11,259 cipher words, clear words not counted: Mendoza 1580 and 1581 7,702 of 7,919 (scripts/build.py, mendoza1581/decode.py count); idiaquez1577 2,269 of 2,372 (1410,115: 650 of 703; Sfondrato and Padilla 906 of 947; Doria 713 of 722); Pérez 62 of 70; Farnese 860 of 898. Two texts that rest on a decipherment of the time are left out of this figure: Don John, 7 August 1577 (95 of 110 by the key) and Alcañices (402 of 408 words legible in the old decipherment; 298 by the key alone). With them outcome.texts adds up to 11,390 of 11,777. The class stays \"read in part\", because 1410,115 (92.5%) and Pérez (88.6%) are under 95%.",
   "verification": [
-   "matched control"
+   "matched control",
+   "contemporary decipherment",
+   "key confirms",
+   "historical consistency"
   ],
   "provenance": "contributed",
-  "key_file": "key.tsv",
-  "key_evidence": "heldout_result.txt: above 400 shuffled keys on 30 lines not used to choose the key.",
+  "key_file": [
+   "key.tsv",
+   "mendoza1581/key.tsv",
+   "mendoza1581/key-additions.tsv",
+   "idiaquez1577/key.tsv",
+   "idiaquez1577/key_frozen.tsv",
+   "idiaquez1577/donjuan/key_frozen.json",
+   "idiaquez1577/sfondrato1581/key.tsv",
+   "idiaquez1577/doria1577/key.tsv",
+   "perez1578/key.tsv",
+   "farnese1580/key.tsv",
+   "alcanices1580/key.tsv"
+  ],
+  "key_evidence": "heldout_result.txt: above 400 shuffled keys on 30 lines not used to choose the key. Letters of 1581: Clerks’ decipherments of all nineteen letters, opened after the readings, agree with them. Genoa table of 1577: The key was made on other letters of 1577 (cipher and period decipherment pairs of AGS Estado 1410) and frozen before this letter was decrypted. On the fresh pair 1410,135 / 1410,110 the Genoa table, with additions made on 1410,77 (idiaquez1577/donjuan/key_frozen.json), gives 80.2% of 106 words and 89.2% of 437 characters, against at most 18.9% and 47.8% for 200 controls. Pérez: the table with his values gives 81.3% of the words of a fresh pair (1410,65-66), against at most 16.5% for 200 controls. Farnese: The frozen Cp.30 table of genova1580 gives the syllables unchanged; the plot is told in the same way in print from other letters. Alcañices: A key from three paragraphs gives 0.595 of the letters of the fourth, shuffled parts 0.165 (contributor). 19 of 175 groups have no value.",
   "gaps": [
    {
-    "item": "Code 88 with a cross above (p2_05)",
+    "item": "Mendoza 1580: Code 88 with a cross above (p2_05)",
     "blocker": "no-key-material",
-    "detail": "The decipherment at Estado 1413, 181-182."
+    "detail": "The letters of 1581 have the same code and there it is señoría, which fits here too. The word still counts as a hole; the decipherment at Estado 1413, 181-182 would settle it."
    },
    {
-    "item": "Six words with a slip of the clerk or a doubtful sign",
+    "item": "Mendoza 1580: Six words with a slip of the clerk or a doubtful sign",
     "blocker": "needs-physical-access",
     "detail": "The decipherment of the time, or a sharper image."
+   },
+   {
+    "item": "Mendoza 1581: 54 words that read only with the sign of another blind reader",
+    "blocker": "needs-physical-access",
+    "detail": "A sharper image would settle the shapes."
+   },
+   {
+    "item": "Mendoza 1581: 149 words where the signs give another letter than the word needs, or have no value",
+    "blocker": "illegible",
+    "detail": "Slips of the encipherer or of the copy; the clerks’ copies or the sentence give the word."
+   },
+   {
+    "item": "Mendoza 1581: 7 words whose code was understood only from a clerk’s decipherment",
+    "blocker": "open-codes",
+    "detail": "The words are known; 143 crossed is verdad for the clerk and would be voluntad by the alphabetical order."
+   },
+   {
+    "item": "Images 3-6 of 1410,115: 31 words that need a sign rule not yet secure, 8 probable, 2 holes (code group 80, a crossed 4)",
+    "blocker": "workable",
+    "detail": "two rules passed on 1410,69-70 and are counted (idiaquez1577/dudout/rule_test_1410_69/); tilde, underline, 2 = f and two dots = ll need a third glossed letter, such as 1410,72-73"
+   },
+   {
+    "item": "1410,115: Marks not in K_P2: tilde over 33, underline, small 2 above, dot after vowel 2, code 30. underlined",
+    "blocker": "open-codes",
+    "detail": "Small 2 = cancelled passed on 1410,65-66 and 1410,69-70. Tilde = final r and underline = l passed on the first and missed the bar on the second; 2 with a vowel mark = f missed it. None is added to the key."
+   },
+   {
+    "item": "1410,115: Guesses: Fiesco (signs fiesbo), inferiores (signs jn?riores), mucho (signs meco)",
+    "blocker": "workable",
+    "detail": "Next: decide on the shape-plate proposal (idiaquez1577/dudout/PROPOSAL.md)."
+   },
+   {
+    "item": "1410,115: No blind transcription of images 1-2",
+    "blocker": "workable",
+    "detail": "Only the blind reviewer's 4 lines (68 signs) checked by a second reader; images 3-6 have one. No human palaeographer."
+   },
+   {
+    "item": "Don John's letters (idiaquez1577/donjuan/): 1410,77 and its decipherment 1410,111 not transcribed in the folder; pairings and the 1410,135 transcription not compared with the images by a second reader",
+    "blocker": "workable",
+    "detail": "Read from the contemporary decipherments; PARES answered 429 to the checking session on 14 Nov 2026."
+   },
+   {
+    "item": "Don John's copyist: 3 with a loop above (tres), small 2 above 8, underlines",
+    "blocker": "open-codes",
+    "detail": "Values from 1410,110 only, not added to the frozen key."
+   },
+   {
+    "item": "1414,101: 32 words that rest on a code word that is only probable, such as te (Duke of Savoy)",
+    "blocker": "needs-physical-access",
+    "detail": "the key of the time or a decipherment would settle them; none was found"
+   },
+   {
+    "item": "1414,101: 9 words with a slip, a torn sign or the unread code Tal",
+    "blocker": "illegible",
+    "detail": "the paper is torn at the end of letter 1"
+   },
+   {
+    "item": "Doria 1577: 3 code words: ti (\"ministros del ti\", 137 line 2.10), 32 with a cross and a stroke (principal, 137 line 1.03), di (compañero, 139 line 1.07)",
+    "blocker": "open-codes",
+    "detail": "each stands once in these letters; two are restored from the sense, ti is not read"
+   },
+   {
+    "item": "Doria 1577: 4 words whose letters are not the ones the word needs: hecho, créese (137), mostrado (138), yvan (139)",
+    "blocker": "illegible",
+    "detail": "the key gives hacho, preese, mastrado, yuen; probably slips of the secretary; the words are clear from the sentence"
+   },
+   {
+    "item": "Doria 1577: 2 words of 138 with a sign on which the two copies differ: concurrieron (line 1.04), apretar (line 1.09)",
+    "blocker": "needs-physical-access",
+    "detail": "the mark on 7 is a stroke or a cross; the first sign of line 1.09 is a t or a crossed 6; the image does not settle them"
+   },
+   {
+    "item": "Pérez 1578: {ir}, {esso}, {pueda}, {estragar}: four probable words (passages A and b)",
+    "blocker": "illegible",
+    "detail": "read again blind on 22 Dec 2026: the first sign of {ir} is blotted and the two readers disagree; the key gives eso and pudi for {esso} and {pueda}; the doubt on {estragar} is its sense"
+   },
+   {
+    "item": "Pérez 1578: {estrecho}, {dicho}: barred 7 + hook read as cho",
+    "blocker": "no-key-material",
+    "detail": "sign attested nowhere else"
+   },
+   {
+    "item": "Pérez 1578: {imposible} (sign 14 read as i) and {cunplira} (oblique stroke read as n)",
+    "blocker": "too-short",
+    "detail": "one occurrence each in 153 symbols"
+   },
+   {
+    "item": "Farnese 1580: 18 words with a slip of the encipherer, such as podos for todos",
+    "blocker": "illegible",
+    "detail": "the cipher has another letter than the word; the words are clear from the sentence"
+   },
+   {
+    "item": "Farnese 1580: 13 words with a doubtful sign, or with a code word that rests on this one place",
+    "blocker": "needs-physical-access",
+    "detail": "a sharper image, or the decipherment of 1580 (\"Descifrosse\"), would settle them"
+   },
+   {
+    "item": "Farnese 1580: 7 words: the codes quum, pum, sum, zol and dil, and the words cree and go",
+    "blocker": "open-codes",
+    "detail": "each code stands once; none is in the published table"
+   },
+   {
+    "item": "Alcañices 1580: 19 groups without a value",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Alcañices 1580: six words of the decipherment of the time",
+    "blocker": "illegible"
    }
   ],
   "credits": [
@@ -187,23 +1779,398 @@
    {
     "who": "contemporary",
     "role": "prior solution",
-    "note": "decipherment of the time at Estado 1413, 181-182, not consulted"
+    "note": "Decipherment of the letter of 1580 at Estado 1413, 181-182, not consulted; decipherments of the letters of 1581 on other copies in Estado 1414, consulted after the readings. They supplied six of the added values.",
+    "covers": "Mendoza’s letters"
    },
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Brice Dudout, with Claude agents. The text was already known at the archive; this credit is for the transcription, the match with Cp.30, the reading and the translation",
-    "date": "2026-12-25"
+    "note": "The letter of 1580: Brice Dudout, with Claude agents. The text was already known at the archive; this credit is for the transcription, the match with Cp.30, the reading and the translation",
+    "date": "2026-12-25",
+    "covers": "Mendoza’s letter of 1580"
+   },
+   {
+    "who": "aymeloglu",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/mendoza-1581",
+    "note": "The nineteen letters of 1581 (PR #5570): transcription, use of the key, added values, reading and translation, with Claude. All nineteen had been deciphered at the time.",
+    "covers": "Mendoza’s letters of 1581"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "K_P2, the 1577 Genoa embassy key, targets/genova1580/perez1578/key.tsv",
+    "date": "2026-10-29",
+    "covers": "the ambassadors’ letter of 1577"
+   },
+   {
+    "who": "lccompany",
+    "role": "solution",
+    "note": "key applied frozen; cipher of images 1-2 decrypted and read in part",
+    "date": "2026-11-12",
+    "covers": "the ambassadors’ letter of 1577"
+   },
+   {
+    "who": "lccompany",
+    "role": "transcription",
+    "note": "26 cipher lines of images 1-2, two passes, from PARES images",
+    "date": "2026-11-12",
+    "covers": "the ambassadors’ letter of 1577"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "contemporary decipherments AGS Estado 1410,110 and 1410,111 of Don John's letters 1410,135 and 1410,77",
+    "date": "1577",
+    "covers": "Don John 1577"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "decipherments 1410,110 and 1410,111 found and matched to the cipher copies 1410,135 and 1410,77 (PR #593); key adapted to the copyist's hand and checked on the fresh pair; transcription of 1410,135",
+    "date": "2026-11-14",
+    "covers": "Don John 1577"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "78 cipher lines of images 3-6, two model transcriptions (one blind), decryption with the frozen key and reading, with Claude Opus 5.6 agents",
+    "date": "2026-12-23",
+    "covers": "the ambassadors’ letter of 1577"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "1410,69 and its period decipherment 1410,70 copied to test the sign rules, with Claude Opus agents",
+    "date": "2026-12-27",
+    "covers": "the ambassadors’ letter of 1577"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5492",
+    "note": "EST,LEG,1414,101 (Sfondrato and Padilla, 1581): copy, reading, translation and about fifty code words, with Claude; the code words follow the alphabet",
+    "covers": "Sfondrato and Padilla 1581"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5544",
+    "note": "EST,LEG,1410,137, 138 and 139 (Juan Andrea Doria, 1577): transcription, code words, reading and translation, with Claude agents",
+    "covers": "Doria 1577"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1577",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5544",
+    "note": "decipherment EST,LEG,1410,136 of the letter 1410,134, from which part of the code words for the letters of Doria come",
+    "covers": "Doria 1577"
+   },
+   {
+    "who": "coforfe",
+    "role": "key corrected",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5632",
+    "note": "pam mucho, som ninguno, fom luego, ril gente, Tam nuestro, from the letter 1410,77 and its decipherment 1410,111 and from the alphabetical order",
+    "covers": "code words of the Genoa table"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5655",
+    "note": "test of the five values at 48 places with the sign left blank: four supported, Tam open",
+    "covers": "code words of the Genoa table"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "system identified, key adapted and validated on a fresh AGS pair, four passages read, English translation",
+    "date": "2026-10-29",
+    "source": "email from Brice Dudout to Daniel Bourdeau, 29 Oct 2026; merged from branch dudout/bundle-spain-italy, 30 Oct 2026",
+    "covers": "Pérez 1578"
+   },
+   {
+    "who": "coforfe",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5445",
+    "note": "Find in the catalogue list, copy, use of the key, new code words, reading and translation, with Claude.",
+    "covers": "Farnese 1580"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-25",
+    "source": "targets/genova1580",
+    "note": "First use of Cp.30 in this repository.",
+    "covers": "Farnese 1580"
+   },
+   {
+    "who": "coforfe",
+    "role": "key corrected",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5632",
+    "note": "ril = gente, from the decipherment of 1577 of another letter in this cipher",
+    "covers": "Farnese 1580"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-31",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/5655",
+    "note": "test of ril and four other code words with the sign left blank",
+    "covers": "Farnese 1580"
+   },
+   {
+    "who": "coforfe",
+    "role": "new cipher",
+    "date": "2026-12-28",
+    "note": "The letter, both transcriptions, the key and the test, with Claude; CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/4779",
+    "covers": "Alcañices 1580"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Decipherment of the time, ff. 37r-37v.",
+    "source": "https://bnedigital.bne.es/bd/es/viewer?id=832ffed6-ebf2-4973-a27b-f1d34f5f0153&page=41",
+    "covers": "Alcañices 1580"
    }
   ],
   "texts": [
+   {
+    "doc": "ags_est_1410_115",
+    "label": "AGS Estado 1410,115, cipher of images 1-2",
+    "transcription": "idiaquez1577/transcription_1410_115.txt",
+    "decryption": "idiaquez1577/decryption_1410_115.txt",
+    "reading": "idiaquez1577/reading_1410_115.md",
+    "translation": "idiaquez1577/translation_1410_115.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "The ambassadors play down the report that the French will send an ordinary ambassador to Genoa: perhaps the Count of [Fiesco] and some exiles of the conspiracy or their relatives pressed for it, but it is no general request of the 'new' nobles, whose leading men now make one body with the 'old'; if a French ambassador could ever be kept out it is now, though Genoa is too changeable to promise anything. On the conspiracy, they gave the Signoria the King's letter on investigating it and punishing the guilty.",
+    "note": "Images 1-2 only (26 of 104 cipher lines). 187 cipher words: 173 verbatim from the signs (92.5%), 3 with a marked repair, 3 guesses (Fiesco, llaman, mucho), 8 holes (signs with marks the key does not give, among them acá and inferiores). Images 3-6 are the next text. Strict count: every word not verbatim is a hole (14). 27 Dec 2026: 175 with the two sign rules tested on 1410,69-70 (aquí, llaman, recato gained, mudable lost); 12 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "independent AI language-model agent (blind review)",
+     "date": "2026-11-13",
+     "note": "The five sentences build sense in 16th-century chancery Spanish, with one or two marked holes or guesses each; 4 lines of image 2 (68 signs) were read by shape before opening the transcription and 64 signs agree. Only 26 of about 130 cipher lines are read, and acá llaman is the weakest guess."
+    },
+    "cipher_words": 187,
+    "holes": 12,
+    "read_share": 0.936
+   },
+   {
+    "doc": "ags_est_1410_115",
+    "label": "AGS Estado 1410,115, cipher of images 3-6",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4559 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Counted again with count2.py: 475 of 516 words by the frozen key and two sign rules tested on another letter; 31 need a rule that is not secure, 8 probable, 2 holes. Reads as connected chancery Spanish from first to last line; the holes do not break the sentences. Signs not checked on the images."
+    },
+    "transcription": "idiaquez1577/dudout/images_3_6/transcription_images_3_6.txt",
+    "decryption": "idiaquez1577/dudout/images_3_6/decryption_images_3_6.txt",
+    "reading": "idiaquez1577/dudout/images_3_6/reading_images_3_6.md",
+    "translation": "idiaquez1577/dudout/images_3_6/translation_images_3_6.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.921,
+    "summary": "The ambassadors asked the Signoria to look into any foreign dealings behind the conspiracy, and were thanked by two senators. They want to answer those who say the King knew of the plot, and suggest that a minister of weight speak to the Genoese or their ambassador. The absent have been condemned to death and loss of goods; two of three dismissed judges are held and tortured, the third has fled, and one is charged with writing to the bishop of Acqui.",
+    "note": "516 cipher words: 467 given by the frozen key (90.5 %), 8 more by two sign rules that passed on 1410,69-70 (475, 92.1 %), 31 need rules not yet secure, 8 probable, 2 holes. Two model transcriptions, one blind; not checked by a person.",
+    "cipher_words": 516,
+    "holes": 41
+   },
+   {
+    "doc": "ags_est_1410_77",
+    "label": "AGS Estado 1410,77, Don John of Austria to the ambassadors in Genoa, Namur, 6 Aug 1577 (cipher copy; decipherment 1410,111)",
+    "transcription_missing": "The contributor transcribed 84 lines, but the file is not in the folder; PARES refused the checking sessions.",
+    "decryption": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3577649",
+    "language": "es",
+    "state": "not prose",
+    "note": "No text here: the link is the PARES record of the decipherment of 1577 (1410,111), matched by the contributor on its first and last words and not transcribed in the folder. Not counted."
+   },
+   {
+    "doc": "ags_est_1410_135",
+    "label": "AGS Estado 1410,135, Don John of Austria to the ambassadors in Genoa, Namur, 7 Aug 1577 (cipher copy; decipherment 1410,110)",
+    "transcription": "idiaquez1577/donjuan/transcription_1410_135.txt",
+    "decryption": "idiaquez1577/donjuan/decryption_1410_135.txt",
+    "reading": "idiaquez1577/donjuan/reading_1410_135.md",
+    "translation": "idiaquez1577/donjuan/translation_1410_135.md",
+    "contemporary": "idiaquez1577/donjuan/plaintext_1410_110.txt",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.864,
+    "summary": "Don John expects Charlemont, an important stronghold on the French frontier with much powder and artillery, to fall to the States; he is negotiating to take it by agreement within three days and will then go there, leaving a German garrison at Namur, unless Luxembourg calls him elsewhere.",
+    "note": "Read from the contemporary decipherment 1410,110 (transcribed in the folder); the decryption is the frozen key applied to the 15 cipher lines. 110 words in the word-divided reading: 95 read as decoded, 14 read with the 1577 decipherment or the sense beside them, 1 hole in the decode (tres, from 1410,110). read_share is strict, on the key alone: 95 of 110; with the 1577 decipherment every word but caba[?]da (cada) is carried. The 4-line cipher heading is not transcribed.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (session of 14 Nov 2026)",
+     "date": "2026-11-14",
+     "note": "The decode was divided into words and read as one long sentence against the 1577 decipherment 1410,110: same letter clause by clause, raw in spelling (nnmaco, toudarla, vrme), with 'que cada dia' in the cipher only. Rests on the contributor's transcription; the image was not reachable (PARES 429)."
+    },
+    "cipher_words": 110,
+    "holes": 15
+   },
+   {
+    "doc": "ags_est_1410_137",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5544 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole letter read: connected Spanish on the arrest of Agustín Satis, the judges and the two colleges. 194 of 198 cipher words sure, recounted by script; one code word (ti) is not read."
+    },
+    "label": "Genoa, 9 September 1577 (EST,LEG,1410,137)",
+    "transcription": "idiaquez1577/doria1577/transcription_137.txt",
+    "decryption": "idiaquez1577/doria1577/decryption_137.txt",
+    "reading": "idiaquez1577/doria1577/reading_137.md",
+    "translation": "idiaquez1577/doria1577/translation_137.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 198,
+    "holes": 4,
+    "read_share": 0.9798,
+    "floor_used": false,
+    "cipher_markup": "**",
+    "summary": "Doria reports that Ambrosio Espíndola has had Agustín Satis arrested, the author of the past conspiracy in Genoa, and that there will be an attempt to replace the criminal judges, who are being softened by the accomplices.",
+    "note": "194 of 198 cipher words are sure with the values added in this folder (98.0%); with the values published before alone, 180 (90.9%); without the values added from one place, 192 (97.0%). idiaquez1577/doria1577/COUNT.txt."
+   },
+   {
+    "doc": "ags_est_1410_138",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5544 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole letter read: the change of the criminal judges, 16 votes of 22, and the flight of Corona follow in full sentences. 237 of 240 cipher words sure, recounted by script; three are marked probable."
+    },
+    "label": "Genoa, 11 September 1577 (EST,LEG,1410,138)",
+    "transcription": "idiaquez1577/doria1577/transcription_138.txt",
+    "decryption": "idiaquez1577/doria1577/decryption_138.txt",
+    "reading": "idiaquez1577/doria1577/reading_138.md",
+    "translation": "idiaquez1577/doria1577/translation_138.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 240,
+    "holes": 3,
+    "read_share": 0.9875,
+    "floor_used": false,
+    "cipher_markup": "**",
+    "summary": "The two colleges of Genoa have resolved to change the criminal judges, by 16 votes of 22. Doria asks the king for letters of credence for the ambassadors, and reports that Bartolomeo Corona and almost all the others who had been set free have fled.",
+    "note": "237 of 240 cipher words are sure with the values added in this folder (98.8%); with the values published before alone, 225 (93.8%); without the values added from one place, 234 (97.5%). idiaquez1577/doria1577/COUNT.txt."
+   },
+   {
+    "doc": "ags_est_1410_139",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5544 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole letter read: the judges of the Rota, the 40 galleys from Naples and the fears of the Genoese, in full sentences. 282 of 284 cipher words sure, recounted by script."
+    },
+    "label": "Genoa, 19 September 1577 (EST,LEG,1410,139)",
+    "transcription": "idiaquez1577/doria1577/transcription_139.txt",
+    "decryption": "idiaquez1577/doria1577/decryption_139.txt",
+    "reading": "idiaquez1577/doria1577/reading_139.md",
+    "translation": "idiaquez1577/doria1577/translation_139.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 284,
+    "holes": 2,
+    "read_share": 0.993,
+    "floor_used": false,
+    "cipher_markup": "**",
+    "summary": "Three judges of the civil Rota sit until the new criminal judges come. Corona is on the way to Saluzzo. The 40 galleys from Naples, more than three months on the coast, make many Genoese fear for their freedom; Doria advises that the men embark or the galleys leave.",
+    "note": "282 of 284 cipher words are sure with the values added in this folder (99.3%); with the values published before alone, 261 (91.9%); without the values added from one place, 277 (97.5%). idiaquez1577/doria1577/COUNT.txt."
+   },
+   {
+    "doc": "rah-2ms-caja8-n4",
+    "label": "Antonio Pérez to Don John of Austria, 19 Aug 1578, four cipher passages",
+    "transcription": "perez1578/transcription.txt",
+    "decryption": "perez1578/decryption.txt",
+    "reading": "perez1578/reading.md",
+    "translation": "perez1578/translation.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "The Council of Finance has \"not a single real\"; supplying what is needed is impossible; the asiento was accepted under protest that no other will be honoured.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3242 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Read as sentences: the four passages build Spanish sentences with Perez's clear text. Since 22 Dec 2026 manera and ningun are read from the signs (62 of 70 words sure). Eight words are still probable; the sense of estragar in passage 2 is uncertain. RAH image not opened."
+    },
+    "read_share": 0.886,
+    "clear_markup": "<>",
+    "note": "22 Dec 2026, cipher words only: 62 of 70 cipher words sure (88.6%) after a blind second reading; 8 probable are holes (60 of 70 before). Pérez's own plain text is marked <...> in reading.md and is not counted.",
+    "cipher_words": 70,
+    "holes": 8
+   },
+   {
+    "doc": "1416-225",
+    "label": "Alexander Farnese to Philip II, Mons, 7 June 1580",
+    "transcription": "farnese1580/transcription.txt",
+    "decryption": "farnese1580/decryption.txt",
+    "reading": "farnese1580/reading.md",
+    "translation": "farnese1580/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 898,
+    "holes": 38,
+    "read_share": 0.9577,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5445 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout; five code words open. No person has checked it."
+    },
+    "summary": "Farnese warns the king that the baron of Hèze means to hand Armentières to the Duke of Alençon, and tells what he has done to stop it."
+   },
+   {
+    "doc": "bne-mss-18181-36",
+    "label": "The Marquis of Alcañices to Philip II, Rome, 3 October 1580",
+    "state": "read",
+    "language": "es",
+    "transcription": "alcanices1580/transcription.txt",
+    "decryption": "alcanices1580/decryption.txt",
+    "reading": "alcanices1580/reading.md",
+    "reading_section": "## Alcañices to Philip II, Rome, 1580",
+    "translation": "alcanices1580/translation.md",
+    "cipher_words": 408,
+    "holes": 6,
+    "read_share": 0.985,
+    "floor_used": false,
+    "summary": "The legate, a proposal of the Dean of Calahorra, and the Pope's answer about an expedition to England now that Philip II is King of Portugal.",
+    "note": "The words are those of the decipherment of the time. The key alone gives 298 of the 408 words exactly.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4779 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "Connected Spanish; the key output follows it from beginning to end. The scan was not opened."
+    }
+   },
    {
     "doc": "1413-183",
     "label": "Pedro de Mendoza to Philip II, 27 November 1580",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3986 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "Connected Spanish; one code word and six words with a slip or a doubtful sign are open. The count was run again; the images and the decipherment of the time were not seen."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3986 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "Connected Spanish; one code word and six words with a slip or a doubtful sign are open. The count was run again; the images and the decipherment of the time were not seen."
+    },
     "translation": "translation.md",
     "language": "es",
     "state": "read",
@@ -212,6 +2179,513 @@
     "holes": 7,
     "summary": "Mendoza reports French troops gathering at Saluzzo, Count Claudio de Landi's alleged plot against the Duke of Parma, the Grand Duke's men in Bardi and Compiano, and bandits near Genoa.",
     "clear_markup": "<>"
+   },
+   {
+    "doc": "1414-004",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on an agent of Alençon seeks money on jewels, with scattered holes. 405 of 418 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 7 January 1581 (no. 4)",
+    "transcription": "mendoza1581/transcription_004.txt",
+    "decryption": "mendoza1581/decryption_004.txt",
+    "reading": "mendoza1581/reading_004.md",
+    "translation": "mendoza1581/translation_004.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 418,
+    "holes": 13,
+    "read_share": 0.9689,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "An agent of Alençon tries to raise money in Genoa on jewels, and says that Alençon wants war and that the king his brother holds him back."
+   },
+   {
+    "doc": "1414-016",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the consulate of Tomás Brea and the lord of Dolceacqua, with scattered holes. 530 of 547 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 22 January 1581 (no. 16)",
+    "transcription": "mendoza1581/transcription_016.txt",
+    "decryption": "mendoza1581/decryption_016.txt",
+    "reading": "mendoza1581/reading_016.md",
+    "translation": "mendoza1581/translation_016.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "A consulate for the father of Pedro Brea, who is with Luchali; the lord of Dolceacqua leans to Savoy.",
+    "cipher_words": 547,
+    "holes": 17,
+    "read_share": 0.9689
+   },
+   {
+    "doc": "1414-022",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on Julio de Oria, Saluzzo and the talk of a league of three dukes, with scattered holes. 494 of 502 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 3 February 1581 (no. 22)",
+    "transcription": "mendoza1581/transcription_022.txt",
+    "decryption": "mendoza1581/decryption_022.txt",
+    "reading": "mendoza1581/reading_022.md",
+    "translation": "mendoza1581/translation_022.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Mendoza keeps the new lord of Dolceacqua from the Duke of Savoy; Ferrara, Mantua and Parma are said to treat in secret for a league.",
+    "cipher_words": 502,
+    "holes": 8,
+    "read_share": 0.9841
+   },
+   {
+    "doc": "1414-026",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the heretics in Genoa and the Inquisitor, with scattered holes. 412 of 422 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 9 February 1581 (no. 26)",
+    "transcription": "mendoza1581/transcription_026.txt",
+    "decryption": "mendoza1581/decryption_026.txt",
+    "reading": "mendoza1581/reading_026.md",
+    "translation": "mendoza1581/translation_026.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Heretics in Genoa: Mendoza presses the Doge to support the Inquisitor, so that the Pope will not send a commissioner.",
+    "cipher_words": 422,
+    "holes": 10,
+    "read_share": 0.9763
+   },
+   {
+    "doc": "1414-032",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the guard of the city and Galeazzo Fregoso's offer, with scattered holes. 421 of 427 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 3 March 1581 (no. 32)",
+    "transcription": "mendoza1581/transcription_032.txt",
+    "decryption": "mendoza1581/decryption_032.txt",
+    "reading": "mendoza1581/reading_032.md",
+    "translation": "mendoza1581/translation_032.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Genoa should strengthen its guard; Galeazzo Fregoso, tied to Alençon, offers his service.",
+    "cipher_words": 427,
+    "holes": 6,
+    "read_share": 0.9859
+   },
+   {
+    "doc": "1414-038",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the galley sent along the coast, with scattered holes. 61 of 62 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 6 March 1581 (no. 38)",
+    "transcription": "mendoza1581/transcription_038.txt",
+    "decryption": "mendoza1581/decryption_038.txt",
+    "reading": "mendoza1581/reading_038.md",
+    "translation": "mendoza1581/translation_038.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Gian Andrea Doria sends his galley to look out for a wanted man.",
+    "cipher_words": 62,
+    "holes": 1,
+    "read_share": 0.9839
+   },
+   {
+    "doc": "1414-040",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the Duke of Savoy and Julio de Oria, and the Pope and the Inquisition, with scattered holes. 557 of 571 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 10 March 1581 (no. 40)",
+    "transcription": "mendoza1581/transcription_040.txt",
+    "decryption": "mendoza1581/decryption_040.txt",
+    "reading": "mendoza1581/reading_040.md",
+    "translation": "mendoza1581/translation_040.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "The Duke of Savoy demands that Giulio Doria acknowledge him as lord of Dolceacqua; the Pope is satisfied about the prisoners of the Inquisition.",
+    "cipher_words": 571,
+    "holes": 14,
+    "read_share": 0.9755
+   },
+   {
+    "doc": "1414-046",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on Vimioso's journey to France and Nemours at Turin, with scattered holes. 325 of 342 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 22 March 1581 (no. 46)",
+    "transcription": "mendoza1581/transcription_046.txt",
+    "decryption": "mendoza1581/decryption_046.txt",
+    "reading": "mendoza1581/reading_046.md",
+    "translation": "mendoza1581/translation_046.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Vimioso crosses to France to ask for ten thousand men; Nemours builds at Turin.",
+    "cipher_words": 342,
+    "holes": 17,
+    "read_share": 0.9503
+   },
+   {
+    "doc": "1414-049",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on Julio Centurión and the criminal Rota, with scattered holes. 161 of 167 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 2 April 1581 (no. 49)",
+    "transcription": "mendoza1581/transcription_049.txt",
+    "decryption": "mendoza1581/decryption_049.txt",
+    "reading": "mendoza1581/reading_049.md",
+    "translation": "mendoza1581/translation_049.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Giulio Centurione returns to French service; the Signoria meddles with the criminal Rota.",
+    "cipher_words": 167,
+    "holes": 6,
+    "read_share": 0.9641
+   },
+   {
+    "doc": "1414-054",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on Dom António's credit, the visitor from Tuscany and the criminal Rota, with scattered holes. 314 of 317 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 29 April 1581 (no. 54)",
+    "transcription": "mendoza1581/transcription_054.txt",
+    "decryption": "mendoza1581/decryption_054.txt",
+    "reading": "mendoza1581/reading_054.md",
+    "translation": "mendoza1581/translation_054.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 317,
+    "holes": 3,
+    "read_share": 0.9905,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Dom António’s credit collapses in Genoa; a man of the Grand Duke of Tuscany inspects the city and coast in secret; the Signoria undoes the criminal Rota."
+   },
+   {
+    "doc": "1414-067",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the warning from Turin and the jewels of Vimioso, with scattered holes. 368 of 382 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 31 May 1581 (no. 67)",
+    "transcription": "mendoza1581/transcription_067.txt",
+    "decryption": "mendoza1581/decryption_067.txt",
+    "reading": "mendoza1581/reading_067.md",
+    "translation": "mendoza1581/translation_067.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "A warning from Turin of French dealings against Genoa; Vimioso seeks money on jewels in Lyon; the Queen Mother and Portugal.",
+    "cipher_words": 382,
+    "holes": 14,
+    "read_share": 0.9634
+   },
+   {
+    "doc": "1414-085",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on arms for Vimioso, and the Duke of Savoy at La Cisterna, with scattered holes. 380 of 397 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 28 July 1581 (no. 85)",
+    "transcription": "mendoza1581/transcription_085.txt",
+    "decryption": "mendoza1581/decryption_085.txt",
+    "reading": "mendoza1581/reading_085.md",
+    "translation": "mendoza1581/translation_085.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Arms for Vimioso go from Lyon to Calais; the Duke of Savoy moves to take La Cisterna and fortifies Vercelli.",
+    "cipher_words": 397,
+    "holes": 17,
+    "read_share": 0.9572
+   },
+   {
+    "doc": "1414-093",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the banishment of the postmaster and its reversal, with scattered holes. 878 of 907 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 4 August 1581 (no. 93)",
+    "transcription": "mendoza1581/transcription_093.txt",
+    "decryption": "mendoza1581/decryption_093.txt",
+    "reading": "mendoza1581/reading_093.md",
+    "translation": "mendoza1581/translation_093.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 907,
+    "holes": 29,
+    "read_share": 0.968,
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Genoa banishes Nicolò Fabiano, the king’s postmaster; Mendoza protests and the Senate lifts the banishment two hours later."
+   },
+   {
+    "doc": "1414-099",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on Luchali at Tabarca and his voyage to Algiers, with scattered holes. 131 of 135 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 6 August 1581 (no. 99)",
+    "transcription": "mendoza1581/transcription_099.txt",
+    "decryption": "mendoza1581/decryption_099.txt",
+    "reading": "mendoza1581/reading_099.md",
+    "translation": "mendoza1581/translation_099.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Luchali sails from Tabarca for Algiers with sixty galleys.",
+    "cipher_words": 135,
+    "holes": 4,
+    "read_share": 0.9704
+   },
+   {
+    "doc": "1414-107",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on Corona at Saluzzo, the Countess of Mirandola and the death of Captain Masa, with scattered holes. 538 of 547 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 12 August 1581 (no. 107)",
+    "transcription": "mendoza1581/transcription_107.txt",
+    "decryption": "mendoza1581/decryption_107.txt",
+    "reading": "mendoza1581/reading_107.md",
+    "translation": "mendoza1581/translation_107.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Corona urges the French against Genoa and Monferrato; the Countess of Mirandola goes to France; Captain Masa is killed at Finale.",
+    "cipher_words": 547,
+    "holes": 9,
+    "read_share": 0.9835
+   },
+   {
+    "doc": "1414-153",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the loan of Strasbourg to Dom António, with scattered holes. 223 of 227 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 5 November 1581 (no. 153)",
+    "transcription": "mendoza1581/transcription_153.txt",
+    "decryption": "mendoza1581/decryption_153.txt",
+    "reading": "mendoza1581/reading_153.md",
+    "translation": "mendoza1581/translation_153.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Strasbourg is said to lend Dom António 400,000 talers for ships to Terceira.",
+    "cipher_words": 227,
+    "holes": 4,
+    "read_share": 0.9824
+   },
+   {
+    "doc": "1414-161",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on Mortara's offer to spy, and the embassy to Rome, with scattered holes. 395 of 402 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 12 November 1581 (no. 161)",
+    "transcription": "mendoza1581/transcription_161.txt",
+    "decryption": "mendoza1581/decryption_161.txt",
+    "reading": "mendoza1581/reading_161.md",
+    "translation": "mendoza1581/translation_161.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Agostino Mortara offers to spy on Dom António; talk of an ambassador to Rome and a nuncio; Mayenne made Governor of Dauphiné.",
+    "cipher_words": 402,
+    "holes": 7,
+    "read_share": 0.9826
+   },
+   {
+    "doc": "1414-163",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the fortress of Tabarca, with scattered holes. 258 of 268 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 14 November 1581 (no. 163)",
+    "transcription": "mendoza1581/transcription_163.txt",
+    "decryption": "mendoza1581/decryption_163.txt",
+    "reading": "mendoza1581/reading_163.md",
+    "translation": "mendoza1581/translation_163.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "Filippo Lomellini wants to give up the fortress of Tabarca, and nobody will take it.",
+    "cipher_words": 268,
+    "holes": 10,
+    "read_share": 0.9627
+   },
+   {
+    "doc": "1414-242",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Whole text read: connected Spanish on the visitation, Malvezzi, and the Duke of Savoy near Oneglia, with scattered holes. 469 of 490 cipher words read, recounted by script. Not compared with the image or with the clerk's decipherment."
+    },
+    "label": "Pedro de Mendoza to Philip II, 31 December 1581 (no. 242)",
+    "transcription": "mendoza1581/transcription_242.txt",
+    "decryption": "mendoza1581/decryption_242.txt",
+    "reading": "mendoza1581/reading_242.md",
+    "translation": "mendoza1581/translation_242.md",
+    "state": "read",
+    "language": "es",
+    "floor_used": false,
+    "clear_markup": "{}",
+    "summary": "The King of France urges Navarre towards Flanders and Portugal; the Duke of Savoy buys his way to Oneglia.",
+    "cipher_words": 490,
+    "holes": 21,
+    "read_share": 0.9571
+   },
+   {
+    "doc": "1414_101_sfondrato",
+    "label": "EST,LEG,1414,101, Sfondrato to Padilla, Turin, 14 August 1581",
+    "transcription": "idiaquez1577/sfondrato1581/transcription.txt",
+    "decryption": "idiaquez1577/sfondrato1581/decryption.txt",
+    "reading": "idiaquez1577/sfondrato1581/reading.md",
+    "translation": "idiaquez1577/sfondrato1581/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 556,
+    "holes": 25,
+    "read_share": 0.955,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5492 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout. No person has checked it."
+    },
+    "summary": "Sfondrato reports a talk with the Duke of Savoy: for 60,000 escudos Lesdiguières would keep the war in France going for ten months, and Italy would be safe."
+   },
+   {
+    "doc": "1414_101_padilla",
+    "label": "EST,LEG,1414,101, Padilla’s reply, August 1581",
+    "transcription": "idiaquez1577/sfondrato1581/transcription.txt",
+    "decryption": "idiaquez1577/sfondrato1581/decryption.txt",
+    "reading": "idiaquez1577/sfondrato1581/reading.md",
+    "translation": "idiaquez1577/sfondrato1581/translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 391,
+    "holes": 16,
+    "read_share": 0.9591,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5492 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout; one code word unread. No person has checked it."
+    },
+    "summary": "Padilla does not commit himself and leaves the matter to the King."
+   }
+  ],
+  "parts": [
+   {
+    "label": "Mendoza, Doria, Sfondrato, Padilla, Farnese",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "Published table of Cp.30, or the Genoa table of 1577, with codes for words added. 7,702 of 7,919 cipher words (Mendoza, 1580 and 1581), 713 of 722 (Doria, 1577), 906 of 947 (Sfondrato and Padilla, 1581), 860 of 898 (Farnese, 1580)."
+   },
+   {
+    "label": "Idiáquez and Mendoza 1577, with Don John 1577",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "Genoa table of 1577, frozen before this letter was decrypted: 650 of 703 cipher words. Don John’s letter of 7 August is read from its decipherment of the time; the key alone gives 95 of 110 words."
+   },
+   {
+    "label": "Pérez 1578",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "The same table with values learnt on this letter (9, 8 = g, X = r): 62 of 70 cipher words. No earlier reading is known."
+   },
+   {
+    "label": "Alcañices 1580",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "Already solved in 1580: decipherment of the time on a loose sheet in the letter (ff. 37r-37v). The key rebuilt from it alone gives 298 of 408 words exactly."
    }
   ]
  }

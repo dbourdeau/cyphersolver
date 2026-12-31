@@ -1,0 +1,269 @@
+{
+ "schema_version": 1,
+ "target": "gonzalez1880",
+ "title": "General Manuel González, Guadalajara, to the Secretary of War, 11 May 1880",
+ "documents": [
+  {
+   "id": "11794 p. 12",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11794, PDF p. 12",
+   "date": "1880-05-11",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Guadalajara -> Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Clear copy of the time, 11794 p. 13.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 46,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11794.pdf#page=12",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: the sheet and the clear copy (p. 13); it agrees. No person has checked it."
+   }
+  },
+  {
+   "id": "12147 pp. 17-18",
+   "read": "read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/12147, PDF pp. 17-18",
+   "date": "1880-08-10",
+   "year": 1880,
+   "country": "Mexico",
+   "route": "Guadalajara -> Mexico City",
+   "places": {
+    "from": "Guadalajara",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "12147 pp. 19-20.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 94,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_12147.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12147.pdf#page=17",
+    "image_quality": "good",
+    "notes": "Copied from the image by the contributor's agent. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator",
+   "monoalphabetic"
+  ],
+  "summary": "The word book of plata1879 in his own numbering: numbers in alphabetical order for words, numbers from 133 on for single letters, and Spanish cover words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 31,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The clear copies of the War Ministry are in the same files. Whether the telegrams are printed was not searched beyond a short web search.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model found, copied and read the sheets. No person has checked the texts.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic), version not stated"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: the numbers set against the clear copies of the time in the same files.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 18 of 20 cipher words straight from the key, 2 more from the clear copies, 0 not settled. One short telegram, mostly cover words: no test is possible. The key rests on the clear copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "1 more telegram(s) (issue #5638) run through the key by script: 56 of 59 cipher words straight from the key, 3 more from the clear copies, 0 not settled.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "word code: most signs are words, cover words and endings; a letter model cannot test them"
+  },
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Clear copies of the time in the same files.",
+  "key_file": "key.tsv",
+  "key_evidence": "The clear copy of the time (11794 p. 13).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py and decode_12147.py --check: 79 of 79 cipher words in two telegrams; 74 straight from the keys (the new values come from the clear copy), 5 more from the clear copies, 0 not settled.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "1 telegram(s): the copies, the readings and the key. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5406"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5406"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies of the time in the same files (11794 p. 13)."
+   },
+   {
+    "who": "kubafracek",
+    "role": "key or decipherment used",
+    "note": "The word book of plata1879 (pull request #3436)."
+   },
+   {
+    "who": "tox5tox5",
+    "role": "new cipher with solution",
+    "date": "2026-12-31",
+    "note": "The telegram(s) and the readings. Images: AHSEDENA, Memórica México (linked, not copied). With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5638"
+   },
+   {
+    "who": "tox5tox5",
+    "role": "transcription",
+    "date": "2026-12-31",
+    "note": "Copies of the telegrams. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5638"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clear copies or solutions of the time in the same files (12147 pp. 19-20)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11794 p. 12",
+    "label": "11 May 1880, González: the garrison of Colima",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 11 May 1880, González: the garrison of Colima",
+    "translation": "translation.md",
+    "summary": "He asks that the order about the garrison of Colima be suspended until he can explain in person.",
+    "cipher_words": 20,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "18 of 20 cipher words straight from the key, 2 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5406 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: the sheet and the clear copy (p. 13); it agrees. No person has checked it."
+    }
+   },
+   {
+    "doc": "12147 pp. 17-18",
+    "label": "10 August 1880, González: Tolentino is to come back from Sinaloa",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_12147.txt",
+    "decryption": "decryption_12147.txt",
+    "reading": "reading_12147.md",
+    "reading_section": "## 10 August 1880, González: Tolentino is to come back from Sinaloa",
+    "translation": "translation_12147.md",
+    "summary": "He has ordered General Tolentino back from Sinaloa, leaving a thousand men there against Ramírez; he asks for the authority to buy horses.",
+    "cipher_words": 59,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "56 of 59 cipher words straight from the key, 3 more from the clear copy of the time, 0 not settled.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5638 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-31",
+     "note": "Read in Spanish, clear and cipher together: whole sentences. Compared with the public scan in the review by an AI agent: both pages and the clear copy. No person has checked it."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": []
+ }
+}

@@ -1,19 +1,19 @@
 # Louis of Nassau to William of Orange: four letters in number cipher, June 1573 to April 1574 (Koninklijk Huisarchief, The Hague, A 11/XIV D/13a)
 
-Status: read in part: 877 of 906 cipher words (96.8%): 823 of 850 in Louis's four letters and 54 of 56 in two passages of Count Jan VI (WVO 5549 pp. 4-5 [48/50 = 96.0%, read] and WVO 5551 [6/6 = 100%, read], see below). The letters of 2 July 1573 (98.8%), 6 March 1574 (98.2%), 21 November 1573 pp. 4-5 (96.0%), and 17 April 1574 (100.0%) are read; the other two are read in part.
+Status: read in part: 885 of 906 cipher words (97.7%): 831 of 850 in Louis's four letters and 54 of 56 in two passages of Count Jan VI (WVO 5549 pp. 4-5 [48/50 = 96.0%, read] and WVO 5551 [6/6 = 100%, read], see below). The letters of 2 July 1573 (99.2%), 6 March 1574 (99.6%), 21 November 1573 pp. 4-5 (96.0%), and 17 April 1574 (100.0%) are read; the other two are recorded as read in part. Since the recount of 30 December 2026 (six name numbers taken from the key sheet, see "Names from the key sheet") that of 3 June 1573 stands at 95.5%, over the bar; its state is left to the maintainers.
 Key state: a known key, rebuilt. This is not a break. The key comes from other letters of the two brothers that were deciphered at the time.
 Solution: Gustav Fagerlind, https://www.gc6.se/analys/ (issue #3100, 22 Dec 2026, catalogue 11562, all four letters). The texts of 4610, 4611 and 4616 in this folder are the independent second reading of three of them, by Andrew Beling with AI agents, made before we saw the issue. The text of 4612 is Gustav Fagerlind's own. The two readings of the three were then compared; see `## The two readings compared`.
 
 | letter | cipher words | read with the key | holes | status |
 |---|---|---|---|---|
-| WVO 4610, 3 June 1573, duplicate | 265 | 250 (94.3%) | 15 | read in part |
-| WVO 4611, 2 July 1573 | 240 | 237 (98.8%) | 3 | read |
-| WVO 4612, camp at Meer, 6 March 1574 | 280 | 275 (98.2%) | 5 | read |
+| WVO 4610, 3 June 1573, duplicate | 265 | 253 (95.5%) | 12 | read in part |
+| WVO 4611, 2 July 1573 | 240 | 238 (99.2%) | 2 | read |
+| WVO 4612, camp at Meer, 6 March 1574 | 280 | 279 (99.6%) | 1 | read |
 | WVO 4616, camp at Weeze, 12 April 1574 | 65 | 61 (93.8%) | 4 | read in part |
-| all four | 850 | 823 (96.8%) | 27 | |
+| all four | 850 | 831 (97.8%) | 19 | |
 | WVO 5549 pp. 4-5, Jan VI, 21 November 1573 | 50 | 48 (96.0%) | 2 | read |
 | WVO 5551, Jan VI, 17 April 1574 | 6 | 6 (100%) | 0 | read |
-| all | 906 | 877 (96.8%) | 29 | |
+| all | 906 | 885 (97.7%) | 21 | |
 
 - **Orange's chancery read them first.** Orange answered 4610, 4611 and 4616: on 17 June 1573, 22 July 1573 and 15 April 1574 (Groen van Prinsterer, *Archives*, IV, nos. 427, 433, 484). In the letter of 2 July a small hand of the time has written "par" and "Helling." over the numbers.
 - **In print:** we did not find the text of any of the four. What we searched, and what we could not see, is under `## Who read it before`.
@@ -57,7 +57,7 @@ Koninklijk Huisarchief, The Hague, A 11/XIV D/13a. WVO identifies the writer by 
 | 4616 | ...brief?nr=4616 ; .../04616.pdf | p. 1 |
 
 ## The key and its sources
-`key.tsv` is the one table for both readings. For each number it gives the value, the source (G a gloss, a decipherment of the time or a printed text; B the order of the block; P a parallel passage; C context), the evidence, whether the number occurs in these three letters, how certain the value is, and who supplied it. Only values marked `fixed` are used in the decryption and the counts. `probable` (170, 175, 184) and `open` (204, 205) are not: they stay holes.
+`key.tsv` is the one table for both readings. For each number it gives the value, the source (G a gloss, a decipherment of the time or a printed text; B the order of the block; P a parallel passage; K the key sheet of the time; C context), the evidence, whether the number occurs in these three letters, how certain the value is, and who supplied it. Only values marked `fixed` are used in the decryption and the counts. Since 30 December 2026 every value is `fixed`.
 - **Letters (G).** Orange's letter to Louis of 17 June 1573 (WVO 4497) has the decipherment over the numbers. It and other letters with one (WVO 4499, 4503, 4615) show the blocks of five.
 - **Names (G).** WVO 5204, 5550, 5801 and 5805 have the decipherment over the numbers or on a separate sheet; see the next section.
 - **From the order of the block alone (B):** 41-45 w, 50 x, 95 g, and 106-108 and 110 k. Only 50 and 95 occur here as letters, in "six", "chevaux", "excuse", "Polongne", "accompaigner" and "guerroiable".
@@ -94,20 +94,35 @@ The other names in `key.tsv` are ours, each with the letter that has its deciphe
 
 One gloss disagrees: in WVO 5801 p. 5 the decipherer writes "le conte Louis" over 172, but over 173 on p. 4 as well. 172 is John in 4614, and here Louis himself writes that 172 is one of his brothers.
 
-**Probable, each counted as a hole:**
+### Names from the key sheet
+On 25 December 2026 Kosuke Hatai found the key sheet of the time (HHStAW Abt. 171 Nr. K 569) and gave a full transcription, `k569_key_b_pp11_13_16.txt`. It was used for WVO 5549 only. On 30 December 2026 we set the open numbers of Louis's letters against it:
+
+| number | on the sheet | proposed here before, from the sense | where |
+|---|---|---|---|
+| 170 | Duc Casimir | Duke John Casimir | 4610 p. 3 |
+| 184 | Schomberg | Schonberg | 4610 p. 3 |
+| 205 | pais bas | the Low Countries | 4610 p. 2 |
+| 204 | Italie | Italy | 4611 p. 1 |
+| 279 | Liege (written Lyege, faded) | Liège | 4612, three times |
+| 314 | chasteau | chasteau | 4612 p. 1 |
+| 175 | conte de Schwartzenburg | the Count of Schwarzburg | 4611 p. 1: still a hole, its last figure is under a stain |
+
+All seven agree with what these notes had proposed before the sheet was known, so six of them now count as read (eight places). The two readers of 4610 and 4611 copied 170, 184, 205 and 204 alike and without a doubt mark. Limits: the sheet was read by an AI agent, no person has checked it, and we have not seen the pages. No scan was opened for this step.
+
+**The state before the sheet, kept as a record. Probable, each then counted as a hole:**
 | number | we read | why |
 |---|---|---|
 | 170 | Duke John Casimir, son of the Elector Palatine | Louis's memoir of 1 June 1573 names him in the same request (above). In WVO 5805, p. 3, Orange thanks 170 for setting fire to the enemy's powder; Groen leaves the number out and notes "sans doute le Duc Jean-Casimir" (IV, 229). In 5797 p. 4 the number has a brother. No gloss |
 | 184 | Schomberg | "Gaspar 184" sends news of the Polish election; Gaspard de Schomberg was the French agent in Germany (Groen IV, 111, 165). WVO 5552 (Count John, 21 April 1574), p. 2, has a pale note over the number, which we read "Diederich Schonberg"; a second reader, blind, read the same with doubts. The family name fits, the first name is another man's, and we cannot date the note |
 | 175 | the Count of Schwarzburg | where Orange's letter of 17 June has 17[5], Groen prints "le Conte de Schwartzenburg" (IV, 159). The gloss over it is cut by the margin ("le Con..."). Here the last figure is under a stain. A hint: in the same letter Orange asks whether that count would send him "maistre Georgi l'ingéniaire", and ours answers about "Georges, dont m'escripvez" |
 
-**Open:** 204, where new troops for Alba came from: "d'204" asks for a name that starts with a vowel, and Italy would fit. 205, where the Italians and Spaniards were to go: the Low Countries would fit, also in "E.G. und 205 sachen" (5797 p. 5). Neither has a gloss.
+**Open then:** 204, where new troops for Alba came from: "d'204" asks for a name that starts with a vowel, and Italy would fit. 205, where the Italians and Spaniards were to go: the Low Countries would fit, also in "E.G. und 205 sachen" (5797 p. 5). Neither has a gloss.
 
 ## WVO 4612
 Read by Gustav Fagerlind with AI (Claude Opus 5.6). There is no second, independent transcription of this letter, unlike the other three.
 - **Letters and syllables.** The key is the same, but a number from 1 to 95 may also be a syllable: 1-5 ba be bi bo bu, 6-10 ca ce ci co cu, and so on in alphabetical order to xa xe xi xo xu (91-95), with 61-65 for qua, que, qui, quo. The page does not show which is meant. The choice is ours, by the sense, and stands number by number in `alignment_4612.tsv`. Of the 95 places, 60 occur here as a syllable; `syllables.tsv` marks which. The others follow from the order alone.
 - **How far that is checked.** `check_4612.py` rebuilds the raw output and the counts, and fails if any chosen value is not in the tables. All 873 numbers fit, in order. The syllables were also tried on ten passages of WVO 5805, whose text Groen prints (IV, no. 445), and fit all ten.
-- **Names without a gloss.** 279 is Liège from the sense: a close neighbour of Louis's camp, with a bishop. 314 is the chasteau of Limbourg, next to 312 ville and 313 village. Both are `open` in `key.tsv` and count as holes. In this letter "de" stands before 201 and 202, so 201 is entered as "Allemagne", without the article.
+- **Names without a gloss.** 279 is Liège from the sense: a close neighbour of Louis's camp, with a bishop. 314 is the chasteau of Limbourg, next to 312 ville and 313 village. Both were open until 30 December 2026; the key sheet has the same two values. In this letter "de" stands before 201 and 202, so 201 is entered as "Allemagne", without the article.
 - **Changed since issue #3100:** 63 is qui and 62 que ("le temps, qui tout a coup devint fascheux", "eust permis que les forces", "en payant, qui nous est ung bon moien"), and 54 is y in "y en arriveront". The first version had "a" and "n'en" there, and called the sentence about the snow broken. It is not.
 
 ## The two readings compared
@@ -131,9 +146,9 @@ Orange's chancery; in our time Gustav Fagerlind (issue #3100), whose reading we 
 Not seen: Groen V; Gachard IV-VI; Demandt; van Herwerden, *Lodewijk van Nassau* (1939); newer works on the battle of Mookerheyde. So: not found, which is not the same as never printed.
 
 ## Conventions
-Clear words are in `{ }`. The spelling is what the key gives; u or v, i or j, capitals, apostrophes and punctuation are ours. `[ ]` marks a hole: a letter that is lost or that the key does not give, or a name that we infer; `[<205>]` is a number without a value. The English has the same holes. A number for a name counts as one word.
+Clear words are in `{ }`. The spelling is what the key gives; u or v, i or j, capitals, apostrophes and punctuation are ours. `[ ]` marks a hole: a letter that is lost or that the key does not give, or a name that we infer; a number with a damaged figure is a hole too. The English has the same holes. A number for a name counts as one word.
 
-**Slips left as written** are not counted as holes: *da* (du), *Turd* (Turc) in 4610; *craidre* (craindre), *necessiue* (necessite) in 4611; *paur* (pour), *no* (ne), *pa* (pas) in 4612; *nots* (nous), *depuir* (depuis) in 4616. If they were, the letters would stand at 93.6%, 97.9%, 97.1% and 90.8%: no status changes. A stray *u* after "noz princes" (4610 p. 1) is no word and is not counted. The "a" before "Ober" in 4616 is a plain letter a.
+**Slips left as written** are not counted as holes: *da* (du), *Turd* (Turc) in 4610; *craidre* (craindre), *necessiue* (necessite) in 4611; *paur* (pour), *no* (ne), *pa* (pas) in 4612; *nots* (nous), *depuir* (depuis) in 4616. If they were, the letters would stand at 94.7%, 98.3%, 98.6% and 90.8%: the letter of 3 June 1573 would then be under 95%. A stray *u* after "noz princes" (4610 p. 1) is no word and is not counted. The "a" before "Ober" in 4616 is a plain letter a.
 
 ## Corrections in the reading, each counted as a hole
 | place | key gives | read as | what the page shows |
@@ -175,11 +190,10 @@ Two AI readers copied the lines (A, B in `readers/`), B blind to the text. A thi
 In the clear words of 4610, "tout y a quoy" (p. 3) is not certain; the sense asks for "tant y a que", the fact is that. "S'entans" (p. 2) seems to stand for "j'entens". "Par deca" (4610 p. 2) and "Faut" (4611 p. 2) can be read in two ways; see the table above.
 
 ## Remaining gaps
-- Three name numbers in 4610 (170, 184, 205) and two in 4611 (17[5], 204). Two of the three would bring 4610 over 95%. Blocker: no-key-material; no letter seen has a clear decipherment for them (175: gloss cut off; 184: a pale note of unknown date with another first name). The key sheet, or another letter with a decipherment, would settle them.
+- 4611: 17[5], a name number with its last figure under a stain. Blocker: needs-physical-access; the key sheet has 175 conte de Schwartzenburg, which fits, but the figure cannot be read.
 - 4610: eight words at a fold, a hole or under a paper flap. Blocker: needs-physical-access; the flap can be lifted at the Koninklijk Huisarchief, or a new scan made with it open. Ours is the duplicate, so the other copy would do too; WVO lists none.
 - 4610: four words with a slip of the writer. Blocker: needs-physical-access; only the other copy could show them right.
 - 4611: "guerr[o]iable", a blotted number. Blocker: needs-physical-access; the original, or a better scan.
-- 4612: 279 (three times) and 314, names without a decipherment. Blocker: no-key-material; the key sheet, or another letter with a decipherment, would settle them.
 - 4612: ma[r]cher, one doubtful figure. Blocker: needs-physical-access; the original, or a better scan.
 - 4616: three words at the torn right edge (Cle[.]ves, advert[i], poulrion[s]) and one slip of the writer (nou[s]), which only another copy could show right. Blocker: needs-physical-access; the original, or a better scan. One of the three would bring the letter over 95%.
 
@@ -215,7 +229,7 @@ WVO 4612 (its transcription, reading, translation, alignment, the syllable table
 Two letters from Count Jan VI of Nassau-Dillenburg to Prince William of Orange (Koninklijk Huisarchief `A 11/XIV A/5-18` and `A 11/XIV A/5-20`; catalogue 11563) use this same Key B (*alte Ciffer*):
 
 - **WVO 5551** (Cologne, 17 April 1574 — three days after Mookerheyde; `05551.pdf` p. 3, lines 1–2): **6 of 6 cipher words read cleanly by `key.tsv` alone (100.0%)**, without nulls (`25` non-null numbers, `7` nulls; `32` total). Read blind/held-out; Monte Carlo random-key control `z = +15.75 σ` (1,000 trials).
-- **WVO 5549, pp. 4–5** (Dillenburg, 21 November 1573; `05549.pdf` pp. 4–5): **48 of 50 cipher words read cleanly by `key.tsv` alone (96.0%, read)**, without nulls (`183` non-null numbers, `49` nulls; `232` total), with **2 holes** (scribe omission `no[ch]`, `4 9` on p. 5 L8, and contextually doubtful `[?Nurnberg]` for `291` on p. 5 L2). Both previously open codes (`271` and `291`) appear on the original Key B sheet preserved in **HHStAW Abt. 171 Nr. K 569, S. 11–13** (and fair copy `S. 16`; full entry-by-entry transcription in `k569_key_b_pp11_13_16.txt`): `S. 12` explicitly lists `271 = Gueldres` (*"uff den grentzen von Gueldres"*) and `291 = Nurnberg` (*"sonderlich uff [?Nurnberg]"*). Note on `291`: zoomed re-inspection of `05549.pdf` p. 5 L2 confirms the ink clearly reads `291`; because the surrounding clause discusses using La Noue and Strozzi *uf dem wasser* ("by water"), inland Nuremberg is geographically awkward and likely reflects either a single-digit slip by Jan VI for `241` (*Zelande*) or confusion with Key A `291` (*Strasburgk*, used on p. 1 L15), so it is marked `[?Nurnberg]` and counted as a hole. Note also that `K 569, S. 12–13` attests the remaining open/probable codes of Louis's letters (`170 Duc Casimir`, `175 conte de Schwartzenburg`, `184 Schomberg`, `204 Italie`, `205 pais bas`, `279 Liege`, `314 chasteau`), left untouched in the Louis counts to keep this update focused on catalogue 11563. In the left margin of p. 4, Jan explicitly explains switching back to this "old cipher" mid-letter (*"hab ich die alte ciffer auss vergess alhir widder angefangen und biss zu ende gebraucht"*). Pages 1–3 of WVO 5549 use a distinct modified key (**Key A**, *verendertte Ciffer*) and are filed separately in `targets/nassau1573/`.
+- **WVO 5549, pp. 4–5** (Dillenburg, 21 November 1573; `05549.pdf` pp. 4–5): **48 of 50 cipher words read cleanly by `key.tsv` alone (96.0%, read)**, without nulls (`183` non-null numbers, `49` nulls; `232` total), with **2 holes** (scribe omission `no[ch]`, `4 9` on p. 5 L8, and contextually doubtful `[?Nurnberg]` for `291` on p. 5 L2). Both previously open codes (`271` and `291`) appear on the original Key B sheet preserved in **HHStAW Abt. 171 Nr. K 569, S. 11–13** (and fair copy `S. 16`; full entry-by-entry transcription in `k569_key_b_pp11_13_16.txt`): `S. 12` explicitly lists `271 = Gueldres` (*"uff den grentzen von Gueldres"*) and `291 = Nurnberg` (*"sonderlich uff [?Nurnberg]"*). Note on `291`: zoomed re-inspection of `05549.pdf` p. 5 L2 confirms the ink clearly reads `291`; because the surrounding clause discusses using La Noue and Strozzi *uf dem wasser* ("by water"), inland Nuremberg is geographically awkward and likely reflects either a single-digit slip by Jan VI for `241` (*Zelande*) or confusion with Key A `291` (*Strasburgk*, used on p. 1 L15), so it is marked `[?Nurnberg]` and counted as a hole. Note also that `K 569, S. 12–13` attests the remaining open/probable codes of Louis's letters (`170 Duc Casimir`, `175 conte de Schwartzenburg`, `184 Schomberg`, `204 Italie`, `205 pais bas`, `279 Liege`, `314 chasteau`), left untouched in the Louis counts at the time to keep that update focused on catalogue 11563 (applied on 30 December 2026, see "Names from the key sheet"). In the left margin of p. 4, Jan explicitly explains switching back to this "old cipher" mid-letter (*"hab ich die alte ciffer auss vergess alhir widder angefangen und biss zu ende gebraucht"*). Pages 1–3 of WVO 5549 use a distinct modified key (**Key A**, *verendertte Ciffer*) and are filed separately in `targets/nassau1573/`.
 - **Groen (1847) blanks resolved:** Applying `key.tsv` resolves all four nomenclator passages that Groen van Prinsterer (*Supplément* no. 45) left unresolved on pp. 4–5: `192` (*König von Frankreich*, Charles IX), `339 + 202` (*Schützen / harquebouziers de Frankreich*), `336 + 157` (*Fußvolk des Bischoff zu Cöllen*), and `221` (*Holland*).
 - **Code `339` verification and additions to `key.tsv`:** Re-checking the 250-dpi scan of WVO 5557 p. 1 L15 confirms that `339` is glossed **`Schutzen`** (= *harquebouziers*, matching WVO 4613 and WVO 5805 p. 1 `Harquebousier`), while `335` on the next line is glossed **`Reuter`** (= *cavallerie*, matching WVO 4497 and WVO 5204). Two additional Key B codes attested on the sibling scans are added to `key.tsv`: `340 = piqueniers` (WVO 5204 pp. 1–2 / pp. 5–6, 2×) and `346 = Duytschen` (WVO 5557 p. 1 gloss), along with the two open codes `271` and `291`.
 - **Reproducibility:** `check_11563.py` verifies `transcription_5551.txt`, `transcription_5549_ps.txt`, `alignment_11563.tsv`, `reading_5551.md`, and `reading_5549_ps.md` against the `fixed` entries of `key.tsv` and writes `decryption_5551.txt`, `decryption_5549_ps.txt`, and `COUNTS_11563.json`.

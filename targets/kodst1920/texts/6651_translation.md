@@ -4,4 +4,4 @@ Translation of 6651_reading.md (catalogue 6651, disp. 41528, 10 Sep 1920). Squar
 
 ## Translation
 
-[…]ę […]a is the report […] […] […] […]tiłowskie […] […] Russian […]ki […ują] guns and […]ie in what strength. […] concerning rifles […] ammunition. Did the division of Soviet […] (1-go) leave the Finnish front, and if so when and with what […]?
+Niezbę[…]a is the report […] […] […] […]tiłowskie […] […] Russian factories […ują] guns and […]ie in what strength. […] concerning rifles […] ammunition. Did the division of Soviet […] (1-go) leave the Finnish front, and if so when and with what […]?

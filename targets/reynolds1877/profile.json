@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "reynolds1877",
+ "title": "Rear Admiral William Reynolds to Secretary of the Navy, Bangkok, 31 January 1877 (Bureau of Navigation 1873 period-4 Vigenere cipher)",
+ "documents": [
+  {
+   "id": "bangkok-1877-01-31",
+   "read": "read in part",
+   "shelfmark": "National Archives (US), RG 45, M89 roll 263 (Asiatic Squadron, Vol. 270, 1877), NAID 312053890, frames 0061 (page 1) and 0060 (page 2)",
+   "date": "31 Jan 1877",
+   "year": 1877,
+   "country": "United States",
+   "route": "Bangkok, Siam (via Singapore) -> Washington, D.C.",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The Navy Department endorsed frame 0061 on 27 February 1877 that it was unable to decipher the telegram (acknowledged by Reynolds in Despatch No. 34, frame 0149, 20 April 1877). Reynolds's separate mail Despatch No. 12 (Singapore, 5 February 1877, frames 0096-0097) summarizes the Siamese Centennial matter in prose in different words without quoting or deciphering the cable."
+   },
+   "length": {
+    "tokens": 171,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription/bangkok-1877-01-31.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scans of M89 roll 263, NAID 312053890, frames 0061 (objectId 312053951) and 0060 (objectId 312053950)",
+    "image_quality": "good",
+    "notes": "Two separate AI transcriptions (second blind without key or period; work/readers.tsv). 35 groups, 171 visible ciphertext letters plus 2 initial letters cut off by the bound volume's left binding gutter (G19 pos 1, G24 pos 1), matching the telegraph clerk's tally of 35 groups / 173 letters. All telegraphic transmission slips (including 4-letter G03, 4-letter G22, and 6-letter G25) are preserved verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "U.S. Navy Bureau of Navigation cipher (referenced as 'Cypher Letter bureau Navigation december [2]2. 1873'): standard 26-letter A-Z period-4 Vigenere substitution with keyword EVOJ ('JOVE' reversed; shifts [4, 21, 14, 9]), transmitted in 5-letter groups with each group g starting at fixed phase (5 * g) mod 4.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "171 visible letters + 2 binding-gutter clips across 35 groups (originally 34 five-letter groups + 4-letter closing group = 174 letters). Telegraphic drops in G03 and G22 and an insertion in G25 broke continuous phase alignment, preventing the Navy Department from deciphering it in February 1877. Group-aligned period-4 IC = 0.0800 vs IC(1) = 0.0472."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The Navy Department endorsed frame 0061 on 27 February 1877 as unable to decipher the telegram (acknowledged in Despatch No. 34, frame 0149). Reynolds's separate prose Despatch No. 12 (frames 0096-0097) discusses the same diplomatic matter in different words without deciphering the cable or naming the key; no printed reading was found in repository, GitHub, or web searches.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the research scope; AI agents located the undeciphered Bangkok cable on NARA M89 roll 263, transcribed it twice (second pass blind), detected the period-4 IC spike and recovered keyword EVOJ ([4, 21, 14, 9]) purely ciphertext-only via external LM search, diagnosed the transmission phase breaks, and ran statistical controls. No person has checked the transcription against the scan yet.",
+  "tools": [
+   "decode.py",
+   "control.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two separate visual transcriptions of NARA M89 roll 263 frames 0061 and 0060 (second reader blind without key or period); recorded in work/readers.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "language-model scoring"
+   ],
+   "what": "Detected period 4 via group-aligned Index of Coincidence (IC(4) = 0.0800 vs IC(1) = 0.0472) and recovered the exact standard Vigenere keyword EVOJ (shifts [4, 21, 14, 9]) purely ciphertext-only using lang/lm.py en-modern order 4 on both the reconciled and raw blind primary transcriptions.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified ciphertext-only EVOJ recovery in control.py against 1,000 random period-4 keys on en-modern order 4 (reconciled z = +12.72, blind primary z = +11.88, 0/1000 beats in both) and confirmed that naive continuous decoding drops to -10.1883/char (random noise), explaining the February 1877 failure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Checked NARA M89 roll 263 adjacent letters (confirming Navy Dept failure on frame 0061 and Reynolds No. 34 on frame 0149, plus prose corroboration in No. 12 on frames 0096-0097), the cyphersolver repository, GitHub, and web sources; no prior decipherment found.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "provenance": "contributed",
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": "key.tsv",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Pure ciphertext-only recovery: standard 26-letter A-Z Vigenere period 4 was identified from the group-aligned Index of Coincidence peak (0.0800), and keyword EVOJ (shifts [4, 21, 14, 9]) was recovered purely from ciphertext using external English 4-gram scoring (lang/lm.py en-modern order 4) on both the reconciled and raw blind primary transcriptions, with no archival key sheet.",
+  "key_evidence": "Pure ciphertext-only search on lang/lm.py en-modern order 4 recovers EVOJ ([4, 21, 14, 9]) on both the reconciled transcription (-4.3635/char, runner-up GVOF at -7.1617/char, z = +12.72, 0/1000 random beats) and the raw blind primary transcription (-4.6755/char, runner-up EFOJ at -7.2703/char, z = +11.88, 0/1000 random beats); the decoded message aligns historically with Reynolds's follow-up Despatch No. 12 (Singapore, 5 February 1877).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "fraction_read": 0.577,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py reynolds1877 and work/counts.tsv: strict exact count 15 of 26 plaintext words exact verbatim (57.7%, 11 holes where a word contains a bracket-marked telegraphic transmission slip or left binding-gutter clip; 156/173 = 90.2% units exact in replay, 0 unmarked diffs). With the 9 telegraphic slips and 2 gutter-clipped letters supplied in brackets from context, 26 of 26 words (100.0%) are understood; across the 32 intact-length groups, 149 of 157 visible letters (94.9%) decode exact after reconciling 3 blind-listed cursive alternatives (146/157 = 93.0% on blind primary shapes alone).",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "Standard period-4 Vigenere cipher (keyword EVOJ, shifts [4, 21, 14, 9]); control.py verifies pure ciphertext-only recovery on en-modern order 4 and beats 1,000/1,000 random period-4 keys (reconciled z = +12.72, blind primary z = +11.88)."
+  },
+  "gaps": [
+   {
+    "item": "Two initial capital letters clipped by the bound volume's left binding gutter (G19 pos 1, G24 pos 1)",
+    "blocker": "needs-physical-access",
+    "detail": "Both letters are uniquely fixed by context (B -> n in acceptance, R -> i in exhibition; 26/26 words understood, though both count as holes under the strict 15/26 word count); inspecting the physical volume in NARA RG 45 or Reynolds's retained letterbook copy would confirm the unclipped left edge."
+   },
+   {
+    "item": "Telegraphic transmission slips across nine received groups (G02, G03, G05, G06, G09, G22, G24, G25, G31)",
+    "blocker": "needs-physical-access",
+    "detail": "All 26 words are understood in context, though words containing supplied letters count as holes under the strict 15/26 word count; locating Reynolds's outgoing cipher draft in the Asiatic Squadron letterbooks or the Singapore telegraph copy would confirm the original 174-letter transmitted stream."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: located the undeciphered Bangkok cable on NARA M89 roll 263, transcribed it twice (second blind), recovered the period-4 Vigenere keyword EVOJ purely ciphertext-only, diagnosed the transmission phase breaks, and verified the decode",
+    "date": "2026-12-30"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "bangkok-1877-01-31", "reading_review": {"grade": "B", "by": "PR review of #5500 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "One long English sentence, in telegram style: Siam has had no acknowledgment for its Centennial collection. The sense is sure, but 11 of 26 words have a wrong or missing letter; 15 of 26 exact (57.7%)."},
+    "label": "bangkok-1877-01-31: Rear Admiral William Reynolds (Bangkok) to Secretary of the Navy, 1877-01-31",
+    "transcription": "transcription/bangkok-1877-01-31.txt",
+    "decryption": "decryption/bangkok-1877-01-31.txt",
+    "reading": "reading/bangkok-1877-01-31.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.577,
+    "cipher_words": 26,
+    "holes": 11,
+    "floor_used": false,
+    "summary": "Rear Admiral William Reynolds (Asiatic Squadron, USS Tennessee) cables the Secretary of the Navy from Bangkok on 31 January 1877 (relayed via Singapore) that the Siamese Government has received neither acknowledgment of acceptance of its collection for exhibition at the 1876 Philadelphia Centennial nor acknowledgment of acceptance of the collection after the exhibition."
+   }
+  ]
+ }
+}

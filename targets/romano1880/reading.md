@@ -1,0 +1,7 @@
+# Reading of the telegrams of issue #5572
+
+Cipher words in bold, by tox5tox5 (issue #5572); the rest is in clear on the sheets. ° = the numbers or the sign do not give this word exactly and the clear copy of the time gives it. [ ] = the numbers do not give the word exactly and no clear copy settles it. [?] = not read.
+
+## 29 June 1880, Romano: Mazatlán has risen
+
+Suplico á V. trasmita al Ministerio de Guerra lo siguiente "El Capitan de Puerto de Sn Blas con fecha de ayer me dice: "Hoy á las seis de la tarde fondeó en este Puerto la balandra nacional "Josefa Sofia" viniendo entre otros pasageros **el jefe de hacienda° de Mazatlán** que dice lo que á la letra copio: **la fuerza del octavo batallón** con **artillería se pronunció en la madrugada del veintiseis** en **combinación con fuerzas de Ramírez** que **ocupó la plaza** despues de **cuatro horas de combate algunos° empleados refugiados a bordo del vapor** México **pudimos escapar** la balandra "Josefa Sofia" **que llevaba la conducta de** á las **fue detenida por vapor de guerra y conducida° por** nosotros **a San Blas para impedir cayera en** poder **de pronunciados por correo° pormenores** espero ordenes **conmigo** el Señor **Garay oficial** primero **de la aduana y** Coronel **Tapia** = Lo que comunico á V. pa. su superior conocimiento suplicándole me diga si **se cierra tráfico con** todos los **puertos o solo con Mazatlán** = En espera de instrucciones, he ordenado desde luego **cerrar° tráfico de Mazatlán con San Blas reforzando guarnición de este último° puerto** L. Romano

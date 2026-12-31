@@ -1,6 +1,6 @@
 # Vienna, May 1726 (BayHStA, Gesandtschaft Wien 161): a glossed rescript confirms the key of `moermann1726c`; four Bavarian drafts, one read, three read in part
 
-Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. Of 68 numbers with a value written above them at the time, 67 agree with a key frozen before any image of this volume was opened (best of 200 shuffled keys: 0.132). On four drafts without such help the key beats every shuffled key. Five pieces give 496 cipher words: 460 sure (0.927), 26 probable, 7 supplied, 3 open.
+Status: in progress; read in part. No page yet: the rest of the volume must first be searched for pages with words written above the numbers. Of 68 numbers with a value written above them at the time, 67 agree with a key frozen before any image of this volume was opened (best of 200 shuffled keys: 0.132). On four drafts without such help the key beats every shuffled key. Five pieces give 496 cipher words: 465 sure (0.937), 21 probable, 7 supplied, 3 open.
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the copies against the images. The key comes from `moermann1726c` (PR #4010) with values of `moermann1726b` (#4009) and `moermann1726d`, and through them from `moermann1726` (#3996), `torring1726` (#3991) and the older folders of the same code.
 
@@ -27,7 +27,7 @@ This is what an envoy reports of talks, not established facts. Words in {braces}
 - **The rescript** tells Mörmann how to open the treaties with the Emperor, in case he puts forward his succession in Spain: Bavaria is to look to the crown of the Empire and to its own House's rights. The page breaks off there.
 - **No. 63.** Bavaria and Cologne accede only to the first Vienna peace and treaty of commerce, the one in print, and to no separate articles.
 - **No. 67.** Saint-Saphorin wishes the talks between him, the French ambassador and Mörmann had been kept more secret from the {Imperial} court.
-- **No. 68.** Mörmann has let Plettenberg, envoy of Cologne, read his report but not copy it. He was warned to be careful with him, and mentions the {grand chambellan} of Cologne. He has spoken to Sinzendorff of the {neutrality} which the two ministers suggested.
+- **No. 68.** Mörmann has let Plettenberg, envoy of Cologne, read his report but not copy it. He was warned to be careful with him, and mentions the grand chamberlain (*obrist Camerer*) of Cologne. He has spoken to Sinzendorff of the {neutrality} which the two ministers suggested.
 - **No. 69.** Richelieu and Saint-Saphorin ask how a negotiation with the Emperor fits with the {friendship} for France and England. The French ambassador speaks of *tripotage*. Mörmann asks Törring for a letter **without** cipher that he can show, and says he will himself hand over a letter "filled with ciphers that mean nothing". That is a dummy cipher letter, announced in cipher.
 
 ## Test
@@ -61,9 +61,11 @@ The two blind copies agree on 956 numbers. 13 places were settled by the coordin
 - 723 *kayserisch* (grade D): "der [723]-e hof" here, "[723]-en hof" in Wien 160.
 - **Open:** 1127 ("in disem [1127]-en bericht", between 1126 *vnser* and 1128 *vill*) and 1185 ("eine brief pour [1185] qui sera remplie de chiffres").
 - **Support for 667 *ich*, still grade D.** On 137 right the writer struck out the clear word *ich* and put 367 in its place, most likely a slip for 667.
-- 553 *freind* fits four times in "[553]-scha-f-t" or alone, 857 *grand chambellan* four times, 826 *neutral* once ("[826]-i-te-n").
+- 553 *freind* fits four times in "[553]-scha-f-t" or alone, 857 *obrist Camerer*, in French *grand chambellan*, four times, 826 *neutral* once ("[826]-i-te-n").
 
 **Values carried over on 28 December 2026.** 72 is *ss*, grade A (`moermann1725b`, PR #4510); 386 *Buol*, grade B (the same); 558 *frau*, grade A (`moermann1726d`, PR #4433). None of them stands in these drafts, so no count changes.
+
+**Counted again on 29 December 2026: 465 of 496 cipher words sure (0.937), before 460 (0.927).** One person, Brice Dudout, matched the letters written above these numbers to sample letters, without seeing the reading (`moermann1726d/verification/signs-dec29/`; four of five controls right). 825 is *niemahl* and 857 *obrist Camerer*, in French *grand chambellan*, both grade B. The one *niemahl* and all four places of 857 leave the braces. **A correction of the older count:** 857 gives two words, and only the first had been counted as probable, so four words more were sure on paper than by the rule. By the rule the older counts were 130 of 150 for no. 68 and 238 of 252 for no. 69. So 857 closes eight words, and the table rises by four for it. *conferenz* in no. 68, written with 102, had been counted as sure while 102 was still in grade D; with 102 *z* in grade B it now is. No. 69 has 240 of 252 (0.952); its state is left to the reviewer. The first counts, the frozen key and the tests are unchanged. The count of the whole code is in `moermann1726c/verification/whole-code/`.
 
 ## Readings
 
@@ -73,10 +75,10 @@ In `reading/`, words in bold are in cipher. Every probable or supplied word is c
 |---|---|---|---|---|---|---|---|
 | 16 May, rescript | 28 | 27 | 0 | 0 | 1 | 0.964 | 0.964 |
 | no. 63 | 30 | 29 | 0 | 1 | 0 | 0.966 | 0.966 |
-| no. 67 | 36 | 32 | 4 | 0 | 0 | 0.888 | 1.000 |
-| no. 68 | 150 | 133 | 12 | 4 | 1 | 0.886 | 0.966 |
-| no. 69 | 252 | 239 | 10 | 2 | 1 | 0.948 | 0.988 |
-| together | 496 | 460 | 26 | 7 | 3 | 0.927 | 0.979 |
+| no. 67 | 36 | 33 | 3 | 0 | 0 | 0.916 | 1.000 |
+| no. 68 | 150 | 136 | 9 | 4 | 1 | 0.906 | 0.966 |
+| no. 69 | 252 | 240 | 9 | 2 | 1 | 0.952 | 0.988 |
+| together | 496 | 465 | 21 | 7 | 3 | 0.937 | 0.979 |
 
 "Read" is used only from 0.95 sure on, for a whole letter. The rescript passes 0.95 but is one page of a longer piece, with one word not understood (‹glailen›). "Sure" means that every number of the word has a value published or written above it at the time, in a volume of the same code. It does not mean that a person has checked it. The clear words are less certain than the numbers.
 
@@ -94,7 +96,7 @@ Taken from the lists of settled places under `verification/`; the key was known 
 ## Remaining gaps
 
 - numbers 1127 and 1185, and the word glailen - blocker: workable; one place each.
-- values given from the context (freind, Befelch, ich, niemahls, kayserisch ...) - blocker: workable; other letters with words above the numbers may confirm them.
+- values given from the context (freind, Befelch, ich, kayserisch ...) - blocker: workable; other letters with words above the numbers may confirm them.
 - the rest of Gesandtschaft Wien 161, with the later pages of the rescript of 16 May - blocker: workable; 235 images; only 067, 103-105, 135-144 are copied here.
 - dispatches as received in Munich - blocker: needs-physical-access; not online; may carry a decipherment.
 - Printed studies not seen (Rosenlehner 1906, Braubach, Hüttl) - blocker: workable; Rosenlehner used originals received in Munich and may give parts of these texts.

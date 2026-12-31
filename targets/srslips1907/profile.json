@@ -77,7 +77,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -120,6 +120,16 @@
    "kind": "reading",
    "what": "Second reading of 7 drawn images by the same model from the scans and the key table; rule hashed first. Strict agreement 64 of 123 tokens (52.0 %); 64 of the 72 words both call sure (88.9 %).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Figures swapped in pairs: the company list of image 131 (7, 9, 5, 4, 3) is 1 to 5. Tested on image 108 (a correct calendar) and image 135 (rising order); image 104 does not fit.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ]
   }
  ],
  "outcome": {
@@ -128,7 +138,8 @@
   "method": "key recovered from ciphertext-only",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "first_break": true,
   "verification": [
@@ -146,6 +157,13 @@
     "who": "bourdeau",
     "role": "new cipher",
     "note": "catalogue 11849, where two names had been read with the substitution"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "key corrected",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5175",
+    "note": "found that the figures are enciphered too: 1=7, 2=9, 3=5, 0=6, 4 and 8 unchanged"
    }
   ],
   "gaps": [
@@ -162,8 +180,14 @@
     "blocker": "workable"
    },
    {
-    "item": "figures copied as written; company numbers 0 and 1 suggest that some may be enciphered",
-    "blocker": "not-attempted"
+    "item": "image 104, \"from 4-5\": with the figure key \"from 4 to 3\"",
+    "blocker": "workable",
+    "detail": "plain figures for hours, or a misread place"
+   },
+   {
+    "item": "three lines on image 132 and one figure on image 139, reported by the contributor, not in the transcription",
+    "blocker": "workable",
+    "detail": "the IISG image server did not answer on 29 December 2026"
    }
   ],
   "texts": [

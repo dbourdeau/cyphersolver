@@ -1,0 +1,23 @@
+{
+ "system": "SWET (two-digit table, then columnar transposition)",
+ "table": "targets/swet1921/key.tsv, unchanged",
+ "order_code": "006p",
+ "order_source": "targets/swet1921/pool.tsv (order bank of Craig Vander Galien)",
+ "order_note": "The printed indicators give 007, not 006p. 007 gives no language; see NOTES.md.",
+ "width": 26,
+ "wire_block_to_grid_col_zero_based": [1, 2, 9, 22, 4, 16, 8, 12, 11, 6, 23, 13, 21, 14, 3, 20, 18, 15, 17, 19, 0, 5, 7, 10, 24, 25],
+ "indicators": {
+  "order": ["007", "007"],
+  "length": ["890", "?90"]
+ },
+ "framing": {
+  "opener_group_index": 0,
+  "counter_group_indices": [25, 51, 77, 103, 129, 155, 181],
+  "struck_group_indices": [],
+  "early_indicator_groups": 10,
+  "early_indicator_digit": "third digit of each",
+  "late_indicator_body_groups_from_end": [-3, -2],
+  "terminal_fill": 0,
+  "payload_digits": 890
+ }
+}

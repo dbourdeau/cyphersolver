@@ -11,7 +11,10 @@
       "date": "26 December 1548, Milan (subscription and date on the letter)",
       "country": "Italy",
       "route": "Bishop of Pavia to Cosimo I",
-      "places": {"from": "Milan", "to": "Florence"},
+      "places": {
+        "from": "Milan",
+        "to": "Florence"
+      },
       "language": "Italian",
       "pages": 1,
       "cleartext_in_document": "mostly clear",
@@ -36,7 +39,7 @@
     },
     {
       "id": "263",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 393 c. 263r",
       "year": 1549,
       "date": "1549 by inventory association with cc. 261–263. No day or place on this slip.",
@@ -66,7 +69,7 @@
     },
     {
       "id": "643",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 399 cc. 643r–644r",
       "year": 1550,
       "date": "Undated and unlocated. Filed in the 1550 correspondence.",
@@ -96,7 +99,7 @@
     },
     {
       "id": "136",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 424 c. 136r–v",
       "year": 1554,
       "date": "Undated avvisi beside c. 134, Rome, 20 April 1554. Association only.",
@@ -126,7 +129,7 @@
     },
     {
       "id": "160",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 426 c. 160r–v",
       "year": 1554,
       "date": "No date or place, filed in 1554 (inventory VI, filza 426 n. 14).",
@@ -156,13 +159,16 @@
     },
     {
       "id": "502",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 426 c. 502r",
       "year": 1554,
       "date": "[Rome, May 1554] supplied by inventory VI. The cover alone bears 17 May.",
       "country": "Italy",
       "route": "Bishop of Pavia correspondence to Cosimo I, inventory VI",
-      "places": {"from": "Rome", "to": "Florence"},
+      "places": {
+        "from": "Rome",
+        "to": "Florence"
+      },
       "language": "Italian",
       "pages": 1,
       "cleartext_in_document": "none",
@@ -187,13 +193,16 @@
     },
     {
       "id": "505",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 426 c. 505r–v",
       "year": 1554,
       "date": "[Rome, May 1554] supplied by inventory VI. The cover alone bears 17 May.",
       "country": "Italy",
       "route": "Bishop of Pavia correspondence to Cosimo I, inventory VI",
-      "places": {"from": "Rome", "to": "Florence"},
+      "places": {
+        "from": "Rome",
+        "to": "Florence"
+      },
       "language": "Italian",
       "pages": 2,
       "cleartext_in_document": "none",
@@ -268,7 +277,7 @@
       "OpenAI Codex (May collation, image readings, edition, replay and translation)"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-30"
   },
   "solution": [
     {
@@ -325,6 +334,15 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 885 tokens, 43 types, it-cinquecento order 4: reading -2.177 per letter; random keys -3.955 (z 6.6); key annealed onto shuffled ciphertext best -2.77 (mean -2.814, z 21.6); annealer on the real text -2.166. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Recounted under the PR #4889 / #4993 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). 327 additional words stand inline at the matching places in the six contemporary Florentine chancery slips (texts/{263,643,136,160,502,505}/slip.txt), moving the folder from 1,234 of 1,602 (77.03%, 368 holes) by the key alone to 1,561 of 1,602 (97.44%, 41 holes): 263 57/59, 643 356/362, 136 401/407, 160 436/447, 502 74/76, 505 221/228; unslipped 287 stays 16/23 (7 holes). All interlinear clerk insertions (<...> and unmarked caret 160:293), uncertain (?) words, wording/preposition variants, 643:78 (il from misread 37), and scan catch 160:159 (strike-out through 'la' crossing 'V.') stay open. 40 random counted places (seed 1229) plus 6 interlinear/caret places were checked on local SHA-256-verified ASF scans (39 of 40 sampled confirmed inline). Transcription, key, decryption, state, and reading_review are unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -372,7 +390,7 @@
       {
         "label": "Chancery slips",
         "method": "read from existing decipherment",
-        "extent": "partial"
+        "extent": "complete"
       },
       {
         "label": "Two bare rows in 391 with the table reconstructed from 424",
@@ -393,10 +411,10 @@
       "statistical test"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.7702871,
+    "fraction_read": 0.974407,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "1234 of 1602 cipher words across the seven texts, including the build pair. Count the words between double brackets in reading_it.txt, removing every word in square brackets from the numerator. Each unvalued word sign counts once.",
+    "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 1,561 of 1,602 cipher words (97.44%, 41 holes) across the seven texts with the six contemporary Florentine chancery slips (texts/{263,643,136,160,502,505}/slip.txt; clear_words_2026-12-30.tsv): 1,234 of 1,602 (77.03%, 368 holes) by the key alone (texts/*/words.tsv, primary values of key.tsv) plus 327 inline slip words (unslipped 287 stays 16 of 23). Each space-delimited word between double brackets in reading_it.txt counts once.",
     "key_file": "key.tsv",
     "texts": [
       {
@@ -406,12 +424,12 @@
         "language": "it",
         "summary": "Two interlined rows concern an uncertain proposal and keeping a truce. The surrounding letter has heavy cancellations.",
         "reading_review": {
-         "grade": "B",
-         "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-12",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B. The two bare rows are short and partly conjectural; B."
+          "grade": "B",
+          "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B. The two bare rows are short and partly conjectural; B."
         },
         "transcription": "texts/287/figures.txt",
         "decryption": "texts/287/decode.txt",
@@ -421,21 +439,21 @@
         "cipher_words": 23,
         "holes": 7,
         "read_share": 0.6956522,
-        "note": "Every bracketed word costs one hole. See words.tsv. Partial reading with the reconstructed table alone. No legible chancery decipherment found."
+        "note": "16 of 23 (69.6%, 7 holes) by the key alone (words.tsv); no legible chancery slip, unchanged under PR #4889."
       },
       {
         "doc": "263",
         "label": "MdP 393 c. 263r",
-        "state": "read in part",
+        "state": "read",
         "language": "it",
         "summary": "A sum may be reduced to six or seven thousand, as the Duke of Ferrara and the Lucchesi did. The writer asks for discretion.",
         "reading_review": {
-         "grade": "B",
-         "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-12",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
+          "grade": "B",
+          "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
         },
         "transcription": "texts/263/figures.txt",
         "decryption": "texts/263/decode.txt",
@@ -443,24 +461,24 @@
         "translation": "texts/263/reading_en.txt",
         "cipher_markup": "⟦⟧",
         "cipher_words": 59,
-        "holes": 13,
-        "read_share": 0.779661,
-        "note": "Every bracketed word costs one hole. See words.tsv. Based on the contemporary Florentine chancery decipherment. Separate replay of the reconstructed table.",
+        "holes": 2,
+        "read_share": 0.9661017,
+        "note": "57 of 59 (96.6%, 2 holes) with contemporary slip texts/263/slip.txt (clear_words_2026-12-30.tsv); 46 of 59 (78.0%, 13 holes) by the key alone (words.tsv).",
         "contemporary": "texts/263/slip.txt"
       },
       {
         "doc": "643",
         "label": "MdP 399 cc. 643r–644r",
-        "state": "read in part",
+        "state": "read",
         "language": "it",
         "summary": "A confessor opposes a proposed disposition of Piombino. Don Ferrando offers his services.",
         "reading_review": {
-         "grade": "B",
-         "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-12",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
+          "grade": "B",
+          "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
         },
         "transcription": "texts/643/figures.txt",
         "decryption": "texts/643/decode.txt",
@@ -468,24 +486,24 @@
         "translation": "texts/643/reading_en.txt",
         "cipher_markup": "⟦⟧",
         "cipher_words": 362,
-        "holes": 72,
-        "read_share": 0.801105,
-        "note": "Every bracketed word costs one hole. See words.tsv. Based on the contemporary Florentine chancery decipherment. Separate replay of the reconstructed table.",
+        "holes": 6,
+        "read_share": 0.9834254,
+        "note": "356 of 362 (98.3%, 6 holes) with contemporary slip texts/643/slip.txt (clear_words_2026-12-30.tsv); 290 of 362 (80.1%, 72 holes) by the key alone (words.tsv).",
         "contemporary": "texts/643/slip.txt"
       },
       {
         "doc": "136",
         "label": "MdP 424 c. 136r–v",
-        "state": "read in part",
+        "state": "read",
         "language": "it",
         "summary": "Movements of money and dispatches, the Civitavecchia plot, the Prior and Ardinghelli’s mission to France.",
         "reading_review": {
-         "grade": "B",
-         "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-12",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
+          "grade": "B",
+          "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
         },
         "transcription": "texts/136/figures.txt",
         "decryption": "texts/136/decode.txt",
@@ -493,24 +511,24 @@
         "translation": "texts/136/reading_en.txt",
         "cipher_markup": "⟦⟧",
         "cipher_words": 407,
-        "holes": 95,
-        "read_share": 0.7665848,
-        "note": "Every bracketed word costs one hole. See words.tsv. Based on the contemporary Florentine chancery decipherment. Separate replay of the reconstructed table.",
+        "holes": 6,
+        "read_share": 0.985258,
+        "note": "401 of 407 (98.5%, 6 holes) with contemporary slip texts/136/slip.txt (clear_words_2026-12-30.tsv); 312 of 407 (76.7%, 95 holes) by the key alone (words.tsv).",
         "contemporary": "texts/136/slip.txt"
       },
       {
         "doc": "160",
         "label": "MdP 426 c. 160r–v",
-        "state": "read in part",
+        "state": "read",
         "language": "it",
         "summary": "A report on Camillo Vitelli, his commitments and the supply of Siena through Farnese territory.",
         "reading_review": {
-         "grade": "B",
-         "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-12",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
+          "grade": "B",
+          "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
         },
         "transcription": "texts/160/figures.txt",
         "decryption": "texts/160/decode.txt",
@@ -518,24 +536,24 @@
         "translation": "texts/160/reading_en.txt",
         "cipher_markup": "⟦⟧",
         "cipher_words": 447,
-        "holes": 110,
-        "read_share": 0.753915,
-        "note": "Every bracketed word costs one hole. See words.tsv. Based on the contemporary Florentine chancery decipherment. Separate replay of the reconstructed table.",
+        "holes": 11,
+        "read_share": 0.9753915,
+        "note": "436 of 447 (97.5%, 11 holes) with contemporary slip texts/160/slip.txt (clear_words_2026-12-30.tsv); 337 of 447 (75.4%, 110 holes) by the key alone (words.tsv).",
         "contemporary": "texts/160/slip.txt"
       },
       {
         "doc": "502",
         "label": "MdP 426 c. 502r",
-        "state": "read in part",
+        "state": "read",
         "language": "it",
         "summary": "A confidential report on Vitelli, grain, flour and supplies from the Orvieto area.",
         "reading_review": {
-         "grade": "B",
-         "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-12",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
+          "grade": "B",
+          "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
         },
         "transcription": "texts/502/figures.txt",
         "decryption": "texts/502/decode.txt",
@@ -543,24 +561,24 @@
         "translation": "texts/502/reading_en.txt",
         "cipher_markup": "⟦⟧",
         "cipher_words": 76,
-        "holes": 21,
-        "read_share": 0.7236842,
-        "note": "Every bracketed word costs one hole. See words.tsv. Based on the contemporary Florentine chancery decipherment. Separate replay of the reconstructed table.",
+        "holes": 2,
+        "read_share": 0.9736842,
+        "note": "74 of 76 (97.4%, 2 holes) with contemporary slip texts/502/slip.txt (clear_words_2026-12-30.tsv); 55 of 76 (72.4%, 21 holes) by the key alone (words.tsv).",
         "contemporary": "texts/502/slip.txt"
       },
       {
         "doc": "505",
         "label": "MdP 426 c. 505r–v",
-        "state": "read in part",
+        "state": "read",
         "language": "it",
         "summary": "French intentions, men bound for Sarteano, the Venetian report and a proposal concerning Farnese territory.",
         "reading_review": {
-         "grade": "B",
-         "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-12",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
+          "grade": "B",
+          "by": "PR review of #2087 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: Italian diplomatic prose, bracketed where unsure (e.g. 160r Camillo Vitelli with Paolo Orsino has come to terms with the king of France for a hundred horse and six hundred foot). Replay reproduces the counts, validation passes (z 6.6) and controls fall far below. Scans not opened (PAD refused the request); transcription not independently checked. B."
         },
         "transcription": "texts/505/figures.txt",
         "decryption": "texts/505/decode.txt",
@@ -568,9 +586,9 @@
         "translation": "texts/505/reading_en.txt",
         "cipher_markup": "⟦⟧",
         "cipher_words": 228,
-        "holes": 50,
-        "read_share": 0.7807018,
-        "note": "Every bracketed word costs one hole. See words.tsv. Based on the contemporary Florentine chancery decipherment. Separate replay of the reconstructed table.",
+        "holes": 7,
+        "read_share": 0.9692982,
+        "note": "221 of 228 (96.9%, 7 holes) with contemporary slip texts/505/slip.txt (clear_words_2026-12-30.tsv); 178 of 228 (78.1%, 50 holes) by the key alone (words.tsv).",
         "contemporary": "texts/505/slip.txt"
       }
     ],

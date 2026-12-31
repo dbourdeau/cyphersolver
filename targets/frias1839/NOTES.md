@@ -2,7 +2,9 @@
 
 The letter signed B. says the writer has moved from the consul’s house to that of a person named in cipher. The key and reading support **eight of ten cipher words** without resolving the two marked words. The complete main cipher consists of 35 surviving signs. Two independently made first transcriptions match in 34 positions. [Biblioteca Nacional manuscript 11.979, facsimile PDF p. 96](https://www.bn.gob.ar/micrositios/admin_assets/issues/files/04b260d42c65ec441d680a9928c96866.pdf#page=96) · [Reading](reading.txt) · [Translation](translation.md)
 
-Status: **read in part, open avenues**.
+Status: **read** since 30 December 2026, by the short-text floor (8 of 10 cipher words). The two marked words stay open.
+
+30 December 2026: state set to read by the short-text floor of README Conventions (at most two holes in a text of under 40 cipher words).
 
 ## Sources and prior readings
 

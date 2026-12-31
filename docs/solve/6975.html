@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 6975: Four-digit Soviet radiogram from 8 UG to 7 OV, 16 July 1920 — help solve it</title>
+<title>No. 6975: Four-digit Soviet radiogram from 8 UG to 7 OV, 16 July 1920</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/6975.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6975 · class B · priority 3.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6975 · class B · priority 3.5 · read in part</p>
   <h1>Four-digit Soviet radiogram from 8 UG to 7 OV, 16 July 1920</h1>
   <p class="sub">The 27 visible groups are predominantly four digits. The next intercept begins on the final strip of the same leaf with 4475 0624 8683 6841 and receives a historical reading on later leaves. The p. 48 target has routing marks but no continuous visible plaintext.</p>
   <dl class="facts">
@@ -61,7 +61,7 @@
     <dt>Place</dt><dd>Polish–Soviet front</dd>
     <dt>Language</dt><dd>Russian recorded or expected, with Polish intercept docket</dd>
     <dt>Held at</dt><dd>CAW–WBH, NDWP Division II, I.301.8.670, part 2, f. 186 · PDF p. 48, middle four strips, after the preceding 232-group dispatch and before the next 336-group dispatch. The heading gives 27 groups and 16 July at 18:55, and the Polish service footer gives 16 July at 16:30. The year follows the file context.</dd>
-    <dt>Images</dt><dd><a href="https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=48" rel="noopener">CAW–WBH .670 part 2 archival scan, PDF p. 48</a> · <a href="https://wydawnictwo.isppan.waw.pl/produkt/zanim-zlamano-enigme-rozszyfrowano-rewolucje-polski-radiowywiad-podczas-wojny-z-bolszewicka-rosja-1918-1920/" rel="noopener">Nowik's study of Polish radio intelligence during the Polish–Soviet War</a></dd>
+    <dt>Images</dt><dd><a href="https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=48" rel="noopener">CAW–WBH .670 part 2 archival scan, PDF p. 48</a> · <a href="https://wydawnictwo.isppan.waw.pl/produkt/zanim-zlamano-enigme-rozszyfrowano-rewolucje-polski-radiowywiad-podczas-wojny-z-bolszewicka-rosja-1918-1920/" rel="noopener">Nowik's study of Polish radio intelligence during the Polish–Soviet War</a> · <a href="https://www.ww1ciphers.com/m/3011" rel="noopener">WWI Cipher Repository (George Lasry, list of 30 Dec 2026)</a></dd>
   </dl>
 </section>
 
@@ -88,21 +88,24 @@ THE CIPHER
   Images/records:
     - CAW–WBH .670 part 2 archival scan, PDF p. 48: https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=48
     - Nowik's study of Polish radio intelligence during the Polish–Soviet War: https://wydawnictwo.isppan.waw.pl/produkt/zanim-zlamano-enigme-rozszyfrowano-rewolucje-polski-radiowywiad-podczas-wojny-z-bolszewicka-rosja-1918-1920/
+    - WWI Cipher Repository (George Lasry, list of 30 Dec 2026): https://www.ww1ciphers.com/m/3011
 
 WHAT IS KNOWN
-  Status: Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.
-  Outcome so far: not yet attempted by the project
+  Status: Modern decryption by George Lasry, December 2026 (21 of 27 groups), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/3011; George Lasry's list of 30 Dec 2026, research/ww1ciphers_lasry_2026-12-30). Earlier: Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.
+  Outcome so far: read in part: 20 of 27 groups by the strict count (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html). George Lasry also reads it on The WWI Cipher Repository (https://www.ww1ciphers.com/m/3011, December 2026); which came first is not known.
   Check first: PDF p. 48, middle four strips, after the preceding 232-group dispatch and before the next 336-group dispatch. The heading gives 27 groups and 16 July at 18:55, and the Polish service footer gives 16 July at 16:30. The year follows the file context. 7506 4165 009 3792 2161 6215 02018 6790 0218 5166 5325 8572 ?689 4844 6327 2479 4039 1689 3951 6216 7471 0689 6473 5166 5795 7508 6215
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/sovcode-jun1920/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/station10ath1920/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/sovcode-jun1920/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/sovcode-jun1920/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/sovcode-jun1920/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+6975&amp;target=catalogue+6975
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,11 +162,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> 7506 4165 009 3792 2161 6215 02018 6790 0218 5166 5325 8572 ?689 4844 6327 2479 4039 1689 3951 6216 7471 0689 6473 5166 5795 7508 6215 (https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=48; checked 2026-12-08 by dbourdeau with Codex) <a href="https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=48" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="sovcode1920.html" title="Soviet radio service, four-figure code, May to July 1920: nine intercepted messages, CAW-WBH I.301.8.666, 670 and 671">sovcode1920</a></span></p>
+<p><b>Status and prior art.</b> Modern decryption by George Lasry, December 2026 (21 of 27 groups), first on The WWI Cipher Repository in December 2026 (https://www.ww1ciphers.com/m/3011; George Lasry's list of 30 Dec 2026, research/ww1ciphers_lasry_2026-12-30). Earlier: Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.</p>
+<p><b>Outcome so far.</b> read in part: 20 of 27 groups by the strict count (targets/sovcode-jun1920). Same Soviet code book of 1,000 entries as targets/station10ath1920 (chikchikchak, PR #4619; https://cyphersolver.com/sovcode1920.html). George Lasry also reads it on The WWI Cipher Repository (https://www.ww1ciphers.com/m/3011, December 2026); which came first is not known.</p>
 <p><b>Check first.</b> PDF p. 48, middle four strips, after the preceding 232-group dispatch and before the next 336-group dispatch. The heading gives 27 groups and 16 July at 18:55, and the Polish service footer gives 16 July at 16:30. The year follows the file context. 7506 4165 009 3792 2161 6215 02018 6790 0218 5166 5325 8572 ?689 4844 6327 2479 4039 1689 3951 6216 7471 0689 6473 5166 5795 7508 6215</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sovcode-jun1920/NOTES.md" rel="noopener">targets/sovcode-jun1920/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sovcode-jun1920" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/station10ath1920/NOTES.md" rel="noopener">targets/station10ath1920/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/station10ath1920" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=8fc04708"></script>
+<script src="catalogue-data.js?v=dc245c5c"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

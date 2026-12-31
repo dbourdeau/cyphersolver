@@ -1,316 +1,363 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
-4980_p1	R16C16 R16C18	wiebym	######	unread
-4980_p1	R16C20 R17C02	oznamił	ozna[y]mił	marked
-4980_p1	R19C19 R20C04	sektrzod	########	unread
-4980_p1	R02C03 R02C07	stane	#####	unread
-4980_p1	R05C16 R05C19 R06C07	śmietelnie	śmie[r]telnie	marked
-4980_p1	R07C11 R07C16	wszyskie	wszy[st]kie	marked
-4980_p1	R12C06	się	###	unread
-4980_p1	R15C13 R15C16 R15C18 R15C20	Połakowi	Po[l]akowi	marked
-4980_p1	R17C11	bo	##	unread
-4980_p1	R02C05 R02C08	aiaby	#####	unread
-4980_p1	R03C15 R03C17 R04C02	pożyłuż	######	unread
-4980_p1	R09C20 R10C01	ta,two,	#####	unread
-4980_p1	R12C04 R12C08 R12C12 R12C14	kieystęnisie	############	unread
-4980_p1	R13C07 R13C10	kurskie	#######	unread
-4980_p1	R14C16 R15C01	kisże	#####	unread
-4980_p1	R20C01 R20C07 R01C02 R01C05 R01C09 R02C04 R02C06 R02C10 R02C15 R03C02 R03C05 R03C09	woiewoDlanatamtyta,noniewaćwysła	######	unread
-4980_p1	R20C01 R20C07 R01C02 R01C05 R01C09 R02C04 R02C06 R02C10 R02C15 R03C02 R03C05 R03C09	woiewoDlanatamtyta,noniewaćwysła	########################	unread
-4980_p1	R05C12 R05C14 R05C17 R06C01 R06C03 R06C05 R06C08	PrcstowdyPo:ścieckiemu	#########	unread
-4980_p1	R05C12 R05C14 R05C17 R06C01 R06C03 R06C05 R06C08	PrcstowdyPo:ścieckiemu	##	unread
-4980_p1	R05C12 R05C14 R05C17 R06C01 R06C03 R06C05 R06C08	PrcstowdyPo:ścieckiemu	##########	unread
-4980_p1	R11C05 R11C08 R11C10 R11C13	y.zkamłąwie	#########	unread
-4980_p1	R11C13 R13C02	wieby	[aże]by	marked
-4980_p1	R20C13 R20C15 R20C17	Zdrżansk	########	unread
-4980_p2	R03C19 R04C05 R04C13 R04C17 R04C20	Generałnionscygie,	#############	unread
-4980_p2	R03C19 R04C05 R04C13 R04C17 R04C20	Generałnionscygie,	###	unread
-4980_p2	R06C06 R06C09 R06C14	przyłoŻje	########	unread
-4980_p2	R07C10 R07C13 R07C15	Ciernego	########	unread
-4980_p2	R09C09 R09C13 R09C17	Dlarzbicki	##########	unread
-4980_p2	R11C02 R11C04 R11C06	sarneekim	#########	unread
-4980_p2	R13C06 R13C09 R13C11 R13C13 R13C16 R13C20 R15C02 R15C04	czpmiczymituDzieńbićken	#######################	unread
-4980_p2	R16C06 R16C11 R16C14 R16C16 R16C18 R16C20 R17C02 R17C05 R17C07 R17C10	poniewaijanieymężpiiałoty,	########################	unread
-4980_p2	R18C04 R18C06 R18C09 R18C11 R18C14 R18C17	Jmpkdobyćzkotu	##############	unread
-4980_p2	R19C03 R19C05 R19C07 R19C10	wybierasią	##########	unread
-4980_p2	R20C09 R20C11 R20C14	nasszałch	########	unread
-4980_p2	R05C08 R05C11 R05C13	konsylion	#########	unread
-4980_p2	R08C04 R08C07 R08C09	primisMąż	#########	unread
-4980_p2	R14C07 R14C09	wiąkołu	######	unread
-4980_p2	R02C02 R02C05 R02C08	Pompulu	#######	unread
-4980_p2	R05C01 R05C03 R05C05	rozwiedł	[rozwiodł]	marked
-4980_p2	R05C20 R06C11	swoim	#####	unread
-4980_p2	R09C02 R09C04	ktone	#####	unread
-4980_p2	R09C16 R09C18 R09C20	skoriczLu	#########	unread
-4980_p2	R12C02	czp	###	unread
-4980_p2	R13C01	go:	##	unread
-4980_p2	R10C14 R11C01	swoie	[swoią]	marked
-4980_p2	R11C03 R11C05	kanda	#####	unread
-4980_p2	R14C01 R14C03	oś.ćto	#####	unread
-4980_p2	R16C02 R16C05	iosty	#####	unread
-4980_p2	R20C15 R20C17	ażby	aż[e]by	marked
-4980_p3	R03C20	Węg	###	unread
-4980_p3	R07C08 R07C11 R07C16	maszałka	ma[r]szałka	marked
-4980_p3	R08C04 R08C07	doło	###	unread
-4980_p3	R08C13 R08C17 R08C19	Płyiaby	######	unread
-4980_p3	R03C07 R03C10 R03C12 R03C15	doKrasięceit	############	unread
-4980_p3	R05C18 R05C20 R06C11 R06C17 R06C19 R08C01 R08C05	wtyżecooddasięty	################	unread
-4980_p3	R02C06 R02C10 R02C15 R03C02	możstyściPyi	#########	unread
-4980_p3	R02C06 R02C10 R02C15 R03C02	możstyściPyi	###	unread
-4980_p3	R04C06 R04C10 R04C15 R05C02	iaszastryna	###########	unread
-4980_p3	R09C12 R09C15	Dobą	####	unread
-4980_p4	R11C16	Mąż	###	unread
-4980_p4	R12C01	ma	##	unread
-4980_p4	R18C17	Im	##	unread
-4980_p4	R03C16 R03C20	Tysię	Tysi[ąc]	marked
-4980_p4	R11C07 R11C12 R11C15 R11C17	usitucieabyma	#############	unread
-4980_p4	R12C20	zPa	###	unread
-4980_p4	R15C16 R15C18 R15C20	opinwany	########	unread
-4980_p4	R16C17	tok	###	unread
-4980_p4	R18C16 R18C19 R19C06	prowadzi	prowadzi[ć]	marked
-4980_p4	R01C03 R01C07 R01C10 R01C12 R01C15 R01C17 R02C02 R02C05 R02C08 R02C11 R02C14 R02C16 R02C18 R02C20	ZawamoninieluzeNiedadziuńmięmaie	###########	unread
-4980_p4	R01C03 R01C07 R01C10 R01C12 R01C15 R01C17 R02C02 R02C05 R02C08 R02C11 R02C14 R02C16 R02C18 R02C20	ZawamoninieluzeNiedadziuńmięmaie	####	unread
-4980_p4	R01C03 R01C07 R01C10 R01C12 R01C15 R01C17 R02C02 R02C05 R02C08 R02C11 R02C14 R02C16 R02C18 R02C20	ZawamoninieluzeNiedadziuńmięmaie	#################	unread
-4980_p4	R03C17 R04C02 R04C08	Pretentow	Pre[z]entow	marked
-4980_p4	R04C16 R04C19 R05C01 R05C03 R05C05 R05C07	dsłozpodbyTurkiey	################	unread
-4980_p4	R05C20 R06C11 R06C17 R06C19 R08C01 R08C05	nićdoczekasustyie	#################	unread
-4980_p4	R09C02 R09C04 R09C06 R09C11 R09C14 R09C16 R09C18 R09C20 R10C01 R10C03	gnogdabysuuraziestate-ressom	########	unread
-4980_p4	R09C02 R09C04 R09C06 R09C11 R09C14 R09C16 R09C18 R09C20 R10C01 R10C03	gnogdabysuuraziestate-ressom	########	unread
-4980_p4	R09C02 R09C04 R09C06 R09C11 R09C14 R09C16 R09C18 R09C20 R10C01 R10C03	gnogdabysuuraziestate-ressom	###########	unread
-4980_p4	R10C10	mie	###	unread
-4980_p4	R10C15 R10C17 R10C19	dosomapri	#####	unread
-4980_p4	R10C15 R10C17 R10C19	dosomapri	####	unread
-4980_p4	R13C18 R14C02	cłylira	######	unread
-4980_p4	R14C16 R15C01 R15C03 R15C05	Ge.nerałny	[Generalny]	marked
-4980_p4	R05C04 R05C09	łoicie	#####	unread
-4980_p4	R10C14 R11C01 R11C03	Pawstwa	Pa[ń]stwa	marked
-4980_p4	R13C14 R13C17 R13C19 R14C01	zdemisecom	#####	unread
-4980_p4	R13C14 R13C17 R13C19 R14C01	zdemisecom	#####	unread
-4980_p4	R14C05 R14C10 R14C13 R14C15 R14C18	mieruswinemi	######	unread
-4980_p4	R14C05 R14C10 R14C13 R14C15 R14C18	mieruswinemi	######	unread
-4980_p4	R15C09 R15C14 R16C02	dłaroson	#######	unread
-4980_p4	R19C02 R19C04 R19C09	Oduradorali.	###########	unread
-4938_p1	R08C20	Pocz	Pocz[ty]	marked
-4938_p1	R09C05 R09C07	Sariskie	Sariskie[y]	marked
-4938_p1	R09C09 R09C13 R09C17	resp.onnie	#########	unread
-4938_p1	R13C13 R13C16	nastą	nastą[pić]	marked
-4938_p1	R15C18 R15C20	Gato	####	unread
-4938_p1	R17C15 R17C18 R17C20	nienieszą	#########	unread
-4938_p1	R05C10 R05C15	czynie	czyni[ć]	marked
-4938_p1	R12C12 R12C14 R12C16	Układania	[Układaniu]	marked
-4938_p1	R13C05 R13C07 R13C10	Francuzskie	Francuzskie[y]	marked
-4938_p1	R07C02 R07C04	wieić	#####	unread
-4938_p1	R10C02 R10C04 R10C06 R10C09 R10C14 R11C01 R11C03 R11C05 R11C08	btdprępiędzeybybomogłwłynie,	#########################	unread
-4938_p1	R13C04 R13C08 R13C12 R13C14 R13C17 R13C19 R14C01 R14C03 R14C05 R14C10	ieszonnienieKamienieterotys.	###########################	unread
-4938_p1	R18C01 R18C05 R18C10 R18C13	Konbylisnieali	########	unread
-4938_p1	R18C01 R18C05 R18C10 R18C13	Konbylisnieali	######	unread
-4938_p2	R08C17	w	#	unread
-4938_p2	R04C16 R04C19 R05C01	oświadzyłem	oświad[c]zyłem	marked
-4938_p2	R07C04 R07C09	Panski,	Pa[ń]ski[ey],	marked
-4937_p1	R06C14 R06C16	JWPá.	##	unread
-4937_p1	R06C14 R06C16	JWPá.	##	unread
-4937_p1	R11C11 R11C14	JWPá	##	unread
-4937_p1	R11C11 R11C14	JWPá	##	unread
-4937_p1	R16C03 R16C06 R16C11 R16C14	Dzierzbickiego,	##############	unread
-4937_p1	R16C18 R16C20 R17C02 R17C05	Sarneckiego	###########	unread
-4937_p1	R05C13	w	#	unread
-4937_p1	R06C07 R06C12 R07C01	tuteżci	#######	unread
-4937_p1	R08C04 R08C07 R08C09 R08C13 R08C17	potwierdzaiaXiąz	############	unread
-4937_p1	R08C04 R08C07 R08C09 R08C13 R08C17	potwierdzaiaXiąz	####	unread
-4937_p1	R14C17 R14C19	XsiWda	###	unread
-4937_p1	R14C17 R14C19	XsiWda	###	unread
-4937_p1	R17C06 R17C11	widzieć	#######	unread
-4937_p1	R18C03 R18C08	śmiercia.	########	unread
-4937_p1	R19C11	Kor:	###	unread
-4937_p1	R20C19 R01C03 R01C07 R01C10 R01C12	Genaralnosci	############	unread
-4937_p1	R03C10 R03C12 R03C15 R03C17	ZaśażPensya	#####	unread
-4937_p1	R03C10 R03C12 R03C15 R03C17	ZaśażPensya	######	unread
-4937_p1	R04C11 R04C14 R04C16	dwuletnią	#########	unread
-4937_p1	R06C19 R08C01 R08C05 R08C08	naleZaią	########	unread
-4937_p1	R09C11 R09C14 R09C16	90m.Zlt:Pols:	#	unread
-4937_p1	R09C11 R09C14 R09C16	90m.Zlt:Pols:	###	unread
-4937_p1	R09C11 R09C14 R09C16	90m.Zlt:Pols:	####	unread
-4937_p1	R10C17 R10C19 R12C02 R12C04	kommisarzowi,	############	unread
-4937_p1	R12C14 R12C16	summe	#####	unread
-4937_p1	R13C18	Jego	####	unread
-4937_p1	R17C01 R17C04	Akcessu	#######	unread
-4937_p1	R17C16 R18C02	poslal,	######	unread
-4937_p1	R18C18 R19C08	Francyą	#######	unread
-4937_p1	R02C04 R02C06 R02C10	zlączony,	########	unread
-4937_p1	R03C05 R03C09 R03C13 R03C18	powolnieyszym	#############	unread
-4937_p1	R06C03 R06C05	odekret	######	unread
-4937_p1	R09C08 R09C10	bardzo	######	unread
-4937_p1	R11C03 R11C05 R11C08 R11C10	wyliczyćmusial	########	unread
-4937_p1	R11C03 R11C05 R11C08 R11C10	wyliczyćmusial	######	unread
-4937_p1	R14C13	Litt:	####	unread
-4937_p1	R14C20 R15C09 R15C14 R16C02	tatążsumme	#####	unread
-4937_p1	R14C20 R15C09 R15C14 R16C02	tatążsumme	#####	unread
-4937_p1	R16C13	się	###	unread
-4937_p1	R17C14 R17C17 R18C01	zaczyna	#######	unread
-4937_p1	R20C15 R20C17 R20C20	plarolitatz	###########	unread
-4939_p1	R01C14 R01C20	Dawni	#####	unread
-4939_p1	R06C18 R06C20 R07C05	skassowane.	##########	unread
-4939_p1	R09C05 R09C07 R09C09	ulozoną	#######	unread
-4939_p1	R13C20 R15C02 R15C04	Korczynski	##########	unread
-4939_p1	R16C06 R16C11	lączy	#####	unread
-4939_p1	R16C18 R16C20 R17C02 R17C05 R17C07 R17C10 R17C13	Demurieponoiższeść	#######	unread
-4939_p1	R16C18 R16C20 R17C02 R17C05 R17C07 R17C10 R17C13	Demurieponoiższeść	######	unread
-4939_p1	R16C18 R16C20 R17C02 R17C05 R17C07 R17C10 R17C13	Demurieponoiższeść	#####	unread
-4939_p1	R18C09 R18C11 R18C14 R18C17 R18C20 R19C01 R19C03 R19C05 R19C07 R19C10 R19C13 R19C16 R19C19	Czerwonychzlotychprzyniosl.mawywdauxrot	##########	unread
-4939_p1	R18C09 R18C11 R18C14 R18C17 R18C20 R19C01 R19C03 R19C05 R19C07 R19C10 R19C13 R19C16 R19C19	Czerwonychzlotychprzyniosl.mawywdauxrot	#######	unread
-4939_p1	R18C09 R18C11 R18C14 R18C17 R18C20 R19C01 R19C03 R19C05 R19C07 R19C10 R19C13 R19C16 R19C19	Czerwonychzlotychprzyniosl.mawywdauxrot	#########	unread
-4939_p1	R18C09 R18C11 R18C14 R18C17 R18C20 R19C01 R19C03 R19C05 R19C07 R19C10 R19C13 R19C16 R19C19	Czerwonychzlotychprzyniosl.mawywdauxrot	############	unread
-4939_p1	R20C18 R01C01	aie.my	#####	unread
-4939_p1	R01C06 R01C08	więcsię,	#######	unread
-4939_p1	R03C20 R04C04	dawne	#####	unread
-4939_p1	R07C01 R07C03	Lączy	#####	unread
-4939_p1	R10C18 R10C20 R11C07	pienieżne.	#########	unread
-4939_p1	R11C19 R12C06 R12C09	Korczynski	##########	unread
-4939_p1	R14C07 R14C09 R14C12 R14C17	wojewodztw	##########	unread
-4939_p1	R17C15 R17C18 R17C20 R18C03	Regulamen	#########	unread
-4939_p1	R01C10 R01C12 R01C15 R01C17	nićienaslych	############	unread
-4939_p1	R02C11 R02C14 R02C16 R02C18	ominowalim.	##########	unread
-4939_p1	R03C07 R03C10 R03C12 R03C15	dosięrooz	#########	unread
-4939_p1	R04C16 R04C19 R05C01 R05C03	offidowani.	##########	unread
-4939_p1	R05C07 R05C10 R05C15 R05C18	nieodstępow.	###########	unread
-4939_p1	R06C17 R06C19	mebu	####	unread
-4939_p1	R09C18 R09C20 R10C01 R10C03 R10C05	zdostragoięSzateż	##############	unread
-4939_p1	R09C18 R09C20 R10C01 R10C03 R10C05	zdostragoięSzateż	###	unread
-4939_p1	R10C17 R10C19 R12C02 R12C04 R12C08 R12C12 R12C14	zśmwalaanktosilate	##################	unread
-4939_p1	R13C01 R13C03	kaza	####	unread
-4939_p1	R13C18 R14C02 R14C04	Powietrzu	#########	unread
-4939_p1	R14C11 R14C14 R14C16 R15C01 R15C03 R15C05	ustaiżuradomosię,	################	unread
-4939_p1	R19C20 R20C01 R20C07	mostowię,	########	unread
-4939_p1	R01C09 R01C19 R02C04 R02C06 R02C10 R02C15	ozaskinilouslownie	##########	unread
-4939_p1	R01C09 R01C19 R02C04 R02C06 R02C10 R02C15	ozaskinilouslownie	########	unread
-4939_p1	R05C12 R05C14 R05C17 R06C01 R06C03 R06C05 R06C08	Generalnymequipuię	##########	unread
-4939_p1	R05C12 R05C14 R05C17 R06C01 R06C03 R06C05 R06C08	Generalnymequipuię	########	unread
-4939_p1	R06C15 R07C02	nasie	#####	unread
-4939_p1	R07C14	pręd.	####	unread
-4939_p1	R09C15 R10C02 R10C06 R10C09 R10C14 R11C01 R11C03 R11C05 R11C08 R11C10 R11C13	Paty.Nietochceskiemuz Posiękowyk	####	unread
-4939_p1	R09C15 R10C02 R10C06 R10C09 R10C14 R11C01 R11C03 R11C05 R11C08 R11C10 R11C13	Paty.Nietochceskiemuz Posiękowyk	##########################	unread
-4939_p1	R14C20 R15C09 R15C14 R16C02	namięsięne	##########	unread
-4939_p1	R17C03 R17C09	seszę	#####	unread
-4939_p1	R18C05 R18C10 R18C13	opiszkaią	#########	unread
-4939_p1	R19C09 R19C12 R19C14 R19C18	nayPanslug	###	unread
-4939_p1	R19C09 R19C12 R19C14 R19C18	nayPanslug	#######	unread
-4939_p1	R20C08 R20C10	slugą	#####	unread
-4679_p1	R04C17	z li	#	unread
-4679_p1	R06C02 R06C04 R06C06 R06C09 R06C14 R06C16	Jwwspanadzzpny	##	unread
-4679_p1	R06C02 R06C04 R06C06 R06C09 R06C14 R06C16	Jwwspanadzzpny	############	unread
-4679_p1	R07C13 R07C15 R07C17 R07C19	nieniemiali	#########	unread
-4679_p1	R08C06 R08C11	aadLitt	###	unread
-4679_p1	R08C06 R08C11	aadLitt	####	unread
-4679_p1	R09C07 R09C09 R09C13 R09C17	cznięcenia	##########	unread
-4679_p1	R11C06 R11C09 R11C11	ktoalewski	#########	unread
-4679_p1	R12C15 R12C17 R12C19 R13C06 R13C09 R13C11 R13C13 R13C16 R13C20	powstaalz tostecywziElismy	########	unread
-4679_p1	R12C15 R12C17 R12C19 R13C06 R13C09 R13C11 R13C13 R13C16 R13C20	powstaalz tostecywziElismy	#################	unread
-4679_p1	R16C06 R16C11	wszow	#####	unread
-4679_p1	R17C05 R17C07	Lozy	####	unread
-4679_p1	R17C19 R18C04 R18C06	ciwych	######	unread
-4679_p1	R18C14 R18C17 R18C20 R19C01	dosobtwie	#########	unread
-4679_p1	R19C19 R20C04 R20C06 R20C09 R20C11 R20C14 R20C18 R01C01 R01C04 R01C06 R01C08	niebozakazeuszadgoczemią	###	unread
-4679_p1	R19C19 R20C04 R20C06 R20C09 R20C11 R20C14 R20C18 R01C01 R01C04 R01C06 R01C08	niebozakazeuszadgoczemią	##	unread
-4679_p1	R19C19 R20C04 R20C06 R20C09 R20C11 R20C14 R20C18 R01C01 R01C04 R01C06 R01C08	niebozakazeuszadgoczemią	###################	unread
-4679_p1	R05C08 R05C11 R05C13 R05C16 R05C19 R06C07 R06C12 R07C01 R07C03 R07C06 R07C08 R07C11 R07C16	stnedzezaseunczązdzaycymzy	##########################	unread
-4679_p1	R12C09 R12C11 R12C13	wzięta	######	unread
-4679_p1	R15C06 R15C08 R15C11	nonual	######	unread
-4679_p1	R15C20 R16C04	oziciol	#######	unread
-4679_p1	R03C01 R03C04 R03C07 R03C10 R03C12 R03C15	kuayuieywci	##########	unread
-4679_p1	R04C11 R04C14 R04C16	yutnymu	#######	unread
-4679_p1	R10C10 R10C12 R10C15	moInoraz	########	unread
-4679_p1	R12C08 R12C12 R12C14 R12C16	kuietylko	########	unread
-4679_p1	R13C18 R14C02 R14C04	bawze	#####	unread
-4679_p1	R15C03 R15C05	kua w	##	unread
-4679_p1	R18C07 R18C18 R19C08 R19C20 R20C01 R20C07 R01C02 R01C05 R01C09 R01C19 R02C04 R02C06	dosmsiiniuztegoJwbichoalewski	#############################	unread
-4679_p1	R04C03 R04C06 R04C10 R04C15 R05C02	otostecyiaky	############	unread
-4679_p1	R06C03 R06C05 R06C08 R06C10 R06C13 R06C15	mlenpopnienoai	#############	unread
-4679_p1	R07C12 R07C14 R09C01 R09C03	oduklibayka	###########	unread
-4679_p1	R10C04 R10C06	slym	####	unread
-4679_p1	R11C10 R11C13 R13C02	będzię	######	unread
-4679_p1	R13C12 R13C14 R13C17 R13C19 R14C01	l nalęnapicy	##########	unread
-4679_p1	R14C13 R14C15 R15C09 R15C14 R16C02 R16C05 R16C08 R16C10 R16C13 R16C15 R17C03 R17C09 R17C12 R17C14 R17C17 R18C01 R18C05 R18C10 R18C13 R18C15 R19C02	nicomxxxitakmzedloalewskimiakymzedemnczniealzyie	################################################	unread
-4679_p1	R19C14 R19C18 R20C03 R20C05 R20C08	maspryldoloy	###########	unread
-4679_p1	R20C17 R20C20	dosze	#####	unread
-4679_p2	R01C14 R01C20 R02C01	edtwoaw	######	unread
-4679_p2	R04C13 R04C17	będz	####	unread
-4679_p2	R07C05 R07C07 R07C10 R07C13 R07C15 R07C17 R07C19	pakyotawieski	#############	unread
-4679_p2	R01C08 R01C11 R01C13	pociwy	######	unread
-4679_p2	R02C03 R02C07	zydwo	#####	unread
-4679_p2	R07C20 R01C03 R01C07	taJasni	##	unread
-4679_p2	R07C20 R01C03 R01C07	taJasni	#####	unread
-4679_p2	R02C10 R02C15 R03C02 R03C05 R03C09 R03C13 R03C18 R04C01 R04C03 R04C06 R04C10 R04C15 R05C02 R05C04 R05C09 R05C12 R05C14	JozefChomentowski	#####	unread
-4679_p2	R02C10 R02C15 R03C02 R03C05 R03C09 R03C13 R03C18 R04C01 R04C03 R04C06 R04C10 R04C15 R05C02 R05C04 R05C09 R05C12 R05C14	JozefChomentowski	############	unread
-4679_p2	R07C12 R07C14	aa	##	unread
-4681_p1	R06C06	JW	##	unread
-4681_p1	R12C10 R12C15 R12C17	Kom.miśsa	########	unread
-4681_p1	R16C14 R16C16 R16C18 R16C20 R17C02 R17C05 R17C07 R17C10 R17C13 R17C19 R18C04	PrzysięgaSenatompolepszynabidzićymato	########################	unread
-4681_p1	R16C14 R16C16 R16C18 R16C20 R17C02 R17C05 R17C07 R17C10 R17C13 R17C19 R18C04	PrzysięgaSenatompolepszynabidzićymato	#############	unread
-4681_p1	R19C05 R19C07 R19C10 R19C13 R19C16 R19C19	Pomieszczęniegdy	#############	unread
-4681_p1	R19C05 R19C07 R19C10 R19C13 R19C16 R19C19	Pomieszczęniegdy	###	unread
-4681_p1	R03C11 R03C16 R03C20	Demurie	#######	unread
-4681_p1	R07C01	wice	####	unread
-4681_p1	R08C04 R08C07	starać	######	unread
-4681_p1	R10C08 R10C11 R10C13	Demusię	#######	unread
-4681_p1	R10C20 R11C07 R11C12	o-swiąt	######	unread
-4681_p1	R12C20 R14C07	miiać	#####	unread
-4681_p1	R15C08 R15C11 R15C13 R15C16 R15C18 R15C20	widzaśsieZnimwscbram	####################	unread
-4681_p1	R19C11 R19C15	JWwal	##	unread
-4681_p1	R19C11 R19C15	JWwal	###	unread
-4681_p1	R20C19	do	##	unread
-4681_p1	R02C18	zni	##	unread
-4681_p1	R04C11 R04C14 R04C16	dyspocyi	########	unread
-4681_p1	R05C20 R06C11	pierwy	######	unread
-4681_p1	R08C01 R08C05 R08C08	msenkto	#######	unread
-4681_p1	R12C02 R12C04	Umowie	######	unread
-4681_p1	R13C18 R14C02	ni.dz	####	unread
-4681_p1	R15C03 R15C05	obieuie.	#######	unread
-4681_p1	R17C04 R17C08	wynie	#####	unread
-4681_p1	R03C09 R03C13	wierzy	######	unread
-4681_p1	R04C10	Co	##	unread
-4681_p1	R09C10 R09C12 R09C15 R10C02 R10C04 R10C06 R10C09	Demu.nienicdowiera	#######	unread
-4681_p1	R09C10 R09C12 R09C15 R10C02 R10C04 R10C06 R10C09	Demu.nienicdowiera	###	unread
-4681_p1	R09C10 R09C12 R09C15 R10C02 R10C04 R10C06 R10C09	Demu.nienicdowiera	#######	unread
-4681_p1	R13C02 R13C04	straszy	#######	unread
-4681_p1	R14C03	stwo	####	unread
-4681_p1	R17C12 R17C14 R17C17 R18C01 R18C05 R18C10 R18C13 R18C15 R19C02 R19C04 R19C09 R19C12 R19C14 R19C18 R20C03 R20C05 R20C08 R20C10 R20C13 R20C15 R20C17 R20C20	monassze.nowzjeomniezypdyynieswąornowPozaAutoatakposilbilgadno	#############################################################	unread
-4681_p2	R02C13 R03C03 R03C14 R03C19 R04C05 R04C13 R04C17 R04C20 R06C02	skzpoioneJachcżetruzno	################	unread
-4681_p2	R02C13 R03C03 R03C14 R03C19 R04C05 R04C13 R04C17 R04C20 R06C02	skzpoioneJachcżetruzno	######	unread
-4681_p2	R06C09	w	#	unread
-4681_p2	R07C05 R07C07 R07C10 R07C13 R07C15 R07C17 R07C19 R08C03 R08C06 R08C11 R08C14 R08C16 R08C18 R08C20 R09C05 R09C07 R09C09 R09C13 R09C17 R09C19 R11C02 R11C04 R11C06 R11C09 R11C11 R11C14	ynassprawićdliduzemiraczami.zeOrteżdziestacsobledwoDziesiemieimożna.	###########	unread
-4681_p2	R07C05 R07C07 R07C10 R07C13 R07C15 R07C17 R07C19 R08C03 R08C06 R08C11 R08C14 R08C16 R08C18 R08C20 R09C05 R09C07 R09C09 R09C13 R09C17 R09C19 R11C02 R11C04 R11C06 R11C09 R11C11 R11C14	ynassprawićdliduzemiraczami.zeOrteżdziestacsobledwoDziesiemieimożna.	##################################################	unread
-4681_p2	R07C05 R07C07 R07C10 R07C13 R07C15 R07C17 R07C19 R08C03 R08C06 R08C11 R08C14 R08C16 R08C18 R08C20 R09C05 R09C07 R09C09 R09C13 R09C17 R09C19 R11C02 R11C04 R11C06 R11C09 R11C11 R11C14	ynassprawićdliduzemiraczami.zeOrteżdziestacsobledwoDziesiemieimożna.	#####	unread
-4681_p2	R12C15 R12C17 R12C19 R13C06 R13C09 R13C11 R13C13 R13C16 R13C20 R15C02 R15C04 R15C10 R16C01 R16C03 R16C06 R16C11 R16C14 R16C16 R16C18 R16C20	takzasskuowznęzmietcmatenieżedalinieniemywbybyto	################################################	unread
-4681_p2	R01C01 R01C04 R01C06 R01C08 R01C11 R01C13 R01C16 R01C18 R02C03 R02C07 R02C09 R02C12 R02C17 R02C19 R03C06	paDzićnanowskiegoznoundzicoiticiinsultu	#######################################	unread
-4681_p2	R04C09 R04C12 R04C18 R05C06 R05C08 R05C11 R05C13 R05C16 R05C19 R06C07 R06C12 R07C01 R07C03 R07C06 R07C08	temamieporadzybotczyszcącrzeniechch	###################################	unread
-4681_p2	R07C20	na	##	unread
-4681_p2	R08C19 R10C08 R10C11 R10C13	Pro.ićledrady	############	unread
-4681_p2	R11C19 R12C06 R12C09 R12C11 R12C13	zlenlikwdowany	####	unread
-4681_p2	R11C19 R12C06 R12C09 R12C11 R12C13	zlenlikwdowany	##########	unread
-4681_p2	R14C12 R14C17 R14C19	WPoszcz	#######	unread
-4681_p2	R17C06 R17C11 R17C15	nielenie	########	unread
-4681_p2	R19C17 R20C02 R20C12	msenslus	########	unread
-4681_p2	R02C16 R02C18 R02C20 R03C01 R03C04 R03C07 R03C10 R03C12 R03C15	cosstroninystnoniasięprede	#####################	unread
-4681_p2	R02C16 R02C18 R02C20 R03C01 R03C04 R03C07 R03C10 R03C12 R03C15	cosstroninystnoniasięprede	#####	unread
-4681_p2	R04C08 R04C11 R04C14	zasmoić	###	unread
-4681_p2	R04C08 R04C11 R04C14	zasmoić	####	unread
-4681_p2	R06C11 R06C17 R06C19 R08C01 R08C05 R08C08 R08C10 R08C12 R08C15 R09C02 R09C04 R09C06 R09C11 R09C14 R09C16 R09C18	maikut.niniwsogizemiemysprrawiedliwości	######################	unread
-4681_p2	R06C11 R06C17 R06C19 R08C01 R08C05 R08C08 R08C10 R08C12 R08C15 R09C02 R09C04 R09C06 R09C11 R09C14 R09C16 R09C18	maikut.niniwsogizemiemysprrawiedliwości	################	unread
-4681_p2	R10C05 R10C07 R10C10 R10C12 R10C15 R10C17 R10C19	wnieslietzasestany	##################	unread
-4681_p2	R12C14 R12C16 R13C01 R13C03 R13C05 R13C07 R13C10 R13C15 R13C18 R14C02 R14C04	lubMPrzymyskezlwwyiechac	################	unread
-4681_p2	R12C14 R12C16 R13C01 R13C03 R13C05 R13C07 R13C10 R13C15 R13C18 R14C02 R14C04	lubMPrzymyskezlwwyiechac	########	unread
-4681_p2	R14C14 R14C16 R15C01 R15C03	wlićszynie	##########	unread
-4681_p2	R20C01 R20C07 R01C02 R01C05 R01C09 R01C19 R02C04 R02C06 R02C10 R02C15	Porzdku.adalicytusićdzW.bneba	#######	unread
-4681_p2	R20C01 R20C07 R01C02 R01C05 R01C09 R01C19 R02C04 R02C06 R02C10 R02C15	Porzdku.adalicytusićdzW.bneba	####################	unread
-4681_p2	R03C18 R04C01 R04C03 R04C06 R04C10 R04C15 R05C02 R05C04 R05C09 R05C12	zycićstracie.Wesolegoalleluia	#####	unread
-4681_p2	R03C18 R04C01 R04C03 R04C06 R04C10 R04C15 R05C02 R05C04 R05C09 R05C12	zycićstracie.Wesolegoalleluia	#######	unread
-4681_p2	R03C18 R04C01 R04C03 R04C06 R04C10 R04C15 R05C02 R05C04 R05C09 R05C12	zycićstracie.Wesolegoalleluia	########	unread
-4681_p2	R03C18 R04C01 R04C03 R04C06 R04C10 R04C15 R05C02 R05C04 R05C09 R05C12	zycićstracie.Wesolegoalleluia	########	unread
-4681_p2	R06C01 R06C03 R06C05	winszuię	########	unread
-4681_p2	R07C14 R09C01 R09C03 R09C08 R09C10 R09C12 R09C15 R10C02 R10C04 R10C06 R10C09	nadaliglosi.topomyslnosię	########################	unread
-4681_p2	R11C10 R11C13 R13C02 R13C04 R13C08	bardzoczatuiątna	######	unread
-4681_p2	R11C10 R11C13 R13C02 R13C04 R13C08	bardzoczatuiątna	#######	unread
-4681_p2	R11C10 R11C13 R13C02 R13C04 R13C08	bardzoczatuiątna	###	unread
-4681_p2	R14C05 R14C10 R14C13 R14C15 R14C18 R14C20	niywaćabardzi	#############	unread
-4681_p2	R16C05 R16C08 R16C10 R16C13 R16C15 R17C03	onor.Reptedrusly	###############	unread
-4681_p2	R18C01 R18C05	opisza	######	unread
+4679	Jw wsp ana	Jwwspana	[JWMPana]	marked
+4679	dz	dz	[Dza]	marked
+4679	zp ny lą czo ne mi	zpnylączonemi	[przylączonemi]	marked
+4679	na nie nie mi	nanieniemi	[papierami]	marked
+4679			[J.]	added
+4679	cz nię ce nia	cznięcenia	[oświecenia],	marked
+4679	kto ale wski	ktoalewski	[Walewski],	marked
+4679	po wsta al	powstaal	[powrocil]	marked
+4679	ze ws zow	zewszow	[zewsząd]	marked
+4679	Lo zy	Lozy	[Losy]	marked
+4679	sze ci wy ch	szeciwych	[pocciwych]	marked
+4679	są dzi	sądzi	[ludzi],	marked
+4679	do sob tw ie	dosobtwie	[osobliwie]	marked
+4679	nie bo za ka	niebozaka	[nieboraka],	marked
+4679	ze us zad	zeuszad	zewsząd	polyphony
+4679	cze m ią	czemią	[ciemią].	marked
+4679	st ne d	stned	[strzegl],	marked
+4679	za se un czą	zaseunczą	[zapewne]	marked
+4679	czą	czą	[są]	marked
+4679	zdz ay cy	zdzaycy	[zdraycy].	marked
+4679	m zy zn am	mzyznam	[Przyznam]	marked
+4679	wz ię ta	wzięta	[wzięla]	marked
+4679	no nu al	nonual	[porzucil]	marked
+4679	ozi ciol	oziciol	[osiadl]	marked
+4679			by	added
+4679	ku ay uie y	kuayuiey	[naywięcy]	marked
+4679	w ci	wci	[robi],	marked
+4679	yu tny mu iż	yutnymuiż	[utrzymuie]	marked
+4679	mo Ino	moIno	[prożno],	marked
+4679	ku ie ty lko	kuietylko	[nietylko]	marked
+4679	ba w ze	bawze	[bardzo]	marked
+4679	ku a w	kua w	[na]	marked
+4679	do sm sii	dosmsii	[dopuści]	marked
+4679	niu	niu	[nic]	marked
+4679	zte go	ztego	[zlego]	marked
+4679	Jw bi cho	Jwbicho	[zrobić],	marked
+4679	cho	cho	[co]	marked
+4679	ale ws ki	alewski	[Walewski]	marked
+4679	ml en	mlen	[ten]	marked
+4679	nie no ai wy	nienoaiwy	[niepocciwy]	marked
+4679	by my	bymy	[byśmy]	marked
+4679	sly	sly	[o]	marked
+4679	sly m	slym	[tym]	marked
+4679	alę	alę	[te]	marked
+4679	na pi cy	napicy	[papiery],	marked
+4679	om xi	omxi	[on]	marked
+4679	m ze dlo	mzedlo	[przed]	marked
+4679	dlo ale ws kim	dloalewskim	[Walewskim],	marked
+4679	m ze de	mzede	[przede]	marked
+4679	mn czn	mnczn	[mną]	marked
+4679	al zyie	alzyie	[ukryie].	marked
+4679	spr yl	spryl	[spryt]	marked
+4679	do loy	doloy	[dobry],	marked
+4679	do sze ed two	doszeedtwo	[doszedl]	marked
+4679	two aw	twoaw	[we]	marked
+4679	bę dz	będz	[bądź]	marked
+4679	pa ky ot a	pakyota	[patryota]	marked
+4679	w ies ki	wieski	[wielki]	marked
+4679	po ci wy	pociwy	[pocciwy].	marked
+4679	zy dwo	zydwo	[Żyda]	marked
+4679	Ja sni	Jasni	[Jaśnie]	marked
+4937	w	w	[co]	marked
+4937	kra kow skie ge	krakowskiege	[krakowskiego]	marked
+4937	Jego	Jego	[Tego],	marked
+4937			#	added
+4937	ni al	nial	[mial]	marked
+4937	plu rali tatę	pluralitatę	[pluralitatęm.]	marked
+4938	na stą nie	nastąnie	[nastąpić]	marked
+4938	nie	nie	[nic]	marked
+4938	Ukla da nia	Ukladania	[ukladaniu]	marked
+4938	uczy nie,	uczynie,	[uczynić],	marked
+4938	nie	nie	[nic]	marked
+4938	Kon bylis	Konbylis	[Konsyliarze]	marked
+4938			#	added
+4938	prze	prze	[przez]	marked
+4938	w	w	[co]	marked
+4938	Pan ski,	Panski,	[Pańskiey]	marked
+4939	Da wni	Dawni	[Dawno]	marked
+4939	ska ssowa ne.	skassowane.	[skończone].	marked
+4939	lą czy	lączy	[lączyć]	marked
+4939	po no iż	ponoiż	[powrocil],	marked
+4939	przy nio sl.	przyniosl.	[przywiozl].	marked
+4939	wy wda	wywda	[wyiechać]	marked
+4939	ux	ux	w	polyphony
+4939	ux rot co	uxrotco	[krotce]	marked
+4939	więc zie	więczie	[wyiedzie].	marked
+4939	da wne	dawne	[samo]	marked
+4939	Lą czy	Lączy	[lączyć]	marked
+4939	wie ie	wieie	[wiele]	marked
+4939	do się ro	dosięro	[dopiero]	marked
+4939	oz ich	ozich	[nich]	marked
+4939	nie od stę pow.	nieodstępow.	[nieodstępni].	marked
+4939	Se kret	Sekret	[Sekret]	marked
+4939	kret me bu	kretmebu	[trzeba]	marked
+4939	zdo	zdo	[y]	marked
+4939	zdo stra goię	zdostragoię	[dostrzegaią],	marked
+4939	Sza też	Szateż	[Sztafety]	marked
+4939			[y]	added
+4939	z śm wala	zśmwala	[privata]	marked
+4939	an kto sila te	anktosilate	[authoritate]	marked
+4939	usta iż	ustaiż	[ustaią]	marked
+4939	ura do mo się,	uradomosię,	[wiadomości];	marked
+4939	mo sto wię,	mostowię,	[mowią].	marked
+4939	ora dzi nilo	oradzinilo	[Radziwilla]	marked
+4939	uslo w nie	uslownie	[ustawnie]	marked
+4939	przy ieżdżal.	przyieżdżal.	[przyiechal].	marked
+4939	Gen eral nym	Generalnym	[Generalności]	marked
+4939	nas	nas	[ma]	marked
+4939	ie chce	iechce	[iechać]	marked
+4939	pręd.	pręd.	[przed]	marked
+4939	Pa ty.	Paty.	[Porty].	marked
+4939	Nie to chce ski emu	Nietochceskiemu	[Wielohorskiemu]	marked
+4939	z Po się ko wyk	z Posiękowyk	[Posilkowych]	marked
+4939	Pi nię dzy	Piniędzy	[Pieniędzy]	marked
+4939	Pię set	Pięset	[Pięćset]	marked
+4939	mię się ne	mięsięne	[miesiąc]	marked
+4939	chce	chce	[chcą]	marked
+4939	se szę	seszę	[Resztę]	marked
+4939	opi szk	opiszk	[opiszą],	marked
+4939	nay	nay	[nogi]	marked
+4939	Pa n slug	Panslug	[Panskie],	marked
+4681	mie sie ca	miesieca	[miesiąca]	marked
+4681	Sena tom	Senatom	[Senatorom]	marked
+4681	pole pszy na	polepszyna	[polepszona]	marked
+4681	bi dzić	bidzić	[będzie]	marked
+4681	yma	yma	[na]	marked
+4681	gdy	gdy	[JPa]	marked
+4681	wice	wice	[więc]	marked
+4681	po daie.	podaie.	[pokaże];	marked
+4681	De mu się	Demusię	[Demurie]	marked
+4681	wid zaś	widzaś	[widzial]	marked
+4681	wsc bram	wscbram	[Bielsku],	marked
+4681	pi sać	pisać	[pisal]	marked
+4681	zni	zni	[nim]	marked
+4681	dy spo cyi	dyspocyi	[dyspozycyi]	marked
+4681	pier wy	pierwy	[pierwey]	marked
+4681	zro bi	zrobi	[zrobi]	marked
+4681	bi m	bim	[in]	marked
+4681	sen kto	senkto	[scripto],	marked
+4681	ni. dz	ni.dz	[widzę],	marked
+4681	obie uie.	obieuie.	[obiecuie].	marked
+4681	wy nie	wynie	[wyniść]	marked
+4681	wie rzy	wierzy	[wierzyć]	marked
+4681	De mu. nie	Demu.nie	[Demurie]	marked
+4681			[nie]	added
+4681	do wie ra	dowiera	[dowierza]	marked
+4681	stwo chce	stwochce	[sluchać],	marked
+4681	po ie chać	poiechać	[powroci],	marked
+4681	mo nas sze.	monassze.	[Monarsze]	marked
+4681	now zje om	nowzjeom	[swoiemu]	marked
+4681	nie zyp dy	niezypdy	[niezgody]	marked
+4681	nie swą or now	nieswąornow	[niesforność]	marked
+4681	Po za Auto	PozaAuto	[Polakow],	marked
+4681	posil bilga	posilbilga	[posilki]	marked
+4681	bilga	bilga	[by]	marked
+4681	bilga dno	bilgadno	[padly].	marked
+4681	sk	sk	[są]	marked
+4681	Ja chc	Jachc	[Duchy],	marked
+4681	tru zno	truzno	[trudno]	marked
+4681	w dor wać	wdorwać	[oderwać]	marked
+4681	nas spr a wić dli duze mi	nassprawićdliduzemi	[naysprawiedliwszemi]	marked
+4681	ra cza mi.	raczami.	[racyami];	marked
+4681	Or też dzie sta	Orteżdziesta	[Czterdziestu]	marked
+4681	cso b	csob	[osob]	marked
+4681	Dzie sie	Dziesie	[dziesięciu]	marked
+4681	m iei	miei	[mieć]	marked
+4681	sk	sk	[są]	marked
+4681	uow znę zmi etc	uowznęzmietc	[uprzątnieni]	marked
+4681	ma ten ie	matenie	[materye],	marked
+4681	da li	dali	[daley]	marked
+4681	nie my	niemy	[wiemy],	marked
+4681	w	w	[co]	marked
+4681	by to	byto	[bylo]	marked
+4681	pa	pa	[Na]	marked
+4681	D zić na no wski ego	Dzićnanowskiego	[Dzierzanowskiego]	marked
+4681	zno un	znoun	[znowu]	marked
+4681	dzi coi	dzicoi	[dziś]	marked
+4681	coi tici	coitici	[ciężkie]	marked
+4681	in sul tu	insultu	[insultus],	marked
+4681	te	te	[też]	marked
+4681	ma	ma	[mu]	marked
+4681	mie	mie	[nie]	marked
+4681	po ra dzy	poradzy	[poradzą],	marked
+4681	tcz	tcz	[też]	marked
+4681	sz cąc rze	szcącrze	[szczerze]	marked
+4681	ch ch	chch	[chcą],	marked
+4681	na	na	#	unread
+4681	Pro. ić led	Pro.ićled	[Proiekt]	marked
+4681	Woy sko wy	Woyskowy	[Woyskowey]	marked
+4681	zlen likw do wa ny	zlenlikwdowany	[zkonkludowany];	marked
+4681	WP o szcz	WPoszcz	[Polszcze]	marked
+4681	nie len ie	nielenie	[mile]	marked
+4681	m	m	[za]	marked
+4681	stro nin	stronin	[stronią]	marked
+4681	stno nia	stnonia	[chronią]	marked
+4681	pre de	prede	[przede]	marked
+4681	zas	zas	[zaś]	marked
+4681	zas mo ić	zasmoić	[swoie],	marked
+4681	ma ik	maik	[maiąc]	marked
+4681	ut. nini	ut.nini	[ufność]	marked
+4681	so gi	sogi	[Bogu],	marked
+4681	my	my	[przy]	marked
+4681	nie sli et zas	nieslietzas	[niedziel]	marked
+4681	esta ny	estany	[cztery]	marked
+4681	Przy	Przy	[prędzey]	marked
+4681	my ske	myske	[myślę]	marked
+4681	zl w	zlw	[ztąd]	marked
+4681	lić szy nie	lićszynie	[Cieszynie]	marked
+4681	Porz dku.	Porzdku.	[Porządku].	marked
+4681	ada licy	adalicy	[Daley]	marked
+4681	sić dz	sićdz	[siedząc]	marked
+4681	W. bne ba	W.bneba	[trzeba]	marked
+4681	zy cić	zycić	[życie]	marked
+4681	cić	cić	#	unread
+4681	stra cie.	stracie.	[stracić].	marked
+4681	glo si. to	glosi.to	[glosilo]	marked
+4681	po my sl no się	pomyslnosię	[Pomyślności].	marked
+4681	tna	tna	[trzeba]	marked
+4681	ni y wać	niywać	[pisywać],	marked
+4681	bar dzi	bardzi	[bardziey]	marked
+4681	o nor.	onor.	[one].	marked
+4681	nor. Rep te	nor.Repte	[Resztę]	marked
+4681	dru sly	drusly	[drudzy]	marked
+4681	po leca ią	polecaią	[polecaiąc]	marked
+4980_p1-3	wie bym	wiebym	[ażebym]	marked
+4980_p1-3	ozna mil	oznamil	[oznaymil]	marked
+4980_p1-3	sek	sek	[jak]	marked
+4980_p1-3	znaczne sta ne	znacznestane	[przeslane]	marked
+4980_p1-3	śmie tel nie	śmietelnie	[śmiertelnie]	marked
+4980_p1-3	wszy skie	wszyskie	[wszystkie]	marked
+4980_p1-3	się	się	[iże]	marked
+4980_p1-3	bo	bo	[to]	marked
+4980_p1-3	Wo ie wo dzi na	Woiewodzina	[Woiewodzinę],	marked
+4980_p1-3	aia by	aiaby	[ażeby]	marked
+4980_p1-3	tego	tego	[zlego]	marked
+4980_p1-3	po żyl uż	pożyluż	[posylal]	marked
+4980_p1-3	ta, two,	ta,two,	[latwo],	marked
+4980_p1-3	iż	iż	[że]	marked
+4980_p1-3	kiey	kiey	[niey]	marked
+4980_p1-3	stę ni sie	stęnisie	[odpisać].	marked
+4980_p1-3	kur skie	kurskie	[Barskich]	marked
+4980_p1-3	ma iż	maiż	[masz]	marked
+4980_p1-3	kis	kis	[nich]	marked
+4980_p1-3	gdzie	gdzie	[gdyż]	marked
+4980_p1-3	woie wo Dla na	woiewoDlana	[Woiewodzina]	marked
+4980_p1-3	ty ta,	tyta,	[przesyla],	marked
+4980_p1-3	no nie wać	noniewać	[ponieważ]	marked
+4980_p1-3	wy sla	wysla	[wyszla]	marked
+4980_p1-3	Prc sto wdy	Prcstowdy	[Preszowskiey]	marked
+4980_p1-3	Po:	Po:	[JP]:	marked
+4980_p1-3	Po: ście ckie mu	Po:ścieckiemu	[Orze?]ckiemu	marked
+4980_p1-3	zka mlą	zkamlą	[ztamtąd],	marked
+4980_p1-3	wie by	wieby	[ażeby]	marked
+4980_p1-3	Re gi men tu	Regimentu	[Regimentarz],	marked
+4980_p1-3	Zdr żan sk	Zdrżansk	[Drezna]	marked
+4980_p1-3	sk	sk	#[]	unread
+4980_p1-3	scy gie,	scygie,	[drugie]	marked
+4980_p1-3	przy lo Żje	przyloŻje	[przylożyć]	marked
+4980_p1-3	Cier ne go	Ciernego	[Czernego]	marked
+4980_p1-3	Dla rzbi cki	Dlarzbicki	[Dzierzbicki]	marked
+4980_p1-3	sar nee kim	sarneekim	[Sarneckim]	marked
+4980_p1-3	czp	czp	[czym]	marked
+4980_p1-3	czy mi	czymi	[czyni]	marked
+4980_p1-3	Dzień bić ken	Dzieńbićken	[Dzierzbicka]	marked
+4980_p1-3	re la cyi	relacyi	[relacyą],	marked
+4980_p1-3	po nie wai	poniewai	[ponieważ]	marked
+4980_p1-3	ja	ja	[do]	marked
+4980_p1-3	męż	męż	[mąż]	marked
+4980_p1-3	pi ial	piial	[pisal]	marked
+4980_p1-3	ty,	ty,	[tym].	marked
+4980_p1-3	Jmpk	Jmpk	[Jmc].	marked
+4980_p1-3	do być	dobyć	[dobrych]	marked
+4980_p1-3	ko tu	kotu	[Kola]	marked
+4980_p1-3	nas szal ch	nasszalch	[Marszalek]	marked
+4980_p1-3	kon sy lion	konsylion	[Konsyliarz]	marked
+4980_p1-3	tak	tak	[także]	marked
+4980_p1-3	Mąż	Mąż	[Maij]	marked
+4980_p1-3	wią kolu	wiąkolu	[większa],	marked
+4980_p1-3	I	I	y	i/y
+4980_p1-3	Pom pu lu	Pompulu	[Pompusu]	marked
+4980_p1-3	roz wie dl	rozwiedl	[rozwiodlszy]	marked
+4980_p1-3	swo im	swoim	[swoią],	marked
+4980_p1-3	kto ne	ktone	[ktorą]	marked
+4980_p1-3	sko ricz	skoricz	[skończy],	marked
+4980_p1-3	Lu tak	Lutak	[zaraz]	marked
+4980_p1-3	czp	czp	[czym]	marked
+4980_p1-3	go:	go:	[JW]:	marked
+4980_p1-3	swo ie	swoie	[swoią]	marked
+4980_p1-3	kan da	kanda	[Bandą],	marked
+4980_p1-3	oś.	oś.	[etc].	marked
+4980_p1-3	ćto	ćto	[cito?]	marked
+4980_p1-3	Na io sty	Naiosty	[Starosty]	marked
+4980_p1-3	aż by	ażby	[ażeby]	marked
+4980_p1-3	gdzie	gdzie	[gdy]	marked
+4980_p1-3	gdzie za	gdzieza	[zaraz]	marked
+4980_p1-3	ma sza lka	maszalka	[marszalka],	marked
+4980_p1-3	lo tu	lotu	[Kola]	marked
+4980_p1-3	Ply ia by	Plyiaby	[przyięty];	marked
+4980_p1-3	Kra się	Krasię	[Krasińskiego]	marked
+4980_p1-3	ceit	ceit	[iest]	marked
+4980_p1-3	wty że	wtyże	[uslyszę]	marked
+4980_p1-3	da się ty	dasięty	[Sapiehy]	marked
+4980_p1-3	Re gi men tu	Regimentu	[Regimentarza]	marked
+4980_p1-3	moż	moż	[mogl]	marked
+4980_p1-3	sty ści	styści	[slyszeć],	marked
+4980_p1-3	ści Pyi	ściPyi	[gdyż]	marked
+4980_p1-3	prze ie dzie	przeiedzie	[przyieździe]	marked
+4980_p1-3	ia sza stry	iaszastry	[ieszcze]	marked
+4980_p1-3	stry	stry	[śmy]	marked
+4980_p1-3	na	na	[nic]	marked
+4980_p1-3	Do bą	Dobą	[Dobr].	marked
+4980_p4	Mąż	Mąż	[Maij],	marked
+4980_p4	gdzie	gdzie	[gdyż]	marked
+4980_p4	ma	ma	#	unread
+4980_p4	lub czte ry	lubcztery	[pultory]	marked
+4980_p4	się Im	sięIm	[siedm]	marked
+4980_p4	Ty się	Tysię	[Tysiąc]	marked
+4980_p4	nie	nie	[pięćset]	marked
+4980_p4	z	z	[y]	marked
+4980_p4	usi tucie	usitucie	[usiluie]	marked
+4980_p4	ma	ma	[mu]	marked
+4980_p4	zPa	zPa	[Prus]	marked
+4980_p4	opi nwa ny	opinwany	[ofiarowany]	marked
+4980_p4	zaś tok	zaśtok	[sobą].	marked
+4980_p4	pro wa dzi	prowadzi	[prowadzić]	marked
+4980_p4	Za wa	Zawa	[dawać],	marked
+4980_p4	mo ni	moni	[mowi]	marked
+4980_p4	nie lu	nielu	[wielu],	marked
+4980_p4	Nie	Nie	[Xże]	marked
+4980_p4	da dzi uń	dadziuń	[Radziwil]	marked
+4980_p4	mię	mię	[nie]	marked
+4980_p4	ie	ie	[iuż]	marked
+4980_p4	Pre ten tow	Pretentow	[Prezentow]	marked
+4980_p4	d sloz pod	dslozpod	[odstąpil]	marked
+4980_p4	Tur kiey	Turkiey	[Funkcyi],	marked
+4980_p4	nić	nić	[nie]	marked
+4980_p4	do cze kas usty	doczekasusty	[doczekawszy]	marked
+4980_p4	ie	ie	[się]	marked
+4980_p4	gno gda	gnogda	[mogla]	marked
+4980_p4	su	su	[się]	marked
+4980_p4	ura zie	urazie	[urazić]	marked
+4980_p4	sta	sta	[y]	marked
+4980_p4	sta te- res som	state-ressom	[interessom]	marked
+4980_p4	mie	mie	[nie]	marked
+4980_p4	do som apri	dosomapri	[dopomagać],	marked
+4980_p4	cly lira	clylira	[czyli]	marked
+4980_p4	lira czy	liraczy	[raczey]	marked
+4980_p4			[Sze?]	added
+4980_p4	lo	lo	[to]	marked
+4980_p4	icie	icie	[iest]	marked
+4980_p4	Wo ie wodzi ny	Woiewodziny	[Woiewodzinie]	marked
+4980_p4			[y]	added
+4980_p4	Pa w stwa	Pawstwa	[Państwa]	marked
+4980_p4	zde mi	zdemi	[temi]	marked
+4980_p4	se	se	[com]	marked
+4980_p4	na mie rus	namierus	[namienil]	marked
+4980_p4	wi	wi	[y]	marked
+4980_p4	wi ne mi	winemi	[innemi]	marked
+4980_p4	ale dla	aledla	[ale?/cale]	marked
+4980_p4	dla ro son	dlaroson	[Starostą]	marked
+4980_p4	Od urad orali.	Oduradorali.	[oświadczal].	marked

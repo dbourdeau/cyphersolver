@@ -250,6 +250,99 @@
     "image_quality": "good",
     "notes": "Six ledger pages checked on the images, four words and one date heading corrected. Count includes headings, padding words and the [n] numbering of the book words."
    }
+  },
+  {
+   "id": "sheldon-415-0403",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, M504 roll 415, NAID 295701063, frames 0403-0404",
+   "date": "16 Jan 1865",
+   "year": 1865,
+   "country": "United States",
+   "route": "Fort Monroe -> City Point, Virginia",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "NARA M504 roll 415 frames 0403-0404 preserve the transmitted/received route-cipher witness (Native 10x8 grid + 10 blind words) of the already-untransposed and already-decoded ledger telegram in Huntington Library mssEC 25, Page 329 #3 (targets/eckert1862/decoded/mssEC25.txt, lines 9367-9378). Retained here explicitly as the NARA M504 received witness of that existing target, without claiming a new reading on 415-0403."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 79,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addition_2026-12-30/transcription/415-0403.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scans of M504 roll 415, frames 0403-0404",
+    "image_quality": "good",
+    "notes": "Two separate AI transcriptions (second blind without key; work/readers.tsv). 90 cipher words (80 grid words + 10 blinds); route indicator Native excluded."
+   }
+  },
+  {
+   "id": "sheldon-415-0363",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, M504 roll 415, NAID 295701063, frame 0363",
+   "date": "6-7 Apr 1865",
+   "year": 1865,
+   "country": "United States",
+   "route": "Norfolk via Fort Monroe -> Headquarters in Field, Virginia",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Stamped 'Deciphered--S.' in 1865, but no clear copy is filed on M504 roll 415 and no printed text was found in web searches or the Huntington Eckert ledgers."
+   },
+   "length": {
+    "tokens": 72,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addition_2026-12-30/transcription/415-0363.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan of M504 roll 415, frame 0363",
+    "image_quality": "good",
+    "notes": "Two separate AI transcriptions (second blind without key; work/readers.tsv). 72 cipher words (63 grid words + 9 blinds); route indicator Local excluded."
+   }
+  },
+  {
+   "id": "sheldon-415-0362",
+   "read": "read",
+   "shelfmark": "National Archives (US), RG 107, M504 roll 415, NAID 295701063, frame 0362",
+   "date": "15 May 1865",
+   "year": 1865,
+   "country": "United States",
+   "route": "Fort Monroe -> Richmond / Washington",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy filed on M504 roll 415 and no printed text found in web searches or the Huntington Eckert ledgers."
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 36,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addition_2026-12-30/transcription/415-0362.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA catalog JPEG scan of M504 roll 415, frame 0362",
+    "image_quality": "fair",
+    "notes": "Two separate AI transcriptions (second blind without key; work/readers.tsv). 36 cipher words (27 grid words + 9 blinds); route indicator Kind excluded."
+   }
   }
  ],
  "system": {
@@ -614,6 +707,12 @@
    ],
    "what": "PR #4478 (Brice Dudout with Claude): code words of ledger mssEC 23 aligned with 76 telegrams in print. First measurement 144 of 202 places (71.3%), below the mark; second 156 of 161. A 29-word field cipher of June 1863 rebuilt: 43 of 45 places right on pages kept back. Of 24 entries with no printed text found, 17 read and 5 read in part (code words only).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents (addition_2026-12-30/): three Fort Monroe route-cipher telegrams on NARA M504 roll 415 (frames 0403-0404, 0363, 0362; 198 cipher words, 50 Book No. 1 code words) transcribed twice (second blind) and read with known key (Union Cipher Book No. 1, mssEC 43). Frames 0363 (McCallum to Grant, 6-7 Apr 1865) and 0362 (Brewerton to Halleck, 15 May 1865) are newly read; 415-0403 is the NARA M504 received route-cipher witness of existing mssEC 25 p. 329 no. 3.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -623,7 +722,7 @@
    "notes": "No key was recovered from the ciphertext: the code-word values come from the period cipher books (Nos. 1, 2 and 9) and printed parallels (No. 10 and the 1862 words), so there is no fitted key to test against chance. The rebuilt No. 10 table was tested on 31 telegrams kept back whole: 213 of 215 comparable values right, shuffled table 1.6% on average (addition_2026-12-22/test_held_out.tsv; frozen in our own log, not registered)."
   },
   "method": "read after matching with key from external sources",
-  "method_basis": "Message-specific surviving book matches: existing No.9 for T1-T11, matched No.2 for U1 and pp9-10, known No.1 for U2. No. 10 has no surviving copy known to us: its table was rebuilt from ledger telegrams that are also printed in clear (22 Dec 2026) and tested once on telegrams kept back. 1862 words of that date rest on clerks' glosses in McClellan's telegram books and on printed parallels. Most ledgers remain open.",
+  "method_basis": "Message-specific surviving book matches: existing No.9 for T1-T11, matched No.2 for U1 and pp9-10, known No.1 for U2. No. 10 has no surviving copy known to us: its table was rebuilt from ledger telegrams that are also printed in clear (22 Dec 2026) and tested once on telegrams kept back. 1862 words of that date rest on clerks' glosses in McClellan's telegram books and on printed parallels. Most ledgers remain open. On 30 Dec 2026 (addition_2026-12-30/), three Fort Monroe route-cipher telegrams from NARA M504 roll 415 were read with the known Book No. 1 key (method: read with known key).",
   "contribution": [
    "transcription"
   ],
@@ -777,6 +876,20 @@
     "role": "key or decipherment used",
     "date": "2026-12-27",
     "note": "Brice Dudout with Claude: field cipher of June 1863 (29 words) rebuilt from printed telegrams of mssEC 23, and 24 entries with no printed text found (PR #4478)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "covers": "NARA M504 roll 415 frames 0363 and 0362 (McCallum to Grant; Brewerton to Halleck)",
+    "note": "Andrew Beling, with AI agents: two Fort Monroe Book No. 1 route-cipher telegrams transcribed twice (second blind) and read with known key (addition_2026-12-30/); 415-0403 is excluded from this credit as the NARA M504 route-cipher witness of mssEC 25 p. 329 no. 3."
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "covers": "NARA M504 roll 415 frames 0403-0404 (Robinett to Bowers)",
+    "note": "Andrew Beling, with AI agents: NARA M504 received route-cipher witness (Native 10x8 grid) of existing mssEC 25 p. 329 no. 3, transcribed twice (second blind) and decoded with known Book No. 1 key (addition_2026-12-30/)."
    }
   ],
   "texts": [
@@ -974,6 +1087,48 @@
     },
     "summary": "War Department telegrams of early Reconstruction: Sheridan on the Rio Grande and at New Orleans, the suspected slaver Virgin in May 1866, the Memphis election of August 1867, the removal of state officers in Louisiana, Treasury inquiries at New Orleans.",
     "note": "Share over code words only: 2,734 of 2,736. reading.md is the literal decode, reading_plain.md writes out the clerks' split words and puns. One six-word service telegram is under 0.95. Reading grade left to a reviewer."
+   },
+   {
+    "doc": "sheldon-415-0403", "reading_review": {"grade": "A", "by": "PR review of #5280 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "90 of 90 words, whole connected telegram"},
+    "label": "415-0403: Capt. H. C. Robinett to Lt. Col. T. S. Bowers, 1865-01-16",
+    "transcription": "addition_2026-12-30/transcription/415-0403.txt",
+    "decryption": "addition_2026-12-30/decryption/415-0403.txt",
+    "reading": "addition_2026-12-30/reading/415-0403.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 90,
+    "holes": 0,
+    "summary": "NARA M504 received route-cipher witness (Native 10x8 grid) of existing targets/eckert1862/decoded/mssEC25.txt (Page 329 #3; no new reading claimed): Capt. H. C. Robinett reports from Fort Monroe that the steamer Elizabeth City leaves at 12 o'clock and that transport captains returning from the Wilmington expedition report all forces safely landed on Friday (13 Jan) with skirmishing about Fort Fisher, supposing it already in Union possession.",
+    "note": "Method: read with known key (Cipher Book No. 1, mssEC 43). NARA M504 received route-cipher witness (Native 10x8 grid + 10 blinds) of existing mssEC 25 p. 329 no. 3 (no new reading claimed). 90 of 90 cipher words placed and decoded (strictest image-only count counting telegraphic initial slip V: 89/90 = 98.9%)."
+   },
+   {
+    "doc": "sheldon-415-0363", "reading_review": {"grade": "A", "by": "PR review of #5280 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "72 of 72 words, whole connected telegram"},
+    "label": "415-0363: Bvt. Brig. Gen. D. C. McCallum to Lt. Gen. U. S. Grant, 1865-04-06/07",
+    "transcription": "addition_2026-12-30/transcription/415-0363.txt",
+    "decryption": "addition_2026-12-30/decryption/415-0363.txt",
+    "reading": "addition_2026-12-30/reading/415-0363.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 72,
+    "holes": 0,
+    "summary": "Bvt. Brig. Gen. D. C. McCallum wires Grant from Norfolk via Fort Monroe that Sherman directed him on Monday (3 Apr, before Richmond's fall was known at Goldsboro) to furnish rolling stock and restore the Seaboard and Roanoke Railroad to Weldon with Grant's approval, and asks whether to proceed.",
+    "note": "Method: read with known key (Cipher Book No. 1, mssEC 43). 72 of 72 cipher words placed and decoded (Local 9x7 grid + 9 blinds; blind first-choice image-only count before normalizing banden, pesant, and overwritten unity: 69/72 = 95.8%)."
+   },
+   {
+    "doc": "sheldon-415-0362", "reading_review": {"grade": "A", "by": "PR review of #5280 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "36 of 36 words, whole connected telegram"},
+    "label": "415-0362: Col. Henry Brewerton to Maj. Gen. H. W. Halleck, 1865-05-15",
+    "transcription": "addition_2026-12-30/transcription/415-0362.txt",
+    "decryption": "addition_2026-12-30/decryption/415-0362.txt",
+    "reading": "addition_2026-12-30/reading/415-0362.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 36,
+    "holes": 0,
+    "summary": "Col. Henry Brewerton, Superintending Engineer at Fort Monroe, reports to Maj. Gen. H. W. Halleck at 4:30 p.m. that ten casemates at Fort Monroe will be prepared without delay, four days before Jefferson Davis's arrival there.",
+    "note": "Method: read with known key (Cipher Book No. 1, mssEC 43). 36 of 36 cipher words placed and decoded (Kind 9x3 grid + 9 blinds; blind first-choice image-only count: 36/36 = 100.0%)."
    }
   ],
   "key_file": [
@@ -986,7 +1141,8 @@
    "addition_2026-12-22/hours_book10.tsv",
    "addition_2026-12-22/key_book9_plum_words.tsv",
    "addition_2026-12-22/key_1862_additions.tsv",
-   "addition_2026-12-23/cle/key_book5_mssEC51.tsv"
+   "addition_2026-12-23/cle/key_book5_mssEC51.tsv",
+   "addition_2026-12-30/key.tsv"
   ],
   "provenance": "mixed"
  }

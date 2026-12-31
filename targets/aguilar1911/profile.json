@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "aguilar1911",
+ "title": "J. M. Aguilar, Monterrey, to Francisco I. Madero, 1 June 1911",
+ "documents": [
+  {
+   "id": "Ms.M/T.1921 c.18",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de México (UNAM), Archivo Francisco I. Madero, Ms.M/T.1921 c.18",
+   "date": "1911-06-01",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Monterrey -> El Paso, Texas",
+   "places": {
+    "from": "Monterrey",
+    "to": "El Paso, Texas"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 69,
+    "distinct": 24,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000077204",
+    "image_quality": "poor",
+    "notes": "Copied by the contributor's agent from the library's large scan. Compared with the scan in the review by an AI agent: faint: it agrees as far as it can be made out. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift of 4 on an alphabet of 26 letters.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. The contributor searched this repository; the review made a short web search on 30 December 2026. The printed letters of Madero for 1911 were not seen.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Tarruck Wheeler directed the work and posted it; the model copied the sheets, found the key and read them. No person has checked the text.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Claude (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Contributor: every shift on 128 alphabets; the best one gives Spanish.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Repeated in the review by script: 0 of 7 cipher words straight from the key, 0 more from a clear text of the time, 7 holes.",
+   "result": "worked"
+  },
+  {"date": "2026-12-30", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 69 tokens, 24 types, es-modern order 4: reading -4.372 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-30", "model": "es-modern", "file": "validation.tsv", "tokens": 69, "types": 24, "tokens_per_type": 2.88, "score": -4.372, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -4.372; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor worked the shift out from the cipher words themselves. The clear words around them helped to choose between alphabets.",
+  "key_file": "key.tsv",
+  "key_evidence": "By the contributor's report, every shift was tried on 128 alphabets (with and without k, v, w, ñ, ll, ch and rr), and this one fits best. The review ran the key over the signs and got the same words.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["historical consistency"],
+  "fraction_read": 0.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 0 of 7 cipher words; 0 straight from the key, 0 more from a clear text of the time, 7 holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "the find, the copy, the key and the reading. With Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5461"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "transcription",
+    "date": "2026-12-30",
+    "note": "Copies of the telegrams.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5461"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "Ms.M/T.1921 c.18",
+    "label": "1 June 1911, Aguilar to Madero: a demonstration broken up",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "## 1 June 1911, Aguilar to Madero: a demonstration broken up",
+    "translation": "translation.md",
+    "summary": "The governor and the mayor had a demonstration of more than two thousand workers broken up.",
+    "cipher_words": 7,
+    "holes": 7,
+    "read_share": 0.0,
+    "note": "0 of 7 cipher words straight from the key, 0 more from a clear text of the time, 7 holes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5461 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "No cipher word is exact."
+    }
+   }
+  ],
+  "notes": "No image in the repository; the scans are linked.",
+  "gaps": [
+   {
+    "item": "Ms.M/T.1921 c.18: Gobernador, alcalde, manifestación, maderista, diputados, corralistas, exaltados",
+    "blocker": "illegible",
+    "detail": "The slips stand on the only sheet known; the sender's form or a clear copy would settle them."
+   }
+  ]
+ }
+}

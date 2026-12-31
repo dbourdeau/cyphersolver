@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "bazaine1866",
+ "title": "Bazaine and Castelnau to Napoleon III, Mexico, 3 December 1866",
+ "documents": [
+  {
+   "id": "1866-12-03",
+   "read": "not read",
+   "shelfmark": "US National Archives, telegrams of the military headquarters at New Orleans, 1864-69 (Fishel 1958, photographs pp. 21-23)",
+   "date": "3 Dec 1866",
+   "year": 1866,
+   "country": "France",
+   "route": "Mexico -> Paris, by New Orleans",
+   "places": {
+    "from": "Mexico City",
+    "to": "Paris"
+   },
+   "language": "fr",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Niox 1874, p. 659; Girard 1930, pp. 117-118",
+    "partial": false
+   },
+   "length": {
+    "tokens": 85,
+    "distinct": 81,
+    "unit": "code groups",
+    "measured": true,
+    "file": "groups.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Photographs in Fishel 1958",
+    "image_quality": "fair",
+    "notes": "Numbers stand in words and in figures; two places disagree."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Numeric code, numbers 3 to 2324, mostly one number for one word.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 81,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 65,
+   "kinds": [
+    "common words",
+    "names",
+    "places"
+   ],
+   "unread_groups": 16
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "notes": "Four words seem to have two numbers; not certain."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Clear text: Niox 1874, Girard 1930. Matching of text and numbers: NSA Technical Journal, July 1958, pp. 109-110 (cited there, not seen).",
+   "found": "during attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Chose the topic, downloaded the NSA paper and the Grant volume.",
+  "tools": [
+   "make_key.py",
+   "shuffle_test.py",
+   "cycles.py",
+   "structure.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Pages 1 and 5 from Fishel's CIA article, then all five pages from his 1958 NSA article.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "prediction",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Values from pages 1 and 5 looked for on pages 2 to 4: devant, aux and Mexique came back in the right places; etre, la, peut and on did not.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "Niox 1874, p. 659 has a shorter French text that fits the end of the message; Gaulot cites other coded telegrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Shuffled number orders against the 1930 text: 2 of 3,000 as good. Niox as printed: 799 of 3,000. Niox with aux: 0 of 3,000.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Alphabetical order in the code book, by simple rules or repeated alphabets.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The two codes of 1859 in targets/eugenie1859.",
+   "result": "ruled out"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Numbers matched to the French text printed in 1874 and 1930.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.541,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "key.tsv, level A only, 46 of 85 numbers",
+  "fraction_read_unit": "tokens",
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "chikchikchak",
+    "role": "solution",
+    "note": "transcription and partial key",
+    "date": "2026-12-30"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "16 numbers on pages 3 and 4 (1521 ... 919)",
+    "blocker": "no-key-material",
+    "detail": "More numbers than words; none occurs elsewhere."
+   },
+   {
+    "item": "23 probable values",
+    "blocker": "no-key-material",
+    "detail": "The count fits only if some words share a number."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1866-12-03",
+    "transcription": "groups.tsv",
+    "decryption": "decode.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "contemporary": "texts/niox1874.txt",
+    "state": "decoded, not read",
+    "language": "fr",
+    "summary": "Bazaine and Castelnau tell Napoleon III that Maximilian seems to want to stay, ask for ships for the evacuation in March 1867, and report on the Campbell and Sherman mission.",
+    "read_share": 0.541,
+    "cipher_words": 85,
+    "holes": 39
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}

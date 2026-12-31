@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "DECODE R3688 crop IMG_R3688_I22625_P2 (p21_signs.txt)",
     "image_quality": "good",
-    "notes": "194 signs measured with _check_profile.py --measure --drop-first (lines labelled L0-L7); 191 with an established value. A first count of 167 skipped line 6, which opens with the sign '='."
+    "notes": "194 signs measured with _check_profile.py --measure --drop-first (lines labelled L0-L7); 191 with an established value. A first count of 167 skipped line 6, which opens with the sign '='. 31 Dec 2026: all 194 have a value; the three open signs of line 7 are nulls, skipped by the decipherer of 22 June."
    }
   },
   {
@@ -52,14 +52,14 @@
     "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 420,
     "unit": "symbols"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Gallica fr. 3078 pp. 25-27",
     "image_quality": "fair",
-    "notes": "Used only to align signs with the interlinear reading to re-derive the key."
+    "notes": "Pages 1-2 transcribed 14 Nov 2026 (252 signs), page 3 on 31 Dec 2026 (168 signs), with the decipherer's interlinear in view; not checked by a person."
    }
   },
   {
@@ -81,14 +81,14 @@
     "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 2243,
     "unit": "symbols"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Gallica fr. 3078 pp. 113-117",
-    "image_quality": "fair",
-    "notes": "Only the first cipher lines of p. 113 read sign by sign, as an independent check."
+    "image_quality": "good",
+    "notes": "31 Dec 2026: all the cipher of the four pages. One AI pass, with Le Grand's text at hand; not checked by a person."
    }
   },
   {
@@ -106,17 +106,18 @@
      "printed edition",
      "separate collection"
     ],
-    "source": "Le Grand, Histoire du divorce III (1688) pp. 333 ff.; L&P IV 5742; deciphered copy Clair. 329 f. 139 (Tomokiyo)",
+    "source": "Le Grand, Histoire du divorce III (1688) pp. 333 ff.; L&P IV 5742 (summary, names Norfolk)",
     "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 842,
     "unit": "symbols"
    },
    "transcription": {
-    "by": "published",
-    "source": "Le Grand, Histoire du divorce III (1688) pp. 333 ff.; L&P IV 5742; deciphered copy Clair. 329 f. 139 (Tomokiyo)",
-    "notes": "Sibling found on DECODE 9 Oct 2026; identified, not transcribed."
+    "by": "llm from images",
+    "source": "Gallica btv1b9059870w views 111-113; 18 signs from the copy Clair. 329 f. 139 (btv1b9000762t views 125-126)",
+    "image_quality": "good",
+    "notes": "31 Dec 2026. One AI pass, with the printed text at hand; not checked by a person."
    }
   },
   {
@@ -127,7 +128,7 @@
    "country": "France",
    "route": "London -> France (Montmorency)",
    "language": "French",
-   "pages": "unknown",
+   "pages": 3,
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
@@ -141,9 +142,10 @@
     "unit": "symbols"
    },
    "transcription": {
-    "by": "published",
-    "source": "Scheurer t. I (1969) pp. 111-112 prints the opening that Le Grand 1688 and L&P call undeciphered",
-    "notes": "Leaf not seen: Gallica 403 to scripts."
+    "by": "llm from images",
+    "source": "Gallica btv1b90599952 views 259-261",
+    "image_quality": "good",
+    "notes": "23 Oct 2026; 14 Nov 2026 (Dudout); 42 lines revised 31 Dec 2026. Not checked by a person."
    }
   }
  ],
@@ -179,7 +181,7 @@
   },
   "key_order": "random",
   "word_division": "none",
-  "doubled_letters": "unknown",
+  "doubled_letters": "yes: one sign each for ff, ll, mm, nn, rr, ss, uu (and pp, one place)",
   "sibling_key": "Tomokiyo's table of Bayonne's cipher (from Clair. 333, June 1530) and Friedmann's reconstruction (NAF 4206, not seen); Tomokiyo's table used and extended.",
   "notes": "No k/v/w; u = v. Max homophones from the NOTES table (a has five signs, s and u/v four). unread_groups = three signs on p. 21 not seen on pp. 25-27. key_order 'random' is inferred from the sign table, not stated in NOTES."
  },
@@ -292,17 +294,98 @@
    "what": "Split under the one-key rule (George Lasry, 14 Oct 2026): fr. 3077 no. 23 (28 Oct 1528) is in du Bellay's first cipher (Bourrilly 1905; Lasry 2022) and is now dubellay1528; this entry keeps Bayonne's cipher of 1529. Credits for Bourrilly (1528 key) and Lasry (1528 cipher) moved to dubellay1528.",
    "result": "worked"
   },
-  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): 16 June: p21_signs.txt + texts/16jun1529_decryption.md (copied from p21_transcription.md/NOTES); 22 June, 30 June, 17 Oct: Le Grand 1688 OCR in ref/; 17 Oct partial sign transcription copied from NOTES section 5; 22 Oct: Scheurer 1969 linked; key_file key_p21.tsv. No ciphertext transcription for 22 June, 30 June, 22 Oct.", "result": "partial"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Reading audit, per-document pass (George Lasry's sentence test): for 22 Oct 1529 the repository has only Le Grand's clear part; the ciphered opening is Scheurer's (snippets). Relabelled decoded, not read; class already solved kept (in print).", "result": "partial", "technique": ["language-model scoring", "statistical test"]},
-  {"date": "2026-10-23", "kind": "access", "what": "fr. 3005 identified as Gallica ark btv1b90599952 (Tomokiyo's francis.htm link); folio numbers read on the canvas corners (259 = f. 165r, 260 = f. 165v, 261 = f. 166r); full-resolution leaves fetched through openapi.bnf.fr IIIF. Neighbouring leaves (canvases 255-266) checked: no decipherment.", "result": "worked"},
-  {"date": "2026-10-23", "kind": "transcription", "what": "Ciphered opening (34 + 35 + 5 lines) read sign by sign on native-resolution strips (research/reading_audit/b26_strips.py) with key_p21.tsv and Tomokiyo's table; value transcription texts/22oct1529_transcription.txt; sign values beyond the key in texts/22oct1529_corrections.tsv (adopted: cup = a, barred cup = s, ƕ = f, tall ϙ = m, barred triangle = l, x on a stem = e; confirmed R = faict, V = bien, 4 = madame; sense only, flagged: ꝑ and ℋ = the two Kings).", "result": "partial", "technique": ["key matching", "contextual inference"]},
-  {"date": "2026-10-23", "kind": "verification", "what": "First lines agree with Scheurer's snippets word for word (la ou je vouldroye ... seul feal; maint tour de corde); 'si le roy et madame ne l'aydent' matches Le Grand's 17 Oct letter. Reading body scored (b17_score.py, fr): 0.513 (20/39), explicit holes 0.692 (27/39); the last two paragraphs do not build sentences. Kept decoded, not read; 10 letters rest on look-alike alternates.", "result": "partial", "technique": ["language-model scoring"]},
-  {"date": "2026-10-23", "kind": "verification", "what": "Consistency pass (cl): outcome.texts summary reworded for docs/_check_terms.py (outcome words 'read', 'undeciphered', 'unsolved' replaced by what happened: deciphered, given a value, transcribed, no decipherment known); facts unchanged.", "result": "worked", "technique": ["statistical test"]},
-  {"date": "2026-11-14", "kind": "verification", "technique": ["statistical test"], "what": "Brice Dudout (Claude Opus 5.5): (1) independent decoder (verify_dudout_20261114.py, reads key_p21.tsv and p21_signs.txt only): 194 sign tokens, 191 agree with their labels, 3 not in the key (line 7); the decoded letters (216) all occur in order in texts/16jun1529_decryption.md, which adds v in 'trouvez' (signs: trouez), the second l in 'allée' (alee), 'ue' after the que sign, and 'a le' at the end. On the Gallica image (fr. 3078 p. 21) the smudged line-7 sign is the a cup: the cipher has 'sera', only 'le' is not enciphered. (2) 22 Oct 1529, Gallica ff. 165v-166r re-read on f. 165v ll. 24-25, 29-30 and f. 166r ll. 1-2: three shapes kept apart (slanted-foot cross = e; closed q-head on a crossed stem = t; hooked stem = s, so the 't / s conflicting' row is two signs); 'saichant ne consentent de ceste reques[t]e suz payne', 'la fureur de ses enemys qui luy ont ainsi tranportes', 'si avant des deux', 'vous en'. Reading, translation, transcription and corrections.tsv updated; v10_relabel share on the reading 0.913 -> 0.922 (the entry has no reading field, so v10 scores ref/legrand3_p330_400.txt at 1.0). Stays decoded, not read.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "verification", "technique": ["statistical test"], "what": "Project check of PR #572 (Brice Dudout): his p. 21 decoder re-run (194 tokens, 191 agree with their label, 216 decoded letters all in order in the decryption). p. 21 line 7 looked at on Gallica f21 at full size: a small rounded sign under a blot after ω ⊡, consistent with the a cup; 'sera [le] Roy' adopted in texts/16jun1529_decryption.md, p21_transcription.md and p21_signs.txt. 22 Oct 1529: his new readings checked against the files (the twelve signs of v25 as first transcribed decode to t-e-r-e-q-u-e-s-e-s-u-z with key_p21.tsv); canvas 260 fetched, the three look-alike shapes not told apart again here. v10_relabel.share on texts/22oct1529_reading.md 0.913 -> 0.922 reproduced; the entry stays decoded, not read. Page and NOTES gaps updated.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "verification", "what": "Round 13 claims review: p21_signs.txt recounted after the smudged sign of line 7 was adopted as a. 194 signs, 192 with a value (two =?? tokens left, both in line 7; the probable null counted as a value, as before); fraction_read 0.985 -> 0.99. Page blockquote brought into line with texts/16jun1529_decryption.md (sera [le] Roy).", "result": "worked"},
-  {"date": "2026-11-14", "kind": "transcription", "what": "Full-texts audit (section I), 22 June 1529: no transcription of the cipher in the folder or on DECODE R3689 (no transcription or attachment; full-size images need a login). Fetched Gallica views 25-27 of btv1b9060311s from openapi.bnf.fr (IIIF) and transcribed the cipher passages of the first two pages sign by sign on native-resolution strips, with the decipherer's interlinear in view: 16 lines, 252 signs (texts/22jun1529_transcription.txt); each line decodes with key_p21.tsv and the NOTES table to the word written above it. The nine cipher lines of the third page (view 27) were looked at but not transcribed in this session. Single AI transcription, not checked by a person; diamond-and-cross signs follow the gloss where the shape did not decide.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "access", "what": "Full-texts audit (section I), 30 June 1529 (fr. 3040 f. 68, DECODE R4229): tried to reach the cipher for a transcription. The folder holds none; DECODE R4229 has no transcription or attachment and returns the 'Insufficient permissions to see the full image' placeholder without a login; the Gallica ark of fr. 3040 is not in the repository, Gallica's SRU search answered 403 and a web search did not return it. Recorded transcription_missing; nothing transcribed.", "result": "failed"}
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): 16 June: p21_signs.txt + texts/16jun1529_decryption.md (copied from p21_transcription.md/NOTES); 22 June, 30 June, 17 Oct: Le Grand 1688 OCR in ref/; 17 Oct partial sign transcription copied from NOTES section 5; 22 Oct: Scheurer 1969 linked; key_file key_p21.tsv. No ciphertext transcription for 22 June, 30 June, 22 Oct.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "what": "Reading audit, per-document pass (George Lasry's sentence test): for 22 Oct 1529 the repository has only Le Grand's clear part; the ciphered opening is Scheurer's (snippets). Relabelled decoded, not read; class already solved kept (in print).",
+   "result": "partial",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "access",
+   "what": "fr. 3005 identified as Gallica ark btv1b90599952 (Tomokiyo's francis.htm link); folio numbers read on the canvas corners (259 = f. 165r, 260 = f. 165v, 261 = f. 166r); full-resolution leaves fetched through openapi.bnf.fr IIIF. Neighbouring leaves (canvases 255-266) checked: no decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "transcription",
+   "what": "Ciphered opening (34 + 35 + 5 lines) read sign by sign on native-resolution strips (research/reading_audit/b26_strips.py) with key_p21.tsv and Tomokiyo's table; value transcription texts/22oct1529_transcription.txt; sign values beyond the key in texts/22oct1529_corrections.tsv (adopted: cup = a, barred cup = s, ƕ = f, tall ϙ = m, barred triangle = l, x on a stem = e; confirmed R = faict, V = bien, 4 = madame; sense only, flagged: ꝑ and ℋ = the two Kings).",
+   "result": "partial",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "verification",
+   "what": "First lines agree with Scheurer's snippets word for word (la ou je vouldroye ... seul feal; maint tour de corde); 'si le roy et madame ne l'aydent' matches Le Grand's 17 Oct letter. Reading body scored (b17_score.py, fr): 0.513 (20/39), explicit holes 0.692 (27/39); the last two paragraphs do not build sentences. Kept decoded, not read; 10 letters rest on look-alike alternates.",
+   "result": "partial",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "verification",
+   "what": "Consistency pass (cl): outcome.texts summary reworded for docs/_check_terms.py (outcome words 'read', 'undeciphered', 'unsolved' replaced by what happened: deciphered, given a value, transcribed, no decipherment known); facts unchanged.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout (Claude Opus 5.5): (1) independent decoder (verify_dudout_20261114.py, reads key_p21.tsv and p21_signs.txt only): 194 sign tokens, 191 agree with their labels, 3 not in the key (line 7); the decoded letters (216) all occur in order in texts/16jun1529_decryption.md, which adds v in 'trouvez' (signs: trouez), the second l in 'allée' (alee), 'ue' after the que sign, and 'a le' at the end. On the Gallica image (fr. 3078 p. 21) the smudged line-7 sign is the a cup: the cipher has 'sera', only 'le' is not enciphered. (2) 22 Oct 1529, Gallica ff. 165v-166r re-read on f. 165v ll. 24-25, 29-30 and f. 166r ll. 1-2: three shapes kept apart (slanted-foot cross = e; closed q-head on a crossed stem = t; hooked stem = s, so the 't / s conflicting' row is two signs); 'saichant ne consentent de ceste reques[t]e suz payne', 'la fureur de ses enemys qui luy ont ainsi tranportes', 'si avant des deux', 'vous en'. Reading, translation, transcription and corrections.tsv updated; v10_relabel share on the reading 0.913 -> 0.922 (the entry has no reading field, so v10 scores ref/legrand3_p330_400.txt at 1.0). Stays decoded, not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Project check of PR #572 (Brice Dudout): his p. 21 decoder re-run (194 tokens, 191 agree with their label, 216 decoded letters all in order in the decryption). p. 21 line 7 looked at on Gallica f21 at full size: a small rounded sign under a blot after ω ⊡, consistent with the a cup; 'sera [le] Roy' adopted in texts/16jun1529_decryption.md, p21_transcription.md and p21_signs.txt. 22 Oct 1529: his new readings checked against the files (the twelve signs of v25 as first transcribed decode to t-e-r-e-q-u-e-s-e-s-u-z with key_p21.tsv); canvas 260 fetched, the three look-alike shapes not told apart again here. v10_relabel.share on texts/22oct1529_reading.md 0.913 -> 0.922 reproduced; the entry stays decoded, not read. Page and NOTES gaps updated.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "what": "Round 13 claims review: p21_signs.txt recounted after the smudged sign of line 7 was adopted as a. 194 signs, 192 with a value (two =?? tokens left, both in line 7; the probable null counted as a value, as before); fraction_read 0.985 -> 0.99. Page blockquote brought into line with texts/16jun1529_decryption.md (sera [le] Roy).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "transcription",
+   "what": "Full-texts audit (section I), 22 June 1529: no transcription of the cipher in the folder or on DECODE R3689 (no transcription or attachment; full-size images need a login). Fetched Gallica views 25-27 of btv1b9060311s from openapi.bnf.fr (IIIF) and transcribed the cipher passages of the first two pages sign by sign on native-resolution strips, with the decipherer's interlinear in view: 16 lines, 252 signs (texts/22jun1529_transcription.txt); each line decodes with key_p21.tsv and the NOTES table to the word written above it. The nine cipher lines of the third page (view 27) were looked at but not transcribed in this session. Single AI transcription, not checked by a person; diamond-and-cross signs follow the gloss where the shape did not decide.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "access",
+   "what": "Full-texts audit (section I), 30 June 1529 (fr. 3040 f. 68, DECODE R4229): tried to reach the cipher for a transcription. The folder holds none; DECODE R4229 has no transcription or attachment and returns the 'Insufficient permissions to see the full image' placeholder without a login; the Gallica ark of fr. 3040 is not in the repository, Gallica's SRU search answered 403 and a web search did not return it. Recorded transcription_missing; nothing transcribed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "transcription",
+   "what": "30 June 1529 (fr. 3040 f. 68, Gallica btv1b9059870w views 110-113) transcribed sign by sign, 842 signs; the 18 hidden in the binding taken from the sign-by-sign copy Clair. 329 f. 139. 22 Oct 1529 opening revised on the images: 0.922 -> 0.981 (chikchikchak, Claude Opus 5.6).",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "method": "read from existing decipherment",
@@ -313,15 +396,15 @@
    "transcription"
   ],
   "class": "already solved",
-  "fraction_read": 0.99,
+  "fraction_read": 1.0,
   "grades": "unknown",
   "verification": [
    "contemporary decipherment",
    "independent clear copy"
   ],
-  "notes": "16 June 1529 block: 194 signs, 192 with an established value (99.0%; 191 of 194, 98.5%, before the smudged sign of line 7 was taken as the a cup on 14 Nov 2026), all plaintext words read and matching Scheurer; in line 7 two signs have no value and one is a probable null. Catalogue item found already solved; R4229 (30 June 1529) also in print. Open question: the boxed cross is 'madame Marguerite' on p. 21 (Scheurer) but lined up with 'le Cardinal' on p. 113; one sign or two not settled. 22 Oct 2026, reading audit: the 22 Oct 1529 entry is decoded, not read (its ciphered opening is not in the repository); class kept: Scheurer prints it.",
+  "notes": "16 June 1529 block: 194 signs, all with an established value since 31 Dec 2026 (192 on 14 Nov 2026), all plaintext words read and matching Scheurer; three signs of line 7 are nulls, which the 22 June interlinear skips. Catalogue item found already solved; R4229 (30 June 1529) also in print. The boxed cross with loops of p. 21 ('madame Marguerite', Scheurer) and the box on a crossed stem of p. 113 ('le Cardinal') are two different signs (seen side by side, 31 Dec 2026). 22 Oct 2026, reading audit: the 22 Oct 1529 entry is decoded, not read (its ciphered opening was not in the repository then); it is read since 31 Dec 2026 (PR #5647). Class kept: Scheurer prints it.",
   "fraction_read_method": "measured",
-  "fraction_read_source": "p21_signs.txt (192 of 194 signs with an established value, 0.990; the 16 June block only). Recounted 14 Nov 2026 after the smudged sign of line 7 was adopted as a; 191 of 194 (0.985) before.",
+  "fraction_read_source": "p21_signs.txt (194 of 194 signs with an established value; the 16 June block only). 31 Dec 2026: the three open signs of line 7 are nulls (22 June interlinear); 192 of 194 on 14 Nov 2026.",
   "credits": [
    {
     "who": "legrand",
@@ -332,7 +415,7 @@
    {
     "who": "scheurer",
     "role": "key or decipherment used",
-    "note": "Correspondance du cardinal Jean du Bellay t. I (1969): 16 June 1529 block p. 41 and 22 Oct 1529 opening pp. 111-112; confirmed and completed the reading",
+    "note": "Correspondance du cardinal Jean du Bellay t. I (1969): 16 June 1529 block p. 41 and 22 Oct 1529 opening pp. 111-112; confirmed and completed the reading; pp. 58-59 (30 June) already prints amoureux",
     "date": "1969"
    },
    {
@@ -350,6 +433,12 @@
     "role": "verification",
     "note": "Independent decoder of the 16 June 1529 block; 22 Oct 1529 opening partly re-read on the Gallica images (VERIFY_dudout_20261114.md).",
     "date": "2026-11-14"
+   },
+   {
+    "who": "chikchikchak",
+    "role": "verification",
+    "note": "16, 22 and 30 June, 17 Oct 1529 transcribed in full and read from the leaf; 22 Oct 1529 opening read through (with Claude Opus 5.6)",
+    "date": "2026-12-31"
    }
   ],
   "texts": [
@@ -363,10 +452,10 @@
      "https://books.google.com/books?id=eNw8AAAAIAAJ"
     ],
     "summary": "Jean du Bellay, bishop of Bayonne, to Montmorency from London, 16 June 1529: the clear text is about the bishopric he hoped for and a move against him; the cipher block advises, if his earlier counsel is followed (to pretend that Madame had not gone to conclude, and that Margaret of Austria, being there, had by importunity had a power sent for), to have that power dated from that time and from the place where the King will be (the Cambrai peace negotiation). Deciphered here from the leaf; Scheurer (1969) prints the same text.",
-    "note": "Scheurer's edition (1969) is a modern publication, linked (Google Books snippet view), not copied.",
+    "note": "Scheurer's edition (1969) is a modern publication, linked (Google Books snippet view), not copied. 31 Dec 2026: the last open signs are nulls; every sign has a value.",
     "language": "fr",
     "translation": "texts/16jun1529_en.md",
-    "read_share": 0.989
+    "read_share": 1.0
    },
    {
     "doc": "22jun1529",
@@ -374,39 +463,43 @@
     "label": "22 June 1529, fr. 3078 leaves numbered 23-25, Gallica views 25-27 (Le Grand III pp. 327-332)",
     "decryption": "ref/legrand3_p318_330.txt",
     "summary": "Du Bellay to Montmorency from London, 22 June 1529, with the Court decipherer's word-by-word interlinear reading on the leaf; printed by Le Grand, Histoire du divorce III (1688) pp. 327-332, and used here to re-derive the key.",
-    "note": "Decryption = OCR of Le Grand 1688 (the letter is at pp. 327-332 of the file, which holds other letters too). 14 Nov 2026: texts/22jun1529_transcription.txt transcribes the cipher passages of the first two pages only (Gallica views 25-26, 16 lines, 252 signs; a single AI transcription, not checked by a person, made with the decipherer's interlinear in view); the nine cipher lines of the third page (view 27) are not transcribed.",
+    "note": "14 Nov and 31 Dec 2026: texts/22jun1529_transcription.txt transcribes all the cipher passages (420 signs; AI transcription, not checked by a person, made with the decipherer's interlinear in view). The reading is Le Grand's text; the nine cipher lines of the third page were compared with the leaf and agree.",
     "language": "fr",
     "reading": "texts/22jun1529_reading.md",
     "translation": "texts/22jun1529_en.md",
     "read_share": 0.998
    },
    {
-    "doc": "17oct1529",
+    "doc": "17oct1529", "reading_review": {"grade": "A", "by": "PR review of #5647 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: connected French; the same text is in Le Grand (1688). 576 of 582 cipher words, 6 slips of the clerk marked. Leaf not compared in this review."},
     "label": "17 Oct 1529, fr. 3078 pp. 113-117 (Le Grand III pp. 369-375)",
     "transcription": "texts/17oct1529_transcription.txt",
-    "decryption": "ref/legrand3_p330_400.txt",
-    "summary": "Du Bellay to Montmorency from London, 17 Oct 1529, on Wolsey's fall (\"j'ay esté voir le Cardinal en ses ennuis\"); printed by Le Grand III pp. 369-375 from a deciphered copy (Clair. 330 f. 71); the first cipher lines were deciphered here on the leaf as a check of the key.",
-    "note": "Transcription covers only the first cipher lines of p. 113 (NOTES section 5); the rest of the four pages is not transcribed (project work). Decryption = OCR of Le Grand 1688, pp. 369-375 of the file.",
+    "decryption": "texts/17oct1529_decode.txt",
+    "summary": "Du Bellay to Montmorency from London, 17 Oct 1529, on Wolsey's fall (\"j'ay esté veoir le cardinal en ses ennuiz\"); printed by Le Grand III pp. 369-375 from a deciphered copy (Clair. 330 f. 71). All the cipher was read here from the leaf: it has words Le Grand lost (\"luy ay couppé la broche\", already in Scheurer 1969 p. 108) and fills his one blank (l'empereur); Scheurer (1969) pp. 108-111 already prints both.",
+    "note": "31 Dec 2026: 2243 signs, all with a value. The clear opening and close are still Le Grand's text. Differences are listed in the reading. Compared afterwards with Scheurer t. I (1969) pp. 108-111: they agree throughout.",
     "language": "fr",
     "reading": "texts/17oct1529_reading.md",
     "translation": "texts/17oct1529_en.md",
-    "read_share": 0.999
+    "read_share": 0.99,
+    "cipher_words": 582,
+    "holes": 6
    },
    {
-    "doc": "30jun1529",
-    "transcription_missing": "The cipher (about two of the four pages of BnF fr. 3040 f. 68) was never transcribed, and the image could not be reached on 14 Nov 2026: the Gallica ark of fr. 3040 is not recorded in the repository, Gallica's search answers 403 to scripts and a web search did not give it, and DECODE R4229 serves full-size images only to a logged-in account (its record page and API carry no transcription). Unblocked by the ark of fr. 3040 (then the openapi.bnf.fr IIIF route) or a logged-in DECODE fetch of R4229.",
+    "doc": "30jun1529", "reading_review": {"grade": "A", "by": "PR review of #5647 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: connected French of 1529 from start to end; the English follows it. 191 of 193 cipher words, one person sign open. The key output and the reading agree in every run. Leaf not compared in this review."},
     "label": "30 June 1529, fr. 3040 f. 68 (R4229; Le Grand III pp. 333 ff.)",
-    "decryption": "ref/legrand3_p330_400.txt",
-    "summary": "Du Bellay to Montmorency from London, last day of June 1529, about two of its four pages in cipher; printed in clear by Le Grand III pp. 333 ff. and calendared in L&P IV 5742; Tomokiyo's Clair. 329 f. 139 is the deciphered copy.",
-    "note": "Decryption = OCR of Le Grand 1688, from p. 333 of the file. No transcription of the ciphertext (identified, not transcribed): project work.",
+    "decryption": "texts/30jun1529_decode.txt",
+    "summary": "Du Bellay to Montmorency from London, 30 June 1529: Suffolk's mission to France, Henry VIII \"quelque peu amoureux\" and afraid that the Pope will revoke the commission, Wolsey's attempt to stop the embassy, and a plan to delay the English letters to Rome by blaming a courier's broken foot. Printed in clear by Le Grand III pp. 333 ff. (with blanks) and summarised in L&P IV 5742; read here from the leaf.",
+    "note": "31 Dec 2026: transcribed from the original (842 signs, 18 of them from the sign-by-sign copy Clair. 329 f. 139); replaces the text taken from Le Grand 1688. Compared with Scheurer t. I (1969) pp. 58-59, who already prints \"amoureux\"; he has Anne Boleyn where L&P IV 5742 has Norfolk. 193 cipher words, 2 marked (Norfolk's sign, vo[y]aige).",
     "language": "fr",
     "reading": "texts/30jun1529_reading.md",
     "translation": "texts/30jun1529_en.md",
-    "read_share": 0.995
+    "read_share": 0.99,
+    "transcription": "texts/30jun1529_transcription.txt",
+    "cipher_words": 193,
+    "holes": 2
    },
    {
-    "doc": "22oct1529",
-    "note": "Re-read 23 Oct 2026 (b26): the leaf found on Gallica (fr. 3005 = btv1b90599952, canvases 259-261 = ff. 165r-166r; 74 cipher lines, the signed original) and read sign by sign with the 1529 key: texts/22oct1529_reading.md (partial reading), transcription, corrections, log. The first half builds sentences and agrees with Scheurer's snippets (the seal taken, the inventory, the charges: Ferrara league, bond, war on the Emperor; 'ilz pretendent luy faict perdre la teste'); f. 165v ll. 21-35 and f. 166r ll. 1-5 keep unread stretches and five unidentified word-sign places. Score 0.51 (explicit holes 0.69): below the bar. Blocker: needs-physical-access (Scheurer t. I 1969 prints the whole opening, snippet view only; Friedmann's key NAF 4206 no. 5 not imaged).",
+    "doc": "22oct1529", "reading_review": {"grade": "A", "by": "PR review of #5647 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-31", "note": "Read whole: connected French from the first word to the last; the English follows it. 428 of 442 cipher words (0.968), 14 slips marked. Leaf and Scheurer's pages not compared in this review."},
+    "note": "Read in part 23 Oct 2026 (b26), corrected 14 Nov 2026 (Brice Dudout), read throughout 31 Dec 2026 (chikchikchak). 442 words with enciphered letters, 14 marked (letters missing, wrong or too many in the cipher): 0.968. Read: graded in the review of PR #5647. Compared afterwards with Scheurer t. I (1969) pp. 111-112, who prints it: same text, two small differences and one clear word corrected.",
     "label": "22 Oct 1529, fr. 3005 f. 165 (Scheurer t. I pp. 111-112; Le Grand III pp. 377-379)",
     "decryption": [
      "texts/22oct1529_reading.md",
@@ -415,17 +508,28 @@
     ],
     "summary": "Du Bellay to Montmorency from London, 22 Oct 1529: the ciphered opening, on granting the cardinal of York's request made through his Italian servant (Agostino, Wolsey's physician), had no known decipherment for Le Grand 1688, Brewer and Tomokiyo, but its decipherment is printed by Scheurer (1969); the clear part, on the Legate being turned out of his house, is in Le Grand III pp. 377-379.",
     "language": "fr",
-    "state": "decoded, not read",
     "transcription": "texts/22oct1529_transcription.txt",
-    "translation": "texts/22oct1529_en.md"
+    "translation": "texts/22oct1529_en.md",
+    "reading": "texts/22oct1529_reading.md",
+    "read_share": 0.968,
+    "cipher_words": 442,
+    "holes": 14
    }
   ],
-  "key_file": "key_p21.tsv",
+  "key_file": [
+   "key_p21.tsv",
+   "texts/30jun1529_signs.tsv"
+  ],
   "gaps": [
    {
-    "item": "22 Oct 1529 opening (fr. 3005 ff. 165r-166r): f. 165v ll. 21-35 and f. 166r ll. 1-5 unread in stretches; word signs ꝑ, ℋ (sense only), ꝏ, # open",
-    "blocker": "needs-physical-access",
-    "detail": "Scheurer t. I (1969) pp. 111-112 prints the whole opening (Google Books snippet view only, in copyright); Friedmann's key NAF 4206 no. 5 (DECODE R9467) has no image. Partial reading texts/22oct1529_reading.md."
+    "item": "30 June 1529: one person sign, Norfolk (L&P IV 5742) or Anne Boleyn (Scheurer 1969 p. 58)",
+    "blocker": "too-short",
+    "detail": "The sign occurs once; it differs from Anne's sign of 17 Oct 1529. A second occurrence in another letter of this cipher would settle it."
+   },
+   {
+    "item": "16 June 1529: one sign after \"quelque mot a\", in the clear text below the block",
+    "blocker": "too-short",
+    "detail": "A person, by the sense. Undeciphered in Scheurer (1969) p. 41 n. 3; it occurs once."
    }
   ]
  }

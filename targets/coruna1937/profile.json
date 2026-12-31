@@ -81,13 +81,14 @@
    "make_key.py",
    "decrypt.py",
    "replay.py",
-   "docs/_replay.py"
+   "docs/_replay.py",
+   "recount.py"
   ],
   "models": [
    "Claude Opus 5.6"
   ],
   "first_date": "2026-12-22",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -123,6 +124,15 @@
    "kind": "literature search",
    "what": "The ban on the export of silver coin, 9 November 1936, in the Boletín Oficial del Estado; no earlier publication of the telegram or table found.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after PR #4889 against the contemporary 1937 civil governor's office clear copy of the same telegram (Arquivo do Reino de Galicia, 32551-117, p. 1; checked on the saved scan): all 5 transmission-slip holes (territorio, de, Casanova, ocho, frontera) stand in 32551-117 (clear_words_2026-12-30.tsv, recount.py --check), giving 21 of 21 cipher words (1.000), or 20 of 21 (0.952) if sesenta (exact by key) vs. setenta (office copy \"178\") is set aside, beside 16 of 21 (0.762) by the key alone.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -134,10 +144,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.762,
+  "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "16 of 21 cipher words by decrypt.py (COUNTS.json). The office's copy of 1937 supplies the other five and has setenta where the key gives sesenta.",
+  "fraction_read_source": "recount.py --check (PR #4889 clear-copy rule): 21 of 21 cipher words (1.000) with the 1937 civil governor's office clear copy 32551-117 supplying the 5 transmission-slip words (clear_words_2026-12-30.tsv); 20 of 21 (0.952) if sesenta (exact by key) vs. setenta (office copy \"178\") is set aside. Strict key-alone count (decrypt.py --check, COUNTS.json, unchanged): 16 of 21 (0.762).",
   "verification": [
    "matched control",
    "contemporary decipherment",
@@ -180,7 +190,13 @@
   ],
   "texts": [
    {
-    "reading_review": {"grade": "B", "by": "PR review of #3237 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Telegraphic Spanish; reads as sentences with five marked holes, and agrees with the office copy."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3237 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Telegraphic Spanish; reads as sentences with five marked holes, and agrees with the office copy."
+    },
     "doc": "telegram",
     "label": "Police chief, Valladolid, to the civil governor, La Coruña, 1937",
     "transcription": "transcription.txt",
@@ -189,11 +205,12 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.762,
+    "read_share": 1.0,
     "cipher_words": 21,
-    "holes": 5,
+    "holes": 0,
     "cipher_markup": "⟨⟩",
-    "summary": "The police chief at Valladolid asks five provinces to watch and search Antonio Saintcoair Casanova, who travels by car on a Portuguese passport and is said to smuggle silver. He should have crossed the frontier at Badajoz on the 17th."
+    "summary": "The police chief at Valladolid asks five provinces to watch and search Antonio Saintcoair Casanova, who travels by car on a Portuguese passport and is said to smuggle silver. He should have crossed the frontier at Badajoz on the 17th.",
+    "note": "21 of 21 cipher words (1.000) with the 1937 office clear copy 32551-117 (20 of 21, 0.952, setting aside sesenta vs. setenta); 16 of 21 (0.762) by key.tsv alone (decrypt.py --check)."
    }
   ]
  }

@@ -751,6 +751,21 @@
    ],
    "what": "Five more telegrams added. On two sheets of March 1917 the number 76 stands for e; a clear copy of one of them, found after the reading, agrees in 188 of 198 cipher words. Nothing changed in the key for the others.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "literature search",
+   "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Verification of George Lasry's reading of AHSEDENA XI/481.5/77 part 2 p. 77 (list of 30 Dec 2026): key.tsv applied to his 12 groups gives his 12 letters (pase solisite). Not counted: the groups are his transcription only, not checked against the scan here (lasry_verification.md).",
+   "result": "partial",
+   "technique": [
+    "key matching"
+   ]
   }
  ],
  "outcome": {
@@ -780,6 +795,14 @@
     "role": "new cipher with solution",
     "note": "Issue #3298: found the telegrams; transcription, key and readings, made with Claude. Zenodo 10.5281/zenodo.25595075, CC BY 4.0.",
     "date": "2026-12-23"
+   },
+   {
+    "who": "lasry",
+    "role": "solution",
+    "date": "2026-12",
+    "covers": "ww1ciphers readings, list of 30 Dec 2026",
+    "source": "https://www.ww1ciphers.com/m/463",
+    "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): AHSEDENA XI/481.5/77, part 2, p. 77 — ahsedena-77-2-77 (https://www.ww1ciphers.com/m/463). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings are not changed by them."
    }
   ],
   "gaps": [
@@ -812,7 +835,13 @@
     "decryption": "texts/t1_decryption.txt",
     "reading": "texts/t1_reading.md",
     "translation": "texts/t1_translation.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish that joins the clear words, 22 of 22 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish that joins the clear words, 22 of 22 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 1,
@@ -829,7 +858,13 @@
     "decryption": "texts/t2_decryption.txt",
     "reading": "texts/t2_reading.md",
     "translation": "texts/t2_translation.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish, 27 of 28 cipher words; avanzaré is restored, and a noun is missing after pequeñas on the sheet itself. All 148 groups were compared with the scan and agree."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish, 27 of 28 cipher words; avanzaré is restored, and a noun is missing after pequeñas on the sheet itself. All 148 groups were compared with the scan and agree."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.964,
@@ -846,7 +881,13 @@
     "decryption": "texts/t3_decryption.txt",
     "reading": "texts/t3_reading.md",
     "translation": "texts/t3_translation.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish orders, 47 of 47 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish orders, 47 of 47 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 1,
@@ -863,7 +904,13 @@
     "decryption": "texts/t4_decryption.txt",
     "reading": "texts/t4_reading.md",
     "translation": "texts/t4_translation.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish, 24 of 25 cipher words; enviaré is restored. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish, 24 of 25 cipher words; enviaré is restored. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.96,
@@ -880,7 +927,13 @@
     "decryption": "texts/t5_decryption.txt",
     "reading": "texts/t5_reading.md",
     "translation": "texts/t5_translation.md",
-    "reading_review": {"grade": "B", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish, 22 of 24 cipher words; Ynés and al are restored (047 taken as 47), so the short-text floor is used. The sense wants comuníqueselos where the sheet gives comuníquemelos. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish, 22 of 24 cipher words; Ynés and al are restored (047 taken as 47), so the short-text floor is used. The sense wants comuníqueselos where the sheet gives comuníquemelos. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.917,
@@ -897,7 +950,13 @@
     "decryption": "texts/t6_decryption.txt",
     "reading": "texts/t6_reading.md",
     "translation": "texts/t6_translation.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish, 17 of 17 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish, 17 of 17 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 1,
@@ -914,7 +973,13 @@
     "decryption": "texts/t7_decryption.txt",
     "reading": "texts/t7_reading.md",
     "translation": "texts/t7_translation.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish report, 57 of 60 cipher words; veinticinco, partida and caballada are restored. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish report, 57 of 60 cipher words; veinticinco, partida and caballada are restored. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.95,
@@ -931,7 +996,13 @@
     "decryption": "texts/t8_decryption.txt",
     "reading": "texts/t8_reading.md",
     "translation": "texts/t8_translation.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish, 78 of 80 cipher words; norte and necesarias are restored. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish, 78 of 80 cipher words; norte and necesarias are restored. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.975,
@@ -948,7 +1019,13 @@
     "decryption": "texts/t9_decryption.txt",
     "reading": "texts/t9_reading.md",
     "translation": "texts/t9_translation.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish, 36 of 37 cipher words; consiguiendo is restored. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish, 36 of 37 cipher words; consiguiendo is restored. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 0.973,
@@ -965,7 +1042,13 @@
     "decryption": "texts/t10_decryption.txt",
     "reading": "texts/t10_reading.md",
     "translation": "texts/t10_translation.md",
-    "reading_review": {"grade": "A", "by": "PR review of #3713 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Connected Spanish orders, 29 of 29 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3713 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-25",
+     "note": "Connected Spanish orders, 29 of 29 cipher words. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "language": "es",
     "state": "read",
     "read_share": 1,
@@ -989,7 +1072,13 @@
     "holes": 7,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4035 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "142 of 149 cipher words. A long connected report in Spanish; seven words are restored, principal because one group cannot be seen. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4035 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "142 of 149 cipher words. A long connected report in Spanish; seven words are restored, principal because one group cannot be seen. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "Murguía tells Carranza that 2000 cavalrymen under General Pablo González are to set out against Villa and Salazar towards Pilar de Conchos, and insists on ammunition."
    },
    {
@@ -1006,7 +1095,13 @@
     "holes": 0,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4035 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "12 of 12 cipher words. Short phrases that complete the clear Spanish. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4035 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "12 of 12 cipher words. Short phrases that complete the clear Spanish. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "De León reports that Nicolás Fernández and Medinaveitia go south with over a thousand men, and Villa and Salazar towards Parral with four hundred."
    },
    {
@@ -1023,7 +1118,13 @@
     "holes": 5,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4035 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "101 of 106 cipher words. Connected Spanish; five words are restored, four of them confirmed by the consul's clear letter as the contributor copied it. The key gives creer where that letter has creen, and a second de that the reading leaves out. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4035 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "101 of 106 cipher words. Connected Spanish; five words are restored, four of them confirmed by the consul's clear letter as the contributor copied it. The key gives creer where that letter has creen, and a second de that the reading leaves out. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "An agent of the consulate in El Paso reports that Villa's main force is without ammunition and that Salazar is charged with getting it from the border."
    },
    {
@@ -1040,13 +1141,25 @@
     "holes": 1,
     "floor_used": false,
     "cipher_markup": "⟦⟧",
-    "reading_review": {"grade": "A", "by": "PR review of #4035 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-26", "note": "36 of 37 cipher words. Connected Spanish that joins the clear words; las is restored. The key was applied again with the same output. Not compared with the scan by this reader."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4035 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-26",
+     "note": "36 of 37 cipher words. Connected Spanish that joins the clear words; las is restored. The key was applied again with the same output. Not compared with the scan by this reader."
+    },
     "summary": "A private matter: De León has a new telegram sent to the Ministry of Finance about cattle that his father-in-law is taking to Piedras Negras."
    },
    {
     "doc": "t15",
     "label": "Telegram, 15 March 1917, XI/481.5/76, part 3, PDF p. 49",
-    "reading_review": {"grade": "A", "by": "PR review of #4509 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "84 of 86 cipher words. Connected Spanish that joins the clear words; bancos and abandone are restored. The key with 76 = e was applied again with the same output. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4509 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "84 of 86 cipher words. Connected Spanish that joins the clear words; bancos and abandone are restored. The key with 76 = e was applied again with the same output. Not compared with the scan by this reader. No person has checked it."
+    },
     "transcription": "transcriptions/t15.txt",
     "decryption": "texts/t15_decryption.txt",
     "reading": "texts/t15_reading.md",
@@ -1063,7 +1176,13 @@
    {
     "doc": "t16",
     "label": "Telegram, 16 March 1917, XI/481.5/76, part 3, PDF p. 62",
-    "reading_review": {"grade": "A", "by": "PR review of #4509 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "194 of 198 cipher words. Connected Spanish; the clear text of the time confirms the four restored words. The key with 76 = e was applied again with the same output. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4509 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "194 of 198 cipher words. Connected Spanish; the clear text of the time confirms the four restored words. The key with 76 = e was applied again with the same output. Not compared with the scan by this reader. No person has checked it."
+    },
     "transcription": "transcriptions/t16.txt",
     "decryption": "texts/t16_decryption.txt",
     "reading": "texts/t16_reading.md",
@@ -1080,7 +1199,13 @@
    {
     "doc": "t17",
     "label": "Telegram, 1 May 1918, XI/481.5/77, part 1, PDF p. 234",
-    "reading_review": {"grade": "A", "by": "PR review of #4509 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "40 of 41 cipher words. Connected Spanish that joins the clear words; hablando is restored. The key was applied again with the same output. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4509 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "40 of 41 cipher words. Connected Spanish that joins the clear words; hablando is restored. The key was applied again with the same output. Not compared with the scan by this reader. No person has checked it."
+    },
     "transcription": "transcriptions/t17.txt",
     "decryption": "texts/t17_decryption.txt",
     "reading": "texts/t17_reading.md",
@@ -1097,7 +1222,13 @@
    {
     "doc": "t18",
     "label": "Telegram, 11 May 1918, XI/481.5/77, part 2, PDF p. 172",
-    "reading_review": {"grade": "A", "by": "PR review of #4509 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "30 of 31 cipher words. Connected Spanish that joins the clear words; Orozco is restored, and t19 has the name. The key was applied again with the same output. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4509 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "30 of 31 cipher words. Connected Spanish that joins the clear words; Orozco is restored, and t19 has the name. The key was applied again with the same output. Not compared with the scan by this reader. No person has checked it."
+    },
     "transcription": "transcriptions/t18.txt",
     "decryption": "texts/t18_decryption.txt",
     "reading": "texts/t18_reading.md",
@@ -1114,7 +1245,13 @@
    {
     "doc": "t19",
     "label": "Telegram, 22 May 1918, XI/481.5/77, part 1, PDF pp. 132 and 133",
-    "reading_review": {"grade": "A", "by": "PR review of #4509 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "53 of 53 cipher words. Connected Spanish that joins the clear words. The key was applied again with the same output. Not compared with the scan by this reader. No person has checked it."},
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #4509 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-28",
+     "note": "53 of 53 cipher words. Connected Spanish that joins the clear words. The key was applied again with the same output. Not compared with the scan by this reader. No person has checked it."
+    },
     "transcription": "transcriptions/t19.txt",
     "decryption": "texts/t19_decryption.txt",
     "reading": "texts/t19_reading.md",

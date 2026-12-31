@@ -213,7 +213,7 @@
     },
     {
       "id": "cat-5740",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Le Figaro, Paris, 1882-07-14, classified notices, M; Müller crop 18820714-M.jpg",
       "year": 1882,
       "date": "1882-07-14",
@@ -372,10 +372,10 @@
     "method": "read from existing decipherment",
     "first_break": false,
     "key_evidence": "Shared L. R. G. French digit-letter substitution table published by Daniel Navarro Leiva (6 Dec 2026, Dani-Navarr0/Ciphers, pointed to in #2435), verified sign-by-sign across all 11 notices (1879-1882).",
-    "fraction_read": 0.9161,
+    "fraction_read": 0.9156,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Per-notice word counts across 11 unspaced notices sum to 142 of 155 words (91.6%), 13 holes (mechanical replay: 710 of 716 units exact, plus 1 open code).",
+    "fraction_read_source": "Per-notice word counts across 11 unspaced notices sum to 141 of 154 words (91.6%), 13 holes (mechanical replay: 710 of 716 units exact, plus 1 open code).",
     "verification": [
       "key confirms"
     ],
@@ -547,10 +547,11 @@
         "doc": "cat-5740",
         "reading_review": {"grade": "B", "by": "PR review of #2934 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Read in part; two holes, printed o for 0 and a missing 3."},
         "language": "fr",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "summary": "Thank you for the kind letter and notes. I am well, but sad, sad at the separation. Kissing you a thousand times.",
-        "read_share": 0.8947,
-        "cipher_words": 19,
+        "read_share": 0.8889,
+        "cipher_words": 18,
         "holes": 2,
         "transcription": [
           "notices/5740/transcription.txt"

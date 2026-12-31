@@ -92,7 +92,7 @@
     },
     {
       "id": "0711",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 116R",
       "date": "Malmö, 11 July 1676",
       "year": 1676,
@@ -125,7 +125,7 @@
     },
     {
       "id": "0711dup",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Stockholm, Riksarkivet, SE/RA/1134/12/1/7 (image series R0003389), image 117R",
       "date": "Malmö, 11 July 1676",
       "year": 1676,
@@ -311,6 +311,15 @@
       "kind": "reading",
       "what": "A clear copy of the letter of 11 July made at the time (image 180R) compared with Gustav Fagerlind's reading of both cipher copies: 226 = Helsingör, 135 = Brandenburg (was Braunschweig, probable), 277 = Obrist and 349 = Sturm; every hole of the two texts closed.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Recount of the letters of 11, 13 and 17 July 1676 after Daniel Bourdeau's decision in PR #4889: a word written over the cipher or standing in a clear copy of the same message counts as read. 143 of 143 for both copies of 11 July (123 and 131 by the key alone), 328 of 348 for 13 July (317), 345 of 378 for 17 July (343). No key value, transcription or reading changed; no image opened.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -401,11 +410,11 @@
         "reading": "reading_0711.txt",
         "translation": "translation_0711.txt",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": "⟨⟩",
-        "read_share": 0.86,
+        "read_share": 1.0,
         "cipher_words": 143,
-        "holes": 20,
+        "holes": 0,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
@@ -413,7 +422,8 @@
           "date": "2026-12-23",
           "note": "Connected German; the holes are mostly single letters that the writer left out. Agrees with the duplicate."
         },
-        "summary": "Two students report that the town of Landskrona was taken the night before and that the garrison is in the castle; German (Brandenburg) troops are to cross; the officers of Malmö are ill or unfit."
+        "summary": "Two students report that the town of Landskrona was taken the night before and that the garrison is in the castle; German (Brandenburg) troops are to cross; the officers of Malmö are ill or unfit.",
+        "note": "143 of 143 (rule of PR #4889): 123 by the key alone (0.860) and 20 words of the clear copy of the time (180R), found by Andrew Beling. dudout/count-3012; no image opened, no person has checked the count."
       },
       {
         "doc": "0711dup",
@@ -423,11 +433,11 @@
         "reading": "reading_0711dup.txt",
         "translation": "translation_0711dup.txt",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": "⟨⟩",
-        "read_share": 0.916,
+        "read_share": 1.0,
         "cipher_words": 143,
-        "holes": 12,
+        "holes": 0,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
@@ -435,7 +445,8 @@
           "date": "2026-12-23",
           "note": "Connected German; the holes are mostly single letters that the writer left out. Agrees with the first copy."
         },
-        "summary": "Second copy of the letter of 11 July in other numbers. It spells out words that the first copy writes as codes, and the reverse, and so proves 112 auch, 118 uns, 128 wird and 367 Volck."
+        "summary": "Second copy of the letter of 11 July in other numbers. It spells out words that the first copy writes as codes, and the reverse, and so proves 112 auch, 118 uns, 128 wird and 367 Volck.",
+        "note": "143 of 143 (rule of PR #4889): 131 by the key alone (0.916) and 12 words of the clear copy of the time (180R), found by Andrew Beling. dudout/count-3012; no image opened, no person has checked the count."
       },
       {
         "doc": "0713",
@@ -447,9 +458,9 @@
         "language": "de",
         "state": "read in part",
         "clear_markup": "⟨⟩",
-        "read_share": 0.911,
+        "read_share": 0.943,
         "cipher_words": 348,
-        "holes": 31,
+        "holes": 20,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
@@ -457,7 +468,8 @@
           "date": "2026-12-23",
           "note": "Connected German and in step with the decipherment of the time; words are lost at the damaged edge."
         },
-        "summary": "The fall of Landskrona town, the commandant's talk with the Danish king, Bielke's fleet before Gothenburg; advice to satisfy Moscow, win Holland and oblige England, and to bring German, Polish and Lithuanian horse. Deciphered between the lines at the time."
+        "summary": "The fall of Landskrona town, the commandant's talk with the Danish king, Bielke's fleet before Gothenburg; advice to satisfy Moscow, win Holland and oblige England, and to bring German, Polish and Lithuanian horse. Deciphered between the lines at the time.",
+        "note": "328 of 348 (rule of PR #4889): 317 by the key alone (0.911), 14 words written between the lines at the time, less three words where the clear has another word or none (e, undt, verbitterung). dudout/count-3012; no image opened, no person has checked the count."
       },
       {
         "doc": "0717",
@@ -469,9 +481,9 @@
         "language": "de",
         "state": "read in part",
         "clear_markup": "⟨⟩",
-        "read_share": 0.907,
+        "read_share": 0.913,
         "cipher_words": 378,
-        "holes": 35,
+        "holes": 33,
         "reading_review": {
           "grade": "B",
           "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
@@ -479,7 +491,8 @@
           "date": "2026-12-23",
           "note": "Connected German throughout; three unread codes and nine probable code values are marked."
         },
-        "summary": "Landskrona shelled from the sea; Tromp has left Ystad; a new colonel there with twelve companies; the priests no longer pray for the king; the state of Malmö and its officers; rumours that the Danes will leave Landskrona."
+        "summary": "Landskrona shelled from the sea; Tromp has left Ystad; a new colonel there with twelve companies; the priests no longer pray for the king; the state of Malmö and its officers; rumours that the Danes will leave Landskrona.",
+        "note": "345 of 378 (rule of PR #4889): 343 by the key alone (0.907) and two words written over the cipher at the time (gestern, einem). dudout/count-3012; no image opened, no person has checked the count."
       },
       {
         "doc": "0719",

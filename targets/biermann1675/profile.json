@@ -189,7 +189,7 @@
     "image_quality": "fair",
     "notes": "Doubtful groups are kept as written in the transcription (34?, 365?, blot, sq, 320, 579); see the reading file."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "kopibog-1675-02-13-gioe",
@@ -220,7 +220,7 @@
     "image_quality": "fair",
     "notes": "Doubtful groups are kept as written in the transcription (34?, 365?, blot, sq, 320, 579); see the reading file."
    },
-   "read": "read in part"
+   "read": "read"
   },
   {
    "id": "kopibog-1675-06-24-reetz",
@@ -669,6 +669,15 @@
    ],
    "what": "Write-up sweep: counts checked per document against the read bar. fraction_read 0.996 covers document A only; 27 K55 letters read by token share (not yet recounted by words); Gioë 12 Jan 0.898, six minimumnz letters 0.796-0.940, Dudout's Gioë ten 451/515 and Schröder/Meyercrone 79/100, Reetz 203/237, Liliencron 0.820 (contributor's ledger); further letters not attempted or keyless. Three keys in one folder; not written up: split by key first. Retry of the open K55 codes not possible without the Gioë originals or further scans (Rigsarkivet refused by the session's network).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "An AI agent compared the transcriptions of the Gioë letters of 6 and 13 February with the scans, and the key sheet for 279 and for the sign of c, by criteria written before the scans were opened (image_check/): 65 of 67 and 28 of 29 cipher words sure (63 of 67 and 27 of 30 before).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -716,9 +725,9 @@
     "blocker": "open-codes"
    },
    {
-    "item": "codes 123, 163, 273, 419, 279 and the groups 34?, 365?, ?C, sq, blot, the barred X (minimumnz letters)",
+    "item": "codes 123, 163, 273, 419 and the groups 34?, sq, blot, the barred X (minimumnz letters)",
     "blocker": "open-codes",
-    "detail": "Probable values are in new_values.tsv (123 the King of England, 163 the States of Holland, 273 the Spaniards, 419 flotte, 279 the Swedes) from one to six contexts each; none is on the sheet as transcribed. The originals of the Gioë reports (Rigsarkivet 63-57 and 63-142) are named by the contributor and not opened here."
+    "detail": "Probable values are in new_values.tsv (123 the King of England, 163 the States of Holland, 273 the Spaniards, 419 flotte) from one to six contexts each; none is on the sheet. 279, 365? and ?C were settled on the scans on 30 Dec 2026 (image_check/README.md). The originals of the Gioë reports (Rigsarkivet 63-57 and 63-142) are named by the contributor and not opened here."
    },
    {
     "item": "person's check of the minimumnz transcriptions (six letters, the 24 June Reetz letter and the 13 Feb, 20 Feb and 13 Mar Reetz passages) against the scans",
@@ -1469,15 +1478,15 @@
    {
     "doc": "kopibog-1675-02-06-gioe",
     "label": "Copenhagen to Gioë, 6 February 1675 (pp. 42v-43, Arkivalieronline image 46), minimumnz, issue #1293",
-    "transcription": "minimumnz/1675-02-06_gioe_transcription.txt",
-    "decryption": "minimumnz/1675-02-06_gioe_decryption.txt",
+    "transcription": "minimumnz/1675-02-06_gioe_transcription_v2.txt",
+    "decryption": "minimumnz/1675-02-06_gioe_decryption_v2.txt",
     "reading": "minimumnz/1675-02-06_gioe_reading.md",
     "translation": "minimumnz/1675-02-06_gioe_translation.md",
     "language": "fr",
-    "state": "read in part",
-    "read_share": 0.94,
+    "state": "read",
+    "read_share": 0.97,
     "cipher_words": 67,
-    "holes": 4,
+    "holes": 2,
     "cipher_markup": "**",
     "reading_review": {
      "grade": "B",
@@ -1487,20 +1496,20 @@
      "note": "Read as sentences: coherent French of 67 cipher words with four holes marked in place: changement (the barred C), [123], parlement (579 for 576) and où (u not written); the last six groups agree with the same-day Høeg letter. Graded B; 63 of 67 is just under the 95% bar, and the transcription is an AI model's from the scans."
     },
     "summary": "(Cipher) Gioë's later report notes the inclination at the English court for a great change in affairs, domestic and foreign; it could only be good if the matter had the outcome one would wish, but it is feared to be mere devices to flatter the people given the necessity in which [123] (probably the King of England) finds himself of convening a Parliament to obtain money; the Brandenburg embassy's reply could only have been delaying.",
-    "note": "read_share is by words (rule of 19 Nov 2026): 63 of 67 cipher words sure, counted again at the review from the reading; the decoder was rerun here and reproduces the contributor's output (205 cipher groups). No person has checked the transcription against the images."
+    "note": "read_share is by words (rule of 19 Nov 2026): 65 of 67 cipher words sure, counted again on 30 Dec 2026 after an AI agent compared the transcription with the scan (image_check/README.md): 579 is written for 576 in parlement, and the sign of changement is on the key sheet. Holes: 123 and où. It was 63 of 67. No person has checked the transcription against the images."
    },
    {
     "doc": "kopibog-1675-02-13-gioe",
     "label": "Copenhagen to Gioë, 13 February 1675 (p. 51v, Arkivalieronline image 56 (left)), minimumnz, issue #1296",
-    "transcription": "minimumnz/1675-02-13_gioe_transcription.txt",
-    "decryption": "minimumnz/1675-02-13_gioe_decryption.txt",
+    "transcription": "minimumnz/1675-02-13_gioe_transcription_v2.txt",
+    "decryption": "minimumnz/1675-02-13_gioe_decryption_v2.txt",
     "reading": "minimumnz/1675-02-13_gioe_reading.md",
     "translation": "minimumnz/1675-02-13_gioe_translation.md",
     "language": "fr",
-    "state": "read in part",
-    "read_share": 0.9,
-    "cipher_words": 30,
-    "holes": 3,
+    "state": "read",
+    "read_share": 0.966,
+    "cipher_words": 29,
+    "holes": 1,
     "cipher_markup": "**",
     "reading_review": {
      "grade": "B",
@@ -1510,7 +1519,7 @@
      "note": "Read as sentences: coherent French of 30 cipher words in two passages with three holes marked in place: Suédois (279), the unvalued 365? and the prefix of infailliblement. Graded B for three holes of 30 and an AI transcription not checked by a person."
     },
     "summary": "(Cipher) The Swedes claim to be so sure of England that they expect help in case of need; Count Niels Brahe has put forward nothing further and refers all substantive matters to Terlon, the rest being words that Gioë should handle with care. In clear: the Swedish troop and gun movements towards Norway, the Grand Chancellor's answer on Gioë's wish to visit home.",
-    "note": "read_share is by words (rule of 19 Nov 2026): 27 of 30 cipher words sure, counted again at the review from the reading; the decoder was rerun here and reproduces the contributor's output (90 cipher groups). No person has checked the transcription against the images."
+    "note": "read_share is by words (rule of 19 Nov 2026): 28 of 29 cipher words sure, counted again on 30 Dec 2026 after an AI agent compared the transcription with the scan (image_check/README.md): the key sheet has Svensk beside 279, and infailliblement is written in clear. Hole: disent. It was 27 of 30. No person has checked the transcription against the images."
    },
    {
     "doc": "kopibog-1675-06-24-reetz",

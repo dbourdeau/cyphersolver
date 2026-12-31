@@ -1,6 +1,6 @@
 # DECODE R1944 — Etienne Bourdeaux (Berlin) to Maarten van der Goes, 31 January 1801
 
-Status: read from the contemporary clear copy (misfiled under DECODE R1946); code groups not aligned.
+Status: read from the contemporary clear copy (misfiled under DECODE R1946); code groups aligned on 31 Dec 2026, 66 of 115 with a value.
 
 Catalogue 228 (class C). Nationaal Archief, The Hague, 2.01.08 Ministerie van Buitenlandse Zaken 1796–1810,
 inv. 257; DECODE R1944 ("Non-decrypted", 2 pp., numerical nomenclator, "likely devised by S. E. Croiset").
@@ -46,7 +46,7 @@ So the letter reports a codebook compromised through a servant or a forced desk,
 
 ## Open
 
-- The code groups were transcribed with their marks on 14 Nov 2026 (115 groups, see below); they are not aligned
+- The code groups were transcribed with their marks on 14 Nov 2026 (115 groups, see below); until 31 Dec 2026 they were not aligned
   to the clear text group by group. The key (a Croiset
   numerical nomenclator, per DECODE) is not identified among the DECODE key records.
 - Dispatch no. 13, which mentions Schuer, has not been located.
@@ -77,3 +77,11 @@ So the letter reports a codebook compromised through a servant or a forced desk,
   copy has "zyn Cyffer" twice and "een nieuw Cyffer" near the end, at matching places in the text (about a quarter,
   about three fifths, near the end). That makes `927+` = Cyffer and `237:` = zyn likely; no other value is proposed.
 - The closing formula on fol. 294v reads "Heil en respect" on the archive's scan.
+
+## 31 Dec 2026: a partial key (`dudout/key-3112/`, Brice Dudout)
+
+The groups were aligned to the clear copy with the Berlin table of `targets/bourdeaux1799` (letters of 1799-1800, R1944 not among them).
+66 of the 115 groups have a value: 29 codes sure, 21 probable, 9 fixed once; 47 codes stay open. The clear copy remains the source of the text.
+Held-out test on fol. 294v, rule hashed first: 11 of 12 valued groups at their place (0.917), best of 200 shuffled keys 0.500. It passes
+with no margin, and it is not blind for the Berlin codes, whose output on this letter had been seen on 7 December. Made by AI agents; no person
+has checked it. Doubts and conflicts are in the README of that folder.

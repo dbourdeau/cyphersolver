@@ -90,9 +90,9 @@ Catalogue 3145; WWI Cipher Repository, [nara-rg242-t1022-r1126-0041-vb](https://
 `reading.tsv` (group by group, with the bracketing entries), `decryption.txt`, `reading.md`, `translation.md`.
 Run `python decode.py` to decode with key 720 and check against `reading.tsv`.
 
-Counted: [...] [...] Dresden Mittelländisches Meer [...] Mittelmeer- Division [...]. 4 of 8 groups read (0.5).
+Counted: [...] 1 Dresden Mittelländisches Meer [...] Mittelmeer- Division [...]. 5 of 8 groups read (0.625; group 2 added 31 Dec 2026, see the verification section).
 
-Conjectured: *Habe Telegramm erhalten. [ab-?] Dresden Mittelländisches Meer. Schiff [...] Mittelmeer-Division
+Conjectured: *Habe Telegramm erhalten. 1 Dresden Mittelländisches Meer. Schiff [...] Mittelmeer-Division
 unterstellt.* ("Have received telegram ... Dresden Mediterranean Sea. Ship ... placed under the Mediterranean
 Division.") A report from a cruiser four days out of Kiel that she is now under the Mediterranean
 Division fits the dispatch of 6 April.
@@ -109,7 +109,6 @@ The other 79 letters are clear on the TIFF, agree with the ww1ciphers transcript
 
 - group 1 (63406), a Telegramm phrase, probably *habe Telegramm erhalten* - blocker: needs-physical-access; the VB
   third edition (TNA ADM 137/4374) is not online and the group occurs in no decrypted message available
-- group 2 (28355), page 283 entry 55, perhaps *abgelöst* - blocker: needs-physical-access; same codebook
 - group 5 (59323), a phrase under *Schiff* - blocker: needs-physical-access; same codebook
 - group 8 (65882), probably *unterstellt* - blocker: needs-physical-access; same codebook
 
@@ -134,3 +133,19 @@ The other 79 letters are clear on the TIFF, agree with the ww1ciphers transcript
 - `key_search.py`: the key ranking and the consecutive-pair test, on a harvested dictionary.
 - `reading.tsv`, `decryption.txt`, `reading.md`, `translation.md`: the reading.
 - `img/` (git-ignored): frames 40-42 and thumbnails of frames 2-3, 34-39, 43-46 of roll 1126.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- NARA, RG 242, T1022, roll 1126, frame 0041, April 12, 1913: https://www.ww1ciphers.com/m/8354 (Groups read: ww1ciphers 8, Cyphersolver 4 of 8, total 8). Credit asked: Modern decryption by Daniel Bourdeau (key 720 and four groups, Cyphersolver, 13 December 2026) and George Lasry (the other four groups, December 2026)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His four values for the open groups fit our brackets but none stands in a second telegram of ours or a clear copy, so
+none is counted (`lasry_verification.tsv`, `lasry_verification.md`; ours before / his claim / verified: 4 / 8 / 0;
+fraction_read stayed 0.5). A harvest of his VB message pages found 28355 = *1* in other messages there; it was not
+counted at first, because his robots.txt asked AI agents not to use the site (`ai-input=no`), seen only after the
+harvest. On 31 Dec 2026 George Lasry gave written leave to retrieve his pages to compare readings and allowed the match:
+fetched again, 28355 = *1* stands in 18 other decrypted VB messages, 12 of them contemporary decryptions. It is counted
+(consistency): 5 of 8 groups (0.625). Our guess of an *ab-* word there was wrong.

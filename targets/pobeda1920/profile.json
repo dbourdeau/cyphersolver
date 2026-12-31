@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "pobeda1920",
+ "title": "Soviet radiogram 9DE to 9PZ, 5 December 1920, keyword ПОБЕДА",
+ "documents": [
+  {
+   "id": "664/2 p.32",
+   "read": "not read",
+   "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664, part 2, PDF p. 32 (folio 170; L.dz. 1494)",
+   "date": "5 December 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "9DE to 9PZ",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703175823id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=32",
+    "image_quality": "fair",
+    "notes": "Transcribed by the contributor's Claude agent (issue #5364). The review did not see the scan."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Russian letters as pairs 01-29 from a keyword table (Polish bureau's rule: columns numbered alternately from the left downwards and from the right upwards), three pairs to a group, then two six-figure additives added in turn.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30",
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading on the sheet and none found in the catalogue, the issues or web searches (contributor) or in the repository (review, 30 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None: the contributor states that no person has checked the reading.",
+  "models": [
+   "Claude (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Contributor's agent copied 26 group positions from the scan and checked them a second time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "what": "Additives 310542 and 245013: from the bureau's Kursk sheets, as in `targets/gubernija1920`.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "solver",
+   "what": "The tables of about two million Russian word forms tried by the contributor, scored with letter triples.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "control",
+   "what": "Keyword control by the review: ПОБЕДА ranks first (-2.647; mean -4.158, sd 0.22, z = 6.9; next form -3.166). With the pairs shuffled five times the best keyword of all reached -3.209.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "The review rebuilt the table from the rule and decoded every group: same letters as in the issue.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "key_file": "key.json",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Additives 310542 and 245013 known from the bureau and sibling traffic; the keyword ПОБЕДА found by a word-list search on this message alone.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "tarruckwheeler",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "note": "Found the sheet; keyword, transcription, reading and translation (issue #5364, CC BY 4.0).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5364"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1920",
+    "note": "Additives and the keyword-table rule from the bureau's sheets (CAW-WBH I.301.8.631/1 p. 80)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "664/2 p.32",
+    "label": "Soviet radiogram 9DE to 9PZ, 5 December 1920, keyword ПОБЕДА",
+    "language": "ru",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "state": "decoded, not read",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_words": 16,
+    "holes": 8,
+    "read_share": 0.5,
+    "summary": "The acting head of Radio 19 signs message no. 84; the rest is broken.",
+    "note": "Counted on reading.md: a word with any bracketed letter or an unread stretch is a hole; тчк, тире, и and оп count as words. Not graded A or B: Three short pieces make sense (no. 84, acting head of Radio one nine). Half the words carry a corrected letter or are lost, and the message breaks off."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Words with a wrong or lost figure",
+    "blocker": "workable",
+    "detail": "The figures should be compared again with the scan and with any second copy; the keyword is rebuilt here, so corrected letters are holes."
+   }
+  ],
+  "fraction_read": 0.5,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "8 of 16 cipher words in reading.md come out exactly (review count, 30 Dec 2026)."
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "brochado1713",
+ "title": "José da Cunha Brochado to D. Luís da Cunha, London, 22 December 1713: the enciphered passage of Carta 134 (Torre do Tombo, Manuscritos da Livraria 638)",
+ "documents": [
+  {
+   "id": "carta134",
+   "read": "not read",
+   "shelfmark": "Torre do Tombo, Manuscritos da Livraria 638, PT/TT/MSLIV/0638, images m0275-m0276 (Carta 134)",
+   "date": "22 December 1713",
+   "year": 1713,
+   "country": "England",
+   "route": "London -> Utrecht",
+   "places": {
+    "from": "London",
+    "to": "Utrecht"
+   },
+   "language": "Portuguese",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No decipherment of this passage in the volume; the appendix deciphers other letters of the same key."
+   },
+   "length": {
+    "tokens": 70,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://digitarq.arquivos.pt/documentDetails/7049343e7af44ba7b4ec18e74e1b2cd7 (DigitArq scan, 1,280 px)",
+    "image_quality": "good",
+    "notes": "Signs read by Anthropic Claude on enlarged crops; two doubtful signs settled by William L. L. Williams V on a check sheet (31 Dec 2026), each against known signs. Not blind."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "monoalphabetic"
+  ],
+  "summary": "Letters for letters, one alphabet (the volume's Key 2): numbers 2-55 and some letter signs, several signs per letter, plus compound signs ff (s) and tt (l/ll). Dotted groups mixed into clear text; a group may hold two words.",
+  "symbol_kind": "digits and letters",
+  "word_division": "kept",
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Not deciphered in this volume. Printed selections (O Investigador Portuguez 1811-19; Cartas, ed. Dória, 1944; a Braga edition of 92 letters) and other manuscript copies (BL Add MS 20819; Academia das Ciências) not seen; none online (web search 31 Dec 2026).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "William L. L. Williams V chose the target from the Torre do Tombo sweep and settled two doubtful signs on a check sheet. Gemini paged the volume, transcribed the appendix pairs and searched the volume for the rare signs; Claude rebuilt the key, checked the signs on the scans and wrote this up.",
+  "tools": [
+   "Python (verify.py)",
+   "check sheets of enlarged signs"
+  ],
+  "models": [
+   "Anthropic Claude (Opus 5.5)",
+   "Google Gemini"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-31"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Volume paged on DigitArq; Carta 134's passage found to have no Decifrada in the appendix.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key 2 rebuilt by aligning the appendix cipher/Decifrada pairs and the cipher copy of Carta 123 with its Decifrada (key.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "crib testing"
+   ],
+   "what": "Carta 134 decoded with Key 2; 11 of 15 words come from the first value of every sign; four words need a second value or a correction (reviewer's count, 31 Dec).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Two doubtful signs settled on a check sheet by William L. L. Williams V; verify.py checks every word against key.tsv.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-31", "verdict": "not applicable", "notes": "passage of 15 words (70 signs): too short for the language-model test"},
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The appendix of the same volume gives cipher and decipherment of other letters in the same key; the key rebuilt from them reads this passage.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "new cipher with solution",
+    "note": "found in the Torre do Tombo sweep and read with Anthropic Claude and Gemini; doubtful signs settled by him on a check sheet",
+    "date": "2026-12-31"
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Each sign used has deciphered occurrences in the volume's appendix pairs or in the cipher copy of Carta 123 (counts and places in key.tsv).",
+  "gaps": [
+   {
+    "item": "ceder? (5.z.x.d.12)",
+    "blocker": "workable",
+    "detail": "The key gives cedor; the d-sign is o everywhere else in the volume."
+   },
+   {
+    "item": "do seu (20.25.f.24.e)",
+    "blocker": "workable",
+    "detail": "Needs the second values 20 = d (once, Carta 79) and e = u (11 times); first values give lo seg."
+   },
+   {
+    "item": "tallento (3.17.20.tt.19.m.a.d)",
+    "blocker": "workable",
+    "detail": "tt = ll (intelligencia) gives talllento; the reading takes tt as l, as the single crossed t is in Luis and Pellos."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "carta134",
+    "label": "Carta 134 (images m0275-m0276): the enciphered passage",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pt",
+    "state": "decoded, not read",
+    "read_share": 0.733,
+    "cipher_words": 15,
+    "holes": 4,
+    "summary": "Brochado suspects the Lord Treasurer (Oxford), 'this rogue', of delaying Portugal's peace to make it give way; impossible, he says, and only proof of his talent. 11 of 15 words come straight from the key; four need a second value or a correction."
+   }
+  ],
+  "notes": "No image in the repository; the DigitArq scans are linked.",
+  "fraction_read": 0.733,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "verify.py: 11 of 15 enciphered words read with the first value of every sign; ceder (key gives cedor), do and seu (second values 20 = d, e = u) and tallento (tt = ll gives talllento) are holes."
+ }
+}

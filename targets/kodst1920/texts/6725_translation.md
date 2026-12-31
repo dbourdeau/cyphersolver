@@ -4,4 +4,8 @@ Translation of 6725_reading.md (catalogue 6725, Ew/4 15/II, 10 Jan 1920). Square
 
 ## Translation
 
-[Decipher] the following German dispatch and […] […]ritz “[…] ([Pacher]) in the [Hungarian] delegat[i]on [to be handed over], [at the latest] […]day [in the evening]. [Wednesday] morning [travels] [from] […] a [secure] [opportunity] [to] Warsaw. […]
+[Decipher] the following German dispatch and […] h[…] […szem] KK […]ritz: “[…]te sil[…] […] [sch][…]en, […] […]ons[…] […]er ([Pacher]) [to be handed over] in the [Hungarian] [delegation], [at the latest] […]d[…]sta[g] [in the evening]. [Wednesday] early [travels] [from] […] [secure] [opportunity] [to] Warsaw. […]”
+
+## Note
+
+The quoted passage from “[…]te …” to “… Warsaw. […]” is in German (*… in der [ungarischen] Delegat[i]on zu [uebergeben], [spa]ete[ste]ns […]d[…]sta[g] [ab]ends. [Mittwoch] frueh [reist] v[on] […] [sichere] [Gelegenheit] [nach] Warschau. […]*) and is translated here from the German.

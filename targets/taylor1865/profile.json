@@ -877,6 +877,78 @@
         "image_quality": "fair",
         "notes": "Four blind AI transcriptions (B1, B2, helpers A and B). The cipher file gives the letters as the reading takes them from the image: F at letters 12, 16, 34, 64, 76, 81 (the clerk's E without the lower-right tick; the two later blind helpers read all six as E), T at letter 20 (WILL would need J) and Q at letter 77 (CLOCK would need C). Not checked by a person."
       }
+    },
+    {
+      "id": "buckner-navy-235-0154-aug30",
+      "read": "read",
+      "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 235 (NAID 24621771), frame 0154, MS p. 149",
+      "date": "30 Aug 1863",
+      "year": 1863,
+      "country": "Confederate States",
+      "route": "Loudon, Tennessee -> Chattanooga, Tennessee",
+      "places": {
+        "from": "Loudon, Tennessee",
+        "to": "Chattanooga, Tennessee"
+      },
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 30, Part 4 (warofrebellion304unit), prints the clear text ('burn bridges') without noting the cipher or keyword.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 10,
+        "distinct": 7,
+        "unit": "letters",
+        "measured": true,
+        "file": "addition_2026-12-30/transcription/235-0154-aug30.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "NARA catalog JPEG scan chapter-2-volume-235-0154.jpg (8585x3360 px)",
+        "image_quality": "good",
+        "notes": "Two visual transcriptions from enlarged grayscale crop (second reader blind; work/readers.tsv). 10/10 (100.0%) letters exact from blind first-choice shapes alone."
+      }
+    },
+    {
+      "id": "buckner-navy-235-0212-apr28",
+      "read": "read",
+      "shelfmark": "National Archives and Records Administration (US), RG 109, War Department Collection of Confederate Records, Chapter II, Volume 235 (NAID 24621771), frame 0212, MS p. 206 (inverted)",
+      "date": "28 Apr 1864",
+      "year": 1864,
+      "country": "Confederate States",
+      "route": "Abingdon, Virginia -> Dublin, Virginia",
+      "places": {
+        "from": "Abingdon, Virginia",
+        "to": "Dublin, Virginia"
+      },
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Official Records of the Union and Confederate Armies, Ser. I, Vol. 33 (warofrebellion33unit), p. 1323, prints the clear strength figures while omitting the cipher, keyword, and Buckner's opening sentence naming Maj. Stoddard Johnston.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 34,
+        "distinct": 20,
+        "unit": "letters",
+        "measured": true,
+        "file": "addition_2026-12-30/transcription/235-0212-apr28.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "NARA catalog JPEG scan chapter-2-volume-235-0212.jpg (8661x3390 px, rotated 180 degrees)",
+        "image_quality": "fair",
+        "notes": "Two visual transcriptions from enlarged grayscale crops (second reader blind; work/readers.tsv). 27/34 (79.4%) letters exact from blind first-choice shapes alone; 31/34 (91.2%) exact after resolving 4 blind-listed ink alternatives; 3 single-letter clerk slips kept verbatim."
+      }
     }
   ],
   "system": {
@@ -1295,28 +1367,127 @@
       "what": "Integration check of PR #676 (r20). RALLYTOTHEFRONT applied with a separate decoder to the filed letters and to each of the four blind transcriptions of the 11 April lower telegram: against the plaintext given, 1 letter differs on the filed letters (20), 6 on B1, 9 on B2, 12 on helper A, 11 on helper B; 15 places in all, of which five have no reader's first choice (20, 34, 64, 76, 77). NARA frame 0046 fetched again (sha256 d458c966..., as recorded): the six F the key needs lack the tick of the clerk's E; letter 20 is T; letter 77 is not settled; pencil 15s are visible. Own control with the shared English quadgram model: the fixed key on the two later blind transcriptions scores -3.66 and -3.71 per letter, the filed letters -2.25, against -4.10 for the best of 40 shuffles each hill-climbed over all 15-letter keys (median -4.44); an own short hill-climb recovers ...YTOTHEFRONT on B2 and ...TOTHEFRON. on B1. The contributor's frozen word test stays a miss (11 of 22 against 15). Levy telegram decrypted again with COMPLETE VICTORY: same words. The contributor's run_verify.py was not re-run (it needs /usr/share/dict/words, absent here); its printed plaintexts equal ours. Web and Internet Archive search for the phrase as a key: nothing found.",
       "result": "worked"
     },
-    {"date": "2026-11-24", "kind": "verification", "technique": ["manual reconstruction"], "what": "Three blind sign sheets (dudout/sign_check_2411/), Brice Dudout reader, built and scored by AI agents (Claude): 39 glyphs of vol. 196 fr. 0018, 0065, 0071, 0064 and 0056 where the glyph read in the aided alignment differs from the letter COME RETRIBUTION predicts; rules hashed before the thumbnails; controls 9/9. 29 glyphs re-read as the key predicts, 8 divergences confirmed as the clerk's own, 2 unresolved. Words no longer marked uncertain: fr. 0018 22 -> 28 of 44; 0065 11 -> 15 of 18; 0071 9 -> 12 of 14; 0064 8 -> 9 of 13; 0056 (D. W. Adams) 19 -> 22 of 27 (read_measure and reading files). Key and alignments unchanged; states left to the maintainer.", "result": "partial"},
-    {"date": "2026-11-24", "kind": "verification", "what": "Integration (maintainers, AI agent), owner's decision: fr. 0071 set to read by the short-text floor (14 cipher words, 2 holes, SELMA and MONTGOMERY; floor_used recorded). The other sheets' documents stay read in part, so the target class stays read in part.", "result": "worked"},
-    {"date": "2026-11-25", "kind": "verification", "technique": ["manual reconstruction"], "what": "Blind sign sheet D (dudout/sign_check_2511d/), Brice Dudout reader, built and scored by AI agents (Claude): 12 glyphs of vol. 196 fr. 0018 where the glyph read in the aided alignment differs from the letter COME RETRIBUTION predicts; rule hashed before the thumbnails (4b0bc29d...); controls 3/3. 7 glyphs re-read as the key predicts, 4 divergences confirmed as the clerk's own, g5p1 answered 'none / other form'. Words without [?] in fr. 0018: before 28 of 44, after 34 of 44 (MOBILE, THAN, SENT, EAST, BUT, FURLOUGHS); glyphs agreeing with the key 185 -> 192 of 203. Key and alignment unchanged.", "result": "worked"},
-    {"date": "2026-11-25", "kind": "verification", "technique": ["manual reconstruction"], "what": "Blind follow-up sheet E (dudout/sign_check_2511d/), Brice Dudout reader, built and scored by AI agents: 3 targets on fr. 0018, under the 8-sign minimum, so recorded here and in NOTES, not in outcome.sign_check. g5p1, g17p5 and g28p1 all answered Z (g5p1 against Z / T / L); controls 3/3. No word changes: words without [?] stay 34 of 44 (BRIGADES stays marked for g4p1); glyphs agreeing with the key 192 -> 193 of 203. The committed rule is redacted (a quoted remark); hash of the original rule 12d17840398aed22eb547e18bdf7b0575aa3a5b5148db51b582701b8550b60e3, declared, not checked. The 'TL' option shown on three questions is g5p1 itself, so the Z call rests on the choice of Z over T and L.", "result": "worked"},
-    {"date": "2026-11-26", "kind": "verification", "what": "Integration of PR #982 (maintainers, AI agent): owner-files.patch applied (six [?] marks removed in v196-0018-beauregard_read_measure.txt and _reading.md); fr. 0018 read_share 0.6364 -> 0.7727 (28 -> 34 of 44 sure words), under the owner rule of 25 Nov that a blind shape call may move read_share when NOTES and a step give the counts. State of fr. 0018 set by the house bar: 'decoded, not read' -> 'read in part' (44 cipher words, above the short-text floor, all read by sense in coherent sentences, 34 sure). The contributor's 300-letter rule is his own and not applied. Target class unchanged (read in part).", "result": "worked"},
-    {"date": "2026-12-05", "kind": "verification", "technique": ["key matching", "contextual inference"], "what": "Maintainer review of PR #1354 (kovapete, with an AI model): proposed reading of groups 5-13 of the upper telegram on vol. 11 fr. 0046 (39 letters, group 6 taken as one letter M), filed in fr0046a_2026-12-06/ and in NOTES as proposed, not applied to v11-0046a-maury_reading.md or to read_share. Recomputed here: with COME RETRIBUTION over the cipher letters only, the 87 letters of the proposed transcription decrypt to ONE OF THE TRAINS OUT A CARLOAD OF PRIVATE FREIGHT FOR MR GOODMAN BALES OF COTTON FOR THE RAIL ROAD COMPANY, so the arithmetic holds. Not shown: seven of the 39 letters (W in groups 5, 10, 11, T in 12, 13, I in 7, 8) were recorded by none of the four blind readers of 15 Nov and are chosen to fit the key, and group 6 as one letter rests on the same fit; the images were not re-read and no blind check of those seven letters exists. The reading stays a proposal until a blind sign sheet on those letters (as sheets D and E on fr. 0018) or a person's check settles them.", "result": "partial"},
     {
-     "date": "2026-12-17",
-     "kind": "verification",
-     "what": "Issue #2535 (OrjanLax345): nine telegrams decoded independently with the known keys. All nine and both key changes were already in this folder. Re-decrypted his 14 segments: 5 exact, 7 within 1-2 letters, 2 differ by phase; the 8 March steamboats segment reads at COMPLETE VICTORY offset 12 (checked). Recorded as a second statement of the open phase question; no change to counts or read shares.",
-     "result": "partial"
+      "date": "2026-11-24",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Three blind sign sheets (dudout/sign_check_2411/), Brice Dudout reader, built and scored by AI agents (Claude): 39 glyphs of vol. 196 fr. 0018, 0065, 0071, 0064 and 0056 where the glyph read in the aided alignment differs from the letter COME RETRIBUTION predicts; rules hashed before the thumbnails; controls 9/9. 29 glyphs re-read as the key predicts, 8 divergences confirmed as the clerk's own, 2 unresolved. Words no longer marked uncertain: fr. 0018 22 -> 28 of 44; 0065 11 -> 15 of 18; 0071 9 -> 12 of 14; 0064 8 -> 9 of 13; 0056 (D. W. Adams) 19 -> 22 of 27 (read_measure and reading files). Key and alignments unchanged; states left to the maintainer.",
+      "result": "partial"
     },
-    {"date": "2026-12-17", "kind": "verification", "what": "Review of #2535 in review_2026-12-17/audit.py. Offset 12 gives VTTEAMBOBTS on the posted group. At 13, omit K and read E as in reader A2 to restore STEAMBOATS through GA. EACH ENGINE repeats the start phase of GA for one group. No continuous reading of that passage.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "9 March PH gives ON at 24, backed by A1, A2 and sheet C q09. Either adjacent R can be excluded mathematically. Contrast favors excluding the faint second sign. 17 March MONTGOM[E]RY is unique in the five-volume vocabulary under a single omission. The Q remains absent.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "10 April STORES ALSO is the only corpus pair within one alphabet step throughout. 11 April Fresenius is supported by the preceding day’s clear order on frame 0044. Pencil counts favor the shorter #1354 stream but the signs remain open. The lower RALLY test reproduced byte for byte, including its failed thresholds.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "Additional provisional alignments in review_2026-12-17/winter.md. 23 January Martin, 1 February Davis (prior print), 3 February Stewart to Brent and 4 February Taylor to Brent. Known keys, with candidate readings and discrepancies separated. No scores adopted.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "15 March Taylor to Lee on vol. 196 frame 0068 p. 131. Both copies transcribed in review_2026-12-17/lee.md. With image-supported F at 11 the lower 51 letters and upper 38 letters re-encipher exactly using COME RETRIBUTION. The upper copy is crossed out. Aided reading awaiting review.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "14 February, vol. 196 frame 0023, to Maury. COME RETRIBUTION gives READY TO MOVE FROM NEW ORLEANS, 25/25. 22 March, vol. 11 frame 0003, to Forrest. Selected transcription gives 78/78 and expands the bracketed wording in OR I/49/2 p. 1144. See further.md.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "17 February, vol. 196 frame 0027, to Brent. The catalogue already corrects the early inventory. Pencil NPLVM restores FORCE and the phase. Selected text gives 347/354 including 103/104 beyond the extract in OR I/49/1 p. 1035. Earlier L/F/F choices gave 346/354. No claim of priority.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "13 March to Maury, march.py. The reconciled text gives 84/87. T under R accounts for all three discrepancies. F is the sole common replacement that makes three words in seven OR volumes. Counterexamples exclude a global rule.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "11 April upper, april.md. Among all 40 omissions and three repeated sign sets the unique pair-score winner is Kovacs's reading, also when leaving out each volume. Freeing seven signs ties nine titles. Allowing mismatches anywhere produces misleading winners. The first large enumeration was stopped and replaced by counting paths.", "result": "partial"},
-    {"date": "2026-12-17", "kind": "verification", "what": "April sign comparisons. All four W candidates cluster by nearest crop. The two proposed Ts do not. Prepared a separate 40-item offline sheet. No independent response or change of reading status. Scripts and reports in review_2026-12-17.", "result": "partial"}
+    {
+      "date": "2026-11-24",
+      "kind": "verification",
+      "what": "Integration (maintainers, AI agent), owner's decision: fr. 0071 set to read by the short-text floor (14 cipher words, 2 holes, SELMA and MONTGOMERY; floor_used recorded). The other sheets' documents stay read in part, so the target class stays read in part.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Blind sign sheet D (dudout/sign_check_2511d/), Brice Dudout reader, built and scored by AI agents (Claude): 12 glyphs of vol. 196 fr. 0018 where the glyph read in the aided alignment differs from the letter COME RETRIBUTION predicts; rule hashed before the thumbnails (4b0bc29d...); controls 3/3. 7 glyphs re-read as the key predicts, 4 divergences confirmed as the clerk's own, g5p1 answered 'none / other form'. Words without [?] in fr. 0018: before 28 of 44, after 34 of 44 (MOBILE, THAN, SENT, EAST, BUT, FURLOUGHS); glyphs agreeing with the key 185 -> 192 of 203. Key and alignment unchanged.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Blind follow-up sheet E (dudout/sign_check_2511d/), Brice Dudout reader, built and scored by AI agents: 3 targets on fr. 0018, under the 8-sign minimum, so recorded here and in NOTES, not in outcome.sign_check. g5p1, g17p5 and g28p1 all answered Z (g5p1 against Z / T / L); controls 3/3. No word changes: words without [?] stay 34 of 44 (BRIGADES stays marked for g4p1); glyphs agreeing with the key 192 -> 193 of 203. The committed rule is redacted (a quoted remark); hash of the original rule 12d17840398aed22eb547e18bdf7b0575aa3a5b5148db51b582701b8550b60e3, declared, not checked. The 'TL' option shown on three questions is g5p1 itself, so the Z call rests on the choice of Z over T and L.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "verification",
+      "what": "Integration of PR #982 (maintainers, AI agent): owner-files.patch applied (six [?] marks removed in v196-0018-beauregard_read_measure.txt and _reading.md); fr. 0018 read_share 0.6364 -> 0.7727 (28 -> 34 of 44 sure words), under the owner rule of 25 Nov that a blind shape call may move read_share when NOTES and a step give the counts. State of fr. 0018 set by the house bar: 'decoded, not read' -> 'read in part' (44 cipher words, above the short-text floor, all read by sense in coherent sentences, 34 sure). The contributor's 300-letter rule is his own and not applied. Target class unchanged (read in part).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "verification",
+      "technique": [
+        "key matching",
+        "contextual inference"
+      ],
+      "what": "Maintainer review of PR #1354 (kovapete, with an AI model): proposed reading of groups 5-13 of the upper telegram on vol. 11 fr. 0046 (39 letters, group 6 taken as one letter M), filed in fr0046a_2026-12-06/ and in NOTES as proposed, not applied to v11-0046a-maury_reading.md or to read_share. Recomputed here: with COME RETRIBUTION over the cipher letters only, the 87 letters of the proposed transcription decrypt to ONE OF THE TRAINS OUT A CARLOAD OF PRIVATE FREIGHT FOR MR GOODMAN BALES OF COTTON FOR THE RAIL ROAD COMPANY, so the arithmetic holds. Not shown: seven of the 39 letters (W in groups 5, 10, 11, T in 12, 13, I in 7, 8) were recorded by none of the four blind readers of 15 Nov and are chosen to fit the key, and group 6 as one letter rests on the same fit; the images were not re-read and no blind check of those seven letters exists. The reading stays a proposal until a blind sign sheet on those letters (as sheets D and E on fr. 0018) or a person's check settles them.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Issue #2535 (OrjanLax345): nine telegrams decoded independently with the known keys. All nine and both key changes were already in this folder. Re-decrypted his 14 segments: 5 exact, 7 within 1-2 letters, 2 differ by phase; the 8 March steamboats segment reads at COMPLETE VICTORY offset 12 (checked). Recorded as a second statement of the open phase question; no change to counts or read shares.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Review of #2535 in review_2026-12-17/audit.py. Offset 12 gives VTTEAMBOBTS on the posted group. At 13, omit K and read E as in reader A2 to restore STEAMBOATS through GA. EACH ENGINE repeats the start phase of GA for one group. No continuous reading of that passage.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "9 March PH gives ON at 24, backed by A1, A2 and sheet C q09. Either adjacent R can be excluded mathematically. Contrast favors excluding the faint second sign. 17 March MONTGOM[E]RY is unique in the five-volume vocabulary under a single omission. The Q remains absent.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "10 April STORES ALSO is the only corpus pair within one alphabet step throughout. 11 April Fresenius is supported by the preceding day’s clear order on frame 0044. Pencil counts favor the shorter #1354 stream but the signs remain open. The lower RALLY test reproduced byte for byte, including its failed thresholds.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Additional provisional alignments in review_2026-12-17/winter.md. 23 January Martin, 1 February Davis (prior print), 3 February Stewart to Brent and 4 February Taylor to Brent. Known keys, with candidate readings and discrepancies separated. No scores adopted.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "15 March Taylor to Lee on vol. 196 frame 0068 p. 131. Both copies transcribed in review_2026-12-17/lee.md. With image-supported F at 11 the lower 51 letters and upper 38 letters re-encipher exactly using COME RETRIBUTION. The upper copy is crossed out. Aided reading awaiting review.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "14 February, vol. 196 frame 0023, to Maury. COME RETRIBUTION gives READY TO MOVE FROM NEW ORLEANS, 25/25. 22 March, vol. 11 frame 0003, to Forrest. Selected transcription gives 78/78 and expands the bracketed wording in OR I/49/2 p. 1144. See further.md.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "17 February, vol. 196 frame 0027, to Brent. The catalogue already corrects the early inventory. Pencil NPLVM restores FORCE and the phase. Selected text gives 347/354 including 103/104 beyond the extract in OR I/49/1 p. 1035. Earlier L/F/F choices gave 346/354. No claim of priority.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "13 March to Maury, march.py. The reconciled text gives 84/87. T under R accounts for all three discrepancies. F is the sole common replacement that makes three words in seven OR volumes. Counterexamples exclude a global rule.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "11 April upper, april.md. Among all 40 omissions and three repeated sign sets the unique pair-score winner is Kovacs's reading, also when leaving out each volume. Freeing seven signs ties nine titles. Allowing mismatches anywhere produces misleading winners. The first large enumeration was stopped and replaced by counting paths.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "April sign comparisons. All four W candidates cluster by nearest crop. The two proposed Ts do not. Prepared a separate 40-item offline sheet. No independent response or change of reading status. Scripts and reports in review_2026-12-17.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "reading",
+      "what": "Andrew Beling, with AI agents (addition_2026-12-30/): added two earlier witnesses of THENAVYOURPRIDE — Maj. Gen. S. B. Buckner to Mackall (30 Aug 1863, Loudon) and to Breckinridge (28 Apr 1864) from NARA RG 109 Ch. II Vol. 235 (NAID 24621771, frames 0154 and 0212; 9 cipher words, 44 cipher letters), sixteen months earlier than previously documented in taylor1865. Both clear texts are printed in OR I/30/4 and I/33 p. 1323; the archival scan restores Buckner's omitted reference to Maj. Stoddard Johnston's summer 1863 key.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "class": "read in part",
@@ -1339,13 +1510,101 @@
       "historical consistency"
     ],
     "sign_check": [
-      {"date": "2026-11-24", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 14, "controls": 3, "controls_passed": 3, "as_transcribed": 3, "corrected": 11, "unresolved": 0, "not_counted": 0, "rule": "dudout/sign_check_2411/sheet-A-rule.md (24 Nov 2026, before the thumbnails and the answers)", "rule_hash": "9e91460552be145769dca42ee17b53c670ba4937d10444228e8375480e6db2a0", "sheet_faults": "the F option showed two examples and only the first is the clerk's F (reviewer remark); the second (g4p1, F of FIM, no lower bar) is labelled F2 (no value); the 7 F answers match the first form", "note": "vol. 196 fr. 0018 (Taylor to Beauregard, 10 Feb 1865), aided alignment nov1, key unchanged. 11 glyphs re-read as the key predicts (F at g1p2, g5p4, g10p3, g12p2, g18p2, g24p4, g25p3; L g11p4; M g9p1, g15p2; E g14p1); 3 divergences confirmed as the clerk's own (g16p2 E, g7p2 V, g12p1 V). Words unmarked: BRANTLEYS, EXPIRE, THESE, TOTAL, OVER, TWO (22 -> 28 of 44). Not a human_check: AI agents built and scored the sheet."},
-      {"date": "2026-11-24", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 15, "controls": 3, "controls_passed": 3, "as_transcribed": 3, "corrected": 11, "unresolved": 1, "not_counted": 0, "rule": "dudout/sign_check_2411/sheet-B-rule.md, written before any thumbnail was cut and before the answers, with a written integration clause", "rule_hash": "9602d769ad8a8260c10b39427f462906bc65e772ee26095138a7055c64d01476", "sheet_faults": "none reported", "note": "NARA RG 109 ch. II vol. 196, fr. 0065 (Taylor to Maury, 13 Mar 1865) and fr. 0071 (Surget to Taylor, 17 Mar 1865). Reading by Payne/nov1 (aided alignment nov9); key unchanged. 11 glyphs re-read as the key predicts (0065: g2p3 I, g5p5 F, g13p5 M, g17p4 M; 0071: g5p2 F, g5p3 F, g8p5 F, g8p6 F, g9p7 F, g9p8 M, g9p9 F). 3 divergences confirmed as the clerk's own (0065 g14p1 T, g19p1 T; 0071 g13p4 N). 0065 g15p2: form T chosen, neither read I nor key F: unresolved. Words now unmarked: 0065 FOR, EIGHT, THOMAS, RELIEVING; 0071 MOBILE, COMPEL, EVACUATION. Not a human_check: AI agents built the sheet; Brice answered. 0065 11 -> 15 of 18, 0071 9 -> 12 of 14 unmarked words."},
-      {"date": "2026-11-24", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 10, "controls": 3, "controls_passed": 3, "as_transcribed": 2, "corrected": 7, "unresolved": 1, "not_counted": 0, "rule": "dudout/sign_check_2411/sheet-C-rule.md plus sheet-C-rule-amendment-1.md (0064 g6p1 withdrawn: pencil mark on the sign), written before any thumbnail was cut and before the answers, with a written integration clause", "rule_hash": "a51d2e226442d72e67e51c5fc86864ec11abcc7380d0cde1ad663f793304ca42", "sheet_faults": "none reported", "note": "NARA RG 109 ch. II vol. 196, fr. 0064 (Taylor to the Secretary of War, 13 Mar 1865) and fr. 0056 (to D. W. Adams, 9 Mar 1865). Reading by Payne/nov1 (aided alignment nov9); key unchanged. 7 glyphs re-read as the key predicts (0064: g8p5 K, g9p2 L, g14p8 L; 0056: g9p4 F, g9p5 L, g17p5 V, g18p2 I). 2 divergences confirmed as the clerk's own (0064 g9p3 T, g10p1 T). 0056 g6p1: form P chosen (shape of the sure P at 0056 g3p4, a distractor option), neither read I nor key J: unresolved. Words now unmarked: 0064 RESERVES (last word); 0056 MONTGOMERY, ENGINES, SUPT. Not a human_check: AI agents built the sheet; Brice answered. 0064 8 -> 9 of 13, 0056 19 -> 22 of 27 unmarked words."},
-      {"date": "2026-11-25", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 12, "controls": 3, "controls_passed": 3, "as_transcribed": 4, "corrected": 7, "unresolved": 1, "not_counted": 0, "rule": "dudout/sign_check_2511d/sheet-D-rule.md plus sheet-D-rule-amendment-1.md (two V examples re-cropped, before any answer), written and hashed before any thumbnail was cut", "rule_hash": "4b0bc29d1e68f6f3a7fc58c62431659d120252e606cef1608daa6837f150be69", "sheet_faults": "none reported; groups 26-49 segmented by eye for this sheet and the g23p5 box of sheet A recomputed (not checked by the integration review)", "note": "vol. 196 fr. 0018 (Taylor to Beauregard, 10 Feb 1865), aided alignment nov1, key unchanged. 7 glyphs re-read as the key predicts (F g29p2, g29p5, g35p4; L g32p2, g37p1, g48p3; M g34p1); 4 divergences confirmed as the clerk's own (g14p2 I, g23p5 C, g27p2 G, g31p1 R); g5p1 answered 'none / other form' (followed up on sheet E, 3 targets, NOTES and solution steps only: Z). Words unmarked: MOBILE, THAN, SENT, EAST, BUT, FURLOUGHS (28 -> 34 of 44 words without [?]; glyphs agreeing with the key 185 -> 192 of 203, 193 after sheet E). Answer file redacted at q11 (a free-text remark); original SHA-256 61d312febcf4500ddea747d09ced5726113ecf8598b0eb94ce5ec3902031b1db, declared, not checked. Not a human_check: AI agents built and scored the sheet."}
+      {
+        "date": "2026-11-24",
+        "checker": "Brice Dudout",
+        "checker_kind": "project",
+        "model_roles": [
+          "rule",
+          "thumbnails",
+          "sheet",
+          "scoring",
+          "remarks"
+        ],
+        "signs_checked": 14,
+        "controls": 3,
+        "controls_passed": 3,
+        "as_transcribed": 3,
+        "corrected": 11,
+        "unresolved": 0,
+        "not_counted": 0,
+        "rule": "dudout/sign_check_2411/sheet-A-rule.md (24 Nov 2026, before the thumbnails and the answers)",
+        "rule_hash": "9e91460552be145769dca42ee17b53c670ba4937d10444228e8375480e6db2a0",
+        "sheet_faults": "the F option showed two examples and only the first is the clerk's F (reviewer remark); the second (g4p1, F of FIM, no lower bar) is labelled F2 (no value); the 7 F answers match the first form",
+        "note": "vol. 196 fr. 0018 (Taylor to Beauregard, 10 Feb 1865), aided alignment nov1, key unchanged. 11 glyphs re-read as the key predicts (F at g1p2, g5p4, g10p3, g12p2, g18p2, g24p4, g25p3; L g11p4; M g9p1, g15p2; E g14p1); 3 divergences confirmed as the clerk's own (g16p2 E, g7p2 V, g12p1 V). Words unmarked: BRANTLEYS, EXPIRE, THESE, TOTAL, OVER, TWO (22 -> 28 of 44). Not a human_check: AI agents built and scored the sheet."
+      },
+      {
+        "date": "2026-11-24",
+        "checker": "Brice Dudout",
+        "checker_kind": "project",
+        "model_roles": [
+          "rule",
+          "thumbnails",
+          "sheet",
+          "scoring",
+          "remarks"
+        ],
+        "signs_checked": 15,
+        "controls": 3,
+        "controls_passed": 3,
+        "as_transcribed": 3,
+        "corrected": 11,
+        "unresolved": 1,
+        "not_counted": 0,
+        "rule": "dudout/sign_check_2411/sheet-B-rule.md, written before any thumbnail was cut and before the answers, with a written integration clause",
+        "rule_hash": "9602d769ad8a8260c10b39427f462906bc65e772ee26095138a7055c64d01476",
+        "sheet_faults": "none reported",
+        "note": "NARA RG 109 ch. II vol. 196, fr. 0065 (Taylor to Maury, 13 Mar 1865) and fr. 0071 (Surget to Taylor, 17 Mar 1865). Reading by Payne/nov1 (aided alignment nov9); key unchanged. 11 glyphs re-read as the key predicts (0065: g2p3 I, g5p5 F, g13p5 M, g17p4 M; 0071: g5p2 F, g5p3 F, g8p5 F, g8p6 F, g9p7 F, g9p8 M, g9p9 F). 3 divergences confirmed as the clerk's own (0065 g14p1 T, g19p1 T; 0071 g13p4 N). 0065 g15p2: form T chosen, neither read I nor key F: unresolved. Words now unmarked: 0065 FOR, EIGHT, THOMAS, RELIEVING; 0071 MOBILE, COMPEL, EVACUATION. Not a human_check: AI agents built the sheet; Brice answered. 0065 11 -> 15 of 18, 0071 9 -> 12 of 14 unmarked words."
+      },
+      {
+        "date": "2026-11-24",
+        "checker": "Brice Dudout",
+        "checker_kind": "project",
+        "model_roles": [
+          "rule",
+          "thumbnails",
+          "sheet",
+          "scoring",
+          "remarks"
+        ],
+        "signs_checked": 10,
+        "controls": 3,
+        "controls_passed": 3,
+        "as_transcribed": 2,
+        "corrected": 7,
+        "unresolved": 1,
+        "not_counted": 0,
+        "rule": "dudout/sign_check_2411/sheet-C-rule.md plus sheet-C-rule-amendment-1.md (0064 g6p1 withdrawn: pencil mark on the sign), written before any thumbnail was cut and before the answers, with a written integration clause",
+        "rule_hash": "a51d2e226442d72e67e51c5fc86864ec11abcc7380d0cde1ad663f793304ca42",
+        "sheet_faults": "none reported",
+        "note": "NARA RG 109 ch. II vol. 196, fr. 0064 (Taylor to the Secretary of War, 13 Mar 1865) and fr. 0056 (to D. W. Adams, 9 Mar 1865). Reading by Payne/nov1 (aided alignment nov9); key unchanged. 7 glyphs re-read as the key predicts (0064: g8p5 K, g9p2 L, g14p8 L; 0056: g9p4 F, g9p5 L, g17p5 V, g18p2 I). 2 divergences confirmed as the clerk's own (0064 g9p3 T, g10p1 T). 0056 g6p1: form P chosen (shape of the sure P at 0056 g3p4, a distractor option), neither read I nor key J: unresolved. Words now unmarked: 0064 RESERVES (last word); 0056 MONTGOMERY, ENGINES, SUPT. Not a human_check: AI agents built the sheet; Brice answered. 0064 8 -> 9 of 13, 0056 19 -> 22 of 27 unmarked words."
+      },
+      {
+        "date": "2026-11-25",
+        "checker": "Brice Dudout",
+        "checker_kind": "project",
+        "model_roles": [
+          "rule",
+          "thumbnails",
+          "sheet",
+          "scoring",
+          "remarks"
+        ],
+        "signs_checked": 12,
+        "controls": 3,
+        "controls_passed": 3,
+        "as_transcribed": 4,
+        "corrected": 7,
+        "unresolved": 1,
+        "not_counted": 0,
+        "rule": "dudout/sign_check_2511d/sheet-D-rule.md plus sheet-D-rule-amendment-1.md (two V examples re-cropped, before any answer), written and hashed before any thumbnail was cut",
+        "rule_hash": "4b0bc29d1e68f6f3a7fc58c62431659d120252e606cef1608daa6837f150be69",
+        "sheet_faults": "none reported; groups 26-49 segmented by eye for this sheet and the g23p5 box of sheet A recomputed (not checked by the integration review)",
+        "note": "vol. 196 fr. 0018 (Taylor to Beauregard, 10 Feb 1865), aided alignment nov1, key unchanged. 7 glyphs re-read as the key predicts (F g29p2, g29p5, g35p4; L g32p2, g37p1, g48p3; M g34p1); 4 divergences confirmed as the clerk's own (g14p2 I, g23p5 C, g27p2 G, g31p1 R); g5p1 answered 'none / other form' (followed up on sheet E, 3 targets, NOTES and solution steps only: Z). Words unmarked: MOBILE, THAN, SENT, EAST, BUT, FURLOUGHS (28 -> 34 of 44 words without [?]; glyphs agreeing with the key 185 -> 192 of 203, 193 after sheet E). Answer file redacted at q11 (a free-text remark); original SHA-256 61d312febcf4500ddea747d09ced5726113ecf8598b0eb94ce5ec3902031b1db, declared, not checked. Not a human_check: AI agents built and scored the sheet."
+      }
     ],
     "provenance": "contributed",
-    "notes": "23 documented telegrams, with different reading states and explicit raw/reconstructed distinctions. Includes existing printed and pencil decipherments, known-key contextual readings and earlier key recovery from external plaintext. New November 9 work covers seven further messages; see REPORT-2026-11-09.md and WORKLOG.md. March 8\u20139 recipient-specific evidence does not establish a universal key switch. Overall fraction unknown: remaining passages across three volumes are not exhaustively inventoried. No complete-target or novel-plaintext claim; model reviews are not independent handwriting verification. 15 Nov 2026 (PR #676): two further telegrams entered; the 11 April lower telegram uses a fifth key, RALLY TO THE FRONT, recovered from the ciphertext alone (method for that document: key recovered from ciphertext-only), not found in any key list opened.",
+    "notes": "23 documented telegrams, with different reading states and explicit raw/reconstructed distinctions. Includes existing printed and pencil decipherments, known-key contextual readings and earlier key recovery from external plaintext. New November 9 work covers seven further messages; see REPORT-2026-11-09.md and WORKLOG.md. March 8–9 recipient-specific evidence does not establish a universal key switch. Overall fraction unknown: remaining passages across three volumes are not exhaustively inventoried. No complete-target or novel-plaintext claim; model reviews are not independent handwriting verification. 15 Nov 2026 (PR #676): two further telegrams entered; the 11 April lower telegram uses a fifth key, RALLY TO THE FRONT, recovered from the ciphertext alone (method for that document: key recovered from ciphertext-only), not found in any key list opened.",
     "gaps": [
       {
         "item": "Remaining passages in all three volumes",
@@ -1494,12 +1753,27 @@
         "covers": "fr. 0046 upper telegram, groups 5-13"
       },
       {
-       "who": "johansson",
-       "role": "verification",
-       "date": "2026-12-16",
-       "note": "Issue #2535: independent full-telegram decodes of nine telegrams with an AI assistant (Gemini), not blind: five of fourteen segments reproduce exactly, seven within one or two letters, two differ by phase (the 8 March steamboats segment reads at key offset 12, not 13). His fr. 0046 upper reading matches the filed proposal of 6 Dec word for word. Counts and read shares unchanged",
-       "source": "https://github.com/dbourdeau/cyphersolver/issues/2535",
-       "published": true
+        "who": "johansson",
+        "role": "verification",
+        "date": "2026-12-16",
+        "note": "Issue #2535: independent full-telegram decodes of nine telegrams with an AI assistant (Gemini), not blind: five of fourteen segments reproduce exactly, seven within one or two letters, two differ by phase (the 8 March steamboats segment reads at key offset 12, not 13). His fr. 0046 upper reading matches the filed proposal of 6 Dec word for word. Counts and read shares unchanged",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2535",
+        "published": true
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-30",
+        "covers": "Buckner to Mackall (30 Aug 1863) and Buckner to Breckinridge (28 Apr 1864) in THENAVYOURPRIDE",
+        "note": "Andrew Beling, with AI agents: transcribed both archival NARA RG 109 Vol. 235 cipher originals twice (second blind), matched THENAVYOURPRIDE (method: read with known key; earliest known Aug 1863-Apr 1864 witness), and restored Buckner's omitted line on Maj. Stoddard Johnston's summer 1863 key (addition_2026-12-30/)."
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "published": true,
+        "covers": "Buckner 235-0154 (30 Aug 1863) and 235-0212 (28 Apr 1864)",
+        "note": "Contemporary 1863-1864 decipherments printed in clear in Official Records Ser. I Vol. 30 Pt. 4 and Vol. 33 p. 1323.",
+        "source": "https://archive.org/details/warofrebellion33unit"
       }
     ],
     "texts": [
@@ -1985,11 +2259,42 @@
           "date": "2026-11-15",
           "note": "Model review: reread as sentences with the clear words, two continuous English sentences that fit the evacuation of Mobile on the night of 11 April; two holes. Check by a person, 15 Nov 2026: Daniel Bourdeau looked at eight boxed words cut from the frame (review_2026-11-15/taylor1865_review_sheet.jpg, cut from NARA frame 0046, public domain) and agrees with the model reviewer letter by letter: F, not E, in QFBT, RFU, CFLGWGN, FLMWE, PEFQV and EMFCKYSB (no lower-right tick, against the ticked E beside them; FLMWE less sure, ink specks under the letter); V, not Y, at letter 1 (no descender); T at letter 20, so WILL stays a hole; Q at letter 77 (the tail is a blot in darker ink; C possible, not read), so CLOCK stays a hole; letter 7 at the gutter not settled (M or N). Not a blind check: he saw the model's letter-by-letter reading and what the key needs before answering."
         }
+      },
+      {
+        "doc": "buckner-navy-235-0154-aug30", "reading_review": {"grade": "A", "by": "PR review of #5344 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "2 of 2 cipher words, complete the clear sentence"},
+        "label": "235-0154-aug30: Buckner to Mackall, 30 Aug 1863",
+        "transcription": "addition_2026-12-30/transcription/235-0154-aug30.txt",
+        "decryption": "addition_2026-12-30/decryption.txt",
+        "reading": "addition_2026-12-30/reading/235-0154-aug30.md",
+        "translation": "addition_2026-12-30/translation/235-0154-aug30.md",
+        "language": "en",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 2,
+        "holes": 0,
+        "summary": "Buckner asks Mackall whether to burn the bridge and steamers at Loudon during the evacuation to the Hiwassee and asks for a ciphered reply to authenticate the withdrawal order.",
+        "note": "Method: read with known key (THENAVYOURPRIDE). Clear text printed in Official Records (not a first break); earliest known witness of THENAVYOURPRIDE (Aug 1863 - Apr 1864)."
+      },
+      {
+        "doc": "buckner-navy-235-0212-apr28", "reading_review": {"grade": "A", "by": "PR review of #5344 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "7 of 7 cipher words"},
+        "label": "235-0212-apr28: Buckner to Breckinridge, 28 Apr 1864",
+        "transcription": "addition_2026-12-30/transcription/235-0212-apr28.txt",
+        "decryption": "addition_2026-12-30/decryption.txt",
+        "reading": "addition_2026-12-30/reading/235-0212-apr28.md",
+        "translation": "addition_2026-12-30/translation/235-0212-apr28.md",
+        "language": "en",
+        "state": "read",
+        "read_share": 1.0,
+        "cipher_words": 7,
+        "holes": 0,
+        "summary": "Citing the key known to Maj. Stoddard Johnston from summer 1863, Buckner reports his departmental strength at about two thousand infantry, three cavalry brigades, and at most four thousand able to assemble at one point.",
+        "note": "Method: read with known key (THENAVYOURPRIDE). Clear text printed in Official Records (not a first break); earliest known witness of THENAVYOURPRIDE (Aug 1863 - Apr 1864)."
       }
     ],
     "key_file": [
       "key.md",
-      "continuation_key.md"
+      "continuation_key.md",
+      "addition_2026-12-30/key.tsv"
     ]
   }
 }

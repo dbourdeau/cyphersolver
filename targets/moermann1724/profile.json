@@ -230,9 +230,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-12-26",
-  "last_date": "2026-12-26"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -336,14 +336,20 @@
    ],
    "what": "Drafts of 23 September, 18 November and 9 December, 166 cipher words: 151 sure, 7 probable, 6 supplied, 2 open. A second agent, who did not see the reading, found the same names and the same two open numbers; one word it doubted was marked down, which took the draft of 23 September from 0.957 to 0.947.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z. Two words leave the braces (conferenz, vortsezung). Now 436 sure, 24 probable, 21 supplied, 2 open of 483 cipher words; before: 434 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.898,
+  "fraction_read": 0.902,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 434/483; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 436/483; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
   "method_basis": "Values from the sibling folders; two new ones from the context, both grade D.",
@@ -366,7 +372,7 @@
   ],
   "gaps": [
    {
-    "item": "values given from the context (ich, befelch, underthenigst, conferenz, freund, meinung and others)",
+    "item": "values given from the context (ich, befelch, underthenigst, freund, meinung and others)",
     "blocker": "workable",
     "detail": "other letters with words above the numbers may confirm them; ich alone accounts for 8 of the 19 probable words"
    },
@@ -405,8 +411,8 @@
     "summary": "The Empress Amalia has been to Laxenburg and spoken with the reigning Empress about Count Cifuentes. Perlas advises to put the matter before Prince Eugene; Amalia has spoken with Sinzendorff. The envoy asks for orders.",
     "cipher_markup": "**",
     "cipher_words": 314,
-    "holes": 34,
-    "read_share": 0.891,
+    "holes": 33,
+    "read_share": 0.894,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    },
    {
@@ -473,8 +479,8 @@
     "summary": "Sinzendorff suggests drawing a line through the matter; Eugene shakes his head. The envoy has spoken with the Landmarschall Count {Harrach}. A postscript speaks of a possible negotiation about Eichstaett.",
     "cipher_markup": "**",
     "cipher_words": 32,
-    "holes": 6,
-    "read_share": 0.812,
+    "holes": 5,
+    "read_share": 0.843,
     "note": "Too short to be tested alone. The name Harrach rests on a grade D value. Every word that needs a value given from the context, is supplied or is open counts as a hole. reading_review is left to the reviewer."
    }
   ],

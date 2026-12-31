@@ -207,6 +207,111 @@
     "from": "Mexico City",
     "to": "Mexico"
    }
+  },
+  {
+   "id": "Ms.M/T.1725 c.16",
+   "read": "read",
+   "shelfmark": "Biblioteca Nacional de México (UNAM), Archivo Francisco I. Madero, Ms.M/T.1725 c.16",
+   "date": "1911-05-28",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Ciudad Juárez -> Mexico City",
+   "places": {
+    "from": "Ciudad Juárez",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 21,
+    "unit": "symbols",
+    "measured": true,
+    "file": "wheeler_5461/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000075982",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent from the library's large scan. Compared with the scan in the review by an AI agent: it agrees. No person has checked it."
+   }
+  },
+  {
+   "id": "Ms.M/T.1850 c.17",
+   "read": "read",
+   "shelfmark": "Biblioteca Nacional de México (UNAM), Archivo Francisco I. Madero, Ms.M/T.1850 c.17",
+   "date": "1911-05-30",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Ciudad Juárez -> Mexico City",
+   "places": {
+    "from": "Ciudad Juárez",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 61,
+    "distinct": 35,
+    "unit": "symbols",
+    "measured": true,
+    "file": "wheeler_5461/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000074833",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent from the library's large scan. Not compared with the scan in the review: the library gave no file. No person has checked it."
+   }
+  },
+  {
+   "id": "Ms.M/T.1869 c.17",
+   "read": "not read",
+   "shelfmark": "Biblioteca Nacional de México (UNAM), Archivo Francisco I. Madero, Ms.M/T.1869 c.17",
+   "date": "1911-05-31",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "San Antonio, Texas -> El Paso, Texas",
+   "places": {
+    "from": "San Antonio, Texas",
+    "to": "El Paso, Texas"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet."
+   },
+   "length": {
+    "tokens": 129,
+    "distinct": 67,
+    "unit": "symbols",
+    "measured": true,
+    "file": "wheeler_5461/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000074974",
+    "image_quality": "good",
+    "notes": "Copied by the contributor's agent from the library's large scan. Compared with the scan in the review by an AI agent: it agrees. No person has checked it."
+   }
   }
  ],
  "system": {
@@ -251,7 +356,7 @@
    "PR review of #2530 by an AI agent for the maintainers (17 Dec 2026)"
   ],
   "first_date": "2026-11-11",
-  "last_date": "2026-12-17"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -382,6 +487,15 @@
    "kind": "reading",
    "what": "Issue #2636 (Vincent Johansson, OrjanLax345, AI-assisted): the whole wire CMXV.16.1561.12-13 (Vázquez Gómez to Madero, 19 Apr 1911) transcribed and decoded with key.tsv unchanged; besides armisticio, de paz and trato (issue #2215): triunfo está (zt/zo, mk/mj repaired), tregua (gt/go, hb/wb repaired, a fused to atratare), con Méx (n, x clear). Reproduced at the round-14 review from the CEHM scan and the card; 45 of 48 words read (93.8%), outside the 39 of 41; the pencil notes of the time (armisticio, riunf, esta, co mex, '(No se entiende)') recorded as a partial period decipherment.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Issue #5461 (Tarruck Wheeler, with Claude): 3 more telegrams matched to card Clave G.A.; repeated by script in the review.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -473,6 +587,19 @@
     "date": "2011-01-01",
     "note": "Printed the four groups of the 9 Jul 1911 letter (Documenta & Instrumenta 9 (2011), p. 28 n. 4) and noted that the system differs from the Sirión Sarabia letter of 8 Oct 1911.",
     "source": "https://revistas.ucm.es/index.php/DOCU/es/article/download/38056/36817/43528"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: the telegram CMXV.14.1348.2-5 of 12 March 1911 with the Clave G.A. card; PR #5045, gonzalezgarza_mar1911_beling/; not in the counts of this record."
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "identification",
+    "date": "2026-12-30",
+    "note": "More telegrams of May and June 1911 found, copied, matched to the archive's card and deciphered (issue #5461), with Claude (Anthropic).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5461"
    }
   ],
   "gaps": [
@@ -515,6 +642,11 @@
     "item": "FHFM folio 8502 (catalogue 4443): the rest of the letter of 9 Jul 1911",
     "blocker": "needs-physical-access",
     "detail": "only four groups are printed by Narváez 2011; the Fondo Histórico Francisco I. Madero originals are not online"
+   },
+   {
+    "item": "Ms.M/T.1869 c.17 (issue #5461): hermanos, Belden, conspiración, autoridades, aprehensión, proseguir, extradición",
+    "blocker": "needs-physical-access",
+    "detail": "The slips stand on the only sheet known; the sender's form or a clear copy would settle them."
    }
   ],
   "notes": "Two telegrams read with the archive's Clave G.A. card; the card was validated beforehand on period decipherments of eight sibling telegrams (A = 0.866, passed). By the README rule (words) 39 of 41 = 95.1% over both, but 1432.1-4 alone is 18 of 20 = 90% (two words repaired by the sense), so the target is read in part; 1561.7-13 is read in full. The card's transcription is the contributor's, checked by no second reader. The three telegrams in the turning grille are on nuevaclave1911, a different cipher with its own page. Added 21 Nov 2026 from PR #831 (Daniel Jalkut): 1695.1-2 of 5 May 1911, read from the decipherment of the time (2 of 2 cipher words), and 1695.2-2, decoded, not read; neither is in the 39 of 41.",
@@ -627,6 +759,75 @@
     "state": "decoded, not read",
     "summary": "Four groups decode with the Clave G.A. card to mader[?] and [?]stro[?] (9 of 9 complete pairs): the letter is in the Clave G.A. card ('Dr. V.G.'), 'mader' is almost certainly Madero's name. No sentence; not counted as read.",
     "note": "The pairs run across GATHI and NKBCB. The full letter (FHFM folio 8502) is not online."
+   },
+   {
+    "doc": "Ms.M/T.1725 c.16",
+    "label": "28 May 1911, Madero to Vázquez Gómez: accept Treviño’s resignation",
+    "state": "read",
+    "language": "es",
+    "transcription": "wheeler_5461/transcription.txt",
+    "decryption": "wheeler_5461/decryption.txt",
+    "reading": "wheeler_5461/reading.md",
+    "reading_section": "## 28 May 1911, Madero to Vázquez Gómez: accept Treviño’s resignation",
+    "translation": "wheeler_5461/translation.md",
+    "summary": "General Treviño has resigned his command; accept it if a friend replaces him.",
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Key card Clave G.A.. 4 of 4 cipher words straight from the card, 0 more from the pencil of the time, 0 holes. Outside the count of fraction_read.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5461 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Two whole sentences, nothing supplied."
+    }
+   },
+   {
+    "doc": "Ms.M/T.1850 c.17",
+    "label": "30 May 1911, Madero to Emilio Vázquez Gómez: a governor for Puebla",
+    "state": "read",
+    "language": "es",
+    "transcription": "wheeler_5461/transcription.txt",
+    "decryption": "wheeler_5461/decryption.txt",
+    "reading": "wheeler_5461/reading.md",
+    "reading_section": "## 30 May 1911, Madero to Emilio Vázquez Gómez: a governor for Puebla",
+    "translation": "wheeler_5461/translation.md",
+    "summary": "Cabrera would suit Veracruz better than Puebla; name Felipe T. Contreras or Cañete in Puebla.",
+    "cipher_words": 11,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Key card Clave G.A.. 11 of 11 cipher words straight from the card, 0 more from the pencil of the time, 0 holes. Outside the count of fraction_read.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5461 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences, nothing supplied."
+    }
+   },
+   {
+    "doc": "Ms.M/T.1869 c.17",
+    "label": "31 May 1911, Aguirre Benavides to Madero: how to have the brothers arrested",
+    "state": "decoded, not read",
+    "language": "es",
+    "transcription": "wheeler_5461/transcription.txt",
+    "decryption": "wheeler_5461/decryption.txt",
+    "reading": "wheeler_5461/reading.md",
+    "reading_section": "## 31 May 1911, Aguirre Benavides to Madero: how to have the brothers arrested",
+    "translation": "wheeler_5461/translation.md",
+    "summary": "To arrest the Garza Galán brothers, witnesses must name them in a sworn statement; then the sheriff can act. Half of the cipher words have slips.",
+    "cipher_words": 16,
+    "holes": 7,
+    "read_share": 0.562,
+    "note": "Key card Clave G.A.. 8 of 16 cipher words straight from the card, 1 more from the pencil of the time, 7 holes. Outside the count of fraction_read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5461 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "The middle is garbled in the clear words too."
+    }
    }
   ],
   "parts": [

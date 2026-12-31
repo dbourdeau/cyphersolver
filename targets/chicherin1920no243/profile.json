@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no243",
+  "title": "Georgy Chicherin to Viktor Kopp, Moscow ELLA dispatch 243 (no. 6305) of 19 October 1920 (Catalogue 11184)",
+  "documents": [
+    {
+      "id": "11184",
+      "read": "not read",
+      "date": "1920-10-19",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, f. 12, PDF p. 13, Torun radio intercept 1952 (Moscow radio no. 319, w. 115, dispatch no. 243 / 6305)",
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin (Moscow) -> Viktor Kopp (Berlin)",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing preamble, spoken indicator, date, serial 6305, and Chicherin signature appear on the Polish intercept sheet; no printed plaintext located in DVP SSSR Vol. III."
+      },
+      "length": {
+        "tokens": 450,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=13",
+        "image_quality": "fair",
+        "notes": "Transcribed from high-resolution CAW-WBH p. 13 scan incorporating the Polish clerk's pencilled collation corrections (transcription.txt, 95 five-letter/irregular groups + final c) and aligned in key.json to the 466-cell grid matching indicator 58466 (450 visible letters and 16 '?' masks in ciphertext.txt)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 24-column ragged columnar transposition over 466 Latin-transliterated Russian character cells (ELLA indicator 58466; 10 columns of length 20 and 14 columns of length 19).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "key_order": "not applicable",
+    "word_division": "partial",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Checked Cyphersolver repository targets (212 known orders), catalogue.json, open/closed PRs, DVP SSSR Vol. III, Sovetsko-germanskie otnosheniya Vol. 2, DECODE, Cryptiana, and HistoCrypt/Cryptologia indexes (PRIOR_ART.md); AVP RF and TNA HW 12 unchecked."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Joao Costa (joaocpst-code) directed cryptanalysis and verification; Antigravity (Gemini Neon) transcribed the CAW-WBH scan, identified the 11-cell repeat/interference anomaly at groups 24-26, recovered the novel 24-column order ciphertext-only via multi-threaded Rust simulated annealing and Or-opt refinement, aligned the Russian reading and English translation, and ran external-LM permutation and shuffled-refit controls.",
+    "models": [
+      "Antigravity (Gemini Neon)"
+    ],
+    "tools": [
+      "24-thread Rust SA + Or-opt columnar solver (frozen Russian Wikipedia 5-gram LLR)",
+      "Frozen Russian Wikipedia 4-gram evaluation LM (targets/stomoniakov1921/ru_wiki_corpus.txt.gz)",
+      "replay.py",
+      "control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Transcribed CAW-WBH I.301.8.660 part 1, PDF p. 13 (dispatch 243 / 6305, ELLA 58466) at high resolution, audited all 28 pencilled Polish clerk annotations against the violet typescript, and verified 477 raw positions against the 466-cell indicator length.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Screened all 212 known repository column orders (including kopp1920 SALAMBO 58404, width 27) with null results (best LP4 = -4.8597), then ran pairwise column bigram PMI radar which identified column height ~19.4 (width 24) and isolated an 11-cell excess inside groups 24-26 (ijir. ktios kebsli).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Recovered the novel 24-column transposition order ciphertext-only on the 466-cell aligned grid using a 24-thread Rust SA + Or-opt solver scored on the frozen 60% Russian Wikipedia 5-gram LLR table (LLR = +1.3207 on masked alignment; fresh 96-restart rerun +1.1923 vs +0.4382 +/- 0.0256 across 25 shuffled refits, z = 29.40).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "reading",
+      "what": "Aligned all 466 grid positions to continuous Cyrillic Russian and English translation (31 of 65 lexical cipher words exact with zero repairs, 34 bracket-marked holes, 11 separator markers).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Confirmed non-circularly on frozen disjoint 40% Russian Wikipedia 4-gram LM: Ctrl 1 (2,000 random 24-column orders on exact ciphertext) z = 16.72 (0/2000); Ctrl 2 (25 equal-budget shuffled-ciphertext fresh solver refits) z = 29.40 on 5-gram LLR (0/25) and z = 14.23 on held-out 4-gram LP4 (0/25).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the novel 24-column ELLA 58466 transposition order directly from the Polish radio intercept using an external frozen Russian Wikipedia n-gram language model (zero plaintext cribs and zero key reuse from prior targets).",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.476923,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "words.tsv: 31 of 65 lexical cipher words exact verbatim under the strict zero-repair rule (34 bracketed holes, 11 separator markers excluded).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-29",
+      "model": "Frozen external Russian Wikipedia transliteration LM (targets/stomoniakov1921/ru_wiki_corpus.txt.gz, 60% 5-gram LLR solver / 40% held-out 4-gram evaluator)",
+      "file": "decryption.txt",
+      "tokens": 450,
+      "types": 26,
+      "tokens_per_type": 17.308,
+      "score": -3.432208,
+      "nulls": {
+        "permutation": {
+          "n": 2000,
+          "mean": -5.184486,
+          "sd": 0.104794,
+          "max": -4.817999,
+          "z": 16.72,
+          "p": 0.0
+        },
+        "refit": {
+          "n": 25,
+          "mean": -4.516615,
+          "sd": 0.076222,
+          "max": -4.391717,
+          "z": 14.23,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "Ctrl 1 (2,000 random 24-column permutations on exact 466-cell ciphertext, held-out 40% Wiki 4-gram): z = 16.72 (0/2000). Ctrl 2 (25 equal-budget shuffled-ciphertext fresh W=24 SA+Or-opt refits): z = 29.40 on 60% Wiki 5-gram LLR (0/25, real 1.1923 vs 0.4382 +/- 0.0256) and z = 14.23 on held-out 40% Wiki 4-gram (0/25, real -3.4322 vs -4.5166 +/- 0.0762)."
+    },
+    "key_evidence": "Continuous grammatically coherent Russian prose crosses all 19 row boundaries of the 24-column grid, independently corroborating 24 of 28 Polish clerk pencil annotations and referencing October 1920 Soviet-Italian mission visas and press rumors regarding Semyon Budyonny.",
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Morse/typescript reception slips and 16 missing cells across 34 bracketed holes",
+        "blocker": "needs-physical-access",
+        "detail": "Five missing cells at row 4 (.....), two missing cells after wavy-underlined kebsli, nine single-cell dots, and single-letter Morse/typing slips affect 34 of 65 lexical words; verbatim verification requires the Moscow outgoing copy (AVP RF) or a second independent intercept."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11184",
+        "label": "Catalogue 11184 · 1920-10-19 · Georgy Chicherin (Moscow) -> Viktor Kopp (Berlin), ELLA 58466",
+        "state": "decoded, not read",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "transcription.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Chicherin informs Kopp in Berlin that the Soviet mission (counselor, secretaries, and support staff) is ready to depart immediately for Italy as soon as Italian government permission is granted and asks Kopp to sound out the Italians on timing. In a second paragraph (abzac), Chicherin instructs Kopp to refute the daily European press fabrications about internal Soviet uprisings as political groundwork for renewed intervention, affirming that everything is calm and Semyon Budyonny is completely loyal.",
+        "cipher_words": 65,
+        "holes": 34,
+        "read_share": 0.476923,
+        "note": "31 of 65 lexical cipher words stand letter-for-letter verbatim; 11 x/c separator markers and clear wrapper excluded."
+      }
+    ],
+    "credits": [
+      {
+        "who": "joaocpst-code",
+        "role": "solution",
+        "date": "2026-12-29",
+        "note": "Joao Costa (joaocpst-code), Independent Researcher, with Antigravity (Gemini Neon); data/docs CC BY 4.0, scripts MIT."
+      }
+    ]
+  }
+}

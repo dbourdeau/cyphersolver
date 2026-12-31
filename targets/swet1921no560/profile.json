@@ -64,10 +64,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "partial",
+      "found": "after reading",
       "used": false,
-      "where": "Checked Catalogue #6629, targets/swet1921 (wires.json/held.json/reserve.json/novel.json), and open/closed GitHub PRs on 25 December 2026 (PRIOR_ART.md)."
+      "where": "Checked Catalogue #6629, targets/swet1921 (wires.json/held.json/reserve.json/novel.json), and open/closed GitHub PRs on 25 December 2026 (PRIOR_ART.md). David Oranchak listed 6629 as read in part (order pool 018) on 21 December 2026."
     },
     "inputs": [
       "images",
@@ -110,6 +110,12 @@
       ],
       "what": "Verified non-circular 5,000-trial random width-30 permutation control (combined z = +13.24, dinome-only z = +13.62, 0/5000 ties) and docs/_replay.py --check.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "Credit check after George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): David Oranchak's partial reading of 21 Dec 2026 credited as prior solution.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -127,7 +133,13 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "Counted by the maintainers' review on 25 Dec 2026 from decryption.txt against reading.md: 60 of 80 cipher words come out whole, 20 have a wrong, missing or restored letter. In digit pairs, 398 of 407 have a value in the table; that is not a word share.",
-    "gaps": [{"item": "20 of 80 words with a wrong, missing or restored letter", "blocker": "illegible", "detail": "Three digits and one group of five are absent from the only intercept copy; other digits, such as those of 67054, are wrong on the sheet itself."}],
+    "gaps": [
+      {
+        "item": "20 of 80 words with a wrong, missing or restored letter",
+        "blocker": "illegible",
+        "detail": "Three digits and one group of five are absent from the only intercept copy; other digits, such as those of 67054, are wrong on the sheet itself."
+      }
+    ],
     "verification": [
       "statistical test"
     ],
@@ -163,18 +175,40 @@
         "read_share": 0.75,
         "cipher_words": 80,
         "holes": 20,
-        "reading_review": {"grade": "B", "by": "PR review of #3874 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Two connected messages in Russian, both signed Ziese. 60 of 80 cipher words come out whole; 20 have a wrong, missing or restored letter. Delegates' names partly restored, and the word for paper rests on a guess. Ciphertext compared with the scan of p. 71: it matches."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3874 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-25",
+          "note": "Two connected messages in Russian, both signed Ziese. 60 of 80 cipher words come out whole; 20 have a wrong, missing or restored letter. Delegates' names partly restored, and the word for paper rests on a guess. Ciphertext compared with the scan of p. 71: it matches."
+        },
         "summary": "60 of 80 words whole (75%). 398/407 dinomes (97.8%) have a value under frozen SWET Order 018 (z=+13.24 combined, z=+13.62 dinome-only, 0/5000 ties)."
       }
     ],
     "credits": [
-      {"who": "vandergalien", "role": "key or decipherment used", "date": "2026-12-14", "note": "Table and column Order 018 from targets/swet1921, used unchanged."},
-      {"who": "bourdeau", "role": "pointer", "note": "Catalogue entry 6629."},
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Table and column Order 018 from targets/swet1921, used unchanged."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry 6629."
+      },
       {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-25",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini); applied frozen SWET Order 018 and key.tsv from targets/swet1921."
+      },
+      {
+        "who": "oranchak",
+        "role": "prior solution",
+        "date": "2026-12-21",
+        "source": "https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen",
+        "note": "His SWET table (section 12, updated 21 December 2026) lists catalogue 6629 as read in part, with order \"pool 018\", before this target was added (25 December 2026). Credit added from George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)."
       }
     ]
   }

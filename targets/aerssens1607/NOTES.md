@@ -1,6 +1,6 @@
 # François d'Aerssen to Villeroy, The Hague, 9 and 13 March 1607 (BnF fr. 15952)
 
-Status: read in part, open avenues (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026, and every m the key does not give in the secretary's hand marked as a hole by maintainer decision the same day: 1 154 of 1 285 sure (0.898), 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911); the settled codes are not covered by the held-out test. Later the same day one unresolved run of 112 r31 was read on the scan as codes 46 par and 28 le prince Maurice: 1 155 of 1 285 sure (0.899), 9 March 724 of 812 (0.892), 13 March unchanged. Then each `{m}` sign was checked on the scan, blind with controls, by a Claude agent (not a person): 52 of the 57 `{m}` words are crossed q throughout and read: **1 207 of 1 285 sure (0.939), 9 March 776 of 812 (0.956)**, 13 March 431 of 473 (0.911) unchanged).
+Status: read in part, open avenues (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026, and every m the key does not give in the secretary's hand marked as a hole by maintainer decision the same day: 1 154 of 1 285 sure (0.898), 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911); the settled codes are not covered by the held-out test. Later the same day one unresolved run of 112 r31 was read on the scan as codes 46 par and 28 le prince Maurice: 1 155 of 1 285 sure (0.899), 9 March 724 of 812 (0.892), 13 March unchanged. Then each `{m}` sign was checked on the scan, blind with controls, by a Claude agent (not a person): 52 of the 57 `{m}` words are crossed q throughout and read: **1 207 of 1 285 sure (0.939), 9 March 776 of 812 (0.956)**, 13 March 431 of 473 (0.911) unchanged. On 30 Dec 2026 the 13 March letter was reread on the full-resolution scans by two Claude agents: **463 of 474 words (0.977) with the words written over the cipher in 1607, 437 of 474 (0.922) with the key alone; both letters 1 239 of 1 286 (0.963)**).
 
 ## Sources
 
@@ -89,7 +89,7 @@ the reading in nine places (inclinations, signast, general, Mais, sans, pas, les
 - two crossed q at 112 r36 x1076 and x1103 in "conformement" - read: m m, a doubled m of the encipherer ("conformmement"), normalised; checked: image (both crossed, blind), decode.
 - y/eta, 9/q, b/8, koppa/9 (16 places on 112-114) - read: as the shape review answered; checked: image (shape review, Brice Dudout), decode.
 - 82 (113 r20), 27 (112 r32), 28 (113 r35) - read: letters (b+t "obtenir", t+o "aussitost", t+e "sorte"), not codes; checked: image (20 Dec 2026: each pair written with the spacing of the letters around it, under the gloss obtenir, aussi tost, -rte que), decode; proposed by the model run.
-- "fa lle" (112 r28), "eaages" (118 r16) - read: unresolved; checked: image, decode (image of 20 Dec 2026: signs as transcribed, m q , f f hash and 3 = :3 Hbox o hash phi, the gloss above the second transcribed "chargera", probably charges, which the key does not give).
+- "fa lle" (112 r28), "eaages" (118 r16) - read: unresolved; checked: image, decode (image of 20 Dec 2026: signs as transcribed, m q , f f hash and 3 = :3 Hbox o hash phi, the gloss above the second transcribed "chargera", probably charges, which the key does not give). On 30 Dec 2026 both readers read charges in the gloss at 118 r16, over 3 = :3 box oo hash phi: counted as read from the gloss (`dudout/reread-3012/`).
 - "oedetb" (112 r31) - read: "oe" + codes 46 par and 28 le prince Maurice; checked: image (20 Dec 2026: the signs read as d e t b are the digit group 4 6 2 8, spaced like the codes 37 and 31 that follow), decode, gloss ("ou par M. le prince Maurice M. de Barneveld"); "oe" against the gloss's "ou" stays probable.
 
 ## Reading
@@ -129,6 +129,10 @@ read. **Strict count now: 9 March 724 of 812 (0.892; unresolved 2), 13 March 431
 Image check of the `{m}` signs (20 Dec 2026, section below): 52 of the 57 words read. **Strict count now: 9 March 776 of
 812 (0.956; 36 holes: 27 probable, 2 restored, 2 unresolved, 5 `{m}`), 13 March 431 of 473 (0.911), both 1 207 of 1 285
 (0.939).** The 9 March letter is over 95%; the target as a whole is not, because of the 13 March letter.
+
+Rereading of 30 Dec 2026 (section below), 13 March letter: **463 of 474 (0.977; 11 holes) with the key or the word written
+over the cipher in 1607; 437 of 474 (0.922) with the key alone, which is under 95%.** 9 March unchanged at 776 of 812
+(0.956). Both 1 239 of 1 286 (0.963).
 
 Counted by subtraction from the table above: every word changed is a row of `dudout/holes_ledger_2026-12-20.tsv`
 (36 in the 9 March letter; 42 probable and 2 restored in the 13 March letter). Cross-check with a mark counter over the
@@ -199,6 +203,27 @@ judged the wrong way. A word is read only if every one of its `{m}` signs is cro
 - Crops in `img/crossed_q_check_2026-12-20/` (git-ignored); verdicts with positions in `dudout/crossed_q_check_2026-12-20.tsv`.
 - An AI check of the image by a Claude agent, not a person's; the verdicts have not been seen by anyone else.
 
+## Rereading of the 13 March letter (30 Dec 2026)
+
+Files, rules and limits: `dudout/reread-3012/README.md`. One Claude agent reread views 116-118 row by row on the
+full-resolution scans, knowing the filed reading; a second one, without key, transcription or reading, read the gloss and
+the signs on strips (30 controls: 27 the same, 1 one letter off, 2 in part). No person has checked it.
+
+| 13 March | read | words | share |
+|---|---|---|---|
+| filed on 20 Dec | 431 | 473 | 0.911 |
+| key alone | 437 | 474 | 0.922 |
+| key, or word written over the cipher in 1607 (#4889) | 463 | 474 | 0.977 |
+
+- The key alone closes 25 of the 42 filed holes; 20 words filed as sure turn out not to be given in full by the key.
+- A word resting on the gloss alone counts only where both readers read it there: 26 words (marked ° in the reading). Eight
+  others stay holes, with the code 41, *le* at 118 r07 and the group i + 77 at 118 r09.
+- Our earlier reading had errors: *cest Estat* is *cest esté*, *Ceste-ci* is *Ceste treve*, *souverainement* is
+  *seurement*, *voulons* is *aurons à*, *ne prefereront rien* is *ne preparons rien*; full list in the README there.
+- The refusal of 61 (20 Dec) rested on "aydes" at 117 r01, a misreading of the gloss: the image has *agentz*. The code
+  still has one word only (agens), so it is not proof for itself.
+- Rare signs: proposed values in `dudout/reread-3012/values.tsv`. `key.tsv` is unchanged.
+
 ## Access (20 Dec 2026)
 
 Later the same day, from a local session: `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90609143/f112/full/200,/0/default.jpg`
@@ -262,12 +287,16 @@ Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
     The 9 March letter (0.956) keeps the state "read in part" too: its 36 holes include 27 probable words (codes refused by
     the settlement rule, garbled letter runs) that are not blocked from outside, so the read bar's "no gap untried / only
     externally blocked pieces open" condition is not met.
+11. 30 Dec 2026, by the contributor, not a maintainer decision: decisions 5 and 10 were written before #4889, under which a
+    word written over the cipher by the period decipherer counts as read. On that count the 13 March letter is at 0.977 and
+    the two letters at 0.963; with the key alone the 13 March letter is at 0.922. The state is left to the maintainer.
 
 ## Remaining gaps
 
-- Codes refused by the settlement rule or still without a value: 38/~38 (nostre/nos, glossed "une" once), 61 (agens / gloss "aydes"), bare 77 at 118 r09, ~48 at 118 r17, 96, 47 (112 r15), bare 41 (117 r06, restored [Archiducs]), 11 (two minims), and single misfits (24 at 113 r21, 31 at 113 r27, 37 at 113 r03, 28 at 113 r35): about 12 cipher words - blocker: open-codes; one or two attestations each, and the gloss as transcribed disagrees or is silent.
+- Codes refused by the settlement rule or still without a value: 38/~38 (nostre/nos, glossed "une" once), 61 (agens / agentz, one word only), ~24 (leur) and ~7 (guerre), one word only each, bare 77 at 118 r09, 96, 47 (112 r15), bare 41 (117 r06, restored [Archiducs]), 11 (two minims), and single misfits (24 at 113 r21, 31 at 113 r27, 37 at 113 r03, 28 at 113 r35): about 12 cipher words - blocker: open-codes; one or two attestations each, and the gloss as transcribed disagrees or is silent.
 - Five `{m}` words of the 9 March letter (consentement 112 r17, secretement 113 r07, immediatement 113 r21, mesmes 113 r27, ma 114 r01): one sign of each cannot be told crossed or plain on the scan - blocker: illegible; the tail of the q runs into the gloss line below and the stroke across it may be a gloss letter's, at full scan resolution (image check of 20 Dec 2026, `dudout/crossed_q_check_2026-12-20.tsv`); the other 52 `{m}` words were read on the scan.
-- Rare letter signs with one to three attestations (k, globe, longs, sz, pound, yogh, 4bar, ~k, ~7, chi, eszett) and garbled letter runs: most of the 42 holes of the 13 March letter (prennent un train, differemment, apparente, plausible, souverains, communication, esperer ...) - blocker: workable; each needs the enlarged image (openapi.bnf.fr IIIF, as above).
+- 13 March letter, 11 holes after the rereading of 30 Dec 2026: nostre and leur (116 r05), leur (116 r18), despescheront, huict (116 r23), voudront, code 41 (117 r06), plus (117 r09), guerre (117 r11), le (118 r07), i + 77 (118 r09) - blocker: workable; five of them were missed by the second reader because the strip was cut at the wrong place or the gloss stands higher up.
+- Values of the rare letter signs (`dudout/reread-3012/values.tsv`) - blocker: workable; proposed, not tested on the 9 March letter.
 - No other letter in this key is known; view 117 was the only page kept out of it, so the test is one page, and the codes settled on 20 Dec 2026 are not covered by it - blocker: no-key-material.
 
 ## Escalation
@@ -278,7 +307,7 @@ Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
 - [x] print: Vreede 1846 ends in November 1606 (checked empty, issue #1516); Van Deventer's *Gedenkstukken van Johan van Oldenbarnevelt* (archive.org gedenkstukkenva00devegoog and gedenkstukkenva00unkngoog, OCR text) searched 20 Dec 2026 for Villeroy, Aerssen, Cordelier, "huict mois" and March 1607: it prints Aerssen's letters to Oldenbarnevelt and the Neyen papers of the 1607 truce (nos. CXC-CXCVI), no letter of Aerssen to Villeroy; these two letters are not in it as far as the OCR shows.
 - [x] key-rebuild: key rebuilt by EM alignment on five views, one page kept out for the pre-registered test; rare codes settled on 20 Dec 2026 from the gloss, the initial-letter order of both series and the sense (section above).
 - [x] retry: unread groups retried with the key after the shape review (nine words changed); on 20 Dec 2026 every probable word retried against the settled codes (80 words now plain, `dudout/holes_ledger_2026-12-20.tsv`).
-- [x] image: on 20 Dec 2026 every `{m}` sign of the 9 March letter checked on the full-resolution scan, blind, with 36 controls (52 words read, 5 illegible; section "Crossed-q image check"). The rare letter signs of the 13 March letter were not looked at in this pass.
+- [x] image: on 20 Dec 2026 every `{m}` sign of the 9 March letter checked on the full-resolution scan, blind, with 36 controls (52 words read, 5 illegible; section "Crossed-q image check"). The rare letter signs of the 13 March letter were looked at on 30 Dec 2026 (`dudout/reread-3012/`).
 
 ## Prior art
 

@@ -1,0 +1,265 @@
+{
+ "schema_version": 1,
+ "target": "aznar1910",
+ "title": "President Porfirio Díaz, Mexico City, to Governor Tomás Aznar y Cano, Campeche, July–August 1910 (UDLAP SACE, Archivo Porfirio Díaz, 2 bare telegrams): 3x10 homophonic numerical cipher",
+ "documents": [
+  {
+   "id": "2673",
+   "read": "read",
+   "shelfmark": "Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales (SACE), Archivo Porfirio Díaz, Telegramas 1910, Folio 2673",
+   "date": "1910-07-26",
+   "year": 1910,
+   "country": "Mexico",
+   "route": "President Porfirio Díaz, Mexico City -> Gov. Tomás Aznar y Cano, Campeche",
+   "places": {
+    "from": "Mexico City",
+    "to": "Campeche"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Neither bare outgoing cipher sheet (Folios 2673 and 3123) carries any pencil gloss on the scan; however, UDLAP SACE prints archival Spanish plaintexts in the online Contenido field (drawn from contemporary clear office drafts such as Folio 2646 or archival cards in the Archivo Porfirio Díaz). Three sibling telegrams in the same key (Folios 1931-1932, 1959, and 2160) carry contemporary pencil decipherments."
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/2673.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catarina.udlap.mx/ximg/db/xmlibris/sala_de_archivos_y_colecciones_especiales/fondo_historico/telegramas_1910/img/udlap_sace_telegrama_002673.jpg",
+    "image_quality": "fair",
+    "notes": "Handwritten outgoing Telégrafos Federales Modelo C-1 form (60 words, 10:50 a.m., signed Porfirio Díaz); zero pencil glosses. Paired with handwritten clear office draft Folio 2646; cipher reads 'dejar en Yucatán', correcting UDLAP's Folio 2646 Contenido misreading 'dejarán Yucatán'."
+   }
+  },
+  {
+   "id": "3123",
+   "read": "read",
+   "shelfmark": "Universidad de las Américas Puebla (UDLAP), Sala de Archivos y Colecciones Especiales (SACE), Archivo Porfirio Díaz, Telegramas 1910, Folio 3123",
+   "date": "1910-08-23",
+   "year": 1910,
+   "country": "Mexico",
+   "route": "President Porfirio Díaz, Mexico City -> Gov. Tomás Aznar y Cano, Campeche",
+   "places": {
+    "from": "Mexico City",
+    "to": "Campeche"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Neither bare outgoing cipher sheet (Folios 2673 and 3123) carries any pencil gloss on the scan; however, UDLAP SACE prints archival Spanish plaintexts in the online Contenido field (drawn from contemporary clear office drafts such as Folio 2646 or archival cards in the Archivo Porfirio Díaz). Three sibling telegrams in the same key (Folios 1931-1932, 1959, and 2160) carry contemporary pencil decipherments."
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/3123.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catarina.udlap.mx/ximg/db/xmlibris/sala_de_archivos_y_colecciones_especiales/fondo_historico/telegramas_1910/img/udlap_sace_telegrama_003123.jpg",
+    "image_quality": "good",
+    "notes": "Handwritten outgoing Telégrafos Federales Modelo C-1 form (65 words, 11:30 a.m., signed Porfirio Díaz); zero pencil glosses. Spells 'sugecion' with 33=g (attested in witnesses 1931 and 2160). Answered in clear by Folio 3101 (24 Aug 1910), where Aznar notes he could not decrypt this telegram because the key remained with the interim governor."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Scrambled 3x10 homophonic two-digit letter table: each letter has three codes sharing one units digit across one of three fixed tens rows ({1,3,8}, {2,4,6}, {5,7,9}), including ch, ll, and ñ.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 81,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": false,
+   "where": "UDLAP SACE prints archival Spanish plaintexts in the online Contenido metadata field of Folios 2673 and 3123 (drawn from contemporary clear office drafts such as Folio 2646 or archival cards in the Archivo Porfirio Díaz), while the bare cipher sheets themselves carry zero pencil glosses. No key table, ciphertext transcription, or cipher-verified reading was found in this repository (catalogue.json, targets/, research/). Twenty-five of 27 mapped letters (88/90 bare groups = 97.8%, 50/50 on Folio 3123) were rebuilt strictly from the three contemporary glossed sibling telegrams (Folios 1931-1932, 1959, and 2160) with zero parameters fitted to the bare targets; the two single-occurrence remaining letters (25=j in 'dejar', 75=ll in 'batallón' on Folio 2673) are confirmed by clear office draft Folio 2646."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the task and evidence rules. AI agents inspected all 19 Díaz<->Aznar y Cano items on UDLAP SACE, transcribed both bare outgoing telegrams and all three contemporary glossed sibling witnesses from the open scans, rebuilt the 3x10 homophonic table from the witnesses and clear draft 2646, ran mechanical replay and statistical permutation controls, and compared the cipher readings against UDLAP Contenido. No person has checked the images or the reading.",
+  "tools": [
+   "targets/aznar1910/derive_key.py",
+   "targets/aznar1910/decode.py",
+   "targets/aznar1910/control.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Visually transcribed all 90 two-digit cipher groups across the two bare outgoing Díaz->Aznar telegrams (Folios 2673 and 3123) and all 349 cipher groups across the three contemporary pencil-glossed sibling witnesses (Folios 1931-1932, 1959, and 2160) from open UDLAP SACE scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "sibling key",
+   "what": "Tested all two-digit key tables in targets/ against Folio 1959; none matched.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Rebuilt the scrambled 3x10 homophonic table ({1,3,8}, {2,4,6}, {5,7,9}) from the 349 contemporary witness groups (348/349 exact = 99.7%; 25 Spanish letters directly attested). Applied unchanged to the two bare targets, this strictly witness-only table covered 88 of 90 bare groups (97.8%, including 50/50 on Folio 3123); the two single-occurrence remaining letters (25=j in 'dejar' and 75=ll in 'batallón' on Folio 2673) are fixed by clear office draft Folio 2646.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "5,000-trial random key permutation controls (control.py, es-modern 4-gram LM without spaces): full key (90 tokens, 42 types) real -2.291052 vs null mean -6.657007 (sd 0.568886, max -4.601525, z = 7.67, 0/5,000 exceedances, p = 0.000200); strictly witness-only held-out table (84 tokens in runs >= 4, 40 types) real -2.327765 vs null mean -6.514302 (sd 0.598418, max -4.331451, z = 7.00, 0/5,000 exceedances, p = 0.000200).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Mechanical replay (docs/_replay.py aznar1910 --check) and decode.py --check reproduce both readings with 0.0% unmarked differences: 16 of 16 cipher words straight from key.tsv (100.0%, 0 holes) and 90 of 90 cipher groups exact (100.0%).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "first_break": false,
+  "method_basis": "Scrambled 3x10 homophonic table ({1,3,8}, {2,4,6}, {5,7,9}): 25 of 27 mapped letters rebuilt exclusively from 349 contemporary witness groups on 3 sibling telegrams (348/349 exact; 88/90 = 97.8% strictly witness-only coverage on the two bare targets, 50/50 on Folio 3123); 2 single-occurrence target-only codes (25=j, 75=ll in Folio 2673) confirmed by clear office draft Folio 2646.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "key_evidence": "25 letters (75 codes via 3-tens row symmetry) attested by 348/349 contemporary pencil-glossed witness groups across Folios 1931-1932, 1959, and 2160; 2 letters (25=j, 75=ll) attested in Folio 2673 paired with clear draft Folio 2646; three unattested cells ({1,3,8} col 6, {2,4,6} cols 3 and 6 — k, rr, w) left unmapped.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 16 of 16 cipher words (100.0%, 0 holes) and 90 of 90 cipher groups exact (100.0%) straight from key.tsv across Folios 2673 (7/7) and 3123 (9/9). Excluding the two single-occurrence target-only letters (25=j, 75=ll in Folio 2673), the strictly witness-only table gives 14/16 words (87.5%) and 88/90 groups (97.8%).",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Key is anchored externally by 348/349 contemporary pencil-glossed witness groups across 3 sibling telegrams (88/90 = 97.8% strictly witness-only coverage; z = 7.00, p = 0.000200 held-out) plus clear office draft Folio 2646, rather than annealed from ciphertext alone; control.py verifies both full-key (z = 7.67) and strictly witness-only held-out (z = 7.00) permutation controls on the es-modern 4-gram LM."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher",
+    "date": "2026-12-29",
+    "note": "Andrew Beling, with AI agents: screened all 19 Díaz<->Aznar y Cano items on UDLAP SACE; ink-first transcriptions, brand-new 3x10 homophonic key reconstruction, mechanical replay, statistical controls, readings, translations, and verification against clear draft Folio 2646 and key-handover reply Folio 3101."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1910",
+    "note": "Contemporary pencil decipherment letters on 3 sibling telegrams (Folios 1931-1932, 1959, and 2160) and contemporary clear office draft Folio 2646 reflected in UDLAP SACE's online Contenido transcriptions."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1910",
+    "note": "Contemporary clear office drafts and archival cards in the Archivo Porfirio Díaz reflected in UDLAP SACE online Contenido plaintexts."
+   }
+  ],
+  "notes": "No image in the repository; scans are linked to UDLAP SACE.",
+  "texts": [
+   {
+    "doc": "2673", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 7 of 7 cipher words exact. The text makes whole sentences."},
+    "label": "26 July 1910: President Porfirio Díaz to Gov. Tomás Aznar y Cano (Folio 2673)",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcriptions/2673.txt",
+    "decryption": "texts/2673_decryption.txt",
+    "reading": "texts/2673_reading.md",
+    "translation": "texts/2673_translation.md",
+    "cipher_markup": "**",
+    "summary": "Díaz replies to Aznar's letter of 20 July that if it is possible to leave the Tenth Battalion in Yucatán, he will keep Aznar's wish in mind and be pleased to grant it.",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false
+   },
+   {
+    "doc": "3123", "reading_review": {"grade": "A", "by": "PR review of #5221 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Spanish sentences: 9 of 9 cipher words exact. The text makes whole sentences."},
+    "label": "23 August 1910: President Porfirio Díaz to Gov. Tomás Aznar y Cano (Folio 3123)",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcriptions/3123.txt",
+    "decryption": "texts/3123_decryption.txt",
+    "reading": "texts/3123_reading.md",
+    "translation": "texts/3123_translation.md",
+    "cipher_markup": "**",
+    "summary": "Díaz acknowledges Aznar's letter of 16 August and states that they must believe the Court will proceed in strict adherence to the laws.",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Three unattested 3x10 grid cells: {1,3,8} col 6 and {2,4,6} cols 3 and 6 (presumably k, rr, w)",
+    "blocker": "no-key-material",
+    "detail": "None of k, rr, or w occurs in the enciphered runs of the five digitized 1910 Díaz<->Aznar cipher telegrams on UDLAP SACE; settling those three cells requires the original key sheet or another telegram in the same key containing those letters."
+   },
+   {
+    "item": "Two single-occurrence target-only letters (25=j in 'dejar' and 75=ll in 'batallón', Folio 2673)",
+    "blocker": "no-key-material",
+    "detail": "Neither j nor ll appears in the three contemporary pencil-glossed witnesses (Folios 1931-1932, 1959, 2160), so both values rest on Folio 2673 paired with clear office draft Folio 2646; confirming them outside Folio 2673 would require another cipher telegram in the same key containing j or ll."
+   }
+  ]
+ }
+}

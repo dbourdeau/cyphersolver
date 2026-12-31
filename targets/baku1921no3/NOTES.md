@@ -21,7 +21,7 @@ Join the figures and read successive pairs. unpaired() from kaspij1920 chooses t
 
 ## What comes out
 
-Station 14 gives 10 of 40 estimated words exactly: по, Владимир, Симбирск, Самара, Саратов, Обдорск, Киев, Ростов, Дон, и. Station 11 gives 12 of 41: по, года, Москва, Владимир, Самара, Петроград, Батум, Киев, Дон, Оренбург, Николаев, и. Word divisions are editorial. Any repair costs the whole word.
+Station 14 gives 10 of 40 estimated words exactly: по, Владимир, Симбирск, Самара, Саратов, Обдорск, Киев, Ростов, Дон, и; 13 with George Lasry's verified pair values (отлично, Архангельск, Севастополь; see the verification below). Station 11 gives 12 of 41 (13 with отлично): по, года, Москва, Владимир, Самара, Петроград, Батум, Киев, Дон, Оренбург, Николаев, и. Word divisions are editorial. Any repair costs the whole word.
 
 The three rating words, отлично, хорошо and удовлетворительно, are damaged in both copies. The opening [состояние] [радиосвязи] is a repair in both. The dates and the passage before Вологда are unread. The [Форт] and [Уфа] proposals rest on 14 as ф, which the table leaves open.
 
@@ -62,5 +62,28 @@ Faint Russian pencil runs under the first fields of station 11, p. 18, and stops
 ## What is open
 
 - A human check of both transcriptions and of the Russian.
-- The dates, and the passage between the date and Вологда.
+- The dates, and the passage between the date and Вологда. George Lasry reads them ("с 15 декабря по 1 января 21 года"), but on figure letters (кш, кжкш) and bracketed values that no table here confirms.
 - A comparison with [132/op of 16 December 1920, part 3 pp. 135–136](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=135), which shares runs of groups with no. 3.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts are of our reading; the verified part of his is counted since the check below.
+
+- CAW-WBH, I.301.8.665/2, p. 93, 4 January 1921, 17.10: https://www.ww1ciphers.com/m/15216 (Groups read: site 113 of 113; Cyphersolver about 10 of 40 words). Credit asked: Modern decryption by George Lasry, December 2026, after a partial decoding by Brice Dudout (Cyphersolver, 22 December 2026) with the Kaspij table of Craig Vander Galien
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His reading of station 14 (ww1ciphers m/15216) was checked word by word against our `s14.txt`, `key.tsv` and our
+pair alignment (`lasry_verification.tsv`, `lasry_verification.md`). His 113 groups are ours.
+
+- Pair values verified by consistency (two or more places that make sense, no clash with `key.tsv`): 08 ч (отлично,
+  Челябинск, двоеточие; bureau glosses ч=2), 48 ш (хорошо and the figure letters; gloss ш=1), 65 ь (Казань,
+  Архангельск, Севастополь, удовлетворительно; gloss ь=1), 69 е (двоеточие, Смоленск, Севастополь). `replay.py`
+  applies them (`LASRY`) to the letters of both receptions; the pair alignment still uses `key.tsv` alone.
+- Not verified: 14 ф (one letter place, Уфа; our table reads 14 only inside the separator 14 20); 92 о in
+  удовлетворительно (against `key.tsv` 92 = а); every letter he brackets, which also disagree between places
+  (95 м and с, 91 о, б and а, 88 л and у); the dates, which rest on figure letters with no table.
+- Words: station 14, ours 10 of 40; his claim 113 of 113 groups; verified 3 more (отлично, Архангельск, Севастополь):
+  13 of 40 (0.325). Station 11: 12 -> 13 of 41 (отлично). Both stay decoded, not read: the opening, the dates and 15
+  of 25 city names still need repairs. No fraction_read is measured for this target.
+

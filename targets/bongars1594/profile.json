@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "target": "bongars1594",
+  "title": "Jacques Bongars (J. d. b.) to an unnamed royal envoy, Nuremberg, 15 February 1594 O.S. (BnF Francais 7131, ff. 583r-583v)",
+  "documents": [
+    {
+      "id": "fr7131-f583-1594feb15",
+      "read": "read",
+      "shelfmark": "BnF Francais 7131, ff. 583r-583v (Gallica ark:/12148/btv1b10509420g, canvases 1176-1177)",
+      "date": "15 February 1594 O.S. (25 February 1594 N.S.)",
+      "year": 1594,
+      "country": "Germany",
+      "route": "Jacques Bongars -> unnamed French royal envoy",
+      "places": {
+        "from": "Nuremberg",
+        "to": "Nancy"
+      },
+      "language": "French",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Bare unglossed ciphertext across 44 interspersed segments on ff. 583r-583v (147 tokens). Satoshi Tomokiyo (Cryptiana, bongars.htm) linked f. 583 to key sheet no. 17 (f. 245r), read two short fragments ('ce quil tient de le...', 'deux cent mille flori...'), and noted he could not read the signature; no earlier full reading was found.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 147,
+        "distinct": 60,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BnF Gallica open IIIF viewer (ark:/12148/btv1b10509420g, canvases 1176-1177, 1500x2616 and 1500x2583); not reproduced",
+        "image_quality": "good",
+        "notes": "Line-by-line transcription of all 44 bare cipher segments (147 tokens, 60 distinct signs) across ff. 583r-583v, checked 100% blind across all 37 enciphered lines by a second reader on 1-bit PNG strips (136/147 = 92.5% unambiguous single-shape agreement, 147/147 = 100.0% within blind candidate lists, 2 blind catches adopted; work/readers.tsv)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "Bongars 1594 syllabic homophonic nomenclator (original contemporary key sheet BnF Francais 7131, f. 245r, Cryptiana no. 17, and cleaned copy f. 247r, Cryptiana no. 18): 22-letter alphabet with two homophones per letter (one graphic symbol, one two-digit figure 12-32), 80-syllable CV grid (ba-ua = 42-57, be-ue = overlined 57-42 reversed, bi-ui = 58-73, bo-uo = overlined 73-58 reversed, bu-uu = 74-89), and graphic/numeric nomenclator for French and German princes, officers, sums, and Rhine/Lorraine cities (=91 Strasbourg to =95 la Sarre). Figure 60 is polyphonous on f. 247r ('Le Roy - 41. 60.' alongside syllabary 'di = 60'). Word divisions are suppressed.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 60,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 15,
+      "kinds": [
+        "names",
+        "titles",
+        "places",
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Original contemporary key sheets preserved in the same volume (BnF Francais 7131, f. 245r and cleaned copy f. 247r). Satoshi Tomokiyo (Cryptiana, bongars.htm) catalogued them as nos. 17 and 18, tied f. 583 to no. 17, published two short snippets ('ce quil tient de le...', 'deux cent mille flori...'), and noted he could not read the signature. Leon Anquez, Henri IV et l'Allemagne (1887), which draws on these volumes, was also checked and does not contain this letter. No earlier full reading of ff. 583r-583v was found after searching upstream targets/, open and closed PRs and issues, and published scholarship; we welcome corrections if an earlier reading is known.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "key from archive",
+      "cleartext context"
+    ],
+    "attack": "key from archive",
+    "human_role": "Andrew Beling directed the project and review; AI agents transcribed the original key sheets (ff. 245r, 247r) and bare dispatch (ff. 583r-583v) from BnF Gallica IIIF scans, identified the sender initials 'J. d. b.' (Jacques de Bongars) and Nuremberg dateline, ran a 100% blind second-reader check across all 37 enciphered lines (work/readers.tsv), produced the French reading and English translation, and executed the mechanical replay and statistical controls. No person has compared the signs against the images.",
+    "tools": [
+      "decode.py",
+      "replay.py (docs/_replay.py)",
+      "control.py",
+      "docs/_validate.py"
+    ],
+    "models": [
+      "AI agents (model not named)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-30"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "key from source",
+      "what": "Andrew Beling, with AI agents: transcribed the 22-letter alphabet, 80-syllable numeric/overlined syllabary, and German-French nomenclator directly from the original contemporary key sheet on BnF Francais 7131, f. 245r (canvas 503) and its cleaned copy f. 247r (canvas 507), including the key-sheet polyphony of figure 60 ('di' in syllabary and 'Le Roy - 41. 60.' in nomenclator).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "transcription",
+      "what": "Andrew Beling, with AI agents: transcribed all 44 bare cipher segments (147 tokens) and surrounding French prose across ff. 583r-583v, identifying the Nuremberg dateline ('De Nurenberg ce 15 de fevrier 1594 St. v.') and monogram signature 'J. d. b.' (Jacques de Bongars); a second agent transcribed all 37 enciphered lines blind on 1-bit PNG strips with no key (136/147 = 92.5% unambiguous single-shape agreement, 147/147 = 100.0% within blind candidate lists, 2 blind catches adopted: 583r-37 transposition 'ly cd' = te for [et], and 583v-01 '21' in 'guerre'; work/readers.tsv).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "reading",
+      "what": "Andrew Beling, with AI agents: decoded all 44 cipher passages mechanically using key.tsv (strict count 141/144 = 97.9% exact verbatim, 3 holes: declared key-sheet polyphony [le Roy] on 583r-11 and two scribal slips cle[r]ge on 583r-15 and [et] for te on 583r-37; all 144/144 words understood) and produced the full French reading and English translation.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (141/144 words exact = 97.9%, 144/147 units exact = 98.0%, 3 marked, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -2.2125 vs null mean -2.5965, z = +5.13, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, z = +4.4 vs random keys p = 0.005; verdict: underdetermined on shuffled refit due to low 2.45 tokens/type ratio with multi-word nomenclator phrases).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "sibling key",
+      "what": "Second letter with this key, Sancy to Bongars, Chartres, 7 March 1594, BnF fr. 7126 f. 22 (f22_3112/, PR #5623): 110 of 125 cipher words (88.0%), read in part. 18 sign values come from the gloss of f. 21. Both agreement tests against the gloss of f. 21 failed (0.549 and 0.667, bar 0.85); that leaf has another wording.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-30",
+      "model": "fr-1600-letters",
+      "file": "validation.tsv",
+      "tokens": 147,
+      "types": 60,
+      "tokens_per_type": 2.45,
+      "score": -2.235,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -2.591,
+          "sd": 0.08,
+          "max": -2.437,
+          "z": 4.4,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.212,
+          "sd": 0.01,
+          "max": -2.195,
+          "z": -2.3,
+          "p": 1.0
+        }
+      },
+      "power": -2.182,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -2.228; polyphony 0.007 (single polyphonous sign 60 = di / le Roy as written on f. 247r); underdetermined on shuffled refit solely because 60 distinct sign types appear across 147 tokens (2.45 tokens/type) with 15 multi-word nomenclator codes; random-key null z = +4.4 (p = 0.005) and control.py N=2000 z = +5.13 (0/2000 exceed), and every sign is directly attested on original key sheets ff. 245r and 247r"
+    },
+    "class": "read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "read with known key",
+    "method_basis": "The original contemporary key sheet (BnF Francais 7131, f. 245r, no. 17) and its cleaned copy (f. 247r, no. 18) survive in the same volume and were tied to f. 583 by Satoshi Tomokiyo on Cryptiana, who published two short snippets and could not read the signature. Every cipher sign on ff. 583r-583v is directly attested on ff. 245r and 247r.",
+    "key_file": "key.tsv",
+    "key_evidence": "key.tsv (60 signs: 20 letter homophones, 25 CV syllables, 15 nomenclator entries) decodes all 147 cipher tokens across ff. 583r-583v with 144/147 units exact (98.0%), 141/144 words exact verbatim (97.9%), 3 marked holes (declared key-sheet polyphony 60=[le Roy] on 583r-11 plus two scribal slips cle[r]ge and [et] for te), and 0 unmarked diffs in docs/_replay.py. Permutation control (control.py, fr-1600-letters, n=2,000) scores real -2.2125 vs null mean -2.5965 (sd 0.0748, max -2.3729, z = +5.13, 0/2000 exceed).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "fraction_read": 0.979,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py bongars1594: strict count 141 of 144 cipher words exact verbatim (97.9%, 3 holes: key-sheet polyphony 60=[le Roy] on 583r-11, scribal omission cle[r]ge on 583r-15, and scribal transposition [et] for te on 583r-37; 144/147 units exact = 98.0%, 0 unmarked diffs). All 144 of 144 cipher words (100.0%) are understood in context.",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1594",
+        "note": "Original contemporary key sheet (BnF Francais 7131, f. 245r) and cleaned copy (f. 247r) preserved in the same volume.",
+        "published": false
+      },
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used",
+        "source": "Cryptiana, 'Ciphers of Jacques Bongars' (cryptiana.web.fc2.com/code/bongars.htm)",
+        "note": "Catalogued BnF fr. 7131 ff. 245r and 247r as Bongars ciphers nos. 17 and 18, linked f. 583 to no. 17, and published two partial fragments ('ce quil tient de le...', 'deux cent mille flori...') while noting the signature was unread.",
+        "published": true
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-30",
+        "note": "Andrew Beling, with AI agents: full transcription of key sheets ff. 245r and 247r and all 44 bare cipher segments of ff. 583r-583v with 100% blind second-reader check (work/readers.tsv), identification of the sender initials 'J. d. b.' (Jacques de Bongars) and Nuremberg dateline, complete French reading, English translation, mechanical replay, and statistical control."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Recipient unnamed on the surviving folio (addressed only 'Monsieur', expected at Nancy or in Lorraine)",
+        "blocker": "needs-physical-access",
+        "detail": "Folio 583r-v is a retained autograph draft or copy bearing no address leaf; the recipient is addressed as 'Monsieur' and expected in Nancy or Lorraine during the February 1594 truce negotiations with Duke Charles III of Lorraine. Locating the sent original or its address wrapper would confirm the recipient's identity."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "fr7131-f583-1594feb15", "reading_review": {"grade": "A", "by": "PR review of #5341 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "141 of 144 words; clear connected French"},
+        "label": "Jacques Bongars (J. d. b.) to an unnamed royal envoy, Nuremberg, 15 February 1594 O.S. (BnF Francais 7131, ff. 583r-583v)",
+        "state": "read",
+        "language": "fr",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 144,
+        "holes": 3,
+        "read_share": 0.979,
+        "floor_used": false,
+        "summary": "Writing from Nuremberg on 15 February 1594 Old Style during the Strasbourg Bishops' War, Jacques Bongars reports that Waldenfels has returned from the Elector of Brandenburg, who opposes war but is willing to contribute money for Henry IV if Duke Charles III of Lorraine can be persuaded to relinquish his holdings in the Bishopric of Strasbourg to the Protestant Administrator (Johann Georg of Brandenburg). The Margrave of Ansbach offers 200,000 florins and promises an equal sum from the Elector Palatine, the Duke of Wurttemberg, Baden-Durlach, and Strasbourg (400,000 florins over two years), which Bongars judges far too small for the King or to compensate Cardinal Charles of Lorraine without Papal, Imperial, and local clerical consent. Ansbach plans a meeting of the Protestant princes and asks Bongars to travel to Strasbourg in two weeks to meet the Count of Mansfeld, while urging the recipient (expected at Nancy) to sound out the Duke of Lorraine."
+      }
+    ]
+  }
+}

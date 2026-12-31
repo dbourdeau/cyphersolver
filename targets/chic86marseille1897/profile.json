@@ -1,0 +1,159 @@
+{
+ "schema_version": 1,
+ "target": "chic86marseille1897",
+ "title": "86. Chic. in Le Petit Marseillais, 7 October 1897",
+ "documents": [
+  {
+   "id": "1897-10-07",
+   "read": "read",
+   "shelfmark": "BnF JOB-19, Le Petit Marseillais (Marseille), 7 October 1897, p. 4 (bpt6k49054991)",
+   "date": "7 October 1897",
+   "year": 1897,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 32,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k49054991/f4.item",
+    "image_quality": "good",
+    "notes": "Contributor's agent; compared with the page image by an AI agent. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A free table of figures and letters. Twelve signs of the key rest on 32 letters of text, so this key is less certain than the others.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 12,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading in this repository, on Müller's list (Le Figaro only) or in the literature known to the project."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "what": "Key found by the contributor: A free table of figures and letters. Twelve signs of the key rest on 32 letters of text, so this key is less certain than the others.",
+   "result": "worked",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 5 of 6 words. 1 of 1 notice(s) compared with the page image.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found on the notices alone. Each sign has one value, and the first five words are exact and make a sentence. But the key is free and the text has only 32 signs, so this is the weakest key on the page. Another notice with the same key would settle it.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8333,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "5 of 6 cipher words in the counted texts (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "Each sign has one value, and the first five words are exact and make a sentence. But the key is free and the text has only 32 signs, so this is the weakest key on the page. Another notice with the same key would settle it."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5142",
+    "note": "Transcription, key, reading and translation, with Antigravity (Gemini); CC BY 4.0 (issue #5142)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "7 October 1897: endr[oi]t",
+    "blocker": "illegible",
+    "detail": "wrong, missing or worn signs; the notice was printed once, so nothing can prove the correction"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1897-10-07",
+    "label": "7 October 1897",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "fr",
+    "cipher_words": 6,
+    "holes": 1,
+    "read_share": 0.8333,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5142 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "5 of 6 cipher words from the key; the sense is clear, with cut or damaged words. No person has checked it."
+    },
+    "summary": "A meeting on Saturday at two."
+   }
+  ]
+ }
+}

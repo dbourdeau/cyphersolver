@@ -1,0 +1,5 @@
+# Numeric framing-null disguise rule for UPA TV-14 'Asfalt' monthly returns (April–August 1946, ЦДВР acdvr-31-12-001 to -019)
+rule	description	example_raw	example_decoded
+strip_1_1	Remove 1 leading and 1 trailing dummy digit from every table figure: true_value = raw_figure[1:-1] (Sub-unit 39 fixes 3...9; Sub-units 40 and 41 use arbitrary digits 1..9)	310509	1050
+strip_1_1_u40	Sub-unit 40 example (arbitrary 1-digit prefix and 1-digit suffix)	7248	24
+strip_1_1_u41	Sub-unit 41 example (arbitrary 1-digit prefix and 1-digit suffix)	516303	1630

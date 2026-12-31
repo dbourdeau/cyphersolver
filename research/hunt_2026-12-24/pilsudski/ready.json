@@ -1,0 +1,80 @@
+[
+ {
+  "title": "Colonel Ignacy Matuszewski, Polish military attaché in Rome, cipher telegram no. 728 to the General Staff during the May coup, 12-13 May 1926",
+  "year": 1926,
+  "date": "Dated the 12th ('dwunastego') in the text; handed in at Rome on the 13th at 9.10 (heading '13 9/10'); the receiving form is pencilled 'Przyjęto dn. 13/V', hour 12 (minutes not legible): 13 May 1926",
+  "correspondents": "Col. Ignacy Matuszewski, military attaché in Rome, to the General Staff, Warsaw (telegraphic address 'sztagen 9 2')",
+  "place": "Rome to Warsaw",
+  "language": "Polish expected",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Józef Piłsudski Institute of America, New York, fonds 4 (Komisja Likwidacyjna Generała Lucjana Żeligowskiego), 701/4/4, p. 127 (item 48)",
+  "folio_note": "Telegraph form with pasted strips, item 48 of 114 in the volume. Heading '115/13 s s roma 6501 21 13 9/10' (21 words: the 4 of the address, '728 matuszewski dwunastego' and the 14 groups, so the text is complete); red '48' in the Przewód box is the item number, text '728 matuszewski dwunastego' and 14 five-figure groups, sent a second time in full below; the two copies agree. The volume's typed list of contents (p. 2) calls it 'z Rzymu, depesza nieodszyfrowana' (from Rome, undeciphered dispatch). The back (p. 128) carries one pencilled word and no working.",
+  "cls": "B",
+  "importance": 4,
+  "solvability": 1,
+  "difficulty": 5,
+  "status": "Open as far as checked. The archive's own list calls it undeciphered; no clear copy in the volume.",
+  "why": "The attaché in Rome, a former head of Polish intelligence and a supporter of Piłsudski, wires the General Staff on the first day of the May coup. The General Staff passed the file to the Wojskowe Biuro Historyczne on 20 May 1926, which sent it to the Liquidation Commission on 16 June 1926 (list of contents, p. 1, items 1-2); the list (p. 2, item 48) calls it undeciphered.",
+  "score_note": "Fourteen groups only, so a reading needs the code book or other traffic in it. Two pairs of groups lie close together (17306 and 17308; 42656 and 42665), which random sets of 14 groups do in about 1 case in 7,000 (test chosen after seeing the groups): this suggests a book used without a second encipherment.",
+  "verify": "Look for the draft or register entry of no. 728 in the papers of the attaché in Rome and of Division II (CAW-WBH, I.303.4), and for a Polish General Staff five-figure code of 1924-1926. Pepłoński and Kołakowski, Majowy zamach stanu w świetle dokumentów wywiadu, prints Matuszewski's dispatch of 15 May 1926 (document 32): check it for the dispatch of 12-13 May and for the archive file it comes from.",
+  "source": "Józef Piłsudski Institute of America, New York, digitised archives (archiwa.pilsudski.org), fonds 701/4.",
+  "links": [
+   {
+    "label": "701/4/4, p. 127 (telegram)",
+    "href": "https://archiwa.pilsudski.org/skan.php?nrar=701&fondpath=701-004&folderpath=701-004-004&pic=701-004-004-127.jpg"
+   },
+   {
+    "label": "701/4/4, p. 2 (list of contents, item 48)",
+    "href": "https://archiwa.pilsudski.org/skan.php?nrar=701&fondpath=701-004&folderpath=701-004-004&pic=701-004-004-002.jpg"
+   },
+   {
+    "label": "Folder 701/4/4",
+    "href": "https://archiwa.pilsudski.org/teczka.php?nonav=0&nrar=701&nrzesp=4&sygn=4"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 swarm, lane pilsudski",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://archiwa.pilsudski.org/skan.php?nrar=701&fondpath=701-004&folderpath=701-004-004&pic=701-004-004-127.jpg",
+    "extent": "p. 127 at 1,600 px and its back p. 128; pp. 1-349 of the volume on contact sheets. Every group transcribed; both copies agree.",
+    "cipher": "09567 42656 42097 42665 17306 35889 59629 07505 43823 73824 81484 76098 17308 73185"
+   },
+   "prior_art": {
+    "decode": "Web search only, no hit; the DECODE site itself was not opened.",
+    "tomokiyo": "Web search only, no hit; the Cryptiana pages were not opened.",
+    "lasry": "Web search only, no hit.",
+    "edition": "Pepłoński and Kołakowski, Majowy zamach stanu w świetle dokumentów wywiadu, dyplomacji i organów bezpieczeństwa: a search summary lists Matuszewski's dispatch of 15 May 1926 as document 32. That is a later dispatch; the book itself was not opened. Second reader (24 Dec): a web search found the book (Słupsk 2008) but no table of contents; document 32 and its date not confirmed.",
+    "literature": "Search summaries of Cenckiewicz (IPN) and Andrzejczak on Matuszewski mention the dispatch of 15 May and the recall from Rome, not this telegram. Neither text was opened."
+   },
+   "key_check": "No clear copy or reply in the rest of the volume. The one Polish General Staff code held here, Kod St I of 1920 (targets/kodst1920), works in four-digit groups with a digit change per sheet and is a different system; a plain lookup of the stream gives 2 hits of 17 against 4.5 for the same digits shuffled. As two-digit cipher the 35 pairs give 29 different values, what random digits give (matuszewski/test.py).",
+   "duplicates": "Catalogue searched for the shelfmark, the name Matuszewski and four of the groups: no record of this telegram. The name occurs in Polish military telegrams of 1920 (for example 6411-6425, to Matuszewski in Riga), which are in the four-digit Kod St I, a different system. Second reader: all 14 groups run through wbh_d/lookup.py, no hit; catalogue full-text matches of single groups (3995, 4525, 9090, 9095, 12071) are unrelated systems; no Polish attaché or MSZ code of 1922-1930 in the catalogue; leads.json has no Matuszewski or Piłsudski Institute item.",
+   "searches": [
+    {
+     "query": "Ignacy Matuszewski attaché wojskowy Rzym maj 1926 przewrót majowy depesza szyfrowana Sztab Generalny Oddział II",
+     "result": "Biographies and the recall from Rome in May 1926; no telegram of 12-13 May."
+    },
+    {
+     "query": "Polish General Staff military attaché code 1926 five-digit codebook Matuszewski Rome telegram Tomokiyo cryptiana",
+     "result": "The 1920 Kod St I work and later Polish codes; nothing on this telegram or a five-figure code of 1926."
+    },
+    {
+     "query": "DECODE database OR Lasry OR cryptiana Polish military attaché cipher telegram 1926 Rome",
+     "result": "No hit."
+    },
+    {
+     "query": "Matuszewski z Rzymu depesza maj 1926 przewrót Sztab Generalny dokumenty",
+     "result": "Points to Pepłoński and Kołakowski, document 32, dispatch of 15 May 1926."
+    }
+   ]
+  }
+ }
+]

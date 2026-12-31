@@ -104,6 +104,21 @@
       ],
       "what": "Confirmed non-circularly with 100-shuffle equal-budget C++ SA refit control (z = 17.91, 0/100 exceedances) and 5,000-trial random column-permutation lexicon control (0/5,000 exceedances).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "literature search",
+      "what": "George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md): 1 message(s) of this target read further (or first) on ww1ciphers.com; his readings and credit lines copied into ww1ciphers_lasry.md and credited.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Checked George Lasry's reading of 6720 (ww1ciphers m/15164) word by word against our key output (same 25-column order, same 903-cell stream as ours): only the opening 'от' (cells 1-2, before the separator x) is given by the key; his other new or different words (Лапинского, французского посла, государствам, по, с Польшей, мирных, не, Продолжение следует) and the words he shares with our bracketed restorations need letters the key does not give.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -117,10 +132,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.228916,
+    "fraction_read": 0.238095,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "19/83 exact cipher words (22.9%), 350/831 exact units (42.1%), with 183 silent and 214 unread cells due to heavy radio-intercept garbling.",
+    "fraction_read_source": "20/84 exact cipher words (23.8%), counted over alignment.tsv as before; includes 1 verified value of George Lasry (the opening 'от', key output 'ot' before the separator x; lasry_verification.tsv). Units (docs/_replay.py): 352/830 exact (42.4%), with 180 silent and 214 unread cells due to heavy radio-intercept garbling.",
     "verification": [
       "key confirms",
       "statistical test",
@@ -172,10 +187,10 @@
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
         "summary": "Conjectural SALAMBO sibling decode (decoded, not read): Matched via SALAMBO indicator prefix 05 (05903 -> 903 cells, 25 columns, shared with targets/chicherin1920no7808) and independently re-discovered from ciphertext alone by our 100-shuffle equal-budget C++ SA refit control (blind z = +12.53, fixed-order z = +17.91, 0/100 exceedances), isolating the explicit Polish '(przerwa)' interruption on p. 25 line 11 to exactly 12 missing five-letter groups (60 cells). Viktor Kopp reports to Chicherin on a 17 December session of the Council of Ministers attended by a French delegate, describing neighboring states' economic distress, conditions upon the resumption of trade relations with Russia after peace, corporate security guarantees in dealings with Russia, and prospective alignment involving Romania, Yugoslavia, Greece, and Bulgaria ('continuation follows').",
-        "cipher_words": 83,
+        "cipher_words": 84,
         "holes": 64,
-        "read_share": 0.228916,
-        "note": "19 of 83 lexical words exact with zero repaired letters; stop markers and clear wrapper excluded."
+        "read_share": 0.238095,
+        "note": "20 of 84 lexical words exact with zero repaired letters (19 ours + 'от', a key-verified word of George Lasry's reading, lasry_verification.tsv); stop markers and clear wrapper excluded."
       }
     ],
     "credits": [
@@ -190,6 +205,14 @@
         "role": "key or decipherment used",
         "note": "SALAMBO prefix-05 25-column order recovered on dispatch 7808 (05538, targets/chicherin1920no7808)",
         "date": "2026-12-12"
+      },
+      {
+        "who": "lasry",
+        "role": "solution",
+        "date": "2026-12",
+        "covers": "ww1ciphers readings, list of 30 Dec 2026",
+        "source": "https://www.ww1ciphers.com/m/15164",
+        "note": "Readings on the WWI Cipher Repository (ww1ciphers.com), fuller than ours or where we had none, of 1 message(s): ww1ciphers m/15164 (https://www.ww1ciphers.com/m/15164). Copied into ww1ciphers_lasry.md at his request (George Lasry's credit list of 30 December 2026 (research/ww1ciphers_lasry_2026-12-30/requests.md)); our own readings were not changed by them. Verification of 30 Dec 2026 (lasry_verification.tsv): of his 42 words, 1 ('от', the opening word) is key-verified on our transcription and is now counted; the rest need letters the key does not give and are not counted."
       }
     ]
   }

@@ -324,6 +324,15 @@
    ],
    "what": "Maintainer review (round 32): K8 found to be this folder's key (its pairs include D.112/D.113 and D.115/D.118; 83 of 98 shared signs agree, 10 more up to spelling), so santacruz1625 merged here. D.94 frame 13 and D.95 frame 15 compared; held-out script and duplicates script rerun with the filed results; time stamp imprint checked. D.94 recounted 59 of 72 (ha, ofrecido, gran from D.95; haga either value of 15).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout: rule and list of values hashed first, then the open signs located by script in 22 cipher/decipherment pairs. sun = lu in 3 of 3 places (D.11/D.15, D.125/D.127, D.120/D.121, the last outside K8): lugar reads, D.114 65 of 66. No other open sign meets the rule (dudout/pair_checks.tsv).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -335,10 +344,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.894,
+  "fraction_read": 0.901,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Cipher words, sure words only: D.114 64 of 66 and D.116 4 of 4 (after blind visual confirmation of 19.01:7 D = a in materia) from each letter's words.tsv; D.94 second paragraph 59 of 72 from reading_D94.md; together 127 of 142 (0.894). D.28 and D.86 are deciphered at the time and not counted.",
+  "fraction_read_source": "Cipher words, sure words only: D.114 65 of 66 (sun = lu in lugar, checked in three pairs on 30 Dec 2026, dudout/pair_checks.tsv) and D.116 4 of 4 (after blind visual confirmation of 19.01:7 D = a in materia) from each letter's words.tsv; D.94 second paragraph 59 of 72 from reading_D94.md; together 128 of 142 (0.901). D.28 and D.86 are deciphered at the time and not counted.",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -367,11 +376,6 @@
   ],
   "gaps": [
    {
-    "item": "D.114 lugar: sun unvalued",
-    "blocker": "workable",
-    "detail": "sun occurs in neither of the two pairs; K8 gives sun = lu (2 of 2 attestations in Dudout pairs), to be checked"
-   },
-   {
     "item": "D.114 ninguna: the final na unvalued",
     "blocker": "open-codes",
     "detail": "the sign occurs in neither pair"
@@ -379,22 +383,22 @@
    {
     "item": "D.94 piezas, tiene (9 e/i), embío, recibir (barred p u/b)",
     "blocker": "workable",
-    "detail": "further pairs of the unit"
+    "detail": "both signs keep two values in the pairs checked on 30 Dec 2026 (dudout/pair_checks.tsv): 9 is e or i, barred p is b or u; b in 18 of 18 places between 80 and an i sign, e in 3 of 3 after lin (ti)"
    },
    {
     "item": "D.94 vaya (31), dar (f_), España (146)",
     "blocker": "workable",
-    "detail": "signs under K8's two-attestation filter; 146 = España in the contributor's working alignments of D.92/D.93 and D.137/D.139"
+    "detail": "signs under K8's two-attestation filter; 146 = España once (D.92/D.93) and españo- before les once (D.112/D.113); 31 and f_ have no usable place in a pair"
    },
    {
     "item": "D.94 traiga (xi_), las (cipher la)",
     "blocker": "workable",
-    "detail": "slip or misreading, to be checked on a sharper image"
+    "detail": "xi_ is el, but t in 8 places of the pairs, 7 of them before al or ol as in traiga: two values, or two signs to be told apart on the image; las to be checked on a sharper image"
    },
    {
     "item": "D.94 tes, 47, cro, dos (12 with an x above)",
     "blocker": "open-codes",
-    "detail": "no pair values them"
+    "detail": "tes = artilleria in its only place (D.79/D.80), so probable; no pair values 47 or cro"
    }
   ],
   "texts": [
@@ -407,10 +411,10 @@
     "translation": "vandergalien/5452/translation_en.md",
     "language": "es",
     "state": "read",
-    "read_share": 0.97,
+    "read_share": 0.985,
     "cipher_words": 66,
-    "holes": 2,
-    "summary": "A chapter of the King's letter to the Duke of Feria, governor of Milan, copied for Santa Cruz during the Verrua campaign of 1625: if the cavalry expected from Naples has not come, Feria is to send him 1,500 horse at once and use in their [?place] the men the Duke of Alba sends, so that his entry is not delayed. Words in brackets are holes of the reading.",
+    "holes": 1,
+    "summary": "A chapter of the King's letter to the Duke of Feria, governor of Milan, copied for Santa Cruz during the Verrua campaign of 1625: if the cavalry expected from Naples has not come, Feria is to send him 1,500 horse at once and use in their place the men the Duke of Alba sends, so that his entry is not delayed. Words in brackets are holes of the reading.",
     "reading_review": {
      "grade": "A",
      "by": "Claude (AI agent), maintainer review round 31",

@@ -89,7 +89,7 @@
       "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
     ],
     "first_date": "2026-12-09",
-    "last_date": "2026-12-09"
+    "last_date": "2026-12-31"
   },
   "solution": [
     {
@@ -154,6 +154,15 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "verification",
+      "what": "Issue #3821 (Jacob Houtrouw): blind copy, 161 of 162 groups the same. Review on the full image of 00040: the group in det (line 9) is 829, so the round-28 correction to 827 was wrong and is undone; rings over 817 in lines 3 and 10 and dots over 909 in line 11 added; line 12 ends a. C. D. u. 48 cipher words, 47 read, 0.979.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -201,10 +210,10 @@
       "key confirms"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.958,
+    "fraction_read": 0.979,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt: 48 cipher words, 46 read, by research/reading_audit/v10_relabel.py (the marks a. C. and a. D. u in ⟨⟩, not counted); two holes, ko[r]set (the writer's slip 818, re) and de[t] (827, not in the table, line 9); the gloss gives every word",
+    "fraction_read_source": "reading.txt: 48 cipher words, 47 read (the marks a. C. and a. C. D. u in ⟨⟩, not counted); one hole, ko[r]set (the writer's slip 818, re); the gloss gives every word",
     "codes_open": {
       "open": 0,
       "total": 55,
@@ -217,13 +226,20 @@
         "note": "found the letter, transcription, table rebuilt from the gloss, translation, with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1556"
+      },
+      {
+        "who": "houtrouw",
+        "role": "verification",
+        "date": "2026-12-25",
+        "note": "blind copy with an AI agent; 829 in line 9, the marks over 817 and 909, the C in line 12 (issue #3821)",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3821"
       }
     ],
     "gaps": [
       {
-        "item": "the marks 'a. C.' (line 8) and 'a. D. u' (line 12), written among the numbers, unexplained",
+        "item": "the marks 'a. C.' (line 8) and 'a. C. D. u' (line 12), written among the numbers, unexplained",
         "blocker": "too-short",
-        "detail": "not numbers of the table; each occurs once"
+        "detail": "not numbers of the table"
       }
     ],
     "texts": [
@@ -237,13 +253,13 @@
         "translation": "translation.txt",
         "language": "sv",
         "state": "read",
-        "read_share": 0.958,
+        "read_share": 0.979,
         "summary": "Manderström tells Duke Karl that he could not meet B.H. (Brita Horn, in the contributor's identification), but sent her by Wanoch a letter with the cross and the star, naming not C. but only an absent friend who never forgets his B.H. The plain letter around it is about a jewel commission at the goldsmith Suther's workshop.",
         "reading_review": {
           "grade": "A",
-          "by": "Claude (AI agent), maintainer review round 28",
-          "date": "2026-12-09",
-          "note": "Read against the gloss on the image: coherent Swedish; two marked letters (ko[r]set, a writer's slip the gloss corrects; de[t], where the image has 827, not in the table).",
+          "by": "PR review of #3821 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-31",
+          "note": "Read against the gloss on the image: coherent Swedish; one marked letter (ko[r]set, a writer's slip the gloss corrects).",
           "reader_kind": "model",
           "independent": false
         },

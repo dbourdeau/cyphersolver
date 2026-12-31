@@ -35,3 +35,12 @@ On November 22 Maury sent an independently preserved telegram to Richard Taylor.
 Andrew Beling’s AI readers recorded these observations on 6 December 2026.
 
 - [reading.md](reading.md) — The warning is complete in three sentences. A member of the district Signal Corps has gone into Memphis on sick leave and knows the cypher key word and signals. The five deciphered groups fit the surrounding clear writing.
+
+## 30 Dec 2026: Five August 1864 Meridian telegrams in COMPLETEVICTORY, NARA RG 109 Ch. II Vol. 6 (Andrew Beling, with AI agents)
+
+Folder [`addition_2026-12-30/`](addition_2026-12-30/README.md). Method: **read with known key** (`COMPLETEVICTORY`, offset 0).
+
+- Five Meridian cipher telegrams of Maj. Gen. Dabney H. Maury (20-30 August 1864, to Cooper, Gardner, Bragg, Jefferson Davis, and Forrest) from NARA RG 109 Ch. II Vol. 6 (`NAID 12497590`, frames 0137, 0142, 0143; 68 cipher words, 326 cipher letters), transcribed twice (second reader blind; `addition_2026-12-30/work/readers.tsv`). All five clear texts are already printed in *Official Records* Ser. I Vol. 39 Pt. 2 (pp. 784, 801-802, 807) without noting the cipher or keyword (`python3 targets/maury1864/addition_2026-12-30/decode.py --check`; `control.py` `z = 22.53`, `0/2000` random keys; 313/326 letters = 96.0% exact after settling blind-listed alternatives, 297/326 = 91.1% from blind first-choice shapes alone).
+- Also documents the **cancelled offset-12 draft to Forrest on MS p. 237** (frame 0143), where the clerk began enciphering at offset 12 of `COMPLETEVICTORY`, cancelled the line, and re-enciphered from offset 0.
+- **Remaining gaps (30 Dec 2026):** 13 single-letter clerk slips plus omitted final `S` of `MEMPHIS` in `6-0137b` (blocker: `needs-physical-access`, receiving-office sheets needed); no person has checked the NARA scans yet (`needs-human-review`).
+

@@ -1,6 +1,6 @@
 # wilcox1834: Oliver Wilcox, whaleship Canton of New Bedford, 1834-1838, coded verse and private notes in his digit code
 
-Status: **read** (0.959 over the 389 words with a code digit; 0.963 by the repository measure). Key taken from sanford1822 (the same digit code) and confirmed by the keeper's own plain copy of the first verse. Found by our sweep of the New Bedford Whaling Museum logbooks on archive.org.
+Status: **read** (0.956 over the 388 words with a code digit; 0.959 by the repository measure). Key taken from sanford1822 (the same digit code) and confirmed by the keeper's own plain copy of the first verse. Found by our sweep of the New Bedford Whaling Museum logbooks on archive.org.
 
 ## The logbook
 
@@ -15,7 +15,7 @@ Wilcox was from Tiverton, Rhode Island, next to Westport, where Samuel T. Sanfor
 - **w0065-w0066** (Honolulu, Dec 1835): "Cease then my fond heart, no more must thou ponder / On scenes my remembrance held dear; / For past are all your charms, even love's gay illusion, / That once did this bosom cheer..." and "Beauty hath once mine eyes assailed, / Which subdued my soul's affection, / Cupid's dart did so prevail'd, / That I was brought to his subjection".
 - **w0022, w0103**: short asides ("pretty [..] about the works"; "mark the envy and [prejudice] &c &c displayed").
 - **w0128** (Dec 1836): "with a few words of rather a malignant nature belched forth and directed to me in particular, representing that I had been of no material service on board the ship, together with various other expressions that no gentleman would have mentioned to any man. But however mark and remember in days to come."
-- **w0164** (July 1837), "A few remarks which I conceive to be necessary": a "scene of discord" that day, which he says arose "by forming a hasty judgment… by their external appearance only… from pre-existing prejudices which has continually been formed against me, and giving credit to the assertions or misrepresentations of others"; he was told he "had rather not have no whale to the ship unless I caught them myself".
+- **w0164** (July 1837), "A few remarks which I conceive to be necessary": a "scene of discord" that day, which he says arose "by forming a hasty judgment… by their external appearances only… from pre-existing prejudices which has continually been formed against me, and giving credit to the assertions or misrepresentations of others"; he was told he "had rather not have no whale to the ship unless I caught them myself".
 - **w0191** (Nov 1837): "a scene of discord… I was treated at beast in a very rascally manner by Reminton, a boatsteerer, a wretch of no principle… to remember in days to come."
 - **w0226** (12 Apr 1838, off Brazil, homeward), headed in code "Envy, Discord": "After a long calm 'tis almost a true sighn that a blow is a-approaching or coming sooner or later, as a number [of] days past has been noted for tranquility, and consequently the gathering storm busted this day in all its magesty. But no fear: stiff upper lip, for right is right and wrong is wrong." At the foot, above a drawing of a schooner: "Mark and bare in remembrance the scenes of difficultys and trubles which as ails me now, as wel upon the past."
 
@@ -34,6 +34,10 @@ Third copy (26 Dec 2026, after the maintainers' review found a missed block and 
 
 The lines inside the front cover were recognised as the Sanford code; that key read them at once, and Wilcox's plain copy below agrees sign for sign. Every leaf was then screened on contact sheets (eight leaves to a sheet), and each coded passage read at full resolution. `transcription.txt` gives only the coded words, one line per passage; `reading.md` the reading, with emendations in brackets; `decryption.txt` the key's own output.
 
+## Check by a second reader (30 December 2026)
+
+An AI agent for Brice Dudout copied the title and the first eight coded lines of leaf 0164 without our files open (issue #5434). 393 of 398 signs agree, and no key value changes. We looked at the four differences on the scan and took them in: *bg3838g*, *1pp21018c29*, *of*, *7h30*. The rest of the leaf and the other nine passages were not part of this check.
+
 ## Transcription doubts
 
 - 9 / g (throughout) - read: g where English needs it (-ing, though, right), 9 elsewhere; checked: image, decode.
@@ -46,8 +50,10 @@ The lines inside the front cover were recognised as the Sanford code; that key r
 - w0001 c22k - read: [cheek], the h left out; the plain copy below has cheek; checked: image, decode.
 - w0128b 189 - read: an[y], a slip (Will read 9); m172031l material; m10k & mark and; checked: image, decode.
 - w0164 10492 (twice) - read: arose; the first copy had 01th20 (rather); checked: image, decode.
-- w0164 48l6 - read: only; q597348 qustion, his spelling; his slips read b2g3838g [beginning], p0bb1l6 [probably], j5gm287 [judgment], p02d5d3c29 [prejudices], 02p029287173089 [representations], c0d37 [credit], w37h7 [without], m473v9 [motives], f507h2 [further]; checked: image, decode.
-- w0164 1pp21018c2 - read: appearance; the scan has a small 29 written above the end of the line, so the word may be 1pp21018c29, appearances; checked: image (review of PR #4211), decode.
+- w0164 48l6 - read: only; q597348 qustion, his spelling; his slips read bg3838g [beginning], p0bb1l6 [probably], j5gm287 [judgment], p02d5d3c29 [prejudices], 02p029287173089 [representations], c0d37 [credit], w37h7 [without], 7h30 [their], m473v9 [motives], f507h2 [further]; checked: image, decode.
+- w0164 1pp21018c29 - read: appearances; the last two signs stand above the end of the line; checked: image (reviews of PR #4211 and issue #5434), decode.
+- w0164 w37h7 - read: [without]; the sign after h is written over another, a 7 over a 1 or a 4, or a mended 7; checked: image (issue #5434), decode.
+- w0164, carets - read: no letter, not copied; checked: image (issue #5434; three of them seen in our review), decode. Four small carets stand where a letter is missing, in bg3838g, j5gm287, m473v9 and after w37h. They support *beginning, judgment, motives, without*.
 - w0191 1b47 48 - read: abot on, his spelling; the first copy had 1b457 17; checked: image, decode.
 - w0191 705l6 - read: truly, one tall looped l (Will saw no second l); checked: image, decode.
 - w0191 02m38748 - read: Reminton, a name (perhaps for Remington; Will confirmed the signs); p038c3pl2 principle and 28d21v20 endeaver as the maintainers read; checked: image, decode.

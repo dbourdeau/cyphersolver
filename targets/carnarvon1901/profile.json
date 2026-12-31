@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "target": "carnarvon1901",
+ "title": "Intelligence, Carnarvon Column, to the intelligence offices of the Cape Colony, 4 January 1901 or 1902",
+ "documents": [
+  {
+   "id": "4-january",
+   "read": "read in part",
+   "shelfmark": "Private collection of Graham Bradbury; Anglo-Boer War forum, topic 28181; WWI Cipher Repository m/1288",
+   "date": "4 January 1901 or 1902",
+   "year": 1901,
+   "country": "South Africa",
+   "route": "Carnarvon -> Cape Town, Fraserburg, Victoria West, Beaufort West, Kimberley, Bloemfontein",
+   "places": {
+    "from": "Carnarvon",
+    "to": "Cape Town"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 85,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.angloboerwar.com/media/kunena/attachments/2609/image1.jpg",
+    "image_quality": "good",
+    "notes": "Contributor's copy; compared with the photograph by an AI agent. No person has checked it. The year is open."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal substitution: the alphabet with the key word GUNSMITH in front is folded on itself, first letter with last.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found in this repository or by a short web search. The contributor saw it as not deciphered in the WWI Cipher Repository and on the forum."
+  },
+  "attack": "crib",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Andrew Sabo directed the work with an AI model. No person has checked the reading.",
+  "models": [
+   "Fable (Anthropic)"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "crib",
+   "what": "Words expected from the clear text gave the first letter values; the values proved to be swaps, and the key word was seen last (issue #5535).",
+   "result": "worked",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: key applied by our own script, 14 of 17 cipher words; compared with the photograph.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Cribs from the clear words of the same telegram.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 0.8235,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "14 of 17 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The words that need no correction give 19 values, without a contradiction. All 19 are pairs of the line GUNSMITH + rest of the alphabet folded on itself, and six pairs stand in the text in both directions. The clear text and the cipher words fit: \"plenty\" of something \"to be had\", \"probably to Calvinia district\", \"where plenty horses to be found\". From Carnarvon the Zak River and Calvinia lie to the west and north-west, as the telegram says."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "sabo",
+    "role": "solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5535",
+    "note": "Transcription, key and reading, checked by Fable; CC BY 4.0, code MIT (issue #5535)."
+   },
+   {
+    "who": "lasry",
+    "role": "new cipher",
+    "note": "Listed in his WWI Cipher Repository, m/1288.",
+    "source": "https://www.ww1ciphers.com/m/1288"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Ri[v]er: the key gives RIMER; whe[a]t: the key gives WHEFT",
+    "blocker": "illegible",
+    "detail": "a slip of the clerk in each word; the only copy known is this form"
+   },
+   {
+    "item": "c[h]a[f], the word after wheat: the key gives CDAK",
+    "blocker": "illegible",
+    "detail": "chaf (chaff) is a guess: KPOD would give it, so two letters on the form would have to be wrong"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4-january",
+    "label": "4 January, Carnarvon Column",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "en",
+    "cipher_words": 17,
+    "holes": 3,
+    "read_share": 0.8235,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5535 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "14 of 17 cipher words come straight from the key and complete the clear sentences. The other three are holes."
+    },
+    "summary": "Column intelligence at Carnarvon: a Boer party goes west-north-west towards the Zak River for wheat, and probably on to the Calvinia district for horses."
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+# George Lasry's readings (ww1ciphers m/2145) checked against our transcription and key, 30 Dec 2026.
+# position: code unit after the indicator (1-based). frame_unit: after the sheet digit map 1386954072.
+# verdict key = key.tsv already holds the value; consistency = same value fits at least two places in our corpus.
+doc	position	cipher_unit	frame_unit	our_value	his_value	verdict	basis
+6735	6	8959	7252	[no value]	naby	consistency	also 6507 "celem naby-cia"; no other value for 7252
+6735	13	6927	4280	[no value]	publik	plausible	one occurrence only (publik+^6+acji)
+6735	15	4077	9100	[no value]	acji	consistency	also 6430 "kompromit-acji szyfru", 6370 "[2822]-acji"
+6735	29	3455	6955	[no value]	umocni	consistency	also 6392 "umocni-en" (umocnień)
+6735	30	2577	8500	[no value]	en	key	key.tsv value en (grade C, not counted by replay before)
+6735	31	3523	6586	[no value]	polow	plausible	one occurrence only
+6735	33	1174	3309	[no value]	pół	consistency	also 6418 "i pół miljona", 7162 "i pół [0645]la"
+6735	34	1309	3612	[no value]	stał	consistency	twice here; also 6267, 6682 x2 "na stał-e", 6414 "stał-ych"
+6735	37	1309	3612	[no value]	stał	consistency	as position 34
+6735	42	9905	2215	[no value]	ch	key	key.tsv value ch (grade C)
+6735	46	8504	7519	[no value]	doświadcz	consistency	also 6357 "doświadcz-enie"
+6735	47	2577	8500	[no value]	en	key	key.tsv value en (grade C)
+6735	48	3448	6997	[no value]	wojny	consistency	also 6685 "wojny z polsk-", 6502, 6796
+6735	49	9708	2017	[no value]	świat	plausible	one occurrence only
+6735	53	8567	7540	[no value]	i	consistency	also 6651 "i inne rosyjskie fabryki", 6790
+6735	54	6987	4270	[no value]	inne	consistency	also 6324 "na inne cele", 6449 "z inne-mi", 6651, 7016
+6735	61	1884	3779	[no value]	j	key	key.tsv value j (grade C)
+6735	66	1769	3042	[no value]	całą	consistency	also 6406 "całą służbę"
+6735	70	4234	9869	[no value]	go	key	key.tsv value go (grade C)
+6735	71	0804	1719	[no value]	wydaw	consistency	also 6468 "wydaw-anie", 6418
+6735	73	6234	4869	[no value]	twa	consistency	also 6799 and 6810 "Ło-twa" (Łotwą), 6423, 6685
+6735	79	8794	7029	[no value]	rok	consistency	also 6507 "py-rok-sy-li-n" (pyroksylin), 6793 "-ego rok-u"
+6735	82	8847	7790	[no value]	18	consistency	also 6574 "od 18 do 50 lat"

@@ -1,10 +1,38 @@
 # Matignon's Cipher-1, 1584: BnF fr. 15568 ff. 151r-152r (catalogue 2840) and fr. 15567 f. 24 (catalogue 2838)
 
-Status: in progress. ff. 151r-152r are read: 741 of 777 words (95.4%), and f. 24r is read: 124 of 128 words (96.9%), both in Vincent Johansson's transcription of 29 December 2026 (`johansson/`, issues #4911 and #4912, corrected in review). The folder stays open for fr. 15567 f. 54 and fr. 3255 f. 85. Earlier counts: ff. 151r-152r read in part (strict share 0.541, 373/689 whole words). f. 24 is read in part (Viktor Kvant: 106 of 114 words, 93.0%, after the alignment with its period decipherment of PR #1841; 93 of 114 decode as written). Second version of 29 December 2026 in `f24_v2/`: 112 of 119 items (94.1%), 17 of them by the clear text only; 95 of 119 by the key (79.8%). The
-siblings fr. 15567 f. 54 (decoded, not read, 0.530) and fr. 3255 f. 85 (already deciphered interlinearly in the
-period) were tested on 17 Nov 2026 and fail the bar (see Remaining gaps). **No person has checked this work.** The
-transcriptions, arbitrations, readings and reviews were made by Claude Opus 5.5 (Claude Code) for Brice Dudout, and, for
-`contributor_tydverk/` and `verification/`, by Viktor Kvant with AI agents (PR #1720, issue #1721, 10 Dec 2026).
+Status: read in part, open avenues
+
+Four letters in one cipher. All four are in Vincent Johansson's transcription (assisted by Google Gemini), files in `johansson/`:
+
+| Letter | Issue | Words exact | Share | State |
+|---|---|---|---|---|
+| fr. 15568 ff. 151r-152r, June 1584 (cat. 2840) | #4911 | 738 of 777 | 94.98% | read in part |
+| fr. 15567 f. 24r, received 15 January 1584 (cat. 2838) | #4912 | 124 of 128 | 96.9% | read |
+| fr. 15567 f. 54r-v, 29 January 1584 | #5191 | 240 of 255 | 94.1% | read in part |
+| fr. 3255 f. 85r, no date | #5192 | 99 of 102 | 97.1% | read, from the decipherment of the time |
+| all | | 1201 of 1262 | 95.2% | |
+
+The folder stays read in part because f. 54 and ff. 151r-152r are each under 95%. Words with one u or v missing (pouoict, mauais, ouert, trouez, troue, trouer three times) are holes, like suire. The text of f. 54 has the five corrections of 30 December 2026 (first entries under "Transcription doubts"). The contributor counts 244 of 255; he takes *troue* and *trouer* (three times), which lack a u or v, as whole. **No person has checked this work.** Earlier states (Brice Dudout 373 of 689 words on ff. 151r-152r, Viktor Kvant 106 of 114 on f. 24, the tests E1 and E2) are told in the sections below, which keep the wording of their time.
+
+## Two more letters: fr. 15567 f. 54 and fr. 3255 f. 85 (29 December 2026)
+
+Vincent Johansson, assisted by Google Gemini, issues #5191 and #5192 (MIT licence for the transcription, key and text). An AI agent for the maintainers replayed both with its own script: the posted raw texts come out letter for letter.
+
+**F. 54r-v**, Matignon to Henry III, Bordeaux, 29 January 1584. The letter begins and ends in clear; 24 lines are in cipher. A gentleman whom Matignon pays goes to La Rochefoucauld and to Brantome, La Morye, Preaulx and du Bourdet for the king of Navarre: an enterprise on Perigueux, which Brantome proposed. The churches are to meet at Montauban on 15 March. Segur has in hand no more than a hundred thousand ecus.
+- Compared with the scans (Gallica views f60 and f61) sign by sign in the review: f. 54r lines 1-2 and f. 54v lines 1-3. The other lines were not. The facing letter, f. 55r, was not opened in the review.
+- The 15 holes are twelve slips of the clerk, one abbreviation, one doubled article and one name code (`words_f54.tsv`).
+- *a la cousture* is a place (La Cousture) or a slip for *a la coustume*. *le posse au mal* is doubtful in the translation.
+
+**Fr. 3255 f. 85r**, no signature and no date; the cipher and Tomokiyo's list point to Matignon in 1584, so "probably". The enterprise on Perigueux again: the writer has been asked not to name the persons, and d'Aubeterre has let slip a word of serving the king of Navarre.
+- A hand of the time wrote the decipherment between the lines. So the method is *read from existing decipherment*; the author claims no first reading. `johansson/gloss_f85.tsv` has that decipherment.
+- Compared in the review (view f88): the signs of line 3, the glosses of lines 1, 3 and 9. The gloss is wrong in places (*me* for *de*, *monmyeur*). Lines 13-16 were not looked at.
+- *nai deu aultrement* is not clear.
+
+**Glosses against the holes, ff. 151r and 54r (30 December 2026).** An AI agent for Brice Dudout looked at every hole of the two pages on the scans, by a rule fixed before the count (`dudout/glosses_3012/`). A word of the gloss counts if it stands above the signs and gives the whole word.
+- F. 151r: 18 holes, none filled. The gloss over *fesoin* repeats the slip and stops early (*fesoi*); over *pouoict* it has only *po*. The other 16 have no gloss. The letter stays at 738 of 777 (94.98%), by the key alone and with the gloss.
+- F. 54r: 14 holes, one filled: *lequel* (l. 1). Over *uu* (l. 17) the gloss has *vu*, the same slip. The other 12 have no gloss. (Count of that morning, before the five corrections, which give *lequel* by the key itself:) the letter goes from 236 to 237 of 256. F. 54v was not looked at.
+
+**The plain oval is h.** It stands six times under a gloss *h* on f. 85r. So *c[?]eual* on f. 151v l. 9 is *cheual*, and ff. 151r-152r gain one word.
 
 **17 Nov 2026, after Daniel's review of PR #709:**
 - **Interlinear glosses on f. 151r.** They are in letters, in a period hand, and were missed in the first pass. Over
@@ -77,12 +105,22 @@ Adour below Bayonne); the inhabitants of Bayonne; "soubz peine"; "faisant sembla
   (strict rule): sure 377, probable 84, restored 2, unresolved 230 of 693, strict 0.544; by whole words (27 Nov): sure
   373 of 689, strict 0.541 → **read in part**. ⊖ + # + read as *le roy de Navarre* (probable).
 
-## Open
+## Open (state of November 2026)
 - Second, independent reader for the reading_review (current: integration review of PR #709, an AI agent, grade B;
   no person has checked the work).
 - 6 p/m, ſ with filled loop (Pr), □, 4 with stem (q or u), the group + # +.
 
 ## Transcription doubts
+
+The five places of f. 54 are settled (30 December 2026). An AI agent of the review proposed them from the Gallica scans. Vincent Johansson, with Gemini, looked at each at 6 to 10 times the size and agrees; the fifth he found himself on the sign. Both knew the words. No person has checked them.
+
+- `4z` (f. 54r l. 12 sign 30, l. 13 sign 10) - read: z (*quilz*, twice); checked: image, decode, transcription (both readers: a 4 on a crossed double foot). The other 15 signs `4` of the letter have no foot, by the contributor
+- `w` (f. 54v l. 2 sign 5) - read: l (*mal*); checked: image, decode, transcription (both readers)
+- `f` (f. 54v l. 3 sign 23) - read: r (*monferrant*); checked: image, decode, transcription (both readers)
+- `dc_del` (f. 54v l. 3 sign 35) - read: nothing; checked: image, decode, transcription (both readers: struck through by the clerk). So the count goes from 256 to 255 words
+- `QUE` (f. 54r l. 1 sign 27) - read: que (*lequel*); checked: image (by the contributor), decode; the gloss of the time has *leql* (*le*, the que sign, *l*). Blind check (30 December 2026): 27 crops of single signs of f. 54r, mixed, rule hashed before, read by a new model reader who grouped identical signs without being told the words. The series is valid (25 of 26 witnesses placed with their own kind; all 7 QUE and both QUI right). Sign 27 was put in the group of the seven QUE and in none other, so its shape is that of QUE, not of QUI. So it is filed as `QUE` now.
+
+## Doubts of the first transcription (November 2026, kept as history)
 
 Listed at integration (27 Nov 2026) from the doubts this file already states (Key, Open, Remaining gaps). None of them
 is recorded as checked sign by sign on the enlarged scans, so each stays open.
@@ -97,13 +135,14 @@ is recorded as checked sign by sign on the enlarged scans, so each stays open.
 
 ## Remaining gaps
 
-- ff. 151r-152r: 36 of 777 words are holes (clerk's slips, *le* doubled after *au* or *du* before the royal sign, one blot, one abbreviation).
-  Blocker: illegible (the signs are clear and give no whole word). List: `johansson/words_f151.tsv`.
-- f. 24r: *nom* (l. 8, the clear text has an empty box there) and three words spoilt or doubled. Blocker: illegible.
-- fr. 15567 f. 54 (0.530, decoded, not read) and fr. 3255 f. 85 (period interlinear decipherment, not transcribed). Blocker: none, workable:
-  the key of `johansson/` has not been tried on them.
+- f. 54r-v: the lines not compared with the scan by a second reader - blocker: workable; compare the signs with Gallica views f60 and f61
+- f. 54r-v: twelve slips of the clerk, one abbreviation and one doubled article - blocker: illegible; the signs are clear and give no whole word
+- f. 54r l. 18: one name code (OV2) after *Mr de* - blocker: no-key-material; it stands once in the four letters
+- ff. 151r-152r: 39 of 777 words (clerk's slips, *le* doubled before the royal sign, one blot, one abbreviation) - blocker: illegible; the signs are clear and give no whole word; `johansson/words_f151.tsv`
+- f. 24r: *nom* (l. 8, the clear text has an empty box there) and three words spoilt or doubled - blocker: illegible; no other copy known
+- f. 85r: three words with a slip of the clerk - blocker: illegible; the gloss repeats or passes over the slips
 
-### Gaps before 29 December 2026 (kept as history)
+## Gaps before 29 December 2026 (kept as history)
 
 - f. 151r-v: sign 6 reads p or m by context. Either it is a homophone or there are two shapes that we do not
   separate. Blocker: transcription. A shape atlas of 6 / 6^ from the full-size images is needed.
@@ -1849,18 +1888,20 @@ python modal.py "$work"
 - [x] clear-pages: the clear paragraph of f. 24 is the period decipherment of its cipher (Viktor Kvant, round 34; seen at the image in review); interlinear glosses on f. 151r ll. 1, 3 and f. 24 l. 1 used as checks. There is no decipherment on
   the neighbouring leaves (fr. 15568 views 157-164).
 - [x] print: no printed decipherment found; Tomokiyo gives no reading.
-- [x] siblings: fr. 15567 f. 54 and fr. 3255 f. 85 transcribed (two blind passes, arbitrated) and measured on 17 Nov
+- [x] siblings: both are now transcribed in full (issues #5191, #5192). Before that, fr. 15567 f. 54 and fr. 3255 f. 85 transcribed (two blind passes, arbitrated) and measured on 17 Nov
   2026: 0.743 and 0.450, both below 0.85.
-- [x] retry: five single pre-registered tests, with three key files. A (0.876, passed) used
+- [x] key-rebuild: one table for the four letters, `johansson/key.tsv` (29 Dec 2026).
+- [x] retry: the key of `johansson/` tried on f. 54 and f. 85 on 29 Dec 2026. Before that, five single pre-registered tests, with three key files. A (0.876, passed) used
   `holdout/key_frozen.tsv`. C (0.767) used `retest_C/key_C.tsv`, corrected on the development lines after A. D (0.764,
   f. 24), E1 (0.743, f. 54) and E2 (0.450, f. 85) used `key_D.tsv` = `key.tsv` (= key_C + 6 = p). C, D, E1 and E2
   are re-tests after development changes. All four are below 0.85; C and D are above max + 0.30.
-- [ ] second reader: no independent person has checked the transcription or the reading.
+- second reader (open): no independent person has checked the transcription or the reading.
 
 ## Credits
 Key: Satoshi Tomokiyo (cryptiana, "French ciphers during the Reigns of Charles IX and Henry III", Matignon's
 Cipher-1 table). Images: Source gallica.bnf.fr / BnF. Transcription, extension and test: Brice Dudout with
-Claude Opus 5.5 (Claude Code), 16 Nov 2026.
+Claude Opus 5.5 (Claude Code), 16 Nov 2026. The four letters as they stand now: Vincent Johansson, assisted by Google Gemini, 29 Dec 2026
+(issues #4911, #4912, #5191, #5192). Further readings and checks: Viktor Kvant, minimumnz, alis-wq.
 
 ## 13 December 2026 · Who is said to want the transfer? (f. 24r, catalogue 2838)
 

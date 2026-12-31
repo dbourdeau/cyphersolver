@@ -128,14 +128,14 @@ from the decrypt.
 - The key rests on one sheet; 42, 57, 58 and 79 occur once - blocker: too-short. The split-half test does not
   recover the key.
 
-Outside this folder: the other cipher items of catalogue 1465 are not read. LXVIII-1.2.56.1 and 2.75.1 do
-not read with this key or with Clave Extra 3; 2.75.1 (about 190 groups, numbers 00-99) was not attacked
-ciphertext-only in this round. 8.957.1-2 returned 404 on the image route.
+Outside this folder: LXVIII-1.2.56.1 and 2.75.1 do not read with this key or with Clave Extra 3; they are read
+with a table of their own in targets/cuatrocienegas1913 (hunt of 23 December 2026, issue #5201). 8.957.1-2
+returned 404 on the image route.
 
 ## Escalation
 
-- [x] siblings: every cipher item the catalogue entry names was opened: LXVIII-1.2.56.1 and 2.75.1 (1913, other
-  systems, not read), 7.890.1 (`targets/gonzalez1913`), 14.1943.1 (`targets/murguia1914`), 17.2435.1
+- [x] siblings: every cipher item the catalogue entry names was opened: LXVIII-1.2.56.1 and 2.75.1 (1913, another
+  table, read in `targets/cuatrocienegas1913`), 7.890.1 (`targets/gonzalez1913`), 14.1943.1 (`targets/murguia1914`), 17.2435.1
   (`targets/fuentes1914`), 23.3165.1 (`targets/carranza1914`), and the cover note 23.3148.1 ("Clave alpha-32"; no
   key on the scan); 8.957.1-2 returned 404 on the image route.
 - [n/a] clear-pages: a single typed sheet; no clear copy or decipherment with it.
@@ -172,3 +172,7 @@ refiero"), and that the key has internal order. Three cells (ll, v, x) were set 
 one place each. Strict share by the README rule: 59 of 61 coded words (96.7%; the repaired word and the open word count as not
 read), over 95%, so the class stays read; key recovered from ciphertext-only. The identification of the writer as Pablo
 González is the contributor's inference (the papers, the letterhead and a letter of Murguía), not a name on the sheet.
+
+## George Lasry's two 1913 readings: moved to cuatrocienegas1913 (30 December 2026)
+
+His readings of LXVIII-1.2.56.1 and 2.75.1 (ww1ciphers m/3458, m/3459) are of the two letters of targets/cuatrocienegas1913, read first by the hunt of 23 December 2026; they were filed here by mistake on 30 December 2026 and are now there (credit as a later reading; research/ww1ciphers_lasry_2026-12-30/credit_order.md).

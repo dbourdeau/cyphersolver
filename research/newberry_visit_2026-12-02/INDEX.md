@@ -2,7 +2,7 @@
 
 133 photos (Pixel, full resolution), downloaded from Google Photos on 2 Dec 2026. Photo numbers are the first three
 digits of each file name, in the order taken; folder numbers follow the request list in `CHECKLIST.md`.
-No exact duplicate files. Nothing has been solved or published from these. Permission to post photos: not recorded.
+No exact duplicate files. Nothing has been solved or published from these. Permission to post photos: confirmed by the Newberry, December 2026 (see `README.md`).
 
 ## 1_ayer_ms_1006: Charles Williamson papers (21 photos)
 | folder | photos | what is there | check |

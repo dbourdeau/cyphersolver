@@ -4,4 +4,4 @@ Translation of 6789_reading.md (catalogue 6789, Ew/4 3852/II, 4 Feb 1920). Squar
 
 ## Translation
 
-The [matter] of the […]u (an unread noun: wyjazd, przyjazd or przejazd, grade C) of [Sil…] […] - me[…]ya[…] is [still] not […]na. Give [further] details (dal[sze]: the unit dal, then szef cut to its first three letters, sze, by a prefix sign; szef is the disputed unit 9588, so "further" is a qualified reading).
+The [matter] of the departure of [Sil…] […] - megaya[…] is [still] not […]na. Give [further] details (dal[sze]: the unit dal, then szef cut to its first three letters, sze, by a prefix sign; szef is the disputed unit 9588, so "further" is a qualified reading).

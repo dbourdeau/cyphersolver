@@ -1,39 +1,35 @@
-# R5503: reading (pass 3), one cipher line per line; { } clear text, « » nulls and unvalued signs, [ ] unread, < > conjecture (<reading: key output>; a capital in the key output is a sign the reading skips), [·] a sign not read
-{Ill.me princeps et ex.me domine domine mi sing.me ben(ch)} che «Xd» {quando} heri sera vene uno da lignago mandato per
-[aa] lo proveditore de quelo loco e ha fato oferte grandisime <a Guido: aguido> bene [aon]
-<cioe: cNioe> <de: dEe> [·] «2o» «D1» darli quatrocento cavali {Ben... Signoria che al ... mio}
-{parere et stando lo cancellier mio} de conduta [tbnoo] piu <non: con> potese desviare di me [i]
-«D1» {quando} e similiter luno tentando e i de li altri che in verita hano grandisimo to- [aa]
--rto e usano grandisima ingratitudine ulterius hano interdito quanti cavali [d]
-e la mia conpagnia sono dal canto de la per merito di boni servicii hano recivuto da mi {quando}
-bisogna me «ct» dormire a provedere a li fati mei di {che inmerita me sforzano}
-[ce] «st» costui che [·] «b÷» certamente tole aviso a servicio [eg] e <questo: qAuesto> oltra lo fortif-
--icarse de altre gente a fine de fare doi campi uno contra la vostra ilustrisima sig- {quando}
--noria [·] a <la: lTr> {che bisogna dire piu parole circa questa parte}
-[ltro] che sera quelo «u» «P» «D1»
-<de lega: deleg> con alcuni «w» «Xd» <conduteri: condutero> [tiiontra] loco [ae] che <hano: rano…> [tronoti] da sbursare ben seicento
-milia ducati per fare lo diavolo per <lo: lu> piano e dice [·] «÷» havere terminato «ct» pigl-
--are bataglia con voi a fine con lo temporizare de stracarve {Como mio a lui}
-{che la longa et copiosamente risposto} «w» «Xd» e che vogliono usire prima de voi in <campo: cimpo>
-per [·] romper vili designi ma se lui pare se me bastaria l animo de fare <una: vna…> [ga]-
--[barola] [icrivelo] le inganare se [l] <fosero: fosCEAero> che [l] se <volese: voles> <acunzar: acunzar> suo supra {quando}
-<piu: pEAiu> «P» «2o» «Xd» di <fa: fANa> «Q» [ao] scrisi del fato <de: de…> «w» «st» [esvslseev] «olo» <Zoan: zoan> [ao] no [·] «Q» «q» mai ne ho [·] «D1»
-havvto risposta atende {lo credo prima che la vostra Ill.ma Signoria}
-{non vorria} che ho con ogni arte al fato del conte iacomo e di quanto havero <sempre: sempra> l-
--i daro a [vioosen] {Como summariamente ho dicto}
-[to] hano fato pensero in bresana anda-
--re a campo a castiglione e medula del [coa] con cinque milia person utile unde per
-{quando} «Xd» <romper: roAmper> li da questi designi e [biscrico] «w» no facendo [saaeria]
-<ricordare: rieordare> la impresa de rivolta e bastie che per debilita del [·] «u» «D1» loco e ponte e
-bastie seria facilisima obtenere e gran beni- {quando}
--ficio al vostro «w»
-<stato: stAEato> e desturbacione de ogna pensero di vostri inimice a che [i] {che sing...}
-{fallo} «w» el segno soto scrito e seperato importa lo nome a mio fatilo notare s-
--u la cifra e «ct» esendo sigilate le mie litere de mio sigilo vi maravigliate
-serano sigilate de una targa pizola con <una: anATRa> {Quando la mia Ill.ma Sig.ria ne}
-{per bona informata} [traa] {et}
-<versa: versa…> {quando}
-«w» «st» [saoriai] «olo» [ee] <fosa: fosa> [quil]
-«ct» «w» ianuario
-«Xd» <servitor: seruiAtor> «w» [ea] tiber [c]
-[ovs] <brandolinus: brandovinnvs> [eac]
+# DECODE R5503: Tiberto Brandolini to Francesco Sforza, Fossa, 5 January [1453]: reading
+
+Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 29. Reading by Mikael Hammarlind, with Claude (issue #5633, Zenodo 25831166, 31 December 2026, CC BY 4.0), in the marks of this folder.
+
+**Marks.** `{clear}`: written in clear in the letter. `[word]`: a word sign of the key sheet (one word). `<reading: key output>`: a word where the reading differs from the key; `<...: key output>`: not understood; `<·: key output>`: signs that the reading leaves out. All these, and words with `(?)`, are holes. `?` in a key output is a sign that is lost or not read. What stands between the two signs that the sheet defines as "means nothing" is left out. Word division, v/u, punctuation, accents and capitals are the reader's.
+
+**337 of 343 cipher words are the output of the key (98.3%); 6 holes.**
+
+## Reading
+
+{Illustrissime princeps et excellentissime domine, domine mi singularissime. Benché} che heri sera venne uno da Lignago mandato per lo proveditore de quelo
+loco, et ha fatto offerte grandissime a Guido Benzone, cioè de darli quatrocento cavali. {Ben è vero, Signore, che al mio parere et secondo lo creder mio} de condutta,
+et <tanto: tanoo> più [quanto] potesse desviare di mei. Et similiter vanno tentando de li altri, che in verità hanno grandissimo torto et usano grandissima
+ingratitudine. Ulterius hanno interditti quanti cavali de la mia conpagnia sonno dal canto de là, per merito di boni servicii hanno ricivuti da mi. Bisogna me [non]
+dormire a provedere a li fatti mei. Di{che in verità me sforzarò totis viribus fare ch'el habia integramente lo debito suo et mente li mancarà}ce costui che [Signoria de Venetia] certamente tole a li soi servicii: [Sigismondo Pandolfo]. Et questo, oltra lo fortificarse de altre gente, a fine de fare doi
+campi, uno contra la vostra ilustrissima signoria, l'a{che bisogna dire più parole circa questa parte}ltro, che serà quelo del [Sigismondo Pandolfo], con alcuni
+<conduteri: conduteroti>, contra lo [marchese de Mantoa]. Et che hanno trovati da sbursare ben seicento milia ducati per fare lo diavolo per un piano. Et dice
+[Signoria de Venetia] havere terminato [non] pigliare bataglia con voi, a fine con lo temporizare de stracarve {Como messo(?) a lui ho larga et copiosamente risposto},
+et che voglioni ussire prima de voi in campo per romper vili designi. Ma, se lui paresse, me bastaria l'animo de fare una gambarola a chi ve vole inganare, s'el
+fosse vero ch'el se volesse acunzare <...: uo> supra. Più dì <fa: fann> vi scrissi del fatto de Zanbono, et mai ne ho havuto risposta. Attende{lo credo più certo che
+La V.ra Ill.ma Signoria non vorà}rò con ogni arte al fatto del conte Iacomo; et di quanto <haverò: haueri> sempre vi darò aviso. Sen{Como summamente ho
+dicto}to hanno fatto pensero in Bressana andare a campo a Castiglione et Medula del [marchese de Mantoa], con cinque milia persone utile; unde, per romperli da questi
+designi et bischici vanno facendo, saperia riccordare la <impresa: impres?> de Rivolta et bastie, che per debilità del loco et ponte et bastie seria facilissima obtenere,
+et gran benificio al vostro stato et desturbacione de ogni pensero di vostri inimici. {Che senza fallo}
+El segno sotto scritto et seperato importa lo nome mio: fatilo notare su la cifra. Et [non] essendo sigilate le mie littere de mio sigilo, [non] vi maravigliate: seranno
+sigilate de una targa pizola con una {Quando la mia Ill.ma Sig.ria ne serà bene informata} traversa.
+Ex Fossa, quinto ianuarii.
+[Tibertus de Brandolinis].
+Servitor Tibertus Brandolinus.
+
+## Notes
+
+- The sign for Tiberto (a looped M) stands alone and large under the date, as the letter says: *El segno sotto scritto et seperato importa lo nome mio*.
+- Four clear passages stand inside a cipher word (*di|ce*, *l'a|ltro*, *attende|rò*, *sen|to*), so at least these are padding.
+- The crossed double s at the start of L20 is taken as the null of the sheet, not *che*; this was set after the first decode.

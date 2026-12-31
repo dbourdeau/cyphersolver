@@ -1,0 +1,11 @@
+# George Lasry's reading of relay 1445 (ww1ciphers m/2926) checked pair by pair against transcription.txt, key.tsv and decode.py, 30 Dec 2026.
+# Only pairs where his value differs from decryption.txt are listed; every other pair he reads equals our key output.
+doc	position	cipher_unit	our_value	his_value	verdict	basis
+6982	group 2, pair 2	356144	[80]	о	rejected	bureau glosses (gloss_607_600.txt) give 80 = е once and а once, never о; одгомупое makes no word
+6982	group 33, pair 2	154922	[80]	о	rejected	as above; сол о… makes no word in his reading either
+6982	group 17, pair 2	533594	[05]	в	rejected	his transcription 533394; ours 533594 (doubt noted in NOTES); not counted
+6982	group 23, pair 1	898087	[11]	ы	plausible	fits "[к]оторы[й]" only; second place 562341 (…ч ы 1) makes no word
+6982	group 28, pair 1	562341	[11]	ы	plausible	as above
+6982	group 25, pair 2	764892	[92]	е	plausible	one place only (выезжает); no gloss for 92
+6982	group 26, pair 2	531918	# (43, figure)	9	consistency	key.tsv has 43 as a figure; 9 gives 19 against the clear header 19/11 of the same sheet
+6982	group 12, pair 1	396044	[62]	4	consistency	bureau glosses give 62 = figure 4 (2 of 3, outside source); one place here

@@ -10,8 +10,8 @@ by Edward Ayer from Pedro Vindel, Madrid, 1904 (pencil note on the last leaf: "V
 Photographed by Daniel Bourdeau in the reading room on 2 Dec 2026: 41 photos, numbers 039-079 in
 `research/newberry_visit_2026-12-02/3_ayer_ms_1425/` (index: `research/newberry_visit_2026-12-02/INDEX.md`). The
 photos are local only (git-ignored). MS 1425 is not in the Newberry's Digital Collections; its two neighbours are
-(see "Parallel texts"). Whether the reading-room photos may be published is not recorded: ask before any image of
-MS 1425 goes on the site.
+(see "Parallel texts"). The reading-room photos may be published: confirmed by the Newberry by email, December 2026
+(open access policy; terms and credit line in `research/newberry_visit_2026-12-02/README.md`).
 
 ## What the dossier is
 

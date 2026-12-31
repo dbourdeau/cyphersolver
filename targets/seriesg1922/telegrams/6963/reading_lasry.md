@@ -1,0 +1,5 @@
+# 6963: our reading merged with George Lasry's verified words (30 Dec 2026)
+
+The text is George Lasry's reading on ww1ciphers.com (ww1ciphers_lasry.md), marked word by word against our transcription (frozen/6963.txt) deciphered with the square (frozen/key.json). Plain words are our own exact words (strict_words.tsv). Words in ⟨angle brackets⟩ are his words that our transcription and the square give letter for letter (lasry_words.tsv; lasry_verification.tsv, verdict "key"). Words in {braces} are his and are not verified: our deciphered letters differ (mostly where his transcription differs from ours), the word is marked [?], it is a short word with no read neighbour, or it falls in the rows left out of the count. His square brackets and [?] are kept as he wrote them. The spelling follows the cipher: и for й, е for э, ъ dropped.
+
+[…] и ⟨полнои⟩ {непригодности} прибывшаго пополнения [?] обмундир[?] [?], {а} {также} совер[…] {отсутствия} свободных ⟨паиков⟩, так {как} ⟨ети⟩ люди {не} вошли в календарную [?] меся[?] […] {адрес} ⟨начдива⟩ один пять, коему прошу сделать соответс[…] распоря[…] [?] {ближаишем} [?] {направлении}. ⟨Семь⟩ др[…]

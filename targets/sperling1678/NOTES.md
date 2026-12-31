@@ -7,6 +7,8 @@ Halland och Blekinge*, SE/RA/1134/12/1/9 (image series R0003391, public domain m
 `https://lbiiif.riksarkivet.se/arkis!R0003391/manifest`). Göran Sperling, commandant of Malmö, to Charles XI with the army.
 Three letters with short numerical cipher passages, all bare (six more were added on 25 Dec 2026; see the last section):
 
+30 December 2026: the letters of 8 and 10 July 1678 set to read by the rule of issue #4889 (words written over the cipher at the time count). 40 of 40 and 39 of 41. All nine letters: 203 of 208 (97.6%), 196 by the key alone. Catalogue 5518 (41 of 44) stays read in part.
+
 | catalogue | date | images | cipher tokens (counted here) |
 |---|---|---|---|
 | 5519 | Malmö, 4 July 1678 | 00007R-00008L (copy headed "Copia Malmö 4 Julÿ 1678"; cipher on 8L) | 61 |
@@ -212,3 +214,22 @@ with the chancery's words and with Bonde's table, they found two wrong values. W
 - Both values rest on words that the chancery wrote over these letters, so they are glossed values, not a test of the key.
 - In `contributor_kvant/` and `replay/` Viktor Kvant's own files keep his values.
 - Also corrected after the issue: the slip in *boskap* is the number 44, not 13, and the chancery's words stand over the letters of 14 and 21 August too.
+
+## 30 Dec 2026: 8 and 10 July 1678 counted with the chancery's words
+
+The rule given in PR #4889 (29 Dec 2026): a cipher word counts as read when it is written over the cipher or stands in a clear copy of the same
+message. The chancery wrote its decipherment on both letters (section of 25 Dec 2026). The count by the key alone stays beside the new one.
+
+| letter | key alone | + chancery's words on this letter | read now | open |
+|---|---|---|---|---|
+| 8 July 1678 | 37 of 40 (0.925) | 3: *hindra, boskap, fotfolcket* | **40 of 40** | none |
+| 10 July 1678 | 35 of 41 (0.854) | 4: *utgå, sådane, och, att* | **39 of 41** (0.951) | *een*, *präst* |
+
+- *een* (10 July) is not counted. The chancery could not read the passage, and the word rests on the writer's correction in his letter of 17 July, which is
+  another message. *präst* rests on the sense only.
+- `clear_words_2026-12-30.tsv` lists the nine words with their leaf, line and numbers and with what the key gives there; `recount_2026-12-30.py` checks the list
+  against the transcriptions and the readings and prints the counts.
+- The key, the transcriptions and the readings are unchanged. The words are those that Andrew Beling's agents reported from the leaves (PR #3984). We opened no
+  image for this recount, and no person has checked the glosses.
+- Catalogue 5518 stays at 41 of 44: it has no words above and no second copy.
+- By the key alone the folder is 196 of 208 (0.942). With the seven words it is 203 of 208 (0.976), which is now its `fraction_read`.

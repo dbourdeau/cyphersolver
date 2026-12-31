@@ -159,6 +159,10 @@ Brice Dudout, with Claude agents, had both pieces transcribed again by a model r
 - **7103, sheet 1**: eight pencil letters stand under `ARPSTEHBPDYOTDPS`. Read with the key they are *congreso*, which is what v22 gives. This is not a blind test: without the key they were read "con que se" (catalogue entry 7103, 8 Dec 2026), `t e n o ? ? s` and `t o n q u e s o`. The writer and the date are not known.
 - The images were not opened at review.
 
+## Added on 29 December 2026
+
+- [gustavomadero_oct1911_beling/](gustavomadero_oct1911_beling/NOTES.md): CMXV.22.2160.3-3 (Gustavo A. Madero to Federico González Garza, 26 October 1911): deciphered at the time in pencil over the cipher; sheet v19 gives 6 of its 8 cipher words. Not in the counts above. It confirms the ninth column of the sheet, headed e. By Andrew Beling, with AI agents (PR #5152).
+
 ## Remaining gaps
 
 - 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another
@@ -209,3 +213,48 @@ Recorded 14 Dec 2026 from the repo and one web search; no image was opened by th
 
 Key sheet: the archive's (CMXV.16.1557.1); sheet transcription by Brice Dudout (12 Nov 2026), earlier used in
 `mccarty1911` (v12) and `dallas1911` (v04); catalogue entries 7102-7108 by Daniel Bourdeau.
+
+## Seven more telegrams, 23 May to 7 June 1911 (issue #5461, Tarruck Wheeler, 30 December 2026)
+
+Tarruck Wheeler, with Claude (Anthropic), found eighteen more cipher telegrams in Madero's archive (Biblioteca Nacional de México). Seven are in the two cards of
+this folder. They stay outside the count at the head of this file. Three more are in [mccarty1911](../mccarty1911/NOTES.md); the other eight use plain shifts
+and have their own folders: [ernestorafael1911](../ernestorafael1911/NOTES.md), [villarreal1911](../villarreal1911/NOTES.md), [salvadormadero1911](../salvadormadero1911/NOTES.md),
+[rafaelhernandez1911](../rafaelhernandez1911/NOTES.md), [aguilar1911](../aguilar1911/NOTES.md), [patoni1911](../patoni1911/NOTES.md).
+All are on one [page](../../docs/maderotelegrams1911.html).
+
+Card v22, R. Domínguez: [transcription](contributor_wheeler_5461/transcription.txt) · [words](contributor_wheeler_5461/words.tsv) · [output](contributor_wheeler_5461/decryption.txt) · [reading](contributor_wheeler_5461/reading.md) · [English](contributor_wheeler_5461/translation.md)
+Card v19, Bonilla Gobernadores: [transcription](contributor_wheeler_5461_v19/transcription.txt) · [words](contributor_wheeler_5461_v19/words.tsv) · [output](contributor_wheeler_5461_v19/decryption.txt) · [reading](contributor_wheeler_5461_v19/reading.md) · [English](contributor_wheeler_5461_v19/translation.md)
+
+| sheet | telegram | cipher words | from the card | from the pencil | holes | class |
+|---|---|---|---|---|---|---|
+| [Ms.M/552 c.5](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000072331) | Madero to Robles Domínguez, 1911-05-23 | 22 | 21 | 0 | 1 | read |
+| [Ms.M/T.1367 c.13](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000103649) | Durán Tinoco to Olliphant, 1911-05-24 | 12 | 4 | 5 | 3 | read in part |
+| [Ms.M/T.1655 c.15](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000076473) | Robles Domínguez to Madero, 1911-05-27 | 11 | 8 | 0 | 3 | read in part |
+| [Ms.M/T.1656 c.15](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000076481) | Robles Domínguez to Madero, 1911-05-27 | 21 | 8 | 0 | 13 | decoded, not read |
+| [Ms.M/T.2001 c.19](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000077426) | Madero to Robles Domínguez, 1911-06-02 | 3 | 2 | 0 | 1 | read |
+| [Ms.M/870 c.8](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000061561) | Robles Domínguez to Madero, 1911-06-07 | 5 | 2 | 2 | 1 | read |
+| [Ms.M/T.1832 c.17](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000074696) | Madero to Carranza, about 1911-05-30 | 10 | 8 | 0 | 2 | read |
+
+Holes (what the card gives, or the doubtful sign):
+
+- Ms.M/552 c.5: inspector (the key gives tnspector)
+- Ms.M/T.1367 c.13: Terna (the key gives teon?); de (the key gives fe); Furlong (the key gives furlonr)
+- Ms.M/T.1655 c.15: Valle (doubtful sign x/t); nombramiento (doubtful signs e/a a/q t/h); acuerdo (the key gives ac?erdo)
+- Ms.M/T.1656 c.15: Barra (the key gives ba??a); para (doubtful signs p/n g/q); términos (doubtful sign e/o); elecciones (doubtful signs y/v b/h h/n; the key gives eldccio?s); veinticuatro (doubtful signs b/h c/o g/r; the key gives veinticuytro); septiembre (the key gives septiembte); primarias (the key gives otimarias); secundarias (doubtful signs b/h h/q); presidente (doubtful signs s/p h/n; the key gives presqde?te); electo (doubtful sign c/e); posesión (doubtful signs s/p a/o; the key gives potestoe); noviembre (doubtful signs m/p e/a a/s h/p e/a d/q o/d; the key gives ?oviemare); convocatoria (doubtful sign c/o; the key gives co?vocatoria)
+- Ms.M/T.2001 c.19: gobernador (the key gives g?bbrnador)
+- Ms.M/870 c.8: esperarlo (the key gives nsperatlo)
+- Ms.M/T.1832 c.17: aprehender (the key gives fprehender); complot (the key gives domplot)
+
+**What they add.** The telegram to Carranza (Ms.M/T.1832) repeats the request of 7104 in the same card, and here *Andrés y Adolfo Garza Galán* comes out without a
+slip. That supports the names marked as tentative in 7104. It is not proof of the damaged signs there. A telegram of the same day to Emilio Vázquez Gómez
+(Ms.M/T.1850, in mccarty1911) says in clear that Cabrera would like to go to Puebla and in cipher that Madero prefers him for Veracruz. That supports *Puebla* in 7108.
+
+**The pencil of the time** on Ms.M/T.1367 and Ms.M/870 has the receiver's words. Where it gives a word that the pairs do not give exactly (*Barrientos*, *del*, *Pozo*,
+*llegada*, *hora*), the word counts, by the rule of 28 December 2026. *Teonfe*, *Furlonr* and *nsperarlo* in the pencil are not words, so *terna de*, *Furlong* and *esperarlo* stay holes.
+
+**Checked.** The cards were run over the signs by script. Of the eighteen sheets, Ms.M/552, Ms.M/T.2001 and
+Ms.M/T.1850 were not compared (the library gave no file); Ms.M/T.1388 and Ms.M/T.1921 are faint and agree as far as they can be made out. The others agree with the issue. On Ms.M/T.1655 the enlarged scan settles
+*Ahumada* and the second *nombramiento*. On Ms.M/T.1832 no date is typed; the library's record says 1910, but Carranza was governor only from the end of May 1911.
+A short web search found no print. The printed letters of Madero for 1911 were not seen. No person has checked the sheets.
+
+Gaps, blocker needs-physical-access: the holes above. The slips stand on the only sheets known; a sender's form or a clear copy would settle them.

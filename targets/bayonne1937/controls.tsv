@@ -1,0 +1,7 @@
+scope	key_stage	bigrams	obs_logp	random_key_ge	random_key_mean	random_key_sd	random_key_max	random_key_z	shuffled_pair_ge	shuffled_pair_mean	shuffled_pair_sd	shuffled_pair_max	shuffled_pair_z
+027942_f50	zero_shot_027942_48_49_44pairs	67	-2.3037	0/1000	-3.5531	0.1993	-2.7900	6.27	0/1000	-3.3145	0.1811	-2.6215	5.58
+034_05237_f1	zero_shot_027942_48_49_44pairs	30	-2.3079	0/1000	-3.5441	0.2891	-2.5346	4.28	0/1000	-3.2127	0.2514	-2.4621	3.60
+027942_f50	full_strict_84pairs_MGL_plus_87C	149	-2.4585	0/1000	-3.8783	0.1385	-3.2715	10.25	0/1000	-3.4594	0.1082	-3.1054	9.25
+034_05237_f1	full_strict_84pairs_MGL_plus_87C	78	-2.4535	0/1000	-3.8686	0.2007	-3.2363	7.05	0/1000	-3.3819	0.1442	-2.9816	6.44
+combined_f50_05237	full_strict_84pairs_MGL_plus_87C	227	-2.4568	0/1000	-3.8863	0.1242	-3.4620	11.51	0/1000	-3.4416	0.0878	-3.1762	11.22
+# pair_87_26letter_test_on_027942_f50: 87=C ranks #1/26 (logp=-2.4585) vs MGL 87=R rank #4/26 (logp=-2.4912); runner-up S (-2.4685)

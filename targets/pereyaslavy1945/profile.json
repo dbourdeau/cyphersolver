@@ -229,7 +229,7 @@
     },
     {
       "id": "avr-28282",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "ЦДВР, Lviv, acdvr-31-10-043 (avr.org.ua record 28282)",
       "date": "11 April 1946",
       "year": 1946,
@@ -341,7 +341,7 @@
     {
       "date": "2026-12-29",
       "kind": "literature search",
-      "what": "Checked Litopys UPA Vol. 31 (Toronto–Lviv, 2000, pp. 228–235, 239) and Litopys UPA Biblioteka Vol. 5 (Horbal, Toronto–Lviv, 2003, pp. 220–225, 249, 255, 349). Vol. 31 prints undeciphered Warsaw duplicates of 28248 and 28254 confirming copying corruption between handwritten copies; Bib. Vol. 5 attests Ivan Vynar, Antin Vus, and Stepan Pokora ('Lisovyk'), prompting a scan re-check of S50 (capital Р in Рртпид -> покоаа = Поко[р]а).",
+      "what": "Checked Litopys UPA Vol. 31 (Toronto–Lviv, 2000, pp. 228–235, 239) and Litopys UPA Biblioteka Vol. 5 (Horbal, Toronto–Lviv, 2003, pp. 220–225, 249, 255, 349). Vol. 31 prints undeciphered Warsaw duplicates of 28248 and 28254 confirming copying corruption between handwritten copies; Bib. Vol. 5 attests the three men of report 28282 ('Tyhr', 'Soroka' and 'Lisovyk'), prompting a scan re-check of S50 (capital Р in Рртпид; one slip, р).",
       "result": "worked"
     }
   ],
@@ -404,8 +404,8 @@
         "read_share": 0.8,
         "cipher_words": 5,
         "holes": 1,
-        "note": "4 of 5 letter words exact (Володимир, Дуда, Черчик, Наконечне); 1 bracket-marked (Мел[ь]ники).",
-        "summary": "Casualty report No. IV-b recording the accidental death of rifleman Volodymyr Duda ('Verhun', b. 1923, Cherchyk) on 30 Nov 1945 at Melnyky and burial at Nakonechne."
+        "note": "4 of 5 letter words exact (forename and surname, Черчик, Наконечне); 1 bracket-marked (Мел[ь]ники).",
+        "summary": "Casualty report No. IV-b recording the accidental death of rifleman V. D. ('Verhun', b. 1923, Cherchyk) on 30 Nov 1945 at Melnyky and burial at Nakonechne."
       },
       {
         "doc": "avr-28248",
@@ -456,8 +456,8 @@
         "read_share": 0.8,
         "cipher_words": 5,
         "holes": 1,
-        "note": "4 of 5 letter words exact (Остап and 3x Черчик); 1 unread (S30 Гїпбщ -> виіар, unattested surname left as [...]).",
-        "summary": "Casualty report No. IV-b recording the death of rifleman Ostap [...] ('Kat', b. 1922, Cherchyk) on 16 Jan 1946 in Cherchyk, where he finished himself off."
+        "note": "4 of 5 letter words exact (the forename and 3x Черчик); 1 unread (S30 Гїпбщ, unattested surname left as [...]).",
+        "summary": "Casualty report No. IV-b recording the death of rifleman O. [...] ('Kat', b. 1922, Cherchyk) on 16 Jan 1946 in Cherchyk, where he finished himself off."
       },
       {
         "doc": "avr-28269",
@@ -474,8 +474,8 @@
         "read_share": 0.667,
         "cipher_words": 3,
         "holes": 1,
-        "note": "2 of 3 letter words exact (Михайло, Рогізно); 1 unread (S35 Єтиксрвй).",
-        "summary": "Casualty report No. IV-b recording the death of squad leader Mykhailo [...] ('Medvedko', b. 1921, Rohizno) on 19 Feb 1946 in a raid on the fields of Rohizno and burial at Yavoriv."
+        "note": "2 of 3 letter words exact (the forename, Рогізно); 1 unread (S35 Єтиксрвй).",
+        "summary": "Casualty report No. IV-b recording the death of squad leader M. [...] ('Medvedko', b. 1921, Rohizno) on 19 Feb 1946 in a raid on the fields of Rohizno and burial at Yavoriv."
       },
       {
         "doc": "avr-28273",
@@ -491,8 +491,8 @@
         "read_share": 0.167,
         "cipher_words": 6,
         "holes": 5,
-        "note": "1 of 6 letter words exact (Іваницький); 3 bracket-marked (2x Яворі[в], S42 Їідт -> І[в]ан with single-dot і); 2 unread (S38 Нбшду, S39 Гпіє for Pevnyi). Under 60%, so marked decoded, not read.",
-        "summary": "Casualty report No. IV-b recording the deaths of sergeant-major Pevnyi (b. 1907, Yavoriv) near Lishcheshne and squad leader Ivan Ivanytskyi ('Kruk', b. 1919, Yavoriv) on the fields of Vilka Rosnivska."
+        "note": "1 of 6 letter words exact (a surname, S41); 3 bracket-marked (2x Яворі[в], S42 Їідт, forename with single-dot і); 2 unread (S38 Нбшду, S39 Гпіє for Pevnyi). Under 60%, so marked decoded, not read.",
+        "summary": "Casualty report No. IV-b recording the deaths of sergeant-major Pevnyi (b. 1907, Yavoriv) near Lishcheshne and squad leader I. I. ('Kruk', b. 1919, Yavoriv) on the fields of Vilka Rosnivska."
       },
       {
         "doc": "avr-28282",
@@ -503,14 +503,15 @@
         "reading": "reading.md",
         "reading_section": "8.",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "language": "uk",
         "cipher_markup": "⟦⟧",
         "read_share": 0.889,
         "cipher_words": 9,
         "holes": 1,
-        "note": "8 of 9 letter words exact (Винар, Іван, Вус, Антін, Степан, 3x Черчик); 1 bracket-marked (S50 Рртпид -> покоаа = Поко[р]а, confirmed as Stepan Pokora 'Lisovyk' in Litopys UPA Biblioteka Vol. 5, pp. 223–224, 349).",
-        "summary": "Casualty report No. IV-b recording the deaths of Ivan Vynar ('Tyhr', b. 1918), Antin Vus ('Soroka', b. 1923), and Stepan Pokora ('Lisovyk', b. 1906), all from Cherchyk, caught in a bunker on 27 Mar 1946 and buried in Prylbychi."
+        "note": "8 of 9 letter words exact (five of the six name words, 3x Черчик); 1 bracket-marked (S50 Рртпид, a surname with one slip, confirmed for 'Lisovyk' in Litopys UPA Biblioteka Vol. 5, pp. 223–224, 349).",
+        "summary": "Casualty report No. IV-b recording the deaths of V. I. ('Tyhr', b. 1918), V. A. ('Soroka', b. 1923), and P. S. ('Lisovyk', b. 1906), all from Cherchyk, caught in a bunker on 27 Mar 1946 and buried in Prylbychi."
       }
     ],
     "credits": [

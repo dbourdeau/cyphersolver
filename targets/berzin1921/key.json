@@ -1,0 +1,74 @@
+{
+  "name": "berzin1921",
+  "catalogue_id": 12056,
+  "wire": "M316-046-0258b",
+  "alphabet_size": 29,
+  "alphabet": "абвгдежзиклмнопрстуфхцчшщыьюя",
+  "alphabet_note": "29-letter Russian telegraph alphabet omitting ё, й (folded to и), ъ (folded to ь), and э.",
+  "keyword": "первым",
+  "table": "первымабгджзиклностуфхцчшщьюя",
+  "rows": {
+    "0": "первымабгд",
+    "1": "жзиклносту",
+    "2": "фхцчшщьюя."
+  },
+  "map": {
+    "00": "п",
+    "01": "е",
+    "02": "р",
+    "03": "в",
+    "04": "ы",
+    "05": "м",
+    "06": "а",
+    "07": "б",
+    "08": "г",
+    "09": "д",
+    "10": "ж",
+    "11": "з",
+    "12": "и",
+    "13": "к",
+    "14": "л",
+    "15": "н",
+    "16": "о",
+    "17": "с",
+    "18": "т",
+    "19": "у",
+    "20": "ф",
+    "21": "х",
+    "22": "ц",
+    "23": "ч",
+    "24": "ш",
+    "25": "щ",
+    "26": "ь",
+    "27": "ю",
+    "28": "я"
+  },
+  "superencipherment": "non-carrying digitwise addition modulo 10 (decipher by digitwise subtraction modulo 10 without borrowing)",
+  "period_groups": 2,
+  "period_pairs": 4,
+  "additive_groups": [
+    "3759",
+    "1391"
+  ],
+  "additive_pairs": [
+    "37",
+    "59",
+    "13",
+    "91"
+  ],
+  "additive_note": "Fixed modulo a global tens-row shift: 00..28 with 3759 1391 is equivalent on a single message to 10..38 with 2749 0381, etc. Ones-digit alignment is uniquely fixed at offset 0.",
+  "indicator": "0120",
+  "closing_groups": [
+    "7533",
+    "9933"
+  ],
+  "closing_note": "7533 9933 concatenates the exact 2-digit payload group count (75) with the closing marker 339933.",
+  "odd_length_pad": "11",
+  "attested_cells": 25,
+  "unattested_cells": [
+    "10:ж",
+    "20:ф",
+    "21:х",
+    "22:ц"
+  ]
+}

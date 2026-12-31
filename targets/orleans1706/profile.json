@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "adi-1J1300",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archives départementales de l'Isère, 1 J 1300",
    "date": "30 Oct 1706",
    "year": 1706,
@@ -157,9 +157,9 @@
   "key": "partial",
   "method": "read from existing decipherment",
   "method_basis": "The partial key is inferred from the period clear text of the same letter by alignment. The text is read from the decipherment of the time written between the lines; no decipherment of our own is claimed. Automatic line-by-line test: initial criterion not reached (this speaks about the method, not about whether the key can be recovered); corrected criterion (declared before the single run) reached.",
-  "fraction_read": 0.933,
+  "fraction_read": 0.983,
   "fraction_read_method": "measured",
-  "fraction_read_source": "About 111 of the 119 words of the clear text of the time (L1-L16) are made out without doubt; it measures how well the decipherment of the time is made out, not a decipherment with the partial key.",
+  "fraction_read_source": "Recount of 30 Dec 2026 (NOTES.md): 117 of the 119 words of the clear text of the time (L1-L16) are made out without doubt; it measures how well the decipherment of the time is made out, not a decipherment with the partial key.",
   "contribution": [
    "transcription"
   ],
@@ -213,10 +213,10 @@
     "reading": "clear_modernized_fr.txt",
     "translation": "translation_en.txt",
     "language": "fr",
-    "state": "read in part",
-    "read_share": 0.933,
+    "state": "read",
+    "read_share": 0.983,
     "cipher_words": 119,
-    "holes": 8,
+    "holes": 2,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2996 (AI agent, for the maintainers); not a person",
@@ -224,7 +224,7 @@
      "note": "The clear text of the time was read in French and against the translation: connected sentences. The end of line 2 is torn, and 'ne promes' and 'lavoit fait presentement' are unclear; about 8 of 119 words are doubtful."
     },
     "summary": "The king will not send the army back into Italy before next spring; the writer hopes the addressee will keep some important places until then, regrets being unable to act now and pities the addressee. Summary of the clear text of the time.",
-    "note": "No decipherment by this project: the key is partial and not validated; epoch_clear.txt is the clear text of the time set against the numbers."
+    "note": "Recount of 30 Dec 2026 after a new look at the image: 117 of the 119 words of the clear text of the time are made out, 2 holes (the overwritten word before 'armee', probably une; the word before 'fait presentement', jaurois or laurois). Before: 111 of 119. By the key alone there is no count, because the key is not validated. No decipherment by this project: the key is partial and not validated; epoch_clear.txt is the clear text of the time set against the numbers."
    }
   ],
   "key_file": "key_hand.tsv",

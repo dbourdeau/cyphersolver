@@ -1229,7 +1229,7 @@
   },
   {
    "id": "11824 p. 227-228",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/11824, PDF pp. 227-228",
    "date": "1879-09-11",
    "year": 1879,
@@ -1667,7 +1667,7 @@
    "unknown"
   ],
   "first_date": "2026-12-27",
-  "last_date": "2026-12-27"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -1699,6 +1699,12 @@
     "language-model scoring"
    ],
    "what": "Statistical validation (docs/_validate.py): 5388 tokens, 78 types, es-modern order 4: reading -2.597 per letter; random keys -7.787 (z 12.8); key annealed onto shuffled ciphertext best -4.506 (mean -4.549, z 67.0); annealer on the real text -2.838. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Recount under issue #4889: revoltosos (two entries) and envie in the telegram of 11 September 1879 stand in the clear copy (pp. 229-230) at the same place, seen on the images by an AI agent; 34 -> 37 of 38 entries, 21 by the key alone. No person has checked it.",
    "result": "worked"
   }
  ],
@@ -1747,10 +1753,10 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.572; polyphony 0.0; 36 unread tokens left out; annealer on the real text from random keys reached -2.838. Key M only; key R (validation_R.tsv, 619 tokens) also passes: -2.716 against -6.496 for the best random key and -3.733 for the best refit."
   },
-  "fraction_read": 0.981,
+  "fraction_read": 0.984,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py --check: 968 of 987 cipher words; 725 straight from the key, 243 with a slip from the clear copies, 19 not settled.",
+  "fraction_read_source": "decode.py --check: 971 of 987 cipher words; 725 straight from the key, 246 with a slip from the clear copies, 16 not settled.",
   "provenance": "contributed",
   "credits": [
    {
@@ -2576,7 +2582,7 @@
    {
     "doc": "11824 p. 227-228",
     "label": "11 September 1879: warnings that are true",
-    "state": "read in part",
+    "state": "read",
     "language": "es",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -2585,9 +2591,9 @@
     "translation": "translation.md",
     "summary": "He asks the ministry to heed his warnings, which are true.",
     "cipher_words": 38,
-    "holes": 4,
-    "read_share": 0.895,
-    "note": "21 of 38 cipher words straight from the key, 13 with a slip in the numbers from the clear copy, 4 not settled.",
+    "holes": 1,
+    "read_share": 0.974,
+    "note": "21 of 38 cipher words straight from the key, 16 from the clear copy (a slip in the numbers), 1 not settled (sabese, where the copy has Parece).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #4419 (AI agent, for the maintainers); not a person",

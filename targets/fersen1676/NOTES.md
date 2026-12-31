@@ -1,6 +1,8 @@
 # Fabian von Fersen to Karl XI from Malmö, 10-19 July 1676: five letters in the key of fersen1677
 
-Status: in progress. Read in part so far: 1,260 of 1,402 cipher words (89.9%) in seven texts, counted on the key alone; the postscript is read, the others stand at 85.4% to 91.6%. With the clear copy of 11 July made at the time, both copies of that letter are complete (1,292 of 1,402). Open before a write-up: the fully deciphered letter of 8 July and the search in print (`## Escalation`).
+Status: in progress. Read in part so far: 1,260 of 1,402 cipher words (89.9%) in seven texts, counted on the key alone; the postscript is read, the others stand at 85.4% to 91.6%. With the clear copy of 11 July made at the time, both copies of that letter are complete, and with all the words of the time the count is 1,305 of 1,402 (last section). Open before a write-up: the fully deciphered letter of 8 July and the search in print (`## Escalation`).
+
+30 December 2026: the letter of 11 July 1676 and its duplicate set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 143 of 143 in each; by the key alone 123 and 131. The other four letters stay read in part.
 
 Stockholm, Riksarkivet, SE/RA/1134/12/1/7, image series R0003389 (the volume of catalogue 5786 and 5787). Transcriptions,
 readings and translations by Gustav Fagerlind with Claude (AI), December 2026, issue #3202. The key is Viktor Kvant's
@@ -123,3 +125,23 @@ both cipher copies is Gustav Fagerlind's; the clear copy only closes its holes.
   *solen* is *solten* in the clear copy.
 - **17 July:** *Obrist* Zitzen is closed by 277. In *Obrist[e]n* (twice) the *e* is still supplied.
 - All seven texts: 1,260 of 1,402 cipher words (89.9%) by the key alone; 1,292 with the clear copy.
+
+## 30 Dec 2026: counted with the words of the time
+
+The rule given in PR #4889 (29 Dec 2026): a cipher word counts as read when it is written over the cipher or stands in a clear copy of the same message. The count by the
+key alone stays beside it.
+
+| letter | key alone | read now | open |
+|---|---|---|---|
+| 11 July, 116R | 123 of 143 (0.860) | **143 of 143** | none |
+| 11 July, duplicate, 117R | 131 of 143 (0.916) | **143 of 143** | none |
+| 13 July | 317 of 348 (0.911) | **328 of 348** (0.943) | 20 |
+| 17 July | 343 of 378 (0.907) | **345 of 378** (0.913) | 33 |
+
+- **11 July:** the count of Andrew Beling (25 Dec), made again with the same result.
+- **13 July:** the words between the lines close 14 holes. Three words counted before are taken out, because the clear has another word or none there: *e*, *undt*, *verbitterung*.
+  The bar is 331, and the letter would just reach it if all three stayed. It is at the edge.
+- **17 July:** *gestern* and *einem*.
+- 10 and 19 July have no decipherment and do not change. All seven texts: 1,305 of 1,402 (93.1%); by the key alone 1,260 (89.9%), which stays the folder's `fraction_read`.
+- Rule, list of holes, control and script: [dudout/count-3012](dudout/count-3012/README.md). No key value, transcription or reading is changed, no image was opened, and no person
+  has checked the count.

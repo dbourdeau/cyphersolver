@@ -1,8 +1,10 @@
 # alcudia1837: the conde de la Alcudia's cipher dispatches from Vienna, May-September 1837 (catalogue 2425)
 
-Status: in progress (keys in hand for both periods; four passages transcribed and word-divided, about 1,090 of the
-dossier's cipher letters; most cipher pages not transcribed; 63 of the 232 words in the passages read only after
-emendation). Filed 10 Dec 2026 by the maintainer review (round 33) from PR #1713 / issue #1714 by Viktor Kvant (@Precatio).
+Status: **read in part, open avenues** (1,702 of 1,924 cipher words, 88.5%, strict count over six letters; 30 Dec 2026)
+Key state: recovered (both keywords)
+
+Filed 10 Dec 2026 by the maintainer review (round 33) from PR #1713 / issue #1714 by Viktor Kvant (@Precatio). All cipher leaves copied and read
+since 30 Dec 2026 (issue #5213, Carlos Ortega): see "The whole cipher" below. The sections of rounds 33 and 34 give the earlier state.
 
 ## Document
 
@@ -84,39 +86,72 @@ a different key, with its own folder. azuares1837 (N.2) is a different system.
   the image; until then the 49 words stay holes. The changes are recorded, and the contributor's 218 of 232 is given
   beside the strict count.
 
-## Outcome so far
+## The whole cipher (30 December 2026, issue #5213)
+
+Carlos Ortega (coforfe), with Claude, copied the leaves that were missing (images 22-32, 34-36, 47 from line 8, 48, 49-58) and the triplicate of
+no. 728 (images 42-43) from the PARES viewer, with both keywords unchanged. A second AI reader, who saw neither the key nor a reading, copied
+images 12, 13, 21, 47 (lines 1-7) and 60 and three control leaves.
+
+| No. | Words given whole by the key | With words that rest on a changed letter |
+|---|---|---|
+| 728 | 75 of 78 (96.2%) | the same |
+| 746 | 657 of 750 (87.6%) | 708 (94.4%) |
+| 747 | 149 of 171 (87.1%) | 157 (91.8%) |
+| 750 | 99 of 110 (90.0%) | 105 (95.5%) |
+| 751 | 659 of 747 (88.2%) | 695 (93.0%) |
+| 752 | 63 of 68 (92.6%) | the same |
+| all | **1,702 of 1,924 (88.5%)** | 1,803 (93.7%) |
+
+- The count is ours (`letters_count.py`): each word of the reading is set against the key's output, letter by letter; u/v and i/y count as one.
+  A wrong, missing or hidden letter makes a hole. So does a letter that was changed at the photograph with the expected letter known (134 letters,
+  marked in `letters_transcription.tsv`), and a word that the writer left out (two in no. 752). The contributor's own count is 1,709 of 1,922
+  and 1,813 of 1,922 (30 Dec 2026, after a note by Brice Dudout).
+- **The 49 words of round 34.** The blind second copy agrees with `transcription.txt` in 1,070 of 1,091 letters (our count). By the contributor's
+  table it has the new letter in 56 of the 64 places that Viktor Kvant changed, so 41 of the 49 words are confirmed. The counted copy of those leaves is now
+  the second reader's, with nothing corrected.
+- **A fixed error of the writer.** With key letter m the plain letter u is never written with its right sign: the sign for v stands there each time (73 times in
+  the September letters, by our count, v itself included). It explains *svponiendo* and *sv* in no. 752. The two letters count as one here.
+- **The gap of no. 752** (image 60, lines 8-9) is *en propias [manos] del Emperador*; the writer left out *manos*.
+- The triplicate of no. 728 has the same text with small differences: it leaves out *lo cual, estoy seguro*, has *extro* for *extremo* and ends *sera la
+  de amabilisimo*. It is not counted.
+- `docs/_replay.py`: reproduces (1,701 exact, 220 marked, 1 more by i/y).
+- **Not checked in the review:** the scans; the contributor's trigram test (AMABILISIMO -2.79, best of 200 shuffled keys -3.74); the comparison with Thomas J.
+  Sablyar's copy (86.6% of the letters the same). No person has checked the readings.
+
+## Outcome
 
 Method: key recovered from ciphertext-only for BABILONICO (period-10 analysis of no. 728, contributor's answer of round 34), AMABILISIMO
-from the plaintext of no. 728. Class: read in part over four passages (169 of 232 words strictly, 72.8%); the dossier
-as a whole is mostly untranscribed. Key: recovered (both keywords). No write-up until the remaining pages are
-transcribed and the emended words checked at the images.
+from the plaintext of no. 728. Class: read in part, open avenues. No. 728 is read (96.2%); the other five are read in part, none under 87%.
 
 ## Remaining gaps
 
-- Images 22-32 (no. 746 after page 1), 34-36, 47 lines 8 onward, 48 and 49-58 - blocker: workable; not transcribed; both keys known.
-- The 62 emended words of round 33: 49 re-read by the contributor at the images (64 letters changed in `transcription.txt`, round 34) and 13 kept as the writer's slips - blocker: workable; a second reader at the PARES images.
-- The unread word of the 15 Sept dispatch (image 60 line 9, "qfrl", read by sense as "mano del") - blocker: workable; recheck at the image.
-- The triplicate of no. 728 (images 42-43) - blocker: workable; not transcribed (a control on no. 728's transcription). Thomas J. Sablyar reported a transcription of it (issue #2249, 11 Dec 2026) whose plaintext column fits the key but differs from ours at many lines; his files came only as a zip attachment, not opened here. Issue closed under the four-day rule on 20 Dec 2026; still owed by him: the transcription as a pull request under `targets/alcudia1837/sablyar/` (key phase per line, reading, licence line), to be compared with ours.
-- Thomas J. Sablyar's independent decipherment of letters 746, 747, 750, 751 and 752 (issue #2051): sent only as five zip attachments, not opened here; recorded as a second recovery of AMABILISIMO (public here 10 Dec 2026, #1714), with his own date - blocker: workable; issue closed under the four-day rule on 20 Dec 2026. Still owed by him: the files as a pull request under `targets/alcudia1837/sablyar/` (transcription one line per manuscript line with the key phase, decipherment and Spanish reading with uncertain letters marked, a licence line such as CC BY 4.0), and how and when he got the key from letters 746 and 747, and which letters he checked on the PARES scans.
+- 101 words that rest on a letter changed at the photograph with the expected letter known - blocker: workable; a blind second copy of images 22-36 and 47-58
+- 119 words with a wrong, missing or hidden letter, and 2 words that the writer left out - blocker: illegible; the contributor went back to the photographs; most are slips of the writer or letters under the margin
 
 ## Escalation
 
-- [x] siblings: villafranca1837 (N.5) same family, other key; azuares1837 (N.2) other system; the triplicate of no. 728 noted.
-- [ ] clear-pages: the clear letters nos. 726, 727, 744, 745 (images 3-8, 14-18) not read for a riddle or key statement.
+- [x] siblings: villafranca1837 (N.5) same family, other key; azuares1837 (N.2) other system; the triplicate of no. 728 is copied and gives the same text.
+- [x] clear-pages: the clear parts of the six letters are read; the clear letters nos. 726, 727, 744, 745 (images 3-8, 14-18) are not, and no key is missing.
 - [x] known-keys: the keyword of no. 728 names the next key (AMABILISIMO), which reads the September letters.
-- [ ] print: A. Bullón de Mendoza, "Don Carlos y Maroto", Aportes 29 (1995), cited by Brice Dudout for a reproduced Carlist key (1838-40), not read.
-- [n/a] key-rebuild: both keywords complete; what is missing is transcription.
-- [ ] retry: the emended words at the images; the untranscribed pages.
+- [x] print: no edition found (catalogue vetting, 9 Nov 2026). A. Bullón de Mendoza, "Don Carlos y Maroto", Aportes 29 (1995), cited by Brice Dudout for a Carlist key of 1838-40, was not seen.
+- [n/a] key-rebuild: both keywords are complete.
+- [ ] retry: a blind second copy of the leaves that have one copy.
+
+## Open avenues
+
+1. A blind second copy of images 22-32, 34-36, 47 (lines 8 on), 48 and 49-58. It could bring the count from 88.5% to at most about 94%.
+2. Thomas J. Sablyar's own copy (issues #2051 and #2249, closed; still owed as files under a licence) as a third witness.
 
 ## Transcription doubts
 
-- the 64 letters changed in round 34 (`relabel_checks.md` section 3) - read: the letter that gives the word; checked: image (contributor, 2.5x, decode in view), decode; not by a second reader
-- the 62 W_typo words of round 33 (`reading_words.tsv`, column note) - read: the letter that gives the word; checked: decode only (contributor's two blind readers agree 95-98% by letter, `relabel_checks.md`); pairs g/q, m/u, r/v, n/u, e/c, x/p most often.
-- image 60 line 1 right margin - read: as `transcription.txt`; checked: decode; the contributor reports a curl that shifted H1's lines 2-5 by one letter.
+- the 134 letters changed in `letters_transcription.tsv` (column corrected) - read: the new letter; checked: image (contributor, expected letter known), decode; not by a second reader
+- images 12, 13, 21, 60 and 47 lines 1-5 - read: as the blind second copy; checked: image (two readers, one of them blind), independent transcription, decode; pairs q/g, c/e, n/u, r/v, o/v are hard to tell apart in this hand
+- the 64 letters changed in round 34 (`relabel_checks.md` section 3) - read: the letter that gives the word; checked: image, decode, independent transcription; 56 of 64 confirmed by the contributor's second reader
 
 ## Credits
 
-Viktor Kvant (keys as filed, held-out runs, transcription, word division and translation, PR #1713); Brice Dudout
+Carlos Ortega (coforfe), with Claude: copy, reading and translation of the leaves that were missing, the triplicate, and the blind second copy
+(issue #5213, https://github.com/coforfe/cartas-alcudia-1837, CC BY 4.0). Viktor Kvant (keys as filed, held-out runs, transcription, word division and translation, PR #1713); Brice Dudout
 (first key recovery of no. 728 and the announced second key, issue #367, unpublished).
 
 ## Files
@@ -124,3 +159,5 @@ Viktor Kvant (keys as filed, held-out runs, transcription, word division and tra
 `transcription.txt`, `key_babilonico.tsv`, `key_amabilisimo.tsv`, `reading_words.tsv`, `relabel_checks.md`,
 `verify_replay.py`, `README.md` (contributor's), `verification/` (H1-H3 frozen manifests, RFC 3161 tokens, results);
 `decryption_*`, `reading_*`, `translation_*_en.txt` (per passage, review).
+`letters_transcription.tsv`, `letters_decode.py`, `letters_decryption.txt`, `letters_reading.md`, `letters_words.tsv`, `letters_count.py`,
+`letters_translation.md`, `replay.py`: the six letters, 30 Dec 2026. They take the place of the per-passage files.

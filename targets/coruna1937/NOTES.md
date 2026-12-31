@@ -1,6 +1,6 @@
 # A police telegram about a silver smuggler, Valladolid to La Coruña, 1937 (Arquivo do Reino de Galicia, Goberno Civil da Coruña, 32551-116)
 
-Status: read in part by the strict count, complete in sense. The key gives 16 of 21 cipher words (76.2%) and 121 of 126 numbers (96.0%) exactly as received. The governor's office worked out the telegram in 1937, and its copy is the next item in the file. It supplies the other five words, and it differs from the key in one: *sesenta*, in a passport number.
+Status: read in part by the strict count, complete in sense (states left to the maintainers). The key alone gives 16 of 21 cipher words (76.2%) and 121 of 126 numbers (96.0%) exactly as received. The civil governor's office worked out the telegram in 1937, and its clear copy (32551-117) is the next item in the file; under the PR #4889 clear-copy rule it supplies all five transmission-slip words, giving **21 of 21 cipher words (100.0%)** (20 of 21, 95.2%, if *sesenta* vs. the office copy's *setenta* in passport 168/178 is set aside; see "Recount of 30 December 2026").
 Key state: complete for this telegram. Rebuilt from another telegram of the same file; no key sheet was seen.
 
 Catalogue entry 11832.
@@ -56,6 +56,18 @@ Two AI readers, the second blind (no key, no knowledge of the content). They agr
 - `8815`, first digit - read: 8; checked: image, decoded text, transcription; glare.
 - `19 23` in the heading - read: 19, 23; checked: image, decoded text, transcription; the blind reader had a view with the tops cut off and wrote 25; the full view is clear.
 - the dark mark before `9217` - read: not read; checked: image, decoded text, transcription; not a number: the text runs on without it, and the running numbers pass over it.
+
+## Recount of 30 December 2026
+
+Under Daniel Bourdeau's decision in PR #4889, a cipher word spoilt by a single-number slip counts as read when a contemporary clear copy of the same message supplies it. The civil governor's office clear copy of this exact telegram (`Arquivo do Reino de Galicia, Goberno Civil da Coruña, 32551-117`, p. 1, the next item in the file) was re-checked directly on the saved scan (`117_p1a.jpg`, `117_p1b.png`) and supplies all five words listed in `clear_words_2026-12-30.tsv`:
+
+| Measure | Cipher words read | Holes | Share |
+|---|---:|---:|---:|
+| Key alone (`decrypt.py --check`, unchanged) | 16 of 21 | 5 | 0.762 |
+| With 1937 office clear copy 32551-117 (`recount.py --check`) | **21 of 21** | **0** | **1.000** |
+| Setting aside *sesenta* (key) vs. *setenta* (office copy "178") | 20 of 21 | 1 | 0.952 |
+
+In passport number `ciento sesenta y o[ch]o`, the office copy reads `178`, confirming the units digit `8` (*ocho*, where the received telegram has `11` for `18`) while differing in the tens digit (`7` = *setenta* vs. exact key `65` = *sesenta*). Both counts (with and without *sesenta*) are reported beside the strict key-alone count. `decrypt.py --check` and `docs/_replay.py --check` are unchanged; `state`, `outcome.class`, and `reading_review` are left untouched for the maintainers. No person has checked this recount against the scan.
 
 ## Remaining gaps
 - *territorio*, *de*, *Casanova*, *ocho*, *frontera*: one wrong number each. The words are certain from the office's copy. Blocker: needs-physical-access. The outgoing copy at Valladolid (telegram 884) or the copies sent to Lugo, Oviedo, Pontevedra and Orense would show whether the slip was made on sending.

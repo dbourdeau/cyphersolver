@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "target": "ghunkianos1786",
+  "title": "Ghunkianos Ashtaraketsi's Constantinople colophon, genealogy, and verse cipher, 1786-1788 (Matenadaran MS 10853)",
+  "documents": [
+    {
+      "id": "ms10853",
+      "read": "read",
+      "shelfmark": "Mesrop Mashtots Institute of Ancient Manuscripts (Matenadaran, Yerevan), MS 10853, ff. 11b, 174b-175a",
+      "date": "1786-1788",
+      "year": 1786,
+      "country": "Ottoman Empire (Constantinople; copied by Ghunkianos Ashtaraketsi)",
+      "route": "Miscellany manuscript: key sheet, alphabetic tables, ownership colophon, family genealogy, and humorous quatrain",
+      "language": "Armenian",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate paragraph",
+          "margin"
+        ],
+        "source": "Plain Armenian row-marker letters (ա, ծ, չ, փ) on the f. 11b key sheet; plain Armenian pilgrim abbreviations ({մ.}, {մհի}, {հ.}), kinship glosses, heading ({Աստուծով զօրացեալ կենդանիքն մեր}), death note ({մահացաւ}), conjunction ({և}), and three mixed plain-Armenian word openings ({հ}ռիփսիմէ, {խուր}րաթ, {նռ}նանայ) on ff. 174b-175a (44 plain words + 3 inline plain openings excluded from cipher counts).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 433,
+        "distinct": 40,
+        "unit": "letters",
+        "measured": true,
+        "file": "cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Native manuscript photograph plates in T. Manukyan & K. Harutyunyan, 'Erku norahayt tsatskagir', Banber Matenadarani 25 (2018), pp. 227-229 (https://arar.sci.am/dlibra/publication/397756/edition/368037); not committed",
+        "corrections": 7,
+        "image_quality": "good",
+        "notes": "Transcribed glyph-by-glyph into neutral sign IDs g01-g40 directly from the 6 native embedded plates (f. 11b key sheet 363x170 px; passage plates 474x54 to 483x739 px), then verified by a blind paleographic second check on the raw plates without consulting the printed reading. The blind check caught 7 ink-level refinements: P01.L1 group 2 dot-slip (g16 for g14), P05.L04-L05 missing dots on կաձուն and յեձսս (g17 for g31), P05.L06 4-glyph ամիր (no final յ), and three mixed plain-Armenian word openings ({հ}ռիփսիմէ, {խուր}րաթ, {նռ}նանայ). All 433 cipher signs (85 words/groups) decode cleanly with zero unknown glyphs."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "symbol_kind": "symbols",
+    "distinct_symbols": 40,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "doubled_letters": "kept",
+    "sibling_key": "none",
+    "summary": "Custom 40-sign Armenian monoalphabetic cipher (39 letters Ա..Ֆ plus a dedicated digraph sign g40 for ու) constructed from ~23 base strokes and 17 exact base+dot diacritic pairs, preserved with a contemporary 4-row key sheet and two enciphered alphabetical rearrangement tables on MS 10853 f. 11b."
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "human_role": "No person has compared the transcriptions or readings against the manuscript plates; Andrew Beling directed the Armenian manuscript campaign and AI agents performed the visual transcription, blind second check, base+dot key analysis, structural and statistical verification, mechanical replay, and English translation.",
+    "tools": [
+      "build_corpus.py",
+      "decode.py",
+      "derive_key.py",
+      "control.py",
+      "docs/_replay.py"
+    ],
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-29",
+    "models": [
+      "AI agents"
+    ],
+    "sessions": 1,
+    "prior_solution": {
+      "exists": "in print",
+      "where": "Tatevik Manukyan & Knar Harutyunyan, 'Erku norahayt tsatskagir' ('Two New-Found Cryptograms'), Banber Matenadarani 25 (2018), pp. 218-231 (https://arar.sci.am/dlibra/publication/397756/edition/368037): published the MS 10853 f. 11b key sheet (p. 227) and full Armenian decipherment of all 5 passages (pp. 227-230).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "access",
+      "what": "Extracted all 6 native embedded manuscript photograph plates (f. 11b key sheet 363x170 px, f. 11b tables/colophon, f. 174b, and f. 175a) from Manukyan & Harutyunyan 2018 (arar.sci.am edition 368037).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "transcription",
+      "what": "Transcribed all 5 cipher passages (433 cipher signs across 85 cipher words/groups; 44 plain Armenian words and 3 inline plain-Armenian word openings excluded in braces) into neutral sign IDs g01-g40 and verified every glyph via a blind paleographic second check on the raw plates. Tabulated all 17 exact base+dot diacritic pairs explaining every scribal dot-slip across P01 and P05.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "control",
+      "what": "Ran derive_key.py --check (40/40 exact structural recovery from P02 numeric tetrads, flagging the 1 ink dot-slip in P01 group 2) and control.py (20,000 random 34-sign shuffles on P03-P05 against the bundled public-domain Agathangelos Classical Armenian 4-gram LM): key -3.0989 nats/char vs median -6.3932 (mean -6.4239 +/- 0.4789, best -4.7065, z = +6.94, 0/20,000).",
+      "result": "worked",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-29",
+      "verdict": "pass",
+      "notes": "Mechanical decode (433/433 signs, 85/85 words/groups), docs/_replay.py --check (72/85 exact, 13 marked dot-slips/abbreviations, 0 unmarked, 0 dropped; 421/433 exact units), derive_key.py --check (40/40 structural recovery from P02, 1 flagged dot-slip in P01), and 20,000-trial permutation control on P03-P05 against bundled Agathangelos Classical Armenian corpus (z = +6.94, 0/20,000 >= key) all pass."
+    },
+    "class": "already solved",
+    "key": "not applicable",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Mechanical replay (cipher.txt with key.tsv, excluding 44 plain Armenian words and 3 inline plain-Armenian word openings): 85/85 cipher words/groups read (100.0%; 72/85 = 84.7% exact letter-for-letter, 13 marked bracketed dot-slips and abbreviations, 0 unmarked, 0 dropped; 433/433 cipher signs = 100.0%, 421/433 = 97.2% exact units).",
+    "fraction_read_unit": "words",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "project",
+    "key_file": "key.tsv",
+    "gaps": [],
+    "method": "read with known key",
+    "method_basis": "Applied the surviving contemporary 40-sign key sheet on Matenadaran MS 10853 f. 11b (first published in Manukyan & Harutyunyan 2018, p. 227), confirmed 40/40 mechanically from the f. 11b numerical tetrad table (P02), verified visually against all 6 raw manuscript plates, and tested statistically via 20,000 random 34-sign permutations on P03-P05 against the bundled Classical Armenian 4-gram LM (z = +6.94, 0/20,000).",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1786",
+        "source": "Matenadaran MS 10853 f. 11b; first published and deciphered in T. Manukyan & K. Harutyunyan, Banber Matenadarani 25 (2018), pp. 218-231",
+        "note": "contemporary 1786-1788 4-row key sheet on MS 10853 f. 11b; full Armenian reading of all 5 passages first published by T. Manukyan & K. Harutyunyan (2018)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "date": "2026-12-29",
+        "note": "visual sign-by-sign transcription from the native manuscript plates, blind paleographic second check, tabulation of all 17 base+dot diacritic pairs explaining all four scribal dot-slip families (P01 բհպ, quatrain լ->խ, կաձուն/յեձսս, Ստեփաննոդ), separation of plain-Armenian word openings ({հ}ռիփսիմէ, {խուր}րաթ, {նռ}նանայ), structural 40/40 recovery from P02, 20,000-trial permutation control, mechanical replay, and first full English translation, with AI agents"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ms10853", "reading_review": {"grade": "B", "by": "PR review of #5307 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the 5 passages: letter tables, names of relatives and a rhyme, as published in 2018. 72 of 85 words letter for letter."},
+        "label": "Alphabetic tables, colophon, family genealogy, quatrain, and living relatives (ff. 11b, 174b-175a)",
+        "transcription": "cipher.txt",
+        "decryption": "decrypt.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "hy",
+        "clear_markup": "{}",
+        "cipher_words": 85,
+        "holes": 0,
+        "floor_used": false,
+        "read_share": 1.0,
+        "summary": "Five 1786-1788 Constantinople Armenian cipher passages by scribe Ghunkianos Ashtaraketsi: two enciphered alphabetical rearrangement tables (stride +12 triads and stride +9 numeric tetrads), an ownership colophon, an 18-name family genealogy with plain Armenian kinship glosses, a humorous cat-and-mouse quatrain, and a 19-name roster of living relatives."
+      }
+    ],
+    "notes": "Previously deciphered in Armenian by T. Manukyan & K. Harutyunyan (Banber Matenadarani 25, 2018, pp. 218-231) using the surviving 1786-1788 key sheet on MS 10853 f. 11b. This package adds a blind-verified visual transcription of all 5 passages (433 cipher signs, 85 cipher words/groups, 0 unmarked replay differences), tabulates all 17 exact base+dot diacritic pairs explaining every scribal dot-slip across P01 and P05, excludes 44 plain Armenian words and 3 inline plain-Armenian word openings from cipher counts, confirms 40/40 key recovery from P02 and statistical separation on P03-P05 (z = +6.94, 0/20,000), and supplies the first full English translation.",
+    "first_break": false
+  }
+}

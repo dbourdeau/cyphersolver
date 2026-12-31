@@ -10,10 +10,10 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/klub1920.html">
 <meta property="og:title" content="Soviet Klub radiograms 641 and 642, 30 October 1920 — read it further">
-<meta property="og:description" content="A cipher read in part (54.1%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (not measured), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (54.1%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (not measured), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Soviet Klub radiograms 1920","item":"https://cyphersolver.com/further/klub1920.html"}]}</script>
 <link rel="stylesheet" href="style.css?v=9e65eb37">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -52,15 +52,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 54.1% · external key matched &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read &ndash; · ciphertext-only break &middot; partial</p>
   <h1>Soviet Klub radiograms 641 and 642, 30 October 1920</h1>
   <p class="sub">Two Red Army radiograms of 30 October 1920 in five-digit groups, copied by Polish radio intelligence. The Klub alphabet filed by the Polish Cipher Bureau, applied to two digits of every three, reads 46 of 85 cipher words. A headquarters will spend the night south of Dakhnovka and march to Kalinovka at dawn; a second message says a radio station is open for operation.</p>
   <dl class="facts">
     <dt>Date</dt><dd>30 Oct 1920</dd>
-    <dt>Read now</dt><dd>54.1% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>&ndash; of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="klub1920.html">klub1920.html</a></dd>
-    <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/klub1920" rel="noopener">targets/klub1920</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">too short to break ×2</span><span class="gap">hard to read on the scan ×2</span></dd>
+    <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/klub1920" rel="noopener">targets/klub1920</a> · <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kommunist1920no15" rel="noopener">targets/kommunist1920no15</a></dd>
+    <dt>Open gaps</dt><dd><span class="gap">hard to read on the scan ×3</span><span class="gap">too short to break ×2</span><span class="gap">needs the archive</span></dd>
   </dl>
 </section>
 
@@ -78,15 +78,18 @@ the key works, but some pieces are still open. Your job is to close one or more 
 THE READING
   Write-up:   https://cyphersolver.com/klub1920.html (read it first: how the text was read, the key, the reading)
   Date:       30 Oct 1920
-  Outcome:    external key matched · partial
-  Read now:   54.1% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Outcome:    ciphertext-only break · partial
+  Read now:   not measured
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/klub1920 (NOTES.md, key, transcription, reading, scripts)
+  Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/kommunist1920no15 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
   1. [too-short: needs a new source] 641, heading and first locality - blocker: too-short. The doubled ы, shortened date, village and headquarters abbreviations lack unambiguous expansions.
   2. [illegible: needs a new source] 641, after Miziakov and before the serial - blocker: illegible. The copies lose alignment and the parallel from Station 5 ends early. Two minimum word gaps of uncertain extent follow о. No intact reading confirms the negative or the function of 945.
   3. [too-short: needs a new source] 642, location and station wording - blocker: too-short. The copies leave abbreviated or missing letters. The service designation and the village spelling remain tentative.
   4. [illegible: needs a new source] 642, names - blocker: illegible. The disputed final digits and missing letters give no secure full signature.
+  5. [illegible: needs a new source] **5 open digit runs in `g47–g63`**: stray `6`, `66`, `6`, `0058` (possibly truncated `158 = м` for `предлагае[м]`), and `73` (context `28 = д` for `еже[д]невны[е]`) - blocker: illegible (digits lost or added in reception).
+  6. [needs-physical-access: needs a new source] **Missing groups `70–275`**: header states 275 five-digit groups, but only part 1 (`g01–g69`) survives on p. 97 of `I.301.8.664/5` - blocker: needs-physical-access.
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] siblings: — collated the other receptions and relays and checked 8527, a separate six-digit radio.
@@ -95,6 +98,12 @@ ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] print: — checked Russian and Polish sources in [PRIOR_ART.md](PRIOR_ART.md).
   [x] key-rebuild: — generated all 29 values from the indicator and compared the surviving row.
   [x] retry: — reran the raw and phrase passes and checked the variant name ending.
+  [x] siblings: - the other `komunist` telegrams of the file (pp. 96, 99-108) use other ciphers
+  [x] known-keys: - the table follows the rule of krasnyj1920, pechatkino1920 and klub1920
+  [x] retry: - groups 47-69 read again at 4x zoom
+  [x] clear-pages: - in part: pages 96 and 99-108 of the same file were read; they hold other telegrams, no clear copy of this one
+  [x] print: - in part: Two more web searches on 31 December 2026 (Polish) found the general studies (Nowik; Ostanek; HistoCrypt 2020, Documents of the Polish-Soviet War) and nothing on this system. The books themselves were not opened.
+  [ ] physical: - `CAW I.301.8.664/4` is the next file to look in for groups 70-275 and for a second copy that settles groups 47-63
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -134,8 +143,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">too short to break</span> 641, heading and first locality - blocker: too-short. The doubled ы, shortened date, village and headquarters abbreviations lack unambiguous expansions.</li><li><span class="gap">hard to read on the scan</span> 641, after Miziakov and before the serial - blocker: illegible. The copies lose alignment and the parallel from Station 5 ends early. Two minimum word gaps of uncertain extent follow о. No intact reading confirms the negative or the function of 945.</li><li><span class="gap">too short to break</span> 642, location and station wording - blocker: too-short. The copies leave abbreviated or missing letters. The service designation and the village spelling remain tentative.</li><li><span class="gap">hard to read on the scan</span> 642, names - blocker: illegible. The disputed final digits and missing letters give no secure full signature.</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> — collated the other receptions and relays and checked 8527, a separate six-digit radio.</li><li>&#9745; <b>clear-pages</b> — compared adjacent sheets and translations in 655 and 632, including the earlier signatures.</li><li>&#9745; <b>known-keys</b> — compared the complete Klub II row and the KINŻAŁ instruction.</li><li>&#9745; <b>print</b> — checked Russian and Polish sources in [PRIOR_ART.md](PRIOR_ART.md).</li><li>&#9745; <b>key-rebuild</b> — generated all 29 values from the indicator and compared the surviving row.</li><li>&#9745; <b>retry</b> — reran the raw and phrase passes and checked the variant name ending.</li></ul>
+<ul class="gaplist"><li><span class="gap">too short to break</span> 641, heading and first locality - blocker: too-short. The doubled ы, shortened date, village and headquarters abbreviations lack unambiguous expansions.</li><li><span class="gap">hard to read on the scan</span> 641, after Miziakov and before the serial - blocker: illegible. The copies lose alignment and the parallel from Station 5 ends early. Two minimum word gaps of uncertain extent follow о. No intact reading confirms the negative or the function of 945.</li><li><span class="gap">too short to break</span> 642, location and station wording - blocker: too-short. The copies leave abbreviated or missing letters. The service designation and the village spelling remain tentative.</li><li><span class="gap">hard to read on the scan</span> 642, names - blocker: illegible. The disputed final digits and missing letters give no secure full signature.</li><li><span class="gap">hard to read on the scan</span> **5 open digit runs in `g47–g63`**: stray `6`, `66`, `6`, `0058` (possibly truncated `158 = м` for `предлагае[м]`), and `73` (context `28 = д` for `еже[д]невны[е]`) - blocker: illegible (digits lost or added in reception).</li><li><span class="gap">needs the archive</span> **Missing groups `70–275`**: header states 275 five-digit groups, but only part 1 (`g01–g69`) survives on p. 97 of `I.301.8.664/5` - blocker: needs-physical-access.</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> — collated the other receptions and relays and checked 8527, a separate six-digit radio.</li><li>&#9745; <b>clear-pages</b> — compared adjacent sheets and translations in 655 and 632, including the earlier signatures.</li><li>&#9745; <b>known-keys</b> — compared the complete Klub II row and the KINŻAŁ instruction.</li><li>&#9745; <b>print</b> — checked Russian and Polish sources in [PRIOR_ART.md](PRIOR_ART.md).</li><li>&#9745; <b>key-rebuild</b> — generated all 29 values from the indicator and compared the surviving row.</li><li>&#9745; <b>retry</b> — reran the raw and phrase passes and checked the variant name ending.</li><li>&#9745; <b>siblings</b> - the other `komunist` telegrams of the file (pp. 96, 99-108) use other ciphers</li><li>&#9745; <b>known-keys</b> - the table follows the rule of krasnyj1920, pechatkino1920 and klub1920</li><li>&#9745; <b>retry</b> - groups 47-69 read again at 4x zoom</li><li>&#9745; <b>clear-pages</b> - in part: pages 96 and 99-108 of the same file were read; they hold other telegrams, no clear copy of this one</li><li>&#9745; <b>print</b> - in part: Two more web searches on 31 December 2026 (Polish) found the general studies (Nowik; Ostanek; HistoCrypt 2020, Documents of the Polish-Soviet War) and nothing on this system. The books themselves were not opened.</li><li>&#9744; <b>physical</b> - `CAW I.301.8.664/4` is the next file to look in for groups 70-275 and for a second copy that settles groups 47-63</li></ul>
 
 
 <h2>Send a result</h2>

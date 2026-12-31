@@ -134,13 +134,14 @@
    "second_reading/compare.py",
    "slip_test.py",
    "docs/_replay.py",
-   "docs/_validate.py"
+   "docs/_validate.py",
+   "recount.py"
   ],
   "models": [
    "Claude Opus 5.6"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-25"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -209,6 +210,15 @@
     "key matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after PR #4889 (clear_words_2026-12-30.tsv, recount.py --check): the States General clerk's interlinear words on Fagel's received copy (NA 3.01.18 inv. 385) mend all 4 single-figure slips of 1675-04-10-received (615 of 615 = 1.000; 611/615 by key alone; combined 1,191/1,250 = 0.9528 with register copy untouched) and confirm 55 of 59 holes of the register copy 1675-04-10 of the same letter (631 of 635 = 0.9937, keeping 3 omissions and 1 clerk variant open; combined 1,246 of 1,250 = 0.9968, beside 1,187 of 1,250 = 0.9496 by key alone).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -257,10 +267,10 @@
   "provenance": "contributed",
   "key_file": "key.tsv",
   "key_evidence": "The key comes from clerks' glosses on other letters; Krämer's quotations of this letter, probably from the original, agree with the key output at 104 of 125 cipher words, and nearly all the rest are slips in the figures or spelling.",
-  "fraction_read": 0.9496,
+  "fraction_read": 0.9968,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Register copy 576 of 635 cipher words (replay.py), letter as received 611 of 615 (received.py --check): a word with a letter in [ ] or a code without a known value is a hole; the clerk's words are not used in the count; two lost words of the register copy are counted as holes.",
+  "fraction_read_source": "recount.py --check (PR #4889 rule): 1,246 of 1,250 cipher words (0.9968): 1675-04-10-received 615 of 615 (1.0000, +4 interlinear clerk glosses), 1675-04-10 register copy 631 of 635 (0.9937, +55 confirmed by the clerk's decipherment on the received copy of the same letter; 3 omissions and 1 variant kept open). Counting ONLY the 4 interlinear glosses on 1675-04-10-received: 1,191 of 1,250 (0.9528). Strict key-alone count (replay.py, received.py --check, unchanged): 1,187 of 1,250 (0.9496; register 576/635, received 611/615).",
   "codes_open": {
    "open": 1,
    "total": 18,
@@ -350,9 +360,10 @@
     },
     "cipher_markup": "*",
     "cipher_words": 635,
-    "holes": 59,
-    "read_share": 0.9071,
-    "summary": "Paets reports that Madrid means to win back Messina and leave the Spanish Netherlands to the Dutch, and passes on a hint of an armistice. The postscript gives the Queen Regent's answer to the States: Spain blames them for its losses, the recalled fleet and unpaid subsidies. Paets answers that the Dutch have done four times as much, and that Spain must be bound to defined efforts."
+    "holes": 4,
+    "read_share": 0.9937,
+    "summary": "Paets reports that Madrid means to win back Messina and leave the Spanish Netherlands to the Dutch, and passes on a hint of an armistice. The postscript gives the Queen Regent's answer to the States: Spain blames them for its losses, the recalled fleet and unpaid subsidies. Paets answers that the Dutch have done four times as much, and that Spain must be bound to defined efforts.",
+    "note": "631 of 635 (0.9937) with the clerk's decipherment on Fagel's received copy of the same letter (NA 3.01.18 inv. 385; 3 register omissions and 1 variant kept open); 576 of 635 (0.9071) by key.tsv alone (replay.py)."
    },
    {
     "doc": "1675-04-10-received",
@@ -372,9 +383,10 @@
     },
     "cipher_markup": "*",
     "cipher_words": 615,
-    "holes": 4,
-    "read_share": 0.9935,
-    "summary": "Paets reports that Madrid means to win back Messina and leave the Spanish Netherlands to the Dutch, and passes on a hint of an armistice. The postscript gives the Queen Regent's answer to the States: Spain blames them for its losses, the recalled fleet and unpaid subsidies. Paets answers that the Dutch have done four times as much, and that Spain must be bound to defined efforts."
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Paets reports that Madrid means to win back Messina and leave the Spanish Netherlands to the Dutch, and passes on a hint of an armistice. The postscript gives the Queen Regent's answer to the States: Spain blames them for its losses, the recalled fleet and unpaid subsidies. Paets answers that the Dutch have done four times as much, and that Spain must be bound to defined efforts.",
+    "note": "615 of 615 (1.0000) with the clerk's interlinear decipherment written directly over the 4 slips (clear_words_2026-12-30.tsv); 611 of 615 (0.9935) by key.tsv alone (received.py --check)."
    }
   ]
  }

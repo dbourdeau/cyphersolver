@@ -1,6 +1,8 @@
 # Sa Yintu’s St Petersburg telegram 2049 · catalogue 7155
 
-Status: in progress. Decoded, not read: one workable gap remains.
+Status: in progress. Read in part since 30 Dec 2026 (49 of 55 body groups, with the verified values of George Lasry); not written up.
+
+**30 Dec 2026:** the paragraph below is the state before the verification of George Lasry's reading; see the section at the end.
 
 **Not read. The deposited partial key covers 32 of 55 cipher-body groups, with 23 open.** The corrected baseline covers 30. The two supported cross-message transfers add 派 and 電. A local alignment of 2049’s receiving docket proposes 除 for a 33/55 branch. A separate digit-sensitive test on the 30-group baseline yields 31 with either disputed name character and 32 with both. The public 洪 designator is outside the 55-group body. These figures measure positional key coverage. The body remains fragmentary. [Counts](counts.json) · [Cross-message projection](decryption_2049.txt) · [Baseline projection](decryption_2049_baseline.txt)
 
@@ -47,9 +49,11 @@ Shanghai’s literal reply and a test retaining its spacing while masking the in
 
 ## Remaining gaps
 
-- Open code groups (blocker: open-codes). The deposited key leaves **23 body groups** open. The corrected baseline leaves 25. The local 除 proposal and the proposed `1201 → 工`, `6671 → 通`, and `6938 → 譯` have contextual support from the receiving docket, a clear departmental reply or the roster. The date numeral at `3572` and the preferred `0305` at position 44 also remain open. [Counts and exclusions](counts.json) · [All 56 positions](positions_2049.tsv)
-- Ambiguous figures (blocker: illegible). The lower bound reserves 章 and 申. The projection with both preferred 2199 figures still reserves 日 in the digit-sensitive date. [Date check](verification/DATE_CHECK.md)
-- Running plaintext (blocker: workable). The complete body has no known period running plaintext. The nearby earlier Copenhagen correspondence concerns other nominations. The screened opium correspondence belongs to different exchanges. [Screened source inventory](verification/history-frozen/inputs/screened.tsv)
+Updated 30 Dec 2026, after the verification of George Lasry's reading (49 of 55 groups read; the earlier list is in git history).
+
+- Positions 7, 19, 25, 27 (0205, 0588, 3572, 3881) and 15 (2772, read 次) (blocker: workable). George Lasry reads 0305 前, 0388 代, 3512 念, 3381 日 and 2972 本: his transcription differs from ours at these five places. A second look at the 2049 rows would settle them; 3381 日 is already the independent reading at 27 ([Date check](verification/DATE_CHECK.md)), and 本館 reads better than 次館.
+- Position 17 (6693) (blocker: no-key-material). 遣 (George Lasry) fits 遣員代往 but the group occurs once; the public telegraph code has 6693 = 選.
+- Position 29 (2493) (blocker: no-key-material). No value in any Hong key, nor in his reading.
 
 ## Escalation
 
@@ -65,3 +69,21 @@ Shanghai’s literal reply and a test retaining its spacing while masking the in
 Andrew Beling with AI agents transcribed the numeric forms and the clear companion, built the limited comparison key, corrected the delegate’s name, and applied the borrowed Hong and Paris values to 2049. The Qing clerks supplied the 2199 clear copy, the Copenhagen and Shanghai receiving dockets, and the Paris quotation and Shanghai Ministry reply. The First Historical Archives of China published the facsimiles. The editors of Sheng Xuanhuai’s *愚齋存稿* printed his dispatch in 1939. Daniel Bourdeau’s 8 December survey located and distinguished the pair. His t331 table and Andrew Beling’s earlier H1 table supply the accepted Hong entries. Craig Vander Galien supplied the Paris alignment. The donated values and the Sa-specific assignments are recorded by source. [Earlier catalogue survey](https://github.com/dbourdeau/cyphersolver/tree/38aa14a56e518a0501160fff90044ae2aa6cbfe7/research/sweep_2026-12-08_scans1000_qing_sa1909) · [Source-specific key](key.tsv)
 
 Run `python3 -IB replay.py` in this directory. It verifies the included historical hashes, reproduces the previous derivation and compares the three donor variants against the frozen output. The archived Paris freeze names the complete pull-request capture. This package supplies the two exact patches the replay uses, the 7157 alignment and the period quotation. It reproduces the old and corrected Paris results from that extract and reruns the Copenhagen and Shanghai offset tests. Two Sol high passes independently checked the new image evidence on 12 December 2026. The image observations and later inferences are recorded in the evidence folder. [Image checks](verification/extension/image_checks.tsv) The repository replay compares the 55 body positions with this package’s own mechanical projection. It gives a consistency check and has no independent plaintext reference. The original archive images are cited and held separately. This one catalogue 7155 dossier contains both the 2049 target and the 2199 donor evidence.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- https://www.ww1ciphers.com/m/6988 (1 September 1909 (cover sheet)): https://www.ww1ciphers.com/m/6988 (Counts: ww1ciphers reads 55 of 56 groups; Cyphersolver 32 of 55 characters)
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His reading of 2049 (ww1ciphers m/6988, 55 of 56 groups with 洪) was checked unit by unit on our transcription
+(`positions_2049.tsv`) against every Hong table in the repository: t331 `key.tsv`, the frozen 7150 H1 key, the
+luzhengxiang1907 key and parallels, Brice Dudout's printed clears (`luzhengxiang1907/dudout/clears-2712/`), the cclodty
+five-telegram key and Vincent Johansson's pairs. Of the 23 units he reads that our deposited count did not, 17 are
+verified: 16 by those keys (准 咨 由 往×2 悉 章 通 譯 前 除 工×2 謹 聞 諫; 工 and 除 also by the docket 除電農工商部外) and
+1 by consistency (4403 申, also 申送 in 7143 and the 2199 name 章祖申, next to 4402 由). Five differ from our
+transcription (0205, 0588, 3572, 3881; at 15 he reads 2972 本 where we have 2772 次), one is plausible only (6693 遣).
+Count: 32 -> 49 of 55 (89.1%); the text is read in part (`reading_2049_lasry.md`, `translation_2049_lasry_en.md`),
+class not read -> read in part. Rows: `lasry_verification.tsv`; summary: `lasry_verification.md`.

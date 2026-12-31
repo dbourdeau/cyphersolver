@@ -1,0 +1,151 @@
+{
+ "schema_version": 1,
+ "target": "rationale1748",
+ "title": "“Ad Aristarchum”: a couplet in cipher at the end of *Rationale Aaronicum*, Cologne 1748",
+ "documents": [
+  {
+   "id": "p16",
+   "read": "read",
+   "shelfmark": "Bayerische Staatsbibliothek, Munich, Bavar. 5180 v (bsb10387862), scan 20",
+   "date": "1748",
+   "year": 1748,
+   "country": "Germany",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 66,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.digitale-sammlungen.de/en/view/bsb10387862?page=20",
+    "image_quality": "good",
+    "notes": "Contributor's agent; all 15 words compared with scan 20 (AI agent). No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter stands one place further on in the Latin alphabet of 23 letters (i and j are one letter, so are u and v, and there is no w). So a is b, i is k, u is x, and z is a. To read, go one place back.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment was found: the project’s own files, and a web search (30 December 2026). By the contributor’s look at all 24 scans the booklet gives no key and no solution; the review opened only scan 20."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images"
+  ],
+  "human_role": "Bryce Adams directed the work with Antigravity (Gemini). No person has checked the signs or the reading.",
+  "models": [
+   "Gemini (Google), through Antigravity"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "hypothesis",
+   "what": "Every letter is moved one place, so the shift can be found from the couplet alone.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Key run by script and words counted again in the review; 15 of 15 words. Page images: all 15 words compared with scan 20. ",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Every letter is moved one place, so the shift can be found from the couplet alone.",
+  "key_file": [
+   "key.json"
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "15 of 15 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "All 15 words give plain Latin, and the two lines are a regular elegiac couplet. The word zodiacus fits the book, which has a poem for each month and its sign."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bryceadams",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5516",
+    "note": "With Antigravity (Gemini); CC BY 4.0 (issue #5516)."
+   }
+  ],
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "p16",
+    "label": "page 16, “Ad Aristarchum”",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "la",
+    "cipher_words": 15,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "A joke at the expense of a carping critic: the zodiac of this book has no place for him.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5516 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "15 of 15 cipher words from the key; two correct Latin verses. No person has checked it."
+    }
+   }
+  ]
+ }
+}

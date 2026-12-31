@@ -26,7 +26,7 @@
    },
    "length": {
     "tokens": 312,
-    "distinct": 51,
+    "distinct": 52,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -43,7 +43,7 @@
    "monoalphabetic",
    "nomenclator"
   ],
-  "summary": "Reversed Spanish alphabet numerical substitution (1=z .. 28=a; 24 attested letter codes including 17=ll and 23=c) combined with an alphabetical nomenclator (29..308; 11 confirmed, 13 open), identical to targets/rocha1873.",
+  "summary": "Reversed Spanish alphabet numerical substitution (1=z .. 28=a; 25 attested letter codes, two for e) combined with an alphabetical nomenclator (29..308; 15 confirmed, 7 open), identical to targets/rocha1873.",
   "symbol_kind": "digits",
   "distinct_symbols": 35,
   "diacritics": {
@@ -116,6 +116,12 @@
    "kind": "transcription",
    "what": "Review (AI agent, for the maintainers): compared all three pages with the scan: 4 differences in 312 numbers corrected; recount 78/104 words, control Z = +13.28. Found the struck-out clear words inteligencia de above the cipher in the draft of Mejia.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "verification",
+   "what": "Issue #5558 (Joshua Farrow): 25 = e, 77 = del, 99 = está, 110 = Estado, 149 = le taken in; four figures changed after the scan; 85 of 104 words instead of 78.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -123,7 +129,7 @@
   "key": "partial",
   "first_break": false,
   "method": "read with known key",
-  "method_basis": "Read with the shared reversed-alphabet numerical nomenclator key of targets/rocha1873 (Andrew Beling; project noted key on 23 Dec 2026) plus 6 nomenclator values and 17=ll attested here: 288/312 tokens (92.3%) decoded verbatim, 78/104 cipher words read cleanly (75.0%), Z = +13.28 (0/5000).",
+  "method_basis": "Read with the shared reversed-alphabet number key of targets/rocha1873 (Andrew Beling; the project noted the key on 23 Dec 2026), 17 = ll and 6 word values found here on 28 Dec 2026, and 25 = e, 77 = del, 99 = está, 110 = Estado, 149 = le from issue #5558 (Joshua Farrow): 85 of 104 cipher words (81.7%).",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
@@ -147,48 +153,55 @@
     "role": "solution",
     "date": "2026-12-28",
     "note": "Full transcription of all three telegrams (312 code groups across pp. 161, 178, 179), application and extension of rocha1873 key (adding 17=ll and 6 nomenclator values), Spanish reading, English translation, replay, and 5,000-trial control, with Gemini"
+   },
+   {
+    "who": "warrofua",
+    "role": "solution",
+    "date": "2026-12-31",
+    "note": "Issue #5558: fuller reading. Values of 25, 77, 99, 110 and 149, proposals for 60, 161, 252 and 285, and a second blind copy that found four figures to change. With Claude (Anthropic); CC BY 4.0.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5558"
    }
   ],
-  "fraction_read": 0.75,
+  "fraction_read": 0.8173,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "78 of 104 cipher words read cleanly; 288 of 312 code groups decoded verbatim (78/104 cipher words read cleanly, 18 open codes, 6 marked words, 2 garbled words on p. 179 L17, 0.0% unmarked diff).",
+  "fraction_read_source": "85 of 104 cipher words read cleanly; 298 of 312 code groups have a value (9 open codes, 8 words with a slip, 2 garbled words on p. 179 L17; 0.0% unmarked diff). Before issue #5558: 78 of 104.",
   "verification": [
    "statistical test",
    "historical consistency",
    "key confirms"
   ],
   "validation": {
-   "date": "2026-12-28",
+   "date": "2026-12-31",
    "model": "5,000-trial Spanish character-trigram permutation control (control.py)",
    "file": "decryption.txt",
    "tokens": 312,
-   "types": 49,
-   "tokens_per_type": 6.37,
-   "score": -9.204,
+   "types": 52,
+   "tokens_per_type": 6.0,
+   "score": -8.7944,
    "nulls": {
     "permutation": {
      "n": 5000,
-     "mean": -9.8073,
-     "sd": 0.0454,
-     "max": -9.4923,
-     "z": 13.28,
+     "mean": -12.2023,
+     "sd": 0.544,
+     "max": -10.0046,
+     "z": 6.26,
      "p": 0.0
     }
    },
    "verdict": "pass",
-   "notes": "5,000 random permutations of the 24 single-letter values (1..28) in key.tsv on the 259 letter tokens (261 chars) of #13042: Z = +13.28, 0/5000 (embedded_es_corpus)."
+   "notes": "control.py after the changes of issue #5558: 5,000 permutations of the 25 letter values, Spanish word list of lang/: Z = +6.26, 0/5000. The run of 28 December (Z = +13.28) used another word model."
   },
-  "key_evidence": "Shared targets/rocha1873 reversed-alphabet numerical key (1=z .. 28=a, 23=c, 17=ll) + 11 nomenclator codes decode 288/312 tokens verbatim across Olvera's, Valle's, and Mejía's telegrams, corroborated by Mejía's clear reply ('coronel Reyes', 'dragones') on p. 161.",
+  "key_evidence": "Shared targets/rocha1873 reversed-alphabet numerical key (1=z .. 28=a, 23=c, 17=ll) + 15 nomenclator codes decode 298/312 tokens verbatim across Olvera's, Valle's, and Mejía's telegrams, corroborated by Mejía's clear reply ('coronel Reyes', 'dragones') on p. 161.",
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "eleven word codes without a value (17 places) and the passage of 16 numbers in L17",
+    "item": "seven word codes without a sure value (25, 60, 161, 168, 252, 285, 304), 98, and the passage of 16 numbers in L17",
     "blocker": "workable",
-    "detail": "Other texts in the key of rocha1873 may give them."
+    "detail": "Other texts in the key of rocha1873 may give them. Four have a value by the sense (issue #5558), not counted."
    },
    {
-    "item": "six words with a wrong or lost figure",
+    "item": "eight words with a wrong or lost figure",
     "blocker": "illegible",
     "detail": "The slips stand on the only sheets."
    }
@@ -207,14 +220,14 @@
     "translation": "translation.md",
     "summary": "Col. A. F. Valle warns (29 May 1876) that Gen. Rafael Olvera abandoned the Sierra Gorda before enemy operations, met with Joaquín Martínez, and questions handing over convoy arms to Olvera; Minister Mejía replies in cipher discounting collusion between Olvera and Martínez; Olvera reports (8 June) readiness to march against Sóstenes Vega at Tolimán and requests Col. Reyes's dragoons.",
     "cipher_words": 104,
-    "holes": 26,
-    "read_share": 0.75,
+    "holes": 19,
+    "read_share": 0.817,
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #4724 (AI agent, for the maintainers); not a person",
+     "by": "PR review of #5558 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "date": "2026-12-29",
-     "note": "The cipher words stand in clear Spanish and complete it; one passage (L17) gives no sense. All three pages compared with the scan: 4 differences in 312 numbers, corrected."
+     "date": "2026-12-31",
+     "note": "The cipher words stand in clear Spanish and complete it; one passage (L17) gives no sense. All three pages compared with the scan on 29 December; on 31 December every place where the copy of issue #5558 differs was looked at again on enlarged scans, and four figures were changed. No person has checked it."
     }
    }
   ]

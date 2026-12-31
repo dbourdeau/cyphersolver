@@ -23,7 +23,7 @@ Archivo General de Simancas, Estado, legajo 1416 (Génova), cipher letters of Ba
 
 ## Keys (unchanged, by their authors)
 
-- **218, 219: the 1577 Genoa embassy syllabary**, as frozen in `targets/idiaquez1577/donjuan/key_frozen.json`. Brice Dudout rebuilt it from contemporary decipherments of AGS Estado 1410 (K_P2, `targets/perez1578`; PR #593), and WAINUT's `idiaquez1577` applied it to AGS 1410,115. We also use the sign rules published in `targets/idiaquez1577/dudout/images_3_6`: `.7` = ch, `2` + vowel mark = f, tréma = double consonant, underline r -> l.
+- **218, 219: the 1577 Genoa embassy syllabary**, as frozen in `targets/genova1580/idiaquez1577/donjuan/key_frozen.json`. Brice Dudout rebuilt it from contemporary decipherments of AGS Estado 1410 (K_P2, `targets/genova1580/perez1578`; PR #593), and WAINUT's `idiaquez1577` applied it to AGS 1410,115. We also use the sign rules published in `targets/genova1580/idiaquez1577/dudout/images_3_6`: `.7` = ch, `2` + vowel mark = f, tréma = double consonant, underline r -> l.
 - **220, 221: Philip II's general cipher Cg.12 (1582)**, `targets/sfondrati1583/key.tsv` and `key_addendum_2026-12-01.tsv`, decoded with that folder's `decrypt.py`. The key was recovered by tttzqw (Gemini 4 Carbon); the addendum (N = m, bare N = me, looped l = d) is by Brice Dudout.
 - Nothing was added to either key from these letters. The code values the readers propose (below) are hypotheses and have not been entered into the keys.
 - The files are byte-identical to origin/main (checked with `cmp`). The scripts read them from a local copy called `depot/`.
@@ -72,6 +72,8 @@ Code values proposed by both readers, independently (hypotheses only, not in the
 - 218/219: Ta/la = Duque; xol = hijo; xul = hombre; pel = Francia; bul = embaxador; 41† = qual; 40† = punto; sem = negocio; cam = intencion; 118† = tiempo; 143† = voluntad; hum = mas; 55 = aqui.
 - 220/221: 58= = Duque; rum = V.Md.; xal = Rey; xel = Reyna; yu = negocio; 74= = España; 78= = estado; 92= = Flandes; ful = para; lol = porque; hil = pero; xa = muy; 95 = como.
 - One clash with the frozen key: `pam` is *nuestro* in the key, but both readers need *mucho* in 219.
+  Update, 31 Dec 2026: coforfe proposed `pam` = mucho (#5492, #5498); the alphabetical order of the Genoa table supports it (15.7 % of inversions against 26.7 %). The value is recorded in `key_addendum_pam.tsv`; `reading/CODES.md` stays as given to the readers.
+  The same list also had `som` = luego. It is *ninguno*, and `fom` is *luego* (#5632, #5655). So in `reading_219.md` read *mucha* for *nuestra* at image 3 L20 and L26, *ningun* for *luego* at image 4 L10, and *luego* for {presto} in 218 and 219. The files and the counts stay as they were: of these places only image 4 L10 was counted as certain. Two more points from coforfe, on the image (#5632, not checked by us): 219 image 1 L10 `lo som+` is "cosa ninguna" (not read here), and at image 4 L10 the sign after `som` is 32 with a cross, *principe*, where our copy has `3†`.
 
 ### Content (summary in `translation_21x.md`)
 

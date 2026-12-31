@@ -31,7 +31,7 @@ Papadopoulos-Kerameus (*Hierosolymitike Bibliotheke* II, 1894, p. 309) read the 
 
 ## Remaining gaps
 
-- No check by a person (`workable`, left for maintainer/human review). All 7 cipher signs on the manuscript leaf are read unambiguously.
+None in the text: all 7 cipher signs on the manuscript leaf are read unambiguously. No person has checked the reading.
 
 ## Transcription doubts
 

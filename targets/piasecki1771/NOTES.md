@@ -1,6 +1,37 @@
 # piasecki1771 - Archival & Cryptanalytic Notes
 
-The [four additional Wessel letters](#wessel) use the published key unchanged. All six documents remain decoded, not read.
+Status: read in part, open avenues
+
+Six documents to Teodor Wessel in one turning grille; catalogue 4980 holds two letters, so there are seven texts. 1762 of 2134 words are exact (82.6%); no text is under 73%. 4937 and 4938 are read. See "Continuous texts, 29 December 2026" next. The sections after it are the notes of the earlier work, when all six documents were decoded, not read.
+
+## Continuous texts, 29 December 2026 (issue #5127)
+
+Krzysztof Atlasiewicz, with an AI model, made continuous Polish texts and translations of all six documents. The grille is impossiblebearclaw's, unchanged, and the work started from our collated grids. The contributor's text departs from them in 593 groups (`proposed_cells_5127.tsv`). **A changed group that nobody has seen on the scan stays a correction, and its word counts as a hole.**
+
+| Text | Writer | Date | Exact on the grids | Share |
+|---|---|---|---|---|
+| 4679 | Józef Chomentowski | 5 February 1771 | 180 of 244 | 73.8% |
+| 4937 | Antoni Piasecki | 27 February 1771 | 201 of 207 | 97.1% |
+| 4938 | Antoni Piasecki | 13 March 1771 | 323 of 334 | 96.7% |
+| 4939 | probably Morzkowski, marshal of Wieluń | 19 March 1771 | 160 of 202 | 79.2% |
+| 4681 | probably Morzkowski, marshal of Wieluń | 27 March 1771 | 327 of 434 | 75.3% |
+| 4980 pp. 1-3 | Antoni Piasecki | 27 April 1771 | 414 of 504 | 82.1% |
+| 4980 p. 4 | Morzkowski, marshal of Wieluń | 27 April 1771 | 157 of 209 | 75.1% |
+| all | | | 1762 of 2134 | 82.6% |
+
+The first count, on 29 December, was 1713 of 2135 (80.2%); with all the contributor's groups it would have been 2104 (98.5%). That number holds only for groups confirmed on the scans.
+
+**New grids of 4937 and 4938 (30 December 2026).** The contributor sent whole grids of the three pages, read cell by cell from the scans with an AI model (`transcription_5127_grids.txt`). They differ in letters from ours in 95 of 980 cells. An AI agent of the review looked at the changed groups on the same scans (SHA-256 of 4937 as in `frames.tsv`). Nearly all hold. Eleven can be read two ways, and there `replay.py` keeps the earlier reading (`cells_open_2026-12-30.tsv`), so the words that need the other form stay holes. The other holes are slips of the writer. In 4938 the words *Xże Radziwił ieszcze w Dreznie* replace "Xże JW Wda": it is Prince Radziwiłł who is still in Dresden. The reader knew the text; this is not a blind reading. The other catalogue items (4679, 4681, 4939, 4980) are still counted on our older grids.
+
+- **4980 is two letters.** Pages 1 to 3 are Piasecki's and close with his name in clear. Page 4 (scan 5) is another letter of the same day. Its last groups are `Wier`, `nysłu`, `ga`: *Wierny sługa*, not "Pierzchała". An AI agent of the review saw them on the scan. The contributor names Morzkowski, marshal of Wieluń: K. Pułaski, *Szkice i poszukiwania historyczne* (1909), pp. 302-303, prints a part of it under that name. The book was not opened in the review; `PRIOR_ART.md` already cites p. 302 for the same journey.
+- **4939 is probably Morzkowski's too.** The hand and the closing words are like those of 4980 p. 4, by the contributor; the pencil note in the archive says Piasecki. The hands look alike to the AI agent of the review as well. That is not proof.
+- **# means ducats** (4937, 4938, 4980).
+- **Seen on the scans in the review:** twelve groups in `cells_seen_2026-12-29.tsv` (4937 rows 13 and 20, 4939 rows 1 and 20, 4980 p. 4 row 20). `replay.py` applies them. All other changed groups are open.
+- **Not blind.** The contributor started from our transcription and knew the context. No person has checked the texts.
+
+Files: `reading_full_*.md`, `translation_full_*.md`, `decode_full_*.txt`. The earlier readings and their check (`replay_first_readings.py`, `check_wessel.py`) are kept.
+
+## Notes of the earlier work
 
 Original pair, #4980 and #4938, attempted, open (decoded, not read; v26d: docs/_check_reading.py reading_4980.md 1/68 = 0.015, reading_4938.md 3/27 = 0.111, target clean share 0.044; v27 2026-12-21 audit: reading_4980.md 1/69 = 0.014, reading_4938.md 3/28 = 0.107, pair clean share 0.042, replay #4980 572/662 = 0.8640, #4938 298/315 = 0.9460)
 
@@ -474,18 +505,20 @@ Archival neighbor sweep: Direct public-domain `photos.szukajwarchiwach.gov.pl` s
 
 ## Transcription doubts
 
+The changed groups of issue #5127 are listed in `proposed_cells_5127.tsv`; except for twelve they were not looked at on the scans.
+
 For the four additions, [the collation log](wessel_changes.tsv) preserves the first editor’s proposals, including disputed ones. A proposed change in that log can have been rejected in the reading. The [gap register](wessel_gaps.tsv) gives each uncertain word or unparsed stretch in order, with the underlying letters or figures. Case, punctuation and spaces are removed there. Physical coordinates are one-based.
 
-- #4937 (p. 1 R06C03/05) - read: o [?sekret]. Checked against image, decode and second transcription. The short initial stroke of *se* resembles R07C18 more than the loop of *d* at R09C01. Both saved grids have *ode | kret*. R09C08/10 suggests *bardziey* with descending y. The request concerns secrecy to avoid further harassment.
-- #4937 (R03C10/12, R09C11, R11C08/10/13, R13C02, R16C13, R18C01) - read: probable *zaraz*, raised m after 90, later figure possibly 6000. Checked against image, decode and second transcription. The verb is insecure and one cell cancelled. The last sentence permits *Tu ia … nie zaczynam* or *Tu się … nie zaczyna*. The ending *pluralitatę* is conjectural.
-- #4939 (R06C18/20, R07C05) - read: [?skonczone]. Checked against image, decode and second transcription. Both first readings have *sko | now. | ne.*. The proposed double s in the collation is unsupported. The majority vote is visible, its outcome uncertain.
-- #4939 (R16C18/20 to R19C05) - read: possible return with six thousand ducats. Checked against image, decode and second transcription. The name ends *sie* or *nie* before a proposed *rie*. R17C05/07/10 may read *po | wro | cił* and R19C01/03/05 *przy | wio | zł*. Only *Tysięcy* survives unchanged in this clause. At R03C20 and R04C04 *same* and *dawne* compete.
-- #4939 (R09C15, R10C02, R19C09/12/14/18) - read: do [?Porty] and [?nogi] [?Panskie]. Checked against image, decode and second transcription. The first pair admits *Por | ty*. The descent and dot at R19C09 support the formula “I clasp your feet”. The intervening restriction on sending letters may include Latin *privata authoritate*.
-- #4679 (p. 1 R04C17, R19C19, R20C04) - read: possibly two letters, then *nie, bo* at the later join. Checked against image and decode. Neither the action affecting the army nor a proposed departure can be supplied securely.
-- #4679 (p. 2 R02C10, R03C02/05/13, R04C06) - read: [?Jozef] [?Chomentowski]. Checked against image, decode and second transcription. The first projection has *figura sorcf ohomcntowski manu propria aa*. The name needs s→J, r→z, c→e, o→C, c→e. The formula does not authenticate the hand. Both trailing letters remain unresolved.
-- #4681 (p. 1 R19C05/07/10/13/16/19) - read: possible *pomieszczenie* followed by a title. Checked against image, decode and second transcription. A formal appointment is uncertain. The three possible mentions of Dumouriez have different endings (R03C20, R10C13, R09C15). The army clause permits opposing senses.
-- #4681 (p. 2 R05C02/12, R06C05) - read: restored Easter greeting. Checked against image and decode. The changes *te → łe*, *tua → luia*, *iew → ię* leave only *Panu* unchanged. In the warning *na listy nasze* survives, while *bardzo czatuią* depends on two edits.
-- #4681 (38-cell 4x audit, 2026-12-26, [cell_changes_4681_audit.tsv](cell_changes_4681_audit.tsv), issue #4074, Vincent Johansson with Google Gemini (via Google Antigravity)) - **37 of the 38 cells differ from `transcription_4681_blind.txt`** (while `4681_p1_R13C04` `bszy -> szy` restores the blind transcription `szy`), and **the sense was known when re-inspecting the scans at 4x magnification**. In maintainer review of 18 of the 20 Page 1 cells, 15 agreed and **three Page 1 cells were unclear and are explicitly marked doubtful** here, in `cell_changes_4681_audit.tsv`, `wessel_changes.tsv`, `reading_4681.md`, and `translation_4681.md`: **row 5 cell 20 (`pier`, `[?pierwy]`)**, **row 8 cell 4 (`sta`, `[?starać]`)**, and **row 13 cell 2 (`stra`, `[?straszy]`)**. The 18 Page 2 cells have not been independently checked on the scan. The letter remains **decoded, not read**.
+- #4937 (p. 1 R06C03/05) - read: o [?sekret]; checked: image, decode, transcription; The short initial stroke of *se* resembles R07C18 more than the loop of *d* at R09C01. Both saved grids have *ode | kret*. R09C08/10 suggests *bardziey* with descending y. The request concerns secrecy to avoid further harassment.
+- #4937 (R03C10/12, R09C11, R11C08/10/13, R13C02, R16C13, R18C01) - read: probable *zaraz*, raised m after 90, later figure possibly 6000; checked: image, decode, transcription; The verb is insecure and one cell cancelled. The last sentence permits *Tu ia … nie zaczynam* or *Tu się … nie zaczyna*. The ending *pluralitatę* is conjectural.
+- #4939 (R06C18/20, R07C05) - read: [?skonczone]; checked: image, decode, transcription; Both first readings have *sko | now. | ne.*. The proposed double s in the collation is unsupported. The majority vote is visible, its outcome uncertain.
+- #4939 (R16C18/20 to R19C05) - read: possible return with six thousand ducats; checked: image, decode, transcription; The name ends *sie* or *nie* before a proposed *rie*. R17C05/07/10 may read *po | wro | cił* and R19C01/03/05 *przy | wio | zł*. Only *Tysięcy* survives unchanged in this clause. At R03C20 and R04C04 *same* and *dawne* compete.
+- #4939 (R09C15, R10C02, R19C09/12/14/18) - read: do [?Porty] and [?nogi] [?Panskie]; checked: image, decode, transcription; The first pair admits *Por | ty*. The descent and dot at R19C09 support the formula “I clasp your feet”. The intervening restriction on sending letters may include Latin *privata authoritate*.
+- #4679 (p. 1 R04C17, R19C19, R20C04) - read: possibly two letters, then *nie, bo* at the later join; checked: image, decode; Neither the action affecting the army nor a proposed departure can be supplied securely.
+- #4679 (p. 2 R02C10, R03C02/05/13, R04C06) - read: [?Jozef] [?Chomentowski]; checked: image, decode, transcription; The first projection has *figura sorcf ohomcntowski manu propria aa*. The name needs s→J, r→z, c→e, o→C, c→e. The formula does not authenticate the hand. Both trailing letters remain unresolved.
+- #4681 (p. 1 R19C05/07/10/13/16/19) - read: possible *pomieszczenie* followed by a title; checked: image, decode, transcription; A formal appointment is uncertain. The three possible mentions of Dumouriez have different endings (R03C20, R10C13, R09C15). The army clause permits opposing senses.
+- #4681 (p. 2 R05C02/12, R06C05) - read: restored Easter greeting; checked: image, decode; The changes *te → łe*, *tua → luia*, *iew → ię* leave only *Panu* unchanged. In the warning *na listy nasze* survives, while *bardzo czatuią* depends on two edits.
+- #4681 (38-cell 4x audit, 2026-12-26, [cell_changes_4681_audit.tsv](cell_changes_4681_audit.tsv), issue #4074, Vincent Johansson with Google Gemini (via Google Antigravity)) - read: see the audit file; checked: image, decode; **37 of the 38 cells differ from `transcription_4681_blind.txt`** (while `4681_p1_R13C04` `bszy -> szy` restores the blind transcription `szy`), and **the sense was known when re-inspecting the scans at 4x magnification**. In maintainer review of 18 of the 20 Page 1 cells, 15 agreed and **three Page 1 cells were unclear and are explicitly marked doubtful** here, in `cell_changes_4681_audit.tsv`, `wessel_changes.tsv`, `reading_4681.md`, and `translation_4681.md`: **row 5 cell 20 (`pier`, `[?pierwy]`)**, **row 8 cell 4 (`sta`, `[?starać]`)**, and **row 13 cell 2 (`stra`, `[?straszy]`)**. The 18 Page 2 cells have not been independently checked on the scan. The letter remains **decoded, not read**.
 
 ### Original pair
 
@@ -560,12 +593,15 @@ For the four additions, [the collation log](wessel_changes.tsv) preserves the fi
 - Independent 2026-12-21 paleographic audit (`KubaFracek`, claim `#2712`, full log in `WORKLOG.md` and `cell_changes_v26d_to_v27.tsv`): verified the Stage 24 `C4_CCW` grille (`verify_grille.py`, `lang.lm` `pl-modern` order-4 unspaced, `N=500`: `v16=-2.71885`, `v26d=-2.54266`, `v27=-2.54958`, `blind4=-2.79973`; `random_C4_CCW` `z=+14.18` on `v16` and `z=+16.93` on `blind4`; `within_row_perm` `z=+14.70` and `z=+18.02`; `0/300` single-orbit perturbations improve both `v16` and `blind4`; `26/1200` non-C4 single-cell deltas under `pl-modern o4 ns` are orthographic/abbreviation artifacts such as `R06c12` `4938_p1:Jzbie`, not stencil defects). Visually audited all `16` `[?]` spans on `#4938` (`16 -> 9` remaining: resolved `naszych`, `teraz`, `krajowi`, `jakowys`, `konkludowane,`, `na nogę` [flattened `g` bowl noted], `à temu`, split `Bardzo by` out of `Q08`, and reverted Stage 25-26g post-fit `4938_p1_R14_c12` `tys. -> zJW` matching `4980_p1_R03_c14`), confirmed `4980_p3 R04` (`senatorskiey`, `konfidencya,`, `sessyi`), and resolved `10` `[?]` spans on `#4980` (`86 -> 76` remaining: `z JW:`, `JW:`, `Chełmski`, `iachać`, `do obozu`, `JW`, `takich`, `innych` [compressed final minim noted], `Xcia`). Every departure from restored `transcription_v26d.txt` (`19` cells total: `9` `#4938`, `10` `#4980`) is written to `transcription_v27.txt` and recorded in `cell_changes_v26d_to_v27.tsv`; `transcription_v26d.txt` is preserved unchanged; `4938_p1` `Q07` (`R10c04` reads `ypot`/`ymot`, not `prę`), `Q08` prefix (`R13c17` `na`/`nia`, `R13c19` `mia`, `R14c03` `ten`/`ter`), `Q01` (`resp. on nie`), `Q02` (`Gato`), `Q03` (`nienieszą`), `Q06` (`wieić`), `Q10`/`Q11` (`Konbylis`/`nieali`), and `4938_p2` `Q14` (`[?w]`, clear ink `w` but redundant syntax in `w partykularnie`) remain honestly marked `[?]` - read: verified on 3x-5x Lanczos crops of AP Lodz scans; checked: image, decode, transcription
 
 ## Remaining gaps
-- Full-page sentence continuity across `#4980` (4 pages) and `#4938` (2 pages) (v27 `docs/_check_reading.py` clean-sentence ratio `reading_4980.md` `1/69 = 0.014`, `reading_4938.md` `3/28 = 0.107`, pair clean share `0.042`, all 6 docs `0.461`; v26d: `1/68 = 0.015`, `3/27 = 0.111`, `0.044`; under the locked 100-orbit `C4_CCW` turning grille whose 41 pinned orbits use rows inspected across all six pages; `docs/_replay.py` `870/977 = 89.05%` is a self-decode alignment against `key.tsv` + `transcription_v27.txt`, v26d: `847/971 = 87.2%`) - blocker: illegible. Cursive syllables and abbreviations remain ambiguous after the image audit. The original pair has 122 bracketed spans (`100` in `#4980`, `22` in `#4938`; `107` non-exact replay words: `22` marked, `85` unread) across 977 entries (v26d: 124 word holes across 971 entries).
 
-- #4937, the payment clause and ending - blocker: illegible. A cancellation and competing letter shapes leave the figure, verb and closing uncertain.
-- #4939, vote, subsidy, correspondence and journey - blocker: illegible. Neither the ink nor later reports fix the disputed wording.
-- #4679, broken clauses and restored name - blocker: illegible. Several letters in the closing admit different values and there is no matching clear copy.
-- #4681, the itinerary, army clause and much of page 2 - blocker: illegible. The groups have ambiguous strokes and word divisions without a parallel text.
+- 4679: 57 words where the text needs a changed group, 7 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
+- 4937: 6 words where the writer slipped or a group can be read two ways - blocker: illegible; looked at on the scan (`cells_open_2026-12-30.tsv`, `replay.tsv`)
+- 4938: 11 words where the writer slipped or a group can be read two ways - blocker: illegible; looked at on the scan (`cells_open_2026-12-30.tsv`, `replay.tsv`)
+- 4939: 41 words where the text needs a changed group, 1 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
+- 4681: 99 words where the text needs a changed group, 8 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
+- 4980 pp. 1-3: 86 words where the text needs a changed group, 4 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
+- 4980 p. 4: 47 words where the text needs a changed group, 5 supplied or doubtful - blocker: workable; read these groups on the public scans, without the text in view
+- Pułaski 1909, pp. 302-303, not compared with 4980 p. 4 - blocker: workable; open the print
 
 ## Escalation
 - [x] siblings: checked the original Piasecki pair and the earlier #4680 comparison. The latter uses an earlier table, as recorded in [its input manifest](../chomentowski1771/verification/local-freezes/PRETRAIN.sha256.txt).
@@ -584,7 +620,7 @@ For the four additions, [the collation log](wessel_changes.tsv) preserves the fi
 
 ### Four further letters, 15 December 2026
 
-The [Stage 24 grille](key.tsv) gives connected passages on six more pages without changing a cell assignment, rotation or pass order. All four documents remain **decoded, not read**. The authors report news, plans and rumours. A deciphered report alone cannot establish that a payment, journey or negotiation took place.
+The [Stage 24 grille](key.tsv) gives connected passages on six more pages without changing a cell assignment, rotation or pass order. At that time all four documents were **decoded, not read**. The authors report news, plans and rumours. A deciphered report alone cannot establish that a payment, journey or negotiation took place.
 
 Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, *Teki Wessla*, 39/592/0/1.4. [Scan URLs, dimensions and hashes](frames.tsv). The readings retain the clear text outside ⟦ ⟧. The last column links to the literal pass output on the collated grids. Each page starts again with pass 3, then 0, 2, 1, in physical row order. The second page of #4679 has seven rows.
 
@@ -646,3 +682,5 @@ Run from the repository root, with NumPy and the shared Polish model. The first 
 Craig Vander Galien directed the four additions. Google Gemini transcribed and collated the grids and drafted readings. OpenAI Codex made a second transcription of the Piasecki sheets and samples of the other letters, checked the tests, and revised the Polish and English. The second-page samples followed disclosure of the proposed signature and greeting. Model reviews were internal. No maintainer grade is asserted.
 
 On 26 December 2026 (issue [#4074](https://github.com/dbourdeau/cyphersolver/issues/4074)), Vincent Johansson (OrjanLax345) with Google Gemini (via Google Antigravity) contributed the 38-cell 4x paleographic audit of `#4681` (`cell_changes_4681_audit.tsv`; 37 cells differing from `transcription_4681_blind.txt`, `4681_p1_R13C04` restoring blind `szy`, sense known when re-inspecting the scans; three unclear Page 1 cells marked doubtful). `#4681` remains **decoded, not read**.
+
+Continuous texts, translations and proposed groups of 29 December 2026: Krzysztof Atlasiewicz, with an AI model (issue #5127, CC BY 4.0). Counts and marks: the review (AI agent).

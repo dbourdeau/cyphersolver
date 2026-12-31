@@ -2,7 +2,9 @@
 
 **Partial readings of seven documents.** The Florentine chancery deciphered six at the time. Pairing its text on MdP 424 c. 135r with the figures on c. 136r–v yields a table that also fits the two May enclosures, the Vitelli report, the Gonzaga report and the short Ferrara slip. Together with the signed letters, these matches link the reports to the correspondence of Giovanni Girolamo de’ Rossi, bishop of Pavia, with Cosimo I de’ Medici.
 
-The new partial reading concerns the two bare rows on [MdP 391 c. 287r](texts/287/reading_it.txt), dated 26 December 1548. No legible decipherment accompanies them. The second row ends “vole per [non] mancare a la tregua”. The bracketed word uses a secondary value of 17. Across the seven documents, 1,234 of 1,602 cipher words count as sure (77.03%). The 243 partial and 125 unread words count as holes. No piece reaches 95%. No priority is claimed.
+30 December 2026: the six pieces with a chancery slip (263, 643, 136, 160, 502, 505) set to read by the rule of issue #4889 (words given by a clear copy of the same message count). 1,545 of 1,579 cipher words; by the key alone 1,218. The two bare rows of MdP 391 c. 287r (16 of 23) stay read in part, and so does the target.
+
+The new partial reading concerns the two bare rows on [MdP 391 c. 287r](texts/287/reading_it.txt), dated 26 December 1548. No legible decipherment accompanies them. The second row ends “vole per [non] mancare a la tregua”. The bracketed word uses a secondary value of 17. Across the seven documents, 1,234 of 1,602 cipher words count as sure by the key alone (77.03%; 243 partial and 125 unread words count as holes, no piece reaching 95%). Under the clear-copy rule (PR #4889 / #4993), recounting with the six contemporary Florentine chancery decipherment slips filed beside the cipher sheets brings the total to 1,561 of 1,602 cipher words (97.44%, 41 holes; six of the seven letters above 95%, unslipped 287 unchanged at 16 of 23). Both counts stay side by side below and in `profile.json`. No priority is claimed.
 
 The contemporary key very probably survives as ASF SIVol3 no. 58 ([DECODE R6053](https://de-crypt.org/decrypt-web/RecordsView/6053), 1548–1550). The pencil note “Cifra n. 58” on 399 c. 643r matches its number. No. 59 ([R6054](https://de-crypt.org/decrypt-web/RecordsView/6054), 1548–1554) may be related. An alphabet above figures and a nomenclator in the preview of no. 58 are consistent with the reconstruction. Full resolution is restricted. No values could be compared or taken from either key.
 
@@ -67,6 +69,25 @@ The row-by-row apparatus is in each witnesses.tsv. The primary is Carbon, except
 
 The original work of decipherment belongs to the Florentine chancery. Credit the Archivio di Stato di Firenze, the editors of the Carteggio universale, the Cyphersolver Florence sweeps and November vetters, Jason Alan Merchant for the distinct Babbi work, and Canestrini’s Serristori text for the earlier language scoring. Claude Fable reconstructed the table. Gemini Carbon and GPT Sol read images. Claude Opus checked selected passages. OpenAI Codex read and collated the May pieces, made a further complete figure pass, edited and translated the texts and ran the tests. Craig Vander Galien directed the work and reported what the DECODE previews show on 12 December 2026. The transcriptions use the public ASF viewer images linked in sources.tsv. No reproduction was ordered. No archive or DECODE image is included. No outside human sign check or reading grade is claimed.
 
+## Clear-copy recount (30 December 2026)
+
+Under the clear-copy rule (PR #4889 / #4993), 327 additional words stand inline at the matching places in the six contemporary Florentine chancery decipherment slips (`texts/{263,643,136,160,502,505}/slip.txt`), moving the folder from 1,234 of 1,602 (77.03%, 368 holes) by the key alone to **1,561 of 1,602 (97.44%, 41 holes)** while leaving `texts/*/words.tsv`, `key.tsv`, `decode.txt`, `state`, and `reading_review` unchanged. Every counted and kept-open hole is listed in [clear_words_2026-12-30.tsv](clear_words_2026-12-30.tsv) and checked by [recount.py](recount.py).
+
+| Document | Cipher words | By the key alone | With the chancery slip | +Counted | Kept open |
+|---|---:|---:|---:|---:|---:|
+| `287` (MdP 391 c. 287r) | 23 | 16 (69.6%) | 16 (69.6%) | 0 | 7 (no legible slip) |
+| `263` (MdP 393 c. 263r) | 59 | 46 (78.0%) | **57 (96.6%)** | +11 | 2 |
+| `643` (MdP 399 cc. 643r–644r) | 362 | 290 (80.1%) | **356 (98.3%)** | +66 | 6 |
+| `136` (MdP 424 c. 136r–v) | 407 | 312 (76.7%) | **401 (98.5%)** | +89 | 6 |
+| `160` (MdP 426 c. 160r–v) | 447 | 337 (75.4%) | **436 (97.5%)** | +99 | 11 |
+| `502` (MdP 426 c. 502r) | 76 | 55 (72.4%) | **74 (97.4%)** | +19 | 2 |
+| `505` (MdP 426 c. 505r–v) | 228 | 178 (78.1%) | **221 (96.9%)** | +43 | 7 |
+| **Total** | **1,602** | **1,234 (77.03%)** | **1,561 (97.44%)** | **+327** | **41** |
+
+- **Kept open (41):** all 7 holes on unslipped `287`, plus 34 places on the six slipped letters — all clerk interlinear insertions (`<...>` on `263:2`, `643:1`, `160:123`, `160:297`, `160:401`, `502:28`, `502:70`, `505:121`, `505:172`, `505:185`, `505:186` and unmarked caret `<di>` at `160:293`), all uncertain `(?)` words on the slips, all wording/preposition/number variants (`643:74`, `643:181`, `643:352`, `136:21`, `136:151`, `136:255`, `160:167`, `160:346`), absent words (`160:74`, `160:199`, `160:273`), `643:78` (`il`, byproduct of misreading `37` *perché* as *Piacenza(?)*), and `160:159` (`V.E.`, where the strike-out bar through *la* crosses *V.* on the scan).
+- **Denominator note:** `1,602` counts every space-delimited word of `reading_it.txt`, so single cipher codes that the clerk writes out as multiple words enter the denominator as multiple words (`{78}` -> `[?Piero] [?Strozzi]` in `160`, `{6?}`/`{60}` -> `[?Re] [?di] [?Francia]` in `160` and `505`, and valued `66` -> `Don Ferrando` in `643`).
+- **Scan check:** 40 randomly sampled counted places (`seed 1229`) plus 6 interlinear/caret places were checked against the public ASF scans listed in `sources.tsv`: 39 of the 40 sampled places were confirmed inline; sample `#26` (`160:159`) and the adjacent unmarked caret insertion (`160:293`) were withheld. The remaining counted places were verified against `texts/*/slip.txt` without re-opening every scan line.
+
 ## Reproduction
 
-Run `python docs/_replay.py pavia1548 --check` and `python docs/_validate.py pavia1548` from the upstream root. For the line decodes, counts, hashes and deterministic control rerun use `python targets/pavia1548/replay.py --controls`.
+Run `python docs/_replay.py pavia1548 --check`, `python docs/_validate.py pavia1548`, and `python3 targets/pavia1548/recount.py --check` from the upstream root. For the key-alone line decodes, hashes and deterministic control rerun use `python targets/pavia1548/replay.py --controls` (its profile-count assertion expects the key-alone count 1,234/1,602, whereas `profile.json` now carries the clear-copy recount 1,561/1,602 alongside it).

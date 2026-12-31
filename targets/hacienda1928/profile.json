@@ -110,7 +110,7 @@
   },
   {
    "id": "CMLXXV.198.18534",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo CMLXXV (Luis Montes de Oca), CMLXXV.198.18534",
    "date": "10 December 1930",
    "year": 1930,
@@ -188,7 +188,7 @@
    "Claude Opus 5.6 (claude-opus-5-6)"
   ],
   "first_date": "2026-12-24",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -313,6 +313,15 @@
    ],
    "what": "Holes of 18534, 8844 and 8912 reread on the enlarged scans, list of holes hashed first, with a second copy by a reader without key or reading. 2 words read by the key after correcting a letter (LGUJR \"podra\", NLMDD \"mil\"); \"general\" in 8912 reopened (H seen better than K); the slips of 18534 and 8844 confirmed. 289 -> 290 of 308. The office clear copy of 18534 has its four hole words (marked ‡, not counted); the parallel copy 88.8841 has seven of the eight of 8844.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after Daniel Bourdeau's decision in PR #4889: a word that a clear copy of the same message gives counts as read. 18534: 69 of 69 with its office clear copy (image 4), 65 by the key alone. 8844 stays at 116 of 124, since 88.8841 has other wording. All four cables: 294 of 308, 290 by the key alone.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -355,9 +364,9 @@
   ],
   "gaps": [
    {
-    "item": "16 words with a slip in the cipher (18534, 8844, 8848, 8912)",
+    "item": "12 words with a slip in the cipher (8844, 8848, 8912)",
     "blocker": "illegible",
-    "detail": "The letter on the sheet is clear but wrong. In 18534 the word is known from the office clear copy, in 8844 seven of the eight from the parallel copy 88.8841, in 8848 and 8912 from the sense. Two are in 8848 run 3, read as \"arreglada [f]orma pa[g]o saldo\" (bdudout)."
+    "detail": "The letter on the sheet is clear but wrong. In 8844 seven of the eight from the parallel copy 88.8841, in 8848 and 8912 from the sense. Two are in 8848 run 3, read as \"arreglada [f]orma pa[g]o saldo\" (bdudout)."
    },
    {
     "item": "8912, \"amortizacion\" (BKQUJ) and \"general\" (IKDQG)",
@@ -375,10 +384,10 @@
     "detail": "No other cable or clear copy with these alphabets was found."
    }
   ],
-  "fraction_read": 0.942,
+  "fraction_read": 0.9545,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "290 of 308 cipher words exact from the rebuilt cells, counted in texts/*_reading.md (⟦⟧ marks the cipher words; [?word] and [?... n] are holes)",
+  "fraction_read_source": "294 of 308 cipher words: 290 exact from the rebuilt cells (0.942), counted in texts/*_reading.md (⟦⟧ marks the cipher words; [?word] and [?... n] are not given by the key), and four of 18534 ([?word‡]) from the office clear copy of the same cable (clear_words_18534.tsv)",
   "key_file": "key.json",
   "key_evidence": "Two contemporary clear texts (18534 image 4 and 88.8841) give the C, O, P, I, R, X and A alphabets letter by letter; 8848 and 8912 then read in full sentences with them.",
   "notes": "No image in the repository. The CEHM-Carso scans are linked. 47 of 189 cells rest on 8848 or 8912 alone and are unsure; the decryption files mark their letters with a dot below.",
@@ -441,13 +450,13 @@
     "reading": "texts/18534_reading.md",
     "translation": "texts/18534_translation.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.942,
+    "state": "read",
+    "read_share": 1.0,
     "cipher_words": 69,
-    "holes": 4,
+    "holes": 0,
     "cipher_markup": "⟦⟧",
     "summary": "Consul General Ruiz asks Montes de Oca to have the President stop the transfer of Terrazas from New York to Saint Louis and his replacement by José Torrea.",
-    "note": "65 of 69 by the key. Not the share read: with the four words the office clear copy (image 4) gives, marked ‡, 69 of 69.",
+    "note": "69 of 69: 65 by the key alone, 4 (marked ‡) by the office clear copy of the same cable, image 4 (clear_words_18534.tsv).",
     "reading_review": {"grade": "B", "by": "PR review of #3873 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-25", "note": "Continuous and sensible; 65 of 69 exact, recounted. The clear copy (image 4) was not opened for this review."}
    }
   ]

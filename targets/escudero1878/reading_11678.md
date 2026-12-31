@@ -1,0 +1,7 @@
+# Reading of the telegrams of issue #5408
+
+Cipher words in bold, by Tarruck Wheeler (github.com/Tarrucks) (issue #5408); the rest is in clear on the sheets. ° = the numbers have a slip in this word and the clear copy of the time gives it. [ ] = the numbers do not give the word exactly and no clear copy settles it. [?] = not read.
+
+## 21 January 1879, Escudero: the Tenth has no horses
+
+Puesto que no es posible compra **de caballos para el decimo** importancia **la caballeria** como **arma mas° aproposito** para obrar activamente contra perturbadores del orden **en vasto° terreno** del Distrito suplico inmediato **relevo dicho° cuerpo° con el° undecimo°** atendiendo a que venida **del° octavo° tardara mucho** y es la oportunidad de no dejar **al° enemigo un momento de° reposo** mas cuando en Guadalajara no hay necesidad **de aquel cuerpo°** ademas **siento decirlo pero coronel ruiz me ha probado° es incapaz** para confiar le mando de columna = Anoche **me vi en momentos° de° salir yo en persona** por aviso que tuve de que el enemigo **intentava volver° a° atacar a la° labor** pero ya por no dar tanta importancia **a los bandidos** como por ese rumbo por haberme avisado mis exploradores no habia enemigo por ese rumbo hize salir á Coronel Ruiz quien regresó hoy a mayor abundamiento diré á U **que° no puedo° disponer ni de cien caballos** en esta plaza teniendo mas **de cien hombres° a pie** Suplico resolucion favorable por esta via

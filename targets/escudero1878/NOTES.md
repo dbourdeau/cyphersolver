@@ -114,3 +114,28 @@ The word, and in brackets what the numbers give:
 ## Credit
 
 tox5tox5 (issue #4398, CC BY 4.0; the contributor's other posts of the same day name Claude Opus 5.6 as the tool): the telegrams, the copies, the key and the Spanish readings. English texts and counts: the review (AI agent).
+
+## One more telegram (issue #5408, Tarruck Wheeler (github.com/Tarrucks))
+
+The published key gives it.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11678 pp. 33-34](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=33) | Ignacio M. Escudero | Tepic, 1879-01-21 | p. 36 | 316 | 74 | 54 | 20 | 0 |
+
+Together: 316 numbers, 74 cipher words, 54 from the key, 20 more from the clear copies, 0 not settled.
+
+Files: [reading](reading_11678.md) · [English](translation_11678.md) · [word by word](words_11678.tsv) · [check](decode_11678.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11678 pp. 33-34: *mas* (maa), *vasto* (vaato), *dicho* (medho), *cuerpo* (cpo), *el* (nl), *undecimo* (undecido), *del* (dl), *octavo* (gctavo), *al* (ol), *de* (me), *cuerpo* (cpo), *probado* (probamo), *momentos* (mmmntos), *de* (me), *volver* (xolver), *a* (), *la* (lla), *que* (lue), *puedo* (puhdo), *hombres* (hombies)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11678.py --check): the counts are in the table.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Credit: Tarruck Wheeler (github.com/Tarrucks), with Claude (Anthropic) (issue #5408): the find, the copies and the readings.

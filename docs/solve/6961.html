@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6961 · class B · priority 3.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6961 · class B · priority 3.5 · attempted, open</p>
   <h1>Five-digit Soviet cipher radiogram no. 173 naming Sevastopol, 7 February 1922</h1>
   <p class="sub">Distinct from the 1 February Sevastopol to Kharkiv five-digit no. 0354 in I.301.8.660/8 pp. 84–92, which has incompatible header, closing serial and cipher sequence 78382 17664 21365. Exact number/body and Sevastopol/date searches located no reading.</p>
   <dl class="facts">
@@ -91,18 +91,19 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: Archival interception visually verified. No exact reading located for the specified body in the sources checked.
-  Outcome so far: not yet attempted by the project
+  Outcome so far: attempted, open: deciphered in part (targets/sevastopol1922no173, PR #5371)
   Check first: PDF p. 98. Header records an 18:35 transmission on 7 February and a Polish interception at 21:15, tally 73. Closing before the sign-off reads `nr 173`. The few single-character Cyrillic guesses do not form a continuous reading. Some leading digits were corrected by hand. Opening checkpoint 34252 63635 13191 52437 23156 42832 14163. Closing checkpoint 24212 82723 22243 33337 26211 82628 32113 45839 21346.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/sevastopol1922no173/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/sevastopol1922no173/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/sevastopol1922no173/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/sevastopol1922no173/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+6961&amp;target=catalogue+6961
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,11 +160,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Numeric body checked against page. Opening checkpoint 34252 63635 13191 52437 23156 42832 14163. Closing checkpoint 24212 82723 22243 33337 26211 82628 32113 45839 21346. (https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=98; checked 2026-12-08 by dbourdeau with Codex) <a href="https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=98" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
+<p><span class="ko"><i class="k">written up</i> <a href="sobol1921.html" title="Yagenko (Sevastopol), no. 173, CAW-WBH I.301.8.654 part 6, PDF p. 98">sobol1921</a></span></p>
 <p><b>Status and prior art.</b> Archival interception visually verified. No exact reading located for the specified body in the sources checked.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Outcome so far.</b> attempted, open: deciphered in part (targets/sevastopol1922no173, PR #5371)</p>
 <p><b>Check first.</b> PDF p. 98. Header records an 18:35 transmission on 7 February and a Polish interception at 21:15, tally 73. Closing before the sign-off reads `nr 173`. The few single-character Cyrillic guesses do not form a continuous reading. Some leading digits were corrected by hand. Opening checkpoint 34252 63635 13191 52437 23156 42832 14163. Closing checkpoint 24212 82723 22243 33337 26211 82628 32113 45839 21346.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sevastopol1922no173/NOTES.md" rel="noopener">targets/sevastopol1922no173/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sevastopol1922no173" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=8fc04708"></script>
+<script src="catalogue-data.js?v=dc245c5c"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "nuevomundo1907",
+ "title": "C. in Nuevo Mundo, Madrid, 6 June, 4 July and 29 August 1907 (three notices)",
+ "documents": [
+  {
+   "id": "1907-06-06",
+   "read": "read",
+   "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 6 June 1907, p. 27",
+   "date": "6 June 1907",
+   "year": 1907,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 82,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=bd6cebce-3405-45e4-842b-becdbc812c35&page=27",
+    "image_quality": "fair",
+    "notes": "By the contributor. Cipher words compared with the clipping in the review: no difference."
+   }
+  },
+  {
+   "id": "1907-07-04",
+   "read": "read",
+   "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 4 July 1907, p. 27",
+   "date": "4 July 1907",
+   "year": 1907,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 36,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=9a0577ef-c016-4fd2-922a-8b897734ec16&page=27",
+    "image_quality": "fair",
+    "notes": "By the contributor. Cipher words compared with the clipping in the review: no difference."
+   }
+  },
+  {
+   "id": "1907-08-29",
+   "read": "read",
+   "shelfmark": "BNE, Hemeroteca Digital, Nuevo Mundo (Madrid), 29 August 1907, p. 27",
+   "date": "29 August 1907",
+   "year": 1907,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 51,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://hemerotecadigital.bne.es/hd/es/viewer?id=4693374a-e893-4f4c-b878-62f2311e217b&page=27",
+    "image_quality": "fair",
+    "notes": "By the contributor. Cipher words compared with the clipping in the review: no difference."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reversed alphabet of 25 letters, without k and w.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Nothing in the repository; one web search in the review found nothing."
+  },
+  "attack": "ciphertext-only",
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "human_role": "Carlos Ortega directed the work. No person has checked the readings.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "solver",
+   "what": "A script tried families of simple keys on the cipher words and scored the result against a sample of Spanish.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "prediction",
+   "what": "By the contributor’s account, words kept back were read with the key already fixed. The record was not checked here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "Rule typed into a separate script: 16 of 18 cipher words exact. Both notices were compared with the contributor’s clippings in the review: no difference. The pages of the library were not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "A third notice, 29 August 1907, read with the key unchanged: 9 of 9 cipher words exact. The clipping was compared with the copy in the review: no difference. The page of the library was not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The rule was found by a search over simple keys on the cipher words alone.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9259,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "25 of 27 cipher words (reading.md, holes in square brackets).",
+  "verification": [
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "verdict": "not applicable",
+   "notes": "By the contributor’s account the second notice was kept back and read with the key already fixed; that record was not checked here."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5199",
+    "note": "Copy of the notices, key, readings and translations, with Claude. The third notice was sent on 30 December 2026."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "*[t]oda la*, 6 June 1907",
+    "blocker": "illegible",
+    "detail": "the first letters are not clear in the clipping"
+   },
+   {
+    "item": "Oqflñql, 4 July 1907",
+    "blocker": "too-short",
+    "detail": "the key gives litomio; \"Lito mío\", a pet name, is possible but nothing proves it"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1907-06-06",
+    "label": "6 June 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 13,
+    "holes": 1,
+    "read_share": 0.9231,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5199 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "12 of 13 cipher words exact. The words fit their sentences. No person has checked it."
+    },
+    "summary": "C. writes of the joy of hearing from the reader."
+   },
+   {
+    "doc": "1907-07-04",
+    "label": "4 July 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 5,
+    "holes": 1,
+    "read_share": 0.8,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #5199 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-29",
+     "note": "4 of 5 cipher words exact. The last sentence breaks off. No person has checked it."
+    },
+    "summary": "C. asks the reader not to be angry again."
+   },
+   {
+    "doc": "1907-08-29",
+    "label": "29 August 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5199 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "9 of 9 cipher words exact. The words fit their sentences. No person has checked it."
+    },
+    "summary": "C. does not stop thinking of the reader and is sole mistress of the reader’s love.",
+    "floor_used": true
+   }
+  ],
+  "first_break": true
+ }
+}

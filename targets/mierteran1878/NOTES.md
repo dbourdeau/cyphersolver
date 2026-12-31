@@ -1,6 +1,6 @@
 # mierteran1878: Luis Mier y Terán, Veracruz, to the Minister of War, 22 and 24 August 1878, and two telegrams of 9 May 1879
 
-Status: read. August 1878, no clear copies, under the floor for short texts: 22 of 25 cipher words straight from the key; 12 of 14 and 10 of 11. May 1879, clear copies in the file: 62 of 68 straight from the key, 5 more with a slip that the copies settle, 1 not settled. 15 November 1878, clear copy in the file: 28 of 32 straight from the key, 4 with a slip that the copy settles.
+Status: read in part since 31 December 2026: 184 of 203 cipher words (90.6%). The first five telegrams are read (121 of 125); that of 17 November 1878, with no clear copy, has 63 of 78. August 1878, no clear copies, under the floor for short texts: 22 of 25 cipher words straight from the key; 12 of 14 and 10 of 11. May 1879, clear copies in the file: 62 of 68 straight from the key, 5 more with a slip that the copies settle, 1 not settled. 15 November 1878, clear copy in the file: 28 of 32 straight from the key, 4 with a slip that the copy settles.
 **The key is that of [mierteran1879](../mierteran1879/NOTES.md): not a new key.** Found by tox5tox5 (issue #4350, 26 December 2026).
 
 August 1878: [reading](reading.md) · [English](translation.md) · [word by word](words.tsv). May 1879: [reading](reading_1879.md) · [English](translation_1879.md) · [word by word](words_1879.tsv). [Key](key.tsv).
@@ -82,6 +82,8 @@ In the issue 78 = g and 80 = o rest on *Gobierno* alone. In the key 78 is b, and
 
 - *tomaron* (9 May 1879, second telegram) - blocker: no-key-material. The last letters have no number; the clear copy gives the word.
 
+- 9925 pp. 57-58 (17 November 1878): 15 of 78 cipher words - blocker: no-key-material; wrong numbers and no clear copy
+
 ## Escalation
 
 - [x] siblings: the telegrams of 24-28 August 1878 with clear copies (11838 pp. 152, 154), and those of 9 May 1879.
@@ -94,3 +96,30 @@ In the issue 78 = g and 80 = o rest on *Gobierno* alone. In the key 78 is b, and
 ## Credit
 
 tox5tox5, with Claude (CC BY 4.0). The key as first published: [mierteran1879](../mierteran1879/NOTES.md), with its credits.
+
+## A telegram of 17 November 1878 (issue #5578)
+
+Added on 31 December 2026 from issue #5578 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_9925.md) · [English](translation_9925.md) · [numbers](transcription_9925.txt) · [word by word](words_9925.tsv) · [check](decode_9925.py)
+
+The longest telegram in this key: 529 numbers. No clear copy; the answer of 19 November (9925 p. 58) fits. The key is key.tsv, unchanged. A word with one wrong number is a hole, so 63 of 78 words count; the sense of the others is mostly clear.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [9925 pp. 57-58](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9925.pdf#page=57) | Luis Mier y Terán | Veracruz, 1878-11-17 | none; the answer on p. 58 fits | 529 | 78 | 63 | 0 | 15 |
+
+Together: 529 numbers, 78 cipher words, 63 from the key, 0 more from the clear copies, 15 not settled.
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 9925 pp. 57-58: *comandante* (comandte), *reemplazado* (reempmazado), *estrangero* (entranzero), *conocimiento* (uonzcimiento), *vapores* (vapones), *Libertad* (libertertad), *mandada* (maddada), *estrangero* (entrangero), *Miguel* (diguel), *vapor* (v?por), *oficialidad* (oficalidad), *cualquiera* (cualruiera), *atenderá* (atenderv), *nueva* (oueva), *suplica* (scplica)
+
+Checks:
+
+- The key was run over all the signs by script (decode_9925.py --check): the counts are in the table.
+- Compared with the scan in the review by an AI agent: 9925 pp. 57-58: a sample of the struck-out numbers of both pages, and the answer on p. 58.
+- No person has checked the images or the texts.
+- The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+- Both sheets are struck through; the numbers can still be read.
+- The name of the officer is *Ascuénega* in the cipher; the answer seems to have *Azcuénaga*. *Dalán* rests on the cipher alone.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5578): the find, the copies and the readings.

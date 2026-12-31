@@ -53,6 +53,10 @@ All visual readings were performed by AI vision sessions (no human eye-check yet
 - `00122–00123` (`L43`) - read: `563?`, `3?`, `13?`, `570`, `359`, `330`, `333?`, `?51`, `16?`, `??`, `6?9`; checked: image (`00110–00112`, `00125r`), transcription, decode; clear copies settle every word (*soutien*, *liebe*, *begierde*, *propension*, *hohen*, *meines*, *liebden*, *interesse*, *appuy*, *affection*), while all 15 affected words remain bracketed in `reading_june1719_de.md`
 - `00133–00136` (`L46`) - read: `124?` (`00133_6`, intact `124` on duplicate `00139`), `80?` (repeated line `00134_V3`), `13?`, `5?`, `#??`, `#464`, `#137?`; checked: image (`00137–00138`), transcription, decode; clear copy settles *General Adjutanten Sicre*, *erreichung*, *des*, *Mayestat*, *Festsetzung*, *dieselbe*, with every non-exact word bracketed in `reading_june1719_de.md`
 
+## Count with the clear copies (30 December 2026, Brice Dudout's agents)
+
+A word that stands in a clear copy of the same message counts as read (Daniel Bourdeau, issue #4889). From the files of this folder, images not opened: `L46` 200/204 (98.0%; 185 by the number key alone), `L41` 200/212 (94.3%; 196), `L43` 42/47 (89.4%; 32), `L44` 102/146 (69.9%; no change), `L42` 42/43 (no change); all five 586/652 (89.9%; 557). The brackets in the readings are unchanged. Rule, one row for each word, and doubts: [dudout/count-3012](dudout/count-3012/README.md).
+
 ## Remaining gaps
 
 - ink-damaged `?`/`??` tokens and minor transcription variants on `00117–00118` (`L44`), `00122–00123` (`L43`), and `00136` (`L46`), plus unvalued code `76` in `L41` (`00098_H14`) - blocker: illegible; heavily affected by ink bleed-through on the duplicate sheets (`00117–00118`, `00122–00123`); re-transcribing the cleaner triplicate sheets (`00127–00131`, `00139–00142`) may recover many of these damaged tokens cleanly

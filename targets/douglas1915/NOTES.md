@@ -41,10 +41,10 @@ On 21 July 1915 Douglas submitted four outgoing cables in Veracruz cleared by Ge
 
 ## Transcription doubts
 
-None. Every cipher letter was checked on high-resolution crops of the CEHM-Carso viewer scans (`1983x873` px and `2010x2252` px). Three minor typing features on `XXI.152.17415.3-4` were verified at zoom and are unambiguous on the scan:
-- `R12` `ycbhmzva`: `z` is cleanly overtyped over a prior keystroke (`z` unambiguous).
-- `R20` `spprvumsbv`: a detached blue speck sits beneath the fifth letter `v`; comparison with the final `v` and the `y` of `uyzamdvrsbmyz` directly below confirms `v` (`appreciate`).
-- `R34` `uyzuvzbrsbv` and `R36` `rvuygzmbmyz`: slight double strikes on `z` and `m` resolve cleanly to `z` (`concentrate`) and `m` (`recognition`).
+No doubt is left open. Every cipher letter was checked on high-resolution crops of the CEHM-Carso viewer scans (`1983x873` px and `2010x2252` px). Three minor typing features on `XXI.152.17415.3-4` were checked at zoom:
+- `R12` `ycbhmzva` - read: `outlines`; checked: enlarged image, decode; `z` is overtyped over a prior keystroke.
+- `R20` `spprvumsbv` - read: `appreciate`; checked: enlarged image, decode; a detached blue speck sits beneath the fifth letter `v`; comparison with the final `v` and the `y` of `uyzamdvrsbmyz` directly below confirms `v` (`appreciate`).
+- `R34` `uyzuvzbrsbv` and `R36` `rvuygzmbmyz` - read: `concentrate`, `recognition`; checked: enlarged image, decode; slight double strikes on `z` and `m` resolve cleanly to `z` (`concentrate`) and `m` (`recognition`).
 
 ## Remaining gaps
 

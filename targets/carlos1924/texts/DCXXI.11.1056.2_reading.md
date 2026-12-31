@@ -6,7 +6,7 @@
 |---|---|---|---|
 | p1.01 | Los amigos | ⟦jose mariscal⟧ | muy afligido por |
 | p1.02 | Vd.le ha encomendado | ⟦ernesto zorrilla⟧ | J.M |
-| p1.03 | J.M | ⟦galvez⟧ | y Martin |
+| p1.03 | J.M | ⟦{galvvz/galvez}⟧ | y Martin |
 | p1.04 | y Martin | ⟦aguirre⟧ | (él que se suscribió |
 | p1.05 | El General D | ⟦gilberto marquez⟧ | que sale en estos |
 | p1.06 | para la costa | ⟦de oaxaca⟧ | le saluda afectuosamente |

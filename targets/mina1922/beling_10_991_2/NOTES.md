@@ -4,7 +4,7 @@ Status: **read in part** (`23` of `28` cipher words exact = **`82.1%`**; `162/16
 
 - **Archive:** Centro de Estudios de Historia de México Carso (CEHM-Carso), Mexico City, Fondo DCXXI (Archivo de Félix Díaz), `DCXXI.10.991.2`, pp. 1–2 (complete, signed `J. Espinosa` on p. 2).
 - **Catalogue Lead:** Closes open Catalogue Lead **`#12922`** (*"Félix Díaz papers: letter to Richard Williams, 4 January 1924, letters and figures mixed ('35-1-A-15-...'), Not attempted"*).
-- **Bare ciphertext:** Unlike the four later letters in `targets/mina1922/espinosa_letters_1924-1925`, both pages of `DCXXI.10.991.2` carry **no marginal glosses and no period decipherment**. This is an independent first reading of the letter using the published `targets/mina1922` key unchanged.
+- **Bare ciphertext:** Unlike the four later letters in `targets/mina1922/espinosa_letters_1924-1925`, both pages of `DCXXI.10.991.2` carry **no marginal glosses and no period decipherment**. This applies the published `targets/mina1922` key (`agp1p7`, PR #2860; `first_break: false`) unchanged to transcribe and read `DCXXI.10.991.2` for the first time in the repository.
 
 [Transcription](transcription.txt) · [key](key.tsv) · [decryption](decryption.txt) · [reading](reading.md) · [English](translation.md) · [sources](sources.tsv) · [control](control.py)
 

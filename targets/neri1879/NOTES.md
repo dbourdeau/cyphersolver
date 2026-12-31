@@ -120,3 +120,96 @@ In brackets what the key gives:
 ## Credit
 
 tox5tox5, with Claude (issues #4377 and #4986, CC BY 4.0). English texts of the fourteen telegrams and counts: the review (AI agent). The letter table was first found by Brice Dudout (PR #3337) and proved by Tarruck Wheeler (issue #3623), for reyes1901.
+
+## 20 more telegrams (issues #5408 and #5409, Tarruck Wheeler (github.com/Tarrucks))
+
+The published key gives them, from October 1878 on. By the contributor 30 values that rested on the letters of 1901 alone now stand under clear copies of 1879. 70 and 80 stand for *r* once each; they are not added to the key. F. Ogarrio at Chilpancingo used the key too (April to July 1879). By the contributor three of the four telegrams of exp. 11677 (all but that of 20 October 1878) were decoded before their clear copies were opened.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [11678 p. 4](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=4) | Canuto A. Neri | Chilpancingo, 1879-01-10 | p. 4 | 61 | 10 | 7 | 3 | 0 |
+| [11678 p. 55](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=55) | Canuto A. Neri | Chilpancingo, 1879-01-30 | p. 56 | 20 | 4 | 4 | 0 | 0 |
+| [11678 p. 58](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=58) | Canuto A. Neri | Chilpancingo, 1879-01-31 | p. 59 | 320 | 50 | 44 | 6 | 0 |
+| [11678 p. 72](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=72) | Canuto A. Neri | Chilpancingo, 1879-02-08 | p. 72 | 61 | 9 | 8 | 1 | 0 |
+| [11678 pp. 79-80](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=79) | Canuto A. Neri | Chilpancingo, 1879-02-12 | p. 81 | 139 | 21 | 16 | 5 | 0 |
+| [11678 p. 101](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=101) | Canuto A. Neri | Chilpancingo, 1879-03-22 | p. 104 | 172 | 28 | 25 | 3 | 0 |
+| [11678 p. 103](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=103) | Canuto A. Neri | Chilpancingo, 1879-03-25 | p. 105 | 113 | 20 | 20 | 0 | 0 |
+| [11678 p. 110](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=110) | Canuto A. Neri | Chilpancingo, 1879-03-27 | p. 112 | 99 | 14 | 11 | 3 | 0 |
+| [11678 p. 144](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=144) | F. Ogarrio | Chilpancingo, 1879-04-21 | p. 146 | 89 | 15 | 9 | 6 | 0 |
+| [11678 pp. 150, 148, 149](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=150) | F. Ogarrio | Chilpancingo, 1879-04-28 | pp. 151-152 | 256 | 45 | 33 | 12 | 0 |
+| [11678 p. 154](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=154) | F. Ogarrio | Chilpancingo, 1879-05-07 | p. 155 | 48 | 9 | 9 | 0 | 0 |
+| [11678 pp. 187-191](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=187) | Canuto A. Neri | Chilpancingo, 1879-06-17 | pp. 192-193 | 828 | 148 | 122 | 25 | 1 |
+| [11678 p. 249](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=249) | F. Ogarrio | Chilpancingo, 1879-07-03 | p. 247 | 77 | 13 | 11 | 2 | 0 |
+| [11678 p. 265](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=265) | F. Ogarrio | Chilpancingo, 1879-07-17 | p. 266 | 178 | 34 | 27 | 6 | 1 |
+| [11678 p. 288](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=288) | Canuto A. Neri | Iguala, 1879-09-08 | p. 290 | 95 | 14 | 13 | 1 | 0 |
+| [11678 p. 296](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11678.pdf#page=296) | Canuto A. Neri | Iguala, 1879-09-15 | p. 297 | 35 | 5 | 2 | 3 | 0 |
+| [11677 p. 55](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11677.pdf#page=55) | Canuto A. Neri | Chilpancingo, 1878-10-20 | p. 58 | 107 | 20 | 16 | 4 | 0 |
+| [11677 p. 62](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11677.pdf#page=62) | Canuto A. Neri | Chilpancingo, 1878-10-30 | p. 63 | 63 | 11 | 9 | 2 | 0 |
+| [11677 p. 104](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11677.pdf#page=104) | Canuto A. Neri | Chilpancingo, 1878-12-04 | p. 106 | 273 | 48 | 45 | 3 | 0 |
+| [11677 p. 107](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_11677.pdf#page=107) | Canuto A. Neri | Chilpancingo, 1878-12-05 | p. 108 | 47 | 7 | 5 | 2 | 0 |
+
+Together: 3081 numbers, 525 cipher words, 436 from the key, 87 more from the clear copies, 2 not settled.
+
+Files: [reading](reading_11677-78.md) · [English](translation_11677-78.md) · [word by word](words_11677-78.tsv) · [check](decode_11677-78.py)
+
+Words with a slip (the word, and in brackets what the key gives):
+
+- 11678 p. 4: *dicto* (dictr), *providencias* (providexcias), *aprehension* (aprehexsion)
+- 11678 p. 58: *prepararse* (preparhrse), *diego* (diegg), *instrucciones* (instruccines), *el* (et), *asunto* (asvnto), *hombres* (hompres)
+- 11678 p. 72: *aprehension* (aprehencion)
+- 11678 pp. 79-80: *coyuca* (cpyuca), *desembarcado* (desenbarcado), *uerra* (uerr), *desembarque* (descnbarque), *autoridades* (auuoridades)
+- 11678 p. 101: *fusilar* (fucilar), *promovedores* (qromovedores), *complices* (complijes)
+- 11678 p. 110: *distrito* (distjito), *obrado* (oirado), *imparcialidad* (impircialidad)
+- 11678 p. 144: *tixtla* (tiztla), *saldra* (aaldra), *chilapa* (dhilapa), *seguramente* (seguramenta), *gobernador* (grbernador), *gral* (baell)
+- 11678 pp. 150, 148, 149: *sublevacion* (sublevkcion), *comunico* (conico), *precaucion* (pllecaucfn), *piquetes* (qaquetes), *veintisiete* (xeintisiete), *marcos* (mirco?), *y* (), *otro* (ozro), *pendientes* (pendientek), *evitar* (evita), *digamelo* (digameto), *comprende* (comprenme)
+- 11678 pp. 187-191: *falta* (falte), *completa* (complnta), *las* (lks), *sus* (sxs), *asegurando* (aseguagurando), *estado* (estajo), *sera* (seri), *turbada* (t?rbada), *trastornadores* (trasto?nadores), *escarmentar* (escarmenta?), *falta* (faltg), *dinero* (dinepo), *cuarto* (cuartf), *huitzuco* (huitxuco), *jimenez* (jimenex), *observacion* (ocservacion), *mochitlan* (mochhblan), *fuerza* (fterza), *escuadron* (escuagjon), *vive* (viev), *cuellar* (c?ellall), *el* (i), *estado* (stado), *huitzuco* (huiuzuco), *satisfactorio* (satisfactoriz). Not settled: *mediana* (48 18 18 12 13 57 23 = mddiana)
+- 11678 p. 249: *consiga* (consia), *montañas* (monlañks)
+- 11678 p. 265: *neri* (nirin), *contemporizar* (contemporir), *y* (), *alvarez* (alvare), *anoche* (anochn), *este* (nste). Not settled: *pedir* (37 37 18 22 50 = eedir)
+- 11678 p. 288: *muertos* (luertos)
+- 11678 p. 296: *individuo* (indgviduo), *siguiera* (aigvieri), *registrado* (regisbrado)
+- 11677 p. 55: *calderas* (caldera), *cuarto* (cuara), *apoyo* (poyo), *marchen* (marcdn)
+- 11677 p. 62: *pronunciado* (proxunciado), *contra* (contr)
+- 11677 p. 104: *chilapa* (cilapa), *escandalo* (escandolo), *un* (lln)
+- 11677 p. 107: *como* (comr), *cuarenta* (cuareta)
+
+Checks:
+
+- The key was run over all the signs by script (decode_11677-78.py --check): the counts are in the table.
+- Compared with the public scans in the review by an AI agent: 11678 pp. 187-191 (first sheet (p. 187)). They agree.
+- The other sheets were not compared with the scans in the review.
+- No person has checked the images or the texts.
+- A short web search on 30 December 2026 found no print of these telegrams. The printed Archivo del General Porfirio Díaz, DECODE and the book of Roberto Narváez (2019) were not searched.
+
+Gaps of these telegrams:
+
+- 11678 pp. 187-191: 1 of 148 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+- 11678 p. 265: 1 of 34 words not settled - blocker: no-key-material; the clear copy of the time has a blank here or does not settle them.
+
+Credit: Tarruck Wheeler (github.com/Tarrucks), with Claude (Anthropic) (issue #5408 and #5409): the find, the copies and the readings.
+
+## Two more telegrams, Reyes 1881 and Carbó 1882 (issue #5638)
+
+Added on 31 December 2026 from issue #5638 (tox5tox5, with Claude, CC BY 4.0). [Reading](reading_12149-50.md) · [English](translation_12149-50.md) · [numbers](transcription_12149-50.txt) · [word by word](words_12149-50.tsv) · [check](decode_12149-50.py)
+
+The table gives both without a new cell. Four of the eight slips are a 6 written for an 8 (46, 66 for 48, 68; 96 for 98). The figures are clear on the forms, so the slips were made before or during sending. Reyes put into cipher only the seven words about the charge made against him.
+
+| page | sender | place, date | clear copy | numbers | cipher words | from the key | from the clear copy | not settled |
+|---|---|---|---|---|---|---|---|---|
+| [12149 pp. 205-206, 209-210](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12149.pdf#page=205) | Bernardo Reyes | Mazatlán, 1881-09-20 | p. 211 (the part in cipher) | 27 | 7 | 3 | 4 | 0 |
+| [12150 pp. 34-35](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_12150.pdf#page=34) | José G. Carbó | Mazatlán, 1882-08-03 | p. 36 | 123 | 24 | 19 | 5 | 0 |
+
+Together: 150 numbers, 31 cipher words, 22 from the key, 9 more from the clear copies, 0 not settled.
+
+Words that the key does not give exactly (in brackets what the key gives):
+
+- 12149 pp. 205-206, 209-210: *me* (pe), *releve* (repeve), *grave* (gra?e), *hecho* (hacho)
+- 12150 pp. 34-35: *regimiento* (recimiento), *mas* (pas), *fuerza* (fterza), *que* (qu), *regimiento* (regipiento)
+
+Checks:
+
+- The key was run over all the signs by script (decode_12149-50.py --check): the counts are in the table.
+- 12149 pp. 205-206, 209-210: compared with the scan in the review by an AI agent: the cipher on p. 210 and the clear copy. Clear copy: p. 211 (the part in cipher).
+- 12150 pp. 34-35: compared with the scan in the review by an AI agent: both pages and the clear copy. Clear copy: p. 36.
+- No person has checked the images or the texts. The printed literature and DECODE were not searched.
+
+Credit: tox5tox5, with Claude (Anthropic) (issue #5638): the find, the copies and the readings. Images: AHSEDENA, Memórica México (linked, not copied).

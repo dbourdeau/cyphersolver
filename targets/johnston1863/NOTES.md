@@ -150,3 +150,12 @@ clerk's slips; we found no source that names the key for it.
 - `decryption.txt`: line-by-line decryption; `reading.md`: the telegram as sentences.
 - `key.md`: the key and the slips; `check.py`, `check_output.txt`: decryption, key stream and controls.
 - No images are kept here; they are on the NARA catalogue page.
+
+## 30 Dec 2026: Seven NARA RG 109 telegrams in MANCHESTERBLUFF — Pemberton and Buckner (Andrew Beling, with AI agents)
+
+Folder [`addition_2026-12-30/`](addition_2026-12-30/README.md). Method: **read with known key** (`MANCHESTERBLUFF`, offset 0).
+
+- **Five Pemberton Vicksburg campaign telegrams (`addition_2026-12-30/pemberton/`, NARA RG 109 Ch. II Vols. 57 & 60, Feb-Apr 1863):** **54 of 61 cipher words (88.5%)** under the strict rule (a word with a corrected letter is a hole unless a clear copy gives it): `57-0241` to Gardner (18/18, *OR* I/15 p. 999), `60-0073a` to Stevenson (11/11, *OR* I/24/3 p. 713), **`60-0073b` to Loring (3 Apr, no clear copy: 8/13 = 61.5%, 5 holes, `read in part`)**, **`60-0106` to Stevenson (11 Apr, no clear copy: 5/7 = 71.4%, 2 holes, `read` by short-text floor)**, and `60-0132` to Johnston (12/12, *OR* I/24/3 p. 756 + MS foot note). **"First break" is meant for `60-0073b` and `60-0106` only.** All 61 words are understood in context (`python3 targets/johnston1863/addition_2026-12-30/pemberton/decode.py --check`; `control.py` `z = 19.48`, `0/2000`).
+- **Two Buckner East Tennessee telegrams (`addition_2026-12-30/buckner/`, NARA RG 109 Ch. II Vol. 235, frames 0067 & 0089, Jun-Jul 1863):** `235-0067` (11/12, 1 hole for 4-letter raw key-echo `UFFM`, `read` by short-text floor) and `235-0089` (13/13, `read`). Both clear texts are already printed in *OR* Ser. I Vol. 23 Pt. 2 (pp. 885-886, 906) without noting the cipher or keyword (`python3 targets/johnston1863/addition_2026-12-30/buckner/decode.py --check`; `control.py` `z = 16.50`, `0/2000`).
+- **Remaining gaps (30 Dec 2026):** 5 corrected-letter holes in `60-0073b`, 2 in `60-0106`, and raw key-echo `UFFM` in `235-0067` (blocker: `needs-physical-access`, receiving-office sheets needed); no person has checked the NARA scans yet (`needs-human-review`).
+

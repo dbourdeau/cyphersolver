@@ -41,7 +41,7 @@
   },
   {
    "id": "DCXXI.9.858.1",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.9.858.1",
    "date": "22 May [1923]",
    "year": 1923,
@@ -118,7 +118,7 @@
    "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
   ],
   "first_date": "2026-12-28",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -161,23 +161,29 @@
    "kind": "verification",
    "what": "Second blind copy: 1217 signs, one disagreement (T for our F in Miranda); the second copy is right.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Recount under issue #4889. The 21 holes and the rule were hashed, then aligned with the period slips: 15 count. DCXXI.8.791.1 86 to 93 of 98, DCXXI.9.858.1 108 to 116 of 117. Of 20 clean words drawn at random, 20 are the same on the slips. By a Claude agent, not blind; no second reader.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Found by eye on one letter, tested frozen on the other; the same alphabet was already in research/hunt_2026-12-23/mexico5. Not counted as read: 194 of 215 words are clean, under the bar of 95%.",
+  "method_basis": "Found by eye on one letter, tested frozen on the other; the same alphabet was already in research/hunt_2026-12-23/mexico5. The key alone gives 194 of 215 words, under the bar of 95%.",
   "key_evidence": "Held-out pages of DCXXI.9.858.1; the period slips.",
   "first_break": false,
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.902,
+  "fraction_read": 0.972,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "194 clean cipher words of 215 (decrypt.py)",
+  "fraction_read_source": "209 of 215 cipher words: 194 from the key alone (decrypt.py, 0.902), 15 from the period slips filed with the letters (issue #4889; dudout/count-3012/)",
   "verification": [
    "matched control",
    "contemporary decipherment"
@@ -227,6 +233,16 @@
     "detail": "Cipher and slip differ."
    },
    {
+    "item": "diviciones se (DCXXI.8.791.1, p2.03)",
+    "blocker": "no-key-material",
+    "detail": "Perhaps divisiones de; the slip leaves out the first word."
+   },
+   {
+    "item": "comunidaciones (DCXXI.8.791.1, p2.02) and compajias (DCXXI.9.858.1, p1.17)",
+    "blocker": "workable",
+    "detail": "The slips have Comunicaciones, without the next cipher word, and the short form Cias; not counted, for the maintainer to judge."
+   },
+   {
     "item": "no check by a person",
     "blocker": "workable",
     "detail": "An AI reviewer graded the texts B and A (PR #4621); no person has checked them."
@@ -242,13 +258,13 @@
     "translation": "texts/DCXXI.8.791.1_translation.md",
     "language": "es",
     "state": "decoded, not read",
-    "read_share": 0.878,
+    "read_share": 0.949,
     "cipher_words": 98,
-    "holes": 12,
+    "holes": 5,
     "cipher_markup": "⟦⟧",
     "reading_review": {"grade": "B", "by": "PR review of #4621 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "86 of 98 cipher words clean. Single names and short phrases that fit the clear text around them and the slips of 1923; two places stay open (Carsnas, Perez). The scan was not opened."},
     "summary": "A plan for a rising with Félix Díaz as chief: the oil region, the communications of the capital, Tampico.",
-    "note": "Deciphered at the time (period_slips.tsv)."
+    "note": "Deciphered at the time (period_slips.tsv). 86 of 98 cipher words from the key alone, 7 more from the period slips."
    },
    {
     "doc": "DCXXI.9.858.1",
@@ -258,14 +274,14 @@
     "reading": "texts/DCXXI.9.858.1_reading.md",
     "translation": "texts/DCXXI.9.858.1_translation.md",
     "language": "es",
-    "state": "decoded, not read",
-    "read_share": 0.923,
+    "state": "read",
+    "read_share": 0.991,
     "cipher_words": 117,
-    "holes": 9,
+    "holes": 1,
     "cipher_markup": "⟦⟧",
     "reading_review": {"grade": "A", "by": "PR review of #4621 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-28", "note": "108 of 117 cipher words clean. Whole clauses in Spanish that join the clear text; the nine holes are typing slips with a clear sense. Agrees with the slips of 1923. The scan was not opened."},
     "summary": "The writer reports a bomb at the American Embassy and speaks of plans in the capital and in Tampico.",
-    "note": "Deciphered at the time (period_slips.tsv)."
+    "note": "Deciphered at the time (period_slips.tsv). 108 of 117 cipher words from the key alone, 8 more from the period slips."
    }
   ],
   "notes": "No image in the repository; the scans are linked. The reading reviews are by the review of PR #4621."

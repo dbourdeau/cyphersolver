@@ -617,7 +617,7 @@
    "key recovered"
   ],
   "class": "read in part",
-  "fraction_read": 0.889,
+  "fraction_read": 0.893,
   "grades": "unknown",
   "verification": [
    "historical consistency",
@@ -674,11 +674,12 @@
      "note": "v5 check 23 Oct 2026 (1754-56 French: plain share is a bar too): the sweep scored read/R1958.txt whole, its heading line, the English summaries of the clear passages and the key notes included (plain 0.542, explicit 0.875). The French cipher text written out alone, read/R1958_reading.md: plain 0.647 (11/17), explicit 0.882 (15/17); the misses are names (Yorke, Fleming), period forms (sisteme, anticontinentistes) and one run of seven unread groups. Keeps read."
     },
     "reading": "read/R1958_reading.md",
-    "state": "read in part",
+    "state": "read",
+    "note": "30 Dec 2026: 182 of 190, 8 holes, by the key alone after a look at the DECODE images (image_check_2026-12-30/).",
     "translation": "read/R1958_en.md",
-    "read_share": 0.922,
-    "cipher_words": 193,
-    "holes": 15
+    "read_share": 0.9579,
+    "cipher_words": 190,
+    "holes": 8
    },
    {
     "doc": "R2079",
@@ -763,7 +764,7 @@
     "state": "read in part"
    },
    {
-    "doc": "R2082",
+    "doc": "R2082", "reading_review": {"grade": "B", "by": "PR review of #5470 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "I read the whole letter: coherent diplomatic French on the augmentation of the troops and the court of France. 138 of 144 cipher words. The sigla for persons and courts are clear signs, identified from context only."},
     "label": "R2082, 15 Aug 1755",
     "transcription": "cipher/R2082.txt",
     "decryption": [
@@ -774,10 +775,11 @@
     "language": "fr",
     "reading": "read/R2082_reading.md",
     "translation": "read/R2082_en.md",
-    "read_share": 0.925,
-    "cipher_words": 146,
-    "holes": 11,
-    "state": "read in part"
+    "read_share": 0.9583,
+    "cipher_words": 144,
+    "holes": 6,
+    "state": "read",
+    "note": "30 Dec 2026: 138 of 144, 6 holes, by the key alone after a look at the DECODE images (image_check_2026-12-30/)."
    },
    {
     "doc": "R1044",
@@ -791,10 +793,11 @@
     "language": "fr",
     "reading": "read/R1044_reading.md",
     "translation": "read/R1044_en.md",
-    "read_share": 0.942,
-    "cipher_words": 223,
-    "holes": 13,
+    "read_share": 0.947,
+    "cipher_words": 227,
+    "holes": 12,
     "state": "read in part",
+    "note": "30 Dec 2026: 215 of 227, 12 holes, by the key alone after a look at the DECODE images (image_check_2026-12-30/).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2838 (AI agent, for the maintainers); not a person",
@@ -861,7 +864,7 @@
   ],
   "key_file": "key.json",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Round 30, 20 Dec 2026: strict read-bar count (research/reading_audit/v10_relabel.measure_text) over the cipher words of all ten readings read/R*_reading.md: 2638 of 2969 words read (0.889); clear text in the copies marked ⟨ ⟩ and left out. Before this round: 0.81 = groups in the nine letters then counted (6,891 of 8,512); the same strict count over those nine letters gave 2,089 of 2,401 (0.870) and R1954 was not counted.",
+  "fraction_read_source": "2,650 of 2,968 cipher words over ten letters after the image check of 30 Dec 2026 (image_check_2026-12-30/: R1044 215 of 227, R2082 138 of 144, R1958 182 of 190, R1959 no change). Before it: Round 30, 20 Dec 2026: strict read-bar count (research/reading_audit/v10_relabel.measure_text) over the cipher words of all ten readings read/R*_reading.md: 2638 of 2969 words read (0.889); clear text in the copies marked ⟨ ⟩ and left out. Before this round: 0.81 = groups in the nine letters then counted (6,891 of 8,512); the same strict count over those nine letters gave 2,089 of 2,401 (0.870) and R1954 was not counted.",
   "gaps": [
    {
     "item": "Marked words in all ten readings (331 holes of 2,969 cipher words): mostly a figure taken for its look-alike (41/71, 09/69, 14/44, 1/7, 0/6) or a group miscopied, plus reader-supplied letters",

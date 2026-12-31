@@ -1,6 +1,6 @@
 # Rubio Navarrete to Joaquín Téllez, 14 and 15 October 1913: two federal telegrams in the División del Bravo syllabary (CEHM DLXXIII)
 
-Status: in progress. Read in part: the telegram of 14 October. The telegram of 15 October is decoded, not read (its runs stand alone, because most of the clear words between them are not transcribed yet). (Strict outside-source count under `unified_bravo_key.tsv`, 99 outside-sourced entries: 14 Oct **12 of 16** sure cipher words = **75.0%**; 15 Oct **19 of 30** = **63.3%**; combined **31 of 46** = **67.4%**, or **30 of 46** = **65.2%** excluding the single Zacatecas-only entry `206 = noticia`). Catalogue 1468.
+Status: read. 14 October: 14 of 16 cipher words exact, two holes (rule for short texts). 15 October: 30 of 30, 21 from the key and 9 more from a clear draft of the time ([edition of 30 December 2026](herrington_2026-12/reading.md), section "30 December 2026" below; [page](../../docs/tellez1913.html)). The counts that follow are those of 25 December: read in part: the telegram of 14 October. The telegram of 15 October is decoded, not read (its runs stand alone, because most of the clear words between them are not transcribed yet). (Strict outside-source count under `unified_bravo_key.tsv`, 99 outside-sourced entries: 14 Oct **12 of 16** sure cipher words = **75.0%**; 15 Oct **19 of 30** = **63.3%**; combined **31 of 46** = **67.4%**, or **30 of 46** = **65.2%** excluding the single Zacatecas-only entry `206 = noticia`). Catalogue 1468.
 
 Original target contributed by Andrew Beling (`ajbeling`), with AI agents, 18–22 Nov 2026; sibling runs and 24 proposed values contributed by Vincent Johansson (`OrjanLax345`, PRs #2700 and #2740, Dec 2026); outside-source provenance audit, strict recount, permutation test, and mechanical replay added by Feng-Yi Wang (`agp1p7`, 25 Dec 2026).
 
@@ -157,6 +157,12 @@ Rubio Navarrete. It prints the Carranza-Madero train telegrams of 3–4 Feb 1913
 
 ## Transcription doubts
 
+- 14 Oct, line 1, last group - read: 143; checked: image, decode; was open until 30 December 2026.
+- 15 Oct, six places open until 30 December 2026 - read: 148, 141, 5 33, clear word yo, 69; checked: image, decode, clear copy (draft 1.28.4-23, page 2).
+- slips 74, 69, 39, 32, 25, 78 and 148 - read: as written; checked: image (30 December 2026, both telegrams), decode, clear copy for the 15 October telegram; they are the clerk's.
+
+## Doubts as they stood on 25 December 2026
+
 - 14 Oct, line 1, last group (`repa[?]cion`) — read: `?` (`143` or `123` under the watermark); blind visual reading `october14.txt` and Apple Vision disagree; kept as `?`.
 - 15 Oct, six positions (`oct15_boundaries.tsv`, `oct15_visual1_ambiguities.txt`) — read: `?`; two blind readers disagree or flag a cut digit; kept as `?`.
 - 15 Oct, sheet 2, line 3, the sign after `203` (`marcha[?]`) — read: `?` (group `40` for both blind readers); scan shows `203 yo- Con` with a descending stroke like `y`, probably clear *yo* (issue #2634); kept as `?` until verified by a person.
@@ -164,6 +170,10 @@ Rubio Navarrete. It prints the Carranza-Madero train telegrams of 3–4 Feb 1913
 - Five clerk/encoding slips in `oct14.runs` and `oct15.runs` (`74 = do` for `72 = de`, `69 = con` in `conpletamente`, `39 = u` for `30 = o` in `pr[u]pi[u]`/`R[u]dríguez`, `25 = ll` for `23 = l` in `imposib[ll]e`, `78 = en` in `enpleada`) are preserved verbatim in `decryption_oct14_2026-12-25.txt`/`decryption_oct15_2026-12-25.txt` and counted as holes.
 
 ## Remaining gaps
+
+- 14 October: 74 (do) where *de* is wanted, and 69 (con) in *completamente* - blocker: no-key-material (slips of the clerk; no clear copy of these words is known).
+
+Gaps as they stood on 25 December 2026, all others closed since:
 
 - **14 Oct, 4 of 16 cipher words** (`d[o→e]`, `repa[?]ción`, `[con→com]pletamente`, `destru[i]da`): 1 illegible `?` under watermark (`blocker: illegible`), 2 clerk slips (`do`/`con`), and 1 target-only letter code (`20 = i`, lacking an outside source).
 - **15 Oct, 11 of 30 cipher words** (`destru[i]da`, `pr[u→o]pi[u→o]`, `R[u→o][d]r[i]guez`, `La[?]do`, `imposib[ll→l]e`, `[?]do`, `mani[p→o]br[??]`, `[en→em]pleada`, `marcha[?]`, `au[x][i]lio`, `re[?]strución`): 6 illegible `?` positions in the blind two-reader consensus (`blocker: illegible`), 4 clerk/handwriting slips (`39 = u` for `30 = o`, `25 = ll` for `23 = l`, `32 = p` for `30 = o`, `78 = en` for `em`), and 3 target-only letter codes (`13 = d`, `20 = i`, `42 = x`) lacking an outside source.
@@ -176,3 +186,42 @@ Rubio Navarrete. It prints the Carranza-Madero train telegrams of 3–4 Feb 1913
 - [x] print: Narváez 2015, 2025, and 2019 (chapters VII–XI and index) checked; no reading.
 - [x] key-rebuild: frozen holdout tests (`rerun_tests.py`: 999/1,000 on 14 Oct, 1,000/1,000 on 15 Oct) plus 5,000-trial value-permutation test on the 99-entry outside-sourced table (`control.py`: `z = +5.21` primary, `z = +2.73` siblings).
 - [x] retry: verified mechanical replay (`docs/_replay.py --check`, `0.0%` unmarked) and preserved Andrew Beling's November 2026 files verbatim.
+
+## Readings on ww1ciphers.com, from George Lasry's list of 30 December 2026
+
+George Lasry reads these messages further than this target does, or where it had no reading. At his request his readings and credit lines are copied into [ww1ciphers_lasry.md](ww1ciphers_lasry.md); profile.json credits him. Our own counts (fraction_read) are of our reading and are not raised by his.
+
+- CEHM, DLXXIII.1.29.12-30, 1913 (file): https://www.ww1ciphers.com/m/3444 (Groups read: site 35 of 35; Cyphersolver 0 read (decoding runs used as key evidence)). Credit asked: Modern decryption by George Lasry, December 2026, with the list of Andrew Beling (Cyphersolver, November 2026), Vincent Johansson and Feng-Yi Wang (Cyphersolver, December 2026)
+- CEHM, DLXXIII.1.32.3-41, 8 October 1913: https://www.ww1ciphers.com/m/3449 (Groups read: site 114 of 118; Cyphersolver 0 read (decoding runs used as key evidence)). Credit asked: Modern decryption by George Lasry, December 2026, with the list of Andrew Beling (Cyphersolver, November 2026), Vincent Johansson and Feng-Yi Wang (Cyphersolver, December 2026)
+- CEHM, DLXXIII.1.30.17-49, 19 July 1913: https://www.ww1ciphers.com/m/3446 (Groups read: site 86 of 88; Cyphersolver 0 read (contemporary glosses only)). Credit asked: Modern decryption by George Lasry, December 2026, with the list of Andrew Beling (Cyphersolver, November 2026), Vincent Johansson and Feng-Yi Wang (Cyphersolver, December 2026)
+
+## 30 December 2026: both telegrams read (issue #5250, Oakly Herrington)
+
+Oakly Herrington, with Claude, found that the struck-out pencil draft DLXXIII.1.28.4-23, page 2, is the telegram of 15 October in clear. The project's hunt
+of 23 December had noted the same draft (`research/hunt_2026-12-23/cehm4/attach.json`), but nobody had used it here. It gives:
+
+- an outside source for `13 = d`, `20 = i` and `42 = x`, the three values that were left out on 25 December;
+- a check of `206 = noticia`; where the telegram has `215` (rebeldes) the draft has *enemigo*;
+- the words in which the clerk slipped.
+
+The six open places of the 15 October telegram read on the scan as 148, 141, 5 33, nothing (203 is followed by the clear word *yo*) and 69. An AI reviewer looked
+at the two sheets and agrees. The same reviewer reads the open number in line 1 of the 14 October telegram as 143 (*ra*), so *reparación* is exact there.
+The hunt of 23 December reads page 1 of the draft as the wording of part of the 14 October telegram, with *desvíos* over 72 34 170 34 (*desvías* by the table).
+The review did not look at that page again.
+
+The new edition is in [herrington_2026-12](herrington_2026-12/): [transcription](herrington_2026-12/transcription.txt), [key](herrington_2026-12/key.tsv) (99 + 3 values),
+[words](herrington_2026-12/words.tsv), [output](herrington_2026-12/decryption.txt), [reading](herrington_2026-12/reading.md), [English](herrington_2026-12/translation.md).
+`replay.py` at the top of the folder now runs this edition. The files of November and of 25 December are unchanged; the checksums of 25 December for
+NOTES.md, profile.json and the replay files no longer hold.
+
+| telegram | numbers | cipher words | from the key | more from the draft | holes |
+|---|---|---|---|---|---|
+| 14 October | 53 | 16 | 13 | 1 | 2 |
+| 15 October | 103 | 30 | 21 | 9 | 0 |
+
+The words that count from the draft: *propio, Rodríguez, Laredo, imposible, maniobrar, empleada, reconstrucción* (slips), *marche* twice (203 stands for the verb), *desvíos*.
+By the contributor's report the best of 2,000 shuffled tables misses 126 of 195 letters; the table misses 7. No person has checked the scans or the texts.
+
+## Verification of George Lasry's readings (30 December 2026)
+
+His three messages (1.29.12-30, m/3444; 1.32.3-41 of 8 Oct, m/3449; 1.30.17-49 of 19 July, m/3446) were checked group by group against unified_bravo_key.tsv and our run files (lasry_verification.tsv, lasry_verification.md). 216 of his 221 group values are those of our key and none contradicts it; five are new one-off values (191 coronel, 237 seis, 167 ve, 193 ya, 13 d), plausible only. 13 = d does not give the 15 October gap an outside source: in his own 8 Oct reading it stands in *re(or)ganizaran*. The three messages are outside sources of the key, not counted texts, so they do not change fraction_read (0.6739 when they were checked; the same-day additions of issue #5250, above, changed it). Adding them as texts would be circular for the July draft and the 8 Oct sheets; left to the maintainer.

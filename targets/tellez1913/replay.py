@@ -1,87 +1,27 @@
-"""Mechanical replay for tellez1913 (oct14.runs + oct15.runs under 99-entry outside-sourced unified_bravo_key.tsv)."""
-from pathlib import Path
+"""Key replay for tellez1913 (edition of 30 December 2026, folder herrington_2026-12): key.tsv over transcription.txt (word division of words.tsv), compared with reading.md (docs/_replay.py).
+In reading.md ° marks a word whose numbers do not give it exactly; the replay treats it as marked, like [ ]."""
+import re
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "herrington_2026-12"))
+from decode import KEY, docs, rows, text
 
-HERE = Path(__file__).resolve().parent
-DIVIDED = False
+DIVIDED = True
 POLYPHONY = {}
-SOURCES = {
-    "key": "unified_bravo_key.tsv",
-    "transcription": "oct14.runs",
-    "reading": "reading_oct14_2026-12-25.md",
-}
-
-OCT14_READ = [
-    "materiald[e]repa[?]cion",
-    "lareparacion",
-    "laredo",
-    "deesaplaza",
-    "trenreparacion",
-    "co[m]pletamentedestru[i]da",
-    "desviasen",
-    "puentes",
-]
-
-OCT15_READ = [
-    "estadestru[i]da",
-    "fuerza",
-    "mande",
-    "relevara",
-    "detenida",
-    "pr[o]pi[o]para",
-    "r[o][d]r[i]guezmarchala[?]dosin",
-    "relevo",
-    "esimposib[l]e",
-    "elementos",
-    "[?]dosin",
-    "mani[o]br[??]",
-    "fuerzae[m]pleada",
-    "amagado",
-    "marcha[?]",
-    "au[x][i]lio",
-    "fuerzas",
-    "rebeldes",
-    "re[?]strucion",
-    "temo",
-    "sinnoticias",
-]
-
-
-def load_key():
-    mp = {}
-    for ln in (HERE / "unified_bravo_key.tsv").read_text(encoding="utf-8").splitlines()[1:]:
-        parts = ln.split("\t")
-        if len(parts) >= 2 and parts[0].isdigit():
-            mp[parts[0]] = parts[1].strip()
-    return mp
+SOURCES = {'key': 'herrington_2026-12/key.tsv', 'transcription': 'herrington_2026-12/transcription.txt', 'reading': 'herrington_2026-12/reading.md'}
 
 
 def mechanical():
-    mp = load_key()
-    for prefix, fname in [("oct14", "oct14.runs"), ("oct15", "oct15.runs")]:
-        lines = [ln.strip() for ln in (HERE / fname).read_text(encoding="utf-8").splitlines() if ln.strip()]
-        for idx, ln in enumerate(lines, 1):
-            pairs = []
-            for t in ln.split():
-                pairs.append((t, mp.get(t, "?")))
-            yield f"{prefix}_L{idx:02d}", [pairs]
+    R = rows('words.tsv'); out = []
+    for d in docs():
+        out.append((d, [[(r['cipher'], KEY[r['cipher']])] if r['cipher'] in KEY else [(u, KEY.get(u)) for u in r['cipher'].split()]
+                        for r in R if r['document'] == d]))
+    return out
 
 
 def reading():
-    res = {}
-    for idx, s in enumerate(OCT14_READ, 1):
-        res[f"oct14_L{idx:02d}"] = s
-    for idx, s in enumerate(OCT15_READ, 1):
-        res[f"oct15_L{idx:02d}"] = s
-    return res
-
-
-if __name__ == "__main__":
-    mp = load_key()
-    n_tot, n_map = 0, 0
-    for _, runs in mechanical():
-        for pairs in runs:
-            for c, p in pairs:
-                n_tot += 1
-                if p != "?":
-                    n_map += 1
-    print(f"Replayed {n_tot} groups ({n_map} mapped, {n_tot - n_map} unmapped/illegible '?').")
+    parts = re.split(r'^## .*$', text('reading.md'), flags=re.M)[1:]
+    out = {}
+    for d, p in zip(docs(), parts):
+        s = ' '.join(re.findall(r'[*][*](.*?)[*][*]', p, re.S)).replace('[?]', '[..]')
+        out[d] = re.sub(r'(\S+)°', r'[\1]', s)
+    return out

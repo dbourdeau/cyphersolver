@@ -1,0 +1,223 @@
+{
+ "schema_version": 1,
+ "target": "rotterdam1891",
+ "title": "The 'Aanminnige Bertha!' numeric notice in Rotterdamsch Nieuwsblad (17 November 1891): dotted A=1..Z=26",
+ "documents": [
+  {
+   "id": "1891-11-17",
+   "read": "read",
+   "shelfmark": "Rotterdamsch Nieuwsblad (Rotterdam), Tuesday 17 November 1891, p. 3, headed 'Aanminnige Bertha!', ad no. 7793 30 (KB Delpher ddd:011001419:mpeg21:a0019)",
+   "year": 1891,
+   "date": "17 November 1891",
+   "country": "Netherlands",
+   "route": "Rotterdam newspaper personal advertisement",
+   "language": "Dutch",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment printed with the notice or in Rotterdamsch Nieuwsblad (November 1891 - March 1892) or other KB Delpher newspapers (1891-1893)."
+   },
+   "length": {
+    "tokens": 417,
+    "distinct": 24,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "KB Delpher native page scan ddd:011001419:mpeg21:p003:image (4311x6130 px JP2, sources.tsv)",
+    "image_quality": "good",
+    "notes": "Two AI transcriptions from magnified native scan crops (the second completely blind) agreed on 417 of 417 numeric tokens (100%)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Dotted numeric alphabetical rank substitution (1=a..26=z) with Dutch digraph ij encoded as 25 (y), periods between numerals, spaces between words (with three compositor spacing/wrap glitches), and cleartext header and receipt number.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 24,
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Searched this repository's targets, catalogue, open pull requests, KB Delpher (1891-1893), and the open web on 29 December 2026; no earlier reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and evidence rules (second blind AI transcription, strict counts). AI agents searched KB Delpher, fetched the native scan, transcribed, recovered the key, ran validation and controls, checked and packaged. No person has compared the numerals with the scan yet.",
+  "tools": [
+   "KB Delpher SRU API and resolver",
+   "derive_key.py (this folder)",
+   "decode.py (this folder)",
+   "control.py (this folder)",
+   "docs/_validate.py",
+   "docs/_replay.py"
+  ],
+  "models": [
+   "AI agents (search, native-scan transcription, second blind AI transcription, ciphertext-only key recovery, statistical validation, reading and verification)"
+  ],
+  "first_date": "2026-12-29",
+  "last_date": "2026-12-29"
+ },
+ "solution": [
+  {
+   "date": "2026-12-29",
+   "kind": "literature search",
+   "what": "KB Delpher SRU searches of 1840-1924 Dutch newspaper advertisements for short numeric function-word patterns located the 17 November 1891 'Aanminnige Bertha!' personal advertisement in Rotterdamsch Nieuwsblad.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "transcription",
+   "what": "Native-scan AI transcription and a separate blind AI transcription from magnified crops of the 4311x6130 px JP2 scan agreed on 417 of 417 numeric tokens (100%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "hypothesis",
+   "what": "Exhaustive ciphertext-only search (derive_key.py) over 104 forward, reversed, 25-letter I=J, and no-Q alphabetical numeric encodings using nl-modern order-4 LM automatically recovered standard A=1..Z=26 (25=y=ij).",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "decode.py --check and docs/_replay.py --check confirm 84 of 85 cipher words exact (98.8%; 416 of 417 numeric tokens = 99.8%) under key.tsv with 1 marked digit-transposition slip ([buitenblaadjes]) and 0 unmarked silent differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Statistical validation (docs/_validate.py rotterdam1891, nl-modern): pass (417 tokens, 24 types, score -2.169; random keys -7.135 +/- 0.521, z = +9.5, p = 0.005; shuffled refit -4.415 +/- 0.072, max -4.324, z = +31.4). control.py (5,000 random permutations): obs -2.16929 vs null -7.57747 +/- 0.60890, z = +8.88, p = 0.0.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Exhaustive ciphertext-only search over 104 alphabetical numeric encodings on nl-modern order-4 LM uniquely selects A=1..Z=26 (25=y=ij, -2.16929 nats/char, +1.84708 over runner-up), decoding 416 of 417 numeric tokens verbatim into grammatical 1891 Dutch prose.",
+  "key_evidence": "Zero-free-parameter alphabetical rank mapping (1=a..26=z, 25=y=ij) reproduces 84 of 85 cipher words (98.8%; 416 of 417 tokens = 99.8%) with one marked digit transposition (12 for 21 in buitenblaadjes).",
+  "key_file": "key.tsv",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9882,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check and docs/_replay.py --check: 84 of 85 cipher words exact (98.8%; 416 of 417 numeric tokens = 99.8%; 82 of 85 = 96.5% if the 3 printed spacing/wrap quirks are also counted as holes).",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-29",
+   "model": "nl-modern",
+   "file": "validation.tsv",
+   "tokens": 417,
+   "types": 24,
+   "tokens_per_type": 17.38,
+   "score": -2.169,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.135,
+     "sd": 0.521,
+     "max": -5.665,
+     "z": 9.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.415,
+     "sd": 0.072,
+     "max": -4.324,
+     "z": 31.4,
+     "p": 0.1429
+    }
+   },
+   "power": -4.535,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.169; polyphony 0.0; 0 unread tokens left out; control.py (5,000 random permutations) z = +8.88, p = 0.0"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "date": "2026-12-29",
+    "note": "Andrew Beling (ajbeling), with AI agents: located in KB Delpher, blind double-transcribed from native scan, recovered key from ciphertext-only, validated, and translated."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Line 22 [buitenblaadjes] (1 word, printed 2.12.9.20.5.14.2.12.1.1.4.10.5.19. = blitenblaadjes)",
+    "blocker": "needs-physical-access",
+    "detail": "The 1891 letterpress clearly prints 12 for 21; only the unpreserved original manuscript advertisement could settle whether the transposition occurred in handwriting or typesetting."
+   },
+   {
+    "item": "Identities of 'Bertha' and the anonymous sender",
+    "blocker": "no-key-material",
+    "detail": "The notice carries only the first name Bertha and the newspaper's internal receipt number 7793 30."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1891-11-17", "reading_review": {"grade": "A", "by": "PR review of #5281 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "Read the whole decryption as Dutch sentences: 84 of 85 cipher words exact. The text makes whole sentences."},
+    "label": "Rotterdamsch Nieuwsblad, Tuesday 17 November 1891, p. 3 ('Aanminnige Bertha!', ad no. 7793 30)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_words": 85,
+    "holes": 1,
+    "read_share": 0.9882,
+    "floor_used": false,
+    "summary": "Anonymous Dutch prose-poem greeting to 'Aanminnige Bertha!' marking her approaching 1,000th week of life (~19 years, 2 months) through an extended rosebud metaphor.",
+    "note": "84 of 85 cipher words exact (98.8%; 416 of 417 numeric tokens = 99.8%), 1 marked digit-transposition slip ([buitenblaadjes]), 0 unmarked silent differences."
+   }
+  ]
+ }
+}

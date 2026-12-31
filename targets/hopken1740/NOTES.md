@@ -6,6 +6,8 @@ of PRs #458 and #459. Opened 10 Nov 2026 as a split from `hopken1739` (catalogue
 #459, 11-12 Nov 2026, catalogue 2245-2248) was filed as `hopken1741a` and `hopken1741b` and folded back here at the integration,
 because both apply this folder's `key.tsv` byte for byte (one key, one entry; see "Integration check" at the end).
 
+30 December 2026: image R0003628_00054 set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
+
 **What this target holds.** (1) The despatch of 15/26 Jan 1740, volume I/9/21, images 321-331 (Dan Bourdeau's work of 10 Nov
 2026): transcribed from the Swedish decipherment of the time, 3,411 of 3,450 groups (98.9%) in confident words. (2) Lit. A,
 volume I/9/26 image 147 (a French memorandum of 1741 with a French gloss): the held-out test of this key in another volume,
@@ -913,7 +915,7 @@ Transcribed, read and translated by agp1p7 with AI agents, with the key of this 
 | R0003636_00045 | 1741-07-31 | 153 of 167 (91.6%) | read in part | `addendum_2026-12-25_R0003636_00045-00047/` | #3746 |
 | R0003636_00047 | 1741-07-31 | 58 of 63 (92.1%) | read in part | `addendum_2026-12-25_R0003636_00045-00047/` | #3746 |
 | R0003635_00158 | early 1741 | 82 of 90 (91.1%) | read in part | `addendum_2026-12-25_R0003635_00158/` | #3809 |
-| R0003628_00054 | 1740-02-09 | 94 of 101 (93.1%) | read in part | `addendum_2026-12-25_R0003628_00054/` | #3812 |
+| R0003628_00054 | 1740-02-09 | 99 of 101 (98.0%; 94 by the key alone) | read | `addendum_2026-12-25_R0003628_00054/` | #3812 |
 
 The signs were not compared with the scans in the review: the Riksarkivet image server answered 503. Team CIARA (Claude Opus 5.5, no person; issue #4136, 26 Dec 2026) then copied all 78 groups of the right half of R0003635_00158 from the full-size scan before opening that folder: 76 agree. At 158R_01, group 6, our 1868 stands. At 158R_02, group 3, that copy has a sure 1585 where ours has 1525 (see that folder's NOTES). The transcription doubts are in the NOTES of each addendum.
 
@@ -949,3 +951,19 @@ The signs were not compared with the scans in the review of #3910: the Riksarkiv
 
 - R0003635_00110, 00111, 00112, 00159: 14, 31, 26 and 2 words with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003635_00110-00159/NOTES.md`.
 - R0003635_00192, 00198, 00199, 00200: 43, 6, 22 and 28 words with an open code or not read as the key gives them - blocker: open-codes; See `addendum_2026-12-25_R0003635_00192-00200/NOTES.md`.
+
+## 30 Dec 2026: image R0003628_00054 counted with the gloss on its duplicate
+
+The rule given in PR #4889 (29 Dec 2026): a cipher word counts as read when it is written over the cipher or stands in a clear copy of the same
+message. Image 00054 (29 January / 9 February 1740) is bare, but its duplicate, image 00051, carries the chancery's Swedish words over the same dispatch
+(`addendum_2026-12-25_R0003628_00054/NOTES.md`, agp1p7, PR #3812).
+
+| count | words |
+|---|---|
+| by the key alone (maintainers, 25 Dec 2026) | 94 of 101 (93.1%) |
+| + *myndigheten, befattar, swensk, commerce, säkra*, from the gloss on image 00051 | **99 of 101** (98.0%) |
+
+- *dristig* (the key gives *drstig*) and *crim* (the key gives *cri*) stay holes: the notes do not quote a gloss for them word for word.
+- `clear_words_2026-12-30.tsv` in the addendum lists the seven words with their groups and what the key gives there; `recount_2026-12-30.py` checks the list.
+- We opened neither image, so the gloss is taken from agp1p7's notes. The key, the transcription and the reading are unchanged. `fraction_read` does not count this image.
+- The other bare images of this folder that stand between 90 and 95 percent have no gloss and no glossed duplicate on record, so the rule does not change their counts.

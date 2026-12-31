@@ -232,7 +232,7 @@
    "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (K4, 23 Dec 2026)"
   ],
   "first_date": "2026-11-06",
-  "last_date": "2026-12-23"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -314,6 +314,15 @@
     "statistical test"
    ],
    "what": "One word-by-word measurement against the cabinet's clear in AKP 265, rule and reading hashed beforehand: K4 decoding 764/1227 = 0.623, best of 200 shuffled keys 0.017 (partial; 0.85 needed). Reading, certain + probable words only: 0.859 (12 Aug), 0.800 (19 Aug), 0.683 (10 Oct).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "zbpop2-146 (first page) counted in words under a rule hashed before the count, alignment redone alone by a new agent (evidence/word_count_2026-12-30/). Strict, key alone, probable words as holes: 156/200 = 0.780. With the cabinet's clear of the same message, nine contradicted words not counted: 191/200 = 0.955, margin one word. Of the 37 probable groups, 32 agree with the clear and 5 do not (714, 1516, 475e, 316, 654). A blind reading of 774, 1039, 2064 was invalid. One model reader, rule not fully blind. fraction_read (groups, probable included), class and state left as they were.",
    "result": "partial"
   }
  ],

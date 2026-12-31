@@ -11,6 +11,38 @@ marked with an asterisk. Two independent baseline scripts (`baseline.py`, `basel
 the agents ran reproduce the a1/a2 headline numbers (h2 2.32 raw EVA without spaces, Zipf slope -1.04,
 adjacent repeats 0.81%).
 
+## 0-----. 31 Dec 2026: the word that starts a line and the word that starts the line below (issue #5595, Bryce Adams)
+
+Bryce Adams (bryceadams, with Antigravity / Gemini) looked at the one place that e2 left out, the left margin. Re-made here
+with a separate script written from the description (`f1_linestart.py`, 2,000 shuffles, `data/ZL3b-n.words.tsv`). Paragraph
+text, the first line of each paragraph left out, 2,530 pairs of neighbouring lines (his count 2,528). In the control the
+line-start words of a paragraph are shuffled inside that paragraph.
+
+| first glyphs, upper line then lower line | found | shuffled | z |
+|---|---|---|---|
+| qo, then ch or sh | 102 | 46.4 | +10.4 |
+| o, then qo | 122 | 68.9 | +8.0 |
+| qo, then qo | 16 | 65.0 | -8.3 |
+| o, then o | 13 | 56.2 | -8.1 |
+| ch or sh, then ch or sh | 11 | 29.6 | -4.6 |
+
+- **Holds in the three main hands.** qo then ch/sh: hand 1 46 against 26.0, hand 2 41 against 14.4, hand 3 13 against 4.8.
+- **Only at the margin.** ch/sh stands under qo in 25.2% of cases and under other words in 7.6%. For the second word of the
+  line the two shares are 40.8% and 39.2%, for the third 32.9% and 31.2%, for the last 22.7% and 18.6%. Two lines apart
+  the effect is gone (7.3% against 11.2%).
+- **Reading*.** Line starts avoid the beginning of the line start above. e2 asked whether a word is like the word above it, for words inside
+  the line, and found nothing; this is the opposite effect at another place, so the two do not conflict. It is a fact
+  about how lines were begun, in every hand. It does not separate a cipher from text without content: either could have a habit
+  or a rule for the margin, and no generator or cipher of the b series was scored on it.
+- **Found after looking.** The glyph classes were chosen on the same data; the shuffles do not correct for that choice.
+- **Reported, not checked:** finding 2 of the issue. Where a drawing cuts a line (`<->`), the link between the last glyph of a
+  word and the first of the next is said to fall by 80 to 85%, as at a line end. It needs the raw IVTFF files; the word table
+  has no `<->`. Nor were his runs on the other two transliterations checked.
+- A short web search found no earlier statement of this pattern. Work on glyphs by place in the line is known (Feaster 2022,
+  Timm; Davies on differences between scribes). A thread of 2026 on the first glyph of every line at voynich.ninja could not be read here.
+
+Open: score the b-series models on these five counts; `<->` as a boundary of its own in d1.
+
 ## 0----. 18 Dec 2026: replication of a1 and an archive audit of c3 and e9 (issue #2668, Nick Razum and Kai)
 
 Nick Razum (GitHub Nickairos, historian-archivist) and Kai (an AI writing partner) re-implemented the Voynich half of
@@ -1156,3 +1188,14 @@ German, 0 of 83 French, 0 of 20 Italian and 1 of 7 English works. The month-name
 Hainaut and Metz). Added: Penn LJS 473 (probably Venice, 1464-65, archer on foot with an ordinary bow); the combined ranking, which is
 not stable; the ink comparison (f. 17r line not separable from the main text's ink, f. 71r month name different, the rest undecided); and
 the search for a second book in the script (433 books, 102,718 pages, none found by 25 Dec). Place still not established.
+
+**Origin map, fourth update (30 Dec 2026).** New flow: the answer first ("Nobody knows yet"), a six-step tour, then the older steps
+regrouped under six questions, each step with a one-line takeaway and its own link (`#castle-2`); cards step through the examples of
+one kind and lead back to the tour. Corrected: the last-page writer moved from Swabia to Bavaria, Austria or the Nuremberg side (p- for
+b- in *pox* and *palsen*, two words only); in the month names only April still looks German; parchment about 1405-1440 with today's curve, the
+earliest the book can be; notched castles in northern Italy 3 of 9, strictly 1 of 7 (BnF Italien 81, Milan 1447, is square); the Innsbruck
+castle list and the Ambras list of 1596 were read and name nothing that fits (Ambras cannot rule the book out); the second-book search
+ended at 1,078 books, about 156,000 pages, nothing found. Added: the San Zeno wall calendar (Verona, about 1455 by its seller, archer on
+foot; the abbey was German-run), Jakub Horcicky at Prague as first known owner, quires in the Veneto and Brescia (12 of 81 mainly eights),
+north Italian skin evidence, and central Italy as hardly tested. Place still not established. From this version on, the page in
+`docs/voynich-map/index.html` is the source: edit it directly, because the generator outside the repository was not updated.

@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "target": "brook1841",
+ "title": "Two letters signed Brook, Madrid, September and October 1841, on the plot against Espartero (AHN, DIVERSOS-TITULOS_FAMILIAS,3359,LEG.21,Exp.2)",
+ "documents": [
+  {
+   "id": "no3",
+   "read": "read",
+   "shelfmark": "Madrid, Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3359,LEG.21,Exp.2, image 14 (PARES 1352533)",
+   "date": "no date; between 28 August and 11 September 1841 (inferred)",
+   "year": 1841,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 400,
+    "distinct": 102,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352533",
+    "image_quality": "fair",
+    "notes": "Two copies by the contributor in the PARES viewer, the second blind to the key and to the first; 884 of 890 numbers agree and the differences were looked at again in the image. Not compared with the photographs in the review."
+   }
+  },
+  {
+   "id": "7oct",
+   "read": "read",
+   "shelfmark": "Madrid, Archivo Histórico Nacional, DIVERSOS-TITULOS_FAMILIAS,3359,LEG.21,Exp.2, images 23-24 (PARES 1352533)",
+   "date": "7 October (1841, inferred)",
+   "year": 1841,
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 488,
+    "distinct": 116,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1352533",
+    "image_quality": "fair",
+    "notes": "Two copies by the contributor in the PARES viewer, the second blind to the key and to the first; 884 of 890 numbers agree and the differences were looked at again in the image. Not compared with the photographs in the review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "The letters of a Spanish sentence of 163 letters are numbered in order; ch, rr and ñ are one letter each. Common words may stand in clear.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 139,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "separator symbol",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The key is in the same file. No decipherment of these two letters was found there or by the contributor’s web search and in two articles. Books and theses were not searched."
+  },
+  "attack": "key from archive",
+  "inputs": [
+   "images",
+   "transcription",
+   "key from archive"
+  ],
+  "human_role": "Carlos Ortega directed the work. No person has checked the readings.",
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-30",
+  "last_date": "2026-12-30"
+ },
+ "solution": [
+  {
+   "date": "2026-12-30",
+   "kind": "key from source",
+   "what": "The sentence on image 5 and its numbers 1-141 on image 6 of the file were taken as the key; the last 22 letters, \"por el tío vivo y Zaraicejo\", were numbered by counting on.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "transcription",
+   "what": "Two copies of images 14, 23 and 24, the second blind; 884 of 890 numbers agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "what": "Review: the sentence was applied to all numbers by our own script. 162 of 168 cipher words come out whole (96.4%): 64 of 67 and 98 of 101. On letter no. 1 of the series, which has the letters written above it, the key gives 272 of 275.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key sentence is in a letter of the same file (image 5) and is numbered 1-141 on image 6. The contributor counted on to 163.",
+  "key_file": [
+   "key.tsv"
+  ],
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.9643,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "162 of 168 cipher words (words.tsv, written by decode.py count).",
+  "verification": [
+   "key confirms"
+  ],
+  "key_evidence": "The key is in the file; letter no. 1 of the same series, with its letters written above, agrees in 272 of 275 places.",
+  "validation": {
+   "date": "2026-12-30",
+   "verdict": "not applicable",
+   "notes": "The key is kept in the same file."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "coforfe",
+    "role": "new cipher with solution",
+    "date": "2026-12-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/5264",
+    "note": "Find, copy, end of the key, reading and translation, with Claude."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "six words with a wrong, missing or extra letter",
+    "blocker": "illegible",
+    "detail": "slips of the writer, or letters that cannot be told apart in the photograph; the words are clear from the sentence"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no3",
+    "label": "Letter no. 3, September 1841 (inferred)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 67,
+    "holes": 3,
+    "read_share": 0.9552,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5264 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences; one clear word (dade) is odd. No person has checked it."
+    },
+    "summary": "Everything is ready in Navarre, the provinces and Andalusia. Brook asks for the money and for arms at the frontier.",
+    "reading_section": "no3"
+   },
+   {
+    "doc": "7oct",
+    "label": "Madrid, 7 October 1841",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "language": "es",
+    "cipher_words": 101,
+    "holes": 3,
+    "read_share": 0.9703,
+    "floor_used": false,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #5264 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-30",
+     "note": "Whole sentences throughout. No person has checked it."
+    },
+    "summary": "The generals could not agree when to act. They are in hiding and in touch; a last note says that they now agree and it is about to break out.",
+    "reading_section": "7oct"
+   }
+  ],
+  "first_break": true
+ }
+}

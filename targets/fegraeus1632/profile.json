@@ -40,7 +40,7 @@
     },
     {
       "id": "1632_07_21",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10406 (Collectio Camerariana vol. 56), n. 77, MDZ bsb00116454 scan 289 (scan 290 is blank verso)",
       "date": "1632-07-21",
       "year": 1632,
@@ -180,9 +180,9 @@
       "key recovered",
       "key extended or corrected"
     ],
-    "fraction_read": 0.924,
+    "fraction_read": 0.936,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Cipher words that give sense: 40 of 46 and 118 of 125, together 158 of 171 (92.4%); count of the contributor less three words without sense in the letter of 21 July (review of PR #4318). 397 of 404 tokens have a value.",
+    "fraction_read_source": "Recount of 30 Dec 2026: 40 of 46 and 120 of 125, together 160 of 171 (93.6%), with Gunter and Enhusen from the words written over the cipher. Before, cipher words that give sense: 40 of 46 and 118 of 125, together 158 of 171 (92.4%); count of the contributor less three words without sense in the letter of 21 July (review of PR #4318). 397 of 404 tokens have a value.",
     "verification": [
       "matched control",
       "historical consistency"
@@ -227,12 +227,12 @@
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "de",
-        "state": "read in part",
+        "state": "read",
         "cipher_words": 125,
-        "holes": 7,
-        "read_share": 0.944,
+        "holes": 5,
+        "read_share": 0.96,
         "summary": "Reports rumors of Electoral Saxony's accommodation with the Emperor, Danish instigation aimed at halting Gustav II Adolf's progress, Christian IV's correspondence with Wallenstein and the Emperor, Holstein mediation (Enhusen), Christian IV's hopes of keeping the bishoprics for his sons, and prayers that God grant Gustav II Adolf victory.",
-        "note": "294/296 tokens have a value. Holes: ecknnhg, wglllediniagh, 6, V?, and three words that are whole letters but give no sense here (gunter, enhusen, kricks).",
+        "note": "Recount of 30 Dec 2026, with the words written over the cipher at the time (the maintainers' answer in #4889): 120 of 125, 5 holes (ecknnhg, wglllediniagh, 6, V?, kricks). Gunter and Enhusen stand over the numbers on the image. By the key and the sense alone: 118 of 125. Earlier note: 294/296 tokens have a value. Holes: ecknnhg, wglllediniagh, 6, V?, and three words that are whole letters but give no sense here (gunter, enhusen, kricks).",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #4318 (AI agent, for the maintainers); not a person",

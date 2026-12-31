@@ -87,13 +87,13 @@
   "human_role": "Andrew Beling set the task and the rules (a frozen plan before decoding, blind second and third readers, probable words counted as holes). AI agents fetched the images, transcribed, rebuilt the key, read and wrote. No person has read the groups, the copy or the reading against the images. Use of the CEHM-Carso images with AI readers: Andrew Beling's decision of 25 Nov 2026.",
   "tools": [
    "CEHM viewer images",
-   "scripts in this folder (decrypt.py, compare_readings.py)"
+   "scripts in this folder (decrypt.py, compare_readings.py, recount.py)"
   ],
   "models": [
    "claude-opus-5-5"
   ],
   "first_date": "2026-11-25",
-  "last_date": "2026-11-27"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -194,6 +194,15 @@
    ],
    "what": "All 20 body lines (211 groups) compared with transcription and key.tsv: 210 of 211 first-pass choices matched, 83 (p2 L3 g12) agrees, 97 (p1 L2 g14) stays open, fraguado against Irapuato not resolved; no change to key or reading (issue #2236, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling, with AI agents: recounted under the PR #4889 clear-copy rule (recount.py --check, clear_words_2026-12-30.tsv). Twelve of the fourteen key-alone holes stand at their exact places in the clear copy filed beside the telegram (transcription/clearcopy_CMXV.35.3433.2-2.txt): 31 of 33 cipher words (0.939, 2 holes: word 3 fraguado/Irapuato where the copy has a different word, and word 19 denuncian which the copy lacks). Word 10 (y, cipher 85 46 = fu before Fueros) is flagged: 30 of 33 (0.909, 3 holes) if kept open. Strict key-alone count (19 of 33, 0.576; 20 of 33 if 49 = rr) unchanged. No person has checked this recount.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -241,12 +250,12 @@
     "label": "CMXV.35.3433.1-2, 211 groups",
     "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "words_CMXV.35.3433.1-2.tsv (scripts/decrypt.py): 33 cipher words, 19 read, 14 holes (0.576); 20 (0.606) if 49 = rr is accepted."
+    "basis": "recount.py --check (30 Dec 2026, PR #4889 rule): 31 of 33 cipher words read (0.939, 2 holes: fraguado/Irapuato and denuncian; 30 of 33 = 0.909 if word 10 y/fu is kept open). By the key alone (words_CMXV.35.3433.1-2.tsv, scripts/decrypt.py): 19 of 33 (0.576, 14 holes; 20 = 0.606 if 49 = rr)."
    }
   ],
-  "fraction_read": 0.576,
+  "fraction_read": 0.939,
   "fraction_read_method": "measured",
-  "fraction_read_source": "words_CMXV.35.3433.1-2.tsv and scripts/decrypt.py: cipher words only, 20 of 33; a word with any wrong or unvalued group, the code 121, or a word supplied from sense is a hole, and so is Corrua, which needs 49 = rr (not settled by the copy): 19 of 33. 20 of 33 (0.606) if 49 = rr is accepted.",
+  "fraction_read_source": "recount.py --check (30 Dec 2026, PR #4889 rule): 31 of 33 cipher words (0.939, 2 holes: word 3 fraguado/Irapuato and word 19 denuncian): 19 of 33 (0.576; 20 of 33 = 0.606 if 49 = rr) by key.tsv alone (words_CMXV.35.3433.1-2.tsv, scripts/decrypt.py) plus 12 hole words verified at their exact places in the clear copy filed beside the telegram (transcription/clearcopy_CMXV.35.3433.2-2.txt; clear_words_2026-12-30.tsv). Word 10 (y, cipher 85 46 = fu) is flagged: 30 of 33 (0.909, 3 holes) if excluded.",
   "codes_open": {
    "open": 0,
    "total": 1,
@@ -262,12 +271,14 @@
     "transcription": "transcription_CMXV.35.3433.1-2.txt",
     "decryption": "decryption_CMXV.35.3433.1-2.txt",
     "reading": "reading_CMXV.35.3433.1-2.md",
+    "contemporary": "transcription/clearcopy_CMXV.35.3433.2-2.txt",
     "translation": "translation_CMXV.35.3433.1-2.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.576,
+    "read_share": 0.939,
     "cipher_words": 33,
-    "holes": 14,
+    "holes": 2,
+    "note": "31 of 33 (0.939, 2 holes: fraguado/Irapuato and denuncian): 19 of 33 (0.576; 20 if 49 = rr) by the key alone, plus 12 words verified in the clear copy filed beside the telegram (transcription/clearcopy_CMXV.35.3433.2-2.txt; clear_words_2026-12-30.tsv). Word 10 (y, cipher 85 46 = fu) is flagged: 30 of 33 (0.909, 3 holes) if excluded.",
     "reading_review": {
      "grade": "B",
      "by": "integration review (AI agent, for the maintainers); not a person",
@@ -313,29 +324,19 @@
   ],
   "gaps": [
    {
-    "item": "descubriose, religión, procedido, aprehender, denuncian, Antonio (one wrong group each)",
+    "item": "denuncian (word 19, one wrong group 98 for e, absent from the clear copy)",
     "blocker": "no-key-material",
-    "detail": "three readers agree on the groups; the key is rebuilt, so the one-digit slip rule does not apply; no period key or other telegram in this key found"
+    "detail": "three readers agree on the groups; the clear copy lacks this clause; the key is rebuilt and no period key or other telegram in this key has been found"
    },
    {
-    "item": "contrarrevolución (twice), lema, movimiento, responsables, y",
-    "blocker": "no-key-material",
-    "detail": "two or more wrong or missing groups, or the code 121 (ción from the copy only); no key sheet found"
-   },
-   {
-    "item": "Corrua (98 64 49 56 90)",
-    "blocker": "no-key-material",
-    "detail": "49 is rr in this key and r to the blind reader; the copy supports each once (Corrua, contrarevolución); only another text in this key would settle it"
-   },
-   {
-    "item": "fraguado / Irapuato (95 61 90 84 50 80 97 74)",
+    "item": "fraguado / Irapuato (word 3, 95 61 90 84 50 80 97 74)",
     "blocker": "illegible",
-    "detail": "50 has no value and 97 may be 17 or 47 on the image; the copy's word does not fit 95 or 84; no person has looked"
+    "detail": "50 has no value and 97 may be 17 or 47 on the image; the copy's word (Irapuato) does not fit 95 or 84; no person has looked"
    },
    {
     "item": "the key itself",
     "blocker": "no-key-material",
-    "detail": "rebuilt from the copy of this one telegram and not tested on any other text"
+    "detail": "rebuilt from the copy of this one telegram and not tested on any other text (49 = rr vs r and 121 = -ción unverified outside this sheet)"
    }
   ]
  }

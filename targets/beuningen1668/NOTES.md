@@ -1,6 +1,6 @@
 # Coenraad van Beuningen to the burgomasters of Amsterdam, 9 March and 6 April 1668 (not in the catalogue): two letters in a shifting number alphabet
 
-Status: in progress (read in part). 9 March: 20 of 29 cipher words are sure (68.9%, cut to 68%). 6 April: 23 of 36 (63.8%) from the numbers alone; the note in the margin gives 12 more words. No first reading is claimed: notes in the margins of both pages give most of the text in clear.
+Status: in progress (read in part). 9 March: 20 of 29 cipher words are sure (68.9%, cut to 68%). 6 April: 31 of 36 (86.1%) with the note in the margin, 23 (63.8%) from the numbers alone. No first reading is claimed: notes in the margins of both pages give most of the text in clear.
 
 ## What it is
 
@@ -51,6 +51,8 @@ The same volume has a second letter with numbers, views 542-550, headed "6 april
 Trevor, the English envoy, is strongly inclined to meet the King's wishes and is sure his orders will allow it, if the States give Van Beuningen the same instruction. The Emperor's resident thinks Spain should settle on the terms offered.
 
 **How much is read:** 23 of 36 cipher words (63.8%) from the numbers alone. With the note in the margin, a decipherment of the time, 35 of 36 are known; the 12 words that come only from it are not counted.
+
+**Count with the margin (31 December 2026).** By the answers to #4889 and #4993 a word that a clear text of the time gives on the same sheet counts as read. A new blind reader copied the margin; nine of the 13 word codes were confirmed. That makes 31 of 36 (86.1%), or 32 with the first 914, which the plan of 26 December left out. The bar is 34, so the letter is not read at 95%. Rule, reading and limits: `count_2026-12-31/README.md`. The figures below are the count of 26 December.
 
 - 23 are spelled by the numbers with the rule of the 9 March letter, nothing added: 63% of the words from the numbers alone.
 - 12 are word codes whose word comes from the margin.

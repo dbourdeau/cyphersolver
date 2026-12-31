@@ -1,0 +1,29 @@
+# Reading
+
+Cipher words in the spelling of the letters; {clear text}. [word] = hole, [word*] = doubtful sign or probable code word (also a hole).
+
+## sfondrato. Baron Sfondrato to Sancho de Padilla, Turin, 14 August 1581 (AGS, EST,LEG,1414,101)
+
+{Illmo. Señor}
+
+Anoche, preguntando yo al [duque*] [de*] [Savoya*] si sabía algo del duque de Umena, y si hera verdad que el concierto con la Degiera se enturviase, porque ayer un cavallero me dixo que éste tornava a rromper con Umena, díxome que Umena todavía está con la gente en punto, la que yo escriví ayer a V.S., y los 1200 suyços, y que se entiende que él tiene grandíssima gana de entrar en Ytalia, y particularmente yr al reyno de Nápoles, que es antigua prevención desta casa; y que también podría ser que se detenga armado para enfrenar a Lansón, en caso que éste bolviesse su exército contra el Rey su hermano, pues se sabe muy cierto que están muy rrecelosos el uno del otro.
+
+Acerca de lo de la Degiera, rrespondióme que de rrotura no sabe nada, mas sí, bien que un hombre suyo poco ha ha estado aý en Milán y hablado con ministros principales. Yo dixe que no sabía [nada*] [dello*] [y*] [que*] [no*] lo creýa tampoco; y sonrriéndose él de falso, pensando que yo también hablase de falso, díxele que Su Magestad no favoresce ugonotes, pero que si yo tuviera voto, agora le aconsejara que, para assegurar Ytalia de [armadas*] de franceses, ayudase a la Degiera; lo qual fuera también, a mi parescer, muy a [propósito] para la seguridad suya [del] [duque*] [de*] [Savoya*], por lo qual él mismo le devría ayudar.
+
+Rreplicóme que él no entraría en esto, pero que bien holgaría que otro le ayudasse. Antes que, haviéndole poco [ha] dicho un cavallero ugonote, cosa de la Degiera, el qual trata aquí mucho, y fue muy bien quisto y pagado del Duque que esté en el cielo, para que le entretuviese a la Degiera, que si a éste se diesen agora 60 mil escudos tendría viva la [guerra] en Francia 10 meses, él ha rrespondido a este cavallero, que yo muy bien conosco, que hiziera muy bien en hablar conmigo, y que pensava que vendría.
+
+He querido avisar dello luego a V.S. para que se sirva de considerar este punto muy bien y mandarme a mí lo que he de rresponder en caso que éste me venga a hablar. Y protestando que lo que voy a dezir es encaminado a la honrra de Dios, aunque tuviese alguna aparencia del contrario, me paresce, pues que con tan poca suma de dinero y con tanta satisfación del [duque*] [de*] [Savoya*] sí podríamos por muchos meses assegurar en Ytalia de franceses, de los quales agora están muy bien armados en el Delfinado, se ha de estar con mucho cuydado: muy acertado sería este gasto.
+
+Sabemos que Su Magestad se contentava que se entretuviese Anselmo, aprovándolo el [duque*] [de*] [Savoya*]; mucho más se havrá de contentar agora que se entretenga la Degiera, aprovándolo el Duque, y rresultando dello a Su Magestad tan grande fruto como es assegurar Ytalia y los estados que en ella tiene, por muchos meses, de franceses. Y si el Duque entrasse por fiador [que] la Degiera servirá lealmente, no dudo que éste lo [hará] muy enteramente, porque sirve en ello también a sus passiones.
+
+Estaré aguardando con estremo desseo respuesta de V.S., y si viniese correo con ella, tendríalo por acertado. Su Magestad está agora tan ocupado que, si le quitásemos la pesadumbre [qual] le podría cargar, entiendo que le haríamos muy señalado servicio. {Nuestro Señor, etc. De Turín, a 14 de agosto 1581.}
+
+## padilla. Sancho de Padilla's reply, August 1581 (same document)
+
+{Muy Ille. Señor}
+
+{La carta de V.S. de 14 deste he rescibido, y con ella la merced acostumbrada} en avisarme tan particularmente lo que entiende, y de la plática que passó con Su Alteza, el qual discurre con mucha agudeza y entendimiento. Pero en algunas cosas del coloquio que passó, si bien nos ha de obligar a todo [cuydado*] y rrecato, los viejos y que las [guardas] tenemos no ygnoramos lo que ha menester un exército para [poder*] tener la mira a la vieja pretensión que dizen de [Nápoles*], y el caudal de gente de guerra que havría menester para passar tan largo viaje y tan dificultoso, no teniendo un Papa que los [llame*] y le ofresca los [mantenimientos*] y favor para sustento del exército, o el mismo reyno alterado, ofresciéndoles lo mismo; de lo qual, bendito nuestro Señor, estamos tan assegurados como es rrazón de un Papa tan santo y tan amigo de la [quietud*] de la [christiandad*], y de un reyno tan leal y tan bien governado como [agora*] está.
+
+De la voluntad de los señores franceses creo que es la que siempre fue y será, y que si [agora*] tuvieren la mira a alguna inquietud, será dalla a los más vezinos y donde tuvieren [confiança*] que han de tener favor y ayuda para el sustento de su exército. Y assí me paresce que quien más recatado havría de estar, y más temeroso, sería el señor Duque, pues todas las puñadas procuraríamos que no fuesen dentro deste estado; y espero en Dios favorescería la justicia del Rey nuestro señor, como siempre lo ha hecho.
+
+En la demás plática sobre la materia que V.S. me escrivió, yo soy de la [condición*] que V.S. tiene conoscido, y espero en Dios me alumbrará a no proponer a Su Magestad cosas de que yo no tenga entera [confiança*] y [satisfación*]; y el que la podría dar a Su Magestad sería el que a V.S. dize que le estaría [tan] bien aquel negocio, pues en [effecto*] ninguna cosa podría ser más en su provecho, y de su mano a la suya, como cosa tan importante, dar aviso a Su Magestad dello, pues éste y qualquiera cosa que fuese de más qualidad se podría fiar. Y assí, no sabría yo qué aconsejar a V.S. si le hablasen en ello, no embargante que no dexaré de embiar el aviso de V.S. a Su Magestad, de quien aguardaré lo que fuere servido embiarme a mandar. {Nuestro Señor, etc.  de agosto 1581.}

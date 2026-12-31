@@ -81,6 +81,10 @@ This is recorded as the sender's version of the wire, decoded in part (three wor
 
 Issue #2636 (Vincent Johansson, GitHub OrjanLax345, AI-assisted, 17 Dec 2026) transcribed the whole wire and decoded the other runs with `key.tsv` unchanged (`transcription_1561-12-13.txt`, `decryption_1561-12-13.txt`, `reading_1561-12-13.md`): ZTWBG LZNKA MLMK PBZF GOTH = *triunfo está* (two pairs repaired, zt for zo and mk for mj), GTHBI BKHZN = *tregua* (gt for go, hb for wb; its a fused to the clear *atratare*), PYZQN ZAIBX = *con Méx* (n and x clear inside the run). Checked at the round-14 review: the typed text compared with the CEHM scan line by line and every pair redecoded from the card. The pencil notes of the time over the runs (*armisticio*, *riunf*, *esta*, *co mex*) and the vertical "(No se entiende)" show the receiver got that far and stopped. The contributor's statement that the wire had no mention in this repository is wrong (this section). Count 45 of 48 words (93.8%); not added to the 39 of 41 above, class unchanged (read in part). Credit: Vincent Johansson (full transcription and the remaining runs).
 
+## Added on 29 December 2026
+
+- [gonzalezgarza_mar1911_beling/](gonzalezgarza_mar1911_beling/NOTES.md): CMXV.14.1348.2-5 (12 March 1911): 2 of 2 cipher words with this card, read, not in the counts above. It is the earliest use of the card known here. By Andrew Beling, with AI agents (PR #5045).
+
 ## Remaining gaps
 
 - "Ag": the letters are certain, the person is not identified - blocker: needs-physical-access; the period sources that might name him (the recipients' papers, Narváez 2011 and 2019) were not searched
@@ -125,3 +129,27 @@ Done by an independent session after the PR was merged into the branch.
 | `../duron1911/siblings/` | the two telegrams of 5 May 1911: transcription, decryption, readings (Daniel Jalkut's files, PR #831, referenced from `profile.json`) |
 | `williams_4443/` | catalogue 4443 (9 July 1911): the four groups printed by Narváez 2011, decryption, `decode.py`, reading (issue #2530, 17 Dec 2026) |
 | `profile.json` | the target profile |
+
+## Three more telegrams in the Clave G.A., 28 to 31 May 1911 (issue #5461, Tarruck Wheeler, 30 December 2026)
+
+[transcription](wheeler_5461/transcription.txt) · [words](wheeler_5461/words.tsv) · [output](wheeler_5461/decryption.txt) · [reading](wheeler_5461/reading.md) · [English](wheeler_5461/translation.md)
+
+| sheet | telegram | cipher words | from the card | from the pencil | holes | class |
+|---|---|---|---|---|---|---|
+| [Ms.M/T.1725 c.16](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000075982) | Madero to Vázquez Gómez, 1911-05-28 | 4 | 4 | 0 | 0 | read |
+| [Ms.M/T.1850 c.17](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000074833) | Madero to Emilio Vázquez Gómez, 1911-05-30 | 11 | 11 | 0 | 0 | read |
+| [Ms.M/T.1869 c.17](https://catalogo.iib.unam.mx/F/-/?find_code=SYS&format=999&func=find-b&local_base=bndm&request=000074974) | Aguirre Benavides to Madero, 1911-05-31 | 16 | 8 | 1 | 7 | decoded, not read |
+
+Tarruck Wheeler, with Claude (Anthropic), matched them to the card of this folder, without a change to it. Madero himself calls the key "Clave doctor" in clear at the end of
+Ms.M/T.1850. They stay outside the count at the head of this file. The other telegrams of the issue are in [madero1911](../madero1911/NOTES.md); all are on one [page](../../docs/maderotelegrams1911.html).
+
+Holes (what the card gives):
+
+- Ms.M/T.1869 c.17: hermanos (the key gives permanor); Belden (the key gives bflden); conspiración (the key gives cons?iracion?); autoridades (the key gives autor?dad); aprehensión (the key gives a?rxhen?ion); proseguir (the key gives prost?ir); extradición (the key gives extradicio?)
+
+*Testigos* counts because the pencil of the time on the sheet has "tes ti gos". The middle of Ms.M/T.1869 is garbled in the clear words too.
+
+**Checked.** The card was run over the signs by script. Ms.M/T.1725 and Ms.M/T.1869 were compared with the library's scans by an AI agent: they agree. Ms.M/T.1850 was not compared:
+the library gave no file. No person has checked them.
+
+Gap, blocker needs-physical-access: the holes of Ms.M/T.1869. A clear copy or the sender's form would settle them.

@@ -4,4 +4,4 @@ Translation of 7019_reading.md (catalogue 7019, disp. 25018, 12 Jun 1920). Squar
 
 ## Translation
 
-[General] Kontkowski telegraphs from […] 3 June no. […]. On […] [May] [someone] [left] […] with a transport of prisoners […]. A request is made to […] [him] to the plebiscite at […].
+[General] Kontkowski telegraphs from […]u […] date 3 6 no. […] […]: […] [May] [departed] from […] with a transport of prisoners […] […] […] […] się […] […]. A request is made for […]owania [him] for the plebiscite to […].

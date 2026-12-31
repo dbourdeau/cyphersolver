@@ -33,6 +33,94 @@
         "image_quality": "fair",
         "notes": "Counted pairs after subtraction in all 132 collated groups, omitting three terminal pairs of filler. Each reception has a separate transcription. Station 14 received this on 27 December at 21:10. https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=74"
       }
+    },
+    {
+      "id": "8531",
+      "read": "read",
+      "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.665/1, PDF p. 73 (station 14, receipt 1008); Hughes relay no. 2378, I.301.8.664/1, PDF p. 52",
+      "date": "23 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Arkhangelsk to the Solovetsky Islands",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "partial": false,
+        "source": "The Polish Cipher Bureau's Russian reading in pencil on the Hughes copy, I.301.8.664/1 p. 52, and its Polish translation, p. 51."
+      },
+      "length": {
+        "tokens": 95,
+        "unit": "code groups",
+        "measured": true,
+        "file": "more_2026-12/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=73",
+        "image_quality": "fair",
+        "notes": "Copied twice by the contributor's AI tool (issue #5420). The review did not see the scan."
+      }
+    },
+    {
+      "id": "664/2 p.27",
+      "read": "not read",
+      "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.664/2, PDF p. 27 (folio 165)",
+      "date": "17 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "UKR to SEW, addressed to Kharkiv",
+      "language": "Russian",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 36,
+        "unit": "code groups",
+        "measured": true,
+        "file": "more_2026-12/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703175823id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=27",
+        "image_quality": "fair",
+        "notes": "Copied twice by the contributor's AI tool (issue #5402). The review did not see the scan."
+      }
+    },
+    {
+      "id": "665/1 p.72",
+      "read": "not read",
+      "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.665/1, PDF p. 72 (folio 71) and I.301.8.664/1, PDF p. 137 (folio 136), two sheets of one message",
+      "date": "received 26 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "probably 11th Army; addressee not on the sheets",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 126,
+        "unit": "code groups",
+        "measured": true,
+        "file": "more_2026-12/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=72",
+        "image_quality": "fair",
+        "notes": "Copied by the contributor's AI tool (issue #5475). The review did not see the scan."
+      }
     }
   ],
   "system": {
@@ -79,7 +167,7 @@
       "Google Gemini"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-17"
+    "last_date": "2026-12-30"
   },
   "solution": [
     {
@@ -143,6 +231,24 @@
       "kind": "reading",
       "what": "OpenAI Codex rechecked the four receptions and related copies at B91. The two complete manuscripts read абу. A signature of 20 December 1920 has the same title and ending. Three emendations remain.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "sibling key",
+      "what": "Catalogue 8531 and 664/2 p. 27 deciphered with the unchanged key (issues #5420 and #5402). The review ran the figures again: 36 of 44 and 11 of 16 cipher words exact; the Bureau's Russian reading of 8531 gives seven more words.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "sibling key",
+      "what": "Two loose sheets (665/1 p. 72, 664/1 p. 137) joined and deciphered with the unchanged key (issue #5475). The review ran all 126 groups again: 29 of 54 cipher words exact.",
+      "result": "partial",
+      "technique": [
+        "key matching"
+      ]
     }
   ],
   "outcome": {
@@ -193,10 +299,10 @@
       "key confirms",
       "statistical test"
     ],
-    "fraction_read": 0.948,
+    "fraction_read": 0.960784,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading.md, cipher passages only. Withhold the three marked words. Exclude filler in the last groups.",
+    "fraction_read_source": "98 of 102 cipher words in the two counted messages: 55 of 58 (reading.md, telegram 3549) and 43 of 44 (more_2026-12/reading.md, catalogue 8531, seven of them from the Bureau's Russian text of the same message). 664/2 p. 27 and the sheets 665/1 p. 72 with 664/1 p. 137 are not counted.",
     "credits": [
       {
         "who": "polish-cipher-bureau-1920",
@@ -222,6 +328,39 @@
         "role": "identification",
         "source": "https://cyphersolver.com/solve/8532.html",
         "note": "Catalogued station 14 receipt 1020 and located its two sheets."
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "solution",
+        "date": "2026-12-30",
+        "note": "Catalogue 8531: transcription, reading with the Kawalerja key, and the Bureau's reading on 664/1 p. 52 (with Claude, Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5420"
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "new cipher with solution",
+        "date": "2026-12-30",
+        "note": "664/2 p. 27: found the sheet, transcription and reading (with Claude, Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5402"
+      },
+      {
+        "who": "tarruckwheeler",
+        "role": "new cipher with solution",
+        "date": "2026-12-30",
+        "note": "665/1 p. 72 and 664/1 p. 137: joined the two sheets, transcription and reading (with Claude, Anthropic).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/5475"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "prior solution",
+        "date": "1920",
+        "note": "Russian reading and Polish translation of catalogue 8531 (I.301.8.664/1 pp. 52 and 51)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "date": "2026-12",
+        "note": "Pointed to the Bureau's pages for catalogue 8531 (issue #2328)."
       }
     ],
     "texts": [
@@ -252,6 +391,72 @@
           "note": "Body of telegram 3549/mob reads as Russian sentences in the telegraphic style (reading.md, spacing and capitals normalised; 29/29 body words exact, 53/59 over the whole wire); replay.py and _replay.py --check reproduced; station 5 typescript (p.55) compared with transcription.txt. Key reconstructed from adjacent Bureau glosses, so not an independent key."
         },
         "summary": "Caucasus Front mobilization telegram 3549/mob tells the recipients to expedite Front order 2480 on releasing Red Army men on indefinite leave, following order 2553, and to acknowledge receipt."
+      },
+      {
+        "doc": "8531",
+        "label": "Catalogue 8531 · Arkhangelsk, no. 380/op · 23 December 1920",
+        "language": "ru",
+        "transcription": "more_2026-12/transcription.tsv",
+        "decryption": "more_2026-12/decryption.txt",
+        "state": "read",
+        "reading": "more_2026-12/reading.md",
+        "translation": "more_2026-12/translation.md",
+        "cipher_words": 44,
+        "holes": 1,
+        "read_share": 0.977273,
+        "summary": "The peace treaty with Finland is not yet in force; the date of evacuation will be set by agreement; report the naval property on the territory that passes to Finland.",
+        "note": "36 of 44 cipher words from the key alone. Seven more, marked ‹ ›, have wrong figures on the sheet and stand in the Bureau's own Russian reading of the same message (664/1 p. 52), as the contributor read it. The hole is широта.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #5420 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "Continuous, clear telegram; the Bureau read the same text in 1920."
+        }
+      },
+      {
+        "doc": "664/2 p.27",
+        "label": "664/2 p. 27 · Naval yard, no. 6/42 · 17 December 1920",
+        "language": "ru",
+        "transcription": "more_2026-12/transcription.tsv",
+        "decryption": "more_2026-12/decryption.txt",
+        "state": "decoded, not read",
+        "reading": "more_2026-12/reading.md",
+        "translation": "more_2026-12/translation.md",
+        "cipher_words": 16,
+        "holes": 5,
+        "read_share": 0.6875,
+        "summary": "The Naval yard has no coal, has gone over to coke and asks for extreme measures.",
+        "note": "11 of 16 exact, three of them in the clerk's spelling. Not counted in the total.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5402 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The cipher words run on from the clear words and make one connected request; five words need a corrected figure."
+        }
+      },
+      {
+        "doc": "665/1 p.72",
+        "label": "665/1 p. 72 and 664/1 p. 137 · Typhus in the troop trains · received 26 December 1920",
+        "language": "ru",
+        "transcription": "more_2026-12/transcription.tsv",
+        "decryption": "more_2026-12/decryption.txt",
+        "state": "decoded, not read",
+        "reading": "more_2026-12/reading.md",
+        "translation": "more_2026-12/translation.md",
+        "cipher_words": 54,
+        "holes": 25,
+        "read_share": 0.537037,
+        "summary": "A report, probably from the 11th Army, on an epidemic of typhus in the troop trains, weak control at the quarantine points and a request for orders.",
+        "note": "29 of 54 exact. Ten more need one corrected figure and are holes, because the table was rebuilt from the Bureau's workings. Not counted in the total.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #5475 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-30",
+          "note": "The exact words make a connected report on typhus in troop trains; nearly half of the words have a wrong or lost figure."
+        }
       }
     ],
     "gaps": [
@@ -259,6 +464,21 @@
         "item": "Те[р]области, Прими[т]е and ру[к]оводствуясь",
         "blocker": "needs-physical-access",
         "detail": "Stations 5, 11 and 14 share all three slips. The Bureau's interlinear (665/1 p. 77) writes примите and руководствуясь; only a clear outgoing copy would show what was enciphered."
+      },
+      {
+        "item": "8531: широта",
+        "blocker": "illegible",
+        "detail": "Two wrong figures; the Bureau's letters at that place were not legible to the contributor."
+      },
+      {
+        "item": "664/2 p. 27: five words with a wrong or lost figure",
+        "blocker": "illegible",
+        "detail": "The contributor checked every group twice; the slips are in the reception and no second copy is known."
+      },
+      {
+        "item": "665/1 p. 72 and 664/1 p. 137: 25 words and the lost beginning",
+        "blocker": "illegible",
+        "detail": "Figures are wrong, lost or cut off at the edge on the only known copy."
       }
     ]
   }

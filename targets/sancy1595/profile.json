@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "target": "sancy1595",
+  "title": "Nicolas de Harlay de Sancy to Jacques Bongars, Paris, 15 December 1595 (BnF Francais 7126, ff. 85r-86v)",
+  "documents": [
+    {
+      "id": "fr7126-f85-1595dec",
+      "read": "read",
+      "shelfmark": "BnF Francais 7126, ff. 85r-86v (Gallica ark:/12148/btv1b8571076p, canvases 175-178); contemporary clear copy ff. 140r-141r (canvases 285-287)",
+      "date": "15 December 1595",
+      "year": 1595,
+      "country": "France",
+      "route": "Nicolas de Harlay de Sancy -> Jacques Bongars",
+      "places": {
+        "from": "Paris",
+        "to": "Germany"
+      },
+      "language": "French",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio",
+          "printed edition"
+        ],
+        "source": "ff. 85r-86r itself has bare unglossed ciphertext across 65 segments (473 tokens). A complete contemporary clear copy / retained draft of the same letter survives later in the same volume on BnF Francais 7126, ff. 140r-141r (canvases 285-287, dated 'Du xve Decembre 1595'), and L. Anquez, Henri IV et l'Allemagne d'apres les memoires et la correspondance de Jacques Bongars (Paris, 1887), p. 44, printed part of the f. 86r Landsknechts passage citing fr. 7126, f. 140.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 473,
+        "distinct": 111,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BnF Gallica open IIIF viewer (ark:/12148/btv1b8571076p, canvases 175-178, 1200x1919 and 1500x2326-2373); not reproduced",
+        "image_quality": "good",
+        "notes": "Line-by-line transcription of all 65 bare cipher segments (473 tokens, 111 distinct signs) across ff. 85r-86r, checked 100% blind across all 65 segments by a second reader on 1-bit PNG strips (362/473 = 76.5% exact single-shape match, 394/473 = 83.3% within blind candidate lists, 447/473 = 94.5% exact base-digit/symbol agreement, 5 blind catches adopted; work/readers.tsv)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "Bongars 1594-1603 syllabic homophonic nomenclator (original contemporary key sheet BnF Francais 7131, f. 241r, Cryptiana no. 15, and calligraphic cleaned copy f. 259r, Cryptiana no. 26): 22-letter alphabet with three homophones per letter (reversed plain two-digit figures 31-10, forward overlined figures =10 to =31, and astronomical/alchemical graphic symbols), 80-syllable numeric CV grid (ba-ua =32 to =47, be-ue 47-32 reversed, bi-ui 48-63, bo-uo =63 to =48 reversed, bu-uu 64-79), dotted common-word list (10.-87.), double-dotted numerals (10..-34..), and plain, overlined, dotted, and graphic diplomatic/geographical nomenclator. Word divisions are suppressed.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 111,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 28,
+      "kinds": [
+        "names",
+        "titles",
+        "places",
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in print",
+      "where": "A complete contemporary clear copy / retained draft of the letter survives in the same volume (BnF Francais 7126, ff. 140r-141r, dated 'Du xve Decembre 1595'), and L. Anquez, Henri IV et l'Allemagne d'apres les memoires et la correspondance de Jacques Bongars (Paris, 1887), p. 44, printed part of the f. 86r Landsknechts passage from f. 140. Original contemporary key sheets also survive in BnF Francais 7131, f. 241r (Cryptiana no. 15) and f. 259r (no. 26), with Tomokiyo mentioning f. 85 parenthetically. Neither Anquez (1887) nor ff. 140r-141r was consulted during our cipher decipherment of ff. 85r-86v; both were inspected afterward in review to verify the date (15 December 1595) and the 3 strict ciphertext holes.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "key from archive",
+      "cleartext context"
+    ],
+    "attack": "key from archive",
+    "human_role": "Andrew Beling directed the project and review; AI agents transcribed the original key sheets (fr. 7131 ff. 241r, 259r) and all 65 bare cipher segments and framing prose of ff. 85r-86v from BnF Gallica IIIF scans, ran a 100% blind second-reader check across all 65 segments (work/readers.tsv), produced the French reading and English translation, and executed the mechanical replay and statistical controls. No person has compared the signs against the images.",
+    "tools": [
+      "decode.py",
+      "replay.py (docs/_replay.py)",
+      "control.py",
+      "docs/_validate.py"
+    ],
+    "models": [
+      "AI agents (model not named)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-29",
+    "last_date": "2026-12-30"
+  },
+  "solution": [
+    {
+      "date": "2026-12-29",
+      "kind": "key from source",
+      "what": "Andrew Beling, with AI agents: transcribed the 22-letter three-homophone alphabet, 80-syllable numeric CV grid, dotted common words, double-dotted numerals, and diplomatic/geographical nomenclator directly from BnF Francais 7131, f. 259r (cleaned copy of f. 241r, Cryptiana nos. 15 and 26).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "transcription",
+      "what": "Andrew Beling, with AI agents: transcribed all 65 bare cipher segments (473 tokens, 111 distinct signs) and framing prose across ff. 85r-86v; a second agent transcribed all 65 segments blind on 1-bit PNG strips with no key or plaintext (362/473 = 76.5% exact single-shape match, 394/473 = 83.3% within blind candidate lists, 447/473 = 94.5% exact base-digit/symbol agreement, and 5 genuine blind catches adopted: 85r-15a '70.' in 'peuple', dropping false-positive '30' on 85v-03, 85v-16 '=14 20', 86r-05b '=12' in 'craincte', and 86r-08a '=18' in 'conseil'; work/readers.tsv).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "reading",
+      "what": "Andrew Beling, with AI agents: decoded all 65 bare cipher passages mechanically using key.tsv (strict count 153/156 cipher words exact = 98.1%, 3 holes: a[u] on 85r-26, gutter-clipped desdai[gne] on 85v-35b, [lieu]tenant on 86r-15; 471/473 = 99.6% units exact; 0 unmarked diffs), produced the full French reading and English translation, and subsequently inspected BnF fr. 7126 ff. 140r-141r (contemporary clear copy cited by Anquez 1887, p. 44), which confirms the date 15 December 1595 (Du xve Decembre 1595) and all three strict holes verbatim (156/156 = 100.0% beside the clear copy under PR #4889).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "what": "Andrew Beling, with AI agents: ran decode.py --check, docs/_replay.py --check (153/156 words exact = 98.1%, 471/473 units exact = 99.6%, 3 marked, 0 holes, 0 unmarked diffs), control.py (fr-1600-letters, N=2,000, real -1.9532 vs null mean -3.6186, z = +11.48, 0/2000 exceed), and docs/_validate.py (fr-1600-letters, reading -1.960 vs random keys -3.625 z = +11.2 p = 0.005, vs shuffled refit -2.452 z = +19.3; verdict: pass).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-30",
+      "model": "fr-1600-letters",
+      "file": "validation.tsv",
+      "tokens": 473,
+      "types": 111,
+      "tokens_per_type": 4.26,
+      "score": -1.96,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -3.625,
+          "sd": 0.148,
+          "max": -3.243,
+          "z": 11.2,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.452,
+          "sd": 0.025,
+          "max": -2.412,
+          "z": 19.3,
+          "p": 0.1429
+        }
+      },
+      "power": -2.357,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.960; polyphony 0.0; 473 read tokens across 111 types (4.26 tokens/type); verdict pass (beats shuffled refit by z = +19.3 and random keys by z = +11.2), corroborated by control.py N=2000 (z = +11.48, 0/2000 exceed)"
+    },
+    "class": "read",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "The original contemporary key sheet (BnF Francais 7131, f. 241r, Cryptiana no. 15) and its calligraphic cleaned copy (f. 259r, Cryptiana no. 26) survive in Bongars's papers; every cipher sign on ff. 85r-86r is directly attested on f. 259r. Not a first break: a contemporary clear copy / retained draft survives in the same volume (BnF fr. 7126, ff. 140r-141r, dated Du xve Decembre 1595) and L. Anquez (1887, p. 44) printed an excerpt from f. 140.",
+    "key_file": "key.tsv",
+    "key_evidence": "key.tsv (111 signs: 38 letter homophones (including 3 graphic signs), 45 CV syllables, 28 nomenclator/numeral entries) decodes all 473 cipher tokens across ff. 85r-86r with 471/473 units exact (99.6%), strict 153/156 words exact verbatim (98.1%, 3 holes: a[u] missing overbar on 85r-26, gutter-clipped desdai[gne] on 85v-35b, and adjacent-column slip [lieu]tenant on 86r-15), and 0 unmarked diffs in docs/_replay.py. All three strict holes are independently confirmed verbatim by the contemporary clear copy ff. 140r-141r (156/156 = 100.0% beside the clear copy under PR #4889). Both docs/_validate.py (verdict: pass, z = +11.2 random keys, z = +19.3 shuffled refit) and control.py (fr-1600-letters, n=2,000, z = +11.48, 0/2000 exceed) confirm the solution.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.981,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py sancy1595: strict count 153 of 156 cipher words exact verbatim (98.1%, 3 holes: a[u] on 85r-26, gutter-clipped desdai[gne] on 85v-35b, [lieu]tenant on 86r-15; 0 unmarked diffs; 471/473 units exact = 99.6%). Beside the contemporary clear copy in the same volume (BnF fr. 7126, ff. 140r-141r; PR #4889 rule), all 3 holes are confirmed verbatim (unir au Pape, desdaigne, lieu[tenant] Collonnel), giving 156/156 (100.0%).",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1594",
+        "note": "Original contemporary key sheet (BnF Francais 7131, f. 241r), calligraphic cleaned copy (f. 259r), and contemporary clear copy / retained draft of the letter itself (BnF Francais 7126, ff. 140r-141r, dated Du xve Decembre 1595; excerpt printed by L. Anquez, Henri IV et l'Allemagne, Paris, 1887, p. 44).",
+        "published": false
+      },
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used",
+        "source": "Cryptiana, 'Ciphers of Jacques Bongars' (cryptiana.web.fc2.com/code/bongars.htm)",
+        "note": "Catalogued BnF fr. 7131 ff. 241r and 259r as Bongars ciphers nos. 15 and 26, and listed BnF fr. 7126 f. 85 parenthetically among letters using no. 15 without publishing any transcription, snippet, or reading.",
+        "published": true
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-30",
+        "note": "Andrew Beling, with AI agents: full transcription of key sheet f. 259r and all 65 bare cipher segments of ff. 85r-86v with 100% blind second-reader check (work/readers.tsv), complete French reading, English translation, mechanical replay, and statistical validation."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Three strict ciphertext holes: binding-gutter clipping of 'desdai[gne]' on f. 85v (85v-35b) and two scribal slips ('a[u]' on 85r-26, '[lieu]tenant' on 86r-15)",
+        "blocker": "needs-physical-access",
+        "detail": "On the Gallica scan of f. 85v, the ending after '45 15 =34 =18' (de-s-da-i) sits inside the volume's inner spine gutter; on 85r-26 and 86r-15, the sent enciphered copy contains two scribal slips (missing overbar on =28 -> 28 'd'; adjacent syllabary column 54 'ij' for 55 'li'). Direct physical inspection of f. 85v would confirm the clipped digits in the gutter, while the intended French words for all three holes are already verified verbatim by the contemporary clear copy in the same volume (BnF fr. 7126, ff. 140r-141r: 'unir au Pape', 'desdaigne', 'lieu[tenant] Collonnel'), giving 156/156 (100.0%) beside the clear copy alongside the strict ciphertext-only count of 153/156 (98.1%)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "fr7126-f85-1595dec", "reading_review": {"grade": "A", "by": "PR review of #5349 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-30", "note": "153 of 156 words; clear connected French"},
+        "label": "Nicolas de Harlay de Sancy to Jacques Bongars, Paris, 15 December 1595 (BnF Francais 7126, ff. 85r-86v)",
+        "state": "read",
+        "language": "fr",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 156,
+        "holes": 3,
+        "read_share": 0.981,
+        "floor_used": false,
+        "summary": "Writing from Paris in December 1595 as Henry IV's Siege of La Fere gets underway, Superintendent of Finance Nicolas de Harlay de Sancy warns Jacques Bongars in 65 bare cipher passages of France's severe cash crisis heading into early 1596, because impoverished taxpayers cannot pay the first quarter of the taille before 15 May and pro-Catholic royal councillors are pressing the King to align with the Pope. Reassuring Bongars that Henry IV has opened no peace talks with Spain, Sancy confidentially reveals that he is leaving within days for England and Holland to summon them to an offensive and defensive league inviting all the German Protestant princes (the mission that produced the May 1596 Treaty of Greenwich). He advises concealing resentment toward the Duke of Lorraine over Benfeld until La Fere falls and England and the Dutch commit, and delivers a sharp report on mutinous German Landsknechts pillaging the countryside and refusing muster under captains of the Margrave of Baden."
+      }
+    ]
+  }
+}

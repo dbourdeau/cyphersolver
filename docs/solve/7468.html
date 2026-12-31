@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 7468: Czech voice intercept, 19 January 1950 at 06:23 — help solve it</title>
+<title>No. 7468: Czech voice intercept, 19 January 1950 at 06:23</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/7468.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 7468 · class C · priority 2.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 7468 · class C · priority 2.5 · read in part</p>
   <h1>Czech voice intercept, 19 January 1950 at 06:23</h1>
   <p class="sub">One of three January intercepts in the file, predating the longer March series.</p>
   <dl class="facts">
@@ -92,19 +92,20 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: HCPortal lists the sheet as unsolved. No continuous reading identified for this exchange.
-  Outcome so far: not yet attempted by the project
+  Outcome so far: read in part: 15 of 23 cipher words, key recovered from ciphertext-only (targets/jozka1950, issue #5567); number groups open, no code list known
   Prior-art check: No matching reading for HCPortal 885, 1950-01-19 at 06:23 in the HCPortal register, hcsolve inventory or scholarly indexes. The STP paper concerns wartime London, not these 1950 logs.
   Check first: Compare the marked copy with the clean sheet and the other January intercepts. Check the staff analysis for recovered values.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/jozka1950/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/jozka1950/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/jozka1950/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/jozka1950/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+7468&amp;target=catalogue+7468
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -161,11 +162,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Groups read tentatively as 44 36 17 11 66 12. Five typed rows. Red boxes around 36 and circles around 24, with isolated trial letters including N and S. No continuous decipherment identified on the sheet or with it. (https://api.hcportal.eu/media/2700/93461685377913.jpg; checked 2026-12-12 by dbourdeau with Codex (GPT-6)) <a href="https://api.hcportal.eu/media/2700/93461685377913.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
+<p><span class="ko"><i class="k">written up</i> <a href="jozka1950.html" title="Two Czech agent radio messages, 19 January 1950, 06:23 and 11:21, HCPortal 885 and 886">jozka1950</a></span></p>
 <p><b>Status and prior art.</b> HCPortal lists the sheet as unsolved. No continuous reading identified for this exchange.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: No matching reading for HCPortal 885, 1950-01-19 at 06:23 in the HCPortal register, hcsolve inventory or scholarly indexes. The STP paper concerns wartime London, not these 1950 logs..</p>
+<p><b>Outcome so far.</b> read in part: 15 of 23 cipher words, key recovered from ciphertext-only (targets/jozka1950, issue #5567); number groups open, no code list known Prior-art check: No matching reading for HCPortal 885, 1950-01-19 at 06:23 in the HCPortal register, hcsolve inventory or scholarly indexes. The STP paper concerns wartime London, not these 1950 logs..</p>
 <p><b>Check first.</b> Compare the marked copy with the clean sheet and the other January intercepts. Check the staff analysis for recovered values.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/jozka1950/NOTES.md" rel="noopener">targets/jozka1950/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/jozka1950" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=8fc04708"></script>
+<script src="catalogue-data.js?v=dc245c5c"></script>
 <script src="site.js?v=9e65eb37"></script>
 </body>
 </html>

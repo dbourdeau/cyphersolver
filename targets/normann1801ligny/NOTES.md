@@ -2,6 +2,8 @@
 
 Status: read, already known in clear. The dispatch (HStA Stuttgart, A 16 a Bü 710, views 1-3) is followed in the same file by a clear copy of its ciphered passages ("ad No. 1", views 4-5). What is new here is the key: 201 values rebuilt from the pair, 518 now with the dispatches of November 1801. It is not the table that reads the same envoy's reports of January 1801 (`targets/normann1801`).
 
+30 December 2026: No 6 of November 1801 set to read by the rule of issue #4889 (words given by a clear copy of the same message count).
+
 Contributed by Brice Dudout, with Claude Opus 5.6 agents, 24 Dec 2026. No human palaeographer checked the copies.
 
 ## Document
@@ -128,7 +130,7 @@ The script and its thresholds were fixed before (`PROTOCOL3.md`); this use of it
 
 **Second copy of the clears** (`no6_no7/second_copy`). A new agent, without access to the first copy, the ciphers or the key, copied again the clears that the new key values lean on: all of No 3, the ends of Nos 4 and 5, and the parts at hand of Nos 6 and 7. At most 42 of 1364 words differ (`differences.txt`), nearly all in spelling or endings; the ends of No 4 and No 6 agree word for word. Where the sense was at stake the image was looked at: *besten Satz* (No 3), *da Herzog* and *erkennet man des* (No 7) follow the second copy, *Louis Cobenzl* (No 5) the first. No key value changes. With the second copy the same measure gives 304 of 315 for No 3, 380 of 410 and 113 of 122 for No 6 and 108 of 113 for No 7 (`replay.txt`); this is a replay, and the figures above stand.
 
-**The text.** Read in part (0.89 of the cipher words by a strict count, see below). `reading_nr6.md` gives the whole of No 6 and `translation_nr6.md` an English translation; the unedited decryption is `decryption_nr6.txt`. No 7 is filed as decoded, not read: most of its German in clear was not copied. (Copied on 30 Dec 2026, see the section on Nos 3 to 11.)
+**The text.** Read since 30 December 2026 (990 of 1,004 words with the clear of the time, 909 by the key alone; at first read in part, 0.89 of the cipher words by a strict count, see below). `reading_nr6.md` gives the whole of No 6 and `translation_nr6.md` an English translation; the unedited decryption is `decryption_nr6.txt`. No 7 is filed as decoded, not read: most of its German in clear was not copied. (Copied on 30 Dec 2026, see the section on Nos 3 to 11.)
 
 Strict count of No 6 (review of PR #3596): about 923 cipher words. In about 80 the reading corrects a letter that the key gives otherwise (*preuve* for *preure*, *tranquillité* for *tranquilite*), and these are not marked one by one in `reading_nr6.md`; 25 more have a group without a value or are doubtful. That leaves about 0.89. The clear on views 25 to 29 would settle most of them. (Done on 30 Dec 2026, see the section on version 2.)
 

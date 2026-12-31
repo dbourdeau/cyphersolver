@@ -45,8 +45,9 @@ It is the family of the Moctezuma (moctezuma1844) and Marcus (marcus1844) keeper
 - s0023a p20ch1c2 (leaf 0023) - read: perchace (purchase), his spelling ("Perchace" in clear on leaf 0028); first copied p04c502 (procure); checked: image, decode.
 - s0023a c1lc5l172d (leaf 0023) - read: calculated; his 7, first copied as t; checked: image, decode.
 - s0015a E O (leaf 0015) - read: [twenty four], the capitals taken as digits with the key turned round (E = 2, O = 4), as the maintainers proposed; "kept in for 24 hours"; checked: image, decode.
+- s0023a l like b (leaf 0023) - read: l, by the sense, in females, calculated (second l), bedfellows (second l) and old; the foot of the letter closes as in a b (issue #5628); checked: image, decode.
 - s0023a p038c3pl6 (leaf 0023) - read: principly, normalised princip[al]ly; checked: image, decode.
-- s0023a Dr (leaf 0023) - read: plain abbreviation for dollar, with the r raised; the stroke before the D is its lead-in, not a 1; checked: image, decode.
+- s0023a Dr (leaf 0023) - read: dollar, doubtful in its signs. The first letter may be D or A; the raised sign is a blotted figure 8 or S with two strokes through it, not a clear r, and may be a dollar sign ("a $"). The sense is the same; the word stays marked (issue #5628; crop looked at again by an AI agent of the maintainers, 31 Dec 2026); checked: image, decode.
 - s0023a d50238g (leaf 0023) - read: dureing, his plain spelling too ("Dureing the night" on the same leaf as s0015a); last sign g or 9; checked: image, decode.
 - s0023a f402c197l2 (leaf 0023) - read: forecastle; the 1 and 9 are crowded; checked: image, decode.
 - s0023a 02g5l10 (leaf 0023) - read: regular (not regularly); checked: image, decode.

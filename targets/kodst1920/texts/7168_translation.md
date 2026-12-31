@@ -4,4 +4,4 @@ Translation of 7168_reading.md (catalogue 7168, Sz. No. 29198/II, 12 July 1920).
 
 ## Translation
 
-[Telegram] No. 15[…] of […] July from […] […] [Sevastopol], [content] [not …]. Repeat.
+[Telegram] No. 15[…] of […] July from sło[…] [Sevastopol], [content] [not …]. Repeat.

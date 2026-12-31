@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "hstam-3-1495-april1539",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 1495, images 0013 to 0020",
       "date": "14 and 16 April 1539",
       "year": 1539,
@@ -136,6 +136,15 @@
       "kind": "reading",
       "what": "Andrew Beling, with AI agents: 128 of 140 words from the image alone, 138 with a doubtful figure settled by the sentence, two from the notes of the time; both letters read in full, clear text included; English translation.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Recount after Daniel Bourdeau's decision in PR #4889: a word that a note of the time gives above its signs, in the same letter, counts as read. 140 of 140 words; 128 by the key alone (recount_2026-12-30.py). No key value, transcription or reading changed; no image opened.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -148,10 +157,10 @@
       "key recovered"
     ],
     "first_break": false,
-    "fraction_read": 0.914,
+    "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "count.py: 128 of 140 cipher words with every figure settled on the image; 138 (0.986) with 10 words in which only one of the possible shapes of a doubtful figure makes sense; 2 known only from the note of the time.",
+    "fraction_read_source": "140 of 140 cipher words with the notes of the time above the signs (rule of PR #4889, recount_2026-12-30.py). By the key alone, count.py: 128 of 140 cipher words with every figure settled on the image; 138 (0.986) with 10 words in which only one of the possible shapes of a doubtful figure makes sense; 2 known only from the note of the time.",
     "verification": [
       "contemporary decipherment"
     ],
@@ -207,13 +216,13 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "de",
-        "state": "read in part",
-        "read_share": 0.914,
+        "state": "read",
+        "read_share": 1.0,
         "cipher_words": 140,
-        "holes": 12,
+        "holes": 0,
         "cipher_markup": "⟦⟧",
         "summary": "Bands of soldiers have overrun Lüneburg. The dukes report that the Emperor is said to be their lord, that there is word of 24,000 guilders for them, and that the Bishop of Bremen let them gather. They ask the Protestant princes for horsemen and advice.",
-        "note": "Read at the time. 0.914 is the count from the image alone: the holes are 10 words with a doubtful figure and two that only the note gives. With the doubtful figures settled by the sentence it is 138 of 140 (0.986)."
+        "note": "140 of 140 (rule of PR #4889): 128 by the key alone (0.914) and 12 words that the notes of the time give above their signs, 11 with one doubtful figure and the sign for the Bishop of Bremen (recount_2026-12-30.py). Seven of the 12 notes have the same spelling as the reading, four differ in spelling, one is shortened. No image opened for the recount."
       }
     ]
   }

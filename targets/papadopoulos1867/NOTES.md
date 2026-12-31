@@ -1,6 +1,6 @@
 # papadopoulos1867: Macedonian Committee Greek nomenclator and Cardan grille key sheet (Academy of Athens item 170696)
 
-Status: finished (period key sheet and explained Cardan grille transmission system; 50 of 51 rows read cleanly, 1 reserve row unclear; no surviving ciphertexts using this codebook located).
+Status: no write-up (not a cipher message: a period key sheet and a Cardan grille, transcribed and explained; 50 of 51 rows are clear and one reserve row is not; no message in this code is known).
 
 ## Provenance and image rights
 

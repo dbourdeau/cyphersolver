@@ -82,7 +82,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-30"
  },
  "solution": [
   {
@@ -130,6 +130,15 @@
    "kind": "literature search",
    "what": "Holzer's two collections of letters to Lincoln, HathiTrust and Google Books full text, and the web: no earlier explanation found. The musician Charles Hess followed through Dutch registers, the 1860 census and directories: born at Ghent in 1817, in Tennessee by about 1851, in Cincinnati by 1862.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Recount after Daniel Bourdeau's decision in PR #4889: a word spoilt by the cipher writer counts as read when a clear copy of the same message gives it. All five slip words (forts, Close, leave, the, God) stand at their exact places in Hess's own enclosed clear solution (solution_hess1861.txt, mal0748200 image 1; clear_words_2026-12-30.tsv, recount.py --check): 18 of 18 words (1.000), 13 of 18 (0.722) by the key alone.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-21", "verdict": "not applicable", "notes": "too short for the letter-model test: 77 notes, one letter each, where the test needs 80 letters. The key was made from the sender's own solution; scripts/check.py has the tests that suit it (room to fit by chance, each word read from the others, order of the table)."}, 
@@ -143,9 +152,9 @@
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/decode.py: words of the music that the key gives exactly, 13 of 18",
+  "fraction_read_source": "recount.py --check: 18 of 18 cipher words (1.000): 13 of 18 (0.722) given letter for letter by key.tsv (scripts/decode.py), and 5 slip words given in clear at the same places by Hess's own enclosed solution slip (solution_hess1861.txt; clear_words_2026-12-30.tsv)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.722,
+  "fraction_read": 1.0,
   "verification": [
    "statistical test"
   ],
@@ -159,11 +168,6 @@
    }
   ],
   "gaps": [
-   {
-    "item": "five words where the notes give something else than Hess's solution: forts, close, leave, the (before rest), God",
-    "blocker": "no-key-material",
-    "detail": "His slips, the same in both forms. Only his key or a second copy of the specimen could show more."
-   },
    {
     "item": "cells for b, j, k, q, w, x, y",
     "blocker": "too-short",
@@ -194,11 +198,11 @@
     "contemporary": "solution_hess1861.txt",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.722,
+    "read_share": 1.0,
     "cipher_words": 18,
-    "holes": 5,
+    "holes": 0,
     "summary": "Hess's specimen dispatch for Lincoln: defend the forts, close the ports, stop the mail, and leave the rest to God and the constitution.",
-    "note": "Holes are the five words where the notes as written do not give his word. The whole text is known from his own solution."
+    "note": "18 of 18: 13 of 18 (0.722) by the key alone, and 5 slip words (forts, Close, leave, the, God) by Hess's own enclosed solution slip (solution_hess1861.txt; clear_words_2026-12-30.tsv)."
    }
   ],
   "key_file": "key.tsv",

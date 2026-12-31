@@ -122,3 +122,14 @@ None of these four occurs in any other telegram of the folder; all 24 pairs were
 - **Revision of 24 December 2026:** Claude (Anthropic) through Claude Code, directed by Jakub Frąckiewicz (KubaFracek): second pass over all pairs, corrected key, decoder and texts. No palaeographer has checked the scans.
 - **The common book, the shifts, and the telegram of Tolentino (`solution`):** tox5tox5 with Claude (issue #4376, 26 December 2026, CC BY 4.0).
 - **Image reuse:** No scans, PDFs, or crops are committed to git; source links point directly to Memórica México.
+
+## Tolentino's telegrams of 1879-80, and three proposals (issue #5406, Tarruck Wheeler)
+
+Seven telegrams of General Tolentino on this book, with clear copies, are in [tolentino1879](../tolentino1879/NOTES.md); one of Manuel González is in [gonzalez1880](../gonzalez1880/NOTES.md). They bear on the two entries of this folder:
+
+- **#11499:** 1706 is *si*. Tolentino's 1702 is *si* in his telegram of 11 November 1879 (exp. 11793, PDF p. 35, clear copy p. 36: "si Ud. lo juzga conveniente"), and Plata is Tolentino + 4. With it 9 of the 12 cipher words have a value. 1941, *aldama* and 801 stay open.
+- **#11503:** 64 with 12 centavos is *aprobaron* in his telegram of 13 November 1879 (exp. 11793, PDF p. 47), so 64 is *aprobar*. *pljlxgc* gives *Zeferin* in letters that run backwards through the alphabet (a = o, c = n, g = i, j = f, l = e, p = z, x = r). With these two, 4 of the 9 cipher words have a value. *Gsgav* may be *Rios* with a garbled start; it is not counted.
+- **#11503, 31 December 2026 (issue #5571, tox5tox5):** *joksgs pljlxgc* is probably **cubrir vacante**, to fill a vacancy: `puede [308] Nuño cubrir vacante`. The letters come from Tolentino's telegram of 30 June 1879 (exp. 11996, PDF p. 84; clear copy p. 87, both seen by an AI agent): *Klxchldl* = *Bandala* gives k = b, l = a, x = n, ch = d; *lrijcairvr* = *ascensos* gives r = s, j = c, c = e, v = o. In *joksgs pljlxgc* these fix c, b, a, c, a, n and e; o = u, s = r, p = v and g = i or t rest on the two words themselves. This replaces *Zeferin* (line above), which uses other values. *Gsgav* = *Trigo* is a proposal only. The two words are probable and are not counted: they have no clear copy. The telegram of 30 June is in [tolentino1879](../tolentino1879/NOTES.md). *braxqver* = *negocios* still does not fit.
+- **His letters are not all at +4.** That holds for *j* to *z*; the others stand elsewhere (tolentino1879/key.tsv).
+
+Both entries stay decoded, not read. The counts at the head of this file, `decode.py` and profile.json are not changed: these are proposals from another folder's telegrams, checked in the review by script against tolentino1879/key.tsv, not on the scans of the two entries.

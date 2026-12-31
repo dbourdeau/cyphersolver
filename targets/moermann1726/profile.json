@@ -163,9 +163,9 @@
   "models": [
    "claude-opus-5-6"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-12-25",
-  "last_date": "2026-12-28"
+  "last_date": "2026-12-29"
  },
  "solution": [
   {
@@ -217,17 +217,23 @@
    ],
    "what": "Words written above the numbers in Wien 156 (moermann1725b, torring1726) and Wien 160 (moermann1726d) carried over: 72 is ss, 267 at, 386 Buol, 423 Churfürst, 485 durchleichtig, 785 ministerium. Fifteen words leave the braces. Now 1105 sure, 101 probable, 11 supplied, 4 open of 1221 cipher words; before: 1090 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "verification",
+   "what": "One person, Brice Dudout, matched letters written above the numbers in Wien 153, 160 and 161 to sample letters, without seeing the reading; four of five controls right (moermann1726d/verification/signs-dec29). 102 z, 825 niemahl. Thirteen words leave the braces (allianz six times, Conferenz five times, condolenz, niemahl). Now 1118 sure, 88 probable, 11 supplied, 4 open of 1221 cipher words; before: 1105 sure. Frozen key and tests unchanged. Counted with moermann1726c/verification/whole-code/recount.py.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
-  "fraction_read": 0.904,
+  "fraction_read": 0.915,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "outcome.texts, cipher words, strict: 1105/1221; probable, supplied and open words are holes.",
+  "fraction_read_source": "outcome.texts, cipher words, strict: 1118/1221; probable, supplied and open words are holes.",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "344 of 369 values from moermann1725b and torring1726; 25 new from the context, one of them (386) since confirmed by a word of the time in Wien 156.",
+  "method_basis": "344 of 369 values from moermann1725b and torring1726; 25 new from the context, two of them (386, 825) since confirmed by words of the time in Wien 156 and 161.",
   "first_break": false,
   "key_evidence": "The frozen key, without its guessed values, scores -2.541 on 988 pairs and -2.505 on 562 pairs of numbers without decipherment (best of 200 shuffled keys -3.337 and -3.320). The 25 values from context have no such evidence.",
   "contribution": [
@@ -291,8 +297,8 @@
     "summary": "Saint-Saphorin on the breaking off of the talks over the alliance of Hanover: {subsidies}, {troops}, no fortress against Austria, the second treaty with Spain and Gibraltar, couriers held at Belgrade, the Duke of Wharton. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 835,
-    "holes": 76,
-    "read_share": 0.908,
+    "holes": 67,
+    "read_share": 0.919,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -308,8 +314,8 @@
     "summary": "The {French} ambassador on the same matter: two million German {guilders} a pure impossibility; the Dutch envoy on Ripperda; a quarrel with Buol. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 370,
-    "holes": 38,
-    "read_share": 0.897,
+    "holes": 35,
+    "read_share": 0.905,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    },
    {
@@ -325,8 +331,8 @@
     "summary": "The imperial physician Garelli met at the {French} ambassador's. Words in braces rest on context.",
     "cipher_markup": "**",
     "cipher_words": 16,
-    "holes": 2,
-    "read_share": 0.875,
+    "holes": 1,
+    "read_share": 0.937,
     "note": "Every word that needs a value given from the context, is supplied or is open counts as a hole. The translation summarises long passages without cipher. reading_review is left to the reviewer."
    }
   ],

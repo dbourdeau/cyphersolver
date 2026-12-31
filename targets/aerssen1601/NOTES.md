@@ -123,6 +123,8 @@ Brice Dudout answered "plain 8" for the sign in *leffort* (25 May, scan 57), whe
 *leffort* is lost: 25 May 58/61, combined 68/72 = 94.4%. A second human reader on this one sign would settle it.
 The figures above are kept.
 
+The letter to Valcke of 11 May 1601 (catalogue 11924, issue #5184) uses another key and has its own folder: [`targets/valcke1601/`](../valcke1601/NOTES.md).
+
 ## Measurement and validation
 
 `scripts/attest.py` rebuilds support from 11 May ALIGN and 28 May SEG records plus the three explicit list-A

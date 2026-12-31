@@ -14,7 +14,7 @@ say which table follows. Output: number=value; [?] = no value; {A} = switch sign
 import csv, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-LETTERS = ['1747dec', '1748', '1748jun', '1748oct', '1749mar', '1749jul', '1750feb', '1750']      # in order of date; 1748 = 24 May, 1750 = 6 July
+LETTERS = ['1747dec', '1748', '1748jun', '1748oct', '1749mar', '1749jul', '1750feb', '1750apr', '1750apr18', '1750', '1751feb']  # in order of date; 1748 = 24 May, 1750 = 6 July
 SWITCH = {'125': 'A', '154': 'B', '25': 'C', '54': 'D'}
 GROUP = re.compile(r'(\d+[-^o]?)(?:\+([a-z]))?')
 

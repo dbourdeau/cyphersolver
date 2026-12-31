@@ -3,13 +3,15 @@
 Status: read in part (28 Dec 2026). The key stands on the page; five words read, four of them checked by the clear word beside them. Two short words and the faded right edge are open. Not checked by a person who reads Ge'ez.
 
 Colour photographs: Gallica btv1b525002774, view 5 (f. 2r), fetched through openapi.bnf.fr: <https://gallica.bnf.fr/ark:/12148/btv1b525002774/f5.item>.
-The book: *Hatata qeddest*, questions and answers of Athanasius and Antiochus and others, parchment, 15 x 11 cm, 151 leaves, 16th century (Chaîne). The notes are by later hands and undated; they were there by 1859 (d'Abbadie).
+The book: *Hatata qeddest*, questions and answers of Athanasius and Antiochus and others, parchment, 15 x 11 cm, 151 leaves, 16th century (Chaîne). The notes are by later hands and undated. Date (29 Dec 2026): after the book was written (one part is dated 1556 in its colophon) and before 1848: d'Abbadie got the book in Ethiopia between 1840 and 1848 (Beta maṣāḥǝft record) and described it in 1859. The record dates the hands of the two slips bound in, ff. 83-84, to the 18th or 19th century; it gives no date for this leaf, and the hand is too rough to date by eye.
 
 ## Earlier notices
 
 - A. d'Abbadie, *Catalogue raisonné de manuscrits éthiopiens* (1859), no. 96, p. 106: three badly written pages and "écriture secrète, dite des Liqawnt".
 - M. Chaîne, *Catalogue des manuscrits éthiopiens de la collection Antoine d'Abbadie* (1912), no. 96: scribe's notes in a so-called secret writing (given as f. 1v; the notes are on f. 2r, facing it).
-- Neither explains or reads it. The Archives d'Abbadia notice (inventaire 70) does not mention it.
+- **C. Conti Rossini 1927 printed this leaf** (found 29 Dec 2026, after the reading, during the wide sweep): "Di alcuni scritti etiopici inediti. 4. Il «Nagara liqāwent», scrittura convenzionale", *Rendiconti Lincei, Cl. sci. morali*, ser. 6, 3/7-10 (1927), pp. 524-528. Google Books extracts only (volume ids fTtFDOO0P6MC, 9-DQAAAAMAAJ): "Il ms. Abb. 96 al f. 2r ha un breve testo enigmatico, intitolato Nagara liqāwent «linguaggio dei dottori»: ነገረ ፡ ሊቃውንት ፡ በሃ ፡ ቤት ፡ አ ፡ በለ ፡ ቤት ፡ መ ፡ በሠ ፡ ጸ ፡ በረ ፡ ቤት ፡ ነ ፡ በቀ ፡ ቤት ፡ ገ ፡ በተ ..." Same pairs and order as our K1-K2 (he has ሊቃውንት where we read ሊቃውት). *An Annotated Bibliography of the Semitic Languages of Ethiopia* (2021, Google Books w4iFEAAAQBAJ): "A text consisting of substitution of letters". M. Cohen, *Nouvelles études d'éthiopien méridional* (1939), "Écritures secrètes": "La question des écritures secrètes par substitution de lettres a été traitée dans Conti Rossini ... (d'après mscr. d'Abb. 96 et d'autres sources)". Not seen: whether he read the practice words, and what his "other sources" are. The article is not on archive.org; HathiTrust showed a human check in Chrome (not cleared); Google Books shows extracts only.
+- G. M. Kebede, *Ethiopian Abənnät Manuscripts* (diss. Hamburg, dated January 2017), pp. 229-231: <https://d-nb.info/1123729549/34> (found 29 Dec 2026). He prints the same rule from another book, a private notebook of Märigeta Hadära (his MS S, f. 16v or 17v; he gives both): ten pairs, the same ten as here, under the name *täwlaṭ*, "exchange". With it he deciphered a recipe on ff. 25v-26r of that notebook. A second method he names is *azawər*, letters of a word put in another order. He does not mention d'Abbadie 96.
+- D'Abbadie and Chaîne do not explain or read it. The Archives d'Abbadia notice (inventaire 70) does not mention it.
 
 ## What is on the leaf
 
@@ -24,7 +26,8 @@ The book: *Hatata qeddest*, questions and answers of Athanasius and Antiochus an
 h-ʾ, l-m, s-ṣ, r-n, q-g, t-d, [k-w], y-z, ṭ-p̣, f-b, then letters of Amharic (ž?-p?, ǧ-?, š?-č̣). Consonants change places in pairs; the vowel (order) of each letter stays. Letters of equal sound (ḥ, ḫ = h; ʿ = ʾ; ś = s; ḍ = ṣ) count as one.
 The list follows the alphabet; b is passed over and comes last as the partner of f.
 A "house" (ቤት) is a letter with its vowel forms, a usual Amharic way of speaking (general knowledge, not from a source). The leaf writes ሊቃውት, without the n of ሊቃውንት.
-**Weak points:** in the pair k-w the k is under a blot and traces after "house" fit w; it rests mainly on ክርስቶስ; of the pair y-z only the z is clear, its place in the alphabet gives y. The partners of the Amharic letters are uncertain or not read; no word uses them.
+**Confirmed 29 Dec 2026:** Kebede's table 14 has k-w and y-z, the two pairs that are damaged here.
+**On the leaf itself:** in the pair k-w the k is under a blot and traces after "house" fit w; it rests mainly on ክርስቶስ; of the pair y-z only the z is clear, its place in the alphabet gives y. The partners of the Amharic letters are uncertain or not read; no word uses them.
 
 ## The words
 
@@ -44,7 +47,7 @@ The short forms ክ and እግ are explained from general knowledge, not from a 
 
 - `decode.py` applies the swap by the order of each sign: 4 of 4 clear words match.
 - A separate reader (Claude, given only the pictures) transcribed all eight lines first and then found the same substitution, the same four pairs, and ክርስቶስ. It read the first sign of ሰንሰለት as ከ or ሰ, and the ግ of ድንግል as ማ by shape.
-- Prior art: catalogues of d'Abbadie, Chaîne (two collections), Zotenberg, Wright, the ten EMML volumes, Macomber's Jerusalem and Cairo inventories searched as text; three web searches. Nothing on this rule. Not seen: C. Conti Rossini's entry on this book (*Journal asiatique* 1912-1915; the parts of 1912 and 1915 were searched, the part of 1913 was not available), W. Leslau's articles on Ethiopian argots, *Encyclopaedia Aethiopica*, Bosc-Tiessé and Wion 2010.
+- Prior art: catalogues of d'Abbadie, Chaîne (two collections), Zotenberg, Wright, the ten EMML volumes, Macomber's Jerusalem and Cairo inventories searched as text; three web searches. Nothing on this rule in them; it was found in print on 29 Dec 2026 (Kebede 2017, then Conti Rossini 1927, above), so the system and this very leaf were in print before this work. Not seen: C. Conti Rossini's entry on this book (*Journal asiatique* 1912-1915; the parts of 1912 and 1915 were searched, the part of 1913 was not available), W. Leslau's articles on Ethiopian argots, *Encyclopaedia Aethiopica*, Bosc-Tiessé and Wion 2010.
 - Wright 1877, p. 17 (Orient. 494, f. 48b) has a list of "alphabets or modes of writing". The words he prints name the scripts of the peoples of Shem, Ham and Japheth (Syrian, Hebrew, Persian, Indian, Nubian, Greek, Georgian ...): not a secret writing, not related.
 
 ## Transcription doubts
