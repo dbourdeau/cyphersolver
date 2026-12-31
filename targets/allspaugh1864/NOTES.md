@@ -84,6 +84,7 @@ Contributed by zoomequipd, with AI agents; files and full account in [`zoomequip
 - **The purple strokes cover the text; they do not correct it.** Under a key learnt only on lines without added strokes, the first strokes fit better on 16 of 19 purple signs (about 9 expected if the added strokes were the message). With the purple read in, the lines hold no second message. The grey strokes point the same way but are less certain.
 - **The purple is probably his own.** Back pages 11 to 13 of the 1865 volume are in purple pencil and signed "H. A." on page 12, and the colour on back page 48 matches them. This is not proved.
 - **Ten further lines** are given there in part. 48 are held back, for the reasons this entry gives for its own 37.
+- **What the diary around it shows.** The cipher comes in short asides, often finishing a plain sentence. Several of the lines shown belong to his veteran's furlough of February and March 1864, or look back on it. An entry of 20 February 1863 (page 148014) has three short lines in a different set of signs, not read. He later returned to the diary as an editor, with lettered notes at the back and remarks in purple.
 - *I hadent any* (back page 48): the blind key gives D for the third letter too.
 
 ## Transcription doubts

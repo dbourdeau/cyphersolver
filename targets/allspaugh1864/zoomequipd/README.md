@@ -7,7 +7,8 @@ Andrew Beling deciphered this diary first (22 December 2026, `../NOTES.md`). We 
 1. **A method**: how the later strokes were taken off and the signs cut out, and a solver that recovers such a key with no crib, no guessed word and no dictionary, from uncertain copies.
 2. **A check of the key** by that different route. The two keys agree on every letter they share.
 3. **Evidence that Allspaugh's cipher was covered up afterwards**: the purple strokes hide the text; they do not correct it. The purple is probably the diarist's own.
-4. **Ten further lines**, and one letter where our blind key supports Beling against our own reading.
+4. **What the diary itself shows** about how and when he used the cipher.
+5. **Ten further lines**, and one letter where our blind key supports Beling against our own reading.
 
 ## 1. From the page to the signs
 
@@ -107,7 +108,19 @@ So the likeliest story is that he returned to the diary later, with others in mi
 
 **For anyone reading on:** copy the first strokes, record the added ones apart, and do not let them into the key.
 
-## 5. Lines shown, and lines held back
+## 5. What the diary around the cipher tells us
+
+Most of the diary is in plain English: marches, weather, mail, visits, camp jokes. The cipher comes in short asides, often straight after a plain sentence that it finishes or answers.
+
+- **It gathers around the furlough.** The first lines shown here come from February 1864, when he was home in Ohio on veteran's furlough and the days were full of visits and parties: "Supper at Whites", then in cipher "White played"; "A gay time in the evening", then "Chalk line". On 7 March 1865, on the march in the Carolinas, he looks back in plain words, "One year ago today we left home on return from Veteran Furlough", and goes on in cipher: "that what a time we had".
+- **It was quick to write.** One simple sign for each letter, no numbers and no table to look up. He drops letters ("nigt") and spells by ear ("hadent"). That fits a man writing from memory, though it is our inference.
+- **He may have tried another cipher first.** The entry of 20 February 1863 ([148014](https://digital.lib.uiowa.edu/node/148014)) has three short lines in a different set of signs, a year earlier. It is too short for us to read, and more of it would be welcome.
+- **He told one joke twice.** On back page 48 a soldier takes an old lady's last fruit and says, in cipher, "I hadent any". On back page 13 he tells it in plain English, in purple pencil: a soldier opens "the mouth of his lean haversack" under a woman's last apples and says "I havn't any".
+- **He came back to the diary as an editor.** Notes at the back are lettered A, B, C and so on, with the heading "Refer to letters through book for explanation, place & date". Beside a report of a battle he adds in purple that "This was as we got reports". Covering up some of the cipher fits with that: he seems to have been getting the diary ready for other eyes.
+
+The quotations in plain English are from the diary pages at the Iowa Digital Library, read by AI agents and checked against the library's volunteer transcription where there is one.
+
+## 6. Lines shown, and lines held back
 
 `signs.tsv` has the 17 lines sign by sign, `decryption.txt` the unedited output of the key, `reading.md` the text with every supplied letter marked. Of these, "Chalk line", "Putnam", "The night of wine", "My ... letters" and "I hadent any" are already in `../reading/passages.md`; the others are new here. They are read in part, not claimed as read.
 
