@@ -1,4 +1,4 @@
-"""Recounts the figures of README.md from pairs.tsv and key.tsv. Exit code 1 if one differs.
+"""Recounts the figures of README.md from the pairs and the keys. Exit code 1 if one differs.
 
     python replay.py
 
@@ -89,4 +89,29 @@ pages = [r for r in K if r["part"] == "page"]
 check("key.tsv: pages, seen, seen in the second half only",
       (len(pages), sum(r["status"] != "extrapolated" for r in pages), sum(r["places_half_1"] == "0" and r["places_half_2"] not in ("0", "") for r in pages)), (79, 36, 11))
 check("key.tsv: no written page twice, no digit twice", (len(set(PAGE.values())), len(set(DIGIT))), (79, 10))
+
+# the seven other sheets, the rule unchanged
+T = rows(HERE / "pairs_tests.tsv")
+for r in T:
+    r["n"], r["k"], r["d"] = [int(x) for x in r["public_numbers"].split()], int(r["places"]), 4 - r["group"].count("?")
+check("public numbers of the other sheets", all(public[r["character"]] <= set(r["n"]) for r in T), True)
+SEEN = {int(r["public"]) for r in pages if r["status"] != "extrapolated"}
+for item, want, new, cases in (("00002-038", (28, 38), (9, 14), 38), ("00005-019", (75, 82), (28, 29), 83), ("00002-053", (72, 95), (22, 33), 95),
+                               ("00002-024", (77, 84), (29, 29), 85), ("00002-029", (65, 73), (18, 20), 73), ("00005-004", (13, 19), (2, 5), 19),
+                               ("00002-011", (0, 26), (0, 8), 26)):
+    X = [r for r in T if r["item"] == item and r["case"] == "1"]
+    check(f"{item}, characters", len(X), cases)
+    for name in ("public code", "東密", "師密", "戰密", "希密"):
+        if (k := sum(agrees(r, RULES[name]) for r in X)) > 2:
+            check(f"{item}, frozen rule {name}, at most 2", k, 2)
+    X = [r for r in X if any(RULE(n) for n in r["n"])]
+    test(f"{item}, the rule of 勝密", X, RULE, want)
+    E = [r for r in X if all((n - 1) // 100 not in SEEN for n in r["n"])]
+    check(f"{item}, on extrapolated pages", (sum(agrees(r, RULE) for r in E), len(E)), new)
+X = [r for r in T if r["part"] != "body" and r["item"] != "00005-004"]
+check("public code, address and signature of six sheets", (sum(r["k"] for r in X if agrees(r, RULES["public code"])), sum(r["k"] for r in X)), (77, 89))
+Q = [r for r in rows(HERE / "key_refined.tsv") if r["part"] == "page"]
+check("key_refined.tsv: the frozen pages, plus 46 -> 90", {int(r["public"]): int(r["written"]) for r in Q} == {**PAGE, 46: 90}, True)
+check("key_refined.tsv: extrapolated on the first sheet, seen since, still not seen",
+      (len(PAGE) - len(SEEN), sum(int(r["public"]) not in SEEN and r["places_agree"] != "0" for r in Q if r["public"] != "46"), sum(r["places_agree"] == "0" for r in Q)), (43, 30, 13))
 sys.exit(bool(failed))
